@@ -1,0 +1,161 @@
+{
+ "map-software": [
+  {
+   "name": "Tippecanoe",
+   "aliases": [
+    "tippecanoe"
+   ],
+   "judge": "race",
+   "evidence": "tippecanoe (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "uDig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "uDig (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Valhalla",
+   "aliases": [
+    "valhalla"
+   ],
+   "judge": "race",
+   "evidence": "valhalla (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "TiTiler",
+   "aliases": [
+    "titiler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "titiler (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "tmap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tmap (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "WhiteboxTools",
+   "aliases": [
+    "whitebox",
+    "whiteboxR"
+   ],
+   "judge": "race",
+   "evidence": "whitebox (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "terra",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "terra (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Fiona",
+   "aliases": [
+    "fiona"
+   ],
+   "judge": "race",
+   "evidence": "fiona (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "geojson.io",
+   "aliases": [
+    "geojsonio-cli"
+   ],
+   "judge": "race",
+   "evidence": "geojson.io (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "Mapshaper",
+   "aliases": [
+    "mapshaper"
+   ],
+   "judge": "race",
+   "evidence": "mapshaper (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "Turf.js",
+   "aliases": [
+    "turf",
+    "turf_dart",
+    "turf-swift"
+   ],
+   "judge": "leak",
+   "evidence": "turf-swift (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "geojson-vt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "geojson-vt (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "Koop",
+   "aliases": [
+    "koop"
+   ],
+   "judge": "heisenbug",
+   "evidence": "koop (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "uMap",
+   "aliases": [
+    "umap"
+   ],
+   "judge": "race",
+   "evidence": "umap (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "t-rex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "t-rex (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Utilery",
+   "aliases": [
+    "utilery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "utilery (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "what3words",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "what3words (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Natural Earth",
+   "aliases": [
+    "natural earth"
+   ],
+   "judge": "leak",
+   "evidence": "natural earth (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "spl.js",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "spl.js (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "spatstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "spatstat (src/awesome-geospatial/README.md (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "Tippecanoe",
+  "uDig",
+  "what3words"
+ ],
+ "bitflip_candidates": [
+  "Koop",
+  "spl.js",
+  "t-rex"
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "programming-contest",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-12-02T23:49:26+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:49:26+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-12-02T23:49:26+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:49:26+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-12-02T23:49:26+00:00",
+   "seconds": 19,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:49:45+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-12-02T23:49:45+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:49:45+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-12-02T23:49:45+00:00",
+   "seconds": 6,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:49:50+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-12-02T23:49:50+00:00",
+   "seconds": 16,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:50:06+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-02T23:50:06+00:00",
+   "seconds": 7,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:50:13+00:00"
+  },
+  "recall": {
+   "status": "failed",
+   "started": "2026-12-02T23:50:13+00:00",
+   "seconds": 101,
+   "error": "GATE FAILED: head recall: head 11/18 well-known probe answers playable (61%, bar 75% for claude-sonnet-5-5); all depths 29/95 (31%); 49 Inbox-only, 17 added to the Inbox; misses: EGOI, Bubble Cup, Challenge24, Deadline24, Kick Start, Imagine Cup, Yandex Algorithm, Russian Code Cup, Kattis, Timus, DMOJ, e-olymp ... (design/recall/programming-contest-probe.md): below 75%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 32, pass B kept 32 of 156 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "14/14 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "fail",
+   "detail": "head 11/18 well-known probe answers playable (61%, bar 75% for claude-sonnet-5-5); all depths 29/95 (31%); 49 Inbox-only, 17 added to the Inbox; misses: EGOI, Bubble Cup, Challenge24, Deadline24, Kick Start, Imagine Cup, Yandex Algorithm, Russian Code Cup, Kattis, Timus, DMOJ, e-olymp ... (design/recall/programming-contest-probe.md): below 75%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Multi-Agent Programming Contest; International Obfuscated C Code Contest): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "existing",
+ "harvest": {
+  "batches": 1,
+  "lines": 156,
+  "summary": "programming-contest: 154 mined lines from 3 sources -> 1 batches in scripts/bank/mined/programming-contest"
+ },
+ "filter": [
+  "batch-00.a: 32 kept",
+  "batch-00.b: 32 kept"
+ ],
+ "compare": "programming-contest: 31 agreed, 2 disputed (6%) across 1 batches",
+ "escalate": "2 disputes in 1 calls -> 2 kept (1 low-confidence -> Inbox), 0 dropped",
+ "samename": "4 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Multi-Agent Programming Contest",
+  "womm": [
+   "International Obfuscated C Code Contest"
+  ]
+ },
+ "merge": "32 tiered answers, 77 in the Inbox",
+ "aliases": "1 categories: 5 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "programming-contest: 4 aliases, 1 new answers, 0 promoted from the Inbox",
+ "sources": "68 listed answers the bank lacks; 19 proposed sources exist (design/source-audit/programming-contest.md)",
+ "recall": {
+  "head_share": 0.611,
+  "head_n": 18,
+  "bar": 0.75,
+  "writer": "claude-sonnet-5-5",
+  "playable": 29,
+  "real": 95,
+  "inbox_only": 49,
+  "added": 17,
+  "not_members": 2,
+  "report": "design/recall/programming-contest-probe.md"
+ }
+}

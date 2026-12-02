@@ -1,0 +1,358 @@
+[
+ {
+  "name": "Ban numbers",
+  "a": {
+   "name": "Ban numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Behrend sequence",
+  "a": {
+   "name": "Behrend sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Behrend sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Erdős–Nicolas numbers",
+  "a": {
+   "name": "Erdős–Nicolas numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Factorions",
+  "a": {
+   "name": "Factorions",
+   "aliases": [
+    "factorion"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Factorion (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hilbert numbers",
+  "a": {
+   "name": "Hilbert numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Integer complexity",
+  "a": {
+   "name": "Integer complexity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Integer complexity (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ménage numbers",
+  "a": {
+   "name": "Ménage numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Perfect digit-to-digit invariants",
+  "a": {
+   "name": "Perfect digit-to-digit invariants",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Primefree sequence",
+  "a": {
+   "name": "Primefree sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Primefree sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rough numbers",
+  "a": {
+   "name": "Rough numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ruth–Aaron pairs",
+  "a": {
+   "name": "Ruth–Aaron pairs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sparsely totient numbers",
+  "a": {
+   "name": "Sparsely totient numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Automatic sequence",
+  "a": null,
+  "b": {
+   "name": "Automatic sequence",
+   "aliases": [
+    "automatic sequences"
+   ],
+   "judge": "race",
+   "evidence": "Automatic sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Collatz sequence",
+  "a": null,
+  "b": {
+   "name": "Collatz sequence",
+   "aliases": [
+    "Collatz conjecture",
+    "hailstone sequence",
+    "3x+1 sequence"
+   ],
+   "judge": "npe",
+   "evidence": "Collatz conjecture (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Descartes numbers",
+  "a": null,
+  "b": {
+   "name": "Descartes numbers",
+   "aliases": [
+    "Descartes number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Descartes number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Euler pseudoprimes",
+  "a": null,
+  "b": {
+   "name": "Euler pseudoprimes",
+   "aliases": [
+    "Euler pseudoprime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Euler pseudoprime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Strong pseudoprimes",
+  "a": null,
+  "b": {
+   "name": "Strong pseudoprimes",
+   "aliases": [
+    "strong pseudoprime"
+   ],
+   "judge": "race",
+   "evidence": "Strong pseudoprime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lucas pseudoprimes",
+  "a": null,
+  "b": {
+   "name": "Lucas pseudoprimes",
+   "aliases": [
+    "Lucas pseudoprime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lucas pseudoprime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pseudoprimes",
+  "a": null,
+  "b": {
+   "name": "Pseudoprimes",
+   "aliases": [
+    "pseudoprime"
+   ],
+   "judge": "leak",
+   "evidence": "Catalan pseudoprime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Figurate numbers",
+  "a": null,
+  "b": {
+   "name": "Figurate numbers",
+   "aliases": [
+    "figurate number"
+   ],
+   "judge": "leak",
+   "evidence": "Figurate number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Irrationality sequence",
+  "a": null,
+  "b": {
+   "name": "Irrationality sequence",
+   "aliases": [
+    "irrationality sequences"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Irrationality sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Katydid sequence",
+  "a": null,
+  "b": {
+   "name": "Katydid sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Katydid sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lehmer sequence",
+  "a": null,
+  "b": {
+   "name": "Lehmer sequence",
+   "aliases": [
+    "Lehmer sequences"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lehmer sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Perfect digit-to-digit invariant",
+  "a": null,
+  "b": {
+   "name": "Perfect digit-to-digit invariant",
+   "aliases": [
+    "Munchausen numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Perfect digit-to-digit invariant (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Primitive abundant numbers",
+  "a": null,
+  "b": {
+   "name": "Primitive abundant numbers",
+   "aliases": [
+    "primitive abundant number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Primitive abundant number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Squared triangular numbers",
+  "a": null,
+  "b": {
+   "name": "Squared triangular numbers",
+   "aliases": [
+    "squared triangular number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Squared triangular number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stirling numbers",
+  "a": null,
+  "b": {
+   "name": "Stirling numbers",
+   "aliases": [
+    "Stirling number"
+   ],
+   "judge": "leak",
+   "evidence": "Stirling number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sum-product numbers",
+  "a": null,
+  "b": {
+   "name": "Sum-product numbers",
+   "aliases": [
+    "sum-product number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sum-product number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "natural numbers",
+  "a": null,
+  "b": {
+   "name": "natural numbers",
+   "aliases": [
+    "counting number",
+    "counting numbers"
+   ],
+   "judge": "npe",
+   "evidence": "6  counting number (kernel (head nouns: numbers, number, sequence, sequences, primes, triangle))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

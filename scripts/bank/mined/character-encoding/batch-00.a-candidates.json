@@ -1,0 +1,2123 @@
+{
+ "character-encoding": [
+  {
+   "name": "ASCII",
+   "aliases": [
+    "ascii",
+    "nls_ascii",
+    "US-ASCII",
+    "ANSI X3.4"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ascii (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "UTF-8",
+   "aliases": [
+    "utf_8",
+    "utf8",
+    "nls_utf8"
+   ],
+   "judge": "off-by-one",
+   "evidence": "utf_8 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Unicode",
+   "aliases": [
+    "unicode"
+   ],
+   "judge": "off-by-one",
+   "evidence": "raw_unicode_escape (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 8859-1",
+   "aliases": [
+    "Latin-1",
+    "latin_1",
+    "iso8859_1",
+    "iso8859-1",
+    "8859-1",
+    "ISO_8859-1",
+    "nls_iso8859-1"
+   ],
+   "judge": "off-by-one",
+   "evidence": "iso8859_1 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "UTF-16",
+   "aliases": [
+    "utf_16",
+    "utf-16"
+   ],
+   "judge": "off-by-one",
+   "evidence": "utf_16 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "UTF-16BE",
+   "aliases": [
+    "utf_16_be"
+   ],
+   "judge": "leak",
+   "evidence": "utf_16_be (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "UTF-16LE",
+   "aliases": [
+    "utf_16_le"
+   ],
+   "judge": "leak",
+   "evidence": "utf_16_le (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "UTF-32",
+   "aliases": [
+    "utf_32",
+    "utf-32"
+   ],
+   "judge": "npe",
+   "evidence": "utf_32 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "UTF-32BE",
+   "aliases": [
+    "utf_32_be"
+   ],
+   "judge": "race",
+   "evidence": "utf_32_be (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "UTF-32LE",
+   "aliases": [
+    "utf_32_le"
+   ],
+   "judge": "race",
+   "evidence": "utf_32_le (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "UTF-7",
+   "aliases": [
+    "utf_7",
+    "utf-7"
+   ],
+   "judge": "leak",
+   "evidence": "utf_7 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "UTF-7-IMAP",
+   "aliases": [
+    "utf_7_imap",
+    "modified UTF-7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "utf_7_imap (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "UTF-8-SIG",
+   "aliases": [
+    "utf_8_sig",
+    "UTF-8 with BOM"
+   ],
+   "judge": "race",
+   "evidence": "utf_8_sig (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "UCS-2",
+   "aliases": [
+    "UCS2",
+    "nls_ucs2"
+   ],
+   "judge": "leak",
+   "evidence": "nls_ucs2_data (torvalds/linux/fs/nls (file names))"
+  },
+  {
+   "name": "GB 18030",
+   "aliases": [
+    "gb18030",
+    "gb18030-2022"
+   ],
+   "judge": "npe",
+   "evidence": "gb18030 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 646",
+   "aliases": [
+    "iso646"
+   ],
+   "judge": "leak",
+   "evidence": "iso646 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISO 2022",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "EBCDIC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "ISO 8859-2",
+   "aliases": [
+    "Latin-2",
+    "iso8859_2",
+    "iso8859-2",
+    "8859-2",
+    "nls_iso8859-2"
+   ],
+   "judge": "leak",
+   "evidence": "iso8859_2 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 8859-3",
+   "aliases": [
+    "Latin-3",
+    "iso8859_3",
+    "iso8859-3",
+    "8859-3"
+   ],
+   "judge": "race",
+   "evidence": "iso8859_3 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 8859-4",
+   "aliases": [
+    "Latin-4",
+    "iso8859_4",
+    "iso8859-4",
+    "8859-4"
+   ],
+   "judge": "race",
+   "evidence": "iso8859_4 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 8859-5",
+   "aliases": [
+    "iso8859_5",
+    "iso8859-5",
+    "8859-5"
+   ],
+   "judge": "leak",
+   "evidence": "iso8859_5 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 8859-6",
+   "aliases": [
+    "iso8859_6",
+    "iso8859-6",
+    "8859-6"
+   ],
+   "judge": "race",
+   "evidence": "iso8859_6 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 8859-7",
+   "aliases": [
+    "iso8859_7",
+    "iso8859-7",
+    "8859-7"
+   ],
+   "judge": "race",
+   "evidence": "iso8859_7 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 8859-8",
+   "aliases": [
+    "iso8859_8",
+    "iso8859-8",
+    "8859-8"
+   ],
+   "judge": "race",
+   "evidence": "iso8859_8 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 8859-9",
+   "aliases": [
+    "Latin-5",
+    "iso8859_9",
+    "iso8859-9",
+    "8859-9"
+   ],
+   "judge": "race",
+   "evidence": "iso8859_9 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 8859-9E",
+   "aliases": [
+    "iso8859-9e"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso8859-9e (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISO 8859-10",
+   "aliases": [
+    "Latin-6",
+    "iso8859_10",
+    "iso8859-10",
+    "8859-10"
+   ],
+   "judge": "race",
+   "evidence": "iso8859_10 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 8859-11",
+   "aliases": [
+    "iso8859_11",
+    "iso8859-11",
+    "8859-11"
+   ],
+   "judge": "race",
+   "evidence": "iso8859_11 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 8859-13",
+   "aliases": [
+    "Latin-7",
+    "iso8859_13",
+    "iso8859-13",
+    "8859-13"
+   ],
+   "judge": "race",
+   "evidence": "iso8859_13 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 8859-14",
+   "aliases": [
+    "Latin-8",
+    "iso8859_14",
+    "iso8859-14",
+    "8859-14"
+   ],
+   "judge": "race",
+   "evidence": "iso8859_14 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 8859-15",
+   "aliases": [
+    "Latin-9",
+    "iso8859_15",
+    "iso8859-15",
+    "8859-15"
+   ],
+   "judge": "race",
+   "evidence": "iso8859_15 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO 8859-16",
+   "aliases": [
+    "Latin-10",
+    "iso8859_16",
+    "iso8859-16",
+    "8859-16"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso8859_16 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Windows-1250",
+   "aliases": [
+    "cp1250",
+    "MS1250"
+   ],
+   "judge": "leak",
+   "evidence": "cp1250 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Windows-1251",
+   "aliases": [
+    "cp1251",
+    "MS1251"
+   ],
+   "judge": "leak",
+   "evidence": "cp1251 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Windows-1252",
+   "aliases": [
+    "cp1252",
+    "MS1252",
+    "CP1252"
+   ],
+   "judge": "npe",
+   "evidence": "cp1252 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Windows-1253",
+   "aliases": [
+    "cp1253",
+    "MS1253"
+   ],
+   "judge": "race",
+   "evidence": "cp1253 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Windows-1254",
+   "aliases": [
+    "cp1254",
+    "MS1254"
+   ],
+   "judge": "race",
+   "evidence": "cp1254 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Windows-1255",
+   "aliases": [
+    "cp1255",
+    "MS1255"
+   ],
+   "judge": "race",
+   "evidence": "cp1255 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Windows-1256",
+   "aliases": [
+    "cp1256",
+    "MS1256"
+   ],
+   "judge": "race",
+   "evidence": "cp1256 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Windows-1257",
+   "aliases": [
+    "cp1257",
+    "MS1257"
+   ],
+   "judge": "race",
+   "evidence": "cp1257 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Windows-1258",
+   "aliases": [
+    "cp1258",
+    "MS1258"
+   ],
+   "judge": "race",
+   "evidence": "cp1258 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Windows-874",
+   "aliases": [
+    "cp874",
+    "MS874",
+    "windows-874-2000"
+   ],
+   "judge": "race",
+   "evidence": "cp874 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP437",
+   "aliases": [
+    "ibm437",
+    "IBM437",
+    "nls_cp437",
+    "ibm-437"
+   ],
+   "judge": "leak",
+   "evidence": "cp437 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP720",
+   "aliases": [
+    "ibm-720"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp720 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP737",
+   "aliases": [
+    "ibm737",
+    "IBM737",
+    "nls_cp737"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp737 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP775",
+   "aliases": [
+    "ibm775",
+    "IBM775",
+    "nls_cp775"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp775 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP850",
+   "aliases": [
+    "ibm850",
+    "IBM850",
+    "nls_cp850"
+   ],
+   "judge": "race",
+   "evidence": "cp850 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP851",
+   "aliases": [
+    "ibm851"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm851 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "CP852",
+   "aliases": [
+    "ibm852",
+    "IBM852",
+    "nls_cp852"
+   ],
+   "judge": "race",
+   "evidence": "cp852 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP855",
+   "aliases": [
+    "ibm855",
+    "IBM855",
+    "nls_cp855"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp855 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP856",
+   "aliases": [
+    "ibm856",
+    "IBM856"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp856 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP857",
+   "aliases": [
+    "ibm857",
+    "IBM857",
+    "nls_cp857"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp857 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP858",
+   "aliases": [
+    "ibm858",
+    "IBM858"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp858 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP860",
+   "aliases": [
+    "ibm860",
+    "IBM860",
+    "nls_cp860"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp860 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP861",
+   "aliases": [
+    "ibm861",
+    "IBM861",
+    "nls_cp861"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp861 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP862",
+   "aliases": [
+    "ibm862",
+    "IBM862",
+    "nls_cp862"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp862 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP863",
+   "aliases": [
+    "ibm863",
+    "IBM863",
+    "nls_cp863"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp863 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP864",
+   "aliases": [
+    "ibm864",
+    "IBM864",
+    "nls_cp864"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp864 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP865",
+   "aliases": [
+    "ibm865",
+    "IBM865",
+    "nls_cp865"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp865 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP866",
+   "aliases": [
+    "ibm866",
+    "IBM866",
+    "nls_cp866"
+   ],
+   "judge": "race",
+   "evidence": "cp866 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP868",
+   "aliases": [
+    "ibm868",
+    "IBM868"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm868 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "CP869",
+   "aliases": [
+    "ibm869",
+    "IBM869",
+    "nls_cp869"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp869 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP770",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cp770 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "CP771",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cp771 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "CP772",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cp772 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "CP773",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cp773 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "CP774",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cp774 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "CP1006",
+   "aliases": [
+    "IBM1006",
+    "ibm-1006"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp1006 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CP1125",
+   "aliases": [
+    "ibm1125",
+    "ibm-1125"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp1125 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "EBCDIC 037",
+   "aliases": [
+    "cp037",
+    "ibm037",
+    "IBM037",
+    "ibm-37",
+    "ebcdic-us"
+   ],
+   "judge": "npe",
+   "evidence": "cp037 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "EBCDIC 500",
+   "aliases": [
+    "cp500",
+    "ibm500",
+    "IBM500",
+    "ibm-500"
+   ],
+   "judge": "leak",
+   "evidence": "cp500 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "EBCDIC 1047",
+   "aliases": [
+    "cp1047",
+    "ibm1047",
+    "IBM1047",
+    "CP1047"
+   ],
+   "judge": "leak",
+   "evidence": "ibm1047 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 1026",
+   "aliases": [
+    "cp1026",
+    "ibm1026",
+    "IBM1026"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp1026 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "EBCDIC 273",
+   "aliases": [
+    "cp273",
+    "ibm273",
+    "IBM273",
+    "ebcdic-at-de"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp273 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "EBCDIC 277",
+   "aliases": [
+    "ibm277",
+    "IBM277",
+    "ebcdic-dk-no"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-dk-no (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 278",
+   "aliases": [
+    "ibm278",
+    "IBM278",
+    "ebcdic-fi-se"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-fi-se (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 280",
+   "aliases": [
+    "ibm280",
+    "IBM280",
+    "ebcdic-it"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-it (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 284",
+   "aliases": [
+    "ibm284",
+    "IBM284",
+    "ebcdic-es"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-es (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 285",
+   "aliases": [
+    "ibm285",
+    "IBM285",
+    "ebcdic-uk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-uk (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 290",
+   "aliases": [
+    "ibm290",
+    "IBM290"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm290 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 297",
+   "aliases": [
+    "ibm297",
+    "IBM297",
+    "ebcdic-fr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-fr (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 420",
+   "aliases": [
+    "ibm420",
+    "IBM420"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm420 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 424",
+   "aliases": [
+    "cp424",
+    "ibm424",
+    "IBM424"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp424 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "EBCDIC 870",
+   "aliases": [
+    "ibm870",
+    "IBM870"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm870 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 871",
+   "aliases": [
+    "ibm871",
+    "IBM871"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm871 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 875",
+   "aliases": [
+    "cp875",
+    "ibm875",
+    "IBM875"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp875 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "EBCDIC 1140",
+   "aliases": [
+    "cp1140",
+    "ibm1140"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp1140 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "EBCDIC 1141",
+   "aliases": [
+    "ibm1141",
+    "IBM1141"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1141 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 1142",
+   "aliases": [
+    "ibm1142",
+    "IBM1142"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1142 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 1143",
+   "aliases": [
+    "ibm1143",
+    "IBM1143"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1143 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 1144",
+   "aliases": [
+    "ibm1144",
+    "IBM1144"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1144 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 1145",
+   "aliases": [
+    "ibm1145",
+    "IBM1145"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1145 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 1146",
+   "aliases": [
+    "ibm1146",
+    "IBM1146"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1146 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 1147",
+   "aliases": [
+    "ibm1147",
+    "IBM1147"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1147 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 1148",
+   "aliases": [
+    "ibm1148",
+    "IBM1148"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1148 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 1149",
+   "aliases": [
+    "ibm1149",
+    "IBM1149"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1149 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 838",
+   "aliases": [
+    "ibm838",
+    "IBM838"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM838 (openjdk/jdk/make/data/charsetmapping (file names))"
+  },
+  {
+   "name": "EBCDIC 918",
+   "aliases": [
+    "ibm918",
+    "IBM918"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm918 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 1025",
+   "aliases": [
+    "ibm1025",
+    "IBM1025"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1025 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 1097",
+   "aliases": [
+    "ibm1097",
+    "IBM1097"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1097 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 1112",
+   "aliases": [
+    "ibm1112",
+    "IBM1112"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1112 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 1122",
+   "aliases": [
+    "ibm1122",
+    "IBM1122"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1122 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC 1123",
+   "aliases": [
+    "ibm1123",
+    "IBM1123"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1123 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC-CA-FR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-ca-fr (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC-PT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-pt (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC-IS-FRISS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-is-friss (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC-ES-S",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-es-s (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC-AT-DE-A",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-at-de-a (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC-DK-NO-A",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-dk-no-a (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC-ES-A",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-es-a (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC-FI-SE-A",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-fi-se-a (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EBCDIC-XML-US",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-xml-us (unicode-org/icu/icu4c/source/data/mappings (file names))"
+  },
+  {
+   "name": "POSIX-BC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "posix-bc (dankogai/p5-encode/ucm (file names))"
+  },
+  {
+   "name": "KOI8-R",
+   "aliases": [
+    "koi8_r",
+    "nls_koi8-r"
+   ],
+   "judge": "leak",
+   "evidence": "koi8_r (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "KOI8-U",
+   "aliases": [
+    "koi8_u",
+    "nls_koi8-u"
+   ],
+   "judge": "race",
+   "evidence": "koi8_u (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "KOI8-RU",
+   "aliases": [
+    "nls_koi8-ru"
+   ],
+   "judge": "heisenbug",
+   "evidence": "koi8-ru (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "KOI8-T",
+   "aliases": [
+    "koi8_t"
+   ],
+   "judge": "heisenbug",
+   "evidence": "koi8_t (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "KOI8-F",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "koi8-f (dankogai/p5-encode/ucm (file names))"
+  },
+  {
+   "name": "KOI-8",
+   "aliases": [
+    "koi-8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "koi-8 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "KZ-1048",
+   "aliases": [
+    "kz1048",
+    "RK1048"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kz1048 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "PT154",
+   "aliases": [
+    "ptcp154"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ptcp154 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ECMA-Cyrillic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ecma-cyrillic (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "INIS-Cyrillic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "inis-cyrillic (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "INIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "inis (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "INIS-8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "inis-8 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "GOST 19768-74",
+   "aliases": [
+    "gost_19768-74"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gost_19768-74 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "Georgian-Academy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "georgian-academy (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "Georgian-PS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "georgian-ps (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ArmSCII-8",
+   "aliases": [
+    "armscii-8",
+    "ARMSCII-8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ARMSCII-8 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "TSCII",
+   "aliases": [
+    "tscii"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TSCII (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "VISCII",
+   "aliases": [
+    "viscii"
+   ],
+   "judge": "heisenbug",
+   "evidence": "viscii (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "TCVN5712-1",
+   "aliases": [
+    "tcvn5712-1",
+    "TCVN3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TCVN5712-1 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISIRI 3342",
+   "aliases": [
+    "isiri-3342"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISIRI-3342 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "TIS-620",
+   "aliases": [
+    "tis_620",
+    "TIS_620"
+   ],
+   "judge": "race",
+   "evidence": "tis_620 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "HP Roman-8",
+   "aliases": [
+    "hp_roman8",
+    "hp-roman8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hp_roman8 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "HP Roman-9",
+   "aliases": [
+    "hp-roman9"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hp-roman9 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "HP Greek-8",
+   "aliases": [
+    "hp-greek8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hp-greek8 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "HP Thai-8",
+   "aliases": [
+    "hp-thai8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hp-thai8 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "HP Turkish-8",
+   "aliases": [
+    "hp-turkish8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hp-turkish8 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "DEC MCS",
+   "aliases": [
+    "dec-mcs",
+    "DEC Multinational"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dec-mcs (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "NeXTSTEP",
+   "aliases": [
+    "nextstep"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nextstep (dankogai/p5-encode/ucm (file names))"
+  },
+  {
+   "name": "Palm OS",
+   "aliases": [
+    "palmos"
+   ],
+   "judge": "heisenbug",
+   "evidence": "palmos (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Adobe Standard Encoding",
+   "aliases": [
+    "adobeStdenc",
+    "StandardEncoding"
+   ],
+   "judge": "heisenbug",
+   "evidence": "adobeStdenc (dankogai/p5-encode/ucm (file names))"
+  },
+  {
+   "name": "Mac OS Roman",
+   "aliases": [
+    "mac_roman",
+    "mac-roman",
+    "MacRoman",
+    "macintosh",
+    "macRoman"
+   ],
+   "judge": "leak",
+   "evidence": "mac_roman (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Mac OS Cyrillic",
+   "aliases": [
+    "mac_cyrillic",
+    "mac-cyrillic",
+    "MacCyrillic",
+    "macCyrillic"
+   ],
+   "judge": "race",
+   "evidence": "mac_cyrillic (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Mac OS Central European",
+   "aliases": [
+    "mac_latin2",
+    "mac-centeuro",
+    "mac-centraleurope",
+    "MacCentralEurope",
+    "macCentEuro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mac_latin2 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Mac OS Croatian",
+   "aliases": [
+    "mac_croatian",
+    "mac-croatian",
+    "MacCroatian"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mac_croatian (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Mac OS Greek",
+   "aliases": [
+    "mac_greek",
+    "mac-greek",
+    "MacGreek"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mac_greek (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Mac OS Icelandic",
+   "aliases": [
+    "mac_iceland",
+    "mac-iceland",
+    "MacIceland",
+    "mac-is"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mac_iceland (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Mac OS Romanian",
+   "aliases": [
+    "mac_romanian",
+    "mac-romanian",
+    "MacRomania"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mac_romanian (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Mac OS Turkish",
+   "aliases": [
+    "mac_turkish",
+    "mac-turkish",
+    "MacTurkish"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mac_turkish (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Mac OS Arabic",
+   "aliases": [
+    "mac_arabic",
+    "MacArabic",
+    "macArabic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mac_arabic (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Mac OS Farsi",
+   "aliases": [
+    "mac_farsi",
+    "macFarsi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mac_farsi (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Mac OS Hebrew",
+   "aliases": [
+    "MacHebrew",
+    "macHebrew"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MacHebrew (openjdk/jdk/make/data/charsetmapping (file names))"
+  },
+  {
+   "name": "Mac OS Thai",
+   "aliases": [
+    "MacThai",
+    "macThai"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MacThai (openjdk/jdk/make/data/charsetmapping (file names))"
+  },
+  {
+   "name": "Mac OS Ukrainian",
+   "aliases": [
+    "MacUkraine",
+    "macUkraine",
+    "mac-uk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mac-uk (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "Mac OS Celtic",
+   "aliases": [
+    "mac-celtic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mac-celtic (torvalds/linux/fs/nls (file names))"
+  },
+  {
+   "name": "Mac OS Gaelic",
+   "aliases": [
+    "mac-gaelic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mac-gaelic (torvalds/linux/fs/nls (file names))"
+  },
+  {
+   "name": "Mac OS Inuit",
+   "aliases": [
+    "mac-inuit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mac-inuit (torvalds/linux/fs/nls (file names))"
+  },
+  {
+   "name": "Mac OS Sami",
+   "aliases": [
+    "mac-sami",
+    "macSami"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mac-sami (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "Mac OS Japanese",
+   "aliases": [
+    "macJapanese"
+   ],
+   "judge": "heisenbug",
+   "evidence": "macJapanese (dankogai/p5-encode/ucm (file names))"
+  },
+  {
+   "name": "Mac OS Korean",
+   "aliases": [
+    "macKorean"
+   ],
+   "judge": "heisenbug",
+   "evidence": "macKorean (dankogai/p5-encode/ucm (file names))"
+  },
+  {
+   "name": "Mac OS Simplified Chinese",
+   "aliases": [
+    "macChinsimp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "macChinsimp (dankogai/p5-encode/ucm (file names))"
+  },
+  {
+   "name": "Mac OS Traditional Chinese",
+   "aliases": [
+    "macChintrad"
+   ],
+   "judge": "heisenbug",
+   "evidence": "macChintrad (dankogai/p5-encode/ucm (file names))"
+  },
+  {
+   "name": "Shift JIS",
+   "aliases": [
+    "shift_jis",
+    "SJIS",
+    "sjis",
+    "shiftjis",
+    "Shift_JIS"
+   ],
+   "judge": "npe",
+   "evidence": "shift_jis (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Shift JIS-2004",
+   "aliases": [
+    "shift_jis_2004"
+   ],
+   "judge": "heisenbug",
+   "evidence": "shift_jis_2004 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Shift JISX0213",
+   "aliases": [
+    "shift_jisx0213",
+    "SHIFT_JISX0213",
+    "sjis0213"
+   ],
+   "judge": "heisenbug",
+   "evidence": "shift_jisx0213 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "PCK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PCK (openjdk/jdk/make/data/charsetmapping (file names))"
+  },
+  {
+   "name": "CP932",
+   "aliases": [
+    "Windows-31J",
+    "MS932",
+    "ibm-943"
+   ],
+   "judge": "race",
+   "evidence": "cp932 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "EUC-JP",
+   "aliases": [
+    "euc_jp",
+    "EUC_JP",
+    "nls_euc-jp"
+   ],
+   "judge": "leak",
+   "evidence": "euc_jp (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "EUC-JP-MS",
+   "aliases": [
+    "euc-jp-ms"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EUC-JP-MS (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EUC-JISX0213",
+   "aliases": [
+    "euc_jisx0213",
+    "EUC-JISX0213",
+    "euc-jisx0213"
+   ],
+   "judge": "heisenbug",
+   "evidence": "euc_jisx0213 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "EUC-JIS-2004",
+   "aliases": [
+    "euc_jis_2004"
+   ],
+   "judge": "heisenbug",
+   "evidence": "euc_jis_2004 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "EUC-KR",
+   "aliases": [
+    "euc_kr",
+    "EUC_KR"
+   ],
+   "judge": "race",
+   "evidence": "euc_kr (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "EUC-CN",
+   "aliases": [
+    "EUC_CN",
+    "euc-cn"
+   ],
+   "judge": "race",
+   "evidence": "euc-cn (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "EUC-TW",
+   "aliases": [
+    "EUC_TW",
+    "euc-tw"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EUC-TW (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "GB 2312",
+   "aliases": [
+    "gb2312",
+    "GB2312"
+   ],
+   "judge": "leak",
+   "evidence": "gb2312 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "GBK",
+   "aliases": [
+    "gbk",
+    "Windows-936",
+    "cp936",
+    "MS936",
+    "nls_cp936"
+   ],
+   "judge": "race",
+   "evidence": "gbk (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "GB 12345",
+   "aliases": [
+    "gb12345"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gb12345 (dankogai/p5-encode/ucm (file names))"
+  },
+  {
+   "name": "Big5",
+   "aliases": [
+    "big5",
+    "BIG5"
+   ],
+   "judge": "npe",
+   "evidence": "big5 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Big5-HKSCS",
+   "aliases": [
+    "big5hkscs",
+    "Big5_HKSCS",
+    "BIG5HKSCS",
+    "big5-hkscs",
+    "HKSCS"
+   ],
+   "judge": "race",
+   "evidence": "big5hkscs (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Big5-ETen",
+   "aliases": [
+    "big5-eten"
+   ],
+   "judge": "heisenbug",
+   "evidence": "big5-eten (dankogai/p5-encode/ucm (file names))"
+  },
+  {
+   "name": "Windows-950",
+   "aliases": [
+    "cp950",
+    "MS950",
+    "windows-950-2000",
+    "nls_cp950"
+   ],
+   "judge": "race",
+   "evidence": "cp950 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "UHC",
+   "aliases": [
+    "Windows-949",
+    "cp949",
+    "MS949",
+    "windows-949-2000",
+    "nls_cp949",
+    "Unified Hangul Code"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cp949 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Johab",
+   "aliases": [
+    "johab"
+   ],
+   "judge": "heisenbug",
+   "evidence": "johab (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "KS C 5601",
+   "aliases": [
+    "ksc5601",
+    "KSC5601"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ksc5601 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISO-2022-JP",
+   "aliases": [
+    "iso2022_jp",
+    "iso-2022-jp"
+   ],
+   "judge": "race",
+   "evidence": "iso2022_jp (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO-2022-JP-1",
+   "aliases": [
+    "iso2022_jp_1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso2022_jp_1 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO-2022-JP-2",
+   "aliases": [
+    "iso2022_jp_2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso2022_jp_2 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO-2022-JP-3",
+   "aliases": [
+    "iso2022_jp_3",
+    "iso-2022-jp-3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso2022_jp_3 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO-2022-JP-2004",
+   "aliases": [
+    "iso2022_jp_2004"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso2022_jp_2004 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO-2022-JP-EXT",
+   "aliases": [
+    "iso2022_jp_ext"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso2022_jp_ext (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO-2022-KR",
+   "aliases": [
+    "iso2022_kr",
+    "iso-2022-kr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso2022_kr (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "ISO-2022-CN",
+   "aliases": [
+    "iso-2022-cn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso-2022-cn (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISO-2022-CN-EXT",
+   "aliases": [
+    "iso-2022-cn-ext"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso-2022-cn-ext (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "HZ",
+   "aliases": [
+    "hz",
+    "HZ-GB-2312"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hz (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "JIS X 0201",
+   "aliases": [
+    "jis0201",
+    "JIS_X_0201"
+   ],
+   "judge": "heisenbug",
+   "evidence": "jis0201 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "JIS X 0208",
+   "aliases": [
+    "jis0208",
+    "JIS_X_0208"
+   ],
+   "judge": "race",
+   "evidence": "jis0208 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "JIS X 0212",
+   "aliases": [
+    "jis0212",
+    "JIS_X_0212",
+    "jisx-212"
+   ],
+   "judge": "heisenbug",
+   "evidence": "jis0212 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "JIS X 0213",
+   "aliases": [
+    "jisx0213",
+    "JISX0213"
+   ],
+   "judge": "heisenbug",
+   "evidence": "euc_jisx0213 (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "CNS 11643",
+   "aliases": [
+    "cns11643",
+    "cns-11643-1992"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cns11643 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISO-IR-165",
+   "aliases": [
+    "iso-ir-165",
+    "ir-165"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso-ir-165 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISO-IR-197",
+   "aliases": [
+    "iso-ir-197"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso-ir-197 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISO-IR-209",
+   "aliases": [
+    "iso-ir-209"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso-ir-209 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "IBM-930",
+   "aliases": [
+    "ibm930",
+    "IBM930",
+    "ibm-930"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm930 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "IBM-933",
+   "aliases": [
+    "ibm933",
+    "IBM933",
+    "ibm-933"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm933 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "IBM-935",
+   "aliases": [
+    "ibm935",
+    "IBM935",
+    "ibm-935"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm935 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "IBM-937",
+   "aliases": [
+    "ibm937",
+    "IBM937",
+    "ibm-937"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm937 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "IBM-939",
+   "aliases": [
+    "ibm939",
+    "IBM939",
+    "ibm-939"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm939 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "Punycode",
+   "aliases": [
+    "punycode"
+   ],
+   "judge": "race",
+   "evidence": "punycode (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Base64",
+   "aliases": [
+    "base64_codec"
+   ],
+   "judge": "npe",
+   "evidence": "base64_codec (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "Quoted-Printable",
+   "aliases": [
+    "quopri_codec",
+    "quopri"
+   ],
+   "judge": "leak",
+   "evidence": "quopri_codec (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "UUencode",
+   "aliases": [
+    "uu_codec"
+   ],
+   "judge": "leak",
+   "evidence": "uu_codec (python/cpython/Lib/encodings (file names))"
+  },
+  {
+   "name": "BRF",
+   "aliases": [
+    "brf",
+    "Braille Ready Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "brf (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "GSM 03.38",
+   "aliases": [
+    "gsm-03.38-2009",
+    "GSM 7-bit"
+   ],
+   "judge": "race",
+   "evidence": "gsm-03.38-2009 (unicode-org/icu/icu4c/source/data/mappings (file names))"
+  },
+  {
+   "name": "T.61",
+   "aliases": [
+    "t.61"
+   ],
+   "judge": "heisenbug",
+   "evidence": "t.61 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISO 6937",
+   "aliases": [
+    "iso_6937",
+    "iso_6937-2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso_6937 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISO 5427",
+   "aliases": [
+    "iso_5427"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso_5427 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISO 5427 Extension",
+   "aliases": [
+    "iso_5427-ext"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso_5427-ext (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISO 5428",
+   "aliases": [
+    "iso_5428"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso_5428 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISO 2033",
+   "aliases": [
+    "iso_2033"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso_2033 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISO 10367 Box",
+   "aliases": [
+    "iso_10367-box"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso_10367-box (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ISO 11548-1",
+   "aliases": [
+    "iso_11548-1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso_11548-1 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ASMO 449",
+   "aliases": [
+    "asmo_449"
+   ],
+   "judge": "heisenbug",
+   "evidence": "asmo_449 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "ANSI X3.110",
+   "aliases": [
+    "ansi_x3.110"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ansi_x3.110 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "CSN 369103",
+   "aliases": [
+    "csn_369103"
+   ],
+   "judge": "heisenbug",
+   "evidence": "csn_369103 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "CWI",
+   "aliases": [
+    "cwi",
+    "CWI-2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cwi (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "Greek-CCITT",
+   "aliases": [
+    "greek-ccitt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "greek-ccitt (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "Greek7",
+   "aliases": [
+    "greek7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "greek7 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "Greek7-Old",
+   "aliases": [
+    "greek7-old"
+   ],
+   "judge": "heisenbug",
+   "evidence": "greek7-old (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "IEC P27-1",
+   "aliases": [
+    "iec_p27-1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iec_p27-1 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "Latin-Greek",
+   "aliases": [
+    "latin-greek"
+   ],
+   "judge": "heisenbug",
+   "evidence": "latin-greek (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "Latin-Greek-1",
+   "aliases": [
+    "latin-greek-1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "latin-greek-1 (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "MIK",
+   "aliases": [
+    "mik"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mik (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "NATS-DANO",
+   "aliases": [
+    "nats-dano"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nats-dano (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "NATS-SEFI",
+   "aliases": [
+    "nats-sefi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nats-sefi (bminor/glibc/iconvdata (file names))"
+  },
+  {
+   "name": "SAMI-WS2",
+   "aliases": [
+    "sami-ws2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sami-ws2 (bminor/glibc/iconvdata (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "UTF-7",
+  "EBCDIC",
+  "KOI8-R"
+ ],
+ "bitflip_candidates": [
+  "VISCII",
+  "ArmSCII-8",
+  "HZ"
+ ]
+}

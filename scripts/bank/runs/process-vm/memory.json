@@ -1,0 +1,778 @@
+{
+ "subkinds": [
+  {
+   "name": "managed-platform VMs",
+   "answers": [
+    {
+     "name": "JVM",
+     "aliases": [
+      "Java Virtual Machine",
+      "Java VM"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CLR",
+     "aliases": [
+      "Common Language Runtime",
+      ".NET CLR",
+      ".NET runtime"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "HotSpot",
+     "aliases": [
+      "Java HotSpot",
+      "OpenJDK HotSpot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dalvik",
+     "aliases": [
+      "Dalvik VM",
+      "Dalvik Virtual Machine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ART",
+     "aliases": [
+      "Android Runtime"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mono",
+     "aliases": [
+      "Mono runtime"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenJ9",
+     "aliases": [
+      "Eclipse OpenJ9",
+      "J9"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GraalVM",
+     "aliases": [
+      "Graal VM",
+      "Graal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CoreCLR",
+     "aliases": [
+      ".NET Core runtime",
+      "Core CLR"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JRockit",
+     "aliases": [
+      "Oracle JRockit",
+      "BEA JRockit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zing",
+     "aliases": [
+      "Azul Zing",
+      "Azul Zing VM"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Java virtual machine",
+     "why": "JVM implementations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Java virtual machines",
+     "why": "historical JVMs"
+    }
+   ]
+  },
+  {
+   "name": "scripting-language VMs",
+   "answers": [
+    {
+     "name": "CPython",
+     "aliases": [
+      "C Python"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Lua",
+     "aliases": [
+      "Lua VM",
+      "PUC-Rio Lua"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "YARV",
+     "aliases": [
+      "Yet Another Ruby VM",
+      "CRuby",
+      "MRI",
+      "Ruby VM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LuaJIT",
+     "aliases": [
+      "Lua JIT"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PyPy",
+     "aliases": [
+      "Py Py"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zend Engine",
+     "aliases": [
+      "Zend",
+      "PHP Zend Engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HHVM",
+     "aliases": [
+      "HipHop Virtual Machine",
+      "HipHop VM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mruby",
+     "aliases": [
+      "Minimal Ruby",
+      "embedded Ruby"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Parrot",
+     "aliases": [
+      "Parrot VM",
+      "Parrot virtual machine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MoarVM",
+     "aliases": [
+      "Moar VM",
+      "Rakudo MoarVM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Guile VM",
+     "aliases": [
+      "GNU Guile VM",
+      "Guile"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Emacs Lisp bytecode",
+     "aliases": [
+      "Elisp bytecode",
+      "Emacs bytecode interpreter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tcl",
+     "aliases": [
+      "Tcl bytecode engine",
+      "TclVM"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Python (programming language) implementations",
+     "why": "Python VMs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Register-based virtual machines",
+     "why": "Lua-style VMs"
+    },
+    {
+     "kind": "local",
+     "ref": "src/cpython",
+     "path": "Python",
+     "why": "CPython eval loop and compiler"
+    }
+   ]
+  },
+  {
+   "name": "JavaScript engine interpreters",
+   "answers": [
+    {
+     "name": "V8",
+     "aliases": [
+      "V8 engine",
+      "Google V8"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SpiderMonkey",
+     "aliases": [
+      "Spider Monkey",
+      "Mozilla SpiderMonkey"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ignition",
+     "aliases": [
+      "V8 Ignition",
+      "Ignition interpreter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JavaScriptCore",
+     "aliases": [
+      "JSC",
+      "Nitro",
+      "SquirrelFish"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QuickJS",
+     "aliases": [
+      "Quick JS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hermes",
+     "aliases": [
+      "Hermes engine",
+      "Hermes JS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rhino",
+     "aliases": [
+      "Mozilla Rhino"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Duktape",
+     "aliases": [
+      "Duk tape"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JerryScript",
+     "aliases": [
+      "Jerry Script"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LLInt",
+     "aliases": [
+      "Low Level Interpreter",
+      "JavaScriptCore LLInt"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:JavaScript engines",
+     "why": "JS engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+     "why": "engine list"
+    }
+   ]
+  },
+  {
+   "name": "functional and dynamic-language VMs",
+   "answers": [
+    {
+     "name": "BEAM",
+     "aliases": [
+      "Erlang VM",
+      "Erlang BEAM",
+      "Bogdan's Erlang Abstract Machine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Squeak",
+     "aliases": [
+      "Squeak VM",
+      "Squeak Smalltalk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pharo",
+     "aliases": [
+      "Pharo VM",
+      "Pharo Smalltalk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ocamlrun",
+     "aliases": [
+      "OCaml bytecode interpreter",
+      "ZINC",
+      "OCaml VM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GHCi bytecode interpreter",
+     "aliases": [
+      "GHCi",
+      "GHC bytecode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Racket BC",
+     "aliases": [
+      "Racket bytecode",
+      "Racket CGC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cog",
+     "aliases": [
+      "Cog VM",
+      "Cog JIT",
+      "OpenSmalltalk VM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Self",
+     "aliases": [
+      "Self VM",
+      "Self language VM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Smalltalk-80",
+     "aliases": [
+      "Smalltalk 80",
+      "Blue Book VM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "STG machine",
+     "aliases": [
+      "Spineless Tagless G-machine",
+      "STG"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Stack-based virtual machines",
+     "why": "stack VMs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual machines",
+     "why": "general VM list"
+    }
+   ]
+  },
+  {
+   "name": "WebAssembly",
+   "answers": [
+    {
+     "name": "WebAssembly",
+     "aliases": [
+      "Wasm",
+      "WASM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "wasmtime",
+     "aliases": [
+      "Wasmtime",
+      "Bytecode Alliance Wasmtime"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wasmer",
+     "aliases": [
+      "Wasmer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wasm3",
+     "aliases": [
+      "wasm 3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wasmi",
+     "aliases": [
+      "Wasmi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WAMR",
+     "aliases": [
+      "WebAssembly Micro Runtime"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WasmEdge",
+     "aliases": [
+      "Wasm Edge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "wazero",
+     "aliases": [
+      "Wazero"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:WebAssembly",
+     "why": "Wasm runtimes and spec"
+    }
+   ]
+  },
+  {
+   "name": "in-kernel and packet-filter VMs",
+   "answers": [
+    {
+     "name": "eBPF",
+     "aliases": [
+      "extended BPF",
+      "Berkeley Packet Filter",
+      "BPF VM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "classic BPF",
+     "aliases": [
+      "cBPF",
+      "BPF",
+      "Berkeley Packet Filter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "uBPF",
+     "aliases": [
+      "userspace BPF",
+      "micro BPF"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "eBPF for Windows",
+     "aliases": [
+      "ebpf-for-windows",
+      "Windows eBPF"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/kernel/bpf",
+     "path": "",
+     "why": "Linux eBPF VM sources"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Berkeley Packet Filter",
+     "why": "BPF-related articles"
+    }
+   ]
+  },
+  {
+   "name": "smart-contract VMs",
+   "answers": [
+    {
+     "name": "EVM",
+     "aliases": [
+      "Ethereum Virtual Machine",
+      "Ethereum VM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Solana sBPF",
+     "aliases": [
+      "sBPF",
+      "Solana Virtual Machine",
+      "Solana BPF"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Move VM",
+     "aliases": [
+      "MoveVM",
+      "Move Virtual Machine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AVM",
+     "aliases": [
+      "Algorand Virtual Machine",
+      "Algorand AVM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TVM",
+     "aliases": [
+      "TON Virtual Machine",
+      "Telegram Open Network VM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cairo VM",
+     "aliases": [
+      "Cairo virtual machine",
+      "StarkNet Cairo VM"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Ethereum",
+     "why": "EVM-related articles"
+    }
+   ]
+  },
+  {
+   "name": "embedded and small-footprint VMs",
+   "answers": [
+    {
+     "name": "MicroPython",
+     "aliases": [
+      "Micro Python",
+      "uPython"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CircuitPython",
+     "aliases": [
+      "Circuit Python",
+      "Adafruit CircuitPython"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Espruino",
+     "aliases": [
+      "Espruino JS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Java Card VM",
+     "aliases": [
+      "JCVM",
+      "Java Card",
+      "Java Card Virtual Machine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wren",
+     "aliases": [
+      "Wren VM",
+      "Wren language VM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Squirrel",
+     "aliases": [
+      "Squirrel VM",
+      "Squirrel language VM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pawn AMX",
+     "aliases": [
+      "AMX",
+      "Abstract Machine eXecutor",
+      "Small AMX"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".NET nanoFramework",
+     "aliases": [
+      "nanoFramework",
+      "nano Framework"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microcontroller software",
+     "why": "embedded runtimes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free and open source interpreters",
+     "why": "small interpreters"
+    }
+   ]
+  },
+  {
+   "name": "game, fantasy and historical VMs",
+   "answers": [
+    {
+     "name": "Z-machine",
+     "aliases": [
+      "Z machine",
+      "Infocom Z-machine",
+      "ZMachine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CHIP-8",
+     "aliases": [
+      "CHIP8",
+      "Chip 8"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Glulx",
+     "aliases": [
+      "Glulx VM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SCUMM",
+     "aliases": [
+      "SCUMM VM",
+      "Script Creation Utility for Maniac Mansion"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UCSD p-machine",
+     "aliases": [
+      "p-code machine",
+      "UCSD Pascal p-System",
+      "p-System"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dis",
+     "aliases": [
+      "Dis VM",
+      "Inferno Dis",
+      "Inferno VM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tamarin",
+     "aliases": [
+      "AVM2",
+      "ActionScript Virtual Machine 2",
+      "Flash AVM2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TADS VM",
+     "aliases": [
+      "TADS",
+      "Text Adventure Development System"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Interactive fiction engines",
+     "why": "IF virtual machines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual machines",
+     "why": "historical VMs"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

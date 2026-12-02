@@ -1,0 +1,87 @@
+[
+ {
+  "name": "Zune software",
+  "a": {
+   "name": "Zune software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zune software (Wikipedia Category:Jukebox-style media players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rio Karma",
+  "a": {
+   "name": "Rio Karma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rio Karma (Wikipedia Category:Portable audio players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Neuros",
+  "a": {
+   "name": "Neuros",
+   "aliases": [
+    "Neuros Technology"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Neuros Technology (Wikipedia Category:Portable audio players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IXI",
+  "a": {
+   "name": "IXI",
+   "aliases": [
+    "IXI (digital audio player)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IXI (digital audio player) (Wikipedia Category:Portable media players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yoto",
+  "a": {
+   "name": "Yoto",
+   "aliases": [
+    "Yoto (audio player)"
+   ],
+   "judge": "race",
+   "evidence": "Yoto (audio player) (Wikipedia Category:Digital audio players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iRiver iFP",
+  "a": null,
+  "b": {
+   "name": "iRiver iFP",
+   "aliases": [
+    "iRiver iFP series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IRiver iFP series (Wikipedia Category:Portable audio players (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Signature Series",
+  "a": null,
+  "b": {
+   "name": "Sony Signature Series",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

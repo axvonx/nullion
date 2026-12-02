@@ -1,0 +1,44 @@
+{
+ "cs-theorem": [
+  {
+   "name": "Barwise compactness theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Logic result; CS citation unclear"
+  },
+  {
+   "name": "Minimax theorem",
+   "aliases": [
+    "Von Neumann minimax theorem"
+   ],
+   "judge": "leak",
+   "why": "Game theory; cited via Yao's minimax"
+  },
+  {
+   "name": "Pataraia's theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Domain theory fixed point; niche"
+  },
+  {
+   "name": "Van Benthem's theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Modal logic bisimulation characterization"
+  },
+  {
+   "name": "Gabbay's separation theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Temporal logic separation result"
+  },
+  {
+   "name": "Full-employment theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Compiler optimality impossibility, named result"
+  }
+ ]
+}

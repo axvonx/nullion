@@ -1,0 +1,808 @@
+{
+ "graphics-card": [
+  {
+   "name": "GeForce",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GeForce 256",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce 2 series",
+   "aliases": [
+    "GeForce 2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce 3 series",
+   "aliases": [
+    "GeForce 3"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce 4 series",
+   "aliases": [
+    "GeForce 4"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce FX series",
+   "aliases": [
+    "GeForce FX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce 6 series",
+   "aliases": [
+    "GeForce 6"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce 7 series",
+   "aliases": [
+    "GeForce 7"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce 8 series",
+   "aliases": [
+    "GeForce 8"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce 9 series",
+   "aliases": [
+    "GeForce 9"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GeForce 200 series",
+   "aliases": [
+    "GeForce 200"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GeForce 400 series",
+   "aliases": [
+    "GeForce 400"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GeForce 900 series",
+   "aliases": [
+    "GeForce 900"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GeForce 10 series",
+   "aliases": [
+    "GeForce 10"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce GTX 16 series",
+   "aliases": [
+    "GTX 16 series"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce RTX 20 series",
+   "aliases": [
+    "RTX 20 series"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce RTX 30 series",
+   "aliases": [
+    "RTX 30 series"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce RTX 40 series",
+   "aliases": [
+    "RTX 40 series"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce RTX 50 series",
+   "aliases": [
+    "RTX 50 series"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Quadro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Nvidia Tesla",
+   "aliases": [
+    "Tesla"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nvidia GRID",
+   "aliases": [
+    "GRID"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nvidia Quadro Plex",
+   "aliases": [
+    "Quadro Plex"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NV1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RIVA 128",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RIVA TNT",
+   "aliases": [
+    "TNT"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RIVA TNT2",
+   "aliases": [
+    "TNT2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RSX Reality Synthesizer",
+   "aliases": [
+    "RSX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GoForce",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tegra",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Radeon 500 series",
+   "aliases": [
+    "Radeon 500",
+    "RX 580"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Radeon 9000 series",
+   "aliases": [
+    "Radeon 9000",
+    "Radeon 9700"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon HD 4000 series",
+   "aliases": [
+    "Radeon HD 4000",
+    "Radeon HD 4870"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon HD 5000 series",
+   "aliases": [
+    "Radeon HD 5000",
+    "Radeon HD 5870"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Radeon HD 7000 series",
+   "aliases": [
+    "Radeon HD 7000",
+    "Radeon HD 7970"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon RX 5000 series",
+   "aliases": [
+    "RX 5000",
+    "RX 5700 XT"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Radeon RX 6000 series",
+   "aliases": [
+    "RX 6000",
+    "RX 6800 XT"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Radeon RX 7000 series",
+   "aliases": [
+    "RX 7000",
+    "RX 7900 XTX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Radeon RX 9000 series",
+   "aliases": [
+    "RX 9000",
+    "RX 9070 XT"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Radeon RX Vega series",
+   "aliases": [
+    "Vega",
+    "Radeon RX Vega"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon X1000 series",
+   "aliases": [
+    "Radeon X1000",
+    "Radeon X1900"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon X800 series",
+   "aliases": [
+    "Radeon X800"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon Pro",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AMD FirePro",
+   "aliases": [
+    "FirePro"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AMD FireMV",
+   "aliases": [
+    "FireMV"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AMD Instinct",
+   "aliases": [
+    "Radeon Instinct",
+    "Instinct",
+    "MI300X"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ATI Rage",
+   "aliases": [
+    "Rage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ATI Mach",
+   "aliases": [
+    "Mach8",
+    "Mach32",
+    "ATI Mach8",
+    "ATI Mach32",
+    "Mach64"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ATI Wonder",
+   "aliases": [
+    "VGA Wonder",
+    "EGA Wonder"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "All-in-Wonder",
+   "aliases": [
+    "ATI All-in-Wonder"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intel Arc",
+   "aliases": [
+    "Arc",
+    "Arc A770"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Intel GMA",
+   "aliases": [
+    "GMA",
+    "gma500",
+    "GMA 500"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Intel Graphics Technology",
+   "aliases": [
+    "Intel HD Graphics",
+    "Intel Iris",
+    "Iris Xe",
+    "Iris"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Intel740",
+   "aliases": [
+    "i740",
+    "Intel i740"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intel i750",
+   "aliases": [
+    "i750"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intel 810",
+   "aliases": [
+    "i810"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intel 2700G",
+   "aliases": [
+    "2700G"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Extreme Graphics",
+   "aliases": [
+    "Intel Extreme Graphics"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Matrox G200",
+   "aliases": [
+    "mgag200",
+    "G200"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Matrox G400",
+   "aliases": [
+    "G400"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Matrox Mystique",
+   "aliases": [
+    "Mystique"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Matrox Parhelia",
+   "aliases": [
+    "Parhelia"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Voodoo",
+   "aliases": [
+    "3dfx Voodoo",
+    "Voodoo Graphics"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Voodoo2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Voodoo3",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Voodoo 5",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Voodoo Banshee",
+   "aliases": [
+    "Banshee"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Glaze3D",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S3 ViRGE",
+   "aliases": [
+    "ViRGE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "S3 Savage",
+   "aliases": [
+    "Savage"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "S3 Trio",
+   "aliases": [
+    "Trio64"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "S3 Chrome",
+   "aliases": [
+    "S3 Graphics Chrome 400",
+    "Chrome 400",
+    "Chrome 500 series",
+    "Chrome S20 series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SiS 6326",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SiS 300",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Volari V3",
+   "aliases": [
+    "Volari",
+    "Volari Duo",
+    "Volari V5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PowerVR",
+   "aliases": [
+    "powervr250"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Adreno",
+   "aliases": [
+    "msm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mali",
+   "aliases": [
+    "Arm Mali",
+    "Mali-400 MP",
+    "panfrost",
+    "Mali (processor)",
+    "ARM Mali",
+    "mali200",
+    "lima"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VideoCore",
+   "aliases": [
+    "v3d",
+    "vc4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hercules Graphics Card",
+   "aliases": [
+    "Hercules",
+    "HGC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hercules InColor Card",
+   "aliases": [
+    "Hercules InColor",
+    "InColor Card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Monochrome Display Adapter",
+   "aliases": [
+    "MDA",
+    "Monochrome Display Adapter"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Color Graphics Adapter",
+   "aliases": [
+    "CGA"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Enhanced Graphics Adapter",
+   "aliases": [
+    "EGA"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "VGA",
+   "aliases": [
+    "Video Graphics Array"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Super VGA",
+   "aliases": [
+    "SVGA"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Extended Graphics Array",
+   "aliases": [
+    "XGA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Multi-Color Graphics Array",
+   "aliases": [
+    "MCGA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 8514/A",
+   "aliases": [
+    "8514/A",
+    "ibm8514a"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Professional Graphics Controller",
+   "aliases": [
+    "IBM PGC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tandy Graphics Adapter",
+   "aliases": [
+    "Tandy 1000 graphics"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Plantronics Colorplus",
+   "aliases": [
+    "Colorplus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quadram Quadcolor",
+   "aliases": [
+    "Quadcolor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orchid Graphics Adapter",
+   "aliases": [
+    "Orchid"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple 80-Column Text Card",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cromemco Dazzler",
+   "aliases": [
+    "Dazzler"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VDM-1",
+   "aliases": [
+    "Processor Technology VDM-1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MicroAngelo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tseng Labs ET4000",
+   "aliases": [
+    "ET4000",
+    "Tseng ET4000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QXL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bochs VBE adapter",
+   "aliases": [
+    "Bochs",
+    "bochs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "virtio-gpu",
+   "aliases": [
+    "virtio"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VMware SVGA II",
+   "aliases": [
+    "vmwgfx",
+    "SVGA II",
+    "VMware SVGA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IrisVision",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NeXTdimension",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visualize EG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inmos G364 framebuffer",
+   "aliases": [
+    "Inmos G364"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InfiniteReality",
+   "aliases": [
+    "SGI InfiniteReality"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RealityEngine",
+   "aliases": [
+    "SGI RealityEngine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SGI VPro",
+   "aliases": [
+    "VPro"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IMPACT",
+   "aliases": [
+    "SGI IMPACT",
+    "IMPACT (computer graphics)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xenos",
+   "aliases": [
+    "Xenos (graphics chip)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hollywood",
+   "aliases": [
+    "Hollywood (graphics chip)"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

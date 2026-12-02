@@ -1,0 +1,345 @@
+[
+ {
+  "name": "CustomerVision BizWiki",
+  "a": {
+   "name": "CustomerVision BizWiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CustomerVision BizWiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Huijiwiki",
+  "a": {
+   "name": "Huijiwiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Huijiwiki (Wikipedia Category:Wikis (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wikidata",
+  "a": null,
+  "b": {
+   "name": "Wikidata",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wikisource",
+  "a": null,
+  "b": {
+   "name": "Wikisource",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wikibooks",
+  "a": null,
+  "b": {
+   "name": "Wikibooks",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Logseq",
+  "a": null,
+  "b": {
+   "name": "Logseq",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Miraheze",
+  "a": null,
+  "b": {
+   "name": "Miraheze",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wikidot",
+  "a": null,
+  "b": {
+   "name": "Wikidot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GitBook",
+  "a": null,
+  "b": {
+   "name": "GitBook",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Everything2",
+  "a": null,
+  "b": {
+   "name": "Everything2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Semantic MediaWiki",
+  "a": null,
+  "b": {
+   "name": "Semantic MediaWiki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Semantic MediaWiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sogou Baike",
+  "a": null,
+  "b": {
+   "name": "Sogou Baike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sogou Baike (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Baike.com",
+  "a": null,
+  "b": {
+   "name": "Baike.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Baike.com (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sensei's Library",
+  "a": null,
+  "b": {
+   "name": "Sensei's Library",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sensei's Library (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WikiCalc",
+  "a": null,
+  "b": {
+   "name": "WikiCalc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WikiCalc (Wikipedia Category:Wiki software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Elium",
+  "a": null,
+  "b": {
+   "name": "Elium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elium (Wikipedia Category:Wiki software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mindquarry",
+  "a": null,
+  "b": {
+   "name": "Mindquarry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mindquarry (Wikipedia Category:Wiki software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Traction TeamPage",
+  "a": null,
+  "b": {
+   "name": "Traction TeamPage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Traction TeamPage (Wikipedia Category:Wiki software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Scholarpedia",
+  "a": null,
+  "b": {
+   "name": "Scholarpedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scholarpedia (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Klexikon",
+  "a": null,
+  "b": {
+   "name": "Klexikon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Klexikon (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ganfyd",
+  "a": null,
+  "b": {
+   "name": "Ganfyd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ganfyd (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Appropedia",
+  "a": null,
+  "b": {
+   "name": "Appropedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Appropedia (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Liquipedia",
+  "a": null,
+  "b": {
+   "name": "Liquipedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liquipedia (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Translatewiki.net",
+  "a": null,
+  "b": {
+   "name": "Translatewiki.net",
+   "aliases": [
+    "translatewiki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Translatewiki.net (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lostpedia",
+  "a": null,
+  "b": {
+   "name": "Lostpedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lostpedia (Wikipedia Category:Fan wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Veropedia",
+  "a": null,
+  "b": {
+   "name": "Veropedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Veropedia (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Deletionpedia",
+  "a": null,
+  "b": {
+   "name": "Deletionpedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deletionpedia (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Proteopedia",
+  "a": null,
+  "b": {
+   "name": "Proteopedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Proteopedia (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WikiEducator",
+  "a": null,
+  "b": {
+   "name": "WikiEducator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WikiEducator (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ruwiki",
+  "a": null,
+  "b": {
+   "name": "Ruwiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ruwiki (Wikipedia fork) (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hitchwiki",
+  "a": null,
+  "b": {
+   "name": "Hitchwiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hitchwiki (Wikipedia Category:Wikis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

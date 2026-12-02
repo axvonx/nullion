@@ -1,0 +1,192 @@
+{
+ "sigint-codename": [
+  {
+   "name": "PRISM",
+   "aliases": [
+    "Prism"
+   ],
+   "judge": "off-by-one",
+   "evidence": "PRISM (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "XKeyscore",
+   "aliases": [
+    "XKEYSCORE"
+   ],
+   "judge": "off-by-one",
+   "evidence": "XKeyscore (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Tempora",
+   "aliases": [
+    "TEMPORA"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Tempora (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "EternalBlue",
+   "aliases": [
+    "ETERNALBLUE"
+   ],
+   "judge": "npe",
+   "evidence": "EternalBlue (Wikipedia Category:Computer security exploits (article titles))"
+  },
+  {
+   "name": "Boundless Informant",
+   "aliases": [
+    "BOUNDLESSINFORMANT"
+   ],
+   "judge": "npe",
+   "evidence": "Boundless Informant (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "MUSCULAR",
+   "aliases": [
+    "Muscular"
+   ],
+   "judge": "npe",
+   "evidence": "MUSCULAR (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Optic Nerve",
+   "aliases": [
+    "OPTIC NERVE"
+   ],
+   "judge": "npe",
+   "evidence": "Optic Nerve (GCHQ) (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "FAIRVIEW",
+   "aliases": [
+    "Fairview"
+   ],
+   "judge": "leak",
+   "evidence": "Fairview (surveillance program) (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Karma Police",
+   "aliases": [
+    "KARMA POLICE"
+   ],
+   "judge": "leak",
+   "evidence": "Karma Police (surveillance programme) (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "TURBINE",
+   "aliases": [
+    "Turbine"
+   ],
+   "judge": "leak",
+   "evidence": "TURBINE (US government project) (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "MAINWAY",
+   "aliases": [
+    "Mainway"
+   ],
+   "judge": "race",
+   "evidence": "MAINWAY (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "PINWALE",
+   "aliases": [
+    "Pinwale"
+   ],
+   "judge": "race",
+   "evidence": "Pinwale (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "DoublePulsar",
+   "aliases": [
+    "DOUBLEPULSAR"
+   ],
+   "judge": "race",
+   "evidence": "DoublePulsar (Wikipedia Category:Computer security exploits (article titles))"
+  },
+  {
+   "name": "Squeaky Dolphin",
+   "aliases": [
+    "SQUEAKY DOLPHIN"
+   ],
+   "judge": "race",
+   "evidence": "Squeaky Dolphin (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Sentry Eagle",
+   "aliases": [
+    "SENTRY EAGLE"
+   ],
+   "judge": "race",
+   "evidence": "Sentry Eagle (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Perfect Citizen",
+   "aliases": [
+    "PERFECT CITIZEN"
+   ],
+   "judge": "race",
+   "evidence": "Perfect Citizen (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Mastering the Internet",
+   "aliases": [
+    "MTI"
+   ],
+   "judge": "race",
+   "evidence": "Mastering the Internet (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Nitro Zeus",
+   "aliases": [
+    "NITRO ZEUS"
+   ],
+   "judge": "race",
+   "evidence": "Nitro Zeus (Wikipedia Category:Computer security exploits (article titles))"
+  },
+  {
+   "name": "DROPMIRE",
+   "aliases": [
+    "Dropmire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dropmire (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "RAMPART-A",
+   "aliases": [
+    "Rampart-A",
+    "RAMPART A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RAMPART-A (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Global Telecoms Exploitation",
+   "aliases": [
+    "GTE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Global Telecoms Exploitation (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Operation Eikonal",
+   "aliases": [
+    "EIKONAL",
+    "Eikonal"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Operation Eikonal (Wikipedia Category:Privacy of telecommunications (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "XKeyscore",
+  "EternalBlue",
+  "Optic Nerve"
+ ],
+ "bitflip_candidates": [
+  "DROPMIRE",
+  "RAMPART-A",
+  "Sentry Eagle"
+ ]
+}

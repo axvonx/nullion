@@ -1,0 +1,37 @@
+{
+ "bitflip": {
+  "name": "Xerox PARC Map Viewer",
+  "why": "A real 1993 experiment and one of the first interactive web map servers, which almost nobody would think to type."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests. The famous names (GRASS GIS, PostGIS, Mapnik, OpenLayers) are sincere answers for any GIS-literate player, and the deeper cuts (uDig, Osmosis) have no nameable in-joke reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Karttapullautin",
+    "why": "A real Finnish tool that generates orienteering maps from LiDAR data, and almost nobody outside that niche would think of it."
+   },
+   {
+    "name": "Mapopolis",
+    "why": "A real early-2000s Palm and PocketPC map and navigation app that is now almost entirely forgotten."
+   },
+   {
+    "name": "Map Overlay and Statistical System",
+    "why": "A real 1970s-80s legacy GIS (MOSS) that only GIS historians would recall."
+   }
+  ],
+  "womm": [
+   {
+    "name": "what3words",
+    "kind": "joke",
+    "why": "Players type it to tease the three-word address scheme, which was widely criticized for ambiguity and proprietary lock-in, but most tech readers know it, so it may fail the sincere-answer test."
+   },
+   {
+    "name": "GRASS GIS",
+    "kind": "insider",
+    "why": "Old-school GIS people name it to show they remember the 1980s US Army CERL origins, but it is also a textbook answer."
+   }
+  ]
+ },
+ "womm_dropped": []
+}

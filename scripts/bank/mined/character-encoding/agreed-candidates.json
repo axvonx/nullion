@@ -1,0 +1,3946 @@
+{
+ "character-encoding": [
+  {
+   "name": "ASCII",
+   "aliases": [
+    "nls_ascii",
+    "US-ASCII",
+    "ANSI X3.4",
+    "ansi_x3.4-1968"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UTF-8",
+   "aliases": [
+    "nls_utf8",
+    "utf_8_sig"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Unicode",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ISO 8859-1",
+   "aliases": [
+    "Latin-1",
+    "latin_1",
+    "8859-1",
+    "nls_iso8859-1"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UTF-16",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UTF-16BE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UTF-16LE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UTF-32",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "UTF-32BE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UTF-32LE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UTF-7",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UTF-7-IMAP",
+   "aliases": [
+    "modified UTF-7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UCS-2",
+   "aliases": [
+    "nls_ucs2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ISO 646",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ISO 2022",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EBCDIC",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ISO 8859-2",
+   "aliases": [
+    "Latin-2",
+    "8859-2",
+    "nls_iso8859-2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ISO 8859-3",
+   "aliases": [
+    "Latin-3",
+    "8859-3",
+    "nls_iso8859-3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISO 8859-4",
+   "aliases": [
+    "Latin-4",
+    "8859-4",
+    "nls_iso8859-4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISO 8859-5",
+   "aliases": [
+    "8859-5",
+    "nls_iso8859-5"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ISO 8859-6",
+   "aliases": [
+    "8859-6",
+    "nls_iso8859-6"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISO 8859-7",
+   "aliases": [
+    "8859-7",
+    "nls_iso8859-7"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISO 8859-8",
+   "aliases": [
+    "8859-8"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISO 8859-9",
+   "aliases": [
+    "Latin-5",
+    "8859-9",
+    "nls_iso8859-9"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISO 8859-9E",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 8859-10",
+   "aliases": [
+    "Latin-6",
+    "8859-10",
+    "iso-8859_10-1998"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISO 8859-11",
+   "aliases": [
+    "8859-11",
+    "iso-8859_11-2001"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISO 8859-13",
+   "aliases": [
+    "Latin-7",
+    "8859-13",
+    "nls_iso8859-13"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISO 8859-14",
+   "aliases": [
+    "Latin-8",
+    "8859-14",
+    "nls_iso8859-14",
+    "iso-8859_14-1998"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISO 8859-15",
+   "aliases": [
+    "Latin-9",
+    "8859-15",
+    "nls_iso8859-15"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISO 8859-16",
+   "aliases": [
+    "Latin-10",
+    "8859-16"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows-1250",
+   "aliases": [
+    "cp1250",
+    "MS1250",
+    "nls_cp1250",
+    "ibm-1250_P100-1995",
+    "ibm-5346"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows-1251",
+   "aliases": [
+    "cp1251",
+    "MS1251",
+    "nls_cp1251",
+    "ibm-1251_P100-1995",
+    "ibm-5347"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows-1252",
+   "aliases": [
+    "cp1252",
+    "MS1252",
+    "CP1252",
+    "ibm-1252_P100-2000",
+    "ibm-5348"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows-1253",
+   "aliases": [
+    "cp1253",
+    "MS1253",
+    "ibm-1253_P100-1995",
+    "ibm-5349"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows-1254",
+   "aliases": [
+    "cp1254",
+    "MS1254",
+    "ibm-1254_P100-1995",
+    "ibm-5350"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows-1255",
+   "aliases": [
+    "cp1255",
+    "MS1255",
+    "nls_cp1255",
+    "ibm-1255_P100-1995",
+    "ibm-5351"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows-1256",
+   "aliases": [
+    "cp1256",
+    "MS1256",
+    "ibm-1256_P110-1997",
+    "ibm-5352"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows-1257",
+   "aliases": [
+    "cp1257",
+    "MS1257",
+    "ibm-1257_P100-1995",
+    "ibm-5353"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows-1258",
+   "aliases": [
+    "cp1258",
+    "MS1258",
+    "ibm-1258_P100-1997",
+    "ibm-5354"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows-874",
+   "aliases": [
+    "cp874",
+    "MS874",
+    "windows-874-2000",
+    "nls_cp874"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CP437",
+   "aliases": [
+    "ibm437",
+    "IBM437",
+    "nls_cp437",
+    "ibm-437",
+    "ibm-437_P100-1995"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CP720",
+   "aliases": [
+    "ibm-720",
+    "ibm-720_P100-1997"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP737",
+   "aliases": [
+    "ibm737",
+    "IBM737",
+    "nls_cp737",
+    "ibm-737_P100-1997"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP775",
+   "aliases": [
+    "ibm775",
+    "IBM775",
+    "nls_cp775",
+    "ibm-775_P100-1996"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP850",
+   "aliases": [
+    "ibm850",
+    "IBM850",
+    "nls_cp850",
+    "ibm-850_P100-1995"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CP851",
+   "aliases": [
+    "ibm851",
+    "ibm-851_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP852",
+   "aliases": [
+    "ibm852",
+    "IBM852",
+    "nls_cp852",
+    "ibm-852_P100-1995"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CP855",
+   "aliases": [
+    "ibm855",
+    "IBM855",
+    "nls_cp855",
+    "ibm-855_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP856",
+   "aliases": [
+    "ibm856",
+    "IBM856",
+    "ibm-856_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP857",
+   "aliases": [
+    "ibm857",
+    "IBM857",
+    "nls_cp857",
+    "ibm-857_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP858",
+   "aliases": [
+    "ibm858",
+    "IBM858",
+    "ibm-858_P100-1997"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CP860",
+   "aliases": [
+    "ibm860",
+    "IBM860",
+    "nls_cp860",
+    "ibm-860_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP861",
+   "aliases": [
+    "ibm861",
+    "IBM861",
+    "nls_cp861",
+    "ibm-861_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP862",
+   "aliases": [
+    "ibm862",
+    "IBM862",
+    "nls_cp862",
+    "ibm-862_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP863",
+   "aliases": [
+    "ibm863",
+    "IBM863",
+    "nls_cp863",
+    "ibm-863_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP864",
+   "aliases": [
+    "ibm864",
+    "IBM864",
+    "nls_cp864",
+    "ibm-864_X110-1999"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP865",
+   "aliases": [
+    "ibm865",
+    "IBM865",
+    "nls_cp865",
+    "ibm-865_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP866",
+   "aliases": [
+    "ibm866",
+    "IBM866",
+    "nls_cp866",
+    "ibm-866_P100-1995"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CP868",
+   "aliases": [
+    "ibm868",
+    "IBM868",
+    "ibm-868_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP869",
+   "aliases": [
+    "ibm869",
+    "IBM869",
+    "nls_cp869",
+    "ibm-869_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP770",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP771",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP772",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP773",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP774",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP1006",
+   "aliases": [
+    "IBM1006",
+    "ibm-1006",
+    "ibm-1006_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP1125",
+   "aliases": [
+    "ibm1125",
+    "ibm-1125",
+    "ibm-1125_P100-1997"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 500",
+   "aliases": [
+    "cp500",
+    "ibm500",
+    "IBM500",
+    "ibm-500",
+    "ibm-500_P100-1995"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EBCDIC 1047",
+   "aliases": [
+    "cp1047",
+    "ibm1047",
+    "IBM1047",
+    "CP1047",
+    "ibm-1047_P100-1995"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EBCDIC 1026",
+   "aliases": [
+    "cp1026",
+    "ibm1026",
+    "IBM1026",
+    "CP1026",
+    "ibm-1026_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 273",
+   "aliases": [
+    "cp273",
+    "ibm273",
+    "IBM273",
+    "ebcdic-at-de",
+    "ibm-273_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 277",
+   "aliases": [
+    "ibm277",
+    "IBM277",
+    "ebcdic-dk-no",
+    "ibm-277_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 278",
+   "aliases": [
+    "ibm278",
+    "IBM278",
+    "ebcdic-fi-se",
+    "ibm-278_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 280",
+   "aliases": [
+    "ibm280",
+    "IBM280",
+    "ebcdic-it",
+    "ibm-280_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 284",
+   "aliases": [
+    "ibm284",
+    "IBM284",
+    "ebcdic-es",
+    "ibm-284_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 285",
+   "aliases": [
+    "ibm285",
+    "IBM285",
+    "ebcdic-uk",
+    "ibm-285_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 290",
+   "aliases": [
+    "ibm290",
+    "IBM290",
+    "ibm-290_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 297",
+   "aliases": [
+    "ibm297",
+    "IBM297",
+    "ebcdic-fr",
+    "ibm-297_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 420",
+   "aliases": [
+    "ibm420",
+    "IBM420",
+    "ibm-420_X120-1999"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 424",
+   "aliases": [
+    "cp424",
+    "ibm424",
+    "IBM424",
+    "ibm-424_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 870",
+   "aliases": [
+    "ibm870",
+    "IBM870",
+    "ibm-870_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 871",
+   "aliases": [
+    "ibm871",
+    "IBM871",
+    "ibm-871_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 875",
+   "aliases": [
+    "cp875",
+    "ibm875",
+    "IBM875",
+    "ibm-875_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1140",
+   "aliases": [
+    "cp1140",
+    "ibm1140",
+    "CP1140",
+    "IBM1140",
+    "ibm-1140_P100-1997"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1141",
+   "aliases": [
+    "ibm1141",
+    "IBM1141",
+    "CP1141",
+    "ibm-1141_P100-1997"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1142",
+   "aliases": [
+    "ibm1142",
+    "IBM1142",
+    "CP1142",
+    "ibm-1142_P100-1997"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1143",
+   "aliases": [
+    "ibm1143",
+    "IBM1143",
+    "CP1143",
+    "ibm-1143_P100-1997"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1144",
+   "aliases": [
+    "ibm1144",
+    "IBM1144",
+    "CP1144",
+    "ibm-1144_P100-1997"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1145",
+   "aliases": [
+    "ibm1145",
+    "IBM1145",
+    "CP1145",
+    "ibm-1145_P100-1997"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1146",
+   "aliases": [
+    "ibm1146",
+    "IBM1146",
+    "CP1146",
+    "ibm-1146_P100-1997"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1147",
+   "aliases": [
+    "ibm1147",
+    "IBM1147",
+    "CP1147",
+    "ibm-1147_P100-1997"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1148",
+   "aliases": [
+    "ibm1148",
+    "IBM1148",
+    "CP1148",
+    "ibm-1148_P100-1997"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1149",
+   "aliases": [
+    "ibm1149",
+    "IBM1149",
+    "CP1149",
+    "ibm-1149_P100-1997"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 838",
+   "aliases": [
+    "ibm838",
+    "IBM838",
+    "IBM 838",
+    "ibm-838_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 918",
+   "aliases": [
+    "ibm918",
+    "IBM918",
+    "IBM 918",
+    "ibm-918_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1025",
+   "aliases": [
+    "ibm1025",
+    "IBM1025",
+    "IBM 1025",
+    "ibm-1025_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1097",
+   "aliases": [
+    "ibm1097",
+    "IBM1097",
+    "IBM 1097",
+    "ibm-1097_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1112",
+   "aliases": [
+    "ibm1112",
+    "IBM1112",
+    "IBM 1112",
+    "ibm-1112_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1122",
+   "aliases": [
+    "ibm1122",
+    "IBM1122",
+    "IBM 1122",
+    "ibm-1122_P100-1999"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC 1123",
+   "aliases": [
+    "ibm1123",
+    "IBM1123",
+    "IBM 1123",
+    "ibm-1123_P100-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC-CA-FR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC-PT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC-IS-FRISS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC-ES-S",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC-AT-DE-A",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC-DK-NO-A",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC-ES-A",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC-FI-SE-A",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBCDIC-XML-US",
+   "aliases": [
+    "EBCDIC-US",
+    "ebcdic-us"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "POSIX-BC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI8-R",
+   "aliases": [
+    "nls_koi8-r"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "KOI8-U",
+   "aliases": [
+    "nls_koi8-u"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "KOI8-RU",
+   "aliases": [
+    "nls_koi8-ru"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI8-T",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI8-F",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KZ-1048",
+   "aliases": [
+    "RK1048",
+    "rk1048",
+    "STRK1048-2002"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PT154",
+   "aliases": [
+    "ptcp154",
+    "PTCP154"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECMA-Cyrillic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INIS-Cyrillic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INIS-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GOST 19768-74",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Georgian-Academy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Georgian-PS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ArmSCII-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TSCII",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VISCII",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TCVN5712-1",
+   "aliases": [
+    "TCVN3",
+    "TCVN 5712",
+    "TCVN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISIRI 3342",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TIS-620",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP Roman-8",
+   "aliases": [
+    "Roman-8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP Roman-9",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP Greek-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP Thai-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP Turkish-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEC MCS",
+   "aliases": [
+    "DEC Multinational"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NeXTSTEP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Palm OS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Adobe Standard Encoding",
+   "aliases": [
+    "adobeStdenc",
+    "StandardEncoding"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Roman",
+   "aliases": [
+    "mac_roman",
+    "mac-roman",
+    "MacRoman",
+    "macintosh",
+    "macRoman",
+    "macROMnn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mac OS Cyrillic",
+   "aliases": [
+    "mac_cyrillic",
+    "mac-cyrillic",
+    "MacCyrillic",
+    "macCyrillic",
+    "cp10007"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mac OS Central European",
+   "aliases": [
+    "mac_latin2",
+    "mac-centeuro",
+    "mac-centraleurope",
+    "MacCentralEurope",
+    "macCentEuro"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Croatian",
+   "aliases": [
+    "mac_croatian",
+    "mac-croatian",
+    "MacCroatian",
+    "macCroatian"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Greek",
+   "aliases": [
+    "mac_greek",
+    "mac-greek",
+    "MacGreek",
+    "macGreek"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Icelandic",
+   "aliases": [
+    "mac_iceland",
+    "mac-iceland",
+    "MacIceland",
+    "mac-is",
+    "macIceland"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Romanian",
+   "aliases": [
+    "mac_romanian",
+    "mac-romanian",
+    "MacRomania",
+    "macRUMnn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Turkish",
+   "aliases": [
+    "mac_turkish",
+    "mac-turkish",
+    "MacTurkish",
+    "macTurkish"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Arabic",
+   "aliases": [
+    "mac_arabic",
+    "MacArabic",
+    "macArabic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Farsi",
+   "aliases": [
+    "mac_farsi",
+    "macFarsi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Hebrew",
+   "aliases": [
+    "MacHebrew",
+    "macHebrew"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Thai",
+   "aliases": [
+    "MacThai",
+    "macThai"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Ukrainian",
+   "aliases": [
+    "MacUkraine",
+    "macUkraine",
+    "mac-uk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Celtic",
+   "aliases": [
+    "mac-celtic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Gaelic",
+   "aliases": [
+    "mac-gaelic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Inuit",
+   "aliases": [
+    "mac-inuit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Sami",
+   "aliases": [
+    "mac-sami",
+    "macSami"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Japanese",
+   "aliases": [
+    "macJapanese"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Korean",
+   "aliases": [
+    "macKorean"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Simplified Chinese",
+   "aliases": [
+    "macChinsimp",
+    "Mac OS Chinese Simplified"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Traditional Chinese",
+   "aliases": [
+    "macChintrad",
+    "Mac OS Chinese Traditional"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shift JIS",
+   "aliases": [
+    "SJIS",
+    "sjis",
+    "PCK"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Shift JIS-2004",
+   "aliases": [
+    "Shift JIS X 0213",
+    "shift_jisx0213",
+    "SHIFT_JISX0213",
+    "sjis0213",
+    "sjis2004"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP932",
+   "aliases": [
+    "Windows-31J",
+    "MS932",
+    "ibm-943",
+    "nls_cp932",
+    "Windows-932",
+    "IBM-943"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EUC-JP",
+   "aliases": [
+    "nls_euc-jp"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EUC-JP-MS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EUC-JISX0213",
+   "aliases": [
+    "euc_jis_2004",
+    "euc2004"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EUC-KR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EUC-CN",
+   "aliases": [
+    "GB 2312",
+    "gb2312"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EUC-TW",
+   "aliases": [
+    "euc-tw-2014"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GBK",
+   "aliases": [
+    "Windows-936",
+    "cp936",
+    "MS936",
+    "nls_cp936",
+    "windows-936-2000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GB 12345",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Big5",
+   "aliases": [
+    "big5-eten"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Big5-HKSCS",
+   "aliases": [
+    "HKSCS",
+    "HKSCS2001",
+    "HKSCS2008"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows-950",
+   "aliases": [
+    "cp950",
+    "MS950",
+    "windows-950-2000",
+    "nls_cp950"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UHC",
+   "aliases": [
+    "Windows-949",
+    "cp949",
+    "MS949",
+    "windows-949-2000",
+    "nls_cp949",
+    "Unified Hangul Code"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Johab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KS C 5601",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ISO-2022-JP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ISO-2022-JP-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-2022-JP-2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-2022-JP-3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-2022-JP-2004",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-2022-JP-EXT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-2022-KR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ISO-2022-CN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-2022-CN-EXT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HZ",
+   "aliases": [
+    "HZ-GB-2312",
+    "hz-gb-2312"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JIS X 0201",
+   "aliases": [
+    "jis0201"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "JIS X 0208",
+   "aliases": [
+    "jis0208"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "JIS X 0212",
+   "aliases": [
+    "jis0212",
+    "jisx-212"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JIS X 0213",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CNS 11643",
+   "aliases": [
+    "cns-11643-1992"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-IR-165",
+   "aliases": [
+    "ir-165"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-IR-197",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-IR-209",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM-930",
+   "aliases": [
+    "ibm-930_P120-1999"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM-933",
+   "aliases": [
+    "ibm-933_P110-1995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM-935",
+   "aliases": [
+    "ibm-935_P110-1999"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM-937",
+   "aliases": [
+    "ibm-937_P110-1999"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM-939",
+   "aliases": [
+    "ibm-939_P120-1999"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Punycode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Base64",
+   "aliases": [
+    "base64_codec"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Quoted-Printable",
+   "aliases": [
+    "quopri_codec",
+    "quopri"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "UUencode",
+   "aliases": [
+    "uu_codec"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BRF",
+   "aliases": [
+    "Braille Ready Format"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GSM 03.38",
+   "aliases": [
+    "gsm-03.38-2009",
+    "GSM 7-bit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "T.61",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 6937",
+   "aliases": [
+    "iso_6937-2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 5427",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 5427 Extension",
+   "aliases": [
+    "iso_5427-ext",
+    "ISO 5427 Extended"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 5428",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 2033",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 10367 Box",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 11548-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASMO 449",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ANSI X3.110",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSN 369103",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CWI",
+   "aliases": [
+    "CWI-2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Greek-CCITT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Greek7",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Greek7-Old",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IEC P27-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Latin-Greek",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Latin-Greek-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MIK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NATS-DANO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NATS-SEFI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAMI-WS2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASCII",
+   "aliases": [
+    "US-ASCII",
+    "ANSI X3.4"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Unicode",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UTF-8",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UTF-16",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UTF-32",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "UTF-7",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UTF-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UTF-EBCDIC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CESU-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Universal Coded Character Set",
+   "aliases": [
+    "UCS",
+    "ISO 10646"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Standard Compression Scheme for Unicode",
+   "aliases": [
+    "SCSU"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Binary Ordered Compression for Unicode",
+   "aliases": [
+    "BOCU-1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GB 18030",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GB 2312",
+   "aliases": [
+    "EUC-CN"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GB 12345",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GBK",
+   "aliases": [
+    "GBK (character encoding)",
+    "Code page 936 (Microsoft Windows)",
+    "CP936",
+    "Code page 936"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Big5",
+   "aliases": [
+    "Code page 950",
+    "CP950"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CNS 11643",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HZ",
+   "aliases": [
+    "HZ (character encoding)",
+    "HZ-GB-2312"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hong Kong Supplementary Character Set",
+   "aliases": [
+    "HKSCS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISO-IR-165",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chinese Character Code for Information Interchange",
+   "aliases": [
+    "CCCII"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JIS X 0208",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JIS encoding",
+   "aliases": [
+    "ISO-2022-JP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Code page 932 (IBM)",
+   "aliases": [
+    "IBM CP932",
+    "IBM code page 932"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 942",
+   "aliases": [
+    "CP942"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 949 (IBM)",
+   "aliases": [
+    "IBM CP949",
+    "Code page 949",
+    "CP949",
+    "Unified Hangul Code"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 951",
+   "aliases": [
+    "CP951"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Extended Unix Code",
+   "aliases": [
+    "EUC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TRON",
+   "aliases": [
+    "TRON (encoding)",
+    "TRON Code",
+    "TRON code"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO/IEC 2022",
+   "aliases": [
+    "ISO 2022"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISO/IEC 646",
+   "aliases": [
+    "ISO 646",
+    "T.50"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ISO/IEC 8859-1",
+   "aliases": [
+    "ISO 8859-1",
+    "Latin-1",
+    "ISO-8859-1"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ISO-IR-111",
+   "aliases": [
+    "ECMA-Cyrillic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-IR-153",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-IR-169",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-IR-68",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 2033",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 5426",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 5427",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 5428",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 6438",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "T.51/ISO/IEC 6937",
+   "aliases": [
+    "ISO 6937",
+    "T.51"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ITU T.61",
+   "aliases": [
+    "T.61"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IEC-P27-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DIN 66003",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DIN 66303",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELOT 927",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SI 960",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISIRI 9147",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LST 1564",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LST 1590-4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASMO 449",
+   "aliases": [
+    "ISO 9036"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBU Latin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CWI-2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MIK (character set)",
+   "aliases": [
+    "MIK"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ABICOMP character set",
+   "aliases": [
+    "ABICOMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BraSCII",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ANSEL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MARC-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INIS character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INIS-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GOST 10859",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI-7",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI8-R",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "KOI8-U",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "KOI8-RU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI8-B",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI8-F",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI8-O",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI8-T",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DKOI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VISCII",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VSCII",
+   "aliases": [
+    "TCVN 5712"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VNI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vietnamese Quoted-Readable",
+   "aliases": [
+    "VIQR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Indian Script Code for Information Interchange",
+   "aliases": [
+    "ISCII"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CS Indic character set",
+   "aliases": [
+    "CS Indic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSX Indic character set",
+   "aliases": [
+    "CSX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSX+ Indic character set",
+   "aliases": [
+    "CSX+"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tamil Script Code for Information Interchange",
+   "aliases": [
+    "TSCII"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tamil All Character Encoding",
+   "aliases": [
+    "TACE16"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ArmSCII",
+   "aliases": [
+    "ArmSCII-8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YUSCII",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 437",
+   "aliases": [
+    "CP437",
+    "IBM437"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Code page 904",
+   "aliases": [
+    "CP904"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1020",
+   "aliases": [
+    "CP1020"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1021",
+   "aliases": [
+    "CP1021"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1023",
+   "aliases": [
+    "CP1023"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1040",
+   "aliases": [
+    "CP1040"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1043",
+   "aliases": [
+    "CP1043"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1046",
+   "aliases": [
+    "CP1046"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1101",
+   "aliases": [
+    "CP1101"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1102",
+   "aliases": [
+    "CP1102"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1103",
+   "aliases": [
+    "CP1103"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1104",
+   "aliases": [
+    "CP1104"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1105",
+   "aliases": [
+    "CP1105"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1106",
+   "aliases": [
+    "CP1106"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1107",
+   "aliases": [
+    "CP1107"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1115",
+   "aliases": [
+    "CP1115"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1127",
+   "aliases": [
+    "CP1127"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1287",
+   "aliases": [
+    "CP1287"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1288",
+   "aliases": [
+    "CP1288"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEC Hebrew",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEC RADIX 50",
+   "aliases": [
+    "Radix-50",
+    "RAD50"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEC Special Graphics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEC Technical Character Set",
+   "aliases": [
+    "DEC TCS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multinational Character Set",
+   "aliases": [
+    "DEC MCS",
+    "DEC Multinational"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "National Replacement Character Set",
+   "aliases": [
+    "NRCS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DG International",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP Roman",
+   "aliases": [
+    "HP Roman-8",
+    "Roman-8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fieldata",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FOCAL character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CDC display code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BCD (character encoding)",
+   "aliases": [
+    "BCD",
+    "BCDIC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Baudot code",
+   "aliases": [
+    "Baudot",
+    "Murray code",
+    "ITA2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CCIR 476",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Morse code",
+   "aliases": [
+    "Morse",
+    "Russian Morse code"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Varicode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GSM 03.38",
+   "aliases": [
+    "GSM 7-bit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wang International Standard Code for Information Interchange",
+   "aliases": [
+    "WISCII"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xerox Character Code Standard",
+   "aliases": [
+    "XCCS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lotus International Character Set",
+   "aliases": [
+    "LICS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lotus Multi-Byte Character Set",
+   "aliases": [
+    "LMBCS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ventura International",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bitstream International Character Set",
+   "aliases": [
+    "BICS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GEM character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atari ST character set",
+   "aliases": [
+    "Atari ST"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATASCII",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PETSCII",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple II character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MouseText",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amstrad CPC character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amstrad CP/M Plus character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSX character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sinclair QL character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp MZ character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRS-80 character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compucolor II character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZX Spectrum character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZX80 character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZX81 character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RISC OS character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NeXT character set",
+   "aliases": [
+    "NeXTSTEP encoding"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stanford/ITS character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stanford Extended ASCII",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Roman",
+   "aliases": [
+    "MacRoman"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mac OS Armenian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Barents Cyrillic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Celtic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Central European encoding",
+   "aliases": [
+    "Mac OS Central European",
+    "MacCE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Croatian encoding",
+   "aliases": [
+    "Mac OS Croatian"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Cyrillic encoding",
+   "aliases": [
+    "Mac OS Cyrillic",
+    "MacCyrillic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mac OS Devanagari encoding",
+   "aliases": [
+    "Mac OS Devanagari"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Gaelic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Georgian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Greek encoding",
+   "aliases": [
+    "Mac OS Greek"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Gujarati",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Gurmukhi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Hebrew",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Icelandic encoding",
+   "aliases": [
+    "Mac OS Icelandic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Inuit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Keyboard encoding",
+   "aliases": [
+    "Mac OS Keyboard"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Maltese/Esperanto encoding",
+   "aliases": [
+    "Mac OS Maltese/Esperanto"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Ogham",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Romanian encoding",
+   "aliases": [
+    "Mac OS Romanian"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Sámi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Turkic Cyrillic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Turkish encoding",
+   "aliases": [
+    "Mac OS Turkish"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Ukrainian encoding",
+   "aliases": [
+    "Mac OS Ukrainian"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MacArabic encoding",
+   "aliases": [
+    "MacArabic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macintosh Font X encoding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macintosh Latin encoding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PostScript Latin 1 Encoding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PostScript Standard Encoding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARIB STD B24 character set",
+   "aliases": [
+    "ARIB STD-B24"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Teletext character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Videotex character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Braille ASCII",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computer Braille Code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Punycode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Percent-encoding",
+   "aliases": [
+    "URL encoding"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Base64",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Base32",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ascii85",
+   "aliases": [
+    "Base85"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BinHex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Uuencoding",
+   "aliases": [
+    "UUencode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Xxencoding",
+   "aliases": [
+    "XXencode"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YEnc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ASCII",
+   "aliases": [
+    "US-ASCII",
+    "ANSI X3.4"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UTF-8",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UTF-16",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UTF-32",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Unicode",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UTF-7",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UTF-EBCDIC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CESU-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Universal Coded Character Set",
+   "aliases": [
+    "UCS",
+    "ISO 10646"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ISO 8859-1",
+   "aliases": [
+    "Latin-1",
+    "ISO/IEC 8859-1"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ISO 8859",
+   "aliases": [
+    "ISO/IEC 8859"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ISO 646",
+   "aliases": [
+    "ISO/IEC 646",
+    "T.50"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ISO/IEC 2022",
+   "aliases": [
+    "ISO 2022"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Extended ASCII",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Base64",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Quoted-Printable",
+   "aliases": [
+    "quoted-printable encoding"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ascii85",
+   "aliases": [
+    "ascii85 encoding",
+    "Base85"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Morse code",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "American Morse code",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wabun code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Russian Morse code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Baudot code",
+   "aliases": [
+    "Baudot",
+    "Murray code",
+    "ITA2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CCIR 476",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fieldata",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BCD (character encoding)",
+   "aliases": [
+    "BCDIC",
+    "Binary-coded decimal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DEC RADIX 50",
+   "aliases": [
+    "Radix-50"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CDC display code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Varicode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PETSCII",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ATASCII",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atari ST character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple II character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amstrad CPC character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amstrad CP/M Plus character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZX Spectrum character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZX80 character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZX81 character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRS-80 character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSX character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp MZ character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sinclair QL character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compucolor II character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RISC OS character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GEM character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NeXT character set",
+   "aliases": [
+    "NeXTSTEP encoding"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP Roman",
+   "aliases": [
+    "HP Roman-8",
+    "Roman-8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multinational Character Set",
+   "aliases": [
+    "DEC MCS",
+    "DEC Multinational"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "National Replacement Character Set",
+   "aliases": [
+    "NRCS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEC Hebrew",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEC Special Graphics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEC Technical Character Set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VT100 encoding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FOCAL character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stanford Extended ASCII",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stanford/ITS character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xerox Character Code Standard",
+   "aliases": [
+    "XCCS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lotus International Character Set",
+   "aliases": [
+    "LICS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lotus Multi-Byte Character Set",
+   "aliases": [
+    "LMBCS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Roman",
+   "aliases": [
+    "MacRoman",
+    "Macintosh Latin encoding"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mac OS Armenian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Barents Cyrillic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Celtic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Central European encoding",
+   "aliases": [
+    "MacCentralEurope",
+    "Mac OS Central European"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mac OS Croatian encoding",
+   "aliases": [
+    "MacCroatian",
+    "Mac OS Croatian"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Cyrillic",
+   "aliases": [
+    "Mac OS Cyrillic encoding",
+    "MacCyrillic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mac OS Gaelic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Georgian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Greek encoding",
+   "aliases": [
+    "MacGreek",
+    "Mac OS Greek"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Gujarati",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Gurmukhi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Hebrew",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Icelandic encoding",
+   "aliases": [
+    "MacIceland",
+    "Mac OS Icelandic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Inuit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Maltese/Esperanto encoding",
+   "aliases": [
+    "Mac OS Maltese/Esperanto"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Ogham",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Romanian encoding",
+   "aliases": [
+    "MacRomania",
+    "Mac OS Romanian"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Sámi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Turkic Cyrillic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Turkish encoding",
+   "aliases": [
+    "MacTurkish",
+    "Mac OS Turkish"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Ukrainian encoding",
+   "aliases": [
+    "Mac OS Ukrainian"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MacArabic encoding",
+   "aliases": [
+    "MacArabic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macintosh Font X encoding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI8-R",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "KOI8-U",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KOI8-RU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI8-B",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI8-F",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI8-O",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI8-T",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI-7",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KOI-8",
+   "aliases": [
+    "KOI character encodings"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DKOI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GOST 10859",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MIK (character set)",
+   "aliases": [
+    "MIK"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VISCII",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VNI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VSCII",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vietnamese Quoted-Readable",
+   "aliases": [
+    "VIQR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YUSCII",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ArmSCII",
+   "aliases": [
+    "ArmSCII-8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ABICOMP character set",
+   "aliases": [
+    "ABICOMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BraSCII",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ANSEL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MARC-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASMO 449",
+   "aliases": [
+    "ISO 9036"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELOT 927",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBU Latin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INIS character set",
+   "aliases": [
+    "INIS-8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DIN 66003",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DIN 66303",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SI 960",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LST 1564",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LST 1590-4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 2033",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 5426",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 5427",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 5428",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO/IEC 10367",
+   "aliases": [
+    "ISO 10367"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-IR-111",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-IR-153",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-IR-169",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO-IR-68",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ITU T.61",
+   "aliases": [
+    "T.61"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "T.51/ISO/IEC 6937",
+   "aliases": [
+    "ISO 6937",
+    "T.51"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Teletext character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Videotex character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GSM 03.38",
+   "aliases": [
+    "GSM 7-bit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PostScript Latin 1 Encoding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PostScript Standard Encoding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cork encoding",
+   "aliases": [
+    "T1 encoding"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shift JIS",
+   "aliases": [
+    "SJIS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Code page 932 (Microsoft Windows)",
+   "aliases": [
+    "CP932",
+    "Windows-31J"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Code page 932 (IBM)",
+   "aliases": [
+    "IBM-932"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 942",
+   "aliases": [
+    "CP942",
+    "IBM-942"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 949 (IBM)",
+   "aliases": [
+    "IBM-949"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 951",
+   "aliases": [
+    "CP951"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Extended Unix Code",
+   "aliases": [
+    "EUC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GB 2312",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JIS X 0201",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JIS X 0208",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JIS X 0211",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JIS X 0212",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JIS X 0213",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JIS encoding",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ARIB STD B24 character set",
+   "aliases": [
+    "ARIB STD-B24"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chinese Character Code for Information Interchange",
+   "aliases": [
+    "CCCII"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chinese telegraph code",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TRON (encoding)",
+   "aliases": [
+    "TRON code"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Indian Script Code for Information Interchange",
+   "aliases": [
+    "ISCII"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Perso-Arabic Script Code for Information Interchange",
+   "aliases": [
+    "PASCII"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tamil All Character Encoding",
+   "aliases": [
+    "TACE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tamil Script Code for Information Interchange",
+   "aliases": [
+    "TSCII"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CS Indic character set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSX Indic character set",
+   "aliases": [
+    "CSX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSX+ Indic character set",
+   "aliases": [
+    "CSX+"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CWI-2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bitstream International Character Set",
+   "aliases": [
+    "BICS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1020",
+   "aliases": [
+    "CP1020"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1021",
+   "aliases": [
+    "CP1021"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1023",
+   "aliases": [
+    "CP1023"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1040",
+   "aliases": [
+    "CP1040"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1043",
+   "aliases": [
+    "CP1043"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1046",
+   "aliases": [
+    "CP1046"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1101",
+   "aliases": [
+    "CP1101"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1102",
+   "aliases": [
+    "CP1102"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1103",
+   "aliases": [
+    "CP1103"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1104",
+   "aliases": [
+    "CP1104"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1105",
+   "aliases": [
+    "CP1105"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1106",
+   "aliases": [
+    "CP1106"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1107",
+   "aliases": [
+    "CP1107"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1115",
+   "aliases": [
+    "CP1115"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1127",
+   "aliases": [
+    "CP1127"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1287",
+   "aliases": [
+    "CP1287"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 1288",
+   "aliases": [
+    "CP1288"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code page 904",
+   "aliases": [
+    "CP904"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

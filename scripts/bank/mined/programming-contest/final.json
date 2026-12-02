@@ -1,0 +1,253 @@
+{
+ "programming-contest": [
+  {
+   "name": "Advent of Code",
+   "aliases": [
+    "AoC"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CodeChef",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Codeforces",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Codewars",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CodinGame",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Code Jam",
+   "aliases": [
+    "Code Jam"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Halite AI Programming Competition",
+   "aliases": [
+    "Halite"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hash Code",
+   "aliases": [
+    "Google Hash Code"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HackerEarth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HackerRank",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ICFP Programming Contest",
+   "aliases": [
+    "ICFP Contest"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IEEEXtreme",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IEEEmadC",
+   "aliases": [
+    "IEEE Madness Challenge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Collegiate Programming Contest",
+   "aliases": [
+    "ICPC",
+    "ACM ICPC",
+    "ACM International Collegiate Programming Contest"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "International Obfuscated C Code Contest",
+   "aliases": [
+    "IOCCC"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "International Olympiad in Informatics",
+   "aliases": [
+    "IOI"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Kaggle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LeetCode",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Meta Hacker Cup",
+   "aliases": [
+    "Facebook Hacker Cup",
+    "Hacker Cup"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Multi-Agent Programming Contest",
+   "aliases": [
+    "MAPC"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Obfuscated Perl Contest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PC²",
+   "aliases": [
+    "PC^2",
+    "PC2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Project Euler",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Russian AI Cup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPOJ",
+   "aliases": [
+    "Sphere Online Judge"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TechGig",
+   "aliases": [
+    "TechGig.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Topcoder",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Topcoder Open",
+   "aliases": [
+    "TCO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UVa Online Judge",
+   "aliases": [
+    "UVa",
+    "Valladolid Online Judge"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Underhanded C Contest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zero Robotics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Core War",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Java 4K Game Programming Contest",
+   "aliases": [
+    "Java4K"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Google Code Jam",
+    "b": "Hash Code",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ICFP Programming Contest",
+    "b": "Multi-Agent Programming Contest",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SPOJ",
+    "b": "UVa Online Judge",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Topcoder",
+    "b": "Topcoder Open",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "programming-contest": [
+   "programming contest",
+   "online judge",
+   "competitive programming",
+   "programming competition"
+  ]
+ }
+}

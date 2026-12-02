@@ -1,0 +1,376 @@
+[
+ {
+  "name": "Charles Leonard Hamblin",
+  "a": {
+   "name": "Charles Leonard Hamblin",
+   "aliases": [
+    "Charles Hamblin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Charles Leonard Hamblin (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chris Lattner",
+  "a": {
+   "name": "Chris Lattner",
+   "aliases": [
+    "Christopher Lattner"
+   ],
+   "judge": "leak",
+   "evidence": "Chris Lattner (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Harold V. McIntosh",
+  "a": {
+   "name": "Harold V. McIntosh",
+   "aliases": [
+    "Harold McIntosh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Harold V. McIntosh (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hermann Bottenbruch",
+  "a": {
+   "name": "Hermann Bottenbruch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hermann Bottenbruch (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "John Amsden Starkweather",
+  "a": {
+   "name": "John Amsden Starkweather",
+   "aliases": [
+    "John Starkweather"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John Amsden Starkweather (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mike Woodger",
+  "a": {
+   "name": "Mike Woodger",
+   "aliases": [
+    "Michael Woodger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mike Woodger (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "John Hughes",
+  "a": {
+   "name": "John Hughes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "John Hughes (computer scientist) (Wikipedia Category:Programming language researchers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "John C. Reynolds",
+  "a": {
+   "name": "John C. Reynolds",
+   "aliases": [
+    "John Reynolds"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John C. Reynolds (Wikipedia Category:Programming language researchers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Matthias Felleisen",
+  "a": {
+   "name": "Matthias Felleisen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Matthias Felleisen (Wikipedia Category:Programming language researchers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Why the lucky stiff",
+  "a": {
+   "name": "Why the lucky stiff",
+   "aliases": [
+    "_why"
+   ],
+   "judge": "leak",
+   "evidence": "Why the lucky stiff (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Max Mathews",
+  "a": {
+   "name": "Max Mathews",
+   "aliases": [
+    "Max V. Mathews"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Max Mathews (Wikipedia Category:Scientists at Bell Labs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "John M. Scholes",
+  "a": null,
+  "b": {
+   "name": "John M. Scholes",
+   "aliases": [
+    "John Scholes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John M. Scholes (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kathleen Booth",
+  "a": null,
+  "b": {
+   "name": "Kathleen Booth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kathleen Booth (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Conor McBride",
+  "a": null,
+  "b": {
+   "name": "Conor McBride",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Conor McBride (Wikipedia Category:Programming language researchers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Brendan Eich",
+  "a": null,
+  "b": {
+   "name": "Brendan Eich",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Brendan Eich (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tom Duff",
+  "a": null,
+  "b": {
+   "name": "Tom Duff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tom Duff (Wikipedia Category:Scientists at Bell Labs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gregor Kiczales",
+  "a": null,
+  "b": {
+   "name": "Gregor Kiczales",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gregor Kiczales (Wikipedia Category:Programming language researchers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Butler Lampson",
+  "a": {
+   "name": "Butler Lampson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Butler Lampson (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Charles Geschke",
+  "a": {
+   "name": "Charles Geschke",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Charles Geschke (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Pat Hanrahan",
+  "a": {
+   "name": "Pat Hanrahan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pat Hanrahan (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Alan Edelman",
+  "a": {
+   "name": "Alan Edelman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alan Edelman (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Charles E. Leiserson",
+  "a": {
+   "name": "Charles E. Leiserson",
+   "aliases": [
+    "Charles Leiserson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Charles E. Leiserson (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Katherine Yelick",
+  "a": {
+   "name": "Katherine Yelick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Katherine Yelick (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Guy Blelloch",
+  "a": {
+   "name": "Guy Blelloch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Guy Blelloch (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Robert L. Cook",
+  "a": null,
+  "b": {
+   "name": "Robert L. Cook",
+   "aliases": [
+    "Rob Cook"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Robert L. Cook (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Donald Knuth",
+  "a": null,
+  "b": {
+   "name": "Donald Knuth",
+   "aliases": [
+    "Don Knuth"
+   ],
+   "judge": "npe",
+   "evidence": "Donald Knuth (Wikipedia Category:Programming language design (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Edsger W. Dijkstra",
+  "a": null,
+  "b": {
+   "name": "Edsger W. Dijkstra",
+   "aliases": [
+    "Edsger Dijkstra",
+    "Dijkstra"
+   ],
+   "judge": "leak",
+   "evidence": "Edsger W. Dijkstra (Wikipedia Category:Programming language design (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "John Amsden Starkweather",
+  "a": null,
+  "b": {
+   "name": "John Amsden Starkweather",
+   "aliases": [
+    "John Starkweather"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John Amsden Starkweather (Wikipedia Category:Programming language design (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "John M. Scholes",
+  "a": null,
+  "b": {
+   "name": "John M. Scholes",
+   "aliases": [
+    "John Scholes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John M. Scholes (Wikipedia Category:Programming language design (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Joseph Henry Wegstein",
+  "a": null,
+  "b": {
+   "name": "Joseph Henry Wegstein",
+   "aliases": [
+    "Joseph Wegstein"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Joseph Henry Wegstein (Wikipedia Category:Programming language design (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Klaus Samelson",
+  "a": null,
+  "b": {
+   "name": "Klaus Samelson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Klaus Samelson (Wikipedia Category:Programming language design (article titles))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

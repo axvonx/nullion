@@ -1,0 +1,127 @@
+# Head-recall probe: sigint-codename (Name a leaked NSA or GCHQ program codename)
+
+Head (31 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 58% playable, bar 75%. All depths: 39 of 104 real probe answers are playable (38%); 37 only in the Inbox; 28 new ones added to the Inbox; 2 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- ANT catalog hardware and implants: NIGHTSTAND, GUMFISH, CAPTIVATEDAUDIENCE, HOWLERMONKEY, IRATEMONK, SOUFFLETROUGH, JETPLOW, FEEDTROUGH, LOUDAUTO, SURLYSPAWN, TOTEGHOSTLY, WATERWITCH, GODSURGE
+- Shadow Brokers leaked tools: EternalRomance, EternalChampion, EternalSynergy, DANDERSPRITZ, ODDJOB, ErraticGopher, EsteemAudit, ExplodingCan, EXTRABACON, EducatedScholar, EclipsedWing, EnglishmanDentist, EPICBANANA, EGREGIOUSBLUNDER, ZIPPYBEER
+- analysis and query systems: NUCLEON, ANCHORY, MUTANT BROTH, BLACK HOLE, TUTELAGE
+- bulk collection programs: SHELLTRUMPET, WINDSTOP, LIFESAVER, INCENSER
+- crypto-breaking programs: Edgehill, Cheesy Name, Flying Pig, SIGINT Enabling Project, Sentry Raven
+- exploitation and implant systems: TURMOIL, UNITEDRAKE, SECONDDATE, QUANTUMTHEORY, VALIDATOR, EGOTISTICALGIRAFFE, QUANTUMCOOKIE
+- mobile and location tracking: Co-Traveler, HAPPYFOOT, DREAMY SMURF, AURORAGOLD, GOPHERSET, TRACKER SMURF, FASCIA
+- online operations and network exploitation: Hacienda, HAMMERSTEIN, Angry Pirate, Ambassadors Reception, Gestator, Predators Face
+- upstream cable and partner access: SILVERZEPHYR, SPINNERET, MOONLIGHTPATH, GHOSTMACHINE
+- warrantless-era and legacy programs: RAGTIME-P
+
+## Inbox only (rejected in play until promoted)
+- SHELLTRUMPET
+- WINDSTOP
+- SILVERZEPHYR
+- NUCLEON
+- ANCHORY
+- MUTANT BROTH
+- TURMOIL
+- UNITEDRAKE
+- SECONDDATE
+- QUANTUMTHEORY
+- VALIDATOR
+- NIGHTSTAND
+- GUMFISH
+- CAPTIVATEDAUDIENCE
+- HOWLERMONKEY
+- IRATEMONK
+- SOUFFLETROUGH
+- JETPLOW
+- EternalRomance
+- EternalChampion
+- EternalSynergy
+- DANDERSPRITZ
+- ODDJOB
+- ErraticGopher
+- EsteemAudit
+- ExplodingCan
+- Edgehill
+- Cheesy Name
+- Flying Pig
+- Co-Traveler
+- HAPPYFOOT
+- DREAMY SMURF
+- AURORAGOLD
+- Hacienda
+- HAMMERSTEIN
+- Angry Pirate
+- Ambassadors Reception
+
+## Judged
+- LIFESAVER (×1): **to the Inbox** as LIFESAVER (heisenbug): NSA hard-drive imaging implant listed in leaked TAO/ANT material.
+- INCENSER (×1): **to the Inbox** as INCENSER (heisenbug): GCHQ/NSA cable-tapping program (Vodafone/Cable & Wireless), leaked by Snowden.
+- SPINNERET (×1): **to the Inbox** as SPINNERET (heisenbug): NSA cellular/base-station collection tool leaked by Snowden.
+- MOONLIGHTPATH (×1): **to the Inbox** as MOONLIGHTPATH (heisenbug): NSA cellular/base-station collection tool, paired with SPINNERET in leaked documents.
+- GHOSTMACHINE (×1): **to the Inbox** as GHOSTMACHINE (heisenbug): NSA cloud analytics platform revealed in Snowden documents.
+- BLACK HOLE (×1): **to the Inbox** as Black Hole (race): GCHQ internet data repository revealed by Snowden documents.
+- TUTELAGE (×1): **to the Inbox** as TUTELAGE (heisenbug): NSA/Pentagon network-defense system revealed in Snowden documents.
+- EGOTISTICALGIRAFFE (×1): **to the Inbox** as EGOTISTICALGIRAFFE (race): NSA Tor Browser exploit leaked by Snowden.
+- QUANTUMCOOKIE (×1): **to the Inbox** as QUANTUMCOOKIE (race): NSA QUANTUM technique for de-anonymizing Tor users, leaked by Snowden.
+- FEEDTROUGH (×1): **to the Inbox** as FEEDTROUGH (heisenbug): ANT catalog implant for Juniper firewalls.
+- LOUDAUTO (×1): **to the Inbox** as LOUDAUTO (heisenbug): ANT catalog audio-based RF retro-reflector.
+- SURLYSPAWN (×1): **to the Inbox** as SURLYSPAWN (heisenbug): ANT catalog keystroke-monitoring implant.
+- TOTEGHOSTLY (×1): **to the Inbox** as TOTEGHOSTLY (heisenbug): ANT catalog Windows Mobile implant.
+- WATERWITCH (×1): **to the Inbox** as WATERWITCH (heisenbug): ANT catalog handheld geolocation tool.
+- GODSURGE (×1): **to the Inbox** as GODSURGE (heisenbug): ANT catalog JTAG-based implant.
+- EXTRABACON (×1): **to the Inbox** as EXTRABACON (race): Shadow Brokers Cisco ASA SNMP exploit.
+- EducatedScholar (×1): **to the Inbox** as EducatedScholar (heisenbug): Shadow Brokers SMB exploit from the Equation Group dump.
+- EclipsedWing (×1): **to the Inbox** as EclipsedWing (heisenbug): Shadow Brokers exploit for MS08-067.
+- EnglishmanDentist (×1): **to the Inbox** as EnglishmanDentist (heisenbug): Shadow Brokers Exchange/Outlook exploit.
+- EPICBANANA (×1): **to the Inbox** as EPICBANANA (heisenbug): Shadow Brokers Cisco ASA exploit.
+- EGREGIOUSBLUNDER (×1): **to the Inbox** as EGREGIOUSBLUNDER (heisenbug): Shadow Brokers Fortinet firewall exploit.
+- ZIPPYBEER (×1): **to the Inbox** as ZippyBeer (heisenbug): Shadow Brokers SMB exploit.
+- SIGINT Enabling Project (×1): not an answer: Descriptive program title rather than a codename.
+- Sentry Raven (×1): **to the Inbox** as Sentry Raven (heisenbug): NSA Bullrun-related program for weakening encryption, from Snowden documents.
+- GOPHERSET (×1): **to the Inbox** as GOPHERSET (heisenbug): ANT catalog GSM SIM card implant.
+- TRACKER SMURF (×1): **to the Inbox** as TRACKER SMURF (heisenbug): GCHQ Smurf Suite implant for covertly geolocating smartphones, revealed in Snowden documents.
+- FASCIA (×1): **to the Inbox** as FASCIA (heisenbug): NSA database of device location records, revealed in Snowden documents.
+- RAGTIME-P (×1): **to the Inbox** as RAGTIME-P (heisenbug): Component of the NSA RAGTIME domestic collection program, revealed in Snowden documents.
+- Gestator (×1): not an answer: Could not confirm it as a leaked NSA or GCHQ program codename.
+- Predators Face (×1): **to the Inbox** as PREDATORS FACE (heisenbug): GCHQ JTRIG denial-of-service tool named in leaked Snowden documents.
+
+## Covered
+- PRISM
+- Upstream
+- MUSCULAR
+- Tempora
+- Optic Nerve
+- DISHFIRE
+- Mastering the Internet
+- TRAFFICTHIEF
+- FAIRVIEW
+- BLARNEY
+- STORMBREW
+- OAKSTAR
+- RAMPART-A
+- Sentry Eagle
+- XKeyscore
+- Boundless Informant
+- Karma Police
+- MAINWAY
+- PINWALE
+- MARINA
+- QUANTUMINSERT
+- FOXACID
+- TURBINE
+- TURBULENCE
+- COTTONMOUTH
+- DROPOUTJEEP
+- RAGEMASTER
+- FIREWALK
+- EternalBlue
+- DoublePulsar
+- FUZZBUNCH
+- Bullrun
+- SOMALGET
+- MYSTIC
+- Stellar Wind
+- RAGTIME
+- Squeaky Dolphin
+- Operation Socialist
+- Royal Concierge

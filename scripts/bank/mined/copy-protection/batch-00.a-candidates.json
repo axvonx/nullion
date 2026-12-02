@@ -1,0 +1,606 @@
+{
+ "copy-protection": [
+  {
+   "name": "Advanced Access Content System",
+   "aliases": [
+    "AACS"
+   ],
+   "judge": "npe",
+   "evidence": "AACS encryption key controversy (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "ARccOS protection",
+   "aliases": [
+    "ARccOS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ARccOS protection (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Analog Protection System",
+   "aliases": [
+    "APS"
+   ],
+   "judge": "race",
+   "evidence": "Analog Protection System (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "BD+",
+   "aliases": [
+    "BD Plus"
+   ],
+   "judge": "npe",
+   "evidence": "BD+ (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Cactus Data Shield",
+   "aliases": [
+    "CDS"
+   ],
+   "judge": "race",
+   "evidence": "Cactus Data Shield (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "CD-Cops",
+   "aliases": [
+    "CD Cops"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CD-Cops (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Cinavia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cinavia (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Code wheel",
+   "aliases": [
+    "Lens wheel"
+   ],
+   "judge": "leak",
+   "evidence": "Code wheel (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Content Protection for Recordable Media",
+   "aliases": [
+    "CPRM"
+   ],
+   "judge": "race",
+   "evidence": "Content Protection for Recordable Media (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Content Scramble System",
+   "aliases": [
+    "CSS"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Content Scramble System (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Copyguard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Copyguard (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Copy Control",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Copy Control (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Digimarc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Digimarc (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Extended Copy Protection",
+   "aliases": [
+    "XCP"
+   ],
+   "judge": "leak",
+   "evidence": "Extended Copy Protection (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "FlexNet Publisher",
+   "aliases": [
+    "FlexNet",
+    "FlexLM"
+   ],
+   "judge": "leak",
+   "evidence": "FlexNet Publisher (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "High-bandwidth Digital Content Protection",
+   "aliases": [
+    "HDCP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "High-bandwidth Digital Content Protection (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Key2Audio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Key2Audio (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "LaserLock",
+   "aliases": [
+    "LaserLok"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LaserLock (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Lenslok",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lenslok (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "MV-Gard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MV-Gard (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "MediaMax",
+   "aliases": [
+    "MediaMax CD-3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MediaMax (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Prolok",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prolok (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "ROM Mark",
+   "aliases": [
+    "ROM-Mark"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ROM Mark (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "SafeDisc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SafeDisc (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "SecuROM",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SecuROM (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Software protection dongle",
+   "aliases": [
+    "dongle",
+    "hardware dongle"
+   ],
+   "judge": "leak",
+   "evidence": "Software protection dongle (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Spiradisc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spiradisc (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "StarForce",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "StarForce (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Tagès",
+   "aliases": [
+    "Tages"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tagès (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Video Content Protection System",
+   "aliases": [
+    "VCPS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Video Content Protection System (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Data position measurement",
+   "aliases": [
+    "DPM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Data position measurement (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Region lock",
+   "aliases": [
+    "Regional lockout",
+    "Region coding"
+   ],
+   "judge": "npe",
+   "evidence": "Region lock (Wikipedia Category:Copy protection (article titles))"
+  },
+  {
+   "name": "Broadcast flag",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Broadcast flag (Wikipedia Category:Digital rights management standards (article titles))"
+  },
+  {
+   "name": "CGMS-A",
+   "aliases": [
+    "Copy Generation Management System"
+   ],
+   "judge": "race",
+   "evidence": "CGMS-A (Wikipedia Category:Digital rights management standards (article titles))"
+  },
+  {
+   "name": "Coral Consortium",
+   "aliases": [
+    "Coral"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Coral Consortium (Wikipedia Category:Digital rights management standards (article titles))"
+  },
+  {
+   "name": "DVB-CPCM",
+   "aliases": [
+    "CPCM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DVB-CPCM (Wikipedia Category:Digital rights management standards (article titles))"
+  },
+  {
+   "name": "Digital Transmission Content Protection",
+   "aliases": [
+    "DTCP"
+   ],
+   "judge": "race",
+   "evidence": "Digital Transmission Content Protection (Wikipedia Category:Digital rights management standards (article titles))"
+  },
+  {
+   "name": "MPEG Common Encryption",
+   "aliases": [
+    "CENC",
+    "Common Encryption"
+   ],
+   "judge": "race",
+   "evidence": "MPEG Common Encryption (Wikipedia Category:Digital rights management standards (article titles))"
+  },
+  {
+   "name": "Marlin (DRM)",
+   "aliases": [
+    "Marlin"
+   ],
+   "judge": "race",
+   "evidence": "Marlin (DRM) (Wikipedia Category:Digital rights management standards (article titles))"
+  },
+  {
+   "name": "Project DReaM",
+   "aliases": [
+    "DReaM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Project DReaM (Wikipedia Category:Digital rights management standards (article titles))"
+  },
+  {
+   "name": "Rights Object Acquisition Protocol",
+   "aliases": [
+    "ROAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rights Object Acquisition Protocol (Wikipedia Category:Digital rights management standards (article titles))"
+  },
+  {
+   "name": "PlayReady",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PlayReady (Wikipedia Category:Digital rights management standards (article titles))"
+  },
+  {
+   "name": "Serial Copy Management System",
+   "aliases": [
+    "SCMS"
+   ],
+   "judge": "race",
+   "evidence": "Serial Copy Management System (Wikipedia Category:Digital rights management standards (article titles))"
+  },
+  {
+   "name": "Adobe Content Server",
+   "aliases": [
+    "ACS4"
+   ],
+   "judge": "leak",
+   "evidence": "Adobe Content Server (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Adobe Digital Editions",
+   "aliases": [
+    "ADE"
+   ],
+   "judge": "leak",
+   "evidence": "Adobe Digital Editions (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Basic Interoperable Scrambling System",
+   "aliases": [
+    "BISS"
+   ],
+   "judge": "race",
+   "evidence": "Basic Interoperable Scrambling System (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "CableCARD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CableCARD (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Conax",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Conax (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Cryptoworks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cryptoworks (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Denuvo",
+   "aliases": [
+    "Denuvo Anti-Tamper"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Denuvo (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "DigiCipher 2",
+   "aliases": [
+    "DigiCipher II"
+   ],
+   "judge": "race",
+   "evidence": "DigiCipher 2 (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Downloadable Conditional Access System",
+   "aliases": [
+    "DCAS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Downloadable Conditional Access System (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "EuroCrypt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EuroCrypt (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "FairPlay",
+   "aliases": [
+    "iTunes FairPlay"
+   ],
+   "judge": "off-by-one",
+   "evidence": "FairPlay (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Flexplay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flexplay (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Janus (DRM)",
+   "aliases": [
+    "Janus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Janus (DRM) (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "MagicGate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MagicGate (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Mediaguard",
+   "aliases": [
+    "SECA"
+   ],
+   "judge": "race",
+   "evidence": "Mediaguard (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Microsoft Product Activation",
+   "aliases": [
+    "Windows Product Activation"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Product Activation (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Microsoft Warbird",
+   "aliases": [
+    "Warbird"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Warbird (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "MultiSwap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MultiSwap (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Nagravision",
+   "aliases": [
+    "Nagra"
+   ],
+   "judge": "race",
+   "evidence": "Nagravision (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Office Genuine Advantage",
+   "aliases": [
+    "OGA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Office Genuine Advantage (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "OpenMG",
+   "aliases": [
+    "Open MG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OpenMG (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "PowerVu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PowerVu (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Protected Media Path",
+   "aliases": [
+    "PMP"
+   ],
+   "judge": "race",
+   "evidence": "Protected Media Path (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Qflix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qflix (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Readium LCP",
+   "aliases": [
+    "LCP"
+   ],
+   "judge": "race",
+   "evidence": "Readium LCP (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Rob Northen copylock",
+   "aliases": [
+    "Copylock"
+   ],
+   "judge": "race",
+   "evidence": "Rob Northen copylock (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Encrypted Media Extensions",
+   "aliases": [
+    "EME"
+   ],
+   "judge": "leak",
+   "evidence": "Encrypted Media Extensions (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "UltraViolet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UltraViolet (website) (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Video Encoded Invisible Light",
+   "aliases": [
+    "VEIL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Video Encoded Invisible Light (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "VideoCrypt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VideoCrypt (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "VideoGuard",
+   "aliases": [
+    "NDS VideoGuard"
+   ],
+   "judge": "leak",
+   "evidence": "VideoGuard (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Videocipher",
+   "aliases": [
+    "VideoCipher II"
+   ],
+   "judge": "race",
+   "evidence": "Videocipher (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Viaccess",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Viaccess (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Widevine",
+   "aliases": [
+    "Widevine L1"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Widevine (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Windows Genuine Advantage",
+   "aliases": [
+    "WGA"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Genuine Advantage (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Windows Media DRM",
+   "aliases": [
+    "WMDRM"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Media DRM (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  {
+   "name": "Xtraview Encryption System",
+   "aliases": [
+    "XES"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xtraview Encryption System (Wikipedia Category:Digital rights management systems (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Lenslok",
+  "SecuROM",
+  "StarForce"
+ ],
+ "bitflip_candidates": [
+  "Spiradisc",
+  "Xtraview Encryption System",
+  "Flexplay"
+ ]
+}

@@ -1,0 +1,1128 @@
+{
+ "payment-system": [
+  {
+   "name": "PayPal",
+   "aliases": [
+    "paypal express",
+    "paypal_express",
+    "paypal digital goods"
+   ],
+   "judge": "off-by-one",
+   "evidence": "in_context_paypal_express (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Stripe",
+   "aliases": [
+    "stripe_payment_intents",
+    "stripebilling"
+   ],
+   "judge": "npe",
+   "evidence": "stripe (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Adyen",
+   "aliases": [
+    "adyenplatform"
+   ],
+   "judge": "leak",
+   "evidence": "adyen (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Square",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "square (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Braintree",
+   "aliases": [
+    "braintree_blue",
+    "braintree_orange"
+   ],
+   "judge": "leak",
+   "evidence": "braintree (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Authorize.Net",
+   "aliases": [
+    "authorizedotnet",
+    "authorize_net",
+    "authorize net"
+   ],
+   "judge": "leak",
+   "evidence": "authorize_net (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Klarna",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "klarna (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Affirm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "affirm (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Amazon Pay",
+   "aliases": [
+    "amazonpay"
+   ],
+   "judge": "npe",
+   "evidence": "amazonpay (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Worldpay",
+   "aliases": [
+    "worldpay_us",
+    "worldpay_online_payments",
+    "worldpayvantiv",
+    "worldpayxml"
+   ],
+   "judge": "leak",
+   "evidence": "worldpay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Worldline",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "worldline (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Wise",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "wise (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Razorpay",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "razorpay (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Paytm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "paytm (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "PhonePe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "phonepe (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Mollie",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mollie (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Checkout.com",
+   "aliases": [
+    "checkout_v2"
+   ],
+   "judge": "race",
+   "evidence": "checkout_v2 (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "CyberSource",
+   "aliases": [
+    "cyber_source",
+    "cybersource"
+   ],
+   "judge": "race",
+   "evidence": "cyber_source (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Elavon",
+   "aliases": [
+    "elavon_pg"
+   ],
+   "judge": "race",
+   "evidence": "elavon (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Moneris",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "moneris (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Bambora",
+   "aliases": [
+    "beanstream",
+    "bamboraapac",
+    "bambora_apac"
+   ],
+   "judge": "race",
+   "evidence": "bambora_apac (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "BlueSnap",
+   "aliases": [
+    "blue_snap",
+    "bluesnap"
+   ],
+   "judge": "race",
+   "evidence": "blue_snap (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "BluePay",
+   "aliases": [
+    "blue_pay"
+   ],
+   "judge": "race",
+   "evidence": "blue_pay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Paysafe",
+   "aliases": [
+    "netbanx"
+   ],
+   "judge": "race",
+   "evidence": "netbanx (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Payeezy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "payeezy (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "First Data",
+   "aliases": [
+    "firstdata_e4",
+    "firstdata_e4_v27"
+   ],
+   "judge": "race",
+   "evidence": "firstdata_e4 (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Payflow",
+   "aliases": [
+    "payflow_uk",
+    "payflow_express"
+   ],
+   "judge": "heisenbug",
+   "evidence": "payflow (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "TSYS",
+   "aliases": [
+    "tsys_transit"
+   ],
+   "judge": "race",
+   "evidence": "tsys (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Shift4",
+   "aliases": [
+    "shift4_v2"
+   ],
+   "judge": "race",
+   "evidence": "shift4 (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "SecurionPay",
+   "aliases": [
+    "securion_pay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "securion_pay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Nuvei",
+   "aliases": [
+    "safe_charge",
+    "safecharge"
+   ],
+   "judge": "race",
+   "evidence": "nuvei (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "NMI",
+   "aliases": [
+    "network_merchants"
+   ],
+   "judge": "race",
+   "evidence": "network_merchants (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Rapyd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rapyd (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "dLocal",
+   "aliases": [
+    "d_local",
+    "dlocal"
+   ],
+   "judge": "race",
+   "evidence": "d_local (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "EBANX",
+   "aliases": [
+    "ebanx"
+   ],
+   "judge": "race",
+   "evidence": "ebanx (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Airwallex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "airwallex (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Datatrans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "datatrans (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Saferpay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "saferpay (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Redsys",
+   "aliases": [
+    "redsys_rest"
+   ],
+   "judge": "race",
+   "evidence": "redsys (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Mercado Pago",
+   "aliases": [
+    "mercado_pago",
+    "mercadopago"
+   ],
+   "judge": "race",
+   "evidence": "mercado_pago (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "PagSeguro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Pagar.me",
+   "aliases": [
+    "pagarme"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pagarme (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Xendit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "xendit (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Paystack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "paystack (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Flutterwave",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "payment_flutterwave (odoo/odoo/addons (dir names))"
+  },
+  {
+   "name": "PayU",
+   "aliases": [
+    "payu_in",
+    "payu_latam"
+   ],
+   "judge": "race",
+   "evidence": "payu_in (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "SumUp",
+   "aliases": [
+    "sum_up"
+   ],
+   "judge": "race",
+   "evidence": "sum_up (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "WePay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wepay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Dwolla",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dwolla (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "GoCardless",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gocardless (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Trustly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "trustly (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "TrustPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "trustpay (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "TrueLayer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "truelayer (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Token.io",
+   "aliases": [
+    "tokenio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tokenio (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Thunes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "thunes (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Hyperwallet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hyperwallet (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Boku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boku (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Fiserv",
+   "aliases": [
+    "fiservcommercehub",
+    "fiservemea",
+    "commerce_hub"
+   ],
+   "judge": "race",
+   "evidence": "commerce_hub (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Global Payments",
+   "aliases": [
+    "globalpay",
+    "globalpayments_heartland"
+   ],
+   "judge": "race",
+   "evidence": "globalpay (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Heartland Payment Systems",
+   "aliases": [
+    "hps",
+    "heartland"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hps (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Realex",
+   "aliases": [
+    "globalpayments_realex"
+   ],
+   "judge": "heisenbug",
+   "evidence": "realex (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Litle",
+   "aliases": [
+    "vantiv",
+    "litle & co"
+   ],
+   "judge": "heisenbug",
+   "evidence": "litle (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Orbital",
+   "aliases": [
+    "jpmorgan_orbital",
+    "chase paymentech orbital"
+   ],
+   "judge": "heisenbug",
+   "evidence": "orbital (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Mastercard Payment Gateway Services",
+   "aliases": [
+    "mpgs",
+    "migs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "migs (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Click to Pay",
+   "aliases": [
+    "ctp_mastercard"
+   ],
+   "judge": "race",
+   "evidence": "ctp_mastercard (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "MultiSafepay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "multisafepay (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Buckaroo",
+   "aliases": [
+    "payment_buckaroo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "payment_buckaroo (odoo/odoo/addons (dir names))"
+  },
+  {
+   "name": "Ogone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ogone (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Netaxept",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "netaxept (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "QuickPay",
+   "aliases": [
+    "quickpay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "quickpay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "DIBS",
+   "aliases": [
+    "dibs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dibs (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Payone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "payone (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Novalnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "novalnet (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "HiPay",
+   "aliases": [
+    "hi_pay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hi_pay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Wirecard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wirecard (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Cecabank",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cecabank (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Nexi XPay",
+   "aliases": [
+    "nexixpay",
+    "xpay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xpay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Borgun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "borgun (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Clearhaus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "clearhaus (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Credorax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "credorax (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Conekta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conekta (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Culqi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "culqi (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Kushki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kushki (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Wompi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wompi (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Decidir",
+   "aliases": [
+    "decidir_plus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "decidir (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Getnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "getnet (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "PlacetoPay",
+   "aliases": [
+    "placetopay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "placetopay (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Openpay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "openpay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Komoju",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "komoju (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Omise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "omise (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "ECPay",
+   "aliases": [
+    "payment_ecpay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "payment_ecpay (odoo/odoo/addons (dir names))"
+  },
+  {
+   "name": "Toss Payments",
+   "aliases": [
+    "payment_toss_payments"
+   ],
+   "judge": "heisenbug",
+   "evidence": "payment_toss_payments (odoo/odoo/addons (dir names))"
+  },
+  {
+   "name": "iyzico",
+   "aliases": [
+    "payment_iyzico"
+   ],
+   "judge": "heisenbug",
+   "evidence": "payment_iyzico (odoo/odoo/addons (dir names))"
+  },
+  {
+   "name": "Paymob",
+   "aliases": [
+    "payment_paymob"
+   ],
+   "judge": "heisenbug",
+   "evidence": "payment_paymob (odoo/odoo/addons (dir names))"
+  },
+  {
+   "name": "DPO Group",
+   "aliases": [
+    "payment_dpo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "payment_dpo (odoo/odoo/addons (dir names))"
+  },
+  {
+   "name": "AsiaPay",
+   "aliases": [
+    "payment_asiapay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "payment_asiapay (odoo/odoo/addons (dir names))"
+  },
+  {
+   "name": "Amazon Payment Services",
+   "aliases": [
+    "payment_aps"
+   ],
+   "judge": "heisenbug",
+   "evidence": "payment_aps (odoo/odoo/addons (dir names))"
+  },
+  {
+   "name": "QFPay",
+   "aliases": [
+    "payment_qfpay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "payment_qfpay (odoo/odoo/addons (dir names))"
+  },
+  {
+   "name": "Eway",
+   "aliases": [
+    "eway_rapid",
+    "eway_managed"
+   ],
+   "judge": "heisenbug",
+   "evidence": "eway (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "BPOINT",
+   "aliases": [
+    "bpoint"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bpoint (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "NAB Transact",
+   "aliases": [
+    "nab_transact"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nab_transact (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Fat Zebra",
+   "aliases": [
+    "fat_zebra"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fat_zebra (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Merchant Warrior",
+   "aliases": [
+    "merchant_warrior"
+   ],
+   "judge": "heisenbug",
+   "evidence": "merchant_warrior (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Qvalent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "qvalent (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "SecurePay",
+   "aliases": [
+    "secure_pay",
+    "secure_pay_au"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ncr_secure_pay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Payway",
+   "aliases": [
+    "payway_dot_com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "payway (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Flo2cash",
+   "aliases": [
+    "flo2cash_simple"
+   ],
+   "judge": "heisenbug",
+   "evidence": "flo2cash (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Paystation",
+   "aliases": [
+    "pay_station"
+   ],
+   "judge": "heisenbug",
+   "evidence": "paystation (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "USA ePay",
+   "aliases": [
+    "usa_epay",
+    "usa_epay_advanced"
+   ],
+   "judge": "heisenbug",
+   "evidence": "usa_epay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "CardConnect",
+   "aliases": [
+    "card_connect"
+   ],
+   "judge": "heisenbug",
+   "evidence": "card_connect (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Cardknox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cardknox (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Cardstream",
+   "aliases": [
+    "card_stream"
+   ],
+   "judge": "heisenbug",
+   "evidence": "card_stream (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "DataCash",
+   "aliases": [
+    "data_cash"
+   ],
+   "judge": "heisenbug",
+   "evidence": "data_cash (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "BridgePay",
+   "aliases": [
+    "bridge_pay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bridge_pay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Forte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "forte (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Fortis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fortis (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "GlobalCollect",
+   "aliases": [
+    "global_collect"
+   ],
+   "judge": "heisenbug",
+   "evidence": "global_collect (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "iATS Payments",
+   "aliases": [
+    "iats_payments"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iats_payments (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "iTransact",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "itransact (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "iVeri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iveri (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "IXOPAY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ixopay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "JetPay",
+   "aliases": [
+    "jetpay_v2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "jetpay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "LinkPoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "linkpoint (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Merchant e-Solutions",
+   "aliases": [
+    "merchant_e_solutions"
+   ],
+   "judge": "heisenbug",
+   "evidence": "merchant_e_solutions (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Merchantware",
+   "aliases": [
+    "merchant_ware"
+   ],
+   "judge": "heisenbug",
+   "evidence": "merchant_ware (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Mundipagg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mundipagg (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Optimal Payments",
+   "aliases": [
+    "optimal_payment"
+   ],
+   "judge": "heisenbug",
+   "evidence": "optimal_payment (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "PayJunction",
+   "aliases": [
+    "pay_junction"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pay_junction (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "PayTrace",
+   "aliases": [
+    "pay_trace"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pay_trace (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Paybox",
+   "aliases": [
+    "paybox_direct"
+   ],
+   "judge": "heisenbug",
+   "evidence": "paybox_direct (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Paymill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "paymill (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Payex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "payex (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Sage Pay",
+   "aliases": [
+    "sage_pay",
+    "opayo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sage_pay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Trust Commerce",
+   "aliases": [
+    "trust_commerce"
+   ],
+   "judge": "heisenbug",
+   "evidence": "trust_commerce (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Trust Payments",
+   "aliases": [
+    "trustpayments"
+   ],
+   "judge": "heisenbug",
+   "evidence": "trustpayments (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "ProPay",
+   "aliases": [
+    "pro_pay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pro_pay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "PSiGate",
+   "aliases": [
+    "psigate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "psigate (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Skipjack",
+   "aliases": [
+    "skip_jack"
+   ],
+   "judge": "heisenbug",
+   "evidence": "skip_jack (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Pac-Net Raven",
+   "aliases": [
+    "pac_net_raven"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pac_net_raven (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Plug'n Pay",
+   "aliases": [
+    "plugnpay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "plugnpay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Telr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "telr (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "TransFirst",
+   "aliases": [
+    "trans_first",
+    "trans_first_transaction_express"
+   ],
+   "judge": "heisenbug",
+   "evidence": "trans_first (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Vanco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "vanco (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "Cashnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cashnet (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  {
+   "name": "CashToCode",
+   "aliases": [
+    "cashtocode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cashtocode (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Blackhawk Network",
+   "aliases": [
+    "blackhawknetwork"
+   ],
+   "judge": "heisenbug",
+   "evidence": "blackhawknetwork (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "PayNearMe",
+   "aliases": [
+    "paynearme"
+   ],
+   "judge": "heisenbug",
+   "evidence": "paynearme (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Peach Payments",
+   "aliases": [
+    "peachpayments"
+   ],
+   "judge": "heisenbug",
+   "evidence": "peachpayments (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Finix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "finix (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Helcim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "helcim (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  {
+   "name": "Hyperswitch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Braintree",
+  "Adyen",
+  "Razorpay"
+ ],
+ "bitflip_candidates": [
+  "Skipjack",
+  "Pac-Net Raven",
+  "CashToCode"
+ ]
+}

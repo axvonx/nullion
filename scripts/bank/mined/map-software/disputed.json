@@ -1,0 +1,954 @@
+[
+ {
+  "name": "Transit",
+  "a": {
+   "name": "Transit",
+   "aliases": [
+    "Transit (app)"
+   ],
+   "judge": "race",
+   "evidence": "Transit (app) (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AXS Map",
+  "a": {
+   "name": "AXS Map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AXS Map (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Centamap",
+  "a": {
+   "name": "Centamap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Centamap (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Google Street View",
+  "a": {
+   "name": "Google Street View",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Google Street View (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Panoramio",
+  "a": {
+   "name": "Panoramio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Panoramio (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tianditu",
+  "a": {
+   "name": "Tianditu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tianditu (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Wheelmap.org",
+  "a": {
+   "name": "Wheelmap.org",
+   "aliases": [
+    "Wheelmap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wheelmap.org (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TopoQuest",
+  "a": {
+   "name": "TopoQuest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TopoQuest (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Trucker Path",
+  "a": {
+   "name": "Trucker Path",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trucker Path (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HopStop",
+  "a": {
+   "name": "HopStop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HopStop (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Petal Maps",
+  "a": {
+   "name": "Petal Maps",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Petal Maps (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ArcObjects",
+  "a": {
+   "name": "ArcObjects",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArcObjects (Wikipedia Category:Esri software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeoMod",
+  "a": {
+   "name": "GeoMod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoMod (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RoboGEO",
+  "a": {
+   "name": "RoboGEO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RoboGEO (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SIMDIS",
+  "a": {
+   "name": "SIMDIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIMDIS (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TimeMap",
+  "a": {
+   "name": "TimeMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TimeMap (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "WorldMap",
+  "a": {
+   "name": "WorldMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WorldMap (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CARTO",
+  "a": {
+   "name": "CARTO",
+   "aliases": [
+    "Carto (company)"
+   ],
+   "judge": "leak",
+   "evidence": "Carto (company) (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Commercial Joint Mapping Toolkit",
+  "a": {
+   "name": "Commercial Joint Mapping Toolkit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Commercial Joint Mapping Toolkit (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Dragon",
+  "a": {
+   "name": "Dragon",
+   "aliases": [
+    "Dragon (remote sensing)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dragon (remote sensing) (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RemoteView",
+  "a": {
+   "name": "RemoteView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RemoteView (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VMDS",
+  "a": {
+   "name": "VMDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VMDS (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "3D World Atlas",
+  "a": {
+   "name": "3D World Atlas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3D World Atlas (Wikipedia Category:Virtual globes (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Open Location Code",
+  "a": {
+   "name": "Open Location Code",
+   "aliases": [
+    "Plus Codes"
+   ],
+   "judge": "race",
+   "evidence": "Open Location Code (Wikipedia Category:Geographical technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Mapcode",
+  "a": {
+   "name": "Mapcode",
+   "aliases": [
+    "Denso mapcode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Denso mapcode (Wikipedia Category:Geographical technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Navizon",
+  "a": {
+   "name": "Navizon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Navizon (Wikipedia Category:Geographical technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MacChoro",
+  "a": {
+   "name": "MacChoro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MacChoro (Wikipedia Category:Geographical technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Google Map Maker",
+  "a": null,
+  "b": {
+   "name": "Google Map Maker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Map Maker (Wikipedia Category:Web mapping (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Traccar",
+  "a": null,
+  "b": {
+   "name": "Traccar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Traccar (Wikipedia Category:Satellite navigation software (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PeakFinder",
+  "a": null,
+  "b": {
+   "name": "PeakFinder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PeakFinder (Wikipedia Category:Geographical technology (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "3D CityDB",
+  "a": {
+   "name": "3D CityDB",
+   "aliases": [
+    "3DCityDB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3D CityDB (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "3dfier",
+  "a": {
+   "name": "3dfier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3dfier (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "ArcBruTile",
+  "a": {
+   "name": "ArcBruTile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArcBruTile (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Bertin.js",
+  "a": {
+   "name": "Bertin.js",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bertin.js (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Boost Geometry",
+  "a": {
+   "name": "Boost Geometry",
+   "aliases": [
+    "Boost.Geometry"
+   ],
+   "judge": "race",
+   "evidence": "Boost Geometry (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "BruTile",
+  "a": {
+   "name": "BruTile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArcBruTile (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "CMV - The Configurable Map Viewer",
+  "a": {
+   "name": "CMV - The Configurable Map Viewer",
+   "aliases": [
+    "Configurable Map Viewer",
+    "CMV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CMV - The Configurable Map Viewer (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "EOmaps",
+  "a": {
+   "name": "EOmaps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EOmaps (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Entwine",
+  "a": {
+   "name": "Entwine",
+   "aliases": [
+    "entwine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Entwine (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GEOSwift",
+  "a": {
+   "name": "GEOSwift",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GEOSwift (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GeoExt",
+  "a": {
+   "name": "GeoExt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoExt (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GeoViews",
+  "a": {
+   "name": "GeoViews",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoViews (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Geo Engine",
+  "a": {
+   "name": "Geo Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Geo Engine (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Gisgraphy",
+  "a": {
+   "name": "Gisgraphy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gisgraphy (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "JSTS",
+  "a": {
+   "name": "JSTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JSTS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Kart",
+  "a": {
+   "name": "Kart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kart (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LuciadRIA",
+  "a": {
+   "name": "LuciadRIA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LuciadRIA (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LuciadLightspeed",
+  "a": {
+   "name": "LuciadLightspeed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LuciadLightspeed (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LuciadFusion",
+  "a": {
+   "name": "LuciadFusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LuciadFusion (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "MovingPandas",
+  "a": {
+   "name": "MovingPandas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MovingPandas (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "OSMExpress",
+  "a": {
+   "name": "OSMExpress",
+   "aliases": [
+    "osmx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OSMExpress (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WebODM",
+  "a": {
+   "name": "WebODM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebODM (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Overture Maps",
+  "a": {
+   "name": "Overture Maps",
+   "aliases": [
+    "Overture Maps open data"
+   ],
+   "judge": "race",
+   "evidence": "Overture Maps open data (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Proj4js",
+  "a": {
+   "name": "Proj4js",
+   "aliases": [
+    "proj4js"
+   ],
+   "judge": "heisenbug",
+   "evidence": "proj4js (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TerraLib",
+  "a": {
+   "name": "TerraLib",
+   "aliases": [
+    "Terralib"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Terralib (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TerraView",
+  "a": {
+   "name": "TerraView",
+   "aliases": [
+    "Terraview"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Terraview (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Terracotta",
+  "a": {
+   "name": "Terracotta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Terracotta (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "flutter_map",
+  "a": {
+   "name": "flutter_map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "flutter_map (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "geojson-vt",
+  "a": {
+   "name": "geojson-vt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "geojson-vt (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "lonboard",
+  "a": {
+   "name": "lonboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lonboard (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "pygeoapi",
+  "a": {
+   "name": "pygeoapi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pygeoapi (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "openrouteservice",
+  "a": {
+   "name": "openrouteservice",
+   "aliases": [
+    "openrouteservice-js",
+    "openrouteservice-py",
+    "openrouteservice-r"
+   ],
+   "judge": "heisenbug",
+   "evidence": "openrouteservice-js (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "eCognition",
+  "a": {
+   "name": "eCognition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eCognition (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "DB2 Spatial Extender",
+  "a": {
+   "name": "DB2 Spatial Extender",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DB2 Spatial Extender (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Magrit",
+  "a": {
+   "name": "Magrit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magrit (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "cuSpatial",
+  "a": {
+   "name": "cuSpatial",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cuSpatial (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RoutingKit",
+  "a": {
+   "name": "RoutingKit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RoutingKit (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TorchGeo",
+  "a": null,
+  "b": {
+   "name": "TorchGeo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TorchGeo (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "A/B Street",
+  "a": null,
+  "b": {
+   "name": "A/B Street",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "A/B Street (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "CartoCSS",
+  "a": null,
+  "b": {
+   "name": "CartoCSS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CartoCSS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "geopy",
+  "a": null,
+  "b": {
+   "name": "geopy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "geopy (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "rayshader",
+  "a": null,
+  "b": {
+   "name": "rayshader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rayshader (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "react-map-gl",
+  "a": null,
+  "b": {
+   "name": "react-map-gl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "react-map-gl (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SuperMap iClient for JavaScript",
+  "a": null,
+  "b": {
+   "name": "SuperMap iClient for JavaScript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SuperMap iClient for JavaScript (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TauDEM",
+  "a": null,
+  "b": {
+   "name": "TauDEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TauDEM (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RichDEM",
+  "a": null,
+  "b": {
+   "name": "RichDEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RichDEM (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "sits",
+  "a": {
+   "name": "sits",
+   "aliases": [
+    "sits: Satellite Image Time Series Analysis on Earth Observation Data Cubes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sits (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "sp",
+  "a": {
+   "name": "sp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sp (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "stars",
+  "a": {
+   "name": "stars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stars (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "featureserver",
+  "a": {
+   "name": "featureserver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "featureserver (src/awesome-geojson/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "supercluster",
+  "a": {
+   "name": "supercluster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "supercluster (src/awesome-geojson/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Utilery",
+  "a": null,
+  "b": {
+   "name": "Utilery",
+   "aliases": [
+    "utilery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "utilery (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "spl.js",
+  "a": null,
+  "b": {
+   "name": "spl.js",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "spl.js (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ }
+]

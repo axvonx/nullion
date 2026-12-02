@@ -1,0 +1,173 @@
+{
+ "id": "xr-headset",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-12-02T23:43:52+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:43:53+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-12-02T23:43:53+00:00",
+   "seconds": 10,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:44:03+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-12-02T23:44:03+00:00",
+   "seconds": 33,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:44:35+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-12-02T23:44:35+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:44:35+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-12-02T23:44:35+00:00",
+   "seconds": 8,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:44:43+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-12-02T23:44:43+00:00",
+   "seconds": 17,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:45:01+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-02T23:45:01+00:00",
+   "seconds": 8,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:45:09+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-12-02T23:45:09+00:00",
+   "seconds": 70,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:46:19+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-02T23:46:19+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:46:19+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-12-02T23:46:19+00:00",
+   "seconds": 9,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:46:28+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-02T23:46:28+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:46:29+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-12-02T23:46:29+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:46:29+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 46, pass B kept 50 of 1296 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "11/11 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "head 27/30 well-known probe answers playable (90%, bar 75% for claude-sonnet-5-5); all depths 39/62 (63%); 10 Inbox-only, 13 added to the Inbox; misses: RealWear, Meta Orion, Lenovo ThinkReality, Even Realities, Zeiss VR One, Merge VR, Sony Glasstron, Half Dome, Trimble XR, EagleEye, Fove, StarVR ... (design/recall/xr-headset-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "35/51 answers have an article (35 found now) (69%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 19/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Q-Warrior; Virtual Boy): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "existing",
+ "harvest": {
+  "batches": 1,
+  "lines": 1296,
+  "summary": "xr-headset: 1285 mined lines from 13 sources -> 1 batches in scripts/bank/mined/xr-headset"
+ },
+ "filter": [
+  "batch-00.a: 46 kept",
+  "batch-00.b: 50 kept"
+ ],
+ "compare": "xr-headset: 44 agreed, 8 disputed (15%) across 1 batches",
+ "escalate": "8 disputes in 1 calls -> 8 kept (1 low-confidence -> Inbox), 0 dropped",
+ "samename": "5 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Q-Warrior",
+  "womm": [
+   "Virtual Boy"
+  ]
+ },
+ "merge": "51 tiered answers, 29 in the Inbox",
+ "aliases": "1 categories: 4 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "xr-headset: 20 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "23 listed answers the bank lacks; 14 proposed sources exist (design/source-audit/xr-headset.md)",
+ "recall": {
+  "head_share": 0.9,
+  "head_n": 30,
+  "bar": 0.75,
+  "writer": "claude-sonnet-5-5",
+  "playable": 39,
+  "real": 62,
+  "inbox_only": 10,
+  "added": 13,
+  "not_members": 0,
+  "report": "design/recall/xr-headset-probe.md"
+ },
+ "links": "35/51 answers have an article (35 found now)",
+ "search": "xr-headset: 51 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/xr-headset.md"
+}

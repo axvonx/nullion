@@ -1,0 +1,751 @@
+{
+ "subkinds": [
+  {
+   "name": "2D drafting",
+   "answers": [
+    {
+     "name": "AutoCAD",
+     "aliases": [
+      "Auto CAD",
+      "Autodesk AutoCAD"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LibreCAD",
+     "aliases": [
+      "Libre CAD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DraftSight",
+     "aliases": [
+      "Draft Sight"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QCAD",
+     "aliases": [
+      "Q CAD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BricsCAD",
+     "aliases": [
+      "Brics CAD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vectorworks",
+     "aliases": [
+      "Vector Works"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "progeCAD",
+     "aliases": [
+      "proge CAD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TurboCAD",
+     "aliases": [
+      "Turbo CAD"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-aided design software",
+     "why": "main CAD category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free computer-aided design software",
+     "why": "open-source CAD"
+    }
+   ]
+  },
+  {
+   "name": "mechanical 3D parametric modeling",
+   "answers": [
+    {
+     "name": "SolidWorks",
+     "aliases": [
+      "Solid Works",
+      "SW"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "FreeCAD",
+     "aliases": [
+      "Free CAD"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Fusion 360",
+     "aliases": [
+      "Fusion",
+      "Autodesk Fusion",
+      "Fusion360"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Inventor",
+     "aliases": [
+      "Autodesk Inventor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CATIA",
+     "aliases": [
+      "Catia V5",
+      "Dassault CATIA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Onshape",
+     "aliases": [
+      "On Shape"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Creo",
+     "aliases": [
+      "Pro/ENGINEER",
+      "Pro/E",
+      "Creo Parametric",
+      "ProEngineer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Solid Edge",
+     "aliases": [
+      "SolidEdge"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NX",
+     "aliases": [
+      "Siemens NX",
+      "Unigraphics NX"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Autodesk Alias",
+     "aliases": [
+      "Alias Studio",
+      "AliasStudio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CoCreate",
+     "aliases": [
+      "Creo Elements Direct",
+      "SolidDesigner"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-aided design software for Windows",
+     "why": "Windows CAD programs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS computer-aided design software",
+     "why": "macOS CAD programs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-aided design software for Linux",
+     "why": "Linux CAD programs"
+    }
+   ]
+  },
+  {
+   "name": "script and code CAD",
+   "answers": [
+    {
+     "name": "OpenSCAD",
+     "aliases": [
+      "Open SCAD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CadQuery",
+     "aliases": [
+      "Cad Query",
+      "CQ"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SolveSpace",
+     "aliases": [
+      "Solve Space"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "build123d",
+     "aliases": [
+      "build 123d"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CQ-editor",
+     "aliases": [
+      "CQ editor",
+      "cq-editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ImplicitCAD",
+     "aliases": [
+      "Implicit CAD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenJSCAD",
+     "aliases": [
+      "JSCAD",
+      "Open JSCAD"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free computer-aided design software",
+     "why": "includes code CAD tools"
+    }
+   ]
+  },
+  {
+   "name": "architecture and BIM",
+   "answers": [
+    {
+     "name": "Revit",
+     "aliases": [
+      "Autodesk Revit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ArchiCAD",
+     "aliases": [
+      "Archi CAD",
+      "Graphisoft ArchiCAD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Allplan",
+     "aliases": [
+      "Nemetschek Allplan"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BlenderBIM",
+     "aliases": [
+      "Blender BIM",
+      "Bonsai"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chief Architect",
+     "aliases": [
+      "Chief Architect Home Designer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tekla Structures",
+     "aliases": [
+      "Tekla"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:BIM software",
+     "why": "BIM programs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Building information modeling",
+     "why": "BIM topic members"
+    }
+   ]
+  },
+  {
+   "name": "electronic design (EDA, ECAD)",
+   "answers": [
+    {
+     "name": "KiCad",
+     "aliases": [
+      "Ki CAD",
+      "KiCAD"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Altium Designer",
+     "aliases": [
+      "Altium",
+      "Protel"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Eagle",
+     "aliases": [
+      "Autodesk Eagle",
+      "CadSoft Eagle"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OrCAD",
+     "aliases": [
+      "Or CAD",
+      "Cadence OrCAD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Allegro",
+     "aliases": [
+      "Cadence Allegro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "gEDA",
+     "aliases": [
+      "g EDA",
+      "gschem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Magic",
+     "aliases": [
+      "Magic VLSI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LTspice",
+     "aliases": [
+      "LT spice"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EasyEDA",
+     "aliases": [
+      "Easy EDA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fritzing",
+     "aliases": [
+      "Fritz ing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cadence Virtuoso",
+     "aliases": [
+      "Virtuoso"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic design automation software",
+     "why": "EDA programs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free electronic design automation software",
+     "why": "open-source EDA"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic design automation software for Linux",
+     "why": "Linux EDA"
+    }
+   ]
+  },
+  {
+   "name": "geometry kernels and CAD libraries",
+   "answers": [
+    {
+     "name": "Parasolid",
+     "aliases": [
+      "Para solid",
+      "Siemens Parasolid"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenCASCADE",
+     "aliases": [
+      "Open CASCADE",
+      "OCCT",
+      "Open Cascade Technology",
+      "OpenCascade"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ACIS",
+     "aliases": [
+      "3D ACIS Modeler",
+      "Spatial ACIS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CGAL",
+     "aliases": [
+      "Computational Geometry Algorithms Library"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Manifold",
+     "aliases": [
+      "Manifold geometry library"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "truck",
+     "aliases": [
+      "truck CAD kernel",
+      "truck-modeling"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "C3D",
+     "aliases": [
+      "C3D Toolkit",
+      "C3D Modeler",
+      "CAD Kernel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ShapeManager",
+     "aliases": [
+      "Shape Manager"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-aided design software",
+     "why": "some kernels listed"
+    }
+   ]
+  },
+  {
+   "name": "CAM and CAE-integrated CAD",
+   "answers": [
+    {
+     "name": "Mastercam",
+     "aliases": [
+      "Master CAM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FeatureCAM",
+     "aliases": [
+      "Feature CAM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Abaqus/CAE",
+     "aliases": [
+      "Abaqus CAE",
+      "Abaqus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SpaceClaim",
+     "aliases": [
+      "ANSYS SpaceClaim",
+      "Space Claim"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SolidCAM",
+     "aliases": [
+      "Solid CAM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HSMWorks",
+     "aliases": [
+      "HSM Works"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-aided engineering software",
+     "why": "CAE programs"
+    }
+   ]
+  },
+  {
+   "name": "GIS, civil and plant design",
+   "answers": [
+    {
+     "name": "Civil 3D",
+     "aliases": [
+      "Autodesk Civil 3D",
+      "Civil3D"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MicroStation",
+     "aliases": [
+      "Micro Station",
+      "Bentley MicroStation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AVEVA PDMS",
+     "aliases": [
+      "PDMS",
+      "Plant Design Management System"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SmartPlant 3D",
+     "aliases": [
+      "SmartPlant",
+      "Intergraph SmartPlant"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AutoCAD Map 3D",
+     "aliases": [
+      "Map 3D"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenRoads",
+     "aliases": [
+      "Open Roads",
+      "OpenRoads Designer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:BIM software",
+     "why": "civil and plant tools overlap"
+    }
+   ]
+  },
+  {
+   "name": "historical and research systems",
+   "answers": [
+    {
+     "name": "Sketchpad",
+     "aliases": [
+      "Sketch Pad"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DAC-1",
+     "aliases": [
+      "DAC1",
+      "Design Augmented by Computers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CADAM",
+     "aliases": [
+      "CAD AM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Medusa",
+     "aliases": [
+      "Cadcentre Medusa"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PADL-2",
+     "aliases": [
+      "PADL2",
+      "PADL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ICEM",
+     "aliases": [
+      "ICEM Surf",
+      "ICEM DDN"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Unigraphics",
+     "aliases": [
+      "Unigraphics Solutions",
+      "UG"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CATIA V1",
+     "aliases": [
+      "CATI"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-aided design software",
+     "why": "includes historical systems"
+    }
+   ]
+  },
+  {
+   "name": "conceptual and direct modeling",
+   "answers": [
+    {
+     "name": "SketchUp",
+     "aliases": [
+      "Sketch Up",
+      "Google SketchUp",
+      "Trimble SketchUp"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Rhino",
+     "aliases": [
+      "Rhinoceros",
+      "Rhino 3D",
+      "Rhinoceros 3D"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tinkercad",
+     "aliases": [
+      "Tinker CAD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Shapr3D",
+     "aliases": [
+      "Shapr 3D"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Moi3D",
+     "aliases": [
+      "Moment of Inspiration",
+      "MoI"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Grasshopper",
+     "aliases": [
+      "Rhino Grasshopper"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Plasticity",
+     "aliases": [
+      "Plasticity 3D"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fusion 360 Design",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:3D graphics software",
+     "why": "broad 3D modeling members, filter needed"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

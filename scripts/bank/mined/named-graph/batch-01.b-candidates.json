@@ -1,0 +1,178 @@
+{
+ "named-graph": [
+  {
+   "name": "tree",
+   "aliases": [
+    "tree topology"
+   ],
+   "judge": "off-by-one",
+   "evidence": "272  device tree (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "binary tree",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "7  binary tree (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "spanning tree",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "15  spanning tree (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "binary search tree",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "2  binary search tree (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "red-black tree",
+   "aliases": [
+    "red black tree",
+    "rb tree",
+    "rb_tree"
+   ],
+   "judge": "leak",
+   "evidence": "30  rb tree (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "AVL tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  avl tree (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "B-tree",
+   "aliases": [
+    "BTree",
+    "btree"
+   ],
+   "judge": "leak",
+   "evidence": "3  BTree (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "B+ tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "3  BTree (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "radix tree",
+   "aliases": [
+    "generic radix tree"
+   ],
+   "judge": "leak",
+   "evidence": "37  radix tree (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "Merkle tree",
+   "aliases": [
+    "hash tree"
+   ],
+   "judge": "leak",
+   "evidence": "17  merkle tree (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "interval tree",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "12  interval tree (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "expression tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  expression tree (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "maple tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "14  maple tree (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "directed graph",
+   "aliases": [
+    "digraph"
+   ],
+   "judge": "npe",
+   "evidence": "2  directed graph (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "directed acyclic graph",
+   "aliases": [
+    "acyclic graph",
+    "DAG"
+   ],
+   "judge": "npe",
+   "evidence": "2  acyclic graph (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "oriented graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2  oriented graph (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "dependency graph",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "9  dependency graph (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "call graph",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "7  call graph (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "control flow graph",
+   "aliases": [
+    "flow graph"
+   ],
+   "judge": "leak",
+   "evidence": "2  control flow graph (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "star topology",
+   "aliases": [
+    "star graph"
+   ],
+   "judge": "npe",
+   "evidence": "2  star topology (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "ring topology",
+   "aliases": [
+    "ring network"
+   ],
+   "judge": "leak",
+   "evidence": "2  ring topology (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "bus topology",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "6  bus topology (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "mesh network",
+   "aliases": [
+    "mesh"
+   ],
+   "judge": "leak",
+   "evidence": "6  mesh network (kernel (head nouns: graph, graphs, tree, network, topology, digraph))"
+  }
+ ],
+ "womm_candidates": [
+  "Merkle tree",
+  "radix tree",
+  "AVL tree"
+ ],
+ "bitflip_candidates": [
+  "maple tree",
+  "oriented graph",
+  "interval tree"
+ ]
+}

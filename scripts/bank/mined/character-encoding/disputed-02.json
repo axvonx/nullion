@@ -1,0 +1,296 @@
+[
+ {
+  "name": "T.50 (standard)",
+  "a": {
+   "name": "T.50 (standard)",
+   "aliases": [
+    "T.50",
+    "IA5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "T.50 (standard) (Wikipedia Category:Character encoding (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "KOI character encodings",
+  "a": {
+   "name": "KOI character encodings",
+   "aliases": [
+    "KOI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KOI character encodings (Wikipedia Category:Character encoding (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Perso-Arabic Script Code for Information Interchange",
+  "a": {
+   "name": "Perso-Arabic Script Code for Information Interchange",
+   "aliases": [
+    "PASCII"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Perso-Arabic Script Code for Information Interchange (Wikipedia Category:Character encoding (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Portable character set",
+  "a": {
+   "name": "Portable character set",
+   "aliases": [
+    "POSIX portable character set"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Portable character set (Wikipedia Category:Character encoding (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ISO/IEC 10367",
+  "a": null,
+  "b": {
+   "name": "ISO/IEC 10367",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISO/IEC 10367 (Wikipedia Category:Character encoding (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ECMA-23",
+  "a": null,
+  "b": {
+   "name": "ECMA-23",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ECMA-23 (Wikipedia Category:Character encoding (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ALCOR",
+  "a": null,
+  "b": {
+   "name": "ALCOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALCOR (Wikipedia Category:Character encoding (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Digital encoding of APL symbols",
+  "a": null,
+  "b": {
+   "name": "Digital encoding of APL symbols",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital encoding of APL symbols (Wikipedia Category:Character encoding (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cork encoding",
+  "a": null,
+  "b": {
+   "name": "Cork encoding",
+   "aliases": [
+    "T1 encoding"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cork encoding (Wikipedia Category:Character encoding (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LY1 encoding",
+  "a": null,
+  "b": {
+   "name": "LY1 encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LY1 encoding (Wikipedia Category:Character encoding (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OML encoding",
+  "a": null,
+  "b": {
+   "name": "OML encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OML encoding (Wikipedia Category:Character encoding (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OMS encoding",
+  "a": null,
+  "b": {
+   "name": "OMS encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OMS encoding (Wikipedia Category:Character encoding (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OT1 encoding",
+  "a": null,
+  "b": {
+   "name": "OT1 encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OT1 encoding (Wikipedia Category:Character encoding (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IEC-P27-1",
+  "a": {
+   "name": "IEC-P27-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEC-P27-1 (Wikipedia Category:Encodings (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "ISO 6438",
+  "a": {
+   "name": "ISO 6438",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISO 6438 (Wikipedia Category:Encodings (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Portable character set",
+  "a": {
+   "name": "Portable character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Portable character set (Wikipedia Category:Encodings (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "INIS-8",
+  "a": null,
+  "b": {
+   "name": "INIS-8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INIS-8 (Wikipedia Category:Encodings (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LY1 encoding",
+  "a": null,
+  "b": {
+   "name": "LY1 encoding",
+   "aliases": [
+    "LY1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LY1 encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "OT1 encoding",
+  "a": null,
+  "b": {
+   "name": "OT1 encoding",
+   "aliases": [
+    "OT1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OT1 encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "OML encoding",
+  "a": null,
+  "b": {
+   "name": "OML encoding",
+   "aliases": [
+    "OML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OML encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "OMS encoding",
+  "a": null,
+  "b": {
+   "name": "OMS encoding",
+   "aliases": [
+    "OMS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OMS encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Macintosh Latin encoding",
+  "a": null,
+  "b": {
+   "name": "Macintosh Latin encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Macintosh Latin encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Mojikyō",
+  "a": null,
+  "b": {
+   "name": "Mojikyō",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mojikyō (Wikipedia Category:Encodings (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "MouseText",
+  "a": null,
+  "b": {
+   "name": "MouseText",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MouseText (Wikipedia Category:Encodings (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Six-bit character code",
+  "a": null,
+  "b": {
+   "name": "Six-bit character code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Six-bit character code (Wikipedia Category:Encodings (article titles))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

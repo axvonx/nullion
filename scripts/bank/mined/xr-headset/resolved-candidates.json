@@ -1,0 +1,71 @@
+{
+ "xr-headset": [
+  {
+   "name": "EyeTap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Steve Mann's named head-worn AR display"
+  },
+  {
+   "name": "Skully",
+   "aliases": [
+    "Skully (helmet)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "AR motorcycle helmet; HUD, unreleased"
+  },
+  {
+   "name": "Vuzix",
+   "aliases": [
+    "Vuzix Blade",
+    "Vuzix M400"
+   ],
+   "judge": "leak",
+   "why": "Named smart glasses line in scope"
+  },
+  {
+   "name": "Samsung Odyssey",
+   "aliases": [
+    "Odyssey+",
+    "HMD Odyssey"
+   ],
+   "judge": "race",
+   "why": "WMR OEM headset line, listed In"
+  },
+  {
+   "name": "Vive Focus",
+   "aliases": [
+    "HTC Vive Focus"
+   ],
+   "judge": "race",
+   "why": "Standalone VR line, listed sub-kind"
+  },
+  {
+   "name": "Lynx",
+   "aliases": [
+    "Lynx R-1"
+   ],
+   "judge": "race",
+   "why": "Passthrough MR headset, listed sub-kind"
+  },
+  {
+   "name": "Rokid",
+   "aliases": [
+    "Rokid Max",
+    "Rokid Glass"
+   ],
+   "judge": "race",
+   "why": "AR glasses line, listed sub-kind"
+  },
+  {
+   "name": "Lenovo Mirage",
+   "aliases": [
+    "Mirage Solo",
+    "Lenovo Mirage Solo"
+   ],
+   "judge": "heisenbug",
+   "why": "Standalone VR line, listed sub-kind"
+  }
+ ]
+}

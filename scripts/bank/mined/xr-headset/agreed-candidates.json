@@ -1,0 +1,338 @@
+{
+ "xr-headset": [
+  {
+   "name": "Oculus Rift",
+   "aliases": [
+    "Rift",
+    "Oculus Rift CV1",
+    "Oculus Rift S",
+    "Rift S",
+    "Rift DK1",
+    "Rift DK2",
+    "drv_oculus_rift",
+    "drv_oculus_rift_s"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HTC Vive",
+   "aliases": [
+    "Vive",
+    "HTC Vive XR Elite",
+    "Vive XR Elite",
+    "drv_htc_vive",
+    "Vive Pro"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Meta Quest",
+   "aliases": [
+    "Quest",
+    "Oculus Quest",
+    "Quest 2",
+    "Meta Quest 3",
+    "Meta Quest 3S",
+    "Meta Quest Pro",
+    "Quest Pro",
+    "Quest 3"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple Vision Pro",
+   "aliases": [
+    "Vision Pro"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Cardboard",
+   "aliases": [
+    "Cardboard"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Daydream",
+   "aliases": [
+    "Daydream View",
+    "Daydream"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Samsung Gear VR",
+   "aliases": [
+    "Gear VR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PlayStation VR",
+   "aliases": [
+    "PlayStation VR2",
+    "PS VR",
+    "PS VR2",
+    "PSVR",
+    "drv_psvr",
+    "PSVR2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Valve Index",
+   "aliases": [
+    "Index"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Varjo",
+   "aliases": [
+    "Varjo XR",
+    "Varjo XR-3",
+    "Varjo XR-4",
+    "Varjo VR-3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Oculus Go",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Pico",
+   "aliases": [
+    "Pico 4",
+    "Pico Neo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bigscreen Beyond",
+   "aliases": [
+    "Beyond"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AntVR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Huawei VR Glass",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Samsung Galaxy XR",
+   "aliases": [
+    "Galaxy XR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Steam Frame",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sega VR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VFX1 Headgear",
+   "aliases": [
+    "Forte VFX1",
+    "VFX1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Virtuality",
+   "aliases": [
+    "Virtuality (product)",
+    "Virtuality VR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ivan Sutherland's head-mounted 3D display",
+   "aliases": [
+    "Sword of Damocles"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nintendo Labo VR",
+   "aliases": [
+    "Nintendo Labo",
+    "Labo VR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HoloLens",
+   "aliases": [
+    "Microsoft HoloLens",
+    "HoloLens 2"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Magic Leap",
+   "aliases": [
+    "Magic Leap 1",
+    "Magic Leap 2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Glass",
+   "aliases": [
+    "Glass"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Snap Spectacles",
+   "aliases": [
+    "Spectacles",
+    "Spectacles (product)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Samsung Galaxy Glasses",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Meta smart glasses",
+   "aliases": [
+    "Ray-Ban Meta",
+    "Ray-Ban Meta glasses",
+    "Meta Ray-Ban"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Epson Moverio",
+   "aliases": [
+    "Epson Moverio BT-200",
+    "Moverio"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Q-Warrior",
+   "aliases": [
+    "BAE Q-Warrior"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Golden-i",
+   "aliases": [
+    "Kopin Golden-i"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Project Iris",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CastAR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Meta Company",
+   "aliases": [
+    "Meta 2",
+    "Meta (augmented reality company)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Daqri Smart Helmet",
+   "aliases": [
+    "Daqri"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IVAS",
+   "aliases": [
+    "Integrated Visual Augmentation System"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sensorama",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3Glasses",
+   "aliases": [
+    "drv_3glasses"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deepoon",
+   "aliases": [
+    "drv_deepoon",
+    "Deepoon VR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Virtual Boy",
+   "aliases": [
+    "Nintendo Virtual Boy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP Reverb",
+   "aliases": [
+    "Reverb G2",
+    "HP Reverb G2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pimax",
+   "aliases": [
+    "Pimax 5K",
+    "Pimax Crystal",
+    "Pimax Vision 8K"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Xreal",
+   "aliases": [
+    "Nreal",
+    "Xreal Air",
+    "Nreal Light"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VPL EyePhone",
+   "aliases": [
+    "EyePhone"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

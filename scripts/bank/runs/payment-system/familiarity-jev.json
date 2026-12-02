@@ -1,0 +1,1618 @@
+{
+ "PayPal": {
+  "score": 5.68,
+  "confidence": 0.71
+ },
+ "American Express": {
+  "score": 4.69,
+  "confidence": 0.3
+ },
+ "Mastercard": {
+  "score": 3.54,
+  "confidence": 0.01
+ },
+ "SWIFT": {
+  "score": 2.62,
+  "confidence": 0.62
+ },
+ "Visa": {
+  "score": 5.33,
+  "confidence": 0.56
+ },
+ "Stripe": {
+  "score": 4.8,
+  "confidence": 0.74
+ },
+ "Adyen": {
+  "score": 2.07,
+  "confidence": 0.66
+ },
+ "Braintree": {
+  "score": 2.38,
+  "confidence": 0.61
+ },
+ "Amazon Pay": {
+  "score": 3.28,
+  "confidence": 0.31
+ },
+ "Paytm": {
+  "score": 2.54,
+  "confidence": 0.63
+ },
+ "Wise": {
+  "score": 2.78,
+  "confidence": 0.5
+ },
+ "ACH": {
+  "score": 2.73,
+  "confidence": 0.64
+ },
+ "Apple Pay": {
+  "score": 5.03,
+  "confidence": 0.63
+ },
+ "Cash App": {
+  "score": 3.65,
+  "confidence": 0.26
+ },
+ "Google Pay": {
+  "score": 4.27,
+  "confidence": 0.48
+ },
+ "MoneyGram": {
+  "score": 2.15,
+  "confidence": 0.65
+ },
+ "Western Union": {
+  "score": 3.31,
+  "confidence": 0.23
+ },
+ "SEPA": {
+  "score": 1.99,
+  "confidence": 0.7
+ },
+ "Shop Pay": {
+  "score": 2.11,
+  "confidence": 0.66
+ },
+ "UnionPay": {
+  "score": 1.96,
+  "confidence": 0.68
+ },
+ "Venmo": {
+  "score": 4.23,
+  "confidence": 0.45
+ },
+ "WeChat Pay": {
+  "score": 2.84,
+  "confidence": 0.5
+ },
+ "Zelle": {
+  "score": 2.73,
+  "confidence": 0.5
+ },
+ "Samsung Pay": {
+  "score": 2.86,
+  "confidence": 0.46
+ },
+ "Discover": {
+  "score": 2.84,
+  "confidence": 0.43
+ },
+ "EMV": {
+  "score": 2.81,
+  "confidence": 0.6
+ },
+ "PhonePe": {
+  "score": 2.3,
+  "confidence": 0.68
+ },
+ "Authorize.Net": {
+  "score": 2.45,
+  "confidence": 0.63
+ },
+ "Worldpay": {
+  "score": 1.98,
+  "confidence": 0.66
+ },
+ "Elavon": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "First Data": {
+  "score": 1.1,
+  "confidence": 0.64
+ },
+ "Razorpay": {
+  "score": 1.99,
+  "confidence": 0.72
+ },
+ "Alipay": {
+  "score": 3.21,
+  "confidence": 0.54
+ },
+ "bKash": {
+  "score": 1.5,
+  "confidence": 0.72
+ },
+ "Bacs": {
+  "score": 1.31,
+  "confidence": 0.74
+ },
+ "Bizum": {
+  "score": 1.31,
+  "confidence": 0.77
+ },
+ "Blik": {
+  "score": 1.61,
+  "confidence": 0.65
+ },
+ "Boleto": {
+  "score": 1.42,
+  "confidence": 0.73
+ },
+ "CHAPS": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "Diners Club International": {
+  "score": 1.9,
+  "confidence": 0.5
+ },
+ "EFTPOS": {
+  "score": 2.11,
+  "confidence": 0.64
+ },
+ "EcoCash": {
+  "score": 1.06,
+  "confidence": 0.84
+ },
+ "Wero": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "FedNow": {
+  "score": 1.43,
+  "confidence": 0.69
+ },
+ "Fedwire": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "GCash": {
+  "score": 1.89,
+  "confidence": 0.7
+ },
+ "Hawala": {
+  "score": 1.14,
+  "confidence": 0.8
+ },
+ "Interac": {
+  "score": 1.78,
+  "confidence": 0.7
+ },
+ "MobilePay": {
+  "score": 1.86,
+  "confidence": 0.67
+ },
+ "M-Pesa": {
+  "score": 1.98,
+  "confidence": 0.71
+ },
+ "Mir": {
+  "score": 1.21,
+  "confidence": 0.8
+ },
+ "Orange Money": {
+  "score": 1.26,
+  "confidence": 0.8
+ },
+ "PayNow": {
+  "score": 1.88,
+  "confidence": 0.66
+ },
+ "PaysafeCard": {
+  "score": 1.73,
+  "confidence": 0.61
+ },
+ "Pix": {
+  "score": 1.54,
+  "confidence": 0.68
+ },
+ "Swish": {
+  "score": 1.45,
+  "confidence": 0.73
+ },
+ "TWINT": {
+  "score": 1.33,
+  "confidence": 0.74
+ },
+ "UPI": {
+  "score": 2.68,
+  "confidence": 0.55
+ },
+ "Vipps": {
+  "score": 1.42,
+  "confidence": 0.74
+ },
+ "WebMoney": {
+  "score": 1.3,
+  "confidence": 0.75
+ },
+ "PSD2": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "Paze": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "GoPay": {
+  "score": 1.18,
+  "confidence": 0.76
+ },
+ "Square": {
+  "score": 4.33,
+  "confidence": 0.55
+ },
+ "Klarna": {
+  "score": 2.89,
+  "confidence": 0.62
+ },
+ "Affirm": {
+  "score": 2.38,
+  "confidence": 0.66
+ },
+ "Vantiv": {
+  "score": 1.11,
+  "confidence": 0.72
+ },
+ "Worldline": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "Nexi": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "CyberSource": {
+  "score": 1.79,
+  "confidence": 0.54
+ },
+ "Checkout.com": {
+  "score": 2.15,
+  "confidence": 0.6
+ },
+ "Fiserv": {
+  "score": 1.24,
+  "confidence": 0.65
+ },
+ "Payeezy": {
+  "score": 0.57,
+  "confidence": 0.69
+ },
+ "Heartland Payment Systems": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "TSYS": {
+  "score": 1.04,
+  "confidence": 0.62
+ },
+ "Shift4": {
+  "score": 1.08,
+  "confidence": 0.77
+ },
+ "Moneris": {
+  "score": 1.01,
+  "confidence": 0.8
+ },
+ "Bambora": {
+  "score": 0.86,
+  "confidence": 0.78
+ },
+ "Nuvei": {
+  "score": 0.9,
+  "confidence": 0.77
+ },
+ "NMI": {
+  "score": 0.96,
+  "confidence": 0.64
+ },
+ "Mollie": {
+  "score": 1.32,
+  "confidence": 0.61
+ },
+ "GoCardless": {
+  "score": 1.49,
+  "confidence": 0.7
+ },
+ "Paysafe": {
+  "score": 1.48,
+  "confidence": 0.7
+ },
+ "Rapyd": {
+  "score": 1.44,
+  "confidence": 0.65
+ },
+ "Paystack": {
+  "score": 1.81,
+  "confidence": 0.7
+ },
+ "Flutterwave": {
+  "score": 1.77,
+  "confidence": 0.7
+ },
+ "Xendit": {
+  "score": 1.26,
+  "confidence": 0.78
+ },
+ "PayU": {
+  "score": 1.53,
+  "confidence": 0.69
+ },
+ "Mercado Pago": {
+  "score": 1.79,
+  "confidence": 0.7
+ },
+ "dLocal": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "EBANX": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "Redsys": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "Trustly": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "SumUp": {
+  "score": 1.85,
+  "confidence": 0.68
+ },
+ "BlueSnap": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "CardConnect": {
+  "score": 1.4,
+  "confidence": 0.7
+ },
+ "Dwolla": {
+  "score": 1.6,
+  "confidence": 0.63
+ },
+ "Boku": {
+  "score": 0.98,
+  "confidence": 0.77
+ },
+ "Airwallex": {
+  "score": 1.45,
+  "confidence": 0.71
+ },
+ "Sage Pay": {
+  "score": 1.55,
+  "confidence": 0.68
+ },
+ "Click to Pay": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "Wirecard": {
+  "score": 1.62,
+  "confidence": 0.65
+ },
+ "BluePay": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "FedACH": {
+  "score": 1.06,
+  "confidence": 0.7
+ },
+ "BASE24": {
+  "score": 0.59,
+  "confidence": 0.73
+ },
+ "BPAY": {
+  "score": 1.48,
+  "confidence": 0.72
+ },
+ "BTCPay Server": {
+  "score": 1.61,
+  "confidence": 0.64
+ },
+ "Payconiq": {
+  "score": 1.21,
+  "confidence": 0.8
+ },
+ "Bankgiro": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "CHIPS": {
+  "score": 1.31,
+  "confidence": 0.63
+ },
+ "CIPS": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "Cirrus": {
+  "score": 1.19,
+  "confidence": 0.62
+ },
+ "Pulse": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "Clover Network": {
+  "score": 1.25,
+  "confidence": 0.62
+ },
+ "Easypaisa": {
+  "score": 1.33,
+  "confidence": 0.79
+ },
+ "Faster Payments": {
+  "score": 1.29,
+  "confidence": 0.74
+ },
+ "Fortumo": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "Giropay": {
+  "score": 1.34,
+  "confidence": 0.76
+ },
+ "Girocard": {
+  "score": 1.45,
+  "confidence": 0.74
+ },
+ "Google Checkout": {
+  "score": 1.61,
+  "confidence": 0.64
+ },
+ "GrabPay": {
+  "score": 1.71,
+  "confidence": 0.7
+ },
+ "iDEAL": {
+  "score": 1.9,
+  "confidence": 0.68
+ },
+ "IMPS": {
+  "score": 1.31,
+  "confidence": 0.7
+ },
+ "ISO 8583": {
+  "score": 1.18,
+  "confidence": 0.66
+ },
+ "ISO 20022": {
+  "score": 1.58,
+  "confidence": 0.6
+ },
+ "JazzCash": {
+  "score": 1.09,
+  "confidence": 0.82
+ },
+ "Liberty Reserve": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "Link": {
+  "score": 1.23,
+  "confidence": 0.66
+ },
+ "Multibanco": {
+  "score": 1.1,
+  "confidence": 0.8
+ },
+ "NEFT": {
+  "score": 1.39,
+  "confidence": 0.73
+ },
+ "New Payments Platform": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "Neteller": {
+  "score": 1.25,
+  "confidence": 0.76
+ },
+ "Osaifu-Keitai": {
+  "score": 0.93,
+  "confidence": 0.8
+ },
+ "Paidy": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "PayPay": {
+  "score": 2.24,
+  "confidence": 0.64
+ },
+ "PayPoint": {
+  "score": 1.0,
+  "confidence": 0.8
+ },
+ "Payoneer": {
+  "score": 2.03,
+  "confidence": 0.7
+ },
+ "Qiwi": {
+  "score": 1.1,
+  "confidence": 0.8
+ },
+ "Raast": {
+  "score": 0.97,
+  "confidence": 0.76
+ },
+ "Remitly": {
+  "score": 1.4,
+  "confidence": 0.78
+ },
+ "RuPay": {
+  "score": 1.38,
+  "confidence": 0.76
+ },
+ "SET": {
+  "score": 0.92,
+  "confidence": 0.7
+ },
+ "Skrill": {
+  "score": 2.03,
+  "confidence": 0.68
+ },
+ "TARGET2": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "WorldRemit": {
+  "score": 1.51,
+  "confidence": 0.72
+ },
+ "Zettle": {
+  "score": 1.78,
+  "confidence": 0.68
+ },
+ "Bancomat": {
+  "score": 1.33,
+  "confidence": 0.72
+ },
+ "PAPSS": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Paymentwall": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "PayMe": {
+  "score": 1.2,
+  "confidence": 0.79
+ },
+ "Nagad": {
+  "score": 1.17,
+  "confidence": 0.82
+ },
+ "Kakao Pay": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "Naver Pay": {
+  "score": 1.26,
+  "confidence": 0.8
+ },
+ "LG Pay": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "Microsoft Pay": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "SberPay": {
+  "score": 1.21,
+  "confidence": 0.78
+ },
+ "2C2P": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "Speedpass": {
+  "score": 1.12,
+  "confidence": 0.8
+ },
+ "Unistream": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "BillDesk": {
+  "score": 1.21,
+  "confidence": 0.75
+ },
+ "Freecharge": {
+  "score": 1.42,
+  "confidence": 0.76
+ },
+ "MobiKwik": {
+  "score": 1.28,
+  "confidence": 0.79
+ },
+ "Touch 'n Go eWallet": {
+  "score": 1.6,
+  "confidence": 0.68
+ },
+ "Yape": {
+  "score": 1.04,
+  "confidence": 0.8
+ },
+ "PagSeguro": {
+  "score": 1.36,
+  "confidence": 0.76
+ },
+ "Hyperswitch": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "Interledger": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "EZ-Link": {
+  "score": 1.38,
+  "confidence": 0.75
+ },
+ "Bancontact": {
+  "score": 1.36,
+  "confidence": 0.76
+ },
+ "BharatPe": {
+  "score": 1.2,
+  "confidence": 0.8
+ },
+ "Hyperwallet": {
+  "score": 1.22,
+  "confidence": 0.74
+ },
+ "MultiSafepay": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "Saferpay": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Datatrans": {
+  "score": 0.88,
+  "confidence": 0.71
+ },
+ "HiPay": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "Helcim": {
+  "score": 0.82,
+  "confidence": 0.78
+ },
+ "Getnet": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "Payone": {
+  "score": 1.76,
+  "confidence": 0.52
+ },
+ "Novalnet": {
+  "score": 0.72,
+  "confidence": 0.76
+ },
+ "TrueLayer": {
+  "score": 1.02,
+  "confidence": 0.78
+ },
+ "TrustPay": {
+  "score": 0.89,
+  "confidence": 0.78
+ },
+ "Thunes": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "Finix": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "PayNearMe": {
+  "score": 1.17,
+  "confidence": 0.77
+ },
+ "Peach Payments": {
+  "score": 0.81,
+  "confidence": 0.75
+ },
+ "Mastercard Payment Gateway Services": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "Paymob": {
+  "score": 0.83,
+  "confidence": 0.78
+ },
+ "iyzico": {
+  "score": 1.17,
+  "confidence": 0.78
+ },
+ "Toss Payments": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "ECPay": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "DPO Group": {
+  "score": 0.97,
+  "confidence": 0.69
+ },
+ "AsiaPay": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Buckaroo": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "QFPay": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "Komoju": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Kushki": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Conekta": {
+  "score": 0.93,
+  "confidence": 0.8
+ },
+ "Culqi": {
+  "score": 0.72,
+  "confidence": 0.76
+ },
+ "Wompi": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "Pagar.me": {
+  "score": 1.16,
+  "confidence": 0.78
+ },
+ "Mundipagg": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "Openpay": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "Omise": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "Ogone": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "WePay": {
+  "score": 1.33,
+  "confidence": 0.67
+ },
+ "Credorax": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Clearhaus": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "Netaxept": {
+  "score": 0.71,
+  "confidence": 0.73
+ },
+ "DIBS": {
+  "score": 0.58,
+  "confidence": 0.74
+ },
+ "QuickPay": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "PayEx": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Paybox": {
+  "score": 0.88,
+  "confidence": 0.77
+ },
+ "Realex Payments": {
+  "score": 0.92,
+  "confidence": 0.78
+ },
+ "DataCash": {
+  "score": 0.92,
+  "confidence": 0.66
+ },
+ "CardStream": {
+  "score": 0.87,
+  "confidence": 0.73
+ },
+ "Paystation": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "Flo2Cash": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "eWAY": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "NAB Transact": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "BPoint": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "Qvalent": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "PayWay": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "SecurePay": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Merchant Warrior": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Fat Zebra": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "Telr": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "Borgun": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "BridgePay": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Cardknox": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "Decidir": {
+  "score": 0.78,
+  "confidence": 0.59
+ },
+ "GlobalCollect": {
+  "score": 1.0,
+  "confidence": 0.75
+ },
+ "iATS Payments": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "iTransact": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "iVeri": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "IXOPAY": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "JetPay": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "LinkPoint": {
+  "score": 1.1,
+  "confidence": 0.72
+ },
+ "Merchant e-Solutions": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "Orbital": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "PayJunction": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "PayTrace": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Paymill": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "Plug'n Pay": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "ProPay": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "PSiGate": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "SecurionPay": {
+  "score": 0.81,
+  "confidence": 0.78
+ },
+ "Skipjack": {
+  "score": 0.4,
+  "confidence": 0.76
+ },
+ "TransFirst": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "Trust Commerce": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "USA ePay": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Vanco": {
+  "score": 1.06,
+  "confidence": 0.62
+ },
+ "NACH": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "AfriGO": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "Banelco": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "BidPay": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Billpoint": {
+  "score": 0.91,
+  "confidence": 0.71
+ },
+ "BitPass": {
+  "score": 0.33,
+  "confidence": 0.83
+ },
+ "C2it": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "CyberCash": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "Cheque Truncation System": {
+  "score": 1.04,
+  "confidence": 0.75
+ },
+ "Chip Authentication Program": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "Plus": {
+  "score": 1.85,
+  "confidence": 0.05
+ },
+ "STAR": {
+  "score": 1.59,
+  "confidence": 0.21
+ },
+ "Accel": {
+  "score": 0.86,
+  "confidence": 0.55
+ },
+ "NYCE": {
+  "score": 1.06,
+  "confidence": 0.67
+ },
+ "SHAZAM": {
+  "score": 1.48,
+  "confidence": 0.26
+ },
+ "E-gold": {
+  "score": 1.08,
+  "confidence": 0.74
+ },
+ "E-Bullion": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Eurocheque": {
+  "score": 0.96,
+  "confidence": 0.8
+ },
+ "FinTS": {
+  "score": 0.95,
+  "confidence": 0.73
+ },
+ "Flattr": {
+  "score": 1.32,
+  "confidence": 0.68
+ },
+ "Flooz.com": {
+  "score": 0.8,
+  "confidence": 0.73
+ },
+ "Beenz.com": {
+  "score": 0.83,
+  "confidence": 0.75
+ },
+ "FreedomPay": {
+  "score": 0.72,
+  "confidence": 0.76
+ },
+ "GNU Taler": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Jaywan": {
+  "score": 1.16,
+  "confidence": 0.44
+ },
+ "JETCO": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "K-CASH": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Large Value Transfer System": {
+  "score": 0.71,
+  "confidence": 0.73
+ },
+ "LankaPay": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Masterpass": {
+  "score": 1.3,
+  "confidence": 0.72
+ },
+ "Meeza": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "MintChip": {
+  "score": 0.91,
+  "confidence": 0.57
+ },
+ "Mojaloop": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Mondex": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Moneo": {
+  "score": 0.73,
+  "confidence": 0.62
+ },
+ "Multicaixa": {
+  "score": 1.15,
+  "confidence": 0.81
+ },
+ "National Financial Switch": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "POLi Payments": {
+  "score": 0.69,
+  "confidence": 0.78
+ },
+ "PayPak": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "Pingit": {
+  "score": 1.23,
+  "confidence": 0.8
+ },
+ "Popmoney": {
+  "score": 1.13,
+  "confidence": 0.78
+ },
+ "QRIS": {
+  "score": 1.16,
+  "confidence": 0.75
+ },
+ "Redbanc": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "SADAD": {
+  "score": 0.93,
+  "confidence": 0.78
+ },
+ "TIPS": {
+  "score": 1.04,
+  "confidence": 0.68
+ },
+ "Telebirr": {
+  "score": 0.72,
+  "confidence": 0.77
+ },
+ "Ukash": {
+  "score": 1.14,
+  "confidence": 0.78
+ },
+ "Verve": {
+  "score": 1.02,
+  "confidence": 0.72
+ },
+ "Visa Cash": {
+  "score": 0.99,
+  "confidence": 0.64
+ },
+ "YooMoney": {
+  "score": 1.14,
+  "confidence": 0.81
+ },
+ "Edy": {
+  "score": 1.04,
+  "confidence": 0.8
+ },
+ "Waon": {
+  "score": 0.77,
+  "confidence": 0.77
+ },
+ "Quick Wertkarte": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "1Link": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "ATH": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "ATM Bersama": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "Banred": {
+  "score": 1.44,
+  "confidence": 0.3
+ },
+ "MegaLink": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "PRIMA": {
+  "score": 1.22,
+  "confidence": 0.38
+ },
+ "Shetab": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "BEFTN": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "SPFS": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "STET-CORE": {
+  "score": 0.67,
+  "confidence": 0.64
+ },
+ "PE-ACH": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "SFMS": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "MEPS+": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "Bharat Connect": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "BharatQR": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "Altyn Asyr": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Wave Money": {
+  "score": 0.9,
+  "confidence": 0.8
+ },
+ "Softcard": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Revolution Money": {
+  "score": 0.4,
+  "confidence": 0.78
+ },
+ "Telpay": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Peppercoin": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Paydiant": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "Mozido": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Merchant Customer Exchange": {
+  "score": 0.9,
+  "confidence": 0.73
+ },
+ "GreenZap": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Hundi": {
+  "score": 0.63,
+  "confidence": 0.73
+ },
+ "Universal Air Travel Plan": {
+  "score": 0.85,
+  "confidence": 0.73
+ },
+ "ASEAN Integrated QR Code Payment System": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "BRICS Pay": {
+  "score": 0.79,
+  "confidence": 0.78
+ },
+ "Belkart": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "LankaQR": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Sistema de Pagamentos em Moeda Local": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "Carta Worldwide": {
+  "score": 1.14,
+  "confidence": 0.43
+ },
+ "PayMate": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "Paym": {
+  "score": 1.65,
+  "confidence": 0.19
+ },
+ "Sham Cash": {
+  "score": 0.95,
+  "confidence": 0.51
+ },
+ "Thai QR Payment": {
+  "score": 0.85,
+  "confidence": 0.8
+ },
+ "Upay": {
+  "score": 1.23,
+  "confidence": 0.65
+ },
+ "Vcash": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "Payanywhere": {
+  "score": 1.03,
+  "confidence": 0.7
+ },
+ "Wizzit": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "LevelUp": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "Spice Money": {
+  "score": 0.7,
+  "confidence": 0.75
+ },
+ "Bangla QR": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "National Unified USSD Platform": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Simpay": {
+  "score": 0.7,
+  "confidence": 0.62
+ },
+ "Mi-Pay": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Fiuu": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "ECOMMPAY": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "IATA Pay": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "PayJustNow": {
+  "score": 0.9,
+  "confidence": 0.8
+ },
+ "Webpay": {
+  "score": 0.79,
+  "confidence": 0.68
+ },
+ "Be2bill": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Creditcall": {
+  "score": 0.85,
+  "confidence": 0.55
+ },
+ "Barclays ePDQ": {
+  "score": 0.79,
+  "confidence": 0.73
+ },
+ "Payment Express": {
+  "score": 0.89,
+  "confidence": 0.78
+ },
+ "MONEI": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Authipay": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "FacilitaPay": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Allied Wallet": {
+  "score": 0.28,
+  "confidence": 0.9
+ },
+ "Balanced": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "Banwire": {
+  "score": 1.51,
+  "confidence": 0.22
+ },
+ "Cenpos": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "Citrus Pay": {
+  "score": 0.36,
+  "confidence": 0.86
+ },
+ "MaxiPago": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Pago Fácil": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "PayConex": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "PayGate": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "Paymentez": {
+  "score": 0.72,
+  "confidence": 0.61
+ },
+ "SoEasyPay": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "Viaklix": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "Axcess MS": {
+  "score": 0.68,
+  "confidence": 0.64
+ },
+ "Token.io": {
+  "score": 0.76,
+  "confidence": 0.73
+ },
+ "PlacetoPay": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Amazon Payment Services": {
+  "score": 1.02,
+  "confidence": 0.7
+ },
+ "Forte": {
+  "score": 0.98,
+  "confidence": 0.5
+ },
+ "Merchantware": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "Optimal Payments": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "CashToCode": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "CashU": {
+  "score": 0.81,
+  "confidence": 0.78
+ },
+ "MoneyPass": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "Allpoint": {
+  "score": 1.31,
+  "confidence": 0.71
+ },
+ "InternetCash.com": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Zong": {
+  "score": 1.29,
+  "confidence": 0.36
+ },
+ "Zolotaya Korona": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "BancNet": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "SUM": {
+  "score": 1.09,
+  "confidence": 0.46
+ },
+ "Nationlink": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Banco24Horas": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "Mangopay": {
+  "score": 1.32,
+  "confidence": 0.72
+ },
+ "Paysbuy": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Remita": {
+  "score": 0.98,
+  "confidence": 0.79
+ },
+ "SUCRE": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "E-Dirham": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Billing and Settlement Plan": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "QR Ph": {
+  "score": 1.32,
+  "confidence": 0.69
+ },
+ "Lingnan Pass": {
+  "score": 0.89,
+  "confidence": 0.5
+ },
+ "PayCash": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Unified Settlement Information Space": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Hubtel": {
+  "score": 0.7,
+  "confidence": 0.75
+ }
+}

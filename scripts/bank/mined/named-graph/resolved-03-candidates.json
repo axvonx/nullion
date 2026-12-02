@@ -1,0 +1,233 @@
+{
+ "named-graph": [
+  {
+   "name": "geodetic graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "subhamiltonian graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "distance-transitive graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "symmetric graph",
+   "aliases": [
+    "arc-transitive graph"
+   ],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "semi-symmetric graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "half-transitive graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "zero-symmetric graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "walk-regular graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "self-complementary graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "asymmetric graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "apex graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "toroidal graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "partial k-tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "linear forest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named forest kind"
+  },
+  {
+   "name": "hypertree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named hypergraph variant"
+  },
+  {
+   "name": "starlike tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named tree kind"
+  },
+  {
+   "name": "biregular graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named bipartite class"
+  },
+  {
+   "name": "voltage graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph kind"
+  },
+  {
+   "name": "mixed graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph variant"
+  },
+  {
+   "name": "bidirected graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph variant"
+  },
+  {
+   "name": "disjunctive graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named scheduling graph"
+  },
+  {
+   "name": "Bratteli diagram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "graded graph, algebra-flavoured"
+  },
+  {
+   "name": "quiver",
+   "aliases": [],
+   "judge": "race",
+   "why": "directed multigraph, named kind"
+  },
+  {
+   "name": "LFR benchmark graph",
+   "aliases": [
+    "Lancichinetti–Fortunato–Radicchi benchmark"
+   ],
+   "judge": "heisenbug",
+   "why": "named benchmark network model"
+  },
+  {
+   "name": "Bianconi–Barabási model",
+   "aliases": [
+    "fitness model"
+   ],
+   "judge": "heisenbug",
+   "why": "named network model"
+  },
+  {
+   "name": "configuration model",
+   "aliases": [
+    "configuration graph"
+   ],
+   "judge": "leak",
+   "why": "named random graph model"
+  },
+  {
+   "name": "maximum-entropy random graph model",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "model family, generic name"
+  },
+  {
+   "name": "Hanan grid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named grid graph"
+  },
+  {
+   "name": "flip graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named derived graph"
+  },
+  {
+   "name": "Young–Fibonacci lattice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "poset Hasse diagram, borderline"
+  },
+  {
+   "name": "hierarchical navigable small world",
+   "aliases": [
+    "HNSW graph"
+   ],
+   "judge": "race",
+   "why": "named ANN graph"
+  },
+  {
+   "name": "Bivariegated graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "nut graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "overfull graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "well-colored graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "word-representable graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  }
+ ]
+}

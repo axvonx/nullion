@@ -1,0 +1,756 @@
+{
+ "system-on-chip": [
+  {
+   "name": "MediaTek MT2712",
+   "aliases": [
+    "MT2712"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt2712-evb (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek Helio P10",
+   "aliases": [
+    "MT6755"
+   ],
+   "judge": "race",
+   "evidence": "mt6755 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek Helio P90",
+   "aliases": [
+    "MT6779"
+   ],
+   "judge": "race",
+   "evidence": "mt6779 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek Helio X10",
+   "aliases": [
+    "MT6795"
+   ],
+   "judge": "race",
+   "evidence": "mt6795 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek Helio X20",
+   "aliases": [
+    "MT6797"
+   ],
+   "judge": "race",
+   "evidence": "mt6797 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek MT7622",
+   "aliases": [
+    "MT7622"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt7622 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek Filogic 820",
+   "aliases": [
+    "MT7981",
+    "MT7981B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt7981b (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek Filogic 830",
+   "aliases": [
+    "MT7986",
+    "MT7986A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt7986a (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek Filogic 880",
+   "aliases": [
+    "MT7988",
+    "MT7988A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt7988a (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek MT8167",
+   "aliases": [
+    "MT8167"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt8167 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek MT8173",
+   "aliases": [
+    "MT8173"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt8173 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek MT8183",
+   "aliases": [
+    "MT8183"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt8183 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek MT8186",
+   "aliases": [
+    "MT8186"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt8186 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek MT8188",
+   "aliases": [
+    "MT8188"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt8188 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek MT8192",
+   "aliases": [
+    "MT8192"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt8192 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek MT8195",
+   "aliases": [
+    "MT8195"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt8195 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek MT8365",
+   "aliases": [
+    "MT8365"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt8365 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek MT8516",
+   "aliases": [
+    "MT8516"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt8516 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek Genio 510",
+   "aliases": [
+    "MT8370"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt8370 (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek Genio 700",
+   "aliases": [
+    "MT8390"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt8390-genio-700-evk (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "MediaTek Genio 1200",
+   "aliases": [
+    "MT8395"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mt8395-genio-1200-evk (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+  },
+  {
+   "name": "QorIQ Layerscape",
+   "aliases": [
+    "Layerscape",
+    "QorIQ"
+   ],
+   "judge": "race",
+   "evidence": "qoriq-bman-portals (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "NXP LS1012A",
+   "aliases": [
+    "LS1012A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsl-ls1012a (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "NXP LS1028A",
+   "aliases": [
+    "LS1028A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsl-ls1028a (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "NXP LS1043A",
+   "aliases": [
+    "LS1043A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsl-ls1043a (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "NXP LS1046A",
+   "aliases": [
+    "LS1046A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsl-ls1046a (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "NXP LS1088A",
+   "aliases": [
+    "LS1088A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsl-ls1088a (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "NXP LS2080A",
+   "aliases": [
+    "LS2080A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsl-ls2080a (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "NXP LS2088A",
+   "aliases": [
+    "LS2088A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsl-ls2088a (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "NXP LX2160A",
+   "aliases": [
+    "LX2160A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsl-lx2160a-bluebox3 (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "NXP LX2162A",
+   "aliases": [
+    "LX2162A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsl-lx2162a (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "i.MX 8M Mini",
+   "aliases": [
+    "i.MX8MM",
+    "imx8mm"
+   ],
+   "judge": "race",
+   "evidence": "imx8mm (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "i.MX 8M Nano",
+   "aliases": [
+    "i.MX8MN",
+    "imx8mn"
+   ],
+   "judge": "race",
+   "evidence": "imx8mn (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "i.MX 8M Plus",
+   "aliases": [
+    "i.MX8MP",
+    "imx8mp"
+   ],
+   "judge": "race",
+   "evidence": "imx8mp (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "i.MX 8M Quad",
+   "aliases": [
+    "i.MX8MQ",
+    "imx8mq"
+   ],
+   "judge": "race",
+   "evidence": "imx8mq (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "i.MX 8QuadMax",
+   "aliases": [
+    "i.MX8QM",
+    "imx8qm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imx8qm (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "i.MX 8QuadXPlus",
+   "aliases": [
+    "i.MX8QXP",
+    "imx8qxp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imx8qxp (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "i.MX 8DualXPlus",
+   "aliases": [
+    "i.MX8DXP",
+    "imx8dxp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imx8dxp (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "i.MX 8DXL",
+   "aliases": [
+    "imx8dxl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imx8dxl (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "i.MX 8ULP",
+   "aliases": [
+    "imx8ulp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imx8ulp (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "i.MX 91",
+   "aliases": [
+    "imx91"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imx91 (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "i.MX 93",
+   "aliases": [
+    "imx93"
+   ],
+   "judge": "race",
+   "evidence": "imx93 (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "i.MX 94",
+   "aliases": [
+    "imx94"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imx94 (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "i.MX 95",
+   "aliases": [
+    "imx95"
+   ],
+   "judge": "race",
+   "evidence": "imx95 (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "i.MX 952",
+   "aliases": [
+    "imx952"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imx952 (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "NXP S32G2",
+   "aliases": [
+    "S32G2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "s32g2 (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "NXP S32G3",
+   "aliases": [
+    "S32G3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "s32g3 (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "NXP S32N79",
+   "aliases": [
+    "S32N79"
+   ],
+   "judge": "heisenbug",
+   "evidence": "s32n79 (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "NXP S32V234",
+   "aliases": [
+    "S32V234"
+   ],
+   "judge": "heisenbug",
+   "evidence": "s32v234 (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  {
+   "name": "Exynos 850",
+   "aliases": [
+    "exynos850"
+   ],
+   "judge": "race",
+   "evidence": "exynos850 (torvalds/linux/arch/arm64/boot/dts/exynos (file names))"
+  },
+  {
+   "name": "Exynos 990",
+   "aliases": [
+    "exynos990"
+   ],
+   "judge": "race",
+   "evidence": "exynos990 (torvalds/linux/arch/arm64/boot/dts/exynos (file names))"
+  },
+  {
+   "name": "Exynos 2200",
+   "aliases": [
+    "exynos2200"
+   ],
+   "judge": "race",
+   "evidence": "exynos2200 (torvalds/linux/arch/arm64/boot/dts/exynos (file names))"
+  },
+  {
+   "name": "Exynos 5433",
+   "aliases": [
+    "exynos5433",
+    "Exynos 5 Octa 5433"
+   ],
+   "judge": "heisenbug",
+   "evidence": "exynos5433 (torvalds/linux/arch/arm64/boot/dts/exynos (file names))"
+  },
+  {
+   "name": "Exynos 7870",
+   "aliases": [
+    "exynos7870"
+   ],
+   "judge": "heisenbug",
+   "evidence": "exynos7870 (torvalds/linux/arch/arm64/boot/dts/exynos (file names))"
+  },
+  {
+   "name": "Exynos 7885",
+   "aliases": [
+    "exynos7885"
+   ],
+   "judge": "heisenbug",
+   "evidence": "exynos7885 (torvalds/linux/arch/arm64/boot/dts/exynos (file names))"
+  },
+  {
+   "name": "Exynos 8895",
+   "aliases": [
+    "exynos8895"
+   ],
+   "judge": "race",
+   "evidence": "exynos8895 (torvalds/linux/arch/arm64/boot/dts/exynos (file names))"
+  },
+  {
+   "name": "Exynos 9810",
+   "aliases": [
+    "exynos9810"
+   ],
+   "judge": "race",
+   "evidence": "exynos9810 (torvalds/linux/arch/arm64/boot/dts/exynos (file names))"
+  },
+  {
+   "name": "Exynos Auto V9",
+   "aliases": [
+    "exynosautov9"
+   ],
+   "judge": "heisenbug",
+   "evidence": "exynosautov9 (torvalds/linux/arch/arm64/boot/dts/exynos (file names))"
+  },
+  {
+   "name": "Exynos Auto V920",
+   "aliases": [
+    "exynosautov920"
+   ],
+   "judge": "heisenbug",
+   "evidence": "exynosautov920 (torvalds/linux/arch/arm64/boot/dts/exynos (file names))"
+  },
+  {
+   "name": "Tegra K1",
+   "aliases": [
+    "tegra132"
+   ],
+   "judge": "npe",
+   "evidence": "tegra132 (torvalds/linux/arch/arm64/boot/dts/nvidia (file names))"
+  },
+  {
+   "name": "Tegra X2",
+   "aliases": [
+    "tegra186",
+    "Parker"
+   ],
+   "judge": "race",
+   "evidence": "tegra186 (torvalds/linux/arch/arm64/boot/dts/nvidia (file names))"
+  },
+  {
+   "name": "Tegra Xavier",
+   "aliases": [
+    "tegra194",
+    "Xavier"
+   ],
+   "judge": "race",
+   "evidence": "tegra194 (torvalds/linux/arch/arm64/boot/dts/nvidia (file names))"
+  },
+  {
+   "name": "Tegra X1",
+   "aliases": [
+    "tegra210"
+   ],
+   "judge": "npe",
+   "evidence": "tegra210 (torvalds/linux/arch/arm64/boot/dts/nvidia (file names))"
+  },
+  {
+   "name": "Tegra Orin",
+   "aliases": [
+    "tegra234",
+    "Orin"
+   ],
+   "judge": "race",
+   "evidence": "tegra234 (torvalds/linux/arch/arm64/boot/dts/nvidia (file names))"
+  },
+  {
+   "name": "Tegra Thor",
+   "aliases": [
+    "tegra264",
+    "Thor"
+   ],
+   "judge": "race",
+   "evidence": "tegra264 (torvalds/linux/arch/arm64/boot/dts/nvidia (file names))"
+  },
+  {
+   "name": "Apple A7",
+   "aliases": [
+    "s5l8960x"
+   ],
+   "judge": "leak",
+   "evidence": "s5l8960x (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple A8",
+   "aliases": [
+    "t7000"
+   ],
+   "judge": "leak",
+   "evidence": "t7000 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple A8X",
+   "aliases": [
+    "t7001"
+   ],
+   "judge": "race",
+   "evidence": "t7001 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple A9",
+   "aliases": [
+    "s8000",
+    "s8003"
+   ],
+   "judge": "leak",
+   "evidence": "s8000 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple A9X",
+   "aliases": [
+    "s8001"
+   ],
+   "judge": "race",
+   "evidence": "s8001 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple A10 Fusion",
+   "aliases": [
+    "t8010",
+    "Apple A10"
+   ],
+   "judge": "leak",
+   "evidence": "t8010 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple A10X Fusion",
+   "aliases": [
+    "t8011",
+    "Apple A10X"
+   ],
+   "judge": "race",
+   "evidence": "t8011 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple A11 Bionic",
+   "aliases": [
+    "t8015",
+    "Apple A11"
+   ],
+   "judge": "leak",
+   "evidence": "t8015 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple T2",
+   "aliases": [
+    "t8012"
+   ],
+   "judge": "race",
+   "evidence": "t8012 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple M1",
+   "aliases": [
+    "t8103"
+   ],
+   "judge": "off-by-one",
+   "evidence": "t8103 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple M1 Pro",
+   "aliases": [
+    "t6000"
+   ],
+   "judge": "npe",
+   "evidence": "t6000 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple M1 Max",
+   "aliases": [
+    "t6001"
+   ],
+   "judge": "npe",
+   "evidence": "t6001 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple M1 Ultra",
+   "aliases": [
+    "t6002"
+   ],
+   "judge": "npe",
+   "evidence": "t6002 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple M2",
+   "aliases": [
+    "t8112"
+   ],
+   "judge": "npe",
+   "evidence": "t8112 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple M2 Pro",
+   "aliases": [
+    "t6020"
+   ],
+   "judge": "leak",
+   "evidence": "t6020 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple M2 Max",
+   "aliases": [
+    "t6021"
+   ],
+   "judge": "leak",
+   "evidence": "t6021 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple M2 Ultra",
+   "aliases": [
+    "t6022"
+   ],
+   "judge": "leak",
+   "evidence": "t6022 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple M3",
+   "aliases": [
+    "t8122"
+   ],
+   "judge": "npe",
+   "evidence": "t8122 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple M3 Pro",
+   "aliases": [
+    "t6030"
+   ],
+   "judge": "leak",
+   "evidence": "t6030 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple M3 Max",
+   "aliases": [
+    "t6031"
+   ],
+   "judge": "leak",
+   "evidence": "t6031 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple M3 Ultra",
+   "aliases": [
+    "t6032"
+   ],
+   "judge": "leak",
+   "evidence": "t6032 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Apple M4",
+   "aliases": [
+    "t8132"
+   ],
+   "judge": "npe",
+   "evidence": "t8132 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  {
+   "name": "Versal",
+   "aliases": [
+    "Xilinx Versal",
+    "Versal ACAP"
+   ],
+   "judge": "race",
+   "evidence": "versal-net (torvalds/linux/arch/arm64/boot/dts/xilinx (file names))"
+  },
+  {
+   "name": "Versal Net",
+   "aliases": [
+    "versal-net"
+   ],
+   "judge": "heisenbug",
+   "evidence": "versal-net (torvalds/linux/arch/arm64/boot/dts/xilinx (file names))"
+  },
+  {
+   "name": "Zynq UltraScale+ MPSoC",
+   "aliases": [
+    "ZynqMP",
+    "Zynq UltraScale+"
+   ],
+   "judge": "leak",
+   "evidence": "xlnx-zynqmp-clk (torvalds/linux/arch/arm64/boot/dts/xilinx (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "Apple M1",
+  "Tegra X1",
+  "Zynq UltraScale+ MPSoC"
+ ],
+ "bitflip_candidates": [
+  "Apple T2",
+  "Tegra X2",
+  "NXP LX2160A"
+ ]
+}

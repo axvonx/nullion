@@ -1,0 +1,7376 @@
+{
+ "system-on-chip": [
+  {
+   "name": "MSM8916",
+   "aliases": [
+    "Snapdragon 410",
+    "APQ8016"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MSM8953",
+   "aliases": [
+    "Snapdragon 625"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MSM8992",
+   "aliases": [
+    "Snapdragon 808"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MSM8994",
+   "aliases": [
+    "Snapdragon 810"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MSM8996",
+   "aliases": [
+    "Snapdragon 820"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MSM8998",
+   "aliases": [
+    "Snapdragon 835"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "APQ8096",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SDM630",
+   "aliases": [
+    "Snapdragon 630"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SDM660",
+   "aliases": [
+    "Snapdragon 660"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SDM845",
+   "aliases": [
+    "Snapdragon 845"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SDM850",
+   "aliases": [
+    "Snapdragon 850"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SC7180",
+   "aliases": [
+    "Snapdragon 7c"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SC7280",
+   "aliases": [
+    "Snapdragon 7c Gen 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SC8280XP",
+   "aliases": [
+    "Snapdragon 8cx Gen 3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SM8150",
+   "aliases": [
+    "Snapdragon 855"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SM8250",
+   "aliases": [
+    "Snapdragon 865"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SM8350",
+   "aliases": [
+    "Snapdragon 888"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SM8450",
+   "aliases": [
+    "Snapdragon 8 Gen 1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SM8550",
+   "aliases": [
+    "Snapdragon 8 Gen 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SM8650",
+   "aliases": [
+    "Snapdragon 8 Gen 3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SM8750",
+   "aliases": [
+    "Snapdragon 8 Elite"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "QCS6490",
+   "aliases": [
+    "QCM6490"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "QCS404",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "QRB5165",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IPQ8074",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IPQ9574",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X1E80100",
+   "aliases": [
+    "Snapdragon X Elite"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "X1P42100",
+   "aliases": [
+    "Snapdragon X Plus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic S905",
+   "aliases": [
+    "S905",
+    "Meson GXBB",
+    "GXBB"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amlogic S905X",
+   "aliases": [
+    "S905X",
+    "Meson GXL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic S912",
+   "aliases": [
+    "S912",
+    "Meson GXM",
+    "GXM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic S922X",
+   "aliases": [
+    "S922X",
+    "Meson G12B",
+    "G12B"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic A311D",
+   "aliases": [
+    "A311D"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic S905X3",
+   "aliases": [
+    "S905X3",
+    "Meson SM1",
+    "SM1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic A311D2",
+   "aliases": [
+    "A311D2",
+    "Amlogic T7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amlogic C3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amlogic A1",
+   "aliases": [
+    "Meson A1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rockchip PX30",
+   "aliases": [
+    "PX30"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3308",
+   "aliases": [
+    "RK3308"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3326",
+   "aliases": [
+    "RK3326"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3328",
+   "aliases": [
+    "RK3328"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3368",
+   "aliases": [
+    "RK3368"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3399",
+   "aliases": [
+    "RK3399"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Rockchip RK3399Pro",
+   "aliases": [
+    "RK3399Pro"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3528",
+   "aliases": [
+    "RK3528"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3562",
+   "aliases": [
+    "RK3562"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rockchip RK3566",
+   "aliases": [
+    "RK3566"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rockchip RK3568",
+   "aliases": [
+    "RK3568"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rockchip RK3576",
+   "aliases": [
+    "RK3576"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3588",
+   "aliases": [
+    "RK3588",
+    "RK3588S"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Allwinner A64",
+   "aliases": [
+    "sun50i-a64"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Allwinner A100",
+   "aliases": [
+    "sun50i-a100"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Allwinner A133",
+   "aliases": [
+    "A133"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Allwinner H5",
+   "aliases": [
+    "sun50i-h5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Allwinner H6",
+   "aliases": [
+    "sun50i-h6"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Allwinner H616",
+   "aliases": [
+    "sun50i-h616",
+    "H618",
+    "sun50i-h618"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Allwinner H313",
+   "aliases": [
+    "sun50i-h313"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Allwinner H700",
+   "aliases": [
+    "sun50i-h700"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Allwinner A523",
+   "aliases": [
+    "sun55i-a523",
+    "A527",
+    "T527"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT2712",
+   "aliases": [
+    "MT2712",
+    "mt2712e"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek Helio P10",
+   "aliases": [
+    "MT6755"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaTek Helio P90",
+   "aliases": [
+    "MT6779"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaTek Helio X10",
+   "aliases": [
+    "MT6795"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaTek Helio X20",
+   "aliases": [
+    "MT6797"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaTek MT7622",
+   "aliases": [
+    "MT7622"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT7981",
+   "aliases": [
+    "MT7981B",
+    "Filogic 820",
+    "MediaTek Filogic 820",
+    "MT7981"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT7986",
+   "aliases": [
+    "MT7986A",
+    "Filogic 830",
+    "MediaTek Filogic 830",
+    "MT7986"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT7988",
+   "aliases": [
+    "MT7988A",
+    "Filogic 880",
+    "MediaTek Filogic 880",
+    "MT7988"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8167",
+   "aliases": [
+    "MT8167"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8173",
+   "aliases": [
+    "MT8173"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8183",
+   "aliases": [
+    "MT8183",
+    "Kompanio 500"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8186",
+   "aliases": [
+    "MT8186",
+    "Kompanio 520"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8188",
+   "aliases": [
+    "MT8188",
+    "Kompanio 838"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8192",
+   "aliases": [
+    "MT8192",
+    "Kompanio 820"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8195",
+   "aliases": [
+    "MT8195",
+    "Kompanio 1380"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8365",
+   "aliases": [
+    "MT8365",
+    "Genio 350"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek Genio 510",
+   "aliases": [
+    "MT8370"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek Genio 700",
+   "aliases": [
+    "MT8390"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek Genio 1200",
+   "aliases": [
+    "MT8395"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8516",
+   "aliases": [
+    "MT8516"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS1012A",
+   "aliases": [
+    "LS1012A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS1028A",
+   "aliases": [
+    "LS1028A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS1043A",
+   "aliases": [
+    "LS1043A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS1046A",
+   "aliases": [
+    "LS1046A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS1088A",
+   "aliases": [
+    "LS1088A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS2080A",
+   "aliases": [
+    "LS2080A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS2088A",
+   "aliases": [
+    "LS2088A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LX2160A",
+   "aliases": [
+    "LX2160A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LX2162A",
+   "aliases": [
+    "LX2162A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QorIQ Layerscape",
+   "aliases": [
+    "Layerscape",
+    "QorIQ"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8M Mini",
+   "aliases": [
+    "imx8mm",
+    "i.MX8MM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8M Nano",
+   "aliases": [
+    "imx8mn",
+    "i.MX8MN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8M Plus",
+   "aliases": [
+    "imx8mp",
+    "i.MX8MP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8M Quad",
+   "aliases": [
+    "imx8mq",
+    "i.MX8MQ"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8QuadMax",
+   "aliases": [
+    "imx8qm",
+    "i.MX8QM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8QuadXPlus",
+   "aliases": [
+    "imx8qxp",
+    "i.MX8QXP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8DualXPlus",
+   "aliases": [
+    "imx8dxp",
+    "i.MX8DXP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "i.MX 8DXL",
+   "aliases": [
+    "imx8dxl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "i.MX 8ULP",
+   "aliases": [
+    "imx8ulp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "i.MX 91",
+   "aliases": [
+    "imx91"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "i.MX 93",
+   "aliases": [
+    "imx93"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 94",
+   "aliases": [
+    "imx94"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "i.MX 95",
+   "aliases": [
+    "imx95"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 952",
+   "aliases": [
+    "imx952"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP S32G2",
+   "aliases": [
+    "S32G2",
+    "s32g274a"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP S32G3",
+   "aliases": [
+    "S32G3",
+    "s32g399a"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP S32N79",
+   "aliases": [
+    "S32N79"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP S32V234",
+   "aliases": [
+    "S32V234"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exynos 2200",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Exynos 5433",
+   "aliases": [
+    "Exynos 5 Octa 5433"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Exynos 7870",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exynos 7885",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exynos 850",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exynos 8895",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exynos 9810",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exynos 990",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Exynos Auto V9",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exynos Auto V920",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tegra X2",
+   "aliases": [
+    "tegra186",
+    "Parker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tegra Xavier",
+   "aliases": [
+    "tegra194",
+    "Xavier"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tegra X1",
+   "aliases": [
+    "tegra210"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Tegra Orin",
+   "aliases": [
+    "tegra234",
+    "Orin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tegra Thor",
+   "aliases": [
+    "tegra264",
+    "Thor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A7",
+   "aliases": [
+    "s5l8960x"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A8",
+   "aliases": [
+    "t7000"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A8X",
+   "aliases": [
+    "t7001"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A9",
+   "aliases": [
+    "s8000",
+    "s8003"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A9X",
+   "aliases": [
+    "s8001"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A10 Fusion",
+   "aliases": [
+    "t8010",
+    "Apple A10"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A10X Fusion",
+   "aliases": [
+    "t8011",
+    "Apple A10X"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple T2",
+   "aliases": [
+    "t8012"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A11 Bionic",
+   "aliases": [
+    "t8015",
+    "Apple A11",
+    "A11 Bionic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple M1",
+   "aliases": [
+    "t8103"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple M1 Pro",
+   "aliases": [
+    "t6000"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M1 Max",
+   "aliases": [
+    "t6001"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M1 Ultra",
+   "aliases": [
+    "t6002"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M2",
+   "aliases": [
+    "t8112"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M2 Pro",
+   "aliases": [
+    "t6020"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M2 Max",
+   "aliases": [
+    "t6021"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M2 Ultra",
+   "aliases": [
+    "t6022"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M3",
+   "aliases": [
+    "t8122"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M3 Pro",
+   "aliases": [
+    "t6030"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M3 Max",
+   "aliases": [
+    "t6031"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M4",
+   "aliases": [
+    "t8132"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zynq UltraScale+ MPSoC",
+   "aliases": [
+    "zynqmp",
+    "Zynq UltraScale+"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Versal",
+   "aliases": [
+    "Xilinx Versal",
+    "Versal ACAP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Versal Net",
+   "aliases": [
+    "Versal AI Edge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Snapdragon",
+   "aliases": [
+    "Qualcomm Snapdragon"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Exynos",
+   "aliases": [
+    "Samsung Exynos"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple M5",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Tegra",
+   "aliases": [
+    "Nvidia Tegra"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OMAP",
+   "aliases": [
+    "TI OMAP",
+    "Texas Instruments OMAP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Tensor",
+   "aliases": [
+    "Tensor"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AWS Graviton",
+   "aliases": [
+    "Graviton"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RP2040",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RP2350",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "STM32",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AMD APU",
+   "aliases": [
+    "Accelerated Processing Unit",
+    "AMD Accelerated Processing Unit"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple A4",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A5",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A5X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A6",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A6X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A12",
+   "aliases": [
+    "A12 Bionic",
+    "Apple A12 Bionic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A12X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A13",
+   "aliases": [
+    "A13 Bionic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A14",
+   "aliases": [
+    "A14 Bionic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A15",
+   "aliases": [
+    "A15 Bionic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A16",
+   "aliases": [
+    "A16 Bionic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A17 Pro",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A18",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A19",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple S1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple S2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sitara",
+   "aliases": [
+    "Sitara ARM processor",
+    "TI Sitara"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Allwinner A1X",
+   "aliases": [
+    "Allwinner A10"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3288",
+   "aliases": [
+    "RK3288"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Qualcomm Centriq",
+   "aliases": [
+    "Centriq"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "X-Gene",
+   "aliases": [
+    "APM X-Gene",
+    "Applied Micro X-Gene"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nomadik",
+   "aliases": [
+    "ST-Ericsson Nomadik"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NovaThor",
+   "aliases": [
+    "ST-Ericsson NovaThor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marvell Orion",
+   "aliases": [
+    "Orion",
+    "Orion5x",
+    "Marvell Orion5x"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Marvell Dove",
+   "aliases": [
+    "Dove"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSM7000",
+   "aliases": [
+    "Qualcomm MSM7000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SigmaTel STMP3700",
+   "aliases": [
+    "STMP3700"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sony Handheld Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Motorola X8 Mobile Computing System",
+   "aliases": [
+    "X8 Mobile Computing System",
+    "Motorola X8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Freedom U540",
+   "aliases": [
+    "SiFive Freedom U540"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AMD Élan",
+   "aliases": [
+    "AMD Elan",
+    "Élan"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Geode",
+   "aliases": [
+    "AMD Geode",
+    "Geode (processor)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vortex86",
+   "aliases": [
+    "DM&P Vortex86"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cypress PSoC",
+   "aliases": [
+    "PSoC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Microchip SmartFusion",
+   "aliases": [
+    "SmartFusion"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EFM32",
+   "aliases": [
+    "Silicon Labs EFM32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX",
+   "aliases": [
+    "NXP i.MX",
+    "Freescale i.MX",
+    "iMX"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NXP LPC",
+   "aliases": [
+    "LPC32xx",
+    "LPC",
+    "NXP LPC32xx"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Atmel AT91",
+   "aliases": [
+    "AT91"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hercules",
+   "aliases": [
+    "TI Hercules",
+    "Hercules microcontroller"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VEGA Microprocessors",
+   "aliases": [
+    "VEGA",
+    "C-DAC VEGA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tegra241",
+   "aliases": [
+    "NVIDIA Grace"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pistachio",
+   "aliases": [
+    "Imagination Pistachio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPEAr",
+   "aliases": [
+    "ST SPEAr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keystone",
+   "aliases": [
+    "TI Keystone"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lantiq XWAY",
+   "aliases": [
+    "XWAY",
+    "XRX200"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car H3",
+   "aliases": [
+    "r8a77951",
+    "r8a7795",
+    "r8a77950"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "R-Car M3-W",
+   "aliases": [
+    "r8a77960",
+    "r8a7796"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "R-Car M3-N",
+   "aliases": [
+    "r8a77965"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car V3M",
+   "aliases": [
+    "r8a77970"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car V3H",
+   "aliases": [
+    "r8a77980"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car E3",
+   "aliases": [
+    "r8a77990"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car D3",
+   "aliases": [
+    "r8a77995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car V3U",
+   "aliases": [
+    "r8a779a0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car S4",
+   "aliases": [
+    "r8a779f0",
+    "R-Car S4-8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car V4H",
+   "aliases": [
+    "r8a779g0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/G2L",
+   "aliases": [
+    "r9a07g044",
+    "rzg2l"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/G2M",
+   "aliases": [
+    "r8a774a1",
+    "RZG2M"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/G2N",
+   "aliases": [
+    "r8a774b1",
+    "RZG2N"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/G2H",
+   "aliases": [
+    "r8a774e1",
+    "RZG2H"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/G2E",
+   "aliases": [
+    "r8a774c0",
+    "RZG2E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/G2UL",
+   "aliases": [
+    "r9a07g043",
+    "rzg2ul"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/V2L",
+   "aliases": [
+    "r9a07g054"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/V2H",
+   "aliases": [
+    "r9a09g057",
+    "rzv2h"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/T2H",
+   "aliases": [
+    "r9a09g077",
+    "rzt2h"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI AM62x",
+   "aliases": [
+    "AM62x",
+    "AM625",
+    "k3-am62",
+    "AM62"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TI AM64x",
+   "aliases": [
+    "AM64x",
+    "AM642",
+    "k3-am64",
+    "AM64"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TI AM65x",
+   "aliases": [
+    "AM65x",
+    "AM654",
+    "k3-am65",
+    "AM65"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TI AM62A",
+   "aliases": [
+    "AM62Ax",
+    "k3-am62a",
+    "AM62A",
+    "AM62A7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI AM62P",
+   "aliases": [
+    "AM62Px",
+    "k3-am62p",
+    "AM62P",
+    "AM62P5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI AM68",
+   "aliases": [
+    "AM68x",
+    "AM68"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI AM69",
+   "aliases": [
+    "AM69x",
+    "AM69"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI J721E",
+   "aliases": [
+    "k3-j721e",
+    "TDA4VM",
+    "J721E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI J7200",
+   "aliases": [
+    "k3-j7200",
+    "J7200"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI J721S2",
+   "aliases": [
+    "k3-j721s2",
+    "J721S2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI J784S4",
+   "aliases": [
+    "k3-j784s4",
+    "J784S4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI J722S",
+   "aliases": [
+    "k3-j722s",
+    "J722S"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSM8917",
+   "aliases": [
+    "Snapdragon 425"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MSM8937",
+   "aliases": [
+    "Snapdragon 430"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MSM8939",
+   "aliases": [
+    "Snapdragon 615"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "QDU1000",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amlogic A113",
+   "aliases": [
+    "Meson AXG",
+    "Amlogic AXG"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amlogic S905X5",
+   "aliases": [
+    "S905X5",
+    "Amlogic S6"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SDM670",
+   "aliases": [
+    "Snapdragon 670"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SC8180X",
+   "aliases": [
+    "Snapdragon 8cx"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "QCS8550",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SA8155P",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SA8295P",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IPQ6018",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amlogic S905D",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic S4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek Dimensity 1200",
+   "aliases": [
+    "MT6893"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaTek Kompanio Ultra 910",
+   "aliases": [
+    "MT8196"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS2081A",
+   "aliases": [
+    "LS2081A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "i.MX 8",
+   "aliases": [
+    "imx8"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8DualX",
+   "aliases": [
+    "imx8dx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "i.MX 943",
+   "aliases": [
+    "imx943"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exynos 7420",
+   "aliases": [
+    "exynos7"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tegra K1",
+   "aliases": [
+    "Tegra K1 64-bit",
+    "tegra132"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M3 Ultra",
+   "aliases": [
+    "t6032"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple silicon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Atom SoC",
+   "aliases": [
+    "Intel Atom SoC"
+   ],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Apple A20 Pro",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Octeon",
+   "aliases": [
+    "Marvell Octeon",
+    "Cavium Octeon",
+    "CN6XXX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BCM63xx",
+   "aliases": [
+    "Broadcom BCM63xx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AM43xx",
+   "aliases": [
+    "TI AM43xx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car",
+   "aliases": [
+    "Renesas R-Car"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "R-Car V4M",
+   "aliases": [
+    "r8a779h0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/G2LC",
+   "aliases": [
+    "rzg2lc",
+    "r9a07g044c2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/G3S",
+   "aliases": [
+    "rzg3s",
+    "r9a08g045"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/V2N",
+   "aliases": [
+    "rzv2n",
+    "r9a09g056"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/N2H",
+   "aliases": [
+    "rzn2h",
+    "r9a09g087"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "MSM8916",
+    "b": "APQ8096",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8916",
+    "b": "SDM630",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8916",
+    "b": "SDM660",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8916",
+    "b": "SDM845",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8916",
+    "b": "SDM850",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8916",
+    "b": "SC7180",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8916",
+    "b": "SM8150",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8916",
+    "b": "SM8250",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8916",
+    "b": "SM8350",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8916",
+    "b": "SM8450",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8916",
+    "b": "Snapdragon",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MSM8916",
+    "b": "SDM670",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8916",
+    "b": "SC8180X",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8953",
+    "b": "SDM630",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8953",
+    "b": "SDM660",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8953",
+    "b": "SDM845",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8953",
+    "b": "SDM850",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8953",
+    "b": "SC7180",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8953",
+    "b": "SC7280",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8953",
+    "b": "SM8150",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8953",
+    "b": "SM8250",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8953",
+    "b": "SM8350",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8953",
+    "b": "SM8550",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8953",
+    "b": "Snapdragon",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MSM8953",
+    "b": "SDM670",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8953",
+    "b": "SC8180X",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "SDM630",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "SDM660",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "SDM845",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "SDM850",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "SC7180",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "SM8150",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "SM8250",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "SM8350",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "SM8450",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "SM8550",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "SM8650",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "SM8750",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "Snapdragon",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "SDM670",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8992",
+    "b": "SC8180X",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "SDM630",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "SDM660",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "SDM845",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "SDM850",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "SC7180",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "SM8150",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "SM8250",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "SM8350",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "SM8450",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "SM8550",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "SM8650",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "SM8750",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "Snapdragon",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "SDM670",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8994",
+    "b": "SC8180X",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SDM630",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SDM660",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SDM845",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SDM850",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SC7180",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SC7280",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SM8150",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SM8250",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SM8350",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SM8450",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SM8550",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SM8650",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SM8750",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "Snapdragon",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SDM670",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8996",
+    "b": "SC8180X",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SDM630",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SDM660",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SDM845",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SDM850",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SC7180",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SC8280XP",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SM8150",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SM8250",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SM8350",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SM8450",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SM8550",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SM8650",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SM8750",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "Snapdragon",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SDM670",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8998",
+    "b": "SC8180X",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM630",
+    "b": "SC7180",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM630",
+    "b": "SM8150",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM630",
+    "b": "SM8250",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM630",
+    "b": "SM8350",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM630",
+    "b": "SM8650",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM630",
+    "b": "Snapdragon",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SDM630",
+    "b": "MSM8917",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM630",
+    "b": "MSM8937",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM630",
+    "b": "MSM8939",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM630",
+    "b": "SC8180X",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM660",
+    "b": "SC7180",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM660",
+    "b": "SM8150",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM660",
+    "b": "SM8250",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM660",
+    "b": "SM8350",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM660",
+    "b": "Snapdragon",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SDM660",
+    "b": "MSM8917",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM660",
+    "b": "MSM8937",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM660",
+    "b": "MSM8939",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM660",
+    "b": "SC8180X",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM845",
+    "b": "SC7180",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM845",
+    "b": "SM8150",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM845",
+    "b": "SM8250",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM845",
+    "b": "SM8350",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM845",
+    "b": "SM8450",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM845",
+    "b": "SM8550",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM845",
+    "b": "SM8650",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM845",
+    "b": "SM8750",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM845",
+    "b": "Snapdragon",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SDM845",
+    "b": "MSM8917",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM845",
+    "b": "MSM8937",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM845",
+    "b": "MSM8939",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM845",
+    "b": "SC8180X",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM850",
+    "b": "SC7180",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM850",
+    "b": "SM8150",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM850",
+    "b": "SM8250",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM850",
+    "b": "SM8350",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM850",
+    "b": "SM8450",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM850",
+    "b": "SM8550",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM850",
+    "b": "SM8650",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM850",
+    "b": "SM8750",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM850",
+    "b": "Snapdragon",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SDM850",
+    "b": "MSM8917",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM850",
+    "b": "MSM8937",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM850",
+    "b": "MSM8939",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDM850",
+    "b": "SC8180X",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7180",
+    "b": "SC8280XP",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7180",
+    "b": "SM8150",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7180",
+    "b": "SM8250",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7180",
+    "b": "SM8350",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7180",
+    "b": "Snapdragon",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SC7180",
+    "b": "MSM8917",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7180",
+    "b": "MSM8937",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7180",
+    "b": "MSM8939",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7180",
+    "b": "SDM670",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7180",
+    "b": "SC8180X",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7280",
+    "b": "SC8280XP",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7280",
+    "b": "SM8450",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7280",
+    "b": "SM8550",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7280",
+    "b": "SM8650",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7280",
+    "b": "Snapdragon",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SC7280",
+    "b": "MSM8917",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7280",
+    "b": "SDM670",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC7280",
+    "b": "SC8180X",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC8280XP",
+    "b": "SM8450",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC8280XP",
+    "b": "SM8550",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC8280XP",
+    "b": "SM8650",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SC8280XP",
+    "b": "Snapdragon",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SC8280XP",
+    "b": "SC8180X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SM8150",
+    "b": "Snapdragon",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SM8150",
+    "b": "MSM8917",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8150",
+    "b": "MSM8937",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8150",
+    "b": "MSM8939",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8150",
+    "b": "SDM670",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8150",
+    "b": "SC8180X",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8250",
+    "b": "Snapdragon",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SM8250",
+    "b": "MSM8917",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8250",
+    "b": "MSM8937",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8250",
+    "b": "MSM8939",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8250",
+    "b": "SDM670",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8250",
+    "b": "SC8180X",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8350",
+    "b": "Snapdragon",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SM8350",
+    "b": "MSM8917",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8350",
+    "b": "MSM8937",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8350",
+    "b": "MSM8939",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8350",
+    "b": "SDM670",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8350",
+    "b": "SC8180X",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8450",
+    "b": "Snapdragon",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SM8450",
+    "b": "MSM8939",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8450",
+    "b": "SC8180X",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8550",
+    "b": "Snapdragon",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SM8550",
+    "b": "MSM8917",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8550",
+    "b": "SC8180X",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8650",
+    "b": "Snapdragon",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SM8650",
+    "b": "MSM8937",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8650",
+    "b": "SC8180X",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8750",
+    "b": "X1E80100",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM8750",
+    "b": "Snapdragon",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SM8750",
+    "b": "SC8180X",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "X1E80100",
+    "b": "X1P42100",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "X1E80100",
+    "b": "Snapdragon",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "X1E80100",
+    "b": "SC8180X",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "X1P42100",
+    "b": "Snapdragon",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "X1P42100",
+    "b": "SC8180X",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S905",
+    "b": "Amlogic S905X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Amlogic S905",
+    "b": "Amlogic S922X",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S905",
+    "b": "Amlogic S905X3",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S905",
+    "b": "Amlogic S905X5",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S905",
+    "b": "Amlogic S905D",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Amlogic S905X",
+    "b": "Amlogic S912",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S905X",
+    "b": "Amlogic S905X3",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S905X",
+    "b": "Amlogic A113",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S905X",
+    "b": "Amlogic S905X5",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S905X",
+    "b": "Amlogic S905D",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Amlogic S905X",
+    "b": "Amlogic S4",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S912",
+    "b": "Amlogic S922X",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S912",
+    "b": "Amlogic S905X3",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S912",
+    "b": "Amlogic A311D2",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S912",
+    "b": "Amlogic A1",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S912",
+    "b": "Amlogic A113",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S912",
+    "b": "Amlogic S905X5",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S912",
+    "b": "Amlogic S905D",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S922X",
+    "b": "Amlogic S905X3",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S922X",
+    "b": "Amlogic A1",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S922X",
+    "b": "Amlogic S905X5",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S922X",
+    "b": "Amlogic S905D",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S922X",
+    "b": "Amlogic S4",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic A311D",
+    "b": "Amlogic A311D2",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Amlogic A311D",
+    "b": "Amlogic C3",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic A311D",
+    "b": "Amlogic A1",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic A311D",
+    "b": "Amlogic A113",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S905X3",
+    "b": "Amlogic A1",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S905X3",
+    "b": "Amlogic S905D",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic A311D2",
+    "b": "Amlogic C3",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic A311D2",
+    "b": "Amlogic A1",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic A311D2",
+    "b": "Amlogic A113",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic A311D2",
+    "b": "Amlogic S905X5",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic A311D2",
+    "b": "Amlogic S4",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic C3",
+    "b": "Amlogic A1",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic C3",
+    "b": "Amlogic A113",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic C3",
+    "b": "Amlogic S905X5",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic C3",
+    "b": "Amlogic S4",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic A1",
+    "b": "Amlogic S905X5",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic A1",
+    "b": "Amlogic S4",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rockchip PX30",
+    "b": "Rockchip RK3308",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rockchip RK3308",
+    "b": "Rockchip RK3399Pro",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rockchip RK3326",
+    "b": "Rockchip RK3399Pro",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rockchip RK3328",
+    "b": "Rockchip RK3399Pro",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rockchip RK3368",
+    "b": "Rockchip RK3399Pro",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rockchip RK3399",
+    "b": "Rockchip RK3399Pro",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Allwinner A64",
+    "b": "Allwinner H5",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Allwinner A64",
+    "b": "Allwinner H6",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner A64",
+    "b": "Allwinner H616",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner A64",
+    "b": "Allwinner A1X",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner A100",
+    "b": "Allwinner H5",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Allwinner A100",
+    "b": "Allwinner H6",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner A100",
+    "b": "Allwinner H616",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner A100",
+    "b": "Allwinner H313",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner A100",
+    "b": "Allwinner H700",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Allwinner A100",
+    "b": "Allwinner A1X",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner A133",
+    "b": "Allwinner H5",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner A133",
+    "b": "Allwinner H6",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner A133",
+    "b": "Allwinner H616",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner A133",
+    "b": "Allwinner H313",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner A133",
+    "b": "Allwinner A1X",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Allwinner H5",
+    "b": "Allwinner A523",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner H5",
+    "b": "Allwinner A1X",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner H6",
+    "b": "Allwinner A523",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner H6",
+    "b": "Allwinner A1X",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner H616",
+    "b": "Allwinner A1X",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner H313",
+    "b": "Allwinner A523",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner H313",
+    "b": "Allwinner A1X",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner H700",
+    "b": "Allwinner A1X",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allwinner A523",
+    "b": "Allwinner A1X",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio P10",
+    "b": "MediaTek Helio X10",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio P10",
+    "b": "MediaTek Helio X20",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio P10",
+    "b": "MediaTek Genio 510",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio P10",
+    "b": "MediaTek Genio 700",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio P10",
+    "b": "MediaTek Genio 1200",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio P90",
+    "b": "MediaTek Helio X10",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio P90",
+    "b": "MediaTek Helio X20",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio P90",
+    "b": "MediaTek Genio 510",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio P90",
+    "b": "MediaTek Genio 700",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio X10",
+    "b": "MediaTek Genio 510",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio X10",
+    "b": "MediaTek Genio 700",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio X10",
+    "b": "MediaTek Genio 1200",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio X20",
+    "b": "MediaTek Genio 510",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio X20",
+    "b": "MediaTek Genio 700",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Helio X20",
+    "b": "MediaTek Genio 1200",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek MT8167",
+    "b": "MediaTek Kompanio Ultra 910",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek MT8186",
+    "b": "MediaTek Kompanio Ultra 910",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek MT8192",
+    "b": "MediaTek Kompanio Ultra 910",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek MT8195",
+    "b": "MediaTek Genio 1200",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek MT8195",
+    "b": "MediaTek Kompanio Ultra 910",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek MT8365",
+    "b": "MediaTek Genio 1200",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek Genio 1200",
+    "b": "MediaTek Dimensity 1200",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaTek MT8516",
+    "b": "MediaTek Kompanio Ultra 910",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Mini",
+    "b": "i.MX 8M Nano",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Mini",
+    "b": "i.MX 8M Plus",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Mini",
+    "b": "i.MX 8M Quad",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Mini",
+    "b": "i.MX 8QuadMax",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Mini",
+    "b": "i.MX",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Mini",
+    "b": "i.MX 8",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Nano",
+    "b": "i.MX 8M Plus",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Nano",
+    "b": "i.MX 8M Quad",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Nano",
+    "b": "i.MX 8QuadMax",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Nano",
+    "b": "i.MX",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Nano",
+    "b": "i.MX 8",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Plus",
+    "b": "i.MX 8M Quad",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Plus",
+    "b": "i.MX 8QuadMax",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Plus",
+    "b": "i.MX 8QuadXPlus",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Plus",
+    "b": "i.MX 8DualXPlus",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Plus",
+    "b": "i.MX 8ULP",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Plus",
+    "b": "i.MX",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Plus",
+    "b": "i.MX 8",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Quad",
+    "b": "i.MX 8QuadMax",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Quad",
+    "b": "i.MX 8QuadXPlus",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Quad",
+    "b": "i.MX",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8M Quad",
+    "b": "i.MX 8",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadMax",
+    "b": "i.MX 8QuadXPlus",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadMax",
+    "b": "i.MX 8DualXPlus",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadMax",
+    "b": "i.MX 8DXL",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadMax",
+    "b": "i.MX 8ULP",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadMax",
+    "b": "i.MX 91",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadMax",
+    "b": "i.MX 93",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadMax",
+    "b": "i.MX 94",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadMax",
+    "b": "i.MX 95",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadMax",
+    "b": "i.MX 952",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadMax",
+    "b": "i.MX",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadMax",
+    "b": "i.MX 8",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadMax",
+    "b": "i.MX 8DualX",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadMax",
+    "b": "i.MX 943",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadXPlus",
+    "b": "i.MX 8DualXPlus",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadXPlus",
+    "b": "i.MX 8DXL",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadXPlus",
+    "b": "i.MX 8ULP",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadXPlus",
+    "b": "i.MX 91",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadXPlus",
+    "b": "i.MX 93",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadXPlus",
+    "b": "i.MX 94",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadXPlus",
+    "b": "i.MX 95",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadXPlus",
+    "b": "i.MX 952",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadXPlus",
+    "b": "i.MX",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadXPlus",
+    "b": "i.MX 8",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadXPlus",
+    "b": "i.MX 8DualX",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8QuadXPlus",
+    "b": "i.MX 943",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8DualXPlus",
+    "b": "i.MX 8DXL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8DualXPlus",
+    "b": "i.MX 8ULP",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8DualXPlus",
+    "b": "i.MX 91",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8DualXPlus",
+    "b": "i.MX 93",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8DualXPlus",
+    "b": "i.MX 94",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8DualXPlus",
+    "b": "i.MX 95",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8DualXPlus",
+    "b": "i.MX 952",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8DualXPlus",
+    "b": "i.MX",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8DualXPlus",
+    "b": "i.MX 8",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8DualXPlus",
+    "b": "i.MX 8DualX",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8DualXPlus",
+    "b": "i.MX 943",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8DXL",
+    "b": "i.MX 8ULP",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8DXL",
+    "b": "i.MX 91",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8DXL",
+    "b": "i.MX 93",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8DXL",
+    "b": "i.MX 94",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8DXL",
+    "b": "i.MX 95",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8DXL",
+    "b": "i.MX 952",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8DXL",
+    "b": "i.MX",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8DXL",
+    "b": "i.MX 8",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8DXL",
+    "b": "i.MX 8DualX",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8DXL",
+    "b": "i.MX 943",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8ULP",
+    "b": "i.MX 91",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8ULP",
+    "b": "i.MX 93",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8ULP",
+    "b": "i.MX 94",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8ULP",
+    "b": "i.MX 95",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8ULP",
+    "b": "i.MX 952",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8ULP",
+    "b": "i.MX",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8ULP",
+    "b": "i.MX 8",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8ULP",
+    "b": "i.MX 8DualX",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8ULP",
+    "b": "i.MX 943",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 91",
+    "b": "i.MX",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 91",
+    "b": "i.MX 8DualX",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 93",
+    "b": "i.MX",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 93",
+    "b": "i.MX 8DualX",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 94",
+    "b": "i.MX",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 94",
+    "b": "i.MX 8DualX",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 95",
+    "b": "i.MX",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 95",
+    "b": "i.MX 8DualX",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 952",
+    "b": "i.MX",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 952",
+    "b": "i.MX 8DualX",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP S32G2",
+    "b": "NXP S32V234",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP S32G3",
+    "b": "NXP S32V234",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Exynos 2200",
+    "b": "Exynos",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Exynos 5433",
+    "b": "Exynos",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Exynos 7870",
+    "b": "Exynos",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Exynos 7885",
+    "b": "Exynos",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Exynos 850",
+    "b": "Exynos",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Exynos 8895",
+    "b": "Exynos",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Exynos 9810",
+    "b": "Exynos",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Exynos 990",
+    "b": "Exynos",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Exynos Auto V9",
+    "b": "Exynos",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Exynos Auto V920",
+    "b": "Exynos",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tegra X2",
+    "b": "Tegra Xavier",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tegra X2",
+    "b": "Tegra Orin",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra X2",
+    "b": "Tegra Thor",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra X2",
+    "b": "Tegra",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tegra X2",
+    "b": "Tegra241",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra X2",
+    "b": "Tegra K1",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra Xavier",
+    "b": "Tegra X1",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra Xavier",
+    "b": "Tegra Orin",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra Xavier",
+    "b": "Tegra Thor",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra Xavier",
+    "b": "Tegra",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tegra Xavier",
+    "b": "Tegra241",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra Xavier",
+    "b": "Tegra K1",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra X1",
+    "b": "Tegra Orin",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra X1",
+    "b": "Tegra Thor",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra X1",
+    "b": "Tegra",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tegra X1",
+    "b": "Tegra241",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra X1",
+    "b": "Tegra K1",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tegra Orin",
+    "b": "Tegra Thor",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra Orin",
+    "b": "Tegra",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tegra Orin",
+    "b": "Tegra241",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra Orin",
+    "b": "Tegra K1",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra Thor",
+    "b": "Tegra",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tegra Thor",
+    "b": "Tegra241",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra Thor",
+    "b": "Tegra K1",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A7",
+    "b": "Apple A8X",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A7",
+    "b": "Apple A9X",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A7",
+    "b": "Apple A10 Fusion",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A7",
+    "b": "Apple A10X Fusion",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A7",
+    "b": "Apple A11 Bionic",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A7",
+    "b": "Apple A5X",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A7",
+    "b": "Apple A6X",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A7",
+    "b": "Apple A12X",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A7",
+    "b": "Apple A17 Pro",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8",
+    "b": "Apple A8X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple A8",
+    "b": "Apple A9X",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8",
+    "b": "Apple A10 Fusion",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8",
+    "b": "Apple A10X Fusion",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8",
+    "b": "Apple A11 Bionic",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8",
+    "b": "Apple M1 Pro",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8",
+    "b": "Apple A5X",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8",
+    "b": "Apple A6X",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8",
+    "b": "Apple A12X",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple A9",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple A10 Fusion",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple A10X Fusion",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple A11 Bionic",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple M1 Max",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple M2 Max",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple M3 Max",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple A4",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple A5",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple A6",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple A12",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple A13",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple A14",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple A15",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple A16",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple A18",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A8X",
+    "b": "Apple A19",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9",
+    "b": "Apple A9X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple A9",
+    "b": "Apple A10 Fusion",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9",
+    "b": "Apple A10X Fusion",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9",
+    "b": "Apple A11 Bionic",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9",
+    "b": "Apple A5X",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9",
+    "b": "Apple A6X",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9",
+    "b": "Apple A12X",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple A10 Fusion",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple A10X Fusion",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple A11 Bionic",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple M1 Max",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple M2 Max",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple M3 Max",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple A4",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple A5",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple A6",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple A12",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple A13",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple A14",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple A15",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple A16",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple A18",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A9X",
+    "b": "Apple A19",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A10X Fusion",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple T2",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A11 Bionic",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple M1",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A4",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A5",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A5X",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A6",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A6X",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A12",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A12X",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A13",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A14",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A15",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A16",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A18",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple A19",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10 Fusion",
+    "b": "Apple S1",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple T2",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple A11 Bionic",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple M1",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple M2",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple A4",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple A5",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple A5X",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple A6",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple A6X",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple A12",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple A12X",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple A13",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple A14",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple A15",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple A16",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple A18",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple A19",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A10X Fusion",
+    "b": "Apple S1",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple T2",
+    "b": "Apple A11 Bionic",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple T2",
+    "b": "Apple M2",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple T2",
+    "b": "Apple M3",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple T2",
+    "b": "Apple M4",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple T2",
+    "b": "Apple A12",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple T2",
+    "b": "Apple A12X",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple T2",
+    "b": "Apple S2",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple M1",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple A4",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple A5",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple A5X",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple A6",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple A6X",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple A12",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple A12X",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple A13",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple A14",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple A15",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple A16",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple A18",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple A19",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A11 Bionic",
+    "b": "Apple S1",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M1",
+    "b": "Apple M1 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M1",
+    "b": "Apple M1 Max",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M1",
+    "b": "Apple M1 Ultra",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M1",
+    "b": "Apple A12",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M1",
+    "b": "Apple A12X",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M1",
+    "b": "Apple A13",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M1",
+    "b": "Apple A14",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M1",
+    "b": "Apple A15",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M1",
+    "b": "Apple A16",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M1",
+    "b": "Apple A18",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M1",
+    "b": "Apple A19",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M1",
+    "b": "Apple S1",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M1 Pro",
+    "b": "Apple M1 Max",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M1 Pro",
+    "b": "Apple M1 Ultra",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M1 Pro",
+    "b": "Apple A17 Pro",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M1 Pro",
+    "b": "Apple A20 Pro",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M1 Max",
+    "b": "Apple M1 Ultra",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M1 Max",
+    "b": "Apple M2 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M1 Max",
+    "b": "Apple M3 Pro",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M1 Max",
+    "b": "Apple A5X",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M1 Max",
+    "b": "Apple A6X",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M1 Ultra",
+    "b": "Apple M2 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M1 Ultra",
+    "b": "Apple M2 Max",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M1 Ultra",
+    "b": "Apple M3 Pro",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M2",
+    "b": "Apple M2 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M2",
+    "b": "Apple M2 Max",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M2",
+    "b": "Apple M2 Ultra",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M2",
+    "b": "Apple A12",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M2",
+    "b": "Apple A12X",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M2",
+    "b": "Apple S2",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M2 Pro",
+    "b": "Apple M2 Max",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M2 Pro",
+    "b": "Apple M2 Ultra",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M2 Pro",
+    "b": "Apple A17 Pro",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M2 Pro",
+    "b": "Apple M3 Ultra",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M2 Pro",
+    "b": "Apple A20 Pro",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M2 Max",
+    "b": "Apple M2 Ultra",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M2 Max",
+    "b": "Apple A5X",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M2 Max",
+    "b": "Apple A6X",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M2 Max",
+    "b": "Apple M3 Ultra",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M3",
+    "b": "Apple M3 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M3",
+    "b": "Apple M3 Max",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M3",
+    "b": "Apple A13",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M3",
+    "b": "Apple M3 Ultra",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M3 Pro",
+    "b": "Apple M3 Max",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M3 Pro",
+    "b": "Apple A17 Pro",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M3 Pro",
+    "b": "Apple M3 Ultra",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M3 Pro",
+    "b": "Apple A20 Pro",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M3 Max",
+    "b": "Apple A5X",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M3 Max",
+    "b": "Apple A6X",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M3 Max",
+    "b": "Apple M3 Ultra",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M4",
+    "b": "Apple A4",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M4",
+    "b": "Apple A14",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Versal",
+    "b": "Versal Net",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Snapdragon",
+    "b": "MSM8917",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Snapdragon",
+    "b": "MSM8937",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Snapdragon",
+    "b": "MSM8939",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Snapdragon",
+    "b": "SDM670",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Snapdragon",
+    "b": "SC8180X",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Exynos",
+    "b": "Exynos 7420",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple M5",
+    "b": "Apple A5",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M5",
+    "b": "Apple A5X",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple M5",
+    "b": "Apple A15",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra",
+    "b": "Tegra241",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tegra",
+    "b": "Tegra K1",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple A4",
+    "b": "Apple A5X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple A4",
+    "b": "Apple A6X",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A4",
+    "b": "Apple A12X",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A5",
+    "b": "Apple A5X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple A5",
+    "b": "Apple A6X",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A5",
+    "b": "Apple A12X",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A5X",
+    "b": "Apple A6",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A5X",
+    "b": "Apple A12",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A5X",
+    "b": "Apple A13",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A5X",
+    "b": "Apple A14",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A5X",
+    "b": "Apple A15",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A5X",
+    "b": "Apple A16",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A5X",
+    "b": "Apple A18",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A5X",
+    "b": "Apple A19",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A6",
+    "b": "Apple A6X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple A6",
+    "b": "Apple A12X",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A6X",
+    "b": "Apple A12",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A6X",
+    "b": "Apple A13",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A6X",
+    "b": "Apple A14",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A6X",
+    "b": "Apple A15",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A6X",
+    "b": "Apple A16",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A6X",
+    "b": "Apple A18",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A6X",
+    "b": "Apple A19",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A12",
+    "b": "Apple A12X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple A12",
+    "b": "Apple S1",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A12",
+    "b": "Apple S2",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A12X",
+    "b": "Apple A13",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple A12X",
+    "b": "Apple A14",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A12X",
+    "b": "Apple A15",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A12X",
+    "b": "Apple A16",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A12X",
+    "b": "Apple A18",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A12X",
+    "b": "Apple A19",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A12X",
+    "b": "Apple S1",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A12X",
+    "b": "Apple S2",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A13",
+    "b": "Apple S1",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A14",
+    "b": "Apple S1",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A15",
+    "b": "Apple S1",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A16",
+    "b": "Apple S1",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A18",
+    "b": "Apple S1",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple A19",
+    "b": "Apple S1",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nomadik",
+    "b": "NovaThor",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marvell Orion",
+    "b": "Octeon",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marvell Dove",
+    "b": "Octeon",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX",
+    "b": "i.MX 8",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX",
+    "b": "i.MX 8DualX",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX",
+    "b": "i.MX 943",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tegra241",
+    "b": "Tegra K1",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "R-Car M3-W",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "R-Car M3-N",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "R-Car V3M",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "R-Car V3H",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "R-Car E3",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "R-Car D3",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "R-Car V3U",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "R-Car S4",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "R-Car V4H",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "RZ/G2M",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "RZ/G2N",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "RZ/G2H",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "RZ/G2E",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "R-Car",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car H3",
+    "b": "R-Car V4M",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-W",
+    "b": "R-Car M3-N",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car M3-W",
+    "b": "R-Car V3M",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-W",
+    "b": "R-Car V3H",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-W",
+    "b": "R-Car E3",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-W",
+    "b": "R-Car D3",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-W",
+    "b": "R-Car V3U",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-W",
+    "b": "R-Car S4",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-W",
+    "b": "R-Car V4H",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-W",
+    "b": "RZ/G2E",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-W",
+    "b": "R-Car",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car M3-W",
+    "b": "R-Car V4M",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-N",
+    "b": "R-Car V3M",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-N",
+    "b": "R-Car V3H",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-N",
+    "b": "R-Car E3",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-N",
+    "b": "R-Car D3",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-N",
+    "b": "R-Car V3U",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-N",
+    "b": "R-Car S4",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-N",
+    "b": "R-Car V4H",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car M3-N",
+    "b": "R-Car",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car M3-N",
+    "b": "R-Car V4M",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3M",
+    "b": "R-Car V3H",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car V3M",
+    "b": "R-Car E3",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3M",
+    "b": "R-Car D3",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3M",
+    "b": "R-Car V3U",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3M",
+    "b": "R-Car S4",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3M",
+    "b": "R-Car V4H",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3M",
+    "b": "RZ/G2E",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3M",
+    "b": "R-Car",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car V3H",
+    "b": "R-Car E3",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3H",
+    "b": "R-Car D3",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3H",
+    "b": "R-Car V3U",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car V3H",
+    "b": "R-Car S4",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3H",
+    "b": "RZ/G2E",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3H",
+    "b": "R-Car",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car V3H",
+    "b": "R-Car V4M",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car E3",
+    "b": "R-Car D3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car E3",
+    "b": "R-Car V3U",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car E3",
+    "b": "R-Car S4",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car E3",
+    "b": "R-Car V4H",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car E3",
+    "b": "RZ/G2E",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car E3",
+    "b": "R-Car",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car E3",
+    "b": "R-Car V4M",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car D3",
+    "b": "R-Car V3U",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car D3",
+    "b": "R-Car S4",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car D3",
+    "b": "R-Car V4H",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car D3",
+    "b": "R-Car",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car D3",
+    "b": "R-Car V4M",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3U",
+    "b": "R-Car S4",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3U",
+    "b": "R-Car V4H",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car V3U",
+    "b": "RZ/G2M",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3U",
+    "b": "RZ/G2E",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V3U",
+    "b": "R-Car",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car V3U",
+    "b": "R-Car V4M",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car S4",
+    "b": "R-Car V4H",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car S4",
+    "b": "RZ/G2E",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car S4",
+    "b": "R-Car",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car S4",
+    "b": "R-Car V4M",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V4H",
+    "b": "RZ/G2E",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car V4H",
+    "b": "R-Car",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-Car V4H",
+    "b": "R-Car V4M",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/G2L",
+    "b": "RZ/G2M",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/G2L",
+    "b": "RZ/G2N",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/G2L",
+    "b": "RZ/G2H",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/G2L",
+    "b": "RZ/G2E",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/G2L",
+    "b": "RZ/G2UL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/G2L",
+    "b": "RZ/V2L",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/G2L",
+    "b": "RZ/G2LC",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/G2L",
+    "b": "RZ/G3S",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/G2M",
+    "b": "RZ/G2N",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/G2M",
+    "b": "RZ/G2H",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/G2M",
+    "b": "RZ/G2E",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/G2N",
+    "b": "RZ/G2H",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/G2N",
+    "b": "RZ/G2E",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/G2N",
+    "b": "RZ/V2N",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/G2H",
+    "b": "RZ/G2E",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/G2H",
+    "b": "RZ/V2H",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/G2H",
+    "b": "RZ/T2H",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/G2H",
+    "b": "RZ/N2H",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/G2E",
+    "b": "R-Car V4M",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/G2UL",
+    "b": "RZ/V2L",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/G2UL",
+    "b": "RZ/G2LC",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/G2UL",
+    "b": "RZ/G3S",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/V2L",
+    "b": "RZ/V2H",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/V2L",
+    "b": "RZ/G2LC",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/V2L",
+    "b": "RZ/G3S",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/V2L",
+    "b": "RZ/V2N",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/V2H",
+    "b": "RZ/T2H",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/V2H",
+    "b": "RZ/G3S",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/V2H",
+    "b": "RZ/V2N",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/V2H",
+    "b": "RZ/N2H",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/T2H",
+    "b": "RZ/V2N",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/T2H",
+    "b": "RZ/N2H",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM62x",
+    "b": "TI AM62A",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "TI AM62x",
+    "b": "TI AM62P",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "TI AM62x",
+    "b": "TI AM68",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM62x",
+    "b": "TI AM69",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM64x",
+    "b": "TI AM62A",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM64x",
+    "b": "TI AM62P",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM64x",
+    "b": "TI AM68",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM64x",
+    "b": "TI AM69",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM64x",
+    "b": "AM43xx",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM65x",
+    "b": "TI AM62A",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM65x",
+    "b": "TI AM62P",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM65x",
+    "b": "TI AM68",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM65x",
+    "b": "TI AM69",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM62A",
+    "b": "TI AM62P",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "TI AM62A",
+    "b": "TI AM68",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM62A",
+    "b": "TI AM69",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM62P",
+    "b": "TI AM68",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI AM62P",
+    "b": "TI AM69",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI J721E",
+    "b": "TI J721S2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "TI J721S2",
+    "b": "TI J722S",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8917",
+    "b": "SDM670",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8917",
+    "b": "SC8180X",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8937",
+    "b": "SDM670",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8937",
+    "b": "SC8180X",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8939",
+    "b": "SDM670",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSM8939",
+    "b": "SC8180X",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S905X5",
+    "b": "Amlogic S905D",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S905X5",
+    "b": "Amlogic S4",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SDM670",
+    "b": "SC8180X",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amlogic S905D",
+    "b": "Amlogic S4",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i.MX 8",
+    "b": "i.MX 8DualX",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "i.MX 8DualX",
+    "b": "i.MX 943",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-Car",
+    "b": "R-Car V4M",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RZ/G3S",
+    "b": "RZ/V2N",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RZ/V2N",
+    "b": "RZ/N2H",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "system-on-chip": [
+   "SoC",
+   "system on a chip",
+   "system-on-chip"
+  ]
+ }
+}

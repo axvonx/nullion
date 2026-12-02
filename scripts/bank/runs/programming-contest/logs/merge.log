@@ -1,0 +1,58 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py programming-contest /Users/axvon/nullion/scripts/bank/mined/programming-contest/final.json /Users/axvon/nullion/scripts/bank/mined/programming-contest/agreed /Users/axvon/nullion/scripts/bank/mined/programming-contest/resolved  [0s, exit 0]
+programming-contest: 44 new candidates -> /Users/axvon/nullion/scripts/bank/mined/programming-contest/final.json; 0 aliases added to bank/languages-tools/programming-contest.md
+
+--- haiku call, 1s, exit 0, prompt 448 chars, stdout 18 chars
+{"0": "different"}
+stderr: usage: 1448 in, 10 out
+--- haiku call, 10s, exit 0, prompt 8255 chars, stdout 910 chars
+{"bitflip":{"name":"Zero Robotics","why":"A real MIT/ISS contest where students program SPHERES satellites, so it is verifiable and almost nobody would type it."},"womm":[{"name":"International Obfuscated C Code Contest","kind":"joke","why":"Players type it as the famous in-joke contest of deliberately unreadable C, known from its entries and the long-running Hacker News lore."}],"womm_none":"","contenders":{"bitflip":[{"name":"Obfuscated Perl Contest","why":"A real, defunct Perl-community contest that is easy to verify and rarely named."},{"name":"Syrian Collegiate Programming Contest","why":"A real national ICPC-style contest that few players would think of."}],"womm":[{"name":"Underhanded C Contest","kind":"insider","why":"Security-minded players type it for its reputation as the contest to hide malicious behaviour in innocent-looking C, but it may be too niche to count as a show-off pick."}]}}
+stderr: usage: 4640 in, 1181 out
+--- sonnet call, 3s, exit 0, prompt 3600 chars, stdout 516 chars
+{"verdicts": [{"name": "International Obfuscated C Code Contest", "keep": true, "why": "Strongest case against: it is a real, long-running contest that tech-literate players might name sincerely, but most would reach for Codeforces, LeetCode or ICPC, so typing IOCCC is a deliberate show-off move; its reputation is the famous in-joke of deliberately unreadable C entries (flight simulator, self-printing programs, annual winner write-ups shared on Hacker News), so the case held only weakly and the pick stands."}]}
+stderr: usage: 2584 in, 185 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/programming-contest/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+programming-contest: filled 44 answers
+then: npm run bank:index && npm test
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py programming-contest /Users/axvon/nullion/scripts/bank/mined/programming-contest/final.json /Users/axvon/nullion/scripts/bank/mined/programming-contest/agreed /Users/axvon/nullion/scripts/bank/mined/programming-contest/resolved  [0s, exit 0]
+programming-contest: 4 new candidates -> /Users/axvon/nullion/scripts/bank/mined/programming-contest/final.json; 1 aliases added to bank/languages-tools/programming-contest.md
+
+--- haiku call, 1s, exit 0, prompt 585 chars, stdout 18 chars
+{"0": "different"}
+stderr: usage: 1503 in, 10 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/programming-contest/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+programming-contest: 4 new candidates to the Inbox
+then: npm run bank:index && npm test
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py programming-contest /Users/axvon/nullion/scripts/bank/mined/programming-contest/final.json /Users/axvon/nullion/scripts/bank/mined/programming-contest/agreed /Users/axvon/nullion/scripts/bank/mined/programming-contest/resolved  [0s, exit 0]
+programming-contest: 43 new candidates -> /Users/axvon/nullion/scripts/bank/mined/programming-contest/final.json; 0 aliases added to bank/languages-tools/programming-contest.md
+
+--- haiku call, 2s, exit 0, prompt 448 chars, stdout 18 chars
+{"0": "different"}
+stderr: usage: 1448 in, 77 out
+--- haiku call, 9s, exit 0, prompt 8164 chars, stdout 1200 chars
+{"bitflip": {"name": "Multi-Agent Programming Contest", "why": "A real academic contest running since 2005 where teams program cooperating software agents, and almost no one outside multi-agent research would think to type it."}, "womm": [{"name": "Underhanded C Contest", "kind": "insider", "why": "Security-minded programmers bring it up as the deep cut, a contest to write innocent-looking C that hides malicious behavior, and few casual players would type it sincerely."}], "womm_none": "", "contenders": {"bitflip": [{"name": "Zero Robotics", "why": "A real MIT-run contest where code is run on SPHERES satellites aboard the ISS, but it is better known to students than to the general tech crowd."}, {"name": "Syrian Collegiate Programming Contest", "why": "A real national ICPC-style contest that is very unlikely to be typed by anyone outside the region."}, {"name": "Obfuscated Perl Contest", "why": "A real, long-running joke contest that is far rarer than IOCCC, though it is obscure and hard to verify."}], "womm": [{"name": "IOCCC", "kind": "joke", "why": "The famous obfuscated C contest is a showy in-joke pick, but most tech-literate players know it, so it may be typed sincerely."}]}}
+stderr: usage: 4618 in, 1059 out
+--- sonnet call, 3s, exit 0, prompt 3621 chars, stdout 517 chars
+{"verdicts": [{"name": "Underhanded C Contest", "keep": true, "why": "Strongest case against: it is a niche, security-circle contest that an ordinary tech-literate player might not type sincerely, so it could be merely obscure; but it has a nameable reputation (Scott Craver's contest for innocent-looking malicious C, with winners like the Heartbleed-style bug lore and frequent mentions in security talks and Hacker News threads) as the show-off deep cut when asked for contests, so it holds as an insider pick."}]}
+stderr: usage: 2591 in, 183 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/programming-contest/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+programming-contest: filled 43 answers
+then: npm run bank:index && npm test
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py programming-contest /Users/axvon/nullion/scripts/bank/mined/programming-contest/final.json /Users/axvon/nullion/scripts/bank/mined/programming-contest/agreed /Users/axvon/nullion/scripts/bank/mined/programming-contest/resolved  [0s, exit 0]
+programming-contest: 33 new candidates -> /Users/axvon/nullion/scripts/bank/mined/programming-contest/final.json; 0 aliases added to bank/languages-tools/programming-contest.md
+
+--- haiku call, 1s, exit 0, prompt 575 chars, stdout 36 chars
+{"0": "different", "1": "different"}
+stderr: usage: 1502 in, 16 out
+--- haiku call, 11s, exit 0, prompt 8213 chars, stdout 1570 chars
+demic contest running since 2005 where agent teams compete in a shared simulated scenario, and almost nobody outside agent-systems research would type it."},"womm":[{"name":"International Obfuscated C Code Contest","kind":"joke","why":"Hackers bring up the IOCCC as the in-joke contest, famous for unreadable winning entries like flight simulators drawn in code shape, so typing it shows in-crowd humour rather than a sincere answer."}],"womm_none":"","contenders":{"bitflip":[{"name":"Zero Robotics","why":"A real MIT-run contest where student code flies SPHERES satellites on the ISS, exotic but verifiable."},{"name":"Obfuscated Perl Contest","why":"A real contest run by The Perl Journal in the late 1990s and 2000s, now largely forgotten, so almost no one would type it."},{"name":"IEEEmadC","why":"A real IEEE student programming contest, a very obscure sibling of IEEEXtreme."}],"womm":[{"name":"Core War","kind":"insider","why":"Redcode programs battle in shared memory, a deep cut from A.K. Dewdney's Scientific American column that old-school hackers cite to show lineage, but it is borderline as a contest."},{"name":"Underhanded C Contest","kind":"joke","why":"The contest for writing innocent-looking malicious C is a beloved in-joke, but it is less universally known than the IOCCC."},{"name":"ICFP Programming Contest","kind":"insider","why":"The annual 72-hour contest is lore among functional programmers, and typing it signals insider status, but it is niche for a wider crowd."}]}}
+stderr: usage: 4583 in, 1348 out
+--- sonnet call, 2s, exit 0, prompt 3698 chars, stdout 501 chars
+{"verdicts": [{"name": "International Obfuscated C Code Contest", "keep": true, "why": "Strongest case against: it is a well-known programming contest, but an ordinary tech-literate player would not sincerely name it first over Codeforces, LeetCode or ICPC, so it is not a default answer; it holds up as the joke pick because the IOCCC is the field's famous in-joke contest, brought up for its unreadable, shape-drawing winning entries (flight simulator, etc.), so typing it signals hacker humour."}]}
+stderr: usage: 2623 in, 181 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/programming-contest/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+programming-contest: filled 33 answers
+then: npm run bank:index && npm test
+

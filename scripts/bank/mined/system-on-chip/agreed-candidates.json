@@ -1,0 +1,1794 @@
+{
+ "system-on-chip": [
+  {
+   "name": "MSM8916",
+   "aliases": [
+    "Snapdragon 410"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MSM8953",
+   "aliases": [
+    "Snapdragon 625"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MSM8992",
+   "aliases": [
+    "Snapdragon 808"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MSM8994",
+   "aliases": [
+    "Snapdragon 810"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MSM8996",
+   "aliases": [
+    "Snapdragon 820"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MSM8998",
+   "aliases": [
+    "Snapdragon 835"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "APQ8096",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SDM630",
+   "aliases": [
+    "Snapdragon 630"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SDM660",
+   "aliases": [
+    "Snapdragon 660"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SDM845",
+   "aliases": [
+    "Snapdragon 845"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SDM850",
+   "aliases": [
+    "Snapdragon 850"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SC7180",
+   "aliases": [
+    "Snapdragon 7c"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SC7280",
+   "aliases": [
+    "Snapdragon 7c Gen 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SC8280XP",
+   "aliases": [
+    "Snapdragon 8cx Gen 3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SM8150",
+   "aliases": [
+    "Snapdragon 855"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SM8250",
+   "aliases": [
+    "Snapdragon 865"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SM8350",
+   "aliases": [
+    "Snapdragon 888"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SM8450",
+   "aliases": [
+    "Snapdragon 8 Gen 1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SM8550",
+   "aliases": [
+    "Snapdragon 8 Gen 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SM8650",
+   "aliases": [
+    "Snapdragon 8 Gen 3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SM8750",
+   "aliases": [
+    "Snapdragon 8 Elite"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "QCS6490",
+   "aliases": [
+    "QCM6490"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "QCS404",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "QRB5165",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IPQ8074",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IPQ9574",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X1E80100",
+   "aliases": [
+    "Snapdragon X Elite"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "X1P42100",
+   "aliases": [
+    "Snapdragon X Plus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic S905",
+   "aliases": [
+    "S905",
+    "Meson GXBB",
+    "GXBB"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amlogic S905X",
+   "aliases": [
+    "S905X",
+    "Meson GXL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic S912",
+   "aliases": [
+    "S912",
+    "Meson GXM",
+    "GXM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic S922X",
+   "aliases": [
+    "S922X",
+    "Meson G12B",
+    "G12B"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic A311D",
+   "aliases": [
+    "A311D"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic S905X3",
+   "aliases": [
+    "S905X3",
+    "Meson SM1",
+    "SM1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic A311D2",
+   "aliases": [
+    "A311D2",
+    "Amlogic T7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amlogic C3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amlogic A1",
+   "aliases": [
+    "Meson A1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rockchip PX30",
+   "aliases": [
+    "PX30"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3308",
+   "aliases": [
+    "RK3308"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3326",
+   "aliases": [
+    "RK3326"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3328",
+   "aliases": [
+    "RK3328"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3368",
+   "aliases": [
+    "RK3368"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3399",
+   "aliases": [
+    "RK3399"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Rockchip RK3399Pro",
+   "aliases": [
+    "RK3399Pro"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3528",
+   "aliases": [
+    "RK3528"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3562",
+   "aliases": [
+    "RK3562"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rockchip RK3566",
+   "aliases": [
+    "RK3566"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rockchip RK3568",
+   "aliases": [
+    "RK3568"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rockchip RK3576",
+   "aliases": [
+    "RK3576"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3588",
+   "aliases": [
+    "RK3588",
+    "RK3588S"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Allwinner A64",
+   "aliases": [
+    "sun50i-a64"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Allwinner A100",
+   "aliases": [
+    "sun50i-a100"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Allwinner A133",
+   "aliases": [
+    "A133"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Allwinner H5",
+   "aliases": [
+    "sun50i-h5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Allwinner H6",
+   "aliases": [
+    "sun50i-h6"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Allwinner H616",
+   "aliases": [
+    "sun50i-h616",
+    "H618",
+    "sun50i-h618"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Allwinner H313",
+   "aliases": [
+    "sun50i-h313"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Allwinner H700",
+   "aliases": [
+    "sun50i-h700"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Allwinner A523",
+   "aliases": [
+    "sun55i-a523",
+    "A527",
+    "T527"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT2712",
+   "aliases": [
+    "MT2712",
+    "mt2712e"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek Helio P10",
+   "aliases": [
+    "MT6755"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaTek Helio P90",
+   "aliases": [
+    "MT6779"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaTek Helio X10",
+   "aliases": [
+    "MT6795"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaTek Helio X20",
+   "aliases": [
+    "MT6797"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaTek MT7622",
+   "aliases": [
+    "MT7622"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT7981",
+   "aliases": [
+    "MT7981B",
+    "Filogic 820",
+    "MediaTek Filogic 820",
+    "MT7981"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT7986",
+   "aliases": [
+    "MT7986A",
+    "Filogic 830",
+    "MediaTek Filogic 830",
+    "MT7986"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT7988",
+   "aliases": [
+    "MT7988A",
+    "Filogic 880",
+    "MediaTek Filogic 880",
+    "MT7988"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8167",
+   "aliases": [
+    "MT8167"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8173",
+   "aliases": [
+    "MT8173"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8183",
+   "aliases": [
+    "MT8183",
+    "Kompanio 500"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8186",
+   "aliases": [
+    "MT8186",
+    "Kompanio 520"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8188",
+   "aliases": [
+    "MT8188",
+    "Kompanio 838"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8192",
+   "aliases": [
+    "MT8192",
+    "Kompanio 820"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8195",
+   "aliases": [
+    "MT8195",
+    "Kompanio 1380"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8365",
+   "aliases": [
+    "MT8365",
+    "Genio 350"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek Genio 510",
+   "aliases": [
+    "MT8370"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek Genio 700",
+   "aliases": [
+    "MT8390"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek Genio 1200",
+   "aliases": [
+    "MT8395"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTek MT8516",
+   "aliases": [
+    "MT8516"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS1012A",
+   "aliases": [
+    "LS1012A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS1028A",
+   "aliases": [
+    "LS1028A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS1043A",
+   "aliases": [
+    "LS1043A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS1046A",
+   "aliases": [
+    "LS1046A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS1088A",
+   "aliases": [
+    "LS1088A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS2080A",
+   "aliases": [
+    "LS2080A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LS2088A",
+   "aliases": [
+    "LS2088A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LX2160A",
+   "aliases": [
+    "LX2160A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP LX2162A",
+   "aliases": [
+    "LX2162A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QorIQ Layerscape",
+   "aliases": [
+    "Layerscape",
+    "QorIQ"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8M Mini",
+   "aliases": [
+    "imx8mm",
+    "i.MX8MM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8M Nano",
+   "aliases": [
+    "imx8mn",
+    "i.MX8MN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8M Plus",
+   "aliases": [
+    "imx8mp",
+    "i.MX8MP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8M Quad",
+   "aliases": [
+    "imx8mq",
+    "i.MX8MQ"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8QuadMax",
+   "aliases": [
+    "imx8qm",
+    "i.MX8QM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8QuadXPlus",
+   "aliases": [
+    "imx8qxp",
+    "i.MX8QXP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 8DualXPlus",
+   "aliases": [
+    "imx8dxp",
+    "i.MX8DXP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "i.MX 8DXL",
+   "aliases": [
+    "imx8dxl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "i.MX 8ULP",
+   "aliases": [
+    "imx8ulp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "i.MX 91",
+   "aliases": [
+    "imx91"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "i.MX 93",
+   "aliases": [
+    "imx93"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 94",
+   "aliases": [
+    "imx94"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "i.MX 95",
+   "aliases": [
+    "imx95"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX 952",
+   "aliases": [
+    "imx952"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP S32G2",
+   "aliases": [
+    "S32G2",
+    "s32g274a"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP S32G3",
+   "aliases": [
+    "S32G3",
+    "s32g399a"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP S32N79",
+   "aliases": [
+    "S32N79"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXP S32V234",
+   "aliases": [
+    "S32V234"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exynos 2200",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Exynos 5433",
+   "aliases": [
+    "Exynos 5 Octa 5433"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Exynos 7870",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exynos 7885",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exynos 850",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exynos 8895",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exynos 9810",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exynos 990",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Exynos Auto V9",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exynos Auto V920",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tegra X2",
+   "aliases": [
+    "tegra186",
+    "Parker",
+    "Tegra186"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tegra Xavier",
+   "aliases": [
+    "tegra194",
+    "Xavier",
+    "Tegra194"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tegra X1",
+   "aliases": [
+    "tegra210",
+    "Tegra210"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Tegra Orin",
+   "aliases": [
+    "tegra234",
+    "Orin",
+    "Tegra234"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tegra Thor",
+   "aliases": [
+    "tegra264",
+    "Thor",
+    "Tegra264"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A7",
+   "aliases": [
+    "s5l8960x",
+    "S5L8960X"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A8",
+   "aliases": [
+    "t7000",
+    "T7000"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A8X",
+   "aliases": [
+    "t7001",
+    "T7001"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A9",
+   "aliases": [
+    "s8000",
+    "s8003",
+    "S8000",
+    "S8003"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A9X",
+   "aliases": [
+    "s8001",
+    "S8001"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A10 Fusion",
+   "aliases": [
+    "t8010",
+    "T8010",
+    "Apple A10"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A10X Fusion",
+   "aliases": [
+    "t8011",
+    "T8011",
+    "Apple A10X"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple T2",
+   "aliases": [
+    "t8012",
+    "T8012"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A11 Bionic",
+   "aliases": [
+    "t8015",
+    "T8015",
+    "Apple A11"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple M1",
+   "aliases": [
+    "t8103",
+    "T8103"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple M1 Pro",
+   "aliases": [
+    "t6000",
+    "T6000"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M1 Max",
+   "aliases": [
+    "t6001",
+    "T6001"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M1 Ultra",
+   "aliases": [
+    "t6002",
+    "T6002"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M2",
+   "aliases": [
+    "t8112",
+    "T8112"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M2 Pro",
+   "aliases": [
+    "t6020",
+    "T6020"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M2 Max",
+   "aliases": [
+    "t6021",
+    "T6021"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M2 Ultra",
+   "aliases": [
+    "t6022",
+    "T6022"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M3",
+   "aliases": [
+    "t8122",
+    "T8122"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M3 Pro",
+   "aliases": [
+    "t6030",
+    "T6030"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M3 Max",
+   "aliases": [
+    "t6031",
+    "T6031"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M4",
+   "aliases": [
+    "t8132",
+    "T8132"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zynq UltraScale+ MPSoC",
+   "aliases": [
+    "zynqmp",
+    "ZynqMP",
+    "Zynq UltraScale+"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Versal",
+   "aliases": [
+    "Xilinx Versal",
+    "Versal ACAP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Versal Net",
+   "aliases": [
+    "Versal AI Edge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Snapdragon",
+   "aliases": [
+    "Qualcomm Snapdragon"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Exynos",
+   "aliases": [
+    "Samsung Exynos"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple M1",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple M2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M3",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M4",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple M5",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Tegra",
+   "aliases": [
+    "Nvidia Tegra"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OMAP",
+   "aliases": [
+    "TI OMAP",
+    "Texas Instruments OMAP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Tensor",
+   "aliases": [
+    "Tensor"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AWS Graviton",
+   "aliases": [
+    "Graviton"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RP2040",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RP2350",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "STM32",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AMD APU",
+   "aliases": [
+    "Accelerated Processing Unit",
+    "AMD Accelerated Processing Unit"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple A4",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A5",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A5X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A6",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A6X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A7",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A8",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A8X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A9",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A9X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A10",
+   "aliases": [
+    "Apple A10 Fusion"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A10X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A11",
+   "aliases": [
+    "A11 Bionic",
+    "Apple A11 Bionic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A12",
+   "aliases": [
+    "A12 Bionic",
+    "Apple A12 Bionic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A12X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple A13",
+   "aliases": [
+    "A13 Bionic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A14",
+   "aliases": [
+    "A14 Bionic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A15",
+   "aliases": [
+    "A15 Bionic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A16",
+   "aliases": [
+    "A16 Bionic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A17 Pro",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A18",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple A19",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple S1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple S2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple T2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sitara",
+   "aliases": [
+    "Sitara ARM processor",
+    "TI Sitara"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Allwinner A1X",
+   "aliases": [
+    "Allwinner A10"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip RK3288",
+   "aliases": [
+    "RK3288"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rockchip RK3399",
+   "aliases": [
+    "RK3399"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Qualcomm Centriq",
+   "aliases": [
+    "Centriq"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "X-Gene",
+   "aliases": [
+    "APM X-Gene",
+    "Applied Micro X-Gene"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nomadik",
+   "aliases": [
+    "ST-Ericsson Nomadik"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NovaThor",
+   "aliases": [
+    "ST-Ericsson NovaThor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marvell Orion",
+   "aliases": [
+    "Orion",
+    "Orion5x"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Marvell Dove",
+   "aliases": [
+    "Dove"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSM7000",
+   "aliases": [
+    "Qualcomm MSM7000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SigmaTel STMP3700",
+   "aliases": [
+    "STMP3700"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sony Handheld Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Motorola X8 Mobile Computing System",
+   "aliases": [
+    "X8 Mobile Computing System",
+    "Motorola X8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Freedom U540",
+   "aliases": [
+    "SiFive Freedom U540"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AMD Élan",
+   "aliases": [
+    "AMD Elan",
+    "Élan"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Geode",
+   "aliases": [
+    "AMD Geode",
+    "Geode (processor)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vortex86",
+   "aliases": [
+    "DM&P Vortex86"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cypress PSoC",
+   "aliases": [
+    "PSoC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Microchip SmartFusion",
+   "aliases": [
+    "SmartFusion"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EFM32",
+   "aliases": [
+    "Silicon Labs EFM32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i.MX",
+   "aliases": [
+    "NXP i.MX",
+    "Freescale i.MX",
+    "iMX",
+    "imx"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NXP LPC",
+   "aliases": [
+    "LPC32xx",
+    "LPC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Atmel AT91",
+   "aliases": [
+    "AT91"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hercules",
+   "aliases": [
+    "TI Hercules",
+    "Hercules microcontroller"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VEGA Microprocessors",
+   "aliases": [
+    "VEGA",
+    "C-DAC VEGA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tegra241",
+   "aliases": [
+    "NVIDIA Grace"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pistachio",
+   "aliases": [
+    "Imagination Pistachio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPEAr",
+   "aliases": [
+    "ST SPEAr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keystone",
+   "aliases": [
+    "TI Keystone"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lantiq XWAY",
+   "aliases": [
+    "XWAY",
+    "XRX200"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car H3",
+   "aliases": [
+    "r8a77951",
+    "r8a7795",
+    "r8a77950"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "R-Car M3-W",
+   "aliases": [
+    "r8a77960",
+    "r8a7796"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "R-Car M3-N",
+   "aliases": [
+    "r8a77965"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car V3M",
+   "aliases": [
+    "r8a77970"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car V3H",
+   "aliases": [
+    "r8a77980"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car E3",
+   "aliases": [
+    "r8a77990"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car D3",
+   "aliases": [
+    "r8a77995"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car V3U",
+   "aliases": [
+    "r8a779a0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car S4",
+   "aliases": [
+    "r8a779f0",
+    "R-Car S4-8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R-Car V4H",
+   "aliases": [
+    "r8a779g0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/G2L",
+   "aliases": [
+    "r9a07g044",
+    "rzg2l"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/G2M",
+   "aliases": [
+    "r8a774a1",
+    "RZG2M"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/G2N",
+   "aliases": [
+    "r8a774b1",
+    "RZG2N"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/G2H",
+   "aliases": [
+    "r8a774e1",
+    "RZG2H"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/G2E",
+   "aliases": [
+    "r8a774c0",
+    "RZG2E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/G2UL",
+   "aliases": [
+    "r9a07g043",
+    "rzg2ul"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/V2L",
+   "aliases": [
+    "r9a07g054"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/V2H",
+   "aliases": [
+    "r9a09g057",
+    "rzv2h"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RZ/T2H",
+   "aliases": [
+    "r9a09g077",
+    "rzt2h"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI AM62x",
+   "aliases": [
+    "AM62x",
+    "AM625",
+    "k3-am62",
+    "AM62"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TI AM64x",
+   "aliases": [
+    "AM64x",
+    "AM642",
+    "k3-am64",
+    "AM64"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TI AM65x",
+   "aliases": [
+    "AM65x",
+    "AM654",
+    "k3-am65",
+    "AM65"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TI AM62A",
+   "aliases": [
+    "AM62Ax",
+    "k3-am62a",
+    "AM62A",
+    "AM62A7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI AM62P",
+   "aliases": [
+    "AM62Px",
+    "k3-am62p",
+    "AM62P",
+    "AM62P5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI AM68",
+   "aliases": [
+    "AM68x",
+    "AM68"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI AM69",
+   "aliases": [
+    "AM69x",
+    "AM69"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI J721E",
+   "aliases": [
+    "k3-j721e",
+    "TDA4VM",
+    "J721E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI J7200",
+   "aliases": [
+    "k3-j7200",
+    "J7200"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI J721S2",
+   "aliases": [
+    "k3-j721s2",
+    "J721S2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI J784S4",
+   "aliases": [
+    "k3-j784s4",
+    "J784S4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI J722S",
+   "aliases": [
+    "k3-j722s",
+    "J722S"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "Ole-Johan Dahl": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Co-designer of Simula; listed in Wikipedia Programming language designers and named in the scope spec. NPE is plausible."
+ },
+ "Arthur Whitney": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Designed A+, K and Q; listed in Wikipedia Programming language designers. Deep-specialist tier fits."
+ },
+ "Valentin Turchin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Designed Refal; listed in Wikipedia Programming language designers. Heisenbug fits."
+ },
+ "John C. Reynolds": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Designed Gedanken and co-designed Forsythe; listed as a programming language researcher. Deep tier fits."
+ },
+ "Adin Falkoff": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Co-designer of APL; listed in Wikipedia Programming language designers. Heisenbug fits."
+ },
+ "Benoît Minisini": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Creator of Gambas; listed in Wikipedia Programming language designers. Heisenbug fits."
+ },
+ "Walter Bright": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Designer of D and named in the scope spec. Few non-specialists name him, so leak or race fits better than NPE."
+ },
+ "Brian Kernighan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Co-designer of AWK and named in the spec. NPE is plausible."
+ },
+ "Martin Odersky": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Designer of Scala; listed in Wikipedia Programming language designers. The spec's example tier is leak, not NPE."
+ },
+ "Brendan Eich": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Creator of JavaScript and named in the spec. The spec's example tier is npe, not off-by-one."
+ },
+ "Bernard Galler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Co-designer of MAD (Michigan Algorithm Decoder); the evidence is only an ACM Fellows category, but the claim is from knowledge. Heisenbug fits."
+ },
+ "Xavier Leroy": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Designer of OCaml; listed in Wikipedia Programming language designers. The spec's example tier is race, so heisenbug is too deep."
+ },
+ "Don Syme": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Lead designer of F#; named in the spec. The spec's example tier is race, so heisenbug is too deep."
+ },
+ "Christopher Strachey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Designed CPL; listed in Wikipedia Programming language designers. Heisenbug fits."
+ },
+ "Guy Blelloch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Designed NESL; the evidence is only an ACM Fellows category, but the claim is from knowledge. Heisenbug fits."
+ },
+ "Bjarne Stroustrup": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Designer of C++ and named in the spec. Off-by-one fits."
+ },
+ "Gerald Jay Sussman": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Co-designer of Scheme; listed in Wikipedia Programming language designers. He is better known than a heisenbug answer, so race fits better."
+ },
+ "Thomas E. Kurtz": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Co-designer of BASIC; listed in Wikipedia Programming language designers. BASIC is widely known, so race or leak fits better than heisenbug."
+ },
+ "John Launchbury": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Haskell committee member and designer of Orc; the evidence is only a language-researcher category. Heisenbug fits."
+ },
+ "James Gosling": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Designer of Java and named in the spec. Off-by-one fits."
+ }
+}

@@ -1,0 +1,4408 @@
+{
+ "tech-conference": [
+  {
+   "name": "Consumer Electronics Show",
+   "aliases": [
+    "CES"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "COMDEX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CeBIT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Computex",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "E3",
+   "aliases": [
+    "Electronic Entertainment Expo"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Gamescom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Games Convention",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IFA Berlin",
+   "aliases": [
+    "IFA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BlizzCon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ChinaJoy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tokyo Game Show",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "QuakeCon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DreamHack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Expo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CEATEC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GITEX",
+   "aliases": [
+    "GITEX AI Europe",
+    "GITEX Vietnam"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dmexco",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ad:tech",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Search Engine Strategies",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bengaluru Tech Summit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brasil Game Show",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paris Games Week",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Summer Game Fest",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PlayStation Experience",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EGX",
+   "aliases": [
+    "EGX (expo)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EB Games Expo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Game Developers Conference",
+   "aliases": [
+    "GDC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nordic Game",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Game Connection",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Taipei Game Show",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Asia Game Show",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tehran Game Convention",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "G-Star",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IgroMir",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lisboa Games Week",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Midwest Gaming Classic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Portland Retro Gaming Expo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Classic Gaming Expo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nintendo Space World",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "European Computer Trade Show",
+   "aliases": [
+    "ECTS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Japan Amusement Expo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amusement Expo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Russian Game Developers Conference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Australian Game Developers Conference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "World of Commodore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIMO TCI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEF CON",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Black Hat",
+   "aliases": [
+    "Black Hat (conference)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Chaos Communication Congress",
+   "aliases": [
+    "CCC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chaos Communication Camp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BornHack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Easterhegg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electromagnetic Field",
+   "aliases": [
+    "Electromagnetic Field (festival)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gulaschprogrammiernacht",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Hackers on Planet Earth",
+   "aliases": [
+    "HOPE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hacking at Random",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HoHoCon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kawaiicon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MalCon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "May Contain Hackers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Observe. Hack. Make.",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PhreakNIC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Security BSides",
+   "aliases": [
+    "BSides"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ShmooCon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Still Hacking Anyway",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Summercon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "THOTCON",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "What Hackers Yearn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "What the Hack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DerbyCon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ekoparty",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hack.lu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hacker Halted",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Positive Hack Days",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RootedCON",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIGINT",
+   "aliases": [
+    "SIGINT (conference)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CodeCon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computers, Freedom and Privacy Conference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Diana Initiative",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RSA Conference",
+   "aliases": [
+    "RSAC Conference",
+    "RSAC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IEEE Symposium on Security and Privacy",
+   "aliases": [
+    "IEEE S&P"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FOSDEM",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Chemnitz Linux Days",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Debian Conference",
+   "aliases": [
+    "DebConf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DevConf.cz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FLISOL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FOSS.IN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FSCONS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GCC Summit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Libre Software Meeting",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kernel Summit",
+   "aliases": [
+    "Linux Kernel Developers Summit",
+    "Maintainer Summit",
+    "maintainers summit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Linux Kongress",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Linux Symposium",
+   "aliases": [
+    "Ottawa Linux Symposium"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Linux Plumbers Conference",
+   "aliases": [
+    "Plumbers Conference"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LinuxCon",
+   "aliases": [
+    "Open Source Summit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "linux.conf.au",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LinuxFest Northwest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LinuxTag",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LinuxWorld Conference and Expo",
+   "aliases": [
+    "LinuxWorld"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ontario Linux Fest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Open Source Day",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Penguicon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SouthEast LinuxFest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Southern California Linux Expo",
+   "aliases": [
+    "SCALE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "COSCUP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Community Over Code",
+   "aliases": [
+    "ApacheCon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fosscomm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FrOSCon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Free and Open Source Software Conference India",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FreedomHEC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fórum Internacional Software Livre",
+   "aliases": [
+    "FISL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GUADEC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Libre Graphics Meeting",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "O'Reilly Open Source Convention",
+   "aliases": [
+    "OSCON"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Open Source Developers' Conference",
+   "aliases": [
+    "OSDC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wizards of OS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CIFSTCon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Euromicro Conference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIGGRAPH",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Conference on Human Factors in Computing Systems",
+   "aliases": [
+    "CHI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Conference on Neural Information Processing Systems",
+   "aliases": [
+    "NeurIPS",
+    "NIPS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "International Conference on Machine Learning",
+   "aliases": [
+    "ICML"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Conference on Computer Vision and Pattern Recognition",
+   "aliases": [
+    "CVPR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "International Conference on Learning Representations",
+   "aliases": [
+    "ICLR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "International Conference on Computer Vision",
+   "aliases": [
+    "ICCV"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "European Conference on Computer Vision",
+   "aliases": [
+    "ECCV"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AAAI Conference on Artificial Intelligence",
+   "aliases": [
+    "AAAI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "International Joint Conference on Artificial Intelligence",
+   "aliases": [
+    "IJCAI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "European Conference on Artificial Intelligence",
+   "aliases": [
+    "ECAI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECML PKDD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Acoustics, Speech, and Signal Processing",
+   "aliases": [
+    "ICASSP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "International Conference on Automated Planning and Scheduling",
+   "aliases": [
+    "ICAPS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Autonomous Agents and Multiagent Systems",
+   "aliases": [
+    "AAMAS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Semantic Web Conference",
+   "aliases": [
+    "ISWC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Extended Semantic Web Conference",
+   "aliases": [
+    "ESWC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "World Artificial Intelligence Conference",
+   "aliases": [
+    "WAIC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deep Learning Indaba",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CogX Festival",
+   "aliases": [
+    "CogX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ITU AI for Good",
+   "aliases": [
+    "AI for Good"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Conference on Artificial General Intelligence",
+   "aliases": [
+    "AGI Conference"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICAART",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RuleML Symposium",
+   "aliases": [
+    "RuleML"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nvidia GTC",
+   "aliases": [
+    "GTC",
+    "GPU Technology Conference"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Google I/O",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Build",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Microsoft Ignite",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft Inspire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MIX",
+   "aliases": [
+    "MIX (Microsoft)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Professional Developers Conference",
+   "aliases": [
+    "PDC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Hardware Engineering Conference",
+   "aliases": [
+    "WinHEC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Facebook F8",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Intel Developer Forum",
+   "aliases": [
+    "IDF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "JavaOne",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lotusphere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VMworld",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Novell BrainShare",
+   "aliases": [
+    "BrainShare"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCO Forum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macworld/iWorld",
+   "aliases": [
+    "Macworld Expo",
+    "Macworld"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MacExpo London",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MacHack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KansasFest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macoun Developers Conference",
+   "aliases": [
+    "Macoun"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "West Coast Computer Faire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Interop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Joint Computer Conference",
+   "aliases": [
+    "Fall Joint Computer Conference"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unix Expo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seybold Seminars",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Superhighway Summit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NATO Software Engineering Conferences",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Storage Networking World",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Storage Decisions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Supercomputing Conference",
+   "aliases": [
+    "ACM/IEEE Supercomputing Conference",
+    "Supercomputing",
+    "SC Conference"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ISC High Performance",
+   "aliases": [
+    "ISC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "International Solid-State Circuits Conference",
+   "aliases": [
+    "ISSCC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Electron Devices Meeting",
+   "aliases": [
+    "IEDM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symposium on Operating Systems Principles",
+   "aliases": [
+    "SOSP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Operating Systems Design and Implementation",
+   "aliases": [
+    "OSDI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "USENIX Annual Technical Conference",
+   "aliases": [
+    "USENIX ATC",
+    "ACM SIGOPS Annual Technical Conference"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Symposium on Networked Systems Design and Implementation",
+   "aliases": [
+    "NSDI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+   "aliases": [
+    "ASPLOS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "International Symposium on Computer Architecture",
+   "aliases": [
+    "ISCA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "International Symposium on High-Performance Computer Architecture",
+   "aliases": [
+    "HPCA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "International Symposium on Microarchitecture",
+   "aliases": [
+    "MICRO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Design Automation Conference",
+   "aliases": [
+    "DAC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Design Automation and Test in Europe",
+   "aliases": [
+    "DATE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Asia and South Pacific Design Automation Conference",
+   "aliases": [
+    "ASP-DAC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Computer-Aided Design",
+   "aliases": [
+    "ICCAD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Symposium on Physical Design",
+   "aliases": [
+    "ISPD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Programming Language Design and Implementation",
+   "aliases": [
+    "PLDI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Symposium on Principles of Programming Languages",
+   "aliases": [
+    "POPL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OOPSLA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "International Conference on Functional Programming",
+   "aliases": [
+    "ICFP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "International Conference on Software Engineering",
+   "aliases": [
+    "ICSE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ACM International Conference on the Foundations of Software Engineering",
+   "aliases": [
+    "ESEC/FSE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Automated Software Engineering",
+   "aliases": [
+    "ASE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Software Engineering and Formal Methods",
+   "aliases": [
+    "SEFM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Software Reuse",
+   "aliases": [
+    "ICSR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Software Product Line Conference",
+   "aliases": [
+    "SPLC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISSRE",
+   "aliases": [
+    "International Symposium on Software Reliability Engineering"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TOOLS conference series",
+   "aliases": [
+    "TOOLS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pattern Languages of Programs",
+   "aliases": [
+    "PLoP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EuroSTAR Conference",
+   "aliases": [
+    "EuroSTAR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symposium on Theory of Computing",
+   "aliases": [
+    "STOC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Symposium on Foundations of Computer Science",
+   "aliases": [
+    "FOCS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Symposium on Discrete Algorithms",
+   "aliases": [
+    "SODA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Symposium on Computational Geometry",
+   "aliases": [
+    "SoCG"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symposium on Parallelism in Algorithms and Architectures",
+   "aliases": [
+    "SPAA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symposium on Principles of Distributed Computing",
+   "aliases": [
+    "PODC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Symposium on Logic in Computer Science",
+   "aliases": [
+    "LICS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symposium on Theoretical Aspects of Computer Science",
+   "aliases": [
+    "STACS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Colloquium on Automata, Languages and Programming",
+   "aliases": [
+    "ICALP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Concurrency Theory",
+   "aliases": [
+    "CONCUR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Database Theory",
+   "aliases": [
+    "ICDT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Innovations in Theoretical Computer Science",
+   "aliases": [
+    "ITCS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computational Complexity Conference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computer Aided Verification",
+   "aliases": [
+    "CAV"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Conference on Automated Deduction",
+   "aliases": [
+    "CADE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Joint Conference on Automated Reasoning",
+   "aliases": [
+    "IJCAR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Logic for Programming, Artificial Intelligence and Reasoning",
+   "aliases": [
+    "LPAR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Logic Programming",
+   "aliases": [
+    "ICLP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ETAPS International Joint Conferences on Theory and Practice of Software",
+   "aliases": [
+    "ETAPS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "European Symposium on Programming",
+   "aliases": [
+    "ESOP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "European Symposium on Algorithms",
+   "aliases": [
+    "ESA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Symposium on Algorithms and Computation",
+   "aliases": [
+    "ISAAC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Symposium on Fundamentals of Computation Theory",
+   "aliases": [
+    "FCT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Symposium on Graph Drawing",
+   "aliases": [
+    "Graph Drawing"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Symposium on Distributed Computing",
+   "aliases": [
+    "DISC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symposium on Experimental Algorithms",
+   "aliases": [
+    "SEA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Algorithmic Number Theory Symposium",
+   "aliases": [
+    "ANTS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Symposium on Symbolic and Algebraic Computation",
+   "aliases": [
+    "ISSAC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARITH Symposium on Computer Arithmetic",
+   "aliases": [
+    "ARITH"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Selected Areas in Cryptography",
+   "aliases": [
+    "SAC conference"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computability in Europe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Conference on Implementation and Application of Automata",
+   "aliases": [
+    "CIAA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Descriptional Complexity of Formal Systems",
+   "aliases": [
+    "DCFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Developments in Language Theory",
+   "aliases": [
+    "DLT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Colloquium on Structural Information and Communication Complexity",
+   "aliases": [
+    "SIROCCO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SWAT and WADS conferences",
+   "aliases": [
+    "SWAT",
+    "WADS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RAMiCS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Dependable Systems and Networks",
+   "aliases": [
+    "DSN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Distributed Computing Systems",
+   "aliases": [
+    "ICDCS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Symposium on Reliable Distributed Systems",
+   "aliases": [
+    "SRDS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Formal Techniques for Networked and Distributed Systems",
+   "aliases": [
+    "FORTE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Parallel and Distributed Processing Symposium",
+   "aliases": [
+    "IPDPS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on High Performance Computing",
+   "aliases": [
+    "HiPC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIGCOMM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SIGMETRICS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Mobile Computing and Networking",
+   "aliases": [
+    "MobiCom"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "International Conference on Computer Communications",
+   "aliases": [
+    "INFOCOM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "International Conference on Communications",
+   "aliases": [
+    "ICC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Global Communications Conference",
+   "aliases": [
+    "GLOBECOM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Local Computer Networks Conference",
+   "aliases": [
+    "LCN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "European Conference on Wireless Sensor Networks",
+   "aliases": [
+    "EWSN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MobileHCI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACM Symposium on User Interface Software and Technology",
+   "aliases": [
+    "UIST"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ACM/IEEE Virtual Reality International Conference",
+   "aliases": [
+    "IEEE VR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Symposium on Wearable Computers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Human–Robot Interaction",
+   "aliases": [
+    "HRI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "New Interfaces for Musical Expression",
+   "aliases": [
+    "NIME"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Computer Music Conference",
+   "aliases": [
+    "ICMC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Society for Music Information Retrieval",
+   "aliases": [
+    "ISMIR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACM Multimedia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IEEE Visualization",
+   "aliases": [
+    "IEEE VIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EuroVis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computer Graphics International",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Graphics Interface",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GraphiCon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMX",
+   "aliases": [
+    "FMX (conference)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Web Conference",
+   "aliases": [
+    "International World Wide Web Conference",
+    "WWW Conference"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ACM Conference on Recommender Systems",
+   "aliases": [
+    "RecSys"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ACM Conference on Hypertext and Social Media",
+   "aliases": [
+    "ACM Hypertext"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACM Conference on Fairness, Accountability, and Transparency",
+   "aliases": [
+    "FAccT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AAAI/ACM Conference on AI, Ethics, and Society",
+   "aliases": [
+    "AIES"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on User Modeling, Adaptation, and Personalization",
+   "aliases": [
+    "UMAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genetic and Evolutionary Computation Conference",
+   "aliases": [
+    "GECCO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IEEE Congress on Evolutionary Computation",
+   "aliases": [
+    "CEC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EvoStar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parallel Problem Solving from Nature",
+   "aliases": [
+    "PPSN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Empirical Methods in Natural Language Processing",
+   "aliases": [
+    "EMNLP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "International Conference on Language Resources and Evaluation",
+   "aliases": [
+    "LREC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Computational Linguistics and Intelligent Text Processing",
+   "aliases": [
+    "CICLing"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Text, Speech and Dialogue",
+   "aliases": [
+    "TSD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Document Analysis and Recognition",
+   "aliases": [
+    "ICDAR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Pattern Recognition and Image Analysis",
+   "aliases": [
+    "IbPRIA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICPRAM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scandinavian Conference on Image Analysis",
+   "aliases": [
+    "SCIA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Information Processing in Medical Imaging",
+   "aliases": [
+    "IPMI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "European Conference on Information Retrieval",
+   "aliases": [
+    "ECIR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Joint Conference on Digital Libraries",
+   "aliases": [
+    "JCDL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Web Services",
+   "aliases": [
+    "ICWS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Business Process Management",
+   "aliases": [
+    "BPM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Identity Workshop",
+   "aliases": [
+    "IIW"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Webist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symposium on Applied Computing",
+   "aliases": [
+    "SAC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hawaii International Conference on System Sciences",
+   "aliases": [
+    "HICSS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Information Systems",
+   "aliases": [
+    "ICIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Americas Conference on Information Systems",
+   "aliases": [
+    "AMCIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Australasian Conference on Information Systems",
+   "aliases": [
+    "ACIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Information Systems Research in Scandinavia",
+   "aliases": [
+    "IRIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Information Systems International Conference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Information Systems Security and Privacy",
+   "aliases": [
+    "ICISSP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Workshop on Information Technologies and Systems",
+   "aliases": [
+    "WITS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Workshop on Logic, Language, Information and Computation",
+   "aliases": [
+    "WoLLIC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "World Multiconference on Systemics, Cybernetics and Informatics",
+   "aliases": [
+    "WMSCI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XLDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BIOSTEC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICORES",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Bioinformatics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intelligent Systems for Molecular Biology",
+   "aliases": [
+    "ISMB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Research in Computational Molecular Biology",
+   "aliases": [
+    "RECOMB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pacific Symposium on Biocomputing",
+   "aliases": [
+    "PSB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "European Conference on Computational Biology",
+   "aliases": [
+    "ECCB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISCB Africa ASBCB Conference on Bioinformatics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computer Applications and Quantitative Methods in Archaeology",
+   "aliases": [
+    "CAA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Humanities conference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Big Data and Smart Computing",
+   "aliases": [
+    "BigComp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Computer and Information Technology",
+   "aliases": [
+    "ICCIT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Advances in ICT for Emerging Regions",
+   "aliases": [
+    "ICTer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MICAI",
+   "aliases": [
+    "Mexican International Conference on Artificial Intelligence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grace Hopper Celebration of Women in Computing",
+   "aliases": [
+    "Grace Hopper Celebration"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Richard Tapia Celebration of Diversity in Computing",
+   "aliases": [
+    "Tapia Conference"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIGCSE Technical Symposium on Computer Science Education",
+   "aliases": [
+    "SIGCSE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Federated Computing Research Conference",
+   "aliases": [
+    "FCRC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BattleHack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bled eConference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BlogHer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BloggerCon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C4",
+   "aliases": [
+    "C4 (conference)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Campus Party",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Code Camp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEMO conference",
+   "aliases": [
+    "DEMO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Developer! Developer! Developer!",
+   "aliases": [
+    "DDD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Devoxx",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Droidcon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dublin Tech Summit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eyeo Festival",
+   "aliases": [
+    "Eyeo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Foo Camp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HackMIT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HackTX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IndieWebCamp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MuseWeb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Northern Voice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Over the Air",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Random Hacks of Kindness",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "re:publica",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RecentChangesCamp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rewired State",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQLBits",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "South by Southwest",
+   "aliases": [
+    "SXSW"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SXSW V2V",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tech Field Day",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Web 2.0 Summit",
+   "aliases": [
+    "Web 2.0 Conference"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Web Summit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Webstock",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WikiConference North America",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wikimania",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "World Internet Conference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XOXO",
+   "aliases": [
+    "XOXO (festival)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Game Xpo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Game Developers Session",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Ludicious",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Nvision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "SAScon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "EComXpo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Christian Game Developers Conference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GameSoundCon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Games, Learning & Society Conference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Storage World Conference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AofA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Computational Intelligence Methods for Bioinformatics and Biostatistics",
+   "aliases": [
+    "CIBB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FuturePlay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "H2ptm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HackerNest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Kinnernet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OMR Festival",
+   "aliases": [
+    "OMR"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "PacINET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sweden Social Web Camp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VIEW Conference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VRTO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Games Convention Asia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wireless Battle of the Mesh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Linux Vacation / Eastern Europe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Startup Weekend",
+   "aliases": [
+    "Startup Weekend (organization)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "WWDC",
+   "aliases": [
+    "Worldwide Developers Conference"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Hot Chips",
+   "aliases": [
+    "Hot Chips Symposium"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PyCon",
+   "aliases": [
+    "PyCon US"
+   ],
+   "judge": "npe"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Games Convention",
+    "b": "Game Connection",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Games Convention",
+    "b": "Tehran Game Convention",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Games Convention",
+    "b": "Games Convention Asia",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tokyo Game Show",
+    "b": "Brasil Game Show",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tokyo Game Show",
+    "b": "Taipei Game Show",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tokyo Game Show",
+    "b": "Asia Game Show",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bengaluru Tech Summit",
+    "b": "Dublin Tech Summit",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brasil Game Show",
+    "b": "Taipei Game Show",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brasil Game Show",
+    "b": "Asia Game Show",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paris Games Week",
+    "b": "Lisboa Games Week",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Game Developers Conference",
+    "b": "Russian Game Developers Conference",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Game Developers Conference",
+    "b": "Australian Game Developers Conference",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Game Developers Conference",
+    "b": "Open Source Developers' Conference",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Game Developers Conference",
+    "b": "Professional Developers Conference",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Game Developers Conference",
+    "b": "Macoun Developers Conference",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Game Developers Conference",
+    "b": "Game Developers Session",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Game Developers Conference",
+    "b": "Christian Game Developers Conference",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Game Developers Conference",
+    "b": "WWDC",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Taipei Game Show",
+    "b": "Asia Game Show",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midwest Gaming Classic",
+    "b": "Classic Gaming Expo",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "European Computer Trade Show",
+    "b": "Symposium on Theoretical Aspects of Computer Science",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japan Amusement Expo",
+    "b": "Amusement Expo",
+    "score": 1.41,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Russian Game Developers Conference",
+    "b": "Australian Game Developers Conference",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Russian Game Developers Conference",
+    "b": "Professional Developers Conference",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Russian Game Developers Conference",
+    "b": "Macoun Developers Conference",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Russian Game Developers Conference",
+    "b": "Christian Game Developers Conference",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Russian Game Developers Conference",
+    "b": "WWDC",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Australian Game Developers Conference",
+    "b": "Macoun Developers Conference",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Australian Game Developers Conference",
+    "b": "Christian Game Developers Conference",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Australian Game Developers Conference",
+    "b": "WWDC",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DEF CON",
+    "b": "Debian Conference",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Black Hat",
+    "b": "RSA Conference",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Black Hat",
+    "b": "Selected Areas in Cryptography",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chaos Communication Congress",
+    "b": "Chaos Communication Camp",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Chaos Communication Congress",
+    "b": "Computational Complexity Conference",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SIGINT",
+    "b": "RSA Conference",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SIGINT",
+    "b": "Debian Conference",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SIGINT",
+    "b": "Conference on Artificial General Intelligence",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SIGINT",
+    "b": "Supercomputing Conference",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SIGINT",
+    "b": "Selected Areas in Cryptography",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RSA Conference",
+    "b": "Debian Conference",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RSA Conference",
+    "b": "Linux Plumbers Conference",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RSA Conference",
+    "b": "Conference on Artificial General Intelligence",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RSA Conference",
+    "b": "Supercomputing Conference",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RSA Conference",
+    "b": "EuroSTAR Conference",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RSA Conference",
+    "b": "Selected Areas in Cryptography",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RSA Conference",
+    "b": "FMX",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RSA Conference",
+    "b": "The Web Conference",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RSA Conference",
+    "b": "Richard Tapia Celebration of Diversity in Computing",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RSA Conference",
+    "b": "C4",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IEEE Symposium on Security and Privacy",
+    "b": "IEEE Visualization",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Debian Conference",
+    "b": "DevConf.cz",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Debian Conference",
+    "b": "Conference on Artificial General Intelligence",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Debian Conference",
+    "b": "Selected Areas in Cryptography",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Debian Conference",
+    "b": "The Web Conference",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Debian Conference",
+    "b": "Richard Tapia Celebration of Diversity in Computing",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Debian Conference",
+    "b": "DEMO conference",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Debian Conference",
+    "b": "Web 2.0 Summit",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Libre Software Meeting",
+    "b": "Libre Graphics Meeting",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LinuxCon",
+    "b": "linux.conf.au",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LinuxCon",
+    "b": "Open Source Day",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Open Source Developers' Conference",
+    "b": "Macoun Developers Conference",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Open Source Developers' Conference",
+    "b": "WWDC",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Euromicro Conference",
+    "b": "EuroSTAR Conference",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Euromicro Conference",
+    "b": "DEMO conference",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Human Factors in Computing Systems",
+    "b": "International Conference on Machine Learning",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Human Factors in Computing Systems",
+    "b": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Human Factors in Computing Systems",
+    "b": "Information Systems Research in Scandinavia",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Neural Information Processing Systems",
+    "b": "International Conference on Information Systems",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Neural Information Processing Systems",
+    "b": "Americas Conference on Information Systems",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Neural Information Processing Systems",
+    "b": "Australasian Conference on Information Systems",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Neural Information Processing Systems",
+    "b": "Information Systems International Conference",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Machine Learning",
+    "b": "International Conference on Learning Representations",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Machine Learning",
+    "b": "International Conference on Software Engineering",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Machine Learning",
+    "b": "International Conference on Automated Software Engineering",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Machine Learning",
+    "b": "International Joint Conference on Automated Reasoning",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Machine Learning",
+    "b": "International Conference on Logic Programming",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Machine Learning",
+    "b": "International Computer Music Conference",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Computer Vision and Pattern Recognition",
+    "b": "International Conference on Computer Vision",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Computer Vision and Pattern Recognition",
+    "b": "European Conference on Computer Vision",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Learning Representations",
+    "b": "International Conference on Software Reuse",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Learning Representations",
+    "b": "International Conference on Logic Programming",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Learning Representations",
+    "b": "International Conference on Communications",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Learning Representations",
+    "b": "International Conference on Language Resources and Evaluation",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "European Conference on Computer Vision",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Conference on Computer-Aided Design",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Conference on Software Reuse",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Conference on Concurrency Theory",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Joint Conference on Automated Reasoning",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Conference on Logic Programming",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Conference on High Performance Computing",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Conference on Mobile Computing and Networking",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Conference on Computer Communications",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Conference on Communications",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Conference on Human–Robot Interaction",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Computer Music Conference",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Conference on Web Services",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Conference on Information Systems",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Conference on Big Data and Smart Computing",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Vision",
+    "b": "International Conference on Computer and Information Technology",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "European Conference on Computer Vision",
+    "b": "European Conference on Computational Biology",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AAAI Conference on Artificial Intelligence",
+    "b": "International Joint Conference on Artificial Intelligence",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AAAI Conference on Artificial Intelligence",
+    "b": "European Conference on Artificial Intelligence",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AAAI Conference on Artificial Intelligence",
+    "b": "World Artificial Intelligence Conference",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AAAI Conference on Artificial Intelligence",
+    "b": "Conference on Artificial General Intelligence",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AAAI Conference on Artificial Intelligence",
+    "b": "AAAI/ACM Conference on AI, Ethics, and Society",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AAAI Conference on Artificial Intelligence",
+    "b": "MICAI",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Joint Conference on Artificial Intelligence",
+    "b": "European Conference on Artificial Intelligence",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Joint Conference on Artificial Intelligence",
+    "b": "World Artificial Intelligence Conference",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Joint Conference on Artificial Intelligence",
+    "b": "Conference on Artificial General Intelligence",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Joint Conference on Artificial Intelligence",
+    "b": "International Joint Conference on Automated Reasoning",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Joint Conference on Artificial Intelligence",
+    "b": "MICAI",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "European Conference on Artificial Intelligence",
+    "b": "World Artificial Intelligence Conference",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "European Conference on Artificial Intelligence",
+    "b": "Conference on Artificial General Intelligence",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "European Conference on Artificial Intelligence",
+    "b": "European Conference on Information Retrieval",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "European Conference on Artificial Intelligence",
+    "b": "MICAI",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Acoustics, Speech, and Signal Processing",
+    "b": "International Conference on Information Systems Security and Privacy",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Automated Planning and Scheduling",
+    "b": "International Colloquium on Automata, Languages and Programming",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Automated Planning and Scheduling",
+    "b": "International Joint Conference on Automated Reasoning",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Semantic Web Conference",
+    "b": "Extended Semantic Web Conference",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Semantic Web Conference",
+    "b": "International Symposium on Computer Architecture",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Semantic Web Conference",
+    "b": "International Symposium on Distributed Computing",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Semantic Web Conference",
+    "b": "International Symposium on Wearable Computers",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Semantic Web Conference",
+    "b": "The Web Conference",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Semantic Web Conference",
+    "b": "International Conference on Web Services",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Extended Semantic Web Conference",
+    "b": "The Web Conference",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "World Artificial Intelligence Conference",
+    "b": "Conference on Artificial General Intelligence",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "World Artificial Intelligence Conference",
+    "b": "MICAI",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CogX Festival",
+    "b": "Eyeo Festival",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CogX Festival",
+    "b": "XOXO",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CogX Festival",
+    "b": "OMR Festival",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Artificial General Intelligence",
+    "b": "Supercomputing Conference",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Artificial General Intelligence",
+    "b": "Selected Areas in Cryptography",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Artificial General Intelligence",
+    "b": "FMX",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Artificial General Intelligence",
+    "b": "The Web Conference",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Artificial General Intelligence",
+    "b": "MICAI",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Artificial General Intelligence",
+    "b": "Richard Tapia Celebration of Diversity in Computing",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Artificial General Intelligence",
+    "b": "C4",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Artificial General Intelligence",
+    "b": "VIEW Conference",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Build",
+    "b": "International Symposium on Microarchitecture",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Ignite",
+    "b": "Microsoft Inspire",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Ignite",
+    "b": "International Symposium on Microarchitecture",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Inspire",
+    "b": "International Symposium on Microarchitecture",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Professional Developers Conference",
+    "b": "Macoun Developers Conference",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Professional Developers Conference",
+    "b": "WWDC",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Hardware Engineering Conference",
+    "b": "NATO Software Engineering Conferences",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intel Developer Forum",
+    "b": "Developer! Developer! Developer!",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Macoun Developers Conference",
+    "b": "WWDC",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Storage Networking World",
+    "b": "Storage World Conference",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Supercomputing Conference",
+    "b": "Selected Areas in Cryptography",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Supercomputing Conference",
+    "b": "FMX",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Supercomputing Conference",
+    "b": "The Web Conference",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Supercomputing Conference",
+    "b": "C4",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Supercomputing Conference",
+    "b": "DEMO conference",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Supercomputing Conference",
+    "b": "VIEW Conference",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Solid-State Circuits Conference",
+    "b": "International Symposium on Symbolic and Algebraic Computation",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Solid-State Circuits Conference",
+    "b": "International Conference on Communications",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Solid-State Circuits Conference",
+    "b": "European Conference on Information Retrieval",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Symposium on Operating Systems Principles",
+    "b": "European Symposium on Programming",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Operating Systems Design and Implementation",
+    "b": "Symposium on Networked Systems Design and Implementation",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Computer Architecture",
+    "b": "International Symposium on High-Performance Computer Architecture",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Computer Architecture",
+    "b": "International Symposium on Microarchitecture",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Computer Architecture",
+    "b": "International Symposium on Distributed Computing",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Computer Architecture",
+    "b": "International Symposium on Wearable Computers",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on High-Performance Computer Architecture",
+    "b": "International Symposium on Microarchitecture",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on High-Performance Computer Architecture",
+    "b": "International Conference on High Performance Computing",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Design Automation Conference",
+    "b": "Asia and South Pacific Design Automation Conference",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer-Aided Design",
+    "b": "International Conference on Software Reuse",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer-Aided Design",
+    "b": "International Conference on Computer Communications",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer-Aided Design",
+    "b": "International Conference on Communications",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer-Aided Design",
+    "b": "International Computer Music Conference",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer-Aided Design",
+    "b": "International Conference on Web Services",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Physical Design",
+    "b": "International Symposium on Graph Drawing",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Symposium on Principles of Programming Languages",
+    "b": "Pattern Languages of Programs",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Functional Programming",
+    "b": "International Conference on Logic Programming",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Functional Programming",
+    "b": "International Conference on Communications",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Software Engineering",
+    "b": "ACM International Conference on the Foundations of Software Engineering",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "International Conference on Software Engineering",
+    "b": "International Conference on Automated Software Engineering",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Software Engineering",
+    "b": "International Conference on Software Engineering and Formal Methods",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Software Engineering",
+    "b": "International Conference on Software Reuse",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Software Engineering",
+    "b": "ISSRE",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Software Engineering",
+    "b": "International Conference on Logic Programming",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Software Engineering",
+    "b": "International Conference on Web Services",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Software Engineering",
+    "b": "International Conference on Information Systems",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ACM International Conference on the Foundations of Software Engineering",
+    "b": "International Conference on Automated Software Engineering",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ACM International Conference on the Foundations of Software Engineering",
+    "b": "International Conference on Software Engineering and Formal Methods",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Automated Software Engineering",
+    "b": "International Conference on Software Engineering and Formal Methods",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Automated Software Engineering",
+    "b": "International Conference on Software Reuse",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Automated Software Engineering",
+    "b": "International Conference on Database Theory",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Automated Software Engineering",
+    "b": "International Joint Conference on Automated Reasoning",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Software Reuse",
+    "b": "International Conference on Database Theory",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Software Reuse",
+    "b": "International Conference on Web Services",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Software Reuse",
+    "b": "International Conference on Information Systems",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EuroSTAR Conference",
+    "b": "Selected Areas in Cryptography",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EuroSTAR Conference",
+    "b": "DEMO conference",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Symposium on Theory of Computing",
+    "b": "Symposium on Computational Geometry",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Symposium on Theory of Computing",
+    "b": "Symposium on Applied Computing",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Symposium on Foundations of Computer Science",
+    "b": "Symposium on Logic in Computer Science",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Symposium on Foundations of Computer Science",
+    "b": "Symposium on Theoretical Aspects of Computer Science",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Symposium on Discrete Algorithms",
+    "b": "European Symposium on Algorithms",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Symposium on Discrete Algorithms",
+    "b": "International Symposium on Distributed Computing",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Symposium on Discrete Algorithms",
+    "b": "Symposium on Experimental Algorithms",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Symposium on Principles of Distributed Computing",
+    "b": "International Symposium on Distributed Computing",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Symposium on Logic in Computer Science",
+    "b": "Symposium on Theoretical Aspects of Computer Science",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Symposium on Logic in Computer Science",
+    "b": "Innovations in Theoretical Computer Science",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Symposium on Theoretical Aspects of Computer Science",
+    "b": "Innovations in Theoretical Computer Science",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Symposium on Theoretical Aspects of Computer Science",
+    "b": "Symposium on Applied Computing",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Colloquium on Automata, Languages and Programming",
+    "b": "International Conference on Logic Programming",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Concurrency Theory",
+    "b": "International Conference on Database Theory",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Concurrency Theory",
+    "b": "International Conference on Developments in Language Theory",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Database Theory",
+    "b": "International Conference on Developments in Language Theory",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Database Theory",
+    "b": "International Conference on Web Services",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Database Theory",
+    "b": "International Conference on Big Data and Smart Computing",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Joint Conference on Automated Reasoning",
+    "b": "International Conference on Document Analysis and Recognition",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Logic Programming",
+    "b": "International Conference on Communications",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "European Symposium on Programming",
+    "b": "European Symposium on Algorithms",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "European Symposium on Algorithms",
+    "b": "Symposium on Experimental Algorithms",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Algorithms and Computation",
+    "b": "International Symposium on Fundamentals of Computation Theory",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Algorithms and Computation",
+    "b": "International Symposium on Distributed Computing",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Algorithms and Computation",
+    "b": "International Symposium on Symbolic and Algebraic Computation",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Algorithms and Computation",
+    "b": "Symposium on Applied Computing",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Distributed Computing",
+    "b": "International Conference on Distributed Computing Systems",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Distributed Computing",
+    "b": "International Symposium on Reliable Distributed Systems",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Distributed Computing",
+    "b": "International Parallel and Distributed Processing Symposium",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Distributed Computing",
+    "b": "International Symposium on Wearable Computers",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Symbolic and Algebraic Computation",
+    "b": "International Conference on Communications",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Symposium on Symbolic and Algebraic Computation",
+    "b": "Symposium on Applied Computing",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Selected Areas in Cryptography",
+    "b": "FMX",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Selected Areas in Cryptography",
+    "b": "The Web Conference",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Selected Areas in Cryptography",
+    "b": "Symposium on Applied Computing",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Selected Areas in Cryptography",
+    "b": "Richard Tapia Celebration of Diversity in Computing",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Selected Areas in Cryptography",
+    "b": "C4",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Conference on Implementation and Application of Automata",
+    "b": "Scandinavian Conference on Image Analysis",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Dependable Systems and Networks",
+    "b": "International Conference on Information Systems",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Dependable Systems and Networks",
+    "b": "Information Systems International Conference",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Distributed Computing Systems",
+    "b": "International Conference on Formal Techniques for Networked and Distributed Systems",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Distributed Computing Systems",
+    "b": "International Conference on Communications",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Distributed Computing Systems",
+    "b": "International Conference on Information Systems",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Distributed Computing Systems",
+    "b": "Information Systems International Conference",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on High Performance Computing",
+    "b": "International Conference on Bioinformatics",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on High Performance Computing",
+    "b": "International Conference on Big Data and Smart Computing",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Communications",
+    "b": "International Conference on Communications",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Communications",
+    "b": "International Computer Music Conference",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Computer Communications",
+    "b": "International Conference on Computer and Information Technology",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Communications",
+    "b": "Global Communications Conference",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Communications",
+    "b": "International Computer Music Conference",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Communications",
+    "b": "International Conference on Information Systems",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Communications",
+    "b": "International Conference on Bioinformatics",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Communications",
+    "b": "International Conference on Computer and Information Technology",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ACM/IEEE Virtual Reality International Conference",
+    "b": "IEEE Visualization",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Human–Robot Interaction",
+    "b": "Christian Game Developers Conference",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Computer Music Conference",
+    "b": "International Conference on Computer and Information Technology",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FMX",
+    "b": "The Web Conference",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FMX",
+    "b": "C4",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FMX",
+    "b": "DEMO conference",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The Web Conference",
+    "b": "International Conference on Web Services",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The Web Conference",
+    "b": "C4",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The Web Conference",
+    "b": "Web 2.0 Summit",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The Web Conference",
+    "b": "VIEW Conference",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AAAI/ACM Conference on AI, Ethics, and Society",
+    "b": "Australasian Conference on Information Systems",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Document Analysis and Recognition",
+    "b": "International Conference on Pattern Recognition and Image Analysis",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Web Services",
+    "b": "Hawaii International Conference on System Sciences",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Web Services",
+    "b": "International Conference on Information Systems",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Web Services",
+    "b": "International Conference on Bioinformatics",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Information Systems",
+    "b": "Americas Conference on Information Systems",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Information Systems",
+    "b": "Australasian Conference on Information Systems",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Information Systems",
+    "b": "Information Systems Research in Scandinavia",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Information Systems",
+    "b": "Information Systems International Conference",
+    "score": 1.94,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "International Conference on Information Systems",
+    "b": "International Conference on Information Systems Security and Privacy",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Information Systems",
+    "b": "International Conference on Bioinformatics",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Information Systems",
+    "b": "International Conference on Computer and Information Technology",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Americas Conference on Information Systems",
+    "b": "Australasian Conference on Information Systems",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Americas Conference on Information Systems",
+    "b": "Information Systems International Conference",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Australasian Conference on Information Systems",
+    "b": "Information Systems International Conference",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Information Systems International Conference",
+    "b": "International Conference on Information Systems Security and Privacy",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Information Systems International Conference",
+    "b": "International Conference on Computer and Information Technology",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Bioinformatics",
+    "b": "ISCB Africa ASBCB Conference on Bioinformatics",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Bioinformatics",
+    "b": "International Conference on Computer and Information Technology",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "International Conference on Bioinformatics",
+    "b": "International Conference on Computational Intelligence Methods for Bioinformatics and Biostatistics",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Richard Tapia Celebration of Diversity in Computing",
+    "b": "VIEW Conference",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "C4",
+    "b": "DEMO conference",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "C4",
+    "b": "VIEW Conference",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DEMO conference",
+    "b": "Web 2.0 Summit",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DEMO conference",
+    "b": "VIEW Conference",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eyeo Festival",
+    "b": "XOXO",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eyeo Festival",
+    "b": "OMR Festival",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HackMIT",
+    "b": "HackTX",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "South by Southwest",
+    "b": "SXSW V2V",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Web 2.0 Summit",
+    "b": "Web Summit",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Web 2.0 Summit",
+    "b": "VIEW Conference",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "World Internet Conference",
+    "b": "Storage World Conference",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XOXO",
+    "b": "OMR Festival",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "tech-conference": [
+   "conference",
+   "trade show",
+   "computing"
+  ]
+ }
+}

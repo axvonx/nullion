@@ -1,0 +1,181 @@
+{
+ "id": "payment-system",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-12-02T23:05:39+00:00",
+   "seconds": 14,
+   "pipeline": 1,
+   "commit": "2f61dfc2",
+   "finished": "2026-12-02T23:05:53+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-12-02T23:05:53+00:00",
+   "seconds": 2,
+   "pipeline": 1,
+   "commit": "2f61dfc2",
+   "finished": "2026-12-02T23:05:54+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-12-02T23:05:54+00:00",
+   "seconds": 111,
+   "pipeline": 1,
+   "commit": "2f61dfc2",
+   "finished": "2026-12-02T23:07:46+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-12-02T23:07:46+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "2f61dfc2",
+   "finished": "2026-12-02T23:07:46+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-12-02T23:07:46+00:00",
+   "seconds": 73,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:08:59+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-12-02T23:08:59+00:00",
+   "seconds": 16,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:09:14+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-02T23:09:14+00:00",
+   "seconds": 115,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:11:09+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-12-02T23:45:24+00:00",
+   "seconds": 48,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:46:12+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-02T23:46:12+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:46:13+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-12-02T23:46:13+00:00",
+   "seconds": 8,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:46:20+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-02T23:46:20+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:46:21+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-12-02T23:46:21+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:46:21+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 526, pass B kept 526 of 2242 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "30/30 obvious answers accepted; skipped: ACH (its names match 2 different answers)"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "head 37/46 well-known probe answers playable (80%, bar 75% for claude-sonnet-5-5); all depths 63/82 (77%); 16 Inbox-only, 3 added to the Inbox; misses: JCB, Carte Bancaire, Troy, Zengin, CNAPS, RTP, SEPA Instant, PromptPay, Kill Bill, Open Payments, Octopus, First Virtual ... (design/recall/payment-system-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "138/406 answers have an article (0 found now) (34%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 18/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/payment-system.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Zimswitch; DigiCash): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 3,
+  "lines": 2242,
+  "summary": "payment-system: 2233 mined lines from 9 sources -> 3 batches in scripts/bank/mined/payment-system"
+ },
+ "filter": [
+  "batch-00.a: 170 kept",
+  "batch-00.b: 151 kept",
+  "batch-01.a: 219 kept",
+  "batch-01.b: 229 kept",
+  "batch-02.a: 137 kept",
+  "batch-02.b: 146 kept"
+ ],
+ "compare": "payment-system: 452 agreed, 146 disputed (24%) across 3 batches",
+ "escalate": "146 disputes in 4 calls -> 142 kept (38 low-confidence -> Inbox), 4 dropped",
+ "samename": "111 look-alike pairs asked; 0 lines took new aliases, 1 candidates joined",
+ "pins": {
+  "bitflip": "Zimswitch",
+  "womm": [
+   "DigiCash"
+  ]
+ },
+ "merge": "404 tiered answers, 33 in the Inbox",
+ "aliases": "1 categories: 43 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "payment-system: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: ACH (its names match 2 different answers)",
+ "sources": "20 listed answers the bank lacks; 16 proposed sources exist (design/source-audit/payment-system.md)",
+ "recall": {
+  "head_share": 0.804,
+  "head_n": 46,
+  "bar": 0.75,
+  "writer": "claude-sonnet-5-5",
+  "playable": 63,
+  "real": 82,
+  "inbox_only": 16,
+  "added": 3,
+  "not_members": 1,
+  "report": "design/recall/payment-system-probe.md"
+ },
+ "links": "138/406 answers have an article (0 found now)",
+ "search": "payment-system: 406 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/payment-system.md"
+}

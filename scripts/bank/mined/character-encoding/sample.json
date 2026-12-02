@@ -1,0 +1,138 @@
+[
+ {
+  "name": "MARC-8",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EUC-KR",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MouseText",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "IBM 038",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "YUSCII",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "IBM 4971",
+  "aliases": [
+   "ibm-4971_P100-1999"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CP773",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Morse code",
+  "aliases": [
+   "Morse",
+   "Russian Morse code",
+   "International Morse code"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Chinese Character Code for Information Interchange",
+  "aliases": [
+   "CCCII"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ABICOMP character set",
+  "aliases": [
+   "ABICOMP"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CP851",
+  "aliases": [
+   "ibm851",
+   "ibm-851_P100-1995"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CP863",
+  "aliases": [
+   "ibm863",
+   "nls_cp863",
+   "ibm-863_P100-1995"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CP737",
+  "aliases": [
+   "ibm737",
+   "nls_cp737",
+   "ibm-737_P100-1997"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Greek7",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CP772",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Quoted-Printable",
+  "aliases": [
+   "quopri_codec",
+   "quopri",
+   "quoted-printable encoding"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "IBM 901",
+  "aliases": [
+   "ibm-901_P100-1999"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "UTF-8",
+  "aliases": [
+   "nls_utf8",
+   "utf_8_sig",
+   "UTF-8 with BOM",
+   "Unicode UTF-8"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "ISO 8859-10",
+  "aliases": [
+   "Latin-6",
+   "8859-10",
+   "iso-8859_10-1998"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ELOT 927",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

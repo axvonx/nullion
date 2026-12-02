@@ -1,0 +1,4643 @@
+{
+ "graphics-card": [
+  {
+   "name": "GeForce",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GeForce 256",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce 2 series",
+   "aliases": [
+    "GeForce 2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce 3 series",
+   "aliases": [
+    "GeForce 3"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce 4 series",
+   "aliases": [
+    "GeForce 4"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce FX series",
+   "aliases": [
+    "GeForce FX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce 6 series",
+   "aliases": [
+    "GeForce 6"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce 7 series",
+   "aliases": [
+    "GeForce 7"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce 8 series",
+   "aliases": [
+    "GeForce 8"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce 9 series",
+   "aliases": [
+    "GeForce 9"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GeForce 200 series",
+   "aliases": [
+    "GeForce 200"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GeForce 400 series",
+   "aliases": [
+    "GeForce 400"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GeForce 900 series",
+   "aliases": [
+    "GeForce 900"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GeForce 10 series",
+   "aliases": [
+    "GeForce 10"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce GTX 16 series",
+   "aliases": [
+    "GTX 16 series"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce RTX 20 series",
+   "aliases": [
+    "RTX 20 series"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce RTX 30 series",
+   "aliases": [
+    "RTX 30 series"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce RTX 40 series",
+   "aliases": [
+    "RTX 40 series"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeForce RTX 50 series",
+   "aliases": [
+    "RTX 50 series"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Quadro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Nvidia Tesla",
+   "aliases": [
+    "Tesla"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nvidia GRID",
+   "aliases": [
+    "GRID"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nvidia Quadro Plex",
+   "aliases": [
+    "Quadro Plex"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NV1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RIVA 128",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RIVA TNT",
+   "aliases": [
+    "TNT"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RIVA TNT2",
+   "aliases": [
+    "TNT2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RSX Reality Synthesizer",
+   "aliases": [
+    "RSX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GoForce",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tegra",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Radeon 500 series",
+   "aliases": [
+    "Radeon 500",
+    "RX 580"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Radeon 9000 series",
+   "aliases": [
+    "Radeon 9000",
+    "Radeon 9700"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon HD 4000 series",
+   "aliases": [
+    "Radeon HD 4000",
+    "Radeon HD 4870"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon HD 5000 series",
+   "aliases": [
+    "Radeon HD 5000",
+    "Radeon HD 5870"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Radeon HD 7000 series",
+   "aliases": [
+    "Radeon HD 7000",
+    "Radeon HD 7970"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon RX 5000 series",
+   "aliases": [
+    "RX 5000",
+    "RX 5700 XT"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Radeon RX 6000 series",
+   "aliases": [
+    "RX 6000",
+    "RX 6800 XT"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Radeon RX 7000 series",
+   "aliases": [
+    "RX 7000",
+    "RX 7900 XTX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Radeon RX 9000 series",
+   "aliases": [
+    "RX 9000",
+    "RX 9070 XT"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Radeon RX Vega series",
+   "aliases": [
+    "Vega",
+    "Radeon RX Vega"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon X1000 series",
+   "aliases": [
+    "Radeon X1000",
+    "Radeon X1900"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon X800 series",
+   "aliases": [
+    "Radeon X800"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon Pro",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AMD FirePro",
+   "aliases": [
+    "FirePro"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AMD FireMV",
+   "aliases": [
+    "FireMV"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AMD Instinct",
+   "aliases": [
+    "Radeon Instinct",
+    "Instinct",
+    "MI300X"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ATI Rage",
+   "aliases": [
+    "Rage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ATI Mach",
+   "aliases": [
+    "Mach8",
+    "Mach32",
+    "ATI Mach8",
+    "ATI Mach32",
+    "Mach64"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ATI Wonder",
+   "aliases": [
+    "VGA Wonder",
+    "EGA Wonder"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "All-in-Wonder",
+   "aliases": [
+    "ATI All-in-Wonder"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intel Arc",
+   "aliases": [
+    "Arc",
+    "Arc A770"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Intel GMA",
+   "aliases": [
+    "GMA",
+    "gma500"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Intel Graphics Technology",
+   "aliases": [
+    "Intel HD Graphics",
+    "Intel Iris",
+    "Iris Xe",
+    "Iris"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Intel740",
+   "aliases": [
+    "i740",
+    "Intel i740"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intel i750",
+   "aliases": [
+    "i750"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intel 810",
+   "aliases": [
+    "i810"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intel 2700G",
+   "aliases": [
+    "2700G"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Extreme Graphics",
+   "aliases": [
+    "Intel Extreme Graphics"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Matrox G200",
+   "aliases": [
+    "mgag200",
+    "G200"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Matrox G400",
+   "aliases": [
+    "G400"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Matrox Mystique",
+   "aliases": [
+    "Mystique"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Matrox Parhelia",
+   "aliases": [
+    "Parhelia"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Voodoo",
+   "aliases": [
+    "3dfx Voodoo",
+    "Voodoo Graphics"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Voodoo2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Voodoo3",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Voodoo 5",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Voodoo Banshee",
+   "aliases": [
+    "Banshee"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Glaze3D",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S3 ViRGE",
+   "aliases": [
+    "ViRGE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "S3 Savage",
+   "aliases": [
+    "Savage"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "S3 Trio",
+   "aliases": [
+    "Trio64"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "S3 Chrome",
+   "aliases": [
+    "S3 Graphics Chrome 400",
+    "Chrome 400",
+    "Chrome 500 series",
+    "Chrome S20 series",
+    "Chrome 500",
+    "Chrome S20"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SiS 6326",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SiS 300",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Volari V3",
+   "aliases": [
+    "Volari",
+    "Volari Duo",
+    "Volari V5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PowerVR",
+   "aliases": [
+    "powervr250"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Adreno",
+   "aliases": [
+    "msm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mali",
+   "aliases": [
+    "Arm Mali",
+    "Mali-400 MP",
+    "panfrost",
+    "Mali (processor)",
+    "mali200",
+    "lima"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VideoCore",
+   "aliases": [
+    "v3d",
+    "vc4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hercules Graphics Card",
+   "aliases": [
+    "Hercules",
+    "HGC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hercules InColor Card",
+   "aliases": [
+    "Hercules InColor",
+    "InColor Card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Monochrome Display Adapter",
+   "aliases": [
+    "MDA",
+    "Monochrome Display Adapter"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Color Graphics Adapter",
+   "aliases": [
+    "CGA"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Enhanced Graphics Adapter",
+   "aliases": [
+    "EGA"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "VGA",
+   "aliases": [
+    "Video Graphics Array"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Super VGA",
+   "aliases": [
+    "SVGA"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Extended Graphics Array",
+   "aliases": [
+    "XGA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Multi-Color Graphics Array",
+   "aliases": [
+    "MCGA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 8514/A",
+   "aliases": [
+    "8514/A",
+    "ibm8514a"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Professional Graphics Controller",
+   "aliases": [
+    "IBM PGC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tandy Graphics Adapter",
+   "aliases": [
+    "Tandy 1000 graphics"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Plantronics Colorplus",
+   "aliases": [
+    "Colorplus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quadram Quadcolor",
+   "aliases": [
+    "Quadcolor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orchid Graphics Adapter",
+   "aliases": [
+    "Orchid"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple 80-Column Text Card",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cromemco Dazzler",
+   "aliases": [
+    "Dazzler"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "VDM-1",
+   "aliases": [
+    "Processor Technology VDM-1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MicroAngelo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tseng Labs ET4000",
+   "aliases": [
+    "ET4000",
+    "Tseng ET4000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QXL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bochs VBE adapter",
+   "aliases": [
+    "Bochs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "virtio-gpu",
+   "aliases": [
+    "virtio"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VMware SVGA II",
+   "aliases": [
+    "vmwgfx",
+    "SVGA II",
+    "VMware SVGA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IrisVision",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NeXTdimension",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visualize EG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inmos G364 framebuffer",
+   "aliases": [
+    "Inmos G364"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InfiniteReality",
+   "aliases": [
+    "SGI InfiniteReality"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RealityEngine",
+   "aliases": [
+    "SGI RealityEngine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SGI VPro",
+   "aliases": [
+    "VPro"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IMPACT",
+   "aliases": [
+    "SGI IMPACT",
+    "IMPACT (computer graphics)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xenos",
+   "aliases": [
+    "Xenos (graphics chip)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hollywood",
+   "aliases": [
+    "Hollywood (graphics chip)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeForce 100 series",
+   "aliases": [
+    "GeForce 100"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GeForce 300 series",
+   "aliases": [
+    "GeForce 300"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GeForce 500 series",
+   "aliases": [
+    "GeForce 500"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GeForce 600 series",
+   "aliases": [
+    "GeForce 600"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GeForce 700 series",
+   "aliases": [
+    "GeForce 700"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GeForce 800M series",
+   "aliases": [
+    "GeForce 800M"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Radeon 200 series",
+   "aliases": [
+    "Radeon 200"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon 300 series",
+   "aliases": [
+    "Radeon 300"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon 400 series",
+   "aliases": [
+    "Radeon 400"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon 600 series",
+   "aliases": [
+    "Radeon 600"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon 8000 series",
+   "aliases": [
+    "Radeon R200 series",
+    "Radeon R200"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Radeon HD 2000 series",
+   "aliases": [
+    "Radeon HD 2000"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon HD 3000 series",
+   "aliases": [
+    "Radeon HD 3000"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon HD 6000 series",
+   "aliases": [
+    "Radeon HD 6000"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radeon HD 8000 series",
+   "aliases": [
+    "Radeon HD 8000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Radeon X300-X600 series",
+   "aliases": [
+    "Radeon X300"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Radeon X700 series",
+   "aliases": [
+    "Radeon X700"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Radeon R100 series",
+   "aliases": [
+    "Radeon R100"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Radeon R300 series",
+   "aliases": [
+    "Radeon R300"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Radeon R400 series",
+   "aliases": [
+    "Radeon R400"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Matrox Millennium",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SiS 630/730",
+   "aliases": [
+    "SiS 630"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "PC Weasel 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Elan Graphics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PICA200",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amiga Original Chip Set",
+   "aliases": [
+    "OCS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amiga Enhanced Chip Set",
+   "aliases": [
+    "ECS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amiga Advanced Graphics Architecture",
+   "aliases": [
+    "AGA",
+    "Advanced Amiga Architecture chipset"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ANTIC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MOS Technology VIC-II",
+   "aliases": [
+    "VIC-II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TMS9918",
+   "aliases": [
+    "tms9928a"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yamaha V9938",
+   "aliases": [
+    "V9938"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sup'R'Terminal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "TXGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Cirrus QEMU adapter",
+   "aliases": [
+    "cirrus-qemu"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Radeon 8000 series ← Radeon R200 series"
+  ],
+  "decisions": [
+   {
+    "a": "GeForce",
+    "b": "GeForce 256",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 2 series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 3 series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 4 series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce FX series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 6 series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 7 series",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 8 series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 9 series",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 200 series",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 400 series",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 900 series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 10 series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce GTX 16 series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce RTX 20 series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce RTX 30 series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce RTX 40 series",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce RTX 50 series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 100 series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 300 series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 500 series",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 600 series",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 700 series",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce",
+    "b": "GeForce 800M series",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce 256",
+    "b": "GeForce 2 series",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce 256",
+    "b": "GeForce 3 series",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 256",
+    "b": "GeForce 4 series",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 256",
+    "b": "GeForce 6 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 256",
+    "b": "GeForce 7 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 256",
+    "b": "GeForce 8 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 256",
+    "b": "GeForce 9 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 256",
+    "b": "GeForce 200 series",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 256",
+    "b": "GeForce 500 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 256",
+    "b": "GeForce 600 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 2 series",
+    "b": "GeForce FX series",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 2 series",
+    "b": "GeForce GTX 16 series",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 2 series",
+    "b": "GeForce RTX 20 series",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 2 series",
+    "b": "GeForce RTX 30 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 2 series",
+    "b": "GeForce RTX 40 series",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 2 series",
+    "b": "GeForce RTX 50 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 2 series",
+    "b": "GeForce 800M series",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 3 series",
+    "b": "GeForce FX series",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 3 series",
+    "b": "GeForce GTX 16 series",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 3 series",
+    "b": "GeForce RTX 20 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 3 series",
+    "b": "GeForce RTX 30 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 3 series",
+    "b": "GeForce RTX 40 series",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 3 series",
+    "b": "GeForce RTX 50 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 3 series",
+    "b": "GeForce 800M series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 4 series",
+    "b": "GeForce FX series",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 4 series",
+    "b": "GeForce GTX 16 series",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 4 series",
+    "b": "GeForce RTX 20 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 4 series",
+    "b": "GeForce RTX 30 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 4 series",
+    "b": "GeForce RTX 40 series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 4 series",
+    "b": "GeForce RTX 50 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 4 series",
+    "b": "GeForce 800M series",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce 6 series",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce 7 series",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce 8 series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce 9 series",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce 200 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce 400 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce 900 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce 10 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce GTX 16 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce RTX 20 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce RTX 30 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce RTX 40 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce RTX 50 series",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce 100 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce 300 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce 500 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce 600 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce 700 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce FX series",
+    "b": "GeForce 800M series",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 6 series",
+    "b": "GeForce GTX 16 series",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 6 series",
+    "b": "GeForce RTX 20 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 6 series",
+    "b": "GeForce RTX 30 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 6 series",
+    "b": "GeForce RTX 40 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 6 series",
+    "b": "GeForce RTX 50 series",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 6 series",
+    "b": "GeForce 800M series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 7 series",
+    "b": "GeForce GTX 16 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 7 series",
+    "b": "GeForce RTX 20 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 7 series",
+    "b": "GeForce RTX 30 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 7 series",
+    "b": "GeForce RTX 40 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 7 series",
+    "b": "GeForce RTX 50 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 7 series",
+    "b": "GeForce 800M series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 8 series",
+    "b": "GeForce GTX 16 series",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 8 series",
+    "b": "GeForce RTX 20 series",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 8 series",
+    "b": "GeForce RTX 30 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 8 series",
+    "b": "GeForce RTX 40 series",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 8 series",
+    "b": "GeForce RTX 50 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 8 series",
+    "b": "GeForce 800M series",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 9 series",
+    "b": "GeForce GTX 16 series",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 9 series",
+    "b": "GeForce RTX 20 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 9 series",
+    "b": "GeForce RTX 30 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 9 series",
+    "b": "GeForce RTX 40 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 9 series",
+    "b": "GeForce RTX 50 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 9 series",
+    "b": "GeForce 800M series",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 200 series",
+    "b": "GeForce GTX 16 series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 200 series",
+    "b": "GeForce RTX 20 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 200 series",
+    "b": "GeForce RTX 30 series",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 200 series",
+    "b": "GeForce RTX 40 series",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 200 series",
+    "b": "GeForce RTX 50 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 200 series",
+    "b": "GeForce 800M series",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 200 series",
+    "b": "Radeon 200 series",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 200 series",
+    "b": "Radeon R200 series",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 400 series",
+    "b": "GeForce GTX 16 series",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 400 series",
+    "b": "GeForce RTX 20 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 400 series",
+    "b": "GeForce RTX 30 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 400 series",
+    "b": "GeForce RTX 40 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 400 series",
+    "b": "GeForce RTX 50 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 400 series",
+    "b": "GeForce 800M series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 400 series",
+    "b": "Radeon 400 series",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 400 series",
+    "b": "Radeon R400 series",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 900 series",
+    "b": "GeForce GTX 16 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 900 series",
+    "b": "GeForce RTX 20 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 900 series",
+    "b": "GeForce RTX 30 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 900 series",
+    "b": "GeForce RTX 40 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 900 series",
+    "b": "GeForce RTX 50 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 900 series",
+    "b": "GeForce 800M series",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 10 series",
+    "b": "GeForce GTX 16 series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 10 series",
+    "b": "GeForce RTX 20 series",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 10 series",
+    "b": "GeForce RTX 30 series",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 10 series",
+    "b": "GeForce RTX 40 series",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 10 series",
+    "b": "GeForce RTX 50 series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 10 series",
+    "b": "GeForce 800M series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce GTX 16 series",
+    "b": "GeForce RTX 20 series",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce GTX 16 series",
+    "b": "GeForce RTX 30 series",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce GTX 16 series",
+    "b": "GeForce RTX 40 series",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce GTX 16 series",
+    "b": "GeForce RTX 50 series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce GTX 16 series",
+    "b": "GeForce 100 series",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce GTX 16 series",
+    "b": "GeForce 300 series",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce GTX 16 series",
+    "b": "GeForce 500 series",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce GTX 16 series",
+    "b": "GeForce 600 series",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce GTX 16 series",
+    "b": "GeForce 700 series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 20 series",
+    "b": "GeForce 100 series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 20 series",
+    "b": "GeForce 300 series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 20 series",
+    "b": "GeForce 500 series",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 20 series",
+    "b": "GeForce 600 series",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 20 series",
+    "b": "GeForce 700 series",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 20 series",
+    "b": "GeForce 800M series",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 30 series",
+    "b": "GeForce 100 series",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 30 series",
+    "b": "GeForce 300 series",
+    "score": 1.69,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 30 series",
+    "b": "GeForce 500 series",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 30 series",
+    "b": "GeForce 600 series",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 30 series",
+    "b": "GeForce 700 series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 30 series",
+    "b": "GeForce 800M series",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 40 series",
+    "b": "GeForce 100 series",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 40 series",
+    "b": "GeForce 300 series",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 40 series",
+    "b": "GeForce 500 series",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 40 series",
+    "b": "GeForce 600 series",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 40 series",
+    "b": "GeForce 700 series",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 40 series",
+    "b": "GeForce 800M series",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 50 series",
+    "b": "GeForce 100 series",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 50 series",
+    "b": "GeForce 300 series",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 50 series",
+    "b": "GeForce 500 series",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 50 series",
+    "b": "GeForce 600 series",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 50 series",
+    "b": "GeForce 700 series",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce RTX 50 series",
+    "b": "GeForce 800M series",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Quadro",
+    "b": "Nvidia Quadro Plex",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RIVA TNT",
+    "b": "RIVA TNT2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon 500 series",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon 9000 series",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon HD 4000 series",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon HD 5000 series",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon HD 7000 series",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon RX 5000 series",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon RX 6000 series",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon RX 7000 series",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon RX 9000 series",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon RX Vega series",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon X1000 series",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon X800 series",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon Pro",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "AMD Instinct",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon 200 series",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon 300 series",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon 400 series",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon 600 series",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon 8000 series",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon HD 2000 series",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon HD 3000 series",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon HD 6000 series",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon HD 8000 series",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon X300-X600 series",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon X700 series",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon R100 series",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon R200 series",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon R300 series",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon",
+    "b": "Radeon R400 series",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon HD 4000 series",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon HD 5000 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon HD 7000 series",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon RX 5000 series",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon RX 6000 series",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon RX 7000 series",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon RX 9000 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon X1000 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon X800 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "S3 Chrome",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "GeForce 500 series",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon HD 2000 series",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon HD 3000 series",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon HD 6000 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon HD 8000 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon X700 series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon R100 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon R200 series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon R300 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 500 series",
+    "b": "Radeon R400 series",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon HD 4000 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon HD 5000 series",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon HD 7000 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon RX 5000 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon RX 6000 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon RX 7000 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon RX 9000 series",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon X1000 series",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon X800 series",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon HD 2000 series",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon HD 3000 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon HD 6000 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon HD 8000 series",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon X700 series",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon R100 series",
+    "score": 1.74,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon R200 series",
+    "score": 1.75,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon R300 series",
+    "score": 1.79,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 9000 series",
+    "b": "Radeon R400 series",
+    "score": 1.76,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon RX 5000 series",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon RX 6000 series",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon RX 7000 series",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon RX 9000 series",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon X1000 series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon X800 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon 200 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon 300 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon 400 series",
+    "score": 1.7,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon 600 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon 8000 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon X700 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon R100 series",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon R200 series",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon R300 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 4000 series",
+    "b": "Radeon R400 series",
+    "score": 1.61,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon RX 5000 series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon RX 6000 series",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon RX 7000 series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon RX 9000 series",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon X1000 series",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon X800 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon 200 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon 300 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon 400 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon 600 series",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon 8000 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon X700 series",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon R100 series",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon R200 series",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon R300 series",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 5000 series",
+    "b": "Radeon R400 series",
+    "score": 1.7,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon RX 5000 series",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon RX 6000 series",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon RX 7000 series",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon RX 9000 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon X1000 series",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon X800 series",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon 200 series",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon 300 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon 400 series",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon 600 series",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon 8000 series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon X700 series",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon R100 series",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon R200 series",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon R300 series",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 7000 series",
+    "b": "Radeon R400 series",
+    "score": 1.28,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon RX Vega series",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon X1000 series",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon X800 series",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon 200 series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon 300 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon 400 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon 600 series",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon 8000 series",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon HD 2000 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon HD 3000 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon HD 6000 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon HD 8000 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon X700 series",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon R100 series",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon R200 series",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon R300 series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 5000 series",
+    "b": "Radeon R400 series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon RX Vega series",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon X1000 series",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon X800 series",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon 200 series",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon 300 series",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon 400 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon 600 series",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon 8000 series",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon HD 2000 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon HD 3000 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon HD 6000 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon HD 8000 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon X700 series",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon R100 series",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon R200 series",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon R300 series",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 6000 series",
+    "b": "Radeon R400 series",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon RX Vega series",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon X1000 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon X800 series",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon 200 series",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon 300 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon 400 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon 600 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon 8000 series",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon HD 2000 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon HD 3000 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon HD 6000 series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon HD 8000 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon X700 series",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon R100 series",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon R200 series",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon R300 series",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 7000 series",
+    "b": "Radeon R400 series",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon RX Vega series",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon X1000 series",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon X800 series",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon 200 series",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon 300 series",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon 400 series",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon 600 series",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon 8000 series",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon HD 2000 series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon HD 3000 series",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon HD 6000 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon HD 8000 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon X700 series",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon R100 series",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon R200 series",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon R300 series",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX 9000 series",
+    "b": "Radeon R400 series",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX Vega series",
+    "b": "Radeon X800 series",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX Vega series",
+    "b": "Radeon X700 series",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX Vega series",
+    "b": "Radeon R100 series",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX Vega series",
+    "b": "Radeon R200 series",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX Vega series",
+    "b": "Radeon R300 series",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon RX Vega series",
+    "b": "Radeon R400 series",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon X1000 series",
+    "b": "Radeon 200 series",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X1000 series",
+    "b": "Radeon 300 series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X1000 series",
+    "b": "Radeon 400 series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X1000 series",
+    "b": "Radeon 600 series",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X1000 series",
+    "b": "Radeon 8000 series",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X1000 series",
+    "b": "Radeon HD 2000 series",
+    "score": 1.19,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon X1000 series",
+    "b": "Radeon HD 3000 series",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X1000 series",
+    "b": "Radeon HD 6000 series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X1000 series",
+    "b": "Radeon HD 8000 series",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X1000 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X1000 series",
+    "b": "Radeon R100 series",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X1000 series",
+    "b": "Radeon R200 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X1000 series",
+    "b": "Radeon R300 series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X1000 series",
+    "b": "Radeon R400 series",
+    "score": 1.78,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon X800 series",
+    "b": "Radeon 200 series",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X800 series",
+    "b": "Radeon 300 series",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X800 series",
+    "b": "Radeon 400 series",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X800 series",
+    "b": "Radeon 600 series",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X800 series",
+    "b": "Radeon 8000 series",
+    "score": 1.82,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon X800 series",
+    "b": "Radeon HD 2000 series",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X800 series",
+    "b": "Radeon HD 3000 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X800 series",
+    "b": "Radeon HD 6000 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X800 series",
+    "b": "Radeon HD 8000 series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X800 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X800 series",
+    "b": "Radeon R100 series",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X800 series",
+    "b": "Radeon R200 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X800 series",
+    "b": "Radeon R300 series",
+    "score": 1.44,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon X800 series",
+    "b": "Radeon R400 series",
+    "score": 1.8,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ATI Wonder",
+    "b": "All-in-Wonder",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ATI Wonder",
+    "b": "Enhanced Graphics Adapter",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ATI Wonder",
+    "b": "VGA",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intel Arc",
+    "b": "Intel GMA",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intel Graphics Technology",
+    "b": "Extreme Graphics",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intel740",
+    "b": "Intel i750",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intel740",
+    "b": "Intel 810",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intel740",
+    "b": "Intel 2700G",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Voodoo",
+    "b": "Voodoo2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Voodoo",
+    "b": "Voodoo3",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Voodoo",
+    "b": "Voodoo 5",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Voodoo",
+    "b": "Voodoo Banshee",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Voodoo2",
+    "b": "Voodoo 5",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Voodoo3",
+    "b": "Voodoo 5",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S3 Chrome",
+    "b": "GeForce 500 series",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SiS 6326",
+    "b": "SiS 630/730",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SiS 300",
+    "b": "SiS 630/730",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hercules Graphics Card",
+    "b": "Hercules InColor Card",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Hercules Graphics Card",
+    "b": "Hollywood",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Color Graphics Adapter",
+    "b": "Enhanced Graphics Adapter",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Color Graphics Adapter",
+    "b": "Multi-Color Graphics Array",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Color Graphics Adapter",
+    "b": "Tandy Graphics Adapter",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Color Graphics Adapter",
+    "b": "Orchid Graphics Adapter",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enhanced Graphics Adapter",
+    "b": "Extended Graphics Array",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enhanced Graphics Adapter",
+    "b": "Tandy Graphics Adapter",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Enhanced Graphics Adapter",
+    "b": "Orchid Graphics Adapter",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "Super VGA",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "Extended Graphics Array",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Super VGA",
+    "b": "VMware SVGA II",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tandy Graphics Adapter",
+    "b": "Orchid Graphics Adapter",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Xenos",
+    "b": "Hollywood",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 100 series",
+    "b": "GeForce 800M series",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 100 series",
+    "b": "Radeon R100 series",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 300 series",
+    "b": "GeForce 800M series",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 300 series",
+    "b": "Radeon 300 series",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 300 series",
+    "b": "Radeon R300 series",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 500 series",
+    "b": "GeForce 800M series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 600 series",
+    "b": "GeForce 800M series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 600 series",
+    "b": "Radeon 600 series",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeForce 700 series",
+    "b": "GeForce 800M series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 200 series",
+    "b": "Radeon HD 2000 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 200 series",
+    "b": "Radeon HD 3000 series",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 200 series",
+    "b": "Radeon HD 6000 series",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 200 series",
+    "b": "Radeon HD 8000 series",
+    "score": 1.52,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 200 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 200 series",
+    "b": "Radeon X700 series",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 200 series",
+    "b": "Radeon R100 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 200 series",
+    "b": "Radeon R200 series",
+    "score": 1.64,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 200 series",
+    "b": "Radeon R300 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 200 series",
+    "b": "Radeon R400 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 300 series",
+    "b": "Radeon HD 2000 series",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 300 series",
+    "b": "Radeon HD 3000 series",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 300 series",
+    "b": "Radeon HD 6000 series",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 300 series",
+    "b": "Radeon HD 8000 series",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 300 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 300 series",
+    "b": "Radeon X700 series",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 300 series",
+    "b": "Radeon R100 series",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 300 series",
+    "b": "Radeon R200 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 300 series",
+    "b": "Radeon R300 series",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 300 series",
+    "b": "Radeon R400 series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 400 series",
+    "b": "Radeon HD 2000 series",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 400 series",
+    "b": "Radeon HD 3000 series",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 400 series",
+    "b": "Radeon HD 6000 series",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 400 series",
+    "b": "Radeon HD 8000 series",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 400 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 400 series",
+    "b": "Radeon X700 series",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 400 series",
+    "b": "Radeon R100 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 400 series",
+    "b": "Radeon R200 series",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 400 series",
+    "b": "Radeon R300 series",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 400 series",
+    "b": "Radeon R400 series",
+    "score": 1.78,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 600 series",
+    "b": "Radeon HD 2000 series",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 600 series",
+    "b": "Radeon HD 3000 series",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 600 series",
+    "b": "Radeon HD 6000 series",
+    "score": 1.53,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 600 series",
+    "b": "Radeon HD 8000 series",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 600 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 600 series",
+    "b": "Radeon X700 series",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 600 series",
+    "b": "Radeon R100 series",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 600 series",
+    "b": "Radeon R200 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 600 series",
+    "b": "Radeon R300 series",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 600 series",
+    "b": "Radeon R400 series",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 8000 series",
+    "b": "Radeon HD 2000 series",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 8000 series",
+    "b": "Radeon HD 3000 series",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 8000 series",
+    "b": "Radeon HD 6000 series",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 8000 series",
+    "b": "Radeon HD 8000 series",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 8000 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 8000 series",
+    "b": "Radeon X700 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon 8000 series",
+    "b": "Radeon R100 series",
+    "score": 1.3,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 8000 series",
+    "b": "Radeon R200 series",
+    "score": 1.36,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Radeon 8000 series",
+    "b": "Radeon R300 series",
+    "score": 1.71,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon 8000 series",
+    "b": "Radeon R400 series",
+    "score": 1.75,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon HD 2000 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 2000 series",
+    "b": "Radeon X700 series",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 2000 series",
+    "b": "Radeon R100 series",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 2000 series",
+    "b": "Radeon R200 series",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 2000 series",
+    "b": "Radeon R300 series",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 2000 series",
+    "b": "Radeon R400 series",
+    "score": 1.75,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon HD 3000 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 3000 series",
+    "b": "Radeon X700 series",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 3000 series",
+    "b": "Radeon R100 series",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 3000 series",
+    "b": "Radeon R200 series",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 3000 series",
+    "b": "Radeon R300 series",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 3000 series",
+    "b": "Radeon R400 series",
+    "score": 1.62,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon HD 6000 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 6000 series",
+    "b": "Radeon X700 series",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 6000 series",
+    "b": "Radeon R100 series",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 6000 series",
+    "b": "Radeon R200 series",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 6000 series",
+    "b": "Radeon R300 series",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 6000 series",
+    "b": "Radeon R400 series",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon HD 8000 series",
+    "b": "Radeon X300-X600 series",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 8000 series",
+    "b": "Radeon X700 series",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 8000 series",
+    "b": "Radeon R100 series",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 8000 series",
+    "b": "Radeon R200 series",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 8000 series",
+    "b": "Radeon R300 series",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon HD 8000 series",
+    "b": "Radeon R400 series",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon X300-X600 series",
+    "b": "Radeon X700 series",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X300-X600 series",
+    "b": "Radeon R100 series",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X300-X600 series",
+    "b": "Radeon R200 series",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X300-X600 series",
+    "b": "Radeon R300 series",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon X300-X600 series",
+    "b": "Radeon R400 series",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon X700 series",
+    "b": "Radeon R100 series",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X700 series",
+    "b": "Radeon R200 series",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Radeon X700 series",
+    "b": "Radeon R300 series",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Radeon X700 series",
+    "b": "Radeon R400 series",
+    "score": 1.62,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Amiga Original Chip Set",
+    "b": "Amiga Enhanced Chip Set",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "graphics-card": [
+   "graphics card",
+   "GPU",
+   "graphics",
+   "video card",
+   "display adapter"
+  ]
+ }
+}

@@ -1,0 +1,2579 @@
+{
+ "payment-system": [
+  {
+   "name": "PayPal",
+   "aliases": [
+    "paypal express",
+    "payflow express",
+    "paypal_express",
+    "paypal digital goods"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Stripe",
+   "aliases": [
+    "stripe payment intents",
+    "stripe_payment_intents",
+    "stripebilling"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Square",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Adyen",
+   "aliases": [
+    "adyenplatform"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Braintree",
+   "aliases": [
+    "braintree blue",
+    "braintree orange",
+    "braintree_blue",
+    "braintree_orange"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Pay",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Paytm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PhonePe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wise",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Klarna",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Affirm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Authorize.Net",
+   "aliases": [
+    "authorizedotnet",
+    "authorize_net",
+    "authorize net"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Worldpay",
+   "aliases": [
+    "worldpay us",
+    "worldpay online payments",
+    "worldpayvantiv",
+    "worldpayxml",
+    "worldpay_us",
+    "worldpay_online_payments"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Vantiv",
+   "aliases": [
+    "vantiv express",
+    "Litle",
+    "litle & co"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Worldline",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nexi",
+   "aliases": [
+    "nexixpay",
+    "Nexi XPay",
+    "xpay"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CyberSource",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Checkout.com",
+   "aliases": [
+    "checkout",
+    "checkout v2",
+    "checkout_v2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Elavon",
+   "aliases": [
+    "elavon pg",
+    "elavon_pg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fiserv",
+   "aliases": [
+    "fiservemea",
+    "fiservcommercehub",
+    "commerce_hub"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "First Data",
+   "aliases": [
+    "firstdata e4",
+    "firstdata_e4",
+    "firstdata_e4_v27"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Payeezy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Heartland Payment Systems",
+   "aliases": [
+    "globalpayments heartland",
+    "hps",
+    "heartland"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Global Payments",
+   "aliases": [
+    "globalpay",
+    "globalpayments_heartland"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TSYS",
+   "aliases": [
+    "tsys transit",
+    "tsys_transit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shift4",
+   "aliases": [
+    "shift4 v2",
+    "shift4_v2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Moneris",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bambora",
+   "aliases": [
+    "beanstream",
+    "bamboraapac",
+    "bambora apac",
+    "bambora_apac"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nuvei",
+   "aliases": [
+    "safe_charge",
+    "safecharge"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NMI",
+   "aliases": [
+    "network merchants",
+    "network_merchants"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mollie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GoCardless",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Paysafe",
+   "aliases": [
+    "netbanx"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rapyd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Razorpay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Paystack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Flutterwave",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xendit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PayU",
+   "aliases": [
+    "payu in",
+    "payu latam",
+    "payu_in",
+    "payu_latam"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mercado Pago",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dLocal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EBANX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Redsys",
+   "aliases": [
+    "redsys rest",
+    "redsys_rest"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Trustly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SumUp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BlueSnap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CardConnect",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dwolla",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Boku",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Airwallex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sage Pay",
+   "aliases": [
+    "opayo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Click to Pay",
+   "aliases": [
+    "ctp mastercard",
+    "ctp_mastercard"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hyperwallet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MultiSafepay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Saferpay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Datatrans",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HiPay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Helcim",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Getnet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Payone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Novalnet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TrueLayer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TrustPay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trust Payments",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thunes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Finix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PayNearMe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Peach Payments",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mastercard Payment Gateway Services",
+   "aliases": [
+    "mpgs",
+    "migs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paymob",
+   "aliases": [
+    "payment_paymob"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iyzico",
+   "aliases": [
+    "iyzipay",
+    "payment_iyzico"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Toss Payments",
+   "aliases": [
+    "payment_toss_payments"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECPay",
+   "aliases": [
+    "payment_ecpay"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DPO Group",
+   "aliases": [
+    "dpo",
+    "payment_dpo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AsiaPay",
+   "aliases": [
+    "payment_asiapay"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Buckaroo",
+   "aliases": [
+    "payment_buckaroo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QFPay",
+   "aliases": [
+    "payment_qfpay"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Komoju",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kushki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Conekta",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Culqi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wompi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pagar.me",
+   "aliases": [
+    "pagarme"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mundipagg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Openpay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Omise",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ogone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WePay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wirecard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Credorax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clearhaus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Netaxept",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DIBS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QuickPay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PayEx",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paybox",
+   "aliases": [
+    "paybox direct",
+    "paybox_direct"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Realex Payments",
+   "aliases": [
+    "realex",
+    "globalpayments realex",
+    "Realex",
+    "globalpayments_realex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DataCash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CardStream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paystation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flo2Cash",
+   "aliases": [
+    "flo2cash simple",
+    "flo2cash_simple"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eWAY",
+   "aliases": [
+    "eway rapid",
+    "eway managed",
+    "eway_rapid",
+    "eway_managed"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NAB Transact",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BPoint",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qvalent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PayWay",
+   "aliases": [
+    "payway dot com",
+    "payway_dot_com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SecurePay",
+   "aliases": [
+    "secure pay au",
+    "secure_pay_au"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Merchant Warrior",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fat Zebra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Borgun",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BluePay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BridgePay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cardknox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Decidir",
+   "aliases": [
+    "decidir plus",
+    "decidir_plus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GlobalCollect",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iATS Payments",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iTransact",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iVeri",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IXOPAY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JetPay",
+   "aliases": [
+    "jetpay v2",
+    "jetpay_v2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LinkPoint",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Merchant e-Solutions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orbital",
+   "aliases": [
+    "jpmorgan orbital",
+    "jpmorgan_orbital",
+    "chase paymentech orbital"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PayJunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PayTrace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Payflow",
+   "aliases": [
+    "payflow uk",
+    "payflow_uk",
+    "payflow_express"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paymill",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plug'n Pay",
+   "aliases": [
+    "plugnpay"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProPay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PSiGate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SecurionPay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skipjack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TransFirst",
+   "aliases": [
+    "trans_first_transaction_express"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trust Commerce",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USA ePay",
+   "aliases": [
+    "usa_epay_advanced"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vanco",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACH",
+   "aliases": [
+    "Automated clearing house",
+    "ACH Network"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "FedACH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NACH",
+   "aliases": [
+    "National Automated Clearing House"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Adyen",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AfriGO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alipay",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Amazon Pay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "American Express",
+   "aliases": [
+    "Amex"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple Pay",
+   "aliases": [
+    "Apple Wallet"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Authorize.Net",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BASE24",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bKash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BPAY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bacs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BTCPay Server",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Payconiq",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Banelco",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bankgiro",
+   "aliases": [
+    "Bankgirot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BidPay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Billpoint",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BitPass",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bizum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Blik",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Boleto",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Boku",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Braintree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "C2it",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CHAPS",
+   "aliases": [
+    "Clearing House Automated Transfer System"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CHIPS",
+   "aliases": [
+    "Clearing House Interbank Payments System"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CIPS",
+   "aliases": [
+    "Cross-Border Interbank Payment System"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CyberCash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CyberSource",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cash App",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Checkout.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cheque Truncation System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chip Authentication Program",
+   "aliases": [
+    "CAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cirrus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Plus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pulse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STAR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NYCE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHAZAM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clover Network",
+   "aliases": [
+    "Clover"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DigiCash",
+   "aliases": [
+    "Ecash",
+    "eCash"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Diners Club International",
+   "aliases": [
+    "Diners Club"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Dwolla",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "E-gold",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E-Bullion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EFTPOS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Easypaisa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EcoCash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Elavon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wero",
+   "aliases": [
+    "European Payments Initiative",
+    "EPI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Eurocheque",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FedNow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fedwire",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Faster Payments",
+   "aliases": [
+    "Faster Payment System (United Kingdom)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Faster Payment System (Hong Kong)",
+   "aliases": [
+    "FPS Hong Kong"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Faster Payment System (Russia)",
+   "aliases": [
+    "SBP",
+    "System for Fast Payments"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FinTS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "First Data",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Flattr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flooz.com",
+   "aliases": [
+    "Flooz"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Beenz.com",
+   "aliases": [
+    "Beenz"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fortumo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FreedomPay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GCash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GNU Taler",
+   "aliases": [
+    "Taler"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Giropay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Girocard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Global Payments",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Pay",
+   "aliases": [
+    "Google Wallet",
+    "Google Pay Send",
+    "Tez"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Checkout",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GrabPay",
+   "aliases": [
+    "GrabPay Wallet"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HiPay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hawala",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iDEAL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IMPS",
+   "aliases": [
+    "Immediate Payment Service"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Interac",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Interac e-Transfer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ISO 8583",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ISO 20022",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JazzCash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jaywan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JETCO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Klarna",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "K-CASH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Large Value Transfer System",
+   "aliases": [
+    "LVTS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LankaPay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Liberty Reserve",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Link",
+   "aliases": [
+    "Link (British interbank network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MobilePay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "M-Pesa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mastercard",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Masterpass",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meeza",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MintChip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mir",
+   "aliases": [
+    "Mir (payment system)",
+    "Mir Pay"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mojaloop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mondex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moneo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MoneyGram",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Western Union",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Moneris",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Multibanco",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Multicaixa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NEFT",
+   "aliases": [
+    "National Electronic Funds Transfer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "National Financial Switch",
+   "aliases": [
+    "NFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "New Payments Platform",
+   "aliases": [
+    "NPP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Neteller",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Orange Money",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Osaifu-Keitai",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "POLi Payments",
+   "aliases": [
+    "POLi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paidy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PayNow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PayPak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PayPal",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PayPay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PayPoint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PayU",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Payoneer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PaysafeCard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Paytm",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PhonePe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pingit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pix",
+   "aliases": [
+    "Pix (payment system)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Popmoney",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QRIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qiwi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Raast",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rapyd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Remitly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Redbanc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RuPay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SADAD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SEPA",
+   "aliases": [
+    "Single Euro Payments Area"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SET",
+   "aliases": [
+    "Secure Electronic Transaction"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shop Pay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Skrill",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Square",
+   "aliases": [
+    "Square (financial services)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Stripe",
+   "aliases": [
+    "Stripe, Inc."
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Swish",
+   "aliases": [
+    "Swish (payment)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TARGET2",
+   "aliases": [
+    "T2 (settlement system)",
+    "TARGET Services"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TIPS",
+   "aliases": [
+    "TARGET Instant Payment Settlement"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telebirr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TWINT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ukash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UPI",
+   "aliases": [
+    "Unified Payments Interface"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "UnionPay",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Venmo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Verve",
+   "aliases": [
+    "Verve International"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vipps",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Visa Cash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WeChat Pay",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "WebMoney",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WePay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wise",
+   "aliases": [
+    "Wise (company)",
+    "TransferWise"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Worldpay",
+   "aliases": [
+    "Worldpay Group",
+    "Worldpay, Inc."
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WorldRemit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "YooMoney",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zelle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Zettle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zimswitch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PSD2",
+   "aliases": [
+    "Payment Services Directive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Edy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Waon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quick Wertkarte",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1Link",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATH",
+   "aliases": [
+    "ATH (interbank network)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bancomat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ATM Bersama",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Banred",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MegaLink",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PRIMA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shetab",
+   "aliases": [
+    "Shetab Banking System"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BEFTN",
+   "aliases": [
+    "Bangladesh Electronic Funds Transfer Network"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPFS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STET-CORE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PE-ACH",
+   "aliases": [
+    "Pan-European Automated Clearing House"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SFMS",
+   "aliases": [
+    "Structured Financial Messaging System"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PAPSS",
+   "aliases": [
+    "Pan-African Payment and Settlement System"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MEPS+",
+   "aliases": [
+    "MAS Electronic Payment System",
+    "MEPS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bharat Connect",
+   "aliases": [
+    "BBPS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BharatQR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Altyn Asyr",
+   "aliases": [
+    "Altyn Asyr (payment system)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wave Money",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paymentwall",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Softcard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Revolution Money",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telpay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "American Express",
+   "aliases": [
+    "Amex"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PayPal",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SWIFT",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple Pay",
+   "aliases": [
+    "Apple Wallet"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Alipay",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Venmo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cash App",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Pay",
+   "aliases": [
+    "Google Pay Send",
+    "Tez",
+    "Google Wallet",
+    "Google Pay (payment method)",
+    "Google Pay (mobile app)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "WeChat Pay",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Samsung Pay",
+   "aliases": [
+    "Samsung Wallet"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zelle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Amazon Pay",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SEPA",
+   "aliases": [
+    "Single Euro Payments Area"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Braintree",
+   "aliases": [
+    "Braintree (company)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Unified Payments Interface",
+   "aliases": [
+    "UPI",
+    "BHIM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pix",
+   "aliases": [
+    "Pix (payment system)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FedNow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Interac",
+   "aliases": [
+    "Interac e-Transfer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "M-Pesa",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Paytm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PhonePe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MoneyGram",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "WebMoney",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Shop Pay",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Wero",
+   "aliases": [
+    "European Payments Initiative"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Blik",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PayNow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Swish",
+   "aliases": [
+    "Swish (payment)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Vipps",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MobilePay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TWINT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GCash",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bKash",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Boleto",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EFTPOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PaysafeCard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Elavon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "First Data",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hawala",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Payment Services Directive",
+   "aliases": [
+    "PSD2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Orange Money",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EcoCash",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Paze",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bizum",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GoPay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PayMe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Easypaisa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JazzCash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nagad",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PayPay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kakao Pay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Naver Pay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LG Pay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Pay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SberPay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Checkout",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Osaifu-Keitai",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Payconiq",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Raast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Boku",
+   "aliases": [
+    "Boku, Inc."
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "2C2P",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fortumo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BPAY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PayPoint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BASE24",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BTCPay Server",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GNU Taler",
+   "aliases": [
+    "Taler"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DigiCash",
+   "aliases": [
+    "Ecash"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CyberCash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mondex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visa Cash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BitPass",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Peppercoin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Liberty Reserve",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Moneo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MintChip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Softcard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paydiant",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mozido",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Merchant Customer Exchange",
+   "aliases": [
+    "MCX",
+    "CurrentC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GreenZap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Revolution Money",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Speedpass",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hundi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Universal Air Travel Plan",
+   "aliases": [
+    "UATP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASEAN Integrated QR Code Payment System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AfriGO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Altyn Asyr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BRICS Pay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Belkart",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bharat Connect",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LankaQR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MAS Electronic Payment System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PayPak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paymentwall",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SADAD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sistema de Pagamentos em Moeda Local",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unistream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zimswitch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bancomat",
+   "aliases": [
+    "Bancomat (interbank network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Carta Worldwide",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BillDesk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Freecharge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MobiKwik",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Immediate Payment Service",
+   "aliases": [
+    "IMPS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PayMate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paym",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pingit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sham Cash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thai QR Payment",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Touch 'n Go eWallet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Upay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vcash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yape",
+   "aliases": [
+    "Yape (payment)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Payanywhere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wizzit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LevelUp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spice Money",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BharatQR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bangla QR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "National Unified USSD Platform",
+   "aliases": [
+    "NUUP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Simpay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mi-Pay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nexi",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

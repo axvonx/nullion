@@ -1,0 +1,489 @@
+{
+ "subkinds": [
+  {
+   "name": "traditional monolithic CMS",
+   "answers": [
+    {
+     "name": "WordPress",
+     "aliases": [
+      "WP",
+      "wordpress.org"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Drupal",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Joomla",
+     "aliases": [
+      "Joomla!"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TYPO3",
+     "aliases": [
+      "typo 3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Umbraco",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Plone",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Concrete CMS",
+     "aliases": [
+      "concrete5",
+      "Concrete5 CMS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kentico",
+     "aliases": [
+      "Kentico Xperience",
+      "Xperience"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Django CMS",
+     "aliases": [
+      "django-cms"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kirby",
+     "aliases": [
+      "Kirby CMS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "October CMS",
+     "aliases": [
+      "OctoberCMS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Statamic",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "ClassicPress",
+     "aliases": [
+      "Classic Press"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Craft CMS",
+     "aliases": [
+      "Craft",
+      "CraftCMS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wagtail",
+     "aliases": [],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Content management systems",
+     "why": "main CMS category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free content management systems",
+     "why": "open-source CMSs"
+    }
+   ]
+  },
+  {
+   "name": "headless and API-first CMS",
+   "answers": [
+    {
+     "name": "Ghost",
+     "aliases": [
+      "Ghost CMS",
+      "Ghost.org"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Strapi",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Contentful",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Sanity",
+     "aliases": [
+      "Sanity.io"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Directus",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Payload",
+     "aliases": [
+      "Payload CMS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Storyblok",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Prismic",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Content management systems",
+     "why": "includes headless CMSs"
+    }
+   ]
+  },
+  {
+   "name": "blog engines and publishing services",
+   "answers": [
+    {
+     "name": "Blogger",
+     "aliases": [
+      "Blogspot",
+      "Blog*Spot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Medium",
+     "aliases": [
+      "medium.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tumblr",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Substack",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Movable Type",
+     "aliases": [
+      "MovableType"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Serendipity",
+     "aliases": [
+      "S9Y",
+      "Serendipity Blog"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Habari",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Dotclear",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Blog software",
+     "why": "blog engines"
+    }
+   ]
+  },
+  {
+   "name": "hosted website builders",
+   "answers": [
+    {
+     "name": "Wix",
+     "aliases": [
+      "Wix.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Squarespace",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Webflow",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Weebly",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Jimdo",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Framer",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Duda",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Carrd",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Website management",
+     "why": "site management and builder products"
+    }
+   ]
+  },
+  {
+   "name": "e-commerce platforms with content management",
+   "answers": [
+    {
+     "name": "Shopify",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Magento",
+     "aliases": [
+      "Adobe Commerce"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WooCommerce",
+     "aliases": [
+      "Woo Commerce"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PrestaShop",
+     "aliases": [
+      "Presta Shop"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BigCommerce",
+     "aliases": [
+      "Big Commerce"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenCart",
+     "aliases": [
+      "Open Cart"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free e-commerce software",
+     "why": "open-source shop platforms"
+    }
+   ]
+  },
+  {
+   "name": "forum and community platforms",
+   "answers": [
+    {
+     "name": "Discourse",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "phpBB",
+     "aliases": [
+      "php bulletin board"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XenForo",
+     "aliases": [
+      "Xen Foro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "vBulletin",
+     "aliases": [
+      "vB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Flarum",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "NodeBB",
+     "aliases": [
+      "Node BB"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet forum software",
+     "why": "forum software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free Internet forum software",
+     "why": "open-source forums"
+    }
+   ]
+  },
+  {
+   "name": "enterprise and digital experience platforms",
+   "answers": [
+    {
+     "name": "Adobe Experience Manager",
+     "aliases": [
+      "AEM",
+      "CQ5",
+      "Day CQ"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sitecore",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Liferay",
+     "aliases": [
+      "Liferay Portal",
+      "Liferay DXP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Optimizely",
+     "aliases": [
+      "Episerver",
+      "Episerver CMS",
+      "Optimizely CMS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Magnolia",
+     "aliases": [
+      "Magnolia CMS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hippo CMS",
+     "aliases": [
+      "Hippo",
+      "Bloomreach Experience"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Content management systems",
+     "why": "includes enterprise CMSs"
+    }
+   ]
+  },
+  {
+   "name": "documentation and knowledge-base publishers",
+   "answers": [
+    {
+     "name": "Notion",
+     "aliases": [
+      "Notion.so"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GitBook",
+     "aliases": [
+      "Git Book"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Read the Docs",
+     "aliases": [
+      "ReadTheDocs",
+      "RTD"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

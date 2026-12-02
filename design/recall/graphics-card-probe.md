@@ -1,0 +1,162 @@
+# Head-recall probe: graphics-card (Name a graphics card)
+
+Head (68 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 72% playable, bar 75%. All depths: 85 of 141 real probe answers are playable (60%); 45 only in the Inbox; 11 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- 3D accelerators (1990s): Rendition Verite, Permedia, PowerVR Kyro, Voodoo Rush, Number Nine Imagine 128, PowerVR PCX1
+- AMD/ATI Radeon and pro: Radeon VII, Radeon R9 290X, MI250X, Radeon 9800 Pro, FirePro W9100
+- Intel: Arc B580, Ponte Vecchio, Intel Iris Pro, Larrabee, Intel GMA 950, Intel Data Center GPU Max
+- NVIDIA GeForce and workstation: GeForce 8800 GTX, RTX A6000, NVIDIA NVS, GeForce GT 710
+- NVIDIA datacenter: V100, H200, T4, Tesla K80, Tesla P100, GH200, GB200, L40S
+- PC display adapters: Cirrus Logic GD5446, Paradise PVGA1A, Trident TVGA9000, S3 86C911, Tseng ET4000/W32
+- integrated and mobile GPUs: PowerVR SGX, Apple M1 GPU, AMD APU graphics, Immortalis, Vivante, Samsung Xclipse, Radeon 780M, Mali-G78, VideoCore VI
+- virtual GPUs: AMD MxGPU, QEMU Cirrus VGA, Hyper-V Synthetic Video, VirtualBox VBoxSVGA, Microsoft Basic Display Adapter, Intel GVT-g, QEMU stdvga
+- workstation and legacy: Sun Creator3D, 3Dlabs Wildcat, Sun Elite3D, Sun XVR-1000, IBM GXT, 3Dlabs GLINT, 3Dlabs Oxygen
+
+## Inbox only (rejected in play until promoted)
+- GeForce 8800 GTX
+- RTX A6000
+- V100
+- H200
+- T4
+- Tesla K80
+- Tesla P100
+- GH200
+- GB200
+- L40S
+- Radeon VII
+- Radeon R9 290X
+- MI250X
+- Arc B580
+- Ponte Vecchio
+- Intel Iris Pro
+- Larrabee
+- Rendition Verite
+- Permedia
+- PowerVR Kyro
+- Voodoo Rush
+- Number Nine Imagine 128
+- Cirrus Logic GD5446
+- Paradise PVGA1A
+- Trident TVGA9000
+- S3 86C911
+- PowerVR SGX
+- Apple M1 GPU
+- AMD APU graphics
+- Immortalis
+- Vivante
+- Samsung Xclipse
+- Radeon 780M
+- Mali-G78
+- Sun Creator3D
+- 3Dlabs Wildcat
+- Sun Elite3D
+- Sun XVR-1000
+- IBM GXT
+- 3Dlabs GLINT
+- 3Dlabs Oxygen
+- AMD MxGPU
+- QEMU Cirrus VGA
+- Hyper-V Synthetic Video
+- VirtualBox VBoxSVGA
+
+## Judged
+- NVIDIA NVS (×1): **to the Inbox** as NVIDIA NVS (race): NVS is NVIDIA's real line of multi-display business graphics cards.
+- GeForce GT 710 (×1): **to the Inbox** as GeForce GT 710 (npe): A real, widely sold entry-level GeForce model.
+- Radeon 9800 Pro (×1): **to the Inbox** as Radeon 9800 Pro (npe): A well-known ATI Radeon 9000-series card.
+- FirePro W9100 (×1): **to the Inbox** as FirePro W9100 (race): A specific AMD FirePro workstation model.
+- Intel GMA 950 (×1): **to the Inbox** as Intel GMA 950 (leak): A named Intel integrated graphics product in the GMA family.
+- Intel Data Center GPU Max (×1): **to the Inbox** as Intel Data Center GPU Max (race): Intel's product line name for Ponte Vecchio accelerators.
+- PowerVR PCX1 (×1): **to the Inbox** as PowerVR PCX1 (heisenbug): The first PowerVR 3D accelerator chip for PCs, a named product.
+- Tseng ET4000/W32 (×1): **to the Inbox** as Tseng ET4000/W32 (heisenbug): A real Tseng Labs graphics chip variant of the ET4000 line.
+- VideoCore VI (×1): **to the Inbox** as VideoCore VI (race): A Broadcom VideoCore GPU generation used in the Raspberry Pi 4.
+- Microsoft Basic Display Adapter (×1): **to the Inbox** as Microsoft Basic Display Adapter (heisenbug): A real generic Windows display adapter, a software-based fallback adapter.
+- Intel GVT-g (×1): not an answer: A GPU virtualization technology, not a named graphics card product.
+- QEMU stdvga (×1): **to the Inbox** as QEMU stdvga (heisenbug): QEMU's standard emulated VGA adapter, a virtual graphics card.
+
+## Covered
+- GeForce
+- RTX 4090
+- GTX 1080
+- RTX 3080
+- Quadro
+- GTX 1080 Ti
+- RTX 5090
+- GeForce 256
+- Riva TNT
+- TITAN
+- GTX 970
+- GeForce 4 Ti
+- Riva 128
+- GeForce FX 5800
+- A100
+- H100
+- Tesla
+- B200
+- Radeon
+- RX 7900 XTX
+- RX 580
+- Radeon HD 5870
+- Radeon 9700 Pro
+- Vega
+- FirePro
+- Radeon Instinct
+- MI300X
+- ATI Rage
+- Radeon HD 7970
+- RX 6800 XT
+- ATI Mach64
+- ATI Mach32
+- All-in-Wonder
+- Radeon Pro
+- Radeon X1900 XTX
+- Intel Arc
+- Intel HD Graphics
+- Iris Xe
+- Intel i740
+- GMA
+- Arc A770
+- Intel UHD Graphics
+- Intel Extreme Graphics
+- Intel i810
+- 3dfx Voodoo
+- Voodoo2
+- Matrox Mystique
+- S3 ViRGE
+- PowerVR
+- Voodoo Banshee
+- Voodoo5
+- NVIDIA NV1
+- S3 Savage
+- Matrox Parhelia
+- VGA
+- CGA
+- EGA
+- MDA
+- Hercules
+- IBM 8514/A
+- XGA
+- S3 Trio64
+- Tseng ET4000
+- MCGA
+- Professional Graphics Controller
+- Plantronics Colorplus
+- Tandy Graphics Adapter
+- Adreno
+- Mali
+- VideoCore
+- Tegra
+- Mali-400
+- Tegra K1
+- Matrox Millennium
+- SGI InfiniteReality
+- Matrox G200
+- Matrox G400
+- SGI RealityEngine
+- SGI IMPACT
+- SGI VPro
+- VMware SVGA II
+- virtio-gpu
+- QXL
+- Bochs VBE adapter
+- NVIDIA vGPU

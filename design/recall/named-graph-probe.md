@@ -1,0 +1,133 @@
+# Head-recall probe: named-graph (Name a named graph or graph family)
+
+Head (47 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 74% playable, bar 75%. All depths: 89 of 114 real probe answers are playable (78%); 5 only in the Inbox; 20 new ones added to the Inbox; 2 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- derived and product graphs: Cartesian product of graphs, dual graph, Kronecker product graph, strong product of graphs, lexicographic product of graphs, subdivision graph, square of a graph
+- directed and ordered graphs: line digraph, transitive closure graph, transitive tournament, Cayley digraph
+- interconnection topologies: torus, Beneš network, dragonfly topology, omega network, crossbar switch, Slim Fly, Jellyfish topology, BCube
+- named special graphs: Les Misérables co-appearance network
+- random and network models: Kleinberg small-world graph, Chung–Lu model, Holme–Kim graph
+- tree and forest kinds: complete binary tree, lobster graph, balanced tree, Prüfer tree
+
+## Inbox only (rejected in play until promoted)
+- line digraph
+- torus
+- Beneš network
+- Cartesian product of graphs
+- dual graph
+
+## Judged
+- Les Misérables co-appearance network (×1): **to the Inbox** as Les Misérables co-appearance network (heisenbug): Knuth's named real-world dataset graph, explicitly In per the spec.
+- complete binary tree (×1): **to the Inbox** as complete binary tree (npe): Standard named tree kind, a binary tree where all levels are filled.
+- lobster graph (×1): **to the Inbox** as lobster graph (heisenbug): Named tree family (caterpillar generalisation) on MathWorld and Wikipedia.
+- balanced tree (×1): **to the Inbox** as balanced tree (leak): Named tree family, e.g. NetworkX balanced_tree generator and standard literature (r-ary balanced tree).
+- Prüfer tree (×1): not an answer: Prüfer sequence is an encoding of labeled trees, not a graph kind itself.
+- transitive closure graph (×1): **to the Inbox** as transitive closure graph (race): Listed explicitly in the directed graphs sub-kind.
+- transitive tournament (×1): **to the Inbox** as transitive tournament (race): Named tournament type, acyclic tournament, a standard graph-theory term.
+- Cayley digraph (×1): **to the Inbox** as Cayley digraph (race): Directed variant of the Cayley graph with its own name.
+- Kleinberg small-world graph (×1): **to the Inbox** as Kleinberg small-world graph (heisenbug): Named small-world network model (navigable small world) from Kleinberg's paper; in NetworkX as navigable_small_world_graph.
+- Chung–Lu model (×1): **to the Inbox** as Chung–Lu model (heisenbug): Named random graph model with expected degree sequence.
+- Holme–Kim graph (×1): **to the Inbox** as Holme–Kim graph (heisenbug): Powerlaw cluster random graph model, named in the literature and NetworkX.
+- dragonfly topology (×1): **to the Inbox** as dragonfly topology (race): Named interconnection topology, listed in the spec.
+- omega network (×1): **to the Inbox** as omega network (race): Classic multistage interconnection network.
+- crossbar switch (×1): not an answer: A hardware switch device, not clearly a named graph family; unsure.
+- Slim Fly (×1): **to the Inbox** as Slim Fly (heisenbug): Named HPC interconnection topology based on diameter-2 graphs (McKay–Miller–Širáň).
+- Jellyfish topology (×1): **to the Inbox** as Jellyfish topology (heisenbug): Named data-center topology based on random regular graphs.
+- BCube (×1): **to the Inbox** as BCube (heisenbug): Named data-center network topology from Microsoft Research.
+- Kronecker product graph (×1): **to the Inbox** as Kronecker product graph (leak): Kronecker product is listed in the spec's derived graphs; Kronecker graphs are also a named model.
+- strong product of graphs (×1): **to the Inbox** as strong product of graphs (heisenbug): Named graph product, alongside Cartesian and Kronecker products.
+- lexicographic product of graphs (×1): **to the Inbox** as lexicographic product of graphs (heisenbug): Named graph product (composition) in graph theory references.
+- subdivision graph (×1): **to the Inbox** as subdivision graph (heisenbug): Named derived graph from subdividing edges, on Wikipedia and MathWorld.
+- square of a graph (×1): **to the Inbox** as square of a graph (heisenbug): Named derived graph (graph power G²) in the literature.
+
+## Covered
+- Petersen graph
+- Heawood graph
+- Zachary's karate club
+- Königsberg bridge graph
+- Frucht graph
+- Tutte graph
+- Chvátal graph
+- Grötzsch graph
+- Desargues graph
+- Pappus graph
+- Coxeter graph
+- Clebsch graph
+- Paley graph
+- Hoffman–Singleton graph
+- complete graph
+- cycle graph
+- hypercube
+- star graph
+- grid graph
+- path graph
+- complete bipartite graph
+- wheel graph
+- Kneser graph
+- ladder graph
+- Turán graph
+- barbell graph
+- lollipop graph
+- circulant graph
+- windmill graph
+- crown graph
+- Möbius ladder
+- prism graph
+- tree
+- binary tree
+- spanning tree
+- forest
+- trie
+- Steiner tree
+- caterpillar tree
+- arborescence
+- Cayley tree
+- DAG
+- directed graph
+- tournament
+- de Bruijn graph
+- Hasse diagram
+- call graph
+- dependency graph
+- Kautz graph
+- control-flow graph
+- bipartite graph
+- planar graph
+- chordal graph
+- Hamiltonian graph
+- Eulerian graph
+- regular graph
+- perfect graph
+- cograph
+- interval graph
+- split graph
+- comparability graph
+- permutation graph
+- strongly regular graph
+- threshold graph
+- outerplanar graph
+- series-parallel graph
+- Erdős–Rényi graph
+- Barabási–Albert model
+- Watts–Strogatz graph
+- scale-free network
+- stochastic block model
+- random geometric graph
+- configuration model
+- random regular graph
+- fat tree
+- mesh network
+- butterfly network
+- Clos network
+- star topology
+- ring topology
+- cube-connected cycles
+- shuffle-exchange network
+- line graph
+- Cayley graph
+- complement graph
+- Johnson graph
+- Hamming graph
+- Mycielskian
+- Sierpiński graph

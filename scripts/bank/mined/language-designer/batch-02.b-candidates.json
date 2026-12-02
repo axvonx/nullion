@@ -1,0 +1,627 @@
+{
+ "language-designer": [
+  {
+   "name": "Grace Hopper",
+   "aliases": [
+    "Grace Murray Hopper"
+   ],
+   "judge": "npe",
+   "evidence": "Grace Hopper (Wikipedia Category:COBOL (article titles))"
+  },
+  {
+   "name": "Jean E. Sammet",
+   "aliases": [
+    "Jean Sammet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jean E. Sammet (Wikipedia Category:COBOL (article titles))"
+  },
+  {
+   "name": "CODASYL",
+   "aliases": [
+    "Conference on Data Systems Languages"
+   ],
+   "judge": "race",
+   "evidence": "CODASYL (Wikipedia Category:COBOL (article titles))"
+  },
+  {
+   "name": "Adriaan van Wijngaarden",
+   "aliases": [
+    "Aad van Wijngaarden"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Adriaan van Wijngaarden (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Alain Colmerauer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alain Colmerauer (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Alan Kay",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Alan Kay (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Alan Perlis",
+   "aliases": [
+    "Alan J. Perlis"
+   ],
+   "judge": "race",
+   "evidence": "Alan Perlis (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Alfred Aho",
+   "aliases": [
+    "Al Aho"
+   ],
+   "judge": "race",
+   "evidence": "Alfred Aho (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Anders Hejlsberg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Anders Hejlsberg (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Andrey Yershov",
+   "aliases": [
+    "Andrei Ershov"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Andrey Yershov (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Arthur Whitney",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arthur Whitney (computer scientist) (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Barbara Liskov",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Barbara Liskov (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Benoît Minisini",
+   "aliases": [
+    "Benoit Minisini"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Benoît Minisini (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Bertrand Meyer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bertrand Meyer (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Bjarne Stroustrup",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Bjarne Stroustrup (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Brad Cox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Brad Cox (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Brian Kernighan",
+   "aliases": [
+    "Brian W. Kernighan"
+   ],
+   "judge": "npe",
+   "evidence": "Brian Kernighan (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Carl Sassenrath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Carl Sassenrath (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Charles H. Moore",
+   "aliases": [
+    "Chuck Moore",
+    "Charles Moore"
+   ],
+   "judge": "race",
+   "evidence": "Charles H. Moore (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Chris Lattner",
+   "aliases": [
+    "Christopher Lattner"
+   ],
+   "judge": "leak",
+   "evidence": "Chris Lattner (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Christopher Strachey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Christopher Strachey (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Craig Chambers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Craig Chambers (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Cynthia Solomon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cynthia Solomon (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "David H. Munro",
+   "aliases": [
+    "Dave Munro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "David H. Munro (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "David J. Farber",
+   "aliases": [
+    "Dave Farber"
+   ],
+   "judge": "heisenbug",
+   "evidence": "David J. Farber (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "David Turner",
+   "aliases": [
+    "David A. Turner"
+   ],
+   "judge": "race",
+   "evidence": "David Turner (computer scientist) (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Dennis Ritchie",
+   "aliases": [
+    "Dennis M. Ritchie"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Dennis Ritchie (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Don Sannella",
+   "aliases": [
+    "Donald Sannella"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Don Sannella (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Don Syme",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Don Syme (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Donald Knuth",
+   "aliases": [
+    "Don Knuth"
+   ],
+   "judge": "npe",
+   "evidence": "Donald Knuth (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Edsger W. Dijkstra",
+   "aliases": [
+    "Edsger Dijkstra",
+    "Dijkstra"
+   ],
+   "judge": "leak",
+   "evidence": "Edsger W. Dijkstra (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Friedrich L. Bauer",
+   "aliases": [
+    "Friedrich Bauer",
+    "F. L. Bauer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Friedrich L. Bauer (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Gerald Jay Sussman",
+   "aliases": [
+    "Gerry Sussman"
+   ],
+   "judge": "race",
+   "evidence": "Gerald Jay Sussman (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Greg Nelson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Greg Nelson (computer scientist) (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Guido van Rossum",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Guido van Rossum (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Guy L. Steele Jr.",
+   "aliases": [
+    "Guy Steele",
+    "Guy L. Steele"
+   ],
+   "judge": "race",
+   "evidence": "Guy L. Steele Jr. (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Heinz Rutishauser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Heinz Rutishauser (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Hermann Bottenbruch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hermann Bottenbruch (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Jacob T. Schwartz",
+   "aliases": [
+    "Jack Schwartz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jacob T. Schwartz (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "James G. Mitchell",
+   "aliases": [
+    "James Mitchell"
+   ],
+   "judge": "heisenbug",
+   "evidence": "James G. Mitchell (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "James Gosling",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "James Gosling (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Jean Ichbiah",
+   "aliases": [
+    "Jean D. Ichbiah"
+   ],
+   "judge": "race",
+   "evidence": "Jean Ichbiah (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Jeff Bezanson",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jeff Bezanson (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Jeremy Ashkenas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jeremy Ashkenas (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Joe Armstrong",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Joe Armstrong (programmer) (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "John Amsden Starkweather",
+   "aliases": [
+    "John Starkweather"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John Amsden Starkweather (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "John Backus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "John Backus (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "John Chambers",
+   "aliases": [
+    "John M. Chambers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John Chambers (statistician) (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "John G. Kemeny",
+   "aliases": [
+    "John Kemeny"
+   ],
+   "judge": "leak",
+   "evidence": "John G. Kemeny (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "John M. Scholes",
+   "aliases": [
+    "John Scholes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John M. Scholes (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "John McCarthy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "John McCarthy (computer scientist) (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "John Ousterhout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "John Ousterhout (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Joseph Henry Wegstein",
+   "aliases": [
+    "Joseph Wegstein"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Joseph Henry Wegstein (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Kateryna Yushchenko",
+   "aliases": [
+    "Ekaterina Yushchenko"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kateryna Yushchenko (scientist) (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Ken Thompson",
+   "aliases": [
+    "Kenneth Thompson"
+   ],
+   "judge": "leak",
+   "evidence": "Ken Thompson (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Kenneth E. Iverson",
+   "aliases": [
+    "Ken Iverson",
+    "Kenneth Iverson"
+   ],
+   "judge": "race",
+   "evidence": "Kenneth E. Iverson (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Klaus Samelson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Klaus Samelson (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Konrad Zuse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Konrad Zuse (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Kristen Nygaard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kristen Nygaard (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Larry Wall",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Larry Wall (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Martin Odersky",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Martin Odersky (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Martin Richards",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Martin Richards (computer scientist) (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Mike Cowlishaw",
+   "aliases": [
+    "Michael Cowlishaw"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mike Cowlishaw (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Niklaus Wirth",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Niklaus Wirth (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Ole-Johan Dahl",
+   "aliases": [
+    "Ole Johan Dahl"
+   ],
+   "judge": "leak",
+   "evidence": "Ole-Johan Dahl (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Paul Graham",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Paul Graham (programmer) (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Peter J. Weinberger",
+   "aliases": [
+    "Peter Weinberger"
+   ],
+   "judge": "race",
+   "evidence": "Peter J. Weinberger (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Peter Naur",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Peter Naur (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Ralph Griswold",
+   "aliases": [
+    "Ralph E. Griswold"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ralph Griswold (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Rasmus Lerdorf",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Rasmus Lerdorf (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Rich Hickey",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rich Hickey (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Robert Fourer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robert Fourer (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Robert Griesemer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Robert Griesemer (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Rob Pike",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rob Pike (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Roberto Ierusalimschy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Roberto Ierusalimschy (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Robin Milner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Robin Milner (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Robin Popplestone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robin Popplestone (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Rod Burstall",
+   "aliases": [
+    "Rodney Burstall"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rod Burstall (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Roger Hui",
+   "aliases": [
+    "Roger K. W. Hui"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Roger Hui (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Seymour Papert",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Seymour Papert (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Stephen R. Bourne",
+   "aliases": [
+    "Stephen Bourne",
+    "Steve Bourne"
+   ],
+   "judge": "race",
+   "evidence": "Stephen R. Bourne (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Stephen Wolfram",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Stephen Wolfram (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Thomas E. Kurtz",
+   "aliases": [
+    "Thomas Kurtz",
+    "Tom Kurtz"
+   ],
+   "judge": "race",
+   "evidence": "Thomas E. Kurtz (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Valentin Turchin",
+   "aliases": [
+    "Valentin Turchyn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Valentin Turchin (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Walter Bright",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Walter Bright (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Xavier Leroy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xavier Leroy (Wikipedia Category:Programming language design (article titles))"
+  },
+  {
+   "name": "Yukihiro Matsumoto",
+   "aliases": [
+    "Matz"
+   ],
+   "judge": "npe",
+   "evidence": "Yukihiro Matsumoto (Wikipedia Category:Programming language design (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Charles H. Moore",
+  "Kenneth E. Iverson",
+  "Alan Kay"
+ ],
+ "bitflip_candidates": [
+  "Kateryna Yushchenko",
+  "Andrey Yershov",
+  "John Amsden Starkweather"
+ ]
+}

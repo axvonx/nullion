@@ -1,0 +1,1690 @@
+{
+ "ASCII": {
+  "score": 6.49,
+  "confidence": 0.76
+ },
+ "Unicode": {
+  "score": 5.99,
+  "confidence": 0.75
+ },
+ "ISO 8859-1": {
+  "score": 3.37,
+  "confidence": 0.5
+ },
+ "UTF-16": {
+  "score": 5.13,
+  "confidence": 0.64
+ },
+ "Base64": {
+  "score": 3.39,
+  "confidence": 0.18
+ },
+ "UTF-8": {
+  "score": 6.11,
+  "confidence": 0.8
+ },
+ "UTF-32": {
+  "score": 3.75,
+  "confidence": 0.28
+ },
+ "EBCDIC": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "Windows-1252": {
+  "score": 2.75,
+  "confidence": 0.56
+ },
+ "Shift JIS": {
+  "score": 2.05,
+  "confidence": 0.66
+ },
+ "Big5": {
+  "score": 1.72,
+  "confidence": 0.61
+ },
+ "Morse code": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "Percent-encoding": {
+  "score": 2.71,
+  "confidence": 0.39
+ },
+ "ISO 8859": {
+  "score": 3.17,
+  "confidence": 0.34
+ },
+ "Extended ASCII": {
+  "score": 3.69,
+  "confidence": 0.24
+ },
+ "UTF-16BE": {
+  "score": 2.76,
+  "confidence": 0.48
+ },
+ "UTF-16LE": {
+  "score": 2.99,
+  "confidence": 0.43
+ },
+ "UTF-7": {
+  "score": 1.47,
+  "confidence": 0.67
+ },
+ "UCS-2": {
+  "score": 2.48,
+  "confidence": 0.57
+ },
+ "ISO 646": {
+  "score": 1.18,
+  "confidence": 0.64
+ },
+ "ISO 8859-2": {
+  "score": 1.64,
+  "confidence": 0.6
+ },
+ "ISO 8859-5": {
+  "score": 1.27,
+  "confidence": 0.7
+ },
+ "Windows-1250": {
+  "score": 1.55,
+  "confidence": 0.66
+ },
+ "Windows-1251": {
+  "score": 1.76,
+  "confidence": 0.56
+ },
+ "CP437": {
+  "score": 1.78,
+  "confidence": 0.54
+ },
+ "EBCDIC 500": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "EBCDIC 1047": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "KOI8-R": {
+  "score": 1.45,
+  "confidence": 0.64
+ },
+ "KOI8-U": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "Mac OS Roman": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "Mac OS Cyrillic": {
+  "score": 0.71,
+  "confidence": 0.7
+ },
+ "EUC-JP": {
+  "score": 1.49,
+  "confidence": 0.65
+ },
+ "EUC-CN": {
+  "score": 1.73,
+  "confidence": 0.56
+ },
+ "Quoted-Printable": {
+  "score": 1.8,
+  "confidence": 0.55
+ },
+ "UUencode": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "Universal Coded Character Set": {
+  "score": 2.45,
+  "confidence": 0.43
+ },
+ "GB 18030": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "Extended Unix Code": {
+  "score": 1.22,
+  "confidence": 0.74
+ },
+ "Base32": {
+  "score": 1.81,
+  "confidence": 0.54
+ },
+ "UTF-32BE": {
+  "score": 1.96,
+  "confidence": 0.62
+ },
+ "UTF-32LE": {
+  "score": 2.07,
+  "confidence": 0.6
+ },
+ "ISO 2022": {
+  "score": 1.06,
+  "confidence": 0.68
+ },
+ "ISO 8859-3": {
+  "score": 0.91,
+  "confidence": 0.72
+ },
+ "ISO 8859-4": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "ISO 8859-6": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "ISO 8859-7": {
+  "score": 1.12,
+  "confidence": 0.71
+ },
+ "ISO 8859-8": {
+  "score": 1.44,
+  "confidence": 0.66
+ },
+ "ISO 8859-9": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "ISO 8859-10": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "ISO 8859-11": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "ISO 8859-13": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "ISO 8859-14": {
+  "score": 0.82,
+  "confidence": 0.73
+ },
+ "ISO 8859-15": {
+  "score": 1.97,
+  "confidence": 0.49
+ },
+ "Windows-1253": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "Windows-1254": {
+  "score": 0.89,
+  "confidence": 0.72
+ },
+ "Windows-1255": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "Windows-1256": {
+  "score": 0.84,
+  "confidence": 0.72
+ },
+ "Windows-1257": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "Windows-1258": {
+  "score": 0.7,
+  "confidence": 0.73
+ },
+ "Windows-874": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "CP850": {
+  "score": 1.08,
+  "confidence": 0.7
+ },
+ "CP852": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "CP858": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "CP866": {
+  "score": 1.08,
+  "confidence": 0.7
+ },
+ "EBCDIC-XML-US": {
+  "score": 0.94,
+  "confidence": 0.64
+ },
+ "TIS-620": {
+  "score": 0.89,
+  "confidence": 0.75
+ },
+ "Mac OS Central European": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "EUC-KR": {
+  "score": 1.48,
+  "confidence": 0.7
+ },
+ "EUC-TW": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "GBK": {
+  "score": 1.79,
+  "confidence": 0.56
+ },
+ "Big5-HKSCS": {
+  "score": 1.21,
+  "confidence": 0.77
+ },
+ "Windows-950": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "UHC": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "KS C 5601": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "ISO-2022-JP": {
+  "score": 1.27,
+  "confidence": 0.73
+ },
+ "ISO-2022-KR": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "JIS X 0201": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "JIS X 0208": {
+  "score": 1.12,
+  "confidence": 0.75
+ },
+ "JIS X 0212": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "JIS X 0213": {
+  "score": 0.68,
+  "confidence": 0.75
+ },
+ "Punycode": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "GSM 03.38": {
+  "score": 0.97,
+  "confidence": 0.71
+ },
+ "Indian Script Code for Information Interchange": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "BCD": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ "Baudot code": {
+  "score": 0.89,
+  "confidence": 0.77
+ },
+ "PETSCII": {
+  "score": 0.68,
+  "confidence": 0.76
+ },
+ "Ascii85": {
+  "score": 1.22,
+  "confidence": 0.71
+ },
+ "BinHex": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "YEnc": {
+  "score": 0.89,
+  "confidence": 0.75
+ },
+ "American Morse code": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Chinese telegraph code": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "UTF-7-IMAP": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "ISO 8859-9E": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "ISO 8859-16": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "CP720": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "CP737": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "CP775": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "CP851": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "CP855": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "CP856": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "CP857": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "CP860": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "CP861": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "CP862": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "CP863": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "CP864": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "CP865": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "CP868": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "CP869": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "CP770": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "CP771": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "CP772": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "CP773": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "CP774": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "CP1006": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "CP1125": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "EBCDIC 1026": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "EBCDIC 273": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "EBCDIC 277": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "EBCDIC 278": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "EBCDIC 280": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "EBCDIC 284": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "EBCDIC 285": {
+  "score": 0.45,
+  "confidence": 0.76
+ },
+ "EBCDIC 290": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "EBCDIC 297": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "EBCDIC 420": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "EBCDIC 424": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "EBCDIC 870": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "EBCDIC 871": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "EBCDIC 875": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "EBCDIC 1140": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "EBCDIC 1141": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "EBCDIC 1142": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "EBCDIC 1143": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "EBCDIC 1144": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "EBCDIC 1145": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "EBCDIC 1146": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "EBCDIC 1147": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "EBCDIC 1148": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "EBCDIC 1149": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "EBCDIC 838": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "EBCDIC 918": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "EBCDIC 1025": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "EBCDIC 1097": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "EBCDIC 1112": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "EBCDIC 1122": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "EBCDIC 1123": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "EBCDIC-CA-FR": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ "EBCDIC-PT": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "EBCDIC-IS-FRISS": {
+  "score": 0.79,
+  "confidence": 0.64
+ },
+ "EBCDIC-ES-S": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "EBCDIC-AT-DE-A": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "EBCDIC-DK-NO-A": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "EBCDIC-ES-A": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "EBCDIC-FI-SE-A": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "POSIX-BC": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "KOI8-RU": {
+  "score": 1.4,
+  "confidence": 0.67
+ },
+ "KOI8-T": {
+  "score": 0.73,
+  "confidence": 0.7
+ },
+ "KOI8-F": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "KOI-8": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "KZ-1048": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "PT154": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "ECMA-Cyrillic": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "INIS-Cyrillic": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "INIS": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "GOST 19768-74": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "Georgian-Academy": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Georgian-PS": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "ArmSCII-8": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "TSCII": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "VISCII": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "TCVN5712-1": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "ISIRI 3342": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "HP Roman-8": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "HP Roman-9": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "HP Greek-8": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "HP Thai-8": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "HP Turkish-8": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "DEC MCS": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "NeXTSTEP": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Palm OS": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Adobe Standard Encoding": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Mac OS Croatian": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Mac OS Greek": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Mac OS Icelandic": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Mac OS Romanian": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Mac OS Turkish": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "Mac OS Arabic": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Mac OS Farsi": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Mac OS Hebrew": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "Mac OS Thai": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "Mac OS Ukrainian": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "Mac OS Celtic": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Mac OS Gaelic": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Mac OS Inuit": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "Mac OS Sami": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "Mac OS Japanese": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Mac OS Korean": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "Mac OS Simplified Chinese": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "Mac OS Traditional Chinese": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Shift JIS-2004": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "EUC-JP-MS": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "EUC-JISX0213": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "GB 12345": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "Johab": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "ISO-2022-JP-1": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "ISO-2022-JP-2": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "ISO-2022-JP-3": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "ISO-2022-JP-2004": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "ISO-2022-JP-EXT": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "ISO-2022-CN": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "ISO-2022-CN-EXT": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "HZ": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "CNS 11643": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "ISO-IR-165": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "ISO-IR-197": {
+  "score": 0.52,
+  "confidence": 0.77
+ },
+ "ISO-IR-209": {
+  "score": 0.47,
+  "confidence": 0.8
+ },
+ "IBM-930": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "IBM-933": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "IBM-935": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "IBM-937": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "IBM-939": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "BRF": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "T.61": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "ISO 6937": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "ISO 5427": {
+  "score": 0.37,
+  "confidence": 0.8
+ },
+ "ISO 5427 Extension": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "ISO 5428": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "ISO 2033": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "ISO 10367 Box": {
+  "score": 0.28,
+  "confidence": 0.89
+ },
+ "ISO 11548-1": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "ASMO 449": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "ANSI X3.110": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "CSN 369103": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "CWI": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Greek-CCITT": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Greek7": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "Greek7-Old": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "IEC P27-1": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "Latin-Greek": {
+  "score": 0.7,
+  "confidence": 0.63
+ },
+ "Latin-Greek-1": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "NATS-DANO": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "NATS-SEFI": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "SAMI-WS2": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "UTF-1": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "UTF-EBCDIC": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "CESU-8": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Standard Compression Scheme for Unicode": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Binary Ordered Compression for Unicode": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Chinese Character Code for Information Interchange": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Code page 932 (IBM)": {
+  "score": 1.03,
+  "confidence": 0.7
+ },
+ "Code page 942": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Code page 951": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "TRON": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "ISO-IR-153": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "ISO-IR-169": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "ISO-IR-68": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "ISO 5426": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "ISO 6438": {
+  "score": 0.99,
+  "confidence": 0.46
+ },
+ "DIN 66003": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "DIN 66303": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "ELOT 927": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "SI 960": {
+  "score": 2.46,
+  "confidence": 0.06
+ },
+ "ISIRI 9147": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "LST 1564": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "LST 1590-4": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "EBU Latin": {
+  "score": 1.12,
+  "confidence": 0.42
+ },
+ "ABICOMP character set": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "BraSCII": {
+  "score": 1.22,
+  "confidence": 0.66
+ },
+ "ANSEL": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "MARC-8": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "GOST 10859": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "KOI-7": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "KOI8-B": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "KOI8-O": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "DKOI": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "VNI": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Vietnamese Quoted-Readable": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "CS Indic character set": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "CSX Indic character set": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "CSX+ Indic character set": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ "Tamil All Character Encoding": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "YUSCII": {
+  "score": 1.05,
+  "confidence": 0.51
+ },
+ "Code page 904": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Code page 1020": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "Code page 1021": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "Code page 1023": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Code page 1040": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Code page 1043": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "Code page 1046": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Code page 1101": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Code page 1102": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Code page 1103": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Code page 1104": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "Code page 1105": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Code page 1106": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Code page 1107": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Code page 1115": {
+  "score": 0.33,
+  "confidence": 0.83
+ },
+ "Code page 1127": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Code page 1287": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Code page 1288": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "DEC Hebrew": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "DEC RADIX 50": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "DEC Special Graphics": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "DEC Technical Character Set": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "National Replacement Character Set": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "DG International": {
+  "score": 1.4,
+  "confidence": 0.28
+ },
+ "Fieldata": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "FOCAL character set": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "CDC display code": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "CCIR 476": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "Varicode": {
+  "score": 0.29,
+  "confidence": 0.85
+ },
+ "Wang International Standard Code for Information Interchange": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Xerox Character Code Standard": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Lotus International Character Set": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Lotus Multi-Byte Character Set": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Ventura International": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "Bitstream International Character Set": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "GEM character set": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Atari ST character set": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "ATASCII": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Apple II character set": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "MouseText": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Amstrad CPC character set": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Amstrad CP/M Plus character set": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "MSX character set": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Sinclair QL character set": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Sharp MZ character set": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "TRS-80 character set": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Compucolor II character set": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "ZX Spectrum character set": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "ZX80 character set": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "ZX81 character set": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "RISC OS character set": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "Stanford Extended ASCII": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "Mac OS Armenian": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "Mac OS Barents Cyrillic": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "Mac OS Devanagari encoding": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Mac OS Georgian": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Mac OS Gujarati": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Mac OS Gurmukhi": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Mac OS Keyboard encoding": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Mac OS Maltese/Esperanto encoding": {
+  "score": 0.09,
+  "confidence": 0.98
+ },
+ "Mac OS Ogham": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Mac OS Turkic Cyrillic": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "Macintosh Font X encoding": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "PostScript Latin 1 Encoding": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "ARIB STD B24 character set": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Teletext character set": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "Videotex character set": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Braille ASCII": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Computer Braille Code": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Xxencoding": {
+  "score": 1.45,
+  "confidence": 0.6
+ },
+ "Wabun code": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "VT100 encoding": {
+  "score": 1.13,
+  "confidence": 0.71
+ },
+ "Cork encoding": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "JIS X 0211": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "Perso-Arabic Script Code for Information Interchange": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "CP866NAV": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "IBM 038": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "IBM 256": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "IBM 274": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "IBM 275": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "IBM 281": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "IBM 423": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "IBM 803": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "IBM 880": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "IBM 891": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "IBM 901": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "IBM 902": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "IBM 903": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "IBM 904": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "IBM 905": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "IBM 921": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "IBM 922": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "IBM 1004": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "IBM 1008": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "IBM 1046": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "IBM 1098": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "IBM 1124": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "IBM 1129": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "IBM 1130": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "IBM 1131": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "IBM 1132": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "IBM 1133": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "IBM 1137": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "IBM 1153": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "IBM 1154": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "IBM 1155": {
+  "score": 0.14,
+  "confidence": 0.93
+ },
+ "IBM 1156": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "IBM 1157": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "IBM 1158": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "IBM 1160": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "IBM 1161": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "IBM 1162": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "IBM 1163": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "IBM 1164": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "IBM 1166": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "IBM 1167": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "IBM 12712": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "IBM 16804": {
+  "score": 0.23,
+  "confidence": 0.91
+ },
+ "IBM 4517": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "IBM 4899": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "IBM 4909": {
+  "score": 0.29,
+  "confidence": 0.85
+ },
+ "IBM 4971": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "IBM 9030": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "IBM 9066": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "IBM 1364": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "IBM 1371": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "IBM 1388": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "IBM 1390": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "IBM 1399": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "IBM 1381": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "IBM 1383": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "IBM 948": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "IBM 964": {
+  "score": 0.29,
+  "confidence": 0.85
+ },
+ "IBM 970": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "IBM 33722": {
+  "score": 0.14,
+  "confidence": 0.93
+ },
+ "IBM 300": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "Code page 936 (IBM)": {
+  "score": 1.27,
+  "confidence": 0.68
+ },
+ "ECMA-23": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "ALCOR": {
+  "score": 0.7,
+  "confidence": 0.66
+ }
+}

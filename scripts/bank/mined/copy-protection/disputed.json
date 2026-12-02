@@ -1,0 +1,166 @@
+[
+ {
+  "name": "Analog Protection System",
+  "a": {
+   "name": "Analog Protection System",
+   "aliases": [
+    "APS"
+   ],
+   "judge": "race",
+   "evidence": "Analog Protection System (Wikipedia Category:Copy protection (article titles))"
+  },
+  "b": {
+   "name": "Analog Protection System",
+   "aliases": [
+    "Macrovision",
+    "APS"
+   ],
+   "judge": "npe",
+   "evidence": "Analog Protection System (Wikipedia Category:Copy protection (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Copyguard",
+  "a": {
+   "name": "Copyguard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Copyguard (Wikipedia Category:Copy protection (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MV-Gard",
+  "a": {
+   "name": "MV-Gard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MV-Gard (Wikipedia Category:Copy protection (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Coral Consortium",
+  "a": {
+   "name": "Coral Consortium",
+   "aliases": [
+    "Coral"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Coral Consortium (Wikipedia Category:Digital rights management standards (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rights Object Acquisition Protocol",
+  "a": {
+   "name": "Rights Object Acquisition Protocol",
+   "aliases": [
+    "ROAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rights Object Acquisition Protocol (Wikipedia Category:Digital rights management standards (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MultiSwap",
+  "a": {
+   "name": "MultiSwap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MultiSwap (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Qflix",
+  "a": {
+   "name": "Qflix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qflix (Wikipedia Category:Digital rights management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Themida",
+  "a": null,
+  "b": {
+   "name": "Themida",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VMProtect",
+  "a": null,
+  "b": {
+   "name": "VMProtect",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sentinel HASP",
+  "a": null,
+  "b": {
+   "name": "Sentinel HASP",
+   "aliases": [
+    "HASP",
+    "Sentinel"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wibu CodeMeter",
+  "a": null,
+  "b": {
+   "name": "Wibu CodeMeter",
+   "aliases": [
+    "CodeMeter"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Steam CEG",
+  "a": null,
+  "b": {
+   "name": "Steam CEG",
+   "aliases": [
+    "Custom Executable Generation"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hardlock",
+  "a": null,
+  "b": {
+   "name": "Hardlock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

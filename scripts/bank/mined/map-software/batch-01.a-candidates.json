@@ -1,0 +1,1102 @@
+{
+ "map-software": [
+  {
+   "name": "Google Maps",
+   "aliases": [
+    "Google Maps Navigation"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Google Maps (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Apple Maps",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apple Maps (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Citymapper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Citymapper (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "CoMaps",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CoMaps (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Organic Maps",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Organic Maps (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Maps.me",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Maps.me (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "OsmAnd",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OsmAnd (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Waze",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Waze (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Here WeGo",
+   "aliases": [
+    "Here Technologies"
+   ],
+   "judge": "leak",
+   "evidence": "Here Technologies (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "AllTrails",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AllTrails (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Komoot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Komoot (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Locus Map",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Locus Map (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "iGO",
+   "aliases": [
+    "IGO (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IGO (software) (Wikipedia Category:Satellite navigation software (article titles))"
+  },
+  {
+   "name": "Mapillary",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mapillary (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "KartaView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KartaView (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Mapy.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mapy.com (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Moovit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Moovit (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Transit",
+   "aliases": [
+    "Transit (app)"
+   ],
+   "judge": "race",
+   "evidence": "Transit (app) (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Neshan",
+   "aliases": [
+    "Neshan (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Neshan (software) (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Wikiloc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikiloc (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Yandex Maps",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Yandex Maps (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "ViaMichelin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ViaMichelin (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Wayfinder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wayfinder (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Flitsmeister",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flitsmeister (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Karta GPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Karta GPS (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "AXS Map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AXS Map (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Tactical NAV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tactical NAV (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "TomTom AmiGO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TomTom AmiGO (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Sakay.ph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sakay.ph (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  {
+   "name": "Bing Maps",
+   "aliases": [
+    "Bing Maps for Enterprise"
+   ],
+   "judge": "npe",
+   "evidence": "Bing Maps (Wikipedia Category:Satellite navigation software (article titles))"
+  },
+  {
+   "name": "CycleStreets",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CycleStreets (Wikipedia Category:Satellite navigation software (article titles))"
+  },
+  {
+   "name": "GPSBabel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPSBabel (Wikipedia Category:Satellite navigation software (article titles))"
+  },
+  {
+   "name": "GraphHopper",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GraphHopper (Wikipedia Category:Satellite navigation software (article titles))"
+  },
+  {
+   "name": "Mapopolis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mapopolis (Wikipedia Category:Satellite navigation software (article titles))"
+  },
+  {
+   "name": "Marble",
+   "aliases": [
+    "Marble (software)"
+   ],
+   "judge": "race",
+   "evidence": "Marble (software) (Wikipedia Category:Satellite navigation software (article titles))"
+  },
+  {
+   "name": "Microsoft AutoRoute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft AutoRoute (Wikipedia Category:Satellite navigation software (article titles))"
+  },
+  {
+   "name": "Microsoft Streets & Trips",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsoft Streets & Trips (Wikipedia Category:Satellite navigation software (article titles))"
+  },
+  {
+   "name": "Navit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Navit (Wikipedia Category:Satellite navigation software (article titles))"
+  },
+  {
+   "name": "OSRM",
+   "aliases": [
+    "Open Source Routing Machine"
+   ],
+   "judge": "leak",
+   "evidence": "Open Source Routing Machine (Wikipedia Category:Satellite navigation software (article titles))"
+  },
+  {
+   "name": "Yahoo Maps",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yahoo Maps (Wikipedia Category:Satellite navigation software (article titles))"
+  },
+  {
+   "name": "Azure Maps",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Azure Maps (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Baidu Maps",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Baidu Maps (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "ArcIMS",
+   "aliases": [
+    "Internet Map Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ArcIMS (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Bhuvan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bhuvan (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Centamap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Centamap (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Google Earth",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Google Earth (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Google Street View",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Google Street View (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Géoportail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Géoportail (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "MapQuest",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "MapQuest (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "MapTiler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MapTiler (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Mapbender",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mapbender (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Mapbox",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mapbox (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Mapnik",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mapnik (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Mapzen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mapzen (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Multimap",
+   "aliases": [
+    "Multimap.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multimap.com (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "NASA WorldWind",
+   "aliases": [
+    "World Wind"
+   ],
+   "judge": "race",
+   "evidence": "NASA WorldWind (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "OpenLayers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OpenLayers (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "OpenRailwayMap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenRailwayMap (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "OpenSeaMap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenSeaMap (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Overture Maps",
+   "aliases": [
+    "Overture Maps Foundation"
+   ],
+   "judge": "race",
+   "evidence": "Overture Maps Foundation (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Panoramax",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Panoramax (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Panoramio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Panoramio (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Tencent Maps",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tencent Maps (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Tianditu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tianditu (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Leaflet",
+   "aliases": [
+    "Leaflet (software)"
+   ],
+   "judge": "npe",
+   "evidence": "Leaflet (software) (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "MapmyIndia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MapmyIndia (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Wikimapia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikimapia (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Ushahidi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ushahidi (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Wheelmap.org",
+   "aliases": [
+    "Wheelmap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wheelmap.org (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "TopoZone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TopoZone (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "TopoQuest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TopoQuest (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Xerox PARC Map Viewer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xerox PARC Map Viewer (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Map24",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Map24 (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Trucker Path",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trucker Path (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "HopStop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HopStop (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Terravision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Terravision (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "Petal Maps",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Petal Maps (Wikipedia Category:Web mapping (article titles))"
+  },
+  {
+   "name": "OpenStreetMap",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "OpenStreetMap (Wikipedia Category:OpenStreetMap (article titles))"
+  },
+  {
+   "name": "JOSM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JOSM (Wikipedia Category:OpenStreetMap (article titles))"
+  },
+  {
+   "name": "iD editor",
+   "aliases": [
+    "ID (software)"
+   ],
+   "judge": "race",
+   "evidence": "ID (software) (Wikipedia Category:OpenStreetMap (article titles))"
+  },
+  {
+   "name": "Potlatch",
+   "aliases": [
+    "Potlatch (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Potlatch (software) (Wikipedia Category:OpenStreetMap (article titles))"
+  },
+  {
+   "name": "StreetComplete",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StreetComplete (Wikipedia Category:OpenStreetMap (article titles))"
+  },
+  {
+   "name": "OSMnx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OSMnx (Wikipedia Category:OpenStreetMap (article titles))"
+  },
+  {
+   "name": "OpenHistoricalMap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenHistoricalMap (Wikipedia Category:OpenStreetMap (article titles))"
+  },
+  {
+   "name": "DIVA-GIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DIVA-GIS (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "GDAL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GDAL (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "GRASS GIS",
+   "aliases": [
+    "GRASS"
+   ],
+   "judge": "leak",
+   "evidence": "GRASS GIS (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "Generic Mapping Tools",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Generic Mapping Tools (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "GeoDa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoDa (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "GeoNetwork opensource",
+   "aliases": [
+    "GeoNetwork"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GeoNetwork opensource (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "GeoPandas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeoPandas (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "GeoServer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeoServer (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "GeoTools",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeoTools (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "gvSIG",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GvSIG (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "ILWIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ILWIS (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "JUMP GIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JUMP GIS (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "Kosmo",
+   "aliases": [
+    "Kosmo (GIS)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kosmo (GIS) (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "LibLAS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LibLAS (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "MapGuide Open Source",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MapGuide Open Source (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "MapServer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MapServer (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "MapWindow GIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MapWindow GIS (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "OpenEV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenEV (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "PostGIS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PostGIS (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "PySAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PySAL (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "QGIS",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "QGIS (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "RustGIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RustGIS (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "SAGA GIS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SAGA GIS (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "SaTScan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SaTScan (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "TerraLib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TerraLib (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "uDig",
+   "aliases": [
+    "UDig"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UDig (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "Whitebox Geospatial Analysis Tools",
+   "aliases": [
+    "Whitebox"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Whitebox Geospatial Analysis Tools (Wikipedia Category:Free GIS software (article titles))"
+  },
+  {
+   "name": "ArcGIS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ArcGIS (Wikipedia Category:Esri software (article titles))"
+  },
+  {
+   "name": "ArcGIS Pro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ArcGIS Pro (Wikipedia Category:Esri software (article titles))"
+  },
+  {
+   "name": "ArcGIS Server",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ArcGIS Server (Wikipedia Category:Esri software (article titles))"
+  },
+  {
+   "name": "ArcInfo",
+   "aliases": [
+    "Arc/INFO"
+   ],
+   "judge": "race",
+   "evidence": "ArcInfo (Wikipedia Category:Esri software (article titles))"
+  },
+  {
+   "name": "ArcMap",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ArcMap (Wikipedia Category:Esri software (article titles))"
+  },
+  {
+   "name": "ArcView",
+   "aliases": [
+    "ArcView 3.x"
+   ],
+   "judge": "race",
+   "evidence": "ArcView (Wikipedia Category:Esri software (article titles))"
+  },
+  {
+   "name": "ArcEditor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArcEditor (Wikipedia Category:Esri software (article titles))"
+  },
+  {
+   "name": "ArcExplorer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArcExplorer (Wikipedia Category:Esri software (article titles))"
+  },
+  {
+   "name": "ArcSDE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArcSDE (Wikipedia Category:Esri software (article titles))"
+  },
+  {
+   "name": "ArcObjects",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArcObjects (Wikipedia Category:Esri software (article titles))"
+  },
+  {
+   "name": "CityEngine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CityEngine (Wikipedia Category:Esri software (article titles))"
+  },
+  {
+   "name": "CommunityViz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CommunityViz (Wikipedia Category:Esri software (article titles))"
+  },
+  {
+   "name": "Maptitude",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Maptitude (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "CrimeStat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CrimeStat (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "FME",
+   "aliases": [
+    "FME (software)"
+   ],
+   "judge": "race",
+   "evidence": "FME (software) (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "FalconView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FalconView (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "GeoMedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoMedia (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "GeoMod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoMod (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "Garmin BaseCamp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Garmin BaseCamp (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "Global Mapper",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Global Mapper (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "Manifold System",
+   "aliases": [
+    "Manifold"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Manifold System (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "Map Overlay and Statistical System",
+   "aliases": [
+    "MOSS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Map Overlay and Statistical System (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "MapInfo Pro",
+   "aliases": [
+    "MapInfo"
+   ],
+   "judge": "leak",
+   "evidence": "MapInfo Corporation (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "Microsoft MapPoint",
+   "aliases": [
+    "MapPoint"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft MapPoint (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "RoboGEO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RoboGEO (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "SIMDIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIMDIS (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "SPRING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SPRING (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "TNTmips",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TNTmips (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "TerrSet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TerrSet (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "TimeMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TimeMap (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "Smallworld",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smallworld (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "Teledyne CARIS",
+   "aliases": [
+    "CARIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Teledyne CARIS (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "Visual Nature Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visual Nature Studio (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "WorldMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WorldMap (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "Xplanet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xplanet (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "LandSerf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LandSerf (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "SuperMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SuperMap (Wikipedia Category:Geographical technology (article titles))"
+  },
+  {
+   "name": "CARTO",
+   "aliases": [
+    "Carto (company)"
+   ],
+   "judge": "leak",
+   "evidence": "Carto (company) (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "Commercial Joint Mapping Toolkit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Commercial Joint Mapping Toolkit (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "Dragon",
+   "aliases": [
+    "Dragon (remote sensing)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dragon (remote sensing) (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "RemoteView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RemoteView (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "VMDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VMDS (Wikipedia Category:GIS software (article titles))"
+  },
+  {
+   "name": "EarthBrowser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EarthBrowser (Wikipedia Category:Virtual globes (article titles))"
+  },
+  {
+   "name": "OpenWebGlobe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenWebGlobe (Wikipedia Category:Virtual globes (article titles))"
+  },
+  {
+   "name": "Terrafly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Terrafly (Wikipedia Category:Virtual globes (article titles))"
+  },
+  {
+   "name": "Biosphere3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Biosphere3D (Wikipedia Category:Virtual globes (article titles))"
+  },
+  {
+   "name": "3D World Atlas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3D World Atlas (Wikipedia Category:Virtual globes (article titles))"
+  },
+  {
+   "name": "Earth Point",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Earth Point (Wikipedia Category:Geographical technology (article titles))"
+  },
+  {
+   "name": "Geohash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Geohash (Wikipedia Category:Geographical technology (article titles))"
+  },
+  {
+   "name": "Open Location Code",
+   "aliases": [
+    "Plus Codes"
+   ],
+   "judge": "race",
+   "evidence": "Open Location Code (Wikipedia Category:Geographical technology (article titles))"
+  },
+  {
+   "name": "Mapcode",
+   "aliases": [
+    "Denso mapcode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Denso mapcode (Wikipedia Category:Geographical technology (article titles))"
+  },
+  {
+   "name": "gpsd",
+   "aliases": [
+    "Gpsd"
+   ],
+   "judge": "race",
+   "evidence": "Gpsd (Wikipedia Category:Geographical technology (article titles))"
+  },
+  {
+   "name": "Navizon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Navizon (Wikipedia Category:Geographical technology (article titles))"
+  },
+  {
+   "name": "TopoFusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TopoFusion (Wikipedia Category:Geographical technology (article titles))"
+  },
+  {
+   "name": "MacChoro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MacChoro (Wikipedia Category:Geographical technology (article titles))"
+  },
+  {
+   "name": "MapDotNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MapDotNet (Wikipedia Category:Geographical technology (article titles))"
+  },
+  {
+   "name": "2GIS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2GIS (Wikipedia Category:GIS companies (article titles))"
+  },
+  {
+   "name": "PROJ",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PROJ (Wikipedia Category:Geographical technology (article titles))"
+  },
+  {
+   "name": "Natural Earth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Natural Earth (Wikipedia Category:Geographical technology (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Mapnik",
+  "GRASS GIS",
+  "MapQuest"
+ ],
+ "bitflip_candidates": [
+  "Map Overlay and Statistical System",
+  "Flitsmeister",
+  "Xerox PARC Map Viewer"
+ ]
+}

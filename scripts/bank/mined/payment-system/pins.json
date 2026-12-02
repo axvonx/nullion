@@ -1,0 +1,39 @@
+{
+ "bitflip": {
+  "name": "Zimswitch",
+  "why": "Zimbabwe's national interbank card and ATM switch is real and verifiable, yet almost no player would think to type it."
+ },
+ "womm": [
+  {
+   "name": "DigiCash",
+   "kind": "insider",
+   "why": "Cypherpunk-literate players type it to show they know David Chaum's ecash, the company's famous refusal of big deals, and its 1998 bankruptcy.",
+   "sceptic": "Strongest case against: it is a mid-depth, defunct company that an ordinary tech-literate player would not type sincerely, so it passes test 2; it also has a nameable reputation as the cypherpunk deep cut (Chaum's blind-signature ecash, the 'refused Microsoft deal' lore, 1998 bankruptcy) that crypto-history people bring up to signal, and I would bet the owner agrees it is the insider's move."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Lingnan Pass",
+    "why": "A regional Guangdong transit and payment card that is real and verifiable, and almost no one outside southern China would type it."
+   },
+   {
+    "name": "Viaklix",
+    "why": "A defunct US payment gateway that is real but nearly forgotten, so it would almost never be typed."
+   },
+   {
+    "name": "Zolotaya Korona",
+    "why": "A Russian money-transfer and payment system that is real and obscure outside Russia."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Mondex",
+    "kind": "insider",
+    "why": "The 1990s smartcard e-cash scheme is a known deep cut among payments veterans, but it is mid-depth, so few would type it just to look clever."
+   }
+  ]
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,705 @@
+[
+ {
+  "name": "Visa",
+  "aliases": [
+   "Visa Inc",
+   "VisaNet"
+  ],
+  "sub_kind": "card networks and schemes",
+  "depth": "common"
+ },
+ {
+  "name": "Mastercard",
+  "aliases": [
+   "MasterCard",
+   "Master Card"
+  ],
+  "sub_kind": "card networks and schemes",
+  "depth": "common"
+ },
+ {
+  "name": "American Express",
+  "aliases": [
+   "Amex",
+   "AmEx"
+  ],
+  "sub_kind": "card networks and schemes",
+  "depth": "common"
+ },
+ {
+  "name": "Discover",
+  "aliases": [
+   "Discover Network",
+   "Discover Card"
+  ],
+  "sub_kind": "card networks and schemes",
+  "depth": "mid"
+ },
+ {
+  "name": "UnionPay",
+  "aliases": [
+   "China UnionPay",
+   "Union Pay",
+   "CUP"
+  ],
+  "sub_kind": "card networks and schemes",
+  "depth": "mid"
+ },
+ {
+  "name": "JCB",
+  "aliases": [
+   "Japan Credit Bureau"
+  ],
+  "sub_kind": "card networks and schemes",
+  "depth": "mid"
+ },
+ {
+  "name": "Interac",
+  "aliases": [
+   "Interac e-Transfer"
+  ],
+  "sub_kind": "card networks and schemes",
+  "depth": "mid"
+ },
+ {
+  "name": "Maestro",
+  "aliases": [
+   "Maestro card"
+  ],
+  "sub_kind": "card networks and schemes",
+  "depth": "mid"
+ },
+ {
+  "name": "RuPay",
+  "aliases": [
+   "Rupay",
+   "NPCI RuPay"
+  ],
+  "sub_kind": "card networks and schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "Mir",
+  "aliases": [
+   "Mir payment system",
+   "НСПК Мир"
+  ],
+  "sub_kind": "card networks and schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "Carte Bancaire",
+  "aliases": [
+   "CB",
+   "Cartes Bancaires"
+  ],
+  "sub_kind": "card networks and schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "Troy",
+  "aliases": [
+   "Troy card",
+   "Troy payment"
+  ],
+  "sub_kind": "card networks and schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "SWIFT",
+  "aliases": [
+   "Society for Worldwide Interbank Financial Telecommunication",
+   "SWIFT network"
+  ],
+  "sub_kind": "bank transfer and clearing rails",
+  "depth": "common"
+ },
+ {
+  "name": "ACH",
+  "aliases": [
+   "Automated Clearing House",
+   "Nacha ACH",
+   "ACH network"
+  ],
+  "sub_kind": "bank transfer and clearing rails",
+  "depth": "common"
+ },
+ {
+  "name": "SEPA",
+  "aliases": [
+   "Single Euro Payments Area",
+   "SEPA credit transfer",
+   "SEPA direct debit"
+  ],
+  "sub_kind": "bank transfer and clearing rails",
+  "depth": "common"
+ },
+ {
+  "name": "Fedwire",
+  "aliases": [
+   "Fedwire Funds Service",
+   "Fed wire"
+  ],
+  "sub_kind": "bank transfer and clearing rails",
+  "depth": "mid"
+ },
+ {
+  "name": "CHIPS",
+  "aliases": [
+   "Clearing House Interbank Payments System"
+  ],
+  "sub_kind": "bank transfer and clearing rails",
+  "depth": "mid"
+ },
+ {
+  "name": "CHAPS",
+  "aliases": [
+   "Clearing House Automated Payment System"
+  ],
+  "sub_kind": "bank transfer and clearing rails",
+  "depth": "mid"
+ },
+ {
+  "name": "BACS",
+  "aliases": [
+   "Bacs",
+   "Bankers Automated Clearing Services",
+   "Bacs Direct Credit"
+  ],
+  "sub_kind": "bank transfer and clearing rails",
+  "depth": "mid"
+ },
+ {
+  "name": "TARGET2",
+  "aliases": [
+   "Trans-European Automated Real-time Gross Settlement Express Transfer",
+   "TARGET 2"
+  ],
+  "sub_kind": "bank transfer and clearing rails",
+  "depth": "mid"
+ },
+ {
+  "name": "Zengin",
+  "aliases": [
+   "Zengin System",
+   "Zengin-Net"
+  ],
+  "sub_kind": "bank transfer and clearing rails",
+  "depth": "deep"
+ },
+ {
+  "name": "CNAPS",
+  "aliases": [
+   "China National Advanced Payment System"
+  ],
+  "sub_kind": "bank transfer and clearing rails",
+  "depth": "deep"
+ },
+ {
+  "name": "CIPS",
+  "aliases": [
+   "Cross-border Interbank Payment System"
+  ],
+  "sub_kind": "bank transfer and clearing rails",
+  "depth": "deep"
+ },
+ {
+  "name": "TIPS",
+  "aliases": [
+   "TARGET Instant Payment Settlement"
+  ],
+  "sub_kind": "bank transfer and clearing rails",
+  "depth": "deep"
+ },
+ {
+  "name": "T2",
+  "aliases": [
+   "TARGET2 successor",
+   "T2 RTGS"
+  ],
+  "sub_kind": "bank transfer and clearing rails",
+  "depth": "deep"
+ },
+ {
+  "name": "UPI",
+  "aliases": [
+   "Unified Payments Interface"
+  ],
+  "sub_kind": "real-time and instant payment schemes",
+  "depth": "common"
+ },
+ {
+  "name": "Pix",
+  "aliases": [
+   "PIX",
+   "Banco Central Pix"
+  ],
+  "sub_kind": "real-time and instant payment schemes",
+  "depth": "mid"
+ },
+ {
+  "name": "FedNow",
+  "aliases": [
+   "FedNow Service",
+   "Fed Now"
+  ],
+  "sub_kind": "real-time and instant payment schemes",
+  "depth": "mid"
+ },
+ {
+  "name": "Faster Payments",
+  "aliases": [
+   "Faster Payments Service",
+   "FPS"
+  ],
+  "sub_kind": "real-time and instant payment schemes",
+  "depth": "mid"
+ },
+ {
+  "name": "M-Pesa",
+  "aliases": [
+   "MPesa",
+   "M Pesa"
+  ],
+  "sub_kind": "real-time and instant payment schemes",
+  "depth": "mid"
+ },
+ {
+  "name": "iDEAL",
+  "aliases": [
+   "iDeal"
+  ],
+  "sub_kind": "real-time and instant payment schemes",
+  "depth": "mid"
+ },
+ {
+  "name": "Zelle",
+  "aliases": [
+   "Zelle payments",
+   "Clearxchange"
+  ],
+  "sub_kind": "real-time and instant payment schemes",
+  "depth": "mid"
+ },
+ {
+  "name": "RTP",
+  "aliases": [
+   "Real-Time Payments",
+   "RTP network",
+   "The Clearing House RTP"
+  ],
+  "sub_kind": "real-time and instant payment schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "SEPA Instant",
+  "aliases": [
+   "SCT Inst",
+   "SEPA Instant Credit Transfer"
+  ],
+  "sub_kind": "real-time and instant payment schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "PayNow",
+  "aliases": [
+   "Pay Now"
+  ],
+  "sub_kind": "real-time and instant payment schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "PromptPay",
+  "aliases": [
+   "Prompt Pay"
+  ],
+  "sub_kind": "real-time and instant payment schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "Bizum",
+  "aliases": [
+   "Bizum Spain"
+  ],
+  "sub_kind": "real-time and instant payment schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "Swish",
+  "aliases": [
+   "Swish Sweden"
+  ],
+  "sub_kind": "real-time and instant payment schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "e-CNY",
+  "aliases": [
+   "Digital Yuan",
+   "digital RMB",
+   "DCEP"
+  ],
+  "sub_kind": "real-time and instant payment schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "PayPal",
+  "aliases": [
+   "Pay Pal"
+  ],
+  "sub_kind": "wallets and mobile payments",
+  "depth": "common"
+ },
+ {
+  "name": "Apple Pay",
+  "aliases": [
+   "ApplePay"
+  ],
+  "sub_kind": "wallets and mobile payments",
+  "depth": "common"
+ },
+ {
+  "name": "Google Pay",
+  "aliases": [
+   "GPay",
+   "Google Wallet",
+   "Android Pay",
+   "G Pay"
+  ],
+  "sub_kind": "wallets and mobile payments",
+  "depth": "common"
+ },
+ {
+  "name": "Alipay",
+  "aliases": [
+   "Ali Pay",
+   "Zhifubao"
+  ],
+  "sub_kind": "wallets and mobile payments",
+  "depth": "common"
+ },
+ {
+  "name": "Venmo",
+  "aliases": [],
+  "sub_kind": "wallets and mobile payments",
+  "depth": "common"
+ },
+ {
+  "name": "Cash App",
+  "aliases": [
+   "CashApp",
+   "Square Cash"
+  ],
+  "sub_kind": "wallets and mobile payments",
+  "depth": "common"
+ },
+ {
+  "name": "WeChat Pay",
+  "aliases": [
+   "WeChatPay",
+   "Weixin Pay"
+  ],
+  "sub_kind": "wallets and mobile payments",
+  "depth": "common"
+ },
+ {
+  "name": "Samsung Pay",
+  "aliases": [
+   "SamsungPay",
+   "Samsung Wallet"
+  ],
+  "sub_kind": "wallets and mobile payments",
+  "depth": "mid"
+ },
+ {
+  "name": "Paytm",
+  "aliases": [
+   "Pay TM"
+  ],
+  "sub_kind": "wallets and mobile payments",
+  "depth": "mid"
+ },
+ {
+  "name": "GCash",
+  "aliases": [
+   "G-Cash"
+  ],
+  "sub_kind": "wallets and mobile payments",
+  "depth": "deep"
+ },
+ {
+  "name": "Amazon Pay",
+  "aliases": [
+   "AmazonPay"
+  ],
+  "sub_kind": "wallets and mobile payments",
+  "depth": "mid"
+ },
+ {
+  "name": "Stripe",
+  "aliases": [
+   "Stripe Payments"
+  ],
+  "sub_kind": "processors, gateways and platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Square",
+  "aliases": [
+   "Block Square",
+   "Square Payments"
+  ],
+  "sub_kind": "processors, gateways and platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Adyen",
+  "aliases": [],
+  "sub_kind": "processors, gateways and platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Braintree",
+  "aliases": [
+   "Braintree Payments"
+  ],
+  "sub_kind": "processors, gateways and platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Worldpay",
+  "aliases": [
+   "WorldPay",
+   "Worldpay Global"
+  ],
+  "sub_kind": "processors, gateways and platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Klarna",
+  "aliases": [],
+  "sub_kind": "processors, gateways and platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Authorize.Net",
+  "aliases": [
+   "Authorize Net",
+   "AuthorizeNet"
+  ],
+  "sub_kind": "processors, gateways and platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Checkout.com",
+  "aliases": [
+   "Checkout com"
+  ],
+  "sub_kind": "processors, gateways and platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Razorpay",
+  "aliases": [
+   "Razor Pay"
+  ],
+  "sub_kind": "processors, gateways and platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Mollie",
+  "aliases": [],
+  "sub_kind": "processors, gateways and platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "2Checkout",
+  "aliases": [
+   "Verifone 2Checkout",
+   "2CO"
+  ],
+  "sub_kind": "processors, gateways and platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Interledger",
+  "aliases": [
+   "Interledger Protocol",
+   "ILP"
+  ],
+  "sub_kind": "open-source and self-hosted payment software",
+  "depth": "deep"
+ },
+ {
+  "name": "GNU Taler",
+  "aliases": [
+   "Taler"
+  ],
+  "sub_kind": "open-source and self-hosted payment software",
+  "depth": "deep"
+ },
+ {
+  "name": "Kill Bill",
+  "aliases": [
+   "Killbill"
+  ],
+  "sub_kind": "open-source and self-hosted payment software",
+  "depth": "deep"
+ },
+ {
+  "name": "Hyperswitch",
+  "aliases": [
+   "Juspay Hyperswitch"
+  ],
+  "sub_kind": "open-source and self-hosted payment software",
+  "depth": "deep"
+ },
+ {
+  "name": "Open Payments",
+  "aliases": [
+   "Open Payments API"
+  ],
+  "sub_kind": "open-source and self-hosted payment software",
+  "depth": "deep"
+ },
+ {
+  "name": "Diners Club",
+  "aliases": [
+   "Diners Club International"
+  ],
+  "sub_kind": "historical and digital cash schemes",
+  "depth": "mid"
+ },
+ {
+  "name": "Octopus",
+  "aliases": [
+   "Octopus card"
+  ],
+  "sub_kind": "historical and digital cash schemes",
+  "depth": "mid"
+ },
+ {
+  "name": "DigiCash",
+  "aliases": [
+   "ecash",
+   "eCash",
+   "Chaumian ecash"
+  ],
+  "sub_kind": "historical and digital cash schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "Mondex",
+  "aliases": [
+   "Mondex card"
+  ],
+  "sub_kind": "historical and digital cash schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "CyberCash",
+  "aliases": [
+   "Cyber Cash",
+   "CyberCoin"
+  ],
+  "sub_kind": "historical and digital cash schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "First Virtual",
+  "aliases": [
+   "First Virtual Holdings"
+  ],
+  "sub_kind": "historical and digital cash schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "Millicent",
+  "aliases": [],
+  "sub_kind": "historical and digital cash schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "PayWord",
+  "aliases": [
+   "Pay Word"
+  ],
+  "sub_kind": "historical and digital cash schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "Beenz",
+  "aliases": [],
+  "sub_kind": "historical and digital cash schemes",
+  "depth": "deep"
+ },
+ {
+  "name": "EMV",
+  "aliases": [
+   "Europay Mastercard Visa",
+   "EMV chip"
+  ],
+  "sub_kind": "standards and protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "3-D Secure",
+  "aliases": [
+   "3D Secure",
+   "3DS",
+   "Verified by Visa",
+   "3DS2"
+  ],
+  "sub_kind": "standards and protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "ISO 8583",
+  "aliases": [
+   "ISO8583"
+  ],
+  "sub_kind": "standards and protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "ISO 20022",
+  "aliases": [
+   "ISO20022"
+  ],
+  "sub_kind": "standards and protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "SET",
+  "aliases": [
+   "Secure Electronic Transaction"
+  ],
+  "sub_kind": "standards and protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "Open Banking",
+  "aliases": [
+   "UK Open Banking"
+  ],
+  "sub_kind": "standards and protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "PSD2",
+  "aliases": [
+   "Payment Services Directive 2",
+   "Payment Services Directive"
+  ],
+  "sub_kind": "standards and protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "OFX",
+  "aliases": [
+   "Open Financial Exchange"
+  ],
+  "sub_kind": "standards and protocols",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,1231 @@
+[
+ {
+  "name": "Snapdragon",
+  "aliases": [
+   "Qualcomm Snapdragon",
+   "Snapdragon 8 Gen 3",
+   "Snapdragon 888"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "common"
+ },
+ {
+  "name": "Apple A17 Pro",
+  "aliases": [
+   "Apple A-series",
+   "Apple A14",
+   "Apple A15 Bionic",
+   "A17 Pro"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "common"
+ },
+ {
+  "name": "Exynos",
+  "aliases": [
+   "Samsung Exynos",
+   "Exynos 2400"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "common"
+ },
+ {
+  "name": "Tegra",
+  "aliases": [
+   "NVIDIA Tegra",
+   "Tegra 2",
+   "Tegra K1"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "common"
+ },
+ {
+  "name": "Kirin",
+  "aliases": [
+   "HiSilicon Kirin",
+   "Huawei Kirin",
+   "Kirin 9000"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "common"
+ },
+ {
+  "name": "MediaTek Dimensity",
+  "aliases": [
+   "Dimensity",
+   "Dimensity 9300"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Tensor",
+  "aliases": [
+   "Tensor G4",
+   "Tensor G3",
+   "Google Tensor G2"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "mid"
+ },
+ {
+  "name": "OMAP",
+  "aliases": [
+   "TI OMAP",
+   "OMAP 3430",
+   "OMAP3",
+   "OMAP4"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "mid"
+ },
+ {
+  "name": "MediaTek Helio",
+  "aliases": [
+   "Helio",
+   "Helio P60",
+   "Helio X20"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple S-series SiP",
+  "aliases": [
+   "Apple S9",
+   "Apple Watch S-series",
+   "Apple S4"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "deep"
+ },
+ {
+  "name": "Unisoc Tiger",
+  "aliases": [
+   "Spreadtrum",
+   "Unisoc T618",
+   "SC9863"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "deep"
+ },
+ {
+  "name": "Samsung Hummingbird",
+  "aliases": [
+   "S5PC110",
+   "Hummingbird"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "deep"
+ },
+ {
+  "name": "Intel Atom Z2460",
+  "aliases": [
+   "Medfield",
+   "Intel Medfield"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "deep"
+ },
+ {
+  "name": "Qualcomm MSM7200",
+  "aliases": [
+   "MSM7201A",
+   "MSM7x00"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "deep"
+ },
+ {
+  "name": "Rockchip RK3188",
+  "aliases": [
+   "RK3188",
+   "RK3066"
+  ],
+  "sub_kind": "mobile application processors",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple M1",
+  "aliases": [
+   "M1",
+   "Apple Silicon M1",
+   "M1 Pro",
+   "M1 Max"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "common"
+ },
+ {
+  "name": "Apple M2",
+  "aliases": [
+   "M2",
+   "M2 Pro",
+   "M2 Max",
+   "M2 Ultra"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "common"
+ },
+ {
+  "name": "Apple M4",
+  "aliases": [
+   "M4",
+   "M3",
+   "Apple M3"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "common"
+ },
+ {
+  "name": "Snapdragon X Elite",
+  "aliases": [
+   "Snapdragon X Plus",
+   "Snapdragon X",
+   "Oryon"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "common"
+ },
+ {
+  "name": "Intel Lunar Lake",
+  "aliases": [
+   "Lunar Lake",
+   "Core Ultra 200V"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Intel Meteor Lake",
+  "aliases": [
+   "Meteor Lake",
+   "Core Ultra Series 1"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "AMD Ryzen Z1",
+  "aliases": [
+   "Ryzen Z1",
+   "Ryzen Z1 Extreme",
+   "Z1 Extreme"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple M1 Ultra",
+  "aliases": [
+   "M1 Ultra",
+   "UltraFusion"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "AMD Ryzen APU",
+  "aliases": [
+   "Ryzen APU",
+   "Ryzen 7 5700G",
+   "AMD APU"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Microsoft SQ1",
+  "aliases": [
+   "SQ1",
+   "Microsoft SQ2",
+   "SQ2",
+   "Microsoft SQ3"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "AMD Strix Point",
+  "aliases": [
+   "Strix Point",
+   "Ryzen AI 300",
+   "Ryzen AI 9 HX 370"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "AMD Phoenix",
+  "aliases": [
+   "Ryzen 7040",
+   "Ryzen 7 7840U",
+   "Phoenix APU"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Intel Lakefield",
+  "aliases": [
+   "Core i5-L16G7",
+   "Lakefield"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "AMD Kabini",
+  "aliases": [
+   "Kabini",
+   "AMD Temash",
+   "AMD Jaguar APU"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Qualcomm Snapdragon 8cx",
+  "aliases": [
+   "Snapdragon 8cx",
+   "Snapdragon 8cx Gen 3",
+   "Snapdragon 7c"
+  ],
+  "sub_kind": "desktop and laptop SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "AWS Graviton",
+  "aliases": [
+   "Graviton2",
+   "Graviton3",
+   "Graviton4",
+   "Amazon Graviton"
+  ],
+  "sub_kind": "server and data-center SoCs",
+  "depth": "common"
+ },
+ {
+  "name": "Ampere Altra",
+  "aliases": [
+   "Altra Max",
+   "Ampere Computing Altra",
+   "Altra"
+  ],
+  "sub_kind": "server and data-center SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "NVIDIA Grace",
+  "aliases": [
+   "Grace CPU",
+   "Grace Hopper",
+   "GH200"
+  ],
+  "sub_kind": "server and data-center SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Fujitsu A64FX",
+  "aliases": [
+   "A64FX",
+   "Fugaku processor"
+  ],
+  "sub_kind": "server and data-center SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Marvell ThunderX2",
+  "aliases": [
+   "ThunderX2",
+   "Cavium ThunderX",
+   "ThunderX"
+  ],
+  "sub_kind": "server and data-center SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Intel Xeon D",
+  "aliases": [
+   "Xeon D-1500",
+   "Xeon D-2100",
+   "Xeon D"
+  ],
+  "sub_kind": "server and data-center SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "AmpereOne",
+  "aliases": [
+   "Ampere One",
+   "AmpereOne A192"
+  ],
+  "sub_kind": "server and data-center SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Alibaba Yitian 710",
+  "aliases": [
+   "Yitian 710",
+   "Yitian"
+  ],
+  "sub_kind": "server and data-center SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Huawei Kunpeng 920",
+  "aliases": [
+   "Kunpeng 920",
+   "Kunpeng",
+   "HiSilicon Hi1620"
+  ],
+  "sub_kind": "server and data-center SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Applied Micro X-Gene",
+  "aliases": [
+   "X-Gene",
+   "X-Gene 2",
+   "APM X-Gene"
+  ],
+  "sub_kind": "server and data-center SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Microsoft Azure Cobalt 100",
+  "aliases": [
+   "Cobalt 100",
+   "Azure Cobalt"
+  ],
+  "sub_kind": "server and data-center SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Axion",
+  "aliases": [
+   "Axion",
+   "Google Axion processor"
+  ],
+  "sub_kind": "server and data-center SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Sun UltraSPARC T2",
+  "aliases": [
+   "UltraSPARC T2",
+   "Niagara 2",
+   "UltraSPARC T1"
+  ],
+  "sub_kind": "server and data-center SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Qualcomm Centriq 2400",
+  "aliases": [
+   "Centriq",
+   "Falkor"
+  ],
+  "sub_kind": "server and data-center SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Broadcom BCM2835",
+  "aliases": [
+   "BCM2835",
+   "BCM2836",
+   "BCM2837"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Broadcom BCM2711",
+  "aliases": [
+   "BCM2711",
+   "Raspberry Pi 4 SoC"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Broadcom BCM2712",
+  "aliases": [
+   "BCM2712",
+   "Raspberry Pi 5 SoC"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Rockchip RK3588",
+  "aliases": [
+   "RK3588",
+   "RK3588S"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Rockchip RK3399",
+  "aliases": [
+   "RK3399",
+   "RK3399 Pro"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Amlogic S905",
+  "aliases": [
+   "S905X",
+   "S905X3",
+   "Amlogic S922X"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "NXP i.MX 8M",
+  "aliases": [
+   "i.MX 8M",
+   "i.MX8",
+   "i.MX 6",
+   "imx8m",
+   "i.MX 6Quad"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "NVIDIA Jetson Orin",
+  "aliases": [
+   "Jetson Xavier",
+   "Orin Nano",
+   "Jetson Orin Nano"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Allwinner H6",
+  "aliases": [
+   "H616",
+   "Allwinner H3",
+   "Allwinner H5"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Allwinner A64",
+  "aliases": [
+   "Allwinner A20",
+   "Allwinner A10",
+   "Allwinner R40"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "TI Sitara AM335x",
+  "aliases": [
+   "AM3358",
+   "AM335x",
+   "Sitara AM3358"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Rockchip RK3288",
+  "aliases": [
+   "RK3288",
+   "RK3328",
+   "RK3568"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "StarFive JH7110",
+  "aliases": [
+   "JH7110",
+   "JH7100"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Allwinner D1",
+  "aliases": [
+   "Allwinner D1 RISC-V",
+   "D1-H"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Samsung Exynos 5422",
+  "aliases": [
+   "Exynos 5422",
+   "Exynos 4412",
+   "Exynos 5 Octa"
+  ],
+  "sub_kind": "single-board computer SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "ESP32",
+  "aliases": [
+   "Espressif ESP32",
+   "ESP32-S3",
+   "ESP32-C3",
+   "ESP32-S2"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "common"
+ },
+ {
+  "name": "RP2040",
+  "aliases": [
+   "Raspberry Pi RP2040",
+   "Pico chip"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "common"
+ },
+ {
+  "name": "ESP8266",
+  "aliases": [
+   "Espressif ESP8266",
+   "ESP-8266"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "common"
+ },
+ {
+  "name": "STM32",
+  "aliases": [
+   "STMicroelectronics STM32",
+   "STM32F4",
+   "STM32F103"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "common"
+ },
+ {
+  "name": "nRF52840",
+  "aliases": [
+   "Nordic nRF52840",
+   "nRF52832",
+   "nRF52"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "RP2350",
+  "aliases": [
+   "Raspberry Pi RP2350"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Kendryte K210",
+  "aliases": [
+   "K210",
+   "Kendryte"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Cypress PSoC",
+  "aliases": [
+   "PSoC",
+   "PSoC 5LP",
+   "Programmable System on Chip"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "ATmega328P",
+  "aliases": [
+   "ATmega328",
+   "Atmel ATmega328P"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "STM32WB",
+  "aliases": [
+   "STM32WB55",
+   "STM32WL"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Nordic nRF5340",
+  "aliases": [
+   "nRF5340"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "TI CC2640",
+  "aliases": [
+   "CC2640",
+   "CC2650",
+   "CC2640R2F"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Silicon Labs EFR32",
+  "aliases": [
+   "EFR32",
+   "EFR32BG22",
+   "EFR32MG21"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "TI CC3200",
+  "aliases": [
+   "CC3200",
+   "CC3220"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Atmel SAM D21",
+  "aliases": [
+   "SAMD21",
+   "SAM D21",
+   "ATSAMD21"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Microchip PIC32",
+  "aliases": [
+   "PIC32MX",
+   "PIC32MZ"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Telink TLSR8258",
+  "aliases": [
+   "TLSR8258",
+   "Telink TLSR"
+  ],
+  "sub_kind": "microcontroller and IoT SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Tegra X1",
+  "aliases": [
+   "NVIDIA Tegra X1",
+   "Switch SoC",
+   "Tegra T210"
+  ],
+  "sub_kind": "console and gaming SoCs",
+  "depth": "common"
+ },
+ {
+  "name": "Cell Broadband Engine",
+  "aliases": [
+   "Cell processor",
+   "Cell BE",
+   "IBM Cell"
+  ],
+  "sub_kind": "console and gaming SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Oberon",
+  "aliases": [
+   "PS5 Oberon",
+   "PlayStation 5 APU",
+   "AMD Oberon"
+  ],
+  "sub_kind": "console and gaming SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Scarlett",
+  "aliases": [
+   "Xbox Series X Scarlett",
+   "Project Scarlett",
+   "Xbox Series X APU"
+  ],
+  "sub_kind": "console and gaming SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Aerith",
+  "aliases": [
+   "Steam Deck Aerith",
+   "Van Gogh",
+   "AMD Van Gogh"
+  ],
+  "sub_kind": "console and gaming SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Xbox 360 Xenon",
+  "aliases": [
+   "Xenon",
+   "Xenon CPU"
+  ],
+  "sub_kind": "console and gaming SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Liverpool",
+  "aliases": [
+   "PS4 APU",
+   "AMD Liverpool",
+   "PlayStation 4 Liverpool"
+  ],
+  "sub_kind": "console and gaming SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Durango",
+  "aliases": [
+   "Xbox One APU",
+   "Xbox One Durango"
+  ],
+  "sub_kind": "console and gaming SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Tegra T239",
+  "aliases": [
+   "T239",
+   "Switch 2 SoC",
+   "Nintendo Switch 2 chip"
+  ],
+  "sub_kind": "console and gaming SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Neo",
+  "aliases": [
+   "PS4 Pro APU",
+   "PlayStation 4 Pro Neo"
+  ],
+  "sub_kind": "console and gaming SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Xbox One X Scorpio",
+  "aliases": [
+   "Scorpio Engine",
+   "Project Scorpio"
+  ],
+  "sub_kind": "console and gaming SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Zynq-7000",
+  "aliases": [
+   "Xilinx Zynq",
+   "Zynq",
+   "Zynq 7000",
+   "Zynq-7020"
+  ],
+  "sub_kind": "FPGA and hybrid SoCs",
+  "depth": "common"
+ },
+ {
+  "name": "Zynq UltraScale+ MPSoC",
+  "aliases": [
+   "Zynq UltraScale+",
+   "ZU+ MPSoC",
+   "Zynq MPSoC",
+   "ZynqMP"
+  ],
+  "sub_kind": "FPGA and hybrid SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Intel Cyclone V SoC",
+  "aliases": [
+   "Cyclone V SoC",
+   "Altera Cyclone V SoC",
+   "Cyclone V"
+  ],
+  "sub_kind": "FPGA and hybrid SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Microchip PolarFire SoC",
+  "aliases": [
+   "PolarFire SoC",
+   "MPFS",
+   "Mi-V PolarFire SoC"
+  ],
+  "sub_kind": "FPGA and hybrid SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Versal",
+  "aliases": [
+   "AMD Versal",
+   "Xilinx Versal",
+   "Versal ACAP"
+  ],
+  "sub_kind": "FPGA and hybrid SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Zynq UltraScale+ RFSoC",
+  "aliases": [
+   "RFSoC",
+   "Xilinx RFSoC"
+  ],
+  "sub_kind": "FPGA and hybrid SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Intel Arria 10 SoC",
+  "aliases": [
+   "Arria 10 SoC",
+   "Altera Arria 10 SoC",
+   "Arria V SoC"
+  ],
+  "sub_kind": "FPGA and hybrid SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Intel Stratix 10 SoC",
+  "aliases": [
+   "Stratix 10 SoC",
+   "Stratix 10 SX"
+  ],
+  "sub_kind": "FPGA and hybrid SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Intel Agilex SoC",
+  "aliases": [
+   "Agilex 7 SoC",
+   "Agilex 5",
+   "Agilex SoC"
+  ],
+  "sub_kind": "FPGA and hybrid SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Microchip SmartFusion2",
+  "aliases": [
+   "SmartFusion2",
+   "Microsemi SmartFusion",
+   "SmartFusion"
+  ],
+  "sub_kind": "FPGA and hybrid SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Xilinx Virtex-4 FX",
+  "aliases": [
+   "Virtex-4 FX",
+   "Virtex-II Pro"
+  ],
+  "sub_kind": "FPGA and hybrid SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Rocket Chip",
+  "aliases": [
+   "RocketChip",
+   "Rocket Chip Generator",
+   "Rocket SoC"
+  ],
+  "sub_kind": "open-source and research SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenTitan",
+  "aliases": [
+   "Open Titan",
+   "OpenTitan Earl Grey",
+   "Earl Grey"
+  ],
+  "sub_kind": "open-source and research SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "PULPino",
+  "aliases": [
+   "PULP",
+   "PULPissimo"
+  ],
+  "sub_kind": "open-source and research SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "LiteX",
+  "aliases": [
+   "LiteX SoC",
+   "LiteX builder"
+  ],
+  "sub_kind": "open-source and research SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "BOOM",
+  "aliases": [
+   "Berkeley Out-of-Order Machine",
+   "SonicBOOM",
+   "BOOM core SoC"
+  ],
+  "sub_kind": "open-source and research SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenPiton",
+  "aliases": [
+   "Open Piton",
+   "Princeton OpenPiton"
+  ],
+  "sub_kind": "open-source and research SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Chipyard",
+  "aliases": [
+   "Chipyard SoC",
+   "Berkeley Chipyard"
+  ],
+  "sub_kind": "open-source and research SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenSPARC T1",
+  "aliases": [
+   "OpenSPARC",
+   "OpenSPARC T2"
+  ],
+  "sub_kind": "open-source and research SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "SiFive Freedom E310",
+  "aliases": [
+   "FE310",
+   "FE310-G002",
+   "Freedom E300"
+  ],
+  "sub_kind": "open-source and research SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "SiFive Freedom U540",
+  "aliases": [
+   "FU540",
+   "Freedom U500",
+   "FU540-C000"
+  ],
+  "sub_kind": "open-source and research SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "BlackParrot",
+  "aliases": [
+   "Black Parrot",
+   "BlackParrot SoC"
+  ],
+  "sub_kind": "open-source and research SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Cheshire",
+  "aliases": [
+   "PULP Cheshire",
+   "Cheshire SoC"
+  ],
+  "sub_kind": "open-source and research SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Tesla FSD chip",
+  "aliases": [
+   "Tesla HW3",
+   "FSD Computer",
+   "Full Self-Driving chip",
+   "Hardware 3"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Mobileye EyeQ5",
+  "aliases": [
+   "EyeQ5",
+   "EyeQ4",
+   "Mobileye EyeQ",
+   "EyeQ6"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "NVIDIA BlueField-3",
+  "aliases": [
+   "BlueField-3",
+   "BlueField-2",
+   "BlueField DPU",
+   "BlueField"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "NVIDIA Drive Orin",
+  "aliases": [
+   "Drive Orin",
+   "Drive AGX Orin",
+   "Drive Xavier",
+   "Drive Thor"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "mid"
+ },
+ {
+  "name": "Marvell Octeon",
+  "aliases": [
+   "Octeon",
+   "Cavium Octeon",
+   "Octeon TX2",
+   "Octeon 10"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "NXP Layerscape",
+  "aliases": [
+   "Layerscape",
+   "LS1046A",
+   "LX2160A",
+   "QorIQ Layerscape"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Broadcom BCM5871X",
+  "aliases": [
+   "BCM58712",
+   "BCM5871X",
+   "BCM58712 StrataGX"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Snapdragon Ride",
+  "aliases": [
+   "Qualcomm Snapdragon Ride",
+   "Snapdragon Ride Flex",
+   "Snapdragon Cockpit"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Hailo-8",
+  "aliases": [
+   "Hailo 8",
+   "Hailo-15",
+   "Hailo-10"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Edge TPU",
+  "aliases": [
+   "Edge TPU",
+   "Coral Edge TPU"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Renesas R-Car",
+  "aliases": [
+   "R-Car H3",
+   "R-Car",
+   "R-Car V3H",
+   "R-Car Gen3"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "NXP S32G",
+  "aliases": [
+   "S32G2",
+   "S32G274A",
+   "S32G"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Intel Movidius Myriad X",
+  "aliases": [
+   "Myriad X",
+   "Myriad 2",
+   "Movidius Myriad"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "TI TDA4VM",
+  "aliases": [
+   "TDA4VM",
+   "Jacinto 7",
+   "TDA4"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "Mediatek MT7621",
+  "aliases": [
+   "MT7621",
+   "MT7621A",
+   "MT7628"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "deep"
+ },
+ {
+  "name": "StrongARM SA-1110",
+  "aliases": [
+   "SA-1110",
+   "SA-1100",
+   "StrongARM SA-1100"
+  ],
+  "sub_kind": "network, automotive and embedded SoCs",
+  "depth": "deep"
+ }
+]

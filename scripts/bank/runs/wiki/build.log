@@ -1,0 +1,76 @@
+
+== pipeline wiki: scripts/bank/pipeline.py wiki
+[wiki] plan: running...
+[wiki] plan: done in 19s
+[wiki] harvest: running...
+[wiki] harvest: done in 12s
+[wiki] filter: running...
+  wiki: batch-00.a: 64 kept
+  wiki: batch-00.b: 91 kept
+[wiki] filter: done in 26s
+[wiki] compare: running...
+[wiki] compare: done in 0s
+[wiki] escalate: running...
+[wiki] escalate: done in 15s
+[wiki] merge: running...
+[wiki] merge: done in 14s
+[wiki] aliases: running...
+[wiki] aliases: done in 30s
+[wiki] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: head 42/51 common and mid probe answers playable (82%); all depths 53/94 (56%); 0 Inbox-only, 41 added to the Inbox; misses: JSPWiki, Oddmuse, ScrewTurn Wiki, Zwiki, Kwiki, SnipSnap, WikkaWiki, WackoWiki, YesWiki, WikiNi, Outline, Docmost ... (design/recall/wiki-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! wiki: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox wiki: scripts/bank/promote-inbox.py wiki
+wiki: 9 promoted
+  stays (no source names it): - JSPWiki (suggested: heisenbug)
+  stays (no source names it): - Oddmuse (suggested: heisenbug)
+  stays (no source names it): - ScrewTurn Wiki (suggested: heisenbug)
+  stays (no source names it): - Zwiki (suggested: heisenbug)
+  stays (no source names it): - Kwiki (suggested: heisenbug)
+  stays (no source names it): - SnipSnap (suggested: heisenbug)
+  stays (no source names it): - WikkaWiki (suggested: heisenbug)
+  stays (no source names it): - WackoWiki (suggested: heisenbug)
+  stays (no source names it): - YesWiki (suggested: heisenbug)
+  stays (no source names it): - WikiNi (suggested: heisenbug)
+  stays (no source names it): - Outline (suggested: race)
+  stays (no source names it): - Docmost (suggested: race)
+  stays (no source names it): - Gitit (suggested: heisenbug)
+  stays (no source names it): - Otter Wiki (suggested: heisenbug)
+  stays (no source names it): - MojoMojo (suggested: heisenbug)
+  stays (no source names it): - Slite (suggested: race)
+  stays (no source names it): - Nuclino (suggested: race)
+  stays (no source names it): - Slab (suggested: heisenbug)
+  stays (no source names it): - Tettra (suggested: heisenbug)
+  stays (no source names it): - Document360 (suggested: heisenbug)
+  stays (no source names it): - Foam (suggested: race)
+  stays (no source names it): - Trilium Notes (suggested: heisenbug)
+  stays (no source names it): - WikidPad (suggested: heisenbug)
+  stays (no source names it): - Athens Research (suggested: heisenbug)
+  stays (no source names it): - GitLab Wiki (suggested: leak)
+  stays (no source names it): - Gitea Wiki (suggested: race)
+  stays (no source names it): - Bitbucket Wiki (suggested: race)
+  stays (no source names it): - Wiki.gg (suggested: race)
+  stays (no source names it): - ShoutWiki (suggested: race)
+  stays (no source names it): - Referata (suggested: heisenbug)
+  stays (no source names it): - WikiTide (suggested: heisenbug)
+  stays (no source names it): - WikiFoundry (suggested: heisenbug)
+  stays (no source names it): - Wikiversity (suggested: leak)
+  stays (no source names it): - Wikispecies (suggested: leak)
+  stays (no source names it): - Wikifunctions (suggested: race)
+  stays (no source names it): - Infogalactic (suggested: heisenbug)
+  stays (no source names it): - Vikidia (suggested: heisenbug)
+  new answers need the names stages (links, search): Baike.com, Gamepedia, JotSpot, Lostpedia, Meta-Wiki, Phriction, Sogou Baike, Traction TeamPage, Translatewiki.net
+9 lines promoted
+
+== pipeline wiki (from recall): scripts/bank/pipeline.py wiki --from recall
+[wiki] plan: done (skipped)
+[wiki] harvest: done (skipped)
+[wiki] filter: done (skipped)
+[wiki] compare: done (skipped)
+[wiki] escalate: done (skipped)
+[wiki] merge: done (skipped)
+[wiki] aliases: done (skipped)
+[wiki] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: head 42/51 common and mid probe answers playable (82%); all depths 57/94 (61%); 37 Inbox-only, 0 added to the Inbox; misses: JSPWiki, Oddmuse, ScrewTurn Wiki, Zwiki, Kwiki, SnipSnap, WikkaWiki, WackoWiki, YesWiki, WikiNi, Outline, Docmost ... (design/recall/wiki-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

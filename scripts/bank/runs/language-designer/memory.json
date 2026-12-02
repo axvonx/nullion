@@ -1,0 +1,676 @@
+{
+ "subkinds": [
+  {
+   "name": "Founders of mainstream languages",
+   "answers": [
+    {
+     "name": "Guido van Rossum",
+     "aliases": [
+      "van Rossum",
+      "Guido",
+      "BDFL"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Dennis Ritchie",
+     "aliases": [
+      "Ritchie",
+      "dmr"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Bjarne Stroustrup",
+     "aliases": [
+      "Stroustrup"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "James Gosling",
+     "aliases": [
+      "Gosling"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Yukihiro Matsumoto",
+     "aliases": [
+      "Matz",
+      "Matsumoto"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Brendan Eich",
+     "aliases": [
+      "Eich"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rob Pike",
+     "aliases": [
+      "Pike"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ken Thompson",
+     "aliases": [
+      "Thompson",
+      "Kenneth Thompson"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Robert Griesemer",
+     "aliases": [
+      "Griesemer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Brad Cox",
+     "aliases": [
+      "Bradford Cox"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming language designers",
+     "why": "main designer category"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "why": "language database with creators"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_programming_languages.json",
+     "why": "language list to map to designers"
+    }
+   ]
+  },
+  {
+   "name": "Pioneers and historical designers",
+   "answers": [
+    {
+     "name": "John Backus",
+     "aliases": [
+      "Backus"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Grace Hopper",
+     "aliases": [
+      "Hopper",
+      "Grace Murray Hopper",
+      "Amazing Grace"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "John McCarthy",
+     "aliases": [
+      "McCarthy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Niklaus Wirth",
+     "aliases": [
+      "Wirth"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kristen Nygaard",
+     "aliases": [
+      "Nygaard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ole-Johan Dahl",
+     "aliases": [
+      "Dahl",
+      "Ole Johan Dahl"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jean Sammet",
+     "aliases": [
+      "Sammet",
+      "Jean E. Sammet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Alan Kay",
+     "aliases": [
+      "Kay"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Charles H. Moore",
+     "aliases": [
+      "Chuck Moore",
+      "Charles Moore"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "John Kemeny",
+     "aliases": [
+      "Kemeny",
+      "John G. Kemeny"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thomas Kurtz",
+     "aliases": [
+      "Kurtz",
+      "Thomas E. Kurtz",
+      "Tom Kurtz"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Peter Naur",
+     "aliases": [
+      "Naur"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alain Colmerauer",
+     "aliases": [
+      "Colmerauer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Konrad Zuse",
+     "aliases": [
+      "Zuse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "John Mauchly",
+     "aliases": [
+      "Mauchly",
+      "John W. Mauchly"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming language designers",
+     "why": "includes historical designers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_programming_languages",
+     "why": "historical languages with creators"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "why": "creators of old languages"
+    }
+   ]
+  },
+  {
+   "name": "Academic and functional language designers",
+   "answers": [
+    {
+     "name": "Martin Odersky",
+     "aliases": [
+      "Odersky"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rich Hickey",
+     "aliases": [
+      "Hickey"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Guy Steele",
+     "aliases": [
+      "Guy L. Steele",
+      "Steele",
+      "Guy Steele Jr."
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Robin Milner",
+     "aliases": [
+      "Milner"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Simon Peyton Jones",
+     "aliases": [
+      "Peyton Jones",
+      "SPJ"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xavier Leroy",
+     "aliases": [
+      "Leroy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Philip Wadler",
+     "aliases": [
+      "Wadler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Don Syme",
+     "aliases": [
+      "Syme",
+      "Donald Syme"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Joe Armstrong",
+     "aliases": [
+      "Armstrong"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "José Valim",
+     "aliases": [
+      "Jose Valim",
+      "Valim"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming language researchers",
+     "why": "academic designers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming language designers",
+     "why": "main designer category"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "why": "creators of functional languages"
+    }
+   ]
+  },
+  {
+   "name": "Systems and modern-language designers",
+   "answers": [
+    {
+     "name": "Graydon Hoare",
+     "aliases": [
+      "Hoare",
+      "Graydon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Chris Lattner",
+     "aliases": [
+      "Lattner",
+      "Christopher Lattner"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Anders Hejlsberg",
+     "aliases": [
+      "Hejlsberg"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Andrew Kelley",
+     "aliases": [
+      "Kelley",
+      "andrewrk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jeremy Ashkenas",
+     "aliases": [
+      "Ashkenas"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Walter Bright",
+     "aliases": [
+      "Bright"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming language designers",
+     "why": "main designer category"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "why": "creators of modern languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_programming_languages.json",
+     "why": "modern languages to map to designers"
+    }
+   ]
+  },
+  {
+   "name": "Scripting and text-processing designers",
+   "answers": [
+    {
+     "name": "Larry Wall",
+     "aliases": [
+      "Wall"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Rasmus Lerdorf",
+     "aliases": [
+      "Lerdorf"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Brian Kernighan",
+     "aliases": [
+      "Kernighan",
+      "Brian W. Kernighan"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Roberto Ierusalimschy",
+     "aliases": [
+      "Ierusalimschy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Alfred Aho",
+     "aliases": [
+      "Aho",
+      "Al Aho"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Peter Weinberger",
+     "aliases": [
+      "Weinberger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "John Ousterhout",
+     "aliases": [
+      "Ousterhout"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming language designers",
+     "why": "main designer category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Scientists at Bell Labs",
+     "why": "AWK and Unix tool designers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "why": "creators of scripting languages"
+    }
+   ]
+  },
+  {
+   "name": "Domain-specific, query and markup designers",
+   "answers": [
+    {
+     "name": "Donald Chamberlin",
+     "aliases": [
+      "Chamberlin",
+      "Don Chamberlin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ken Iverson",
+     "aliases": [
+      "Kenneth Iverson",
+      "Iverson",
+      "Kenneth E. Iverson"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tim Berners-Lee",
+     "aliases": [
+      "Berners-Lee",
+      "Tim Berners Lee",
+      "TBL"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Seymour Papert",
+     "aliases": [
+      "Papert"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Raymond Boyce",
+     "aliases": [
+      "Boyce",
+      "Ray Boyce"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cleve Moler",
+     "aliases": [
+      "Moler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ross Ihaka",
+     "aliases": [
+      "Ihaka"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming language designers",
+     "why": "main designer category"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "why": "creators of DSLs and query languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_programming_languages.json",
+     "why": "DSL names to map to designers"
+    }
+   ]
+  },
+  {
+   "name": "Esoteric and hobby designers",
+   "answers": [
+    {
+     "name": "Urban Müller",
+     "aliases": [
+      "Urban Muller",
+      "Muller",
+      "Müller"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chris Pressey",
+     "aliases": [
+      "Pressey",
+      "Cat's Eye Technologies"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "David Morgan-Mar",
+     "aliases": [
+      "Morgan-Mar",
+      "David Morgan Mar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ben Olmstead",
+     "aliases": [
+      "Olmstead"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wouter van Oortmerssen",
+     "aliases": [
+      "van Oortmerssen",
+      "Oortmerssen"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Don Woods",
+     "aliases": [
+      "Donald Woods"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Esoteric programming languages",
+     "why": "esoteric languages whose pages credit designers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "why": "creators of esoteric languages"
+    }
+   ]
+  },
+  {
+   "name": "Design committees and groups",
+   "answers": [
+    {
+     "name": "ALGOL 60 committee",
+     "aliases": [
+      "ALGOL committee",
+      "ALGOL 60 report authors",
+      "Algol 60 team"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CODASYL",
+     "aliases": [
+      "CODASYL committee",
+      "COBOL committee",
+      "Conference on Data Systems Languages"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jean Ichbiah",
+     "aliases": [
+      "Ichbiah",
+      "Ada team",
+      "Jean D. Ichbiah"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Haskell Committee",
+     "aliases": [
+      "Haskell committee",
+      "Haskell design committee"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IFIP Working Group 2.1",
+     "aliases": [
+      "IFIP WG 2.1",
+      "WG 2.1"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:COBOL",
+     "why": "COBOL and CODASYL related pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_programming_languages",
+     "why": "committee-designed languages"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

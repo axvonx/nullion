@@ -1,0 +1,703 @@
+[
+ {
+  "name": "JVM",
+  "aliases": [
+   "Java Virtual Machine",
+   "Java VM"
+  ],
+  "sub_kind": "managed-platform VMs",
+  "depth": "common"
+ },
+ {
+  "name": "CLR",
+  "aliases": [
+   "Common Language Runtime",
+   ".NET CLR",
+   ".NET runtime"
+  ],
+  "sub_kind": "managed-platform VMs",
+  "depth": "common"
+ },
+ {
+  "name": "HotSpot",
+  "aliases": [
+   "Java HotSpot",
+   "OpenJDK HotSpot"
+  ],
+  "sub_kind": "managed-platform VMs",
+  "depth": "common"
+ },
+ {
+  "name": "Dalvik",
+  "aliases": [
+   "Dalvik VM",
+   "Dalvik Virtual Machine"
+  ],
+  "sub_kind": "managed-platform VMs",
+  "depth": "common"
+ },
+ {
+  "name": "ART",
+  "aliases": [
+   "Android Runtime"
+  ],
+  "sub_kind": "managed-platform VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "Mono",
+  "aliases": [
+   "Mono runtime"
+  ],
+  "sub_kind": "managed-platform VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenJ9",
+  "aliases": [
+   "Eclipse OpenJ9",
+   "J9"
+  ],
+  "sub_kind": "managed-platform VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "GraalVM",
+  "aliases": [
+   "Graal VM",
+   "Graal"
+  ],
+  "sub_kind": "managed-platform VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "CoreCLR",
+  "aliases": [
+   ".NET Core runtime",
+   "Core CLR"
+  ],
+  "sub_kind": "managed-platform VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "JRockit",
+  "aliases": [
+   "Oracle JRockit",
+   "BEA JRockit"
+  ],
+  "sub_kind": "managed-platform VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Zing",
+  "aliases": [
+   "Azul Zing",
+   "Azul Zing VM"
+  ],
+  "sub_kind": "managed-platform VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "CPython",
+  "aliases": [
+   "C Python"
+  ],
+  "sub_kind": "scripting-language VMs",
+  "depth": "common"
+ },
+ {
+  "name": "Lua",
+  "aliases": [
+   "Lua VM",
+   "PUC-Rio Lua"
+  ],
+  "sub_kind": "scripting-language VMs",
+  "depth": "common"
+ },
+ {
+  "name": "YARV",
+  "aliases": [
+   "Yet Another Ruby VM",
+   "CRuby",
+   "MRI",
+   "Ruby VM"
+  ],
+  "sub_kind": "scripting-language VMs",
+  "depth": "common"
+ },
+ {
+  "name": "LuaJIT",
+  "aliases": [
+   "Lua JIT"
+  ],
+  "sub_kind": "scripting-language VMs",
+  "depth": "common"
+ },
+ {
+  "name": "PyPy",
+  "aliases": [
+   "Py Py"
+  ],
+  "sub_kind": "scripting-language VMs",
+  "depth": "common"
+ },
+ {
+  "name": "Zend Engine",
+  "aliases": [
+   "Zend",
+   "PHP Zend Engine"
+  ],
+  "sub_kind": "scripting-language VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "HHVM",
+  "aliases": [
+   "HipHop Virtual Machine",
+   "HipHop VM"
+  ],
+  "sub_kind": "scripting-language VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "mruby",
+  "aliases": [
+   "Minimal Ruby",
+   "embedded Ruby"
+  ],
+  "sub_kind": "scripting-language VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "Parrot",
+  "aliases": [
+   "Parrot VM",
+   "Parrot virtual machine"
+  ],
+  "sub_kind": "scripting-language VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "MoarVM",
+  "aliases": [
+   "Moar VM",
+   "Rakudo MoarVM"
+  ],
+  "sub_kind": "scripting-language VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Guile VM",
+  "aliases": [
+   "GNU Guile VM",
+   "Guile"
+  ],
+  "sub_kind": "scripting-language VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Emacs Lisp bytecode",
+  "aliases": [
+   "Elisp bytecode",
+   "Emacs bytecode interpreter"
+  ],
+  "sub_kind": "scripting-language VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Tcl",
+  "aliases": [
+   "Tcl bytecode engine",
+   "TclVM"
+  ],
+  "sub_kind": "scripting-language VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "V8",
+  "aliases": [
+   "V8 engine",
+   "Google V8"
+  ],
+  "sub_kind": "JavaScript engine interpreters",
+  "depth": "common"
+ },
+ {
+  "name": "SpiderMonkey",
+  "aliases": [
+   "Spider Monkey",
+   "Mozilla SpiderMonkey"
+  ],
+  "sub_kind": "JavaScript engine interpreters",
+  "depth": "common"
+ },
+ {
+  "name": "Ignition",
+  "aliases": [
+   "V8 Ignition",
+   "Ignition interpreter"
+  ],
+  "sub_kind": "JavaScript engine interpreters",
+  "depth": "mid"
+ },
+ {
+  "name": "JavaScriptCore",
+  "aliases": [
+   "JSC",
+   "Nitro",
+   "SquirrelFish"
+  ],
+  "sub_kind": "JavaScript engine interpreters",
+  "depth": "mid"
+ },
+ {
+  "name": "QuickJS",
+  "aliases": [
+   "Quick JS"
+  ],
+  "sub_kind": "JavaScript engine interpreters",
+  "depth": "mid"
+ },
+ {
+  "name": "Hermes",
+  "aliases": [
+   "Hermes engine",
+   "Hermes JS"
+  ],
+  "sub_kind": "JavaScript engine interpreters",
+  "depth": "mid"
+ },
+ {
+  "name": "Rhino",
+  "aliases": [
+   "Mozilla Rhino"
+  ],
+  "sub_kind": "JavaScript engine interpreters",
+  "depth": "mid"
+ },
+ {
+  "name": "Duktape",
+  "aliases": [
+   "Duk tape"
+  ],
+  "sub_kind": "JavaScript engine interpreters",
+  "depth": "deep"
+ },
+ {
+  "name": "JerryScript",
+  "aliases": [
+   "Jerry Script"
+  ],
+  "sub_kind": "JavaScript engine interpreters",
+  "depth": "deep"
+ },
+ {
+  "name": "LLInt",
+  "aliases": [
+   "Low Level Interpreter",
+   "JavaScriptCore LLInt"
+  ],
+  "sub_kind": "JavaScript engine interpreters",
+  "depth": "deep"
+ },
+ {
+  "name": "BEAM",
+  "aliases": [
+   "Erlang VM",
+   "Erlang BEAM",
+   "Bogdan's Erlang Abstract Machine"
+  ],
+  "sub_kind": "functional and dynamic-language VMs",
+  "depth": "common"
+ },
+ {
+  "name": "Squeak",
+  "aliases": [
+   "Squeak VM",
+   "Squeak Smalltalk"
+  ],
+  "sub_kind": "functional and dynamic-language VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "Pharo",
+  "aliases": [
+   "Pharo VM",
+   "Pharo Smalltalk"
+  ],
+  "sub_kind": "functional and dynamic-language VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "ocamlrun",
+  "aliases": [
+   "OCaml bytecode interpreter",
+   "ZINC",
+   "OCaml VM"
+  ],
+  "sub_kind": "functional and dynamic-language VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "GHCi bytecode interpreter",
+  "aliases": [
+   "GHCi",
+   "GHC bytecode"
+  ],
+  "sub_kind": "functional and dynamic-language VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Racket BC",
+  "aliases": [
+   "Racket bytecode",
+   "Racket CGC"
+  ],
+  "sub_kind": "functional and dynamic-language VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Cog",
+  "aliases": [
+   "Cog VM",
+   "Cog JIT",
+   "OpenSmalltalk VM"
+  ],
+  "sub_kind": "functional and dynamic-language VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Self",
+  "aliases": [
+   "Self VM",
+   "Self language VM"
+  ],
+  "sub_kind": "functional and dynamic-language VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Smalltalk-80",
+  "aliases": [
+   "Smalltalk 80",
+   "Blue Book VM"
+  ],
+  "sub_kind": "functional and dynamic-language VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "STG machine",
+  "aliases": [
+   "Spineless Tagless G-machine",
+   "STG"
+  ],
+  "sub_kind": "functional and dynamic-language VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "WebAssembly",
+  "aliases": [
+   "Wasm",
+   "WASM"
+  ],
+  "sub_kind": "WebAssembly",
+  "depth": "common"
+ },
+ {
+  "name": "wasmtime",
+  "aliases": [
+   "Wasmtime",
+   "Bytecode Alliance Wasmtime"
+  ],
+  "sub_kind": "WebAssembly",
+  "depth": "mid"
+ },
+ {
+  "name": "wasmer",
+  "aliases": [
+   "Wasmer"
+  ],
+  "sub_kind": "WebAssembly",
+  "depth": "mid"
+ },
+ {
+  "name": "wasm3",
+  "aliases": [
+   "wasm 3"
+  ],
+  "sub_kind": "WebAssembly",
+  "depth": "mid"
+ },
+ {
+  "name": "wasmi",
+  "aliases": [
+   "Wasmi"
+  ],
+  "sub_kind": "WebAssembly",
+  "depth": "deep"
+ },
+ {
+  "name": "WAMR",
+  "aliases": [
+   "WebAssembly Micro Runtime"
+  ],
+  "sub_kind": "WebAssembly",
+  "depth": "deep"
+ },
+ {
+  "name": "WasmEdge",
+  "aliases": [
+   "Wasm Edge"
+  ],
+  "sub_kind": "WebAssembly",
+  "depth": "deep"
+ },
+ {
+  "name": "wazero",
+  "aliases": [
+   "Wazero"
+  ],
+  "sub_kind": "WebAssembly",
+  "depth": "deep"
+ },
+ {
+  "name": "eBPF",
+  "aliases": [
+   "extended BPF",
+   "Berkeley Packet Filter",
+   "BPF VM"
+  ],
+  "sub_kind": "in-kernel and packet-filter VMs",
+  "depth": "common"
+ },
+ {
+  "name": "classic BPF",
+  "aliases": [
+   "cBPF",
+   "BPF",
+   "Berkeley Packet Filter"
+  ],
+  "sub_kind": "in-kernel and packet-filter VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "uBPF",
+  "aliases": [
+   "userspace BPF",
+   "micro BPF"
+  ],
+  "sub_kind": "in-kernel and packet-filter VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "eBPF for Windows",
+  "aliases": [
+   "ebpf-for-windows",
+   "Windows eBPF"
+  ],
+  "sub_kind": "in-kernel and packet-filter VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "EVM",
+  "aliases": [
+   "Ethereum Virtual Machine",
+   "Ethereum VM"
+  ],
+  "sub_kind": "smart-contract VMs",
+  "depth": "common"
+ },
+ {
+  "name": "Solana sBPF",
+  "aliases": [
+   "sBPF",
+   "Solana Virtual Machine",
+   "Solana BPF"
+  ],
+  "sub_kind": "smart-contract VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "Move VM",
+  "aliases": [
+   "MoveVM",
+   "Move Virtual Machine"
+  ],
+  "sub_kind": "smart-contract VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "AVM",
+  "aliases": [
+   "Algorand Virtual Machine",
+   "Algorand AVM"
+  ],
+  "sub_kind": "smart-contract VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "TVM",
+  "aliases": [
+   "TON Virtual Machine",
+   "Telegram Open Network VM"
+  ],
+  "sub_kind": "smart-contract VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Cairo VM",
+  "aliases": [
+   "Cairo virtual machine",
+   "StarkNet Cairo VM"
+  ],
+  "sub_kind": "smart-contract VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "MicroPython",
+  "aliases": [
+   "Micro Python",
+   "uPython"
+  ],
+  "sub_kind": "embedded and small-footprint VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "CircuitPython",
+  "aliases": [
+   "Circuit Python",
+   "Adafruit CircuitPython"
+  ],
+  "sub_kind": "embedded and small-footprint VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "Espruino",
+  "aliases": [
+   "Espruino JS"
+  ],
+  "sub_kind": "embedded and small-footprint VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Java Card VM",
+  "aliases": [
+   "JCVM",
+   "Java Card",
+   "Java Card Virtual Machine"
+  ],
+  "sub_kind": "embedded and small-footprint VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Wren",
+  "aliases": [
+   "Wren VM",
+   "Wren language VM"
+  ],
+  "sub_kind": "embedded and small-footprint VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Squirrel",
+  "aliases": [
+   "Squirrel VM",
+   "Squirrel language VM"
+  ],
+  "sub_kind": "embedded and small-footprint VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Pawn AMX",
+  "aliases": [
+   "AMX",
+   "Abstract Machine eXecutor",
+   "Small AMX"
+  ],
+  "sub_kind": "embedded and small-footprint VMs",
+  "depth": "deep"
+ },
+ {
+  "name": ".NET nanoFramework",
+  "aliases": [
+   "nanoFramework",
+   "nano Framework"
+  ],
+  "sub_kind": "embedded and small-footprint VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Z-machine",
+  "aliases": [
+   "Z machine",
+   "Infocom Z-machine",
+   "ZMachine"
+  ],
+  "sub_kind": "game, fantasy and historical VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "CHIP-8",
+  "aliases": [
+   "CHIP8",
+   "Chip 8"
+  ],
+  "sub_kind": "game, fantasy and historical VMs",
+  "depth": "mid"
+ },
+ {
+  "name": "Glulx",
+  "aliases": [
+   "Glulx VM"
+  ],
+  "sub_kind": "game, fantasy and historical VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "SCUMM",
+  "aliases": [
+   "SCUMM VM",
+   "Script Creation Utility for Maniac Mansion"
+  ],
+  "sub_kind": "game, fantasy and historical VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "UCSD p-machine",
+  "aliases": [
+   "p-code machine",
+   "UCSD Pascal p-System",
+   "p-System"
+  ],
+  "sub_kind": "game, fantasy and historical VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Dis",
+  "aliases": [
+   "Dis VM",
+   "Inferno Dis",
+   "Inferno VM"
+  ],
+  "sub_kind": "game, fantasy and historical VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "Tamarin",
+  "aliases": [
+   "AVM2",
+   "ActionScript Virtual Machine 2",
+   "Flash AVM2"
+  ],
+  "sub_kind": "game, fantasy and historical VMs",
+  "depth": "deep"
+ },
+ {
+  "name": "TADS VM",
+  "aliases": [
+   "TADS",
+   "Text Adventure Development System"
+  ],
+  "sub_kind": "game, fantasy and historical VMs",
+  "depth": "deep"
+ }
+]

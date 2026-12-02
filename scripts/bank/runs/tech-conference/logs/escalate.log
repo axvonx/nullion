@@ -1,0 +1,17 @@
+--- gemini via claude:claude-sonnet-5-5 call, 18s, exit 0, prompt 5225 chars, stdout 3578 chars
+conference series"},
+{"name":"OMR Festival","aliases":["OMR"],"judge":"heisenbug","confidence":"low","why":"Online marketing, weak computing"},
+{"name":"PacINET","aliases":[],"judge":"heisenbug","why":"Pacific Internet conference series"},
+{"name":"Sweden Social Web Camp","aliases":[],"judge":"heisenbug","why":"Web unconference series"},
+{"name":"VIEW Conference","aliases":[],"judge":"heisenbug","why":"Computer graphics conference"},
+{"name":"VRTO","aliases":[],"judge":"heisenbug","why":"VR/AR conference series"},
+{"name":"Games Convention Asia","aliases":[],"judge":"heisenbug","why":"Games trade show"},
+{"name":"Wireless Battle of the Mesh","aliases":[],"judge":"heisenbug","confidence":"low","why":"Contest-like hacker event"},
+{"name":"Linux Vacation / Eastern Europe","aliases":[],"judge":"heisenbug","why":"Linux conference series"},
+{"name":"Startup Weekend","aliases":["Startup Weekend (organization)"],"judge":"heisenbug","confidence":"low","why":"Startup event brand, not computing"},
+{"name":"Internet Identity Workshop","aliases":[],"judge":"heisenbug","why":"Recurring named identity conference"},
+{"name":"WWDC","aliases":["Worldwide Developers Conference"],"judge":"off-by-one","why":"Apple developer conference"},
+{"name":"Hot Chips","aliases":["Hot Chips Symposium"],"judge":"leak","why":"Chip symposium; in scope"},
+{"name":"PyCon","aliases":["PyCon US"],"judge":"npe","why":"Python conference; in scope"}
+]},"scripts/bank/mined/tech-conference/resolved-00-aliases.json":{}}}
+stderr: usage: 9112 in, 2813 out

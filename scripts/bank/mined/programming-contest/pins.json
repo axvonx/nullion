@@ -1,0 +1,49 @@
+{
+ "bitflip": {
+  "name": "Multi-Agent Programming Contest",
+  "why": "A real academic contest running since 2005 where agent teams compete in a shared simulated scenario, and almost nobody outside agent-systems research would type it."
+ },
+ "womm": [
+  {
+   "name": "International Obfuscated C Code Contest",
+   "kind": "joke",
+   "why": "Hackers bring up the IOCCC as the in-joke contest, famous for unreadable winning entries like flight simulators drawn in code shape, so typing it shows in-crowd humour rather than a sincere answer.",
+   "sceptic": "Strongest case against: it is a well-known programming contest, but an ordinary tech-literate player would not sincerely name it first over Codeforces, LeetCode or ICPC, so it is not a default answer; it holds up as the joke pick because the IOCCC is the field's famous in-joke contest, brought up for its unreadable, shape-drawing winning entries (flight simulator, etc.), so typing it signals hacker humour."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Zero Robotics",
+    "why": "A real MIT-run contest where student code flies SPHERES satellites on the ISS, exotic but verifiable."
+   },
+   {
+    "name": "Obfuscated Perl Contest",
+    "why": "A real contest run by The Perl Journal in the late 1990s and 2000s, now largely forgotten, so almost no one would type it."
+   },
+   {
+    "name": "IEEEmadC",
+    "why": "A real IEEE student programming contest, a very obscure sibling of IEEEXtreme."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Core War",
+    "kind": "insider",
+    "why": "Redcode programs battle in shared memory, a deep cut from A.K. Dewdney's Scientific American column that old-school hackers cite to show lineage, but it is borderline as a contest."
+   },
+   {
+    "name": "Underhanded C Contest",
+    "kind": "joke",
+    "why": "The contest for writing innocent-looking malicious C is a beloved in-joke, but it is less universally known than the IOCCC."
+   },
+   {
+    "name": "ICFP Programming Contest",
+    "kind": "insider",
+    "why": "The annual 72-hour contest is lore among functional programmers, and typing it signals insider status, but it is niche for a wider crowd."
+   }
+  ]
+ },
+ "womm_dropped": []
+}

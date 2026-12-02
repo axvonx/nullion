@@ -1,0 +1,70 @@
+[
+ {
+  "name": "Barwise compactness theorem",
+  "a": {
+   "name": "Barwise compactness theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Barwise compactness theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Minimax theorem",
+  "a": {
+   "name": "Minimax theorem",
+   "aliases": [
+    "Von Neumann minimax theorem"
+   ],
+   "judge": "leak",
+   "evidence": "Minimax theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pataraia's theorem",
+  "a": {
+   "name": "Pataraia's theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pataraia's theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Van Benthem's theorem",
+  "a": {
+   "name": "Van Benthem's theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Van Benthem's theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gabbay's separation theorem",
+  "a": {
+   "name": "Gabbay's separation theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gabbay's separation theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Full-employment theorem",
+  "a": null,
+  "b": {
+   "name": "Full-employment theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Full-employment theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

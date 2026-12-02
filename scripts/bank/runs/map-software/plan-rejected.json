@@ -1,0 +1,120 @@
+{
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py map-software` exited 1: \"{spec['tree']}/{spec['file']} (registry lines)\", extract(spec), BATCH))\n                                                                        ~~~~~~~^^^^^^\n  File \"/Users/axvon/nullion/scripts/harvest.py\", line 239, in extract\n    raise RuntimeError(f\"extract {where}: not a whole-file registry ({f.suffix or 'no suffix'}), so the plan must say \"\n                       f\"\\\"partial\\\": <why the regex takes only some of its lines>\")\nRuntimeError: extract src/awesome-geospatial/README.md: not a whole-file registry (.md), so the plan must say \"partial\": <why the regex takes only some of its lines>",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "sacridini/Awesome-Geospatial",
+    "dir": "awesome-geospatial",
+    "paths": [
+     "README.md"
+    ]
+   },
+   {
+    "repo": "tmcw/awesome-geojson",
+    "dir": "awesome-geojson",
+    "paths": [
+     "README.md"
+    ]
+   }
+  ],
+  "extract": [
+   {
+    "tree": "src/awesome-geospatial",
+    "file": "README.md",
+    "regex": "^\\s*[-*]\\s+\\[([^\\]]+)\\]\\("
+   },
+   {
+    "tree": "src/awesome-geojson",
+    "file": "README.md",
+    "regex": "^\\s*[-*]\\s+\\[([^\\]]+)\\]\\("
+   }
+  ],
+  "wiki": [
+   "Category:Mobile route-planning software",
+   "Category:Satellite navigation software",
+   "Category:Web mapping",
+   "Category:OpenStreetMap",
+   "Category:Free GIS software",
+   "Category:Esri software",
+   "Category:GIS software",
+   "Category:Virtual globes",
+   "Category:Keyhole Markup Language",
+   "Category:Remote sensing software",
+   "Category:Geographical technology",
+   "Category:GIS companies"
+  ],
+  "packages": [
+   {
+    "source": "debian",
+    "prefix": "osm"
+   }
+  ],
+  "covers": {
+   "consumer map and navigation apps": [
+    "Category:Mobile route-planning software",
+    "Category:Satellite navigation software",
+    "Category:Web mapping",
+    "Category:OpenStreetMap",
+    "Category:Geographical technology"
+   ],
+   "desktop GIS": [
+    "Category:Free GIS software",
+    "Category:Esri software",
+    "Category:GIS software",
+    "src/awesome-geospatial"
+   ],
+   "web mapping and GIS servers": [
+    "Category:Free GIS software",
+    "Category:Web mapping",
+    "Category:Esri software",
+    "src/awesome-geospatial"
+   ],
+   "spatial databases and engines": [
+    "src/awesome-geospatial",
+    "Category:GIS software",
+    "Category:Geographical technology"
+   ],
+   "geodata libraries and toolkits": [
+    "Category:Free GIS software",
+    "src/awesome-geospatial",
+    "src/awesome-geojson"
+   ],
+   "web map client libraries": [
+    "Category:Web mapping",
+    "Category:Keyhole Markup Language",
+    "Category:Geographical technology",
+    "src/awesome-geospatial",
+    "src/awesome-geojson"
+   ],
+   "tile and rendering tools": [
+    "src/awesome-geospatial",
+    "src/awesome-geojson",
+    "Category:OpenStreetMap",
+    "debian:osm"
+   ],
+   "virtual globes and earth viewers": [
+    "Category:Virtual globes",
+    "Category:Keyhole Markup Language",
+    "Category:Remote sensing software"
+   ],
+   "data projects and map platforms": [
+    "Category:OpenStreetMap",
+    "Category:GIS companies",
+    "debian:osm",
+    "src/awesome-geospatial"
+   ],
+   "remote sensing and field tools": [
+    "Category:Remote sensing software",
+    "Category:GIS software",
+    "src/awesome-geospatial"
+   ]
+  },
+  "context": [
+   "GIS",
+   "map",
+   "geospatial",
+   "mapping",
+   "navigation"
+  ]
+ }
+}

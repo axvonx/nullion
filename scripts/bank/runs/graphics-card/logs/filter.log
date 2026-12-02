@@ -1,0 +1,50 @@
+--- gemini via claude:claude-sonnet-5-5 call, 57s, exit 0, prompt 7108 chars, stdout 13561 chars
+me":"Silicon Motion Lynx","aliases":["SM712","SM501","sm712fb"],"judge":"heisenbug","src":true},
+{"name":"DEC TGA","aliases":["TGA","tgafb"],"judge":"heisenbug","src":true},
+{"name":"Weitek P9100","aliases":["p9100"],"judge":"heisenbug","src":true},
+{"name":"IBM GXT4500P","aliases":["GXT4500","gxt4500"],"judge":"heisenbug","src":true},
+{"name":"SGI GBE","aliases":["Graphics Back End","gbefb"],"judge":"heisenbug","src":true},
+{"name":"Sun Creator3D","aliases":["Sun Creator","Creator3D","ffb"],"judge":"heisenbug","src":true},
+{"name":"Sun XVR-500","aliases":["XVR-500","sunxvr500"],"judge":"heisenbug","src":true},
+{"name":"Sun XVR-1000","aliases":["XVR-1000","sunxvr1000"],"judge":"heisenbug","src":true},
+{"name":"Sun XVR-2500","aliases":["XVR-2500","sunxvr2500"],"judge":"heisenbug","src":true},
+{"name":"Sun CG6","aliases":["cgsix","GX graphics"],"judge":"heisenbug","src":true},
+{"name":"Sun TCX","aliases":["SPARCstation TCX"],"judge":"heisenbug","src":true},
+{"name":"Sun CG3","aliases":["cgthree"],"judge":"heisenbug","src":true},
+{"name":"Sun CG14","aliases":["cgfourteen","SX graphics"],"judge":"heisenbug","src":true},
+{"name":"Sun Leo","aliases":["ZX graphics","Sun ZX"],"judge":"heisenbug","src":true},
+{"name":"Sun BW2","aliases":["bwtwo"],"judge":"heisenbug","src":true},
+{"name":"Amstrad PC1640 IGA","aliases":["pc1640_iga"],"judge":"heisenbug","src":true}
+],
+"womm_candidates":["RIVA TNT","Voodoo2","Intel740"],
+"bitflip_candidates":["IBM 8514/A","Cromemco Dazzler","Glaze3D"]}}}
+stderr: usage: 11858 in, 9981 out
+--- haiku call, 72s, exit 0, prompt 20581 chars, stdout 10736 chars
+,{"name":"Sun CG6","aliases":["cg6"],"judge":"heisenbug","src":true},{"name":"Sun CG3","aliases":["cg3"],"judge":"heisenbug","src":true},{"name":"Sun TCX","aliases":["tcx"],"judge":"heisenbug","src":true},{"name":"Sun ZX","aliases":["leo"],"judge":"heisenbug","src":true},{"name":"Sun XVR-500","aliases":["sunxvr500"],"judge":"heisenbug","src":true},{"name":"Sun XVR-1000","aliases":["sunxvr1000"],"judge":"heisenbug","src":true},{"name":"Sun XVR-2500","aliases":["sunxvr2500"],"judge":"heisenbug","src":true},{"name":"SGI GBE","aliases":["gbefb"],"judge":"heisenbug","src":true},{"name":"Visualize EG","aliases":["HP Visualize EG"],"judge":"heisenbug","src":true},{"name":"Cromemco Dazzler","aliases":["Dazzler"],"judge":"heisenbug","src":true},{"name":"VDM-1","aliases":[],"judge":"heisenbug","src":true},{"name":"MicroAngelo","aliases":[],"judge":"heisenbug","src":true},{"name":"NeXTdimension","aliases":[],"judge":"heisenbug","src":true},{"name":"IrisVision","aliases":[],"judge":"heisenbug","src":true},{"name":"PC Weasel 2000","aliases":[],"judge":"heisenbug","src":true},{"name":"QXL","aliases":["qxl"],"judge":"race","src":true},{"name":"VMware SVGA II","aliases":["vmwgfx"],"judge":"heisenbug","src":true},{"name":"virtio-gpu","aliases":["virtio gpu"],"judge":"race","src":false},{"name":"Bochs VBE adapter","aliases":[],"judge":"heisenbug","src":false}],"womm_candidates":["Matrox Mystique","ATI Rage","RIVA TNT"],"bitflip_candidates":["PC Weasel 2000","Cromemco Dazzler","NeXTdimension"]}
+stderr: usage: 11836 in, 11652 out
+--- haiku call, 39s, exit 0, prompt 23577 chars, stdout 9332 chars
+":["Processor Technology VDM-1"],"judge":"heisenbug","src":true},{"name":"MicroAngelo","aliases":[],"judge":"heisenbug","src":true},{"name":"Apple 80-Column Text Card","aliases":[],"judge":"heisenbug","src":true},{"name":"NeXTdimension","aliases":[],"judge":"heisenbug","src":true},{"name":"IrisVision","aliases":[],"judge":"heisenbug","src":true},{"name":"RealityEngine","aliases":["SGI RealityEngine"],"judge":"heisenbug","src":true},{"name":"InfiniteReality","aliases":["SGI InfiniteReality"],"judge":"heisenbug","src":true},{"name":"SGI VPro","aliases":["VPro"],"judge":"heisenbug","src":true},{"name":"SGI IMPACT","aliases":["IMPACT (computer graphics)"],"judge":"heisenbug","src":true},{"name":"Visualize EG","aliases":[],"judge":"heisenbug","src":true},{"name":"Sup'R'Terminal","aliases":[],"judge":"heisenbug","src":true},{"name":"TXGA","aliases":[],"judge":"heisenbug","src":true},{"name":"Inmos G364","aliases":["Inmos G364 framebuffer"],"judge":"heisenbug","src":true},{"name":"QXL","aliases":["qxl"],"judge":"race","src":true},{"name":"virtio-gpu","aliases":["virtio"],"judge":"race","src":true},{"name":"VMware SVGA II","aliases":["vmwgfx","VMware SVGA"],"judge":"heisenbug","src":true},{"name":"Bochs VBE adapter","aliases":["bochs"],"judge":"heisenbug","src":true},{"name":"Cirrus QEMU adapter","aliases":["cirrus-qemu"],"judge":"heisenbug","src":true}],"womm_candidates":["RIVA TNT","S3 ViRGE","Matrox Mystique"],"bitflip_candidates":["IBM 8514/A","Cromemco Dazzler","NeXTdimension"]}
+stderr: usage: 13334 in, 7073 out
+--- gemini via claude:claude-sonnet-5-5 call, 66s, exit 0, prompt 7292 chars, stdout 12037 chars
+"judge":"heisenbug","src":true},
+{"name":"Inmos G364 framebuffer","aliases":["Inmos G364"],"judge":"heisenbug","src":true},
+{"name":"PC Weasel 2000","aliases":[],"judge":"heisenbug","src":true},
+{"name":"InfiniteReality","aliases":["SGI InfiniteReality"],"judge":"heisenbug","src":true},
+{"name":"RealityEngine","aliases":["SGI RealityEngine"],"judge":"heisenbug","src":true},
+{"name":"SGI VPro","aliases":["VPro"],"judge":"heisenbug","src":true},
+{"name":"Elan Graphics","aliases":[],"judge":"heisenbug","src":true},
+{"name":"IMPACT","aliases":["SGI IMPACT"],"judge":"heisenbug","src":true},
+{"name":"Xenos","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Hollywood","aliases":[],"judge":"heisenbug","src":true},
+{"name":"PICA200","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Amiga Original Chip Set","aliases":["OCS"],"judge":"race","src":true},
+{"name":"Amiga Enhanced Chip Set","aliases":["ECS"],"judge":"race","src":true},
+{"name":"Amiga Advanced Graphics Architecture","aliases":["AGA","Advanced Amiga Architecture chipset"],"judge":"race","src":true},
+{"name":"ANTIC","aliases":[],"judge":"heisenbug","src":true},
+{"name":"MOS Technology VIC-II","aliases":["VIC-II"],"judge":"race","src":true},
+{"name":"TMS9918","aliases":["tms9928a"],"judge":"heisenbug","src":true},
+{"name":"Yamaha V9938","aliases":["V9938"],"judge":"heisenbug","src":true}
+],
+"womm_candidates": ["Voodoo2","RIVA TNT","ATI Rage"],
+"bitflip_candidates": ["Cromemco Dazzler","PC Weasel 2000","IBM 8514/A"]}}}
+stderr: usage: 13356 in, 11920 out

@@ -1,0 +1,459 @@
+{
+ "process-vm": [
+  {
+   "name": "JVM",
+   "aliases": [
+    "Java virtual machine",
+    "Java VM"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Java Virtual Machine Tools Interface (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "CPython",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "CPython (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "Lua",
+   "aliases": [
+    "Lua VM"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Lua (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "BEAM",
+   "aliases": [
+    "Erlang virtual machine"
+   ],
+   "judge": "off-by-one",
+   "evidence": "BEAM (Erlang virtual machine) (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "CLR",
+   "aliases": [
+    "Common Language Runtime",
+    "Virtual Execution System"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Common Language Runtime (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "V8",
+   "aliases": [
+    "V8 (JavaScript engine)"
+   ],
+   "judge": "npe",
+   "evidence": "V8 (JavaScript engine) (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "HotSpot",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "HotSpot (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "Dalvik",
+   "aliases": [
+    "Dalvik (software)"
+   ],
+   "judge": "npe",
+   "evidence": "Dalvik (software) (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "Android Runtime",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Android Runtime (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "GraalVM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GraalVM (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "HHVM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HHVM (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "LuaJIT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LuaJIT (Wikipedia Category:Free and open source interpreters (article titles))"
+  },
+  {
+   "name": "PyPy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PyPy (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "eBPF",
+   "aliases": [
+    "BPF",
+    "ebpf interpreter",
+    "bpf interpreter"
+   ],
+   "judge": "leak",
+   "evidence": "3  bpf interpreter (kernel (head nouns: VM, virtual machine, interpreter, bytecode interpreter, abstract machine))"
+  },
+  {
+   "name": "SpiderMonkey",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SpiderMonkey (Wikipedia Category:JavaScript engines (article titles))"
+  },
+  {
+   "name": "Rhino",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rhino (JavaScript engine) (Wikipedia Category:JavaScript engines (article titles))"
+  },
+  {
+   "name": "MicroPython",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MicroPython (Wikipedia Category:Microcontroller software (article titles))"
+  },
+  {
+   "name": "CircuitPython",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CircuitPython (Wikipedia Category:Microcontroller software (article titles))"
+  },
+  {
+   "name": "CHIP-8",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CHIP-8 (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "CLISP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CLISP (Wikipedia Category:Free and open source interpreters (article titles))"
+  },
+  {
+   "name": "Rubinius",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rubinius (Wikipedia Category:Free and open source interpreters (article titles))"
+  },
+  {
+   "name": "Stackless Python",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stackless Python (Wikipedia Category:Python (programming language) implementations (article titles))"
+  },
+  {
+   "name": "OpenJ9",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenJ9 (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "JRockit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JRockit (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "Z-machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Z-machine (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "Kaffe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kaffe (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "JamVM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JamVM (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "IKVM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IKVM (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "Chakra",
+   "aliases": [
+    "Chakra (JavaScript engine)"
+   ],
+   "judge": "race",
+   "evidence": "Chakra (JScript engine) (Wikipedia Category:JavaScript engines (article titles))"
+  },
+  {
+   "name": "Espruino",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Espruino (Wikipedia Category:JavaScript engines (article titles))"
+  },
+  {
+   "name": "JerryScript",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JerryScript (Wikipedia Category:JavaScript engines (article titles))"
+  },
+  {
+   "name": "MoarVM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MoarVM (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "NekoVM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NekoVM (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "P-code machine",
+   "aliases": [
+    "p-machine",
+    "UCSD p-machine"
+   ],
+   "judge": "race",
+   "evidence": "P-code machine (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "Parrot virtual machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parrot virtual machine (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "Glulx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Glulx (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "Tamarin",
+   "aliases": [
+    "Tamarin (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tamarin (software) (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "Dalvik Turbo",
+   "aliases": [
+    "Dalvik Turbo virtual machine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dalvik Turbo virtual machine (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "JamaicaVM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JamaicaVM (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "Jikes RVM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jikes RVM (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "LeJOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LeJOS (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "Transterpreter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Transterpreter (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "Warren Abstract Machine",
+   "aliases": [
+    "WAM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Warren Abstract Machine (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "SECD machine",
+   "aliases": [
+    "SECD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SECD machine (Wikipedia Category:Virtual machines (article titles))"
+  },
+  {
+   "name": "Apache Harmony",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Harmony (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "Jupiter JVM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jupiter JVM (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "K virtual machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "K virtual machine (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "Mac OS Runtime for Java",
+   "aliases": [
+    "MRJ"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Runtime for Java (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "Maxine Virtual Machine",
+   "aliases": [
+    "Maxine VM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Maxine Virtual Machine (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "Microsoft Java Virtual Machine",
+   "aliases": [
+    "Microsoft JVM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Java Virtual Machine (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "Mika VM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mika VM (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "NanoVM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NanoVM (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "SableVM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SableVM (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "Squawk virtual machine",
+   "aliases": [
+    "Squawk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Squawk virtual machine (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "SuperWaba",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SuperWaba (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "TakaTuka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TakaTuka (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "TinyVM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TinyVM (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "Wonka VM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wonka VM (Wikipedia Category:Java virtual machine (article titles))"
+  },
+  {
+   "name": "Unladen Swallow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unladen Swallow (Wikipedia Category:Python (programming language) implementations (article titles))"
+  },
+  {
+   "name": "Zend Engine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "ocamlrun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Wren",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Squirrel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "SCUMM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Move VM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Dis",
+   "aliases": [
+    "Dis virtual machine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "classic BPF",
+   "aliases": [
+    "cBPF"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Parrot virtual machine",
+  "Z-machine",
+  "Kaffe"
+ ],
+ "bitflip_candidates": [
+  "Transterpreter",
+  "Squawk virtual machine",
+  "Wonka VM"
+ ]
+}

@@ -1,0 +1,1427 @@
+{
+ "payment-system": [
+  {
+   "name": "ACH",
+   "aliases": [
+    "Automated clearing house",
+    "ACH Network"
+   ],
+   "judge": "npe",
+   "evidence": "ACH Network (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "FedACH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FedACH (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "NACH",
+   "aliases": [
+    "National Automated Clearing House"
+   ],
+   "judge": "heisenbug",
+   "evidence": "National Automated Clearing House (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Adyen",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Adyen (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "AfriGO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AfriGO (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Alipay",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Alipay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Amazon Pay",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Amazon Pay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "American Express",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "American Express (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Apple Pay",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apple Pay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Authorize.Net",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Authorize.Net (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "BASE24",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BASE24 (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "bKash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BKash (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "BPAY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BPAY (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Bacs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bacs (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "BTCPay Server",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BTCPay Server (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Payconiq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bancontact Payconiq Company (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Banelco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Banelco (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Bankgiro",
+   "aliases": [
+    "Bankgirot"
+   ],
+   "judge": "race",
+   "evidence": "Bankgiro (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "BidPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BidPay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Billpoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Billpoint (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "BitPass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BitPass (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Bizum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bizum (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Blik",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Blik (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Boleto",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Boleto (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Boku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boku, Inc. (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Braintree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Braintree (company) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "C2it",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "C2it (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "CHAPS",
+   "aliases": [
+    "Clearing House Automated Transfer System"
+   ],
+   "judge": "leak",
+   "evidence": "CHAPS (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "CHIPS",
+   "aliases": [
+    "Clearing House Interbank Payments System"
+   ],
+   "judge": "race",
+   "evidence": "Clearing House Interbank Payments System (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "CIPS",
+   "aliases": [
+    "Cross-Border Interbank Payment System"
+   ],
+   "judge": "race",
+   "evidence": "Cross-Border Interbank Payment System (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "CyberCash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CyberCash (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "CyberSource",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CyberSource (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "CashU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CashU (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Cash App",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cash App (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Checkout.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Checkout.com (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Cheque Truncation System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cheque Truncation System (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Chip Authentication Program",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chip Authentication Program (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Cirrus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cirrus (interbank network) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Plus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AirPlus International (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Pulse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pulse (interbank network) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "STAR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STAR (interbank network) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Accel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Accel (interbank network) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "NYCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NYCE (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "SHAZAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHAZAM (interbank network) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "MoneyPass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MoneyPass (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Allpoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Allpoint (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Clover Network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clover Network (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "DigiCash",
+   "aliases": [
+    "Ecash"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DigiCash (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Diners Club International",
+   "aliases": [
+    "Diners Club"
+   ],
+   "judge": "leak",
+   "evidence": "Diners Club International (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Dwolla",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dwolla (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "E-gold",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "E-gold (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "E-Bullion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "E-Bullion (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "EFTPOS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EFTPOS (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Easypaisa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Easypaisa (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "EcoCash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EcoCash (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Elavon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Elavon (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Wero",
+   "aliases": [
+    "European Payments Initiative",
+    "EPI"
+   ],
+   "judge": "race",
+   "evidence": "European Payments Initiative (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Eurocheque",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eurocheque (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "FedNow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FedNow (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Fedwire",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fedwire (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Faster Payments",
+   "aliases": [
+    "Faster Payment System (United Kingdom)"
+   ],
+   "judge": "race",
+   "evidence": "Faster Payment System (United Kingdom) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Faster Payment System (Hong Kong)",
+   "aliases": [
+    "FPS Hong Kong"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Faster Payment System (Hong Kong) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Faster Payment System (Russia)",
+   "aliases": [
+    "SBP",
+    "System for Fast Payments"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Faster Payment System (Russia) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "FinTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FinTS (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "First Data",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "First Data (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Flattr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flattr (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Flooz.com",
+   "aliases": [
+    "Flooz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Flooz.com (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Beenz.com",
+   "aliases": [
+    "Beenz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Beenz.com (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Fortumo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fortumo (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "FreedomPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FreedomPay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "GCash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GCash (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "GNU Taler",
+   "aliases": [
+    "Taler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GNU Taler (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Giropay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Giropay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Girocard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Girocard (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Global Payments",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Global Payments (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Google Pay",
+   "aliases": [
+    "Google Wallet"
+   ],
+   "judge": "npe",
+   "evidence": "Google Pay (mobile app) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Google Checkout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Checkout (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "GrabPay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GrabPay Wallet (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "GreenZap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GreenZap (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "HiPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HiPay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Hawala",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hawala (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Hundi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hundi (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "iDEAL",
+   "aliases": [
+    "IDEAL"
+   ],
+   "judge": "race",
+   "evidence": "IDEAL (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "IMPS",
+   "aliases": [
+    "Immediate Payment Service"
+   ],
+   "judge": "race",
+   "evidence": "Immediate Payment Service (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Interac",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Interac (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Interac e-Transfer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Interac e-Transfer (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Interledger",
+   "aliases": [
+    "Interledger Foundation"
+   ],
+   "judge": "race",
+   "evidence": "Interledger Foundation (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "InternetCash.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InternetCash.com (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "ISO 8583",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ISO 8583 (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "ISO 20022",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ISO 20022 (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "JazzCash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JazzCash (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Jaywan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jaywan (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "JETCO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JETCO (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Klarna",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Klarna (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "K-CASH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "K-CASH (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Large Value Transfer System",
+   "aliases": [
+    "LVTS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Large Value Transfer System (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "LankaPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LankaPay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "LankaQR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LankaQR (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Liberty Reserve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liberty Reserve (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "LevelUp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LevelUp (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Link",
+   "aliases": [
+    "Link (British interbank network)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "1Link (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "MobilePay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MobilePay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "M-Pesa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "M-Pesa (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Mastercard",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Mastercard (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Masterpass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Masterpass (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Meeza",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Meeza (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "MintChip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MintChip (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Mir",
+   "aliases": [
+    "Mir (payment system)"
+   ],
+   "judge": "race",
+   "evidence": "Mir (payment system) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Mir Pay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mir Pay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "MobiKwik",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MobiKwik (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Mojaloop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mojaloop (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Mondex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mondex (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Moneo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moneo (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "MoneyGram",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MoneyGram (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Western Union",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Western Union (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Moneris",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Moneris (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Multibanco",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Multibanco (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Multicaixa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Multicaixa (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "NEFT",
+   "aliases": [
+    "National Electronic Funds Transfer"
+   ],
+   "judge": "race",
+   "evidence": "National Electronic Funds Transfer (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "National Financial Switch",
+   "aliases": [
+    "NFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "National Financial Switch (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "New Payments Platform",
+   "aliases": [
+    "NPP"
+   ],
+   "judge": "race",
+   "evidence": "New Payments Platform (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Neteller",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Neteller (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Nexi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nexi (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "NAVER Pay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NAVER Pay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Orange Money",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Orange Money (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Osaifu-Keitai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Osaifu-Keitai (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "POLi Payments",
+   "aliases": [
+    "POLi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "POLi Payments (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Paidy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Paidy (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "PayNow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PayNow (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "PayPak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PayPak (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "PayPal",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "PayPal (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "PayPay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PayPay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "PayPoint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PayPoint (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "PayU",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PayU (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Payoneer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Payoneer (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "PaysafeCard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PaysafeCard (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Paytm",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Paytm (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "PhonePe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PhonePe (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Pingit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pingit (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Pix",
+   "aliases": [
+    "Pix (payment system)"
+   ],
+   "judge": "leak",
+   "evidence": "Pix (payment system) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Popmoney",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Popmoney (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "QRIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QRIS (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Qiwi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Qiwi (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Raast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Raast (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Rapyd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rapyd (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Remitly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remitly (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Redbanc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Redbanc (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Ria Money Transfer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ria Money Transfer (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "RuPay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RuPay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "SADAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SADAD (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "SEPA",
+   "aliases": [
+    "Single Euro Payments Area"
+   ],
+   "judge": "npe",
+   "evidence": "Single Euro Payments Area (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "SET",
+   "aliases": [
+    "Secure Electronic Transaction"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Secure Electronic Transaction (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Samsung Wallet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Samsung Wallet (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Sage Pay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sage Pay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Shop Pay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shop Pay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Skrill",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Skrill (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Speedpass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Speedpass (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Square",
+   "aliases": [
+    "Square (financial services)"
+   ],
+   "judge": "leak",
+   "evidence": "Square (financial services) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Stripe",
+   "aliases": [
+    "Stripe, Inc."
+   ],
+   "judge": "npe",
+   "evidence": "Stripe, Inc. (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Swish",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Swish (payment) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "SWIFT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "SWIFT (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "TARGET2",
+   "aliases": [
+    "T2 (settlement system)",
+    "TARGET Services"
+   ],
+   "judge": "race",
+   "evidence": "T2 (settlement system) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "TIPS",
+   "aliases": [
+    "TARGET Instant Payment Settlement"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TARGET Instant Payment Settlement (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Telebirr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telebirr (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Touch 'n Go eWallet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Touch 'n Go eWallet (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "TWINT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TWINT (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Ukash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ukash (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "UPI",
+   "aliases": [
+    "Unified Payments Interface"
+   ],
+   "judge": "leak",
+   "evidence": "Integration of UPI (India) and NPI (Nepal) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "UnionPay",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "UnionPay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Unistream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unistream (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Venmo",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Venmo (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Verve",
+   "aliases": [
+    "Verve International"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Verve International (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Vipps",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vipps (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Visa",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Visa Buxx (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Visa Cash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visa Cash (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "WeChat Pay",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "WeChat Pay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "WebMoney",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WebMoney (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "WePay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WePay (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Wise",
+   "aliases": [
+    "Wise (company)"
+   ],
+   "judge": "npe",
+   "evidence": "Wise (company) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Worldpay",
+   "aliases": [
+    "Worldpay Group",
+    "Worldpay, Inc."
+   ],
+   "judge": "leak",
+   "evidence": "Worldpay Group (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "WorldRemit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WorldRemit (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Xoom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xoom (money transfer service) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Yape",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yape (payment) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "YooMoney",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "YooMoney (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Zelle",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Zelle (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Zettle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zettle (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Zimswitch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zimswitch (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Zong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zong (payments provider) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Zolotaya Korona",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zolotaya Korona (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "PSD2",
+   "aliases": [
+    "Payment Services Directive"
+   ],
+   "judge": "race",
+   "evidence": "Payment Services Directive (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Magnetic secure transmission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magnetic secure transmission (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Edy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Edy (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Waon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Waon (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "EZ-Link",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EZ-Link (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Quick Wertkarte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quick Wertkarte (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "1Link",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "1Link (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "ATH",
+   "aliases": [
+    "ATH (interbank network)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ATH (interbank network) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Bancomat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bancomat (interbank network) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "BancNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BancNet (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "ATM Bersama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ATM Bersama (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Banred",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Banred (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "MegaLink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MegaLink (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "PRIMA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PRIMA (Indonesia) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Shetab",
+   "aliases": [
+    "Shetab Banking System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shetab Banking System (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "BEFTN",
+   "aliases": [
+    "Bangladesh Electronic Funds Transfer Network"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bangladesh Electronic Funds Transfer Network (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "SPFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SPFS (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "STET-CORE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STET-CORE (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "PE-ACH",
+   "aliases": [
+    "Pan-European Automated Clearing House"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pan-European Automated Clearing House (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "SFMS",
+   "aliases": [
+    "Structured Financial Messaging System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Structured Financial Messaging System (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "PAPSS",
+   "aliases": [
+    "Pan-African Payment and Settlement System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pan-African Payment and Settlement System (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "MEPS+",
+   "aliases": [
+    "MAS Electronic Payment System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MAS Electronic Payment System (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Bharat Connect",
+   "aliases": [
+    "BBPS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bharat Connect (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "BharatQR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BharatQR (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Altyn Asyr",
+   "aliases": [
+    "Altyn Asyr (payment system)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Altyn Asyr (payment system) (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Wave Money",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wave Money (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Paymentwall",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Paymentwall (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Softcard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Softcard (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Revolution Money",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Revolution Money (Wikipedia Category:Payment systems (article titles))"
+  },
+  {
+   "name": "Telpay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telpay (Wikipedia Category:Payment systems (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "M-Pesa",
+  "Mondex",
+  "Interledger"
+ ],
+ "bitflip_candidates": [
+  "Zimswitch",
+  "BASE24",
+  "Zolotaya Korona"
+ ]
+}

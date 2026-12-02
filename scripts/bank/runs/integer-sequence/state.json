@@ -1,0 +1,179 @@
+{
+ "id": "integer-sequence",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-12-02T23:01:32+00:00",
+   "seconds": 10,
+   "pipeline": 1,
+   "commit": "cbc63613+dirty",
+   "finished": "2026-12-02T23:01:42+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-12-02T23:01:42+00:00",
+   "seconds": 14,
+   "pipeline": 1,
+   "commit": "cbc63613+dirty",
+   "finished": "2026-12-02T23:01:56+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-12-02T23:01:56+00:00",
+   "seconds": 76,
+   "pipeline": 1,
+   "commit": "a8340a7e",
+   "finished": "2026-12-02T23:03:13+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-12-02T23:03:13+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "a8340a7e",
+   "finished": "2026-12-02T23:03:13+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-12-02T23:03:13+00:00",
+   "seconds": 17,
+   "pipeline": 1,
+   "commit": "a8340a7e",
+   "finished": "2026-12-02T23:03:30+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-12-02T23:03:30+00:00",
+   "seconds": 19,
+   "pipeline": 1,
+   "commit": "a8340a7e",
+   "finished": "2026-12-02T23:03:49+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-02T23:03:49+00:00",
+   "seconds": 40,
+   "pipeline": 1,
+   "commit": "2f61dfc2",
+   "finished": "2026-12-02T23:04:29+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-12-02T23:43:51+00:00",
+   "seconds": 41,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:44:32+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-02T23:44:32+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:44:32+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-12-02T23:44:32+00:00",
+   "seconds": 7,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:44:39+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-02T23:44:39+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:44:39+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-12-02T23:44:39+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:44:40+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 250, pass B kept 255 of 2637 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "30/30 obvious answers accepted; skipped: Lucas numbers (its names match 2 different answers)"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "head 40/46 well-known probe answers playable (87%, bar 75% for claude-sonnet-5-5); all depths 57/69 (83%); 10 Inbox-only, 2 added to the Inbox; misses: Sophie Germain primes, Wieferich primes, Möbius function sequence, Liouville lambda sequence, Van Eck's sequence, Hofstadter G-sequence, Stern's diatomic sequence, Ruler function, Josephus numbers, Sprague-Grundy nim-sequence, Divisor sum sigma sequence, Hofstadter Figure-Figure sequences (design/recall/integer-sequence-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "201/258 answers have an article (0 found now) (78%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 18/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/integer-sequence.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Wedderburn–Etherington numbers; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 3,
+  "lines": 2637,
+  "summary": "integer-sequence: 2624 mined lines from 13 sources -> 3 batches in scripts/bank/mined/integer-sequence"
+ },
+ "filter": [
+  "batch-00.a: 242 kept",
+  "batch-00.b: 246 kept",
+  "batch-01.a: 5 kept",
+  "batch-01.b: 6 kept",
+  "batch-02.a: 3 kept",
+  "batch-02.b: 3 kept"
+ ],
+ "compare": "integer-sequence: 238 agreed, 29 disputed (11%) across 3 batches",
+ "escalate": "29 disputes in 1 calls -> 25 kept (6 low-confidence -> Inbox), 4 dropped",
+ "samename": "656 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Wedderburn–Etherington numbers",
+  "womm": []
+ },
+ "merge": "252 tiered answers, 6 in the Inbox",
+ "aliases": "1 categories: 0 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "integer-sequence: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Lucas numbers (its names match 2 different answers)",
+ "sources": "12 listed answers the bank lacks; 14 proposed sources exist (design/source-audit/integer-sequence.md)",
+ "recall": {
+  "head_share": 0.87,
+  "head_n": 46,
+  "bar": 0.75,
+  "writer": "claude-sonnet-5-5",
+  "playable": 57,
+  "real": 69,
+  "inbox_only": 10,
+  "added": 2,
+  "not_members": 0,
+  "report": "design/recall/integer-sequence-probe.md"
+ },
+ "links": "201/258 answers have an article (0 found now)",
+ "search": "integer-sequence: 258 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/integer-sequence.md"
+}

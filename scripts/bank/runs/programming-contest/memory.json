@@ -1,0 +1,959 @@
+{
+ "subkinds": [
+  {
+   "name": "international olympiads",
+   "answers": [
+    {
+     "name": "IOI",
+     "aliases": [
+      "International Olympiad in Informatics",
+      "International Olympiad of Informatics",
+      "informatics olympiad"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "EGOI",
+     "aliases": [
+      "European Girls' Olympiad in Informatics",
+      "European Girls Olympiad in Informatics"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/International_Olympiad_in_Informatics",
+     "why": "IOI page, links to the international informatics olympiads"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming contests",
+     "why": "Wikipedia category of programming contests"
+    }
+   ]
+  },
+  {
+   "name": "university contests",
+   "answers": [
+    {
+     "name": "ICPC",
+     "aliases": [
+      "ACM ICPC",
+      "ACM-ICPC",
+      "International Collegiate Programming Contest",
+      "ACM International Collegiate Programming Contest"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ICPC World Finals",
+     "aliases": [
+      "ACM ICPC World Finals",
+      "ICPC WF",
+      "World Finals"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IEEEXtreme",
+     "aliases": [
+      "IEEE Xtreme",
+      "IEEEXtreme Programming Competition"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Universal Cup",
+     "aliases": [
+      "The Universal Cup",
+      "UCup"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bubble Cup",
+     "aliases": [
+      "Microsoft Bubble Cup",
+      "Bubble Cup Finals"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Challenge24",
+     "aliases": [
+      "Challenge 24",
+      "Ericsson Challenge24"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Petrozavodsk Training Camp",
+     "aliases": [
+      "Petrozavodsk Camp",
+      "Petrozavodsk Contest",
+      "Open Cup",
+      "Petrozavodsk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Deadline24",
+     "aliases": [
+      "Deadline 24",
+      "Marathon24"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming contests",
+     "why": "lists ICPC and other university contests"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/International_Collegiate_Programming_Contest",
+     "why": "ICPC page with related contests"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Competitive_programming",
+     "why": "overview listing major contests"
+    }
+   ]
+  },
+  {
+   "name": "company-run contests",
+   "answers": [
+    {
+     "name": "Google Code Jam",
+     "aliases": [
+      "Code Jam",
+      "GCJ",
+      "Codejam"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Meta Hacker Cup",
+     "aliases": [
+      "Facebook Hacker Cup",
+      "Hacker Cup",
+      "FB Hacker Cup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kick Start",
+     "aliases": [
+      "Google Kick Start",
+      "KickStart"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Imagine Cup",
+     "aliases": [
+      "Microsoft Imagine Cup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TCO",
+     "aliases": [
+      "TopCoder Open",
+      "Topcoder Open"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Hash Code",
+     "aliases": [
+      "Hash Code",
+      "Hashcode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Topcoder SRM",
+     "aliases": [
+      "Single Round Match",
+      "SRM",
+      "TopCoder Single Round Matches"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Yandex Algorithm",
+     "aliases": [
+      "Yandex Algorithm Contest",
+      "Yandex Cup",
+      "Yandex Algorithm Competition"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Russian Code Cup",
+     "aliases": [
+      "RCC",
+      "Russian CodeCup"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Code Jam to I/O for Women",
+     "aliases": [
+      "Code Jam I/O for Women",
+      "Google Code Jam I/O for Women"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TCS CodeVita",
+     "aliases": [
+      "CodeVita",
+      "TCS Code Vita"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CodeTON",
+     "aliases": [
+      "CodeTON Round",
+      "CodeTON Rounds"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming contests",
+     "why": "includes Code Jam, Hacker Cup and other company contests"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Google_Code_Jam",
+     "why": "Code Jam page with related Google contests"
+    }
+   ]
+  },
+  {
+   "name": "online judges",
+   "answers": [
+    {
+     "name": "Codeforces",
+     "aliases": [
+      "CF",
+      "code forces"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LeetCode",
+     "aliases": [
+      "Leet Code",
+      "leetcode.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AtCoder",
+     "aliases": [
+      "Atcoder",
+      "AtCoder Grand Contest",
+      "AtCoder Beginner Contest"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SPOJ",
+     "aliases": [
+      "Sphere Online Judge",
+      "Sphere Online"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kattis",
+     "aliases": [
+      "Open Kattis",
+      "open.kattis.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UVa Online Judge",
+     "aliases": [
+      "UVa",
+      "UVA",
+      "Valladolid Online Judge",
+      "UVa OJ"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Timus",
+     "aliases": [
+      "Timus Online Judge",
+      "acm.timus.ru",
+      "Ural Online Judge"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DMOJ",
+     "aliases": [
+      "Don Mills Online Judge",
+      "dmoj.ca"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "e-olymp",
+     "aliases": [
+      "Eolymp",
+      "E-Olymp",
+      "eolymp.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CSES Problem Set",
+     "aliases": [
+      "CSES",
+      "CSES.fi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Baekjoon Online Judge",
+     "aliases": [
+      "BOJ",
+      "Baekjoon",
+      "acmicpc.net"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "POJ",
+     "aliases": [
+      "Peking University Online Judge",
+      "PKU Online Judge",
+      "Peking Online Judge"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Luogu",
+     "aliases": [
+      "Luogu Online Judge",
+      "luogu.com.cn"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Aizu Online Judge",
+     "aliases": [
+      "AOJ",
+      "Aizu OJ"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HDU Online Judge",
+     "aliases": [
+      "HDOJ",
+      "HDU OJ",
+      "Hangzhou Dianzi University Online Judge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ZOJ",
+     "aliases": [
+      "Zhejiang University Online Judge",
+      "ZJU Online Judge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LightOJ",
+     "aliases": [
+      "Light OJ",
+      "lightoj.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Toph",
+     "aliases": [
+      "toph.co"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Library Checker",
+     "aliases": [
+      "Library Checker Online Judge",
+      "yosupo judge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LibreOJ",
+     "aliases": [
+      "Libre OJ",
+      "LOJ"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UOJ",
+     "aliases": [
+      "Universal Online Judge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CS Academy",
+     "aliases": [
+      "CSAcademy",
+      "csacademy.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ICPC Live Archive",
+     "aliases": [
+      "Live Archive",
+      "ACM ICPC Live Archive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Virtual Judge",
+     "aliases": [
+      "vjudge",
+      "VJudge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CodeAbbey",
+     "aliases": [
+      "Code Abbey",
+      "codeabbey.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Caribbean Online Judge",
+     "aliases": [
+      "COJ",
+      "coj.uci.cu"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-cp",
+     "path": "README.md",
+     "why": "curated list of online judges and contests"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Online_judge",
+     "why": "Wikipedia article listing online judges"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming contests",
+     "why": "category pages for judges and contests"
+    }
+   ]
+  },
+  {
+   "name": "practice and interview platforms",
+   "answers": [
+    {
+     "name": "HackerRank",
+     "aliases": [
+      "Hacker Rank",
+      "hackerrank.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CodeChef",
+     "aliases": [
+      "Code Chef",
+      "codechef.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Codewars",
+     "aliases": [
+      "Code Wars",
+      "codewars.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HackerEarth",
+     "aliases": [
+      "Hacker Earth",
+      "hackerearth.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TopCoder",
+     "aliases": [
+      "Topcoder",
+      "topcoder.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Project Euler",
+     "aliases": [
+      "ProjectEuler",
+      "projecteuler.net"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Exercism",
+     "aliases": [
+      "exercism.io",
+      "exercism.org"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CodinGame",
+     "aliases": [
+      "Coding Game",
+      "codingame.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Codility",
+     "aliases": [
+      "codility.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CodeSignal",
+     "aliases": [
+      "Code Signal",
+      "codesignal.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Edabit",
+     "aliases": [
+      "edabit.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Coderbyte",
+     "aliases": [
+      "Coder Byte",
+      "coderbyte.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CheckiO",
+     "aliases": [
+      "Checkio",
+      "checkio.org"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GeeksforGeeks Practice",
+     "aliases": [
+      "GeeksforGeeks",
+      "GfG Practice",
+      "GeeksForGeeks"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-cp",
+     "path": "README.md",
+     "why": "curated list includes practice sites"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Competitive_programming",
+     "why": "overview mentioning practice platforms"
+    }
+   ]
+  },
+  {
+   "name": "marathon and heuristic contests",
+   "answers": [
+    {
+     "name": "Kaggle",
+     "aliases": [
+      "Kaggle competitions",
+      "Kaggle Competition",
+      "kaggle.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AtCoder Heuristic Contest",
+     "aliases": [
+      "AHC",
+      "AtCoder Heuristic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Netflix Prize",
+     "aliases": [
+      "Netflix Challenge",
+      "Netflix Prize competition"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Topcoder Marathon Match",
+     "aliases": [
+      "Marathon Match",
+      "TopCoder Marathon",
+      "Topcoder Marathon Matches"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ICFP Programming Contest",
+     "aliases": [
+      "ICFP Contest",
+      "ICFPC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Battlecode",
+     "aliases": [
+      "MIT Battlecode",
+      "Battle Code"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Halite",
+     "aliases": [
+      "Halite AI Challenge",
+      "Halite Challenge",
+      "Two Sigma Halite"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google AI Challenge",
+     "aliases": [
+      "AI Challenge",
+      "Ants AI Challenge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SIGMOD Programming Contest",
+     "aliases": [
+      "ACM SIGMOD Programming Contest",
+      "SIGMOD Contest"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Russian AI Cup",
+     "aliases": [
+      "RAIC",
+      "Russian AI Cup contest"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DrivenData",
+     "aliases": [
+      "DrivenData competitions",
+      "drivendata.org"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming contests",
+     "why": "includes AI and marathon-style contests"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Kaggle",
+     "why": "Kaggle page, related data science contests"
+    }
+   ]
+  },
+  {
+   "name": "code-golf and puzzle contests",
+   "answers": [
+    {
+     "name": "Advent of Code",
+     "aliases": [
+      "AoC",
+      "AdventOfCode",
+      "adventofcode.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Code Golf Stack Exchange",
+     "aliases": [
+      "Programming Puzzles & Code Golf",
+      "PPCG",
+      "Code Golf SE",
+      "codegolf.stackexchange.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IOCCC",
+     "aliases": [
+      "International Obfuscated C Code Contest",
+      "Obfuscated C Contest"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Underhanded C Contest",
+     "aliases": [
+      "Underhanded C",
+      "UCC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Anarchy Golf",
+     "aliases": [
+      "Anarchy Golf contest",
+      "golf.shinh.org",
+      "shinh golf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Code Golf (codegolf.com)",
+     "aliases": [
+      "codegolf.com",
+      "Code Golf Anarchy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Obfuscated Perl Contest",
+     "aliases": [
+      "Perl Obfuscation Contest",
+      "Obfuscated Perl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "The Weekly Challenge",
+     "aliases": [
+      "Perl Weekly Challenge",
+      "Raku Weekly Challenge",
+      "theweeklychallenge.org"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Everybody Codes",
+     "aliases": [
+      "everybody.codes",
+      "Everybody Codes event"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Underhanded Solidity Contest",
+     "aliases": [
+      "Underhanded Solidity",
+      "USC"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/International_Obfuscated_C_Code_Contest",
+     "why": "IOCCC page, related obfuscation contests"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Code_golf",
+     "why": "code golf article, lists golf sites and contests"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming contests",
+     "why": "category includes puzzle and obfuscation contests"
+    }
+   ]
+  },
+  {
+   "name": "judging systems",
+   "answers": [
+    {
+     "name": "DOMjudge",
+     "aliases": [
+      "DOM judge",
+      "DOMJudge"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CMS",
+     "aliases": [
+      "Contest Management System",
+      "cms-dev"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PC^2",
+     "aliases": [
+      "PC2",
+      "Programming Contest Control System",
+      "PC squared",
+      "PC-squared"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ejudge",
+     "aliases": [
+      "e-judge",
+      "ejudge system"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mooshak",
+     "aliases": [
+      "Mooshak judge",
+      "Mooshak system"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Codeforces Polygon",
+     "aliases": [
+      "Polygon",
+      "polygon.codeforces.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BOCA Online Contest Administrator",
+     "aliases": [
+      "BOCA",
+      "BOCA judge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sphere Engine",
+     "aliases": [
+      "SphereEngine",
+      "Sphere Engine judge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SIO2",
+     "aliases": [
+      "OIOIOI",
+      "sio2project"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HUSTOJ",
+     "aliases": [
+      "HUST OJ",
+      "HUST Online Judge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QDUOJ",
+     "aliases": [
+      "QDU OJ",
+      "OnlineJudge QDU"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Judgels",
+     "aliases": [
+      "TLX",
+      "TOKI Learning eXperience"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Judge0",
+     "aliases": [
+      "Judge 0",
+      "Judge0 CE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hydro OJ",
+     "aliases": [
+      "HydroOJ",
+      "Hydro Online Judge"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Online_judge",
+     "why": "article mentions judging systems"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-cp",
+     "path": "README.md",
+     "why": "curated list includes contest tools and judge software"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

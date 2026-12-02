@@ -1,0 +1,38 @@
+--- sonnet call, 43s, exit 0, prompt 11296 chars, stdout 9574 chars
+id"},
+{"name":"Quoted-Printable","aliases":["Quoted Printable","QP encoding"],"depth":"mid"},
+{"name":"UUencode","aliases":["uuencoding","UU encoding"],"depth":"mid"},
+{"name":"BinHex","aliases":["BinHex 4.0"],"depth":"deep"},
+{"name":"HZ","aliases":["HZ-GB-2312","HZ encoding"],"depth":"deep"},
+{"name":"yEnc","aliases":["Y-encoding"],"depth":"deep"}],
+"sources":[
+{"kind":"wiki","ref":"Category:Binary-to-text encoding formats","why":"transfer encodings"},
+{"kind":"github","ref":"python/cpython","path":"Lib/encodings","why":"punycode, uu_codec, quopri_codec, hz modules"}]},
+{"name":"Punched-card and telegraph codes","answers":[
+{"name":"Morse code","aliases":["International Morse code","Morse"],"depth":"npe"},
+{"name":"Hollerith code","aliases":["Hollerith card code","Hollerith"],"depth":"mid"},
+{"name":"IBM 029 card code","aliases":["IBM 029","029 keypunch code"],"depth":"deep"},
+{"name":"IBM 026 card code","aliases":["IBM 026","026 keypunch code"],"depth":"deep"},
+{"name":"Teletext character set","aliases":["Teletext charset","World System Teletext"],"depth":"deep"},
+{"name":"Chinese telegraph code","aliases":["Chinese Telegraph Code","Standard Telegraph Code"],"depth":"deep"},
+{"name":"Wabun code","aliases":["Japanese Morse code"],"depth":"deep"}],
+"sources":[
+{"kind":"wiki","ref":"Category:Character encoding","why":"includes historical card and telegraph codes"},
+{"kind":"url","ref":"https://en.wikipedia.org/wiki/Punched_card_input/output","why":"card code background"}]}
+]}
+stderr: usage: 6345 in, 7866 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py character-encoding  [0s, exit 0]
+character-encoding: 12 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 4s, exit 0, prompt 5019 chars, stdout 1001 chars
+[{"guess":"UCS-4","member":true,"name":"UCS-4","tier":"leak","why":"ISO 10646 4-byte encoding form, listed in the Unicode and ISO 10646 sub-kind."},{"guess":"Modified UTF-8","member":true,"name":"Modified UTF-8","tier":"race","why":"Java's variant of UTF-8 (null as C0 80, surrogate pairs encoded separately) with its own name, like CESU-8."},{"guess":"ITA1","member":true,"name":"ITA1","tier":"heisenbug","why":"International Telegraph Alphabet No. 1, an early telegraph code predating ITA2 (Baudot-Murray)."},{"guess":"Hollerith code","member":true,"name":"Hollerith code","tier":"race","why":"Punched-card character code, explicitly listed in the punched-card sub-kind."},{"guess":"IBM 029 card code","member":true,"name":"IBM 029 card code","tier":"heisenbug","why":"IBM 029 keypunch card code, listed in the punched-card sub-kind."},{"guess":"IBM 026 card code","member":true,"name":"IBM 026 card code","tier":"heisenbug","why":"IBM 026 keypunch card code, listed in the punched-card sub-kind."}]
+stderr: usage: 3563 in, 455 out
+--- sonnet call, 38s, exit 0, prompt 11333 chars, stdout 8954 chars
+id"},{"name":"Punycode","aliases":["IDNA punycode","xn--"],"depth":"mid"},{"name":"Quoted-Printable","aliases":["Quoted Printable","QP encoding"],"depth":"mid"},{"name":"UUencode","aliases":["uuencoding","Unix-to-Unix encoding"],"depth":"mid"},{"name":"BinHex","aliases":["BinHex 4.0","Binhex"],"depth":"deep"},{"name":"ISO 2022","aliases":["ISO/IEC 2022","ISO2022"],"depth":"deep"},{"name":"HZ","aliases":["HZ-GB-2312","HZ encoding"],"depth":"deep"},{"name":"ISO-2022-KR","aliases":["ISO 2022 KR"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:Binary-to-text encoding formats","why":"binary-to-text encodings"},{"kind":"local","ref":"src/cpython/Lib/encodings","why":"punycode, uu, utf_7, hz codecs"}]},{"name":"Punched-card and telegraph","answers":[{"name":"Morse code","aliases":["Morse","International Morse code"],"depth":"npe"},{"name":"Hollerith code","aliases":["Hollerith card code","Hollerith"],"depth":"mid"},{"name":"IBM 029 card code","aliases":["IBM 029","029 keypunch code"],"depth":"deep"},{"name":"IBM 026 card code","aliases":["IBM 026","026 keypunch code"],"depth":"deep"},{"name":"Baudot-Murray code","aliases":["Baudot Murray","Murray-Baudot"],"depth":"deep"},{"name":"EBCDIC card code","aliases":["Extended Hollerith","EBCDIC punched card code"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:Character encoding","why":"includes telegraph and card codes"},{"kind":"url","ref":"https://en.wikipedia.org/wiki/Punched_card","why":"card code coverage"}]}]}
+stderr: usage: 6362 in, 6645 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py character-encoding  [1s, exit 0]
+character-encoding: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 5s, exit 0, prompt 4970 chars, stdout 464 chars
+[{"guess": "Baudot-Murray code", "member": true, "name": "Baudot-Murray code", "tier": "heisenbug", "why": "Baudot-Murray is the teleprinter code that led to ITA2, and the scope spec lists it under punched-card and telegraph codes."}, {"guess": "EBCDIC card code", "member": false, "name": "EBCDIC card code", "tier": "", "why": "It is not an established standalone encoding name, since it is either plain EBCDIC or the IBM 026/029 card codes under other names."}]
+stderr: usage: 3533 in, 525 out

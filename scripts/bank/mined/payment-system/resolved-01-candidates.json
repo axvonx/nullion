@@ -1,0 +1,260 @@
+{
+ "payment-system": [
+  {
+   "name": "Merchantware",
+   "aliases": [
+    "merchant_ware"
+   ],
+   "judge": "heisenbug",
+   "why": "Payment gateway"
+  },
+  {
+   "name": "Optimal Payments",
+   "aliases": [
+    "optimal_payment"
+   ],
+   "judge": "heisenbug",
+   "why": "Payment processor"
+  },
+  {
+   "name": "Pac-Net Raven",
+   "aliases": [
+    "pac_net_raven"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure gateway, unsure"
+  },
+  {
+   "name": "Cashnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Campus payment gateway, unsure"
+  },
+  {
+   "name": "CashToCode",
+   "aliases": [
+    "cashtocode"
+   ],
+   "judge": "heisenbug",
+   "why": "Voucher payment method"
+  },
+  {
+   "name": "Blackhawk Network",
+   "aliases": [
+    "blackhawknetwork"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Gift card network, borderline"
+  },
+  {
+   "name": "Hyperswitch",
+   "aliases": [],
+   "judge": "race",
+   "why": "Open-source payment switch"
+  },
+  {
+   "name": "CashU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Prepaid online payment"
+  },
+  {
+   "name": "MoneyPass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ATM network"
+  },
+  {
+   "name": "Allpoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ATM network"
+  },
+  {
+   "name": "GreenZap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct e-payment system"
+  },
+  {
+   "name": "Hundi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Informal transfer instrument"
+  },
+  {
+   "name": "Interledger",
+   "aliases": [],
+   "judge": "race",
+   "why": "Open payment protocol"
+  },
+  {
+   "name": "InternetCash.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Prepaid internet payment"
+  },
+  {
+   "name": "LankaQR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "National QR payment scheme"
+  },
+  {
+   "name": "LevelUp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile payment platform"
+  },
+  {
+   "name": "Mir Pay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile wallet"
+  },
+  {
+   "name": "MobiKwik",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian wallet"
+  },
+  {
+   "name": "Nexi",
+   "aliases": [],
+   "judge": "race",
+   "why": "Payment processor"
+  },
+  {
+   "name": "NAVER Pay",
+   "aliases": [],
+   "judge": "race",
+   "why": "Korean wallet"
+  },
+  {
+   "name": "Ria Money Transfer",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Remittance company, borderline"
+  },
+  {
+   "name": "Samsung Wallet",
+   "aliases": [
+    "Samsung Pay"
+   ],
+   "judge": "npe",
+   "why": "Mobile wallet"
+  },
+  {
+   "name": "Sage Pay",
+   "aliases": [],
+   "judge": "race",
+   "why": "Payment gateway"
+  },
+  {
+   "name": "Speedpass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Fob payment system"
+  },
+  {
+   "name": "SWIFT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Interbank messaging network"
+  },
+  {
+   "name": "Touch 'n Go eWallet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Malaysian wallet"
+  },
+  {
+   "name": "Unistream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Remittance service, borderline"
+  },
+  {
+   "name": "Visa",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Card network"
+  },
+  {
+   "name": "Xoom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Remittance service, borderline"
+  },
+  {
+   "name": "Yape",
+   "aliases": [],
+   "judge": "race",
+   "why": "Peruvian mobile payments"
+  },
+  {
+   "name": "Zong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile payments provider"
+  },
+  {
+   "name": "Zolotaya Korona",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Russian payment system"
+  },
+  {
+   "name": "Magnetic secure transmission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile payment technology, borderline"
+  },
+  {
+   "name": "EZ-Link",
+   "aliases": [],
+   "judge": "race",
+   "why": "Singapore stored-value payments"
+  },
+  {
+   "name": "BancNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Philippine interbank network"
+  },
+  {
+   "name": "Bancontact",
+   "aliases": [],
+   "judge": "race",
+   "why": "Belgian debit scheme"
+  },
+  {
+   "name": "BillDesk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian payment gateway"
+  },
+  {
+   "name": "ALTO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Interbank network, unclear"
+  },
+  {
+   "name": "MNET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Interbank network, unclear"
+  }
+ ]
+}

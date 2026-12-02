@@ -1,0 +1,53 @@
+{
+ "map-software": [
+  {
+   "name": "osm2pgsql",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "osm2pgrouting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "osmcoastline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "osmctools",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Osmium",
+   "aliases": [
+    "osmium-tool",
+    "Libosmium"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Osmosis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  }
+ ],
+ "womm_candidates": [
+  "osm2pgsql",
+  "Osmosis",
+  "Osmium"
+ ],
+ "bitflip_candidates": [
+  "osmcoastline",
+  "osm2pgrouting",
+  "osmctools"
+ ]
+}

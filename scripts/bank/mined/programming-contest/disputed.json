@@ -1,0 +1,28 @@
+[
+ {
+  "name": "Core War",
+  "a": {
+   "name": "Core War",
+   "aliases": [
+    "Corewar"
+   ],
+   "judge": "leak",
+   "evidence": "Core War (Wikipedia Category:Programming contests (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Java 4K Game Programming Contest",
+  "a": null,
+  "b": {
+   "name": "Java 4K Game Programming Contest",
+   "aliases": [
+    "Java4K"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Java 4K Game Programming Contest (Wikipedia Category:Programming contests (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

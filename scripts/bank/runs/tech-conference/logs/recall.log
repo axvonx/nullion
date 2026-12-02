@@ -1,0 +1,81 @@
+--- sonnet call, 75s, exit 0, prompt 10806 chars, stdout 15940 chars
+],"depth":"mid"},
+{"name":"JavaOne","aliases":["Java One"],"depth":"mid"},
+{"name":"Microsoft PDC","aliases":["Professional Developers Conference","PDC"],"depth":"mid"},
+{"name":"LinuxWorld Expo","aliases":["LinuxWorld"],"depth":"mid"},
+{"name":"West Coast Computer Faire","aliases":["WCCF"],"depth":"deep"},
+{"name":"Fall Joint Computer Conference","aliases":["FJCC"],"depth":"deep"},
+{"name":"Spring Joint Computer Conference","aliases":["SJCC"],"depth":"deep"},
+{"name":"National Computer Conference","aliases":["NCC"],"depth":"deep"},
+{"name":"PC Expo","aliases":["PCExpo"],"depth":"deep"},
+{"name":"Microsoft MIX","aliases":["MIX conference"],"depth":"deep"},
+{"name":"Lotusphere","aliases":["Lotus Sphere"],"depth":"deep"},
+{"name":"Novell BrainShare","aliases":["BrainShare"],"depth":"deep"},
+{"name":"Seybold San Francisco","aliases":["Seybold Seminars","Seybold"],"depth":"deep"},
+{"name":"Gnomedex","aliases":["Gnomedex conference"],"depth":"deep"},
+{"name":"Hackers Conference","aliases":["Hacker's Conference"],"depth":"deep"},
+{"name":"Trenton Computer Festival","aliases":["TCF"],"depth":"deep"},
+{"name":"Web 2.0 Summit","aliases":["Web 2.0 Expo","Web 2.0 Conference"],"depth":"deep"},
+{"name":"Ubuntu Developer Summit","aliases":["UDS"],"depth":"deep"}],
+"sources":[
+{"kind":"wiki","ref":"Category:Computer-related trade shows","why":"includes defunct shows like COMDEX and Macworld"},
+{"kind":"wiki","ref":"Category:Computer conferences","why":"includes historical conferences"}]}
+]}
+stderr: usage: 5844 in, 12695 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py tech-conference  [0s, exit 0]
+tech-conference: 16 aliases, 6 new answers, 0 promoted from the Inbox
+
+--- haiku call, 8s, exit 0, prompt 5198 chars, stdout 3483 chars
+true,"name":"Nullcon","tier":"heisenbug","why":"Recurring Indian security conference held in Goa."},
+{"guess":"OffensiveCon","member":true,"name":"OffensiveCon","tier":"heisenbug","why":"Recurring Berlin conference on offensive security."},
+{"guess":"Troopers","member":true,"name":"TROOPERS","tier":"heisenbug","why":"Annual IT security conference in Heidelberg, Germany."},
+{"guess":"INFILTRATE","member":true,"name":"INFILTRATE","tier":"heisenbug","why":"Recurring offensive security conference held in Miami."},
+{"guess":"EuroPython","member":true,"name":"EuroPython","tier":"leak","why":"Listed annual European Python conference."},
+{"guess":"RustConf","member":true,"name":"RustConf","tier":"leak","why":"Official annual Rust community conference."},
+{"guess":"GopherCon","member":true,"name":"GopherCon","tier":"leak","why":"Main annual Go language conference."},
+{"guess":"JSConf","member":true,"name":"JSConf","tier":"leak","why":"Long-running JavaScript conference series."},
+{"guess":"Strange Loop","member":true,"name":"Strange Loop","tier":"heisenbug","why":"Defunct St. Louis developer conference (2009-2023)."},
+{"guess":"QCon","member":true,"name":"QCon","tier":"race","why":"InfoQ's recurring software developer conference series."},
+{"guess":"DjangoCon","member":true,"name":"DjangoCon","tier":"race","why":"Recurring Django web framework conference series."},
+{"guess":"RubyConf","member":true,"name":"RubyConf","tier":"race","why":"Long-running annual Ruby language conference."}]
+stderr: usage: 3453 in, 1457 out
+--- haiku call, 9s, exit 0, prompt 5310 chars, stdout 3465 chars
+,"name":"Red Hat Summit","tier":"leak","why":"Red Hat's annual open source vendor conference."},{"guess":"Meta Connect","member":true,"name":"Meta Connect","tier":"race","why":"Meta's annual AR/VR and AI developer conference (formerly Oculus Connect)."},{"guess":"OpenAI DevDay","member":true,"name":"OpenAI DevDay","tier":"race","why":"OpenAI's recurring annual developer event since 2023."},{"guess":"Snowflake Summit","member":true,"name":"Snowflake Summit","tier":"race","why":"Snowflake's annual user and vendor conference."},{"guess":"Data + AI Summit","member":true,"name":"Data + AI Summit","tier":"race","why":"Databricks' annual conference, formerly Spark Summit."},{"guess":"Dell Technologies World","member":true,"name":"Dell Technologies World","tier":"race","why":"Dell's annual vendor conference in Las Vegas."},{"guess":"HPE Discover","member":true,"name":"HPE Discover","tier":"race","why":"HPE's annual vendor conference."},{"guess":"GitHub Universe","member":true,"name":"GitHub Universe","tier":"race","why":"GitHub's annual developer conference."},{"guess":"Samsung Developer Conference","member":true,"name":"Samsung Developer Conference","tier":"heisenbug","why":"Samsung's annual developer event (SDC)."},{"guess":"Unite","member":true,"name":"Unite","tier":"heisenbug","why":"Unity's annual game developer conference series."},{"guess":"Snapdragon Summit","member":true,"name":"Snapdragon Summit","tier":"heisenbug","why":"Qualcomm's annual flagship mobile platform event."}]
+stderr: usage: 3500 in, 1503 out
+--- haiku call, 9s, exit 0, prompt 5354 chars, stdout 3633 chars
+tier":"heisenbug","why":"Long-running embedded systems conference series, ESC."},{"guess":"DevOpsDays","member":true,"name":"DevOpsDays","tier":"leak","why":"Community conference series named in the scope spec."},{"guess":"BarCamp","member":true,"name":"BarCamp","tier":"race","why":"Unconference series named in the scope spec."},{"guess":"MLH Hackathons","member":true,"name":"MLH Hackathons","tier":"heisenbug","why":"Major League Hacking event series, named in the scope spec."},{"guess":"Global Game Jam","member":false,"name":"Global Game Jam","tier":"","why":"A game-development jam/contest rather than a conference or trade show, though borderline."},{"guess":"Hack the North","member":true,"name":"Hack the North","tier":"heisenbug","why":"Annual named hackathon at University of Waterloo."},{"guess":"TreeHacks","member":true,"name":"TreeHacks","tier":"heisenbug","why":"Annual Stanford hackathon."},{"guess":"PennApps","member":true,"name":"PennApps","tier":"heisenbug","why":"Recurring University of Pennsylvania hackathon."},{"guess":"Hackaday Supercon","member":true,"name":"Hackaday Supercon","tier":"heisenbug","why":"Annual Hackaday hardware hacking conference."},{"guess":"OpenInfra Summit","member":true,"name":"OpenInfra Summit","tier":"heisenbug","why":"Successor to OpenStack Summit, run by the OpenInfra Foundation."},{"guess":"Vintage Computer Festival","member":true,"name":"Vintage Computer Festival","tier":"heisenbug","why":"Recurring retro-computing festival and expo."}]
+stderr: usage: 3512 in, 1552 out
+--- haiku call, 5s, exit 0, prompt 5127 chars, stdout 1681 chars
+{"guess": "Spring Joint Computer Conference", "member": true, "name": "Spring Joint Computer Conference", "tier": "heisenbug", "why": "AFIPS-sponsored defunct US computing conference series, 1950s-1970s."},
+{"guess": "National Computer Conference", "member": true, "name": "National Computer Conference", "tier": "heisenbug", "why": "AFIPS annual conference that succeeded the Joint Computer Conferences, 1973-1987."},
+{"guess": "PC Expo", "member": true, "name": "PC Expo", "tier": "heisenbug", "why": "Annual New York computer trade show, defunct, later folded into other shows."},
+{"guess": "Microsoft MIX", "member": true, "name": "MIX", "tier": "heisenbug", "why": "Microsoft's web developer and designer conference held in Las Vegas 2006-2011."},
+{"guess": "Gnomedex", "member": true, "name": "Gnomedex", "tier": "heisenbug", "why": "Chris Pirillo's annual tech and blogging conference, 2003-2011."},
+{"guess": "Hackers Conference", "member": true, "name": "Hackers Conference", "tier": "heisenbug", "why": "Annual invitation-only gathering of hackers started in 1984 by Stewart Brand and Kevin Kelly."},
+{"guess": "Trenton Computer Festival", "member": true, "name": "Trenton Computer Festival", "tier": "heisenbug", "why": "Long-running annual New Jersey computer festival held since 1975."},
+{"guess": "Ubuntu Developer Summit", "member": true, "name": "Ubuntu Developer Summit", "tier": "heisenbug", "why": "Canonical's recurring open-source developer event for planning Ubuntu releases."}]
+stderr: usage: 3372 in, 701 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py tech-conference  [0s, exit 0]
+tech-conference: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 2s, exit 0, prompt 4964 chars, stdout 437 chars
+[{"guess": "Global Game Jam", "member": false, "name": "Global Game Jam", "tier": "", "why": "It is a recurring game-development hackathon event, but it is a jam/competition rather than a conference or trade show, so unsure it fits."}, {"guess": "Microsoft MIX", "member": true, "name": "Microsoft MIX", "tier": "heisenbug", "why": "MIX was Microsoft's annual web developer and designer conference (2006-2011), a defunct vendor event."}]
+stderr: usage: 3300 in, 175 out
+--- haiku call, 35s, exit 0, prompt 10806 chars, stdout 8522 chars
+me": "Foo Camp", "aliases": ["FooCamp"], "depth": "deep"}, {"name": "WordCamp", "aliases": ["Word Camp"], "depth": "deep"}, {"name": "Linux Plumbers Conference", "aliases": ["LPC", "Plumbers"], "depth": "deep"}, {"name": "DebConf", "aliases": ["Debian Conference"], "depth": "deep"}], "sources": [{"kind": "wiki", "ref": "Category:Hacker conventions", "why": "community and hacker-run unconferences"}, {"kind": "wiki", "ref": "Category:Free-software conferences", "why": "community FOSS gatherings"}]}, {"name": "historical events", "answers": [{"name": "COMDEX", "aliases": ["Comdex Fall", "Computer Dealers' Exhibition"], "depth": "mid"}, {"name": "West Coast Computer Faire", "aliases": ["WCCF", "West Coast Computer Fair"], "depth": "mid"}, {"name": "Macworld Expo", "aliases": ["Macworld", "MacWorld Expo"], "depth": "mid"}, {"name": "Interop", "aliases": ["Interop ITX", "Interop Las Vegas"], "depth": "mid"}, {"name": "Fall Joint Computer Conference", "aliases": ["FJCC", "AFIPS Fall Joint Computer Conference"], "depth": "deep"}, {"name": "National Computer Conference", "aliases": ["NCC", "AFIPS NCC"], "depth": "deep"}, {"name": "Intel IDF", "aliases": ["Intel Developer Forum", "IDF"], "depth": "deep"}], "sources": [{"kind": "wiki", "ref": "Category:Computer-related trade shows", "why": "defunct computing expos and shows"}, {"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_computer_science_conferences", "why": "broad list of defunct and current computing conferences"}]}]}
+stderr: usage: 5865 in, 8700 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py tech-conference  [3s, exit 0]
+tech-conference: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 4s, exit 0, prompt 4968 chars, stdout 581 chars
+[{"guess": "ZeroNights", "member": true, "name": "ZeroNights", "tier": "race", "why": "ZeroNights is a recurring Russian security and hacker conference series running since 2008."}, {"guess": "Hardwear.io", "member": true, "name": "Hardwear.io", "tier": "race", "why": "Hardwear.io is a recurring hardware security conference series with editions in the USA, Netherlands and Taiwan."}, {"guess": "WordCamp", "member": true, "name": "WordCamp", "tier": "leak", "why": "WordCamp is a recurring, named community conference series for the WordPress software project, held worldwide."}]
+stderr: usage: 3326 in, 553 out
+--- sonnet call, 58s, exit 0, prompt 10806 chars, stdout 12455 chars
+why":"hackathon series"},{"kind":"wiki","ref":"Category:Hacker conventions","why":"camps and community cons"}]},{"name":"historical events","answers":[{"name":"COMDEX","aliases":["Comdex"],"depth":"mid"},{"name":"West Coast Computer Faire","aliases":["WCCF"],"depth":"deep"},{"name":"Macworld Expo","aliases":["Macworld","Macworld Conference"],"depth":"mid"},{"name":"Interop","aliases":["NetWorld+Interop","Interop Tokyo"],"depth":"deep"},{"name":"Fall Joint Computer Conference","aliases":["FJCC","AFIPS Fall Joint Computer Conference"],"depth":"deep"},{"name":"Spring Joint Computer Conference","aliases":["SJCC"],"depth":"deep"},{"name":"National Computer Conference","aliases":["NCC"],"depth":"deep"},{"name":"LinuxWorld Expo","aliases":["LinuxWorld"],"depth":"deep"},{"name":"Hackers Conference","aliases":["Hackers Conference 1984"],"depth":"deep"},{"name":"Web 2.0 Summit","aliases":["Web 2.0 Expo","Web 2.0 Conference"],"depth":"deep"},{"name":"Emerging Technology Conference","aliases":["O'Reilly ETech","ETech"],"depth":"deep"},{"name":"DEMO Conference","aliases":["DEMO","Demo Conference"],"depth":"deep"},{"name":"AppleFest","aliases":["Apple Fest"],"depth":"deep"},{"name":"DECUS Symposium","aliases":["DECUS"],"depth":"deep"},{"name":"MacHack","aliases":["Mac Hack"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:Computer-related trade shows","why":"includes defunct shows"},{"kind":"wiki","ref":"Category:Computer conferences","why":"includes historical conferences"}]}]}
+stderr: usage: 5844 in, 9428 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py tech-conference  [0s, exit 0]
+tech-conference: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 4s, exit 0, prompt 5074 chars, stdout 1210 chars
+[{"guess":"CppCon","member":true,"name":"CppCon","tier":"leak","why":"Annual flagship C++ developer conference held since 2014."},{"guess":"Storage Developer Conference","member":true,"name":"Storage Developer Conference","tier":"heisenbug","why":"SNIA's annual SDC is a recurring named storage developer conference."},{"guess":"Major League Hacking","member":false,"name":"Major League Hacking","tier":"","why":"MLH is an organization that runs hackathons, not an event series itself."},{"guess":"Global Game Jam","member":false,"name":"Global Game Jam","tier":"","why":"It is a recurring game-development jam, a competition-style event rather than a conference or trade show."},{"guess":"Emerging Technology Conference","member":false,"name":"Emerging Technology Conference","tier":"","why":"Name is generic and I can't confirm a specific recurring series by that name."},{"guess":"AppleFest","member":true,"name":"AppleFest","tier":"heisenbug","why":"Defunct Mac/Apple II user expo series run by Mac Publishing in the 1980s-90s."},{"guess":"DECUS Symposium","member":true,"name":"DECUS Symposium","tier":"heisenbug","why":"Recurring symposium of the Digital Equipment Computer Users Society, now defunct."}]
+stderr: usage: 3345 in, 476 out

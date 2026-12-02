@@ -1,0 +1,1093 @@
+[
+ {
+  "name": "Google Maps",
+  "aliases": [
+   "GMaps",
+   "Google Map"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "common"
+ },
+ {
+  "name": "Waze",
+  "aliases": [
+   "Waze Auto"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "common"
+ },
+ {
+  "name": "Apple Maps",
+  "aliases": [
+   "Apple Map"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "common"
+ },
+ {
+  "name": "Bing Maps",
+  "aliases": [
+   "Microsoft Bing Maps",
+   "Virtual Earth"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "common"
+ },
+ {
+  "name": "MapQuest",
+  "aliases": [
+   "Map Quest"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "common"
+ },
+ {
+  "name": "TomTom",
+  "aliases": [
+   "TomTom GO"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "common"
+ },
+ {
+  "name": "Garmin",
+  "aliases": [
+   "Garmin Navigator"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "mid"
+ },
+ {
+  "name": "OsmAnd",
+  "aliases": [
+   "OSM Automated Navigation Directions"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Organic Maps",
+  "aliases": [
+   "OrganicMaps"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "mid"
+ },
+ {
+  "name": "HERE WeGo",
+  "aliases": [
+   "Here Maps",
+   "Nokia Maps",
+   "Ovi Maps"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Citymapper",
+  "aliases": [
+   "City Mapper"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Maps.me",
+  "aliases": [
+   "MapsMe",
+   "Maps me"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Sygic",
+  "aliases": [
+   "Sygic GPS Navigation"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Yandex Maps",
+  "aliases": [
+   "Yandex Navigator",
+   "Yandex Karty"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Baidu Maps",
+  "aliases": [
+   "Baidu Map"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "mid"
+ },
+ {
+  "name": "CoPilot",
+  "aliases": [
+   "CoPilot GPS",
+   "ALK CoPilot"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Magic Earth",
+  "aliases": [
+   "MagicEarth"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Navit",
+  "aliases": [
+   "Navit navigation"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Mapy.cz",
+  "aliases": [
+   "Mapy cz",
+   "Mapy.com"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Microsoft Streets & Trips",
+  "aliases": [
+   "Streets and Trips",
+   "Microsoft Streets and Trips"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "deep"
+ },
+ {
+  "name": "CoMaps",
+  "aliases": [
+   "Co Maps"
+  ],
+  "sub_kind": "consumer map and navigation apps",
+  "depth": "deep"
+ },
+ {
+  "name": "QGIS",
+  "aliases": [
+   "Quantum GIS",
+   "Q GIS"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "common"
+ },
+ {
+  "name": "ArcGIS",
+  "aliases": [
+   "Arc GIS",
+   "Esri ArcGIS"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "common"
+ },
+ {
+  "name": "ArcGIS Pro",
+  "aliases": [
+   "ArcGIS Pro Esri",
+   "ArcPro"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "common"
+ },
+ {
+  "name": "ArcMap",
+  "aliases": [
+   "ArcGIS Desktop",
+   "Arc Map",
+   "ArcView"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "mid"
+ },
+ {
+  "name": "GRASS GIS",
+  "aliases": [
+   "GRASS",
+   "Geographic Resources Analysis Support System"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "mid"
+ },
+ {
+  "name": "MapInfo Pro",
+  "aliases": [
+   "MapInfo",
+   "MapInfo Professional"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "mid"
+ },
+ {
+  "name": "Global Mapper",
+  "aliases": [
+   "GlobalMapper"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "mid"
+ },
+ {
+  "name": "gvSIG",
+  "aliases": [
+   "gvSIG Desktop"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "deep"
+ },
+ {
+  "name": "uDig",
+  "aliases": [
+   "User-friendly Desktop Internet GIS"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "deep"
+ },
+ {
+  "name": "SAGA GIS",
+  "aliases": [
+   "SAGA",
+   "System for Automated Geoscientific Analyses"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "deep"
+ },
+ {
+  "name": "Manifold",
+  "aliases": [
+   "Manifold GIS",
+   "Manifold System"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "deep"
+ },
+ {
+  "name": "Arc/INFO",
+  "aliases": [
+   "ARC/INFO",
+   "ArcInfo",
+   "Arc Info"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "deep"
+ },
+ {
+  "name": "SYMAP",
+  "aliases": [
+   "Synagraphic Mapping System"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "deep"
+ },
+ {
+  "name": "Intergraph MGE",
+  "aliases": [
+   "Modular GIS Environment",
+   "MGE"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "deep"
+ },
+ {
+  "name": "MOSS",
+  "aliases": [
+   "Map Overlay and Statistical System"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenJUMP",
+  "aliases": [
+   "Open JUMP",
+   "JUMP GIS"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "deep"
+ },
+ {
+  "name": "Whitebox GAT",
+  "aliases": [
+   "Whitebox Geospatial Analysis Tools",
+   "Whitebox"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "deep"
+ },
+ {
+  "name": "TerrSet",
+  "aliases": [
+   "IDRISI",
+   "Idrisi GIS"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "deep"
+ },
+ {
+  "name": "Maptitude",
+  "aliases": [
+   "Caliper Maptitude"
+  ],
+  "sub_kind": "desktop GIS",
+  "depth": "deep"
+ },
+ {
+  "name": "GeoServer",
+  "aliases": [
+   "Geo Server"
+  ],
+  "sub_kind": "web mapping and GIS servers",
+  "depth": "common"
+ },
+ {
+  "name": "Mapbox",
+  "aliases": [
+   "Map box"
+  ],
+  "sub_kind": "web mapping and GIS servers",
+  "depth": "common"
+ },
+ {
+  "name": "MapServer",
+  "aliases": [
+   "UMN MapServer",
+   "Map Server"
+  ],
+  "sub_kind": "web mapping and GIS servers",
+  "depth": "mid"
+ },
+ {
+  "name": "ArcGIS Online",
+  "aliases": [
+   "AGOL",
+   "Arc GIS Online"
+  ],
+  "sub_kind": "web mapping and GIS servers",
+  "depth": "mid"
+ },
+ {
+  "name": "CARTO",
+  "aliases": [
+   "CartoDB",
+   "Carto DB"
+  ],
+  "sub_kind": "web mapping and GIS servers",
+  "depth": "mid"
+ },
+ {
+  "name": "Kepler.gl",
+  "aliases": [
+   "Kepler gl",
+   "Keplergl"
+  ],
+  "sub_kind": "web mapping and GIS servers",
+  "depth": "mid"
+ },
+ {
+  "name": "MapProxy",
+  "aliases": [
+   "Map Proxy"
+  ],
+  "sub_kind": "web mapping and GIS servers",
+  "depth": "deep"
+ },
+ {
+  "name": "GeoNode",
+  "aliases": [
+   "Geo Node"
+  ],
+  "sub_kind": "web mapping and GIS servers",
+  "depth": "deep"
+ },
+ {
+  "name": "Mapbender",
+  "aliases": [
+   "Map bender"
+  ],
+  "sub_kind": "web mapping and GIS servers",
+  "depth": "deep"
+ },
+ {
+  "name": "TileServer GL",
+  "aliases": [
+   "TileServer",
+   "tileserver-gl"
+  ],
+  "sub_kind": "web mapping and GIS servers",
+  "depth": "deep"
+ },
+ {
+  "name": "QGIS Server",
+  "aliases": [
+   "QGIS Web Server"
+  ],
+  "sub_kind": "web mapping and GIS servers",
+  "depth": "deep"
+ },
+ {
+  "name": "ArcGIS Server",
+  "aliases": [
+   "ArcIMS",
+   "ArcGIS Enterprise"
+  ],
+  "sub_kind": "web mapping and GIS servers",
+  "depth": "deep"
+ },
+ {
+  "name": "PostGIS",
+  "aliases": [
+   "Post GIS"
+  ],
+  "sub_kind": "spatial databases and engines",
+  "depth": "common"
+ },
+ {
+  "name": "SpatiaLite",
+  "aliases": [
+   "Spatialite",
+   "Spatia Lite"
+  ],
+  "sub_kind": "spatial databases and engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Oracle Spatial",
+  "aliases": [
+   "Oracle Spatial and Graph",
+   "Oracle Locator"
+  ],
+  "sub_kind": "spatial databases and engines",
+  "depth": "mid"
+ },
+ {
+  "name": "H3",
+  "aliases": [
+   "Uber H3",
+   "H3 hexagonal index"
+  ],
+  "sub_kind": "spatial databases and engines",
+  "depth": "mid"
+ },
+ {
+  "name": "S2 Geometry",
+  "aliases": [
+   "S2",
+   "Google S2",
+   "S2 library"
+  ],
+  "sub_kind": "spatial databases and engines",
+  "depth": "mid"
+ },
+ {
+  "name": "GeoMesa",
+  "aliases": [
+   "Geo Mesa"
+  ],
+  "sub_kind": "spatial databases and engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Tile38",
+  "aliases": [
+   "Tile 38"
+  ],
+  "sub_kind": "spatial databases and engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Geohash",
+  "aliases": [
+   "Geo hash",
+   "GeoHash"
+  ],
+  "sub_kind": "spatial databases and engines",
+  "depth": "deep"
+ },
+ {
+  "name": "GeoWave",
+  "aliases": [
+   "Geo Wave"
+  ],
+  "sub_kind": "spatial databases and engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Apache Sedona",
+  "aliases": [
+   "Sedona",
+   "GeoSpark"
+  ],
+  "sub_kind": "spatial databases and engines",
+  "depth": "deep"
+ },
+ {
+  "name": "pgRouting",
+  "aliases": [
+   "pg Routing"
+  ],
+  "sub_kind": "spatial databases and engines",
+  "depth": "deep"
+ },
+ {
+  "name": "GDAL",
+  "aliases": [
+   "GDAL/OGR",
+   "OGR",
+   "Geospatial Data Abstraction Library"
+  ],
+  "sub_kind": "geodata libraries and toolkits",
+  "depth": "common"
+ },
+ {
+  "name": "GEOS",
+  "aliases": [
+   "Geometry Engine Open Source"
+  ],
+  "sub_kind": "geodata libraries and toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "PROJ",
+  "aliases": [
+   "PROJ.4",
+   "Proj4",
+   "PROJ4"
+  ],
+  "sub_kind": "geodata libraries and toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "Shapely",
+  "aliases": [
+   "Shapely Python"
+  ],
+  "sub_kind": "geodata libraries and toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "GeoPandas",
+  "aliases": [
+   "Geo Pandas",
+   "geopandas"
+  ],
+  "sub_kind": "geodata libraries and toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "Turf.js",
+  "aliases": [
+   "Turf",
+   "TurfJS"
+  ],
+  "sub_kind": "geodata libraries and toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "JTS",
+  "aliases": [
+   "JTS Topology Suite",
+   "Java Topology Suite"
+  ],
+  "sub_kind": "geodata libraries and toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "GeoTools",
+  "aliases": [
+   "Geo Tools"
+  ],
+  "sub_kind": "geodata libraries and toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Fiona",
+  "aliases": [
+   "Fiona Python"
+  ],
+  "sub_kind": "geodata libraries and toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Rasterio",
+  "aliases": [
+   "Raster io"
+  ],
+  "sub_kind": "geodata libraries and toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "pyproj",
+  "aliases": [
+   "Py proj"
+  ],
+  "sub_kind": "geodata libraries and toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Cartopy",
+  "aliases": [
+   "Carto py"
+  ],
+  "sub_kind": "geodata libraries and toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "GeoTrellis",
+  "aliases": [
+   "Geo Trellis"
+  ],
+  "sub_kind": "geodata libraries and toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Leaflet",
+  "aliases": [
+   "Leaflet.js",
+   "LeafletJS"
+  ],
+  "sub_kind": "web map client libraries",
+  "depth": "common"
+ },
+ {
+  "name": "OpenLayers",
+  "aliases": [
+   "Open Layers",
+   "OL"
+  ],
+  "sub_kind": "web map client libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "MapLibre GL",
+  "aliases": [
+   "MapLibre",
+   "MapLibre GL JS",
+   "Maplibre"
+  ],
+  "sub_kind": "web map client libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Cesium",
+  "aliases": [
+   "CesiumJS",
+   "Cesium JS"
+  ],
+  "sub_kind": "web map client libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "deck.gl",
+  "aliases": [
+   "deckgl",
+   "deck gl"
+  ],
+  "sub_kind": "web map client libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Mapbox GL JS",
+  "aliases": [
+   "Mapbox GL",
+   "Mapbox GL JavaScript"
+  ],
+  "sub_kind": "web map client libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Folium",
+  "aliases": [
+   "Folium Python"
+  ],
+  "sub_kind": "web map client libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Tangram",
+  "aliases": [
+   "Tangram JS",
+   "Tangram ES"
+  ],
+  "sub_kind": "web map client libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Mapnik",
+  "aliases": [
+   "Mapnik renderer"
+  ],
+  "sub_kind": "tile and rendering tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Tippecanoe",
+  "aliases": [
+   "Tippecanoe tiles"
+  ],
+  "sub_kind": "tile and rendering tools",
+  "depth": "deep"
+ },
+ {
+  "name": "TileMill",
+  "aliases": [
+   "Tile Mill"
+  ],
+  "sub_kind": "tile and rendering tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Maperitive",
+  "aliases": [
+   "Mape ritive"
+  ],
+  "sub_kind": "tile and rendering tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Tilemaker",
+  "aliases": [
+   "Tile maker"
+  ],
+  "sub_kind": "tile and rendering tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Tegola",
+  "aliases": [
+   "Tegola tiles"
+  ],
+  "sub_kind": "tile and rendering tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Martin",
+  "aliases": [
+   "Martin tile server",
+   "maplibre martin"
+  ],
+  "sub_kind": "tile and rendering tools",
+  "depth": "deep"
+ },
+ {
+  "name": "osm2pgsql",
+  "aliases": [
+   "osm 2 pgsql",
+   "osm2psql"
+  ],
+  "sub_kind": "tile and rendering tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Osmosis",
+  "aliases": [
+   "OSM Osmosis"
+  ],
+  "sub_kind": "tile and rendering tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Kosmtik",
+  "aliases": [
+   "Kosmtik editor"
+  ],
+  "sub_kind": "tile and rendering tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Mapsforge",
+  "aliases": [
+   "Maps forge"
+  ],
+  "sub_kind": "tile and rendering tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Earth",
+  "aliases": [
+   "Google Earth Pro",
+   "Keyhole EarthViewer"
+  ],
+  "sub_kind": "virtual globes and earth viewers",
+  "depth": "common"
+ },
+ {
+  "name": "NASA World Wind",
+  "aliases": [
+   "World Wind",
+   "WorldWind",
+   "NASA WorldWind"
+  ],
+  "sub_kind": "virtual globes and earth viewers",
+  "depth": "mid"
+ },
+ {
+  "name": "Marble",
+  "aliases": [
+   "KDE Marble",
+   "Marble Virtual Globe"
+  ],
+  "sub_kind": "virtual globes and earth viewers",
+  "depth": "deep"
+ },
+ {
+  "name": "ArcGIS Earth",
+  "aliases": [
+   "Arc GIS Earth"
+  ],
+  "sub_kind": "virtual globes and earth viewers",
+  "depth": "deep"
+ },
+ {
+  "name": "ArcGlobe",
+  "aliases": [
+   "Arc Globe",
+   "ArcGIS ArcGlobe"
+  ],
+  "sub_kind": "virtual globes and earth viewers",
+  "depth": "deep"
+ },
+ {
+  "name": "Bing Maps 3D",
+  "aliases": [
+   "Virtual Earth 3D"
+  ],
+  "sub_kind": "virtual globes and earth viewers",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenStreetMap",
+  "aliases": [
+   "OSM",
+   "Open Street Map"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Natural Earth",
+  "aliases": [
+   "NaturalEarth"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "JOSM",
+  "aliases": [
+   "Java OpenStreetMap Editor"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Nominatim",
+  "aliases": [
+   "OSM Nominatim"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "OSRM",
+  "aliases": [
+   "Open Source Routing Machine"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Mapillary",
+  "aliases": [
+   "Mapillary street view"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Valhalla",
+  "aliases": [
+   "Valhalla routing"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "GraphHopper",
+  "aliases": [
+   "Graph Hopper"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Pelias",
+  "aliases": [
+   "Pelias geocoder"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenTripPlanner",
+  "aliases": [
+   "Open Trip Planner",
+   "OTP"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Overture Maps",
+  "aliases": [
+   "Overture Maps Foundation",
+   "Overture"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "iD editor",
+  "aliases": [
+   "iD",
+   "iD OSM editor"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenHistoricalMap",
+  "aliases": [
+   "Open Historical Map",
+   "OHM"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Wikimapia",
+  "aliases": [
+   "Wiki Mapia"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "StreetComplete",
+  "aliases": [
+   "Street Complete"
+  ],
+  "sub_kind": "data projects and map platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "ENVI",
+  "aliases": [
+   "ENVI software",
+   "Environment for Visualizing Images"
+  ],
+  "sub_kind": "remote sensing and field tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Earth Engine",
+  "aliases": [
+   "GEE",
+   "Earth Engine"
+  ],
+  "sub_kind": "remote sensing and field tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Garmin BaseCamp",
+  "aliases": [
+   "BaseCamp",
+   "Base Camp"
+  ],
+  "sub_kind": "remote sensing and field tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Gaia GPS",
+  "aliases": [
+   "GaiaGPS",
+   "Gaia"
+  ],
+  "sub_kind": "remote sensing and field tools",
+  "depth": "mid"
+ },
+ {
+  "name": "SNAP",
+  "aliases": [
+   "Sentinel Application Platform",
+   "ESA SNAP"
+  ],
+  "sub_kind": "remote sensing and field tools",
+  "depth": "deep"
+ },
+ {
+  "name": "QField",
+  "aliases": [
+   "Q Field",
+   "QFieldCloud"
+  ],
+  "sub_kind": "remote sensing and field tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Avenza Maps",
+  "aliases": [
+   "Avenza",
+   "Geographic Imager"
+  ],
+  "sub_kind": "remote sensing and field tools",
+  "depth": "deep"
+ },
+ {
+  "name": "ERDAS Imagine",
+  "aliases": [
+   "ERDAS",
+   "Erdas Imagine"
+  ],
+  "sub_kind": "remote sensing and field tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Orfeo ToolBox",
+  "aliases": [
+   "OTB",
+   "Orfeo Tool Box"
+  ],
+  "sub_kind": "remote sensing and field tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Survey123",
+  "aliases": [
+   "ArcGIS Survey123",
+   "Survey 123"
+  ],
+  "sub_kind": "remote sensing and field tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Locus Map",
+  "aliases": [
+   "Locus GIS",
+   "LocusMap"
+  ],
+  "sub_kind": "remote sensing and field tools",
+  "depth": "deep"
+ }
+]

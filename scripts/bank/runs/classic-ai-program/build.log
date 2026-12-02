@@ -1,0 +1,95 @@
+
+== pipeline classic-ai-program: scripts/bank/pipeline.py classic-ai-program
+[classic-ai-program] plan: running...
+[classic-ai-program] plan: done in 19s
+[classic-ai-program] harvest: running...
+[classic-ai-program] harvest: done in 0s
+[classic-ai-program] filter: running...
+  classic-ai-program: batch-00.a: 150 kept
+  classic-ai-program: batch-00.b: 160 kept
+[classic-ai-program] filter: done in 57s
+[classic-ai-program] compare: running...
+[classic-ai-program] compare: done in 0s
+[classic-ai-program] escalate: running...
+[classic-ai-program] escalate: done in 28s
+[classic-ai-program] merge: running...
+[classic-ai-program] merge: done in 17s
+[classic-ai-program] aliases: running...
+[classic-ai-program] aliases: done in 65s
+[classic-ai-program] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: head 49/64 common and mid probe answers playable (77%); all depths 77/133 (58%); 0 Inbox-only, 56 added to the Inbox; misses: GNU Chess, Rybka, Crafty, GNU Go, Maven, Hydra, Belle, Kaissa, MoGo, Cray Blitz, Deep Junior, Elbot ... (design/recall/classic-ai-program-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! classic-ai-program: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox classic-ai-program: scripts/bank/promote-inbox.py classic-ai-program
+classic-ai-program: 9 promoted
+  stays (no source names it): - GNU Chess (suggested: leak)
+  stays (no source names it): - Rybka (suggested: leak)
+  stays (no source names it): - Crafty (suggested: race)
+  stays (no source names it): - GNU Go (suggested: race)
+  stays (no source names it): - Maven (suggested: race)
+  stays (no source names it): - Hydra (suggested: race)
+  stays (no source names it): - Belle (suggested: race)
+  stays (no source names it): - Kaissa (suggested: race)
+  stays (no source names it): - MoGo (suggested: heisenbug)
+  stays (no source names it): - Cray Blitz (suggested: race)
+  stays (no source names it): - Deep Junior (suggested: race)
+  stays (no source names it): - Elbot (suggested: race)
+  stays (no source names it): - PROSPECTOR (suggested: race)
+  stays (no source names it): - EMYCIN (suggested: race)
+  stays (no source names it): - PUFF (suggested: heisenbug)
+  stays (no source names it): - MOLGEN (suggested: heisenbug)
+  stays (no source names it): - Drools (suggested: heisenbug)
+  stays (no source names it): - Z3 (suggested: heisenbug)
+  stays (no source names it): - EURISKO (suggested: leak)
+  stays (no source names it): - Vampire (suggested: race)
+  stays (no source names it): - Nqthm (suggested: heisenbug)
+  stays (no source names it): - Automated Mathematician (suggested: race)
+  stays (no source names it): - ROS (suggested: heisenbug)
+  stays (no source names it): - Stanley (suggested: leak)
+  stays (no source names it): - Remote Agent (suggested: race)
+  stays (no source names it): - SHOP (suggested: heisenbug)
+  stays (no source names it): - Graphplan (suggested: race)
+  stays (no source names it): - FF (suggested: heisenbug)
+  stays (no source names it): - CLARAty (suggested: heisenbug)
+  stays (no source names it): - Fast Downward (suggested: heisenbug)
+  stays (no source names it): - ABSTRIPS (suggested: heisenbug)
+  stays (no source names it): - NOAH (suggested: heisenbug)
+  stays (no source names it): - HSP (suggested: heisenbug)
+  stays (no source names it): - Player/Stage (suggested: heisenbug)
+  stays (no source names it): - OpenCog (suggested: heisenbug)
+  stays (no source names it): - EPIC (suggested: heisenbug)
+  stays (no source names it): - NARS (suggested: heisenbug)
+  stays (no source names it): - ID3 (suggested: leak)
+  stays (no source names it): - C4.5 (suggested: leak)
+  stays (no source names it): - SVMlight (suggested: race)
+  stays (no source names it): - ALVINN (suggested: race)
+  stays (no source names it): - SpamAssassin (suggested: leak)
+  stays (no source names it): - WolframAlpha (suggested: leak)
+  stays (no source names it): - SYSTRAN (suggested: race)
+  stays (no source names it): - Babel Fish (suggested: leak)
+  stays (no source names it): - Harpy (suggested: race)
+  stays (no source names it): - Moses (suggested: race)
+  stays (no source names it): - Apertium (suggested: heisenbug)
+  stays (no source names it): - Stanford Parser (suggested: race)
+  stays (no source names it): - OPS5 (suggested: leak)
+  stays (no source names it): - KEE (suggested: race)
+  stays (no source names it): - Interlisp (suggested: race)
+  stays (no source names it): - POP-2 (suggested: heisenbug)
+  stays (no source names it): - KL-ONE (suggested: heisenbug)
+  stays (no source names it): - CONNIVER (suggested: heisenbug)
+  stays (a disambiguated title whose bare name is taken: name it by hand): - ART (Automated Reasoning Tool) | ART (suggested: heisenbug)
+  new answers need the names stages (links, search): Advice taker, Fril, KL1, Lernmatrix, Parlog, Waffles, XSB, YAP, mlpy
+9 lines promoted
+
+== pipeline classic-ai-program (from recall): scripts/bank/pipeline.py classic-ai-program --from recall
+[classic-ai-program] plan: done (skipped)
+[classic-ai-program] harvest: done (skipped)
+[classic-ai-program] filter: done (skipped)
+[classic-ai-program] compare: done (skipped)
+[classic-ai-program] escalate: done (skipped)
+[classic-ai-program] merge: done (skipped)
+[classic-ai-program] aliases: done (skipped)
+[classic-ai-program] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: head 49/64 common and mid probe answers playable (77%); all depths 77/133 (58%); 56 Inbox-only, 0 added to the Inbox; misses: GNU Chess, Rybka, Crafty, GNU Go, Maven, Hydra, Belle, Kaissa, MoGo, Cray Blitz, Deep Junior, Elbot ... (design/recall/classic-ai-program-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

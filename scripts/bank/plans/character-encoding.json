@@ -1,0 +1,142 @@
+{
+ "listings": [
+  {
+   "repo": "python/cpython",
+   "path": "Lib/encodings",
+   "type": "file",
+   "exclude": "^(__init__|aliases|idna|undefined|rot_13|bz2_codec|zlib_codec|hex_codec)$"
+  },
+  {
+   "repo": "bminor/glibc",
+   "path": "iconvdata",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "fs/nls",
+   "type": "file"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "make/data/charsetmapping",
+   "type": "file"
+  },
+  {
+   "repo": "postgres/postgres",
+   "path": "src/backend/utils/mb/conversion_procs",
+   "type": "dir"
+  },
+  {
+   "repo": "unicode-org/icu",
+   "path": "icu4c/source/data/mappings",
+   "type": "file"
+  },
+  {
+   "repo": "dankogai/p5-encode",
+   "path": "ucm",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "encoding",
+  "charset",
+  "character set",
+  "code page",
+  "codepage"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/cpython",
+  "src/freebsd",
+  "src/openjdk",
+  "src/postgres",
+  "src/win32",
+  "src/windows-driver-docs",
+  "src/illumos-gate"
+ ],
+ "wiki": [
+  "Category:Character encoding",
+  "Category:Chinese character encodings",
+  "Category:Classic Mac OS character encodings",
+  "Category:Encodings",
+  "Category:Encodings of Japanese"
+ ],
+ "context": [
+  "character encoding",
+  "character set",
+  "charset",
+  "code page",
+  "encoding"
+ ],
+ "covers": {
+  "Unicode and ISO 10646 forms": [
+   "python/cpython/Lib/encodings",
+   "bminor/glibc/iconvdata",
+   "unicode-org/icu/icu4c/source/data/mappings",
+   "Category:Character encoding",
+   "Category:Encodings",
+   "src/openjdk"
+  ],
+  "early and 7-bit codes": [
+   "Category:Character encoding",
+   "Category:Encodings",
+   "python/cpython/Lib/encodings",
+   "bminor/glibc/iconvdata",
+   "kernel"
+  ],
+  "ISO 8859 and other 8-bit standards": [
+   "python/cpython/Lib/encodings",
+   "bminor/glibc/iconvdata",
+   "torvalds/linux/fs/nls",
+   "unicode-org/icu/icu4c/source/data/mappings",
+   "dankogai/p5-encode/ucm",
+   "openjdk/jdk/make/data/charsetmapping"
+  ],
+  "Windows code pages": [
+   "python/cpython/Lib/encodings",
+   "torvalds/linux/fs/nls",
+   "bminor/glibc/iconvdata",
+   "src/win32",
+   "src/windows-driver-docs",
+   "openjdk/jdk/make/data/charsetmapping"
+  ],
+  "IBM and EBCDIC": [
+   "python/cpython/Lib/encodings",
+   "bminor/glibc/iconvdata",
+   "unicode-org/icu/icu4c/source/data/mappings",
+   "openjdk/jdk/make/data/charsetmapping",
+   "dankogai/p5-encode/ucm",
+   "torvalds/linux/fs/nls"
+  ],
+  "vendor and platform sets": [
+   "Category:Classic Mac OS character encodings",
+   "python/cpython/Lib/encodings",
+   "bminor/glibc/iconvdata",
+   "torvalds/linux/fs/nls",
+   "dankogai/p5-encode/ucm",
+   "Category:Encodings"
+  ],
+  "CJK encodings": [
+   "Category:Chinese character encodings",
+   "Category:Encodings of Japanese",
+   "python/cpython/Lib/encodings",
+   "postgres/postgres/src/backend/utils/mb/conversion_procs",
+   "bminor/glibc/iconvdata",
+   "unicode-org/icu/icu4c/source/data/mappings"
+  ],
+  "transfer and legacy-compat encodings": [
+   "python/cpython/Lib/encodings",
+   "Category:Character encoding",
+   "Category:Encodings",
+   "bminor/glibc/iconvdata",
+   "src/cpython"
+  ],
+  "punched-card and telegraph": [
+   "Category:Character encoding",
+   "Category:Encodings",
+   "src/freebsd",
+   "kernel"
+  ]
+ }
+}

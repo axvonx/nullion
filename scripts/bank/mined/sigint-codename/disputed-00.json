@@ -1,0 +1,41 @@
+[
+ {
+  "name": "ECHELON",
+  "a": {
+   "name": "ECHELON",
+   "aliases": [
+    "Echelon"
+   ],
+   "judge": "npe",
+   "evidence": "ECHELON (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Perfect Citizen",
+  "a": null,
+  "b": {
+   "name": "Perfect Citizen",
+   "aliases": [
+    "PERFECT CITIZEN"
+   ],
+   "judge": "race",
+   "evidence": "Perfect Citizen (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nitro Zeus",
+  "a": null,
+  "b": {
+   "name": "Nitro Zeus",
+   "aliases": [
+    "NITRO ZEUS"
+   ],
+   "judge": "race",
+   "evidence": "Nitro Zeus (Wikipedia Category:Computer security exploits (article titles))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

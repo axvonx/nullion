@@ -1,0 +1,279 @@
+{
+ "payment-system": [
+  {
+   "name": "Mastercard",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "major card network"
+  },
+  {
+   "name": "Commerce Hub",
+   "aliases": [
+    "fiservcommercehub"
+   ],
+   "judge": "race",
+   "why": "Fiserv payment platform"
+  },
+  {
+   "name": "ACI Worldwide",
+   "aliases": [
+    "aci"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "company; payments platform vendor"
+  },
+  {
+   "name": "Barclaycard",
+   "aliases": [
+    "barclaycard smartpay"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "bank's payment product/gateway"
+  },
+  {
+   "name": "Fiuu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Malaysian payment gateway"
+  },
+  {
+   "name": "ECOMMPAY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment processor/gateway"
+  },
+  {
+   "name": "IATA Pay",
+   "aliases": [
+    "iatapay"
+   ],
+   "judge": "heisenbug",
+   "why": "airline payment scheme"
+  },
+  {
+   "name": "PayJustNow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BNPL payment platform"
+  },
+  {
+   "name": "Webpay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Transbank payment gateway"
+  },
+  {
+   "name": "Be2bill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French payment gateway"
+  },
+  {
+   "name": "Creditcall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "Barclays ePDQ",
+   "aliases": [
+    "epdq",
+    "barclays epdq extra plus"
+   ],
+   "judge": "heisenbug",
+   "why": "bank's named gateway product"
+  },
+  {
+   "name": "Payment Express",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "MONEI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "Archipel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "unsure payment processor"
+  },
+  {
+   "name": "Authipay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Fiserv payment gateway"
+  },
+  {
+   "name": "FacilitaPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment platform"
+  },
+  {
+   "name": "Alelo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Brazilian voucher card scheme"
+  },
+  {
+   "name": "Allied Wallet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment processor/wallet"
+  },
+  {
+   "name": "Balanced",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Balanced Payments platform"
+  },
+  {
+   "name": "Banwire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mexican payment gateway"
+  },
+  {
+   "name": "Cenpos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "Citrus Pay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian payment gateway"
+  },
+  {
+   "name": "Litle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Litle & Co processor"
+  },
+  {
+   "name": "MaxiPago",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Latin American gateway"
+  },
+  {
+   "name": "Pago Fácil",
+   "aliases": [
+    "pago facil"
+   ],
+   "judge": "heisenbug",
+   "why": "Argentine payment gateway"
+  },
+  {
+   "name": "PayConex",
+   "aliases": [
+    "pay conex"
+   ],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "PayGate",
+   "aliases": [
+    "pay gate xml"
+   ],
+   "judge": "heisenbug",
+   "why": "South African gateway"
+  },
+  {
+   "name": "Paymentez",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "SafeCharge",
+   "aliases": [
+    "safe charge"
+   ],
+   "judge": "heisenbug",
+   "why": "payment processor"
+  },
+  {
+   "name": "SoEasyPay",
+   "aliases": [
+    "so easy pay"
+   ],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "Viaklix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Elavon payment gateway"
+  },
+  {
+   "name": "Axcess MS",
+   "aliases": [
+    "axcessms"
+   ],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "PagSeguro",
+   "aliases": [],
+   "judge": "race",
+   "why": "Brazilian payment processor"
+  },
+  {
+   "name": "Token.io",
+   "aliases": [
+    "tokenio"
+   ],
+   "judge": "heisenbug",
+   "why": "open banking payments platform"
+  },
+  {
+   "name": "Cecabank",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "bank; gateway name unclear"
+  },
+  {
+   "name": "PlacetoPay",
+   "aliases": [
+    "placetopay"
+   ],
+   "judge": "heisenbug",
+   "why": "payment platform"
+  },
+  {
+   "name": "Amazon Payment Services",
+   "aliases": [
+    "payment_aps"
+   ],
+   "judge": "heisenbug",
+   "why": "Amazon payment gateway"
+  },
+  {
+   "name": "Forte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Forte payment processor"
+  },
+  {
+   "name": "Fortis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ambiguous; bank vs gateway"
+  }
+ ]
+}

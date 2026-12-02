@@ -1,0 +1,349 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: music, audio, synthesizer, sequencer.
+
+## music-software
+
+196 candidates; 126 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Reason | 19 | 464 | 7789 | 1.00 | off-by-one | counts | npe | — |
+| Record ⚠ counts said off-by-one | 65 | 659 | 4589 | 0.98 | heisenbug | judge (override) | heisenbug | — |
+| SCORE ⚠ counts said npe | 0 | 880 | 7351 | 0.80 | heisenbug | judge (override) | heisenbug | — |
+| Finale | 17 | 19 | 9394 | 0.79 | npe | counts | npe | — |
+| Max ⚠ counts said npe | 22 | 93 | 617 | 0.78 | race | judge (override) | race | — |
+| Massive ⚠ counts said npe | 1 | 205 | 1236 | 0.71 | race | judge (override) | race | — |
+| Conductive ⚠ counts said npe | 0 | 79 | 5729 | 0.67 | heisenbug | judge (override) | heisenbug | — |
+| Tracktion Waveform ⚠ counts said npe | 0 | 185 | 1021 | 0.65 | race | judge (override) | race | — |
+| Notion ⚠ counts said npe | 1 | 20 | 1350 | 0.57 | race | judge (override) | race | — |
+| Adobe Audition | 0 | 55 | 671 | 0.55 | leak | counts | npe | — |
+| SoundTracker | 2 | 37 | 68 | 0.50 | leak | counts | race | — |
+| Mosaic | 0 | 51 | 49 | 0.43 | leak | counts | race | — |
+| MusE | 0 | 30 | 49 | 0.40 | leak | counts | race | — |
+| ReCycle | 0 | 15 | 97 | 0.39 | leak | counts | race | — |
+| Nyquist | 0 | 18 | 64 | 0.38 | leak | counts | race | — |
+| Sweep ⚠ counts said leak | 0 | 6 | 183 | 0.36 | heisenbug | judge (override) | heisenbug | — |
+| Pure Data | 1 | 6 | 64 | 0.36 | leak | counts | race | — |
+| LMMS | 0 | 7 | 129 | 0.35 | leak | counts | leak | — |
+| Mozart | 0 | 16 | 17 | 0.31 | race | counts | heisenbug | — |
+| Cantor | 0 | 7 | 33 | 0.29 | race | counts | heisenbug | — |
+| Hydrogen | 0 | 5 | 30 | 0.27 | race | counts | leak | — |
+| Csound | 0 | 12 | 6 | 0.25 | race | counts | leak | — |
+| Faust | 0 | 7 | 11 | 0.25 | race | counts | heisenbug | — |
+| SuperCollider | 0 | 10 | 2 | 0.21 | heisenbug | counts | race | — |
+| Spire | 0 | 1 | 27 | 0.19 | heisenbug | counts | race | — |
+| Ableton Live ⚠ counts said heisenbug | 0 | 2 | 10 | 0.18 | off-by-one | judge (override) | off-by-one | — |
+| LilyPond | 0 | 5 | 3 | 0.18 | leak | judge | leak | — |
+| BEAST | 0 | 4 | 4 | 0.18 | heisenbug | judge | heisenbug | — |
+| OpenMusic | 0 | 6 | 2 | 0.18 | heisenbug | judge | heisenbug | — |
+| Reaper | 0 | 2 | 6 | 0.16 | npe | judge | npe | — |
+| Forte | 0 | 2 | 6 | 0.16 | race | judge | race | — |
+| ChucK | 0 | 6 | 1 | 0.16 | race | judge | race | — |
+| ReBirth RB-338 | 0 | 3 | 3 | 0.15 | race | judge | race | — |
+| Impromptu | 0 | 5 | 1 | 0.15 | heisenbug | judge | heisenbug | — |
+| MuseScore | 0 | 1 | 8 | 0.14 | npe | judge | npe | — |
+| Encore | 0 | 2 | 3 | 0.13 | race | judge | race | — |
+| Music Write | 0 | 3 | 1 | 0.12 | heisenbug | judge | heisenbug | — |
+| Common Music Notation | 0 | 2 | 2 | 0.12 | heisenbug | judge | heisenbug | — |
+| Overture | 0 | 2 | 2 | 0.12 | race | judge | race | — |
+| Audacity | 0 | 1 | 4 | 0.12 | off-by-one | judge | off-by-one | — |
+| Digital Performer | 0 | 1 | 4 | 0.12 | race | judge | race | — |
+| VCV Rack | 0 | 2 | 1 | 0.10 | race | judge | race | — |
+| Cubase | 0 | 1 | 2 | 0.09 | npe | judge | npe | — |
+| Sonic Pi | 0 | 3 | 0 | 0.09 | leak | judge | leak | — |
+| MUSIC-N | 0 | 3 | 0 | 0.09 | heisenbug | judge | heisenbug | — |
+| Capella | 0 | 1 | 1 | 0.08 | race | judge | race | — |
+| Vocaloid | 0 | 1 | 1 | 0.08 | leak | judge | leak | — |
+| Haskore | 0 | 2 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
+| Magix Music Maker | 0 | 2 | 0 | 0.07 | race | judge | race | — |
+| Hyperscore | 0 | 2 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
+| Sibelius | 0 | 2 | 0 | 0.07 | npe | judge | npe | — |
+| Common Lisp Music | 0 | 2 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
+| Hierarchical Music Specification Language | 0 | 2 | 0 | 0.07 | bitflip | pin | heisenbug | — |
+| Kyma | 0 | 2 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
+| Structured Audio Orchestra Language | 0 | 2 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
+| Guitar Pro | 0 | 0 | 3 | 0.06 | leak | judge | leak | — |
+| Extempore | 0 | 0 | 3 | 0.06 | heisenbug | judge | heisenbug | — |
+| Studio Pro | 0 | 0 | 3 | 0.06 | leak | judge | leak | — |
+| Vanguard | 0 | 0 | 3 | 0.06 | heisenbug | judge | heisenbug | — |
+| Renoise | 0 | 0 | 2 | 0.05 | leak | judge | leak | — |
+| Zynewave Podium | 0 | 0 | 2 | 0.05 | heisenbug | judge | heisenbug | — |
+| FluidSynth | 0 | 0 | 2 | 0.05 | race | judge | race | — |
+| Cakewalk | 0 | 1 | 0 | 0.05 | leak | judge | leak | — |
+| csound-expression | 0 | 1 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
+| Making Waves | 0 | 1 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
+| Rosegarden | 0 | 1 | 0 | 0.05 | leak | judge | leak | — |
+| Alter/Ego | 0 | 1 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
+| Integra Live | 0 | 1 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
+| JFugue | 0 | 1 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
+| Fairlight CMI | 0 | 1 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
+| Pianoteq | 0 | 0 | 1 | 0.03 | race | judge | race | — |
+| OctaMED | 0 | 0 | 1 | 0.03 | race | judge | race | — |
+| Impro-Visor | 0 | 0 | 1 | 0.03 | heisenbug | judge | heisenbug | — |
+| MusiXTeX | 0 | 0 | 1 | 0.03 | heisenbug | judge | heisenbug | — |
+| JSyn | 0 | 0 | 1 | 0.03 | heisenbug | judge | heisenbug | — |
+| Songsmith | 0 | 0 | 1 | 0.03 | heisenbug | judge | heisenbug | — |
+| Synthesis Toolkit | 0 | 0 | 1 | 0.03 | heisenbug | judge | heisenbug | — |
+| Band-in-a-Box | 0 | 0 | 1 | 0.03 | race | judge | race | — |
+| Sinsy | 0 | 0 | 1 | 0.03 | heisenbug | judge | heisenbug | — |
+| Bitwig Studio ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| DarkWave Studio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| OpenMPT ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| TuxGuitar ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Euterpea ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| YampaSynth ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FastTracker 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Impulse Tracker ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Jeskola Buzz ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Buzztrax ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MilkyTracker ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| NoiseTracker ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ProTracker ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Scream Tracker ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| SunVox ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ultimate Soundtracker ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Acid Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Anvil Studio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ardour ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Audiotool ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| BandLab ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Ensoniq Paris ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FL Studio ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Fugue Machine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Harrison Mixbus ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| HighC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| KRISTAL Audio Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Logic Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Mixcraft ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| MuLab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MultitrackStudio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| n-Track Studio ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Pro Tools ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Qtractor ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| SAWStudio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Samplitude ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Sound Forge ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SoundDroid ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Soundtrap ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nuendo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| WaveLab ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Aegis Sonix ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ConcertWare ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Deluxe Music Construction Set ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Denemo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Dorico ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Gregorio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Igor Engraver ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Master Tracks Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mus2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MusEdit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MusiCAD ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Music Construction Set ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MusicEase ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MusicPrinter Plus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Notation Composer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NoteEdit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NoteWorthy Composer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noteflight ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ScoreCloud ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| SmartScore ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| StaffPad ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| The Note Processor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Akoustik Piano ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Animoog ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| AudioMulch ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| B4 Organ II ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| CeVIO ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Chipspeech ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DIN Is Noise ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| HALion ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Harmony Compiler ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Harmor ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Hauptwerk ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| jMusic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jamstix ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Keykit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kontakt ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| LinuxSampler ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Liquid Rhythm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Music Macro Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NotePerformer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Orchidée ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Reaktor ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Real-time Cmix ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Synth1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SynthEdit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SynthMaster ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sytrus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ZynAddSubFX ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Synclavier ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BespokeSynth ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ecasound ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GrandOrgue ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mixxx ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Seq24 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ninjam ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Composers Desktop Project ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Deckadance ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| djay ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| eJay ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Music 2000 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MTV Music Generator ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Traktor ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| VirtualDJ ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DrumCore ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LaLaVoice ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Moog Model 15 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SynthFont ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Scratch Live ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fostex Foundation 2000 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Maschine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Z-Maestro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Digital Image Processing with Sound ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| KORG DS-10 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sound Object Library ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IxiQuarks ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Ableton Live (counts said heisenbug, now off-by-one), Tracktion Waveform (counts said npe, now race), Notion (counts said npe, now race), SCORE (counts said npe, now heisenbug), Massive (counts said npe, now race), Max (counts said npe, now race), Conductive (counts said npe, now heisenbug), Record (counts said off-by-one, now heisenbug), Sweep (counts said leak, now heisenbug)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+
+## music-software
+_Name a music-making program_
+
+Works on my machine:
+- [ ] SuperCollider
+- [ ] Csound
+- [ ] Fairlight CMI
+- [ ] ChucK
+- [ ] Renoise
+- [ ] Pure Data
+- [ ] other: 
+
+Bit Flip:
+- [ ] Euterpea
+- [ ] SoundDroid
+- [ ] Hierarchical Music Specification Language
+- [ ] DIN Is Noise
+- [ ] Ultimate Soundtracker
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 1 |
+| harvest | done | 1 |
+| filter | done | 69 |
+| compare | done | 0 |
+| escalate | done | 23 |
+| merge | done | 7 |
+| aliases | done | 72 |
+| recall | done | 75 |
+| links | done | 0 |
+| precision | done | 13 |
+| search | done | 2 |
+| report | running |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 18/20 also have an acceptable tier. Not members: csound-expression (A Haskell library binding for Csound, not a distinct program; alias of Csound-related tooling.).
+
+## Pipeline report
+
+Generated 2026-12-02 23:46 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- Bit Flip / Works on my machine are PRELIMINARY (Hierarchical Music Specification Language; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 187, pass B kept 189 of 711 harvested lines |
+| obvious coverage | PASS | 9/9 obvious answers accepted |
+| head recall | PASS | head 31/39 well-known probe answers playable (79%, bar 75% for claude-sonnet-5-5); all depths 69/99 (70%); 25 Inbox-only, 5 added to the Inbox; misses: Furnace, FamiTracker, DefleMask, Dr.T's KCS, TidalCycles, Strudel, Orca, FoxDot, Gibber, Overtone, Serum, Vital ... (design/recall/music-software-probe.md) |
+| link coverage | PASS | 161/187 answers have an article (0 found now) (86%); score.py looks up the rest itself |
+| precision | PASS | 19/20 sampled answers are members (95%), 18/20 with acceptable tier |
+| answer count | PASS | 187 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | programming-language: 21/187 (11%) already score there, e.g. fl studio, reason, nyquist, pure data, chuck |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 6 | 6 |
+| Works on my machine | 0 | 0 |
+| Null pointer exception | 8 | 8 |
+| Memory leak | 19 | 19 |
+| Race condition | 70 | 70 |
+| Heisenbug | 83 | 83 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 65.
+
+Source gaps (report only, adopting a source is the owner's call): 30 listed answers the bank lacks; 11 proposed sources exist (design/source-audit/music-software.md).
+
+### Preliminary picks (confirm or swap)
+
+- **Bit Flip: Hierarchical Music Specification Language**: A real 1990s research language (HMSL) from Mills College for experimental composition, which almost no player would ever type.
+- **Works on my machine: none**: The music-software answers that feel clever (SuperCollider, Csound, ChucK, Pure Data, Renoise) are well known to tech-literate players, who would type them sincerely, and the truly obscure ones carry no famous in-joke reputation.
+
+Contenders:
+
+- Bit Flip: SoundDroid: Lucasfilm's 1980s digital audio workstation is real and well documented, but almost nobody remembers it.
+- Bit Flip: DIN Is Noise: A quirky open-source Linux synth whose name is a recursive joke, and few players would ever think of it.
+- Bit Flip: Euterpea: A Haskell music library (successor to Haskore) that is real and verifiable but known only to functional programmers.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## music-software
+_Name a music-making program_
+
+Works on my machine:
+- [ ] SuperCollider
+- [ ] Csound
+- [ ] Fairlight CMI
+- [ ] ChucK
+- [ ] Renoise
+- [ ] Pure Data
+- [ ] other: 
+
+Bit Flip:
+- [ ] Euterpea
+- [ ] SoundDroid
+- [ ] Hierarchical Music Specification Language
+- [ ] DIN Is Noise
+- [ ] Ultimate Soundtracker
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 1 |
+| harvest | done | 1 |
+| filter | done | 69 |
+| compare | done | 0 |
+| escalate | done | 23 |
+| merge | done | 7 |
+| aliases | done | 72 |
+| recall | done | 87 |
+| links | done | 0 |
+| precision | done | 0 |
+| search | done | 0 |
+| report | running |  |

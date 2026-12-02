@@ -1,0 +1,67 @@
+{
+ "integer-sequence": [
+  {
+   "name": "Fibonacci numbers",
+   "aliases": [
+    "fibonacci sequence",
+    "fibonacci"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  fibonacci sequence (kernel (head nouns: numbers, number, sequence, sequences, primes, triangle))"
+  },
+  {
+   "name": "prime numbers",
+   "aliases": [
+    "prime number",
+    "primes"
+   ],
+   "judge": "off-by-one",
+   "evidence": "4  prime number (kernel (head nouns: numbers, number, sequence, sequences, primes, triangle))"
+  },
+  {
+   "name": "even numbers",
+   "aliases": [
+    "even number"
+   ],
+   "judge": "off-by-one",
+   "evidence": "16  even number (kernel (head nouns: numbers, number, sequence, sequences, primes, triangle))"
+  },
+  {
+   "name": "odd numbers",
+   "aliases": [
+    "odd number"
+   ],
+   "judge": "off-by-one",
+   "evidence": "10  odd number (kernel (head nouns: numbers, number, sequence, sequences, primes, triangle))"
+  },
+  {
+   "name": "powers of two",
+   "aliases": [
+    "power-of-2 number",
+    "power-of-two number",
+    "power of two"
+   ],
+   "judge": "npe",
+   "evidence": "4  power-of-2 number (kernel (head nouns: numbers, number, sequence, sequences, primes, triangle))"
+  },
+  {
+   "name": "natural numbers",
+   "aliases": [
+    "counting number",
+    "counting numbers"
+   ],
+   "judge": "npe",
+   "evidence": "6  counting number (kernel (head nouns: numbers, number, sequence, sequences, primes, triangle))"
+  }
+ ],
+ "womm_candidates": [
+  "Fibonacci numbers",
+  "prime numbers",
+  "powers of two"
+ ],
+ "bitflip_candidates": [
+  "natural numbers",
+  "odd numbers",
+  "powers of two"
+ ]
+}

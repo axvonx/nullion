@@ -1,0 +1,469 @@
+{
+ "portable-media-player": [
+  {
+   "name": "iPod",
+   "aliases": [
+    "Apple iPod"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iPod Classic",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod Nano",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod Shuffle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod Touch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPod Mini",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Walkman",
+   "aliases": [
+    "Walkman A Series",
+    "Walkman E Series",
+    "Walkman F Series",
+    "Walkman S Series",
+    "Walkman X series",
+    "Walkman Z Series",
+    "Walkman ZX Series",
+    "Walkman DD series",
+    "Sony Walkman",
+    "Sony NW-A810",
+    "MD Walkman"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Discman",
+   "aliases": [
+    "Sony Discman",
+    "Sony Multimedia CD-ROM Player"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Zune",
+   "aliases": [
+    "Zune 30",
+    "Zune 4, 8, 16",
+    "Zune 80, 120",
+    "Microsoft Zune",
+    "Zune 80",
+    "Zune 120"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Zune HD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rockbox",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "iPodLinux",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Archos",
+   "aliases": [
+    "Archos AV series",
+    "Archos Generation 4",
+    "Archos Generation 5",
+    "Archos Generation 6",
+    "Archos Generation 7",
+    "Archos PMA400"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Archos Jukebox",
+   "aliases": [
+    "Archos Jukebox Recorder"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Archos Gmini",
+   "aliases": [
+    "Gmini"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Creative MuVo",
+   "aliases": [
+    "MuVo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Creative Zen",
+   "aliases": [
+    "Zen",
+    "ZEN V",
+    "ZEN Vision W",
+    "ZEN Vision:M",
+    "Zen (portable media player)",
+    "ZEN Vision"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Creative Nomad",
+   "aliases": [
+    "Nomad",
+    "Nomad Jukebox"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cowon iAudio",
+   "aliases": [
+    "iAudio",
+    "Cowon"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cowon Plenue",
+   "aliases": [
+    "Cowon Z2 Plenue",
+    "Plenue"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "iRiver",
+   "aliases": [
+    "iRiver H10 series",
+    "iRiver H100 series",
+    "iRiver H300 series",
+    "iRiver iFP series",
+    "iRiver E100",
+    "iRiver P7",
+    "iRiver Spinn",
+    "iRiver X20",
+    "iRiver iFP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "iRiver Clix",
+   "aliases": [
+    "Clix"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gigabeat",
+   "aliases": [
+    "Toshiba Gigabeat"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Samsung Yepp",
+   "aliases": [
+    "Yepp",
+    "Samsung YP-R0",
+    "Samsung YP-R1",
+    "Samsung YP-S3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sansa",
+   "aliases": [
+    "SanDisk Sansa",
+    "Sansa Fuze",
+    "Sansa Fuze+",
+    "Sansa c200 series",
+    "Sansa e200 series",
+    "SanDisk portable media players"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Diamond Rio",
+   "aliases": [
+    "Rio",
+    "Rio Audio",
+    "Rio 500",
+    "Rio PMP300",
+    "Rio Riot",
+    "Rio Forge",
+    "Rio Carbon",
+    "Rio Karma"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RCA Lyra",
+   "aliases": [
+    "Lyra"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FiiO",
+   "aliases": [
+    "FiiO X Series",
+    "FiiO X3 Portable Music Player"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Astell&Kern",
+   "aliases": [
+    "Astell and Kern"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HiBy",
+   "aliases": [
+    "HiBy Music"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shanling",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pioneer XDP",
+   "aliases": [
+    "XDP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Philips GoGear",
+   "aliases": [
+    "GoGear"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dell Digital Jukebox",
+   "aliases": [
+    "Dell DJ"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Personal Jukebox",
+   "aliases": [
+    "Compaq PJB",
+    "PJB-100"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Portable Media Center",
+   "aliases": [
+    "Windows Portable Media Center"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Olympus m:robe",
+   "aliases": [
+    "m:robe"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TrekStor Vibez",
+   "aliases": [
+    "Vibez"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mpio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPMan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zvue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PonoPlayer",
+   "aliases": [
+    "Pono"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Samsung Galaxy Player",
+   "aliases": [
+    "Galaxy Player"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zune software",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IXI",
+   "aliases": [
+    "IXI (digital audio player)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Yoto",
+   "aliases": [
+    "Yoto (audio player)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sony Signature Series",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "iPod",
+    "b": "iPod Classic",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "iPod Nano",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "iPod Shuffle",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "iPod Touch",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "iPod Mini",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "iPodLinux",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Zune",
+    "b": "Zune HD",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Zune",
+    "b": "Zune software",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Archos",
+    "b": "Archos Jukebox",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Archos",
+    "b": "Archos Gmini",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Creative Zen",
+    "b": "Creative Nomad",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cowon iAudio",
+    "b": "Cowon Plenue",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iRiver",
+    "b": "iRiver Clix",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "portable-media-player": [
+   "media player",
+   "MP3 player",
+   "digital audio player",
+   "portable",
+   "iPod",
+   "Walkman"
+  ]
+ }
+}

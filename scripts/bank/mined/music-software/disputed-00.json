@@ -1,0 +1,252 @@
+[
+ {
+  "name": "Conductive",
+  "a": {
+   "name": "Conductive",
+   "aliases": [
+    "conductive-base"
+   ],
+   "judge": "heisenbug",
+   "evidence": "conductive-base (Repology hackage category Sound, Music (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DrumCore",
+  "a": {
+   "name": "DrumCore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DrumCore (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LaLaVoice",
+  "a": {
+   "name": "LaLaVoice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LaLaVoice (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Moog Model 15",
+  "a": {
+   "name": "Moog Model 15",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moog Model 15 (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sinsy",
+  "a": {
+   "name": "Sinsy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sinsy (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Symphonic Choirs",
+  "a": {
+   "name": "Symphonic Choirs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Symphonic Choirs (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vocaloid",
+  "a": {
+   "name": "Vocaloid",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Vocaloid (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  "b": {
+   "name": "Vocaloid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vocaloid (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SuperCollider",
+  "a": {
+   "name": "SuperCollider",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "haskore-supercollider (Repology hackage category Sound, Music (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SynthFont",
+  "a": {
+   "name": "SynthFont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SynthFont (Wikipedia Category:Electronic music software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Scratch Live",
+  "a": {
+   "name": "Scratch Live",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scratch Live (Wikipedia Category:Electronic music software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fostex Foundation 2000",
+  "a": null,
+  "b": {
+   "name": "Fostex Foundation 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fostex Foundation 2000 (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Maschine",
+  "a": null,
+  "b": {
+   "name": "Maschine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Maschine (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Record",
+  "a": null,
+  "b": {
+   "name": "Record",
+   "aliases": [
+    "Record (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Record (software) (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Studio Pro",
+  "a": null,
+  "b": {
+   "name": "Studio Pro",
+   "aliases": [
+    "Studio One"
+   ],
+   "judge": "race",
+   "evidence": "Studio Pro (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Z-Maestro",
+  "a": null,
+  "b": {
+   "name": "Z-Maestro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Z-Maestro (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Digital Image Processing with Sound",
+  "a": null,
+  "b": {
+   "name": "Digital Image Processing with Sound",
+   "aliases": [
+    "DIPS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Digital Image Processing with Sound (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "KORG DS-10",
+  "a": null,
+  "b": {
+   "name": "KORG DS-10",
+   "aliases": [
+    "DS-10"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KORG DS-10 (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sound Object Library",
+  "a": null,
+  "b": {
+   "name": "Sound Object Library",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sound Object Library (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vanguard",
+  "a": null,
+  "b": {
+   "name": "Vanguard",
+   "aliases": [
+    "Vanguard (synthesizer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vanguard (synthesizer) (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sweep",
+  "a": null,
+  "b": {
+   "name": "Sweep",
+   "aliases": [
+    "Sweep (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sweep (software) (Wikipedia Category:Free music software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IxiQuarks",
+  "a": null,
+  "b": {
+   "name": "IxiQuarks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IxiQuarks (Wikipedia Category:Electronic music software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

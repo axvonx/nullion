@@ -1,0 +1,36 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py portable-media-player /Users/axvon/nullion/scripts/bank/mined/portable-media-player/final.json /Users/axvon/nullion/scripts/bank/mined/portable-media-player/agreed /Users/axvon/nullion/scripts/bank/mined/portable-media-player/resolved  [0s, exit 0]
+note: Rio PMP300: batches disagree (race vs leak); keeping the shallower
+note: Sansa Fuze: batches disagree (race vs heisenbug); keeping the shallower
+portable-media-player: 83 new candidates -> /Users/axvon/nullion/scripts/bank/mined/portable-media-player/final.json; 0 aliases added to bank/everyday-computing/portable-media-player.md
+
+--- haiku call, 3s, exit 0, prompt 5925 chars, stdout 926 chars
+{"0":"different","1":"different","2":"different","3":"different","4":"different","5":"different","6":"different","7":"different","8":"different","9":"different","10":"different","11":"different","12":"different","13":"different","14":"different","15":"different","16":"different","17":"different","18":"different","19":"different","20":"different","21":"different","22":"different","23":"different","24":"different","25":"different","26":"different","27":"different","28":"different","29":"different","30":"different","31":"different","32":"different","33":"different","34":"different","35":"different","36":"different","37":"different","38":"different","39":"different","40":"different","41":"different","42":"different","43":"different","44":"different","45":"different","46":"different","47":"different","48":"different","49":"different","50":"different","51":"different","52":"different","53":"different","54":"different"}
+stderr: usage: 4237 in, 401 out
+--- haiku call, 10s, exit 0, prompt 8818 chars, stdout 1161 chars
+{"bitflip":{"name":"Sound Burger","why":"Audio-Technica's 1982 battery-powered portable turntable is real and verifiable, but almost nobody would think of it as a media player, let alone type it."},"womm":[{"name":"Rockbox","kind":"insider","why":"The open-source firmware that tinkerers flashed onto iRiver, Sansa and iPod players is the in-the-know answer, and showing off that you replaced the stock firmware is the point of typing it."}],"contenders":{"bitflip":[{"name":"Stereobelt","why":"Kane Kramer's 1979 belt-worn cassette player predates the IXI and is real, but it is less verifiable and less clearly a product line."},{"name":"Personal Jukebox","why":"The 1999 Compaq PJB-100 was one of the first hard-disk music players and is real and obscure, but it is a more conventional player, so less exotic."},{"name":"Oakley THUMP","why":"MP3 player built into sunglasses is a quirky, real oddity, though it is more of a gadget than a player line."}],"womm":[{"name":"iPodLinux","kind":"insider","why":"Running Linux on an iPod is a hacker deep cut, but its reputation is narrower than Rockbox's and it may be too obscure to count as a clever signal."}]}}
+stderr: usage: 5148 in, 1205 out
+--- sonnet call, 2s, exit 0, prompt 3610 chars, stdout 418 chars
+{"verdicts": [{"name": "Rockbox", "keep": true, "why": "Strongest case against: it's a firmware, not a player, and obscure to the average tech-literate player who'd sincerely type iPod or Zune; but it holds as a known insider shibboleth, famous in the hobbyist community as the open-source firmware flashed onto iPods, iRiver and Sansa players, which people bring up precisely to show they replaced stock firmware."}]}
+stderr: usage: 2594 in, 154 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/portable-media-player/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+portable-media-player: filled 83 answers
+then: npm run bank:index && npm test
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py portable-media-player /Users/axvon/nullion/scripts/bank/mined/portable-media-player/final.json /Users/axvon/nullion/scripts/bank/mined/portable-media-player/agreed /Users/axvon/nullion/scripts/bank/mined/portable-media-player/resolved  [0s, exit 0]
+note: Diamond Rio: batches disagree (leak vs race); keeping the shallower
+note: iRiver: batches disagree (npe vs heisenbug); keeping the shallower
+portable-media-player: 47 new candidates -> /Users/axvon/nullion/scripts/bank/mined/portable-media-player/final.json; 0 aliases added to bank/everyday-computing/portable-media-player.md
+
+--- haiku call, 1s, exit 0, prompt 1243 chars, stdout 178 chars
+{"0":"different","1":"different","2":"different","3":"different","4":"different","5":"different","6":"different","7":"different","8":"different","9":"different","10":"different"}
+stderr: usage: 1878 in, 60 out
+--- haiku call, 9s, exit 0, prompt 8123 chars, stdout 939 chars
+{"bitflip":{"name":"Personal Jukebox","why":"The Compaq PJB-100 was the first hard-disk MP3 player and the ancestor of Archos Jukebox, so it is real and verifiable, yet almost nobody would type it."},"womm":[{"name":"Rockbox","kind":"insider","why":"Flashing Rockbox onto an old iPod or Sansa is the classic enthusiast flex, and typing it says you know the open-source firmware scene rather than just the famous brands."}],"womm_none":"","contenders":{"bitflip":[{"name":"Olympus m:robe","why":"A real, short-lived Olympus line that almost no player would think of."},{"name":"Zvue","why":"A budget video-player brand that was real but is nearly forgotten."},{"name":"IXI","why":"A tiny, obscure player line that only collectors would recall."}],"womm":[{"name":"iPodLinux","kind":"insider","why":"Hackers who ran Linux on an iPod would type it to show they know the scene, but its reputation is thinner and more niche than Rockbox's."}]}}
+stderr: usage: 4740 in, 1089 out
+--- sonnet call, 3s, exit 0, prompt 3589 chars, stdout 523 chars
+{"verdicts": [{"name": "Rockbox", "keep": true, "why": "Strongest case against: it's a niche firmware, not a player, so an ordinary tech-literate player wouldn't type it sincerely (they'd say iPod or Walkman), which means it isn't a normal answer; its reputation as the clever answer is well known, since flashing Rockbox onto old iPods and Sansas is the long-running enthusiast rite of passage that the DAP and retro-hardware crowd bring up to signal insider status, so the case held only weakly and the pick survives."}]}
+stderr: usage: 2588 in, 192 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/portable-media-player/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+portable-media-player: filled 47 answers
+then: npm run bank:index && npm test
+

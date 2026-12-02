@@ -1,0 +1,102 @@
+{
+ "Robertson graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named special graph; listed in Wikipedia graph-family and graph categories."
+ },
+ "pancyclic graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Graph class defined by a structural property; listed in Wikipedia graph-family and graph categories."
+ },
+ "mesh network": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named interconnection topology (scope lists mesh). Source line 'mesh network' in the kernel-head list. Drop the alias 'mesh': it is a common English word, too generic."
+ },
+ "Johnson graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named parametrised derived family; listed in Wikipedia graph-family and parametric-family categories."
+ },
+ "Bull graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named special graph; listed in Wikipedia graphs category."
+ },
+ "Schläfli graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named special graph; listed in Wikipedia graph-family and graph categories. 'Schlafli' is a spelling variant, correctly kept only as an alias."
+ },
+ "toroidal graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Graph class defined by an embedding property; listed in Wikipedia graph-family and graph categories."
+ },
+ "Turán graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named parametrised family (scope lists Turán); listed in Wikipedia graph-family and parametric-family categories. 'Turan' is a spelling variant."
+ },
+ "Barnette–Bosák–Lederberg graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named special graph; listed in Wikipedia graph-family and graph categories."
+ },
+ "asteroidal triple-free graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Graph class defined by a structural property; listed in Wikipedia graph-family and graph categories. 'AT-free' is an abbreviation alias."
+ },
+ "arborescence": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named tree kind in the scope list; listed in Wikipedia graph-family and directed-graph categories as 'Arborescence (graph theory)'."
+ },
+ "king's graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named graph family defined by a shared rule; listed in Wikipedia graph-family and parametric-family categories. 'king graph' differs only by punctuation, so it is a valid alias."
+ },
+ "hypertree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tree kind for hypergraphs; listed in Wikipedia graph-family category and has its own article."
+ },
+ "hypercube graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named interconnection topology and family; scope gives it as an NPE example. Wikipedia article 'Hypercube graph' exists. Drop alias 'Qn' (under 3 characters), and note the cited category lines are folded and halved cube graphs, not this entry."
+ },
+ "Laman graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named graph class defined by a rigidity property; listed in Wikipedia graph-family and graph categories."
+ },
+ "forest": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tree and forest kind named in the scope list; Wikipedia article 'Forest' exists. Cited category lines are other forest variants, so the evidence for the bare name is the article."
+ },
+ "Poussin graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named special graph; listed in Wikipedia graphs category."
+ },
+ "Chang graphs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named special graph family; listed in Wikipedia graph-family and graph categories."
+ },
+ "cograph": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named graph class and listed in Wikipedia categories. The scope spec's anchor tier for cograph is heisenbug, not memory leak, so the tier is too shallow."
+ },
+ "circular-arc graph": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named graph class, listed in the Wikipedia graph-family category. It is a specialist intersection class, closer to race or heisenbug than memory leak."
+ }
+}

@@ -1,0 +1,9 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py music-software  [0s, exit 0]
+music-software: 26 agreed, 2 disputed (7%) across 1 batches
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py music-software  [0s, exit 0]
+music-software: 147 agreed, 32 disputed (18%) across 1 batches
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py music-software  [0s, exit 0]
+music-software: 177 agreed, 21 disputed (11%) across 1 batches
+

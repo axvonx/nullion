@@ -1,0 +1,722 @@
+[
+ {
+  "name": "UTF-8",
+  "aliases": [
+   "UTF8",
+   "utf-8 encoding"
+  ],
+  "sub_kind": "Unicode and ISO 10646 forms",
+  "depth": "common"
+ },
+ {
+  "name": "Unicode",
+  "aliases": [
+   "Unicode standard"
+  ],
+  "sub_kind": "Unicode and ISO 10646 forms",
+  "depth": "common"
+ },
+ {
+  "name": "UTF-16",
+  "aliases": [
+   "UTF16"
+  ],
+  "sub_kind": "Unicode and ISO 10646 forms",
+  "depth": "common"
+ },
+ {
+  "name": "UTF-32",
+  "aliases": [
+   "UTF32"
+  ],
+  "sub_kind": "Unicode and ISO 10646 forms",
+  "depth": "common"
+ },
+ {
+  "name": "UCS-2",
+  "aliases": [
+   "UCS2",
+   "ISO 10646 UCS-2"
+  ],
+  "sub_kind": "Unicode and ISO 10646 forms",
+  "depth": "common"
+ },
+ {
+  "name": "UTF-16LE",
+  "aliases": [
+   "UTF16LE",
+   "UTF-16 little endian"
+  ],
+  "sub_kind": "Unicode and ISO 10646 forms",
+  "depth": "mid"
+ },
+ {
+  "name": "UTF-16BE",
+  "aliases": [
+   "UTF16BE",
+   "UTF-16 big endian"
+  ],
+  "sub_kind": "Unicode and ISO 10646 forms",
+  "depth": "mid"
+ },
+ {
+  "name": "GB 18030",
+  "aliases": [
+   "GB18030"
+  ],
+  "sub_kind": "Unicode and ISO 10646 forms",
+  "depth": "mid"
+ },
+ {
+  "name": "UCS-4",
+  "aliases": [
+   "UCS4"
+  ],
+  "sub_kind": "Unicode and ISO 10646 forms",
+  "depth": "deep"
+ },
+ {
+  "name": "UTF-EBCDIC",
+  "aliases": [
+   "UTFEBCDIC"
+  ],
+  "sub_kind": "Unicode and ISO 10646 forms",
+  "depth": "deep"
+ },
+ {
+  "name": "CESU-8",
+  "aliases": [
+   "CESU8"
+  ],
+  "sub_kind": "Unicode and ISO 10646 forms",
+  "depth": "deep"
+ },
+ {
+  "name": "UTF-32LE",
+  "aliases": [
+   "UTF32LE"
+  ],
+  "sub_kind": "Unicode and ISO 10646 forms",
+  "depth": "deep"
+ },
+ {
+  "name": "ASCII",
+  "aliases": [
+   "US-ASCII",
+   "American Standard Code for Information Interchange"
+  ],
+  "sub_kind": "Early and 7-bit codes",
+  "depth": "common"
+ },
+ {
+  "name": "ISO 646",
+  "aliases": [
+   "ISO/IEC 646",
+   "ISO646"
+  ],
+  "sub_kind": "Early and 7-bit codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Baudot",
+  "aliases": [
+   "Baudot code"
+  ],
+  "sub_kind": "Early and 7-bit codes",
+  "depth": "mid"
+ },
+ {
+  "name": "ITA2",
+  "aliases": [
+   "International Telegraph Alphabet No. 2",
+   "ITA-2"
+  ],
+  "sub_kind": "Early and 7-bit codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Murray code",
+  "aliases": [
+   "Murray",
+   "Baudot-Murray"
+  ],
+  "sub_kind": "Early and 7-bit codes",
+  "depth": "deep"
+ },
+ {
+  "name": "FIELDATA",
+  "aliases": [
+   "Fieldata code"
+  ],
+  "sub_kind": "Early and 7-bit codes",
+  "depth": "deep"
+ },
+ {
+  "name": "BCDIC",
+  "aliases": [
+   "Binary Coded Decimal Interchange Code"
+  ],
+  "sub_kind": "Early and 7-bit codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Radix-50",
+  "aliases": [
+   "RADIX50",
+   "RAD50"
+  ],
+  "sub_kind": "Early and 7-bit codes",
+  "depth": "deep"
+ },
+ {
+  "name": "ISO 646-DE",
+  "aliases": [
+   "DIN 66003",
+   "German ISO 646"
+  ],
+  "sub_kind": "Early and 7-bit codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Latin-1",
+  "aliases": [
+   "Latin1",
+   "ISO Latin 1",
+   "ISO-8859-1"
+  ],
+  "sub_kind": "ISO 8859 and other 8-bit standards",
+  "depth": "common"
+ },
+ {
+  "name": "ISO 8859-1",
+  "aliases": [
+   "ISO-8859-1",
+   "ISO8859-1",
+   "ISO 8859"
+  ],
+  "sub_kind": "ISO 8859 and other 8-bit standards",
+  "depth": "common"
+ },
+ {
+  "name": "ISO 8859-2",
+  "aliases": [
+   "Latin-2",
+   "Latin2",
+   "ISO-8859-2"
+  ],
+  "sub_kind": "ISO 8859 and other 8-bit standards",
+  "depth": "mid"
+ },
+ {
+  "name": "ISO 8859-15",
+  "aliases": [
+   "Latin-9",
+   "Latin9",
+   "ISO-8859-15"
+  ],
+  "sub_kind": "ISO 8859 and other 8-bit standards",
+  "depth": "mid"
+ },
+ {
+  "name": "KOI8-R",
+  "aliases": [
+   "KOI8R"
+  ],
+  "sub_kind": "ISO 8859 and other 8-bit standards",
+  "depth": "mid"
+ },
+ {
+  "name": "ISO 8859-5",
+  "aliases": [
+   "ISO-8859-5",
+   "Latin/Cyrillic"
+  ],
+  "sub_kind": "ISO 8859 and other 8-bit standards",
+  "depth": "deep"
+ },
+ {
+  "name": "ISO 8859-7",
+  "aliases": [
+   "ISO-8859-7",
+   "Latin/Greek"
+  ],
+  "sub_kind": "ISO 8859 and other 8-bit standards",
+  "depth": "deep"
+ },
+ {
+  "name": "KOI8-U",
+  "aliases": [
+   "KOI8U"
+  ],
+  "sub_kind": "ISO 8859 and other 8-bit standards",
+  "depth": "deep"
+ },
+ {
+  "name": "TIS-620",
+  "aliases": [
+   "TIS620",
+   "Thai Industrial Standard 620"
+  ],
+  "sub_kind": "ISO 8859 and other 8-bit standards",
+  "depth": "deep"
+ },
+ {
+  "name": "VISCII",
+  "aliases": [
+   "Vietnamese Standard Code for Information Interchange"
+  ],
+  "sub_kind": "ISO 8859 and other 8-bit standards",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows-1252",
+  "aliases": [
+   "CP1252",
+   "cp-1252",
+   "Windows 1252"
+  ],
+  "sub_kind": "Windows code pages",
+  "depth": "common"
+ },
+ {
+  "name": "CP437",
+  "aliases": [
+   "Code page 437",
+   "IBM437",
+   "OEM-US"
+  ],
+  "sub_kind": "Windows code pages",
+  "depth": "common"
+ },
+ {
+  "name": "Windows-1251",
+  "aliases": [
+   "CP1251",
+   "Windows 1251"
+  ],
+  "sub_kind": "Windows code pages",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows-1250",
+  "aliases": [
+   "CP1250",
+   "Windows 1250"
+  ],
+  "sub_kind": "Windows code pages",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows-874",
+  "aliases": [
+   "CP874",
+   "Windows 874"
+  ],
+  "sub_kind": "Windows code pages",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows-1256",
+  "aliases": [
+   "CP1256",
+   "Windows 1256"
+  ],
+  "sub_kind": "Windows code pages",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows-1253",
+  "aliases": [
+   "CP1253",
+   "Windows 1253"
+  ],
+  "sub_kind": "Windows code pages",
+  "depth": "deep"
+ },
+ {
+  "name": "EBCDIC",
+  "aliases": [
+   "Extended Binary Coded Decimal Interchange Code"
+  ],
+  "sub_kind": "IBM and EBCDIC",
+  "depth": "common"
+ },
+ {
+  "name": "CP850",
+  "aliases": [
+   "Code page 850",
+   "IBM850",
+   "DOS Latin 1"
+  ],
+  "sub_kind": "IBM and EBCDIC",
+  "depth": "mid"
+ },
+ {
+  "name": "EBCDIC 037",
+  "aliases": [
+   "CP037",
+   "IBM037",
+   "EBCDIC-US"
+  ],
+  "sub_kind": "IBM and EBCDIC",
+  "depth": "mid"
+ },
+ {
+  "name": "CP866",
+  "aliases": [
+   "Code page 866",
+   "IBM866"
+  ],
+  "sub_kind": "IBM and EBCDIC",
+  "depth": "deep"
+ },
+ {
+  "name": "EBCDIC 500",
+  "aliases": [
+   "CP500",
+   "IBM500"
+  ],
+  "sub_kind": "IBM and EBCDIC",
+  "depth": "deep"
+ },
+ {
+  "name": "CP1047",
+  "aliases": [
+   "IBM1047",
+   "EBCDIC 1047",
+   "Code page 1047"
+  ],
+  "sub_kind": "IBM and EBCDIC",
+  "depth": "deep"
+ },
+ {
+  "name": "CP852",
+  "aliases": [
+   "Code page 852",
+   "IBM852"
+  ],
+  "sub_kind": "IBM and EBCDIC",
+  "depth": "deep"
+ },
+ {
+  "name": "Mac OS Roman",
+  "aliases": [
+   "MacRoman",
+   "Mac Roman",
+   "x-mac-roman"
+  ],
+  "sub_kind": "Vendor and platform sets",
+  "depth": "mid"
+ },
+ {
+  "name": "PETSCII",
+  "aliases": [
+   "Commodore ASCII",
+   "PET ASCII"
+  ],
+  "sub_kind": "Vendor and platform sets",
+  "depth": "mid"
+ },
+ {
+  "name": "ATASCII",
+  "aliases": [
+   "Atari ASCII"
+  ],
+  "sub_kind": "Vendor and platform sets",
+  "depth": "deep"
+ },
+ {
+  "name": "HP Roman-8",
+  "aliases": [
+   "hp-roman8",
+   "Roman8",
+   "HP Roman 8"
+  ],
+  "sub_kind": "Vendor and platform sets",
+  "depth": "deep"
+ },
+ {
+  "name": "Mac OS Cyrillic",
+  "aliases": [
+   "MacCyrillic",
+   "x-mac-cyrillic"
+  ],
+  "sub_kind": "Vendor and platform sets",
+  "depth": "deep"
+ },
+ {
+  "name": "DEC Multinational",
+  "aliases": [
+   "DEC MCS",
+   "DEC Multinational Character Set"
+  ],
+  "sub_kind": "Vendor and platform sets",
+  "depth": "deep"
+ },
+ {
+  "name": "NeXTSTEP encoding",
+  "aliases": [
+   "NeXT character set",
+   "NEXTSTEP"
+  ],
+  "sub_kind": "Vendor and platform sets",
+  "depth": "deep"
+ },
+ {
+  "name": "ZX Spectrum character set",
+  "aliases": [
+   "ZX Spectrum charset",
+   "Sinclair character set"
+  ],
+  "sub_kind": "Vendor and platform sets",
+  "depth": "deep"
+ },
+ {
+  "name": "ISCII",
+  "aliases": [
+   "Indian Script Code for Information Interchange"
+  ],
+  "sub_kind": "Vendor and platform sets",
+  "depth": "deep"
+ },
+ {
+  "name": "TSCII",
+  "aliases": [
+   "Tamil Script Code for Information Interchange"
+  ],
+  "sub_kind": "Vendor and platform sets",
+  "depth": "deep"
+ },
+ {
+  "name": "ArmSCII-8",
+  "aliases": [
+   "ArmSCII8",
+   "ARMSCII"
+  ],
+  "sub_kind": "Vendor and platform sets",
+  "depth": "deep"
+ },
+ {
+  "name": "Shift JIS",
+  "aliases": [
+   "Shift_JIS",
+   "SJIS",
+   "Shift-JIS"
+  ],
+  "sub_kind": "CJK encodings",
+  "depth": "common"
+ },
+ {
+  "name": "Big5",
+  "aliases": [
+   "Big-5",
+   "Big5 encoding"
+  ],
+  "sub_kind": "CJK encodings",
+  "depth": "common"
+ },
+ {
+  "name": "EUC-JP",
+  "aliases": [
+   "EUCJP",
+   "Extended Unix Code Japan"
+  ],
+  "sub_kind": "CJK encodings",
+  "depth": "mid"
+ },
+ {
+  "name": "GB 2312",
+  "aliases": [
+   "GB2312",
+   "EUC-CN"
+  ],
+  "sub_kind": "CJK encodings",
+  "depth": "mid"
+ },
+ {
+  "name": "ISO-2022-JP",
+  "aliases": [
+   "ISO 2022 JP",
+   "JIS encoding"
+  ],
+  "sub_kind": "CJK encodings",
+  "depth": "mid"
+ },
+ {
+  "name": "GBK",
+  "aliases": [
+   "CP936",
+   "Windows-936"
+  ],
+  "sub_kind": "CJK encodings",
+  "depth": "mid"
+ },
+ {
+  "name": "EUC-KR",
+  "aliases": [
+   "EUCKR",
+   "Extended Unix Code Korea"
+  ],
+  "sub_kind": "CJK encodings",
+  "depth": "mid"
+ },
+ {
+  "name": "Johab",
+  "aliases": [
+   "CP1361",
+   "JOHAB encoding"
+  ],
+  "sub_kind": "CJK encodings",
+  "depth": "deep"
+ },
+ {
+  "name": "HKSCS",
+  "aliases": [
+   "Big5-HKSCS",
+   "Hong Kong Supplementary Character Set"
+  ],
+  "sub_kind": "CJK encodings",
+  "depth": "deep"
+ },
+ {
+  "name": "EUC-TW",
+  "aliases": [
+   "EUCTW"
+  ],
+  "sub_kind": "CJK encodings",
+  "depth": "deep"
+ },
+ {
+  "name": "Base64",
+  "aliases": [
+   "Base 64",
+   "base64 encoding"
+  ],
+  "sub_kind": "Transfer and legacy-compat encodings",
+  "depth": "common"
+ },
+ {
+  "name": "UTF-7",
+  "aliases": [
+   "UTF7"
+  ],
+  "sub_kind": "Transfer and legacy-compat encodings",
+  "depth": "mid"
+ },
+ {
+  "name": "Punycode",
+  "aliases": [
+   "IDNA punycode",
+   "xn--"
+  ],
+  "sub_kind": "Transfer and legacy-compat encodings",
+  "depth": "mid"
+ },
+ {
+  "name": "Quoted-Printable",
+  "aliases": [
+   "Quoted Printable",
+   "QP encoding"
+  ],
+  "sub_kind": "Transfer and legacy-compat encodings",
+  "depth": "mid"
+ },
+ {
+  "name": "UUencode",
+  "aliases": [
+   "uuencoding",
+   "Unix-to-Unix encoding"
+  ],
+  "sub_kind": "Transfer and legacy-compat encodings",
+  "depth": "mid"
+ },
+ {
+  "name": "BinHex",
+  "aliases": [
+   "BinHex 4.0",
+   "Binhex"
+  ],
+  "sub_kind": "Transfer and legacy-compat encodings",
+  "depth": "deep"
+ },
+ {
+  "name": "ISO 2022",
+  "aliases": [
+   "ISO/IEC 2022",
+   "ISO2022"
+  ],
+  "sub_kind": "Transfer and legacy-compat encodings",
+  "depth": "deep"
+ },
+ {
+  "name": "HZ",
+  "aliases": [
+   "HZ-GB-2312",
+   "HZ encoding"
+  ],
+  "sub_kind": "Transfer and legacy-compat encodings",
+  "depth": "deep"
+ },
+ {
+  "name": "ISO-2022-KR",
+  "aliases": [
+   "ISO 2022 KR"
+  ],
+  "sub_kind": "Transfer and legacy-compat encodings",
+  "depth": "deep"
+ },
+ {
+  "name": "Morse code",
+  "aliases": [
+   "Morse",
+   "International Morse code"
+  ],
+  "sub_kind": "Punched-card and telegraph",
+  "depth": "common"
+ },
+ {
+  "name": "Hollerith code",
+  "aliases": [
+   "Hollerith card code",
+   "Hollerith"
+  ],
+  "sub_kind": "Punched-card and telegraph",
+  "depth": "mid"
+ },
+ {
+  "name": "IBM 029 card code",
+  "aliases": [
+   "IBM 029",
+   "029 keypunch code"
+  ],
+  "sub_kind": "Punched-card and telegraph",
+  "depth": "deep"
+ },
+ {
+  "name": "IBM 026 card code",
+  "aliases": [
+   "IBM 026",
+   "026 keypunch code"
+  ],
+  "sub_kind": "Punched-card and telegraph",
+  "depth": "deep"
+ },
+ {
+  "name": "Baudot-Murray code",
+  "aliases": [
+   "Baudot Murray",
+   "Murray-Baudot"
+  ],
+  "sub_kind": "Punched-card and telegraph",
+  "depth": "deep"
+ },
+ {
+  "name": "EBCDIC card code",
+  "aliases": [
+   "Extended Hollerith",
+   "EBCDIC punched card code"
+  ],
+  "sub_kind": "Punched-card and telegraph",
+  "depth": "deep"
+ }
+]

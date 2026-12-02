@@ -1,0 +1,154 @@
+{
+ "character-encoding": [
+  {
+   "name": "T.50 (standard)",
+   "aliases": [
+    "T.50",
+    "IA5"
+   ],
+   "judge": "heisenbug",
+   "why": "ITU form of ISO 646"
+  },
+  {
+   "name": "KOI character encodings",
+   "aliases": [
+    "KOI"
+   ],
+   "judge": "heisenbug",
+   "why": "KOI8 family of Cyrillic encodings"
+  },
+  {
+   "name": "Perso-Arabic Script Code for Information Interchange",
+   "aliases": [
+    "PASCII"
+   ],
+   "judge": "heisenbug",
+   "why": "Named Perso-Arabic character code"
+  },
+  {
+   "name": "Portable character set",
+   "aliases": [
+    "POSIX portable character set"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Character set, no fixed byte values"
+  },
+  {
+   "name": "ISO/IEC 10367",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Standard defining 8-bit graphic sets"
+  },
+  {
+   "name": "ECMA-23",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 7-bit code, ASCII precursor"
+  },
+  {
+   "name": "ALCOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ALGOL-oriented historical character code"
+  },
+  {
+   "name": "Digital encoding of APL symbols",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Descriptive title, APL character mapping"
+  },
+  {
+   "name": "Cork encoding",
+   "aliases": [
+    "T1 encoding"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "TeX font encoding, glyph slots"
+  },
+  {
+   "name": "LY1 encoding",
+   "aliases": [
+    "LY1"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "TeX font encoding, glyph slots"
+  },
+  {
+   "name": "OML encoding",
+   "aliases": [
+    "OML"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "TeX math italic font encoding"
+  },
+  {
+   "name": "OMS encoding",
+   "aliases": [
+    "OMS"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "TeX math symbols font encoding"
+  },
+  {
+   "name": "OT1 encoding",
+   "aliases": [
+    "OT1"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Original TeX font encoding"
+  },
+  {
+   "name": "IEC-P27-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named coded character set"
+  },
+  {
+   "name": "ISO 6438",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "African coded character set standard"
+  },
+  {
+   "name": "INIS-8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named 8-bit character set"
+  },
+  {
+   "name": "Macintosh Latin encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple Latin character encoding"
+  },
+  {
+   "name": "Mojikyō",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Kanji character set with own numbering"
+  },
+  {
+   "name": "MouseText",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Apple II glyph set, borderline"
+  },
+  {
+   "name": "Six-bit character code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic family of encodings"
+  }
+ ]
+}

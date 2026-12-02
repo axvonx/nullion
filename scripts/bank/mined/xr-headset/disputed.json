@@ -1,0 +1,108 @@
+[
+ {
+  "name": "EyeTap",
+  "a": {
+   "name": "EyeTap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EyeTap (Wikipedia Category:Augmented reality (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Skully",
+  "a": {
+   "name": "Skully",
+   "aliases": [
+    "Skully (helmet)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Skully (helmet) (Wikipedia Category:Wearable devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vuzix",
+  "a": null,
+  "b": {
+   "name": "Vuzix",
+   "aliases": [
+    "Vuzix Blade",
+    "Vuzix M400"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Samsung Odyssey",
+  "a": null,
+  "b": {
+   "name": "Samsung Odyssey",
+   "aliases": [
+    "Odyssey+",
+    "HMD Odyssey"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vive Focus",
+  "a": null,
+  "b": {
+   "name": "Vive Focus",
+   "aliases": [
+    "HTC Vive Focus"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lynx",
+  "a": null,
+  "b": {
+   "name": "Lynx",
+   "aliases": [
+    "Lynx R-1"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rokid",
+  "a": null,
+  "b": {
+   "name": "Rokid",
+   "aliases": [
+    "Rokid Max",
+    "Rokid Glass"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lenovo Mirage",
+  "a": null,
+  "b": {
+   "name": "Lenovo Mirage",
+   "aliases": [
+    "Mirage Solo",
+    "Lenovo Mirage Solo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

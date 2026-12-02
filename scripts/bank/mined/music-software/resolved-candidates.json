@@ -1,0 +1,148 @@
+{
+ "music-software": [
+  {
+   "name": "Conductive",
+   "aliases": [
+    "conductive-base"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Haskell music library, obscure"
+  },
+  {
+   "name": "DrumCore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "drum loop software, maybe library"
+  },
+  {
+   "name": "LaLaVoice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "singing synth, unsure"
+  },
+  {
+   "name": "Moog Model 15",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "software emulation of hardware synth"
+  },
+  {
+   "name": "Sinsy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "singing synthesis system, unsure"
+  },
+  {
+   "name": "Vocaloid",
+   "aliases": [],
+   "judge": "leak",
+   "why": "singing voice synthesizer software"
+  },
+  {
+   "name": "SuperCollider",
+   "aliases": [],
+   "judge": "race",
+   "why": "live-coding synthesis language, in scope"
+  },
+  {
+   "name": "SynthFont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SoundFont MIDI player, borderline"
+  },
+  {
+   "name": "Scratch Live",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DJ performance software, borderline"
+  },
+  {
+   "name": "Fostex Foundation 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DAW software"
+  },
+  {
+   "name": "Maschine",
+   "aliases": [],
+   "judge": "race",
+   "why": "Native Instruments production software"
+  },
+  {
+   "name": "Record",
+   "aliases": [
+    "Record (software)"
+   ],
+   "judge": "heisenbug",
+   "why": "Propellerhead Record DAW"
+  },
+  {
+   "name": "Studio Pro",
+   "aliases": [
+    "Studio One"
+   ],
+   "judge": "leak",
+   "why": "PreSonus DAW, Studio One"
+  },
+  {
+   "name": "Z-Maestro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure, unsure of nature"
+  },
+  {
+   "name": "Digital Image Processing with Sound",
+   "aliases": [
+    "DIPS"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "image-to-sound tool, unsure"
+  },
+  {
+   "name": "KORG DS-10",
+   "aliases": [
+    "DS-10"
+   ],
+   "judge": "heisenbug",
+   "why": "Nintendo DS software synthesizer"
+  },
+  {
+   "name": "Sound Object Library",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "audio library, not application"
+  },
+  {
+   "name": "Vanguard",
+   "aliases": [
+    "Vanguard (synthesizer)"
+   ],
+   "judge": "heisenbug",
+   "why": "standalone software synthesizer"
+  },
+  {
+   "name": "Sweep",
+   "aliases": [
+    "Sweep (software)"
+   ],
+   "judge": "heisenbug",
+   "why": "audio editor, free software"
+  },
+  {
+   "name": "IxiQuarks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SuperCollider-based environment, obscure"
+  }
+ ]
+}

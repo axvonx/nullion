@@ -1,0 +1,83 @@
+
+== pipeline cs-theorem: scripts/bank/pipeline.py cs-theorem
+[cs-theorem] plan: running...
+[cs-theorem] plan: done in 8s
+[cs-theorem] harvest: running...
+[cs-theorem] harvest: done in 12s
+[cs-theorem] filter: running...
+  cs-theorem: batch-00.b: 41 kept
+  cs-theorem: batch-00.a: 45 kept
+[cs-theorem] filter: done in 22s
+[cs-theorem] compare: running...
+[cs-theorem] compare: done in 0s
+[cs-theorem] escalate: running...
+[cs-theorem] escalate: done in 7s
+[cs-theorem] merge: running...
+[cs-theorem] merge: done in 16s
+[cs-theorem] aliases: running...
+[cs-theorem] aliases: done in 10s
+[cs-theorem] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: head 23/42 common and mid probe answers playable (55%); all depths 28/72 (39%); 0 Inbox-only, 44 added to the Inbox; misses: Kleene's recursion theorem, Rice-Shapiro theorem, Post's theorem, Matiyasevich's theorem, s-m-n theorem, Immerman-Szelepcsényi theorem, Ladner's theorem, Baker-Gill-Solovay theorem, Håstad's switching lemma, Razborov-Rudich theorem, Barrington's theorem, Shannon's circuit lower bound ... (design/recall/cs-theorem-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! cs-theorem: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox cs-theorem: scripts/bank/promote-inbox.py cs-theorem
+cs-theorem: 1 promoted
+  stays (no source names it): - Kleene's recursion theorem (suggested: leak)
+  stays (no source names it): - Rice-Shapiro theorem (suggested: heisenbug)
+  stays (no source names it): - Post's theorem (suggested: race)
+  stays (no source names it): - Matiyasevich's theorem (suggested: race)
+  stays (no source names it): - s-m-n theorem (suggested: race)
+  stays (no source names it): - Immerman-Szelepcsényi theorem (suggested: leak)
+  stays (no source names it): - Ladner's theorem (suggested: race)
+  stays (no source names it): - Baker-Gill-Solovay theorem (suggested: race)
+  stays (no source names it): - Håstad's switching lemma (suggested: heisenbug)
+  stays (no source names it): - Razborov-Rudich theorem (suggested: heisenbug)
+  stays (no source names it): - Barrington's theorem (suggested: heisenbug)
+  stays (no source names it): - Shannon's circuit lower bound (suggested: heisenbug)
+  stays (no source names it): - Sorting lower bound theorem (suggested: leak)
+  stays (no source names it): - Schwartz-Zippel lemma (suggested: race)
+  stays (no source names it): - Akra-Bazzi theorem (suggested: heisenbug)
+  stays (no source names it): - Planar separator theorem (suggested: heisenbug)
+  stays (no source names it): - Dilworth's theorem (suggested: race)
+  stays (no source names it): - Yao's minimax principle (suggested: heisenbug)
+  stays (no source names it): - Kleene's theorem (suggested: leak)
+  stays (no source names it): - Rabin-Scott powerset construction (suggested: heisenbug)
+  stays (no source names it): - Chomsky-Schützenberger theorem (suggested: heisenbug)
+  stays (no source names it): - Parikh's theorem (suggested: heisenbug)
+  stays (no source names it): - Büchi's theorem (suggested: heisenbug)
+  stays (no source names it): - PACELC theorem (suggested: race)
+  stays (no source names it): - Byzantine Generals 3f+1 bound (suggested: race)
+  stays (no source names it): - Herlihy's consensus hierarchy (suggested: heisenbug)
+  stays (no source names it): - CALM theorem (suggested: heisenbug)
+  stays (no source names it): - Church-Rosser theorem (suggested: leak)
+  stays (no source names it): - Cut elimination theorem (suggested: race)
+  stays (no source names it): - Strong normalization theorem (suggested: race)
+  stays (no source names it): - Parametricity theorem (suggested: heisenbug)
+  stays (no source names it): - Shannon's channel coding theorem (suggested: npe)
+  stays (no source names it): - Chinese remainder theorem (suggested: npe)
+  stays (no source names it): - Goldreich-Levin theorem (suggested: race)
+  stays (no source names it): - Impagliazzo's hardcore lemma (suggested: heisenbug)
+  stays (no source names it): - Leftover hash lemma (suggested: heisenbug)
+  stays (no source names it): - Chernoff bound (suggested: leak)
+  stays (no source names it): - Hoeffding's inequality (suggested: leak)
+  stays (no source names it): - Universal approximation theorem (suggested: npe)
+  stays (no source names it): - VC theorem (suggested: race)
+  stays (no source names it): - Bayes' theorem (suggested: npe)
+  stays (no source names it): - Johnson-Lindenstrauss lemma (suggested: race)
+  stays (no source names it): - Cover's theorem (suggested: heisenbug)
+  stays (no source names it): - Sauer-Shelah lemma (suggested: heisenbug)
+  new answers need the names stages (links, search): Barwise compactness theorem
+1 lines promoted
+
+== pipeline cs-theorem (from recall): scripts/bank/pipeline.py cs-theorem --from recall
+[cs-theorem] plan: done (skipped)
+[cs-theorem] harvest: done (skipped)
+[cs-theorem] filter: done (skipped)
+[cs-theorem] compare: done (skipped)
+[cs-theorem] escalate: done (skipped)
+[cs-theorem] merge: done (skipped)
+[cs-theorem] aliases: done (skipped)
+[cs-theorem] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: head 23/43 common and mid probe answers playable (53%); all depths 28/73 (38%); 44 Inbox-only, 1 added to the Inbox; misses: Kleene's recursion theorem, Rice-Shapiro theorem, Post's theorem, Matiyasevich's theorem, s-m-n theorem, Immerman-Szelepcsényi theorem, Ladner's theorem, Baker-Gill-Solovay theorem, Håstad's switching lemma, Razborov-Rudich theorem, Barrington's theorem, Shannon's circuit lower bound ... (design/recall/cs-theorem-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

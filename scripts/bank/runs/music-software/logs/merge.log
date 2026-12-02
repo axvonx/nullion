@@ -1,0 +1,36 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py music-software /Users/axvon/nullion/scripts/bank/mined/music-software/final.json /Users/axvon/nullion/scripts/bank/mined/music-software/agreed /Users/axvon/nullion/scripts/bank/mined/music-software/resolved  [0s, exit 0]
+music-software: 28 new candidates -> /Users/axvon/nullion/scripts/bank/mined/music-software/final.json; 0 aliases added to bank/everyday-computing/music-software.md
+
+--- haiku call, 1s, exit 0, prompt 511 chars, stdout 36 chars
+{"0": "different", "1": "different"}
+stderr: usage: 1490 in, 16 out
+--- haiku call, 7s, exit 0, prompt 8687 chars, stdout 1038 chars
+{"bitflip":{"name":"YampaSynth","why":"A real Java software synthesizer that almost nobody would think of, but it is documented and verifiable."},"womm":[],"womm_none":"No candidate passes all three tests. The trackers (Renoise, ProTracker, FastTracker II) are sincere answers for anyone who knows music software, and Cakewalk is a mainstream DAW name. None is a named in-joke that players type to seem clever.","contenders":{"bitflip":[{"name":"Euterpea","why":"A Haskell library for music and sound, real and verifiable, though known in functional-programming circles."},{"name":"DarkWave Studio","why":"A small, obscure Windows DAW and modular host that few players would name."},{"name":"U-MYX","why":"A real but very obscure music mixing and creation program that almost nobody would type."}],"womm":[{"name":"Impulse Tracker","kind":"insider","why":"A demoscene-era DOS tracker that tracker veterans cite as a deep cut, but its reputation is mostly among specialists, so it likely fails the test that nobody types it sincerely."}]}}
+stderr: usage: 4849 in, 891 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/music-software/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+music-software: filled 28 answers
+then: npm run bank:index && npm test
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py music-software /Users/axvon/nullion/scripts/bank/mined/music-software/final.json /Users/axvon/nullion/scripts/bank/mined/music-software/agreed /Users/axvon/nullion/scripts/bank/mined/music-software/resolved  [0s, exit 0]
+music-software: 173 new candidates -> /Users/axvon/nullion/scripts/bank/mined/music-software/final.json; 8 aliases added to bank/everyday-computing/music-software.md
+
+--- haiku call, 1s, exit 0, prompt 661 chars, stdout 72 chars
+{"0": "different", "1": "different", "2": "different", "3": "different"}
+stderr: usage: 1555 in, 28 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/music-software/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+music-software: 147 new candidates to the Inbox
+then: npm run bank:index && npm test
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py music-software /Users/axvon/nullion/scripts/bank/mined/music-software/final.json /Users/axvon/nullion/scripts/bank/mined/music-software/agreed /Users/axvon/nullion/scripts/bank/mined/music-software/resolved  [0s, exit 0]
+music-software: 197 new candidates -> /Users/axvon/nullion/scripts/bank/mined/music-software/final.json; 0 aliases added to bank/everyday-computing/music-software.md
+
+--- haiku call, 1s, exit 0, prompt 895 chars, stdout 121 chars
+{"0": "same", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different"}
+stderr: usage: 1673 in, 46 out
+--- haiku call, 4s, exit 0, prompt 11165 chars, stdout 931 chars
+{"bitflip": {"name": "Hierarchical Music Specification Language", "why": "A real 1990s research language (HMSL) from Mills College for experimental composition, which almost no player would ever type."}, "womm": [], "womm_none": "The music-software answers that feel clever (SuperCollider, Csound, ChucK, Pure Data, Renoise) are well known to tech-literate players, who would type them sincerely, and the truly obscure ones carry no famous in-joke reputation.", "contenders": {"bitflip": [{"name": "SoundDroid", "why": "Lucasfilm's 1980s digital audio workstation is real and well documented, but almost nobody remembers it."}, {"name": "DIN Is Noise", "why": "A quirky open-source Linux synth whose name is a recursive joke, and few players would ever think of it."}, {"name": "Euterpea", "why": "A Haskell music library (successor to Haskore) that is real and verifiable but known only to functional programmers."}], "womm": []}}
+stderr: usage: 6359 in, 344 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/music-software/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+music-software: filled 196 answers
+then: npm run bank:index && npm test
+

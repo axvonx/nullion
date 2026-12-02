@@ -1,0 +1,1326 @@
+## source: kernel (head nouns: numbers, number, sequence, sequences, primes, triangle)
+   306  maximum number
+   199  total number
+   181  inode number
+   142  returns number
+   124  sequence number
+   120  block number
+   103  version number
+   102  return number
+    83  device number
+    79  port number
+    74  large number
+    72  magic number
+    71  count number
+    70  serial number
+    65  max number
+    59  minimum number
+    58  interrupt number
+    56  than number
+    55  limit number
+    54  error number
+    53  bit number
+    51  inode numbers
+    50  actual number
+    48  cpu number
+    46  are number
+    45  reduce number
+    45  minor number
+    44  specifies number
+    40  set number
+    39  major number
+    39  irq number
+    37  contains number
+    37  small number
+    36  calculate number
+    35  generation number
+    34  minor numbers
+    34  arbitrary number
+    33  line number
+    33  current number
+    32  following sequence
+    32  limited number
+    31  negative error number
+    31  positive number
+    30  random number
+    30  index number
+    29  requested number
+    29  group number
+    29  channel number
+    28  slot number
+    28  bus number
+    27  frame number
+    26  large numbers
+    25  device numbers
+    24  compute number
+    24  determine number
+    24  specified number
+    24  negative number
+    24  block numbers
+    24  counts number
+    22  magic numbers
+    22  port numbers
+    21  serial_number
+    21  card number
+    21  indicates number
+    20  fixed number
+    20  id number
+    20  pin number
+    19  node number
+    19  specify number
+    19  page frame number
+    18  sequence numbers
+    18  queue number
+    18  certain number
+    17  byte sequence
+    17  provides number
+    16  even number
+    16  default number
+    16  interface number
+    16  function number
+    16  sequence_number
+    16  variable number
+    16  into number
+    16  integer number
+    15  protocol number
+    15  bit numbers
+    15  reduces number
+    15  negative numbers
+    15  interrupt numbers
+    14  different number
+    14  command number
+    14  unique number
+    14  segment number
+    13  store number
+    13  change number
+    13  maximal number
+    13  lower number
+    13  command sequence
+    13  desired number
+    13  size number
+    13  type number
+    13  boot sequence
+    13  shows number
+    13  mode number
+    12  invalid number
+    12  check number
+    12  limits number
+    12  register number
+    12  call number
+    12  indicate number
+    12  page number
+    12  pad number
+    12  partition number
+    12  defines number
+    12  increase number
+    12  line numbers
+    12  tracks number
+    12  higher number
+    12  where number
+    12  leb number
+    12  select number
+    11  up number
+    11  update sequence
+    11  match number
+    11  decimal number
+    11  increasing number
+    11  cluster number
+    11  contains sequence
+    11  larger number
+    11  reducing number
+    11  sector number
+    11  gpio number
+    11  pin numbers
+    10  odd number
+    10  allocate number
+    10  real number
+    10  check sequence
+    10  adjust number
+    10  expected number
+    10  tcp sequence
+    10  exceed number
+    10  exact number
+    10  random numbers
+    10  possible number
+    10  version numbers
+    10  revision number
+    10  equal number
+    10  high number
+    10  record number
+    10  about number
+    10  logical block number
+    10  irq numbers
+    10  part number
+    10  contain number
+    10  serial numbers
+     9  int sequence
+     9  seq number
+     9  but number
+     9  callNumber
+     9  minimal number
+     9  next sequence
+     9  supported number
+     9  read number
+     9  h_sequence
+     9  report number
+     9  represents number
+     9  hex numbers
+     9  unit number
+     9  entry number
+     9  inode_number
+     9  plus number
+     9  syscall number
+     9  n number
+     9  times number
+     8  file number
+     8  escape sequence
+     8  based number
+     8  generation numbers
+     8  ioctl number
+     8  int number
+     8  start number
+     8  correct number
+     8  attribute number
+     8  track number
+     8  allowed number
+     8  initialization sequence
+     8  system call number
+     8  minor version number
+     8  determines number
+     8  disk block number
+     8  into sequence
+     8  average number
+     8  cpu numbers
+     8  non-zero number
+     8  call sequence
+     8  controls number
+     8  physical block number
+     8  major numbers
+     8  minimize number
+     8  show number
+     8  complex number
+     8  chip select number
+     7  update number
+     7  unsigned int sequence
+     7  message sequence
+     7  out number
+     7  current sequence
+     7  register numbers
+     7  control number
+     7  packet sequence
+     7  record sequence
+     7  channel numbers
+     7  key sequence
+     7  byte number
+     7  exceeds number
+     7  ioctl numbers
+     7  bus numbers
+     7  maximum possible number
+     7  checkpoint number
+     7  virtual block number
+     7  section number
+     7  find number
+     7  smaller number
+     7  small numbers
+     7  decimal numbers
+     7  parent inode number
+     7  increment sequence
+     7  index numbers
+     7  bad inode number
+     7  SMB2_PROTO_NUMBER
+     7  IndexNumber
+     7  minor device numbers
+     7  gives number
+     7  grace-period sequence
+     7  endian number
+     7  supports number
+     7  sets number
+     6  last sequence
+     6  error numbers
+     6  bytes number
+     6  ack sequence
+     6  point number
+     6  reset sequence
+     6  least number
+     6  key number
+     6  out sequence
+     6  start sequence
+     6  instance number
+     6  sequential number
+     6  device serial number
+     6  id numbers
+     6  major device number
+     6  instruction sequence
+     6  event number
+     6  integer numbers
+     6  increases number
+     6  processor number
+     6  signal number
+     6  bad magic number
+     6  log sequence
+     6  invalid inode number
+     6  ag number
+     6  counting number
+     6  mirror number
+     6  file block number
+     6  starting block number
+     6  nfs4_setup_sequence
+     6  j_commit_sequence
+     6  write number
+     6  above sequence
+     6  writing number
+     6  hexadecimal number
+     6  describes number
+     6  SerialNumber
+     6  valid index numbers
+     5  case number
+     5  estimated number
+     5  length number
+     5  read sequence
+     5  configurable number
+     5  obtain number
+     5  cap number
+     5  socket number
+     5  IP_CT_NUMBER
+     5  protocol numbers
+     5  correct sequence
+     5  once number
+     5  up sequence
+     5  contiguous sequence
+     5  initial sequence
+     5  are sequence
+     5  maximum supported number
+     5  stores number
+     5  increment number
+     5  controller number
+     5  default maximum number
+     5  unlimited number
+     5  init sequence
+     5  handle number
+     5  whether number
+     5  offset number
+     5  identification number
+     5  highest attribute number
+     5  level number
+     5  different numbers
+     5  pseudo-random number
+     5  v4l2_ctrl_av1_sequence
+     5  v4l2_ctrl_mpeg2_sequence
+     5  also number
+     5  restartable sequence
+     5  device minor number
+     5  function numbers
+     5  frame_number
+     5  required number
+     5  model number
+     5  adding number
+     5  minor device number
+     5  segment numbers
+     5  hexadecimal numbers
+     5  u64 number
+     5  highest number
+     5  sufficient number
+     5  increased number
+     5  approximate number
+     5  descriptor number
+     5  file descriptor number
+     5  convert number
+     5  smallest number
+     5  estimate number
+     5  blocks number
+     5  display number
+     5  otherwise number
+     5  returned number
+     5  very large number
+     5  low number
+     5  right number
+     5  ext4_get_group_number
+     5  vol_serial_number
+     5  bit inode numbers
+     5  bit block number
+     5  digit version number
+     5  node numbers
+     5  records number
+     5  limiting number
+     5  hardware interrupt number
+     5  linux irq number
+     5  process number
+     5  sectors number
+     5  success number
+     5  retrieve number
+     5  provide number
+     5  query number
+     5  source number
+     5  names numbers
+     5  set maximum number
+     5  programming sequence
+     5  i2c bus number
+     5  request number
+     5  gpio pin number
+     5  endpoint number
+     5  desired pad number
+     5  format contains sequence
+     4  reduced number
+     4  mark number
+     4  session number
+     4  __cookie_v4_init_sequence
+     4  big number
+     4  prime number
+     4  wrong number
+     4  changes number
+     4  data sequence
+     4  against number
+     4  icmp6_sequence
+     4  old number
+     4  past number
+     4  current cpu number
+     4  expected sequence
+     4  higher sequence
+     4  random sequence
+     4  seq numbers
+     4  program number
+     4  algorithm number
+     4  infinite number
+     4  second number
+     4  tsn number
+     4  stream number
+     4  assign sequence
+     4  back number
+     4  frame sequence
+     4  fd number
+     4  kernel version number
+     4  frame check sequence
+     4  video sequence
+     4  maximum allowed number
+     4  major version number
+     4  family number
+     4  indicating number
+     4  transaction sequence
+     4  specifying number
+     4  lh_sequence
+     4  next checkpoint number
+     4  file inode number
+     4  firmware version number
+     4  log tcp sequence
+     4  iSerialNumber
+     4  define number
+     4  passed number
+     4  unique sequence
+     4  set sequence
+     4  subtract number
+     4  keep number
+     4  available number
+     4  pid number
+     4  power-of-2 number
+     4  checks sequence
+     4  inode generation number
+     4  integral number
+     4  bitmap block number
+     4  data block number
+     4  stripe number
+     4  sector numbers
+     4  CB_SEQUENCE
+     4  configured number
+     4  commit number
+     4  logical eraseblock number
+     4  eraseblock number
+     4  leb numbers
+     4  cause number
+     4  target number
+     4  virtual cluster number
+     4  glock_number
+     4  pass number
+     4  half number
+     4  region number
+     4  lowest number
+     4  unique serial number
+     4  describing number
+     4  huge number
+     4  big endian number
+     4  includes number
+     4  interrupt source number
+     4  section numbers
+     4  adapter number
+     4  address number
+     4  hypercall number
+     4  einval number
+     4  drain sequence
+     3  particular number
+     3  tt version number
+     3  predefined number
+     3  received sequence number
+     3  bInterfaceNumber
+     3  illegal byte sequence
+     3  __cookie_v6_init_sequence
+     3  whose number
+     3  indicated number
+     3  typical sequence
+     3  store sequence
+     3  tcp sequence number
+     3  ack number
+     3  remaining number
+     3  what number
+     3  bucket number
+     3  previous sequence
+     3  computes number
+     3  packets sequence
+     3  either sequence
+     3  gre sequence
+     3  assign number
+     3  thus number
+     3  valid number
+     3  non-negative number
+     3  reflect number
+     3  decrease number
+     3  DEVLINK_ATTR_PORT_PCI_SF_NUMBER
+     3  DEVLINK_ATTR_PORT_PCI_PF_NUMBER
+     3  requested numbers
+     3  authentication algorithm number
+     3  minimise number
+     3  finite number
+     3  whether sequence
+     3  header sequence
+     3  stream sequence
+     3  shutdown sequence
+     3  max total number
+     3  starting sequence
+     3  add number
+     3  control sequence
+     3  output number
+     3  identifier number
+     3  event sequence
+     3  local port number
+     3  base number
+     3  bad sequence
+     3  ioctl command number
+     3  syscall numbers
+     3  pci bus number
+     3  button number
+     3  mpeg-2 sequence
+     3  av1 sequence
+     3  V4L2_CID_STATELESS_AV1_SEQUENCE
+     3  tcp port number
+     3  product number
+     3  V4L2_CTRL_TYPE_AV1_SEQUENCE
+     3  V4L2_CTRL_TYPE_MPEG2_SEQUENCE
+     3  maximum total number
+     3  group numbers
+     3  msr number
+     3  device major number
+     3  change inode number
+     3  end checkpoint number
+     3  start checkpoint number
+     3  drive number
+     3  parameter number
+     3  catalog number
+     3  usb bus number
+     3  u32 number
+     3  current block number
+     3  logical number
+     3  volume number
+     3  window number
+     3  signed number
+     3  document number
+     3  core number
+     3  follow sequence
+     3  copies sequence
+     3  allocated number
+     3  unexpected number
+     3  last number
+     3  free number
+     3  initial number
+     3  chosen number
+     3  at number
+     3  absolute number
+     3  down number
+     3  reserve number
+     3  make number
+     3  reasonable number
+     3  block device number
+     3  matching number
+     3  pidfd number
+     3  positive error number
+     3  comparing sequence
+     3  against sequence
+     3  cycle number
+     3  xfs_iomap_inode_sequence
+     3  checkpoint sequence
+     3  perform number
+     3  commit sequence
+     3  are numbers
+     3  recalculate number
+     3  exactly number
+     3  exact sequence
+     3  smaller block number
+     3  relative block number
+     3  extent number
+     3  disk block numbers
+     3  lower inode number
+     3  btrfs_set_inode_number
+     3  qgroup numbers
+     3  decrement number
+     3  time sequence
+     3  non-zero numbers
+     3  start block number
+     3  leaf number
+     3  slot sequence
+     3  OP_SEQUENCE
+     3  csr_sequence
+     3  nfsd4_sequence
+     3  nfs4_init_sequence
+     3  decode sequence
+     3  sure sequence
+     3  utf-8 sequence
+     3  longest sequence
+     3  calculates number
+     3  unless number
+     3  table block number
+     3  logical cluster number
+     3  large positive number
+     3  sd_log_sequence
+     3  higher numbers
+     3  block group number
+     3  zero number
+     3  valid sequence
+     3  s_sequence
+     3  j_transaction_sequence
+     3  errno number
+     3  virtual block numbers
+     3  invalid session number
+     3  ChannelSequence
+     3  server inode numbers
+     3  s_serial_number
+     3  suspend sequence
+     3  containing number
+     3  know number
+     3  long sequence
+     3  linux interrupt number
+     3  hardware irq number
+     3  increasing sequence
+     3  larger numbers
+     3  affects number
+     3  where numbers
+     3  flush sequence
+     3  generate number
+     3  enough number
+     3  power numbers
+     3  domain number
+     3  encodes number
+     3  name number
+     3  load sequence
+     3  vector number
+     3  you number
+     3  pci bus numbers
+     3  entries number
+     3  mode numbers
+     3  defined number
+     3  actual numbers
+     3  metadata blocks number
+     3  blocks total number
+     3  module version number
+     3  part_number
+     3  configuration sequence
+     3  change sequence
+     3  over number
+     3  build number
+     3  x number
+     3  eliminate number
+     3  part numbers
+     3  usb device number
+     3  vesa mode number
+     3  hex number
+     3  ordered sequence
+     3  modulator index number
+     3  little endian number
+     3  itu-r line numbers
+     3  pcm device number
+     3  show serial number
+     3  interrupt line number
+     3  o device number
+     2  current line number
+     2  broadcast sequence
+     2  within sequence
+     2  shift sequence
+     2  table version number
+     2  duplicate sequence number
+     2  delivery sequence
+     2  node sequence
+     2  next sequence number
+     2  name sequence
+     2  keeping number
+     2  note number
+     2  driver number
+     2  BPF_F_SEQ_NUMBER
+     2  bad message sequence
+     2  real numbers
+     2  ppp_unit_number
+     2  binary number
+     2  unsigned int number
+     2  port_number
+     2  source port number
+     2  u8 number
+     2  end sequence
+     2  next number
+     2  sack sequence
+     2  both sequence
+     2  greater than number
+     2  accurate numbers
+     2  global sequence number
+     2  gc sequence
+     2  syn sequence
+     2  returns negative number
+     2  save number
+     2  NFT_TUNNEL_F_SEQ_NUMBER
+     2  active connection number
+     2  connection number
+     2  client port number
+     2  path number
+     2  according number
+     2  otherwise sequence
+     2  server port number
+     2  sadb_x_sa2_sequence
+     2  highest sequence
+     2  RXRPC_ACK_OUT_OF_SEQUENCE
+     2  key_number
+     2  interface version number
+     2  sacked sequence
+     2  cookie_v4_init_sequence
+     2  secure sequence
+     2  date sequence
+     2  excess number
+     2  passing number
+     2  len number
+     2  high sequence
+     2  segment sequence
+     2  tcp_sequence
+     2  identical sequence
+     2  newer sequence
+     2  send sequence
+     2  allow large numbers
+     2  rpc program number
+     2  ip port number
+     2  min number
+     2  transport protocol number
+     2  full number
+     2  service number
+     2  decrypted sequence
+     2  needed number
+     2  DEVLINK_ATTR_PORT_PCI_VF_NUMBER
+     2  DEVLINK_ATTR_PORT_NUMBER
+     2  pci function number
+     2  DEVLINK_ATTR_INFO_SERIAL_NUMBER
+     2  off sequence
+     2  bit_number
+     2  map sequence
+     2  packet sequence number
+     2  monotonically increasing number
+     2  compare numbers
+     2  minus number
+     2  data number
+     2  lowest tsn number
+     2  request sequence
+     2  SCTP_GET_ASSOC_NUMBER
+     2  list number
+     2  client sequence
+     2  assign_number
+     2  notification sequence
+     2  cookie_v6_init_sequence
+     2  max_hbh_opts_number
+     2  max_dst_opts_number
+     2  print number
+     2  odd numbers
+     2  determined number
+     2  active sequence
+     2  seen sequence
+     2  sure number
+     2  counter number
+     2  map numbers
+     2  system call numbers
+     2  call numbers
+     2  file serial number
+     2  link number
+     2  used command number
+     2  input number
+     2  FF_TRIANGLE
+     2  assigns sequence
+     2  drm card number
+     2  fragment number
+     2  key version number
+     2  backend number
+     2  guest page number
+     2  message version number
+     2  virtual function number
+     2  receive packet sequence
+     2  parent inode numbers
+     2  message number
+     2  bit sequence number
+     2  acknowledgment number
+     2  versioning number
+     2  modification number
+     2  file modification number
+     2  pseudo-random numbers
+     2  match sequence
+     2  h264 sequence
+     2  gaussian random numbers
+     2  frame id number
+     2  addr number
+     2  address family number
+     2  p_mpeg2_sequence
+     2  p_av1_sequence
+     2  format number
+     2  frame_sequence
+     2  rule number
+     2  rule_number
+     2  usb frame number
+     2  offset sequence
+     2  indicates maximum number
+     2  command numbers
+     2  flag number
+     2  logical cpu number
+     2  linux cpu number
+     2  due sequence
+     2  encode number
+     2  assembly instruction sequence
+     2  on-disk inode number
+     2  segment_number
+     2  starting cluster number
+     2  medium catalog number
+     2  current system-wide number
+     2  system-wide number
+     2  type numbers
+     2  logical unit number
+     2  fixed-point numbers
+     2  flags number
+     2  udp port numbers
+     2  tcp port numbers
+     2  configuring number
+     2  repeated start sequence
+     2  parameter group number
+     2  returns color number
+     2  color number
+     2  identifies number
+     2  netfilter hook number
+     2  hook number
+     2  active number
+     2  device_number
+     2  u8 sequence
+     2  msi number
+     2  inventory number
+     2  processor inventory number
+     2  silly number
+     2  parent slot number
+     2  fibonacci sequence
+     2  octal number
+     2  copy sequence
+     2  bigger than number
+     2  range numbers
+     2  scan number
+     2  track numbers
+     2  aggregate number
+     2  lock_sequence
+     2  means number
+     2  complete sequence
+     2  calculate total number
+     2  pressure number
+     2  excessive number
+     2  global number
+     2  effective number
+     2  scale number
+     2  decrementing number
+     2  double number
+     2  mm sequence
+     2  global generation number
+     2  result number
+     2  return inode number
+     2  casting negative numbers
+     2  since number
+     2  user-specified maximum number
+     2  terms number
+     2  escaped sequence
+     2  i_sequence
+     2  unique inode number
+     2  assigned number
+     2  rtext number
+     2  summary block number
+     2  starting rtext number
+     2  next block number
+     2  quota update sequence
+     2  last inode number
+     2  provided number
+     2  bad number
+     2  cycle numbers
+     2  following number
+     2  current cycle number
+     2  reject inode numbers
+     2  random generation number
+     2  rg_number
+     2  ag_number
+     2  off number
+     2  bcount number
+     2  valid generation number
+     2  child block number
+     2  bumping sequence
+     2  smaller numbers
+     2  bad inode numbers
+     2  compare number
+     2  ag inode number
+     2  target inode number
+     2  possible inode number
+     2  bump number
+     2  entry inode number
+     2  old inode number
+     2  keeps number
+     2  allocated block number
+     2  returned block number
+     2  absolute maximum number
+     2  leaf block number
+     2  free block number
+     2  file sequence
+     2  current bit number
+     2  word number
+     2  entry numbers
+     2  log number
+     2  swap file number
+     2  register sequence
+     2  higher inode number
+     2  btrfs_inode_sequence
+     2  maximize number
+     2  getting number
+     2  data numbers
+     2  space numbers
+     2  zone number
+     2  btrfs_set_inode_sequence
+     2  actual block number
+     2  allow sequence
+     2  matches number
+     2  return sequence
+     2  ridiculous number
+     2  directory sequence
+     2  increment directory sequence
+     2  unit numbers
+     2  data unit number
+     2  data unit numbers
+     2  fscrypt_hash_inode_number
+     2  map inode numbers
+     2  mount serial number
+     2  allocation group number
+     2  starting bit number
+     2  iag number
+     2  page block number
+     2  OP_CB_SEQUENCE
+     2  invalid sequence
+     2  but sequence
+     2  nfsd4_encode_sequence
+     2  fsid number
+     2  id sequence
+     2  nfs4_call_sync_sequence
+     2  nfs4_callback_sequence
+     2  decode_sequence
+     2  encode_sequence
+     2  nfs_wait_on_sequence
+     2  setup sequence
+     2  current utf-8 sequence
+     2  shortest sequence
+     2  limits sequence
+     2  byte utf-8 sequence
+     2  equivalent sequence
+     2  ubi device number
+     2  gc leb number
+     2  branch slot number
+     2  pnode number
+     2  nnode number
+     2  node leb number
+     2  head number
+     2  journal head number
+     2  containing sequence
+     2  check commit number
+     2  high inode number
+     2  orphan inode numbers
+     2  truncate sequence
+     2  inc_session_sequence
+     2  across number
+     2  AGE_EXTENT_CACHE_SHRINK_NUMBER
+     2  READ_EXTENT_CACHE_SHRINK_NUMBER
+     2  opaque byte sequence
+     2  collect number
+     2  adjust_flush_cache_number
+     2  end segment number
+     2  bogus number
+     2  iteration number
+     2  slot numbers
+     2  adds number
+     2  we count number
+     2  sorted number
+     2  based numbers
+     2  mmp sequence
+     2  most number
+     2  consider following sequence
+     2  tid_t sequence
+     2  scanning sequence
+     2  JBD2_MAGIC_NUMBER
+     2  bit block numbers
+     2  initialize number
+     2  j_tail_sequence
+     2  page numbers
+     2  invalid checkpoint number
+     2  invalid segment number
+     2  non-reserved inode numbers
+     2  real inode numbers
+     2  SMB1_PROTO_NUMBER
+     2  VolumeSerialNumber
+     2  retrieve inode number
+     2  update inode number
+     2  CIFSGetSrvInodeNumber
+     2  reset bytes number
+     2  tNumber
+     2  volume sequence
+     2  skip volume sequence
+     2  verify sequence
+     2  mft_record_number
+     2  update sequence number
+     2  mft record number
+     2  including sequence
+     2  verify number
+     2  enumeration sequence
+     2  instance numbers
+     2  format version number
+     2  coded sequence
+     2  through number
+     2  data version number
+     2  dc_wake_sequence
+     2  dc_work_sequence
+     2  hfsplus_fixup_legacy_sequences
+     2  assembly sequence
+     2  associated inode number
+     2  state number
+     2  negative errno number
+     2  called number
+     2  restart sequence
+     2  dma channel number
+     2  digit number
+     2  configured maximum number
+     2  below number
+     2  wake number
+     2  restrict number
+     2  raw number
+     2  than raw number
+     2  hardware interrupt numbers
+     2  allocated irq number
+     2  hwirq number
+     2  hw irq number
+     2  increments number
+     2  represent number
+     2  resume sequence
+     2  since numbers
+     2  dependent number
+     2  improve number
+     2  target cpu number
+     2  monotonically increasing sequence
+     2  complex sequence
+     2  floating point number
+     2  time number
+     2  test number
+     2  snapshotting sequence
+     2  gp sequence
+     2  expedited_sequence
+     2  power-of-two number
+     2  thread number
+     2  track sequence
+     2  possible sequence
+     2  returns sequence
+     2  cpu_number
+     2  subprog number
+     2  repeat number
+     2  makes number
+     2  invalid cpu number
+     2  minimizes number
+     2  token number
+     2  based partition number
+     2  showing numbers
+     2  measured number
+     2  like sequence
+     2  hibernation sequence
+     2  see number
+     2  keyring serial number
+     2  irq irq number
+     2  linux irq numbers
+     2  general sequence
+     2  magic name number
+     2  support number
+     2  devinit sequence
+     2  gpu boot sequence
+     2  executed sequence
+     2  follows sequence
+     2  displays number
+     2  but numbers
+     2  echo number
+     2  wakeup sequence
+     2  subdevice number
+     2  secure random number
+     2  distinguishing version number
+     2  large enough number
+     2  benchmark numbers
+     2  clearing sequence
+     2  greater number
+     2  bhb clearing sequence
+     2  are decimal numbers
+     2  threshold number
+     2  unsigned number
+     2  video mode number
+     2  item number
+     2  order number
+     2  host number
+     2  hca_handle maximum number
+     2  alloc_fail number
+     2  hca_object maximum number
+     2  valid numbers
+     2  finding number
+     2  nonzero number
+     2  unit serial number
+     2  retpoline sequence
+     2  resulting number
+     2  dimm number
+     2  following numbers
+     2  capability number
+     2  precise number
+     2  exceeding number
+     2  creates number
+     2  feature args number
+     2  args number
+     2  create number
+     2  model numbers
+     2  tuner number
+     2  space sequence
+     2  write sequence
+     2  positive numbers
+     2  sends number
+     2  increasing numbers
+     2  modify number
+     2  product serial number
+     2  monitors sequence
+     2  contain numbers
+     2  point numbers
+     2  samples number
+     2  assumes controller number
+     2  restricts number
+     2  wrapped sequence
+     2  against wrapped sequence
+     2  bank number
+     2  integer maximum number
+     2  adjusting number
+     2  bit serial number
+     2  mitigate number
+     2  twice number
+     2  code sequence
+     2  expect number
+     2  implements number
+     2  comprises number
+     2  power sequence
+     2  acknowledge number
+     2  reconfiguration sequence
+     2  loading sequence
+     2  wrong ioctl number
+     2  via sequence
+     2  hardware pin numbers
+     2  being number
+     2  hardware number
+     2  device node number
+     2  vbi line number
+     2  configure number
+     2  device minor numbers
+     2  adapter numbers
+     2  engine number
+     2  ordinal number
+     2  test sequence
+     2  interrupt vector number
+     2  calling sequence
+     2  general error numbers
+     2  physical frame number
+     2  guest frame number
+     2  restore sequence
+     2  pe number
+     2  server numbers
+     2  interrupt server numbers
+     2  ump group number
+     2  assigned device number
+     2  signed numbers
+     2  interface numbers
+     2  arbitrarily large number
+     2  current grace-period sequence
+     2  just number
+     2  piping number
+     2  feature number
+     2  providing number
+     2  request line number
+     2  arm document number
+     2  group id numbers
+     2  different magic numbers
+     2  allocated minor numbers
+     2  resolution change sequence
+     2  enqueue number
+     2  start line numbers
+     2  field number
+     2  encoding sequence
+     2  node major number
+     2  node minor number
+     2  suitable prime number
+     2  prints number
+     2  midi device number
+     2  stop sequence
+     2  client number
+     2  substream number
+     2  codec number
+     2  equivalent number
+     2  line request number
+     2  gpo line number
+     2  pwm number
+     2  deassert sequence
+     2  local irq number
+     2  decreases number
+     2  select partition number
+     2  around number
+## source: src/cpython (head nouns: numbers, number, sequence, sequences, primes, triangle)
+    32  return number
+    25  maximum number
+    24  total number
+    23  line number
+    14  returns number
+    14  version number
+    13  floating-point number
+    12  escape sequence
+    11  complex numbers
+    11  port number
+    10  line numbers
+     9  real number
+     9  byte sequence
+     8  floating-point numbers
+     8  decimal number
+     8  positive number
+     8  than number
+     7  complex number
+     7  are sequence
+     7  large number
+     7  column number
+     7  provides number
+     6  count number
+     6  specifies number
+     6  negative numbers
+     5  signal number
+     5  return sequence
+     5  exact number
+     5  fixed number
+     5  defines number
+     5  negative number
+     5  limit number
+     5  error number
+     4  into sequence
+     4  giving number
+     4  arbitrary number
+     4  are number
+     4  positive numbers
+     4  displays number
+     4  optional sequence
+     4  pseudo-random number
+     4  into number
+     4  random number
+     4  variable number
+     3  actual number
+     3  integer number
+     3  list numbers
+     3  source line number
+     3  sets number
+     3  small number
+     3  match number
+     3  real numbers
+     3  end line number
+     3  current line number
+     3  encoded byte sequence
+     3  immutable sequence
+     3  specified number
+     3  bit number
+     3  wrong number
+     3  non-empty sequence
+     3  random numbers
+     3  version numbers
+     2  where sequence
+     2  built-in sequence
+     2  arbitrary sequence
+     2  include numbers
+     2  large numbers
+     2  larger number
+     2  value sequence
+     2  week number
+     2  device number
+     2  sorted sequence
+     2  both sequence
+     2  MutableSequence
+     2  reduce number
+     2  backslashed escape sequence
+     2  representing number
+     2  minus number
+     2  reused number
+     2  n_waiting number
+     2  most number
+     2  parties number
+     2  default number
+     2  day number
+     2  build number
+     2  determines number
+     2  column numbers
+     2  valid sequence
+     2  valid number
+     2  are numbers
+     2  magic number
+     2  generation number
+     2  providing sequence
+     2  rational number
+     2  breakpoint number
+     2  argument sequence
+     2  contains number
+     2  short sequence
+     2  special short sequence
+     2  unique sequence
+     2  device major number
+     2  device minor number
+     2  minor number
+     2  major number
+     2  priority_number
+     2  specifying number
+     2  limited number
+     2  object sequence
+     2  line_number
+     2  control number
+     2  non-zero number
+     2  group number
+     2  lineno line number
+     2  signal numbers
+     2  correct number
+     2  returned numbers
+     2  long sequence
+     2  list sequence
+     2  match sequence
+     2  controls number
+     2  produces sequence
+     2  structured sequence
+     2  decimal numbers
+     2  returns sequence
+     2  specify number
+     2  rounds number
+     2  formats number
+     2  ansi escape sequence
+     2  optional port number
+     2  message number
+     2  minimum number
+     2  avoids number
+     2  pseudorandom number
+     2  default pseudo-random number
+     2  generating random numbers
+     2  nonzero number
+     2  normal number
+     2  finite number
+     2  support complex numbers
+     2  major version number
+     2  offers number
+     2  from_number
+     2  inode number
+     2  st_nlink number

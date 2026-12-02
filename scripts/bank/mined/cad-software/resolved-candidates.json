@@ -1,0 +1,110 @@
+{
+ "cad-software": [
+  {
+   "name": "AutoCAD Architecture",
+   "aliases": [],
+   "judge": "race",
+   "why": "separate Autodesk architectural CAD product"
+  },
+  {
+   "name": "RattleCAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bicycle frame CAD program"
+  },
+  {
+   "name": "Russian Geometric Kernel",
+   "aliases": [
+    "RGK"
+   ],
+   "judge": "heisenbug",
+   "why": "named geometry kernel"
+  },
+  {
+   "name": "Grasshopper 3D",
+   "aliases": [
+    "Grasshopper"
+   ],
+   "judge": "race",
+   "why": "parametric modeling environment for Rhino"
+  },
+  {
+   "name": "Autodesk 123D",
+   "aliases": [
+    "123D",
+    "123D Design"
+   ],
+   "judge": "race",
+   "why": "Autodesk hobbyist CAD suite"
+  },
+  {
+   "name": "ASD OptiPlant",
+   "aliases": [
+    "OptiPlant"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "plant layout; unsure it's CAD"
+  },
+  {
+   "name": "OpenVSP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "parametric aircraft geometry modeler"
+  },
+  {
+   "name": "Computervision",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "company, CADDS vendor; not program"
+  },
+  {
+   "name": "Applicon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "company, historical CAD systems"
+  },
+  {
+   "name": "SCALD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "historical EDA schematic system"
+  },
+  {
+   "name": "Digigraphics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "historical Itek CAD system"
+  },
+  {
+   "name": "Archimedes",
+   "aliases": [
+    "Archimedes (CAD)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ambiguous name; obscure CAD program"
+  },
+  {
+   "name": "Visioncivil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "civil design software"
+  },
+  {
+   "name": "ColorCAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CAM program for engraving"
+  },
+  {
+   "name": "Delcam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "company, not a program"
+  }
+ ]
+}

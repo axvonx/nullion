@@ -1,0 +1,4 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py integer-sequence  [14s, exit 0]
+integer-sequence: 2624 mined lines from 13 sources -> 3 batches in scripts/bank/mined/integer-sequence
+next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
+

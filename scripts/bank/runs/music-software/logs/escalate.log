@@ -1,0 +1,23 @@
+--- gemini via claude:claude-sonnet-5-5 call, 6s, exit 0, prompt 5520 chars, stdout 371 chars
+{"files": {"scripts/bank/mined/music-software/resolved-00-candidates.json": {"music-software": [{"name": "Csound", "aliases": [], "judge": "leak", "why": "Named sound language, explicitly in scope"}, {"name": "U-MYX", "aliases": [], "judge": "heisenbug", "why": "Audio tracker per Wikipedia category"}]}, "scripts/bank/mined/music-software/resolved-00-aliases.json": {}}}
+stderr: usage: 5402 in, 572 out
+--- gemini via claude:claude-sonnet-5-5 call, 20s, exit 0, prompt 5521 chars, stdout 3533 chars
+: [], "judge": "heisenbug", "why": "Singing voice synthesis system"},
+{"name": "Sound Object Library", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "Audio library, not application"},
+{"name": "TiMidity++", "aliases": ["TiMidity"], "judge": "race", "why": "Software MIDI synthesizer"},
+{"name": "Vanguard", "aliases": [], "judge": "heisenbug", "why": "Standalone software synthesizer"},
+{"name": "Vocalina", "aliases": [], "judge": "heisenbug", "why": "Vocal synthesis software"},
+{"name": "B-Step Sequencer", "aliases": [], "judge": "heisenbug", "why": "MIDI step sequencer"},
+{"name": "Mixxx", "aliases": [], "judge": "race", "why": "Live DJ performance software"},
+{"name": "Sweep", "aliases": [], "judge": "heisenbug", "why": "Open source audio editor"},
+{"name": "Music 2000", "aliases": ["Music 3000"], "judge": "heisenbug", "why": "Music creation software"},
+{"name": "IxiQuarks", "aliases": [], "judge": "heisenbug", "why": "SuperCollider live-coding environment"},
+{"name": "Traktor", "aliases": [], "judge": "race", "why": "Live DJ performance software"},
+{"name": "VirtualDJ", "aliases": [], "judge": "race", "why": "Live DJ performance software"},
+{"name": "Conductive", "aliases": ["conductive-base"], "judge": "heisenbug", "confidence": "low", "why": "Haskell music library, obscure"},
+{"name": "Ocenaudio", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "General audio editor"}
+]}, "scripts/bank/mined/music-software/resolved-00-aliases.json": {}}}
+stderr: usage: 9197 in, 3173 out
+--- gemini via claude:claude-sonnet-5-5 call, 23s, exit 0, prompt 5521 chars, stdout 4860 chars
+{"name":"SynthFont","aliases":[],"judge":"heisenbug","confidence":"low","why":"SoundFont MIDI player, borderline"},{"name":"Scratch Live","aliases":[],"judge":"heisenbug","confidence":"low","why":"DJ performance software, borderline"},{"name":"Fostex Foundation 2000","aliases":[],"judge":"heisenbug","why":"DAW software"},{"name":"Maschine","aliases":[],"judge":"race","why":"Native Instruments production software"},{"name":"Record","aliases":["Record (software)"],"judge":"heisenbug","why":"Propellerhead Record DAW"},{"name":"Studio Pro","aliases":["Studio One"],"judge":"leak","why":"PreSonus DAW, Studio One"},{"name":"Z-Maestro","aliases":[],"judge":"heisenbug","confidence":"low","why":"obscure, unsure of nature"},{"name":"Digital Image Processing with Sound","aliases":["DIPS"],"judge":"heisenbug","confidence":"low","why":"image-to-sound tool, unsure"},{"name":"KORG DS-10","aliases":["DS-10"],"judge":"heisenbug","why":"Nintendo DS software synthesizer"},{"name":"Sound Object Library","aliases":[],"judge":"heisenbug","confidence":"low","why":"audio library, not application"},{"name":"Vanguard","aliases":["Vanguard (synthesizer)"],"judge":"heisenbug","why":"standalone software synthesizer"},{"name":"Sweep","aliases":["Sweep (software)"],"judge":"heisenbug","why":"audio editor, free software"},{"name":"IxiQuarks","aliases":[],"judge":"heisenbug","confidence":"low","why":"SuperCollider-based environment, obscure"}]},"scripts/bank/mined/music-software/resolved-00-aliases.json":{}}}
+stderr: usage: 7845 in, 3664 out

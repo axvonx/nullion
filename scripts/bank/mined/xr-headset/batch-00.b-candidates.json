@@ -1,0 +1,447 @@
+{
+ "xr-headset": [
+  {
+   "name": "Oculus Rift",
+   "aliases": [
+    "Rift",
+    "Oculus Rift CV1",
+    "Oculus Rift S",
+    "Rift S",
+    "Rift DK1",
+    "Rift DK2",
+    "drv_oculus_rift",
+    "drv_oculus_rift_s"
+   ],
+   "judge": "off-by-one",
+   "evidence": "drv_oculus_rift (OpenHMD/OpenHMD/src (dir names))"
+  },
+  {
+   "name": "HTC Vive",
+   "aliases": [
+    "Vive",
+    "HTC Vive XR Elite",
+    "Vive XR Elite",
+    "Vive Pro",
+    "drv_htc_vive"
+   ],
+   "judge": "off-by-one",
+   "evidence": "drv_htc_vive (OpenHMD/OpenHMD/src (dir names))"
+  },
+  {
+   "name": "Meta Quest",
+   "aliases": [
+    "Quest",
+    "Oculus Quest",
+    "Quest 2",
+    "Meta Quest 3",
+    "Meta Quest 3S",
+    "Meta Quest Pro",
+    "Quest Pro",
+    "Quest 3"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Meta Quest (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Microsoft HoloLens",
+   "aliases": [
+    "HoloLens",
+    "HoloLens 2"
+   ],
+   "judge": "off-by-one",
+   "evidence": "HoloLens 2 (Wikipedia Category:Wearable devices (article titles))"
+  },
+  {
+   "name": "Google Cardboard",
+   "aliases": [
+    "Cardboard"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Google Cardboard (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Apple Vision Pro",
+   "aliases": [
+    "Vision Pro"
+   ],
+   "judge": "npe",
+   "evidence": "Apple Vision Pro (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "PlayStation VR",
+   "aliases": [
+    "PSVR",
+    "PS VR",
+    "PlayStation VR2",
+    "PS VR2",
+    "PSVR2",
+    "drv_psvr"
+   ],
+   "judge": "npe",
+   "evidence": "drv_psvr (OpenHMD/OpenHMD/src (dir names))"
+  },
+  {
+   "name": "Valve Index",
+   "aliases": [
+    "Index"
+   ],
+   "judge": "npe",
+   "evidence": "Valve Index (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Oculus Go",
+   "aliases": [
+    "Go"
+   ],
+   "judge": "npe",
+   "evidence": "Oculus Go (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Magic Leap",
+   "aliases": [
+    "Magic Leap 1",
+    "Magic Leap 2"
+   ],
+   "judge": "npe",
+   "evidence": "Magic Leap (Wikipedia Category:Spatial computing (article titles))"
+  },
+  {
+   "name": "Google Glass",
+   "aliases": [
+    "Glass"
+   ],
+   "judge": "npe",
+   "evidence": "Huawei VR Glass (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Samsung Gear VR",
+   "aliases": [
+    "Gear VR"
+   ],
+   "judge": "leak",
+   "evidence": "Samsung Gear VR (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Varjo",
+   "aliases": [
+    "Varjo XR-3",
+    "Varjo XR-4",
+    "Varjo VR-3"
+   ],
+   "judge": "leak",
+   "evidence": "Varjo (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Pico",
+   "aliases": [
+    "Pico 4",
+    "Pico Neo"
+   ],
+   "judge": "leak",
+   "evidence": "Pico 4 (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Snap Spectacles",
+   "aliases": [
+    "Spectacles",
+    "Spectacles (product)"
+   ],
+   "judge": "leak",
+   "evidence": "Spectacles (product) (Wikipedia Category:Wearable devices (article titles))"
+  },
+  {
+   "name": "Meta smart glasses",
+   "aliases": [
+    "Ray-Ban Meta",
+    "Ray-Ban Meta glasses",
+    "Meta Ray-Ban"
+   ],
+   "judge": "leak",
+   "evidence": "Meta smart glasses (Wikipedia Category:Wearable devices (article titles))"
+  },
+  {
+   "name": "Steam Frame",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Steam Frame (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Samsung Galaxy XR",
+   "aliases": [
+    "Galaxy XR"
+   ],
+   "judge": "leak",
+   "evidence": "Samsung Galaxy XR (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Xreal",
+   "aliases": [
+    "Nreal",
+    "Xreal Air",
+    "Nreal Light"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "HP Reverb",
+   "aliases": [
+    "Reverb G2",
+    "HP Reverb G2"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Pimax",
+   "aliases": [
+    "Pimax 5K",
+    "Pimax Crystal",
+    "Pimax Vision 8K"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Vuzix",
+   "aliases": [
+    "Vuzix Blade",
+    "Vuzix M400"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Google Daydream",
+   "aliases": [
+    "Daydream View",
+    "Daydream"
+   ],
+   "judge": "race",
+   "evidence": "Google Daydream (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Virtual Boy",
+   "aliases": [
+    "Nintendo Virtual Boy"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Sword of Damocles",
+   "aliases": [
+    "Ivan Sutherland's head-mounted 3D display"
+   ],
+   "judge": "race",
+   "evidence": "Ivan Sutherland's head-mounted 3D display (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Virtuality",
+   "aliases": [
+    "Virtuality (product)",
+    "Virtuality VR"
+   ],
+   "judge": "race",
+   "evidence": "Virtuality (product) (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Bigscreen Beyond",
+   "aliases": [
+    "Beyond"
+   ],
+   "judge": "race",
+   "evidence": "Bigscreen Beyond (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Huawei VR Glass",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Huawei VR Glass (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Sega VR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sega VR (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "Epson Moverio",
+   "aliases": [
+    "Moverio",
+    "Epson Moverio BT-200"
+   ],
+   "judge": "race",
+   "evidence": "Epson Moverio BT-200 (Wikipedia Category:Augmented reality (article titles))"
+  },
+  {
+   "name": "Meta Company",
+   "aliases": [
+    "Meta 2",
+    "Meta (augmented reality company)"
+   ],
+   "judge": "race",
+   "evidence": "Meta (augmented reality company) (Wikipedia Category:Augmented reality (article titles))"
+  },
+  {
+   "name": "Samsung Odyssey",
+   "aliases": [
+    "Odyssey+",
+    "HMD Odyssey"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Vive Focus",
+   "aliases": [
+    "HTC Vive Focus"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Lynx",
+   "aliases": [
+    "Lynx R-1"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Rokid",
+   "aliases": [
+    "Rokid Max",
+    "Rokid Glass"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Nintendo Labo VR",
+   "aliases": [
+    "Nintendo Labo",
+    "Labo VR"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Samsung Galaxy Glasses",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Samsung Galaxy Glasses (Wikipedia Category:Augmented reality (article titles))"
+  },
+  {
+   "name": "Integrated Visual Augmentation System",
+   "aliases": [
+    "IVAS"
+   ],
+   "judge": "race",
+   "evidence": "Integrated Visual Augmentation System (Wikipedia Category:Augmented reality (article titles))"
+  },
+  {
+   "name": "Project Iris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Project Iris (Wikipedia Category:Wearable devices (article titles))"
+  },
+  {
+   "name": "CastAR",
+   "aliases": [
+    "castAR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CastAR (Wikipedia Category:Augmented reality (article titles))"
+  },
+  {
+   "name": "VFX1 Headgear",
+   "aliases": [
+    "Forte VFX1",
+    "VFX1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VFX1 Headgear (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "VPL EyePhone",
+   "aliases": [
+    "EyePhone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Sensorama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sensorama (Wikipedia Category:Virtual reality (article titles))"
+  },
+  {
+   "name": "Q-Warrior",
+   "aliases": [
+    "BAE Q-Warrior"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Q-Warrior (Wikipedia Category:Wearable devices (article titles))"
+  },
+  {
+   "name": "Golden-i",
+   "aliases": [
+    "Kopin Golden-i"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Golden-i (Wikipedia Category:Wearable devices (article titles))"
+  },
+  {
+   "name": "Daqri Smart Helmet",
+   "aliases": [
+    "Daqri"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "AntVR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AntVR (Wikipedia Category:Virtual reality headsets (article titles))"
+  },
+  {
+   "name": "3Glasses",
+   "aliases": [
+    "drv_3glasses"
+   ],
+   "judge": "heisenbug",
+   "evidence": "drv_3glasses (OpenHMD/OpenHMD/src (dir names))"
+  },
+  {
+   "name": "Deepoon",
+   "aliases": [
+    "Deepoon VR",
+    "drv_deepoon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "drv_deepoon (OpenHMD/OpenHMD/src (dir names))"
+  },
+  {
+   "name": "Lenovo Mirage",
+   "aliases": [
+    "Mirage Solo",
+    "Lenovo Mirage Solo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Virtual Boy",
+  "Google Glass",
+  "Sword of Damocles"
+ ],
+ "bitflip_candidates": [
+  "VPL EyePhone",
+  "Sensorama",
+  "Q-Warrior"
+ ]
+}

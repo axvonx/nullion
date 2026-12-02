@@ -1,0 +1,157 @@
+{
+ "listings": [
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm64/boot/dts/qcom",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm64/boot/dts/amlogic",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm64/boot/dts/rockchip",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm64/boot/dts/allwinner",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm64/boot/dts/mediatek",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm64/boot/dts/freescale",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm64/boot/dts/exynos",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm64/boot/dts/nvidia",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm64/boot/dts/apple",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm64/boot/dts/xilinx",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm64/boot/dts/renesas",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm64/boot/dts/ti",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/riscv/boot/dts",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "SoC",
+  "MPSoC",
+  "Tegra",
+  "Exynos",
+  "Snapdragon",
+  "OMAP"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu",
+  "src/illumos-gate"
+ ],
+ "wiki": [
+  "Category:System on a chip",
+  "Category:ARM-based systems on chips",
+  "Category:ARM-based microcontrollers"
+ ],
+ "context": [
+  "SoC",
+  "system on a chip",
+  "system-on-chip"
+ ],
+ "covers": {
+  "mobile application processors": [
+   "torvalds/linux/arch/arm64/boot/dts/qcom",
+   "torvalds/linux/arch/arm64/boot/dts/exynos",
+   "torvalds/linux/arch/arm64/boot/dts/mediatek",
+   "torvalds/linux/arch/arm64/boot/dts/apple",
+   "Category:ARM-based systems on chips",
+   "Category:System on a chip"
+  ],
+  "desktop and laptop SoCs": [
+   "torvalds/linux/arch/arm64/boot/dts/apple",
+   "torvalds/linux/arch/arm64/boot/dts/qcom",
+   "Category:ARM-based systems on chips",
+   "Category:System on a chip"
+  ],
+  "server and data-center SoCs": [
+   "torvalds/linux/arch/arm64/boot/dts/nvidia",
+   "torvalds/linux/arch/arm64/boot/dts/freescale",
+   "src/linux",
+   "kernel",
+   "Category:System on a chip"
+  ],
+  "single-board computer SoCs": [
+   "torvalds/linux/arch/arm64/boot/dts/rockchip",
+   "torvalds/linux/arch/arm64/boot/dts/allwinner",
+   "torvalds/linux/arch/arm64/boot/dts/amlogic",
+   "torvalds/linux/arch/arm64/boot/dts/freescale",
+   "torvalds/linux/arch/arm64/boot/dts/nvidia"
+  ],
+  "microcontroller and IoT SoCs": [
+   "Category:ARM-based microcontrollers",
+   "src/linux",
+   "src/freebsd",
+   "kernel",
+   "Category:System on a chip"
+  ],
+  "console and gaming SoCs": [
+   "torvalds/linux/arch/arm64/boot/dts/nvidia",
+   "src/linux",
+   "kernel",
+   "Category:System on a chip"
+  ],
+  "FPGA and hybrid SoCs": [
+   "torvalds/linux/arch/arm64/boot/dts/xilinx",
+   "torvalds/linux/arch/arm64/boot/dts/ti",
+   "src/linux",
+   "kernel"
+  ],
+  "open-source and research SoCs": [
+   "torvalds/linux/arch/riscv/boot/dts",
+   "src/linux",
+   "kernel",
+   "Category:System on a chip"
+  ],
+  "network, automotive and embedded SoCs": [
+   "torvalds/linux/arch/arm64/boot/dts/renesas",
+   "torvalds/linux/arch/arm64/boot/dts/freescale",
+   "torvalds/linux/arch/arm64/boot/dts/ti",
+   "torvalds/linux/arch/arm64/boot/dts/qcom",
+   "src/linux",
+   "kernel"
+  ]
+ }
+}

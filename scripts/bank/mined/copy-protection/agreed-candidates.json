@@ -1,0 +1,472 @@
+{
+ "copy-protection": [
+  {
+   "name": "Advanced Access Content System",
+   "aliases": [
+    "AACS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ARccOS protection",
+   "aliases": [
+    "ARccOS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BD+",
+   "aliases": [
+    "BD Plus"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Cactus Data Shield",
+   "aliases": [
+    "CDS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CD-Cops",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cinavia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Code wheel",
+   "aliases": [
+    "Lens wheel"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Content Protection for Recordable Media",
+   "aliases": [
+    "CPRM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Content Scramble System",
+   "aliases": [
+    "CSS"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Copy Control",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Digimarc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Extended Copy Protection",
+   "aliases": [
+    "XCP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FlexNet Publisher",
+   "aliases": [
+    "FlexNet",
+    "FlexLM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "High-bandwidth Digital Content Protection",
+   "aliases": [
+    "HDCP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Key2Audio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LaserLock",
+   "aliases": [
+    "LaserLok"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lenslok",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MediaMax",
+   "aliases": [
+    "MediaMax CD-3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Prolok",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ROM Mark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SafeDisc",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SecuROM",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Software protection dongle",
+   "aliases": [
+    "dongle",
+    "hardware dongle",
+    "hardware key"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Spiradisc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StarForce",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tagès",
+   "aliases": [
+    "Tages"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Video Content Protection System",
+   "aliases": [
+    "VCPS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data position measurement",
+   "aliases": [
+    "DPM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Region lock",
+   "aliases": [
+    "Regional lockout",
+    "Region coding",
+    "region coding"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Broadcast flag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CGMS-A",
+   "aliases": [
+    "Copy Generation Management System"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DVB-CPCM",
+   "aliases": [
+    "CPCM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Transmission Content Protection",
+   "aliases": [
+    "DTCP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MPEG Common Encryption",
+   "aliases": [
+    "CENC",
+    "Common Encryption"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Marlin (DRM)",
+   "aliases": [
+    "Marlin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Project DReaM",
+   "aliases": [
+    "DReaM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PlayReady",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Serial Copy Management System",
+   "aliases": [
+    "SCMS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Adobe Content Server",
+   "aliases": [
+    "ACS4",
+    "Adobe Adept"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Adobe Digital Editions",
+   "aliases": [
+    "ADE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Basic Interoperable Scrambling System",
+   "aliases": [
+    "BISS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CableCARD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Conax",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cryptoworks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Denuvo",
+   "aliases": [
+    "Denuvo Anti-Tamper"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DigiCipher 2",
+   "aliases": [
+    "DigiCipher II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Downloadable Conditional Access System",
+   "aliases": [
+    "DCAS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EuroCrypt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FairPlay",
+   "aliases": [
+    "iTunes FairPlay"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Flexplay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Janus (DRM)",
+   "aliases": [
+    "Janus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MagicGate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mediaguard",
+   "aliases": [
+    "SECA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Product Activation",
+   "aliases": [
+    "Windows Product Activation"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Microsoft Warbird",
+   "aliases": [
+    "Warbird"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nagravision",
+   "aliases": [
+    "Nagra"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Office Genuine Advantage",
+   "aliases": [
+    "OGA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenMG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PowerVu",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Protected Media Path",
+   "aliases": [
+    "PMP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Readium LCP",
+   "aliases": [
+    "LCP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rob Northen copylock",
+   "aliases": [
+    "Copylock"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Encrypted Media Extensions",
+   "aliases": [
+    "EME"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "UltraViolet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Video Encoded Invisible Light",
+   "aliases": [
+    "VEIL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VideoCrypt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VideoGuard",
+   "aliases": [
+    "NDS VideoGuard"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Videocipher",
+   "aliases": [
+    "VideoCipher II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Viaccess",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Widevine",
+   "aliases": [
+    "Widevine L1"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Windows Genuine Advantage",
+   "aliases": [
+    "WGA"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Media DRM",
+   "aliases": [
+    "WMDRM"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Xtraview Encryption System",
+   "aliases": [
+    "XES"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

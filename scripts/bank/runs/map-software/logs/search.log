@@ -1,0 +1,40 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py map-software  [0s, exit 0]
+map-software: 317 answers, 0 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+note: benchmarking-tool.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py map-software  [0s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 559, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 543, in main
+    obj, ranked, total = build(p, cid)
+                         ~~~~~^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 502, in build
+    counts, total = attribute(p, cid)
+                    ~~~~~~~~~^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 483, in attribute
+    found.update(sources_of_heading(h))
+                 ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 328, in sources_of_heading
+    raise SourceError(f"unknown source tree {path!r} (heading {h!r}): add it to TREES in source-names.py")
+SourceError: unknown source tree 'src/awesome-geospatial/README.md' (heading 'src/awesome-geospatial/README.md (registry lines)'): add it to TREES in source-names.py
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py map-software  [0s, exit 0]
+map-software: 317 answers, 0 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+note: benchmarking-tool.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py map-software  [0s, exit 0]
+map-software: Awesome lists 229/317, Wikipedia 190/317, Debian 5/317
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py map-software  [0s, exit 0]
+map-software: 317 answers, 0 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+note: benchmarking-tool.json belongs to a retired or missing category
+note: cs-theorem.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py map-software  [0s, exit 0]
+map-software: Awesome lists 229/317, Wikipedia 190/317, Debian 5/317
+

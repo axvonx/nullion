@@ -1,0 +1,27 @@
+--- haiku call, 96s, exit 0, prompt 35978 chars, stdout 32374 chars
+e":"FMX","aliases":["FMX (conference)"],"judge":"heisenbug","src":true},{"name":"C4","aliases":["C4 (conference)"],"judge":"heisenbug","src":true},{"name":"Interop","aliases":[],"judge":"heisenbug","src":true},{"name":"Unix Expo","aliases":[],"judge":"heisenbug","src":true},{"name":"Seybold Seminars","aliases":[],"judge":"heisenbug","src":true},{"name":"Storage Networking World","aliases":[],"judge":"heisenbug","src":true},{"name":"Storage Decisions","aliases":[],"judge":"heisenbug","src":true},{"name":"Dublin Tech Summit","aliases":[],"judge":"heisenbug","src":true},{"name":"Superhighway Summit","aliases":[],"judge":"heisenbug","src":true},{"name":"West Coast Computer Faire","aliases":[],"judge":"heisenbug","src":true},{"name":"World Internet Conference","aliases":[],"judge":"heisenbug","src":true},{"name":"Tech Field Day","aliases":[],"judge":"heisenbug","src":true},{"name":"EuroSTAR Conference","aliases":["EuroSTAR"],"judge":"heisenbug","src":true},{"name":"Hackathon","aliases":[],"judge":"npe","src":true},{"name":"Internet Identity Workshop","aliases":[],"judge":"heisenbug","src":true},{"name":"WWDC","aliases":["Worldwide Developers Conference"],"judge":"off-by-one","src":false},{"name":"Hot Chips","aliases":["Hot Chips Symposium"],"judge":"leak","src":false},{"name":"PyCon","aliases":["PyCon US"],"judge":"npe","src":false}],"womm_candidates":["COMDEX","Hot Chips","ShmooCon"],"bitflip_candidates":["Developer! Developer! Developer!","KansasFest","Gulaschprogrammiernacht"]}
+stderr: usage: 15752 in, 18836 out
+--- gemini via claude:claude-sonnet-5-5 call, 106s, exit 0, prompt 7816 chars, stdout 33549 chars
+PacINET","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Random Hacks of Kindness","aliases":[],"judge":"heisenbug","src":true},
+{"name":"re:publica","aliases":["Re:publica"],"judge":"race","src":true},
+{"name":"RecentChangesCamp","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Rewired State","aliases":[],"judge":"heisenbug","src":true},
+{"name":"SQLBits","aliases":[],"judge":"heisenbug","src":true},
+{"name":"South by Southwest","aliases":["SXSW"],"judge":"leak","src":true},
+{"name":"SXSW V2V","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Sweden Social Web Camp","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Tech Field Day","aliases":[],"judge":"heisenbug","src":true},
+{"name":"VIEW Conference","aliases":[],"judge":"heisenbug","src":true},
+{"name":"VRTO","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Web 2.0 Summit","aliases":[],"judge":"race","src":true},
+{"name":"Web Summit","aliases":[],"judge":"leak","src":true},
+{"name":"Webstock","aliases":[],"judge":"heisenbug","src":true},
+{"name":"WikiConference North America","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Wikimania","aliases":[],"judge":"race","src":true},
+{"name":"World Internet Conference","aliases":[],"judge":"heisenbug","src":true},
+{"name":"XOXO","aliases":[],"judge":"heisenbug","src":true}
+],
+"womm_candidates":["COMDEX","ShmooCon","Chaos Communication Congress"],
+"bitflip_candidates":["Developer! Developer! Developer!","Gulaschprogrammiernacht","Wizards of OS"]}}}
+stderr: usage: 15774 in, 20633 out

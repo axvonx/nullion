@@ -1,0 +1,102 @@
+{
+ "Netaxept": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Nets Netaxept is a real payment gateway (active_merchant gateway file); obscure."
+ },
+ "Borgun": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Icelandic payment processor, active_merchant gateway; obscure."
+ },
+ "SecurePay": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Australian payment gateway per active_merchant secure_pay; obscure."
+ },
+ "Hundi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historic South Asian informal money transfer instrument/system, in Wikipedia Payment systems category; deep."
+ },
+ "EcoCash": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Zimbabwean mobile money system, Wikipedia Payment systems category; specialist."
+ },
+ "IXOPAY": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Payment orchestration platform, active_merchant gateway; obscure."
+ },
+ "iDEAL": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Dutch online bank payment scheme and a spec example listed as race; Heisenbug too deep."
+ },
+ "Balanced": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Balanced Payments was a real marketplace payment processor (active_merchant gateway, now defunct); obscure."
+ },
+ "Buckaroo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Dutch payment service provider, Odoo payment_buckaroo module; obscure."
+ },
+ "Worldline": {
+  "member": true,
+  "tier_ok": true,
+  "why": "European payment processor (Hyperswitch connector, Odoo module); 'Ingenico' alias is a related former brand, fine; specialist-level."
+ },
+ "Banelco": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Argentine electronic payment network, Wikipedia Payment systems category; deep."
+ },
+ "Redsys": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spanish payment processing network/gateway, active_merchant redsys; obscure."
+ },
+ "PayWay": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Australian payment gateway (Westpac PayWay), active_merchant gateway; obscure."
+ },
+ "EBANX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Brazilian payment processor, in Hyperswitch and active_merchant; obscure."
+ },
+ "Adyen": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Major payment processor, a named example in the spec's processors sub-kind; Null pointer exception tier is too common, should be Memory leak or race."
+ },
+ "TWINT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Swiss mobile payment system, Wikipedia article; leak plausible."
+ },
+ "DIBS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Nordic payment services provider, active_merchant gateway; obscure."
+ },
+ "Hyperswitch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Open-source payment switch by Juspay, listed in spec sub-kinds; deep tier plausible."
+ },
+ "M-Pesa": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mobile money system, spec lists as race; Memory leak is one step off but plausible for widely known."
+ },
+ "2C2P": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Southeast Asian payment gateway, Wikipedia article; obscure."
+ }
+}

@@ -1,0 +1,320 @@
+{
+ "cs-theorem": [
+  {
+   "name": "Blum's speedup theorem",
+   "aliases": [
+    "Speedup theorem",
+    "Blum speedup theorem"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Blum's speedup theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Cook–Levin theorem",
+   "aliases": [
+    "Cook's theorem",
+    "Cook-Levin theorem"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Cook–Levin theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Fagin's theorem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fagin's theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Gap theorem",
+   "aliases": [
+    "Borodin's gap theorem"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gap theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Karp–Lipton theorem",
+   "aliases": [
+    "Karp-Lipton theorem"
+   ],
+   "judge": "race",
+   "evidence": "Karp–Lipton theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Linear speedup theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Linear speedup theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Mahaney's theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mahaney's theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Master theorem",
+   "aliases": [
+    "Master theorem (analysis of algorithms)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Master theorem (analysis of algorithms) (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Max/min CSP/Ones classification theorems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Max/min CSP/Ones classification theorems (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "No free lunch theorem",
+   "aliases": [
+    "No free lunch in search and optimization"
+   ],
+   "judge": "npe",
+   "evidence": "No free lunch in search and optimization (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "PCP theorem",
+   "aliases": [
+    "Probabilistically checkable proof theorem"
+   ],
+   "judge": "npe",
+   "evidence": "PCP theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Pseudorandom generator theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pseudorandom generator theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Savitch's theorem",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Savitch's theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Schaefer's dichotomy theorem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Schaefer's dichotomy theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Sensitivity theorem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sensitivity theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Sipser–Lautemann theorem",
+   "aliases": [
+    "Sipser-Lautemann theorem"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sipser–Lautemann theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Space hierarchy theorem",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Space hierarchy theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Time hierarchy theorem",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Time hierarchy theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Structured program theorem",
+   "aliases": [
+    "Böhm–Jacopini theorem"
+   ],
+   "judge": "leak",
+   "evidence": "Structured program theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Threshold theorem",
+   "aliases": [
+    "Quantum threshold theorem"
+   ],
+   "judge": "race",
+   "evidence": "Threshold theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Toda's theorem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Toda's theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Union theorem",
+   "aliases": [
+    "McCreight–Meyer union theorem"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Union theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Valiant–Vazirani theorem",
+   "aliases": [
+    "Valiant-Vazirani theorem"
+   ],
+   "judge": "race",
+   "evidence": "Valiant–Vazirani theorem (Wikipedia Category:Theorems in computational complexity theory (article titles))"
+  },
+  {
+   "name": "Approximate max-flow min-cut theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Approximate max-flow min-cut theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Compactness theorem",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Barwise compactness theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Barwise compactness theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Barwise compactness theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Courcelle's theorem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Courcelle's theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Deduction theorem",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Deduction theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Gödel's completeness theorem",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gödel's completeness theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Gödel's incompleteness theorems",
+   "aliases": [
+    "Gödel's incompleteness theorem"
+   ],
+   "judge": "npe",
+   "evidence": "Gödel's incompleteness theorems (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Greibach's theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Greibach's theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Herbrand's theorem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Herbrand's theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Kamp's theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kamp's theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Lawvere's fixed-point theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lawvere's fixed-point theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Lindström's theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lindström's theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Löb's theorem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Löb's theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Löwenheim–Skolem theorem",
+   "aliases": [
+    "Löwenheim-Skolem theorem"
+   ],
+   "judge": "race",
+   "evidence": "Löwenheim–Skolem theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Minimax theorem",
+   "aliases": [
+    "Von Neumann minimax theorem"
+   ],
+   "judge": "leak",
+   "evidence": "Minimax theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Solovay–Kitaev theorem",
+   "aliases": [
+    "Solovay-Kitaev theorem"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Solovay–Kitaev theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Tarski's undefinability theorem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tarski's undefinability theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Ugly duckling theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ugly duckling theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Pataraia's theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pataraia's theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Van Benthem's theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Van Benthem's theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Gabbay's separation theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gabbay's separation theorem (Wikipedia Category:Theorems (article titles))"
+  },
+  {
+   "name": "Infinite monkey theorem",
+   "aliases": [
+    "Monkey theorem"
+   ],
+   "judge": "leak",
+   "evidence": "2  infinite monkey theorem (kernel (head nouns: theorem, lemma, bound, inequality, correspondence, principle))"
+  }
+ ],
+ "womm_candidates": [
+  "Gödel's incompleteness theorems",
+  "No free lunch theorem",
+  "PCP theorem"
+ ],
+ "bitflip_candidates": [
+  "Ugly duckling theorem",
+  "Union theorem",
+  "Mahaney's theorem"
+ ]
+}

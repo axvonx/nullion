@@ -1,0 +1,327 @@
+{
+ "sigint-codename": [
+  {
+   "name": "BLARNEY",
+   "aliases": [
+    "Blarney (code name)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Boundless Informant",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bullrun",
+   "aliases": [
+    "Bullrun (decryption program)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CRISSCROSS/PROTON",
+   "aliases": [
+    "CRISSCROSS",
+    "PROTON"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DISHFIRE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DoublePulsar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DROPMIRE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECHELON",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EternalBlue",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FAIRVIEW",
+   "aliases": [
+    "Fairview (surveillance program)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ICREACH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MAINWAY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MARINA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MUSCULAR",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MYSTIC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MonsterMind",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nitro Zeus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OAKSTAR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Operation Eikonal",
+   "aliases": [
+    "Eikonal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Operation Olympic Games",
+   "aliases": [
+    "Olympic Games"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Operation Anarchist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Perfect Citizen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PINWALE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RAMPART-A",
+   "aliases": [
+    "RAMPART"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RAGTIME",
+   "aliases": [
+    "Ragtime (code name)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Real Time Regional Gateway",
+   "aliases": [
+    "RTRG"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sentry Eagle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SKYNET",
+   "aliases": [
+    "SKYNET (surveillance program)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "STORMBREW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Squeaky Dolphin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STATEROOM",
+   "aliases": [
+    "Stateroom (surveillance program)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stellar Wind",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TRAFFICTHIEF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TURBINE",
+   "aliases": [
+    "TURBINE (US government project)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TURBULENCE",
+   "aliases": [
+    "Turbulence (NSA)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tempora",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Karma Police",
+   "aliases": [
+    "Karma Police (surveillance programme)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Optic Nerve",
+   "aliases": [
+    "Optic Nerve (GCHQ)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Operation Socialist",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mastering the Internet",
+   "aliases": [
+    "MTI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Global Telecoms Exploitation",
+   "aliases": [
+    "GTE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Royal Concierge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Upstream",
+   "aliases": [
+    "Upstream collection"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WARRIOR PRIDE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "XKeyscore",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PRISM",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Trailblazer",
+   "aliases": [
+    "Trailblazer Project"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ThinThread",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "BLARNEY",
+    "b": "RAGTIME",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FAIRVIEW",
+    "b": "SKYNET",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FAIRVIEW",
+    "b": "STATEROOM",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SKYNET",
+    "b": "STATEROOM",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "sigint-codename": [
+   "NSA",
+   "GCHQ",
+   "National Security Agency",
+   "Snowden",
+   "Shadow Brokers"
+  ]
+ }
+}

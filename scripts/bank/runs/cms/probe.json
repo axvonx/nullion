@@ -1,0 +1,446 @@
+[
+ {
+  "name": "WordPress",
+  "aliases": [
+   "WP",
+   "wordpress.org"
+  ],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "common"
+ },
+ {
+  "name": "Drupal",
+  "aliases": [],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "common"
+ },
+ {
+  "name": "Joomla",
+  "aliases": [
+   "Joomla!"
+  ],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "common"
+ },
+ {
+  "name": "TYPO3",
+  "aliases": [
+   "typo 3"
+  ],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "mid"
+ },
+ {
+  "name": "Umbraco",
+  "aliases": [],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "mid"
+ },
+ {
+  "name": "Plone",
+  "aliases": [],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "deep"
+ },
+ {
+  "name": "Concrete CMS",
+  "aliases": [
+   "concrete5",
+   "Concrete5 CMS"
+  ],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "deep"
+ },
+ {
+  "name": "Kentico",
+  "aliases": [
+   "Kentico Xperience",
+   "Xperience"
+  ],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "deep"
+ },
+ {
+  "name": "Django CMS",
+  "aliases": [
+   "django-cms"
+  ],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "deep"
+ },
+ {
+  "name": "Kirby",
+  "aliases": [
+   "Kirby CMS"
+  ],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "deep"
+ },
+ {
+  "name": "October CMS",
+  "aliases": [
+   "OctoberCMS"
+  ],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "deep"
+ },
+ {
+  "name": "Statamic",
+  "aliases": [],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "deep"
+ },
+ {
+  "name": "ClassicPress",
+  "aliases": [
+   "Classic Press"
+  ],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "deep"
+ },
+ {
+  "name": "Craft CMS",
+  "aliases": [
+   "Craft",
+   "CraftCMS"
+  ],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "mid"
+ },
+ {
+  "name": "Wagtail",
+  "aliases": [],
+  "sub_kind": "traditional monolithic CMS",
+  "depth": "mid"
+ },
+ {
+  "name": "Ghost",
+  "aliases": [
+   "Ghost CMS",
+   "Ghost.org"
+  ],
+  "sub_kind": "headless and API-first CMS",
+  "depth": "common"
+ },
+ {
+  "name": "Strapi",
+  "aliases": [],
+  "sub_kind": "headless and API-first CMS",
+  "depth": "mid"
+ },
+ {
+  "name": "Contentful",
+  "aliases": [],
+  "sub_kind": "headless and API-first CMS",
+  "depth": "mid"
+ },
+ {
+  "name": "Sanity",
+  "aliases": [
+   "Sanity.io"
+  ],
+  "sub_kind": "headless and API-first CMS",
+  "depth": "mid"
+ },
+ {
+  "name": "Directus",
+  "aliases": [],
+  "sub_kind": "headless and API-first CMS",
+  "depth": "mid"
+ },
+ {
+  "name": "Payload",
+  "aliases": [
+   "Payload CMS"
+  ],
+  "sub_kind": "headless and API-first CMS",
+  "depth": "deep"
+ },
+ {
+  "name": "Storyblok",
+  "aliases": [],
+  "sub_kind": "headless and API-first CMS",
+  "depth": "deep"
+ },
+ {
+  "name": "Prismic",
+  "aliases": [],
+  "sub_kind": "headless and API-first CMS",
+  "depth": "deep"
+ },
+ {
+  "name": "Blogger",
+  "aliases": [
+   "Blogspot",
+   "Blog*Spot"
+  ],
+  "sub_kind": "blog engines and publishing services",
+  "depth": "common"
+ },
+ {
+  "name": "Medium",
+  "aliases": [
+   "medium.com"
+  ],
+  "sub_kind": "blog engines and publishing services",
+  "depth": "common"
+ },
+ {
+  "name": "Tumblr",
+  "aliases": [],
+  "sub_kind": "blog engines and publishing services",
+  "depth": "common"
+ },
+ {
+  "name": "Substack",
+  "aliases": [],
+  "sub_kind": "blog engines and publishing services",
+  "depth": "common"
+ },
+ {
+  "name": "Movable Type",
+  "aliases": [
+   "MovableType"
+  ],
+  "sub_kind": "blog engines and publishing services",
+  "depth": "mid"
+ },
+ {
+  "name": "Serendipity",
+  "aliases": [
+   "S9Y",
+   "Serendipity Blog"
+  ],
+  "sub_kind": "blog engines and publishing services",
+  "depth": "deep"
+ },
+ {
+  "name": "Habari",
+  "aliases": [],
+  "sub_kind": "blog engines and publishing services",
+  "depth": "deep"
+ },
+ {
+  "name": "Dotclear",
+  "aliases": [],
+  "sub_kind": "blog engines and publishing services",
+  "depth": "deep"
+ },
+ {
+  "name": "Wix",
+  "aliases": [
+   "Wix.com"
+  ],
+  "sub_kind": "hosted website builders",
+  "depth": "common"
+ },
+ {
+  "name": "Squarespace",
+  "aliases": [],
+  "sub_kind": "hosted website builders",
+  "depth": "common"
+ },
+ {
+  "name": "Webflow",
+  "aliases": [],
+  "sub_kind": "hosted website builders",
+  "depth": "common"
+ },
+ {
+  "name": "Weebly",
+  "aliases": [],
+  "sub_kind": "hosted website builders",
+  "depth": "common"
+ },
+ {
+  "name": "Jimdo",
+  "aliases": [],
+  "sub_kind": "hosted website builders",
+  "depth": "mid"
+ },
+ {
+  "name": "Framer",
+  "aliases": [],
+  "sub_kind": "hosted website builders",
+  "depth": "mid"
+ },
+ {
+  "name": "Duda",
+  "aliases": [],
+  "sub_kind": "hosted website builders",
+  "depth": "deep"
+ },
+ {
+  "name": "Carrd",
+  "aliases": [],
+  "sub_kind": "hosted website builders",
+  "depth": "deep"
+ },
+ {
+  "name": "Shopify",
+  "aliases": [],
+  "sub_kind": "e-commerce platforms with content management",
+  "depth": "common"
+ },
+ {
+  "name": "Magento",
+  "aliases": [
+   "Adobe Commerce"
+  ],
+  "sub_kind": "e-commerce platforms with content management",
+  "depth": "common"
+ },
+ {
+  "name": "WooCommerce",
+  "aliases": [
+   "Woo Commerce"
+  ],
+  "sub_kind": "e-commerce platforms with content management",
+  "depth": "common"
+ },
+ {
+  "name": "PrestaShop",
+  "aliases": [
+   "Presta Shop"
+  ],
+  "sub_kind": "e-commerce platforms with content management",
+  "depth": "mid"
+ },
+ {
+  "name": "BigCommerce",
+  "aliases": [
+   "Big Commerce"
+  ],
+  "sub_kind": "e-commerce platforms with content management",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenCart",
+  "aliases": [
+   "Open Cart"
+  ],
+  "sub_kind": "e-commerce platforms with content management",
+  "depth": "mid"
+ },
+ {
+  "name": "Discourse",
+  "aliases": [],
+  "sub_kind": "forum and community platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "phpBB",
+  "aliases": [
+   "php bulletin board"
+  ],
+  "sub_kind": "forum and community platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "XenForo",
+  "aliases": [
+   "Xen Foro"
+  ],
+  "sub_kind": "forum and community platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "vBulletin",
+  "aliases": [
+   "vB"
+  ],
+  "sub_kind": "forum and community platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Flarum",
+  "aliases": [],
+  "sub_kind": "forum and community platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "NodeBB",
+  "aliases": [
+   "Node BB"
+  ],
+  "sub_kind": "forum and community platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Adobe Experience Manager",
+  "aliases": [
+   "AEM",
+   "CQ5",
+   "Day CQ"
+  ],
+  "sub_kind": "enterprise and digital experience platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Sitecore",
+  "aliases": [],
+  "sub_kind": "enterprise and digital experience platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Liferay",
+  "aliases": [
+   "Liferay Portal",
+   "Liferay DXP"
+  ],
+  "sub_kind": "enterprise and digital experience platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Optimizely",
+  "aliases": [
+   "Episerver",
+   "Episerver CMS",
+   "Optimizely CMS"
+  ],
+  "sub_kind": "enterprise and digital experience platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Magnolia",
+  "aliases": [
+   "Magnolia CMS"
+  ],
+  "sub_kind": "enterprise and digital experience platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Hippo CMS",
+  "aliases": [
+   "Hippo",
+   "Bloomreach Experience"
+  ],
+  "sub_kind": "enterprise and digital experience platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Notion",
+  "aliases": [
+   "Notion.so"
+  ],
+  "sub_kind": "documentation and knowledge-base publishers",
+  "depth": "mid"
+ },
+ {
+  "name": "GitBook",
+  "aliases": [
+   "Git Book"
+  ],
+  "sub_kind": "documentation and knowledge-base publishers",
+  "depth": "deep"
+ },
+ {
+  "name": "Read the Docs",
+  "aliases": [
+   "ReadTheDocs",
+   "RTD"
+  ],
+  "sub_kind": "documentation and knowledge-base publishers",
+  "depth": "deep"
+ }
+]

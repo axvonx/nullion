@@ -1,0 +1,32 @@
+{
+ "bitflip": {
+  "name": "Blosxom",
+  "why": "Rael Dornfest's tiny single-file Perl blog engine kept posts as plain text files with no database, and almost nobody would type it, though it is real and well documented."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: Joomla, Movable Type, Ghost and Grav are sincere answers any tech-literate player knows, Textpattern is only a mid-depth favourite with no in-joke reputation, and the rest are simply obscure.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Greymatter",
+    "why": "Noah Grey's 2000 blog engine powered early weblogs and is real and verifiable, but old-web bloggers might still recall it."
+   },
+   {
+    "name": "ArsDigita Community System",
+    "why": "The dot-com-era open-source toolkit written in Tcl for AOLserver is genuinely exotic, but it is less clearly a CMS than the others."
+   },
+   {
+    "name": "Radio UserLand",
+    "why": "Dave Winer's early desktop-based blogging tool is a real historical oddity few would type, though it is slightly more remembered among blogging historians."
+   }
+  ],
+  "womm": [
+   {
+    "name": "PHP-Nuke",
+    "kind": "joke",
+    "why": "Old-web veterans bring it up for its infamous string of security holes, but many tech-literate players would type it sincerely, so it only nearly passes."
+   }
+  ]
+ },
+ "womm_dropped": []
+}

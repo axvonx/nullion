@@ -1,0 +1,135 @@
+[
+ {
+  "name": "Glulx",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "YARV",
+  "aliases": [
+   "Yet Another Ruby VM",
+   "Ruby VM"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Wonka VM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SECD machine",
+  "aliases": [
+   "SECD"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Jikes RVM",
+  "aliases": [
+   "Jikes Research Virtual Machine"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "IKVM",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Espruino",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Move VM",
+  "aliases": [
+   "Move Virtual Machine"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SpiderMonkey",
+  "aliases": [
+   "Mozilla SpiderMonkey"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "JRockit",
+  "aliases": [
+   "Oracle JRockit",
+   "BEA JRockit"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Tamarin",
+  "aliases": [
+   "Tamarin (software)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OpenJ9",
+  "aliases": [
+   "Eclipse OpenJ9",
+   "IBM J9"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SuperWaba",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kaffe",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "JVM",
+  "aliases": [
+   "Java virtual machine",
+   "Java VM"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "V8",
+  "aliases": [
+   "V8 (JavaScript engine)",
+   "V8 JavaScript engine",
+   "Google V8",
+   "V8 engine"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Apache Harmony",
+  "aliases": [
+   "Harmony"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NanoVM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PyPy",
+  "aliases": [
+   "PyPy interpreter"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Z-machine",
+  "aliases": [
+   "Infocom Z-machine"
+  ],
+  "tier": "Race condition"
+ }
+]

@@ -1,0 +1,1177 @@
+{
+ "graphics-card": [
+  {
+   "name": "GeForce",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "GeForce (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 256",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeForce 256 (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 2 series",
+   "aliases": [
+    "GeForce 2"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce 2 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 3 series",
+   "aliases": [
+    "GeForce 3"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce 3 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 4 series",
+   "aliases": [
+    "GeForce 4"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce 4 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce FX series",
+   "aliases": [
+    "GeForce FX"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce FX series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 6 series",
+   "aliases": [
+    "GeForce 6"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce 6 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 7 series",
+   "aliases": [
+    "GeForce 7"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce 7 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 8 series",
+   "aliases": [
+    "GeForce 8"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce 8 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 9 series",
+   "aliases": [
+    "GeForce 9"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce 9 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 100 series",
+   "aliases": [
+    "GeForce 100"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce 100 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 200 series",
+   "aliases": [
+    "GeForce 200"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce 200 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 300 series",
+   "aliases": [
+    "GeForce 300"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce 300 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 400 series",
+   "aliases": [
+    "GeForce 400"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce 400 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 500 series",
+   "aliases": [
+    "GeForce 500"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce 500 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 600 series",
+   "aliases": [
+    "GeForce 600"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce 600 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 700 series",
+   "aliases": [
+    "GeForce 700"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce 700 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 800M series",
+   "aliases": [
+    "GeForce 800M"
+   ],
+   "judge": "race",
+   "evidence": "GeForce 800M series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 900 series",
+   "aliases": [
+    "GeForce 900"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce 900 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce 10 series",
+   "aliases": [
+    "GeForce 10"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce 10 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce GTX 16 series",
+   "aliases": [
+    "GTX 16 series"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce GTX 16 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce RTX 20 series",
+   "aliases": [
+    "RTX 20 series"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 20 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce RTX 30 series",
+   "aliases": [
+    "RTX 30 series"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 30 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce RTX 40 series",
+   "aliases": [
+    "RTX 40 series"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 40 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "GeForce RTX 50 series",
+   "aliases": [
+    "RTX 50 series"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 50 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Quadro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Quadro (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Nvidia Tesla",
+   "aliases": [
+    "Tesla"
+   ],
+   "judge": "leak",
+   "evidence": "Nvidia Tesla (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Nvidia GRID",
+   "aliases": [
+    "GRID"
+   ],
+   "judge": "race",
+   "evidence": "Nvidia GRID (Wikipedia Category:Nvidia graphics processors (article titles))"
+  },
+  {
+   "name": "Nvidia Quadro Plex",
+   "aliases": [
+    "Quadro Plex"
+   ],
+   "judge": "race",
+   "evidence": "Nvidia Quadro Plex (Wikipedia Category:Nvidia graphics processors (article titles))"
+  },
+  {
+   "name": "NV1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NV1 (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "RIVA 128",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RIVA 128 (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "RIVA TNT",
+   "aliases": [
+    "Riva TNT"
+   ],
+   "judge": "leak",
+   "evidence": "RIVA TNT (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "RIVA TNT2",
+   "aliases": [
+    "Riva TNT2"
+   ],
+   "judge": "leak",
+   "evidence": "RIVA TNT2 (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "RSX Reality Synthesizer",
+   "aliases": [
+    "RSX"
+   ],
+   "judge": "race",
+   "evidence": "RSX Reality Synthesizer (Wikipedia Category:Nvidia graphics processors (article titles))"
+  },
+  {
+   "name": "GoForce",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GoForce (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Tegra",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "tegra (torvalds/linux/drivers/gpu/drm (dir names))"
+  },
+  {
+   "name": "Radeon",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "radeon (torvalds/linux/drivers/gpu/drm (dir names))"
+  },
+  {
+   "name": "Radeon 200 series",
+   "aliases": [
+    "Radeon 200"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon 200 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon 300 series",
+   "aliases": [
+    "Radeon 300"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon 300 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon 400 series",
+   "aliases": [
+    "Radeon 400"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon 400 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon 500 series",
+   "aliases": [
+    "Radeon 500"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon 500 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon 600 series",
+   "aliases": [
+    "Radeon 600"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon 600 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon 8000 series",
+   "aliases": [
+    "Radeon 8500"
+   ],
+   "judge": "race",
+   "evidence": "Radeon 8000 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon 9000 series",
+   "aliases": [
+    "Radeon 9000"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon 9000 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon HD 2000 series",
+   "aliases": [
+    "Radeon HD 2000"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon HD 2000 series (Wikipedia Category:AMD graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon HD 3000 series",
+   "aliases": [
+    "Radeon HD 3000"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon HD 3000 series (Wikipedia Category:AMD graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon HD 4000 series",
+   "aliases": [
+    "Radeon HD 4000"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon HD 4000 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon HD 5000 series",
+   "aliases": [
+    "Radeon HD 5000"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon HD 5000 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon HD 6000 series",
+   "aliases": [
+    "Radeon HD 6000"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon HD 6000 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon HD 7000 series",
+   "aliases": [
+    "Radeon HD 7000"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon HD 7000 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon HD 8000 series",
+   "aliases": [
+    "Radeon HD 8000"
+   ],
+   "judge": "race",
+   "evidence": "Radeon HD 8000 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon RX 5000 series",
+   "aliases": [
+    "RX 5000"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 5000 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon RX 6000 series",
+   "aliases": [
+    "RX 6000"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 6000 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon RX 7000 series",
+   "aliases": [
+    "RX 7000"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 7000 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon RX 9000 series",
+   "aliases": [
+    "RX 9000"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 9000 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon RX Vega series",
+   "aliases": [
+    "Vega"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon RX Vega series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon X1000 series",
+   "aliases": [
+    "Radeon X1000"
+   ],
+   "judge": "race",
+   "evidence": "Radeon X1000 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon X300-X600 series",
+   "aliases": [
+    "Radeon X300"
+   ],
+   "judge": "race",
+   "evidence": "Radeon X300-X600 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon X700 series",
+   "aliases": [
+    "Radeon X700"
+   ],
+   "judge": "race",
+   "evidence": "Radeon X700 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon X800 series",
+   "aliases": [
+    "Radeon X800"
+   ],
+   "judge": "race",
+   "evidence": "Radeon X800 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon R100 series",
+   "aliases": [
+    "Radeon R100"
+   ],
+   "judge": "race",
+   "evidence": "Radeon R100 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon R200 series",
+   "aliases": [
+    "Radeon R200"
+   ],
+   "judge": "race",
+   "evidence": "Radeon R200 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon R300 series",
+   "aliases": [
+    "Radeon R300"
+   ],
+   "judge": "race",
+   "evidence": "Radeon R300 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon R400 series",
+   "aliases": [
+    "Radeon R400"
+   ],
+   "judge": "race",
+   "evidence": "Radeon R400 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Radeon Pro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Radeon Pro (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "AMD FirePro",
+   "aliases": [
+    "FirePro"
+   ],
+   "judge": "race",
+   "evidence": "AMD FirePro (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "AMD FireMV",
+   "aliases": [
+    "FireMV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AMD FireMV (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "AMD Instinct",
+   "aliases": [
+    "Radeon Instinct",
+    "Instinct"
+   ],
+   "judge": "leak",
+   "evidence": "AMD Instinct (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "ATI Rage",
+   "aliases": [
+    "Rage"
+   ],
+   "judge": "leak",
+   "evidence": "ATI Rage (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "ATI Mach",
+   "aliases": [
+    "Mach8",
+    "Mach32",
+    "ATI Mach8",
+    "ATI Mach32"
+   ],
+   "judge": "race",
+   "evidence": "ati_mach32 (mamedev/mame/src/devices/video (file names))"
+  },
+  {
+   "name": "ATI Wonder",
+   "aliases": [
+    "VGA Wonder"
+   ],
+   "judge": "race",
+   "evidence": "ATI Wonder (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "All-in-Wonder",
+   "aliases": [
+    "ATI All-in-Wonder"
+   ],
+   "judge": "race",
+   "evidence": "All-in-Wonder (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Intel Arc",
+   "aliases": [
+    "Arc"
+   ],
+   "judge": "npe",
+   "evidence": "Intel Arc (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Intel GMA",
+   "aliases": [
+    "GMA",
+    "gma500"
+   ],
+   "judge": "leak",
+   "evidence": "gma500 (torvalds/linux/drivers/gpu/drm (dir names))"
+  },
+  {
+   "name": "Intel Graphics Technology",
+   "aliases": [
+    "Intel HD Graphics",
+    "Intel Iris"
+   ],
+   "judge": "leak",
+   "evidence": "Intel Graphics Technology (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Intel740",
+   "aliases": [
+    "i740"
+   ],
+   "judge": "race",
+   "evidence": "Intel740 (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "Intel i750",
+   "aliases": [
+    "i750"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Intel i750 (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "Intel 810",
+   "aliases": [
+    "i810"
+   ],
+   "judge": "race",
+   "evidence": "Intel 810 (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Intel 2700G",
+   "aliases": [
+    "2700G"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Intel 2700G (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Extreme Graphics",
+   "aliases": [
+    "Intel Extreme Graphics"
+   ],
+   "judge": "race",
+   "evidence": "Extreme Graphics (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "Matrox G200",
+   "aliases": [
+    "mgag200"
+   ],
+   "judge": "race",
+   "evidence": "mgag200 (torvalds/linux/drivers/gpu/drm (dir names))"
+  },
+  {
+   "name": "Matrox G400",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Matrox G400 (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Matrox Mystique",
+   "aliases": [
+    "Mystique"
+   ],
+   "judge": "race",
+   "evidence": "Matrox Mystique (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Matrox Parhelia",
+   "aliases": [
+    "Parhelia"
+   ],
+   "judge": "race",
+   "evidence": "Matrox Parhelia (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Matrox Millennium",
+   "aliases": [
+    "Millennium"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Voodoo",
+   "aliases": [
+    "3dfx Voodoo",
+    "Voodoo Graphics"
+   ],
+   "judge": "off-by-one",
+   "evidence": "voodoo (mamedev/mame/src/devices/video (file names))"
+  },
+  {
+   "name": "Voodoo2",
+   "aliases": [
+    "Voodoo 2",
+    "voodoo_2"
+   ],
+   "judge": "npe",
+   "evidence": "voodoo_2 (mamedev/mame/src/devices/video (file names))"
+  },
+  {
+   "name": "Voodoo3",
+   "aliases": [
+    "Voodoo 3"
+   ],
+   "judge": "npe",
+   "evidence": "Voodoo3 (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Voodoo 5",
+   "aliases": [
+    "Voodoo5"
+   ],
+   "judge": "npe",
+   "evidence": "Voodoo 5 (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Voodoo Banshee",
+   "aliases": [
+    "Banshee"
+   ],
+   "judge": "leak",
+   "evidence": "voodoo_banshee (mamedev/mame/src/devices/video (file names))"
+  },
+  {
+   "name": "Glaze3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Glaze3D (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "S3 ViRGE",
+   "aliases": [
+    "ViRGE"
+   ],
+   "judge": "leak",
+   "evidence": "S3 ViRGE (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "S3 Savage",
+   "aliases": [
+    "Savage"
+   ],
+   "judge": "race",
+   "evidence": "S3 Savage (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "S3 Trio",
+   "aliases": [
+    "Trio64"
+   ],
+   "judge": "race",
+   "evidence": "S3 Trio (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "S3 Chrome",
+   "aliases": [
+    "S3 Graphics Chrome 400",
+    "Chrome 400"
+   ],
+   "judge": "race",
+   "evidence": "S3 Chrome (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Chrome 500 series",
+   "aliases": [
+    "Chrome 500"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chrome 500 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Chrome S20 series",
+   "aliases": [
+    "Chrome S20"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chrome S20 series (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "SiS 6326",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SiS 6326 (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "SiS 300",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SiS 300 (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "SiS 630/730",
+   "aliases": [
+    "SiS 630"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SiS 630/730 (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "Volari V3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Volari V3 (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Volari V5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Volari V5 (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Volari Duo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Volari Duo (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "PowerVR",
+   "aliases": [
+    "powervr250"
+   ],
+   "judge": "leak",
+   "evidence": "powervr250 (mamedev/mame/src/devices/video (file names))"
+  },
+  {
+   "name": "Adreno",
+   "aliases": [
+    "msm"
+   ],
+   "judge": "leak",
+   "evidence": "msm (torvalds/linux/drivers/gpu/drm (dir names))"
+  },
+  {
+   "name": "Mali",
+   "aliases": [
+    "Arm Mali",
+    "Mali-400 MP",
+    "panfrost"
+   ],
+   "judge": "leak",
+   "evidence": "panfrost (torvalds/linux/drivers/gpu/drm (dir names))"
+  },
+  {
+   "name": "VideoCore",
+   "aliases": [
+    "v3d",
+    "vc4"
+   ],
+   "judge": "race",
+   "evidence": "v3d (torvalds/linux/drivers/gpu/drm (dir names))"
+  },
+  {
+   "name": "Hercules Graphics Card",
+   "aliases": [
+    "Hercules",
+    "HGC"
+   ],
+   "judge": "race",
+   "evidence": "Hercules Graphics Card (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Hercules InColor Card",
+   "aliases": [
+    "Hercules InColor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hercules InColor Card (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "IBM Monochrome Display Adapter",
+   "aliases": [
+    "MDA"
+   ],
+   "judge": "npe",
+   "evidence": "IBM Monochrome Display Adapter (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Color Graphics Adapter",
+   "aliases": [
+    "CGA"
+   ],
+   "judge": "npe",
+   "evidence": "Color Graphics Adapter (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Enhanced Graphics Adapter",
+   "aliases": [
+    "EGA"
+   ],
+   "judge": "npe",
+   "evidence": "crtc_ega (mamedev/mame/src/devices/video (file names))"
+  },
+  {
+   "name": "VGA",
+   "aliases": [
+    "Video Graphics Array"
+   ],
+   "judge": "off-by-one",
+   "evidence": "pc_vga (mamedev/mame/src/devices/video (file names))"
+  },
+  {
+   "name": "Super VGA",
+   "aliases": [
+    "SVGA"
+   ],
+   "judge": "npe",
+   "evidence": "Super VGA (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Extended Graphics Array",
+   "aliases": [
+    "XGA"
+   ],
+   "judge": "leak",
+   "evidence": "pc_xga (mamedev/mame/src/devices/video (file names))"
+  },
+  {
+   "name": "Multi-Color Graphics Array",
+   "aliases": [
+    "MCGA"
+   ],
+   "judge": "race",
+   "evidence": "Multi-Color Graphics Array (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "IBM 8514/A",
+   "aliases": [
+    "8514/A",
+    "ibm8514a"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm8514a (mamedev/mame/src/devices/video (file names))"
+  },
+  {
+   "name": "Professional Graphics Controller",
+   "aliases": [
+    "IBM PGC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Professional Graphics Controller (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Tandy Graphics Adapter",
+   "aliases": [
+    "Tandy 1000 graphics"
+   ],
+   "judge": "race",
+   "evidence": "Tandy Graphics Adapter (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Plantronics Colorplus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Plantronics Colorplus (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Quadram Quadcolor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quadram Quadcolor (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Orchid Graphics Adapter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orchid Graphics Adapter (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Apple 80-Column Text Card",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple 80-Column Text Card (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Cromemco Dazzler",
+   "aliases": [
+    "Dazzler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cromemco Dazzler (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "VDM-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VDM-1 (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "MicroAngelo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MicroAngelo (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Tseng Labs ET4000",
+   "aliases": [
+    "ET4000",
+    "Tseng ET4000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tseng Labs ET4000 (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "QXL",
+   "aliases": [
+    "qxl"
+   ],
+   "judge": "race",
+   "evidence": "qxl (torvalds/linux/drivers/gpu/drm (dir names))"
+  },
+  {
+   "name": "Bochs VBE adapter",
+   "aliases": [
+    "Bochs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bochs (torvalds/linux/drivers/gpu/drm/tiny (file names))"
+  },
+  {
+   "name": "virtio-gpu",
+   "aliases": [
+    "virtio"
+   ],
+   "judge": "race",
+   "evidence": "virtio (torvalds/linux/drivers/gpu/drm (dir names))"
+  },
+  {
+   "name": "VMware SVGA II",
+   "aliases": [
+    "vmwgfx",
+    "SVGA II"
+   ],
+   "judge": "race",
+   "evidence": "vmwgfx (torvalds/linux/drivers/gpu/drm (dir names))"
+  },
+  {
+   "name": "IrisVision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IrisVision (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "NeXTdimension",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NeXTdimension (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Visualize EG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visualize EG (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "Inmos G364 framebuffer",
+   "aliases": [
+    "Inmos G364"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Inmos G364 framebuffer (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "PC Weasel 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PC Weasel 2000 (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "InfiniteReality",
+   "aliases": [
+    "SGI InfiniteReality"
+   ],
+   "judge": "heisenbug",
+   "evidence": "InfiniteReality (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "RealityEngine",
+   "aliases": [
+    "SGI RealityEngine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RealityEngine (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "SGI VPro",
+   "aliases": [
+    "VPro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SGI VPro (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "Elan Graphics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elan Graphics (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "IMPACT",
+   "aliases": [
+    "SGI IMPACT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IMPACT (computer graphics) (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "Xenos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xenos (graphics chip) (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "Hollywood",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hollywood (graphics chip) (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "PICA200",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PICA200 (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "Amiga Original Chip Set",
+   "aliases": [
+    "OCS"
+   ],
+   "judge": "race",
+   "evidence": "Amiga Original Chip Set (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "Amiga Enhanced Chip Set",
+   "aliases": [
+    "ECS"
+   ],
+   "judge": "race",
+   "evidence": "Amiga Enhanced Chip Set (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "Amiga Advanced Graphics Architecture",
+   "aliases": [
+    "AGA",
+    "Advanced Amiga Architecture chipset"
+   ],
+   "judge": "race",
+   "evidence": "Advanced Amiga Architecture chipset (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  {
+   "name": "ANTIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ANTIC (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "MOS Technology VIC-II",
+   "aliases": [
+    "VIC-II"
+   ],
+   "judge": "race",
+   "evidence": "MOS Technology VIC-II (Wikipedia Category:Graphics cards (article titles))"
+  },
+  {
+   "name": "TMS9918",
+   "aliases": [
+    "tms9928a"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tms9928a (mamedev/mame/src/devices/video (file names))"
+  },
+  {
+   "name": "Yamaha V9938",
+   "aliases": [
+    "V9938"
+   ],
+   "judge": "heisenbug",
+   "evidence": "v9938 (mamedev/mame/src/devices/video (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "Voodoo2",
+  "RIVA TNT",
+  "ATI Rage"
+ ],
+ "bitflip_candidates": [
+  "Cromemco Dazzler",
+  "PC Weasel 2000",
+  "IBM 8514/A"
+ ]
+}

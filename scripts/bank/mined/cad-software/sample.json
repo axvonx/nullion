@@ -1,0 +1,122 @@
+[
+ {
+  "name": "Siemens NX",
+  "aliases": [
+   "Unigraphics"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Digital Project",
+  "aliases": [
+   "Gehry Technologies Digital Project"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MEDUSA4",
+  "aliases": [
+   "Medusa"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Autotrax",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CADKEY",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ColorCAM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "C3D Toolkit",
+  "aliases": [
+   "C3D",
+   "Russian Geometric Kernel",
+   "RGK"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cimatron",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Autodesk 123D",
+  "aliases": [
+   "123D",
+   "123D Design"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Pulsonix",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ArtiosCAD",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cobalt",
+  "aliases": [
+   "Cobalt (CAD program)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "KeyCreator",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AutoCAD Architecture",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "IRONCAD",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SolidThinking",
+  "aliases": [
+   "Altair Inspire",
+   "Altair SolidThinking"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CADAM",
+  "aliases": [
+   "Computer-graphics Augmented Design and Manufacturing"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DataCAD",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TurboCAD",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "WorkNC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

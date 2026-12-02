@@ -1,0 +1,215 @@
+{
+ "language-designer": [
+  {
+   "name": "Charles Leonard Hamblin",
+   "aliases": [
+    "Charles Hamblin"
+   ],
+   "judge": "heisenbug",
+   "why": "GEORGE language designer"
+  },
+  {
+   "name": "Chris Lattner",
+   "aliases": [
+    "Christopher Lattner"
+   ],
+   "judge": "leak",
+   "why": "Swift designer"
+  },
+  {
+   "name": "Harold V. McIntosh",
+   "aliases": [
+    "Harold McIntosh"
+   ],
+   "judge": "heisenbug",
+   "why": "MLISP, CONVERT designer"
+  },
+  {
+   "name": "Hermann Bottenbruch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ALGOL 58 co-designer"
+  },
+  {
+   "name": "John Amsden Starkweather",
+   "aliases": [
+    "John Starkweather"
+   ],
+   "judge": "heisenbug",
+   "why": "Early language designer (COLASL)"
+  },
+  {
+   "name": "Mike Woodger",
+   "aliases": [
+    "Michael Woodger"
+   ],
+   "judge": "heisenbug",
+   "why": "ALGOL 60 and Ada contributor"
+  },
+  {
+   "name": "John Hughes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Haskell committee member"
+  },
+  {
+   "name": "John C. Reynolds",
+   "aliases": [
+    "John Reynolds"
+   ],
+   "judge": "heisenbug",
+   "why": "Gedanken, Forsythe designer"
+  },
+  {
+   "name": "Matthias Felleisen",
+   "aliases": [],
+   "judge": "race",
+   "why": "Racket founder"
+  },
+  {
+   "name": "Why the lucky stiff",
+   "aliases": [
+    "_why"
+   ],
+   "judge": "race",
+   "why": "Potion language creator"
+  },
+  {
+   "name": "Max Mathews",
+   "aliases": [
+    "Max V. Mathews"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "MUSIC-N audio languages; borderline"
+  },
+  {
+   "name": "John M. Scholes",
+   "aliases": [
+    "John Scholes"
+   ],
+   "judge": "heisenbug",
+   "why": "Dyalog APL designer"
+  },
+  {
+   "name": "Kathleen Booth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "First assembly language designer"
+  },
+  {
+   "name": "Conor McBride",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Epigram designer"
+  },
+  {
+   "name": "Brendan Eich",
+   "aliases": [],
+   "judge": "npe",
+   "why": "JavaScript creator"
+  },
+  {
+   "name": "Tom Duff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "rc shell author"
+  },
+  {
+   "name": "Gregor Kiczales",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "AspectJ lead; extension not language"
+  },
+  {
+   "name": "Butler Lampson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Euclid co-designer; unsure"
+  },
+  {
+   "name": "Charles Geschke",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PostScript co-creator"
+  },
+  {
+   "name": "Pat Hanrahan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Shading languages; borderline"
+  },
+  {
+   "name": "Alan Edelman",
+   "aliases": [],
+   "judge": "race",
+   "why": "Julia co-creator"
+  },
+  {
+   "name": "Charles E. Leiserson",
+   "aliases": [
+    "Charles Leiserson"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Cilk co-designer; borderline"
+  },
+  {
+   "name": "Katherine Yelick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Titanium, UPC; borderline"
+  },
+  {
+   "name": "Guy Blelloch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "NESL designer"
+  },
+  {
+   "name": "Robert L. Cook",
+   "aliases": [
+    "Rob Cook"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "RenderMan shading language; borderline"
+  },
+  {
+   "name": "Donald Knuth",
+   "aliases": [
+    "Don Knuth"
+   ],
+   "judge": "npe",
+   "why": "WEB, METAFONT, MIX designer"
+  },
+  {
+   "name": "Edsger W. Dijkstra",
+   "aliases": [
+    "Edsger Dijkstra",
+    "Dijkstra"
+   ],
+   "judge": "leak",
+   "why": "Guarded command language, ALGOL 60"
+  },
+  {
+   "name": "Joseph Henry Wegstein",
+   "aliases": [
+    "Joseph Wegstein"
+   ],
+   "judge": "heisenbug",
+   "why": "ALGOL 60 committee, COBOL"
+  },
+  {
+   "name": "Klaus Samelson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ALGOL 58 co-designer"
+  }
+ ]
+}

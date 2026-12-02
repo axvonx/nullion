@@ -1,0 +1,74 @@
+--- sonnet call, 41s, exit 0, prompt 10480 chars, stdout 7961 chars
+eep"},{"name":"CADAM","aliases":["CADAM Drafting"],"depth":"deep"},{"name":"Unigraphics","aliases":["UG","Unigraphics Solutions"],"depth":"deep"},{"name":"Medusa","aliases":["Medusa CAD","MEDUSA"],"depth":"deep"},{"name":"ICEM","aliases":["ICEM CFD","ICEM Surf"],"depth":"deep"},{"name":"PADL-2","aliases":["PADL2","PADL","Part and Assembly Description Language"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:Computer-aided design software","why":"includes historical systems"},{"kind":"url","ref":"https://en.wikipedia.org/wiki/Computer-aided_design","why":"history section names early systems"}]},{"name":"conceptual and direct modeling","answers":[{"name":"SketchUp","aliases":["Sketch Up","Google SketchUp","Trimble SketchUp"],"depth":"npe"},{"name":"Rhino","aliases":["Rhinoceros","Rhino 3D","Rhinoceros 3D"],"depth":"mid"},{"name":"Tinkercad","aliases":["Tinker CAD","TinkerCAD"],"depth":"mid"},{"name":"Shapr3D","aliases":["Shapr 3D","Shapr"],"depth":"deep"},{"name":"MoI3D","aliases":["Moment of Inspiration","MoI","Moi 3D"],"depth":"deep"},{"name":"CAD Sketcher","aliases":["Blender CAD Sketcher","CADSketcher"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:3D modeling software","why":"direct and conceptual modelers, filter out art tools"},{"kind":"url","ref":"https://en.wikipedia.org/wiki/List_of_3D_modeling_software","why":"list of 3D modeling programs"},{"kind":"github","ref":"gentoo-mirror/gentoo","path":"media-gfx","why":"packaged 3D and CAD tools"}]}]}
+stderr: usage: 5926 in, 6928 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py cad-software  [0s, exit 0]
+cad-software: 0 aliases, 4 new answers, 0 promoted from the Inbox
+
+--- haiku call, 9s, exit 0, prompt 5161 chars, stdout 3290 chars
+itecture."},
+{"guess": "ArchiCAD", "member": true, "name": "ArchiCAD", "tier": "leak", "why": "Graphisoft's BIM architectural design software."},
+{"guess": "Allplan", "member": true, "name": "Allplan", "tier": "race", "why": "Nemetschek BIM/CAD software for architecture and engineering."},
+{"guess": "BlenderBIM", "member": true, "name": "BlenderBIM", "tier": "heisenbug", "why": "Open-source BIM add-on for Blender, named in scope."},
+{"guess": "Tekla Structures", "member": true, "name": "Tekla Structures", "tier": "race", "why": "BIM software for structural steel and concrete detailing."},
+{"guess": "Eagle", "member": true, "name": "Eagle", "tier": "leak", "why": "Autodesk EAGLE PCB design and schematic tool."},
+{"guess": "Altium Designer", "member": true, "name": "Altium Designer", "tier": "leak", "why": "Widely used commercial PCB/ECAD software."},
+{"guess": "OrCAD", "member": true, "name": "OrCAD", "tier": "race", "why": "Cadence schematic capture and PCB design suite."},
+{"guess": "Allegro", "member": true, "name": "Allegro", "tier": "race", "why": "Cadence Allegro PCB design tool."},
+{"guess": "Fritzing", "member": true, "name": "Fritzing", "tier": "race", "why": "Open-source EDA tool for circuit and PCB design."},
+{"guess": "Parasolid", "member": true, "name": "Parasolid", "tier": "race", "why": "Siemens' geometry kernel, named in scope."},
+{"guess": "ACIS", "member": true, "name": "ACIS", "tier": "race", "why": "Spatial's 3D geometric modeling kernel, named in scope."}]
+stderr: usage: 3594 in, 1500 out
+--- haiku call, 12s, exit 0, prompt 5144 chars, stdout 3293 chars
+"heisenbug","why":"General Motors/IBM Design Augmented by Computers, an early 1960s CAD system."},{"guess":"CADAM","member":true,"name":"CADAM","tier":"heisenbug","why":"Lockheed's historic interactive 2D drafting system, later sold by IBM and Dassault."},{"guess":"Unigraphics","member":true,"name":"Unigraphics","tier":"race","why":"Historic CAD/CAM system that became Siemens NX."},{"guess":"Medusa","member":true,"name":"Medusa","tier":"heisenbug","why":"Historic Cambridge-originated CAD system, named in scope."},{"guess":"ICEM","member":true,"name":"ICEM","tier":"heisenbug","why":"ICEM CFD/Surf, a historic surface modeling CAD system, named in scope."},{"guess":"PADL-2","member":true,"name":"PADL-2","tier":"heisenbug","why":"Rochester's solid modeling system from the 1970s-80s, named in scope."},{"guess":"Rhino","member":true,"name":"Rhino","tier":"leak","why":"Rhinoceros 3D, a NURBS CAD modeler, named in scope."},{"guess":"Tinkercad","member":true,"name":"Tinkercad","tier":"leak","why":"Autodesk's browser-based beginner 3D CAD tool."},{"guess":"Shapr3D","member":true,"name":"Shapr3D","tier":"race","why":"Direct-modeling CAD app for tablets and desktop, named in scope."},{"guess":"MoI3D","member":true,"name":"Moi3D","tier":"heisenbug","why":"Moment of Inspiration, a NURBS direct-modeling CAD tool, named in scope."},{"guess":"CAD Sketcher","member":true,"name":"CAD Sketcher","tier":"heisenbug","why":"Blender add-on adding constraint-based CAD sketching, a named CAD add-on."}]
+stderr: usage: 3602 in, 1948 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py cad-software  [0s, exit 0]
+cad-software: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py cad-software  [0s, exit 0]
+cad-software: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- sonnet call, 46s, exit 0, prompt 10859 chars, stdout 10372 chars
+Part and Assembly Description Language"],"depth":"deep"},{"name":"CATIA V1","aliases":["early CATIA"],"depth":"deep"},{"name":"Computervision CADDS","aliases":["CADDS","CADDS 5","Computervision"],"depth":"deep"},{"name":"Intergraph IGDS","aliases":["IGDS","Interactive Graphics Design System"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:Computer-aided design","why":"CAD topic category with history articles"},{"kind":"url","ref":"https://en.wikipedia.org/wiki/Computer-aided_design","why":"history section names early systems"}]},{"name":"Conceptual and direct modeling","answers":[{"name":"SketchUp","aliases":["Sketch Up","Google SketchUp","Trimble SketchUp"],"depth":"off-by-one"},{"name":"Rhino","aliases":["Rhinoceros","Rhino 3D","Rhinoceros 3D"],"depth":"npe"},{"name":"Tinkercad","aliases":["Tinker CAD","Autodesk Tinkercad"],"depth":"npe"},{"name":"Moi3D","aliases":["MoI","Moment of Inspiration","MoI3D"],"depth":"deep"},{"name":"Grasshopper","aliases":["Grasshopper 3D","Rhino Grasshopper"],"depth":"deep"},{"name":"Autodesk Alias","aliases":["Alias","AutoCAD Alias","Alias Studio"],"depth":"deep"},{"name":"Plasticity","aliases":["Plasticity 3D"],"depth":"deep"},{"name":"Fusion 360 Design","aliases":["Autodesk Fusion Design"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:3D graphics software","why":"broad 3D software category, filter to CAD"},{"kind":"wiki","ref":"Category:Computer-aided design software","why":"includes SketchUp, Rhino and similar"}]}]}
+stderr: usage: 5993 in, 7641 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py cad-software  [0s, exit 0]
+cad-software: 6 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 10s, exit 0, prompt 5194 chars, stdout 3453 chars
+ for CNC machining, within the CAM sub-kind."},{"guess":"SolidCAM","member":true,"name":"SolidCAM","tier":"race","why":"SolidCAM is a CAM package integrated into SolidWorks and Inventor."},{"guess":"Fusion 360 CAM","member":true,"name":"Fusion 360 CAM","tier":"race","why":"Fusion 360's CAM is explicitly listed in the scope's CAM sub-kind."},{"guess":"AutoCAD Map 3D","member":true,"name":"AutoCAD Map 3D","tier":"race","why":"AutoCAD Map 3D is an Autodesk GIS and civil design product built on AutoCAD."},{"guess":"OpenRoads","member":true,"name":"OpenRoads","tier":"heisenbug","why":"OpenRoads is Bentley's civil road and site design software, built on MicroStation."},{"guess":"AVEVA E3D","member":true,"name":"AVEVA E3D","tier":"heisenbug","why":"AVEVA E3D (Everything3D) is the plant design successor to PDMS."},{"guess":"CATIA V1","member":true,"name":"CATIA V1","tier":"heisenbug","why":"CATIA V1 was the first 1977 release of Dassault's CATIA, a historical CAD system."},{"guess":"Intergraph IGDS","member":true,"name":"IGDS","tier":"heisenbug","why":"IGDS (Interactive Graphics Design System) was Intergraph's historical CAD system and the ancestor of MicroStation."},{"guess":"Plasticity","member":true,"name":"Plasticity","tier":"race","why":"Plasticity is a commercial NURBS and direct modeling CAD program for designers."},{"guess":"Fusion 360 Design","member":false,"name":"Fusion 360 Design","tier":"","why":"This is just the design workspace of Fusion 360, not a separate product."}]
+stderr: usage: 3621 in, 1590 out
+--- haiku call, 33s, exit 0, prompt 10859 chars, stdout 7480 chars
+ "ref": "Category:Computer-aided design software", "why": "civil and plant design CAD systems"}, {"kind": "wiki", "ref": "Category:BIM software", "why": "civil and infrastructure modeling tools"}]}, {"name": "historical and research systems", "answers": [{"name": "Sketchpad", "aliases": ["Sketchpad system", "Ivan Sutherland Sketchpad"], "depth": "deep"}, {"name": "DAC-1", "aliases": ["DAC1", "Design Automated Computer"], "depth": "deep"}, {"name": "CADAM", "aliases": ["Cadam", "CADAM system"], "depth": "deep"}, {"name": "Unigraphics", "aliases": ["UG", "Unigraphics NX"], "depth": "deep"}, {"name": "Medusa", "aliases": ["Medusa CAD", "Medusa system"], "depth": "deep"}, {"name": "ICEM", "aliases": ["ICEM CFD", "ICEM DDN"], "depth": "deep"}, {"name": "PADL-2", "aliases": ["PADL2", "PADL 2"], "depth": "deep"}], "sources": [{"kind": "wiki", "ref": "Category:Computer-aided design software", "why": "historical CAD systems"}]}, {"name": "conceptual and direct modeling", "answers": [{"name": "SketchUp", "aliases": ["Sketch Up", "Google SketchUp"], "depth": "off-by-one"}, {"name": "Tinkercad", "aliases": ["Tinker CAD", "Autodesk Tinkercad"], "depth": "npe"}, {"name": "Rhino", "aliases": ["Rhinoceros", "Rhino 3D"], "depth": "mid"}, {"name": "Shapr3D", "aliases": ["Shapr 3D", "Shapr"], "depth": "mid"}, {"name": "Moi3D", "aliases": ["Moi 3D", "Moi"], "depth": "mid"}], "sources": [{"kind": "wiki", "ref": "Category:3D graphics software", "why": "direct and conceptual 3D modeling tools"}]}]}
+stderr: usage: 6014 in, 8575 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py cad-software  [1s, exit 0]
+cad-software: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- sonnet call, 31s, exit 0, prompt 10859 chars, stdout 7743 chars
+y:BIM software","why":"civil and plant tools overlap"}]},
+{"name":"historical and research systems","answers":[
+{"name":"Sketchpad","aliases":["Sketch Pad"],"depth":"deep"},
+{"name":"DAC-1","aliases":["DAC1","Design Augmented by Computers"],"depth":"deep"},
+{"name":"CADAM","aliases":["CAD AM"],"depth":"deep"},
+{"name":"Medusa","aliases":["Cadcentre Medusa"],"depth":"deep"},
+{"name":"PADL-2","aliases":["PADL2","PADL"],"depth":"deep"},
+{"name":"ICEM","aliases":["ICEM Surf","ICEM DDN"],"depth":"deep"},
+{"name":"Unigraphics","aliases":["Unigraphics Solutions","UG"],"depth":"deep"},
+{"name":"CATIA V1","aliases":["CATI"],"depth":"deep"}],
+"sources":[{"kind":"wiki","ref":"Category:Computer-aided design software","why":"includes historical systems"}]},
+{"name":"conceptual and direct modeling","answers":[
+{"name":"SketchUp","aliases":["Sketch Up","Google SketchUp","Trimble SketchUp"],"depth":"off-by-one"},
+{"name":"Rhino","aliases":["Rhinoceros","Rhino 3D","Rhinoceros 3D"],"depth":"npe"},
+{"name":"Tinkercad","aliases":["Tinker CAD"],"depth":"npe"},
+{"name":"Shapr3D","aliases":["Shapr 3D"],"depth":"mid"},
+{"name":"Moi3D","aliases":["Moment of Inspiration","MoI"],"depth":"mid"},
+{"name":"Grasshopper","aliases":["Rhino Grasshopper"],"depth":"mid"},
+{"name":"Plasticity","aliases":["Plasticity 3D"],"depth":"deep"},
+{"name":"Fusion 360 Design","aliases":[],"depth":"deep"}],
+"sources":[{"kind":"wiki","ref":"Category:3D graphics software","why":"broad 3D modeling members, filter needed"}]}
+]}
+stderr: usage: 5993 in, 5360 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py cad-software  [0s, exit 0]
+cad-software: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 3s, exit 0, prompt 4910 chars, stdout 206 chars
+[{"guess": "Fusion 360 Design", "member": false, "name": "Fusion 360 Design", "why": "Design is a workspace inside Fusion 360, not a separately shipped product, so it falls under the workbench exclusion."}]
+stderr: usage: 3434 in, 242 out

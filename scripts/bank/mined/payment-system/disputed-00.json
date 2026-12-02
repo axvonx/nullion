@@ -1,0 +1,485 @@
+[
+ {
+  "name": "Mastercard",
+  "a": {
+   "name": "Mastercard",
+   "aliases": [
+    "mastercard"
+   ],
+   "judge": "off-by-one",
+   "evidence": "mastercard (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Commerce Hub",
+  "a": {
+   "name": "Commerce Hub",
+   "aliases": [
+    "fiservcommercehub"
+   ],
+   "judge": "race",
+   "evidence": "commerce_hub (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ACI Worldwide",
+  "a": {
+   "name": "ACI Worldwide",
+   "aliases": [
+    "aci"
+   ],
+   "judge": "race",
+   "evidence": "aci (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Barclaycard",
+  "a": {
+   "name": "Barclaycard",
+   "aliases": [
+    "barclaycard smartpay"
+   ],
+   "judge": "race",
+   "evidence": "barclaycard_smartpay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fiuu",
+  "a": {
+   "name": "Fiuu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fiuu (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ECOMMPAY",
+  "a": {
+   "name": "ECOMMPAY",
+   "aliases": [
+    "ecommpay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ecommpay (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IATA Pay",
+  "a": {
+   "name": "IATA Pay",
+   "aliases": [
+    "iatapay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iatapay (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PayJustNow",
+  "a": {
+   "name": "PayJustNow",
+   "aliases": [
+    "payjustnow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "payjustnow (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Webpay",
+  "a": {
+   "name": "Webpay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "webpay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Be2bill",
+  "a": {
+   "name": "Be2bill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "be2bill (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Creditcall",
+  "a": {
+   "name": "Creditcall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "creditcall (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Barclays ePDQ",
+  "a": {
+   "name": "Barclays ePDQ",
+   "aliases": [
+    "epdq",
+    "barclays epdq extra plus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "barclays_epdq_extra_plus (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Payment Express",
+  "a": {
+   "name": "Payment Express",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "payment_express (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MONEI",
+  "a": {
+   "name": "MONEI",
+   "aliases": [
+    "monei"
+   ],
+   "judge": "heisenbug",
+   "evidence": "monei (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Archipel",
+  "a": {
+   "name": "Archipel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "archipel (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Authipay",
+  "a": {
+   "name": "Authipay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "authipay (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FacilitaPay",
+  "a": {
+   "name": "FacilitaPay",
+   "aliases": [
+    "facilitapay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "facilitapay (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Alelo",
+  "a": {
+   "name": "Alelo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "alelo (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Allied Wallet",
+  "a": {
+   "name": "Allied Wallet",
+   "aliases": [
+    "allied wallet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "allied_wallet (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Balanced",
+  "a": {
+   "name": "Balanced",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "balanced (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Banwire",
+  "a": {
+   "name": "Banwire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "banwire (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cenpos",
+  "a": {
+   "name": "Cenpos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cenpos (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Citrus Pay",
+  "a": {
+   "name": "Citrus Pay",
+   "aliases": [
+    "citrus pay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "citrus_pay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Litle",
+  "a": {
+   "name": "Litle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "litle (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MaxiPago",
+  "a": {
+   "name": "MaxiPago",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "maxipago (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pago Fácil",
+  "a": {
+   "name": "Pago Fácil",
+   "aliases": [
+    "pago facil"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pago_facil (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PayConex",
+  "a": {
+   "name": "PayConex",
+   "aliases": [
+    "pay conex"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pay_conex (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PayGate",
+  "a": {
+   "name": "PayGate",
+   "aliases": [
+    "pay gate xml"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pay_gate_xml (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Paymentez",
+  "a": {
+   "name": "Paymentez",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "paymentez (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SafeCharge",
+  "a": {
+   "name": "SafeCharge",
+   "aliases": [
+    "safe charge"
+   ],
+   "judge": "heisenbug",
+   "evidence": "safe_charge (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SoEasyPay",
+  "a": {
+   "name": "SoEasyPay",
+   "aliases": [
+    "so easy pay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "so_easy_pay (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Viaklix",
+  "a": {
+   "name": "Viaklix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "viaklix (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Axcess MS",
+  "a": {
+   "name": "Axcess MS",
+   "aliases": [
+    "axcessms"
+   ],
+   "judge": "heisenbug",
+   "evidence": "axcessms (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PagSeguro",
+  "a": null,
+  "b": {
+   "name": "PagSeguro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Token.io",
+  "a": null,
+  "b": {
+   "name": "Token.io",
+   "aliases": [
+    "tokenio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tokenio (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cecabank",
+  "a": null,
+  "b": {
+   "name": "Cecabank",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cecabank (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PlacetoPay",
+  "a": null,
+  "b": {
+   "name": "PlacetoPay",
+   "aliases": [
+    "placetopay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "placetopay (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amazon Payment Services",
+  "a": null,
+  "b": {
+   "name": "Amazon Payment Services",
+   "aliases": [
+    "payment_aps"
+   ],
+   "judge": "heisenbug",
+   "evidence": "payment_aps (odoo/odoo/addons (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Forte",
+  "a": null,
+  "b": {
+   "name": "Forte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "forte (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fortis",
+  "a": null,
+  "b": {
+   "name": "Fortis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fortis (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

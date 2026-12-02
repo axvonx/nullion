@@ -1,0 +1,67 @@
+--- haiku call, 17s, exit 0, prompt 9000 chars, stdout 5441 chars
+llwinner A523 SoC","Allwinner A83T":"Allwinner A83T SoC","Allwinner A80":"Allwinner A80 SoC","Amlogic Meson G12A":"Amlogic Meson G12A S905X2 SoC","Amlogic Meson AXG":"Amlogic Meson AXG A113 SoC","MediaTek MT8173":"MediaTek MT8173 SoC","MediaTek MT8183":"MediaTek MT8183 SoC","MediaTek MT8195":"MediaTek MT8195 SoC","MediaTek MT6795":"MediaTek MT6795 Helio X10 SoC","MediaTek MT7621":"MediaTek MT7621 router SoC","MediaTek MT7622":"MediaTek MT7622 router SoC","MediaTek MT7986":"MediaTek MT7986 Filogic 830 SoC","i.MX7 Dual":"NXP i.MX7 Dual SoC","i.MX 93":"NXP i.MX 93 SoC","i.MX RT1050":"NXP i.MX RT1050 crossover MCU","Freescale Vybrid VF610":"Freescale Vybrid VF610 SoC","nRF52810":"Nordic nRF52810 SoC","nRF52833":"Nordic nRF52833 SoC","nRF54L15":"Nordic nRF54L15 SoC","EFM32 Happy Gecko":"Silicon Labs EFM32 Happy Gecko microcontroller","EFM32 Tiny Gecko":"Silicon Labs EFM32 Tiny Gecko microcontroller","EFM32 Wonder Gecko":"Silicon Labs EFM32 Wonder Gecko microcontroller","Snapdragon 805":"Qualcomm Snapdragon 805","Snapdragon 8cx Gen 3":"Qualcomm Snapdragon 8cx Gen 3","Snapdragon 7c":"Qualcomm Snapdragon 7c","Qualcomm IPQ806x":"Qualcomm IPQ806x network SoC","Qualcomm IPQ8074":"Qualcomm IPQ8074 network SoC","Exynos 5250":"Samsung Exynos 5250 SoC","Exynos 5420":"Samsung Exynos 5420 SoC","Exynos 7":"Samsung Exynos 7 Octa SoC","Exynos 850":"Samsung Exynos 850 SoC","Exynos 8895":"Samsung Exynos 8895 SoC","Exynos 990":"Samsung Exynos 990 SoC","Samsung S3C64xx":"Samsung S3C64xx ARM11 SoC"}}
+stderr: usage: 5657 in, 3294 out
+--- haiku call, 20s, exit 0, prompt 8577 chars, stdout 6528 chars
+ter SoC","Ralink RT2880":"Ralink RT2880 router SoC","i.MX 8DXL":"NXP i.MX 8DXL applications processor","i.MX6 SoloLite":"Freescale i.MX6 SoloLite applications processor","i.MX6 SLL":"NXP i.MX6 SLL applications processor","i.MX35":"Freescale i.MX35 applications processor","i.MX31":"Freescale i.MX31 applications processor","i.MX27":"Freescale i.MX27 applications processor","i.MX25":"Freescale i.MX25 applications processor","i.MX1":"Motorola Freescale i.MX1 applications processor","nRF52805":"Nordic nRF52805 Bluetooth SoC","nRF52811":"Nordic nRF52811 Bluetooth SoC","nRF52820":"Nordic nRF52820 Bluetooth SoC","nRF54LM20":"Nordic nRF54LM20 SoC","nRF7120":"Nordic nRF7120 Wi-Fi SoC","nRF9131":"Nordic nRF9131 cellular IoT SiP","nRF9280":"Nordic nRF9280 SoC","Qualcomm QCM2290":"Qualcomm QCM2290 SoC","Qualcomm QCS615":"Qualcomm QCS615 SoC","Qualcomm QCS8300":"Qualcomm QCS8300 SoC","Qualcomm QDU1000":"Qualcomm QDU1000 distributed unit accelerator SoC","Qualcomm IPQ6018":"Qualcomm IPQ6018 Wi-Fi SoC","Qualcomm IPQ5018":"Qualcomm IPQ5018 Wi-Fi SoC","Qualcomm IPQ5332":"Qualcomm IPQ5332 Wi-Fi SoC","Qualcomm IPQ9574":"Qualcomm IPQ9574 Wi-Fi SoC","Qualcomm MSM8226":"Qualcomm MSM8226 Snapdragon 400 SoC","Exynos 3250":"Samsung Exynos 3250 SoC","Exynos 7870":"Samsung Exynos 7870 SoC","Exynos 7885":"Samsung Exynos 7885 SoC","Exynos Auto V9":"Samsung Exynos Auto V9 automotive SoC","Exynos Auto V920":"Samsung Exynos Auto V920 automotive SoC","Pistachio":"Imagination Technologies Pistachio MIPS SoC"}}
+stderr: usage: 5424 in, 3928 out
+!!! attempt 1 rejected: ValueError: alias keys not entry names exactly as listed: ['Cavium Octeon', 'Tegra241', 'Snapdragon S4 Pro', 'Snapdragon 8cx', 'Qualcomm MSM8960']
+--- haiku call, 20s, exit 0, prompt 8814 chars, stdout 6094 chars
+ SoloLite applications processor",
+"i.MX6 SLL": "NXP i.MX6 SLL applications processor",
+"i.MX35": "Freescale i.MX35 applications processor",
+"i.MX31": "Freescale i.MX31 applications processor",
+"i.MX27": "Freescale i.MX27 applications processor",
+"i.MX25": "Freescale i.MX25 applications processor",
+"i.MX1": "Freescale Motorola i.MX1 DragonBall MX1 applications processor",
+"nRF52805": "Nordic nRF52805 Bluetooth LE SoC",
+"nRF52811": "Nordic nRF52811 Bluetooth LE SoC",
+"nRF52820": "Nordic nRF52820 Bluetooth LE SoC",
+"nRF54LM20": "Nordic nRF54LM20 SoC",
+"nRF7120": "Nordic nRF7120 Wi-Fi 6 SoC",
+"nRF9131": "Nordic nRF9131 cellular IoT SiP",
+"nRF9280": "Nordic nRF9280 cellular IoT SiP",
+"Qualcomm QCM2290": "Qualcomm QCM2290 IoT SoC",
+"Qualcomm QCS615": "Qualcomm QCS615 IoT SoC",
+"Qualcomm QCS8300": "Qualcomm QCS8300 IoT SoC",
+"Qualcomm QDU1000": "Qualcomm QDU1000 distributed unit accelerator SoC",
+"Qualcomm IPQ6018": "Qualcomm IPQ6018 Wi-Fi router SoC",
+"Qualcomm IPQ5018": "Qualcomm IPQ5018 Wi-Fi router SoC",
+"Qualcomm IPQ5332": "Qualcomm IPQ5332 Wi-Fi router SoC",
+"Qualcomm IPQ9574": "Qualcomm IPQ9574 Wi-Fi router SoC",
+"Qualcomm MSM8226": "Qualcomm MSM8226 Snapdragon 400 SoC",
+"Exynos 3250": "Samsung Exynos 3250 SoC",
+"Exynos 7870": "Samsung Exynos 7870 SoC",
+"Exynos 7885": "Samsung Exynos 7885 SoC",
+"Exynos Auto V9": "Samsung Exynos Auto V9 automotive SoC",
+"Exynos Auto V920": "Samsung Exynos Auto V920 automotive SoC",
+"Pistachio": "Imagination Technologies Pistachio MIPS SoC"
+}}
+stderr: usage: 5548 in, 3787 out
+--- haiku call, 2s, exit 0, prompt 6654 chars, stdout 264 chars
+{"aliases": {"Sony Handheld Engine": ["SHE"]}, "queries": {"ST SPEAr": "STMicroelectronics SPEAr system on chip", "Marvell Dove": "Marvell Dove system on chip ARM SoC", "Lantiq XWAY": "Lantiq XWAY MIPS SoC", "Sony Handheld Engine": "Sony Handheld Engine SoC PSP"}}
+stderr: usage: 4232 in, 152 out
+!!! attempt 1 rejected: ValueError: alias keys not entry names exactly as listed: ['Sony Handheld Engine']
+--- haiku call, 4s, exit 0, prompt 6827 chars, stdout 226 chars
+{"aliases": {}, "queries": {"ST SPEAr": "STMicroelectronics SPEAr system on chip", "Marvell Dove": "Marvell Dove Armada 500 SoC", "Lantiq XWAY": "Lantiq XWAY MIPS SoC", "Sony Handheld Engine": "Sony Handheld Engine SoC CLIÉ"}}
+stderr: usage: 4308 in, 360 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py system-on-chip --bare-only --with-search  [63s, exit 0]
+system-on-chip: {'cid': 'system-on-chip', 'applied': 11, 'proposed': 0, 'dropped': 15}
+1 categories: 11 entries got aliases, 0 proposals
+
+--- haiku call, 16s, exit 0, prompt 8803 chars, stdout 5161 chars
+A311D":"Amlogic A311D SoC","Amlogic S905X3":"Amlogic S905X3 SoC","Rockchip PX30":"Rockchip PX30 SoC","Rockchip RK3308":"Rockchip RK3308 SoC","Rockchip RK3326":"Rockchip RK3326 SoC","Rockchip RK3328":"Rockchip RK3328 SoC","Rockchip RK3368":"Rockchip RK3368 SoC","Rockchip RK3399Pro":"Rockchip RK3399Pro SoC NPU","Rockchip RK3528":"Rockchip RK3528 SoC","Rockchip RK3576":"Rockchip RK3576 SoC","Allwinner A100":"Allwinner A100 SoC","Allwinner H5":"Allwinner H5 SoC","Allwinner H616":"Allwinner H616 SoC","MediaTek Helio P10":"MediaTek Helio P10 SoC","MediaTek Helio P90":"MediaTek Helio P90 SoC","MediaTek Helio X10":"MediaTek Helio X10 SoC","MediaTek Helio X20":"MediaTek Helio X20 SoC","QorIQ Layerscape":"NXP QorIQ Layerscape processors","i.MX 8M Mini":"NXP i.MX 8M Mini processor","i.MX 8M Nano":"NXP i.MX 8M Nano processor","i.MX 8M Plus":"NXP i.MX 8M Plus processor","i.MX 8M Quad":"NXP i.MX 8M Quad processor","i.MX 8QuadMax":"NXP i.MX 8QuadMax processor","i.MX 8QuadXPlus":"NXP i.MX 8QuadXPlus processor","i.MX 93":"NXP i.MX 93 processor","i.MX 95":"NXP i.MX 95 processor","Exynos 5433":"Samsung Exynos 5433 SoC","Exynos 7870":"Samsung Exynos 7870 SoC","Exynos 7885":"Samsung Exynos 7885 SoC","Exynos 850":"Samsung Exynos 850 SoC","Exynos 8895":"Samsung Exynos 8895 SoC","Exynos 9810":"Samsung Exynos 9810 SoC","Tegra X2":"NVIDIA Tegra X2 Parker SoC","Tegra Xavier":"NVIDIA Tegra Xavier SoC","Tegra Thor":"NVIDIA Jetson Thor Tegra SoC","Apple A8X":"Apple A8X chip","Apple A9X":"Apple A9X chip"}}
+stderr: usage: 5555 in, 3163 out
+--- haiku call, 17s, exit 0, prompt 8342 chars, stdout 5453 chars
+ "Samsung Exynos Auto V9 SoC", "Exynos Auto V920": "Samsung Exynos Auto V920 SoC", "Versal Net": "AMD Xilinx Versal Net SoC", "Nomadik": "ST-Ericsson Nomadik SoC", "NovaThor": "ST-Ericsson NovaThor SoC", "Marvell Dove": "Marvell Dove SoC Armada 510", "MSM7000": "Qualcomm MSM7000 series SoC", "SigmaTel STMP3700": "SigmaTel STMP3700 SoC", "Motorola X8 Mobile Computing System": "Motorola X8 Mobile Computing System Moto X SoC", "AMD Élan": "AMD Élan SC400 embedded x86 SoC", "Vortex86": "DM&P Vortex86 x86 SoC", "Hercules": "TI Hercules safety microcontroller TMS570", "VEGA Microprocessors": "C-DAC VEGA RISC-V microprocessors", "Pistachio": "Imagination Technologies Pistachio MIPS SoC", "SPEAr": "STMicroelectronics SPEAr SoC", "Keystone": "TI KeyStone multicore SoC", "Lantiq XWAY": "Lantiq XWAY SoC MIPS", "R-Car M3-N": "Renesas R-Car M3-N SoC", "R-Car V3M": "Renesas R-Car V3M SoC", "R-Car V3H": "Renesas R-Car V3H SoC", "R-Car E3": "Renesas R-Car E3 SoC", "R-Car D3": "Renesas R-Car D3 SoC", "R-Car V3U": "Renesas R-Car V3U SoC", "R-Car S4": "Renesas R-Car S4 SoC", "R-Car V4H": "Renesas R-Car V4H SoC", "RZ/G2L": "Renesas RZ/G2L microprocessor", "RZ/G2M": "Renesas RZ/G2M microprocessor", "RZ/G2N": "Renesas RZ/G2N microprocessor", "RZ/G2H": "Renesas RZ/G2H microprocessor", "RZ/G2E": "Renesas RZ/G2E microprocessor", "RZ/G2UL": "Renesas RZ/G2UL microprocessor", "RZ/V2L": "Renesas RZ/V2L microprocessor", "RZ/V2H": "Renesas RZ/V2H microprocessor", "RZ/T2H": "Renesas RZ/T2H microprocessor"}}
+stderr: usage: 5287 in, 3334 out
+--- haiku call, 6s, exit 0, prompt 6959 chars, stdout 1529 chars
+VM","Jacinto 7 TDA4VM"],"TI J7200":["DRA829V"],"TI J721S2":["TDA4VE","TDA4AL"],"TI J784S4":["TDA4AP","TDA4VH"],"Sony Handheld Engine":["HEN"]},"queries":{"TI AM62A":"TI AM62A Sitara vision processor SoC","TI AM62P":"TI AM62P Sitara processor SoC","TI AM68":"TI AM68 Jacinto 7 processor SoC","TI AM69":"TI AM69 Jacinto 7 processor SoC","TI J721E":"TI J721E Jacinto 7 TDA4VM processor","TI J7200":"TI J7200 Jacinto 7 processor","TI J721S2":"TI J721S2 Jacinto 7 processor","TI J784S4":"TI J784S4 Jacinto 7 processor","TI J722S":"TI J722S Jacinto 7 processor","QDU1000":"Qualcomm QDU1000 X100 DU accelerator SoC","Amlogic A113":"Amlogic A113 smart speaker SoC","Amlogic S905X5":"Amlogic S905X5 SoC","SA8155P":"Qualcomm SA8155P automotive Snapdragon SoC","SA8295P":"Qualcomm SA8295P automotive Snapdragon SoC","IPQ6018":"Qualcomm IPQ6018 networking SoC","Amlogic S4":"Amlogic S4 series SoC","MediaTek Kompanio Ultra 910":"MediaTek Kompanio Ultra 910 Chromebook SoC","NXP LS2081A":"NXP Layerscape LS2081A processor","i.MX 8DualX":"NXP i.MX 8DualX applications processor","i.MX 943":"NXP i.MX 943 applications processor","BCM63xx":"Broadcom BCM63xx DSL router SoC","AM43xx":"TI Sitara AM43xx processor","R-Car V4M":"Renesas R-Car V4M automotive SoC","RZ/G2LC":"Renesas RZ/G2LC microprocessor","RZ/G3S":"Renesas RZ/G3S microprocessor","RZ/V2N":"Renesas RZ/V2N AI microprocessor","RZ/N2H":"Renesas RZ/N2H industrial Ethernet microprocessor","Sony Handheld Engine":"Sony Handheld Engine PlayStation Clie SoC"}}
+stderr: usage: 4436 in, 902 out
+!!! attempt 1 rejected: ValueError: alias keys not entry names exactly as listed: ['TI J721E', 'TI J7200', 'TI J721S2', 'TI J784S4', 'Sony Handheld Engine']
+--- haiku call, 9s, exit 0, prompt 7182 chars, stdout 1632 chars
+ments Sitara processor SoC", "TI AM68": "TI AM68 Texas Instruments Jacinto 7 processor SoC", "TI AM69": "TI AM69 Texas Instruments Jacinto 7 processor SoC", "TI J721E": "TI J721E Jacinto 7 TDA4VM processor SoC", "TI J7200": "TI J7200 Jacinto 7 DRA829 processor SoC", "TI J721S2": "TI J721S2 Jacinto 7 TDA4VE processor SoC", "TI J784S4": "TI J784S4 Jacinto 7 TDA4AP processor SoC", "TI J722S": "TI J722S Jacinto 7 TDA4VEN processor SoC", "QDU1000": "Qualcomm QDU1000 distributed unit accelerator SoC", "Amlogic A113": "Amlogic A113 smart speaker SoC", "Amlogic S905X5": "Amlogic S905X5 SoC", "SA8155P": "Qualcomm SA8155P Snapdragon automotive cockpit SoC", "SA8295P": "Qualcomm SA8295P Snapdragon automotive cockpit SoC", "IPQ6018": "Qualcomm IPQ6018 Wi-Fi networking SoC", "Amlogic S4": "Amlogic S4 series SoC", "MediaTek Kompanio Ultra 910": "MediaTek Kompanio Ultra 910 Chromebook SoC", "NXP LS2081A": "NXP LS2081A QorIQ Layerscape processor", "i.MX 8DualX": "NXP i.MX 8DualX applications processor", "i.MX 943": "NXP i.MX 943 applications processor", "BCM63xx": "Broadcom BCM63xx DSL gateway SoC family", "AM43xx": "TI AM43xx Sitara ARM Cortex-A9 processor family", "R-Car V4M": "Renesas R-Car V4M automotive SoC", "RZ/G2LC": "Renesas RZ/G2LC microprocessor SoC", "RZ/G3S": "Renesas RZ/G3S microprocessor SoC", "RZ/V2N": "Renesas RZ/V2N AI microprocessor SoC", "RZ/N2H": "Renesas RZ/N2H industrial Ethernet microprocessor SoC", "Sony Handheld Engine": "Sony Handheld Engine PSP system on a chip"}}
+stderr: usage: 4546 in, 1377 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py system-on-chip --bare-only --with-search  [49s, exit 0]
+system-on-chip: {'cid': 'system-on-chip', 'applied': 7, 'proposed': 0, 'dropped': 6}
+1 categories: 7 entries got aliases, 0 proposals
+

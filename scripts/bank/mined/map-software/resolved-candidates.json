@@ -1,0 +1,543 @@
+{
+ "map-software": [
+  {
+   "name": "Transit",
+   "aliases": [
+    "Transit (app)"
+   ],
+   "judge": "race",
+   "why": "Public transit navigation app"
+  },
+  {
+   "name": "AXS Map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Accessibility web map app"
+  },
+  {
+   "name": "Centamap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hong Kong web map"
+  },
+  {
+   "name": "Google Street View",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "Google Maps feature, own product"
+  },
+  {
+   "name": "Panoramio",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Geotagged photo site, not mapping"
+  },
+  {
+   "name": "Tianditu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese national web map"
+  },
+  {
+   "name": "Wheelmap.org",
+   "aliases": [
+    "Wheelmap"
+   ],
+   "judge": "heisenbug",
+   "why": "OSM-based accessibility map"
+  },
+  {
+   "name": "TopoQuest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Web topographic map viewer"
+  },
+  {
+   "name": "Trucker Path",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Trucker navigation app, mixed purpose"
+  },
+  {
+   "name": "HopStop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Transit directions web app"
+  },
+  {
+   "name": "Petal Maps",
+   "aliases": [],
+   "judge": "race",
+   "why": "Huawei map navigation app"
+  },
+  {
+   "name": "ArcObjects",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Esri GIS developer library"
+  },
+  {
+   "name": "GeoMod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed GIS software"
+  },
+  {
+   "name": "RoboGEO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Photo geotagging tool"
+  },
+  {
+   "name": "SIMDIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Geospatial track visualization, unsure"
+  },
+  {
+   "name": "TimeMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Temporal GIS software"
+  },
+  {
+   "name": "WorldMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Harvard web GIS platform"
+  },
+  {
+   "name": "CARTO",
+   "aliases": [
+    "Carto (company)"
+   ],
+   "judge": "leak",
+   "why": "Web GIS platform, in scope"
+  },
+  {
+   "name": "Commercial Joint Mapping Toolkit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Military GIS toolkit"
+  },
+  {
+   "name": "Dragon",
+   "aliases": [
+    "Dragon (remote sensing)"
+   ],
+   "judge": "heisenbug",
+   "why": "Remote sensing image software"
+  },
+  {
+   "name": "RemoteView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Remote sensing imagery software"
+  },
+  {
+   "name": "VMDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure GIS software, unsure"
+  },
+  {
+   "name": "3D World Atlas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Virtual globe software"
+  },
+  {
+   "name": "Open Location Code",
+   "aliases": [
+    "Plus Codes"
+   ],
+   "judge": "race",
+   "why": "Named geocode system, like Geohash"
+  },
+  {
+   "name": "Mapcode",
+   "aliases": [
+    "Denso mapcode"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Geocode standard, borderline"
+  },
+  {
+   "name": "Navizon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Wi-Fi positioning, borderline"
+  },
+  {
+   "name": "MacChoro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mac thematic mapping software"
+  },
+  {
+   "name": "Google Map Maker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Map editing platform"
+  },
+  {
+   "name": "Traccar",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "GPS tracking server, borderline"
+  },
+  {
+   "name": "PeakFinder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mountain panorama app, borderline"
+  },
+  {
+   "name": "3D CityDB",
+   "aliases": [
+    "3DCityDB"
+   ],
+   "judge": "heisenbug",
+   "why": "Spatial database for city models"
+  },
+  {
+   "name": "3dfier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "3D city model generator"
+  },
+  {
+   "name": "Bertin.js",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cartography JavaScript library"
+  },
+  {
+   "name": "Boost Geometry",
+   "aliases": [
+    "Boost.Geometry"
+   ],
+   "judge": "race",
+   "why": "C++ geometry library"
+  },
+  {
+   "name": "BruTile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Tile library, evidence via ArcBruTile"
+  },
+  {
+   "name": "CMV - The Configurable Map Viewer",
+   "aliases": [
+    "Configurable Map Viewer",
+    "CMV"
+   ],
+   "judge": "heisenbug",
+   "why": "Web map viewer framework"
+  },
+  {
+   "name": "EOmaps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Python geodata mapping library"
+  },
+  {
+   "name": "Entwine",
+   "aliases": [
+    "entwine"
+   ],
+   "judge": "heisenbug",
+   "why": "Point cloud indexing tool"
+  },
+  {
+   "name": "GEOSwift",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Swift geometry library"
+  },
+  {
+   "name": "GeoExt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "OpenLayers/ExtJS web map toolkit"
+  },
+  {
+   "name": "GeoViews",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "HoloViz geographic visualization library"
+  },
+  {
+   "name": "Geo Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rust geospatial processing platform"
+  },
+  {
+   "name": "Gisgraphy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Geocoding and geolocation web service"
+  },
+  {
+   "name": "JSTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "JavaScript port of JTS"
+  },
+  {
+   "name": "Kart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Geospatial data version control"
+  },
+  {
+   "name": "LuciadRIA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hexagon web geospatial client"
+  },
+  {
+   "name": "LuciadLightspeed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hexagon Java geospatial SDK"
+  },
+  {
+   "name": "LuciadFusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hexagon geodata server"
+  },
+  {
+   "name": "MovingPandas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Trajectory analysis geodata library"
+  },
+  {
+   "name": "OSMExpress",
+   "aliases": [
+    "osmx"
+   ],
+   "judge": "heisenbug",
+   "why": "OSM data storage tool"
+  },
+  {
+   "name": "WebODM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Drone imagery mapping platform"
+  },
+  {
+   "name": "Overture Maps",
+   "aliases": [
+    "Overture Maps open data"
+   ],
+   "judge": "race",
+   "why": "Open map data project"
+  },
+  {
+   "name": "Proj4js",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "JavaScript PROJ port"
+  },
+  {
+   "name": "TerraLib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GIS library from INPE"
+  },
+  {
+   "name": "TerraView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GIS app built on TerraLib"
+  },
+  {
+   "name": "Terracotta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Raster tile server"
+  },
+  {
+   "name": "flutter_map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Flutter map client library"
+  },
+  {
+   "name": "geojson-vt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GeoJSON vector tile slicer"
+  },
+  {
+   "name": "lonboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Python geospatial visualization library"
+  },
+  {
+   "name": "pygeoapi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Python OGC API server"
+  },
+  {
+   "name": "openrouteservice",
+   "aliases": [
+    "openrouteservice-js",
+    "openrouteservice-py",
+    "openrouteservice-r"
+   ],
+   "judge": "heisenbug",
+   "why": "Routing engine and clients"
+  },
+  {
+   "name": "eCognition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Remote sensing image analysis software"
+  },
+  {
+   "name": "DB2 Spatial Extender",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IBM DB2 spatial extension"
+  },
+  {
+   "name": "Magrit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Thematic mapping web app"
+  },
+  {
+   "name": "cuSpatial",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GPU geospatial library"
+  },
+  {
+   "name": "RoutingKit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Road routing library"
+  },
+  {
+   "name": "TorchGeo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Geospatial deep learning library"
+  },
+  {
+   "name": "A/B Street",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Traffic simulation, not clearly GIS"
+  },
+  {
+   "name": "CartoCSS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Styling language, not program"
+  },
+  {
+   "name": "geopy",
+   "aliases": [],
+   "judge": "race",
+   "why": "Python geocoding library"
+  },
+  {
+   "name": "rayshader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "R 3D map rendering package"
+  },
+  {
+   "name": "react-map-gl",
+   "aliases": [],
+   "judge": "race",
+   "why": "React wrapper for map libraries"
+  },
+  {
+   "name": "SuperMap iClient for JavaScript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SuperMap web mapping client"
+  },
+  {
+   "name": "TauDEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Terrain analysis toolkit"
+  },
+  {
+   "name": "RichDEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Terrain analysis library"
+  },
+  {
+   "name": "sits",
+   "aliases": [
+    "sits: Satellite Image Time Series Analysis on Earth Observation Data Cubes"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "R package, generic name"
+  },
+  {
+   "name": "sp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "R spatial classes package, generic"
+  },
+  {
+   "name": "stars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "R spatiotemporal arrays package, generic"
+  },
+  {
+   "name": "featureserver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ambiguous service versus project"
+  },
+  {
+   "name": "supercluster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mapbox geospatial point clustering library"
+  },
+  {
+   "name": "Utilery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PostGIS vector tile server"
+  },
+  {
+   "name": "spl.js",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SpatiaLite compiled to WebAssembly"
+  }
+ ]
+}

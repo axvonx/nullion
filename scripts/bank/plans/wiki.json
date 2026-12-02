@@ -1,0 +1,75 @@
+{
+ "heads": [
+  "wiki",
+  "Wiki"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/cpython",
+  "src/postgres",
+  "src/openjdk",
+  "src/rust",
+  "src/llvm",
+  "src/systemd"
+ ],
+ "wiki": [
+  "Category:Wikis",
+  "Category:Fan wikis",
+  "Category:Wiki farms",
+  "Category:Wiki software"
+ ],
+ "context": [
+  "wiki"
+ ],
+ "covers": {
+  "classic wiki engines": [
+   "Category:Wiki software",
+   "Category:Wikis",
+   "kernel",
+   "src/cpython",
+   "src/freebsd"
+  ],
+  "PHP and flat-file engines": [
+   "Category:Wiki software",
+   "Category:Wikis",
+   "src/linux",
+   "src/postgres"
+  ],
+  "modern self-hosted engines": [
+   "Category:Wiki software",
+   "Category:Wikis",
+   "src/rust",
+   "src/systemd"
+  ],
+  "hosted team wikis and docs tools": [
+   "Category:Wiki software",
+   "Category:Wikis",
+   "src/openjdk",
+   "src/llvm"
+  ],
+  "personal and local-first knowledge bases": [
+   "Category:Wiki software",
+   "Category:Wikis",
+   "kernel"
+  ],
+  "outline and notebook wikis": [
+   "Category:Wiki software",
+   "Category:Wikis",
+   "src/cpython",
+   "src/freebsd",
+   "src/postgres"
+  ],
+  "wiki farms and hosts": [
+   "Category:Wiki farms",
+   "Category:Fan wikis",
+   "Category:Wikis"
+  ],
+  "named wiki sites": [
+   "Category:Wikis",
+   "Category:Fan wikis",
+   "Category:Wiki farms"
+  ]
+ }
+}

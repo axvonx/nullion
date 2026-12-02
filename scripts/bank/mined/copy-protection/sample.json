@@ -1,0 +1,135 @@
+[
+ {
+  "name": "BD+",
+  "aliases": [
+   "BD Plus"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Encrypted Media Extensions",
+  "aliases": [
+   "EME"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Protected Media Path",
+  "aliases": [
+   "PMP"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Code wheel",
+  "aliases": [
+   "Lens wheel"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Broadcast flag",
+  "aliases": [
+   "ATSC broadcast flag"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Analog Protection System",
+  "aliases": [
+   "APS",
+   "Macrovision",
+   "Macrovision copy protection"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Tagès",
+  "aliases": [
+   "Tages"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Project DReaM",
+  "aliases": [
+   "DReaM"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CableCARD",
+  "aliases": [
+   "M-Card"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Advanced Access Content System",
+  "aliases": [
+   "AACS"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "MultiSwap",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Microsoft Warbird",
+  "aliases": [
+   "Warbird"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Speedlock",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MagicGate",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Xtraview Encryption System",
+  "aliases": [
+   "XES"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CD-Cops",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MV-Gard",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EuroCrypt",
+  "aliases": [
+   "Eurocrypt-M"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SecuROM",
+  "aliases": [
+   "Sony DADC SecuROM"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Denuvo",
+  "aliases": [
+   "Denuvo Anti-Tamper",
+   "Denuvo Anti-Cheat"
+  ],
+  "tier": "Off-by-one"
+ }
+]

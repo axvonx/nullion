@@ -1,0 +1,229 @@
+[
+ {
+  "name": "Snapdragon",
+  "aliases": [
+   "Qualcomm Snapdragon",
+   "Snapdragon 8 Gen 3"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Exynos",
+  "aliases": [
+   "Samsung Exynos",
+   "Exynos 2400"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Apple A-series",
+  "aliases": [
+   "Apple A17 Pro",
+   "Apple A14"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Tegra",
+  "aliases": [
+   "Nvidia Tegra"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Kirin",
+  "aliases": [
+   "HiSilicon Kirin",
+   "Huawei Kirin",
+   "Kirin 9000"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "OMAP",
+  "aliases": [
+   "TI OMAP",
+   "OMAP 3430",
+   "Open Multimedia Applications Platform"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MediaTek Dimensity",
+  "aliases": [
+   "Dimensity",
+   "Dimensity 9300"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Tensor",
+  "aliases": [
+   "Tensor G4",
+   "Tensor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Apple M1",
+  "aliases": [
+   "M1",
+   "Apple Silicon M1"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Apple M2",
+  "aliases": [
+   "M2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Apple M3",
+  "aliases": [
+   "M3"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Apple M4",
+  "aliases": [
+   "M4"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Snapdragon X Elite",
+  "aliases": [
+   "Snapdragon X",
+   "X Elite"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AWS Graviton",
+  "aliases": [
+   "Graviton",
+   "Graviton4",
+   "Graviton2",
+   "Graviton3"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Broadcom BCM2835",
+  "aliases": [
+   "BCM2835",
+   "BCM2711",
+   "BCM2837",
+   "BCM2712"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Rockchip RK3399",
+  "aliases": [
+   "RK3399"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Allwinner A64",
+  "aliases": [
+   "Allwinner"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Rockchip RK3588",
+  "aliases": [
+   "RK3588",
+   "Rockchip"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NVIDIA Jetson Orin",
+  "aliases": [
+   "Jetson Orin",
+   "Jetson",
+   "Jetson Nano"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ESP32",
+  "aliases": [
+   "Espressif ESP32",
+   "ESP-32"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RP2040",
+  "aliases": [
+   "Raspberry Pi RP2040"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ESP8266",
+  "aliases": [
+   "ESP-8266"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nRF52840",
+  "aliases": [
+   "Nordic nRF52840",
+   "nRF52"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cell Broadband Engine",
+  "aliases": [
+   "Cell",
+   "Cell processor",
+   "Cell BE"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Tegra X1",
+  "aliases": [
+   "Nintendo Switch SoC",
+   "Nvidia Tegra X1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zynq-7000",
+  "aliases": [
+   "Zynq",
+   "Xilinx Zynq",
+   "Zynq 7000"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Rocket Chip",
+  "aliases": [
+   "RocketChip",
+   "Rocket"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Tesla FSD chip",
+  "aliases": [
+   "Tesla HW3",
+   "Full Self-Driving chip",
+   "FSD computer",
+   "Tesla HW4"
+  ],
+  "tier": "npe"
+ }
+]

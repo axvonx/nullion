@@ -1,0 +1,102 @@
+{
+ "Neuroph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Java neural network framework first released around 2008; named in Wikipedia category lines and has its own article. Obscure enough for heisenbug."
+ },
+ "ALF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ALF (Another Logical Framework) is a proof assistant from the 1990s, named in the Proof assistants category. Specialist-level, so race fits."
+ },
+ "Siri": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Voice assistant launched in 2011, before 2012; Wikipedia article exists. Widely known, so npe is plausible. Kept from memory, but the article confirms it."
+ },
+ "Fred": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chatbot named Fred (chatbot), listed in the Chatbots category; the 'Fred the Webmate' alias is a variant name. Obscure, so heisenbug fits."
+ },
+ "DENDRAL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Early expert system from the 1960s, listed in the History of AI and Expert systems categories. Leak tier matches the scope's own example."
+ },
+ "Twelf": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Logical framework and theorem prover from the 1990s, listed in the Logic programming languages category. Deep-internals tier is plausible."
+ },
+ "Dlib": {
+  "member": true,
+  "tier_ok": true,
+  "why": "C++ machine learning library released before 2012, listed in the Data mining and ML software category. Specialist tier fits."
+ },
+ "ECLiPSe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Constraint logic programming system from the 1980s/90s, listed in the Logic programming languages category. Deep-internals tier is plausible."
+ },
+ "SICStus Prolog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Prolog system from 1985, listed in the Logic programming languages category. It is a distinct implementation, not a plain alias of Prolog. Heisenbug fits."
+ },
+ "MINLOG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Proof assistant from the 1990s, listed in the Proof assistants category with its own article. Deep-internals tier fits."
+ },
+ "MegaHAL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chatbot from 1996, listed in the Chatbots category. Specialist tier is plausible."
+ },
+ "Pandorabots": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Primarily a chatbot hosting company and service (companies are out of scope), not a named AI program or system. Tier is plausible if it were kept."
+ },
+ "STRIPS": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Planner from 1971, listed under its expansion, which is a valid alias. The scope spec places STRIPS in the leak tier, not npe."
+ },
+ "Split Up": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Expert system listed as Split Up (expert system) in the Expert systems category. Obscure, so heisenbug fits."
+ },
+ "Weka": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Machine learning toolkit released before 2012, listed in the ML software category. The scope spec places Weka in the npe tier, not memory leak."
+ },
+ "Google Translate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Machine translation service launched in 2006, before 2012; Wikipedia article exists. Widely known, so npe is plausible."
+ },
+ "KeY": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Formal verification theorem prover for Java, from around 1998; listed in Free theorem provers and Proof assistants. Deep-internals tier is plausible."
+ },
+ "EPAM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Elementary Perceiver and Memorizer, a 1959 cognitive architecture listed in the Cognitive architecture category. Heisenbug matches the scope's example tier."
+ },
+ "RapidMiner": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Data mining and ML platform with origins around 2001 (YALE), listed in the Data mining ML software category. Heisenbug is plausible."
+ },
+ "OpenCV": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Computer vision library first released in 2000, with a Wikipedia article. Widely known, so npe is plausible. 'Open Source Computer Vision' is an expansion alias."
+ }
+}

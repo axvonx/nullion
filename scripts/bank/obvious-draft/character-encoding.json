@@ -1,0 +1,231 @@
+[
+ {
+  "name": "UTF-8",
+  "aliases": [
+   "UTF8",
+   "Unicode UTF-8"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Unicode",
+  "aliases": [
+   "Unicode encoding"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "UTF-16",
+  "aliases": [
+   "UTF16"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "UTF-32",
+  "aliases": [
+   "UTF32"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UCS-2",
+  "aliases": [
+   "UCS2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UTF-7",
+  "aliases": [
+   "UTF7"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GB 18030",
+  "aliases": [
+   "GB18030"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ASCII",
+  "aliases": [
+   "US-ASCII",
+   "American Standard Code for Information Interchange"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Baudot",
+  "aliases": [
+   "Baudot code"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Latin-1",
+  "aliases": [
+   "Latin1",
+   "ISO Latin 1"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ISO 8859-1",
+  "aliases": [
+   "ISO-8859-1",
+   "ISO8859-1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ISO 8859-15",
+  "aliases": [
+   "ISO-8859-15",
+   "Latin-9",
+   "Latin9"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KOI8-R",
+  "aliases": [
+   "KOI8R"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows-1252",
+  "aliases": [
+   "CP1252",
+   "Windows 1252",
+   "cp-1252"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows-1251",
+  "aliases": [
+   "CP1251",
+   "Windows 1251"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EBCDIC",
+  "aliases": [
+   "Extended Binary Coded Decimal Interchange Code"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CP437",
+  "aliases": [
+   "Code page 437",
+   "IBM437",
+   "DOS Latin US"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CP850",
+  "aliases": [
+   "Code page 850",
+   "IBM850"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mac OS Roman",
+  "aliases": [
+   "MacRoman",
+   "Macintosh Roman"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PETSCII",
+  "aliases": [
+   "PET ASCII",
+   "Commodore ASCII"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Shift JIS",
+  "aliases": [
+   "Shift_JIS",
+   "SJIS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Big5",
+  "aliases": [
+   "Big-5",
+   "Big5 encoding"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EUC-JP",
+  "aliases": [
+   "EUCJP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GB 2312",
+  "aliases": [
+   "GB2312"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GBK",
+  "aliases": [
+   "CP936"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EUC-KR",
+  "aliases": [
+   "EUCKR"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ISO-2022-JP",
+  "aliases": [
+   "ISO 2022-JP",
+   "JIS encoding"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Base64",
+  "aliases": [
+   "Base 64",
+   "base-64"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Punycode",
+  "aliases": [
+   "IDNA punycode"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Morse code",
+  "aliases": [
+   "International Morse code",
+   "Morse"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,130 @@
+{
+ "id": "sigint-codename",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-12-02T23:09:06+00:00",
+   "seconds": 12,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:09:18+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-12-02T23:09:18+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:09:18+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-12-02T23:09:18+00:00",
+   "seconds": 27,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:09:45+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-12-02T23:09:45+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:09:45+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-12-02T23:09:45+00:00",
+   "seconds": 7,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:09:52+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-12-02T23:09:52+00:00",
+   "seconds": 10,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:10:02+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-02T23:10:02+00:00",
+   "seconds": 10,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:10:12+00:00"
+  },
+  "recall": {
+   "status": "failed",
+   "started": "2026-12-02T23:46:31+00:00",
+   "seconds": 139,
+   "error": "GATE FAILED: head recall: head 18/31 well-known probe answers playable (58%, bar 75% for claude-sonnet-5-5); all depths 39/104 (38%); 37 Inbox-only, 28 added to the Inbox; misses: SHELLTRUMPET, WINDSTOP, SILVERZEPHYR, NUCLEON, ANCHORY, MUTANT BROTH, TURMOIL, UNITEDRAKE, SECONDDATE, QUANTUMTHEORY, VALIDATOR, NIGHTSTAND ... (design/recall/sigint-codename-probe.md): below 75%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 69, pass B kept 70 of 1923 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "16/16 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "fail",
+   "detail": "head 18/31 well-known probe answers playable (58%, bar 75% for claude-sonnet-5-5); all depths 39/104 (38%); 37 Inbox-only, 28 added to the Inbox; misses: SHELLTRUMPET, WINDSTOP, SILVERZEPHYR, NUCLEON, ANCHORY, MUTANT BROTH, TURMOIL, UNITEDRAKE, SECONDDATE, QUANTUMTHEORY, VALIDATOR, NIGHTSTAND ... (design/recall/sigint-codename-probe.md): below 75%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/sigint-codename.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Royal Concierge; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 2,
+  "lines": 1923,
+  "summary": "sigint-codename: 1911 mined lines from 12 sources -> 2 batches in scripts/bank/mined/sigint-codename"
+ },
+ "filter": [
+  "batch-00.a: 48 kept",
+  "batch-00.b: 48 kept",
+  "batch-01.a: 21 kept",
+  "batch-01.b: 22 kept"
+ ],
+ "compare": "sigint-codename: 68 agreed, 3 disputed (4%) across 2 batches",
+ "escalate": "3 disputes in 1 calls -> 3 kept (3 low-confidence -> Inbox), 0 dropped",
+ "samename": "4 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Royal Concierge",
+  "womm": []
+ },
+ "merge": "48 tiered answers, 0 in the Inbox",
+ "aliases": "1 categories: 5 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "sigint-codename: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "67 listed answers the bank lacks; 23 proposed sources exist (design/source-audit/sigint-codename.md)",
+ "recall": {
+  "head_share": 0.581,
+  "head_n": 31,
+  "bar": 0.75,
+  "writer": "claude-sonnet-5-5",
+  "playable": 39,
+  "real": 104,
+  "inbox_only": 37,
+  "added": 28,
+  "not_members": 2,
+  "report": "design/recall/sigint-codename-probe.md"
+ }
+}

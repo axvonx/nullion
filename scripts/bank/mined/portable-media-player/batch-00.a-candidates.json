@@ -1,0 +1,405 @@
+{
+ "portable-media-player": [
+  {
+   "name": "iPod",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "IPod (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "iPod Classic",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPod Classic (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "iPod Nano",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPod Nano (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "iPod Shuffle",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPod Shuffle (Wikipedia Category:Portable audio players (article titles))"
+  },
+  {
+   "name": "iPod Touch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IPod Touch (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "iPod Mini",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPod Mini (Wikipedia Category:Portable audio players (article titles))"
+  },
+  {
+   "name": "Walkman",
+   "aliases": [
+    "Walkman A Series",
+    "Walkman E Series",
+    "Walkman F Series",
+    "Walkman S Series",
+    "Walkman X series",
+    "Walkman Z Series",
+    "Walkman ZX Series",
+    "Walkman DD series",
+    "Sony Walkman"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Walkman (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Discman",
+   "aliases": [
+    "Sony Discman"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Discman (Wikipedia Category:Portable audio players (article titles))"
+  },
+  {
+   "name": "Zune",
+   "aliases": [
+    "Zune 30",
+    "Zune 4, 8, 16",
+    "Zune 80, 120"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Zune (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Zune HD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zune HD (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Zune software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zune software (Wikipedia Category:Jukebox-style media players (article titles))"
+  },
+  {
+   "name": "Rockbox",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rockbox (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "iPodLinux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IPodLinux (Wikipedia Category:IPod software (article titles))"
+  },
+  {
+   "name": "Archos",
+   "aliases": [
+    "Archos AV series",
+    "Archos Generation 4",
+    "Archos Generation 5",
+    "Archos Generation 6",
+    "Archos Generation 7",
+    "Archos PMA400"
+   ],
+   "judge": "npe",
+   "evidence": "Archos (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Archos Jukebox",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Archos Jukebox (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Archos Gmini",
+   "aliases": [
+    "Gmini"
+   ],
+   "judge": "race",
+   "evidence": "Archos Gmini (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Creative MuVo",
+   "aliases": [
+    "MuVo"
+   ],
+   "judge": "leak",
+   "evidence": "Creative MuVo (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Creative Zen",
+   "aliases": [
+    "Zen",
+    "ZEN V",
+    "ZEN Vision W",
+    "ZEN Vision:M",
+    "Zen (portable media player)"
+   ],
+   "judge": "npe",
+   "evidence": "Creative Zen (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Creative Nomad",
+   "aliases": [
+    "Nomad"
+   ],
+   "judge": "race",
+   "evidence": "Creative Nomad (Wikipedia Category:Portable audio players (article titles))"
+  },
+  {
+   "name": "Cowon iAudio",
+   "aliases": [
+    "iAudio",
+    "IAUDIO",
+    "Cowon"
+   ],
+   "judge": "leak",
+   "evidence": "Cowon D2 (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Cowon Plenue",
+   "aliases": [
+    "Cowon Z2 Plenue",
+    "Plenue"
+   ],
+   "judge": "race",
+   "evidence": "Cowon Z2 Plenue (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "iRiver",
+   "aliases": [
+    "IRiver",
+    "iRiver H10 series",
+    "iRiver H100 series",
+    "iRiver H300 series",
+    "iRiver iFP series",
+    "iRiver E100",
+    "iRiver P7",
+    "iRiver Spinn",
+    "iRiver X20"
+   ],
+   "judge": "npe",
+   "evidence": "IRiver Clix (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "iRiver Clix",
+   "aliases": [
+    "Clix"
+   ],
+   "judge": "race",
+   "evidence": "IRiver Clix (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Gigabeat",
+   "aliases": [
+    "Toshiba Gigabeat"
+   ],
+   "judge": "race",
+   "evidence": "Gigabeat (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Samsung Yepp",
+   "aliases": [
+    "Samsung YEPP",
+    "Yepp",
+    "Samsung YP-R0",
+    "Samsung YP-R1",
+    "Samsung YP-S3"
+   ],
+   "judge": "race",
+   "evidence": "Samsung YEPP (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Sansa",
+   "aliases": [
+    "SanDisk Sansa",
+    "Sansa Fuze",
+    "Sansa Fuze+",
+    "Sansa c200 series",
+    "Sansa e200 series",
+    "SanDisk portable media players"
+   ],
+   "judge": "npe",
+   "evidence": "SanDisk portable media players (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Diamond Rio",
+   "aliases": [
+    "Rio",
+    "Rio Audio",
+    "Rio 500",
+    "Rio PMP300",
+    "Rio Riot",
+    "Rio Forge",
+    "Rio Carbon"
+   ],
+   "judge": "leak",
+   "evidence": "Rio 500 (Wikipedia Category:Portable audio players (article titles))"
+  },
+  {
+   "name": "Rio Karma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rio Karma (Wikipedia Category:Portable audio players (article titles))"
+  },
+  {
+   "name": "RCA Lyra",
+   "aliases": [
+    "Lyra"
+   ],
+   "judge": "race",
+   "evidence": "RCA Lyra (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "FiiO",
+   "aliases": [
+    "Fiio",
+    "FiiO X Series",
+    "FiiO X3 Portable Music Player"
+   ],
+   "judge": "race",
+   "evidence": "FiiO X Series (Wikipedia Category:Portable audio players (article titles))"
+  },
+  {
+   "name": "Astell&Kern",
+   "aliases": [
+    "Astell & Kern"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "HiBy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Shanling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Pioneer XDP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Philips GoGear",
+   "aliases": [
+    "GoGear"
+   ],
+   "judge": "race",
+   "evidence": "Philips GoGear (Wikipedia Category:Portable audio players (article titles))"
+  },
+  {
+   "name": "Dell Digital Jukebox",
+   "aliases": [
+    "Dell DJ"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dell Digital Jukebox (Wikipedia Category:Portable audio players (article titles))"
+  },
+  {
+   "name": "Personal Jukebox",
+   "aliases": [
+    "Compaq PJB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Personal Jukebox (Wikipedia Category:Portable audio players (article titles))"
+  },
+  {
+   "name": "Portable Media Center",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Portable Media Center (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Olympus m:robe",
+   "aliases": [
+    "m:robe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Olympus m:robe (Wikipedia Category:Portable audio players (article titles))"
+  },
+  {
+   "name": "Neuros",
+   "aliases": [
+    "Neuros Technology"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Neuros Technology (Wikipedia Category:Portable audio players (article titles))"
+  },
+  {
+   "name": "TrekStor Vibez",
+   "aliases": [
+    "Vibez"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TrekStor Vibez (Wikipedia Category:Portable audio players (article titles))"
+  },
+  {
+   "name": "Mpio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mpio (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "MPMan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MPMan (Wikipedia Category:Portable audio players (article titles))"
+  },
+  {
+   "name": "IXI",
+   "aliases": [
+    "IXI (digital audio player)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IXI (digital audio player) (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Zvue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zvue (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "PonoPlayer",
+   "aliases": [
+    "Pono"
+   ],
+   "judge": "race",
+   "evidence": "PonoPlayer (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Samsung Galaxy Player",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Samsung Galaxy Player (Wikipedia Category:Portable media players (article titles))"
+  },
+  {
+   "name": "Yoto",
+   "aliases": [
+    "Yoto (audio player)"
+   ],
+   "judge": "race",
+   "evidence": "Yoto (audio player) (Wikipedia Category:Digital audio players (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Rockbox",
+  "Diamond Rio",
+  "Gigabeat"
+ ],
+ "bitflip_candidates": [
+  "Personal Jukebox",
+  "Rio Karma",
+  "Olympus m:robe"
+ ]
+}

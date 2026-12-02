@@ -1,0 +1,40 @@
+
+== pipeline map-software: scripts/bank/pipeline.py map-software
+[map-software] plan: running...
+[map-software] plan: done in 20s
+[map-software] harvest: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py map-software` exited 1: "{spec['tree']}/{spec['file']} (registry lines)", extract(spec), BATCH))
+                                                                        ~~~~~~~^^^^^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 239, in extract
+    raise RuntimeError(f"extract {where}: not a whole-file registry ({f.suffix or 'no suffix'}), so the plan must say "
+                       f"\"partial\": <why the regex takes only some of its lines>")
+RuntimeError: extract src/awesome-geospatial/README.md: not a whole-file registry (.md), so the plan must say "partial": <why the regex takes only some of its lines>
+!! map-software: its plan's sources failed at harvest (`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py map-software` exited 1: "{spec['tree']}/{spec['file']} (registry lines)); redrafting the plan once
+
+== pipeline map-software (new plan): scripts/bank/pipeline.py map-software --from plan --force
+[map-software] plan: running...
+[map-software] plan: done in 12s
+[map-software] harvest: running...
+[map-software] harvest: done in 1s
+[map-software] filter: running...
+  map-software: batch-00.a: 6 kept
+  map-software: batch-00.b: 6 kept
+  map-software: batch-01.b: 146 kept
+  map-software: batch-01.a: 170 kept
+  map-software: batch-02.b: 154 kept
+  map-software: batch-03.b: 20 kept
+  map-software: batch-03.a: 23 kept
+  map-software: batch-02.a: 182 kept
+[map-software] filter: done in 66s
+[map-software] compare: running...
+[map-software] compare: done in 0s
+[map-software] escalate: running...
+[map-software] escalate: done in 44s
+[map-software] merge: running...
+[map-software] merge: done in 12s
+[map-software] aliases: running...
+[map-software] aliases: done in 60s
+[map-software] recall: running...
+
+PIPELINE FAILED: GATE FAILED: obvious coverage: the game's matcher rejects 1 obvious names or aliases (approval would fail src/data/obvious.test.ts): ['ArcGIS Desktop']: add the alias to its answer, or drop it from scripts/bank/obvious-draft/map-software.json if it is ambiguous or not what players type, then rerun with --from recall

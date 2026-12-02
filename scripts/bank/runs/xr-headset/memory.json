@@ -1,0 +1,696 @@
+{
+ "subkinds": [
+  {
+   "name": "tethered PC VR",
+   "answers": [
+    {
+     "name": "Oculus Rift",
+     "aliases": [
+      "Rift",
+      "Oculus Rift DK1",
+      "Oculus Rift DK2",
+      "Rift S"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "HTC Vive",
+     "aliases": [
+      "Vive",
+      "HTC Vive Pro",
+      "Vive Cosmos",
+      "Vive Pro 2"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Valve Index",
+     "aliases": [
+      "Index",
+      "SteamVR Index"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HP Reverb",
+     "aliases": [
+      "Reverb G2",
+      "HP Reverb G2",
+      "Reverb"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pimax",
+     "aliases": [
+      "Pimax 5K",
+      "Pimax Vision 8K",
+      "Pimax Crystal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Varjo",
+     "aliases": [
+      "Varjo XR",
+      "Varjo Aero",
+      "Varjo VR-3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Samsung Odyssey",
+     "aliases": [
+      "Samsung HMD Odyssey",
+      "Odyssey+",
+      "HMD Odyssey"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bigscreen Beyond",
+     "aliases": [
+      "Beyond",
+      "Bigscreen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fove",
+     "aliases": [
+      "FOVE 0",
+      "Fove VR"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "StarVR",
+     "aliases": [
+      "Star VR",
+      "StarVR One"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OSVR",
+     "aliases": [
+      "Razer OSVR",
+      "OSVR HDK",
+      "Open Source Virtual Reality"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dell Visor",
+     "aliases": [
+      "Dell Visor VR",
+      "Dell VR118"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual reality headsets",
+     "why": "main VR headset category"
+    },
+    {
+     "kind": "github",
+     "ref": "OpenHMD/OpenHMD",
+     "path": "src",
+     "why": "drv_ driver dirs name supported headsets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_virtual_reality_headsets",
+     "why": "comparison table of headsets"
+    }
+   ]
+  },
+  {
+   "name": "standalone VR",
+   "answers": [
+    {
+     "name": "Meta Quest",
+     "aliases": [
+      "Oculus Quest",
+      "Quest 2",
+      "Quest 3",
+      "Quest Pro",
+      "Quest 3S"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Oculus Go",
+     "aliases": [
+      "Go",
+      "Oculus Go headset"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pico",
+     "aliases": [
+      "Pico Neo",
+      "Pico 4",
+      "Pico G2",
+      "Pico Neo 3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vive Focus",
+     "aliases": [
+      "HTC Vive Focus",
+      "Vive Focus 3",
+      "Vive XR Elite"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lenovo Mirage",
+     "aliases": [
+      "Mirage Solo",
+      "Lenovo Mirage Solo",
+      "Lenovo Mirage VR"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Oculus VR",
+     "why": "Oculus/Meta headset articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual reality headsets",
+     "why": "main VR headset category"
+    }
+   ]
+  },
+  {
+   "name": "console VR",
+   "answers": [
+    {
+     "name": "PlayStation VR",
+     "aliases": [
+      "PSVR",
+      "PS VR",
+      "PS VR2",
+      "PSVR2",
+      "PlayStation VR2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nintendo Labo VR",
+     "aliases": [
+      "Labo VR",
+      "Labo VR Kit",
+      "Nintendo Labo VR Kit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sega VR",
+     "aliases": [
+      "Sega VR headset",
+      "Sega Genesis VR"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atari Jaguar VR",
+     "aliases": [
+      "Jaguar VR",
+      "Atari VR"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game console add-ons",
+     "why": "console peripherals incl. VR"
+    }
+   ]
+  },
+  {
+   "name": "passthrough and spatial computing",
+   "answers": [
+    {
+     "name": "Apple Vision Pro",
+     "aliases": [
+      "Vision Pro",
+      "Apple Vision",
+      "AVP"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lynx",
+     "aliases": [
+      "Lynx R-1",
+      "Lynx-R1",
+      "Lynx Mixed Reality"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Samsung Galaxy XR",
+     "aliases": [
+      "Galaxy XR",
+      "Project Moohan",
+      "Samsung XR headset"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Play For Dream",
+     "aliases": [
+      "Play For Dream MR",
+      "PFD MR"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Spatial computing",
+     "why": "spatial computing devices"
+    }
+   ]
+  },
+  {
+   "name": "optical see-through AR",
+   "answers": [
+    {
+     "name": "HoloLens",
+     "aliases": [
+      "Microsoft HoloLens",
+      "HoloLens 2",
+      "Hololens"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Magic Leap",
+     "aliases": [
+      "Magic Leap 1",
+      "Magic Leap One",
+      "Magic Leap 2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Epson Moverio",
+     "aliases": [
+      "Moverio",
+      "Epson Moverio BT-300",
+      "BT-200"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RealWear",
+     "aliases": [
+      "RealWear Navigator",
+      "RealWear HMT-1",
+      "HMT-1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Meta Orion",
+     "aliases": [
+      "Orion",
+      "Orion AR glasses",
+      "Project Orion"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Meta 2",
+     "aliases": [
+      "Meta Company Meta 2",
+      "Meta 1",
+      "Meta Company"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atheer AiR",
+     "aliases": [
+      "Atheer",
+      "Atheer AiR Glasses"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ODG R-7",
+     "aliases": [
+      "Osterhout Design Group",
+      "ODG R-9",
+      "Osterhout R-7"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lenovo ThinkReality",
+     "aliases": [
+      "ThinkReality A3",
+      "ThinkReality A6",
+      "Lenovo ThinkReality A3"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Augmented reality",
+     "why": "AR devices and topics"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Head-mounted displays",
+     "why": "HMD articles"
+    }
+   ]
+  },
+  {
+   "name": "smart and AR glasses",
+   "answers": [
+    {
+     "name": "Google Glass",
+     "aliases": [
+      "Glass",
+      "Project Glass",
+      "Glass Explorer Edition"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Snap Spectacles",
+     "aliases": [
+      "Spectacles",
+      "Snapchat Spectacles",
+      "Snap Specs"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ray-Ban Meta",
+     "aliases": [
+      "Ray-Ban Meta glasses",
+      "Ray-Ban Stories",
+      "Meta Ray-Ban",
+      "Meta Ray-Ban Display"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Xreal",
+     "aliases": [
+      "Nreal",
+      "Nreal Light",
+      "Xreal Air",
+      "Xreal One"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vuzix",
+     "aliases": [
+      "Vuzix Blade",
+      "Vuzix M300",
+      "Vuzix M400"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rokid",
+     "aliases": [
+      "Rokid Max",
+      "Rokid Air",
+      "Rokid Glasses"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Viture",
+     "aliases": [
+      "Viture One",
+      "Viture Luma",
+      "Viture Pro"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RayNeo",
+     "aliases": [
+      "TCL RayNeo",
+      "RayNeo X2",
+      "RayNeo Air"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Even Realities",
+     "aliases": [
+      "Even G1",
+      "Even Realities G1",
+      "Even G2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Brilliant Labs Frame",
+     "aliases": [
+      "Frame glasses",
+      "Brilliant Frame",
+      "Brilliant Labs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel Vaunt",
+     "aliases": [
+      "Vaunt",
+      "Project Alloy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "North Focals",
+     "aliases": [
+      "Focals",
+      "Focals by North",
+      "North Focals smart glasses"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Smartglasses",
+     "why": "smart glasses articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Augmented reality",
+     "why": "AR devices and topics"
+    }
+   ]
+  },
+  {
+   "name": "mobile-phone VR",
+   "answers": [
+    {
+     "name": "Google Cardboard",
+     "aliases": [
+      "Cardboard",
+      "Cardboard VR"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Samsung Gear VR",
+     "aliases": [
+      "Gear VR",
+      "Oculus Gear VR",
+      "Samsung Gear"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Daydream View",
+     "aliases": [
+      "Daydream View",
+      "Daydream",
+      "Google Daydream"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zeiss VR One",
+     "aliases": [
+      "VR One",
+      "Carl Zeiss VR One"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Merge VR",
+     "aliases": [
+      "Merge Goggles",
+      "Merge VR Goggles",
+      "Merge Headset"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual reality headsets",
+     "why": "includes phone-based headsets"
+    }
+   ]
+  },
+  {
+   "name": "early and research",
+   "answers": [
+    {
+     "name": "Virtual Boy",
+     "aliases": [
+      "Nintendo Virtual Boy",
+      "VR-32"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sword of Damocles",
+     "aliases": [
+      "Damocles",
+      "Sutherland HMD",
+      "Ivan Sutherland headset"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VPL EyePhone",
+     "aliases": [
+      "EyePhone",
+      "VPL Eyephone",
+      "VPL Research EyePhone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Forte VFX1",
+     "aliases": [
+      "VFX1",
+      "VFX1 Headgear",
+      "Forte VFX1 Headgear"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Virtuality",
+     "aliases": [
+      "Virtuality 1000CS",
+      "Virtuality Group",
+      "Virtuality arcade"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony Glasstron",
+     "aliases": [
+      "Glasstron",
+      "Sony PLM-A55",
+      "PLM-A35"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Half Dome",
+     "aliases": [
+      "Half-Dome",
+      "Meta Half Dome",
+      "Oculus Half Dome"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Head-mounted displays",
+     "why": "HMD articles incl. historical"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual reality",
+     "why": "VR history and hardware"
+    }
+   ]
+  },
+  {
+   "name": "military and industrial",
+   "answers": [
+    {
+     "name": "IVAS",
+     "aliases": [
+      "Integrated Visual Augmentation System",
+      "Army IVAS",
+      "Microsoft IVAS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Daqri Smart Helmet",
+     "aliases": [
+      "Daqri",
+      "DAQRI Smart Glasses",
+      "Daqri Helmet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Trimble XR",
+     "aliases": [
+      "Trimble XR10",
+      "Trimble XR10 HoloLens",
+      "XR10"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EagleEye",
+     "aliases": [
+      "Anduril EagleEye",
+      "Eagle Eye helmet"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Augmented reality",
+     "why": "includes military and industrial AR"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -1,0 +1,203 @@
+[
+ {
+  "name": "Unladen Swallow",
+  "a": {
+   "name": "Unladen Swallow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unladen Swallow (Wikipedia Category:Python (programming language) implementations (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zend Engine",
+  "a": {
+   "name": "Zend Engine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ocamlrun",
+  "a": {
+   "name": "ocamlrun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wren",
+  "a": {
+   "name": "Wren",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Squirrel",
+  "a": {
+   "name": "Squirrel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SCUMM",
+  "a": {
+   "name": "SCUMM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Move VM",
+  "a": {
+   "name": "Move VM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dis",
+  "a": {
+   "name": "Dis",
+   "aliases": [
+    "Dis virtual machine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "classic BPF",
+  "a": {
+   "name": "classic BPF",
+   "aliases": [
+    "cBPF"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ruby MRI",
+  "a": null,
+  "b": {
+   "name": "Ruby MRI",
+   "aliases": [
+    "YARV"
+   ],
+   "judge": "npe",
+   "evidence": "Ruby MRI (Wikipedia Category:Free and open source interpreters (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tcl",
+  "a": null,
+  "b": {
+   "name": "Tcl",
+   "aliases": [
+    "tcl interpreter"
+   ],
+   "judge": "race",
+   "evidence": "Tcl (programming language) (Wikipedia Category:Free and open source interpreters (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GNU Guile",
+  "a": null,
+  "b": {
+   "name": "GNU Guile",
+   "aliases": [
+    "Guile"
+   ],
+   "judge": "race",
+   "evidence": "GNU Guile (Wikipedia Category:Free and open source interpreters (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mono",
+  "a": null,
+  "b": {
+   "name": "Mono",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Da Vinci Machine",
+  "a": null,
+  "b": {
+   "name": "Da Vinci Machine",
+   "aliases": [
+    "Multi Language Virtual Machine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Da Vinci Machine (Wikipedia Category:Virtual machines (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jinitiator",
+  "a": null,
+  "b": {
+   "name": "Jinitiator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jinitiator (Wikipedia Category:Virtual machines (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SWEET16",
+  "a": null,
+  "b": {
+   "name": "SWEET16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SWEET16 (Wikipedia Category:Virtual machines (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AML interpreter",
+  "a": null,
+  "b": {
+   "name": "AML interpreter",
+   "aliases": [
+    "ACPI Machine Language interpreter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "4  aml interpreter (kernel (head nouns: VM, virtual machine, interpreter, bytecode interpreter, abstract machine))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

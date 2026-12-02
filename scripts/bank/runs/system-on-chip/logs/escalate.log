@@ -1,0 +1,74 @@
+--- gemini via claude:claude-sonnet-5-5 call, 15s, exit 0, prompt 5327 chars, stdout 3993 chars
+MediaTek MT8186","aliases":["MT8186"],"judge":"race","why":"Real MediaTek SoC"},
+{"name":"MediaTek MT8188","aliases":["MT8188"],"judge":"heisenbug","why":"Real MediaTek SoC"},
+{"name":"MediaTek MT8192","aliases":["MT8192"],"judge":"race","why":"Real MediaTek SoC"},
+{"name":"MediaTek MT8196","aliases":["MT8196"],"judge":"heisenbug","why":"Real MediaTek SoC"},
+{"name":"MediaTek MT8167","aliases":["MT8167"],"judge":"heisenbug","why":"Real MediaTek SoC"},
+{"name":"MediaTek MT8365","aliases":["MT8365"],"judge":"heisenbug","why":"Real MediaTek SoC"},
+{"name":"MediaTek MT8516","aliases":["MT8516"],"judge":"heisenbug","why":"Real MediaTek SoC"},
+{"name":"MediaTek MT8135","aliases":["MT8135"],"judge":"heisenbug","why":"Real MediaTek SoC"},
+{"name":"MediaTek MT8127","aliases":["MT8127"],"judge":"heisenbug","why":"Real MediaTek SoC"},
+{"name":"MediaTek MT6735","aliases":["MT6735"],"judge":"race","why":"Real MediaTek SoC"},
+{"name":"MediaTek MT6765","aliases":["MT6765","Helio P35"],"judge":"race","why":"Real MediaTek SoC"},
+{"name":"MediaTek MT6779","aliases":["MT6779","Helio P90"],"judge":"race","why":"Real MediaTek SoC"},
+{"name":"MediaTek MT6797","aliases":["MT6797","Helio X20"],"judge":"race","why":"Real MediaTek SoC"},
+{"name":"MediaTek MT2712","aliases":["MT2712"],"judge":"heisenbug","why":"Real MediaTek automotive SoC"},
+{"name":"MediaTek MT7623","aliases":["MT7623"],"judge":"heisenbug","why":"Real MediaTek SoC"}
+]},"scripts/bank/mined/system-on-chip/resolved-00-aliases.json":{}}}
+stderr: usage: 10985 in, 2827 out
+--- gemini via claude:claude-sonnet-5-5 call, 18s, exit 0, prompt 5327 chars, stdout 3612 chars
+e","why":"NXP i.MX6 SoC"},{"name":"i.MX6 UltraLite","aliases":["i.MX6UL","imx6ul"],"judge":"race","why":"NXP i.MX6 SoC"},{"name":"i.MX6 SLL","aliases":["imx6sll"],"judge":"heisenbug","why":"NXP i.MX6 SoC"},{"name":"i.MX51","aliases":["i.MX5","imx5"],"judge":"race","why":"Freescale i.MX5 SoC"},{"name":"i.MX35","aliases":["imx35"],"judge":"heisenbug","why":"Freescale i.MX SoC"},{"name":"i.MX31","aliases":["imx31"],"judge":"heisenbug","why":"Freescale i.MX SoC"},{"name":"i.MX27","aliases":["imx27"],"judge":"heisenbug","why":"Freescale i.MX SoC"},{"name":"i.MX25","aliases":["imx25"],"judge":"heisenbug","why":"Freescale i.MX SoC"},{"name":"i.MX1","aliases":["imx1"],"judge":"heisenbug","why":"Freescale i.MX SoC"},{"name":"nRF52805","aliases":[],"judge":"heisenbug","why":"Nordic BLE SoC"},{"name":"nRF52811","aliases":[],"judge":"heisenbug","why":"Nordic BLE SoC"},{"name":"nRF52820","aliases":[],"judge":"heisenbug","why":"Nordic BLE SoC"},{"name":"nRF54LM20","aliases":[],"judge":"heisenbug","why":"Nordic nRF54L SoC"},{"name":"nRF7120","aliases":["nRF7120E"],"judge":"heisenbug","why":"Nordic Wi-Fi 7 SoC"},{"name":"nRF9161","aliases":[],"judge":"race","why":"Nordic cellular IoT SiP"},{"name":"nRF9151","aliases":[],"judge":"race","why":"Nordic cellular IoT SiP"},{"name":"nRF9131","aliases":[],"judge":"heisenbug","why":"Nordic cellular IoT SiP"},{"name":"nRF9280","aliases":[],"judge":"heisenbug","why":"Nordic nRF92 SiP"}]},"scripts/bank/mined/system-on-chip/resolved-01-aliases.json":{}}}
+stderr: usage: 10985 in, 3042 out
+--- gemini via claude:claude-sonnet-5-5 call, 18s, exit 0, prompt 5327 chars, stdout 4116 chars
+ SoC"},
+{"name":"Qualcomm IPQ9574","aliases":["IPQ9574"],"judge":"heisenbug","why":"Networking SoC"},
+{"name":"Qualcomm MSM8960","aliases":["MSM8960"],"judge":"race","why":"Mobile SoC"},
+{"name":"Qualcomm MSM8660","aliases":["MSM8660"],"judge":"race","why":"Mobile SoC"},
+{"name":"Qualcomm MSM8226","aliases":["MSM8226"],"judge":"heisenbug","why":"Mobile SoC"},
+{"name":"Qualcomm MDM9615","aliases":["MDM9615"],"judge":"heisenbug","confidence":"low","why":"Modem SoC, borderline"},
+{"name":"Qualcomm SDX55","aliases":["SDX55"],"judge":"heisenbug","confidence":"low","why":"Modem SoC, borderline"},
+{"name":"Qualcomm SDX65","aliases":["SDX65"],"judge":"heisenbug","confidence":"low","why":"Modem SoC, borderline"},
+{"name":"Qualcomm SDX75","aliases":["SDX75"],"judge":"heisenbug","confidence":"low","why":"Modem SoC, borderline"},
+{"name":"Exynos 5433","aliases":[],"judge":"race","why":"Samsung mobile SoC"},
+{"name":"Exynos 4412","aliases":["Exynos4"],"judge":"race","why":"Samsung mobile SoC"},
+{"name":"Exynos 3250","aliases":[],"judge":"heisenbug","why":"Samsung mobile SoC"},
+{"name":"Exynos 7870","aliases":[],"judge":"heisenbug","why":"Samsung mobile SoC"},
+{"name":"Exynos 7885","aliases":[],"judge":"heisenbug","why":"Samsung mobile SoC"},
+{"name":"Exynos 2200","aliases":[],"judge":"leak","why":"Samsung mobile SoC"},
+{"name":"Exynos Auto V9","aliases":["exynosautov9"],"judge":"heisenbug","why":"Samsung automotive SoC"}
+]},"scripts/bank/mined/system-on-chip/resolved-02-aliases.json":{}}}
+stderr: usage: 11592 in, 3264 out
+--- gemini via claude:claude-sonnet-5-5 call, 11s, exit 0, prompt 5327 chars, stdout 1803 chars
+idence": "low", "why": "Real Axis camera SoC; no batch line"},
+{"name": "Pistachio", "aliases": ["Imagination Pistachio"], "judge": "heisenbug", "why": "Imagination MIPS SoC in kernel"},
+{"name": "TI Keystone", "aliases": ["Keystone SoC"], "judge": "race", "why": "TI multicore ARM/DSP SoC family"},
+{"name": "ST SPEAr", "aliases": ["SPEAr"], "judge": "heisenbug", "why": "ST embedded SoC family"},
+{"name": "TI AM43xx", "aliases": ["AM43xx"], "judge": "race", "why": "TI Sitara SoC family"},
+{"name": "Marvell Dove", "aliases": ["Dove SoC"], "judge": "heisenbug", "why": "Marvell ARM SoC family"},
+{"name": "Lantiq XWAY", "aliases": ["XRX200", "Lantiq XRX200"], "judge": "heisenbug", "why": "Lantiq MIPS router SoC family"},
+{"name": "Broadcom BCM63xx", "aliases": ["BCM63xx"], "judge": "race", "why": "Broadcom DSL/router SoC family"},
+{"name": "Broadcom STB SoC", "aliases": ["Broadcom STB"], "judge": "heisenbug", "confidence": "low", "why": "Generic descriptor, not a named family"},
+{"name": "Atmel AT91", "aliases": ["AT91"], "judge": "race", "why": "Atmel ARM SoC family"},
+{"name": "APM X-Gene", "aliases": ["X-Gene"], "judge": "race", "why": "APM ARM64 server SoC"},
+{"name": "Layerscape", "aliases": ["NXP Layerscape"], "judge": "race", "why": "Named in scope's sub-kinds"},
+{"name": "Intel Atom SoC", "aliases": ["Atom (system on a chip)"], "judge": "leak", "confidence": "low", "why": "Atom is CPU brand; some SoCs"}
+]}, "scripts/bank/mined/system-on-chip/resolved-03-aliases.json": {}}}
+stderr: usage: 7811 in, 1706 out
+--- gemini via claude:claude-sonnet-5-5 call, 21s, exit 0, prompt 5327 chars, stdout 3752 chars
+"judge":"leak","why":"Apple multi-die SoC"},
+{"name":"Apple silicon","aliases":[],"judge":"npe","why":"Apple SoC family name"},
+{"name":"Atom SoC","aliases":["Intel Atom SoC"],"judge":"leak","confidence":"low","why":"Generic family, unverified"},
+{"name":"Apple A20 Pro","aliases":[],"judge":"race","confidence":"low","why":"Possibly unreleased, thin docs"},
+{"name":"LPC32xx","aliases":["NXP LPC32xx"],"judge":"heisenbug","why":"NXP ARM9 SoC family"},
+{"name":"Octeon","aliases":["Marvell Octeon","Cavium Octeon","CN6XXX"],"judge":"race","why":"Marvell network SoC"},
+{"name":"Orion5x","aliases":["Marvell Orion5x"],"judge":"heisenbug","why":"Marvell SoC family"},
+{"name":"BCM63xx","aliases":["Broadcom BCM63xx"],"judge":"heisenbug","why":"Broadcom DSL SoC family"},
+{"name":"AM43xx","aliases":["TI AM43xx"],"judge":"heisenbug","why":"TI Sitara SoC family"},
+{"name":"R-Car","aliases":["Renesas R-Car"],"judge":"race","why":"Renesas automotive SoC family"},
+{"name":"R-Car V4M","aliases":["r8a779h0"],"judge":"heisenbug","why":"Renesas R-Car model"},
+{"name":"RZ/G2LC","aliases":["rzg2lc","r9a07g044c2"],"judge":"heisenbug","why":"Renesas RZ SoC"},
+{"name":"RZ/G3S","aliases":["rzg3s","r9a08g045"],"judge":"heisenbug","why":"Renesas RZ SoC"},
+{"name":"RZ/V2N","aliases":["rzv2n","r9a09g056"],"judge":"heisenbug","why":"Renesas RZ SoC"},
+{"name":"RZ/N2H","aliases":["rzn2h","r9a09g087"],"judge":"heisenbug","why":"Renesas RZ SoC"}
+]},"scripts/bank/mined/system-on-chip/resolved-00-aliases.json":{}}}
+stderr: usage: 11033 in, 3640 out

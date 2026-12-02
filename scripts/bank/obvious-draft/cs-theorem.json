@@ -1,0 +1,159 @@
+[
+ {
+  "name": "Rice's theorem",
+  "aliases": [
+   "Rice theorem",
+   "Rices theorem"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Gödel's incompleteness theorems",
+  "aliases": [
+   "Godel incompleteness",
+   "incompleteness theorem",
+   "Gödel's theorem",
+   "Godel's theorem"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Halting theorem",
+  "aliases": [
+   "halting problem",
+   "undecidability of the halting problem",
+   "Turing's halting theorem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Church-Turing thesis",
+  "aliases": [
+   "Church Turing",
+   "Church-Turing",
+   "Turing-Church thesis"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cook-Levin theorem",
+  "aliases": [
+   "Cook's theorem",
+   "Cook Levin",
+   "Levin-Cook theorem",
+   "Cook-Levin"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Savitch's theorem",
+  "aliases": [
+   "Savitch theorem",
+   "Savitchs theorem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Master theorem",
+  "aliases": [
+   "Master theorem for recurrences",
+   "master method",
+   "Master theorem for divide-and-conquer recurrences"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Max-flow min-cut theorem",
+  "aliases": [
+   "max flow min cut",
+   "maxflow mincut",
+   "min-cut max-flow theorem",
+   "Ford-Fulkerson theorem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Pumping lemma",
+  "aliases": [
+   "pumping lemma for regular languages",
+   "pumping lemma for context-free languages",
+   "regular pumping lemma"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Myhill-Nerode theorem",
+  "aliases": [
+   "Myhill Nerode",
+   "Myhill-Nerode",
+   "Nerode theorem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CAP theorem",
+  "aliases": [
+   "Brewer's theorem",
+   "CAP",
+   "Brewers theorem",
+   "Gilbert-Lynch theorem"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "FLP impossibility",
+  "aliases": [
+   "FLP",
+   "Fischer-Lynch-Paterson",
+   "FLP theorem",
+   "FLP result"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Curry-Howard correspondence",
+  "aliases": [
+   "Curry-Howard isomorphism",
+   "Curry Howard",
+   "proofs as programs",
+   "propositions as types"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Shannon's source coding theorem",
+  "aliases": [
+   "source coding theorem",
+   "Shannon source coding",
+   "noiseless coding theorem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Nyquist-Shannon sampling theorem",
+  "aliases": [
+   "Nyquist theorem",
+   "sampling theorem",
+   "Nyquist Shannon",
+   "Shannon sampling theorem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Fermat's little theorem",
+  "aliases": [
+   "Fermat little theorem",
+   "Fermats little theorem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "No free lunch theorem",
+  "aliases": [
+   "No Free Lunch",
+   "NFL theorem",
+   "no free lunch theorems"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,16 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py copy-protection /Users/axvon/nullion/scripts/bank/mined/copy-protection/final.json /Users/axvon/nullion/scripts/bank/mined/copy-protection/agreed /Users/axvon/nullion/scripts/bank/mined/copy-protection/resolved  [0s, exit 0]
+copy-protection: 86 new candidates -> /Users/axvon/nullion/scripts/bank/mined/copy-protection/final.json; 0 aliases added to bank/everyday-computing/copy-protection.md
+
+--- haiku call, 1s, exit 0, prompt 704 chars, stdout 54 chars
+{"0": "different", "1": "different", "2": "different"}
+stderr: usage: 1565 in, 22 out
+--- haiku call, 9s, exit 0, prompt 9395 chars, stdout 1088 chars
+{"bitflip":{"name":"Video Encoded Invisible Light","why":"VEIL is a real but almost forgotten Macrovision-era scheme that hid copy-control signals in video, and almost nobody would type it."},"womm":[{"name":"Lenslok","kind":"joke","why":"Retro players bring up the ZX Spectrum's cumbersome plastic prism code-reader, famous for being hated and for the lenses that never lined up, as a nostalgic in-joke about copy-protection pain."}],"contenders":{"bitflip":[{"name":"Spiradisc","why":"A floppy-era copy-protection method that is real but very obscure, known mostly to retro-computing specialists."},{"name":"Flexplay","why":"Self-destructing DVDs that oxidised and became unplayable after about 48 hours; a real oddity that few would name."},{"name":"Xtraview Encryption System","why":"An obscure pay-TV scrambling system that very few players would think of."}],"womm":[{"name":"StarForce","kind":"insider","why":"Its notorious kernel-driver behaviour made it a gamer-forum byword for invasive DRM, but many tech-literate players would type it sincerely, so it only nearly passes."}]}}
+stderr: usage: 5248 in, 983 out
+--- sonnet call, 3s, exit 0, prompt 3617 chars, stdout 510 chars
+{"verdicts": [{"name": "Lenslok", "keep": true, "why": "Strongest case against: it is a mid-depth 1980s ZX Spectrum/Amstrad-era scheme that many modern players would not know, and an ordinary tech-literate player would more likely type Denuvo, SecuROM or StarForce sincerely; but it holds as a joke pick because retro-computing circles famously bring it up to tease the absurd plastic-prism code-reader that never lined up (Elite shipped with it), making it the show-off's in-joke for copy-protection pain."}]}
+stderr: usage: 2607 in, 195 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/copy-protection/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+copy-protection: filled 86 answers
+then: npm run bank:index && npm test
+

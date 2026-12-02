@@ -1,0 +1,642 @@
+[
+ {
+  "name": "Fibonacci numbers",
+  "aliases": [
+   "Fibonacci",
+   "Fibonacci sequence",
+   "fib"
+  ],
+  "sub_kind": "recurrence sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Lucas numbers",
+  "aliases": [
+   "Lucas sequence",
+   "Lucas"
+  ],
+  "sub_kind": "recurrence sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Pell numbers",
+  "aliases": [
+   "Pell",
+   "Pell sequence"
+  ],
+  "sub_kind": "recurrence sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Tribonacci numbers",
+  "aliases": [
+   "Tribonacci",
+   "Tribonacci sequence"
+  ],
+  "sub_kind": "recurrence sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Padovan sequence",
+  "aliases": [
+   "Padovan",
+   "Padovan numbers"
+  ],
+  "sub_kind": "recurrence sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Perrin numbers",
+  "aliases": [
+   "Perrin",
+   "Perrin sequence"
+  ],
+  "sub_kind": "recurrence sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Jacobsthal numbers",
+  "aliases": [
+   "Jacobsthal",
+   "Jacobsthal sequence"
+  ],
+  "sub_kind": "recurrence sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Catalan numbers",
+  "aliases": [
+   "Catalan",
+   "Catalan sequence"
+  ],
+  "sub_kind": "combinatorial counting sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Bell numbers",
+  "aliases": [
+   "Bell",
+   "Bell sequence"
+  ],
+  "sub_kind": "combinatorial counting sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Motzkin numbers",
+  "aliases": [
+   "Motzkin",
+   "Motzkin sequence"
+  ],
+  "sub_kind": "combinatorial counting sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Stirling numbers",
+  "aliases": [
+   "Stirling",
+   "Stirling numbers of the second kind",
+   "Stirling numbers of the first kind"
+  ],
+  "sub_kind": "combinatorial counting sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Schröder numbers",
+  "aliases": [
+   "Schroder numbers",
+   "large Schröder numbers",
+   "Schroeder numbers"
+  ],
+  "sub_kind": "combinatorial counting sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Derangement numbers",
+  "aliases": [
+   "subfactorials",
+   "subfactorial",
+   "derangements"
+  ],
+  "sub_kind": "combinatorial counting sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Euler zigzag numbers",
+  "aliases": [
+   "up/down numbers",
+   "alternating permutations",
+   "Euler up/down numbers"
+  ],
+  "sub_kind": "combinatorial counting sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Narayana numbers",
+  "aliases": [
+   "Narayana",
+   "Narayana triangle"
+  ],
+  "sub_kind": "combinatorial counting sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Lah numbers",
+  "aliases": [
+   "Lah"
+  ],
+  "sub_kind": "combinatorial counting sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Prime numbers",
+  "aliases": [
+   "primes",
+   "prime",
+   "prime sequence"
+  ],
+  "sub_kind": "prime-related sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Mersenne primes",
+  "aliases": [
+   "Mersenne numbers",
+   "Mersenne"
+  ],
+  "sub_kind": "prime-related sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Twin primes",
+  "aliases": [
+   "twin prime"
+  ],
+  "sub_kind": "prime-related sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Fermat numbers",
+  "aliases": [
+   "Fermat primes",
+   "Fermat"
+  ],
+  "sub_kind": "prime-related sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Sophie Germain primes",
+  "aliases": [
+   "Sophie Germain",
+   "safe primes"
+  ],
+  "sub_kind": "prime-related sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Carmichael numbers",
+  "aliases": [
+   "Carmichael",
+   "absolute Fermat pseudoprimes"
+  ],
+  "sub_kind": "prime-related sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Wieferich primes",
+  "aliases": [
+   "Wieferich"
+  ],
+  "sub_kind": "prime-related sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Triangular numbers",
+  "aliases": [
+   "triangle numbers",
+   "triangular"
+  ],
+  "sub_kind": "figurate and polynomial sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Square numbers",
+  "aliases": [
+   "squares",
+   "perfect squares",
+   "square"
+  ],
+  "sub_kind": "figurate and polynomial sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Cube numbers",
+  "aliases": [
+   "cubes",
+   "cubic numbers",
+   "perfect cubes"
+  ],
+  "sub_kind": "figurate and polynomial sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Even numbers",
+  "aliases": [
+   "evens",
+   "even integers"
+  ],
+  "sub_kind": "figurate and polynomial sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Odd numbers",
+  "aliases": [
+   "odds",
+   "odd integers"
+  ],
+  "sub_kind": "figurate and polynomial sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Pentagonal numbers",
+  "aliases": [
+   "pentagonal"
+  ],
+  "sub_kind": "figurate and polynomial sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Hexagonal numbers",
+  "aliases": [
+   "hexagonal"
+  ],
+  "sub_kind": "figurate and polynomial sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Tetrahedral numbers",
+  "aliases": [
+   "tetrahedral",
+   "triangular pyramidal numbers"
+  ],
+  "sub_kind": "figurate and polynomial sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Pronic numbers",
+  "aliases": [
+   "oblong numbers",
+   "promic numbers",
+   "pronic"
+  ],
+  "sub_kind": "figurate and polynomial sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Centered hexagonal numbers",
+  "aliases": [
+   "hex numbers",
+   "star numbers",
+   "centered hexagonal"
+  ],
+  "sub_kind": "figurate and polynomial sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Factorials",
+  "aliases": [
+   "factorial numbers",
+   "factorial sequence",
+   "factorial"
+  ],
+  "sub_kind": "multiplicative and arithmetic functions as sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Powers of two",
+  "aliases": [
+   "powers of 2",
+   "power of two",
+   "2^n"
+  ],
+  "sub_kind": "multiplicative and arithmetic functions as sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Perfect numbers",
+  "aliases": [
+   "perfect number"
+  ],
+  "sub_kind": "multiplicative and arithmetic functions as sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Abundant numbers",
+  "aliases": [
+   "abundant",
+   "deficient numbers"
+  ],
+  "sub_kind": "multiplicative and arithmetic functions as sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Euler's totient function sequence",
+  "aliases": [
+   "totient",
+   "Euler totient",
+   "phi function",
+   "Euler's totient"
+  ],
+  "sub_kind": "multiplicative and arithmetic functions as sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Möbius function sequence",
+  "aliases": [
+   "Mobius function",
+   "Möbius",
+   "Mobius"
+  ],
+  "sub_kind": "multiplicative and arithmetic functions as sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Divisor sum sigma sequence",
+  "aliases": [
+   "sigma function",
+   "sum of divisors",
+   "divisor function"
+  ],
+  "sub_kind": "multiplicative and arithmetic functions as sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Liouville lambda sequence",
+  "aliases": [
+   "Liouville function",
+   "Liouville lambda"
+  ],
+  "sub_kind": "multiplicative and arithmetic functions as sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Collatz sequence",
+  "aliases": [
+   "Collatz",
+   "hailstone sequence",
+   "3n+1",
+   "hailstone numbers"
+  ],
+  "sub_kind": "iteration and conjecture sequences",
+  "depth": "common"
+ },
+ {
+  "name": "Recamán's sequence",
+  "aliases": [
+   "Recaman",
+   "Recaman sequence",
+   "Recamán"
+  ],
+  "sub_kind": "iteration and conjecture sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Look-and-say sequence",
+  "aliases": [
+   "look and say",
+   "say what you see",
+   "Conway sequence"
+  ],
+  "sub_kind": "iteration and conjecture sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Van Eck's sequence",
+  "aliases": [
+   "Van Eck",
+   "Van Eck sequence"
+  ],
+  "sub_kind": "iteration and conjecture sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Hofstadter Q-sequence",
+  "aliases": [
+   "Hofstadter Q",
+   "Q sequence"
+  ],
+  "sub_kind": "iteration and conjecture sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Hofstadter G-sequence",
+  "aliases": [
+   "Hofstadter G",
+   "G sequence"
+  ],
+  "sub_kind": "iteration and conjecture sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Hofstadter Figure-Figure sequences",
+  "aliases": [
+   "Hofstadter R and S",
+   "Figure-Figure"
+  ],
+  "sub_kind": "iteration and conjecture sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Kolakoski sequence",
+  "aliases": [
+   "Kolakoski"
+  ],
+  "sub_kind": "iteration and conjecture sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Thue-Morse sequence",
+  "aliases": [
+   "Thue Morse",
+   "Prouhet-Thue-Morse",
+   "Thue–Morse"
+  ],
+  "sub_kind": "self-referential and word-derived sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Golomb sequence",
+  "aliases": [
+   "Golomb's sequence",
+   "Silverman's sequence"
+  ],
+  "sub_kind": "self-referential and word-derived sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Stern's diatomic sequence",
+  "aliases": [
+   "Stern diatomic",
+   "Stern-Brocot sequence",
+   "Stern's sequence"
+  ],
+  "sub_kind": "self-referential and word-derived sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Gould's sequence",
+  "aliases": [
+   "Gould sequence"
+  ],
+  "sub_kind": "self-referential and word-derived sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Ruler function",
+  "aliases": [
+   "ruler sequence",
+   "binary carry sequence"
+  ],
+  "sub_kind": "self-referential and word-derived sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Rudin-Shapiro sequence",
+  "aliases": [
+   "Rudin Shapiro",
+   "Golay-Rudin-Shapiro"
+  ],
+  "sub_kind": "self-referential and word-derived sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Gray code",
+  "aliases": [
+   "reflected binary code",
+   "reflected Gray code",
+   "Gray sequence"
+  ],
+  "sub_kind": "computing-specific sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "De Bruijn sequence",
+  "aliases": [
+   "de Bruijn",
+   "de Bruijn sequences"
+  ],
+  "sub_kind": "computing-specific sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Hamming numbers",
+  "aliases": [
+   "regular numbers",
+   "5-smooth numbers",
+   "ugly numbers"
+  ],
+  "sub_kind": "computing-specific sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Josephus numbers",
+  "aliases": [
+   "Josephus problem",
+   "Josephus sequence"
+  ],
+  "sub_kind": "computing-specific sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Sylvester's sequence",
+  "aliases": [
+   "Sylvester sequence",
+   "Sylvester numbers"
+  ],
+  "sub_kind": "computing-specific sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "LFSR output sequence",
+  "aliases": [
+   "LFSR",
+   "linear-feedback shift register sequence",
+   "maximum length sequence",
+   "m-sequence"
+  ],
+  "sub_kind": "computing-specific sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Sprague-Grundy nim-sequence",
+  "aliases": [
+   "nim-sequence",
+   "Grundy numbers",
+   "Sprague-Grundy",
+   "nimbers"
+  ],
+  "sub_kind": "computing-specific sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Palindromic numbers",
+  "aliases": [
+   "palindrome numbers",
+   "palindromes",
+   "palindromic"
+  ],
+  "sub_kind": "digit-based sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Harshad numbers",
+  "aliases": [
+   "Niven numbers",
+   "Harshad"
+  ],
+  "sub_kind": "digit-based sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Happy numbers",
+  "aliases": [
+   "happy number"
+  ],
+  "sub_kind": "digit-based sequences",
+  "depth": "mid"
+ },
+ {
+  "name": "Kaprekar numbers",
+  "aliases": [
+   "Kaprekar",
+   "Kaprekar sequence"
+  ],
+  "sub_kind": "digit-based sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Narcissistic numbers",
+  "aliases": [
+   "Armstrong numbers",
+   "pluperfect digital invariants",
+   "narcissistic"
+  ],
+  "sub_kind": "digit-based sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Automorphic numbers",
+  "aliases": [
+   "automorphic"
+  ],
+  "sub_kind": "digit-based sequences",
+  "depth": "deep"
+ },
+ {
+  "name": "Smith numbers",
+  "aliases": [
+   "Smith number"
+  ],
+  "sub_kind": "digit-based sequences",
+  "depth": "deep"
+ }
+]

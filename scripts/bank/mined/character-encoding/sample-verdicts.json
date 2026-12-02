@@ -1,0 +1,102 @@
+{
+ "MARC-8": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category listing; library character set, obscure."
+ },
+ "EUC-KR": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in scope as race tier; Heisenbug is too deep for a well-known Korean encoding in CPython and glibc."
+ },
+ "MouseText": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple II character set with Wikipedia article in encoding category; obscure."
+ },
+ "IBM 038": {
+  "member": true,
+  "tier_ok": true,
+  "why": "glibc ibm038 is EBCDIC variant (IBM 038 / International Character Set); obscure."
+ },
+ "YUSCII": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Yugoslav 8-bit set, Wikipedia encoding category; obscure."
+ },
+ "IBM 4971": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ICU mapping ibm-4971 is IBM Greek EBCDIC code page 4971; deep obscure."
+ },
+ "CP773": {
+  "member": true,
+  "tier_ok": true,
+  "why": "glibc cp773 is a Baltic DOS code page (KBL); deep."
+ },
+ "Morse code": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope under punched-card and telegraph; Wikipedia encoding category; leak is plausible."
+ },
+ "Chinese Character Code for Information Interchange": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia encoding article; Taiwanese encoding, obscure."
+ },
+ "ABICOMP character set": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Brazilian charset with Wikipedia article; obscure."
+ },
+ "CP851": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IBM Greek DOS code page, glibc and ICU files; obscure."
+ },
+ "CP863": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Canadian French DOS code page, CPython codec and article; obscure."
+ },
+ "CP737": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Greek DOS code page, CPython codec and article; obscure."
+ },
+ "Greek7": {
+  "member": true,
+  "tier_ok": true,
+  "why": "glibc greek7 is a 7-bit Greek set (ELOT 927 relative); deep."
+ },
+ "CP772": {
+  "member": true,
+  "tier_ok": true,
+  "why": "glibc cp772 is a Lithuanian DOS code page; deep."
+ },
+ "Quoted-Printable": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as transfer encoding; leak plausible."
+ },
+ "IBM 901": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ICU ibm-901 is a Baltic 8-bit code page (ISO 8859-13 with euro); deep."
+ },
+ "UTF-8": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example, off-by-one; other names are aliases."
+ },
+ "ISO 8859-10": {
+  "member": true,
+  "tier_ok": false,
+  "why": "A named ISO 8859 part (Latin-6); less obscure than Heisenbug, closer to race."
+ },
+ "ELOT 927": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Greek 7-bit standard with Wikipedia article; obscure."
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "id": "cms",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-12-02T23:11:59+00:00",
+   "seconds": 7,
+   "pipeline": 1,
+   "commit": "ac9d3e8d+dirty",
+   "finished": "2026-12-02T23:12:06+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-12-02T23:12:06+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "ac9d3e8d+dirty",
+   "finished": "2026-12-02T23:12:06+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-12-02T23:12:06+00:00",
+   "seconds": 51,
+   "pipeline": 1,
+   "commit": "ac9d3e8d+dirty",
+   "finished": "2026-12-02T23:12:58+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-12-02T23:12:58+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "ac9d3e8d+dirty",
+   "finished": "2026-12-02T23:12:58+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-12-02T23:12:58+00:00",
+   "seconds": 11,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:13:09+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-12-02T23:13:09+00:00",
+   "seconds": 12,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:13:21+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-02T23:13:21+00:00",
+   "seconds": 45,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:14:06+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-12-02T23:47:10+00:00",
+   "seconds": 28,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:47:38+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-02T23:47:38+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:47:38+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-12-02T23:47:38+00:00",
+   "seconds": 8,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:47:45+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-02T23:47:45+00:00",
+   "seconds": 3,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:47:48+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-12-02T23:47:48+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:47:48+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 141, pass B kept 145 of 1189 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "23/23 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "head 25/26 well-known probe answers playable (96%, bar 75% for claude-sonnet-5-5); all depths 45/60 (75%); 15 Inbox-only, 0 added to the Inbox; misses: Kirby, Statamic, ClassicPress, Directus, Payload, Storyblok, Prismic, Habari, Framer, Duda, Carrd, NodeBB ... (design/recall/cms-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "124/157 answers have an article (124 found now) (79%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 18/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/cms.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Blosxom; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 1189,
+  "summary": "cms: 1179 mined lines from 10 sources -> 1 batches in scripts/bank/mined/cms"
+ },
+ "filter": [
+  "batch-00.a: 141 kept",
+  "batch-00.b: 145 kept"
+ ],
+ "compare": "cms: 135 agreed, 16 disputed (11%) across 1 batches",
+ "escalate": "16 disputes in 1 calls -> 16 kept (7 low-confidence -> Inbox), 0 dropped",
+ "samename": "1 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Blosxom",
+  "womm": []
+ },
+ "merge": "144 tiered answers, 7 in the Inbox",
+ "aliases": "1 categories: 6 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "cms: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "15 listed answers the bank lacks; 9 proposed sources exist (design/source-audit/cms.md)",
+ "recall": {
+  "head_share": 0.962,
+  "head_n": 26,
+  "bar": 0.75,
+  "writer": "claude-sonnet-5-5",
+  "playable": 45,
+  "real": 60,
+  "inbox_only": 15,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/cms-probe.md"
+ },
+ "links": "124/157 answers have an article (124 found now)",
+ "search": "cms: 157 answers, 13 asked, 0 stale dropped",
+ "report": "bank/reports/cms.md"
+}

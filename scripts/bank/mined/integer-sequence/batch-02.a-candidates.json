@@ -1,0 +1,36 @@
+{
+ "integer-sequence": [
+  {
+   "name": "even numbers",
+   "aliases": [
+    "even number"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  even number (src/linux (head nouns: numbers, number, sequence, sequences, primes, triangle))"
+  },
+  {
+   "name": "odd numbers",
+   "aliases": [
+    "odd number"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  odd number (src/openjdk (head nouns: numbers, number, sequence, sequences, primes, triangle))"
+  },
+  {
+   "name": "Weyl sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  weyl sequence (src/openjdk (head nouns: numbers, number, sequence, sequences, primes, triangle))"
+  }
+ ],
+ "womm_candidates": [
+  "odd numbers",
+  "even numbers",
+  "Weyl sequence"
+ ],
+ "bitflip_candidates": [
+  "Weyl sequence",
+  "odd numbers",
+  "even numbers"
+ ]
+}

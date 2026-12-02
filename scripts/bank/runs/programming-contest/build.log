@@ -1,0 +1,106 @@
+
+== pipeline programming-contest: scripts/bank/pipeline.py programming-contest
+[programming-contest] plan: running...
+[programming-contest] plan: done in 11s
+[programming-contest] harvest: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py programming-contest` exited 1: ppend((f"{spec['tree']}/{spec['file']} (registry lines)", extract(spec), BATCH))
+                                                                        ~~~~~~~^^^^^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 239, in extract
+    raise RuntimeError(f"extract {where}: not a whole-file registry ({f.suffix or 'no suffix'}), so the plan must say "
+                       f"\"partial\": <why the regex takes only some of its lines>")
+RuntimeError: extract src/awesome-cp/README.md: not a whole-file registry (.md), so the plan must say "partial": <why the regex takes only some of its lines>
+!! programming-contest: its plan's sources failed at harvest (`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py programming-contest` exited 1: ppend((f"{spec['tree']}/{spec['file']} (); redrafting the plan once
+
+== pipeline programming-contest (new plan): scripts/bank/pipeline.py programming-contest --from plan --force
+[programming-contest] plan: running...
+[programming-contest] plan: done in 8s
+[programming-contest] harvest: running...
+[programming-contest] harvest: done in 0s
+[programming-contest] filter: running...
+  programming-contest: batch-00.b: 44 kept
+  programming-contest: batch-00.a: 43 kept
+[programming-contest] filter: done in 24s
+[programming-contest] compare: running...
+[programming-contest] compare: done in 0s
+[programming-contest] escalate: running...
+[programming-contest] escalate: done in 4s
+[programming-contest] merge: running...
+[programming-contest] merge: done in 15s
+[programming-contest] aliases: running...
+[programming-contest] aliases: done in 8s
+[programming-contest] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: head 25/40 common and mid probe answers playable (62%); all depths 27/83 (33%); 0 Inbox-only, 56 added to the Inbox; misses: USACO, Baltic Olympiad in Informatics, APIO, JOI, NOI, Canadian Computing Olympiad, All-Russian Olympiad in Informatics, Olimpiada Informatyczna, NERC, SWERC, NWERC, Stanford Local ... (design/recall/programming-contest-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! programming-contest: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox programming-contest: scripts/bank/promote-inbox.py programming-contest
+programming-contest: 2 promoted
+  stays (no source names it): - Baltic Olympiad in Informatics (suggested: race)
+  stays (no source names it): - APIO (suggested: heisenbug)
+  stays (no source names it): - JOI (suggested: race)
+  stays (no source names it): - NOI (suggested: race)
+  stays (no source names it): - All-Russian Olympiad in Informatics (suggested: heisenbug)
+  stays (no source names it): - Olimpiada Informatyczna (suggested: heisenbug)
+  stays (no source names it): - NERC (suggested: race)
+  stays (no source names it): - SWERC (suggested: race)
+  stays (no source names it): - NWERC (suggested: race)
+  stays (no source names it): - Stanford Local (suggested: heisenbug)
+  stays (no source names it): - CCPC (suggested: race)
+  stays (no source names it): - CERC (suggested: heisenbug)
+  stays (no source names it): - GCPC (suggested: heisenbug)
+  stays (no source names it): - Pacific Northwest Regional (suggested: heisenbug)
+  stays (no source names it): - Kick Start (suggested: race)
+  stays (no source names it): - Microsoft Imagine Cup (suggested: race)
+  stays (no source names it): - Yandex Algorithm (suggested: heisenbug)
+  stays (no source names it): - Russian Code Cup (suggested: heisenbug)
+  stays (no source names it): - Bubble Cup (suggested: heisenbug)
+  stays (no source names it): - Challenge24 (suggested: heisenbug)
+  stays (no source names it): - Kattis (suggested: leak)
+  stays (no source names it): - Timus (suggested: race)
+  stays (no source names it): - DMOJ (suggested: race)
+  stays (no source names it): - CSES Problem Set (suggested: leak)
+  stays (no source names it): - E-Olymp (suggested: heisenbug)
+  stays (no source names it): - Aizu Online Judge (suggested: leak)
+  stays (no source names it): - Luogu (suggested: race)
+  stays (a disambiguated title whose bare name is taken: name it by hand): - POJ (Peking University Online Judge) | POJ (suggested: race)
+  stays (a disambiguated title whose bare name is taken: name it by hand): - ZOJ (Zhejiang University Online Judge) | ZOJ (suggested: race)
+  stays (no source names it): - LightOJ (suggested: race)
+  stays (no source names it): - oj.uz (suggested: heisenbug)
+  stays (no source names it): - Exercism (suggested: leak)
+  stays (no source names it): - Codility (suggested: leak)
+  stays (no source names it): - CodeSignal (suggested: leak)
+  stays (no source names it): - CodeAbbey (suggested: race)
+  stays (no source names it): - Rosalind (suggested: race)
+  stays (no source names it): - AtCoder Heuristic Contest (suggested: race)
+  stays (no source names it): - Topcoder Marathon Match (suggested: race)
+  stays (no source names it): - Battlecode (suggested: race)
+  stays (no source names it): - Al Zimmermann's Programming Contests (suggested: heisenbug)
+  stays (no source names it): - Code Golf Stack Exchange (suggested: race)
+  stays (no source names it): - Anarchy Golf (suggested: heisenbug)
+  stays (no source names it): - The Weekly Challenge (suggested: heisenbug)
+  stays (no source names it): - Everybody Codes (suggested: heisenbug)
+  stays (no source names it): - DOMjudge (suggested: leak)
+  stays (a disambiguated title whose bare name is taken: name it by hand): - CMS (Contest Management System) | CMS (suggested: heisenbug)
+  stays (no source names it): - Codeforces Polygon (suggested: heisenbug)
+  stays (no source names it): - ejudge (suggested: heisenbug)
+  stays (no source names it): - Mooshak (suggested: race)
+  stays (no source names it): - BOCA Online Contest Administrator | BOCA (suggested: heisenbug)
+  stays (no source names it): - HUSTOJ (suggested: heisenbug)
+  stays (no source names it): - Judge0 (suggested: heisenbug)
+  stays (no source names it): - SIO2 (suggested: heisenbug)
+  stays (no source names it): - Virtual Judge (suggested: race)
+  new answers need the names stages (links, search): Canadian Computing Olympiad, USACO
+2 lines promoted
+
+== pipeline programming-contest (from recall): scripts/bank/pipeline.py programming-contest --from recall
+[programming-contest] plan: done (skipped)
+[programming-contest] harvest: done (skipped)
+[programming-contest] filter: done (skipped)
+[programming-contest] compare: done (skipped)
+[programming-contest] escalate: done (skipped)
+[programming-contest] merge: done (skipped)
+[programming-contest] aliases: done (skipped)
+[programming-contest] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: head 26/40 common and mid probe answers playable (65%); all depths 29/83 (35%); 54 Inbox-only, 0 added to the Inbox; misses: Baltic Olympiad in Informatics, APIO, JOI, NOI, All-Russian Olympiad in Informatics, Olimpiada Informatyczna, NERC, SWERC, NWERC, Stanford Local, CCPC, CERC ... (design/recall/programming-contest-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

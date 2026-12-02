@@ -1,0 +1,877 @@
+{
+ "payment-system": [
+  {
+   "name": "American Express",
+   "aliases": [
+    "Amex"
+   ],
+   "judge": "off-by-one",
+   "evidence": "American Express (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "PayPal",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "PayPal (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "SWIFT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "SWIFT (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Apple Pay",
+   "aliases": [
+    "Apple Wallet"
+   ],
+   "judge": "npe",
+   "evidence": "Apple Pay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Alipay",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Alipay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Venmo",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Venmo (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Cash App",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cash App (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Google Pay",
+   "aliases": [
+    "Google Pay Send",
+    "Tez",
+    "Google Wallet"
+   ],
+   "judge": "npe",
+   "evidence": "Google Pay (payment method) (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "WeChat Pay",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "WeChat Pay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Samsung Pay",
+   "aliases": [
+    "Samsung Wallet"
+   ],
+   "judge": "npe",
+   "evidence": "Samsung Pay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Zelle",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Zelle (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Amazon Pay",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Amazon Pay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "SEPA",
+   "aliases": [
+    "Single Euro Payments Area"
+   ],
+   "judge": "npe",
+   "evidence": "Single Euro Payments Area (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "UnionPay",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "UnionPay (application) (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Braintree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Braintree (company) (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Unified Payments Interface",
+   "aliases": [
+    "UPI",
+    "BHIM"
+   ],
+   "judge": "leak",
+   "evidence": "Integration of UPI (India) and NPI (Nepal) (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Pix",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pix (payment system) (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "FedNow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FedNow (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Interac",
+   "aliases": [
+    "Interac e-Transfer"
+   ],
+   "judge": "leak",
+   "evidence": "Interac (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Mir",
+   "aliases": [
+    "Russian National Card Payment System",
+    "Mir Pay"
+   ],
+   "judge": "leak",
+   "evidence": "Russian National Card Payment System (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "M-Pesa",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "M-Pesa (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Paytm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Paytm (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "PhonePe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PhonePe (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "MoneyGram",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MoneyGram (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "WebMoney",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WebMoney (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Shop Pay",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Shop Pay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Wero",
+   "aliases": [
+    "European Payments Initiative"
+   ],
+   "judge": "leak",
+   "evidence": "European Payments Initiative (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Blik",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Blik (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "PayNow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PayNow (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Swish",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Swish (payment) (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Vipps",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Vipps (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "MobilePay",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MobilePay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "TWINT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TWINT (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "GCash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GCash (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "bKash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BKash (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Boleto",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Boleto (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "EFTPOS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EFTPOS (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "PaysafeCard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PaysafeCard (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Elavon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Elavon (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "First Data",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "First Data (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Hawala",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hawala (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Payment Services Directive",
+   "aliases": [
+    "PSD2"
+   ],
+   "judge": "leak",
+   "evidence": "Payment Services Directive (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Orange Money",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Orange Money (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "EcoCash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EcoCash (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Paze",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Paze (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Bizum",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bizum (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "GoPay",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GoPay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "PayMe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PayMe (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Easypaisa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Easypaisa (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "JazzCash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JazzCash (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Nagad",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nagad (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "PayPay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PayPay (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Kakao Pay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kakao Pay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Naver Pay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NAVER Pay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "LG Pay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LG Pay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Microsoft Pay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsoft Pay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "SberPay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SberPay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Google Checkout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Checkout (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Osaifu-Keitai",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Osaifu-Keitai (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Payconiq",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Payconiq (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Raast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Raast (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Boku",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Boku, Inc. (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "2C2P",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2C2P (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Fortumo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fortumo (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "BPAY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BPAY (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "PayPoint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PayPoint (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "BASE24",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BASE24 (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "BTCPay Server",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BTCPay Server (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "GNU Taler",
+   "aliases": [
+    "Taler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GNU Taler (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "DigiCash",
+   "aliases": [
+    "Ecash"
+   ],
+   "judge": "race",
+   "evidence": "DigiCash (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "CyberCash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CyberCash (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Mondex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mondex (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Visa Cash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visa Cash (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "BitPass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BitPass (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Peppercoin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Peppercoin (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Liberty Reserve",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Liberty Reserve (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Moneo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moneo (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "MintChip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MintChip (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Softcard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Softcard (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Paydiant",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paydiant (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Mozido",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mozido (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Merchant Customer Exchange",
+   "aliases": [
+    "MCX",
+    "CurrentC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Merchant Customer Exchange (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "GreenZap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GreenZap (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Revolution Money",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Revolution Money (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Speedpass",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Speedpass (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Eagle Cash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eagle Cash (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "K-CASH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "K-CASH (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Lingnan Pass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lingnan Pass (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Hundi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hundi (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Universal Air Travel Plan",
+   "aliases": [
+    "UATP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Universal Air Travel Plan (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Billing and Settlement Plan",
+   "aliases": [
+    "BSP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Billing and settlement plan (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "ASEAN Integrated QR Code Payment System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ASEAN Integrated QR Code Payment System (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "AfriGO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AfriGO (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Altyn Asyr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Altyn Asyr (payment system) (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "BRICS Pay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BRICS Pay (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Belkart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Belkart (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Bharat Connect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bharat Connect (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Bir ecosystem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bir ecosystem (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Express Payment System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Express Payment System (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "LankaQR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LankaQR (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "LeoPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LeoPay (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "MAS Electronic Payment System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MAS Electronic Payment System (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Pan-African Payment and Settlement System",
+   "aliases": [
+    "PAPSS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pan-African Payment and Settlement System (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "PayBox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PayBox (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "PayCash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PayCash (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "PayPak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PayPak (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Paymentwall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paymentwall (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Payonline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Payonline (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "SADAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SADAD (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Sistema de Pagamentos em Moeda Local",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sistema de Pagamentos em Moeda Local (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Unistream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unistream (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Zimswitch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zimswitch (Wikipedia Category:Payments (article titles))"
+  },
+  {
+   "name": "Bancomat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bancomat (interbank network) (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Carta Worldwide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Carta Worldwide (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "BillDesk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BillDesk (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Freecharge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Freecharge (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "MobiKwik",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MobiKwik (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Immediate Payment Service",
+   "aliases": [
+    "IMPS"
+   ],
+   "judge": "race",
+   "evidence": "Immediate Payment Service (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "PayMate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PayMate (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Paym",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paym (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Pingit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pingit (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Sham Cash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sham Cash (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Thai QR Payment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thai QR Payment (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Touch 'n Go eWallet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Touch 'n Go eWallet (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Upay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Upay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Vcash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vcash (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Yape",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yape (payment) (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Payanywhere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Payanywhere (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Wizzit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wizzit (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "LevelUp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LevelUp (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Spice Money",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spice Money (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "BharatQR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BharatQR (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Bangla QR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bangla QR (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "National Unified USSD Platform",
+   "aliases": [
+    "NUUP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "National Unified USSD Platform (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Simpay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simpay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Mi-Pay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mi-Pay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  {
+   "name": "Nexi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nexi (Wikipedia Category:Payments (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Mondex",
+  "CyberCash",
+  "Hawala"
+ ],
+ "bitflip_candidates": [
+  "Lingnan Pass",
+  "Peppercoin",
+  "Universal Air Travel Plan"
+ ]
+}

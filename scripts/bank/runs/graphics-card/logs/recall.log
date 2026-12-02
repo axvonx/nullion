@@ -1,0 +1,110 @@
+--- sonnet call, 76s, exit 0, prompt 10193 chars, stdout 15772 chars
+2"],"depth":"deep"}],"sources":[{"kind":"github","ref":"torvalds/linux","path":"drivers/video/fbdev","why":"fbdev drivers for Sun, SGI and legacy workstation framebuffers"},{"kind":"wiki","ref":"Category:Graphics cards","why":"includes workstation and legacy cards"}]},{"name":"virtual GPUs","answers":[{"name":"VMware SVGA II","aliases":["SVGA II","VMware SVGA","vmwgfx"],"depth":"mid"},{"name":"virtio-gpu","aliases":["virtio gpu","VirtIO GPU","virtio-vga"],"depth":"mid"},{"name":"QXL","aliases":["QXL video","QEMU QXL","SPICE QXL"],"depth":"mid"},{"name":"NVIDIA vGPU","aliases":["Nvidia GRID","GRID vGPU","NVIDIA GRID vGPU"],"depth":"mid"},{"name":"Bochs VBE adapter","aliases":["Bochs VBE","Bochs VGA","Bochs display"],"depth":"deep"},{"name":"QEMU Cirrus VGA","aliases":["cirrus-vga","Cirrus VGA","QEMU cirrus"],"depth":"deep"},{"name":"VBoxSVGA","aliases":["VBoxVGA","VirtualBox SVGA","VBoxVGA adapter"],"depth":"deep"},{"name":"Hyper-V synthetic video","aliases":["hyperv-fb","Hyper-V video","Hyper-V synthetic display"],"depth":"deep"},{"name":"Intel GVT-g","aliases":["GVT-g","Intel GVT","KVMGT"],"depth":"deep"},{"name":"AMD MxGPU","aliases":["MxGPU","AMD SR-IOV GPU"],"depth":"deep"}],"sources":[{"kind":"github","ref":"torvalds/linux","path":"drivers/gpu/drm/virtio","why":"virtio-gpu driver"},{"kind":"github","ref":"torvalds/linux","path":"drivers/gpu/drm/qxl","why":"QXL driver"},{"kind":"github","ref":"torvalds/linux","path":"drivers/gpu/drm/vmwgfx","why":"VMware SVGA driver"}]}]}
+stderr: usage: 5900 in, 12786 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py graphics-card  [0s, exit 0]
+graphics-card: 20 aliases, 16 new answers, 0 promoted from the Inbox; skipped: RDNA (its names match 3 different answers)
+
+--- haiku call, 9s, exit 0, prompt 4521 chars, stdout 3107 chars
+opper datacenter GPU, like H100."},
+{"guess":"Tesla T4","member":true,"name":"Tesla T4","tier":"race","why":"NVIDIA Turing datacenter GPU product."},
+{"guess":"Volta","member":true,"name":"Volta","tier":"leak","why":"NVIDIA GPU architecture behind the V100."},
+{"guess":"Tesla P100","member":true,"name":"Tesla P100","tier":"race","why":"NVIDIA Pascal datacenter GPU product."},
+{"guess":"Tesla K80","member":true,"name":"Tesla K80","tier":"race","why":"NVIDIA Kepler datacenter GPU product."},
+{"guess":"GH200","member":true,"name":"GH200","tier":"heisenbug","why":"NVIDIA Grace Hopper Superchip, a named GPU-based product."},
+{"guess":"GB200","member":true,"name":"GB200","tier":"heisenbug","why":"NVIDIA Grace Blackwell Superchip, a named Blackwell product."},
+{"guess":"L40S","member":true,"name":"L40S","tier":"heisenbug","why":"NVIDIA Ada Lovelace datacenter GPU product."},
+{"guess":"MI300X","member":true,"name":"MI300X","tier":"race","why":"AMD Instinct accelerator, listed in scope."},
+{"guess":"GCN","member":true,"name":"GCN","tier":"race","why":"AMD Graphics Core Next GPU architecture."},
+{"guess":"Radeon R9 290X","member":true,"name":"Radeon R9 290X","tier":"leak","why":"Well-known AMD Radeon R9 series model."},
+{"guess":"Radeon VII","member":true,"name":"Radeon VII","tier":"leak","why":"AMD Vega 20 consumer graphics card."},
+{"guess":"Radeon Fury X","member":true,"name":"Radeon R9 Fury X","tier":"leak","why":"AMD Fiji flagship graphics card, usually called Radeon R9 Fury X."}]
+stderr: usage: 3403 in, 1522 out
+--- haiku call, 10s, exit 0, prompt 4571 chars, stdout 3369 chars
+s 1990s graphics adapter chip/card."},
+{"guess":"Voodoo Rush","member":true,"name":"3dfx Voodoo Rush","tier":"race","why":"3dfx combined 2D/3D graphics card."},
+{"guess":"Trident TVGA9000","member":true,"name":"Trident TVGA9000","tier":"heisenbug","why":"Trident VGA chip supported in X.Org drivers."},
+{"guess":"S3 86C911","member":true,"name":"S3 86C911","tier":"heisenbug","why":"Early S3 graphics accelerator chip."},
+{"guess":"Oak OTI-067","member":true,"name":"Oak OTI-067","tier":"heisenbug","why":"Oak Technology VGA chip supported in X.Org/Linux."},
+{"guess":"Apple M1 GPU","member":true,"name":"Apple M1 GPU","tier":"leak","why":"Integrated GPU of Apple M-series, listed in scope."},
+{"guess":"Radeon 780M","member":true,"name":"Radeon 780M","tier":"race","why":"AMD integrated GPU in Ryzen 7040 APUs."},
+{"guess":"Immortalis","member":true,"name":"Arm Immortalis","tier":"race","why":"Arm mobile GPU line with hardware ray tracing."},
+{"guess":"Apple AGX","member":true,"name":"Apple AGX","tier":"heisenbug","why":"Apple's GPU architecture name, used in Asahi driver docs."},
+{"guess":"Xclipse","member":true,"name":"Samsung Xclipse","tier":"heisenbug","why":"Samsung's AMD RDNA-based mobile GPU line in Exynos."},
+{"guess":"Vivante GC","member":true,"name":"Vivante GC","tier":"heisenbug","why":"Vivante GC series embedded GPUs, supported by etnaviv."},
+{"guess":"PowerVR Rogue","member":true,"name":"PowerVR Rogue","tier":"race","why":"Imagination PowerVR GPU architecture generation."}]
+stderr: usage: 3429 in, 1623 out
+--- haiku call, 7s, exit 0, prompt 4475 chars, stdout 2309 chars
+era graphics family (Solid/Maximum IMPACT)."},{"guess":"Sun Elite3D","member":true,"name":"Sun Elite3D","tier":"heisenbug","why":"Sun workstation graphics accelerator, like Creator3D."},{"guess":"3Dlabs GLINT","member":true,"name":"3Dlabs GLINT","tier":"heisenbug","why":"3Dlabs GLINT graphics chip family, with Linux/X.Org driver support."},{"guess":"3Dlabs Oxygen","member":true,"name":"3Dlabs Oxygen","tier":"heisenbug","why":"Named 3Dlabs workstation graphics card line."},{"guess":"SGI VPro","member":true,"name":"SGI VPro","tier":"heisenbug","why":"SGI Visual Workstation/Octane2 graphics family, documented in Linux and Mesa."},{"guess":"NVIDIA vGPU","member":true,"name":"NVIDIA vGPU","tier":"heisenbug","why":"Named virtual GPU product from NVIDIA."},{"guess":"QEMU Cirrus VGA","member":true,"name":"QEMU Cirrus VGA","tier":"heisenbug","why":"Emulated Cirrus Logic adapter in QEMU, a virtual graphics card."},{"guess":"VBoxSVGA","member":true,"name":"VBoxSVGA","tier":"heisenbug","why":"VirtualBox virtual graphics adapter option."},{"guess":"Hyper-V synthetic video","member":true,"name":"Hyper-V synthetic video","tier":"heisenbug","why":"Hyper-V's virtual video adapter, a named virtual GPU device."},{"guess":"Intel GVT-g","member":true,"name":"Intel GVT-g","tier":"heisenbug","why":"Intel's mediated virtual GPU technology for integrated graphics."},{"guess":"AMD MxGPU","member":true,"name":"AMD MxGPU","tier":"heisenbug","why":"AMD's hardware-virtualized GPU product line (SR-IOV)."}]
+stderr: usage: 3386 in, 1138 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py graphics-card  [0s, exit 0]
+graphics-card: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: RDNA (its names match 3 different answers)
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py graphics-card  [0s, exit 0]
+graphics-card: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: RDNA (its names match 3 different answers)
+
+--- sonnet call, 60s, exit 0, prompt 10650 chars, stdout 12035 chars
+lize fx","aliases":["visualize fx","hp visualize"],"depth":"deep"},
+{"name":"Sun XVR-1000","aliases":["xvr-1000","sun xvr"],"depth":"deep"},
+{"name":"Matrox G400","aliases":["g400","matrox g200"],"depth":"deep"},
+{"name":"IBM GXT","aliases":["gxt4500","ibm gxt4500p"],"depth":"deep"}],
+"sources":[
+{"kind":"url","ref":"https://en.wikipedia.org/wiki/Silicon_Graphics","why":"SGI graphics subsystems"},
+{"kind":"local","ref":"kernel/linux-src/drivers/gpu/drm/mgag200","why":"Matrox G200 family"}]},
+{"name":"virtual GPUs","answers":[
+{"name":"virtio-gpu","aliases":["virtio gpu","virtio-vga"],"depth":"mid"},
+{"name":"VMware SVGA II","aliases":["svga ii","vmware svga","vmsvga"],"depth":"deep"},
+{"name":"QXL","aliases":["qxl vga","spice qxl"],"depth":"deep"},
+{"name":"Bochs VBE adapter","aliases":["bochs vbe","bochs vga","bochs display"],"depth":"deep"},
+{"name":"NVIDIA GRID vGPU","aliases":["nvidia vgpu","grid vgpu"],"depth":"mid"},
+{"name":"QEMU Cirrus VGA","aliases":["cirrus-vga","qemu cirrus"],"depth":"deep"},
+{"name":"VirGL","aliases":["virglrenderer","virgl"],"depth":"deep"},
+{"name":"AMD MxGPU","aliases":["mxgpu"],"depth":"deep"},
+{"name":"Intel GVT-g","aliases":["gvt-g","intel gvtg"],"depth":"deep"}],
+"sources":[
+{"kind":"local","ref":"kernel/linux-src/drivers/gpu/drm/qxl","why":"QXL driver"},
+{"kind":"local","ref":"kernel/linux-src/drivers/gpu/drm/vmwgfx","why":"VMware SVGA driver"},
+{"kind":"local","ref":"kernel/linux-src/drivers/gpu/drm/virtio","why":"virtio-gpu driver"}]}
+]}
+stderr: usage: 6087 in, 9928 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py graphics-card  [0s, exit 0]
+graphics-card: 32 aliases, 13 new answers, 0 promoted from the Inbox
+
+--- haiku call, 9s, exit 0, prompt 4705 chars, stdout 3202 chars
+ple M-series GPU", "tier": "leak", "why": "Integrated GPU family listed in the scope."},
+{"guess": "AMD APU graphics", "member": true, "name": "AMD APU graphics", "tier": "leak", "why": "Integrated graphics family listed in the scope."},
+{"guess": "PowerVR SGX", "member": true, "name": "PowerVR SGX", "tier": "race", "why": "Mobile GPU family listed in the scope."},
+{"guess": "Mali-T760", "member": true, "name": "Mali-T760", "tier": "race", "why": "Specific ARM Mali GPU model, within the Mali family."},
+{"guess": "Sun Creator3D", "member": true, "name": "Sun Creator3D", "tier": "heisenbug", "why": "Sun workstation graphics board listed in the scope."},
+{"guess": "HP Visualize fx", "member": true, "name": "HP Visualize fx", "tier": "heisenbug", "why": "HP workstation graphics accelerator line."},
+{"guess": "Sun XVR-1000", "member": true, "name": "Sun XVR-1000", "tier": "heisenbug", "why": "Sun workstation graphics accelerator, documented in Sun and Linux/FreeBSD driver docs."},
+{"guess": "IBM GXT", "member": true, "name": "IBM GXT", "tier": "heisenbug", "why": "IBM workstation graphics adapter line, e.g. GXT4500, with Linux and X.Org driver support."},
+{"guess": "VirGL", "member": true, "name": "VirGL", "tier": "heisenbug", "why": "Virtual GPU for guests, an emulated graphics adapter in QEMU and Mesa."},
+{"guess": "Intel GVT-g", "member": false, "name": "Intel GVT-g", "tier": "", "why": "A GPU virtualization technology/mediated passthrough stack, not a graphics card product."}]
+stderr: usage: 3479 in, 1449 out
+--- haiku call, 61s, exit 0, prompt 10650 chars, stdout 9685 chars
+Qualcomm Adreno driver tree"}, {"kind": "github", "ref": "torvalds/linux", "path": "drivers/gpu/drm/panfrost", "why": "Arm Mali driver tree"}]}, {"name": "workstation and legacy", "answers": [{"name": "SGI InfiniteReality", "aliases": ["InfiniteReality", "SGI Reality", "Onyx InfiniteReality"], "depth": "mid"}, {"name": "3Dlabs Wildcat", "aliases": ["Wildcat", "3DLabs Wildcat", "3Dlabs Wildcat VP"], "depth": "deep"}, {"name": "Sun Creator3D", "aliases": ["Creator3D", "Sun Creator 3D", "Creator 3D"], "depth": "deep"}], "sources": [{"kind": "wiki", "ref": "Category:Graphics cards", "why": "broad list including workstation cards"}, {"kind": "github", "ref": "mamedev/mame", "path": "src/devices/video", "why": "emulated legacy video devices"}]}, {"name": "virtual GPUs", "answers": [{"name": "QXL", "aliases": ["QXL GPU", "QXL virtual GPU", "SPICE QXL"], "depth": "mid"}, {"name": "VMware SVGA II", "aliases": ["SVGA II", "VMware SVGA 2"], "depth": "mid"}, {"name": "virtio-gpu", "aliases": ["virtio GPU", "VirtIO-GPU"], "depth": "deep"}, {"name": "Bochs VBE adapter", "aliases": ["Bochs VBE", "Bochs VGA", "Bochs graphics"], "depth": "deep"}], "sources": [{"kind": "github", "ref": "torvalds/linux", "path": "drivers/gpu/drm/vmwgfx", "why": "VMware virtual SVGA driver"}, {"kind": "github", "ref": "torvalds/linux", "path": "drivers/gpu/drm/qxl", "why": "QXL virtual GPU driver"}, {"kind": "github", "ref": "torvalds/linux", "path": "drivers/gpu/drm/virtio", "why": "virtio-gpu driver tree"}]}]}
+stderr: usage: 6108 in, 16877 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py graphics-card  [0s, exit 0]
+graphics-card: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 4s, exit 0, prompt 4448 chars, stdout 551 chars
+[{"guess": "Radeon 8500", "member": true, "name": "Radeon 8500", "tier": "race", "why": "ATI's 2001 R200-based Radeon 8500 is a named Radeon model, which the scope accepts as a specific product."}, {"guess": "Rage Pro", "member": true, "name": "Rage Pro", "tier": "leak", "why": "ATI Rage Pro is a named 1997 ATI graphics chip and card, covered by the ATI Rage entry in scope."}, {"guess": "Mali-400", "member": true, "name": "Mali-400", "tier": "race", "why": "Arm's Mali-400 is a named mobile GPU model, and Mali families are explicitly in scope."}]
+stderr: usage: 3335 in, 547 out
+--- sonnet call, 66s, exit 0, prompt 10650 chars, stdout 14272 chars
+rivers/video/fbdev","why":"framebuffer drivers for legacy cards"}]},{"name":"virtual GPUs","answers":[{"name":"VMware SVGA II","aliases":["svga ii","vmware svga","vmwgfx svga"],"depth":"mid"},{"name":"virtio-gpu","aliases":["virtio gpu","virtio-vga"],"depth":"mid"},{"name":"QXL","aliases":["qxl vga","spice qxl","qxl paravirtual"],"depth":"mid"},{"name":"Bochs VBE adapter","aliases":["bochs vbe","bochs vga","bochs display"],"depth":"deep"},{"name":"NVIDIA vGPU","aliases":["nvidia grid","grid vgpu","vgpu"],"depth":"mid"},{"name":"Microsoft Basic Display Adapter","aliases":["basic display adapter","microsoft basic display"],"depth":"mid"},{"name":"Intel GVT-g","aliases":["gvt-g","kvmgt"],"depth":"deep"},{"name":"AMD MxGPU","aliases":["mxgpu","amd mxgpu sriov"],"depth":"deep"},{"name":"QEMU Cirrus VGA","aliases":["cirrus vga","qemu cirrus","cirrus-vga"],"depth":"deep"},{"name":"Hyper-V Synthetic Video","aliases":["hyper-v video","hyperv synthetic video","hyperv_fb"],"depth":"deep"},{"name":"VirtualBox VBoxSVGA","aliases":["vboxsvga","vboxvga","virtualbox svga"],"depth":"deep"},{"name":"QEMU stdvga","aliases":["std vga","qemu standard vga","stdvga"],"depth":"deep"}],"sources":[{"kind":"github","ref":"torvalds/linux","path":"drivers/gpu/drm/tiny","why":"bochs, cirrus virtual adapter drivers"},{"kind":"github","ref":"torvalds/linux","path":"drivers/gpu/drm/vmwgfx","why":"VMware SVGA driver"},{"kind":"github","ref":"torvalds/linux","path":"drivers/gpu/drm/qxl","why":"QXL driver"}]}]}
+stderr: usage: 6087 in, 11115 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py graphics-card  [0s, exit 0]
+graphics-card: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 5s, exit 0, prompt 4631 chars, stdout 1813 chars
+mber":true,"name":"Radeon 9800 Pro","tier":"npe","why":"A well-known ATI Radeon 9000-series card."},
+{"guess":"FirePro W9100","member":true,"name":"FirePro W9100","tier":"race","why":"A specific AMD FirePro workstation model."},
+{"guess":"Intel GMA 950","member":true,"name":"Intel GMA 950","tier":"leak","why":"A named Intel integrated graphics product in the GMA family."},
+{"guess":"Intel Data Center GPU Max","member":true,"name":"Intel Data Center GPU Max","tier":"race","why":"Intel's product line name for Ponte Vecchio accelerators."},
+{"guess":"PowerVR PCX1","member":true,"name":"PowerVR PCX1","tier":"heisenbug","why":"The first PowerVR 3D accelerator chip for PCs, a named product."},
+{"guess":"Tseng ET4000/W32","member":true,"name":"Tseng ET4000/W32","tier":"heisenbug","why":"A real Tseng Labs graphics chip variant of the ET4000 line."},
+{"guess":"VideoCore VI","member":true,"name":"VideoCore VI","tier":"race","why":"A Broadcom VideoCore GPU generation used in the Raspberry Pi 4."},
+{"guess":"Microsoft Basic Display Adapter","member":true,"name":"Microsoft Basic Display Adapter","tier":"heisenbug","why":"A real generic Windows display adapter, a software-based fallback adapter."},
+{"guess":"Intel GVT-g","member":false,"name":"Intel GVT-g","tier":"","why":"A GPU virtualization technology, not a named graphics card product."},
+{"guess":"QEMU stdvga","member":true,"name":"QEMU stdvga","tier":"heisenbug","why":"QEMU's standard emulated VGA adapter, a virtual graphics card."}]
+stderr: usage: 3426 in, 834 out

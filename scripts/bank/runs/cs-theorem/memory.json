@@ -1,0 +1,629 @@
+{
+ "subkinds": [
+  {
+   "name": "computability",
+   "answers": [
+    {
+     "name": "Rice's theorem",
+     "aliases": [
+      "Rice theorem",
+      "Rice's"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Halting theorem",
+     "aliases": [
+      "halting problem undecidability",
+      "Turing's halting theorem",
+      "halting"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Gödel's incompleteness theorems",
+     "aliases": [
+      "Godel incompleteness",
+      "incompleteness theorem",
+      "Gödel's theorem"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Kleene's recursion theorem",
+     "aliases": [
+      "Kleene recursion theorem",
+      "Kleene fixed point theorem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rice-Shapiro theorem",
+     "aliases": [
+      "Rice Shapiro theorem",
+      "Rice-Shapiro"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computability theory",
+     "why": "computability results and theorems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Theorems",
+     "why": "general named theorems"
+    }
+   ]
+  },
+  {
+   "name": "complexity",
+   "answers": [
+    {
+     "name": "Cook-Levin theorem",
+     "aliases": [
+      "Cook's theorem",
+      "Cook-Levin",
+      "Cook Levin theorem"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Savitch's theorem",
+     "aliases": [
+      "Savitch theorem",
+      "Savitch's"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Immerman-Szelepcsényi theorem",
+     "aliases": [
+      "Immerman-Szelepcsenyi theorem",
+      "Szelepcsényi theorem",
+      "Immerman Szelepcsenyi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ladner's theorem",
+     "aliases": [
+      "Ladner theorem",
+      "NP-intermediate theorem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Time hierarchy theorem",
+     "aliases": [
+      "time hierarchy",
+      "time hierarchy theorem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Space hierarchy theorem",
+     "aliases": [
+      "space hierarchy",
+      "space hierarchy theorem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Toda's theorem",
+     "aliases": [
+      "Toda theorem",
+      "Toda's"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PCP theorem",
+     "aliases": [
+      "PCP",
+      "probabilistically checkable proofs theorem"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Baker-Gill-Solovay theorem",
+     "aliases": [
+      "Baker Gill Solovay",
+      "BGS theorem"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shannon's circuit lower bound",
+     "aliases": [
+      "Shannon circuit bound",
+      "Shannon lower bound circuits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Karp-Lipton theorem",
+     "aliases": [
+      "Karp-Lipton",
+      "Karp Lipton theorem"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blum speedup theorem",
+     "aliases": [
+      "Blum speedup",
+      "Blum theorem"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sipser-Lautemann theorem",
+     "aliases": [
+      "Sipser-Gacs-Lautemann",
+      "Sipser Lautemann"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/complexity-zoology",
+     "why": "complexity class relations and cited results"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Theorems in computational complexity theory",
+     "why": "named complexity theorems"
+    }
+   ]
+  },
+  {
+   "name": "algorithms and data structures",
+   "answers": [
+    {
+     "name": "Master theorem",
+     "aliases": [
+      "master theorem",
+      "Master Theorem",
+      "Master method theorem"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Max-flow min-cut theorem",
+     "aliases": [
+      "max-flow min-cut",
+      "Ford-Fulkerson theorem",
+      "max flow min cut"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hall's marriage theorem",
+     "aliases": [
+      "Hall's theorem",
+      "marriage theorem",
+      "Hall theorem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dilworth's theorem",
+     "aliases": [
+      "Dilworth theorem",
+      "Dilworth"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "König's theorem",
+     "aliases": [
+      "Konig's theorem",
+      "Konig theorem",
+      "König theorem"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Theorems in discrete mathematics",
+     "why": "combinatorial and graph theorems used in algorithms"
+    }
+   ]
+  },
+  {
+   "name": "formal languages and automata",
+   "answers": [
+    {
+     "name": "Pumping lemma",
+     "aliases": [
+      "pumping lemma for regular languages",
+      "pumping theorem"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Myhill-Nerode theorem",
+     "aliases": [
+      "Myhill Nerode",
+      "Myhill-Nerode"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kleene's theorem",
+     "aliases": [
+      "Kleene theorem",
+      "regular expressions equal automata"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chomsky-Schützenberger theorem",
+     "aliases": [
+      "Chomsky-Schutzenberger theorem",
+      "Chomsky Schutzenberger representation theorem"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rabin-Scott theorem",
+     "aliases": [
+      "Rabin-Scott powerset theorem",
+      "Rabin Scott powerset construction"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Formal languages",
+     "why": "formal language theory results"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Automata theory",
+     "why": "automata theorems and constructions"
+    }
+   ]
+  },
+  {
+   "name": "distributed systems",
+   "answers": [
+    {
+     "name": "CAP theorem",
+     "aliases": [
+      "Brewer's theorem",
+      "CAP",
+      "Brewer theorem"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "FLP impossibility",
+     "aliases": [
+      "FLP theorem",
+      "Fischer-Lynch-Paterson",
+      "FLP result"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Two Generals problem",
+     "aliases": [
+      "Two Generals impossibility",
+      "two generals"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Byzantine Generals impossibility",
+     "aliases": [
+      "Byzantine Generals theorem",
+      "Lamport-Shostak-Pease",
+      "Byzantine generals bound"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PACELC theorem",
+     "aliases": [
+      "PACELC",
+      "Abadi PACELC"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed computing",
+     "why": "distributed systems impossibility results"
+    }
+   ]
+  },
+  {
+   "name": "logic and type theory",
+   "answers": [
+    {
+     "name": "Curry-Howard correspondence",
+     "aliases": [
+      "Curry-Howard isomorphism",
+      "Curry Howard",
+      "propositions as types"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Löwenheim-Skolem theorem",
+     "aliases": [
+      "Lowenheim-Skolem theorem",
+      "Lowenheim Skolem",
+      "Löwenheim-Skolem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Compactness theorem",
+     "aliases": [
+      "compactness theorem",
+      "first-order compactness"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Church-Rosser theorem",
+     "aliases": [
+      "Church-Rosser",
+      "confluence theorem",
+      "Church Rosser"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gödel's completeness theorem",
+     "aliases": [
+      "Godel completeness theorem",
+      "completeness theorem",
+      "Gödel completeness"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Herbrand's theorem",
+     "aliases": [
+      "Herbrand theorem",
+      "Herbrand"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cut elimination theorem",
+     "aliases": [
+      "Hauptsatz",
+      "Gentzen's Hauptsatz",
+      "cut elimination"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mathematical logic",
+     "why": "logic theorems used in CS"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Lambda calculus",
+     "why": "type theory and rewriting results"
+    }
+   ]
+  },
+  {
+   "name": "information, coding and cryptography",
+   "answers": [
+    {
+     "name": "Nyquist-Shannon sampling theorem",
+     "aliases": [
+      "sampling theorem",
+      "Shannon sampling theorem",
+      "Nyquist theorem"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Shannon's source coding theorem",
+     "aliases": [
+      "source coding theorem",
+      "Shannon noiseless coding theorem"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Shannon's channel coding theorem",
+     "aliases": [
+      "noisy channel coding theorem",
+      "Shannon channel coding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chinese remainder theorem",
+     "aliases": [
+      "CRT",
+      "Chinese remainder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fermat's little theorem",
+     "aliases": [
+      "Fermat's little",
+      "Fermat little theorem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Shannon-Hartley theorem",
+     "aliases": [
+      "Hartley-Shannon theorem",
+      "channel capacity theorem"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kraft-McMillan inequality",
+     "aliases": [
+      "Kraft inequality",
+      "McMillan inequality"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Goldreich-Levin theorem",
+     "aliases": [
+      "Goldreich Levin",
+      "hard-core bit theorem"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Impagliazzo's hardcore lemma",
+     "aliases": [
+      "Impagliazzo hardcore lemma",
+      "hardcore lemma"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Yao's XOR lemma",
+     "aliases": [
+      "Yao XOR lemma",
+      "XOR lemma"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Information theory",
+     "why": "coding and channel theorems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptography",
+     "why": "cryptographic theorems and lemmas"
+    }
+   ]
+  },
+  {
+   "name": "learning and probability in CS",
+   "answers": [
+    {
+     "name": "No free lunch theorem",
+     "aliases": [
+      "No Free Lunch",
+      "NFL theorem",
+      "no free lunch"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Chernoff bound",
+     "aliases": [
+      "Chernoff inequality",
+      "Chernoff"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hoeffding's inequality",
+     "aliases": [
+      "Hoeffding inequality",
+      "Hoeffding bound"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Universal approximation theorem",
+     "aliases": [
+      "universal approximation",
+      "universal approximator theorem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cover's theorem",
+     "aliases": [
+      "Cover theorem",
+      "Cover's function counting theorem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Yao's minimax principle",
+     "aliases": [
+      "Yao minimax",
+      "Yao's principle"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Schwartz-Zippel lemma",
+     "aliases": [
+      "Schwartz Zippel",
+      "Schwartz-Zippel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vapnik-Chervonenkis theorem",
+     "aliases": [
+      "VC theorem",
+      "VC bound",
+      "Vapnik-Chervonenkis bound"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sauer-Shelah lemma",
+     "aliases": [
+      "Sauer Shelah",
+      "Sauer-Shelah theorem"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lovász local lemma",
+     "aliases": [
+      "Lovasz local lemma",
+      "local lemma"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computational learning theory",
+     "why": "learning theory bounds and theorems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Probability theorems",
+     "why": "probability inequalities used in CS"
+    }
+   ]
+  }
+ ]
+}

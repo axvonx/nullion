@@ -1,0 +1,148 @@
+[
+ {
+  "name": "RCA Lyra",
+  "aliases": [
+   "Lyra"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PonoPlayer",
+  "aliases": [
+   "Pono"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Philips GoGear",
+  "aliases": [
+   "GoGear"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Sony Signature Series",
+  "aliases": [
+   "Sony Signature"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HiBy",
+  "aliases": [
+   "HiBy Music"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Astell&Kern",
+  "aliases": [
+   "Astell and Kern"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Mpio",
+  "aliases": [
+   "Mpio digital audio player"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TrekStor Vibez",
+  "aliases": [
+   "Vibez"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Dell Digital Jukebox",
+  "aliases": [
+   "Dell DJ"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "iPod Nano",
+  "aliases": [
+   "nano",
+   "Apple iPod nano"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Olympus m:robe",
+  "aliases": [
+   "m:robe"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MP3 player",
+  "aliases": [
+   "MP3 players",
+   "Digital audio player"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Samsung Galaxy Player",
+  "aliases": [
+   "Galaxy Player"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "iPodLinux",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "iPod",
+  "aliases": [
+   "Apple iPod"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Zune",
+  "aliases": [
+   "Zune 30",
+   "Zune 4, 8, 16",
+   "Zune 80, 120",
+   "Microsoft Zune",
+   "Zune 80",
+   "Zune 120"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "iPod Classic",
+  "aliases": [
+   "Apple iPod classic"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Yoto",
+  "aliases": [
+   "Yoto (audio player)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "iPod Shuffle",
+  "aliases": [
+   "shuffle",
+   "Apple iPod shuffle"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Creative MuVo",
+  "aliases": [
+   "MuVo"
+  ],
+  "tier": "Memory leak"
+ }
+]

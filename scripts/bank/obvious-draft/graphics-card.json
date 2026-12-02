@@ -1,0 +1,291 @@
+[
+ {
+  "name": "GeForce",
+  "aliases": [
+   "Nvidia GeForce",
+   "GeForce GPU"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RTX 4090",
+  "aliases": [
+   "GeForce RTX 4090",
+   "4090"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "GTX 1080",
+  "aliases": [
+   "GeForce GTX 1080",
+   "1080"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RTX 3080",
+  "aliases": [
+   "GeForce RTX 3080",
+   "3080"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GTX 1080 Ti",
+  "aliases": [
+   "GeForce GTX 1080 Ti",
+   "1080 Ti"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RTX 2080",
+  "aliases": [
+   "GeForce RTX 2080",
+   "2080"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RTX 5090",
+  "aliases": [
+   "GeForce RTX 5090",
+   "5090"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GTX 970",
+  "aliases": [
+   "GeForce GTX 970",
+   "970"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Quadro",
+  "aliases": [
+   "Nvidia Quadro"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TITAN",
+  "aliases": [
+   "Nvidia Titan",
+   "GeForce Titan",
+   "Titan X"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Tesla",
+  "aliases": [
+   "Nvidia Tesla",
+   "Tesla GPU"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "A100",
+  "aliases": [
+   "Nvidia A100",
+   "A100 GPU"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "H100",
+  "aliases": [
+   "Nvidia H100",
+   "H100 GPU"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "B200",
+  "aliases": [
+   "Blackwell B200",
+   "Nvidia B200",
+   "Blackwell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Radeon",
+  "aliases": [
+   "AMD Radeon",
+   "ATI Radeon"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RX 7900 XTX",
+  "aliases": [
+   "Radeon RX 7900 XTX",
+   "7900 XTX"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RX 580",
+  "aliases": [
+   "Radeon RX 580",
+   "Polaris RX 580"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Vega",
+  "aliases": [
+   "Radeon Vega",
+   "Vega 64",
+   "Radeon RX Vega"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RDNA",
+  "aliases": [
+   "RDNA 2",
+   "RDNA 3",
+   "RDNA2",
+   "RDNA3"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Radeon HD 5870",
+  "aliases": [
+   "HD 5870",
+   "ATI HD 5870"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RX 6800 XT",
+  "aliases": [
+   "Radeon RX 6800 XT",
+   "6800 XT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Intel Arc",
+  "aliases": [
+   "Arc",
+   "Arc Alchemist",
+   "Intel Arc Graphics"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Arc A770",
+  "aliases": [
+   "Intel Arc A770",
+   "A770"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Intel HD Graphics",
+  "aliases": [
+   "HD Graphics",
+   "Intel HD"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Intel UHD Graphics",
+  "aliases": [
+   "UHD Graphics",
+   "Intel UHD"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "3dfx Voodoo",
+  "aliases": [
+   "Voodoo",
+   "Voodoo Graphics",
+   "Voodoo1",
+   "Voodoo 1"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Voodoo2",
+  "aliases": [
+   "3dfx Voodoo2",
+   "Voodoo 2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VGA",
+  "aliases": [
+   "Video Graphics Array",
+   "IBM VGA"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CGA",
+  "aliases": [
+   "Color Graphics Adapter",
+   "IBM CGA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EGA",
+  "aliases": [
+   "Enhanced Graphics Adapter",
+   "IBM EGA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MDA",
+  "aliases": [
+   "Monochrome Display Adapter",
+   "IBM MDA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Adreno",
+  "aliases": [
+   "Qualcomm Adreno",
+   "Adreno GPU"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mali",
+  "aliases": [
+   "ARM Mali",
+   "Arm Mali GPU"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Tegra",
+  "aliases": [
+   "Nvidia Tegra",
+   "Tegra X1",
+   "Tegra K1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Matrox Millennium",
+  "aliases": [
+   "Millennium",
+   "Matrox Millennium II",
+   "Matrox Millennium G550"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,2153 @@
+{
+ "map-software": [
+  {
+   "name": "osm2pgsql",
+   "aliases": [
+    "2pgsql"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "osm2pgrouting",
+   "aliases": [
+    "2pgrouting"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OSMCoastline",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "osmctools",
+   "aliases": [
+    "ctools"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Osmium",
+   "aliases": [
+    "osmium-tool",
+    "Libosmium"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Osmosis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Maps",
+   "aliases": [
+    "Google Maps Navigation"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple Maps",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Citymapper",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CoMaps",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Organic Maps",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Maps.me",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OsmAnd",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Waze",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Here WeGo",
+   "aliases": [
+    "Here Technologies"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AllTrails",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Komoot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Locus Map",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iGO",
+   "aliases": [
+    "IGO (software)",
+    "Magic Lane"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mapillary",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KartaView",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mapy.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Moovit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Neshan",
+   "aliases": [
+    "Neshan (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wikiloc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yandex Maps",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ViaMichelin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wayfinder",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flitsmeister",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Karta GPS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tactical NAV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TomTom AmiGO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sakay.ph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bing Maps",
+   "aliases": [
+    "Bing Maps for Enterprise",
+    "Microsoft Bing Maps"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CycleStreets",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GPSBabel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GraphHopper",
+   "aliases": [
+    "GraphHopper Routing Engine"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mapopolis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marble",
+   "aliases": [
+    "Marble (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft AutoRoute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Streets & Trips",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Navit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OSRM",
+   "aliases": [
+    "Open Source Routing Machine",
+    "OSRM (Open Source Routing Machine)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Yahoo Maps",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Azure Maps",
+   "aliases": [
+    "Microsoft Azure Maps"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Baidu Maps",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ArcIMS",
+   "aliases": [
+    "Internet Map Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bhuvan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Earth",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Géoportail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MapQuest",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MapTiler",
+   "aliases": [
+    "MapTiler Cloud",
+    "MapTiler Desktop",
+    "MapTiler Server"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mapbender",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mapbox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mapnik",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mapzen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Multimap",
+   "aliases": [
+    "Multimap.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NASA WorldWind",
+   "aliases": [
+    "World Wind",
+    "WebWorldWind",
+    "NASA WebWorldWind",
+    "World Wind Java SDK"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OpenLayers",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OpenRailwayMap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenSeaMap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Overture Maps",
+   "aliases": [
+    "Overture Maps Foundation",
+    "Overture Maps open data"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Panoramax",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tencent Maps",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Leaflet",
+   "aliases": [
+    "Leaflet (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "MapmyIndia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wikimapia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ushahidi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TopoZone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xerox PARC Map Viewer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Map24",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Terravision",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenStreetMap",
+   "aliases": [
+    "OSM",
+    "OpenStreetMap API"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "JOSM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iD editor",
+   "aliases": [
+    "ID (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Potlatch",
+   "aliases": [
+    "Potlatch (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StreetComplete",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OSMnx",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenHistoricalMap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DIVA-GIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GDAL",
+   "aliases": [
+    "GDAL/OGR",
+    "OGR",
+    "ArchGDAL",
+    "gdal-js",
+    "gdal3.js"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GRASS GIS",
+   "aliases": [
+    "GRASS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Generic Mapping Tools",
+   "aliases": [
+    "GMT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GeoDa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GeoNetwork opensource",
+   "aliases": [
+    "GeoNetwork"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GeoPandas",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GeoServer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GeoTools",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "gvSIG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ILWIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JUMP GIS",
+   "aliases": [
+    "OpenJUMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kosmo",
+   "aliases": [
+    "Kosmo (GIS)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LibLAS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MapGuide Open Source",
+   "aliases": [
+    "MapGuide"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MapServer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MapWindow GIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenEV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PostGIS",
+   "aliases": [
+    "PostGIS 2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PySAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QGIS",
+   "aliases": [
+    "PyQGIS"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RustGIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAGA GIS",
+   "aliases": [
+    "SAGA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SaTScan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TerraLib",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "uDig",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Whitebox Geospatial Analysis Tools",
+   "aliases": [
+    "Whitebox",
+    "WhiteboxTools",
+    "whiteboxR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ArcGIS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ArcGIS Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ArcGIS Server",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ArcInfo",
+   "aliases": [
+    "Arc/INFO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ArcMap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ArcView",
+   "aliases": [
+    "ArcView 3.x"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ArcEditor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ArcExplorer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ArcSDE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CityEngine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CommunityViz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Maptitude",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CrimeStat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FME",
+   "aliases": [
+    "FME (software)",
+    "FME Desktop"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FalconView",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeoMedia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Garmin BaseCamp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Global Mapper",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Manifold System",
+   "aliases": [
+    "Manifold"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Map Overlay and Statistical System",
+   "aliases": [
+    "MOSS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MapInfo Pro",
+   "aliases": [
+    "MapInfo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft MapPoint",
+   "aliases": [
+    "MapPoint"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SPRING",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TNTmips",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TerrSet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Smallworld",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Teledyne CARIS",
+   "aliases": [
+    "CARIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visual Nature Studio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xplanet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LandSerf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SuperMap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EarthBrowser",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenWebGlobe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Terrafly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Biosphere3D",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Earth Point",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Geohash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gpsd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TopoFusion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MapDotNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2GIS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PROJ",
+   "aliases": [
+    "libproj",
+    "PyProj",
+    "Proj4j",
+    "Proj4rs",
+    "proj4js"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Natural Earth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apache SIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apache Sedona",
+   "aliases": [
+    "Sedona"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MapKit",
+   "aliases": [
+    "Apple MapKit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ArcGIS Earth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ArcGIS Maps SDK for JavaScript",
+   "aliases": [
+    "ArcGIS JS API"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ArcGIS Online",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AutoCAD Map 3D",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Baremaps",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CARTO",
+   "aliases": [
+    "Carto (company)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cartopy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cesium",
+   "aliases": [
+    "CesiumJS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Deegree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DotSpatial",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENVI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ERDAS",
+   "aliases": [
+    "ERDAS IMAGINE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ferrostar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fiona",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Folium",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fragstats",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GEOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GeoDjango",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GeoGig",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeoMesa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GeoNode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GeoTrellis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeoWave",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeoWebCache",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GeographicLib",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GeoDesk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GIS Cloud",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Earth Engine",
+   "aliases": [
+    "GEE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "H2GIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "H3",
+   "aliases": [
+    "h3o"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "JTS Topology Suite",
+   "aliases": [
+    "JTS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "kepler.gl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kosmtik",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Karttapullautin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LAStools",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MapLibre GL",
+   "aliases": [
+    "MapLibre GL Native"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MapProxy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mapshaper",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MapTalks.js",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mapbox GL JS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mapbox Studio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mapchete",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mapzen Tangram",
+   "aliases": [
+    "Tangram",
+    "Mapzen Tangram-ES"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Martin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mergin Maps",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MicroImages TNTgis",
+   "aliases": [
+    "TNTgis"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MobilityDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NextGIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NTS Net Topology Suite",
+   "aliases": [
+    "NetTopologySuite",
+    "NTS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nutiteq Maps SDK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OSSIM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenAerialMap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenDroneMap",
+   "aliases": [
+    "WebODM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenGlobus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenMapTiles",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenOrienteering Mapper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenSphere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oracle Spatial",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Orfeo ToolBox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Oskari",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PCI Geomatica",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PDAL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pg_tileserv",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pg_featureserv",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pgRouting",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Photon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Planetiler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rasdaman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rasterio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SNAP",
+   "aliases": [
+    "Sentinel Toolboxes"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SFCGAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shapely",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SharpMap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S2 Geometry",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spatial4j",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpatiaLite",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tegola",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TerriaJS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tile38",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TileMill",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Turf.js",
+   "aliases": [
+    "Turf",
+    "turf-swift",
+    "turf_dart"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WhirlyGlobe/Maply",
+   "aliases": [
+    "WhirlyGlobe",
+    "Maply"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TomTom",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ViziCities",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "deck.gl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iTowns",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "leafmap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "geemap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Potree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Overpass Turbo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "libpostal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "osgEarth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "depthmapX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "spatstat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "terra",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tmap",
+   "aliases": [
+    "tmaptools"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tippecanoe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "titiler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "t-rex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "valhalla",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "what3words",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "koop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "geojson.io",
+   "aliases": [
+    "geojsonio-cli"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "geojson-vt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "umap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Transit",
+   "aliases": [
+    "Transit (app)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AXS Map",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Centamap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Street View",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low"
+  },
+  {
+   "name": "Panoramio",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Tianditu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wheelmap.org",
+   "aliases": [
+    "Wheelmap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TopoQuest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trucker Path",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "HopStop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Petal Maps",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ArcObjects",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeoMod",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RoboGEO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "SIMDIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "TimeMap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WorldMap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Commercial Joint Mapping Toolkit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dragon",
+   "aliases": [
+    "Dragon (remote sensing)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RemoteView",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VMDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "3D World Atlas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Open Location Code",
+   "aliases": [
+    "Plus Codes"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mapcode",
+   "aliases": [
+    "Denso mapcode"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Navizon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "MacChoro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Map Maker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Traccar",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "PeakFinder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "3D CityDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3dfier",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bertin.js",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boost Geometry",
+   "aliases": [
+    "Boost.Geometry"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BruTile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMV - The Configurable Map Viewer",
+   "aliases": [
+    "Configurable Map Viewer",
+    "CMV"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EOmaps",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Entwine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GEOSwift",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeoExt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeoViews",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Geo Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gisgraphy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JSTS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kart",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LuciadRIA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LuciadLightspeed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LuciadFusion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MovingPandas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OSMExpress",
+   "aliases": [
+    "osmx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TerraView",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Terracotta",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "flutter_map",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lonboard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pygeoapi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "openrouteservice",
+   "aliases": [
+    "openrouteservice-js",
+    "openrouteservice-py",
+    "openrouteservice-r"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eCognition",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DB2 Spatial Extender",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Magrit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cuSpatial",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RoutingKit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TorchGeo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "A/B Street",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "CartoCSS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "geopy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rayshader",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "react-map-gl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SuperMap iClient for JavaScript",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TauDEM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RichDEM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sits",
+   "aliases": [
+    "sits: Satellite Image Time Series Analysis on Earth Observation Data Cubes"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "sp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "stars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "featureserver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "supercluster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Utilery",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "spl.js",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Google Maps",
+    "b": "Google Map Maker",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Maps",
+    "b": "MapKit",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iGO",
+    "b": "iD editor",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KartaView",
+    "b": "Kart",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Karta GPS",
+    "b": "Kart",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "TomTom AmiGO",
+    "b": "TomTom",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sakay.ph",
+    "b": "sp",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bing Maps",
+    "b": "Azure Maps",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Marble",
+    "b": "FME",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OSRM",
+    "b": "OpenStreetMap",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Earth",
+    "b": "Google Earth Engine",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Mapbox",
+    "b": "Mapbox GL JS",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Mapbox",
+    "b": "Mapbox Studio",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Mapzen",
+    "b": "Mapzen Tangram",
+    "score": 1.19,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OpenSeaMap",
+    "b": "OpenStreetMap",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenSeaMap",
+    "b": "OpenAerialMap",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panoramax",
+    "b": "Panoramio",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Terravision",
+    "b": "terra",
+    "score": 1.38,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iD editor",
+    "b": "FME",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeoServer",
+    "b": "GEOS",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "TerraLib",
+    "b": "Terrafly",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TerraLib",
+    "b": "terra",
+    "score": 1.29,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ArcGIS",
+    "b": "ArcGIS Pro",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ArcGIS",
+    "b": "ArcGIS Server",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ArcGIS",
+    "b": "ArcGIS Earth",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ArcGIS",
+    "b": "ArcGIS Maps SDK for JavaScript",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ArcGIS",
+    "b": "ArcGIS Online",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GeoMedia",
+    "b": "GeoMesa",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SuperMap",
+    "b": "SuperMap iClient for JavaScript",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Terrafly",
+    "b": "terra",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CARTO",
+    "b": "Cartopy",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CARTO",
+    "b": "CartoCSS",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GEOS",
+    "b": "GEOSwift",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JTS Topology Suite",
+    "b": "NTS Net Topology Suite",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Karttapullautin",
+    "b": "Kart",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "S2 Geometry",
+    "b": "Boost Geometry",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TerriaJS",
+    "b": "terra",
+    "score": 1.62,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "terra",
+    "b": "TerraView",
+    "score": 1.26,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "terra",
+    "b": "Terracotta",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "geojson.io",
+    "b": "geojson-vt",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "map-software": [
+   "GIS",
+   "map",
+   "geospatial",
+   "mapping",
+   "navigation"
+  ]
+ }
+}

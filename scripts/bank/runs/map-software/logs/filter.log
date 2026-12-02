@@ -1,0 +1,68 @@
+--- gemini via claude:claude-sonnet-5-5 call, 7s, exit 0, prompt 7991 chars, stdout 722 chars
+{"files": {"scripts/bank/mined/map-software/batch-00.a-candidates.json": {"map-software": [{"name": "osm2pgsql", "aliases": ["2pgsql"], "judge": "race", "src": true}, {"name": "osm2pgrouting", "aliases": ["2pgrouting"], "judge": "heisenbug", "src": true}, {"name": "OSMCoastline", "aliases": ["osmcoastline"], "judge": "heisenbug", "src": true}, {"name": "osmctools", "aliases": ["ctools"], "judge": "heisenbug", "src": true}, {"name": "Osmium", "aliases": ["osmium-tool", "Osmium Tool"], "judge": "race", "src": true}, {"name": "Osmosis", "aliases": ["osmosis"], "judge": "race", "src": true}], "womm_candidates": ["osm2pgsql", "Osmosis", "Osmium"], "bitflip_candidates": ["osm2pgrouting", "OSMCoastline", "osmctools"]}}}
+stderr: usage: 5647 in, 916 out
+--- haiku call, 7s, exit 0, prompt 10352 chars, stdout 594 chars
+{"map-software": [{"name": "osm2pgsql", "aliases": [], "judge": "race", "src": true}, {"name": "osm2pgrouting", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "osmcoastline", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "osmctools", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "Osmium", "aliases": ["osmium-tool", "Libosmium"], "judge": "race", "src": true}, {"name": "Osmosis", "aliases": [], "judge": "race", "src": true}], "womm_candidates": ["osm2pgsql", "Osmosis", "Osmium"], "bitflip_candidates": ["osmcoastline", "osm2pgrouting", "osmctools"]}
+stderr: usage: 5625 in, 902 out
+--- haiku call, 43s, exit 0, prompt 30252 chars, stdout 9775 chars
+ses":["CARIS"],"judge":"heisenbug","src":true},{"name":"Xplanet","aliases":[],"judge":"heisenbug","src":true},{"name":"LandSerf","aliases":[],"judge":"heisenbug","src":true},{"name":"SPRING","aliases":[],"judge":"heisenbug","src":true},{"name":"DIVA-GIS","aliases":[],"judge":"heisenbug","src":true},{"name":"Visual Nature Studio","aliases":[],"judge":"heisenbug","src":true},{"name":"OpenWebGlobe","aliases":[],"judge":"heisenbug","src":true},{"name":"EarthBrowser","aliases":[],"judge":"heisenbug","src":true},{"name":"Terrafly","aliases":[],"judge":"heisenbug","src":true},{"name":"Terravision","aliases":[],"judge":"heisenbug","src":true},{"name":"Biosphere3D","aliases":[],"judge":"heisenbug","src":true},{"name":"Geohash","aliases":[],"judge":"race","src":true},{"name":"gpsd","aliases":["Gpsd"],"judge":"race","src":true},{"name":"PeakFinder","aliases":[],"judge":"heisenbug","src":true},{"name":"Earth Point","aliases":[],"judge":"heisenbug","src":true},{"name":"TopoZone","aliases":[],"judge":"heisenbug","src":true},{"name":"TopoFusion","aliases":[],"judge":"heisenbug","src":true},{"name":"Mapopolis","aliases":[],"judge":"heisenbug","src":true},{"name":"Xerox PARC Map Viewer","aliases":[],"judge":"heisenbug","src":true},{"name":"MapDotNet","aliases":[],"judge":"heisenbug","src":true},{"name":"SuperMap","aliases":[],"judge":"race","src":true}],"womm_candidates":["Mapnik","OsmAnd","uDig"],"bitflip_candidates":["Map Overlay and Statistical System","Xerox PARC Map Viewer","Mapopolis"]}
+stderr: usage: 15200 in, 7680 out
+--- gemini via claude:claude-sonnet-5-5 call, 48s, exit 0, prompt 7991 chars, stdout 11675 chars
+ame":"Dragon","aliases":["Dragon (remote sensing)"],"judge":"heisenbug","src":true},
+{"name":"RemoteView","aliases":[],"judge":"heisenbug","src":true},
+{"name":"VMDS","aliases":[],"judge":"heisenbug","src":true},
+{"name":"EarthBrowser","aliases":[],"judge":"heisenbug","src":true},
+{"name":"OpenWebGlobe","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Terrafly","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Biosphere3D","aliases":[],"judge":"heisenbug","src":true},
+{"name":"3D World Atlas","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Earth Point","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Geohash","aliases":[],"judge":"race","src":true},
+{"name":"Open Location Code","aliases":["Plus Codes"],"judge":"race","src":true},
+{"name":"Mapcode","aliases":["Denso mapcode"],"judge":"heisenbug","src":true},
+{"name":"gpsd","aliases":["Gpsd"],"judge":"race","src":true},
+{"name":"Navizon","aliases":[],"judge":"heisenbug","src":true},
+{"name":"TopoFusion","aliases":[],"judge":"heisenbug","src":true},
+{"name":"MacChoro","aliases":[],"judge":"heisenbug","src":true},
+{"name":"MapDotNet","aliases":[],"judge":"heisenbug","src":true},
+{"name":"2GIS","aliases":[],"judge":"race","src":true},
+{"name":"PROJ","aliases":[],"judge":"race","src":true},
+{"name":"Natural Earth","aliases":[],"judge":"race","src":true}
+],
+"womm_candidates":["Mapnik","GRASS GIS","MapQuest"],
+"bitflip_candidates":["Map Overlay and Statistical System","Flitsmeister","Xerox PARC Map Viewer"]}}}
+stderr: usage: 15222 in, 8982 out
+--- haiku call, 47s, exit 0, prompt 25765 chars, stdout 10228 chars
+ue},{"name":"CARTO","aliases":["Carto"],"judge":"leak","src":true},{"name":"CartoCSS","aliases":[],"judge":"heisenbug","src":true},{"name":"Natural Earth","aliases":[],"judge":"race","src":true},{"name":"OpenAerialMap","aliases":[],"judge":"heisenbug","src":true},{"name":"libpostal","aliases":[],"judge":"race","src":true},{"name":"geopy","aliases":[],"judge":"race","src":true},{"name":"pg_tileserv","aliases":[],"judge":"heisenbug","src":true},{"name":"pg_featureserv","aliases":[],"judge":"heisenbug","src":true},{"name":"rayshader","aliases":[],"judge":"heisenbug","src":true},{"name":"react-map-gl","aliases":[],"judge":"race","src":true},{"name":"osgearth","aliases":[],"judge":"heisenbug","src":true},{"name":"WhirlyGlobe/Maply","aliases":[],"judge":"heisenbug","src":true},{"name":"MapTalks.js","aliases":[],"judge":"heisenbug","src":true},{"name":"SuperMap iClient for JavaScript","aliases":[],"judge":"heisenbug","src":true},{"name":"GIS Cloud","aliases":[],"judge":"heisenbug","src":true},{"name":"Nutiteq Maps SDK","aliases":[],"judge":"heisenbug","src":true},{"name":"Mapchete","aliases":[],"judge":"heisenbug","src":true},{"name":"TauDEM","aliases":[],"judge":"heisenbug","src":true},{"name":"RichDEM","aliases":[],"judge":"heisenbug","src":true},{"name":"H2GIS","aliases":[],"judge":"heisenbug","src":true},{"name":"GeoGig","aliases":[],"judge":"heisenbug","src":true}],"womm_candidates":["GRASS GIS","MapInfo","Mapnik"],"bitflip_candidates":["Tile38","A/B Street","Karttapullautin"]}
+stderr: usage: 14986 in, 8138 out
+--- haiku call, 14s, exit 0, prompt 11392 chars, stdout 1485 chars
+{"map-software":[{"name":"Tippecanoe","aliases":["tippecanoe"],"judge":"race","src":true},{"name":"uDig","aliases":[],"judge":"heisenbug","src":true},{"name":"Valhalla","aliases":["valhalla"],"judge":"race","src":true},{"name":"TiTiler","aliases":["titiler"],"judge":"heisenbug","src":true},{"name":"tmap","aliases":[],"judge":"heisenbug","src":true},{"name":"WhiteboxTools","aliases":["whitebox","whiteboxR"],"judge":"race","src":true},{"name":"terra","aliases":[],"judge":"race","src":true},{"name":"Fiona","aliases":["fiona"],"judge":"race","src":true},{"name":"geojson.io","aliases":["geojsonio-cli"],"judge":"race","src":true},{"name":"Mapshaper","aliases":["mapshaper"],"judge":"race","src":true},{"name":"Turf.js","aliases":["turf","turf_dart","turf-swift"],"judge":"leak","src":true},{"name":"geojson-vt","aliases":[],"judge":"heisenbug","src":true},{"name":"Koop","aliases":["koop"],"judge":"heisenbug","src":true},{"name":"uMap","aliases":["umap"],"judge":"race","src":true},{"name":"t-rex","aliases":[],"judge":"heisenbug","src":true},{"name":"Utilery","aliases":["utilery"],"judge":"heisenbug","src":true},{"name":"what3words","aliases":[],"judge":"leak","src":true},{"name":"Natural Earth","aliases":["natural earth"],"judge":"leak","src":true},{"name":"spl.js","aliases":[],"judge":"heisenbug","src":true},{"name":"spatstat","aliases":[],"judge":"heisenbug","src":true}],"womm_candidates":["Tippecanoe","uDig","what3words"],"bitflip_candidates":["Koop","spl.js","t-rex"]}
+stderr: usage: 6322 in, 1922 out
+--- gemini via claude:claude-sonnet-5-5 call, 20s, exit 0, prompt 7991 chars, stdout 1973 chars
+, "judge": "race", "src": true}, {"name": "tmap", "aliases": ["tmaptools"], "judge": "heisenbug", "src": true}, {"name": "tippecanoe", "aliases": [], "judge": "race", "src": true}, {"name": "titiler", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "t-rex", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "uDig", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "valhalla", "aliases": [], "judge": "race", "src": true}, {"name": "what3words", "aliases": [], "judge": "leak", "src": true}, {"name": "whitebox", "aliases": ["WhiteboxTools", "whiteboxR"], "judge": "heisenbug", "src": true}, {"name": "koop", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "featureserver", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "fiona", "aliases": [], "judge": "race", "src": true}, {"name": "geojson.io", "aliases": ["geojsonio-cli"], "judge": "race", "src": true}, {"name": "geojson-vt", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "mapshaper", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "supercluster", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "umap", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "natural earth", "aliases": [], "judge": "race", "src": true}, {"name": "turf", "aliases": ["Turf.js", "turf-swift", "turf_dart"], "judge": "race", "src": true}], "womm_candidates": ["tippecanoe", "valhalla", "what3words"], "bitflip_candidates": ["t-rex", "supercluster", "uDig"]}}}
+stderr: usage: 6344 in, 2980 out
+--- gemini via claude:claude-sonnet-5-5 call, 59s, exit 0, prompt 7991 chars, stdout 12925 chars
+src":true},
+{"name":"flutter_map","aliases":[],"judge":"heisenbug","src":true},
+{"name":"iTowns","aliases":[],"judge":"heisenbug","src":true},
+{"name":"leafmap","aliases":[],"judge":"heisenbug","src":true},
+{"name":"geemap","aliases":[],"judge":"heisenbug","src":true},
+{"name":"OSMnx","aliases":["osmnx"],"judge":"race","src":true},
+{"name":"Potree","aliases":["potree"],"judge":"heisenbug","src":true},
+{"name":"geojson-vt","aliases":[],"judge":"heisenbug","src":true},
+{"name":"lonboard","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Overpass Turbo","aliases":["overpass-turbo"],"judge":"race","src":true},
+{"name":"pygeoapi","aliases":[],"judge":"heisenbug","src":true},
+{"name":"libpostal","aliases":[],"judge":"heisenbug","src":true},
+{"name":"openrouteservice","aliases":["openrouteservice-js","openrouteservice-py","openrouteservice-r"],"judge":"heisenbug","src":true},
+{"name":"osgEarth","aliases":["osgearth"],"judge":"heisenbug","src":true},
+{"name":"eCognition","aliases":[],"judge":"heisenbug","src":true},
+{"name":"DB2 Spatial Extender","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Magrit","aliases":[],"judge":"heisenbug","src":true},
+{"name":"cuSpatial","aliases":[],"judge":"heisenbug","src":true},
+{"name":"depthmapX","aliases":[],"judge":"heisenbug","src":true},
+{"name":"RoutingKit","aliases":[],"judge":"heisenbug","src":true}
+],
+"womm_candidates":["PostGIS","Mapnik","OpenLayers"],
+"bitflip_candidates":["Karttapullautin","MicroImages TNTgis","Smallworld"]}}}
+stderr: usage: 15008 in, 10853 out

@@ -1,0 +1,647 @@
+[
+ {
+  "name": "CSS",
+  "aliases": [
+   "Content Scramble System",
+   "DVD CSS"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "common"
+ },
+ {
+  "name": "AACS",
+  "aliases": [
+   "Advanced Access Content System"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "common"
+ },
+ {
+  "name": "BD+",
+  "aliases": [
+   "BD plus",
+   "BDplus"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "common"
+ },
+ {
+  "name": "SecuROM",
+  "aliases": [
+   "Secu ROM",
+   "Sony DADC SecuROM"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "common"
+ },
+ {
+  "name": "SafeDisc",
+  "aliases": [
+   "Safe Disc",
+   "Macrovision SafeDisc"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "common"
+ },
+ {
+  "name": "Macrovision",
+  "aliases": [
+   "Macrovision copy protection",
+   "Rovi Copy Protection",
+   "APS"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "common"
+ },
+ {
+  "name": "StarForce",
+  "aliases": [
+   "Star Force"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "common"
+ },
+ {
+  "name": "LaserLok",
+  "aliases": [
+   "Laser Lok"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "mid"
+ },
+ {
+  "name": "CPRM",
+  "aliases": [
+   "Content Protection for Recordable Media"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "mid"
+ },
+ {
+  "name": "CPPM",
+  "aliases": [
+   "Content Protection for Prerecorded Media"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "deep"
+ },
+ {
+  "name": "Cactus Data Shield",
+  "aliases": [
+   "CDS-200",
+   "CDS-300",
+   "CDS"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "deep"
+ },
+ {
+  "name": "Key2Audio",
+  "aliases": [
+   "Key 2 Audio"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "deep"
+ },
+ {
+  "name": "ProtectDisc",
+  "aliases": [
+   "Protect Disc",
+   "ProtectDisc VOB"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "deep"
+ },
+ {
+  "name": "Extended Copy Protection",
+  "aliases": [
+   "XCP",
+   "Sony XCP"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "deep"
+ },
+ {
+  "name": "MediaMax CD-3",
+  "aliases": [
+   "MediaMax",
+   "SunnComm MediaMax"
+  ],
+  "sub_kind": "Optical disc and video encryption",
+  "depth": "deep"
+ },
+ {
+  "name": "Widevine",
+  "aliases": [
+   "Google Widevine"
+  ],
+  "sub_kind": "Broadcast, cable and streaming DRM",
+  "depth": "common"
+ },
+ {
+  "name": "HDCP",
+  "aliases": [
+   "High-bandwidth Digital Content Protection"
+  ],
+  "sub_kind": "Broadcast, cable and streaming DRM",
+  "depth": "common"
+ },
+ {
+  "name": "PlayReady",
+  "aliases": [
+   "Microsoft PlayReady"
+  ],
+  "sub_kind": "Broadcast, cable and streaming DRM",
+  "depth": "common"
+ },
+ {
+  "name": "FairPlay Streaming",
+  "aliases": [
+   "FPS",
+   "Apple FairPlay Streaming"
+  ],
+  "sub_kind": "Broadcast, cable and streaming DRM",
+  "depth": "mid"
+ },
+ {
+  "name": "VideoGuard",
+  "aliases": [
+   "NDS VideoGuard",
+   "Video Guard"
+  ],
+  "sub_kind": "Broadcast, cable and streaming DRM",
+  "depth": "mid"
+ },
+ {
+  "name": "Nagravision",
+  "aliases": [
+   "Nagra",
+   "Nagra Vision"
+  ],
+  "sub_kind": "Broadcast, cable and streaming DRM",
+  "depth": "mid"
+ },
+ {
+  "name": "Irdeto",
+  "aliases": [
+   "Irdeto Conditional Access"
+  ],
+  "sub_kind": "Broadcast, cable and streaming DRM",
+  "depth": "mid"
+ },
+ {
+  "name": "DTCP",
+  "aliases": [
+   "Digital Transmission Content Protection",
+   "DTCP-IP"
+  ],
+  "sub_kind": "Broadcast, cable and streaming DRM",
+  "depth": "mid"
+ },
+ {
+  "name": "Marlin",
+  "aliases": [
+   "Marlin DRM",
+   "Marlin Broadband"
+  ],
+  "sub_kind": "Broadcast, cable and streaming DRM",
+  "depth": "deep"
+ },
+ {
+  "name": "OMA DRM",
+  "aliases": [
+   "Open Mobile Alliance DRM"
+  ],
+  "sub_kind": "Broadcast, cable and streaming DRM",
+  "depth": "deep"
+ },
+ {
+  "name": "Verimatrix",
+  "aliases": [
+   "Verimatrix VCAS",
+   "VCAS"
+  ],
+  "sub_kind": "Broadcast, cable and streaming DRM",
+  "depth": "deep"
+ },
+ {
+  "name": "Conax",
+  "aliases": [
+   "Conax Conditional Access"
+  ],
+  "sub_kind": "Broadcast, cable and streaming DRM",
+  "depth": "deep"
+ },
+ {
+  "name": "Viaccess",
+  "aliases": [
+   "Viaccess-Orca",
+   "Viaccess PRM"
+  ],
+  "sub_kind": "Broadcast, cable and streaming DRM",
+  "depth": "deep"
+ },
+ {
+  "name": "DVB-CPCM",
+  "aliases": [
+   "DVB Content Protection and Copy Management",
+   "CPCM"
+  ],
+  "sub_kind": "Broadcast, cable and streaming DRM",
+  "depth": "deep"
+ },
+ {
+  "name": "FairPlay",
+  "aliases": [
+   "Apple FairPlay",
+   "iTunes DRM",
+   "Fair Play"
+  ],
+  "sub_kind": "Audio and music DRM",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Media DRM",
+  "aliases": [
+   "WMDRM",
+   "WM DRM",
+   "Windows Media Rights Manager"
+  ],
+  "sub_kind": "Audio and music DRM",
+  "depth": "common"
+ },
+ {
+  "name": "SCMS",
+  "aliases": [
+   "Serial Copy Management System"
+  ],
+  "sub_kind": "Audio and music DRM",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenMG",
+  "aliases": [
+   "Open MG",
+   "Sony OpenMG"
+  ],
+  "sub_kind": "Audio and music DRM",
+  "depth": "mid"
+ },
+ {
+  "name": "SDMI",
+  "aliases": [
+   "Secure Digital Music Initiative"
+  ],
+  "sub_kind": "Audio and music DRM",
+  "depth": "deep"
+ },
+ {
+  "name": "ATRAC DRM",
+  "aliases": [
+   "Sony ATRAC DRM",
+   "ATRAC3 SonicStage"
+  ],
+  "sub_kind": "Audio and music DRM",
+  "depth": "deep"
+ },
+ {
+  "name": "Adobe Adept",
+  "aliases": [
+   "ADEPT",
+   "Adobe Content Server DRM"
+  ],
+  "sub_kind": "E-book and document DRM",
+  "depth": "mid"
+ },
+ {
+  "name": "Adobe Digital Editions",
+  "aliases": [
+   "ADE",
+   "Digital Editions"
+  ],
+  "sub_kind": "E-book and document DRM",
+  "depth": "mid"
+ },
+ {
+  "name": "Mobipocket DRM",
+  "aliases": [
+   "Mobi DRM",
+   "Amazon Kindle DRM",
+   "Kindle DRM"
+  ],
+  "sub_kind": "E-book and document DRM",
+  "depth": "mid"
+ },
+ {
+  "name": "Microsoft Reader DRM",
+  "aliases": [
+   "MS Reader DRM",
+   "Microsoft Reader"
+  ],
+  "sub_kind": "E-book and document DRM",
+  "depth": "deep"
+ },
+ {
+  "name": "LCP",
+  "aliases": [
+   "Readium LCP",
+   "Licensed Content Protection"
+  ],
+  "sub_kind": "E-book and document DRM",
+  "depth": "deep"
+ },
+ {
+  "name": "Amazon KFX DRM",
+  "aliases": [
+   "KFX",
+   "KF8 DRM"
+  ],
+  "sub_kind": "E-book and document DRM",
+  "depth": "deep"
+ },
+ {
+  "name": "Denuvo",
+  "aliases": [
+   "Denuvo Anti-Tamper",
+   "Denuvo Anti-Cheat"
+  ],
+  "sub_kind": "Software licensing and anti-piracy",
+  "depth": "common"
+ },
+ {
+  "name": "Microsoft Product Activation",
+  "aliases": [
+   "Windows Product Activation",
+   "WPA",
+   "Windows Activation"
+  ],
+  "sub_kind": "Software licensing and anti-piracy",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Genuine Advantage",
+  "aliases": [
+   "WGA",
+   "Windows Genuine Advantage Notifications"
+  ],
+  "sub_kind": "Software licensing and anti-piracy",
+  "depth": "common"
+ },
+ {
+  "name": "Steam CEG",
+  "aliases": [
+   "Custom Executable Generation",
+   "Steam DRM",
+   "Steamworks DRM"
+  ],
+  "sub_kind": "Software licensing and anti-piracy",
+  "depth": "mid"
+ },
+ {
+  "name": "VMProtect",
+  "aliases": [
+   "VMProtect Software",
+   "VM Protect"
+  ],
+  "sub_kind": "Software licensing and anti-piracy",
+  "depth": "mid"
+ },
+ {
+  "name": "Themida",
+  "aliases": [
+   "WinLicense",
+   "Oreans Themida"
+  ],
+  "sub_kind": "Software licensing and anti-piracy",
+  "depth": "mid"
+ },
+ {
+  "name": "FlexNet Publisher",
+  "aliases": [
+   "FlexNet",
+   "FlexLM",
+   "FLEXlm",
+   "Flexible License Manager"
+  ],
+  "sub_kind": "Software licensing and anti-piracy",
+  "depth": "mid"
+ },
+ {
+  "name": "Arxan",
+  "aliases": [
+   "Arxan GuardIT",
+   "GuardIT"
+  ],
+  "sub_kind": "Software licensing and anti-piracy",
+  "depth": "deep"
+ },
+ {
+  "name": "Armadillo",
+  "aliases": [
+   "Software Passport",
+   "Silicon Realms Armadillo"
+  ],
+  "sub_kind": "Software licensing and anti-piracy",
+  "depth": "deep"
+ },
+ {
+  "name": "ASProtect",
+  "aliases": [
+   "AS Protect"
+  ],
+  "sub_kind": "Software licensing and anti-piracy",
+  "depth": "deep"
+ },
+ {
+  "name": "Sentinel LDK",
+  "aliases": [
+   "Sentinel Licensing Development Kit"
+  ],
+  "sub_kind": "Software licensing and anti-piracy",
+  "depth": "deep"
+ },
+ {
+  "name": "Sentinel HASP",
+  "aliases": [
+   "HASP",
+   "Hardware Against Software Piracy",
+   "Sentinel"
+  ],
+  "sub_kind": "Hardware dongles and tokens",
+  "depth": "mid"
+ },
+ {
+  "name": "CodeMeter",
+  "aliases": [
+   "Wibu CodeMeter",
+   "Wibu-Systems CodeMeter"
+  ],
+  "sub_kind": "Hardware dongles and tokens",
+  "depth": "mid"
+ },
+ {
+  "name": "Rockey",
+  "aliases": [
+   "Feitian Rockey",
+   "ROCKEY dongle"
+  ],
+  "sub_kind": "Hardware dongles and tokens",
+  "depth": "deep"
+ },
+ {
+  "name": "Hardlock",
+  "aliases": [
+   "Aladdin Hardlock",
+   "Hardlock dongle"
+  ],
+  "sub_kind": "Hardware dongles and tokens",
+  "depth": "deep"
+ },
+ {
+  "name": "Sentinel SuperPro",
+  "aliases": [
+   "SuperPro",
+   "Rainbow Sentinel"
+  ],
+  "sub_kind": "Hardware dongles and tokens",
+  "depth": "deep"
+ },
+ {
+  "name": "Lenslok",
+  "aliases": [
+   "Lens Lok"
+  ],
+  "sub_kind": "Floppy-era and legacy disk protection",
+  "depth": "mid"
+ },
+ {
+  "name": "Rob Northen Copylock",
+  "aliases": [
+   "Copylock",
+   "Rob Northen Computing Copylock"
+  ],
+  "sub_kind": "Floppy-era and legacy disk protection",
+  "depth": "mid"
+ },
+ {
+  "name": "V-Max!",
+  "aliases": [
+   "V-Max",
+   "VMAX"
+  ],
+  "sub_kind": "Floppy-era and legacy disk protection",
+  "depth": "deep"
+ },
+ {
+  "name": "Vorpal",
+  "aliases": [
+   "Epyx Vorpal"
+  ],
+  "sub_kind": "Floppy-era and legacy disk protection",
+  "depth": "deep"
+ },
+ {
+  "name": "Spiradisc",
+  "aliases": [
+   "Spiradisc protection"
+  ],
+  "sub_kind": "Floppy-era and legacy disk protection",
+  "depth": "deep"
+ },
+ {
+  "name": "Speedlock",
+  "aliases": [
+   "Speed Lock"
+  ],
+  "sub_kind": "Floppy-era and legacy disk protection",
+  "depth": "deep"
+ },
+ {
+  "name": "Dungeon Master copy protection",
+  "aliases": [
+   "Copy-lock"
+  ],
+  "sub_kind": "Floppy-era and legacy disk protection",
+  "depth": "deep"
+ },
+ {
+  "name": "10NES",
+  "aliases": [
+   "Nintendo 10NES",
+   "NES lockout chip",
+   "Nintendo lockout chip"
+  ],
+  "sub_kind": "Console and platform lockout",
+  "depth": "mid"
+ },
+ {
+  "name": "Xbox security chain",
+  "aliases": [
+   "Xbox chain of trust",
+   "Xbox boot security"
+  ],
+  "sub_kind": "Console and platform lockout",
+  "depth": "deep"
+ },
+ {
+  "name": "Wobble groove",
+  "aliases": [
+   "PlayStation wobble groove",
+   "PS1 wobble"
+  ],
+  "sub_kind": "Console and platform lockout",
+  "depth": "deep"
+ },
+ {
+  "name": "Region lock",
+  "aliases": [
+   "Regional lockout",
+   "DVD region code",
+   "Region coding"
+  ],
+  "sub_kind": "Console and platform lockout",
+  "depth": "mid"
+ },
+ {
+  "name": "Trademark Security System",
+  "aliases": [
+   "TMSS",
+   "Sega TMSS"
+  ],
+  "sub_kind": "Console and platform lockout",
+  "depth": "deep"
+ },
+ {
+  "name": "Cinavia",
+  "aliases": [
+   "Verance Cinavia"
+  ],
+  "sub_kind": "Watermark and traceability systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Digimarc",
+  "aliases": [
+   "Digimarc watermark"
+  ],
+  "sub_kind": "Watermark and traceability systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Civolution",
+  "aliases": [
+   "Civolution watermark",
+   "Kantar Media watermark"
+  ],
+  "sub_kind": "Watermark and traceability systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Nielsen Audio Watermarking",
+  "aliases": [
+   "Nielsen watermark"
+  ],
+  "sub_kind": "Watermark and traceability systems",
+  "depth": "deep"
+ }
+]

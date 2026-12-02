@@ -1,0 +1,191 @@
+{
+ "wiki": [
+  {
+   "name": "CustomerVision BizWiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed wiki software"
+  },
+  {
+   "name": "Huijiwiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese wiki farm"
+  },
+  {
+   "name": "Wikidata",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Wikimedia project"
+  },
+  {
+   "name": "Wikisource",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Wikimedia project"
+  },
+  {
+   "name": "Wikibooks",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Wikimedia project"
+  },
+  {
+   "name": "Logseq",
+   "aliases": [],
+   "judge": "race",
+   "why": "Wiki-model knowledge base"
+  },
+  {
+   "name": "Miraheze",
+   "aliases": [],
+   "judge": "race",
+   "why": "Wiki farm"
+  },
+  {
+   "name": "Wikidot",
+   "aliases": [],
+   "judge": "race",
+   "why": "Wiki farm"
+  },
+  {
+   "name": "GitBook",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Hosted docs wiki tool"
+  },
+  {
+   "name": "Everything2",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named collaborative wiki-like site"
+  },
+  {
+   "name": "Sogou Baike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Encyclopedia, wiki-ness unsure"
+  },
+  {
+   "name": "Baike.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Encyclopedia, wiki-ness unsure"
+  },
+  {
+   "name": "Sensei's Library",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Famous Go wiki"
+  },
+  {
+   "name": "WikiCalc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wiki spreadsheet software"
+  },
+  {
+   "name": "Elium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed wiki software"
+  },
+  {
+   "name": "Mindquarry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed wiki software"
+  },
+  {
+   "name": "Traction TeamPage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Team collaboration, wiki-ness unsure"
+  },
+  {
+   "name": "Scholarpedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wiki-based peer-reviewed encyclopedia"
+  },
+  {
+   "name": "Klexikon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named wiki site"
+  },
+  {
+   "name": "Ganfyd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named medical wiki"
+  },
+  {
+   "name": "Appropedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named sustainability wiki"
+  },
+  {
+   "name": "Liquipedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named esports wiki"
+  },
+  {
+   "name": "Translatewiki.net",
+   "aliases": [
+    "translatewiki"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Translation platform on MediaWiki"
+  },
+  {
+   "name": "Lostpedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Single-show fan wiki"
+  },
+  {
+   "name": "Veropedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named wiki site"
+  },
+  {
+   "name": "Deletionpedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named wiki site"
+  },
+  {
+   "name": "Proteopedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named protein wiki"
+  },
+  {
+   "name": "WikiEducator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named education wiki"
+  },
+  {
+   "name": "Ruwiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Wikipedia fork wiki"
+  },
+  {
+   "name": "Hitchwiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named hitchhiking wiki"
+  }
+ ]
+}

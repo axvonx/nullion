@@ -1,0 +1,1242 @@
+{
+ "character-encoding": [
+  {
+   "name": "ASCII",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ASCII (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "UTF-8",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "UTF-8 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "UTF-16",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "UTF-16 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "UTF-32",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "UTF-32 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "UTF-7",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UTF-7 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "UTF-EBCDIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UTF-EBCDIC (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "CESU-8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CESU-8 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Unicode",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Cherokee (Unicode block) (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Universal Coded Character Set",
+   "aliases": [
+    "UCS"
+   ],
+   "judge": "leak",
+   "evidence": "Universal Coded Character Set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ATASCII",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ATASCII (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "PETSCII",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PETSCII (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ANSEL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ANSEL (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ARIB STD B24 character set",
+   "aliases": [
+    "ARIB STD-B24"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ARIB STD B24 character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ABICOMP character set",
+   "aliases": [
+    "ABICOMP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ABICOMP character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ASMO 449",
+   "aliases": [
+    "ASMO-449"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ASMO 449 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ArmSCII",
+   "aliases": [
+    "ArmSCII-8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ArmSCII (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Amstrad CP/M Plus character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amstrad CP/M Plus character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Amstrad CPC character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amstrad CPC character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Apple II character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple II character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Atari ST character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atari ST character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Binary-coded decimal",
+   "aliases": [
+    "BCD (character encoding)",
+    "BCDIC"
+   ],
+   "judge": "race",
+   "evidence": "BCD (character encoding) (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Baudot code",
+   "aliases": [
+    "Baudot",
+    "Murray code",
+    "ITA2"
+   ],
+   "judge": "race",
+   "evidence": "Baudot code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "CCIR 476",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CCIR 476 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Bitstream International Character Set",
+   "aliases": [
+    "BICS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bitstream International Character Set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "BraSCII",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BraSCII (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "CDC display code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CDC display code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "CS Indic character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CS Indic character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "CSX Indic character set",
+   "aliases": [
+    "CSX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CSX Indic character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "CSX+ Indic character set",
+   "aliases": [
+    "CSX+"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CSX Indic character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "CWI-2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CWI-2 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Chinese Character Code for Information Interchange",
+   "aliases": [
+    "CCCII"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chinese Character Code for Information Interchange (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Chinese telegraph code",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chinese telegraph code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1020",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1020 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1021",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1021 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1023",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1023 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1040",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1040 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1043",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1043 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1046",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1046 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1101",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1101 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1102",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1102 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1103",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1103 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1104",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1104 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1105",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1105 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1106",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1106 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1107",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1107 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1115",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1115 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1127",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1127 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1287",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1287 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 1288",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 1288 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 904",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 904 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 932 (IBM)",
+   "aliases": [
+    "IBM-932"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Code page 932 (IBM) (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Windows-31J",
+   "aliases": [
+    "Code page 932 (Microsoft Windows)",
+    "CP932"
+   ],
+   "judge": "race",
+   "evidence": "Code page 932 (Microsoft Windows) (Wikipedia Category:Encodings of Japanese (article titles))"
+  },
+  {
+   "name": "Code page 942",
+   "aliases": [
+    "IBM-942"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Code page 942 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 949 (IBM)",
+   "aliases": [
+    "IBM-949"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Code page 949 (IBM) (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code page 951",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code page 951 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Compucolor II character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compucolor II character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Cork encoding",
+   "aliases": [
+    "T1 encoding"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cork encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "DEC Hebrew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DEC Hebrew (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "DEC RADIX 50",
+   "aliases": [
+    "Radix-50"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DEC RADIX 50 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "DEC Special Graphics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DEC Special Graphics (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "DEC Technical Character Set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DEC Technical Character Set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "DIN 66003",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DIN 66003 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "DIN 66303",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DIN 66303 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "DKOI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DKOI (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ELOT 927",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ELOT 927 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "EBU Latin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EBU Latin (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Extended ASCII",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Extended ASCII (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Extended Unix Code",
+   "aliases": [
+    "EUC"
+   ],
+   "judge": "leak",
+   "evidence": "Extended Unix Code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Fieldata",
+   "aliases": [
+    "FIELDATA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fieldata (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "FOCAL character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FOCAL character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "GB 2312",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GB 2312 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "GEM character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GEM character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "GOST 10859",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GOST 10859 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "GSM 03.38",
+   "aliases": [
+    "GSM 7-bit"
+   ],
+   "judge": "race",
+   "evidence": "GSM 03.38 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "HP Roman",
+   "aliases": [
+    "HP Roman-8",
+    "Roman-8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HP Roman (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "INIS character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INIS character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "INIS-8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INIS-8 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ISO 2033",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISO 2033 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ISO 5426",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISO 5426 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ISO 5427",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISO 5427 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ISO 5428",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISO 5428 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ISO-IR-111",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISO-IR-111 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ISO-IR-153",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISO-IR-153 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ISO-IR-169",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISO-IR-169 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ISO-IR-68",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISO-IR-68 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ISO/IEC 10367",
+   "aliases": [
+    "ISO 10367"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISO/IEC 10367 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ISO 2022",
+   "aliases": [
+    "ISO/IEC 2022"
+   ],
+   "judge": "race",
+   "evidence": "ISO/IEC 2022 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ISO 646",
+   "aliases": [
+    "ISO/IEC 646"
+   ],
+   "judge": "leak",
+   "evidence": "ISO/IEC 646 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ISO 8859",
+   "aliases": [
+    "ISO/IEC 8859"
+   ],
+   "judge": "npe",
+   "evidence": "ISO/IEC 8859 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ISO 8859-1",
+   "aliases": [
+    "ISO/IEC 8859-1",
+    "Latin-1"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ISO/IEC 8859-1 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ITU T.61",
+   "aliases": [
+    "T.61"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ITU T.61 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ISO 6937",
+   "aliases": [
+    "T.51/ISO/IEC 6937",
+    "T.51"
+   ],
+   "judge": "heisenbug",
+   "evidence": "T.51/ISO/IEC 6937 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Indian Script Code for Information Interchange",
+   "aliases": [
+    "ISCII"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Indian Script Code for Information Interchange (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "JIS X 0201",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JIS X 0201 (Wikipedia Category:Encodings of Japanese (article titles))"
+  },
+  {
+   "name": "JIS X 0208",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JIS X 0208 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "JIS X 0211",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JIS X 0211 (Wikipedia Category:Encodings of Japanese (article titles))"
+  },
+  {
+   "name": "JIS X 0212",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JIS X 0212 (Wikipedia Category:Encodings of Japanese (article titles))"
+  },
+  {
+   "name": "JIS X 0213",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JIS X 0213 (Wikipedia Category:Encodings of Japanese (article titles))"
+  },
+  {
+   "name": "JIS encoding",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JIS encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Shift JIS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Shift JIS (Wikipedia Category:Encodings of Japanese (article titles))"
+  },
+  {
+   "name": "KOI-7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KOI-7 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "KOI-8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KOI-8 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "KOI8-B",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KOI8-B (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "KOI8-F",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KOI8-F (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "KOI8-O",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KOI8-O (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "KOI8-R",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "KOI8-R (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "KOI8-RU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KOI8-RU (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "KOI8-T",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KOI8-T (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "KOI8-U",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KOI8-U (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "LST 1564",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LST 1564 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "LST 1590-4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LST 1590-4 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "LY1 encoding",
+   "aliases": [
+    "LY1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LY1 encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "OT1 encoding",
+   "aliases": [
+    "OT1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OT1 encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "OML encoding",
+   "aliases": [
+    "OML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OML encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "OMS encoding",
+   "aliases": [
+    "OMS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OMS encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Lotus International Character Set",
+   "aliases": [
+    "LICS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lotus International Character Set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Lotus Multi-Byte Character Set",
+   "aliases": [
+    "LMBCS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lotus Multi-Byte Character Set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "MARC-8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MARC-8 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "MIK (character set)",
+   "aliases": [
+    "MIK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MIK (character set) (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "MSX character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSX character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Roman",
+   "aliases": [
+    "MacRoman"
+   ],
+   "judge": "leak",
+   "evidence": "Mac OS Roman (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Armenian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Armenian (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Barents Cyrillic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Barents Cyrillic (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Celtic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Celtic (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Central European encoding",
+   "aliases": [
+    "Mac OS Central European"
+   ],
+   "judge": "race",
+   "evidence": "Mac OS Central European encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Croatian encoding",
+   "aliases": [
+    "Mac OS Croatian"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Croatian encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Cyrillic encoding",
+   "aliases": [
+    "Mac OS Cyrillic"
+   ],
+   "judge": "race",
+   "evidence": "Mac OS Cyrillic encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Gaelic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Gaelic (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Georgian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Georgian (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Greek encoding",
+   "aliases": [
+    "Mac OS Greek"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Greek encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Gujarati",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Gujarati (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Gurmukhi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Gurmukhi (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Hebrew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Hebrew (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Icelandic encoding",
+   "aliases": [
+    "Mac OS Icelandic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Icelandic encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Inuit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Inuit (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Maltese/Esperanto encoding",
+   "aliases": [
+    "Mac OS Maltese/Esperanto"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Maltese/Esperanto encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Ogham",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Ogham (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Romanian encoding",
+   "aliases": [
+    "Mac OS Romanian"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Romanian encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Sámi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Sámi (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Turkic Cyrillic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Turkic Cyrillic (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Turkish encoding",
+   "aliases": [
+    "Mac OS Turkish"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Turkish encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mac OS Ukrainian encoding",
+   "aliases": [
+    "Mac OS Ukrainian"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mac OS Ukrainian encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "MacArabic encoding",
+   "aliases": [
+    "MacArabic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MacArabic encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Macintosh Font X encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Macintosh Font X encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Macintosh Latin encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Macintosh Latin encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Mojikyō",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mojikyō (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "MouseText",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MouseText (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Multinational Character Set",
+   "aliases": [
+    "DEC Multinational",
+    "DEC MCS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multinational Character Set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "National Replacement Character Set",
+   "aliases": [
+    "NRCS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "National Replacement Character Set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "NeXT character set",
+   "aliases": [
+    "NeXTSTEP encoding"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NeXT character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Perso-Arabic Script Code for Information Interchange",
+   "aliases": [
+    "PASCII"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Perso-Arabic Script Code for Information Interchange (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "PostScript Latin 1 Encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PostScript Latin 1 Encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "PostScript Standard Encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PostScript Standard Encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "RISC OS character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RISC OS character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "SI 960",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SI 960 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Sharp MZ character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sharp MZ character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Sinclair QL character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sinclair QL character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Six-bit character code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Six-bit character code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Stanford Extended ASCII",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stanford Extended ASCII (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Stanford/ITS character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stanford/ITS character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "TRON (encoding)",
+   "aliases": [
+    "TRON code"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TRON (encoding) (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "TRS-80 character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TRS-80 character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Tamil All Character Encoding",
+   "aliases": [
+    "TACE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tamil All Character Encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Tamil Script Code for Information Interchange",
+   "aliases": [
+    "TSCII"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tamil Script Code for Information Interchange (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Teletext character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Teletext character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "VISCII",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VISCII (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "VNI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VNI (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "VSCII",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSCII (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "VT100 encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VT100 encoding (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Videotex character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Videotex character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Vietnamese Quoted-Readable",
+   "aliases": [
+    "VIQR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vietnamese Quoted-Readable (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Xerox Character Code Standard",
+   "aliases": [
+    "XCCS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xerox Character Code Standard (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "YUSCII",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "YUSCII (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ZX Spectrum character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZX Spectrum character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ZX80 character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZX80 character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ZX81 character set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZX81 character set (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Morse code",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "American Morse code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "American Morse code",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "American Morse code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Wabun code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wabun code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Russian Morse code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Russian Morse code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Varicode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Varicode (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Base64",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Base64 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Quoted-Printable",
+   "aliases": [
+    "quoted-printable encoding"
+   ],
+   "judge": "leak",
+   "evidence": "3  quoted-printable encoding (src/cpython (head nouns: encoding, charset, character set, code page, codepage))"
+  },
+  {
+   "name": "Ascii85",
+   "aliases": [
+    "Base85"
+   ],
+   "judge": "race",
+   "evidence": "2  ascii85 encoding (src/cpython (head nouns: encoding, charset, character set, code page, codepage))"
+  }
+ ],
+ "womm_candidates": [
+  "Baudot code",
+  "UTF-EBCDIC",
+  "PETSCII"
+ ],
+ "bitflip_candidates": [
+  "Fieldata",
+  "MouseText",
+  "Varicode"
+ ]
+}

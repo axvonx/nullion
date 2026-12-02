@@ -1,0 +1,260 @@
+{
+ "map-software": [
+  {
+   "name": "GeoExt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "OpenLayers/ExtJS web map toolkit"
+  },
+  {
+   "name": "GeoViews",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "HoloViz geographic visualization library"
+  },
+  {
+   "name": "Geo Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rust geospatial processing platform"
+  },
+  {
+   "name": "Gisgraphy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Geocoding and geolocation web service"
+  },
+  {
+   "name": "JSTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "JavaScript port of JTS"
+  },
+  {
+   "name": "Kart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Geospatial data version control"
+  },
+  {
+   "name": "LuciadRIA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hexagon web geospatial client"
+  },
+  {
+   "name": "LuciadLightspeed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hexagon Java geospatial SDK"
+  },
+  {
+   "name": "LuciadFusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hexagon geodata server"
+  },
+  {
+   "name": "MovingPandas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Trajectory analysis geodata library"
+  },
+  {
+   "name": "OSMExpress",
+   "aliases": [
+    "osmx"
+   ],
+   "judge": "heisenbug",
+   "why": "OSM data storage tool"
+  },
+  {
+   "name": "WebODM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Drone imagery mapping platform"
+  },
+  {
+   "name": "Overture Maps",
+   "aliases": [
+    "Overture Maps open data"
+   ],
+   "judge": "race",
+   "why": "Open map data project"
+  },
+  {
+   "name": "Proj4js",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "JavaScript PROJ port"
+  },
+  {
+   "name": "TerraLib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GIS library from INPE"
+  },
+  {
+   "name": "TerraView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GIS app built on TerraLib"
+  },
+  {
+   "name": "Terracotta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Raster tile server"
+  },
+  {
+   "name": "flutter_map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Flutter map client library"
+  },
+  {
+   "name": "geojson-vt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GeoJSON vector tile slicer"
+  },
+  {
+   "name": "lonboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Python geospatial visualization library"
+  },
+  {
+   "name": "pygeoapi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Python OGC API server"
+  },
+  {
+   "name": "openrouteservice",
+   "aliases": [
+    "openrouteservice-js",
+    "openrouteservice-py",
+    "openrouteservice-r"
+   ],
+   "judge": "heisenbug",
+   "why": "Routing engine and clients"
+  },
+  {
+   "name": "eCognition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Remote sensing image analysis software"
+  },
+  {
+   "name": "DB2 Spatial Extender",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IBM DB2 spatial extension"
+  },
+  {
+   "name": "Magrit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Thematic mapping web app"
+  },
+  {
+   "name": "cuSpatial",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GPU geospatial library"
+  },
+  {
+   "name": "RoutingKit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Road routing library"
+  },
+  {
+   "name": "TorchGeo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Geospatial deep learning library"
+  },
+  {
+   "name": "A/B Street",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Traffic simulation, not clearly GIS"
+  },
+  {
+   "name": "CartoCSS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Styling language, not program"
+  },
+  {
+   "name": "geopy",
+   "aliases": [],
+   "judge": "race",
+   "why": "Python geocoding library"
+  },
+  {
+   "name": "rayshader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "R 3D map rendering package"
+  },
+  {
+   "name": "react-map-gl",
+   "aliases": [],
+   "judge": "race",
+   "why": "React wrapper for map libraries"
+  },
+  {
+   "name": "SuperMap iClient for JavaScript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SuperMap web mapping client"
+  },
+  {
+   "name": "TauDEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Terrain analysis toolkit"
+  },
+  {
+   "name": "RichDEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Terrain analysis library"
+  },
+  {
+   "name": "sits",
+   "aliases": [
+    "sits: Satellite Image Time Series Analysis on Earth Observation Data Cubes"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "R package, generic name"
+  },
+  {
+   "name": "sp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "R spatial classes package, generic"
+  },
+  {
+   "name": "stars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "R spatiotemporal arrays package, generic"
+  },
+  {
+   "name": "featureserver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ambiguous service versus project"
+  }
+ ]
+}

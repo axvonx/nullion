@@ -1,0 +1,124 @@
+[
+ {
+  "name": "Robertson graph",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "pancyclic graph",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "mesh network",
+  "aliases": [
+   "mesh",
+   "mesh topology",
+   "2D mesh"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Johnson graph",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Bull graph",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Schläfli graph",
+  "aliases": [
+   "Schlafli graph"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "toroidal graph",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Turán graph",
+  "aliases": [
+   "Turan graph"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Barnette–Bosák–Lederberg graph",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "asteroidal triple-free graph",
+  "aliases": [
+   "AT-free graph"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "arborescence",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "king's graph",
+  "aliases": [
+   "king graph"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "hypertree",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "hypercube graph",
+  "aliases": [
+   "hypercube",
+   "Qn",
+   "n-cube",
+   "cube graph",
+   "hypercube network",
+   "n-cube network",
+   "binary hypercube"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Laman graph",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "forest",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Poussin graph",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Chang graphs",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "cograph",
+  "aliases": [
+   "complement-reducible graph"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "circular-arc graph",
+  "aliases": [],
+  "tier": "Memory leak"
+ }
+]

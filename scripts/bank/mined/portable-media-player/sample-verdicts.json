@@ -1,0 +1,102 @@
+{
+ "RCA Lyra": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia-listed RCA Lyra line of portable MP3/media players; obscure, race fits."
+ },
+ "PonoPlayer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Pono hi-res player product, in Wikipedia PMP category; race plausible."
+ },
+ "Philips GoGear": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Philips player line, in Wikipedia categories; race plausible."
+ },
+ "Sony Signature Series": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope spec as hi-res audio player line; heisenbug is a bit deep but spec lists it at heisenbug-ish level (Pioneer XDP)."
+ },
+ "HiBy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope spec names HiBy as a DAP line and rates it race."
+ },
+ "Astell&Kern": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope spec example, leak tier per spec."
+ },
+ "Mpio": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia-listed Mpio DAP brand/line; obscure, heisenbug fine."
+ },
+ "TrekStor Vibez": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia-listed player line; obscure, heisenbug fine."
+ },
+ "Dell Digital Jukebox": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia-listed Dell DJ player line; obscure."
+ },
+ "iPod Nano": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Duplicate of 'iPod nano' sub-line in spec differing only by case; no separate entry, but 'iPod nano' itself is valid so this is an inflection/case variant."
+ },
+ "Olympus m:robe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia-listed Olympus player line; obscure."
+ },
+ "MP3 player": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Generic kind name, off-by-one per spec examples."
+ },
+ "Samsung Galaxy Player": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Android media player line designed as PMP (iPod touch analog), in Wikipedia categories; race fits."
+ },
+ "iPodLinux": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example firmware, heisenbug per spec."
+ },
+ "iPod": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Spec rates iPod off-by-one; nearly everyone names it first, not npe."
+ },
+ "Zune": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example, off-by-one per spec."
+ },
+ "iPod Classic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sold as its own iPod line (Classic); npe plausible."
+ },
+ "Yoto": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Yoto is a children's audio-card player, a stationary-ish speaker box not a pocketable player in the main sense; weak fit, doubtful."
+ },
+ "iPod Shuffle": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists iPod shuffle as sub-line at npe."
+ },
+ "Creative MuVo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec leak example, Wikipedia-listed."
+ }
+}

@@ -1,0 +1,116 @@
+# Head-recall probe: programming-contest (Name a programming contest or online judge (not a national or regional olympiad))
+
+Head (18 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 61% playable, bar 75%. All depths: 29 of 95 real probe answers are playable (31%); 49 only in the Inbox; 17 new ones added to the Inbox; 2 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- code-golf and puzzle contests: Code Golf Stack Exchange, Anarchy Golf, The Weekly Challenge, Everybody Codes, Code Golf (codegolf.com), Underhanded Solidity Contest
+- company-run contests: Kick Start, Imagine Cup, Yandex Algorithm, Russian Code Cup, Code Jam to I/O for Women, TCS CodeVita, CodeTON
+- international olympiads: EGOI
+- judging systems: DOMjudge, CMS, ejudge, Mooshak, Codeforces Polygon, BOCA Online Contest Administrator, Sphere Engine, SIO2, HUSTOJ, Judge0, QDUOJ, Judgels, Hydro OJ
+- marathon and heuristic contests: AtCoder Heuristic Contest, Netflix Prize, Topcoder Marathon Match, Battlecode, Google AI Challenge, SIGMOD Programming Contest, DrivenData
+- online judges: Kattis, Timus, DMOJ, e-olymp, CSES Problem Set, POJ, Luogu, Aizu Online Judge, HDU Online Judge, ZOJ, LightOJ, Library Checker, LibreOJ, ICPC Live Archive, Virtual Judge, CodeAbbey, Baekjoon Online Judge, Toph, UOJ, CS Academy, Caribbean Online Judge
+- practice and interview platforms: Exercism, Codility, CodeSignal, Coderbyte, CheckiO, GeeksforGeeks Practice, Edabit
+- university contests: Bubble Cup, Challenge24, Deadline24, ICPC World Finals, Universal Cup, Petrozavodsk Training Camp
+
+## Inbox only (rejected in play until promoted)
+- EGOI
+- Bubble Cup
+- Challenge24
+- Deadline24
+- Kick Start
+- Imagine Cup
+- Yandex Algorithm
+- Russian Code Cup
+- Kattis
+- Timus
+- DMOJ
+- e-olymp
+- CSES Problem Set
+- POJ
+- Luogu
+- Aizu Online Judge
+- HDU Online Judge
+- ZOJ
+- LightOJ
+- Library Checker
+- LibreOJ
+- ICPC Live Archive
+- Virtual Judge
+- CodeAbbey
+- Exercism
+- Codility
+- CodeSignal
+- Coderbyte
+- CheckiO
+- GeeksforGeeks Practice
+- AtCoder Heuristic Contest
+- Netflix Prize
+- Topcoder Marathon Match
+- Battlecode
+- Google AI Challenge
+- Code Golf Stack Exchange
+- Anarchy Golf
+- The Weekly Challenge
+- Everybody Codes
+- DOMjudge
+- CMS
+- ejudge
+- Mooshak
+- Codeforces Polygon
+- BOCA Online Contest Administrator
+- Sphere Engine
+- SIO2
+- HUSTOJ
+- Judge0
+
+## Judged
+- ICPC World Finals (×1): **to the Inbox** as ICPC World Finals (npe): The international final of the ICPC, explicitly listed in the scope as ICPC and its World Finals.
+- Universal Cup (×1): **to the Inbox** as Universal Cup (race): An international, ongoing team programming contest series, run as a successor to the Petrozavodsk camps.
+- Petrozavodsk Training Camp (×1): **to the Inbox** as Petrozavodsk Training Camp (race): An international programming training camp with contests, well known among ICPC teams.
+- Code Jam to I/O for Women (×1): **to the Inbox** as Code Jam to I/O for Women (heisenbug): A Google-run Code Jam spinoff contest series for women, held 2014-2017.
+- TCS CodeVita (×1): **to the Inbox** as TCS CodeVita (heisenbug): TCS's worldwide programming contest, with participation from many countries.
+- CodeTON (×1): **to the Inbox** as CodeTON (heisenbug): A Codeforces round series sponsored by TON, open to all participants worldwide.
+- Baekjoon Online Judge (×1): **to the Inbox** as Baekjoon Online Judge (race): A large online judge, with Korean origins and a global user base.
+- Toph (×1): **to the Inbox** as Toph (heisenbug): A Bangladeshi online judge and contest platform open worldwide.
+- UOJ (×1): **to the Inbox** as UOJ (heisenbug): Universal Online Judge, a Chinese online judge, and the system behind many OJ sites.
+- CS Academy (×1): **to the Inbox** as CS Academy (heisenbug): A Romanian-founded online judge and contest platform with international rounds.
+- Caribbean Online Judge (×1): **to the Inbox** as Caribbean Online Judge (heisenbug): A Cuban-run online judge with problems from many contests.
+- Edabit (×1): not an answer: A coding challenge and learning site; not clearly a judge or contest, so uncertain.
+- SIGMOD Programming Contest (×1): **to the Inbox** as SIGMOD Programming Contest (heisenbug): An annual international programming contest tied to the ACM SIGMOD conference, scored automatically.
+- DrivenData (×1): **to the Inbox** as DrivenData (heisenbug): A data science competition platform similar to Kaggle, which the scope includes.
+- Code Golf (codegolf.com) (×1): not an answer: Unsure whether this site is a verifiable, distinct instance.
+- Underhanded Solidity Contest (×1): **to the Inbox** as Underhanded Solidity Contest (heisenbug): A real contest for writing deceptive smart contracts, analogous to the Underhanded C Contest.
+- QDUOJ (×1): **to the Inbox** as QDUOJ (heisenbug): An open-source online judge system (QingdaoU OJ) that hosts contests.
+- Judgels (×1): **to the Inbox** as Judgels (heisenbug): An open-source programming contest system built for Indonesia's olympiad training.
+- Hydro OJ (×1): **to the Inbox** as Hydro OJ (heisenbug): An open-source online judge system that hosts contests.
+
+## Covered
+- IOI
+- ICPC
+- IEEEXtreme
+- Google Code Jam
+- Meta Hacker Cup
+- TCO
+- Google Hash Code
+- Topcoder SRM
+- Codeforces
+- LeetCode
+- AtCoder
+- SPOJ
+- UVa Online Judge
+- HackerRank
+- CodeChef
+- Codewars
+- HackerEarth
+- TopCoder
+- Project Euler
+- CodinGame
+- Kaggle
+- ICFP Programming Contest
+- Halite
+- Russian AI Cup
+- Advent of Code
+- IOCCC
+- Underhanded C Contest
+- Obfuscated Perl Contest
+- PC^2

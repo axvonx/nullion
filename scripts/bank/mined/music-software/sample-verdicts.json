@@ -1,0 +1,102 @@
+{
+ "Ardour": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Open-source DAW, Wikipedia DAW category; scope lists it as leak tier."
+ },
+ "csound-expression": {
+  "member": false,
+  "why": "A Haskell library binding for Csound, not a distinct program; alias of Csound-related tooling.",
+  "tier_ok": false
+ },
+ "ZynAddSubFX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Software synth named in scope In list; race tier plausible."
+ },
+ "Acid Pro": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sony/Magix DAW in Wikipedia DAW category; known to many users, leak tier is plausible."
+ },
+ "OpenMPT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tracker named in scope sub-kinds; race tier matches."
+ },
+ "Liquid Rhythm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Software drum pattern sequencer/composition tool with a Wikipedia article; obscure."
+ },
+ "MusicPrinter Plus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scorewriter with Wikipedia article; notation software, obscure."
+ },
+ "OpenMusic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IRCAM visual programming environment for computer-assisted composition; Wikipedia article; specialist-only."
+ },
+ "Igor Engraver": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scorewriter with Wikipedia article; obscure notation software."
+ },
+ "SuperCollider": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named in scope as a synthesis/live-coding language; scope examples put it at race, heisenbug is too deep."
+ },
+ "Deckadance": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Image-Line/Gold-Sound DJ performance software in Electronic music software category; DJ performance counts as perform."
+ },
+ "Soundtrap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Browser DAW named in scope sub-kinds; race tier plausible."
+ },
+ "Integra Live": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Free music software for live performance/composition; Wikipedia article; obscure."
+ },
+ "SoundTracker": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Unix tracker with Wikipedia article; leak tier plausible."
+ },
+ "Mixcraft": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Acoustica DAW in Wikipedia DAW category; race tier plausible."
+ },
+ "KRISTAL Audio Engine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Free DAW with Wikipedia article; obscure."
+ },
+ "Digital Performer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MOTU DAW in Wikipedia DAW category; race tier plausible."
+ },
+ "Animoog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Moog iOS software synth, a product in its own right; race tier plausible."
+ },
+ "Csound": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sound language named in scope; hCsound is a Haskell binding alias. Scope examples put it at leak, race is close enough."
+ },
+ "Spire": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Reveal Sound Spire is a standalone software synth with Wikipedia article; obscure to general players."
+ }
+}

@@ -1,0 +1,30 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py named-graph /Users/axvon/nullion/scripts/bank/mined/named-graph/final.json /Users/axvon/nullion/scripts/bank/mined/named-graph/agreed /Users/axvon/nullion/scripts/bank/mined/named-graph/resolved  [0s, exit 0]
+note: binary tree: batches disagree (npe vs off-by-one); keeping the shallower
+note: trie: batches disagree (npe vs leak); keeping the shallower
+note: control flow graph: batches disagree (npe vs leak); keeping the shallower
+note: friendship graph: batches disagree (race vs heisenbug); keeping the shallower
+note: Erdős–Rényi model: batches disagree (leak vs npe); keeping the shallower
+note: red-black tree: batches disagree (leak vs npe); keeping the shallower
+note: scale-free network: batches disagree (npe vs leak); keeping the shallower
+note: small-world network: batches disagree (npe vs leak); keeping the shallower
+note: Merkle tree: batches disagree (leak vs npe); keeping the shallower
+note: expression tree: batches disagree (leak vs npe); keeping the shallower
+note: interval tree: batches disagree (race vs leak); keeping the shallower
+named-graph: 310 new candidates -> /Users/axvon/nullion/scripts/bank/mined/named-graph/final.json; 0 aliases added to bank/data-graphics-algorithms/named-graph.md
+
+--- haiku call, 6s, exit 0, prompt 4519 chars, stdout 1011 chars
+{"0":"different","1":"different","2":"different","3":"different","4":"different","5":"different","6":"different","7":"different","8":"different","9":"different","10":"different","11":"different","12":"different","13":"different","14":"different","15":"different","16":"different","17":"different","18":"different","19":"different","20":"different","21":"different","22":"different","23":"different","24":"different","25":"different","26":"different","27":"different","28":"different","29":"different","30":"different","31":"different","32":"different","33":"different","34":"different","35":"different","36":"different","37":"different","38":"different","39":"different","40":"different","41":"different","42":"different","43":"different","44":"different","45":"different","46":"different","47":"different","48":"different","49":"different","50":"different","51":"different","52":"different","53":"different","54":"different","55":"different","56":"different","57":"different","58":"different","59":"different"}
+stderr: usage: 3275 in, 662 out
+--- haiku call, 1s, exit 0, prompt 1015 chars, stdout 178 chars
+{"0":"different","1":"different","2":"different","3":"different","4":"different","5":"different","6":"different","7":"different","8":"different","9":"different","10":"different"}
+stderr: usage: 1712 in, 60 out
+--- haiku call, 8s, exit 0, prompt 14395 chars, stdout 1193 chars
+{"bitflip":{"name":"Wiener–Araya graph","why":"A real 42-vertex planar hypohamiltonian graph from a 2009 paper, listed on Wikipedia, and almost no player would think of it."},"womm":[{"name":"Zachary's karate club","kind":"insider","why":"Network scientists tease each other about it: it is the dataset every community-detection paper uses, and the 'Zachary Karate Club Club' gives a prize to the first paper at each conference that doesn't use it."}],"womm_none":"","contenders":{"bitflip":[{"name":"Kittell graph","why":"A real small planar graph with 23 vertices from the Wikipedia lists, but it is very obscure and little known."},{"name":"Sousselier graph","why":"A real hypohamiltonian graph with 16 vertices, tied to a puzzle in a Sousselier-Pósa problem, and almost no one would type it."},{"name":"Krackhardt kite graph","why":"A real 10-vertex graph used in social network centrality examples and shipped in NetworkX, but it is obscure outside network science."}],"womm":[{"name":"Petersen graph","kind":"insider","why":"Graph theorists joke that it is the counterexample to everything, but most tech-literate players would type it sincerely, so it likely fails the second test."}]}}
+stderr: usage: 7411 in, 977 out
+--- sonnet call, 9s, exit 0, prompt 3649 chars, stdout 565 chars
+{"verdicts": [{"name": "Zachary's karate club", "keep": true, "why": "Strongest case against: it is a standard textbook dataset that network-science people cite sincerely, but an ordinary tech-literate player would reach for Petersen or Königsberg instead, so it is not a sincere answer for them; its reputation as the over-used toy network of community-detection papers, with the Zachary Karate Club Club in-joke (the prize goes to the first speaker at a conference to use it, not the first to avoid it), is something the field teases itself about, so it held."}]}
+stderr: usage: 2601 in, 954 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/named-graph/final.json /Users/axvon/nullion-corpora  [3s, exit 0]
+named-graph: filled 310 answers
+then: npm run bank:index && npm test
+

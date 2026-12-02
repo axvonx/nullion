@@ -1,0 +1,166 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: VR, AR, virtual reality, augmented reality, headset, mixed reality.
+
+## xr-headset
+
+52 candidates; 25 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Bigscreen Beyond ⚠ counts said off-by-one | 68 | 320 | 22520 | 1.00 | race | judge (override) | race | — |
+| Virtuality ⚠ counts said off-by-one | 390 | 20860 | 12743 | 1.00 | race | judge (override) | race | — |
+| HoloLens | 0 | 104 | 148 | 0.80 | npe | counts | off-by-one | — |
+| Pico | 2 | 8 | 109 | 0.72 | npe | counts | leak | — |
+| Meta Quest | 0 | 23 | 113 | 0.65 | npe | counts | off-by-one | — |
+| Google Cardboard ⚠ counts said leak | 0 | 27 | 28 | 0.56 | off-by-one | judge (override) | off-by-one | — |
+| HTC Vive ⚠ counts said leak | 0 | 12 | 37 | 0.51 | off-by-one | judge (override) | off-by-one | — |
+| IVAS | 0 | 4 | 58 | 0.46 | leak | counts | race | — |
+| Google Glass | 0 | 12 | 18 | 0.46 | leak | counts | npe | — |
+| Oculus Rift ⚠ counts said leak | 0 | 13 | 14 | 0.44 | off-by-one | judge (override) | off-by-one | — |
+| Lynx | 3 | 0 | 14 | 0.42 | leak | counts | race | — |
+| Snap Spectacles | 0 | 6 | 16 | 0.39 | leak | counts | leak | — |
+| Apple Vision Pro | 0 | 2 | 41 | 0.39 | leak | counts | npe | — |
+| Magic Leap | 0 | 4 | 16 | 0.36 | leak | counts | npe | — |
+| Samsung Odyssey | 0 | 1 | 42 | 0.36 | leak | counts | race | — |
+| Samsung Gear VR | 0 | 6 | 1 | 0.22 | leak | judge | leak | — |
+| Google Daydream | 0 | 1 | 4 | 0.19 | race | judge | race | — |
+| Meta smart glasses | 0 | 0 | 6 | 0.16 | leak | judge | leak | — |
+| PlayStation VR | 0 | 1 | 1 | 0.11 | npe | judge | npe | — |
+| Epson Moverio | 0 | 1 | 1 | 0.11 | race | judge | race | — |
+| Meta Company | 0 | 1 | 1 | 0.11 | race | judge | race | — |
+| EyeTap | 0 | 1 | 1 | 0.11 | heisenbug | judge | heisenbug | — |
+| Vuzix | 0 | 1 | 1 | 0.11 | leak | judge | leak | — |
+| Varjo | 0 | 0 | 3 | 0.11 | leak | judge | leak | — |
+| Oculus Go | 0 | 0 | 3 | 0.11 | npe | judge | npe | — |
+| Xreal | 0 | 0 | 2 | 0.09 | leak | judge | leak | — |
+| Vive Focus | 0 | 0 | 2 | 0.09 | race | judge | race | — |
+| Valve Index | 0 | 0 | 1 | 0.06 | npe | judge | npe | — |
+| Samsung Galaxy XR | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| Sensorama | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| AntVR ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Huawei VR Glass ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Steam Frame ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Sega VR ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| VFX1 Headgear ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ivan Sutherland's head-mounted 3D display ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nintendo Labo VR ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Samsung Galaxy Glasses ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Q-Warrior | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| Golden-i ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Project Iris ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| CastAR ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Daqri Smart Helmet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| 3Glasses ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Deepoon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Virtual Boy | 0 | 0 | 0 | 0.00 | womm | pin | race | — |
+| HP Reverb ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Pimax ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| VPL EyePhone ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Skully ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rokid ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Lenovo Mirage ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Oculus Rift (counts said leak, now off-by-one), HTC Vive (counts said leak, now off-by-one), Google Cardboard (counts said leak, now off-by-one), Bigscreen Beyond (counts said off-by-one, now race), Virtuality (counts said off-by-one, now race)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-12-02 23:46 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- Bit Flip / Works on my machine are PRELIMINARY (Q-Warrior; Virtual Boy): the owner confirms or swaps them (reasons and contenders in the report)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 46, pass B kept 50 of 1296 harvested lines |
+| obvious coverage | PASS | 11/11 obvious answers accepted |
+| head recall | PASS | head 27/30 well-known probe answers playable (90%, bar 75% for claude-sonnet-5-5); all depths 39/62 (63%); 10 Inbox-only, 13 added to the Inbox; misses: RealWear, Meta Orion, Lenovo ThinkReality, Even Realities, Zeiss VR One, Merge VR, Sony Glasstron, Half Dome, Trimble XR, EagleEye, Fove, StarVR ... (design/recall/xr-headset-probe.md) |
+| link coverage | PASS | 35/51 answers have an article (35 found now) (69%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 19/20 with acceptable tier |
+| answer count | PASS | 51 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | no existing category shares 10% of its answers |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 3 | 3 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 6 | 6 |
+| Memory leak | 16 | 16 |
+| Race condition | 14 | 14 |
+| Heisenbug | 10 | 10 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 42.
+
+Source gaps (report only, adopting a source is the owner's call): 23 listed answers the bank lacks; 14 proposed sources exist (design/source-audit/xr-headset.md).
+
+### Preliminary picks (confirm or swap)
+
+- **Bit Flip: Q-Warrior**: BAE Systems' helmet-mounted AR display for soldiers is real and documented, but almost nobody outside defense-tech circles would think to type it.
+- **Works on my machine: Virtual Boy** (joke): Players type Nintendo's red-monochrome 1995 flop, known for headaches and a tabletop stand, as the category's famous in-joke 'worst headset ever' answer.
+
+Contenders:
+
+- Bit Flip: Golden-i: Kopin's hands-free enterprise headset computer is real and verifiable, but known to very few players.
+- Bit Flip: AntVR: A short-lived crowdfunded-era VR headset that almost no one would recall, though it is thinly documented.
+- Bit Flip: Sega VR: Sega's announced 1993 headset was never released and is a retro-gaming curiosity, but some players know it.
+- Works on my machine: Ivan Sutherland's head-mounted 3D display: Showing-off players cite the 1960s Sword of Damocles as the first HMD, but it is often given sincerely as textbook trivia, and its popular name is not in the candidate list.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## xr-headset
+_Name a VR or AR headset_
+
+Works on my machine:
+- [ ] Virtual Boy
+- [ ] Google Glass
+- [ ] Ivan Sutherland's head-mounted 3D display
+- [ ] Sword of Damocles
+- [ ] other: 
+
+Bit Flip:
+- [ ] VFX1 Headgear
+- [ ] Sega VR
+- [ ] Golden-i
+- [ ] VPL EyePhone
+- [ ] Sensorama
+- [ ] Q-Warrior
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 1 |
+| harvest | done | 10 |
+| filter | done | 33 |
+| compare | done | 0 |
+| escalate | done | 8 |
+| merge | done | 17 |
+| aliases | done | 8 |
+| recall | done | 70 |
+| links | done | 0 |
+| precision | done | 9 |
+| search | done | 0 |
+| report | running |  |

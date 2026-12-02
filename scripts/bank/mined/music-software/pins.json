@@ -1,0 +1,26 @@
+{
+ "bitflip": {
+  "name": "Hierarchical Music Specification Language",
+  "why": "A real 1990s research language (HMSL) from Mills College for experimental composition, which almost no player would ever type."
+ },
+ "womm": [],
+ "womm_none": "The music-software answers that feel clever (SuperCollider, Csound, ChucK, Pure Data, Renoise) are well known to tech-literate players, who would type them sincerely, and the truly obscure ones carry no famous in-joke reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "SoundDroid",
+    "why": "Lucasfilm's 1980s digital audio workstation is real and well documented, but almost nobody remembers it."
+   },
+   {
+    "name": "DIN Is Noise",
+    "why": "A quirky open-source Linux synth whose name is a recursive joke, and few players would ever think of it."
+   },
+   {
+    "name": "Euterpea",
+    "why": "A Haskell music library (successor to Haskore) that is real and verifiable but known only to functional programmers."
+   }
+  ],
+  "womm": []
+ },
+ "womm_dropped": []
+}

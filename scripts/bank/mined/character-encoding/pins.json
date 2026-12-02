@@ -1,0 +1,37 @@
+{
+ "bitflip": {
+  "name": "Stanford/ITS character set",
+  "why": "A real but obscure MIT/Stanford hacker-era character set (the ITS and SAIL lineage) with its own control-picture glyphs, which almost nobody would type."
+ },
+ "womm": [],
+ "womm_none": "Every candidate is either a sincere answer for a tech-literate player (EBCDIC, KOI8-R, Punycode, Morse code, Baudot code) or too obscure to signal anything. None has a widely known in-joke or insider reputation as the clever pick.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Varicode",
+    "why": "The variable-length PSK31 ham-radio text code is real and verifiable, but it is a niche term that few players would type."
+   },
+   {
+    "name": "ISO 11548-1",
+    "why": "The standard for 8-dot computer Braille is exotic and verifiable, though it reads more like a standard number than an encoding name."
+   },
+   {
+    "name": "ZX81 character set",
+    "why": "Sinclair's non-ASCII character order is real and quirky, and only retro-computing fans would think of it."
+   }
+  ],
+  "womm": [
+   {
+    "name": "EBCDIC",
+    "kind": "joke",
+    "why": "Programmers love to tease it as IBM's non-contiguous-alphabet oddity, but too many players type it sincerely for it to signal anything."
+   },
+   {
+    "name": "PETSCII",
+    "kind": "insider",
+    "why": "Commodore fans type it to show retro depth, but it is a plain textbook answer for the retro crowd and has no teasing reputation."
+   }
+  ]
+ },
+ "womm_dropped": []
+}

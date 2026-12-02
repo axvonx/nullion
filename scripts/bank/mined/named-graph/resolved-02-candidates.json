@@ -1,0 +1,253 @@
+{
+ "named-graph": [
+  {
+   "name": "McKay–Miller–Širáň graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named vertex-transitive graph family"
+  },
+  {
+   "name": "Frankl–Rödl graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure; family status unclear"
+  },
+  {
+   "name": "Andrásfai graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named circulant graph family"
+  },
+  {
+   "name": "Grassmann graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named distance-regular family"
+  },
+  {
+   "name": "odd graph",
+   "aliases": [],
+   "judge": "race",
+   "why": "Kneser-type named family"
+  },
+  {
+   "name": "Chang graphs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "three named strongly regular graphs"
+  },
+  {
+   "name": "Klein graphs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named regular graphs"
+  },
+  {
+   "name": "Blanuša snarks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named snark pair"
+  },
+  {
+   "name": "Descartes snark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named snark"
+  },
+  {
+   "name": "Szekeres snark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named snark"
+  },
+  {
+   "name": "Watkins snark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named snark"
+  },
+  {
+   "name": "Loupekine snark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named snark"
+  },
+  {
+   "name": "flower snark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named snark family"
+  },
+  {
+   "name": "double-star snark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named snark"
+  },
+  {
+   "name": "110-vertex Iofinova–Ivanov graph",
+   "aliases": [
+    "Iofinova–Ivanov graph"
+   ],
+   "judge": "heisenbug",
+   "why": "named bi-primitive cubic graph"
+  },
+  {
+   "name": "F26A graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named symmetric cubic graph"
+  },
+  {
+   "name": "M22 graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named Mathieu-group graph"
+  },
+  {
+   "name": "26-fullerene graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named fullerene graph"
+  },
+  {
+   "name": "Laves graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named crystal net graph"
+  },
+  {
+   "name": "conference graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named strongly regular family"
+  },
+  {
+   "name": "two-graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "triple system, not clearly graph"
+  },
+  {
+   "name": "commuting graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named group-derived graph"
+  },
+  {
+   "name": "Lévy family of graphs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure family name"
+  },
+  {
+   "name": "medial graph",
+   "aliases": [],
+   "judge": "race",
+   "why": "named derived planar graph"
+  },
+  {
+   "name": "median graph",
+   "aliases": [],
+   "judge": "race",
+   "why": "named graph class"
+  },
+  {
+   "name": "modular graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "partial cube",
+   "aliases": [],
+   "judge": "race",
+   "why": "named hypercube-embeddable class"
+  },
+  {
+   "name": "squaregraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named median graph subclass"
+  },
+  {
+   "name": "simplex graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named derived graph"
+  },
+  {
+   "name": "strongly chordal graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named chordal subclass"
+  },
+  {
+   "name": "dually chordal graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "chordal bipartite graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "convex bipartite graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "distance-hereditary graph",
+   "aliases": [],
+   "judge": "race",
+   "why": "named graph class"
+  },
+  {
+   "name": "cop-win graph",
+   "aliases": [
+    "dismantlable graph"
+   ],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "asteroidal triple-free graph",
+   "aliases": [
+    "AT-free graph"
+   ],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "even-hole-free graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "Meyniel graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named perfect graph subclass"
+  },
+  {
+   "name": "parity graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "well-covered graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  }
+ ]
+}

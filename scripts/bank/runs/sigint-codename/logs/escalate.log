@@ -1,0 +1,3 @@
+--- gemini via claude:claude-sonnet-5-5 call, 7s, exit 0, prompt 4630 chars, stdout 579 chars
+{"files": {"scripts/bank/mined/sigint-codename/resolved-00-candidates.json": {"sigint-codename": [{"name": "ECHELON", "aliases": ["Echelon"], "judge": "npe", "confidence": "low", "why": "Revealed by journalists, not documents"}, {"name": "Perfect Citizen", "aliases": ["PERFECT CITIZEN"], "judge": "race", "confidence": "low", "why": "WSJ 2010, leaked contract documents"}, {"name": "Nitro Zeus", "aliases": ["NITRO ZEUS"], "judge": "race", "confidence": "low", "why": "Source-leaked plan; NSA role unclear"}]}, "scripts/bank/mined/sigint-codename/resolved-00-aliases.json": {}}}
+stderr: usage: 5290 in, 794 out

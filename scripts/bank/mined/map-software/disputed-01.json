@@ -1,0 +1,458 @@
+[
+ {
+  "name": "GeoExt",
+  "a": {
+   "name": "GeoExt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoExt (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GeoViews",
+  "a": {
+   "name": "GeoViews",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoViews (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Geo Engine",
+  "a": {
+   "name": "Geo Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Geo Engine (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Gisgraphy",
+  "a": {
+   "name": "Gisgraphy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gisgraphy (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "JSTS",
+  "a": {
+   "name": "JSTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JSTS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Kart",
+  "a": {
+   "name": "Kart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kart (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LuciadRIA",
+  "a": {
+   "name": "LuciadRIA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LuciadRIA (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LuciadLightspeed",
+  "a": {
+   "name": "LuciadLightspeed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LuciadLightspeed (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LuciadFusion",
+  "a": {
+   "name": "LuciadFusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LuciadFusion (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "MovingPandas",
+  "a": {
+   "name": "MovingPandas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MovingPandas (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "OSMExpress",
+  "a": {
+   "name": "OSMExpress",
+   "aliases": [
+    "osmx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OSMExpress (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WebODM",
+  "a": {
+   "name": "WebODM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebODM (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Overture Maps",
+  "a": {
+   "name": "Overture Maps",
+   "aliases": [
+    "Overture Maps open data"
+   ],
+   "judge": "race",
+   "evidence": "Overture Maps open data (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Proj4js",
+  "a": {
+   "name": "Proj4js",
+   "aliases": [
+    "proj4js"
+   ],
+   "judge": "heisenbug",
+   "evidence": "proj4js (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TerraLib",
+  "a": {
+   "name": "TerraLib",
+   "aliases": [
+    "Terralib"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Terralib (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TerraView",
+  "a": {
+   "name": "TerraView",
+   "aliases": [
+    "Terraview"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Terraview (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Terracotta",
+  "a": {
+   "name": "Terracotta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Terracotta (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "flutter_map",
+  "a": {
+   "name": "flutter_map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "flutter_map (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "geojson-vt",
+  "a": {
+   "name": "geojson-vt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "geojson-vt (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "lonboard",
+  "a": {
+   "name": "lonboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lonboard (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "pygeoapi",
+  "a": {
+   "name": "pygeoapi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pygeoapi (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "openrouteservice",
+  "a": {
+   "name": "openrouteservice",
+   "aliases": [
+    "openrouteservice-js",
+    "openrouteservice-py",
+    "openrouteservice-r"
+   ],
+   "judge": "heisenbug",
+   "evidence": "openrouteservice-js (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "eCognition",
+  "a": {
+   "name": "eCognition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eCognition (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "DB2 Spatial Extender",
+  "a": {
+   "name": "DB2 Spatial Extender",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DB2 Spatial Extender (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Magrit",
+  "a": {
+   "name": "Magrit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magrit (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "cuSpatial",
+  "a": {
+   "name": "cuSpatial",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cuSpatial (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RoutingKit",
+  "a": {
+   "name": "RoutingKit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RoutingKit (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TorchGeo",
+  "a": null,
+  "b": {
+   "name": "TorchGeo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TorchGeo (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "A/B Street",
+  "a": null,
+  "b": {
+   "name": "A/B Street",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "A/B Street (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "CartoCSS",
+  "a": null,
+  "b": {
+   "name": "CartoCSS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CartoCSS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "geopy",
+  "a": null,
+  "b": {
+   "name": "geopy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "geopy (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "rayshader",
+  "a": null,
+  "b": {
+   "name": "rayshader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rayshader (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "react-map-gl",
+  "a": null,
+  "b": {
+   "name": "react-map-gl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "react-map-gl (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SuperMap iClient for JavaScript",
+  "a": null,
+  "b": {
+   "name": "SuperMap iClient for JavaScript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SuperMap iClient for JavaScript (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TauDEM",
+  "a": null,
+  "b": {
+   "name": "TauDEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TauDEM (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RichDEM",
+  "a": null,
+  "b": {
+   "name": "RichDEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RichDEM (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "sits",
+  "a": {
+   "name": "sits",
+   "aliases": [
+    "sits: Satellite Image Time Series Analysis on Earth Observation Data Cubes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sits (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "sp",
+  "a": {
+   "name": "sp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sp (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "stars",
+  "a": {
+   "name": "stars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stars (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "featureserver",
+  "a": {
+   "name": "featureserver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "featureserver (src/awesome-geojson/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ }
+]

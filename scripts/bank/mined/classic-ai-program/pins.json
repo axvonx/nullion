@@ -1,0 +1,43 @@
+{
+ "bitflip": {
+  "name": "DAYDREAMER",
+  "why": "Erik Mueller's 1987 daydreaming and emotion model is real and well documented, but almost nobody would think to type it."
+ },
+ "womm": [
+  {
+   "name": "Mark V. Shaney",
+   "kind": "joke",
+   "why": "The Bell Labs Usenet Markov-chain parody poster, retold by Kernighan and Pike, is a hacker in-joke that players type to show they know net lore.",
+   "sceptic": "Strongest case against: it is obscure (1980s Usenet bot) and a typical tech-literate player wouldn't think of it sincerely, but that same status makes it a deliberate deep cut rather than a plain answer, and its reputation is nameable and widely recognised: the Bell Labs Markov-chain Usenet poster that fooled readers, retold in Kernighan and Pike's 'The Practice of Programming' and Dewdney's Scientific American column, a staple of hacker net lore, so it holds as an insider/joke pick."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Rog-O-Matic",
+    "why": "The 1980s CMU bot that played Rogue better than most humans is a real, verifiable and fun deep cut, but a few Unix veterans might type it."
+   },
+   {
+    "name": "Los Alamos chess",
+    "why": "The 1956 MANIAC program for a 6x6 board was the first chess program on a computer, but chess historians would still know it."
+   },
+   {
+    "name": "CHAOS",
+    "why": "A real chess program from the 1970s-80s computer chess championships that few people outside that scene would think of."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Racter",
+    "kind": "joke",
+    "why": "Famed for the surreal book 'The Policeman's Beard Is Half Constructed', it is a fun pick, but it is not widely known as an in-joke among tech readers."
+   },
+   {
+    "name": "SHRDLU",
+    "kind": "insider",
+    "why": "Winograd's blocks-world dialogue system is a favorite name-drop, but every AI textbook covers it, so it reads as a sincere answer."
+   }
+  ]
+ },
+ "womm_dropped": []
+}

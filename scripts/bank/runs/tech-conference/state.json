@@ -1,0 +1,128 @@
+{
+ "id": "tech-conference",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-12-02T23:10:17+00:00",
+   "seconds": 17,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:10:35+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-12-02T23:10:35+00:00",
+   "seconds": 10,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:10:45+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-12-02T23:10:45+00:00",
+   "seconds": 106,
+   "pipeline": 1,
+   "commit": "ac9d3e8d+dirty",
+   "finished": "2026-12-02T23:12:31+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-12-02T23:12:31+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "ac9d3e8d+dirty",
+   "finished": "2026-12-02T23:12:31+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-12-02T23:12:31+00:00",
+   "seconds": 18,
+   "pipeline": 1,
+   "commit": "ac9d3e8d+dirty",
+   "finished": "2026-12-02T23:12:49+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-12-02T23:12:49+00:00",
+   "seconds": 19,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:13:08+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-02T23:13:08+00:00",
+   "seconds": 139,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:15:27+00:00"
+  },
+  "recall": {
+   "status": "failed",
+   "started": "2026-12-02T23:45:39+00:00",
+   "seconds": 67,
+   "error": "GATE FAILED: head recall: head 24/36 well-known probe answers playable (67%, bar 75% for claude-sonnet-5-5); all depths 84/133 (63%); 45 Inbox-only, 4 added to the Inbox; misses: SIGMOD, VLDB, EuroSys, Hack in the Box, USENIX Security, ACM CCS, NDSS, CanSecWest, ToorCon, REcon, TROOPERS, EuroPython ... (design/recall/tech-conference-probe.md): below 75%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 381, pass B kept 367 of 1035 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "28/28 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "fail",
+   "detail": "head 24/36 well-known probe answers playable (67%, bar 75% for claude-sonnet-5-5); all depths 84/133 (63%); 45 Inbox-only, 4 added to the Inbox; misses: SIGMOD, VLDB, EuroSys, Hack in the Box, USENIX Security, ACM CCS, NDSS, CanSecWest, ToorCon, REcon, TROOPERS, EuroPython ... (design/recall/tech-conference-probe.md): below 75%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/tech-conference.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Gulaschprogrammiernacht; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 1035,
+  "summary": "tech-conference: 1023 mined lines from 13 sources -> 1 batches in scripts/bank/mined/tech-conference"
+ },
+ "filter": [
+  "batch-00.a: 381 kept",
+  "batch-00.b: 367 kept"
+ ],
+ "compare": "tech-conference: 358 agreed, 32 disputed (8%) across 1 batches",
+ "escalate": "32 disputes in 1 calls -> 31 kept (10 low-confidence -> Inbox), 1 dropped",
+ "samename": "292 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Gulaschprogrammiernacht",
+  "womm": []
+ },
+ "merge": "376 tiered answers, 10 in the Inbox",
+ "aliases": "1 categories: 52 entries got aliases, 1 proposals",
+ "obvious_origin": "existing",
+ "obvious": "tech-conference: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "52 listed answers the bank lacks; 19 proposed sources exist (design/source-audit/tech-conference.md)",
+ "recall": {
+  "head_share": 0.667,
+  "head_n": 36,
+  "bar": 0.75,
+  "writer": "claude-sonnet-5-5",
+  "playable": 84,
+  "real": 133,
+  "inbox_only": 45,
+  "added": 4,
+  "not_members": 3,
+  "report": "design/recall/tech-conference-probe.md"
+ }
+}

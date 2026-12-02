@@ -1,0 +1,872 @@
+{
+ "subkinds": [
+  {
+   "name": "DAWs and recording suites",
+   "answers": [
+    {
+     "name": "Ableton Live",
+     "aliases": [
+      "Ableton",
+      "Live"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GarageBand",
+     "aliases": [
+      "Garage Band"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "FL Studio",
+     "aliases": [
+      "Fruity Loops",
+      "FruityLoops",
+      "FL"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Logic Pro",
+     "aliases": [
+      "Logic",
+      "Logic Pro X"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Pro Tools",
+     "aliases": [
+      "ProTools",
+      "Avid Pro Tools"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cubase",
+     "aliases": [
+      "Steinberg Cubase"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Reaper",
+     "aliases": [
+      "REAPER",
+      "Cockos Reaper"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Reason",
+     "aliases": [
+      "Propellerhead Reason",
+      "Reason Studios"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Studio One",
+     "aliases": [
+      "PreSonus Studio One"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bitwig Studio",
+     "aliases": [
+      "Bitwig"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ardour",
+     "aliases": [
+      "Ardour DAW"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Digital Performer",
+     "aliases": [
+      "MOTU Digital Performer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mixcraft",
+     "aliases": [
+      "Acoustica Mixcraft"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Samplitude",
+     "aliases": [
+      "Magix Samplitude"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tracktion Waveform",
+     "aliases": [
+      "Waveform",
+      "Tracktion"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Digital audio workstation software",
+     "why": "DAW list"
+    },
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/applications/audio",
+     "why": "audio packages"
+    }
+   ]
+  },
+  {
+   "name": "Trackers",
+   "answers": [
+    {
+     "name": "ProTracker",
+     "aliases": [
+      "Pro Tracker",
+      "Protracker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FastTracker II",
+     "aliases": [
+      "FastTracker 2",
+      "FT2",
+      "Fasttracker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Impulse Tracker",
+     "aliases": [
+      "IT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Renoise",
+     "aliases": [
+      "Renoise tracker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenMPT",
+     "aliases": [
+      "Open ModPlug Tracker",
+      "ModPlug Tracker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MilkyTracker",
+     "aliases": [
+      "Milky Tracker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Furnace",
+     "aliases": [
+      "Furnace Tracker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FamiTracker",
+     "aliases": [
+      "Famitracker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Scream Tracker",
+     "aliases": [
+      "ScreamTracker",
+      "ST3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SoundTracker",
+     "aliases": [
+      "Ultimate Soundtracker",
+      "Soundtracker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SunVox",
+     "aliases": [
+      "Sunvox"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DefleMask",
+     "aliases": [
+      "Deflemask"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jeskola Buzz",
+     "aliases": [
+      "Buzz"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio trackers",
+     "why": "tracker list"
+    }
+   ]
+  },
+  {
+   "name": "Notation software",
+   "answers": [
+    {
+     "name": "MuseScore",
+     "aliases": [
+      "Muse Score"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sibelius",
+     "aliases": [
+      "Avid Sibelius"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Finale",
+     "aliases": [
+      "MakeMusic Finale"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dorico",
+     "aliases": [
+      "Steinberg Dorico"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LilyPond",
+     "aliases": [
+      "Lilypond"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Noteflight",
+     "aliases": [
+      "Note Flight"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Denemo",
+     "aliases": [
+      "Denemo editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NoteWorthy Composer",
+     "aliases": [
+      "Noteworthy",
+      "NWC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Capella",
+     "aliases": [
+      "capella software"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SCORE",
+     "aliases": [
+      "Leland Smith SCORE"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Scorewriters",
+     "why": "notation software list"
+    }
+   ]
+  },
+  {
+   "name": "Sequencers and MIDI editors",
+   "answers": [
+    {
+     "name": "Cakewalk",
+     "aliases": [
+      "Cakewalk Sonar",
+      "Sonar",
+      "Cakewalk by BandLab"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rosegarden",
+     "aliases": [
+      "Rosegarden MIDI"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hydrogen",
+     "aliases": [
+      "Hydrogen drum machine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LMMS",
+     "aliases": [
+      "Linux MultiMedia Studio"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Seq24",
+     "aliases": [
+      "seq24"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dr.T's KCS",
+     "aliases": [
+      "KCS",
+      "Keyboard Controlled Sequencer",
+      "Dr T's KCS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Notator",
+     "aliases": [
+      "C-Lab Notator",
+      "Notator Logic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MusE",
+     "aliases": [
+      "MusE sequencer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Music sequencers",
+     "why": "sequencer list"
+    }
+   ]
+  },
+  {
+   "name": "Synthesis and sound languages",
+   "answers": [
+    {
+     "name": "Csound",
+     "aliases": [
+      "CSound",
+      "C Sound"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SuperCollider",
+     "aliases": [
+      "Super Collider",
+      "SC3",
+      "scsynth"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pure Data",
+     "aliases": [
+      "Pd",
+      "PureData"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Max/MSP",
+     "aliases": [
+      "Max",
+      "MaxMSP",
+      "Max MSP",
+      "Cycling 74 Max"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ChucK",
+     "aliases": [
+      "Chuck"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Reaktor",
+     "aliases": [
+      "Native Instruments Reaktor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Faust",
+     "aliases": [
+      "FAUST"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MUSIC-N",
+     "aliases": [
+      "Music N",
+      "MUSIC N"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nyquist",
+     "aliases": [
+      "Nyquist language"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kyma",
+     "aliases": [
+      "Symbolic Sound Kyma"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Common Music",
+     "aliases": [
+      "CM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenMusic",
+     "aliases": [
+      "Open Music",
+      "IRCAM OpenMusic"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio programming languages",
+     "why": "audio language list"
+    }
+   ]
+  },
+  {
+   "name": "Live-coding environments",
+   "answers": [
+    {
+     "name": "Sonic Pi",
+     "aliases": [
+      "SonicPi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TidalCycles",
+     "aliases": [
+      "Tidal",
+      "Tidal Cycles"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Strudel",
+     "aliases": [
+      "Strudel REPL",
+      "strudel.cc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Orca",
+     "aliases": [
+      "Orca livecoding",
+      "Orca sequencer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FoxDot",
+     "aliases": [
+      "Fox Dot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gibber",
+     "aliases": [
+      "Gibber live coding"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Extempore",
+     "aliases": [
+      "Extempore language"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Overtone",
+     "aliases": [
+      "Overtone Clojure"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio programming languages",
+     "why": "overlaps live-coding languages"
+    }
+   ]
+  },
+  {
+   "name": "Software instruments and samplers",
+   "answers": [
+    {
+     "name": "Kontakt",
+     "aliases": [
+      "Native Instruments Kontakt"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Serum",
+     "aliases": [
+      "Xfer Serum"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Massive",
+     "aliases": [
+      "Native Instruments Massive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vital",
+     "aliases": [
+      "Vital synth",
+      "Vital Audio"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Omnisphere",
+     "aliases": [
+      "Spectrasonics Omnisphere"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sylenth1",
+     "aliases": [
+      "Sylenth"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ZynAddSubFX",
+     "aliases": [
+      "Zyn",
+      "ZynAddSubFx"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Surge XT",
+     "aliases": [
+      "Surge",
+      "Surge synthesizer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HALion",
+     "aliases": [
+      "Halion",
+      "Steinberg HALion"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Arturia Minimoog V",
+     "aliases": [
+      "Minimoog V",
+      "Mini V"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Software synthesizers",
+     "why": "soft synth list"
+    }
+   ]
+  },
+  {
+   "name": "Audio editors with music creation use",
+   "answers": [
+    {
+     "name": "Audacity",
+     "aliases": [
+      "Audacity audio editor"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Adobe Audition",
+     "aliases": [
+      "Audition",
+      "Cool Edit Pro",
+      "Cool Edit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sound Forge",
+     "aliases": [
+      "SoundForge",
+      "Magix Sound Forge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wavosaur",
+     "aliases": [
+      "Wavosaur editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GoldWave",
+     "aliases": [
+      "Gold Wave"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WaveLab",
+     "aliases": [
+      "Steinberg WaveLab",
+      "Wave Lab"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ocenaudio",
+     "aliases": [
+      "ocenaudio"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/applications/audio",
+     "why": "includes audio editors"
+    }
+   ]
+  },
+  {
+   "name": "Mobile and web music apps",
+   "answers": [
+    {
+     "name": "BandLab",
+     "aliases": [
+      "Band Lab"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Soundtrap",
+     "aliases": [
+      "Sound Trap"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chrome Music Lab",
+     "aliases": [
+      "Music Lab",
+      "Song Maker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Korg Gadget",
+     "aliases": [
+      "Gadget"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BeepBox",
+     "aliases": [
+      "Beepbox"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Endlesss",
+     "aliases": [
+      "Endlesss app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Audiotool",
+     "aliases": [
+      "Audio Tool"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Caustic",
+     "aliases": [
+      "Caustic 3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Koala Sampler",
+     "aliases": [
+      "Koala"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free music software",
+     "why": "free and web tools"
+    }
+   ]
+  },
+  {
+   "name": "Historical and research systems",
+   "answers": [
+    {
+     "name": "MUSIC",
+     "aliases": [
+      "MUSIC I",
+      "Mathews MUSIC",
+      "Music I"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MUSIC V",
+     "aliases": [
+      "Music V"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GROOVE",
+     "aliases": [
+      "GROOVE system",
+      "Groove Bell Labs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Synclavier",
+     "aliases": [
+      "New England Digital Synclavier"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fairlight CMI",
+     "aliases": [
+      "Fairlight",
+      "Computer Musical Instrument"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Music Construction Set",
+     "aliases": [
+      "MCS",
+      "Deluxe Music Construction Set"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Music Mouse",
+     "aliases": [
+      "Laurie Spiegel Music Mouse"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic music software",
+     "why": "includes historical systems"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

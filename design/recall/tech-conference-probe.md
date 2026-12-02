@@ -1,0 +1,155 @@
+# Head-recall probe: tech-conference (Name a tech conference or trade show)
+
+Head (36 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 67% playable, bar 75%. All depths: 84 of 133 real probe answers are playable (63%); 45 only in the Inbox; 4 new ones added to the Inbox; 3 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- academic research conferences: SIGMOD, VLDB, EuroSys
+- community and unconference formats: BarCamp, DevOpsDays, PennApps, Hackaday Supercon, OpenStack Summit, WordCamp, TreeHacks, Major League Hacking, Global Game Jam
+- consumer and industry trade shows: PAX, Embedded World
+- hardware and chip events: OCP Global Summit, Flash Memory Summit, Arm TechCon, RISC-V Summit, Snapdragon Summit, VLSI Symposium, Storage Developer Conference
+- historical events: Hackers Conference, Emerging Technology Conference, AppleFest, DECUS Symposium
+- open-source and developer conferences: EuroPython, RustConf, GopherCon, JSConf, Strange Loop, QCon, DjangoCon, RubyConf, Akademy, BSDCan, EuroBSDCon, SciPy Conference, CppCon
+- security and hacker conferences: Hack in the Box, USENIX Security, ACM CCS, NDSS, CanSecWest, ToorCon, REcon, TROOPERS
+- vendor and platform events: Oracle OpenWorld, Red Hat Summit, Adobe MAX, Google Cloud Next, GitHub Universe, Snowflake Summit
+
+## Inbox only (rejected in play until promoted)
+- SIGMOD
+- VLDB
+- EuroSys
+- Hack in the Box
+- USENIX Security
+- ACM CCS
+- NDSS
+- CanSecWest
+- ToorCon
+- REcon
+- TROOPERS
+- EuroPython
+- RustConf
+- GopherCon
+- JSConf
+- Strange Loop
+- QCon
+- DjangoCon
+- RubyConf
+- Akademy
+- BSDCan
+- EuroBSDCon
+- SciPy Conference
+- Oracle OpenWorld
+- Red Hat Summit
+- Adobe MAX
+- Google Cloud Next
+- GitHub Universe
+- Snowflake Summit
+- PAX
+- Embedded World
+- OCP Global Summit
+- Flash Memory Summit
+- Arm TechCon
+- RISC-V Summit
+- Snapdragon Summit
+- VLSI Symposium
+- BarCamp
+- DevOpsDays
+- PennApps
+- Hackaday Supercon
+- OpenStack Summit
+- WordCamp
+- TreeHacks
+- Hackers Conference
+
+## Judged
+- CppCon (×1): **to the Inbox** as CppCon (leak): Annual flagship C++ developer conference held since 2014.
+- Storage Developer Conference (×1): **to the Inbox** as Storage Developer Conference (heisenbug): SNIA's annual SDC is a recurring named storage developer conference.
+- Major League Hacking (×1): not an answer: MLH is an organization that runs hackathons, not an event series itself.
+- Global Game Jam (×1): not an answer: It is a recurring game-development jam, a competition-style event rather than a conference or trade show.
+- Emerging Technology Conference (×1): not an answer: Name is generic and I can't confirm a specific recurring series by that name.
+- AppleFest (×1): **to the Inbox** as AppleFest (heisenbug): Defunct Mac/Apple II user expo series run by Mac Publishing in the 1980s-90s.
+- DECUS Symposium (×1): **to the Inbox** as DECUS Symposium (heisenbug): Recurring symposium of the Digital Equipment Computer Users Society, now defunct.
+
+## Covered
+- SIGGRAPH
+- NeurIPS
+- ICML
+- CVPR
+- CHI
+- ICSE
+- PLDI
+- SOSP
+- OSDI
+- POPL
+- STOC
+- FOCS
+- NSDI
+- SIGCOMM
+- ISCA
+- ICLR
+- USENIX ATC
+- ASPLOS
+- OOPSLA
+- DEF CON
+- Black Hat
+- RSA Conference
+- Chaos Communication Congress
+- BSides
+- ShmooCon
+- IEEE Symposium on Security and Privacy
+- DerbyCon
+- Hackers on Planet Earth
+- PyCon
+- FOSDEM
+- KubeCon
+- OSCON
+- linux.conf.au
+- Linux Plumbers Conference
+- DebConf
+- GUADEC
+- WWDC
+- Google I/O
+- Microsoft Build
+- AWS re:Invent
+- Nvidia GTC
+- Dreamforce
+- Cisco Live
+- Microsoft Ignite
+- Meta Connect
+- JavaOne
+- VMworld
+- Microsoft PDC
+- CES
+- Computex
+- Mobile World Congress
+- E3
+- Gamescom
+- IFA
+- CeBIT
+- Game Developers Conference
+- Tokyo Game Show
+- Web Summit
+- GITEX
+- ChinaJoy
+- TechCrunch Disrupt
+- Hot Chips
+- Intel Developer Forum
+- Supercomputing
+- ISSCC
+- ISC High Performance
+- IEDM
+- Design Automation Conference
+- Maker Faire
+- Open Source Summit
+- HackMIT
+- Chaos Communication Camp
+- EMF Camp
+- COMDEX
+- West Coast Computer Faire
+- Macworld Expo
+- Interop
+- Fall Joint Computer Conference
+- Spring Joint Computer Conference
+- National Computer Conference
+- LinuxWorld Expo
+- Web 2.0 Summit
+- DEMO Conference
+- MacHack

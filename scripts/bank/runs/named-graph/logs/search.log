@@ -1,0 +1,8 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py named-graph  [3s, exit 0]
+named-graph: 309 answers, 7 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+note: benchmarking-tool.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py named-graph  [0s, exit 0]
+named-graph: Wikipedia 279/309, Linux kernel source 25/309, LLVM source 20/309
+

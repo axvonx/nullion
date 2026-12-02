@@ -1,0 +1,38 @@
+--- gemini via claude:claude-sonnet-5-5 call, 21s, exit 0, prompt 5372 chars, stdout 4061 chars
+rd, borderline"},
+{"name":"Navizon","aliases":[],"judge":"heisenbug","confidence":"low","why":"Wi-Fi positioning, borderline"},
+{"name":"MacChoro","aliases":[],"judge":"heisenbug","why":"Mac thematic mapping software"},
+{"name":"Google Map Maker","aliases":[],"judge":"heisenbug","why":"Map editing platform"},
+{"name":"Traccar","aliases":[],"judge":"race","confidence":"low","why":"GPS tracking server, borderline"},
+{"name":"PeakFinder","aliases":[],"judge":"heisenbug","confidence":"low","why":"Mountain panorama app, borderline"},
+{"name":"3D CityDB","aliases":["3DCityDB"],"judge":"heisenbug","why":"Spatial database for city models"},
+{"name":"3dfier","aliases":[],"judge":"heisenbug","why":"3D city model generator"},
+{"name":"Bertin.js","aliases":[],"judge":"heisenbug","why":"Cartography JavaScript library"},
+{"name":"Boost Geometry","aliases":["Boost.Geometry"],"judge":"race","why":"C++ geometry library"},
+{"name":"BruTile","aliases":[],"judge":"heisenbug","why":"Tile library, evidence via ArcBruTile"},
+{"name":"CMV - The Configurable Map Viewer","aliases":["Configurable Map Viewer","CMV"],"judge":"heisenbug","why":"Web map viewer framework"},
+{"name":"EOmaps","aliases":[],"judge":"heisenbug","why":"Python geodata mapping library"},
+{"name":"Entwine","aliases":["entwine"],"judge":"heisenbug","why":"Point cloud indexing tool"},
+{"name":"GEOSwift","aliases":[],"judge":"heisenbug","why":"Swift geometry library"}
+]}, "scripts/bank/mined/map-software/resolved-00-aliases.json": {}}}
+stderr: usage: 10075 in, 3585 out
+--- gemini via claude:claude-sonnet-5-5 call, 18s, exit 0, prompt 5372 chars, stdout 4120 chars
+senbug","why":"Road routing library"},
+{"name":"TorchGeo","aliases":[],"judge":"heisenbug","why":"Geospatial deep learning library"},
+{"name":"A/B Street","aliases":[],"judge":"heisenbug","confidence":"low","why":"Traffic simulation, not clearly GIS"},
+{"name":"CartoCSS","aliases":[],"judge":"heisenbug","confidence":"low","why":"Styling language, not program"},
+{"name":"geopy","aliases":[],"judge":"race","why":"Python geocoding library"},
+{"name":"rayshader","aliases":[],"judge":"heisenbug","why":"R 3D map rendering package"},
+{"name":"react-map-gl","aliases":[],"judge":"race","why":"React wrapper for map libraries"},
+{"name":"SuperMap iClient for JavaScript","aliases":[],"judge":"heisenbug","why":"SuperMap web mapping client"},
+{"name":"TauDEM","aliases":[],"judge":"heisenbug","why":"Terrain analysis toolkit"},
+{"name":"RichDEM","aliases":[],"judge":"heisenbug","why":"Terrain analysis library"},
+{"name":"sits","aliases":["sits: Satellite Image Time Series Analysis on Earth Observation Data Cubes"],"judge":"heisenbug","confidence":"low","why":"R package, generic name"},
+{"name":"sp","aliases":[],"judge":"heisenbug","confidence":"low","why":"R spatial classes package, generic"},
+{"name":"stars","aliases":[],"judge":"heisenbug","confidence":"low","why":"R spatiotemporal arrays package, generic"},
+{"name":"featureserver","aliases":[],"judge":"heisenbug","confidence":"low","why":"Ambiguous service versus project"}
+]},"scripts/bank/mined/map-software/resolved-01-aliases.json":{}}}
+stderr: usage: 10044 in, 3061 out
+--- gemini via claude:claude-sonnet-5-5 call, 5s, exit 0, prompt 5371 chars, stdout 471 chars
+{"files": {"scripts/bank/mined/map-software/resolved-02-candidates.json": {"map-software": [{"name": "supercluster", "aliases": [], "judge": "heisenbug", "why": "Mapbox geospatial point clustering library"}, {"name": "Utilery", "aliases": [], "judge": "heisenbug", "why": "PostGIS vector tile server"}, {"name": "spl.js", "aliases": [], "judge": "heisenbug", "why": "SpatiaLite compiled to WebAssembly"}]}, "scripts/bank/mined/map-software/resolved-02-aliases.json": {}}}
+stderr: usage: 5506 in, 495 out

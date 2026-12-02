@@ -1,0 +1,44 @@
+{
+ "bitflip": {
+  "name": "UNISURF",
+  "why": "Pierre Bézier's late-1960s Renault surface-design system, where Bézier curves were first used in CAD; it is real and well documented, but almost nobody would type it."
+ },
+ "womm": [
+  {
+   "name": "BRL-CAD",
+   "kind": "insider",
+   "why": "Mike Muuss's US Army Ballistic Research Lab solid-modeling system dates to 1979 and is open-sourced, and insiders cite it as the oldest still-active open-source CAD to show they know the field's roots.",
+   "sceptic": "Ordinary players would type FreeCAD, AutoCAD or SolidWorks sincerely, not BRL-CAD, so it is not a popular answer; its reputation as the CAD deep cut is nameable: the 1979 US Army BRL system by Mike Muuss (of ping fame), the go-to 'oldest open-source CAD still in active development' trivia that insiders cite to signal they know the field's roots, so the case it is merely obscure does not hold."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Romulus",
+    "why": "Shape Data's 1970s system was the first commercial B-rep solid modeler and the ancestor of Parasolid, but it is deep history that almost no one would type."
+   },
+   {
+    "name": "Digigraphics",
+    "why": "Itek's early-1960s light-pen CAD system is real and little known, so it is a very unlikely answer."
+   },
+   {
+    "name": "SCALD",
+    "why": "Stanford's Structured Computer-Aided Logic Design system, later used by Valid Logic, is a verifiable but near-forgotten EDA ancestor."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Magic",
+    "kind": "insider",
+    "why": "Berkeley's VLSI layout editor, famed in chip-design circles for being the tool Ousterhout built before Tcl, so chip people type it to signal depth, but its in-joke reputation is thin."
+   },
+   {
+    "name": "SolveSpace",
+    "kind": "insider",
+    "why": "The tiny, elegant open-source parametric modeler is a hacker favorite, but HN readers may type it sincerely so it may not pass the sincerity test."
+   }
+  ]
+ },
+ "womm_dropped": []
+}

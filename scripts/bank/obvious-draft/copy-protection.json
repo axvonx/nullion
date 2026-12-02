@@ -1,0 +1,224 @@
+[
+ {
+  "name": "CSS",
+  "aliases": [
+   "Content Scramble System",
+   "DVD CSS"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AACS",
+  "aliases": [
+   "Advanced Access Content System"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Macrovision",
+  "aliases": [
+   "Macrovision copy protection",
+   "APS",
+   "Analog Protection System"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SecuROM",
+  "aliases": [
+   "Sony DADC SecuROM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SafeDisc",
+  "aliases": [
+   "Macrovision SafeDisc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BD+",
+  "aliases": [
+   "BD plus",
+   "BDplus"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "StarForce",
+  "aliases": [
+   "Star Force",
+   "StarForce Protection"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Widevine",
+  "aliases": [
+   "Google Widevine",
+   "Widevine L1",
+   "Widevine DRM"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "HDCP",
+  "aliases": [
+   "High-bandwidth Digital Content Protection"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PlayReady",
+  "aliases": [
+   "Microsoft PlayReady"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FairPlay Streaming",
+  "aliases": [
+   "FPS",
+   "Apple FairPlay Streaming"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FairPlay",
+  "aliases": [
+   "Apple FairPlay",
+   "iTunes DRM",
+   "iTunes FairPlay"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows Media DRM",
+  "aliases": [
+   "WMDRM",
+   "Windows Media Digital Rights Management"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SCMS",
+  "aliases": [
+   "Serial Copy Management System"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Adobe Adept",
+  "aliases": [
+   "Adept DRM",
+   "Adobe ADEPT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Kindle DRM",
+  "aliases": [
+   "Amazon Kindle DRM",
+   "Amazon DRM",
+   "KFX"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Adobe Digital Editions",
+  "aliases": [
+   "ADE",
+   "Adobe Digital Editions DRM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Denuvo",
+  "aliases": [
+   "Denuvo Anti-Tamper",
+   "Denuvo Anti-Cheat"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Microsoft Product Activation",
+  "aliases": [
+   "Windows Product Activation",
+   "WPA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Genuine Advantage",
+  "aliases": [
+   "WGA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Steam CEG",
+  "aliases": [
+   "Custom Executable Generation",
+   "Steam DRM",
+   "Steamworks DRM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VMProtect",
+  "aliases": [
+   "VMProtect Software"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Themida",
+  "aliases": [
+   "WinLicense",
+   "Oreans Themida"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sentinel HASP",
+  "aliases": [
+   "HASP",
+   "HASP HL",
+   "Hardware Against Software Piracy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CodeMeter",
+  "aliases": [
+   "Wibu CodeMeter",
+   "Wibu-Systems CodeMeter",
+   "CmDongle"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Lenslok",
+  "aliases": [
+   "Lens Lok"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "10NES",
+  "aliases": [
+   "NES lockout chip",
+   "Nintendo lockout chip",
+   "CIC"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cinavia",
+  "aliases": [
+   "Verance Cinavia"
+  ],
+  "tier": "npe"
+ }
+]

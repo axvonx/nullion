@@ -1,0 +1,89 @@
+--- sonnet call, 63s, exit 0, prompt 10081 chars, stdout 8493 chars
+["Underhanded C"],"depth":"mid"},{"name":"ICFP Programming Contest","aliases":["ICFPC","ICFP Contest"],"depth":"mid"},{"name":"Anarchy Golf","aliases":["golf.shinh.org"],"depth":"deep"},{"name":"The Weekly Challenge","aliases":["Perl Weekly Challenge"],"depth":"deep"},{"name":"Everybody Codes","aliases":["everybody.codes"],"depth":"deep"}],"sources":[{"kind":"url","ref":"https://en.wikipedia.org/wiki/Underhanded_C_Contest","why":"Underhanded C article"},{"kind":"url","ref":"https://en.wikipedia.org/wiki/Code_golf","why":"code golf article"}]},{"name":"judging systems","answers":[{"name":"DOMjudge","aliases":["DOM judge"],"depth":"mid"},{"name":"CMS","aliases":["Contest Management System"],"depth":"mid"},{"name":"PC^2","aliases":["PC2","Programming Contest Control"],"depth":"mid"},{"name":"Codeforces Polygon","aliases":["Polygon"],"depth":"deep"},{"name":"ejudge","aliases":["e-judge"],"depth":"deep"},{"name":"Mooshak","aliases":["Mooshak judge"],"depth":"deep"},{"name":"BOCA","aliases":["BOCA Online Contest Administrator"],"depth":"deep"},{"name":"HUSTOJ","aliases":["HUST Online Judge"],"depth":"deep"},{"name":"Judge0","aliases":["Judge 0"],"depth":"deep"},{"name":"SIO2","aliases":["sio2project"],"depth":"deep"},{"name":"Virtual Judge","aliases":["vjudge","VJudge"],"depth":"deep"}],"sources":[{"kind":"url","ref":"https://en.wikipedia.org/wiki/DOMjudge","why":"DOMjudge article"},{"kind":"url","ref":"https://en.wikipedia.org/wiki/Online_judge","why":"mentions judge systems"}]}]}
+stderr: usage: 5558 in, 9544 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py programming-contest  [0s, exit 0]
+programming-contest: 6 aliases, 1 new answers, 0 promoted from the Inbox
+
+--- haiku call, 9s, exit 0, prompt 4617 chars, stdout 3353 chars
+hy":"Central European Regional Contest, an ICPC regional."},
+{"guess":"GCPC","member":true,"name":"GCPC","tier":"heisenbug","why":"German Collegiate Programming Contest."},
+{"guess":"Pacific Northwest Regional","member":true,"name":"Pacific Northwest Regional","tier":"heisenbug","why":"ICPC Pacific Northwest Regional contest series."},
+{"guess":"Kick Start","member":true,"name":"Kick Start","tier":"race","why":"Google Kick Start, listed in scope."},
+{"guess":"Microsoft Imagine Cup","member":true,"name":"Microsoft Imagine Cup","tier":"race","why":"Listed company-run contest in scope."},
+{"guess":"Yandex Algorithm","member":true,"name":"Yandex Algorithm","tier":"heisenbug","why":"Yandex.Algorithm was a company-run programming contest series."},
+{"guess":"Russian Code Cup","member":true,"name":"Russian Code Cup","tier":"heisenbug","why":"Mail.Ru Group's algorithmic programming contest series."},
+{"guess":"Bubble Cup","member":true,"name":"Bubble Cup","tier":"heisenbug","why":"Microsoft Development Center Serbia's programming contest."},
+{"guess":"Challenge24","member":true,"name":"Challenge24","tier":"heisenbug","why":"Hungarian 24-hour team programming contest."},
+{"guess":"Kattis","member":true,"name":"Kattis","tier":"leak","why":"Online judge listed in scope."},
+{"guess":"Timus","member":true,"name":"Timus","tier":"race","why":"Timus Online Judge, listed in scope."},
+{"guess":"DMOJ","member":true,"name":"DMOJ","tier":"race","why":"Open-source online judge, listed in scope."}]
+stderr: usage: 3210 in, 1479 out
+--- haiku call, 9s, exit 0, prompt 4628 chars, stdout 4034 chars
+
+{"guess": "Al Zimmermann's Programming Contests", "member": true, "name": "Al Zimmermann's Programming Contests", "tier": "heisenbug", "why": "Long-running series of optimization programming contests scored by rank."},
+{"guess": "Code Golf Stack Exchange", "member": true, "name": "Code Golf Stack Exchange", "tier": "race", "why": "Code-golf contest site listed in the scope spec."},
+{"guess": "Anarchy Golf", "member": true, "name": "Anarchy Golf", "tier": "heisenbug", "why": "Code golf judge site with automatically scored submissions."},
+{"guess": "The Weekly Challenge", "member": true, "name": "The Weekly Challenge", "tier": "heisenbug", "why": "Weekly Perl and Raku programming challenge community series."},
+{"guess": "Everybody Codes", "member": true, "name": "Everybody Codes", "tier": "heisenbug", "why": "Advent-style puzzle event site with auto-checked programming puzzles."},
+{"guess": "DOMjudge", "member": true, "name": "DOMjudge", "tier": "leak", "why": "Open-source contest judging system used for ICPC."},
+{"guess": "CMS", "member": true, "name": "CMS (Contest Management System)", "tier": "heisenbug", "why": "Judging system used for IOI, listed in the scope spec."},
+{"guess": "Codeforces Polygon", "member": true, "name": "Codeforces Polygon", "tier": "heisenbug", "why": "Problem preparation and contest system listed in the scope spec."},
+{"guess": "ejudge", "member": true, "name": "ejudge", "tier": "heisenbug", "why": "Contest judging system listed in the scope spec."}]
+stderr: usage: 3219 in, 1659 out
+--- haiku call, 4s, exit 0, prompt 4305 chars, stdout 1273 chars
+[{"guess": "Mooshak", "member": true, "name": "Mooshak", "tier": "race", "why": "Mooshak is a web-based contest management and automatic judging system from the University of Porto, already named in the scope spec's judging systems."},
+{"guess": "BOCA", "member": true, "name": "BOCA Online Contest Administrator", "tier": "heisenbug", "why": "BOCA is an open-source contest management system widely used for ICPC-style contests in Brazil."},
+{"guess": "HUSTOJ", "member": true, "name": "HUSTOJ", "tier": "heisenbug", "why": "HUSTOJ is an open-source online judge system from Huazhong University of Science and Technology, widely used in Chinese schools."},
+{"guess": "Judge0", "member": true, "name": "Judge0", "tier": "heisenbug", "why": "Judge0 is an open-source online code execution and judging system used to build online judges and coding platforms."},
+{"guess": "SIO2", "member": true, "name": "SIO2", "tier": "heisenbug", "why": "SIO2 is the open-source judging and contest system behind the Polish Olympiad in Informatics, running the sio2 platform."},
+{"guess": "Virtual Judge", "member": true, "name": "Virtual Judge", "tier": "race", "why": "Virtual Judge (vjudge.net) is a site that lets users host and join contests using problems from many online judges."}]
+stderr: usage: 3041 in, 494 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py programming-contest  [0s, exit 0]
+programming-contest: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py programming-contest  [0s, exit 0]
+programming-contest: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- sonnet call, 47s, exit 0, prompt 10072 chars, stdout 6706 chars
+ecode"],"depth":"deep"},{"name":"Google AI Challenge","aliases":["AI Challenge","Ants AI Challenge"],"depth":"deep"},{"name":"Al Zimmermann's Programming Contests","aliases":["Al Zimmermann contest"],"depth":"deep"}],"sources":[]},{"name":"code-golf and puzzle contests","answers":[{"name":"Advent of Code","aliases":["AoC","adventofcode"],"depth":"npe"},{"name":"Code Golf Stack Exchange","aliases":["codegolf.stackexchange","Code Golf SE"],"depth":"mid"},{"name":"IOCCC","aliases":["International Obfuscated C Code Contest","Obfuscated C Contest"],"depth":"mid"},{"name":"Underhanded C Contest","aliases":["Underhanded C"],"depth":"deep"},{"name":"Anarchy Golf","aliases":["anagol"],"depth":"deep"},{"name":"code.golf","aliases":["Code Golf site"],"depth":"deep"},{"name":"Obfuscated Perl Contest","aliases":["Perl Obfuscation Contest"],"depth":"deep"},{"name":"The Weekly Challenge","aliases":["Perl Weekly Challenge"],"depth":"deep"}],"sources":[]},{"name":"judging systems","answers":[{"name":"DOMjudge","aliases":["DOM judge"],"depth":"mid"},{"name":"CMS","aliases":["Contest Management System"],"depth":"deep"},{"name":"PC^2","aliases":["PC2","Programming Contest Control"],"depth":"deep"},{"name":"Mooshak","aliases":[],"depth":"deep"},{"name":"ejudge","aliases":["e-judge"],"depth":"deep"},{"name":"Codeforces Polygon","aliases":["Polygon"],"depth":"deep"},{"name":"HUSTOJ","aliases":["HUST Online Judge"],"depth":"deep"},{"name":"Sphere Engine","aliases":[],"depth":"deep"}],"sources":[]}]}
+stderr: usage: 5560 in, 7031 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py programming-contest  [0s, exit 0]
+programming-contest: 6 aliases, 1 new answers, 0 promoted from the Inbox
+
+--- haiku call, 6s, exit 0, prompt 4410 chars, stdout 1855 chars
+ICPC Live Archive", "member": true, "name": "ACM-ICPC Live Archive", "tier": "heisenbug", "why": "Online judge hosting past ICPC regional problems."},
+{"guess": "HDU Online Judge", "member": true, "name": "HDU Online Judge", "tier": "race", "why": "Hangzhou Dianzi University's online judge (HDOJ), widely used in China."},
+{"guess": "Library Checker", "member": true, "name": "Library Checker", "tier": "heisenbug", "why": "Online judge for verifying algorithm library implementations."},
+{"guess": "beecrowd", "member": true, "name": "beecrowd", "tier": "race", "why": "Brazilian online judge formerly URI Online Judge."},
+{"guess": "GeeksforGeeks", "member": true, "name": "GeeksforGeeks", "tier": "leak", "why": "Practice platform with scored coding problems and contests, though also a tutorial site."},
+{"guess": "CheckiO", "member": true, "name": "CheckiO", "tier": "heisenbug", "why": "Gamified coding practice site with Python and JavaScript puzzles."},
+{"guess": "Google AI Challenge", "member": true, "name": "Google AI Challenge", "tier": "heisenbug", "why": "2010 Planet Wars programming bot contest run by the University of Waterloo with Google sponsorship."},
+{"guess": "code.golf", "member": true, "name": "code.golf", "tier": "heisenbug", "why": "Code golf competition site with ranked leaderboards."},
+{"guess": "Sphere Engine", "member": true, "name": "Sphere Engine", "tier": "heisenbug", "why": "Sphere Research Labs' code execution and judging API behind SPOJ-style contests."}]
+stderr: usage: 3091 in, 778 out
+--- haiku call, 64s, exit 0, prompt 10072 chars, stdout 7692 chars
+why": "Kaggle article covers its competition format"}]}, {"name": "code-golf and puzzle contests", "answers": [{"name": "Advent of Code", "aliases": ["AoC"], "depth": "off-by-one"}, {"name": "Code Golf Stack Exchange", "aliases": ["Code Golf SE", "codegolf.stackexchange"], "depth": "mid"}, {"name": "IOCCC", "aliases": ["International Obfuscated C Code Contest"], "depth": "deep"}, {"name": "Underhanded C Contest", "aliases": ["UCC", "Underhanded C"], "depth": "deep"}], "sources": [{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Code_golf", "why": "code golf article lists golf contests"}, {"kind": "wiki", "ref": "Category:Programming contests", "why": "enumerates puzzle and contest articles"}]}, {"name": "judging systems", "answers": [{"name": "DOMjudge", "aliases": ["DOM judge"], "depth": "mid"}, {"name": "CMS", "aliases": ["Contest Management System"], "depth": "deep"}, {"name": "PC^2", "aliases": ["PC2", "PC Squared"], "depth": "mid"}, {"name": "Codeforces Polygon", "aliases": ["Polygon"], "depth": "deep"}, {"name": "ejudge", "aliases": ["ejudge contest system"], "depth": "deep"}, {"name": "Mooshak", "aliases": ["Mooshak contest system"], "depth": "deep"}, {"name": "BOCA", "aliases": ["BOCA Online Contest Administrator"], "depth": "deep"}], "sources": [{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Online_judge", "why": "online judge article covers judging systems"}, {"kind": "local", "ref": "src/awesome-cp/README.md", "why": "curated list of judging tools"}]}]}
+stderr: usage: 8504 in, 16358 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py programming-contest  [0s, exit 0]
+programming-contest: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 6s, exit 0, prompt 4320 chars, stdout 1103 chars
+[{"guess": "AIO", "member": true, "name": "AIO", "tier": "race", "why": "The Australian Informatics Olympiad is a real school programming olympiad, usually abbreviated AIO."}, {"guess": "Petrozavodsk Winter Camp", "member": true, "name": "Petrozavodsk Winter Camp", "tier": "heisenbug", "why": "A real, long-running training camp series whose scored programming contests are a known part of the competitive programming circuit."}, {"guess": "VK Cup", "member": true, "name": "VK Cup", "tier": "race", "why": "A real competitive programming contest series run by the VK (VKontakte) company."}, {"guess": "HDU OJ", "member": true, "name": "HDU OJ", "tier": "heisenbug", "why": "The Hangzhou Dianzi University online judge, a real judge site used for practice and contests."}, {"guess": "LibreOJ", "member": true, "name": "LibreOJ", "tier": "heisenbug", "why": "A real open online judge platform for algorithmic problems."}, {"guess": "Coderbyte", "member": true, "name": "Coderbyte", "tier": "leak", "why": "A real coding practice and technical interview platform with automatically checked challenges."}]
+stderr: usage: 3071 in, 1127 out
+--- sonnet call, 83s, exit 0, prompt 10330 chars, stdout 11398 chars
+"ref":"Category:Programming contests","why":"category includes puzzle and obfuscation contests"}]},{"name":"judging systems","answers":[{"name":"DOMjudge","aliases":["DOM judge","DOMJudge"],"depth":"mid"},{"name":"CMS","aliases":["Contest Management System","cms-dev"],"depth":"deep"},{"name":"PC^2","aliases":["PC2","Programming Contest Control System","PC squared","PC-squared"],"depth":"deep"},{"name":"ejudge","aliases":["e-judge","ejudge system"],"depth":"deep"},{"name":"Mooshak","aliases":["Mooshak judge","Mooshak system"],"depth":"deep"},{"name":"Codeforces Polygon","aliases":["Polygon","polygon.codeforces.com"],"depth":"deep"},{"name":"BOCA Online Contest Administrator","aliases":["BOCA","BOCA judge"],"depth":"deep"},{"name":"Sphere Engine","aliases":["SphereEngine","Sphere Engine judge"],"depth":"deep"},{"name":"SIO2","aliases":["OIOIOI","sio2project"],"depth":"deep"},{"name":"HUSTOJ","aliases":["HUST OJ","HUST Online Judge"],"depth":"deep"},{"name":"QDUOJ","aliases":["QDU OJ","OnlineJudge QDU"],"depth":"deep"},{"name":"Judgels","aliases":["TLX","TOKI Learning eXperience"],"depth":"deep"},{"name":"Judge0","aliases":["Judge 0","Judge0 CE"],"depth":"deep"},{"name":"Hydro OJ","aliases":["HydroOJ","Hydro Online Judge"],"depth":"deep"}],"sources":[{"kind":"url","ref":"https://en.wikipedia.org/wiki/Online_judge","why":"article mentions judging systems"},{"kind":"local","ref":"src/awesome-cp","path":"README.md","why":"curated list includes contest tools and judge software"}]}]}
+stderr: usage: 5650 in, 12253 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py programming-contest  [0s, exit 0]
+programming-contest: 4 aliases, 1 new answers, 0 promoted from the Inbox
+
+--- haiku call, 9s, exit 0, prompt 4836 chars, stdout 3420 chars
+y": "A Cuban-run online judge with problems from many contests."},
+{"guess": "Edabit", "member": false, "name": "Edabit", "tier": "", "why": "A coding challenge and learning site; not clearly a judge or contest, so uncertain."},
+{"guess": "SIGMOD Programming Contest", "member": true, "name": "SIGMOD Programming Contest", "tier": "heisenbug", "why": "An annual international programming contest tied to the ACM SIGMOD conference, scored automatically."},
+{"guess": "DrivenData", "member": true, "name": "DrivenData", "tier": "heisenbug", "why": "A data science competition platform similar to Kaggle, which the scope includes."},
+{"guess": "Code Golf (codegolf.com)", "member": false, "name": "Code Golf (codegolf.com)", "tier": "", "why": "Unsure whether this site is a verifiable, distinct instance."},
+{"guess": "Underhanded Solidity Contest", "member": true, "name": "Underhanded Solidity Contest", "tier": "heisenbug", "why": "A real contest for writing deceptive smart contracts, analogous to the Underhanded C Contest."},
+{"guess": "QDUOJ", "member": true, "name": "QDUOJ", "tier": "heisenbug", "why": "An open-source online judge system (QingdaoU OJ) that hosts contests."},
+{"guess": "Judgels", "member": true, "name": "Judgels", "tier": "heisenbug", "why": "An open-source programming contest system built for Indonesia's olympiad training."},
+{"guess": "Hydro OJ", "member": true, "name": "Hydro OJ", "tier": "heisenbug", "why": "An open-source online judge system that hosts contests."}]
+stderr: usage: 3274 in, 1388 out

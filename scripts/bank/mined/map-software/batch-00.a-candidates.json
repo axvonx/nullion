@@ -1,0 +1,63 @@
+{
+ "map-software": [
+  {
+   "name": "osm2pgsql",
+   "aliases": [
+    "2pgsql"
+   ],
+   "judge": "race",
+   "evidence": "2pgsql (OpenStreetMap data to PostgreSQL converter) (Debian osm* packages (family names))"
+  },
+  {
+   "name": "osm2pgrouting",
+   "aliases": [
+    "2pgrouting"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2pgrouting (Tool to import OpenStreetMap data into a pgRouting database) (Debian osm* packages (family names))"
+  },
+  {
+   "name": "OSMCoastline",
+   "aliases": [
+    "osmcoastline"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "osmctools",
+   "aliases": [
+    "ctools"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ctools (Some tools to manipulate OpenStreetMap files) (Debian osm* packages (family names))"
+  },
+  {
+   "name": "Osmium",
+   "aliases": [
+    "osmium-tool",
+    "Osmium Tool"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Osmosis",
+   "aliases": [
+    "osmosis"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  }
+ ],
+ "womm_candidates": [
+  "osm2pgsql",
+  "Osmosis",
+  "Osmium"
+ ],
+ "bitflip_candidates": [
+  "osm2pgrouting",
+  "OSMCoastline",
+  "osmctools"
+ ]
+}

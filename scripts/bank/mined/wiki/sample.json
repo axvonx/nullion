@@ -1,0 +1,110 @@
+[
+ {
+  "name": "Veropedia",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Socialtext",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "BlueSpice",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Conservapedia",
+  "aliases": [
+   "Conservative wiki"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "MoinMoin",
+  "aliases": [
+   "Moin",
+   "Moin Wiki"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Lurkmore",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Metapedia",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ikiwiki",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Wikinews",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Scholarpedia",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Wikisource",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Wikispaces",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Miraheze",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Everything2",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PmWiki",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Wookieepedia",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Appropedia",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MeatballWiki",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Proteopedia",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Fandom",
+  "aliases": [
+   "Wikia",
+   "Fandom wikis"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

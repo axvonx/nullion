@@ -1,0 +1,1027 @@
+{
+ "classic-ai-program": [
+  {
+   "name": "Chinook",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Chinook (computer program) (Wikipedia Category:Game artificial intelligence (article titles))"
+  },
+  {
+   "name": "Logistello",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Logistello (Wikipedia Category:Game artificial intelligence (article titles))"
+  },
+  {
+   "name": "Blondie24",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Blondie24 (Wikipedia Category:Game artificial intelligence (article titles))"
+  },
+  {
+   "name": "Polaris",
+   "aliases": [
+    "Polaris poker bot"
+   ],
+   "judge": "race",
+   "evidence": "Polaris (poker bot) (Wikipedia Category:Game artificial intelligence (article titles))"
+  },
+  {
+   "name": "KingsRow",
+   "aliases": [
+    "Kingsrow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KingsRow (Wikipedia Category:Game artificial intelligence (article titles))"
+  },
+  {
+   "name": "Rog-O-Matic",
+   "aliases": [
+    "Rogomatic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rog-O-Matic (Wikipedia Category:Game artificial intelligence (article titles))"
+  },
+  {
+   "name": "Mephisto",
+   "aliases": [
+    "Mephisto chess computer"
+   ],
+   "judge": "race",
+   "evidence": "Mephisto (chess computer) (Wikipedia Category:Game artificial intelligence (article titles))"
+  },
+  {
+   "name": "Stockfish",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Stockfish (chess) (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "Komodo",
+   "aliases": [
+    "Komodo chess"
+   ],
+   "judge": "race",
+   "evidence": "Komodo (chess) (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "TD-Gammon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "TD-Gammon (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "Akinator",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Akinator (Wikipedia Category:Game artificial intelligence (article titles))"
+  },
+  {
+   "name": "CHAOS",
+   "aliases": [
+    "CHAOS chess"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CHAOS (chess) (Wikipedia Category:Game artificial intelligence (article titles))"
+  },
+  {
+   "name": "Los Alamos chess",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Los Alamos chess (Wikipedia Category:Game artificial intelligence (article titles))"
+  },
+  {
+   "name": "ELIZA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ELIZA (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "PARRY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PARRY (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Jabberwacky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jabberwacky (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Cleverbot",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cleverbot (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "ALICE",
+   "aliases": [
+    "Artificial Linguistic Internet Computer Entity"
+   ],
+   "judge": "npe",
+   "evidence": "Artificial Linguistic Internet Computer Entity (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Dr. Sbaitso",
+   "aliases": [
+    "Dr Sbaitso",
+    "Sbaitso"
+   ],
+   "judge": "leak",
+   "evidence": "Dr. Sbaitso (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Racter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Racter (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Mark V. Shaney",
+   "aliases": [
+    "Mark V Shaney"
+   ],
+   "judge": "race",
+   "evidence": "Mark V. Shaney (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "MegaHAL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MegaHAL (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "FreeHAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FreeHAL (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Ultra Hal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ultra Hal (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "SmarterChild",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SmarterChild (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Eugene Goostman",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Eugene Goostman (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Albert One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Albert One (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Verbot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Verbot (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Pandorabots",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pandorabots (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "SimSimi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SimSimi (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Fred",
+   "aliases": [
+    "Fred the Webmate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fred (chatbot) (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "GUS",
+   "aliases": [
+    "Genial Understander System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Genial Understander System (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Agent Ruby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agent Ruby (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "SGT STAR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SGT STAR (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Kuki",
+   "aliases": [
+    "Kuki AI",
+    "Mitsuku"
+   ],
+   "judge": "race",
+   "evidence": "Kuki AI (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "DENDRAL",
+   "aliases": [
+    "Dendral"
+   ],
+   "judge": "leak",
+   "evidence": "Dendral (Wikipedia Category:History of artificial intelligence (article titles))"
+  },
+  {
+   "name": "General Problem Solver",
+   "aliases": [
+    "GPS"
+   ],
+   "judge": "leak",
+   "evidence": "General Problem Solver (Wikipedia Category:History of artificial intelligence (article titles))"
+  },
+  {
+   "name": "Logic Theorist",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Logic Theorist (Wikipedia Category:History of artificial intelligence (article titles))"
+  },
+  {
+   "name": "Information Processing Language",
+   "aliases": [
+    "IPL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Information Processing Language (Wikipedia Category:History of artificial intelligence (article titles))"
+  },
+  {
+   "name": "Planner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Planner (programming language) (Wikipedia Category:History of artificial intelligence (article titles))"
+  },
+  {
+   "name": "SHRDLU",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SHRDLU (Wikipedia Category:History of artificial intelligence (article titles))"
+  },
+  {
+   "name": "STUDENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STUDENT (Wikipedia Category:History of artificial intelligence (article titles))"
+  },
+  {
+   "name": "Shakey",
+   "aliases": [
+    "Shakey the robot"
+   ],
+   "judge": "leak",
+   "evidence": "Shakey the robot (Wikipedia Category:History of artificial intelligence (article titles))"
+  },
+  {
+   "name": "STRIPS",
+   "aliases": [
+    "Stanford Research Institute Problem Solver"
+   ],
+   "judge": "leak",
+   "evidence": "Stanford Research Institute Problem Solver (Wikipedia Category:History of artificial intelligence (article titles))"
+  },
+  {
+   "name": "LIFER/LADDER",
+   "aliases": [
+    "LIFER",
+    "LADDER"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LIFER/LADDER (Wikipedia Category:History of artificial intelligence (article titles))"
+  },
+  {
+   "name": "MYCIN",
+   "aliases": [
+    "Mycin"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Mycin (Wikipedia Category:History of artificial intelligence (article titles))"
+  },
+  {
+   "name": "XCON",
+   "aliases": [
+    "Xcon",
+    "R1"
+   ],
+   "judge": "leak",
+   "evidence": "Xcon (Wikipedia Category:History of artificial intelligence (article titles))"
+  },
+  {
+   "name": "CADUCEUS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CADUCEUS (expert system) (Wikipedia Category:Expert systems (article titles))"
+  },
+  {
+   "name": "CLIPS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CLIPS (Wikipedia Category:Expert systems (article titles))"
+  },
+  {
+   "name": "FuzzyCLIPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FuzzyCLIPS (Wikipedia Category:Expert systems (article titles))"
+  },
+  {
+   "name": "DXplain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DXplain (Wikipedia Category:Expert systems (article titles))"
+  },
+  {
+   "name": "HYPO",
+   "aliases": [
+    "HYPO CBR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HYPO CBR (Wikipedia Category:Expert systems (article titles))"
+  },
+  {
+   "name": "INTERNIST-1",
+   "aliases": [
+    "Internist-I"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internist-I (Wikipedia Category:Expert systems (article titles))"
+  },
+  {
+   "name": "Jess",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jess (programming language) (Wikipedia Category:Expert systems (article titles))"
+  },
+  {
+   "name": "VP-Expert",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VP-Expert (Wikipedia Category:Expert systems (article titles))"
+  },
+  {
+   "name": "SHINE",
+   "aliases": [
+    "SHINE Expert System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SHINE Expert System (Wikipedia Category:Expert systems (article titles))"
+  },
+  {
+   "name": "Shyster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shyster (expert system) (Wikipedia Category:Expert systems (article titles))"
+  },
+  {
+   "name": "Split Up",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Split Up (expert system) (Wikipedia Category:Expert systems (article titles))"
+  },
+  {
+   "name": "ACL2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ACL2 (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "E",
+   "aliases": [
+    "E theorem prover"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EXtreme Gammon (Wikipedia Category:Game artificial intelligence (article titles))"
+  },
+  {
+   "name": "HOL Light",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HOL Light (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "HOL",
+   "aliases": [
+    "HOL proof assistant"
+   ],
+   "judge": "race",
+   "evidence": "HOL Light (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "Isabelle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Isabelle (proof assistant) (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "Jape",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jape (software) (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "KeY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KeY (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "Matita",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Matita (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "Metamath",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Metamath (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "MACE",
+   "aliases": [
+    "Models And Counter-Examples"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Models And Counter-Examples (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "Otter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Otter (theorem prover) (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "Paradox",
+   "aliases": [
+    "Paradox theorem prover"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Paradox (theorem prover) (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "PhoX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PhoX (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "PVS",
+   "aliases": [
+    "Prototype Verification System"
+   ],
+   "judge": "race",
+   "evidence": "Prototype Verification System (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "Prover9",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Prover9 (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "Coq",
+   "aliases": [
+    "Rocq"
+   ],
+   "judge": "leak",
+   "evidence": "Rocq (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "SNARK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SNARK (theorem prover) (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "SPASS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SPASS (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  {
+   "name": "ALF",
+   "aliases": [
+    "ALF proof assistant"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ALF (proof assistant) (Wikipedia Category:Proof assistants (article titles))"
+  },
+  {
+   "name": "Agda",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Agda (programming language) (Wikipedia Category:Proof assistants (article titles))"
+  },
+  {
+   "name": "Automath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Automath (Wikipedia Category:Proof assistants (article titles))"
+  },
+  {
+   "name": "LEGO",
+   "aliases": [
+    "LEGO proof assistant"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LEGO (proof assistant) (Wikipedia Category:Proof assistants (article titles))"
+  },
+  {
+   "name": "LCF",
+   "aliases": [
+    "Logic for Computable Functions"
+   ],
+   "judge": "race",
+   "evidence": "Logic for Computable Functions (Wikipedia Category:Proof assistants (article titles))"
+  },
+  {
+   "name": "MINLOG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MINLOG (Wikipedia Category:Proof assistants (article titles))"
+  },
+  {
+   "name": "Mizar",
+   "aliases": [
+    "Mizar system"
+   ],
+   "judge": "race",
+   "evidence": "Mizar system (Wikipedia Category:Proof assistants (article titles))"
+  },
+  {
+   "name": "Nuprl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nuprl (Wikipedia Category:Proof assistants (article titles))"
+  },
+  {
+   "name": "Twelf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Twelf (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "4CAPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4CAPS (Wikipedia Category:Cognitive architecture (article titles))"
+  },
+  {
+   "name": "ACT-R",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ACT-R (Wikipedia Category:Cognitive architecture (article titles))"
+  },
+  {
+   "name": "CHREST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CHREST (Wikipedia Category:Cognitive architecture (article titles))"
+  },
+  {
+   "name": "CLARION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLARION (cognitive architecture) (Wikipedia Category:Cognitive architecture (article titles))"
+  },
+  {
+   "name": "Copycat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Copycat (software) (Wikipedia Category:Cognitive architecture (article titles))"
+  },
+  {
+   "name": "Cyc",
+   "aliases": [
+    "CYC"
+   ],
+   "judge": "leak",
+   "evidence": "Cyc (Wikipedia Category:Cognitive architecture (article titles))"
+  },
+  {
+   "name": "DAYDREAMER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DAYDREAMER (Wikipedia Category:Cognitive architecture (article titles))"
+  },
+  {
+   "name": "EPAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EPAM (Wikipedia Category:Cognitive architecture (article titles))"
+  },
+  {
+   "name": "FORR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FORR (Wikipedia Category:Cognitive architecture (article titles))"
+  },
+  {
+   "name": "LIDA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LIDA (cognitive architecture) (Wikipedia Category:Cognitive architecture (article titles))"
+  },
+  {
+   "name": "Procedural reasoning system",
+   "aliases": [
+    "PRS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Procedural reasoning system (Wikipedia Category:Cognitive architecture (article titles))"
+  },
+  {
+   "name": "SNePS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SNePS (Wikipedia Category:Cognitive architecture (article titles))"
+  },
+  {
+   "name": "Soar",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Soar (cognitive architecture) (Wikipedia Category:Cognitive architecture (article titles))"
+  },
+  {
+   "name": "Weka",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Auto-WEKA (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "LIBSVM",
+   "aliases": [
+    "libsvm"
+   ],
+   "judge": "leak",
+   "evidence": "LIBSVM (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "Torch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PyTorch (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "MALLET",
+   "aliases": [
+    "Mallet"
+   ],
+   "judge": "race",
+   "evidence": "Mallet (software project) (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "Encog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Encog (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "JOONE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JOONE (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "SNNS",
+   "aliases": [
+    "Stuttgart Neural Network Simulator"
+   ],
+   "judge": "race",
+   "evidence": "SNNS (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "Theano",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Theano (software) (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "Apache Mahout",
+   "aliases": [
+    "Mahout"
+   ],
+   "judge": "race",
+   "evidence": "Apache Mahout (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "ELKI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ELKI (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "KNIME",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KNIME (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "RapidMiner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RapidMiner (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "Orange",
+   "aliases": [
+    "Orange data mining"
+   ],
+   "judge": "race",
+   "evidence": "Orange (software) (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "Shogun",
+   "aliases": [
+    "Shogun toolbox"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shogun (toolbox) (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "Dlib",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dlib (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "Neuroph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neuroph (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "NeuroSolutions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NeuroSolutions (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "Tanagra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tanagra (machine learning) (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "Waffles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Waffles (machine learning) (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "Vowpal Wabbit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vowpal Wabbit (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "GATE",
+   "aliases": [
+    "General Architecture for Text Engineering"
+   ],
+   "judge": "heisenbug",
+   "evidence": "General Architecture for Text Engineering (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "UIMA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UIMA (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "Emergent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Emergent (software) (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "scikit-learn",
+   "aliases": [
+    "Scikit-learn",
+    "sklearn"
+   ],
+   "judge": "npe",
+   "evidence": "Scikit-learn (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "Peltarion Synapse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Peltarion Synapse (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "OpenNN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenNN (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "mlpy",
+   "aliases": [
+    "Mlpy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mlpy (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  {
+   "name": "ADALINE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ADALINE (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Neocognitron",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Neocognitron (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "NETtalk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NETtalk (artificial neural network) (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "LeNet",
+   "aliases": [
+    "LeNet-5"
+   ],
+   "judge": "leak",
+   "evidence": "LeNet (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Perceptron",
+   "aliases": [
+    "Mark I Perceptron"
+   ],
+   "judge": "npe",
+   "evidence": "Multilayer perceptron (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Lernmatrix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lernmatrix (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "CMU Sphinx",
+   "aliases": [
+    "Sphinx"
+   ],
+   "judge": "leak",
+   "evidence": "CMU Sphinx (Wikipedia Category:Speech recognition software (article titles))"
+  },
+  {
+   "name": "Dragon NaturallySpeaking",
+   "aliases": [
+    "NaturallySpeaking"
+   ],
+   "judge": "npe",
+   "evidence": "Dragon NaturallySpeaking (Wikipedia Category:Speech recognition software (article titles))"
+  },
+  {
+   "name": "DragonDictate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DragonDictate (Wikipedia Category:Speech recognition software (article titles))"
+  },
+  {
+   "name": "HTK",
+   "aliases": [
+    "Hidden Markov Model Toolkit"
+   ],
+   "judge": "race",
+   "evidence": "HTK (software) (Wikipedia Category:Speech recognition software (article titles))"
+  },
+  {
+   "name": "IBM Shoebox",
+   "aliases": [
+    "Shoebox"
+   ],
+   "judge": "race",
+   "evidence": "IBM Shoebox (Wikipedia Category:Speech recognition software (article titles))"
+  },
+  {
+   "name": "IBM ViaVoice",
+   "aliases": [
+    "ViaVoice"
+   ],
+   "judge": "leak",
+   "evidence": "IBM ViaVoice (Wikipedia Category:Speech recognition software (article titles))"
+  },
+  {
+   "name": "Janus Recognition Toolkit",
+   "aliases": [
+    "JRTk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Janus Recognition Toolkit (Wikipedia Category:Speech recognition software (article titles))"
+  },
+  {
+   "name": "Julius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Julius (software) (Wikipedia Category:Speech recognition software (article titles))"
+  },
+  {
+   "name": "Kaldi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kaldi (software) (Wikipedia Category:Speech recognition software (article titles))"
+  },
+  {
+   "name": "RWTH ASR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RWTH ASR (Wikipedia Category:Speech recognition software (article titles))"
+  },
+  {
+   "name": "Regulus",
+   "aliases": [
+    "Regulus Grammar Compiler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Regulus Grammar Compiler (Wikipedia Category:Speech recognition software (article titles))"
+  },
+  {
+   "name": "Prolog",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "B-Prolog (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "SWI-Prolog",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SWI-Prolog (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "SICStus Prolog",
+   "aliases": [
+    "SICStus"
+   ],
+   "judge": "race",
+   "evidence": "SICStus Prolog (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "Quintus Prolog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Quintus Prolog (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "ECLiPSe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ECLiPSe (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "CycL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CycL (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "OCRopus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OCRopus (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "Infer.NET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Infer.NET (Wikipedia Category:Applied machine learning (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Racter",
+  "Cyc",
+  "Mark V. Shaney"
+ ],
+ "bitflip_candidates": [
+  "Los Alamos chess",
+  "Rog-O-Matic",
+  "CHAOS"
+ ]
+}

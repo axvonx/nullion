@@ -1,0 +1,357 @@
+{
+ "process-vm": [
+  {
+   "name": "JVM",
+   "aliases": [
+    "Java virtual machine",
+    "Java VM",
+    "java vm"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CPython",
+   "aliases": [
+    "python interpreter"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lua",
+   "aliases": [
+    "Lua VM",
+    "lua vm",
+    "lua interpreter"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "BEAM",
+   "aliases": [
+    "Erlang virtual machine"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CLR",
+   "aliases": [
+    "Common Language Runtime",
+    "Virtual Execution System",
+    "VES"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "V8",
+   "aliases": [
+    "V8 (JavaScript engine)",
+    "V8 JavaScript engine"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "HotSpot",
+   "aliases": [
+    "client vm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Dalvik",
+   "aliases": [
+    "Dalvik (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Android Runtime",
+   "aliases": [
+    "ART"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GraalVM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HHVM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LuaJIT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PyPy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "eBPF",
+   "aliases": [
+    "BPF",
+    "ebpf interpreter",
+    "bpf interpreter"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SpiderMonkey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Rhino",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MicroPython",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CircuitPython",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CHIP-8",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CLISP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rubinius",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stackless Python",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenJ9",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JRockit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Z-machine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kaffe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JamVM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IKVM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chakra",
+   "aliases": [
+    "Chakra (JavaScript engine)",
+    "ChakraCore"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Espruino",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JerryScript",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MoarVM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NekoVM",
+   "aliases": [
+    "Neko"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "P-code machine",
+   "aliases": [
+    "p-machine",
+    "UCSD p-machine",
+    "UCSD Pascal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Parrot virtual machine",
+   "aliases": [
+    "Parrot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Glulx",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tamarin",
+   "aliases": [
+    "Tamarin (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dalvik Turbo",
+   "aliases": [
+    "Dalvik Turbo virtual machine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JamaicaVM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jikes RVM",
+   "aliases": [
+    "Jikes Research Virtual Machine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LeJOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transterpreter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Warren Abstract Machine",
+   "aliases": [
+    "WAM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SECD machine",
+   "aliases": [
+    "SECD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apache Harmony",
+   "aliases": [
+    "Harmony"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jupiter JVM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "K virtual machine",
+   "aliases": [
+    "KVM Java",
+    "Kilobyte Virtual Machine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Runtime for Java",
+   "aliases": [
+    "MRJ"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Maxine Virtual Machine",
+   "aliases": [
+    "Maxine VM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Java Virtual Machine",
+   "aliases": [
+    "Microsoft JVM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mika VM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NanoVM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SableVM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Squawk virtual machine",
+   "aliases": [
+    "Squawk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SuperWaba",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TakaTuka",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TinyVM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wonka VM",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

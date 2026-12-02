@@ -1,0 +1,103 @@
+{
+ "extract": [
+  {
+   "tree": "src/awesome-geospatial",
+   "file": "README.md",
+   "regex": "^\\s*[-*]\\s+\\[([^\\]]+)\\]\\(",
+   "partial": "awesome-list README: only bulleted link entries name projects; headings, intro prose and table of contents are skipped"
+  },
+  {
+   "tree": "src/awesome-geojson",
+   "file": "README.md",
+   "regex": "^\\s*[-*]\\s+\\[([^\\]]+)\\]\\(",
+   "partial": "awesome-list README: only bulleted link entries name projects; headings, intro prose and table of contents are skipped"
+  }
+ ],
+ "wiki": [
+  "Category:Mobile route-planning software",
+  "Category:Satellite navigation software",
+  "Category:Web mapping",
+  "Category:OpenStreetMap",
+  "Category:Free GIS software",
+  "Category:Esri software",
+  "Category:GIS software",
+  "Category:Virtual globes",
+  "Category:Keyhole Markup Language",
+  "Category:Satellite imagery",
+  "Category:Geographical technology",
+  "Category:GIS companies"
+ ],
+ "packages": [
+  {
+   "source": "debian",
+   "prefix": "osm"
+  }
+ ],
+ "covers": {
+  "consumer map and navigation apps": [
+   "Category:Mobile route-planning software",
+   "Category:Satellite navigation software",
+   "Category:Web mapping",
+   "Category:OpenStreetMap",
+   "Category:Geographical technology"
+  ],
+  "desktop GIS": [
+   "Category:Free GIS software",
+   "Category:Esri software",
+   "Category:GIS software",
+   "src/awesome-geospatial"
+  ],
+  "web mapping and GIS servers": [
+   "Category:Free GIS software",
+   "Category:Web mapping",
+   "Category:Esri software",
+   "src/awesome-geospatial"
+  ],
+  "spatial databases and engines": [
+   "src/awesome-geospatial",
+   "Category:GIS software",
+   "Category:Geographical technology"
+  ],
+  "geodata libraries and toolkits": [
+   "Category:Free GIS software",
+   "src/awesome-geospatial",
+   "src/awesome-geojson"
+  ],
+  "web map client libraries": [
+   "Category:Web mapping",
+   "Category:Keyhole Markup Language",
+   "Category:Geographical technology",
+   "src/awesome-geospatial",
+   "src/awesome-geojson"
+  ],
+  "tile and rendering tools": [
+   "src/awesome-geospatial",
+   "src/awesome-geojson",
+   "Category:OpenStreetMap",
+   "debian:osm"
+  ],
+  "virtual globes and earth viewers": [
+   "Category:Virtual globes",
+   "Category:Keyhole Markup Language",
+   "Category:Satellite imagery"
+  ],
+  "data projects and map platforms": [
+   "Category:OpenStreetMap",
+   "Category:GIS companies",
+   "debian:osm",
+   "src/awesome-geospatial"
+  ],
+  "remote sensing and field tools": [
+   "Category:Satellite imagery",
+   "Category:GIS software",
+   "src/awesome-geospatial"
+  ]
+ },
+ "context": [
+  "GIS",
+  "map",
+  "geospatial",
+  "mapping",
+  "navigation"
+ ]
+}

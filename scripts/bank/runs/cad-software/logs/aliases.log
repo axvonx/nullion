@@ -1,0 +1,24 @@
+--- haiku call, 4s, exit 0, prompt 6628 chars, stdout 962 chars
+{"aliases":{"FreeCAD":["Free CAD"],"OpenSCAD":["Open SCAD"],"LibreCAD":["Libre CAD"],"SolveSpace":["Solve Space"],"KLayout":["K Layout"],"LibrePCB":["Libre PCB"],"QElectroTech":["QET"]},"queries":{"KiCad":"KiCad electronic design automation software","FreeCAD":"FreeCAD parametric 3D CAD software","OpenSCAD":"OpenSCAD script-based 3D CAD software","LibreCAD":"LibreCAD 2D CAD software","SolveSpace":"SolveSpace parametric 3D CAD software","OpenCASCADE":"Open CASCADE Technology OCCT geometry kernel","gEDA":"gEDA electronic design automation suite","Magic":"Magic VLSI layout tool","KLayout":"KLayout IC layout viewer and editor","LibrePCB":"LibrePCB PCB design software","Electric":"Electric VLSI design system","QElectroTech":"QElectroTech electrical schematic editor","XCircuit":"XCircuit circuit schematic drawing program","gEDA PCB":"gEDA PCB layout program","Valentina":"Valentina pattern making CAD software","Puff":"Puff microwave circuit CAD program"}}
+stderr: usage: 4124 in, 472 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py cad-software --bare-only --with-search  [4s, exit 0]
+cad-software: {'cid': 'cad-software', 'applied': 1, 'proposed': 0, 'dropped': 6}
+1 categories: 1 entries got aliases, 0 proposals
+
+--- haiku call, 3s, exit 0, prompt 6478 chars, stdout 207 chars
+{"aliases": {}, "queries": {"AutoCAD": "Autodesk AutoCAD software", "SolidWorks": "SolidWorks 3D CAD software", "Fusion 360": "Autodesk Fusion 360 CAD software", "SketchUp": "SketchUp 3D modeling software"}}
+stderr: usage: 4033 in, 243 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py cad-software --bare-only --with-search  [3s, exit 0]
+cad-software: {'cid': 'cad-software', 'applied': 0, 'proposed': 0, 'dropped': 0}
+1 categories: 0 entries got aliases, 0 proposals
+
+--- haiku call, 31s, exit 0, prompt 8996 chars, stdout 6681 chars
+anced Design System":"Keysight Advanced Design System ADS EDA","AutoCAD Architecture":"AutoCAD Architecture Autodesk software","Grasshopper 3D":"Grasshopper 3D visual programming for Rhino","Autodesk 123D":"Autodesk 123D 3D modeling software","Autotrax":"Autotrax PCB design software DOS","CADAM":"CADAM computer-aided design system history","Caddie":"Caddie CAD software","Claris CAD":"Claris CAD Mac software","DAC-1":"DAC-1 General Motors computer-aided design system","Euclid":"Euclid CAD software Matra Datavision","ICEM Surf":"ICEM Surf surface modeling software","MEDUSA4":"MEDUSA4 CAD software","Pro/DESKTOP":"Pro/DESKTOP PTC CAD software","Romulus":"Romulus solid modeling kernel history","ShapeManager":"ShapeManager ACIS-based geometric modeling kernel Autodesk","TARGET":"TARGET 3001 PCB design software","WorkNC":"WorkNC CAM software","Tebis":"Tebis CAD CAM software","Cobalt":"Cobalt Ashlar-Vellum CAD software","ICAD":"ICAD knowledge based engineering CAD system","RUCAPS":"RUCAPS architectural CAD system","Sonata":"Sonata CAD software Cimatron","Reflex":"Reflex CAD software","Digital Geometric Kernel":"Digital Geometric Kernel DGK CAD kernel","MPDS4":"MPDS4 CAD software","CR-5000":"Zuken CR-5000 PCB design","CR-8000":"Zuken CR-8000 PCB design","FORAN System":"FORAN System shipbuilding CAD","Gable CAD":"Gable CAD software","RattleCAD":"RattleCAD bicycle frame design","OpenVSP":"OpenVSP parametric aircraft geometry tool","SCALD":"SCALD Structured Computer-Aided Logic Design"}}
+stderr: usage: 11218 in, 3347 out
+--- haiku call, 2s, exit 0, prompt 6386 chars, stdout 270 chars
+{"aliases": {}, "queries": {"Digigraphics": "Digigraphics Itek Digigraphics CAD system", "Visioncivil": "Visioncivil civil engineering CAD software", "ColorCAM": "ColorCAM CAM software for engraving and machining", "UNISURF": "UNISURF Renault Pierre Bézier CAD system"}}
+stderr: usage: 3968 in, 128 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py cad-software --bare-only --with-search  [33s, exit 0]
+cad-software: {'cid': 'cad-software', 'applied': 20, 'proposed': 1, 'dropped': 12}
+1 categories: 20 entries got aliases, 1 proposals
+

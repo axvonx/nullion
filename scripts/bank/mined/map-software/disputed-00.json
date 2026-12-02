@@ -1,0 +1,463 @@
+[
+ {
+  "name": "Transit",
+  "a": {
+   "name": "Transit",
+   "aliases": [
+    "Transit (app)"
+   ],
+   "judge": "race",
+   "evidence": "Transit (app) (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AXS Map",
+  "a": {
+   "name": "AXS Map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AXS Map (Wikipedia Category:Mobile route-planning software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Centamap",
+  "a": {
+   "name": "Centamap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Centamap (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Google Street View",
+  "a": {
+   "name": "Google Street View",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Google Street View (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Panoramio",
+  "a": {
+   "name": "Panoramio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Panoramio (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tianditu",
+  "a": {
+   "name": "Tianditu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tianditu (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Wheelmap.org",
+  "a": {
+   "name": "Wheelmap.org",
+   "aliases": [
+    "Wheelmap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wheelmap.org (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TopoQuest",
+  "a": {
+   "name": "TopoQuest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TopoQuest (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Trucker Path",
+  "a": {
+   "name": "Trucker Path",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trucker Path (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HopStop",
+  "a": {
+   "name": "HopStop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HopStop (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Petal Maps",
+  "a": {
+   "name": "Petal Maps",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Petal Maps (Wikipedia Category:Web mapping (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ArcObjects",
+  "a": {
+   "name": "ArcObjects",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArcObjects (Wikipedia Category:Esri software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeoMod",
+  "a": {
+   "name": "GeoMod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoMod (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RoboGEO",
+  "a": {
+   "name": "RoboGEO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RoboGEO (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SIMDIS",
+  "a": {
+   "name": "SIMDIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIMDIS (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TimeMap",
+  "a": {
+   "name": "TimeMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TimeMap (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "WorldMap",
+  "a": {
+   "name": "WorldMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WorldMap (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CARTO",
+  "a": {
+   "name": "CARTO",
+   "aliases": [
+    "Carto (company)"
+   ],
+   "judge": "leak",
+   "evidence": "Carto (company) (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Commercial Joint Mapping Toolkit",
+  "a": {
+   "name": "Commercial Joint Mapping Toolkit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Commercial Joint Mapping Toolkit (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Dragon",
+  "a": {
+   "name": "Dragon",
+   "aliases": [
+    "Dragon (remote sensing)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dragon (remote sensing) (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RemoteView",
+  "a": {
+   "name": "RemoteView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RemoteView (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VMDS",
+  "a": {
+   "name": "VMDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VMDS (Wikipedia Category:GIS software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "3D World Atlas",
+  "a": {
+   "name": "3D World Atlas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3D World Atlas (Wikipedia Category:Virtual globes (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Open Location Code",
+  "a": {
+   "name": "Open Location Code",
+   "aliases": [
+    "Plus Codes"
+   ],
+   "judge": "race",
+   "evidence": "Open Location Code (Wikipedia Category:Geographical technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Mapcode",
+  "a": {
+   "name": "Mapcode",
+   "aliases": [
+    "Denso mapcode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Denso mapcode (Wikipedia Category:Geographical technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Navizon",
+  "a": {
+   "name": "Navizon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Navizon (Wikipedia Category:Geographical technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MacChoro",
+  "a": {
+   "name": "MacChoro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MacChoro (Wikipedia Category:Geographical technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Google Map Maker",
+  "a": null,
+  "b": {
+   "name": "Google Map Maker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Map Maker (Wikipedia Category:Web mapping (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Traccar",
+  "a": null,
+  "b": {
+   "name": "Traccar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Traccar (Wikipedia Category:Satellite navigation software (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PeakFinder",
+  "a": null,
+  "b": {
+   "name": "PeakFinder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PeakFinder (Wikipedia Category:Geographical technology (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "3D CityDB",
+  "a": {
+   "name": "3D CityDB",
+   "aliases": [
+    "3DCityDB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3D CityDB (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "3dfier",
+  "a": {
+   "name": "3dfier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3dfier (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "ArcBruTile",
+  "a": {
+   "name": "ArcBruTile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArcBruTile (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Bertin.js",
+  "a": {
+   "name": "Bertin.js",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bertin.js (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Boost Geometry",
+  "a": {
+   "name": "Boost Geometry",
+   "aliases": [
+    "Boost.Geometry"
+   ],
+   "judge": "race",
+   "evidence": "Boost Geometry (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "BruTile",
+  "a": {
+   "name": "BruTile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArcBruTile (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "CMV - The Configurable Map Viewer",
+  "a": {
+   "name": "CMV - The Configurable Map Viewer",
+   "aliases": [
+    "Configurable Map Viewer",
+    "CMV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CMV - The Configurable Map Viewer (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "EOmaps",
+  "a": {
+   "name": "EOmaps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EOmaps (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Entwine",
+  "a": {
+   "name": "Entwine",
+   "aliases": [
+    "entwine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Entwine (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GEOSwift",
+  "a": {
+   "name": "GEOSwift",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GEOSwift (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

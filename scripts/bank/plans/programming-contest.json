@@ -1,0 +1,63 @@
+{
+ "heads": [
+  "Olympiad",
+  "Contest",
+  "Online Judge",
+  "Code Jam",
+  "Cup"
+ ],
+ "trees": [
+  "src/awesome-cp"
+ ],
+ "extract": [
+  {
+   "tree": "src/awesome-cp",
+   "file": "README.md",
+   "regex": "^\\s*[*-] \\[([^\\]]+)\\]\\(",
+   "partial": "README.md is a curated markdown list; the regex takes only the linked bullet entries (online judges, contests, practice sites) and skips headings, prose, books and tool links"
+  }
+ ],
+ "wiki": [
+  "Category:Programming contests"
+ ],
+ "context": [
+  "programming contest",
+  "online judge",
+  "competitive programming",
+  "programming competition"
+ ],
+ "covers": {
+  "university contests": [
+   "Category:Programming contests",
+   "src/awesome-cp"
+  ],
+  "company-run contests": [
+   "Category:Programming contests",
+   "src/awesome-cp"
+  ],
+  "online judges": [
+   "src/awesome-cp",
+   "Category:Programming contests"
+  ],
+  "practice and interview platforms": [
+   "src/awesome-cp",
+   "Category:Programming contests"
+  ],
+  "marathon and heuristic contests": [
+   "Category:Programming contests",
+   "src/awesome-cp"
+  ],
+  "code-golf and puzzle contests": [
+   "Category:Programming contests",
+   "src/awesome-cp"
+  ],
+  "judging systems": [
+   "src/awesome-cp",
+   "Category:Programming contests"
+  ],
+  "international olympiads": [
+   "Category:Programming contests",
+   "src/awesome-cp"
+  ]
+ }
+}

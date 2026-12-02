@@ -1,0 +1,677 @@
+[
+ {
+  "name": "AutoCAD",
+  "aliases": [
+   "Auto CAD",
+   "Autodesk AutoCAD"
+  ],
+  "sub_kind": "2D drafting",
+  "depth": "common"
+ },
+ {
+  "name": "LibreCAD",
+  "aliases": [
+   "Libre CAD"
+  ],
+  "sub_kind": "2D drafting",
+  "depth": "mid"
+ },
+ {
+  "name": "DraftSight",
+  "aliases": [
+   "Draft Sight"
+  ],
+  "sub_kind": "2D drafting",
+  "depth": "mid"
+ },
+ {
+  "name": "QCAD",
+  "aliases": [
+   "Q CAD"
+  ],
+  "sub_kind": "2D drafting",
+  "depth": "mid"
+ },
+ {
+  "name": "BricsCAD",
+  "aliases": [
+   "Brics CAD"
+  ],
+  "sub_kind": "2D drafting",
+  "depth": "mid"
+ },
+ {
+  "name": "Vectorworks",
+  "aliases": [
+   "Vector Works"
+  ],
+  "sub_kind": "2D drafting",
+  "depth": "mid"
+ },
+ {
+  "name": "progeCAD",
+  "aliases": [
+   "proge CAD"
+  ],
+  "sub_kind": "2D drafting",
+  "depth": "deep"
+ },
+ {
+  "name": "TurboCAD",
+  "aliases": [
+   "Turbo CAD"
+  ],
+  "sub_kind": "2D drafting",
+  "depth": "deep"
+ },
+ {
+  "name": "SolidWorks",
+  "aliases": [
+   "Solid Works",
+   "SW"
+  ],
+  "sub_kind": "mechanical 3D parametric modeling",
+  "depth": "common"
+ },
+ {
+  "name": "FreeCAD",
+  "aliases": [
+   "Free CAD"
+  ],
+  "sub_kind": "mechanical 3D parametric modeling",
+  "depth": "common"
+ },
+ {
+  "name": "Fusion 360",
+  "aliases": [
+   "Fusion",
+   "Autodesk Fusion",
+   "Fusion360"
+  ],
+  "sub_kind": "mechanical 3D parametric modeling",
+  "depth": "common"
+ },
+ {
+  "name": "Inventor",
+  "aliases": [
+   "Autodesk Inventor"
+  ],
+  "sub_kind": "mechanical 3D parametric modeling",
+  "depth": "common"
+ },
+ {
+  "name": "CATIA",
+  "aliases": [
+   "Catia V5",
+   "Dassault CATIA"
+  ],
+  "sub_kind": "mechanical 3D parametric modeling",
+  "depth": "common"
+ },
+ {
+  "name": "Onshape",
+  "aliases": [
+   "On Shape"
+  ],
+  "sub_kind": "mechanical 3D parametric modeling",
+  "depth": "common"
+ },
+ {
+  "name": "Creo",
+  "aliases": [
+   "Pro/ENGINEER",
+   "Pro/E",
+   "Creo Parametric",
+   "ProEngineer"
+  ],
+  "sub_kind": "mechanical 3D parametric modeling",
+  "depth": "common"
+ },
+ {
+  "name": "Solid Edge",
+  "aliases": [
+   "SolidEdge"
+  ],
+  "sub_kind": "mechanical 3D parametric modeling",
+  "depth": "mid"
+ },
+ {
+  "name": "NX",
+  "aliases": [
+   "Siemens NX",
+   "Unigraphics NX"
+  ],
+  "sub_kind": "mechanical 3D parametric modeling",
+  "depth": "mid"
+ },
+ {
+  "name": "Autodesk Alias",
+  "aliases": [
+   "Alias Studio",
+   "AliasStudio"
+  ],
+  "sub_kind": "mechanical 3D parametric modeling",
+  "depth": "deep"
+ },
+ {
+  "name": "CoCreate",
+  "aliases": [
+   "Creo Elements Direct",
+   "SolidDesigner"
+  ],
+  "sub_kind": "mechanical 3D parametric modeling",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenSCAD",
+  "aliases": [
+   "Open SCAD"
+  ],
+  "sub_kind": "script and code CAD",
+  "depth": "common"
+ },
+ {
+  "name": "CadQuery",
+  "aliases": [
+   "Cad Query",
+   "CQ"
+  ],
+  "sub_kind": "script and code CAD",
+  "depth": "mid"
+ },
+ {
+  "name": "SolveSpace",
+  "aliases": [
+   "Solve Space"
+  ],
+  "sub_kind": "script and code CAD",
+  "depth": "mid"
+ },
+ {
+  "name": "build123d",
+  "aliases": [
+   "build 123d"
+  ],
+  "sub_kind": "script and code CAD",
+  "depth": "deep"
+ },
+ {
+  "name": "CQ-editor",
+  "aliases": [
+   "CQ editor",
+   "cq-editor"
+  ],
+  "sub_kind": "script and code CAD",
+  "depth": "deep"
+ },
+ {
+  "name": "ImplicitCAD",
+  "aliases": [
+   "Implicit CAD"
+  ],
+  "sub_kind": "script and code CAD",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenJSCAD",
+  "aliases": [
+   "JSCAD",
+   "Open JSCAD"
+  ],
+  "sub_kind": "script and code CAD",
+  "depth": "deep"
+ },
+ {
+  "name": "Revit",
+  "aliases": [
+   "Autodesk Revit"
+  ],
+  "sub_kind": "architecture and BIM",
+  "depth": "common"
+ },
+ {
+  "name": "ArchiCAD",
+  "aliases": [
+   "Archi CAD",
+   "Graphisoft ArchiCAD"
+  ],
+  "sub_kind": "architecture and BIM",
+  "depth": "mid"
+ },
+ {
+  "name": "Allplan",
+  "aliases": [
+   "Nemetschek Allplan"
+  ],
+  "sub_kind": "architecture and BIM",
+  "depth": "deep"
+ },
+ {
+  "name": "BlenderBIM",
+  "aliases": [
+   "Blender BIM",
+   "Bonsai"
+  ],
+  "sub_kind": "architecture and BIM",
+  "depth": "deep"
+ },
+ {
+  "name": "Chief Architect",
+  "aliases": [
+   "Chief Architect Home Designer"
+  ],
+  "sub_kind": "architecture and BIM",
+  "depth": "deep"
+ },
+ {
+  "name": "Tekla Structures",
+  "aliases": [
+   "Tekla"
+  ],
+  "sub_kind": "architecture and BIM",
+  "depth": "deep"
+ },
+ {
+  "name": "KiCad",
+  "aliases": [
+   "Ki CAD",
+   "KiCAD"
+  ],
+  "sub_kind": "electronic design (EDA, ECAD)",
+  "depth": "common"
+ },
+ {
+  "name": "Altium Designer",
+  "aliases": [
+   "Altium",
+   "Protel"
+  ],
+  "sub_kind": "electronic design (EDA, ECAD)",
+  "depth": "common"
+ },
+ {
+  "name": "Eagle",
+  "aliases": [
+   "Autodesk Eagle",
+   "CadSoft Eagle"
+  ],
+  "sub_kind": "electronic design (EDA, ECAD)",
+  "depth": "mid"
+ },
+ {
+  "name": "OrCAD",
+  "aliases": [
+   "Or CAD",
+   "Cadence OrCAD"
+  ],
+  "sub_kind": "electronic design (EDA, ECAD)",
+  "depth": "mid"
+ },
+ {
+  "name": "Allegro",
+  "aliases": [
+   "Cadence Allegro"
+  ],
+  "sub_kind": "electronic design (EDA, ECAD)",
+  "depth": "mid"
+ },
+ {
+  "name": "gEDA",
+  "aliases": [
+   "g EDA",
+   "gschem"
+  ],
+  "sub_kind": "electronic design (EDA, ECAD)",
+  "depth": "mid"
+ },
+ {
+  "name": "Magic",
+  "aliases": [
+   "Magic VLSI"
+  ],
+  "sub_kind": "electronic design (EDA, ECAD)",
+  "depth": "deep"
+ },
+ {
+  "name": "LTspice",
+  "aliases": [
+   "LT spice"
+  ],
+  "sub_kind": "electronic design (EDA, ECAD)",
+  "depth": "deep"
+ },
+ {
+  "name": "EasyEDA",
+  "aliases": [
+   "Easy EDA"
+  ],
+  "sub_kind": "electronic design (EDA, ECAD)",
+  "depth": "mid"
+ },
+ {
+  "name": "Fritzing",
+  "aliases": [
+   "Fritz ing"
+  ],
+  "sub_kind": "electronic design (EDA, ECAD)",
+  "depth": "deep"
+ },
+ {
+  "name": "Cadence Virtuoso",
+  "aliases": [
+   "Virtuoso"
+  ],
+  "sub_kind": "electronic design (EDA, ECAD)",
+  "depth": "deep"
+ },
+ {
+  "name": "Parasolid",
+  "aliases": [
+   "Para solid",
+   "Siemens Parasolid"
+  ],
+  "sub_kind": "geometry kernels and CAD libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenCASCADE",
+  "aliases": [
+   "Open CASCADE",
+   "OCCT",
+   "Open Cascade Technology",
+   "OpenCascade"
+  ],
+  "sub_kind": "geometry kernels and CAD libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "ACIS",
+  "aliases": [
+   "3D ACIS Modeler",
+   "Spatial ACIS"
+  ],
+  "sub_kind": "geometry kernels and CAD libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "CGAL",
+  "aliases": [
+   "Computational Geometry Algorithms Library"
+  ],
+  "sub_kind": "geometry kernels and CAD libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Manifold",
+  "aliases": [
+   "Manifold geometry library"
+  ],
+  "sub_kind": "geometry kernels and CAD libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "truck",
+  "aliases": [
+   "truck CAD kernel",
+   "truck-modeling"
+  ],
+  "sub_kind": "geometry kernels and CAD libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "C3D",
+  "aliases": [
+   "C3D Toolkit",
+   "C3D Modeler",
+   "CAD Kernel"
+  ],
+  "sub_kind": "geometry kernels and CAD libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "ShapeManager",
+  "aliases": [
+   "Shape Manager"
+  ],
+  "sub_kind": "geometry kernels and CAD libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Mastercam",
+  "aliases": [
+   "Master CAM"
+  ],
+  "sub_kind": "CAM and CAE-integrated CAD",
+  "depth": "mid"
+ },
+ {
+  "name": "FeatureCAM",
+  "aliases": [
+   "Feature CAM"
+  ],
+  "sub_kind": "CAM and CAE-integrated CAD",
+  "depth": "deep"
+ },
+ {
+  "name": "Abaqus/CAE",
+  "aliases": [
+   "Abaqus CAE",
+   "Abaqus"
+  ],
+  "sub_kind": "CAM and CAE-integrated CAD",
+  "depth": "deep"
+ },
+ {
+  "name": "SpaceClaim",
+  "aliases": [
+   "ANSYS SpaceClaim",
+   "Space Claim"
+  ],
+  "sub_kind": "CAM and CAE-integrated CAD",
+  "depth": "deep"
+ },
+ {
+  "name": "SolidCAM",
+  "aliases": [
+   "Solid CAM"
+  ],
+  "sub_kind": "CAM and CAE-integrated CAD",
+  "depth": "deep"
+ },
+ {
+  "name": "HSMWorks",
+  "aliases": [
+   "HSM Works"
+  ],
+  "sub_kind": "CAM and CAE-integrated CAD",
+  "depth": "deep"
+ },
+ {
+  "name": "Civil 3D",
+  "aliases": [
+   "Autodesk Civil 3D",
+   "Civil3D"
+  ],
+  "sub_kind": "GIS, civil and plant design",
+  "depth": "mid"
+ },
+ {
+  "name": "MicroStation",
+  "aliases": [
+   "Micro Station",
+   "Bentley MicroStation"
+  ],
+  "sub_kind": "GIS, civil and plant design",
+  "depth": "mid"
+ },
+ {
+  "name": "AVEVA PDMS",
+  "aliases": [
+   "PDMS",
+   "Plant Design Management System"
+  ],
+  "sub_kind": "GIS, civil and plant design",
+  "depth": "deep"
+ },
+ {
+  "name": "SmartPlant 3D",
+  "aliases": [
+   "SmartPlant",
+   "Intergraph SmartPlant"
+  ],
+  "sub_kind": "GIS, civil and plant design",
+  "depth": "deep"
+ },
+ {
+  "name": "AutoCAD Map 3D",
+  "aliases": [
+   "Map 3D"
+  ],
+  "sub_kind": "GIS, civil and plant design",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenRoads",
+  "aliases": [
+   "Open Roads",
+   "OpenRoads Designer"
+  ],
+  "sub_kind": "GIS, civil and plant design",
+  "depth": "deep"
+ },
+ {
+  "name": "Sketchpad",
+  "aliases": [
+   "Sketch Pad"
+  ],
+  "sub_kind": "historical and research systems",
+  "depth": "deep"
+ },
+ {
+  "name": "DAC-1",
+  "aliases": [
+   "DAC1",
+   "Design Augmented by Computers"
+  ],
+  "sub_kind": "historical and research systems",
+  "depth": "deep"
+ },
+ {
+  "name": "CADAM",
+  "aliases": [
+   "CAD AM"
+  ],
+  "sub_kind": "historical and research systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Medusa",
+  "aliases": [
+   "Cadcentre Medusa"
+  ],
+  "sub_kind": "historical and research systems",
+  "depth": "deep"
+ },
+ {
+  "name": "PADL-2",
+  "aliases": [
+   "PADL2",
+   "PADL"
+  ],
+  "sub_kind": "historical and research systems",
+  "depth": "deep"
+ },
+ {
+  "name": "ICEM",
+  "aliases": [
+   "ICEM Surf",
+   "ICEM DDN"
+  ],
+  "sub_kind": "historical and research systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Unigraphics",
+  "aliases": [
+   "Unigraphics Solutions",
+   "UG"
+  ],
+  "sub_kind": "historical and research systems",
+  "depth": "deep"
+ },
+ {
+  "name": "CATIA V1",
+  "aliases": [
+   "CATI"
+  ],
+  "sub_kind": "historical and research systems",
+  "depth": "deep"
+ },
+ {
+  "name": "SketchUp",
+  "aliases": [
+   "Sketch Up",
+   "Google SketchUp",
+   "Trimble SketchUp"
+  ],
+  "sub_kind": "conceptual and direct modeling",
+  "depth": "common"
+ },
+ {
+  "name": "Rhino",
+  "aliases": [
+   "Rhinoceros",
+   "Rhino 3D",
+   "Rhinoceros 3D"
+  ],
+  "sub_kind": "conceptual and direct modeling",
+  "depth": "common"
+ },
+ {
+  "name": "Tinkercad",
+  "aliases": [
+   "Tinker CAD"
+  ],
+  "sub_kind": "conceptual and direct modeling",
+  "depth": "common"
+ },
+ {
+  "name": "Shapr3D",
+  "aliases": [
+   "Shapr 3D"
+  ],
+  "sub_kind": "conceptual and direct modeling",
+  "depth": "mid"
+ },
+ {
+  "name": "Moi3D",
+  "aliases": [
+   "Moment of Inspiration",
+   "MoI"
+  ],
+  "sub_kind": "conceptual and direct modeling",
+  "depth": "mid"
+ },
+ {
+  "name": "Grasshopper",
+  "aliases": [
+   "Rhino Grasshopper"
+  ],
+  "sub_kind": "conceptual and direct modeling",
+  "depth": "mid"
+ },
+ {
+  "name": "Plasticity",
+  "aliases": [
+   "Plasticity 3D"
+  ],
+  "sub_kind": "conceptual and direct modeling",
+  "depth": "deep"
+ },
+ {
+  "name": "Fusion 360 Design",
+  "aliases": [],
+  "sub_kind": "conceptual and direct modeling",
+  "depth": "deep"
+ }
+]

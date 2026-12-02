@@ -1,0 +1,170 @@
+{
+ "payment-system": [
+  {
+   "name": "LeoPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure; unsure it is a scheme"
+  },
+  {
+   "name": "Pan-African Payment and Settlement System",
+   "aliases": [
+    "PAPSS"
+   ],
+   "judge": "race",
+   "why": "pan-African settlement scheme"
+  },
+  {
+   "name": "PayBox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "mobile payment service"
+  },
+  {
+   "name": "PayCash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Russian e-money system"
+  },
+  {
+   "name": "Payonline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "possibly just a processor"
+  },
+  {
+   "name": "Dinarak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure; unclear scheme"
+  },
+  {
+   "name": "Google Wallet",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Google mobile wallet"
+  },
+  {
+   "name": "Google Pay Send",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google P2P payment service"
+  },
+  {
+   "name": "GrabPay",
+   "aliases": [
+    "GrabPay Wallet"
+   ],
+   "judge": "race",
+   "why": "Grab's wallet"
+  },
+  {
+   "name": "Interac e-Transfer",
+   "aliases": [],
+   "judge": "race",
+   "why": "Canadian bank transfer service"
+  },
+  {
+   "name": "Angadia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "informal courier money transfer"
+  },
+  {
+   "name": "Unified Settlement Information Space",
+   "aliases": [
+    "ERIP"
+   ],
+   "judge": "heisenbug",
+   "why": "Belarus national payment system"
+  },
+  {
+   "name": "Visa Buxx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "prepaid card product, not scheme"
+  },
+  {
+   "name": "1Link",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pakistan interbank switch"
+  },
+  {
+   "name": "National Automated Clearing House",
+   "aliases": [
+    "NACH"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Indian ACH; not the US ACH"
+  },
+  {
+   "name": "Open Payment Initiative",
+   "aliases": [
+    "OPI"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "POS protocol standard, unsure"
+  },
+  {
+   "name": "BHIM",
+   "aliases": [],
+   "judge": "race",
+   "why": "UPI-based payment app"
+  },
+  {
+   "name": "Maya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Philippine fintech; ambiguous"
+  },
+  {
+   "name": "SBPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure mobile payment"
+  },
+  {
+   "name": "Zong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "carrier billing provider"
+  },
+  {
+   "name": "Hubtel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ghana payments platform"
+  },
+  {
+   "name": "Kuapay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure mobile payment"
+  },
+  {
+   "name": "BharatPe",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian merchant payment platform"
+  },
+  {
+   "name": "Smscoin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SMS payment aggregator"
+  }
+ ]
+}

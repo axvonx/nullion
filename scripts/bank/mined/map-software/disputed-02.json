@@ -1,0 +1,37 @@
+[
+ {
+  "name": "supercluster",
+  "a": {
+   "name": "supercluster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "supercluster (src/awesome-geojson/README.md (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Utilery",
+  "a": null,
+  "b": {
+   "name": "Utilery",
+   "aliases": [
+    "utilery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "utilery (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "spl.js",
+  "a": null,
+  "b": {
+   "name": "spl.js",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "spl.js (src/awesome-geospatial/README.md (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ }
+]

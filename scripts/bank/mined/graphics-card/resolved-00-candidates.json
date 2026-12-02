@@ -1,0 +1,314 @@
+{
+ "graphics-card": [
+  {
+   "name": "GeForce 100 series",
+   "aliases": [
+    "GeForce 100"
+   ],
+   "judge": "leak",
+   "why": "named NVIDIA product series"
+  },
+  {
+   "name": "GeForce 300 series",
+   "aliases": [
+    "GeForce 300"
+   ],
+   "judge": "leak",
+   "why": "named NVIDIA product series"
+  },
+  {
+   "name": "GeForce 500 series",
+   "aliases": [
+    "GeForce 500"
+   ],
+   "judge": "leak",
+   "why": "named NVIDIA product series"
+  },
+  {
+   "name": "GeForce 600 series",
+   "aliases": [
+    "GeForce 600"
+   ],
+   "judge": "leak",
+   "why": "named NVIDIA product series"
+  },
+  {
+   "name": "GeForce 700 series",
+   "aliases": [
+    "GeForce 700"
+   ],
+   "judge": "leak",
+   "why": "named NVIDIA product series"
+  },
+  {
+   "name": "GeForce 800M series",
+   "aliases": [
+    "GeForce 800M"
+   ],
+   "judge": "race",
+   "why": "mobile NVIDIA product series"
+  },
+  {
+   "name": "Radeon 200 series",
+   "aliases": [
+    "Radeon 200"
+   ],
+   "judge": "leak",
+   "why": "named AMD product series"
+  },
+  {
+   "name": "Radeon 300 series",
+   "aliases": [
+    "Radeon 300"
+   ],
+   "judge": "leak",
+   "why": "named AMD product series"
+  },
+  {
+   "name": "Radeon 400 series",
+   "aliases": [
+    "Radeon 400"
+   ],
+   "judge": "leak",
+   "why": "named AMD product series"
+  },
+  {
+   "name": "Radeon 600 series",
+   "aliases": [
+    "Radeon 600"
+   ],
+   "judge": "leak",
+   "why": "named AMD product series"
+  },
+  {
+   "name": "Radeon 8000 series",
+   "aliases": [],
+   "judge": "race",
+   "why": "named ATI product series"
+  },
+  {
+   "name": "Radeon HD 2000 series",
+   "aliases": [
+    "Radeon HD 2000"
+   ],
+   "judge": "leak",
+   "why": "named AMD product series"
+  },
+  {
+   "name": "Radeon HD 3000 series",
+   "aliases": [
+    "Radeon HD 3000"
+   ],
+   "judge": "leak",
+   "why": "named AMD product series"
+  },
+  {
+   "name": "Radeon HD 6000 series",
+   "aliases": [
+    "Radeon HD 6000"
+   ],
+   "judge": "leak",
+   "why": "named AMD product series"
+  },
+  {
+   "name": "Radeon HD 8000 series",
+   "aliases": [
+    "Radeon HD 8000"
+   ],
+   "judge": "race",
+   "why": "named AMD product series"
+  },
+  {
+   "name": "Radeon X300-X600 series",
+   "aliases": [
+    "Radeon X300"
+   ],
+   "judge": "race",
+   "why": "named ATI product series"
+  },
+  {
+   "name": "Radeon X700 series",
+   "aliases": [
+    "Radeon X700"
+   ],
+   "judge": "race",
+   "why": "named ATI product series"
+  },
+  {
+   "name": "Radeon R100 series",
+   "aliases": [
+    "Radeon R100"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "generation name, near microarchitecture"
+  },
+  {
+   "name": "Radeon R200 series",
+   "aliases": [
+    "Radeon R200"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "generation name, near microarchitecture"
+  },
+  {
+   "name": "Radeon R300 series",
+   "aliases": [
+    "Radeon R300"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "generation name, near microarchitecture"
+  },
+  {
+   "name": "Radeon R400 series",
+   "aliases": [
+    "Radeon R400"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "generation name, near microarchitecture"
+  },
+  {
+   "name": "Matrox Millennium",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named in scope examples"
+  },
+  {
+   "name": "Chrome 500 series",
+   "aliases": [
+    "Chrome 500"
+   ],
+   "judge": "heisenbug",
+   "why": "S3 Graphics product series"
+  },
+  {
+   "name": "Chrome S20 series",
+   "aliases": [
+    "Chrome S20"
+   ],
+   "judge": "heisenbug",
+   "why": "S3 Graphics product series"
+  },
+  {
+   "name": "SiS 630/730",
+   "aliases": [
+    "SiS 630"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "integrated chipset graphics, combined name"
+  },
+  {
+   "name": "Volari V5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "XGI Volari graphics card"
+  },
+  {
+   "name": "Volari Duo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "XGI Volari dual-GPU card"
+  },
+  {
+   "name": "PC Weasel 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "VGA-emulating console card, not GPU"
+  },
+  {
+   "name": "Elan Graphics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SGI workstation graphics"
+  },
+  {
+   "name": "PICA200",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "3DS mobile GPU"
+  },
+  {
+   "name": "Amiga Original Chip Set",
+   "aliases": [
+    "OCS"
+   ],
+   "judge": "race",
+   "why": "historical Amiga display chipset"
+  },
+  {
+   "name": "Amiga Enhanced Chip Set",
+   "aliases": [
+    "ECS"
+   ],
+   "judge": "race",
+   "why": "historical Amiga display chipset"
+  },
+  {
+   "name": "Amiga Advanced Graphics Architecture",
+   "aliases": [
+    "AGA",
+    "Advanced Amiga Architecture chipset"
+   ],
+   "judge": "race",
+   "why": "historical Amiga display chipset"
+  },
+  {
+   "name": "ANTIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari display coprocessor chip"
+  },
+  {
+   "name": "MOS Technology VIC-II",
+   "aliases": [
+    "VIC-II"
+   ],
+   "judge": "race",
+   "why": "C64 video chip"
+  },
+  {
+   "name": "TMS9918",
+   "aliases": [
+    "tms9928a"
+   ],
+   "judge": "heisenbug",
+   "why": "classic video display processor"
+  },
+  {
+   "name": "Yamaha V9938",
+   "aliases": [
+    "V9938"
+   ],
+   "judge": "heisenbug",
+   "why": "MSX2 video display processor"
+  },
+  {
+   "name": "Sup'R'Terminal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure; unsure of product"
+  },
+  {
+   "name": "TXGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure; unsure of product"
+  },
+  {
+   "name": "Cirrus QEMU adapter",
+   "aliases": [
+    "cirrus-qemu"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "virtual Cirrus adapter, descriptive name"
+  }
+ ]
+}

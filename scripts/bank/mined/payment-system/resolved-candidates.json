@@ -1,0 +1,956 @@
+{
+ "payment-system": [
+  {
+   "name": "Mastercard",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "major card network"
+  },
+  {
+   "name": "Commerce Hub",
+   "aliases": [
+    "fiservcommercehub"
+   ],
+   "judge": "race",
+   "why": "Fiserv payment platform"
+  },
+  {
+   "name": "ACI Worldwide",
+   "aliases": [
+    "aci"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "company; payments platform vendor"
+  },
+  {
+   "name": "Barclaycard",
+   "aliases": [
+    "barclaycard smartpay"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "bank's payment product/gateway"
+  },
+  {
+   "name": "Fiuu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Malaysian payment gateway"
+  },
+  {
+   "name": "ECOMMPAY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment processor/gateway"
+  },
+  {
+   "name": "IATA Pay",
+   "aliases": [
+    "iatapay"
+   ],
+   "judge": "heisenbug",
+   "why": "airline payment scheme"
+  },
+  {
+   "name": "PayJustNow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BNPL payment platform"
+  },
+  {
+   "name": "Webpay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Transbank payment gateway"
+  },
+  {
+   "name": "Be2bill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French payment gateway"
+  },
+  {
+   "name": "Creditcall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "Barclays ePDQ",
+   "aliases": [
+    "epdq",
+    "barclays epdq extra plus"
+   ],
+   "judge": "heisenbug",
+   "why": "bank's named gateway product"
+  },
+  {
+   "name": "Payment Express",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "MONEI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "Archipel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "unsure payment processor"
+  },
+  {
+   "name": "Authipay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Fiserv payment gateway"
+  },
+  {
+   "name": "FacilitaPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment platform"
+  },
+  {
+   "name": "Alelo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Brazilian voucher card scheme"
+  },
+  {
+   "name": "Allied Wallet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment processor/wallet"
+  },
+  {
+   "name": "Balanced",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Balanced Payments platform"
+  },
+  {
+   "name": "Banwire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mexican payment gateway"
+  },
+  {
+   "name": "Cenpos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "Citrus Pay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian payment gateway"
+  },
+  {
+   "name": "Litle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Litle & Co processor"
+  },
+  {
+   "name": "MaxiPago",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Latin American gateway"
+  },
+  {
+   "name": "Pago Fácil",
+   "aliases": [
+    "pago facil"
+   ],
+   "judge": "heisenbug",
+   "why": "Argentine payment gateway"
+  },
+  {
+   "name": "PayConex",
+   "aliases": [
+    "pay conex"
+   ],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "PayGate",
+   "aliases": [
+    "pay gate xml"
+   ],
+   "judge": "heisenbug",
+   "why": "South African gateway"
+  },
+  {
+   "name": "Paymentez",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "SafeCharge",
+   "aliases": [
+    "safe charge"
+   ],
+   "judge": "heisenbug",
+   "why": "payment processor"
+  },
+  {
+   "name": "SoEasyPay",
+   "aliases": [
+    "so easy pay"
+   ],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "Viaklix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Elavon payment gateway"
+  },
+  {
+   "name": "Axcess MS",
+   "aliases": [
+    "axcessms"
+   ],
+   "judge": "heisenbug",
+   "why": "payment gateway"
+  },
+  {
+   "name": "PagSeguro",
+   "aliases": [],
+   "judge": "race",
+   "why": "Brazilian payment processor"
+  },
+  {
+   "name": "Token.io",
+   "aliases": [
+    "tokenio"
+   ],
+   "judge": "heisenbug",
+   "why": "open banking payments platform"
+  },
+  {
+   "name": "Cecabank",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "bank; gateway name unclear"
+  },
+  {
+   "name": "PlacetoPay",
+   "aliases": [
+    "placetopay"
+   ],
+   "judge": "heisenbug",
+   "why": "payment platform"
+  },
+  {
+   "name": "Amazon Payment Services",
+   "aliases": [
+    "payment_aps"
+   ],
+   "judge": "heisenbug",
+   "why": "Amazon payment gateway"
+  },
+  {
+   "name": "Forte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Forte payment processor"
+  },
+  {
+   "name": "Fortis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ambiguous; bank vs gateway"
+  },
+  {
+   "name": "Merchantware",
+   "aliases": [
+    "merchant_ware"
+   ],
+   "judge": "heisenbug",
+   "why": "Payment gateway"
+  },
+  {
+   "name": "Optimal Payments",
+   "aliases": [
+    "optimal_payment"
+   ],
+   "judge": "heisenbug",
+   "why": "Payment processor"
+  },
+  {
+   "name": "Pac-Net Raven",
+   "aliases": [
+    "pac_net_raven"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure gateway, unsure"
+  },
+  {
+   "name": "Cashnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Campus payment gateway, unsure"
+  },
+  {
+   "name": "CashToCode",
+   "aliases": [
+    "cashtocode"
+   ],
+   "judge": "heisenbug",
+   "why": "Voucher payment method"
+  },
+  {
+   "name": "Blackhawk Network",
+   "aliases": [
+    "blackhawknetwork"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Gift card network, borderline"
+  },
+  {
+   "name": "Hyperswitch",
+   "aliases": [],
+   "judge": "race",
+   "why": "Open-source payment switch"
+  },
+  {
+   "name": "CashU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Prepaid online payment"
+  },
+  {
+   "name": "MoneyPass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ATM network"
+  },
+  {
+   "name": "Allpoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ATM network"
+  },
+  {
+   "name": "GreenZap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct e-payment system"
+  },
+  {
+   "name": "Hundi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Informal transfer instrument"
+  },
+  {
+   "name": "Interledger",
+   "aliases": [],
+   "judge": "race",
+   "why": "Open payment protocol"
+  },
+  {
+   "name": "InternetCash.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Prepaid internet payment"
+  },
+  {
+   "name": "LankaQR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "National QR payment scheme"
+  },
+  {
+   "name": "LevelUp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile payment platform"
+  },
+  {
+   "name": "Mir Pay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile wallet"
+  },
+  {
+   "name": "MobiKwik",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian wallet"
+  },
+  {
+   "name": "Nexi",
+   "aliases": [],
+   "judge": "race",
+   "why": "Payment processor"
+  },
+  {
+   "name": "NAVER Pay",
+   "aliases": [],
+   "judge": "race",
+   "why": "Korean wallet"
+  },
+  {
+   "name": "Ria Money Transfer",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Remittance company, borderline"
+  },
+  {
+   "name": "Samsung Wallet",
+   "aliases": [
+    "Samsung Pay"
+   ],
+   "judge": "npe",
+   "why": "Mobile wallet"
+  },
+  {
+   "name": "Sage Pay",
+   "aliases": [],
+   "judge": "race",
+   "why": "Payment gateway"
+  },
+  {
+   "name": "Speedpass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Fob payment system"
+  },
+  {
+   "name": "SWIFT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Interbank messaging network"
+  },
+  {
+   "name": "Touch 'n Go eWallet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Malaysian wallet"
+  },
+  {
+   "name": "Unistream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Remittance service, borderline"
+  },
+  {
+   "name": "Visa",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Card network"
+  },
+  {
+   "name": "Xoom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Remittance service, borderline"
+  },
+  {
+   "name": "Yape",
+   "aliases": [],
+   "judge": "race",
+   "why": "Peruvian mobile payments"
+  },
+  {
+   "name": "Zong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile payments provider"
+  },
+  {
+   "name": "Zolotaya Korona",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Russian payment system"
+  },
+  {
+   "name": "Magnetic secure transmission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile payment technology, borderline"
+  },
+  {
+   "name": "EZ-Link",
+   "aliases": [],
+   "judge": "race",
+   "why": "Singapore stored-value payments"
+  },
+  {
+   "name": "BancNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Philippine interbank network"
+  },
+  {
+   "name": "Bancontact",
+   "aliases": [],
+   "judge": "race",
+   "why": "Belgian debit scheme"
+  },
+  {
+   "name": "BillDesk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian payment gateway"
+  },
+  {
+   "name": "ALTO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Interbank network, unclear"
+  },
+  {
+   "name": "MNET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Interbank network, unclear"
+  },
+  {
+   "name": "SUM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "interbank ATM network"
+  },
+  {
+   "name": "Nationlink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "interbank network"
+  },
+  {
+   "name": "Banco24Horas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Brazilian ATM network"
+  },
+  {
+   "name": "EBA Clearing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "operator of clearing systems"
+  },
+  {
+   "name": "Nagad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bangladeshi mobile payment service"
+  },
+  {
+   "name": "GoPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indonesian e-wallet"
+  },
+  {
+   "name": "Heartland Payment Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "processor, company not scheme"
+  },
+  {
+   "name": "Mangopay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "payment platform"
+  },
+  {
+   "name": "PayMe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "HSBC wallet"
+  },
+  {
+   "name": "Paym",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK mobile payment scheme"
+  },
+  {
+   "name": "Paysbuy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Thai payment gateway"
+  },
+  {
+   "name": "SumUp",
+   "aliases": [],
+   "judge": "race",
+   "why": "payment processor"
+  },
+  {
+   "name": "T2 (settlement system)",
+   "aliases": [
+    "TARGET Services"
+   ],
+   "judge": "heisenbug",
+   "why": "Eurosystem settlement platform"
+  },
+  {
+   "name": "Remita",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Nigerian payment platform"
+  },
+  {
+   "name": "Belkart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Belarusian card scheme"
+  },
+  {
+   "name": "BRICS Pay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "proposed, unclear if system"
+  },
+  {
+   "name": "Sistema de Pagamentos em Moeda Local",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "local currency payment system"
+  },
+  {
+   "name": "SUCRE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "regional clearing system"
+  },
+  {
+   "name": "SberPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sber mobile payment"
+  },
+  {
+   "name": "E-Dirham",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UAE government payment system"
+  },
+  {
+   "name": "Billing and Settlement Plan",
+   "aliases": [
+    "BSP"
+   ],
+   "judge": "heisenbug",
+   "why": "IATA airline settlement system"
+  },
+  {
+   "name": "Universal Air Travel Plan",
+   "aliases": [
+    "UATP"
+   ],
+   "judge": "heisenbug",
+   "why": "airline-owned payment network"
+  },
+  {
+   "name": "Peppercoin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "micropayment scheme"
+  },
+  {
+   "name": "Merchant Customer Exchange",
+   "aliases": [
+    "MCX"
+   ],
+   "judge": "heisenbug",
+   "why": "merchant mobile payment platform"
+  },
+  {
+   "name": "Clinkle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "defunct mobile payment app"
+  },
+  {
+   "name": "Wizzit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "mobile payment service"
+  },
+  {
+   "name": "Wirecard",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "processor company"
+  },
+  {
+   "name": "Digital River",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "commerce platform, borderline"
+  },
+  {
+   "name": "Thunes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "cross-border payment network"
+  },
+  {
+   "name": "Xsolla",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "game payments platform"
+  },
+  {
+   "name": "Thai QR Payment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "national QR scheme"
+  },
+  {
+   "name": "QR Ph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Philippine QR standard"
+  },
+  {
+   "name": "UnionPay",
+   "aliases": [],
+   "judge": "npe",
+   "why": "card network"
+  },
+  {
+   "name": "Mir",
+   "aliases": [
+    "Russian National Card Payment System",
+    "Mir Pay"
+   ],
+   "judge": "leak",
+   "why": "Russian card scheme"
+  },
+  {
+   "name": "Eagle Cash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "campus stored-value scheme"
+  },
+  {
+   "name": "K-CASH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean electronic cash"
+  },
+  {
+   "name": "Lingnan Pass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Guangdong transit payment card"
+  },
+  {
+   "name": "Bir ecosystem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "unclear payment ecosystem"
+  },
+  {
+   "name": "Express Payment System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "generic name, unclear"
+  },
+  {
+   "name": "LeoPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure; unsure it is a scheme"
+  },
+  {
+   "name": "Pan-African Payment and Settlement System",
+   "aliases": [
+    "PAPSS"
+   ],
+   "judge": "race",
+   "why": "pan-African settlement scheme"
+  },
+  {
+   "name": "PayBox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "mobile payment service"
+  },
+  {
+   "name": "PayCash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Russian e-money system"
+  },
+  {
+   "name": "Payonline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "possibly just a processor"
+  },
+  {
+   "name": "Dinarak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure; unclear scheme"
+  },
+  {
+   "name": "Google Wallet",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Google mobile wallet"
+  },
+  {
+   "name": "Google Pay Send",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google P2P payment service"
+  },
+  {
+   "name": "GrabPay",
+   "aliases": [
+    "GrabPay Wallet"
+   ],
+   "judge": "race",
+   "why": "Grab's wallet"
+  },
+  {
+   "name": "Interac e-Transfer",
+   "aliases": [],
+   "judge": "race",
+   "why": "Canadian bank transfer service"
+  },
+  {
+   "name": "Angadia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "informal courier money transfer"
+  },
+  {
+   "name": "Unified Settlement Information Space",
+   "aliases": [
+    "ERIP"
+   ],
+   "judge": "heisenbug",
+   "why": "Belarus national payment system"
+  },
+  {
+   "name": "Visa Buxx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "prepaid card product, not scheme"
+  },
+  {
+   "name": "1Link",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pakistan interbank switch"
+  },
+  {
+   "name": "National Automated Clearing House",
+   "aliases": [
+    "NACH"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Indian ACH; not the US ACH"
+  },
+  {
+   "name": "Open Payment Initiative",
+   "aliases": [
+    "OPI"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "POS protocol standard, unsure"
+  },
+  {
+   "name": "BHIM",
+   "aliases": [],
+   "judge": "race",
+   "why": "UPI-based payment app"
+  },
+  {
+   "name": "Maya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Philippine fintech; ambiguous"
+  },
+  {
+   "name": "SBPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure mobile payment"
+  },
+  {
+   "name": "Zong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "carrier billing provider"
+  },
+  {
+   "name": "Hubtel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ghana payments platform"
+  },
+  {
+   "name": "Kuapay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure mobile payment"
+  },
+  {
+   "name": "BharatPe",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian merchant payment platform"
+  },
+  {
+   "name": "Smscoin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SMS payment aggregator"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "copy-protection": [
+  {
+   "name": "Analog Protection System",
+   "aliases": [
+    "APS",
+    "Macrovision"
+   ],
+   "judge": "leak",
+   "why": "Macrovision analog video copy protection"
+  },
+  {
+   "name": "Copyguard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named video copy protection scheme"
+  },
+  {
+   "name": "MV-Gard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named video copy protection scheme"
+  },
+  {
+   "name": "Coral Consortium",
+   "aliases": [
+    "Coral"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Interoperability body, not scheme"
+  },
+  {
+   "name": "Rights Object Acquisition Protocol",
+   "aliases": [
+    "ROAP"
+   ],
+   "judge": "heisenbug",
+   "why": "OMA DRM licence acquisition protocol"
+  },
+  {
+   "name": "MultiSwap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named DRM system"
+  },
+  {
+   "name": "Qflix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named DVD DRM system"
+  },
+  {
+   "name": "Themida",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named software protector"
+  },
+  {
+   "name": "VMProtect",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named software protector"
+  },
+  {
+   "name": "Sentinel HASP",
+   "aliases": [
+    "HASP",
+    "Sentinel"
+   ],
+   "judge": "leak",
+   "why": "Named hardware dongle"
+  },
+  {
+   "name": "Wibu CodeMeter",
+   "aliases": [
+    "CodeMeter"
+   ],
+   "judge": "race",
+   "why": "Named dongle licensing system"
+  },
+  {
+   "name": "Steam CEG",
+   "aliases": [
+    "Custom Executable Generation"
+   ],
+   "judge": "race",
+   "why": "Named Steam executable protection"
+  },
+  {
+   "name": "Hardlock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named hardware dongle"
+  }
+ ]
+}

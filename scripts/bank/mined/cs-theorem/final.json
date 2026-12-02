@@ -1,0 +1,752 @@
+{
+ "cs-theorem": [
+  {
+   "name": "Blum's speedup theorem",
+   "aliases": [
+    "Speedup theorem",
+    "Blum speedup theorem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cook–Levin theorem",
+   "aliases": [
+    "Cook's theorem",
+    "Cook-Levin theorem"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Fagin's theorem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gap theorem",
+   "aliases": [
+    "Borodin's gap theorem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Karp–Lipton theorem",
+   "aliases": [
+    "Karp-Lipton theorem"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Linear speedup theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mahaney's theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Master theorem",
+   "aliases": [
+    "Master theorem (analysis of algorithms)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Max/min CSP/Ones classification theorems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "No free lunch theorem",
+   "aliases": [
+    "No free lunch in search and optimization"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PCP theorem",
+   "aliases": [
+    "Probabilistically checkable proof theorem"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Pseudorandom generator theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Savitch's theorem",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Schaefer's dichotomy theorem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sensitivity theorem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sipser–Lautemann theorem",
+   "aliases": [
+    "Sipser-Lautemann theorem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Space hierarchy theorem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Time hierarchy theorem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Structured program theorem",
+   "aliases": [
+    "Böhm–Jacopini theorem",
+    "Böhm-Jacopini theorem"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Threshold theorem",
+   "aliases": [
+    "Quantum threshold theorem"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Toda's theorem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Union theorem",
+   "aliases": [
+    "McCreight–Meyer union theorem",
+    "McCreight-Meyer union theorem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Valiant–Vazirani theorem",
+   "aliases": [
+    "Valiant-Vazirani theorem"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Approximate max-flow min-cut theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compactness theorem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Courcelle's theorem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Deduction theorem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gödel's completeness theorem",
+   "aliases": [
+    "Godel's completeness theorem"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gödel's incompleteness theorems",
+   "aliases": [
+    "Gödel's incompleteness theorem",
+    "Godel's incompleteness theorems"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Greibach's theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Herbrand's theorem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kamp's theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lawvere's fixed-point theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lindström's theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Löb's theorem",
+   "aliases": [
+    "Lob's theorem"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Löwenheim–Skolem theorem",
+   "aliases": [
+    "Löwenheim-Skolem theorem",
+    "Lowenheim-Skolem theorem"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Solovay–Kitaev theorem",
+   "aliases": [
+    "Solovay-Kitaev theorem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tarski's undefinability theorem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ugly duckling theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Infinite monkey theorem",
+   "aliases": [
+    "Monkey theorem"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Barwise compactness theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Minimax theorem",
+   "aliases": [
+    "Von Neumann minimax theorem"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pataraia's theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Van Benthem's theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gabbay's separation theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Full-employment theorem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Blum's speedup theorem",
+    "b": "Linear speedup theorem",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Blum's speedup theorem",
+    "b": "PCP theorem",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cook–Levin theorem",
+    "b": "Fagin's theorem",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cook–Levin theorem",
+    "b": "Mahaney's theorem",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cook–Levin theorem",
+    "b": "Savitch's theorem",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cook–Levin theorem",
+    "b": "Toda's theorem",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cook–Levin theorem",
+    "b": "Courcelle's theorem",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cook–Levin theorem",
+    "b": "Greibach's theorem",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cook–Levin theorem",
+    "b": "Herbrand's theorem",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cook–Levin theorem",
+    "b": "Kamp's theorem",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cook–Levin theorem",
+    "b": "Löb's theorem",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cook–Levin theorem",
+    "b": "Pataraia's theorem",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fagin's theorem",
+    "b": "Mahaney's theorem",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fagin's theorem",
+    "b": "Savitch's theorem",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fagin's theorem",
+    "b": "Toda's theorem",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fagin's theorem",
+    "b": "Courcelle's theorem",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fagin's theorem",
+    "b": "Greibach's theorem",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fagin's theorem",
+    "b": "Herbrand's theorem",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fagin's theorem",
+    "b": "Kamp's theorem",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fagin's theorem",
+    "b": "Löb's theorem",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fagin's theorem",
+    "b": "Pataraia's theorem",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gap theorem",
+    "b": "PCP theorem",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gap theorem",
+    "b": "Kamp's theorem",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahaney's theorem",
+    "b": "Savitch's theorem",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahaney's theorem",
+    "b": "Toda's theorem",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahaney's theorem",
+    "b": "Courcelle's theorem",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahaney's theorem",
+    "b": "Greibach's theorem",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahaney's theorem",
+    "b": "Herbrand's theorem",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahaney's theorem",
+    "b": "Kamp's theorem",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahaney's theorem",
+    "b": "Löb's theorem",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahaney's theorem",
+    "b": "Infinite monkey theorem",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahaney's theorem",
+    "b": "Pataraia's theorem",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Savitch's theorem",
+    "b": "Toda's theorem",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Savitch's theorem",
+    "b": "Courcelle's theorem",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Savitch's theorem",
+    "b": "Greibach's theorem",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Savitch's theorem",
+    "b": "Herbrand's theorem",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Savitch's theorem",
+    "b": "Kamp's theorem",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Savitch's theorem",
+    "b": "Löb's theorem",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Savitch's theorem",
+    "b": "Pataraia's theorem",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Space hierarchy theorem",
+    "b": "Time hierarchy theorem",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Toda's theorem",
+    "b": "Courcelle's theorem",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Toda's theorem",
+    "b": "Greibach's theorem",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Toda's theorem",
+    "b": "Herbrand's theorem",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Toda's theorem",
+    "b": "Kamp's theorem",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Toda's theorem",
+    "b": "Löb's theorem",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Toda's theorem",
+    "b": "Pataraia's theorem",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Union theorem",
+    "b": "Deduction theorem",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Compactness theorem",
+    "b": "Gödel's completeness theorem",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Compactness theorem",
+    "b": "Barwise compactness theorem",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Courcelle's theorem",
+    "b": "Greibach's theorem",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courcelle's theorem",
+    "b": "Herbrand's theorem",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courcelle's theorem",
+    "b": "Kamp's theorem",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courcelle's theorem",
+    "b": "Löb's theorem",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courcelle's theorem",
+    "b": "Pataraia's theorem",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gödel's completeness theorem",
+    "b": "Gödel's incompleteness theorems",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Greibach's theorem",
+    "b": "Herbrand's theorem",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Greibach's theorem",
+    "b": "Kamp's theorem",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Greibach's theorem",
+    "b": "Löb's theorem",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Greibach's theorem",
+    "b": "Pataraia's theorem",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Herbrand's theorem",
+    "b": "Kamp's theorem",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Herbrand's theorem",
+    "b": "Löb's theorem",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Herbrand's theorem",
+    "b": "Pataraia's theorem",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kamp's theorem",
+    "b": "Löb's theorem",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kamp's theorem",
+    "b": "Pataraia's theorem",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Löb's theorem",
+    "b": "Pataraia's theorem",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "cs-theorem": [
+   "theorem",
+   "lemma",
+   "complexity",
+   "computability",
+   "computer science"
+  ]
+ }
+}

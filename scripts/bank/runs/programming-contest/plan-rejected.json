@@ -1,0 +1,73 @@
+{
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py programming-contest` exited 1: ppend((f\"{spec['tree']}/{spec['file']} (registry lines)\", extract(spec), BATCH))\n                                                                        ~~~~~~~^^^^^^\n  File \"/Users/axvon/nullion/scripts/harvest.py\", line 239, in extract\n    raise RuntimeError(f\"extract {where}: not a whole-file registry ({f.suffix or 'no suffix'}), so the plan must say \"\n                       f\"\\\"partial\\\": <why the regex takes only some of its lines>\")\nRuntimeError: extract src/awesome-cp/README.md: not a whole-file registry (.md), so the plan must say \"partial\": <why the regex takes only some of its lines>",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "lnishan/awesome-competitive-programming",
+    "dir": "awesome-cp",
+    "paths": [
+     "README.md"
+    ]
+   }
+  ],
+  "heads": [
+   "Olympiad",
+   "Contest",
+   "Online Judge",
+   "Code Jam",
+   "Cup"
+  ],
+  "trees": [
+   "src/awesome-cp"
+  ],
+  "extract": [
+   {
+    "tree": "src/awesome-cp",
+    "file": "README.md",
+    "regex": "^\\s*[*-] \\[([^\\]]+)\\]\\("
+   }
+  ],
+  "wiki": [
+   "Category:Programming contests"
+  ],
+  "context": [
+   "programming contest",
+   "online judge",
+   "competitive programming",
+   "programming competition"
+  ],
+  "covers": {
+   "school olympiads": [
+    "Category:Programming contests",
+    "src/awesome-cp"
+   ],
+   "university contests": [
+    "Category:Programming contests",
+    "src/awesome-cp"
+   ],
+   "company-run contests": [
+    "Category:Programming contests",
+    "src/awesome-cp"
+   ],
+   "online judges": [
+    "src/awesome-cp",
+    "Category:Programming contests"
+   ],
+   "practice and interview platforms": [
+    "src/awesome-cp"
+   ],
+   "marathon and heuristic contests": [
+    "Category:Programming contests",
+    "src/awesome-cp"
+   ],
+   "code-golf and puzzle contests": [
+    "Category:Programming contests",
+    "src/awesome-cp"
+   ],
+   "judging systems": [
+    "src/awesome-cp",
+    "Category:Programming contests"
+   ]
+  }
+ }
+}

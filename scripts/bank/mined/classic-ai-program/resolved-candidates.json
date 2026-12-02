@@ -1,0 +1,196 @@
+{
+ "classic-ai-program": [
+  {
+   "name": "Rog-O-Matic",
+   "aliases": [
+    "Rogomatic"
+   ],
+   "judge": "race",
+   "why": "1981 Rogue-playing program"
+  },
+  {
+   "name": "Jabberwacky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named chatbot, 1988"
+  },
+  {
+   "name": "HOL",
+   "aliases": [
+    "HOL proof assistant",
+    "HOL Light"
+   ],
+   "judge": "race",
+   "why": "HOL theorem prover family"
+  },
+  {
+   "name": "MACE",
+   "aliases": [
+    "Models And Counter-Examples"
+   ],
+   "judge": "heisenbug",
+   "why": "McCune model finder, 1994"
+  },
+  {
+   "name": "Waffles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ML toolkit, release date unsure"
+  },
+  {
+   "name": "mlpy",
+   "aliases": [
+    "Mlpy"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ML library, ~2008, unsure"
+  },
+  {
+   "name": "ADALINE",
+   "aliases": [],
+   "judge": "race",
+   "why": "Widrow 1960 learning system"
+  },
+  {
+   "name": "Perceptron",
+   "aliases": [
+    "Mark I Perceptron"
+   ],
+   "judge": "npe",
+   "why": "Mark I Perceptron system"
+  },
+  {
+   "name": "Lernmatrix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Steinbuch 1961 associative memory"
+  },
+  {
+   "name": "Infer.NET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Microsoft inference framework, 2008"
+  },
+  {
+   "name": "Deep Blue",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "IBM chess computer, 1997"
+  },
+  {
+   "name": "Hearsay-II",
+   "aliases": [
+    "HEARSAY-II"
+   ],
+   "judge": "race",
+   "why": "CMU speech understanding system"
+  },
+  {
+   "name": "DUAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "cognitive architecture, 1990s"
+  },
+  {
+   "name": "Advice taker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "McCarthy proposed system, not built"
+  },
+  {
+   "name": "Radiant AI",
+   "aliases": [],
+   "judge": "race",
+   "why": "Oblivion NPC AI system"
+  },
+  {
+   "name": "Virtual Woman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named chatbot software"
+  },
+  {
+   "name": "Lenny",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "telemarketer-baiting chatbot"
+  },
+  {
+   "name": "Mlpack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ML library, 2011"
+  },
+  {
+   "name": "Never-Ending Language Learning",
+   "aliases": [
+    "NELL"
+   ],
+   "judge": "race",
+   "why": "CMU learning system, 2010"
+  },
+  {
+   "name": "PSIPRED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "neural-net structure predictor, 1999"
+  },
+  {
+   "name": "Jpred",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "neural-net structure predictor, 1998"
+  },
+  {
+   "name": "XSB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Prolog system, AI tie unclear"
+  },
+  {
+   "name": "YAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Prolog system, AI tie unclear"
+  },
+  {
+   "name": "Parlog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "logic language, AI tie unclear"
+  },
+  {
+   "name": "KL1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Fifth Generation logic language"
+  },
+  {
+   "name": "Fril",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "fuzzy logic language, unsure"
+  },
+  {
+   "name": "Flora-2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "knowledge representation system"
+  },
+  {
+   "name": "ProbLog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "probabilistic logic system, 2007"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "copy-protection",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-12-02T23:08:37+00:00",
+   "seconds": 8,
+   "pipeline": 1,
+   "commit": "2f61dfc2+dirty",
+   "finished": "2026-12-02T23:08:45+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-12-02T23:08:45+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "2f61dfc2+dirty",
+   "finished": "2026-12-02T23:08:45+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-12-02T23:08:45+00:00",
+   "seconds": 33,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:09:18+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-12-02T23:09:18+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:09:18+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-12-02T23:09:18+00:00",
+   "seconds": 9,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:09:27+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-12-02T23:09:27+00:00",
+   "seconds": 15,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:09:42+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-02T23:09:42+00:00",
+   "seconds": 15,
+   "pipeline": 1,
+   "commit": "ac9d3e8d",
+   "finished": "2026-12-02T23:09:57+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-12-02T23:44:40+00:00",
+   "seconds": 44,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:45:24+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-02T23:45:24+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:45:24+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-12-02T23:45:24+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:45:24+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-02T23:45:24+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:45:24+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-12-02T23:45:24+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:45:24+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 80, pass B kept 80 of 243 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "28/28 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "head 11/13 well-known probe answers playable (85%, bar 75% for claude-sonnet-5-5); all depths 52/71 (73%); 16 Inbox-only, 3 added to the Inbox; misses: CPPM, Irdeto, OMA DRM, Verimatrix, SDMI, Microsoft Reader DRM, Arxan, Armadillo, Rockey, Sentinel SuperPro, V-Max!, Vorpal ... (design/recall/copy-protection-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "68/91 answers have an article (0 found now) (75%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 19/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/copy-protection.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Video Encoded Invisible Light; Lenslok): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 243,
+  "summary": "copy-protection: 239 mined lines from 4 sources -> 1 batches in scripts/bank/mined/copy-protection"
+ },
+ "filter": [
+  "batch-00.a: 80 kept",
+  "batch-00.b: 80 kept"
+ ],
+ "compare": "copy-protection: 73 agreed, 13 disputed (15%) across 1 batches",
+ "escalate": "13 disputes in 1 calls -> 13 kept (1 low-confidence -> Inbox), 0 dropped",
+ "samename": "6 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Video Encoded Invisible Light",
+  "womm": [
+   "Lenslok"
+  ]
+ },
+ "merge": "85 tiered answers, 1 in the Inbox",
+ "aliases": "1 categories: 10 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "copy-protection: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "21 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/copy-protection.md)",
+ "recall": {
+  "head_share": 0.846,
+  "head_n": 13,
+  "bar": 0.75,
+  "writer": "claude-sonnet-5-5",
+  "playable": 52,
+  "real": 71,
+  "inbox_only": 16,
+  "added": 3,
+  "not_members": 2,
+  "report": "design/recall/copy-protection-probe.md"
+ },
+ "links": "68/91 answers have an article (0 found now)",
+ "search": "copy-protection: 91 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/copy-protection.md"
+}

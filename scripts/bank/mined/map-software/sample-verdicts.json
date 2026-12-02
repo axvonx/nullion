@@ -1,0 +1,102 @@
+{
+ "ArcGIS": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in the scope spec's Out-of-scope-free desktop/web GIS examples as npe (many people know it), not leak; ArcGIS Pro and the ArcGIS article are source-backed."
+ },
+ "SAGA GIS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Desktop GIS in scope; source lines in Wikipedia GIS and Free GIS categories; specialist-level recognition fits race."
+ },
+ "kepler.gl": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Web geospatial visualization/mapping tool; awesome-geospatial registry line; specialists know it."
+ },
+ "GPSBabel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GPS data and navigation software in the Satellite navigation and Free GIS categories; race fits specialists who use it."
+ },
+ "react-map-gl": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named web map client library (React wrapper for map GL engines) in the awesome-geospatial registry; specialist web-dev tier."
+ },
+ "KartaView": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Crowdsourced street-imagery map platform in Web mapping and Mobile route-planning categories; race fits specialists."
+ },
+ "rayshader": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named R geospatial visualization package in the awesome-geospatial registry; it is known to GIS/R users, so heisenbug is too deep."
+ },
+ "RustGIS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named GIS software project in Free GIS and GIS categories with a Wikipedia article; obscure, so heisenbug fits."
+ },
+ "MapLibre GL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Web map client library in the awesome-geospatial registry; MapLibre GL Native is a distinct engine project and is listed only as an alias; race is plausible for specialists."
+ },
+ "Neshan": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Consumer navigation/map app in the Mobile route-planning category; widely used in Iran, so heisenbug is too deep."
+ },
+ "Apache SIS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Apache geospatial information library in the awesome-geospatial registry; niche enough for heisenbug. The 'Spatial Information System' alias is a generic expansion and is not kept as a separate entry."
+ },
+ "3D World Atlas": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named virtual globe program in the Virtual globes category with its own Wikipedia article; obscure, so heisenbug fits."
+ },
+ "ArcExplorer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical Esri GIS viewer in the Esri software and GIS categories; obscure, so heisenbug fits."
+ },
+ "pg_featureserv": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named PostGIS-backed OGC features server in the awesome-geospatial registry; niche, so heisenbug fits."
+ },
+ "Natural Earth": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named map data project in the Geographical technology category with its own article; domain people know it, so leak fits."
+ },
+ "StreetComplete": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named OpenStreetMap editing app in the OpenStreetMap and Free GIS categories; race fits OSM specialists."
+ },
+ "EarthBrowser": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named virtual globe program in the Virtual globes category with its own article; obscure, so heisenbug fits."
+ },
+ "GeoServer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named GIS server in Free GIS and GIS categories; listed as npe in the scope examples."
+ },
+ "Ushahidi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named crowdsourced crisis-mapping platform in the Web mapping and OpenStreetMap categories; race fits specialists."
+ },
+ "ArcMap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Esri desktop GIS in the Esri software and GIS categories; domain people know it, so leak fits."
+ }
+}

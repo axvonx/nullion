@@ -1,0 +1,791 @@
+{
+ "classic-ai-program": [
+  {
+   "name": "Chinook",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Logistello",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Blondie24",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Polaris",
+   "aliases": [
+    "Polaris poker bot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "KingsRow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mephisto",
+   "aliases": [
+    "Mephisto chess computer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stockfish",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Komodo",
+   "aliases": [
+    "Komodo chess"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TD-Gammon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Akinator",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CHAOS",
+   "aliases": [
+    "CHAOS chess"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Los Alamos chess",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ELIZA",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PARRY",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cleverbot",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ALICE",
+   "aliases": [
+    "Artificial Linguistic Internet Computer Entity"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Dr. Sbaitso",
+   "aliases": [
+    "Dr Sbaitso",
+    "Sbaitso"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Racter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mark V. Shaney",
+   "aliases": [
+    "Mark V Shaney"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MegaHAL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FreeHAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ultra Hal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SmarterChild",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Eugene Goostman",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Albert One",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Verbot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pandorabots",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SimSimi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fred",
+   "aliases": [
+    "Fred the Webmate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GUS",
+   "aliases": [
+    "Genial Understander System"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Agent Ruby",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SGT STAR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kuki",
+   "aliases": [
+    "Kuki AI",
+    "Mitsuku"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DENDRAL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "General Problem Solver",
+   "aliases": [
+    "GPS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Logic Theorist",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Information Processing Language",
+   "aliases": [
+    "IPL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Planner",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SHRDLU",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "STUDENT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shakey",
+   "aliases": [
+    "Shakey the robot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "STRIPS",
+   "aliases": [
+    "Stanford Research Institute Problem Solver"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LIFER/LADDER",
+   "aliases": [
+    "LIFER",
+    "LADDER"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MYCIN",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "XCON",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CADUCEUS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLIPS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FuzzyCLIPS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DXplain",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HYPO",
+   "aliases": [
+    "HYPO CBR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INTERNIST-1",
+   "aliases": [
+    "Internist-I"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jess",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VP-Expert",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHINE",
+   "aliases": [
+    "SHINE Expert System"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shyster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Split Up",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACL2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "E",
+   "aliases": [
+    "E theorem prover"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HOL Light",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Isabelle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Jape",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KeY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Matita",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Metamath",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Otter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Paradox",
+   "aliases": [
+    "Paradox theorem prover"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PhoX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PVS",
+   "aliases": [
+    "Prototype Verification System"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Prover9",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Coq",
+   "aliases": [
+    "Rocq"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SNARK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPASS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ALF",
+   "aliases": [
+    "ALF proof assistant"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Agda",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Automath",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LEGO",
+   "aliases": [
+    "LEGO proof assistant"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LCF",
+   "aliases": [
+    "Logic for Computable Functions"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MINLOG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mizar",
+   "aliases": [
+    "Mizar system"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nuprl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Twelf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "4CAPS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACT-R",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CHREST",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLARION",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Copycat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cyc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DAYDREAMER",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EPAM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FORR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LIDA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Procedural reasoning system",
+   "aliases": [
+    "PRS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SNePS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Soar",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Weka",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LIBSVM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Torch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MALLET",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Encog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JOONE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SNNS",
+   "aliases": [
+    "Stuttgart Neural Network Simulator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Theano",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apache Mahout",
+   "aliases": [
+    "Mahout"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ELKI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KNIME",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RapidMiner",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Orange",
+   "aliases": [
+    "Orange data mining"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shogun",
+   "aliases": [
+    "Shogun toolbox"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dlib",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Neuroph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NeuroSolutions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tanagra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vowpal Wabbit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GATE",
+   "aliases": [
+    "General Architecture for Text Engineering"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UIMA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Emergent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scikit-learn",
+   "aliases": [
+    "sklearn"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Peltarion Synapse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenNN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Neocognitron",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NETtalk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LeNet",
+   "aliases": [
+    "LeNet-5"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CMU Sphinx",
+   "aliases": [
+    "Sphinx"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Dragon NaturallySpeaking",
+   "aliases": [
+    "NaturallySpeaking"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DragonDictate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HTK",
+   "aliases": [
+    "Hidden Markov Model Toolkit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Shoebox",
+   "aliases": [
+    "Shoebox"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM ViaVoice",
+   "aliases": [
+    "ViaVoice"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Janus Recognition Toolkit",
+   "aliases": [
+    "JRTk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Julius",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kaldi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RWTH ASR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Regulus",
+   "aliases": [
+    "Regulus Grammar Compiler"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Prolog",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SWI-Prolog",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SICStus Prolog",
+   "aliases": [
+    "SICStus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Quintus Prolog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ECLiPSe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CycL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OCRopus",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

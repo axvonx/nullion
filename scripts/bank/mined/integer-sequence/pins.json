@@ -1,0 +1,37 @@
+{
+ "bitflip": {
+  "name": "Wedderburn–Etherington numbers",
+  "why": "A real OEIS sequence counting unordered binary trees (1, 1, 1, 2, 3, 6, 11, 23...), and almost no player would type it."
+ },
+ "womm": [],
+ "womm_none": "The famous sequences (Fibonacci, Recamán, Thue–Morse, look-and-say) are sincere answers for any tech-literate player, and the in-jokes like evil/odious numbers are too niche to count as a shared reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Gijswijt's sequence",
+    "why": "A real sequence that grows absurdly slowly, with a Numberphile following, so it is slightly more likely to be typed."
+   },
+   {
+    "name": "Euclid–Mullin sequence",
+    "why": "Real and well defined (smallest prime factor of the product of earlier terms plus 1), but only a few players would know it."
+   },
+   {
+    "name": "Katydid sequence",
+    "why": "A rare, verifiable OEIS-style name that almost nobody would reach for."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Evil numbers",
+    "kind": "joke",
+    "why": "Players who know the evil/odious pun from Winning Ways might type it for the joke, but it is too niche to be a shared in-joke."
+   },
+   {
+    "name": "Kolakoski sequence",
+    "kind": "insider",
+    "why": "Its self-describing run-length definition and open density question could draw show-offs, but it is more obscure than iconic."
+   }
+  ]
+ },
+ "womm_dropped": []
+}

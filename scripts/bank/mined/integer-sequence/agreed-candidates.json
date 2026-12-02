@@ -1,0 +1,1720 @@
+{
+ "integer-sequence": [
+  {
+   "name": "Abundant numbers",
+   "aliases": [
+    "abundant number"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Achilles numbers",
+   "aliases": [
+    "Achilles number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Alcuin's sequence",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Almost perfect numbers",
+   "aliases": [
+    "almost perfect number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Almost primes",
+   "aliases": [
+    "k-almost primes",
+    "almost prime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Alternating factorials",
+   "aliases": [
+    "Alternating factorial"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amicable numbers",
+   "aliases": [
+    "amicable pairs"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Arithmetic numbers",
+   "aliases": [
+    "arithmetic number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aronson's sequence",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Automorphic numbers",
+   "aliases": [
+    "automorphic number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Baum–Sweet sequence",
+   "aliases": [
+    "Baum-Sweet sequence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Beatty sequence",
+   "aliases": [
+    "Beatty sequences"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bell numbers",
+   "aliases": [
+    "Bell number"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Betrothed numbers",
+   "aliases": [
+    "quasi-amicable numbers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blum integers",
+   "aliases": [
+    "Blum integer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cake numbers",
+   "aliases": [
+    "cake number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Carmichael numbers",
+   "aliases": [
+    "Carmichael number"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Catalan numbers",
+   "aliases": [
+    "Catalan number"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Centered cube numbers",
+   "aliases": [
+    "centered cube number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Centered decagonal numbers",
+   "aliases": [
+    "centered decagonal number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Centered dodecahedral numbers",
+   "aliases": [
+    "centered dodecahedral number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Centered heptagonal numbers",
+   "aliases": [
+    "centered heptagonal number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Centered hexagonal numbers",
+   "aliases": [
+    "hex numbers",
+    "centered hexagonal number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Centered icosahedral numbers",
+   "aliases": [
+    "centered icosahedral number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Centered nonagonal numbers",
+   "aliases": [
+    "centered nonagonal number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Centered octagonal numbers",
+   "aliases": [
+    "centered octagonal number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Centered octahedral numbers",
+   "aliases": [
+    "centered octahedral number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Centered pentagonal numbers",
+   "aliases": [
+    "centered pentagonal number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Centered polygonal numbers",
+   "aliases": [
+    "centered polygonal number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Centered square numbers",
+   "aliases": [
+    "centered square number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Centered tetrahedral numbers",
+   "aliases": [
+    "centered tetrahedral number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Centered triangular numbers",
+   "aliases": [
+    "centered triangular number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Circular primes",
+   "aliases": [
+    "circular prime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Colossally abundant numbers",
+   "aliases": [
+    "colossally abundant number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Composite numbers",
+   "aliases": [
+    "composite number",
+    "composites"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Congruum",
+   "aliases": [
+    "congrua"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cube numbers",
+   "aliases": [
+    "cubes",
+    "perfect cubes",
+    "cubic numbers"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cullen numbers",
+   "aliases": [
+    "Cullen number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "De Bruijn sequence",
+   "aliases": [
+    "de Bruijn sequences"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Decagonal numbers",
+   "aliases": [
+    "decagonal number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dedekind numbers",
+   "aliases": [
+    "Dedekind number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Deficient numbers",
+   "aliases": [
+    "deficient number"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Delannoy numbers",
+   "aliases": [
+    "Delannoy number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Delicate primes",
+   "aliases": [
+    "delicate prime"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Derangement numbers",
+   "aliases": [
+    "subfactorial",
+    "derangements"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Dihedral primes",
+   "aliases": [
+    "dihedral prime"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dodecagonal numbers",
+   "aliases": [
+    "dodecagonal number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dodecahedral numbers",
+   "aliases": [
+    "dodecahedral number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Double Mersenne numbers",
+   "aliases": [
+    "double Mersenne number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Double factorials",
+   "aliases": [
+    "Double factorial"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Doubly triangular numbers",
+   "aliases": [
+    "doubly triangular number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dudeney numbers",
+   "aliases": [
+    "Dudeney number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ehrenfeucht–Mycielski sequence",
+   "aliases": [
+    "Ehrenfeucht-Mycielski sequence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elliptic divisibility sequence",
+   "aliases": [
+    "elliptic divisibility sequences"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Emirps",
+   "aliases": [
+    "emirp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Equidigital numbers",
+   "aliases": [
+    "equidigital number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erdős–Woods numbers",
+   "aliases": [
+    "Erdős–Woods number",
+    "Erdos-Woods numbers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Euclid numbers",
+   "aliases": [
+    "Euclid number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Euclid–Mullin sequence",
+   "aliases": [
+    "Euclid-Mullin sequence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Euler numbers",
+   "aliases": [
+    "Euler zigzag numbers",
+    "secant numbers",
+    "Euler number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Eulerian numbers",
+   "aliases": [
+    "Eulerian number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Evil numbers",
+   "aliases": [
+    "evil number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Exponential factorials",
+   "aliases": [
+    "Exponential factorial"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Extravagant numbers",
+   "aliases": [
+    "extravagant number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Factorial primes",
+   "aliases": [
+    "factorial prime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Factoriangular numbers",
+   "aliases": [
+    "factoriangular number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fermat numbers",
+   "aliases": [
+    "Fermat number"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Fermat pseudoprimes",
+   "aliases": [
+    "Fermat pseudoprime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fermi–Dirac primes",
+   "aliases": [
+    "Fermi–Dirac prime"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fibbinary numbers",
+   "aliases": [
+    "fibbinary number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fibonacci sequence",
+   "aliases": [
+    "Fibonacci numbers",
+    "Fibonacci"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Fibonacci primes",
+   "aliases": [
+    "Fibonacci prime"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Fibonorials",
+   "aliases": [
+    "Fibonorial"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fortunate numbers",
+   "aliases": [
+    "Fortunate number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Friedman numbers",
+   "aliases": [
+    "Friedman number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Friendly numbers",
+   "aliases": [
+    "friendly number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Frugal numbers",
+   "aliases": [
+    "frugal number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genocchi numbers",
+   "aliases": [
+    "Genocchi number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gijswijt's sequence",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Giuga numbers",
+   "aliases": [
+    "Giuga number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Golomb sequence",
+   "aliases": [
+    "Silverman's sequence",
+    "Golomb's sequence"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gould's sequence",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Göbel's sequence",
+   "aliases": [
+    "Gobel's sequence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Happy numbers",
+   "aliases": [
+    "happy number"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Harmonic divisor numbers",
+   "aliases": [
+    "Ore numbers",
+    "harmonic divisor number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harshad numbers",
+   "aliases": [
+    "Niven numbers",
+    "Harshad number"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hemiperfect numbers",
+   "aliases": [
+    "hemiperfect number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Heptagonal numbers",
+   "aliases": [
+    "heptagonal number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hexagonal numbers",
+   "aliases": [
+    "hexagonal number"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Highly abundant numbers",
+   "aliases": [
+    "highly abundant number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Highly composite numbers",
+   "aliases": [
+    "highly composite number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Highly cototient numbers",
+   "aliases": [
+    "highly cototient number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Highly powerful numbers",
+   "aliases": [
+    "highly powerful number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Highly totient numbers",
+   "aliases": [
+    "highly totient number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hofstadter sequence",
+   "aliases": [
+    "Hofstadter Q-sequence",
+    "Hofstadter Figure-Figure sequence",
+    "Hofstadter sequences"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Home primes",
+   "aliases": [
+    "home prime"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hyperfactorials",
+   "aliases": [
+    "Hyperfactorial"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hyperperfect numbers",
+   "aliases": [
+    "hyperperfect number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Icosahedral numbers",
+   "aliases": [
+    "icosahedral number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Idoneal numbers",
+   "aliases": [
+    "Euler's idoneal numbers",
+    "idoneal number",
+    "Euler's convenient numbers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Interprimes",
+   "aliases": [
+    "interprime"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jacobsthal numbers",
+   "aliases": [
+    "Jacobsthal number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jordan–Pólya numbers",
+   "aliases": [
+    "Jordan–Pólya number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Juggler sequence",
+   "aliases": [
+    "juggler sequences"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kaprekar numbers",
+   "aliases": [
+    "Kaprekar number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Keith numbers",
+   "aliases": [
+    "Keith number",
+    "repfigit numbers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kolakoski sequence",
+   "aliases": [
+    "Kolakoski"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lah numbers",
+   "aliases": [
+    "Lah number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lazy caterer's sequence",
+   "aliases": [
+    "central polygonal numbers"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Leonardo numbers",
+   "aliases": [
+    "Leonardo number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Leyland numbers",
+   "aliases": [
+    "Leyland number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lobb numbers",
+   "aliases": [
+    "Lobb number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Look-and-say sequence",
+   "aliases": [
+    "Conway sequence"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lucas numbers",
+   "aliases": [
+    "Lucas number"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Lucas sequence",
+   "aliases": [
+    "Lucas sequences U and V",
+    "Lucas sequences"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lucas–Carmichael numbers",
+   "aliases": [
+    "Lucas–Carmichael number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lucky numbers",
+   "aliases": [
+    "lucky number"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Lucky numbers of Euler",
+   "aliases": [
+    "Euler's lucky numbers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lychrel numbers",
+   "aliases": [
+    "Lychrel number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Löschian numbers",
+   "aliases": [
+    "Löschian number",
+    "Loeschian numbers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Markov numbers",
+   "aliases": [
+    "Markov number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Maximum-length sequence",
+   "aliases": [
+    "m-sequence",
+    "MLS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Meertens numbers",
+   "aliases": [
+    "Meertens number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mersenne primes",
+   "aliases": [
+    "Mersenne prime"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Mian–Chowla sequence",
+   "aliases": [
+    "Mian-Chowla sequence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moser–de Bruijn sequence",
+   "aliases": [
+    "Moser-de Bruijn sequence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Motzkin numbers",
+   "aliases": [
+    "Motzkin number"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Multiply perfect numbers",
+   "aliases": [
+    "multiply perfect number",
+    "multiperfect numbers"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Narayana numbers",
+   "aliases": [
+    "Narayana number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Narcissistic numbers",
+   "aliases": [
+    "Armstrong numbers",
+    "narcissistic number"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nonagonal numbers",
+   "aliases": [
+    "nonagonal number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Noncototients",
+   "aliases": [
+    "noncototient"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nonhypotenuse numbers",
+   "aliases": [
+    "nonhypotenuse number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nontotients",
+   "aliases": [
+    "nontotient"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Octagonal numbers",
+   "aliases": [
+    "octagonal number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Octahedral numbers",
+   "aliases": [
+    "octahedral number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Odious numbers",
+   "aliases": [
+    "odious number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ordered Bell numbers",
+   "aliases": [
+    "Fubini numbers",
+    "Ordered Bell number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Padovan sequence",
+   "aliases": [
+    "Padovan numbers"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Palindromic numbers",
+   "aliases": [
+    "palindromic number"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Palindromic primes",
+   "aliases": [
+    "palindromic prime"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pandigital numbers",
+   "aliases": [
+    "pandigital number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Parasitic numbers",
+   "aliases": [
+    "parasitic number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Partition numbers",
+   "aliases": [
+    "partition function",
+    "integer partitions"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pell numbers",
+   "aliases": [
+    "Pell number"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Pentagonal numbers",
+   "aliases": [
+    "pentagonal number"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Pentatope numbers",
+   "aliases": [
+    "pentatope number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Perfect digital invariants",
+   "aliases": [
+    "Perfect digital invariant"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Perfect numbers",
+   "aliases": [
+    "perfect number"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Perfect powers",
+   "aliases": [
+    "perfect power"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Perfect totient numbers",
+   "aliases": [
+    "perfect totient number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Permutable primes",
+   "aliases": [
+    "permutable prime",
+    "absolute primes"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pernicious numbers",
+   "aliases": [
+    "pernicious number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Perrin numbers",
+   "aliases": [
+    "Perrin number",
+    "Perrin sequence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polite numbers",
+   "aliases": [
+    "polite number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Poly-Bernoulli numbers",
+   "aliases": [
+    "poly-Bernoulli number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polydivisible numbers",
+   "aliases": [
+    "polydivisible number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Polygonal numbers",
+   "aliases": [
+    "polygonal number"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Powers of ten",
+   "aliases": [
+    "powers of 10",
+    "Powers of 10",
+    "power of 10"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Powers of two",
+   "aliases": [
+    "power of two",
+    "power of 2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Powerful numbers",
+   "aliases": [
+    "powerful number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Practical numbers",
+   "aliases": [
+    "practical number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Primary pseudoperfect numbers",
+   "aliases": [
+    "primary pseudoperfect number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Prime numbers",
+   "aliases": [
+    "primes",
+    "prime number"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Prime powers",
+   "aliases": [
+    "prime power"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Primeval numbers",
+   "aliases": [
+    "primeval number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Primorials",
+   "aliases": [
+    "primorial",
+    "Primorial"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Primorial primes",
+   "aliases": [
+    "primorial prime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pronic numbers",
+   "aliases": [
+    "oblong numbers",
+    "heteromecic numbers",
+    "pronic number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pyramidal numbers",
+   "aliases": [
+    "pyramidal number"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Quasiperfect numbers",
+   "aliases": [
+    "quasiperfect number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Recamán's sequence",
+   "aliases": [
+    "Recaman's sequence",
+    "Recamán sequence"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Refactorable numbers",
+   "aliases": [
+    "tau numbers",
+    "refactorable number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Regular numbers",
+   "aliases": [
+    "Hamming numbers",
+    "5-smooth numbers",
+    "regular number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Regular paperfolding sequence",
+   "aliases": [
+    "dragon curve sequence",
+    "paperfolding sequence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rencontres numbers",
+   "aliases": [
+    "rencontres number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Repdigits",
+   "aliases": [
+    "repdigit"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Repunits",
+   "aliases": [
+    "repunit"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Riesel numbers",
+   "aliases": [
+    "Riesel number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rudin–Shapiro sequence",
+   "aliases": [
+    "Rudin-Shapiro sequence",
+    "Golay–Rudin–Shapiro sequence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Schröder numbers",
+   "aliases": [
+    "large Schröder numbers",
+    "Schröder number",
+    "Schroder numbers"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Schröder–Hipparchus numbers",
+   "aliases": [
+    "little Schröder numbers",
+    "super-Catalan numbers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Self numbers",
+   "aliases": [
+    "Colombian numbers",
+    "self number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Self-descriptive numbers",
+   "aliases": [
+    "self-descriptive number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Semiperfect numbers",
+   "aliases": [
+    "semiperfect number",
+    "pseudoperfect numbers"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Semiprimes",
+   "aliases": [
+    "semiprime"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sierpiński numbers",
+   "aliases": [
+    "Sierpiński number",
+    "Sierpinski numbers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Smarandache–Wellin numbers",
+   "aliases": [
+    "Smarandache–Wellin number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Smith numbers",
+   "aliases": [
+    "Smith number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Smooth numbers",
+   "aliases": [
+    "smooth number",
+    "friable numbers"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sociable numbers",
+   "aliases": [
+    "sociable number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Somos sequence",
+   "aliases": [
+    "Somos sequences"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sphenic numbers",
+   "aliases": [
+    "sphenic number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Square numbers",
+   "aliases": [
+    "perfect squares",
+    "square number",
+    "squares"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Square pyramidal numbers",
+   "aliases": [
+    "square pyramidal number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Square triangular numbers",
+   "aliases": [
+    "square triangular number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Square-free integers",
+   "aliases": [
+    "squarefree numbers",
+    "square-free integer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Stanley sequence",
+   "aliases": [
+    "Stanley sequences"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star numbers",
+   "aliases": [
+    "centered hexagram numbers",
+    "star number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stella octangula numbers",
+   "aliases": [
+    "Stella octangula number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stirling numbers of the first kind",
+   "aliases": [
+    "unsigned Stirling numbers"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Stirling numbers of the second kind",
+   "aliases": [
+    "Stirling subset numbers"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Strobogrammatic numbers",
+   "aliases": [
+    "strobogrammatic number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Størmer numbers",
+   "aliases": [
+    "Størmer number",
+    "Stormer numbers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sublime numbers",
+   "aliases": [
+    "sublime number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sum-free sequence",
+   "aliases": [
+    "sum-free sequences"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Super-Poulet numbers",
+   "aliases": [
+    "Super-Poulet number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Superabundant numbers",
+   "aliases": [
+    "superabundant number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Superfactorials",
+   "aliases": [
+    "Superfactorial"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Superior highly composite numbers",
+   "aliases": [
+    "superior highly composite number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Superperfect numbers",
+   "aliases": [
+    "superperfect number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sylvester's sequence",
+   "aliases": [
+    "Sylvester sequence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telephone numbers",
+   "aliases": [
+    "involution numbers",
+    "telephone number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tetradic numbers",
+   "aliases": [
+    "tetradic number",
+    "4-way numbers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tetrahedral numbers",
+   "aliases": [
+    "tetrahedral number"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Thabit numbers",
+   "aliases": [
+    "Thabit number",
+    "321 numbers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thue–Morse sequence",
+   "aliases": [
+    "Thue-Morse sequence",
+    "Prouhet–Thue–Morse sequence"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Triangular numbers",
+   "aliases": [
+    "triangular number"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Truncatable primes",
+   "aliases": [
+    "truncatable prime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ulam numbers",
+   "aliases": [
+    "Ulam number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Undulating numbers",
+   "aliases": [
+    "undulating number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unitary perfect numbers",
+   "aliases": [
+    "unitary perfect number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Untouchable numbers",
+   "aliases": [
+    "untouchable number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Unusual numbers",
+   "aliases": [
+    "unusual number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vampire numbers",
+   "aliases": [
+    "vampire number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wall–Sun–Sun primes",
+   "aliases": [
+    "Wall–Sun–Sun prime"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wedderburn–Etherington numbers",
+   "aliases": [
+    "Wedderburn-Etherington numbers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Weird numbers",
+   "aliases": [
+    "weird number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Woodall numbers",
+   "aliases": [
+    "Woodall number"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zeisel numbers",
+   "aliases": [
+    "Zeisel number"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fibonacci numbers",
+   "aliases": [
+    "fibonacci sequence",
+    "fibonacci"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "prime numbers",
+   "aliases": [
+    "prime number",
+    "primes"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "odd numbers",
+   "aliases": [
+    "odd number"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "even numbers",
+   "aliases": [
+    "even number"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "powers of two",
+   "aliases": [
+    "power-of-2 number",
+    "power-of-two number",
+    "power of two"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "even numbers",
+   "aliases": [
+    "even number"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "odd numbers",
+   "aliases": [
+    "odd number"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Weyl sequence",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

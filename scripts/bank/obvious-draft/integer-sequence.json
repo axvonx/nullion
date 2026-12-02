@@ -1,0 +1,258 @@
+[
+ {
+  "name": "Fibonacci numbers",
+  "aliases": [
+   "Fibonacci",
+   "Fibonacci sequence",
+   "fib"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Lucas numbers",
+  "aliases": [
+   "Lucas sequence",
+   "Lucas"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Pell numbers",
+  "aliases": [
+   "Pell sequence",
+   "Pell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Tribonacci numbers",
+  "aliases": [
+   "Tribonacci",
+   "Tribonacci sequence"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Factorials",
+  "aliases": [
+   "factorial numbers",
+   "factorial sequence",
+   "factorial"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Catalan numbers",
+  "aliases": [
+   "Catalan sequence",
+   "Catalan"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bell numbers",
+  "aliases": [
+   "Bell sequence",
+   "Bell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Partition numbers",
+  "aliases": [
+   "integer partitions",
+   "partition function sequence",
+   "number of partitions"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Prime numbers",
+  "aliases": [
+   "primes",
+   "the primes",
+   "prime sequence"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Mersenne primes",
+  "aliases": [
+   "Mersenne prime"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mersenne numbers",
+  "aliases": [
+   "Mersenne sequence"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Twin primes",
+  "aliases": [
+   "twin prime",
+   "twin prime sequence"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Composite numbers",
+  "aliases": [
+   "composites",
+   "composite sequence"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Square numbers",
+  "aliases": [
+   "squares",
+   "perfect squares",
+   "square sequence"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Triangular numbers",
+  "aliases": [
+   "triangle numbers",
+   "triangular sequence",
+   "triangular"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Cube numbers",
+  "aliases": [
+   "cubes",
+   "perfect cubes",
+   "cubic numbers"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Powers of two",
+  "aliases": [
+   "powers of 2",
+   "power of two",
+   "2^n"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Even numbers",
+  "aliases": [
+   "evens",
+   "even integers"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Odd numbers",
+  "aliases": [
+   "odds",
+   "odd integers"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Pentagonal numbers",
+  "aliases": [
+   "pentagonal",
+   "pentagonal sequence"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Euler's totient function sequence",
+  "aliases": [
+   "totient",
+   "Euler totient",
+   "phi function",
+   "totient sequence"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Perfect numbers",
+  "aliases": [
+   "perfect number",
+   "perfect sequence"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Abundant numbers",
+  "aliases": [
+   "abundant",
+   "abundant sequence"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Collatz sequence",
+  "aliases": [
+   "Collatz",
+   "hailstone sequence",
+   "3n+1 sequence",
+   "Collatz conjecture sequence"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Look-and-say sequence",
+  "aliases": [
+   "look and say",
+   "Conway look-and-say",
+   "audioactive sequence"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Thue-Morse sequence",
+  "aliases": [
+   "Thue Morse",
+   "Prouhet-Thue-Morse",
+   "Thue-Morse",
+   "Morse-Thue"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gray code",
+  "aliases": [
+   "reflected binary code",
+   "reflected Gray code",
+   "Gray sequence"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Palindromic numbers",
+  "aliases": [
+   "palindrome numbers",
+   "numeric palindromes",
+   "palindromic"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Happy numbers",
+  "aliases": [
+   "happy number",
+   "happy sequence"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Harshad numbers",
+  "aliases": [
+   "Niven numbers",
+   "Harshad",
+   "Harshad sequence"
+  ],
+  "tier": "npe"
+ }
+]

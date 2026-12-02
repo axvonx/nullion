@@ -1,0 +1,140 @@
+{
+ "listings": [
+  {
+   "repo": "torvalds/linux",
+   "path": "drivers/gpu/drm",
+   "type": "dir"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "drivers/gpu/drm/tiny",
+   "type": "file"
+  },
+  {
+   "repo": "mamedev/mame",
+   "path": "src/devices/video",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "GeForce",
+  "Radeon",
+  "Voodoo",
+  "Quadro",
+  "GTX",
+  "RTX",
+  "Tesla",
+  "Rage",
+  "FirePro",
+  "Iris",
+  "Arc",
+  "Adreno",
+  "Mali",
+  "VideoCore",
+  "Wildcat",
+  "Permedia",
+  "Millennium",
+  "Mystique",
+  "ViRGE",
+  "Instinct",
+  "Titan",
+  "Riva"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu",
+  "src/llvm",
+  "src/windows-driver-docs"
+ ],
+ "wiki": [
+  "Category:Graphics cards",
+  "Category:AMD graphics cards",
+  "Category:Nvidia graphics processors",
+  "Category:GeForce series",
+  "Category:Graphics processing units",
+  "Category:Intel graphics",
+  "Category:3dfx",
+  "Category:Graphics chips",
+  "Category:Computer display standards",
+  "Category:IBM video hardware"
+ ],
+ "context": [
+  "graphics card",
+  "GPU",
+  "graphics",
+  "video card",
+  "display adapter"
+ ],
+ "covers": {
+  "NVIDIA GeForce and workstation": [
+   "Category:Graphics cards",
+   "Category:Nvidia graphics processors",
+   "Category:GeForce series",
+   "torvalds/linux/drivers/gpu/drm",
+   "kernel",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "NVIDIA datacenter": [
+   "Category:Graphics processing units",
+   "kernel",
+   "src/linux",
+   "src/llvm"
+  ],
+  "AMD/ATI Radeon and pro": [
+   "Category:Graphics cards",
+   "Category:AMD graphics cards",
+   "Category:Graphics processing units",
+   "torvalds/linux/drivers/gpu/drm",
+   "src/llvm",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "Intel": [
+   "Category:Intel graphics",
+   "Category:Graphics processing units",
+   "torvalds/linux/drivers/gpu/drm",
+   "src/linux",
+   "kernel"
+  ],
+  "3D accelerators (1990s)": [
+   "Category:Graphics cards",
+   "Category:3dfx",
+   "Category:Graphics chips",
+   "mamedev/mame/src/devices/video",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "PC display adapters": [
+   "Category:Computer display standards",
+   "Category:IBM video hardware",
+   "mamedev/mame/src/devices/video",
+   "src/linux",
+   "kernel",
+   "src/freebsd"
+  ],
+  "integrated and mobile GPUs": [
+   "Category:Graphics processing units",
+   "torvalds/linux/drivers/gpu/drm",
+   "src/linux",
+   "kernel",
+   "src/xnu"
+  ],
+  "workstation and legacy": [
+   "Category:Graphics cards",
+   "Category:Graphics chips",
+   "mamedev/mame/src/devices/video",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "virtual GPUs": [
+   "torvalds/linux/drivers/gpu/drm/tiny",
+   "torvalds/linux/drivers/gpu/drm",
+   "src/linux",
+   "kernel",
+   "src/freebsd"
+  ]
+ }
+}

@@ -1,0 +1,376 @@
+{
+ "language-designer": [
+  {
+   "name": "Bjarne Stroustrup",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Bjarne Stroustrup (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "James Gosling",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "James Gosling (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Guido van Rossum",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Guido van Rossum (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Niklaus Wirth",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Niklaus Wirth (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Brian Kernighan",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Brian Kernighan (Wikipedia Category:Canadian computer programmers (article titles))"
+  },
+  {
+   "name": "Ken Thompson",
+   "aliases": [
+    "Kenneth Thompson"
+   ],
+   "judge": "npe",
+   "evidence": "Ken Thompson (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Rob Pike",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rob Pike (Wikipedia Category:Canadian computer programmers (article titles))"
+  },
+  {
+   "name": "Rasmus Lerdorf",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Rasmus Lerdorf (Wikipedia Category:Canadian computer programmers (article titles))"
+  },
+  {
+   "name": "Chris Lattner",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chris Lattner (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Martin Odersky",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Martin Odersky (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Alan Kay",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Alan Kay (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Adele Goldberg",
+   "aliases": [
+    "Adele Goldberg (computer scientist)"
+   ],
+   "judge": "race",
+   "evidence": "Adele Goldberg (computer scientist) (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Alan Perlis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alan Perlis (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Alfred Aho",
+   "aliases": [
+    "Al Aho"
+   ],
+   "judge": "leak",
+   "evidence": "Alfred Aho (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Peter J. Weinberger",
+   "aliases": [
+    "Peter Weinberger"
+   ],
+   "judge": "race",
+   "evidence": "Peter J. Weinberger (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Bertrand Meyer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bertrand Meyer (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Barbara Liskov",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Barbara Liskov (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Donald Chamberlin",
+   "aliases": [
+    "Don Chamberlin"
+   ],
+   "judge": "race",
+   "evidence": "Donald Chamberlin (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Donald Knuth",
+   "aliases": [
+    "Don Knuth"
+   ],
+   "judge": "npe",
+   "evidence": "Donald Knuth (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Guy L. Steele Jr.",
+   "aliases": [
+    "Guy Steele"
+   ],
+   "judge": "race",
+   "evidence": "Guy L. Steele Jr. (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Gerald Jay Sussman",
+   "aliases": [
+    "Gerry Sussman"
+   ],
+   "judge": "race",
+   "evidence": "Gerald Jay Sussman (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Robin Milner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Robin Milner (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Simon Peyton Jones",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Simon Peyton Jones (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Philip Wadler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Philip Wadler (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Xavier Leroy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xavier Leroy (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Jean E. Sammet",
+   "aliases": [
+    "Jean Sammet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jean E. Sammet (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "John Mauchly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "John Mauchly (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "John Ousterhout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "John Ousterhout (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Stephen R. Bourne",
+   "aliases": [
+    "Steve Bourne"
+   ],
+   "judge": "race",
+   "evidence": "Stephen R. Bourne (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "David Korn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "David Korn (computer scientist) (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Thomas E. Kurtz",
+   "aliases": [
+    "Tom Kurtz"
+   ],
+   "judge": "leak",
+   "evidence": "Thomas E. Kurtz (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Tim Berners-Lee",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tim Berners-Lee (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Robert Kowalski",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Robert Kowalski (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "John C. Reynolds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "John C. Reynolds (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Matthias Felleisen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Matthias Felleisen (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "John Hughes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "John Hughes (computer scientist) (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "John Launchbury",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "John Launchbury (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Paul Hudak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Paul Hudak (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "David Ungar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "David Ungar (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "John Warnock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "John Warnock (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Lars Bak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lars Bak (computer programmer) (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Luca Cardelli",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Luca Cardelli (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Roger Hui",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Roger Hui (Wikipedia Category:Canadian computer programmers (article titles))"
+  },
+  {
+   "name": "Alan H. Borning",
+   "aliases": [
+    "Alan Borning"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Alan H. Borning (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Arvind",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arvind (computer scientist) (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Bernard Galler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bernard Galler (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Anthony C. Hearn",
+   "aliases": [
+    "Anthony Hearn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Anthony C. Hearn (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Herbert A. Simon",
+   "aliases": [
+    "Herbert Simon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Herbert A. Simon (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Jim Horning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jim Horning (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "William Wulf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "William Wulf (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Robert L. Cook",
+   "aliases": [
+    "Rob Cook"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Robert L. Cook (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Brian Reid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brian Reid (computer scientist) (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Hundred Rabbits",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hundred Rabbits (Wikipedia Category:Canadian computer programmers (article titles))"
+  },
+  {
+   "name": "James G. Mitchell",
+   "aliases": [
+    "James Mitchell"
+   ],
+   "judge": "heisenbug",
+   "evidence": "James G. Mitchell (Wikipedia Category:Canadian computer programmers (article titles))"
+  },
+  {
+   "name": "Gregor Kiczales",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gregor Kiczales (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Alan Kay",
+  "Simon Peyton Jones",
+  "Guy L. Steele Jr."
+ ],
+ "bitflip_candidates": [
+  "Hundred Rabbits",
+  "Anthony C. Hearn",
+  "Bernard Galler"
+ ]
+}

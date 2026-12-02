@@ -1,0 +1,818 @@
+[
+ {
+  "name": "WikiWikiWeb",
+  "aliases": [
+   "Wiki Wiki Web",
+   "c2 wiki",
+   "c2.com",
+   "Portland Pattern Repository"
+  ],
+  "sub_kind": "classic wiki engines",
+  "depth": "mid"
+ },
+ {
+  "name": "MoinMoin",
+  "aliases": [
+   "Moin",
+   "MoinMoin Wiki"
+  ],
+  "sub_kind": "classic wiki engines",
+  "depth": "mid"
+ },
+ {
+  "name": "TWiki",
+  "aliases": [
+   "Twiki"
+  ],
+  "sub_kind": "classic wiki engines",
+  "depth": "mid"
+ },
+ {
+  "name": "PmWiki",
+  "aliases": [
+   "PM Wiki"
+  ],
+  "sub_kind": "classic wiki engines",
+  "depth": "mid"
+ },
+ {
+  "name": "UseModWiki",
+  "aliases": [
+   "UseMod",
+   "UseModWiki"
+  ],
+  "sub_kind": "classic wiki engines",
+  "depth": "deep"
+ },
+ {
+  "name": "JSPWiki",
+  "aliases": [
+   "JSP Wiki"
+  ],
+  "sub_kind": "classic wiki engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Foswiki",
+  "aliases": [
+   "Free and Open Source Wiki"
+  ],
+  "sub_kind": "classic wiki engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Oddmuse",
+  "aliases": [
+   "Odd muse"
+  ],
+  "sub_kind": "classic wiki engines",
+  "depth": "deep"
+ },
+ {
+  "name": "ZWiki",
+  "aliases": [
+   "Zwiki"
+  ],
+  "sub_kind": "classic wiki engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Kwiki",
+  "aliases": [
+   "CGI::Kwiki"
+  ],
+  "sub_kind": "classic wiki engines",
+  "depth": "deep"
+ },
+ {
+  "name": "SnipSnap",
+  "aliases": [
+   "Snip Snap"
+  ],
+  "sub_kind": "classic wiki engines",
+  "depth": "deep"
+ },
+ {
+  "name": "MediaWiki",
+  "aliases": [
+   "Media Wiki"
+  ],
+  "sub_kind": "PHP and flat-file engines",
+  "depth": "common"
+ },
+ {
+  "name": "DokuWiki",
+  "aliases": [
+   "Doku Wiki",
+   "Dokuwiki"
+  ],
+  "sub_kind": "PHP and flat-file engines",
+  "depth": "common"
+ },
+ {
+  "name": "TikiWiki",
+  "aliases": [
+   "Tiki Wiki",
+   "Tiki",
+   "Tiki Wiki CMS Groupware"
+  ],
+  "sub_kind": "PHP and flat-file engines",
+  "depth": "deep"
+ },
+ {
+  "name": "WikkaWiki",
+  "aliases": [
+   "Wikka",
+   "Wikka Wiki"
+  ],
+  "sub_kind": "PHP and flat-file engines",
+  "depth": "deep"
+ },
+ {
+  "name": "PukiWiki",
+  "aliases": [
+   "Puki Wiki"
+  ],
+  "sub_kind": "PHP and flat-file engines",
+  "depth": "deep"
+ },
+ {
+  "name": "PhpWiki",
+  "aliases": [
+   "PHPWiki",
+   "PHP Wiki"
+  ],
+  "sub_kind": "PHP and flat-file engines",
+  "depth": "deep"
+ },
+ {
+  "name": "WackoWiki",
+  "aliases": [
+   "Wacko Wiki",
+   "Wacko"
+  ],
+  "sub_kind": "PHP and flat-file engines",
+  "depth": "deep"
+ },
+ {
+  "name": "YesWiki",
+  "aliases": [
+   "Yes Wiki"
+  ],
+  "sub_kind": "PHP and flat-file engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Wiki.js",
+  "aliases": [
+   "Wikijs",
+   "Wiki js"
+  ],
+  "sub_kind": "modern self-hosted engines",
+  "depth": "common"
+ },
+ {
+  "name": "BookStack",
+  "aliases": [
+   "Book Stack"
+  ],
+  "sub_kind": "modern self-hosted engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Gollum",
+  "aliases": [
+   "Gollum wiki"
+  ],
+  "sub_kind": "modern self-hosted engines",
+  "depth": "mid"
+ },
+ {
+  "name": "XWiki",
+  "aliases": [
+   "X Wiki"
+  ],
+  "sub_kind": "modern self-hosted engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Outline",
+  "aliases": [
+   "Outline wiki",
+   "getoutline"
+  ],
+  "sub_kind": "modern self-hosted engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Ikiwiki",
+  "aliases": [
+   "Iki wiki"
+  ],
+  "sub_kind": "modern self-hosted engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Gitit",
+  "aliases": [
+   "gitit wiki"
+  ],
+  "sub_kind": "modern self-hosted engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Docmost",
+  "aliases": [
+   "Doc most"
+  ],
+  "sub_kind": "modern self-hosted engines",
+  "depth": "deep"
+ },
+ {
+  "name": "MojoMojo",
+  "aliases": [
+   "Mojo Mojo"
+  ],
+  "sub_kind": "modern self-hosted engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Confluence",
+  "aliases": [
+   "Atlassian Confluence"
+  ],
+  "sub_kind": "hosted team wikis and docs tools",
+  "depth": "common"
+ },
+ {
+  "name": "Notion",
+  "aliases": [
+   "Notion.so"
+  ],
+  "sub_kind": "hosted team wikis and docs tools",
+  "depth": "common"
+ },
+ {
+  "name": "GitBook",
+  "aliases": [
+   "Git Book"
+  ],
+  "sub_kind": "hosted team wikis and docs tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Coda",
+  "aliases": [
+   "Coda.io"
+  ],
+  "sub_kind": "hosted team wikis and docs tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Slite",
+  "aliases": [
+   "Slite docs"
+  ],
+  "sub_kind": "hosted team wikis and docs tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Nuclino",
+  "aliases": [
+   "Nuclino wiki"
+  ],
+  "sub_kind": "hosted team wikis and docs tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Slab",
+  "aliases": [
+   "Slab wiki"
+  ],
+  "sub_kind": "hosted team wikis and docs tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Tettra",
+  "aliases": [
+   "Tettra wiki"
+  ],
+  "sub_kind": "hosted team wikis and docs tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Guru",
+  "aliases": [
+   "GetGuru"
+  ],
+  "sub_kind": "hosted team wikis and docs tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Document360",
+  "aliases": [
+   "Document 360"
+  ],
+  "sub_kind": "hosted team wikis and docs tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Socialtext",
+  "aliases": [
+   "Social text"
+  ],
+  "sub_kind": "hosted team wikis and docs tools",
+  "depth": "deep"
+ },
+ {
+  "name": "TiddlyWiki",
+  "aliases": [
+   "Tiddly Wiki",
+   "TW5",
+   "Tiddlywiki"
+  ],
+  "sub_kind": "personal and local-first knowledge bases",
+  "depth": "common"
+ },
+ {
+  "name": "Obsidian",
+  "aliases": [
+   "Obsidian.md"
+  ],
+  "sub_kind": "personal and local-first knowledge bases",
+  "depth": "common"
+ },
+ {
+  "name": "Logseq",
+  "aliases": [
+   "Log seq"
+  ],
+  "sub_kind": "personal and local-first knowledge bases",
+  "depth": "mid"
+ },
+ {
+  "name": "Roam Research",
+  "aliases": [
+   "Roam"
+  ],
+  "sub_kind": "personal and local-first knowledge bases",
+  "depth": "mid"
+ },
+ {
+  "name": "Zim",
+  "aliases": [
+   "Zim Desktop Wiki",
+   "Zim wiki"
+  ],
+  "sub_kind": "personal and local-first knowledge bases",
+  "depth": "deep"
+ },
+ {
+  "name": "Foam",
+  "aliases": [
+   "Foam notes",
+   "Foam for VS Code"
+  ],
+  "sub_kind": "personal and local-first knowledge bases",
+  "depth": "deep"
+ },
+ {
+  "name": "Dendron",
+  "aliases": [
+   "Dendron notes"
+  ],
+  "sub_kind": "personal and local-first knowledge bases",
+  "depth": "deep"
+ },
+ {
+  "name": "Trilium Notes",
+  "aliases": [
+   "Trilium",
+   "TriliumNext"
+  ],
+  "sub_kind": "personal and local-first knowledge bases",
+  "depth": "deep"
+ },
+ {
+  "name": "WikidPad",
+  "aliases": [
+   "Wikid Pad"
+  ],
+  "sub_kind": "personal and local-first knowledge bases",
+  "depth": "deep"
+ },
+ {
+  "name": "VoodooPad",
+  "aliases": [
+   "Voodoo Pad"
+  ],
+  "sub_kind": "personal and local-first knowledge bases",
+  "depth": "deep"
+ },
+ {
+  "name": "Tomboy",
+  "aliases": [
+   "Tomboy notes"
+  ],
+  "sub_kind": "personal and local-first knowledge bases",
+  "depth": "deep"
+ },
+ {
+  "name": "GitHub Wiki",
+  "aliases": [
+   "GitHub Wikis",
+   "Github wiki"
+  ],
+  "sub_kind": "outline and notebook wikis",
+  "depth": "common"
+ },
+ {
+  "name": "Trac",
+  "aliases": [
+   "Trac wiki",
+   "Edgewall Trac"
+  ],
+  "sub_kind": "outline and notebook wikis",
+  "depth": "mid"
+ },
+ {
+  "name": "GitLab Wiki",
+  "aliases": [
+   "GitLab Wikis",
+   "Gitlab wiki"
+  ],
+  "sub_kind": "outline and notebook wikis",
+  "depth": "mid"
+ },
+ {
+  "name": "Fossil",
+  "aliases": [
+   "Fossil SCM",
+   "Fossil wiki"
+  ],
+  "sub_kind": "outline and notebook wikis",
+  "depth": "deep"
+ },
+ {
+  "name": "Gitea Wiki",
+  "aliases": [
+   "Gitea wikis"
+  ],
+  "sub_kind": "outline and notebook wikis",
+  "depth": "deep"
+ },
+ {
+  "name": "Bitbucket Wiki",
+  "aliases": [
+   "Bitbucket wikis"
+  ],
+  "sub_kind": "outline and notebook wikis",
+  "depth": "deep"
+ },
+ {
+  "name": "Azure DevOps Wiki",
+  "aliases": [
+   "Azure DevOps Wikis",
+   "ADO Wiki"
+  ],
+  "sub_kind": "outline and notebook wikis",
+  "depth": "deep"
+ },
+ {
+  "name": "Phriction",
+  "aliases": [
+   "Phabricator Phriction"
+  ],
+  "sub_kind": "outline and notebook wikis",
+  "depth": "deep"
+ },
+ {
+  "name": "Fandom",
+  "aliases": [
+   "Wikia"
+  ],
+  "sub_kind": "wiki farms and hosts",
+  "depth": "common"
+ },
+ {
+  "name": "Miraheze",
+  "aliases": [
+   "Mira heze"
+  ],
+  "sub_kind": "wiki farms and hosts",
+  "depth": "mid"
+ },
+ {
+  "name": "Wikidot",
+  "aliases": [
+   "Wiki dot"
+  ],
+  "sub_kind": "wiki farms and hosts",
+  "depth": "mid"
+ },
+ {
+  "name": "Wikispaces",
+  "aliases": [
+   "Wiki spaces"
+  ],
+  "sub_kind": "wiki farms and hosts",
+  "depth": "mid"
+ },
+ {
+  "name": "PBworks",
+  "aliases": [
+   "PBwiki",
+   "PB Works"
+  ],
+  "sub_kind": "wiki farms and hosts",
+  "depth": "deep"
+ },
+ {
+  "name": "ShoutWiki",
+  "aliases": [
+   "Shout Wiki"
+  ],
+  "sub_kind": "wiki farms and hosts",
+  "depth": "deep"
+ },
+ {
+  "name": "Gamepedia",
+  "aliases": [
+   "Game pedia"
+  ],
+  "sub_kind": "wiki farms and hosts",
+  "depth": "deep"
+ },
+ {
+  "name": "Wiki.gg",
+  "aliases": [
+   "wikigg",
+   "Wiki gg"
+  ],
+  "sub_kind": "wiki farms and hosts",
+  "depth": "deep"
+ },
+ {
+  "name": "WikiTide",
+  "aliases": [
+   "Wiki Tide"
+  ],
+  "sub_kind": "wiki farms and hosts",
+  "depth": "deep"
+ },
+ {
+  "name": "Wikifoundry",
+  "aliases": [
+   "Wiki Foundry",
+   "Wetpaint"
+  ],
+  "sub_kind": "wiki farms and hosts",
+  "depth": "deep"
+ },
+ {
+  "name": "Referata",
+  "aliases": [
+   "Referata wiki"
+  ],
+  "sub_kind": "wiki farms and hosts",
+  "depth": "deep"
+ },
+ {
+  "name": "JotSpot",
+  "aliases": [
+   "Jot Spot"
+  ],
+  "sub_kind": "wiki farms and hosts",
+  "depth": "deep"
+ },
+ {
+  "name": "Orain",
+  "aliases": [
+   "Orain wiki farm"
+  ],
+  "sub_kind": "wiki farms and hosts",
+  "depth": "deep"
+ },
+ {
+  "name": "Wikipedia",
+  "aliases": [
+   "English Wikipedia",
+   "Wiki"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "common"
+ },
+ {
+  "name": "Wiktionary",
+  "aliases": [
+   "Wikt"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "common"
+ },
+ {
+  "name": "Wikidata",
+  "aliases": [
+   "Wiki data"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "common"
+ },
+ {
+  "name": "Wikimedia Commons",
+  "aliases": [
+   "Commons",
+   "Wikimedia Commons"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "common"
+ },
+ {
+  "name": "Wikibooks",
+  "aliases": [
+   "Wiki books"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "common"
+ },
+ {
+  "name": "Wikisource",
+  "aliases": [
+   "Wiki source"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "common"
+ },
+ {
+  "name": "Everything2",
+  "aliases": [
+   "Everything 2",
+   "E2"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "mid"
+ },
+ {
+  "name": "Citizendium",
+  "aliases": [
+   "Citizen dium"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "mid"
+ },
+ {
+  "name": "Conservapedia",
+  "aliases": [
+   "Conservative Encyclopedia"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "mid"
+ },
+ {
+  "name": "Uncyclopedia",
+  "aliases": [
+   "Uncyclo"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "mid"
+ },
+ {
+  "name": "Memory Alpha",
+  "aliases": [
+   "MemoryAlpha"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "mid"
+ },
+ {
+  "name": "Wikinews",
+  "aliases": [
+   "Wiki news"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "mid"
+ },
+ {
+  "name": "Wikiquote",
+  "aliases": [
+   "Wiki quote"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "mid"
+ },
+ {
+  "name": "Wikiversity",
+  "aliases": [
+   "Wiki versity"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "mid"
+ },
+ {
+  "name": "Wikivoyage",
+  "aliases": [
+   "Wiki voyage"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "mid"
+ },
+ {
+  "name": "wikiHow",
+  "aliases": [
+   "Wikihow",
+   "Wiki how"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "mid"
+ },
+ {
+  "name": "ArchWiki",
+  "aliases": [
+   "Arch Wiki",
+   "Arch Linux Wiki"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "mid"
+ },
+ {
+  "name": "Wikispecies",
+  "aliases": [
+   "Wiki species"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "deep"
+ },
+ {
+  "name": "Meta-Wiki",
+  "aliases": [
+   "Wikimedia Meta",
+   "Meta Wiki"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "deep"
+ },
+ {
+  "name": "Wikifunctions",
+  "aliases": [
+   "Wiki functions"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "deep"
+ },
+ {
+  "name": "RationalWiki",
+  "aliases": [
+   "Rational Wiki"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "deep"
+ },
+ {
+  "name": "Scholarpedia",
+  "aliases": [
+   "Scholar pedia"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "deep"
+ },
+ {
+  "name": "Rosetta Code",
+  "aliases": [
+   "RosettaCode"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "deep"
+ },
+ {
+  "name": "Infogalactic",
+  "aliases": [
+   "Info galactic"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "deep"
+ },
+ {
+  "name": "Encyclopedia Dramatica",
+  "aliases": [
+   "Dramatica"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "deep"
+ },
+ {
+  "name": "Wikitravel",
+  "aliases": [
+   "Wiki travel"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "deep"
+ },
+ {
+  "name": "Appropedia",
+  "aliases": [
+   "Appro pedia"
+  ],
+  "sub_kind": "named wiki sites",
+  "depth": "deep"
+ }
+]

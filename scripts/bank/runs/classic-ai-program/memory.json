@@ -1,0 +1,811 @@
+{
+ "subkinds": [
+  {
+   "name": "game players",
+   "answers": [
+    {
+     "name": "Deep Blue",
+     "aliases": [
+      "IBM Deep Blue"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Chinook",
+     "aliases": [
+      "Chinook checkers"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TD-Gammon",
+     "aliases": [
+      "TD Gammon",
+      "TDGammon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Stockfish",
+     "aliases": [
+      "Stockfish chess"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fritz",
+     "aliases": [
+      "Deep Fritz",
+      "ChessBase Fritz"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Deep Thought",
+     "aliases": [
+      "Deep Thought chess",
+      "ChipTest"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Maven",
+     "aliases": [
+      "Maven Scrabble"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rybka",
+     "aliases": [
+      "Rybka chess"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Samuel's Checkers Program",
+     "aliases": [
+      "Samuel checkers",
+      "Arthur Samuel's checkers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Logistello",
+     "aliases": [
+      "Logistello Othello"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Belle",
+     "aliases": [
+      "Belle chess machine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Crafty",
+     "aliases": [
+      "Crafty chess"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mac Hack",
+     "aliases": [
+      "Mac Hack VI",
+      "MacHack"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MoGo",
+     "aliases": [
+      "MoGo Go program"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Game artificial intelligence",
+     "why": "game AI systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Chess engines",
+     "why": "chess engines list"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer chess",
+     "why": "computer chess programs and history"
+    }
+   ]
+  },
+  {
+   "name": "chatbots and dialogue",
+   "answers": [
+    {
+     "name": "ELIZA",
+     "aliases": [
+      "Eliza chatbot",
+      "Eliza"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SHRDLU",
+     "aliases": [
+      "SHRDLU Winograd"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ALICE",
+     "aliases": [
+      "A.L.I.C.E.",
+      "Alicebot",
+      "Artificial Linguistic Internet Computer Entity"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cleverbot",
+     "aliases": [
+      "Clever bot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Siri",
+     "aliases": [
+      "Apple Siri"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PARRY",
+     "aliases": [
+      "PARRY chatbot",
+      "Parry"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jabberwacky",
+     "aliases": [
+      "Jabberwocky bot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Racter",
+     "aliases": [
+      "Racter program"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mitsuku",
+     "aliases": [
+      "Kuki"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chatbots",
+     "why": "chatbot articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Natural language processing software",
+     "why": "NLP and dialogue software"
+    }
+   ]
+  },
+  {
+   "name": "expert systems",
+   "answers": [
+    {
+     "name": "MYCIN",
+     "aliases": [
+      "Mycin"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DENDRAL",
+     "aliases": [
+      "Dendral",
+      "Heuristic DENDRAL"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XCON",
+     "aliases": [
+      "R1",
+      "XCON R1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CLIPS",
+     "aliases": [
+      "C Language Integrated Production System"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PROSPECTOR",
+     "aliases": [
+      "Prospector expert system"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "INTERNIST-1",
+     "aliases": [
+      "Internist-I",
+      "INTERNIST",
+      "INTERNIST 1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EMYCIN",
+     "aliases": [
+      "Essential MYCIN"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CADUCEUS",
+     "aliases": [
+      "Caduceus expert system"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PUFF",
+     "aliases": [
+      "PUFF pulmonary"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Expert systems",
+     "why": "expert system articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Medical expert systems",
+     "why": "medical expert systems"
+    }
+   ]
+  },
+  {
+   "name": "theorem provers and reasoners",
+   "answers": [
+    {
+     "name": "Logic Theorist",
+     "aliases": [
+      "Logic Theorem",
+      "LT program"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "General Problem Solver",
+     "aliases": [
+      "GPS",
+      "General Problem Solver Newell Simon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Coq",
+     "aliases": [
+      "Coq proof assistant",
+      "Rocq"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Isabelle",
+     "aliases": [
+      "Isabelle/HOL",
+      "Isabelle prover"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vampire",
+     "aliases": [
+      "Vampire prover"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ACL2",
+     "aliases": [
+      "A Computational Logic for Applicative Common Lisp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Otter",
+     "aliases": [
+      "Otter prover"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Prover9",
+     "aliases": [
+      "Prover9 Mace4"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mizar",
+     "aliases": [
+      "Mizar system"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free theorem provers",
+     "why": "theorem prover articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Proof assistants",
+     "why": "proof assistants"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Automated theorem proving",
+     "why": "automated reasoning systems"
+    }
+   ]
+  },
+  {
+   "name": "planners and robot control",
+   "answers": [
+    {
+     "name": "STRIPS",
+     "aliases": [
+      "Stanford Research Institute Problem Solver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Shakey",
+     "aliases": [
+      "Shakey the Robot",
+      "Shakey robot software"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Graphplan",
+     "aliases": [
+      "GraphPlan"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SHOP",
+     "aliases": [
+      "SHOP2",
+      "Simple Hierarchical Ordered Planner"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FF",
+     "aliases": [
+      "Fast-Forward planner",
+      "Fast Forward planner"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fast Downward",
+     "aliases": [
+      "FastDownward"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CLARAty",
+     "aliases": [
+      "Coupled Layer Architecture for Robotic Autonomy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ABSTRIPS",
+     "aliases": [
+      "Abstrips"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Automated planning and scheduling",
+     "why": "planners and planning systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Robot control software",
+     "why": "robot control software"
+    }
+   ]
+  },
+  {
+   "name": "cognitive architectures",
+   "answers": [
+    {
+     "name": "Soar",
+     "aliases": [
+      "SOAR",
+      "State Operator And Result"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ACT-R",
+     "aliases": [
+      "ACT R",
+      "Adaptive Control of Thought Rational"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CYC",
+     "aliases": [
+      "Cyc",
+      "OpenCyc",
+      "Cycorp Cyc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EPIC",
+     "aliases": [
+      "EPIC architecture",
+      "Executive Process-Interactive Control"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SNePS",
+     "aliases": [
+      "Semantic Network Processing System"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Copycat",
+     "aliases": [
+      "Copycat analogy program"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CLARION",
+     "aliases": [
+      "Clarion architecture"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cognitive architecture",
+     "why": "cognitive architecture articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Artificial intelligence applications",
+     "why": "broader AI systems"
+    }
+   ]
+  },
+  {
+   "name": "machine learning systems",
+   "answers": [
+    {
+     "name": "Weka",
+     "aliases": [
+      "WEKA",
+      "Waikato Environment for Knowledge Analysis"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ID3",
+     "aliases": [
+      "ID3 algorithm",
+      "Iterative Dichotomiser 3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "C4.5",
+     "aliases": [
+      "C45",
+      "C4.5 decision tree"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LeNet-5",
+     "aliases": [
+      "LeNet",
+      "LeNet5"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "libsvm",
+     "aliases": [
+      "LIBSVM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Torch",
+     "aliases": [
+      "Torch7",
+      "Torch library"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SpamAssassin",
+     "aliases": [
+      "Spam Assassin",
+      "Apache SpamAssassin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "scikit-learn",
+     "aliases": [
+      "sklearn",
+      "scikit learn"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Perceptron Mark I",
+     "aliases": [
+      "Mark I Perceptron",
+      "Perceptron",
+      "Mark 1 Perceptron"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SVMlight",
+     "aliases": [
+      "SVM light",
+      "SVM-Light"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Theano",
+     "aliases": [
+      "Theano library"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RapidMiner",
+     "aliases": [
+      "YALE",
+      "Yet Another Learning Environment"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Data mining and machine learning software",
+     "why": "ML software articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Artificial neural networks",
+     "why": "neural network systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Applied machine learning",
+     "why": "applied ML systems"
+    }
+   ]
+  },
+  {
+   "name": "vision, speech and language",
+   "answers": [
+    {
+     "name": "Watson",
+     "aliases": [
+      "IBM Watson",
+      "DeepQA"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Dragon NaturallySpeaking",
+     "aliases": [
+      "Dragon Naturally Speaking",
+      "NaturallySpeaking",
+      "Dragon Dictate"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CMU Sphinx",
+     "aliases": [
+      "Sphinx",
+      "PocketSphinx",
+      "Sphinx speech recognition"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenCV",
+     "aliases": [
+      "Open Source Computer Vision"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hearsay-II",
+     "aliases": [
+      "HEARSAY-II",
+      "Hearsay 2",
+      "Hearsay"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Harpy",
+     "aliases": [
+      "HARPY",
+      "Harpy speech"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HTK",
+     "aliases": [
+      "Hidden Markov Model Toolkit",
+      "HTK toolkit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kaldi",
+     "aliases": [
+      "Kaldi speech recognition"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Speech recognition software",
+     "why": "speech recognition systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer vision software",
+     "why": "vision software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Natural language processing software",
+     "why": "language systems"
+    }
+   ]
+  },
+  {
+   "name": "AI languages and shells",
+   "answers": [
+    {
+     "name": "Prolog",
+     "aliases": [
+      "PROLOG",
+      "SWI-Prolog"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LISP",
+     "aliases": [
+      "Lisp",
+      "Common Lisp",
+      "List Processing"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "OPS5",
+     "aliases": [
+      "OPS 5",
+      "Official Production System 5"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Planner",
+     "aliases": [
+      "PLANNER",
+      "Micro-Planner",
+      "MicroPlanner"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KEE",
+     "aliases": [
+      "Knowledge Engineering Environment"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jess",
+     "aliases": [
+      "Jess rule engine",
+      "Java Expert System Shell"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Logic programming languages",
+     "why": "Prolog family and logic languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC has many AI language and shell entries"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "language database with AI-oriented languages"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -1,0 +1,132 @@
+{
+ "id": "system-on-chip",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-12-02T23:12:53+00:00",
+   "seconds": 50,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:13:43+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-12-02T23:13:43+00:00",
+   "seconds": 16,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:13:59+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-12-02T23:13:59+00:00",
+   "seconds": 54,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:14:53+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-12-02T23:14:53+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:14:53+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-12-02T23:14:53+00:00",
+   "seconds": 21,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:15:14+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-12-02T23:15:14+00:00",
+   "seconds": 21,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:15:35+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-02T23:15:35+00:00",
+   "seconds": 49,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:16:24+00:00"
+  },
+  "recall": {
+   "status": "failed",
+   "started": "2026-12-02T23:46:46+00:00",
+   "seconds": 104,
+   "error": "GATE FAILED: head recall: head 28/55 well-known probe answers playable (51%, bar 75% for claude-sonnet-5-5); all depths 51/122 (42%); 52 Inbox-only, 19 added to the Inbox; misses: MediaTek Helio, Unisoc Tiger, Intel Atom Z2460, Intel Lunar Lake, Intel Meteor Lake, AMD Ryzen Z1, Microsoft SQ1, AMD Strix Point, Ampere Altra, Fujitsu A64FX, Marvell ThunderX2, Intel Xeon D ... (design/recall/system-on-chip-probe.md): below 75%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 266, pass B kept 273 of 3301 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "28/28 obvious answers accepted; skipped: Snapdragon (its names match 2 different answers); Apple A-series (its names match 2 different answers)"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "fail",
+   "detail": "head 28/55 well-known probe answers playable (51%, bar 75% for claude-sonnet-5-5); all depths 51/122 (42%); 52 Inbox-only, 19 added to the Inbox; misses: MediaTek Helio, Unisoc Tiger, Intel Atom Z2460, Intel Lunar Lake, Intel Meteor Lake, AMD Ryzen Z1, Microsoft SQ1, AMD Strix Point, Ampere Altra, Fujitsu A64FX, Marvell ThunderX2, Intel Xeon D ... (design/recall/system-on-chip-probe.md): below 75%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/system-on-chip.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Sony Handheld Engine; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 3,
+  "lines": 3301,
+  "summary": "system-on-chip: 3283 mined lines from 21 sources -> 3 batches in scripts/bank/mined/system-on-chip"
+ },
+ "filter": [
+  "batch-00.a: 66 kept",
+  "batch-00.b: 68 kept",
+  "batch-01.a: 96 kept",
+  "batch-01.b: 90 kept",
+  "batch-02.a: 104 kept",
+  "batch-02.b: 115 kept"
+ ],
+ "compare": "system-on-chip: 249 agreed, 40 disputed (14%) across 3 batches",
+ "escalate": "40 disputes in 1 calls -> 38 kept (2 low-confidence -> Inbox), 2 dropped",
+ "samename": "776 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Sony Handheld Engine",
+  "womm": []
+ },
+ "merge": "268 tiered answers, 91 in the Inbox",
+ "aliases": "1 categories: 7 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "system-on-chip: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Snapdragon (its names match 2 different answers); Apple A-series (its names match 2 different answers)",
+ "sources": "75 listed answers the bank lacks; 22 proposed sources exist (design/source-audit/system-on-chip.md)",
+ "recall": {
+  "head_share": 0.509,
+  "head_n": 55,
+  "bar": 0.75,
+  "writer": "claude-sonnet-5-5",
+  "playable": 51,
+  "real": 122,
+  "inbox_only": 52,
+  "added": 19,
+  "not_members": 2,
+  "report": "design/recall/system-on-chip-probe.md"
+ }
+}

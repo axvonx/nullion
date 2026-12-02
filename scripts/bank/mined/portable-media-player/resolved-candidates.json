@@ -1,0 +1,48 @@
+{
+ "portable-media-player": [
+  {
+   "name": "Zune software",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named in scope; Zune player software"
+  },
+  {
+   "name": "Rio Karma",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Named Rio player, nearly single model"
+  },
+  {
+   "name": "IXI",
+   "aliases": [
+    "IXI (digital audio player)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure player line, unsure"
+  },
+  {
+   "name": "Yoto",
+   "aliases": [
+    "Yoto (audio player)"
+   ],
+   "judge": "race",
+   "why": "Portable card-based audio player line"
+  },
+  {
+   "name": "iRiver iFP",
+   "aliases": [
+    "iRiver iFP series"
+   ],
+   "judge": "heisenbug",
+   "why": "Distinct iRiver flash player series"
+  },
+  {
+   "name": "Sony Signature Series",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named in scope; hi-res DAP line"
+  }
+ ]
+}

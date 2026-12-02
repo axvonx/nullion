@@ -1,0 +1,85 @@
+{
+ "listings": [
+  {
+   "repo": "NixOS/nixpkgs",
+   "path": "pkgs/applications/audio",
+   "type": "dir"
+  }
+ ],
+ "repology": [
+  {
+   "repo": "npackd_stable",
+   "category": "Music"
+  },
+  {
+   "repo": "hackage",
+   "category": "Sound, Music"
+  },
+  {
+   "repo": "hackage",
+   "category": "Music, Sound"
+  }
+ ],
+ "wiki": [
+  "Category:Audio trackers",
+  "Category:Digital audio workstation software",
+  "Category:Scorewriters",
+  "Category:Software synthesizers",
+  "Category:Music sequencers",
+  "Category:Audio programming languages",
+  "Category:Free music software",
+  "Category:Electronic music software"
+ ],
+ "context": [
+  "music",
+  "audio",
+  "synthesizer",
+  "sequencer"
+ ],
+ "covers": {
+  "DAWs and recording suites": [
+   "NixOS/nixpkgs/pkgs/applications/audio",
+   "repology:npackd_stable/Music"
+  ],
+  "Trackers": [
+   "Category:Audio trackers",
+   "NixOS/nixpkgs/pkgs/applications/audio",
+   "repology:npackd_stable/Music"
+  ],
+  "Notation software": [
+   "NixOS/nixpkgs/pkgs/applications/audio",
+   "repology:npackd_stable/Music"
+  ],
+  "Sequencers and MIDI editors": [
+   "NixOS/nixpkgs/pkgs/applications/audio",
+   "repology:npackd_stable/Music"
+  ],
+  "Synthesis and sound languages": [
+   "NixOS/nixpkgs/pkgs/applications/audio",
+   "repology:hackage/Sound, Music",
+   "repology:hackage/Music, Sound"
+  ],
+  "Live-coding environments": [
+   "NixOS/nixpkgs/pkgs/applications/audio",
+   "repology:hackage/Sound, Music",
+   "repology:hackage/Music, Sound"
+  ],
+  "Software instruments and samplers": [
+   "NixOS/nixpkgs/pkgs/applications/audio",
+   "repology:npackd_stable/Music"
+  ],
+  "Audio editors with music creation use": [
+   "NixOS/nixpkgs/pkgs/applications/audio",
+   "repology:npackd_stable/Music"
+  ],
+  "Mobile and web music apps": [
+   "repology:npackd_stable/Music",
+   "NixOS/nixpkgs/pkgs/applications/audio"
+  ],
+  "Historical and research systems": [
+   "Category:Audio trackers",
+   "repology:hackage/Sound, Music",
+   "repology:hackage/Music, Sound"
+  ]
+ }
+}

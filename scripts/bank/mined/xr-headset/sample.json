@@ -1,0 +1,168 @@
+[
+ {
+  "name": "Meta Quest",
+  "aliases": [
+   "Quest",
+   "Oculus Quest",
+   "Quest 2",
+   "Meta Quest 3",
+   "Meta Quest 3S",
+   "Meta Quest Pro",
+   "Quest Pro",
+   "Quest 3",
+   "Quest 1"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Google Daydream",
+  "aliases": [
+   "Daydream View",
+   "Daydream"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Pico",
+  "aliases": [
+   "Pico 4",
+   "Pico Neo"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Huawei VR Glass",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Samsung Gear VR",
+  "aliases": [
+   "Gear VR"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Lynx",
+  "aliases": [
+   "Lynx R-1"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Google Glass",
+  "aliases": [
+   "Glass",
+   "Project Glass",
+   "Google Glass Explorer Edition",
+   "Glass Enterprise Edition"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Bigscreen Beyond",
+  "aliases": [
+   "Beyond"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "3Glasses",
+  "aliases": [
+   "drv_3glasses"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CastAR",
+  "aliases": [
+   "Technical Illusions CastAR"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Project Iris",
+  "aliases": [
+   "Google Project Iris"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HP Reverb",
+  "aliases": [
+   "Reverb G2",
+   "HP Reverb G2"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "VFX1 Headgear",
+  "aliases": [
+   "Forte VFX1",
+   "VFX1"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EyeTap",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Snap Spectacles",
+  "aliases": [
+   "Spectacles",
+   "Spectacles (product)"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Rokid",
+  "aliases": [
+   "Rokid Max",
+   "Rokid Glass"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Oculus Rift",
+  "aliases": [
+   "Rift",
+   "Oculus Rift CV1",
+   "Oculus Rift S",
+   "Rift S",
+   "Rift DK1",
+   "Rift DK2",
+   "drv_oculus_rift",
+   "drv_oculus_rift_s",
+   "Rift CV1"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Varjo",
+  "aliases": [
+   "Varjo XR",
+   "Varjo XR-3",
+   "Varjo XR-4",
+   "Varjo VR-3"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Virtuality",
+  "aliases": [
+   "Virtuality (product)",
+   "Virtuality VR"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Meta Company",
+  "aliases": [
+   "Meta 2",
+   "Meta (augmented reality company)"
+  ],
+  "tier": "Race condition"
+ }
+]

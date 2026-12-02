@@ -1,0 +1,182 @@
+[
+ {
+  "name": "JVM",
+  "aliases": [
+   "Java Virtual Machine",
+   "Java VM"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CLR",
+  "aliases": [
+   "Common Language Runtime",
+   ".NET CLR"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "HotSpot",
+  "aliases": [
+   "OpenJDK HotSpot",
+   "Java HotSpot"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Dalvik",
+  "aliases": [
+   "Dalvik VM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mono",
+  "aliases": [
+   "Mono runtime"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ART",
+  "aliases": [
+   "Android Runtime"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GraalVM",
+  "aliases": [
+   "Graal"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CoreCLR",
+  "aliases": [
+   ".NET Core runtime",
+   ".NET runtime"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CPython",
+  "aliases": [
+   "Python interpreter"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Lua",
+  "aliases": [
+   "Lua VM",
+   "PUC-Rio Lua"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PyPy",
+  "aliases": [
+   "PyPy interpreter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "YARV",
+  "aliases": [
+   "Yet Another Ruby VM",
+   "Ruby VM",
+   "RubyVM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LuaJIT",
+  "aliases": [
+   "Lua JIT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zend Engine",
+  "aliases": [
+   "Zend",
+   "Zend VM",
+   "PHP engine"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "V8",
+  "aliases": [
+   "Google V8",
+   "V8 engine"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "JavaScriptCore",
+  "aliases": [
+   "JSC",
+   "Nitro",
+   "SquirrelFish"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SpiderMonkey",
+  "aliases": [
+   "Mozilla SpiderMonkey"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BEAM",
+  "aliases": [
+   "Erlang VM",
+   "Erlang BEAM",
+   "Bogdan's Erlang Abstract Machine"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "WebAssembly",
+  "aliases": [
+   "Wasm",
+   "WASM"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "wasmtime",
+  "aliases": [
+   "Wasmtime"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "eBPF",
+  "aliases": [
+   "extended BPF",
+   "BPF",
+   "Berkeley Packet Filter"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EVM",
+  "aliases": [
+   "Ethereum Virtual Machine",
+   "Ethereum VM"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MicroPython",
+  "aliases": [
+   "Micro Python",
+   "uPython"
+  ],
+  "tier": "npe"
+ }
+]

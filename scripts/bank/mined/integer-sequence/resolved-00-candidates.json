@@ -1,0 +1,197 @@
+{
+ "integer-sequence": [
+  {
+   "name": "Behrend sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wikipedia integer sequence article"
+  },
+  {
+   "name": "Factorions",
+   "aliases": [
+    "factorion"
+   ],
+   "judge": "heisenbug",
+   "why": "digit-factorial sum numbers"
+  },
+  {
+   "name": "Primefree sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named sequence, evidenced"
+  },
+  {
+   "name": "Automatic sequence",
+   "aliases": [
+    "automatic sequences"
+   ],
+   "judge": "race",
+   "why": "named sequence family"
+  },
+  {
+   "name": "Collatz sequence",
+   "aliases": [
+    "hailstone sequence",
+    "3x+1 sequence"
+   ],
+   "judge": "npe",
+   "why": "famous iteration sequence"
+  },
+  {
+   "name": "Descartes numbers",
+   "aliases": [
+    "Descartes number"
+   ],
+   "judge": "heisenbug",
+   "why": "named number sequence"
+  },
+  {
+   "name": "Euler pseudoprimes",
+   "aliases": [
+    "Euler pseudoprime"
+   ],
+   "judge": "heisenbug",
+   "why": "named OEIS sequence"
+  },
+  {
+   "name": "Strong pseudoprimes",
+   "aliases": [
+    "strong pseudoprime"
+   ],
+   "judge": "race",
+   "why": "named OEIS sequence"
+  },
+  {
+   "name": "Lucas pseudoprimes",
+   "aliases": [
+    "Lucas pseudoprime"
+   ],
+   "judge": "heisenbug",
+   "why": "named OEIS sequence"
+  },
+  {
+   "name": "Pseudoprimes",
+   "aliases": [
+    "pseudoprime"
+   ],
+   "judge": "leak",
+   "why": "named number sequence"
+  },
+  {
+   "name": "Figurate numbers",
+   "aliases": [
+    "figurate number"
+   ],
+   "judge": "leak",
+   "why": "named sequence family"
+  },
+  {
+   "name": "Irrationality sequence",
+   "aliases": [
+    "irrationality sequences"
+   ],
+   "judge": "heisenbug",
+   "why": "integer sequence article"
+  },
+  {
+   "name": "Katydid sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "integer sequence article"
+  },
+  {
+   "name": "Lehmer sequence",
+   "aliases": [
+    "Lehmer sequences"
+   ],
+   "judge": "heisenbug",
+   "why": "Lucas-like integer sequences"
+  },
+  {
+   "name": "Perfect digit-to-digit invariant",
+   "aliases": [
+    "Munchausen numbers",
+    "Perfect digit-to-digit invariants"
+   ],
+   "judge": "heisenbug",
+   "why": "digit-based sequence"
+  },
+  {
+   "name": "Primitive abundant numbers",
+   "aliases": [
+    "primitive abundant number"
+   ],
+   "judge": "heisenbug",
+   "why": "named number sequence"
+  },
+  {
+   "name": "Squared triangular numbers",
+   "aliases": [
+    "squared triangular number"
+   ],
+   "judge": "heisenbug",
+   "why": "named figurate sequence"
+  },
+  {
+   "name": "Stirling numbers",
+   "aliases": [
+    "Stirling number"
+   ],
+   "judge": "leak",
+   "why": "named sequence family"
+  },
+  {
+   "name": "Sum-product numbers",
+   "aliases": [
+    "sum-product number"
+   ],
+   "judge": "heisenbug",
+   "why": "digit-based sequence"
+  },
+  {
+   "name": "Integer complexity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "function, OEIS sequence reading"
+  },
+  {
+   "name": "natural numbers",
+   "aliases": [
+    "counting number",
+    "counting numbers"
+   ],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "borderline set versus sequence"
+  },
+  {
+   "name": "Ménage numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real sequence, no batch line"
+  },
+  {
+   "name": "Rough numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real family, no batch line"
+  },
+  {
+   "name": "Erdős–Nicolas numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real sequence, no batch line"
+  },
+  {
+   "name": "Sparsely totient numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real sequence, no batch line"
+  }
+ ]
+}

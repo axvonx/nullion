@@ -1,0 +1,28 @@
+--- haiku call, 44s, exit 0, prompt 25315 chars, stdout 9695 chars
+e","src":true},{"name":"SiteW","aliases":[],"judge":"heisenbug","src":true},{"name":"Breezi","aliases":[],"judge":"heisenbug","src":true},{"name":"Micro.blog","aliases":[],"judge":"heisenbug","src":true},{"name":"Overblog","aliases":[],"judge":"heisenbug","src":true},{"name":"Radio UserLand","aliases":[],"judge":"heisenbug","src":true},{"name":"Adobe Muse","aliases":[],"judge":"race","src":true},{"name":"Microweber","aliases":[],"judge":"heisenbug","src":true},{"name":"TOWeb","aliases":[],"judge":"heisenbug","src":true},{"name":"PageCloud","aliases":[],"judge":"heisenbug","src":true},{"name":"Microsoft Content Management Server","aliases":["MCMS"],"judge":"heisenbug","src":true},{"name":"TeamSite","aliases":[],"judge":"heisenbug","src":true},{"name":"StoryServer","aliases":["Vignette StoryServer"],"judge":"heisenbug","src":true},{"name":"Mediasurface","aliases":[],"judge":"heisenbug","src":true},{"name":"OU Campus","aliases":["OmniUpdate"],"judge":"heisenbug","src":true},{"name":"Telligent Community","aliases":[],"judge":"heisenbug","src":true},{"name":"Omeka","aliases":[],"judge":"heisenbug","src":true},{"name":"Plumi","aliases":[],"judge":"heisenbug","src":true},{"name":"Ariadne","aliases":[],"judge":"heisenbug","src":true},{"name":"Armstrong","aliases":[],"judge":"heisenbug","src":true},{"name":"Censhare","aliases":[],"judge":"heisenbug","src":true}],"womm_candidates":["Grav","Ghost","Textpattern"],"bitflip_candidates":["Blosxom","Greymatter","ArsDigita Community System"]}
+stderr: usage: 13148 in, 6896 out
+--- gemini via claude:claude-sonnet-5-5 call, 51s, exit 0, prompt 7659 chars, stdout 9932 chars
+:[],"judge":"heisenbug","src":true},
+{"name":"Google Sites","aliases":[],"judge":"npe","src":true},
+{"name":"Google Page Creator","aliases":[],"judge":"heisenbug","src":true},
+{"name":"SiteW","aliases":[],"judge":"heisenbug","src":true},
+{"name":"TOWeb","aliases":[],"judge":"heisenbug","src":true},
+{"name":"PageCloud","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Webs","aliases":[],"judge":"heisenbug","src":true},
+{"name":"EZGenerator","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Adobe Muse","aliases":["Muse"],"judge":"race","src":true},
+{"name":"NetObjects Fusion","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Microweber","aliases":[],"judge":"heisenbug","src":true},
+{"name":"TeamSite","aliases":["Interwoven TeamSite"],"judge":"heisenbug","src":true},
+{"name":"Microsoft Content Management Server","aliases":["MCMS"],"judge":"heisenbug","src":true},
+{"name":"OU Campus","aliases":["OmniUpdate"],"judge":"heisenbug","src":true},
+{"name":"Jadu","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Censhare","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Cloud CMS","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Telligent Community","aliases":["Telligent"],"judge":"heisenbug","src":true},
+{"name":"Squarespace","aliases":[],"judge":"off-by-one","src":false},
+{"name":"Shopify","aliases":[],"judge":"npe","src":false}
+],
+"womm_candidates":["Joomla","Textpattern","Movable Type"],
+"bitflip_candidates":["Greymatter","Blosxom","Radio UserLand"]}}}
+stderr: usage: 26340 in, 8737 out

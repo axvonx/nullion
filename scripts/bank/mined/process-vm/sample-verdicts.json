@@ -1,0 +1,102 @@
+{
+ "Glulx": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named VM listed in Wikipedia Virtual machines category; scope lists Glulx as heisenbug."
+ },
+ "YARV": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ruby's bytecode VM, named in scope as npe example; Wikipedia article exists."
+ },
+ "Wonka VM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued Java VM in Wikipedia category; obscure so deep tier fits."
+ },
+ "SECD machine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named abstract machine in Wikipedia Virtual machines category; executes compiled instruction sequences; obscure."
+ },
+ "Jikes RVM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Research Java VM in Wikipedia Java VM category; deep-internals name."
+ },
+ "IKVM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Java VM implementation for .NET, in Wikipedia Java VM category; specialist knowledge."
+ },
+ "Espruino": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Embedded JS interpreter in scope's embedded sub-kind; specialist tier."
+ },
+ "Move VM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Smart-contract VM listed in scope; specialist tier."
+ },
+ "SpiderMonkey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mozilla JS engine with bytecode interpreter, listed in scope; systems-level tier."
+ },
+ "JRockit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Oracle/BEA JVM, in Wikipedia Java VM category; systems folks know it."
+ },
+ "Tamarin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Flash AVM2/Tamarin is a scope heisenbug example."
+ },
+ "OpenJ9": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example at race tier; Wikipedia Java VM category."
+ },
+ "SuperWaba": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued Java-like VM in Wikipedia category; very obscure."
+ },
+ "Kaffe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Free JVM implementation in Wikipedia category; specialists know it."
+ },
+ "JVM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope off-by-one example; Wikipedia article exists."
+ },
+ "V8": {
+  "member": true,
+  "tier_ok": true,
+  "why": "JS engine with Ignition bytecode interpreter; scope lists V8 as npe."
+ },
+ "Apache Harmony": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued Java VM/runtime in Wikipedia category; deep tier plausible."
+ },
+ "NanoVM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Java VM for AVR microcontrollers in Wikipedia category; very obscure."
+ },
+ "PyPy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope leak example; Python implementation with its own bytecode VM."
+ },
+ "Z-machine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope race example; Infocom's bytecode VM."
+ }
+}

@@ -1,0 +1,251 @@
+[
+ {
+  "name": "Google Maps",
+  "aliases": [
+   "GMaps",
+   "Gmaps"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Waze",
+  "aliases": [
+   "Waze Auto"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Apple Maps",
+  "aliases": [
+   "Maps for iOS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bing Maps",
+  "aliases": [
+   "Microsoft Bing Maps",
+   "Bing Map"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MapQuest",
+  "aliases": [
+   "Map Quest"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TomTom",
+  "aliases": [
+   "TomTom GO",
+   "TomTom Navigation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Citymapper",
+  "aliases": [
+   "City Mapper"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "OsmAnd",
+  "aliases": [
+   "OSM Automated Navigation Directions"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Maps.me",
+  "aliases": [
+   "MapsMe",
+   "Maps me"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "QGIS",
+  "aliases": [
+   "Quantum GIS"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ArcGIS",
+  "aliases": [
+   "Esri ArcGIS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ArcGIS Pro",
+  "aliases": [
+   "ArcGIS Pro Desktop"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ArcMap",
+  "aliases": [
+   "ArcView"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GRASS GIS",
+  "aliases": [
+   "GRASS",
+   "Geographic Resources Analysis Support System"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MapInfo Pro",
+  "aliases": [
+   "MapInfo",
+   "MapInfo Professional"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GeoServer",
+  "aliases": [
+   "Geo Server"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ArcGIS Online",
+  "aliases": [
+   "AGOL",
+   "ArcGIS Online Esri"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mapbox",
+  "aliases": [
+   "Mapbox Studio"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MapServer",
+  "aliases": [
+   "UMN MapServer",
+   "Map Server"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PostGIS",
+  "aliases": [
+   "Post GIS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "H3",
+  "aliases": [
+   "Uber H3",
+   "H3 hexagonal grid"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GDAL",
+  "aliases": [
+   "GDAL/OGR",
+   "OGR",
+   "Geospatial Data Abstraction Library"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GeoPandas",
+  "aliases": [
+   "Geo Pandas"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Leaflet",
+  "aliases": [
+   "Leaflet.js",
+   "LeafletJS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "OpenLayers",
+  "aliases": [
+   "Open Layers",
+   "OL"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cesium",
+  "aliases": [
+   "CesiumJS",
+   "Cesium JS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mapnik",
+  "aliases": [
+   "Mapnik renderer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Earth",
+  "aliases": [
+   "Google Earth Pro",
+   "Keyhole EarthViewer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "OpenStreetMap",
+  "aliases": [
+   "OSM",
+   "Open Street Map"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "JOSM",
+  "aliases": [
+   "Java OpenStreetMap Editor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "OSRM",
+  "aliases": [
+   "Open Source Routing Machine"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Earth Engine",
+  "aliases": [
+   "GEE",
+   "Earth Engine"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Garmin BaseCamp",
+  "aliases": [
+   "BaseCamp",
+   "Base Camp"
+  ],
+  "tier": "npe"
+ }
+]

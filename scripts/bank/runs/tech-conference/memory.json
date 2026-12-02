@@ -1,0 +1,1159 @@
+{
+ "subkinds": [
+  {
+   "name": "academic research conferences",
+   "answers": [
+    {
+     "name": "SIGGRAPH",
+     "aliases": [
+      "ACM SIGGRAPH"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "NeurIPS",
+     "aliases": [
+      "NIPS",
+      "Neural Information Processing Systems"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ICML",
+     "aliases": [
+      "International Conference on Machine Learning"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CVPR",
+     "aliases": [
+      "Computer Vision and Pattern Recognition"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CHI",
+     "aliases": [
+      "ACM CHI",
+      "Conference on Human Factors in Computing Systems"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ICSE",
+     "aliases": [
+      "International Conference on Software Engineering"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PLDI",
+     "aliases": [
+      "Programming Language Design and Implementation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SOSP",
+     "aliases": [
+      "Symposium on Operating Systems Principles"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OSDI",
+     "aliases": [
+      "Operating Systems Design and Implementation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "POPL",
+     "aliases": [
+      "Principles of Programming Languages"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "STOC",
+     "aliases": [
+      "Symposium on Theory of Computing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FOCS",
+     "aliases": [
+      "Foundations of Computer Science"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SIGMOD",
+     "aliases": [
+      "ACM SIGMOD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VLDB",
+     "aliases": [
+      "Very Large Data Bases"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NSDI",
+     "aliases": [
+      "Networked Systems Design and Implementation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SIGCOMM",
+     "aliases": [
+      "ACM SIGCOMM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISCA",
+     "aliases": [
+      "International Symposium on Computer Architecture"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ICLR",
+     "aliases": [
+      "International Conference on Learning Representations"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "USENIX ATC",
+     "aliases": [
+      "USENIX Annual Technical Conference",
+      "USENIX ATC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ASPLOS",
+     "aliases": [
+      "Architectural Support for Programming Languages and Operating Systems"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OOPSLA",
+     "aliases": [
+      "SPLASH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EuroSys",
+     "aliases": [
+      "European Conference on Computer Systems"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer science conferences",
+     "why": "academic CS venues"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Association for Computing Machinery conferences",
+     "why": "ACM conference series"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_computer_science_conferences",
+     "why": "list of CS conferences by field"
+    }
+   ]
+  },
+  {
+   "name": "security and hacker conferences",
+   "answers": [
+    {
+     "name": "DEF CON",
+     "aliases": [
+      "DEFCON",
+      "Def Con"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Black Hat",
+     "aliases": [
+      "Black Hat USA",
+      "BlackHat"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RSA Conference",
+     "aliases": [
+      "RSAC",
+      "RSA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Chaos Communication Congress",
+     "aliases": [
+      "CCC",
+      "C3",
+      "36C3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hack in the Box",
+     "aliases": [
+      "HITB",
+      "HITBSecConf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "USENIX Security",
+     "aliases": [
+      "USENIX Security Symposium"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BSides",
+     "aliases": [
+      "Security BSides",
+      "BSidesLV"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ShmooCon",
+     "aliases": [
+      "Shmoocon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IEEE Symposium on Security and Privacy",
+     "aliases": [
+      "IEEE S&P",
+      "Oakland conference"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ACM CCS",
+     "aliases": [
+      "Conference on Computer and Communications Security"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NDSS",
+     "aliases": [
+      "Network and Distributed System Security Symposium"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CanSecWest",
+     "aliases": [
+      "CanSec"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ToorCon",
+     "aliases": [
+      "Toorcon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DerbyCon",
+     "aliases": [
+      "Derbycon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hackers on Planet Earth",
+     "aliases": [
+      "HOPE",
+      "The HOPE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "REcon",
+     "aliases": [
+      "Recon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TROOPERS",
+     "aliases": [
+      "Troopers conference"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hacker conventions",
+     "why": "hacker cons"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer security conferences",
+     "why": "security conferences"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_hacker_conferences",
+     "why": "list of hacker conferences"
+    }
+   ]
+  },
+  {
+   "name": "open-source and developer conferences",
+   "answers": [
+    {
+     "name": "PyCon",
+     "aliases": [
+      "PyCon US"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FOSDEM",
+     "aliases": [
+      "Free and Open Source Software Developers European Meeting"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "KubeCon",
+     "aliases": [
+      "KubeCon CloudNativeCon",
+      "CloudNativeCon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EuroPython",
+     "aliases": [
+      "Euro Python"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RustConf",
+     "aliases": [
+      "Rust Conf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GopherCon",
+     "aliases": [
+      "Gopher Con"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JSConf",
+     "aliases": [
+      "JSConf EU",
+      "JS Conf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OSCON",
+     "aliases": [
+      "O'Reilly Open Source Convention"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "linux.conf.au",
+     "aliases": [
+      "LCA",
+      "linuxconf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Strange Loop",
+     "aliases": [
+      "StrangeLoop"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QCon",
+     "aliases": [
+      "QCon London",
+      "InfoQ QCon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CppCon",
+     "aliases": [
+      "Cpp Con",
+      "C++ Con"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DjangoCon",
+     "aliases": [
+      "Django Con"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RubyConf",
+     "aliases": [
+      "Ruby Conf",
+      "RailsConf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Linux Plumbers Conference",
+     "aliases": [
+      "LPC",
+      "Plumbers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DebConf",
+     "aliases": [
+      "Debian Conference"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GUADEC",
+     "aliases": [
+      "GNOME Users And Developers European Conference"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Akademy",
+     "aliases": [
+      "KDE Akademy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BSDCan",
+     "aliases": [
+      "BSD Can"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EuroBSDCon",
+     "aliases": [
+      "Euro BSD Con"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SciPy Conference",
+     "aliases": [
+      "SciPy",
+      "EuroSciPy"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Linux conferences",
+     "why": "Linux events"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free-software conferences",
+     "why": "free software events"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer conferences",
+     "why": "general computer conferences"
+    }
+   ]
+  },
+  {
+   "name": "vendor and platform events",
+   "answers": [
+    {
+     "name": "WWDC",
+     "aliases": [
+      "Apple WWDC",
+      "Worldwide Developers Conference"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Google I/O",
+     "aliases": [
+      "Google IO",
+      "I/O"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Microsoft Build",
+     "aliases": [
+      "Build",
+      "MS Build"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AWS re:Invent",
+     "aliases": [
+      "re:Invent",
+      "reInvent",
+      "AWS reInvent"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nvidia GTC",
+     "aliases": [
+      "GTC",
+      "GPU Technology Conference"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dreamforce",
+     "aliases": [
+      "Salesforce Dreamforce"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cisco Live",
+     "aliases": [
+      "Cisco Networkers",
+      "Networkers"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Oracle OpenWorld",
+     "aliases": [
+      "OpenWorld",
+      "Oracle CloudWorld"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Ignite",
+     "aliases": [
+      "Ignite"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Meta Connect",
+     "aliases": [
+      "Oculus Connect",
+      "Facebook F8",
+      "F8"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Red Hat Summit",
+     "aliases": [
+      "Red Hat Summit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Adobe MAX",
+     "aliases": [
+      "MAX"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JavaOne",
+     "aliases": [
+      "Java One"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Cloud Next",
+     "aliases": [
+      "Cloud Next"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VMworld",
+     "aliases": [
+      "VMware Explore"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GitHub Universe",
+     "aliases": [
+      "Universe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft PDC",
+     "aliases": [
+      "Professional Developers Conference",
+      "PDC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Snowflake Summit",
+     "aliases": [
+      "Snowflake Summit"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-related trade shows",
+     "why": "includes vendor events"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer conferences",
+     "why": "broader computer events"
+    }
+   ]
+  },
+  {
+   "name": "consumer and industry trade shows",
+   "answers": [
+    {
+     "name": "CES",
+     "aliases": [
+      "Consumer Electronics Show"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Computex",
+     "aliases": [
+      "Computex Taipei"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mobile World Congress",
+     "aliases": [
+      "MWC",
+      "MWC Barcelona"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "E3",
+     "aliases": [
+      "Electronic Entertainment Expo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gamescom",
+     "aliases": [
+      "Games Com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IFA",
+     "aliases": [
+      "Internationale Funkausstellung",
+      "IFA Berlin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CeBIT",
+     "aliases": [
+      "Cebit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Game Developers Conference",
+     "aliases": [
+      "GDC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tokyo Game Show",
+     "aliases": [
+      "TGS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PAX",
+     "aliases": [
+      "Penny Arcade Expo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Web Summit",
+     "aliases": [
+      "WebSummit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GITEX",
+     "aliases": [
+      "GITEX Global"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ChinaJoy",
+     "aliases": [
+      "China Joy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Embedded World",
+     "aliases": [
+      "embedded world"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TechCrunch Disrupt",
+     "aliases": [
+      "Disrupt"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-related trade shows",
+     "why": "computing trade shows"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game trade shows",
+     "why": "game trade shows"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Las Vegas Valley conventions and trade shows",
+     "why": "many tech shows held in Las Vegas"
+    }
+   ]
+  },
+  {
+   "name": "hardware and chip events",
+   "answers": [
+    {
+     "name": "Hot Chips",
+     "aliases": [
+      "HotChips",
+      "Hot Chips Symposium"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Intel Developer Forum",
+     "aliases": [
+      "IDF"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OCP Global Summit",
+     "aliases": [
+      "Open Compute Project Summit",
+      "OCP Summit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Supercomputing",
+     "aliases": [
+      "SC",
+      "SC Conference",
+      "SC24"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ISSCC",
+     "aliases": [
+      "International Solid-State Circuits Conference"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISC High Performance",
+     "aliases": [
+      "ISC",
+      "International Supercomputing Conference"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Flash Memory Summit",
+     "aliases": [
+      "FMS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IEDM",
+     "aliases": [
+      "International Electron Devices Meeting"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Design Automation Conference",
+     "aliases": [
+      "DAC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Arm TechCon",
+     "aliases": [
+      "ARM TechCon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RISC-V Summit",
+     "aliases": [
+      "RISC-V Week"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Snapdragon Summit",
+     "aliases": [
+      "Qualcomm Snapdragon Summit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Storage Developer Conference",
+     "aliases": [
+      "SNIA SDC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VLSI Symposium",
+     "aliases": [
+      "VLSI Symposia"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer conferences",
+     "why": "includes hardware events"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-related trade shows",
+     "why": "hardware shows"
+    }
+   ]
+  },
+  {
+   "name": "community and unconference formats",
+   "answers": [
+    {
+     "name": "Maker Faire",
+     "aliases": [
+      "MakerFaire"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BarCamp",
+     "aliases": [
+      "Bar Camp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DevOpsDays",
+     "aliases": [
+      "DevOps Days"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Open Source Summit",
+     "aliases": [
+      "LinuxCon",
+      "OSS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Major League Hacking",
+     "aliases": [
+      "MLH",
+      "MLH hackathon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HackMIT",
+     "aliases": [
+      "Hack MIT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PennApps",
+     "aliases": [
+      "Penn Apps"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hackaday Supercon",
+     "aliases": [
+      "Supercon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chaos Communication Camp",
+     "aliases": [
+      "CCCamp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EMF Camp",
+     "aliases": [
+      "Electromagnetic Field"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Global Game Jam",
+     "aliases": [
+      "GGJ"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenStack Summit",
+     "aliases": [
+      "OpenInfra Summit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WordCamp",
+     "aliases": [
+      "Word Camp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TreeHacks",
+     "aliases": [
+      "Tree Hacks"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hackathons",
+     "why": "hackathon series"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hacker conventions",
+     "why": "camps and community cons"
+    }
+   ]
+  },
+  {
+   "name": "historical events",
+   "answers": [
+    {
+     "name": "COMDEX",
+     "aliases": [
+      "Comdex"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "West Coast Computer Faire",
+     "aliases": [
+      "WCCF"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Macworld Expo",
+     "aliases": [
+      "Macworld",
+      "Macworld Conference"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Interop",
+     "aliases": [
+      "NetWorld+Interop",
+      "Interop Tokyo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fall Joint Computer Conference",
+     "aliases": [
+      "FJCC",
+      "AFIPS Fall Joint Computer Conference"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spring Joint Computer Conference",
+     "aliases": [
+      "SJCC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "National Computer Conference",
+     "aliases": [
+      "NCC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LinuxWorld Expo",
+     "aliases": [
+      "LinuxWorld"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hackers Conference",
+     "aliases": [
+      "Hackers Conference 1984"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Web 2.0 Summit",
+     "aliases": [
+      "Web 2.0 Expo",
+      "Web 2.0 Conference"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Emerging Technology Conference",
+     "aliases": [
+      "O'Reilly ETech",
+      "ETech"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DEMO Conference",
+     "aliases": [
+      "DEMO",
+      "Demo Conference"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AppleFest",
+     "aliases": [
+      "Apple Fest"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DECUS Symposium",
+     "aliases": [
+      "DECUS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MacHack",
+     "aliases": [
+      "Mac Hack"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-related trade shows",
+     "why": "includes defunct shows"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer conferences",
+     "why": "includes historical conferences"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

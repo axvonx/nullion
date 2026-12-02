@@ -1,0 +1,616 @@
+[
+ {
+  "name": "Oculus Rift",
+  "aliases": [
+   "Rift",
+   "Oculus Rift DK1",
+   "Oculus Rift DK2",
+   "Rift S"
+  ],
+  "sub_kind": "tethered PC VR",
+  "depth": "common"
+ },
+ {
+  "name": "HTC Vive",
+  "aliases": [
+   "Vive",
+   "HTC Vive Pro",
+   "Vive Cosmos",
+   "Vive Pro 2"
+  ],
+  "sub_kind": "tethered PC VR",
+  "depth": "common"
+ },
+ {
+  "name": "Valve Index",
+  "aliases": [
+   "Index",
+   "SteamVR Index"
+  ],
+  "sub_kind": "tethered PC VR",
+  "depth": "common"
+ },
+ {
+  "name": "HP Reverb",
+  "aliases": [
+   "Reverb G2",
+   "HP Reverb G2",
+   "Reverb"
+  ],
+  "sub_kind": "tethered PC VR",
+  "depth": "mid"
+ },
+ {
+  "name": "Pimax",
+  "aliases": [
+   "Pimax 5K",
+   "Pimax Vision 8K",
+   "Pimax Crystal"
+  ],
+  "sub_kind": "tethered PC VR",
+  "depth": "mid"
+ },
+ {
+  "name": "Varjo",
+  "aliases": [
+   "Varjo XR",
+   "Varjo Aero",
+   "Varjo VR-3"
+  ],
+  "sub_kind": "tethered PC VR",
+  "depth": "mid"
+ },
+ {
+  "name": "Samsung Odyssey",
+  "aliases": [
+   "Samsung HMD Odyssey",
+   "Odyssey+",
+   "HMD Odyssey"
+  ],
+  "sub_kind": "tethered PC VR",
+  "depth": "mid"
+ },
+ {
+  "name": "Bigscreen Beyond",
+  "aliases": [
+   "Beyond",
+   "Bigscreen"
+  ],
+  "sub_kind": "tethered PC VR",
+  "depth": "mid"
+ },
+ {
+  "name": "Fove",
+  "aliases": [
+   "FOVE 0",
+   "Fove VR"
+  ],
+  "sub_kind": "tethered PC VR",
+  "depth": "deep"
+ },
+ {
+  "name": "StarVR",
+  "aliases": [
+   "Star VR",
+   "StarVR One"
+  ],
+  "sub_kind": "tethered PC VR",
+  "depth": "deep"
+ },
+ {
+  "name": "OSVR",
+  "aliases": [
+   "Razer OSVR",
+   "OSVR HDK",
+   "Open Source Virtual Reality"
+  ],
+  "sub_kind": "tethered PC VR",
+  "depth": "deep"
+ },
+ {
+  "name": "Dell Visor",
+  "aliases": [
+   "Dell Visor VR",
+   "Dell VR118"
+  ],
+  "sub_kind": "tethered PC VR",
+  "depth": "deep"
+ },
+ {
+  "name": "Meta Quest",
+  "aliases": [
+   "Oculus Quest",
+   "Quest 2",
+   "Quest 3",
+   "Quest Pro",
+   "Quest 3S"
+  ],
+  "sub_kind": "standalone VR",
+  "depth": "common"
+ },
+ {
+  "name": "Oculus Go",
+  "aliases": [
+   "Go",
+   "Oculus Go headset"
+  ],
+  "sub_kind": "standalone VR",
+  "depth": "common"
+ },
+ {
+  "name": "Pico",
+  "aliases": [
+   "Pico Neo",
+   "Pico 4",
+   "Pico G2",
+   "Pico Neo 3"
+  ],
+  "sub_kind": "standalone VR",
+  "depth": "mid"
+ },
+ {
+  "name": "Vive Focus",
+  "aliases": [
+   "HTC Vive Focus",
+   "Vive Focus 3",
+   "Vive XR Elite"
+  ],
+  "sub_kind": "standalone VR",
+  "depth": "mid"
+ },
+ {
+  "name": "Lenovo Mirage",
+  "aliases": [
+   "Mirage Solo",
+   "Lenovo Mirage Solo",
+   "Lenovo Mirage VR"
+  ],
+  "sub_kind": "standalone VR",
+  "depth": "mid"
+ },
+ {
+  "name": "PlayStation VR",
+  "aliases": [
+   "PSVR",
+   "PS VR",
+   "PS VR2",
+   "PSVR2",
+   "PlayStation VR2"
+  ],
+  "sub_kind": "console VR",
+  "depth": "common"
+ },
+ {
+  "name": "Nintendo Labo VR",
+  "aliases": [
+   "Labo VR",
+   "Labo VR Kit",
+   "Nintendo Labo VR Kit"
+  ],
+  "sub_kind": "console VR",
+  "depth": "mid"
+ },
+ {
+  "name": "Sega VR",
+  "aliases": [
+   "Sega VR headset",
+   "Sega Genesis VR"
+  ],
+  "sub_kind": "console VR",
+  "depth": "deep"
+ },
+ {
+  "name": "Atari Jaguar VR",
+  "aliases": [
+   "Jaguar VR",
+   "Atari VR"
+  ],
+  "sub_kind": "console VR",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Vision Pro",
+  "aliases": [
+   "Vision Pro",
+   "Apple Vision",
+   "AVP"
+  ],
+  "sub_kind": "passthrough and spatial computing",
+  "depth": "common"
+ },
+ {
+  "name": "Lynx",
+  "aliases": [
+   "Lynx R-1",
+   "Lynx-R1",
+   "Lynx Mixed Reality"
+  ],
+  "sub_kind": "passthrough and spatial computing",
+  "depth": "mid"
+ },
+ {
+  "name": "Samsung Galaxy XR",
+  "aliases": [
+   "Galaxy XR",
+   "Project Moohan",
+   "Samsung XR headset"
+  ],
+  "sub_kind": "passthrough and spatial computing",
+  "depth": "mid"
+ },
+ {
+  "name": "Play For Dream",
+  "aliases": [
+   "Play For Dream MR",
+   "PFD MR"
+  ],
+  "sub_kind": "passthrough and spatial computing",
+  "depth": "deep"
+ },
+ {
+  "name": "HoloLens",
+  "aliases": [
+   "Microsoft HoloLens",
+   "HoloLens 2",
+   "Hololens"
+  ],
+  "sub_kind": "optical see-through AR",
+  "depth": "common"
+ },
+ {
+  "name": "Magic Leap",
+  "aliases": [
+   "Magic Leap 1",
+   "Magic Leap One",
+   "Magic Leap 2"
+  ],
+  "sub_kind": "optical see-through AR",
+  "depth": "common"
+ },
+ {
+  "name": "Epson Moverio",
+  "aliases": [
+   "Moverio",
+   "Epson Moverio BT-300",
+   "BT-200"
+  ],
+  "sub_kind": "optical see-through AR",
+  "depth": "mid"
+ },
+ {
+  "name": "RealWear",
+  "aliases": [
+   "RealWear Navigator",
+   "RealWear HMT-1",
+   "HMT-1"
+  ],
+  "sub_kind": "optical see-through AR",
+  "depth": "mid"
+ },
+ {
+  "name": "Meta Orion",
+  "aliases": [
+   "Orion",
+   "Orion AR glasses",
+   "Project Orion"
+  ],
+  "sub_kind": "optical see-through AR",
+  "depth": "mid"
+ },
+ {
+  "name": "Meta 2",
+  "aliases": [
+   "Meta Company Meta 2",
+   "Meta 1",
+   "Meta Company"
+  ],
+  "sub_kind": "optical see-through AR",
+  "depth": "deep"
+ },
+ {
+  "name": "Atheer AiR",
+  "aliases": [
+   "Atheer",
+   "Atheer AiR Glasses"
+  ],
+  "sub_kind": "optical see-through AR",
+  "depth": "deep"
+ },
+ {
+  "name": "ODG R-7",
+  "aliases": [
+   "Osterhout Design Group",
+   "ODG R-9",
+   "Osterhout R-7"
+  ],
+  "sub_kind": "optical see-through AR",
+  "depth": "deep"
+ },
+ {
+  "name": "Lenovo ThinkReality",
+  "aliases": [
+   "ThinkReality A3",
+   "ThinkReality A6",
+   "Lenovo ThinkReality A3"
+  ],
+  "sub_kind": "optical see-through AR",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Glass",
+  "aliases": [
+   "Glass",
+   "Project Glass",
+   "Glass Explorer Edition"
+  ],
+  "sub_kind": "smart and AR glasses",
+  "depth": "common"
+ },
+ {
+  "name": "Snap Spectacles",
+  "aliases": [
+   "Spectacles",
+   "Snapchat Spectacles",
+   "Snap Specs"
+  ],
+  "sub_kind": "smart and AR glasses",
+  "depth": "common"
+ },
+ {
+  "name": "Ray-Ban Meta",
+  "aliases": [
+   "Ray-Ban Meta glasses",
+   "Ray-Ban Stories",
+   "Meta Ray-Ban",
+   "Meta Ray-Ban Display"
+  ],
+  "sub_kind": "smart and AR glasses",
+  "depth": "common"
+ },
+ {
+  "name": "Xreal",
+  "aliases": [
+   "Nreal",
+   "Nreal Light",
+   "Xreal Air",
+   "Xreal One"
+  ],
+  "sub_kind": "smart and AR glasses",
+  "depth": "mid"
+ },
+ {
+  "name": "Vuzix",
+  "aliases": [
+   "Vuzix Blade",
+   "Vuzix M300",
+   "Vuzix M400"
+  ],
+  "sub_kind": "smart and AR glasses",
+  "depth": "mid"
+ },
+ {
+  "name": "Rokid",
+  "aliases": [
+   "Rokid Max",
+   "Rokid Air",
+   "Rokid Glasses"
+  ],
+  "sub_kind": "smart and AR glasses",
+  "depth": "mid"
+ },
+ {
+  "name": "Viture",
+  "aliases": [
+   "Viture One",
+   "Viture Luma",
+   "Viture Pro"
+  ],
+  "sub_kind": "smart and AR glasses",
+  "depth": "deep"
+ },
+ {
+  "name": "RayNeo",
+  "aliases": [
+   "TCL RayNeo",
+   "RayNeo X2",
+   "RayNeo Air"
+  ],
+  "sub_kind": "smart and AR glasses",
+  "depth": "deep"
+ },
+ {
+  "name": "Even Realities",
+  "aliases": [
+   "Even G1",
+   "Even Realities G1",
+   "Even G2"
+  ],
+  "sub_kind": "smart and AR glasses",
+  "depth": "deep"
+ },
+ {
+  "name": "Brilliant Labs Frame",
+  "aliases": [
+   "Frame glasses",
+   "Brilliant Frame",
+   "Brilliant Labs"
+  ],
+  "sub_kind": "smart and AR glasses",
+  "depth": "deep"
+ },
+ {
+  "name": "Intel Vaunt",
+  "aliases": [
+   "Vaunt",
+   "Project Alloy"
+  ],
+  "sub_kind": "smart and AR glasses",
+  "depth": "deep"
+ },
+ {
+  "name": "North Focals",
+  "aliases": [
+   "Focals",
+   "Focals by North",
+   "North Focals smart glasses"
+  ],
+  "sub_kind": "smart and AR glasses",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Cardboard",
+  "aliases": [
+   "Cardboard",
+   "Cardboard VR"
+  ],
+  "sub_kind": "mobile-phone VR",
+  "depth": "common"
+ },
+ {
+  "name": "Samsung Gear VR",
+  "aliases": [
+   "Gear VR",
+   "Oculus Gear VR",
+   "Samsung Gear"
+  ],
+  "sub_kind": "mobile-phone VR",
+  "depth": "common"
+ },
+ {
+  "name": "Google Daydream View",
+  "aliases": [
+   "Daydream View",
+   "Daydream",
+   "Google Daydream"
+  ],
+  "sub_kind": "mobile-phone VR",
+  "depth": "mid"
+ },
+ {
+  "name": "Zeiss VR One",
+  "aliases": [
+   "VR One",
+   "Carl Zeiss VR One"
+  ],
+  "sub_kind": "mobile-phone VR",
+  "depth": "deep"
+ },
+ {
+  "name": "Merge VR",
+  "aliases": [
+   "Merge Goggles",
+   "Merge VR Goggles",
+   "Merge Headset"
+  ],
+  "sub_kind": "mobile-phone VR",
+  "depth": "deep"
+ },
+ {
+  "name": "Virtual Boy",
+  "aliases": [
+   "Nintendo Virtual Boy",
+   "VR-32"
+  ],
+  "sub_kind": "early and research",
+  "depth": "common"
+ },
+ {
+  "name": "Sword of Damocles",
+  "aliases": [
+   "Damocles",
+   "Sutherland HMD",
+   "Ivan Sutherland headset"
+  ],
+  "sub_kind": "early and research",
+  "depth": "mid"
+ },
+ {
+  "name": "VPL EyePhone",
+  "aliases": [
+   "EyePhone",
+   "VPL Eyephone",
+   "VPL Research EyePhone"
+  ],
+  "sub_kind": "early and research",
+  "depth": "deep"
+ },
+ {
+  "name": "Forte VFX1",
+  "aliases": [
+   "VFX1",
+   "VFX1 Headgear",
+   "Forte VFX1 Headgear"
+  ],
+  "sub_kind": "early and research",
+  "depth": "deep"
+ },
+ {
+  "name": "Virtuality",
+  "aliases": [
+   "Virtuality 1000CS",
+   "Virtuality Group",
+   "Virtuality arcade"
+  ],
+  "sub_kind": "early and research",
+  "depth": "deep"
+ },
+ {
+  "name": "Sony Glasstron",
+  "aliases": [
+   "Glasstron",
+   "Sony PLM-A55",
+   "PLM-A35"
+  ],
+  "sub_kind": "early and research",
+  "depth": "deep"
+ },
+ {
+  "name": "Half Dome",
+  "aliases": [
+   "Half-Dome",
+   "Meta Half Dome",
+   "Oculus Half Dome"
+  ],
+  "sub_kind": "early and research",
+  "depth": "deep"
+ },
+ {
+  "name": "IVAS",
+  "aliases": [
+   "Integrated Visual Augmentation System",
+   "Army IVAS",
+   "Microsoft IVAS"
+  ],
+  "sub_kind": "military and industrial",
+  "depth": "mid"
+ },
+ {
+  "name": "Daqri Smart Helmet",
+  "aliases": [
+   "Daqri",
+   "DAQRI Smart Glasses",
+   "Daqri Helmet"
+  ],
+  "sub_kind": "military and industrial",
+  "depth": "deep"
+ },
+ {
+  "name": "Trimble XR",
+  "aliases": [
+   "Trimble XR10",
+   "Trimble XR10 HoloLens",
+   "XR10"
+  ],
+  "sub_kind": "military and industrial",
+  "depth": "deep"
+ },
+ {
+  "name": "EagleEye",
+  "aliases": [
+   "Anduril EagleEye",
+   "Eagle Eye helmet"
+  ],
+  "sub_kind": "military and industrial",
+  "depth": "deep"
+ }
+]

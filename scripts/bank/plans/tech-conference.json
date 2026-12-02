@@ -1,0 +1,69 @@
+{
+ "heads": [
+  "Conference",
+  "Summit",
+  "Expo",
+  "Con",
+  "Symposium"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd"
+ ],
+ "wiki": [
+  "Category:Computer-related trade shows",
+  "Category:Video game trade shows",
+  "Category:Hacker conventions",
+  "Category:Linux conferences",
+  "Category:Free-software conferences",
+  "Category:Association for Computing Machinery conferences",
+  "Category:Artificial intelligence conferences",
+  "Category:Computer science conferences",
+  "Category:Computer conferences",
+  "Category:Las Vegas Valley conventions and trade shows"
+ ],
+ "covers": {
+  "academic research conferences": [
+   "Category:Association for Computing Machinery conferences",
+   "Category:Artificial intelligence conferences",
+   "Category:Computer science conferences"
+  ],
+  "security and hacker conferences": [
+   "Category:Hacker conventions",
+   "Category:Computer conferences"
+  ],
+  "open-source and developer conferences": [
+   "Category:Linux conferences",
+   "Category:Free-software conferences",
+   "kernel"
+  ],
+  "vendor and platform events": [
+   "Category:Computer conferences",
+   "Category:Las Vegas Valley conventions and trade shows"
+  ],
+  "consumer and industry trade shows": [
+   "Category:Computer-related trade shows",
+   "Category:Video game trade shows",
+   "Category:Las Vegas Valley conventions and trade shows"
+  ],
+  "hardware and chip events": [
+   "Category:Computer conferences",
+   "Category:Computer science conferences"
+  ],
+  "community and unconference formats": [
+   "Category:Free-software conferences",
+   "Category:Computer conferences",
+   "Category:Hacker conventions"
+  ],
+  "historical events": [
+   "Category:Computer conferences",
+   "Category:Computer-related trade shows"
+  ]
+ },
+ "context": [
+  "conference",
+  "trade show",
+  "computing"
+ ]
+}

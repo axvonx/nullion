@@ -1,0 +1,620 @@
+{
+ "subkinds": [
+  {
+   "name": "cassette and minidisc players",
+   "answers": [
+    {
+     "name": "Walkman",
+     "aliases": [
+      "Sony Walkman",
+      "MiniDisc Walkman",
+      "Cassette Walkman"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Aiwa CassetteBoy",
+     "aliases": [
+      "CassetteBoy",
+      "Cassette Boy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Toshiba Walky",
+     "aliases": [
+      "Walky"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Portable audio players",
+     "why": "includes cassette and MD players"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Portable media players",
+     "why": "core category"
+    }
+   ]
+  },
+  {
+   "name": "CD and optical players",
+   "answers": [
+    {
+     "name": "Discman",
+     "aliases": [
+      "Sony Discman",
+      "CD Walkman",
+      "Portable CD player"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Panasonic Shockwave",
+     "aliases": [
+      "Shockwave"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Philips Expanium",
+     "aliases": [
+      "Expanium",
+      "eXpanium"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rio Volt",
+     "aliases": [
+      "Volt"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Portable audio players",
+     "why": "includes CD players"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Portable media players",
+     "why": "core category"
+    }
+   ]
+  },
+  {
+   "name": "flash MP3 players",
+   "answers": [
+    {
+     "name": "MP3 player",
+     "aliases": [
+      "MP3 players",
+      "Digital audio player"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "iPod shuffle",
+     "aliases": [
+      "shuffle",
+      "Apple iPod shuffle"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iPod nano",
+     "aliases": [
+      "nano",
+      "Apple iPod nano"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sansa",
+     "aliases": [
+      "SanDisk Sansa"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iRiver",
+     "aliases": [
+      "iriver"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Creative MuVo",
+     "aliases": [
+      "MuVo",
+      "Nomad MuVo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Diamond Rio",
+     "aliases": [
+      "Rio",
+      "Rio PMP300",
+      "Rio PMP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Samsung Yepp",
+     "aliases": [
+      "Yepp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Philips GoGear",
+     "aliases": [
+      "GoGear"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sansa Clip",
+     "aliases": [
+      "Clip",
+      "SanDisk Clip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Creative Zen Stone",
+     "aliases": [
+      "Zen Stone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MPMan",
+     "aliases": [
+      "MP-Man"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RCA Lyra",
+     "aliases": [
+      "Lyra",
+      "Thomson Lyra"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony VAIO Pocket",
+     "aliases": [
+      "VAIO Pocket"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Digital audio players",
+     "why": "digital audio player lines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Portable audio players",
+     "why": "portable players"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Portable media players",
+     "why": "core category"
+    }
+   ]
+  },
+  {
+   "name": "hard-disk players",
+   "answers": [
+    {
+     "name": "iPod",
+     "aliases": [
+      "Apple iPod"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Creative Zen",
+     "aliases": [
+      "Zen",
+      "Creative Zen Xtra"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Archos Jukebox",
+     "aliases": [
+      "Jukebox Recorder",
+      "Archos Jukebox Recorder"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iPod classic",
+     "aliases": [
+      "Apple iPod classic"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iPod mini",
+     "aliases": [
+      "Apple iPod mini"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Creative Nomad",
+     "aliases": [
+      "Nomad Jukebox",
+      "Nomad"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cowon iAudio",
+     "aliases": [
+      "iAudio",
+      "Cowon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Toshiba Gigabeat",
+     "aliases": [
+      "Gigabeat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dell DJ",
+     "aliases": [
+      "Dell Digital Jukebox"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rio Karma",
+     "aliases": [
+      "Karma"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Neuros",
+     "aliases": [
+      "Neuros Audio Computer",
+      "Neuros OSD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Compaq Personal Jukebox",
+     "aliases": [
+      "Personal Jukebox",
+      "PJB-100"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IPod",
+     "why": "iPod lines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Jukebox-style media players",
+     "why": "hard-disk jukebox players"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Digital audio players",
+     "why": "digital audio players"
+    }
+   ]
+  },
+  {
+   "name": "portable video players",
+   "answers": [
+    {
+     "name": "Zune",
+     "aliases": [
+      "Microsoft Zune"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Archos",
+     "aliases": [
+      "Archos PMP",
+      "Archos Generation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Creative Zen Vision",
+     "aliases": [
+      "Zen Vision",
+      "Zen Vision:M"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Portable Media Center",
+     "aliases": [
+      "Windows Portable Media Center",
+      "PMC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iriver Clix",
+     "aliases": [
+      "Clix",
+      "iRiver Clix"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Portable media players",
+     "why": "core category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Zune",
+     "why": "Zune lines"
+    }
+   ]
+  },
+  {
+   "name": "touchscreen and Wi-Fi players",
+   "answers": [
+    {
+     "name": "iPod touch",
+     "aliases": [
+      "Apple iPod touch"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zune HD",
+     "aliases": [
+      "Microsoft Zune HD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Samsung Galaxy Player",
+     "aliases": [
+      "Galaxy Player",
+      "Samsung Galaxy S WiFi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cowon Plenue",
+     "aliases": [
+      "Plenue"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Creative Zen X-Fi",
+     "aliases": [
+      "Zen X-Fi",
+      "X-Fi Style"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Touchscreen portable media players",
+     "why": "touchscreen players"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Portable media players",
+     "why": "core category"
+    }
+   ]
+  },
+  {
+   "name": "high-resolution audio players",
+   "answers": [
+    {
+     "name": "Astell&Kern",
+     "aliases": [
+      "Astell and Kern",
+      "Astell & Kern",
+      "AK"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FiiO",
+     "aliases": [
+      "Fiio",
+      "FiiO M series"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pono Player",
+     "aliases": [
+      "PonoPlayer",
+      "Pono"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sony Signature Series",
+     "aliases": [
+      "Signature Series",
+      "Walkman Signature Series"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pioneer XDP",
+     "aliases": [
+      "XDP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HiBy",
+     "aliases": [
+      "Hiby",
+      "HiBy Music"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shanling",
+     "aliases": [
+      "Shanling M series"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iBasso",
+     "aliases": [
+      "iBasso DX",
+      "ibasso"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cayin",
+     "aliases": [
+      "Cayin N series"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lotoo",
+     "aliases": [
+      "Lotoo Paw"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hidizs",
+     "aliases": [
+      "Hidizs AP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "theBit Opus",
+     "aliases": [
+      "Opus",
+      "The Bit Opus"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Digital audio players",
+     "why": "includes hi-res DAPs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Portable audio players",
+     "why": "portable players"
+    }
+   ]
+  },
+  {
+   "name": "player firmware and software platforms",
+   "answers": [
+    {
+     "name": "Rockbox",
+     "aliases": [
+      "Rockbox firmware"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iPodLinux",
+     "aliases": [
+      "iPod Linux",
+      "ipodlinux"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Podzilla",
+     "aliases": [
+      "podzilla2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Linux4Nano",
+     "aliases": [
+      "Linux 4 Nano"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HiBy OS",
+     "aliases": [
+      "HiByOS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iPod software",
+     "aliases": [
+      "iPod OS",
+      "Pixo OS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IPod software",
+     "why": "iPod software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Custom firmware",
+     "why": "custom firmware"
+    },
+    {
+     "kind": "github",
+     "ref": "Rockbox/rockbox",
+     "path": "firmware/target",
+     "why": "supported player targets"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

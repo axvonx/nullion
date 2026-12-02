@@ -1,0 +1,414 @@
+{
+ "wiki": [
+  {
+   "name": "Wikipedia",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Ruwiki (Wikipedia fork) (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "MediaWiki",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Lost Media Wiki (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Confluence",
+   "aliases": [
+    "Atlassian Confluence"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Confluence (software) (Wikipedia Category:Wiki farms (article titles))"
+  },
+  {
+   "name": "TiddlyWiki",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "TiddlyWiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "DokuWiki",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DokuWiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Fandom",
+   "aliases": [
+    "Wikia"
+   ],
+   "judge": "npe",
+   "evidence": "Fandom (website) (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Notion",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Notion (productivity software) (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Obsidian",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Obsidian (software) (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Wiktionary",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wiktionary (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Wikimedia Commons",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikimedia Commons (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "WikiHow",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "WikiHow (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Wikivoyage",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikivoyage (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Wikitravel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikitravel (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "WikiWikiWeb",
+   "aliases": [
+    "c2.com",
+    "Ward's Wiki"
+   ],
+   "judge": "leak",
+   "evidence": "WikiWikiWeb (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Wiki.js",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wiki.js (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "XWiki",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "XWiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "BookStack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BookStack (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "MoinMoin",
+   "aliases": [
+    "Moin"
+   ],
+   "judge": "leak",
+   "evidence": "MoinMoin (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "TWiki",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TWiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Trac",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Trac (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Wikispaces",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikispaces (Wikipedia Category:Wiki farms (article titles))"
+  },
+  {
+   "name": "Conservapedia",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Conservapedia (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Roam Research",
+   "aliases": [
+    "Roam"
+   ],
+   "judge": "leak",
+   "evidence": "Roam (software) (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Foswiki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Foswiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Gollum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gollum (software) (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "UseModWiki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UseModWiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "PmWiki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PmWiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Tiki Wiki CMS Groupware",
+   "aliases": [
+    "TikiWiki",
+    "Tiki"
+   ],
+   "judge": "race",
+   "evidence": "Tiki Wiki CMS Groupware (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Zim",
+   "aliases": [
+    "Zim Desktop Wiki"
+   ],
+   "judge": "race",
+   "evidence": "Zim (software) (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Fossil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fossil (software) (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Ikiwiki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ikiwiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "PBworks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PBworks (Wikipedia Category:Wiki farms (article titles))"
+  },
+  {
+   "name": "Memory Alpha",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Memory Alpha (Wikipedia Category:Fan wikis (article titles))"
+  },
+  {
+   "name": "Encyclopedia Dramatica",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Encyclopedia Dramatica (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "RationalWiki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RationalWiki (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Namuwiki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Namuwiki (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Moegirlpedia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Moegirlpedia (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "MeatballWiki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MeatballWiki (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Wookieepedia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wookieepedia (Wikipedia Category:Fan wikis (article titles))"
+  },
+  {
+   "name": "Baidu Baike",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Baidu Baike (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Socialtext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Socialtext (Wikipedia Category:Wiki farms (article titles))"
+  },
+  {
+   "name": "Wetpaint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wetpaint (Wikipedia Category:Wiki farms (article titles))"
+  },
+  {
+   "name": "Citizendium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Citizendium (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Uncyclopedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Uncyclopedia (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "PukiWiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PukiWiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "PhpWiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PhpWiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Instiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Instiki (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Swiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Swiki (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "CLiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "BlueSpice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BlueSpice (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "ConnectedText",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConnectedText (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Cyn.in",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyn.in (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Federated Wiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Federated Wiki (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "HDWiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HDWiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "OntoWiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OntoWiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "SamePage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SamePage (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "CustomerVision BizWiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CustomerVision BizWiki (Wikipedia Category:Wiki software (article titles))"
+  },
+  {
+   "name": "Huijiwiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Huijiwiki (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "LocalWiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LocalWiki (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Everipedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Everipedia (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Susning.nu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Susning.nu (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Stupidedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stupidedia (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Metapedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Metapedia (Wikipedia Category:Wikis (article titles))"
+  },
+  {
+   "name": "Lurkmore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lurkmore (Wikipedia Category:Wikis (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Conservapedia",
+  "Uncyclopedia",
+  "WikiWikiWeb"
+ ],
+ "bitflip_candidates": [
+  "CLiki",
+  "Swiki",
+  "Susning.nu"
+ ]
+}

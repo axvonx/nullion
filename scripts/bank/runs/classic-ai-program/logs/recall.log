@@ -1,0 +1,74 @@
+--- sonnet call, 80s, exit 0, prompt 10554 chars, stdout 12102 chars
+ref":"Category:Natural language processing software","why":"language systems"},{"kind":"wiki","ref":"Category:Computer vision software","why":"vision systems"}]},{"name":"AI languages and shells","answers":[{"name":"Prolog","aliases":["PROLOG","Programming in Logic"],"depth":"off-by-one"},{"name":"LISP","aliases":["Lisp","List Processing"],"depth":"npe"},{"name":"Planner","aliases":["Micro-Planner","MicroPlanner"],"depth":"mid"},{"name":"OPS5","aliases":["OPS 5","OPS"],"depth":"mid"},{"name":"KEE","aliases":["Knowledge Engineering Environment"],"depth":"mid"},{"name":"SWI-Prolog","aliases":["SWI Prolog","swipl"],"depth":"mid"},{"name":"Interlisp","aliases":["InterLISP"],"depth":"deep"},{"name":"KL-ONE","aliases":["KL ONE"],"depth":"deep"},{"name":"IPL","aliases":["Information Processing Language"],"depth":"deep"},{"name":"POP-2","aliases":["POP2","POP 2"],"depth":"deep"},{"name":"Gensym G2","aliases":["G2 expert system"],"depth":"deep"},{"name":"Automated Reasoning Tool","aliases":["ART shell","ART-IM"],"depth":"deep"},{"name":"ECLiPSe","aliases":["ECLiPSe CLP","eclipse prolog"],"depth":"deep"},{"name":"XSB","aliases":["XSB Prolog"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:Logic programming languages","why":"logic and AI languages"},{"kind":"wiki","ref":"Category:Knowledge representation languages","why":"knowledge representation systems"},{"kind":"url","ref":"https://en.wikipedia.org/wiki/Timeline_of_artificial_intelligence","why":"named early systems"}]}]}
+stderr: usage: 5746 in, 12243 out
+!!! attempt 1 rejected: ValueError: 'Wolfram Alpha': names must not contain '|'
+--- sonnet call, 64s, exit 0, prompt 10700 chars, stdout 12423 chars
+re","why":"speech systems"},{"kind":"wiki","ref":"Category:Free speech recognition software","why":"open speech systems"},{"kind":"url","ref":"https://en.wikipedia.org/wiki/List_of_speech_recognition_software","why":"speech software list"}]},{"name":"AI languages and shells","answers":[{"name":"Prolog","aliases":["PROLOG","Programming in Logic"],"depth":"off-by-one"},{"name":"LISP","aliases":["Lisp","List Processing","Common Lisp"],"depth":"npe"},{"name":"SWI-Prolog","aliases":["SWI Prolog","swipl"],"depth":"mid"},{"name":"OPS5","aliases":["OPS 5","Official Production System 5"],"depth":"mid"},{"name":"Planner","aliases":["Micro-Planner","MicroPlanner"],"depth":"deep"},{"name":"KEE","aliases":["Knowledge Engineering Environment"],"depth":"deep"},{"name":"Interlisp","aliases":["InterLISP","Interlisp-D"],"depth":"deep"},{"name":"POP-2","aliases":["POP2","Poplog"],"depth":"deep"},{"name":"Mercury","aliases":["Mercury logic language"],"depth":"deep"},{"name":"KL-ONE","aliases":["KL ONE"],"depth":"deep"},{"name":"CONNIVER","aliases":["conniver language"],"depth":"deep"},{"name":"ART","aliases":["Automated Reasoning Tool"],"depth":"deep"},{"name":"IPL","aliases":["Information Processing Language"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:Logic programming languages","why":"logic languages"},{"kind":"wiki","ref":"Category:Lisp programming language family","why":"Lisp family"},{"kind":"local","ref":"refs/foldoc-Dictionary.txt","why":"FOLDOC AI language entries"}]}]}
+stderr: usage: 5814 in, 10533 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py classic-ai-program  [0s, exit 0]
+classic-ai-program: 19 aliases, 8 new answers, 0 promoted from the Inbox; skipped: Dragon NaturallySpeaking (its names match 2 different answers)
+
+--- haiku call, 9s, exit 0, prompt 5023 chars, stdout 3608 chars
+uess":"PUFF","member":true,"name":"PUFF","tier":"heisenbug","why":"Expert system for pulmonary function diagnosis built with EMYCIN in the 1970s."},
+{"guess":"MOLGEN","member":true,"name":"MOLGEN","tier":"heisenbug","why":"Stanford knowledge-based system for planning molecular genetics experiments, late 1970s."},
+{"guess":"Drools","member":true,"name":"Drools","tier":"heisenbug","why":"Java business rules engine and expert-system framework first released in the 2000s."},
+{"guess":"Z3","member":true,"name":"Z3","tier":"heisenbug","why":"Microsoft Research SMT solver and theorem prover released in 2007."},
+{"guess":"EURISKO","member":true,"name":"EURISKO","tier":"leak","why":"Douglas Lenat's heuristic discovery program from the late 1970s."},
+{"guess":"Vampire","member":true,"name":"Vampire","tier":"race","why":"First-order theorem prover first released in the 1990s."},
+{"guess":"Nqthm","member":true,"name":"Nqthm","tier":"heisenbug","why":"Boyer-Moore theorem prover from the 1970s-80s, predecessor to ACL2."},
+{"guess":"Automated Mathematician","member":true,"name":"Automated Mathematician","tier":"race","why":"Lenat's 1976 program that discovered mathematical concepts."},
+{"guess":"ROS","member":true,"name":"ROS","tier":"heisenbug","why":"Robot Operating System, a robotics software framework first released in 2007."},
+{"guess":"Stanley","member":true,"name":"Stanley","tier":"leak","why":"Stanford's autonomous vehicle control software that won the 2005 DARPA Grand Challenge."}]
+stderr: usage: 3404 in, 1570 out
+--- haiku call, 9s, exit 0, prompt 5039 chars, stdout 3272 chars
+:true,"name":"ID3","tier":"leak","why":"Quinlan's 1986 decision-tree learning system."},
+{"guess":"C4.5","member":true,"name":"C4.5","tier":"leak","why":"Quinlan's 1993 decision-tree learning program."},
+{"guess":"SVMlight","member":true,"name":"SVMlight","tier":"race","why":"Joachims' SVM library, released 1999."},
+{"guess":"ALVINN","member":true,"name":"ALVINN","tier":"race","why":"CMU's neural-network self-driving system from 1989."},
+{"guess":"SpamAssassin","member":true,"name":"SpamAssassin","tier":"leak","why":"Spam filter released in 2001, listed in the scope."},
+{"guess":"WolframAlpha","member":true,"name":"Wolfram|Alpha","tier":"npe","why":"Computational knowledge engine launched in 2009."},
+{"guess":"SYSTRAN","member":true,"name":"SYSTRAN","tier":"race","why":"Machine translation system dating from the 1960s."},
+{"guess":"Babel Fish","member":true,"name":"Babel Fish","tier":"leak","why":"AltaVista's machine translation service launched in 1997."},
+{"guess":"HARPY","member":true,"name":"Harpy","tier":"race","why":"CMU speech recognition system of the 1970s."},
+{"guess":"Moses","member":true,"name":"Moses","tier":"race","why":"Statistical machine translation toolkit released in 2007."},
+{"guess":"Apertium","member":true,"name":"Apertium","tier":"heisenbug","why":"Open-source rule-based machine translation platform from 2005."},
+{"guess":"Stanford Parser","member":true,"name":"Stanford Parser","tier":"race","why":"Natural language parser released in the early 2000s."}]
+stderr: usage: 3410 in, 1503 out
+!!! attempt 1 rejected: ValueError: 'WolframAlpha': name must not contain '|'
+--- haiku call, 15s, exit 0, prompt 5183 chars, stdout 3442 chars
+.5","tier":"leak","why":"Quinlan's 1993 decision-tree learning program."},
+{"guess":"SVMlight","member":true,"name":"SVMlight","tier":"race","why":"Joachims' SVM library, released in the late 1990s."},
+{"guess":"ALVINN","member":true,"name":"ALVINN","tier":"race","why":"CMU's neural-network autonomous driving system, 1989."},
+{"guess":"SpamAssassin","member":true,"name":"SpamAssassin","tier":"leak","why":"Spam filter with Bayesian learning, first released in 2001 and named in the scope spec."},
+{"guess":"WolframAlpha","member":true,"name":"WolframAlpha","tier":"leak","why":"Computational knowledge engine launched in 2009."},
+{"guess":"SYSTRAN","member":true,"name":"SYSTRAN","tier":"race","why":"Machine translation system dating from the 1960s."},
+{"guess":"Babel Fish","member":true,"name":"Babel Fish","tier":"leak","why":"AltaVista's SYSTRAN-based web machine translation service from 1997."},
+{"guess":"HARPY","member":true,"name":"Harpy","tier":"race","why":"CMU speech recognition system from the 1970s, named in the scope spec."},
+{"guess":"Moses","member":true,"name":"Moses","tier":"race","why":"Open-source statistical machine translation toolkit released in 2007."},
+{"guess":"Apertium","member":true,"name":"Apertium","tier":"heisenbug","why":"Open-source rule-based machine translation platform, 2005."},
+{"guess":"Stanford Parser","member":true,"name":"Stanford Parser","tier":"race","why":"Statistical natural-language parser from Stanford NLP, released in the early 2000s."}]
+stderr: usage: 3476 in, 2374 out
+--- haiku call, 8s, exit 0, prompt 4849 chars, stdout 1424 chars
+[{"guess":"OPS5","member":true,"name":"OPS5","tier":"leak","why":"Production-system language for expert systems (CMU, c. 1981) that ran XCON/R1, and it is named in the spec's AI languages sub-kind."},{"guess":"KEE","member":true,"name":"KEE","tier":"race","why":"IntelliCorp's Knowledge Engineering Environment (1983) was a commercial expert-system shell, and it is named in the spec's AI languages sub-kind."},{"guess":"Interlisp","member":true,"name":"Interlisp","tier":"race","why":"Lisp environment from BBN and Xerox PARC built for AI research in the 1970s, and a Lisp dialect counts as an AI language."},{"guess":"POP-2","member":true,"name":"POP-2","tier":"heisenbug","why":"AI programming language developed at Edinburgh around 1970 for AI research."},{"guess":"Mercury","member":false,"name":"Mercury","tier":"","why":"Mercury is a general logic programming language not tied to AI use, so it is out as a pure programming language."},{"guess":"KL-ONE","member":true,"name":"KL-ONE","tier":"heisenbug","why":"Knowledge representation system by Brachman (1977), which is a named research system."},{"guess":"CONNIVER","member":true,"name":"CONNIVER","tier":"heisenbug","why":"MIT AI programming language by Sussman and McDermott (1972), a successor to Planner."},{"guess":"ART","member":true,"name":"ART (Automated Reasoning Tool)","tier":"heisenbug","why":"Inference Corp's expert-system shell from the mid-1980s."}]
+stderr: usage: 3287 in, 1065 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py classic-ai-program  [0s, exit 0]
+classic-ai-program: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Dragon NaturallySpeaking (its names match 2 different answers)
+
+--- haiku call, 3s, exit 0, prompt 4798 chars, stdout 416 chars
+[{"guess": "Julia", "member": false, "name": "Julia", "tier": "", "why": "Julia is a general-purpose programming language first released in 2012, so it is neither pre-2012 nor an AI program."}, {"guess": "Mercury", "member": false, "name": "Mercury", "tier": "", "why": "Mercury is a general-purpose logic programming language, not a program or toolkit built for AI, so it falls under the pure-language exclusion."}]
+stderr: usage: 3248 in, 301 out
+--- haiku call, 32s, exit 0, prompt 10554 chars, stdout 7499 chars
+e": "Watson", "aliases": ["IBM Watson", "Watson Jeopardy system"], "depth": "off-by-one"}, {"name": "Dragon NaturallySpeaking", "aliases": ["Dragon Naturally Speaking", "NaturallySpeaking"], "depth": "npe"}, {"name": "CMU Sphinx", "aliases": ["CMUSphinx", "Sphinx speech recognizer"], "depth": "mid"}, {"name": "SpamAssassin", "aliases": ["Apache SpamAssassin", "Spam Assassin"], "depth": "mid"}, {"name": "HEARSAY-II", "aliases": ["Hearsay II", "HEARSAY II speech system"], "depth": "deep"}, {"name": "HARPY", "aliases": ["Harpy speech system", "HARPY speech recognizer"], "depth": "deep"}], "sources": [{"kind": "wiki", "ref": "Category:Speech recognition software", "why": "Enumerates speech recognition software"}, {"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_artificial_intelligence_projects", "why": "Lists vision and language AI projects"}]}, {"name": "AI languages and shells", "answers": [{"name": "LISP", "aliases": ["Lisp", "LISP programming language"], "depth": "off-by-one"}, {"name": "Prolog", "aliases": ["PROLOG", "Prolog language"], "depth": "off-by-one"}, {"name": "Planner", "aliases": ["PLANNER language", "Micro-Planner"], "depth": "deep"}, {"name": "OPS5", "aliases": ["OPS 5", "OPS5 production system"], "depth": "deep"}, {"name": "KEE", "aliases": ["Knowledge Engineering Environment", "KEE shell"], "depth": "deep"}], "sources": [{"kind": "wiki", "ref": "Category:Logic programming languages", "why": "Enumerates logic programming languages used for AI"}]}]}
+stderr: usage: 5767 in, 8068 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py classic-ai-program  [0s, exit 0]
+classic-ai-program: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Dragon NaturallySpeaking (its names match 2 different answers)
+
+--- sonnet call, 45s, exit 0, prompt 10554 chars, stdout 8837 chars
+ Computer Vision"],"depth":"mid"},{"name":"Hearsay-II","aliases":["HEARSAY-II","Hearsay 2","Hearsay"],"depth":"deep"},{"name":"Harpy","aliases":["HARPY","Harpy speech"],"depth":"deep"},{"name":"HTK","aliases":["Hidden Markov Model Toolkit","HTK toolkit"],"depth":"deep"},{"name":"Kaldi","aliases":["Kaldi speech recognition"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:Speech recognition software","why":"speech recognition systems"},{"kind":"wiki","ref":"Category:Computer vision software","why":"vision software"},{"kind":"wiki","ref":"Category:Natural language processing software","why":"language systems"}]},{"name":"AI languages and shells","answers":[{"name":"Prolog","aliases":["PROLOG","SWI-Prolog"],"depth":"off-by-one"},{"name":"LISP","aliases":["Lisp","Common Lisp","List Processing"],"depth":"npe"},{"name":"OPS5","aliases":["OPS 5","Official Production System 5"],"depth":"mid"},{"name":"Planner","aliases":["PLANNER","Micro-Planner","MicroPlanner"],"depth":"deep"},{"name":"KEE","aliases":["Knowledge Engineering Environment"],"depth":"deep"},{"name":"Jess","aliases":["Jess rule engine","Java Expert System Shell"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:Logic programming languages","why":"Prolog family and logic languages"},{"kind":"local","ref":"refs/foldoc-Dictionary.txt","path":"","why":"FOLDOC has many AI language and shell entries"},{"kind":"local","ref":"refs/pldb.json","path":"","why":"language database with AI-oriented languages"}]}]}
+stderr: usage: 5746 in, 7131 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py classic-ai-program  [0s, exit 0]
+classic-ai-program: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Dragon NaturallySpeaking (its names match 2 different answers)
+
+--- haiku call, 2s, exit 0, prompt 4791 chars, stdout 196 chars
+[{"guess": "Mac Hack", "member": true, "name": "Mac Hack", "tier": "heisenbug", "why": "Richard Greenblatt's MIT chess program (Mac Hack VI, 1966-67), the first to compete in human tournaments."}]
+stderr: usage: 3245 in, 93 out

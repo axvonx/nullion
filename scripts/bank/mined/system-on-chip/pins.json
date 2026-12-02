@@ -1,0 +1,32 @@
+{
+ "bitflip": {
+  "name": "Sony Handheld Engine",
+  "why": "Sony's real CXD2230 SoC from early-2000s Clié PDAs is documented but almost no one would think to type it."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: RK3588, RK3399, M1 and Tegra X1 are popular, sincere answers, and Apple T2, OMAP and Freedom U540 are either known to ordinary tech readers or too obscure to carry a named in-joke reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Motorola X8 Mobile Computing System",
+    "why": "The Moto X (2013) SoC was a real Motorola-branded design built around a Snapdragon S4 Pro and extra co-processors, but it is almost never named as a chip."
+   },
+   {
+    "name": "Nomadik",
+    "why": "ST-Ericsson's early multimedia application processor line for phones is real and verifiable, but almost forgotten."
+   },
+   {
+    "name": "NovaThor",
+    "why": "ST-Ericsson's late Cortex-A9 phone SoC family is real and exotic, remembered mainly by Samsung and Sony Ericsson phone fans."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Vortex86",
+    "kind": "insider",
+    "why": "Embedded and retro-DOS people cite this Taiwanese x86 SoC as the one still being made, but its reputation is niche and probably not widely known enough to count as a shibboleth."
+   }
+  ]
+ },
+ "womm_dropped": []
+}

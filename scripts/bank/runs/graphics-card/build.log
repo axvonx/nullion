@@ -1,0 +1,93 @@
+
+== pipeline graphics-card: scripts/bank/pipeline.py graphics-card
+[graphics-card] plan: running...
+[graphics-card] plan: done in 29s
+[graphics-card] harvest: running...
+[graphics-card] harvest: done in 17s
+[graphics-card] filter: running...
+  graphics-card: batch-00.a: 149 kept
+  graphics-card: batch-00.b: 133 kept
+[graphics-card] filter: done in 72s
+[graphics-card] compare: running...
+[graphics-card] compare: done in 0s
+[graphics-card] escalate: running...
+[graphics-card] escalate: done in 19s
+[graphics-card] merge: running...
+[graphics-card] merge: done in 15s
+[graphics-card] aliases: running...
+[graphics-card] aliases: done in 33s
+[graphics-card] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: head 59/83 common and mid probe answers playable (71%); all depths 84/150 (56%); 0 Inbox-only, 66 added to the Inbox; misses: GeForce 8800 GTX, RTX A6000, GeForce 4 Ti, Ada Lovelace, Pascal, Fermi, RTX 6000 Ada Generation, Quadro FX, GeForce GT 710, V100, Hopper, Ampere ... (design/recall/graphics-card-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! graphics-card: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox graphics-card: scripts/bank/promote-inbox.py graphics-card
+graphics-card: 14 promoted
+  stays (no source names it): - Ada Lovelace (suggested: leak)
+  stays (no source names it): - Pascal (suggested: leak)
+  stays (no source names it): - Fermi (suggested: leak)
+  stays (no source names it): - RTX 6000 Ada Generation (suggested: race)
+  stays (no source names it): - V100 (suggested: leak)
+  stays (no source names it): - Hopper (suggested: leak)
+  stays (no source names it): - Ampere (suggested: npe)
+  stays (no source names it): - H200 (suggested: leak)
+  stays (no source names it): - Volta (suggested: leak)
+  stays (no source names it): - Tesla K80 (suggested: race)
+  stays (no source names it): - GH200 (suggested: heisenbug)
+  stays (no source names it): - GB200 (suggested: heisenbug)
+  stays (no source names it): - L40S (suggested: heisenbug)
+  stays (no source names it): - MI300X (suggested: race)
+  stays (no source names it): - GCN (suggested: race)
+  stays (no source names it): - Polaris (suggested: leak)
+  stays (no source names it): - TeraScale (suggested: race)
+  stays (no source names it): - CDNA (suggested: race)
+  stays (no source names it): - AMD Instinct MI250X | MI250X (suggested: race)
+  stays (no source names it): - Radeon SDR (suggested: heisenbug)
+  stays (no source names it): - Intel Arc B580 | Arc B580 (suggested: leak)
+  stays (no source names it): - Ponte Vecchio (suggested: race)
+  stays (no source names it): - Intel Extreme Graphics (suggested: race)
+  stays (no source names it): - Intel GMA X3100 (suggested: heisenbug)
+  stays (no source names it): - 3dfx Voodoo Banshee | Voodoo Banshee (suggested: leak)
+  stays (no source names it): - Rendition Verite (suggested: race)
+  stays (no source names it): - Kyro II (suggested: race)
+  stays (no source names it): - Number Nine Imagine 128 | Imagine 128 (suggested: heisenbug)
+  stays (no source names it): - 3dfx Voodoo Rush | Voodoo Rush (suggested: race)
+  stays (no source names it): - Trident TVGA9000 (suggested: heisenbug)
+  stays (no source names it): - S3 86C911 (suggested: heisenbug)
+  stays (no source names it): - Oak OTI-067 (suggested: heisenbug)
+  stays (no source names it): - Apple M1 GPU (suggested: leak)
+  stays (no source names it): - Radeon 780M (suggested: race)
+  stays (no source names it): - Arm Immortalis | Immortalis (suggested: race)
+  stays (no source names it): - Apple AGX (suggested: heisenbug)
+  stays (no source names it): - Samsung Xclipse | Xclipse (suggested: heisenbug)
+  stays (no source names it): - Vivante GC (suggested: heisenbug)
+  stays (no source names it): - PowerVR Rogue (suggested: race)
+  stays (no source names it): - Mali-G78 (suggested: race)
+  stays (no source names it): - Adreno 740 (suggested: race)
+  stays (no source names it): - 3Dlabs Wildcat (suggested: heisenbug)
+  stays (no source names it): - SGI InfiniteReality (suggested: heisenbug)
+  stays (no source names it): - SGI RealityEngine (suggested: heisenbug)
+  stays (no source names it): - SGI Impact (suggested: heisenbug)
+  stays (no source names it): - Sun Elite3D (suggested: heisenbug)
+  stays (no source names it): - 3Dlabs GLINT (suggested: heisenbug)
+  stays (no source names it): - 3Dlabs Oxygen (suggested: heisenbug)
+  stays (no source names it): - SGI VPro (suggested: heisenbug)
+  stays (no source names it): - NVIDIA vGPU (suggested: heisenbug)
+  stays (no source names it): - QEMU Cirrus VGA (suggested: heisenbug)
+  stays (no source names it): - VBoxSVGA (suggested: heisenbug)
+  stays (no source names it): - Hyper-V synthetic video (suggested: heisenbug)
+  stays (no source names it): - AMD MxGPU (suggested: heisenbug)
+  new answers need the names stages (links, search): GeForce 4 Ti, GeForce 8800 GTX, GeForce GT 710, Intel GMA 950, Intel GVT-g, PC Weasel 2000, Quadro FX, RTX A6000, Radeon 600 series, Radeon R9 290X, Radeon R9 Fury X, Radeon VII, Tesla P100, Tesla T4
+14 lines promoted
+
+== pipeline graphics-card (from recall): scripts/bank/pipeline.py graphics-card --from recall
+[graphics-card] plan: done (skipped)
+[graphics-card] harvest: done (skipped)
+[graphics-card] filter: done (skipped)
+[graphics-card] compare: done (skipped)
+[graphics-card] escalate: done (skipped)
+[graphics-card] merge: done (skipped)
+[graphics-card] aliases: done (skipped)
+[graphics-card] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: head 66/83 common and mid probe answers playable (80%); all depths 96/150 (64%); 54 Inbox-only, 0 added to the Inbox; misses: Ada Lovelace, Pascal, Fermi, RTX 6000 Ada Generation, V100, Hopper, Ampere, H200, Volta, Tesla K80, GH200, GB200 ... (design/recall/graphics-card-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

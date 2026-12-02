@@ -1,0 +1,534 @@
+{
+ "wiki": [
+  {
+   "name": "Wikipedia",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "MediaWiki",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Confluence",
+   "aliases": [
+    "Atlassian Confluence"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TiddlyWiki",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DokuWiki",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Fandom",
+   "aliases": [
+    "Wikia"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Notion",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Obsidian",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Wiktionary",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Wikimedia Commons",
+   "aliases": [
+    "Commons"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "WikiHow",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Wikivoyage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wikitravel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "WikiWikiWeb",
+   "aliases": [
+    "c2.com",
+    "Ward's Wiki"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Wiki.js",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "XWiki",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BookStack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MoinMoin",
+   "aliases": [
+    "Moin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TWiki",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Trac",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wikispaces",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Conservapedia",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Roam Research",
+   "aliases": [
+    "Roam"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Foswiki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gollum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UseModWiki",
+   "aliases": [
+    "UseMod"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PmWiki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tiki Wiki CMS Groupware",
+   "aliases": [
+    "TikiWiki",
+    "Tiki"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zim",
+   "aliases": [
+    "Zim Desktop Wiki"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fossil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ikiwiki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PBworks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Memory Alpha",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Encyclopedia Dramatica",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RationalWiki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Namuwiki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Moegirlpedia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MeatballWiki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wookieepedia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Baidu Baike",
+   "aliases": [
+    "BaiduWiki"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Socialtext",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wetpaint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Citizendium",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Uncyclopedia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PukiWiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PhpWiki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Instiki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Swiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BlueSpice",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConnectedText",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyn.in",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Federated Wiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HDWiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OntoWiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SamePage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LocalWiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Everipedia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Susning.nu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Stupidedia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Metapedia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lurkmore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CustomerVision BizWiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Huijiwiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wikidata",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Wikisource",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wikibooks",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Logseq",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Miraheze",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wikidot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GitBook",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Everything2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sogou Baike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Baike.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Sensei's Library",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WikiCalc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elium",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mindquarry",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Traction TeamPage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Scholarpedia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Klexikon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ganfyd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Appropedia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Liquipedia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Translatewiki.net",
+   "aliases": [
+    "translatewiki"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Lostpedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Veropedia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deletionpedia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Proteopedia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WikiEducator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ruwiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hitchwiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Fandom",
+    "b": "Wikidata",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fandom",
+    "b": "WikiCalc",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Trac",
+    "b": "Traction TeamPage",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Wikidata",
+    "b": "Wikidot",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "wiki": [
+   "wiki"
+  ]
+ }
+}

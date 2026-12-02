@@ -1,0 +1,47 @@
+--- gemini via claude:claude-sonnet-5-5 call, 20s, exit 0, prompt 5174 chars, stdout 4498 chars
+BM 1098","aliases":["IBM1098","ibm-1098_P100-1995"],"judge":"heisenbug","why":"IBM Farsi code page"},
+{"name":"IBM 1124","aliases":["IBM1124","ibm1124","ibm-1124_P100-1996"],"judge":"heisenbug","why":"IBM Ukrainian code page"},
+{"name":"IBM 1129","aliases":["IBM1129","ibm1129","ibm-1129_P100-1997"],"judge":"heisenbug","why":"IBM Vietnamese code page"},
+{"name":"IBM 1130","aliases":["ibm1130","ibm-1130_P100-1997"],"judge":"heisenbug","why":"IBM Vietnamese EBCDIC code page"},
+{"name":"IBM 1131","aliases":["ibm-1131_P100-1997"],"judge":"heisenbug","why":"IBM Belarusian code page"},
+{"name":"IBM 1132","aliases":["IBM1132","ibm1132","ibm-1132_P100-1998"],"judge":"heisenbug","why":"IBM Lao EBCDIC code page"},
+{"name":"IBM 1133","aliases":["IBM1133","ibm1133","ibm-1133_P100-1997"],"judge":"heisenbug","why":"IBM Lao code page"},
+{"name":"IBM 1137","aliases":["ibm1137","ibm-1137_P100-1999"],"judge":"heisenbug","why":"IBM Devanagari EBCDIC code page"},
+{"name":"IBM 1153","aliases":["ibm1153","ibm-1153_P100-1999"],"judge":"heisenbug","why":"IBM EBCDIC euro code page"},
+{"name":"IBM 1154","aliases":["ibm1154","ibm-1154_P100-1999"],"judge":"heisenbug","why":"IBM EBCDIC euro code page"},
+{"name":"IBM 1155","aliases":["ibm1155","ibm-1155_P100-1999"],"judge":"heisenbug","why":"IBM EBCDIC euro code page"},
+{"name":"IBM 1156","aliases":["ibm1156","ibm-1156_P100-1999"],"judge":"heisenbug","why":"IBM EBCDIC euro code page"}
+]},"scripts/bank/mined/character-encoding/resolved-00-aliases.json":{}}}
+stderr: usage: 10935 in, 3581 out
+--- gemini via claude:claude-sonnet-5-5 call, 20s, exit 0, prompt 5174 chars, stdout 4581 chars
+s":["ibm-964_P110-1999"],"judge":"heisenbug","why":"IBM Taiwan EUC-TW page"},
+{"name":"IBM 970","aliases":["IBM970","ibm-970_P110_P110-2006_U2"],"judge":"heisenbug","why":"IBM Korean EUC-KR page"},
+{"name":"IBM 33722","aliases":["ibm-33722_P120-1999"],"judge":"heisenbug","why":"IBM Japanese EUC-JP page"},
+{"name":"IBM 300","aliases":["IBM300"],"judge":"heisenbug","why":"IBM Japanese double-byte code page"},
+{"name":"EBCDIC-AT-DE","aliases":["ebcdic-at-de"],"judge":"heisenbug","why":"Austrian-German EBCDIC variant"},
+{"name":"EBCDIC-DK-NO","aliases":["ebcdic-dk-no"],"judge":"heisenbug","why":"Danish-Norwegian EBCDIC variant"},
+{"name":"EBCDIC-ES","aliases":["ebcdic-es"],"judge":"heisenbug","why":"Spanish EBCDIC variant"},
+{"name":"EBCDIC-FI-SE","aliases":["ebcdic-fi-se"],"judge":"heisenbug","why":"Finnish-Swedish EBCDIC variant"},
+{"name":"EBCDIC-FR","aliases":["ebcdic-fr"],"judge":"heisenbug","why":"French EBCDIC variant"},
+{"name":"EBCDIC-IT","aliases":["ebcdic-it"],"judge":"heisenbug","why":"Italian EBCDIC variant"},
+{"name":"EBCDIC-UK","aliases":["ebcdic-uk"],"judge":"heisenbug","why":"UK EBCDIC variant"},
+{"name":"Code page 936 (IBM)","aliases":["IBM CP936"],"judge":"heisenbug","why":"IBM's own GB code page"},
+{"name":"Code page 950","aliases":["CP950"],"judge":"race","why":"Windows Big5 code page"},
+{"name":"ISO/IEC 8859","aliases":["ISO 8859"],"judge":"npe","why":"8-bit Latin and other set family"}
+]},"scripts/bank/mined/character-encoding/resolved-01-aliases.json":{}}}
+stderr: usage: 10917 in, 3512 out
+--- gemini via claude:claude-sonnet-5-5 call, 15s, exit 0, prompt 5174 chars, stdout 2677 chars
+ing", "aliases": ["T1 encoding"], "judge": "heisenbug", "confidence": "low", "why": "TeX font encoding, glyph slots"},
+{"name": "LY1 encoding", "aliases": ["LY1"], "judge": "heisenbug", "confidence": "low", "why": "TeX font encoding, glyph slots"},
+{"name": "OML encoding", "aliases": ["OML"], "judge": "heisenbug", "confidence": "low", "why": "TeX math italic font encoding"},
+{"name": "OMS encoding", "aliases": ["OMS"], "judge": "heisenbug", "confidence": "low", "why": "TeX math symbols font encoding"},
+{"name": "OT1 encoding", "aliases": ["OT1"], "judge": "heisenbug", "confidence": "low", "why": "Original TeX font encoding"},
+{"name": "IEC-P27-1", "aliases": [], "judge": "heisenbug", "why": "Named coded character set"},
+{"name": "ISO 6438", "aliases": [], "judge": "heisenbug", "why": "African coded character set standard"},
+{"name": "INIS-8", "aliases": [], "judge": "heisenbug", "why": "Named 8-bit character set"},
+{"name": "Macintosh Latin encoding", "aliases": [], "judge": "heisenbug", "why": "Apple Latin character encoding"},
+{"name": "Mojikyō", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "Kanji character set with own numbering"},
+{"name": "MouseText", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "Apple II glyph set, borderline"},
+{"name": "Six-bit character code", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "Generic family of encodings"}
+]}, "scripts/bank/mined/character-encoding/resolved-02-aliases.json": {}}}
+stderr: usage: 8350 in, 2279 out

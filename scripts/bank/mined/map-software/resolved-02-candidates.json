@@ -1,0 +1,22 @@
+{
+ "map-software": [
+  {
+   "name": "supercluster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mapbox geospatial point clustering library"
+  },
+  {
+   "name": "Utilery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PostGIS vector tile server"
+  },
+  {
+   "name": "spl.js",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SpatiaLite compiled to WebAssembly"
+  }
+ ]
+}

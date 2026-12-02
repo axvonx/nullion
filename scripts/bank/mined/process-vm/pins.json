@@ -1,0 +1,39 @@
+{
+ "bitflip": {
+  "name": "Transterpreter",
+  "why": "A real occam-pi bytecode VM from the University of Kent for concurrency research and small robots, which almost no one would type."
+ },
+ "womm": [
+  {
+   "name": "Parrot virtual machine",
+   "kind": "joke",
+   "why": "Showoffs type it for the Perl 6 VM that was long hyped and then eclipsed, a name tied to the Monty Python dead parrot gag and the 2001 O'Reilly April Fools' Python/Perl merger.",
+   "sceptic": "Strongest case against: it is obscure and mid-depth now, so a tech-literate player would more sincerely type JVM, CPython or .NET CLR, but Parrot is the famous in-joke answer, known as the long-hyped Perl 6 VM that was eclipsed (Rakudo moved to MoarVM), with the dead-parrot Monty Python gag and the 2001 O'Reilly April Fools' Python/Perl merger (Parrot) giving it a nameable reputation, so it holds."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "SWEET16",
+    "why": "Wozniak's 16-bit interpreter in the Apple II Integer BASIC ROM is a real, verifiable and little-known mini-VM, but hobbyist retro circles do know it."
+   },
+   {
+    "name": "Squawk virtual machine",
+    "why": "Sun's mostly-Java-in-Java VM for Sun SPOT and small devices is real and obscure, though Java insiders may have heard of it."
+   },
+   {
+    "name": "Wonka VM",
+    "why": "Acunia's embedded JVM is real but very obscure and hard to verify beyond a few old references."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Z-machine",
+    "kind": "insider",
+    "why": "Infocom's portable text-adventure VM is a deep cut that hackers and interactive-fiction fans cite, but it is a fairly well-known answer and may count as sincere."
+   }
+  ]
+ },
+ "womm_dropped": []
+}

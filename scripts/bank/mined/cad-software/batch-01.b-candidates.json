@@ -1,0 +1,194 @@
+{
+ "cad-software": [
+  {
+   "name": "ACIS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ACIS (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "Alibre Design",
+   "aliases": [
+    "Alibre"
+   ],
+   "judge": "race",
+   "evidence": "Alibre Design (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "ArchiCAD",
+   "aliases": [
+    "Archicad"
+   ],
+   "judge": "leak",
+   "evidence": "Archicad (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "AutoCAD",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AutoCAD (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "AutoCAD Architecture",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AutoCAD Architecture (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "Autodesk 123D",
+   "aliases": [
+    "123D Design"
+   ],
+   "judge": "race",
+   "evidence": "Autodesk 123D (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "BricsCAD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BricsCAD (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "C3D Toolkit",
+   "aliases": [
+    "C3D",
+    "Russian Geometric Kernel"
+   ],
+   "judge": "race",
+   "evidence": "C3D Toolkit (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "Cadwork",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cadwork (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "Cobalt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cobalt (CAD program) (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "CorelCAD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CorelCAD (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "DesignSpark Mechanical",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DesignSpark Mechanical (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "Form-Z",
+   "aliases": [
+    "formZ"
+   ],
+   "judge": "race",
+   "evidence": "Form-Z (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "HiCAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HiCAD (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "MEDUSA4",
+   "aliases": [
+    "Medusa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MEDUSA4 (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "MPDS4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MPDS4 (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "Open Cascade Technology",
+   "aliases": [
+    "OpenCASCADE",
+    "OCCT"
+   ],
+   "judge": "race",
+   "evidence": "Open Cascade Technology (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "OpenSCAD",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "OpenSCAD (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "Rhinoceros 3D",
+   "aliases": [
+    "Rhino"
+   ],
+   "judge": "leak",
+   "evidence": "Rhinoceros 3D (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "Romulus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Romulus (modelling kernel) (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "ShapeManager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ShapeManager (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "Shapr3D",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Shapr3D (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "SketchUp",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "SketchUp (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "SolidThinking",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SolidThinking (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "SolidWorks",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "SolidWorks (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "SpaceClaim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SpaceClaim (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "Tinkercad",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tinkercad (Wikipedia Category:3D graphics software (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Open Cascade Technology",
+  "ACIS",
+  "OpenSCAD"
+ ],
+ "bitflip_candidates": [
+  "Romulus",
+  "Cobalt",
+  "MPDS4"
+ ]
+}

@@ -1,0 +1,53 @@
+--- haiku call, 13s, exit 0, prompt 24355 chars, stdout 1776 chars
+":true},{"name":"red-black tree","aliases":["red black tree","rb tree","rb_tree"],"judge":"leak","src":true},{"name":"AVL tree","aliases":[],"judge":"leak","src":true},{"name":"B-tree","aliases":["BTree","btree"],"judge":"leak","src":true},{"name":"B+ tree","aliases":[],"judge":"leak","src":true},{"name":"radix tree","aliases":["generic radix tree"],"judge":"leak","src":true},{"name":"Merkle tree","aliases":["hash tree"],"judge":"leak","src":true},{"name":"interval tree","aliases":[],"judge":"race","src":true},{"name":"expression tree","aliases":[],"judge":"leak","src":true},{"name":"maple tree","aliases":[],"judge":"heisenbug","src":true},{"name":"directed graph","aliases":["digraph"],"judge":"npe","src":true},{"name":"directed acyclic graph","aliases":["acyclic graph","DAG"],"judge":"npe","src":true},{"name":"oriented graph","aliases":[],"judge":"race","src":true},{"name":"dependency graph","aliases":[],"judge":"npe","src":true},{"name":"call graph","aliases":[],"judge":"leak","src":true},{"name":"control flow graph","aliases":["flow graph"],"judge":"leak","src":true},{"name":"star topology","aliases":["star graph"],"judge":"npe","src":true},{"name":"ring topology","aliases":["ring network"],"judge":"leak","src":true},{"name":"bus topology","aliases":[],"judge":"leak","src":true},{"name":"mesh network","aliases":["mesh"],"judge":"leak","src":true}],"womm_candidates":["Merkle tree","radix tree","AVL tree"],"bitflip_candidates":["maple tree","oriented graph","interval tree"]}
+stderr: usage: 11607 in, 1978 out
+--- gemini via claude:claude-sonnet-5-5 call, 14s, exit 0, prompt 8378 chars, stdout 1977 chars
+e}, {"name": "AVL tree", "aliases": [], "judge": "leak", "src": true}, {"name": "B-tree", "aliases": ["BTree"], "judge": "leak", "src": true}, {"name": "B+ tree", "aliases": [], "judge": "leak", "src": true}, {"name": "radix tree", "aliases": [], "judge": "leak", "src": true}, {"name": "Merkle tree", "aliases": ["hash tree"], "judge": "leak", "src": true}, {"name": "interval tree", "aliases": [], "judge": "race", "src": true}, {"name": "maple tree", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "expression tree", "aliases": [], "judge": "leak", "src": true}, {"name": "dependency graph", "aliases": [], "judge": "npe", "src": true}, {"name": "call graph", "aliases": [], "judge": "npe", "src": true}, {"name": "control flow graph", "aliases": ["flow graph"], "judge": "leak", "src": true}, {"name": "directed graph", "aliases": ["digraph"], "judge": "npe", "src": true}, {"name": "DAG", "aliases": ["acyclic graph"], "judge": "off-by-one", "src": true}, {"name": "oriented graph", "aliases": [], "judge": "race", "src": true}, {"name": "star topology", "aliases": ["star network"], "judge": "npe", "src": true}, {"name": "ring topology", "aliases": ["ring network"], "judge": "npe", "src": true}, {"name": "mesh network", "aliases": ["mesh"], "judge": "npe", "src": true}, {"name": "bus topology", "aliases": [], "judge": "npe", "src": true}], "womm_candidates": ["radix tree", "Merkle tree", "AVL tree"], "bitflip_candidates": ["maple tree", "oriented graph", "interval tree"]}}}
+stderr: usage: 11629 in, 2042 out
+--- gemini via claude:claude-sonnet-5-5 call, 43s, exit 0, prompt 8378 chars, stdout 11232 chars
+},
+{"name":"Mycielskian","aliases":["Mycielski graph"],"judge":"heisenbug","src":true},
+{"name":"signed graph","aliases":[],"judge":"heisenbug","src":true},
+{"name":"gain graph","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Tanner graph","aliases":[],"judge":"race","src":true},
+{"name":"factor graph","aliases":[],"judge":"race","src":true},
+{"name":"wait-for graph","aliases":[],"judge":"race","src":true},
+{"name":"implication graph","aliases":[],"judge":"race","src":true},
+{"name":"program dependence graph","aliases":[],"judge":"race","src":true},
+{"name":"Reeb graph","aliases":[],"judge":"heisenbug","src":true},
+{"name":"quantum graph","aliases":[],"judge":"heisenbug","src":true},
+{"name":"molecular graph","aliases":[],"judge":"race","src":true},
+{"name":"citation graph","aliases":[],"judge":"race","src":true},
+{"name":"knowledge graph","aliases":[],"judge":"leak","src":true},
+{"name":"Bethe lattice","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Schreier coset graph","aliases":[],"judge":"heisenbug","src":true},
+{"name":"zero-divisor graph","aliases":[],"judge":"heisenbug","src":true},
+{"name":"supersingular isogeny graph","aliases":[],"judge":"heisenbug","src":true},
+{"name":"bishop's graph","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Kronecker graph","aliases":[],"judge":"heisenbug","src":true}
+],
+"womm_candidates":["Petersen graph","de Bruijn graph","Cayley graph"],
+"bitflip_candidates":["Rado graph","Moser spindle","Krackhardt kite graph"]}}}
+stderr: usage: 12588 in, 7844 out
+--- haiku call, 61s, exit 0, prompt 25913 chars, stdout 22895 chars
+udge":"heisenbug","src":true},
+{"name":"disjunctive graph","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Bratteli diagram","aliases":[],"judge":"heisenbug","src":true},
+{"name":"quiver","aliases":[],"judge":"heisenbug","src":true},
+{"name":"LFR benchmark graph","aliases":["Lancichinetti–Fortunato–Radicchi benchmark"],"judge":"heisenbug","src":true},
+{"name":"Bianconi–Barabási model","aliases":["fitness model"],"judge":"heisenbug","src":true},
+{"name":"configuration model","aliases":["configuration graph","soft configuration model"],"judge":"race","src":true},
+{"name":"maximum-entropy random graph model","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Hanan grid","aliases":[],"judge":"heisenbug","src":true},
+{"name":"flip graph","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Young–Fibonacci lattice","aliases":[],"judge":"heisenbug","src":true},
+{"name":"hierarchical navigable small world","aliases":["HNSW graph"],"judge":"race","src":true},
+{"name":"Bivariegated graph","aliases":[],"judge":"heisenbug","src":true},
+{"name":"nut graph","aliases":[],"judge":"heisenbug","src":true},
+{"name":"overfull graph","aliases":[],"judge":"heisenbug","src":true},
+{"name":"well-colored graph","aliases":[],"judge":"heisenbug","src":true},
+{"name":"word-representable graph","aliases":[],"judge":"heisenbug","src":true}
+],
+"womm_candidates":["Petersen graph","de Bruijn graph","Erdős–Rényi model"],
+"bitflip_candidates":["Rado graph","Moser spindle","Krackhardt kite graph"]}
+stderr: usage: 12566 in, 12057 out

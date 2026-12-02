@@ -1,0 +1,950 @@
+[
+ {
+  "name": "PRISM",
+  "aliases": [
+   "US-984XN program",
+   "Planning Tool for Resource Integration"
+  ],
+  "sub_kind": "bulk collection programs",
+  "depth": "common"
+ },
+ {
+  "name": "Upstream",
+  "aliases": [
+   "Upstream collection",
+   "UPSTREAM program"
+  ],
+  "sub_kind": "bulk collection programs",
+  "depth": "common"
+ },
+ {
+  "name": "MUSCULAR",
+  "aliases": [
+   "Muscular program",
+   "DS-200B"
+  ],
+  "sub_kind": "bulk collection programs",
+  "depth": "common"
+ },
+ {
+  "name": "Tempora",
+  "aliases": [
+   "TEMPORA",
+   "Project Tempora"
+  ],
+  "sub_kind": "bulk collection programs",
+  "depth": "common"
+ },
+ {
+  "name": "Optic Nerve",
+  "aliases": [
+   "OPTIC NERVE",
+   "Optic Nerve webcam"
+  ],
+  "sub_kind": "bulk collection programs",
+  "depth": "common"
+ },
+ {
+  "name": "DISHFIRE",
+  "aliases": [
+   "Dishfire",
+   "Dish Fire"
+  ],
+  "sub_kind": "bulk collection programs",
+  "depth": "common"
+ },
+ {
+  "name": "Mastering the Internet",
+  "aliases": [
+   "MTI",
+   "MASTERING THE INTERNET"
+  ],
+  "sub_kind": "bulk collection programs",
+  "depth": "mid"
+ },
+ {
+  "name": "SHELLTRUMPET",
+  "aliases": [
+   "Shell Trumpet",
+   "ShellTrumpet"
+  ],
+  "sub_kind": "bulk collection programs",
+  "depth": "deep"
+ },
+ {
+  "name": "TRAFFICTHIEF",
+  "aliases": [
+   "Traffic Thief",
+   "TrafficThief"
+  ],
+  "sub_kind": "bulk collection programs",
+  "depth": "deep"
+ },
+ {
+  "name": "LIFESAVER",
+  "aliases": [
+   "Lifesaver",
+   "Life Saver"
+  ],
+  "sub_kind": "bulk collection programs",
+  "depth": "deep"
+ },
+ {
+  "name": "WINDSTOP",
+  "aliases": [
+   "Windstop",
+   "Wind Stop"
+  ],
+  "sub_kind": "bulk collection programs",
+  "depth": "deep"
+ },
+ {
+  "name": "INCENSER",
+  "aliases": [
+   "Incenser"
+  ],
+  "sub_kind": "bulk collection programs",
+  "depth": "deep"
+ },
+ {
+  "name": "FAIRVIEW",
+  "aliases": [
+   "Fairview",
+   "Fair View"
+  ],
+  "sub_kind": "upstream cable and partner access",
+  "depth": "mid"
+ },
+ {
+  "name": "BLARNEY",
+  "aliases": [
+   "Blarney"
+  ],
+  "sub_kind": "upstream cable and partner access",
+  "depth": "mid"
+ },
+ {
+  "name": "STORMBREW",
+  "aliases": [
+   "Stormbrew",
+   "Storm Brew"
+  ],
+  "sub_kind": "upstream cable and partner access",
+  "depth": "mid"
+ },
+ {
+  "name": "OAKSTAR",
+  "aliases": [
+   "Oakstar",
+   "Oak Star"
+  ],
+  "sub_kind": "upstream cable and partner access",
+  "depth": "mid"
+ },
+ {
+  "name": "RAMPART-A",
+  "aliases": [
+   "RAMPART A",
+   "Rampart-A",
+   "Rampart"
+  ],
+  "sub_kind": "upstream cable and partner access",
+  "depth": "deep"
+ },
+ {
+  "name": "SILVERZEPHYR",
+  "aliases": [
+   "Silver Zephyr",
+   "Silverzephyr"
+  ],
+  "sub_kind": "upstream cable and partner access",
+  "depth": "deep"
+ },
+ {
+  "name": "SPINNERET",
+  "aliases": [
+   "Spinneret"
+  ],
+  "sub_kind": "upstream cable and partner access",
+  "depth": "deep"
+ },
+ {
+  "name": "MOONLIGHTPATH",
+  "aliases": [
+   "Moonlight Path",
+   "Moonlightpath"
+  ],
+  "sub_kind": "upstream cable and partner access",
+  "depth": "deep"
+ },
+ {
+  "name": "Sentry Eagle",
+  "aliases": [
+   "SENTRY EAGLE",
+   "SentryEagle"
+  ],
+  "sub_kind": "upstream cable and partner access",
+  "depth": "deep"
+ },
+ {
+  "name": "GHOSTMACHINE",
+  "aliases": [
+   "Ghostmachine",
+   "Ghost Machine"
+  ],
+  "sub_kind": "upstream cable and partner access",
+  "depth": "deep"
+ },
+ {
+  "name": "XKeyscore",
+  "aliases": [
+   "XKEYSCORE",
+   "X-Keyscore",
+   "XKS"
+  ],
+  "sub_kind": "analysis and query systems",
+  "depth": "common"
+ },
+ {
+  "name": "Boundless Informant",
+  "aliases": [
+   "BOUNDLESSINFORMANT",
+   "Boundless Informant tool"
+  ],
+  "sub_kind": "analysis and query systems",
+  "depth": "common"
+ },
+ {
+  "name": "Karma Police",
+  "aliases": [
+   "KARMA POLICE"
+  ],
+  "sub_kind": "analysis and query systems",
+  "depth": "common"
+ },
+ {
+  "name": "MAINWAY",
+  "aliases": [
+   "Mainway",
+   "Main Way"
+  ],
+  "sub_kind": "analysis and query systems",
+  "depth": "mid"
+ },
+ {
+  "name": "PINWALE",
+  "aliases": [
+   "Pinwale",
+   "Pin Wale"
+  ],
+  "sub_kind": "analysis and query systems",
+  "depth": "mid"
+ },
+ {
+  "name": "MARINA",
+  "aliases": [
+   "Marina",
+   "Marina database"
+  ],
+  "sub_kind": "analysis and query systems",
+  "depth": "mid"
+ },
+ {
+  "name": "NUCLEON",
+  "aliases": [
+   "Nucleon"
+  ],
+  "sub_kind": "analysis and query systems",
+  "depth": "mid"
+ },
+ {
+  "name": "ANCHORY",
+  "aliases": [
+   "Anchory"
+  ],
+  "sub_kind": "analysis and query systems",
+  "depth": "deep"
+ },
+ {
+  "name": "BLACK HOLE",
+  "aliases": [
+   "Black Hole",
+   "Blackhole GCHQ"
+  ],
+  "sub_kind": "analysis and query systems",
+  "depth": "deep"
+ },
+ {
+  "name": "MUTANT BROTH",
+  "aliases": [
+   "Mutant Broth",
+   "MutantBroth"
+  ],
+  "sub_kind": "analysis and query systems",
+  "depth": "deep"
+ },
+ {
+  "name": "TUTELAGE",
+  "aliases": [
+   "Tutelage"
+  ],
+  "sub_kind": "analysis and query systems",
+  "depth": "deep"
+ },
+ {
+  "name": "QUANTUMINSERT",
+  "aliases": [
+   "Quantum Insert",
+   "QUANTUM INSERT",
+   "QUANTUM",
+   "Quantum Theory program"
+  ],
+  "sub_kind": "exploitation and implant systems",
+  "depth": "common"
+ },
+ {
+  "name": "FOXACID",
+  "aliases": [
+   "Foxacid",
+   "Fox Acid"
+  ],
+  "sub_kind": "exploitation and implant systems",
+  "depth": "common"
+ },
+ {
+  "name": "TURBINE",
+  "aliases": [
+   "Turbine",
+   "Turbine implant system"
+  ],
+  "sub_kind": "exploitation and implant systems",
+  "depth": "mid"
+ },
+ {
+  "name": "TURMOIL",
+  "aliases": [
+   "Turmoil"
+  ],
+  "sub_kind": "exploitation and implant systems",
+  "depth": "mid"
+ },
+ {
+  "name": "TURBULENCE",
+  "aliases": [
+   "Turbulence"
+  ],
+  "sub_kind": "exploitation and implant systems",
+  "depth": "mid"
+ },
+ {
+  "name": "UNITEDRAKE",
+  "aliases": [
+   "United Rake",
+   "Unitedrake"
+  ],
+  "sub_kind": "exploitation and implant systems",
+  "depth": "deep"
+ },
+ {
+  "name": "SECONDDATE",
+  "aliases": [
+   "Second Date",
+   "Seconddate"
+  ],
+  "sub_kind": "exploitation and implant systems",
+  "depth": "deep"
+ },
+ {
+  "name": "EGOTISTICALGIRAFFE",
+  "aliases": [
+   "Egotistical Giraffe",
+   "EGOTISTICAL GIRAFFE"
+  ],
+  "sub_kind": "exploitation and implant systems",
+  "depth": "deep"
+ },
+ {
+  "name": "QUANTUMTHEORY",
+  "aliases": [
+   "Quantum Theory",
+   "QUANTUM THEORY"
+  ],
+  "sub_kind": "exploitation and implant systems",
+  "depth": "deep"
+ },
+ {
+  "name": "QUANTUMCOOKIE",
+  "aliases": [
+   "Quantum Cookie",
+   "QUANTUM COOKIE"
+  ],
+  "sub_kind": "exploitation and implant systems",
+  "depth": "deep"
+ },
+ {
+  "name": "VALIDATOR",
+  "aliases": [
+   "Validator",
+   "Validator implant"
+  ],
+  "sub_kind": "exploitation and implant systems",
+  "depth": "deep"
+ },
+ {
+  "name": "COTTONMOUTH",
+  "aliases": [
+   "Cottonmouth",
+   "COTTONMOUTH-I",
+   "COTTONMOUTH-II"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "common"
+ },
+ {
+  "name": "DROPOUTJEEP",
+  "aliases": [
+   "Dropoutjeep",
+   "Dropout Jeep"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "mid"
+ },
+ {
+  "name": "NIGHTSTAND",
+  "aliases": [
+   "Nightstand",
+   "Night Stand"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "mid"
+ },
+ {
+  "name": "GUMFISH",
+  "aliases": [
+   "Gumfish",
+   "Gum Fish"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "deep"
+ },
+ {
+  "name": "CAPTIVATEDAUDIENCE",
+  "aliases": [
+   "Captivated Audience",
+   "Captivatedaudience"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "deep"
+ },
+ {
+  "name": "HOWLERMONKEY",
+  "aliases": [
+   "Howler Monkey",
+   "Howlermonkey"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "deep"
+ },
+ {
+  "name": "IRATEMONK",
+  "aliases": [
+   "Irate Monk",
+   "Iratemonk"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "deep"
+ },
+ {
+  "name": "SOUFFLETROUGH",
+  "aliases": [
+   "Souffle Trough",
+   "Souffletrough"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "deep"
+ },
+ {
+  "name": "JETPLOW",
+  "aliases": [
+   "Jet Plow",
+   "Jetplow"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "deep"
+ },
+ {
+  "name": "FEEDTROUGH",
+  "aliases": [
+   "Feed Trough",
+   "Feedtrough"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "deep"
+ },
+ {
+  "name": "RAGEMASTER",
+  "aliases": [
+   "Rage Master",
+   "Ragemaster"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "deep"
+ },
+ {
+  "name": "LOUDAUTO",
+  "aliases": [
+   "Loud Auto",
+   "Loudauto"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "deep"
+ },
+ {
+  "name": "SURLYSPAWN",
+  "aliases": [
+   "Surly Spawn",
+   "Surlyspawn"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "deep"
+ },
+ {
+  "name": "TOTEGHOSTLY",
+  "aliases": [
+   "Tote Ghostly",
+   "Toteghostly"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "deep"
+ },
+ {
+  "name": "WATERWITCH",
+  "aliases": [
+   "Water Witch",
+   "Waterwitch"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "deep"
+ },
+ {
+  "name": "GODSURGE",
+  "aliases": [
+   "God Surge",
+   "Godsurge"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "deep"
+ },
+ {
+  "name": "FIREWALK",
+  "aliases": [
+   "Fire Walk",
+   "Firewalk"
+  ],
+  "sub_kind": "ANT catalog hardware and implants",
+  "depth": "deep"
+ },
+ {
+  "name": "EternalBlue",
+  "aliases": [
+   "ETERNALBLUE",
+   "Eternal Blue",
+   "MS17-010 exploit"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "common"
+ },
+ {
+  "name": "DoublePulsar",
+  "aliases": [
+   "DOUBLEPULSAR",
+   "Double Pulsar"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "common"
+ },
+ {
+  "name": "FUZZBUNCH",
+  "aliases": [
+   "Fuzzbunch",
+   "Fuzz Bunch"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "mid"
+ },
+ {
+  "name": "EternalRomance",
+  "aliases": [
+   "ETERNALROMANCE",
+   "Eternal Romance"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "mid"
+ },
+ {
+  "name": "EternalChampion",
+  "aliases": [
+   "ETERNALCHAMPION",
+   "Eternal Champion"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "mid"
+ },
+ {
+  "name": "EternalSynergy",
+  "aliases": [
+   "ETERNALSYNERGY",
+   "Eternal Synergy"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "mid"
+ },
+ {
+  "name": "EXTRABACON",
+  "aliases": [
+   "Extra Bacon",
+   "Extrabacon"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "mid"
+ },
+ {
+  "name": "DANDERSPRITZ",
+  "aliases": [
+   "Danderspritz",
+   "Dander Spritz"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "deep"
+ },
+ {
+  "name": "ODDJOB",
+  "aliases": [
+   "Odd Job",
+   "Oddjob"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "deep"
+ },
+ {
+  "name": "ErraticGopher",
+  "aliases": [
+   "ERRATICGOPHER",
+   "Erratic Gopher"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "deep"
+ },
+ {
+  "name": "EsteemAudit",
+  "aliases": [
+   "ESTEEMAUDIT",
+   "Esteem Audit"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "deep"
+ },
+ {
+  "name": "EducatedScholar",
+  "aliases": [
+   "EDUCATEDSCHOLAR",
+   "Educated Scholar"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "deep"
+ },
+ {
+  "name": "EclipsedWing",
+  "aliases": [
+   "ECLIPSEDWING",
+   "Eclipsed Wing"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "deep"
+ },
+ {
+  "name": "EnglishmanDentist",
+  "aliases": [
+   "ENGLISHMANDENTIST",
+   "Englishman Dentist"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "deep"
+ },
+ {
+  "name": "ExplodingCan",
+  "aliases": [
+   "EXPLODINGCAN",
+   "Exploding Can"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "deep"
+ },
+ {
+  "name": "EPICBANANA",
+  "aliases": [
+   "Epic Banana",
+   "Epicbanana"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "deep"
+ },
+ {
+  "name": "EGREGIOUSBLUNDER",
+  "aliases": [
+   "Egregious Blunder",
+   "Egregiousblunder"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "deep"
+ },
+ {
+  "name": "ZIPPYBEER",
+  "aliases": [
+   "Zippy Beer",
+   "Zippybeer"
+  ],
+  "sub_kind": "Shadow Brokers leaked tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Bullrun",
+  "aliases": [
+   "BULLRUN",
+   "Project Bullrun",
+   "Bull Run"
+  ],
+  "sub_kind": "crypto-breaking programs",
+  "depth": "common"
+ },
+ {
+  "name": "Edgehill",
+  "aliases": [
+   "EDGEHILL",
+   "Edge Hill"
+  ],
+  "sub_kind": "crypto-breaking programs",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGINT Enabling Project",
+  "aliases": [
+   "Sigint Enabling",
+   "SIGINT Enabling"
+  ],
+  "sub_kind": "crypto-breaking programs",
+  "depth": "deep"
+ },
+ {
+  "name": "Cheesy Name",
+  "aliases": [
+   "CHEESY NAME",
+   "Project Cheesy Name"
+  ],
+  "sub_kind": "crypto-breaking programs",
+  "depth": "deep"
+ },
+ {
+  "name": "Flying Pig",
+  "aliases": [
+   "FLYING PIG",
+   "Flyingpig"
+  ],
+  "sub_kind": "crypto-breaking programs",
+  "depth": "deep"
+ },
+ {
+  "name": "Sentry Raven",
+  "aliases": [
+   "SENTRY RAVEN",
+   "Sentryraven"
+  ],
+  "sub_kind": "crypto-breaking programs",
+  "depth": "deep"
+ },
+ {
+  "name": "Co-Traveler",
+  "aliases": [
+   "CO-TRAVELER",
+   "Co Traveler",
+   "Cotraveler"
+  ],
+  "sub_kind": "mobile and location tracking",
+  "depth": "mid"
+ },
+ {
+  "name": "SOMALGET",
+  "aliases": [
+   "Somalget"
+  ],
+  "sub_kind": "mobile and location tracking",
+  "depth": "mid"
+ },
+ {
+  "name": "MYSTIC",
+  "aliases": [
+   "Mystic",
+   "Mystic program"
+  ],
+  "sub_kind": "mobile and location tracking",
+  "depth": "mid"
+ },
+ {
+  "name": "HAPPYFOOT",
+  "aliases": [
+   "Happy Foot",
+   "Happyfoot"
+  ],
+  "sub_kind": "mobile and location tracking",
+  "depth": "deep"
+ },
+ {
+  "name": "GOPHERSET",
+  "aliases": [
+   "Gopher Set",
+   "Gopherset"
+  ],
+  "sub_kind": "mobile and location tracking",
+  "depth": "deep"
+ },
+ {
+  "name": "DREAMY SMURF",
+  "aliases": [
+   "Dreamy Smurf",
+   "Smurf Suite"
+  ],
+  "sub_kind": "mobile and location tracking",
+  "depth": "deep"
+ },
+ {
+  "name": "TRACKER SMURF",
+  "aliases": [
+   "Tracker Smurf"
+  ],
+  "sub_kind": "mobile and location tracking",
+  "depth": "deep"
+ },
+ {
+  "name": "AURORAGOLD",
+  "aliases": [
+   "Aurora Gold",
+   "Auroragold"
+  ],
+  "sub_kind": "mobile and location tracking",
+  "depth": "deep"
+ },
+ {
+  "name": "FASCIA",
+  "aliases": [
+   "Fascia",
+   "Fascia database"
+  ],
+  "sub_kind": "mobile and location tracking",
+  "depth": "deep"
+ },
+ {
+  "name": "Stellar Wind",
+  "aliases": [
+   "STELLAR WIND",
+   "STELLARWIND",
+   "President's Surveillance Program"
+  ],
+  "sub_kind": "warrantless-era and legacy programs",
+  "depth": "common"
+ },
+ {
+  "name": "RAGTIME",
+  "aliases": [
+   "Ragtime",
+   "Ragtime program"
+  ],
+  "sub_kind": "warrantless-era and legacy programs",
+  "depth": "deep"
+ },
+ {
+  "name": "RAGTIME-P",
+  "aliases": [
+   "Ragtime P",
+   "Ragtime-P"
+  ],
+  "sub_kind": "warrantless-era and legacy programs",
+  "depth": "deep"
+ },
+ {
+  "name": "Hacienda",
+  "aliases": [
+   "HACIENDA",
+   "Operation Hacienda"
+  ],
+  "sub_kind": "online operations and network exploitation",
+  "depth": "mid"
+ },
+ {
+  "name": "Squeaky Dolphin",
+  "aliases": [
+   "SQUEAKY DOLPHIN",
+   "Squeakydolphin"
+  ],
+  "sub_kind": "online operations and network exploitation",
+  "depth": "mid"
+ },
+ {
+  "name": "Operation Socialist",
+  "aliases": [
+   "OPERATION SOCIALIST",
+   "Socialist"
+  ],
+  "sub_kind": "online operations and network exploitation",
+  "depth": "mid"
+ },
+ {
+  "name": "HAMMERSTEIN",
+  "aliases": [
+   "Hammerstein"
+  ],
+  "sub_kind": "online operations and network exploitation",
+  "depth": "deep"
+ },
+ {
+  "name": "Royal Concierge",
+  "aliases": [
+   "ROYAL CONCIERGE",
+   "RoyalConcierge"
+  ],
+  "sub_kind": "online operations and network exploitation",
+  "depth": "deep"
+ },
+ {
+  "name": "Angry Pirate",
+  "aliases": [
+   "ANGRY PIRATE",
+   "Angrypirate"
+  ],
+  "sub_kind": "online operations and network exploitation",
+  "depth": "deep"
+ },
+ {
+  "name": "Gestator",
+  "aliases": [
+   "GESTATOR"
+  ],
+  "sub_kind": "online operations and network exploitation",
+  "depth": "deep"
+ },
+ {
+  "name": "Ambassadors Reception",
+  "aliases": [
+   "AMBASSADORS RECEPTION"
+  ],
+  "sub_kind": "online operations and network exploitation",
+  "depth": "deep"
+ },
+ {
+  "name": "Predators Face",
+  "aliases": [
+   "PREDATORS FACE"
+  ],
+  "sub_kind": "online operations and network exploitation",
+  "depth": "deep"
+ }
+]

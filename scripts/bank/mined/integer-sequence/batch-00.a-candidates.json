@@ -1,0 +1,1551 @@
+{
+ "integer-sequence": [
+  {
+   "name": "Abundant numbers",
+   "aliases": [
+    "abundant number"
+   ],
+   "judge": "leak",
+   "evidence": "Abundant number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Achilles numbers",
+   "aliases": [
+    "Achilles number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Achilles number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Alcuin's sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alcuin's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Almost perfect numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Almost primes",
+   "aliases": [
+    "k-almost primes"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Alternating factorials",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Amicable numbers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Amicable numbers (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Arithmetic numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Aronson's sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aronson's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Automorphic numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Ban numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Baum–Sweet sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Baum–Sweet sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Beatty sequence",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beatty sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Behrend sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Behrend sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Bell numbers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Betrothed numbers",
+   "aliases": [
+    "quasi-amicable numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Betrothed numbers (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Blum integers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Cake numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Carmichael numbers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Catalan numbers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Centered cube numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Centered decagonal numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Centered dodecahedral numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Centered heptagonal numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Centered hexagonal numbers",
+   "aliases": [
+    "hex numbers"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Centered icosahedral numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Centered nonagonal numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Centered octagonal numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Centered octahedral numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Centered pentagonal numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Centered polygonal numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Centered square numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Centered tetrahedral numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Centered triangular numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Circular primes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Colossally abundant numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Composite numbers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Congruum",
+   "aliases": [
+    "congrua"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Congruum (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Cube numbers",
+   "aliases": [
+    "cubes",
+    "perfect cubes"
+   ],
+   "judge": "off-by-one",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Cullen numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "De Bruijn sequence",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "De Bruijn sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Decagonal numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Dedekind numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Deficient numbers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Delannoy numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Delicate primes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Derangement numbers",
+   "aliases": [
+    "subfactorial",
+    "derangements"
+   ],
+   "judge": "race",
+   "evidence": "Derangement (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Dihedral primes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Dodecagonal numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Dodecahedral numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Double Mersenne numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Double factorials",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Doubly triangular numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Dudeney numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Ehrenfeucht–Mycielski sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ehrenfeucht–Mycielski sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Elliptic divisibility sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elliptic divisibility sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Emirps",
+   "aliases": [
+    "emirp"
+   ],
+   "judge": "race",
+   "evidence": "Emirp (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Equidigital numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Erdős–Nicolas numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Erdős–Woods numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Euclid numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Euclid–Mullin sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Euclid–Mullin sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Euler numbers",
+   "aliases": [
+    "Euler zigzag numbers",
+    "secant numbers"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Eulerian numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Evil numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Exponential factorials",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Extravagant numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Factorial primes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Factoriangular numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Factorions",
+   "aliases": [
+    "factorion"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Factorion (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Fermat numbers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Fermat pseudoprimes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Fermi–Dirac primes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Fibbinary numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Fibonacci sequence",
+   "aliases": [
+    "Fibonacci numbers"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Fibonacci numbers in popular culture (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Fibonacci primes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fibonacci (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Fibonorials",
+   "aliases": [
+    "Fibonorial"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fibonorial (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Fortunate numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Friedman numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Friendly numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Frugal numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Genocchi numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Gijswijt's sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gijswijt's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Giuga numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Golomb sequence",
+   "aliases": [
+    "Silverman's sequence"
+   ],
+   "judge": "race",
+   "evidence": "Golomb sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Gould's sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gould's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Göbel's sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Göbel's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Happy numbers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Harmonic divisor numbers",
+   "aliases": [
+    "Ore numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Harshad numbers",
+   "aliases": [
+    "Niven numbers"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Hemiperfect numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Heptagonal numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Hexagonal numbers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Highly abundant numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Highly composite numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Highly cototient numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Highly powerful numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Highly totient numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Hilbert numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Hofstadter sequence",
+   "aliases": [
+    "Hofstadter Q-sequence",
+    "Hofstadter Figure-Figure sequence"
+   ],
+   "judge": "race",
+   "evidence": "Hofstadter sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Home primes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Hyperfactorials",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Hyperperfect numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Icosahedral numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Idoneal numbers",
+   "aliases": [
+    "Euler's idoneal numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Integer complexity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Integer complexity (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Interprimes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Jacobsthal numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Jordan–Pólya numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Juggler sequence",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Juggler sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Kaprekar numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Keith numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Kolakoski sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kolakoski sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lah numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Lazy caterer's sequence",
+   "aliases": [
+    "central polygonal numbers"
+   ],
+   "judge": "race",
+   "evidence": "Lazy caterer's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Leonardo numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Leyland numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Lobb numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Look-and-say sequence",
+   "aliases": [
+    "Conway sequence"
+   ],
+   "judge": "race",
+   "evidence": "Look-and-say sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lucas numbers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Lucas sequence",
+   "aliases": [
+    "Lucas sequences U and V"
+   ],
+   "judge": "race",
+   "evidence": "Lucas sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lucas–Carmichael numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Lucky numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lucky numbers of Euler (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lucky numbers of Euler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lucky numbers of Euler (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lychrel numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Löschian numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Markov numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Maximum-length sequence",
+   "aliases": [
+    "m-sequence"
+   ],
+   "judge": "race",
+   "evidence": "Maximum-length sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Meertens numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Mersenne primes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Mian–Chowla sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mian–Chowla sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Moser–de Bruijn sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moser–de Bruijn sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Motzkin numbers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Multiply perfect numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Ménage numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Narayana numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Narcissistic numbers",
+   "aliases": [
+    "Armstrong numbers"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Nonagonal numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Noncototients",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Nonhypotenuse numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Nontotients",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Octagonal numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Octahedral numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Odious numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Ordered Bell numbers",
+   "aliases": [
+    "Fubini numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Padovan sequence",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Padovan sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Palindromic numbers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Palindromic primes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Pandigital numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Parasitic numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Partition numbers",
+   "aliases": [
+    "partition function"
+   ],
+   "judge": "leak",
+   "evidence": "Partition function (number theory) (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Pell numbers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Pentagonal numbers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Pentatope numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Perfect digit-to-digit invariants",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Perfect digital invariants",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Perfect numbers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Perfect powers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Perfect totient numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Permutable primes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Pernicious numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Perrin numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Polite numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Poly-Bernoulli numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Polydivisible numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Polygonal numbers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Powers of ten",
+   "aliases": [
+    "powers of 10"
+   ],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Powers of two",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Powerful numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Practical numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Primary pseudoperfect numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Prime numbers",
+   "aliases": [
+    "primes"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Closing the Gap: The Quest to Understand Prime Numbers (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Prime powers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Primeval numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Primefree sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Primefree sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Primorials",
+   "aliases": [
+    "primorial"
+   ],
+   "judge": "leak",
+   "evidence": "Primorial (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Primorial primes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Primorial (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Pronic numbers",
+   "aliases": [
+    "oblong numbers",
+    "heteromecic numbers"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Pyramidal numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Quasiperfect numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Recamán's sequence",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Recamán's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Refactorable numbers",
+   "aliases": [
+    "tau numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Regular numbers",
+   "aliases": [
+    "Hamming numbers",
+    "5-smooth numbers"
+   ],
+   "judge": "race",
+   "evidence": "5 (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Regular paperfolding sequence",
+   "aliases": [
+    "dragon curve sequence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Regular paperfolding sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Rencontres numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rencontres numbers (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Repdigits",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Repunits",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Riesel numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Rough numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Rudin–Shapiro sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rudin–Shapiro sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Ruth–Aaron pairs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Schröder numbers",
+   "aliases": [
+    "large Schröder numbers"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Schröder–Hipparchus numbers",
+   "aliases": [
+    "little Schröder numbers",
+    "super-Catalan numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Self numbers",
+   "aliases": [
+    "Colombian numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Self-descriptive numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Semiperfect numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Semiprimes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Sierpiński numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Smarandache–Wellin numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Smith numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Smooth numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Sociable numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Somos sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Somos sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Sparsely totient numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Sphenic numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Square numbers",
+   "aliases": [
+    "perfect squares"
+   ],
+   "judge": "off-by-one",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Square pyramidal numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Square triangular numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Square-free integers",
+   "aliases": [
+    "squarefree numbers"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Stanley sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stanley sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Star numbers",
+   "aliases": [
+    "centered hexagram numbers"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Stella octangula numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Stirling numbers of the first kind",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Stirling numbers of the first kind (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Stirling numbers of the second kind",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Stirling numbers of the second kind (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Strobogrammatic numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Størmer numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Sublime numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Sum-free sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sum-free sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Super-Poulet numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Superabundant numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Superfactorials",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Superior highly composite numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Superperfect numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Sylvester's sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sylvester's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Telephone numbers",
+   "aliases": [
+    "involution numbers"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Tetradic numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Tetrahedral numbers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Thabit numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Thue–Morse sequence",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Thue–Morse sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Triangular numbers",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Truncatable primes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Ulam numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Undulating numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Unitary perfect numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Untouchable numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Unusual numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Vampire numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Wall–Sun–Sun primes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Wedderburn–Etherington numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Weird numbers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Woodall numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Zeisel numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  }
+ ],
+ "womm_candidates": [
+  "Recamán's sequence",
+  "Thue–Morse sequence",
+  "Kolakoski sequence"
+ ],
+ "bitflip_candidates": [
+  "Gijswijt's sequence",
+  "Euclid–Mullin sequence",
+  "Ban numbers"
+ ]
+}

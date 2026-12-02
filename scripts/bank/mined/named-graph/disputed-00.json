@@ -1,0 +1,467 @@
+[
+ {
+  "name": "windmill graph",
+  "a": {
+   "name": "windmill graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windmill graph (Wikipedia Category:Graph families (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "molecular graph",
+  "a": {
+   "name": "molecular graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Molecular graph (Wikipedia Category:Graphs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "knowledge graph",
+  "a": {
+   "name": "knowledge graph",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Knowledge Graph (Google) (Wikipedia Category:Graphs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "random graph",
+  "a": null,
+  "b": {
+   "name": "random graph",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Maximum-entropy random graph model (Wikipedia Category:Graphs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "binary search tree",
+  "a": null,
+  "b": {
+   "name": "binary search tree",
+   "aliases": [
+    "search tree"
+   ],
+   "judge": "npe",
+   "evidence": "2  search tree (src/llvm (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "red-black tree",
+  "a": null,
+  "b": {
+   "name": "red-black tree",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "4  red-black tree (src/openjdk (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Barabási–Albert model",
+  "a": null,
+  "b": {
+   "name": "Barabási–Albert model",
+   "aliases": [
+    "Barabási–Albert graph",
+    "preferential attachment graph"
+   ],
+   "judge": "leak",
+   "evidence": "Barabási–Albert model (Wikipedia Category:Graphs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Watts–Strogatz model",
+  "a": null,
+  "b": {
+   "name": "Watts–Strogatz model",
+   "aliases": [
+    "Watts–Strogatz graph"
+   ],
+   "judge": "leak",
+   "evidence": "Watts–Strogatz model (Wikipedia Category:Graphs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "complement graph",
+  "a": null,
+  "b": {
+   "name": "complement graph",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "generalized Petersen graph",
+  "a": null,
+  "b": {
+   "name": "generalized Petersen graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Generalized Petersen graph (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "antiprism graph",
+  "a": null,
+  "b": {
+   "name": "antiprism graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Antiprism graph (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "intersection graph",
+  "a": null,
+  "b": {
+   "name": "intersection graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Intersection graph (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "triangle-free graph",
+  "a": null,
+  "b": {
+   "name": "triangle-free graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Triangle-free graph (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "quartic graph",
+  "a": null,
+  "b": {
+   "name": "quartic graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Quartic graph (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hamiltonian graph",
+  "a": null,
+  "b": {
+   "name": "Hamiltonian graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Eulerian graph",
+  "a": null,
+  "b": {
+   "name": "Eulerian graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Steiner tree",
+  "a": null,
+  "b": {
+   "name": "Steiner tree",
+   "aliases": [
+    "rectilinear Steiner tree"
+   ],
+   "judge": "race",
+   "evidence": "Rectilinear Steiner tree (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "random recursive tree",
+  "a": null,
+  "b": {
+   "name": "random recursive tree",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Random recursive tree (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "random regular graph",
+  "a": null,
+  "b": {
+   "name": "random regular graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Random regular graph (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "random tree",
+  "a": null,
+  "b": {
+   "name": "random tree",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Random tree (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Merkle tree",
+  "a": null,
+  "b": {
+   "name": "Merkle tree",
+   "aliases": [
+    "hash tree"
+   ],
+   "judge": "npe",
+   "evidence": "2  merkle tree (src/linux (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "expression tree",
+  "a": null,
+  "b": {
+   "name": "expression tree",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "2  expression tree (src/llvm (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "interval tree",
+  "a": null,
+  "b": {
+   "name": "interval tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  IntervalTree (src/llvm (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "parse tree",
+  "a": null,
+  "b": {
+   "name": "parse tree",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "2  parse tree (src/cpython (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "data dependence graph",
+  "a": null,
+  "b": {
+   "name": "data dependence graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2  data dependence graph (src/llvm (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "signal-flow graph",
+  "a": null,
+  "b": {
+   "name": "signal-flow graph",
+   "aliases": [
+    "signal flow graph"
+   ],
+   "judge": "race",
+   "evidence": "Noncommutative signal-flow graph (Wikipedia Category:Graphs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bond graph",
+  "a": null,
+  "b": {
+   "name": "bond graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bond graph (Wikipedia Category:Graphs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "and-inverter graph",
+  "a": null,
+  "b": {
+   "name": "and-inverter graph",
+   "aliases": [
+    "AIG"
+   ],
+   "judge": "race",
+   "evidence": "And-inverter graph (Wikipedia Category:Graphs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "transpose graph",
+  "a": null,
+  "b": {
+   "name": "transpose graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Transpose graph (Wikipedia Category:Directed graphs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "collaboration graph",
+  "a": null,
+  "b": {
+   "name": "collaboration graph",
+   "aliases": [
+    "collaboration network"
+   ],
+   "judge": "race",
+   "evidence": "Collaboration graph (Wikipedia Category:Graphs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "null graph",
+  "a": null,
+  "b": {
+   "name": "null graph",
+   "aliases": [
+    "empty graph"
+   ],
+   "judge": "race",
+   "evidence": "Null graph (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zachary's karate club",
+  "a": null,
+  "b": {
+   "name": "Zachary's karate club",
+   "aliases": [
+    "karate club graph"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "arrangement graph",
+  "a": null,
+  "b": {
+   "name": "arrangement graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arrangement graph (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "folded cube graph",
+  "a": null,
+  "b": {
+   "name": "folded cube graph",
+   "aliases": [
+    "folded hypercube"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Folded cube graph (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "halved cube graph",
+  "a": null,
+  "b": {
+   "name": "halved cube graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Halved cube graph (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Clos network",
+  "a": null,
+  "b": {
+   "name": "Clos network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Goldner–Harary graph",
+  "a": null,
+  "b": {
+   "name": "Goldner–Harary graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Goldner–Harary graph (Wikipedia Category:Graphs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Henson graph",
+  "a": null,
+  "b": {
+   "name": "Henson graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Henson graph (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dürer graph",
+  "a": null,
+  "b": {
+   "name": "Dürer graph",
+   "aliases": [
+    "Durer graph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dürer graph (Wikipedia Category:Graph families (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Errera graph",
+  "a": null,
+  "b": {
+   "name": "Errera graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Errera graph (Wikipedia Category:Graphs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

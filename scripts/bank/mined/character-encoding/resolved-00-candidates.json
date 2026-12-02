@@ -1,0 +1,356 @@
+{
+ "character-encoding": [
+  {
+   "name": "UTF-8-SIG",
+   "aliases": [
+    "utf_8_sig",
+    "UTF-8 with BOM"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "BOM-prefixed UTF-8 variant; maybe alias"
+  },
+  {
+   "name": "GB 18030",
+   "aliases": [
+    "gb18030",
+    "gb18030-2022"
+   ],
+   "judge": "leak",
+   "why": "Chinese national Unicode encoding"
+  },
+  {
+   "name": "EBCDIC 037",
+   "aliases": [
+    "cp037",
+    "ibm037",
+    "IBM037",
+    "ibm-37",
+    "ebcdic-us"
+   ],
+   "judge": "race",
+   "why": "Named EBCDIC variant"
+  },
+  {
+   "name": "Shift JISX0213",
+   "aliases": [
+    "shift_jisx0213",
+    "SHIFT_JISX0213",
+    "sjis0213"
+   ],
+   "judge": "heisenbug",
+   "why": "Shift JIS variant"
+  },
+  {
+   "name": "PCK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Solaris Shift JIS variant"
+  },
+  {
+   "name": "EUC-JIS-2004",
+   "aliases": [
+    "euc_jis_2004"
+   ],
+   "judge": "heisenbug",
+   "why": "EUC-JP variant for JIS X 0213"
+  },
+  {
+   "name": "GB 2312",
+   "aliases": [
+    "gb2312",
+    "GB2312"
+   ],
+   "judge": "leak",
+   "why": "Chinese legacy encoding"
+  },
+  {
+   "name": "Big5-ETen",
+   "aliases": [
+    "big5-eten"
+   ],
+   "judge": "heisenbug",
+   "why": "Big5 vendor variant"
+  },
+  {
+   "name": "CP866NAV",
+   "aliases": [
+    "ibm866nav"
+   ],
+   "judge": "heisenbug",
+   "why": "CP866 variant"
+  },
+  {
+   "name": "IBM 038",
+   "aliases": [
+    "ibm038"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM EBCDIC code page"
+  },
+  {
+   "name": "IBM 256",
+   "aliases": [
+    "ibm256"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM EBCDIC code page"
+  },
+  {
+   "name": "IBM 274",
+   "aliases": [
+    "ibm274"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM EBCDIC code page"
+  },
+  {
+   "name": "IBM 275",
+   "aliases": [
+    "ibm275"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM EBCDIC code page"
+  },
+  {
+   "name": "IBM 281",
+   "aliases": [
+    "ibm281"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM EBCDIC code page"
+  },
+  {
+   "name": "IBM 423",
+   "aliases": [
+    "ibm423"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Greek EBCDIC code page"
+  },
+  {
+   "name": "IBM 803",
+   "aliases": [
+    "ibm803",
+    "ibm-803_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Hebrew EBCDIC code page"
+  },
+  {
+   "name": "IBM 880",
+   "aliases": [
+    "ibm880"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Cyrillic EBCDIC code page"
+  },
+  {
+   "name": "IBM 891",
+   "aliases": [
+    "ibm891"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Korean SBCS code page"
+  },
+  {
+   "name": "IBM 901",
+   "aliases": [
+    "ibm901",
+    "ibm-901_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Baltic code page"
+  },
+  {
+   "name": "IBM 902",
+   "aliases": [
+    "ibm902",
+    "ibm-902_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Estonian code page"
+  },
+  {
+   "name": "IBM 903",
+   "aliases": [
+    "ibm903"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM PC code page"
+  },
+  {
+   "name": "IBM 904",
+   "aliases": [
+    "ibm904"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM PC code page"
+  },
+  {
+   "name": "IBM 905",
+   "aliases": [
+    "ibm905"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Turkish EBCDIC code page"
+  },
+  {
+   "name": "IBM 921",
+   "aliases": [
+    "IBM921",
+    "ibm921",
+    "ibm-921_P100-1995"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Baltic code page"
+  },
+  {
+   "name": "IBM 922",
+   "aliases": [
+    "IBM922",
+    "ibm922",
+    "ibm-922_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Estonian code page"
+  },
+  {
+   "name": "IBM 1004",
+   "aliases": [
+    "ibm1004"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Latin-1 extended code page"
+  },
+  {
+   "name": "IBM 1008",
+   "aliases": [
+    "ibm1008",
+    "ibm1008_420"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Arabic code page"
+  },
+  {
+   "name": "IBM 1046",
+   "aliases": [
+    "IBM1046",
+    "ibm1046"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Arabic code page"
+  },
+  {
+   "name": "IBM 1098",
+   "aliases": [
+    "IBM1098",
+    "ibm-1098_P100-1995"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Farsi code page"
+  },
+  {
+   "name": "IBM 1124",
+   "aliases": [
+    "IBM1124",
+    "ibm1124",
+    "ibm-1124_P100-1996"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Ukrainian code page"
+  },
+  {
+   "name": "IBM 1129",
+   "aliases": [
+    "IBM1129",
+    "ibm1129",
+    "ibm-1129_P100-1997"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Vietnamese code page"
+  },
+  {
+   "name": "IBM 1130",
+   "aliases": [
+    "ibm1130",
+    "ibm-1130_P100-1997"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Vietnamese EBCDIC code page"
+  },
+  {
+   "name": "IBM 1131",
+   "aliases": [
+    "ibm-1131_P100-1997"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Belarusian code page"
+  },
+  {
+   "name": "IBM 1132",
+   "aliases": [
+    "IBM1132",
+    "ibm1132",
+    "ibm-1132_P100-1998"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Lao EBCDIC code page"
+  },
+  {
+   "name": "IBM 1133",
+   "aliases": [
+    "IBM1133",
+    "ibm1133",
+    "ibm-1133_P100-1997"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Lao code page"
+  },
+  {
+   "name": "IBM 1137",
+   "aliases": [
+    "ibm1137",
+    "ibm-1137_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Devanagari EBCDIC code page"
+  },
+  {
+   "name": "IBM 1153",
+   "aliases": [
+    "ibm1153",
+    "ibm-1153_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM EBCDIC euro code page"
+  },
+  {
+   "name": "IBM 1154",
+   "aliases": [
+    "ibm1154",
+    "ibm-1154_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM EBCDIC euro code page"
+  },
+  {
+   "name": "IBM 1155",
+   "aliases": [
+    "ibm1155",
+    "ibm-1155_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM EBCDIC euro code page"
+  },
+  {
+   "name": "IBM 1156",
+   "aliases": [
+    "ibm1156",
+    "ibm-1156_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM EBCDIC euro code page"
+  }
+ ]
+}

@@ -1,0 +1,990 @@
+{
+ "cms": [
+  {
+   "name": "Alchemy CMS",
+   "aliases": [
+    "AlchemyCMS"
+   ],
+   "judge": "race",
+   "evidence": "Alchemy CMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Ametys CMS",
+   "aliases": [
+    "Ametys"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ametys CMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Apache Roller",
+   "aliases": [
+    "Roller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apache Roller (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "ArsDigita Community System",
+   "aliases": [
+    "ACS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ArsDigita Community System (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "b2evolution",
+   "aliases": [
+    "B2evolution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "B2evolution (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "BEdita",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BEdita (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Backdrop CMS",
+   "aliases": [
+    "Backdrop"
+   ],
+   "judge": "race",
+   "evidence": "Backdrop CMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Big Medium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Big Medium (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Blogger",
+   "aliases": [
+    "Blogspot"
+   ],
+   "judge": "npe",
+   "evidence": "Blogger (service) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Blosxom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blosxom (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Bolt",
+   "aliases": [
+    "Bolt CMS"
+   ],
+   "judge": "race",
+   "evidence": "Bolt (content management system) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Bricolage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bricolage (software) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "C1 CMS",
+   "aliases": [
+    "Composite C1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "C1 CMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "CMS Made Simple",
+   "aliases": [
+    "CMSMS"
+   ],
+   "judge": "race",
+   "evidence": "CMS Made Simple (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "CMSimple",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMSimple (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Composr CMS",
+   "aliases": [
+    "Composr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Composr CMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Concrete CMS",
+   "aliases": [
+    "concrete5",
+    "Concrete5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Concrete CMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "ContentBox Modular CMS",
+   "aliases": [
+    "ContentBox"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ContentBox Modular CMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Contentful",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Contentful (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Django CMS",
+   "aliases": [
+    "django-cms"
+   ],
+   "judge": "race",
+   "evidence": "Django CMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "DNN",
+   "aliases": [
+    "DotNetNuke"
+   ],
+   "judge": "race",
+   "evidence": "DNN (software) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "dotCMS",
+   "aliases": [
+    "DotCMS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DotCMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Dotclear",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dotclear (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Drupal",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Drupal (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Dreamwidth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dreamwidth (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "eZ Publish",
+   "aliases": [
+    "EZ Publish"
+   ],
+   "judge": "race",
+   "evidence": "EZ Publish (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Enonic XP",
+   "aliases": [
+    "Enonic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enonic XP (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Episerver",
+   "aliases": [
+    "Optimizely CMS"
+   ],
+   "judge": "race",
+   "evidence": "Episerver (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "ExpressionEngine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ExpressionEngine (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Geeklog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Geeklog (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "GetSimple CMS",
+   "aliases": [
+    "GetSimple"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GetSimple CMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Ghost",
+   "aliases": [
+    "Ghost CMS"
+   ],
+   "judge": "npe",
+   "evidence": "Ghost (blogging platform) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Grav",
+   "aliases": [
+    "Grav CMS"
+   ],
+   "judge": "race",
+   "evidence": "Grav (software) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Greymatter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Greymatter (software) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "ImpressCMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ImpressCMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "ImpressPages",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ImpressPages (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Ibexa DXP",
+   "aliases": [
+    "Ibexa",
+    "eZ Platform"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ibexa DXP (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Jamroom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jamroom (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Joomla",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Joomla (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Kentico",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kentico (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Known",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Known (software) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "LifeType",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LifeType (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Liferay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Liferay (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "LiveJournal",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "LiveJournal (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "MODX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MODX (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Magento",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Magento (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Magnolia",
+   "aliases": [
+    "Magnolia CMS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Magnolia (software) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Mambo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mambo (software) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Mediasurface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mediasurface (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Medium",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Big Medium (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Midgard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Midgard (software) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "MojoPortal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MojoPortal (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Movable Type",
+   "aliases": [
+    "MovableType"
+   ],
+   "judge": "leak",
+   "evidence": "Movable Type (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Newscoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Newscoop (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Nucleus CMS",
+   "aliases": [
+    "Nucleus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nucleus CMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Novius OS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Novius OS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "October CMS",
+   "aliases": [
+    "OctoberCMS"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Omeka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Omeka (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "OpenCms",
+   "aliases": [
+    "Alkacon OpenCms"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OpenCms (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Orchard Project",
+   "aliases": [
+    "Orchard CMS",
+    "Orchard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Orchard Project (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "osCommerce",
+   "aliases": [
+    "OsCommerce"
+   ],
+   "judge": "race",
+   "evidence": "OsCommerce (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Overblog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Overblog (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "PHP-Fusion",
+   "aliases": [
+    "PHPFusion"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PHP-Fusion (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "PHP-Nuke",
+   "aliases": [
+    "PHPNuke"
+   ],
+   "judge": "race",
+   "evidence": "PHP-Nuke (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Phire CMS",
+   "aliases": [
+    "Phire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Phire CMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Pimcore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pimcore (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Pixie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pixie (content management system) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Plone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Plone (software) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Pressbooks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pressbooks (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "PrestaShop",
+   "aliases": [
+    "Prestashop"
+   ],
+   "judge": "leak",
+   "evidence": "PrestaShop (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "ProcessWire",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ProcessWire (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Radio UserLand",
+   "aliases": [
+    "Radio Userland"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Radio UserLand (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "SPIP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SPIP (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Serendipity",
+   "aliases": [
+    "s9y"
+   ],
+   "judge": "race",
+   "evidence": "Serendipity (software) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Silex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Silex (website builder) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Silverstripe CMS",
+   "aliases": [
+    "SilverStripe"
+   ],
+   "judge": "race",
+   "evidence": "Silverstripe CMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Sitecore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sitecore (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Slash",
+   "aliases": [
+    "Slashcode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Slash (software) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "StoryServer",
+   "aliases": [
+    "Vignette StoryServer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "StoryServer (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Subtext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Subtext (software) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Textpattern",
+   "aliases": [
+    "Txp"
+   ],
+   "judge": "race",
+   "evidence": "Textpattern (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Tistory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tistory (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "TYPO3",
+   "aliases": [
+    "Typo3"
+   ],
+   "judge": "leak",
+   "evidence": "TYPO3 (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Typepad",
+   "aliases": [
+    "TypePad"
+   ],
+   "judge": "race",
+   "evidence": "Typepad (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "UCoz",
+   "aliases": [
+    "uCoz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UCoz (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Umbraco",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Umbraco (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Wagtail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wagtail (software) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "WebGUI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebGUI (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "WebMaker CMS",
+   "aliases": [
+    "WebMaker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WebMaker CMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Webnode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Webnode (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Wix",
+   "aliases": [
+    "Wix.com"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wix.com (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "WordPress",
+   "aliases": [
+    "Wordpress",
+    "WordPress.com"
+   ],
+   "judge": "off-by-one",
+   "evidence": "WordPress (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "XOOPS",
+   "aliases": [
+    "Xoops"
+   ],
+   "judge": "race",
+   "evidence": "XOOPS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Zen Cart",
+   "aliases": [
+    "Zencart"
+   ],
+   "judge": "race",
+   "evidence": "Zen Cart (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Zesty.io",
+   "aliases": [
+    "Zesty"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zesty.io (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Tumblr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tumblr (Wikipedia Category:Free content management systems (article titles))"
+  },
+  {
+   "name": "Micro.blog",
+   "aliases": [
+    "Microblog"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Micro.blog (Wikipedia Category:Blog software (article titles))"
+  },
+  {
+   "name": "Discourse",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Discourse (software) (Wikipedia Category:Free content management systems (article titles))"
+  },
+  {
+   "name": "Flarum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Flarum (Wikipedia Category:Free content management systems (article titles))"
+  },
+  {
+   "name": "MyBB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MyBB (Wikipedia Category:Free content management systems (article titles))"
+  },
+  {
+   "name": "phpBB",
+   "aliases": [
+    "PhpBB"
+   ],
+   "judge": "leak",
+   "evidence": "PhpBB (Wikipedia Category:Free content management systems (article titles))"
+  },
+  {
+   "name": "Phorum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phorum (Wikipedia Category:Free content management systems (article titles))"
+  },
+  {
+   "name": "Simple Machines Forum",
+   "aliases": [
+    "SMF"
+   ],
+   "judge": "race",
+   "evidence": "Simple Machines Forum (Wikipedia Category:Free content management systems (article titles))"
+  },
+  {
+   "name": "vBulletin",
+   "aliases": [
+    "VBulletin"
+   ],
+   "judge": "leak",
+   "evidence": "VBulletin (Wikipedia Category:Internet forum software (article titles))"
+  },
+  {
+   "name": "XenForo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "XenForo (Wikipedia Category:Internet forum software (article titles))"
+  },
+  {
+   "name": "Vanilla Forums",
+   "aliases": [
+    "Vanilla"
+   ],
+   "judge": "race",
+   "evidence": "Vanilla Forums (Wikipedia Category:Free content management systems (article titles))"
+  },
+  {
+   "name": "FUDforum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FUDforum (Wikipedia Category:Free content management systems (article titles))"
+  },
+  {
+   "name": "Beehive Forum",
+   "aliases": [
+    "Beehive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Oracle Beehive (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Discuz!",
+   "aliases": [
+    "Discuz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Discuz! (Wikipedia Category:Internet forum software (article titles))"
+  },
+  {
+   "name": "Ikonboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ikonboard (Wikipedia Category:Internet forum software (article titles))"
+  },
+  {
+   "name": "Invision Community",
+   "aliases": [
+    "Invision Power Board"
+   ],
+   "judge": "race",
+   "evidence": "Invision Community (Wikipedia Category:Internet forum software (article titles))"
+  },
+  {
+   "name": "WooCommerce",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WooCommerce (Wikipedia Category:Free content management systems (article titles))"
+  },
+  {
+   "name": "OpenCart",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OpenCart (Wikipedia Category:Free e-commerce software (article titles))"
+  },
+  {
+   "name": "Shopware",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shopware (Wikipedia Category:Free e-commerce software (article titles))"
+  },
+  {
+   "name": "Spree Commerce",
+   "aliases": [
+    "Spree"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Spree Commerce (Wikipedia Category:Free e-commerce software (article titles))"
+  },
+  {
+   "name": "VirtueMart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VirtueMart (Wikipedia Category:Free content management systems (article titles))"
+  },
+  {
+   "name": "Jimdo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jimdo (Wikipedia Category:Free web hosting services (article titles))"
+  },
+  {
+   "name": "Weebly",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Weebly (Wikipedia Category:Web development software (article titles))"
+  },
+  {
+   "name": "Webflow",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Webflow (Wikipedia Category:Web development software (article titles))"
+  },
+  {
+   "name": "Moonfruit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moonfruit (Wikipedia Category:Web development software (article titles))"
+  },
+  {
+   "name": "Yola",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yola (webhost) (Wikipedia Category:Free web hosting services (article titles))"
+  },
+  {
+   "name": "Breezi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Breezi (Wikipedia Category:Free web hosting services (article titles))"
+  },
+  {
+   "name": "Google Sites",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Google Sites (Wikipedia Category:Free web hosting services (article titles))"
+  },
+  {
+   "name": "Google Page Creator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Page Creator (Wikipedia Category:Free web hosting services (article titles))"
+  },
+  {
+   "name": "SiteW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SiteW (Wikipedia Category:Web development software (article titles))"
+  },
+  {
+   "name": "TOWeb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TOWeb (Wikipedia Category:Web development software (article titles))"
+  },
+  {
+   "name": "PageCloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PageCloud (Wikipedia Category:Web development software (article titles))"
+  },
+  {
+   "name": "Webs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Webs (web hosting) (Wikipedia Category:Free web hosting services (article titles))"
+  },
+  {
+   "name": "EZGenerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EZGenerator (Wikipedia Category:Web development software (article titles))"
+  },
+  {
+   "name": "Adobe Muse",
+   "aliases": [
+    "Muse"
+   ],
+   "judge": "race",
+   "evidence": "Adobe Muse (Wikipedia Category:Web development software (article titles))"
+  },
+  {
+   "name": "NetObjects Fusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetObjects Fusion (Wikipedia Category:Web development software (article titles))"
+  },
+  {
+   "name": "Microweber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microweber (Wikipedia Category:Website management (article titles))"
+  },
+  {
+   "name": "TeamSite",
+   "aliases": [
+    "Interwoven TeamSite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TeamSite (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Microsoft Content Management Server",
+   "aliases": [
+    "MCMS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Content Management Server (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "OU Campus",
+   "aliases": [
+    "OmniUpdate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OU Campus (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Jadu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jadu (company) (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Censhare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Censhare (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Cloud CMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cloud CMS (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Telligent Community",
+   "aliases": [
+    "Telligent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Telligent Community (Wikipedia Category:Content management systems (article titles))"
+  },
+  {
+   "name": "Squarespace",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Shopify",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Joomla",
+  "Textpattern",
+  "Movable Type"
+ ],
+ "bitflip_candidates": [
+  "Greymatter",
+  "Blosxom",
+  "Radio UserLand"
+ ]
+}

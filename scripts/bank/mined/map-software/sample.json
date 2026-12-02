@@ -1,0 +1,112 @@
+[
+ {
+  "name": "ArcGIS",
+  "aliases": [
+   "Esri ArcGIS"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SAGA GIS",
+  "aliases": [
+   "SAGA"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "kepler.gl",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GPSBabel",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "react-map-gl",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "KartaView",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "rayshader",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RustGIS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MapLibre GL",
+  "aliases": [
+   "MapLibre GL Native"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Neshan",
+  "aliases": [
+   "Neshan (software)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Apache SIS",
+  "aliases": [
+   "Spatial Information System"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "3D World Atlas",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ArcExplorer",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "pg_featureserv",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Natural Earth",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "StreetComplete",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "EarthBrowser",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GeoServer",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Ushahidi",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ArcMap",
+  "aliases": [],
+  "tier": "Memory leak"
+ }
+]

@@ -1,0 +1,214 @@
+{
+ "tech-conference": [
+  {
+   "name": "Digital Game Xpo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named games trade show"
+  },
+  {
+   "name": "Game Developers Session",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; recurrence unclear"
+  },
+  {
+   "name": "Ludicious",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Game festival, tech link weak"
+  },
+  {
+   "name": "Nvision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Vendor event, maybe one-off"
+  },
+  {
+   "name": "SAScon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Digital marketing, computing-adjacent"
+  },
+  {
+   "name": "EComXpo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "E-commerce expo, weak computing"
+  },
+  {
+   "name": "Christian Game Developers Conference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named game developer conference"
+  },
+  {
+   "name": "GameSoundCon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named game audio conference"
+  },
+  {
+   "name": "Games, Learning & Society Conference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Games research, education-focused"
+  },
+  {
+   "name": "Maintainer Summit",
+   "aliases": [
+    "Maintainers Summit"
+   ],
+   "judge": "heisenbug",
+   "why": "Linux kernel developer gathering"
+  },
+  {
+   "name": "Open Source Summit",
+   "aliases": [],
+   "judge": "race",
+   "why": "Listed in scope sub-kinds"
+  },
+  {
+   "name": "Storage World Conference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named storage conference"
+  },
+  {
+   "name": "AofA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Algorithm analysis meeting series"
+  },
+  {
+   "name": "International Conference on Computational Intelligence Methods for Bioinformatics and Biostatistics",
+   "aliases": [
+    "CIBB"
+   ],
+   "judge": "heisenbug",
+   "why": "Recurring academic conference"
+  },
+  {
+   "name": "FuturePlay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game tech conference"
+  },
+  {
+   "name": "H2ptm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hypertext academic conference"
+  },
+  {
+   "name": "HackerNest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Event organizer more than event"
+  },
+  {
+   "name": "Kinnernet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Tech unconference series"
+  },
+  {
+   "name": "OMR Festival",
+   "aliases": [
+    "OMR"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Online marketing, weak computing"
+  },
+  {
+   "name": "PacINET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pacific Internet conference series"
+  },
+  {
+   "name": "Sweden Social Web Camp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Web unconference series"
+  },
+  {
+   "name": "VIEW Conference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Computer graphics conference"
+  },
+  {
+   "name": "VRTO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "VR/AR conference series"
+  },
+  {
+   "name": "Games Convention Asia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Games trade show"
+  },
+  {
+   "name": "Wireless Battle of the Mesh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Contest-like hacker event"
+  },
+  {
+   "name": "Linux Vacation / Eastern Europe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Linux conference series"
+  },
+  {
+   "name": "Startup Weekend",
+   "aliases": [
+    "Startup Weekend (organization)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Startup event brand, not computing"
+  },
+  {
+   "name": "Internet Identity Workshop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Recurring named identity conference"
+  },
+  {
+   "name": "WWDC",
+   "aliases": [
+    "Worldwide Developers Conference"
+   ],
+   "judge": "off-by-one",
+   "why": "Apple developer conference"
+  },
+  {
+   "name": "Hot Chips",
+   "aliases": [
+    "Hot Chips Symposium"
+   ],
+   "judge": "leak",
+   "why": "Chip symposium; in scope"
+  },
+  {
+   "name": "PyCon",
+   "aliases": [
+    "PyCon US"
+   ],
+   "judge": "npe",
+   "why": "Python conference; in scope"
+  }
+ ]
+}

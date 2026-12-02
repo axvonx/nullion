@@ -1,0 +1,294 @@
+[
+ {
+  "name": "LeoPay",
+  "a": {
+   "name": "LeoPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LeoPay (Wikipedia Category:Payments (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Pan-African Payment and Settlement System",
+  "a": {
+   "name": "Pan-African Payment and Settlement System",
+   "aliases": [
+    "PAPSS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pan-African Payment and Settlement System (Wikipedia Category:Payments (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PayBox",
+  "a": {
+   "name": "PayBox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PayBox (Wikipedia Category:Payments (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PayCash",
+  "a": {
+   "name": "PayCash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PayCash (Wikipedia Category:Payments (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Payonline",
+  "a": {
+   "name": "Payonline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Payonline (Wikipedia Category:Payments (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Dinarak",
+  "a": null,
+  "b": {
+   "name": "Dinarak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dinarak (Wikipedia Category:Payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Google Wallet",
+  "a": null,
+  "b": {
+   "name": "Google Wallet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Google Wallet (Wikipedia Category:Mobile payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Google Pay Send",
+  "a": null,
+  "b": {
+   "name": "Google Pay Send",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Pay Send (Wikipedia Category:Payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GrabPay",
+  "a": null,
+  "b": {
+   "name": "GrabPay",
+   "aliases": [
+    "GrabPay Wallet"
+   ],
+   "judge": "race",
+   "evidence": "GrabPay Wallet (Wikipedia Category:Payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Interac e-Transfer",
+  "a": null,
+  "b": {
+   "name": "Interac e-Transfer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Interac e-Transfer (Wikipedia Category:Payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Angadia",
+  "a": null,
+  "b": {
+   "name": "Angadia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Angadia (Wikipedia Category:Payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TRANZ 330",
+  "a": null,
+  "b": {
+   "name": "TRANZ 330",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TRANZ 330 (Wikipedia Category:Payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Unified Settlement Information Space",
+  "a": null,
+  "b": {
+   "name": "Unified Settlement Information Space",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unified Settlement Information Space (Wikipedia Category:Payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Visa Buxx",
+  "a": null,
+  "b": {
+   "name": "Visa Buxx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visa Buxx (Wikipedia Category:Payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "1Link",
+  "a": null,
+  "b": {
+   "name": "1Link",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "1Link (Wikipedia Category:Payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "National Automated Clearing House",
+  "a": null,
+  "b": {
+   "name": "National Automated Clearing House",
+   "aliases": [
+    "ACH"
+   ],
+   "judge": "npe",
+   "evidence": "National Automated Clearing House (Wikipedia Category:Payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Open Payment Initiative",
+  "a": null,
+  "b": {
+   "name": "Open Payment Initiative",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Open Payment Initiative (Wikipedia Category:Payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "BHIM",
+  "a": null,
+  "b": {
+   "name": "BHIM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BHIM (Wikipedia Category:Mobile payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Maya",
+  "a": null,
+  "b": {
+   "name": "Maya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Maya (financial services) (Wikipedia Category:Mobile payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SBPay",
+  "a": null,
+  "b": {
+   "name": "SBPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SBPay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Zong",
+  "a": null,
+  "b": {
+   "name": "Zong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zong (payments provider) (Wikipedia Category:Mobile payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Hubtel",
+  "a": null,
+  "b": {
+   "name": "Hubtel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hubtel (Wikipedia Category:Mobile payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Kuapay",
+  "a": null,
+  "b": {
+   "name": "Kuapay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kuapay (Wikipedia Category:Mobile payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "BharatPe",
+  "a": null,
+  "b": {
+   "name": "BharatPe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BharatPe (Wikipedia Category:Mobile payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Lemon Wallet",
+  "a": null,
+  "b": {
+   "name": "Lemon Wallet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lemon Wallet (Wikipedia Category:Payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Smscoin",
+  "a": null,
+  "b": {
+   "name": "Smscoin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smscoin (Wikipedia Category:Mobile payments (article titles))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

@@ -1,0 +1,115 @@
+{
+ "process-vm": [
+  {
+   "name": "Unladen Swallow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google's LLVM JIT CPython fork"
+  },
+  {
+   "name": "Zend Engine",
+   "aliases": [],
+   "judge": "leak",
+   "why": "PHP bytecode VM"
+  },
+  {
+   "name": "ocamlrun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "OCaml bytecode interpreter (ZINC)"
+  },
+  {
+   "name": "Wren",
+   "aliases": [],
+   "judge": "race",
+   "why": "Small embeddable bytecode VM"
+  },
+  {
+   "name": "Squirrel",
+   "aliases": [],
+   "judge": "race",
+   "why": "Embedded scripting bytecode VM"
+  },
+  {
+   "name": "SCUMM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "LucasArts adventure game VM"
+  },
+  {
+   "name": "Move VM",
+   "aliases": [],
+   "judge": "race",
+   "why": "Smart-contract bytecode VM"
+  },
+  {
+   "name": "Dis",
+   "aliases": [
+    "Dis virtual machine"
+   ],
+   "judge": "heisenbug",
+   "why": "Inferno OS bytecode VM"
+  },
+  {
+   "name": "classic BPF",
+   "aliases": [
+    "cBPF"
+   ],
+   "judge": "race",
+   "why": "Packet-filter bytecode VM"
+  },
+  {
+   "name": "Tcl",
+   "aliases": [
+    "tcl interpreter"
+   ],
+   "judge": "race",
+   "why": "Tcl bytecode engine, scope-listed"
+  },
+  {
+   "name": "GNU Guile",
+   "aliases": [
+    "Guile"
+   ],
+   "judge": "race",
+   "why": "Guile VM, scope-listed"
+  },
+  {
+   "name": "Mono",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Open-source CLR implementation"
+  },
+  {
+   "name": "SWEET16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Woz's bytecode pseudo-machine, Apple II"
+  },
+  {
+   "name": "Da Vinci Machine",
+   "aliases": [
+    "Multi Language Virtual Machine"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "JVM extension project, not VM"
+  },
+  {
+   "name": "Jinitiator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Oracle Java plugin runtime"
+  },
+  {
+   "name": "AML interpreter",
+   "aliases": [
+    "ACPI Machine Language interpreter"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ACPI bytecode interpreter, generic name"
+  }
+ ]
+}

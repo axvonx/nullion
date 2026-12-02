@@ -1,0 +1,1300 @@
+{
+ "music-software": [
+  {
+   "name": "Bitwig Studio",
+   "aliases": [
+    "bitwig-studio",
+    "Bitwig"
+   ],
+   "judge": "leak",
+   "evidence": "bitwig-studio (NixOS/nixpkgs/pkgs/applications/audio (dir names))"
+  },
+  {
+   "name": "Pianoteq",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pianoteq (NixOS/nixpkgs/pkgs/applications/audio (dir names))"
+  },
+  {
+   "name": "DarkWave Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DarkWave Studio (Repology npackd_stable category Music (package names))"
+  },
+  {
+   "name": "Audacity",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Audacity (Repology npackd_stable category Music (package names))"
+  },
+  {
+   "name": "Cakewalk",
+   "aliases": [
+    "Cakewalk Sonar",
+    "Cakewalk by BandLab",
+    "Sonar"
+   ],
+   "judge": "leak",
+   "evidence": "Cakewalk (Repology npackd_stable category Music (package names))"
+  },
+  {
+   "name": "LMMS",
+   "aliases": [
+    "Linux MultiMedia Studio"
+   ],
+   "judge": "leak",
+   "evidence": "Linux MultiMedia Studio (Repology npackd_stable category Music (package names))"
+  },
+  {
+   "name": "MuseScore",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "MuseScore (Repology npackd_stable category Music (package names))"
+  },
+  {
+   "name": "OpenMPT",
+   "aliases": [
+    "Open ModPlug Tracker",
+    "ModPlug Tracker"
+   ],
+   "judge": "race",
+   "evidence": "OpenMPT (Repology npackd_stable category Music (package names))"
+  },
+  {
+   "name": "TuxGuitar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TuxGuitar (Repology npackd_stable category Music (package names))"
+  },
+  {
+   "name": "Euterpea",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Euterpea (Repology hackage category Sound, Music (package names))"
+  },
+  {
+   "name": "YampaSynth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "YampaSynth (Repology hackage category Sound, Music (package names))"
+  },
+  {
+   "name": "Haskore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "haskore (Repology hackage category Sound, Music (package names))"
+  },
+  {
+   "name": "csound-expression",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "csound-expression (Repology hackage category Music, Sound (package names))"
+  },
+  {
+   "name": "Conductive",
+   "aliases": [
+    "conductive-base"
+   ],
+   "judge": "heisenbug",
+   "evidence": "conductive-base (Repology hackage category Sound, Music (package names))"
+  },
+  {
+   "name": "FastTracker 2",
+   "aliases": [
+    "FastTracker II",
+    "FT2"
+   ],
+   "judge": "race",
+   "evidence": "FastTracker 2 (Wikipedia Category:Audio trackers (article titles))"
+  },
+  {
+   "name": "Impulse Tracker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Impulse Tracker (Wikipedia Category:Audio trackers (article titles))"
+  },
+  {
+   "name": "Jeskola Buzz",
+   "aliases": [
+    "Buzz"
+   ],
+   "judge": "race",
+   "evidence": "Jeskola Buzz (Wikipedia Category:Audio trackers (article titles))"
+  },
+  {
+   "name": "Buzztrax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Buzztrax (Wikipedia Category:Audio trackers (article titles))"
+  },
+  {
+   "name": "MilkyTracker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MilkyTracker (Wikipedia Category:Audio trackers (article titles))"
+  },
+  {
+   "name": "NoiseTracker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NoiseTracker (Wikipedia Category:Audio trackers (article titles))"
+  },
+  {
+   "name": "OctaMED",
+   "aliases": [
+    "MED"
+   ],
+   "judge": "race",
+   "evidence": "OctaMED (Wikipedia Category:Audio trackers (article titles))"
+  },
+  {
+   "name": "ProTracker",
+   "aliases": [
+    "Protracker"
+   ],
+   "judge": "race",
+   "evidence": "Protracker (Wikipedia Category:Audio trackers (article titles))"
+  },
+  {
+   "name": "Renoise",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Renoise (Wikipedia Category:Audio trackers (article titles))"
+  },
+  {
+   "name": "Scream Tracker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Scream Tracker (Wikipedia Category:Audio trackers (article titles))"
+  },
+  {
+   "name": "SoundTracker",
+   "aliases": [
+    "SoundTracker (Unix)"
+   ],
+   "judge": "race",
+   "evidence": "SoundTracker (Unix) (Wikipedia Category:Audio trackers (article titles))"
+  },
+  {
+   "name": "SunVox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SunVox (Wikipedia Category:Audio trackers (article titles))"
+  },
+  {
+   "name": "Ultimate Soundtracker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ultimate Soundtracker (Wikipedia Category:Audio trackers (article titles))"
+  },
+  {
+   "name": "Ableton Live",
+   "aliases": [
+    "Ableton"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ableton Live (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Acid Pro",
+   "aliases": [
+    "ACID"
+   ],
+   "judge": "race",
+   "evidence": "Acid Pro (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Adobe Audition",
+   "aliases": [
+    "Audition",
+    "Cool Edit Pro"
+   ],
+   "judge": "npe",
+   "evidence": "Adobe Audition (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Anvil Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anvil Studio (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Ardour",
+   "aliases": [
+    "Ardour (software)"
+   ],
+   "judge": "leak",
+   "evidence": "Ardour (software) (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Audiotool",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Audiotool (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "BandLab",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BandLab (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Cubase",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cubase (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Digital Performer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Digital Performer (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Ensoniq Paris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ensoniq Paris (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "FL Studio",
+   "aliases": [
+    "FL Studio Mobile",
+    "Fruity Loops"
+   ],
+   "judge": "off-by-one",
+   "evidence": "FL Studio (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Fugue Machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fugue Machine (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Harrison Mixbus",
+   "aliases": [
+    "Mixbus"
+   ],
+   "judge": "race",
+   "evidence": "Harrison Mixbus (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "HighC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HighC (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "KRISTAL Audio Engine",
+   "aliases": [
+    "KRISTAL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KRISTAL Audio Engine (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Logic Pro",
+   "aliases": [
+    "Logic Studio",
+    "Logic"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Logic Pro (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Magix Music Maker",
+   "aliases": [
+    "Music Maker"
+   ],
+   "judge": "race",
+   "evidence": "Magix Music Maker (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Making Waves",
+   "aliases": [
+    "Making Waves (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Making Waves (software) (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Mixcraft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mixcraft (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "MuLab",
+   "aliases": [
+    "MuLab (MuTools)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MuLab (MuTools) (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "MultitrackStudio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MultitrackStudio (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "MusE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MuseScore (Repology npackd_stable category Music (package names))"
+  },
+  {
+   "name": "n-Track Studio",
+   "aliases": [
+    "N-Track Studio"
+   ],
+   "judge": "race",
+   "evidence": "N-Track Studio (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Pro Tools",
+   "aliases": [
+    "ProTools"
+   ],
+   "judge": "npe",
+   "evidence": "Pro Tools (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Qtractor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Qtractor (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Reaper",
+   "aliases": [
+    "REAPER"
+   ],
+   "judge": "npe",
+   "evidence": "REAPER (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Reason",
+   "aliases": [
+    "Reason (software)",
+    "Reason Studios"
+   ],
+   "judge": "npe",
+   "evidence": "Reason (software) (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Rosegarden",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rosegarden (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "SAWStudio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SAWStudio (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Samplitude",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Samplitude (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Sound Forge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sound Forge (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "SoundDroid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SoundDroid (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Soundtrap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Soundtrap (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Nuendo",
+   "aliases": [
+    "Steinberg Nuendo"
+   ],
+   "judge": "race",
+   "evidence": "Steinberg Nuendo (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Tracktion Waveform",
+   "aliases": [
+    "Waveform",
+    "Tracktion"
+   ],
+   "judge": "race",
+   "evidence": "Tracktion Waveform (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "WaveLab",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WaveLab (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Zynewave Podium",
+   "aliases": [
+    "Podium"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zynewave Podium (Wikipedia Category:Digital audio workstation software (article titles))"
+  },
+  {
+   "name": "Aegis Sonix",
+   "aliases": [
+    "Sonix"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Aegis Sonix (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Capella",
+   "aliases": [
+    "Capella (notation program)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Capella (notation program) (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Common Music Notation",
+   "aliases": [
+    "CMN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Common Music Notation (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "ConcertWare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConcertWare (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Deluxe Music Construction Set",
+   "aliases": [
+    "DMCS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Deluxe Music Construction Set (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Denemo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Denemo (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Dorico",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dorico (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Encore",
+   "aliases": [
+    "Encore (software)"
+   ],
+   "judge": "race",
+   "evidence": "Encore (software) (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Finale",
+   "aliases": [
+    "Finale (scorewriter)"
+   ],
+   "judge": "npe",
+   "evidence": "Finale (scorewriter) (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Forte",
+   "aliases": [
+    "Forte (notation program)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Forte (notation program) (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Gregorio",
+   "aliases": [
+    "Gregorio (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gregorio (software) (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Guitar Pro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Guitar Pro (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Hyperscore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hyperscore (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Igor Engraver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Igor Engraver (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Impro-Visor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Impro-Visor (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "LilyPond",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LilyPond (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Master Tracks Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Master Tracks Pro (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Mosaic",
+   "aliases": [
+    "Mosaic notation program"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mosaic notation program (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Mozart",
+   "aliases": [
+    "Mozart (scorewriter)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mozart (scorewriter) (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Mus2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mus2 (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "MusEdit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MusEdit (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "MusiCAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MusiCAD (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "MusiXTeX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MusiXTeX (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Music Construction Set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deluxe Music Construction Set (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Music Write",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Music Write (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "MusicEase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MusicEase (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "MusicPrinter Plus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MusicPrinter Plus (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Notation Composer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Notation Composer (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "NoteEdit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NoteEdit (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "NoteWorthy Composer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NoteWorthy Composer (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Noteflight",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noteflight (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Notion",
+   "aliases": [
+    "Notion (music software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Notion (music software) (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Overture",
+   "aliases": [
+    "Overture (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Overture (software) (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Philip's Music Writer",
+   "aliases": [
+    "PMW"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Philip's Music Writer (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "SCORE",
+   "aliases": [
+    "SCORE (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MuseScore (Repology npackd_stable category Music (package names))"
+  },
+  {
+   "name": "ScoreCloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ScoreCloud (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Sibelius",
+   "aliases": [
+    "Sibelius (scorewriter)"
+   ],
+   "judge": "npe",
+   "evidence": "Sibelius (scorewriter) (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "SmartScore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SmartScore (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "StaffPad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StaffPad (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "The Note Processor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Note Processor (software) (Wikipedia Category:Scorewriters (article titles))"
+  },
+  {
+   "name": "Akoustik Piano",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Akoustik Piano (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Alter/Ego",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alter/Ego (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Animoog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Animoog (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "AudioMulch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AudioMulch (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "B4 Organ II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "B4 Organ II (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Cantor",
+   "aliases": [
+    "Cantor (music software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cantor (music software) (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "CeVIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CeVIO (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Chipspeech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chipspeech (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "ChucK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ChucK (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Common Lisp Music",
+   "aliases": [
+    "CLM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Common Lisp Music (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Csound",
+   "aliases": [
+    "hCsound"
+   ],
+   "judge": "leak",
+   "evidence": "hCsound (Repology hackage category Sound, Music (package names))"
+  },
+  {
+   "name": "DIN Is Noise",
+   "aliases": [
+    "DIN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DIN Is Noise (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "DrumCore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DrumCore (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Extempore",
+   "aliases": [
+    "Extempore (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Extempore (software) (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Faust",
+   "aliases": [
+    "FAUST (programming language)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FAUST (programming language) (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "FluidSynth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FluidSynth (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "HALion",
+   "aliases": [
+    "Halion"
+   ],
+   "judge": "race",
+   "evidence": "HALion (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Harmony Compiler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Harmony Compiler (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Harmor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Harmor (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Hauptwerk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hauptwerk (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Hierarchical Music Specification Language",
+   "aliases": [
+    "HMSL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hierarchical Music Specification Language (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Hydrogen",
+   "aliases": [
+    "Hydrogen (software)"
+   ],
+   "judge": "leak",
+   "evidence": "Hydrogen (software) (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Impromptu",
+   "aliases": [
+    "Impromptu (programming environment)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Impromptu (programming environment) (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Integra Live",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Integra Live (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "JFugue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JFugue (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "jMusic",
+   "aliases": [
+    "JMusic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "JMusic (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "JSyn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JSyn (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Jamstix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jamstix (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Keykit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Keykit (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Kontakt",
+   "aliases": [
+    "Kontakt (software)"
+   ],
+   "judge": "race",
+   "evidence": "Kontakt (software) (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Kyma",
+   "aliases": [
+    "Kyma (sound design language)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kyma (sound design language) (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "LaLaVoice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LaLaVoice (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "LinuxSampler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LinuxSampler (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Liquid Rhythm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liquid Rhythm (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Songsmith",
+   "aliases": [
+    "Microsoft Research Songsmith"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Research Songsmith (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Moog Model 15",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moog Model 15 (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Music Macro Language",
+   "aliases": [
+    "MML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Music Macro Language (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Massive",
+   "aliases": [
+    "NI Massive"
+   ],
+   "judge": "race",
+   "evidence": "NI Massive (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "NotePerformer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NotePerformer (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Nyquist",
+   "aliases": [
+    "Nyquist (programming language)"
+   ],
+   "judge": "race",
+   "evidence": "Nyquist (programming language) (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "OpenMusic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "open-music-kontrollers (NixOS/nixpkgs/pkgs/applications/audio (dir names))"
+  },
+  {
+   "name": "Orchidée",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orchidée (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Pure Data",
+   "aliases": [
+    "Pd"
+   ],
+   "judge": "race",
+   "evidence": "Pure Data (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "ReBirth RB-338",
+   "aliases": [
+    "ReBirth"
+   ],
+   "judge": "race",
+   "evidence": "ReBirth RB-338 (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Reaktor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reaktor (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Real-time Cmix",
+   "aliases": [
+    "RTcmix"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Real-time Cmix (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Sinsy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sinsy (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Sonic Pi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sonic Pi (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Spire",
+   "aliases": [
+    "Spire (synthesizer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Spire (synthesizer) (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Structured Audio Orchestra Language",
+   "aliases": [
+    "SAOL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Structured Audio Orchestra Language (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Symphonic Choirs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Symphonic Choirs (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Synth1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Synth1 (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "SynthEdit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SynthEdit (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "SynthMaster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SynthMaster (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Synthesis Toolkit",
+   "aliases": [
+    "STK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Synthesis Toolkit (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Sytrus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sytrus (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "VCV Rack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VCV Rack (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Vocaloid",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Vocaloid (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "ZynAddSubFX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ZynAddSubFX (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "Max",
+   "aliases": [
+    "Max (programming language)",
+    "Max/MSP"
+   ],
+   "judge": "race",
+   "evidence": "Max (programming language) (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "MUSIC-N",
+   "aliases": [
+    "MUSIC V"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MUSIC-N (Wikipedia Category:Software synthesizers (article titles))"
+  },
+  {
+   "name": "SuperCollider",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "haskore-supercollider (Repology hackage category Sound, Music (package names))"
+  },
+  {
+   "name": "Fairlight CMI",
+   "aliases": [
+    "Fairlight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fairlight CMI (Wikipedia Category:Music sequencers (article titles))"
+  },
+  {
+   "name": "Synclavier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Synclavier (Wikipedia Category:Music sequencers (article titles))"
+  },
+  {
+   "name": "BEAST",
+   "aliases": [
+    "BEAST (music composition)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BEAST (music composition) (Wikipedia Category:Free music software (article titles))"
+  },
+  {
+   "name": "BespokeSynth",
+   "aliases": [
+    "Bespoke Synth"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BespokeSynth (Wikipedia Category:Free music software (article titles))"
+  },
+  {
+   "name": "Ecasound",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ecasound (Wikipedia Category:Free music software (article titles))"
+  },
+  {
+   "name": "GrandOrgue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GrandOrgue (Wikipedia Category:Free music software (article titles))"
+  },
+  {
+   "name": "Mixxx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mixxx (Wikipedia Category:Free music software (article titles))"
+  },
+  {
+   "name": "Seq24",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Seq24 (Wikipedia Category:Free music software (article titles))"
+  },
+  {
+   "name": "Ninjam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ninjam (Wikipedia Category:Electronic music software (article titles))"
+  },
+  {
+   "name": "Band-in-a-Box",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Band-in-a-Box (Wikipedia Category:Electronic music software (article titles))"
+  },
+  {
+   "name": "Composers Desktop Project",
+   "aliases": [
+    "CDP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Composers Desktop Project (Wikipedia Category:Electronic music software (article titles))"
+  },
+  {
+   "name": "Deckadance",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deckadance (Wikipedia Category:Electronic music software (article titles))"
+  },
+  {
+   "name": "djay",
+   "aliases": [
+    "Djay (software)"
+   ],
+   "judge": "race",
+   "evidence": "Djay (software) (Wikipedia Category:Electronic music software (article titles))"
+  },
+  {
+   "name": "eJay",
+   "aliases": [
+    "EJay"
+   ],
+   "judge": "race",
+   "evidence": "EJay (Wikipedia Category:Electronic music software (article titles))"
+  },
+  {
+   "name": "Music 2000",
+   "aliases": [
+    "Music 3000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Music 2000 (Wikipedia Category:Electronic music software (article titles))"
+  },
+  {
+   "name": "MTV Music Generator",
+   "aliases": [
+    "MTV Music Generator 2",
+    "MTV Music Generator 3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MTV Music Generator 2 (Wikipedia Category:Electronic music software (article titles))"
+  },
+  {
+   "name": "ReCycle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ReCycle (Wikipedia Category:Electronic music software (article titles))"
+  },
+  {
+   "name": "Traktor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Traktor (Wikipedia Category:Electronic music software (article titles))"
+  },
+  {
+   "name": "VirtualDJ",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VirtualDJ (Wikipedia Category:Electronic music software (article titles))"
+  },
+  {
+   "name": "SynthFont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SynthFont (Wikipedia Category:Electronic music software (article titles))"
+  },
+  {
+   "name": "Scratch Live",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scratch Live (Wikipedia Category:Electronic music software (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "SuperCollider",
+  "Csound",
+  "Fairlight CMI"
+ ],
+ "bitflip_candidates": [
+  "Euterpea",
+  "SoundDroid",
+  "Hierarchical Music Specification Language"
+ ]
+}

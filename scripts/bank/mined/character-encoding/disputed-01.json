@@ -1,0 +1,547 @@
+[
+ {
+  "name": "IBM 1157",
+  "a": null,
+  "b": {
+   "name": "IBM 1157",
+   "aliases": [
+    "ibm1157",
+    "ibm-1157_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1157 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1158",
+  "a": null,
+  "b": {
+   "name": "IBM 1158",
+   "aliases": [
+    "ibm1158",
+    "ibm-1158_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1158 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1160",
+  "a": null,
+  "b": {
+   "name": "IBM 1160",
+   "aliases": [
+    "IBM1160",
+    "ibm1160",
+    "ibm-1160_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM1160 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1161",
+  "a": null,
+  "b": {
+   "name": "IBM 1161",
+   "aliases": [
+    "IBM1161",
+    "ibm1161"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM1161 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1162",
+  "a": null,
+  "b": {
+   "name": "IBM 1162",
+   "aliases": [
+    "ibm1162",
+    "ibm-1162_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1162 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1163",
+  "a": null,
+  "b": {
+   "name": "IBM 1163",
+   "aliases": [
+    "IBM1163",
+    "ibm1163"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM1163 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1164",
+  "a": null,
+  "b": {
+   "name": "IBM 1164",
+   "aliases": [
+    "IBM1164",
+    "ibm1164",
+    "ibm-1164_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM1164 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1166",
+  "a": null,
+  "b": {
+   "name": "IBM 1166",
+   "aliases": [
+    "IBM1166",
+    "ibm1166"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1166 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1167",
+  "a": null,
+  "b": {
+   "name": "IBM 1167",
+   "aliases": [
+    "ibm1167"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1167 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 12712",
+  "a": null,
+  "b": {
+   "name": "IBM 12712",
+   "aliases": [
+    "ibm12712",
+    "ibm-12712_P100-1998"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm12712 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 16804",
+  "a": null,
+  "b": {
+   "name": "IBM 16804",
+   "aliases": [
+    "ibm16804",
+    "ibm-16804_X110-1999"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm16804 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 4517",
+  "a": null,
+  "b": {
+   "name": "IBM 4517",
+   "aliases": [
+    "ibm4517",
+    "ibm-4517_P100-2005"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm4517 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 4899",
+  "a": null,
+  "b": {
+   "name": "IBM 4899",
+   "aliases": [
+    "ibm4899",
+    "ibm-4899_P100-1998"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm4899 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 4909",
+  "a": null,
+  "b": {
+   "name": "IBM 4909",
+   "aliases": [
+    "ibm4909",
+    "ibm-4909_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm4909 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 4971",
+  "a": null,
+  "b": {
+   "name": "IBM 4971",
+   "aliases": [
+    "ibm4971",
+    "ibm-4971_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm4971 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 9030",
+  "a": null,
+  "b": {
+   "name": "IBM 9030",
+   "aliases": [
+    "ibm9030"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm9030 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 9066",
+  "a": null,
+  "b": {
+   "name": "IBM 9066",
+   "aliases": [
+    "ibm9066"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm9066 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 942",
+  "a": null,
+  "b": {
+   "name": "IBM 942",
+   "aliases": [
+    "IBM942",
+    "ibm-942_P12A-1999"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM942 (openjdk/jdk/make/data/charsetmapping (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1364",
+  "a": null,
+  "b": {
+   "name": "IBM 1364",
+   "aliases": [
+    "IBM1364",
+    "ibm1364",
+    "ibm-1364_P110-2007"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1364 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1371",
+  "a": null,
+  "b": {
+   "name": "IBM 1371",
+   "aliases": [
+    "ibm1371",
+    "ibm-1371_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1371 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1388",
+  "a": null,
+  "b": {
+   "name": "IBM 1388",
+   "aliases": [
+    "ibm1388",
+    "ibm-1388_P100-2024"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1388 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1390",
+  "a": null,
+  "b": {
+   "name": "IBM 1390",
+   "aliases": [
+    "ibm1390",
+    "ibm-1390_P110-2003"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1390 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1399",
+  "a": null,
+  "b": {
+   "name": "IBM 1399",
+   "aliases": [
+    "ibm1399",
+    "ibm-1399_P110-2003"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm1399 (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1381",
+  "a": null,
+  "b": {
+   "name": "IBM 1381",
+   "aliases": [
+    "IBM1381"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM1381 (openjdk/jdk/make/data/charsetmapping (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1383",
+  "a": null,
+  "b": {
+   "name": "IBM 1383",
+   "aliases": [
+    "IBM1383",
+    "ibm-1383_P110-1999"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM1383 (openjdk/jdk/make/data/charsetmapping (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 948",
+  "a": null,
+  "b": {
+   "name": "IBM 948",
+   "aliases": [
+    "IBM948"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM948 (openjdk/jdk/make/data/charsetmapping (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 964",
+  "a": null,
+  "b": {
+   "name": "IBM 964",
+   "aliases": [
+    "ibm-964_P110-1999"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm-964_P110-1999 (unicode-org/icu/icu4c/source/data/mappings (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 970",
+  "a": null,
+  "b": {
+   "name": "IBM 970",
+   "aliases": [
+    "IBM970",
+    "ibm-970_P110_P110-2006_U2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM970 (openjdk/jdk/make/data/charsetmapping (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 33722",
+  "a": null,
+  "b": {
+   "name": "IBM 33722",
+   "aliases": [
+    "ibm-33722_P120-1999"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm-33722_P120-1999 (unicode-org/icu/icu4c/source/data/mappings (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 300",
+  "a": null,
+  "b": {
+   "name": "IBM 300",
+   "aliases": [
+    "IBM300"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM300 (openjdk/jdk/make/data/charsetmapping (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EBCDIC-AT-DE",
+  "a": null,
+  "b": {
+   "name": "EBCDIC-AT-DE",
+   "aliases": [
+    "ebcdic-at-de"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-at-de (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EBCDIC-DK-NO",
+  "a": null,
+  "b": {
+   "name": "EBCDIC-DK-NO",
+   "aliases": [
+    "ebcdic-dk-no"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-dk-no (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EBCDIC-ES",
+  "a": null,
+  "b": {
+   "name": "EBCDIC-ES",
+   "aliases": [
+    "ebcdic-es"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-es (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EBCDIC-FI-SE",
+  "a": null,
+  "b": {
+   "name": "EBCDIC-FI-SE",
+   "aliases": [
+    "ebcdic-fi-se"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-fi-se (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EBCDIC-FR",
+  "a": null,
+  "b": {
+   "name": "EBCDIC-FR",
+   "aliases": [
+    "ebcdic-fr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-fr (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EBCDIC-IT",
+  "a": null,
+  "b": {
+   "name": "EBCDIC-IT",
+   "aliases": [
+    "ebcdic-it"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-it (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EBCDIC-UK",
+  "a": null,
+  "b": {
+   "name": "EBCDIC-UK",
+   "aliases": [
+    "ebcdic-uk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ebcdic-uk (bminor/glibc/iconvdata (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Code page 936 (IBM)",
+  "a": {
+   "name": "Code page 936 (IBM)",
+   "aliases": [
+    "IBM CP936"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Code page 936 (IBM) (Wikipedia Category:Chinese character encodings (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Code page 950",
+  "a": {
+   "name": "Code page 950",
+   "aliases": [
+    "CP950"
+   ],
+   "judge": "race",
+   "evidence": "Code page 950 (Wikipedia Category:Chinese character encodings (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ISO/IEC 8859",
+  "a": {
+   "name": "ISO/IEC 8859",
+   "aliases": [
+    "ISO 8859"
+   ],
+   "judge": "npe",
+   "evidence": "ISO/IEC 8859 (Wikipedia Category:Character encoding (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "name": "Oculus Rift",
+  "aliases": [
+   "Rift",
+   "Oculus Rift CV1",
+   "Rift CV1"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "HTC Vive",
+  "aliases": [
+   "Vive",
+   "HTC Vive Pro 2",
+   "Vive Pro 2"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Valve Index",
+  "aliases": [
+   "Index",
+   "Steam Index",
+   "Valve Index VR"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Meta Quest",
+  "aliases": [
+   "Quest",
+   "Oculus Quest",
+   "Quest 1"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Oculus Go",
+  "aliases": [
+   "Go",
+   "Oculus Go headset"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PlayStation VR",
+  "aliases": [
+   "PSVR",
+   "PS VR",
+   "Project Morpheus",
+   "PlayStation VR1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Apple Vision Pro",
+  "aliases": [
+   "Vision Pro",
+   "AVP",
+   "Apple Vision"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HoloLens",
+  "aliases": [
+   "Microsoft HoloLens",
+   "HoloLens 1",
+   "HoloLens Development Edition"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Magic Leap 1",
+  "aliases": [
+   "Magic Leap One",
+   "Magic Leap",
+   "ML1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Glass",
+  "aliases": [
+   "Glass",
+   "Project Glass",
+   "Google Glass Explorer Edition",
+   "Glass Enterprise Edition"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Cardboard",
+  "aliases": [
+   "Cardboard",
+   "Google VR Cardboard"
+  ],
+  "tier": "off-by-one"
+ }
+]

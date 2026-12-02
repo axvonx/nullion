@@ -1,0 +1,13 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py cms /Users/axvon/nullion/scripts/bank/mined/cms/final.json /Users/axvon/nullion/scripts/bank/mined/cms/agreed /Users/axvon/nullion/scripts/bank/mined/cms/resolved  [0s, exit 0]
+cms: 151 new candidates -> /Users/axvon/nullion/scripts/bank/mined/cms/final.json; 0 aliases added to bank/languages-tools/cms.md
+
+--- haiku call, 1s, exit 0, prompt 412 chars, stdout 18 chars
+{"0": "different"}
+stderr: usage: 1436 in, 10 out
+--- haiku call, 9s, exit 0, prompt 9773 chars, stdout 1215 chars
+{"bitflip":{"name":"Blosxom","why":"Rael Dornfest's tiny single-file Perl blog engine kept posts as plain text files with no database, and almost nobody would type it, though it is real and well documented."},"womm":[],"womm_none":"No candidate passes all three tests: Joomla, Movable Type, Ghost and Grav are sincere answers any tech-literate player knows, Textpattern is only a mid-depth favourite with no in-joke reputation, and the rest are simply obscure.","contenders":{"bitflip":[{"name":"Greymatter","why":"Noah Grey's 2000 blog engine powered early weblogs and is real and verifiable, but old-web bloggers might still recall it."},{"name":"ArsDigita Community System","why":"The dot-com-era open-source toolkit written in Tcl for AOLserver is genuinely exotic, but it is less clearly a CMS than the others."},{"name":"Radio UserLand","why":"Dave Winer's early desktop-based blogging tool is a real historical oddity few would type, though it is slightly more remembered among blogging historians."}],"womm":[{"name":"PHP-Nuke","kind":"joke","why":"Old-web veterans bring it up for its infamous string of security holes, but many tech-literate players would type it sincerely, so it only nearly passes."}]}}
+stderr: usage: 5593 in, 1006 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/cms/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+cms: filled 151 answers
+then: npm run bank:index && npm test
+

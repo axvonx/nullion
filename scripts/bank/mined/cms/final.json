@@ -1,0 +1,882 @@
+{
+ "cms": [
+  {
+   "name": "Alchemy CMS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ametys CMS",
+   "aliases": [
+    "Ametys"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apache Roller",
+   "aliases": [
+    "Roller"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ArsDigita Community System",
+   "aliases": [
+    "ACS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "b2evolution",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BEdita",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Backdrop CMS",
+   "aliases": [
+    "Backdrop"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Big Medium",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blogger",
+   "aliases": [
+    "Blogspot"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Blosxom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Bolt",
+   "aliases": [
+    "Bolt CMS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bricolage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C1 CMS",
+   "aliases": [
+    "Composite C1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMS Made Simple",
+   "aliases": [
+    "CMSMS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CMSimple",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Composr CMS",
+   "aliases": [
+    "Composr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Concrete CMS",
+   "aliases": [
+    "concrete5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ContentBox Modular CMS",
+   "aliases": [
+    "ContentBox"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Contentful",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Django CMS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DNN",
+   "aliases": [
+    "DotNetNuke"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "dotCMS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dotclear",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Drupal",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Dreamwidth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eZ Publish",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Enonic XP",
+   "aliases": [
+    "Enonic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Episerver",
+   "aliases": [
+    "Optimizely CMS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ExpressionEngine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Geeklog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GetSimple CMS",
+   "aliases": [
+    "GetSimple"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ghost",
+   "aliases": [
+    "Ghost CMS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Grav",
+   "aliases": [
+    "Grav CMS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Greymatter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ImpressCMS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ImpressPages",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ibexa DXP",
+   "aliases": [
+    "Ibexa",
+    "eZ Platform"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jamroom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Joomla",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Kentico",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Known",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LifeType",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Liferay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LiveJournal",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MODX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Magento",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Magnolia",
+   "aliases": [
+    "Magnolia CMS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mambo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mediasurface",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Medium",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Midgard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MojoPortal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Movable Type",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Newscoop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nucleus CMS",
+   "aliases": [
+    "Nucleus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Novius OS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "October CMS",
+   "aliases": [
+    "October"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Omeka",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenCms",
+   "aliases": [
+    "Alkacon OpenCms"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orchard Project",
+   "aliases": [
+    "Orchard CMS",
+    "Orchard"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "osCommerce",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Overblog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PHP-Fusion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PHP-Nuke",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Phire CMS",
+   "aliases": [
+    "Phire"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pimcore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pixie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pressbooks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PrestaShop",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ProcessWire",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Radio UserLand",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPIP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Serendipity",
+   "aliases": [
+    "s9y"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Silex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silverstripe CMS",
+   "aliases": [
+    "SilverStripe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sitecore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Slash",
+   "aliases": [
+    "Slashcode"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StoryServer",
+   "aliases": [
+    "Vignette StoryServer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Subtext",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Textpattern",
+   "aliases": [
+    "Txp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tistory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TYPO3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Typepad",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UCoz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Umbraco",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wagtail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WebGUI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WebMaker CMS",
+   "aliases": [
+    "WebMaker"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Webnode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wix",
+   "aliases": [
+    "Wix.com"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "WordPress",
+   "aliases": [
+    "WordPress.com"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "XOOPS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zen Cart",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zesty.io",
+   "aliases": [
+    "Zesty"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tumblr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Micro.blog",
+   "aliases": [
+    "Microblog"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Discourse",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Flarum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MyBB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "phpBB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Phorum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Simple Machines Forum",
+   "aliases": [
+    "SMF"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "vBulletin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "XenForo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vanilla Forums",
+   "aliases": [
+    "Vanilla"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FUDforum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Beehive Forum",
+   "aliases": [
+    "Beehive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Discuz!",
+   "aliases": [
+    "Discuz"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ikonboard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Invision Community",
+   "aliases": [
+    "Invision Power Board"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WooCommerce",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OpenCart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Shopware",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spree Commerce",
+   "aliases": [
+    "Spree"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jimdo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Weebly",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Webflow",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Moonfruit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yola",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Breezi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Sites",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Page Creator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SiteW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TOWeb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PageCloud",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Adobe Muse",
+   "aliases": [
+    "Muse"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Microweber",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TeamSite",
+   "aliases": [
+    "Interwoven TeamSite"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Content Management Server",
+   "aliases": [
+    "MCMS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OU Campus",
+   "aliases": [
+    "OmniUpdate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Censhare",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloud CMS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telligent Community",
+   "aliases": [
+    "Telligent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Squarespace",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VirtueMart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Webs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EZGenerator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NetObjects Fusion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jadu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shopify",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Craft CMS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Strapi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sanity",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "commercetools",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Tiki Wiki CMS Groupware",
+   "aliases": [
+    "Tiki"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "GeoCities",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low"
+  },
+  {
+   "name": "Tripod",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Plumi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Ariadne",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Armstrong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Big Medium",
+    "b": "Medium",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "cms": [
+   "CMS",
+   "content management system",
+   "website builder",
+   "blog"
+  ]
+ }
+}

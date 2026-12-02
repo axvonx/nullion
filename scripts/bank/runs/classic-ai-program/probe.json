@@ -1,0 +1,710 @@
+[
+ {
+  "name": "Deep Blue",
+  "aliases": [
+   "IBM Deep Blue"
+  ],
+  "sub_kind": "game players",
+  "depth": "common"
+ },
+ {
+  "name": "Chinook",
+  "aliases": [
+   "Chinook checkers"
+  ],
+  "sub_kind": "game players",
+  "depth": "common"
+ },
+ {
+  "name": "TD-Gammon",
+  "aliases": [
+   "TD Gammon",
+   "TDGammon"
+  ],
+  "sub_kind": "game players",
+  "depth": "common"
+ },
+ {
+  "name": "Stockfish",
+  "aliases": [
+   "Stockfish chess"
+  ],
+  "sub_kind": "game players",
+  "depth": "common"
+ },
+ {
+  "name": "Fritz",
+  "aliases": [
+   "Deep Fritz",
+   "ChessBase Fritz"
+  ],
+  "sub_kind": "game players",
+  "depth": "common"
+ },
+ {
+  "name": "Deep Thought",
+  "aliases": [
+   "Deep Thought chess",
+   "ChipTest"
+  ],
+  "sub_kind": "game players",
+  "depth": "mid"
+ },
+ {
+  "name": "Maven",
+  "aliases": [
+   "Maven Scrabble"
+  ],
+  "sub_kind": "game players",
+  "depth": "mid"
+ },
+ {
+  "name": "Rybka",
+  "aliases": [
+   "Rybka chess"
+  ],
+  "sub_kind": "game players",
+  "depth": "mid"
+ },
+ {
+  "name": "Samuel's Checkers Program",
+  "aliases": [
+   "Samuel checkers",
+   "Arthur Samuel's checkers"
+  ],
+  "sub_kind": "game players",
+  "depth": "deep"
+ },
+ {
+  "name": "Logistello",
+  "aliases": [
+   "Logistello Othello"
+  ],
+  "sub_kind": "game players",
+  "depth": "deep"
+ },
+ {
+  "name": "Belle",
+  "aliases": [
+   "Belle chess machine"
+  ],
+  "sub_kind": "game players",
+  "depth": "deep"
+ },
+ {
+  "name": "Crafty",
+  "aliases": [
+   "Crafty chess"
+  ],
+  "sub_kind": "game players",
+  "depth": "deep"
+ },
+ {
+  "name": "Mac Hack",
+  "aliases": [
+   "Mac Hack VI",
+   "MacHack"
+  ],
+  "sub_kind": "game players",
+  "depth": "deep"
+ },
+ {
+  "name": "MoGo",
+  "aliases": [
+   "MoGo Go program"
+  ],
+  "sub_kind": "game players",
+  "depth": "deep"
+ },
+ {
+  "name": "ELIZA",
+  "aliases": [
+   "Eliza chatbot",
+   "Eliza"
+  ],
+  "sub_kind": "chatbots and dialogue",
+  "depth": "common"
+ },
+ {
+  "name": "SHRDLU",
+  "aliases": [
+   "SHRDLU Winograd"
+  ],
+  "sub_kind": "chatbots and dialogue",
+  "depth": "common"
+ },
+ {
+  "name": "ALICE",
+  "aliases": [
+   "A.L.I.C.E.",
+   "Alicebot",
+   "Artificial Linguistic Internet Computer Entity"
+  ],
+  "sub_kind": "chatbots and dialogue",
+  "depth": "common"
+ },
+ {
+  "name": "Cleverbot",
+  "aliases": [
+   "Clever bot"
+  ],
+  "sub_kind": "chatbots and dialogue",
+  "depth": "common"
+ },
+ {
+  "name": "Siri",
+  "aliases": [
+   "Apple Siri"
+  ],
+  "sub_kind": "chatbots and dialogue",
+  "depth": "common"
+ },
+ {
+  "name": "PARRY",
+  "aliases": [
+   "PARRY chatbot",
+   "Parry"
+  ],
+  "sub_kind": "chatbots and dialogue",
+  "depth": "mid"
+ },
+ {
+  "name": "Jabberwacky",
+  "aliases": [
+   "Jabberwocky bot"
+  ],
+  "sub_kind": "chatbots and dialogue",
+  "depth": "deep"
+ },
+ {
+  "name": "Racter",
+  "aliases": [
+   "Racter program"
+  ],
+  "sub_kind": "chatbots and dialogue",
+  "depth": "deep"
+ },
+ {
+  "name": "Mitsuku",
+  "aliases": [
+   "Kuki"
+  ],
+  "sub_kind": "chatbots and dialogue",
+  "depth": "deep"
+ },
+ {
+  "name": "MYCIN",
+  "aliases": [
+   "Mycin"
+  ],
+  "sub_kind": "expert systems",
+  "depth": "common"
+ },
+ {
+  "name": "DENDRAL",
+  "aliases": [
+   "Dendral",
+   "Heuristic DENDRAL"
+  ],
+  "sub_kind": "expert systems",
+  "depth": "mid"
+ },
+ {
+  "name": "XCON",
+  "aliases": [
+   "R1",
+   "XCON R1"
+  ],
+  "sub_kind": "expert systems",
+  "depth": "mid"
+ },
+ {
+  "name": "CLIPS",
+  "aliases": [
+   "C Language Integrated Production System"
+  ],
+  "sub_kind": "expert systems",
+  "depth": "mid"
+ },
+ {
+  "name": "PROSPECTOR",
+  "aliases": [
+   "Prospector expert system"
+  ],
+  "sub_kind": "expert systems",
+  "depth": "deep"
+ },
+ {
+  "name": "INTERNIST-1",
+  "aliases": [
+   "Internist-I",
+   "INTERNIST",
+   "INTERNIST 1"
+  ],
+  "sub_kind": "expert systems",
+  "depth": "deep"
+ },
+ {
+  "name": "EMYCIN",
+  "aliases": [
+   "Essential MYCIN"
+  ],
+  "sub_kind": "expert systems",
+  "depth": "deep"
+ },
+ {
+  "name": "CADUCEUS",
+  "aliases": [
+   "Caduceus expert system"
+  ],
+  "sub_kind": "expert systems",
+  "depth": "deep"
+ },
+ {
+  "name": "PUFF",
+  "aliases": [
+   "PUFF pulmonary"
+  ],
+  "sub_kind": "expert systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Logic Theorist",
+  "aliases": [
+   "Logic Theorem",
+   "LT program"
+  ],
+  "sub_kind": "theorem provers and reasoners",
+  "depth": "mid"
+ },
+ {
+  "name": "General Problem Solver",
+  "aliases": [
+   "GPS",
+   "General Problem Solver Newell Simon"
+  ],
+  "sub_kind": "theorem provers and reasoners",
+  "depth": "mid"
+ },
+ {
+  "name": "Coq",
+  "aliases": [
+   "Coq proof assistant",
+   "Rocq"
+  ],
+  "sub_kind": "theorem provers and reasoners",
+  "depth": "mid"
+ },
+ {
+  "name": "Isabelle",
+  "aliases": [
+   "Isabelle/HOL",
+   "Isabelle prover"
+  ],
+  "sub_kind": "theorem provers and reasoners",
+  "depth": "mid"
+ },
+ {
+  "name": "Vampire",
+  "aliases": [
+   "Vampire prover"
+  ],
+  "sub_kind": "theorem provers and reasoners",
+  "depth": "deep"
+ },
+ {
+  "name": "ACL2",
+  "aliases": [
+   "A Computational Logic for Applicative Common Lisp"
+  ],
+  "sub_kind": "theorem provers and reasoners",
+  "depth": "deep"
+ },
+ {
+  "name": "Otter",
+  "aliases": [
+   "Otter prover"
+  ],
+  "sub_kind": "theorem provers and reasoners",
+  "depth": "deep"
+ },
+ {
+  "name": "Prover9",
+  "aliases": [
+   "Prover9 Mace4"
+  ],
+  "sub_kind": "theorem provers and reasoners",
+  "depth": "deep"
+ },
+ {
+  "name": "Mizar",
+  "aliases": [
+   "Mizar system"
+  ],
+  "sub_kind": "theorem provers and reasoners",
+  "depth": "deep"
+ },
+ {
+  "name": "STRIPS",
+  "aliases": [
+   "Stanford Research Institute Problem Solver"
+  ],
+  "sub_kind": "planners and robot control",
+  "depth": "mid"
+ },
+ {
+  "name": "Shakey",
+  "aliases": [
+   "Shakey the Robot",
+   "Shakey robot software"
+  ],
+  "sub_kind": "planners and robot control",
+  "depth": "mid"
+ },
+ {
+  "name": "Graphplan",
+  "aliases": [
+   "GraphPlan"
+  ],
+  "sub_kind": "planners and robot control",
+  "depth": "deep"
+ },
+ {
+  "name": "SHOP",
+  "aliases": [
+   "SHOP2",
+   "Simple Hierarchical Ordered Planner"
+  ],
+  "sub_kind": "planners and robot control",
+  "depth": "deep"
+ },
+ {
+  "name": "FF",
+  "aliases": [
+   "Fast-Forward planner",
+   "Fast Forward planner"
+  ],
+  "sub_kind": "planners and robot control",
+  "depth": "deep"
+ },
+ {
+  "name": "Fast Downward",
+  "aliases": [
+   "FastDownward"
+  ],
+  "sub_kind": "planners and robot control",
+  "depth": "deep"
+ },
+ {
+  "name": "CLARAty",
+  "aliases": [
+   "Coupled Layer Architecture for Robotic Autonomy"
+  ],
+  "sub_kind": "planners and robot control",
+  "depth": "deep"
+ },
+ {
+  "name": "ABSTRIPS",
+  "aliases": [
+   "Abstrips"
+  ],
+  "sub_kind": "planners and robot control",
+  "depth": "deep"
+ },
+ {
+  "name": "Soar",
+  "aliases": [
+   "SOAR",
+   "State Operator And Result"
+  ],
+  "sub_kind": "cognitive architectures",
+  "depth": "common"
+ },
+ {
+  "name": "ACT-R",
+  "aliases": [
+   "ACT R",
+   "Adaptive Control of Thought Rational"
+  ],
+  "sub_kind": "cognitive architectures",
+  "depth": "mid"
+ },
+ {
+  "name": "CYC",
+  "aliases": [
+   "Cyc",
+   "OpenCyc",
+   "Cycorp Cyc"
+  ],
+  "sub_kind": "cognitive architectures",
+  "depth": "mid"
+ },
+ {
+  "name": "EPIC",
+  "aliases": [
+   "EPIC architecture",
+   "Executive Process-Interactive Control"
+  ],
+  "sub_kind": "cognitive architectures",
+  "depth": "deep"
+ },
+ {
+  "name": "SNePS",
+  "aliases": [
+   "Semantic Network Processing System"
+  ],
+  "sub_kind": "cognitive architectures",
+  "depth": "deep"
+ },
+ {
+  "name": "Copycat",
+  "aliases": [
+   "Copycat analogy program"
+  ],
+  "sub_kind": "cognitive architectures",
+  "depth": "deep"
+ },
+ {
+  "name": "CLARION",
+  "aliases": [
+   "Clarion architecture"
+  ],
+  "sub_kind": "cognitive architectures",
+  "depth": "deep"
+ },
+ {
+  "name": "Weka",
+  "aliases": [
+   "WEKA",
+   "Waikato Environment for Knowledge Analysis"
+  ],
+  "sub_kind": "machine learning systems",
+  "depth": "common"
+ },
+ {
+  "name": "ID3",
+  "aliases": [
+   "ID3 algorithm",
+   "Iterative Dichotomiser 3"
+  ],
+  "sub_kind": "machine learning systems",
+  "depth": "mid"
+ },
+ {
+  "name": "C4.5",
+  "aliases": [
+   "C45",
+   "C4.5 decision tree"
+  ],
+  "sub_kind": "machine learning systems",
+  "depth": "mid"
+ },
+ {
+  "name": "LeNet-5",
+  "aliases": [
+   "LeNet",
+   "LeNet5"
+  ],
+  "sub_kind": "machine learning systems",
+  "depth": "mid"
+ },
+ {
+  "name": "libsvm",
+  "aliases": [
+   "LIBSVM"
+  ],
+  "sub_kind": "machine learning systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Torch",
+  "aliases": [
+   "Torch7",
+   "Torch library"
+  ],
+  "sub_kind": "machine learning systems",
+  "depth": "mid"
+ },
+ {
+  "name": "SpamAssassin",
+  "aliases": [
+   "Spam Assassin",
+   "Apache SpamAssassin"
+  ],
+  "sub_kind": "machine learning systems",
+  "depth": "mid"
+ },
+ {
+  "name": "scikit-learn",
+  "aliases": [
+   "sklearn",
+   "scikit learn"
+  ],
+  "sub_kind": "machine learning systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Perceptron Mark I",
+  "aliases": [
+   "Mark I Perceptron",
+   "Perceptron",
+   "Mark 1 Perceptron"
+  ],
+  "sub_kind": "machine learning systems",
+  "depth": "mid"
+ },
+ {
+  "name": "SVMlight",
+  "aliases": [
+   "SVM light",
+   "SVM-Light"
+  ],
+  "sub_kind": "machine learning systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Theano",
+  "aliases": [
+   "Theano library"
+  ],
+  "sub_kind": "machine learning systems",
+  "depth": "deep"
+ },
+ {
+  "name": "RapidMiner",
+  "aliases": [
+   "YALE",
+   "Yet Another Learning Environment"
+  ],
+  "sub_kind": "machine learning systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Watson",
+  "aliases": [
+   "IBM Watson",
+   "DeepQA"
+  ],
+  "sub_kind": "vision, speech and language",
+  "depth": "common"
+ },
+ {
+  "name": "Dragon NaturallySpeaking",
+  "aliases": [
+   "Dragon Naturally Speaking",
+   "NaturallySpeaking",
+   "Dragon Dictate"
+  ],
+  "sub_kind": "vision, speech and language",
+  "depth": "common"
+ },
+ {
+  "name": "CMU Sphinx",
+  "aliases": [
+   "Sphinx",
+   "PocketSphinx",
+   "Sphinx speech recognition"
+  ],
+  "sub_kind": "vision, speech and language",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenCV",
+  "aliases": [
+   "Open Source Computer Vision"
+  ],
+  "sub_kind": "vision, speech and language",
+  "depth": "mid"
+ },
+ {
+  "name": "Hearsay-II",
+  "aliases": [
+   "HEARSAY-II",
+   "Hearsay 2",
+   "Hearsay"
+  ],
+  "sub_kind": "vision, speech and language",
+  "depth": "deep"
+ },
+ {
+  "name": "Harpy",
+  "aliases": [
+   "HARPY",
+   "Harpy speech"
+  ],
+  "sub_kind": "vision, speech and language",
+  "depth": "deep"
+ },
+ {
+  "name": "HTK",
+  "aliases": [
+   "Hidden Markov Model Toolkit",
+   "HTK toolkit"
+  ],
+  "sub_kind": "vision, speech and language",
+  "depth": "deep"
+ },
+ {
+  "name": "Kaldi",
+  "aliases": [
+   "Kaldi speech recognition"
+  ],
+  "sub_kind": "vision, speech and language",
+  "depth": "deep"
+ },
+ {
+  "name": "Prolog",
+  "aliases": [
+   "PROLOG",
+   "SWI-Prolog"
+  ],
+  "sub_kind": "AI languages and shells",
+  "depth": "common"
+ },
+ {
+  "name": "LISP",
+  "aliases": [
+   "Lisp",
+   "Common Lisp",
+   "List Processing"
+  ],
+  "sub_kind": "AI languages and shells",
+  "depth": "common"
+ },
+ {
+  "name": "OPS5",
+  "aliases": [
+   "OPS 5",
+   "Official Production System 5"
+  ],
+  "sub_kind": "AI languages and shells",
+  "depth": "mid"
+ },
+ {
+  "name": "Planner",
+  "aliases": [
+   "PLANNER",
+   "Micro-Planner",
+   "MicroPlanner"
+  ],
+  "sub_kind": "AI languages and shells",
+  "depth": "deep"
+ },
+ {
+  "name": "KEE",
+  "aliases": [
+   "Knowledge Engineering Environment"
+  ],
+  "sub_kind": "AI languages and shells",
+  "depth": "deep"
+ },
+ {
+  "name": "Jess",
+  "aliases": [
+   "Jess rule engine",
+   "Java Expert System Shell"
+  ],
+  "sub_kind": "AI languages and shells",
+  "depth": "deep"
+ }
+]

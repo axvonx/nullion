@@ -1,0 +1,142 @@
+[
+ {
+  "name": "SiS 6326",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "S3 Trio",
+  "aliases": [
+   "Trio64"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "All-in-Wonder",
+  "aliases": [
+   "ATI All-in-Wonder"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RTX 3080",
+  "aliases": [
+   "GeForce RTX 3080",
+   "3080"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Matrox G400",
+  "aliases": [
+   "G400"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Radeon X1000 series",
+  "aliases": [
+   "Radeon X1000",
+   "Radeon X1900"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Radeon HD 8000 series",
+  "aliases": [
+   "Radeon HD 8000"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PowerVR",
+  "aliases": [
+   "powervr250"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Amiga Enhanced Chip Set",
+  "aliases": [
+   "ECS"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Intel740",
+  "aliases": [
+   "i740",
+   "Intel i740"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GeForce 7 series",
+  "aliases": [
+   "GeForce 7"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Nvidia Tesla",
+  "aliases": [
+   "Tesla",
+   "Tesla GPU"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "RIVA 128",
+  "aliases": [
+   "NV3",
+   "RIVA128ZX"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Extended Graphics Array",
+  "aliases": [
+   "XGA"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Radeon RX 5000 series",
+  "aliases": [
+   "RX 5000",
+   "RX 5700 XT"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Radeon HD 4000 series",
+  "aliases": [
+   "Radeon HD 4000",
+   "Radeon HD 4870"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "IBM 8514/A",
+  "aliases": [
+   "8514/A",
+   "ibm8514a"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Elan Graphics",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Visualize EG",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Glaze3D",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

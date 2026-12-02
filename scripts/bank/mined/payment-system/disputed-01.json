@@ -1,0 +1,461 @@
+[
+ {
+  "name": "Merchantware",
+  "a": null,
+  "b": {
+   "name": "Merchantware",
+   "aliases": [
+    "merchant_ware"
+   ],
+   "judge": "heisenbug",
+   "evidence": "merchant_ware (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Optimal Payments",
+  "a": null,
+  "b": {
+   "name": "Optimal Payments",
+   "aliases": [
+    "optimal_payment"
+   ],
+   "judge": "heisenbug",
+   "evidence": "optimal_payment (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pac-Net Raven",
+  "a": null,
+  "b": {
+   "name": "Pac-Net Raven",
+   "aliases": [
+    "pac_net_raven"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pac_net_raven (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cashnet",
+  "a": null,
+  "b": {
+   "name": "Cashnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cashnet (activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CashToCode",
+  "a": null,
+  "b": {
+   "name": "CashToCode",
+   "aliases": [
+    "cashtocode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cashtocode (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Blackhawk Network",
+  "a": null,
+  "b": {
+   "name": "Blackhawk Network",
+   "aliases": [
+    "blackhawknetwork"
+   ],
+   "judge": "heisenbug",
+   "evidence": "blackhawknetwork (juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hyperswitch",
+  "a": null,
+  "b": {
+   "name": "Hyperswitch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CashU",
+  "a": {
+   "name": "CashU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CashU (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MoneyPass",
+  "a": {
+   "name": "MoneyPass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MoneyPass (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Allpoint",
+  "a": {
+   "name": "Allpoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Allpoint (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GreenZap",
+  "a": {
+   "name": "GreenZap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GreenZap (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hundi",
+  "a": {
+   "name": "Hundi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hundi (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Interledger",
+  "a": {
+   "name": "Interledger",
+   "aliases": [
+    "Interledger Foundation"
+   ],
+   "judge": "race",
+   "evidence": "Interledger Foundation (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "InternetCash.com",
+  "a": {
+   "name": "InternetCash.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InternetCash.com (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LankaQR",
+  "a": {
+   "name": "LankaQR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LankaQR (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LevelUp",
+  "a": {
+   "name": "LevelUp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LevelUp (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Mir Pay",
+  "a": {
+   "name": "Mir Pay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mir Pay (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MobiKwik",
+  "a": {
+   "name": "MobiKwik",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MobiKwik (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nexi",
+  "a": {
+   "name": "Nexi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nexi (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NAVER Pay",
+  "a": {
+   "name": "NAVER Pay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NAVER Pay (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ria Money Transfer",
+  "a": {
+   "name": "Ria Money Transfer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ria Money Transfer (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Samsung Wallet",
+  "a": {
+   "name": "Samsung Wallet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Samsung Wallet (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": {
+   "name": "Samsung Wallet",
+   "aliases": [
+    "Samsung Pay"
+   ],
+   "judge": "npe",
+   "evidence": "Samsung Wallet (Wikipedia Category:Payment systems (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Sage Pay",
+  "a": {
+   "name": "Sage Pay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sage Pay (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Speedpass",
+  "a": {
+   "name": "Speedpass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Speedpass (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SWIFT",
+  "a": {
+   "name": "SWIFT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "SWIFT (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Touch 'n Go eWallet",
+  "a": {
+   "name": "Touch 'n Go eWallet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Touch 'n Go eWallet (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Unistream",
+  "a": {
+   "name": "Unistream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unistream (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Visa",
+  "a": {
+   "name": "Visa",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Visa Buxx (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Xoom",
+  "a": {
+   "name": "Xoom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xoom (money transfer service) (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Yape",
+  "a": {
+   "name": "Yape",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yape (payment) (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zong",
+  "a": {
+   "name": "Zong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zong (payments provider) (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zolotaya Korona",
+  "a": {
+   "name": "Zolotaya Korona",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zolotaya Korona (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Magnetic secure transmission",
+  "a": {
+   "name": "Magnetic secure transmission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magnetic secure transmission (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "EZ-Link",
+  "a": {
+   "name": "EZ-Link",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EZ-Link (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BancNet",
+  "a": {
+   "name": "BancNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BancNet (Wikipedia Category:Payment systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bancontact",
+  "a": null,
+  "b": {
+   "name": "Bancontact",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bancontact Payconiq Company (Wikipedia Category:Payment systems (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BillDesk",
+  "a": null,
+  "b": {
+   "name": "BillDesk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BillDesk (Wikipedia Category:Payment systems (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "123",
+  "a": null,
+  "b": {
+   "name": "123",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ALTO",
+  "a": null,
+  "b": {
+   "name": "ALTO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALTO (interbank network) (Wikipedia Category:Payment systems (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MNET",
+  "a": null,
+  "b": {
+   "name": "MNET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MNET (interbank network) (Wikipedia Category:Payment systems (article titles))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

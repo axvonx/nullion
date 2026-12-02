@@ -1,0 +1,787 @@
+{
+ "process-vm": [
+  {
+   "name": "JVM",
+   "aliases": [
+    "Java virtual machine",
+    "Java VM"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CPython",
+   "aliases": [
+    "python interpreter"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lua",
+   "aliases": [
+    "Lua VM",
+    "lua interpreter"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "BEAM",
+   "aliases": [
+    "Erlang virtual machine"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CLR",
+   "aliases": [
+    "Common Language Runtime",
+    "Virtual Execution System",
+    "VES"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "V8",
+   "aliases": [
+    "V8 (JavaScript engine)",
+    "V8 JavaScript engine"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "HotSpot",
+   "aliases": [
+    "client vm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Dalvik",
+   "aliases": [
+    "Dalvik (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Android Runtime",
+   "aliases": [
+    "ART"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GraalVM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HHVM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LuaJIT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PyPy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "eBPF",
+   "aliases": [
+    "BPF",
+    "ebpf interpreter",
+    "bpf interpreter"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SpiderMonkey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Rhino",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MicroPython",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CircuitPython",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CHIP-8",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CLISP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rubinius",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stackless Python",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenJ9",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JRockit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Z-machine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kaffe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JamVM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IKVM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chakra",
+   "aliases": [
+    "Chakra (JavaScript engine)",
+    "ChakraCore"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Espruino",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JerryScript",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MoarVM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NekoVM",
+   "aliases": [
+    "Neko"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "P-code machine",
+   "aliases": [
+    "p-machine",
+    "UCSD p-machine",
+    "UCSD Pascal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Parrot virtual machine",
+   "aliases": [
+    "Parrot"
+   ],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "Glulx",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tamarin",
+   "aliases": [
+    "Tamarin (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dalvik Turbo",
+   "aliases": [
+    "Dalvik Turbo virtual machine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JamaicaVM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jikes RVM",
+   "aliases": [
+    "Jikes Research Virtual Machine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LeJOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transterpreter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Warren Abstract Machine",
+   "aliases": [
+    "WAM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SECD machine",
+   "aliases": [
+    "SECD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apache Harmony",
+   "aliases": [
+    "Harmony"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jupiter JVM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "K virtual machine",
+   "aliases": [
+    "KVM Java",
+    "Kilobyte Virtual Machine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS Runtime for Java",
+   "aliases": [
+    "MRJ"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Maxine Virtual Machine",
+   "aliases": [
+    "Maxine VM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Java Virtual Machine",
+   "aliases": [
+    "Microsoft JVM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mika VM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NanoVM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SableVM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Squawk virtual machine",
+   "aliases": [
+    "Squawk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SuperWaba",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TakaTuka",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TinyVM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wonka VM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unladen Swallow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zend Engine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ocamlrun",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wren",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Squirrel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SCUMM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Move VM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dis",
+   "aliases": [
+    "Dis virtual machine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "classic BPF",
+   "aliases": [
+    "cBPF"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tcl",
+   "aliases": [
+    "tcl interpreter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GNU Guile",
+   "aliases": [
+    "Guile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mono",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SWEET16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Da Vinci Machine",
+   "aliases": [
+    "Multi Language Virtual Machine"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Jinitiator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "AML interpreter",
+   "aliases": [
+    "ACPI Machine Language interpreter"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "JVM",
+    "b": "BEAM",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JVM",
+    "b": "Parrot virtual machine",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JVM",
+    "b": "Jupiter JVM",
+    "score": 1.48,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JVM",
+    "b": "K virtual machine",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JVM",
+    "b": "Maxine Virtual Machine",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JVM",
+    "b": "Microsoft Java Virtual Machine",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JVM",
+    "b": "Squawk virtual machine",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JVM",
+    "b": "Dis",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JVM",
+    "b": "Da Vinci Machine",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPython",
+    "b": "eBPF",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPython",
+    "b": "Tcl",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lua",
+    "b": "eBPF",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lua",
+    "b": "Tcl",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lua",
+    "b": "AML interpreter",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BEAM",
+    "b": "Parrot virtual machine",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BEAM",
+    "b": "K virtual machine",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BEAM",
+    "b": "Maxine Virtual Machine",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BEAM",
+    "b": "Squawk virtual machine",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BEAM",
+    "b": "Dis",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BEAM",
+    "b": "Da Vinci Machine",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "V8",
+    "b": "Chakra",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dalvik",
+    "b": "Dalvik Turbo",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "eBPF",
+    "b": "classic BPF",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eBPF",
+    "b": "Tcl",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eBPF",
+    "b": "AML interpreter",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Z-machine",
+    "b": "P-code machine",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "P-code machine",
+    "b": "SECD machine",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Parrot virtual machine",
+    "b": "Dalvik Turbo",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Parrot virtual machine",
+    "b": "K virtual machine",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Parrot virtual machine",
+    "b": "Maxine Virtual Machine",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Parrot virtual machine",
+    "b": "Squawk virtual machine",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Parrot virtual machine",
+    "b": "Dis",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Parrot virtual machine",
+    "b": "Da Vinci Machine",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dalvik Turbo",
+    "b": "K virtual machine",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dalvik Turbo",
+    "b": "Dis",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "K virtual machine",
+    "b": "Maxine Virtual Machine",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "K virtual machine",
+    "b": "Squawk virtual machine",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "K virtual machine",
+    "b": "Dis",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "K virtual machine",
+    "b": "Da Vinci Machine",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Maxine Virtual Machine",
+    "b": "Squawk virtual machine",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Maxine Virtual Machine",
+    "b": "Dis",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Maxine Virtual Machine",
+    "b": "Da Vinci Machine",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Squawk virtual machine",
+    "b": "Dis",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Squawk virtual machine",
+    "b": "Da Vinci Machine",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dis",
+    "b": "Da Vinci Machine",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tcl",
+    "b": "AML interpreter",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "process-vm": [
+   "bytecode",
+   "virtual machine",
+   "VM"
+  ]
+ }
+}

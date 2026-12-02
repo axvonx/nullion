@@ -1,0 +1,870 @@
+{
+ "subkinds": [
+  {
+   "name": "classic wiki engines",
+   "answers": [
+    {
+     "name": "WikiWikiWeb",
+     "aliases": [
+      "Wiki Wiki Web",
+      "c2 wiki",
+      "c2.com",
+      "Portland Pattern Repository"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MoinMoin",
+     "aliases": [
+      "Moin",
+      "MoinMoin Wiki"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TWiki",
+     "aliases": [
+      "Twiki"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PmWiki",
+     "aliases": [
+      "PM Wiki"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UseModWiki",
+     "aliases": [
+      "UseMod",
+      "UseModWiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JSPWiki",
+     "aliases": [
+      "JSP Wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Foswiki",
+     "aliases": [
+      "Free and Open Source Wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Oddmuse",
+     "aliases": [
+      "Odd muse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ZWiki",
+     "aliases": [
+      "Zwiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kwiki",
+     "aliases": [
+      "CGI::Kwiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SnipSnap",
+     "aliases": [
+      "Snip Snap"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wiki software",
+     "why": "enumerates wiki engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+     "why": "comparison table of engines"
+    }
+   ]
+  },
+  {
+   "name": "PHP and flat-file engines",
+   "answers": [
+    {
+     "name": "MediaWiki",
+     "aliases": [
+      "Media Wiki"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DokuWiki",
+     "aliases": [
+      "Doku Wiki",
+      "Dokuwiki"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TikiWiki",
+     "aliases": [
+      "Tiki Wiki",
+      "Tiki",
+      "Tiki Wiki CMS Groupware"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WikkaWiki",
+     "aliases": [
+      "Wikka",
+      "Wikka Wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PukiWiki",
+     "aliases": [
+      "Puki Wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PhpWiki",
+     "aliases": [
+      "PHPWiki",
+      "PHP Wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WackoWiki",
+     "aliases": [
+      "Wacko Wiki",
+      "Wacko"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "YesWiki",
+     "aliases": [
+      "Yes Wiki"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free wiki software",
+     "why": "free wiki engines incl. PHP ones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Wiki software",
+     "why": "enumerates wiki engines"
+    }
+   ]
+  },
+  {
+   "name": "modern self-hosted engines",
+   "answers": [
+    {
+     "name": "Wiki.js",
+     "aliases": [
+      "Wikijs",
+      "Wiki js"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BookStack",
+     "aliases": [
+      "Book Stack"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gollum",
+     "aliases": [
+      "Gollum wiki"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XWiki",
+     "aliases": [
+      "X Wiki"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Outline",
+     "aliases": [
+      "Outline wiki",
+      "getoutline"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ikiwiki",
+     "aliases": [
+      "Iki wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gitit",
+     "aliases": [
+      "gitit wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Docmost",
+     "aliases": [
+      "Doc most"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MojoMojo",
+     "aliases": [
+      "Mojo Mojo"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wiki software",
+     "why": "enumerates wiki engines"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "self-hosted apps incl. wikis"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+     "why": "comparison table of engines"
+    }
+   ]
+  },
+  {
+   "name": "hosted team wikis and docs tools",
+   "answers": [
+    {
+     "name": "Confluence",
+     "aliases": [
+      "Atlassian Confluence"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Notion",
+     "aliases": [
+      "Notion.so"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GitBook",
+     "aliases": [
+      "Git Book"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Coda",
+     "aliases": [
+      "Coda.io"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Slite",
+     "aliases": [
+      "Slite docs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nuclino",
+     "aliases": [
+      "Nuclino wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Slab",
+     "aliases": [
+      "Slab wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tettra",
+     "aliases": [
+      "Tettra wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Guru",
+     "aliases": [
+      "GetGuru"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Document360",
+     "aliases": [
+      "Document 360"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Socialtext",
+     "aliases": [
+      "Social text"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wiki software",
+     "why": "includes proprietary wiki products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+     "why": "comparison includes hosted products"
+    }
+   ]
+  },
+  {
+   "name": "personal and local-first knowledge bases",
+   "answers": [
+    {
+     "name": "TiddlyWiki",
+     "aliases": [
+      "Tiddly Wiki",
+      "TW5",
+      "Tiddlywiki"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Obsidian",
+     "aliases": [
+      "Obsidian.md"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Logseq",
+     "aliases": [
+      "Log seq"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Roam Research",
+     "aliases": [
+      "Roam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zim",
+     "aliases": [
+      "Zim Desktop Wiki",
+      "Zim wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Foam",
+     "aliases": [
+      "Foam notes",
+      "Foam for VS Code"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dendron",
+     "aliases": [
+      "Dendron notes"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Trilium Notes",
+     "aliases": [
+      "Trilium",
+      "TriliumNext"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WikidPad",
+     "aliases": [
+      "Wikid Pad"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VoodooPad",
+     "aliases": [
+      "Voodoo Pad"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tomboy",
+     "aliases": [
+      "Tomboy notes"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Note-taking software",
+     "why": "note tools, filter to linked-page ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_note-taking_software",
+     "why": "comparison of note tools"
+    }
+   ]
+  },
+  {
+   "name": "outline and notebook wikis",
+   "answers": [
+    {
+     "name": "GitHub Wiki",
+     "aliases": [
+      "GitHub Wikis",
+      "Github wiki"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Trac",
+     "aliases": [
+      "Trac wiki",
+      "Edgewall Trac"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GitLab Wiki",
+     "aliases": [
+      "GitLab Wikis",
+      "Gitlab wiki"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fossil",
+     "aliases": [
+      "Fossil SCM",
+      "Fossil wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gitea Wiki",
+     "aliases": [
+      "Gitea wikis"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bitbucket Wiki",
+     "aliases": [
+      "Bitbucket wikis"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Azure DevOps Wiki",
+     "aliases": [
+      "Azure DevOps Wikis",
+      "ADO Wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Phriction",
+     "aliases": [
+      "Phabricator Phriction"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wiki software",
+     "why": "includes Trac, Fossil style engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+     "why": "comparison table of engines"
+    }
+   ]
+  },
+  {
+   "name": "wiki farms and hosts",
+   "answers": [
+    {
+     "name": "Fandom",
+     "aliases": [
+      "Wikia"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Miraheze",
+     "aliases": [
+      "Mira heze"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wikidot",
+     "aliases": [
+      "Wiki dot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wikispaces",
+     "aliases": [
+      "Wiki spaces"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PBworks",
+     "aliases": [
+      "PBwiki",
+      "PB Works"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ShoutWiki",
+     "aliases": [
+      "Shout Wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gamepedia",
+     "aliases": [
+      "Game pedia"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wiki.gg",
+     "aliases": [
+      "wikigg",
+      "Wiki gg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WikiTide",
+     "aliases": [
+      "Wiki Tide"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wikifoundry",
+     "aliases": [
+      "Wiki Foundry",
+      "Wetpaint"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Referata",
+     "aliases": [
+      "Referata wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JotSpot",
+     "aliases": [
+      "Jot Spot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Orain",
+     "aliases": [
+      "Orain wiki farm"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wiki farms",
+     "why": "enumerates wiki hosting farms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_wiki_farms",
+     "why": "comparison table of wiki farms"
+    }
+   ]
+  },
+  {
+   "name": "named wiki sites",
+   "answers": [
+    {
+     "name": "Wikipedia",
+     "aliases": [
+      "English Wikipedia",
+      "Wiki"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Wiktionary",
+     "aliases": [
+      "Wikt"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wikidata",
+     "aliases": [
+      "Wiki data"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wikimedia Commons",
+     "aliases": [
+      "Commons",
+      "Wikimedia Commons"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wikibooks",
+     "aliases": [
+      "Wiki books"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wikisource",
+     "aliases": [
+      "Wiki source"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Everything2",
+     "aliases": [
+      "Everything 2",
+      "E2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Citizendium",
+     "aliases": [
+      "Citizen dium"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Conservapedia",
+     "aliases": [
+      "Conservative Encyclopedia"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Uncyclopedia",
+     "aliases": [
+      "Uncyclo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Memory Alpha",
+     "aliases": [
+      "MemoryAlpha"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wikinews",
+     "aliases": [
+      "Wiki news"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wikiquote",
+     "aliases": [
+      "Wiki quote"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wikiversity",
+     "aliases": [
+      "Wiki versity"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wikivoyage",
+     "aliases": [
+      "Wiki voyage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wikiHow",
+     "aliases": [
+      "Wikihow",
+      "Wiki how"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ArchWiki",
+     "aliases": [
+      "Arch Wiki",
+      "Arch Linux Wiki"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wikispecies",
+     "aliases": [
+      "Wiki species"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Meta-Wiki",
+     "aliases": [
+      "Wikimedia Meta",
+      "Meta Wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wikifunctions",
+     "aliases": [
+      "Wiki functions"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RationalWiki",
+     "aliases": [
+      "Rational Wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Scholarpedia",
+     "aliases": [
+      "Scholar pedia"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rosetta Code",
+     "aliases": [
+      "RosettaCode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Infogalactic",
+     "aliases": [
+      "Info galactic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Encyclopedia Dramatica",
+     "aliases": [
+      "Dramatica"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wikitravel",
+     "aliases": [
+      "Wiki travel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Appropedia",
+     "aliases": [
+      "Appro pedia"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wikimedia projects",
+     "why": "enumerates Wikimedia sister projects"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Wikis",
+     "why": "enumerates notable wiki sites"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_wikis",
+     "why": "list of notable wikis"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

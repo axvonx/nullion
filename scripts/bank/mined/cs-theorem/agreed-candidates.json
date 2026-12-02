@@ -1,0 +1,246 @@
+{
+ "cs-theorem": [
+  {
+   "name": "Blum's speedup theorem",
+   "aliases": [
+    "Speedup theorem",
+    "Blum speedup theorem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cook–Levin theorem",
+   "aliases": [
+    "Cook's theorem",
+    "Cook-Levin theorem"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Fagin's theorem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gap theorem",
+   "aliases": [
+    "Borodin's gap theorem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Karp–Lipton theorem",
+   "aliases": [
+    "Karp-Lipton theorem"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Linear speedup theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mahaney's theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Master theorem",
+   "aliases": [
+    "Master theorem (analysis of algorithms)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Max/min CSP/Ones classification theorems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "No free lunch theorem",
+   "aliases": [
+    "No free lunch in search and optimization"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PCP theorem",
+   "aliases": [
+    "Probabilistically checkable proof theorem"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Pseudorandom generator theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Savitch's theorem",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Schaefer's dichotomy theorem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sensitivity theorem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sipser–Lautemann theorem",
+   "aliases": [
+    "Sipser-Lautemann theorem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Space hierarchy theorem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Time hierarchy theorem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Structured program theorem",
+   "aliases": [
+    "Böhm–Jacopini theorem",
+    "Böhm-Jacopini theorem"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Threshold theorem",
+   "aliases": [
+    "Quantum threshold theorem"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Toda's theorem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Union theorem",
+   "aliases": [
+    "McCreight–Meyer union theorem",
+    "McCreight-Meyer union theorem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Valiant–Vazirani theorem",
+   "aliases": [
+    "Valiant-Vazirani theorem"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Approximate max-flow min-cut theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compactness theorem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Courcelle's theorem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Deduction theorem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gödel's completeness theorem",
+   "aliases": [
+    "Godel's completeness theorem"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gödel's incompleteness theorems",
+   "aliases": [
+    "Gödel's incompleteness theorem",
+    "Godel's incompleteness theorems"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Greibach's theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Herbrand's theorem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kamp's theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lawvere's fixed-point theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lindström's theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Löb's theorem",
+   "aliases": [
+    "Lob's theorem"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Löwenheim–Skolem theorem",
+   "aliases": [
+    "Löwenheim-Skolem theorem",
+    "Lowenheim-Skolem theorem"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Solovay–Kitaev theorem",
+   "aliases": [
+    "Solovay-Kitaev theorem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tarski's undefinability theorem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ugly duckling theorem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Infinite monkey theorem",
+   "aliases": [
+    "Monkey theorem"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

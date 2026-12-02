@@ -1,0 +1,6 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py system-on-chip  [0s, exit 0]
+system-on-chip: 126 agreed, 134 disputed (52%) across 1 batches
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py system-on-chip  [0s, exit 0]
+system-on-chip: 249 agreed, 40 disputed (14%) across 3 batches
+

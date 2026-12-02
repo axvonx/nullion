@@ -1,0 +1,29 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py language-designer /Users/axvon/nullion/scripts/bank/mined/language-designer/final.json /Users/axvon/nullion/scripts/bank/mined/language-designer/agreed /Users/axvon/nullion/scripts/bank/mined/language-designer/resolved  [0s, exit 0]
+note: 'John Hughes (computer scientist)': its bare name 'John Hughes' is taken; kept whole and sent to the Inbox
+note: Paul Hudak: batches disagree (heisenbug vs race); keeping the shallower
+note: Philip Wadler: batches disagree (leak vs race); keeping the shallower
+note: John Ousterhout: batches disagree (leak vs race); keeping the shallower
+note: Luca Cardelli: batches disagree (heisenbug vs race); keeping the shallower
+note: Robin Milner: batches disagree (race vs leak); keeping the shallower
+note: Alfred Aho: batches disagree (leak vs race); keeping the shallower
+note: Arthur Whitney: batches disagree (race vs heisenbug); keeping the shallower
+note: Charles H. Moore: batches disagree (leak vs race); keeping the shallower
+note: Craig Chambers: batches disagree (race vs heisenbug); keeping the shallower
+note: John Chambers: batches disagree (race vs heisenbug); keeping the shallower
+note: Mike Cowlishaw: batches disagree (race vs heisenbug); keeping the shallower
+note: Ralph Griswold: batches disagree (race vs heisenbug); keeping the shallower
+note: Robert Griesemer: batches disagree (race vs leak); keeping the shallower
+note: Robin Milner: batches disagree (leak vs race); keeping the shallower
+note: Seymour Papert: batches disagree (leak vs race); keeping the shallower
+note: Thomas E. Kurtz: batches disagree (leak vs race); keeping the shallower
+note: John Hughes (computer scientist): batches disagree (race vs heisenbug); keeping the shallower
+note: Edsger W. Dijkstra: batches disagree (npe vs leak); keeping the shallower
+language-designer: 146 new candidates -> /Users/axvon/nullion/scripts/bank/mined/language-designer/final.json; 0 aliases added to bank/languages-tools/language-designer.md
+
+--- haiku call, 10s, exit 0, prompt 11493 chars, stdout 1048 chars
+{"bitflip":{"name":"Kateryna Yushchenko","why":"Created the Address Programming Language (1955) in Soviet Ukraine, real and well documented, but almost no player would think to type her."},"womm":[],"womm_none":"This is a people category, where naming a designer shows knowledge rather than a clever move; the one in-joke figure, Terry A. Davis, is sincerely known to ordinary tech-literate players.","contenders":{"bitflip":[{"name":"Valentin Turchin","why":"Designed Refal, the Russian pattern-matching language, and is a verifiable but rarely named pioneer."},{"name":"Kathleen Booth","why":"Wrote the first assembly language for the ARC in the late 1940s, a real deep cut that almost nobody would name."},{"name":"Hundred Rabbits","why":"A two-person collective that designed Uxntal, a real and verifiable design group that almost nobody would type."}],"womm":[{"name":"Terry A. Davis","kind":"joke","why":"Players would type the HolyC and TempleOS creator as an in-joke, but he is so widely known that he may fail the sincere-answer test."}]}}
+stderr: usage: 6480 in, 1077 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/language-designer/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+language-designer: filled 146 answers
+then: npm run bank:index && npm test
+

@@ -1,0 +1,15 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py classic-ai-program sample  [0s, exit 0]
+classic-ai-program: sampled 20 of 173 unconfirmed answers -> scripts/bank/mined/classic-ai-program/sample.json
+
+--- haiku call, 21s, exit 0, prompt 12632 chars, stdout 3857 chars
+"Planner from 1971, listed under its expansion, which is a valid alias. The scope spec places STRIPS in the leak tier, not npe."}, "Split Up": {"member": true, "tier_ok": true, "why": "Expert system listed as Split Up (expert system) in the Expert systems category. Obscure, so heisenbug fits."}, "Weka": {"member": true, "tier_ok": false, "why": "Machine learning toolkit released before 2012, listed in the ML software category. The scope spec places Weka in the npe tier, not memory leak."}, "Google Translate": {"member": true, "tier_ok": true, "why": "Machine translation service launched in 2006, before 2012; Wikipedia article exists. Widely known, so npe is plausible."}, "KeY": {"member": true, "tier_ok": true, "why": "Formal verification theorem prover for Java, from around 1998; listed in Free theorem provers and Proof assistants. Deep-internals tier is plausible."}, "EPAM": {"member": true, "tier_ok": true, "why": "Elementary Perceiver and Memorizer, a 1959 cognitive architecture listed in the Cognitive architecture category. Heisenbug matches the scope's example tier."}, "RapidMiner": {"member": true, "tier_ok": true, "why": "Data mining and ML platform with origins around 2001 (YALE), listed in the Data mining ML software category. Heisenbug is plausible."}, "OpenCV": {"member": true, "tier_ok": true, "why": "Computer vision library first released in 2000, with a Wikipedia article. Widely known, so npe is plausible. 'Open Source Computer Vision' is an expansion alias."}}
+stderr: usage: 6191 in, 4637 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py classic-ai-program score  [0s, exit 0]
+classic-ai-program: precision 95% (19/20), tier ok 17/20
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py classic-ai-program sample  [0s, exit 0]
+classic-ai-program: sampled 20 of 173 unconfirmed answers -> scripts/bank/mined/classic-ai-program/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py classic-ai-program score  [0s, exit 0]
+classic-ai-program: precision 95% (19/20), tier ok 17/20
+

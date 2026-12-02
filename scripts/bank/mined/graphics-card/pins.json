@@ -1,0 +1,26 @@
+{
+ "bitflip": {
+  "name": "Cromemco Dazzler",
+  "why": "A 1976 S-100 color graphics board for the Altair-era hobbyist scene, real and well documented but one almost nobody would type."
+ },
+ "womm": [],
+ "womm_none": "The proposed picks (Voodoo2, RIVA TNT, ATI Rage, S3 ViRGE, Matrox Mystique) are sincere 90s-nostalgia answers that tech-literate players type as plain knowledge, and none is known as an in-joke or insider shibboleth.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "PC Weasel 2000",
+    "why": "A headless-server card that fakes a VGA adapter and redirects the console over serial, a real oddity almost nobody would think of."
+   },
+   {
+    "name": "NeXTdimension",
+    "why": "A 1991 i860-based color accelerator board for NeXT cube workstations, real and verifiable but known only to NeXT fans."
+   },
+   {
+    "name": "IBM 8514/A",
+    "why": "IBM's 1987 fixed-function 2D accelerator that preceded XGA, a deep cut but one that retro-PC players do reach for."
+   }
+  ],
+  "womm": []
+ },
+ "womm_dropped": []
+}

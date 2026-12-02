@@ -1,0 +1,152 @@
+{
+ "sigint-codename": [
+  {
+   "name": "EternalBlue",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "EternalBlue (Wikipedia Category:Computer security exploits (article titles))"
+  },
+  {
+   "name": "DoublePulsar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DoublePulsar (Wikipedia Category:Computer security exploits (article titles))"
+  },
+  {
+   "name": "Boundless Informant",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Boundless Informant (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "FAIRVIEW",
+   "aliases": [
+    "Fairview"
+   ],
+   "judge": "leak",
+   "evidence": "Fairview (surveillance program) (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Karma Police",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Karma Police (surveillance programme) (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "MAINWAY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MAINWAY (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "MUSCULAR",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "MUSCULAR (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Optic Nerve",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Optic Nerve (GCHQ) (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "PRISM",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "PRISM (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "PINWALE",
+   "aliases": [
+    "Pinwale"
+   ],
+   "judge": "leak",
+   "evidence": "Pinwale (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Squeaky Dolphin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Squeaky Dolphin (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Tempora",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Tempora (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "TURBINE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TURBINE (US government project) (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "XKeyscore",
+   "aliases": [
+    "XKEYSCORE"
+   ],
+   "judge": "off-by-one",
+   "evidence": "XKeyscore (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Sentry Eagle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sentry Eagle (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Dropmire",
+   "aliases": [
+    "DROPMIRE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dropmire (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "RAMPART-A",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RAMPART-A (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Operation Eikonal",
+   "aliases": [
+    "Eikonal"
+   ],
+   "judge": "race",
+   "evidence": "Operation Eikonal (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "ECHELON",
+   "aliases": [
+    "Echelon"
+   ],
+   "judge": "npe",
+   "evidence": "ECHELON (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Mastering the Internet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mastering the Internet (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Global Telecoms Exploitation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Global Telecoms Exploitation (Wikipedia Category:Privacy of telecommunications (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "ECHELON",
+  "XKeyscore",
+  "EternalBlue"
+ ],
+ "bitflip_candidates": [
+  "Squeaky Dolphin",
+  "Dropmire",
+  "Sentry Eagle"
+ ]
+}

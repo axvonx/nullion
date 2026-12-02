@@ -1,0 +1,31 @@
+{
+ "sigint-codename": [
+  {
+   "name": "ECHELON",
+   "aliases": [
+    "Echelon"
+   ],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "Revealed by journalists, not documents"
+  },
+  {
+   "name": "Perfect Citizen",
+   "aliases": [
+    "PERFECT CITIZEN"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "WSJ 2010, leaked contract documents"
+  },
+  {
+   "name": "Nitro Zeus",
+   "aliases": [
+    "NITRO ZEUS"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Source-leaked plan; NSA role unclear"
+  }
+ ]
+}

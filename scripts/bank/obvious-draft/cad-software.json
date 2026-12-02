@@ -1,0 +1,55 @@
+[
+ {
+  "name": "AutoCAD",
+  "aliases": [
+   "Auto CAD",
+   "Autodesk AutoCAD",
+   "ACAD"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SolidWorks",
+  "aliases": [
+   "Solid Works",
+   "SolidWorks 3D CAD",
+   "SW"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "FreeCAD",
+  "aliases": [
+   "Free CAD"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Fusion 360",
+  "aliases": [
+   "Fusion",
+   "Autodesk Fusion",
+   "Fusion360",
+   "Autodesk Fusion 360"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KiCad",
+  "aliases": [
+   "Ki-CAD",
+   "Kicad",
+   "Ki CAD"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SketchUp",
+  "aliases": [
+   "Sketch Up",
+   "Google SketchUp",
+   "Trimble SketchUp"
+  ],
+  "tier": "npe"
+ }
+]

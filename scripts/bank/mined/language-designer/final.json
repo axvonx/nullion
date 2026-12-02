@@ -1,0 +1,1108 @@
+{
+ "language-designer": [
+  {
+   "name": "Adin Falkoff",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Adriaan van Wijngaarden",
+   "aliases": [
+    "Aad van Wijngaarden",
+    "van Wijngaarden"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alain Colmerauer",
+   "aliases": [
+    "Colmerauer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Alan Kay",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Alan Perlis",
+   "aliases": [
+    "Alan J. Perlis"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Alfred Aho",
+   "aliases": [
+    "Al Aho",
+    "Alfred V. Aho"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Anders Hejlsberg",
+   "aliases": [
+    "Hejlsberg"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Andrey Yershov",
+   "aliases": [
+    "Andrei Ershov",
+    "Andrey Ershov",
+    "Andrei Yershov"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Anthony James Barr",
+   "aliases": [
+    "Jim Barr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arthur Whitney",
+   "aliases": [
+    "Arthur Whitney (computer scientist)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Barbara Liskov",
+   "aliases": [
+    "Liskov"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Benoît Minisini",
+   "aliases": [
+    "Benoit Minisini"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bertrand Meyer",
+   "aliases": [
+    "Meyer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bjarne Stroustrup",
+   "aliases": [
+    "Stroustrup"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Brad Cox",
+   "aliases": [
+    "Brad J. Cox"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Brian Kernighan",
+   "aliases": [
+    "Brian W. Kernighan",
+    "Kernighan"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Carl Sassenrath",
+   "aliases": [
+    "Sassenrath"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Charles H. Moore",
+   "aliases": [
+    "Chuck Moore",
+    "Charles Moore"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Christopher Strachey",
+   "aliases": [
+    "Strachey"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Craig Chambers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cynthia Solomon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "David H. Munro",
+   "aliases": [
+    "Dave Munro",
+    "David Munro"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "David J. Farber",
+   "aliases": [
+    "Dave Farber",
+    "David Farber"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "David Turner",
+   "aliases": [
+    "David A. Turner",
+    "David Turner (computer scientist)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dennis Ritchie",
+   "aliases": [
+    "Dennis M. Ritchie",
+    "Ritchie"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Don Sannella",
+   "aliases": [
+    "Donald Sannella"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Don Syme",
+   "aliases": [
+    "Donald Syme"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Donald Knuth",
+   "aliases": [
+    "Don Knuth"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Edsger W. Dijkstra",
+   "aliases": [
+    "Edsger Dijkstra",
+    "Dijkstra"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Eugene McDonnell",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Friedrich L. Bauer",
+   "aliases": [
+    "Friedrich Bauer",
+    "F. L. Bauer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gerald Jay Sussman",
+   "aliases": [
+    "Gerry Sussman",
+    "Gerald Sussman",
+    "Sussman"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Grace Hopper",
+   "aliases": [
+    "Grace Murray Hopper"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Greg Nelson",
+   "aliases": [
+    "Greg Nelson (computer scientist)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Guido van Rossum",
+   "aliases": [
+    "Guido",
+    "van Rossum"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Guy L. Steele Jr.",
+   "aliases": [
+    "Guy Steele",
+    "Guy L. Steele"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Heinz Rutishauser",
+   "aliases": [
+    "Rutishauser"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jacob T. Schwartz",
+   "aliases": [
+    "Jack Schwartz",
+    "Jacob Schwartz"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "James G. Mitchell",
+   "aliases": [
+    "James Mitchell"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "James Gosling",
+   "aliases": [
+    "Gosling"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Jean E. Sammet",
+   "aliases": [
+    "Jean Sammet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jean Ichbiah",
+   "aliases": [
+    "Ichbiah",
+    "Jean D. Ichbiah"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jeff Bezanson",
+   "aliases": [
+    "Bezanson"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Jeremy Ashkenas",
+   "aliases": [
+    "Ashkenas"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Joe Armstrong",
+   "aliases": [
+    "Joe Armstrong (programmer)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "John Backus",
+   "aliases": [
+    "Backus"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "John Chambers",
+   "aliases": [
+    "John Chambers (statistician)",
+    "John M. Chambers"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "John G. Kemeny",
+   "aliases": [
+    "John Kemeny",
+    "Kemeny"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "John McCarthy",
+   "aliases": [
+    "John McCarthy (computer scientist)",
+    "McCarthy"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "John Ousterhout",
+   "aliases": [
+    "Ousterhout"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Joseph Henry Wegstein",
+   "aliases": [
+    "Joseph Wegstein"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kateryna Yushchenko",
+   "aliases": [
+    "Katerina Yushchenko",
+    "Kateryna Yushchenko (scientist)",
+    "Ekaterina Yushchenko"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Ken Thompson",
+   "aliases": [
+    "Kenneth Thompson"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Kenneth E. Iverson",
+   "aliases": [
+    "Ken Iverson",
+    "Kenneth Iverson"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Klaus Samelson",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Konrad Zuse",
+   "aliases": [
+    "Zuse"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kristen Nygaard",
+   "aliases": [
+    "Nygaard"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Larry Wall",
+   "aliases": [
+    "Wall"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Martin Odersky",
+   "aliases": [
+    "Odersky"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Martin Richards",
+   "aliases": [
+    "Martin Richards (computer scientist)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mike Cowlishaw",
+   "aliases": [
+    "Michael Cowlishaw",
+    "Cowlishaw"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Niklaus Wirth",
+   "aliases": [
+    "Wirth"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Ole-Johan Dahl",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Paul Graham",
+   "aliases": [
+    "Paul Graham (programmer)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Peter J. Weinberger",
+   "aliases": [
+    "Peter Weinberger"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Peter Naur",
+   "aliases": [
+    "Naur"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ralph Griswold",
+   "aliases": [
+    "Griswold",
+    "Ralph E. Griswold"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rasmus Lerdorf",
+   "aliases": [
+    "Lerdorf"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Rich Hickey",
+   "aliases": [
+    "Hickey"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rob Pike",
+   "aliases": [
+    "Robert Pike"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Robert Fourer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Robert Griesemer",
+   "aliases": [
+    "Griesemer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Roberto Ierusalimschy",
+   "aliases": [
+    "Ierusalimschy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Robin Milner",
+   "aliases": [
+    "Milner"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Robin Popplestone",
+   "aliases": [
+    "Popplestone"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rod Burstall",
+   "aliases": [
+    "Rodney Burstall",
+    "Burstall"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Roger Hui",
+   "aliases": [
+    "Roger K. W. Hui"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seymour Papert",
+   "aliases": [
+    "Papert"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Stephen R. Bourne",
+   "aliases": [
+    "Stephen Bourne",
+    "Steve Bourne"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stephen Wolfram",
+   "aliases": [
+    "Wolfram"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Thomas E. Kurtz",
+   "aliases": [
+    "Thomas Kurtz",
+    "Tom Kurtz"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Valentin Turchin",
+   "aliases": [
+    "Turchin",
+    "Valentin Turchyn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Walter Bright",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Xavier Leroy",
+   "aliases": [
+    "Leroy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Yukihiro Matsumoto",
+   "aliases": [
+    "Matz",
+    "Matsumoto"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Luca Cardelli",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Per Brinch Hansen",
+   "aliases": [
+    "Brinch Hansen"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Peter Landin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tony Hoare",
+   "aliases": [
+    "C. A. R. Hoare",
+    "Charles Antony Richard Hoare"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Philip Wadler",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Simon Peyton Jones",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Paul Hudak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Matthew Flatt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jürg Gutknecht",
+   "aliases": [
+    "Jurg Gutknecht"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wally Feurzeig",
+   "aliases": [
+    "Walter Feurzeig"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Christophe de Dinechin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ross Ihaka",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Robert Gentleman",
+   "aliases": [
+    "Robert Gentleman (statistician)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Terry A. Davis",
+   "aliases": [
+    "Terry Davis"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "David Korn",
+   "aliases": [
+    "David Korn (computer scientist)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ken Knowlton",
+   "aliases": [
+    "Kenneth Knowlton"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gerard J. Holzmann",
+   "aliases": [
+    "Gerard Holzmann"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brian Reid",
+   "aliases": [
+    "Brian Reid (computer scientist)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Adele Goldberg",
+   "aliases": [
+    "Adele Goldberg (computer scientist)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Alan H. Borning",
+   "aliases": [
+    "Alan Borning"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Anthony C. Hearn",
+   "aliases": [
+    "Anthony Hearn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arvind",
+   "aliases": [
+    "Arvind (computer scientist)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "John Warnock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "David Ungar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Donald Chamberlin",
+   "aliases": [
+    "Don Chamberlin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gregor Kiczales",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "John C. Reynolds",
+   "aliases": [
+    "John Reynolds"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "John Hughes (computer scientist)",
+   "aliases": [
+    "John Hughes"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "John Launchbury",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "John Mauchly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Matthias Felleisen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Robert Kowalski",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tim Berners-Lee",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "William Wulf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jim Horning",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hundred Rabbits",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chris Lattner",
+   "aliases": [
+    "Christopher Lattner",
+    "Lattner"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Lars Bak",
+   "aliases": [
+    "Lars Bak (computer programmer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Herbert A. Simon",
+   "aliases": [
+    "Herbert Simon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bernard Galler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CODASYL",
+   "aliases": [
+    "Conference on Data Systems Languages"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hermann Bottenbruch",
+   "aliases": [
+    "Bottenbruch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Charles Leonard Hamblin",
+   "aliases": [
+    "Charles Hamblin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harold V. McIntosh",
+   "aliases": [
+    "Harold McIntosh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "John Amsden Starkweather",
+   "aliases": [
+    "John Starkweather"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mike Woodger",
+   "aliases": [
+    "Michael Woodger"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Why the lucky stiff",
+   "aliases": [
+    "_why"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Max Mathews",
+   "aliases": [
+    "Max V. Mathews"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "John M. Scholes",
+   "aliases": [
+    "John Scholes"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kathleen Booth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Conor McBride",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brendan Eich",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Tom Duff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Butler Lampson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Charles Geschke",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pat Hanrahan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Alan Edelman",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Charles E. Leiserson",
+   "aliases": [
+    "Charles Leiserson"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Katherine Yelick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Guy Blelloch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Robert L. Cook",
+   "aliases": [
+    "Rob Cook"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Arthur Whitney",
+    "b": "David Turner",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arthur Whitney",
+    "b": "Arvind",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "David H. Munro",
+    "b": "David Turner",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "David H. Munro",
+    "b": "David Ungar",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "David J. Farber",
+    "b": "David Turner",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "David Turner",
+    "b": "David Korn",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "David Turner",
+    "b": "Arvind",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Greg Nelson",
+    "b": "Arvind",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "John Chambers",
+    "b": "John M. Scholes",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "John McCarthy",
+    "b": "John Hughes (computer scientist)",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Larry Wall",
+    "b": "Wally Feurzeig",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Martin Richards",
+    "b": "Brian Reid",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Martin Richards",
+    "b": "Arvind",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "David Korn",
+    "b": "Brian Reid",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "David Korn",
+    "b": "Arvind",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brian Reid",
+    "b": "Arvind",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,1480 @@
+{
+ "music-software": [
+  {
+   "name": "Bitwig Studio",
+   "aliases": [
+    "Bitwig"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Pianoteq",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DarkWave Studio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Audacity",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cakewalk",
+   "aliases": [
+    "Cakewalk Sonar",
+    "Cakewalk by BandLab",
+    "Sonar",
+    "Cakewalk (sequencer)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LMMS",
+   "aliases": [
+    "Linux MultiMedia Studio"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MuseScore",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OpenMPT",
+   "aliases": [
+    "Open ModPlug Tracker",
+    "ModPlug Tracker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TuxGuitar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Euterpea",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YampaSynth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Haskore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "csound-expression",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FastTracker 2",
+   "aliases": [
+    "FastTracker II",
+    "FT2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Impulse Tracker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jeskola Buzz",
+   "aliases": [
+    "Buzz"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Buzztrax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MilkyTracker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NoiseTracker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OctaMED",
+   "aliases": [
+    "MED"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ProTracker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Renoise",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Scream Tracker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SoundTracker",
+   "aliases": [
+    "SoundTracker (Unix)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SunVox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ultimate Soundtracker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ableton Live",
+   "aliases": [
+    "Ableton"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Acid Pro",
+   "aliases": [
+    "ACID"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Adobe Audition",
+   "aliases": [
+    "Audition",
+    "Cool Edit Pro"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Anvil Studio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ardour",
+   "aliases": [
+    "Ardour (software)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Audiotool",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BandLab",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cubase",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Digital Performer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ensoniq Paris",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FL Studio",
+   "aliases": [
+    "FL Studio Mobile",
+    "Fruity Loops"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Fugue Machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harrison Mixbus",
+   "aliases": [
+    "Mixbus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HighC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KRISTAL Audio Engine",
+   "aliases": [
+    "KRISTAL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Logic Pro",
+   "aliases": [
+    "Logic Studio",
+    "Logic"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Magix Music Maker",
+   "aliases": [
+    "Music Maker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Making Waves",
+   "aliases": [
+    "Making Waves (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mixcraft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MuLab",
+   "aliases": [
+    "MuLab (MuTools)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MultitrackStudio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MusE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "n-Track Studio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pro Tools",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Qtractor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Reaper",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Reason",
+   "aliases": [
+    "Reason (software)",
+    "Reason Studios"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Rosegarden",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SAWStudio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Samplitude",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sound Forge",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SoundDroid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Soundtrap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nuendo",
+   "aliases": [
+    "Steinberg Nuendo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tracktion Waveform",
+   "aliases": [
+    "Waveform",
+    "Tracktion"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WaveLab",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zynewave Podium",
+   "aliases": [
+    "Podium"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aegis Sonix",
+   "aliases": [
+    "Sonix"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Capella",
+   "aliases": [
+    "Capella (notation program)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Common Music Notation",
+   "aliases": [
+    "CMN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ConcertWare",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deluxe Music Construction Set",
+   "aliases": [
+    "DMCS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Denemo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dorico",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Encore",
+   "aliases": [
+    "Encore (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Finale",
+   "aliases": [
+    "Finale (scorewriter)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Forte",
+   "aliases": [
+    "Forte (notation program)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gregorio",
+   "aliases": [
+    "Gregorio (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Guitar Pro",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hyperscore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Igor Engraver",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Impro-Visor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LilyPond",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Master Tracks Pro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mosaic",
+   "aliases": [
+    "Mosaic notation program"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mozart",
+   "aliases": [
+    "Mozart (scorewriter)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mus2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MusEdit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MusiCAD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MusiXTeX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Music Construction Set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Music Write",
+   "aliases": [
+    "Philip's Music Writer",
+    "PMW"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MusicEase",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MusicPrinter Plus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Notation Composer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NoteEdit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NoteWorthy Composer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Noteflight",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Notion",
+   "aliases": [
+    "Notion (music software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Overture",
+   "aliases": [
+    "Overture (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SCORE",
+   "aliases": [
+    "SCORE (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ScoreCloud",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sibelius",
+   "aliases": [
+    "Sibelius (scorewriter)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SmartScore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StaffPad",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Note Processor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Akoustik Piano",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alter/Ego",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Animoog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AudioMulch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "B4 Organ II",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cantor",
+   "aliases": [
+    "Cantor (music software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CeVIO",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chipspeech",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ChucK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Common Lisp Music",
+   "aliases": [
+    "CLM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Csound",
+   "aliases": [
+    "hCsound"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DIN Is Noise",
+   "aliases": [
+    "DIN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Extempore",
+   "aliases": [
+    "Extempore (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Faust",
+   "aliases": [
+    "FAUST (programming language)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FluidSynth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HALion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Harmony Compiler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harmor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hauptwerk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hierarchical Music Specification Language",
+   "aliases": [
+    "HMSL"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Hydrogen",
+   "aliases": [
+    "Hydrogen (software)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Impromptu",
+   "aliases": [
+    "Impromptu (programming environment)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Integra Live",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JFugue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "jMusic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JSyn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jamstix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keykit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kontakt",
+   "aliases": [
+    "Kontakt (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kyma",
+   "aliases": [
+    "Kyma (sound design language)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LinuxSampler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Liquid Rhythm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Songsmith",
+   "aliases": [
+    "Microsoft Research Songsmith"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Music Macro Language",
+   "aliases": [
+    "MML"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Massive",
+   "aliases": [
+    "NI Massive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NotePerformer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nyquist",
+   "aliases": [
+    "Nyquist (programming language)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenMusic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orchidée",
+   "aliases": [
+    "Orchidee"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pure Data",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ReBirth RB-338",
+   "aliases": [
+    "ReBirth"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Reaktor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Real-time Cmix",
+   "aliases": [
+    "RTcmix"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sonic Pi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Spire",
+   "aliases": [
+    "Spire (synthesizer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Structured Audio Orchestra Language",
+   "aliases": [
+    "SAOL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Synth1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SynthEdit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SynthMaster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Synthesis Toolkit",
+   "aliases": [
+    "STK"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sytrus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VCV Rack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ZynAddSubFX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Max",
+   "aliases": [
+    "Max (programming language)",
+    "Max/MSP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MUSIC-N",
+   "aliases": [
+    "MUSIC V"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fairlight CMI",
+   "aliases": [
+    "Fairlight"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Synclavier",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BEAST",
+   "aliases": [
+    "BEAST (music composition)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BespokeSynth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ecasound",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GrandOrgue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mixxx",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Seq24",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ninjam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Band-in-a-Box",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Composers Desktop Project",
+   "aliases": [
+    "CDP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deckadance",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "djay",
+   "aliases": [
+    "Djay (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "eJay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Music 2000",
+   "aliases": [
+    "Music 3000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MTV Music Generator",
+   "aliases": [
+    "MTV Music Generator 2",
+    "MTV Music Generator 3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ReCycle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Traktor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VirtualDJ",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Conductive",
+   "aliases": [
+    "conductive-base"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "DrumCore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "LaLaVoice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Moog Model 15",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sinsy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Vocaloid",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SuperCollider",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SynthFont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Scratch Live",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Fostex Foundation 2000",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Maschine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Record",
+   "aliases": [
+    "Record (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Studio Pro",
+   "aliases": [
+    "Studio One"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Z-Maestro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Digital Image Processing with Sound",
+   "aliases": [
+    "DIPS"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "KORG DS-10",
+   "aliases": [
+    "DS-10"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sound Object Library",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Vanguard",
+   "aliases": [
+    "Vanguard (synthesizer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sweep",
+   "aliases": [
+    "Sweep (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IxiQuarks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Music Write ← Philip's Music Writer"
+  ],
+  "decisions": [
+   {
+    "a": "Cakewalk",
+    "b": "BandLab",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MuseScore",
+    "b": "MusE",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "csound-expression",
+    "b": "Csound",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Jeskola Buzz",
+    "b": "Buzztrax",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SoundTracker",
+    "b": "Ultimate Soundtracker",
+    "score": 1.42,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SoundTracker",
+    "b": "Soundtrap",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Magix Music Maker",
+    "b": "Music 2000",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MusE",
+    "b": "MusEdit",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Reason",
+    "b": "Record",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Capella",
+    "b": "Forte",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Capella",
+    "b": "Mosaic",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Common Music Notation",
+    "b": "Common Lisp Music",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Common Music Notation",
+    "b": "MUSIC-N",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Common Music Notation",
+    "b": "Music 2000",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Deluxe Music Construction Set",
+    "b": "Music Construction Set",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Deluxe Music Construction Set",
+    "b": "Music 2000",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Encore",
+    "b": "SCORE",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Encore",
+    "b": "Extempore",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Encore",
+    "b": "Record",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Forte",
+    "b": "Mosaic",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gregorio",
+    "b": "Record",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MusiCAD",
+    "b": "MusicEase",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MusiCAD",
+    "b": "MUSIC-N",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Music Construction Set",
+    "b": "Music 2000",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Music Write",
+    "b": "Philip's Music Writer",
+    "score": 1.78,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Music Write",
+    "b": "Music 2000",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Notion",
+    "b": "Cantor",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Notion",
+    "b": "Music 2000",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Overture",
+    "b": "SCORE",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Philip's Music Writer",
+    "b": "Music 2000",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCORE",
+    "b": "ScoreCloud",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCORE",
+    "b": "Sibelius",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCORE",
+    "b": "Record",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCORE",
+    "b": "Sweep",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cantor",
+    "b": "Music 2000",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Common Lisp Music",
+    "b": "Music 2000",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Faust",
+    "b": "Nyquist",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Faust",
+    "b": "Max",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hierarchical Music Specification Language",
+    "b": "Music 2000",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Music Macro Language",
+    "b": "Music 2000",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nyquist",
+    "b": "Max",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MUSIC-N",
+    "b": "Music 2000",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BEAST",
+    "b": "Music 2000",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Music 2000",
+    "b": "MTV Music Generator",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "music-software": [
+   "music",
+   "audio",
+   "synthesizer",
+   "sequencer"
+  ]
+ }
+}

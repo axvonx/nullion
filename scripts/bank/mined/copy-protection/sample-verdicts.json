@@ -1,0 +1,102 @@
+{
+ "BD+": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Blu-ray copy protection named in the copy-protection and CD/DVD copy-protection category lines and its article; matches the npe example tier."
+ },
+ "Encrypted Media Extensions": {
+  "member": true,
+  "tier_ok": true,
+  "why": "W3C standard for browser DRM, named in the DRM systems category line and its article. It is an interface standard, not a single API call, so it counts as a named standard."
+ },
+ "Protected Media Path": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows protected content path named in the DRM systems category line and its article. Specialist tier fits."
+ },
+ "Code wheel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named physical copy-protection kind listed in the scope's legacy sub-kinds and in the copy-protection category line."
+ },
+ "Broadcast flag": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ATSC broadcast flag DRM standard named in the DRM standards category line and its article. Specialist tier fits."
+ },
+ "Analog Protection System": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Formal name of Macrovision, named in the copy-protection category lines and its article. The formal name is less known than Macrovision, so a deeper tier is plausible."
+ },
+ "Tagès": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Obscure copy-protection scheme named in the copy-protection category lines and its article. Deep tier fits."
+ },
+ "Project DReaM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DRM project in the DRM standards category line and its article. Deep tier fits."
+ },
+ "CableCARD": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named cable conditional-access and DRM standard in the DRM systems category line and its article. It is widely known to US cable users, so npe fits better than race."
+ },
+ "Advanced Access Content System": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Full name of AACS, named in the copy-protection category lines and its article. Matches the npe example tier."
+ },
+ "MultiSwap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DRM system in the DRM systems category line and its article. Deep tier fits."
+ },
+ "Microsoft Warbird": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft's named protection/obfuscation DRM in the DRM systems category line and its article. Specialist tier fits."
+ },
+ "Speedlock": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Spectrum-era loader copy protection by Rob Northen, judged from knowledge; no source line in the evidence, and the only article shown is a namesake. Deep legacy tier fits."
+ },
+ "MagicGate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sony's DRM for Memory Stick, named in the DRM systems category line and its article. Specialist tier fits."
+ },
+ "Xtraview Encryption System": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DRM system in the DRM systems category line and its article. Deep tier fits."
+ },
+ "CD-Cops": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named CD copy-protection scheme in the copy-protection and CD/DVD category lines and its article. Deep tier fits."
+ },
+ "MV-Gard": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Macrovision-family copy protection in the copy-protection category line and its article. Deep tier fits."
+ },
+ "EuroCrypt": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Eurocrypt-M conditional-access/DRM system in the DRM systems category line and its article. Specialist tier fits."
+ },
+ "SecuROM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named disc protection in the copy-protection and CD/DVD category lines and its article. Matches the npe example tier."
+ },
+ "Denuvo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named software anti-piracy scheme in the DRM systems category line and its article. Matches the off-by-one example tier."
+ }
+}

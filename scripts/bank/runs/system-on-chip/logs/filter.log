@@ -1,0 +1,102 @@
+--- haiku call, 38s, exit 0, prompt 25652 chars, stdout 10477 chars
+judge":"race","src":true},{"name":"Qualcomm SDM660","aliases":["SDM660","Snapdragon 660"],"judge":"heisenbug","src":true},{"name":"Qualcomm SM8250","aliases":["SM8250","Snapdragon 865"],"judge":"race","src":true},{"name":"Qualcomm SC7180","aliases":["SC7180"],"judge":"heisenbug","src":true},{"name":"Qualcomm SC8280XP","aliases":["SC8280XP","Snapdragon 8cx Gen 3"],"judge":"heisenbug","src":true},{"name":"Qualcomm X1E80100","aliases":["X1E80100","Snapdragon X Elite"],"judge":"race","src":true},{"name":"Qualcomm IPQ8074","aliases":["IPQ8074"],"judge":"heisenbug","src":true},{"name":"Qualcomm IPQ806x","aliases":["IPQ8064"],"judge":"heisenbug","src":true},{"name":"Qualcomm QCS404","aliases":["QCS404"],"judge":"heisenbug","src":true},{"name":"NXP i.MX 6","aliases":["i.MX6","imx6q"],"judge":"race","src":true},{"name":"NXP i.MX 8M","aliases":["i.MX8M","imx8mq","imx8mm"],"judge":"race","src":true},{"name":"NXP i.MX 93","aliases":["imx93"],"judge":"heisenbug","src":true},{"name":"NXP i.MX 7","aliases":["imx7d"],"judge":"heisenbug","src":true},{"name":"NXP i.MX RT1050","aliases":["imxrt1050"],"judge":"heisenbug","src":true},{"name":"NXP LPC32xx","aliases":["LPC32xx"],"judge":"heisenbug","src":true},{"name":"Freescale Vybrid VF610","aliases":["VF610","Vybrid"],"judge":"heisenbug","src":true},{"name":"Apple Tegra241","aliases":["Tegra241"],"judge":"heisenbug","src":false}],"womm_candidates":["Tegra","OMAP","Rockchip RK3288"],"bitflip_candidates":["Vortex86","Nomadik","SigmaTel STMP3700"]}
+stderr: usage: 16635 in, 7128 out
+--- gemini via claude:claude-sonnet-5-5 call, 70s, exit 0, prompt 8028 chars, stdout 19684 chars
+":"heisenbug","src":true},
+{"name":"Axis ARTPEC-8","aliases":["ARTPEC-8"],"judge":"heisenbug","src":true},
+{"name":"Axis ARTPEC-9","aliases":["ARTPEC-9"],"judge":"heisenbug","src":true},
+{"name":"Samsung S3C64xx","aliases":["S3C6410"],"judge":"race","src":true},
+{"name":"Samsung S5PV210","aliases":["S5PV210","Hummingbird"],"judge":"race","src":true},
+{"name":"Pistachio","aliases":["Imagination Pistachio"],"judge":"heisenbug","src":true},
+{"name":"NXP LPC32xx","aliases":["LPC32xx"],"judge":"heisenbug","src":true},
+{"name":"TI Keystone","aliases":["Keystone SoC"],"judge":"race","src":true},
+{"name":"ST SPEAr","aliases":["SPEAr"],"judge":"heisenbug","src":true},
+{"name":"TI AM43xx","aliases":["AM43xx"],"judge":"race","src":true},
+{"name":"Marvell Dove","aliases":["Dove SoC"],"judge":"heisenbug","src":true},
+{"name":"Lantiq XWAY","aliases":["XRX200","Lantiq XRX200"],"judge":"heisenbug","src":true},
+{"name":"Broadcom BCM63xx","aliases":["BCM63xx"],"judge":"race","src":true},
+{"name":"Broadcom STB SoC","aliases":["Broadcom STB"],"judge":"heisenbug","src":true},
+{"name":"Atmel AT91","aliases":["AT91"],"judge":"race","src":true},
+{"name":"Cavium Octeon","aliases":["Octeon","Marvell Octeon"],"judge":"race","src":true},
+{"name":"APM X-Gene","aliases":["X-Gene"],"judge":"race","src":true},
+{"name":"Tegra241","aliases":["NVIDIA Grace","Grace"],"judge":"race","src":true}
+],
+"womm_candidates":["Tegra","OMAP","Apple M1"],
+"bitflip_candidates":["Sony Handheld Engine","Vortex86","Nomadik"]}}}
+stderr: usage: 16657 in, 13218 out
+--- haiku call, 20s, exit 0, prompt 33300 chars, stdout 4760 chars
+"aliases":[],"judge":"race","src":true},{"name":"RK3308","aliases":[],"judge":"heisenbug","src":true},{"name":"RK3326","aliases":[],"judge":"race","src":true},{"name":"RK3328","aliases":[],"judge":"race","src":true},{"name":"RK3368","aliases":[],"judge":"race","src":true},{"name":"RK3399","aliases":[],"judge":"npe","src":true},{"name":"RK3399Pro","aliases":[],"judge":"race","src":true},{"name":"RK3528","aliases":[],"judge":"race","src":true},{"name":"RK3562","aliases":[],"judge":"heisenbug","src":true},{"name":"RK3566","aliases":[],"judge":"leak","src":true},{"name":"RK3568","aliases":[],"judge":"leak","src":true},{"name":"RK3576","aliases":[],"judge":"race","src":true},{"name":"RK3588","aliases":["RK3588S"],"judge":"leak","src":true},{"name":"Allwinner A100","aliases":["sun50i-a100"],"judge":"race","src":true},{"name":"Allwinner A133","aliases":[],"judge":"heisenbug","src":true},{"name":"Allwinner A64","aliases":["sun50i-a64"],"judge":"npe","src":true},{"name":"Allwinner H5","aliases":[],"judge":"race","src":true},{"name":"Allwinner H6","aliases":[],"judge":"race","src":true},{"name":"Allwinner H616","aliases":["H618"],"judge":"race","src":true},{"name":"Allwinner H313","aliases":[],"judge":"heisenbug","src":true},{"name":"Allwinner H700","aliases":[],"judge":"heisenbug","src":true},{"name":"Allwinner A523","aliases":["A527","T527"],"judge":"heisenbug","src":true}],"womm_candidates":["RK3588","RK3399","Amlogic S905"],"bitflip_candidates":["QCS404","RK3308","Allwinner H700"]}
+stderr: usage: 21412 in, 3669 out
+--- gemini via claude:claude-sonnet-5-5 call, 21s, exit 0, prompt 8028 chars, stdout 5279 chars
+"Rockchip RK3399","aliases":["RK3399"],"judge":"npe","src":true},
+{"name":"Rockchip RK3399Pro","aliases":["RK3399Pro"],"judge":"race","src":true},
+{"name":"Rockchip RK3528","aliases":["RK3528"],"judge":"race","src":true},
+{"name":"Rockchip RK3562","aliases":["RK3562"],"judge":"heisenbug","src":true},
+{"name":"Rockchip RK3566","aliases":["RK3566"],"judge":"leak","src":true},
+{"name":"Rockchip RK3568","aliases":["RK3568"],"judge":"leak","src":true},
+{"name":"Rockchip RK3576","aliases":["RK3576"],"judge":"race","src":true},
+{"name":"Rockchip RK3588","aliases":["RK3588","RK3588S"],"judge":"leak","src":true},
+{"name":"Allwinner A64","aliases":["sun50i-a64"],"judge":"npe","src":true},
+{"name":"Allwinner A100","aliases":["sun50i-a100"],"judge":"heisenbug","src":true},
+{"name":"Allwinner A133","aliases":["A133"],"judge":"heisenbug","src":true},
+{"name":"Allwinner H5","aliases":["sun50i-h5"],"judge":"race","src":true},
+{"name":"Allwinner H6","aliases":["sun50i-h6"],"judge":"leak","src":true},
+{"name":"Allwinner H616","aliases":["sun50i-h616","H618","sun50i-h618"],"judge":"race","src":true},
+{"name":"Allwinner H313","aliases":["sun50i-h313"],"judge":"heisenbug","src":true},
+{"name":"Allwinner H700","aliases":["sun50i-h700"],"judge":"heisenbug","src":true},
+{"name":"Allwinner A523","aliases":["sun55i-a523","A527","T527"],"judge":"heisenbug","src":true}
+],
+"womm_candidates":["Rockchip RK3588","Rockchip RK3399","Allwinner A64"],
+"bitflip_candidates":["Rockchip PX30","QDU1000","SC7180"]}}}
+stderr: usage: 21434 in, 3788 out
+--- haiku call, 30s, exit 0, prompt 36900 chars, stdout 7081 chars
+iases":["t8011","Apple A10X"],"judge":"race","src":true},{"name":"Apple A11 Bionic","aliases":["t8015","Apple A11"],"judge":"leak","src":true},{"name":"Apple T2","aliases":["t8012"],"judge":"race","src":true},{"name":"Apple M1","aliases":["t8103"],"judge":"off-by-one","src":true},{"name":"Apple M1 Pro","aliases":["t6000"],"judge":"npe","src":true},{"name":"Apple M1 Max","aliases":["t6001"],"judge":"npe","src":true},{"name":"Apple M1 Ultra","aliases":["t6002"],"judge":"npe","src":true},{"name":"Apple M2","aliases":["t8112"],"judge":"npe","src":true},{"name":"Apple M2 Pro","aliases":["t6020"],"judge":"leak","src":true},{"name":"Apple M2 Max","aliases":["t6021"],"judge":"leak","src":true},{"name":"Apple M2 Ultra","aliases":["t6022"],"judge":"leak","src":true},{"name":"Apple M3","aliases":["t8122"],"judge":"npe","src":true},{"name":"Apple M3 Pro","aliases":["t6030"],"judge":"leak","src":true},{"name":"Apple M3 Max","aliases":["t6031"],"judge":"leak","src":true},{"name":"Apple M3 Ultra","aliases":["t6032"],"judge":"leak","src":true},{"name":"Apple M4","aliases":["t8132"],"judge":"npe","src":true},{"name":"Versal","aliases":["Xilinx Versal","Versal ACAP"],"judge":"race","src":true},{"name":"Versal Net","aliases":["versal-net"],"judge":"heisenbug","src":true},{"name":"Zynq UltraScale+ MPSoC","aliases":["ZynqMP","Zynq UltraScale+"],"judge":"leak","src":true}],"womm_candidates":["Apple M1","Tegra X1","Zynq UltraScale+ MPSoC"],"bitflip_candidates":["Apple T2","Tegra X2","NXP LX2160A"]}
+stderr: usage: 24842 in, 5397 out
+--- gemini via claude:claude-sonnet-5-5 call, 34s, exit 0, prompt 8028 chars, stdout 8074 chars
+,"T8012"],"judge":"race","src":true},
+{"name":"Apple A11 Bionic","aliases":["t8015","T8015","Apple A11"],"judge":"leak","src":true},
+{"name":"Apple M1","aliases":["t8103","T8103"],"judge":"off-by-one","src":true},
+{"name":"Apple M1 Pro","aliases":["t6000","T6000"],"judge":"npe","src":true},
+{"name":"Apple M1 Max","aliases":["t6001","T6001"],"judge":"npe","src":true},
+{"name":"Apple M1 Ultra","aliases":["t6002","T6002"],"judge":"npe","src":true},
+{"name":"Apple M2","aliases":["t8112","T8112"],"judge":"npe","src":true},
+{"name":"Apple M2 Pro","aliases":["t6020","T6020"],"judge":"npe","src":true},
+{"name":"Apple M2 Max","aliases":["t6021","T6021"],"judge":"npe","src":true},
+{"name":"Apple M2 Ultra","aliases":["t6022","T6022"],"judge":"npe","src":true},
+{"name":"Apple M3","aliases":["t8122","T8122"],"judge":"npe","src":true},
+{"name":"Apple M3 Pro","aliases":["t6030","T6030"],"judge":"npe","src":true},
+{"name":"Apple M3 Max","aliases":["t6031","T6031"],"judge":"npe","src":true},
+{"name":"Apple M4","aliases":["t8132","T8132"],"judge":"npe","src":true},
+{"name":"Zynq UltraScale+ MPSoC","aliases":["zynqmp","ZynqMP","Zynq UltraScale+"],"judge":"race","src":true},
+{"name":"Versal","aliases":["Xilinx Versal","Versal ACAP"],"judge":"race","src":true},
+{"name":"Versal Net","aliases":["versal-net","Versal AI Edge"],"judge":"heisenbug","src":true}
+],
+"womm_candidates": ["Apple T2","Tegra X1","Zynq UltraScale+ MPSoC"],
+"bitflip_candidates": ["NXP LX2160A","NXP S32V234","MediaTek MT7622"]}}}
+stderr: usage: 24864 in, 6051 out
+--- gemini via claude:claude-sonnet-5-5 call, 31s, exit 0, prompt 8028 chars, stdout 7980 chars
+nbug","src":true},
+{"name":"RZ/G2E","aliases":["r8a774c0"],"judge":"heisenbug","src":true},
+{"name":"RZ/G2UL","aliases":["r9a07g043"],"judge":"heisenbug","src":true},
+{"name":"RZ/V2L","aliases":["r9a07g054"],"judge":"heisenbug","src":true},
+{"name":"RZ/V2H","aliases":["r9a09g057"],"judge":"heisenbug","src":true},
+{"name":"RZ/T2H","aliases":["r9a09g077"],"judge":"heisenbug","src":true},
+{"name":"TI AM62x","aliases":["AM62x","AM625","k3-am62"],"judge":"race","src":true},
+{"name":"TI AM64x","aliases":["AM64x","AM642","k3-am64"],"judge":"race","src":true},
+{"name":"TI AM65x","aliases":["AM65x","AM654","k3-am65"],"judge":"race","src":true},
+{"name":"TI AM62A","aliases":["AM62Ax","k3-am62a"],"judge":"heisenbug","src":true},
+{"name":"TI AM62P","aliases":["AM62Px","k3-am62p"],"judge":"heisenbug","src":true},
+{"name":"TI AM68","aliases":["AM68x"],"judge":"heisenbug","src":true},
+{"name":"TI AM69","aliases":["AM69x"],"judge":"heisenbug","src":true},
+{"name":"TI J721E","aliases":["k3-j721e","TDA4VM"],"judge":"heisenbug","src":true},
+{"name":"TI J7200","aliases":["k3-j7200"],"judge":"heisenbug","src":true},
+{"name":"TI J721S2","aliases":["k3-j721s2"],"judge":"heisenbug","src":true},
+{"name":"TI J784S4","aliases":["k3-j784s4"],"judge":"heisenbug","src":true},
+{"name":"TI J722S","aliases":["k3-j722s"],"judge":"heisenbug","src":true}
+],
+"womm_candidates": ["Freedom U540","Apple T2","Vortex86"],
+"bitflip_candidates": ["Nomadik","Sony Handheld Engine","Motorola X8 Mobile Computing System"]}}}
+stderr: usage: 15136 in, 5587 out
+--- haiku call, 32s, exit 0, prompt 24227 chars, stdout 8456 chars
+:true},{"name":"RZ/V2L","aliases":["r9a07g054"],"judge":"heisenbug","src":true},{"name":"RZ/G3S","aliases":["rzg3s","r9a08g045"],"judge":"heisenbug","src":true},{"name":"RZ/V2H","aliases":["rzv2h","r9a09g057"],"judge":"heisenbug","src":true},{"name":"RZ/V2N","aliases":["rzv2n","r9a09g056"],"judge":"heisenbug","src":true},{"name":"RZ/T2H","aliases":["rzt2h","r9a09g077"],"judge":"heisenbug","src":true},{"name":"RZ/N2H","aliases":["rzn2h","r9a09g087"],"judge":"heisenbug","src":true},{"name":"TI AM62x","aliases":["AM62","AM625","k3-am62"],"judge":"race","src":true},{"name":"TI AM62A","aliases":["AM62A","AM62A7"],"judge":"heisenbug","src":true},{"name":"TI AM62P","aliases":["AM62P","AM62P5"],"judge":"heisenbug","src":true},{"name":"TI AM64x","aliases":["AM64","AM642"],"judge":"race","src":true},{"name":"TI AM65x","aliases":["AM65","AM654"],"judge":"heisenbug","src":true},{"name":"TI AM68","aliases":["AM68"],"judge":"heisenbug","src":true},{"name":"TI AM69","aliases":["AM69"],"judge":"heisenbug","src":true},{"name":"TI J721E","aliases":["J721E","TDA4VM"],"judge":"heisenbug","src":true},{"name":"TI J7200","aliases":["J7200"],"judge":"heisenbug","src":true},{"name":"TI J721S2","aliases":["J721S2"],"judge":"heisenbug","src":true},{"name":"TI J722S","aliases":["J722S"],"judge":"heisenbug","src":true},{"name":"TI J784S4","aliases":["J784S4"],"judge":"heisenbug","src":true}],"womm_candidates":["Tegra","OMAP","Apple T2"],"bitflip_candidates":["Sony Handheld Engine","Vortex86","NovaThor"]}
+stderr: usage: 15114 in, 5840 out

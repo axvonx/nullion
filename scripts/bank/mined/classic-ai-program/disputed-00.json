@@ -1,0 +1,334 @@
+[
+ {
+  "name": "Rog-O-Matic",
+  "a": {
+   "name": "Rog-O-Matic",
+   "aliases": [
+    "Rogomatic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rog-O-Matic (Wikipedia Category:Game artificial intelligence (article titles))"
+  },
+  "b": {
+   "name": "Rog-O-Matic",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rog-O-Matic (Wikipedia Category:Game artificial intelligence (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jabberwacky",
+  "a": {
+   "name": "Jabberwacky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jabberwacky (Wikipedia Category:Chatbots (article titles))"
+  },
+  "b": {
+   "name": "Jabberwacky",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jabberwacky (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HOL",
+  "a": {
+   "name": "HOL",
+   "aliases": [
+    "HOL proof assistant"
+   ],
+   "judge": "race",
+   "evidence": "HOL Light (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MACE",
+  "a": {
+   "name": "MACE",
+   "aliases": [
+    "Models And Counter-Examples"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Models And Counter-Examples (Wikipedia Category:Free theorem provers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Waffles",
+  "a": {
+   "name": "Waffles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Waffles (machine learning) (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mlpy",
+  "a": {
+   "name": "mlpy",
+   "aliases": [
+    "Mlpy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mlpy (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ADALINE",
+  "a": {
+   "name": "ADALINE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ADALINE (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Perceptron",
+  "a": {
+   "name": "Perceptron",
+   "aliases": [
+    "Mark I Perceptron"
+   ],
+   "judge": "npe",
+   "evidence": "Multilayer perceptron (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lernmatrix",
+  "a": {
+   "name": "Lernmatrix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lernmatrix (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Infer.NET",
+  "a": {
+   "name": "Infer.NET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Infer.NET (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Deep Blue",
+  "a": null,
+  "b": {
+   "name": "Deep Blue",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hearsay-II",
+  "a": null,
+  "b": {
+   "name": "Hearsay-II",
+   "aliases": [
+    "HEARSAY-II"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DUAL",
+  "a": null,
+  "b": {
+   "name": "DUAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DUAL (cognitive architecture) (Wikipedia Category:Cognitive architecture (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Advice taker",
+  "a": null,
+  "b": {
+   "name": "Advice taker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Advice taker (Wikipedia Category:History of artificial intelligence (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Radiant AI",
+  "a": null,
+  "b": {
+   "name": "Radiant AI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Radiant AI (Wikipedia Category:Game artificial intelligence (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Virtual Woman",
+  "a": null,
+  "b": {
+   "name": "Virtual Woman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Virtual Woman (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lenny",
+  "a": null,
+  "b": {
+   "name": "Lenny",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lenny (chatbot) (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mlpack",
+  "a": null,
+  "b": {
+   "name": "Mlpack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mlpack (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Never-Ending Language Learning",
+  "a": null,
+  "b": {
+   "name": "Never-Ending Language Learning",
+   "aliases": [
+    "NELL"
+   ],
+   "judge": "race",
+   "evidence": "Never-Ending Language Learning (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PSIPRED",
+  "a": null,
+  "b": {
+   "name": "PSIPRED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PSIPRED (Wikipedia Category:Data mining and machine learning software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jpred",
+  "a": null,
+  "b": {
+   "name": "Jpred",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jpred (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XSB",
+  "a": null,
+  "b": {
+   "name": "XSB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XSB (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "YAP",
+  "a": null,
+  "b": {
+   "name": "YAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "YAP (Prolog) (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Parlog",
+  "a": null,
+  "b": {
+   "name": "Parlog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parlog (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "KL1",
+  "a": null,
+  "b": {
+   "name": "KL1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KL1 (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fril",
+  "a": null,
+  "b": {
+   "name": "Fril",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fril (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Flora-2",
+  "a": null,
+  "b": {
+   "name": "Flora-2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flora-2 (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ProbLog",
+  "a": null,
+  "b": {
+   "name": "ProbLog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProbLog (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,165 @@
+{
+ "map-software": [
+  {
+   "name": "sits",
+   "aliases": [
+    "sits: Satellite Image Time Series Analysis on Earth Observation Data Cubes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sits (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "spatstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "spatstat (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "sp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sp (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "stars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stars (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "terra",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "terra (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "tmap",
+   "aliases": [
+    "tmaptools"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tmap (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "tippecanoe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tippecanoe (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "titiler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "titiler (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "t-rex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "t-rex (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "uDig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "uDig (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "valhalla",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "valhalla (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "what3words",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "what3words (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "whitebox",
+   "aliases": [
+    "WhiteboxTools",
+    "whiteboxR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "whitebox (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "koop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "koop (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "featureserver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "featureserver (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "fiona",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fiona (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "geojson.io",
+   "aliases": [
+    "geojsonio-cli"
+   ],
+   "judge": "race",
+   "evidence": "geojson.io (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "geojson-vt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "geojson-vt (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "mapshaper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mapshaper (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "supercluster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "supercluster (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "umap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "umap (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "natural earth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "natural earth (src/awesome-geojson/README.md (registry lines))"
+  },
+  {
+   "name": "turf",
+   "aliases": [
+    "Turf.js",
+    "turf-swift",
+    "turf_dart"
+   ],
+   "judge": "race",
+   "evidence": "turf-swift (src/awesome-geospatial/README.md (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "tippecanoe",
+  "valhalla",
+  "what3words"
+ ],
+ "bitflip_candidates": [
+  "t-rex",
+  "supercluster",
+  "uDig"
+ ]
+}

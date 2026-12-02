@@ -1,0 +1,375 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: CMS, content management system, website builder, blog.
+
+## cms
+
+151 candidates; 124 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Contentful ⚠ counts said off-by-one | 2 | 429 | 266 | 1.00 | leak | judge (override) | leak | — |
+| Webs ⚠ counts said off-by-one | 2 | 157 | 176 | 1.00 | race | judge (override) | race | — |
+| Micro.blog ⚠ counts said npe | 0 | 422 | 125 | 0.77 | heisenbug | judge (override) | heisenbug | — |
+| Known ⚠ counts said npe | 2 | 0 | 182 | 0.60 | heisenbug | judge (override) | heisenbug | — |
+| Blogger | 0 | 41 | 35 | 0.57 | npe | counts | npe | — |
+| Discourse | 0 | 20 | 15 | 0.45 | leak | counts | leak | — |
+| Medium | 0 | 4 | 54 | 0.44 | leak | counts | npe | — |
+| WordPress ⚠ counts said leak | 0 | 8 | 13 | 0.38 | off-by-one | judge (override) | off-by-one | — |
+| Drupal | 0 | 9 | 6 | 0.33 | off-by-one | judge | off-by-one | — |
+| Tumblr | 0 | 4 | 7 | 0.29 | npe | judge | npe | — |
+| DNN | 0 | 0 | 28 | 0.26 | race | counts | race | — |
+| Episerver | 0 | 3 | 6 | 0.26 | race | judge | race | — |
+| Joomla | 0 | 2 | 4 | 0.21 | off-by-one | judge | off-by-one | — |
+| Orchard Project | 0 | 1 | 6 | 0.21 | heisenbug | judge | heisenbug | — |
+| October CMS | 0 | 5 | 1 | 0.20 | race | judge | race | — |
+| Vanilla Forums | 0 | 0 | 11 | 0.19 | heisenbug | counts | race | — |
+| LiveJournal | 0 | 0 | 5 | 0.14 | npe | judge | npe | — |
+| Apache Roller | 0 | 0 | 4 | 0.12 | heisenbug | judge | heisenbug | — |
+| TYPO3 | 0 | 1 | 1 | 0.11 | leak | judge | leak | — |
+| Ghost | 0 | 0 | 2 | 0.08 | npe | judge | npe | — |
+| Sanity | 0 | 0 | 2 | 0.08 | race | judge | race | — |
+| Tripod | 0 | 0 | 2 | 0.08 | race | judge | race | — |
+| Bricolage | 0 | 1 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
+| Django CMS | 0 | 1 | 0 | 0.05 | race | judge | race | — |
+| Omeka | 0 | 1 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
+| Plone | 0 | 1 | 0 | 0.05 | leak | judge | leak | — |
+| Serendipity | 0 | 1 | 0 | 0.05 | race | judge | race | — |
+| Sitecore | 0 | 1 | 0 | 0.05 | race | judge | race | — |
+| Backdrop CMS | 0 | 0 | 1 | 0.05 | race | judge | race | — |
+| Slash | 0 | 0 | 1 | 0.05 | heisenbug | judge | heisenbug | — |
+| Subtext | 0 | 0 | 1 | 0.05 | heisenbug | judge | heisenbug | — |
+| Alchemy CMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ametys CMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ArsDigita Community System ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| b2evolution ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BEdita ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Big Medium ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Blosxom | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| Bolt ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| C1 CMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CMS Made Simple ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| CMSimple ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Composr CMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Concrete CMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ContentBox Modular CMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| dotCMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dotclear ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dreamwidth ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| eZ Publish ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Enonic XP ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ExpressionEngine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Geeklog ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GetSimple CMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Grav ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Greymatter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ImpressCMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ImpressPages ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ibexa DXP ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jamroom ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kentico ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| LifeType ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Liferay ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| MODX ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Magento ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Magnolia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mambo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mediasurface ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Midgard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MojoPortal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Movable Type ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Newscoop ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nucleus CMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Novius OS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| OpenCms ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| osCommerce ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Overblog ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PHP-Fusion ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PHP-Nuke ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Phire CMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pimcore ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Pixie ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pressbooks ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| PrestaShop ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| ProcessWire ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Radio UserLand ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SPIP ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Silex ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Silverstripe CMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| StoryServer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Textpattern ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Tistory ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Typepad ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| UCoz ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Umbraco ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Wagtail ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| WebGUI ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| WebMaker CMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Webnode ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Wix ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| XOOPS ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Zen Cart ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Zesty.io ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Flarum ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| MyBB ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| phpBB ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Phorum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Simple Machines Forum ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| vBulletin ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| XenForo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| FUDforum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Beehive Forum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Discuz! ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ikonboard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Invision Community ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| WooCommerce ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| OpenCart ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Shopware ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Spree Commerce ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jimdo ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Weebly ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Webflow ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Moonfruit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yola ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Breezi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Google Sites ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Google Page Creator ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SiteW ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TOWeb ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PageCloud ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Adobe Muse ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Microweber ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TeamSite ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Microsoft Content Management Server ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| OU Campus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Censhare ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cloud CMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Telligent Community ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Squarespace ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| VirtueMart ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| EZGenerator ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NetObjects Fusion ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Jadu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Shopify ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Craft CMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Strapi ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| commercetools ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tiki Wiki CMS Groupware ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GeoCities ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Plumi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ariadne ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Armstrong ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Contentful (counts said off-by-one, now leak), Known (counts said npe, now heisenbug), WordPress (counts said leak, now off-by-one), Micro.blog (counts said npe, now heisenbug), Webs (counts said off-by-one, now race)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## cms
+_Name a CMS or website builder_
+
+Works on my machine:
+- [ ] Joomla
+- [ ] Textpattern
+- [ ] Movable Type
+- [ ] Grav
+- [ ] Ghost
+- [ ] other: 
+
+Bit Flip:
+- [ ] Greymatter
+- [ ] Blosxom
+- [ ] Radio UserLand
+- [ ] ArsDigita Community System
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 7 |
+| harvest | done | 0 |
+| filter | done | 51 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 12 |
+| aliases | done | 45 |
+| recall | failed | 71 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## cms
+_Name a CMS or website builder_
+
+Works on my machine:
+- [ ] Joomla
+- [ ] Textpattern
+- [ ] Movable Type
+- [ ] Grav
+- [ ] Ghost
+- [ ] other: 
+
+Bit Flip:
+- [ ] Greymatter
+- [ ] Blosxom
+- [ ] Radio UserLand
+- [ ] ArsDigita Community System
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 7 |
+| harvest | done | 0 |
+| filter | done | 51 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 12 |
+| aliases | done | 45 |
+| recall | failed | 4 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## cms
+_Name a CMS or website builder_
+
+Works on my machine:
+- [ ] Joomla
+- [ ] Textpattern
+- [ ] Movable Type
+- [ ] Grav
+- [ ] Ghost
+- [ ] other: 
+
+Bit Flip:
+- [ ] Greymatter
+- [ ] Blosxom
+- [ ] Radio UserLand
+- [ ] ArsDigita Community System
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 7 |
+| harvest | done | 0 |
+| filter | done | 51 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 12 |
+| aliases | done | 45 |
+| recall | failed | 35 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-12-02 23:47 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/cms.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine are PRELIMINARY (Blosxom; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 141, pass B kept 145 of 1189 harvested lines |
+| obvious coverage | PASS | 23/23 obvious answers accepted |
+| head recall | PASS | head 25/26 well-known probe answers playable (96%, bar 75% for claude-sonnet-5-5); all depths 45/60 (75%); 15 Inbox-only, 0 added to the Inbox; misses: Kirby, Statamic, ClassicPress, Directus, Payload, Storyblok, Prismic, Habari, Framer, Duda, Carrd, NodeBB ... (design/recall/cms-probe.md) |
+| link coverage | PASS | 124/157 answers have an article (124 found now) (79%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
+| answer count | PASS | 157 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | no existing category shares 10% of its answers |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 5 | 5 |
+| Works on my machine | 0 | 0 |
+| Null pointer exception | 13 | 13 |
+| Memory leak | 17 | 17 |
+| Race condition | 40 | 40 |
+| Heisenbug | 81 | 81 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 47.
+
+Source gaps (report only, adopting a source is the owner's call): 15 listed answers the bank lacks; 9 proposed sources exist (design/source-audit/cms.md).
+
+### Preliminary picks (confirm or swap)
+
+- **Bit Flip: Blosxom**: Rael Dornfest's tiny single-file Perl blog engine kept posts as plain text files with no database, and almost nobody would type it, though it is real and well documented.
+- **Works on my machine: none**: No candidate passes all three tests: Joomla, Movable Type, Ghost and Grav are sincere answers any tech-literate player knows, Textpattern is only a mid-depth favourite with no in-joke reputation, and the rest are simply obscure.
+
+Contenders:
+
+- Bit Flip: Greymatter: Noah Grey's 2000 blog engine powered early weblogs and is real and verifiable, but old-web bloggers might still recall it.
+- Bit Flip: ArsDigita Community System: The dot-com-era open-source toolkit written in Tcl for AOLserver is genuinely exotic, but it is less clearly a CMS than the others.
+- Bit Flip: Radio UserLand: Dave Winer's early desktop-based blogging tool is a real historical oddity few would type, though it is slightly more remembered among blogging historians.
+- Works on my machine: PHP-Nuke: Old-web veterans bring it up for its infamous string of security holes, but many tech-literate players would type it sincerely, so it only nearly passes.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## cms
+_Name a CMS or website builder_
+
+Works on my machine:
+- [ ] Joomla
+- [ ] Textpattern
+- [ ] Movable Type
+- [ ] Grav
+- [ ] Ghost
+- [ ] other: 
+
+Bit Flip:
+- [ ] Greymatter
+- [ ] Blosxom
+- [ ] Radio UserLand
+- [ ] ArsDigita Community System
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 7 |
+| harvest | done | 0 |
+| filter | done | 51 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 12 |
+| aliases | done | 45 |
+| recall | done | 28 |
+| links | done | 0 |
+| precision | done | 8 |
+| search | done | 3 |
+| report | running |  |

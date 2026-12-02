@@ -1,0 +1,181 @@
+{
+ "id": "map-software",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-12-02T23:13:05+00:00",
+   "seconds": 12,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:13:17+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-12-02T23:13:17+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:13:18+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-12-02T23:13:18+00:00",
+   "seconds": 66,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:14:24+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-12-02T23:14:24+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:14:24+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-12-02T23:14:24+00:00",
+   "seconds": 44,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:15:08+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-12-02T23:15:08+00:00",
+   "seconds": 12,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:15:20+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-02T23:15:20+00:00",
+   "seconds": 60,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:16:21+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-12-02T23:44:54+00:00",
+   "seconds": 61,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:45:56+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-02T23:45:56+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:45:56+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-12-02T23:45:56+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:45:56+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-02T23:45:56+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:45:56+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-12-02T23:45:56+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0bb2aa1e+dirty",
+   "finished": "2026-12-02T23:45:56+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 381, pass B kept 326 of 2903 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "33/33 obvious answers accepted; skipped: ArcMap (its names match 2 different answers); Mapbox (its names match 2 different answers)"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "head 35/40 well-known probe answers playable (88%, bar 75% for claude-sonnet-5-5); all depths 107/126 (85%); 8 Inbox-only, 11 added to the Inbox; misses: SYMAP, Intergraph MGE, Maperitive, Tilemaker, Pelias, OpenTripPlanner, QField, Avenza Maps, Garmin, Sygic, CoPilot, Magic Earth ... (design/recall/map-software-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "150/317 answers have an article (0 found now) (47%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 17/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/map-software.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Xerox PARC Map Viewer; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 4,
+  "lines": 2903,
+  "summary": "map-software: 2887 mined lines from 15 sources -> 4 batches in scripts/bank/mined/map-software"
+ },
+ "filter": [
+  "batch-00.a: 6 kept",
+  "batch-00.b: 6 kept",
+  "batch-01.a: 170 kept",
+  "batch-01.b: 146 kept",
+  "batch-02.a: 182 kept",
+  "batch-02.b: 154 kept",
+  "batch-03.a: 23 kept",
+  "batch-03.b: 20 kept"
+ ],
+ "compare": "map-software: 312 agreed, 83 disputed (21%) across 4 batches",
+ "escalate": "83 disputes in 3 calls -> 82 kept (16 low-confidence -> Inbox), 1 dropped",
+ "samename": "40 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Xerox PARC Map Viewer",
+  "womm": []
+ },
+ "merge": "317 tiered answers, 16 in the Inbox",
+ "aliases": "1 categories: 25 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "map-software: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: ArcMap (its names match 2 different answers); Mapbox (its names match 2 different answers)",
+ "sources": "20 listed answers the bank lacks; 17 proposed sources exist (design/source-audit/map-software.md)",
+ "recall": {
+  "head_share": 0.875,
+  "head_n": 40,
+  "bar": 0.75,
+  "writer": "claude-sonnet-5-5",
+  "playable": 107,
+  "real": 126,
+  "inbox_only": 8,
+  "added": 11,
+  "not_members": 1,
+  "report": "design/recall/map-software-probe.md"
+ },
+ "links": "150/317 answers have an article (0 found now)",
+ "search": "map-software: 317 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/map-software.md"
+}

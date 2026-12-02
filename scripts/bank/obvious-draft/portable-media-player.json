@@ -1,0 +1,109 @@
+[
+ {
+  "name": "Walkman",
+  "aliases": [
+   "Sony Walkman",
+   "MiniDisc Walkman",
+   "Cassette Walkman"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Discman",
+  "aliases": [
+   "Sony Discman",
+   "CD Walkman",
+   "Portable CD player"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MP3 player",
+  "aliases": [
+   "MP3 players",
+   "Digital audio player"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "iPod shuffle",
+  "aliases": [
+   "shuffle",
+   "Apple iPod shuffle"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "iPod nano",
+  "aliases": [
+   "nano",
+   "Apple iPod nano"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sansa",
+  "aliases": [
+   "SanDisk Sansa"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "iRiver",
+  "aliases": [
+   "iriver"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "iPod",
+  "aliases": [
+   "Apple iPod"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Creative Zen",
+  "aliases": [
+   "Zen",
+   "Creative Zen Xtra"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Archos Jukebox",
+  "aliases": [
+   "Jukebox Recorder",
+   "Archos Jukebox Recorder"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "iPod classic",
+  "aliases": [
+   "Apple iPod classic"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zune",
+  "aliases": [
+   "Microsoft Zune"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "iPod touch",
+  "aliases": [
+   "Apple iPod touch"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zune HD",
+  "aliases": [
+   "Microsoft Zune HD"
+  ],
+  "tier": "npe"
+ }
+]

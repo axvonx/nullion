@@ -1,0 +1,318 @@
+[
+ {
+  "name": "Petersen graph",
+  "aliases": [
+   "petersen"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Königsberg bridge graph",
+  "aliases": [
+   "konigsberg",
+   "seven bridges of königsberg",
+   "konigsberg bridges"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Complete graph",
+  "aliases": [
+   "Kn",
+   "clique",
+   "complete graph Kn",
+   "K5"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Cycle graph",
+  "aliases": [
+   "Cn",
+   "cycle",
+   "circular graph",
+   "ring graph"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Path graph",
+  "aliases": [
+   "Pn",
+   "path",
+   "linear graph"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Star graph",
+  "aliases": [
+   "star",
+   "star graph Sn"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Wheel graph",
+  "aliases": [
+   "wheel",
+   "Wn"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Complete bipartite graph",
+  "aliases": [
+   "Kmn",
+   "K3,3",
+   "biclique",
+   "utility graph"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Hypercube graph",
+  "aliases": [
+   "hypercube",
+   "Qn",
+   "n-cube",
+   "cube graph"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Grid graph",
+  "aliases": [
+   "grid",
+   "lattice graph",
+   "2D grid",
+   "square grid"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Tree",
+  "aliases": [
+   "tree graph",
+   "trees"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Binary tree",
+  "aliases": [
+   "binary trees"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Spanning tree",
+  "aliases": [
+   "minimum spanning tree",
+   "MST",
+   "spanning trees"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Forest",
+  "aliases": [
+   "acyclic graph"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Trie",
+  "aliases": [
+   "prefix tree",
+   "digital tree"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "B-tree",
+  "aliases": [
+   "btree",
+   "b tree"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Binary search tree",
+  "aliases": [
+   "BST"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Directed acyclic graph",
+  "aliases": [
+   "DAG",
+   "dag",
+   "directed acyclic"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Directed graph",
+  "aliases": [
+   "digraph",
+   "directed graphs"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "de Bruijn graph",
+  "aliases": [
+   "de bruijn",
+   "debruijn graph",
+   "debruijn"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Call graph",
+  "aliases": [
+   "call graphs",
+   "function call graph"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Dependency graph",
+  "aliases": [
+   "dependency graphs",
+   "dependency tree"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Weighted graph",
+  "aliases": [
+   "weighted directed graph",
+   "edge-weighted graph"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Social graph",
+  "aliases": [
+   "social network graph",
+   "social network"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Knowledge graph",
+  "aliases": [
+   "knowledge graphs"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bipartite graph",
+  "aliases": [
+   "bipartite",
+   "bigraph",
+   "2-colorable graph"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Planar graph",
+  "aliases": [
+   "planar",
+   "planar graphs"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Connected graph",
+  "aliases": [
+   "connected"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sparse graph",
+  "aliases": [
+   "sparse"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Dense graph",
+  "aliases": [
+   "dense"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Erdős–Rényi graph",
+  "aliases": [
+   "erdos-renyi",
+   "erdos renyi",
+   "G(n,p)",
+   "random graph",
+   "gnp"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Hypercube",
+  "aliases": [
+   "hypercube network",
+   "n-cube network",
+   "binary hypercube"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mesh",
+  "aliases": [
+   "mesh network",
+   "mesh topology",
+   "2D mesh"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Star topology",
+  "aliases": [
+   "star network",
+   "hub and spoke"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ring topology",
+  "aliases": [
+   "ring network",
+   "token ring topology"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bus topology",
+  "aliases": [
+   "bus network"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Tree topology",
+  "aliases": [
+   "tree network",
+   "hierarchical topology"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Subgraph",
+  "aliases": [
+   "induced subgraph",
+   "subgraphs"
+  ],
+  "tier": "npe"
+ }
+]

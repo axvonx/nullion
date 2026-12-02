@@ -1,0 +1,985 @@
+## source: torvalds/linux/drivers/gpu/drm (dir names)
+adp
+amd
+arm
+armada
+aspeed
+ast
+atmel-hlcdc
+bridge
+ci
+clients
+display
+etnaviv
+exynos
+fsl-dcu
+gma500
+gud
+hisilicon
+hyperv
+i915
+imagination
+imx
+ingenic
+kmb
+lima
+logicvc
+loongson
+mcde
+mediatek
+meson
+mgag200
+msm
+mxsfb
+nouveau
+nova
+omapdrm
+panel
+panfrost
+panthor
+pl111
+qxl
+radeon
+renesas
+rockchip
+scheduler
+sitronix
+solomon
+sprd
+sti
+stm
+sun4i
+sysfb
+tegra
+tests
+tidss
+tilcdc
+tiny
+ttm
+tve200
+tyr
+udl
+v3d
+vboxvideo
+vc4
+verisilicon
+vgem
+virtio
+vkms
+vmwgfx
+xe
+xen
+xlnx
+## source: torvalds/linux/drivers/gpu/drm/tiny (file names)
+Kconfig
+appletbdrm
+arcpgu
+bochs
+cirrus-qemu
+gm12u320
+hx8357d
+ili9163
+ili9225
+ili9341
+ili9486
+mi0283qt
+panel-mipi-dbi
+pixpaper
+repaper
+sharp-memory
+## source: mamedev/mame/src/devices/video (file names)
+315_5124
+315_5313
+82c425
+am8052
+ariel
+ati_mach32
+ati_mach8
+atirage
+avgdvg
+axell_ag1
+axell_ag2
+axell_ag2_rm1
+axell_decomp
+bt431
+bt450
+bt459
+bt45x
+bt47x
+bt48x
+bufsprite
+cat6613
+catseye
+cdp1861
+cdp1862
+cesblit
+cgapal
+crt9007
+crt9021
+crt9028
+crt9212
+crtc_ega
+dl1416
+dm9368
+dp8350
+dp8510
+ds8874
+ef9340_1
+ef9345
+ef9364
+ef9365
+ef9369
+fixfreq
+gb_lcd
+gba_lcd
+gba_ppu
+gf4500
+gf7600gs
+hantro_g1
+hd44102
+hd44352
+hd44780
+hd61202
+hd61602
+hd61603
+hd61830
+hd63484
+hd66421
+hlcd0438
+hlcd0488
+hlcd0515
+hlcd0538
+hp1ll3
+huc6202
+huc6260
+huc6261
+huc6270
+huc6271
+huc6272
+i8244
+i82730
+i8275
+i82750db
+ibm8514a
+ili9335
+imagetek_i4100
+ims_cvc
+jangou_blitter
+k051316
+k053936
+ky3211_ky10510
+lc7580
+lc7985
+m50458
+mali200
+mali200_gp
+mali200_plb
+mali200_pp
+mali200_render
+mali200_texture
+mb86292
+mb88303
+mb90082
+mb_vcu
+mc68328lcd
+mc6845
+mc6847
+mcd251
+md4330b
+mm5445
+mn1252
+mos6566
+mos8563
+mpeg_video
+mr9735
+msm6222b
+msm6255
+nereid
+nt7534
+pc_vga
+pc_vga_alliance
+pc_vga_ati
+pc_vga_chips
+pc_vga_cirrus
+pc_vga_matrox
+pc_vga_mediagx
+pc_vga_nvidia
+pc_vga_oak
+pc_vga_paradise
+pc_vga_s3
+pc_vga_sis
+pc_vga_trident
+pc_vga_tseng
+pc_vga_video7
+pc_xga
+pcd8544
+pcf2100
+poly
+powervr250
+ppu2c0x
+ppu2c0x_sh6578
+ppu2c0x_vt
+ps2gif
+ps2gs
+psx
+pwm
+ramdac
+roc10937
+s3virge
+saa5050
+saa5240
+saa7110
+scn2674
+sda5708
+sed1200
+sed1330
+sed1356
+sed1375
+sed1500
+sed1520
+sn74s262
+snes_ppu
+sprite
+ssd1306
+st7626
+st7735_lcdc
+sti3400
+t6963c
+t6a04
+t6b79
+tea1002
+tlc34076
+tmap038
+tms34061
+tms3556
+tms9927
+tms9928a
+topcat
+upd3301
+upd72120
+upd7220
+upd7227
+v9938
+voodoo
+voodoo_2
+voodoo_banshee
+voodoo_pci
+voodoo_regs
+voodoo_render
+vrender0
+wd90c26
+x1_001
+x1_020_dx_101
+ygv625
+ym7101
+zeus2
+zr36050
+zr36060
+zr36110
+## source: Wikipedia Category:Graphics cards (article titles)
+AMD FireMV
+AMD FirePro
+AMD FreeSync
+AMD Instinct
+AMD XGP
+ANTIC
+ATI Mach
+ATI Rage
+ATI Wonder
+All-in-Wonder
+Amiga Halfbrite mode
+Apple 80-Column Text Card
+CTIA and GTIA
+CUDA
+Celsius (microarchitecture)
+Chrome 500 series
+Chrome S20 series
+Club 3D
+Color Graphics Adapter
+Composite artifact colors
+Coolbits
+Cromemco Dazzler
+Curie (microarchitecture)
+Digital Packet Video Link
+Digital Visual Interface
+Digital component video
+Display Data Channel
+Display Stream Compression
+Display resolution standards
+DisplayID
+DisplayPort
+Enhanced Graphics Adapter
+Extended Display Identification Data
+Extended Graphics Array
+Extended Video Graphics Array
+Feature connector
+GDDR SDRAM
+GPMI
+GeForce
+GeForce 10 series
+GeForce 100 series
+GeForce 2 series
+GeForce 200 series
+GeForce 256
+GeForce 3 series
+GeForce 300 series
+GeForce 4 series
+GeForce 400 series
+GeForce 500 series
+GeForce 6 series
+GeForce 600 series
+GeForce 7 series
+GeForce 700 series
+GeForce 8 series
+GeForce 800M series
+GeForce 9 series
+GeForce 900 series
+GeForce FX series
+GeForce GTX 16 series
+GeForce RTX 20 series
+GeForce RTX 30 series
+GeForce RTX 40 series
+GeForce RTX 50 series
+General-purpose computing on graphics processing units
+Glaze3D
+GoForce
+Graphics card
+HDMI
+Hercules Graphics Card
+Hercules InColor Card
+Hold-And-Modify
+Hydra Engine
+HyperZ
+IBM 8514/A
+IBM Monochrome Display Adapter
+Inmos G364 framebuffer
+Intel 2700G
+Intel 810
+Intel Arc
+Intel GMA
+Intel Graphics Technology
+IrisVision
+Kelvin (microarchitecture)
+Larrabee (microarchitecture)
+MOS Technology VIC-II
+Matrox
+Matrox G200
+Matrox G400
+Matrox Graphics eXpansion Modules
+Matrox Mystique
+Matrox Parhelia
+Matrox Simple Interface
+MicroAngelo
+Mini DisplayPort
+Mini-DVI
+Mode 13h
+Mode X
+Monitor Control Command Set
+Multi-Color Graphics Array
+NV1
+NeXTdimension
+Nvidia G-Sync
+Nvidia Tesla
+Nxtpaper
+Open Graphics Project
+Orchid Graphics Adapter
+PC Weasel 2000
+Plantronics Colorplus
+PowerVR
+Professional Graphics Controller
+Quadram Quadcolor
+Quadro
+RAMDAC
+RIVA 128
+RIVA TNT
+RIVA TNT2
+ROCm
+Radeon
+Radeon 200 series
+Radeon 300 series
+Radeon 400 series
+Radeon 500 series
+Radeon 600 series
+Radeon 8000 series
+Radeon 9000 series
+Radeon HD 4000 series
+Radeon HD 5000 series
+Radeon HD 6000 series
+Radeon HD 7000 series
+Radeon HD 8000 series
+Radeon Pro
+Radeon R100 series
+Radeon R200 series
+Radeon R300 series
+Radeon R400 series
+Radeon R430
+Radeon RX 5000 series
+Radeon RX 6000 series
+Radeon RX 7000 series
+Radeon RX 9000 series
+Radeon RX Vega series
+Radeon X1000 series
+Radeon X300-X600 series
+Radeon X700 series
+Radeon X800 series
+Rankine (microarchitecture)
+RealMagic
+Retina display
+S3 Chrome
+S3 Graphics Chrome 400
+S3 Savage
+S3 Trio
+S3 ViRGE
+Scalable Link Interface
+Scan-Line Interleave
+SiS 6326
+Sup'R'Terminal
+Super VGA
+TV-out
+TXGA
+Tandy Graphics Adapter
+Tesla (microarchitecture)
+Texas Instruments Graphics Architecture
+Ultrawide formats
+UniVBE
+VDM-1
+VESA BIOS Extensions
+VESA Display Power Management Signaling
+VESA Enhanced Video Connector
+VESA Local Bus
+VESA Plug and Display
+VESA mount
+Video BIOS
+Video Electronics Standards Association
+Video Graphics Array
+Video Immersion
+Visualize EG
+Volari Duo
+Volari V3
+Volari V5
+Voodoo 5
+Voodoo2
+Voodoo3
+WiDi
+XDNA (multi-graphics)
+ZX Spectrum graphic modes
+## source: Wikipedia Category:AMD graphics cards (article titles)
+AMD FirePro
+AMD Instinct
+Radeon 200 series
+Radeon 300 series
+Radeon 400 series
+Radeon 500 series
+Radeon 600 series
+Radeon HD 2000 series
+Radeon HD 3000 series
+Radeon HD 4000 series
+Radeon HD 5000 series
+Radeon HD 6000 series
+Radeon HD 7000 series
+Radeon HD 8000 series
+Radeon Pro
+Radeon RX 5000 series
+Radeon RX 6000 series
+Radeon RX 7000 series
+Radeon RX 9000 series
+Radeon RX Vega series
+## source: Wikipedia Category:Nvidia graphics processors (article titles)
+GeForce
+GeForce 10 series
+GeForce 100 series
+GeForce 2 series
+GeForce 200 series
+GeForce 256
+GeForce 3 series
+GeForce 300 series
+GeForce 4 series
+GeForce 400 series
+GeForce 500 series
+GeForce 6 series
+GeForce 600 series
+GeForce 7 series
+GeForce 700 series
+GeForce 8 series
+GeForce 800M series
+GeForce 9 series
+GeForce 900 series
+GeForce FX series
+GeForce GTX 16 series
+GeForce RTX 20 series
+GeForce RTX 30 series
+GeForce RTX 40 series
+GeForce RTX 50 series
+NV1
+Nvidia GRID
+Nvidia Quadro Plex
+Nvidia Tesla
+Quadro
+RIVA 128
+RIVA TNT
+RIVA TNT2
+RSX Reality Synthesizer
+## source: Wikipedia Category:GeForce series (article titles)
+GeForce 10 series
+GeForce 100 series
+GeForce 2 series
+GeForce 200 series
+GeForce 3 series
+GeForce 300 series
+GeForce 4 series
+GeForce 400 series
+GeForce 500 series
+GeForce 6 series
+GeForce 600 series
+GeForce 7 series
+GeForce 700 series
+GeForce 8 series
+GeForce 800M series
+GeForce 9 series
+GeForce 900 series
+GeForce FX series
+GeForce GTX 16 series
+GeForce RTX 20 series
+GeForce RTX 30 series
+GeForce RTX 40 series
+GeForce RTX 50 series
+## source: Wikipedia Category:Graphics processing units (article titles)
+AA+ Chipset
+ACRTC HD63484
+AMD FirePro
+AMD Hybrid Graphics
+AMD PowerPlay
+AMD PowerTune
+ANTIC
+ATI Rage
+Adreno
+Advanced Amiga Architecture chipset
+Ambient occlusion
+Amiga Advanced Graphics Architecture
+Amiga Enhanced Chip Set
+Amiga Hombre chipset
+Amiga Original Chip Set
+Amiga Ranger Chipset
+Blinn–Phong reflection model
+Blitter
+Bloom (shader effect)
+CTIA and GTIA
+Cel shading
+Computer graphics lighting
+Deferred shading
+Diffuse reflection
+Elan Graphics
+Extreme Graphics
+GeForce
+GeForce 10 series
+GeForce 256
+GeForce GTX 16 series
+GeForce RTX 20 series
+GeForce RTX 30 series
+GeForce RTX 40 series
+GeForce RTX 50 series
+Geometry Engine
+Gooch shading
+Gouraud shading
+Graphics processing unit
+HLSL2GLSL
+Hollywood (graphics chip)
+Horizon mapping
+Hudson Soft HuC6270
+IMPACT (computer graphics)
+InfiniteReality
+Intel
+Intel 810
+Intel Arc
+Intel GMA
+Intel Graphics Technology
+Intel i750
+Intel i860
+Intel740
+Jingjia Micro
+Lambertian reflectance
+MOS Technology 8563
+MOS Technology 8568
+MOS Technology TED
+MOS Technology VIC
+MOS Technology VIC-II
+Mali (processor)
+Mali-400 MP
+Matrox
+Matrox G200
+Matrox G400
+Matrox Mystique
+Matrox Parhelia
+Motorola 6845
+Motorola 6847
+Mullard SAA5050
+NEC μPD7220
+NV1
+Nvidia GRID
+Nvidia Quadro Plex
+Nvidia Tesla
+Oren–Nayar reflectance model
+PICA200
+Per-pixel lighting
+Phong reflection model
+Phong shading
+PowerVR
+Quadro
+RAMDAC
+RCA CDP1861
+RIVA 128
+RIVA TNT
+RIVA TNT2
+RSX Reality Synthesizer
+RT.X100
+Radeon
+Radeon 200 series
+Radeon 300 series
+Radeon 400 series
+Radeon 500 series
+Radeon 600 series
+Radeon HD 7000 series
+Radeon HD 8000 series
+Radeon RX 5000 series
+Radeon RX 6000 series
+Radeon RX 7000 series
+Radeon RX 9000 series
+Radeon RX Vega series
+Rasterisation
+Ray tracing (graphics)
+Ray-traced ambient occlusion
+RealityEngine
+SGI VPro
+Screen space ambient occlusion
+Screen space directional occlusion
+Self-shadowing
+Shade (shadow)
+Shadeop
+Shader
+Shading
+Shading coefficient
+Shadow mapping
+Shadow volume
+SiS 300
+SiS 630/730
+Solar gain
+Specular highlight
+Spherical harmonic lighting
+Standard Television Interface Circuit
+Super FX
+TEA1002
+TMS34010
+TMS9918
+Television Interface Adaptor
+Thomson EF9345
+Thomson EF936x
+Tseng Labs ET4000
+ULTRAY2000
+Unified shader model
+VIDC1
+VIDC20
+Vertex normal
+Video display controller
+VideoCore
+Vivante Corporation
+Voodoo 5
+Voodoo2
+Voodoo3
+Windows accelerator
+Xenos (graphics chip)
+Yamaha V9938
+Yamaha V9958
+Zebra analysis
+## source: Wikipedia Category:Intel graphics (article titles)
+3Dlabs
+Accelerated Graphics Port
+Chips and Technologies
+Dynamic video memory technology
+Flexible Display Interface
+Intel 2700G
+Intel 810
+Intel Arc
+Intel GMA
+Intel Graphics Technology
+Intel Timna
+Intel Xe
+Intel graphics
+Intel i750
+Intel i860
+Intel740
+Larrabee (microarchitecture)
+Real3D
+## source: Wikipedia Category:3dfx (article titles)
+3dfx
+FXT1
+Glide (API)
+STB Systems
+Scan-Line Interleave
+Voodoo 5
+Voodoo2
+Voodoo3
+## source: Wikipedia Category:Graphics chips (article titles)
+AA+ Chipset
+AMD FirePro
+ANTIC
+Adreno
+Advanced Amiga Architecture chipset
+Amiga Advanced Graphics Architecture
+Amiga Enhanced Chip Set
+Amiga Original Chip Set
+Amiga Ranger Chipset
+Blitter
+CTIA and GTIA
+Elan Graphics
+Extreme Graphics
+GeForce
+GeForce 256
+GeForce RTX 50 series
+Geometry Engine
+Hollywood (graphics chip)
+Hudson Soft HuC6270
+IMPACT (computer graphics)
+InfiniteReality
+Intel Arc
+Intel GMA
+Intel Graphics Technology
+Intel i860
+MOS Technology 8563
+MOS Technology 8568
+MOS Technology TED
+MOS Technology VIC
+MOS Technology VIC-II
+Mali (processor)
+Matrox
+Matrox G200
+Matrox G400
+Matrox Mystique
+Motorola 6845
+Motorola 6847
+Mullard SAA5050
+NEC μPD7220
+NV1
+Nvidia GRID
+Nvidia Quadro Plex
+Nvidia Tesla
+Quadro
+RAMDAC
+RCA CDP1861
+RIVA 128
+RIVA TNT
+RIVA TNT2
+RSX Reality Synthesizer
+Radeon
+RealityEngine
+SGI VPro
+Standard Television Interface Circuit
+Super FX
+TEA1002
+TMS9918
+Television Interface Adaptor
+Thomson EF9345
+Thomson EF936x
+Tseng Labs ET4000
+VIDC1
+VIDC20
+Video display controller
+Voodoo 5
+Voodoo2
+Voodoo3
+Yamaha V9938
+Yamaha V9958
+## source: Wikipedia Category:Computer display standards (article titles)
+8-bit color
+AMD FreeSync
+ANTIC
+ATSC 3.0
+Academy Color Encoding System
+Adams chromatic valence color space
+Additive color
+Adobe RGB color space
+Amiga Halfbrite mode
+Archival Disc
+Binary image
+Blu-ray
+CIE 1931 color space
+CIE 1960 color space
+CIE 1964 color space
+CIELAB color space
+CIELUV
+CMYK color model
+CTIA and GTIA
+CcMmYK color model
+Color Graphics Adapter
+Color appearance model
+Color chart
+Color depth
+Color difference
+Color solid
+Color space
+Color theory
+Coloroid
+Composite artifact colors
+DCI-P3
+Digital Packet Video Link
+Digital Visual Interface
+Digital component video
+Display Data Channel
+Display Stream Compression
+Display resolution standards
+DisplayID
+DisplayPort
+Dolby
+Dolby Cinema
+Dolby Vision
+EciRGB
+Ekta Space
+Enhanced Graphics Adapter
+Extended Display Identification Data
+Extended Graphics Array
+Extended Video Graphics Array
+Farrow & Ball
+Feature connector
+Federal Standard 595
+GPMI
+Gamut
+Glob (visual system)
+Grayscale
+HCL color space
+HDMI
+HDR10
+HDR10+
+HKS (colour system)
+HSL and HSV
+HSLuv
+HWB color model
+Hercules Graphics Card
+High color
+High dynamic range
+High-dynamic-range rendering
+High-dynamic-range television
+Hold-And-Modify
+Hunter Lab
+Hybrid log–gamma
+IBM 8514/A
+IBM Monochrome Display Adapter
+ICC profile
+ICtCp
+Infinity Vision
+Klaer Lightende Spiegel der Verfkonst
+LMS color space
+Line of purples
+MOS Technology VIC-II
+MacAdam ellipse
+Mini DisplayPort
+Mode 13h
+Mode X
+Monitor Control Command Set
+Monochrome
+Multi-Color Graphics Array
+Multi-exposure HDR capture
+Multi-primary color display
+Munsell color system
+Nvidia G-Sync
+Nxtpaper
+OSA-UCS
+Oklab color space
+OpenEXR
+Orchid Graphics Adapter
+Ostwald color system
+Palette (computing)
+Planckian locus
+Plantronics Colorplus
+Practical Color Coordinate System
+ProPhoto RGB color space
+Quadram Quadcolor
+Quattron
+RAL colour standard
+RG color models
+RGB color model
+RGB color spaces
+RGBA color model
+RYB color model
+Rec. 2020
+Rec. 2100
+Rec. 601
+Rec. 709
+Retina display
+Rg chromaticity
+SRGB
+SYCC
+Sample (graphics)
+ScRGB
+Specifications for Web Offset Publications
+Spot color
+Standard-dynamic-range video
+Subtractive color
+Super VGA
+TSL color space
+TXGA
+Tandy Graphics Adapter
+Ultra HD Blu-ray
+Ultra HD Forum
+Ultrawide formats
+UniVBE
+VESA BIOS Extensions
+VESA Display Power Management Signaling
+VESA Enhanced Video Connector
+VESA Local Bus
+VESA Plug and Display
+VESA mount
+Video Electronics Standards Association
+Video Graphics Array
+WiDi
+Wide-gamut RGB color space
+XvYCC
+YCbCr
+YCoCg
+YDbDr
+YIQ
+YJK
+YPbPr
+Y′UV
+ZX Spectrum graphic modes
+## source: Wikipedia Category:IBM video hardware (article titles)
+Color Graphics Adapter
+Enhanced Graphics Adapter
+Extended Graphics Array
+IBM 8514/A
+IBM Monochrome Display Adapter
+Multi-Color Graphics Array
+Professional Graphics Controller
+Video Graphics Array
+## source: kernel (head nouns: GeForce, Radeon, Voodoo, Quadro, GTX, RTX, Tesla, Rage, FirePro, Iris, Arc, Adreno, Mali, VideoCore, Wildcat, Permedia, Millennium, Mystique, ViRGE, Instinct, Titan, Riva)
+7  xfs_rtb_to_rtx
+6  arm mali
+6  UltraSPARC
+3  SCTP_RTXR_T3_RTX
+3  sctp_transport_immediate_rtx
+3  CEC_MSG_INITIATE_ARC
+3  ati radeon
+3  start_rtx
+3  xfs_rtxnum_t rtx
+3  end_rtx
+3  xfs_rgbno_to_rtx
+3  designware arc
+3  synopsys designware arc
+2  SCTP_LOWER_CWND_FAST_RTX
+2  sctp_transport_reset_t3_rtx
+2  SCTP_LOWER_CWND_T3_RTX
+2  sctp_sf_do_6_3_3_rtx
+2  SCTP_EVENT_TIMEOUT_T3_RTX
+2  SCTP_RTXR_T1_RTX
+2  CEC_MSG_TERMINATE_ARC
+2  s3 virge
+2  nvidia riva
+2  features arc
+2  automatic iris
+## source: src/linux (head nouns: GeForce, Radeon, Voodoo, Quadro, GTX, RTX, Tesla, Rage, FirePro, Iris, Arc, Adreno, Mali, VideoCore, Wildcat, Permedia, Millennium, Mystique, ViRGE, Instinct, Titan, Riva)
+3  arm mali
+2  CEC_MSG_INITIATE_ARC
+2  CEC_MSG_TERMINATE_ARC
+## source: src/freebsd (head nouns: GeForce, Radeon, Voodoo, Quadro, GTX, RTX, Tesla, Rage, FirePro, Iris, Arc, Adreno, Mali, VideoCore, Wildcat, Permedia, Millennium, Mystique, ViRGE, Instinct, Titan, Riva)
+## source: src/xnu (head nouns: GeForce, Radeon, Voodoo, Quadro, GTX, RTX, Tesla, Rage, FirePro, Iris, Arc, Adreno, Mali, VideoCore, Wildcat, Permedia, Millennium, Mystique, ViRGE, Instinct, Titan, Riva)
+## source: src/llvm (head nouns: GeForce, Radeon, Voodoo, Quadro, GTX, RTX, Tesla, Rage, FirePro, Iris, Arc, Adreno, Mali, VideoCore, Wildcat, Permedia, Millennium, Mystique, ViRGE, Instinct, Titan, Riva)
+2  ObjCARC
+## source: src/windows-driver-docs (head nouns: GeForce, Radeon, Voodoo, Quadro, GTX, RTX, Tesla, Rage, FirePro, Iris, Arc, Adreno, Mali, VideoCore, Wildcat, Permedia, Millennium, Mystique, ViRGE, Instinct, Titan, Riva)

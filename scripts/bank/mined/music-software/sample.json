@@ -1,0 +1,117 @@
+[
+ {
+  "name": "Ardour",
+  "aliases": [
+   "Ardour (software)"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "csound-expression",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ZynAddSubFX",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Acid Pro",
+  "aliases": [
+   "ACID"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "OpenMPT",
+  "aliases": [
+   "Open ModPlug Tracker",
+   "ModPlug Tracker"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Liquid Rhythm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MusicPrinter Plus",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OpenMusic",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Igor Engraver",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SuperCollider",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Deckadance",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Soundtrap",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Integra Live",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SoundTracker",
+  "aliases": [
+   "SoundTracker (Unix)"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Mixcraft",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "KRISTAL Audio Engine",
+  "aliases": [
+   "KRISTAL"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Digital Performer",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Animoog",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Csound",
+  "aliases": [
+   "hCsound"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Spire",
+  "aliases": [
+   "Spire (synthesizer)"
+  ],
+  "tier": "Heisenbug"
+ }
+]

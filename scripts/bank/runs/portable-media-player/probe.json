@@ -1,0 +1,526 @@
+[
+ {
+  "name": "Walkman",
+  "aliases": [
+   "Sony Walkman",
+   "MiniDisc Walkman",
+   "Cassette Walkman"
+  ],
+  "sub_kind": "cassette and minidisc players",
+  "depth": "common"
+ },
+ {
+  "name": "Aiwa CassetteBoy",
+  "aliases": [
+   "CassetteBoy",
+   "Cassette Boy"
+  ],
+  "sub_kind": "cassette and minidisc players",
+  "depth": "deep"
+ },
+ {
+  "name": "Toshiba Walky",
+  "aliases": [
+   "Walky"
+  ],
+  "sub_kind": "cassette and minidisc players",
+  "depth": "deep"
+ },
+ {
+  "name": "Discman",
+  "aliases": [
+   "Sony Discman",
+   "CD Walkman",
+   "Portable CD player"
+  ],
+  "sub_kind": "CD and optical players",
+  "depth": "common"
+ },
+ {
+  "name": "Panasonic Shockwave",
+  "aliases": [
+   "Shockwave"
+  ],
+  "sub_kind": "CD and optical players",
+  "depth": "mid"
+ },
+ {
+  "name": "Philips Expanium",
+  "aliases": [
+   "Expanium",
+   "eXpanium"
+  ],
+  "sub_kind": "CD and optical players",
+  "depth": "deep"
+ },
+ {
+  "name": "Rio Volt",
+  "aliases": [
+   "Volt"
+  ],
+  "sub_kind": "CD and optical players",
+  "depth": "deep"
+ },
+ {
+  "name": "MP3 player",
+  "aliases": [
+   "MP3 players",
+   "Digital audio player"
+  ],
+  "sub_kind": "flash MP3 players",
+  "depth": "common"
+ },
+ {
+  "name": "iPod shuffle",
+  "aliases": [
+   "shuffle",
+   "Apple iPod shuffle"
+  ],
+  "sub_kind": "flash MP3 players",
+  "depth": "common"
+ },
+ {
+  "name": "iPod nano",
+  "aliases": [
+   "nano",
+   "Apple iPod nano"
+  ],
+  "sub_kind": "flash MP3 players",
+  "depth": "common"
+ },
+ {
+  "name": "Sansa",
+  "aliases": [
+   "SanDisk Sansa"
+  ],
+  "sub_kind": "flash MP3 players",
+  "depth": "common"
+ },
+ {
+  "name": "iRiver",
+  "aliases": [
+   "iriver"
+  ],
+  "sub_kind": "flash MP3 players",
+  "depth": "common"
+ },
+ {
+  "name": "Creative MuVo",
+  "aliases": [
+   "MuVo",
+   "Nomad MuVo"
+  ],
+  "sub_kind": "flash MP3 players",
+  "depth": "mid"
+ },
+ {
+  "name": "Diamond Rio",
+  "aliases": [
+   "Rio",
+   "Rio PMP300",
+   "Rio PMP"
+  ],
+  "sub_kind": "flash MP3 players",
+  "depth": "mid"
+ },
+ {
+  "name": "Samsung Yepp",
+  "aliases": [
+   "Yepp"
+  ],
+  "sub_kind": "flash MP3 players",
+  "depth": "mid"
+ },
+ {
+  "name": "Philips GoGear",
+  "aliases": [
+   "GoGear"
+  ],
+  "sub_kind": "flash MP3 players",
+  "depth": "mid"
+ },
+ {
+  "name": "Sansa Clip",
+  "aliases": [
+   "Clip",
+   "SanDisk Clip"
+  ],
+  "sub_kind": "flash MP3 players",
+  "depth": "mid"
+ },
+ {
+  "name": "Creative Zen Stone",
+  "aliases": [
+   "Zen Stone"
+  ],
+  "sub_kind": "flash MP3 players",
+  "depth": "mid"
+ },
+ {
+  "name": "MPMan",
+  "aliases": [
+   "MP-Man"
+  ],
+  "sub_kind": "flash MP3 players",
+  "depth": "deep"
+ },
+ {
+  "name": "RCA Lyra",
+  "aliases": [
+   "Lyra",
+   "Thomson Lyra"
+  ],
+  "sub_kind": "flash MP3 players",
+  "depth": "deep"
+ },
+ {
+  "name": "Sony VAIO Pocket",
+  "aliases": [
+   "VAIO Pocket"
+  ],
+  "sub_kind": "flash MP3 players",
+  "depth": "deep"
+ },
+ {
+  "name": "iPod",
+  "aliases": [
+   "Apple iPod"
+  ],
+  "sub_kind": "hard-disk players",
+  "depth": "common"
+ },
+ {
+  "name": "Creative Zen",
+  "aliases": [
+   "Zen",
+   "Creative Zen Xtra"
+  ],
+  "sub_kind": "hard-disk players",
+  "depth": "common"
+ },
+ {
+  "name": "Archos Jukebox",
+  "aliases": [
+   "Jukebox Recorder",
+   "Archos Jukebox Recorder"
+  ],
+  "sub_kind": "hard-disk players",
+  "depth": "common"
+ },
+ {
+  "name": "iPod classic",
+  "aliases": [
+   "Apple iPod classic"
+  ],
+  "sub_kind": "hard-disk players",
+  "depth": "common"
+ },
+ {
+  "name": "iPod mini",
+  "aliases": [
+   "Apple iPod mini"
+  ],
+  "sub_kind": "hard-disk players",
+  "depth": "mid"
+ },
+ {
+  "name": "Creative Nomad",
+  "aliases": [
+   "Nomad Jukebox",
+   "Nomad"
+  ],
+  "sub_kind": "hard-disk players",
+  "depth": "mid"
+ },
+ {
+  "name": "Cowon iAudio",
+  "aliases": [
+   "iAudio",
+   "Cowon"
+  ],
+  "sub_kind": "hard-disk players",
+  "depth": "mid"
+ },
+ {
+  "name": "Toshiba Gigabeat",
+  "aliases": [
+   "Gigabeat"
+  ],
+  "sub_kind": "hard-disk players",
+  "depth": "mid"
+ },
+ {
+  "name": "Dell DJ",
+  "aliases": [
+   "Dell Digital Jukebox"
+  ],
+  "sub_kind": "hard-disk players",
+  "depth": "mid"
+ },
+ {
+  "name": "Rio Karma",
+  "aliases": [
+   "Karma"
+  ],
+  "sub_kind": "hard-disk players",
+  "depth": "mid"
+ },
+ {
+  "name": "Neuros",
+  "aliases": [
+   "Neuros Audio Computer",
+   "Neuros OSD"
+  ],
+  "sub_kind": "hard-disk players",
+  "depth": "deep"
+ },
+ {
+  "name": "Compaq Personal Jukebox",
+  "aliases": [
+   "Personal Jukebox",
+   "PJB-100"
+  ],
+  "sub_kind": "hard-disk players",
+  "depth": "deep"
+ },
+ {
+  "name": "Zune",
+  "aliases": [
+   "Microsoft Zune"
+  ],
+  "sub_kind": "portable video players",
+  "depth": "common"
+ },
+ {
+  "name": "Archos",
+  "aliases": [
+   "Archos PMP",
+   "Archos Generation"
+  ],
+  "sub_kind": "portable video players",
+  "depth": "mid"
+ },
+ {
+  "name": "Creative Zen Vision",
+  "aliases": [
+   "Zen Vision",
+   "Zen Vision:M"
+  ],
+  "sub_kind": "portable video players",
+  "depth": "mid"
+ },
+ {
+  "name": "Portable Media Center",
+  "aliases": [
+   "Windows Portable Media Center",
+   "PMC"
+  ],
+  "sub_kind": "portable video players",
+  "depth": "deep"
+ },
+ {
+  "name": "iriver Clix",
+  "aliases": [
+   "Clix",
+   "iRiver Clix"
+  ],
+  "sub_kind": "portable video players",
+  "depth": "deep"
+ },
+ {
+  "name": "iPod touch",
+  "aliases": [
+   "Apple iPod touch"
+  ],
+  "sub_kind": "touchscreen and Wi-Fi players",
+  "depth": "common"
+ },
+ {
+  "name": "Zune HD",
+  "aliases": [
+   "Microsoft Zune HD"
+  ],
+  "sub_kind": "touchscreen and Wi-Fi players",
+  "depth": "common"
+ },
+ {
+  "name": "Samsung Galaxy Player",
+  "aliases": [
+   "Galaxy Player",
+   "Samsung Galaxy S WiFi"
+  ],
+  "sub_kind": "touchscreen and Wi-Fi players",
+  "depth": "mid"
+ },
+ {
+  "name": "Cowon Plenue",
+  "aliases": [
+   "Plenue"
+  ],
+  "sub_kind": "touchscreen and Wi-Fi players",
+  "depth": "mid"
+ },
+ {
+  "name": "Creative Zen X-Fi",
+  "aliases": [
+   "Zen X-Fi",
+   "X-Fi Style"
+  ],
+  "sub_kind": "touchscreen and Wi-Fi players",
+  "depth": "deep"
+ },
+ {
+  "name": "Astell&Kern",
+  "aliases": [
+   "Astell and Kern",
+   "Astell & Kern",
+   "AK"
+  ],
+  "sub_kind": "high-resolution audio players",
+  "depth": "mid"
+ },
+ {
+  "name": "FiiO",
+  "aliases": [
+   "Fiio",
+   "FiiO M series"
+  ],
+  "sub_kind": "high-resolution audio players",
+  "depth": "mid"
+ },
+ {
+  "name": "Pono Player",
+  "aliases": [
+   "PonoPlayer",
+   "Pono"
+  ],
+  "sub_kind": "high-resolution audio players",
+  "depth": "mid"
+ },
+ {
+  "name": "Sony Signature Series",
+  "aliases": [
+   "Signature Series",
+   "Walkman Signature Series"
+  ],
+  "sub_kind": "high-resolution audio players",
+  "depth": "deep"
+ },
+ {
+  "name": "Pioneer XDP",
+  "aliases": [
+   "XDP"
+  ],
+  "sub_kind": "high-resolution audio players",
+  "depth": "deep"
+ },
+ {
+  "name": "HiBy",
+  "aliases": [
+   "Hiby",
+   "HiBy Music"
+  ],
+  "sub_kind": "high-resolution audio players",
+  "depth": "deep"
+ },
+ {
+  "name": "Shanling",
+  "aliases": [
+   "Shanling M series"
+  ],
+  "sub_kind": "high-resolution audio players",
+  "depth": "deep"
+ },
+ {
+  "name": "iBasso",
+  "aliases": [
+   "iBasso DX",
+   "ibasso"
+  ],
+  "sub_kind": "high-resolution audio players",
+  "depth": "deep"
+ },
+ {
+  "name": "Cayin",
+  "aliases": [
+   "Cayin N series"
+  ],
+  "sub_kind": "high-resolution audio players",
+  "depth": "deep"
+ },
+ {
+  "name": "Lotoo",
+  "aliases": [
+   "Lotoo Paw"
+  ],
+  "sub_kind": "high-resolution audio players",
+  "depth": "deep"
+ },
+ {
+  "name": "Hidizs",
+  "aliases": [
+   "Hidizs AP"
+  ],
+  "sub_kind": "high-resolution audio players",
+  "depth": "deep"
+ },
+ {
+  "name": "theBit Opus",
+  "aliases": [
+   "Opus",
+   "The Bit Opus"
+  ],
+  "sub_kind": "high-resolution audio players",
+  "depth": "deep"
+ },
+ {
+  "name": "Rockbox",
+  "aliases": [
+   "Rockbox firmware"
+  ],
+  "sub_kind": "player firmware and software platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "iPodLinux",
+  "aliases": [
+   "iPod Linux",
+   "ipodlinux"
+  ],
+  "sub_kind": "player firmware and software platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Podzilla",
+  "aliases": [
+   "podzilla2"
+  ],
+  "sub_kind": "player firmware and software platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Linux4Nano",
+  "aliases": [
+   "Linux 4 Nano"
+  ],
+  "sub_kind": "player firmware and software platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "HiBy OS",
+  "aliases": [
+   "HiByOS"
+  ],
+  "sub_kind": "player firmware and software platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "iPod software",
+  "aliases": [
+   "iPod OS",
+   "Pixo OS"
+  ],
+  "sub_kind": "player firmware and software platforms",
+  "depth": "deep"
+ }
+]

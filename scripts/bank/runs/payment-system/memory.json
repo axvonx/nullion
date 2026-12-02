@@ -1,0 +1,770 @@
+{
+ "subkinds": [
+  {
+   "name": "card networks and schemes",
+   "answers": [
+    {
+     "name": "Visa",
+     "aliases": [
+      "Visa Inc",
+      "VisaNet"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Mastercard",
+     "aliases": [
+      "MasterCard",
+      "Master Card"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "American Express",
+     "aliases": [
+      "Amex",
+      "AmEx"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Discover",
+     "aliases": [
+      "Discover Network",
+      "Discover Card"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UnionPay",
+     "aliases": [
+      "China UnionPay",
+      "Union Pay",
+      "CUP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JCB",
+     "aliases": [
+      "Japan Credit Bureau"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Interac",
+     "aliases": [
+      "Interac e-Transfer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Maestro",
+     "aliases": [
+      "Maestro card"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RuPay",
+     "aliases": [
+      "Rupay",
+      "NPCI RuPay"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mir",
+     "aliases": [
+      "Mir payment system",
+      "НСПК Мир"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Carte Bancaire",
+     "aliases": [
+      "CB",
+      "Cartes Bancaires"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Troy",
+     "aliases": [
+      "Troy card",
+      "Troy payment"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Payment systems",
+     "why": "core payment system articles incl. card schemes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Payment cards",
+     "why": "card brands and schemes"
+    }
+   ]
+  },
+  {
+   "name": "bank transfer and clearing rails",
+   "answers": [
+    {
+     "name": "SWIFT",
+     "aliases": [
+      "Society for Worldwide Interbank Financial Telecommunication",
+      "SWIFT network"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ACH",
+     "aliases": [
+      "Automated Clearing House",
+      "Nacha ACH",
+      "ACH network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SEPA",
+     "aliases": [
+      "Single Euro Payments Area",
+      "SEPA credit transfer",
+      "SEPA direct debit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fedwire",
+     "aliases": [
+      "Fedwire Funds Service",
+      "Fed wire"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CHIPS",
+     "aliases": [
+      "Clearing House Interbank Payments System"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CHAPS",
+     "aliases": [
+      "Clearing House Automated Payment System"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BACS",
+     "aliases": [
+      "Bacs",
+      "Bankers Automated Clearing Services",
+      "Bacs Direct Credit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TARGET2",
+     "aliases": [
+      "Trans-European Automated Real-time Gross Settlement Express Transfer",
+      "TARGET 2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zengin",
+     "aliases": [
+      "Zengin System",
+      "Zengin-Net"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CNAPS",
+     "aliases": [
+      "China National Advanced Payment System"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CIPS",
+     "aliases": [
+      "Cross-border Interbank Payment System"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TIPS",
+     "aliases": [
+      "TARGET Instant Payment Settlement"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "T2",
+     "aliases": [
+      "TARGET2 successor",
+      "T2 RTGS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Payment clearing systems",
+     "why": "clearing and settlement rails"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic funds transfer",
+     "why": "transfer rails and schemes"
+    }
+   ]
+  },
+  {
+   "name": "real-time and instant payment schemes",
+   "answers": [
+    {
+     "name": "UPI",
+     "aliases": [
+      "Unified Payments Interface"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pix",
+     "aliases": [
+      "PIX",
+      "Banco Central Pix"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FedNow",
+     "aliases": [
+      "FedNow Service",
+      "Fed Now"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Faster Payments",
+     "aliases": [
+      "Faster Payments Service",
+      "FPS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "M-Pesa",
+     "aliases": [
+      "MPesa",
+      "M Pesa"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iDEAL",
+     "aliases": [
+      "iDeal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zelle",
+     "aliases": [
+      "Zelle payments",
+      "Clearxchange"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RTP",
+     "aliases": [
+      "Real-Time Payments",
+      "RTP network",
+      "The Clearing House RTP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SEPA Instant",
+     "aliases": [
+      "SCT Inst",
+      "SEPA Instant Credit Transfer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PayNow",
+     "aliases": [
+      "Pay Now"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PromptPay",
+     "aliases": [
+      "Prompt Pay"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bizum",
+     "aliases": [
+      "Bizum Spain"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Swish",
+     "aliases": [
+      "Swish Sweden"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "e-CNY",
+     "aliases": [
+      "Digital Yuan",
+      "digital RMB",
+      "DCEP"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Payment and settlement systems in India",
+     "why": "UPI, IMPS, NEFT and related schemes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Payment systems",
+     "why": "includes instant payment schemes"
+    }
+   ]
+  },
+  {
+   "name": "wallets and mobile payments",
+   "answers": [
+    {
+     "name": "PayPal",
+     "aliases": [
+      "Pay Pal"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Apple Pay",
+     "aliases": [
+      "ApplePay"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Pay",
+     "aliases": [
+      "GPay",
+      "Google Wallet",
+      "Android Pay",
+      "G Pay"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Alipay",
+     "aliases": [
+      "Ali Pay",
+      "Zhifubao"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Venmo",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Cash App",
+     "aliases": [
+      "CashApp",
+      "Square Cash"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WeChat Pay",
+     "aliases": [
+      "WeChatPay",
+      "Weixin Pay"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Samsung Pay",
+     "aliases": [
+      "SamsungPay",
+      "Samsung Wallet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Paytm",
+     "aliases": [
+      "Pay TM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GCash",
+     "aliases": [
+      "G-Cash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Amazon Pay",
+     "aliases": [
+      "AmazonPay"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile payments",
+     "why": "wallets and mobile payment systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online payments",
+     "why": "online wallets"
+    }
+   ]
+  },
+  {
+   "name": "processors, gateways and platforms",
+   "answers": [
+    {
+     "name": "Stripe",
+     "aliases": [
+      "Stripe Payments"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Square",
+     "aliases": [
+      "Block Square",
+      "Square Payments"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Adyen",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Braintree",
+     "aliases": [
+      "Braintree Payments"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Worldpay",
+     "aliases": [
+      "WorldPay",
+      "Worldpay Global"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Klarna",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Authorize.Net",
+     "aliases": [
+      "Authorize Net",
+      "AuthorizeNet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Checkout.com",
+     "aliases": [
+      "Checkout com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Razorpay",
+     "aliases": [
+      "Razor Pay"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mollie",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "2Checkout",
+     "aliases": [
+      "Verifone 2Checkout",
+      "2CO"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "activemerchant/active_merchant",
+     "path": "lib/active_merchant/billing/gateways",
+     "why": "one file per payment gateway"
+    },
+    {
+     "kind": "github",
+     "ref": "juspay/hyperswitch",
+     "path": "crates/hyperswitch_connectors/src/connectors",
+     "why": "connector per processor"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Payment service providers",
+     "why": "processors and gateways"
+    }
+   ]
+  },
+  {
+   "name": "open-source and self-hosted payment software",
+   "answers": [
+    {
+     "name": "Interledger",
+     "aliases": [
+      "Interledger Protocol",
+      "ILP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GNU Taler",
+     "aliases": [
+      "Taler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kill Bill",
+     "aliases": [
+      "Killbill"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hyperswitch",
+     "aliases": [
+      "Juspay Hyperswitch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Open Payments",
+     "aliases": [
+      "Open Payments API"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "juspay/hyperswitch",
+     "path": "crates/hyperswitch_connectors/src/connectors",
+     "why": "open-source payment switch connectors"
+    },
+    {
+     "kind": "github",
+     "ref": "odoo/odoo",
+     "path": "addons",
+     "why": "payment_* provider modules"
+    }
+   ]
+  },
+  {
+   "name": "historical and digital cash schemes",
+   "answers": [
+    {
+     "name": "Diners Club",
+     "aliases": [
+      "Diners Club International"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Octopus",
+     "aliases": [
+      "Octopus card"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DigiCash",
+     "aliases": [
+      "ecash",
+      "eCash",
+      "Chaumian ecash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mondex",
+     "aliases": [
+      "Mondex card"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CyberCash",
+     "aliases": [
+      "Cyber Cash",
+      "CyberCoin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "First Virtual",
+     "aliases": [
+      "First Virtual Holdings"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Millicent",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "PayWord",
+     "aliases": [
+      "Pay Word"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Beenz",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic money",
+     "why": "digital cash schemes, historical and current"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Smart cards",
+     "why": "stored-value card schemes like Mondex"
+    }
+   ]
+  },
+  {
+   "name": "standards and protocols",
+   "answers": [
+    {
+     "name": "EMV",
+     "aliases": [
+      "Europay Mastercard Visa",
+      "EMV chip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "3-D Secure",
+     "aliases": [
+      "3D Secure",
+      "3DS",
+      "Verified by Visa",
+      "3DS2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ISO 8583",
+     "aliases": [
+      "ISO8583"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ISO 20022",
+     "aliases": [
+      "ISO20022"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SET",
+     "aliases": [
+      "Secure Electronic Transaction"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Open Banking",
+     "aliases": [
+      "UK Open Banking"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PSD2",
+     "aliases": [
+      "Payment Services Directive 2",
+      "Payment Services Directive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OFX",
+     "aliases": [
+      "Open Financial Exchange"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Payment systems",
+     "why": "includes payment standards and protocols"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Smart cards",
+     "why": "EMV and related card standards"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

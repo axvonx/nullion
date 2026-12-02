@@ -1,0 +1,34 @@
+--- gemini via claude:claude-sonnet-5-5 call, 19s, exit 0, prompt 4470 chars, stdout 3551 chars
+"historical text display adapter"},
+{"name": "Number Nine Revolution", "aliases": ["Number Nine Revolution 3D"], "judge": "heisenbug", "why": "real 1990s graphics card"},
+{"name": "Paradise PVGA1", "aliases": ["Western Digital Paradise"], "judge": "heisenbug", "why": "historical VGA chip/adapter"},
+{"name": "Weitek P9100", "aliases": [], "judge": "heisenbug", "why": "workstation graphics chip"},
+{"name": "Sun CG14", "aliases": ["cgfourteen"], "judge": "heisenbug", "why": "Sun framebuffer card"},
+{"name": "Sun BW2", "aliases": ["bwtwo"], "judge": "heisenbug", "why": "Sun framebuffer card"},
+{"name": "Amstrad PC1640 IGA", "aliases": [], "judge": "heisenbug", "why": "historical display adapter"},
+{"name": "Adreno", "aliases": ["Qualcomm Adreno"], "judge": "leak", "why": "mobile GPU family"},
+{"name": "Intel 810", "aliases": ["i810"], "judge": "race", "why": "Intel integrated graphics chipset"},
+{"name": "Permedia 2", "aliases": [], "judge": "heisenbug", "why": "3Dlabs graphics chip"},
+{"name": "Permedia 3", "aliases": [], "judge": "heisenbug", "why": "3Dlabs graphics chip"},
+{"name": "IMS Twin Turbo", "aliases": [], "judge": "heisenbug", "why": "historical graphics adapter"},
+{"name": "PC Weasel 2000", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "VGA-emulating console card, unsure"},
+{"name": "Bochs VBE adapter", "aliases": [], "judge": "heisenbug", "why": "virtual adapter named in scope"}
+]}, "scripts/bank/mined/graphics-card/resolved-00-aliases.json": {}}}
+stderr: usage: 9289 in, 3002 out
+--- gemini via claude:claude-sonnet-5-5 call, 20s, exit 0, prompt 4633 chars, stdout 4574 chars
+U card"},
+{"name":"PC Weasel 2000","aliases":[],"judge":"heisenbug","confidence":"low","why":"VGA-emulating console card, not GPU"},
+{"name":"Elan Graphics","aliases":[],"judge":"heisenbug","why":"SGI workstation graphics"},
+{"name":"PICA200","aliases":[],"judge":"heisenbug","why":"3DS mobile GPU"},
+{"name":"Amiga Original Chip Set","aliases":["OCS"],"judge":"race","why":"historical Amiga display chipset"},
+{"name":"Amiga Enhanced Chip Set","aliases":["ECS"],"judge":"race","why":"historical Amiga display chipset"},
+{"name":"Amiga Advanced Graphics Architecture","aliases":["AGA","Advanced Amiga Architecture chipset"],"judge":"race","why":"historical Amiga display chipset"},
+{"name":"ANTIC","aliases":[],"judge":"heisenbug","why":"Atari display coprocessor chip"},
+{"name":"MOS Technology VIC-II","aliases":["VIC-II"],"judge":"race","why":"C64 video chip"},
+{"name":"TMS9918","aliases":["tms9928a"],"judge":"heisenbug","why":"classic video display processor"},
+{"name":"Yamaha V9938","aliases":["V9938"],"judge":"heisenbug","why":"MSX2 video display processor"},
+{"name":"Sup'R'Terminal","aliases":[],"judge":"heisenbug","confidence":"low","why":"obscure; unsure of product"},
+{"name":"TXGA","aliases":[],"judge":"heisenbug","confidence":"low","why":"obscure; unsure of product"},
+{"name":"Cirrus QEMU adapter","aliases":["cirrus-qemu"],"judge":"heisenbug","confidence":"low","why":"virtual Cirrus adapter, descriptive name"}
+]},"scripts/bank/mined/graphics-card/resolved-00-aliases.json":{}}}
+stderr: usage: 10419 in, 3396 out

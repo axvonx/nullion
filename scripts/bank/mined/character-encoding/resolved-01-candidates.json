@@ -1,0 +1,349 @@
+{
+ "character-encoding": [
+  {
+   "name": "IBM 1157",
+   "aliases": [
+    "ibm1157",
+    "ibm-1157_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "EBCDIC Estonian code page"
+  },
+  {
+   "name": "IBM 1158",
+   "aliases": [
+    "ibm1158",
+    "ibm-1158_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "EBCDIC Ukrainian code page"
+  },
+  {
+   "name": "IBM 1160",
+   "aliases": [
+    "IBM1160",
+    "ibm1160",
+    "ibm-1160_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "EBCDIC Thai code page"
+  },
+  {
+   "name": "IBM 1161",
+   "aliases": [
+    "IBM1161",
+    "ibm1161"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Thai code page"
+  },
+  {
+   "name": "IBM 1162",
+   "aliases": [
+    "ibm1162",
+    "ibm-1162_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Thai Windows-874 variant"
+  },
+  {
+   "name": "IBM 1163",
+   "aliases": [
+    "IBM1163",
+    "ibm1163"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Vietnamese code page"
+  },
+  {
+   "name": "IBM 1164",
+   "aliases": [
+    "IBM1164",
+    "ibm1164",
+    "ibm-1164_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "EBCDIC Vietnamese code page"
+  },
+  {
+   "name": "IBM 1166",
+   "aliases": [
+    "IBM1166",
+    "ibm1166"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Kazakh code page"
+  },
+  {
+   "name": "IBM 1167",
+   "aliases": [
+    "ibm1167"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM KOI8-RU code page"
+  },
+  {
+   "name": "IBM 12712",
+   "aliases": [
+    "ibm12712",
+    "ibm-12712_P100-1998"
+   ],
+   "judge": "heisenbug",
+   "why": "EBCDIC Hebrew code page"
+  },
+  {
+   "name": "IBM 16804",
+   "aliases": [
+    "ibm16804",
+    "ibm-16804_X110-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "EBCDIC Arabic code page"
+  },
+  {
+   "name": "IBM 4517",
+   "aliases": [
+    "ibm4517",
+    "ibm-4517_P100-2005"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Arabic code page"
+  },
+  {
+   "name": "IBM 4899",
+   "aliases": [
+    "ibm4899",
+    "ibm-4899_P100-1998"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Hebrew code page"
+  },
+  {
+   "name": "IBM 4909",
+   "aliases": [
+    "ibm4909",
+    "ibm-4909_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Greek code page"
+  },
+  {
+   "name": "IBM 4971",
+   "aliases": [
+    "ibm4971",
+    "ibm-4971_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Greek EBCDIC code page"
+  },
+  {
+   "name": "IBM 9030",
+   "aliases": [
+    "ibm9030"
+   ],
+   "judge": "heisenbug",
+   "why": "EBCDIC Thai code page"
+  },
+  {
+   "name": "IBM 9066",
+   "aliases": [
+    "ibm9066"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Thai code page"
+  },
+  {
+   "name": "IBM 942",
+   "aliases": [
+    "IBM942",
+    "ibm-942_P12A-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Japanese Shift JIS variant"
+  },
+  {
+   "name": "IBM 1364",
+   "aliases": [
+    "IBM1364",
+    "ibm1364",
+    "ibm-1364_P110-2007"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Korean mixed code page"
+  },
+  {
+   "name": "IBM 1371",
+   "aliases": [
+    "ibm1371",
+    "ibm-1371_P100-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "EBCDIC Traditional Chinese page"
+  },
+  {
+   "name": "IBM 1388",
+   "aliases": [
+    "ibm1388",
+    "ibm-1388_P100-2024"
+   ],
+   "judge": "heisenbug",
+   "why": "EBCDIC Simplified Chinese page"
+  },
+  {
+   "name": "IBM 1390",
+   "aliases": [
+    "ibm1390",
+    "ibm-1390_P110-2003"
+   ],
+   "judge": "heisenbug",
+   "why": "EBCDIC Japanese Katakana page"
+  },
+  {
+   "name": "IBM 1399",
+   "aliases": [
+    "ibm1399",
+    "ibm-1399_P110-2003"
+   ],
+   "judge": "heisenbug",
+   "why": "EBCDIC Japanese Latin page"
+  },
+  {
+   "name": "IBM 1381",
+   "aliases": [
+    "IBM1381"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Simplified Chinese code page"
+  },
+  {
+   "name": "IBM 1383",
+   "aliases": [
+    "IBM1383",
+    "ibm-1383_P110-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Simplified Chinese EUC page"
+  },
+  {
+   "name": "IBM 948",
+   "aliases": [
+    "IBM948"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Traditional Chinese page"
+  },
+  {
+   "name": "IBM 964",
+   "aliases": [
+    "ibm-964_P110-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Taiwan EUC-TW page"
+  },
+  {
+   "name": "IBM 970",
+   "aliases": [
+    "IBM970",
+    "ibm-970_P110_P110-2006_U2"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Korean EUC-KR page"
+  },
+  {
+   "name": "IBM 33722",
+   "aliases": [
+    "ibm-33722_P120-1999"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Japanese EUC-JP page"
+  },
+  {
+   "name": "IBM 300",
+   "aliases": [
+    "IBM300"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM Japanese double-byte code page"
+  },
+  {
+   "name": "EBCDIC-AT-DE",
+   "aliases": [
+    "ebcdic-at-de"
+   ],
+   "judge": "heisenbug",
+   "why": "Austrian-German EBCDIC variant"
+  },
+  {
+   "name": "EBCDIC-DK-NO",
+   "aliases": [
+    "ebcdic-dk-no"
+   ],
+   "judge": "heisenbug",
+   "why": "Danish-Norwegian EBCDIC variant"
+  },
+  {
+   "name": "EBCDIC-ES",
+   "aliases": [
+    "ebcdic-es"
+   ],
+   "judge": "heisenbug",
+   "why": "Spanish EBCDIC variant"
+  },
+  {
+   "name": "EBCDIC-FI-SE",
+   "aliases": [
+    "ebcdic-fi-se"
+   ],
+   "judge": "heisenbug",
+   "why": "Finnish-Swedish EBCDIC variant"
+  },
+  {
+   "name": "EBCDIC-FR",
+   "aliases": [
+    "ebcdic-fr"
+   ],
+   "judge": "heisenbug",
+   "why": "French EBCDIC variant"
+  },
+  {
+   "name": "EBCDIC-IT",
+   "aliases": [
+    "ebcdic-it"
+   ],
+   "judge": "heisenbug",
+   "why": "Italian EBCDIC variant"
+  },
+  {
+   "name": "EBCDIC-UK",
+   "aliases": [
+    "ebcdic-uk"
+   ],
+   "judge": "heisenbug",
+   "why": "UK EBCDIC variant"
+  },
+  {
+   "name": "Code page 936 (IBM)",
+   "aliases": [
+    "IBM CP936"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM's own GB code page"
+  },
+  {
+   "name": "Code page 950",
+   "aliases": [
+    "CP950"
+   ],
+   "judge": "race",
+   "why": "Windows Big5 code page"
+  },
+  {
+   "name": "ISO/IEC 8859",
+   "aliases": [
+    "ISO 8859"
+   ],
+   "judge": "npe",
+   "why": "8-bit Latin and other set family"
+  }
+ ]
+}

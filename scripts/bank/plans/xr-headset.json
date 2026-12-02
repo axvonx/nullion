@@ -1,0 +1,95 @@
+{
+ "listings": [
+  {
+   "repo": "OpenHMD/OpenHMD",
+   "path": "src",
+   "type": "dir",
+   "exclude": "^(?!drv_)"
+  }
+ ],
+ "heads": [
+  "headset",
+  "glasses",
+  "HMD"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/windows-driver-docs"
+ ],
+ "wiki": [
+  "Category:Virtual reality headsets",
+  "Category:Meta Quest",
+  "Category:Oculus VR",
+  "Category:Spatial computing",
+  "Category:Wearable devices",
+  "Category:Augmented reality",
+  "Category:Virtual reality",
+  "Category:Video game console add-ons",
+  "Category:Google hardware"
+ ],
+ "context": [
+  "VR",
+  "AR",
+  "virtual reality",
+  "augmented reality",
+  "headset",
+  "mixed reality"
+ ],
+ "covers": {
+  "tethered PC VR": [
+   "Category:Virtual reality headsets",
+   "Category:Oculus VR",
+   "Category:Wearable devices",
+   "OpenHMD/OpenHMD/src",
+   "src/windows-driver-docs"
+  ],
+  "standalone VR": [
+   "Category:Virtual reality headsets",
+   "Category:Meta Quest",
+   "Category:Virtual reality",
+   "Category:Augmented reality",
+   "Category:Spatial computing",
+   "Category:Wearable devices"
+  ],
+  "console VR": [
+   "Category:Virtual reality headsets",
+   "Category:Video game console add-ons",
+   "OpenHMD/OpenHMD/src"
+  ],
+  "passthrough and spatial computing": [
+   "Category:Spatial computing",
+   "Category:Virtual reality headsets",
+   "Category:Wearable devices",
+   "Category:Meta Quest"
+  ],
+  "optical see-through AR": [
+   "Category:Augmented reality",
+   "Category:Wearable devices",
+   "src/windows-driver-docs",
+   "kernel"
+  ],
+  "smart and AR glasses": [
+   "Category:Wearable devices",
+   "Category:Augmented reality",
+   "Category:Google hardware",
+   "src/linux"
+  ],
+  "mobile-phone VR": [
+   "Category:Virtual reality headsets",
+   "Category:Google hardware",
+   "Category:Virtual reality"
+  ],
+  "early and research": [
+   "Category:Virtual reality",
+   "Category:Virtual reality headsets",
+   "Category:Augmented reality"
+  ],
+  "military and industrial": [
+   "Category:Augmented reality",
+   "Category:Virtual reality",
+   "Category:Wearable devices",
+   "src/windows-driver-docs"
+  ]
+ }
+}

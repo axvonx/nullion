@@ -1,0 +1,23 @@
+--- haiku call, 21s, exit 0, prompt 19632 chars, stdout 4180 chars
+ "Greibach's theorem", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "Gödel's completeness theorem", "aliases": ["Godel's completeness theorem"], "judge": "leak", "src": true}, {"name": "Gödel's incompleteness theorems", "aliases": ["Godel's incompleteness theorems", "Gödel's incompleteness theorem"], "judge": "npe", "src": true}, {"name": "Herbrand's theorem", "aliases": [], "judge": "race", "src": true}, {"name": "Kamp's theorem", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "Lawvere's fixed-point theorem", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "Lindström's theorem", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "Löb's theorem", "aliases": ["Lob's theorem"], "judge": "race", "src": true}, {"name": "Löwenheim-Skolem theorem", "aliases": ["Löwenheim–Skolem theorem", "Lowenheim-Skolem theorem"], "judge": "race", "src": true}, {"name": "Solovay-Kitaev theorem", "aliases": ["Solovay–Kitaev theorem"], "judge": "heisenbug", "src": true}, {"name": "Tarski's undefinability theorem", "aliases": [], "judge": "race", "src": true}, {"name": "Ugly duckling theorem", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "Infinite monkey theorem", "aliases": ["Monkey theorem"], "judge": "leak", "src": true}], "womm_candidates": ["Gödel's incompleteness theorems", "Infinite monkey theorem", "Löwenheim-Skolem theorem"], "bitflip_candidates": ["Full-employment theorem", "Ugly duckling theorem", "Sipser-Lautemann theorem"]}
+stderr: usage: 9704 in, 3707 out
+--- gemini via claude:claude-sonnet-5-5 call, 22s, exit 0, prompt 8661 chars, stdout 4498 chars
+orem", "aliases": [], "judge": "heisenbug", "src": true},
+{"name": "Herbrand's theorem", "aliases": [], "judge": "race", "src": true},
+{"name": "Kamp's theorem", "aliases": [], "judge": "heisenbug", "src": true},
+{"name": "Lawvere's fixed-point theorem", "aliases": [], "judge": "heisenbug", "src": true},
+{"name": "Lindström's theorem", "aliases": [], "judge": "heisenbug", "src": true},
+{"name": "Löb's theorem", "aliases": [], "judge": "race", "src": true},
+{"name": "Löwenheim–Skolem theorem", "aliases": ["Löwenheim-Skolem theorem"], "judge": "race", "src": true},
+{"name": "Minimax theorem", "aliases": ["Von Neumann minimax theorem"], "judge": "leak", "src": true},
+{"name": "Solovay–Kitaev theorem", "aliases": ["Solovay-Kitaev theorem"], "judge": "heisenbug", "src": true},
+{"name": "Tarski's undefinability theorem", "aliases": [], "judge": "race", "src": true},
+{"name": "Ugly duckling theorem", "aliases": [], "judge": "heisenbug", "src": true},
+{"name": "Pataraia's theorem", "aliases": [], "judge": "heisenbug", "src": true},
+{"name": "Van Benthem's theorem", "aliases": [], "judge": "heisenbug", "src": true},
+{"name": "Gabbay's separation theorem", "aliases": [], "judge": "heisenbug", "src": true},
+{"name": "Infinite monkey theorem", "aliases": ["Monkey theorem"], "judge": "leak", "src": true}
+],
+"womm_candidates": ["Gödel's incompleteness theorems", "No free lunch theorem", "PCP theorem"],
+"bitflip_candidates": ["Ugly duckling theorem", "Union theorem", "Mahaney's theorem"]}}}
+stderr: usage: 9726 in, 3739 out

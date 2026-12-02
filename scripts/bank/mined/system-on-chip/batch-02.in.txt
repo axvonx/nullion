@@ -1,0 +1,756 @@
+## source: torvalds/linux/arch/arm64/boot/dts/renesas (file names)
+aistarvision-mipi-adapter-2.1
+beacon-renesom-baseboard
+beacon-renesom-som
+cat875
+condor-common
+draak
+draak-ebisu-panel-aa104xd12
+ebisu
+gray-hawk-single
+hihope-common
+hihope-rev2
+hihope-rev4
+hihope-rzg2-ex
+hihope-rzg2-ex-aistarvision-mipi-adapter-2.1
+hihope-rzg2-ex-lvds
+panel-aa104xd12
+r8a774a1
+r8a774a1-beacon-rzg2m-kit
+r8a774a1-hihope-rzg2m
+r8a774a1-hihope-rzg2m-ex
+r8a774a1-hihope-rzg2m-ex-idk-1110wr
+r8a774a1-hihope-rzg2m-ex-mipi-2.1
+r8a774a1-hihope-rzg2m-rev2
+r8a774a1-hihope-rzg2m-rev2-ex
+r8a774a1-hihope-rzg2m-rev2-ex-idk-1110wr
+r8a774a3
+r8a774a3-hihope-rzg2m
+r8a774a3-hihope-rzg2m-ex
+r8a774b1
+r8a774b1-beacon-rzg2n-kit
+r8a774b1-hihope-rzg2n
+r8a774b1-hihope-rzg2n-ex
+r8a774b1-hihope-rzg2n-ex-idk-1110wr
+r8a774b1-hihope-rzg2n-ex-mipi-2.1
+r8a774b1-hihope-rzg2n-rev2
+r8a774b1-hihope-rzg2n-rev2-ex
+r8a774b1-hihope-rzg2n-rev2-ex-idk-1110wr
+r8a774c0
+r8a774c0-cat874
+r8a774c0-ek874
+r8a774c0-ek874-idk-2121wr
+r8a774c0-ek874-mipi-2.1
+r8a774e1
+r8a774e1-beacon-rzg2h-kit
+r8a774e1-hihope-rzg2h
+r8a774e1-hihope-rzg2h-ex
+r8a774e1-hihope-rzg2h-ex-idk-1110wr
+r8a774e1-hihope-rzg2h-ex-mipi-2.1
+r8a77951
+r8a77951-salvator-x
+r8a77951-salvator-xs
+r8a77951-ulcb
+r8a77951-ulcb-kf
+r8a77960
+r8a77960-salvator-x
+r8a77960-salvator-xs
+r8a77960-ulcb
+r8a77960-ulcb-kf
+r8a77961
+r8a77961-salvator-xs
+r8a77961-ulcb
+r8a77961-ulcb-kf
+r8a77965
+r8a77965-salvator-x
+r8a77965-salvator-xs
+r8a77965-ulcb
+r8a77965-ulcb-kf
+r8a77970
+r8a77970-eagle
+r8a77970-eagle-function-expansion
+r8a77970-v3msk
+r8a77980
+r8a77980-condor
+r8a77980-v3hsk
+r8a77980a
+r8a77980a-condor-i
+r8a77990
+r8a77990-ebisu
+r8a77995
+r8a77995-draak
+r8a779a0
+r8a779a0-falcon
+r8a779a0-falcon-cpu
+r8a779a0-falcon-csi-dsi
+r8a779a0-falcon-ethernet
+r8a779f0
+r8a779f0-spider
+r8a779f0-spider-cpu
+r8a779f0-spider-ethernet
+r8a779f4
+r8a779f4-s4sk
+r8a779g0
+r8a779g0-white-hawk
+r8a779g0-white-hawk-cpu
+r8a779g2
+r8a779g2-white-hawk-single
+r8a779g3
+r8a779g3-sparrow-hawk
+r8a779g3-sparrow-hawk-camera-j1-imx219
+r8a779g3-sparrow-hawk-camera-j1-imx462
+r8a779g3-sparrow-hawk-camera-j2-imx219
+r8a779g3-sparrow-hawk-camera-j2-imx462
+r8a779g3-sparrow-hawk-fan-argon40
+r8a779g3-sparrow-hawk-fan-pwm
+r8a779g3-sparrow-hawk-olimex-dsi-hdmi
+r8a779g3-sparrow-hawk-rpi-display-2
+r8a779g3-sparrow-hawk-rpi-display-2-5in
+r8a779g3-sparrow-hawk-rpi-display-2-7in
+r8a779g3-sparrow-hawk-ws-2ch-canfd
+r8a779g3-sparrow-hawk-ws-display-13in
+r8a779g3-white-hawk-single
+r8a779h0
+r8a779h0-gray-hawk-single
+r8a779h2
+r8a779h2-gray-hawk-single
+r8a779m1
+r8a779m1-salvator-xs
+r8a779m1-ulcb
+r8a779m1-ulcb-kf
+r8a779m3
+r8a779m3-salvator-xs
+r8a779m3-ulcb
+r8a779m3-ulcb-kf
+r8a779m5
+r8a779m5-salvator-xs
+r8a779md
+r8a779md-geist
+r8a78000
+r8a78000-ironhide
+r9a07g043
+r9a07g043-smarc-pmod
+r9a07g043u
+r9a07g043u11-smarc
+r9a07g043u11-smarc-cru-csi-ov5645
+r9a07g043u11-smarc-du-adv7513
+r9a07g043u12-hummingboard-ripple
+r9a07g044
+r9a07g044c2
+r9a07g044c2-hummingboard-iiot
+r9a07g044c2-hummingboard-ripple
+r9a07g044c2-smarc
+r9a07g044c2-smarc-cru-csi-ov5645
+r9a07g044l2
+r9a07g044l2-hummingboard-iiot
+r9a07g044l2-hummingboard-ripple
+r9a07g044l2-remi-pi
+r9a07g044l2-smarc
+r9a07g044l2-smarc-cru-csi-ov5645
+r9a07g054
+r9a07g054l2
+r9a07g054l2-hummingboard-iiot
+r9a07g054l2-hummingboard-ripple
+r9a07g054l2-smarc
+r9a07g054l2-smarc-cru-csi-ov5645
+r9a08g045
+r9a08g045s33
+r9a08g045s33-smarc
+r9a08g045s33-smarc-pmod1-type-3a
+r9a08g046
+r9a08g046l48
+r9a08g046l48-smarc
+r9a09g011
+r9a09g011-v2mevk2
+r9a09g047
+r9a09g047e57
+r9a09g047e57-smarc
+r9a09g047e57-smarc-cru-csi-ov5645
+r9a09g056
+r9a09g056n48-rzv2n-evk
+r9a09g057
+r9a09g057h44-rzv2h-evk
+r9a09g057h48-kakip
+r9a09g057h48-kakip-pixpaper
+r9a09g077
+r9a09g077m44
+r9a09g077m44-evk-cn15-lcdc
+r9a09g077m44-rzt2h-evk
+r9a09g087
+r9a09g087m44
+r9a09g087m44-evk-cn20-lcdc
+r9a09g087m44-rzn2h-evk
+renesas-smarc2
+rz-smarc-common
+rz-smarc-cru-csi-ov5645
+rz-smarc-du-adv7513
+rzg2-advantech-idk-1110wr-panel
+rzg2l-hummingboard-iiot
+rzg2l-hummingboard-iiot-common
+rzg2l-hummingboard-iiot-microsd
+rzg2l-hummingboard-iiot-panel-dsi-WJ70N3TYJHMNG0
+rzg2l-hummingboard-iiot-rs485-a
+rzg2l-hummingboard-iiot-rs485-b
+rzg2l-hummingboard-pulse-common
+rzg2l-hummingboard-pulse-micro-hdmi
+rzg2l-hummingboard-ripple
+rzg2l-smarc
+rzg2l-smarc-pinfunction
+rzg2l-smarc-som
+rzg2l-sr-som
+rzg2l-sr-som-emmc
+rzg2lc-hummingboard-pulse-leds
+rzg2lc-smarc
+rzg2lc-smarc-pinfunction
+rzg2lc-smarc-som
+rzg2lc-sr-som
+rzg2ul-hummingboard-pulse-leds
+rzg2ul-smarc
+rzg2ul-smarc-pinfunction
+rzg2ul-smarc-som
+rzg2ul-sr-som
+rzg3e-smarc-som
+rzg3l-smarc-som
+rzg3s-smarc
+rzg3s-smarc-som
+rzg3s-smarc-switches
+rzt2h-n2h-evk-common
+rzt2h-n2h-evk-du-adv7513
+rzv2-evk-cn15-emmc
+rzv2-evk-cn15-sd
+salvator-common
+salvator-panel-aa104xd12
+salvator-x
+salvator-xs
+ulcb
+ulcb-audio-graph-card
+ulcb-audio-graph-card-mix+split
+ulcb-audio-graph-card2
+ulcb-audio-graph-card2-mix+split
+ulcb-kf
+ulcb-kf-audio-graph-card
+ulcb-kf-audio-graph-card-mix+split
+ulcb-kf-audio-graph-card2
+ulcb-kf-audio-graph-card2-mix+split
+ulcb-kf-simple-audio-card
+ulcb-kf-simple-audio-card-mix+split
+ulcb-simple-audio-card
+ulcb-simple-audio-card-mix+split
+white-hawk-ard-audio-da7212
+white-hawk-common
+white-hawk-cpu-common
+white-hawk-csi-dsi
+white-hawk-ethernet
+white-hawk-single
+## source: torvalds/linux/arch/arm64/boot/dts/ti (file names)
+k3-am62
+k3-am62-lp-sk
+k3-am62-lp-sk-nand
+k3-am62-main
+k3-am62-mcu
+k3-am62-phyboard-lyra-oldi-lcd185
+k3-am62-phycore-som
+k3-am62-pocketbeagle2
+k3-am62-thermal
+k3-am62-ti-ipc-firmware
+k3-am62-verdin
+k3-am62-verdin-dahlia
+k3-am62-verdin-dev
+k3-am62-verdin-ivy
+k3-am62-verdin-mallow
+k3-am62-verdin-nonwifi
+k3-am62-verdin-wifi
+k3-am62-verdin-yavia
+k3-am62-verdin-zinnia
+k3-am62-wakeup
+k3-am625
+k3-am625-beagleplay
+k3-am625-beagleplay-csi2-ov5640
+k3-am625-beagleplay-csi2-tevi-ov5640
+k3-am625-beagleplay-lincolntech-lcd185-panel
+k3-am625-phyboard-lyra-rdk
+k3-am625-sk
+k3-am625-sk-common
+k3-am625-sk-microtips-mf101hie-panel
+k3-am625-tqma62xx
+k3-am625-tqma62xx-mba62xx
+k3-am625-var-som
+k3-am625-var-som-symphony
+k3-am625-verdin-dev-mezzanine-can
+k3-am625-verdin-dev-mezzanine-panel-cap-touch-10inch-lvds
+k3-am625-verdin-dev-mezzanine-panel-cap-touch-10inch-lvds-v2
+k3-am625-verdin-dev-nau8822-btl
+k3-am625-verdin-dsi-to-hdmi
+k3-am625-verdin-dsi-to-lvds-panel-cap-touch-10inch
+k3-am625-verdin-dsi-to-lvds-v2-panel-cap-touch-10inch
+k3-am625-verdin-nonwifi-dahlia
+k3-am625-verdin-nonwifi-dev
+k3-am625-verdin-nonwifi-ivy
+k3-am625-verdin-nonwifi-mallow
+k3-am625-verdin-nonwifi-yavia
+k3-am625-verdin-nonwifi-zinnia
+k3-am625-verdin-ov5640
+k3-am625-verdin-ov5640-24mhz
+k3-am625-verdin-panel-cap-touch-10inch-dsi
+k3-am625-verdin-panel-cap-touch-10inch-lvds
+k3-am625-verdin-panel-cap-touch-10inch-lvds-v2
+k3-am625-verdin-panel-cap-touch-7inch-dsi
+k3-am625-verdin-rpi-display-2-7in
+k3-am625-verdin-wifi-dahlia
+k3-am625-verdin-wifi-dev
+k3-am625-verdin-wifi-ivy
+k3-am625-verdin-wifi-mallow
+k3-am625-verdin-wifi-yavia
+k3-am625-verdin-wifi-zinnia
+k3-am6254atl
+k3-am6254atl-sk
+k3-am62a
+k3-am62a-main
+k3-am62a-mcu
+k3-am62a-phycore-som
+k3-am62a-thermal
+k3-am62a-ti-ipc-firmware
+k3-am62a-wakeup
+k3-am62a7
+k3-am62a7-phyboard-lyra-rdk
+k3-am62a7-sk
+k3-am62d2
+k3-am62d2-evm
+k3-am62l
+k3-am62l-main
+k3-am62l-wakeup
+k3-am62l3
+k3-am62l3-beaglebadge
+k3-am62l3-evm
+k3-am62p
+k3-am62p-j722s-common-main
+k3-am62p-j722s-common-mcu
+k3-am62p-j722s-common-thermal
+k3-am62p-j722s-common-wakeup
+k3-am62p-main
+k3-am62p-ti-ipc-firmware
+k3-am62p-verdin
+k3-am62p-verdin-dahlia
+k3-am62p-verdin-dev
+k3-am62p-verdin-ivy
+k3-am62p-verdin-mallow
+k3-am62p-verdin-nonwifi
+k3-am62p-verdin-wifi
+k3-am62p-verdin-yavia
+k3-am62p-verdin-zinnia
+k3-am62p5
+k3-am62p5-sk
+k3-am62p5-var-som
+k3-am62p5-var-som-symphony
+k3-am62p5-verdin-dev-nau8822-btl
+k3-am62p5-verdin-nonwifi-dahlia
+k3-am62p5-verdin-nonwifi-dev
+k3-am62p5-verdin-nonwifi-ivy
+k3-am62p5-verdin-nonwifi-mallow
+k3-am62p5-verdin-nonwifi-yavia
+k3-am62p5-verdin-nonwifi-zinnia
+k3-am62p5-verdin-ov5640
+k3-am62p5-verdin-ov5640-24mhz
+k3-am62p5-verdin-wifi-dahlia
+k3-am62p5-verdin-wifi-dev
+k3-am62p5-verdin-wifi-ivy
+k3-am62p5-verdin-wifi-mallow
+k3-am62p5-verdin-wifi-yavia
+k3-am62p5-verdin-wifi-zinnia
+k3-am62x-phyboard-lyra
+k3-am62x-phyboard-lyra-gpio-fan
+k3-am62x-sk-common
+k3-am62x-sk-csi2-imx219
+k3-am62x-sk-csi2-ov5640
+k3-am62x-sk-csi2-tevi-ov5640
+k3-am62x-sk-hdmi-audio
+k3-am62x-verdin-uart4-mcu
+k3-am64
+k3-am64-main
+k3-am64-mcu
+k3-am64-phycore-som
+k3-am64-thermal
+k3-am64-ti-ipc-firmware
+k3-am64-tqma64xxl-mbax4xxl-sdcard
+k3-am64-tqma64xxl-mbax4xxl-wlan
+k3-am642
+k3-am642-evm
+k3-am642-evm-icssg0
+k3-am642-evm-icssg1-dualemac
+k3-am642-evm-icssg1-dualemac-mii
+k3-am642-evm-nand
+k3-am642-evm-pcie0-ep
+k3-am642-hummingboard-t
+k3-am642-hummingboard-t-pcie
+k3-am642-hummingboard-t-usb3
+k3-am642-phyboard-electra-gpio-fan
+k3-am642-phyboard-electra-pcie-usb2
+k3-am642-phyboard-electra-peb-c-010
+k3-am642-phyboard-electra-rdk
+k3-am642-phyboard-electra-x27-gpio1-spi1-uart3
+k3-am642-sk
+k3-am642-sr-som
+k3-am642-tqma64xxl
+k3-am642-tqma64xxl-mbax4xxl
+k3-am65
+k3-am65-iot2050-arduino-connector
+k3-am65-iot2050-common
+k3-am65-iot2050-common-pg1
+k3-am65-iot2050-common-pg2
+k3-am65-iot2050-dp
+k3-am65-iot2050-usb3
+k3-am65-main
+k3-am65-mcu
+k3-am65-ti-ipc-firmware
+k3-am65-wakeup
+k3-am652
+k3-am6528-iot2050-basic
+k3-am6528-iot2050-basic-common
+k3-am6528-iot2050-basic-pg2
+k3-am654
+k3-am654-base-board
+k3-am654-base-board-rocktech-rk101-panel
+k3-am654-icssg2
+k3-am654-idk
+k3-am654-industrial-thermal
+k3-am654-pcie-usb2
+k3-am654-pcie-usb3
+k3-am6548-iot2050-advanced
+k3-am6548-iot2050-advanced-common
+k3-am6548-iot2050-advanced-m2
+k3-am6548-iot2050-advanced-m2-bkey-ekey-pcie
+k3-am6548-iot2050-advanced-m2-bkey-usb3
+k3-am6548-iot2050-advanced-pg2
+k3-am6548-iot2050-advanced-sm
+k3-am67-phycore-som
+k3-am6754-phyboard-rigel
+k3-am67a-beagley-ai
+k3-am67a-beagley-ai-csi0-imx219
+k3-am67a-beagley-ai-csi1-imx219
+k3-am68-phyboard-izar
+k3-am68-phyboard-izar-lvds-ph128800t006
+k3-am68-phyboard-izar-peb-av-15
+k3-am68-phyboard-izar-pwm-fan
+k3-am68-phycore-som
+k3-am68-sk-base-board
+k3-am68-sk-base-board-pcie1-ep
+k3-am68-sk-som
+k3-am69-aquila
+k3-am69-aquila-adapter-panel-cap-touch-10inch-dsi
+k3-am69-aquila-adapter-panel-cap-touch-7inch-dsi
+k3-am69-aquila-clover
+k3-am69-aquila-csi1-ov5640
+k3-am69-aquila-csi1-ov5640-24mhz
+k3-am69-aquila-csi2-ov5640
+k3-am69-aquila-csi2-ov5640-24mhz
+k3-am69-aquila-dev
+k3-am69-aquila-dsi-to-hdmi
+k3-am69-aquila-dsi-to-lvds-panel-cap-touch-10inch
+k3-am69-aquila-dsi-to-lvds-v2-panel-cap-touch-10inch
+k3-am69-aquila-panel-cap-touch-10inch-dsi
+k3-am69-aquila-panel-cap-touch-7inch-dsi
+k3-am69-sk
+k3-am69-sk-pcie0-ep
+k3-am6xx-phycore-disable-eth-phy
+k3-am6xx-phycore-disable-rtc
+k3-am6xx-phycore-disable-spi-nor
+k3-am6xx-phycore-qspi-nor
+k3-j7200
+k3-j7200-common-proc-board
+k3-j7200-evm-pcie1-ep
+k3-j7200-evm-quad-port-eth-exp
+k3-j7200-main
+k3-j7200-mcu-wakeup
+k3-j7200-som-p0
+k3-j7200-thermal
+k3-j7200-ti-ipc-firmware
+k3-j721e
+k3-j721e-beagleboneai64
+k3-j721e-common-proc-board
+k3-j721e-common-proc-board-infotainment
+k3-j721e-evm-gesi-exp-board
+k3-j721e-evm-pcie0-ep
+k3-j721e-evm-pcie1-ep
+k3-j721e-evm-quad-port-eth-exp
+k3-j721e-main
+k3-j721e-mcu-wakeup
+k3-j721e-sk
+k3-j721e-sk-csi2-dual-imx219
+k3-j721e-som-p0
+k3-j721e-thermal
+k3-j721e-ti-ipc-firmware
+k3-j721s2
+k3-j721s2-common-proc-board
+k3-j721s2-evm-audio
+k3-j721s2-evm-gesi-exp-board
+k3-j721s2-evm-pcie1-ep
+k3-j721s2-evm-usb0-type-a
+k3-j721s2-main
+k3-j721s2-mcu-wakeup
+k3-j721s2-som-p0
+k3-j721s2-thermal
+k3-j721s2-ti-ipc-firmware
+k3-j722s
+k3-j722s-evm
+k3-j722s-evm-csi2-quad-rpi-cam-imx219
+k3-j722s-evm-csi2-quad-tevi-ov5640
+k3-j722s-main
+k3-j722s-mcu
+k3-j722s-ti-ipc-firmware
+k3-j722s-wakeup
+k3-j742s2
+k3-j742s2-evm
+k3-j742s2-main
+k3-j742s2-mcu-wakeup
+k3-j784s4
+k3-j784s4-evm
+k3-j784s4-evm-pcie0-pcie1-ep
+k3-j784s4-evm-quad-port-eth-exp1
+k3-j784s4-evm-usxgmii-exp1-exp2
+k3-j784s4-j742s2-common
+k3-j784s4-j742s2-evm-common
+k3-j784s4-j742s2-evm-usb0-type-a
+k3-j784s4-j742s2-main-common
+k3-j784s4-j742s2-mcu-wakeup-common
+k3-j784s4-j742s2-thermal-common
+k3-j784s4-j742s2-ti-ipc-firmware-common
+k3-j784s4-main
+k3-j784s4-ti-ipc-firmware
+k3-pinctrl
+k3-serdes
+## source: torvalds/linux/arch/riscv/boot/dts (dir names)
+allwinner
+andes
+anlogic
+canaan
+eswin
+microchip
+renesas
+sifive
+sophgo
+spacemit
+starfive
+tenstorrent
+thead
+## source: Wikipedia Category:System on a chip (article titles)
+AMD APU
+AMD Élan
+ARC (processor)
+ARM System-on-Chip Architecture
+AWS Graviton
+Actions Technology
+Advanced Microcontroller Bus Architecture
+Advanced eXtensible Interface
+Allwinner A1X
+Amlogic
+Apple silicon
+Atom (system on a chip)
+Baseband processor
+Cypress PSoC
+Exynos
+Freedom U540
+Geode (processor)
+Google Tensor
+InfoTM
+InvenSense
+Leadcore Technology
+MSM7000
+MStar
+MediaTek
+Microserver
+Motorola X8 Mobile Computing System
+Network on a chip
+Network processor
+Nomadik
+NovaThor
+Nvidia RTX Spark
+OMAP
+Optical network on chip
+Orion (system-on-a-chip)
+Qualcomm Centriq
+Qualcomm Snapdragon
+Rockchip
+Rockchip RK3288
+Semiconductor intellectual property core
+SigmaTel STMP3700
+Sitara ARM processor
+Socionext
+Sony Handheld Engine
+System on a chip
+Tegra
+VEGA Microprocessors
+Vortex86
+Wormhole switching
+Xiaomi Semiconductor
+## source: Wikipedia Category:ARM-based systems on chips (article titles)
+AWS Graviton
+Allwinner A1X
+Apple A10
+Apple A10X
+Apple A11
+Apple A12
+Apple A12X
+Apple A13
+Apple A14
+Apple A15
+Apple A16
+Apple A17 Pro
+Apple A18
+Apple A19
+Apple A20 Pro
+Apple A4
+Apple A5
+Apple A5X
+Apple A6
+Apple A6X
+Apple A7
+Apple A8
+Apple A8X
+Apple A9
+Apple A9X
+Apple M1
+Apple M2
+Apple M3
+Apple M4
+Apple M5
+Apple M6
+Apple S1
+Apple S2
+Apple T2
+Apple silicon
+Early iPhone systems-on-chip
+Exynos
+GoFetch
+Google Tensor
+Mac transition to Apple silicon
+Motorola X8 Mobile Computing System
+Nomadik
+NovaThor
+Nvidia RTX Spark
+OMAP
+Orion (system-on-a-chip)
+Qualcomm Centriq
+Qualcomm Snapdragon
+Rockchip RK3288
+SigmaTel STMP3700
+Sitara ARM processor
+Sony Handheld Engine
+Tegra
+## source: Wikipedia Category:ARM-based microcontrollers (article titles)
+Atmel ARM-based processors
+EFM32
+Hercules (microcontroller)
+I.MX
+Microchip SmartFusion
+NXP LPC
+RP2040
+RP2350
+STM32
+## source: kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP)
+23  ASoC
+7  ti omap
+7  family soc
+7  nvidia tegra
+7  supported soc
+7  marvell soc
+7  cn6xxx soc
+5  particular soc
+5  different soc
+5  based soc
+5  samsung soc
+5  following soc
+5  description about omap
+5  about omap
+4  mx soc
+4  are soc
+4  cpu soc
+4  instruments omap
+4  texas instruments omap
+4  series soc
+4  defined soc
+4  pistachio soc
+3  nxp lpc32xx soc
+3  lpc32xx soc
+3  typically soc
+3  where soc
+3  many soc
+3  rockchip soc
+3  texas instruments soc
+3  instruments soc
+3  within soc
+3  newer soc
+3  arm soc
+3  stmicroelectronics soc
+3  ti soc
+3  marvell orion soc
+3  orion soc
+3  consumer electronics soc
+3  electronics soc
+2  vendor soc
+2  bcm63xx soc
+2  PORT_TEGRA
+2  at91 soc
+2  set soc
+2  used soc
+2  at soc
+2  modern soc
+2  entire soc
+2  into soc
+2  hisilicon soc
+2  centriq soc
+2  technologies centriq soc
+2  apm x-gene soc
+2  x-gene soc
+2  remote soc
+2  tegra241 soc
+2  samsung exynos
+2  intel soc
+2  rk3399 soc
+2  through soc
+2  amd soc
+2  compliant amd soc
+2  source soc
+2  open source soc
+2  range soc
+2  dpaa2 soc
+2  st soc
+2  MPSoC
+2  freescale soc
+2  what soc
+2  future soc
+2  changes between soc
+2  between soc
+2  inside soc
+2  during soc
+2  older soc
+2  cortex-a7 based soc
+2  keystone soc
+2  contain soc
+2  generation soc
+2  armv8 soc
+2  alsa soc
+2  codec soc
+2  register soc
+2  orion5x soc
+2  spear soc
+2  properties omap
+2  am43xx soc
+2  interface soc
+2  dove soc
+2  xp soc
+2  xrx200 soc
+2  xway soc
+2  lantiq xway soc
+2  stb soc
+2  places soc
+2  subsistema soc
+2  para soc
+2  plataformas soc
+2  plataforma soc
+2  alias soc
+## source: src/linux (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP)
+3  ti omap
+2  PORT_TEGRA
+## source: src/freebsd (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP)
+## source: src/xnu (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP)
+## source: src/illumos-gate (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP)

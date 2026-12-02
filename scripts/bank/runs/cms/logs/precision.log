@@ -1,0 +1,9 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py cms sample  [0s, exit 0]
+cms: sampled 20 of 156 unconfirmed answers -> scripts/bank/mined/cms/sample.json
+
+--- haiku call, 7s, exit 0, prompt 13306 chars, stdout 2510 chars
+"DNN":{"member":true,"tier_ok":true,"why":"DNN (DotNetNuke) in Wikipedia CMS categories; specialist .NET CMS, race plausible."},"Pixie":{"member":true,"tier_ok":true,"why":"Pixie (content management system) in Wikipedia CMS category; obscure."},"Webflow":{"member":true,"tier_ok":true,"why":"Hosted website builder named in scope; spec lists as npe."},"b2/cafelog":{"member":true,"tier_ok":true,"why":"Real blog engine that WordPress forked from; historical CMS; deep obscurity fits."},"BEdita":{"member":true,"tier_ok":true,"why":"In Wikipedia CMS categories; obscure."},"Mediasurface":{"member":true,"tier_ok":true,"why":"Historical commercial CMS in Wikipedia CMS category; obscure."},"Medium":{"member":true,"tier_ok":true,"why":"Hosted blogging/publishing service explicitly in scope; Wikipedia 'Medium (website)' in CMS category; leak plausible."},"ArsDigita Community System":{"member":true,"tier_ok":true,"why":"Historical web/community CMS in Wikipedia CMS category; deep obscurity."},"Google Page Creator":{"member":true,"tier_ok":true,"why":"Historical Google website builder (free web hosting category); page builder product; obscure."},"C1 CMS":{"member":true,"tier_ok":true,"why":"In Wikipedia CMS category; obscure .NET CMS."},"Dotclear":{"member":true,"tier_ok":true,"why":"Blog engine named in scope and spec lists as heisenbug."},"TYPO3":{"member":true,"tier_ok":false,"why":"Traditional CMS in scope; known mainly to web specialists (esp. Europe), so race fits better than leak."}}
+stderr: usage: 6295 in, 1116 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py cms score  [0s, exit 0]
+cms: precision 100% (20/20), tier ok 18/20
+

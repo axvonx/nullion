@@ -1,0 +1,16 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py wiki /Users/axvon/nullion/scripts/bank/mined/wiki/final.json /Users/axvon/nullion/scripts/bank/mined/wiki/agreed /Users/axvon/nullion/scripts/bank/mined/wiki/resolved  [0s, exit 0]
+wiki: 92 new candidates -> /Users/axvon/nullion/scripts/bank/mined/wiki/final.json; 0 aliases added to bank/everyday-computing/wiki.md
+
+--- haiku call, 1s, exit 0, prompt 399 chars, stdout 18 chars
+{"0": "different"}
+stderr: usage: 1435 in, 10 out
+--- haiku call, 9s, exit 0, prompt 8253 chars, stdout 1145 chars
+{"bitflip":{"name":"Susning.nu","why":"A real Swedish-language wiki that once outgrew Swedish Wikipedia, and almost nobody would think to type it."},"womm":[{"name":"WikiWikiWeb","kind":"insider","why":"Ward Cunningham's 1995 original (c2.com, Portland Pattern Repository) is the origin story HN-type players cite to show they know where wikis came from."}],"womm_none":"","contenders":{"bitflip":[{"name":"CLiki","why":"The Common Lisp community wiki is a real and verifiable deep cut that only Lispers would type."},{"name":"WikiCalc","why":"Dan Bricklin's wiki-style collaborative spreadsheet is a real oddity that almost no one would think of as a wiki."},{"name":"Swiki","why":"Squeak Smalltalk's wiki engine is real and exotic, but it is known only inside the Smalltalk world."}],"womm":[{"name":"Uncyclopedia","kind":"joke","why":"The Wikipedia parody wiki is a well-known in-joke players bring up for laughs, though many would also type it sincerely."},{"name":"Conservapedia","kind":"joke","why":"It is teased as the notorious conservative counter-Wikipedia, but many tech-literate players would type it sincerely as a famous wiki."}]}}
+stderr: usage: 5007 in, 1128 out
+--- sonnet call, 3s, exit 0, prompt 3558 chars, stdout 519 chars
+{"verdicts": [{"name": "WikiWikiWeb", "keep": true, "why": "Strongest case against: a tech-literate player who knows wikis would sincerely type it as the first wiki, but most would say Wikipedia, and WikiWikiWeb is not the default answer; its reputation as the clever answer is solid: Ward Cunningham's original wiki at c2.com, the Portland Pattern Repository, famous for early Wiki Wiki Web lore (the Hawaiian 'quick' bus name) and design pattern/XP discussions, which people cite to signal they know wiki origins."}]}
+stderr: usage: 2586 in, 205 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/wiki/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+wiki: filled 92 answers
+then: npm run bank:index && npm test
+

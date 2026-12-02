@@ -1,0 +1,182 @@
+[
+ {
+  "name": "VirtueMart",
+  "a": {
+   "name": "VirtueMart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VirtueMart (Wikipedia Category:Free content management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Webs",
+  "a": {
+   "name": "Webs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Webs (web hosting) (Wikipedia Category:Free web hosting services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EZGenerator",
+  "a": {
+   "name": "EZGenerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EZGenerator (Wikipedia Category:Web development software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NetObjects Fusion",
+  "a": {
+   "name": "NetObjects Fusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetObjects Fusion (Wikipedia Category:Web development software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jadu",
+  "a": {
+   "name": "Jadu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jadu (company) (Wikipedia Category:Content management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Shopify",
+  "a": {
+   "name": "Shopify",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Craft CMS",
+  "a": null,
+  "b": {
+   "name": "Craft CMS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Strapi",
+  "a": null,
+  "b": {
+   "name": "Strapi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sanity",
+  "a": null,
+  "b": {
+   "name": "Sanity",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "commercetools",
+  "a": null,
+  "b": {
+   "name": "commercetools",
+   "aliases": [
+    "Commercetools"
+   ],
+   "judge": "race",
+   "evidence": "Commercetools (Wikipedia Category:Content management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tiki Wiki CMS Groupware",
+  "a": null,
+  "b": {
+   "name": "Tiki Wiki CMS Groupware",
+   "aliases": [
+    "Tiki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tiki Wiki CMS Groupware (Wikipedia Category:Content management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GeoCities",
+  "a": null,
+  "b": {
+   "name": "GeoCities",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeoCities (Wikipedia Category:Free web hosting services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tripod",
+  "a": null,
+  "b": {
+   "name": "Tripod",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tripod (web hosting) (Wikipedia Category:Free web hosting services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Plumi",
+  "a": null,
+  "b": {
+   "name": "Plumi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Plumi (Wikipedia Category:Content management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ariadne",
+  "a": null,
+  "b": {
+   "name": "Ariadne",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ariadne (software) (Wikipedia Category:Content management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Armstrong",
+  "a": null,
+  "b": {
+   "name": "Armstrong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Armstrong (content management system) (Wikipedia Category:Content management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

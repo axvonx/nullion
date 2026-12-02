@@ -1,0 +1,1000 @@
+{
+ "map-software": [
+  {
+   "name": "Google Maps",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Google Maps (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Google Earth",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Cloud-Based Remote Sensing with Google Earth Engine (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Google Earth Engine",
+   "aliases": [
+    "GEE"
+   ],
+   "judge": "race",
+   "evidence": "BAP-GEE (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Apple Maps",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apple Maps (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Apple MapKit",
+   "aliases": [
+    "MapKit"
+   ],
+   "judge": "race",
+   "evidence": "Apple MapKit (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "ArcGIS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ArcGIS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "ArcGIS Pro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ArcGIS Pro (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "ArcGIS Online",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ArcGIS Online (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "ArcGIS Earth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ArcGIS Earth (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "ArcGIS Maps SDK for JavaScript",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ArcGIS Maps SDK for JavaScript (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "AutoCAD Map 3D",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AutoCAD Map 3D (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "QGIS",
+   "aliases": [
+    "PyQGIS"
+   ],
+   "judge": "npe",
+   "evidence": "PyQGIS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GRASS GIS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GRASS GIS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GDAL",
+   "aliases": [
+    "gdal",
+    "GDAL/OGR",
+    "OGR"
+   ],
+   "judge": "npe",
+   "evidence": "ArchGDAL (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GEOS",
+   "aliases": [
+    "geos"
+   ],
+   "judge": "leak",
+   "evidence": "GEOS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "PROJ",
+   "aliases": [
+    "Proj",
+    "proj",
+    "libproj",
+    "PyProj",
+    "proj4js"
+   ],
+   "judge": "leak",
+   "evidence": "Go-proj-4 (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Shapely",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fiona-Rasterio-Shapely Cheat Sheet (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Fiona",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fiona (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GeoPandas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeoPandas (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Rasterio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fiona-Rasterio-Shapely Cheat Sheet (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Turf.js",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Turf.js (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Cartopy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cartopy (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Folium",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Folium (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Leaflet",
+   "aliases": [
+    "leaflet"
+   ],
+   "judge": "npe",
+   "evidence": "Leaflet (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "OpenLayers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OpenLayers (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "MapLibre GL",
+   "aliases": [
+    "MapLibre GL Native"
+   ],
+   "judge": "race",
+   "evidence": "MapLibre GL (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Mapbox GL JS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mapbox GL JS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Mapbox",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Leaflet.MapboxVectorTile (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Mapbox Studio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mapbox Studio (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "CesiumJS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CesiumJS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "deck.gl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "deck.gl (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "kepler.gl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "kepler.gl (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Mapnik",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mapnik (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Tegola",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tegola (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Martin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Martin (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "TileMill",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TileMill (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Planetiler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Planetiler (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "OpenMapTiles",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenMapTiles (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "MapProxy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MapProxy (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "MapServer",
+   "aliases": [
+    "Mapserver"
+   ],
+   "judge": "leak",
+   "evidence": "Mapserver (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GeoServer",
+   "aliases": [
+    "Geoserver"
+   ],
+   "judge": "npe",
+   "evidence": "GeoServer (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GeoWebCache",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeoWebCache (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GeoNode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeoNode (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GeoNetwork",
+   "aliases": [
+    "Geonetwork"
+   ],
+   "judge": "race",
+   "evidence": "Geonetwork (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Deegree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deegree (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "MapGuide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MapGuide (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "PostGIS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeoPostGIS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "SpatiaLite",
+   "aliases": [
+    "Spatialite"
+   ],
+   "judge": "race",
+   "evidence": "SpatiaLite ActiveRecord Adapter (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "pgRouting",
+   "aliases": [
+    "PgRouting"
+   ],
+   "judge": "race",
+   "evidence": "PgRouting (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Oracle Spatial",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Oracle Spatial (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GeoMesa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeoMesa (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GeoWave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoWave (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GeoTrellis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoTrellis (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "H3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "H3 (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "S2 Geometry",
+   "aliases": [
+    "S2",
+    "s2"
+   ],
+   "judge": "race",
+   "evidence": "S2 (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Tile38",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tile38 (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "MobilityDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MobilityDB (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "OSRM",
+   "aliases": [
+    "OSRM (Open Source Routing Machine)"
+   ],
+   "judge": "leak",
+   "evidence": "OSRM (Open Source Routing Machine) (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GraphHopper",
+   "aliases": [
+    "GraphHopper Routing Engine"
+   ],
+   "judge": "race",
+   "evidence": "GraphHopper Route Optimization API (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Photon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Photon (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "OpenStreetMap",
+   "aliases": [
+    "OpenStreetMap API"
+   ],
+   "judge": "off-by-one",
+   "evidence": "OpenStreetMap (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "OpenJUMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenJUMP (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "gvSIG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gvSIG (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "SAGA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SAGA (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Global Mapper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Global Mapper (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Manifold System",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Manifold System (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "MapInfo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MapInfo (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "ENVI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ENVI (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "ERDAS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ERDAS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "SNAP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SNAP (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Mergin Maps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mergin Maps (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Organic Maps",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Organic Maps (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "MAPS.ME",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MAPS.ME (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "TomTom",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "TomTom (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Microsoft Bing Maps",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Microsoft Bing Maps (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Microsoft Azure Maps",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsoft Azure Maps (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "NASA WebWorldWind",
+   "aliases": [
+    "World Wind",
+    "World Wind Java SDK"
+   ],
+   "judge": "leak",
+   "evidence": "NASA WebWorldWind (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "OpenSphere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenSphere (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "TerriaJS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TerriaJS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "iTowns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iTowns (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "OpenGlobus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenGlobus (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Mapzen Tangram",
+   "aliases": [
+    "Mapzen Tangram-ES"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mapzen Tangram (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "ViziCities",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ViziCities (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Oskari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oskari (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "MapTiler Server",
+   "aliases": [
+    "MapTiler Cloud",
+    "MapTiler Desktop"
+   ],
+   "judge": "race",
+   "evidence": "MapTiler Cloud (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "NextGIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NextGIS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "MapWindow GIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MapWindow GIS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "DotSpatial",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DotSpatial (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "SharpMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SharpMap (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GeoTools",
+   "aliases": [
+    "Geotools"
+   ],
+   "judge": "leak",
+   "evidence": "Geotools (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "JTS Topology Suite",
+   "aliases": [
+    "JTS"
+   ],
+   "judge": "leak",
+   "evidence": "JTS Topology Suite (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "NTS Net Topology Suite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NTS Net Topology Suite (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Apache Sedona",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Sedona (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Apache SIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache SIS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GeoDa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoDa (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "PySAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PySAL (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "osmnx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "osmnx (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "overpass-turbo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "overpass-turbo (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "OSSIM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OSSIM (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Orfeo ToolBox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orfeo ToolBox (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "WhiteboxTools",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WhiteboxTools (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "TerrSet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TerrSet (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "ILWIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ILWIS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "PCI Geomatica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PCI Geomatica (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "MicroImages TNTgis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MicroImages TNTgis (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Smallworld",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smallworld (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Geomedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Geomedia (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "FME Desktop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FME Desktop (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "CityEngine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CityEngine (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "OpenDroneMap",
+   "aliases": [
+    "WebODM"
+   ],
+   "judge": "race",
+   "evidence": "OpenDroneMap (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "PDAL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PDAL (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "LAStools",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LAStools (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Potree",
+   "aliases": [
+    "potree"
+   ],
+   "judge": "race",
+   "evidence": "potree (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Generic Mapping Tools",
+   "aliases": [
+    "GMT",
+    "gmt"
+   ],
+   "judge": "race",
+   "evidence": "GMT.jl (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "geemap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "geemap (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "leafmap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "leafmap (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "TorchGeo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TorchGeo (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Karttapullautin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Karttapullautin (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "OpenOrienteering Mapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenOrienteering Mapper (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "MapShaper",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MapShaper (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Kosmtik",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kosmtik (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Osm2pgsql",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Osm2pgsql (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Rasdaman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rasdaman (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Ferrostar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ferrostar (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "A/B Street",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "A/B Street (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Fragstats",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fragstats (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "depthmapX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "depthmapX (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GeoDesk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoDesk (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Baremaps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Baremaps (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GeoDjango",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeoDjango (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Spatial4j",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spatial4j (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "SFCGAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SFCGAL (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GeographicLib",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeographicLib (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "CARTO",
+   "aliases": [
+    "Carto"
+   ],
+   "judge": "leak",
+   "evidence": "CARTO for Agents (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "CartoCSS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CartoCSS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Natural Earth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Natural Earth (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "OpenAerialMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenAerialMap (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "libpostal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "libpostal (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "geopy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "geopy (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "pg_tileserv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pg_tileserv (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "pg_featureserv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pg_featureserv (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "rayshader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rayshader (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "react-map-gl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "react-map-gl (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "osgearth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "osgearth (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "WhirlyGlobe/Maply",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WhirlyGlobe/Maply (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "MapTalks.js",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MapTalks.js (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "SuperMap iClient for JavaScript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SuperMap iClient for JavaScript (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GIS Cloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GIS Cloud (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Nutiteq Maps SDK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nutiteq Maps SDK (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "Mapchete",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mapchete (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "TauDEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TauDEM (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "RichDEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RichDEM (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "H2GIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "H2GIS (src/awesome-geospatial/README.md (registry lines))"
+  },
+  {
+   "name": "GeoGig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoGig (src/awesome-geospatial/README.md (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "GRASS GIS",
+  "MapInfo",
+  "Mapnik"
+ ],
+ "bitflip_candidates": [
+  "Tile38",
+  "A/B Street",
+  "Karttapullautin"
+ ]
+}

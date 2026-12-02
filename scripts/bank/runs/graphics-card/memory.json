@@ -1,0 +1,1374 @@
+{
+ "subkinds": [
+  {
+   "name": "NVIDIA GeForce and workstation",
+   "answers": [
+    {
+     "name": "GeForce",
+     "aliases": [
+      "nvidia geforce",
+      "geforce series"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RTX 4090",
+     "aliases": [
+      "geforce rtx 4090",
+      "rtx4090",
+      "4090"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GTX 1080",
+     "aliases": [
+      "geforce gtx 1080",
+      "gtx1080"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RTX 3080",
+     "aliases": [
+      "geforce rtx 3080",
+      "rtx3080"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Quadro",
+     "aliases": [
+      "nvidia quadro"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GTX 1080 Ti",
+     "aliases": [
+      "geforce gtx 1080 ti",
+      "gtx1080ti"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RTX 5090",
+     "aliases": [
+      "geforce rtx 5090",
+      "rtx5090"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GeForce 256",
+     "aliases": [
+      "geforce256",
+      "nv10"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GeForce 8800 GTX",
+     "aliases": [
+      "8800 gtx",
+      "8800gtx",
+      "geforce 8800"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Riva TNT",
+     "aliases": [
+      "nvidia riva tnt",
+      "rivatnt",
+      "tnt2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TITAN",
+     "aliases": [
+      "nvidia titan",
+      "geforce gtx titan",
+      "titan x"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GTX 970",
+     "aliases": [
+      "geforce gtx 970",
+      "gtx970"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GeForce 4 Ti",
+     "aliases": [
+      "geforce4 ti",
+      "geforce 4",
+      "geforce4"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RTX A6000",
+     "aliases": [
+      "nvidia rtx a6000",
+      "a6000"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NVIDIA NVS",
+     "aliases": [
+      "nvs series",
+      "quadro nvs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Riva 128",
+     "aliases": [
+      "nvidia riva 128",
+      "nv3",
+      "riva128"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GeForce FX 5800",
+     "aliases": [
+      "geforce fx",
+      "fx 5800",
+      "geforce 5800"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GeForce GT 710",
+     "aliases": [
+      "gt 710",
+      "gt710"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:GeForce series",
+     "why": "GeForce family articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Nvidia graphics processors",
+     "why": "NVIDIA GPU products"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/nouveau",
+     "why": "nouveau lists NVIDIA chipset names"
+    }
+   ]
+  },
+  {
+   "name": "NVIDIA datacenter",
+   "answers": [
+    {
+     "name": "A100",
+     "aliases": [
+      "nvidia a100",
+      "tesla a100"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "H100",
+     "aliases": [
+      "nvidia h100",
+      "hopper h100"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tesla",
+     "aliases": [
+      "nvidia tesla"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "V100",
+     "aliases": [
+      "tesla v100",
+      "nvidia v100"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "B200",
+     "aliases": [
+      "blackwell b200",
+      "nvidia b200"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "H200",
+     "aliases": [
+      "nvidia h200"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "T4",
+     "aliases": [
+      "tesla t4",
+      "nvidia t4"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tesla K80",
+     "aliases": [
+      "k80",
+      "nvidia k80"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tesla P100",
+     "aliases": [
+      "p100",
+      "nvidia p100"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GH200",
+     "aliases": [
+      "grace hopper",
+      "grace hopper superchip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GB200",
+     "aliases": [
+      "grace blackwell",
+      "gb200 nvl72"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "L40S",
+     "aliases": [
+      "nvidia l40s",
+      "l40"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Nvidia Tesla",
+     "why": "Tesla and datacenter accelerators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Nvidia graphics processors",
+     "why": "includes datacenter parts"
+    }
+   ]
+  },
+  {
+   "name": "AMD/ATI Radeon and pro",
+   "answers": [
+    {
+     "name": "Radeon",
+     "aliases": [
+      "amd radeon",
+      "ati radeon"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RX 7900 XTX",
+     "aliases": [
+      "radeon rx 7900 xtx",
+      "7900 xtx",
+      "rx7900xtx"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RX 580",
+     "aliases": [
+      "radeon rx 580",
+      "rx580"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Radeon HD 5870",
+     "aliases": [
+      "hd 5870",
+      "hd5870",
+      "radeon 5870"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Radeon 9700 Pro",
+     "aliases": [
+      "9700 pro",
+      "radeon 9700",
+      "r300"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vega",
+     "aliases": [
+      "radeon vega",
+      "rx vega",
+      "vega 64"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FirePro",
+     "aliases": [
+      "amd firepro",
+      "ati firepro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Radeon Instinct",
+     "aliases": [
+      "amd instinct",
+      "instinct"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MI300X",
+     "aliases": [
+      "instinct mi300x",
+      "amd mi300x"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ATI Rage",
+     "aliases": [
+      "rage pro",
+      "ati rage pro",
+      "rage 128"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Radeon VII",
+     "aliases": [
+      "radeon 7",
+      "radeon vii"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Radeon R9 290X",
+     "aliases": [
+      "r9 290x",
+      "290x"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Radeon HD 7970",
+     "aliases": [
+      "hd 7970",
+      "hd7970"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RX 6800 XT",
+     "aliases": [
+      "radeon rx 6800 xt",
+      "6800 xt"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Radeon 9800 Pro",
+     "aliases": [
+      "9800 pro",
+      "radeon 9800"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ATI Mach64",
+     "aliases": [
+      "mach64",
+      "ati mach 64"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ATI Mach32",
+     "aliases": [
+      "mach32",
+      "ati mach 32"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "All-in-Wonder",
+     "aliases": [
+      "ati all-in-wonder",
+      "all in wonder",
+      "aiw"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Radeon Pro",
+     "aliases": [
+      "amd radeon pro",
+      "radeon pro w7900"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MI250X",
+     "aliases": [
+      "instinct mi250x",
+      "amd mi250x"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FirePro W9100",
+     "aliases": [
+      "w9100",
+      "amd w9100"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Radeon X1900 XTX",
+     "aliases": [
+      "x1900 xtx",
+      "x1900xtx",
+      "radeon x1900"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:AMD graphics cards",
+     "why": "AMD/ATI card articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics cards",
+     "why": "broad card category"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/radeon",
+     "why": "radeon driver lists ASIC families"
+    }
+   ]
+  },
+  {
+   "name": "Intel",
+   "answers": [
+    {
+     "name": "Intel Arc",
+     "aliases": [
+      "arc graphics",
+      "intel arc graphics"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Intel HD Graphics",
+     "aliases": [
+      "hd graphics",
+      "intel hd"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Iris Xe",
+     "aliases": [
+      "intel iris xe",
+      "iris xe graphics"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Intel i740",
+     "aliases": [
+      "i740",
+      "intel740"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GMA",
+     "aliases": [
+      "intel gma",
+      "graphics media accelerator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Arc A770",
+     "aliases": [
+      "intel arc a770",
+      "a770"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Intel UHD Graphics",
+     "aliases": [
+      "uhd graphics",
+      "intel uhd"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Arc B580",
+     "aliases": [
+      "intel arc b580",
+      "b580"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ponte Vecchio",
+     "aliases": [
+      "intel ponte vecchio",
+      "data center gpu max 1550"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel Iris Pro",
+     "aliases": [
+      "iris pro graphics",
+      "iris pro"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel Extreme Graphics",
+     "aliases": [
+      "extreme graphics",
+      "intel extreme"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Larrabee",
+     "aliases": [
+      "intel larrabee"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel GMA 950",
+     "aliases": [
+      "gma950",
+      "gma 950"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel Data Center GPU Max",
+     "aliases": [
+      "gpu max series",
+      "intel max gpu"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel i810",
+     "aliases": [
+      "i810",
+      "intel 810"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Intel graphics",
+     "why": "Intel graphics articles"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/i915",
+     "why": "i915 driver lists Intel GPU generations"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/xe",
+     "why": "xe driver covers Arc and Xe parts"
+    }
+   ]
+  },
+  {
+   "name": "3D accelerators (1990s)",
+   "answers": [
+    {
+     "name": "3dfx Voodoo",
+     "aliases": [
+      "voodoo",
+      "voodoo graphics",
+      "voodoo1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Voodoo2",
+     "aliases": [
+      "3dfx voodoo2",
+      "voodoo 2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Matrox Mystique",
+     "aliases": [
+      "mystique"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "S3 ViRGE",
+     "aliases": [
+      "virge",
+      "s3 virge"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PowerVR",
+     "aliases": [
+      "powervr series",
+      "videologic powervr"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rendition Verite",
+     "aliases": [
+      "verite",
+      "rendition verite v1000",
+      "v1000"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Voodoo Banshee",
+     "aliases": [
+      "banshee",
+      "3dfx banshee"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Voodoo5",
+     "aliases": [
+      "voodoo 5",
+      "voodoo5 5500",
+      "3dfx voodoo5"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Permedia",
+     "aliases": [
+      "3dlabs permedia",
+      "permedia 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NVIDIA NV1",
+     "aliases": [
+      "nv1",
+      "nvidia nv1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "S3 Savage",
+     "aliases": [
+      "savage3d",
+      "savage4",
+      "s3 savage4"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PowerVR Kyro",
+     "aliases": [
+      "kyro",
+      "kyro ii",
+      "st lab kyro"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Voodoo Rush",
+     "aliases": [
+      "3dfx voodoo rush",
+      "voodoo rush"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Number Nine Imagine 128",
+     "aliases": [
+      "imagine 128",
+      "number nine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PowerVR PCX1",
+     "aliases": [
+      "pcx1",
+      "powervr pcx"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Matrox Parhelia",
+     "aliases": [
+      "parhelia",
+      "parhelia-512"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:3dfx Interactive",
+     "why": "3dfx products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics cards",
+     "why": "retro cards included"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/devices/video",
+     "why": "emulated video chips"
+    }
+   ]
+  },
+  {
+   "name": "PC display adapters",
+   "answers": [
+    {
+     "name": "VGA",
+     "aliases": [
+      "video graphics array",
+      "vga adapter"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CGA",
+     "aliases": [
+      "color graphics adapter",
+      "colour graphics adapter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EGA",
+     "aliases": [
+      "enhanced graphics adapter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MDA",
+     "aliases": [
+      "monochrome display adapter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hercules",
+     "aliases": [
+      "hercules graphics card",
+      "hgc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM 8514/A",
+     "aliases": [
+      "8514/a",
+      "ibm 8514",
+      "8514a"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XGA",
+     "aliases": [
+      "extended graphics array",
+      "ibm xga"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "S3 Trio64",
+     "aliases": [
+      "trio64",
+      "s3 trio 64"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cirrus Logic GD5446",
+     "aliases": [
+      "gd5446",
+      "cirrus gd5446"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tseng ET4000",
+     "aliases": [
+      "et4000",
+      "tseng labs et4000"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MCGA",
+     "aliases": [
+      "multi-color graphics array",
+      "multicolor graphics array"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Professional Graphics Controller",
+     "aliases": [
+      "ibm pgc",
+      "pgc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Plantronics Colorplus",
+     "aliases": [
+      "colorplus",
+      "plantronics colour plus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tandy Graphics Adapter",
+     "aliases": [
+      "tga tandy",
+      "tandy 1000 graphics"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Paradise PVGA1A",
+     "aliases": [
+      "pvga1a",
+      "western digital paradise"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Trident TVGA9000",
+     "aliases": [
+      "tvga9000",
+      "trident tvga"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "S3 86C911",
+     "aliases": [
+      "86c911",
+      "s3 911"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tseng ET4000/W32",
+     "aliases": [
+      "et4000w32",
+      "et4000/w32i"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer display standards",
+     "why": "MDA, CGA, EGA, VGA, XGA"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics cards",
+     "why": "historical adapters"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/devices/bus/isa",
+     "why": "ISA video card emulations"
+    }
+   ]
+  },
+  {
+   "name": "integrated and mobile GPUs",
+   "answers": [
+    {
+     "name": "Adreno",
+     "aliases": [
+      "qualcomm adreno",
+      "adreno gpu"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mali",
+     "aliases": [
+      "arm mali",
+      "mali gpu"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VideoCore",
+     "aliases": [
+      "broadcom videocore",
+      "videocore iv"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tegra",
+     "aliases": [
+      "nvidia tegra",
+      "tegra x1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PowerVR SGX",
+     "aliases": [
+      "sgx",
+      "powervr sgx540",
+      "sgx530"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple M1 GPU",
+     "aliases": [
+      "apple m-series gpu",
+      "apple silicon gpu",
+      "apple gpu"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AMD APU graphics",
+     "aliases": [
+      "apu graphics",
+      "radeon graphics apu"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Immortalis",
+     "aliases": [
+      "arm immortalis",
+      "immortalis-g715"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Vivante",
+     "aliases": [
+      "vivante gc",
+      "vivante gpu",
+      "gc2000"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Samsung Xclipse",
+     "aliases": [
+      "xclipse",
+      "xclipse 920"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mali-400",
+     "aliases": [
+      "mali 400",
+      "mali-400 mp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tegra K1",
+     "aliases": [
+      "tegra k1",
+      "nvidia k1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Radeon 780M",
+     "aliases": [
+      "780m",
+      "amd 780m"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VideoCore VI",
+     "aliases": [
+      "videocore 6",
+      "videocore vi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mali-G78",
+     "aliases": [
+      "mali g78",
+      "g78"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics processing units",
+     "why": "broad GPU product category"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/panfrost",
+     "why": "Mali Midgard/Bifrost names"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/msm",
+     "why": "Adreno driver"
+    }
+   ]
+  },
+  {
+   "name": "workstation and legacy",
+   "answers": [
+    {
+     "name": "Matrox Millennium",
+     "aliases": [
+      "millennium",
+      "matrox millennium ii"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SGI InfiniteReality",
+     "aliases": [
+      "infinitereality",
+      "sgi infinite reality",
+      "infinitereality2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sun Creator3D",
+     "aliases": [
+      "creator3d",
+      "sun creator 3d",
+      "ffb"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "3Dlabs Wildcat",
+     "aliases": [
+      "wildcat",
+      "3dlabs wildcat ii"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Matrox G200",
+     "aliases": [
+      "g200",
+      "matrox g200"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Matrox G400",
+     "aliases": [
+      "g400",
+      "matrox g400"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SGI RealityEngine",
+     "aliases": [
+      "realityengine",
+      "reality engine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SGI IMPACT",
+     "aliases": [
+      "sgi impact graphics",
+      "maximum impact"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SGI VPro",
+     "aliases": [
+      "vpro",
+      "sgi vpro graphics"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sun Elite3D",
+     "aliases": [
+      "elite3d",
+      "sun elite 3d"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sun XVR-1000",
+     "aliases": [
+      "xvr-1000",
+      "xvr1000"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM GXT",
+     "aliases": [
+      "gxt4500",
+      "gxt6500",
+      "ibm gxt series"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "3Dlabs GLINT",
+     "aliases": [
+      "glint",
+      "glint 300sx"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "3Dlabs Oxygen",
+     "aliases": [
+      "oxygen gvx1",
+      "oxygen vx1"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics cards",
+     "why": "legacy cards included"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/devices/video",
+     "why": "emulated legacy video hardware"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/video/fbdev",
+     "why": "framebuffer drivers for legacy cards"
+    }
+   ]
+  },
+  {
+   "name": "virtual GPUs",
+   "answers": [
+    {
+     "name": "VMware SVGA II",
+     "aliases": [
+      "svga ii",
+      "vmware svga",
+      "vmwgfx svga"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "virtio-gpu",
+     "aliases": [
+      "virtio gpu",
+      "virtio-vga"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QXL",
+     "aliases": [
+      "qxl vga",
+      "spice qxl",
+      "qxl paravirtual"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bochs VBE adapter",
+     "aliases": [
+      "bochs vbe",
+      "bochs vga",
+      "bochs display"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NVIDIA vGPU",
+     "aliases": [
+      "nvidia grid",
+      "grid vgpu",
+      "vgpu"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Basic Display Adapter",
+     "aliases": [
+      "basic display adapter",
+      "microsoft basic display"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Intel GVT-g",
+     "aliases": [
+      "gvt-g",
+      "kvmgt"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AMD MxGPU",
+     "aliases": [
+      "mxgpu",
+      "amd mxgpu sriov"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QEMU Cirrus VGA",
+     "aliases": [
+      "cirrus vga",
+      "qemu cirrus",
+      "cirrus-vga"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hyper-V Synthetic Video",
+     "aliases": [
+      "hyper-v video",
+      "hyperv synthetic video",
+      "hyperv_fb"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VirtualBox VBoxSVGA",
+     "aliases": [
+      "vboxsvga",
+      "vboxvga",
+      "virtualbox svga"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QEMU stdvga",
+     "aliases": [
+      "std vga",
+      "qemu standard vga",
+      "stdvga"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/tiny",
+     "why": "bochs, cirrus virtual adapter drivers"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/vmwgfx",
+     "why": "VMware SVGA driver"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/qxl",
+     "why": "QXL driver"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -1,0 +1,38 @@
+{
+ "bitflip": {
+  "name": "Video Encoded Invisible Light",
+  "why": "VEIL is a real but almost forgotten Macrovision-era scheme that hid copy-control signals in video, and almost nobody would type it."
+ },
+ "womm": [
+  {
+   "name": "Lenslok",
+   "kind": "joke",
+   "why": "Retro players bring up the ZX Spectrum's cumbersome plastic prism code-reader, famous for being hated and for the lenses that never lined up, as a nostalgic in-joke about copy-protection pain.",
+   "sceptic": "Strongest case against: it is a mid-depth 1980s ZX Spectrum/Amstrad-era scheme that many modern players would not know, and an ordinary tech-literate player would more likely type Denuvo, SecuROM or StarForce sincerely; but it holds as a joke pick because retro-computing circles famously bring it up to tease the absurd plastic-prism code-reader that never lined up (Elite shipped with it), making it the show-off's in-joke for copy-protection pain."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Spiradisc",
+    "why": "A floppy-era copy-protection method that is real but very obscure, known mostly to retro-computing specialists."
+   },
+   {
+    "name": "Flexplay",
+    "why": "Self-destructing DVDs that oxidised and became unplayable after about 48 hours; a real oddity that few would name."
+   },
+   {
+    "name": "Xtraview Encryption System",
+    "why": "An obscure pay-TV scrambling system that very few players would think of."
+   }
+  ],
+  "womm": [
+   {
+    "name": "StarForce",
+    "kind": "insider",
+    "why": "Its notorious kernel-driver behaviour made it a gamer-forum byword for invasive DRM, but many tech-literate players would type it sincerely, so it only nearly passes."
+   }
+  ]
+ },
+ "womm_dropped": []
+}

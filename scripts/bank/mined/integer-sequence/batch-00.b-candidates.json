@@ -1,0 +1,2021 @@
+{
+ "integer-sequence": [
+  {
+   "name": "Abundant numbers",
+   "aliases": [
+    "abundant number"
+   ],
+   "judge": "leak",
+   "evidence": "Abundant number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Achilles numbers",
+   "aliases": [
+    "Achilles number"
+   ],
+   "judge": "race",
+   "evidence": "Achilles number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Alcuin's sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alcuin's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Almost perfect numbers",
+   "aliases": [
+    "almost perfect number"
+   ],
+   "judge": "race",
+   "evidence": "Almost perfect number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Almost primes",
+   "aliases": [
+    "almost prime"
+   ],
+   "judge": "race",
+   "evidence": "Almost prime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Alternating factorial",
+   "aliases": [
+    "alternating factorials"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Alternating factorial (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Amicable numbers",
+   "aliases": [
+    "amicable pairs"
+   ],
+   "judge": "leak",
+   "evidence": "Amicable numbers (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Arithmetic numbers",
+   "aliases": [
+    "arithmetic number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Arithmetic number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Aronson's sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aronson's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Automatic sequence",
+   "aliases": [
+    "automatic sequences"
+   ],
+   "judge": "race",
+   "evidence": "Automatic sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Automorphic numbers",
+   "aliases": [
+    "automorphic number"
+   ],
+   "judge": "race",
+   "evidence": "Automorphic number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Baum–Sweet sequence",
+   "aliases": [
+    "Baum-Sweet sequence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Baum–Sweet sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Beatty sequence",
+   "aliases": [
+    "Beatty sequences"
+   ],
+   "judge": "race",
+   "evidence": "Beatty sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Bell numbers",
+   "aliases": [
+    "Bell number"
+   ],
+   "judge": "leak",
+   "evidence": "Bell number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Betrothed numbers",
+   "aliases": [
+    "quasi-amicable numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Betrothed numbers (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Blum integers",
+   "aliases": [
+    "Blum integer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Blum integer (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Cake numbers",
+   "aliases": [
+    "cake number"
+   ],
+   "judge": "race",
+   "evidence": "Cake number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Carmichael numbers",
+   "aliases": [
+    "Carmichael number"
+   ],
+   "judge": "leak",
+   "evidence": "Carmichael number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Catalan numbers",
+   "aliases": [
+    "Catalan number"
+   ],
+   "judge": "npe",
+   "evidence": "Catalan number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Centered cube numbers",
+   "aliases": [
+    "centered cube number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Centered cube number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Centered decagonal numbers",
+   "aliases": [
+    "centered decagonal number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Centered decagonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Centered dodecahedral numbers",
+   "aliases": [
+    "centered dodecahedral number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Centered dodecahedral number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Centered heptagonal numbers",
+   "aliases": [
+    "centered heptagonal number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Centered heptagonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Centered hexagonal numbers",
+   "aliases": [
+    "centered hexagonal number",
+    "hex numbers"
+   ],
+   "judge": "race",
+   "evidence": "Centered hexagonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Centered icosahedral numbers",
+   "aliases": [
+    "centered icosahedral number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Centered icosahedral number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Centered nonagonal numbers",
+   "aliases": [
+    "centered nonagonal number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Centered nonagonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Centered octagonal numbers",
+   "aliases": [
+    "centered octagonal number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Centered octagonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Centered octahedral numbers",
+   "aliases": [
+    "centered octahedral number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Centered octahedral number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Centered pentagonal numbers",
+   "aliases": [
+    "centered pentagonal number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Centered pentagonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Centered polygonal numbers",
+   "aliases": [
+    "centered polygonal number"
+   ],
+   "judge": "race",
+   "evidence": "Centered polygonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Centered square numbers",
+   "aliases": [
+    "centered square number"
+   ],
+   "judge": "race",
+   "evidence": "Centered square number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Centered tetrahedral numbers",
+   "aliases": [
+    "centered tetrahedral number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Centered tetrahedral number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Centered triangular numbers",
+   "aliases": [
+    "centered triangular number"
+   ],
+   "judge": "race",
+   "evidence": "Centered triangular number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Circular primes",
+   "aliases": [
+    "circular prime"
+   ],
+   "judge": "race",
+   "evidence": "Circular prime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Collatz sequence",
+   "aliases": [
+    "Collatz conjecture",
+    "hailstone sequence",
+    "3x+1 sequence"
+   ],
+   "judge": "npe",
+   "evidence": "Collatz conjecture (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Colossally abundant numbers",
+   "aliases": [
+    "colossally abundant number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Colossally abundant number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Composite numbers",
+   "aliases": [
+    "composite number",
+    "composites"
+   ],
+   "judge": "npe",
+   "evidence": "Composite number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Congruum",
+   "aliases": [
+    "congrua"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Congruum (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Cube numbers",
+   "aliases": [
+    "cubes",
+    "cubic numbers"
+   ],
+   "judge": "off-by-one",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Cullen numbers",
+   "aliases": [
+    "Cullen number"
+   ],
+   "judge": "race",
+   "evidence": "Cullen number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "De Bruijn sequence",
+   "aliases": [
+    "de Bruijn sequences"
+   ],
+   "judge": "leak",
+   "evidence": "De Bruijn sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Decagonal numbers",
+   "aliases": [
+    "decagonal number"
+   ],
+   "judge": "race",
+   "evidence": "Centered decagonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Dedekind numbers",
+   "aliases": [
+    "Dedekind number"
+   ],
+   "judge": "race",
+   "evidence": "Dedekind number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Deficient numbers",
+   "aliases": [
+    "deficient number"
+   ],
+   "judge": "leak",
+   "evidence": "Deficient number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Delannoy numbers",
+   "aliases": [
+    "Delannoy number"
+   ],
+   "judge": "race",
+   "evidence": "Delannoy number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Delicate primes",
+   "aliases": [
+    "delicate prime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Delicate prime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Derangement numbers",
+   "aliases": [
+    "derangements",
+    "subfactorial"
+   ],
+   "judge": "leak",
+   "evidence": "Derangement (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Descartes numbers",
+   "aliases": [
+    "Descartes number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Descartes number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Dihedral primes",
+   "aliases": [
+    "dihedral prime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dihedral prime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Dodecagonal numbers",
+   "aliases": [
+    "dodecagonal number"
+   ],
+   "judge": "race",
+   "evidence": "Dodecagonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Dodecahedral numbers",
+   "aliases": [
+    "dodecahedral number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Centered dodecahedral number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Double Mersenne numbers",
+   "aliases": [
+    "double Mersenne number"
+   ],
+   "judge": "race",
+   "evidence": "Double Mersenne number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Double factorial",
+   "aliases": [
+    "double factorials"
+   ],
+   "judge": "leak",
+   "evidence": "Double factorial (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Doubly triangular numbers",
+   "aliases": [
+    "doubly triangular number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Doubly triangular number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Dudeney numbers",
+   "aliases": [
+    "Dudeney number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dudeney number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Ehrenfeucht–Mycielski sequence",
+   "aliases": [
+    "Ehrenfeucht-Mycielski sequence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ehrenfeucht–Mycielski sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Elliptic divisibility sequence",
+   "aliases": [
+    "elliptic divisibility sequences"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Elliptic divisibility sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Emirps",
+   "aliases": [
+    "emirp"
+   ],
+   "judge": "race",
+   "evidence": "Emirp (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Equidigital numbers",
+   "aliases": [
+    "equidigital number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Equidigital number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Erdős–Woods numbers",
+   "aliases": [
+    "Erdős–Woods number",
+    "Erdos-Woods numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Erdős–Woods number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Euclid numbers",
+   "aliases": [
+    "Euclid number"
+   ],
+   "judge": "race",
+   "evidence": "Euclid number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Euclid–Mullin sequence",
+   "aliases": [
+    "Euclid-Mullin sequence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Euclid–Mullin sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Euler numbers",
+   "aliases": [
+    "Euler number",
+    "secant numbers"
+   ],
+   "judge": "race",
+   "evidence": "Euler number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Eulerian numbers",
+   "aliases": [
+    "Eulerian number"
+   ],
+   "judge": "race",
+   "evidence": "Eulerian number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Evil numbers",
+   "aliases": [
+    "evil number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Evil number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Exponential factorial",
+   "aliases": [
+    "exponential factorials"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Exponential factorial (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Extravagant numbers",
+   "aliases": [
+    "extravagant number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Extravagant number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Factorial primes",
+   "aliases": [
+    "factorial prime"
+   ],
+   "judge": "race",
+   "evidence": "Factorial prime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Factoriangular numbers",
+   "aliases": [
+    "factoriangular number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Factoriangular number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Fermat numbers",
+   "aliases": [
+    "Fermat number"
+   ],
+   "judge": "leak",
+   "evidence": "Fermat number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Fermat pseudoprimes",
+   "aliases": [
+    "Fermat pseudoprime"
+   ],
+   "judge": "race",
+   "evidence": "Fermat pseudoprime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Euler pseudoprimes",
+   "aliases": [
+    "Euler pseudoprime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Euler pseudoprime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Strong pseudoprimes",
+   "aliases": [
+    "strong pseudoprime"
+   ],
+   "judge": "race",
+   "evidence": "Strong pseudoprime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lucas pseudoprimes",
+   "aliases": [
+    "Lucas pseudoprime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lucas pseudoprime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Pseudoprimes",
+   "aliases": [
+    "pseudoprime"
+   ],
+   "judge": "leak",
+   "evidence": "Catalan pseudoprime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Fermi–Dirac primes",
+   "aliases": [
+    "Fermi–Dirac prime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fermi–Dirac prime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Fibbinary numbers",
+   "aliases": [
+    "fibbinary number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fibbinary number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Fibonacci numbers",
+   "aliases": [
+    "Fibonacci sequence",
+    "Fibonacci"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Fibonacci (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Fibonacci primes",
+   "aliases": [
+    "Fibonacci prime"
+   ],
+   "judge": "leak",
+   "evidence": "Fibonacci prime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Fibonorial",
+   "aliases": [
+    "Fibonorials"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fibonorial (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Figurate numbers",
+   "aliases": [
+    "figurate number"
+   ],
+   "judge": "leak",
+   "evidence": "Figurate number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Fortunate numbers",
+   "aliases": [
+    "Fortunate number"
+   ],
+   "judge": "race",
+   "evidence": "Fortunate number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Friedman numbers",
+   "aliases": [
+    "Friedman number"
+   ],
+   "judge": "race",
+   "evidence": "Friedman number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Friendly numbers",
+   "aliases": [
+    "friendly number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Friendly number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Frugal numbers",
+   "aliases": [
+    "frugal number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Frugal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Genocchi numbers",
+   "aliases": [
+    "Genocchi number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Genocchi number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Gijswijt's sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gijswijt's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Giuga numbers",
+   "aliases": [
+    "Giuga number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Giuga number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Golomb sequence",
+   "aliases": [
+    "Golomb's sequence"
+   ],
+   "judge": "race",
+   "evidence": "Golomb sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Gould's sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gould's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Göbel's sequence",
+   "aliases": [
+    "Gobel's sequence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Göbel's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Happy numbers",
+   "aliases": [
+    "happy number"
+   ],
+   "judge": "leak",
+   "evidence": "Happy number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Harmonic divisor numbers",
+   "aliases": [
+    "harmonic divisor number",
+    "Ore numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Harmonic divisor number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Harshad numbers",
+   "aliases": [
+    "Harshad number",
+    "Niven numbers"
+   ],
+   "judge": "leak",
+   "evidence": "Harshad number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Hemiperfect numbers",
+   "aliases": [
+    "hemiperfect number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hemiperfect number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Heptagonal numbers",
+   "aliases": [
+    "heptagonal number"
+   ],
+   "judge": "race",
+   "evidence": "Centered heptagonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Hexagonal numbers",
+   "aliases": [
+    "hexagonal number"
+   ],
+   "judge": "npe",
+   "evidence": "Centered hexagonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Highly abundant numbers",
+   "aliases": [
+    "highly abundant number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Highly abundant number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Highly composite numbers",
+   "aliases": [
+    "highly composite number"
+   ],
+   "judge": "race",
+   "evidence": "Highly composite number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Highly cototient numbers",
+   "aliases": [
+    "highly cototient number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Highly cototient number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Highly powerful numbers",
+   "aliases": [
+    "highly powerful number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Highly powerful number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Highly totient numbers",
+   "aliases": [
+    "highly totient number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Highly totient number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Hofstadter sequence",
+   "aliases": [
+    "Hofstadter sequences"
+   ],
+   "judge": "race",
+   "evidence": "Hofstadter sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Home primes",
+   "aliases": [
+    "home prime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Home prime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Hyperfactorial",
+   "aliases": [
+    "hyperfactorials"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hyperfactorial (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Hyperperfect numbers",
+   "aliases": [
+    "hyperperfect number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hyperperfect number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Icosahedral numbers",
+   "aliases": [
+    "icosahedral number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Centered icosahedral number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Idoneal numbers",
+   "aliases": [
+    "idoneal number",
+    "Euler's convenient numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Idoneal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Interprimes",
+   "aliases": [
+    "interprime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Interprime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Irrationality sequence",
+   "aliases": [
+    "irrationality sequences"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Irrationality sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Jacobsthal numbers",
+   "aliases": [
+    "Jacobsthal number"
+   ],
+   "judge": "race",
+   "evidence": "Jacobsthal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Jordan–Pólya numbers",
+   "aliases": [
+    "Jordan–Pólya number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jordan–Pólya number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Juggler sequence",
+   "aliases": [
+    "juggler sequences"
+   ],
+   "judge": "race",
+   "evidence": "Juggler sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Kaprekar numbers",
+   "aliases": [
+    "Kaprekar number"
+   ],
+   "judge": "race",
+   "evidence": "Kaprekar number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Katydid sequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Katydid sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Keith numbers",
+   "aliases": [
+    "Keith number",
+    "repfigit numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Keith number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Kolakoski sequence",
+   "aliases": [
+    "Kolakoski"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kolakoski sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lah numbers",
+   "aliases": [
+    "Lah number"
+   ],
+   "judge": "race",
+   "evidence": "Lah number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lazy caterer's sequence",
+   "aliases": [
+    "central polygonal numbers"
+   ],
+   "judge": "race",
+   "evidence": "Lazy caterer's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lehmer sequence",
+   "aliases": [
+    "Lehmer sequences"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lehmer sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Leonardo numbers",
+   "aliases": [
+    "Leonardo number"
+   ],
+   "judge": "race",
+   "evidence": "Leonardo number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Leyland numbers",
+   "aliases": [
+    "Leyland number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Leyland number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lobb numbers",
+   "aliases": [
+    "Lobb number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lobb number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Look-and-say sequence",
+   "aliases": [
+    "look and say sequence",
+    "Conway sequence"
+   ],
+   "judge": "race",
+   "evidence": "Look-and-say sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lucas numbers",
+   "aliases": [
+    "Lucas number"
+   ],
+   "judge": "npe",
+   "evidence": "Lucas number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lucas sequence",
+   "aliases": [
+    "Lucas sequences"
+   ],
+   "judge": "race",
+   "evidence": "Lucas sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lucas–Carmichael numbers",
+   "aliases": [
+    "Lucas–Carmichael number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lucas–Carmichael number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lucky numbers",
+   "aliases": [
+    "lucky number"
+   ],
+   "judge": "leak",
+   "evidence": "Lucky number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lucky numbers of Euler",
+   "aliases": [
+    "Euler's lucky numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lucky numbers of Euler (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Lychrel numbers",
+   "aliases": [
+    "Lychrel number"
+   ],
+   "judge": "race",
+   "evidence": "Lychrel number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Löschian numbers",
+   "aliases": [
+    "Löschian number",
+    "Loeschian numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Löschian number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Markov numbers",
+   "aliases": [
+    "Markov number"
+   ],
+   "judge": "race",
+   "evidence": "Markov number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Maximum-length sequence",
+   "aliases": [
+    "m-sequence",
+    "MLS"
+   ],
+   "judge": "race",
+   "evidence": "Maximum-length sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Meertens numbers",
+   "aliases": [
+    "Meertens number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Meertens number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Mersenne primes",
+   "aliases": [
+    "Mersenne prime"
+   ],
+   "judge": "npe",
+   "evidence": "Mersenne prime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Mian–Chowla sequence",
+   "aliases": [
+    "Mian-Chowla sequence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mian–Chowla sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Moser–de Bruijn sequence",
+   "aliases": [
+    "Moser-de Bruijn sequence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Moser–de Bruijn sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Motzkin numbers",
+   "aliases": [
+    "Motzkin number"
+   ],
+   "judge": "leak",
+   "evidence": "Motzkin number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Multiply perfect numbers",
+   "aliases": [
+    "multiply perfect number",
+    "multiperfect numbers"
+   ],
+   "judge": "race",
+   "evidence": "Multiply perfect number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Narayana numbers",
+   "aliases": [
+    "Narayana number"
+   ],
+   "judge": "race",
+   "evidence": "Narayana number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Narcissistic numbers",
+   "aliases": [
+    "narcissistic number",
+    "Armstrong numbers"
+   ],
+   "judge": "leak",
+   "evidence": "Narcissistic number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Noncototients",
+   "aliases": [
+    "noncototient"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noncototient (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Nonhypotenuse numbers",
+   "aliases": [
+    "nonhypotenuse number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nonhypotenuse number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Nontotients",
+   "aliases": [
+    "nontotient"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nontotient (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Nonagonal numbers",
+   "aliases": [
+    "nonagonal number"
+   ],
+   "judge": "race",
+   "evidence": "Centered nonagonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Octagonal numbers",
+   "aliases": [
+    "octagonal number"
+   ],
+   "judge": "race",
+   "evidence": "Centered octagonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Octahedral numbers",
+   "aliases": [
+    "octahedral number"
+   ],
+   "judge": "race",
+   "evidence": "Centered octahedral number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Odious numbers",
+   "aliases": [
+    "odious number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Odious number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Ordered Bell numbers",
+   "aliases": [
+    "Ordered Bell number",
+    "Fubini numbers"
+   ],
+   "judge": "race",
+   "evidence": "Ordered Bell number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Padovan sequence",
+   "aliases": [
+    "Padovan numbers"
+   ],
+   "judge": "race",
+   "evidence": "Padovan sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Palindromic numbers",
+   "aliases": [
+    "palindromic number"
+   ],
+   "judge": "npe",
+   "evidence": "Palindromic number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Palindromic primes",
+   "aliases": [
+    "palindromic prime"
+   ],
+   "judge": "leak",
+   "evidence": "Palindromic prime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Pandigital numbers",
+   "aliases": [
+    "pandigital number"
+   ],
+   "judge": "race",
+   "evidence": "Pandigital number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Parasitic numbers",
+   "aliases": [
+    "parasitic number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Parasitic number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Partition numbers",
+   "aliases": [
+    "partition function",
+    "integer partitions"
+   ],
+   "judge": "leak",
+   "evidence": "Partition function (number theory) (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Pell numbers",
+   "aliases": [
+    "Pell number"
+   ],
+   "judge": "npe",
+   "evidence": "Pell number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Pentagonal numbers",
+   "aliases": [
+    "pentagonal number"
+   ],
+   "judge": "leak",
+   "evidence": "Centered pentagonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Pentatope numbers",
+   "aliases": [
+    "pentatope number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pentatope number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Perfect digit-to-digit invariant",
+   "aliases": [
+    "Munchausen numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Perfect digit-to-digit invariant (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Perfect digital invariant",
+   "aliases": [
+    "perfect digital invariants"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Perfect digital invariant (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Perfect numbers",
+   "aliases": [
+    "perfect number"
+   ],
+   "judge": "npe",
+   "evidence": "Almost perfect number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Perfect powers",
+   "aliases": [
+    "perfect power"
+   ],
+   "judge": "leak",
+   "evidence": "Perfect power (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Perfect totient numbers",
+   "aliases": [
+    "perfect totient number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Perfect totient number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Permutable primes",
+   "aliases": [
+    "permutable prime",
+    "absolute primes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Permutable prime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Pernicious numbers",
+   "aliases": [
+    "pernicious number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pernicious number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Perrin numbers",
+   "aliases": [
+    "Perrin number",
+    "Perrin sequence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Perrin number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Polite numbers",
+   "aliases": [
+    "polite number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Polite number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Poly-Bernoulli numbers",
+   "aliases": [
+    "poly-Bernoulli number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Poly-Bernoulli number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Polydivisible numbers",
+   "aliases": [
+    "polydivisible number"
+   ],
+   "judge": "race",
+   "evidence": "Polydivisible number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Polygonal numbers",
+   "aliases": [
+    "polygonal number"
+   ],
+   "judge": "leak",
+   "evidence": "Centered polygonal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Powers of 10",
+   "aliases": [
+    "power of 10",
+    "powers of ten"
+   ],
+   "judge": "npe",
+   "evidence": "Power of 10 (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Powers of two",
+   "aliases": [
+    "power of two",
+    "power of 2"
+   ],
+   "judge": "npe",
+   "evidence": "Power of two (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Powerful numbers",
+   "aliases": [
+    "powerful number"
+   ],
+   "judge": "race",
+   "evidence": "Highly powerful number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Practical numbers",
+   "aliases": [
+    "practical number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Practical number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Primary pseudoperfect numbers",
+   "aliases": [
+    "primary pseudoperfect number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Primary pseudoperfect number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Prime numbers",
+   "aliases": [
+    "primes",
+    "prime number"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Closing the Gap: The Quest to Understand Prime Numbers (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Prime powers",
+   "aliases": [
+    "prime power"
+   ],
+   "judge": "leak",
+   "evidence": "Prime power (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Primorial",
+   "aliases": [
+    "primorials"
+   ],
+   "judge": "leak",
+   "evidence": "Primorial (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Primorial primes",
+   "aliases": [
+    "primorial prime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Primorial prime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Primeval numbers",
+   "aliases": [
+    "primeval number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Primeval number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Primitive abundant numbers",
+   "aliases": [
+    "primitive abundant number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Primitive abundant number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Pronic numbers",
+   "aliases": [
+    "pronic number",
+    "oblong numbers",
+    "heteromecic numbers"
+   ],
+   "judge": "race",
+   "evidence": "Pronic number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Pyramidal numbers",
+   "aliases": [
+    "pyramidal number"
+   ],
+   "judge": "leak",
+   "evidence": "Pyramidal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Quasiperfect numbers",
+   "aliases": [
+    "quasiperfect number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quasiperfect number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Recamán's sequence",
+   "aliases": [
+    "Recaman's sequence",
+    "Recamán sequence"
+   ],
+   "judge": "race",
+   "evidence": "Recamán's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Refactorable numbers",
+   "aliases": [
+    "refactorable number",
+    "tau numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Refactorable number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Regular numbers",
+   "aliases": [
+    "regular number",
+    "Hamming numbers",
+    "5-smooth numbers"
+   ],
+   "judge": "race",
+   "evidence": "Regular number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Regular paperfolding sequence",
+   "aliases": [
+    "dragon curve sequence",
+    "paperfolding sequence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Regular paperfolding sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Rencontres numbers",
+   "aliases": [
+    "rencontres number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rencontres numbers (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Repdigits",
+   "aliases": [
+    "repdigit"
+   ],
+   "judge": "leak",
+   "evidence": "Repdigit (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Repunits",
+   "aliases": [
+    "repunit"
+   ],
+   "judge": "leak",
+   "evidence": "Repunit (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Riesel numbers",
+   "aliases": [
+    "Riesel number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Riesel number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Rudin–Shapiro sequence",
+   "aliases": [
+    "Rudin-Shapiro sequence",
+    "Golay–Rudin–Shapiro sequence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rudin–Shapiro sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Schröder numbers",
+   "aliases": [
+    "Schröder number",
+    "large Schröder numbers",
+    "Schroder numbers"
+   ],
+   "judge": "race",
+   "evidence": "Schröder number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Schröder–Hipparchus numbers",
+   "aliases": [
+    "little Schröder numbers",
+    "super-Catalan numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Self numbers",
+   "aliases": [
+    "self number",
+    "Colombian numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Self number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Self-descriptive numbers",
+   "aliases": [
+    "self-descriptive number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Self-descriptive number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Semiperfect numbers",
+   "aliases": [
+    "semiperfect number",
+    "pseudoperfect numbers"
+   ],
+   "judge": "race",
+   "evidence": "Semiperfect number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Semiprimes",
+   "aliases": [
+    "semiprime"
+   ],
+   "judge": "leak",
+   "evidence": "Semiprime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Sierpiński numbers",
+   "aliases": [
+    "Sierpiński number",
+    "Sierpinski numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sierpiński number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Smarandache–Wellin numbers",
+   "aliases": [
+    "Smarandache–Wellin number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Smarandache–Wellin number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Smith numbers",
+   "aliases": [
+    "Smith number"
+   ],
+   "judge": "race",
+   "evidence": "Smith number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Smooth numbers",
+   "aliases": [
+    "smooth number",
+    "friable numbers"
+   ],
+   "judge": "race",
+   "evidence": "Smooth number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Sociable numbers",
+   "aliases": [
+    "sociable number"
+   ],
+   "judge": "race",
+   "evidence": "Sociable number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Somos sequence",
+   "aliases": [
+    "Somos sequences"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Somos sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Sphenic numbers",
+   "aliases": [
+    "sphenic number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sphenic number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Square numbers",
+   "aliases": [
+    "square number",
+    "squares",
+    "perfect squares"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Centered square number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Square pyramidal numbers",
+   "aliases": [
+    "square pyramidal number"
+   ],
+   "judge": "race",
+   "evidence": "Square pyramidal number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Square triangular numbers",
+   "aliases": [
+    "square triangular number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Square triangular number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Squared triangular numbers",
+   "aliases": [
+    "squared triangular number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Squared triangular number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Square-free integers",
+   "aliases": [
+    "square-free integer",
+    "squarefree numbers"
+   ],
+   "judge": "leak",
+   "evidence": "Square-free integer (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Stanley sequence",
+   "aliases": [
+    "Stanley sequences"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stanley sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Star numbers",
+   "aliases": [
+    "star number",
+    "centered hexagram numbers"
+   ],
+   "judge": "race",
+   "evidence": "Star number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Stella octangula numbers",
+   "aliases": [
+    "Stella octangula number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stella octangula number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Stirling numbers",
+   "aliases": [
+    "Stirling number"
+   ],
+   "judge": "leak",
+   "evidence": "Stirling number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Stirling numbers of the first kind",
+   "aliases": [
+    "unsigned Stirling numbers"
+   ],
+   "judge": "leak",
+   "evidence": "Stirling numbers of the first kind (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Stirling numbers of the second kind",
+   "aliases": [
+    "Stirling subset numbers"
+   ],
+   "judge": "leak",
+   "evidence": "Stirling numbers of the second kind (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Strobogrammatic numbers",
+   "aliases": [
+    "strobogrammatic number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Strobogrammatic number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Størmer numbers",
+   "aliases": [
+    "Størmer number",
+    "Stormer numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Størmer number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Sublime numbers",
+   "aliases": [
+    "sublime number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sublime number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Sum-free sequence",
+   "aliases": [
+    "sum-free sequences"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sum-free sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Sum-product numbers",
+   "aliases": [
+    "sum-product number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sum-product number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Super-Poulet numbers",
+   "aliases": [
+    "Super-Poulet number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Super-Poulet number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Superabundant numbers",
+   "aliases": [
+    "superabundant number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Superabundant number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Superfactorial",
+   "aliases": [
+    "superfactorials"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Superfactorial (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Superior highly composite numbers",
+   "aliases": [
+    "superior highly composite number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Superior highly composite number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Superperfect numbers",
+   "aliases": [
+    "superperfect number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Superperfect number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Sylvester's sequence",
+   "aliases": [
+    "Sylvester sequence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sylvester's sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Telephone numbers",
+   "aliases": [
+    "involution numbers",
+    "telephone number"
+   ],
+   "judge": "race",
+   "evidence": "Telephone number (mathematics) (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Tetradic numbers",
+   "aliases": [
+    "tetradic number",
+    "4-way numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tetradic number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Tetrahedral numbers",
+   "aliases": [
+    "tetrahedral number"
+   ],
+   "judge": "leak",
+   "evidence": "Centered tetrahedral number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Thabit numbers",
+   "aliases": [
+    "Thabit number",
+    "321 numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Thabit number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Thue–Morse sequence",
+   "aliases": [
+    "Thue-Morse sequence",
+    "Prouhet–Thue–Morse sequence"
+   ],
+   "judge": "leak",
+   "evidence": "Thue–Morse sequence (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Triangular numbers",
+   "aliases": [
+    "triangular number"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Centered triangular number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Truncatable primes",
+   "aliases": [
+    "truncatable prime"
+   ],
+   "judge": "race",
+   "evidence": "Truncatable prime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Ulam numbers",
+   "aliases": [
+    "Ulam number"
+   ],
+   "judge": "race",
+   "evidence": "Ulam number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Undulating numbers",
+   "aliases": [
+    "undulating number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Undulating number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Unitary perfect numbers",
+   "aliases": [
+    "unitary perfect number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Unitary perfect number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Untouchable numbers",
+   "aliases": [
+    "untouchable number"
+   ],
+   "judge": "race",
+   "evidence": "Untouchable number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Unusual numbers",
+   "aliases": [
+    "unusual number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Unusual number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Vampire numbers",
+   "aliases": [
+    "vampire number"
+   ],
+   "judge": "race",
+   "evidence": "Vampire number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Wall–Sun–Sun primes",
+   "aliases": [
+    "Wall–Sun–Sun prime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wall–Sun–Sun prime (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Wedderburn–Etherington numbers",
+   "aliases": [
+    "Wedderburn-Etherington numbers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Weird numbers",
+   "aliases": [
+    "weird number"
+   ],
+   "judge": "race",
+   "evidence": "Weird number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Woodall numbers",
+   "aliases": [
+    "Woodall number"
+   ],
+   "judge": "race",
+   "evidence": "Woodall number (Wikipedia Category:Integer sequences (article titles))"
+  },
+  {
+   "name": "Zeisel numbers",
+   "aliases": [
+    "Zeisel number"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zeisel number (Wikipedia Category:Integer sequences (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Recamán's sequence",
+  "Look-and-say sequence",
+  "Kolakoski sequence"
+ ],
+ "bitflip_candidates": [
+  "Gijswijt's sequence",
+  "Euclid–Mullin sequence",
+  "Wedderburn–Etherington numbers"
+ ]
+}

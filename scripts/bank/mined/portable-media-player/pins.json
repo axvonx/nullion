@@ -1,0 +1,39 @@
+{
+ "bitflip": {
+  "name": "Personal Jukebox",
+  "why": "The Compaq PJB-100 was the first hard-disk MP3 player and the ancestor of Archos Jukebox, so it is real and verifiable, yet almost nobody would type it."
+ },
+ "womm": [
+  {
+   "name": "Rockbox",
+   "kind": "insider",
+   "why": "Flashing Rockbox onto an old iPod or Sansa is the classic enthusiast flex, and typing it says you know the open-source firmware scene rather than just the famous brands.",
+   "sceptic": "Strongest case against: it's a niche firmware, not a player, so an ordinary tech-literate player wouldn't type it sincerely (they'd say iPod or Walkman), which means it isn't a normal answer; its reputation as the clever answer is well known, since flashing Rockbox onto old iPods and Sansas is the long-running enthusiast rite of passage that the DAP and retro-hardware crowd bring up to signal insider status, so the case held only weakly and the pick survives."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Olympus m:robe",
+    "why": "A real, short-lived Olympus line that almost no player would think of."
+   },
+   {
+    "name": "Zvue",
+    "why": "A budget video-player brand that was real but is nearly forgotten."
+   },
+   {
+    "name": "IXI",
+    "why": "A tiny, obscure player line that only collectors would recall."
+   }
+  ],
+  "womm": [
+   {
+    "name": "iPodLinux",
+    "kind": "insider",
+    "why": "Hackers who ran Linux on an iPod would type it to show they know the scene, but its reputation is thinner and more niche than Rockbox's."
+   }
+  ]
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,836 @@
+{
+ "subkinds": [
+  {
+   "name": "Unicode and ISO 10646 forms",
+   "answers": [
+    {
+     "name": "UTF-8",
+     "aliases": [
+      "UTF8",
+      "utf-8 encoding"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Unicode",
+     "aliases": [
+      "Unicode standard"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "UTF-16",
+     "aliases": [
+      "UTF16"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "UTF-32",
+     "aliases": [
+      "UTF32"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UCS-2",
+     "aliases": [
+      "UCS2",
+      "ISO 10646 UCS-2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UTF-16LE",
+     "aliases": [
+      "UTF16LE",
+      "UTF-16 little endian"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UTF-16BE",
+     "aliases": [
+      "UTF16BE",
+      "UTF-16 big endian"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GB 18030",
+     "aliases": [
+      "GB18030"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UCS-4",
+     "aliases": [
+      "UCS4"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UTF-EBCDIC",
+     "aliases": [
+      "UTFEBCDIC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CESU-8",
+     "aliases": [
+      "CESU8"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UTF-32LE",
+     "aliases": [
+      "UTF32LE"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cpython/Lib/encodings",
+     "why": "Python codec modules incl. utf_* and gb18030"
+    },
+    {
+     "kind": "github",
+     "ref": "unicode-org/icu",
+     "path": "icu4c/source/data/mappings",
+     "why": "ICU converter mapping tables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+     "why": "IANA charset registry listing"
+    }
+   ]
+  },
+  {
+   "name": "Early and 7-bit codes",
+   "answers": [
+    {
+     "name": "ASCII",
+     "aliases": [
+      "US-ASCII",
+      "American Standard Code for Information Interchange"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ISO 646",
+     "aliases": [
+      "ISO/IEC 646",
+      "ISO646"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Baudot",
+     "aliases": [
+      "Baudot code"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ITA2",
+     "aliases": [
+      "International Telegraph Alphabet No. 2",
+      "ITA-2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Murray code",
+     "aliases": [
+      "Murray",
+      "Baudot-Murray"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FIELDATA",
+     "aliases": [
+      "Fieldata code"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BCDIC",
+     "aliases": [
+      "Binary Coded Decimal Interchange Code"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Radix-50",
+     "aliases": [
+      "RADIX50",
+      "RAD50"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISO 646-DE",
+     "aliases": [
+      "DIN 66003",
+      "German ISO 646"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Character encoding",
+     "why": "core encoding category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+     "why": "IANA names include ISO646 variants"
+    }
+   ]
+  },
+  {
+   "name": "ISO 8859 and other 8-bit standards",
+   "answers": [
+    {
+     "name": "Latin-1",
+     "aliases": [
+      "Latin1",
+      "ISO Latin 1",
+      "ISO-8859-1"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ISO 8859-1",
+     "aliases": [
+      "ISO-8859-1",
+      "ISO8859-1",
+      "ISO 8859"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ISO 8859-2",
+     "aliases": [
+      "Latin-2",
+      "Latin2",
+      "ISO-8859-2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ISO 8859-15",
+     "aliases": [
+      "Latin-9",
+      "Latin9",
+      "ISO-8859-15"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "KOI8-R",
+     "aliases": [
+      "KOI8R"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ISO 8859-5",
+     "aliases": [
+      "ISO-8859-5",
+      "Latin/Cyrillic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISO 8859-7",
+     "aliases": [
+      "ISO-8859-7",
+      "Latin/Greek"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KOI8-U",
+     "aliases": [
+      "KOI8U"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TIS-620",
+     "aliases": [
+      "TIS620",
+      "Thai Industrial Standard 620"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VISCII",
+     "aliases": [
+      "Vietnamese Standard Code for Information Interchange"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:ISO/IEC 8859",
+     "why": "ISO 8859 parts"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "fs/nls",
+     "why": "NLS tables incl. iso8859-* and koi8"
+    },
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Lib/encodings",
+     "why": "iso8859_*, koi8_* codecs"
+    }
+   ]
+  },
+  {
+   "name": "Windows code pages",
+   "answers": [
+    {
+     "name": "Windows-1252",
+     "aliases": [
+      "CP1252",
+      "cp-1252",
+      "Windows 1252"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CP437",
+     "aliases": [
+      "Code page 437",
+      "IBM437",
+      "OEM-US"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows-1251",
+     "aliases": [
+      "CP1251",
+      "Windows 1251"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows-1250",
+     "aliases": [
+      "CP1250",
+      "Windows 1250"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows-874",
+     "aliases": [
+      "CP874",
+      "Windows 874"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows-1256",
+     "aliases": [
+      "CP1256",
+      "Windows 1256"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows-1253",
+     "aliases": [
+      "CP1253",
+      "Windows 1253"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows code pages",
+     "why": "Windows code pages"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "fs/nls",
+     "why": "cp125x NLS tables"
+    },
+    {
+     "kind": "local",
+     "ref": "src/cpython/Lib/encodings",
+     "why": "cp125x codec modules"
+    }
+   ]
+  },
+  {
+   "name": "IBM and EBCDIC",
+   "answers": [
+    {
+     "name": "EBCDIC",
+     "aliases": [
+      "Extended Binary Coded Decimal Interchange Code"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CP850",
+     "aliases": [
+      "Code page 850",
+      "IBM850",
+      "DOS Latin 1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EBCDIC 037",
+     "aliases": [
+      "CP037",
+      "IBM037",
+      "EBCDIC-US"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CP866",
+     "aliases": [
+      "Code page 866",
+      "IBM866"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EBCDIC 500",
+     "aliases": [
+      "CP500",
+      "IBM500"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CP1047",
+     "aliases": [
+      "IBM1047",
+      "EBCDIC 1047",
+      "Code page 1047"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CP852",
+     "aliases": [
+      "Code page 852",
+      "IBM852"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "unicode-org/icu",
+     "path": "icu4c/source/data/mappings",
+     "why": "ibm-* ucm tables"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/glibc",
+     "path": "iconvdata",
+     "why": "IBM and EBCDIC converters"
+    },
+    {
+     "kind": "local",
+     "ref": "src/cpython/Lib/encodings",
+     "why": "cp* codec modules"
+    }
+   ]
+  },
+  {
+   "name": "Vendor and platform sets",
+   "answers": [
+    {
+     "name": "Mac OS Roman",
+     "aliases": [
+      "MacRoman",
+      "Mac Roman",
+      "x-mac-roman"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PETSCII",
+     "aliases": [
+      "Commodore ASCII",
+      "PET ASCII"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ATASCII",
+     "aliases": [
+      "Atari ASCII"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HP Roman-8",
+     "aliases": [
+      "hp-roman8",
+      "Roman8",
+      "HP Roman 8"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mac OS Cyrillic",
+     "aliases": [
+      "MacCyrillic",
+      "x-mac-cyrillic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DEC Multinational",
+     "aliases": [
+      "DEC MCS",
+      "DEC Multinational Character Set"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NeXTSTEP encoding",
+     "aliases": [
+      "NeXT character set",
+      "NEXTSTEP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ZX Spectrum character set",
+     "aliases": [
+      "ZX Spectrum charset",
+      "Sinclair character set"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISCII",
+     "aliases": [
+      "Indian Script Code for Information Interchange"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TSCII",
+     "aliases": [
+      "Tamil Script Code for Information Interchange"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ArmSCII-8",
+     "aliases": [
+      "ArmSCII8",
+      "ARMSCII"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Classic Mac OS character encodings",
+     "why": "Mac encodings"
+    },
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Lib/encodings",
+     "why": "mac_*, hp_roman8 codecs"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/glibc",
+     "path": "iconvdata",
+     "why": "platform charset converters"
+    }
+   ]
+  },
+  {
+   "name": "CJK encodings",
+   "answers": [
+    {
+     "name": "Shift JIS",
+     "aliases": [
+      "Shift_JIS",
+      "SJIS",
+      "Shift-JIS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Big5",
+     "aliases": [
+      "Big-5",
+      "Big5 encoding"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EUC-JP",
+     "aliases": [
+      "EUCJP",
+      "Extended Unix Code Japan"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GB 2312",
+     "aliases": [
+      "GB2312",
+      "EUC-CN"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ISO-2022-JP",
+     "aliases": [
+      "ISO 2022 JP",
+      "JIS encoding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GBK",
+     "aliases": [
+      "CP936",
+      "Windows-936"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EUC-KR",
+     "aliases": [
+      "EUCKR",
+      "Extended Unix Code Korea"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Johab",
+     "aliases": [
+      "CP1361",
+      "JOHAB encoding"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HKSCS",
+     "aliases": [
+      "Big5-HKSCS",
+      "Hong Kong Supplementary Character Set"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EUC-TW",
+     "aliases": [
+      "EUCTW"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chinese character encodings",
+     "why": "Chinese encodings"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Encodings of Japanese",
+     "why": "Japanese encodings"
+    },
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Lib/encodings",
+     "why": "CJK codec modules"
+    }
+   ]
+  },
+  {
+   "name": "Transfer and legacy-compat encodings",
+   "answers": [
+    {
+     "name": "Base64",
+     "aliases": [
+      "Base 64",
+      "base64 encoding"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UTF-7",
+     "aliases": [
+      "UTF7"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Punycode",
+     "aliases": [
+      "IDNA punycode",
+      "xn--"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Quoted-Printable",
+     "aliases": [
+      "Quoted Printable",
+      "QP encoding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UUencode",
+     "aliases": [
+      "uuencoding",
+      "Unix-to-Unix encoding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BinHex",
+     "aliases": [
+      "BinHex 4.0",
+      "Binhex"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISO 2022",
+     "aliases": [
+      "ISO/IEC 2022",
+      "ISO2022"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HZ",
+     "aliases": [
+      "HZ-GB-2312",
+      "HZ encoding"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISO-2022-KR",
+     "aliases": [
+      "ISO 2022 KR"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Binary-to-text encoding formats",
+     "why": "binary-to-text encodings"
+    },
+    {
+     "kind": "local",
+     "ref": "src/cpython/Lib/encodings",
+     "why": "punycode, uu, utf_7, hz codecs"
+    }
+   ]
+  },
+  {
+   "name": "Punched-card and telegraph",
+   "answers": [
+    {
+     "name": "Morse code",
+     "aliases": [
+      "Morse",
+      "International Morse code"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hollerith code",
+     "aliases": [
+      "Hollerith card code",
+      "Hollerith"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM 029 card code",
+     "aliases": [
+      "IBM 029",
+      "029 keypunch code"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 026 card code",
+     "aliases": [
+      "IBM 026",
+      "026 keypunch code"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Baudot-Murray code",
+     "aliases": [
+      "Baudot Murray",
+      "Murray-Baudot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EBCDIC card code",
+     "aliases": [
+      "Extended Hollerith",
+      "EBCDIC punched card code"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Character encoding",
+     "why": "includes telegraph and card codes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Punched_card",
+     "why": "card code coverage"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

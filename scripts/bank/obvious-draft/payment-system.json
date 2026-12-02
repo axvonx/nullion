@@ -1,0 +1,229 @@
+[
+ {
+  "name": "Visa",
+  "aliases": [
+   "Visa Inc",
+   "VisaNet"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Mastercard",
+  "aliases": [
+   "MasterCard",
+   "Master Card",
+   "Banknet"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "American Express",
+  "aliases": [
+   "Amex",
+   "AmEx"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Discover",
+  "aliases": [
+   "Discover Network",
+   "Discover Card"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UnionPay",
+  "aliases": [
+   "China UnionPay",
+   "Union Pay",
+   "CUP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SWIFT",
+  "aliases": [
+   "S.W.I.F.T.",
+   "Society for Worldwide Interbank Financial Telecommunication"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ACH",
+  "aliases": [
+   "Automated Clearing House",
+   "NACHA",
+   "FedACH"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SEPA",
+  "aliases": [
+   "Single Euro Payments Area",
+   "SEPA Credit Transfer",
+   "SEPA Direct Debit"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Western Union",
+  "aliases": [
+   "WU"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UPI",
+  "aliases": [
+   "Unified Payments Interface"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Pix",
+  "aliases": [
+   "PIX",
+   "Pix Brazil"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zelle",
+  "aliases": [
+   "Zelle Pay",
+   "Early Warning Zelle"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "M-Pesa",
+  "aliases": [
+   "MPesa",
+   "Mpesa"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FedNow",
+  "aliases": [
+   "FedNow Service",
+   "Fed Now"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PayPal",
+  "aliases": [
+   "Pay Pal"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Apple Pay",
+  "aliases": [
+   "ApplePay"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Pay",
+  "aliases": [
+   "GPay",
+   "Google Wallet",
+   "Android Pay"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Alipay",
+  "aliases": [
+   "Ali Pay",
+   "Zhifubao"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WeChat Pay",
+  "aliases": [
+   "WeChatPay",
+   "Weixin Pay"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Venmo",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Cash App",
+  "aliases": [
+   "CashApp",
+   "Square Cash"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Samsung Pay",
+  "aliases": [
+   "SamsungPay"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Amazon Pay",
+  "aliases": [
+   "AmazonPay"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Paytm",
+  "aliases": [
+   "Pay TM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Stripe",
+  "aliases": [
+   "Stripe Inc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Square",
+  "aliases": [
+   "Block Square",
+   "Square Payments"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Klarna",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Braintree",
+  "aliases": [
+   "Braintree Payments"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Adyen",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "EMV",
+  "aliases": [
+   "Europay Mastercard Visa",
+   "EMV chip"
+  ],
+  "tier": "npe"
+ }
+]

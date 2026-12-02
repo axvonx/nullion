@@ -1,0 +1,102 @@
+{
+ "Veropedia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wiki named in the Wikipedia Category:Wikis source line and has its own article."
+ },
+ "Socialtext": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Enterprise wiki named in the Wiki farms source line, with its own Wikipedia article."
+ },
+ "BlueSpice": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MediaWiki-based wiki software named in the Wiki software source line, with its own article."
+ },
+ "Conservapedia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named wiki site in the Wikis source line and listed in the scope spec's named wiki sites. The alias 'Conservative wiki' is a descriptive phrase, not a variant of the name, so it is not a separate entry."
+ },
+ "MoinMoin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic wiki engine in the Wiki software source line and in the scope spec, where it is a leak-tier example."
+ },
+ "Lurkmore": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named wiki site in the Wikis source line, with its own article."
+ },
+ "Metapedia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named wiki site in the Wikis source line, with its own article."
+ },
+ "Ikiwiki": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wiki compiler and engine named in the Wiki software source line, with its own article."
+ },
+ "Wikinews": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikimedia project named by its own name, with its own Wikipedia article. No source line names it, so it is kept from memory, but the article shows it exists. The npe tier is plausible for a moderately known project."
+ },
+ "Scholarpedia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named wiki site in the Wikis source line, with its own article."
+ },
+ "Wikisource": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Wikimedia project listed in the scope spec's In rules. No source line names it, but the Wikipedia article shows it exists."
+ },
+ "Wikispaces": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Wiki farm named in the source lines and listed in the scope spec. The spec's race example places Wikispaces in race, not memory leak."
+ },
+ "Miraheze": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wiki hosting farm named in the scope spec as a race example. No source line names it, but the Wikipedia article shows it exists."
+ },
+ "Everything2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named wiki site listed in the scope spec. No source line names it, but the Wikipedia article shows it exists. The race tier suits a specialist-known site."
+ },
+ "PmWiki": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic PHP wiki engine named in the Wiki software source line and listed in the scope spec's sub-kinds."
+ },
+ "Wookieepedia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Famous Star Wars fan wiki named in the Fan wikis source line. It is kept on the spec's 'famous in its own right' exception, which covers Memory Alpha, though it is single-topic. Race tier is plausible."
+ },
+ "Appropedia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named wiki site in the Wikis source line, with its own article."
+ },
+ "MeatballWiki": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic wiki named in the Wikis source line, with its own article. Race tier fits a specialist-known wiki."
+ },
+ "Proteopedia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named wiki site in the Wikis source line, with its own article."
+ },
+ "Fandom": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wiki farm named in the Wikis and Wiki farms source lines and listed in the scope spec as an npe example."
+ }
+}

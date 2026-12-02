@@ -1,0 +1,131 @@
+{
+ "id": "graphics-card",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-12-02T23:12:56+00:00",
+   "seconds": 15,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:13:11+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-12-02T23:13:11+00:00",
+   "seconds": 19,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:13:30+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-12-02T23:13:30+00:00",
+   "seconds": 66,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:14:36+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-12-02T23:14:36+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:14:36+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-12-02T23:14:36+00:00",
+   "seconds": 20,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:14:57+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-12-02T23:14:57+00:00",
+   "seconds": 21,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:15:17+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-02T23:15:17+00:00",
+   "seconds": 23,
+   "pipeline": 1,
+   "commit": "7158d9ee",
+   "finished": "2026-12-02T23:15:41+00:00"
+  },
+  "recall": {
+   "status": "failed",
+   "started": "2026-12-02T23:46:29+00:00",
+   "seconds": 81,
+   "error": "GATE FAILED: head recall: head 49/68 well-known probe answers playable (72%, bar 75% for claude-sonnet-5-5); all depths 85/141 (60%); 45 Inbox-only, 11 added to the Inbox; misses: GeForce 8800 GTX, RTX A6000, V100, H200, T4, Tesla K80, Tesla P100, GH200, GB200, L40S, Radeon VII, Radeon R9 290X ... (design/recall/graphics-card-probe.md): below 75%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 151, pass B kept 117 of 985 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "35/35 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "fail",
+   "detail": "head 49/68 well-known probe answers playable (72%, bar 75% for claude-sonnet-5-5); all depths 85/141 (60%); 45 Inbox-only, 11 added to the Inbox; misses: GeForce 8800 GTX, RTX A6000, V100, H200, T4, Tesla K80, Tesla P100, GH200, GB200, L40S, Radeon VII, Radeon R9 290X ... (design/recall/graphics-card-probe.md): below 75%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/graphics-card.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Cromemco Dazzler; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 985,
+  "summary": "graphics-card: 969 mined lines from 19 sources -> 1 batches in scripts/bank/mined/graphics-card"
+ },
+ "filter": [
+  "batch-00.a: 151 kept",
+  "batch-00.b: 117 kept"
+ ],
+ "compare": "graphics-card: 114 agreed, 40 disputed (26%) across 1 batches",
+ "escalate": "40 disputes in 1 calls -> 40 kept (9 low-confidence -> Inbox), 0 dropped",
+ "samename": "511 look-alike pairs asked; 0 lines took new aliases, 1 candidates joined",
+ "pins": {
+  "bitflip": "Cromemco Dazzler",
+  "womm": []
+ },
+ "merge": "141 tiered answers, 55 in the Inbox",
+ "aliases": "1 categories: 8 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "graphics-card: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "57 listed answers the bank lacks; 24 proposed sources exist (design/source-audit/graphics-card.md)",
+ "recall": {
+  "head_share": 0.721,
+  "head_n": 68,
+  "bar": 0.75,
+  "writer": "claude-sonnet-5-5",
+  "playable": 85,
+  "real": 141,
+  "inbox_only": 45,
+  "added": 11,
+  "not_members": 1,
+  "report": "design/recall/graphics-card-probe.md"
+ },
+ "links": "126/154 answers have an article (126 found now)",
+ "search": "graphics-card: 154 answers, 13 asked, 0 stale dropped",
+ "report": "bank/reports/graphics-card.md"
+}
