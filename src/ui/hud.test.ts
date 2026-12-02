@@ -1116,6 +1116,8 @@ describe('resume and end-card extras', () => {
 });
 
 describe('end card answer sheet', () => {
+  // The grouped look (answerSheet: groups); the tier-column look is tested in end-card.test.ts.
+  beforeEach(() => looks.set({ answerSheet: 'groups' }));
   /** The test bank plus a long off-by-one tail on the first prompt, so "+N more" has something to expand. */
   function sheetSetup(puzzle = 1) {
     const tag = TEST_QUESTIONS[0]!.tag;

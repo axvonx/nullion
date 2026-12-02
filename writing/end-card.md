@@ -120,6 +120,31 @@ status: draft
 
 Other answers
 
+## end-card.sheet.search
+where: the search box at the top of a backtrace row’s dropdown
+when: the player opens a row’s dropdown at the end of the day
+max: 30
+status: draft
+
+Search all answers…
+
+## end-card.sheet.no-match
+where: the answer sheet, in place of the list, when a search finds nothing
+when: the player types a search that matches no answer to this prompt
+max: 60
+vars: {query}
+status: draft
+
+Nothing matches “{query}”.
+
+## end-card.sheet.empty-tier
+where: the answer sheet, in place of the list, for a tier with no other answers
+when: the player picks a tier tab that has no answers besides their own
+max: 40
+status: draft
+
+No other answers here.
+
 ## end-card.endless.enter
 where: the button under Share result on the daily end card
 when: the day is over and no Endless run is waiting; pressing it lights up and drops into Endless

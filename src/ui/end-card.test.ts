@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { beforeAll, describe, expect, it, vi } from 'vitest';
-import { TIER_IDS } from '../core/tiers';
+import { TIER_IDS, TIERS } from '../core/tiers';
 import { bankTestSet } from '../test-support/bank-set';
 import { Game } from '../game/game';
 import type { StatsOutcome } from '../game/stats';
@@ -306,6 +306,54 @@ describe('EndCard', () => {
     t.card.reset(endless, undefined);
     t.card.updateNextDay(T0);
     expect(t.q('[data-el="nextDay"]').textContent).toBe('Unwind the next stack at midnight.');
+  });
+});
+
+describe('answer sheet: tier column', () => {
+  it('opens on the rows tier, switches tier by tab, and a search spans every tier', () => {
+    looks.set({ answerSheet: 'column' });
+    const game = new Game(SET, 3, { timer: true, unlimited: false, autocorrect: 'confirm' });
+    const t = setup(game);
+    const q = SET.questions[0]!;
+    const entries = SET.entries(q.id);
+    const own = entries.find((e) => e.tier === 'npe') ?? entries[0]!;
+    t.card.show([{ question: q.id, tier: own.tier, name: own.name }], TIERS[own.tier].frames, 3);
+    t.q<HTMLButtonElement>('.bt-sheet-btn').click();
+    const tabs = [...document.querySelectorAll<HTMLButtonElement>('.ts-tab')];
+    expect(tabs.map((b) => b.dataset.tier)).toEqual([...TIER_IDS]);
+    expect(tabs.find((b) => b.getAttribute('aria-selected') === 'true')!.dataset.tier).toBe(own.tier);
+    const others = entries.filter((e) => e.name !== own.name);
+    const shown = () => [...document.querySelectorAll('.ts-list .sheet-a')].map((a) => a.textContent);
+    expect(shown()).not.toContain(own.name);
+    expect(shown().length).toBe(others.filter((e) => e.tier === own.tier).length);
+
+    const deep = others.reduce((a, b) => (TIER_IDS.indexOf(b.tier) > TIER_IDS.indexOf(a.tier) ? b : a));
+    tabs.find((b) => b.dataset.tier === deep.tier)!.click();
+    expect(shown()).toContain(deep.name);
+
+    const search = t.q<HTMLInputElement>('.ts-search');
+    search.value = deep.name;
+    search.dispatchEvent(new Event('input'));
+    expect(shown()).toContain(deep.name);
+    expect(document.querySelector('.ts')!.classList.contains('is-searching')).toBe(true);
+    expect(tabs.every((b) => b.getAttribute('aria-selected') === 'false')).toBe(true);
+
+    search.value = 'zzzqqq-no-such-answer';
+    search.dispatchEvent(new Event('input'));
+    expect(shown()).toEqual([]);
+    expect(t.q('.ts-empty').hidden).toBe(false);
+    expect(tabs.every((b) => b.classList.contains('is-empty'))).toBe(true);
+  });
+
+  it('the grouped look still draws the old per-tier groups', () => {
+    looks.set({ answerSheet: 'groups' });
+    const t = setup(new Game(SET, 3, { timer: true, unlimited: false, autocorrect: 'confirm' }));
+    const q = SET.questions[0]!;
+    t.card.show([{ question: q.id, timedOut: true }], 0, 3);
+    t.q<HTMLButtonElement>('.bt-sheet-btn').click();
+    expect(document.querySelector('.ts')).toBeNull();
+    expect(document.querySelectorAll('.sheet-group').length).toBeGreaterThan(0);
+    looks.set({ answerSheet: 'column' });
   });
 });
 

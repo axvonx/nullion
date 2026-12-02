@@ -57,6 +57,11 @@ export const LOOK_SLOTS = {
     options: { orbit: 'Orbit: stack unwinds into orbit', lens: 'Lens: zoom out, then swallow', sheet: 'Rubber sheet (original)' },
     default: 'orbit',
   },
+  answerSheet: {
+    label: 'End card answer sheet',
+    options: { column: 'Tier column + search (draft)', groups: 'Grouped list' },
+    default: 'column',
+  },
   motion: {
     label: 'Motion',
     options: { system: 'Follow system setting', full: 'Full', reduced: 'Reduced' },

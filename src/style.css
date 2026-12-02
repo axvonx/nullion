@@ -456,6 +456,68 @@ body {
 .sheet-list li { overflow-wrap: anywhere; }
 .sheet-note { color: var(--dim); font-size: 15px; }
 .sheet-more { margin-top: 4px; }
+
+/*
+ * The tier-column answer sheet (look answerSheet: column, src/ui/end-card.ts tierColumnSheet): search on top, the
+ * tiers' cursor icons down the left (shallow at the top, rarest at the bottom), one tier's answers beside them.
+ * The column and the search never scroll away: only the list does.
+ */
+.bt-sheet:has(> .ts) { max-height: none; overflow: visible; }
+.ts-search {
+  display: block; width: 100%; box-sizing: border-box; margin: 0 0 6px;
+  background: transparent; color: var(--ink); font: inherit; font-size: 18px;
+  border: 0; border-bottom: 2px solid var(--rule); padding: 2px 2px; outline: none;
+}
+.ts-search::placeholder { color: var(--dim); }
+.ts-search:focus { border-bottom-color: var(--signal); }
+.ts-body { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; }
+.ts-col { display: flex; flex-direction: column; gap: 2px; }
+.ts-tab {
+  position: relative; display: flex; align-items: center; gap: 4px; padding: 1px 4px 1px 2px; margin: 0; cursor: pointer;
+  background: transparent; border: 2px solid transparent; color: var(--dim);
+}
+.ts-tab .tier-icon { display: block; width: 48px; height: 36px; image-rendering: pixelated; }
+.ts-n { min-width: 3ch; text-align: left; font: inherit; font-size: 15px; line-height: 1; color: var(--dim); }
+.ts-tab:is(:hover, :focus-visible) { border-color: var(--rule-hi); outline: none; }
+.ts-tab[aria-selected='true'] { border-color: currentColor; background: rgba(255, 255, 255, 0.06); }
+.ts-tab[aria-selected='true'] .ts-n { color: currentColor; }
+.ts-tab.is-empty { opacity: 0.3; }
+.ts-tab.is-empty:is(:hover, :focus-visible) { opacity: 0.6; }
+.ts.is-searching .ts-tab:not(.is-empty) .ts-n { color: var(--ink); }
+.ts-pane { min-width: 0; max-height: 300px; overflow-y: auto; }
+.ts-head { color: var(--dim); margin-bottom: 4px; }
+.ts-list { gap: 2px 14px; }
+.ts-group + .ts-group { margin-top: 6px; }
+.ts-group-head { color: var(--dim); }
+.ts-empty { color: var(--dim); margin: 0; }
+.ts-empty[hidden] { display: none; }
+
+/* The tab's name, overlaid beside it in a box drawn like that tier's cursor pose (src/ui/tier-icons.ts POSES). */
+.ts-tip {
+  --ink-t: var(--ink);
+  position: absolute; z-index: 3; transform: translateY(-50%); pointer-events: none; white-space: nowrap;
+  padding: 1px 8px; font-size: 18px; line-height: 1.2;
+  background: #0c0b10; color: var(--ink-t); border: 2px solid var(--ink-t);
+}
+.ts-tip[hidden] { display: none; }
+.ts-tip::before, .ts-tip::after { content: ''; position: absolute; pointer-events: none; }
+/* Off-by-one: landed one cell off, its dashed ghost where it should have been. */
+.ts-tip[data-tier='off-by-one'] { --ink-t: var(--t-offbyone); border-color: #fff; color: #fff; }
+.ts-tip[data-tier='off-by-one']::before { inset: -2px; transform: translate(-5px, -4px); border: 2px dashed var(--t-offbyone); }
+/* Works on my machine: the hourglass, sand pooled at the bottom. */
+.ts-tip[data-tier='womm'] { --ink-t: var(--t-womm); border-width: 2px 2px 5px; }
+/* Null pointer: jammed into the corner, 0x0. */
+.ts-tip[data-tier='npe'] { --ink-t: var(--t-npe); border-width: 2px 0 0 2px; padding-right: 30px; }
+.ts-tip[data-tier='npe']::after { content: '0x0'; right: 4px; bottom: 0; font-size: 12px; color: var(--t-npe); }
+/* Memory leak: copies trailing behind that never got freed. */
+.ts-tip[data-tier='leak'] { --ink-t: var(--t-leak); box-shadow: -5px -4px 0 -1px rgba(95, 211, 224, 0.4), -10px -8px 0 -2px rgba(95, 211, 224, 0.18); }
+/* Race condition: twin boxes fighting over one spot. */
+.ts-tip[data-tier='race'] { --ink-t: var(--t-race); border-color: #fff; }
+.ts-tip[data-tier='race']::before { inset: -2px; transform: translate(-6px, -3px); border: 2px solid var(--t-race); z-index: -1; }
+/* Heisenbug: half there, every other pixel missing. */
+.ts-tip[data-tier='heisenbug'] { --ink-t: var(--t-heisenbug); border-style: dotted; }
+/* Bit Flip: inverted. */
+.ts-tip[data-tier='bitflip'] { --ink-t: var(--t-bitflip); background: var(--t-bitflip); color: #000; border-color: #000; outline: 2px solid var(--t-bitflip); }
 .bt-row:is(:focus-visible, [aria-expanded='true']) { background: rgba(255, 255, 255, 0.07); border-color: var(--rule); }
 .bt-row:is(:focus-visible, [aria-expanded='true']) .bt-q { visibility: hidden; }
 .bt-row:is(:focus-visible, [aria-expanded='true']) .bt-detail { visibility: visible; }

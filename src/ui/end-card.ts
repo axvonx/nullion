@@ -1,5 +1,5 @@
 import { VERSION } from '../version';
-import { reducedMotion } from '../looks';
+import { look, reducedMotion } from '../looks';
 import { text } from '../text';
 import { enforce } from '../core/enforce';
 import { formatCountdown, msUntilNextDay, puzzleNumber } from '../core/day';
@@ -11,7 +11,7 @@ import type { Game } from '../game/game';
 import { manualStore } from '../game/manual';
 import { buildShareText, deliverShare, glyphLine, siteUrl } from '../game/share';
 import type { StatsOutcome } from '../game/stats';
-import { answerSheet, questionQuery, type SheetGroup } from './answer-sheet';
+import { SHEET_COLUMN, answerSheet, openingTier, questionQuery, searchSheet, tierAnswers, tierCounts, type SheetGroup } from './answer-sheet';
 import { prefs } from '../prefs';
 import { searchUrl } from '../search';
 import { elementsOf, framesLabel, refLink, replay, setLineWithStackFrames, setSqText, sqSep } from './dom';
@@ -670,7 +670,8 @@ export class EndCard {
           p.replaceChildren(...sourcesLine(sources));
           from.push(p);
         }
-        panel.replaceChildren(head, ...from, ...this.sheetNodes(answerSheet(others, puzzle, qid), qid));
+        const body = look('answerSheet') === 'column' ? [this.tierColumnSheet(others, qid, r.tier)] : this.sheetNodes(answerSheet(others, puzzle, qid), qid);
+        panel.replaceChildren(head, ...from, ...body);
       }
       toggle.setAttribute('aria-expanded', String(open));
       panel.hidden = !open;
@@ -713,7 +714,172 @@ export class EndCard {
     });
   }
 
-  private sheetItem(e: CategoryEntry, qid: string): HTMLElement {
+  /**
+   * The tier-column sheet (look `answerSheet: column`): a search box on top, and below it a column of the tiers'
+   * cursor icons, shallow at the top and the rarest at the bottom, beside one tier's answers. Hovering or focusing a
+   * tab, or tapping it on a touch screen, overlays its name in a box drawn like that tier's cursor pose. A search
+   * spans every tier: hits are listed under their tiers' names, and the column counts them, dimming tiers with none.
+   */
+  private tierColumnSheet(entries: readonly CategoryEntry[], qid: string, own?: TierId): HTMLElement {
+    const box = document.createElement('div');
+    box.className = 'ts';
+    const search = document.createElement('input');
+    search.type = 'search';
+    search.className = 'ts-search';
+    search.placeholder = text('end-card.sheet.search');
+    search.setAttribute('aria-label', text('end-card.sheet.search'));
+    search.autocomplete = 'off';
+    search.spellcheck = false;
+    const body = document.createElement('div');
+    body.className = 'ts-body';
+    const col = document.createElement('div');
+    col.className = 'ts-col';
+    col.setAttribute('role', 'tablist');
+    col.setAttribute('aria-orientation', 'vertical');
+    col.setAttribute('aria-label', 'Tiers');
+    const pane = document.createElement('div');
+    pane.className = 'ts-pane';
+    pane.setAttribute('role', 'tabpanel');
+    const paneHead = document.createElement('div');
+    paneHead.className = 'ts-head';
+    const list = document.createElement('div');
+    list.className = 'ts-results';
+    const empty = document.createElement('p');
+    empty.className = 'ts-empty';
+    pane.append(paneHead, list, empty);
+    const tip = document.createElement('div');
+    tip.className = 'ts-tip';
+    tip.setAttribute('aria-hidden', 'true');
+    tip.hidden = true;
+    body.append(col, pane, tip);
+    box.append(search, body);
+
+    const counts = tierCounts(entries);
+    let current = openingTier(entries, own);
+    const tabs = new Map<TierId, HTMLButtonElement>();
+
+    let tipTimer = 0;
+    const showTip = (t: TierId, linger?: number) => {
+      const tab = tabs.get(t)!;
+      window.clearTimeout(tipTimer);
+      tip.textContent = TIERS[t].name;
+      tip.dataset.tier = t;
+      tip.style.top = `${tab.offsetTop + tab.offsetHeight / 2}px`;
+      tip.style.left = `${tab.offsetLeft + tab.offsetWidth + 8}px`;
+      tip.hidden = false;
+      if (linger) tipTimer = window.setTimeout(() => (tip.hidden = true), linger);
+    };
+    const hideTip = () => {
+      window.clearTimeout(tipTimer);
+      tip.hidden = true;
+    };
+
+    const render = () => {
+      const q = search.value.trim();
+      const hits = q ? searchSheet(entries, q) : undefined;
+      const hitCounts = hits ? tierCounts(hits.map((h) => h.entry)) : undefined;
+      box.classList.toggle('is-searching', !!hits);
+      for (const [t, tab] of tabs) {
+        const n = (hitCounts ?? counts).get(t)!;
+        tab.setAttribute('aria-selected', String(!hits && t === current));
+        tab.tabIndex = t === current ? 0 : -1;
+        tab.classList.toggle('is-empty', n === 0);
+        tab.querySelector('.ts-n')!.textContent = String(n);
+        tab.setAttribute('aria-label', `${TIERS[t].name}: ${n} ${hits ? 'matching answer' : 'answer'}${n === 1 ? '' : 's'}`);
+      }
+      if (hits) {
+        paneHead.replaceChildren(`${hits.length} match${hits.length === 1 ? '' : 'es'}`);
+        // Hits under their tiers' names, deepest first (searchSheet's order), like the column beside them.
+        const groups: HTMLElement[] = [];
+        for (const t of [...SHEET_COLUMN].reverse()) {
+          const mine = hits.filter((h) => h.entry.tier === t);
+          if (!mine.length) continue;
+          const sec = document.createElement('section');
+          sec.className = 'ts-group';
+          const h = document.createElement('div');
+          h.className = 'ts-group-head';
+          const name = document.createElement('span');
+          name.dataset.tier = t;
+          name.textContent = TIERS[t].name;
+          h.append(name, sqSep(), String(mine.length));
+          const ul = document.createElement('ul');
+          ul.className = 'sheet-list ts-list';
+          ul.append(...mine.map((x) => this.sheetItem(x.entry, qid, x.via)));
+          sec.append(h, ul);
+          groups.push(sec);
+        }
+        list.replaceChildren(...groups);
+        empty.textContent = text('end-card.sheet.no-match', { query: q });
+        empty.hidden = hits.length > 0;
+        return;
+      }
+      if (!current) {
+        paneHead.replaceChildren();
+        list.replaceChildren();
+        empty.textContent = text('end-card.sheet.empty-tier');
+        empty.hidden = false;
+        return;
+      }
+      const name = document.createElement('span');
+      name.dataset.tier = current;
+      name.textContent = TIERS[current].name;
+      paneHead.replaceChildren(name, sqSep(), String(counts.get(current)));
+      const answers = tierAnswers(entries, current);
+      const ul = document.createElement('ul');
+      ul.className = 'sheet-list ts-list';
+      ul.append(...answers.map((e) => this.sheetItem(e, qid)));
+      list.replaceChildren(ul);
+      empty.textContent = text('end-card.sheet.empty-tier');
+      empty.hidden = answers.length > 0;
+    };
+
+    const pick = (t: TierId) => {
+      current = t;
+      // A tab is a way out of a search: picking one shows that tier whole.
+      search.value = '';
+      render();
+    };
+
+    for (const t of SHEET_COLUMN) {
+      const tab = document.createElement('button');
+      tab.type = 'button';
+      tab.className = 'ts-tab';
+      tab.dataset.tier = t;
+      tab.setAttribute('role', 'tab');
+      const n = document.createElement('span');
+      n.className = 'ts-n';
+      tab.append(tierIcon(t, 2), n);
+      tab.addEventListener('pointerenter', (e) => e.pointerType === 'mouse' && showTip(t));
+      tab.addEventListener('pointerleave', (e) => e.pointerType === 'mouse' && hideTip());
+      tab.addEventListener('focus', () => tab.matches(':focus-visible') && showTip(t));
+      tab.addEventListener('blur', hideTip);
+      // Touch has no hover: a tap names the tier for a moment as it opens it.
+      tab.addEventListener('pointerup', (e) => e.pointerType !== 'mouse' && showTip(t, 1400));
+      tab.addEventListener('click', () => pick(t));
+      tab.addEventListener('keydown', (e) => {
+        const step = e.key === 'ArrowDown' ? 1 : e.key === 'ArrowUp' ? -1 : 0;
+        if (!step) return;
+        e.preventDefault();
+        const next = SHEET_COLUMN[(SHEET_COLUMN.indexOf(t) + step + SHEET_COLUMN.length) % SHEET_COLUMN.length]!;
+        pick(next);
+        tabs.get(next)!.focus();
+      });
+      tabs.set(t, tab);
+      col.append(tab);
+    }
+    search.addEventListener('input', render);
+    search.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && search.value) {
+        e.stopPropagation();
+        search.value = '';
+        render();
+      }
+    });
+    render();
+    return box;
+  }
+
+  private sheetItem(e: CategoryEntry, qid: string, via?: string): HTMLElement {
     const li = document.createElement('li');
     // Each answer is a web search for its bank/search query ("spinlock" -> "spinlock busy waiting ..."), in a new tab.
     const a = document.createElement('a');
@@ -725,6 +891,13 @@ export class EndCard {
     a.textContent = e.name;
     a.title = `${e.note ? `${e.note}\n` : ''}Search: ${query}`;
     li.append(a);
+    if (via) {
+      // Found by an alias or other spelling: say which, so the hit makes sense.
+      const v = document.createElement('span');
+      v.className = 'sheet-note';
+      v.textContent = ` (${via})`;
+      li.append(v);
+    }
     if (e.note && (e.tier === 'bitflip' || e.tier === 'womm')) {
       const note = document.createElement('span');
       note.className = 'sheet-note';
