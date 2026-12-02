@@ -50,6 +50,14 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
 ## Build, scoring and sources (2026-11-28)
 
 - **One entry point: `npm run bank:build -- all|fetch|derive|score|check|new|drafts|status`** (`scripts/bank/build.py`). `fetch` pulls corpora and references into `~/nullion-corpora` and backs up to the Development SSD (restic); `derive` runs the source-first builders (`scripts/sources/<id>.py`) and the membership merge; `score` runs `scripts/bank/score.py`; `check` is the bank index plus the test suite; `new "<prompt>" --domain <d>` drafts a scope spec and runs a fresh category end to end; `drafts [--jobs J] [--limit N] [<id>...]` builds every empty or stopped draft in `design/triage/ranked.md` order (cut and merge verdicts skipped). `status` prints one row per category.
+- **Inspecting drafts (2026-12-02):** `bank/drafts/<domain>/<id>.md` links every `status: draft` category, so the owner can
+  open them all from one folder (`scripts/bank/draft-links.py`, rebuilt by `build.py`'s check step; untracked).
+  The links sit two levels deep so the `bank/*/*.md` loaders never read them twice. Edit the real file: a real file
+  saved under `bank/drafts/` makes the next rebuild fail. The owner's Bit Flip and Works on my machine decisions
+  for drafts go on a root-level `REVIEW-picks.md` sheet, not in these files.
+- **Model for a build:** `build.py`'s defaults are Haiku. When usage allows, every role can run on Sonnet:
+  `NULLION_A_MODEL=claude-sonnet-5-5 NULLION_HAIKU_MODEL=claude-sonnet-5-5 NULLION_PLAN_MODEL=claude-sonnet-5-5
+  NULLION_MEMORY_MODEL=sonnet python3 -I scripts/bank/build.py drafts <id>...` (round 3, 2026-12-02).
 - **Mine before brainstorming (2026-12-02, `scripts/bank/discover.py`):** candidate categories come from structured
   data, not from free association: Wikipedia categories under each ACM CCS concept, scored on size, head, named
   share and novelty against the live bank, with a per-area shortlist so breadth is built in. Agents judge and write

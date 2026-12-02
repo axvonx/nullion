@@ -113,6 +113,7 @@ def do_score(ids: list[str]) -> None:
 
 def do_check() -> None:
     step("bank index", ["npm", "run", "-s", "bank:index"])
+    step("draft links", [*PY, "scripts/bank/draft-links.py"])
     step("tests", ["npm", "test", "--silent"])
 
 

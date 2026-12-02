@@ -43,6 +43,17 @@ def live_banks() -> dict[str, pathlib.Path]:
     return out
 
 
+def retired_banks() -> dict[str, pathlib.Path]:
+    """Retired categories: never played, but a proposal of the same id is re-proposing something the owner retired
+    (2026-12-02: map-projection, retired 2026-11-30, came back in round 3 because live_banks() skips it)."""
+    out = {}
+    for p in sorted((REPO / "bank").glob("*/*.md")):
+        head = p.read_text().split("\n", 3)
+        if len(head) > 1 and head[0].startswith("# ") and "domain:" in head[1] and "status: retired" in head[1]:
+            out[p.stem] = p
+    return out
+
+
 def entries(path: pathlib.Path) -> list[list[str]]:
     """Each tiered entry as [name, *aliases], lowercased."""
     b = pipeline.parse_bank(path)
@@ -110,8 +121,15 @@ def sheet_items(text: str) -> list[dict]:
 
 def check_sheet(path: pathlib.Path) -> int:
     idx = answer_index()
+    retired, live = retired_banks(), live_banks()
     bad = 0
     for it in sheet_items(path.read_text()):
+        if it["id"] in retired or it["id"] in live:
+            what = "RETIRED by the owner" if it["id"] in retired else "ALREADY LIVE"
+            print(f"#{it['n']:<3} {it['id']}: {what}: bank/{(retired.get(it['id']) or live[it['id']]).relative_to(REPO / 'bank')}"
+                  + (" (TICKED)" if it["ticked"] else ""))
+            bad += it["ticked"]
+            continue
         if not it["examples"]:
             continue
         v, pairs = verdict(len(it["examples"]), shared(it["examples"], idx))
@@ -124,7 +142,7 @@ def check_sheet(path: pathlib.Path) -> int:
         desc = "; ".join(f"{c} {len(a)}/{len(it['examples'])}: {', '.join(a[:6])}" for c, a in pairs[:3])
         print(f"#{it['n']:<3} {it['id'] or it['prompt']}: {mark}: {desc}")
     if bad:
-        print(f"\n{bad} ticked item(s) are near-duplicates of an existing category: drop, re-scope or untick them "
+        print(f"\n{bad} ticked item(s) are near-duplicates of, or the same id as, an existing or retired category: drop, re-scope or untick them "
               f"(threshold: {NEAR_MIN}+ examples and {NEAR_SHARE:.0%}+ in one category).", file=sys.stderr)
     return 1 if bad else 0
 

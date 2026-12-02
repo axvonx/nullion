@@ -5,6 +5,7 @@ state point the module's path globals at a temporary directory. Run: python3 -I 
 (npm test runs it through src/pipeline-scripts.test.ts).
 """
 import importlib.util
+import io
 import json
 import urllib.parse
 import contextlib
@@ -753,6 +754,16 @@ class CrossCategoryOverlap(unittest.TestCase):
         self.assertIn(["KRACK"], items[0]["examples"])  # parenthetical dropped, arrows split
         self.assertIn(["Ripple20"], items[0]["examples"])
 
+    def test_sheet_flags_a_retired_id(self):
+        """map-projection (retired 2026-11-30) was re-proposed and ticked in round 3: live_banks() skips retired."""
+        with tempfile.TemporaryDirectory() as d:
+            sheet = pathlib.Path(d) / "s.md"
+            sheet.write_text("- [x] **1. Name a map projection** · `map-projection` · x · entry 1 · ~90\n  - head: Zork1, Zork2\n")
+            with contextlib.redirect_stdout(io.StringIO()) as out, contextlib.redirect_stderr(io.StringIO()):
+                rc = self.OV.check_sheet(sheet)
+        self.assertEqual(rc, 1)
+        self.assertIn("RETIRED", out.getvalue())
+
     def test_near_duplicate_needs_share_and_count(self):
         v, pairs = self.OV.verdict(7, self.OV.shared([[n] for n in ["Heartbleed", "Shellshock", "Log4Shell", "Dirty COW",
                                                                     "KRACK", "Zerologon", "Ripple20"]], self.idx))
@@ -807,6 +818,28 @@ class Discover(unittest.TestCase):
             p.write_text(xml)
             nodes = self.D.ccs_nodes(p)
         self.assertEqual(nodes["5"]["path"], ["L3", "L4", "L5"])
+
+
+class DraftLinks(unittest.TestCase):
+    """2026-12-02: bank/drafts/<domain>/<id>.md links every draft for the owner. It must stay invisible to the
+    loaders (they glob bank/*/*.md) and must refuse a real file saved there (the game would never see the edit)."""
+
+    def test_links_are_two_levels_deep_and_real_files_refused(self):
+        DL = load("draft_links", "scripts/bank/draft-links.py")
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            (root / "bank" / "os-systems").mkdir(parents=True)
+            (root / "bank" / "os-systems" / "x.md").write_text("# Name an x\nid: x · domain: os-systems · status: draft\n> X.\n")
+            (root / "bank" / "os-systems" / "y.md").write_text("# Name a y\nid: y · domain: os-systems · status: approved\n> Y.\n")
+            with mock.patch.object(DL, "REPO", root), mock.patch.object(DL, "DRAFTS", root / "bank" / "drafts"):
+                self.assertEqual(DL.rebuild(), 1)
+                self.assertEqual(sorted(str(p.relative_to(root / "bank")) for p in (root / "bank").glob("*/*.md")),
+                                 ["os-systems/x.md", "os-systems/y.md"])  # the loaders' glob never sees the link
+                self.assertTrue((root / "bank" / "drafts" / "os-systems" / "x.md").is_symlink())
+                self.assertEqual(DL.rebuild(), 1)  # idempotent
+                (root / "bank" / "drafts" / "os-systems" / "z.md").write_text("an edit saved in the wrong place")
+                with self.assertRaises(SystemExit):
+                    DL.rebuild()
 
 
 if __name__ == "__main__":
