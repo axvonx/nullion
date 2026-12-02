@@ -22,7 +22,9 @@ decisions are applied). This format is a work in progress; change it when a roun
 - **Don't keep sheets in `/tmp`.** A reboot wipes it, and the owner's notes with it. Earlier sheets were
   symlinks into `/tmp/nullion-review/`; new ones are real files.
 
-## Category proposals: the phases
+## Category brainstorms: the phases
+
+A brainstorm is the first stage of a category's lifecycle (`docs/answer-bank.md`); the ticked items then get generated.
 
 1. **Brief.** The drafting agents get the live prompts and `> Accepts` lines, the owner's past rejections (the sheet's
    "Rejected before" footer) and the ranking weights below.

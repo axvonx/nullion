@@ -2,6 +2,21 @@
 
 Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature reference lives here).
 
+## A category's lifecycle (terms, owner 2026-12-02)
+
+Use these words for the stages, in docs, sheets and messages:
+
+| stage | what it is | where it lives |
+|---|---|---|
+| **brainstorm** | proposing prompts: a review sheet with examples, reasons and an overlap check; nothing is harvested | `REVIEW-categories.md` (format and phases: `docs/review-sheets.md`) |
+| **generate** | the pipeline building a ticked prompt: scope spec, plan, harvest, filter, tiers, gates | `bank:build new` / `drafts`, `scripts/bank/pipeline.py`; the file already says `status: draft` while this runs |
+| **draft** | generated, the answers settled; only the owner's Bit Flip and Works on my machine picks and the go-ahead are left | `status: draft` with a complete pipeline report (`bank:build status`) |
+| **published** | greenlit by the owner, playable | `status: approved` (the file grammar's word; same thing) |
+| **retired** | taken out of play (cut, merged, or never generated) | `status: retired` |
+
+`approved` stays as the file value: renaming it would touch every bank file, the grammar, the tests and every script that
+filters on it, for no player-visible change.
+
 ## Answer bank
 
 - **Source of truth: `bank/<domain>/<id>.md`**, one human-edited Markdown file per category. The strict grammar and its error messages live in `src/data/bank-format.ts`:
