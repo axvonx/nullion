@@ -465,7 +465,7 @@ body {
 .bt-sheet:has(> .ts) { max-height: none; overflow: visible; }
 .ts-search {
   display: block; width: 100%; box-sizing: border-box; margin: 0 0 6px;
-  background: transparent; color: var(--ink); font: inherit; font-size: 18px;
+  background: transparent; color: var(--ink); font-family: var(--body); font-size: 17px;
   border: 0; border-bottom: 2px solid var(--rule); padding: 2px 2px; outline: none;
 }
 .ts-search::placeholder { color: var(--dim); }
@@ -474,17 +474,19 @@ body {
 .ts-col { display: flex; flex-direction: column; gap: 2px; }
 .ts-tab {
   position: relative; display: flex; align-items: center; gap: 4px; padding: 1px 4px 1px 2px; margin: 0; cursor: pointer;
-  background: transparent; border: 2px solid transparent; color: var(--dim);
+  background: transparent; border: 2px solid transparent; color: var(--dim); font-family: var(--body);
 }
-.ts-tab .tier-icon { display: block; width: 48px; height: 36px; image-rendering: pixelated; }
-.ts-n { min-width: 3ch; text-align: left; font: inherit; font-size: 15px; line-height: 1; color: var(--dim); }
+.ts-tab .tier-icon { display: block; width: 36px; height: 27px; image-rendering: pixelated; }
+.ts-n { min-width: 3ch; text-align: left; font-family: var(--body); font-size: 17px; line-height: 1; color: var(--dim); }
 .ts-tab:is(:hover, :focus-visible) { border-color: var(--rule-hi); outline: none; }
 .ts-tab[aria-selected='true'] { border-color: currentColor; background: rgba(255, 255, 255, 0.06); }
 .ts-tab[aria-selected='true'] .ts-n { color: currentColor; }
 .ts-tab.is-empty { opacity: 0.3; }
 .ts-tab.is-empty:is(:hover, :focus-visible) { opacity: 0.6; }
 .ts.is-searching .ts-tab:not(.is-empty) .ts-n { color: var(--ink); }
-.ts-pane { min-width: 0; max-height: 300px; overflow-y: auto; }
+.ts-pane { min-width: 0; max-height: 240px; overflow-y: auto; }
+.sheet-a.is-own { text-decoration: underline; text-underline-offset: 3px; color: var(--ink); }
+.sheet-you { color: var(--dim); }
 .ts-head { color: var(--dim); margin-bottom: 4px; }
 .ts-list { gap: 2px 14px; }
 .ts-group + .ts-group { margin-top: 6px; }
@@ -496,7 +498,7 @@ body {
 .ts-tip {
   --ink-t: var(--ink);
   position: absolute; z-index: 3; transform: translateY(-50%); pointer-events: none; white-space: nowrap;
-  padding: 1px 8px; font-size: 18px; line-height: 1.2;
+  padding: 1px 8px; font-family: var(--body); font-size: 17px; line-height: 1.2;
   background: #0c0b10; color: var(--ink-t); border: 2px solid var(--ink-t);
 }
 .ts-tip[hidden] { display: none; }

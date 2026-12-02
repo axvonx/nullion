@@ -324,8 +324,11 @@ describe('answer sheet: tier column', () => {
     expect(tabs.find((b) => b.getAttribute('aria-selected') === 'true')!.dataset.tier).toBe(own.tier);
     const others = entries.filter((e) => e.name !== own.name);
     const shown = () => [...document.querySelectorAll('.ts-list .sheet-a')].map((a) => a.textContent);
-    expect(shown()).not.toContain(own.name);
-    expect(shown().length).toBe(others.filter((e) => e.tier === own.tier).length);
+    // The player's own answer is listed in its tier, underlined and marked "you".
+    expect(shown().length).toBe(entries.filter((e) => e.tier === own.tier).length);
+    const mine = [...document.querySelectorAll<HTMLElement>('.ts-list .sheet-a.is-own')];
+    expect(mine.map((a) => a.textContent)).toEqual([own.name]);
+    expect(mine[0]!.parentElement!.querySelector('.sheet-you')!.textContent).toBe('you');
 
     const deep = others.reduce((a, b) => (TIER_IDS.indexOf(b.tier) > TIER_IDS.indexOf(a.tier) ? b : a));
     tabs.find((b) => b.dataset.tier === deep.tier)!.click();
@@ -335,6 +338,11 @@ describe('answer sheet: tier column', () => {
     search.value = deep.name;
     search.dispatchEvent(new Event('input'));
     expect(shown()).toContain(deep.name);
+    search.value = own.name;
+    search.dispatchEvent(new Event('input'));
+    expect(document.querySelector('.ts-list .sheet-a.is-own')!.textContent).toBe(own.name);
+    search.value = deep.name;
+    search.dispatchEvent(new Event('input'));
     expect(document.querySelector('.ts')!.classList.contains('is-searching')).toBe(true);
     expect(tabs.every((b) => b.getAttribute('aria-selected') === 'false')).toBe(true);
 

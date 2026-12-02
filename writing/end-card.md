@@ -138,12 +138,20 @@ status: draft
 Nothing matches “{query}”.
 
 ## end-card.sheet.empty-tier
-where: the answer sheet, in place of the list, for a tier with no other answers
-when: the player picks a tier tab that has no answers besides their own
+where: the answer sheet, in place of the list, for a tier with no answers
+when: the player picks a tier tab with no answers (the tab is dimmed, count 0)
 max: 40
 status: draft
 
-No other answers here.
+No answers here.
+
+## end-card.sheet.you
+where: after the player's own answer in the answer sheet, after a square separator
+when: the player opens a row's dropdown at the end of the day
+max: 8
+status: draft
+
+you
 
 ## end-card.endless.enter
 where: the button under Share result on the daily end card

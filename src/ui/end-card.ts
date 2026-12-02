@@ -1,4 +1,4 @@
-import { VERSION } from '../version';
+import { BANK_LABEL, VERSION } from '../version';
 import { look, reducedMotion } from '../looks';
 import { text } from '../text';
 import { enforce } from '../core/enforce';
@@ -72,7 +72,7 @@ export const END_CARD_HTML = `
           <div class="result-manual"><button type="button" class="ui-key ui-key--secondary fm-end-btn" data-el="manualEndBtn"><span class="fm-end-text"><strong data-el="manualEndTitle">Field Manual</strong><span class="fm-end-sub" data-el="manualEndSub"></span></span><span class="fm-end-badge" data-el="manualEndBadge" hidden></span></button></div>
           <div class="result-links" data-el="resultLinks"></div>
           <button type="button" class="ui-key ui-key--quiet eod-hide" data-el="eodHide" aria-label="Hide this card to look at the world behind it">hide ▾</button>
-          <div class="build-tag" data-el="buildTag"><span class="build-wm" data-wm="nullion">nullion</span> v${VERSION}</div>
+          <div class="build-tag" data-el="buildTag"><span class="build-wm" data-wm="nullion">nullion</span> v${VERSION} · ${BANK_LABEL}</div>
           </div>
           <button type="button" class="ui-key ui-key--primary eod-show" data-el="eodShow" hidden aria-label="Show the end-of-day card again">show ▴</button>
         </div>`;
@@ -670,7 +670,11 @@ export class EndCard {
           p.replaceChildren(...sourcesLine(sources));
           from.push(p);
         }
-        const body = look('answerSheet') === 'column' ? [this.tierColumnSheet(others, qid, r.tier)] : this.sheetNodes(answerSheet(others, puzzle, qid), qid);
+        // The column look lists the player's own answer too, marked; the grouped look shows only the others.
+        const body =
+          look('answerSheet') === 'column'
+            ? [this.tierColumnSheet(set.entries(qid), qid, r.tier && r.name ? { tier: r.tier, name: r.name } : undefined)]
+            : this.sheetNodes(answerSheet(others, puzzle, qid), qid);
         panel.replaceChildren(head, ...from, ...body);
       }
       toggle.setAttribute('aria-expanded', String(open));
@@ -716,11 +720,12 @@ export class EndCard {
 
   /**
    * The tier-column sheet (look `answerSheet: column`): a search box on top, and below it a column of the tiers'
-   * cursor icons, shallow at the top and the rarest at the bottom, beside one tier's answers. Hovering or focusing a
+   * cursor icons, shallow at the top and the rarest at the bottom, beside one tier's answers (the player's own
+   * marked "▪ you"). Hovering or focusing a
    * tab, or tapping it on a touch screen, overlays its name in a box drawn like that tier's cursor pose. A search
    * spans every tier: hits are listed under their tiers' names, and the column counts them, dimming tiers with none.
    */
-  private tierColumnSheet(entries: readonly CategoryEntry[], qid: string, own?: TierId): HTMLElement {
+  private tierColumnSheet(entries: readonly CategoryEntry[], qid: string, own?: { tier: TierId; name: string }): HTMLElement {
     const box = document.createElement('div');
     box.className = 'ts';
     const search = document.createElement('input');
@@ -755,7 +760,7 @@ export class EndCard {
     box.append(search, body);
 
     const counts = tierCounts(entries);
-    let current = openingTier(entries, own);
+    let current = openingTier(entries, own?.tier);
     const tabs = new Map<TierId, HTMLButtonElement>();
 
     let tipTimer = 0;
@@ -799,12 +804,13 @@ export class EndCard {
           const h = document.createElement('div');
           h.className = 'ts-group-head';
           const name = document.createElement('span');
+          name.className = 'bt-tier';
           name.dataset.tier = t;
           name.textContent = TIERS[t].name;
           h.append(name, sqSep(), String(mine.length));
           const ul = document.createElement('ul');
           ul.className = 'sheet-list ts-list';
-          ul.append(...mine.map((x) => this.sheetItem(x.entry, qid, x.via)));
+          ul.append(...mine.map((x) => this.sheetItem(x.entry, qid, x.via, x.entry.name === own?.name)));
           sec.append(h, ul);
           groups.push(sec);
         }
@@ -821,13 +827,14 @@ export class EndCard {
         return;
       }
       const name = document.createElement('span');
+      name.className = 'bt-tier';
       name.dataset.tier = current;
       name.textContent = TIERS[current].name;
       paneHead.replaceChildren(name, sqSep(), String(counts.get(current)));
       const answers = tierAnswers(entries, current);
       const ul = document.createElement('ul');
       ul.className = 'sheet-list ts-list';
-      ul.append(...answers.map((e) => this.sheetItem(e, qid)));
+      ul.append(...answers.map((e) => this.sheetItem(e, qid, undefined, e.name === own?.name)));
       list.replaceChildren(ul);
       empty.textContent = text('end-card.sheet.empty-tier');
       empty.hidden = answers.length > 0;
@@ -848,7 +855,7 @@ export class EndCard {
       tab.setAttribute('role', 'tab');
       const n = document.createElement('span');
       n.className = 'ts-n';
-      tab.append(tierIcon(t, 2), n);
+      tab.append(tierIcon(t), n);
       tab.addEventListener('pointerenter', (e) => e.pointerType === 'mouse' && showTip(t));
       tab.addEventListener('pointerleave', (e) => e.pointerType === 'mouse' && hideTip());
       tab.addEventListener('focus', () => tab.matches(':focus-visible') && showTip(t));
@@ -879,7 +886,7 @@ export class EndCard {
     return box;
   }
 
-  private sheetItem(e: CategoryEntry, qid: string, via?: string): HTMLElement {
+  private sheetItem(e: CategoryEntry, qid: string, via?: string, mine = false): HTMLElement {
     const li = document.createElement('li');
     // Each answer is a web search for its bank/search query ("spinlock" -> "spinlock busy waiting ..."), in a new tab.
     const a = document.createElement('a');
@@ -891,6 +898,14 @@ export class EndCard {
     a.textContent = e.name;
     a.title = `${e.note ? `${e.note}\n` : ''}Search: ${query}`;
     li.append(a);
+    if (mine) {
+      // The player's own answer: underlined, then ▪ you.
+      a.classList.add('is-own');
+      const you = document.createElement('span');
+      you.className = 'sheet-you';
+      you.append(sqSep(), text('end-card.sheet.you'));
+      li.append(you);
+    }
     if (via) {
       // Found by an alias or other spelling: say which, so the hit makes sense.
       const v = document.createElement('span');
