@@ -7,10 +7,11 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.5.2-alpha — 2026-12-02
+
 - Reveal lines rewritten: more lines per tier, Works on my machine joked about as the predictable clever pick, no
   claims about how many players chose an answer; the walkthrough uses the same lines as play.
 - Daily notices a deep run: three Memory leak or deeper answers in a row now get the deep-run lines.
-
 - **Smooth scrolling:** dives no longer stutter; the world slides by fractions of a pixel while moving and still comes to rest on a whole pixel.
 
 ## 0.5.1-alpha — 2026-12-02
