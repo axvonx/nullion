@@ -87,3 +87,54 @@ vars: {secs}
 status: draft
 
 Prompt in {secs}s
+
+## console.placeholder
+where: the entry box's placeholder while answering
+when: a round is open (or between rounds), on a screen wider than 520px
+max: 34
+status: draft
+
+type an answer, press Enter
+
+## console.placeholder.narrow
+where: the entry box's placeholder while answering, on a phone
+when: a round is open (or between rounds), on a screen 520px wide or less
+max: 20
+status: draft
+
+type an answer…
+
+## console.ok
+where: the entry box's submit button
+when: a round is open
+max: 4
+status: draft
+
+OK
+
+## console.next
+where: the button that replaces the entry box during the reveal (a ▾ follows it)
+when: the reveal is up
+max: 20
+status: draft
+
+Unwind further
+
+## console.bios-footer
+where: the BIOS-style footer under the console, one item per line: the key, a space, then what it does
+when: the console looks like a BIOS screen
+status: draft
+
+- F10 Save
+- Enter Select
+- ESC Exit
+
+## console.scroll-hint
+where: the hint in scroll-only mode, one item per line, separated by squares
+when: the player is scrolling the stack outside a game
+status: draft
+
+- scroll
+- drag
+- ↑ ↓
+- PgUp PgDn

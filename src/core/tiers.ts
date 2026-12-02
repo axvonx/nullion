@@ -17,17 +17,16 @@ export interface Tier {
   /** One glyph per tier for the share text. */
   glyph: string;
   /** Short line shown when you land it. */
-  blurb: string;
 }
 
 const TIER_LIST: readonly Tier[] = [
-  { id: 'off-by-one', wiki: 'https://en.wikipedia.org/wiki/Off-by-one_error', name: 'Off-by-one', frames: 1, glyph: '⬜', blurb: 'Everyone hits this one.' },
-  { id: 'womm', wiki: null, name: 'Works on my machine', frames: 1, glyph: '⌛', blurb: 'The "obscure" pick everyone reaches for.' },
-  { id: 'npe', wiki: 'https://en.wikipedia.org/wiki/Null_pointer', name: 'Null pointer exception', frames: 2, glyph: '🕳️', blurb: 'Common, but it still bites.' },
-  { id: 'leak', wiki: 'https://en.wikipedia.org/wiki/Memory_leak', name: 'Memory leak', frames: 3, glyph: '💧', blurb: 'Slips past most people.' },
-  { id: 'race', wiki: 'https://en.wikipedia.org/wiki/Race_condition', name: 'Race condition', frames: 5, glyph: '🏁', blurb: 'Only shows up sometimes.' },
-  { id: 'heisenbug', wiki: 'https://en.wikipedia.org/wiki/Heisenbug', name: 'Heisenbug', frames: 8, glyph: '👻', blurb: 'Vanishes when most people look.' },
-  { id: 'bitflip', wiki: 'https://en.wikipedia.org/wiki/Soft_error', name: 'Bit Flip', frames: 13, glyph: '⚡', blurb: 'The one-in-a-billion answer.' },
+  { id: 'off-by-one', wiki: 'https://en.wikipedia.org/wiki/Off-by-one_error', name: 'Off-by-one', frames: 1, glyph: '⬜' },
+  { id: 'womm', wiki: null, name: 'Works on my machine', frames: 1, glyph: '⌛' },
+  { id: 'npe', wiki: 'https://en.wikipedia.org/wiki/Null_pointer', name: 'Null pointer exception', frames: 2, glyph: '🕳️' },
+  { id: 'leak', wiki: 'https://en.wikipedia.org/wiki/Memory_leak', name: 'Memory leak', frames: 3, glyph: '💧' },
+  { id: 'race', wiki: 'https://en.wikipedia.org/wiki/Race_condition', name: 'Race condition', frames: 5, glyph: '🏁' },
+  { id: 'heisenbug', wiki: 'https://en.wikipedia.org/wiki/Heisenbug', name: 'Heisenbug', frames: 8, glyph: '👻' },
+  { id: 'bitflip', wiki: 'https://en.wikipedia.org/wiki/Soft_error', name: 'Bit Flip', frames: 13, glyph: '⚡' },
 ];
 
 export const TIERS: Readonly<Record<TierId, Tier>> = Object.fromEntries(TIER_LIST.map((t) => [t.id, t])) as Record<

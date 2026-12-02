@@ -1,3 +1,4 @@
+import { TIER_BLURBS } from './tier-blurbs';
 import { jiggleClock, jiggleReach, jiggleSlow } from '../render/reaction-fx';
 import { VERSION_LABEL } from '../version';
 import { ALL_LAYER_IDS, PROMPTS_PER_DAY, TRUE_ENDLESS_LAYERS, type LayerId } from '../core/layers';
@@ -11,7 +12,7 @@ import type { Scene } from '../render/scene';
 import { FORMS, type FormId } from './forms';
 import { LAYER_ART } from '../layers';
 import { tierIcon } from './tier-icons';
-import { text } from '../text';
+import { text, variants } from '../text';
 import { $, elementsOf, framesLabel, refLink, replay, setSqText, setText, sqSep } from './dom';
 import { END_CARD_HTML, EndCard, rowsOf, type RecordRow , type EndlessHook } from './end-card';
 import { REVEAL_HTML, REVEAL_MS, Reveal } from './reveal';
@@ -44,8 +45,25 @@ import { ENDLESS_SINGULARITY_DEPTH, prepareSingularityScore, SingularityFinale, 
 export const LOW_TIME = 0.25;
 /** The reading phase types the call in at this many ms per character. */
 const TYPE_MS = 28;
+const SQ_SEP_HTML = '<span class="sq-sep" aria-hidden="true"></span>';
+
+function escapeHtml(s: string): string {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+/** The console's BIOS footer: each line of `console.bios-footer` is a key, a space, then what it does. */
+function biosFooterHtml(): string {
+  return variants('console.bios-footer')
+    .map((line) => {
+      const sp = line.indexOf(' ');
+      enforce(sp > 0, `console.bios-footer: "${line}" is not "<key> <action>"`);
+      return `<b>${escapeHtml(line.slice(0, sp))}</b> ${escapeHtml(line.slice(sp + 1))}`;
+    })
+    .join(SQ_SEP_HTML);
+}
+
 function answerPlaceholder(): string {
-  return typeof window !== 'undefined' && window.innerWidth <= 520 ? 'type an answer…' : 'type an answer, press Enter';
+  return typeof window !== 'undefined' && window.innerWidth <= 520 ? text('console.placeholder.narrow') : text('console.placeholder');
 }
 
 /** What each layer is (`LAYER_ART[id].blurb`), for the stack's tooltips. */
@@ -175,7 +193,7 @@ export class Hud {
         <div class="title-foot">
           <p class="title-tag" data-el="titleTag"></p>
           <button type="button" class="ui-key ui-key--primary title-start" data-el="titleStart"><span data-el="titleStartText"></span><span class="title-arrow" aria-hidden="true">▾</span></button>
-          <button type="button" class="ui-key ui-key--secondary title-how-btn" data-el="titleHowBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">How to play</button>
+          <button type="button" class="ui-key ui-key--secondary title-how-btn" data-el="titleHowBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">${escapeHtml(text('title.how.button'))}</button>
           <div class="build-tag title-build" aria-label="Version">${VERSION_LABEL}</div>
         </div>
       </section>
@@ -186,17 +204,17 @@ export class Hud {
         <div class="prompt-info" id="prompt-info" data-el="promptInfo" data-open="false"><div class="pi-inner"><p class="pi-hint" data-el="piHint" hidden></p><p class="pi-sources" data-el="piSources" hidden></p></div></div>
         <form class="prompt-line" data-el="form" autocomplete="off">
           <label for="guess" class="caret" data-el="caret">&gt;</label>
-          <input id="guess" name="guess" aria-label="Your answer" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" enterkeyhint="send" placeholder="type an answer, press Enter" />
+          <input id="guess" name="guess" aria-label="Your answer" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" enterkeyhint="send" placeholder="${escapeHtml(text('console.placeholder'))}" />
           <span class="wd-secs" data-el="secs" aria-hidden="true"></span>
           <span class="bracket" aria-hidden="true">]</span>
-          <button type="submit" class="ok-btn">OK</button>
+          <button type="submit" class="ok-btn">${escapeHtml(text('console.ok'))}</button>
           <button type="button" class="ui-key ui-key--primary rv-show" data-el="rvShow" hidden aria-label="Show the reveal again">show ▴</button>
-          <button type="button" class="ui-key ui-key--primary rv-next" data-el="rvNext">Unwind further ▾</button>
+          <button type="button" class="ui-key ui-key--primary rv-next" data-el="rvNext">${escapeHtml(text('console.next'))} ▾</button>
         </form>
-        <div class="bios-footer" aria-hidden="true"><b>F10</b> Save<span class="sq-sep" aria-hidden="true"></span><b>Enter</b> Select<span class="sq-sep" aria-hidden="true"></span><b>ESC</b> Exit</div>
+        <div class="bios-footer" aria-hidden="true">${biosFooterHtml()}</div>
         <output class="feedback" data-el="feedback" aria-live="polite"></output>
 ${END_CARD_HTML}
-        <div class="scroll-hint" data-el="scrollHint" hidden>scroll<span class="sq-sep" aria-hidden="true"></span>drag<span class="sq-sep" aria-hidden="true"></span>↑ ↓<span class="sq-sep" aria-hidden="true"></span>PgUp PgDn</div>
+        <div class="scroll-hint" data-el="scrollHint" hidden>${variants('console.scroll-hint').map(escapeHtml).join(SQ_SEP_HTML)}</div>
       </section>
 ${REVEAL_HTML}`;
     this.root = mount;
@@ -343,6 +361,7 @@ ${REVEAL_HTML}`;
       const t = TIERS[id];
       const li = document.createElement('li');
       const name = refLink(t.name, t.wiki, t.name);
+      name.title = TIER_BLURBS[id];
       name.classList.add('tt-name', `tier-${t.id}`);
       const frames = document.createElement('span');
       frames.className = 'tt-frames';

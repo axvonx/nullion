@@ -9,6 +9,7 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 - The answer bank has its own version (the date of its last change), shown next to the game's in Settings and on
   the end card, and stamped into missed-answer reports.
+- How to play's tier guide: each tier's name has a one-line description as its tooltip.
 
 - **Answer sheet search:** each end-card row's drop-down has a search box over all of the prompt's answers (aliases too) and a column of tier tabs, shallowest at the top and Bit Flip at the bottom; hover or tap a tab to see its name.
 

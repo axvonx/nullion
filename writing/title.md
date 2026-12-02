@@ -155,3 +155,19 @@ max: 24
 status: draft
 
 Return to menu
+
+## title.how.button
+where: the How to play button under the start button
+when: the title screen is up
+max: 24
+status: draft
+
+How to play
+
+## title.tutorial.placeholder
+where: the entry box's placeholder in the How to play walkthrough
+when: the walkthrough's practice prompt is open
+max: 44
+status: draft
+
+type a programming language, press Enter

@@ -474,7 +474,7 @@ export class Tutorial {
     this.host.consoleEl.classList.remove('is-tut-typing');
     this.host.root.classList.remove('in-tutorial', 'tut-step-intro', 'tut-step-endcard', 'tut-has-dock');
 
-    this.host.reveal.setNextLabel('Unwind further ▾');
+    this.host.reveal.setNextLabel(`${text('console.next')} ▾`);
     this.host.reveal.close(true);
     this.host.scene()?.setVignette(false);
     this.host.card.hide();
@@ -521,7 +521,7 @@ export class Tutorial {
     this.host.showPrompt(q.prompt, Infinity);
     this.host.input.value = '';
     this.host.input.disabled = false;
-    this.host.input.placeholder = 'type a programming language, press Enter';
+    this.host.input.placeholder = text('title.tutorial.placeholder');
     this.host.feedbackEl.className = 'feedback';
     this.host.feedbackEl.textContent = '';
     this.questionStart = this.host.clock();

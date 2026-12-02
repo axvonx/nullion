@@ -486,8 +486,14 @@ export class FieldManualBinder {
     };
     const unread = manualStore.unreadCount();
     this.tabs.replaceChildren(
-      note('to-title', '↩ Title', unread ? `${unread} new stamp${unread === 1 ? '' : 's'}` : 'and contents', 0, this.at === 0),
-      note('to-index', 'Index →', 'A–Z index', this.book.length - 1, s.left.kind === 'index'),
+      note(
+        'to-title',
+        `↩ ${text('binder.tabs.title')}`,
+        unread === 0 ? text('binder.tabs.contents') : unread === 1 ? text('binder.tabs.new-stamp', { count: unread }) : text('binder.tabs.new-stamps', { count: unread }),
+        0,
+        this.at === 0,
+      ),
+      note('to-index', `${text('binder.tabs.index')} →`, text('binder.tabs.index-sub'), this.book.length - 1, s.left.kind === 'index'),
     );
   }
 
@@ -663,7 +669,7 @@ export class FieldManualBinder {
       const open = manualStore.hasReached(c.layer);
       const row = el('button', `bd-ct-row${open ? '' : ' sealed'}`);
       row.type = 'button';
-      const name = el('span', 'bd-ct-name', open ? c.name : `${c.name} — sealed`);
+      const name = el('span', 'bd-ct-name', open ? c.name : text('binder.contents.sealed', { name: c.name }));
       if (open) {
         const boxes = el('span', 'bd-boxes');
         for (const e of c.entries) boxes.append(el('i', manualStore.isFound(e.id) ? 'on' : ''));
@@ -676,7 +682,7 @@ export class FieldManualBinder {
     }
     const idx = el('button', 'bd-ct-row');
     idx.type = 'button';
-    idx.append(el('span', 'bd-ct-n', ''), el('span', 'bd-ct-name bd-it', 'Index'), el('span', 'bd-ct-p', 'I-1'));
+    idx.append(el('span', 'bd-ct-n', ''), el('span', 'bd-ct-name bd-it', text('binder.contents.index')), el('span', 'bd-ct-p', 'I-1'));
     idx.addEventListener('click', () => this.go(this.book.length - 1));
     table.append(idx);
     return this.frame('CONTENTS', folio, side, [table, el('div', 'bd-gloss', text('binder.contents.gloss'))]);
@@ -707,7 +713,7 @@ export class FieldManualBinder {
       const found = manualStore.isFound(st.entry.id);
       const row = el('button', 'bd-ct-row stub');
       row.type = 'button';
-      row.append(el('span', 'bd-ct-n', ''), el('span', 'bd-ct-name bd-it', found ? `${st.entry.name}, see ${manTag(st.entry)}` : `???, see chapter ${bookChapters().find((x) => x.entries.includes(st.entry))!.no}`), el('span', 'bd-ct-p', ''));
+      row.append(el('span', 'bd-ct-n', ''), el('span', 'bd-ct-name bd-it', found ? text('binder.contents.stub-found', { name: st.entry.name, tag: manTag(st.entry) }) : text('binder.contents.stub-unfound', { chapter: bookChapters().find((x) => x.entries.includes(st.entry))!.no })), el('span', 'bd-ct-p', ''));
       row.addEventListener('click', () => {
         this.selected.set(st.entry.id, st.layer);
         this.go(spreadOf(this.book, st.entry.id));
@@ -1018,7 +1024,7 @@ export class FieldManualBinder {
       const search = el('label', 'bd-search');
       const input = el('input');
       input.type = 'search';
-      input.placeholder = 'search';
+      input.placeholder = text('binder.index.search');
       input.value = this.query;
       input.setAttribute('aria-label', 'Search the index');
       input.addEventListener('input', () => {

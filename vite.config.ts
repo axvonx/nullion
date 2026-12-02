@@ -2,6 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { readdirSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { defineConfig, type Plugin } from 'vitest/config';
+import { parseWritingFile } from './src/data/writing-format';
 
 const WRITING_DIR = resolve(import.meta.dirname, 'writing');
 const MANUAL_DIR = resolve(WRITING_DIR, 'manual');
@@ -89,6 +90,28 @@ function writingFiles(): Plugin {
   };
 }
 
+/**
+ * Fills index.html's `%site.description%` from writing/site.md (link previews never run the game's JS, so the text
+ * has to be in the HTML). A placeholder left unfilled fails the build.
+ */
+function siteText(): Plugin {
+  const text = (key: string): string => {
+    const path = resolve(WRITING_DIR, 'site.md');
+    const s = parseWritingFile('writing/site.md', readFileSync(path, 'utf8')).find((x) => x.key === key);
+    if (!s || s.list) throw new Error(`writing/site.md: no paragraph '${key}'`);
+    return s.texts[0]!.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  };
+  return {
+    name: 'nullion-site-text',
+    transformIndexHtml(html) {
+      const out = html.replaceAll('%site.description%', text('site.description'));
+      const left = /%site\.[a-z.-]+%/.exec(out);
+      if (left) throw new Error(`index.html: no writing for ${left[0]}`);
+      return out;
+    },
+  };
+}
+
 // base './' so the build works from any GitHub Pages path (user.github.io/nullion/ or a custom domain).
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')) as { version: string };
 
@@ -112,6 +135,6 @@ export default defineConfig({
   base: './',
   // The version lives in package.json only, the bank's in git; src/version.ts is where the code reads them.
   define: { __APP_VERSION__: JSON.stringify(pkg.version), __BANK_VERSION__: JSON.stringify(bankVersion()) },
-  plugins: [manualFiles(), writingFiles()],
+  plugins: [manualFiles(), writingFiles(), siteText()],
   test: { environment: 'node' },
 });

@@ -224,7 +224,7 @@ export class Reveal {
   reset(g: Game) {
     this.shown = -1;
     this.onUnwind = undefined;
-    this.setNextLabel('Unwind further ▾');
+    this.setNextLabel(`${text('console.next')} ▾`);
     this.hide();
     this.clearReached();
     this.committedLayerIdx = layerIndexAt(g.depth, g.mode);

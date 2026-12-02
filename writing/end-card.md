@@ -244,3 +244,116 @@ max: 60
 status: draft
 
 Not available today.
+
+## end-card.share.copy
+where: the share button, where the device can't share natively
+when: the end card is up
+max: 20
+status: draft
+
+Copy result
+
+## end-card.share.share
+where: the share button, where the device can share natively
+when: the end card is up
+max: 20
+status: draft
+
+Share result
+
+## end-card.share.copied
+where: the share button, briefly
+when: the result was copied
+max: 20
+status: draft
+
+Copied ✓
+
+## end-card.share.shared
+where: the share button, briefly
+when: the result was shared
+max: 20
+status: draft
+
+Shared ✓
+
+## end-card.share.failed
+where: the share button, briefly
+when: copying the result failed
+max: 20
+status: draft
+
+Copy failed
+
+## end-card.row.womm-tooltip
+where: the tooltip on Works on my machine in a backtrace row (it has no article to link)
+when: the player hovers that tier's name
+max: 70
+vars: {tier}, {frames}
+status: draft
+
+{tier}: +{frames} (the cliché “clever” pick)
+
+## end-card.row.whats-this
+where: the tooltip on a backtrace row's ↗ link (a search for the prompt)
+when: the player hovers the link
+max: 30
+status: draft
+
+What’s this?
+
+## end-card.stats.heading
+where: the heading over the all-time stats
+when: the end card shows stats
+max: 30
+status: draft
+
+Your all-time stats
+
+## end-card.stats.played
+where: the label under the number of days played
+when: the end card shows stats
+max: 14
+status: draft
+
+played
+
+## end-card.stats.streak
+where: the label under the current streak
+when: the end card shows stats
+max: 14
+status: draft
+
+streak
+
+## end-card.stats.best-streak
+where: the label under the best streak
+when: the end card shows stats
+max: 14
+status: draft
+
+best streak
+
+## end-card.stats.avg-frames
+where: the label under the average frames per day
+when: the end card shows stats
+max: 14
+status: draft
+
+avg frames
+
+## end-card.stats.best-frames
+where: the label under the best day's frames
+when: the end card shows stats
+max: 14
+status: draft
+
+best frames
+
+## end-card.stats.tiers
+where: the heading over the all-time tier distribution
+when: the end card shows stats
+max: 30
+status: draft
+
+Every answer, by tier

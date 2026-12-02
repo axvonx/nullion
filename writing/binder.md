@@ -139,3 +139,96 @@ when: the player has not logged any entries yet
 status: draft
 
 Nothing logged yet. Click what you see while you dive.
+
+## binder.tabs.title
+where: the tab back to the title page (a ↩ precedes it)
+when: the binder is open
+max: 12
+status: draft
+
+Title
+
+## binder.tabs.new-stamp
+where: under the Title tab
+when: exactly one stamp is unread
+max: 20
+vars: {count}
+status: draft
+
+{count} new stamp
+
+## binder.tabs.new-stamps
+where: under the Title tab
+when: more than one stamp is unread
+max: 20
+vars: {count}
+status: draft
+
+{count} new stamps
+
+## binder.tabs.contents
+where: under the Title tab
+when: no stamps are unread
+max: 20
+status: draft
+
+and contents
+
+## binder.tabs.index
+where: the tab to the index (a → follows it)
+when: the binder is open
+max: 12
+status: draft
+
+Index
+
+## binder.tabs.index-sub
+where: under the Index tab
+when: the binder is open
+max: 20
+status: draft
+
+A–Z index
+
+## binder.contents.sealed
+where: a chapter's name on the Contents page
+when: the player hasn't reached that chapter's layer
+max: 50
+vars: {name}
+status: draft
+
+{name} — sealed
+
+## binder.contents.index
+where: the last row of the Contents page
+when: viewing the table of contents
+max: 12
+status: draft
+
+Index
+
+## binder.contents.stub-found
+where: a cross-reference row in a chapter's contents
+when: the entry it points to is logged
+max: 60
+vars: {name}, {tag}
+status: draft
+
+{name}, see {tag}
+
+## binder.contents.stub-unfound
+where: a cross-reference row in a chapter's contents
+when: the entry it points to isn't logged yet
+max: 40
+vars: {chapter}
+status: draft
+
+???, see chapter {chapter}
+
+## binder.index.search
+where: the index's search box placeholder
+when: the index page is open
+max: 16
+status: draft
+
+search

@@ -1,3 +1,4 @@
+import { text } from '../text';
 import { BANK_LABEL, BANK_URL, VERSION_LABEL } from '../version';
 import { enforce } from '../core/enforce';
 import { prefs, type Prefs } from '../prefs';
@@ -30,39 +31,39 @@ interface SwitchDef<K extends 'sound' | 'autocorrect' | 'motion' | 'sources'> {
 
 const SOUND_SWITCH: SwitchDef<'sound'> = {
   key: 'sound',
-  title: 'Sound',
+  title: text('settings.sound.title'),
   stops: [
-    { value: 'off', label: 'MUTE', tone: 'fault', hint: 'All sound effects and layer ambience silenced.' },
-    { value: 'sfx', label: 'SFX', tone: 'ok', hint: 'Blips, dives, and tier stings; quiet between prompts.' },
-    { value: 'full', label: 'FULL', tone: 'amber', hint: 'Chiptune SFX plus subtle layer ambience.' },
+    { value: 'off', label: text('settings.sound.off.label'), tone: 'fault', hint: text('settings.sound.off.hint') },
+    { value: 'sfx', label: text('settings.sound.sfx.label'), tone: 'ok', hint: text('settings.sound.sfx.hint') },
+    { value: 'full', label: text('settings.sound.full.label'), tone: 'amber', hint: text('settings.sound.full.hint') },
   ],
 };
 
 const AUTOCORRECT_SWITCH: SwitchDef<'autocorrect'> = {
   key: 'autocorrect',
-  title: 'Typo correction',
+  title: text('settings.autocorrect.title'),
   stops: [
-    { value: 'confirm', label: 'ASK', tone: 'sys', hint: 'Shows the corrected spelling; press Enter to submit.' },
-    { value: 'auto', label: 'AUTO', tone: 'amber', hint: 'Submits obvious typo fixes straight away.' },
+    { value: 'confirm', label: text('settings.autocorrect.confirm.label'), tone: 'sys', hint: text('settings.autocorrect.confirm.hint') },
+    { value: 'auto', label: text('settings.autocorrect.auto.label'), tone: 'amber', hint: text('settings.autocorrect.auto.hint') },
   ],
 };
 
 const MOTION_SWITCH: SwitchDef<'motion'> = {
   key: 'motion',
-  title: 'Motion',
+  title: text('settings.motion.title'),
   stops: [
-    { value: 'reduced', label: 'CALM', tone: 'dim', hint: 'Static panels, calm fades, no shakes or flashes.' },
-    { value: 'system', label: 'SYS', tone: 'sys', hint: 'Follows your OS reduced-motion setting.' },
-    { value: 'full', label: 'FULL', tone: 'amber', hint: 'All glitches, shakes, speedlines, and floating panels.' },
+    { value: 'reduced', label: text('settings.motion.reduced.label'), tone: 'dim', hint: text('settings.motion.reduced.hint') },
+    { value: 'system', label: text('settings.motion.system.label'), tone: 'sys', hint: text('settings.motion.system.hint') },
+    { value: 'full', label: text('settings.motion.full.label'), tone: 'amber', hint: text('settings.motion.full.hint') },
   ],
 };
 
 const SOURCES_SWITCH: SwitchDef<'sources'> = {
   key: 'sources',
-  title: 'Answer sources',
+  title: text('settings.sources.title'),
   stops: [
-    { value: 'misses', label: 'MISS', tone: 'sys', hint: 'The book above the answer box opens after two misses, or a tap.' },
-    { value: 'always', label: 'SHOW', tone: 'amber', hint: 'Where answers come from, always shown above the answer box.' },
+    { value: 'misses', label: text('settings.sources.misses.label'), tone: 'sys', hint: text('settings.sources.misses.hint') },
+    { value: 'always', label: text('settings.sources.always.label'), tone: 'amber', hint: text('settings.sources.always.hint') },
   ],
 };
 
@@ -193,10 +194,10 @@ function buildVolumeRow(): HTMLElement {
   info.className = 'settings-info';
   const title = document.createElement('div');
   title.className = 'settings-name';
-  title.textContent = 'Volume';
+  title.textContent = text('settings.volume.title');
   const desc = document.createElement('p');
   desc.className = 'settings-desc';
-  desc.textContent = 'Master chiptune & ambience level.';
+  desc.textContent = text('settings.volume.desc');
   info.append(title, desc);
 
   const meter = document.createElement('div');
@@ -276,10 +277,10 @@ function buildSearchRow(): HTMLElement {
   info.className = 'settings-info';
   const title = document.createElement('div');
   title.className = 'settings-name';
-  title.textContent = 'Search engine';
+  title.textContent = text('settings.search.title');
   const desc = document.createElement('p');
   desc.className = 'settings-desc';
-  desc.textContent = 'Answers on the end card open a search here.';
+  desc.textContent = text('settings.search.desc');
   info.append(title, desc);
 
   const sel = document.createElement('select');
@@ -346,7 +347,7 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement) {
   mInfo.className = 'settings-info';
   const mTitle = document.createElement('div');
   mTitle.className = 'settings-name';
-  mTitle.textContent = 'Missed guesses';
+  mTitle.textContent = text('settings.misses.title');
   const mCount = document.createElement('p');
   mCount.className = 'settings-desc';
   mInfo.append(mTitle, mCount);
@@ -354,11 +355,11 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement) {
   const mCopy = document.createElement('button');
   mCopy.type = 'button';
   mCopy.className = 'ui-key ui-key--secondary prefs-action';
-  mCopy.textContent = 'Copy';
+  mCopy.textContent = text('settings.misses.copy');
   const mClear = document.createElement('button');
   mClear.type = 'button';
   mClear.className = 'ui-key ui-key--quiet prefs-action';
-  mClear.textContent = 'Clear';
+  mClear.textContent = text('settings.misses.clear');
 
   const readMisses = () => {
     const l = loadMisses(browserStorage());
@@ -369,8 +370,8 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement) {
     }
     const total = l.misses.reduce((n, m) => n + m.n, 0);
     mCount.textContent = l.misses.length
-      ? `${l.misses.length} distinct (${total} guesses) stored on this device.`
-      : 'None yet: rejected guesses stay on this device only.';
+      ? text('settings.misses.count', { distinct: l.misses.length, total })
+      : text('settings.misses.none');
     mCopy.disabled = mClear.disabled = l.misses.length === 0;
     return l.misses;
   };
@@ -382,12 +383,12 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement) {
     const md = missesMarkdown(readMisses(), new Date());
     try {
       await navigator.clipboard.writeText(md);
-      mCopy.textContent = 'Copied ✓';
+      mCopy.textContent = text('settings.misses.copied');
     } catch (e) {
-      mCopy.textContent = 'Failed';
+      mCopy.textContent = text('settings.misses.failed');
       mCount.textContent = `Could not copy (${e instanceof Error ? e.message : String(e)}).`;
     }
-    window.setTimeout(() => (mCopy.textContent = 'Copy'), 1600);
+    window.setTimeout(() => (mCopy.textContent = text('settings.misses.copy')), 1600);
   });
   mClear.addEventListener('click', () => {
     clearMisses(browserStorage());
@@ -409,7 +410,7 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement) {
   bank.target = '_blank';
   bank.rel = 'noopener';
   bank.textContent = BANK_LABEL;
-  bank.title = 'The answer bank this build plays';
+  bank.title = text('settings.bank.tooltip');
   build.append(`${VERSION_LABEL} · `, bank);
   foot.append(build);
   modal.body.append(foot);

@@ -53,7 +53,7 @@ export function rowsOf(g: Game): RecordRow[] {
 
 /** The share button says what it will do: native share where the device has it, else copy. */
 function shareLabel(): string {
-  return typeof navigator.share === 'function' ? 'Share result' : 'Copy result';
+  return typeof navigator.share === 'function' ? text('end-card.share.share') : text('end-card.share.copy');
 }
 
 /** The end card's markup: it sits inside the console panel and replaces the prompt when the game is done. */
@@ -67,7 +67,7 @@ export const END_CARD_HTML = `
           </section>
           <div class="eod-h" data-el="backtraceHeading"></div>
           <ol class="record" data-el="record"></ol>
-          <div class="result-share"><button type="button" class="ui-key ui-key--primary share-big" data-el="copy">Copy result</button><div class="next-day" data-el="nextDay"></div><div class="endless-best" data-el="endlessBest" hidden></div><button type="button" class="ui-key ui-key--endless true-endless-btn is-disabled" data-el="trueEndlessBtn" aria-disabled="true" hidden></button><div class="true-endless-note" data-el="trueEndlessNote" hidden></div><button type="button" class="ui-key ui-key--endless endless-go" data-el="endlessBtn" hidden></button><button type="button" class="ui-key ui-key--secondary endless-back" data-el="endlessBack" hidden></button></div>
+          <div class="result-share"><button type="button" class="ui-key ui-key--primary share-big" data-el="copy"></button><div class="next-day" data-el="nextDay"></div><div class="endless-best" data-el="endlessBest" hidden></div><button type="button" class="ui-key ui-key--endless true-endless-btn is-disabled" data-el="trueEndlessBtn" aria-disabled="true" hidden></button><div class="true-endless-note" data-el="trueEndlessNote" hidden></div><button type="button" class="ui-key ui-key--endless endless-go" data-el="endlessBtn" hidden></button><button type="button" class="ui-key ui-key--secondary endless-back" data-el="endlessBack" hidden></button></div>
           <div class="stats" data-el="stats" hidden></div>
           <div class="result-manual"><button type="button" class="ui-key ui-key--secondary fm-end-btn" data-el="manualEndBtn"><span class="fm-end-text"><strong data-el="manualEndTitle">Field Manual</strong><span class="fm-end-sub" data-el="manualEndSub"></span></span><span class="fm-end-badge" data-el="manualEndBadge" hidden></span></button></div>
           <div class="result-links" data-el="resultLinks"></div>
@@ -223,7 +223,7 @@ export class EndCard {
       // Native share where it exists, the clipboard otherwise. No way to do either is an expected condition: say so.
       void deliverShare(this.shareText, navigator).then((res) => {
         if (res === 'cancelled') return;
-        this.els.copy!.textContent = res === 'copied' ? 'Copied ✓' : res === 'shared' ? 'Shared ✓' : 'Copy failed';
+        this.els.copy!.textContent = res === 'copied' ? text('end-card.share.copied') : res === 'shared' ? text('end-card.share.shared') : text('end-card.share.failed');
         if (res === 'failed') return;
         window.setTimeout(() => {
           if (this.els.copy) this.els.copy.textContent = shareLabel();
@@ -412,7 +412,7 @@ export class EndCard {
         const name = refLink(t.name, t.wiki, t.name);
         name.classList.add('bt-tier');
         name.dataset.tier = t.id;
-        if (!t.wiki) name.title = `${t.name}: +${framesLabel(t.frames)} (the cliché “clever” pick)`;
+        if (!t.wiki) name.title = text('end-card.row.womm-tooltip', { tier: t.name, frames: framesLabel(t.frames) });
         det.append(ans, sqSep(), name, sqSep(), `+${n}`, sqSep(), span);
         row.setAttribute('aria-label', `#${i}: ${prompt ? `${prompt}: ` : ''}${r.name ?? 'answer'}, ${t.name}, ${span}`);
       } else {
@@ -620,7 +620,7 @@ export class EndCard {
     ref.rel = 'noopener noreferrer';
     ref.textContent = '↗';
     ref.setAttribute('aria-label', `#${i}: what is “${prompt}”? (opens a new tab)`);
-    ref.title = 'What’s this?';
+    ref.title = text('end-card.row.whats-this');
     return ref;
   }
 
@@ -931,7 +931,7 @@ export class EndCard {
     const { stats } = out;
     const head = document.createElement('h3');
     head.className = 'stats-head';
-    head.textContent = 'Your all-time stats';
+    head.textContent = text('end-card.stats.heading');
     // Two blocks, each in its own box: the numbers across all days, then every answer by tier.
     const totals = document.createElement('section');
     totals.className = 'stats-block';
@@ -947,17 +947,17 @@ export class EndCard {
       d.append(dd, dt);
       grid.append(d);
     };
-    cell('played', String(stats.played));
-    cell('streak', String(stats.streak));
-    cell('best streak', String(stats.bestStreak));
-    cell('avg frames', String(stats.avgDepth));
-    cell('best frames', String(stats.bestDepth));
+    cell(text('end-card.stats.played'), String(stats.played));
+    cell(text('end-card.stats.streak'), String(stats.streak));
+    cell(text('end-card.stats.best-streak'), String(stats.bestStreak));
+    cell(text('end-card.stats.avg-frames'), String(stats.avgDepth));
+    cell(text('end-card.stats.best-frames'), String(stats.bestDepth));
     totals.append(grid);
     const tiers = document.createElement('section');
     tiers.className = 'stats-block';
     const tiersHead = document.createElement('div');
     tiersHead.className = 'stats-sub';
-    tiersHead.textContent = 'Every answer, by tier';
+    tiersHead.textContent = text('end-card.stats.tiers');
     const dist = document.createElement('ul');
     dist.className = 'stats-dist';
     dist.setAttribute('aria-label', 'Every answer you have given, by tier');

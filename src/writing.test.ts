@@ -17,7 +17,8 @@ function sourceFiles(dir: string): string[] {
 /** Every key code reads: `text('a.b')` / `variants('a.b')`, with a string literal. */
 function usedKeys(): Map<string, string[]> {
   const used = new Map<string, string[]>();
-  for (const f of sourceFiles(SRC)) {
+  // vite.config.ts reads writing/site.md into index.html at build time.
+  for (const f of [...sourceFiles(SRC), join(SRC, '..', 'vite.config.ts')]) {
     const src = readFileSync(f, 'utf8');
     for (const m of src.matchAll(/(?<![.\w])(?:text|variants)\(\s*'([^']+)'/g)) {
       used.set(m[1]!, [...(used.get(m[1]!) ?? []), relative(SRC, f)]);
