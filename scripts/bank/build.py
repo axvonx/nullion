@@ -43,7 +43,17 @@ sys.path.insert(0, str(HERE))
 import pipeline  # noqa: E402
 
 PY = [sys.executable, "-I"]
-DOMAINS = ["os-systems", "languages-tools", "hardware-security-history", "data-graphics-algorithms"]
+def read_domains(path: pathlib.Path) -> list[str]:
+    """The bank loader's own domain list (`export const DOMAINS = [...]` in src/data/bank-format.ts), so a new domain
+    is added in one place. A copy kept here once missed everyday-computing."""
+    m = re.search(r"export const DOMAINS = \[(.*?)\]", path.read_text(), re.S)
+    names = re.findall(r"'([a-z0-9-]+)'", m.group(1)) if m else []
+    if not names:
+        raise RuntimeError(f"no `export const DOMAINS = [...]` list in {path}")
+    return names
+
+
+DOMAINS = read_domains(REPO / "src" / "data" / "bank-format.ts")
 ENV = {"NULLION_A_BACKEND": "claude", "NULLION_A_MODEL": "claude-haiku-5-5", "NULLION_HAIKU_MODEL": "claude-haiku-5-5"}
 
 

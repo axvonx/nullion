@@ -706,5 +706,27 @@ class BankEdit(unittest.TestCase):
                 BE.write(sb.bank, before, before.replace("- Swift (auto)\n", ""))
 
 
+
+class BuildDomains(unittest.TestCase):
+    """build.py kept its own DOMAINS copy and missed everyday-computing, so `bank:build new --domain
+    everyday-computing` was refused. It now reads the list from src/data/bank-format.ts, the loader's own."""
+
+    def test_domains_match_the_bank_format(self):
+        import re
+        ts = (ROOT / "src" / "data" / "bank-format.ts").read_text()
+        want = re.findall(r"'([a-z-]+)'", re.search(r"export const DOMAINS = \[(.*?)\]", ts).group(1))
+        BD = load("bank_build", "scripts/bank/build.py")
+        self.assertEqual(BD.DOMAINS, want)
+        self.assertIn("everyday-computing", BD.DOMAINS)
+
+    def test_missing_list_fails_loudly(self):
+        BD = load("bank_build", "scripts/bank/build.py")
+        with tempfile.TemporaryDirectory() as d:
+            p = pathlib.Path(d) / "bank-format.ts"
+            p.write_text("export const NOT_DOMAINS = ['x'];\n")
+            with self.assertRaises(RuntimeError):
+                BD.read_domains(p)
+
 if __name__ == "__main__":
     unittest.main()
+
