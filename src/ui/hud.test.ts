@@ -1150,7 +1150,7 @@ describe('end card answer sheet', () => {
     expect(ref.rel).toContain('noopener');
     expect(new URL(ref.href).hostname).toBe('www.google.com');
     h.toggle.click();
-    expect(h.panel.querySelector('.sheet-q')!.textContent).toBe('Other answers');
+    expect(h.panel.querySelector('.sheet-q')).toBeNull();
     expect(h.panel.querySelector('a.sheet-ref')).toBeNull();
     const other = h.panel.querySelector<HTMLAnchorElement>('a.sheet-a')!;
     const url = new URL(other.href);

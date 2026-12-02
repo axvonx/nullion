@@ -656,10 +656,7 @@ export class EndCard {
         built = true;
         const prompt = set.questions.find((q) => q.id === qid)?.prompt;
         enforce(prompt, `answer sheet: no question ${qid} in the loaded set`);
-        // The prompt is already in the row's centre and the player's own pick in its hover: this is only the others.
-        const head = document.createElement('div');
-        head.className = 'sheet-q';
-        head.textContent = text('end-card.sheet.others');
+        // No heading: the sources line and the search box already say what this is.
         const others = set.entries(qid).filter((e) => e.name !== r.name);
         // Where this prompt's answers come from: on the end card only here, in the drop-down (bank/sources/<id>.json).
         const sources = bankSourcesFor(qid);
@@ -675,7 +672,7 @@ export class EndCard {
           look('answerSheet') === 'column'
             ? [this.tierColumnSheet(set.entries(qid), qid, r.tier && r.name ? { tier: r.tier, name: r.name } : undefined)]
             : this.sheetNodes(answerSheet(others, puzzle, qid), qid);
-        panel.replaceChildren(head, ...from, ...body);
+        panel.replaceChildren(...from, ...body);
       }
       toggle.setAttribute('aria-expanded', String(open));
       panel.hidden = !open;
