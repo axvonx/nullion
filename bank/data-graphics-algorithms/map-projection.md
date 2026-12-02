@@ -1,5 +1,6 @@
 # Name a map projection
 id: map-projection · domain: data-graphics-algorithms · status: retired
+<!-- Retired (owner; reason confirmed 2026-12-02): a one-off cartography oddball among computing categories. Stays retired for now; revive it if a better way to integrate it turns up (e.g. as part of a wider maps/GIS day). -->
 > Any named method of projecting the Earth's surface onto a plane, from cartography.
 
 ## Off-by-one

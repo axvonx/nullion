@@ -125,10 +125,13 @@ def check_sheet(path: pathlib.Path) -> int:
     bad = 0
     for it in sheet_items(path.read_text()):
         if it["id"] in retired or it["id"] in live:
-            what = "RETIRED by the owner" if it["id"] in retired else "ALREADY LIVE"
-            print(f"#{it['n']:<3} {it['id']}: {what}: bank/{(retired.get(it['id']) or live[it['id']]).relative_to(REPO / 'bank')}"
-                  + (" (TICKED)" if it["ticked"] else ""))
-            bad += it["ticked"]
+            path = retired.get(it["id"]) or live[it["id"]]
+            built = it["id"] in live and "status: draft" in path.read_text().split("\n", 2)[1]
+            # A draft of the same id is this sheet's own item, built: expected. Retired or approved is a re-proposal.
+            what = "built (draft)" if built else "RETIRED by the owner" if it["id"] in retired else "ALREADY APPROVED"
+            if not built:
+                print(f"#{it['n']:<3} {it['id']}: {what}: bank/{path.relative_to(REPO / 'bank')}" + (" (TICKED)" if it["ticked"] else ""))
+                bad += it["ticked"]
             continue
         if not it["examples"]:
             continue
