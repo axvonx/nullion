@@ -1788,6 +1788,13 @@ def stage_report(run: Run, partial: str | None = None) -> None:
     gates = dict(st["gates"])
     n_level = "pass" if total >= MIN_ANSWERS else "warn"
     gates["answer count"] = {"level": n_level, "detail": f"{total} tiered answers (roadmap admission test: at least {MIN_ANSWERS})"}
+    ov = load_module("overlap", HERE / "overlap.py")
+    o_v, o_pairs, o_n = ov.check_category(run.cid)
+    gates["overlap with existing categories"] = {
+        "level": "warn" if o_v == "near-duplicate" else "pass",
+        "detail": ("; ".join(f"{c}: {len(a)}/{o_n} ({len(a) / o_n:.0%}) already score there, e.g. {', '.join(a[:5])}" for c, a in o_pairs[:3])
+                   + (" (a near-duplicate day: keep it only as a deliberate narrower or sibling category)" if o_v == "near-duplicate" else ""))
+                  or "no existing category shares 10% of its answers"}
     bit, womm = len(b["tiers"].get("Bit Flip", [])), len(b["tiers"].get("Works on my machine", []))
     gates["picks (owner)"] = {"level": "pass" if bit == 1 and womm <= WOMM_MAX else "warn",
                               "detail": f"{bit} Bit Flip, {womm} Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to {WOMM_MAX} Works on my machine: choose from the shortlists below"}

@@ -727,6 +727,49 @@ class BuildDomains(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 BD.read_domains(p)
 
+class CrossCategoryOverlap(unittest.TestCase):
+    """2026-12-02: 105 proposed categories reached the owner with no cross-bank check (named-vulnerability had 29/49
+    answers already in software-failure and the attack banks). overlap.py checks sheets (blocking on ticked
+    near-duplicates) and built categories (a pipeline report gate)."""
+
+    SHEET = """## A
+- [x] **1. Name a famous bug** · `famous-bug` · x · entry 1 · ~50
+  - head: Heartbleed, Shellshock, Log4Shell
+  - tail: Dirty COW → KRACK (2017) → Zerologon
+  - Bit Flip: Ripple20 (why) · WOMM: none
+- [ ] **2. Name a fresh thing** · `fresh` · x · entry 1 · ~50
+  - head: Alpha, Beta, Gamma, Delta, Epsilon
+"""
+
+    def setUp(self):
+        self.OV = load("overlap", "scripts/bank/overlap.py")
+        self.idx = {n.lower(): {"software-failure"} for n in
+                    ["Heartbleed", "Shellshock", "Log4Shell", "Dirty COW", "KRACK", "Zerologon"]}
+
+    def test_sheet_items_read_examples(self):
+        items = self.OV.sheet_items(self.SHEET)
+        self.assertEqual([i["id"] for i in items], ["famous-bug", "fresh"])
+        self.assertTrue(items[0]["ticked"])
+        self.assertIn(["KRACK"], items[0]["examples"])  # parenthetical dropped, arrows split
+        self.assertIn(["Ripple20"], items[0]["examples"])
+
+    def test_near_duplicate_needs_share_and_count(self):
+        v, pairs = self.OV.verdict(7, self.OV.shared([[n] for n in ["Heartbleed", "Shellshock", "Log4Shell", "Dirty COW",
+                                                                    "KRACK", "Zerologon", "Ripple20"]], self.idx))
+        self.assertEqual((v, pairs[0][0]), ("near-duplicate", "software-failure"))
+        v, _ = self.OV.verdict(3, self.OV.shared([["Heartbleed"], ["Shellshock"], ["Novel"]], self.idx))
+        self.assertNotEqual(v, "near-duplicate")  # 2 of 3: too small a sample to block
+
+    def test_ticked_near_duplicate_fails_the_sheet(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(self.OV, "answer_index", return_value=self.idx), \
+                contextlib.redirect_stdout(open(os.devnull, "w")), contextlib.redirect_stderr(open(os.devnull, "w")):
+            p = pathlib.Path(d) / "sheet.md"
+            p.write_text(self.SHEET)
+            self.assertEqual(self.OV.check_sheet(p), 1)
+            p.write_text(self.SHEET.replace("- [x] **1.", "- [ ] **1."))
+            self.assertEqual(self.OV.check_sheet(p), 0)  # unticked: reported, not blocking
+
+
 if __name__ == "__main__":
     unittest.main()
 

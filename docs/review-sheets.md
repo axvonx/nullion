@@ -22,6 +22,17 @@ decisions are applied). This format is a work in progress; change it when a roun
 - **Don't keep sheets in `/tmp`.** A reboot wipes it, and the owner's notes with it. Earlier sheets were
   symlinks into `/tmp/nullion-review/`; new ones are real files.
 
+## Category proposals: the phases
+
+1. **Brief.** The drafting agents get the live prompts and `> Accepts` lines, the owner's past rejections (the sheet's
+   "Rejected before" footer) and the ranking weights below.
+2. **Draft**, fanned out per domain if useful.
+3. **Deduplicate (required, before the owner sees anything):** merge the candidates proposed more than once, then run
+   `python3 -I scripts/bank/overlap.py sheet <sheet>` (`docs/answer-bank.md`, "Deduplicate before proposing"). It exits 1 on
+   a ticked near-duplicate. Record what it finds in each item's `risks` (`overlap: 9/44 in lossless-compression-algorithm
+   (FLAC, ALAC…)`), and name twins of an existing category (same shape, different answers) there too.
+4. **Rank and tick**, then hand the sheet over.
+
 ## Category proposal item
 
 ```
