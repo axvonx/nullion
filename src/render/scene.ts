@@ -24,6 +24,7 @@ import { holeDrawnAt, type OrbitWarp } from './black-hole';
 import type { TitleGlitchEvent } from '../ui/title-logo';
 import { sound } from '../audio/sound';
 import { toCss, uiZoom } from '../ui/ui-scale';
+import { SubPixelCamera } from './sub-pixel-camera';
 import { text } from '../text';
 import { activeEvents } from './v4/events';
 
@@ -319,6 +320,13 @@ export class Scene {
   private cursorWarp: OrbitWarp | null = null;
   /** Scene px the view is slid down by (the Endless finale centring the hole); 0 otherwise. */
   private viewShift = 0;
+  /** Smooth scrolling: the world draws at a whole-pixel camera, the canvas slides by the fraction (sub-pixel-camera.ts). */
+  private subCam = new SubPixelCamera();
+  private subPx = 0;
+  /** The canvas's current slide, in screen px (whole device pixels), as last written to its style. */
+  private shownSlide = 0;
+  /** Screen px per scene px. */
+  private pxScale = 1;
   /**
    * The frame as the reveal opened. The black region (the core and the darker half of its feather) samples this,
    * not the live frame, so nothing moving behind the reveal (a held jiggle, critters, ambience) flickers through it.
@@ -398,6 +406,8 @@ export class Scene {
     this.freezeShot = document.createElement('canvas');
     this.revealCache = document.createElement('canvas');
     this.revealCacheCtx = get2d(this.revealCache);
+    // Its own compositor layer: the sub-pixel slide changes every frame of a scroll.
+    this.canvas.style.willChange = 'transform';
     this.resize();
     window.addEventListener('resize', () => this.resize());
     this.bindManualPointer();
@@ -502,13 +512,16 @@ export class Scene {
     }
     const scale = pixelScale(vw, vh);
     const nextW = Math.ceil(vw / scale);
-    const nextH = Math.ceil(vh / scale);
+    // One spare row below the viewport: the sub-pixel slide moves the canvas up by under a scene pixel.
+    const rows = Math.ceil(vh / scale);
+    const nextH = rows + 1;
+    this.pxScale = scale;
     // Never wipe the canvas buffers when the integer scene dimensions didn't actually change (common on mobile
     // keyboard/URL-bar resize events, which otherwise flash the canvas solid black until the next rAF).
     if (nextW === this.W && nextH === this.H) return;
     this.W = nextW;
     this.H = nextH;
-    this.cursorY = Math.round(this.H * CURSOR_FRAC);
+    this.cursorY = Math.round(rows * CURSOR_FRAC);
     for (const c of [this.canvas, this.scratch]) {
       c.width = this.W;
       c.height = this.H;
@@ -1152,7 +1165,17 @@ export class Scene {
     this.drawEffects(f);
     this.drawCursorPass(f);
     this.postProcess(f);
+    this.slideCanvas();
     if (!this.diving && !this.vignette.on) prewarmNextBand(layerIdx, 2);
+  }
+
+  /** Slide the canvas up by the camera's sub-pixel fraction, in whole device pixels; 0 (no transform) at rest. */
+  private slideCanvas() {
+    const dpr = window.devicePixelRatio || 1;
+    const slide = Math.round(this.subPx * this.pxScale * dpr) / dpr;
+    if (slide === this.shownSlide) return;
+    this.shownSlide = slide;
+    this.canvas.style.transform = slide ? `translate3d(0, ${-toCss(slide)}px, 0)` : '';
   }
 
   /** Move the cursor: a dive (eased, with a small overshoot), or a glide toward the target; the camera follows. */
@@ -1240,7 +1263,9 @@ export class Scene {
   /** Place the camera: the world y at the screen top, with WOMM's rigid z-layer binding and its release. */
   private placeCamera(dt: number, reduced: boolean): number {
     const camWorldY = worldY(this.cam, this.stackMode);
-    const camY = Math.round(camWorldY - this.cursorY - this.viewShift);
+    const top = this.cursorY + this.viewShift;
+    const { camY, subPx } = this.subCam.place(this.cam, this.target, camWorldY - top, worldY(this.target, this.stackMode) - top);
+    this.subPx = subPx;
     // Rigid z-layer binding during WOMM's forced scroll; eases smoothly back to natural parallax once released.
     if (this.wommBound) {
       this.farShift = -(camY - this.wommAnchorCamY) * (1 - FAR_F);
@@ -1257,7 +1282,7 @@ export class Scene {
       }
     }
     // Where the cursor sits relative to its resting row: below it while the camera catches up.
-    this.cursorLead = Math.max(-50, Math.min(70, Math.round(worldY(this.depth, this.stackMode) - camWorldY)));
+    this.cursorLead = Math.max(-50, Math.min(70, Math.round(worldY(this.depth, this.stackMode) - camY - top)));
     return camY;
   }
 

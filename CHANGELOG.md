@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Smooth scrolling:** dives no longer stutter; the world slides by fractions of a pixel while moving and still comes to rest on a whole pixel.
+
 ## 0.5.1-alpha — 2026-12-02
 
 - The answer bank has its own version (the date of its last change), shown next to the game's in Settings and on
