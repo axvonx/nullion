@@ -1,76 +1,6 @@
 # Reveal
 
-What the tier reveal says once a dive lands: the tier quips and the time-out lines.
-
-## reveal.quip.off-by-one
-where: the line under the answer in the reveal, when the answer has no note of its own
-when: the dive lands on an answer of this tier; the lines take turns, one per reveal
-max: 60
-status: draft
-
-- Right answer. Most people said this one too.
-- A classic. Nearly everyone gets here.
-- Safe and solid. You’re in good company.
-
-## reveal.quip.womm
-where: the line under the answer in the reveal, when the answer has no note of its own
-when: the dive lands on an answer of this tier; the lines take turns, one per reveal
-max: 60
-status: draft
-
-- Feels obscure, but it’s everyone’s go-to.
-- The “clever” pick lots of people make.
-- Everyone thinks they’re the only one who knows this.
-
-## reveal.quip.npe
-where: the line under the answer in the reveal, when the answer has no note of its own
-when: the dive lands on an answer of this tier; the lines take turns, one per reveal
-max: 60
-status: draft
-
-- Good answer. Plenty of people found it.
-- Fairly well known, but not everyone thought of it.
-- A common pick, and a good one.
-
-## reveal.quip.leak
-where: the line under the answer in the reveal, when the answer has no note of its own
-when: the dive lands on an answer of this tier; the lines take turns, one per reveal
-max: 60
-status: draft
-
-- Most players missed this one.
-- Getting into less-travelled ground.
-- Not many people reached for that.
-
-## reveal.quip.race
-where: the line under the answer in the reveal, when the answer has no note of its own
-when: the dive lands on an answer of this tier; the lines take turns, one per reveal
-max: 60
-status: draft
-
-- Only a few people find this one.
-- Now you’re digging.
-- A rare find. Nicely done.
-
-## reveal.quip.heisenbug
-where: the line under the answer in the reveal, when the answer has no note of its own
-when: the dive lands on an answer of this tier; the lines take turns, one per reveal
-max: 60
-status: draft
-
-- Hardly anyone thinks of this.
-- A deep cut. Very few found it.
-- That one hides from almost everyone.
-
-## reveal.quip.bitflip
-where: the line under the answer in the reveal, when the answer has no note of its own
-when: the dive lands on an answer of this tier; the lines take turns, one per reveal
-max: 60
-status: draft
-
-- Today’s rarest answer. You found it.
-- The one answer almost nobody finds.
-- One in a billion. Well, almost.
+What the tier reveal says once a dive lands: the time-out lines. Each tier's line is `quips.neutral.*` in quips.md.
 
 ## reveal.timeout.title
 where: the big title of the reveal after a time-out
@@ -91,7 +21,7 @@ status: draft
 
 ## reveal.timeout.line
 where: the reveal line after a time-out with no rejected guess
-when: the watchdog ran out, or the round was skipped, with nothing typed
+when: the watchdog ran out, or the round was skipped, with nothing typed (also the quip engine's time-out line)
 max: 60
 status: draft
 

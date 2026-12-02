@@ -147,6 +147,25 @@ describe('debug dynamic quip engine', () => {
     expect(sawOscOrReflexive).toBe(true);
   });
 
+  it('in Daily, three Memory leak or deeper in a row make the deep habit eligible (Race+ only in Endless)', () => {
+    let sawDeep = false;
+    for (let seed = 0; seed < 20; seed++) {
+      const st = createRunState('daily', seed);
+      const decs = (['leak', 'race', 'leak', 'leak'] as const).map((tier, i) =>
+        stepQuipEngine(st, { roundIdx: i, tier, answerSec: 9, timerSec: 25 }),
+      );
+      const depth = decs[2]!.debug.dimensions.find((d) => d.dimension === 'Depth')!;
+      expect(depth.pole).toBe('deep');
+      expect(['eligible', 'winner']).toContain(depth.status);
+      if (decs.slice(2).some((d) => d.chosenKey === 'deep')) sawDeep = true;
+    }
+    expect(sawDeep).toBe(true);
+
+    const end = createRunState('endless', 7);
+    const decs = (['leak', 'leak', 'leak'] as const).map((tier, i) => stepQuipEngine(end, { roundIdx: i, tier, answerSec: 9, timerSec: 25 }));
+    expect(decs[2]!.chosenKey).not.toBe('deep');
+  });
+
   it('round-trips QuipRunState cleanly across JSON serialization for reload persistence', () => {
     const st = createRunState('daily', 99);
     stepQuipEngine(st, { roundIdx: 0, tier: 'npe', answerSec: 3 });

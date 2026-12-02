@@ -106,7 +106,7 @@ describe('writing catalog', () => {
 
   it('the accessors are strict', () => {
     expect(() => text('nope.missing')).toThrow(/no text/);
-    expect(() => text('reveal.quip.leak')).toThrow(/use variants/);
+    expect(() => text('quips.neutral.leak')).toThrow(/use variants/);
     expect(() => variants('reveal.timeout.line')).toThrow(/use text/);
     expect(() => text('reveal.timeout.rejected')).toThrow(/missing guess/);
     expect(() => text('reveal.timeout.rejected', { guess: 'x', other: 1 })).toThrow(/unexpected other/);

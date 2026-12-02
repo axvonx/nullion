@@ -1,3 +1,4 @@
+import { NEUTRAL_QUIPS } from '../game/quip-engine';
 import { enforce } from '../core/enforce';
 import type { Layer } from '../core/layers';
 import { layerAt, layerIndexAt, layersFor } from '../core/modes';
@@ -6,7 +7,7 @@ import type { Game, Round } from '../game/game';
 import { manualStore } from '../game/manual';
 import { sound } from '../audio/sound';
 import { reducedMotion } from '../looks';
-import { text, variants } from '../text';
+import { text } from '../text';
 import type { Scene } from '../render/scene';
 import { $, framesLabel, renderGlitchLine, replay, setText, sqSep } from './dom';
 import { LayerStack, createLayerBadge } from './layer-stack';
@@ -20,18 +21,10 @@ const REVEAL_FADE_MS = 200;
 const REVEAL_SETTLE_MS = 700;
 
 /**
- * Plain-language lines for the reveal, used when the answer has no note of its own (the words live in
- * writing/reveal.md). They say how rare the answer was, for players who aren't systems people; no terminal in-jokes.
+ * Each tier's plain line, for reveals the quip engine doesn't voice (the walkthrough, demos). The same pool the engine's
+ * neutral lines come from (writing/quips.md, `quips.neutral.*`), so play and the walkthrough read alike.
  */
-export const TIER_QUIPS: Record<TierId, readonly string[]> = {
-  'off-by-one': variants('reveal.quip.off-by-one'),
-  womm: variants('reveal.quip.womm'),
-  npe: variants('reveal.quip.npe'),
-  leak: variants('reveal.quip.leak'),
-  race: variants('reveal.quip.race'),
-  heisenbug: variants('reveal.quip.heisenbug'),
-  bitflip: variants('reveal.quip.bitflip'),
-};
+export const TIER_QUIPS: Record<TierId, readonly string[]> = NEUTRAL_QUIPS;
 
 const PIPS_LIT: Record<TierId, number> = {
   'off-by-one': 1,

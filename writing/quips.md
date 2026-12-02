@@ -1,6 +1,8 @@
 # Dynamic Reveal Quips
 
 Prose pools for the dynamic reveal quip engine (`src/game/quip-engine.ts`), loaded via `src/text.ts` (`variants('quips.*')`).
+The `quips.neutral.*` pools are each tier's plain line: most reveals show one (the walkthrough too), so they get the
+most variants. A tier line describes the answer as that kind of bug; no head counts (there is no player data yet).
 All lines must stay `<= 60` characters even after `{layer}` is replaced with the longest Endless layer name (`Photolithography & Lattice`, 26 chars).
 
 ## quips.neutral.off-by-one
@@ -9,11 +11,16 @@ when: the player lands on an Off-by-one answer (neutral fallback or Round 0)
 max: 60
 status: draft
 
-- First thing on everyone’s mind.
-- Counts, and almost everyone said it.
+- First thing everyone reaches for.
 - Right at the top of the list.
+- The default, for a reason.
+- Top of the stack. Everyone pushes this one.
+- Counts, and almost everyone said it.
 - Hard to miss. Easy to guess.
-- The default answer for a reason.
+- The answer the prompt was fishing for.
+- Off by nothing: the obvious one.
+- Straight from the front of the queue.
+- Everyone’s first guess. Still a frame.
 
 ## quips.neutral.womm
 where: the reveal line under the answer, when no dynamic pattern fires
@@ -22,22 +29,29 @@ max: 60
 status: draft
 
 - Felt obscure. Half the room picked it.
+- Typed to seem clever. So was everyone’s.
+- Works on your machine. And on theirs.
+- The clever pick every clever player picks.
+- Reproduced locally by almost everyone.
+- An inside joke with a very big inside.
 - Everyone’s favorite “secret” answer.
 - Clever, and somehow still crowded.
-- A niche pick that isn’t niche anymore.
-- Reproduced locally by almost everyone.
 
 ## quips.neutral.npe
 where: the reveal line under the answer, when no dynamic pattern fires
-when: the player lands on a NullPointerException answer (neutral fallback or Round 0)
+when: the player lands on a Null pointer exception answer (neutral fallback or Round 0)
 max: 60
 status: draft
 
 - A step past the obvious.
+- Known to most. First to few.
 - Common enough, though not first to mind.
 - Past the front row, still well known.
-- A familiar name, just slightly buried.
-- You skipped the headline and grabbed this.
+- A familiar name, slightly buried.
+- Skipped the headline, took the next line.
+- Not the default, but not far off.
+- Familiar, just not the first reflex.
+- Second thought, solid answer.
 
 ## quips.neutral.leak
 where: the reveal line under the answer, when no dynamic pattern fires
@@ -45,11 +59,15 @@ when: the player lands on a Memory leak answer (neutral fallback or Round 0)
 max: 60
 status: draft
 
-- Most players walked right past this one.
+- Slipped past most people.
+- Most people walked right past this one.
 - Quietly sitting below the surface.
 - Fewer people think to look here.
 - Starting to thin out down here.
-- Not many reached this far back.
+- Leaks out of most memories. Not yours.
+- Off the main path. Few look this far.
+- Hard to spot until you go looking.
+- The kind of answer that goes unnoticed.
 
 ## quips.neutral.race
 where: the reveal line under the answer, when no dynamic pattern fires
@@ -57,11 +75,12 @@ when: the player lands on a Race condition answer (neutral fallback or Round 0)
 max: 60
 status: draft
 
-- Hard to reproduce. Few players landed here.
+- Hard to reproduce. You reproduced it.
+- Only shows up under the right timing.
 - Now you’re pulling from the back shelf.
 - Rare timing. Almost nobody grabs this.
-- Only a handful of players remember this.
 - Blink and you’d have missed it.
+- Intermittent. Today it showed up.
 
 ## quips.neutral.heisenbug
 where: the reveal line under the answer, when no dynamic pattern fires
@@ -69,11 +88,12 @@ when: the player lands on a Heisenbug answer (neutral fallback or Round 0)
 max: 60
 status: draft
 
-- Usually disappears the second you think of it.
+- Gone the moment anyone else looks.
+- Vanishes when most people look.
 - A deep cut. Almost everyone misses this.
 - That one hides from nearly everyone.
-- You weren’t supposed to spot that.
 - Barely on the map, and you still found it.
+- You weren’t supposed to observe that.
 
 ## quips.neutral.bitflip
 where: the reveal line under the answer, when no dynamic pattern fires
@@ -82,18 +102,11 @@ max: 60
 status: draft
 
 - Cosmic ray territory. Almost nobody finds this.
-- One stray particle in a million guesses.
-- The rarest answer on the board. You found it.
+- The one answer the board was hiding.
+- One flipped bit in a billion. This one.
 - Statistically unlikely, yet here you are.
 - Nobody expects anyone to type that.
-
-## quips.neutral.timeout
-where: the reveal line under the answer, when no dynamic pattern fires
-when: the watchdog expires with no valid answer (neutral fallback or Round 0)
-max: 60
-status: draft
-
-- No answer, so no frames this round.
+- The rarest answer on the board. Found.
 
 ## quips.dim.shallow
 where: the reveal line under the answer
@@ -103,13 +116,14 @@ vars: {layer}
 status: draft
 
 - Holding steady near the top frames.
-- Holding steady in the shallow end.
 - Staying comfortably close to {layer}.
 - One frame at a time up here.
+- Steady, and staying near the surface.
+- Same altitude as last round.
 
 ## quips.dim.deep
 where: the reveal line under the answer
-when: the player has been consistently landing deep answers (Race condition and deeper)
+when: the player has been consistently landing deep answers (Race condition and deeper; in Daily, three Memory leak or deeper in a row)
 max: 60
 vars: {layer}
 status: draft
@@ -118,6 +132,7 @@ status: draft
 - Living down in the deep end of the stack.
 - Consistently pulling from the bottom shelf.
 - Another deep cut. Not slowing down.
+- Deep again. This is a pattern now.
 
 ## quips.dim.break-up
 where: the reveal line under the answer
@@ -137,7 +152,7 @@ when: the player drops sharply shallower than their established deep baseline (o
 max: 60
 status: draft
 
-- Early peak frame, steady decay since.
+- Early peak, steady decay since.
 - Back toward the surface after all that digging.
 - Losing depth after a strong stretch.
 - Taking a breather after the deep end.
@@ -149,18 +164,19 @@ max: 60
 status: draft
 
 - Threw inputs at the parser until one stuck.
-- Brute-forcing the prompt one guess at a time.
 - Noisy input stream. Something finally matched.
+- Several rejects, then a match.
+- Fuzzed the prompt until it gave.
 
 ## quips.dim.womm-habit
 where: the reveal line under the answer
-when: the player repeatedly lands on Works on my machine answers
+when: the player repeatedly lands on Works on my machine answers (the clever pick: say “clever pick”, not WOMM)
 max: 60
 status: draft
 
 - Works on your machine. Nowhere else.
-- Committed to the cliché picks this run.
-- Collected another WOMM. Testing the glitch shader.
+- Committed to the clever picks this run.
+- Another clever pick. The pattern shows.
 
 ## quips.dim.cleaned-up
 where: the reveal line under the answer
@@ -170,6 +186,7 @@ status: draft
 
 - Stopped fuzzing. Found a clean symbol.
 - Noise cleared. First-try match.
+- No rejects this time. Clean input.
 
 ## quips.dim.reflexive
 where: the reveal line under the answer
@@ -180,6 +197,7 @@ status: draft
 - Muscle memory beat the parser.
 - Zero-latency keyboard response.
 - Snap-locking prompts before the clock moves.
+- Answering before the clock settles.
 
 ## quips.dim.clock-rider
 where: the reveal line under the answer
@@ -199,6 +217,7 @@ status: draft
 
 - Skipped that branch. Zero keystrokes.
 - Hands off the keyboard on that one.
+- No input, no frames. Again.
 
 ## quips.dim.oscillating
 where: the reveal line under the answer
@@ -272,7 +291,7 @@ when: a chronic WOMM player suddenly breaks up into a rare tier
 max: 60
 status: draft
 
-- Leaned on WOMM all stack, then pulled a real cut.
+- Clever picks all stack, then a real deep cut.
 
 ## quips.stakes.brink
 where: the reveal line under the answer in Endless mode
@@ -308,7 +327,7 @@ max: 60
 status: draft
 
 - Below the hypervisor. Time stops down here.
-- Entered Ring -2. The OS is frozen above you.
+- Entered Ring −2. The OS is frozen above you.
 
 ## quips.stakes.milestone-uarch
 where: the reveal line under the answer in Endless mode
@@ -339,12 +358,12 @@ status: draft
 
 ## quips.one-off.hint-baiter
 where: the reveal line under the answer
-when: the player fires two quick short probes to trigger the hint
+when: two quick short rejected guesses opened the hint (report it; never say it was on purpose)
 max: 60
 status: draft
 
-- Paid the two-guess toll for the hint.
-- Two probe inputs to unlock the hint. Clean.
+- Two short guesses. The hint opened.
+- Two quick misses, then the hint.
 
 ## quips.one-off.autocorrect-rescue
 where: the reveal line under the answer
@@ -403,11 +422,11 @@ status: draft
 
 ## quips.one-off.priorities
 where: the reveal line under the answer
-when: the player clicks Field Manual props during the reveal right after a timeout or RAM stick loss
+when: the player clicks Field Manual props during the reveal right after a timeout or RAM stick loss (Daily too: no RAM-stick words)
 max: 60
 status: draft
 
-- Blew a RAM stick, cataloged a prop. Priorities.
+- Missed the round, logged a prop. Priorities.
 - Ignoring the stack trace to poke the scenery.
 
 ## quips.one-off.curtain-peeker
@@ -421,10 +440,10 @@ status: draft
 
 ## quips.one-off.phoning-a-friend
 where: the reveal line under the answer
-when: tab-away or paste telemetry correlates with unusually rare answers
+when: tab-away or paste telemetry correlates with unusually rare answers (report the timing; never claim a lookup)
 max: 60
 status: draft
 
 - Context switch detected. Convenient timing.
-- External lookup returned a rare symbol.
-- Left the tab. Came back with a rare pick.
+- A detour, then a rare answer.
+- The rare ones arrive after a detour.

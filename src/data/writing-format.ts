@@ -13,7 +13,7 @@
  *   {guess}: Not accepted
  *
  * - A string is a `## <key>` heading, metadata lines, a blank line, then the text. Keys are dotted lower-case words
- *   (`reveal.quip.leak`) and start with the file's name plus a dot: reveal.md holds `reveal.*`.
+ *   (`quips.neutral.leak`) and start with the file's name plus a dot: quips.md holds `quips.*`.
  * - Metadata: `where:`, `when:` and `status:` are required; `max:` (most characters of any one text, `{vars}` counted
  *   as written) and `vars:` (the `{names}` the text may use, comma separated) are optional.
  *   `status` is `draft` (an agent wrote it) or `owner` (the owner wrote it by hand; an agent never overwrites it).

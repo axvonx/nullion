@@ -1,5 +1,5 @@
 import type { TierId } from '../core/tiers';
-import { variants } from '../text';
+import { text, variants } from '../text';
 
 export type QuipTier = TierId | 'timeout';
 export type QuipMode = 'daily' | 'endless';
@@ -17,6 +17,9 @@ export const TIER_RANK: Record<QuipTier, number> = {
 };
 
 const RARE_TIERS = new Set<QuipTier>(['race', 'heisenbug', 'bitflip']);
+
+/** Confidence for Daily's three-in-a-row deep rule (the floor is 0.45). */
+const DAILY_DEEP_CONF = 0.6;
 
 export interface RoundTelemetry {
   roundIdx: number;
@@ -192,7 +195,7 @@ export const NEUTRAL_QUIPS: Record<QuipTier, readonly string[]> = {
   race: variants('quips.neutral.race'),
   heisenbug: variants('quips.neutral.heisenbug'),
   bitflip: variants('quips.neutral.bitflip'),
-  timeout: variants('quips.neutral.timeout'),
+  timeout: [text('reveal.timeout.line')],
 };
 
 export const DIM_QUIPS: Record<string, readonly string[]> = {
@@ -546,6 +549,14 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
     const extD = extSh >= extDp ? extSh : extDp;
     depthPole = extSh >= extDp ? 'shallow' : 'deep';
     cDepthId = rampD * extD * stability(sigSlow(state.depth));
+
+    // Daily has 7 rounds: the ramp above rarely gets a strong player to "deep" in time. Three answered rounds in a row
+    // at Memory leak or deeper (x >= 0.4) count as deep on their own.
+    const last3 = state.depth.history.slice(-3);
+    if (state.mode === 'daily' && last3.length === 3 && last3.every((x) => x >= 0.4) && cDepthId < DAILY_DEEP_CONF) {
+      cDepthId = DAILY_DEEP_CONF;
+      depthPole = 'deep';
+    }
 
     if (state.mode === 'endless' && state.depth.n >= 18 && state.depth.peak6Avg - state.depth.uSlow >= 0.28) {
       cDepthBrk = Math.max(cDepthBrk, 0.58);
@@ -922,7 +933,8 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
       return `Answered in ${Math.round(answerSec * 10) / 10}s (${Math.round(timeFrac * 100)}% of clock; needs >= 55% and >= 11s)`;
     if (key === 'reflexive' && timeFrac > 0.45) return `Answered in ${Math.round(timeFrac * 100)}% of clock (needs <= 45%)`;
     if (key === 'shallow' && rank > 2) return `Tier too deep for shallow (${tier})`;
-    if (key === 'deep' && rank < 4) return `Needs Race+ this round (got ${tier})`;
+    if (key === 'deep' && rank < (state.mode === 'daily' ? 3 : 4))
+      return `Needs ${state.mode === 'daily' ? 'Memory leak' : 'Race'}+ this round (got ${tier})`;
     if (key === 'break-up' && rank < 3) return `Needs Memory leak+ for break-up (got ${tier})`;
     if (key === 'break-down' && rank > 3) return `Tier too deep for break-down (${tier})`;
     return null;
