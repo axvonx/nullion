@@ -4,7 +4,7 @@ A daily computing trivia game in the style of krillion.io. There are 7 prompts a
 
 Current stage: **offline playtest prototype.** The open question is which answer dataset and rarity strategy to use, and playtesting decides it. Don't build backend infrastructure before playtests justify it.
 
-The owner's open review queue (content approvals, naming, writing, feel checks) is `REVIEW.md`; check it first. What's next lives in `ROADMAP.md`; the next milestone is question and answer generation.
+The owner's open review queue (content approvals, naming, writing, feel checks) is `REVIEW.md`; check it first. Review sheets (`REVIEW-*.md`) are always presented in priority order, with reasons and examples per item; the format is in `docs/review-sheets.md` (WIP). What's next lives in `ROADMAP.md`; the next milestone is question and answer generation.
 
 **This file loads every session, so it holds only commands, conventions, locked decisions and pointers.** Feature reference lives in `docs/` (map below). `src/docs.test.ts` fails if this file grows past 16 KB: move detail to the matching doc instead of adding it here.
 

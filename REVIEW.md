@@ -4,6 +4,17 @@ Written 2026-11-27, updated at version 0.3.0-alpha. Things only the owner can de
 items as they're done; tell Claude which ones passed and it does the mechanical part (approving, moving files,
 re-running the pipeline).
 
+## Review sheets, most important first
+
+Format: `docs/review-sheets.md` (WIP). Each sheet is ranked inside too: read from the top, stop anywhere.
+
+1. **`REVIEW-categories.md`: new categories, round 2 (2026-12-02).** 105 drafted, 50 ticked as recommended, each with
+   examples, picks, source, reasons and risks. It also proposes new domains (security-crypto and history now) and a
+   calendar fix (backup-tool replaces the retired erasure-code on World Backup Day). Tick, then tell Claude to build.
+2. `REVIEW-picks.md`: Works on my machine round 2 for every category (2026-11-30). Still links to `/tmp`; skip it if
+   it's already applied.
+3. `REVIEW-merges.md`: duplicate-answer merges in approved categories (small). Still links to `/tmp`.
+
 ## 0. Content decisions to confirm (the 11 categories approved 2026-11-27)
 
 Left from the approvals:
