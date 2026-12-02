@@ -1,4 +1,4 @@
-import { VERSION_LABEL } from '../version';
+import { BANK_LABEL, BANK_URL, VERSION_LABEL } from '../version';
 import { enforce } from '../core/enforce';
 import { prefs, type Prefs } from '../prefs';
 import { normalizeVolume, sound, type VolumeLevel } from '../audio/sound';
@@ -404,7 +404,13 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement) {
   foot.className = 'settings-foot';
   const build = document.createElement('div');
   build.className = 'build-tag prefs-build';
-  build.textContent = VERSION_LABEL;
+  const bank = document.createElement('a');
+  bank.href = BANK_URL;
+  bank.target = '_blank';
+  bank.rel = 'noopener';
+  bank.textContent = BANK_LABEL;
+  bank.title = 'The answer bank this build plays';
+  build.append(`${VERSION_LABEL} · `, bank);
   foot.append(build);
   modal.body.append(foot);
 

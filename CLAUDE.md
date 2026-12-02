@@ -10,12 +10,19 @@ The owner's open review queue (content approvals, naming, writing, feel checks) 
 
 ## Version
 
-`package.json`'s `version` is the one source (semver, `0.x`; the pre-release tag is the stage: `0.4.0-alpha`). Code reads it from `src/version.ts` (`VERSION`, `STAGE`, `VERSION_LABEL`); it shows on the title screen, in Settings, at the foot of the end card, and as `nullion.version` in the browser console. Rules (owner, 2026-11-30; versioning had stalled because "release-worthy" never prompted anyone):
+Two tracks (owner, 2026-12-02: one number had mixed bank growth with game changes).
 
-- **Player-visible** means the shipped build changes: `src/` outside `src/debug/` and tests, `writing/`, the art, or the approved bank (categories, tiers, picks, aliases). Scripts, docs, `design/`, drafts, the debug build and tests are not.
+- **Game version:** `package.json`'s `version` (semver, `0.x`; the pre-release tag is the stage: `0.4.0-alpha`), read from `src/version.ts` (`VERSION`, `STAGE`, `VERSION_LABEL`).
+- **Bank version:** derived, never bumped. It is the date and hash of the last commit touching `bank/` (`vite.config.ts` → `BANK`, `BANK_LABEL` "bank 2026-11-30", `+dirty` for uncommitted bank edits; `BANK_URL` links the commit's bank). A shallow clone fails the build, so CI checks out with `fetch-depth: 0`.
+- **Where they show:** the game version on the title; both in Settings, at the foot of the end card, in missed-answer reports (`BUILD_LINE`) and as `nullion.version` / `nullion.bank` in the console.
+
+Game-version rules (owner, 2026-11-30; versioning had stalled because "release-worthy" never prompted anyone):
+
+- **Player-visible** means the shipped game changes: `src/` outside `src/debug/` and tests, `writing/`, or the art. Bank content (categories, tiers, picks, aliases) is the bank version's and needs no line or bump. Scripts, docs, `design/`, drafts, the debug build and tests are neither.
 - **Same commit:** a player-visible commit adds one line under `## Unreleased` in `CHANGELOG.md`.
-- **Which bump**, read off Unreleased: **minor** for a new mode, screen or feature, a rule change that alters results (scoring, tiers, layers, matching), a save-format change, or **25+ newly approved categories**; **patch** for fixes and content corrections only (aliases, tier moves, pick swaps, copy); none otherwise.
+- **Which bump**, read off Unreleased: **minor** for a new mode, screen or feature, a rule change that alters results (scoring, the tier table, layers, matching), or a save-format change; **patch** for fixes and copy only; none otherwise.
 - **Call it out, proactively:** when a task the owner calls done leaves player-visible lines in Unreleased, and before any push, say in one line which bump it warrants and why, and ask. Cutting it: the version in `package.json` and `package-lock.json` (its two root fields; when another session has those files uncommitted, stage only the version lines), Unreleased moves under `## <version> — <date>`, tag `v<version>`. The tag and its push wait for the owner's yes.
+- **Player-facing release notes** don't exist yet; when they do, their prose lives in `writing/` like all the game's words (`CHANGELOG.md` is the dev log).
 - **Stages** (alpha, beta, 1.0) are not pre-set goals or checklists: they are moments the owner and Claude decide together. Never propose one from a bar being met.
 
 ## Commands

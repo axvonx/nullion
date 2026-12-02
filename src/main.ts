@@ -1,5 +1,5 @@
 import { text } from './text';
-import { VERSION } from './version';
+import { BANK, VERSION } from './version';
 import '@fontsource/silkscreen/400.css';
 import '@fontsource/vt323/400.css';
 import './style.css';
@@ -82,7 +82,7 @@ async function boot() {
   sound.setMode(prefs.get().sound);
   sound.setVolume(prefs.get().volume);
   // `nullion.version` in the browser console says which build is running (quote it in bug reports).
-  (window as unknown as { nullion: { version: string } }).nullion = { version: VERSION };
+  (window as unknown as { nullion: { version: string; bank: typeof BANK } }).nullion = { version: VERSION, bank: BANK };
   window.addEventListener('pointerdown', () => sound.unlock(), { once: true });
   window.addEventListener('keydown', () => sound.unlock(), { once: true });
 

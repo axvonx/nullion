@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 import { readdirSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { defineConfig, type Plugin } from 'vitest/config';
@@ -91,10 +92,26 @@ function writingFiles(): Plugin {
 // base './' so the build works from any GitHub Pages path (user.github.io/nullion/ or a custom domain).
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')) as { version: string };
 
+const git = (...args: string[]): string => execFileSync('git', args, { encoding: 'utf8' }).trim();
+
+/**
+ * The bank's version: the date and hash of the last commit that touched bank/, with `dirty` when bank/ has
+ * uncommitted changes. Derived, never bumped by hand. A shallow clone would silently date the bank by whatever
+ * commit was checked out, so it fails the build instead (CI needs `fetch-depth: 0`).
+ */
+function bankVersion(): { date: string; sha: string; dirty: boolean } {
+  if (git('rev-parse', '--is-shallow-repository') === 'true') {
+    throw new Error('bank version: shallow git clone; fetch the full history (actions/checkout fetch-depth: 0)');
+  }
+  const [date, sha] = git('log', '-1', '--format=%cs %H', '--', 'bank/').split(' ');
+  if (!date || !sha) throw new Error('bank version: no commit touches bank/');
+  return { date, sha, dirty: git('status', '--porcelain', '--', 'bank/') !== '' };
+}
+
 export default defineConfig({
   base: './',
-  // The version lives in package.json only; src/version.ts is where the code reads it.
-  define: { __APP_VERSION__: JSON.stringify(pkg.version) },
+  // The version lives in package.json only, the bank's in git; src/version.ts is where the code reads them.
+  define: { __APP_VERSION__: JSON.stringify(pkg.version), __BANK_VERSION__: JSON.stringify(bankVersion()) },
   plugins: [manualFiles(), writingFiles()],
   test: { environment: 'node' },
 });

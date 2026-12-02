@@ -5,7 +5,7 @@ import { manualStore } from '../game/manual';
 import { LOOK_SLOTS, looks, type LookSlot } from '../looks';
 import { DEFAULT_SETTINGS, settings, type Settings } from '../settings';
 import { FORM_IDS, FORM_NAMES, type FormId } from '../ui/forms';
-import { VERSION_LABEL } from '../version';
+import { BANK_LABEL, VERSION_LABEL } from '../version';
 import { GLITCH_LINES, TABLE_CHECK_ANIMS, type Demos } from './demos';
 import type { DebugHooks, StackChoice } from './menu';
 import { playerMode } from './player-mode';
@@ -295,7 +295,7 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
         return `${cur.question.prompt} (${es.length})\n${es.map((e) => `${e.name} · ${TIERS[e.tier].name}`).join('\n')}`;
       },
     },
-    { id: 'data.version', group: 'Data', label: 'Build', kind: 'readout', keywords: 'version', text: () => VERSION_LABEL },
+    { id: 'data.version', group: 'Data', label: 'Build', kind: 'readout', keywords: 'version', text: () => `${VERSION_LABEL} · ${BANK_LABEL}` },
   ];
 
   return [...run, ...world, ...lookEntries, ...events, ...quipEntries, ...data];

@@ -1,9 +1,11 @@
+import { BUILD_LINE, REPO_URL } from '../version';
+
 /**
  * Prefilled GitHub Issue links for missed-answer reports and question suggestions.
  * Locked design decision (CLAUDE.md): reports go through GitHub Issues and are never auto-accepted.
  */
 
-export const REPO_ISSUES_URL = 'https://github.com/axvonx/nullion/issues/new';
+export const REPO_ISSUES_URL = `${REPO_URL}/issues/new`;
 
 export function missedAnswerUrl(opts: { prompt?: string; guesses?: readonly string[]; puzzle?: number }): string {
   const params = new URLSearchParams();
@@ -15,6 +17,8 @@ export function missedAnswerUrl(opts: { prompt?: string; guesses?: readonly stri
     opts.guesses?.length ? `**Guess(es):** ${opts.guesses.join(', ')}` : '**Guess(es):** ',
     '',
     '**Why it should be accepted (optional):**',
+    '',
+    `**Build:** ${BUILD_LINE}`,
   ].filter((l) => l !== undefined);
   params.set('labels', 'missed-answer');
   params.set('title', title);

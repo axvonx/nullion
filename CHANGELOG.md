@@ -1,11 +1,14 @@
 # Changelog
 
-The version lives in `package.json` (read by `src/version.ts`; shown on the title screen, in Settings, at the foot
-of the end card, and as `nullion.version` in the browser console). Semver, `0.x`; the pre-release tag is the stage.
-The rules (what counts as player-visible, a line here in the same commit, minor vs patch, 25 categories make a minor)
-are in CLAUDE.md's Version section. Stages are decided together when the time comes, not by pre-set bars.
+The game's version lives in `package.json` (read by `src/version.ts`). Semver, `0.x`; the pre-release tag is the
+stage. The answer bank has its own derived version (the date of the last commit touching `bank/`), so bank content
+gets no lines here from 0.5.0 on; earlier releases list it. The rules are in CLAUDE.md's Version section. This is the
+dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
+
+- The answer bank has its own version (the date of its last change), shown next to the game's in Settings and on
+  the end card, and stamped into missed-answer reports.
 
 - **Answer sheet search:** each end-card row's drop-down has a search box over all of the prompt's answers (aliases too) and a column of tier tabs, shallowest at the top and Bit Flip at the bottom; hover or tap a tab to see its name.
 
