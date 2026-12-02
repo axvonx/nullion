@@ -1,0 +1,21 @@
+--- sonnet call, 72s, exit 0, prompt 9487 chars, stdout 17770 chars
+ExAllocatePool3"],"depth":"deep"},
+{"name":"IoCompleteRequest","aliases":["IofCompleteRequest","IoCallDriver"],"depth":"deep"},
+{"name":"KeInitializeEvent","aliases":["KeSetEvent","KeWaitForSingleObject"],"depth":"deep"},
+{"name":"PsSetCreateProcessNotifyRoutine","aliases":["PsSetCreateProcessNotifyRoutineEx","PsSetLoadImageNotifyRoutine"],"depth":"deep"},
+{"name":"ObRegisterCallbacks","aliases":["ObUnRegisterCallbacks"],"depth":"deep"},
+{"name":"MmMapIoSpace","aliases":["MmUnmapIoSpace"],"depth":"deep"},
+{"name":"IoAllocateMdl","aliases":["MmProbeAndLockPages","IoFreeMdl"],"depth":"deep"},
+{"name":"KeAcquireSpinLock","aliases":["KeReleaseSpinLock","KeInitializeSpinLock"],"depth":"deep"},
+{"name":"PsCreateSystemThread","aliases":["PsTerminateSystemThread"],"depth":"deep"},
+{"name":"ZwOpenKey","aliases":["ZwQueryValueKey","ZwSetValueKey"],"depth":"deep"},
+{"name":"ExInitializeResourceLite","aliases":["ExAcquireResourceExclusiveLite"],"depth":"deep"},
+{"name":"IoBuildDeviceIoControlRequest","aliases":["IoBuildSynchronousFsdRequest"],"depth":"deep"},
+{"name":"ProbeForRead","aliases":["ProbeForWrite"],"depth":"deep"},
+{"name":"KeQueryPerformanceCounter","aliases":["KeQuerySystemTime"],"depth":"deep"}
+],"sources":[
+{"kind":"github","ref":"MicrosoftDocs/windows-driver-docs-ddi","path":"wdk-ddi-src/content/wdm","why":"WDM kernel routine docs"},
+{"kind":"github","ref":"MicrosoftDocs/windows-driver-docs-ddi","path":"wdk-ddi-src/content/ntifs","why":"file system kernel routines"}
+]}
+]}
+stderr: usage: 5468 in, 13353 out

@@ -1,0 +1,544 @@
+{
+ "cid": "ci-service",
+ "writer": "claude-opus-5-5",
+ "prompt": "Name a continuous integration service",
+ "probe_size": 59,
+ "head_how": "14 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "GitHub Actions",
+  "Semaphore",
+  "Jenkins",
+  "Bamboo",
+  "QuickBuild",
+  "Abstruse CI",
+  "Woodpecker CI",
+  "Tekton",
+  "Concourse",
+  "Dagger",
+  "Prow",
+  "Zuul",
+  "Visual Studio App Center",
+  "Tinderbox"
+ ],
+ "head_missing": [
+  "Abstruse CI"
+ ],
+ "share": 0.929,
+ "all_share": 0.864,
+ "probe": [
+  {
+   "name": "GitHub Actions",
+   "aliases": [
+    "GHA",
+    "gh actions",
+    "github-actions"
+   ],
+   "sub_kind": "Hosted CI services",
+   "depth": "common"
+  },
+  {
+   "name": "CircleCI",
+   "aliases": [
+    "Circle CI",
+    "Circle"
+   ],
+   "sub_kind": "Hosted CI services",
+   "depth": "common"
+  },
+  {
+   "name": "Travis CI",
+   "aliases": [
+    "Travis",
+    "travis-ci",
+    "TravisCI"
+   ],
+   "sub_kind": "Hosted CI services",
+   "depth": "common"
+  },
+  {
+   "name": "Bitbucket Pipelines",
+   "aliases": [
+    "BB Pipelines",
+    "bitbucket-pipelines"
+   ],
+   "sub_kind": "Hosted CI services",
+   "depth": "common"
+  },
+  {
+   "name": "Semaphore",
+   "aliases": [
+    "Semaphore CI",
+    "SemaphoreCI"
+   ],
+   "sub_kind": "Hosted CI services",
+   "depth": "mid"
+  },
+  {
+   "name": "Codeship",
+   "aliases": [
+    "CodeShip",
+    "CloudBees CodeShip"
+   ],
+   "sub_kind": "Hosted CI services",
+   "depth": "mid"
+  },
+  {
+   "name": "Cirrus CI",
+   "aliases": [
+    "Cirrus",
+    "CirrusCI"
+   ],
+   "sub_kind": "Hosted CI services",
+   "depth": "mid"
+  },
+  {
+   "name": "Harness CI",
+   "aliases": [
+    "Harness CI Enterprise",
+    "Harness"
+   ],
+   "sub_kind": "Hosted CI services",
+   "depth": "mid"
+  },
+  {
+   "name": "Buddy",
+   "aliases": [
+    "Buddy.Works",
+    "Buddy CI"
+   ],
+   "sub_kind": "Hosted CI services",
+   "depth": "deep"
+  },
+  {
+   "name": "Codefresh",
+   "aliases": [
+    "Codefresh CI"
+   ],
+   "sub_kind": "Hosted CI services",
+   "depth": "deep"
+  },
+  {
+   "name": "Jenkins",
+   "aliases": [
+    "Jenkins CI"
+   ],
+   "sub_kind": "Self-hosted CI servers",
+   "depth": "common"
+  },
+  {
+   "name": "TeamCity",
+   "aliases": [
+    "JetBrains TeamCity",
+    "Team City"
+   ],
+   "sub_kind": "Self-hosted CI servers",
+   "depth": "common"
+  },
+  {
+   "name": "Bamboo",
+   "aliases": [
+    "Atlassian Bamboo"
+   ],
+   "sub_kind": "Self-hosted CI servers",
+   "depth": "common"
+  },
+  {
+   "name": "Buildbot",
+   "aliases": [
+    "Build Bot"
+   ],
+   "sub_kind": "Self-hosted CI servers",
+   "depth": "mid"
+  },
+  {
+   "name": "GoCD",
+   "aliases": [
+    "Go CD",
+    "ThoughtWorks Go",
+    "Go.CD"
+   ],
+   "sub_kind": "Self-hosted CI servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Laminar",
+   "aliases": [
+    "Laminar CI"
+   ],
+   "sub_kind": "Self-hosted CI servers",
+   "depth": "deep"
+  },
+  {
+   "name": "QuickBuild",
+   "aliases": [
+    "PMEase QuickBuild"
+   ],
+   "sub_kind": "Self-hosted CI servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Abstruse CI",
+   "aliases": [
+    "Abstruse"
+   ],
+   "sub_kind": "Self-hosted CI servers",
+   "depth": "deep"
+  },
+  {
+   "name": "CloudBees CI",
+   "aliases": [
+    "CloudBees Core",
+    "CloudBees Jenkins Enterprise"
+   ],
+   "sub_kind": "Self-hosted CI servers",
+   "depth": "deep"
+  },
+  {
+   "name": "GitLab CI",
+   "aliases": [
+    "GitLab CI/CD",
+    "gitlab-ci",
+    "GitLabCI"
+   ],
+   "sub_kind": "Platform-built CI",
+   "depth": "common"
+  },
+  {
+   "name": "Azure Pipelines",
+   "aliases": [
+    "Azure DevOps Pipelines",
+    "VSTS Build",
+    "Azure Pipeline"
+   ],
+   "sub_kind": "Platform-built CI",
+   "depth": "common"
+  },
+  {
+   "name": "Gitea Actions",
+   "aliases": [
+    "Gitea CI"
+   ],
+   "sub_kind": "Platform-built CI",
+   "depth": "mid"
+  },
+  {
+   "name": "Woodpecker CI",
+   "aliases": [
+    "Woodpecker"
+   ],
+   "sub_kind": "Platform-built CI",
+   "depth": "mid"
+  },
+  {
+   "name": "Forgejo Actions",
+   "aliases": [
+    "Forgejo CI"
+   ],
+   "sub_kind": "Platform-built CI",
+   "depth": "deep"
+  },
+  {
+   "name": "SourceHut builds",
+   "aliases": [
+    "builds.sr.ht",
+    "sr.ht builds"
+   ],
+   "sub_kind": "Platform-built CI",
+   "depth": "deep"
+  },
+  {
+   "name": "AWS CodeBuild",
+   "aliases": [
+    "CodeBuild",
+    "Amazon CodeBuild"
+   ],
+   "sub_kind": "Cloud build services",
+   "depth": "common"
+  },
+  {
+   "name": "Google Cloud Build",
+   "aliases": [
+    "Cloud Build",
+    "GCB",
+    "GCP Cloud Build"
+   ],
+   "sub_kind": "Cloud build services",
+   "depth": "common"
+  },
+  {
+   "name": "Heroku CI",
+   "aliases": [
+    "HerokuCI"
+   ],
+   "sub_kind": "Cloud build services",
+   "depth": "mid"
+  },
+  {
+   "name": "Drone",
+   "aliases": [
+    "Drone CI",
+    "drone.io"
+   ],
+   "sub_kind": "Pipeline and workflow engines run for CI",
+   "depth": "mid"
+  },
+  {
+   "name": "Tekton",
+   "aliases": [
+    "Tekton Pipelines",
+    "Tekton CI"
+   ],
+   "sub_kind": "Pipeline and workflow engines run for CI",
+   "depth": "mid"
+  },
+  {
+   "name": "Concourse",
+   "aliases": [
+    "Concourse CI"
+   ],
+   "sub_kind": "Pipeline and workflow engines run for CI",
+   "depth": "mid"
+  },
+  {
+   "name": "Argo Workflows",
+   "aliases": [
+    "Argo Workflow"
+   ],
+   "sub_kind": "Pipeline and workflow engines run for CI",
+   "depth": "mid"
+  },
+  {
+   "name": "Jenkins X",
+   "aliases": [
+    "JenkinsX",
+    "jx"
+   ],
+   "sub_kind": "Pipeline and workflow engines run for CI",
+   "depth": "mid"
+  },
+  {
+   "name": "Agola",
+   "aliases": [
+    "Agola CI"
+   ],
+   "sub_kind": "Pipeline and workflow engines run for CI",
+   "depth": "deep"
+  },
+  {
+   "name": "Dagger",
+   "aliases": [
+    "Dagger CI",
+    "dagger.io"
+   ],
+   "sub_kind": "Pipeline and workflow engines run for CI",
+   "depth": "deep"
+  },
+  {
+   "name": "Buildkite",
+   "aliases": [
+    "Build Kite"
+   ],
+   "sub_kind": "Gating and build-farm systems",
+   "depth": "common"
+  },
+  {
+   "name": "Prow",
+   "aliases": [
+    "Kubernetes Prow"
+   ],
+   "sub_kind": "Gating and build-farm systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Zuul",
+   "aliases": [
+    "Zuul CI",
+    "Zuul Gating"
+   ],
+   "sub_kind": "Gating and build-farm systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Hydra",
+   "aliases": [
+    "Nix Hydra",
+    "NixOS Hydra"
+   ],
+   "sub_kind": "Gating and build-farm systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Strider CI",
+   "aliases": [
+    "Strider"
+   ],
+   "sub_kind": "Gating and build-farm systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Taskcluster",
+   "aliases": [
+    "Mozilla Taskcluster",
+    "TaskCluster"
+   ],
+   "sub_kind": "Gating and build-farm systems",
+   "depth": "deep"
+  },
+  {
+   "name": "LUCI",
+   "aliases": [
+    "Chromium LUCI",
+    "LUCI CI"
+   ],
+   "sub_kind": "Gating and build-farm systems",
+   "depth": "deep"
+  },
+  {
+   "name": "KernelCI",
+   "aliases": [
+    "Kernel CI"
+   ],
+   "sub_kind": "Gating and build-farm systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Xcode Cloud",
+   "aliases": [
+    "XcodeCloud"
+   ],
+   "sub_kind": "Mobile and app CI",
+   "depth": "common"
+  },
+  {
+   "name": "Bitrise",
+   "aliases": [
+    "Bitrise CI",
+    "Bitrise.io"
+   ],
+   "sub_kind": "Mobile and app CI",
+   "depth": "mid"
+  },
+  {
+   "name": "Codemagic",
+   "aliases": [
+    "Codemagic CI",
+    "Nevercode"
+   ],
+   "sub_kind": "Mobile and app CI",
+   "depth": "mid"
+  },
+  {
+   "name": "AppVeyor",
+   "aliases": [
+    "App Veyor",
+    "AppVeyor CI"
+   ],
+   "sub_kind": "Mobile and app CI",
+   "depth": "mid"
+  },
+  {
+   "name": "Visual Studio App Center",
+   "aliases": [
+    "App Center",
+    "AppCenter",
+    "Visual Studio App Center Build"
+   ],
+   "sub_kind": "Mobile and app CI",
+   "depth": "mid"
+  },
+  {
+   "name": "Xcode Server",
+   "aliases": [
+    "Xcode Bots",
+    "Xcode Server Bots"
+   ],
+   "sub_kind": "Mobile and app CI",
+   "depth": "deep"
+  },
+  {
+   "name": "Ionic Appflow",
+   "aliases": [
+    "Appflow"
+   ],
+   "sub_kind": "Mobile and app CI",
+   "depth": "deep"
+  },
+  {
+   "name": "EAS Build",
+   "aliases": [
+    "Expo EAS Build",
+    "Expo EAS"
+   ],
+   "sub_kind": "Mobile and app CI",
+   "depth": "deep"
+  },
+  {
+   "name": "Hudson",
+   "aliases": [
+    "Hudson CI"
+   ],
+   "sub_kind": "Historical CI servers",
+   "depth": "common"
+  },
+  {
+   "name": "CruiseControl",
+   "aliases": [
+    "Cruise Control",
+    "CruiseControl.NET",
+    "CCNet"
+   ],
+   "sub_kind": "Historical CI servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Tinderbox",
+   "aliases": [
+    "Mozilla Tinderbox"
+   ],
+   "sub_kind": "Historical CI servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Apache Continuum",
+   "aliases": [
+    "Continuum"
+   ],
+   "sub_kind": "Historical CI servers",
+   "depth": "deep"
+  },
+  {
+   "name": "AnthillPro",
+   "aliases": [
+    "Anthill",
+    "Anthill Pro"
+   ],
+   "sub_kind": "Historical CI servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Apache Gump",
+   "aliases": [
+    "Gump"
+   ],
+   "sub_kind": "Historical CI servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Shippable",
+   "aliases": [
+    "Shippable CI"
+   ],
+   "sub_kind": "Historical CI servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Wercker",
+   "aliases": [
+    "Wercker CI",
+    "Oracle Wercker"
+   ],
+   "sub_kind": "Historical CI servers",
+   "depth": "deep"
+  }
+ ]
+}

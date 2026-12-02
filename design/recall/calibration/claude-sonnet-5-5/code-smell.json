@@ -1,0 +1,748 @@
+{
+ "cid": "code-smell",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a code smell",
+ "probe_size": 83,
+ "head_how": "19 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "God Class",
+  "Message Chains",
+  "Inappropriate Intimacy",
+  "Insider Trading",
+  "Spaghetti Code",
+  "Copy-Paste Programming",
+  "Cargo Cult Programming",
+  "Golden Hammer",
+  "Big Ball of Mud",
+  "Not Invented Here",
+  "Hard Coding",
+  "Ravioli Code",
+  "Lasagna Code",
+  "Poltergeists",
+  "Object Orgy",
+  "Input Kludge",
+  "N+1 Query Problem",
+  "Jaywalking",
+  "Metadata Tribbles"
+ ],
+ "head_missing": [
+  "Input Kludge",
+  "N+1 Query Problem"
+ ],
+ "share": 0.895,
+ "all_share": 0.795,
+ "probe": [
+  {
+   "name": "Long Method",
+   "aliases": [
+    "Long Function",
+    "Large Method",
+    "Long Procedure"
+   ],
+   "sub_kind": "Bloaters",
+   "depth": "common"
+  },
+  {
+   "name": "God Class",
+   "aliases": [
+    "God Object",
+    "The Blob",
+    "Blob",
+    "Brain Class"
+   ],
+   "sub_kind": "Bloaters",
+   "depth": "common"
+  },
+  {
+   "name": "Large Class",
+   "aliases": [
+    "Big Class",
+    "Huge Class",
+    "Bloated Class"
+   ],
+   "sub_kind": "Bloaters",
+   "depth": "common"
+  },
+  {
+   "name": "Long Parameter List",
+   "aliases": [
+    "Too Many Parameters",
+    "Long Argument List",
+    "Many Parameters"
+   ],
+   "sub_kind": "Bloaters",
+   "depth": "common"
+  },
+  {
+   "name": "Primitive Obsession",
+   "aliases": [
+    "Primitive Types Obsession"
+   ],
+   "sub_kind": "Bloaters",
+   "depth": "common"
+  },
+  {
+   "name": "Data Clumps",
+   "aliases": [
+    "Data Clump"
+   ],
+   "sub_kind": "Bloaters",
+   "depth": "mid"
+  },
+  {
+   "name": "Tramp Data",
+   "aliases": [
+    "Tramp Variable"
+   ],
+   "sub_kind": "Bloaters",
+   "depth": "deep"
+  },
+  {
+   "name": "Obscured Intent",
+   "aliases": [
+    "Obscure Intent"
+   ],
+   "sub_kind": "Bloaters",
+   "depth": "deep"
+  },
+  {
+   "name": "Switch Statements",
+   "aliases": [
+    "Switch Statement",
+    "Switch Smell",
+    "Repeated Switches"
+   ],
+   "sub_kind": "Object-orientation abusers",
+   "depth": "common"
+  },
+  {
+   "name": "Refused Bequest",
+   "aliases": [
+    "Refused Inheritance"
+   ],
+   "sub_kind": "Object-orientation abusers",
+   "depth": "mid"
+  },
+  {
+   "name": "Temporary Field",
+   "aliases": [
+    "Temporary Fields"
+   ],
+   "sub_kind": "Object-orientation abusers",
+   "depth": "mid"
+  },
+  {
+   "name": "Conditional Complexity",
+   "aliases": [
+    "Complex Conditionals",
+    "Complicated Conditionals"
+   ],
+   "sub_kind": "Object-orientation abusers",
+   "depth": "deep"
+  },
+  {
+   "name": "Alternative Classes with Different Interfaces",
+   "aliases": [
+    "Alternative Classes",
+    "Different Interfaces"
+   ],
+   "sub_kind": "Object-orientation abusers",
+   "depth": "deep"
+  },
+  {
+   "name": "Base Class Depends on Subclass",
+   "aliases": [
+    "Base Class Knows Derived"
+   ],
+   "sub_kind": "Object-orientation abusers",
+   "depth": "deep"
+  },
+  {
+   "name": "Class Data Should Be Private",
+   "aliases": [
+    "Public Class Data"
+   ],
+   "sub_kind": "Object-orientation abusers",
+   "depth": "deep"
+  },
+  {
+   "name": "Shotgun Surgery",
+   "aliases": [
+    "Shotgun Change"
+   ],
+   "sub_kind": "Change preventers",
+   "depth": "common"
+  },
+  {
+   "name": "Divergent Change",
+   "aliases": [
+    "Divergent Changes"
+   ],
+   "sub_kind": "Change preventers",
+   "depth": "mid"
+  },
+  {
+   "name": "Parallel Inheritance Hierarchies",
+   "aliases": [
+    "Parallel Inheritance",
+    "Parallel Hierarchies"
+   ],
+   "sub_kind": "Change preventers",
+   "depth": "mid"
+  },
+  {
+   "name": "Combinatorial Explosion",
+   "aliases": [
+    "Class Explosion"
+   ],
+   "sub_kind": "Change preventers",
+   "depth": "deep"
+  },
+  {
+   "name": "Solution Sprawl",
+   "aliases": [
+    "Sprawl"
+   ],
+   "sub_kind": "Change preventers",
+   "depth": "deep"
+  },
+  {
+   "name": "Yo-yo Problem",
+   "aliases": [
+    "Yo-yo Anti-pattern",
+    "Yoyo Problem",
+    "Yo Yo Problem"
+   ],
+   "sub_kind": "Change preventers",
+   "depth": "deep"
+  },
+  {
+   "name": "Duplicated Code",
+   "aliases": [
+    "Duplicate Code",
+    "Code Duplication",
+    "Copy Paste Code"
+   ],
+   "sub_kind": "Dispensables",
+   "depth": "common"
+  },
+  {
+   "name": "Dead Code",
+   "aliases": [
+    "Unused Code",
+    "Unreachable Code",
+    "Zombie Code"
+   ],
+   "sub_kind": "Dispensables",
+   "depth": "common"
+  },
+  {
+   "name": "Data Class",
+   "aliases": [
+    "Data Classes",
+    "Dumb Data Holder"
+   ],
+   "sub_kind": "Dispensables",
+   "depth": "common"
+  },
+  {
+   "name": "Lazy Class",
+   "aliases": [
+    "Freeloader",
+    "Lazy Element"
+   ],
+   "sub_kind": "Dispensables",
+   "depth": "mid"
+  },
+  {
+   "name": "Speculative Generality",
+   "aliases": [
+    "Speculative Design"
+   ],
+   "sub_kind": "Dispensables",
+   "depth": "mid"
+  },
+  {
+   "name": "Comments as Deodorant",
+   "aliases": [
+    "Comments",
+    "Excessive Comments"
+   ],
+   "sub_kind": "Dispensables",
+   "depth": "mid"
+  },
+  {
+   "name": "Oddball Solution",
+   "aliases": [
+    "Oddball"
+   ],
+   "sub_kind": "Dispensables",
+   "depth": "deep"
+  },
+  {
+   "name": "Feature Envy",
+   "aliases": [
+    "Envious Method"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "common"
+  },
+  {
+   "name": "Message Chains",
+   "aliases": [
+    "Message Chain",
+    "Train Wreck",
+    "Law of Demeter Violation"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "common"
+  },
+  {
+   "name": "Middle Man",
+   "aliases": [
+    "Middleman"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "mid"
+  },
+  {
+   "name": "Inappropriate Intimacy",
+   "aliases": [
+    "Intimacy",
+    "Excessive Coupling"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "mid"
+  },
+  {
+   "name": "Circular Dependency",
+   "aliases": [
+    "Cyclic Dependency",
+    "Circular Dependencies",
+    "Dependency Cycle"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "mid"
+  },
+  {
+   "name": "Incomplete Library Class",
+   "aliases": [
+    "Incomplete Library"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "deep"
+  },
+  {
+   "name": "Insider Trading",
+   "aliases": [
+    "Insider Trading Smell"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "deep"
+  },
+  {
+   "name": "Call Super",
+   "aliases": [
+    "Call Super Anti-pattern"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "deep"
+  },
+  {
+   "name": "BaseBean",
+   "aliases": [
+    "Base Bean"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "deep"
+  },
+  {
+   "name": "Sequential Coupling",
+   "aliases": [
+    "Temporal Coupling"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "deep"
+  },
+  {
+   "name": "Spaghetti Code",
+   "aliases": [
+    "Spaghetti",
+    "Spaghetti Programming"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "common"
+  },
+  {
+   "name": "Magic Number",
+   "aliases": [
+    "Magic Numbers",
+    "Unnamed Numerical Constant"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "common"
+  },
+  {
+   "name": "Copy-Paste Programming",
+   "aliases": [
+    "Copy Paste Programming",
+    "Copy and Paste Programming",
+    "Copypasta"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "common"
+  },
+  {
+   "name": "Cargo Cult Programming",
+   "aliases": [
+    "Cargo Cult",
+    "Cargo Culting"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "mid"
+  },
+  {
+   "name": "Golden Hammer",
+   "aliases": [
+    "Law of the Instrument",
+    "Silver Bullet"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "mid"
+  },
+  {
+   "name": "Lava Flow",
+   "aliases": [
+    "Lava Flow Anti-pattern"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "mid"
+  },
+  {
+   "name": "Big Ball of Mud",
+   "aliases": [
+    "Ball of Mud"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "mid"
+  },
+  {
+   "name": "Not Invented Here",
+   "aliases": [
+    "NIH Syndrome",
+    "Reinventing the Wheel"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "mid"
+  },
+  {
+   "name": "Hard Coding",
+   "aliases": [
+    "Hardcoding",
+    "Hard-coded Values"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "mid"
+  },
+  {
+   "name": "Magic String",
+   "aliases": [
+    "Magic Strings"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "mid"
+  },
+  {
+   "name": "Boat Anchor",
+   "aliases": [
+    "Boat Anchor Anti-pattern"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Action at a Distance",
+   "aliases": [
+    "Spooky Action at a Distance"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Ravioli Code",
+   "aliases": [
+    "Ravioli"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Lasagna Code",
+   "aliases": [
+    "Lasagna"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Poltergeists",
+   "aliases": [
+    "Poltergeist",
+    "Gypsy Wagon"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Gold Plating",
+   "aliases": [
+    "Goldplating"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Object Orgy",
+   "aliases": [
+    "Orgy"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Busy Waiting",
+   "aliases": [
+    "Busy Spin",
+    "Busy Loop"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Stovepipe",
+   "aliases": [
+    "Stovepipe System"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Input Kludge",
+   "aliases": [
+    "Kludge"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Programming by Permutation",
+   "aliases": [
+    "Programming by Accident",
+    "Voodoo Programming"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Soft Code",
+   "aliases": [
+    "Soft Coding"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Interface Bloat",
+   "aliases": [
+    "Fat Interface"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Magic Pushbutton",
+   "aliases": [
+    "Magic Push Button"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Coding by Exception",
+   "aliases": [
+    "Exception Driven Development"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Assertion Roulette",
+   "aliases": [
+    "Assertion Roulette Smell"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "mid"
+  },
+  {
+   "name": "Mystery Guest",
+   "aliases": [
+    "Mystery Guests"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "mid"
+  },
+  {
+   "name": "Eager Test",
+   "aliases": [
+    "Eager Tests"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "mid"
+  },
+  {
+   "name": "Fragile Test",
+   "aliases": [
+    "Brittle Test",
+    "Fragile Tests"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "mid"
+  },
+  {
+   "name": "Erratic Test",
+   "aliases": [
+    "Flaky Test",
+    "Flaky Tests",
+    "Nondeterministic Test"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "mid"
+  },
+  {
+   "name": "N+1 Query Problem",
+   "aliases": [
+    "N+1 Queries",
+    "N plus one"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "mid"
+  },
+  {
+   "name": "General Fixture",
+   "aliases": [
+    "General Fixtures"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "deep"
+  },
+  {
+   "name": "Lazy Test",
+   "aliases": [
+    "Lazy Tests"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "deep"
+  },
+  {
+   "name": "Resource Optimism",
+   "aliases": [
+    "Resource Optimism Smell"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "deep"
+  },
+  {
+   "name": "Indirect Testing",
+   "aliases": [
+    "Indirect Tests"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "deep"
+  },
+  {
+   "name": "Test Code Duplication",
+   "aliases": [
+    "Duplicated Test Code"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "deep"
+  },
+  {
+   "name": "Obscure Test",
+   "aliases": [
+    "Obscure Tests"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "deep"
+  },
+  {
+   "name": "Conditional Test Logic",
+   "aliases": [
+    "Test Logic in Conditionals"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "deep"
+  },
+  {
+   "name": "Jaywalking",
+   "aliases": [
+    "Jaywalking Anti-pattern",
+    "Comma Separated List Column"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "deep"
+  },
+  {
+   "name": "Index Shotgun",
+   "aliases": [
+    "Shotgun Indexing"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "deep"
+  },
+  {
+   "name": "Metadata Tribbles",
+   "aliases": [
+    "Tribbles"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "deep"
+  },
+  {
+   "name": "Polymorphic Associations",
+   "aliases": [
+    "Polymorphic Association",
+    "Dual Purpose Foreign Key"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "deep"
+  },
+  {
+   "name": "Entity-Attribute-Value",
+   "aliases": [
+    "EAV",
+    "Open Schema",
+    "Entity Attribute Value"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "deep"
+  },
+  {
+   "name": "Keyless Entry",
+   "aliases": [
+    "Missing Foreign Key"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "deep"
+  },
+  {
+   "name": "Naive Trees",
+   "aliases": [
+    "Naive Tree",
+    "Adjacency List Trees"
+   ],
+   "sub_kind": "Domain smells that experts name",
+   "depth": "deep"
+  }
+ ]
+}

@@ -35,6 +35,17 @@ def warnings(cid: str) -> list[str]:
     return [f"{k}: {v.get('detail', '')}".strip() for k, v in gates.items() if v.get("level") in ("warn", "fail")]
 
 
+def complete(cid: str) -> bool:
+    """Ready for picks: the report stage finished and no gate failed. A draft that failed a gate (head recall) still has
+    its first pins.json, but its tiers change when it is re-sourced, so its picks would be judged on the wrong bank."""
+    st = REPO / "scripts" / "bank" / "runs" / cid / "state.json"
+    if not st.exists():
+        return False
+    d = json.loads(st.read_text())
+    return (d.get("stages", {}).get("report") or {}).get("status") == "done" and \
+        not any(v.get("level") == "fail" for v in d.get("gates", {}).values())
+
+
 def block(cid: str) -> list[str]:
     b = pipeline.parse_bank(pipeline.bank_path(cid))
     o = pins(cid)
@@ -69,7 +80,7 @@ def main(ids: list[str]) -> int:
         ids = [p.stem for p in sorted((REPO / "bank").glob("*/*.md"))
                if p.parent.name not in ("reports", "links", "drafts") and p.name != "index.md"
                and pipeline.parse_bank(p)["status"] == "draft"
-               and (REPO / "scripts" / "bank" / "mined" / p.stem / "pins.json").exists()]
+               and (REPO / "scripts" / "bank" / "mined" / p.stem / "pins.json").exists() and complete(p.stem)]
         ids.sort(key=lambda c: (len(warnings(c)), c))
     out = ["# Picks review: Bit Flip and Works on my machine for draft categories", "",
            f"{len(ids)} drafts (regenerate: `python3 -I scripts/bank/picks-review.py`; format: `docs/review-sheets.md`).",

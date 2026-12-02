@@ -1,0 +1,593 @@
+{
+ "cid": "cryptographic-hash-function",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a cryptographic hash function",
+ "probe_size": 60,
+ "head_how": "28 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "MD5",
+  "SHA-256",
+  "SHA-1",
+  "SHA-512",
+  "SHA-2",
+  "SHA-0",
+  "SHA-224",
+  "SHA-384",
+  "SHA-512/256",
+  "SHA-512/224",
+  "SHA-3",
+  "Keccak",
+  "SHAKE128",
+  "SHAKE256",
+  "KangarooTwelve",
+  "BLAKE2",
+  "Whirlpool",
+  "BLAKE3",
+  "Tiger",
+  "BLAKE",
+  "BLAKE2b",
+  "BLAKE2s",
+  "Panama",
+  "Fugue",
+  "Blue Midnight Wish",
+  "Luffa",
+  "SIMD",
+  "Lane"
+ ],
+ "head_missing": [
+  "SHA-512/224"
+ ],
+ "share": 0.964,
+ "all_share": 0.933,
+ "probe": [
+  {
+   "name": "MD5",
+   "aliases": [
+    "MD-5",
+    "message digest 5",
+    "md5sum"
+   ],
+   "sub_kind": "MD family",
+   "depth": "common"
+  },
+  {
+   "name": "MD4",
+   "aliases": [
+    "MD-4",
+    "message digest 4"
+   ],
+   "sub_kind": "MD family",
+   "depth": "common"
+  },
+  {
+   "name": "MD2",
+   "aliases": [
+    "MD-2",
+    "message digest 2"
+   ],
+   "sub_kind": "MD family",
+   "depth": "common"
+  },
+  {
+   "name": "SHA-256",
+   "aliases": [
+    "SHA256",
+    "SHA 256"
+   ],
+   "sub_kind": "SHA family",
+   "depth": "common"
+  },
+  {
+   "name": "SHA-1",
+   "aliases": [
+    "SHA1",
+    "SHA 1"
+   ],
+   "sub_kind": "SHA family",
+   "depth": "common"
+  },
+  {
+   "name": "SHA-512",
+   "aliases": [
+    "SHA512",
+    "SHA 512"
+   ],
+   "sub_kind": "SHA family",
+   "depth": "common"
+  },
+  {
+   "name": "SHA-2",
+   "aliases": [
+    "SHA2",
+    "SHA 2"
+   ],
+   "sub_kind": "SHA family",
+   "depth": "common"
+  },
+  {
+   "name": "SHA-0",
+   "aliases": [
+    "SHA0",
+    "SHA 0"
+   ],
+   "sub_kind": "SHA family",
+   "depth": "mid"
+  },
+  {
+   "name": "SHA-224",
+   "aliases": [
+    "SHA224",
+    "SHA 224"
+   ],
+   "sub_kind": "SHA family",
+   "depth": "mid"
+  },
+  {
+   "name": "SHA-384",
+   "aliases": [
+    "SHA384",
+    "SHA 384"
+   ],
+   "sub_kind": "SHA family",
+   "depth": "mid"
+  },
+  {
+   "name": "SHA-512/256",
+   "aliases": [
+    "SHA512/256",
+    "SHA-512-256"
+   ],
+   "sub_kind": "SHA family",
+   "depth": "mid"
+  },
+  {
+   "name": "SHA-512/224",
+   "aliases": [
+    "SHA512/224",
+    "SHA-512-224"
+   ],
+   "sub_kind": "SHA family",
+   "depth": "deep"
+  },
+  {
+   "name": "SHA-3",
+   "aliases": [
+    "SHA3",
+    "SHA 3",
+    "FIPS 202"
+   ],
+   "sub_kind": "SHA-3 and Keccak",
+   "depth": "common"
+  },
+  {
+   "name": "Keccak",
+   "aliases": [
+    "Keccak-256",
+    "Keccak256",
+    "Keccak-f"
+   ],
+   "sub_kind": "SHA-3 and Keccak",
+   "depth": "common"
+  },
+  {
+   "name": "SHAKE128",
+   "aliases": [
+    "SHAKE-128",
+    "SHAKE 128"
+   ],
+   "sub_kind": "SHA-3 and Keccak",
+   "depth": "mid"
+  },
+  {
+   "name": "SHAKE256",
+   "aliases": [
+    "SHAKE-256",
+    "SHAKE 256"
+   ],
+   "sub_kind": "SHA-3 and Keccak",
+   "depth": "mid"
+  },
+  {
+   "name": "KangarooTwelve",
+   "aliases": [
+    "K12",
+    "Kangaroo Twelve"
+   ],
+   "sub_kind": "SHA-3 and Keccak",
+   "depth": "deep"
+  },
+  {
+   "name": "RIPEMD-160",
+   "aliases": [
+    "RIPEMD160",
+    "RMD160",
+    "RIPEMD 160"
+   ],
+   "sub_kind": "RIPEMD and HAVAL",
+   "depth": "common"
+  },
+  {
+   "name": "RIPEMD",
+   "aliases": [
+    "RACE Integrity Primitives Evaluation Message Digest"
+   ],
+   "sub_kind": "RIPEMD and HAVAL",
+   "depth": "mid"
+  },
+  {
+   "name": "HAVAL",
+   "aliases": [
+    "HAVAL-256",
+    "HAVAL256"
+   ],
+   "sub_kind": "RIPEMD and HAVAL",
+   "depth": "mid"
+  },
+  {
+   "name": "RIPEMD-128",
+   "aliases": [
+    "RIPEMD128",
+    "RMD128"
+   ],
+   "sub_kind": "RIPEMD and HAVAL",
+   "depth": "mid"
+  },
+  {
+   "name": "RIPEMD-320",
+   "aliases": [
+    "RIPEMD320",
+    "RMD320"
+   ],
+   "sub_kind": "RIPEMD and HAVAL",
+   "depth": "deep"
+  },
+  {
+   "name": "RIPEMD-256",
+   "aliases": [
+    "RIPEMD256",
+    "RMD256"
+   ],
+   "sub_kind": "RIPEMD and HAVAL",
+   "depth": "deep"
+  },
+  {
+   "name": "BLAKE2",
+   "aliases": [
+    "BLAKE 2",
+    "BLAKE-2"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "common"
+  },
+  {
+   "name": "Whirlpool",
+   "aliases": [
+    "Whirlpool-0",
+    "WHIRLPOOL-T"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "common"
+  },
+  {
+   "name": "BLAKE3",
+   "aliases": [
+    "BLAKE 3",
+    "BLAKE-3"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "common"
+  },
+  {
+   "name": "Tiger",
+   "aliases": [
+    "Tiger192",
+    "Tiger-192"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "common"
+  },
+  {
+   "name": "Skein",
+   "aliases": [
+    "Skein-512",
+    "Skein256",
+    "Skein1024"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "common"
+  },
+  {
+   "name": "BLAKE",
+   "aliases": [
+    "BLAKE-256",
+    "BLAKE-512"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "mid"
+  },
+  {
+   "name": "BLAKE2b",
+   "aliases": [
+    "BLAKE2-b",
+    "BLAKE2b-512"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "mid"
+  },
+  {
+   "name": "BLAKE2s",
+   "aliases": [
+    "BLAKE2-s",
+    "BLAKE2s-256"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "mid"
+  },
+  {
+   "name": "Grøstl",
+   "aliases": [
+    "Grostl",
+    "Groestl"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "mid"
+  },
+  {
+   "name": "JH",
+   "aliases": [
+    "JH hash",
+    "JH-256"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "mid"
+  },
+  {
+   "name": "Snefru",
+   "aliases": [
+    "Snefru-2",
+    "Snefru 2.0"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "mid"
+  },
+  {
+   "name": "RadioGatun",
+   "aliases": [
+    "RadioGatún",
+    "Radio Gatun"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "mid"
+  },
+  {
+   "name": "MD6",
+   "aliases": [
+    "MD-6",
+    "message digest 6"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "mid"
+  },
+  {
+   "name": "Panama",
+   "aliases": [
+    "PANAMA hash"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Shabal",
+   "aliases": [
+    "Shabal-256",
+    "Shabal-512"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "ECHO",
+   "aliases": [
+    "ECHO-256",
+    "ECHO hash"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Fugue",
+   "aliases": [
+    "Fugue-256",
+    "Fugue hash"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "CubeHash",
+   "aliases": [
+    "Cube Hash",
+    "CubeHash512"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Blue Midnight Wish",
+   "aliases": [
+    "BMW",
+    "BMW-256",
+    "Blue Midnight Wish 512"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "SWIFFT",
+   "aliases": [
+    "SWIFFTX",
+    "SWIFFT hash"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Hamsi",
+   "aliases": [
+    "Hamsi-256",
+    "Hamsi hash"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Luffa",
+   "aliases": [
+    "Luffa-256",
+    "Luffa hash"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "SIMD",
+   "aliases": [
+    "SIMD-256",
+    "SIMD hash"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "SHAvite-3",
+   "aliases": [
+    "SHAvite3",
+    "SHAvite"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Lesamnta",
+   "aliases": [
+    "Lesamnta-256",
+    "Lesamnta hash"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Edon-R",
+   "aliases": [
+    "EdonR",
+    "Edon R"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Tiger2",
+   "aliases": [
+    "Tiger 2",
+    "Tiger2-192"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "FORK-256",
+   "aliases": [
+    "FORK256",
+    "FORK 256"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "N-Hash",
+   "aliases": [
+    "NHash",
+    "N Hash"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Ascon-Hash",
+   "aliases": [
+    "Ascon-Hash256",
+    "Ascon hash",
+    "Ascon"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Lane",
+   "aliases": [
+    "LANE hash",
+    "Lane-256"
+   ],
+   "sub_kind": "Academic and competition designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Streebog",
+   "aliases": [
+    "GOST R 34.11-2012",
+    "GOST 34.11-2012",
+    "Stribog"
+   ],
+   "sub_kind": "National standards",
+   "depth": "mid"
+  },
+  {
+   "name": "SM3",
+   "aliases": [
+    "SM3 hash",
+    "GB/T 32905-2016"
+   ],
+   "sub_kind": "National standards",
+   "depth": "mid"
+  },
+  {
+   "name": "GOST R 34.11-94",
+   "aliases": [
+    "GOST 34.11-94",
+    "GOST hash",
+    "GOST94"
+   ],
+   "sub_kind": "National standards",
+   "depth": "mid"
+  },
+  {
+   "name": "HAS-160",
+   "aliases": [
+    "HAS160",
+    "HAS 160"
+   ],
+   "sub_kind": "National standards",
+   "depth": "deep"
+  },
+  {
+   "name": "LSH",
+   "aliases": [
+    "LSH-256",
+    "LSH-512",
+    "Lightweight Secure Hash"
+   ],
+   "sub_kind": "National standards",
+   "depth": "deep"
+  },
+  {
+   "name": "Kupyna",
+   "aliases": [
+    "DSTU 7564",
+    "DSTU7564",
+    "Kalyna hash"
+   ],
+   "sub_kind": "National standards",
+   "depth": "deep"
+  }
+ ]
+}

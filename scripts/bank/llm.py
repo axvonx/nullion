@@ -37,7 +37,8 @@ from typing import Any, Callable
 REPO = pathlib.Path(__file__).resolve().parent.parent.parent
 GEMINI_MODEL = os.environ.get("NULLION_GEMINI_MODEL", "gemini-4-hydrogen-low")
 HAIKU_MODEL = os.environ.get("NULLION_HAIKU_MODEL", "claude-haiku-5-5")
-SONNET_MODEL = os.environ.get("NULLION_SONNET_MODEL", "claude-sonnet-5-5")  # judgement calls Haiku was unsure of (inbox-triage.py)
+SONNET_MODEL = os.environ.get("NULLION_SONNET_MODEL", "claude-sonnet-5-5")  # judgement calls Haiku was unsure of (inbox-triage.py); writes the recall probe
+OPUS_MODEL = os.environ.get("NULLION_OPUS_MODEL", "claude-opus-5-5")  # calibrated as a probe writer (2026-12-02); keep for open-ended calls
 A_BACKEND = os.environ.get("NULLION_A_BACKEND", "claude")  # agy (Gemini) is out of credits since 2026-11-28
 A_MODEL = os.environ.get("NULLION_A_MODEL", "claude-haiku-5-5")
 if A_BACKEND not in ("agy", "claude"):
@@ -56,6 +57,16 @@ LEAN_SYSTEM = ("You are a careful, terse expert judge of computing terminology f
                "no code fences.")
 LEAN = ["--no-session-persistence", "--disable-slash-commands", "--setting-sources", "", "--system-prompt", LEAN_SYSTEM]
 PATH_RX = re.compile(r"(?<![\w/])((?:scripts|bank|design)/[A-Za-z0-9_.\-/]+\.(?:json|md|txt))")
+
+
+def model_id(role: str) -> str:
+    """The exact model a role runs on right now (env overrides applied): recorded with outputs whose meaning depends
+    on the model, such as the recall probe (headrecall.py calibrates its bar per writer)."""
+    ids = {"haiku": HAIKU_MODEL, "sonnet": SONNET_MODEL, "opus": OPUS_MODEL,
+           "gemini": A_MODEL if A_BACKEND == "claude" else GEMINI_MODEL}
+    if role not in ids:
+        raise LLMError(f"unknown model role {role!r}")
+    return ids[role]
 
 
 def claude_text(model: str, prompt: str) -> subprocess.CompletedProcess:
@@ -151,6 +162,8 @@ def _once(model: str, prompt: str, out_path: pathlib.Path | None, log: pathlib.P
         r = claude_text(HAIKU_MODEL, prompt)
     elif model == "sonnet":
         r = claude_text(SONNET_MODEL, prompt)
+    elif model == "opus":
+        r = claude_text(OPUS_MODEL, prompt)
     else:
         raise LLMError(f"unknown model backend {model!r}")
     who = f"{model} via claude:{a_model or A_MODEL}" if model == "gemini" and A_BACKEND == "claude" else model

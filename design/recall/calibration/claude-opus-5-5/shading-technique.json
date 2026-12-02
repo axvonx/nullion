@@ -1,0 +1,636 @@
+{
+ "cid": "shading-technique",
+ "writer": "claude-opus-5-5",
+ "prompt": "Name a shading technique",
+ "probe_size": 60,
+ "head_how": "29 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "flat shading",
+  "Phong shading",
+  "Gouraud shading",
+  "Blinn-Phong",
+  "Cook-Torrance",
+  "GGX",
+  "cel shading",
+  "physically based rendering",
+  "non-photorealistic rendering",
+  "normal mapping",
+  "bump mapping",
+  "shadow mapping",
+  "shadow volumes",
+  "percentage-closer soft shadows",
+  "ray tracing",
+  "path tracing",
+  "ambient occlusion",
+  "global illumination",
+  "screen space ambient occlusion",
+  "subsurface scattering",
+  "ray marching",
+  "bidirectional path tracing",
+  "voxel cone tracing",
+  "ReSTIR",
+  "horizon-based ambient occlusion",
+  "deferred shading",
+  "forward rendering",
+  "Forward+",
+  "deferred lighting"
+ ],
+ "head_missing": [
+  "non-photorealistic rendering",
+  "percentage-closer soft shadows",
+  "ray marching",
+  "bidirectional path tracing",
+  "horizon-based ambient occlusion"
+ ],
+ "share": 0.828,
+ "all_share": 0.867,
+ "probe": [
+  {
+   "name": "flat shading",
+   "aliases": [
+    "flat",
+    "faceted shading",
+    "constant shading"
+   ],
+   "sub_kind": "per-vertex and per-pixel shading models",
+   "depth": "common"
+  },
+  {
+   "name": "Phong shading",
+   "aliases": [
+    "Phong",
+    "Phong interpolation",
+    "per-pixel lighting",
+    "per-fragment lighting"
+   ],
+   "sub_kind": "per-vertex and per-pixel shading models",
+   "depth": "common"
+  },
+  {
+   "name": "Gouraud shading",
+   "aliases": [
+    "Gouraud",
+    "per-vertex lighting",
+    "smooth shading"
+   ],
+   "sub_kind": "per-vertex and per-pixel shading models",
+   "depth": "common"
+  },
+  {
+   "name": "Blinn-Phong",
+   "aliases": [
+    "Blinn-Phong shading",
+    "Blinn-Phong reflection model",
+    "Blinn shading",
+    "Blinn Phong"
+   ],
+   "sub_kind": "analytic reflectance models",
+   "depth": "common"
+  },
+  {
+   "name": "Lambertian shading",
+   "aliases": [
+    "Lambert",
+    "Lambertian",
+    "Lambertian reflectance",
+    "Lambert shading",
+    "diffuse shading"
+   ],
+   "sub_kind": "analytic reflectance models",
+   "depth": "common"
+  },
+  {
+   "name": "Cook-Torrance",
+   "aliases": [
+    "Cook-Torrance BRDF",
+    "Cook Torrance",
+    "Cook-Torrance model"
+   ],
+   "sub_kind": "analytic reflectance models",
+   "depth": "mid"
+  },
+  {
+   "name": "Oren-Nayar",
+   "aliases": [
+    "Oren-Nayar reflectance",
+    "Oren Nayar",
+    "Oren-Nayar model"
+   ],
+   "sub_kind": "analytic reflectance models",
+   "depth": "mid"
+  },
+  {
+   "name": "GGX",
+   "aliases": [
+    "Trowbridge-Reitz",
+    "GGX distribution",
+    "GGX microfacet"
+   ],
+   "sub_kind": "analytic reflectance models",
+   "depth": "mid"
+  },
+  {
+   "name": "Minnaert shading",
+   "aliases": [
+    "Minnaert",
+    "Minnaert function"
+   ],
+   "sub_kind": "analytic reflectance models",
+   "depth": "deep"
+  },
+  {
+   "name": "Lommel-Seeliger",
+   "aliases": [
+    "Lommel-Seeliger law",
+    "Lommel Seeliger"
+   ],
+   "sub_kind": "analytic reflectance models",
+   "depth": "deep"
+  },
+  {
+   "name": "Ward anisotropic model",
+   "aliases": [
+    "Ward BRDF",
+    "Ward model",
+    "Ward shading"
+   ],
+   "sub_kind": "analytic reflectance models",
+   "depth": "deep"
+  },
+  {
+   "name": "Ashikhmin-Shirley",
+   "aliases": [
+    "Ashikhmin-Shirley BRDF",
+    "Ashikhmin Shirley"
+   ],
+   "sub_kind": "analytic reflectance models",
+   "depth": "deep"
+  },
+  {
+   "name": "Torrance-Sparrow",
+   "aliases": [
+    "Torrance-Sparrow model",
+    "Torrance Sparrow"
+   ],
+   "sub_kind": "analytic reflectance models",
+   "depth": "deep"
+  },
+  {
+   "name": "Disney principled BRDF",
+   "aliases": [
+    "Disney BRDF",
+    "principled BRDF",
+    "Disney principled shading",
+    "Principled BSDF"
+   ],
+   "sub_kind": "analytic reflectance models",
+   "depth": "deep"
+  },
+  {
+   "name": "Schlick's approximation",
+   "aliases": [
+    "Schlick Fresnel",
+    "Fresnel-Schlick",
+    "Schlick approximation"
+   ],
+   "sub_kind": "analytic reflectance models",
+   "depth": "deep"
+  },
+  {
+   "name": "Hapke model",
+   "aliases": [
+    "Hapke",
+    "Hapke BRDF"
+   ],
+   "sub_kind": "analytic reflectance models",
+   "depth": "deep"
+  },
+  {
+   "name": "cel shading",
+   "aliases": [
+    "toon shading",
+    "cel-shading",
+    "cel shaded",
+    "toon"
+   ],
+   "sub_kind": "stylised and physically based models",
+   "depth": "common"
+  },
+  {
+   "name": "physically based rendering",
+   "aliases": [
+    "PBR",
+    "physically based shading",
+    "physically-based rendering"
+   ],
+   "sub_kind": "stylised and physically based models",
+   "depth": "common"
+  },
+  {
+   "name": "non-photorealistic rendering",
+   "aliases": [
+    "NPR",
+    "non photorealistic rendering",
+    "stylized rendering"
+   ],
+   "sub_kind": "stylised and physically based models",
+   "depth": "mid"
+  },
+  {
+   "name": "rim lighting",
+   "aliases": [
+    "rim light",
+    "Fresnel rim",
+    "rim shading"
+   ],
+   "sub_kind": "stylised and physically based models",
+   "depth": "mid"
+  },
+  {
+   "name": "matcap",
+   "aliases": [
+    "material capture",
+    "lit sphere",
+    "matcap shading"
+   ],
+   "sub_kind": "stylised and physically based models",
+   "depth": "mid"
+  },
+  {
+   "name": "Gooch shading",
+   "aliases": [
+    "Gooch",
+    "cool-to-warm shading",
+    "Gooch technical illustration"
+   ],
+   "sub_kind": "stylised and physically based models",
+   "depth": "deep"
+  },
+  {
+   "name": "normal mapping",
+   "aliases": [
+    "normal map",
+    "normal maps",
+    "Dot3 bump mapping"
+   ],
+   "sub_kind": "surface detail and shadowing",
+   "depth": "common"
+  },
+  {
+   "name": "bump mapping",
+   "aliases": [
+    "bump map",
+    "bump maps",
+    "Blinn bump mapping"
+   ],
+   "sub_kind": "surface detail and shadowing",
+   "depth": "common"
+  },
+  {
+   "name": "shadow mapping",
+   "aliases": [
+    "shadow map",
+    "shadow maps",
+    "shadow buffer"
+   ],
+   "sub_kind": "surface detail and shadowing",
+   "depth": "common"
+  },
+  {
+   "name": "parallax mapping",
+   "aliases": [
+    "parallax map",
+    "offset mapping",
+    "virtual displacement mapping"
+   ],
+   "sub_kind": "surface detail and shadowing",
+   "depth": "mid"
+  },
+  {
+   "name": "displacement mapping",
+   "aliases": [
+    "displacement map",
+    "displacement maps"
+   ],
+   "sub_kind": "surface detail and shadowing",
+   "depth": "mid"
+  },
+  {
+   "name": "shadow volumes",
+   "aliases": [
+    "shadow volume",
+    "stencil shadows",
+    "Carmack's reverse",
+    "depth fail"
+   ],
+   "sub_kind": "surface detail and shadowing",
+   "depth": "mid"
+  },
+  {
+   "name": "cascaded shadow maps",
+   "aliases": [
+    "CSM",
+    "cascaded shadow mapping",
+    "parallel-split shadow maps"
+   ],
+   "sub_kind": "surface detail and shadowing",
+   "depth": "mid"
+  },
+  {
+   "name": "parallax occlusion mapping",
+   "aliases": [
+    "POM",
+    "steep parallax mapping"
+   ],
+   "sub_kind": "surface detail and shadowing",
+   "depth": "deep"
+  },
+  {
+   "name": "relief mapping",
+   "aliases": [
+    "relief map",
+    "relief texture mapping"
+   ],
+   "sub_kind": "surface detail and shadowing",
+   "depth": "deep"
+  },
+  {
+   "name": "percentage-closer filtering",
+   "aliases": [
+    "PCF",
+    "percentage closer filtering"
+   ],
+   "sub_kind": "surface detail and shadowing",
+   "depth": "deep"
+  },
+  {
+   "name": "percentage-closer soft shadows",
+   "aliases": [
+    "PCSS",
+    "percentage closer soft shadows"
+   ],
+   "sub_kind": "surface detail and shadowing",
+   "depth": "deep"
+  },
+  {
+   "name": "variance shadow mapping",
+   "aliases": [
+    "VSM",
+    "variance shadow maps"
+   ],
+   "sub_kind": "surface detail and shadowing",
+   "depth": "deep"
+  },
+  {
+   "name": "ray tracing",
+   "aliases": [
+    "raytracing",
+    "ray-tracing",
+    "RTX",
+    "Whitted ray tracing"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "common"
+  },
+  {
+   "name": "path tracing",
+   "aliases": [
+    "pathtracing",
+    "path-tracing",
+    "Monte Carlo path tracing"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "common"
+  },
+  {
+   "name": "ambient occlusion",
+   "aliases": [
+    "AO"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "common"
+  },
+  {
+   "name": "global illumination",
+   "aliases": [
+    "indirect lighting",
+    "indirect illumination"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "common"
+  },
+  {
+   "name": "radiosity",
+   "aliases": [
+    "radiosity method"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "mid"
+  },
+  {
+   "name": "photon mapping",
+   "aliases": [
+    "photon map",
+    "photon maps"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "mid"
+  },
+  {
+   "name": "screen space ambient occlusion",
+   "aliases": [
+    "SSAO",
+    "screen-space ambient occlusion"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "mid"
+  },
+  {
+   "name": "subsurface scattering",
+   "aliases": [
+    "SSS",
+    "sub-surface scattering",
+    "subsurface light transport"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "mid"
+  },
+  {
+   "name": "image-based lighting",
+   "aliases": [
+    "IBL",
+    "image based lighting",
+    "environment lighting"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "mid"
+  },
+  {
+   "name": "ray marching",
+   "aliases": [
+    "raymarching",
+    "sphere tracing"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "mid"
+  },
+  {
+   "name": "lightmapping",
+   "aliases": [
+    "lightmap",
+    "lightmaps",
+    "baked lighting",
+    "light baking"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "mid"
+  },
+  {
+   "name": "screen space reflections",
+   "aliases": [
+    "SSR",
+    "screen-space reflections"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "mid"
+  },
+  {
+   "name": "spherical harmonic lighting",
+   "aliases": [
+    "spherical harmonics lighting",
+    "SH lighting",
+    "precomputed radiance transfer",
+    "PRT"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "deep"
+  },
+  {
+   "name": "Metropolis light transport",
+   "aliases": [
+    "MLT",
+    "Metropolis light"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "deep"
+  },
+  {
+   "name": "bidirectional path tracing",
+   "aliases": [
+    "BDPT",
+    "bidirectional path-tracing"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "deep"
+  },
+  {
+   "name": "voxel cone tracing",
+   "aliases": [
+    "VXGI",
+    "voxel global illumination",
+    "SVOGI"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "deep"
+  },
+  {
+   "name": "ReSTIR",
+   "aliases": [
+    "reservoir spatiotemporal importance resampling",
+    "ReSTIR GI",
+    "ReSTIR DI"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "deep"
+  },
+  {
+   "name": "horizon-based ambient occlusion",
+   "aliases": [
+    "HBAO",
+    "HBAO+",
+    "horizon based ambient occlusion"
+   ],
+   "sub_kind": "light transport and environment lighting",
+   "depth": "deep"
+  },
+  {
+   "name": "deferred shading",
+   "aliases": [
+    "deferred rendering",
+    "deferred",
+    "G-buffer shading"
+   ],
+   "sub_kind": "pipeline and visibility schemes for shading",
+   "depth": "common"
+  },
+  {
+   "name": "forward rendering",
+   "aliases": [
+    "forward shading",
+    "forward lighting"
+   ],
+   "sub_kind": "pipeline and visibility schemes for shading",
+   "depth": "mid"
+  },
+  {
+   "name": "Forward+",
+   "aliases": [
+    "Forward Plus",
+    "tiled forward shading",
+    "tiled forward rendering"
+   ],
+   "sub_kind": "pipeline and visibility schemes for shading",
+   "depth": "mid"
+  },
+  {
+   "name": "clustered shading",
+   "aliases": [
+    "clustered rendering",
+    "clustered forward shading",
+    "clustered deferred shading"
+   ],
+   "sub_kind": "pipeline and visibility schemes for shading",
+   "depth": "deep"
+  },
+  {
+   "name": "visibility buffer",
+   "aliases": [
+    "V-buffer",
+    "vis buffer",
+    "visibility buffer rendering"
+   ],
+   "sub_kind": "pipeline and visibility schemes for shading",
+   "depth": "deep"
+  },
+  {
+   "name": "deferred lighting",
+   "aliases": [
+    "light pre-pass",
+    "light prepass",
+    "light pre-pass rendering"
+   ],
+   "sub_kind": "pipeline and visibility schemes for shading",
+   "depth": "deep"
+  },
+  {
+   "name": "tiled deferred shading",
+   "aliases": [
+    "tiled deferred",
+    "tiled shading",
+    "tile-based deferred shading"
+   ],
+   "sub_kind": "pipeline and visibility schemes for shading",
+   "depth": "deep"
+  },
+  {
+   "name": "variable rate shading",
+   "aliases": [
+    "VRS",
+    "coarse pixel shading",
+    "variable-rate shading"
+   ],
+   "sub_kind": "pipeline and visibility schemes for shading",
+   "depth": "deep"
+  }
+ ]
+}

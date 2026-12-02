@@ -901,6 +901,65 @@ class SourceNamesAwesome(unittest.TestCase):
             SN.sources_of_heading("src/not-a-known-tree/README.md (registry lines)")
 
 
+class HeadRecall(unittest.TestCase):
+    """2026-12-02: the gate trusted the probe writer's own depth labels and one fixed 85% bar set on Haiku probes;
+    Sonnet probes failed fine banks. The head is now evidence-defined and the bar per writer, failing loudly."""
+
+    def setUp(self):
+        self.HR = load("headrecall", "scripts/bank/headrecall.py")
+
+    def test_head_is_by_views_not_labels(self):
+        HR = self.HR
+        views = {"Big": 50_000, "Mid": 2_000, "Small": 10, "Nowiki": None}
+        probe = [{"name": n, "depth": "deep" if n == "Big" else "common"} for n in views]
+        with mock.patch.object(HR, "views", lambda x: views[x["name"]]), mock.patch.object(HR, "MIN_HEAD", 2):
+            head, _ = HR.evidence_head(probe)
+        self.assertEqual([x["name"] for x in head], ["Big", "Mid"])  # a "deep" label does not hide a famous answer
+
+    def test_small_head_is_topped_up_by_views(self):
+        HR = self.HR
+        views = {"A": 5_000, "B": 300, "C": 900, "D": None}
+        probe = [{"name": n} for n in views]
+        with mock.patch.object(HR, "views", lambda x: views[x["name"]]), mock.patch.object(HR, "MIN_HEAD", 2):
+            head, how = HR.evidence_head(probe)
+        self.assertEqual([x["name"] for x in head], ["A", "C"])
+        self.assertIn("topped up", how)
+
+    def test_bar_fails_loudly_without_calibration(self):
+        HR = self.HR
+        with tempfile.TemporaryDirectory() as d:
+            cal = pathlib.Path(d) / "cal.json"
+            with mock.patch.object(HR, "CALIBRATION", cal):
+                with self.assertRaises(LookupError):
+                    HR.bar_for("model-x")
+                cal.write_text(json.dumps({"model-x": {"bar": 0.7, "n": 3}}))
+                with self.assertRaises(LookupError):  # too few categories to trust
+                    HR.bar_for("model-x")
+                cal.write_text(json.dumps({"model-x": {"bar": 0.7, "n": 30}}))
+                self.assertEqual(HR.bar_for("model-x"), 0.7)
+                with self.assertRaises(LookupError):  # another writer's bar is never borrowed
+                    HR.bar_for("model-y")
+
+
+class PicksReviewComplete(unittest.TestCase):
+    """2026-12-02: drafts that failed head recall still had a pins.json and landed on REVIEW-picks.md, though their
+    tiers change when re-sourced. Only a draft whose report finished with no failed gate is ready for picks."""
+
+    def test_failed_gate_is_not_ready(self):
+        PR = load("picks_review", "scripts/bank/picks-review.py")
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            st = root / "scripts" / "bank" / "runs" / "x" / "state.json"
+            st.parent.mkdir(parents=True)
+            with mock.patch.object(PR, "REPO", root):
+                self.assertFalse(PR.complete("x"))  # no state at all
+                st.write_text(json.dumps({"stages": {"report": {"status": "done"}},
+                                          "gates": {"head recall": {"level": "fail"}}}))
+                self.assertFalse(PR.complete("x"))
+                st.write_text(json.dumps({"stages": {"report": {"status": "done"}}, "gates": {"x": {"level": "warn"}}}))
+                self.assertTrue(PR.complete("x"))
+
+
 if __name__ == "__main__":
     unittest.main()
 

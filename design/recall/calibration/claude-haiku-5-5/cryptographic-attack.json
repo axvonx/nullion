@@ -1,0 +1,589 @@
+{
+ "cid": "cryptographic-attack",
+ "writer": "claude-haiku-5-5",
+ "prompt": "Name a cryptographic attack",
+ "probe_size": 63,
+ "head_how": "22 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "brute force",
+  "dictionary attack",
+  "rainbow table",
+  "frequency analysis",
+  "known-plaintext attack",
+  "Kasiski examination",
+  "Banburismus",
+  "Sweet32",
+  "birthday attack",
+  "length extension attack",
+  "collision attack",
+  "chosen-prefix collision attack",
+  "Pollard's rho",
+  "Coppersmith's attack",
+  "padding oracle attack",
+  "BEAST",
+  "CRIME",
+  "POODLE",
+  "Logjam",
+  "timing attack",
+  "Rowhammer",
+  "cold boot attack"
+ ],
+ "head_missing": [
+  "Banburismus"
+ ],
+ "share": 0.955,
+ "all_share": 0.81,
+ "probe": [
+  {
+   "name": "brute force",
+   "aliases": [
+    "brute-force",
+    "bruteforce",
+    "exhaustive key search"
+   ],
+   "sub_kind": "Search and precomputation",
+   "depth": "common"
+  },
+  {
+   "name": "dictionary attack",
+   "aliases": [
+    "dictionary attacks",
+    "dict attack"
+   ],
+   "sub_kind": "Search and precomputation",
+   "depth": "common"
+  },
+  {
+   "name": "rainbow table",
+   "aliases": [
+    "rainbow tables",
+    "rainbow attack"
+   ],
+   "sub_kind": "Search and precomputation",
+   "depth": "common"
+  },
+  {
+   "name": "Hellman time-memory tradeoff",
+   "aliases": [
+    "Hellman TMTO",
+    "time-memory tradeoff",
+    "Hellman tradeoff"
+   ],
+   "sub_kind": "Search and precomputation",
+   "depth": "deep"
+  },
+  {
+   "name": "Oechslin's rainbow table tradeoff",
+   "aliases": [
+    "Oechslin rainbow tables",
+    "Oechslin tradeoff"
+   ],
+   "sub_kind": "Search and precomputation",
+   "depth": "deep"
+  },
+  {
+   "name": "frequency analysis",
+   "aliases": [
+    "letter frequency analysis",
+    "frequency attack"
+   ],
+   "sub_kind": "Classical cryptanalysis",
+   "depth": "common"
+  },
+  {
+   "name": "known-plaintext attack",
+   "aliases": [
+    "known plaintext attack",
+    "KPA"
+   ],
+   "sub_kind": "Classical cryptanalysis",
+   "depth": "common"
+  },
+  {
+   "name": "ciphertext-only attack",
+   "aliases": [
+    "ciphertext only attack",
+    "COA"
+   ],
+   "sub_kind": "Classical cryptanalysis",
+   "depth": "deep"
+  },
+  {
+   "name": "chosen-plaintext attack",
+   "aliases": [
+    "chosen plaintext attack"
+   ],
+   "sub_kind": "Classical cryptanalysis",
+   "depth": "deep"
+  },
+  {
+   "name": "Kasiski examination",
+   "aliases": [
+    "Kasiski test",
+    "Kasiski method"
+   ],
+   "sub_kind": "Classical cryptanalysis",
+   "depth": "mid"
+  },
+  {
+   "name": "Banburismus",
+   "aliases": [
+    "Banburismus attack"
+   ],
+   "sub_kind": "Classical cryptanalysis",
+   "depth": "deep"
+  },
+  {
+   "name": "differential cryptanalysis",
+   "aliases": [
+    "differential attack",
+    "differential crypto"
+   ],
+   "sub_kind": "Block and stream cipher cryptanalysis",
+   "depth": "common"
+  },
+  {
+   "name": "meet-in-the-middle attack",
+   "aliases": [
+    "meet in the middle attack",
+    "meet-in-the-middle"
+   ],
+   "sub_kind": "Block and stream cipher cryptanalysis",
+   "depth": "common"
+  },
+  {
+   "name": "linear cryptanalysis",
+   "aliases": [
+    "linear attack"
+   ],
+   "sub_kind": "Block and stream cipher cryptanalysis",
+   "depth": "mid"
+  },
+  {
+   "name": "related-key attack",
+   "aliases": [
+    "related key attack",
+    "RKA"
+   ],
+   "sub_kind": "Block and stream cipher cryptanalysis",
+   "depth": "mid"
+  },
+  {
+   "name": "Sweet32",
+   "aliases": [
+    "SWEET32",
+    "Sweet 32"
+   ],
+   "sub_kind": "Block and stream cipher cryptanalysis",
+   "depth": "mid"
+  },
+  {
+   "name": "slide attack",
+   "aliases": [
+    "slide attacks"
+   ],
+   "sub_kind": "Block and stream cipher cryptanalysis",
+   "depth": "deep"
+  },
+  {
+   "name": "impossible differential cryptanalysis",
+   "aliases": [
+    "impossible differential attack"
+   ],
+   "sub_kind": "Block and stream cipher cryptanalysis",
+   "depth": "deep"
+  },
+  {
+   "name": "integral attack",
+   "aliases": [
+    "square attack",
+    "integral cryptanalysis"
+   ],
+   "sub_kind": "Block and stream cipher cryptanalysis",
+   "depth": "deep"
+  },
+  {
+   "name": "boomerang attack",
+   "aliases": [
+    "boomerang cryptanalysis"
+   ],
+   "sub_kind": "Block and stream cipher cryptanalysis",
+   "depth": "deep"
+  },
+  {
+   "name": "cube attack",
+   "aliases": [
+    "cube attacks"
+   ],
+   "sub_kind": "Block and stream cipher cryptanalysis",
+   "depth": "deep"
+  },
+  {
+   "name": "birthday attack",
+   "aliases": [
+    "birthday paradox attack"
+   ],
+   "sub_kind": "Hash and collision attacks",
+   "depth": "common"
+  },
+  {
+   "name": "length extension attack",
+   "aliases": [
+    "length extension",
+    "hash length extension"
+   ],
+   "sub_kind": "Hash and collision attacks",
+   "depth": "common"
+  },
+  {
+   "name": "collision attack",
+   "aliases": [
+    "hash collision attack"
+   ],
+   "sub_kind": "Hash and collision attacks",
+   "depth": "common"
+  },
+  {
+   "name": "chosen-prefix collision attack",
+   "aliases": [
+    "chosen prefix collision",
+    "CPC attack"
+   ],
+   "sub_kind": "Hash and collision attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "Joux's multicollision attack",
+   "aliases": [
+    "Joux multicollision",
+    "multicollision attack"
+   ],
+   "sub_kind": "Hash and collision attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Kelsey-Schneier second-preimage attack",
+   "aliases": [
+    "Kelsey-Schneier attack",
+    "Kelsey Schneier second preimage"
+   ],
+   "sub_kind": "Hash and collision attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Wiener's attack",
+   "aliases": [
+    "Wiener attack",
+    "small private exponent attack"
+   ],
+   "sub_kind": "Public-key attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "Pollard's rho",
+   "aliases": [
+    "Pollard rho",
+    "Pollard rho algorithm attack"
+   ],
+   "sub_kind": "Public-key attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "Pollard's kangaroo",
+   "aliases": [
+    "Pollard kangaroo",
+    "kangaroo attack"
+   ],
+   "sub_kind": "Public-key attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "index calculus",
+   "aliases": [
+    "index calculus attack"
+   ],
+   "sub_kind": "Public-key attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "Coppersmith's attack",
+   "aliases": [
+    "Coppersmith attack",
+    "Coppersmith method"
+   ],
+   "sub_kind": "Public-key attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "invalid curve attack",
+   "aliases": [
+    "invalid-curve attack",
+    "invalid curve"
+   ],
+   "sub_kind": "Public-key attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "Bellcore attack",
+   "aliases": [
+    "Bellcore RSA fault attack"
+   ],
+   "sub_kind": "Public-key attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Boneh-DeMillo-Lipton attack",
+   "aliases": [
+    "BDL attack",
+    "Boneh DeMillo Lipton"
+   ],
+   "sub_kind": "Public-key attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Franklin-Reiter related-message attack",
+   "aliases": [
+    "Franklin-Reiter attack",
+    "related message attack"
+   ],
+   "sub_kind": "Public-key attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Håstad broadcast attack",
+   "aliases": [
+    "Hastad broadcast attack",
+    "Hastad broadcast"
+   ],
+   "sub_kind": "Public-key attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Pohlig-Hellman attack",
+   "aliases": [
+    "Pohlig Hellman",
+    "Pohlig-Hellman algorithm attack"
+   ],
+   "sub_kind": "Public-key attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "padding oracle attack",
+   "aliases": [
+    "padding oracle",
+    "POA"
+   ],
+   "sub_kind": "Oracle and protocol attacks",
+   "depth": "common"
+  },
+  {
+   "name": "Bleichenbacher's attack",
+   "aliases": [
+    "Bleichenbacher attack",
+    "Bleichenbacher oracle"
+   ],
+   "sub_kind": "Oracle and protocol attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "BEAST",
+   "aliases": [
+    "BEAST attack",
+    "Browser Exploit Against SSL/TLS"
+   ],
+   "sub_kind": "Oracle and protocol attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "CRIME",
+   "aliases": [
+    "CRIME attack"
+   ],
+   "sub_kind": "Oracle and protocol attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "Lucky Thirteen",
+   "aliases": [
+    "Lucky 13",
+    "Lucky Thirteen attack"
+   ],
+   "sub_kind": "Oracle and protocol attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "POODLE",
+   "aliases": [
+    "POODLE attack",
+    "Padding Oracle On Downgraded Legacy Encryption"
+   ],
+   "sub_kind": "Oracle and protocol attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "FREAK",
+   "aliases": [
+    "FREAK attack",
+    "Factoring RSA Export Keys"
+   ],
+   "sub_kind": "Oracle and protocol attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "Logjam",
+   "aliases": [
+    "Logjam attack"
+   ],
+   "sub_kind": "Oracle and protocol attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "Vaudenay's padding oracle attack",
+   "aliases": [
+    "Vaudenay padding oracle",
+    "Vaudenay attack"
+   ],
+   "sub_kind": "Oracle and protocol attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Lucky Microseconds",
+   "aliases": [
+    "Lucky Microseconds attack"
+   ],
+   "sub_kind": "Oracle and protocol attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Raccoon attack",
+   "aliases": [
+    "Raccoon timing attack"
+   ],
+   "sub_kind": "Oracle and protocol attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "ROBOT attack",
+   "aliases": [
+    "Return Of Bleichenbacher's Oracle Threat"
+   ],
+   "sub_kind": "Oracle and protocol attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "DROWN attack",
+   "aliases": [
+    "DROWN"
+   ],
+   "sub_kind": "Oracle and protocol attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "timing attack",
+   "aliases": [
+    "timing side channel attack",
+    "Kocher timing attack"
+   ],
+   "sub_kind": "Side-channel and fault attacks",
+   "depth": "common"
+  },
+  {
+   "name": "power analysis",
+   "aliases": [
+    "power analysis attack",
+    "SPA",
+    "DPA"
+   ],
+   "sub_kind": "Side-channel and fault attacks",
+   "depth": "common"
+  },
+  {
+   "name": "Rowhammer",
+   "aliases": [
+    "Rowhammer attack",
+    "row hammer"
+   ],
+   "sub_kind": "Side-channel and fault attacks",
+   "depth": "common"
+  },
+  {
+   "name": "cold boot attack",
+   "aliases": [
+    "cold boot",
+    "cold-boot attack"
+   ],
+   "sub_kind": "Side-channel and fault attacks",
+   "depth": "common"
+  },
+  {
+   "name": "Flush+Reload",
+   "aliases": [
+    "Flush and Reload",
+    "FLUSH+RELOAD"
+   ],
+   "sub_kind": "Side-channel and fault attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "Prime+Probe",
+   "aliases": [
+    "Prime and Probe",
+    "PRIME+PROBE"
+   ],
+   "sub_kind": "Side-channel and fault attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "Evict+Time",
+   "aliases": [
+    "Evict and Time",
+    "EVICT+TIME"
+   ],
+   "sub_kind": "Side-channel and fault attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Bernstein's cache-timing attack",
+   "aliases": [
+    "Bernstein cache timing attack",
+    "AES cache-timing attack"
+   ],
+   "sub_kind": "Side-channel and fault attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "differential fault analysis",
+   "aliases": [
+    "DFA",
+    "fault analysis"
+   ],
+   "sub_kind": "Side-channel and fault attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "electromagnetic analysis",
+   "aliases": [
+    "EM analysis",
+    "EM side-channel attack"
+   ],
+   "sub_kind": "Side-channel and fault attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "acoustic cryptanalysis",
+   "aliases": [
+    "acoustic side-channel attack"
+   ],
+   "sub_kind": "Side-channel and fault attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "template attack",
+   "aliases": [
+    "template attacks"
+   ],
+   "sub_kind": "Side-channel and fault attacks",
+   "depth": "deep"
+  }
+ ]
+}

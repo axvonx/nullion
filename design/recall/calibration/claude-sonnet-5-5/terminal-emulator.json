@@ -1,0 +1,571 @@
+{
+ "cid": "terminal-emulator",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a terminal emulator",
+ "probe_size": 62,
+ "head_how": "21 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "xterm",
+  "Eterm",
+  "GNOME Terminal",
+  "Tilix",
+  "xfce4-terminal",
+  "Sakura",
+  "Termite",
+  "GNOME Console",
+  "Pantheon Terminal",
+  "Terminology",
+  "Yakuake",
+  "Terminal.app",
+  "iTerm2",
+  "Windows Terminal",
+  "PuTTY",
+  "Tera Term",
+  "Alacritty",
+  "foot",
+  "Rio",
+  "Tabby",
+  "Cathode"
+ ],
+ "head_missing": [
+  "Termite",
+  "Cathode"
+ ],
+ "share": 0.905,
+ "all_share": 0.871,
+ "probe": [
+  {
+   "name": "xterm",
+   "aliases": [
+    "x term",
+    "xterm terminal"
+   ],
+   "sub_kind": "X11 classics",
+   "depth": "common"
+  },
+  {
+   "name": "st",
+   "aliases": [
+    "suckless terminal",
+    "simple terminal",
+    "stterm"
+   ],
+   "sub_kind": "X11 classics",
+   "depth": "common"
+  },
+  {
+   "name": "rxvt",
+   "aliases": [
+    "rxvt terminal"
+   ],
+   "sub_kind": "X11 classics",
+   "depth": "mid"
+  },
+  {
+   "name": "rxvt-unicode",
+   "aliases": [
+    "urxvt",
+    "rxvt unicode"
+   ],
+   "sub_kind": "X11 classics",
+   "depth": "mid"
+  },
+  {
+   "name": "Eterm",
+   "aliases": [
+    "enlightened terminal"
+   ],
+   "sub_kind": "X11 classics",
+   "depth": "mid"
+  },
+  {
+   "name": "aterm",
+   "aliases": [
+    "afterstep terminal"
+   ],
+   "sub_kind": "X11 classics",
+   "depth": "mid"
+  },
+  {
+   "name": "xvt",
+   "aliases": [
+    "xvt terminal"
+   ],
+   "sub_kind": "X11 classics",
+   "depth": "deep"
+  },
+  {
+   "name": "mlterm",
+   "aliases": [
+    "multilingual terminal"
+   ],
+   "sub_kind": "X11 classics",
+   "depth": "deep"
+  },
+  {
+   "name": "mrxvt",
+   "aliases": [
+    "multi-tabbed rxvt"
+   ],
+   "sub_kind": "X11 classics",
+   "depth": "deep"
+  },
+  {
+   "name": "GNOME Terminal",
+   "aliases": [
+    "gnome-terminal",
+    "gnome term"
+   ],
+   "sub_kind": "GTK and desktop terminals",
+   "depth": "common"
+  },
+  {
+   "name": "Konsole",
+   "aliases": [
+    "KDE Konsole",
+    "kde terminal"
+   ],
+   "sub_kind": "GTK and desktop terminals",
+   "depth": "common"
+  },
+  {
+   "name": "Terminator",
+   "aliases": [
+    "terminator terminal"
+   ],
+   "sub_kind": "GTK and desktop terminals",
+   "depth": "common"
+  },
+  {
+   "name": "Tilix",
+   "aliases": [
+    "terminix"
+   ],
+   "sub_kind": "GTK and desktop terminals",
+   "depth": "common"
+  },
+  {
+   "name": "xfce4-terminal",
+   "aliases": [
+    "xfce terminal",
+    "xfce4 terminal"
+   ],
+   "sub_kind": "GTK and desktop terminals",
+   "depth": "mid"
+  },
+  {
+   "name": "MATE Terminal",
+   "aliases": [
+    "mate-terminal"
+   ],
+   "sub_kind": "GTK and desktop terminals",
+   "depth": "mid"
+  },
+  {
+   "name": "LXTerminal",
+   "aliases": [
+    "lxterminal"
+   ],
+   "sub_kind": "GTK and desktop terminals",
+   "depth": "mid"
+  },
+  {
+   "name": "Sakura",
+   "aliases": [
+    "sakura terminal"
+   ],
+   "sub_kind": "GTK and desktop terminals",
+   "depth": "deep"
+  },
+  {
+   "name": "Termite",
+   "aliases": [
+    "termite terminal"
+   ],
+   "sub_kind": "GTK and desktop terminals",
+   "depth": "deep"
+  },
+  {
+   "name": "GNOME Console",
+   "aliases": [
+    "kgx",
+    "gnome-console"
+   ],
+   "sub_kind": "GTK and desktop terminals",
+   "depth": "deep"
+  },
+  {
+   "name": "Black Box",
+   "aliases": [
+    "blackbox terminal",
+    "black box terminal"
+   ],
+   "sub_kind": "GTK and desktop terminals",
+   "depth": "deep"
+  },
+  {
+   "name": "QTerminal",
+   "aliases": [
+    "qterminal"
+   ],
+   "sub_kind": "GTK and desktop terminals",
+   "depth": "deep"
+  },
+  {
+   "name": "Pantheon Terminal",
+   "aliases": [
+    "elementary terminal",
+    "io.elementary.terminal"
+   ],
+   "sub_kind": "GTK and desktop terminals",
+   "depth": "deep"
+  },
+  {
+   "name": "Terminology",
+   "aliases": [
+    "enlightenment terminology"
+   ],
+   "sub_kind": "GTK and desktop terminals",
+   "depth": "deep"
+  },
+  {
+   "name": "Guake",
+   "aliases": [
+    "guake terminal"
+   ],
+   "sub_kind": "Drop-down terminals",
+   "depth": "common"
+  },
+  {
+   "name": "Yakuake",
+   "aliases": [
+    "yakuake terminal"
+   ],
+   "sub_kind": "Drop-down terminals",
+   "depth": "mid"
+  },
+  {
+   "name": "Tilda",
+   "aliases": [
+    "tilda terminal"
+   ],
+   "sub_kind": "Drop-down terminals",
+   "depth": "mid"
+  },
+  {
+   "name": "Kuake",
+   "aliases": [
+    "kuake terminal"
+   ],
+   "sub_kind": "Drop-down terminals",
+   "depth": "deep"
+  },
+  {
+   "name": "Terminal.app",
+   "aliases": [
+    "Terminal",
+    "macOS Terminal",
+    "Apple Terminal",
+    "Mac Terminal"
+   ],
+   "sub_kind": "macOS",
+   "depth": "common"
+  },
+  {
+   "name": "iTerm2",
+   "aliases": [
+    "iTerm",
+    "iterm 2"
+   ],
+   "sub_kind": "macOS",
+   "depth": "common"
+  },
+  {
+   "name": "Warp",
+   "aliases": [
+    "warp terminal",
+    "warp.dev"
+   ],
+   "sub_kind": "macOS",
+   "depth": "mid"
+  },
+  {
+   "name": "Windows Terminal",
+   "aliases": [
+    "wt",
+    "microsoft terminal",
+    "win terminal"
+   ],
+   "sub_kind": "Windows",
+   "depth": "common"
+  },
+  {
+   "name": "PuTTY",
+   "aliases": [
+    "putty ssh",
+    "pu tty"
+   ],
+   "sub_kind": "Windows",
+   "depth": "common"
+  },
+  {
+   "name": "mintty",
+   "aliases": [
+    "cygwin terminal",
+    "msys terminal"
+   ],
+   "sub_kind": "Windows",
+   "depth": "common"
+  },
+  {
+   "name": "Hyper",
+   "aliases": [
+    "hyper.js",
+    "hyperterm",
+    "hyper terminal"
+   ],
+   "sub_kind": "Windows",
+   "depth": "common"
+  },
+  {
+   "name": "ConEmu",
+   "aliases": [
+    "conemu",
+    "console emulator"
+   ],
+   "sub_kind": "Windows",
+   "depth": "mid"
+  },
+  {
+   "name": "Cmder",
+   "aliases": [
+    "cmder console"
+   ],
+   "sub_kind": "Windows",
+   "depth": "mid"
+  },
+  {
+   "name": "Tera Term",
+   "aliases": [
+    "teraterm"
+   ],
+   "sub_kind": "Windows",
+   "depth": "deep"
+  },
+  {
+   "name": "HyperTerminal",
+   "aliases": [
+    "hyper terminal windows",
+    "hypertrm"
+   ],
+   "sub_kind": "Windows",
+   "depth": "deep"
+  },
+  {
+   "name": "SecureCRT",
+   "aliases": [
+    "secure crt",
+    "vandyke securecrt"
+   ],
+   "sub_kind": "Windows",
+   "depth": "deep"
+  },
+  {
+   "name": "MobaXterm",
+   "aliases": [
+    "moba xterm",
+    "mobaxterm"
+   ],
+   "sub_kind": "Windows",
+   "depth": "deep"
+  },
+  {
+   "name": "KiTTY",
+   "aliases": [
+    "kitty putty fork"
+   ],
+   "sub_kind": "Windows",
+   "depth": "deep"
+  },
+  {
+   "name": "Alacritty",
+   "aliases": [
+    "alacritty terminal"
+   ],
+   "sub_kind": "GPU-accelerated",
+   "depth": "common"
+  },
+  {
+   "name": "WezTerm",
+   "aliases": [
+    "wez term",
+    "wezterm terminal"
+   ],
+   "sub_kind": "GPU-accelerated",
+   "depth": "mid"
+  },
+  {
+   "name": "foot",
+   "aliases": [
+    "foot terminal"
+   ],
+   "sub_kind": "GPU-accelerated",
+   "depth": "mid"
+  },
+  {
+   "name": "Ghostty",
+   "aliases": [
+    "ghostty terminal"
+   ],
+   "sub_kind": "GPU-accelerated",
+   "depth": "mid"
+  },
+  {
+   "name": "Rio",
+   "aliases": [
+    "rio terminal",
+    "raphamorim rio"
+   ],
+   "sub_kind": "GPU-accelerated",
+   "depth": "mid"
+  },
+  {
+   "name": "Contour",
+   "aliases": [
+    "contour terminal",
+    "contour-terminal"
+   ],
+   "sub_kind": "GPU-accelerated",
+   "depth": "deep"
+  },
+  {
+   "name": "Zutty",
+   "aliases": [
+    "zutty terminal"
+   ],
+   "sub_kind": "GPU-accelerated",
+   "depth": "deep"
+  },
+  {
+   "name": "xterm.js",
+   "aliases": [
+    "xtermjs",
+    "xterm js"
+   ],
+   "sub_kind": "Embedded and web",
+   "depth": "mid"
+  },
+  {
+   "name": "hterm",
+   "aliases": [
+    "chrome hterm",
+    "chromeos terminal"
+   ],
+   "sub_kind": "Embedded and web",
+   "depth": "deep"
+  },
+  {
+   "name": "pyte",
+   "aliases": [
+    "pyte python terminal"
+   ],
+   "sub_kind": "Embedded and web",
+   "depth": "deep"
+  },
+  {
+   "name": "Tabby",
+   "aliases": [
+    "terminus terminal",
+    "tabby terminal"
+   ],
+   "sub_kind": "Embedded and web",
+   "depth": "deep"
+  },
+  {
+   "name": "Extraterm",
+   "aliases": [
+    "extraterm terminal"
+   ],
+   "sub_kind": "Embedded and web",
+   "depth": "deep"
+  },
+  {
+   "name": "DomTerm",
+   "aliases": [
+    "dom term"
+   ],
+   "sub_kind": "Embedded and web",
+   "depth": "deep"
+  },
+  {
+   "name": "VTE",
+   "aliases": [
+    "libvte",
+    "vte widget",
+    "virtual terminal emulator"
+   ],
+   "sub_kind": "Emulation libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "libvterm",
+   "aliases": [
+    "libvterm library",
+    "vterm"
+   ],
+   "sub_kind": "Emulation libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "libtsm",
+   "aliases": [
+    "terminal state machine"
+   ],
+   "sub_kind": "Emulation libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "alacritty_terminal",
+   "aliases": [
+    "alacritty terminal crate"
+   ],
+   "sub_kind": "Emulation libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "SwiftTerm",
+   "aliases": [
+    "swift term"
+   ],
+   "sub_kind": "Emulation libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "cool-retro-term",
+   "aliases": [
+    "cool retro term",
+    "CRT terminal",
+    "cool-retro"
+   ],
+   "sub_kind": "Retro and novelty",
+   "depth": "mid"
+  },
+  {
+   "name": "Cathode",
+   "aliases": [
+    "cathode terminal",
+    "cathode app"
+   ],
+   "sub_kind": "Retro and novelty",
+   "depth": "deep"
+  },
+  {
+   "name": "cool-old-term",
+   "aliases": [
+    "cool old term"
+   ],
+   "sub_kind": "Retro and novelty",
+   "depth": "deep"
+  }
+ ]
+}

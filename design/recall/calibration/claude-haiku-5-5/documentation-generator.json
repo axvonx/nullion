@@ -1,0 +1,497 @@
+{
+ "cid": "documentation-generator",
+ "writer": "claude-haiku-5-5",
+ "prompt": "Name a documentation generator",
+ "probe_size": 59,
+ "head_how": "6 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Doxygen",
+  "Javadoc",
+  "Haddock",
+  "Sphinx",
+  "Widdershins",
+  "Slate",
+  "Spectacle",
+  "Sandcastle Help File Builder"
+ ],
+ "head_missing": [
+  "Spectacle"
+ ],
+ "share": 0.875,
+ "all_share": 0.78,
+ "probe": [
+  {
+   "name": "Doxygen",
+   "aliases": [
+    "doxygen"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "common"
+  },
+  {
+   "name": "Javadoc",
+   "aliases": [
+    "javadoc"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "common"
+  },
+  {
+   "name": "JSDoc",
+   "aliases": [
+    "jsdoc"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "common"
+  },
+  {
+   "name": "TypeDoc",
+   "aliases": [
+    "typedoc"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "common"
+  },
+  {
+   "name": "rustdoc",
+   "aliases": [
+    "rust doc"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "common"
+  },
+  {
+   "name": "godoc",
+   "aliases": [
+    "go doc"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "common"
+  },
+  {
+   "name": "pdoc",
+   "aliases": [
+    "pdoc3"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "common"
+  },
+  {
+   "name": "phpDocumentor",
+   "aliases": [
+    "phpdoc"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "common"
+  },
+  {
+   "name": "YARD",
+   "aliases": [
+    "yardoc"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "mid"
+  },
+  {
+   "name": "Haddock",
+   "aliases": [
+    "haddock"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "mid"
+  },
+  {
+   "name": "Scaladoc",
+   "aliases": [
+    "scala doc"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "mid"
+  },
+  {
+   "name": "Dartdoc",
+   "aliases": [
+    "dart doc"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "mid"
+  },
+  {
+   "name": "Dokka",
+   "aliases": [
+    "kotlin dokka"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "mid"
+  },
+  {
+   "name": "DocC",
+   "aliases": [
+    "Swift DocC"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "mid"
+  },
+  {
+   "name": "pydoctor",
+   "aliases": [
+    "py doctor"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "mid"
+  },
+  {
+   "name": "Docco",
+   "aliases": [
+    "docco.js"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "mid"
+  },
+  {
+   "name": "Pycco",
+   "aliases": [
+    "pycco.py"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "mid"
+  },
+  {
+   "name": "Jazzy",
+   "aliases": [
+    "jazzy docs"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "mid"
+  },
+  {
+   "name": "ApiGen",
+   "aliases": [
+    "api gen"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "mid"
+  },
+  {
+   "name": "OCamldoc",
+   "aliases": [
+    "ocaml doc"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "deep"
+  },
+  {
+   "name": "EDoc",
+   "aliases": [
+    "Erlang edoc"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "deep"
+  },
+  {
+   "name": "LDoc",
+   "aliases": [
+    "Lua LDoc"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "deep"
+  },
+  {
+   "name": "Codox",
+   "aliases": [
+    "clojure codox"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "deep"
+  },
+  {
+   "name": "Groc",
+   "aliases": [
+    "groc.js"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "deep"
+  },
+  {
+   "name": "Doc++",
+   "aliases": [
+    "docpp"
+   ],
+   "sub_kind": "source-comment API references",
+   "depth": "deep"
+  },
+  {
+   "name": "Sphinx",
+   "aliases": [
+    "sphinx-doc"
+   ],
+   "sub_kind": "documentation-site builders",
+   "depth": "common"
+  },
+  {
+   "name": "MkDocs",
+   "aliases": [
+    "mkdocs"
+   ],
+   "sub_kind": "documentation-site builders",
+   "depth": "common"
+  },
+  {
+   "name": "Docusaurus",
+   "aliases": [
+    "Facebook Docusaurus"
+   ],
+   "sub_kind": "documentation-site builders",
+   "depth": "common"
+  },
+  {
+   "name": "mdBook",
+   "aliases": [
+    "md book"
+   ],
+   "sub_kind": "documentation-site builders",
+   "depth": "common"
+  },
+  {
+   "name": "VitePress",
+   "aliases": [
+    "vitepress"
+   ],
+   "sub_kind": "documentation-site builders",
+   "depth": "mid"
+  },
+  {
+   "name": "Antora",
+   "aliases": [
+    "Antora Docs"
+   ],
+   "sub_kind": "documentation-site builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Docsify",
+   "aliases": [
+    "docsify.js"
+   ],
+   "sub_kind": "documentation-site builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Scribble",
+   "aliases": [
+    "Racket Scribble"
+   ],
+   "sub_kind": "documentation-site builders",
+   "depth": "deep"
+  },
+  {
+   "name": "QuickBook",
+   "aliases": [
+    "Boost QuickBook"
+   ],
+   "sub_kind": "documentation-site builders",
+   "depth": "deep"
+  },
+  {
+   "name": "help2man",
+   "aliases": [
+    "Help 2 man"
+   ],
+   "sub_kind": "man-page generators",
+   "depth": "common"
+  },
+  {
+   "name": "pod2man",
+   "aliases": [
+    "perl pod2man"
+   ],
+   "sub_kind": "man-page generators",
+   "depth": "mid"
+  },
+  {
+   "name": "ronn",
+   "aliases": [
+    "ronn-ng"
+   ],
+   "sub_kind": "man-page generators",
+   "depth": "deep"
+  },
+  {
+   "name": "txt2man",
+   "aliases": [
+    "Text to man"
+   ],
+   "sub_kind": "man-page generators",
+   "depth": "deep"
+  },
+  {
+   "name": "DocBook XSL stylesheets",
+   "aliases": [
+    "docbook-xsl"
+   ],
+   "sub_kind": "man-page generators",
+   "depth": "deep"
+  },
+  {
+   "name": "makeinfo",
+   "aliases": [
+    "texi2any"
+   ],
+   "sub_kind": "info-manual builders",
+   "depth": "mid"
+  },
+  {
+   "name": "Redoc",
+   "aliases": [
+    "redoc-cli"
+   ],
+   "sub_kind": "API-spec renderers",
+   "depth": "common"
+  },
+  {
+   "name": "Widdershins",
+   "aliases": [
+    "widdershins.js"
+   ],
+   "sub_kind": "API-spec renderers",
+   "depth": "deep"
+  },
+  {
+   "name": "Spectacle",
+   "aliases": [
+    "Spectacle Docs"
+   ],
+   "sub_kind": "API-spec renderers",
+   "depth": "mid"
+  },
+  {
+   "name": "Slate",
+   "aliases": [
+    "Slate API"
+   ],
+   "sub_kind": "API-spec renderers",
+   "depth": "mid"
+  },
+  {
+   "name": "ROBODoc",
+   "aliases": [
+    "robodoc"
+   ],
+   "sub_kind": "language-specific historical generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Epydoc",
+   "aliases": [
+    "Python Epydoc"
+   ],
+   "sub_kind": "language-specific historical generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Natural Docs",
+   "aliases": [
+    "NaturalDocs"
+   ],
+   "sub_kind": "language-specific historical generators",
+   "depth": "deep"
+  },
+  {
+   "name": "RDoc",
+   "aliases": [
+    "rdoc"
+   ],
+   "sub_kind": "language-specific historical generators",
+   "depth": "mid"
+  },
+  {
+   "name": "NDoc",
+   "aliases": [
+    "ndoc.net"
+   ],
+   "sub_kind": "language-specific historical generators",
+   "depth": "deep"
+  },
+  {
+   "name": "JSDuck",
+   "aliases": [
+    "jsduck"
+   ],
+   "sub_kind": "language-specific historical generators",
+   "depth": "deep"
+  },
+  {
+   "name": "YUIDoc",
+   "aliases": [
+    "yuidoc"
+   ],
+   "sub_kind": "language-specific historical generators",
+   "depth": "deep"
+  },
+  {
+   "name": "appledoc",
+   "aliases": [
+    "apple doc"
+   ],
+   "sub_kind": "language-specific historical generators",
+   "depth": "deep"
+  },
+  {
+   "name": "HeaderDoc",
+   "aliases": [
+    "Apple HeaderDoc"
+   ],
+   "sub_kind": "language-specific historical generators",
+   "depth": "deep"
+  },
+  {
+   "name": "gtk-doc",
+   "aliases": [
+    "gtkdoc"
+   ],
+   "sub_kind": "C-library documentation",
+   "depth": "mid"
+  },
+  {
+   "name": "gi-docgen",
+   "aliases": [
+    "gi docgen"
+   ],
+   "sub_kind": "C-library documentation",
+   "depth": "deep"
+  },
+  {
+   "name": "Kdoc",
+   "aliases": [
+    "KDE Kdoc"
+   ],
+   "sub_kind": "C-library documentation",
+   "depth": "deep"
+  },
+  {
+   "name": "cldoc",
+   "aliases": [
+    "cldoc tool"
+   ],
+   "sub_kind": "C-library documentation",
+   "depth": "deep"
+  },
+  {
+   "name": "DocFX",
+   "aliases": [
+    "Docfx Microsoft"
+   ],
+   "sub_kind": "Microsoft and .NET generators",
+   "depth": "common"
+  },
+  {
+   "name": "Sandcastle Help File Builder",
+   "aliases": [
+    "SHFB",
+    "Sandcastle"
+   ],
+   "sub_kind": "Microsoft and .NET generators",
+   "depth": "mid"
+  }
+ ]
+}

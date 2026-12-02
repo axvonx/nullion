@@ -1,0 +1,1144 @@
+{
+ "cid": "testing-technique",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a software testing technique",
+ "probe_size": 127,
+ "head_how": "37 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Statement coverage",
+  "Branch coverage",
+  "Path coverage",
+  "Condition coverage",
+  "MC/DC",
+  "Function coverage",
+  "Loop coverage",
+  "Edge coverage",
+  "Fuzzing",
+  "Model checking",
+  "Mutation testing",
+  "Regression testing",
+  "Fault tree analysis",
+  "Failure mode and effects analysis",
+  "Unit testing",
+  "Integration testing",
+  "Acceptance testing",
+  "Black-box testing",
+  "White-box testing",
+  "Smoke testing",
+  "Sanity testing",
+  "Alpha testing",
+  "Beta testing",
+  "Component testing",
+  "Benchmarking",
+  "Test-driven development",
+  "Behavior-driven development",
+  "A/B testing",
+  "Chaos engineering",
+  "Canary testing",
+  "Shift-left testing",
+  "Bug bash",
+  "Dogfooding",
+  "Static testing",
+  "Static code analysis",
+  "Code review",
+  "Mocking"
+ ],
+ "head_missing": [
+  "Function coverage",
+  "Loop coverage",
+  "Edge coverage",
+  "Failure mode and effects analysis",
+  "Alpha testing",
+  "Benchmarking",
+  "Bug bash",
+  "Dogfooding",
+  "Static testing",
+  "Static code analysis",
+  "Code review",
+  "Mocking"
+ ],
+ "share": 0.676,
+ "all_share": 0.606,
+ "probe": [
+  {
+   "name": "Boundary value analysis",
+   "aliases": [
+    "boundary testing",
+    "BVA",
+    "boundary value testing"
+   ],
+   "sub_kind": "test design",
+   "depth": "common"
+  },
+  {
+   "name": "Equivalence partitioning",
+   "aliases": [
+    "equivalence class partitioning",
+    "ECP",
+    "equivalence classes"
+   ],
+   "sub_kind": "test design",
+   "depth": "common"
+  },
+  {
+   "name": "Decision table testing",
+   "aliases": [
+    "decision table",
+    "cause-effect table"
+   ],
+   "sub_kind": "test design",
+   "depth": "mid"
+  },
+  {
+   "name": "State transition testing",
+   "aliases": [
+    "state-based testing",
+    "state machine testing",
+    "state transition"
+   ],
+   "sub_kind": "test design",
+   "depth": "mid"
+  },
+  {
+   "name": "Pairwise testing",
+   "aliases": [
+    "all-pairs testing",
+    "pairwise combinatorial testing",
+    "all pairs"
+   ],
+   "sub_kind": "test design",
+   "depth": "mid"
+  },
+  {
+   "name": "Combinatorial testing",
+   "aliases": [
+    "combinatorial interaction testing",
+    "t-way testing"
+   ],
+   "sub_kind": "test design",
+   "depth": "mid"
+  },
+  {
+   "name": "Use case testing",
+   "aliases": [
+    "use-case testing",
+    "scenario testing"
+   ],
+   "sub_kind": "test design",
+   "depth": "mid"
+  },
+  {
+   "name": "Error guessing",
+   "aliases": [
+    "experience-based testing"
+   ],
+   "sub_kind": "test design",
+   "depth": "mid"
+  },
+  {
+   "name": "Cause-effect graphing",
+   "aliases": [
+    "cause effect graph",
+    "cause-effect graph testing"
+   ],
+   "sub_kind": "test design",
+   "depth": "deep"
+  },
+  {
+   "name": "Classification tree method",
+   "aliases": [
+    "classification tree testing",
+    "CTM"
+   ],
+   "sub_kind": "test design",
+   "depth": "deep"
+  },
+  {
+   "name": "Orthogonal array testing",
+   "aliases": [
+    "OATS",
+    "orthogonal arrays"
+   ],
+   "sub_kind": "test design",
+   "depth": "deep"
+  },
+  {
+   "name": "Domain testing",
+   "aliases": [
+    "domain analysis testing"
+   ],
+   "sub_kind": "test design",
+   "depth": "deep"
+  },
+  {
+   "name": "Syntax testing",
+   "aliases": [
+    "grammar-based testing"
+   ],
+   "sub_kind": "test design",
+   "depth": "deep"
+  },
+  {
+   "name": "Checklist-based testing",
+   "aliases": [
+    "checklist testing"
+   ],
+   "sub_kind": "test design",
+   "depth": "deep"
+  },
+  {
+   "name": "Statement coverage",
+   "aliases": [
+    "line coverage",
+    "statement testing"
+   ],
+   "sub_kind": "coverage criteria",
+   "depth": "common"
+  },
+  {
+   "name": "Branch coverage",
+   "aliases": [
+    "decision coverage",
+    "branch testing"
+   ],
+   "sub_kind": "coverage criteria",
+   "depth": "common"
+  },
+  {
+   "name": "Path coverage",
+   "aliases": [
+    "path testing",
+    "basis path testing"
+   ],
+   "sub_kind": "coverage criteria",
+   "depth": "mid"
+  },
+  {
+   "name": "Condition coverage",
+   "aliases": [
+    "predicate coverage"
+   ],
+   "sub_kind": "coverage criteria",
+   "depth": "mid"
+  },
+  {
+   "name": "MC/DC",
+   "aliases": [
+    "modified condition/decision coverage",
+    "modified condition decision coverage",
+    "MCDC"
+   ],
+   "sub_kind": "coverage criteria",
+   "depth": "mid"
+  },
+  {
+   "name": "Function coverage",
+   "aliases": [
+    "method coverage"
+   ],
+   "sub_kind": "coverage criteria",
+   "depth": "mid"
+  },
+  {
+   "name": "Mutation coverage",
+   "aliases": [
+    "mutation score"
+   ],
+   "sub_kind": "coverage criteria",
+   "depth": "mid"
+  },
+  {
+   "name": "Multiple condition coverage",
+   "aliases": [
+    "condition combination coverage"
+   ],
+   "sub_kind": "coverage criteria",
+   "depth": "deep"
+  },
+  {
+   "name": "Data flow testing",
+   "aliases": [
+    "def-use testing",
+    "all-defs coverage",
+    "all-uses coverage"
+   ],
+   "sub_kind": "coverage criteria",
+   "depth": "deep"
+  },
+  {
+   "name": "Loop coverage",
+   "aliases": [
+    "loop testing"
+   ],
+   "sub_kind": "coverage criteria",
+   "depth": "deep"
+  },
+  {
+   "name": "Control flow testing",
+   "aliases": [
+    "control-flow testing"
+   ],
+   "sub_kind": "coverage criteria",
+   "depth": "deep"
+  },
+  {
+   "name": "Cyclomatic complexity path testing",
+   "aliases": [
+    "McCabe basis path testing"
+   ],
+   "sub_kind": "coverage criteria",
+   "depth": "deep"
+  },
+  {
+   "name": "Prime path coverage",
+   "aliases": [
+    "prime path testing"
+   ],
+   "sub_kind": "coverage criteria",
+   "depth": "deep"
+  },
+  {
+   "name": "Edge coverage",
+   "aliases": [
+    "edge testing"
+   ],
+   "sub_kind": "coverage criteria",
+   "depth": "deep"
+  },
+  {
+   "name": "Fuzzing",
+   "aliases": [
+    "fuzz testing",
+    "fuzzer testing"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "common"
+  },
+  {
+   "name": "Property-based testing",
+   "aliases": [
+    "property based testing",
+    "PBT",
+    "QuickCheck-style testing"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "mid"
+  },
+  {
+   "name": "Random testing",
+   "aliases": [
+    "randomized testing"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "mid"
+  },
+  {
+   "name": "Symbolic execution",
+   "aliases": [
+    "symbolic execution testing",
+    "symbolic testing"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "mid"
+  },
+  {
+   "name": "Concolic testing",
+   "aliases": [
+    "dynamic symbolic execution",
+    "concolic execution"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "mid"
+  },
+  {
+   "name": "Coverage-guided fuzzing",
+   "aliases": [
+    "greybox fuzzing",
+    "grey-box fuzzing"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "mid"
+  },
+  {
+   "name": "Mutation-based fuzzing",
+   "aliases": [
+    "mutational fuzzing"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "deep"
+  },
+  {
+   "name": "Generation-based fuzzing",
+   "aliases": [
+    "grammar-based fuzzing",
+    "generational fuzzing"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "deep"
+  },
+  {
+   "name": "Adaptive random testing",
+   "aliases": [
+    "ART"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "deep"
+  },
+  {
+   "name": "Search-based software testing",
+   "aliases": [
+    "SBST",
+    "search-based testing"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "deep"
+  },
+  {
+   "name": "Monkey testing",
+   "aliases": [
+    "ad hoc random testing"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "mid"
+  },
+  {
+   "name": "Model checking",
+   "aliases": [
+    "software model checking"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "deep"
+  },
+  {
+   "name": "Directed fuzzing",
+   "aliases": [
+    "directed greybox fuzzing"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "deep"
+  },
+  {
+   "name": "Stateful fuzzing",
+   "aliases": [
+    "protocol fuzzing"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "deep"
+  },
+  {
+   "name": "Randoop feedback-directed random testing",
+   "aliases": [
+    "feedback-directed random testing"
+   ],
+   "sub_kind": "generated and random inputs",
+   "depth": "deep"
+  },
+  {
+   "name": "Model-based testing",
+   "aliases": [
+    "MBT"
+   ],
+   "sub_kind": "model and oracle based",
+   "depth": "mid"
+  },
+  {
+   "name": "Metamorphic testing",
+   "aliases": [
+    "metamorphic relations"
+   ],
+   "sub_kind": "model and oracle based",
+   "depth": "mid"
+  },
+  {
+   "name": "Differential testing",
+   "aliases": [
+    "differential fuzzing"
+   ],
+   "sub_kind": "model and oracle based",
+   "depth": "mid"
+  },
+  {
+   "name": "Golden master testing",
+   "aliases": [
+    "golden-file testing",
+    "golden file testing",
+    "characterization testing"
+   ],
+   "sub_kind": "model and oracle based",
+   "depth": "mid"
+  },
+  {
+   "name": "Approval testing",
+   "aliases": [
+    "snapshot testing"
+   ],
+   "sub_kind": "model and oracle based",
+   "depth": "mid"
+  },
+  {
+   "name": "Back-to-back testing",
+   "aliases": [
+    "N-version testing"
+   ],
+   "sub_kind": "model and oracle based",
+   "depth": "deep"
+  },
+  {
+   "name": "Conformance testing",
+   "aliases": [
+    "compliance testing"
+   ],
+   "sub_kind": "model and oracle based",
+   "depth": "mid"
+  },
+  {
+   "name": "Specification-based testing",
+   "aliases": [
+    "spec-based testing"
+   ],
+   "sub_kind": "model and oracle based",
+   "depth": "deep"
+  },
+  {
+   "name": "Runtime verification",
+   "aliases": [
+    "runtime monitoring"
+   ],
+   "sub_kind": "model and oracle based",
+   "depth": "deep"
+  },
+  {
+   "name": "Pseudo-oracle testing",
+   "aliases": [
+    "pseudo oracle"
+   ],
+   "sub_kind": "model and oracle based",
+   "depth": "deep"
+  },
+  {
+   "name": "Contract testing",
+   "aliases": [
+    "consumer-driven contract testing"
+   ],
+   "sub_kind": "model and oracle based",
+   "depth": "mid"
+  },
+  {
+   "name": "Visual regression testing",
+   "aliases": [
+    "visual testing"
+   ],
+   "sub_kind": "model and oracle based",
+   "depth": "mid"
+  },
+  {
+   "name": "Mutation testing",
+   "aliases": [
+    "mutation analysis",
+    "program mutation"
+   ],
+   "sub_kind": "fault and change based",
+   "depth": "common"
+  },
+  {
+   "name": "Fault injection",
+   "aliases": [
+    "fault injection testing",
+    "error injection"
+   ],
+   "sub_kind": "fault and change based",
+   "depth": "common"
+  },
+  {
+   "name": "Regression testing",
+   "aliases": [
+    "regression test"
+   ],
+   "sub_kind": "fault and change based",
+   "depth": "common"
+  },
+  {
+   "name": "Fault tree analysis",
+   "aliases": [
+    "FTA"
+   ],
+   "sub_kind": "fault and change based",
+   "depth": "deep"
+  },
+  {
+   "name": "Change impact analysis",
+   "aliases": [
+    "impact analysis"
+   ],
+   "sub_kind": "fault and change based",
+   "depth": "deep"
+  },
+  {
+   "name": "Test case prioritization",
+   "aliases": [
+    "regression test prioritization",
+    "test prioritization"
+   ],
+   "sub_kind": "fault and change based",
+   "depth": "deep"
+  },
+  {
+   "name": "Regression test selection",
+   "aliases": [
+    "test selection"
+   ],
+   "sub_kind": "fault and change based",
+   "depth": "deep"
+  },
+  {
+   "name": "Software fault injection",
+   "aliases": [
+    "SWIFI"
+   ],
+   "sub_kind": "fault and change based",
+   "depth": "deep"
+  },
+  {
+   "name": "Fault-based testing",
+   "aliases": [
+    "fault based testing"
+   ],
+   "sub_kind": "fault and change based",
+   "depth": "deep"
+  },
+  {
+   "name": "Error seeding",
+   "aliases": [
+    "bebugging",
+    "fault seeding"
+   ],
+   "sub_kind": "fault and change based",
+   "depth": "deep"
+  },
+  {
+   "name": "Higher-order mutation testing",
+   "aliases": [
+    "higher order mutation"
+   ],
+   "sub_kind": "fault and change based",
+   "depth": "deep"
+  },
+  {
+   "name": "Failure mode and effects analysis",
+   "aliases": [
+    "FMEA"
+   ],
+   "sub_kind": "fault and change based",
+   "depth": "deep"
+  },
+  {
+   "name": "Unit testing",
+   "aliases": [
+    "unit test",
+    "unit tests"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "common"
+  },
+  {
+   "name": "Integration testing",
+   "aliases": [
+    "integration test"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "common"
+  },
+  {
+   "name": "System testing",
+   "aliases": [
+    "system test"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "common"
+  },
+  {
+   "name": "Acceptance testing",
+   "aliases": [
+    "UAT",
+    "user acceptance testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "common"
+  },
+  {
+   "name": "Black-box testing",
+   "aliases": [
+    "black box testing",
+    "blackbox testing",
+    "functional testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "common"
+  },
+  {
+   "name": "White-box testing",
+   "aliases": [
+    "white box testing",
+    "whitebox testing",
+    "glass-box testing",
+    "structural testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "common"
+  },
+  {
+   "name": "Grey-box testing",
+   "aliases": [
+    "gray box testing",
+    "grey box testing",
+    "gray-box testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "common"
+  },
+  {
+   "name": "Smoke testing",
+   "aliases": [
+    "smoke test",
+    "build verification testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "common"
+  },
+  {
+   "name": "Sanity testing",
+   "aliases": [
+    "sanity test"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "common"
+  },
+  {
+   "name": "End-to-end testing",
+   "aliases": [
+    "E2E testing",
+    "e2e",
+    "end to end testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "common"
+  },
+  {
+   "name": "Usability testing",
+   "aliases": [
+    "UX testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "common"
+  },
+  {
+   "name": "Security testing",
+   "aliases": [
+    "penetration testing",
+    "pen testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "common"
+  },
+  {
+   "name": "Alpha testing",
+   "aliases": [
+    "alpha test"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "mid"
+  },
+  {
+   "name": "Beta testing",
+   "aliases": [
+    "beta test"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "mid"
+  },
+  {
+   "name": "Component testing",
+   "aliases": [
+    "module testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "mid"
+  },
+  {
+   "name": "Top-down integration testing",
+   "aliases": [
+    "top-down testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "deep"
+  },
+  {
+   "name": "Bottom-up integration testing",
+   "aliases": [
+    "bottom-up testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "deep"
+  },
+  {
+   "name": "Big bang integration testing",
+   "aliases": [
+    "big bang testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "deep"
+  },
+  {
+   "name": "Accessibility testing",
+   "aliases": [
+    "a11y testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "mid"
+  },
+  {
+   "name": "Compatibility testing",
+   "aliases": [
+    "cross-browser testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "mid"
+  },
+  {
+   "name": "Localization testing",
+   "aliases": [
+    "i18n testing",
+    "internationalization testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "deep"
+  },
+  {
+   "name": "Installation testing",
+   "aliases": [
+    "install testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "deep"
+  },
+  {
+   "name": "Recovery testing",
+   "aliases": [
+    "failover testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "deep"
+  },
+  {
+   "name": "Ad hoc testing",
+   "aliases": [
+    "adhoc testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "mid"
+  },
+  {
+   "name": "API testing",
+   "aliases": [
+    "interface testing"
+   ],
+   "sub_kind": "levels and scope",
+   "depth": "mid"
+  },
+  {
+   "name": "Performance testing",
+   "aliases": [
+    "perf testing"
+   ],
+   "sub_kind": "load and endurance",
+   "depth": "common"
+  },
+  {
+   "name": "Load testing",
+   "aliases": [
+    "load test"
+   ],
+   "sub_kind": "load and endurance",
+   "depth": "common"
+  },
+  {
+   "name": "Stress testing",
+   "aliases": [
+    "stress test"
+   ],
+   "sub_kind": "load and endurance",
+   "depth": "common"
+  },
+  {
+   "name": "Soak testing",
+   "aliases": [
+    "endurance testing",
+    "longevity testing"
+   ],
+   "sub_kind": "load and endurance",
+   "depth": "mid"
+  },
+  {
+   "name": "Spike testing",
+   "aliases": [
+    "spike test"
+   ],
+   "sub_kind": "load and endurance",
+   "depth": "mid"
+  },
+  {
+   "name": "Scalability testing",
+   "aliases": [
+    "scale testing"
+   ],
+   "sub_kind": "load and endurance",
+   "depth": "mid"
+  },
+  {
+   "name": "Volume testing",
+   "aliases": [
+    "flood testing"
+   ],
+   "sub_kind": "load and endurance",
+   "depth": "mid"
+  },
+  {
+   "name": "Capacity testing",
+   "aliases": [
+    "capacity planning test"
+   ],
+   "sub_kind": "load and endurance",
+   "depth": "deep"
+  },
+  {
+   "name": "Breakpoint testing",
+   "aliases": [
+    "breaking point testing"
+   ],
+   "sub_kind": "load and endurance",
+   "depth": "deep"
+  },
+  {
+   "name": "Benchmarking",
+   "aliases": [
+    "benchmark testing",
+    "microbenchmarking"
+   ],
+   "sub_kind": "load and endurance",
+   "depth": "mid"
+  },
+  {
+   "name": "Configuration testing",
+   "aliases": [
+    "config testing"
+   ],
+   "sub_kind": "load and endurance",
+   "depth": "deep"
+  },
+  {
+   "name": "Concurrency testing",
+   "aliases": [
+    "race detection testing",
+    "concurrent testing"
+   ],
+   "sub_kind": "load and endurance",
+   "depth": "deep"
+  },
+  {
+   "name": "Test-driven development",
+   "aliases": [
+    "TDD",
+    "test driven development",
+    "test-first development"
+   ],
+   "sub_kind": "production and process",
+   "depth": "common"
+  },
+  {
+   "name": "Behavior-driven development",
+   "aliases": [
+    "BDD",
+    "behaviour-driven development",
+    "behavior driven development"
+   ],
+   "sub_kind": "production and process",
+   "depth": "common"
+  },
+  {
+   "name": "Exploratory testing",
+   "aliases": [
+    "exploratory test"
+   ],
+   "sub_kind": "production and process",
+   "depth": "common"
+  },
+  {
+   "name": "A/B testing",
+   "aliases": [
+    "split testing",
+    "ab testing"
+   ],
+   "sub_kind": "production and process",
+   "depth": "common"
+  },
+  {
+   "name": "Chaos engineering",
+   "aliases": [
+    "chaos testing"
+   ],
+   "sub_kind": "production and process",
+   "depth": "mid"
+  },
+  {
+   "name": "Canary testing",
+   "aliases": [
+    "canary release",
+    "canary deployment"
+   ],
+   "sub_kind": "production and process",
+   "depth": "mid"
+  },
+  {
+   "name": "Acceptance test-driven development",
+   "aliases": [
+    "ATDD"
+   ],
+   "sub_kind": "production and process",
+   "depth": "mid"
+  },
+  {
+   "name": "Testing in production",
+   "aliases": [
+    "production testing",
+    "TiP"
+   ],
+   "sub_kind": "production and process",
+   "depth": "mid"
+  },
+  {
+   "name": "Shift-left testing",
+   "aliases": [
+    "shift left testing"
+   ],
+   "sub_kind": "production and process",
+   "depth": "mid"
+  },
+  {
+   "name": "Blue-green deployment testing",
+   "aliases": [
+    "blue-green testing"
+   ],
+   "sub_kind": "production and process",
+   "depth": "deep"
+  },
+  {
+   "name": "Dark launching",
+   "aliases": [
+    "dark launch",
+    "shadow testing"
+   ],
+   "sub_kind": "production and process",
+   "depth": "deep"
+  },
+  {
+   "name": "Traffic replay testing",
+   "aliases": [
+    "shadow traffic",
+    "traffic shadowing"
+   ],
+   "sub_kind": "production and process",
+   "depth": "deep"
+  },
+  {
+   "name": "Session-based test management",
+   "aliases": [
+    "SBTM"
+   ],
+   "sub_kind": "production and process",
+   "depth": "deep"
+  },
+  {
+   "name": "Bug bash",
+   "aliases": [
+    "bug bashing"
+   ],
+   "sub_kind": "production and process",
+   "depth": "deep"
+  },
+  {
+   "name": "Pair testing",
+   "aliases": [
+    "paired testing"
+   ],
+   "sub_kind": "production and process",
+   "depth": "deep"
+  },
+  {
+   "name": "Game day exercises",
+   "aliases": [
+    "game days",
+    "gameday"
+   ],
+   "sub_kind": "production and process",
+   "depth": "deep"
+  },
+  {
+   "name": "Test automation pyramid",
+   "aliases": [
+    "testing pyramid"
+   ],
+   "sub_kind": "production and process",
+   "depth": "deep"
+  },
+  {
+   "name": "Dogfooding",
+   "aliases": [
+    "eating your own dog food"
+   ],
+   "sub_kind": "production and process",
+   "depth": "mid"
+  },
+  {
+   "name": "Static testing",
+   "aliases": [
+    "static analysis testing",
+    "code review testing"
+   ],
+   "sub_kind": "production and process",
+   "depth": "mid"
+  },
+  {
+   "name": "Static code analysis",
+   "aliases": [
+    "static analysis"
+   ],
+   "sub_kind": "production and process",
+   "depth": "mid"
+  },
+  {
+   "name": "Code review",
+   "aliases": [
+    "peer review",
+    "software inspection"
+   ],
+   "sub_kind": "production and process",
+   "depth": "mid"
+  },
+  {
+   "name": "Fagan inspection",
+   "aliases": [
+    "formal inspection"
+   ],
+   "sub_kind": "production and process",
+   "depth": "deep"
+  },
+  {
+   "name": "Mocking",
+   "aliases": [
+    "test doubles"
+   ],
+   "sub_kind": "production and process",
+   "depth": "mid"
+  }
+ ]
+}

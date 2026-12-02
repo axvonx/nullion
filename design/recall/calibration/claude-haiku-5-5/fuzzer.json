@@ -1,0 +1,473 @@
+{
+ "cid": "fuzzer",
+ "writer": "claude-haiku-5-5",
+ "prompt": "Name a fuzzer",
+ "probe_size": 52,
+ "head_how": "14 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "AFL",
+  "AFL++",
+  "Ankou",
+  "Dharma",
+  "Superion",
+  "Nautilus",
+  "Peach",
+  "Mutiny",
+  "trinity",
+  "Nyx",
+  "Snowboard",
+  "Jazzer",
+  "JQF",
+  "Atheris"
+ ],
+ "head_missing": [
+  "Snowboard"
+ ],
+ "share": 0.929,
+ "all_share": 0.904,
+ "probe": [
+  {
+   "name": "AFL",
+   "aliases": [
+    "American Fuzzy Lop",
+    "afl-fuzz"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "common"
+  },
+  {
+   "name": "AFL++",
+   "aliases": [
+    "AFLplusplus",
+    "AFL plus plus"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "common"
+  },
+  {
+   "name": "libFuzzer",
+   "aliases": [
+    "LibFuzzer",
+    "lib fuzzer"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "common"
+  },
+  {
+   "name": "honggfuzz",
+   "aliases": [
+    "honggfuzz tool",
+    "hongg fuzz"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "common"
+  },
+  {
+   "name": "cargo-fuzz",
+   "aliases": [
+    "cargo fuzz"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "mid"
+  },
+  {
+   "name": "Go native fuzzing",
+   "aliases": [
+    "Go fuzzing",
+    "golang fuzzing"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "mid"
+  },
+  {
+   "name": "WinAFL",
+   "aliases": [
+    "Win AFL"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "mid"
+  },
+  {
+   "name": "AFLGo",
+   "aliases": [
+    "AFL Go",
+    "AFL-Go"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "deep"
+  },
+  {
+   "name": "Angora",
+   "aliases": [
+    "angora fuzzer"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "deep"
+  },
+  {
+   "name": "MOpt-AFL",
+   "aliases": [
+    "MOpt AFL",
+    "MOpt"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "deep"
+  },
+  {
+   "name": "FairFuzz",
+   "aliases": [
+    "Fair Fuzz"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "deep"
+  },
+  {
+   "name": "Ankou",
+   "aliases": [
+    "ankou fuzzer"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "deep"
+  },
+  {
+   "name": "Hawkeye",
+   "aliases": [
+    "hawkeye fuzzer"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "deep"
+  },
+  {
+   "name": "Eclipser",
+   "aliases": [
+    "eclipser fuzzer"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "deep"
+  },
+  {
+   "name": "LibAFL",
+   "aliases": [
+    "Lib AFL"
+   ],
+   "sub_kind": "coverage-guided",
+   "depth": "deep"
+  },
+  {
+   "name": "Radamsa",
+   "aliases": [
+    "radamsa fuzzer"
+   ],
+   "sub_kind": "mutation-based",
+   "depth": "common"
+  },
+  {
+   "name": "zzuf",
+   "aliases": [
+    "ZZUF"
+   ],
+   "sub_kind": "mutation-based",
+   "depth": "common"
+  },
+  {
+   "name": "BFF",
+   "aliases": [
+    "Basic Fuzzing Framework"
+   ],
+   "sub_kind": "mutation-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Csmith",
+   "aliases": [
+    "CSmith",
+    "C smith"
+   ],
+   "sub_kind": "grammar and generation",
+   "depth": "common"
+  },
+  {
+   "name": "Grammarinator",
+   "aliases": [
+    "grammarinator fuzzer"
+   ],
+   "sub_kind": "grammar and generation",
+   "depth": "mid"
+  },
+  {
+   "name": "Dharma",
+   "aliases": [
+    "Mozilla Dharma"
+   ],
+   "sub_kind": "grammar and generation",
+   "depth": "mid"
+  },
+  {
+   "name": "Gramatron",
+   "aliases": [
+    "gramatron fuzzer"
+   ],
+   "sub_kind": "grammar and generation",
+   "depth": "deep"
+  },
+  {
+   "name": "Superion",
+   "aliases": [
+    "superion fuzzer"
+   ],
+   "sub_kind": "grammar and generation",
+   "depth": "deep"
+  },
+  {
+   "name": "Nautilus",
+   "aliases": [
+    "nautilus fuzzer"
+   ],
+   "sub_kind": "grammar and generation",
+   "depth": "deep"
+  },
+  {
+   "name": "Domato",
+   "aliases": [
+    "domato fuzzer"
+   ],
+   "sub_kind": "grammar and generation",
+   "depth": "deep"
+  },
+  {
+   "name": "boofuzz",
+   "aliases": [
+    "Boofuzz",
+    "boo fuzz"
+   ],
+   "sub_kind": "protocol and network",
+   "depth": "common"
+  },
+  {
+   "name": "Sulley",
+   "aliases": [
+    "sulley fuzzer",
+    "Sulley fuzzer"
+   ],
+   "sub_kind": "protocol and network",
+   "depth": "common"
+  },
+  {
+   "name": "Peach",
+   "aliases": [
+    "Peach Fuzzer",
+    "Peach fuzzer"
+   ],
+   "sub_kind": "protocol and network",
+   "depth": "common"
+  },
+  {
+   "name": "Defensics",
+   "aliases": [
+    "Codenomicon Defensics",
+    "Synopsys Defensics"
+   ],
+   "sub_kind": "protocol and network",
+   "depth": "mid"
+  },
+  {
+   "name": "Kitty",
+   "aliases": [
+    "KittyFuzzer",
+    "Kitty fuzzer"
+   ],
+   "sub_kind": "protocol and network",
+   "depth": "mid"
+  },
+  {
+   "name": "Mutiny",
+   "aliases": [
+    "Mutiny Fuzzing Framework"
+   ],
+   "sub_kind": "protocol and network",
+   "depth": "mid"
+  },
+  {
+   "name": "SPIKE",
+   "aliases": [
+    "SPIKE fuzzer",
+    "Immunity SPIKE"
+   ],
+   "sub_kind": "protocol and network",
+   "depth": "deep"
+  },
+  {
+   "name": "AFLNet",
+   "aliases": [
+    "AFL Net",
+    "aflnet fuzzer"
+   ],
+   "sub_kind": "protocol and network",
+   "depth": "deep"
+  },
+  {
+   "name": "syzkaller",
+   "aliases": [
+    "Syzkaller",
+    "syz-fuzzer"
+   ],
+   "sub_kind": "kernel and system call",
+   "depth": "common"
+  },
+  {
+   "name": "trinity",
+   "aliases": [
+    "Trinity fuzzer",
+    "trinity syscall fuzzer"
+   ],
+   "sub_kind": "kernel and system call",
+   "depth": "common"
+  },
+  {
+   "name": "kAFL",
+   "aliases": [
+    "kAFL fuzzer",
+    "k AFL"
+   ],
+   "sub_kind": "kernel and system call",
+   "depth": "mid"
+  },
+  {
+   "name": "Nyx",
+   "aliases": [
+    "Nyx fuzzer",
+    "Nyx-Net"
+   ],
+   "sub_kind": "kernel and system call",
+   "depth": "deep"
+  },
+  {
+   "name": "Snowboard",
+   "aliases": [
+    "snowboard fuzzer"
+   ],
+   "sub_kind": "kernel and system call",
+   "depth": "deep"
+  },
+  {
+   "name": "wfuzz",
+   "aliases": [
+    "Wfuzz",
+    "w fuzz"
+   ],
+   "sub_kind": "web and HTTP",
+   "depth": "common"
+  },
+  {
+   "name": "ffuf",
+   "aliases": [
+    "FFUF",
+    "ffuf fuzzer"
+   ],
+   "sub_kind": "web and HTTP",
+   "depth": "mid"
+  },
+  {
+   "name": "Jazzer",
+   "aliases": [
+    "jazzer fuzzer",
+    "Jazzer JVM fuzzer"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "go-fuzz",
+   "aliases": [
+    "gofuzz",
+    "go fuzz"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "JQF",
+   "aliases": [
+    "JQF fuzzer"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "Zest",
+   "aliases": [
+    "JQF Zest",
+    "zest fuzzer"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "deep"
+  },
+  {
+   "name": "Fuzzilli",
+   "aliases": [
+    "fuzzilli fuzzer"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "jsfunfuzz",
+   "aliases": [
+    "jsfunfuzz fuzzer",
+    "js fun fuzz"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "Atheris",
+   "aliases": [
+    "atheris fuzzer"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "CodeAlchemist",
+   "aliases": [
+    "code alchemist"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "deep"
+  },
+  {
+   "name": "Montage",
+   "aliases": [
+    "montage fuzzer"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "deep"
+  },
+  {
+   "name": "Fuzzware",
+   "aliases": [
+    "fuzzware fuzzer"
+   ],
+   "sub_kind": "embedded and firmware",
+   "depth": "mid"
+  },
+  {
+   "name": "FirmAFL",
+   "aliases": [
+    "Firm AFL",
+    "firmafl fuzzer"
+   ],
+   "sub_kind": "embedded and firmware",
+   "depth": "deep"
+  },
+  {
+   "name": "P2IM",
+   "aliases": [
+    "P2IM fuzzer",
+    "p two im"
+   ],
+   "sub_kind": "embedded and firmware",
+   "depth": "deep"
+  }
+ ]
+}

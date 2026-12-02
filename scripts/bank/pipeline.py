@@ -32,7 +32,7 @@ Stages (see STAGES below for the code):
              the obvious list when there is none (obvious-draft/<id>.json; approval moves it to obvious/), applied by
              apply-obvious.py (gate: all covered, the Bit Flip not obvious); the head-recall probe (runs/<id>/probe.json;
              an owner-curated scripts/bank/probes/<id>.json replaces it), whose misses are judged (misses.triage) and
-             real ones go to the Inbox (gate: >= MIN_HEAD_RECALL playable); the source-gap report (design/source-audit/)
+             real ones go to the Inbox (gate: the evidence head's playable share >= the bar calibrated for the probe writer, headrecall.py); the source-gap report (design/source-audit/)
   links      bank/links/<id>.json from the local Wikipedia index (no LLM; coverage is advisory; score.py reads it)
   precision  sample-precision.py, a Haiku reviewer's verdicts, score; gate: >= 90% members
   search     search-names.py for tier lines added after the aliases stage (usually none: no call), then
@@ -64,6 +64,7 @@ REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))  # python -I drops the script dir from sys.path
 import wikilocal  # noqa: E402  # pyright: ignore[reportMissingImports]  (local Wikipedia category index)
 import llm  # noqa: E402
+import headrecall as HR  # noqa: E402  # pyright: ignore[reportMissingImports]  (head recall: evidence head, per-writer bar)
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]  (the bank lock and the one way to edit a bank file)
 
 CORPORA = pathlib.Path("~/nullion-corpora").expanduser()
@@ -90,7 +91,7 @@ MIN_LINK_SHARE = 0.4  # the local index finds about half of the articles; below 
 MIN_FRESH_CANDIDATES = 10  # a fresh draft needs at least this many accepted candidates before pins are chosen
 FILTER_WORKERS = 4
 PROBE_MIN = 15  # the probe asks for about PROBE_SIZE; a small category (timekeeping bugs) honestly has fewer
-MIN_HEAD_RECALL = 0.85  # placeholder until calibrated on approved categories (like recall.py's MIN_RECALL)
+PROBE_ROLE = "sonnet"  # writes the recall probe; the gate's bar is calibrated per writer (headrecall.py, 2026-12-02)
 PROBE_SIZE = 60
 
 
@@ -1481,14 +1482,19 @@ def stage_recall(run: Run) -> None:
     owner_probe = HERE / "probes" / f"{run.cid}.json"
     memory_path = run.dir / "memory.json"
     memory = None
-    if valid_file(memory_path, lambda d: check_memory(d, n_answers, need_obvious)):
+    # The probe writer (owner, 2026-12-02): the stronger model by default, since a probe exists to find gaps; its exact
+    # model id is recorded, and the gate's bar is the one calibrated for that id (headrecall.py). A cached memory
+    # written by another model is redrawn, never judged against this writer's bar.
+    role = os.environ.get("NULLION_MEMORY_MODEL") or PROBE_ROLE
+    writer = llm.model_id(role)
+    if valid_file(memory_path, lambda d: check_memory(d, n_answers, need_obvious)) and \
+            json.loads(memory_path.read_text()).get("writer") == writer:
         memory = json.loads(memory_path.read_text())
     elif need_obvious or not owner_probe.exists():
         _, target, _ = obvious_bounds(n_answers)
-        # NULLION_MEMORY_MODEL=sonnet: this one knowledge-heavy, token-light call on Sonnet (small or people
-        # categories where Haiku cannot list enough; docs/decisions.md: model per stage).
-        memory = llm.call(os.environ.get("NULLION_MEMORY_MODEL") or "haiku", memory_prompt(run, b, target if need_obvious else 15),
+        memory = llm.call(role, memory_prompt(run, b, target if need_obvious else 15),
                           lambda d: check_memory(d, n_answers, need_obvious), log=run.log("recall"))
+        memory["writer"] = writer
         write_json(memory_path, memory)
     if need_obvious:
         assert memory is not None
@@ -1529,23 +1535,15 @@ def stage_recall(run: Run) -> None:
     not_members = sum(1 for l in report if ": not an answer:" in l)
     real = len(covered) + aliased + len(inbox_only) + added
     share_all = (len(covered) + aliased) / real if real else 0.0
-    # The gate is HEAD recall: the probe's common and mid answers. Its deep ones (Mamma, Kartoo, aTunes for broad
-    # everyday categories) are listed on purpose and reported, but a miss there is the tail, not a broken plan.
-    def fate(x) -> str:
-        if x in covered:
-            return "playable"
-        if x in inbox_only:
-            return "miss"
-        line = next((l for l in report if l.startswith(f"- {x['name']} (")), "")
-        if ": not an answer:" in line:
-            return "not member"
-        if "is already in the bank" in line:
-            return "playable"
-        return "miss"
-    head = [x for x in probe if x.get("depth") != "deep"]
-    head_fates = [fate(x) for x in head]
-    head_real = sum(f != "not member" for f in head_fates)
-    share = head_fates.count("playable") / head_real if head_real else share_all
+    # Head by evidence (headrecall.py): the probe answers with real public attention, whatever depth the writer gave
+    # them; measured before triage, exactly as calibrate-recall.py measures the approved banks the bar comes from.
+    head, head_how = HR.evidence_head(probe)
+    share = HR.share(head, lambda x: x in covered)
+    head_ok = sum(1 for x in head if x in covered)
+    try:
+        bar = HR.bar_for(writer)
+    except LookupError as e:
+        raise PipelineError(str(e)) from e
     out = REPO / "design" / "recall" / f"{run.cid}-probe.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     by_kind: dict[str, list[str]] = {}
@@ -1553,21 +1551,21 @@ def stage_recall(run: Run) -> None:
         by_kind.setdefault(x.get("sub_kind", "?"), []).append(x["name"])
     out.write_text("\n".join([
         f"# Head-recall probe: {run.cid} ({b['prompt']})", "",
-        f"Head (common and mid): {share:.0%} playable. All depths: {len(covered) + aliased} of {real} real probe answers "
+        f"Head ({head_how}; probe written by {writer}): {share:.0%} playable, bar {bar:.0%}. All depths: {len(covered) + aliased} of {real} real probe answers "
         f"are playable ({share_all:.0%}); {len(inbox_only)} only in the "
         f"Inbox; {added} new ones added to the Inbox; {not_members} probe answers judged not members (out of scope or not real).",
         "", "## Misses by sub-kind", *[f"- {k}: {', '.join(v)}" for k, v in sorted(by_kind.items())],
         "", "## Inbox only (rejected in play until promoted)", *[f"- {x['name']}" for x in inbox_only],
         "", "## Judged", *report, "", "## Covered", *[f"- {x['name']}" for x in covered], ""]))
-    run.state["recall"] = {"head_share": round(share, 3), "playable": len(covered) + aliased, "real": real, "inbox_only": len(inbox_only),
+    run.state["recall"] = {"head_share": round(share, 3), "head_n": len(head), "bar": bar, "writer": writer, "playable": len(covered) + aliased, "real": real, "inbox_only": len(inbox_only),
                            "added": added, "not_members": not_members, "report": str(out.relative_to(REPO))}
     missed = [x["name"] for x in inbox_only + unknown if not any(x["name"] in l and ": not an answer:" in l for l in report)]
-    detail = (f"head {head_fates.count('playable')}/{head_real} common and mid probe answers playable ({share:.0%}); "
+    detail = (f"head {head_ok}/{len(head)} well-known probe answers playable ({share:.0%}, bar {bar:.0%} for {writer}); "
               f"all depths {len(covered) + aliased}/{real} ({share_all:.0%}); "
               f"{len(inbox_only)} Inbox-only, {added} added to the Inbox; misses: {', '.join(missed[:12])}"
               f"{' ...' if len(missed) > 12 else ''} ({out.relative_to(REPO)})")
-    run.gate("recall", "head recall", "pass" if share >= MIN_HEAD_RECALL else "fail",
-             detail + ("" if share >= MIN_HEAD_RECALL else f": below {MIN_HEAD_RECALL:.0%}; promote the Inbox lines into tiers "
+    run.gate("recall", "head recall", "pass" if share >= bar else "fail",
+             detail + ("" if share >= bar else f": below {bar:.0%}; promote the Inbox lines into tiers "
                        f"(or fix the plan's sources), then rerun with --from recall"))
 
 

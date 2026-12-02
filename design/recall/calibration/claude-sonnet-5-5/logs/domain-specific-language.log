@@ -1,0 +1,24 @@
+--- sonnet call, 47s, exit 0, prompt 10483 chars, stdout 10519 chars
+"}],
+"sources":[
+{"kind":"wiki","ref":"Category:Synchronous programming languages","why":"Lustre, Esterel, Signal"},
+{"kind":"wiki","ref":"Category:User interface markup languages","why":"UI markup languages"}]},
+{"name":"hardware and scripting embedded in tools","answers":[
+{"name":"Tcl","aliases":["Tool Command Language"],"depth":"mid"},
+{"name":"AppleScript","aliases":["Apple Script"],"depth":"mid"},
+{"name":"NGINX config","aliases":["nginx configuration","nginx.conf"],"depth":"mid"},
+{"name":"Lua","aliases":["Lua scripting"],"depth":"mid"},
+{"name":"Vimscript","aliases":["VimL","Vim script"],"depth":"mid"},
+{"name":"Expect","aliases":["Expect scripting"],"depth":"deep"},
+{"name":"VCL","aliases":["Varnish Configuration Language"],"depth":"deep"},
+{"name":"HiveQL","aliases":["Hive QL","Hive Query Language"],"depth":"deep"},
+{"name":"P4","aliases":["P4 language","Programming Protocol-independent Packet Processors"],"depth":"deep"},
+{"name":"DTrace D","aliases":["D language for DTrace","DTrace"],"depth":"deep"},
+{"name":"bpftrace","aliases":["bpftrace language"],"depth":"deep"},
+{"name":"Sieve","aliases":["Sieve mail filtering language"],"depth":"deep"}],
+"sources":[
+{"kind":"wiki","ref":"Category:Scripting languages","why":"embedded and tool scripting languages"},
+{"kind":"wiki","ref":"Category:Domain-specific programming languages","why":"main DSL category"},
+{"kind":"github","ref":"pygments/pygments","path":"pygments/lexers","why":"lexers for tool-embedded languages"}]}
+]}
+stderr: usage: 5724 in, 7680 out

@@ -1,0 +1,473 @@
+{
+ "cid": "memory-consistency-model",
+ "writer": "claude-haiku-5-5",
+ "prompt": "Name a memory consistency model",
+ "probe_size": 46,
+ "head_how": "6 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "ARMv8 memory model",
+  "ARMv9 memory model",
+  "Alpha memory model",
+  "IA-64 memory model",
+  "z/Architecture storage model",
+  "Weak ordering",
+  "Java memory model",
+  "Flat model"
+ ],
+ "head_missing": [
+  "z/Architecture storage model",
+  "Flat model"
+ ],
+ "share": 0.75,
+ "all_share": 0.891,
+ "probe": [
+  {
+   "name": "x86-TSO",
+   "aliases": [
+    "x86 TSO",
+    "x86 memory model",
+    "Total Store Order x86"
+   ],
+   "sub_kind": "hardware ISA models",
+   "depth": "common"
+  },
+  {
+   "name": "ARMv8 memory model",
+   "aliases": [
+    "ARMv8",
+    "Armv8-A memory model",
+    "Arm memory model"
+   ],
+   "sub_kind": "hardware ISA models",
+   "depth": "common"
+  },
+  {
+   "name": "RISC-V RVWMO",
+   "aliases": [
+    "RVWMO",
+    "RISC-V memory model",
+    "RISC-V weak memory ordering"
+   ],
+   "sub_kind": "hardware ISA models",
+   "depth": "common"
+  },
+  {
+   "name": "IBM POWER memory model",
+   "aliases": [
+    "POWER",
+    "PowerPC memory model",
+    "Power ISA memory model"
+   ],
+   "sub_kind": "hardware ISA models",
+   "depth": "common"
+  },
+  {
+   "name": "ARMv9 memory model",
+   "aliases": [
+    "ARMv9",
+    "Armv9-A memory model"
+   ],
+   "sub_kind": "hardware ISA models",
+   "depth": "mid"
+  },
+  {
+   "name": "SPARC TSO",
+   "aliases": [
+    "SPARC total store order",
+    "SPARC Total Store Order"
+   ],
+   "sub_kind": "hardware ISA models",
+   "depth": "mid"
+  },
+  {
+   "name": "SPARC PSO",
+   "aliases": [
+    "SPARC partial store order",
+    "Partial Store Order",
+    "PSO"
+   ],
+   "sub_kind": "hardware ISA models",
+   "depth": "mid"
+  },
+  {
+   "name": "SPARC RMO",
+   "aliases": [
+    "Relaxed Memory Order",
+    "SPARC relaxed memory order",
+    "RMO"
+   ],
+   "sub_kind": "hardware ISA models",
+   "depth": "mid"
+  },
+  {
+   "name": "Alpha memory model",
+   "aliases": [
+    "Alpha",
+    "DEC Alpha memory model",
+    "Alpha ISA memory model"
+   ],
+   "sub_kind": "hardware ISA models",
+   "depth": "mid"
+  },
+  {
+   "name": "IA-64 memory model",
+   "aliases": [
+    "Itanium memory model",
+    "IA-64",
+    "Itanium"
+   ],
+   "sub_kind": "hardware ISA models",
+   "depth": "mid"
+  },
+  {
+   "name": "z/Architecture storage model",
+   "aliases": [
+    "z/Architecture",
+    "zArch memory model",
+    "IBM z/Architecture memory model"
+   ],
+   "sub_kind": "hardware ISA models",
+   "depth": "deep"
+  },
+  {
+   "name": "Promising semantics",
+   "aliases": [
+    "promising model",
+    "Promising ARM/RISC-V",
+    "promising memory model"
+   ],
+   "sub_kind": "hardware ISA models",
+   "depth": "deep"
+  },
+  {
+   "name": "Flat model",
+   "aliases": [
+    "flat operational model",
+    "Flat ARM model",
+    "Flat memory model"
+   ],
+   "sub_kind": "hardware ISA models",
+   "depth": "deep"
+  },
+  {
+   "name": "Java memory model",
+   "aliases": [
+    "JMM",
+    "JSR-133",
+    "Java MM"
+   ],
+   "sub_kind": "language standards",
+   "depth": "common"
+  },
+  {
+   "name": "C++11 memory model",
+   "aliases": [
+    "C++ memory model",
+    "C++ MM",
+    "C11 memory model"
+   ],
+   "sub_kind": "language standards",
+   "depth": "common"
+  },
+  {
+   "name": "Go memory model",
+   "aliases": [
+    "Go MM",
+    "golang memory model",
+    "Go memory model spec"
+   ],
+   "sub_kind": "language standards",
+   "depth": "common"
+  },
+  {
+   "name": "C# memory model",
+   "aliases": [
+    ".NET memory model",
+    "CLR memory model",
+    "C sharp memory model"
+   ],
+   "sub_kind": "language standards",
+   "depth": "mid"
+  },
+  {
+   "name": "WebAssembly memory model",
+   "aliases": [
+    "Wasm memory model",
+    "WASM memory model",
+    "WebAssembly threads memory model"
+   ],
+   "sub_kind": "language standards",
+   "depth": "deep"
+  },
+  {
+   "name": "Linux kernel memory model",
+   "aliases": [
+    "LKMM",
+    "Linux memory model",
+    "Linux kernel MM"
+   ],
+   "sub_kind": "kernel models",
+   "depth": "common"
+  },
+  {
+   "name": "PTX memory model",
+   "aliases": [
+    "NVIDIA PTX memory model",
+    "PTX",
+    "CUDA PTX memory model"
+   ],
+   "sub_kind": "GPU and accelerator models",
+   "depth": "common"
+  },
+  {
+   "name": "OpenCL memory model",
+   "aliases": [
+    "OpenCL MM",
+    "OpenCL memory consistency"
+   ],
+   "sub_kind": "GPU and accelerator models",
+   "depth": "mid"
+  },
+  {
+   "name": "Vulkan memory model",
+   "aliases": [
+    "Vulkan MM",
+    "Vulkan memory consistency"
+   ],
+   "sub_kind": "GPU and accelerator models",
+   "depth": "mid"
+  },
+  {
+   "name": "SPIR-V memory model",
+   "aliases": [
+    "SPIR-V MM",
+    "SPIR-V memory consistency"
+   ],
+   "sub_kind": "GPU and accelerator models",
+   "depth": "mid"
+  },
+  {
+   "name": "HRF",
+   "aliases": [
+    "HRF-direct",
+    "heterogeneous-race-free",
+    "Heterogeneous race free model"
+   ],
+   "sub_kind": "GPU and accelerator models",
+   "depth": "mid"
+  },
+  {
+   "name": "HRF-indirect",
+   "aliases": [
+    "HRF indirect",
+    "HRF-indirect model"
+   ],
+   "sub_kind": "GPU and accelerator models",
+   "depth": "deep"
+  },
+  {
+   "name": "Sequential consistency",
+   "aliases": [
+    "SC",
+    "sequential consistency model",
+    "Lamport sequential consistency"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "common"
+  },
+  {
+   "name": "Release consistency",
+   "aliases": [
+    "RC",
+    "release consistency model",
+    "Gharachorloo release consistency"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "common"
+  },
+  {
+   "name": "Weak ordering",
+   "aliases": [
+    "weak memory ordering",
+    "weakly ordered model",
+    "weak ordering model"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "common"
+  },
+  {
+   "name": "Processor consistency",
+   "aliases": [
+    "PC",
+    "Goodman processor consistency",
+    "processor consistency model"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "mid"
+  },
+  {
+   "name": "PRAM consistency",
+   "aliases": [
+    "PRAM",
+    "pipelined RAM",
+    "pipelined random access memory consistency"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "mid"
+  },
+  {
+   "name": "Causal memory",
+   "aliases": [
+    "causal consistency",
+    "causal memory model",
+    "causal consistency model"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "mid"
+  },
+  {
+   "name": "Slow memory",
+   "aliases": [
+    "slow consistency",
+    "slow memory model",
+    "slow memory consistency"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "mid"
+  },
+  {
+   "name": "Weak consistency",
+   "aliases": [
+    "weak consistency model",
+    "Dubois weak consistency",
+    "weak consistency Dubois Scheurich Briggs"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "deep"
+  },
+  {
+   "name": "Location consistency",
+   "aliases": [
+    "location consistency model",
+    "Gao Sarkar location consistency"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "deep"
+  },
+  {
+   "name": "Hybrid consistency",
+   "aliases": [
+    "hybrid consistency model",
+    "Attiya Friedman hybrid consistency"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "deep"
+  },
+  {
+   "name": "Lazy caching",
+   "aliases": [
+    "lazy caching model",
+    "lazy caching consistency"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "deep"
+  },
+  {
+   "name": "Speculative sequential consistency",
+   "aliases": [
+    "SSC",
+    "speculative SC",
+    "speculative sequential consistency model"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "deep"
+  },
+  {
+   "name": "RCsc",
+   "aliases": [
+    "release consistency sequentially consistent",
+    "RCsc model"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "deep"
+  },
+  {
+   "name": "RCpc",
+   "aliases": [
+    "release consistency processor consistent",
+    "RCpc model"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "deep"
+  },
+  {
+   "name": "Release-acquire model",
+   "aliases": [
+    "RA model",
+    "release-acquire consistency",
+    "release acquire memory model"
+   ],
+   "sub_kind": "classical models from the literature",
+   "depth": "deep"
+  },
+  {
+   "name": "DRF-0",
+   "aliases": [
+    "DRF0",
+    "data-race-free-0",
+    "DRF 0 model"
+   ],
+   "sub_kind": "data-race-free models",
+   "depth": "mid"
+  },
+  {
+   "name": "DRF-1",
+   "aliases": [
+    "DRF1",
+    "data-race-free-1",
+    "DRF 1 model"
+   ],
+   "sub_kind": "data-race-free models",
+   "depth": "mid"
+  },
+  {
+   "name": "DRF-SC",
+   "aliases": [
+    "DRF SC",
+    "data-race-free sequential consistency",
+    "DRF sequential consistency guarantee"
+   ],
+   "sub_kind": "data-race-free models",
+   "depth": "deep"
+  },
+  {
+   "name": "Entry consistency",
+   "aliases": [
+    "Midway entry consistency",
+    "entry consistency model",
+    "EC"
+   ],
+   "sub_kind": "software distributed shared memory models",
+   "depth": "mid"
+  },
+  {
+   "name": "Scope consistency",
+   "aliases": [
+    "TreadMarks scope consistency",
+    "scope consistency model"
+   ],
+   "sub_kind": "software distributed shared memory models",
+   "depth": "mid"
+  },
+  {
+   "name": "Lazy release consistency",
+   "aliases": [
+    "LRC",
+    "lazy RC",
+    "lazy release consistency model"
+   ],
+   "sub_kind": "software distributed shared memory models",
+   "depth": "mid"
+  }
+ ]
+}

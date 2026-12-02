@@ -1,0 +1,376 @@
+{
+ "cid": "video-game-console-1990s",
+ "writer": "claude-opus-5-5",
+ "prompt": "Name a video game console from the 1990s",
+ "probe_size": 36,
+ "head_how": "32 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Super Nintendo Entertainment System",
+  "Nintendo 64",
+  "Virtual Boy",
+  "Game Boy Color",
+  "PlayStation",
+  "Dreamcast",
+  "Sega Saturn",
+  "Game Gear",
+  "Sega Nomad",
+  "Neo Geo Pocket",
+  "Neo Geo Pocket Color",
+  "WonderSwan",
+  "Tiger Game.com",
+  "Watara Supervision",
+  "Game Master",
+  "Tiger R-Zone",
+  "3DO Interactive Multiplayer",
+  "Philips CD-i",
+  "Amiga CD32",
+  "Pioneer LaserActive",
+  "Bandai Pippin",
+  "Commodore CDTV",
+  "Neo Geo AES",
+  "Neo Geo CD",
+  "PC-FX",
+  "FM Towns Marty",
+  "Bandai Playdia",
+  "Casio Loopy",
+  "Atari Jaguar",
+  "Amstrad GX4000",
+  "Sega Pico",
+  "Commodore 64 Games System"
+ ],
+ "head_missing": [
+  "Game Master",
+  "Tiger R-Zone",
+  "Commodore CDTV",
+  "Commodore 64 Games System"
+ ],
+ "share": 0.875,
+ "all_share": 0.861,
+ "probe": [
+  {
+   "name": "Super Nintendo Entertainment System",
+   "aliases": [
+    "Super Nintendo",
+    "SNES",
+    "Super NES",
+    "Super Famicom"
+   ],
+   "sub_kind": "Nintendo home and handheld",
+   "depth": "common"
+  },
+  {
+   "name": "Nintendo 64",
+   "aliases": [
+    "N64",
+    "Ultra 64"
+   ],
+   "sub_kind": "Nintendo home and handheld",
+   "depth": "common"
+  },
+  {
+   "name": "Virtual Boy",
+   "aliases": [
+    "Nintendo Virtual Boy",
+    "VirtualBoy"
+   ],
+   "sub_kind": "Nintendo home and handheld",
+   "depth": "common"
+  },
+  {
+   "name": "Game Boy Color",
+   "aliases": [
+    "GBC",
+    "Gameboy Color",
+    "Game Boy Colour"
+   ],
+   "sub_kind": "Nintendo home and handheld",
+   "depth": "common"
+  },
+  {
+   "name": "PlayStation",
+   "aliases": [
+    "PS1",
+    "PSX",
+    "PlayStation 1",
+    "Sony PlayStation"
+   ],
+   "sub_kind": "Sony and Sega home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Dreamcast",
+   "aliases": [
+    "Sega Dreamcast"
+   ],
+   "sub_kind": "Sony and Sega home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Sega Saturn",
+   "aliases": [
+    "Saturn"
+   ],
+   "sub_kind": "Sony and Sega home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Game Gear",
+   "aliases": [
+    "Sega Game Gear",
+    "GameGear"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "common"
+  },
+  {
+   "name": "Sega Nomad",
+   "aliases": [
+    "Nomad",
+    "Genesis Nomad"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "mid"
+  },
+  {
+   "name": "Neo Geo Pocket",
+   "aliases": [
+    "NGP",
+    "NeoGeo Pocket"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "mid"
+  },
+  {
+   "name": "Neo Geo Pocket Color",
+   "aliases": [
+    "NGPC",
+    "NeoGeo Pocket Color"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "mid"
+  },
+  {
+   "name": "WonderSwan",
+   "aliases": [
+    "Bandai WonderSwan",
+    "Wonder Swan"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "mid"
+  },
+  {
+   "name": "Tiger Game.com",
+   "aliases": [
+    "Game.com",
+    "Gamecom",
+    "Tiger Gamecom"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "mid"
+  },
+  {
+   "name": "Watara Supervision",
+   "aliases": [
+    "Supervision",
+    "Quickshot Supervision"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "deep"
+  },
+  {
+   "name": "Mega Duck",
+   "aliases": [
+    "Cougar Boy",
+    "MegaDuck"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "deep"
+  },
+  {
+   "name": "Gamate",
+   "aliases": [
+    "Bit Corporation Gamate"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "deep"
+  },
+  {
+   "name": "Game Master",
+   "aliases": [
+    "Hartung Game Master"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "deep"
+  },
+  {
+   "name": "Tiger R-Zone",
+   "aliases": [
+    "R-Zone",
+    "RZone"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "deep"
+  },
+  {
+   "name": "3DO Interactive Multiplayer",
+   "aliases": [
+    "3DO",
+    "Panasonic 3DO"
+   ],
+   "sub_kind": "CD and multimedia consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Philips CD-i",
+   "aliases": [
+    "CD-i",
+    "CDi",
+    "Compact Disc Interactive"
+   ],
+   "sub_kind": "CD and multimedia consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Amiga CD32",
+   "aliases": [
+    "CD32",
+    "Commodore CD32"
+   ],
+   "sub_kind": "CD and multimedia consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Pioneer LaserActive",
+   "aliases": [
+    "LaserActive"
+   ],
+   "sub_kind": "CD and multimedia consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Bandai Pippin",
+   "aliases": [
+    "Apple Pippin",
+    "Pippin",
+    "Pippin Atmark"
+   ],
+   "sub_kind": "CD and multimedia consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Commodore CDTV",
+   "aliases": [
+    "CDTV"
+   ],
+   "sub_kind": "CD and multimedia consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Memorex VIS",
+   "aliases": [
+    "Tandy VIS",
+    "Video Information System"
+   ],
+   "sub_kind": "CD and multimedia consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Neo Geo AES",
+   "aliases": [
+    "Neo Geo",
+    "NeoGeo",
+    "AES",
+    "Advanced Entertainment System"
+   ],
+   "sub_kind": "Arcade-based home systems",
+   "depth": "common"
+  },
+  {
+   "name": "Neo Geo CD",
+   "aliases": [
+    "NeoGeo CD",
+    "Neo-Geo CD"
+   ],
+   "sub_kind": "Arcade-based home systems",
+   "depth": "mid"
+  },
+  {
+   "name": "PC-FX",
+   "aliases": [
+    "NEC PC-FX",
+    "PCFX"
+   ],
+   "sub_kind": "Japanese-market and PC-hybrid consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "FM Towns Marty",
+   "aliases": [
+    "Marty",
+    "Fujitsu FM Towns Marty"
+   ],
+   "sub_kind": "Japanese-market and PC-hybrid consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Bandai Playdia",
+   "aliases": [
+    "Playdia"
+   ],
+   "sub_kind": "Japanese-market and PC-hybrid consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Casio Loopy",
+   "aliases": [
+    "Loopy",
+    "Super Loopy"
+   ],
+   "sub_kind": "Japanese-market and PC-hybrid consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Atari Jaguar",
+   "aliases": [
+    "Jaguar"
+   ],
+   "sub_kind": "Commercial failures and niche machines",
+   "depth": "common"
+  },
+  {
+   "name": "Super A'Can",
+   "aliases": [
+    "Super ACan",
+    "Funtech Super A'Can"
+   ],
+   "sub_kind": "Commercial failures and niche machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Amstrad GX4000",
+   "aliases": [
+    "GX4000"
+   ],
+   "sub_kind": "Commercial failures and niche machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Sega Pico",
+   "aliases": [
+    "Pico",
+    "Kids Computer Pico"
+   ],
+   "sub_kind": "Commercial failures and niche machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Commodore 64 Games System",
+   "aliases": [
+    "C64GS",
+    "C64 Games System"
+   ],
+   "sub_kind": "Commercial failures and niche machines",
+   "depth": "deep"
+  }
+ ]
+}

@@ -1,0 +1,588 @@
+{
+ "cid": "historical-cipher",
+ "writer": "claude-opus-5-5",
+ "prompt": "Name a historical cipher",
+ "probe_size": 60,
+ "head_how": "27 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Caesar cipher",
+  "Vigenère cipher",
+  "Atbash",
+  "Playfair cipher",
+  "Pigpen cipher",
+  "Polybius square",
+  "One-time pad",
+  "Substitution cipher",
+  "Autokey cipher",
+  "Hill cipher",
+  "Book cipher",
+  "Baconian cipher",
+  "Gronsfeld cipher",
+  "Great Cipher",
+  "Trithemius cipher",
+  "Rail fence cipher",
+  "Scytale",
+  "Columnar transposition",
+  "Double transposition",
+  "Myszkowski transposition",
+  "ADFGVX",
+  "ADFGX",
+  "Lorenz SZ40/42",
+  "Typex",
+  "Sigaba",
+  "Purple",
+  "Red"
+ ],
+ "head_missing": [
+  "Double transposition"
+ ],
+ "share": 0.963,
+ "all_share": 0.867,
+ "probe": [
+  {
+   "name": "Caesar cipher",
+   "aliases": [
+    "Caesar",
+    "Caesar shift",
+    "shift cipher"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "common"
+  },
+  {
+   "name": "Vigenère cipher",
+   "aliases": [
+    "Vigenere",
+    "Vigenere cipher",
+    "Vigenère",
+    "Vigenere square"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "common"
+  },
+  {
+   "name": "Atbash",
+   "aliases": [
+    "Atbash cipher"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "common"
+  },
+  {
+   "name": "Playfair cipher",
+   "aliases": [
+    "Playfair",
+    "Playfair square",
+    "Wheatstone-Playfair cipher"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "common"
+  },
+  {
+   "name": "Pigpen cipher",
+   "aliases": [
+    "Pigpen",
+    "Masonic cipher",
+    "Freemason's cipher"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "common"
+  },
+  {
+   "name": "Affine cipher",
+   "aliases": [
+    "Affine"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "common"
+  },
+  {
+   "name": "Polybius square",
+   "aliases": [
+    "Polybius",
+    "Polybius checkerboard",
+    "Polybius cipher"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "common"
+  },
+  {
+   "name": "One-time pad",
+   "aliases": [
+    "OTP",
+    "one time pad",
+    "Vernam cipher",
+    "Vernam"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "common"
+  },
+  {
+   "name": "Substitution cipher",
+   "aliases": [
+    "simple substitution cipher",
+    "monoalphabetic substitution",
+    "monoalphabetic cipher"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "common"
+  },
+  {
+   "name": "Beaufort cipher",
+   "aliases": [
+    "Beaufort"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "mid"
+  },
+  {
+   "name": "Autokey cipher",
+   "aliases": [
+    "Autokey",
+    "autoclave cipher"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "mid"
+  },
+  {
+   "name": "Hill cipher",
+   "aliases": [
+    "Hill"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "mid"
+  },
+  {
+   "name": "Alberti cipher",
+   "aliases": [
+    "Alberti disk",
+    "Alberti cipher disk",
+    "formula"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "mid"
+  },
+  {
+   "name": "Book cipher",
+   "aliases": [
+    "Ottendorf cipher",
+    "book code"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "mid"
+  },
+  {
+   "name": "Baconian cipher",
+   "aliases": [
+    "Bacon's cipher",
+    "Bacon cipher"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "mid"
+  },
+  {
+   "name": "Running key cipher",
+   "aliases": [
+    "running key"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "mid"
+  },
+  {
+   "name": "Gronsfeld cipher",
+   "aliases": [
+    "Gronsfeld"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "deep"
+  },
+  {
+   "name": "Porta cipher",
+   "aliases": [
+    "Porta",
+    "della Porta cipher"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "deep"
+  },
+  {
+   "name": "Great Cipher",
+   "aliases": [
+    "Grand Chiffre",
+    "Rossignol cipher"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "deep"
+  },
+  {
+   "name": "Four-square cipher",
+   "aliases": [
+    "four square cipher",
+    "Four-square"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "deep"
+  },
+  {
+   "name": "Two-square cipher",
+   "aliases": [
+    "two square cipher",
+    "double Playfair"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "deep"
+  },
+  {
+   "name": "Trithemius cipher",
+   "aliases": [
+    "tabula recta",
+    "Trithemius"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "deep"
+  },
+  {
+   "name": "Chaocipher",
+   "aliases": [
+    "Chaocipher machine"
+   ],
+   "sub_kind": "classical substitution",
+   "depth": "deep"
+  },
+  {
+   "name": "Rail fence cipher",
+   "aliases": [
+    "rail fence",
+    "zigzag cipher"
+   ],
+   "sub_kind": "classical transposition",
+   "depth": "common"
+  },
+  {
+   "name": "Scytale",
+   "aliases": [
+    "skytale",
+    "scytale cipher"
+   ],
+   "sub_kind": "classical transposition",
+   "depth": "common"
+  },
+  {
+   "name": "Columnar transposition",
+   "aliases": [
+    "columnar transposition cipher",
+    "columnar cipher"
+   ],
+   "sub_kind": "classical transposition",
+   "depth": "mid"
+  },
+  {
+   "name": "Double transposition",
+   "aliases": [
+    "double columnar transposition",
+    "double transposition cipher"
+   ],
+   "sub_kind": "classical transposition",
+   "depth": "mid"
+  },
+  {
+   "name": "Cardan grille",
+   "aliases": [
+    "Cardano grille",
+    "grille cipher",
+    "turning grille"
+   ],
+   "sub_kind": "classical transposition",
+   "depth": "mid"
+  },
+  {
+   "name": "Route cipher",
+   "aliases": [
+    "route transposition"
+   ],
+   "sub_kind": "classical transposition",
+   "depth": "deep"
+  },
+  {
+   "name": "Myszkowski transposition",
+   "aliases": [
+    "Myszkowski"
+   ],
+   "sub_kind": "classical transposition",
+   "depth": "deep"
+  },
+  {
+   "name": "Übchi",
+   "aliases": [
+    "Ubchi",
+    "Uebchi"
+   ],
+   "sub_kind": "classical transposition",
+   "depth": "deep"
+  },
+  {
+   "name": "ADFGVX",
+   "aliases": [
+    "ADFGVX cipher"
+   ],
+   "sub_kind": "fractionating and composite field ciphers",
+   "depth": "common"
+  },
+  {
+   "name": "ADFGX",
+   "aliases": [
+    "ADFGX cipher"
+   ],
+   "sub_kind": "fractionating and composite field ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "Bifid cipher",
+   "aliases": [
+    "Bifid",
+    "Delastelle bifid"
+   ],
+   "sub_kind": "fractionating and composite field ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "Trifid cipher",
+   "aliases": [
+    "Trifid"
+   ],
+   "sub_kind": "fractionating and composite field ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "Straddling checkerboard",
+   "aliases": [
+    "straddling checkerboard cipher"
+   ],
+   "sub_kind": "fractionating and composite field ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "Nihilist cipher",
+   "aliases": [
+    "Nihilist"
+   ],
+   "sub_kind": "fractionating and composite field ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "VIC cipher",
+   "aliases": [
+    "VIC"
+   ],
+   "sub_kind": "fractionating and composite field ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "Enigma",
+   "aliases": [
+    "Enigma machine",
+    "Enigma cipher"
+   ],
+   "sub_kind": "mechanical rotor and wheel machines",
+   "depth": "common"
+  },
+  {
+   "name": "Lorenz SZ40/42",
+   "aliases": [
+    "Lorenz",
+    "Lorenz cipher",
+    "Tunny",
+    "SZ40",
+    "SZ42"
+   ],
+   "sub_kind": "mechanical rotor and wheel machines",
+   "depth": "common"
+  },
+  {
+   "name": "Typex",
+   "aliases": [
+    "Type X",
+    "TypeX"
+   ],
+   "sub_kind": "mechanical rotor and wheel machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Sigaba",
+   "aliases": [
+    "ECM Mark II",
+    "Converter M-134",
+    "CSP-888"
+   ],
+   "sub_kind": "mechanical rotor and wheel machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Hagelin M-209",
+   "aliases": [
+    "M-209",
+    "M209",
+    "Converter M-209"
+   ],
+   "sub_kind": "mechanical rotor and wheel machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Enigma M4",
+   "aliases": [
+    "Naval Enigma",
+    "M4 Enigma",
+    "Shark"
+   ],
+   "sub_kind": "mechanical rotor and wheel machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Jefferson disk",
+   "aliases": [
+    "Jefferson wheel cipher",
+    "wheel cipher",
+    "Jefferson cylinder"
+   ],
+   "sub_kind": "mechanical rotor and wheel machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Hebern rotor machine",
+   "aliases": [
+    "Hebern",
+    "Hebern machine"
+   ],
+   "sub_kind": "mechanical rotor and wheel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Fialka",
+   "aliases": [
+    "Fialka M-125",
+    "M-125"
+   ],
+   "sub_kind": "mechanical rotor and wheel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "KL-7",
+   "aliases": [
+    "TSEC/KL-7",
+    "ADONIS"
+   ],
+   "sub_kind": "mechanical rotor and wheel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Bazeries cylinder",
+   "aliases": [
+    "Bazeries cipher",
+    "Bazeries"
+   ],
+   "sub_kind": "mechanical rotor and wheel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "M-94",
+   "aliases": [
+    "Cipher Device M-94",
+    "M94"
+   ],
+   "sub_kind": "mechanical rotor and wheel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "NEMA",
+   "aliases": [
+    "NEMA machine",
+    "TD machine"
+   ],
+   "sub_kind": "mechanical rotor and wheel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Lacida",
+   "aliases": [
+    "LCD machine"
+   ],
+   "sub_kind": "mechanical rotor and wheel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Purple",
+   "aliases": [
+    "Type B Cipher Machine",
+    "Type 97",
+    "PURPLE machine"
+   ],
+   "sub_kind": "electromechanical and teleprinter systems",
+   "depth": "common"
+  },
+  {
+   "name": "Siemens T52",
+   "aliases": [
+    "T52",
+    "Geheimschreiber",
+    "Sturgeon"
+   ],
+   "sub_kind": "electromechanical and teleprinter systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Hagelin C-38",
+   "aliases": [
+    "C-38",
+    "C38"
+   ],
+   "sub_kind": "electromechanical and teleprinter systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Red",
+   "aliases": [
+    "Type A Cipher Machine",
+    "RED machine",
+    "Type 91"
+   ],
+   "sub_kind": "electromechanical and teleprinter systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Kryha",
+   "aliases": [
+    "Kryha machine",
+    "Kryha Standard"
+   ],
+   "sub_kind": "electromechanical and teleprinter systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Wheatstone cryptograph",
+   "aliases": [
+    "Wheatstone cipher device"
+   ],
+   "sub_kind": "electromechanical and teleprinter systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Hagelin CX-52",
+   "aliases": [
+    "CX-52",
+    "CX52"
+   ],
+   "sub_kind": "electromechanical and teleprinter systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Schlüsselgerät 41",
+   "aliases": [
+    "SG-41",
+    "SG41",
+    "Schluesselgeraet 41"
+   ],
+   "sub_kind": "electromechanical and teleprinter systems",
+   "depth": "deep"
+  }
+ ]
+}

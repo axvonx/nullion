@@ -1,0 +1,536 @@
+{
+ "cid": "display-technology",
+ "writer": "claude-haiku-5-5",
+ "prompt": "Name a display technology",
+ "probe_size": 55,
+ "head_how": "23 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "OLED",
+  "MicroLED",
+  "LED video wall",
+  "AMOLED",
+  "QD-OLED",
+  "PMOLED",
+  "PLED",
+  "SED",
+  "LCD",
+  "IPS",
+  "TFT-LCD",
+  "PVA",
+  "Plasma display",
+  "Nixie tube",
+  "Panaplex",
+  "CRT",
+  "VFD",
+  "DLP",
+  "E Ink",
+  "Electrophoretic display",
+  "Electrowetting display",
+  "Split-flap display",
+  "Flip-dot display"
+ ],
+ "head_missing": [
+  "PLED",
+  "PVA"
+ ],
+ "share": 0.913,
+ "all_share": 0.8,
+ "probe": [
+  {
+   "name": "OLED",
+   "aliases": [
+    "organic LED",
+    "organic light-emitting diode"
+   ],
+   "sub_kind": "emissive panels",
+   "depth": "common"
+  },
+  {
+   "name": "MicroLED",
+   "aliases": [
+    "Micro LED",
+    "micro-LED"
+   ],
+   "sub_kind": "emissive panels",
+   "depth": "common"
+  },
+  {
+   "name": "LED video wall",
+   "aliases": [
+    "LED wall",
+    "LED display"
+   ],
+   "sub_kind": "emissive panels",
+   "depth": "common"
+  },
+  {
+   "name": "AMOLED",
+   "aliases": [
+    "active-matrix OLED",
+    "active matrix OLED"
+   ],
+   "sub_kind": "emissive panels",
+   "depth": "mid"
+  },
+  {
+   "name": "QD-OLED",
+   "aliases": [
+    "QD OLED",
+    "quantum dot OLED"
+   ],
+   "sub_kind": "emissive panels",
+   "depth": "mid"
+  },
+  {
+   "name": "PMOLED",
+   "aliases": [
+    "passive-matrix OLED",
+    "passive matrix OLED"
+   ],
+   "sub_kind": "emissive panels",
+   "depth": "mid"
+  },
+  {
+   "name": "Electroluminescent display",
+   "aliases": [
+    "ELD",
+    "electroluminescent panel"
+   ],
+   "sub_kind": "emissive panels",
+   "depth": "mid"
+  },
+  {
+   "name": "TFEL",
+   "aliases": [
+    "thin-film electroluminescent",
+    "thin film electroluminescent display"
+   ],
+   "sub_kind": "emissive panels",
+   "depth": "mid"
+  },
+  {
+   "name": "PLED",
+   "aliases": [
+    "polymer LED",
+    "polymer light-emitting diode"
+   ],
+   "sub_kind": "emissive panels",
+   "depth": "deep"
+  },
+  {
+   "name": "FED",
+   "aliases": [
+    "field emission display",
+    "field-emission display"
+   ],
+   "sub_kind": "field and surface emission",
+   "depth": "common"
+  },
+  {
+   "name": "SED",
+   "aliases": [
+    "surface-conduction electron-emitter display",
+    "surface conduction display"
+   ],
+   "sub_kind": "field and surface emission",
+   "depth": "deep"
+  },
+  {
+   "name": "Carbon nanotube FED",
+   "aliases": [
+    "CNT FED",
+    "CNT field emission display"
+   ],
+   "sub_kind": "field and surface emission",
+   "depth": "deep"
+  },
+  {
+   "name": "LCD",
+   "aliases": [
+    "liquid crystal display",
+    "liquid-crystal display"
+   ],
+   "sub_kind": "transmissive liquid crystal",
+   "depth": "common"
+  },
+  {
+   "name": "IPS",
+   "aliases": [
+    "in-plane switching",
+    "IPS LCD"
+   ],
+   "sub_kind": "transmissive liquid crystal",
+   "depth": "common"
+  },
+  {
+   "name": "TFT-LCD",
+   "aliases": [
+    "TFT LCD",
+    "thin-film transistor LCD"
+   ],
+   "sub_kind": "transmissive liquid crystal",
+   "depth": "mid"
+  },
+  {
+   "name": "TN",
+   "aliases": [
+    "twisted nematic",
+    "TN LCD"
+   ],
+   "sub_kind": "transmissive liquid crystal",
+   "depth": "mid"
+  },
+  {
+   "name": "VA",
+   "aliases": [
+    "vertical alignment",
+    "VA LCD"
+   ],
+   "sub_kind": "transmissive liquid crystal",
+   "depth": "deep"
+  },
+  {
+   "name": "STN",
+   "aliases": [
+    "super-twisted nematic",
+    "supertwist nematic"
+   ],
+   "sub_kind": "transmissive liquid crystal",
+   "depth": "mid"
+  },
+  {
+   "name": "MVA",
+   "aliases": [
+    "multi-domain vertical alignment",
+    "multi-domain VA"
+   ],
+   "sub_kind": "transmissive liquid crystal",
+   "depth": "mid"
+  },
+  {
+   "name": "PVA",
+   "aliases": [
+    "patterned vertical alignment"
+   ],
+   "sub_kind": "transmissive liquid crystal",
+   "depth": "deep"
+  },
+  {
+   "name": "OCB",
+   "aliases": [
+    "optically compensated bend"
+   ],
+   "sub_kind": "transmissive liquid crystal",
+   "depth": "deep"
+  },
+  {
+   "name": "PDLC",
+   "aliases": [
+    "polymer-dispersed liquid crystal",
+    "polymer dispersed LCD"
+   ],
+   "sub_kind": "transmissive liquid crystal",
+   "depth": "mid"
+  },
+  {
+   "name": "FLCD",
+   "aliases": [
+    "ferroelectric LCD",
+    "ferroelectric liquid crystal display"
+   ],
+   "sub_kind": "transmissive liquid crystal",
+   "depth": "deep"
+  },
+  {
+   "name": "PALC",
+   "aliases": [
+    "plasma-addressed liquid crystal",
+    "plasma addressed LCD"
+   ],
+   "sub_kind": "transmissive liquid crystal",
+   "depth": "deep"
+  },
+  {
+   "name": "AMLCD",
+   "aliases": [
+    "active-matrix LCD",
+    "active matrix LCD"
+   ],
+   "sub_kind": "transmissive liquid crystal",
+   "depth": "mid"
+  },
+  {
+   "name": "Plasma display",
+   "aliases": [
+    "plasma panel",
+    "PDP",
+    "plasma display panel"
+   ],
+   "sub_kind": "gas discharge",
+   "depth": "common"
+  },
+  {
+   "name": "Nixie tube",
+   "aliases": [
+    "Nixie",
+    "nixie display"
+   ],
+   "sub_kind": "gas discharge",
+   "depth": "common"
+  },
+  {
+   "name": "Neon segment display",
+   "aliases": [
+    "neon segment",
+    "neon display"
+   ],
+   "sub_kind": "gas discharge",
+   "depth": "deep"
+  },
+  {
+   "name": "Dekatron",
+   "aliases": [
+    "Dekatron tube",
+    "glow-discharge counting tube"
+   ],
+   "sub_kind": "gas discharge",
+   "depth": "mid"
+  },
+  {
+   "name": "Panaplex",
+   "aliases": [
+    "Panaplex display"
+   ],
+   "sub_kind": "gas discharge",
+   "depth": "deep"
+  },
+  {
+   "name": "ALiS plasma",
+   "aliases": [
+    "ALiS",
+    "alternate lighting of surfaces"
+   ],
+   "sub_kind": "gas discharge",
+   "depth": "deep"
+  },
+  {
+   "name": "CRT",
+   "aliases": [
+    "cathode ray tube",
+    "cathode-ray tube"
+   ],
+   "sub_kind": "vacuum tube",
+   "depth": "common"
+  },
+  {
+   "name": "VFD",
+   "aliases": [
+    "vacuum fluorescent display",
+    "vacuum fluorescent"
+   ],
+   "sub_kind": "vacuum tube",
+   "depth": "common"
+  },
+  {
+   "name": "Tektronix storage tube",
+   "aliases": [
+    "storage tube",
+    "direct-view storage tube"
+   ],
+   "sub_kind": "vacuum tube",
+   "depth": "deep"
+  },
+  {
+   "name": "Penetron",
+   "aliases": [
+    "beam-penetration tube",
+    "penetration CRT"
+   ],
+   "sub_kind": "vacuum tube",
+   "depth": "deep"
+  },
+  {
+   "name": "Chromatron",
+   "aliases": [
+    "Lawrence chromatron"
+   ],
+   "sub_kind": "vacuum tube",
+   "depth": "deep"
+  },
+  {
+   "name": "Shadow-mask CRT",
+   "aliases": [
+    "shadow mask CRT",
+    "shadow mask tube"
+   ],
+   "sub_kind": "vacuum tube",
+   "depth": "mid"
+  },
+  {
+   "name": "Aperture grille CRT",
+   "aliases": [
+    "aperture grille",
+    "aperture grille tube"
+   ],
+   "sub_kind": "vacuum tube",
+   "depth": "deep"
+  },
+  {
+   "name": "DLP",
+   "aliases": [
+    "Digital Light Processing",
+    "digital light processing"
+   ],
+   "sub_kind": "projection",
+   "depth": "common"
+  },
+  {
+   "name": "LCoS",
+   "aliases": [
+    "liquid crystal on silicon",
+    "liquid-crystal-on-silicon"
+   ],
+   "sub_kind": "projection",
+   "depth": "common"
+  },
+  {
+   "name": "3LCD",
+   "aliases": [
+    "three LCD",
+    "3-LCD",
+    "three-panel LCD"
+   ],
+   "sub_kind": "projection",
+   "depth": "common"
+  },
+  {
+   "name": "D-ILA",
+   "aliases": [
+    "DILA",
+    "direct drive image light amplifier"
+   ],
+   "sub_kind": "projection",
+   "depth": "deep"
+  },
+  {
+   "name": "Grating light valve",
+   "aliases": [
+    "GLV"
+   ],
+   "sub_kind": "projection",
+   "depth": "deep"
+  },
+  {
+   "name": "Eidophor",
+   "aliases": [
+    "oil film projector",
+    "Eidophor projector"
+   ],
+   "sub_kind": "projection",
+   "depth": "mid"
+  },
+  {
+   "name": "Liquid crystal light valve",
+   "aliases": [
+    "LCLV",
+    "liquid crystal light valve"
+   ],
+   "sub_kind": "projection",
+   "depth": "mid"
+  },
+  {
+   "name": "E Ink",
+   "aliases": [
+    "e-ink",
+    "eink",
+    "electronic paper",
+    "ePaper"
+   ],
+   "sub_kind": "reflective and bistable",
+   "depth": "common"
+  },
+  {
+   "name": "Electrophoretic display",
+   "aliases": [
+    "EPD",
+    "electrophoretic"
+   ],
+   "sub_kind": "reflective and bistable",
+   "depth": "mid"
+  },
+  {
+   "name": "Electrochromic display",
+   "aliases": [
+    "ECD",
+    "electrochromic"
+   ],
+   "sub_kind": "reflective and bistable",
+   "depth": "mid"
+  },
+  {
+   "name": "Electrowetting display",
+   "aliases": [
+    "electrowetting",
+    "EWD"
+   ],
+   "sub_kind": "reflective and bistable",
+   "depth": "deep"
+  },
+  {
+   "name": "Gyricon",
+   "aliases": [
+    "twisting ball display",
+    "Gyricon display"
+   ],
+   "sub_kind": "reflective and bistable",
+   "depth": "deep"
+  },
+  {
+   "name": "Ch-LCD",
+   "aliases": [
+    "cholesteric LCD",
+    "ChLCD"
+   ],
+   "sub_kind": "reflective and bistable",
+   "depth": "deep"
+  },
+  {
+   "name": "IMOD",
+   "aliases": [
+    "interferometric modulator",
+    "interferometric modulator display"
+   ],
+   "sub_kind": "reflective and bistable",
+   "depth": "deep"
+  },
+  {
+   "name": "ZBD",
+   "aliases": [
+    "zenithal bistable device",
+    "zenithal bistable display"
+   ],
+   "sub_kind": "reflective and bistable",
+   "depth": "deep"
+  },
+  {
+   "name": "Split-flap display",
+   "aliases": [
+    "split flap",
+    "split-flap",
+    "Solari board"
+   ],
+   "sub_kind": "electromechanical",
+   "depth": "common"
+  },
+  {
+   "name": "Flip-dot display",
+   "aliases": [
+    "flip-dot",
+    "flip dot",
+    "flipdot"
+   ],
+   "sub_kind": "electromechanical",
+   "depth": "mid"
+  }
+ ]
+}

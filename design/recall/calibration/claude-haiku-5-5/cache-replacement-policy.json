@@ -1,0 +1,449 @@
+{
+ "cid": "cache-replacement-policy",
+ "writer": "claude-haiku-5-5",
+ "prompt": "Name a cache replacement policy",
+ "probe_size": 45,
+ "head_how": "8 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "LRU",
+  "LFU",
+  "FIFO",
+  "Random replacement",
+  "CLOCK",
+  "CAR",
+  "RRIP",
+  "Mockingjay"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.978,
+ "probe": [
+  {
+   "name": "LRU",
+   "aliases": [
+    "Least Recently Used",
+    "least recently used",
+    "LRU cache"
+   ],
+   "sub_kind": "Recency",
+   "depth": "common"
+  },
+  {
+   "name": "MRU",
+   "aliases": [
+    "Most Recently Used",
+    "most recently used"
+   ],
+   "sub_kind": "Recency",
+   "depth": "common"
+  },
+  {
+   "name": "Tree-PLRU",
+   "aliases": [
+    "tree PLRU",
+    "Tree Pseudo-LRU",
+    "tree pseudo-LRU",
+    "PLRU"
+   ],
+   "sub_kind": "Recency",
+   "depth": "common"
+  },
+  {
+   "name": "Bit-PLRU",
+   "aliases": [
+    "bit PLRU",
+    "Bit Pseudo-LRU"
+   ],
+   "sub_kind": "Recency",
+   "depth": "mid"
+  },
+  {
+   "name": "NRU",
+   "aliases": [
+    "Not Recently Used",
+    "not recently used"
+   ],
+   "sub_kind": "Recency",
+   "depth": "mid"
+  },
+  {
+   "name": "LRU-K",
+   "aliases": [
+    "LRU-2",
+    "LRU K",
+    "LRUK"
+   ],
+   "sub_kind": "Recency",
+   "depth": "mid"
+  },
+  {
+   "name": "MGLRU",
+   "aliases": [
+    "Multi-Gen LRU",
+    "Multigenerational LRU",
+    "multi-gen LRU"
+   ],
+   "sub_kind": "Recency",
+   "depth": "mid"
+  },
+  {
+   "name": "EELRU",
+   "aliases": [
+    "Early Eviction LRU",
+    "early-eviction LRU"
+   ],
+   "sub_kind": "Recency",
+   "depth": "deep"
+  },
+  {
+   "name": "LIP",
+   "aliases": [
+    "LRU Insertion Policy",
+    "LRU insertion policy"
+   ],
+   "sub_kind": "Recency",
+   "depth": "deep"
+  },
+  {
+   "name": "LFU",
+   "aliases": [
+    "Least Frequently Used",
+    "least frequently used",
+    "LFU cache"
+   ],
+   "sub_kind": "Frequency",
+   "depth": "common"
+  },
+  {
+   "name": "LFU with Dynamic Aging",
+   "aliases": [
+    "LFU-DA",
+    "LFUDA",
+    "dynamic aging LFU"
+   ],
+   "sub_kind": "Frequency",
+   "depth": "mid"
+  },
+  {
+   "name": "LRFU",
+   "aliases": [
+    "Least Recently/Frequently Used",
+    "LRFU policy"
+   ],
+   "sub_kind": "Frequency",
+   "depth": "deep"
+  },
+  {
+   "name": "FBR",
+   "aliases": [
+    "Frequency-Based Replacement",
+    "frequency based replacement"
+   ],
+   "sub_kind": "Frequency",
+   "depth": "deep"
+  },
+  {
+   "name": "FIFO",
+   "aliases": [
+    "First In First Out",
+    "first-in first-out",
+    "First-In-First-Out"
+   ],
+   "sub_kind": "Queue and sweep",
+   "depth": "common"
+  },
+  {
+   "name": "Random replacement",
+   "aliases": [
+    "random eviction",
+    "random",
+    "random replacement"
+   ],
+   "sub_kind": "Queue and sweep",
+   "depth": "common"
+  },
+  {
+   "name": "Second chance",
+   "aliases": [
+    "second-chance",
+    "second chance algorithm",
+    "FIFO second chance"
+   ],
+   "sub_kind": "Queue and sweep",
+   "depth": "common"
+  },
+  {
+   "name": "CLOCK",
+   "aliases": [
+    "clock algorithm",
+    "Clock replacement",
+    "CLOCK algorithm"
+   ],
+   "sub_kind": "Queue and sweep",
+   "depth": "common"
+  },
+  {
+   "name": "ARC",
+   "aliases": [
+    "Adaptive Replacement Cache",
+    "adaptive replacement cache"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "common"
+  },
+  {
+   "name": "2Q",
+   "aliases": [
+    "2-Queue",
+    "two queue",
+    "Two-Queue"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "common"
+  },
+  {
+   "name": "SLRU",
+   "aliases": [
+    "Segmented LRU",
+    "segmented LRU"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "common"
+  },
+  {
+   "name": "CLOCK-Pro",
+   "aliases": [
+    "CLOCK Pro",
+    "CLOCKPro",
+    "Clock-Pro"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "mid"
+  },
+  {
+   "name": "CAR",
+   "aliases": [
+    "Clock with Adaptive Replacement",
+    "CLOCK with Adaptive Replacement"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "deep"
+  },
+  {
+   "name": "LIRS",
+   "aliases": [
+    "Low Inter-reference Recency Set",
+    "low inter-reference recency set"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "mid"
+  },
+  {
+   "name": "MQ",
+   "aliases": [
+    "Multi-Queue",
+    "multi-queue",
+    "Multi Queue"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "mid"
+  },
+  {
+   "name": "SIEVE",
+   "aliases": [
+    "SIEVE algorithm",
+    "SIEVE eviction",
+    "sieve cache"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "mid"
+  },
+  {
+   "name": "DIP",
+   "aliases": [
+    "Dynamic Insertion Policy",
+    "dynamic insertion policy"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "deep"
+  },
+  {
+   "name": "TinyLFU",
+   "aliases": [
+    "Tiny LFU",
+    "TinyLFU admission",
+    "tiny LFU"
+   ],
+   "sub_kind": "Admission-gated",
+   "depth": "mid"
+  },
+  {
+   "name": "W-TinyLFU",
+   "aliases": [
+    "Window TinyLFU",
+    "WTinyLFU",
+    "W TinyLFU"
+   ],
+   "sub_kind": "Admission-gated",
+   "depth": "mid"
+  },
+  {
+   "name": "GreedyDual",
+   "aliases": [
+    "Greedy-Dual",
+    "Greedy Dual",
+    "GreedyDual algorithm"
+   ],
+   "sub_kind": "Size and cost aware",
+   "depth": "mid"
+  },
+  {
+   "name": "GreedyDual-Size",
+   "aliases": [
+    "Greedy Dual Size",
+    "GreedyDual Size",
+    "GDS"
+   ],
+   "sub_kind": "Size and cost aware",
+   "depth": "mid"
+  },
+  {
+   "name": "GDSF",
+   "aliases": [
+    "GreedyDual-Size-Frequency",
+    "Greedy Dual Size Frequency",
+    "GDS-F"
+   ],
+   "sub_kind": "Size and cost aware",
+   "depth": "deep"
+  },
+  {
+   "name": "SRRIP",
+   "aliases": [
+    "Static RRIP",
+    "static re-reference interval prediction",
+    "SRRIP-HP"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "mid"
+  },
+  {
+   "name": "BRRIP",
+   "aliases": [
+    "Bimodal RRIP",
+    "bimodal re-reference interval prediction"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "DRRIP",
+   "aliases": [
+    "Dynamic RRIP",
+    "dynamic re-reference interval prediction"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "mid"
+  },
+  {
+   "name": "RRIP",
+   "aliases": [
+    "Re-Reference Interval Prediction",
+    "rereference interval prediction",
+    "RRIP policy"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "BIP",
+   "aliases": [
+    "Bimodal Insertion Policy",
+    "bimodal insertion policy"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "Hawkeye",
+   "aliases": [
+    "Hawkeye policy",
+    "Hawkeye cache replacement"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "Mockingjay",
+   "aliases": [
+    "Mockingjay policy",
+    "Mockingjay replacement"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "SHiP",
+   "aliases": [
+    "Signature-based Hit Predictor",
+    "SHiP replacement"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "Glider",
+   "aliases": [
+    "Glider policy",
+    "Glider replacement"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "LeCaR",
+   "aliases": [
+    "Learning Cache Replacement",
+    "learning cache replacement"
+   ],
+   "sub_kind": "Learned or statistical",
+   "depth": "deep"
+  },
+  {
+   "name": "LHD",
+   "aliases": [
+    "Least Hit Density",
+    "least hit density"
+   ],
+   "sub_kind": "Learned or statistical",
+   "depth": "deep"
+  },
+  {
+   "name": "Hyperbolic caching",
+   "aliases": [
+    "Hyperbolic cache",
+    "hyperbolic caching"
+   ],
+   "sub_kind": "Learned or statistical",
+   "depth": "mid"
+  },
+  {
+   "name": "EVA",
+   "aliases": [
+    "Economic Value Added",
+    "economic value added replacement"
+   ],
+   "sub_kind": "Learned or statistical",
+   "depth": "deep"
+  },
+  {
+   "name": "PDP",
+   "aliases": [
+    "Protecting Distance-based Policy",
+    "protecting distance based policy"
+   ],
+   "sub_kind": "Learned or statistical",
+   "depth": "deep"
+  }
+ ]
+}

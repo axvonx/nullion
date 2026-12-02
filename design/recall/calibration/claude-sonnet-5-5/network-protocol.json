@@ -1,0 +1,889 @@
+{
+ "cid": "network-protocol",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a network protocol",
+ "probe_size": 97,
+ "head_how": "66 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "TCP",
+  "UDP",
+  "IP",
+  "ICMP",
+  "QUIC",
+  "SCTP",
+  "MPTCP",
+  "HTTP",
+  "HTTPS",
+  "FTP",
+  "SMTP",
+  "DNS",
+  "SSH",
+  "DHCP",
+  "Telnet",
+  "IMAP",
+  "POP3",
+  "TLS",
+  "SNMP",
+  "NTP",
+  "LDAP",
+  "IRC",
+  "Gopher",
+  "XMPP",
+  "MQTT",
+  "TFTP",
+  "WebSocket",
+  "RTP",
+  "SMB",
+  "Kerberos",
+  "Finger",
+  "WHOIS",
+  "CoAP",
+  "AMQP",
+  "Modbus",
+  "Gemini",
+  "RTSP",
+  "NetBIOS",
+  "UUCP",
+  "Ethernet",
+  "ARP",
+  "PPP",
+  "GRE",
+  "IPsec",
+  "L2TP",
+  "Wi-Fi",
+  "STP",
+  "LLDP",
+  "VXLAN",
+  "PPPoE",
+  "WireGuard",
+  "Token Ring",
+  "BGP",
+  "OSPF",
+  "RIP",
+  "IS-IS",
+  "EIGRP",
+  "VRRP",
+  "PIM",
+  "RIPng",
+  "IGMP",
+  "AppleTalk",
+  "IPX",
+  "X.25",
+  "NetBEUI",
+  "ISDN"
+ ],
+ "head_missing": [
+  "MPTCP",
+  "WebSocket",
+  "RTSP",
+  "Token Ring",
+  "RIPng"
+ ],
+ "share": 0.924,
+ "all_share": 0.897,
+ "probe": [
+  {
+   "name": "TCP",
+   "aliases": [
+    "Transmission Control Protocol"
+   ],
+   "sub_kind": "transport protocols",
+   "depth": "common"
+  },
+  {
+   "name": "UDP",
+   "aliases": [
+    "User Datagram Protocol"
+   ],
+   "sub_kind": "transport protocols",
+   "depth": "common"
+  },
+  {
+   "name": "IP",
+   "aliases": [
+    "Internet Protocol",
+    "IPv4",
+    "IPv6"
+   ],
+   "sub_kind": "transport protocols",
+   "depth": "common"
+  },
+  {
+   "name": "ICMP",
+   "aliases": [
+    "Internet Control Message Protocol",
+    "ICMPv6"
+   ],
+   "sub_kind": "transport protocols",
+   "depth": "common"
+  },
+  {
+   "name": "QUIC",
+   "aliases": [
+    "HTTP/3 transport"
+   ],
+   "sub_kind": "transport protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "SCTP",
+   "aliases": [
+    "Stream Control Transmission Protocol"
+   ],
+   "sub_kind": "transport protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "DCCP",
+   "aliases": [
+    "Datagram Congestion Control Protocol"
+   ],
+   "sub_kind": "transport protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "UDP-Lite",
+   "aliases": [
+    "UDPLite",
+    "Lightweight User Datagram Protocol"
+   ],
+   "sub_kind": "transport protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "MPTCP",
+   "aliases": [
+    "Multipath TCP"
+   ],
+   "sub_kind": "transport protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "RUDP",
+   "aliases": [
+    "Reliable UDP",
+    "Reliable Data Protocol"
+   ],
+   "sub_kind": "transport protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "TP4",
+   "aliases": [
+    "ISO Transport Protocol Class 4",
+    "ISO TP4"
+   ],
+   "sub_kind": "transport protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "HTTP",
+   "aliases": [
+    "Hypertext Transfer Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "common"
+  },
+  {
+   "name": "HTTPS",
+   "aliases": [
+    "HTTP Secure",
+    "HTTP over TLS"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "common"
+  },
+  {
+   "name": "FTP",
+   "aliases": [
+    "File Transfer Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "common"
+  },
+  {
+   "name": "SMTP",
+   "aliases": [
+    "Simple Mail Transfer Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "common"
+  },
+  {
+   "name": "DNS",
+   "aliases": [
+    "Domain Name System"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "common"
+  },
+  {
+   "name": "SSH",
+   "aliases": [
+    "Secure Shell"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "common"
+  },
+  {
+   "name": "DHCP",
+   "aliases": [
+    "Dynamic Host Configuration Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "common"
+  },
+  {
+   "name": "Telnet",
+   "aliases": [
+    "Teletype Network"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "common"
+  },
+  {
+   "name": "IMAP",
+   "aliases": [
+    "Internet Message Access Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "common"
+  },
+  {
+   "name": "POP3",
+   "aliases": [
+    "Post Office Protocol",
+    "POP"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "common"
+  },
+  {
+   "name": "TLS",
+   "aliases": [
+    "Transport Layer Security",
+    "SSL",
+    "Secure Sockets Layer"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "common"
+  },
+  {
+   "name": "SNMP",
+   "aliases": [
+    "Simple Network Management Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "common"
+  },
+  {
+   "name": "NTP",
+   "aliases": [
+    "Network Time Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "LDAP",
+   "aliases": [
+    "Lightweight Directory Access Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "IRC",
+   "aliases": [
+    "Internet Relay Chat"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "NNTP",
+   "aliases": [
+    "Network News Transfer Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "Gopher",
+   "aliases": [
+    "Gopher protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "XMPP",
+   "aliases": [
+    "Jabber",
+    "Extensible Messaging and Presence Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "MQTT",
+   "aliases": [
+    "Message Queuing Telemetry Transport"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "SIP",
+   "aliases": [
+    "Session Initiation Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "TFTP",
+   "aliases": [
+    "Trivial File Transfer Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "WebSocket",
+   "aliases": [
+    "WebSockets",
+    "WS protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "RTP",
+   "aliases": [
+    "Real-time Transport Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "SMB",
+   "aliases": [
+    "Server Message Block",
+    "CIFS"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "Kerberos",
+   "aliases": [
+    "Kerberos protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "Finger",
+   "aliases": [
+    "Finger protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "WHOIS",
+   "aliases": [
+    "Whois protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "CoAP",
+   "aliases": [
+    "Constrained Application Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "AMQP",
+   "aliases": [
+    "Advanced Message Queuing Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Modbus",
+   "aliases": [
+    "Modbus TCP"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Gemini",
+   "aliases": [
+    "Gemini protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "RTSP",
+   "aliases": [
+    "Real Time Streaming Protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "NetBIOS",
+   "aliases": [
+    "NBT",
+    "NetBIOS over TCP/IP"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "UUCP",
+   "aliases": [
+    "Unix-to-Unix Copy"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Kermit",
+   "aliases": [
+    "Kermit protocol"
+   ],
+   "sub_kind": "application protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Ethernet",
+   "aliases": [
+    "IEEE 802.3",
+    "802.3"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "common"
+  },
+  {
+   "name": "ARP",
+   "aliases": [
+    "Address Resolution Protocol"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "common"
+  },
+  {
+   "name": "PPP",
+   "aliases": [
+    "Point-to-Point Protocol"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "GRE",
+   "aliases": [
+    "Generic Routing Encapsulation"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "IPsec",
+   "aliases": [
+    "IP Security",
+    "Internet Protocol Security"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "L2TP",
+   "aliases": [
+    "Layer 2 Tunneling Protocol"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "Wi-Fi",
+   "aliases": [
+    "IEEE 802.11",
+    "802.11"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "EtherIP",
+   "aliases": [
+    "Ethernet-within-IP"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "STP",
+   "aliases": [
+    "Spanning Tree Protocol",
+    "IEEE 802.1D"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "LLDP",
+   "aliases": [
+    "Link Layer Discovery Protocol",
+    "IEEE 802.1AB"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "PPTP",
+   "aliases": [
+    "Point-to-Point Tunneling Protocol"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "VXLAN",
+   "aliases": [
+    "Virtual Extensible LAN"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "SLIP",
+   "aliases": [
+    "Serial Line Internet Protocol"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "PPPoE",
+   "aliases": [
+    "PPP over Ethernet"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "WireGuard",
+   "aliases": [
+    "WireGuard VPN"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Frame Relay",
+   "aliases": [
+    "Frame Relay protocol"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Token Ring",
+   "aliases": [
+    "IEEE 802.5",
+    "802.5"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "FDDI",
+   "aliases": [
+    "Fiber Distributed Data Interface"
+   ],
+   "sub_kind": "link and tunnelling protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "BGP",
+   "aliases": [
+    "Border Gateway Protocol",
+    "BGP-4"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "common"
+  },
+  {
+   "name": "OSPF",
+   "aliases": [
+    "Open Shortest Path First"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "RIP",
+   "aliases": [
+    "Routing Information Protocol",
+    "RIPv2"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "IS-IS",
+   "aliases": [
+    "Intermediate System to Intermediate System",
+    "ISIS"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "EIGRP",
+   "aliases": [
+    "Enhanced Interior Gateway Routing Protocol"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "VRRP",
+   "aliases": [
+    "Virtual Router Redundancy Protocol"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "HSRP",
+   "aliases": [
+    "Hot Standby Router Protocol"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "IGRP",
+   "aliases": [
+    "Interior Gateway Routing Protocol"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Babel",
+   "aliases": [
+    "Babel routing protocol"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "OLSR",
+   "aliases": [
+    "Optimized Link State Routing"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "AODV",
+   "aliases": [
+    "Ad hoc On-Demand Distance Vector"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "PIM",
+   "aliases": [
+    "Protocol Independent Multicast"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "DVMRP",
+   "aliases": [
+    "Distance Vector Multicast Routing Protocol"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "RIPng",
+   "aliases": [
+    "RIP next generation"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "EGP",
+   "aliases": [
+    "Exterior Gateway Protocol"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "RPL",
+   "aliases": [
+    "Routing Protocol for Low-Power and Lossy Networks"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "IGMP",
+   "aliases": [
+    "Internet Group Management Protocol"
+   ],
+   "sub_kind": "routing protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "AppleTalk",
+   "aliases": [
+    "Apple Talk"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "IPX",
+   "aliases": [
+    "Internetwork Packet Exchange",
+    "IPX/SPX"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "SNA",
+   "aliases": [
+    "Systems Network Architecture"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "X.25",
+   "aliases": [
+    "X25"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "Chaosnet",
+   "aliases": [
+    "Chaos protocol"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "XNS",
+   "aliases": [
+    "Xerox Network Systems"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "DECnet",
+   "aliases": [
+    "DECNET"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "SPX",
+   "aliases": [
+    "Sequenced Packet Exchange"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "LAT",
+   "aliases": [
+    "Local Area Transport"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Banyan VINES",
+   "aliases": [
+    "VINES",
+    "Virtual Integrated Network Service"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "NCP",
+   "aliases": [
+    "Network Control Program"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "CLNP",
+   "aliases": [
+    "Connectionless-mode Network Service",
+    "Connectionless Network Protocol"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "NetBEUI",
+   "aliases": [
+    "NetBIOS Extended User Interface"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "ARCnet",
+   "aliases": [
+    "Attached Resource Computer Network",
+    "ARCNET"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "ISDN",
+   "aliases": [
+    "Integrated Services Digital Network"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Datakit",
+   "aliases": [
+    "Datakit virtual circuit switch"
+   ],
+   "sub_kind": "historic and vendor protocols",
+   "depth": "deep"
+  }
+ ]
+}

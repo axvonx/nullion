@@ -1,0 +1,28 @@
+--- sonnet call, 49s, exit 0, prompt 9321 chars, stdout 7246 chars
+pes named after architectures"}
+]},
+{"name":"generative and energy-based models","answers":[
+{"name":"Autoencoder","aliases":["AE","auto-encoder","auto encoder"],"depth":"npe"},
+{"name":"GAN","aliases":["generative adversarial network","generative adversarial networks"],"depth":"npe"},
+{"name":"Variational autoencoder","aliases":["VAE","variational auto-encoder"],"depth":"mid"},
+{"name":"Hopfield network","aliases":["Hopfield net","Hopfield","Hopfield neural network"],"depth":"mid"},
+{"name":"Restricted Boltzmann machine","aliases":["RBM"],"depth":"mid"},
+{"name":"Deep belief network","aliases":["DBN"],"depth":"deep"},
+{"name":"Boltzmann machine","aliases":["BM"],"depth":"deep"}
+],
+"sources":[
+{"kind":"wiki","ref":"Category:Neural network architectures","why":"includes generative and energy-based models"},
+{"kind":"wiki","ref":"Category:Artificial neural networks","why":"broad category"}
+]},
+{"name":"memory-augmented networks","answers":[
+{"name":"Neural Turing machine","aliases":["NTM","neural turing machines"],"depth":"deep"},
+{"name":"Differentiable neural computer","aliases":["DNC"],"depth":"deep"},
+{"name":"Memory network","aliases":["memory networks","MemNN"],"depth":"deep"},
+{"name":"Pointer network","aliases":["Ptr-Net","pointer networks"],"depth":"deep"}
+],
+"sources":[
+{"kind":"wiki","ref":"Category:Artificial neural networks","why":"may list memory-augmented networks"},
+{"kind":"wiki","ref":"Category:Neural network architectures","why":"architecture category"}
+]}
+]}
+stderr: usage: 5152 in, 7889 out

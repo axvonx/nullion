@@ -1,0 +1,423 @@
+{
+ "cid": "video-game-console-1990s",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a video game console from the 1990s",
+ "probe_size": 39,
+ "head_how": "33 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Super Nintendo",
+  "Nintendo 64",
+  "Virtual Boy",
+  "Game Boy Color",
+  "PlayStation",
+  "Sega Saturn",
+  "Dreamcast",
+  "Game Gear",
+  "Sega Nomad",
+  "Neo Geo Pocket Color",
+  "Tiger Game.com",
+  "TurboExpress",
+  "Neo Geo Pocket",
+  "WonderSwan",
+  "Watara Supervision",
+  "Tiger R-Zone",
+  "3DO",
+  "Philips CD-i",
+  "Amiga CD32",
+  "Pioneer LaserActive",
+  "Bandai Pippin",
+  "Commodore CDTV",
+  "Neo Geo AES",
+  "Neo Geo CD",
+  "Capcom CPS Changer",
+  "FM Towns Marty",
+  "PC-FX",
+  "Bandai Playdia",
+  "Casio Loopy",
+  "Atari Jaguar",
+  "Amstrad GX4000",
+  "Sega Pico",
+  "Commodore 64 Games System"
+ ],
+ "head_missing": [
+  "TurboExpress",
+  "Tiger R-Zone",
+  "Commodore CDTV",
+  "Capcom CPS Changer",
+  "Commodore 64 Games System"
+ ],
+ "share": 0.848,
+ "all_share": 0.795,
+ "probe": [
+  {
+   "name": "Super Nintendo",
+   "aliases": [
+    "SNES",
+    "Super NES",
+    "Super Nintendo Entertainment System",
+    "Super Famicom"
+   ],
+   "sub_kind": "Nintendo home and handheld",
+   "depth": "common"
+  },
+  {
+   "name": "Nintendo 64",
+   "aliases": [
+    "N64",
+    "Nintendo Ultra 64"
+   ],
+   "sub_kind": "Nintendo home and handheld",
+   "depth": "common"
+  },
+  {
+   "name": "Virtual Boy",
+   "aliases": [
+    "Nintendo Virtual Boy",
+    "VR-32"
+   ],
+   "sub_kind": "Nintendo home and handheld",
+   "depth": "common"
+  },
+  {
+   "name": "Game Boy Color",
+   "aliases": [
+    "GBC",
+    "Nintendo Game Boy Color"
+   ],
+   "sub_kind": "Nintendo home and handheld",
+   "depth": "common"
+  },
+  {
+   "name": "PlayStation",
+   "aliases": [
+    "PS1",
+    "PSX",
+    "PSOne",
+    "Sony PlayStation"
+   ],
+   "sub_kind": "Sony and Sega home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Sega Saturn",
+   "aliases": [
+    "Saturn",
+    "SEGA Saturn"
+   ],
+   "sub_kind": "Sony and Sega home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Dreamcast",
+   "aliases": [
+    "Sega Dreamcast",
+    "DC"
+   ],
+   "sub_kind": "Sony and Sega home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Game Gear",
+   "aliases": [
+    "Sega Game Gear",
+    "SEGA Game Gear"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "common"
+  },
+  {
+   "name": "Sega Nomad",
+   "aliases": [
+    "Nomad",
+    "Genesis Nomad"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "common"
+  },
+  {
+   "name": "Neo Geo Pocket Color",
+   "aliases": [
+    "NGPC",
+    "Neo Geo Pocket Colour"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "common"
+  },
+  {
+   "name": "Tiger Game.com",
+   "aliases": [
+    "Game.com",
+    "Game com",
+    "Tiger Gamecom"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "mid"
+  },
+  {
+   "name": "TurboExpress",
+   "aliases": [
+    "PC Engine GT",
+    "Turbo Express",
+    "NEC TurboExpress"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "mid"
+  },
+  {
+   "name": "Neo Geo Pocket",
+   "aliases": [
+    "NGP",
+    "SNK Neo Geo Pocket"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "mid"
+  },
+  {
+   "name": "WonderSwan",
+   "aliases": [
+    "Wonder Swan",
+    "Bandai WonderSwan"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "mid"
+  },
+  {
+   "name": "Watara Supervision",
+   "aliases": [
+    "Supervision",
+    "Quickshot Supervision"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "deep"
+  },
+  {
+   "name": "Gamate",
+   "aliases": [
+    "Bit Corporation Gamate"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "deep"
+  },
+  {
+   "name": "Tiger R-Zone",
+   "aliases": [
+    "R-Zone",
+    "RZone"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "deep"
+  },
+  {
+   "name": "Mega Duck",
+   "aliases": [
+    "Cougar Boy",
+    "Megaduck"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "deep"
+  },
+  {
+   "name": "Hartung Game Master",
+   "aliases": [
+    "Game Master",
+    "Systema 2000"
+   ],
+   "sub_kind": "Sega and other handhelds",
+   "depth": "deep"
+  },
+  {
+   "name": "3DO",
+   "aliases": [
+    "3DO Interactive Multiplayer",
+    "Panasonic 3DO",
+    "3DO Multiplayer"
+   ],
+   "sub_kind": "CD and multimedia consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Philips CD-i",
+   "aliases": [
+    "CD-i",
+    "CDi",
+    "Compact Disc Interactive",
+    "Philips CDi"
+   ],
+   "sub_kind": "CD and multimedia consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Amiga CD32",
+   "aliases": [
+    "CD32",
+    "Commodore CD32"
+   ],
+   "sub_kind": "CD and multimedia consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Pioneer LaserActive",
+   "aliases": [
+    "LaserActive",
+    "Laser Active"
+   ],
+   "sub_kind": "CD and multimedia consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Bandai Pippin",
+   "aliases": [
+    "Pippin",
+    "Apple Pippin",
+    "Pippin Atmark",
+    "Pippin @mark"
+   ],
+   "sub_kind": "CD and multimedia consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Commodore CDTV",
+   "aliases": [
+    "CDTV",
+    "Commodore Dynamic Total Vision"
+   ],
+   "sub_kind": "CD and multimedia consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Memorex VIS",
+   "aliases": [
+    "VIS",
+    "Video Information System",
+    "Tandy VIS"
+   ],
+   "sub_kind": "CD and multimedia consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Neo Geo AES",
+   "aliases": [
+    "Neo Geo",
+    "Neo-Geo",
+    "SNK Neo Geo",
+    "Neo Geo Advanced Entertainment System",
+    "AES"
+   ],
+   "sub_kind": "Arcade-based home systems",
+   "depth": "common"
+  },
+  {
+   "name": "Neo Geo CD",
+   "aliases": [
+    "NeoGeo CD",
+    "Neo-Geo CD",
+    "SNK Neo Geo CD"
+   ],
+   "sub_kind": "Arcade-based home systems",
+   "depth": "common"
+  },
+  {
+   "name": "Capcom CPS Changer",
+   "aliases": [
+    "CPS Changer",
+    "CPS-Changer"
+   ],
+   "sub_kind": "Arcade-based home systems",
+   "depth": "deep"
+  },
+  {
+   "name": "FM Towns Marty",
+   "aliases": [
+    "Marty",
+    "Fujitsu FM Towns Marty",
+    "FM Towns Marty console"
+   ],
+   "sub_kind": "Japanese-market and PC-hybrid consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "PC-FX",
+   "aliases": [
+    "NEC PC-FX",
+    "PCFX"
+   ],
+   "sub_kind": "Japanese-market and PC-hybrid consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Bandai Playdia",
+   "aliases": [
+    "Playdia",
+    "Playdia QJ"
+   ],
+   "sub_kind": "Japanese-market and PC-hybrid consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Casio Loopy",
+   "aliases": [
+    "Loopy",
+    "Casio Loopy SV-100"
+   ],
+   "sub_kind": "Japanese-market and PC-hybrid consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Sega TeraDrive",
+   "aliases": [
+    "TeraDrive",
+    "Teradrive"
+   ],
+   "sub_kind": "Japanese-market and PC-hybrid consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Atari Jaguar",
+   "aliases": [
+    "Jaguar",
+    "Atari Jaguar 64"
+   ],
+   "sub_kind": "Commercial failures and niche machines",
+   "depth": "common"
+  },
+  {
+   "name": "Super A'Can",
+   "aliases": [
+    "Super Acan",
+    "Funtech Super A'Can",
+    "Super A Can"
+   ],
+   "sub_kind": "Commercial failures and niche machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Amstrad GX4000",
+   "aliases": [
+    "GX4000",
+    "Amstrad GX-4000"
+   ],
+   "sub_kind": "Commercial failures and niche machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Sega Pico",
+   "aliases": [
+    "Pico",
+    "Sega Pico Kids Computer",
+    "Kids Computer Pico"
+   ],
+   "sub_kind": "Commercial failures and niche machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Commodore 64 Games System",
+   "aliases": [
+    "C64GS",
+    "C64 Games System",
+    "Commodore C64GS"
+   ],
+   "sub_kind": "Commercial failures and niche machines",
+   "depth": "deep"
+  }
+ ]
+}

@@ -1,0 +1,988 @@
+{
+ "cid": "domain-specific-language",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a domain-specific language",
+ "probe_size": 106,
+ "head_how": "66 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Verilog",
+  "VHDL",
+  "SystemVerilog",
+  "Chisel",
+  "SQL",
+  "GraphQL",
+  "SPARQL",
+  "XPath",
+  "LINQ",
+  "Datalog",
+  "jq",
+  "Gremlin",
+  "HTML",
+  "Markdown",
+  "CSS",
+  "LaTeX",
+  "TeX",
+  "reStructuredText",
+  "AsciiDoc",
+  "Typst",
+  "troff",
+  "Textile",
+  "BBCode",
+  "MediaWiki markup",
+  "Make",
+  "CMake",
+  "Gradle",
+  "Ninja",
+  "Meson",
+  "m4",
+  "HCL",
+  "Ansible",
+  "Puppet",
+  "Nix",
+  "Nickel",
+  "Pkl",
+  "regex",
+  "sed",
+  "awk",
+  "Gherkin",
+  "BNF",
+  "EBNF",
+  "ABNF",
+  "PEG",
+  "Lex",
+  "Wolfram Language",
+  "TLA+",
+  "GAMS",
+  "Z notation",
+  "Alloy",
+  "GLSL",
+  "HLSL",
+  "PostScript",
+  "OpenSCAD",
+  "DOT",
+  "Metal Shading Language",
+  "Cg",
+  "JSX",
+  "QML",
+  "Signal",
+  "Glade XML",
+  "Tcl",
+  "AppleScript",
+  "Lua",
+  "Vimscript",
+  "Sieve"
+ ],
+ "head_missing": [
+  "TeX",
+  "Typst",
+  "Textile",
+  "BBCode",
+  "Gradle",
+  "m4",
+  "Nickel",
+  "BNF",
+  "Cg",
+  "Glade XML",
+  "Vimscript"
+ ],
+ "share": 0.833,
+ "all_share": 0.821,
+ "probe": [
+  {
+   "name": "Verilog",
+   "aliases": [
+    "Verilog HDL"
+   ],
+   "sub_kind": "hardware description",
+   "depth": "common"
+  },
+  {
+   "name": "VHDL",
+   "aliases": [
+    "VHSIC Hardware Description Language"
+   ],
+   "sub_kind": "hardware description",
+   "depth": "common"
+  },
+  {
+   "name": "SystemVerilog",
+   "aliases": [
+    "System Verilog"
+   ],
+   "sub_kind": "hardware description",
+   "depth": "mid"
+  },
+  {
+   "name": "Chisel",
+   "aliases": [
+    "Chisel HDL"
+   ],
+   "sub_kind": "hardware description",
+   "depth": "mid"
+  },
+  {
+   "name": "Bluespec",
+   "aliases": [
+    "Bluespec SystemVerilog",
+    "BSV"
+   ],
+   "sub_kind": "hardware description",
+   "depth": "deep"
+  },
+  {
+   "name": "nML",
+   "aliases": [
+    "nML architecture description"
+   ],
+   "sub_kind": "hardware description",
+   "depth": "deep"
+  },
+  {
+   "name": "Handel-C",
+   "aliases": [
+    "Handel C"
+   ],
+   "sub_kind": "hardware description",
+   "depth": "deep"
+  },
+  {
+   "name": "ABEL",
+   "aliases": [
+    "Advanced Boolean Expression Language"
+   ],
+   "sub_kind": "hardware description",
+   "depth": "deep"
+  },
+  {
+   "name": "SQL",
+   "aliases": [
+    "Structured Query Language",
+    "sequel"
+   ],
+   "sub_kind": "query",
+   "depth": "common"
+  },
+  {
+   "name": "GraphQL",
+   "aliases": [
+    "graph ql"
+   ],
+   "sub_kind": "query",
+   "depth": "common"
+  },
+  {
+   "name": "SPARQL",
+   "aliases": [
+    "SPARQL Protocol and RDF Query Language"
+   ],
+   "sub_kind": "query",
+   "depth": "mid"
+  },
+  {
+   "name": "Cypher",
+   "aliases": [
+    "Cypher query language",
+    "openCypher"
+   ],
+   "sub_kind": "query",
+   "depth": "mid"
+  },
+  {
+   "name": "XPath",
+   "aliases": [
+    "XML Path Language"
+   ],
+   "sub_kind": "query",
+   "depth": "mid"
+  },
+  {
+   "name": "LINQ",
+   "aliases": [
+    "Language Integrated Query"
+   ],
+   "sub_kind": "query",
+   "depth": "mid"
+  },
+  {
+   "name": "Datalog",
+   "aliases": [
+    "Datalog query language"
+   ],
+   "sub_kind": "query",
+   "depth": "mid"
+  },
+  {
+   "name": "jq",
+   "aliases": [
+    "jq language"
+   ],
+   "sub_kind": "query",
+   "depth": "mid"
+  },
+  {
+   "name": "XQuery",
+   "aliases": [
+    "XML Query"
+   ],
+   "sub_kind": "query",
+   "depth": "deep"
+  },
+  {
+   "name": "Gremlin",
+   "aliases": [
+    "Apache TinkerPop Gremlin"
+   ],
+   "sub_kind": "query",
+   "depth": "deep"
+  },
+  {
+   "name": "PromQL",
+   "aliases": [
+    "Prometheus Query Language"
+   ],
+   "sub_kind": "query",
+   "depth": "deep"
+  },
+  {
+   "name": "KQL",
+   "aliases": [
+    "Kusto Query Language"
+   ],
+   "sub_kind": "query",
+   "depth": "deep"
+  },
+  {
+   "name": "MDX",
+   "aliases": [
+    "Multidimensional Expressions"
+   ],
+   "sub_kind": "query",
+   "depth": "deep"
+  },
+  {
+   "name": "HTML",
+   "aliases": [
+    "HyperText Markup Language",
+    "HTML5"
+   ],
+   "sub_kind": "markup and document",
+   "depth": "common"
+  },
+  {
+   "name": "Markdown",
+   "aliases": [
+    "MD"
+   ],
+   "sub_kind": "markup and document",
+   "depth": "common"
+  },
+  {
+   "name": "CSS",
+   "aliases": [
+    "Cascading Style Sheets",
+    "stylesheets"
+   ],
+   "sub_kind": "markup and document",
+   "depth": "common"
+  },
+  {
+   "name": "LaTeX",
+   "aliases": [
+    "latex2e"
+   ],
+   "sub_kind": "markup and document",
+   "depth": "common"
+  },
+  {
+   "name": "TeX",
+   "aliases": [
+    "plain TeX"
+   ],
+   "sub_kind": "markup and document",
+   "depth": "mid"
+  },
+  {
+   "name": "reStructuredText",
+   "aliases": [
+    "RST",
+    "reST"
+   ],
+   "sub_kind": "markup and document",
+   "depth": "mid"
+  },
+  {
+   "name": "AsciiDoc",
+   "aliases": [
+    "Asciidoctor"
+   ],
+   "sub_kind": "markup and document",
+   "depth": "mid"
+  },
+  {
+   "name": "Typst",
+   "aliases": [
+    "Typst markup"
+   ],
+   "sub_kind": "markup and document",
+   "depth": "mid"
+  },
+  {
+   "name": "troff",
+   "aliases": [
+    "groff",
+    "nroff",
+    "roff"
+   ],
+   "sub_kind": "markup and document",
+   "depth": "deep"
+  },
+  {
+   "name": "DocBook",
+   "aliases": [
+    "Doc Book"
+   ],
+   "sub_kind": "markup and document",
+   "depth": "deep"
+  },
+  {
+   "name": "Textile",
+   "aliases": [
+    "Textile markup"
+   ],
+   "sub_kind": "markup and document",
+   "depth": "deep"
+  },
+  {
+   "name": "BBCode",
+   "aliases": [
+    "bulletin board code"
+   ],
+   "sub_kind": "markup and document",
+   "depth": "deep"
+  },
+  {
+   "name": "MediaWiki markup",
+   "aliases": [
+    "wikitext",
+    "wiki markup"
+   ],
+   "sub_kind": "markup and document",
+   "depth": "deep"
+  },
+  {
+   "name": "Make",
+   "aliases": [
+    "Makefile",
+    "GNU Make"
+   ],
+   "sub_kind": "build and make",
+   "depth": "common"
+  },
+  {
+   "name": "CMake",
+   "aliases": [
+    "CMakeLists"
+   ],
+   "sub_kind": "build and make",
+   "depth": "common"
+  },
+  {
+   "name": "Gradle",
+   "aliases": [
+    "Gradle DSL",
+    "Gradle Groovy DSL"
+   ],
+   "sub_kind": "build and make",
+   "depth": "common"
+  },
+  {
+   "name": "Starlark",
+   "aliases": [
+    "Bazel Starlark",
+    "Skylark"
+   ],
+   "sub_kind": "build and make",
+   "depth": "mid"
+  },
+  {
+   "name": "Ninja",
+   "aliases": [
+    "Ninja build"
+   ],
+   "sub_kind": "build and make",
+   "depth": "mid"
+  },
+  {
+   "name": "Meson",
+   "aliases": [
+    "Meson build"
+   ],
+   "sub_kind": "build and make",
+   "depth": "deep"
+  },
+  {
+   "name": "SCons",
+   "aliases": [
+    "SConstruct"
+   ],
+   "sub_kind": "build and make",
+   "depth": "deep"
+  },
+  {
+   "name": "m4",
+   "aliases": [
+    "GNU m4",
+    "Autoconf m4"
+   ],
+   "sub_kind": "build and make",
+   "depth": "deep"
+  },
+  {
+   "name": "Justfile",
+   "aliases": [
+    "just command runner"
+   ],
+   "sub_kind": "build and make",
+   "depth": "deep"
+  },
+  {
+   "name": "QMake",
+   "aliases": [
+    "qmake pro files"
+   ],
+   "sub_kind": "build and make",
+   "depth": "deep"
+  },
+  {
+   "name": "HCL",
+   "aliases": [
+    "HashiCorp Configuration Language",
+    "Terraform",
+    "Terraform HCL"
+   ],
+   "sub_kind": "configuration and infrastructure",
+   "depth": "common"
+  },
+  {
+   "name": "Ansible",
+   "aliases": [
+    "Ansible playbooks",
+    "Ansible YAML"
+   ],
+   "sub_kind": "configuration and infrastructure",
+   "depth": "common"
+  },
+  {
+   "name": "Puppet",
+   "aliases": [
+    "Puppet manifests",
+    "Puppet DSL"
+   ],
+   "sub_kind": "configuration and infrastructure",
+   "depth": "mid"
+  },
+  {
+   "name": "Nix",
+   "aliases": [
+    "Nix expression language",
+    "Nix language"
+   ],
+   "sub_kind": "configuration and infrastructure",
+   "depth": "mid"
+  },
+  {
+   "name": "Dhall",
+   "aliases": [
+    "Dhall configuration language"
+   ],
+   "sub_kind": "configuration and infrastructure",
+   "depth": "deep"
+  },
+  {
+   "name": "Jsonnet",
+   "aliases": [
+    "Jsonnet data templating"
+   ],
+   "sub_kind": "configuration and infrastructure",
+   "depth": "deep"
+  },
+  {
+   "name": "CUE",
+   "aliases": [
+    "Cue language",
+    "CUE lang"
+   ],
+   "sub_kind": "configuration and infrastructure",
+   "depth": "deep"
+  },
+  {
+   "name": "Nickel",
+   "aliases": [
+    "Nickel configuration language"
+   ],
+   "sub_kind": "configuration and infrastructure",
+   "depth": "deep"
+  },
+  {
+   "name": "Pkl",
+   "aliases": [
+    "Apple Pkl",
+    "Pkl configuration"
+   ],
+   "sub_kind": "configuration and infrastructure",
+   "depth": "deep"
+  },
+  {
+   "name": "KCL",
+   "aliases": [
+    "KCL configuration language"
+   ],
+   "sub_kind": "configuration and infrastructure",
+   "depth": "deep"
+  },
+  {
+   "name": "Rego",
+   "aliases": [
+    "OPA Rego",
+    "Open Policy Agent policy language"
+   ],
+   "sub_kind": "configuration and infrastructure",
+   "depth": "deep"
+  },
+  {
+   "name": "regex",
+   "aliases": [
+    "regular expressions",
+    "regexp",
+    "regular expression"
+   ],
+   "sub_kind": "pattern and text",
+   "depth": "common"
+  },
+  {
+   "name": "sed",
+   "aliases": [
+    "stream editor"
+   ],
+   "sub_kind": "pattern and text",
+   "depth": "common"
+  },
+  {
+   "name": "awk",
+   "aliases": [
+    "gawk",
+    "AWK language"
+   ],
+   "sub_kind": "pattern and text",
+   "depth": "common"
+  },
+  {
+   "name": "Gherkin",
+   "aliases": [
+    "Cucumber Gherkin",
+    "Cucumber"
+   ],
+   "sub_kind": "pattern and text",
+   "depth": "mid"
+  },
+  {
+   "name": "BNF",
+   "aliases": [
+    "Backus-Naur Form",
+    "Backus Naur Form"
+   ],
+   "sub_kind": "pattern and text",
+   "depth": "mid"
+  },
+  {
+   "name": "EBNF",
+   "aliases": [
+    "Extended Backus-Naur Form"
+   ],
+   "sub_kind": "pattern and text",
+   "depth": "mid"
+  },
+  {
+   "name": "ABNF",
+   "aliases": [
+    "Augmented Backus-Naur Form"
+   ],
+   "sub_kind": "pattern and text",
+   "depth": "deep"
+  },
+  {
+   "name": "PEG",
+   "aliases": [
+    "Parsing Expression Grammar",
+    "PEG grammar"
+   ],
+   "sub_kind": "pattern and text",
+   "depth": "deep"
+  },
+  {
+   "name": "Lex",
+   "aliases": [
+    "flex",
+    "lex language"
+   ],
+   "sub_kind": "pattern and text",
+   "depth": "deep"
+  },
+  {
+   "name": "Wolfram Language",
+   "aliases": [
+    "Mathematica",
+    "Wolfram"
+   ],
+   "sub_kind": "mathematics and modelling",
+   "depth": "mid"
+  },
+  {
+   "name": "TLA+",
+   "aliases": [
+    "TLA plus",
+    "Temporal Logic of Actions"
+   ],
+   "sub_kind": "mathematics and modelling",
+   "depth": "mid"
+  },
+  {
+   "name": "Modelica",
+   "aliases": [
+    "Modelica language"
+   ],
+   "sub_kind": "mathematics and modelling",
+   "depth": "deep"
+  },
+  {
+   "name": "AMPL",
+   "aliases": [
+    "A Mathematical Programming Language"
+   ],
+   "sub_kind": "mathematics and modelling",
+   "depth": "deep"
+  },
+  {
+   "name": "GAMS",
+   "aliases": [
+    "General Algebraic Modeling System"
+   ],
+   "sub_kind": "mathematics and modelling",
+   "depth": "deep"
+  },
+  {
+   "name": "Z notation",
+   "aliases": [
+    "Z specification language"
+   ],
+   "sub_kind": "mathematics and modelling",
+   "depth": "deep"
+  },
+  {
+   "name": "Alloy",
+   "aliases": [
+    "Alloy Analyzer",
+    "Alloy specification language"
+   ],
+   "sub_kind": "mathematics and modelling",
+   "depth": "deep"
+  },
+  {
+   "name": "Stan",
+   "aliases": [
+    "Stan probabilistic language"
+   ],
+   "sub_kind": "mathematics and modelling",
+   "depth": "deep"
+  },
+  {
+   "name": "Promela",
+   "aliases": [
+    "Process Meta Language"
+   ],
+   "sub_kind": "mathematics and modelling",
+   "depth": "deep"
+  },
+  {
+   "name": "VDM",
+   "aliases": [
+    "Vienna Development Method",
+    "VDM-SL"
+   ],
+   "sub_kind": "mathematics and modelling",
+   "depth": "deep"
+  },
+  {
+   "name": "GLSL",
+   "aliases": [
+    "OpenGL Shading Language"
+   ],
+   "sub_kind": "graphics and shading",
+   "depth": "mid"
+  },
+  {
+   "name": "HLSL",
+   "aliases": [
+    "High-Level Shader Language",
+    "High Level Shading Language"
+   ],
+   "sub_kind": "graphics and shading",
+   "depth": "mid"
+  },
+  {
+   "name": "PostScript",
+   "aliases": [
+    "PS",
+    "Postscript language"
+   ],
+   "sub_kind": "graphics and shading",
+   "depth": "mid"
+  },
+  {
+   "name": "OpenSCAD",
+   "aliases": [
+    "Open SCAD"
+   ],
+   "sub_kind": "graphics and shading",
+   "depth": "mid"
+  },
+  {
+   "name": "DOT",
+   "aliases": [
+    "Graphviz",
+    "Graphviz DOT"
+   ],
+   "sub_kind": "graphics and shading",
+   "depth": "mid"
+  },
+  {
+   "name": "Metal Shading Language",
+   "aliases": [
+    "MSL",
+    "Metal"
+   ],
+   "sub_kind": "graphics and shading",
+   "depth": "deep"
+  },
+  {
+   "name": "WGSL",
+   "aliases": [
+    "WebGPU Shading Language"
+   ],
+   "sub_kind": "graphics and shading",
+   "depth": "deep"
+  },
+  {
+   "name": "RenderMan Shading Language",
+   "aliases": [
+    "RSL",
+    "RenderMan"
+   ],
+   "sub_kind": "graphics and shading",
+   "depth": "deep"
+  },
+  {
+   "name": "SVG path syntax",
+   "aliases": [
+    "SVG path",
+    "SVG path data"
+   ],
+   "sub_kind": "graphics and shading",
+   "depth": "deep"
+  },
+  {
+   "name": "Cg",
+   "aliases": [
+    "C for Graphics"
+   ],
+   "sub_kind": "graphics and shading",
+   "depth": "deep"
+  },
+  {
+   "name": "POV-Ray SDL",
+   "aliases": [
+    "POV-Ray",
+    "POVRay scene description language"
+   ],
+   "sub_kind": "graphics and shading",
+   "depth": "deep"
+  },
+  {
+   "name": "JSX",
+   "aliases": [
+    "JavaScript XML",
+    "React JSX"
+   ],
+   "sub_kind": "reactive and UI",
+   "depth": "common"
+  },
+  {
+   "name": "QML",
+   "aliases": [
+    "Qt Modeling Language",
+    "Qt Quick"
+   ],
+   "sub_kind": "reactive and UI",
+   "depth": "mid"
+  },
+  {
+   "name": "XAML",
+   "aliases": [
+    "Extensible Application Markup Language"
+   ],
+   "sub_kind": "reactive and UI",
+   "depth": "mid"
+  },
+  {
+   "name": "SwiftUI",
+   "aliases": [
+    "SwiftUI result builders",
+    "Swift result builders"
+   ],
+   "sub_kind": "reactive and UI",
+   "depth": "mid"
+  },
+  {
+   "name": "Lustre",
+   "aliases": [
+    "Lustre synchronous language"
+   ],
+   "sub_kind": "reactive and UI",
+   "depth": "deep"
+  },
+  {
+   "name": "Esterel",
+   "aliases": [
+    "Esterel language"
+   ],
+   "sub_kind": "reactive and UI",
+   "depth": "deep"
+  },
+  {
+   "name": "Signal",
+   "aliases": [
+    "SIGNAL synchronous language"
+   ],
+   "sub_kind": "reactive and UI",
+   "depth": "deep"
+  },
+  {
+   "name": "FXML",
+   "aliases": [
+    "JavaFX FXML"
+   ],
+   "sub_kind": "reactive and UI",
+   "depth": "deep"
+  },
+  {
+   "name": "Glade XML",
+   "aliases": [
+    "Glade UI",
+    "GtkBuilder"
+   ],
+   "sub_kind": "reactive and UI",
+   "depth": "deep"
+  },
+  {
+   "name": "Tcl",
+   "aliases": [
+    "Tool Command Language"
+   ],
+   "sub_kind": "hardware and scripting embedded in tools",
+   "depth": "mid"
+  },
+  {
+   "name": "AppleScript",
+   "aliases": [
+    "Apple Script"
+   ],
+   "sub_kind": "hardware and scripting embedded in tools",
+   "depth": "mid"
+  },
+  {
+   "name": "NGINX config",
+   "aliases": [
+    "nginx configuration",
+    "nginx.conf"
+   ],
+   "sub_kind": "hardware and scripting embedded in tools",
+   "depth": "mid"
+  },
+  {
+   "name": "Lua",
+   "aliases": [
+    "Lua scripting"
+   ],
+   "sub_kind": "hardware and scripting embedded in tools",
+   "depth": "mid"
+  },
+  {
+   "name": "Vimscript",
+   "aliases": [
+    "VimL",
+    "Vim script"
+   ],
+   "sub_kind": "hardware and scripting embedded in tools",
+   "depth": "mid"
+  },
+  {
+   "name": "Expect",
+   "aliases": [
+    "Expect scripting"
+   ],
+   "sub_kind": "hardware and scripting embedded in tools",
+   "depth": "deep"
+  },
+  {
+   "name": "VCL",
+   "aliases": [
+    "Varnish Configuration Language"
+   ],
+   "sub_kind": "hardware and scripting embedded in tools",
+   "depth": "deep"
+  },
+  {
+   "name": "HiveQL",
+   "aliases": [
+    "Hive QL",
+    "Hive Query Language"
+   ],
+   "sub_kind": "hardware and scripting embedded in tools",
+   "depth": "deep"
+  },
+  {
+   "name": "P4",
+   "aliases": [
+    "P4 language",
+    "Programming Protocol-independent Packet Processors"
+   ],
+   "sub_kind": "hardware and scripting embedded in tools",
+   "depth": "deep"
+  },
+  {
+   "name": "DTrace D",
+   "aliases": [
+    "D language for DTrace",
+    "DTrace"
+   ],
+   "sub_kind": "hardware and scripting embedded in tools",
+   "depth": "deep"
+  },
+  {
+   "name": "bpftrace",
+   "aliases": [
+    "bpftrace language"
+   ],
+   "sub_kind": "hardware and scripting embedded in tools",
+   "depth": "deep"
+  },
+  {
+   "name": "Sieve",
+   "aliases": [
+    "Sieve mail filtering language"
+   ],
+   "sub_kind": "hardware and scripting embedded in tools",
+   "depth": "deep"
+  }
+ ]
+}

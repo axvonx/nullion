@@ -1,0 +1,646 @@
+{
+ "cid": "typeface",
+ "writer": "claude-haiku-5-5",
+ "prompt": "Name a font or typeface",
+ "probe_size": 68,
+ "head_how": "44 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Times New Roman",
+  "Arial",
+  "Helvetica",
+  "Verdana",
+  "Calibri",
+  "Garamond",
+  "Gill Sans",
+  "Baskerville",
+  "Bodoni",
+  "Univers",
+  "Sabon",
+  "Plantin",
+  "San Francisco",
+  "Segoe UI",
+  "Roboto",
+  "Ubuntu",
+  "Noto Sans",
+  "Charcoal",
+  "Myriad Pro",
+  "DejaVu Sans",
+  "Source Sans",
+  "Courier New",
+  "Consolas",
+  "Monaco",
+  "Hack",
+  "JetBrains Mono",
+  "Iosevka",
+  "Papyrus",
+  "Comic Sans",
+  "Cooper Black",
+  "Eurostile",
+  "Fraktur",
+  "Snell Roundhand",
+  "Old English",
+  "Wingdings",
+  "Webdings",
+  "Symbol",
+  "Zapf Dingbats",
+  "Noto Color Emoji",
+  "Wingdings 2",
+  "Chicago",
+  "Geneva",
+  "VGA",
+  "Unifont"
+ ],
+ "head_missing": [
+  "Wingdings 2"
+ ],
+ "share": 0.977,
+ "all_share": 0.971,
+ "probe": [
+  {
+   "name": "Times New Roman",
+   "aliases": [
+    "Times",
+    "TNR",
+    "Times Roman"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "common"
+  },
+  {
+   "name": "Arial",
+   "aliases": [
+    "Ariel",
+    "Arial Sans"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "common"
+  },
+  {
+   "name": "Helvetica",
+   "aliases": [
+    "Helv",
+    "Helvetica Neue"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "common"
+  },
+  {
+   "name": "Georgia",
+   "aliases": [
+    "Georgia Serif"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "common"
+  },
+  {
+   "name": "Verdana",
+   "aliases": [
+    "Verdna"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "common"
+  },
+  {
+   "name": "Calibri",
+   "aliases": [
+    "Calibri Office"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "common"
+  },
+  {
+   "name": "Garamond",
+   "aliases": [
+    "Garamont",
+    "Adobe Garamond"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "common"
+  },
+  {
+   "name": "Futura",
+   "aliases": [
+    "Futura Std"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "common"
+  },
+  {
+   "name": "Gill Sans",
+   "aliases": [
+    "Gill",
+    "Gill Sans MT"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "mid"
+  },
+  {
+   "name": "Baskerville",
+   "aliases": [
+    "Baskervile",
+    "Baskerville Old Face"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "mid"
+  },
+  {
+   "name": "Bodoni",
+   "aliases": [
+    "Bodoni MT"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "mid"
+  },
+  {
+   "name": "Univers",
+   "aliases": [
+    "Univers Sans"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "mid"
+  },
+  {
+   "name": "Sabon",
+   "aliases": [
+    "Sabon Next"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "deep"
+  },
+  {
+   "name": "Plantin",
+   "aliases": [
+    "Plantin MT"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "deep"
+  },
+  {
+   "name": "Rotis Serif",
+   "aliases": [
+    "Rotis"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "deep"
+  },
+  {
+   "name": "Clarendon",
+   "aliases": [
+    "Clarendon Text"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "deep"
+  },
+  {
+   "name": "Frutiger",
+   "aliases": [
+    "Frutiger Next"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "deep"
+  },
+  {
+   "name": "Gotham",
+   "aliases": [
+    "Gotham Rounded"
+   ],
+   "sub_kind": "text serif and sans-serif families",
+   "depth": "deep"
+  },
+  {
+   "name": "San Francisco",
+   "aliases": [
+    "SF Pro",
+    "SF UI",
+    "SFUI"
+   ],
+   "sub_kind": "system UI faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Segoe UI",
+   "aliases": [
+    "Segoe",
+    "SegoeUI"
+   ],
+   "sub_kind": "system UI faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Roboto",
+   "aliases": [
+    "Roboto Flex"
+   ],
+   "sub_kind": "system UI faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Ubuntu",
+   "aliases": [
+    "Ubuntu Font",
+    "Ubuntu Sans"
+   ],
+   "sub_kind": "system UI faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Noto Sans",
+   "aliases": [
+    "Noto",
+    "Google Noto"
+   ],
+   "sub_kind": "system UI faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Tahoma",
+   "aliases": [
+    "Tahom"
+   ],
+   "sub_kind": "system UI faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Charcoal",
+   "aliases": [
+    "Mac Charcoal"
+   ],
+   "sub_kind": "system UI faces",
+   "depth": "deep"
+  },
+  {
+   "name": "Myriad Pro",
+   "aliases": [
+    "Myriad",
+    "Myriad Sans"
+   ],
+   "sub_kind": "system UI faces",
+   "depth": "deep"
+  },
+  {
+   "name": "DejaVu Sans",
+   "aliases": [
+    "DejaVu",
+    "DejaVu Sans Mono"
+   ],
+   "sub_kind": "open-source families",
+   "depth": "mid"
+  },
+  {
+   "name": "Inter",
+   "aliases": [
+    "Inter UI",
+    "Inter Display"
+   ],
+   "sub_kind": "open-source families",
+   "depth": "mid"
+  },
+  {
+   "name": "Fira Sans",
+   "aliases": [
+    "FiraSans",
+    "Fira"
+   ],
+   "sub_kind": "open-source families",
+   "depth": "mid"
+  },
+  {
+   "name": "Source Sans",
+   "aliases": [
+    "Source Sans Pro",
+    "Source Sans 3"
+   ],
+   "sub_kind": "open-source families",
+   "depth": "deep"
+  },
+  {
+   "name": "Bitstream Vera",
+   "aliases": [
+    "Vera Sans",
+    "Bitstream Vera Sans"
+   ],
+   "sub_kind": "open-source families",
+   "depth": "deep"
+  },
+  {
+   "name": "Le Murmure",
+   "aliases": [
+    "LeMurmure"
+   ],
+   "sub_kind": "open-source families",
+   "depth": "deep"
+  },
+  {
+   "name": "Vollkorn",
+   "aliases": [
+    "Vollkorn Serif"
+   ],
+   "sub_kind": "open-source families",
+   "depth": "deep"
+  },
+  {
+   "name": "Courier New",
+   "aliases": [
+    "Courier",
+    "Courier Mono"
+   ],
+   "sub_kind": "monospace and coding faces",
+   "depth": "common"
+  },
+  {
+   "name": "Consolas",
+   "aliases": [
+    "Consola",
+    "Consolas Mono"
+   ],
+   "sub_kind": "monospace and coding faces",
+   "depth": "common"
+  },
+  {
+   "name": "Menlo",
+   "aliases": [
+    "Menlo Regular"
+   ],
+   "sub_kind": "monospace and coding faces",
+   "depth": "common"
+  },
+  {
+   "name": "Monaco",
+   "aliases": [
+    "Monaco Mono"
+   ],
+   "sub_kind": "monospace and coding faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Fira Code",
+   "aliases": [
+    "FiraCode",
+    "Fira Mono"
+   ],
+   "sub_kind": "monospace and coding faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Source Code Pro",
+   "aliases": [
+    "SourceCodePro",
+    "Source Code"
+   ],
+   "sub_kind": "monospace and coding faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Andale Mono",
+   "aliases": [
+    "Andale"
+   ],
+   "sub_kind": "monospace and coding faces",
+   "depth": "deep"
+  },
+  {
+   "name": "Hack",
+   "aliases": [
+    "Hack Font"
+   ],
+   "sub_kind": "monospace and coding faces",
+   "depth": "deep"
+  },
+  {
+   "name": "JetBrains Mono",
+   "aliases": [
+    "JetBrains",
+    "JB Mono"
+   ],
+   "sub_kind": "monospace and coding faces",
+   "depth": "deep"
+  },
+  {
+   "name": "Cascadia Code",
+   "aliases": [
+    "Cascadia Mono",
+    "Cascadia"
+   ],
+   "sub_kind": "monospace and coding faces",
+   "depth": "deep"
+  },
+  {
+   "name": "Iosevka",
+   "aliases": [
+    "Iosevka Term"
+   ],
+   "sub_kind": "monospace and coding faces",
+   "depth": "deep"
+  },
+  {
+   "name": "Impact",
+   "aliases": [
+    "Impact Font"
+   ],
+   "sub_kind": "display and decorative faces",
+   "depth": "common"
+  },
+  {
+   "name": "Papyrus",
+   "aliases": [
+    "Papirus"
+   ],
+   "sub_kind": "display and decorative faces",
+   "depth": "common"
+  },
+  {
+   "name": "Comic Sans",
+   "aliases": [
+    "Comic Sans MS",
+    "ComicSans"
+   ],
+   "sub_kind": "display and decorative faces",
+   "depth": "common"
+  },
+  {
+   "name": "Cooper Black",
+   "aliases": [
+    "Cooper",
+    "Cooper Std"
+   ],
+   "sub_kind": "display and decorative faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Eurostile",
+   "aliases": [
+    "Euro Style"
+   ],
+   "sub_kind": "display and decorative faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Fraktur",
+   "aliases": [
+    "Fraktur Blackletter"
+   ],
+   "sub_kind": "blackletter and script faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Snell Roundhand",
+   "aliases": [
+    "Snell",
+    "Snell Roundhand Script"
+   ],
+   "sub_kind": "blackletter and script faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Old English",
+   "aliases": [
+    "Old English Text MT",
+    "Old English Text"
+   ],
+   "sub_kind": "blackletter and script faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Brush Script",
+   "aliases": [
+    "Brush Script MT",
+    "BrushScript"
+   ],
+   "sub_kind": "blackletter and script faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Zapf Chancery",
+   "aliases": [
+    "ITC Zapf Chancery",
+    "Zapf Chan"
+   ],
+   "sub_kind": "blackletter and script faces",
+   "depth": "deep"
+  },
+  {
+   "name": "Apple Chancery",
+   "aliases": [
+    "Chancery",
+    "Apple Chancery Script"
+   ],
+   "sub_kind": "blackletter and script faces",
+   "depth": "deep"
+  },
+  {
+   "name": "Wingdings",
+   "aliases": [
+    "Wing dings",
+    "WingDings"
+   ],
+   "sub_kind": "symbol and dingbat faces",
+   "depth": "common"
+  },
+  {
+   "name": "Webdings",
+   "aliases": [
+    "WebDings"
+   ],
+   "sub_kind": "symbol and dingbat faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Symbol",
+   "aliases": [
+    "Symbol MT"
+   ],
+   "sub_kind": "symbol and dingbat faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Zapf Dingbats",
+   "aliases": [
+    "ITC Zapf Dingbats",
+    "Dingbats"
+   ],
+   "sub_kind": "symbol and dingbat faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Apple Color Emoji",
+   "aliases": [
+    "Color Emoji",
+    "Apple Emoji"
+   ],
+   "sub_kind": "symbol and dingbat faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Noto Color Emoji",
+   "aliases": [
+    "Noto Emoji",
+    "Noto Emoji Color"
+   ],
+   "sub_kind": "symbol and dingbat faces",
+   "depth": "deep"
+  },
+  {
+   "name": "Wingdings 2",
+   "aliases": [
+    "Wingdings2",
+    "WD2"
+   ],
+   "sub_kind": "symbol and dingbat faces",
+   "depth": "deep"
+  },
+  {
+   "name": "Chicago",
+   "aliases": [
+    "Mac Chicago",
+    "ChicagoFLF"
+   ],
+   "sub_kind": "bitmap and pixel faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Geneva",
+   "aliases": [
+    "Mac Geneva",
+    "GenevaFLF"
+   ],
+   "sub_kind": "bitmap and pixel faces",
+   "depth": "mid"
+  },
+  {
+   "name": "Terminus",
+   "aliases": [
+    "Terminus Font",
+    "TerminusTTF"
+   ],
+   "sub_kind": "bitmap and pixel faces",
+   "depth": "deep"
+  },
+  {
+   "name": "VGA",
+   "aliases": [
+    "VGA ROM",
+    "IBM VGA"
+   ],
+   "sub_kind": "bitmap and pixel faces",
+   "depth": "deep"
+  },
+  {
+   "name": "Unifont",
+   "aliases": [
+    "GNU Unifont",
+    "Unifont Font"
+   ],
+   "sub_kind": "bitmap and pixel faces",
+   "depth": "deep"
+  },
+  {
+   "name": "ProggyClean",
+   "aliases": [
+    "Proggy Clean",
+    "ProggyCleanTT"
+   ],
+   "sub_kind": "bitmap and pixel faces",
+   "depth": "deep"
+  }
+ ]
+}

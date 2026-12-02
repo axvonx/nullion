@@ -1,0 +1,564 @@
+{
+ "cid": "design-principle",
+ "writer": "claude-haiku-5-5",
+ "prompt": "Name a software design principle",
+ "probe_size": 54,
+ "head_how": "31 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "SOLID",
+  "Single responsibility principle",
+  "Open–closed principle",
+  "Liskov substitution principle",
+  "Interface segregation principle",
+  "Dependency inversion principle",
+  "Law of Demeter",
+  "Composition over inheritance",
+  "DRY",
+  "KISS",
+  "YAGNI",
+  "Occam's razor",
+  "Separation of concerns",
+  "Information hiding",
+  "Hollywood principle",
+  "Command–query separation",
+  "Postel's law",
+  "Principle of least astonishment",
+  "Principle of graceful degradation",
+  "Principle of least privilege",
+  "Defence in depth",
+  "Kerckhoffs's principle",
+  "Conway's law",
+  "Brooks's law",
+  "Hyrum's law",
+  "Gall's law",
+  "Amdahl's law",
+  "Principle of locality",
+  "Gustafson's law",
+  "Wirth's law",
+  "Single source of truth"
+ ],
+ "head_missing": [
+  "Composition over inheritance",
+  "Hyrum's law",
+  "Wirth's law"
+ ],
+ "share": 0.903,
+ "all_share": 0.852,
+ "probe": [
+  {
+   "name": "SOLID",
+   "aliases": [
+    "SOLID principles",
+    "SOLID principle",
+    "SOLID design principles"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "common"
+  },
+  {
+   "name": "Single responsibility principle",
+   "aliases": [
+    "SRP",
+    "single responsibility",
+    "single-responsibility principle"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "common"
+  },
+  {
+   "name": "Open–closed principle",
+   "aliases": [
+    "OCP",
+    "open closed principle",
+    "open/closed principle",
+    "open-closed principle"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "common"
+  },
+  {
+   "name": "Liskov substitution principle",
+   "aliases": [
+    "LSP",
+    "Liskov substitution",
+    "Liskov principle"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "common"
+  },
+  {
+   "name": "Interface segregation principle",
+   "aliases": [
+    "ISP",
+    "interface segregation"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "mid"
+  },
+  {
+   "name": "Dependency inversion principle",
+   "aliases": [
+    "DIP",
+    "dependency inversion",
+    "dependency inversion principle"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "common"
+  },
+  {
+   "name": "Law of Demeter",
+   "aliases": [
+    "LoD",
+    "Demeter's law",
+    "principle of least knowledge"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "common"
+  },
+  {
+   "name": "Tell, don't ask",
+   "aliases": [
+    "tell don't ask",
+    "tell dont ask"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "mid"
+  },
+  {
+   "name": "Composition over inheritance",
+   "aliases": [
+    "favour composition over inheritance",
+    "favor composition over inheritance",
+    "composition over inheritance principle"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "mid"
+  },
+  {
+   "name": "Program to an interface",
+   "aliases": [
+    "program to an interface, not an implementation",
+    "program to interfaces"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "mid"
+  },
+  {
+   "name": "Uniform access principle",
+   "aliases": [
+    "uniform access",
+    "Meyer's uniform access principle"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "deep"
+  },
+  {
+   "name": "Acyclic dependencies principle",
+   "aliases": [
+    "ADP",
+    "acyclic dependency principle"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "deep"
+  },
+  {
+   "name": "Stable dependencies principle",
+   "aliases": [
+    "SDP",
+    "stable dependency principle"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "deep"
+  },
+  {
+   "name": "Stable abstractions principle",
+   "aliases": [
+    "SAP",
+    "stable abstraction principle"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "deep"
+  },
+  {
+   "name": "Common closure principle",
+   "aliases": [
+    "CCP",
+    "common closure"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "deep"
+  },
+  {
+   "name": "Common reuse principle",
+   "aliases": [
+    "CRP",
+    "common reuse"
+   ],
+   "sub_kind": "Object-oriented",
+   "depth": "deep"
+  },
+  {
+   "name": "DRY",
+   "aliases": [
+    "Don't repeat yourself",
+    "don't repeat yourself",
+    "DRY principle"
+   ],
+   "sub_kind": "Simplicity",
+   "depth": "common"
+  },
+  {
+   "name": "KISS",
+   "aliases": [
+    "Keep it simple",
+    "keep it simple stupid",
+    "keep it stupid simple",
+    "KISS principle"
+   ],
+   "sub_kind": "Simplicity",
+   "depth": "common"
+  },
+  {
+   "name": "YAGNI",
+   "aliases": [
+    "You aren't gonna need it",
+    "you ain't gonna need it",
+    "You ain't gonna need it"
+   ],
+   "sub_kind": "Simplicity",
+   "depth": "common"
+  },
+  {
+   "name": "Occam's razor",
+   "aliases": [
+    "Ockham's razor",
+    "Occam's razor in software",
+    "Ockham's razor in software"
+   ],
+   "sub_kind": "Simplicity",
+   "depth": "mid"
+  },
+  {
+   "name": "Separation of concerns",
+   "aliases": [
+    "SoC",
+    "separation of concern",
+    "separation of concerns principle"
+   ],
+   "sub_kind": "Modularity and coupling",
+   "depth": "common"
+  },
+  {
+   "name": "Information hiding",
+   "aliases": [
+    "Parnas information hiding",
+    "information hiding principle",
+    "Parnas's information hiding"
+   ],
+   "sub_kind": "Modularity and coupling",
+   "depth": "mid"
+  },
+  {
+   "name": "Hollywood principle",
+   "aliases": [
+    "don't call us, we'll call you",
+    "Hollywood principle inversion of control"
+   ],
+   "sub_kind": "Modularity and coupling",
+   "depth": "mid"
+  },
+  {
+   "name": "Command–query separation",
+   "aliases": [
+    "CQS",
+    "command query separation",
+    "command-query separation"
+   ],
+   "sub_kind": "Modularity and coupling",
+   "depth": "mid"
+  },
+  {
+   "name": "Principle of orthogonality",
+   "aliases": [
+    "orthogonality principle",
+    "orthogonal design"
+   ],
+   "sub_kind": "Modularity and coupling",
+   "depth": "deep"
+  },
+  {
+   "name": "Separation of mechanism and policy",
+   "aliases": [
+    "mechanism and policy separation",
+    "policy-mechanism separation"
+   ],
+   "sub_kind": "Modularity and coupling",
+   "depth": "deep"
+  },
+  {
+   "name": "Postel's law",
+   "aliases": [
+    "robustness principle",
+    "Postel's principle",
+    "be liberal in what you accept"
+   ],
+   "sub_kind": "Robustness and interfaces",
+   "depth": "common"
+  },
+  {
+   "name": "Principle of least astonishment",
+   "aliases": [
+    "least astonishment",
+    "principle of least surprise",
+    "least surprise principle"
+   ],
+   "sub_kind": "Robustness and interfaces",
+   "depth": "common"
+  },
+  {
+   "name": "Fail-fast",
+   "aliases": [
+    "fail fast",
+    "fail-fast principle",
+    "fail fast principle"
+   ],
+   "sub_kind": "Robustness and interfaces",
+   "depth": "mid"
+  },
+  {
+   "name": "Rule of least power",
+   "aliases": [
+    "least power principle",
+    "least power"
+   ],
+   "sub_kind": "Robustness and interfaces",
+   "depth": "deep"
+  },
+  {
+   "name": "Principle of graceful degradation",
+   "aliases": [
+    "graceful degradation principle",
+    "graceful degradation"
+   ],
+   "sub_kind": "Robustness and interfaces",
+   "depth": "deep"
+  },
+  {
+   "name": "Principle of least privilege",
+   "aliases": [
+    "least privilege",
+    "PoLP",
+    "principle of least privilege",
+    "least-privilege principle"
+   ],
+   "sub_kind": "Security",
+   "depth": "common"
+  },
+  {
+   "name": "Defence in depth",
+   "aliases": [
+    "defense in depth",
+    "defence in depth",
+    "defense-in-depth"
+   ],
+   "sub_kind": "Security",
+   "depth": "mid"
+  },
+  {
+   "name": "Complete mediation",
+   "aliases": [
+    "complete mediation principle",
+    "principle of complete mediation"
+   ],
+   "sub_kind": "Security",
+   "depth": "deep"
+  },
+  {
+   "name": "Fail-safe defaults",
+   "aliases": [
+    "fail-safe default",
+    "fail safe defaults",
+    "failsafe defaults"
+   ],
+   "sub_kind": "Security",
+   "depth": "deep"
+  },
+  {
+   "name": "Economy of mechanism",
+   "aliases": [
+    "economy of mechanism principle",
+    "keep it small principle"
+   ],
+   "sub_kind": "Security",
+   "depth": "deep"
+  },
+  {
+   "name": "Open design",
+   "aliases": [
+    "open design principle",
+    "Saltzer and Schroeder open design"
+   ],
+   "sub_kind": "Security",
+   "depth": "deep"
+  },
+  {
+   "name": "Separation of privilege",
+   "aliases": [
+    "separation of privilege principle",
+    "privilege separation principle"
+   ],
+   "sub_kind": "Security",
+   "depth": "deep"
+  },
+  {
+   "name": "Least common mechanism",
+   "aliases": [
+    "least common mechanism principle",
+    "principle of least common mechanism"
+   ],
+   "sub_kind": "Security",
+   "depth": "deep"
+  },
+  {
+   "name": "Psychological acceptability",
+   "aliases": [
+    "psychological acceptability principle",
+    "principle of psychological acceptability"
+   ],
+   "sub_kind": "Security",
+   "depth": "deep"
+  },
+  {
+   "name": "Kerckhoffs's principle",
+   "aliases": [
+    "Kerckhoffs principle",
+    "Kerckhoff's principle",
+    "Kerckhoffs's law"
+   ],
+   "sub_kind": "Security",
+   "depth": "deep"
+  },
+  {
+   "name": "Conway's law",
+   "aliases": [
+    "Conway law",
+    "Conways law",
+    "Conway's principle"
+   ],
+   "sub_kind": "Organisations and evolution",
+   "depth": "common"
+  },
+  {
+   "name": "Brooks's law",
+   "aliases": [
+    "Brooks law",
+    "Brooks's Law",
+    "adding manpower to a late software project makes it later"
+   ],
+   "sub_kind": "Organisations and evolution",
+   "depth": "mid"
+  },
+  {
+   "name": "Tesler's law",
+   "aliases": [
+    "Tesler's law of conservation of complexity",
+    "conservation of complexity",
+    "law of conservation of complexity"
+   ],
+   "sub_kind": "Organisations and evolution",
+   "depth": "mid"
+  },
+  {
+   "name": "Hyrum's law",
+   "aliases": [
+    "Hyrums law",
+    "implicit interface principle"
+   ],
+   "sub_kind": "Organisations and evolution",
+   "depth": "mid"
+  },
+  {
+   "name": "Gall's law",
+   "aliases": [
+    "Gall law",
+    "Gall's systems law"
+   ],
+   "sub_kind": "Organisations and evolution",
+   "depth": "deep"
+  },
+  {
+   "name": "Lehman's laws of software evolution",
+   "aliases": [
+    "Lehman's laws",
+    "Lehman laws of software evolution",
+    "Lehman's law"
+   ],
+   "sub_kind": "Organisations and evolution",
+   "depth": "deep"
+  },
+  {
+   "name": "Amdahl's law",
+   "aliases": [
+    "Amdahl law",
+    "Amdahls law"
+   ],
+   "sub_kind": "Performance",
+   "depth": "mid"
+  },
+  {
+   "name": "Mechanical sympathy",
+   "aliases": [
+    "mechanical sympathy principle"
+   ],
+   "sub_kind": "Performance",
+   "depth": "mid"
+  },
+  {
+   "name": "Principle of locality",
+   "aliases": [
+    "locality of reference",
+    "locality principle",
+    "locality of reference principle"
+   ],
+   "sub_kind": "Performance",
+   "depth": "mid"
+  },
+  {
+   "name": "Gustafson's law",
+   "aliases": [
+    "Gustafson law",
+    "Gustafsons law"
+   ],
+   "sub_kind": "Performance",
+   "depth": "deep"
+  },
+  {
+   "name": "Wirth's law",
+   "aliases": [
+    "Wirth law",
+    "Wirths law"
+   ],
+   "sub_kind": "Performance",
+   "depth": "deep"
+  },
+  {
+   "name": "Single source of truth",
+   "aliases": [
+    "SSOT",
+    "single point of truth",
+    "single source of truth principle"
+   ],
+   "sub_kind": "Data",
+   "depth": "mid"
+  },
+  {
+   "name": "Codd's information principle",
+   "aliases": [
+    "Codd information principle",
+    "information principle"
+   ],
+   "sub_kind": "Data",
+   "depth": "deep"
+  }
+ ]
+}

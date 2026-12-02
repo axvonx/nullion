@@ -1,0 +1,559 @@
+{
+ "cid": "cache-replacement-policy",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a cache replacement policy",
+ "probe_size": 59,
+ "head_how": "10 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "LRU",
+  "LFU",
+  "Aging",
+  "FIFO",
+  "Random replacement",
+  "CLOCK",
+  "LIFO",
+  "CAR",
+  "Mockingjay",
+  "SDBP"
+ ],
+ "head_missing": [
+  "Aging",
+  "LIFO"
+ ],
+ "share": 0.8,
+ "all_share": 0.864,
+ "probe": [
+  {
+   "name": "LRU",
+   "aliases": [
+    "least recently used",
+    "lru cache"
+   ],
+   "sub_kind": "Recency",
+   "depth": "common"
+  },
+  {
+   "name": "MRU",
+   "aliases": [
+    "most recently used"
+   ],
+   "sub_kind": "Recency",
+   "depth": "common"
+  },
+  {
+   "name": "NRU",
+   "aliases": [
+    "not recently used",
+    "not-recently-used"
+   ],
+   "sub_kind": "Recency",
+   "depth": "common"
+  },
+  {
+   "name": "Pseudo-LRU",
+   "aliases": [
+    "PLRU",
+    "tree-PLRU",
+    "tree PLRU",
+    "pseudo LRU"
+   ],
+   "sub_kind": "Recency",
+   "depth": "common"
+  },
+  {
+   "name": "LRU-K",
+   "aliases": [
+    "LRU-2",
+    "LRU2",
+    "LRUK"
+   ],
+   "sub_kind": "Recency",
+   "depth": "common"
+  },
+  {
+   "name": "Bit-PLRU",
+   "aliases": [
+    "bit PLRU",
+    "MRU-bit PLRU",
+    "bit-pseudo-LRU"
+   ],
+   "sub_kind": "Recency",
+   "depth": "mid"
+  },
+  {
+   "name": "MGLRU",
+   "aliases": [
+    "multi-gen LRU",
+    "multi-generational LRU",
+    "multigenerational LRU"
+   ],
+   "sub_kind": "Recency",
+   "depth": "mid"
+  },
+  {
+   "name": "EELRU",
+   "aliases": [
+    "early eviction LRU"
+   ],
+   "sub_kind": "Recency",
+   "depth": "deep"
+  },
+  {
+   "name": "LFU",
+   "aliases": [
+    "least frequently used",
+    "least frequently"
+   ],
+   "sub_kind": "Frequency",
+   "depth": "common"
+  },
+  {
+   "name": "LFU-DA",
+   "aliases": [
+    "LFUDA",
+    "LFU with dynamic aging",
+    "LFU dynamic aging"
+   ],
+   "sub_kind": "Frequency",
+   "depth": "mid"
+  },
+  {
+   "name": "LRFU",
+   "aliases": [
+    "least recently/frequently used",
+    "least recently frequently used"
+   ],
+   "sub_kind": "Frequency",
+   "depth": "mid"
+  },
+  {
+   "name": "NFU",
+   "aliases": [
+    "not frequently used",
+    "not-frequently-used"
+   ],
+   "sub_kind": "Frequency",
+   "depth": "deep"
+  },
+  {
+   "name": "Aging",
+   "aliases": [
+    "aging algorithm",
+    "page aging"
+   ],
+   "sub_kind": "Frequency",
+   "depth": "deep"
+  },
+  {
+   "name": "FBR",
+   "aliases": [
+    "frequency-based replacement",
+    "frequency based replacement"
+   ],
+   "sub_kind": "Frequency",
+   "depth": "deep"
+  },
+  {
+   "name": "LFRU",
+   "aliases": [
+    "least frequent recently used"
+   ],
+   "sub_kind": "Frequency",
+   "depth": "deep"
+  },
+  {
+   "name": "FIFO",
+   "aliases": [
+    "first in first out",
+    "first-in first-out",
+    "first in, first out"
+   ],
+   "sub_kind": "Queue and sweep",
+   "depth": "common"
+  },
+  {
+   "name": "Random replacement",
+   "aliases": [
+    "random",
+    "RR",
+    "random eviction",
+    "random cache replacement"
+   ],
+   "sub_kind": "Queue and sweep",
+   "depth": "common"
+  },
+  {
+   "name": "CLOCK",
+   "aliases": [
+    "clock algorithm",
+    "clock page replacement"
+   ],
+   "sub_kind": "Queue and sweep",
+   "depth": "common"
+  },
+  {
+   "name": "Second chance",
+   "aliases": [
+    "second-chance",
+    "FIFO with second chance",
+    "second chance algorithm"
+   ],
+   "sub_kind": "Queue and sweep",
+   "depth": "common"
+  },
+  {
+   "name": "LIFO",
+   "aliases": [
+    "last in first out",
+    "last-in first-out"
+   ],
+   "sub_kind": "Queue and sweep",
+   "depth": "mid"
+  },
+  {
+   "name": "Round-robin",
+   "aliases": [
+    "round robin replacement",
+    "cyclic replacement"
+   ],
+   "sub_kind": "Queue and sweep",
+   "depth": "mid"
+  },
+  {
+   "name": "S3-FIFO",
+   "aliases": [
+    "S3 FIFO",
+    "simple scalable FIFO"
+   ],
+   "sub_kind": "Queue and sweep",
+   "depth": "mid"
+  },
+  {
+   "name": "Segmented FIFO",
+   "aliases": [
+    "SFIFO",
+    "segmented-FIFO"
+   ],
+   "sub_kind": "Queue and sweep",
+   "depth": "deep"
+  },
+  {
+   "name": "WSClock",
+   "aliases": [
+    "WS-Clock",
+    "working set clock"
+   ],
+   "sub_kind": "Queue and sweep",
+   "depth": "deep"
+  },
+  {
+   "name": "ARC",
+   "aliases": [
+    "adaptive replacement cache",
+    "adaptive replacement"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "common"
+  },
+  {
+   "name": "2Q",
+   "aliases": [
+    "two queue",
+    "two-queue",
+    "TwoQ"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "common"
+  },
+  {
+   "name": "SLRU",
+   "aliases": [
+    "segmented LRU",
+    "segmented-LRU"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "common"
+  },
+  {
+   "name": "LIRS",
+   "aliases": [
+    "low inter-reference recency set",
+    "low inter reference recency set"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "mid"
+  },
+  {
+   "name": "CAR",
+   "aliases": [
+    "clock with adaptive replacement"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "mid"
+  },
+  {
+   "name": "CLOCK-Pro",
+   "aliases": [
+    "clockpro",
+    "clock pro"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "mid"
+  },
+  {
+   "name": "MQ",
+   "aliases": [
+    "multi-queue",
+    "multi queue",
+    "multiqueue"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "mid"
+  },
+  {
+   "name": "SIEVE",
+   "aliases": [
+    "sieve eviction"
+   ],
+   "sub_kind": "Scan-resistant and adaptive",
+   "depth": "mid"
+  },
+  {
+   "name": "TinyLFU",
+   "aliases": [
+    "tiny LFU",
+    "tiny-lfu"
+   ],
+   "sub_kind": "Admission-gated",
+   "depth": "common"
+  },
+  {
+   "name": "W-TinyLFU",
+   "aliases": [
+    "WTinyLFU",
+    "window TinyLFU",
+    "window-tinylfu",
+    "W TinyLFU"
+   ],
+   "sub_kind": "Admission-gated",
+   "depth": "mid"
+  },
+  {
+   "name": "AdaptSize",
+   "aliases": [
+    "adapt size"
+   ],
+   "sub_kind": "Admission-gated",
+   "depth": "deep"
+  },
+  {
+   "name": "GreedyDual-Size",
+   "aliases": [
+    "GDS",
+    "greedy dual size",
+    "greedy-dual-size"
+   ],
+   "sub_kind": "Size and cost aware",
+   "depth": "mid"
+  },
+  {
+   "name": "GDSF",
+   "aliases": [
+    "greedy dual size frequency",
+    "GreedyDual-Size-Frequency",
+    "greedy-dual-size-frequency"
+   ],
+   "sub_kind": "Size and cost aware",
+   "depth": "mid"
+  },
+  {
+   "name": "GreedyDual",
+   "aliases": [
+    "greedy dual",
+    "greedy-dual"
+   ],
+   "sub_kind": "Size and cost aware",
+   "depth": "mid"
+  },
+  {
+   "name": "GD-Wheel",
+   "aliases": [
+    "GD Wheel",
+    "GDWheel"
+   ],
+   "sub_kind": "Size and cost aware",
+   "depth": "deep"
+  },
+  {
+   "name": "LNC-R-W3",
+   "aliases": [
+    "LNC-R",
+    "LNC R W3"
+   ],
+   "sub_kind": "Size and cost aware",
+   "depth": "deep"
+  },
+  {
+   "name": "SRRIP",
+   "aliases": [
+    "static RRIP",
+    "static re-reference interval prediction"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "mid"
+  },
+  {
+   "name": "BRRIP",
+   "aliases": [
+    "bimodal RRIP",
+    "bimodal re-reference interval prediction"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "DRRIP",
+   "aliases": [
+    "dynamic RRIP",
+    "dynamic re-reference interval prediction"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "SHiP",
+   "aliases": [
+    "signature-based hit predictor",
+    "signature based hit predictor"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "Hawkeye",
+   "aliases": [
+    "hawkeye cache replacement"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "Mockingjay",
+   "aliases": [
+    "mockingjay replacement"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "Glider",
+   "aliases": [
+    "glider replacement"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "Leeway",
+   "aliases": [
+    "leeway replacement"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "PDP",
+   "aliases": [
+    "protecting distance based policy",
+    "protecting distance policy"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "DIP",
+   "aliases": [
+    "dynamic insertion policy"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "LIP",
+   "aliases": [
+    "LRU insertion policy",
+    "LRU-insertion policy"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "BIP",
+   "aliases": [
+    "bimodal insertion policy"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "SDBP",
+   "aliases": [
+    "sampling dead block predictor",
+    "sampling dead block prediction"
+   ],
+   "sub_kind": "Hardware re-reference",
+   "depth": "deep"
+  },
+  {
+   "name": "LeCaR",
+   "aliases": [
+    "learning cache replacement"
+   ],
+   "sub_kind": "Learned or statistical",
+   "depth": "mid"
+  },
+  {
+   "name": "LHD",
+   "aliases": [
+    "least hit density"
+   ],
+   "sub_kind": "Learned or statistical",
+   "depth": "mid"
+  },
+  {
+   "name": "Hyperbolic caching",
+   "aliases": [
+    "hyperbolic cache",
+    "hyperbolic"
+   ],
+   "sub_kind": "Learned or statistical",
+   "depth": "mid"
+  },
+  {
+   "name": "CACHEUS",
+   "aliases": [
+    "cacheus"
+   ],
+   "sub_kind": "Learned or statistical",
+   "depth": "deep"
+  },
+  {
+   "name": "LRB",
+   "aliases": [
+    "learning relaxed belady",
+    "learning relaxed Belady"
+   ],
+   "sub_kind": "Learned or statistical",
+   "depth": "deep"
+  },
+  {
+   "name": "GL-Cache",
+   "aliases": [
+    "GL Cache",
+    "group-level learning cache"
+   ],
+   "sub_kind": "Learned or statistical",
+   "depth": "deep"
+  }
+ ]
+}

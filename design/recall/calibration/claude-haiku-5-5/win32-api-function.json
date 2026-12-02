@@ -1,0 +1,528 @@
+{
+ "cid": "win32-api-function",
+ "writer": "claude-haiku-5-5",
+ "prompt": "Name a Windows API function",
+ "probe_size": 60,
+ "head_how": "2 probe answers with >= 1000 monthly Wikipedia views, topped up to 3 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Sleep",
+  "BitBlt",
+  "getaddrinfo"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.783,
+ "probe": [
+  {
+   "name": "CreateFile",
+   "aliases": [
+    "CreateFileW",
+    "CreateFileA",
+    "Create File"
+   ],
+   "sub_kind": "files and I/O",
+   "depth": "common"
+  },
+  {
+   "name": "ReadFile",
+   "aliases": [
+    "Read File"
+   ],
+   "sub_kind": "files and I/O",
+   "depth": "common"
+  },
+  {
+   "name": "WriteFile",
+   "aliases": [
+    "Write File"
+   ],
+   "sub_kind": "files and I/O",
+   "depth": "mid"
+  },
+  {
+   "name": "FindFirstFile",
+   "aliases": [
+    "FindFirstFileW",
+    "FindFirstFileA",
+    "Find First File"
+   ],
+   "sub_kind": "files and I/O",
+   "depth": "common"
+  },
+  {
+   "name": "DeviceIoControl",
+   "aliases": [
+    "Device IO Control",
+    "DeviceIoControl()"
+   ],
+   "sub_kind": "files and I/O",
+   "depth": "mid"
+  },
+  {
+   "name": "ReadDirectoryChangesW",
+   "aliases": [
+    "ReadDirectoryChanges",
+    "Read Directory Changes"
+   ],
+   "sub_kind": "files and I/O",
+   "depth": "deep"
+  },
+  {
+   "name": "VirtualAlloc",
+   "aliases": [
+    "Virtual Alloc"
+   ],
+   "sub_kind": "memory",
+   "depth": "common"
+  },
+  {
+   "name": "HeapAlloc",
+   "aliases": [
+    "Heap Alloc"
+   ],
+   "sub_kind": "memory",
+   "depth": "common"
+  },
+  {
+   "name": "MapViewOfFile",
+   "aliases": [
+    "Map View Of File"
+   ],
+   "sub_kind": "memory",
+   "depth": "mid"
+  },
+  {
+   "name": "GlobalLock",
+   "aliases": [
+    "Global Lock"
+   ],
+   "sub_kind": "memory",
+   "depth": "mid"
+  },
+  {
+   "name": "VirtualAllocEx",
+   "aliases": [
+    "Virtual Alloc Ex"
+   ],
+   "sub_kind": "memory",
+   "depth": "deep"
+  },
+  {
+   "name": "GetLargePageMinimum",
+   "aliases": [
+    "Get Large Page Minimum"
+   ],
+   "sub_kind": "memory",
+   "depth": "deep"
+  },
+  {
+   "name": "CreateProcess",
+   "aliases": [
+    "CreateProcessW",
+    "CreateProcessA",
+    "Create Process"
+   ],
+   "sub_kind": "processes and threads",
+   "depth": "common"
+  },
+  {
+   "name": "CreateThread",
+   "aliases": [
+    "Create Thread"
+   ],
+   "sub_kind": "processes and threads",
+   "depth": "common"
+  },
+  {
+   "name": "OpenProcess",
+   "aliases": [
+    "Open Process"
+   ],
+   "sub_kind": "processes and threads",
+   "depth": "mid"
+  },
+  {
+   "name": "CreateToolhelp32Snapshot",
+   "aliases": [
+    "Toolhelp32 Snapshot",
+    "Create Toolhelp32 Snapshot"
+   ],
+   "sub_kind": "processes and threads",
+   "depth": "mid"
+  },
+  {
+   "name": "SuspendThread",
+   "aliases": [
+    "Suspend Thread"
+   ],
+   "sub_kind": "processes and threads",
+   "depth": "mid"
+  },
+  {
+   "name": "QueueUserAPC",
+   "aliases": [
+    "Queue User APC",
+    "QueueUserAPC()"
+   ],
+   "sub_kind": "processes and threads",
+   "depth": "deep"
+  },
+  {
+   "name": "WaitForSingleObject",
+   "aliases": [
+    "Wait For Single Object"
+   ],
+   "sub_kind": "synchronization",
+   "depth": "common"
+  },
+  {
+   "name": "Sleep",
+   "aliases": [
+    "Sleep()"
+   ],
+   "sub_kind": "synchronization",
+   "depth": "common"
+  },
+  {
+   "name": "EnterCriticalSection",
+   "aliases": [
+    "Enter Critical Section"
+   ],
+   "sub_kind": "synchronization",
+   "depth": "common"
+  },
+  {
+   "name": "InterlockedCompareExchange",
+   "aliases": [
+    "Interlocked Compare Exchange"
+   ],
+   "sub_kind": "synchronization",
+   "depth": "mid"
+  },
+  {
+   "name": "WaitOnAddress",
+   "aliases": [
+    "Wait On Address"
+   ],
+   "sub_kind": "synchronization",
+   "depth": "deep"
+  },
+  {
+   "name": "SignalObjectAndWait",
+   "aliases": [
+    "Signal Object And Wait"
+   ],
+   "sub_kind": "synchronization",
+   "depth": "deep"
+  },
+  {
+   "name": "MessageBox",
+   "aliases": [
+    "MessageBoxW",
+    "MessageBoxA",
+    "Message Box"
+   ],
+   "sub_kind": "windows and drawing",
+   "depth": "common"
+  },
+  {
+   "name": "CreateWindowEx",
+   "aliases": [
+    "CreateWindowExW",
+    "CreateWindow",
+    "Create Window Ex"
+   ],
+   "sub_kind": "windows and drawing",
+   "depth": "common"
+  },
+  {
+   "name": "BitBlt",
+   "aliases": [
+    "Bit Blt"
+   ],
+   "sub_kind": "windows and drawing",
+   "depth": "mid"
+  },
+  {
+   "name": "TextOut",
+   "aliases": [
+    "TextOutW",
+    "TextOutA",
+    "Text Out"
+   ],
+   "sub_kind": "windows and drawing",
+   "depth": "mid"
+  },
+  {
+   "name": "DefWindowProc",
+   "aliases": [
+    "DefWindowProcW",
+    "Def Window Proc"
+   ],
+   "sub_kind": "windows and drawing",
+   "depth": "mid"
+  },
+  {
+   "name": "SetWindowsHookEx",
+   "aliases": [
+    "SetWindowsHookExW",
+    "Set Windows Hook Ex"
+   ],
+   "sub_kind": "windows and drawing",
+   "depth": "deep"
+  },
+  {
+   "name": "RegOpenKeyEx",
+   "aliases": [
+    "RegOpenKeyExW",
+    "RegOpenKeyExA",
+    "Reg Open Key Ex"
+   ],
+   "sub_kind": "registry",
+   "depth": "common"
+  },
+  {
+   "name": "RegSetValueEx",
+   "aliases": [
+    "RegSetValueExW",
+    "Reg Set Value Ex"
+   ],
+   "sub_kind": "registry",
+   "depth": "mid"
+  },
+  {
+   "name": "RegQueryValueEx",
+   "aliases": [
+    "RegQueryValueExW",
+    "Reg Query Value Ex"
+   ],
+   "sub_kind": "registry",
+   "depth": "mid"
+  },
+  {
+   "name": "RegCloseKey",
+   "aliases": [
+    "Reg Close Key"
+   ],
+   "sub_kind": "registry",
+   "depth": "mid"
+  },
+  {
+   "name": "RegDisablePredefinedCache",
+   "aliases": [
+    "Reg Disable Predefined Cache"
+   ],
+   "sub_kind": "registry",
+   "depth": "deep"
+  },
+  {
+   "name": "RegNotifyChangeKeyValue",
+   "aliases": [
+    "Reg Notify Change Key Value"
+   ],
+   "sub_kind": "registry",
+   "depth": "deep"
+  },
+  {
+   "name": "WSAStartup",
+   "aliases": [
+    "WSA Startup"
+   ],
+   "sub_kind": "networking (Winsock)",
+   "depth": "common"
+  },
+  {
+   "name": "socket",
+   "aliases": [
+    "Socket()"
+   ],
+   "sub_kind": "networking (Winsock)",
+   "depth": "mid"
+  },
+  {
+   "name": "connect",
+   "aliases": [
+    "Connect()"
+   ],
+   "sub_kind": "networking (Winsock)",
+   "depth": "mid"
+  },
+  {
+   "name": "getaddrinfo",
+   "aliases": [
+    "GetAddrInfo",
+    "Get Addr Info"
+   ],
+   "sub_kind": "networking (Winsock)",
+   "depth": "mid"
+  },
+  {
+   "name": "gethostbyname",
+   "aliases": [
+    "GetHostByName",
+    "Get Host By Name"
+   ],
+   "sub_kind": "networking (Winsock)",
+   "depth": "deep"
+  },
+  {
+   "name": "WSAWaitForMultipleEvents",
+   "aliases": [
+    "WSA Wait For Multiple Events"
+   ],
+   "sub_kind": "networking (Winsock)",
+   "depth": "deep"
+  },
+  {
+   "name": "AccessCheck",
+   "aliases": [
+    "Access Check"
+   ],
+   "sub_kind": "security",
+   "depth": "mid"
+  },
+  {
+   "name": "LogonUserW",
+   "aliases": [
+    "LogonUser",
+    "Logon User"
+   ],
+   "sub_kind": "security",
+   "depth": "mid"
+  },
+  {
+   "name": "OpenProcessToken",
+   "aliases": [
+    "Open Process Token"
+   ],
+   "sub_kind": "security",
+   "depth": "mid"
+  },
+  {
+   "name": "AdjustTokenPrivileges",
+   "aliases": [
+    "Adjust Token Privileges"
+   ],
+   "sub_kind": "security",
+   "depth": "deep"
+  },
+  {
+   "name": "CryptAcquireContext",
+   "aliases": [
+    "CryptAcquireContextW",
+    "Crypt Acquire Context"
+   ],
+   "sub_kind": "security",
+   "depth": "deep"
+  },
+  {
+   "name": "SetSecurityInfo",
+   "aliases": [
+    "Set Security Info"
+   ],
+   "sub_kind": "security",
+   "depth": "deep"
+  },
+  {
+   "name": "CoCreateInstance",
+   "aliases": [
+    "Co Create Instance"
+   ],
+   "sub_kind": "COM and shell",
+   "depth": "common"
+  },
+  {
+   "name": "ShellExecute",
+   "aliases": [
+    "ShellExecuteW",
+    "ShellExecuteA",
+    "Shell Execute"
+   ],
+   "sub_kind": "COM and shell",
+   "depth": "common"
+  },
+  {
+   "name": "SHGetKnownFolderPath",
+   "aliases": [
+    "Sh Get Known Folder Path",
+    "Get Known Folder Path"
+   ],
+   "sub_kind": "COM and shell",
+   "depth": "mid"
+  },
+  {
+   "name": "CoInitializeEx",
+   "aliases": [
+    "Co Initialize Ex"
+   ],
+   "sub_kind": "COM and shell",
+   "depth": "mid"
+  },
+  {
+   "name": "CoTaskMemFree",
+   "aliases": [
+    "Co Task Mem Free"
+   ],
+   "sub_kind": "COM and shell",
+   "depth": "deep"
+  },
+  {
+   "name": "SHCreateItemFromParsingName",
+   "aliases": [
+    "Create Item From Parsing Name",
+    "SH Create Item From Parsing Name"
+   ],
+   "sub_kind": "COM and shell",
+   "depth": "deep"
+  },
+  {
+   "name": "IoCreateDevice",
+   "aliases": [
+    "Io Create Device"
+   ],
+   "sub_kind": "kernel-mode (WDK)",
+   "depth": "mid"
+  },
+  {
+   "name": "IoCompleteRequest",
+   "aliases": [
+    "Io Complete Request"
+   ],
+   "sub_kind": "kernel-mode (WDK)",
+   "depth": "deep"
+  },
+  {
+   "name": "ExAllocatePool2",
+   "aliases": [
+    "Ex Allocate Pool 2",
+    "ExAllocatePool"
+   ],
+   "sub_kind": "kernel-mode (WDK)",
+   "depth": "deep"
+  },
+  {
+   "name": "ZwClose",
+   "aliases": [
+    "Zw Close"
+   ],
+   "sub_kind": "kernel-mode (WDK)",
+   "depth": "deep"
+  },
+  {
+   "name": "ZwCreateFile",
+   "aliases": [
+    "Zw Create File"
+   ],
+   "sub_kind": "kernel-mode (WDK)",
+   "depth": "deep"
+  },
+  {
+   "name": "KeAcquireSpinLock",
+   "aliases": [
+    "Ke Acquire Spin Lock"
+   ],
+   "sub_kind": "kernel-mode (WDK)",
+   "depth": "deep"
+  }
+ ]
+}

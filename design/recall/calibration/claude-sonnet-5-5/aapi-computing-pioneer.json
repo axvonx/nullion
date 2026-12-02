@@ -1,0 +1,591 @@
+{
+ "cid": "aapi-computing-pioneer",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an Asian American or Pacific Islander computing pioneer",
+ "probe_size": 61,
+ "head_how": "40 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "An Wang",
+  "Lisa Su",
+  "Ajay Bhatt",
+  "Vinod Dham",
+  "Hock Tan",
+  "Sanjay Mehrotra",
+  "Dado Banatao",
+  "Sehat Sutardja",
+  "Weili Dai",
+  "Jerry Yang",
+  "Jensen Huang",
+  "Satya Nadella",
+  "Sundar Pichai",
+  "Vinod Khosla",
+  "Steve Chen",
+  "Eric Yuan",
+  "Aneel Bhusri",
+  "Jay Chaudhry",
+  "Parag Agrawal",
+  "Neal Mohan",
+  "Shantanu Narayen",
+  "Arvind Krishna",
+  "Nikesh Arora",
+  "Charles Wang",
+  "Min Kao",
+  "Kanwal Rekhi",
+  "Romesh Wadhwani",
+  "Gururaj Deshpande",
+  "Vivek Ranadivé",
+  "Pradeep Sindhu",
+  "Sanjay Ghemawat",
+  "Tsutomu Shimomura",
+  "Fei-Fei Li",
+  "Andrew Ng",
+  "Kai-Fu Lee",
+  "Raj Reddy",
+  "Alexandr Wang",
+  "Hsu Feng-hsiung",
+  "Rajeev Motwani",
+  "Umesh Vazirani"
+ ],
+ "head_missing": [
+  "Hock Tan",
+  "Dado Banatao",
+  "Sehat Sutardja",
+  "Weili Dai",
+  "Eric Yuan",
+  "Neal Mohan",
+  "Charles Wang",
+  "Min Kao",
+  "Kanwal Rekhi",
+  "Gururaj Deshpande"
+ ],
+ "share": 0.75,
+ "all_share": 0.721,
+ "probe": [
+  {
+   "name": "An Wang",
+   "aliases": [
+    "Wang An",
+    "Dr. An Wang"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "common"
+  },
+  {
+   "name": "Lisa Su",
+   "aliases": [
+    "Lisa T. Su",
+    "Dr. Lisa Su"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "common"
+  },
+  {
+   "name": "Ajay Bhatt",
+   "aliases": [
+    "Ajay V. Bhatt"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "mid"
+  },
+  {
+   "name": "Vinod Dham",
+   "aliases": [
+    "Vinod Dham Pentium"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "mid"
+  },
+  {
+   "name": "Dawon Kahng",
+   "aliases": [
+    "Kahng Dawon",
+    "D. Kahng"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "mid"
+  },
+  {
+   "name": "Chenming Hu",
+   "aliases": [
+    "Calvin Hu",
+    "Chenming Calvin Hu"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "mid"
+  },
+  {
+   "name": "Hock Tan",
+   "aliases": [
+    "Hock E. Tan"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "mid"
+  },
+  {
+   "name": "Sanjay Mehrotra",
+   "aliases": [
+    "Sanjay Mehrotra SanDisk"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "mid"
+  },
+  {
+   "name": "Dado Banatao",
+   "aliases": [
+    "Diosdado Banatao",
+    "Diosdado Peralta Banatao"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "Chih-Tang Sah",
+   "aliases": [
+    "Sah Chih-Tang",
+    "C. T. Sah",
+    "Tom Sah"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "Simon Sze",
+   "aliases": [
+    "Simon M. Sze",
+    "S. M. Sze",
+    "Simon Min Sze"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "Sehat Sutardja",
+   "aliases": [
+    "Sehat Sutardja Marvell"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "Weili Dai",
+   "aliases": [
+    "Weili Dai Marvell"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "Kai Hwang",
+   "aliases": [
+    "Kai Hwang computer architect"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "Suhas Patil",
+   "aliases": [
+    "Suhas S. Patil"
+   ],
+   "sub_kind": "hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "Jerry Yang",
+   "aliases": [
+    "Jerry Chih-Yuan Yang",
+    "Yahoo founder"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "common"
+  },
+  {
+   "name": "Jensen Huang",
+   "aliases": [
+    "Jen-Hsun Huang",
+    "Jen-Hsun",
+    "NVIDIA CEO"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "common"
+  },
+  {
+   "name": "Satya Nadella",
+   "aliases": [
+    "Satya Narayana Nadella",
+    "Microsoft CEO"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "common"
+  },
+  {
+   "name": "Sundar Pichai",
+   "aliases": [
+    "Pichai Sundararajan",
+    "Google CEO"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "common"
+  },
+  {
+   "name": "Vinod Khosla",
+   "aliases": [
+    "Khosla",
+    "Sun Microsystems co-founder"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "common"
+  },
+  {
+   "name": "Steve Chen",
+   "aliases": [
+    "Steven Shih Chen",
+    "YouTube co-founder"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "common"
+  },
+  {
+   "name": "Eric Yuan",
+   "aliases": [
+    "Eric S. Yuan",
+    "Yuan Zhengdong",
+    "Zoom founder"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "common"
+  },
+  {
+   "name": "Aneel Bhusri",
+   "aliases": [
+    "Workday co-founder"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "mid"
+  },
+  {
+   "name": "Jay Chaudhry",
+   "aliases": [
+    "Zscaler founder"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "mid"
+  },
+  {
+   "name": "Parag Agrawal",
+   "aliases": [
+    "Twitter CEO Parag"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "mid"
+  },
+  {
+   "name": "Neal Mohan",
+   "aliases": [
+    "YouTube CEO Neal"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "mid"
+  },
+  {
+   "name": "Shantanu Narayen",
+   "aliases": [
+    "Adobe CEO"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "mid"
+  },
+  {
+   "name": "Arvind Krishna",
+   "aliases": [
+    "IBM CEO Arvind"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "mid"
+  },
+  {
+   "name": "Nikesh Arora",
+   "aliases": [
+    "Palo Alto Networks CEO"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "mid"
+  },
+  {
+   "name": "Charles Wang",
+   "aliases": [
+    "Charles B. Wang",
+    "Computer Associates founder"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "deep"
+  },
+  {
+   "name": "Min Kao",
+   "aliases": [
+    "Min H. Kao",
+    "Garmin co-founder"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "deep"
+  },
+  {
+   "name": "Kanwal Rekhi",
+   "aliases": [
+    "Excelan founder"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "deep"
+  },
+  {
+   "name": "Romesh Wadhwani",
+   "aliases": [
+    "Symphony Technology founder",
+    "Aspect Development founder"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "deep"
+  },
+  {
+   "name": "Gururaj Deshpande",
+   "aliases": [
+    "Desh Deshpande",
+    "Sycamore Networks founder"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "deep"
+  },
+  {
+   "name": "Vivek Ranadivé",
+   "aliases": [
+    "Vivek Ranadive",
+    "TIBCO founder"
+   ],
+   "sub_kind": "internet and company founders",
+   "depth": "deep"
+  },
+  {
+   "name": "Pradeep Sindhu",
+   "aliases": [
+    "Pradeep Sindhu Juniper",
+    "Juniper Networks founder"
+   ],
+   "sub_kind": "software and networking engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Sanjay Ghemawat",
+   "aliases": [
+    "Ghemawat",
+    "Sanjay Ghemawat Google"
+   ],
+   "sub_kind": "software and networking engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Raj Jain",
+   "aliases": [
+    "Raj Jain networking",
+    "Jain fairness index"
+   ],
+   "sub_kind": "software and networking engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Amit Singhal",
+   "aliases": [
+    "Amit Singhal Google search"
+   ],
+   "sub_kind": "software and networking engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Tsutomu Shimomura",
+   "aliases": [
+    "Shimomura",
+    "Tsutomu Shimomura Mitnick"
+   ],
+   "sub_kind": "software and networking engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Krishna Bharat",
+   "aliases": [
+    "Google News creator"
+   ],
+   "sub_kind": "software and networking engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Ping Fu",
+   "aliases": [
+    "Ping Fu Geomagic"
+   ],
+   "sub_kind": "software and networking engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Jiawei Han",
+   "aliases": [
+    "Jiawei Han data mining",
+    "Han Jiawei"
+   ],
+   "sub_kind": "software and networking engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Anand Rajaraman",
+   "aliases": [
+    "Anand Rajaraman Kosmix"
+   ],
+   "sub_kind": "software and networking engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Fei-Fei Li",
+   "aliases": [
+    "Li Fei-Fei",
+    "Feifei Li",
+    "ImageNet creator"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "common"
+  },
+  {
+   "name": "Andrew Ng",
+   "aliases": [
+    "Andrew Yan-Tak Ng",
+    "Ng Andrew"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "common"
+  },
+  {
+   "name": "Kai-Fu Lee",
+   "aliases": [
+    "Kaifu Lee",
+    "Lee Kai-Fu"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "common"
+  },
+  {
+   "name": "Raj Reddy",
+   "aliases": [
+    "Dabbala Rajagopal Reddy",
+    "Reddy Raj"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "common"
+  },
+  {
+   "name": "Alexandr Wang",
+   "aliases": [
+    "Alex Wang",
+    "Scale AI founder"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "mid"
+  },
+  {
+   "name": "Jitendra Malik",
+   "aliases": [
+    "Malik Jitendra"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "mid"
+  },
+  {
+   "name": "Hsu Feng-hsiung",
+   "aliases": [
+    "Feng-hsiung Hsu",
+    "Deep Blue architect",
+    "Hsu Feng-Hsiung"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "mid"
+  },
+  {
+   "name": "Rajeev Motwani",
+   "aliases": [
+    "Motwani"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "mid"
+  },
+  {
+   "name": "Thomas Huang",
+   "aliases": [
+    "Thomas S. Huang",
+    "T. S. Huang"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "deep"
+  },
+  {
+   "name": "Pradeep Khosla",
+   "aliases": [
+    "Pradeep K. Khosla"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "deep"
+  },
+  {
+   "name": "Vijay Kumar",
+   "aliases": [
+    "Vijay Kumar roboticist"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "deep"
+  },
+  {
+   "name": "Yoky Matsuoka",
+   "aliases": [
+    "Yoky Matsuoka roboticist"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "deep"
+  },
+  {
+   "name": "Umesh Vazirani",
+   "aliases": [
+    "Umesh V. Vazirani"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "deep"
+  },
+  {
+   "name": "Vijay Vazirani",
+   "aliases": [
+    "Vijay V. Vazirani"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "deep"
+  },
+  {
+   "name": "Madhu Sudan",
+   "aliases": [
+    "Madhu Sudan theorist"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "deep"
+  },
+  {
+   "name": "Sanjeev Arora",
+   "aliases": [
+    "Sanjeev Arora theorist"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "deep"
+  },
+  {
+   "name": "Shang-Hua Teng",
+   "aliases": [
+    "Teng Shang-Hua",
+    "Shanghua Teng"
+   ],
+   "sub_kind": "AI and research leaders",
+   "depth": "deep"
+  }
+ ]
+}

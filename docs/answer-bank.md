@@ -55,9 +55,18 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   The links sit two levels deep so the `bank/*/*.md` loaders never read them twice. Edit the real file: a real file
   saved under `bank/drafts/` makes the next rebuild fail. The owner's Bit Flip and Works on my machine decisions
   for drafts go on a root-level `REVIEW-picks.md` sheet, not in these files.
-- **Model for a build:** `build.py`'s defaults are Haiku. When usage allows, every role can run on Sonnet:
+- **Model for a build:** `build.py`'s defaults are Haiku. When usage allows, the generating roles can run on Sonnet:
   `NULLION_A_MODEL=claude-sonnet-5-5 NULLION_HAIKU_MODEL=claude-sonnet-5-5 NULLION_PLAN_MODEL=claude-sonnet-5-5
-  NULLION_MEMORY_MODEL=sonnet python3 -I scripts/bank/build.py drafts <id>...` (round 3, 2026-12-02).
+  python3 -I scripts/bank/build.py drafts <id>...` (round 3, 2026-12-02). The recall probe has its own writer
+  (`PROBE_ROLE`, Sonnet; `NULLION_MEMORY_MODEL` overrides) and is judged against that writer's bar, below.
+- **Head recall (2026-12-02, `scripts/bank/headrecall.py`):** the gate's head is the probe answers with real public
+  attention (>= 1,000 monthly Wikipedia views), not the writer's own depth labels, and its bar is calibrated per
+  probe writer (the exact model id, recorded in `runs/<id>/memory.json`): the 25th percentile of that writer's head
+  recall over a fixed sample of approved categories (`calibrate-recall.py --model <role>`, saved in
+  `scripts/bank/recall-calibration.json`; evidence per category and a writer comparison in
+  `design/recall/calibration/`). An uncalibrated writer, or one calibrated on fewer than 10 categories, stops the gate.
+  Why: round 3's Sonnet-written probes were bigger and labelled deeper answers common, so the fixed 85% bar (set on
+  Haiku probes) failed banks that were fine, while Sonnet also found real, well-known gaps Haiku never asked about.
 - **Mine before brainstorming (2026-12-02, `scripts/bank/discover.py`):** candidate categories come from structured
   data, not from free association: Wikipedia categories under each ACM CCS concept, scored on size, head, named
   share and novelty against the live bank, with a per-area shortlist so breadth is built in. Agents judge and write

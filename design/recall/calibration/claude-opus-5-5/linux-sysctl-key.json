@@ -1,0 +1,942 @@
+{
+ "cid": "linux-sysctl-key",
+ "writer": "claude-opus-5-5",
+ "prompt": "Name a Linux sysctl key",
+ "probe_size": 103,
+ "head_how": "3 probe answers with >= 1000 monthly Wikipedia views, topped up to 4 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "vm.swappiness",
+  "kernel.sysrq",
+  "kernel.ctrl-alt-del",
+  "net.ipv4.tcp_syncookies"
+ ],
+ "head_missing": [
+  "kernel.ctrl-alt-del"
+ ],
+ "share": 0.75,
+ "all_share": 0.563,
+ "probe": [
+  {
+   "name": "vm.swappiness",
+   "aliases": [
+    "/proc/sys/vm/swappiness",
+    "swappiness"
+   ],
+   "sub_kind": "vm",
+   "depth": "common"
+  },
+  {
+   "name": "vm.drop_caches",
+   "aliases": [
+    "/proc/sys/vm/drop_caches",
+    "drop_caches"
+   ],
+   "sub_kind": "vm",
+   "depth": "common"
+  },
+  {
+   "name": "vm.overcommit_memory",
+   "aliases": [
+    "/proc/sys/vm/overcommit_memory",
+    "overcommit_memory"
+   ],
+   "sub_kind": "vm",
+   "depth": "common"
+  },
+  {
+   "name": "vm.max_map_count",
+   "aliases": [
+    "/proc/sys/vm/max_map_count",
+    "max_map_count"
+   ],
+   "sub_kind": "vm",
+   "depth": "common"
+  },
+  {
+   "name": "vm.dirty_ratio",
+   "aliases": [
+    "/proc/sys/vm/dirty_ratio",
+    "dirty_ratio"
+   ],
+   "sub_kind": "vm",
+   "depth": "common"
+  },
+  {
+   "name": "vm.min_free_kbytes",
+   "aliases": [
+    "/proc/sys/vm/min_free_kbytes",
+    "min_free_kbytes"
+   ],
+   "sub_kind": "vm",
+   "depth": "mid"
+  },
+  {
+   "name": "vm.dirty_background_ratio",
+   "aliases": [
+    "/proc/sys/vm/dirty_background_ratio",
+    "dirty_background_ratio"
+   ],
+   "sub_kind": "vm",
+   "depth": "mid"
+  },
+  {
+   "name": "vm.vfs_cache_pressure",
+   "aliases": [
+    "/proc/sys/vm/vfs_cache_pressure",
+    "vfs_cache_pressure"
+   ],
+   "sub_kind": "vm",
+   "depth": "mid"
+  },
+  {
+   "name": "vm.overcommit_ratio",
+   "aliases": [
+    "/proc/sys/vm/overcommit_ratio",
+    "overcommit_ratio"
+   ],
+   "sub_kind": "vm",
+   "depth": "mid"
+  },
+  {
+   "name": "vm.nr_hugepages",
+   "aliases": [
+    "/proc/sys/vm/nr_hugepages",
+    "nr_hugepages"
+   ],
+   "sub_kind": "vm",
+   "depth": "mid"
+  },
+  {
+   "name": "vm.panic_on_oom",
+   "aliases": [
+    "/proc/sys/vm/panic_on_oom",
+    "panic_on_oom"
+   ],
+   "sub_kind": "vm",
+   "depth": "mid"
+  },
+  {
+   "name": "vm.dirty_expire_centisecs",
+   "aliases": [
+    "/proc/sys/vm/dirty_expire_centisecs",
+    "dirty_expire_centisecs"
+   ],
+   "sub_kind": "vm",
+   "depth": "deep"
+  },
+  {
+   "name": "vm.dirty_writeback_centisecs",
+   "aliases": [
+    "/proc/sys/vm/dirty_writeback_centisecs",
+    "dirty_writeback_centisecs"
+   ],
+   "sub_kind": "vm",
+   "depth": "deep"
+  },
+  {
+   "name": "vm.zone_reclaim_mode",
+   "aliases": [
+    "/proc/sys/vm/zone_reclaim_mode",
+    "zone_reclaim_mode"
+   ],
+   "sub_kind": "vm",
+   "depth": "deep"
+  },
+  {
+   "name": "vm.watermark_scale_factor",
+   "aliases": [
+    "/proc/sys/vm/watermark_scale_factor",
+    "watermark_scale_factor"
+   ],
+   "sub_kind": "vm",
+   "depth": "deep"
+  },
+  {
+   "name": "vm.oom_kill_allocating_task",
+   "aliases": [
+    "/proc/sys/vm/oom_kill_allocating_task",
+    "oom_kill_allocating_task"
+   ],
+   "sub_kind": "vm",
+   "depth": "deep"
+  },
+  {
+   "name": "vm.mmap_min_addr",
+   "aliases": [
+    "/proc/sys/vm/mmap_min_addr",
+    "mmap_min_addr"
+   ],
+   "sub_kind": "vm",
+   "depth": "deep"
+  },
+  {
+   "name": "vm.compaction_proactiveness",
+   "aliases": [
+    "/proc/sys/vm/compaction_proactiveness",
+    "compaction_proactiveness"
+   ],
+   "sub_kind": "vm",
+   "depth": "deep"
+  },
+  {
+   "name": "vm.page-cluster",
+   "aliases": [
+    "/proc/sys/vm/page-cluster",
+    "page-cluster",
+    "vm.page_cluster"
+   ],
+   "sub_kind": "vm",
+   "depth": "deep"
+  },
+  {
+   "name": "vm.laptop_mode",
+   "aliases": [
+    "/proc/sys/vm/laptop_mode",
+    "laptop_mode"
+   ],
+   "sub_kind": "vm",
+   "depth": "deep"
+  },
+  {
+   "name": "vm.unprivileged_userfaultfd",
+   "aliases": [
+    "/proc/sys/vm/unprivileged_userfaultfd",
+    "unprivileged_userfaultfd"
+   ],
+   "sub_kind": "vm",
+   "depth": "deep"
+  },
+  {
+   "name": "kernel.panic",
+   "aliases": [
+    "/proc/sys/kernel/panic"
+   ],
+   "sub_kind": "kernel",
+   "depth": "common"
+  },
+  {
+   "name": "kernel.sysrq",
+   "aliases": [
+    "/proc/sys/kernel/sysrq",
+    "sysrq"
+   ],
+   "sub_kind": "kernel",
+   "depth": "common"
+  },
+  {
+   "name": "kernel.pid_max",
+   "aliases": [
+    "/proc/sys/kernel/pid_max",
+    "pid_max"
+   ],
+   "sub_kind": "kernel",
+   "depth": "common"
+  },
+  {
+   "name": "kernel.randomize_va_space",
+   "aliases": [
+    "/proc/sys/kernel/randomize_va_space",
+    "randomize_va_space"
+   ],
+   "sub_kind": "kernel",
+   "depth": "common"
+  },
+  {
+   "name": "kernel.hostname",
+   "aliases": [
+    "/proc/sys/kernel/hostname"
+   ],
+   "sub_kind": "kernel",
+   "depth": "common"
+  },
+  {
+   "name": "kernel.core_pattern",
+   "aliases": [
+    "/proc/sys/kernel/core_pattern",
+    "core_pattern"
+   ],
+   "sub_kind": "kernel",
+   "depth": "common"
+  },
+  {
+   "name": "kernel.shmmax",
+   "aliases": [
+    "/proc/sys/kernel/shmmax",
+    "shmmax"
+   ],
+   "sub_kind": "kernel",
+   "depth": "mid"
+  },
+  {
+   "name": "kernel.dmesg_restrict",
+   "aliases": [
+    "/proc/sys/kernel/dmesg_restrict",
+    "dmesg_restrict"
+   ],
+   "sub_kind": "kernel",
+   "depth": "mid"
+  },
+  {
+   "name": "kernel.kptr_restrict",
+   "aliases": [
+    "/proc/sys/kernel/kptr_restrict",
+    "kptr_restrict"
+   ],
+   "sub_kind": "kernel",
+   "depth": "mid"
+  },
+  {
+   "name": "kernel.panic_on_oops",
+   "aliases": [
+    "/proc/sys/kernel/panic_on_oops",
+    "panic_on_oops"
+   ],
+   "sub_kind": "kernel",
+   "depth": "mid"
+  },
+  {
+   "name": "kernel.perf_event_paranoid",
+   "aliases": [
+    "/proc/sys/kernel/perf_event_paranoid",
+    "perf_event_paranoid"
+   ],
+   "sub_kind": "kernel",
+   "depth": "mid"
+  },
+  {
+   "name": "kernel.threads-max",
+   "aliases": [
+    "/proc/sys/kernel/threads-max",
+    "threads-max",
+    "kernel.threads_max"
+   ],
+   "sub_kind": "kernel",
+   "depth": "mid"
+  },
+  {
+   "name": "kernel.printk",
+   "aliases": [
+    "/proc/sys/kernel/printk"
+   ],
+   "sub_kind": "kernel",
+   "depth": "mid"
+  },
+  {
+   "name": "kernel.hung_task_panic",
+   "aliases": [
+    "/proc/sys/kernel/hung_task_panic",
+    "hung_task_panic"
+   ],
+   "sub_kind": "kernel",
+   "depth": "deep"
+  },
+  {
+   "name": "kernel.hung_task_timeout_secs",
+   "aliases": [
+    "/proc/sys/kernel/hung_task_timeout_secs",
+    "hung_task_timeout_secs"
+   ],
+   "sub_kind": "kernel",
+   "depth": "deep"
+  },
+  {
+   "name": "kernel.unprivileged_bpf_disabled",
+   "aliases": [
+    "/proc/sys/kernel/unprivileged_bpf_disabled",
+    "unprivileged_bpf_disabled"
+   ],
+   "sub_kind": "kernel",
+   "depth": "deep"
+  },
+  {
+   "name": "kernel.sched_autogroup_enabled",
+   "aliases": [
+    "/proc/sys/kernel/sched_autogroup_enabled",
+    "sched_autogroup_enabled"
+   ],
+   "sub_kind": "kernel",
+   "depth": "deep"
+  },
+  {
+   "name": "kernel.nmi_watchdog",
+   "aliases": [
+    "/proc/sys/kernel/nmi_watchdog",
+    "nmi_watchdog"
+   ],
+   "sub_kind": "kernel",
+   "depth": "deep"
+  },
+  {
+   "name": "kernel.modules_disabled",
+   "aliases": [
+    "/proc/sys/kernel/modules_disabled",
+    "modules_disabled"
+   ],
+   "sub_kind": "kernel",
+   "depth": "deep"
+  },
+  {
+   "name": "kernel.kexec_load_disabled",
+   "aliases": [
+    "/proc/sys/kernel/kexec_load_disabled",
+    "kexec_load_disabled"
+   ],
+   "sub_kind": "kernel",
+   "depth": "deep"
+  },
+  {
+   "name": "kernel.ctrl-alt-del",
+   "aliases": [
+    "/proc/sys/kernel/ctrl-alt-del",
+    "ctrl-alt-del"
+   ],
+   "sub_kind": "kernel",
+   "depth": "deep"
+  },
+  {
+   "name": "kernel.shmall",
+   "aliases": [
+    "/proc/sys/kernel/shmall",
+    "shmall"
+   ],
+   "sub_kind": "kernel",
+   "depth": "deep"
+  },
+  {
+   "name": "kernel.msgmax",
+   "aliases": [
+    "/proc/sys/kernel/msgmax",
+    "msgmax"
+   ],
+   "sub_kind": "kernel",
+   "depth": "deep"
+  },
+  {
+   "name": "kernel.numa_balancing",
+   "aliases": [
+    "/proc/sys/kernel/numa_balancing",
+    "numa_balancing"
+   ],
+   "sub_kind": "kernel",
+   "depth": "deep"
+  },
+  {
+   "name": "kernel.yama.ptrace_scope",
+   "aliases": [
+    "/proc/sys/kernel/yama/ptrace_scope",
+    "ptrace_scope"
+   ],
+   "sub_kind": "kernel.yama",
+   "depth": "mid"
+  },
+  {
+   "name": "net.ipv4.ip_forward",
+   "aliases": [
+    "/proc/sys/net/ipv4/ip_forward",
+    "ip_forward"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "common"
+  },
+  {
+   "name": "net.ipv4.tcp_syncookies",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_syncookies",
+    "tcp_syncookies"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "common"
+  },
+  {
+   "name": "net.ipv4.ip_local_port_range",
+   "aliases": [
+    "/proc/sys/net/ipv4/ip_local_port_range",
+    "ip_local_port_range"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "common"
+  },
+  {
+   "name": "net.ipv4.tcp_fastopen",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_fastopen",
+    "tcp_fastopen"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "mid"
+  },
+  {
+   "name": "net.ipv4.tcp_congestion_control",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_congestion_control",
+    "tcp_congestion_control"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "mid"
+  },
+  {
+   "name": "net.ipv4.tcp_tw_reuse",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_tw_reuse",
+    "tcp_tw_reuse"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "mid"
+  },
+  {
+   "name": "net.ipv4.tcp_keepalive_time",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_keepalive_time",
+    "tcp_keepalive_time"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "mid"
+  },
+  {
+   "name": "net.ipv4.tcp_fin_timeout",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_fin_timeout",
+    "tcp_fin_timeout"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "mid"
+  },
+  {
+   "name": "net.ipv4.tcp_max_syn_backlog",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_max_syn_backlog",
+    "tcp_max_syn_backlog"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "mid"
+  },
+  {
+   "name": "net.ipv4.icmp_echo_ignore_all",
+   "aliases": [
+    "/proc/sys/net/ipv4/icmp_echo_ignore_all",
+    "icmp_echo_ignore_all"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "mid"
+  },
+  {
+   "name": "net.ipv4.tcp_rmem",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_rmem",
+    "tcp_rmem"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "deep"
+  },
+  {
+   "name": "net.ipv4.tcp_wmem",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_wmem",
+    "tcp_wmem"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "deep"
+  },
+  {
+   "name": "net.ipv4.tcp_mtu_probing",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_mtu_probing",
+    "tcp_mtu_probing"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "deep"
+  },
+  {
+   "name": "net.ipv4.tcp_timestamps",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_timestamps",
+    "tcp_timestamps"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "deep"
+  },
+  {
+   "name": "net.ipv4.tcp_sack",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_sack",
+    "tcp_sack"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "deep"
+  },
+  {
+   "name": "net.ipv4.tcp_ecn",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_ecn",
+    "tcp_ecn"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "deep"
+  },
+  {
+   "name": "net.ipv4.tcp_slow_start_after_idle",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_slow_start_after_idle",
+    "tcp_slow_start_after_idle"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "deep"
+  },
+  {
+   "name": "net.ipv4.ip_unprivileged_port_start",
+   "aliases": [
+    "/proc/sys/net/ipv4/ip_unprivileged_port_start",
+    "ip_unprivileged_port_start"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "deep"
+  },
+  {
+   "name": "net.ipv4.ping_group_range",
+   "aliases": [
+    "/proc/sys/net/ipv4/ping_group_range",
+    "ping_group_range"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "deep"
+  },
+  {
+   "name": "net.ipv4.tcp_notsent_lowat",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_notsent_lowat",
+    "tcp_notsent_lowat"
+   ],
+   "sub_kind": "net.ipv4",
+   "depth": "deep"
+  },
+  {
+   "name": "net.core.somaxconn",
+   "aliases": [
+    "/proc/sys/net/core/somaxconn",
+    "somaxconn"
+   ],
+   "sub_kind": "net.core",
+   "depth": "common"
+  },
+  {
+   "name": "net.core.rmem_max",
+   "aliases": [
+    "/proc/sys/net/core/rmem_max",
+    "rmem_max"
+   ],
+   "sub_kind": "net.core",
+   "depth": "mid"
+  },
+  {
+   "name": "net.core.wmem_max",
+   "aliases": [
+    "/proc/sys/net/core/wmem_max",
+    "wmem_max"
+   ],
+   "sub_kind": "net.core",
+   "depth": "mid"
+  },
+  {
+   "name": "net.core.netdev_max_backlog",
+   "aliases": [
+    "/proc/sys/net/core/netdev_max_backlog",
+    "netdev_max_backlog"
+   ],
+   "sub_kind": "net.core",
+   "depth": "mid"
+  },
+  {
+   "name": "net.core.default_qdisc",
+   "aliases": [
+    "/proc/sys/net/core/default_qdisc",
+    "default_qdisc"
+   ],
+   "sub_kind": "net.core",
+   "depth": "mid"
+  },
+  {
+   "name": "net.core.rmem_default",
+   "aliases": [
+    "/proc/sys/net/core/rmem_default",
+    "rmem_default"
+   ],
+   "sub_kind": "net.core",
+   "depth": "deep"
+  },
+  {
+   "name": "net.core.wmem_default",
+   "aliases": [
+    "/proc/sys/net/core/wmem_default",
+    "wmem_default"
+   ],
+   "sub_kind": "net.core",
+   "depth": "deep"
+  },
+  {
+   "name": "net.core.bpf_jit_enable",
+   "aliases": [
+    "/proc/sys/net/core/bpf_jit_enable",
+    "bpf_jit_enable"
+   ],
+   "sub_kind": "net.core",
+   "depth": "deep"
+  },
+  {
+   "name": "net.core.busy_poll",
+   "aliases": [
+    "/proc/sys/net/core/busy_poll",
+    "busy_poll"
+   ],
+   "sub_kind": "net.core",
+   "depth": "deep"
+  },
+  {
+   "name": "net.core.optmem_max",
+   "aliases": [
+    "/proc/sys/net/core/optmem_max",
+    "optmem_max"
+   ],
+   "sub_kind": "net.core",
+   "depth": "deep"
+  },
+  {
+   "name": "net.core.netdev_budget",
+   "aliases": [
+    "/proc/sys/net/core/netdev_budget",
+    "netdev_budget"
+   ],
+   "sub_kind": "net.core",
+   "depth": "deep"
+  },
+  {
+   "name": "fs.file-max",
+   "aliases": [
+    "/proc/sys/fs/file-max",
+    "file-max",
+    "fs.file_max"
+   ],
+   "sub_kind": "fs",
+   "depth": "common"
+  },
+  {
+   "name": "fs.inotify.max_user_watches",
+   "aliases": [
+    "/proc/sys/fs/inotify/max_user_watches",
+    "max_user_watches"
+   ],
+   "sub_kind": "fs",
+   "depth": "common"
+  },
+  {
+   "name": "fs.inotify.max_user_instances",
+   "aliases": [
+    "/proc/sys/fs/inotify/max_user_instances",
+    "max_user_instances"
+   ],
+   "sub_kind": "fs",
+   "depth": "mid"
+  },
+  {
+   "name": "fs.protected_symlinks",
+   "aliases": [
+    "/proc/sys/fs/protected_symlinks",
+    "protected_symlinks"
+   ],
+   "sub_kind": "fs",
+   "depth": "mid"
+  },
+  {
+   "name": "fs.protected_hardlinks",
+   "aliases": [
+    "/proc/sys/fs/protected_hardlinks",
+    "protected_hardlinks"
+   ],
+   "sub_kind": "fs",
+   "depth": "mid"
+  },
+  {
+   "name": "fs.suid_dumpable",
+   "aliases": [
+    "/proc/sys/fs/suid_dumpable",
+    "suid_dumpable"
+   ],
+   "sub_kind": "fs",
+   "depth": "mid"
+  },
+  {
+   "name": "fs.nr_open",
+   "aliases": [
+    "/proc/sys/fs/nr_open",
+    "nr_open"
+   ],
+   "sub_kind": "fs",
+   "depth": "mid"
+  },
+  {
+   "name": "fs.file-nr",
+   "aliases": [
+    "/proc/sys/fs/file-nr",
+    "file-nr"
+   ],
+   "sub_kind": "fs",
+   "depth": "deep"
+  },
+  {
+   "name": "fs.aio-max-nr",
+   "aliases": [
+    "/proc/sys/fs/aio-max-nr",
+    "aio-max-nr"
+   ],
+   "sub_kind": "fs",
+   "depth": "deep"
+  },
+  {
+   "name": "fs.protected_fifos",
+   "aliases": [
+    "/proc/sys/fs/protected_fifos",
+    "protected_fifos"
+   ],
+   "sub_kind": "fs",
+   "depth": "deep"
+  },
+  {
+   "name": "fs.protected_regular",
+   "aliases": [
+    "/proc/sys/fs/protected_regular",
+    "protected_regular"
+   ],
+   "sub_kind": "fs",
+   "depth": "deep"
+  },
+  {
+   "name": "fs.pipe-max-size",
+   "aliases": [
+    "/proc/sys/fs/pipe-max-size",
+    "pipe-max-size"
+   ],
+   "sub_kind": "fs",
+   "depth": "deep"
+  },
+  {
+   "name": "fs.mqueue.msg_max",
+   "aliases": [
+    "/proc/sys/fs/mqueue/msg_max"
+   ],
+   "sub_kind": "fs",
+   "depth": "deep"
+  },
+  {
+   "name": "user.max_user_namespaces",
+   "aliases": [
+    "/proc/sys/user/max_user_namespaces",
+    "max_user_namespaces"
+   ],
+   "sub_kind": "user",
+   "depth": "mid"
+  },
+  {
+   "name": "user.max_net_namespaces",
+   "aliases": [
+    "/proc/sys/user/max_net_namespaces",
+    "max_net_namespaces"
+   ],
+   "sub_kind": "user",
+   "depth": "deep"
+  },
+  {
+   "name": "user.max_pid_namespaces",
+   "aliases": [
+    "/proc/sys/user/max_pid_namespaces",
+    "max_pid_namespaces"
+   ],
+   "sub_kind": "user",
+   "depth": "deep"
+  },
+  {
+   "name": "user.max_mnt_namespaces",
+   "aliases": [
+    "/proc/sys/user/max_mnt_namespaces",
+    "max_mnt_namespaces"
+   ],
+   "sub_kind": "user",
+   "depth": "deep"
+  },
+  {
+   "name": "user.max_inotify_watches",
+   "aliases": [
+    "/proc/sys/user/max_inotify_watches",
+    "max_inotify_watches"
+   ],
+   "sub_kind": "user",
+   "depth": "deep"
+  },
+  {
+   "name": "abi.vsyscall32",
+   "aliases": [
+    "/proc/sys/abi/vsyscall32",
+    "vsyscall32"
+   ],
+   "sub_kind": "abi and debug",
+   "depth": "deep"
+  },
+  {
+   "name": "debug.exception-trace",
+   "aliases": [
+    "/proc/sys/debug/exception-trace",
+    "exception-trace"
+   ],
+   "sub_kind": "abi and debug",
+   "depth": "deep"
+  },
+  {
+   "name": "debug.kprobes-optimization",
+   "aliases": [
+    "/proc/sys/debug/kprobes-optimization",
+    "kprobes-optimization"
+   ],
+   "sub_kind": "abi and debug",
+   "depth": "deep"
+  },
+  {
+   "name": "dev.cdrom.lock",
+   "aliases": [
+    "/proc/sys/dev/cdrom/lock"
+   ],
+   "sub_kind": "abi and debug",
+   "depth": "deep"
+  },
+  {
+   "name": "dev.cdrom.autoclose",
+   "aliases": [
+    "/proc/sys/dev/cdrom/autoclose"
+   ],
+   "sub_kind": "abi and debug",
+   "depth": "deep"
+  },
+  {
+   "name": "dev.hpet.max-user-freq",
+   "aliases": [
+    "/proc/sys/dev/hpet/max-user-freq"
+   ],
+   "sub_kind": "abi and debug",
+   "depth": "deep"
+  },
+  {
+   "name": "dev.tty.ldisc_autoload",
+   "aliases": [
+    "/proc/sys/dev/tty/ldisc_autoload",
+    "ldisc_autoload"
+   ],
+   "sub_kind": "abi and debug",
+   "depth": "deep"
+  },
+  {
+   "name": "dev.scsi.logging_level",
+   "aliases": [
+    "/proc/sys/dev/scsi/logging_level"
+   ],
+   "sub_kind": "abi and debug",
+   "depth": "deep"
+  }
+ ]
+}

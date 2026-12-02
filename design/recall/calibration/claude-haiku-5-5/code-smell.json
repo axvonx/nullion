@@ -1,0 +1,536 @@
+{
+ "cid": "code-smell",
+ "writer": "claude-haiku-5-5",
+ "prompt": "Name a code smell",
+ "probe_size": 55,
+ "head_how": "13 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Refused Bequest",
+  "Feature Envy",
+  "Message Chains",
+  "Spaghetti Code",
+  "Cargo Cult Programming",
+  "Lava Flow",
+  "Golden Hammer",
+  "Boat Anchor",
+  "Action at a Distance",
+  "Gold Plating",
+  "Hard Code",
+  "Reinventing the Wheel",
+  "Jaywalking"
+ ],
+ "head_missing": [
+  "Gold Plating"
+ ],
+ "share": 0.923,
+ "all_share": 0.927,
+ "probe": [
+  {
+   "name": "Long Method",
+   "aliases": [
+    "long method",
+    "LongMethod",
+    "Long Function"
+   ],
+   "sub_kind": "Bloaters",
+   "depth": "common"
+  },
+  {
+   "name": "Large Class",
+   "aliases": [
+    "God Class",
+    "large class",
+    "Blob"
+   ],
+   "sub_kind": "Bloaters",
+   "depth": "common"
+  },
+  {
+   "name": "Long Parameter List",
+   "aliases": [
+    "long parameter list",
+    "Too Many Parameters"
+   ],
+   "sub_kind": "Bloaters",
+   "depth": "common"
+  },
+  {
+   "name": "Data Clumps",
+   "aliases": [
+    "data clumps",
+    "Data Clump"
+   ],
+   "sub_kind": "Bloaters",
+   "depth": "mid"
+  },
+  {
+   "name": "Primitive Obsession",
+   "aliases": [
+    "primitive obsession",
+    "Primitive Obsessions"
+   ],
+   "sub_kind": "Bloaters",
+   "depth": "mid"
+  },
+  {
+   "name": "Switch Statements",
+   "aliases": [
+    "switch statements",
+    "Switch Statement",
+    "Switch Smell"
+   ],
+   "sub_kind": "Object-orientation abusers",
+   "depth": "common"
+  },
+  {
+   "name": "Temporary Field",
+   "aliases": [
+    "temporary field",
+    "Temporary Fields"
+   ],
+   "sub_kind": "Object-orientation abusers",
+   "depth": "mid"
+  },
+  {
+   "name": "Refused Bequest",
+   "aliases": [
+    "refused bequest",
+    "Refused Inheritance"
+   ],
+   "sub_kind": "Object-orientation abusers",
+   "depth": "deep"
+  },
+  {
+   "name": "Alternative Classes with Different Interfaces",
+   "aliases": [
+    "Alternative Classes",
+    "alternative classes with different interfaces",
+    "Alternative Classes Different Interfaces"
+   ],
+   "sub_kind": "Object-orientation abusers",
+   "depth": "deep"
+  },
+  {
+   "name": "Shotgun Surgery",
+   "aliases": [
+    "shotgun surgery",
+    "Shotgun Surgeries"
+   ],
+   "sub_kind": "Change preventers",
+   "depth": "common"
+  },
+  {
+   "name": "Divergent Change",
+   "aliases": [
+    "divergent change",
+    "Divergent Changes"
+   ],
+   "sub_kind": "Change preventers",
+   "depth": "mid"
+  },
+  {
+   "name": "Parallel Inheritance Hierarchies",
+   "aliases": [
+    "parallel inheritance hierarchies",
+    "Parallel Inheritance Hierarchy",
+    "Parallel Hierarchies"
+   ],
+   "sub_kind": "Change preventers",
+   "depth": "deep"
+  },
+  {
+   "name": "Duplicated Code",
+   "aliases": [
+    "duplicated code",
+    "Duplicate Code",
+    "Code Duplication"
+   ],
+   "sub_kind": "Dispensables",
+   "depth": "common"
+  },
+  {
+   "name": "Dead Code",
+   "aliases": [
+    "dead code",
+    "Unused Code"
+   ],
+   "sub_kind": "Dispensables",
+   "depth": "common"
+  },
+  {
+   "name": "Data Class",
+   "aliases": [
+    "data class",
+    "Data Classes"
+   ],
+   "sub_kind": "Dispensables",
+   "depth": "common"
+  },
+  {
+   "name": "Lazy Class",
+   "aliases": [
+    "lazy class",
+    "Lazy Classes"
+   ],
+   "sub_kind": "Dispensables",
+   "depth": "mid"
+  },
+  {
+   "name": "Speculative Generality",
+   "aliases": [
+    "speculative generality",
+    "Speculative Generalty"
+   ],
+   "sub_kind": "Dispensables",
+   "depth": "mid"
+  },
+  {
+   "name": "Comments as Deodorant",
+   "aliases": [
+    "comments as deodorant",
+    "Comments as a Deodorant"
+   ],
+   "sub_kind": "Dispensables",
+   "depth": "mid"
+  },
+  {
+   "name": "Feature Envy",
+   "aliases": [
+    "feature envy",
+    "Envy"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "common"
+  },
+  {
+   "name": "Message Chains",
+   "aliases": [
+    "message chains",
+    "Message Chain",
+    "Train Wreck"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "common"
+  },
+  {
+   "name": "Inappropriate Intimacy",
+   "aliases": [
+    "inappropriate intimacy",
+    "Intimate Classes"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "mid"
+  },
+  {
+   "name": "Middle Man",
+   "aliases": [
+    "middle man",
+    "Middleman"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "mid"
+  },
+  {
+   "name": "Incomplete Library Class",
+   "aliases": [
+    "incomplete library class",
+    "Incomplete Library Classes"
+   ],
+   "sub_kind": "Couplers",
+   "depth": "mid"
+  },
+  {
+   "name": "Spaghetti Code",
+   "aliases": [
+    "spaghetti code",
+    "Spaghetti"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "common"
+  },
+  {
+   "name": "Magic Number",
+   "aliases": [
+    "magic number",
+    "Magic Numbers"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "common"
+  },
+  {
+   "name": "Copy-Paste Programming",
+   "aliases": [
+    "copy-paste programming",
+    "Copy and Paste Programming",
+    "Cut-and-Paste Programming",
+    "Copy Paste Programming"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "common"
+  },
+  {
+   "name": "Cargo Cult Programming",
+   "aliases": [
+    "cargo cult programming",
+    "Cargo Cult Code",
+    "Cargo Cult"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "common"
+  },
+  {
+   "name": "Lava Flow",
+   "aliases": [
+    "lava flow",
+    "Dead Code Flow"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "mid"
+  },
+  {
+   "name": "Golden Hammer",
+   "aliases": [
+    "golden hammer",
+    "Law of the Instrument"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "mid"
+  },
+  {
+   "name": "Boat Anchor",
+   "aliases": [
+    "boat anchor",
+    "Boat Anchors"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Action at a Distance",
+   "aliases": [
+    "action at a distance",
+    "Action-at-a-distance"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Yo-yo Problem",
+   "aliases": [
+    "yo-yo problem",
+    "Yoyo Problem",
+    "Yo-Yo Problem"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Gold Plating",
+   "aliases": [
+    "gold plating",
+    "Gilding the Lily"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Object Orgy",
+   "aliases": [
+    "object orgy",
+    "Object Orgies"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Coding by Exception",
+   "aliases": [
+    "coding by exception",
+    "Code by Exception"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Hard Code",
+   "aliases": [
+    "hard code",
+    "Hardcoding",
+    "Hard-Coding"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Input Kludge",
+   "aliases": [
+    "input kludge",
+    "Input Kludges"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Error Hiding",
+   "aliases": [
+    "error hiding",
+    "Error Hiding Anti-pattern"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Reinventing the Wheel",
+   "aliases": [
+    "reinventing the wheel",
+    "Reinvent the Wheel"
+   ],
+   "sub_kind": "Folk and anti-pattern smells",
+   "depth": "deep"
+  },
+  {
+   "name": "Assertion Roulette",
+   "aliases": [
+    "assertion roulette",
+    "Assertion-roulette"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "mid"
+  },
+  {
+   "name": "Mystery Guest",
+   "aliases": [
+    "mystery guest",
+    "Mystery Guests"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "mid"
+  },
+  {
+   "name": "Eager Test",
+   "aliases": [
+    "eager test",
+    "Eager Tests"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "mid"
+  },
+  {
+   "name": "Lazy Test",
+   "aliases": [
+    "lazy test",
+    "Lazy Tests"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "mid"
+  },
+  {
+   "name": "General Fixture",
+   "aliases": [
+    "general fixture",
+    "General Fixtures"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "mid"
+  },
+  {
+   "name": "Conditional Test Logic",
+   "aliases": [
+    "conditional test logic",
+    "Conditional Test"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "deep"
+  },
+  {
+   "name": "Fragile Test",
+   "aliases": [
+    "fragile test",
+    "Fragile Tests"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "deep"
+  },
+  {
+   "name": "Obscure Test",
+   "aliases": [
+    "obscure test",
+    "Obscure Tests"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "deep"
+  },
+  {
+   "name": "Erratic Test",
+   "aliases": [
+    "erratic test",
+    "Erratic Tests"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "deep"
+  },
+  {
+   "name": "Sensitive Equality",
+   "aliases": [
+    "sensitive equality",
+    "Sensitive Equalities"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "deep"
+  },
+  {
+   "name": "Test Code Duplication",
+   "aliases": [
+    "test code duplication",
+    "Test Duplication"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "deep"
+  },
+  {
+   "name": "Spaghetti Query",
+   "aliases": [
+    "spaghetti query",
+    "Spaghetti Queries"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "mid"
+  },
+  {
+   "name": "Naive Trees",
+   "aliases": [
+    "naive trees",
+    "Naive Tree"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "deep"
+  },
+  {
+   "name": "Implicit Columns",
+   "aliases": [
+    "implicit columns",
+    "Implicit Column"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "deep"
+  },
+  {
+   "name": "Jaywalking",
+   "aliases": [
+    "jaywalking",
+    "Jaywalk"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "deep"
+  },
+  {
+   "name": "Ambiguous Groups",
+   "aliases": [
+    "ambiguous groups",
+    "Ambiguous Group"
+   ],
+   "sub_kind": "Domain smells (test, database)",
+   "depth": "deep"
+  }
+ ]
+}

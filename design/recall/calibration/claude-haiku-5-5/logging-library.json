@@ -1,0 +1,565 @@
+{
+ "cid": "logging-library",
+ "writer": "claude-haiku-5-5",
+ "prompt": "Name a logging library",
+ "probe_size": 60,
+ "head_how": "11 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "log4j",
+  "Logbook",
+  "Eliot",
+  "fern",
+  "log4js",
+  "log4c",
+  "log4net",
+  "Lager",
+  "Timbre",
+  "CocoaLumberjack",
+  "Timber"
+ ],
+ "head_missing": [
+  "Timbre",
+  "CocoaLumberjack",
+  "Timber"
+ ],
+ "share": 0.727,
+ "all_share": 0.767,
+ "probe": [
+  {
+   "name": "log4j",
+   "aliases": [
+    "Log4j 2",
+    "log4j2",
+    "Apache log4j"
+   ],
+   "sub_kind": "Java and JVM",
+   "depth": "common"
+  },
+  {
+   "name": "Logback",
+   "aliases": [
+    "logback",
+    "Logback classic"
+   ],
+   "sub_kind": "Java and JVM",
+   "depth": "common"
+  },
+  {
+   "name": "java.util.logging",
+   "aliases": [
+    "JUL",
+    "JDK logging",
+    "java logging"
+   ],
+   "sub_kind": "Java and JVM",
+   "depth": "common"
+  },
+  {
+   "name": "tinylog",
+   "aliases": [
+    "tinylog 2"
+   ],
+   "sub_kind": "Java and JVM",
+   "depth": "mid"
+  },
+  {
+   "name": "kotlin-logging",
+   "aliases": [
+    "kotlin logging",
+    "KotlinLogging"
+   ],
+   "sub_kind": "Java and JVM",
+   "depth": "mid"
+  },
+  {
+   "name": "SLF4J",
+   "aliases": [
+    "Simple Logging Facade for Java",
+    "slf4j",
+    "SLF4J API"
+   ],
+   "sub_kind": "Facades and bridges",
+   "depth": "common"
+  },
+  {
+   "name": "commons-logging",
+   "aliases": [
+    "Apache Commons Logging",
+    "JCL",
+    "commons logging"
+   ],
+   "sub_kind": "Facades and bridges",
+   "depth": "mid"
+  },
+  {
+   "name": "log crate",
+   "aliases": [
+    "Rust log",
+    "log (Rust)",
+    "log facade"
+   ],
+   "sub_kind": "Facades and bridges",
+   "depth": "mid"
+  },
+  {
+   "name": "logging module",
+   "aliases": [
+    "Python logging",
+    "stdlib logging",
+    "logging (Python)"
+   ],
+   "sub_kind": "Python",
+   "depth": "common"
+  },
+  {
+   "name": "loguru",
+   "aliases": [
+    "Loguru"
+   ],
+   "sub_kind": "Python",
+   "depth": "common"
+  },
+  {
+   "name": "structlog",
+   "aliases": [
+    "struct log"
+   ],
+   "sub_kind": "Python",
+   "depth": "mid"
+  },
+  {
+   "name": "Logbook",
+   "aliases": [
+    "logbook"
+   ],
+   "sub_kind": "Python",
+   "depth": "mid"
+  },
+  {
+   "name": "Eliot",
+   "aliases": [
+    "eliot logging"
+   ],
+   "sub_kind": "Python",
+   "depth": "deep"
+  },
+  {
+   "name": "logrus",
+   "aliases": [
+    "Logrus",
+    "sirupsen/logrus"
+   ],
+   "sub_kind": "Go",
+   "depth": "common"
+  },
+  {
+   "name": "zap",
+   "aliases": [
+    "Zap",
+    "uber zap",
+    "zap logger"
+   ],
+   "sub_kind": "Go",
+   "depth": "common"
+  },
+  {
+   "name": "zerolog",
+   "aliases": [
+    "zero log",
+    "rs/zerolog"
+   ],
+   "sub_kind": "Go",
+   "depth": "mid"
+  },
+  {
+   "name": "slog",
+   "aliases": [
+    "log/slog",
+    "Go slog"
+   ],
+   "sub_kind": "Go",
+   "depth": "mid"
+  },
+  {
+   "name": "klog",
+   "aliases": [
+    "Kubernetes klog",
+    "k8s klog"
+   ],
+   "sub_kind": "Go",
+   "depth": "mid"
+  },
+  {
+   "name": "go-logr",
+   "aliases": [
+    "logr",
+    "go logr"
+   ],
+   "sub_kind": "Go",
+   "depth": "mid"
+  },
+  {
+   "name": "env_logger",
+   "aliases": [
+    "env logger",
+    "envlogger"
+   ],
+   "sub_kind": "Rust",
+   "depth": "mid"
+  },
+  {
+   "name": "fern",
+   "aliases": [
+    "Fern"
+   ],
+   "sub_kind": "Rust",
+   "depth": "deep"
+  },
+  {
+   "name": "tracing",
+   "aliases": [
+    "tokio tracing",
+    "tracing crate"
+   ],
+   "sub_kind": "Rust",
+   "depth": "mid"
+  },
+  {
+   "name": "winston",
+   "aliases": [
+    "Winston",
+    "winston logger"
+   ],
+   "sub_kind": "JavaScript and TypeScript",
+   "depth": "common"
+  },
+  {
+   "name": "pino",
+   "aliases": [
+    "Pino",
+    "pino logger"
+   ],
+   "sub_kind": "JavaScript and TypeScript",
+   "depth": "common"
+  },
+  {
+   "name": "Bunyan",
+   "aliases": [
+    "node-bunyan",
+    "bunyan logger"
+   ],
+   "sub_kind": "JavaScript and TypeScript",
+   "depth": "common"
+  },
+  {
+   "name": "log4js",
+   "aliases": [
+    "log4js-node",
+    "Log4js"
+   ],
+   "sub_kind": "JavaScript and TypeScript",
+   "depth": "mid"
+  },
+  {
+   "name": "consola",
+   "aliases": [
+    "unjs consola"
+   ],
+   "sub_kind": "JavaScript and TypeScript",
+   "depth": "mid"
+  },
+  {
+   "name": "spdlog",
+   "aliases": [
+    "SPDLOG",
+    "spd log"
+   ],
+   "sub_kind": "C and C++",
+   "depth": "common"
+  },
+  {
+   "name": "glog",
+   "aliases": [
+    "Google glog",
+    "google-glog"
+   ],
+   "sub_kind": "C and C++",
+   "depth": "mid"
+  },
+  {
+   "name": "easylogging++",
+   "aliases": [
+    "easylogging",
+    "Easylogging"
+   ],
+   "sub_kind": "C and C++",
+   "depth": "mid"
+  },
+  {
+   "name": "Boost.Log",
+   "aliases": [
+    "Boost Log",
+    "boost log"
+   ],
+   "sub_kind": "C and C++",
+   "depth": "mid"
+  },
+  {
+   "name": "log4cpp",
+   "aliases": [
+    "Log4cpp"
+   ],
+   "sub_kind": "C and C++",
+   "depth": "mid"
+  },
+  {
+   "name": "log4cplus",
+   "aliases": [
+    "Log4cplus"
+   ],
+   "sub_kind": "C and C++",
+   "depth": "deep"
+  },
+  {
+   "name": "log4cxx",
+   "aliases": [
+    "Log4cxx",
+    "Apache log4cxx"
+   ],
+   "sub_kind": "C and C++",
+   "depth": "deep"
+  },
+  {
+   "name": "zlog",
+   "aliases": [
+    "HardySimpson zlog"
+   ],
+   "sub_kind": "C and C++",
+   "depth": "deep"
+  },
+  {
+   "name": "log4c",
+   "aliases": [
+    "Log4c"
+   ],
+   "sub_kind": "C and C++",
+   "depth": "deep"
+  },
+  {
+   "name": "plog",
+   "aliases": [
+    "PLOG",
+    "plog logger"
+   ],
+   "sub_kind": "C and C++",
+   "depth": "deep"
+  },
+  {
+   "name": "Serilog",
+   "aliases": [
+    "serilog",
+    "Serilog.NET"
+   ],
+   "sub_kind": ".NET",
+   "depth": "common"
+  },
+  {
+   "name": "NLog",
+   "aliases": [
+    "nlog",
+    "NLog.NET"
+   ],
+   "sub_kind": ".NET",
+   "depth": "common"
+  },
+  {
+   "name": "log4net",
+   "aliases": [
+    "Log4Net",
+    "log4net.NET"
+   ],
+   "sub_kind": ".NET",
+   "depth": "mid"
+  },
+  {
+   "name": "Microsoft.Extensions.Logging",
+   "aliases": [
+    "MS Extensions Logging",
+    "ILogger extensions"
+   ],
+   "sub_kind": ".NET",
+   "depth": "mid"
+  },
+  {
+   "name": "Monolog",
+   "aliases": [
+    "monolog",
+    "Monolog PHP"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "common"
+  },
+  {
+   "name": "Log4r",
+   "aliases": [
+    "log4r",
+    "Log4R"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Semantic Logger",
+   "aliases": [
+    "semantic_logger",
+    "SemanticLogger"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Log::Log4perl",
+   "aliases": [
+    "Log4perl",
+    "log4perl"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Lager",
+   "aliases": [
+    "basho lager",
+    "erlang lager"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "hslogger",
+   "aliases": [
+    "HsLogger",
+    "Haskell hslogger"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Timbre",
+   "aliases": [
+    "timbre logging",
+    "Clojure Timbre"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "tools.logging",
+   "aliases": [
+    "clojure.tools.logging",
+    "clojure tools logging"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Nim logging",
+   "aliases": [
+    "std/logging",
+    "Nim std logging"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "OCaml Logs",
+   "aliases": [
+    "logs (OCaml)",
+    "Daniel Bunzli Logs"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Katip",
+   "aliases": [
+    "katip",
+    "Haskell Katip"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Log4s",
+   "aliases": [
+    "log4s",
+    "Scala Log4s"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "scala-logging",
+   "aliases": [
+    "scala logging",
+    "Scala Logging"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "SwiftyBeaver",
+   "aliases": [
+    "swiftybeaver",
+    "Swifty Beaver"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "CocoaLumberjack",
+   "aliases": [
+    "Lumberjack",
+    "cocoa lumberjack"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Timber",
+   "aliases": [
+    "Timber Android",
+    "JakeWharton Timber"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "logging gem",
+   "aliases": [
+    "Ruby logging",
+    "TwP logging"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "PSR-3",
+   "aliases": [
+    "PSR Log",
+    "PSR-3 logger interface"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Elixir Logger",
+   "aliases": [
+    "Elixir logger",
+    "Logger (Elixir)"
+   ],
+   "sub_kind": "Other languages",
+   "depth": "deep"
+  }
+ ]
+}

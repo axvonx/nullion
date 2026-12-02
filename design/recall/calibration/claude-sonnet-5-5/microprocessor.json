@@ -1,0 +1,769 @@
+{
+ "cid": "microprocessor",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a microprocessor",
+ "probe_size": 72,
+ "head_how": "38 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "6502",
+  "Z80",
+  "8080",
+  "4004",
+  "6800",
+  "8008",
+  "8085",
+  "6809",
+  "Ricoh 2A03",
+  "COSMAC 1802",
+  "8086",
+  "80386",
+  "80486",
+  "68000",
+  "80286",
+  "8088",
+  "68020",
+  "TMS9900",
+  "iAPX 432",
+  "Itanium",
+  "PowerPC 601",
+  "Clipper",
+  "Zen",
+  "Skylake",
+  "Cortex-A53",
+  "Haswell",
+  "Sandy Bridge",
+  "Cortex-A72",
+  "Bulldozer",
+  "Golden Cove",
+  "Firestorm",
+  "Rocket",
+  "Xtensa",
+  "Ibex",
+  "Transputer",
+  "i860",
+  "Elbrus",
+  "i960"
+ ],
+ "head_missing": [
+  "Ricoh 2A03",
+  "iAPX 432",
+  "Sandy Bridge",
+  "Cortex-A72",
+  "Bulldozer",
+  "Golden Cove",
+  "Firestorm"
+ ],
+ "share": 0.816,
+ "all_share": 0.792,
+ "probe": [
+  {
+   "name": "6502",
+   "aliases": [
+    "MOS 6502",
+    "MOS Technology 6502",
+    "mos6502"
+   ],
+   "sub_kind": "Historical 8-bit microprocessors",
+   "depth": "common"
+  },
+  {
+   "name": "Z80",
+   "aliases": [
+    "Zilog Z80",
+    "Z-80",
+    "zilog z80"
+   ],
+   "sub_kind": "Historical 8-bit microprocessors",
+   "depth": "common"
+  },
+  {
+   "name": "8080",
+   "aliases": [
+    "Intel 8080",
+    "i8080"
+   ],
+   "sub_kind": "Historical 8-bit microprocessors",
+   "depth": "common"
+  },
+  {
+   "name": "4004",
+   "aliases": [
+    "Intel 4004",
+    "i4004"
+   ],
+   "sub_kind": "Historical 8-bit microprocessors",
+   "depth": "common"
+  },
+  {
+   "name": "6800",
+   "aliases": [
+    "Motorola 6800",
+    "MC6800",
+    "m6800"
+   ],
+   "sub_kind": "Historical 8-bit microprocessors",
+   "depth": "common"
+  },
+  {
+   "name": "8008",
+   "aliases": [
+    "Intel 8008",
+    "i8008"
+   ],
+   "sub_kind": "Historical 8-bit microprocessors",
+   "depth": "mid"
+  },
+  {
+   "name": "8085",
+   "aliases": [
+    "Intel 8085",
+    "i8085"
+   ],
+   "sub_kind": "Historical 8-bit microprocessors",
+   "depth": "mid"
+  },
+  {
+   "name": "6809",
+   "aliases": [
+    "Motorola 6809",
+    "MC6809",
+    "m6809"
+   ],
+   "sub_kind": "Historical 8-bit microprocessors",
+   "depth": "mid"
+  },
+  {
+   "name": "Ricoh 2A03",
+   "aliases": [
+    "2A03",
+    "RP2A03",
+    "Ricoh RP2A03"
+   ],
+   "sub_kind": "Historical 8-bit microprocessors",
+   "depth": "mid"
+  },
+  {
+   "name": "SC/MP",
+   "aliases": [
+    "National SC/MP",
+    "INS8060",
+    "Simple Cost-effective Micro Processor"
+   ],
+   "sub_kind": "Historical 8-bit microprocessors",
+   "depth": "deep"
+  },
+  {
+   "name": "COSMAC 1802",
+   "aliases": [
+    "RCA 1802",
+    "CDP1802",
+    "RCA COSMAC",
+    "1802"
+   ],
+   "sub_kind": "Historical 8-bit microprocessors",
+   "depth": "deep"
+  },
+  {
+   "name": "Signetics 2650",
+   "aliases": [
+    "2650",
+    "S2650"
+   ],
+   "sub_kind": "Historical 8-bit microprocessors",
+   "depth": "deep"
+  },
+  {
+   "name": "8086",
+   "aliases": [
+    "Intel 8086",
+    "i8086",
+    "iAPX 86"
+   ],
+   "sub_kind": "16- and 32-bit microprocessors",
+   "depth": "common"
+  },
+  {
+   "name": "80386",
+   "aliases": [
+    "Intel 80386",
+    "i386",
+    "386",
+    "Intel 386"
+   ],
+   "sub_kind": "16- and 32-bit microprocessors",
+   "depth": "common"
+  },
+  {
+   "name": "80486",
+   "aliases": [
+    "Intel 80486",
+    "i486",
+    "486",
+    "Intel 486"
+   ],
+   "sub_kind": "16- and 32-bit microprocessors",
+   "depth": "common"
+  },
+  {
+   "name": "68000",
+   "aliases": [
+    "Motorola 68000",
+    "MC68000",
+    "m68k",
+    "68k"
+   ],
+   "sub_kind": "16- and 32-bit microprocessors",
+   "depth": "common"
+  },
+  {
+   "name": "NS32032",
+   "aliases": [
+    "National NS32032",
+    "NS32000",
+    "National Semiconductor 32032"
+   ],
+   "sub_kind": "16- and 32-bit microprocessors",
+   "depth": "common"
+  },
+  {
+   "name": "80286",
+   "aliases": [
+    "Intel 80286",
+    "i286",
+    "286",
+    "Intel 286"
+   ],
+   "sub_kind": "16- and 32-bit microprocessors",
+   "depth": "mid"
+  },
+  {
+   "name": "8088",
+   "aliases": [
+    "Intel 8088",
+    "i8088"
+   ],
+   "sub_kind": "16- and 32-bit microprocessors",
+   "depth": "mid"
+  },
+  {
+   "name": "68020",
+   "aliases": [
+    "Motorola 68020",
+    "MC68020"
+   ],
+   "sub_kind": "16- and 32-bit microprocessors",
+   "depth": "mid"
+  },
+  {
+   "name": "Z8000",
+   "aliases": [
+    "Zilog Z8000",
+    "Z8001",
+    "Z8002"
+   ],
+   "sub_kind": "16- and 32-bit microprocessors",
+   "depth": "mid"
+  },
+  {
+   "name": "TMS9900",
+   "aliases": [
+    "TI TMS9900",
+    "Texas Instruments TMS9900",
+    "9900"
+   ],
+   "sub_kind": "16- and 32-bit microprocessors",
+   "depth": "deep"
+  },
+  {
+   "name": "CP1600",
+   "aliases": [
+    "General Instrument CP1600",
+    "GI CP1600",
+    "CP-1600"
+   ],
+   "sub_kind": "16- and 32-bit microprocessors",
+   "depth": "deep"
+  },
+  {
+   "name": "iAPX 432",
+   "aliases": [
+    "Intel 432",
+    "Intel iAPX 432",
+    "iAPX432"
+   ],
+   "sub_kind": "16- and 32-bit microprocessors",
+   "depth": "deep"
+  },
+  {
+   "name": "Alpha 21064",
+   "aliases": [
+    "DEC Alpha 21064",
+    "EV4",
+    "DECchip 21064",
+    "Alpha EV4"
+   ],
+   "sub_kind": "Commercial RISC and 64-bit chips",
+   "depth": "common"
+  },
+  {
+   "name": "Itanium",
+   "aliases": [
+    "Intel Itanium",
+    "IA-64 Itanium",
+    "Merced"
+   ],
+   "sub_kind": "Commercial RISC and 64-bit chips",
+   "depth": "common"
+  },
+  {
+   "name": "MIPS R4000",
+   "aliases": [
+    "R4000",
+    "MIPS R4000 Series"
+   ],
+   "sub_kind": "Commercial RISC and 64-bit chips",
+   "depth": "mid"
+  },
+  {
+   "name": "PowerPC 601",
+   "aliases": [
+    "PPC 601",
+    "MPC601",
+    "IBM PowerPC 601"
+   ],
+   "sub_kind": "Commercial RISC and 64-bit chips",
+   "depth": "mid"
+  },
+  {
+   "name": "PA-RISC 7100",
+   "aliases": [
+    "HP PA-7100",
+    "PA-7100",
+    "HP 7100"
+   ],
+   "sub_kind": "Commercial RISC and 64-bit chips",
+   "depth": "mid"
+  },
+  {
+   "name": "UltraSPARC",
+   "aliases": [
+    "Sun UltraSPARC",
+    "UltraSPARC I",
+    "Ultra SPARC"
+   ],
+   "sub_kind": "Commercial RISC and 64-bit chips",
+   "depth": "mid"
+  },
+  {
+   "name": "Clipper",
+   "aliases": [
+    "Fairchild Clipper",
+    "Intergraph Clipper",
+    "C100"
+   ],
+   "sub_kind": "Commercial RISC and 64-bit chips",
+   "depth": "mid"
+  },
+  {
+   "name": "Alpha 21164",
+   "aliases": [
+    "DEC Alpha 21164",
+    "EV5",
+    "Alpha EV5"
+   ],
+   "sub_kind": "Commercial RISC and 64-bit chips",
+   "depth": "deep"
+  },
+  {
+   "name": "SuperSPARC",
+   "aliases": [
+    "Viking",
+    "TI SuperSPARC",
+    "Sun SuperSPARC"
+   ],
+   "sub_kind": "Commercial RISC and 64-bit chips",
+   "depth": "deep"
+  },
+  {
+   "name": "StrongARM",
+   "aliases": [
+    "DEC StrongARM",
+    "SA-110",
+    "Intel StrongARM"
+   ],
+   "sub_kind": "Commercial RISC and 64-bit chips",
+   "depth": "deep"
+  },
+  {
+   "name": "Intersil 6100",
+   "aliases": [
+    "IM6100",
+    "Intersil IM6100",
+    "Harris HM-6100",
+    "HM6100"
+   ],
+   "sub_kind": "Single-chip versions of older machines",
+   "depth": "deep"
+  },
+  {
+   "name": "DEC T-11",
+   "aliases": [
+    "T-11",
+    "DC310",
+    "T11"
+   ],
+   "sub_kind": "Single-chip versions of older machines",
+   "depth": "deep"
+  },
+  {
+   "name": "DEC J-11",
+   "aliases": [
+    "J-11",
+    "DC319",
+    "Jaws"
+   ],
+   "sub_kind": "Single-chip versions of older machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Data General mN601",
+   "aliases": [
+    "mN601",
+    "microNOVA",
+    "micro Nova mN601"
+   ],
+   "sub_kind": "Single-chip versions of older machines",
+   "depth": "deep"
+  },
+  {
+   "name": "MicroVAX 78032",
+   "aliases": [
+    "78032",
+    "DC333",
+    "MicroVAX chip"
+   ],
+   "sub_kind": "Single-chip versions of older machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Fairchild 9440",
+   "aliases": [
+    "9440",
+    "F9440",
+    "Fairchild Nova 9440"
+   ],
+   "sub_kind": "Single-chip versions of older machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Zen",
+   "aliases": [
+    "AMD Zen",
+    "Zen 2",
+    "Zen 3",
+    "Zen 4"
+   ],
+   "sub_kind": "Modern named designs and microarchitectures",
+   "depth": "common"
+  },
+  {
+   "name": "Skylake",
+   "aliases": [
+    "Intel Skylake",
+    "Skylake-X",
+    "Skylake microarchitecture"
+   ],
+   "sub_kind": "Modern named designs and microarchitectures",
+   "depth": "common"
+  },
+  {
+   "name": "Cortex-A53",
+   "aliases": [
+    "ARM Cortex-A53",
+    "A53",
+    "Cortex A53"
+   ],
+   "sub_kind": "Modern named designs and microarchitectures",
+   "depth": "common"
+  },
+  {
+   "name": "Haswell",
+   "aliases": [
+    "Intel Haswell",
+    "Haswell microarchitecture"
+   ],
+   "sub_kind": "Modern named designs and microarchitectures",
+   "depth": "mid"
+  },
+  {
+   "name": "Sandy Bridge",
+   "aliases": [
+    "Intel Sandy Bridge",
+    "SandyBridge"
+   ],
+   "sub_kind": "Modern named designs and microarchitectures",
+   "depth": "mid"
+  },
+  {
+   "name": "Cortex-A72",
+   "aliases": [
+    "ARM Cortex-A72",
+    "A72",
+    "Cortex A72"
+   ],
+   "sub_kind": "Modern named designs and microarchitectures",
+   "depth": "mid"
+  },
+  {
+   "name": "Bulldozer",
+   "aliases": [
+    "AMD Bulldozer",
+    "Bulldozer microarchitecture"
+   ],
+   "sub_kind": "Modern named designs and microarchitectures",
+   "depth": "mid"
+  },
+  {
+   "name": "Golden Cove",
+   "aliases": [
+    "Intel Golden Cove",
+    "Alder Lake P-core"
+   ],
+   "sub_kind": "Modern named designs and microarchitectures",
+   "depth": "deep"
+  },
+  {
+   "name": "Bonnell",
+   "aliases": [
+    "Intel Bonnell",
+    "Atom Bonnell"
+   ],
+   "sub_kind": "Modern named designs and microarchitectures",
+   "depth": "deep"
+  },
+  {
+   "name": "Firestorm",
+   "aliases": [
+    "Apple Firestorm",
+    "M1 Firestorm"
+   ],
+   "sub_kind": "Modern named designs and microarchitectures",
+   "depth": "deep"
+  },
+  {
+   "name": "RISC-I",
+   "aliases": [
+    "Berkeley RISC-I",
+    "RISC I",
+    "RISC 1",
+    "Berkeley RISC"
+   ],
+   "sub_kind": "Research and academic designs",
+   "depth": "deep"
+  },
+  {
+   "name": "RISC-II",
+   "aliases": [
+    "Berkeley RISC-II",
+    "RISC II",
+    "RISC 2"
+   ],
+   "sub_kind": "Research and academic designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Stanford MIPS",
+   "aliases": [
+    "MIPS Stanford",
+    "Stanford MIPS processor"
+   ],
+   "sub_kind": "Research and academic designs",
+   "depth": "deep"
+  },
+  {
+   "name": "MIPS-X",
+   "aliases": [
+    "MIPS X",
+    "Stanford MIPS-X"
+   ],
+   "sub_kind": "Research and academic designs",
+   "depth": "deep"
+  },
+  {
+   "name": "SPUR",
+   "aliases": [
+    "Berkeley SPUR",
+    "Symbolic Processing Using RISCs"
+   ],
+   "sub_kind": "Research and academic designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Rocket",
+   "aliases": [
+    "Rocket Chip",
+    "Rocket core",
+    "RocketChip"
+   ],
+   "sub_kind": "Open-source and soft cores",
+   "depth": "mid"
+  },
+  {
+   "name": "LEON",
+   "aliases": [
+    "LEON3",
+    "LEON4",
+    "Gaisler LEON"
+   ],
+   "sub_kind": "Open-source and soft cores",
+   "depth": "mid"
+  },
+  {
+   "name": "MicroBlaze",
+   "aliases": [
+    "Xilinx MicroBlaze",
+    "Micro Blaze"
+   ],
+   "sub_kind": "Open-source and soft cores",
+   "depth": "mid"
+  },
+  {
+   "name": "Xtensa",
+   "aliases": [
+    "Tensilica Xtensa",
+    "Cadence Xtensa"
+   ],
+   "sub_kind": "Open-source and soft cores",
+   "depth": "mid"
+  },
+  {
+   "name": "Nios II",
+   "aliases": [
+    "Altera Nios II",
+    "Nios 2",
+    "NiosII"
+   ],
+   "sub_kind": "Open-source and soft cores",
+   "depth": "mid"
+  },
+  {
+   "name": "BOOM",
+   "aliases": [
+    "Berkeley Out-of-Order Machine",
+    "SonicBOOM",
+    "Berkeley BOOM"
+   ],
+   "sub_kind": "Open-source and soft cores",
+   "depth": "deep"
+  },
+  {
+   "name": "Ibex",
+   "aliases": [
+    "lowRISC Ibex",
+    "Zero-riscy",
+    "Ibex core"
+   ],
+   "sub_kind": "Open-source and soft cores",
+   "depth": "deep"
+  },
+  {
+   "name": "PicoRV32",
+   "aliases": [
+    "Pico RV32",
+    "PicoRV"
+   ],
+   "sub_kind": "Open-source and soft cores",
+   "depth": "deep"
+  },
+  {
+   "name": "VexRiscv",
+   "aliases": [
+    "Vex Riscv",
+    "VexRiscV core"
+   ],
+   "sub_kind": "Open-source and soft cores",
+   "depth": "deep"
+  },
+  {
+   "name": "CVA6",
+   "aliases": [
+    "Ariane",
+    "OpenHW CVA6",
+    "PULP Ariane"
+   ],
+   "sub_kind": "Open-source and soft cores",
+   "depth": "deep"
+  },
+  {
+   "name": "Transputer",
+   "aliases": [
+    "Inmos Transputer",
+    "INMOS Transputer",
+    "T800",
+    "T414"
+   ],
+   "sub_kind": "Named processor families and brands used as chip names",
+   "depth": "common"
+  },
+  {
+   "name": "i860",
+   "aliases": [
+    "Intel i860",
+    "Intel 860",
+    "80860"
+   ],
+   "sub_kind": "Named processor families and brands used as chip names",
+   "depth": "mid"
+  },
+  {
+   "name": "Elbrus",
+   "aliases": [
+    "Elbrus-8S",
+    "Elbrus 2000",
+    "MCST Elbrus"
+   ],
+   "sub_kind": "Named processor families and brands used as chip names",
+   "depth": "mid"
+  },
+  {
+   "name": "i960",
+   "aliases": [
+    "Intel i960",
+    "Intel 960",
+    "80960"
+   ],
+   "sub_kind": "Named processor families and brands used as chip names",
+   "depth": "deep"
+  },
+  {
+   "name": "Fairchild F8",
+   "aliases": [
+    "F8",
+    "Fairchild F8 3850",
+    "3850"
+   ],
+   "sub_kind": "Named processor families and brands used as chip names",
+   "depth": "deep"
+  },
+  {
+   "name": "National IMP-16",
+   "aliases": [
+    "IMP-16",
+    "IMP16",
+    "National IMP 16"
+   ],
+   "sub_kind": "Named processor families and brands used as chip names",
+   "depth": "deep"
+  },
+  {
+   "name": "Rockwell PPS-4",
+   "aliases": [
+    "PPS-4",
+    "PPS4",
+    "Rockwell PPS 4"
+   ],
+   "sub_kind": "Named processor families and brands used as chip names",
+   "depth": "deep"
+  }
+ ]
+}

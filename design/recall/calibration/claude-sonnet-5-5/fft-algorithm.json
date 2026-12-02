@@ -1,0 +1,584 @@
+{
+ "cid": "fft-algorithm",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an FFT algorithm",
+ "probe_size": 57,
+ "head_how": "6 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Cooley-Tukey",
+  "Stockham autosort FFT",
+  "Yavne's algorithm",
+  "Goertzel algorithm",
+  "Schönhage-Strassen",
+  "Sparse FFT",
+  "Chirp Z-transform",
+  "FFTW"
+ ],
+ "head_missing": [
+  "Schönhage-Strassen",
+  "Sparse FFT"
+ ],
+ "share": 0.75,
+ "all_share": 0.702,
+ "probe": [
+  {
+   "name": "Cooley-Tukey",
+   "aliases": [
+    "Cooley Tukey FFT",
+    "Cooley-Tukey FFT algorithm",
+    "Cooley–Tukey",
+    "CT FFT"
+   ],
+   "sub_kind": "Cooley-Tukey",
+   "depth": "common"
+  },
+  {
+   "name": "Decimation in time",
+   "aliases": [
+    "DIT",
+    "radix-2 DIT",
+    "decimation-in-time FFT"
+   ],
+   "sub_kind": "Cooley-Tukey",
+   "depth": "common"
+  },
+  {
+   "name": "Decimation in frequency",
+   "aliases": [
+    "DIF",
+    "radix-2 DIF",
+    "decimation-in-frequency FFT",
+    "Cooley-Tukey decimation-in-frequency"
+   ],
+   "sub_kind": "Cooley-Tukey",
+   "depth": "common"
+  },
+  {
+   "name": "Mixed-radix FFT",
+   "aliases": [
+    "mixed radix",
+    "mixed-radix Cooley-Tukey",
+    "general-n Cooley-Tukey"
+   ],
+   "sub_kind": "Cooley-Tukey",
+   "depth": "common"
+  },
+  {
+   "name": "Sande-Tukey",
+   "aliases": [
+    "Sande-Tukey FFT",
+    "Sande–Tukey algorithm"
+   ],
+   "sub_kind": "Cooley-Tukey",
+   "depth": "mid"
+  },
+  {
+   "name": "Stockham autosort FFT",
+   "aliases": [
+    "Stockham",
+    "Stockham FFT",
+    "autosort FFT"
+   ],
+   "sub_kind": "Cooley-Tukey",
+   "depth": "common"
+  },
+  {
+   "name": "Gentleman-Sande",
+   "aliases": [
+    "Gentleman-Sande FFT",
+    "Gentleman–Sande algorithm"
+   ],
+   "sub_kind": "Cooley-Tukey",
+   "depth": "deep"
+  },
+  {
+   "name": "Pease FFT",
+   "aliases": [
+    "Pease",
+    "Pease algorithm",
+    "constant geometry FFT"
+   ],
+   "sub_kind": "Cooley-Tukey",
+   "depth": "deep"
+  },
+  {
+   "name": "Six-step FFT",
+   "aliases": [
+    "six step FFT",
+    "6-step FFT"
+   ],
+   "sub_kind": "Cooley-Tukey",
+   "depth": "deep"
+  },
+  {
+   "name": "Four-step FFT",
+   "aliases": [
+    "four step FFT",
+    "4-step FFT",
+    "Bailey's FFT"
+   ],
+   "sub_kind": "Cooley-Tukey",
+   "depth": "deep"
+  },
+  {
+   "name": "Singleton mixed-radix FFT",
+   "aliases": [
+    "Singleton's algorithm",
+    "Singleton FFT"
+   ],
+   "sub_kind": "Cooley-Tukey",
+   "depth": "deep"
+  },
+  {
+   "name": "Radix-2",
+   "aliases": [
+    "radix 2 FFT",
+    "radix-2 FFT",
+    "radix2"
+   ],
+   "sub_kind": "radix-n families",
+   "depth": "common"
+  },
+  {
+   "name": "Radix-4",
+   "aliases": [
+    "radix 4 FFT",
+    "radix-4 FFT",
+    "radix4"
+   ],
+   "sub_kind": "radix-n families",
+   "depth": "common"
+  },
+  {
+   "name": "FFTW",
+   "aliases": [
+    "Fastest Fourier Transform in the West",
+    "FFTW algorithm"
+   ],
+   "sub_kind": "radix-n families",
+   "depth": "mid"
+  },
+  {
+   "name": "Radix-8",
+   "aliases": [
+    "radix 8 FFT",
+    "radix-8 FFT"
+   ],
+   "sub_kind": "radix-n families",
+   "depth": "mid"
+  },
+  {
+   "name": "Radix-3",
+   "aliases": [
+    "radix 3 FFT",
+    "radix-3 FFT"
+   ],
+   "sub_kind": "radix-n families",
+   "depth": "mid"
+  },
+  {
+   "name": "Vector-radix FFT",
+   "aliases": [
+    "vector radix",
+    "multidimensional vector-radix FFT"
+   ],
+   "sub_kind": "radix-n families",
+   "depth": "deep"
+  },
+  {
+   "name": "Row-column FFT",
+   "aliases": [
+    "row column algorithm",
+    "row-column method"
+   ],
+   "sub_kind": "radix-n families",
+   "depth": "deep"
+  },
+  {
+   "name": "Radix-16",
+   "aliases": [
+    "radix 16 FFT",
+    "radix-16 FFT"
+   ],
+   "sub_kind": "radix-n families",
+   "depth": "deep"
+  },
+  {
+   "name": "Radix-2^2",
+   "aliases": [
+    "radix-22",
+    "radix 2^2 FFT",
+    "radix-2²"
+   ],
+   "sub_kind": "radix-n families",
+   "depth": "deep"
+  },
+  {
+   "name": "Radix-2^3",
+   "aliases": [
+    "radix-23",
+    "radix 2^3 FFT",
+    "radix-2³"
+   ],
+   "sub_kind": "radix-n families",
+   "depth": "deep"
+  },
+  {
+   "name": "FFTW codelets",
+   "aliases": [
+    "codelets",
+    "genfft",
+    "FFTW codelet generator"
+   ],
+   "sub_kind": "radix-n families",
+   "depth": "deep"
+  },
+  {
+   "name": "Cache-oblivious FFT",
+   "aliases": [
+    "Frigo cache-oblivious FFT",
+    "funnel FFT"
+   ],
+   "sub_kind": "radix-n families",
+   "depth": "deep"
+  },
+  {
+   "name": "Split-radix FFT",
+   "aliases": [
+    "split radix",
+    "split-radix",
+    "split radix FFT"
+   ],
+   "sub_kind": "split-radix",
+   "depth": "common"
+  },
+  {
+   "name": "Yavne's algorithm",
+   "aliases": [
+    "Yavne",
+    "Yavne algorithm",
+    "Yavne FFT"
+   ],
+   "sub_kind": "split-radix",
+   "depth": "mid"
+  },
+  {
+   "name": "Duhamel-Hollmann",
+   "aliases": [
+    "Duhamel-Hollmann split-radix",
+    "Duhamel Hollmann algorithm"
+   ],
+   "sub_kind": "split-radix",
+   "depth": "deep"
+  },
+  {
+   "name": "Conjugate-pair FFT",
+   "aliases": [
+    "conjugate pair split-radix",
+    "conjugate-pair split radix"
+   ],
+   "sub_kind": "split-radix",
+   "depth": "deep"
+  },
+  {
+   "name": "Extended split-radix FFT",
+   "aliases": [
+    "extended split radix",
+    "split-radix 3/9"
+   ],
+   "sub_kind": "split-radix",
+   "depth": "deep"
+  },
+  {
+   "name": "Tangent FFT",
+   "aliases": [
+    "Bernstein tangent FFT",
+    "The Tangent FFT",
+    "modified split-radix"
+   ],
+   "sub_kind": "split-radix",
+   "depth": "deep"
+  },
+  {
+   "name": "Bluestein's algorithm",
+   "aliases": [
+    "Bluestein",
+    "Bluestein FFT",
+    "Bluestein's FFT algorithm",
+    "chirp-z FFT"
+   ],
+   "sub_kind": "Bluestein",
+   "depth": "common"
+  },
+  {
+   "name": "Chirp Z-transform",
+   "aliases": [
+    "chirp z transform",
+    "CZT",
+    "chirp-z",
+    "Chirp-Z algorithm"
+   ],
+   "sub_kind": "Bluestein",
+   "depth": "mid"
+  },
+  {
+   "name": "Rabiner-Schafer-Rader chirp z-transform",
+   "aliases": [
+    "RSR algorithm",
+    "Rabiner Schafer Rader"
+   ],
+   "sub_kind": "Bluestein",
+   "depth": "deep"
+  },
+  {
+   "name": "Rader's algorithm",
+   "aliases": [
+    "Rader",
+    "Rader FFT",
+    "Rader's FFT algorithm",
+    "Rader's prime FFT"
+   ],
+   "sub_kind": "Rader",
+   "depth": "common"
+  },
+  {
+   "name": "Rader-Brenner FFT",
+   "aliases": [
+    "Rader-Brenner",
+    "Rader Brenner algorithm"
+   ],
+   "sub_kind": "Rader",
+   "depth": "deep"
+  },
+  {
+   "name": "Rader-Winograd",
+   "aliases": [
+    "Winograd-Rader prime algorithm",
+    "Rader Winograd"
+   ],
+   "sub_kind": "Rader",
+   "depth": "deep"
+  },
+  {
+   "name": "Good-Thomas algorithm",
+   "aliases": [
+    "Good-Thomas",
+    "Good Thomas FFT",
+    "Good's algorithm",
+    "Good–Thomas",
+    "Good-Thomas index map"
+   ],
+   "sub_kind": "prime-factor",
+   "depth": "common"
+  },
+  {
+   "name": "Prime-factor FFT",
+   "aliases": [
+    "prime factor algorithm",
+    "PFA",
+    "prime-factor algorithm",
+    "prime factor FFT"
+   ],
+   "sub_kind": "prime-factor",
+   "depth": "common"
+  },
+  {
+   "name": "Kolba-Parks",
+   "aliases": [
+    "Kolba-Parks algorithm",
+    "Kolba Parks FFT"
+   ],
+   "sub_kind": "prime-factor",
+   "depth": "deep"
+  },
+  {
+   "name": "Burrus-Eschenbacher in-place in-order PFA",
+   "aliases": [
+    "Burrus-Eschenbacher",
+    "in-order prime factor algorithm"
+   ],
+   "sub_kind": "prime-factor",
+   "depth": "deep"
+  },
+  {
+   "name": "Winograd FFT",
+   "aliases": [
+    "Winograd Fourier transform algorithm",
+    "WFTA",
+    "Winograd",
+    "Winograd's FFT algorithm"
+   ],
+   "sub_kind": "Winograd",
+   "depth": "common"
+  },
+  {
+   "name": "Winograd small-n modules",
+   "aliases": [
+    "Winograd short DFT modules",
+    "Winograd small DFT",
+    "Winograd short-length DFT"
+   ],
+   "sub_kind": "Winograd",
+   "depth": "deep"
+  },
+  {
+   "name": "Winograd large-n algorithm",
+   "aliases": [
+    "nested Winograd",
+    "Winograd nested DFT"
+   ],
+   "sub_kind": "Winograd",
+   "depth": "deep"
+  },
+  {
+   "name": "Goertzel algorithm",
+   "aliases": [
+    "Goertzel",
+    "Goertzel filter",
+    "Goertzel's algorithm"
+   ],
+   "sub_kind": "Bruun and Goertzel",
+   "depth": "common"
+  },
+  {
+   "name": "Bruun's FFT",
+   "aliases": [
+    "Bruun",
+    "Bruun's algorithm",
+    "Bruun FFT algorithm"
+   ],
+   "sub_kind": "Bruun and Goertzel",
+   "depth": "mid"
+  },
+  {
+   "name": "Generalized Goertzel algorithm",
+   "aliases": [
+    "generalised Goertzel",
+    "Goertzel generalized",
+    "non-integer Goertzel"
+   ],
+   "sub_kind": "Bruun and Goertzel",
+   "depth": "deep"
+  },
+  {
+   "name": "Number-theoretic transform",
+   "aliases": [
+    "NTT",
+    "number theoretic transform",
+    "NTT FFT"
+   ],
+   "sub_kind": "number-theoretic",
+   "depth": "common"
+  },
+  {
+   "name": "Schönhage-Strassen",
+   "aliases": [
+    "Schonhage-Strassen",
+    "Schönhage–Strassen algorithm",
+    "Schonhage Strassen",
+    "SSA"
+   ],
+   "sub_kind": "number-theoretic",
+   "depth": "common"
+  },
+  {
+   "name": "Nussbaumer's polynomial transform",
+   "aliases": [
+    "Nussbaumer",
+    "Nussbaumer's transform",
+    "polynomial transform",
+    "Nussbaumer convolution"
+   ],
+   "sub_kind": "number-theoretic",
+   "depth": "mid"
+  },
+  {
+   "name": "Fermat number transform",
+   "aliases": [
+    "FNT",
+    "Fermat transform"
+   ],
+   "sub_kind": "number-theoretic",
+   "depth": "mid"
+  },
+  {
+   "name": "Mersenne number transform",
+   "aliases": [
+    "MNT",
+    "Mersenne transform"
+   ],
+   "sub_kind": "number-theoretic",
+   "depth": "deep"
+  },
+  {
+   "name": "Discrete weighted transform",
+   "aliases": [
+    "DWT Crandall",
+    "Crandall-Fagin",
+    "irrational base discrete weighted transform"
+   ],
+   "sub_kind": "number-theoretic",
+   "depth": "deep"
+  },
+  {
+   "name": "Pruned FFT",
+   "aliases": [
+    "FFT pruning",
+    "pruned fast Fourier transform",
+    "output pruning FFT"
+   ],
+   "sub_kind": "pruned and real-input",
+   "depth": "mid"
+  },
+  {
+   "name": "Real-FFT packing",
+   "aliases": [
+    "real FFT",
+    "real-valued FFT",
+    "two-for-one FFT",
+    "packing trick",
+    "real FFT packing trick"
+   ],
+   "sub_kind": "pruned and real-input",
+   "depth": "mid"
+  },
+  {
+   "name": "Nonuniform FFT",
+   "aliases": [
+    "NUFFT",
+    "non-uniform FFT",
+    "nonequispaced FFT",
+    "NFFT"
+   ],
+   "sub_kind": "pruned and real-input",
+   "depth": "mid"
+  },
+  {
+   "name": "Sparse FFT",
+   "aliases": [
+    "sFFT",
+    "sparse Fourier transform"
+   ],
+   "sub_kind": "pruned and real-input",
+   "depth": "deep"
+  },
+  {
+   "name": "Transform decomposition",
+   "aliases": [
+    "Markel pruning",
+    "transform decomposition pruning"
+   ],
+   "sub_kind": "pruned and real-input",
+   "depth": "deep"
+  },
+  {
+   "name": "Sorensen real-valued FFT",
+   "aliases": [
+    "Sorensen split-radix real FFT",
+    "real-valued split-radix FFT"
+   ],
+   "sub_kind": "pruned and real-input",
+   "depth": "deep"
+  }
+ ]
+}

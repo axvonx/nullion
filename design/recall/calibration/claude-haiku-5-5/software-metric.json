@@ -1,0 +1,652 @@
+{
+ "cid": "software-metric",
+ "writer": "claude-haiku-5-5",
+ "prompt": "Name a software metric",
+ "probe_size": 68,
+ "head_how": "20 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "LOC",
+  "Cyclomatic complexity",
+  "Abstractness",
+  "Method hiding factor",
+  "MTBF",
+  "MTTF",
+  "Failure intensity",
+  "Branch coverage",
+  "Statement coverage",
+  "Path coverage",
+  "Throughput",
+  "Apdex",
+  "Availability",
+  "Error rate",
+  "Requests per second",
+  "Lead time",
+  "Velocity",
+  "Burndown",
+  "DORA metrics",
+  "Story points"
+ ],
+ "head_missing": [
+  "Abstractness",
+  "Statement coverage",
+  "Error rate",
+  "Requests per second",
+  "Burndown"
+ ],
+ "share": 0.75,
+ "all_share": 0.676,
+ "probe": [
+  {
+   "name": "LOC",
+   "aliases": [
+    "lines of code",
+    "SLOC",
+    "source lines of code"
+   ],
+   "sub_kind": "size",
+   "depth": "common"
+  },
+  {
+   "name": "Function points",
+   "aliases": [
+    "FP",
+    "function point analysis"
+   ],
+   "sub_kind": "size",
+   "depth": "common"
+  },
+  {
+   "name": "Halstead volume",
+   "aliases": [
+    "Halstead V",
+    "Halstead program volume"
+   ],
+   "sub_kind": "size",
+   "depth": "mid"
+  },
+  {
+   "name": "KLOC",
+   "aliases": [
+    "kilo lines of code",
+    "thousand lines of code"
+   ],
+   "sub_kind": "size",
+   "depth": "mid"
+  },
+  {
+   "name": "Halstead length",
+   "aliases": [
+    "program length",
+    "Halstead N"
+   ],
+   "sub_kind": "size",
+   "depth": "deep"
+  },
+  {
+   "name": "Logical lines of code",
+   "aliases": [
+    "LLOC",
+    "logical SLOC"
+   ],
+   "sub_kind": "size",
+   "depth": "deep"
+  },
+  {
+   "name": "Cyclomatic complexity",
+   "aliases": [
+    "McCabe complexity",
+    "McCabe",
+    "CC"
+   ],
+   "sub_kind": "complexity",
+   "depth": "common"
+  },
+  {
+   "name": "Cognitive complexity",
+   "aliases": [
+    "SonarSource cognitive complexity",
+    "cognitive complexity metric"
+   ],
+   "sub_kind": "complexity",
+   "depth": "mid"
+  },
+  {
+   "name": "Nesting depth",
+   "aliases": [
+    "nesting level",
+    "maximum nesting depth"
+   ],
+   "sub_kind": "complexity",
+   "depth": "mid"
+  },
+  {
+   "name": "Fan-in",
+   "aliases": [
+    "fan in",
+    "fanin"
+   ],
+   "sub_kind": "complexity",
+   "depth": "mid"
+  },
+  {
+   "name": "Fan-out",
+   "aliases": [
+    "fan out",
+    "fanout"
+   ],
+   "sub_kind": "complexity",
+   "depth": "mid"
+  },
+  {
+   "name": "Halstead difficulty",
+   "aliases": [
+    "difficulty",
+    "Halstead D"
+   ],
+   "sub_kind": "complexity",
+   "depth": "deep"
+  },
+  {
+   "name": "Essential complexity",
+   "aliases": [
+    "McCabe essential complexity",
+    "ev(G)"
+   ],
+   "sub_kind": "complexity",
+   "depth": "deep"
+  },
+  {
+   "name": "Halstead effort",
+   "aliases": [
+    "Halstead E",
+    "programming effort"
+   ],
+   "sub_kind": "complexity",
+   "depth": "deep"
+  },
+  {
+   "name": "CBO",
+   "aliases": [
+    "coupling between objects",
+    "coupling between object classes"
+   ],
+   "sub_kind": "coupling and cohesion",
+   "depth": "mid"
+  },
+  {
+   "name": "LCOM",
+   "aliases": [
+    "lack of cohesion of methods",
+    "LCOM1"
+   ],
+   "sub_kind": "coupling and cohesion",
+   "depth": "mid"
+  },
+  {
+   "name": "Afferent coupling",
+   "aliases": [
+    "afferent",
+    "Ca metric"
+   ],
+   "sub_kind": "coupling and cohesion",
+   "depth": "deep"
+  },
+  {
+   "name": "Efferent coupling",
+   "aliases": [
+    "efferent",
+    "Ce metric"
+   ],
+   "sub_kind": "coupling and cohesion",
+   "depth": "deep"
+  },
+  {
+   "name": "Instability",
+   "aliases": [
+    "Martin's I",
+    "instability metric"
+   ],
+   "sub_kind": "coupling and cohesion",
+   "depth": "deep"
+  },
+  {
+   "name": "Abstractness",
+   "aliases": [
+    "Martin's A",
+    "abstractness metric"
+   ],
+   "sub_kind": "coupling and cohesion",
+   "depth": "deep"
+  },
+  {
+   "name": "LCOM4",
+   "aliases": [
+    "LCOM 4",
+    "lack of cohesion 4"
+   ],
+   "sub_kind": "coupling and cohesion",
+   "depth": "deep"
+  },
+  {
+   "name": "Henry-Kafura information flow",
+   "aliases": [
+    "Henry Kafura",
+    "information flow complexity"
+   ],
+   "sub_kind": "coupling and cohesion",
+   "depth": "deep"
+  },
+  {
+   "name": "WMC",
+   "aliases": [
+    "weighted methods per class",
+    "weighted methods"
+   ],
+   "sub_kind": "object-oriented",
+   "depth": "mid"
+  },
+  {
+   "name": "DIT",
+   "aliases": [
+    "depth of inheritance tree",
+    "depth of inheritance"
+   ],
+   "sub_kind": "object-oriented",
+   "depth": "mid"
+  },
+  {
+   "name": "NOC",
+   "aliases": [
+    "number of children",
+    "number of children metric"
+   ],
+   "sub_kind": "object-oriented",
+   "depth": "mid"
+  },
+  {
+   "name": "RFC",
+   "aliases": [
+    "response for a class",
+    "response for class"
+   ],
+   "sub_kind": "object-oriented",
+   "depth": "mid"
+  },
+  {
+   "name": "Chidamber-Kemerer metrics",
+   "aliases": [
+    "CK metrics",
+    "C&K metrics"
+   ],
+   "sub_kind": "object-oriented",
+   "depth": "mid"
+  },
+  {
+   "name": "Method hiding factor",
+   "aliases": [
+    "MHF",
+    "method hiding"
+   ],
+   "sub_kind": "object-oriented",
+   "depth": "deep"
+  },
+  {
+   "name": "Specialization index",
+   "aliases": [
+    "SIX",
+    "Lorenz-Kidd specialization index"
+   ],
+   "sub_kind": "object-oriented",
+   "depth": "deep"
+  },
+  {
+   "name": "Defect density",
+   "aliases": [
+    "defects per KLOC",
+    "defect rate"
+   ],
+   "sub_kind": "quality and defects",
+   "depth": "common"
+  },
+  {
+   "name": "Maintainability Index",
+   "aliases": [
+    "MI score",
+    "maintainability index MI"
+   ],
+   "sub_kind": "quality and defects",
+   "depth": "common"
+  },
+  {
+   "name": "MTBF",
+   "aliases": [
+    "mean time between failures"
+   ],
+   "sub_kind": "quality and defects",
+   "depth": "common"
+  },
+  {
+   "name": "MTTR",
+   "aliases": [
+    "mean time to repair",
+    "mean time to recovery"
+   ],
+   "sub_kind": "quality and defects",
+   "depth": "mid"
+  },
+  {
+   "name": "MTTF",
+   "aliases": [
+    "mean time to failure"
+   ],
+   "sub_kind": "quality and defects",
+   "depth": "mid"
+  },
+  {
+   "name": "Defect removal efficiency",
+   "aliases": [
+    "DRE",
+    "defect removal effectiveness"
+   ],
+   "sub_kind": "quality and defects",
+   "depth": "deep"
+  },
+  {
+   "name": "Escaped defects",
+   "aliases": [
+    "defect escape rate",
+    "escaped defect count"
+   ],
+   "sub_kind": "quality and defects",
+   "depth": "deep"
+  },
+  {
+   "name": "Failure intensity",
+   "aliases": [
+    "failure rate",
+    "failure intensity metric"
+   ],
+   "sub_kind": "quality and defects",
+   "depth": "deep"
+  },
+  {
+   "name": "Branch coverage",
+   "aliases": [
+    "decision coverage",
+    "branch coverage metric"
+   ],
+   "sub_kind": "testing and coverage",
+   "depth": "common"
+  },
+  {
+   "name": "Statement coverage",
+   "aliases": [
+    "line coverage",
+    "statement coverage metric"
+   ],
+   "sub_kind": "testing and coverage",
+   "depth": "mid"
+  },
+  {
+   "name": "MC/DC coverage",
+   "aliases": [
+    "MCDC",
+    "modified condition decision coverage"
+   ],
+   "sub_kind": "testing and coverage",
+   "depth": "deep"
+  },
+  {
+   "name": "Mutation score",
+   "aliases": [
+    "mutation testing score",
+    "mutation score indicator"
+   ],
+   "sub_kind": "testing and coverage",
+   "depth": "common"
+  },
+  {
+   "name": "Code churn",
+   "aliases": [
+    "churn",
+    "code churn rate"
+   ],
+   "sub_kind": "testing and coverage",
+   "depth": "common"
+  },
+  {
+   "name": "Path coverage",
+   "aliases": [
+    "all-paths coverage",
+    "path coverage metric"
+   ],
+   "sub_kind": "testing and coverage",
+   "depth": "deep"
+  },
+  {
+   "name": "p99 latency",
+   "aliases": [
+    "p99",
+    "99th percentile latency"
+   ],
+   "sub_kind": "performance and reliability",
+   "depth": "mid"
+  },
+  {
+   "name": "Throughput",
+   "aliases": [
+    "request throughput",
+    "system throughput"
+   ],
+   "sub_kind": "performance and reliability",
+   "depth": "common"
+  },
+  {
+   "name": "Apdex",
+   "aliases": [
+    "application performance index",
+    "Apdex score"
+   ],
+   "sub_kind": "performance and reliability",
+   "depth": "common"
+  },
+  {
+   "name": "Availability",
+   "aliases": [
+    "uptime",
+    "nines of availability"
+   ],
+   "sub_kind": "performance and reliability",
+   "depth": "mid"
+  },
+  {
+   "name": "Error rate",
+   "aliases": [
+    "error ratio",
+    "error percentage"
+   ],
+   "sub_kind": "performance and reliability",
+   "depth": "mid"
+  },
+  {
+   "name": "Requests per second",
+   "aliases": [
+    "RPS",
+    "QPS"
+   ],
+   "sub_kind": "performance and reliability",
+   "depth": "deep"
+  },
+  {
+   "name": "Error budget",
+   "aliases": [
+    "SRE error budget",
+    "reliability error budget"
+   ],
+   "sub_kind": "performance and reliability",
+   "depth": "deep"
+  },
+  {
+   "name": "Service level indicator",
+   "aliases": [
+    "SLI",
+    "service level indicators"
+   ],
+   "sub_kind": "performance and reliability",
+   "depth": "deep"
+  },
+  {
+   "name": "Lead time",
+   "aliases": [
+    "lead time for changes",
+    "delivery lead time"
+   ],
+   "sub_kind": "delivery and process",
+   "depth": "common"
+  },
+  {
+   "name": "Cycle time",
+   "aliases": [
+    "cycle time metric",
+    "issue cycle time"
+   ],
+   "sub_kind": "delivery and process",
+   "depth": "mid"
+  },
+  {
+   "name": "Deployment frequency",
+   "aliases": [
+    "deploy frequency",
+    "release frequency"
+   ],
+   "sub_kind": "delivery and process",
+   "depth": "mid"
+  },
+  {
+   "name": "Velocity",
+   "aliases": [
+    "team velocity",
+    "sprint velocity"
+   ],
+   "sub_kind": "delivery and process",
+   "depth": "common"
+  },
+  {
+   "name": "Burndown",
+   "aliases": [
+    "burndown chart",
+    "burn down chart"
+   ],
+   "sub_kind": "delivery and process",
+   "depth": "mid"
+  },
+  {
+   "name": "DORA metrics",
+   "aliases": [
+    "DORA",
+    "DevOps Research and Assessment metrics"
+   ],
+   "sub_kind": "delivery and process",
+   "depth": "mid"
+  },
+  {
+   "name": "Change failure rate",
+   "aliases": [
+    "CFR",
+    "change fail rate"
+   ],
+   "sub_kind": "delivery and process",
+   "depth": "deep"
+  },
+  {
+   "name": "Duplication percentage",
+   "aliases": [
+    "code duplication",
+    "duplication rate"
+   ],
+   "sub_kind": "duplication and debt",
+   "depth": "mid"
+  },
+  {
+   "name": "Technical debt ratio",
+   "aliases": [
+    "TD ratio",
+    "debt ratio"
+   ],
+   "sub_kind": "duplication and debt",
+   "depth": "common"
+  },
+  {
+   "name": "SQALE",
+   "aliases": [
+    "Software Quality Assessment based on Lifecycle Expectations",
+    "SQALE method"
+   ],
+   "sub_kind": "duplication and debt",
+   "depth": "deep"
+  },
+  {
+   "name": "Rework ratio",
+   "aliases": [
+    "rework rate",
+    "rework percentage"
+   ],
+   "sub_kind": "duplication and debt",
+   "depth": "deep"
+  },
+  {
+   "name": "Clone coverage",
+   "aliases": [
+    "code clone coverage",
+    "clone coverage metric"
+   ],
+   "sub_kind": "duplication and debt",
+   "depth": "deep"
+  },
+  {
+   "name": "Story points",
+   "aliases": [
+    "story point",
+    "story point estimates"
+   ],
+   "sub_kind": "estimation",
+   "depth": "common"
+  },
+  {
+   "name": "COCOMO",
+   "aliases": [
+    "Constructive Cost Model",
+    "COCOMO model"
+   ],
+   "sub_kind": "estimation",
+   "depth": "mid"
+  },
+  {
+   "name": "Use case points",
+   "aliases": [
+    "UCP",
+    "use case point method"
+   ],
+   "sub_kind": "estimation",
+   "depth": "mid"
+  },
+  {
+   "name": "COCOMO II",
+   "aliases": [
+    "COCOMO 2",
+    "COCOMO2"
+   ],
+   "sub_kind": "estimation",
+   "depth": "deep"
+  },
+  {
+   "name": "Ideal days",
+   "aliases": [
+    "ideal engineering days",
+    "ideal person days"
+   ],
+   "sub_kind": "estimation",
+   "depth": "deep"
+  }
+ ]
+}
