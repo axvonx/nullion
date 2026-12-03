@@ -1,0 +1,45 @@
+{
+ "cid": "parser-generator",
+ "prompt": "Name a parser generator",
+ "status": "approved",
+ "current": "S/SL",
+ "current_views": 27,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "S/SL (Syntax/Semantic Language), created at the University of Toronto by Holt, Cordy and Wortman around 1980, was used to build the compilers for Concurrent Euclid, PT Pascal and Turing, the language later taught in Ontario high schools.",
+   "why": "Almost no player knows S/SL; it lived in Toronto compiler courses and a handful of compilers. The case against it is that its story is mainly lineage, not a memorable twist. It is also arguably a table-driven language for writing parsers rather than a classic grammar-to-parser generator. That counts as the older 'compiler-compiler' sense, so it passes, but only just."
+  },
+  "contenders": [
+   {
+    "name": "S/SL",
+    "kind": "other",
+    "famous_for": "S/SL was the table-driven parser and translator language used to implement the Concurrent Euclid, PT Pascal and Turing compilers at the University of Toronto.",
+    "why": "Confined to Toronto compiler teaching and research; almost nobody types it.",
+    "views": 27,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "TMG",
+    "kind": "other",
+    "famous_for": "Doug McIlroy and Bob Morris used McClure's TMG compiler-compiler to write EPL, the early PL/I compiler for Multics. Ken Thompson ported TMG to the PDP-7 for early Unix, and his attempt to write Fortran with it turned into the language B.",
+    "why": "Players type yacc, which descends from this Bell Labs lineage, not TMG itself. The Unix/B connection makes for a strong reveal.",
+    "views": 301,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Pegen",
+    "kind": "other",
+    "famous_for": "Pegen is the PEG parser generator, championed by Guido van Rossum in PEP 617, that replaced CPython's old LL(1) parser in Python 3.9.",
+    "why": "Python users know the parser changed but rarely know the generator's name.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "S/SL",
+  "tricky": true,
+  "tricky_why": "S/SL passes as the confirmed pick, but its story (it built the Euclid, PT Pascal and Turing compilers) is thinner and it is borderline in scope as a grammar-driven generator. TMG has a clearly stronger story through its link to Multics, early Unix and B. It is still rare, though it appears as a scope example. The owner should decide whether to keep S/SL or switch to TMG."
+ },
+ "role": "claude-opus-5-5"
+}

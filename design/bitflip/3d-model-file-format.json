@@ -1,0 +1,45 @@
+{
+ "cid": "3d-model-file-format",
+ "prompt": "Name a 3D model file format",
+ "status": "approved",
+ "current": "NDO",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "NDO is the native format of Nendo, a 1990s Nichimen/Izware modeller whose abandonment led to the free modeller Wings 3D, which was built in its image and can still import NDO files.",
+   "why": "Almost no one types it, but the strongest case against it is that the story belongs to the Nendo program and its Wings 3D successor rather than to the file format itself. On the format alone it is merely obscure. It passes narrowly because NDO import in Wings 3D is a direct, checkable trace of that lineage."
+  },
+  "contenders": [
+   {
+    "name": "NDO",
+    "kind": "other",
+    "famous_for": "NDO is the file format of Nendo, the discontinued Izware modeller that inspired the open-source Wings 3D, which still imports NDO files.",
+    "why": "Nendo was a cheap niche tool that vanished around 2000; players reach for OBJ, FBX or STL, not a dead modeller's native format.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "U3D",
+    "kind": "oddity",
+    "famous_for": "U3D (Universal 3D, standardised as ECMA-363) can be embedded inside PDF files, so Adobe Reader can display rotatable interactive 3D models in an ordinary document.",
+    "why": "Few players know PDFs can carry 3D models at all, and U3D never caught on outside engineering and technical publishing.",
+    "views": 229,
+    "tier": "Race condition"
+   },
+   {
+    "name": "NFF",
+    "kind": "first",
+    "famous_for": "NFF (Neutral File Format) was created by Eric Haines for his 1987 Standard Procedural Databases, an early shared benchmark suite of scenes for comparing ray tracers.",
+    "why": "It is known mainly to ray-tracing veterans and graphics historians; ordinary players never type it.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "NDO",
+  "tricky": true,
+  "tricky_why": "NDO's story mostly belongs to the Nendo program and Wings 3D rather than the format, so it passes only narrowly. U3D (3D models embedded in PDFs) has a story about the format itself that players would arguably enjoy more on reveal. The owner should decide whether to keep NDO or switch to U3D."
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,45 @@
+{
+ "cid": "sorting-algorithm",
+ "prompt": "Name a sorting algorithm",
+ "status": "approved",
+ "current": "spaghetti sort",
+ "current_views": 715,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "A. K. Dewdney described spaghetti sort in his June 1984 Scientific American 'Computer Recreations' column as an analog computer: cut a rod of spaghetti to each number's length, stand the bundle upright on a table, and repeatedly pull out the tallest rod.",
+   "why": "Strongest case against: it appears in the scope's own examples, and joke-sort fans know it, so it may not be rare. But players who reach for joke sorts type bogosort or sleep sort. Spaghetti sort is seldom typed, and once revealed its physical trick, sorting in linear time with a table and a bundle of pasta, reads as a story, not as mere obscurity."
+  },
+  "contenders": [
+   {
+    "name": "spaghetti sort",
+    "kind": "oddity",
+    "famous_for": "A. K. Dewdney presented spaghetti sort in Scientific American's 'Computer Recreations' column (June 1984) as an analog gadget that sorts by standing rods of spaghetti on a table and pulling out the tallest.",
+    "why": "It is a joke or physical sort that players rarely type: bogosort and sleep sort crowd it out.",
+    "views": 715,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "pancake sorting",
+    "kind": "other",
+    "famous_for": "Bill Gates's only published research paper, 'Bounds for Sorting by Prefix Reversal' (Discrete Mathematics, 1979, with Christos Papadimitriou), is about pancake sorting.",
+    "why": "It is a puzzle-style problem, not a textbook sort, and players almost never type it. The Gates connection makes it a strong 'oh, that's a great one' reveal.",
+    "views": 2409,
+    "tier": "Race condition"
+   },
+   {
+    "name": "slowsort",
+    "kind": "other",
+    "famous_for": "Andrei Broder and Jorge Stolfi introduced slowsort in the 1984 SIGACT News paper 'Pessimal Algorithms and Simplexity Analysis' as an example of the 'multiply and surrender' paradigm.",
+    "why": "It is a deliberately pessimal joke sort, far less known than bogosort, and players almost never type it.",
+    "views": 882,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "spaghetti sort",
+  "tricky": true,
+  "tricky_why": "Spaghetti sort passes, but pancake sorting has an arguably stronger, more famous story: Bill Gates's only research paper. The owner should decide whether to keep spaghetti sort or switch to pancake sorting, keeping in mind that pancake sorting is closer to a problem than to a named algorithm."
+ },
+ "role": "claude-opus-5-5"
+}

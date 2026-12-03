@@ -1,0 +1,44 @@
+{
+ "cid": "web-attack",
+ "prompt": "Name a web attack",
+ "status": "approved",
+ "current": "ORM leak",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "ORM leak names a technique described in 2024 research (notably elttam's work on Django) where user-controlled ORM filter parameters, such as filtering on password__startswith, leak sensitive fields one character at a time.",
+   "why": "It is certainly rare, but the strongest case against it holds: it is a recent research-blog label with no famous incident, first or oddity attached, so a knowledgeable player is more likely to think 'what is that?' than 'great one'. Obscurity alone is not a story."
+  },
+  "contenders": [
+   {
+    "name": "JSON hijacking",
+    "kind": "cautionary",
+    "famous_for": "In 2006 Jeremiah Grossman showed that a malicious site could steal a logged-in user's Gmail contact list via JSON hijacking, which is why Google prefixes JSON responses with unparseable guards like while(1); or )]}'.",
+    "why": "It is an older, largely obsolete technique that players rarely recall, but the Gmail story and the strange while(1); prefix make it instantly appealing once revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Cookie tossing",
+    "kind": "cautionary",
+    "famous_for": "In 2013 GitHub moved user Pages sites from github.com subdomains to the separate github.io domain, partly so user pages could no longer set cookies that attack github.com.",
+    "why": "Few players know the term, but it explains a change most developers have seen (the github.io domain).",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "tabnabbing",
+    "kind": "first",
+    "famous_for": "Mozilla's Aza Raskin coined and demonstrated tabnabbing in 2010, and the reverse-tabnabbing variant drove the adoption of rel=\"noopener\" for links.",
+    "why": "It is rarely typed, though somewhat better known than the others thanks to noopener lint warnings.",
+    "views": 199,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "JSON hijacking",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

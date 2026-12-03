@@ -1,0 +1,44 @@
+{
+ "cid": "complexity-class",
+ "prompt": "Name a complexity class",
+ "status": "approved",
+ "current": "A_0PP",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Vyalyi (2003) defined A_0PP as a counting class to show QMA ⊆ A_0PP ⊆ PP, so that QMA = PP would place PH inside PP.",
+   "why": "It is clearly rare: almost no player types it. It fails the second half, though. Its only 'story' is a technical containment lemma, and a knowledgeable player shown it would ask 'what is that?' rather than say 'great one'. It is obscure without being storied. Its appearance in the spec's examples also suggests it is seeded, not a fresh find."
+  },
+  "contenders": [
+   {
+    "name": "BQP_CTC",
+    "kind": "oddity",
+    "famous_for": "Aaronson and Watrous (2008) proved that quantum computers with access to closed timelike curves (time travel) decide exactly PSPACE, the same as classical computers with time travel.",
+    "why": "Players reach for BQP, not its time-travel variant. Once revealed, 'complexity class for computers with time machines' is instantly memorable.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "PostBQP",
+    "kind": "feat",
+    "famous_for": "Aaronson (2005) proved PostBQP = PP, giving a short quantum proof that PP is closed under intersection, a result that had originally taken Beigel, Reingold and Spielman a long classical argument.",
+    "why": "Postselection is niche even among players who know BQP. The 'quantum proof of a classical theorem' story is retold widely in the field.",
+    "views": 142,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "DQC1",
+    "kind": "oddity",
+    "famous_for": "DQC1, the 'one clean qubit' model of Knill and Laflamme (1998), uses a single pure qubit with all others maximally mixed, yet Shor and Jordan (2008) showed approximating the Jones polynomial is DQC1-complete.",
+    "why": "It is almost never typed. The paradox of near-useless noisy hardware solving a knot-theory problem gives it a story.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "BQP_CTC",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

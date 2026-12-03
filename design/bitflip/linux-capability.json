@@ -1,0 +1,44 @@
+{
+ "cid": "linux-capability",
+ "prompt": "Name a Linux capability",
+ "status": "approved",
+ "current": "CAP_AUDIT_READ",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Added in Linux 3.16 (2014) so a process can read the audit log through a multicast netlink socket.",
+   "why": "It is rare, because almost nobody types it. But its only story is that it was a late, narrow split for reading audit events. That makes it a minor variant with no origin, failure or oddity people retell, so it is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "CAP_DAC_READ_SEARCH",
+    "kind": "cautionary",
+    "famous_for": "In 2014 Sebastian Krahmer's 'shocker' exploit used CAP_DAC_READ_SEARCH and open_by_handle_at() to escape a Docker container and read the host's /etc/shadow, and Docker then dropped it from its default capabilities.",
+    "why": "Players reach for CAP_DAC_OVERRIDE or CAP_SYS_ADMIN. Its file-handle sibling is seldom typed, but container-security people recognise the Shocker escape at once.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "CAP_BLOCK_SUSPEND",
+    "kind": "other",
+    "famous_for": "It was introduced during the Linux 3.5 cycle as CAP_EPOLLWAKEUP, as part of merging Android-style wakelocks into mainline, and was renamed CAP_BLOCK_SUSPEND before release after objections that the name described a mechanism, not a privilege.",
+    "why": "It is a power-management capability that few people outside Android or kernel circles know, but it has a well-documented naming and wakelock-saga backstory.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "CAP_BPF",
+    "kind": "other",
+    "famous_for": "CAP_BPF (Linux 5.8), together with CAP_PERFMON and CAP_CHECKPOINT_RESTORE, was split out of CAP_SYS_ADMIN, the overloaded catch-all capability that capabilities(7) itself warns has become 'the new root'.",
+    "why": "It is a recent addition that most players don't know exists, but its role in the long effort to break up CAP_SYS_ADMIN is a familiar kernel story.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "CAP_DAC_READ_SEARCH",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

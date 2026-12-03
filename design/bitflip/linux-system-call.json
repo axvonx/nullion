@@ -1,0 +1,44 @@
+{
+ "cid": "linux-system-call",
+ "prompt": "Name a Linux system call",
+ "status": "approved",
+ "current": "subpage_prot",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "subpage_prot is a PowerPC-only syscall that sets access protection on 4 KiB sub-pages of a 64 KiB page.",
+   "why": "It is certainly rare, but the strongest case against it holds: its only distinction is an architecture-specific memory-protection niche. There is no first, feat, failure or retold anecdote attached, so it is obscurity, not a story."
+  },
+  "contenders": [
+   {
+    "name": "tuxcall",
+    "kind": "other",
+    "famous_for": "tuxcall's x86-64 syscall slot was reserved for TUX, Ingo Molnar's in-kernel web server that Red Hat shipped but that was never merged into mainline Linux, so the number points at nothing.",
+    "why": "Nobody types a placeholder syscall, but players who remember the in-kernel HTTP server era will enjoy the reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "switch_endian",
+    "kind": "oddity",
+    "famous_for": "switch_endian is a PowerPC syscall that flips the byte order of the calling process between big- and little-endian while it runs.",
+    "why": "It is architecture-specific and absent from textbooks, yet the idea of a program changing its own endianness at runtime is instantly striking.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "uselib",
+    "kind": "cautionary",
+    "famous_for": "uselib, a legacy call for loading a.out shared libraries, had a race condition that Paul Starzetz disclosed in early 2005 as a local root exploit (CVE-2004-1235).",
+    "why": "The a.out loader is long dead, so players don't reach for it, but kernel-security people know the exploit.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "tuxcall",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

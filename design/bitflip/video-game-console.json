@@ -1,0 +1,44 @@
+{
+ "cid": "video-game-console",
+ "prompt": "Name a video game console",
+ "status": "approved",
+ "current": "Barcode Battler",
+ "current_views": 1037,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Epoch's 1991 Barcode Battler handheld turned barcodes from real products into fighters, so players in Japan scanned grocery packaging to find strong characters.",
+   "why": "The strongest case against it: it is a niche Japanese toy, and some players may not count it as a console. That case fails because almost no one types it, and the scan-your-groceries story is instantly enjoyable once revealed."
+  },
+  "contenders": [
+   {
+    "name": "Barcode Battler",
+    "kind": "oddity",
+    "famous_for": "Epoch's 1991 Barcode Battler handheld turned barcodes from real products into fighters, so players in Japan scanned grocery packaging to find strong characters.",
+    "why": "It was a Japan-centric 1990s handheld that ordinary players never reach for.",
+    "views": 1037,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Casio Loopy",
+    "kind": "oddity",
+    "famous_for": "The 1995 Casio Loopy was a home console marketed to girls, with a built-in thermal printer that made stickers from game screens.",
+    "why": "It was a Japan-only console from a calculator maker and is almost never named.",
+    "views": 1085,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Action Max",
+    "kind": "oddity",
+    "famous_for": "Worlds of Wonder's 1987 Action Max played its games from VHS tapes with a light gun, so the video ran the same no matter how the player did.",
+    "why": "It was a short-lived 1980s novelty that players do not remember as a console.",
+    "views": 1664,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Barcode Battler",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

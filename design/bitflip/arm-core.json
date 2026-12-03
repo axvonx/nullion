@@ -1,0 +1,44 @@
+{
+ "cid": "arm-core",
+ "prompt": "Name an ARM core",
+ "status": "approved",
+ "current": "FA526",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "FA526 is Faraday Technology's ARMv4-compatible core, used in SoCs such as the Cortina Gemini and Moxa ART.",
+   "why": "It is certainly rare, since almost no player types it, but nobody retells anything about it. It is just a licensee's ARMv4 core in a few networking SoCs, so it is obscure rather than storied."
+  },
+  "contenders": [
+   {
+    "name": "ARM1",
+    "kind": "first",
+    "famous_for": "ARM1 was the first ARM processor (Acorn, 1985); it worked first time, and it drew so little power that it kept running with its supply disconnected, powered only by leakage through its I/O pins.",
+    "why": "Players reach for Cortex parts or ARM7TDMI, not the 1985 prototype that never shipped in a product.",
+    "views": 4828,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Denver",
+    "kind": "oddity",
+    "famous_for": "Nvidia's Denver core, used in the Nexus 9's Tegra K1, ran ARM code by dynamically translating and optimising it into its own internal VLIW micro-ops, an approach in the lineage of Transmeta's code-morphing.",
+    "why": "Few players know Nvidia designed its own ARM cores, and Carmel is the more likely Nvidia pick.",
+    "views": 346,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Cyclone",
+    "kind": "other",
+    "famous_for": "Apple's Cyclone core in the 2013 A7 was the first 64-bit ARM core shipped in a phone; it caught the industry off guard, and a Qualcomm executive called 64-bit a 'marketing gimmick' before the company walked the remark back.",
+    "why": "Players say A7 or iPhone 5s, not the core's codename.",
+    "views": 561,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "ARM1",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

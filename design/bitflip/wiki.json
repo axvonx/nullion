@@ -1,0 +1,45 @@
+{
+ "cid": "wiki",
+ "prompt": "Name a wiki",
+ "status": "draft",
+ "current": "Susning.nu",
+ "current_views": 0,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "Susning.nu, launched by Lars Aronsson in 2001, was Sweden's biggest early wiki, larger than Swedish Wikipedia at first, and was closed to public editing in April 2004 after it was overwhelmed by vandalism and spam.",
+   "why": "Case against it: outside Sweden it is mostly just obscure, and the story (a wiki killed by vandalism) is fairly generic. Still, almost nobody types it, and the 'open wiki that lost to vandals while Wikipedia survived' lesson is real and checkable, so it narrowly passes."
+  },
+  "contenders": [
+   {
+    "name": "Susning.nu",
+    "kind": "cautionary",
+    "famous_for": "Susning.nu, Sweden's largest early wiki (founded 2001 by Lars Aronsson), was closed to public editing in April 2004 because of uncontrollable vandalism and spam.",
+    "why": "A defunct Swedish-language site almost no non-Swedish player has heard of, so it is essentially never typed.",
+    "views": 0,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Deletionpedia",
+    "kind": "oddity",
+    "famous_for": "Deletionpedia is a wiki made up entirely of articles that were deleted from English Wikipedia, kept as an archive of what Wikipedia threw away.",
+    "why": "Players reach for Wikipedia itself, not its graveyard. It is rare, but Wikipedia-literate players instantly get the joke.",
+    "views": 680,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "WikiCalc",
+    "kind": "other",
+    "famous_for": "WikiCalc (2005) was a wiki-style collaborative spreadsheet written by Dan Bricklin, co-creator of VisiCalc, the first spreadsheet program; it later evolved into SocialCalc.",
+    "why": "A short-lived niche tool nobody types, but its link to the VisiCalc inventor gives a strong reveal.",
+    "views": 151,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Susning.nu",
+  "tricky": true,
+  "tricky_why": "Susning.nu passes only narrowly: its vandalism-shutdown story is real but regional and fairly generic. Deletionpedia (a wiki of Wikipedia's deleted articles) and WikiCalc (Dan Bricklin's wiki spreadsheet) may get a stronger 'great one' reaction from an international audience. The owner should decide whether to keep the confirmed pick."
+ },
+ "role": "claude-opus-5-5"
+}

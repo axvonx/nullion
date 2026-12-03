@@ -1,0 +1,44 @@
+{
+ "cid": "dynamic-programming-problem",
+ "prompt": "Name a dynamic programming problem",
+ "status": "approved",
+ "current": "longest repeating subsequence",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "A minor LCS variant (LCS of a string with itself, excluding same-index matches) known mainly from interview-prep sites.",
+   "why": "Rare, but only because it is obscure: it has no origin, feat, oddity or retold story. It is exactly the minor-variant case the rules exclude."
+  },
+  "contenders": [
+   {
+    "name": "Knuth–Plass line breaking algorithm",
+    "kind": "feat",
+    "famous_for": "Donald Knuth and Michael Plass's 1981 paper 'Breaking Paragraphs into Lines' describes TeX's total-fit algorithm, which uses dynamic programming to choose line breaks for a whole paragraph at once and still sets TeX's paragraphs today.",
+    "why": "Players think of textbook puzzles for DP, not typesetting, so almost nobody types it. Anyone who knows TeX will enjoy it once it is revealed.",
+    "views": 909,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Held–Karp",
+    "kind": "feat",
+    "famous_for": "Held and Karp's 1962 O(n²2ⁿ) dynamic-programming algorithm for the travelling salesman problem is still the best known worst-case exact bound for general TSP after more than 60 years.",
+    "why": "Players know TSP but rarely know this algorithm by name. It is in the spec's mid-tier examples, though, so some strong players will type it.",
+    "views": 1241,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Hirschberg's algorithm",
+    "kind": "feat",
+    "famous_for": "Dan Hirschberg's 1975 algorithm computes a longest common subsequence alignment in linear space instead of quadratic space, by combining DP with divide and conquer.",
+    "why": "Few players know it by name, but its space-saving trick is a well-known lesson in algorithms.",
+    "views": 353,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Knuth–Plass line breaking algorithm",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

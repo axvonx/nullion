@@ -1,0 +1,44 @@
+{
+ "cid": "rust-crate",
+ "prompt": "Name a Rust crate",
+ "status": "approved",
+ "current": "dlv-list",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "dlv-list is a doubly-linked list backed by a vector, used mainly as a transitive dependency of ordered-multimap and rust-ini.",
+   "why": "It is rare because nobody types it, but its only claim is being a niche data structure buried in dependency trees. There is no first, feat, oddity or retold story, so it is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "wycheproof",
+    "kind": "oddity",
+    "famous_for": "It packages the test vectors of Google's Project Wycheproof, which is named after Mount Wycheproof in Australia, billed as the smallest mountain in the world.",
+    "why": "It is a crypto test-vector crate used only by library authors; almost no player would reach for it.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "sha1collisiondetection",
+    "kind": "other",
+    "famous_for": "It is a Rust port of Marc Stevens and Dan Shumow's counter-cryptanalysis library, which detects SHAttered-style SHA-1 collision attacks; Git and Sequoia-PGP use this approach to harden SHA-1.",
+    "why": "It is a specialist security dependency with a long, unguessable name that players never type.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "egg",
+    "kind": "feat",
+    "famous_for": "egg ('e-graphs good') is the e-graph equality-saturation library whose paper won a Distinguished Paper award at POPL 2021.",
+    "why": "It is known in programming-language research circles but almost never named by general Rust users.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "wycheproof",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

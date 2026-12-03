@@ -1,0 +1,44 @@
+{
+ "cid": "image-filter",
+ "prompt": "Name an image filter",
+ "status": "approved",
+ "current": "StackBlur",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "StackBlur was written in 2004 by Mario Klingemann (Quasimondo), who later became a leading AI artist; his 'Memories of Passersby I' sold at Sotheby's in 2019, and his fast Gaussian-blur approximation now ships in countless canvas, Android and Flutter blur libraries.",
+   "why": "Strongest case against: it is only a speed trick that approximates Gaussian blur, and Android or JS developers who use blur libraries may know the name. Even so, ordinary players type 'Gaussian blur' or 'box blur', almost never StackBlur. The story is also real and checkable: a fast filter by an artist who later became famous."
+  },
+  "contenders": [
+   {
+    "name": "StackBlur",
+    "kind": "other",
+    "famous_for": "Mario Klingemann wrote StackBlur in 2004 as a fast Gaussian approximation; he later became a celebrated AI artist whose 'Memories of Passersby I' was auctioned at Sotheby's in 2019.",
+    "why": "A niche optimisation name that only blur-library users would know; players reach for Gaussian or box blur instead.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "EPX",
+    "kind": "first",
+    "famous_for": "Eric Johnston created EPX (Eric's Pixel Expansion) at LucasArts around 1992 to port games to the Mac, and Andrea Mazzoleni later independently reinvented the same algorithm as Scale2x/AdvMAME2x, making EPX the ancestor of pixel-art upscalers.",
+    "why": "Retro-scaling fans type hq2x, xBR or Scale2x; the three-letter original is almost never named.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Riemersma dithering",
+    "kind": "oddity",
+    "famous_for": "Thiadmer Riemersma's dithering spreads quantisation error along a Hilbert space-filling curve instead of scanning the image row by row.",
+    "why": "Dithering answers stop at Floyd-Steinberg, Atkinson or Bayer; this variant is unknown even to most graphics programmers.",
+    "views": 12081,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "StackBlur",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

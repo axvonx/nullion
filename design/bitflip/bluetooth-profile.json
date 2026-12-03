@@ -1,0 +1,45 @@
+{
+ "cid": "bluetooth-profile",
+ "prompt": "Name a Bluetooth profile",
+ "status": "approved",
+ "current": "CSIP",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "CSIP (Coordinated Set Identification Profile) lets LE Audio devices such as a pair of earbuds be recognised and handled as one coordinated set.",
+   "why": "It is rare, but the strongest reading is that it is merely obscure: it is plumbing for pairing earbuds as a set, a minor supporting profile with no first, feat, oddity or retold lesson behind it."
+  },
+  "contenders": [
+   {
+    "name": "ICP",
+    "kind": "oddity",
+    "famous_for": "The Intercom Profile, from Bluetooth's original 'three-in-one phone' vision, let two phones talk directly as walkie-talkies without any cellular network, and was later withdrawn.",
+    "why": "It is a withdrawn legacy profile that players almost never name; the walkie-talkie phone idea is a fun reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "HAP",
+    "kind": "other",
+    "famous_for": "The Hearing Access Profile standardised hearing-aid streaming over LE Audio, replacing proprietary workarounds such as Apple's Made for iPhone hearing aids and Google's ASHA.",
+    "why": "It is a new LE Audio profile; players reach for A2DP and HFP, not hearing-aid specs.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "SYNC",
+    "kind": "first",
+    "famous_for": "The Synchronization Profile carried IrDA's OBEX and IrMC sync model over to Bluetooth, a legacy of infrared PDA-era syncing.",
+    "why": "It is a long-forgotten PDA-era profile that almost nobody types.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "ICP",
+  "tricky": true,
+  "tricky_why": "CSIP fails as merely obscure, and every replacement story is moderate rather than striking. The owner must decide whether ICP's walkie-talkie phone (an oddity) or HAP's standardisation of hearing aids is the better reveal."
+ },
+ "role": "claude-opus-5-5"
+}

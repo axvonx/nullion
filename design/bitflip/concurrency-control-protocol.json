@@ -1,0 +1,44 @@
+{
+ "cid": "concurrency-control-protocol",
+ "prompt": "Name a concurrency control protocol",
+ "status": "approved",
+ "current": "commitment ordering",
+ "current_views": 110,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Yoav Raz (DEC, 1990-92) showed commitment ordering is necessary and sufficient for global serializability across autonomous resource managers that use atomic commitment.",
+   "why": "It is rare, since almost nobody types it, but its claim to fame is a theorem, not a story. The colourful backstory sometimes told about it (Raz's patents and his long promotional Wikipedia edits) is hard to verify cleanly, so a knowledgeable player is more likely to think 'what is that?' than 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "Lehman-Yao B-link protocol",
+    "kind": "feat",
+    "famous_for": "Lehman and Yao's 1981 B-link tree adds right-link pointers so that searches take no locks at all, and PostgreSQL's B-tree indexes (nbtree) implement it to this day.",
+    "why": "Players reach for 2PL, MVCC or OCC. Few remember index-level protocols, but anyone who has read PostgreSQL internals recognises it at once.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Thomas write rule",
+    "kind": "oddity",
+    "famous_for": "Under the Thomas write rule an outdated write is silently thrown away instead of aborting the transaction, and the schedules it allows are view-serializable but not conflict-serializable.",
+    "why": "It is a textbook footnote to timestamp ordering that players rarely name unprompted, and its 'just ignore the write' trick is a memorable reveal.",
+    "views": 33,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Hekaton",
+    "kind": "other",
+    "famous_for": "Microsoft named SQL Server's in-memory OLTP engine Hekaton, Greek for 'hundred', after its goal of a 100x speedup.",
+    "why": "It is known mostly by its product name, In-Memory OLTP, so few players type the codename as a concurrency control protocol.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Lehman-Yao B-link protocol",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

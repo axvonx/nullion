@@ -1,0 +1,45 @@
+{
+ "cid": "top-level-domain",
+ "prompt": "Name a top-level domain",
+ "status": "approved",
+ "current": "tp",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": ".tp, the ccTLD of East Timor (from Portuguese Timor), was run from Ireland by Connect Ireland during the 1999 independence struggle, which reported a hacking attack on it that it blamed on Indonesian sources. The country later moved to .tl, and .tp was removed from the root zone in 2015.",
+   "why": "Case against: a retired ccTLD that most players have never seen, and 'old country code' is obscurity, not a story. Even so, the Dublin-hosted registry caught up in a war over independence is a real, checkable tale. Almost nobody types tp; .yu and .su are the retired TLDs players reach for."
+  },
+  "contenders": [
+   {
+    "name": "tp",
+    "kind": "other",
+    "famous_for": "East Timor's .tp registry was run from Ireland during the 1999 independence crisis, and its operator Connect Ireland reported an attack on it that it attributed to Indonesian sources.",
+    "why": "A retired ccTLD that players rarely know; the familiar retired examples are yu, su and zr.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "ly",
+    "kind": "cautionary",
+    "famous_for": "In 2010 Libya's registry took back the URL shortener vb.ly over content rules, a lesson in the risks of hack domains such as bit.ly on country TLDs.",
+    "why": "Players know bit.ly but rarely name .ly as a TLD in its own right.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "kp",
+    "kind": "oddity",
+    "famous_for": "In 2016 a misconfigured North Korean nameserver allowed a zone transfer, revealing that all of .kp held only about 28 domains.",
+    "why": "North Korea's ccTLD is almost never typed; the tiny leaked zone is a well-known story.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "tp",
+  "tricky": false,
+  "tricky_why": ""
+ },
+ "role": "claude-opus-5-5"
+}

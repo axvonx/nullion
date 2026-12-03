@@ -1,0 +1,44 @@
+{
+ "cid": "elliptic-curve",
+ "prompt": "Name an elliptic curve",
+ "status": "approved",
+ "current": "BW6-633",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "BW6-633 is a pairing-friendly outer curve over BLS24-315 from El Housni and Guillevic's work on SNARK-friendly 2-chains of curves.",
+   "why": "It is certainly rare, but it is merely obscure: a later size variant of the BW6-761 idea with no first, feat or oddity of its own. BW6-761 holds the origin story as the first BW6 curve built for one-layer proof composition."
+  },
+  "contenders": [
+   {
+    "name": "FourQ",
+    "kind": "feat",
+    "famous_for": "FourQ (Costello and Longa, Microsoft Research, 2015) uses a four-dimensional scalar decomposition over a Mersenne-prime field and was the fastest known curve at the 128-bit security level when it was published.",
+    "why": "Players reach for P-256, secp256k1 and Curve25519. A record-setting Microsoft curve outside every major standard is rarely typed, and experts recognise it as soon as it is revealed.",
+    "views": 49,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "BW6-761",
+    "kind": "first",
+    "famous_for": "BW6-761 (El Housni and Guillevic, 2020) was the first BW6 curve, built so that its subgroup order matches BLS12-377's base field, which enables efficient one-layer SNARK proof composition (Zexe/Celo).",
+    "why": "It is known only to zero-knowledge specialists, and even they tend to type BLS12-381 or BN254 first.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Curve1174",
+    "kind": "other",
+    "famous_for": "Curve1174 was introduced in the 2013 Elligator paper by Bernstein, Hamburg, Krasnova and Lange as a curve whose points can be encoded as strings indistinguishable from uniform random, to resist censorship.",
+    "why": "It sits in the SafeCurves list, but almost no player types it ahead of Curve25519 or Curve448.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "FourQ",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

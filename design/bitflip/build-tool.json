@@ -1,0 +1,44 @@
+{
+ "cid": "build-tool",
+ "prompt": "Name a build tool",
+ "status": "approved",
+ "current": "icmake",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "icmake is Frank Brokken's make alternative from the University of Groningen; it writes build scripts in a C-like language that it compiles to bytecode.",
+   "why": "It is rare, since almost nobody types it, but that is just obscurity. A make-like tool with C-like scripts is a design detail, not a story people retell, and few players would say 'oh, great one' on seeing it."
+  },
+  "contenders": [
+   {
+    "name": "redo",
+    "kind": "oddity",
+    "famous_for": "Daniel J. Bernstein designed redo and published only its design notes on cr.yp.to, without ever releasing code; Avery Pennarun (apenwarr) and others later built working versions from those notes.",
+    "why": "Players type make, Ninja or Bazel. redo has no big ecosystem, but knowledgeable players recognise djb's name and the oddity of a build system that existed only as a spec.",
+    "views": 1520,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Imake",
+    "kind": "oddity",
+    "famous_for": "Imake, the X Window System's build tool, generated Makefiles by running Imakefile templates through the C preprocessor.",
+    "why": "It is a legacy X11 tool that modern players don't reach for, but its preprocessor-abuse approach is a well-known piece of Unix folklore.",
+    "views": 100,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Shake",
+    "kind": "other",
+    "famous_for": "Shake is Neil Mitchell's build system written as a Haskell library, presented in the ICFP 2012 paper 'Shake Before Building' and used in production at Standard Chartered.",
+    "why": "Only people who know Haskell or build-systems research have heard of it, so almost no one types it.",
+    "views": 294,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "redo",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

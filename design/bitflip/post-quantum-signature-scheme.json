@@ -1,0 +1,45 @@
+{
+ "cid": "post-quantum-signature-scheme",
+ "prompt": "Name a post-quantum signature scheme",
+ "status": "approved",
+ "current": "SQIsign",
+ "current_views": 175,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "SQIsign has the smallest combined public-key-plus-signature size of any NIST post-quantum signature candidate (about 65-byte keys and under 200-byte signatures at level I), and it is isogeny-based, a family many considered dead after SIKE was broken in 2022.",
+   "why": "Weak on rarity: the spec puts it in the top example tier beside ML-DSA, Falcon and SPHINCS+, and players who follow post-quantum cryptography know it as the headline isogeny scheme. Weak on story: 'tiny signatures' is a size record more than a tale. It still passes because casual players rarely reach for an isogeny scheme, and the record size plus surviving the isogeny crash is a real, checkable story."
+  },
+  "contenders": [
+   {
+    "name": "SQIsign",
+    "kind": "feat",
+    "famous_for": "SQIsign has the smallest combined public key and signature of any NIST post-quantum signature candidate, and it survived as an isogeny scheme after the 2022 break of SIKE.",
+    "why": "Players who are not cryptographers do not type isogeny schemes; ML-DSA, Falcon and SPHINCS+ dominate.",
+    "views": 175,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Rainbow",
+    "kind": "cautionary",
+    "famous_for": "Rainbow was a NIST round-3 finalist until Ward Beullens recovered its level-1 secret key in about 53 hours on a laptop, in the 2022 paper 'Breaking Rainbow Takes a Weekend on a Laptop'.",
+    "why": "It was dropped from standardization, so players naming current schemes reach for ML-DSA, Falcon or SPHINCS+, not a dead finalist.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "NTRUSign",
+    "kind": "cautionary",
+    "famous_for": "Nguyen and Regev's 2006 'Learning a Parallelepiped' attack recovered NTRUSign (and GGH) secret keys just from a transcript of signatures, a classic lesson that drove later lattice signatures to use Gaussian sampling or rejection sampling.",
+    "why": "It is a pre-NIST, largely abandoned scheme that few players would recall.",
+    "views": 70,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "SQIsign",
+  "tricky": true,
+  "tricky_why": "SQIsign passes, but it sits in the spec's most-typed example tier and its story is a size record. Rainbow's weekend-on-a-laptop break of a NIST finalist is the stronger story, though Rainbow is also fairly well known among players who follow post-quantum news. The owner must decide whether to keep SQIsign or switch to Rainbow."
+ },
+ "role": "claude-opus-5-5"
+}

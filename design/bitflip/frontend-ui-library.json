@@ -1,0 +1,44 @@
+{
+ "cid": "frontend-ui-library",
+ "prompt": "Name a front-end UI library",
+ "status": "approved",
+ "current": "ChocolateChip-JS",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "ChocolateChip-JS was a small jQuery-style mobile UI framework by Robert Biggs that mimicked native iOS and Android interface styles.",
+   "why": "It is certainly rare, but nothing about it is a first, a feat, an oddity or a famous failure. It was one of many 2010s mobile-web kits that imitated native styles, so revealing it would get 'what is that?', not 'oh, great one'. That is obscurity without a story."
+  },
+  "contenders": [
+   {
+    "name": "Hyperapp",
+    "kind": "feat",
+    "famous_for": "Hyperapp shipped a complete view layer with a virtual DOM and state management in about 1 kB of minified, gzipped JavaScript.",
+    "why": "Players reach for React, Vue, Svelte or Preact. Hyperapp is a cult micro-framework few would type, but its tiny-size feat is easy to appreciate once revealed.",
+    "views": null,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Inferno",
+    "kind": "other",
+    "famous_for": "Inferno was a React-like library built to top virtual-DOM benchmarks, and its creator Dominic Gannaway was hired onto Facebook's React core team.",
+    "why": "Known mainly to performance enthusiasts and rarely typed. 'The React rival whose author React hired' is a story people retell.",
+    "views": 959,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Polymer",
+    "kind": "other",
+    "famous_for": "Polymer was Google's early web-components library, and YouTube's 2017 desktop redesign was built on it.",
+    "why": "Mostly forgotten since its deprecation in favour of Lit, so it is seldom typed. The YouTube connection makes it recognisable once revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Hyperapp",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,45 @@
+{
+ "cid": "graph-algorithm",
+ "prompt": "Name a graph algorithm",
+ "status": "approved",
+ "current": "Gomory-Hu tree",
+ "current_views": 257,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "Gomory and Hu showed in 1961 that the minimum cuts between all pairs of vertices in an undirected graph can be encoded in a single weighted tree, built with only n-1 max-flow computations instead of one for each of the n(n-1)/2 pairs.",
+   "why": "Strongest case against: it is an advanced flow topic, so a player may see only a niche construction rather than a story, and flow enthusiasts who know it might type it. Still, almost no one reaches for it over Ford-Fulkerson or Dinic. The 'all pairwise cuts fit in one tree' result is a genuine, checkable surprise, so it is rare and notable."
+  },
+  "contenders": [
+   {
+    "name": "Gomory-Hu tree",
+    "kind": "feat",
+    "famous_for": "A single tree built from only n-1 max-flow runs encodes the minimum cut between every pair of vertices in an undirected graph (Gomory and Hu, 1961).",
+    "why": "It sits in specialist flow theory, far below the textbook flow answers that players type.",
+    "views": 257,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Borůvka's algorithm",
+    "kind": "first",
+    "famous_for": "Otakar Borůvka published the first minimum spanning tree algorithm in 1926, to design an efficient electrical network for Moravia, decades before Kruskal (1956) and Prim (1957).",
+    "why": "Players type Kruskal or Prim for spanning trees. Borůvka is less known, though it is taught in some algorithms courses.",
+    "views": 1070,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "FKT algorithm",
+    "kind": "feat",
+    "famous_for": "Born from Kasteleyn's 1961 work on the dimer problem in statistical physics, it counts the perfect matchings of a planar graph in polynomial time, even though counting perfect matchings in general graphs is #P-complete.",
+    "why": "It comes from physics and counting complexity, so ordinary players almost never type it.",
+    "views": 171,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Gomory-Hu tree",
+  "tricky": true,
+  "tricky_why": "Gomory-Hu passes. Borůvka arguably has the stronger and more retellable story (the first MST algorithm, created for an electrical grid). However, it is somewhat more likely to be typed by players who studied MSTs. The owner should decide whether a stronger story outweighs slightly lower rarity."
+ },
+ "role": "claude-opus-5-5"
+}

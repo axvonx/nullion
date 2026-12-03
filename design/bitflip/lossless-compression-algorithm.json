@@ -1,0 +1,44 @@
+{
+ "cid": "lossless-compression-algorithm",
+ "prompt": "Name a lossless compression algorithm",
+ "status": "approved",
+ "current": "Tunstall coding",
+ "current_views": 70,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Tunstall coding, from Brian Tunstall's 1967 MIT thesis, is the variable-to-fixed counterpart of Huffman coding.",
+   "why": "It is rare, but the story is thin. 'The dual of Huffman' is a textbook classification, not a story a player would enjoy on reveal. It is obscure rather than notable."
+  },
+  "contenders": [
+   {
+    "name": "LZS",
+    "kind": "other",
+    "famous_for": "Stac Electronics' Lempel-Ziv-Stac compression, used in Stacker, was at the centre of Stac v. Microsoft, where a 1994 jury awarded Stac about $120 million over MS-DOS 6's DoubleSpace.",
+    "why": "Almost nobody names LZS when asked for a compression algorithm, but the Stacker vs. DoubleSpace lawsuit is well-known PC lore.",
+    "views": 211,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Shorten",
+    "kind": "other",
+    "famous_for": "Tony Robinson's Shorten (.shn) was the standard lossless format of the live-concert taping and trading community, including Grateful Dead and etree.org trades, before FLAC replaced it.",
+    "why": "FLAC is the lossless audio answer players reach for. Shorten is forgotten by most, though trading circles remember it.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Zopfli",
+    "kind": "feat",
+    "famous_for": "Google's Zopfli, named after a Swiss bread, produces standard DEFLATE output a few percent smaller than zlib's maximum setting, at the cost of running roughly 80 times slower.",
+    "why": "Players type DEFLATE or gzip, not the exhaustive encoder that squeezes extra bytes out of the same format.",
+    "views": 809,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "LZS",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,45 @@
+{
+ "cid": "language-feature",
+ "prompt": "Name a programming language feature",
+ "status": "approved",
+ "current": "generator-based coroutine",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "other",
+   "famous_for": "Python built its first asyncio coroutines on generators (PEP 342, then yield from in PEP 380), deprecated the @asyncio.coroutine decorator in 3.8 and removed it in 3.11.",
+   "why": "Strongest case against: it is a minor variant of 'coroutine' and 'generator', which players do type. Its only story is a deprecated Python API, so the reveal gets 'oh, the old asyncio way', not 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "macro hygiene",
+    "kind": "first",
+    "famous_for": "Hygienic macro expansion was introduced by Kohlbecker, Friedman, Felleisen and Duba in their 1986 paper 'Hygienic Macro Expansion' for Scheme, the origin of the term.",
+    "why": "Players type 'macros'; naming the hygiene property is a Lisp/Rust insider's answer few reach for.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "concept-based polymorphism",
+    "kind": "other",
+    "famous_for": "Sean Parent of Adobe popularised the technique in his GoingNative 2013 talk 'Inheritance Is the Base Class of Evil', which showed polymorphism without inheritance through type erasure.",
+    "why": "It is a C++ idiom name almost no one types; most players say 'polymorphism' or 'inheritance'.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "algebraic effects",
+    "kind": "other",
+    "famous_for": "Effect handlers from Plotkin and Pretnar's research shipped in OCaml 5.0 (2022), and Dan Abramov's 2019 post 'Algebraic Effects for the Rest of Us' cited them as a mental model for React Hooks and Suspense.",
+    "why": "It is research-flavoured and rarely typed outside PL circles, though it is trendy among enthusiasts.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "macro hygiene",
+  "tricky": true,
+  "tricky_why": "Macro hygiene has the cleanest checkable 'first', but Lisp/Rust fans might type it to show off. Concept-based polymorphism is rarer and its talk title makes a delightful reveal, but its story is a talk, not an origin. The owner should pick between them."
+ },
+ "role": "claude-opus-5-5"
+}

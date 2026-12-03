@@ -1,0 +1,44 @@
+{
+ "cid": "error-code",
+ "prompt": "Name an error-detecting or error-correcting code",
+ "status": "approved",
+ "current": "Hagelbarger code",
+ "current_views": 10,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "D. W. Hagelbarger's 1959 Bell System Technical Journal paper described recurrent (convolutional) codes for correcting burst errors.",
+   "why": "Strongest case against: it is very rare, but merely obscure. The code is one of several early burst-correcting convolutional codes and has no clear first, feat or oddity claim of its own. Hagelbarger's real fame is his mind-reading machine (SEER) at Bell Labs, which Shannon answered with his own, and that story belongs to the man, not the code. A revealed player would think 'what is that?', not 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "Nordstrom-Robinson code",
+    "kind": "feat",
+    "famous_for": "Found in 1967 by Alan Nordstrom, then a high-school student working with John P. Robinson, it is a nonlinear (16, 256, 6) binary code with more codewords than any linear code of the same length and distance.",
+    "why": "Only coding theorists know it, so almost nobody types it. The high-schooler origin, and a nonlinear code beating every linear code, make a story people enjoy on reveal.",
+    "views": 62,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Cross-interleaved Reed–Solomon coding",
+    "kind": "feat",
+    "famous_for": "CIRC is the error-correction scheme of the audio CD: it corrects burst errors of about 4,000 bits (roughly 2.5 mm of track) and conceals longer ones, which is why scratched CDs still play.",
+    "why": "Players type plain Reed-Solomon, not the CD's interleaved variant. Most tech-literate players have heard the scratched-CD story and will recognise it once it is revealed.",
+    "views": 289,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Goppa code",
+    "kind": "other",
+    "famous_for": "Binary Goppa codes are the hidden structure in Robert McEliece's 1978 public-key cryptosystem, which survives today as Classic McEliece, a post-quantum candidate.",
+    "why": "It is an advanced algebraic code that almost no one types. Its role at the heart of a cryptosystem that has stood since 1978 is a well-known crossover story.",
+    "views": 166,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Nordstrom-Robinson code",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "linux-kernel-thread",
+ "prompt": "Name a Linux kernel thread",
+ "status": "approved",
+ "current": "kpsmoused",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "kpsmoused is the workqueue thread the psmouse driver creates to handle PS/2 mouse protocol detection and resync.",
+   "why": "It is rare, but merely obscure. Its only 'story' is that it serves the PS/2 mouse, which is just what it does, not a first, feat, oddity or lesson. Since the 2.6.36 workqueue rework it is an ordered workqueue without WQ_MEM_RECLAIM, so it no longer shows up as its own thread in ps. A reveal draws 'huh, a mouse thread' rather than 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "idle_inject",
+    "kind": "oddity",
+    "famous_for": "The idle_inject kernel threads (drivers/powercap/idle_inject.c) cool an overheating CPU by forcing it to run idle cycles, so their whole job is to make the CPU do nothing.",
+    "why": "It only appears on systems that use idle-injection thermal cooling and is absent from common ps listings and textbooks, so almost nobody types it, but the 'do nothing on purpose' twist lands instantly.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "rcu_tasks_rude_kthread",
+    "kind": "oddity",
+    "famous_for": "Paul McKenney named the 'Tasks Rude RCU' flavour rude because it forces a context switch on every online CPU to end a grace period, and the kernel source keeps that name.",
+    "why": "It is a niche RCU variant that only RCU-aware developers know, yet the kernel shipping a thread officially called 'rude' is a memorable reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "kmemleak",
+    "kind": "oddity",
+    "famous_for": "The kmemleak thread finds kernel memory leaks by periodically scanning memory in a way the kernel docs describe as similar to a tracing garbage collector, but it reports orphaned blocks instead of freeing them.",
+    "why": "It only exists on debug kernels built with CONFIG_DEBUG_KMEMLEAK, so ordinary players never see it. A garbage collector running inside a C kernel is a satisfying reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "idle_inject",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

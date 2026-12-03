@@ -1,0 +1,44 @@
+{
+ "cid": "mcmc-sampling-algorithm",
+ "prompt": "Name an MCMC sampling algorithm",
+ "status": "approved",
+ "current": "preconditioned Crank–Nicolson algorithm",
+ "current_views": 152,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "feat",
+   "famous_for": "pCN (Neal 1998; popularised by Cotter, Roberts, Stuart and White in 2013) is defined on function space, so its acceptance rate does not collapse as the discretisation of an infinite-dimensional Gaussian-prior target is refined.",
+   "why": "It is certainly rare: almost no one outside inverse problems or Gaussian-process work would type it. But the story is a technical property of one proposal tweak, dimension-robust acceptance, not something a general knowledgeable player would retell or enjoy on reveal. It reads as an obscure variant, which is exactly the 'obscurity is not a story' failure."
+  },
+  "contenders": [
+   {
+    "name": "Coupling from the past",
+    "kind": "feat",
+    "famous_for": "Propp and Wilson's 1996 coupling from the past runs coupled Markov chains backwards in time until they coalesce, giving perfectly exact samples from the stationary distribution, which they demonstrated on the Ising model at its critical temperature.",
+    "why": "It is a perfect-simulation trick rather than a textbook sampler, so players naming MCMC methods almost never reach for it, yet 'MCMC with no burn-in error at all' is a well-known, enjoyable reveal.",
+    "views": 89,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Exchange algorithm",
+    "kind": "feat",
+    "famous_for": "Murray, Ghahramani and MacKay's 2006 exchange algorithm samples 'doubly intractable' posteriors whose likelihood has an unknown normalising constant by simulating auxiliary data so that the unknown constants cancel in the acceptance ratio.",
+    "why": "It is a niche specialist method that is absent from standard MCMC lists, and its trick of cancelling an uncomputable constant is memorable once explained.",
+    "views": 5092,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Demon algorithm",
+    "kind": "oddity",
+    "famous_for": "Creutz's 1983 demon algorithm samples the microcanonical ensemble by letting a single extra degree of freedom, the 'demon', carry a small energy purse that it trades with the system on each move.",
+    "why": "It is an old lattice-physics method that statistics-trained players never type, and its whimsical Maxwell-style demon gives it a story.",
+    "views": 127,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Coupling from the past",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

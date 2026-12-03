@@ -1,0 +1,44 @@
+{
+ "cid": "ide",
+ "prompt": "Name an IDE",
+ "status": "approved",
+ "current": "juCi++",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "juCi++ is a lightweight open-source C++ IDE written in C++ with gtkmm, developed at the University of Bergen.",
+   "why": "It is certainly rare, since almost no player would type it. The strongest case against it is that it has no story. It is a small modern IDE with no first, feat, oddity or famous failure attached, so revealing it would get 'what is that?' rather than 'oh, great one'. That is obscurity, not notability."
+  },
+  "contenders": [
+   {
+    "name": "Interlisp-D",
+    "kind": "first",
+    "famous_for": "Interlisp, the Xerox PARC environment that Interlisp-D carried onto the D-machine workstations, introduced Warren Teitelman's DWIM ('Do What I Mean'), which automatically corrected the programmer's spelling and other errors as they typed.",
+    "why": "It is a 1980s Xerox Lisp-machine environment that almost no player would think of, yet knowledgeable players love the DWIM story once it is revealed.",
+    "views": 215,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Squeak",
+    "kind": "other",
+    "famous_for": "Squeak was created at Apple in 1996 by a team that included Alan Kay and Dan Ingalls, its virtual machine was written in Smalltalk and translated to C, and the original Scratch was built on it.",
+    "why": "Players reach for Eclipse, Visual Studio or VS Code. A Smalltalk environment is a deep cut, but its Alan Kay and Scratch connections give it a clear story.",
+    "views": 870,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Kylix",
+    "kind": "cautionary",
+    "famous_for": "Kylix was Borland's 2001 port of Delphi and C++Builder to Linux, and it was abandoned after a few releases following weak sales.",
+    "why": "It was a short-lived product that few remember, so it is rarely typed, and it is a well-known lesson about commercial developer tools on Linux.",
+    "views": 181,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Interlisp-D",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

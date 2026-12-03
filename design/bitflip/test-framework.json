@@ -1,0 +1,44 @@
+{
+ "cid": "test-framework",
+ "prompt": "Name a test framework",
+ "status": "approved",
+ "current": "HTF",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "HTF (Haskell Test Framework) uses a preprocessor, htfpp, to collect test functions automatically, and it combines HUnit and QuickCheck tests in one runner.",
+   "why": "It is rare, since few players outside Haskell would type it. But the case against it is strong: test discovery through a preprocessor is a routine implementation detail, not a first, feat, oddity or retold lesson. That makes it merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "Pester",
+    "kind": "other",
+    "famous_for": "Pester, the community-built PowerShell test framework, was bundled with Windows 10, an early case of Microsoft shipping a community open-source project inside Windows itself.",
+    "why": "Outside PowerShell circles almost nobody thinks of it. General players reach for pytest, JUnit or Jest, but many sysadmins will recognise it once it is revealed.",
+    "views": null,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Sharness",
+    "kind": "other",
+    "famous_for": "Sharness is Git's own shell test library (t/test-lib.sh) extracted into a standalone, reusable harness.",
+    "why": "It is a niche shell harness that players almost never type. The Git connection gives an instant 'oh, nice' moment.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "DejaGnu",
+    "kind": "other",
+    "famous_for": "DejaGnu, a pun on 'déjà vu', is the GNU harness built on Tcl and Expect that drives the GCC and GDB testsuites.",
+    "why": "It is old GNU infrastructure that few players name, but anyone who has built GCC knows it.",
+    "views": 42,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Pester",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

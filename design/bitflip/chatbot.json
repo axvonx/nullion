@@ -1,0 +1,44 @@
+{
+ "cid": "chatbot",
+ "prompt": "Name a chatbot or AI assistant",
+ "status": "approved",
+ "current": "Robot Monk Xian'er",
+ "current_views": 87,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Xian'er is a robot monk built by Longquan Monastery in Beijing and unveiled in 2015; it answers visitors' questions about Buddhism by voice and also chats through WeChat.",
+   "why": "Strongest case against: it is a regional novelty, and its replies are mostly canned, so it could look merely obscure. Strongest case for rarity being a problem: it went viral in 2016, but only briefly and mostly in China. Verdict: Western players essentially never type it, and the story is concrete and memorable. A Buddhist temple deploying a robot monk as a chatbot is a genuine oddity, not just obscurity."
+  },
+  "contenders": [
+   {
+    "name": "Robot Monk Xian'er",
+    "kind": "oddity",
+    "famous_for": "Longquan Monastery in Beijing built Xian'er, a robot monk that answers questions about Buddhism in conversation, and unveiled it in 2015.",
+    "why": "It is almost unknown outside Chinese media and never appears in standard chatbot histories, so players don't reach for it.",
+    "views": 87,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Racter",
+    "kind": "first",
+    "famous_for": "Racter was credited as the author of the 1984 book 'The Policeman's Beard Is Half Constructed', billed as the first book written by a computer.",
+    "why": "It is a 1980s microcomputer curiosity that trivia players rarely recall next to ELIZA or PARRY, but the book story makes it instantly appealing once revealed.",
+    "views": 446,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Eugene Goostman",
+    "kind": "other",
+    "famous_for": "In 2014, at a Royal Society event, Eugene Goostman was announced as the first chatbot to pass the Turing test by posing as a 13-year-old Ukrainian boy, a claim that was widely disputed.",
+    "why": "The headline was briefly famous, but few players remember the bot's name when asked for a chatbot.",
+    "views": 1498,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Robot Monk Xian'er",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

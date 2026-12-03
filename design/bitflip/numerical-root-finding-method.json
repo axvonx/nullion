@@ -1,0 +1,44 @@
+{
+ "cid": "numerical-root-finding-method",
+ "prompt": "Name a numerical root-finding method",
+ "status": "approved",
+ "current": "Splitting circle method",
+ "current_views": 20,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "Arnold Schönhage introduced the splitting circle method in his 1982 report 'The fundamental theorem of algebra in terms of computational complexity', where it gave near-optimal complexity bounds for finding all roots of a polynomial, and PARI/GP's polroots is built on it.",
+   "why": "Strongest case against: it is a theoretical complexity result that most numerical analysts never use, so its story could be dismissed as plain obscurity. But the fundamental-theorem-of-algebra framing and a real implementation in PARI/GP give it a checkable hook. Almost no player types it: it is absent from intro textbooks, SciPy, and Numerical Recipes."
+  },
+  "contenders": [
+   {
+    "name": "Splitting circle method",
+    "kind": "feat",
+    "famous_for": "Schönhage's 1982 splitting circle method gave near-optimal complexity bounds for computing all roots of a polynomial, framed as the fundamental theorem of algebra in terms of computational complexity, and PARI/GP's polroots uses it.",
+    "why": "A research-level complex-analysis method that is not taught in standard numerical-methods courses and not exposed in mainstream libraries.",
+    "views": 20,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Graeffe's method",
+    "kind": "other",
+    "famous_for": "The root-squaring method was found independently three times within about a decade, by Dandelin (1826), Lobachevsky (1834) and Graeffe (1837), so it is also called the Dandelin–Graeffe or Lobachevsky method.",
+    "why": "It was a pre-computer hand-calculation technique that disappeared from modern curricula, so few players reach for it.",
+    "views": 145,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "ITP method",
+    "kind": "first",
+    "famous_for": "The ITP method (Oliveira and Takahashi, ACM TOMS 2020) was presented as the first method that keeps bisection's worst-case optimality while converging superlinearly on average.",
+    "why": "It dates from 2020 and is absent from classic textbooks, so even well-read players rarely know it.",
+    "views": 230,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Splitting circle method",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

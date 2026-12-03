@@ -1,0 +1,44 @@
+{
+ "cid": "garbage-collection-algorithm",
+ "prompt": "Name a garbage collection algorithm",
+ "status": "approved",
+ "current": "Train algorithm",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Hudson and Moss's 1992 algorithm splits the mature heap into fixed-size 'cars' grouped into 'trains', so even huge cyclic garbage is reclaimed a car at a time; it shipped as HotSpot's incremental (-Xincgc) collector and was later dropped.",
+   "why": "Strongest case against: it is a Jones and Lins textbook entry whose only hook is the metaphor. Even so, few players type it; they reach for mark-sweep, generational, G1 or ZGC. The cars-and-trains design and its brief life in HotSpot make a story a knowledgeable player enjoys once it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "Train algorithm",
+    "kind": "oddity",
+    "famous_for": "Hudson and Moss's 1992 algorithm organises the mature heap into 'cars' coupled into 'trains' to collect cyclic garbage incrementally, and it briefly shipped in Sun's HotSpot JVM.",
+    "why": "It is a literature name that players rarely recall, unlike mark-sweep or generational collection.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Deutsch-Schorr-Waite algorithm",
+    "kind": "feat",
+    "famous_for": "Schorr and Waite (1967), and Deutsch independently, marked the whole heap with no stack at all by temporarily reversing pointers in place as the traversal descends and restoring them on the way back.",
+    "why": "It is a marking technique known mainly to GC specialists and almost never typed as an answer.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Baker's algorithm",
+    "kind": "first",
+    "famous_for": "Henry Baker's 1978 incremental copying collector was the first real-time garbage collector with bounded pause times, using a read barrier to copy objects lazily.",
+    "why": "Players name Cheney or semispace copying; Baker's real-time variant is rarely remembered by name.",
+    "views": 770,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Train algorithm",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

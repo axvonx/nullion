@@ -1,0 +1,45 @@
+{
+ "cid": "design-pattern",
+ "prompt": "Name a design pattern",
+ "status": "approved",
+ "current": "Twin",
+ "current_views": 295,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Twin is Hanspeter Mössenböck's 1999 pattern for emulating multiple inheritance in single-inheritance languages such as Java by pairing two linked objects.",
+   "why": "It is rare, but the story is thin: a workaround for missing multiple inheritance describes what it does, not a first, feat, oddity or lesson, so the reveal prompts 'what is that?' rather than 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "Strangler Fig",
+    "kind": "other",
+    "famous_for": "Martin Fowler named it in 2004 after the strangler fig vines he saw in Queensland's rainforest, which grow around a host tree until they replace it, as a metaphor for gradually replacing a legacy system.",
+    "why": "It is a migration and architecture pattern outside the GoF catalogue, so ordinary players reaching for Singleton or Observer rarely type it, though enterprise architects may.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Monostate",
+    "kind": "oddity",
+    "famous_for": "Its best-known Python form is Alex Martelli's 'Borg' recipe, named after Star Trek's hive mind: instances share all their state, so they behave as one.",
+    "why": "Players type Singleton. Its obscure cousin Monostate is almost never offered, but the Borg nickname lands well with Python people.",
+    "views": null,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Naked Objects",
+    "kind": "other",
+    "famous_for": "It was the subject of Richard Pawson's 2004 PhD thesis, whose foreword was written by Trygve Reenskaug, the inventor of MVC.",
+    "why": "It is a niche architectural pattern that almost no one names, but the link to MVC's inventor gives it a story.",
+    "views": null,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Strangler Fig",
+  "tricky": true,
+  "tricky_why": "Strangler Fig has the strongest and most retold story, but it is common in microservices-migration talk, so architect-minded players may type it. Monostate (the Borg) is rarer and still fun. The owner should decide whether Strangler Fig is rare enough."
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,45 @@
+{
+ "cid": "instruction-set-architecture",
+ "prompt": "Name an instruction set architecture",
+ "status": "approved",
+ "current": "MMIX",
+ "current_views": 518,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "MMIX is the 64-bit RISC architecture Donald Knuth designed for The Art of Computer Programming, replacing the original MIX machine used in its examples since the 1960s.",
+   "why": "Case against: it appears as a teaching-ISA example in the spec, and Knuth fans or CS graduates may type it, so it is not truly unknown. Even so, almost no player reaches for a book-only architecture over x86, ARM or a real chip, and the Knuth/TAOCP story lands immediately when it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "MMIX",
+    "kind": "first",
+    "famous_for": "MMIX is the 64-bit RISC architecture Donald Knuth designed for The Art of Computer Programming, replacing the original MIX machine used in its examples since the 1960s.",
+    "why": "Players type real shipping chips; an architecture that exists mainly in Knuth's books rarely comes to mind.",
+    "views": 518,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Intel iAPX 432",
+    "kind": "cautionary",
+    "famous_for": "Intel's 1981 iAPX 432 was a capability-based, object-oriented architecture with hardware support for objects and garbage collection, aimed at Ada, and it failed commercially because it ran far slower than contemporary chips like the 80286.",
+    "why": "Intel players think x86; Intel's ambitious failed non-x86 architecture is a deep cut that experts recognise and enjoy.",
+    "views": 1448,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Transputer",
+    "kind": "oddity",
+    "famous_for": "INMOS's 1980s Transputer put serial communication links on the chip so many processors could be wired directly into parallel arrays, and it was designed together with the Occam language.",
+    "why": "It is remembered mostly in British and parallel-computing circles, so players rarely name it as an ISA.",
+    "views": 1131,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "MMIX",
+  "tricky": true,
+  "tricky_why": "MMIX passes and is the confirmed pick, but the iAPX 432 has an arguably stronger and more retold cautionary story and is probably typed even less often. The owner should decide whether to keep MMIX or switch to the iAPX 432."
+ },
+ "role": "claude-opus-5-5"
+}

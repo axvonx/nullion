@@ -1,0 +1,45 @@
+{
+ "cid": "matrix-factorization",
+ "prompt": "Name a matrix factorization",
+ "status": "approved",
+ "current": "CS decomposition",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "The cosine-sine (CS) decomposition is the standard tool for splitting an arbitrary n-qubit unitary into quantum gates in circuit synthesis (Möttönen et al., 2004). Paige and Wei's 1994 history traced its idea back to Camille Jordan's 1875 work on angles between subspaces.",
+   "why": "Merely-obscure case: it is a niche tool for partitioned orthogonal matrices that almost nobody outside numerical analysis has heard of, and its 'story' is a citation trail rather than a tale. Not-rare case: weak, since it is absent from intro courses and players will not type it. Verdict: it is rare, and the quantum-compilation link plus the 1875 Jordan lineage give a knowledgeable player a real 'oh, nice' moment, so it passes, if thinly."
+  },
+  "contenders": [
+   {
+    "name": "CS decomposition",
+    "kind": "other",
+    "famous_for": "The CS decomposition is the workhorse for decomposing arbitrary multi-qubit unitaries into quantum circuits (Möttönen et al., 2004), and its roots trace to Camille Jordan's 1875 work on angles between subspaces (Paige & Wei, 1994).",
+    "why": "Graduate-level numerical linear algebra and missing from standard textbooks' headline lists, so it is almost never typed.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Funk SVD",
+    "kind": "other",
+    "famous_for": "Funk SVD comes from a 2006 Netflix Prize blog post, 'Try This at Home', by 'Simon Funk' (pseudonym of Brandyn Webb). It is not actually an SVD: there is no orthogonality and it is fitted by gradient descent on known ratings. It launched the matrix-factorization approach that dominated the Prize.",
+    "why": "Recommender-system folklore rather than a linear-algebra textbook name. Players reach for SVD, NMF or ALS first.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Weyr canonical form",
+    "kind": "oddity",
+    "famous_for": "Eduard Weyr published the Weyr form in 1885 as a dual of the Jordan form. It was largely forgotten for over a century, then revived by Clark, O'Meara and Vinsonhaler's 2011 book, which shows it beats Jordan form for problems involving commuting matrices.",
+    "why": "Everyone types Jordan normal form. Almost no one knows its overlooked twin.",
+    "views": 74,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "CS decomposition",
+  "tricky": true,
+  "tricky_why": "The current pick passes but its story is thin and technical. Funk SVD has a livelier, widely retold story (a pseudonymous Netflix Prize blog post, plus a name that is a misnomer), though ML-savvy players may occasionally type it. The owner should decide whether to keep CS decomposition or swap to Funk SVD."
+ },
+ "role": "claude-opus-5-5"
+}

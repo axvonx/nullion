@@ -1,0 +1,45 @@
+{
+ "cid": "string-similarity-measure",
+ "prompt": "Name a string similarity measure",
+ "status": "approved",
+ "current": "Strike a Match",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Simon White's 'How to Strike a Match' article (Catalysoft) describes the Sorensen-Dice coefficient over adjacent character pairs, and the popular npm package string-similarity implements it.",
+   "why": "It is rare, since almost nobody types it. The strongest case against it is that it has no story of its own: it is a blog-post name for bigram Dice, a minor variant of a textbook measure. Its wide reuse in a JavaScript package is popularity, not an origin, feat, oddity or lesson, so a knowledgeable player is more likely to think 'that's just Dice' than 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "Normalized compression distance",
+    "kind": "feat",
+    "famous_for": "Cilibrasi and Vitanyi's 2005 'Clustering by Compression' used off-the-shelf compressors with NCD to rebuild a mammal phylogeny from mitochondrial DNA without domain knowledge, and a viral 2023 ACL Findings paper claimed gzip plus NCD with nearest neighbours rivalled BERT at text classification before critics showed its accuracy was inflated by how it scored k-NN ties.",
+    "why": "Most players reach for edit distances or Jaccard and don't think of a compressor as a similarity measure, but ML-literate players will recognise the 'gzip beats BERT' episode once it is revealed.",
+    "views": 167,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Normalized information distance",
+    "kind": "oddity",
+    "famous_for": "NID (Li, Chen, Li, Ma and Vitanyi, 'The Similarity Metric', 2004) is defined via Kolmogorov complexity and is therefore uncomputable; NCD exists as a practical approximation of it.",
+    "why": "Very rarely typed outside algorithmic information theory, and 'a similarity measure no program can compute' is a memorable twist.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Ratcliff/Obershelp",
+    "kind": "other",
+    "famous_for": "Published as 'gestalt pattern matching' in Dr. Dobb's Journal in 1988, it is the algorithm behind Python's difflib.SequenceMatcher.",
+    "why": "Countless programmers call difflib, yet few know the measure's name, so it is seldom typed but recognised once revealed.",
+    "views": 197,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Normalized compression distance",
+  "tricky": true,
+  "tricky_why": "The current pick, Strike a Match, fails the story half because it is only bigram Dice under a blog-post name. Normalized compression distance has the strongest story but sits in the scope's showcase examples and may be known to ML-savvy players. The owner must decide whether to replace Strike a Match with NCD, or with the rarer but drier Normalized information distance."
+ },
+ "role": "claude-opus-5-5"
+}

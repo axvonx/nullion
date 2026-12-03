@@ -1,0 +1,44 @@
+{
+ "cid": "sigint-codename",
+ "prompt": "Name a leaked NSA or GCHQ program codename",
+ "status": "draft",
+ "current": "Royal Concierge",
+ "current_views": 12,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Royal Concierge was a GCHQ system, revealed by Der Spiegel from Snowden documents in November 2013, that automatically flagged diplomats' reservations at over 350 hotels worldwide so GCHQ could prepare surveillance of their stays.",
+   "why": "Case against: it is a minor GCHQ program, and an NSA-literate player might recall it from the 2013 coverage. But it got only one news cycle, sits far behind PRISM, XKeyscore and Tempora in recall, and almost no one types it. The spy-hotel-booking angle is a real, checkable oddity that players enjoy on reveal, so this is not mere obscurity."
+  },
+  "contenders": [
+   {
+    "name": "Royal Concierge",
+    "kind": "oddity",
+    "famous_for": "GCHQ automatically tracked diplomats' bookings at more than 350 hotels worldwide to set up surveillance of their stays, as reported by Der Spiegel from Snowden documents in 2013.",
+    "why": "It was covered briefly as a secondary Snowden story and is overshadowed by the big collection programs, so players almost never reach for it.",
+    "views": 12,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "ThinThread",
+    "kind": "cautionary",
+    "famous_for": "ThinThread was a cheap NSA analysis program with built-in privacy protections that was shelved in favour of the over-budget Trailblazer, which was later abandoned, and whistleblower Thomas Drake was prosecuted under the Espionage Act for raising it, though the main charges collapsed in 2011.",
+    "why": "It predates Snowden and is known mainly to people who follow NSA whistleblower history (Binney, Drake), so it rarely surfaces as a leaked codename answer.",
+    "views": 508,
+    "tier": "Race condition"
+   },
+   {
+    "name": "CANDYGRAM",
+    "kind": "oddity",
+    "famous_for": "The ANT catalog's CANDYGRAM was a fake GSM base station that sent an SMS alert to its operator whenever a watch-listed phone entered its range.",
+    "why": "It is a lesser ANT catalog item, overshadowed by COTTONMOUTH and DROPOUTJEEP, so players rarely name it.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Royal Concierge",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

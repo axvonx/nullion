@@ -1,0 +1,44 @@
+{
+ "cid": "conflict-free-replicated-data-type",
+ "prompt": "Name a conflict-free replicated data type",
+ "status": "approved",
+ "current": "Kleppmann's replicated tree",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "Kleppmann, Mulligan, Gomes and Beresford's 2021 IEEE TPDS paper gave the first replicated tree that supports concurrent moves without creating cycles, and its correctness is proved in Isabelle/HOL.",
+   "why": "Case against: it is a paper name, not a catchy acronym, and its fame rests on Kleppmann more than on the type. Still, players reach for counters, sets, registers or RGA/YATA, almost never trees. The story holds: a naive move can make a folder its own ancestor, and machine-checked proof of a fix is a real feat, not mere obscurity."
+  },
+  "contenders": [
+   {
+    "name": "Kleppmann's replicated tree",
+    "kind": "feat",
+    "famous_for": "It is a formally verified (Isabelle/HOL) CRDT move operation that stops concurrent moves on different replicas from creating cycles in a tree.",
+    "why": "Players type counters and sets; tree CRDTs are a niche corner that only specialists know by name.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Treedoc",
+    "kind": "first",
+    "famous_for": "Treedoc (Preguiça, Marquès, Shapiro, Letia, ICDCS 2009) came from the work in which 'CRDT' stood for 'commutative replicated data type', before it was renamed 'conflict-free' in 2011.",
+    "why": "It is an early academic text-editing design that has been superseded in practice, so few players remember it unprompted.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "WOOT",
+    "kind": "first",
+    "famous_for": "WOOT (Oster et al., 2006), whose name means 'WithOut Operational Transformation', is widely cited as the first sequence CRDT, and it predates the term CRDT itself.",
+    "why": "Sequence-CRDT fans may know it, but most players stop at RGA or YATA, so it is rarely typed.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Kleppmann's replicated tree",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

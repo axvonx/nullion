@@ -1,0 +1,45 @@
+{
+ "cid": "http-status-code",
+ "prompt": "Name an HTTP status code",
+ "status": "approved",
+ "current": "226 IM Used",
+ "current_views": 99099,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "226 IM Used was defined in RFC 3229 (2002) to signal a delta-encoded response ('instance manipulation'), a scheme that saw almost no deployment.",
+   "why": "It is certainly rare, but the strongest case against it holds: its only 'story' is that it belongs to an extension almost nobody implemented. That is obscurity, not a first, feat, oddity or lesson. A player hearing it revealed is more likely to think 'what is that?' than 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "402 Payment Required",
+    "kind": "oddity",
+    "famous_for": "402 Payment Required was 'reserved for future use' for web payments in HTTP/1.1 (RFC 2068, 1997), and it is still marked reserved in RFC 9110 (2022), never given standard semantics.",
+    "why": "Players reach for 401, 403 and 404. 402 is rarely typed, yet tech-literate players instantly enjoy the idea of a status code waiting a quarter-century for web payments that never arrived.",
+    "views": 99099,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "451 Unavailable For Legal Reasons",
+    "kind": "other",
+    "famous_for": "451 was standardised in RFC 7725 (2016), proposed by Tim Bray, and its number is a deliberate nod to Ray Bradbury's novel Fahrenheit 451 about book censorship.",
+    "why": "It has the best story in the list, but it is fairly well known. Clever players may type it to show off, which risks a Works on my machine answer rather than a Bit Flip.",
+    "views": 2906,
+    "tier": "Race condition"
+   },
+   {
+    "name": "103 Early Hints",
+    "kind": "other",
+    "famous_for": "103 Early Hints (RFC 8297) shipped by default in Google Chrome version 103 in 2022, a deliberately matched version number.",
+    "why": "It is a recent, rarely typed informational code, and the matching version number is a fun reveal. The story is lighter than the others.",
+    "views": 99099,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "402 Payment Required",
+  "tricky": true,
+  "tricky_why": "451 has the strongest and most retold story (Fahrenheit 451), but it may be too well known: players may type it to show off. 402 is rarer, with a solid oddity story. The owner must decide whether 451 is too familiar to count as a Bit Flip."
+ },
+ "role": "claude-opus-5-5"
+}

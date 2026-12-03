@@ -1,0 +1,44 @@
+{
+ "cid": "gradient-based-optimizer",
+ "prompt": "Name a gradient-based optimizer",
+ "status": "approved",
+ "current": "Shampoo",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Shampoo is named as a pun on 'preconditioning' (shampoo and conditioner), and a Distributed Shampoo submission won the external-tuning track of the MLCommons AlgoPerf training-algorithms benchmark in 2024.",
+   "why": "Case against: it appears in optax contrib and in recent large-scale training discussion, so optimizer specialists may type it, and the pun alone is thin. Still, ordinary tech-literate players reach for SGD, Adam, RMSprop or AdamW, almost never Shampoo, and the AlgoPerf win makes the story concrete and checkable."
+  },
+  "contenders": [
+   {
+    "name": "Shampoo",
+    "kind": "other",
+    "famous_for": "Named as a pun on preconditioning (shampoo and conditioner); Distributed Shampoo won the external-tuning track of MLCommons AlgoPerf in 2024.",
+    "why": "A preconditioned matrix method known mostly to optimizer researchers; players default to the Adam and SGD families.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Lion",
+    "kind": "oddity",
+    "famous_for": "Lion (EvoLved Sign Momentum) was discovered by an automated symbolic program search over update rules, as described in Google's 2023 paper 'Symbolic Discovery of Optimization Algorithms'.",
+    "why": "A recent sign-based method that is rarely typed outside ML research circles.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "AMSGrad",
+    "kind": "cautionary",
+    "famous_for": "AMSGrad came from 'On the Convergence of Adam and Beyond' (Reddi et al., ICLR 2018 best paper), which showed that Adam can fail to converge even on a simple convex problem.",
+    "why": "Players type Adam itself, not the fix; AMSGrad survives mostly as a flag in library APIs.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Shampoo",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

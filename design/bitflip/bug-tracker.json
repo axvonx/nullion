@@ -1,0 +1,44 @@
+{
+ "cid": "bug-tracker",
+ "prompt": "Name a bug tracker",
+ "status": "approved",
+ "current": "TicGit",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "TicGit was written in 2008 by Scott Chacon, GitHub co-founder and author of Pro Git, and stored its tickets inside the Git repository itself on a separate branch.",
+   "why": "Strongest case against: it is a small, long-dormant side project, and the in-repo idea is shared with Bugs Everywhere and ditz, so its story may read as mere obscurity. But almost no player types it, and the GitHub co-founder origin makes it an 'oh, nice' reveal, so it passes both halves."
+  },
+  "contenders": [
+   {
+    "name": "TicGit",
+    "kind": "other",
+    "famous_for": "TicGit was written in 2008 by GitHub co-founder Scott Chacon and kept its tickets on a dedicated branch inside the Git repository.",
+    "why": "It is a dormant hobby tool that players don't think of when naming trackers. It is recognisable once revealed because of Chacon's name.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Fossil ticket system",
+    "kind": "other",
+    "famous_for": "Fossil, whose ticket system is built into the version-control repository itself, was written by SQLite creator D. Richard Hipp and is used to host SQLite's own development.",
+    "why": "Fossil is known as a VCS, not as a bug tracker, so players rarely name its tickets. The SQLite link is a satisfying reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Debbugs",
+    "kind": "oddity",
+    "famous_for": "Debbugs, written by Ian Jackson for Debian in 1994, is driven entirely by email: bugs are filed, controlled and closed by mailing addresses such as NNN-done@bugs.debian.org.",
+    "why": "Only Debian and GNU insiders know it by name. The email-only workflow is a memorable quirk.",
+    "views": 42,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "TicGit",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,45 @@
+{
+ "cid": "testing-technique",
+ "prompt": "Name a software testing technique",
+ "status": "approved",
+ "current": "X-machine testing",
+ "current_views": 28,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "Holcombe and Ipate's Stream X-machine testing method is proven to find every fault in an implementation, provided the design-for-test conditions (controllability and observability) hold. This sidesteps Dijkstra's dictum that testing can only show the presence of bugs, never their absence.",
+   "why": "Strongest case against: it is an academic formal method from Sheffield that almost nobody has used, and its 'story' is a theorem rather than a retold anecdote, so it risks reading as merely obscure. It is still rare, since virtually no player would type it. The claim of complete, proof-grade testing is a genuine and checkable surprise that knowledgeable players appreciate, so it passes, though thinly."
+  },
+  "contenders": [
+   {
+    "name": "X-machine testing",
+    "kind": "feat",
+    "famous_for": "Under its design-for-test conditions, the Stream X-machine testing method (Holcombe and Ipate) is proven to detect all faults, so testing can demonstrate correctness.",
+    "why": "It is a niche formal-methods technique that appears in almost no mainstream testing textbook, so players never reach for it.",
+    "views": 28,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "bebugging",
+    "kind": "oddity",
+    "famous_for": "Bebugging (error seeding), proposed by Harlan Mills in the early 1970s, plants known bugs in a program on purpose and estimates how many real bugs remain from the fraction of seeded ones testers find, borrowing capture-recapture estimation from wildlife ecology.",
+    "why": "Players know 'fault injection' or 'mutation testing', but the playful name 'bebugging' is almost never typed.",
+    "views": 115,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "torture testing",
+    "kind": "other",
+    "famous_for": "Donald Knuth wrote the TRIP test, a deliberate torture test that any implementation must pass before it may call itself TeX.",
+    "why": "Players type 'stress testing' or 'load testing' instead, and 'torture testing' as a named technique is rarely offered.",
+    "views": 220,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "X-machine testing",
+  "tricky": true,
+  "tricky_why": "X-machine testing passes, but its story is a formal theorem that only specialists will feel. Bebugging (deliberately adding bugs to count the hidden ones) has a more instantly enjoyable oddity, and torture testing has the Knuth/TeX TRIP-test tale. The owner should decide whether to keep the confirmed pick or switch to bebugging."
+ },
+ "role": "claude-opus-5-5"
+}

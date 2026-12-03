@@ -1,0 +1,44 @@
+{
+ "cid": "video-game-console-1990s",
+ "prompt": "Name a video game console from the 1990s",
+ "status": "approved",
+ "current": "Super A'Can",
+ "current_views": 930,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "cautionary",
+   "famous_for": "Funtech's Taiwan-only 16-bit console of 1995 got about a dozen games and lost the company roughly US$6 million before it was discontinued.",
+   "why": "Strongest case against it: it is rare, but its only story is that it was an obscure regional console that flopped. Many 1990s machines share that story, so a knowledgeable player is more likely to think 'what is that?' than 'great one'. Obscurity plus a generic failure is not a distinctive story."
+  },
+  "contenders": [
+   {
+    "name": "Casio Loopy",
+    "kind": "oddity",
+    "famous_for": "Casio's 1995 Japan-only console was marketed to girls and had a built-in thermal printer that printed screenshots as stickers.",
+    "why": "Japan-only and almost never typed, yet the sticker-printer console is instantly charming once revealed.",
+    "views": 1085,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Tiger Game.com",
+    "kind": "first",
+    "famous_for": "Tiger's 1997 handheld was the first with a touchscreen, and it could connect to the internet through a modem for email and text web browsing, years before the Nintendo DS.",
+    "why": "Players remember it as a cheap Tiger flop and rarely reach for it, so its pioneering features come as a surprise.",
+    "views": 3717,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Pioneer LaserActive",
+    "kind": "oddity",
+    "famous_for": "Pioneer's 1993 LaserDisc player became a game console with plug-in PAC modules (Sega Mega-LD, NEC LD-ROM²), costing about US$970 before the modules, and sold only around 10,000 units.",
+    "why": "Few players know it existed, but the idea of a LaserDisc game console with Sega and NEC modules is memorable.",
+    "views": 2303,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Casio Loopy",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

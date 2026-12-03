@@ -1,0 +1,44 @@
+{
+ "cid": "web-browser",
+ "prompt": "Name a web browser",
+ "status": "approved",
+ "current": "Erwise",
+ "current_views": 419,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Erwise, released in April 1992 by four master's students at Helsinki University of Technology, was the first widely available web browser with a graphical user interface, predating ViolaWWW and Mosaic.",
+   "why": "Merely obscure? It shipped only for X11 Unix, was abandoned when funding ran out, and few people ever used it. Typed? Players reach for Mosaic or WorldWideWeb as the early-web answer, and only web-history buffs know Erwise. It is rare, and its 'first graphical browser, from Finland' origin is checkable, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "Erwise",
+    "kind": "first",
+    "famous_for": "Erwise (April 1992), written by Finnish students at Helsinki University of Technology, was the first widely available graphical web browser, built a year before Mosaic.",
+    "why": "Players know Mosaic and Netscape as the early graphical browsers. Almost nobody remembers the Finnish student project that came before them.",
+    "views": 419,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Line Mode Browser",
+    "kind": "first",
+    "famous_for": "The Line Mode Browser, written at CERN in 1991 by student intern Nicola Pellow, was the second web browser ever and the first that ran on almost any computer, not just NeXT machines.",
+    "why": "Players name WorldWideWeb as the first browser. Its plain-terminal successor is almost never typed, even though it is what brought the Web to most early users.",
+    "views": 1010,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Ghostzilla",
+    "kind": "oddity",
+    "famous_for": "Ghostzilla (2004) was a Mozilla-based browser that hid inside the window of whatever application you were using and stripped page colours so it would look like work, and its author withdrew it after press controversy.",
+    "why": "It was a short-lived freeware curiosity that hardly anyone used, so players never type it, but the 'boss-proof browser' gimmick is memorable once revealed.",
+    "views": 78,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Erwise",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

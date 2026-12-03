@@ -1,0 +1,45 @@
+{
+ "cid": "cryptographic-hash-function",
+ "prompt": "Name a cryptographic hash function",
+ "status": "approved",
+ "current": "RadioGatun",
+ "current_views": 89,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "RadioGatun, published in 2006 by Bertoni, Daemen, Peeters and Van Assche, is the direct predecessor from which the same team developed Keccak, the design that became SHA-3.",
+   "why": "Strongest case against: it is a nerdy footnote to Keccak, and only players who know SHA-3 history would recognise it. That is not enough to fail it. Ordinary players reach for MD5, SHA-256 or SHA-3 and almost never type RadioGatun, while the 'grandparent of SHA-3' reveal is a real, checkable origin story."
+  },
+  "contenders": [
+   {
+    "name": "RadioGatun",
+    "kind": "first",
+    "famous_for": "RadioGatun (2006) is the design by the Keccak team that led directly to Keccak, which won the SHA-3 competition.",
+    "why": "Almost nobody types it because players name SHA-3 or Keccak itself, not its predecessor.",
+    "views": 89,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "MD6",
+    "kind": "oddity",
+    "famous_for": "Ron Rivest's MD6 was adopted by the Conficker.B worm within weeks of its 2008 release, and Conficker's authors later updated to fix a buffer overflow found in MD6's reference implementation.",
+    "why": "It was withdrawn from SHA-3 and never deployed, so players stop at MD5. Some may guess the name by counting up from MD5, which makes it less rare than RadioGatun.",
+    "views": 570,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "UUHash",
+    "kind": "cautionary",
+    "famous_for": "UUHash, the file hash of Kazaa/FastTrack, hashed only the first 300 KB of a file plus small samples, so corrupted files kept their hash; this weakness was exploited to flood the network with damaged files.",
+    "why": "It is a proprietary P2P hash that almost no player knows, though it is a weak fit as a 'cryptographic' design.",
+    "views": 0,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "RadioGatun",
+  "tricky": true,
+  "tricky_why": "RadioGatun passes and is the confirmed pick. MD6's Conficker story is arguably a stronger reveal, but players are more likely to type MD6 by extrapolating from MD5. The owner should decide whether the better story outweighs the lower rarity."
+ },
+ "role": "claude-opus-5-5"
+}

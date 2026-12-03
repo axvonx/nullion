@@ -1,0 +1,44 @@
+{
+ "cid": "video-codec",
+ "prompt": "Name a video codec",
+ "status": "approved",
+ "current": "Escape 130",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Escape 130 is a proprietary FMV codec from Eidos's Escape engine, used in a handful of 1990s PC game cutscenes and later supported by FFmpeg.",
+   "why": "It is rare because nobody types it, but its story is only obscurity. It is a minor sibling of Escape 124 with nothing remarkable about it, and revealing it would prompt 'what is that?' rather than 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "MDEC",
+    "kind": "oddity",
+    "famous_for": "The original Sony PlayStation had a dedicated hardware chip, the MDEC (Motion Decoder), whose only job was decompressing the console's intra-frame, JPEG-like FMV video so cutscenes could play on a 33 MHz CPU.",
+    "why": "Players think of codecs as software formats like H.264 or VP9. A console decoder chip doubling as a codec name is something almost nobody reaches for, but retro gamers recognise it instantly.",
+    "views": 3013,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Sorenson Spark",
+    "kind": "other",
+    "famous_for": "Sorenson Spark, an H.263 variant licensed into Flash Player 6, was the codec inside the FLV files that early YouTube streamed to everyone from 2005.",
+    "why": "Players type H.264, VP8 or 'Flash Video', not the licensed codec underneath. The YouTube connection makes it a satisfying reveal.",
+    "views": 284,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Dirac",
+    "kind": "other",
+    "famous_for": "Dirac is a royalty-free wavelet video codec developed by BBC Research and named after physicist Paul Dirac; its intra-only profile was standardised as SMPTE VC-2 for broadcast.",
+    "why": "A BBC-built wavelet codec named after a Nobel physicist is far outside the usual MPEG and Google answer set, so it is rarely typed despite a clear story.",
+    "views": 88,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "MDEC",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

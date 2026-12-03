@@ -1,0 +1,36 @@
+{
+ "cid": "logging-library",
+ "prompt": "Name a logging library",
+ "status": "approved",
+ "current": "console_bridge",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "console_bridge is a small ROS package that lets non-ROS libraries such as urdfdom emit rosconsole-style log messages without depending on ROS.",
+   "why": "It is rare, but its only distinction is being a dependency-shim split out of ROS tooling. Its obscurity is the whole appeal, and a knowledgeable player would think 'what is that?' rather than 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "NanoLog",
+    "kind": "feat",
+    "famous_for": "Stanford's NanoLog, by Stephen Yang, Seo Jin Park and John Ousterhout and presented at USENIX ATC 2018, logs with a median latency of about 7 nanoseconds by extracting static log text at compile time and formatting messages later, offline.",
+    "why": "It is a research system known mainly to systems-paper readers. Players reach for spdlog or glog for C++, not this.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Logbook",
+    "kind": "other",
+    "famous_for": "Logbook is a replacement for Python's standard logging module, started by Armin Ronacher, the creator of Flask and Jinja.",
+    "why": "Python players type the logging module, loguru or structlog. Logbook is largely forgotten despite its well-known author.",
+    "views": 1798,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "NanoLog",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

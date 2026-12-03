@@ -1,0 +1,44 @@
+{
+ "cid": "serialization-format",
+ "prompt": "Name a data serialization format",
+ "status": "approved",
+ "current": "Ion",
+ "current_views": 228,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Amazon Ion is a JSON superset with interchangeable text and binary encodings, used inside Amazon for years and open-sourced in 2016.",
+   "why": "It is rare, since few players outside AWS would type it, but its only hook is a feature list plus 'Amazon used it internally'. Its best-known public use, QLDB, was quietly retired. That is obscurity, not a story."
+  },
+  "contenders": [
+   {
+    "name": "Data Interchange Format",
+    "kind": "first",
+    "famous_for": "DIF was created in 1980 by Software Arts, the makers of VisiCalc, the first spreadsheet program, so that spreadsheet data could move between programs, and spreadsheets still import it today.",
+    "why": "Almost nobody types it because the generic-sounding name hides it, but the VisiCalc origin makes a knowledgeable player smile once it is revealed.",
+    "views": 170,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Netstrings",
+    "kind": "other",
+    "famous_for": "Netstrings were proposed by Daniel J. Bernstein in 1997 as a deliberately minimal length-prefixed encoding, so 'hello' becomes '5:hello,'.",
+    "why": "Few players know it, but the DJB authorship and its tiny, self-explaining syntax give it a retellable hook.",
+    "views": 204,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Bencode",
+    "kind": "other",
+    "famous_for": "Bencode was designed by Bram Cohen for BitTorrent; every .torrent file and DHT message uses it, and its canonical encoding keeps a torrent's info-hash stable.",
+    "why": "It is rarely typed outside BitTorrent internals enthusiasts, and the BitTorrent tie-in is instantly recognisable, though it is the most likely of the three to be typed by clever players.",
+    "views": 757,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Data Interchange Format",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

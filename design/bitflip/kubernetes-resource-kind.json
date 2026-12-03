@@ -1,0 +1,44 @@
+{
+ "cid": "kubernetes-resource-kind",
+ "prompt": "Name a Kubernetes resource kind",
+ "status": "approved",
+ "current": "FlowSchema",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "FlowSchema classifies API requests into priority levels for API Priority and Fairness, the feature that replaced the API server's max-in-flight limits in Kubernetes 1.18 and later.",
+   "why": "It is rare, but it has no story. It is an obscure configuration object for a fair-queuing feature, and nothing about it is strange, first or famous. Revealing it gets 'what is that?', not 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "ComponentStatus",
+    "kind": "cautionary",
+    "famous_for": "ComponentStatus (kubectl get cs) has been deprecated since v1.19 because its health checks assumed the scheduler and controller-manager were reachable on localhost insecure ports. Many healthy clusters therefore reported them as Unhealthy.",
+    "why": "Players think of control-plane daemons, not of the deprecated kind that reports their health. Veterans remember the confusing 'Unhealthy' output once it is revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Binding",
+    "kind": "oddity",
+    "famous_for": "Binding is a core v1 kind that can only be created, never read or listed. The scheduler POSTs one to assign a Pod to a node, and it has since been superseded by the pods/binding subresource.",
+    "why": "Almost nobody knows that a write-only kind exists. Players who know the scheduler find the reveal satisfying.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "ReplicationController",
+    "kind": "first",
+    "famous_for": "ReplicationController was Kubernetes' original replication primitive from v1.0. It was superseded by ReplicaSet and Deployment, but the API still serves it.",
+    "why": "Modern players type Deployment or ReplicaSet. Only some veterans remember the ancestor, so it is uncommon but instantly recognised.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "ComponentStatus",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

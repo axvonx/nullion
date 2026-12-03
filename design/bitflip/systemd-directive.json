@@ -1,0 +1,45 @@
+{
+ "cid": "systemd-directive",
+ "prompt": "Name a systemd unit directive",
+ "status": "approved",
+ "current": "SmackLabelIPOut",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "SmackLabelIPOut= sets the SMACK security label on outgoing packets from a socket unit's sockets; SMACK is the Linux security module behind Tizen.",
+   "why": "Players almost never type it, so it passes the rarity half. It has no story of its own: it is one of three minor variants of SmackLabel=, and any interest belongs to SMACK and Tizen, not to this key. It is obscure, not notable."
+  },
+  "contenders": [
+   {
+    "name": "RemoveIPC",
+    "kind": "cautionary",
+    "famous_for": "It shares its name and mechanism with logind.conf's RemoveIPC=, which defaults to yes and destroys a user's System V IPC objects when that user logs out. That default silently deleted PostgreSQL's shared memory and crashed servers, and the PostgreSQL manual now documents it in a section titled 'systemd RemoveIPC'.",
+    "why": "It is a quiet cleanup option in systemd.exec that few players would ever reach for, yet DBAs recognise it at once on reveal.",
+    "views": null,
+    "tier": "Race condition"
+   },
+   {
+    "name": "MemoryDenyWriteExecute",
+    "kind": "cautionary",
+    "famous_for": "It enforces W^X by refusing memory mappings that are both writable and executable, so it breaks JIT compilers such as the JVM, V8 and LuaJIT. The systemd.exec manual warns about exactly this.",
+    "why": "Players typing sandboxing keys stop at ProtectSystem and PrivateTmp, and this long key name rarely gets typed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "WakeSystem",
+    "kind": "oddity",
+    "famous_for": "A timer unit with WakeSystem=yes programs a hardware RTC alarm so that a suspended machine wakes itself up to run the job.",
+    "why": "It is a niche timer flag almost nobody configures, but on reveal it is a surprising capability.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "RemoveIPC",
+  "tricky": true,
+  "tricky_why": "RemoveIPC's famous PostgreSQL incident came from the logind.conf key of the same name, and logind.conf keys are Out of scope. The unit directive only shares the name and mechanism. The owner must decide whether that borrowed story counts or whether MemoryDenyWriteExecute, whose JIT breakage belongs to the directive itself, is the safer pick."
+ },
+ "role": "claude-opus-5-5"
+}

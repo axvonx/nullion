@@ -1,0 +1,44 @@
+{
+ "cid": "color-space",
+ "prompt": "Name a color space",
+ "status": "approved",
+ "current": "IgPgTg",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "IgPgTg is a hue-linear opponent color space proposed by Hellwig and Fairchild around 2020 as a refinement of IPT-style spaces.",
+   "why": "It is rare, but only because it is obscure. A recent academic refinement of IPT has no first, feat, oddity or lesson a player would recognise, so revealing it prompts 'what is that?' rather than 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "CIE RGB",
+    "kind": "first",
+    "famous_for": "The 1931 CIE RGB space, the root of nearly all colorimetry, was built from color-matching experiments by W. D. Wright and John Guild on just 17 observers (10 and 7).",
+    "why": "Players type CIE XYZ, CIELAB or sRGB; the RGB parent of CIE 1931 is rarely named, yet its tiny-sample origin story lands with knowledgeable players.",
+    "views": 9566,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "scRGB",
+    "kind": "oddity",
+    "famous_for": "scRGB, used by Windows for HDR and wide-gamut compositing, deliberately allows negative and greater-than-1.0 channel values so it can represent colors outside sRGB using sRGB primaries.",
+    "why": "It is a Microsoft and IEC niche that almost no one types, but 'negative red' is a memorable oddity.",
+    "views": 401,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "YIQ",
+    "kind": "feat",
+    "famous_for": "YIQ was the NTSC color TV encoding designed so color broadcasts stayed compatible with existing black-and-white sets, which simply displayed the Y luminance signal.",
+    "why": "Typical answers are RGB, CMYK, HSV and sRGB; YIQ is a retro broadcast term few type, though some video and retro enthusiasts might.",
+    "views": 782,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "CIE RGB",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

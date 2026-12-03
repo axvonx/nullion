@@ -1,0 +1,44 @@
+{
+ "cid": "storage-engine",
+ "prompt": "Name a storage engine",
+ "status": "approved",
+ "current": "OQGRAPH",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "OQGRAPH is a MariaDB storage engine whose tables compute graph traversals: a plain SELECT with a 'latch' column such as 'dijkstras' returns shortest paths, computed via the Boost Graph Library.",
+   "why": "Strongest case against: it is just a niche MariaDB plugin, and its 'story' is a feature rather than an event. But a storage engine that answers shortest-path queries through ordinary SQL is a genuine oddity a knowledgeable player enjoys, and almost nobody types it over InnoDB or RocksDB."
+  },
+  "contenders": [
+   {
+    "name": "OQGRAPH",
+    "kind": "oddity",
+    "famous_for": "OQGRAPH is a MariaDB storage engine that runs graph algorithms such as Dijkstra's shortest path when you SELECT from its tables with a 'latch' column.",
+    "why": "It is a little-known MariaDB plugin outside the usual engine list, so players do not reach for it.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Falcon",
+    "kind": "cautionary",
+    "famous_for": "Falcon was the storage engine MySQL AB began building, led by InterBase creator Jim Starkey, after Oracle bought InnoDB's maker Innobase in 2005; it shipped only in MySQL 6.0 alphas and was abandoned.",
+    "why": "It never reached a GA release, so only MySQL-history buffs remember it.",
+    "views": 10,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Gorilla",
+    "kind": "feat",
+    "famous_for": "Facebook's Gorilla in-memory time-series engine (VLDB 2015) introduced XOR-based float compression that cut points to about 1.37 bytes each, a scheme later copied by Prometheus and many other TSDBs.",
+    "why": "Players know the compression trick or Prometheus, not the engine's name.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "OQGRAPH",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "programming-contest",
+ "prompt": "Name a programming contest or online judge (not a national or regional olympiad)",
+ "status": "draft",
+ "current": "Multi-Agent Programming Contest",
+ "current_views": 19,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "An annual academic contest run since 2005 (TU Clausthal) in which teams program cooperating software agents to compete in simulated scenarios such as gold mining, cow herding and Mars exploration.",
+   "why": "It is rare: almost no player would type it. Its strongest case is the claim that it is merely obscure. It has no retold first, feat, oddity or failure. It is a niche research-community event whose revealed name prompts 'what is that?', not 'great one', so it fails the notable half."
+  },
+  "contenders": [
+   {
+    "name": "Zero Robotics",
+    "kind": "oddity",
+    "famous_for": "An MIT/NASA student contest whose finalists' code is run on SPHERES robotic satellites aboard the International Space Station, with astronauts conducting the final matches live.",
+    "why": "Players think of judges and online contests, not a school competition. Almost nobody would type it, but the 'your code runs in orbit' reveal lands immediately.",
+    "views": 45,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Underhanded C Contest",
+    "kind": "oddity",
+    "famous_for": "A contest to write C code that looks innocent and passes review but secretly does something malicious, such as leaking data or skewing a vote count.",
+    "why": "It sits in the rare tiers. Show-off players know IOCCC far better, so this is seldom typed but widely enjoyed once revealed.",
+    "views": 566,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "ICFP Programming Contest",
+    "kind": "other",
+    "famous_for": "The 2006 edition gave entrants the spec for an 'ancient' Universal Machine from a fictional cult, and running its code image uncovered a whole simulated UNIX-like system with puzzles inside.",
+    "why": "It is known mainly to functional-programming enthusiasts. Typical players reach for ICPC, Codeforces or Code Jam instead.",
+    "views": 124,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Zero Robotics",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

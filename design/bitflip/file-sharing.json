@@ -1,0 +1,45 @@
+{
+ "cid": "file-sharing",
+ "prompt": "Name a file-sharing network or program",
+ "status": "approved",
+ "current": "Turtle F2F",
+ "current_views": 35,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Turtle was a friend-to-friend anonymous file-sharing network designed at Vrije Universiteit Amsterdam by Bogdan Popescu, Bruno Crispo and Andrew S. Tanenbaum, the creator of MINIX.",
+   "why": "Strongest case against: the network never had real users, and its only hook is Tanenbaum's co-authorship of the 2004 paper, which could read as obscurity plus a name-drop. Still, almost no player types it, and a knowledgeable player hearing 'Tanenbaum built a P2P network' has the intended 'oh, nice' reaction, so it passes, though thinly."
+  },
+  "contenders": [
+   {
+    "name": "Turtle F2F",
+    "kind": "other",
+    "famous_for": "Turtle was a friend-to-friend anonymous file-sharing network designed at Vrije Universiteit Amsterdam by Bogdan Popescu, Bruno Crispo and Andrew S. Tanenbaum, the creator of MINIX.",
+    "why": "It was an academic prototype with essentially no user base, so players never reach for it.",
+    "views": 35,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Wirehog",
+    "kind": "other",
+    "famous_for": "Wirehog was a 2004 friend-to-friend file-sharing program built by Mark Zuckerberg and Facebook co-founders and tied to thefacebook.com accounts, and it was shut down as Facebook grew.",
+    "why": "It was a short-lived side project that few remember, but the Zuckerberg link makes it an instant crowd-pleaser.",
+    "views": 367,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Winny",
+    "kind": "other",
+    "famous_for": "Winny's creator, Isamu Kaneko, was arrested in 2004 and convicted of abetting copyright infringement, and Japan's Supreme Court finally acquitted him in 2011.",
+    "why": "It was huge in Japan but almost unknown to Western players.",
+    "views": 761,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Turtle F2F",
+  "tricky": true,
+  "tricky_why": "Turtle F2F passes, but its story rests only on Tanenbaum's co-authorship. Wirehog (Zuckerberg's file-sharing app) and Winny (developer arrested, later acquitted) have stronger and more widely retold stories at similar rarity. The owner should decide whether to keep the confirmed pick or upgrade."
+ },
+ "role": "claude-opus-5-5"
+}

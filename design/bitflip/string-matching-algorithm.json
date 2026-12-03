@@ -1,0 +1,44 @@
+{
+ "cid": "string-matching-algorithm",
+ "prompt": "Name a string matching algorithm",
+ "status": "approved",
+ "current": "Zhu-Takaoka",
+ "current_views": 0,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Zhu-Takaoka (1987) is a Boyer-Moore variant that computes its bad-character shift from the last two characters of the text window instead of one.",
+   "why": "It is rare, since almost no player would type it, but it has no story. It is one of many minor Boyer-Moore shift tweaks with no first, feat, oddity or lesson attached. That makes it merely obscure, and obscurity alone fails."
+  },
+  "contenders": [
+   {
+    "name": "Weiner's algorithm",
+    "kind": "first",
+    "famous_for": "Peter Weiner's 1973 algorithm was the first linear-time suffix tree construction, and Donald Knuth called it the 'Algorithm of the Year 1973'.",
+    "why": "Players reach for Ukkonen or McCreight when they think of suffix trees. Weiner's original is rarely typed, but well-read players recognise the Knuth accolade.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Galil-Seiferas algorithm",
+    "kind": "feat",
+    "famous_for": "Galil and Seiferas (1983) gave the first string matching algorithm to run in linear time using only constant extra space.",
+    "why": "It appears only in advanced string-algorithm texts and is almost never typed. The time-space-optimal result is a real landmark that experts recognise.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Two-way string-matching",
+    "kind": "other",
+    "famous_for": "Crochemore and Perrin's 1991 Two-Way algorithm is the substring search used in Rust's standard library str::find and in glibc's strstr and memmem for longer needles.",
+    "why": "Few players know its name, even though they call it daily through these library functions. It is less rare than the others because systems programmers may type it.",
+    "views": 293,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Weiner's algorithm",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

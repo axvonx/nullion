@@ -1,0 +1,37 @@
+{
+ "cid": "unix-daemon",
+ "prompt": "Name a Unix daemon",
+ "status": "approved",
+ "current": "rpc.sprayd",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "rpc.sprayd is the Sun RPC server that receives the packet burst sent by spray(8) and reports how many arrived, as a crude test of network packet loss.",
+   "why": "It is rare, but it has no story. Its case for an oddity is that it is a daemon whose job is to be flooded. That is just a benchmark responder, not something people retell, so the reveal gets 'what is that?' rather than 'oh, great one'."
+  },
+  "contenders": [
+   {
+    "name": "endlessh",
+    "kind": "oddity",
+    "famous_for": "Endlessh (Chris Wellons, 2019) is an SSH tarpit that sends an endless, randomly generated SSH banner very slowly, a line every 10 seconds by default, trapping automated SSH scanners for hours or days.",
+    "why": "Players naming daemons reach for sshd, cron or systemd, not a joke security tarpit, but sysadmins love it once it is revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "zephyrd",
+    "kind": "first",
+    "famous_for": "zephyrd is the server for Zephyr, the instant messaging system built at MIT's Project Athena in the late 1980s, one of the earliest IM systems and still in use at MIT.",
+    "why": "Almost nobody outside MIT knows the daemon's name, yet the 'early instant messaging' origin lands well.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "endlessh",
+  "tricky": true,
+  "tricky_why": "The current pick, rpc.sprayd, fails for lack of a story, so replacing it is the owner's call. Endlessh (a delightful oddity, but somewhat known among homelab users) and zephyrd (a strong 'first', rarer) are close to equal."
+ },
+ "role": "claude-opus-5-5"
+}

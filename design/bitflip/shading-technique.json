@@ -1,0 +1,44 @@
+{
+ "cid": "shading-technique",
+ "prompt": "Name a shading technique",
+ "status": "approved",
+ "current": "Lommel-Seeliger",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "The Lommel-Seeliger law was formulated in the late 19th century by the astronomers Eugen von Lommel and Hugo von Seeliger to model sunlight scattered by the Moon and planets, and renderers now borrow it to shade moons, asteroids and dusty planets.",
+   "why": "Case against: it is a niche reflectance formula that few people outside planetary photometry or specialist rendering know, so the story could be called obscurity in disguise. Case for: its astronomy origin is a real, retellable fact. Players reach for Phong, Gouraud or ray tracing and almost never type this, but a knowledgeable player enjoys learning that a 19th-century lunar law survives in game shaders."
+  },
+  "contenders": [
+   {
+    "name": "Lommel-Seeliger",
+    "kind": "first",
+    "famous_for": "It began as a 19th-century astronomical law by Lommel and Seeliger describing how the Moon and planets scatter sunlight, long before computer graphics existed.",
+    "why": "It is a specialist reflectance model outside the textbook Lambert, Phong and Cook-Torrance set, so ordinary players never type it.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Gooch shading",
+    "kind": "other",
+    "famous_for": "Gooch et al.'s 1998 cool-to-warm technical-illustration shading model inspired the illustrative look of Team Fortress 2, as described in Valve's 2007 paper 'Illustrative Rendering in Team Fortress 2'.",
+    "why": "Players who name a stylised technique type cel or toon shading; Gooch shading is known mostly to graphics researchers.",
+    "views": 450,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Metropolis light transport",
+    "kind": "feat",
+    "famous_for": "Eric Veach introduced it in his 1997 Stanford PhD thesis, and that thesis work later earned him an Academy Scientific and Technical Award in 2014.",
+    "why": "Players type path tracing or ray tracing; MLT is a graduate-level variant that few people outside rendering research name.",
+    "views": 257,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Lommel-Seeliger",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

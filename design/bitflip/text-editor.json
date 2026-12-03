@@ -1,0 +1,44 @@
+{
+ "cid": "text-editor",
+ "prompt": "Name a text editor",
+ "status": "approved",
+ "current": "SciTECO",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "SciTECO is a modern TECO dialect by Robin Haberkorn, built on the Scintilla component, with curses and GTK front ends.",
+   "why": "It is certainly rare, but it fails the story half. Every remarkable fact attached to it belongs to TECO, its ancestor: TECO hosted the original Emacs macros and has the famous unreadable command language. SciTECO itself is a niche revival with no first, feat, oddity or anecdote of its own. A player shown it would likely think 'what is that?' or 'a TECO fork', not 'oh, great one'."
+  },
+  "contenders": [
+   {
+    "name": "QED",
+    "kind": "first",
+    "famous_for": "Ken Thompson's QED for CTSS was one of the first programs to implement regular-expression search, described in his 1968 CACM paper 'Regular Expression Search Algorithm', and it led to ed, grep and sed.",
+    "why": "Players type its descendants ed, vi and sed, but almost nobody reaches back to QED. The origin of regex in software is a reveal knowledgeable players love.",
+    "views": 578,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Gosling Emacs",
+    "kind": "other",
+    "famous_for": "Gosling Emacs (1981) was the first Emacs for Unix, written by James Gosling, who later created Java; its sale to UniPress fed the code dispute that pushed Stallman toward copyleft.",
+    "why": "Players say 'Emacs' or 'GNU Emacs', not the Gosling variant. The Java-creator link and the GPL backstory make it a satisfying reveal.",
+    "views": 418,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "EINE",
+    "kind": "oddity",
+    "famous_for": "EINE, the Lisp Machine Emacs by Daniel Weinreb, is a recursive acronym for 'EINE Is Not EMACS', and its successor ZWEI stands for 'ZWEI Was EINE Initially' (eins and zwei are German for one and two).",
+    "why": "It is extremely rare outside Lisp Machine history, yet the punning recursive acronyms are an instantly enjoyable story.",
+    "views": 287,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "QED",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "xr-headset",
+ "prompt": "Name a VR or AR headset",
+ "status": "draft",
+ "current": "Q-Warrior",
+ "current_views": 39,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "BAE Systems' Q-Warrior is a helmet-mounted see-through monocular display for infantry, derived from its Q-Sight aviation HMD and trialled with the US military in the 2010s.",
+   "why": "It is rare, but the case that it is merely obscure is strong. It was one of several soldier HUD trials that were eclipsed by IVAS. It has no first, feat, oddity or famous failure to it, so a knowledgeable player would likely think 'what is that?', not 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "Sega VR",
+    "kind": "cautionary",
+    "famous_for": "Sega announced a VR headset for the Mega Drive/Genesis in 1993 but never released it. Sega publicly claimed the experience was 'too realistic' and players might hurt themselves, while testers reportedly suffered headaches and motion sickness.",
+    "why": "It is a cancelled 1990s console accessory that players rarely recall. Virtual Boy is the 90s VR flop people type.",
+    "views": 549,
+    "tier": "Race condition"
+   },
+   {
+    "name": "EyeTap",
+    "kind": "other",
+    "famous_for": "Steve Mann wore EyeTap wearable computers for decades before Google Glass. In 2012 he reported being physically assaulted at a Paris McDonald's by staff who tried to remove his permanently attached eyewear.",
+    "why": "Research wearables from academia are far outside what players name. Google Glass absorbs the 'early smart glasses' slot.",
+    "views": 642,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "CastAR",
+    "kind": "other",
+    "famous_for": "Jeri Ellsworth and Rick Johnson developed CastAR's projected-AR glasses at Valve. When Valve dropped AR work in 2013 it let them take the project, which raised over $1M on Kickstarter but shut down in 2017.",
+    "why": "It is a defunct crowdfunded AR device known mainly to hardware enthusiasts. It almost never comes up as a typed answer.",
+    "views": 263,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Sega VR",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

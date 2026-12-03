@@ -1,0 +1,44 @@
+{
+ "cid": "graphics-card",
+ "prompt": "Name a graphics card",
+ "status": "draft",
+ "current": "PC Weasel 2000",
+ "current_views": 0,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "The PC Weasel 2000 is an ISA card that the PC sees as its video adapter but that has no monitor output: it sends the text screen out over a serial port and takes keyboard input back, for running headless servers.",
+   "why": "Case against: it is really a remote-management board sold to a few sysadmins, so its claim to the category is a loophole. Still, it does register as the system's display adapter, and 'a graphics card that draws nothing' is a real oddity, not mere obscurity. Almost no player would type it."
+  },
+  "contenders": [
+   {
+    "name": "PC Weasel 2000",
+    "kind": "oddity",
+    "famous_for": "It poses as the PC's video card but never drives a display, turning the text screen into a serial console instead.",
+    "why": "A niche server-admin product that players reaching for GPUs never think of, yet the twist lands instantly.",
+    "views": 0,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Glaze3D",
+    "kind": "cautionary",
+    "famous_for": "Bitboys' Glaze3D was announced in 1999 with record-breaking performance claims, was delayed repeatedly and never shipped, and became a byword for graphics vaporware.",
+    "why": "It never existed as a product, so nobody types it, but hardware enthusiasts remember the Bitboys vaporware saga.",
+    "views": 66,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Cromemco Dazzler",
+    "kind": "first",
+    "famous_for": "The 1976 Cromemco Dazzler, an S-100 board for the Altair, was the first colour graphics card for a personal computer.",
+    "why": "Pre-IBM-PC hobbyist hardware that almost no player reaches for, but its claim as the first colour card makes a satisfying reveal.",
+    "views": 126,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "PC Weasel 2000",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

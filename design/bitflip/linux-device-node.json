@@ -1,0 +1,44 @@
+{
+ "cid": "linux-device-node",
+ "prompt": "Name a Linux device node",
+ "status": "approved",
+ "current": "/dev/scanners/cuecat",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "The CueCat was a cat-shaped barcode scanner that Digital Convergence gave away free in 2000, including to Wired and Forbes subscribers and through RadioShack. The company threatened hackers who wrote Linux drivers and decoded its trivially obfuscated output, and the product flopped.",
+   "why": "The case for 'merely obscure' is that the node is just a devices.txt line for a dead scanner. The case for 'not rare' is that the CueCat is a well-known meme. Neither holds: almost no player knows Linux ever had a /dev path for it, while the CueCat story is famous and retold. Players won't type it but will enjoy the reveal."
+  },
+  "contenders": [
+   {
+    "name": "/dev/scanners/cuecat",
+    "kind": "oddity",
+    "famous_for": "It is the Linux device node for the CueCat, the free cat-shaped barcode scanner from 2000 whose maker threatened the hackers who reverse-engineered it.",
+    "why": "It is a forgotten devices.txt entry that no one reaches for, unlike /dev/null-style answers.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "/dev/kmem",
+    "kind": "cautionary",
+    "famous_for": "/dev/kmem exposed kernel virtual memory to userspace and was used by rootkits such as SucKIT to patch a running kernel. It was finally removed in Linux 5.13.",
+    "why": "Players type /dev/mem or /dev/null; the kernel-memory twin and its removal are known mainly to kernel and security people.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "/dev/usb/legousbtower0",
+    "kind": "oddity",
+    "famous_for": "The mainline Linux kernel carries a dedicated driver, legousbtower, for the LEGO Mindstorms USB infrared tower, and it exposes this node.",
+    "why": "Almost nobody knows the kernel has a LEGO driver. However, the name is a numbered instance node, which the scope's Out rules may exclude.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "/dev/scanners/cuecat",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

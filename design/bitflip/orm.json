@@ -1,0 +1,44 @@
+{
+ "cid": "orm",
+ "prompt": "Name an ORM",
+ "status": "approved",
+ "current": "minidb",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "minidb is Thomas Perl's small Python object store on SQLite, best known as the storage layer of urlwatch.",
+   "why": "It is rare, but only because it is obscure. Its one notable fact is that it backs urlwatch, which is a dependency detail and not a story a knowledgeable player would enjoy hearing."
+  },
+  "contenders": [
+   {
+    "name": "Java Data Objects",
+    "kind": "other",
+    "famous_for": "The JDO 2.0 spec (JSR 243) failed its first JCP Executive Committee ballot in early 2005, during the vendor fight over EJB 3/JPA, and passed only on a re-vote.",
+    "why": "Java players reach for Hibernate or JPA. Few remember that JDO was the earlier standard for transparent Java persistence.",
+    "views": 109,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Ent",
+    "kind": "first",
+    "famous_for": "Ent is the Go version of Facebook's internal entity framework, open-sourced by Facebook in 2019, and it models schemas as a graph of entities and edges.",
+    "why": "Go players say GORM. Ent's Facebook origin is little known outside Go backend circles.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Storm",
+    "kind": "other",
+    "famous_for": "Canonical built Storm, a Python ORM, for Launchpad and Landscape, and released it as open source in 2007.",
+    "why": "Python players type SQLAlchemy, Django ORM or Peewee. Storm is remembered mainly by people who know Ubuntu's infrastructure.",
+    "views": 75,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Java Data Objects",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

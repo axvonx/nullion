@@ -1,0 +1,44 @@
+{
+ "cid": "join-algorithm",
+ "prompt": "Name a join algorithm",
+ "status": "approved",
+ "current": "IEJoin",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "feat",
+   "famous_for": "IEJoin (Khayyat et al., VLDB 2015) evaluates joins with two inequality conditions using sorted permutation arrays and a bit array, and DuckDB later adopted it.",
+   "why": "It is rare, but its story is only a speedup on inequality joins, which nearly every join paper claims; a knowledgeable player would react with 'what is that?', not 'great one'. That makes it obscure rather than storied."
+  },
+  "contenders": [
+   {
+    "name": "NPRR",
+    "kind": "first",
+    "famous_for": "NPRR (Ngo, Porat, Ré and Rudra, PODS 2012) was the first join algorithm proven worst-case optimal, running in time matching the AGM output-size bound, which every traditional pairwise join plan can miss by a polynomial factor.",
+    "why": "It is an acronym from a theory paper that ordinary players never type, yet experts recognise it as the start of the worst-case-optimal join line.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "ripple join",
+    "kind": "oddity",
+    "famous_for": "Ripple join (Haas and Hellerstein, SIGMOD 1999) was built for online aggregation: it returns running estimates with shrinking confidence intervals while the join is still in progress, rather than an exact answer at the end.",
+    "why": "It is a research-only streaming join that is absent from DBMS docs and textbook basics, so players almost never reach for it.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Yannakakis algorithm",
+    "kind": "first",
+    "famous_for": "Yannakakis's 1981 algorithm showed that acyclic join queries can be evaluated in time linear in input plus output size, by first removing dangling tuples with semijoin passes.",
+    "why": "It is known to database theorists but is rarely thought of as a 'join algorithm' by tech-literate players.",
+    "views": 172,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "NPRR",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "computing-benchmark",
+ "prompt": "Name a computing benchmark",
+ "status": "approved",
+ "current": "HINT",
+ "current_views": 25,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "HINT (Hierarchical INTegration), created at Ames Laboratory in the mid-1990s by John Gustafson (of Gustafson's law) and Quinn Snell, fixes neither problem size nor run time; instead it measures how fast a machine improves the quality of an answer, reported in QUIPS (QUality Improvements Per Second).",
+   "why": "The strongest case for 'merely obscure' is that HINT is a forgotten academic benchmark and its story is a subtle metric, not a dramatic event. It still passes: almost no player types HINT, and a benchmark that scores machines by answer quality, from Gustafson of all people, is a real 'oh, that's clever' reveal."
+  },
+  "contenders": [
+   {
+    "name": "HINT",
+    "kind": "oddity",
+    "famous_for": "HINT, created at Ames Laboratory by John Gustafson and Quinn Snell, rates computers in QUIPS (quality improvements per second), so it measures how answer quality improves over time rather than fixing problem size or run time.",
+    "why": "It is a 1990s research benchmark that ordinary players never reach for, and its plain all-caps name gives no hint of what it does.",
+    "views": 25,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Fhourstones",
+    "kind": "oddity",
+    "famous_for": "Fhourstones, by John Tromp, measures integer performance by solving positions of the game Connect Four, and its name is a pun on the Dhrystone and Whetstone benchmarks.",
+    "why": "It is a niche hobbyist benchmark that players won't type, but the Connect Four twist and the pun land instantly once it is revealed.",
+    "views": 32,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Byte Sieve",
+    "kind": "first",
+    "famous_for": "The Byte Sieve, a Sieve of Eratosthenes prime-finder published by Jim Gilbreath in BYTE magazine in 1981, became the standard way to compare 1980s microcomputers and programming languages.",
+    "why": "It belongs to retro-computing lore and is rarely named today, though older players will recognise it fondly.",
+    "views": 75,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "HINT",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

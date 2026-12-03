@@ -1,0 +1,44 @@
+{
+ "cid": "design-principle",
+ "prompt": "Name a software design principle",
+ "status": "approved",
+ "current": "Uniform access principle",
+ "current_views": 280,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Bertrand Meyer named it in Object-Oriented Software Construction (1988): a module's services should use the same notation whether they are stored or computed.",
+   "why": "It is rare, since almost no player types it. But its only story is that Meyer named it. Every principle has a named originator, so that is obscurity, not a story. Saying it inspired properties in C#, Ruby or Scala would be a loose claim, not a checkable fact."
+  },
+  "contenders": [
+   {
+    "name": "Mechanical sympathy",
+    "kind": "other",
+    "famous_for": "The term comes from Formula One champion Jackie Stewart, who said drivers need 'mechanical sympathy' with their car; Martin Thompson borrowed it for writing software that works with the hardware.",
+    "why": "It is a niche term from low-latency and LMAX Disruptor circles that ordinary players won't reach for. The racing-driver origin is a reveal people enjoy.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Gall's law",
+    "kind": "oddity",
+    "famous_for": "It comes from Systemantics (1975), a satirical book on how systems fail by John Gall, a paediatrician rather than an engineer.",
+    "why": "Players type DRY, KISS and SOLID, not this. Systems people know the law, but few know its author was a children's doctor.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Shannon's maxim",
+    "kind": "other",
+    "famous_for": "Claude Shannon, founder of information theory, restated Kerckhoffs's principle as 'the enemy knows the system'.",
+    "why": "Players who know this idea type 'Kerckhoffs's principle' instead. The Shannon name is rarely typed but instantly recognised once revealed.",
+    "views": 6054,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Mechanical sympathy",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "search-engine",
+ "prompt": "Name a search engine",
+ "status": "approved",
+ "current": "Veronica",
+ "current_views": 432,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Veronica, created in 1992 at the University of Nevada, Reno, searched Gopher menus and was named after the Archie comics character to pair with Archie, the 1990 FTP search tool, with Jughead following as another Gopher search tool.",
+   "why": "Case against: it indexed Gopherspace rather than the web, so it is arguably out of scope, and anyone who knows Archie might type it. Still, almost no players reach for a Gopher-era tool, and the Archie-comics naming chain is a well-known story that people enjoy once it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "Veronica",
+    "kind": "other",
+    "famous_for": "Veronica (1992, University of Nevada, Reno) searched Gopher menus and was named after the Archie comics character to accompany the Archie FTP search tool, with Jughead following later.",
+    "why": "It is a pre-web Gopher tool that only internet historians remember, so players almost never type it.",
+    "views": 432,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "W3Catalog",
+    "kind": "first",
+    "famous_for": "W3Catalog, released by Oscar Nierstrasz at the University of Geneva in September 1993, is often cited as the first web search engine.",
+    "why": "Players reach for Archie, AltaVista or Yahoo for early search, and almost none know W3Catalog by name.",
+    "views": 221,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Jumpstation",
+    "kind": "first",
+    "famous_for": "JumpStation, launched in December 1993 by Jonathon Fletcher at the University of Stirling, was the first web search engine to combine crawling, indexing and searching.",
+    "why": "It is an obscure academic origin that few players have heard of, although it appears in the scope's example tier.",
+    "views": 242,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Veronica",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "static-site-generator",
+ "prompt": "Name a static site generator",
+ "status": "approved",
+ "current": "Pollen",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Pollen was created by typographer and lawyer Matthew Butterick, who used it to publish his web books Practical Typography and Beautiful Racket, and who later co-filed the 2022 class-action lawsuit against GitHub Copilot.",
+   "why": "The strongest case against it: it is a niche Racket tool known mainly to Hacker News readers and Lisp fans, and its appeal could be called mere obscurity. It does not fail on either half, though. Ordinary players type Jekyll, Hugo or Gatsby and almost never a Racket publishing system. Its link to Practical Typography and the Copilot lawsuit gives a knowledgeable player a real 'oh, that one' moment."
+  },
+  "contenders": [
+   {
+    "name": "Pollen",
+    "kind": "other",
+    "famous_for": "Matthew Butterick built Pollen in Racket to publish his online book Practical Typography, and he later co-filed the 2022 class-action lawsuit against GitHub Copilot.",
+    "why": "It is a Racket-language publishing system that almost no player reaches for, even though its author and the book it produced are widely recognised.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "BashBlog",
+    "kind": "oddity",
+    "famous_for": "Carlos Fenollosa's BashBlog is an entire blog generator written as a single Bash shell script.",
+    "why": "It is a tiny hobby tool that players would not think to type, but the idea of a whole static blog engine in one shell script is a memorable oddity.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Makesite",
+    "kind": "feat",
+    "famous_for": "Susam Pal's makesite.py is a complete static site and blog generator written in about 130 lines of Python with no framework magic.",
+    "why": "It is unknown outside minimalist-programming circles, though its extreme smallness is a recognisable feat once revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Pollen",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

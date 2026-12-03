@@ -51,7 +51,7 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
   | Bit Flip | 13 |
 
   - Works on my machine mirrors krillion's "Too Clever": the answer typed on purpose to seem smart, either a joke pick (TempleOS, bogosort) or an insider pick (rerere, Lynx), rare among casual players; never just obscure or famous. None is the default (people categories: always); at most one, a second only when two are equally iconic; never three (`WOMM_RULE` and the Sonnet `womm_sceptic` in `scripts/bank/pipeline.py`, 2026-11-30).
-  - Bit Flip is exactly one hand-picked answer per question. Data loading enforces this.
+  - Bit Flip is exactly one hand-picked answer per question. Data loading enforces this. It is rare AND storied: almost nobody types it, and it has a story (a first, a feat, an oddity, a cautionary tale) that makes the reveal land, like the Atlas Supervisor (operating system) or mrustc (compiler); obscurity alone is not a story (`BITFLIP_RULE` and the Opus `bitflip_judge` in `scripts/bank/pipeline.py`, 2026-12-02).
 - **Layers** (in `src/core/layers.ts`):
   - Thresholds: Application 0, Runtime 3, Libraries 6, OS userspace 10, Kernel 15 (syscall boundary), Drivers 22, Firmware 31, Ring −1 42, Ring −2 58, Ring −3 91. Rebalanced 2026-11-26 after a player-profile simulation showed the old ones kept typical players above the syscall and made the rings near-unreachable.
   - Intended feel: a typical day crosses into the kernel; a day of mostly deep cuts reaches Ring −1; Ring −2 needs at least one Bit Flip; Ring −3 needs a perfect day.

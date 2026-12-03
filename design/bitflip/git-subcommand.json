@@ -1,0 +1,44 @@
+{
+ "cid": "git-subcommand",
+ "prompt": "Name a git subcommand",
+ "status": "approved",
+ "current": "stripspace",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "git stripspace is a text filter that strips trailing whitespace, collapses blank lines and optionally removes #-comment lines, as git does when it cleans up commit messages.",
+   "why": "It is rare, since almost nobody types it, but it has no story. It is a small whitespace-cleanup utility with no origin tale, feat, failure or quirk players would retell, so it is obscure rather than notable."
+  },
+  "contenders": [
+   {
+    "name": "whatchanged",
+    "kind": "oddity",
+    "famous_for": "git whatchanged is an early command that predates the modern git log; it was deprecated for Git 3.0, and since Git 2.51 it refuses to run unless you pass the flag --i-still-use-this.",
+    "why": "Players reach for log, not its legacy predecessor, so few type it, but knowledgeable players enjoy the guilt-trip flag once it is revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "cvsserver",
+    "kind": "oddity",
+    "famous_for": "git cvsserver emulates a CVS server so that unmodified CVS clients can check out and commit to a git repository.",
+    "why": "It is a near-forgotten migration bridge that players rarely remember is a git command, yet git impersonating its own ancestor is a fun reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "get-tar-commit-id",
+    "kind": "oddity",
+    "famous_for": "git get-tar-commit-id reads the commit ID that git archive hides in the pax header of a tar file it creates.",
+    "why": "Almost no one knows git stamps tarballs with a hidden commit ID, let alone that a command exists to extract it.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "whatchanged",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

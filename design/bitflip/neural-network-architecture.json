@@ -1,0 +1,45 @@
+{
+ "cid": "neural-network-architecture",
+ "prompt": "Name a neural network architecture",
+ "status": "approved",
+ "current": "Compositional pattern-producing network",
+ "current_views": 168,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Kenneth Stanley's 2007 CPPNs powered Picbreeder, where web users evolved images by breeding them, and the HyperNEAT neuroevolution method; the Picbreeder results led to his book 'Why Greatness Cannot Be Planned'.",
+   "why": "Case against: it is a neuroevolution niche few would call an architecture, and its fame comes mostly through HyperNEAT and Picbreeder rather than the CPPN name itself. Even so, almost nobody types it, and the crowd-bred images and the open-endedness thesis are a story people in the field retell."
+  },
+  "contenders": [
+   {
+    "name": "Compositional pattern-producing network",
+    "kind": "other",
+    "famous_for": "CPPNs were the image generators behind Picbreeder, a website where people bred images collaboratively, and they encode network weights in HyperNEAT.",
+    "why": "Players rarely reach for neuroevolution, and almost no one knows the full name.",
+    "views": 168,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Efficiently updatable neural network",
+    "kind": "feat",
+    "famous_for": "Yu Nasu introduced NNUE for computer shogi in 2018, and Stockfish 12 adopted it in 2020, giving the chess engine a large jump in strength (roughly 80 Elo or more) running on ordinary CPUs.",
+    "why": "Chess fans may know the acronym NNUE, but almost no one would think of a game-engine evaluation network as an answer here.",
+    "views": 1997,
+    "tier": "Race condition"
+   },
+   {
+    "name": "ADALINE",
+    "kind": "oddity",
+    "famous_for": "Widrow and Hoff's 1960 ADALINE was built in hardware using 'memistors', electrochemical resistors whose conductance stored the learned weights.",
+    "why": "It is an early-history name overshadowed by the perceptron, and few players type it.",
+    "views": 829,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Compositional pattern-producing network",
+  "tricky": true,
+  "tricky_why": "NNUE's Stockfish story is arguably more widely retold and more impressive than CPPN's Picbreeder story. The owner should decide whether to keep the confirmed CPPN pick or swap to Efficiently updatable neural network."
+ },
+ "role": "claude-opus-5-5"
+}

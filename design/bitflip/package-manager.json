@@ -1,0 +1,44 @@
+{
+ "cid": "package-manager",
+ "prompt": "Name a package manager",
+ "status": "approved",
+ "current": "akku",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Akku is a package manager for R6RS and R7RS Scheme that installs libraries across several Scheme implementations, such as Chez Scheme and Guile.",
+   "why": "It is genuinely rare, since almost nobody types it. The strongest case for a story is that it is portable across Scheme implementations, but that is a feature, not a first, a feat, an oddity or a lesson. It is merely obscure, so it fails the notable half."
+  },
+  "contenders": [
+   {
+    "name": "Cabal",
+    "kind": "other",
+    "famous_for": "Haskell's Cabal gave its name to \"cabal hell\", the widely retold term for its notoriously unresolvable dependency-version conflicts.",
+    "why": "General players reach for npm, pip or Cargo; only Haskell users think of Cabal, and the \"cabal hell\" meme rewards those who know it.",
+    "views": null,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Fink",
+    "kind": "first",
+    "famous_for": "Fink, launched in 2001, brought Debian's dpkg and apt to Mac OS X before MacPorts existed, and its name is German for \"finch\", a nod to Darwin.",
+    "why": "Homebrew and MacPorts dominate macOS answers, so the earlier Fink is almost never typed, but older Mac users recognise it.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "eopkg",
+    "kind": "oddity",
+    "famous_for": "Solus's eopkg is a fork of PiSi, the package manager of Turkey's government-backed Pardus Linux; \"pisi\" means \"kitten\" in Turkish and is also read as \"Packages Installed Successfully as Intended\".",
+    "why": "Only Solus users know it, and its Pardus lineage is a surprise even to them.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Cabal",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

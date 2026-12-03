@@ -1,0 +1,44 @@
+{
+ "cid": "ci-service",
+ "prompt": "Name a continuous integration service",
+ "status": "approved",
+ "current": "AnthillPro",
+ "current_views": 22,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "AnthillPro was UrbanCode's commercial build and release server, grown from its 2001 Anthill CI tool, and IBM bought UrbanCode in 2013.",
+   "why": "Players rarely type it, so it is rare enough. The strongest case against it is that it has no retold story: 'early enterprise CI server, later bought by IBM' is a product history, not an anecdote. Its 'first' claims are UrbanCode marketing that contemporaries like CruiseControl contest. Reveal reaction would be 'what is that?', so it fails as merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "Tinderbox",
+    "kind": "first",
+    "famous_for": "Mozilla's Tinderbox, built at Netscape in the late 1990s, was one of the earliest continuous integration systems, and its colour-coded status page gave rise to 'the tree is burning' and closing the tree to check-ins when the build broke.",
+    "why": "It was retired long ago and is a pre-'CI' tool. Modern players reach for Jenkins or GitHub Actions and almost never type it, but veterans recognise it as a forerunner of CI.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Apache Gump",
+    "kind": "oddity",
+    "famous_for": "Apache Gump continuously builds a large set of Apache and other open-source Java projects together, each against the latest unreleased trunk of all its dependencies, so it catches breakage across projects before anything is released.",
+    "why": "It is an internal Apache infrastructure project that few people outside the Java and Apache world have used, and it is nowhere near a top-of-mind answer.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Zuul",
+    "kind": "feat",
+    "famous_for": "Zuul, built for OpenStack, gates merges speculatively: it tests each queued change as if all the changes ahead of it had already merged, so many changes can be gated in parallel without breaking the main branch.",
+    "why": "It is known in OpenStack circles, but ordinary players seldom type it. It also appears in the scope's heisenbug examples, which makes it weaker on rarity than Tinderbox.",
+    "views": null,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Tinderbox",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

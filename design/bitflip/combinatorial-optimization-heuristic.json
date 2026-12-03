@@ -1,0 +1,44 @@
+{
+ "cid": "combinatorial-optimization-heuristic",
+ "prompt": "Name a combinatorial optimization heuristic",
+ "status": "approved",
+ "current": "rider optimization algorithm",
+ "current_views": 12,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "A 2019 metaphor-based metaheuristic (Binu and Kariyappa) modelled on groups of riders racing to a target.",
+   "why": "It is rare, but merely obscure. It is one more entry in the metaphor-inspired 'zoo' that critics such as Sörensen attacked in general, with no first, feat or oddity of its own. It is also mainly a continuous optimizer, so it is borderline for scope."
+  },
+  "contenders": [
+   {
+    "name": "min-conflicts heuristic",
+    "kind": "feat",
+    "famous_for": "Minton, Johnston, Philips and Laird (1990) derived it from the neural network used to schedule Hubble Space Telescope observations and showed it solving the million-queens problem in minutes.",
+    "why": "Players think of SA, tabu or GA; this constraint-repair heuristic from AI and CSP work is almost never typed, but AI-literate players recognise the million-queens result.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "GSAT",
+    "kind": "feat",
+    "famous_for": "Selman, Levesque and Mitchell's 1992 greedy local search solved hard random 3-SAT instances far larger than the complete Davis-Putnam procedure could handle, launching stochastic local search for SAT.",
+    "why": "SAT-specific and from the AI literature, so ordinary players do not reach for it, and WalkSAT overshadows it.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "extremal optimization",
+    "kind": "first",
+    "famous_for": "Boettcher and Percus (1999) built it from the Bak-Sneppen model of self-organized criticality in evolution, repeatedly replacing the worst component instead of improving good ones.",
+    "why": "It is a physics-born niche method that is rarely taught in OR courses.",
+    "views": 21,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "min-conflicts heuristic",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

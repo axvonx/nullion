@@ -1,0 +1,44 @@
+{
+ "cid": "refactoring",
+ "prompt": "Name a refactoring",
+ "status": "approved",
+ "current": "Preserve Whole Object",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "A Fowler catalogue entry that passes a whole object instead of several values pulled from it.",
+   "why": "It is rare, but only because it is an unremarkable catalogue entry. It has no origin, feat, oddity or lesson that players retell, so it is obscure rather than storied."
+  },
+  "contenders": [
+   {
+    "name": "Replace Function with Command",
+    "kind": "first",
+    "famous_for": "In the 1999 first edition it was called Replace Method with Method Object, and Fowler credits it to Kent Beck's 'Method Object' pattern from Smalltalk Best Practice Patterns.",
+    "why": "Players reach for Extract Method or Rename. Few remember the renamed command-object entry, but anyone who knows Beck enjoys the Smalltalk lineage.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Branch by Abstraction",
+    "kind": "first",
+    "famous_for": "Paul Hammant named it in a 2007 blog post as a way to make large-scale changes on trunk without long-lived feature branches, and it became a core technique of trunk-based development.",
+    "why": "It sits outside the Fowler book that most players recall, so only continuous-delivery practitioners are likely to type it.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Split Phase",
+    "kind": "other",
+    "famous_for": "New in Fowler's 2018 second edition, which cites the compiler, split into lexing, parsing and code generation, as its best-known example.",
+    "why": "It is a newer second-edition entry that most players do not know by name, but the compiler-pipeline link makes it satisfying once revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Replace Function with Command",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

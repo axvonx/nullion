@@ -1,0 +1,45 @@
+{
+ "cid": "aapi-computing-pioneer",
+ "prompt": "Name an Asian American or Pacific Islander computing pioneer",
+ "status": "approved",
+ "current": "Nasir Ahmed",
+ "current_views": 989,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Nasir Ahmed proposed the discrete cosine transform, published with Natarajan and Rao in 1974, which became the core of JPEG, MPEG video and (as the MDCT) MP3, after the NSF had turned down his funding proposal for the idea as too simple.",
+   "why": "The case for 'merely obscure' fails: almost every player has used the DCT through photos and video, so the reveal lands as 'that guy?!'. The case for 'not rare' also fails: players name founders and CEOs, and almost nobody knows who invented the DCT."
+  },
+  "contenders": [
+   {
+    "name": "Nasir Ahmed",
+    "kind": "first",
+    "famous_for": "He invented the discrete cosine transform (1974 paper with Natarajan and Rao), the compression basis of JPEG, MPEG and MP3, after the NSF rejected his proposal for it as too simple.",
+    "why": "His work is everywhere but his name is almost unknown, even to knowledgeable players.",
+    "views": 989,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Dawon Kahng",
+    "kind": "first",
+    "famous_for": "At Bell Labs in 1959 he co-invented the MOSFET with Mohamed Atalla, the most manufactured device in history, and in 1967 he co-invented the floating-gate memory cell with Simon Sze, the basis of flash memory.",
+    "why": "Credit for the transistor usually goes to Shockley, Bardeen and Brattain, so almost no player knows Kahng's name.",
+    "views": 894,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Tsutomu Shimomura",
+    "kind": "other",
+    "famous_for": "After Kevin Mitnick broke into his computers on Christmas Day 1994, Shimomura helped the FBI track Mitnick down, leading to his arrest in February 1995.",
+    "why": "He is known mainly in hacker lore and is not a person players reach for when asked for computing pioneers.",
+    "views": 2024,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Nasir Ahmed",
+  "tricky": true,
+  "tricky_why": "Dawon Kahng is about as strong as the current pick: the MOSFET and floating-gate memory are arguably a bigger origin story than the DCT, and he is just as rarely typed. The owner should decide whether to keep Nasir Ahmed or switch to Kahng."
+ },
+ "role": "claude-opus-5-5"
+}

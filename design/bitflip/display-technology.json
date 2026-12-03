@@ -1,0 +1,44 @@
+{
+ "cid": "display-technology",
+ "prompt": "Name a display technology",
+ "status": "approved",
+ "current": "Charactron",
+ "current_views": 240,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "The Charactron, a Convair CRT, formed text by firing its electron beam through a tiny stencil plate of letter-shaped holes, and it drew the situation displays on the SAGE air-defense consoles.",
+   "why": "Against it: it is a dead 1950s tube that few could name, so it risks being merely obscure, and SAGE fans might type it. But almost no player recalls it, and shaping the beam through a stencil to stamp whole characters is a real, retellable oddity tied to SAGE."
+  },
+  "contenders": [
+   {
+    "name": "Charactron",
+    "kind": "oddity",
+    "famous_for": "The Charactron shaped its electron beam by passing it through a stencil matrix of character cutouts, stamping whole letters onto the screen, and it was used in the SAGE air-defense consoles.",
+    "why": "It is a 1950s specialty CRT, unknown to nearly all players, who reach for CRT, LCD and OLED.",
+    "views": 240,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Eidophor",
+    "kind": "oddity",
+    "famous_for": "The Eidophor projector, developed from 1939 by Fritz Fischer at ETH Zurich, used an electron beam to ripple a thin film of oil that modulated a powerful lamp, and it projected the big screens in NASA's Mission Control.",
+    "why": "This oil-film projection technology is long extinct and known only to display historians.",
+    "views": 608,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Gyricon",
+    "kind": "first",
+    "famous_for": "Gyricon, invented by Nick Sheridon at Xerox PARC in the 1970s, was the first electronic paper, using rotating two-colour balls embedded in a sheet.",
+    "why": "Players type e-ink or E Ink; few know the Xerox PARC precursor by name.",
+    "views": 218,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Charactron",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

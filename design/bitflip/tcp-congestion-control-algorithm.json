@@ -1,0 +1,44 @@
+{
+ "cid": "tcp-congestion-control-algorithm",
+ "prompt": "Name a TCP congestion control algorithm",
+ "status": "approved",
+ "current": "CDG",
+ "current_views": 0,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "CDG (CAIA Delay-Gradient) was published by David Hayes and Grenville Armitage of Swinburne's CAIA in 2011, and it reacts to the gradient of RTT rather than its absolute value.",
+   "why": "It is rare: almost no player types it. Its only notable trait is a technical design choice; there is no first, feat, oddity, failure or retold anecdote attached. On reveal, most players would react with 'what is that?' rather than 'great one', so it is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "LEDBAT",
+    "kind": "other",
+    "famous_for": "LEDBAT (RFC 6817) grew out of BitTorrent's uTP, built so that torrent traffic deliberately yields to everything else; it was later used for Apple software updates, and a variant (LEDBAT++) is used for Windows background transfers.",
+    "why": "Players reach for Reno, CUBIC, BBR or Vegas. Few think of a 'scavenger' algorithm designed to lose on purpose, though many would recognise the BitTorrent link once it is revealed.",
+    "views": 95,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "TCP-NV",
+    "kind": "other",
+    "famous_for": "TCP-NV ('New Vegas') was written at Facebook by Lawrence Brakmo, who had co-designed TCP Vegas with Larry Peterson about two decades earlier, and it was merged into Linux in 2016.",
+    "why": "It is a little-known Linux module that players almost never type. Its story is that the original Vegas author returned to revive his own idea.",
+    "views": 23749,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Hybla",
+    "kind": "oddity",
+    "famous_for": "TCP Hybla was designed at the University of Bologna for satellite links, scaling window growth so that long-RTT connections are not penalised relative to a reference RTT.",
+    "why": "It is rarely typed, though it is somewhat more familiar to Linux tinkerers; its satellite-specific purpose is a modest but real story.",
+    "views": 3410,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "LEDBAT",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

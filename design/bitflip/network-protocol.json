@@ -1,0 +1,44 @@
+{
+ "cid": "network-protocol",
+ "prompt": "Name a network protocol",
+ "status": "approved",
+ "current": "EtherIP",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "EtherIP (RFC 3378) tunnels Ethernet frames inside IP packets (IP protocol number 97) using a 16-bit header whose version field must be set to 3.",
+   "why": "Players rarely type it, but it fails the notable half. Its only quirk, a version field fixed at 3, is trivia with no story behind it. A knowledgeable player would see a minor tunnelling variant next to GRE and L2TPv3, so it is obscure rather than storied."
+  },
+  "contenders": [
+   {
+    "name": "Internet Stream Protocol",
+    "kind": "oddity",
+    "famous_for": "The experimental ST/ST2 real-time streaming protocol was assigned IP version number 5, which is why the successor to IPv4 is IPv6 and there is no 'IPv5'.",
+    "why": "Almost nobody knows the protocol by name, but the 'why is there no IPv5?' payoff is instantly satisfying to anyone who knows IP.",
+    "views": 1025,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Network Voice Protocol",
+    "kind": "first",
+    "famous_for": "NVP was used from 1973 to carry real-time voice conversations across the ARPANET, making it an ancestor of modern VoIP.",
+    "why": "Players type SIP or RTP for voice; a 1970s ARPANET voice protocol is far off the obvious path.",
+    "views": 59,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "PARC Universal Packet",
+    "kind": "first",
+    "famous_for": "Xerox PARC's PUP, developed in the mid-1970s, was one of the earliest internetworking protocol suites and was the direct ancestor of XNS.",
+    "why": "Historic-protocol fans reach for XNS, AppleTalk or Chaosnet; PUP sits one level deeper and is seldom named.",
+    "views": 93,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Internet Stream Protocol",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

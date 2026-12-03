@@ -1,0 +1,44 @@
+{
+ "cid": "mobile-operating-system",
+ "prompt": "Name a smartphone or mobile operating system",
+ "status": "approved",
+ "current": "Magic Cap",
+ "current_views": 1193,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Magic Cap was the 1994 handheld communicator OS from General Magic, the Apple spin-off whose team included Andy Hertzfeld, Bill Atkinson and Tony Fadell; it ran on the Sony Magic Link and Motorola Envoy, flopped, and is the subject of the 2018 documentary 'General Magic'.",
+   "why": "Strongest case against it: the 2018 documentary and General Magic's place in iPhone lore make it a known name among retro-tech fans, so a few players might type it. Even so, ordinary players reach for Palm OS, Newton OS or Symbian, and almost nobody names Magic Cap. The story is a famous, checkable proto-smartphone origin, not mere obscurity, so it passes both halves."
+  },
+  "contenders": [
+   {
+    "name": "Magic Cap",
+    "kind": "first",
+    "famous_for": "General Magic, spun out of Apple in 1990 with Andy Hertzfeld, Bill Atkinson and later Tony Fadell, built Magic Cap as a 1994 proto-smartphone OS for the Sony Magic Link and Motorola Envoy, and the company's failure is chronicled in the 2018 documentary 'General Magic'.",
+    "why": "Players almost never type it because it shipped on a few commercially failed devices; the people behind it make it a satisfying reveal.",
+    "views": 1193,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Hiptop OS",
+    "kind": "cautionary",
+    "famous_for": "Hiptop OS ran the T-Mobile Sidekick, made by Danger Inc., which Andy Rubin co-founded before Android; in October 2009 a server failure at Microsoft-owned Danger wiped Sidekick users' cloud-stored data.",
+    "why": "Players know the Sidekick as a device but rarely know the OS by name; both the Rubin link and the data-loss disaster are well documented.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "PenPoint OS",
+    "kind": "other",
+    "famous_for": "PenPoint OS was GO Corporation's early-1990s pen-tablet OS, used on the AT&T EO communicator; its collapse against Microsoft's Pen Windows is told in Jerry Kaplan's book 'Startup: A Silicon Valley Adventure'.",
+    "why": "It is a pen-computing footnote that almost no player types, but its story is a well-known Silicon Valley cautionary tale.",
+    "views": 204,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Magic Cap",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

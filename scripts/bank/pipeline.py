@@ -978,6 +978,75 @@ def womm_pick_ok(x, names: set[str]) -> bool:
             and isinstance(x.get("why"), str) and x["why"].strip() != "")
 
 
+BITFLIP_RULE = """Bit Flip = the one answer per question that almost nobody types AND that has a story: when it is
+revealed, a knowledgeable player thinks "oh, that's a great one", not "what is that?" (owner, 2026-12-02). Both halves:
+ 1. Rare. Players almost never type it: no obvious, popular or textbook answer, nothing an ordinary tech-literate player
+    would reach for (M-209 for historical cipher is famous, so it fails).
+ 2. Notable. It has a story, of one of these kinds, stated as a checkable fact:
+    - first: a first or an origin (Atlas Supervisor for operating system: arguably the first OS);
+    - feat: an astonishing achievement (mrustc for compiler: a Rust compiler in C++ that bootstraps Rust without Rust);
+    - oddity: something strange about it (PC Weasel 2000 for graphics card: a video card that never draws anything; it
+      turns the screen into a serial console; XSUSLDTRK for x86 instruction; the CueCat);
+    - cautionary: a famous failure or lesson (the 1980 ARPANET routing collapse);
+    - other: any other story people in the field retell (a lawsuit, a famous person behind it, a meme).
+    Obscurity is NOT a story: "a niche library few have heard of" fails. A minor variant, a config key or a forgotten
+    product with nothing remarkable about it fails however rare it is.
+It differs from Works on my machine: those are answers clever players DO type to show off; a Bit Flip is one they
+don't type, but recognise and enjoy once revealed."""
+
+
+def bitflip_judge(prompt: str, accepts: str, current: str | None, candidates: list[str], scope: str, *,
+                  role: str = "opus", log: pathlib.Path | None = None) -> dict:
+    """Judge a category's Bit Flip under BITFLIP_RULE (owner, 2026-12-02: picks had become "very niche, not famous for
+    anything"). Returns {"current": {verdict pass|fail, kind, famous_for, why} or None, "contenders": 2-3
+    {name, kind, famous_for, why}, "recommended": name, "tricky": bool, "tricky_why": str}. The judge argues the
+    sceptic's case first (merely obscure? actually common?). On the open-ended pick the owner wants Opus."""
+    names = set(candidates) | ({current} if current else set())
+    kinds = ("first", "feat", "oddity", "cautionary", "other")
+    q = f"""For nullion, a computing-trivia game: category prompt "{prompt}" (accepts: {accepts or 'any named kind'}).
+{scope}
+{BITFLIP_RULE}
+
+{f'The current Bit Flip is "{current}". Judge it first: argue the strongest case that it is merely obscure (no story) or not rare (players type it); then give the verdict.' if current else 'There is no Bit Flip yet.'}
+Then choose the 2-3 best Bit Flip contenders from the candidate answers below, best first, and recommend one. When the
+current pick passes, it is the owner's confirmed choice: it is the first contender and the recommendation; if another
+answer is clearly better, list it as a contender and set "tricky" so the owner decides. Each contender's "famous_for" is the story as one checkable sentence of fact;
+"why" says why it is rare. Only real, verifiable stories: if you are unsure a fact is true, do not use that answer.
+Set "tricky" true when no candidate cleanly passes both halves (every story is thin, or every storied answer is too
+well known) or when two contenders are genuinely equal; "tricky_why" then says what the owner must decide.
+Candidate answers (the category's rarer tiers): {json.dumps(sorted(candidates), ensure_ascii=False)}
+Reply with ONLY JSON: {{"current": {{"verdict": "pass|fail", "kind": "{'|'.join(kinds)}|none", "famous_for": "...", "why": "..."}}{' ' if current else ' (null when there is no current pick)'},
+"contenders": [{{"name": "<exact candidate name>", "kind": "{'|'.join(kinds)}", "famous_for": "...", "why": "..."}}],
+"recommended": "<one contender's name>", "tricky": true|false, "tricky_why": "<only when tricky>"}}"""
+
+    def validate(o):
+        cur, con = o.get("current"), o.get("contenders")
+        if current and not (isinstance(cur, dict) and cur.get("verdict") in ("pass", "fail") and isinstance(cur.get("why"), str)):
+            raise ValueError('"current" needs verdict pass|fail and why')
+        exact = {x.lower(): x for x in names}
+        for c in con if isinstance(con, list) else []:  # a case-only difference is the same answer: the bank's spelling
+            if isinstance(c, dict) and isinstance(c.get("name"), str) and c["name"] not in names and c["name"].lower() in exact:
+                if o.get("recommended") == c["name"]:
+                    o["recommended"] = exact[c["name"].lower()]
+                c["name"] = exact[c["name"].lower()]
+        unknown = [c.get("name") for c in con if isinstance(c, dict) and c.get("name") not in names] if isinstance(con, list) else []
+        if unknown:
+            raise ValueError(f"contenders must be candidate answers spelled exactly; not candidates: {unknown}")
+        if not (isinstance(con, list) and 2 <= len(con) <= 3 and all(
+                isinstance(c, dict) and c.get("name") in names and c.get("kind") in kinds
+                and isinstance(c.get("famous_for"), str) and c["famous_for"].strip() for c in con)):
+            raise ValueError(f'"contenders" needs 2-3 {{name (a candidate, spelled exactly), kind ({"|".join(kinds)}), famous_for, why}}')
+        if len({c["name"] for c in con}) != len(con):
+            raise ValueError("contenders must be distinct")
+        if o.get("recommended") not in {c["name"] for c in con}:
+            raise ValueError('"recommended" must be one of the contenders')
+        if current and cur["verdict"] == "pass" and o["recommended"] != current:
+            raise ValueError(f'the current pick "{current}" passes: recommend it (set "tricky" if another is clearly better)')
+        if not isinstance(o.get("tricky"), bool) or (o["tricky"] and not str(o.get("tricky_why") or "").strip()):
+            raise ValueError('"tricky" is true|false, with "tricky_why" when true')
+    return llm.call(role, q, validate, log=log)
+
+
 def womm_sceptic(prompt: str, picks: list[dict], *, log: pathlib.Path | None) -> tuple[list[dict], list[dict]]:
     """Sonnet argues against each proposed Works on my machine pick (owner, 2026-11-30: picks were too free). Returns
     (kept, dropped); each pick gains "sceptic": the one-sentence verdict. In doubt it drops: a missing pick costs the
@@ -1025,7 +1094,8 @@ def choose_pins(run: Run, data: dict) -> None:
     b = parse_bank(run.bank)
     prompt = f"""Prompt of a computing-trivia category: "{b['prompt']}". Accepted: {b['accepts'] or 'every named kind'}.
 Two reviewers proposed rarity picks among these accepted answers. Make preliminary picks for the owner, who confirms or swaps them.
-  Bit Flip = the one answer that is truly exotic yet real and verifiable: nearly nobody would type it, one per question. Always pick one.
+{BITFLIP_RULE}
+Always pick exactly one Bit Flip.
 {WOMM_RULE}
 Proposed Bit Flip: {picks.get('bitflip_candidates', [])}
 Proposed Works on my machine: {picks.get('womm_candidates', [])}
@@ -1061,6 +1131,19 @@ Reply with ONLY JSON: {{"bitflip": {{"name": "<name>", "why": "..."}}, "womm": [
             raise ValueError("a name may appear in only one place (pick or contender)")
 
     o = llm.call("haiku", prompt, validate, log=run.log("merge"))
+    # The Bit Flip is re-judged on its own (BITFLIP_RULE, a sceptic's pass, the stronger model), from the proposals
+    # and every candidate: the pick above came with the Works on my machine pass and on the cheap role.
+    j = bitflip_judge(b["prompt"], b["accepts"], o["bitflip"]["name"], sorted(names), scope_block(run.cid),
+                      log=run.log("merge"))
+    o["bitflip_judge"] = j
+    rec = next(c for c in j["contenders"] if c["name"] == j["recommended"])
+    taken = {w["name"] for w in o["womm"]}
+    if rec["name"] not in taken:
+        o["bitflip"] = {"name": rec["name"], "why": f"{rec['kind']}: {rec['famous_for']}"}
+    o["contenders"]["bitflip"] = [{"name": c["name"], "why": f"{c['kind']}: {c['famous_for']}"} for c in j["contenders"]
+                                  if c["name"] != o["bitflip"]["name"] and c["name"] not in taken][:3] or o["contenders"]["bitflip"]
+    if j["tricky"]:
+        run.warn("merge", f"Bit Flip is TRICKY: {j['tricky_why']}")
     o["womm"], o["womm_dropped"] = womm_sceptic(b["prompt"], o["womm"], log=run.log("merge"))
     if o["womm_dropped"] and not o["womm"]:
         o["womm_none"] = "the sceptic dropped every proposed pick (below)"

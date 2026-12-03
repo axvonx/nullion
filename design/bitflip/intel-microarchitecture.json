@@ -1,0 +1,44 @@
+{
+ "cid": "intel-microarchitecture",
+ "prompt": "Name an Intel microarchitecture",
+ "status": "approved",
+ "current": "Larrabee",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "Larrabee was Intel's many-core x86 design meant to be a discrete GPU; Intel cancelled it as a consumer graphics product in 2009–2010 and turned the design into Knights Ferry and the Xeon Phi line.",
+   "why": "Strongest case against: hardware enthusiasts know the 'Intel's failed x86 GPU' saga, and a sceptic could call it a GPU project rather than a CPU core. But players answering 'Intel microarchitecture' reach for Skylake, Haswell or Nehalem, not a cancelled project that never shipped under its own name. Its story (an x86-cores-as-GPU gamble that failed and became Xeon Phi) is widely retold, so it is rare but recognised once revealed."
+  },
+  "contenders": [
+   {
+    "name": "Larrabee",
+    "kind": "cautionary",
+    "famous_for": "Intel's x86-cores-as-a-GPU project was cancelled as a consumer graphics card in 2009–2010, and its design was repurposed as Knights Ferry and Xeon Phi.",
+    "why": "It never shipped as a product, so ordinary players don't think of it as a microarchitecture answer. The knowledgeable ones know the saga immediately.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Tejas",
+    "kind": "cautionary",
+    "famous_for": "Intel cancelled Tejas, the NetBurst successor to Prescott, in May 2004 over heat and power problems, which ended the clock-speed race and moved Intel to the Core designs.",
+    "why": "It is a cancelled codename that most players never encountered, though the scope's own examples list it among the deep cuts.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Merced",
+    "kind": "cautionary",
+    "famous_for": "Merced was the first Itanium core; it shipped years late with disappointing performance, and Itanium earned the nickname 'Itanic'.",
+    "why": "Players remember the Itanium brand, not the codename of its first core.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Larrabee",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "stream-cipher",
+ "prompt": "Name a stream cipher",
+ "status": "approved",
+ "current": "Lorenz cipher",
+ "current_views": 7605,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "first",
+   "famous_for": "The Lorenz SZ40/42 (Tunny) was broken by Bill Tutte, who deduced its structure without ever seeing the machine, and attacking it led to Colossus, the first programmable electronic digital computer.",
+   "why": "The story is excellent, but it is not rare: the scope spec puts Lorenz cipher in the off-by-one tier of obvious answers, and it is the textbook historical stream cipher that WWII and Bletchley Park fans reach for first."
+  },
+  "contenders": [
+   {
+    "name": "Content Scramble System",
+    "kind": "other",
+    "famous_for": "DVD's CSS cipher was cracked by DeCSS in 1999, leading to the prosecution and acquittal of Norwegian teenager Jon Lech Johansen and to the 'illegal prime' whose digits encode the DeCSS program.",
+    "why": "Players think of CSS as DRM rather than as a stream cipher, so almost nobody types it, but most will recognise DeCSS once it is revealed.",
+    "views": 1115,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Crypto1",
+    "kind": "cautionary",
+    "famous_for": "The secret MIFARE Classic cipher was reverse-engineered in 2008 by Karsten Nohl and Henryk Plötz from microscope images of the chip, and NXP's lawsuit failed to stop Radboud University publishing the attacks on transit cards.",
+    "why": "It is a proprietary cipher that few players know by name, though the hack of the London Oyster card and other transit cards is widely retold.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Spritz",
+    "kind": "other",
+    "famous_for": "Ron Rivest and Jacob Schuldt designed Spritz in 2014 as a sponge-like redesign of Rivest's own RC4.",
+    "why": "It is an obscure follow-up to RC4 that almost no player would name.",
+    "views": 2628,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Content Scramble System",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

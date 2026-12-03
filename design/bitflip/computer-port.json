@@ -1,0 +1,45 @@
+{
+ "cid": "computer-port",
+ "prompt": "Name a computer port or connector",
+ "status": "approved",
+ "current": "Concentric twinax connector",
+ "current_views": 61,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "The concentric twinax connector was the bayonet-style two-conductor plug IBM used to daisy-chain 5250 terminals to System/3x and AS/400 midrange computers.",
+   "why": "Rare: almost no player types it. But the only case for it is obscurity. The real story belongs to IBM twinax cabling and its daisy-chain terminators, not to this connector, which is just a minor IBM plug with nothing remarkable about it."
+  },
+  "contenders": [
+   {
+    "name": "XJACK",
+    "kind": "oddity",
+    "famous_for": "XJACK, created by Megahertz and sold by 3Com after it bought Megahertz in 1995, was a full-size RJ-11/RJ-45 jack that slid out of the edge of a thin PC Card modem or network card, so a standard phone or Ethernet plug could clip into a card too thin to hold one.",
+    "why": "Players reach for RJ-45 or PCMCIA, never the pop-out jack, but anyone who owned a 1990s laptop remembers it instantly.",
+    "views": 162,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Commodore serial bus port",
+    "kind": "cautionary",
+    "famous_for": "The Commodore 1541 disk drive was notoriously slow because a bug in the VIC-20's 6522 VIA shift register forced the serial bus to be bit-banged in software, and the C64 kept that slow scheme for compatibility.",
+    "why": "Players name the user port or the cartridge slot, not the serial bus DIN. The slow-1541 story is well known among retro fans.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Apple Display Connector",
+    "kind": "oddity",
+    "famous_for": "Apple's ADC (2000 to 2004) carried DVI video, USB and up to about 100 W of power in one plug, so an Apple monitor needed no separate power cord.",
+    "why": "Most players name Mini DisplayPort or Lightning for Apple. ADC is forgotten but has a clear all-in-one story.",
+    "views": 584,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "XJACK",
+  "tricky": false,
+  "tricky_why": ""
+ },
+ "role": "claude-opus-5-5"
+}

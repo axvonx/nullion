@@ -1,0 +1,36 @@
+{
+ "cid": "numerical-quadrature-rule",
+ "prompt": "Name a numerical quadrature rule",
+ "status": "approved",
+ "current": "exp–sinh quadrature",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "exp–sinh is the half-infinite-interval variant of the double-exponential (tanh–sinh) substitution family introduced by Takahasi and Mori in 1974.",
+   "why": "It is rare, but only as a minor variant of tanh–sinh. The origin story belongs to the double-exponential family, not to exp–sinh. On reveal it prompts 'what is that?', not 'great one', so it is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "Bode's rule",
+    "kind": "oddity",
+    "famous_for": "'Bode's rule' is a misnomer for Boole's rule, spread by a typographical error in Abramowitz and Stegun's Handbook of Mathematical Functions (p. 886), as MathWorld notes.",
+    "why": "Players type Boole's rule if they reach that far. Almost nobody types the typo-born name, but a knowledgeable player enjoys the story of a typo becoming a rule name.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Clenshaw-Curtis",
+    "kind": "other",
+    "famous_for": "Trefethen's 2008 SIAM Review paper 'Is Gauss Quadrature Better than Clenshaw–Curtis?' showed that Clenshaw–Curtis is typically about as accurate as Gauss quadrature for the same number of points, despite its lower polynomial degree.",
+    "why": "It is known to numerical analysts but rarely typed by general tech players, who reach for Simpson, trapezoid or Gauss first.",
+    "views": 686,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Bode's rule",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

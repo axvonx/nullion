@@ -1,0 +1,44 @@
+{
+ "cid": "unix-signal",
+ "prompt": "Name a Unix signal",
+ "status": "approved",
+ "current": "SIGLWP",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "SIGLWP is a Solaris signal reserved for the threads library's internal communication between lightweight processes (LWPs).",
+   "why": "It is rare, but its only story is that it is a reserved internal signal of the Solaris thread implementation. Nothing is surprising, first or cautionary about it, so revealing it gets 'what is that?' rather than 'great one'. That is obscurity, not a story."
+  },
+  "contenders": [
+   {
+    "name": "SIGDANGER",
+    "kind": "oddity",
+    "famous_for": "On AIX, the kernel sends SIGDANGER to warn processes that paging space is running low, before it starts killing processes with SIGKILL to free memory.",
+    "why": "It is AIX-only and appears in no Linux or BSD man page, so almost no player would type it. Once revealed, both its name and its role as a pre-OOM-killer warning land immediately.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "SIGJVM1",
+    "kind": "oddity",
+    "famous_for": "Solaris defines SIGJVM1 and SIGJVM2 in its signal.h, signals reserved specifically for use by the Java Virtual Machine.",
+    "why": "It is a Solaris-only header entry that players would not recall. An operating system reserving signal numbers for one language runtime is a memorable oddity.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "SIGEMT",
+    "kind": "first",
+    "famous_for": "SIGEMT is named after the PDP-11's EMT (emulator trap) instruction, a relic of the hardware early Unix ran on.",
+    "why": "It is absent from Linux on most architectures and seldom typed, though it carries a genuine origin story from Unix's PDP-11 roots.",
+    "views": 2796,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "SIGDANGER",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

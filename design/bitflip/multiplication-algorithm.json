@@ -1,0 +1,44 @@
+{
+ "cid": "multiplication-algorithm",
+ "prompt": "Name a multiplication algorithm",
+ "status": "approved",
+ "current": "Genaille–Lucas rulers",
+ "current_views": 215,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Henri Genaille's rulers (1891), made in answer to a carrying problem Édouard Lucas had posed, use printed triangles that point to the correct digit, so a product is read straight off the rulers with no mental carrying at all.",
+   "why": "The case against it: it is a 19th-century calculating curiosity that few people know, and it is arguably a device rather than an algorithm, so its appeal could be mere obscurity. But almost no player will type it, and the carry-free triangle trick is a real, checkable oddity that delights on reveal, so it is not just obscure."
+  },
+  "contenders": [
+   {
+    "name": "Genaille–Lucas rulers",
+    "kind": "oddity",
+    "famous_for": "Henri Genaille's 1891 rulers, made in answer to a carrying problem posed by Édouard Lucas, encode carries as printed triangles, so a product is read off directly without any mental carrying.",
+    "why": "It is a forgotten calculating aid outside the textbook canon, and even players who type Napier's bones do not reach for it.",
+    "views": 215,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Quarter-square multiplication",
+    "kind": "oddity",
+    "famous_for": "It uses the identity ab = ((a+b)² − (a−b)²)/4 to turn multiplication into two lookups in a table of squares, a technique behind printed quarter-square tables and some analog-computer multipliers.",
+    "why": "Players think of named algorithms or hand methods, not this table-lookup identity, so hardly anyone types it.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Fürer's algorithm",
+    "kind": "feat",
+    "famous_for": "Published by Martin Fürer in 2007, it was the first integer multiplication algorithm asymptotically faster than Schönhage–Strassen, a bound that had stood since 1971.",
+    "why": "Only complexity-theory enthusiasts know it; most players stop at Karatsuba or Schönhage–Strassen.",
+    "views": 9727,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Genaille–Lucas rulers",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

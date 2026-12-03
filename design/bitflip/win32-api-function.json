@@ -1,0 +1,44 @@
+{
+ "cid": "win32-api-function",
+ "prompt": "Name a Windows API function",
+ "status": "approved",
+ "current": "AddSIDToBoundaryDescriptor",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "AddSIDToBoundaryDescriptor adds a security identifier to a boundary descriptor used to scope a private object namespace (Windows Vista and later).",
+   "why": "Rare, but only because it is a narrow helper in the boundary-descriptor family. It has no first, feat, oddity, failure or retold story, so it is merely obscure, and the more recognisable DeleteBoundaryDescriptor already covers this corner."
+  },
+  "contenders": [
+   {
+    "name": "CryptProtectData",
+    "kind": "cautionary",
+    "famous_for": "Chrome's saved passwords and cookies on Windows were protected with DPAPI's CryptProtectData, which any process running as the user could undo, so infostealer malware harvested them routinely until Chrome 127 (2024) added app-bound encryption.",
+    "why": "Players reach for CreateFile or VirtualAlloc, not DPAPI, yet security-minded players recognise it at once as the function behind the infostealer epidemic.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "ExAllocatePool",
+    "kind": "cautionary",
+    "famous_for": "Microsoft deprecated ExAllocatePool in Windows 10 version 2004 in favour of ExAllocatePool2, which zero-initialises allocations by default, because uninitialised kernel pool memory kept causing information-disclosure bugs.",
+    "why": "Only driver developers type kernel pool routines; most players never think of WDK names.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "CreateToolhelp32Snapshot",
+    "kind": "oddity",
+    "famous_for": "The Toolhelp functions came from Windows 3.1's TOOLHELP.DLL and shipped in Windows 95, but Windows NT 4.0 lacked them (NT used PSAPI), and they reached the NT line only in Windows 2000.",
+    "why": "It is known to Win32 process-enumeration coders but is rarely the answer that comes to mind; the odd Win16-to-Win9x lineage behind its name is little known.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "CryptProtectData",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

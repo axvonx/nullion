@@ -1,0 +1,44 @@
+{
+ "cid": "memory-allocator",
+ "prompt": "Name a memory allocator",
+ "status": "approved",
+ "current": "Scudo",
+ "current_views": 1149,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "other",
+   "famous_for": "Scudo, the hardened allocator in LLVM's compiler-rt, has been Android's default native heap allocator since Android 11.",
+   "why": "Strongest case against it: its only claim is reach. Being the default on many phones is a deployment fact, not a story people retell, so on reveal it reads as 'Android's allocator', not 'oh, that's a great one'. It is also fairly well known: security-minded players and Android developers type it, and the scope spec lists it among the most common off-by-one answers. It fails both halves: the story is thin and it is not rare enough."
+  },
+  "contenders": [
+   {
+    "name": "Mesh",
+    "kind": "feat",
+    "famous_for": "Mesh (Powers, Tench, Berger, Ma; PLDI 2019) compacts the heap of unmodified C/C++ programs without moving any pointers: it remaps physical pages whose live objects do not overlap onto a single page, and the paper reports Firefox memory cut by about 16% and Redis by about 39%.",
+    "why": "It is a research allocator that almost no player types, yet compaction for C, which is long held to be impossible, makes a strong reveal.",
+    "views": null,
+    "tier": "Race condition"
+   },
+   {
+    "name": "DieHard",
+    "kind": "oddity",
+    "famous_for": "DieHard (Berger and Zorn, PLDI 2006) places objects at random in an over-provisioned heap, so programs with memory errors such as overflows and dangling pointers probably keep running correctly.",
+    "why": "It is a research allocator that ordinary players don't know, and the idea of tolerating bugs probabilistically instead of catching them is memorable.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "phkmalloc",
+    "kind": "other",
+    "famous_for": "phkmalloc, Poul-Henning Kamp's malloc for FreeBSD, carried his 'THE BEER-WARE LICENSE (Revision 42)' header.",
+    "why": "It is a historical BSD allocator that players rarely type, and the beer-ware licence is well-loved lore, though the story is about the licence more than the allocator.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Mesh",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

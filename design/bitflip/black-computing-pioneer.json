@@ -1,0 +1,44 @@
+{
+ "cid": "black-computing-pioneer",
+ "prompt": "Name a Black pioneer in computing",
+ "status": "approved",
+ "current": "Melba Roy Mouton",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Melba Roy Mouton led NASA Goddard's group of human computers who tracked the Echo satellites in the early 1960s, and later became head programmer there.",
+   "why": "She is rare: few players type her over Katherine Johnson, Dorothy Vaughan or Mary Jackson. But her story is a job description, not a first, feat or oddity. Her claim is essentially 'another little-known NASA human computer', so a knowledgeable player is more likely to think 'who?' than 'great one'. That is obscurity, not story."
+  },
+  "contenders": [
+   {
+    "name": "Clarence Ellis",
+    "kind": "first",
+    "famous_for": "Clarence 'Skip' Ellis was the first African American to earn a PhD in computer science (University of Illinois, 1969), and he co-developed operational transformation (GROVE, 1989), the technique behind real-time collaborative editors like Google Docs.",
+    "why": "Players reach for Johnson, Dean, Lawson or Vaughan. Ellis is almost never typed, yet his double story lands instantly once revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Philip Emeagwali",
+    "kind": "other",
+    "famous_for": "Philip Emeagwali won the 1989 Gordon Bell Prize for a petroleum-reservoir simulation on the Connection Machine, then became notorious for exaggerated self-promotion such as being hailed a 'father of the Internet', a claim Bill Clinton repeated in a 2000 speech.",
+    "why": "He is rarely typed outside Nigerian and diaspora circles. The prize-plus-controversy story is widely retold, but the controversy may make him an awkward celebratory pick.",
+    "views": 2461,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Roy Clay",
+    "kind": "first",
+    "famous_for": "Roy Clay Sr. led the team that built Hewlett-Packard's first computer, the HP 2116A (1966), and is often called the 'godfather of Silicon Valley' for opening doors to Black engineers.",
+    "why": "He is almost unknown to typical players, but HP's first computer is a concrete, checkable origin story.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Clarence Ellis",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

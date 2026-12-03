@@ -8,7 +8,11 @@ re-running the pipeline).
 
 Format: `docs/review-sheets.md` (WIP). Each sheet is ranked inside too: read from the top, stop anywhere.
 
-1. **`REVIEW-categories.md`: new categories, round 3, mined (2026-12-02).** 36 candidates mined from the ACM CCS and
+1. **`REVIEW-bitflips.md`: every Bit Flip re-judged as rare AND storied (2026-12-02).** 221 categories (approved
+   and passing drafts) judged by Opus: 56 tricky ones first (no clean candidate, or a close call), then 112 picks that
+   fail the new rule with a replacement ticked, then 53 that pass. Top contenders with their story and evidence; tick
+   one per category, then tell Claude to pin them. For the drafts it supersedes the Bit Flip lines in `REVIEW-picks.md`.
+1b. **`REVIEW-categories.md`: new categories, round 3, mined (2026-12-02).** 36 candidates mined from the ACM CCS and
    Wikipedia (`scripts/bank/discover.py`) and judged by agents, 20 ticked, with a breadth grid. Round 2's 105 (50 ticked)
    are archived at `design/discover/round-2-sheet-2026-12-02.md`. Tick, then tell Claude which round(s) to build.
 2. **`REVIEW-picks.md`: Bit Flip and Works on my machine for the round-3 drafts (2026-12-02).** The drafts that passed

@@ -1,0 +1,44 @@
+{
+ "cid": "physics-engine",
+ "prompt": "Name a physics engine",
+ "status": "approved",
+ "current": "Digital Molecular Matter",
+ "current_views": 430,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "Pixelux's Digital Molecular Matter used finite-element simulation so that wood splintered, glass shattered and metal bent in real time in Star Wars: The Force Unleashed (2008).",
+   "why": "The strongest case against it is that it is one-game middleware with no wider fame, and that Force Unleashed fans might name it. Still, almost no player types a destruction middleware name when engines like Havok, PhysX and Box2D are the obvious answers. The real-time FEM destruction story is a genuine feat that knowledgeable players recognise."
+  },
+  "contenders": [
+   {
+    "name": "Digital Molecular Matter",
+    "kind": "feat",
+    "famous_for": "Pixelux's Digital Molecular Matter brought real-time finite-element destruction of wood, glass and metal to a AAA game in Star Wars: The Force Unleashed (2008).",
+    "why": "It is a niche destruction middleware that players remember through the game, not by name, so it is almost never typed.",
+    "views": 430,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "NovodeX",
+    "kind": "first",
+    "famous_for": "NovodeX was the Swiss physics SDK that Ageia acquired in 2004 and renamed PhysX, which NVIDIA later bought and put in Unity and countless games.",
+    "why": "Players type PhysX. Its original name is known only to people who followed 2000s middleware history.",
+    "views": 2315,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Box2D Lite",
+    "kind": "first",
+    "famous_for": "Box2D Lite was the small demo engine Erin Catto released with his GDC 2006 talk, and it grew into Box2D, the engine behind Angry Birds-era 2D physics.",
+    "why": "Everyone types Box2D. Almost nobody knows that its stripped-down GDC ancestor is a separately named engine.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Digital Molecular Matter",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

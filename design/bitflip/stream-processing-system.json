@@ -1,0 +1,45 @@
+{
+ "cid": "stream-processing-system",
+ "prompt": "Name a stream processing system",
+ "status": "approved",
+ "current": "Gigascope",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "Gigascope, AT&T's stream database for monitoring its own network (SIGMOD 2003), split each query and pushed the low-level filtering part down to run directly on the network interface card.",
+   "why": "The strongest case against it is that it is just an obscure AT&T research system whose only claim is that it monitored AT&T's network, which is obscurity rather than a story. It is genuinely rare: only stream-database researchers type it. The fact that it pushed query fragments onto the network card to keep up at line rate is a real, checkable feat that makes the reveal interesting rather than baffling. The story is modest, so it passes but not by a wide margin."
+  },
+  "contenders": [
+   {
+    "name": "Gigascope",
+    "kind": "feat",
+    "famous_for": "Gigascope, AT&T's stream database for monitoring its own network (SIGMOD 2003), split each query and pushed the low-level filtering part down to run directly on the network interface card.",
+    "why": "Almost nobody types an AT&T network-monitoring research system for this prompt; ordinary players reach for Flink, Storm or Spark.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Wallaroo",
+    "kind": "oddity",
+    "famous_for": "Wallaroo, the stream processing engine from Wallaroo Labs, was written in Pony, an obscure actor-model language with reference capabilities, which made it one of the very few production systems ever built in Pony.",
+    "why": "It was a short-lived startup product that is rarely remembered, yet the Pony detail delights anyone who knows the language.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Naiad",
+    "kind": "other",
+    "famous_for": "Naiad, Microsoft Research's timely dataflow system (SOSP 2013), lost its home when Microsoft closed its Silicon Valley research lab in 2014; co-author Frank McSherry carried the ideas on into Timely Dataflow and the company Materialize.",
+    "why": "Only systems-research readers type it, since it never shipped as a product.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Gigascope",
+  "tricky": true,
+  "tricky_why": "Gigascope passes, but its NIC-pushdown story is modest. Wallaroo's 'built in Pony' oddity may be the more enjoyable reveal for knowledgeable players. The owner should decide whether to keep the confirmed pick or switch to Wallaroo."
+ },
+ "role": "claude-opus-5-5"
+}

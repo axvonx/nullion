@@ -1,0 +1,44 @@
+{
+ "cid": "disassembler",
+ "prompt": "Name a disassembler or decompiler",
+ "status": "approved",
+ "current": "Zydis",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Zydis is a fast, allocation-free x86/x86-64 disassembler and encoder library by Florian Bernd, used as the disassembly engine in x64dbg.",
+   "why": "It is rare: few players type it over Capstone. It fails on story, though. Being fast, small and embedded in x64dbg is engineering quality, not a first, feat, oddity or retold tale. Revealing it gets 'what is that?', not 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "WDasm",
+    "kind": "other",
+    "famous_for": "W32Dasm (WDasm) by URSoftware was the standard disassembler of 1990s Windows software cracking and the tool used throughout the era's cracking tutorials for finding and patching serial checks.",
+    "why": "Modern players reach for IDA, Ghidra or objdump. Veterans recognise WDasm as the legendary cracker's tool once it is revealed, but almost nobody types it now.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Miasm",
+    "kind": "oddity",
+    "famous_for": "Miasm is a reverse-engineering and disassembly framework created by Fabrice Desclaux and published by CEA, the French Alternative Energies and Atomic Energy Commission (github.com/cea-sec/miasm).",
+    "why": "It is a niche Python framework that ordinary players never name. The atomic-energy-agency origin is a surprising, checkable twist.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Intel XED",
+    "kind": "oddity",
+    "famous_for": "XED is Intel's own x86 encoder/decoder library, the instruction decoder inside Intel's Pin instrumentation tool and Software Development Emulator.",
+    "why": "Players name third-party disassemblers, not the CPU vendor's in-house one. It is obscure outside binary-instrumentation work.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "WDasm",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

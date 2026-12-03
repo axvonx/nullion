@@ -1,0 +1,44 @@
+{
+ "cid": "social-network",
+ "prompt": "Name a social network, current or dead",
+ "status": "approved",
+ "current": "Plazes",
+ "current_views": 23,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Plazes was a Berlin location-sharing service founded in 2004 that Nokia acquired in 2008 and later shut down.",
+   "why": "It is rare, but its only claim is being an early location network, and Dodgeball (2000) came before it. An acquisition followed by a shutdown is the ordinary fate of a defunct startup, so a player would think 'what is that?', not 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "theglobe.com",
+    "kind": "cautionary",
+    "famous_for": "At its November 1998 IPO, theglobe.com's shares were priced at $9 and closed the first day near $63.50, a record first-day gain of about 606% at the time; the stock was delisted from Nasdaq in 2001, making it a textbook symbol of the dot-com bubble.",
+    "why": "Players naming social networks reach for platforms, not a 1990s community site remembered mainly in finance history.",
+    "views": 587,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Dodgeball",
+    "kind": "first",
+    "famous_for": "Dodgeball was an SMS check-in network co-founded by Dennis Crowley that Google bought in 2005 and shut down in 2009; Crowley then co-founded Foursquare, the check-in app that grew out of the same idea.",
+    "why": "It was a pre-smartphone, SMS-only service that few players used or remember; people type Foursquare or Swarm instead.",
+    "views": 547,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Moltbook",
+    "kind": "oddity",
+    "famous_for": "Moltbook, launched by Matt Schlicht in January 2026, is a Reddit-style social network where only AI agents can post, while humans can only watch.",
+    "why": "It is a recent novelty that most players would not think of as a social network they could name, although its 2026 virality makes it the least safe pick on rarity.",
+    "views": 8454,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "theglobe.com",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

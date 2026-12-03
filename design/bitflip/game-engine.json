@@ -1,0 +1,44 @@
+{
+ "cid": "game-engine",
+ "prompt": "Name a game engine",
+ "status": "approved",
+ "current": "Tinsel",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Tinsel is the scripting engine behind the Discworld adventure games (Discworld, Discworld II, Discworld Noir), developed by Perfect 10 Productions (Teeny Weeny Games) and not by Revolution as the spec says.",
+   "why": "It is rare, since few players would type it, but the only notable thing about it is that it ran the Discworld games. There is no first, feat, oddity or lesson, so it is obscure rather than storied. The spec's 'Tinsel (Revolution)' attribution also looks wrong and the owner should correct it."
+  },
+  "contenders": [
+   {
+    "name": "Filmation",
+    "kind": "first",
+    "famous_for": "Ultimate Play the Game's Filmation engine powered Knight Lore (1984) on the ZX Spectrum, which popularised the isometric 3D flip-screen adventure that many games then copied.",
+    "why": "Players remember Knight Lore and Ultimate (later Rare), but almost nobody knows the engine's name, so it is rarely typed and instantly appreciated once revealed.",
+    "views": 231,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Freescape",
+    "kind": "first",
+    "famous_for": "Incentive Software's Freescape engine, debuting in Driller (1987), was one of the first to render explorable solid filled-polygon 3D worlds on 8-bit home computers, and it later shipped to users as the 3D Construction Kit.",
+    "why": "It is a retro name that modern players don't reach for, but its pioneering role is a story historians retell.",
+    "views": 270,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Dark Engine",
+    "kind": "first",
+    "famous_for": "Looking Glass Studios' Dark Engine ran Thief: The Dark Project (1998), in which light levels and sound propagation fed the AI's perception and so defined the first-person stealth genre.",
+    "why": "Thief is well loved, but its engine's name is seldom typed next to big names like id Tech or Unreal.",
+    "views": 1113,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Filmation",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

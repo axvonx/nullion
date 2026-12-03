@@ -1,0 +1,44 @@
+{
+ "cid": "debugger",
+ "prompt": "Name a debugger",
+ "status": "approved",
+ "current": "BugStalker",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "BugStalker is a modern Linux x86-64 debugger for Rust programs, itself written in Rust.",
+   "why": "It is rare, since almost nobody types it, but it has no story. It is a capable niche tool, and 'a Rust debugger written in Rust' is a description of what it does rather than a first, a feat or an oddity. This is obscurity without a story, so it fails the notable half."
+  },
+  "contenders": [
+   {
+    "name": "acid",
+    "kind": "oddity",
+    "famous_for": "Acid, Phil Winterbottom's debugger for Plan 9 from Bell Labs, is itself a programming language: users debug by writing programs in the Acid language, and the stack traces and breakpoints are library functions written in Acid.",
+    "why": "Plan 9 tooling is known only to systems historians, so players won't type it. Knowledgeable players will enjoy 'the debugger that is a language' once it is revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "HyperDbg",
+    "kind": "feat",
+    "famous_for": "HyperDbg is an open-source debugger that runs as a hypervisor using Intel VT-x, so it debugs the Windows kernel and user mode from below the operating system.",
+    "why": "Players reach for WinDbg or x64dbg. HyperDbg is known only in the reverse-engineering and research community.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "VOGL",
+    "kind": "other",
+    "famous_for": "VOGL was an open-source OpenGL debugger built by Valve with RAD Game Tools and released in 2014 as part of Valve's push for games on Linux and SteamOS.",
+    "why": "Graphics debuggers are rarely typed for this prompt, and Valve's short-lived tool is mostly forgotten, though the Valve link makes it a pleasing reveal.",
+    "views": 167,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "acid",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

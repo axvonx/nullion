@@ -1,0 +1,44 @@
+{
+ "cid": "typeface",
+ "prompt": "Name a font or typeface",
+ "status": "approved",
+ "current": "Adobe Blank",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Adobe Blank is an open-source font from Adobe (by Ken Lunde) that maps every Unicode code point to a blank, zero-width glyph, so any text set in it renders invisibly. It is used as a fallback for detecting web-font loading.",
+   "why": "The strongest case against it is that it is a developer utility with no design, a font you only know about if you have done web-font loading hacks. But it is far from obvious, almost no player would type it, and a font whose whole purpose is to draw nothing is a genuine oddity that knowledgeable players enjoy once it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "Adobe Blank",
+    "kind": "oddity",
+    "famous_for": "Adobe Blank covers every Unicode code point with an empty zero-width glyph, so anything set in it is invisible by design.",
+    "why": "It is a niche developer utility from Adobe's GitHub, not a face anyone uses for text, so players almost never reach for it.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Last Resort",
+    "kind": "oddity",
+    "famous_for": "Last Resort, designed by Michael Everson for Apple and now maintained by the Unicode Consortium, is the macOS fallback font whose glyphs show the name and range of the Unicode block a missing character belongs to.",
+    "why": "Users see its glyphs as tofu-like placeholder boxes without ever learning the font's name, so it is rarely typed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Times Newer Roman",
+    "kind": "other",
+    "famous_for": "Times Newer Roman is a 2018 joke font that looks like Times New Roman but has every character about 5-10% wider, so student essays reach page-count minimums with fewer words.",
+    "why": "It is a viral novelty that players remember as a meme rather than as a font name, so it is seldom typed.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Adobe Blank",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

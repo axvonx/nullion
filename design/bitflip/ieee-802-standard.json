@@ -1,0 +1,44 @@
+{
+ "cid": "ieee-802-standard",
+ "prompt": "Name an IEEE 802 standard",
+ "status": "approved",
+ "current": "802.9",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "802.9 (IsoEthernet) carried 96 ISDN B-channels alongside 10 Mbit/s Ethernet on one cable for isochronous voice and video, and saw little adoption.",
+   "why": "It is certainly rare, but the only story is that it was a niche hybrid that faded. Many 802 projects share that fate, and IsoEthernet is not a retold cautionary tale like 100BaseVG versus Fast Ethernet. It is obscure without a story."
+  },
+  "contenders": [
+   {
+    "name": "10BASE5",
+    "kind": "oddity",
+    "famous_for": "Thicknet stations attached through 'vampire taps' drilled into the thick coax, which was marked every 2.5 m to show where taps could be placed.",
+    "why": "Players type 802.3 or Ethernet, not the original thick-coax PHY name. Old-timers recognise the vampire taps once the answer is revealed.",
+    "views": 1151,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "802.11bb",
+    "kind": "oddity",
+    "famous_for": "802.11bb, approved in 2023, is the 802.11 amendment for light communications (Li-Fi), sending Wi-Fi-style traffic over infrared and visible light instead of radio.",
+    "why": "Few players know its amendment number. People who know Li-Fi would type 'Li-Fi', not 802.11bb.",
+    "views": 247,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "802.11p",
+    "kind": "cautionary",
+    "famous_for": "802.11p (DSRC/WAVE) held the 5.9 GHz vehicle-safety band for about two decades with little deployment, until the FCC reassigned it in 2020: the lower 45 MHz went to unlicensed Wi-Fi and the rest to C-V2X.",
+    "why": "Vehicle-to-vehicle Wi-Fi is a specialist niche. Almost nobody reaches for it when asked to name an 802 standard.",
+    "views": 681,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "10BASE5",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

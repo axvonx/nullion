@@ -1,0 +1,45 @@
+{
+ "cid": "dns-record-type",
+ "prompt": "Name a DNS record type",
+ "status": "approved",
+ "current": "X25",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "X25 (type 19, RFC 1183, 1990) was an experimental record mapping a domain name to an X.121 address on an X.25 packet-switched network.",
+   "why": "It is rare, since almost nobody types it, but its only claim is that it describes a dead network. That is obscurity, not a story. Its RFC 1183 siblings (ISDN, RT, AFSDB, RP) share the same fossil status, and nothing remarkable happened with X25 itself."
+  },
+  "contenders": [
+   {
+    "name": "NULL",
+    "kind": "oddity",
+    "famous_for": "The experimental NULL record (type 10, RFC 1035) can carry arbitrary binary data up to 65535 bytes, so the iodine DNS-tunnelling tool uses it by default to smuggle IP traffic through DNS.",
+    "why": "Players reach for A, MX, TXT or SRV, and a record type literally called NULL feels like a joke answer nobody would try. Its tunnelling role is a well-known retold hack among network people.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "A6",
+    "kind": "cautionary",
+    "famous_for": "A6 (RFC 2874) was IPv6's chained, bit-level-delegated address record that lost the A6-vs-AAAA fight and was moved to Historic by RFC 6563 in 2012 as too complex and fragile.",
+    "why": "Everyone types AAAA for IPv6, and almost no one remembers it had a failed rival standard. Its over-engineering lesson is a classic IETF cautionary tale.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "HINFO",
+    "kind": "oddity",
+    "famous_for": "RFC 8482 lets servers answer ANY queries with a synthesized HINFO record whose CPU field reads \"RFC8482\", a practice Cloudflare popularized to kill ANY-based amplification.",
+    "why": "It is moderately rare, though DNS-savvy players may type it as an old host-info record. That makes it the weakest on rarity despite a strong story.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "NULL",
+  "tricky": true,
+  "tricky_why": "The current pick X25 fails as merely obscure, so the owner must confirm replacing it. NULL (oddity, used for tunnelling) and A6 (cautionary standards failure) are close: choose whether a playful hack story or a standards-lesson story fits this category's Bit Flip better."
+ },
+ "role": "claude-opus-5-5"
+}

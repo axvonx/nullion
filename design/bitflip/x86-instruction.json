@@ -1,0 +1,45 @@
+{
+ "cid": "x86-instruction",
+ "prompt": "Name an x86 instruction",
+ "status": "approved",
+ "current": "XSUSLDTRK",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "XSUSLDTRK ('suspend load address tracking') has a mnemonic that reads like a keyboard smash, and it exists only to tweak Intel TSX transactions, a feature Intel later disabled by microcode on many CPUs.",
+   "why": "The case against it: the name is its only story, and a mnemonic that is merely unpronounceable is obscurity, not a tale. It fails that test only narrowly, because the comic mnemonic plus its link to the doomed TSX feature makes a real oddity. Nobody types it: it serves a niche extension found on few server parts, and almost no one could spell it from memory."
+  },
+  "contenders": [
+   {
+    "name": "XSUSLDTRK",
+    "kind": "oddity",
+    "famous_for": "A keyboard-smash mnemonic that suspends load-address tracking inside Intel TSX transactions, a feature Intel later disabled via microcode on many processors.",
+    "why": "Server-only niche extension; essentially no player recalls or can spell it.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "LOADALL286",
+    "kind": "other",
+    "famous_for": "LOADALL was an undocumented 80286 instruction that loaded the entire CPU state, and Microsoft's HIMEM.SYS used it to reach memory above 1 MB from real mode.",
+    "why": "Undocumented and absent from later CPUs; retro enthusiasts know it, but ordinary players never reach for it.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "PCOMMIT",
+    "kind": "cautionary",
+    "famous_for": "Intel added PCOMMIT for persistent memory and then deprecated it in 2016 before any processor shipped with it.",
+    "why": "It never ran on real hardware, so almost nobody has used it or would name it.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "XSUSLDTRK",
+  "tricky": true,
+  "tricky_why": "XSUSLDTRK passes, but its story is mostly the comic name. LOADALL286, the secret 286 instruction behind HIMEM.SYS, has a richer and more retold story. The owner must choose between the confirmed name-joke oddity and the stronger historical tale."
+ },
+ "role": "claude-opus-5-5"
+}

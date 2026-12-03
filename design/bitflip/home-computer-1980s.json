@@ -1,0 +1,45 @@
+{
+ "cid": "home-computer-1980s",
+ "prompt": "Name a home computer from the 1980s",
+ "status": "approved",
+ "current": "Elwro 800 Junior",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "The Elwro 800 Junior was a ZX Spectrum-compatible computer built by Elwro in Wrocław from 1986 for Polish schools, where classroom sets were linked by a built-in network (JUNET) to the teacher's machine.",
+   "why": "Strongest case against: it is essentially a regional Spectrum clone, and 'Polish school computer' could read as obscurity rather than story. It still passes: almost no player outside Poland types it, and an Eastern-bloc Spectrum clone wired into networked classroom labs is a story retro fans enjoy once it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "Elwro 800 Junior",
+    "kind": "other",
+    "famous_for": "The Elwro 800 Junior was a ZX Spectrum-compatible computer built in Wrocław from 1986 for Polish school labs, networked to the teacher's machine via JUNET.",
+    "why": "It is a regional machine that players outside Poland essentially never name; they reach for the Spectrum itself.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Coleco Adam",
+    "kind": "cautionary",
+    "famous_for": "The Coleco Adam drew its power from a supply built into its printer, and early units emitted an electromagnetic surge at power-on that could erase any data tape left in the drive.",
+    "why": "Coleco is remembered for the ColecoVision console, so players rarely name its computer, but its launch fiasco is a well-retold flop.",
+    "views": 1839,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Cambridge Z88",
+    "kind": "other",
+    "famous_for": "The Cambridge Z88 was the 1987 A4-sized portable that Clive Sinclair released through Cambridge Computer after selling the Sinclair computer brand to Amstrad.",
+    "why": "It is overshadowed by Sinclair's Spectrum and ZX81, and few players remember his post-Amstrad laptop.",
+    "views": 561,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Elwro 800 Junior",
+  "tricky": true,
+  "tricky_why": "The Coleco Adam's story (a printer-powered computer that wiped its own tapes at power-on) is arguably stronger and more widely retold than Elwro's networked-classroom story, but the Adam is also somewhat more likely to be typed. The owner must decide whether to keep the confirmed Elwro pick or switch to the Adam."
+ },
+ "role": "claude-opus-5-5"
+}

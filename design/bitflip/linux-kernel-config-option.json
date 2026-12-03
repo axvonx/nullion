@@ -1,0 +1,44 @@
+{
+ "cid": "linux-kernel-config-option",
+ "prompt": "Name a Linux kernel config option",
+ "status": "approved",
+ "current": "Anticipatory scheduling",
+ "current_views": 11,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "The anticipatory I/O scheduler, Linux 2.6's default from 2.6.0 until CFQ replaced it in 2.6.18, deliberately left the disk idle for a few milliseconds after a read, betting on a nearby follow-up read to beat 'deceptive idleness' (Iyer and Druschel, SOSP 2001).",
+   "why": "Strongest case against: it is just an old, removed I/O scheduler, and players who know the elevators type CFQ, deadline, noop or BFQ, so it is merely obscure. But that same knowledge makes it rare, it was removed in 2.6.33, and its paradox (idling the disk to make it faster) is a real, retellable story, not obscurity."
+  },
+  "contenders": [
+   {
+    "name": "Anticipatory scheduling",
+    "kind": "oddity",
+    "famous_for": "It sped up disk reads by deliberately idling the disk after each read, waiting for a nearby request instead of seeking away, and it was the default Linux 2.6 I/O scheduler until 2.6.18.",
+    "why": "Removed in 2.6.33, and overshadowed by CFQ, deadline and BFQ, which are the scheduler names players reach for.",
+    "views": 11,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "OMFS",
+    "kind": "oddity",
+    "famous_for": "OMFS is the Optimized MPEG Filesystem from ReplayTV DVRs and the Rio Karma music player, supported in mainline Linux so those gadgets' disks can be read.",
+    "why": "A niche consumer-device filesystem that almost no one would name for a kernel config prompt.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Lguest",
+    "kind": "feat",
+    "famous_for": "Lguest was a deliberately tiny x86 hypervisor written by Rusty Russell to show how simply paravirtualization could be done; it was merged in 2.6.23 and removed in 4.14.",
+    "why": "Long-removed, and eclipsed by KVM and Xen, so players don't remember it as a config option.",
+    "views": 26,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Anticipatory scheduling",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

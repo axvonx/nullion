@@ -1,0 +1,44 @@
+{
+ "cid": "terminal-emulator",
+ "prompt": "Name a terminal emulator",
+ "status": "approved",
+ "current": "x3270",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "x3270 emulates IBM's 3270, a block-mode mainframe terminal: the user fills in fields on a whole screen and nothing reaches the host until Enter or a PF key is pressed, unlike the character-at-a-time VT terminals every other answer emulates.",
+   "why": "Strongest case against: mainframe operators know it, and it is arguably a TN3270 remote client rather than a pty-attached emulator, so it is plain obscure tooling. But typical players reach for xterm, iTerm2 or kitty and almost never think of the mainframe world, and the block-mode twist gives a real 'oh, that's a great one' moment once it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "x3270",
+    "kind": "oddity",
+    "famous_for": "x3270 emulates the IBM 3270 block-mode terminal, which sends a whole screen of filled-in fields to the mainframe only when an attention key such as Enter or a PF key is pressed.",
+    "why": "It belongs to the IBM mainframe world, which almost no player of a desktop-terminal question thinks of.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Terminology",
+    "kind": "oddity",
+    "famous_for": "Terminology, the Enlightenment project's terminal by Carsten 'Rasterman' Haitzler, can display images and play videos inline inside the terminal, for example through its tycat command.",
+    "why": "It is tied to the niche Enlightenment desktop and is rarely mentioned next to mainstream terminals.",
+    "views": 2153,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Zutty",
+    "kind": "feat",
+    "famous_for": "Zutty renders its whole character grid on the GPU with OpenGL ES compute shaders.",
+    "why": "It is a small single-author project that is little known outside terminal-enthusiast circles.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "x3270",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

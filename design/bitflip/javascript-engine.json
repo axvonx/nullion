@@ -1,0 +1,45 @@
+{
+ "cid": "javascript-engine",
+ "prompt": "Name a JavaScript engine",
+ "status": "approved",
+ "current": "Nashorn",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Nashorn, German for 'rhinoceros', was Oracle's successor to Mozilla's Rhino; it shipped in JDK 8, was deprecated in JDK 11 and was removed in JDK 15.",
+   "why": "The case against it: Java developers met it as jjs and the javax.script default, so a Java-leaning player may type it. Its story is mostly a naming pun plus a deprecation timeline, which is thin. Still, most players stop at V8, SpiderMonkey and JavaScriptCore, and the rhino-to-Rhino reveal lands as a pleasing nod."
+  },
+  "contenders": [
+   {
+    "name": "Nashorn",
+    "kind": "other",
+    "famous_for": "Nashorn, German for 'rhinoceros', was Oracle's successor to Mozilla's Rhino; it shipped in JDK 8, was deprecated in JDK 11 and was removed in JDK 15.",
+    "why": "This is a JVM-only engine that most players outside Java never reach for.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Narcissus",
+    "kind": "oddity",
+    "famous_for": "Narcissus is a metacircular JavaScript engine written in JavaScript by Brendan Eich, the language's creator, and Mozilla used it for language research.",
+    "why": "It is a research artifact almost nobody types, yet its 'JS written in JS by JS's inventor' hook is instantly appreciated.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Tamarin",
+    "kind": "cautionary",
+    "famous_for": "Adobe donated its ActionScript 3 virtual machine to Mozilla in 2006 as Tamarin to power ECMAScript 4, and the effort was abandoned when ES4 was dropped in 2008.",
+    "why": "It was a Flash-era VM that players rarely think of as a JavaScript engine, and it is tied to the famous ES4 failure.",
+    "views": 131,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Nashorn",
+  "tricky": true,
+  "tricky_why": "Nashorn passes, but its story is a name pun plus a removal date. Narcissus, a JavaScript engine written in JavaScript by Brendan Eich, is arguably a stronger and rarer reveal. The owner should decide whether to keep Nashorn or switch to Narcissus."
+ },
+ "role": "claude-opus-5-5"
+}

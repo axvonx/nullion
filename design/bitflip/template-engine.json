@@ -1,0 +1,44 @@
+{
+ "cid": "template-engine",
+ "prompt": "Name a template engine",
+ "status": "approved",
+ "current": "WebMacro",
+ "current_views": 0,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "WebMacro was an early Java servlet template engine (late 1990s) whose design was the model for Apache Velocity, which began at Jakarta as an Apache-licensed alternative to it.",
+   "why": "The case against: it is a dead library known only through Velocity's footnotes, so its story could be called second-hand. It still passes: nobody types it, and being the ancestor of Velocity is a real origin story that Java veterans recognise."
+  },
+  "contenders": [
+   {
+    "name": "WebMacro",
+    "kind": "first",
+    "famous_for": "WebMacro was an early Java servlet template engine whose design inspired Apache Velocity, created at Jakarta as an Apache-licensed alternative to it.",
+    "why": "Long dead and overshadowed by its own descendant Velocity, so players almost never type it.",
+    "views": 0,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "MiniJinja",
+    "kind": "other",
+    "famous_for": "MiniJinja is a Rust reimplementation of Jinja2 written by Armin Ronacher, the original creator of Jinja.",
+    "why": "Players type Jinja itself. Few know its author rewrote it in Rust.",
+    "views": null,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Template Attribute Language",
+    "kind": "oddity",
+    "famous_for": "Zope's TAL puts its template logic in XML attributes, so an unrendered template is still valid HTML that a designer can open in a browser.",
+    "why": "Tied to Zope and Plone, which are rarely remembered today. Players reach for curly-brace engines instead.",
+    "views": 50,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "WebMacro",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

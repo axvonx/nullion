@@ -1,0 +1,44 @@
+{
+ "cid": "defunct-computer-company",
+ "prompt": "Name a computer hardware company that no longer exists",
+ "status": "approved",
+ "current": "Foonly",
+ "current_views": 167,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "The Foonly F-1, a fast PDP-10-compatible machine, was built for Information International Inc. (Triple-I) and computed much of the computer-generated imagery in the 1982 film Tron.",
+   "why": "The case for failure: the name survives in the Jargon File and is retold among PDP-10 and hacker-culture fans, so a few insiders might type it. Even so, almost no ordinary player reaches for a one-off PDP-10 clone maker, and the Tron link is a verifiable story that gets an 'oh, nice' reaction."
+  },
+  "contenders": [
+   {
+    "name": "Foonly",
+    "kind": "other",
+    "famous_for": "The Foonly F-1, a PDP-10-compatible machine built for Triple-I, rendered much of the CGI in the 1982 film Tron.",
+    "why": "This tiny PDP-10 clone maker is known only to hacker-culture insiders and is never a reflex answer.",
+    "views": 167,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "BiiN",
+    "kind": "cautionary",
+    "famous_for": "BiiN was a 1980s Intel–Siemens joint venture that spent heavily on a fault-tolerant, capability-based computer, folded in 1989 with almost no sales, and was mocked as 'Billions invested in Nothing'.",
+    "why": "This short-lived joint venture is remembered mostly by historians of computer architecture, so players almost never name it.",
+    "views": 88,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Kalpana, Inc.",
+    "kind": "first",
+    "famous_for": "Kalpana introduced the EtherSwitch in 1990, the first commercial Ethernet switch, and Cisco bought the company in 1994.",
+    "why": "Few players know the origin of the Ethernet switch, so this small startup is almost never typed.",
+    "views": 281,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Foonly",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

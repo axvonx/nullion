@@ -1,0 +1,45 @@
+{
+ "cid": "windows-version",
+ "prompt": "Name a Windows version",
+ "status": "approved",
+ "current": "Windows Embedded Automotive",
+ "current_views": 549,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "Windows Embedded Automotive ran Ford SYNC and MyFord Touch; complaints about MyFord Touch helped drop Ford from 5th to 23rd in J.D. Power's 2011 Initial Quality Study, and Ford moved SYNC 3 to BlackBerry QNX.",
+   "why": "Strongest case against it: it is a rebranded Microsoft Auto platform, and the story belongs more to Ford SYNC than to the Windows name, so a player may not connect the two. Still, almost nobody types an automotive Windows, and the reveal 'your Ford ran Windows, and it hurt Ford's quality ranking' is a real, checkable lesson rather than mere obscurity."
+  },
+  "contenders": [
+   {
+    "name": "Windows Embedded Automotive",
+    "kind": "cautionary",
+    "famous_for": "It powered Ford SYNC and MyFord Touch, whose problems contributed to Ford's 2011 J.D. Power quality slump and its switch to QNX for SYNC 3.",
+    "why": "Players naming Windows versions think of desktop, server or phone releases, not in-car systems.",
+    "views": 549,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Windows Embedded POSReady",
+    "kind": "oddity",
+    "famous_for": "In 2014, after Windows XP support ended, users discovered that adding a 'PosReady' registry key made XP SP3 receive POSReady 2009 security updates until April 2019.",
+    "why": "This is a point-of-sale embedded SKU that players never type, but many remember the XP registry hack once it is revealed.",
+    "views": 1338,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Windows 10X",
+    "kind": "cautionary",
+    "famous_for": "Windows 10X was announced in 2019 for the dual-screen Surface Neo and cancelled in May 2021 without shipping; parts of its design were folded into Windows 11.",
+    "why": "It never shipped and is overshadowed by Windows 10 and 11, so it rarely comes to mind.",
+    "views": 1743,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Windows Embedded Automotive",
+  "tricky": true,
+  "tricky_why": "POSReady's XP-update registry hack is arguably the better-known and more enjoyable reveal than Automotive's Ford SYNC story. The owner should decide whether to keep the confirmed pick or switch."
+ },
+ "role": "claude-opus-5-5"
+}

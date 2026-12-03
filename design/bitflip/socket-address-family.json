@@ -1,0 +1,44 @@
+{
+ "cid": "socket-address-family",
+ "prompt": "Name a socket address family",
+ "status": "approved",
+ "current": "AF_QIPCRTR",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "AF_QIPCRTR is the Linux family for the Qualcomm IPC Router, which lets the application processor exchange messages with the modem and DSP cores on Qualcomm SoCs.",
+   "why": "It is rare, but it is a vendor plumbing family with no first, feat, oddity or retold lesson. Its only claim is that few people have heard of it, which is obscurity, not a story."
+  },
+  "contenders": [
+   {
+    "name": "AF_CHAOS",
+    "kind": "other",
+    "famous_for": "AF_CHAOS is the 4.2BSD family for Chaosnet, MIT's Lisp Machine network, and Chaosnet still survives as the DNS 'CH' class used by queries such as 'dig CH TXT version.bind'.",
+    "why": "Almost nobody types a 1980s MIT LAN family, but DNS-savvy players recognise the CH class at once when it is revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "AF_ECONET",
+    "kind": "cautionary",
+    "famous_for": "Bugs in Linux's Acorn Econet family (CVE-2010-3849 and CVE-2010-3850) were chained in Dan Rosenberg's 2010 'Full Nelson' local root exploit, and Linux removed Econet in 3.5 in 2012.",
+    "why": "It is a dead Acorn BBC Micro network that players never reach for, but the exploit and the removal are well-retold kernel security history.",
+    "views": 322,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "AF_PUP",
+    "kind": "first",
+    "famous_for": "AF_PUP addressed Xerox PARC Universal Packet, one of the earliest internetworking protocol suites, which ran on the original Xerox Ethernet and influenced XNS and TCP/IP.",
+    "why": "It appears only in old BSD headers, so players don't type it, yet its PARC and Ethernet origin is a recognisable 'first'.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "AF_CHAOS",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

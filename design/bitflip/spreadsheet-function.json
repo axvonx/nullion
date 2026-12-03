@@ -1,0 +1,44 @@
+{
+ "cid": "spreadsheet-function",
+ "prompt": "Name a spreadsheet function",
+ "status": "approved",
+ "current": "DOLLARFR",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "DOLLARFR exists because US stock exchanges quoted share prices in fractions of a dollar (eighths, later sixteenths) until decimalization finished in 2001. Its output uses an odd encoding: DOLLARFR(1.125,16) returns 1.02, meaning 1 and 2/16.",
+   "why": "The case against it: it is just a niche financial converter, and its story belongs to market history rather than to the function. But the function is a fossil of that history, and its 1.02-means-1-and-2/16 notation is a genuine oddity. Almost no player would name it; people who know Excel's financial set recognise it once it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "DOLLARFR",
+    "kind": "other",
+    "famous_for": "It converts decimal prices into the fractional quotes US stock markets used until decimalization in 2001, and writes the fraction as a decimal (1.02 means 1 and 2/16).",
+    "why": "It is an obscure financial-category function that players never type, yet its link to fractional stock quotes is memorable.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "ROMAN",
+    "kind": "oddity",
+    "famous_for": "ROMAN takes a form argument from 0 to 4 that produces increasingly 'concise', non-classical numerals: ROMAN(499,0) gives CDXCIX, but ROMAN(499,4) gives ID.",
+    "why": "Players rarely think of it as a spreadsheet function, and the bogus-but-official numeral forms surprise even people who do know it.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "T",
+    "kind": "oddity",
+    "famous_for": "T is a one-letter function that returns its argument if it is text and an empty string otherwise; Microsoft's own documentation says you generally don't need it and that it exists for compatibility with other spreadsheet programs.",
+    "why": "Almost nobody knows that a single-letter function exists, and the docs admitting it is unnecessary make it a fun reveal.",
+    "views": 536,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "DOLLARFR",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

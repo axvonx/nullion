@@ -1,0 +1,44 @@
+{
+ "cid": "profiler",
+ "prompt": "Name a profiler",
+ "status": "approved",
+ "current": "AMD CodeAnalyst",
+ "current_views": 22,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "AMD CodeAnalyst was AMD's free sampling profiler for AMD CPUs, later succeeded by CodeXL and then AMD uProf.",
+   "why": "It is rare, but merely obscure: it is a discontinued vendor tool known only as uProf's predecessor, with no first, feat, oddity or retold story, so a reveal would prompt 'what is that?'"
+  },
+  "contenders": [
+   {
+    "name": "Quantify",
+    "kind": "other",
+    "famous_for": "Quantify was a performance profiler from Pure Software, the company Reed Hastings founded in 1991 before he co-founded Netflix.",
+    "why": "Purify is the remembered Pure/Rational product; almost no player types its sibling profiler, yet the Netflix-founder link makes the reveal satisfying.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Pixie",
+    "kind": "first",
+    "famous_for": "Pixie, from MIPS Computer Systems in the late 1980s, profiled programs by rewriting the compiled executable to count basic blocks, making it an early binary-instrumentation tool and a forerunner of tools like ATOM and Pin.",
+    "why": "It is a historical MIPS/SGI tool that modern players never reach for, but its binary-rewriting approach is a notable origin.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Electric Fence",
+    "kind": "other",
+    "famous_for": "Electric Fence, written by Bruce Perens (later co-founder of the Open Source Initiative), catches buffer overruns by placing each allocation next to an inaccessible virtual-memory guard page so the faulting access crashes immediately.",
+    "why": "Few players think of an old malloc debugger, but the guard-page trick and the famous author give it a story.",
+    "views": 41,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Quantify",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

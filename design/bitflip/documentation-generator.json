@@ -1,0 +1,44 @@
+{
+ "cid": "documentation-generator",
+ "prompt": "Name a documentation generator",
+ "status": "approved",
+ "current": "VBdocman",
+ "current_views": 0,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "VBdocman is a commercial Helixoft add-in that generates help and API documentation from Visual Basic 6 and VB.NET source comments.",
+   "why": "Players almost never type it, but its only distinction is being a niche commercial VB add-in. There is no first, feat, oddity or retold story, so it is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "TestDox",
+    "kind": "first",
+    "famous_for": "TestDox began as Chris Stevenson's agiledox, which turned JUnit test method names into readable sentences, and Dan North credits it in 'Introducing BDD' as a seed of Behaviour-Driven Development.",
+    "why": "Few players think of a test-name-to-sentence tool as a documentation generator, so it is almost never typed, yet BDD practitioners recognise the origin story at once.",
+    "views": 13,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Docco",
+    "kind": "other",
+    "famous_for": "Docco is Jeremy Ashkenas's quick-and-dirty literate-programming generator (he also created CoffeeScript, Backbone.js and Underscore.js); it rendered their annotated source and spawned ports such as Pycco and Rocco.",
+    "why": "It is overshadowed by Ashkenas's other projects and rarely named as a doc generator, though JavaScript veterans know its side-by-side annotated-source look.",
+    "views": null,
+    "tier": "Race condition"
+   },
+   {
+    "name": "help2man",
+    "kind": "oddity",
+    "famous_for": "GNU help2man builds a complete man page by running a program's --help and --version and parsing whatever they print.",
+    "why": "Most players stop at Doxygen and Sphinx; only packaging-minded Unix folk would type it.",
+    "views": null,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "TestDox",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

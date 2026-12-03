@@ -1,0 +1,45 @@
+{
+ "cid": "dec-computer",
+ "prompt": "Name a Digital Equipment Corporation computer",
+ "status": "approved",
+ "current": "Jensen",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Jensen was the codename of the DEC 2000 AXP (DECpc AXP 150), the first Alpha-based PC and the platform DEC built to run Windows NT on Alpha.",
+   "why": "Case against: it is an internal codename rather than a sold model name, and its story is a modest 'first PC of a line'. Still, almost no player would type a DEC engineering codename, and an Alpha PC running Windows NT is an enjoyable reveal for knowledgeable players."
+  },
+  "contenders": [
+   {
+    "name": "Jensen",
+    "kind": "first",
+    "famous_for": "Jensen was the codename of the DEC 2000 AXP (DECpc AXP 150), the first Alpha-based PC, designed as DEC's Windows NT on Alpha machine.",
+    "why": "Players almost never type a codename, and this one duplicates the DEC 2000 AXP model in the candidate list.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "PDP-8/S",
+    "kind": "oddity",
+    "famous_for": "The PDP-8/S cut its price by processing data one bit at a time (bit-serial), which made it several times slower than the original PDP-8.",
+    "why": "Players type plain PDP-8; a cost-cut serial variant is a deep cut with a memorable twist.",
+    "views": 2253,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "VAX 9000",
+    "kind": "cautionary",
+    "famous_for": "The VAX 9000 was DEC's hugely expensive ECL mainframe-class VAX, and cheaper CMOS VAXes and RISC machines quickly overtook it, making it a well-known lesson in DEC's decline.",
+    "why": "Players type VAX-11/780 or MicroVAX, not the 9000. Its story is known mostly to industry historians.",
+    "views": 467,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Jensen",
+  "tricky": true,
+  "tricky_why": "Jensen is a codename for the same machine as the DEC 2000 AXP candidate, and the scope wants answers named by model. Choose between keeping the codename pick (rarer and fun) or switching to PDP-8/S, whose bit-serial oddity is a cleaner story under a real model name."
+ },
+ "role": "claude-opus-5-5"
+}

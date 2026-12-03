@@ -1,0 +1,44 @@
+{
+ "cid": "linux-sysctl-key",
+ "prompt": "Name a Linux sysctl key",
+ "status": "approved",
+ "current": "net.ipv4.vs.sync_qlen_max",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "net.ipv4.vs.sync_qlen_max caps the number of queued IPVS connection-sync messages sent from a master load balancer to its backups.",
+   "why": "It is certainly rare, since almost no player would type an IPVS sync-daemon queue limit. But it fails the notable half: it has no origin, feat, oddity or famous failure attached. It is a minor config key that is merely obscure, which the rules say fails however rare it is."
+  },
+  "contenders": [
+   {
+    "name": "net.ipv4.tcp_challenge_ack_limit",
+    "kind": "cautionary",
+    "famous_for": "Its global fixed limit of 100 challenge ACKs per second was the side channel behind CVE-2016-5696 (Cao et al., USENIX Security 2016), which let off-path attackers infer TCP sequence numbers and hijack connections; Linux then randomized the limit and raised the default to 1000.",
+    "why": "This is a deep TCP rate-limit knob that players reaching for sysctls never type, yet security-minded players recognise the off-path hijack paper as soon as it is revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "net.ipv4.tcp_rfc1337",
+    "kind": "oddity",
+    "famous_for": "It is named after RFC 1337 (Braden, 1992), 'TIME-WAIT Assassination Hazards in TCP', whose number happens to read as 'leet', and Linux ships the protection disabled by default.",
+    "why": "It is an obscure TCP hardening toggle that is almost never typed, but the leet-numbered RFC and the 'assassination' title make for a memorable reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "kernel.io_uring_disabled",
+    "kind": "cautionary",
+    "famous_for": "It was added in Linux 6.6 after Google reported in 2023 that 60% of the exploits submitted to its kCTF bug bounty in 2022 targeted io_uring, which led Google to restrict io_uring on ChromeOS, Android apps and its production servers.",
+    "why": "The key is recent and niche, so few players know it exists, but the story of io_uring as an exploit magnet is widely retold among kernel and security people.",
+    "views": null,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "net.ipv4.tcp_challenge_ack_limit",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "monitoring-system",
+ "prompt": "Name a monitoring system",
+ "status": "approved",
+ "current": "Performance Co-Pilot",
+ "current_views": 78,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Performance Co-Pilot began at Silicon Graphics in the 1990s, was later open-sourced, and now ships with Red Hat Enterprise Linux.",
+   "why": "It is rare enough, but an SGI origin and a later open-source release are provenance, not a story. The strongest hook is that Netflix's Vector dashboard was built on it, but that is trivia about a user, not about PCP. A knowledgeable player would shrug, not say 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "Xymon",
+    "kind": "other",
+    "famous_for": "Xymon was originally called Hobbit, a Big Brother replacement by Henrik Størner, and was renamed around 2009 because of trademark concerns over Tolkien's 'Hobbit' name.",
+    "why": "Players type Nagios, Zabbix or Big Brother. Few remember this Big Brother successor, but the Tolkien trademark rename is a memorable reveal.",
+    "views": 116,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Shinken",
+    "kind": "other",
+    "famous_for": "Jean Gabès wrote Shinken in 2009 as a Python reimplementation of the Nagios core and proposed it as the basis for Nagios 4; the proposal was declined, so it became a separate project.",
+    "why": "It is overshadowed by Nagios and Icinga and rarely typed, but the rejected 'Nagios 4' story is a known episode of the Nagios fork wars.",
+    "views": 41,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Performance Co-Pilot",
+    "kind": "other",
+    "famous_for": "Performance Co-Pilot was created at Silicon Graphics in the 1990s and later became the data source for Netflix's open-source Vector performance dashboard.",
+    "why": "Almost nobody types it, but its story is thin. It is listed only as the incumbent.",
+    "views": 78,
+    "tier": "Bit Flip"
+   }
+  ],
+  "recommended": "Xymon",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

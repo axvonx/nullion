@@ -1,0 +1,44 @@
+{
+ "cid": "process-vm",
+ "prompt": "Name a bytecode virtual machine",
+ "status": "draft",
+ "current": "Transterpreter",
+ "current_views": 0,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "oddity",
+   "famous_for": "The Transterpreter is a small portable interpreter for Transputer bytecode that let occam-pi programs written for Inmos's 1980s Transputer chip run on modern machines and on LEGO Mindstorms robots.",
+   "why": "Strongest case against it: it is rare only because it is niche, and its story amounts to 'a small runtime for occam', which is obscurity rather than a tale most knowledgeable players would recognise. It also sits near the Out rule for CPU emulators, since it interprets a variant of a real chip's instruction set. The reveal is more likely to get 'what is that?' than 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "SWEET16",
+    "kind": "feat",
+    "famous_for": "Steve Wozniak wrote SWEET16 in about 300 bytes of the Apple II Integer BASIC ROM as a bytecode interpreter that gave the 8-bit 6502 a virtual 16-bit register machine.",
+    "why": "Players think of JVMs and language runtimes, not a tiny 1977 ROM routine, yet Apple II fans will enjoy the Woz connection when it is revealed.",
+    "views": 154,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Microsoft Java Virtual Machine",
+    "kind": "cautionary",
+    "famous_for": "Sun sued Microsoft in 1997 over incompatible Java extensions in the Microsoft JVM, and the 2001 settlement of $20 million led to the MSJVM being phased out.",
+    "why": "Players type HotSpot or OpenJ9, not a defunct vendor JVM, but the Sun v. Microsoft Java lawsuit is a widely retold story.",
+    "views": 227,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "SECD machine",
+    "kind": "first",
+    "famous_for": "Peter Landin described the SECD machine in 1964 in 'The Mechanical Evaluation of Expressions', making it the first abstract machine designed for evaluating functional-language programs.",
+    "why": "It appears in textbooks but is almost never named as a VM in casual play, and programming-language fans recognise it as foundational.",
+    "views": 698,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "SWEET16",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

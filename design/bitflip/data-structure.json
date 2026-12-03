@@ -1,0 +1,44 @@
+{
+ "cid": "data-structure",
+ "prompt": "Name a data structure",
+ "status": "approved",
+ "current": "fusion tree",
+ "current_views": 188,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "Fredman and Willard's fusion tree, published in 'Surpassing the information theoretic bound with fusion trees', let integers be sorted in O(n log n / log log n) time, the first result to beat the n log n sorting barrier on the word RAM.",
+   "why": "The case against: it is a purely theoretical structure that nobody implements, and few players have heard of it, so it could read as merely obscure. But its story is concrete and retellable: it beat a sorting bound most programmers believe is absolute. Players reach for heaps, tries and B-trees, not fusion trees, so it is rare."
+  },
+  "contenders": [
+   {
+    "name": "fusion tree",
+    "kind": "feat",
+    "famous_for": "Fredman and Willard's fusion tree was the first structure to sort integers faster than n log n, in O(n log n / log log n) on the word RAM, by packing keys into machine words.",
+    "why": "It is a theory-only structure that is absent from standard courses and libraries, so almost no one types it, yet its 'beat the sorting barrier' story lands with knowledgeable players.",
+    "views": 188,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "soft heap",
+    "kind": "oddity",
+    "famous_for": "Chazelle's soft heap (2000) deliberately corrupts a bounded fraction of its keys to gain speed, and that controlled error powers his fastest known deterministic minimum spanning tree algorithm.",
+    "why": "It is an advanced research structure that rarely appears outside algorithms papers, and a heap that lies on purpose is a memorable oddity.",
+    "views": 120,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "GADDAG",
+    "kind": "other",
+    "famous_for": "Steven Gordon invented the GADDAG in 1994 specifically for Scrabble move generation, and Scrabble AIs such as Quackle use it.",
+    "why": "It is a niche word-game structure that is unknown to most programmers, but the Scrabble story is instantly enjoyable once revealed.",
+    "views": 107,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "fusion tree",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "ode-solver",
+ "prompt": "Name an ODE solver",
+ "status": "approved",
+ "current": "EIMEX",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "EIMEX is an extrapolated linearly implicit Euler code for stiff systems, a minor variant in the same family as LIMEX and SEULEX.",
+   "why": "Players almost never type it, but it has no checkable first, feat, oddity or lesson. It is merely a niche code name, a minor variant of better-known extrapolation solvers, and obscurity alone fails."
+  },
+  "contenders": [
+   {
+    "name": "Gill's method",
+    "kind": "first",
+    "famous_for": "Stanley Gill published a Runge-Kutta variant in 1951 for automatic digital computers. It was devised to save storage registers and reduce rounding error on the EDSAC, one of the first stored-program computers.",
+    "why": "Players reach for RK4, Euler or Dormand-Prince. Gill's variant is a footnote that only numerical-analysis historians recall, yet its EDSAC origin is a satisfying reveal.",
+    "views": 84,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Forest-Ruth",
+    "kind": "oddity",
+    "famous_for": "The Forest-Ruth 4th-order symplectic integrator (1990) must step backward in time on one of its substeps. Higher-order splitting methods with real coefficients cannot avoid negative steps.",
+    "why": "Players naming symplectic methods type Verlet or leapfrog. Forest-Ruth is rarely typed, but the backward-in-time substep delights anyone who has used integrators.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "DIFSUB",
+    "kind": "first",
+    "famous_for": "DIFSUB is C. W. Gear's subroutine, published in 1971 as Algorithm 407 in Communications of the ACM. It was the first widely distributed code for stiff ODEs and the ancestor of GEAR, LSODE and the BDF solver lineage.",
+    "why": "Players say Gear or BDF, not the name of the original Fortran subroutine, but practitioners recognise it as the root of stiff-solver history.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Gill's method",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

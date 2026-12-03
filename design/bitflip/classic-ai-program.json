@@ -1,0 +1,45 @@
+{
+ "cid": "classic-ai-program",
+ "prompt": "Name an AI program from before 2012",
+ "status": "draft",
+ "current": "DAYDREAMER",
+ "current_views": 96,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "DAYDREAMER, built by Erik Mueller at UCLA in the 1980s and described in his 1990 book 'Daydreaming in Humans and Machines', was a program that generated its own daydreams, such as revenge and rehearsal fantasies after an imagined romantic rejection.",
+   "why": "Strongest case against: it is a single-thesis research prototype that few have heard of, and 'models daydreaming' could be read as one more niche cognitive model. But a program built to daydream is a genuine oddity that people recognise and enjoy once revealed, and almost no player would type it, so it passes both halves."
+  },
+  "contenders": [
+   {
+    "name": "DAYDREAMER",
+    "kind": "oddity",
+    "famous_for": "DAYDREAMER (Erik Mueller, UCLA, 1980s) was an AI program designed to daydream, producing emotion-driven fantasies about imagined events such as being turned down for a date.",
+    "why": "An obscure dissertation system that is absent from textbook AI lists, so players never reach for it.",
+    "views": 96,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Los Alamos chess",
+    "kind": "first",
+    "famous_for": "Los Alamos chess, run on the MANIAC I in 1956 on a 6x6 board without bishops, was the first chess-like program to beat a human, a novice who had learned the game a week earlier.",
+    "why": "Players name Deep Blue, Stockfish or Turing's paper program, not this reduced-board MANIAC experiment.",
+    "views": 524,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Blondie24",
+    "kind": "feat",
+    "famous_for": "Blondie24 was a checkers program by David Fogel and Kumar Chellapilla that learned by evolving neural networks without human expert knowledge, and it reached an expert-level rating playing online under the persona of a 24-year-old blonde.",
+    "why": "Chinook is the checkers answer players know; this evolutionary-learning player is rarely typed.",
+    "views": 46,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "DAYDREAMER",
+  "tricky": true,
+  "tricky_why": "DAYDREAMER passes, but Los Alamos chess has an arguably stronger, cleanly checkable 'first', and Blondie24 has a memorable feat-plus-persona story. The owner should decide whether to keep the confirmed pick or switch to one of these more widely retold stories."
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "database",
+ "prompt": "Name a database",
+ "status": "approved",
+ "current": "Ocient",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Ocient is a hyperscale data-warehouse company founded in Chicago in 2016 by Chris Gladwin, who earlier founded Cleversafe and sold it to IBM.",
+   "why": "It is rare: few players would type a 2016 analytics startup. The case against it is that it is merely obscure. Its only hook is a founder's earlier exit, which no one in the database field retells as a story about Ocient itself. Nothing about the product is a first, a feat, an oddity or a lesson."
+  },
+  "contenders": [
+   {
+    "name": "Integrated Data Store",
+    "kind": "first",
+    "famous_for": "Charles Bachman built Integrated Data Store (IDS) at General Electric in the early 1960s; it is widely cited as the first database management system, and Bachman won the 1973 Turing Award largely for it.",
+    "why": "Players reach for modern products or famous relational landmarks like System R, not a pre-relational GE system, but database historians recognise it at once as the origin of the field.",
+    "views": 125,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Multics Relational Data Store",
+    "kind": "first",
+    "famous_for": "Honeywell released Multics Relational Data Store (MRDS) in June 1976, and it is generally credited as the first commercially sold relational database management system.",
+    "why": "Almost nobody types it, because the usual 'first relational' answers are System R, Ingres or Oracle, so the reveal overturns a common assumption.",
+    "views": 27,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "IBM Peterlee Relational Test Vehicle",
+    "kind": "first",
+    "famous_for": "PRTV, built at IBM's UK Scientific Centre in Peterlee around 1973-76, was one of the earliest implementations of Codd's relational model and the first relational system able to handle a significant amount of data.",
+    "why": "Its English research-lab origin is obscure even to people who know System R, but its 'first' claim is well documented.",
+    "views": 36,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Integrated Data Store",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

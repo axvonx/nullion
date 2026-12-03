@@ -1,0 +1,44 @@
+{
+ "cid": "integer-sequence",
+ "prompt": "Name an integer sequence",
+ "status": "draft",
+ "current": "Wedderburn–Etherington numbers",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "The Wedderburn–Etherington numbers count unlabeled binary rooted trees, equivalently the ways to parenthesize a commutative but non-associative product, from Wedderburn (1923) and Etherington (1937).",
+   "why": "It is rare, but the strongest case against it holds. Its only 'story' is its definition, a counting result about trees and parenthesizations. No first, feat, oddity or failure is retold about it, so a revealed player thinks 'what is that?' rather than 'great one'. That makes it merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "Gijswijt's sequence",
+    "kind": "oddity",
+    "famous_for": "Gijswijt's sequence is unbounded, yet it grows so slowly that the first 5 appears only around position 10^(10^23), as proved by Gijswijt, Sloane and others (2006).",
+    "why": "Almost no player types it, but anyone who likes integer sequences loves the absurdly slow growth once it is told.",
+    "views": 1382,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Dedekind numbers",
+    "kind": "feat",
+    "famous_for": "The 9th Dedekind number, unknown since 1991, was computed in 2023 by two independent teams (Jäkel; Van Hirtum et al.) who announced the same 42-digit value within weeks of each other.",
+    "why": "It is known only to combinatorics and Boolean-function people, and the decades-long hunt ending in a simultaneous double result is a memorable story.",
+    "views": 463,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Aronson's sequence",
+    "kind": "oddity",
+    "famous_for": "Aronson's sequence lists the positions of the letter T in the self-describing sentence 'T is the first, fourth, eleventh, sixteenth, ... letter in this sentence'.",
+    "why": "It is a recreational curiosity few players would recall unprompted, but its self-referential sentence delights once revealed.",
+    "views": 106,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Gijswijt's sequence",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

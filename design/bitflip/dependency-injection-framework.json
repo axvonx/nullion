@@ -1,0 +1,44 @@
+{
+ "cid": "dependency-injection-framework",
+ "prompt": "Name a dependency injection framework",
+ "status": "approved",
+ "current": "Auryn",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Auryn is a reflection-based autowiring dependency injector for PHP written by Daniel Lowrey (rdlowrey).",
+   "why": "Strongest case against it: few players would type it, but nothing about it is a story. It has no first, feat, oddity or famous lesson, only a niche PHP autowiring library, and obscurity alone fails the notability half."
+  },
+  "contenders": [
+   {
+    "name": "Apache Avalon",
+    "kind": "first",
+    "famous_for": "Apache Avalon (1999-2004) was one of the earliest Java inversion-of-control containers, and Martin Fowler's 2004 essay that popularised the term 'dependency injection' cites it as an example of interface injection.",
+    "why": "It was retired two decades ago, and modern players reach for Spring, Guice or Dagger instead, so almost nobody types it, yet Java veterans recognise it as a forerunner of the field.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "VS MEF",
+    "kind": "other",
+    "famous_for": "VS MEF (Microsoft.VisualStudio.Composition) is Microsoft's reimplementation of the Managed Extensibility Framework that composes Visual Studio's own components and extensions.",
+    "why": "Players who know .NET DI type Autofac, Ninject or Microsoft.Extensions.DependencyInjection. Few know Visual Studio runs on its own MEF engine, but it is a pleasing reveal.",
+    "views": 60,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "MacWire",
+    "kind": "feat",
+    "famous_for": "MacWire uses Scala compile-time macros so that wire[T] expands into plain constructor calls, which gives dependency injection with no runtime container or reflection.",
+    "why": "It is a Scala-only library outside the mainstream DI names, so it is rarely typed, though Scala developers know it as the 'DI without a framework' approach.",
+    "views": null,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Apache Avalon",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

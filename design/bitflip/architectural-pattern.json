@@ -1,0 +1,44 @@
+{
+ "cid": "architectural-pattern",
+ "prompt": "Name an architectural pattern",
+ "status": "approved",
+ "current": "Action–domain–responder",
+ "current_views": 158,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Action–domain–responder was proposed by Paul M. Jones in 2014 as a web-specific refinement of MVC.",
+   "why": "It is rare, since almost no player would type it, but its only story is that it is a late, minor MVC variant from one PHP developer. It has no first, feat, oddity or lesson, so a reveal draws 'what is that?' rather than 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "Tuple space",
+    "kind": "other",
+    "famous_for": "Tuple spaces were introduced in David Gelernter's Linda coordination language at Yale, and Gelernter was badly injured by a Unabomber mail bomb in 1993.",
+    "why": "It is a heisenbug-tier coordination model that ordinary players never reach for, but the Linda/Gelernter story lands with knowledgeable ones.",
+    "views": 442,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Blackboard",
+    "kind": "first",
+    "famous_for": "The blackboard architecture originated in the Hearsay-II speech-understanding system built at Carnegie Mellon in the 1970s.",
+    "why": "It is in the POSA catalogue but rarely typed, since players reach for MVC, layered or microservices first.",
+    "views": 927,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Staged event-driven architecture",
+    "kind": "other",
+    "famous_for": "SEDA came from Matt Welsh's 2001 Berkeley PhD work, and Welsh later published a widely read retrospective critiquing his own design.",
+    "why": "It is a research-era server architecture that few players know by name.",
+    "views": 322,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Tuple space",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

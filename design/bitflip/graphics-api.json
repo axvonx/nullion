@@ -1,0 +1,37 @@
+{
+ "cid": "graphics-api",
+ "prompt": "Name a graphics API",
+ "status": "approved",
+ "current": "deko3d",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "deko3d is a low-level, Vulkan-like 3D graphics API for Nintendo Switch homebrew, written by fincs of devkitPro from reverse-engineered knowledge of the Tegra X1's Maxwell GPU and not from Nintendo's official SDK.",
+   "why": "Strongest case against: it is a niche homebrew library that only Switch scene developers know, and its story could be read as plain obscurity. Rarity is not in doubt, though: ordinary players never type it. Its story is a real feat, because hobbyists built a full console GPU API from scratch to replace Nintendo's NVN. It passes, though the story is thinner than Mantle's."
+  },
+  "contenders": [
+   {
+    "name": "deko3d",
+    "kind": "feat",
+    "famous_for": "deko3d is a homebrew low-level graphics API for the Nintendo Switch, built from reverse-engineered knowledge of its Maxwell GPU without Nintendo's official SDK.",
+    "why": "It is known only inside the Switch homebrew scene, and even graphics-savvy players reach for NVN or Vulkan first.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Mantle",
+    "kind": "first",
+    "famous_for": "AMD's Mantle API was donated to the Khronos Group and became the foundation of Vulkan, and it also shaped Direct3D 12 and Metal.",
+    "why": "It was short-lived (2013-2015) and is now overshadowed by Vulkan and DX12, so few players remember to type it, but knowledgeable players recognise it instantly once revealed.",
+    "views": 1149,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "deko3d",
+  "tricky": true,
+  "tricky_why": "Mantle has the clearly stronger and more widely retold story (it became Vulkan), but it is also better known and some tech-literate players may type it. The owner should decide whether Mantle is rare enough to replace deko3d, which is rarer but has a thinner story."
+ },
+ "role": "claude-opus-5-5"
+}

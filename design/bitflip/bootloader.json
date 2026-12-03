@@ -1,0 +1,44 @@
+{
+ "cid": "bootloader",
+ "prompt": "Name a bootloader",
+ "status": "approved",
+ "current": "PALO",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "PALO is the Linux boot loader for HP PA-RISC machines, started from HP's PDC firmware.",
+   "why": "The strongest case against it is that nobody types it. PA-RISC Linux is a tiny niche, so it is certainly rare. But being rare is all it has: it is a platform-specific loader with no first, feat, oddity or retold incident, so revealing it gets 'what is that?', not 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "iBoot",
+    "kind": "cautionary",
+    "famous_for": "In February 2018 source code for iBoot, the iPhone's second-stage boot loader, was posted to GitHub, and Apple filed a DMCA takedown to remove it.",
+    "why": "Players think of PC loaders like GRUB and Windows Boot Manager. The iPhone's loader rarely comes to mind, but iOS-savvy players remember the leak once it is revealed.",
+    "views": 754,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "m1n1",
+    "kind": "feat",
+    "famous_for": "m1n1, the Asahi Linux loader for Apple Silicon Macs, can also run macOS under a thin hypervisor so developers can trace its hardware accesses to reverse-engineer the M1.",
+    "why": "Asahi Linux is well known, but its loader's name is not, and almost no one types it.",
+    "views": null,
+    "tier": "Race condition"
+   },
+   {
+    "name": "LOADLIN",
+    "kind": "oddity",
+    "famous_for": "LOADLIN boots a Linux kernel from a running MS-DOS prompt, replacing DOS in memory, so early users could dual-boot without touching the MBR.",
+    "why": "It is a 1990s tool that modern players have forgotten, but veterans recognise it fondly.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "iBoot",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

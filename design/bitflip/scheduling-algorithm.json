@@ -1,0 +1,44 @@
+{
+ "cid": "scheduling-algorithm",
+ "prompt": "Name a scheduling algorithm",
+ "status": "approved",
+ "current": "Interleaved polling with adaptive cycle time",
+ "current_views": 0,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "IPACT (Kramer, Mukherjee and Pesavento, 2002) is a dynamic bandwidth allocation algorithm that polls ONUs on an Ethernet passive optical network to grant upstream transmission windows.",
+   "why": "Strongest case against: it is rare, but only as a well-cited niche EPON research algorithm. It has no first, feat, oddity or lesson that a player would retell, and it sits at the edge of the category as bandwidth allocation more than scheduling. It is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "Anticipatory scheduler",
+    "kind": "oddity",
+    "famous_for": "It deliberately left the disk idle for a few milliseconds after a read, betting the same process would soon ask for a nearby block, and this beat serving the next queued request; it was Linux's default I/O scheduler from 2.6.0 until CFQ replaced it in 2.6.18.",
+    "why": "Players type CFQ, deadline, noop or BFQ for Linux I/O schedulers; a scheduler that wins by doing nothing on purpose is long forgotten but delightful once revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Rotating Staircase Deadline",
+    "kind": "other",
+    "famous_for": "Con Kolivas's RSDL scheduler was passed over when Ingo Molnar's CFS was merged into Linux 2.6.23 instead, and Kolivas then announced he was quitting kernel development in 2007.",
+    "why": "Kolivas is remembered for BFS and MuQSS; his earlier RSDL is rarely named, though kernel-history fans know the drama.",
+    "views": 302,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "scx_lavd",
+    "kind": "other",
+    "famous_for": "LAVD, a latency-criticality-aware virtual-deadline sched_ext scheduler, was developed by Igalia's Changwoo Min with Valve's backing to improve gaming on the Steam Deck.",
+    "why": "sched_ext schedulers are niche; players who know them reach for scx_rusty, if anything.",
+    "views": null,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Anticipatory scheduler",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

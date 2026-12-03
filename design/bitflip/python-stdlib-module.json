@@ -1,0 +1,44 @@
+{
+ "cid": "python-stdlib-module",
+ "prompt": "Name a Python standard library module",
+ "status": "approved",
+ "current": "tabnanny",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "tabnanny is a stdlib module whose only job is to police the tabs-versus-spaces war, and its docstring reads 'The Tab Nanny despises ambiguous indentation. She knows no mercy.'",
+   "why": "Strongest case against: it is just a niche linter, and a few tip-list readers know 'python -m tabnanny', so it could be called merely obscure. But almost nobody types it for 'stdlib module'. Its reveal also carries a real oddity: a whole stdlib module devoted to the holy war over whitespace, with a personified, merciless docstring. It is rare and has a story."
+  },
+  "contenders": [
+   {
+    "name": "tabnanny",
+    "kind": "oddity",
+    "famous_for": "A stdlib module dedicated to catching ambiguous tab/space indentation, whose docstring declares 'The Tab Nanny despises ambiguous indentation. She knows no mercy.'",
+    "why": "Players reach for json, os or sys. Few remember a whitespace-policing tool exists in the stdlib.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "concurrent.interpreters",
+    "kind": "feat",
+    "famous_for": "Added in Python 3.14 via PEP 734, it finally exposed multiple interpreters (subinterpreters) to Python code after Eric Snow's years-long effort, begun with PEP 554 in 2017.",
+    "why": "It is brand new and lives under a submodule path. Even players who know concurrent.futures rarely know it exists.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "mailcap",
+    "kind": "cautionary",
+    "famous_for": "mailcap.findmatch allowed shell command injection (CVE-2015-20107), and the module was later removed from the stdlib under PEP 594's 'dead batteries' cleanup.",
+    "why": "It is a legacy MIME-config parser that almost no modern player has used or would think to name.",
+    "views": 5526,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "tabnanny",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

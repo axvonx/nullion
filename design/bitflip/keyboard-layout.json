@@ -1,0 +1,44 @@
+{
+ "cid": "keyboard-layout",
+ "prompt": "Name a keyboard layout",
+ "status": "approved",
+ "current": "Bit-paired keyboard",
+ "current_views": 64,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "On bit-paired keyboards such as the Teletype Model 33, Shift produced characters whose ASCII codes differ from the unshifted key's code by one bit, which is why Shift-2 gave a double quote and Shift-6 an ampersand.",
+   "why": "Strongest case against: it is a design class rather than a single named layout, and players who type it are retro nerds showing off. But almost nobody reaches for it, and it has a real story: it explains odd symbol placements on old terminals and the ASCII table, a fact knowledgeable players enjoy."
+  },
+  "contenders": [
+   {
+    "name": "Bit-paired keyboard",
+    "kind": "oddity",
+    "famous_for": "Its shifted symbols were placed so that pressing Shift flipped a single bit in the ASCII code, as on the Teletype Model 33 ASR.",
+    "why": "Players type QWERTY, Dvorak and Colemak; almost no one names the terminal-era bit-paired arrangement.",
+    "views": 64,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "KALQ",
+    "kind": "feat",
+    "famous_for": "KALQ is a split thumb-typing layout for tablets, designed in 2013 by researchers at the University of St Andrews and the Max Planck Institute through computational optimisation.",
+    "why": "It was a brief research news item and is rarely remembered as a layout name.",
+    "views": 71,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Blickensderfer",
+    "kind": "first",
+    "famous_for": "The 1890s Blickensderfer typewriter used a type wheel and a DHIATENSOR home row that held the most frequent English letters, an early frequency-optimised alternative to QWERTY.",
+    "why": "Only typewriter historians know the name, though the efficiency-first story is one retro enthusiasts enjoy.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Bit-paired keyboard",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

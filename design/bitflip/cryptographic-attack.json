@@ -1,0 +1,45 @@
+{
+ "cid": "cryptographic-attack",
+ "prompt": "Name a cryptographic attack",
+ "status": "approved",
+ "current": "Bar mitzvah attack",
+ "current_views": 145,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Itsik Mantin's 2015 attack on RC4 in SSL/TLS (Black Hat Asia) is named after the coming-of-age ceremony at 13 because it exploits RC4's 'invariance weakness', which by then was 13 years old.",
+   "why": "Case for failing: it is a minor plaintext-recovery bias on RC4 that was overshadowed by the RC4 NOMORE and AlFardan et al. RC4 attacks, and its 'story' is only a pun in its name. It is not typed, though: players reach for BEAST, POODLE or Heartbleed. The name's backstory (a cipher flaw old enough for its bar mitzvah) is a checkable, retellable oddity, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "Bar mitzvah attack",
+    "kind": "oddity",
+    "famous_for": "Named in 2015 because the RC4 invariance weakness it exploits had turned 13, the bar mitzvah age.",
+    "why": "A niche RC4 bias attack that almost no player recalls, crowded out by the famous TLS attack names.",
+    "views": 145,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "gardening",
+    "kind": "other",
+    "famous_for": "At Bletchley Park, codebreakers had the RAF lay mines in chosen waters so that German warning messages would contain known location names, giving them cribs for breaking Enigma.",
+    "why": "A wartime Bletchley Park term known mostly to crypto historians, and nobody types it as the name of an attack.",
+    "views": 101,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "acoustic cryptanalysis",
+    "kind": "feat",
+    "famous_for": "In 2013 Genkin, Shamir and Tromer extracted 4096-bit RSA keys from GnuPG by recording the sound a laptop made while decrypting.",
+    "why": "Players type timing or power analysis as side channels. The acoustic variant is rarely recalled.",
+    "views": 325,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Bar mitzvah attack",
+  "tricky": true,
+  "tricky_why": "The current pick passes, but its story is only the origin of its name. Gardening (provoking Enigma cribs by laying mines) is arguably the richer and more memorable story. The owner should decide whether to keep Bar mitzvah or switch to gardening."
+ },
+ "role": "claude-opus-5-5"
+}

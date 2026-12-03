@@ -1,0 +1,45 @@
+{
+ "cid": "software-license",
+ "prompt": "Name a software license",
+ "status": "approved",
+ "current": "GLWTPL",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "The Good Luck With That Public License is a WTFPL-style joke license whose text says that when the code was written only God and the author knew how it worked, and now only God knows.",
+   "why": "Players reach for WTFPL or the Unlicense as the joke license; almost nobody types GLWTPL. The strongest case against it is that it is only a derivative of WTFPL and its story is one recycled programmer joke, so it is thin but real."
+  },
+  "contenders": [
+   {
+    "name": "GLWTPL",
+    "kind": "oddity",
+    "famous_for": "The Good Luck With That Public License is a WTFPL-style joke license whose text says that when the code was written only God and the author knew how it worked, and now only God knows.",
+    "why": "Players type WTFPL as the joke license, not this obscure spin-off.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "SQLite Blessing",
+    "kind": "oddity",
+    "famous_for": "SQLite is in the public domain, and in place of a license its source files carry a blessing: 'May you do good and not evil. May you find forgiveness for yourself and forgive others. May you share freely, never taking more than you give.'",
+    "why": "Players know SQLite but rarely think of its blessing as a license, so they almost never type it, and many developers recognise it once it is revealed.",
+    "views": null,
+    "tier": "Race condition"
+   },
+   {
+    "name": "BSD-3-Clause-No-Nuclear-License",
+    "kind": "oddity",
+    "famous_for": "This Sun Microsystems variant of the BSD license says the software is not licensed for use in designing, building, operating or maintaining any nuclear facility.",
+    "why": "Players type plain BSD-3-Clause; the nuclear-facility variant is almost never named.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "GLWTPL",
+  "tricky": true,
+  "tricky_why": "GLWTPL passes but its story is a recycled joke on top of WTFPL. The SQLite Blessing has a richer and better-known story, and it is still rarely typed. The owner must decide whether to keep GLWTPL or switch to the SQLite Blessing."
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "microprocessor",
+ "prompt": "Name a microprocessor",
+ "status": "approved",
+ "current": "LR35902",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "The Sharp LR35902 ran the original Nintendo Game Boy, and its CPU core is an odd hybrid: it shares much of the Intel 8080 and Zilog Z80 instruction sets, lacks some Z80 features, and adds opcodes of its own, so it is fully neither.",
+   "why": "Strongest case against: retro and emulator fans know it well, it is really a Sharp SoC wrapping the SM83 core (the scope rules out SoCs unless the source calls them microprocessors), and its fame is borrowed from the Game Boy. Even so, ordinary players type Z80 or 6502, not a Sharp part number, and its own oddity, an 8080/Z80 hybrid that is neither, plus the Game Boy link makes the reveal a clear 'oh, that's a great one'."
+  },
+  "contenders": [
+   {
+    "name": "LR35902",
+    "kind": "oddity",
+    "famous_for": "The Game Boy's Sharp LR35902 is an 8080/Z80 hybrid that drops some Z80 features and adds its own opcodes.",
+    "why": "Players reach for Z80 or 6502; an opaque Sharp part number is almost never typed.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "RCA 1802",
+    "kind": "feat",
+    "famous_for": "The RCA 1802 (COSMAC) was made in radiation-hardened silicon-on-sapphire versions and flew in space, including on NASA's Galileo Jupiter probe.",
+    "why": "A 1976 RCA chip outside the Intel/Motorola/Zilog/MOS canon that few players think of.",
+    "views": 1079,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Crusoe",
+    "kind": "other",
+    "famous_for": "Transmeta's Crusoe ran x86 code by translating it in software ('code morphing') on a VLIW core, and Linus Torvalds worked at Transmeta while it was developed.",
+    "why": "A short-lived 2000-era laptop chip that players rarely recall, even though the Torvalds link makes it instantly recognisable.",
+    "views": 899,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "LR35902",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

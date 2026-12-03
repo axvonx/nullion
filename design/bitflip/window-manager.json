@@ -1,0 +1,44 @@
+{
+ "cid": "window-manager",
+ "prompt": "Name a window manager",
+ "status": "approved",
+ "current": "Qvwm",
+ "current_views": 353,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Qvwm is an X11 window manager that copies the Windows 95 look, including a taskbar and Start menu.",
+   "why": "It is rare enough, but the story is not distinctive. Windows 95 clones for X were common at the time (fvwm95, IceWM, and others), and fvwm95 is the better-known one. Qvwm has nothing remarkable of its own, so it is obscure rather than storied."
+  },
+  "contenders": [
+   {
+    "name": "Scwm",
+    "kind": "feat",
+    "famous_for": "Scwm (Scheme Constraints Window Manager) used Greg Badros and Alan Borning's Cassowary linear-constraint solver to lay out windows, and Cassowary later became the basis of Apple's Auto Layout.",
+    "why": "Almost no player types a Guile-scripted research window manager from the late 1990s. The Auto Layout link makes the reveal satisfying.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Ultrix Window Manager",
+    "kind": "first",
+    "famous_for": "The Ultrix Window Manager (uwm), from DEC, was the standard window manager shipped with X10 and X11R1, before twm replaced it.",
+    "why": "Players reach for twm as the 'original' manager. Hardly anyone knows or types the DEC predecessor's full name.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Project Looking Glass",
+    "kind": "oddity",
+    "famous_for": "Sun's Project Looking Glass was a Java 3D desktop in which you could rotate application windows and write notes on their backs.",
+    "why": "It was a famous Sun demo around 2003-2004 but is long forgotten, and players don't think of it as a window manager.",
+    "views": null,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Scwm",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

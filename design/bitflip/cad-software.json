@@ -1,0 +1,44 @@
+{
+ "cid": "cad-software",
+ "prompt": "Name a CAD program",
+ "status": "draft",
+ "current": "UNISURF",
+ "current_views": 144,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "UNISURF was the CAD/CAM system Pierre Bézier developed at Renault in the 1960s and 70s, and it popularized the Bézier curves that now underlie fonts, vector graphics and CAD.",
+   "why": "Obscurity case: it is an in-house Renault system that few players have heard of, and Bézier curves are often credited to Paul de Casteljau's earlier work at Citroën. But players name Bézier the person, not UNISURF the program, so almost nobody types it, and the Bézier-curve origin is a real story that rewards the reveal."
+  },
+  "contenders": [
+   {
+    "name": "UNISURF",
+    "kind": "first",
+    "famous_for": "Pierre Bézier built UNISURF at Renault to design car body surfaces, and the curves it made famous are named after him.",
+    "why": "It was an internal automotive system, and players reach for AutoCAD, CATIA or Sketchpad instead.",
+    "views": 144,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Romulus",
+    "kind": "first",
+    "famous_for": "Romulus, released by Shape Data in Cambridge in 1978, was the first commercial solid-modeling kernel, and its developers went on to create Parasolid and ACIS.",
+    "why": "Kernels are rarely typed, and players who know kernels name its descendants Parasolid and ACIS rather than their ancestor.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "BRL-CAD",
+    "kind": "other",
+    "famous_for": "BRL-CAD was started at the US Army Ballistic Research Laboratory by Mike Muuss, the author of ping, and is one of the oldest open-source codebases still under active development.",
+    "why": "It is a military solid-modeling system that ordinary players don't know, though open-source enthusiasts occasionally type it.",
+    "views": null,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "UNISURF",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

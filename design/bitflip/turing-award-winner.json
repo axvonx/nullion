@@ -1,0 +1,44 @@
+{
+ "cid": "turing-award-winner",
+ "prompt": "Name a Turing Award winner",
+ "status": "approved",
+ "current": "Joseph Sifakis",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Joseph Sifakis shared the 2007 Turing Award with Edmund Clarke and E. Allen Emerson for model checking, which he developed with Jean-Pierre Queille independently of the Clarke-Emerson work.",
+   "why": "He is rare: almost no player types him. But the case that he is only obscure is strong. His only story is the prize-winning work itself, and he shares it with two co-winners. Independent co-invention is a footnote, not a tale a player would retell, so the 'oh, that's a great one' half fails."
+  },
+  "contenders": [
+   {
+    "name": "Gilles Brassard",
+    "kind": "oddity",
+    "famous_for": "Brassard co-invented the BB84 quantum key distribution protocol with Charles Bennett. Their first working prototype (1989) leaked the bits through its power supplies, which made audibly different noises for different photon polarisations; Brassard joked that it was secure against any eavesdropper who happened to be deaf.",
+    "why": "Quantum cryptography laureates are recent (2023 award) and far from the usual Knuth/Dijkstra/Thompson answers. Few players would type Brassard, but the deaf-eavesdropper story lands with anyone who knows security.",
+    "views": 1643,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Ole-Johan Dahl",
+    "kind": "other",
+    "famous_for": "Dahl and Kristen Nygaard were named 2001 Turing laureates for Simula, the first object-oriented language, and both died in 2002 within about six weeks of each other, months after the award was announced.",
+    "why": "Players credit OOP to Smalltalk or Alan Kay, or name Nygaard if anyone. Dahl is rarely typed, and the Simula-origin story plus the poignant timing make him recognisable once revealed.",
+    "views": 453,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "William Kahan",
+    "kind": "feat",
+    "famous_for": "Kahan won the 1989 Turing Award as the principal architect of the IEEE 754 floating-point standard, which defines how virtually every modern CPU does floating-point arithmetic.",
+    "why": "Players know IEEE 754 but rarely the person behind it, so Kahan is seldom typed yet instantly earns recognition.",
+    "views": 836,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Gilles Brassard",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

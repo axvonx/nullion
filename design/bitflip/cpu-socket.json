@@ -1,0 +1,45 @@
+{
+ "cid": "cpu-socket",
+ "prompt": "Name a CPU socket",
+ "status": "approved",
+ "current": "PAC418",
+ "current_views": 83,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "PAC418 was the socket for Intel's first Itanium (Merced), the long-delayed chip whose commercial flop earned the IA-64 line the nickname 'Itanic'.",
+   "why": "Players almost never type it: it served one short-lived, low-volume server chip. The case against it is that the 'Itanic' story belongs to the CPU, not the socket. It still passes because the socket is the hardware fingerprint of that failure, and knowledgeable players will recognise it as the Itanium socket."
+  },
+  "contenders": [
+   {
+    "name": "PAC418",
+    "kind": "cautionary",
+    "famous_for": "PAC418 was the socket for the original Itanium (Merced), Intel's delayed IA-64 debut that sold poorly and was mocked as the 'Itanic'.",
+    "why": "It was a niche server-only socket that disappeared with first-generation Itanium; players reach for LGA and AM names instead.",
+    "views": 83,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Socket 6",
+    "kind": "oddity",
+    "famous_for": "Intel specified Socket 6 for the 486DX4, but by then Socket 3 already handled 3.3 V 486 chips, so it was almost never put on a motherboard.",
+    "why": "It is a socket that barely existed in hardware, so even 486-era veterans rarely remember it beyond its number.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Socket 8",
+    "kind": "oddity",
+    "famous_for": "Socket 8 carried the Pentium Pro, whose package held a separate L2 cache die beside the CPU die in a dual-cavity package.",
+    "why": "Players type Socket 7 or Socket 370; the Pentium Pro's socket is skipped even by people who know the chip.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "PAC418",
+  "tricky": true,
+  "tricky_why": "PAC418's story is borrowed from the Itanium CPU, while Socket 6's oddity (a socket that was almost never used) belongs to the socket itself. The owner should decide whether a socket's story may come from the CPU it carried."
+ },
+ "role": "claude-opus-5-5"
+}

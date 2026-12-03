@@ -1,0 +1,44 @@
+{
+ "cid": "cpu-side-channel-attack",
+ "prompt": "Name a CPU side-channel attack",
+ "status": "approved",
+ "current": "Collide+Power",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Collide+Power (Graz, 2023) is a software power side channel in which attacker data collides with victim data in shared CPU components, and its authors said it affects virtually all CPUs.",
+   "why": "It is rare, but the case that it is merely obscure wins. 'Another power side channel, architecture-agnostic' is a technical property, not a story. Its leak rates are impractically slow, from bits to a few hundred bits per hour, and vendors treated it as needing no new mitigations. It has no first, feat, failure or meme a player would recognise and enjoy once it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "NetSpectre",
+    "kind": "feat",
+    "famous_for": "NetSpectre (Schwarz et al., 2018) was a fully remote Spectre attack over the network, with no attacker code on the victim, leaking about 15 bits per hour through a cache channel and about 60 bits per hour through an AVX-timing channel.",
+    "why": "Players type Spectre, Meltdown or Spectre v2. A network-only Spectre variant is rarely typed, yet 'Spectre over the internet, at bits per hour' is instantly appreciated.",
+    "views": 6079,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Hertzbleed",
+    "kind": "feat",
+    "famous_for": "Hertzbleed (2022) turned CPU power draw into a remotely measurable timing signal through dynamic frequency scaling, and it was used to extract keys from the post-quantum SIKE scheme, while Intel and AMD declined to issue microcode patches.",
+    "why": "It is less typed than Spectre or Meltdown, but it is an example in the scope spec and was widely reported, so it is only moderately rare.",
+    "views": 115,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "GoFetch",
+    "kind": "oddity",
+    "famous_for": "GoFetch (2024) abused the data memory-dependent prefetcher in Apple M-series chips to extract keys from constant-time cryptographic code, a flaw in silicon that cannot be patched by microcode.",
+    "why": "It is Apple-specific and recent, so few players reach for it, but 'it breaks constant-time crypto on your Mac' lands well once revealed.",
+    "views": 295,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "NetSpectre",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

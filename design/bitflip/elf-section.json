@@ -1,0 +1,44 @@
+{
+ "cid": "elf-section",
+ "prompt": "Name an ELF section",
+ "status": "approved",
+ "current": ".deplibs",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": ".deplibs is an LLVM section (SHT_LLVM_DEPENDENT_LIBRARIES) that records #pragma comment(lib, ...) requests so lld can link the named libraries automatically, bringing an MSVC idiom to ELF.",
+   "why": "Rare, but the strongest reading is that it is only obscure. It is a small LLVM/lld convenience feature with no first, feat, failure or retold anecdote attached. The 'MSVC autolinking on ELF' angle is a feature description, not a story, and few players would think 'great one' on seeing it revealed."
+  },
+  "contenders": [
+   {
+    "name": ".tm_clone_table",
+    "kind": "oddity",
+    "famous_for": "GCC's crtstuff startup code adds deregister_tm_clones and register_tm_clones, which manage the .tm_clone_table for GCC's rarely used -fgnu-tm transactional-memory support, so these functions appear in the disassembly of almost every GCC-built Linux executable.",
+    "why": "Almost nobody types it as a section name, but anyone who has read objdump output of a hello-world binary has seen those mysterious tm_clones functions and will recognise the reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": ".dtors",
+    "kind": "cautionary",
+    "famous_for": "The 2000 paper 'Overwriting the .dtors section' by Juan M. Bello Rivas popularised writing a function pointer into the writable .dtors table as a classic exploit technique, which hardening such as RELRO and the move to .fini_array later closed off.",
+    "why": "Players who reach for constructor/destructor sections type .init_array or .ctors first. .dtors is the legacy sibling that exploit-savvy players will recognise once it is revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": ".stab",
+    "kind": "first",
+    "famous_for": "The stabs debug format stored in .stab predates ELF and DWARF; GDB's stabs documentation says it was apparently invented by Peter Kessler at UC Berkeley for the pi Pascal compiler and debugger.",
+    "why": "Debug-minded players type .debug_info or other DWARF sections. The older stabs format is a deep cut with a genuine origin story.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": ".tm_clone_table",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

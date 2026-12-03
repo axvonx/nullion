@@ -1,0 +1,44 @@
+{
+ "cid": "parsing-algorithm",
+ "prompt": "Name a parsing algorithm",
+ "status": "approved",
+ "current": "GLL parser",
+ "current_views": 14,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "GLL (Generalised LL), published by Elizabeth Scott and Adrian Johnstone in 2010, extends recursive descent to handle every context-free grammar, including left-recursive and ambiguous ones.",
+   "why": "It is rare: few players would type GLL rather than GLR. But it has no story of its own. It is the top-down counterpart of Tomita's GLR, and \"generalised version of a known algorithm\" is a capability, not a first, feat, oddity or lesson. A player seeing it revealed would think \"oh, a GLR sibling\", not \"great one\"."
+  },
+  "contenders": [
+   {
+    "name": "Parsing with derivatives",
+    "kind": "other",
+    "famous_for": "Matt Might and David Darais extended Brzozowski's 1964 regular-expression derivatives to context-free grammars and first posted the work in 2010 under the provocative title \"Yacc is dead\"; it became the 2011 ICFP functional pearl \"Parsing with Derivatives\".",
+    "why": "It is a functional-programming research technique, absent from compiler textbooks, so players almost never type it, but PL-literate players recognise \"Yacc is dead\" at once.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Augmented transition network parsing",
+    "kind": "feat",
+    "famous_for": "William Woods's ATN parser powered LUNAR (1971), a natural-language system that answered geologists' English questions about the Apollo 11 moon-rock samples.",
+    "why": "It comes from 1970s NLP rather than compilers, so trivia players focused on compilers will not reach for it.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Valiant's algorithm",
+    "kind": "feat",
+    "famous_for": "Leslie Valiant showed in 1975 that context-free recognition reduces to Boolean matrix multiplication, which gave the first sub-cubic general CFG parser; Lillian Lee proved in 2002 that fast CFG parsing in turn implies fast matrix multiplication.",
+    "why": "It is a theory result that never appears in practical compiler courses, so players rarely type it, though it sits in the spec's heisenbug examples.",
+    "views": 1205,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Parsing with derivatives",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

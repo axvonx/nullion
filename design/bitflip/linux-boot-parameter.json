@@ -1,0 +1,44 @@
+{
+ "cid": "linux-boot-parameter",
+ "prompt": "Name a Linux kernel boot parameter",
+ "status": "approved",
+ "current": "nopat",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "nopat turns off x86 Page Attribute Table support, so the kernel cannot use PAT to set memory caching types such as write-combining.",
+   "why": "It is rare enough, but it has no story. Nobody retells a tale about PAT being switched off. It is a plain hardware workaround flag, and obscurity alone does not make a Bit Flip."
+  },
+  "contenders": [
+   {
+    "name": "srbds",
+    "kind": "first",
+    "famous_for": "srbds mitigates CrossTalk (VU Amsterdam, 2020), billed as the first transient-execution attack to leak data across CPU cores. It leaked RDRAND/RDSEED output through a shared staging buffer, and Intel's fix made those random-number instructions much slower.",
+    "why": "Players say mitigations, pti or spectre_v2. Hardly anyone knows the four-letter SRBDS acronym, yet the stolen-random-numbers story lands at once.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "gather_data_sampling",
+    "kind": "other",
+    "famous_for": "gather_data_sampling controls the mitigation for Downfall (CVE-2022-40982), Daniel Moghimi's 2023 attack in which the AVX gather instruction leaked other processes' data on Intel CPUs.",
+    "why": "Downfall made the news, but its official name, Gather Data Sampling, and this parameter are almost never typed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "vsyscall",
+    "kind": "oddity",
+    "famous_for": "vsyscall controls a legacy page that x86-64 kernels map at the fixed address 0xffffffffff600000 in every process. The kernel keeps it only so old binaries still run, and modern kernels emulate or trap calls to it rather than execute them.",
+    "why": "It is a historical x86-64 quirk that few players would name, but kernel-savvy players enjoy the fixed-address-in-every-process oddity.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "srbds",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

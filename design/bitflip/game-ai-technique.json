@@ -1,0 +1,45 @@
+{
+ "cid": "game-ai-technique",
+ "prompt": "Name a game AI technique",
+ "status": "approved",
+ "current": "proof-number search",
+ "current_views": 83,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "Victor Allis introduced proof-number search in 1994 and used it with threat-space search to prove that the first player wins Gomoku. Schaeffer's team later used a proof-number variant in the search that proved checkers is a draw (Science, 2007).",
+   "why": "Strongest case against: it is a niche AND/OR-tree algorithm that only engine authors know, and its fame is borrowed from the games it helped solve. It still passes. Ordinary players reach for minimax, alpha-beta or MCTS and almost never type it. Its story, solving Gomoku and contributing to the checkers proof, is concrete, checkable and impressive once revealed."
+  },
+  "contenders": [
+   {
+    "name": "proof-number search",
+    "kind": "feat",
+    "famous_for": "It was a key search technique in Allis's 1994 proof that the first player wins Gomoku and in the 2007 proof that checkers is a draw.",
+    "why": "A specialist game-solving algorithm that is overshadowed by alpha-beta and MCTS, so players rarely type it.",
+    "views": 83,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Zobrist hashing",
+    "kind": "first",
+    "famous_for": "Albert Zobrist devised it in 1970 alongside his Go program, the first program to play a complete game of Go against a human.",
+    "why": "Chess-programming insiders know it as a transposition-table detail, but most players would never name a hashing scheme as a game AI technique.",
+    "views": 887,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "NNUE",
+    "kind": "oddity",
+    "famous_for": "Yu Nasu created the efficiently updatable neural network evaluation for computer shogi in 2018, its name is often written backwards as ƎUИИ, and it was ported to Stockfish in 2020 where it gave a large strength jump.",
+    "why": "Known to computer-chess followers but obscure to general tech players, who type AlphaZero-style answers instead.",
+    "views": 1997,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "proof-number search",
+  "tricky": false,
+  "tricky_why": ""
+ },
+ "role": "claude-opus-5-5"
+}

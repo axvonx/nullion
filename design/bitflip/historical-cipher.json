@@ -1,0 +1,44 @@
+{
+ "cid": "historical-cipher",
+ "prompt": "Name a historical cipher",
+ "status": "approved",
+ "current": "M-209",
+ "current_views": 633,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "other",
+   "famous_for": "The Hagelin M-209 was the US Army's standard portable tactical cipher machine in World War II, with about 140,000 built by Smith-Corona.",
+   "why": "Strongest case against: the scope spec puts it in the 'npe' example tier, it is the textbook WWII cipher machine after Enigma, and the brief names it as famous, so many players type it. Its story is real but well known. Fails rarity."
+  },
+  "contenders": [
+   {
+    "name": "VIC cipher",
+    "kind": "other",
+    "famous_for": "In 1953 a Brooklyn newsboy found a hollow nickel holding a VIC-enciphered message that the NSA could not break until Soviet spy Reino Häyhänen defected in 1957 and explained the system.",
+    "why": "Known mainly to cryptography buffs; ordinary players reach for Enigma, Caesar or Vigenère, not a Cold War spy's pencil-and-paper cipher.",
+    "views": 739,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Great Cipher",
+    "kind": "feat",
+    "famous_for": "The Rossignols' nomenclator for Louis XIV went unbroken for about two centuries until Étienne Bazeries deciphered it in the 1890s.",
+    "why": "Almost nobody types it; it lacks the 'cipher machine' or textbook-classroom visibility of the obvious answers.",
+    "views": 1048,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Chaocipher",
+    "kind": "oddity",
+    "famous_for": "John F. Byrne invented Chaocipher in 1918 and kept its method secret for life; it was published only in 2010 after his family donated his papers to the National Cryptologic Museum.",
+    "why": "Obscure outside cipher-hobbyist circles and absent from standard textbook lists.",
+    "views": 634,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "VIC cipher",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

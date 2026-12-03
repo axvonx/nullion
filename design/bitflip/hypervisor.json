@@ -1,0 +1,45 @@
+{
+ "cid": "hypervisor",
+ "prompt": "Name a hypervisor",
+ "status": "approved",
+ "current": "Denali",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Denali, a University of Washington isolation kernel described at OSDI 2002, is the work the term 'paravirtualization' is first associated with in the research literature, and the 2003 Xen paper built on its approach.",
+   "why": "The strongest case against it is that it was an academic prototype that never shipped, was overshadowed by Xen within a year, and is known only to people who read the papers. Even so, almost no player would type it, and its link to the origin of 'paravirtualization' is a real story that systems people recognise once it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "Denali",
+    "kind": "first",
+    "famous_for": "Denali (Whitaker, Shaw and Gribble, OSDI 2002) is credited as the first use of the term 'paravirtualization' in the research literature, a year before Xen.",
+    "why": "It was a research prototype with no product and no users, so it is remembered only through citations, and players reach for Xen instead.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "CP-40",
+    "kind": "first",
+    "famous_for": "CP-40, built at IBM's Cambridge Scientific Center in 1967 on a specially modified System/360 Model 40, is regarded as the first hypervisor to provide full virtualization.",
+    "why": "Players who know mainframe history type its successor CP-67 or VM/370; the one-off research system CP-40 is almost never named.",
+    "views": 102,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "lguest",
+    "kind": "other",
+    "famous_for": "lguest was Rusty Russell's deliberately minimal hypervisor in the Linux kernel, originally nicknamed 'lhype' and 'rustyvisor', and it was removed in Linux 4.14 in 2017.",
+    "why": "It was a teaching and experimental hypervisor that few people ever ran, overshadowed by KVM and Xen.",
+    "views": 26,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Denali",
+  "tricky": true,
+  "tricky_why": "CP-40 has an equally strong and arguably bigger 'first': it is the first hypervisor of all, against Denali's first use of 'paravirtualization'. The owner should decide whether to keep the confirmed Denali or switch to CP-40."
+ },
+ "role": "claude-opus-5-5"
+}

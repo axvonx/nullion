@@ -1,0 +1,36 @@
+{
+ "cid": "web-framework",
+ "prompt": "Name a web framework",
+ "status": "approved",
+ "current": "Binding.scala",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Binding.scala is a ThoughtWorks Scala.js data-binding library that lets you write HTML as XML literals and updates the DOM without a virtual DOM.",
+   "why": "It is rare, since few players would name a Scala.js UI library. But a 'no virtual DOM' binding approach is a design detail, not a story people retell, so a player would think 'what is that?' when it is revealed. It is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "Seaside",
+    "kind": "oddity",
+    "famous_for": "Seaside is a Smalltalk web framework built on continuations, so a multi-page web flow is written as ordinary sequential code that 'calls' a page and waits for its answer; Avi Bryant co-created it and later built DabbleDB with it.",
+    "why": "It is Smalltalk, so almost nobody types it, yet continuation-based web programming is a celebrated idea that knowledgeable players will recognise.",
+    "views": 183,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Microdot",
+    "kind": "feat",
+    "famous_for": "Microdot is Miguel Grinberg's Flask-style web framework that runs on MicroPython, serving web apps from microcontrollers such as the ESP32 and Raspberry Pi Pico.",
+    "why": "It is a niche embedded tool that ordinary players would not reach for, but a full web framework running on a microcontroller is a pleasing surprise.",
+    "views": 2562,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Seaside",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

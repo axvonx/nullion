@@ -1,0 +1,45 @@
+{
+ "cid": "cms",
+ "prompt": "Name a CMS or website builder",
+ "status": "draft",
+ "current": "Blosxom",
+ "current_views": 57,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Blosxom (2002, Rael Dornfest) is a complete blog engine in one small Perl CGI script that stores each post as a plain text file in a directory, with no database.",
+   "why": "Strongest case against: it is file-based and has a static rendering mode, so it sits near the excluded static site generators, and 'tiny script' could be dismissed as mere minimalism. It still holds: it is a dynamic CGI blog engine, its one-script design became a reference point for minimalist blogging, and almost no player would type it."
+  },
+  "contenders": [
+   {
+    "name": "Blosxom",
+    "kind": "oddity",
+    "famous_for": "Blosxom is a complete blog engine in one small Perl CGI script that stores each post as a plain text file in a directory, with no database.",
+    "why": "An early-2000s niche Perl tool that almost nobody types today; recognisable to old-school bloggers once revealed.",
+    "views": 57,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "b2/cafelog",
+    "kind": "first",
+    "famous_for": "WordPress began in 2003 when Matt Mullenweg and Mike Little forked b2/cafelog, Michel Valdrighi's blog engine, after its development stalled.",
+    "why": "Players type WordPress, not its forgotten parent; the reveal makes WordPress fans say 'oh, of course'.",
+    "views": 18472,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "ArsDigita Community System",
+    "kind": "cautionary",
+    "famous_for": "Philip Greenspun's ArsDigita, which built the ACS toolkit from photo.net, took about $38M of venture capital in 2000, ousted Greenspun and collapsed, and Red Hat bought its remains in 2002.",
+    "why": "A dot-com-era toolkit nearly no one remembers by name, but its VC-blowup story is widely retold.",
+    "views": 48,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Blosxom",
+  "tricky": true,
+  "tricky_why": "Blosxom passes, but b2/cafelog (the ancestor of WordPress) arguably has a stronger and more widely appreciated story, and ArsDigita has a famous cautionary tale. The owner should decide whether to keep Blosxom or switch to b2/cafelog."
+ },
+ "role": "claude-opus-5-5"
+}

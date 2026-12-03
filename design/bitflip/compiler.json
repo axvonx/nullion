@@ -1,0 +1,44 @@
+{
+ "cid": "compiler",
+ "prompt": "Name a compiler",
+ "status": "approved",
+ "current": "mrustc",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "mrustc is a Rust compiler written in C++ that can build rustc without an existing Rust compiler, and distributions such as Guix use it to bootstrap Rust from source.",
+   "why": "Case against: the bootstrapping niche is followed by Guix and reproducible-builds fans, who may type it, and to a casual player its story could sound like obscurity. Verdict: very few players type it, since rustc dominates any Rust answer. The story is a concrete, checkable feat that knowledgeable players enjoy, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "mrustc",
+    "kind": "feat",
+    "famous_for": "mrustc is a Rust compiler written in C++ that bootstraps rustc without needing any prior Rust compiler.",
+    "why": "Nobody reaches past rustc for Rust, and alternative Rust compilers are known only to bootstrapping enthusiasts.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "CompCert",
+    "kind": "feat",
+    "famous_for": "CompCert is a C compiler whose correctness was formally proved in the Coq proof assistant, and the Csmith random-testing study found no wrong-code bugs in its verified parts.",
+    "why": "Players type gcc, clang or MSVC for C; formally verified compilers are known mainly in PL and verification circles.",
+    "views": 2164,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Cfront",
+    "kind": "first",
+    "famous_for": "Cfront was Bjarne Stroustrup's original C++ compiler, and it worked by translating C++ into C.",
+    "why": "Players answer g++ or clang++ for C++; Cfront is history-book knowledge that few would type.",
+    "views": 539,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "mrustc",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "programming-language",
+ "prompt": "Name a programming language",
+ "status": "approved",
+ "current": "Plankalkül",
+ "current_views": 2295,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Konrad Zuse designed Plankalkül between 1942 and 1945, making it the first high-level programming language ever designed, yet it was not published until 1972 or implemented until decades later.",
+   "why": "The case against it: history-of-computing buffs know it as the textbook 'first high-level language' and might type it to show off. Even so, ordinary tech-literate players reach for Python, C or COBOL, and almost no one types Plankalkül. Its story is a genuine first, so the reveal lands as 'oh, of course'."
+  },
+  "contenders": [
+   {
+    "name": "Plankalkül",
+    "kind": "first",
+    "famous_for": "Konrad Zuse designed Plankalkül between 1942 and 1945 as the first high-level programming language, but it was not implemented until decades later.",
+    "why": "It is known only to computing historians and is never a reflex answer for this prompt.",
+    "views": 2295,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "FRACTRAN",
+    "kind": "oddity",
+    "famous_for": "John Conway's FRACTRAN writes programs as ordered lists of fractions, and his 14-fraction PRIMEGAME program generates the prime numbers.",
+    "why": "Players who know Conway think of the Game of Life, not this. It is almost never typed but is delightful once revealed.",
+    "views": 2039,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Piet",
+    "kind": "oddity",
+    "famous_for": "David Morgan-Mar's esoteric language Piet uses bitmap images as source code, so its programs look like abstract paintings, and it is named after Piet Mondrian.",
+    "why": "Esoteric-language answers usually stop at Brainfuck, so Piet is rarely typed but widely enjoyed when shown.",
+    "views": 8364,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Plankalkül",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

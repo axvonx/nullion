@@ -1,0 +1,44 @@
+{
+ "cid": "riscv-extension",
+ "prompt": "Name a RISC-V extension",
+ "status": "approved",
+ "current": "Zimop",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Zimop defines 'may-be-operations', instructions that the spec says write zero to rd and do nothing else, reserved so that later extensions such as the Zicfiss shadow stack can give them meaning while the same binaries still run on older cores.",
+   "why": "Against it: it is an encoding-reservation detail from a 2024 spec, and its name alone could read as a minor variant. But its story is real and easy to check, and almost no player would type it; they reach for M, V, Zicsr or Zba first."
+  },
+  "contenders": [
+   {
+    "name": "Zimop",
+    "kind": "oddity",
+    "famous_for": "Zimop's instructions are officially no-ops ('may-be-operations') that later extensions can redefine; Zicfiss encodes its shadow-stack instructions in this space so hardened code still runs on cores without shadow stacks.",
+    "why": "A recent, niche extension that almost no player knows by name, unlike the textbook letters and the bit-manipulation Z names.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Zkt",
+    "kind": "oddity",
+    "famous_for": "Zkt, from the RISC-V scalar cryptography specification, adds no instructions at all; it only guarantees that a listed set of existing instructions runs with data-independent timing, to defeat timing side channels.",
+    "why": "Hidden among the many Zk* crypto names, and few people know a RISC-V extension can be a pure promise with no instructions.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Ztso",
+    "kind": "other",
+    "famous_for": "Ztso switches a RISC-V core from its weak RVWMO memory model to total store ordering, matching x86-TSO so that translated or ported x86 code behaves correctly.",
+    "why": "Memory-model extensions are rarely discussed outside architecture circles, so players seldom type it.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Zimop",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

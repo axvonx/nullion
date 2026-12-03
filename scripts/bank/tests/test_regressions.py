@@ -305,6 +305,14 @@ class Pins(unittest.TestCase):
                 r = sceptic or {"verdicts": [{"name": w["name"], "keep": True, "why": "ok"} for w in reply["womm"]]}
                 validate(r)
                 return r
+            if model == "opus":  # the Bit Flip judge (2026-12-02): it confirms the proposer's pick and contenders
+                bf = reply.get("bitflip") or {}
+                cons = [bf.get("name")] + [c["name"] for c in (reply.get("contenders") or {}).get("bitflip", [])][:2]
+                r = {"current": {"verdict": "pass", "kind": "feat", "famous_for": "a story", "why": "ok"},
+                     "contenders": [{"name": c, "kind": "feat", "famous_for": f"{c}'s story", "why": "rare"} for c in cons],
+                     "recommended": bf.get("name"), "tricky": False}
+                validate(r)
+                return r
             validate(reply)
             return reply
         with Sandbox() as sb, mock.patch.object(P.llm, "call", fake_call), mock.patch.object(P, "scope_block", lambda cid: ""):
@@ -342,7 +350,7 @@ class Pins(unittest.TestCase):
     def test_reasons_reach_the_report(self):
         pins, block = self.run_pins(self.GOOD)
         self.assertEqual(pins["bitflip"]["name"], "A")
-        self.assertIn("- **Bit Flip: A**: exotic", block)
+        self.assertIn("- **Bit Flip: A**: feat: A's story", block)  # the Bit Flip judge's story (2026-12-02)
         self.assertIn("- Works on my machine: E: e", block)
 
     def test_no_womm_needs_a_reason(self):
@@ -363,6 +371,9 @@ class Pins(unittest.TestCase):
 
         def fake_call(model, prompt, validate, log=None):
             r = ({"verdicts": [{"name": "B", "keep": True, "why": "ok"}]} if model == "sonnet"
+                 else {"current": {"verdict": "pass", "kind": "feat", "famous_for": "s", "why": "ok"},
+                       "contenders": [{"name": x, "kind": "feat", "famous_for": "s", "why": "r"} for x in "ACD"],
+                       "recommended": "A", "tricky": False} if model == "opus"
                  else json.loads(json.dumps(self.GOOD)))
             validate(r)
             return r
@@ -1000,6 +1011,37 @@ class HeadRecall(unittest.TestCase):
                 self.assertEqual(HR.bar_for("model-x"), 0.7)
                 with self.assertRaises(LookupError):  # another writer's bar is never borrowed
                     HR.bar_for("model-y")
+
+
+class BitflipJudge(unittest.TestCase):
+    """2026-12-02: Bit Flips had become "very niche, not famous for anything". The judge must name a story for each
+    contender, and a passing current pick (the owner's confirmed choice) stays the recommendation."""
+
+    def run_judge(self, reply):
+        def fake_call(role, prompt, validate, log=None):
+            validate(reply)
+            return reply
+        with mock.patch.object(P.llm, "call", fake_call):
+            return P.bitflip_judge("Name a compiler", "", "mrustc", ["mrustc", "CompCert", "MesCC"], "")
+
+    def test_passing_current_stays_recommended(self):
+        good = {"current": {"verdict": "pass", "kind": "feat", "famous_for": "x", "why": "y"},
+                "contenders": [{"name": "mrustc", "kind": "feat", "famous_for": "bootstraps Rust", "why": "rare"},
+                               {"name": "CompCert", "kind": "feat", "famous_for": "verified", "why": "rare"}],
+                "recommended": "mrustc", "tricky": False}
+        self.assertEqual(self.run_judge(good)["recommended"], "mrustc")
+        with self.assertRaises(ValueError):
+            self.run_judge({**good, "recommended": "CompCert"})
+
+    def test_contender_needs_a_story_and_a_real_name(self):
+        base = {"current": {"verdict": "fail", "kind": "none", "famous_for": "", "why": "obscure"}, "recommended": "CompCert",
+                "tricky": False}
+        with self.assertRaises(ValueError):  # no story
+            self.run_judge({**base, "contenders": [{"name": "CompCert", "kind": "feat", "famous_for": " ", "why": ""},
+                                                   {"name": "MesCC", "kind": "feat", "famous_for": "x", "why": ""}]})
+        with self.assertRaises(ValueError):  # not a candidate
+            self.run_judge({**base, "contenders": [{"name": "CompCert", "kind": "feat", "famous_for": "x", "why": ""},
+                                                   {"name": "Made Up", "kind": "feat", "famous_for": "x", "why": ""}]})
 
 
 class PicksReviewComplete(unittest.TestCase):

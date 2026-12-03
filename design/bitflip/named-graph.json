@@ -1,0 +1,45 @@
+{
+ "cid": "named-graph",
+ "prompt": "Name a named graph or graph family",
+ "status": "draft",
+ "current": "Krackhardt kite graph",
+ "current_views": 44,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "David Krackhardt's 10-vertex kite graph, from his 1990 work on organisational networks, is the standard example in which degree, betweenness and closeness centrality each pick a different vertex as the most central.",
+   "why": "The case against: it is a textbook teaching example, and network scientists may know it from NetworkX's built-in generator, so its story could read as 'a demo graph' rather than a tale. Still, almost no one types it, and once revealed it neatly shows that 'most important node' depends on which measure you use."
+  },
+  "contenders": [
+   {
+    "name": "Krackhardt kite graph",
+    "kind": "other",
+    "famous_for": "Built by sociologist David Krackhardt, it is the standard example in which degree, betweenness and closeness centrality each crown a different 'most central' vertex.",
+    "why": "It is known mainly to social-network analysts. Ordinary players reach for Petersen, complete or bipartite graphs instead.",
+    "views": 44,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Rado graph",
+    "kind": "oddity",
+    "famous_for": "Erdős and Rényi showed in 1963 that a countably infinite random graph is, with probability 1, isomorphic to one single graph, which Ackermann had already built in 1937 by joining i and j when bit i of j is 1.",
+    "why": "It is an infinite graph from model theory and set theory that rarely comes up outside specialist mathematics, so players almost never type it.",
+    "views": 533,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Moser spindle",
+    "kind": "first",
+    "famous_for": "This 7-vertex unit-distance graph, found by Leo and William Moser in 1961, proved that colouring the plane needs at least 4 colours (the Hadwiger–Nelson problem), a bound that stood until Aubrey de Grey raised it to 5 in 2018.",
+    "why": "It is a niche object from combinatorial geometry, rarely named outside discussions of that problem.",
+    "views": 573,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Krackhardt kite graph",
+  "tricky": true,
+  "tricky_why": "The kite passes, but its story is a teaching point, not a surprise. The Rado graph's story (random infinite graphs are almost surely all the same graph, built from binary digits) is arguably the stronger 'oh, that's a great one'. The owner should decide whether to keep the kite or switch to the Rado graph."
+ },
+ "role": "claude-opus-5-5"
+}

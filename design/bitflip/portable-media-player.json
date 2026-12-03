@@ -1,0 +1,45 @@
+{
+ "cid": "portable-media-player",
+ "prompt": "Name a portable media player",
+ "status": "draft",
+ "current": "Personal Jukebox",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "The Compaq Personal Jukebox (PJB-100), designed at Compaq's Palo Alto research lab and sold by HanGo Electronics from 1999, was the first hard-disk-based MP3 player, about two years before the iPod.",
+   "why": "The case against it: it could look like a forgotten Compaq gadget with only a model number to its name, and a few retro fans may type it. It still passes. Almost no player reaches for it over iPod, Zune or Creative Nomad, and its story is a clean, checkable first: the hard-drive player concept credited to the iPod existed earlier."
+  },
+  "contenders": [
+   {
+    "name": "Personal Jukebox",
+    "kind": "first",
+    "famous_for": "Developed at Compaq's research lab and sold from 1999, it was the first hard-disk MP3 player and predated the iPod by about two years.",
+    "why": "It was a short-lived, low-volume product. Players credit the hard-drive player to the iPod or the Creative Nomad Jukebox, so almost nobody types it.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "MPMan",
+    "kind": "first",
+    "famous_for": "Saehan's MPMan F10, sold in Korea in 1998, was the first mass-produced portable MP3 player, ahead of the better-known Diamond Rio.",
+    "why": "Most players who know early MP3 history type Diamond Rio. MPMan is rarely remembered outside Korea.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "PonoPlayer",
+    "kind": "other",
+    "famous_for": "Neil Young's hi-res audio player raised over $6 million on Kickstarter in 2014, came in a distinctive Toblerone-shaped body, and was discontinued by 2017.",
+    "why": "It was a niche audiophile product with poor sales. Players naming hi-res players type Astell&Kern or FiiO.",
+    "views": 1856,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Personal Jukebox",
+  "tricky": true,
+  "tricky_why": "MPMan has an equally strong 'first' story, the first mass-produced MP3 player of any kind, and is arguably the more fundamental first. Keep the confirmed Personal Jukebox, or swap to MPMan if the broader first matters more."
+ },
+ "role": "claude-opus-5-5"
+}

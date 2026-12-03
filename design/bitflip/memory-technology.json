@@ -1,0 +1,44 @@
+{
+ "cid": "memory-technology",
+ "prompt": "Name a computer memory technology",
+ "status": "approved",
+ "current": "DataFlash",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "DataFlash is Atmel's (now Adesto/Renesas) family of serial NOR flash chips with on-chip SRAM page buffers.",
+   "why": "The strongest case against it is that it is merely obscure: almost nobody types it, but it is a vendor product line with no first, feat, oddity or retold story, so a reveal prompts 'what is that?', not 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "core rope",
+    "kind": "oddity",
+    "famous_for": "The Apollo Guidance Computer's software was stored in core rope memory that Raytheon workers wove by hand, threading wires through or around magnetic cores to encode each bit, hence the nickname 'LOL memory' (little old lady).",
+    "why": "Players reach for RAM, flash or core memory; the woven Apollo variant is known mainly to space and retrocomputing enthusiasts, who love it once it is revealed.",
+    "views": 6070,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Williams tube",
+    "kind": "first",
+    "famous_for": "The Manchester Baby ran the world's first stored program on 21 June 1948 using a Williams-Kilburn cathode-ray tube as its memory.",
+    "why": "Historical memory answers usually stop at punch cards or core; CRT storage is outside most players' recall.",
+    "views": 1622,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "drum memory",
+    "kind": "other",
+    "famous_for": "The hacker legend 'The Story of Mel' tells how Mel Kaye placed instructions on a drum-memory machine (the LGP-30/RPC-4000) so that each one arrived under the read head just as it was needed.",
+    "why": "Drum memory is a pre-core relic that ordinary players rarely name, though its fame through the Mel story makes it slightly less rare.",
+    "views": 1289,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "core rope",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

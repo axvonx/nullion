@@ -1,0 +1,44 @@
+{
+ "cid": "css-framework",
+ "prompt": "Name a CSS framework",
+ "status": "approved",
+ "current": "Yet Another Multicolumn Layout",
+ "current_views": 16545,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Dirk Jesse's YAML (Yet Another Multicolumn Layout), first released in 2005, is one of the earliest CSS layout frameworks, two years before Blueprint CSS, and it shares its acronym with the YAML data format.",
+   "why": "Obscure case: it was a German-centric layout kit that few outside that scene used, so the only story is its age. Not-rare case: some players may type 'YAML' because of the data format's name. Neither holds up. It is checkably a pioneer of the whole category, which is a real story. Almost nobody types its full name, and the name collision turns the reveal into a pleasing 'oh, that YAML?' moment."
+  },
+  "contenders": [
+   {
+    "name": "Yet Another Multicolumn Layout",
+    "kind": "first",
+    "famous_for": "Dirk Jesse's YAML, first released in 2005, predates Blueprint CSS (2007) as one of the first reusable CSS layout frameworks.",
+    "why": "It is long forgotten outside the German web scene, and its acronym makes players think of the data format, not a stylesheet.",
+    "views": 16545,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Less Framework",
+    "kind": "first",
+    "famous_for": "Joni Korpi's Less Framework (2010) was one of the first adaptive CSS grid systems, built around media-query layouts before Bootstrap shipped responsive grids.",
+    "why": "The name is overshadowed by the Less preprocessor, so players almost never reach for it as a framework.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Windi CSS",
+    "kind": "cautionary",
+    "famous_for": "Windi CSS introduced on-demand utility generation before Tailwind's JIT mode adopted the idea, then was discontinued in 2023.",
+    "why": "It was a short-lived Tailwind alternative that most players never used or have forgotten since its sunset.",
+    "views": null,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Yet Another Multicolumn Layout",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

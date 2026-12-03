@@ -1,0 +1,44 @@
+{
+ "cid": "music-software",
+ "prompt": "Name a music-making program",
+ "status": "draft",
+ "current": "Hierarchical Music Specification Language",
+ "current_views": 43,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "HMSL is a Forth-based language for experimental composition, developed in the 1980s at Mills College by Larry Polansky, Phil Burk and David Rosenboom.",
+   "why": "It is rare, but the case against it is strong: its only hook is 'an academic Forth music language few have heard of,' which is obscurity, not a story. There is no first, feat, oddity or retold anecdote a player would enjoy when it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "Songsmith",
+    "kind": "other",
+    "famous_for": "Microsoft Research's 2009 Songsmith generated chord accompaniment for a sung melody, and its awkward promotional video and the 'Songsmith remixes' of famous rock vocals became an internet meme.",
+    "why": "It is a short-lived Microsoft Research novelty that players would not reach for, but anyone who saw the meme will instantly recognise it.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Ultimate Soundtracker",
+    "kind": "first",
+    "famous_for": "Karsten Obarski's Ultimate Soundtracker (1987, Amiga) was the first tracker and the origin of the MOD format that ProTracker and its successors built on.",
+    "why": "Players type ProTracker or FastTracker; the original that started the genre is rarely named.",
+    "views": 464,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Ninjam",
+    "kind": "oddity",
+    "famous_for": "NINJAM, by Winamp creator Justin Frankel, handles internet latency by making each musician hear the others one full musical interval late, so everyone plays in sync with the previous interval.",
+    "why": "It is a niche online-jamming tool almost no one would name, but it has a clever, retold design trick and a famous author.",
+    "views": null,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Songsmith",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

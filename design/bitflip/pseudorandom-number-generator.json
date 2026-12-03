@@ -1,0 +1,44 @@
+{
+ "cid": "pseudorandom-number-generator",
+ "prompt": "Name a pseudorandom number generator",
+ "status": "approved",
+ "current": "Self-shrinking generator",
+ "current_views": 30,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Meier and Staffelbach's 1994 self-shrinking generator uses one LFSR whose bit pairs decide whether its own output is kept, so it discards about three-quarters of what it generates.",
+   "why": "It is rare, but only because it is obscure: it is a single-register textbook variant of the 1993 shrinking generator. It has no first, failure, feat or retold anecdote, and its odd self-decimation is a design detail, not a story."
+  },
+  "contenders": [
+   {
+    "name": "R250",
+    "kind": "cautionary",
+    "famous_for": "Ferrenberg, Landau and Wong (Phys. Rev. Lett. 69, 1992) showed that the widely trusted R250 shift-register generator gave systematically wrong energies in Wolff-algorithm Monte Carlo simulations of the 2D Ising model.",
+    "why": "Only computational physicists know this 1981 Kirkpatrick-Stoll generator by name, so ordinary players never type it, but the hidden-errors paper is a classic warning tale.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Wichmann-Hill",
+    "kind": "cautionary",
+    "famous_for": "Excel 2003 switched RAND() to Wichmann-Hill, but Microsoft's implementation could return negative numbers until it was patched, as McCullough and Wilson documented.",
+    "why": "It is an old combined generator that few players reach for, though it is somewhat better known than R250 because Python's random module used it before Mersenne Twister.",
+    "views": 85,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Coveyou generator",
+    "kind": "other",
+    "famous_for": "Robert Coveyou, who devised the quadratic congruential method Knuth describes, wrote the 1969 paper titled 'Random number generation is too important to be left to chance'.",
+    "why": "Almost nobody knows Coveyou's generator by name, though his quote is often retold.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "R250",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

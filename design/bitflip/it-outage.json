@@ -1,0 +1,44 @@
+{
+ "cid": "it-outage",
+ "prompt": "Name a famous IT outage",
+ "status": "approved",
+ "current": "ARPANET routing collapse",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "On 27 October 1980 dropped bits in one IMP's hardware produced status messages with sequence numbers that each superseded the last in a loop, so they flooded the network and took the whole ARPANET down for about four hours (documented in RFC 789).",
+   "why": "Strongest case against: it is a pre-web ARPANET incident that few players know, so it could read as mere obscurity, and networking historians might type it. But ordinary players reach for CrowdStrike, Facebook or AWS, almost nobody types a 1980 ARPANET event, and its story is concrete and retold in networking courses. It is also fittingly a literal bit-flip failure."
+  },
+  "contenders": [
+   {
+    "name": "ARPANET routing collapse",
+    "kind": "cautionary",
+    "famous_for": "In 1980 hardware bit errors created three self-superseding routing status messages that circulated endlessly and crashed the entire ARPANET for about four hours, as described in RFC 789.",
+    "why": "It is a 1980 incident outside most players' memory of outages, which centres on modern cloud and platform failures.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "2009 Google blacklist outage",
+    "kind": "oddity",
+    "famous_for": "On 31 January 2009 a human error added '/' to Google's malware blacklist, so for about 40 minutes Google search flagged every site on the web, including Google's own, as possibly harmful.",
+    "why": "It was a brief search-results glitch rather than a site going dark, so players rarely recall it as an outage.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "2014 Joyent outage",
+    "kind": "cautionary",
+    "famous_for": "In May 2014 a Joyent operator's mistyped command rebooted every server in its us-east-1 data centre at once.",
+    "why": "Joyent is a niche cloud provider that few players think of beside AWS, Azure or Google Cloud.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "ARPANET routing collapse",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "approximate-nearest-neighbor-index",
+ "prompt": "Name an approximate nearest neighbor index",
+ "status": "approved",
+ "current": "additive quantization",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Babenko and Lempitsky (CVPR 2014) generalised product quantization by encoding a vector as the sum of codewords from several full-dimensional codebooks instead of concatenating subspace codewords.",
+   "why": "It is rare enough, but it fails the story half. It is a technical refinement of PQ with nothing remarkable a knowledgeable player would retell, so it is merely obscure: a quantization variant whose reveal gets 'what is that?', not 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "Balanced box-decomposition tree",
+    "kind": "first",
+    "famous_for": "The BBD-tree comes from Arya, Mount, Netanyahu, Silverman and Wu's 'An optimal algorithm for approximate nearest neighbor searching in fixed dimensions' (SODA 1994, JACM 1998), a founding paper of (1+ε)-approximate NN; Mount and Arya's accompanying library is literally named 'ANN'.",
+    "why": "Players reach for HNSW, LSH, Annoy or FAISS. Almost nobody types this 1990s computational-geometry structure, though experts recognise it as one of the field's origins.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Spill tree",
+    "kind": "oddity",
+    "famous_for": "Liu, Moore, Gray and Yang's spill tree (NIPS 2004) deliberately lets sibling nodes overlap, storing points near a split in both children so that search can descend without any backtracking.",
+    "why": "It is a little-known tree variant overshadowed by KD-trees and Annoy, but the idea of an intentionally overlapping tree is a memorable twist.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Cross-polytope LSH",
+    "kind": "feat",
+    "famous_for": "Andoni, Indyk, Laarhoven, Razenshteyn and Schmidt (NIPS 2015) showed that cross-polytope hashing is both theoretically optimal for angular distance and fast in practice; it became the core of the FALCONN library.",
+    "why": "Players type plain LSH or SimHash. The specific hash family behind FALCONN is rarely named outside LSH research.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Balanced box-decomposition tree",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

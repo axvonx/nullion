@@ -1,0 +1,44 @@
+{
+ "cid": "block-cipher",
+ "prompt": "Name a block cipher",
+ "status": "approved",
+ "current": "Khufu",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "When the NSA pressured Xerox not to publish Ralph Merkle's 1989 Khufu and Khafre paper, a reviewer passed a copy to John Gilmore, who posted it to the sci.crypt newsgroup.",
+   "why": "Strongest case against: Khufu appears in Schneier's Applied Cryptography and in this category's own mid-tier examples, so crypto buffs may type it, and its pharaoh name could be its only claim to fame. Still, ordinary tech-literate players reach for AES, DES, Blowfish or Twofish and almost never type Khufu. The NSA-suppression leak story is real and is the kind that gets retold."
+  },
+  "contenders": [
+   {
+    "name": "Khufu",
+    "kind": "other",
+    "famous_for": "When the NSA pressured Xerox not to publish Ralph Merkle's 1989 Khufu and Khafre paper, a reviewer passed a copy to John Gilmore, who posted it to the sci.crypt newsgroup.",
+    "why": "It is known only to readers of cryptography history, and almost no player would type it.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "BassOmatic",
+    "kind": "cautionary",
+    "famous_for": "Phil Zimmermann's own cipher in PGP 1.0, named after a Saturday Night Live sketch, was shown to be weak by Eli Biham and was replaced by IDEA in PGP 2.0.",
+    "why": "Players remember PGP's IDEA, not the homemade cipher that came before it.",
+    "views": 115,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "MacGuffin",
+    "kind": "cautionary",
+    "famous_for": "Bruce Schneier and Matt Blaze's MacGuffin was presented at Fast Software Encryption 1994 and broken by Vincent Rijmen and Bart Preneel at the same workshop.",
+    "why": "It was an experimental design that is now forgotten outside cryptanalysis circles.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Khufu",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

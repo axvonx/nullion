@@ -1,0 +1,44 @@
+{
+ "cid": "consensus-protocol",
+ "prompt": "Name a consensus protocol",
+ "status": "approved",
+ "current": "Bosco",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Bosco (Song and van Renesse, DISC 2008) is an asynchronous Byzantine consensus protocol that decides in a single communication step when there is no contention.",
+   "why": "It is rare, but the case that it is merely obscure wins: its only claim is a technical latency bound, one of many fast-path BFT results. Revealing it would draw 'what is that?' rather than 'great one', and it has no first, failure, oddity or retold anecdote."
+  },
+  "contenders": [
+   {
+    "name": "Synod",
+    "kind": "other",
+    "famous_for": "The Synod protocol is the single-decree core of Lamport's 'The Part-Time Parliament', which presented consensus as the rediscovered law-making of a fictional ancient Greek island's parliament; the paper was submitted around 1990 and only published in 1998.",
+    "why": "Players type 'Paxos' and almost never the paper's own name for the core protocol, but anyone who knows the Paxos legend recognises it on reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Aardvark",
+    "kind": "cautionary",
+    "famous_for": "Aardvark comes from the NSDI 2009 paper 'Making Byzantine Fault Tolerant Systems Tolerate Byzantine Faults', which showed that existing BFT protocols such as PBFT and Zyzzyva could have throughput collapse from a single faulty client or replica.",
+    "why": "It is a research robustness protocol nobody reaches for, yet its paper title is a well-known jab at the BFT field.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Zyzzyva",
+    "kind": "oddity",
+    "famous_for": "Zyzzyva (Kotla et al., SOSP 2007) is a speculative BFT protocol whose name is a genus of tropical weevils, a word often listed as the last entry in English dictionaries.",
+    "why": "Systems researchers know it, but ordinary players never type it; the alphabetical-last-word name makes the reveal memorable.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Synod",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

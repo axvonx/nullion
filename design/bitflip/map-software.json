@@ -1,0 +1,45 @@
+{
+ "cid": "map-software",
+ "prompt": "Name a map app or GIS program",
+ "status": "draft",
+ "current": "Xerox PARC Map Viewer",
+ "current_views": 67,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Built by Steve Putz at Xerox PARC in 1993, it drew maps on the fly from browser requests and is widely cited as the first interactive web mapping application.",
+   "why": "Strongest case against it: it could be seen as a forgotten research demo with an unexciting name. But the 'first web map' claim is a real, checkable origin story, and almost no player would type a 1993 PARC demo when Google Maps and OpenStreetMap are the obvious answers."
+  },
+  "contenders": [
+   {
+    "name": "Xerox PARC Map Viewer",
+    "kind": "first",
+    "famous_for": "Created by Steve Putz at Xerox PARC in 1993, it was one of the first interactive maps on the World Wide Web, rendering maps dynamically per request.",
+    "why": "It is a historical research prototype that is never mentioned outside web-mapping history, so players do not reach for it.",
+    "views": 67,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Terravision",
+    "kind": "other",
+    "famous_for": "ART+COM's 1994 networked virtual globe was the basis of a patent lawsuit against Google over Google Earth; a jury found the patent invalid in 2016, and Netflix dramatized the case in 'The Billion Dollar Code' (2021).",
+    "why": "Players type Google Earth, not the Berlin artists' globe that preceded it. Those who know the Netflix series will enjoy the reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Karttapullautin",
+    "kind": "feat",
+    "famous_for": "A Finnish freeware tool that automatically generates orienteering maps, with contours, vegetation and cliffs, directly from raw lidar point clouds.",
+    "why": "It is known only within the orienteering community, and the Finnish name puts it far from what anyone would guess.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Xerox PARC Map Viewer",
+  "tricky": true,
+  "tricky_why": "The current pick passes as a clean 'first'. However, Terravision's story (a Google Earth patent lawsuit plus a Netflix series) is arguably more memorable when revealed. The owner should decide whether a vivid 'other' story beats a confirmed origin story."
+ },
+ "role": "claude-opus-5-5"
+}

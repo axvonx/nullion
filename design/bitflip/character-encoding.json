@@ -1,0 +1,44 @@
+{
+ "cid": "character-encoding",
+ "prompt": "Name a character encoding",
+ "status": "draft",
+ "current": "Stanford/ITS character set",
+ "current_views": 11,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "An extended ASCII set used at the MIT AI Lab (ITS) and Stanford AI Lab that put extra printable symbols such as Greek letters and logic signs in positions ASCII reserves for control codes.",
+   "why": "It is rare, but the only story is that it has extra symbols, and every vendor set in this list can say that. The extra glyphs are better known as a feature of the Space-cadet keyboard than of this character set, and it overlaps the separate candidate 'Stanford Extended ASCII'. Obscurity is not a story, so it fails the notable half."
+  },
+  "contenders": [
+   {
+    "name": "Chinese telegraph code",
+    "kind": "oddity",
+    "famous_for": "Hong Kong identity cards still print the holder's Chinese name as four-digit Chinese telegraph (commercial) code numbers, a 19th-century telegraph encoding in use today.",
+    "why": "Players reach for GB 2312, Big5 or GBK for Chinese, not a telegraph codebook, though they will enjoy the ID-card fact once revealed.",
+    "views": 1021,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "UTF-1",
+    "kind": "cautionary",
+    "famous_for": "UTF-1, the first multi-byte transformation format for ISO 10646, used bytes in the ASCII range inside multi-byte sequences. That flaw led Ken Thompson and Rob Pike to design UTF-8 in 1992, famously sketched on a diner placemat.",
+    "why": "Everyone types UTF-8 and UTF-16, but almost nobody knows the failed predecessor that made UTF-8 necessary.",
+    "views": 674,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "MouseText",
+    "kind": "oddity",
+    "famous_for": "MouseText added glyphs to the Apple IIc character set, such as a mouse pointer, check mark, hourglass and window-frame pieces, so programs could draw mouse-driven, GUI-like windows entirely in text mode.",
+    "why": "Players who know Apple II character sets would not type this name, but retro fans recognise the text-mode GUI trick on reveal.",
+    "views": 276,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Chinese telegraph code",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

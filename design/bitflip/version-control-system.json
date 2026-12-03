@@ -1,0 +1,45 @@
+{
+ "cid": "version-control-system",
+ "prompt": "Name a version control system",
+ "status": "approved",
+ "current": "Vesta",
+ "current_views": 29,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "Vesta, built at DEC's Systems Research Center by Roy Levin, Allan Heydon and colleagues, combined version control with fully repeatable, cached builds and was used for Alpha microprocessor development at Compaq and later Intel.",
+   "why": "Strongest case against it: few players know it, and you could read its story as just 'a forgotten DEC research system.' The story still holds, because it pioneered hermetic, cached builds a decade before Bazel and was used in real chip design. Players almost never type it."
+  },
+  "contenders": [
+   {
+    "name": "Vesta",
+    "kind": "feat",
+    "famous_for": "Vesta, a DEC SRC system, combined version control with fully repeatable, cached builds and was used to develop Alpha microprocessors at Compaq and Intel.",
+    "why": "Only a research system and chip-design shops used it, so almost no player types it, but anyone who knows Bazel or Nix will enjoy the reveal.",
+    "views": 29,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Piper",
+    "kind": "feat",
+    "famous_for": "Piper is Google's in-house monorepo system, which by 2016 held about 2 billion lines of code and 86 TB across roughly 9 million source files for over 25,000 developers (Potvin and Levenberg, CACM 2016).",
+    "why": "It is internal to Google and never shipped, so players rarely think of it, yet many engineers know the monorepo paper.",
+    "views": 13508,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "BitKeeper",
+    "kind": "cautionary",
+    "famous_for": "When BitMover withdrew the free BitKeeper licence used for the Linux kernel in 2005, Linus Torvalds wrote git within weeks to replace it.",
+    "why": "It has the best story, but the git origin tale is well known, so knowledgeable players may type it and it is weaker on rarity.",
+    "views": 1982,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Vesta",
+  "tricky": true,
+  "tricky_why": "Vesta passes, but its story is modest. BitKeeper's story is far more famous and retold, but players may type it. Piper is a strong, rare feat. The owner should decide whether to keep Vesta or switch to Piper (or to BitKeeper if it proves rare in playtests)."
+ },
+ "role": "claude-opus-5-5"
+}

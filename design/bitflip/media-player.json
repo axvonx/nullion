@@ -1,0 +1,45 @@
+{
+ "cid": "media-player",
+ "prompt": "Name a media player",
+ "status": "approved",
+ "current": "ocp",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Open Cubic Player is the open-sourced continuation of Cubic Player, a 1990s DOS text-mode module and tracker player with built-in oscilloscope and spectrum views, later ported to Linux.",
+   "why": "It is certainly rare, since almost nobody types it. The strongest case against it is that it has no retold story. It has no first, no feat and no famous episode. It is a well-liked demoscene-era tracker player that is still maintained, which makes it obscure rather than storied."
+  },
+  "contenders": [
+   {
+    "name": "SoundJam MP",
+    "kind": "first",
+    "famous_for": "Apple bought SoundJam MP from Casady & Greene's developers in 2000 and turned it into iTunes 1.0, released in January 2001.",
+    "why": "Players type iTunes, not the forgotten Mac shareware it grew out of. Once revealed, the iTunes origin lands immediately.",
+    "views": 571,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Audion",
+    "kind": "other",
+    "famous_for": "Panic's Mac MP3 player Audion was in talks with Apple to become Apple's jukebox, but Apple bought SoundJam instead, a story Cabel Sasser later told in 'The True Story of Audion'.",
+    "why": "It is a niche classic Mac app that few players reach for, but the near-miss iTunes story is widely retold among Mac and indie-dev people.",
+    "views": 232,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "WinPlay3",
+    "kind": "first",
+    "famous_for": "WinPlay3, released by Fraunhofer IIS in 1995, was the first real-time MP3 player for Windows PCs.",
+    "why": "Fraunhofer is known for inventing MP3, but almost nobody remembers or types the name of its own player.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "SoundJam MP",
+  "tricky": true,
+  "tricky_why": "SoundJam MP and Audion tell the same iTunes-origin story from two sides. SoundJam is the winner that became iTunes, and Audion is the famous near-miss with a beloved retelling. The owner should pick which side to feature, or use WinPlay3 to avoid the duplication."
+ },
+ "role": "claude-opus-5-5"
+}

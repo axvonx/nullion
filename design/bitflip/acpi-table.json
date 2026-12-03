@@ -1,0 +1,44 @@
+{
+ "cid": "acpi-table",
+ "prompt": "Name an ACPI table",
+ "status": "approved",
+ "current": "PMTT",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "PMTT (Platform Memory Topology Table) describes the physical memory device topology (sockets, controllers, DIMMs) to the OS.",
+   "why": "It is rare, but its only distinction is obscurity. It is a niche topology table with no first, feat, oddity, failure or retold anecdote attached, so revealing it gets 'what is that?' rather than 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "WPBT",
+    "kind": "cautionary",
+    "famous_for": "The Windows Platform Binary Table lets firmware hand Windows an executable to run at every boot; Lenovo used it in 2015 (Lenovo Service Engine) to reinstall its software even after a clean Windows install, and Eclypsium showed in 2021 that Windows would accept WPBT binaries signed with revoked or expired certificates.",
+    "why": "Almost no player knows a Windows-specific firmware injection table, but security-minded players recognise the Lenovo rootkit-style scandal instantly once revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "SLIC",
+    "kind": "other",
+    "famous_for": "The Software Licensing Description Table carries an OEM's marker for offline Windows Vista/7 activation, and 'SLIC loaders' and BIOS mods that faked it became the standard way to pirate Windows 7.",
+    "why": "Players naming ACPI tables reach for DSDT/FADT/MADT, not licensing tables; the piracy-scene story makes it recognisable on reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "MSDM",
+    "kind": "oddity",
+    "famous_for": "The MSDM table embeds the machine's Windows 8+ product key in firmware, which is why OEM PCs since Windows 8 ship without a product-key sticker and Windows activates automatically on reinstall.",
+    "why": "Rarely typed by players, and the missing-COA-sticker explanation is a satisfying reveal, though less dramatic than WPBT or SLIC.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "WPBT",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

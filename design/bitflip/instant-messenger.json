@@ -1,0 +1,45 @@
+{
+ "cid": "instant-messenger",
+ "prompt": "Name an instant messenger",
+ "status": "approved",
+ "current": "BitlBee",
+ "current_views": 84,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "BitlBee is a gateway that presents IM networks such as MSN, AIM, Jabber and Twitter as an IRC server, so your buddy list appears as users in an IRC channel (&bitlbee) and you chat with them from an IRC client.",
+   "why": "Case against: among Linux/IRC users it is a well-known tool that power users might type, and as a gateway daemon it sits close to the 'IM server software' Out line. Still, an ordinary player almost never types it, people chatted through it as a client, and the IM-as-IRC trick is a real, retellable oddity rather than mere obscurity."
+  },
+  "contenders": [
+   {
+    "name": "BitlBee",
+    "kind": "oddity",
+    "famous_for": "BitlBee is a gateway that presents IM networks such as MSN, AIM and Jabber as an IRC server, so contacts appear as IRC users in the &bitlbee channel.",
+    "why": "Known only to terminal/IRC enthusiasts; mainstream players reach for ICQ, AIM or WhatsApp.",
+    "views": 84,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Zephyr",
+    "kind": "first",
+    "famous_for": "Zephyr was built at MIT's Project Athena in the late 1980s as one of the earliest Internet instant-messaging and presence systems, and MIT still runs it.",
+    "why": "Almost nobody outside MIT has used it, yet a knowledgeable player recognises it as a pre-ICQ pioneer once revealed.",
+    "views": 220,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Digsby",
+    "kind": "cautionary",
+    "famous_for": "In 2009 Digsby was found to bundle a 'research module' that sold users' idle CPU time to Plura Processing for distributed computing, causing a backlash.",
+    "why": "A short-lived multi-network client few remember by name, but the CPU-harvesting scandal is a memorable lesson.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "BitlBee",
+  "tricky": true,
+  "tricky_why": "BitlBee passes and is the confirmed pick, but Zephyr has a stronger story (an IM pioneer predating ICQ by about a decade) with comparable rarity, and it sits squarely in scope, whereas BitlBee is a gateway close to the server-software Out line. Owner should decide whether to keep BitlBee or switch to Zephyr."
+ },
+ "role": "claude-opus-5-5"
+}

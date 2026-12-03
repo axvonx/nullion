@@ -1,0 +1,45 @@
+{
+ "cid": "git-hosting-service",
+ "prompt": "Name a git hosting service",
+ "status": "approved",
+ "current": "GForge",
+ "current_views": 257,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "GForge was forked in 2002 by former SourceForge lead developer Tim Perdue from SourceForge's own code after VA Software stopped releasing it as open source. GForge later went commercial too, which led to the FusionForge fork.",
+   "why": "Strongest case against: the story is really SourceForge's, and FusionForge can claim the same lineage, so GForge may read as an obscure forge with borrowed history. But almost nobody types GForge, and the SourceForge-fork story is checkable and retold, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "GForge",
+    "kind": "other",
+    "famous_for": "GForge was forked in 2002 from SourceForge's code by former SourceForge developer Tim Perdue after VA Software stopped releasing that code as open source.",
+    "why": "Few players remember the forge-software generation that came before GitHub.",
+    "views": 257,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "repo.or.cz",
+    "kind": "first",
+    "famous_for": "repo.or.cz, run by git contributor Petr Baudiš, was one of the first public git hosting sites and was running before GitHub launched in 2008.",
+    "why": "It is a bare Czech domain name that only old-time git users would recall.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Kiln",
+    "kind": "oddity",
+    "famous_for": "Fog Creek's Kiln began as a Mercurial host, and its 2013 'Harmony' release let the same repository be pushed and pulled with both Git and Mercurial.",
+    "why": "It was a niche paid product from the makers of FogBugz, rarely remembered as a git host.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "GForge",
+  "tricky": true,
+  "tricky_why": "GForge passes, but its story is really about SourceForge. repo.or.cz has a story about git hosting itself: it was a public git host before GitHub existed. The owner should decide whether to keep GForge or switch to repo.or.cz."
+ },
+ "role": "claude-opus-5-5"
+}

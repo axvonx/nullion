@@ -1,0 +1,45 @@
+{
+ "cid": "programming-paradigm",
+ "prompt": "Name a programming paradigm",
+ "status": "approved",
+ "current": "Choreographic programming",
+ "current_views": 360,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "Choreographic programming lets you write one global program describing every participant's messages. It is then compiled by endpoint projection into separate per-participant programs that are deadlock-free by construction (Carbone & Montesi, POPL 2013, 'Deadlock-freedom-by-design').",
+   "why": "Strongest case against it: it is a recent academic niche, and its 'story' is a technical guarantee rather than a retold anecdote, so it could be dismissed as merely obscure. Still, players essentially never type it, and the payoff is striking and checkable: a whole class of concurrency bugs is ruled out by how the program is written. That passes both halves, if not by a wide margin."
+  },
+  "contenders": [
+   {
+    "name": "Choreographic programming",
+    "kind": "feat",
+    "famous_for": "A single global description of a multi-party protocol is compiled into per-participant code that is guaranteed deadlock-free by construction (Carbone & Montesi, POPL 2013).",
+    "why": "A recent research paradigm (the term is from Montesi's 2013 PhD work) that is almost never typed outside the programming-languages research community.",
+    "views": 360,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Function-level programming",
+    "kind": "other",
+    "famous_for": "John Backus, who led the team that created Fortran, used his 1977 Turing Award lecture 'Can Programming Be Liberated from the von Neumann Style?' to argue for function-level programming over the imperative style he had helped popularise.",
+    "why": "Players type 'functional' rather than this term, yet the Backus story is widely retold and instantly appreciated once revealed.",
+    "views": 234,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Total functional programming",
+    "kind": "oddity",
+    "famous_for": "In total functional programming every program must terminate, so David Turner's 2004 proposal deliberately gives up Turing completeness.",
+    "why": "A rare academic term that players don't type, with a surprising twist: a language that is weaker on purpose.",
+    "views": 469,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Choreographic programming",
+  "tricky": true,
+  "tricky_why": "The current pick passes, but its story is a technical guarantee. Function-level programming has a far more retellable story: Fortran's creator turned against the von Neumann style in his Turing Award lecture. The owner should decide whether to keep the confirmed pick or switch to the stronger anecdote."
+ },
+ "role": "claude-opus-5-5"
+}

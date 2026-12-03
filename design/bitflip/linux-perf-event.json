@@ -1,0 +1,44 @@
+{
+ "cid": "linux-perf-event",
+ "prompt": "Name a Linux perf event",
+ "status": "approved",
+ "current": "uncore_imc/cas_count_read/",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "uncore_imc/cas_count_read/ counts DRAM column-address-strobe read commands at the Intel integrated memory controller, so multiplying it by 64 bytes gives memory read bandwidth.",
+   "why": "It passes on rarity, since players won't type a PMU/event path. But its only 'story' is a measurement recipe, and that is a use, not a first, feat, oddity or lesson. Revealing it prompts 'what is that?', not 'great one'. It is merely obscure, and its sibling cas_count_write is interchangeable with it."
+  },
+  "contenders": [
+   {
+    "name": "dummy",
+    "kind": "oddity",
+    "famous_for": "perf_event_open(2) documents PERF_COUNT_SW_DUMMY as 'a placeholder event that counts nothing'; it exists so perf can collect side-band records such as mmap and comm without counting anything.",
+    "why": "Nobody names a do-nothing event when asked for a perf event, yet 'a counter that never counts' gets an instant knowing grin when revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "power/energy-pkg/",
+    "kind": "cautionary",
+    "famous_for": "Intel's RAPL package-energy counter, which this event reads, was abused by the 2020 PLATYPUS attack (CVE-2020-8694/8695) to leak secrets such as SGX keys from power readings, after which Linux restricted the powercap energy counters to root.",
+    "why": "Players reach for cycles, cache-misses and page-faults; an energy counter written in PMU path syntax is rarely typed, but the side-channel story is well known among security-minded players.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "emulation-faults",
+    "kind": "oddity",
+    "famous_for": "perf_event_open(2) says this software event counts instructions that the kernel traps and emulates for user space because the CPU does not implement them.",
+    "why": "It is an obscure generic software event that is rarely typed; the 'kernel pretends to be the CPU' angle is mildly fun but thinner than the other two.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "dummy",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,36 @@
+{
+ "cid": "computational-geometry-algorithm",
+ "prompt": "Name a computational geometry algorithm",
+ "status": "approved",
+ "current": "Bykat's algorithm",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Bykat's 1978 convex hull algorithm is an independent rediscovery of the divide-and-conquer recursive-partition idea that Eddy published in 1977 and that later became known as Quickhull.",
+   "why": "It is rare, since almost nobody types it, but its only distinction is being one of several independent co-discoveries of Quickhull under a lesser-known name. That is obscurity rather than a story: there is no first, feat, oddity or retold anecdote, and a revealed player would think 'what is that?' rather than 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "Chazelle's triangulation",
+    "kind": "feat",
+    "famous_for": "Bernard Chazelle's 1991 algorithm triangulates a simple polygon in linear time, settling a major open problem, yet it is so intricate that it is widely described as never having been practically implemented.",
+    "why": "Players reach for ear clipping, Delaunay or Bowyer–Watson. Chazelle's result is known mainly to theory specialists, but those who know it recognise it instantly as the famous theoretically optimal, practically unimplementable algorithm.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Kirkpatrick–Seidel algorithm",
+    "kind": "oddity",
+    "famous_for": "Kirkpatrick and Seidel published their output-sensitive O(n log h) planar convex hull algorithm in 1986 under the paper title 'The Ultimate Planar Convex Hull Algorithm?'.",
+    "why": "Hull answers cluster on Graham scan, Jarvis march, Quickhull and sometimes Chan's algorithm. Kirkpatrick–Seidel is rarely typed, but its cheeky title is a well-known piece of computational-geometry lore.",
+    "views": 105,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Chazelle's triangulation",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

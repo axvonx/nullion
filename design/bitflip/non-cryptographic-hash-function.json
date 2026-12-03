@@ -1,0 +1,44 @@
+{
+ "cid": "non-cryptographic-hash-function",
+ "prompt": "Name a non-cryptographic hash function",
+ "status": "approved",
+ "current": "MeowHash",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "Meow Hash was built by Casey Muratori's Molly Rocket around x86 AES-NI instructions to hash game assets very fast, and after Peter Schmidt-Nielsen published a cryptanalysis of it in 2019, its security claims were withdrawn and the design was revised.",
+   "why": "The case against it: the speed story only means something to people who follow Handmade Hero, and Muratori's fans are exactly the players who might type it to show off. Still, almost nobody else reaches for it, and the arc of a famous developer's fast hash, its public break and the retraction is a real story a knowledgeable player enjoys, not mere obscurity."
+  },
+  "contenders": [
+   {
+    "name": "MeowHash",
+    "kind": "cautionary",
+    "famous_for": "Meow Hash was Molly Rocket's AES-NI-based fast hash; after Peter Schmidt-Nielsen's 2019 cryptanalysis, its security claims were withdrawn.",
+    "why": "Known mainly inside the Handmade Hero community; ordinary players reach for CRC-32, MurmurHash or xxHash.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Toeplitz Hash Algorithm",
+    "kind": "oddity",
+    "famous_for": "The Toeplitz hash is the function Microsoft's Receive Side Scaling specification has network cards compute in hardware, so that incoming packets are spread across CPU cores.",
+    "why": "It lives in NIC datasheets and kernel networking code, so almost no player thinks of it as a named hash.",
+    "views": 165,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "PJW hash",
+    "kind": "other",
+    "famous_for": "Peter J. Weinberger's (the W in AWK) PJW hash is the basis of the ELF symbol hash function defined in the System V ABI.",
+    "why": "Compiler-textbook lore that few players remember by name, unlike djb2 or FNV.",
+    "views": 111,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "MeowHash",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

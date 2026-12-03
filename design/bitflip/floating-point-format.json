@@ -1,0 +1,44 @@
+{
+ "cid": "floating-point-format",
+ "prompt": "Name a floating-point format",
+ "status": "approved",
+ "current": "DLFloat",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "DLFloat is IBM Research's 16-bit deep-learning format, with 1 sign bit, 6 exponent bits and 9 fraction bits and no subnormals; it was later used as DLFLOAT16 by the IBM z16 mainframe's on-chip AI accelerator.",
+   "why": "It is rare: almost no player would type it. Its only hook is a vendor-specific bit split plus its use on a mainframe AI accelerator, which is a minor variant among many ML formats rather than a first, feat, oddity or lesson. A knowledgeable player would react with 'what is that?', so it is obscure without a story."
+  },
+  "contenders": [
+   {
+    "name": "Microsoft Binary Format",
+    "kind": "other",
+    "famous_for": "Monte Davidoff, a Harvard student recruited by Bill Gates and Paul Allen, wrote the floating-point math package for the 1975 Altair BASIC, Microsoft's first product, and MBF descends from it.",
+    "why": "Players reach for IEEE names, bfloat16 or VAX, and rarely for the pre-IEEE format inside Microsoft BASIC. Its origin in Microsoft's first product is a story that people in the field retell.",
+    "views": 334,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Radiance RGBE",
+    "kind": "first",
+    "famous_for": "Greg Ward created the RGBE shared-exponent pixel encoding for his Radiance lighting simulation system in the 1980s; it was the basis of the .hdr file, widely considered the first high-dynamic-range image format.",
+    "why": "It is a graphics file encoding that most players would not think of as a floating-point format, so it is almost never typed, yet it is recognisable once revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "PowerPC double-double",
+    "kind": "oddity",
+    "famous_for": "On PowerPC Linux and AIX, C's long double was for years not an IEEE format but a pair of doubles with irregular precision, and Linux on POWER later had to migrate long double to IEEE binary128.",
+    "why": "Players who know double-double rarely tie it to a whole platform ABI, so this platform-specific name is seldom typed.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Microsoft Binary Format",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

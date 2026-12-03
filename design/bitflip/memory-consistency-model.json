@@ -1,0 +1,45 @@
+{
+ "cid": "memory-consistency-model",
+ "prompt": "Name a memory consistency model",
+ "status": "approved",
+ "current": "Entry consistency",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Entry consistency, introduced by Bershad, Zekauskas and Sawdon in 1993 for the Midway distributed shared memory system, requires the programmer to bind every shared variable to a specific lock, and acquiring that lock makes only its bound data consistent.",
+   "why": "Rare: it is a 1990s software-DSM model that almost no player outside the research literature would type. Strongest case against it: it is just an obscure academic variant of release consistency. However, its rule of binding data to locks is a genuine oddity that a knowledgeable player recognises once revealed, so it passes, though thinly."
+  },
+  "contenders": [
+   {
+    "name": "Entry consistency",
+    "kind": "oddity",
+    "famous_for": "Entry consistency (Bershad, Zekauskas and Sawdon, 1993, Midway DSM) requires every shared variable to be explicitly bound to a synchronization object, and only the data bound to the acquired lock is made consistent.",
+    "why": "It exists only in the distributed-shared-memory literature and players reach for sequential consistency, TSO or language models instead.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Original Java memory model",
+    "kind": "cautionary",
+    "famous_for": "Bill Pugh showed that Java's original 1996 memory model (JLS chapter 17) was fatally flawed: it forbade common compiler optimizations and let final fields such as String contents appear to change. JSR-133 replaced it in Java 5 in 2004.",
+    "why": "Players type 'Java memory model' and mean the current JSR-133 model. Few think to name the broken original as a distinct model.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "DRF-0",
+    "kind": "first",
+    "famous_for": "DRF-0 (Adve and Hill, 1990) introduced the guarantee that data-race-free programs see sequential consistency, the idea that later became the basis of the Java and C++11 memory models.",
+    "why": "It is a research-paper name that only memory-model specialists would type.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Entry consistency",
+  "tricky": true,
+  "tricky_why": "Entry consistency passes, but its story is a thin design oddity. The Original Java memory model has a much stronger, widely retold cautionary story (Pugh's 'fatally flawed' finding and the JSR-133 rewrite). It is arguably still rare as a distinct answer, but some players may count it as a near-duplicate of 'Java memory model'. The owner must decide whether to keep the confirmed pick or switch to the better story."
+ },
+ "role": "claude-opus-5-5"
+}

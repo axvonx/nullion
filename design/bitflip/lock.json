@@ -1,0 +1,44 @@
+{
+ "cid": "lock",
+ "prompt": "Name a type of lock",
+ "status": "approved",
+ "current": "fissile lock",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Fissile locks (Dave Dice and Alex Kogan, 2020) pair a test-and-set fast path with an MCS-style outer lock, so the lock 'splits' under contention.",
+   "why": "It is certainly rare, since almost no player would type it. Its strongest case is that it has no story. The fission name is only a pun, and the design is one more hybrid fast-path/queue variant among many from the same authors. Revealing it would prompt 'what is that?', not 'oh, great one'."
+  },
+  "contenders": [
+   {
+    "name": "Priority inheritance",
+    "kind": "cautionary",
+    "famous_for": "In 1997, priority inversion on a VxWorks mutex kept resetting NASA's Mars Pathfinder lander on Mars. Engineers fixed it remotely by uploading a patch that turned on the mutex's priority-inheritance option.",
+    "why": "Players asked for a type of lock reach for mutex, spinlock or semaphore, not a locking protocol. Yet the Pathfinder story is one that knowledgeable players love to retell.",
+    "views": 190,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Redlock",
+    "kind": "other",
+    "famous_for": "Redis creator antirez designed Redlock, a distributed lock algorithm. Martin Kleppmann published a well-known 2016 critique arguing it is unsafe, and antirez replied with a public rebuttal, 'Is Redlock safe?'.",
+    "why": "It is a vendor-specific algorithm that few players would name. Its debate is a well-known episode in distributed-systems circles.",
+    "views": null,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Malthusian lock",
+    "kind": "oddity",
+    "famous_for": "Dave Dice's Malthusian locks (EuroSys 2017) are named after Malthus's population theory. They deliberately cull surplus waiting threads into a passive set, becoming intentionally unfair to raise throughput.",
+    "why": "It is a research lock that is almost never typed. Its oddity is a lock that improves performance by starving some threads on purpose.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Priority inheritance",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "apple-macintosh-model",
+ "prompt": "Name an Apple Macintosh model",
+ "status": "approved",
+ "current": "Macintosh XL",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "The Macintosh XL was a rebadged Lisa 2/10 that ran Mac software through the MacWorks emulator. Because the Lisa's pixels were not square, Mac graphics looked stretched until Apple released a screen-modification kit.",
+   "why": "Merely obscure: it is a Lisa with a new badge, so one could call it a footnote and not a real Mac. Not rare: Lisa enthusiasts know it. But almost no player types it when asked for a Mac model, and the story of a Lisa pretending to be a Mac, with its distorted pixels, is a real one that people like to hear."
+  },
+  "contenders": [
+   {
+    "name": "Macintosh XL",
+    "kind": "oddity",
+    "famous_for": "A rebadged Lisa 2/10 that ran Macintosh software under MacWorks emulation and needed a hardware kit to fix its non-square pixels.",
+    "why": "Players think of it as a Lisa, not a Mac, so they almost never type it.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "PowerBook 5300",
+    "kind": "cautionary",
+    "famous_for": "In 1995, pre-release units with lithium-ion batteries caught fire, which forced Apple to ship it with nickel-metal-hydride batteries and earned it the nickname \"HindenBook\".",
+    "why": "A mid-90s PowerBook model number that few players remember unprompted.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Macintosh TV",
+    "kind": "oddity",
+    "famous_for": "Apple's 1993 Mac with a built-in TV tuner came in a black case, and only about 10,000 units were made.",
+    "why": "A short-lived niche model that is rarely remembered.",
+    "views": 740,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Macintosh XL",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

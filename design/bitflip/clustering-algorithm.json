@@ -1,0 +1,45 @@
+{
+ "cid": "clustering-algorithm",
+ "prompt": "Name a clustering algorithm",
+ "status": "approved",
+ "current": "BIRCH",
+ "current_views": 147,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "The 1996 SIGMOD paper by Zhang, Ramakrishnan and Livny that introduced BIRCH won the SIGMOD Test of Time Award in 2006, and BIRCH clusters a very large database in a single scan using a compact CF-tree summary.",
+   "why": "The case against it is real. BIRCH is a scikit-learn class and a staple of data-mining textbooks (Han & Kamber), so ML-literate players do type it, and its single-scan, memory-bounded design is an engineering merit rather than a retold story. Still, casual players reach for k-means, DBSCAN or hierarchical clustering and rarely recall BIRCH, and the award-winning, database-scale origin is a checkable fact, so it narrowly passes."
+  },
+  "contenders": [
+   {
+    "name": "BIRCH",
+    "kind": "other",
+    "famous_for": "BIRCH's 1996 SIGMOD paper won the SIGMOD Test of Time Award in 2006 for clustering very large databases in a single pass using a CF-tree.",
+    "why": "Players think of k-means and DBSCAN first, and BIRCH is known mainly to database and data-mining people.",
+    "views": 147,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Brown clustering",
+    "kind": "other",
+    "famous_for": "Brown clustering was published in 1992 by an IBM speech group that included Peter F. Brown and Robert Mercer, who later left IBM for the hedge fund Renaissance Technologies and went on to lead it.",
+    "why": "It is a niche NLP word-class algorithm that general players almost never name, yet its link to Renaissance Technologies makes knowledgeable players react.",
+    "views": 162,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Jenks natural breaks",
+    "kind": "oddity",
+    "famous_for": "The cartographer George Jenks devised Jenks natural breaks to choose class breaks for choropleth maps, and it is the default classification method in Esri's ArcGIS.",
+    "why": "It comes from cartography rather than machine learning, so trivia players almost never think of it as a clustering algorithm.",
+    "views": 1129,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "BIRCH",
+  "tricky": true,
+  "tricky_why": "BIRCH passes, but its story (a test-of-time award and single-scan efficiency) is thin, and some ML players type it. Brown clustering has a stronger story through its authors' path from IBM to Renaissance Technologies, and it is rarer. The owner should decide whether to keep the confirmed BIRCH or switch to Brown clustering."
+ },
+ "role": "claude-opus-5-5"
+}

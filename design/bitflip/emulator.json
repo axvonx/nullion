@@ -1,0 +1,45 @@
+{
+ "cid": "emulator",
+ "prompt": "Name an emulator",
+ "status": "approved",
+ "current": "PearPC",
+ "current_views": 293,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "PearPC, released in 2004, let people boot PowerPC Mac OS X on ordinary x86 PCs, before Apple switched to Intel, though it ran many times slower than real hardware.",
+   "why": "Strongest case against: it is a mid-2000s Linux/Windows hobby curiosity, and to many players it is just one more obscure PowerPC emulator, beside SheepShaver and QEMU. But players almost never type it, and 'Mac OS X on a PC before the Intel switch' is a real feat that knowledgeable players recognise, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "PearPC",
+    "kind": "feat",
+    "famous_for": "PearPC, released in 2004, let people boot PowerPC Mac OS X on ordinary x86 PCs, before Apple switched to Intel.",
+    "why": "A forgotten 2004 project; players reach for QEMU or SheepShaver instead.",
+    "views": 293,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Connectix Virtual Game Station",
+    "kind": "other",
+    "famous_for": "In Sony Computer Entertainment v. Connectix (9th Cir. 2000), the court held that copying the PlayStation BIOS to reverse-engineer it was fair use, a landmark ruling for emulation; Sony then bought the product and discontinued it.",
+    "why": "A short-lived commercial Mac/PC product from 1999 to 2001 that players almost never name, though its court case is retold widely.",
+    "views": 998,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "UltraHLE",
+    "kind": "feat",
+    "famous_for": "UltraHLE (1999) used high-level emulation to run Nintendo 64 games such as Ocarina of Time at playable speed on PCs while the N64 was still on sale, and its authors stopped development within days of its release.",
+    "why": "Long dead and superseded by Project64 and Mupen64Plus, so players never type it.",
+    "views": 616,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "PearPC",
+  "tricky": true,
+  "tricky_why": "PearPC passes, but Connectix Virtual Game Station has the stronger, more retold story: a landmark fair-use ruling on reverse engineering, after which Sony bought and killed the product. The owner should decide whether to keep PearPC or switch to VGS."
+ },
+ "role": "claude-opus-5-5"
+}

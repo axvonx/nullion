@@ -1,0 +1,44 @@
+{
+ "cid": "assistive-technology",
+ "prompt": "Name an assistive or accessibility technology",
+ "status": "approved",
+ "current": "Gnopernicus",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Gnopernicus was an early GNOME screen reader and magnifier, developed by BAUM Retec, that was superseded by Orca in the mid-2000s.",
+   "why": "It is rare, but the strongest case against it holds: its only story is that it preceded Orca. That is a minor lineage note, not a first, feat or oddity a knowledgeable player would enjoy. It is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "Optophone",
+    "kind": "first",
+    "famous_for": "Invented by Edmund Fournier d'Albe in 1913, the optophone scanned printed text and turned the letters into musical tones that a blind reader learned to recognise, making it one of the first reading machines for the blind.",
+    "why": "It is a pre-computer historical device that players reaching for screen readers or OS features would never think to type, yet it is a well-documented origin story.",
+    "views": 360,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Brainport",
+    "kind": "oddity",
+    "famous_for": "BrainPort, rooted in Paul Bach-y-Rita's sensory-substitution research, turns a head-worn camera's image into electrical patterns on an electrode array placed on the tongue, so blind users 'see with their tongue'; the BrainPort V100 received FDA clearance in 2015.",
+    "why": "It is a niche medical device that players almost never name, but the tongue-vision twist lands instantly when revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "EyeWriter",
+    "kind": "other",
+    "famous_for": "EyeWriter was a low-cost, open-source eye-tracking system built in 2009 by Graffiti Research Lab and Free Art and Technology Lab members so that graffiti artist Tony 'Tempt One' Quan, paralysed by ALS, could draw graffiti again with his eyes.",
+    "why": "It is a one-off open-source art project, unknown to most players, with a memorable human story.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Optophone",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

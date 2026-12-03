@@ -1,0 +1,45 @@
+{
+ "cid": "cache-replacement-policy",
+ "prompt": "Name a cache replacement policy",
+ "status": "approved",
+ "current": "LeCaR",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "LeCaR (Vietri et al., HotStorage 2018) uses online regret minimisation to switch between only two experts, LRU and LFU.",
+   "why": "It is rare, since almost no player would type it. But its notable trait is only a design detail in a workshop paper. There is no first, feat, failure or retold anecdote, so revealing it would get 'what is that?' rather than 'great one'. It is obscure, not storied."
+  },
+  "contenders": [
+   {
+    "name": "2Q",
+    "kind": "other",
+    "famous_for": "PostgreSQL 8.0.2 replaced its ARC buffer replacement with 2Q because IBM held a patent on ARC, and 8.1 then moved to clock sweep.",
+    "why": "Players who know caches reach for LRU, LFU, CLOCK or ARC first. 2Q is a 1994 database paper that few type, yet the patent episode is well known among Postgres people.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "ARC",
+    "kind": "other",
+    "famous_for": "ARC is patented by IBM, which led PostgreSQL to remove it shortly after it shipped in 8.0, while ZFS adopted it as the core of its cache.",
+    "why": "It has the strongest story, but it is fairly well known through ZFS and is likely typed by knowledgeable players, so it is weak on rarity.",
+    "views": 527,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Pseudo-LIFO",
+    "kind": "oddity",
+    "famous_for": "Pseudo-LIFO (Chaudhuri, MICRO 2009) evicts lines near the top of the fill stack, meaning recently filled ones, the opposite of LRU's intuition, and still beats LRU on last-level caches.",
+    "why": "It is a hardware research policy that almost no one types. Its counter-intuitive premise is the hook, but it is not a widely retold story.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "2Q",
+  "tricky": true,
+  "tricky_why": "LeCaR fails because it is obscure without a story. The best story, IBM's ARC patent driving PostgreSQL away from ARC, belongs mainly to ARC, which is probably too well known. 2Q carries the same story but sits in a fairly common tier. The owner must decide whether 2Q is rare enough, or accept ARC despite its rarity, or take Pseudo-LIFO's thinner oddity."
+ },
+ "role": "claude-opus-5-5"
+}

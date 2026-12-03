@@ -1,0 +1,44 @@
+{
+ "cid": "bug",
+ "prompt": "Name a type of bug",
+ "status": "approved",
+ "current": "moth",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "On 9 September 1947, operators of the Harvard Mark II found a moth trapped in a relay and taped it into the logbook with the note \"First actual case of bug being found\"; the page is now held by the Smithsonian.",
+   "why": "Case against: the Grace Hopper moth story is among the best-known anecdotes in computing, so it may be too famous to count as a surprise, and \"moth\" sits awkwardly as a type of bug. Rebuttal: players asked for a type of bug type defect classes such as off-by-one, race condition or memory leak, and almost none would type \"moth\". The story is real and checkable, and when \"moth\" is revealed players recognise it at once and enjoy it. The scope spec lists moth explicitly, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "moth",
+    "kind": "other",
+    "famous_for": "On 9 September 1947, operators of the Harvard Mark II taped a moth found in a relay into the logbook as the \"First actual case of bug being found\"; the page is now held by the Smithsonian.",
+    "why": "Players answer with defect classes, not the literal insect, so almost no one types it, yet everyone recognises the story when it is revealed.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Sorcerer's Apprentice syndrome",
+    "kind": "cautionary",
+    "famous_for": "RFC 1123 (1989) names a TFTP flaw in which a delayed packet triggers a duplicate acknowledgement, after which every later packet is sent twice. The name comes from the runaway enchanted brooms in the Sorcerer's Apprentice.",
+    "why": "It is a protocol-folklore name that is known mainly to networking veterans and is almost never typed.",
+    "views": 279,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "GPS week number rollover",
+    "kind": "cautionary",
+    "famous_for": "GPS broadcasts the week number in a 10-bit field that wraps every 1024 weeks; the rollovers on 21 August 1999 and 6 April 2019 sent some older receivers to the wrong date.",
+    "why": "Players reach for Y2K or Y2038 as the date-overflow answer, so this lesser-known real-world case is rarely typed.",
+    "views": 1623,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "moth",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

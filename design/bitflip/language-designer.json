@@ -1,0 +1,45 @@
+{
+ "cid": "language-designer",
+ "prompt": "Name a programming language designer",
+ "status": "draft",
+ "current": "Kateryna Yushchenko",
+ "current_views": 245,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Kateryna Yushchenko designed the Address programming language in Kyiv in 1955, one of the first high-level languages, and its indirect addressing anticipated the pointer.",
+   "why": "The case against: she could seem merely obscure, a Soviet name few players know, and the pointer story is less well known than Hopper's compiler. But almost no player would type her, and 'invented pointers before pointers existed' is a real first that a knowledgeable player enjoys once it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "Kateryna Yushchenko",
+    "kind": "first",
+    "famous_for": "Kateryna Yushchenko designed the Address programming language in 1955 for the MESM-era Soviet computers, and it introduced indirect addressing, a precursor of pointers.",
+    "why": "Soviet pioneers are almost never typed; players reach for Hopper, Backus or McCarthy instead.",
+    "views": 245,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Kathleen Booth",
+    "kind": "first",
+    "famous_for": "Kathleen Booth is credited with inventing the first assembly language, for the ARC computer at Birkbeck College around 1947.",
+    "why": "Players type Hopper for early-language pioneers; Booth is little known even though everyone uses what she started.",
+    "views": 1828,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Hundred Rabbits",
+    "kind": "oddity",
+    "famous_for": "Hundred Rabbits, a two-person collective living on a sailboat, designed the Uxn virtual machine and its Uxntal assembly language to run on salvaged, low-power hardware while at sea.",
+    "why": "It is a niche indie collective that only small-computing enthusiasts know, so almost nobody would think of it.",
+    "views": 763,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Kateryna Yushchenko",
+  "tricky": true,
+  "tricky_why": "Kathleen Booth (inventor of assembly language) has an equally strong and perhaps more instantly graspable first; the owner should decide whether to keep Yushchenko's pointer origin or swap to Booth."
+ },
+ "role": "claude-opus-5-5"
+}

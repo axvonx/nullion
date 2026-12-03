@@ -1,0 +1,36 @@
+{
+ "cid": "fft-algorithm",
+ "prompt": "Name an FFT algorithm",
+ "status": "approved",
+ "current": "Cyclotomic fast Fourier transform",
+ "current_views": 94,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "The cyclotomic FFT is a finite-field DFT method proposed by Trifonov and Fedorenko around 2003 for Reed-Solomon-style coding, built on cyclotomic decomposition to reduce multiplications.",
+   "why": "It clears the rarity bar easily, since almost no player would type it. Its only claim is a modest operation-count reduction in a niche coding-theory application. It has no first, feat, oddity or cautionary tale a player would retell, so it is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "Irrational base discrete weighted transform",
+    "kind": "feat",
+    "famous_for": "Crandall and Fagin's 1994 IBDWT does multiplication modulo a Mersenne number without zero-padding, and it is the FFT at the heart of GIMPS's Prime95, which has found every record Mersenne prime since 1996.",
+    "why": "Players type Cooley-Tukey or radix-2; this sits in prime-hunting folklore rather than signal-processing textbooks, yet the GIMPS link makes it instantly enjoyable once revealed.",
+    "views": 0,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Danielson-Lanczos algorithm",
+    "kind": "first",
+    "famous_for": "Danielson and Lanczos published a recursive halving FFT in 1942 for X-ray crystallography computations, 23 years before Cooley and Tukey's 1965 paper.",
+    "why": "Most players credit the FFT to Cooley-Tukey and never name the earlier discovery, though Numerical Recipes readers may recognise it, which makes it slightly less rare than the IBDWT.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Irrational base discrete weighted transform",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

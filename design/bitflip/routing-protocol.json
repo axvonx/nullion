@@ -1,0 +1,36 @@
+{
+ "cid": "routing-protocol",
+ "prompt": "Name a routing protocol",
+ "status": "approved",
+ "current": "Collection Tree Protocol",
+ "current_views": 16,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Collection Tree Protocol is TinyOS's standard data-collection protocol; its 2009 SenSys paper (Gnawali et al.) reported 90-99.9% delivery across a dozen testbeds.",
+   "why": "Players almost never type it, but it is merely obscure. Its only claim to note is a strong benchmark in a sensor-network paper, which is not a story a knowledgeable player would recognise and enjoy."
+  },
+  "contenders": [
+   {
+    "name": "DCN Hello",
+    "kind": "first",
+    "famous_for": "David Mills' HELLO protocol (RFC 891) ran on the Fuzzball routers of the original 1986 NSFNET backbone, routing by measured delay using the routers' synchronised clocks.",
+    "why": "Nobody reaches for it; players type RIP, OSPF or BGP. Its link to the first NSFNET backbone and to the creator of NTP makes it an instant 'oh, that's a great one' once revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "ExOR",
+    "kind": "oddity",
+    "famous_for": "MIT's ExOR (Biswas and Morris, SIGCOMM 2005) broadcasts each packet and picks the next hop only after seeing which nodes actually received it, raising throughput by a factor of two to four on the Roofnet testbed.",
+    "why": "It is a research protocol that ordinary players would never type, but its choose-the-hop-after-sending trick has a clear, memorable story.",
+    "views": 0,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "DCN Hello",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

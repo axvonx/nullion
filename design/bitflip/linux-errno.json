@@ -1,0 +1,44 @@
+{
+ "cid": "linux-errno",
+ "prompt": "Name a Linux errno value",
+ "status": "approved",
+ "current": "ERECALLCONFLICT",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "ERECALLCONFLICT (530, 'conflict with recalled state') is a kernel-internal code added for NFSv4 delegation/layout recall handling.",
+   "why": "It is rare, but its only distinction is being a recent NFS-internal code with no origin, oddity or retold incident behind it. A knowledgeable player shown it would think 'what is that?', not 'great one'. That is obscurity, not a story."
+  },
+  "contenders": [
+   {
+    "name": "EJUKEBOX",
+    "kind": "oddity",
+    "famous_for": "EJUKEBOX (528) mirrors NFSv3's NFS3ERR_JUKEBOX, named for tape-jukebox hierarchical storage, and means 'try again later' while the server fetches the file from a tape robot.",
+    "why": "It is a kernel-internal NFS code that players never type, but anyone who has seen it in nfsd traces or RFC 1813 grins at the tape-robot name.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "EBFONT",
+    "kind": "oddity",
+    "famous_for": "Linux errno 59, EBFONT, means 'Bad font file format', an errno for broken font files inherited from System V Unix.",
+    "why": "It is buried in the SVR4-inherited block that nobody uses, so it is almost never typed, and the idea that the kernel has an error code for bad fonts is a memorable surprise.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "EUCLEAN",
+    "kind": "oddity",
+    "famous_for": "EUCLEAN ('Structure needs cleaning') is an old XENIX code that XFS and ext4 reuse as EFSCORRUPTED, so filesystem corruption surfaces to users as 'Structure needs cleaning'.",
+    "why": "Players type ENOSPC or EIO for filesystem errors, not this. The strange message is one that admins recognise from corrupted-XFS incidents.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "EJUKEBOX",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

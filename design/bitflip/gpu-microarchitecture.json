@@ -1,0 +1,44 @@
+{
+ "cid": "gpu-microarchitecture",
+ "prompt": "Name a GPU microarchitecture",
+ "status": "approved",
+ "current": "Rankine",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "Rankine is NVIDIA's NV30 architecture behind the GeForce FX series, whose FX 5800 Ultra was mocked as the 'Dustbuster' for its loud cooler, a flop NVIDIA itself parodied in a self-deprecating video.",
+   "why": "Strongest case against: the Dustbuster story belongs to the GeForce FX product, and players who know it say 'GeForce FX' or 'NV30', not 'Rankine'. Still, Rankine is the architecture name for that exact design. It is almost never typed, and it fits NVIDIA's temperature-scale naming run (Celsius, Kelvin, Rankine, Curie), so once revealed it lands as 'oh, the FX disaster'."
+  },
+  "contenders": [
+   {
+    "name": "Rankine",
+    "kind": "cautionary",
+    "famous_for": "Rankine (NV30) powered the GeForce FX 5800 Ultra, nicknamed the 'Dustbuster' for its noisy cooler, which NVIDIA lampooned in its own spoof video.",
+    "why": "Players type Kepler, Pascal or Turing; the pre-Tesla temperature-scale codenames are almost never typed.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Celsius",
+    "kind": "first",
+    "famous_for": "Celsius (NV10) is the architecture of the 1999 GeForce 256, which NVIDIA marketed as 'the world's first GPU', popularising the term GPU.",
+    "why": "Players know 'GeForce 256' but rarely know its architecture codename.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Xenos",
+    "kind": "first",
+    "famous_for": "Xenos, ATI's GPU for the 2005 Xbox 360, was the first shipping unified-shader GPU, before NVIDIA's G80 and ATI's own R600 on PC.",
+    "why": "Console GPU codenames are seldom typed, though Xenos is better known than Rankine among hardware fans.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Rankine",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

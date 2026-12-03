@@ -1,0 +1,44 @@
+{
+ "cid": "code-smell",
+ "prompt": "Name a code smell",
+ "status": "approved",
+ "current": "Database-as-IPC",
+ "current_views": 86,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Listed on Wikipedia's list of anti-patterns as using a database as the message queue for routine interprocess communication when a lighter mechanism would do.",
+   "why": "It is certainly rare, but there is no origin, incident or retold anecdote attached, only a definition. Revealing it prompts 'what is that?' rather than 'oh, great one', so it is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "Jaywalking",
+    "kind": "oddity",
+    "famous_for": "In Bill Karwin's book SQL Antipatterns (2010), storing comma-separated lists in a column is called Jaywalking because it avoids the intersection, meaning the many-to-many intersection table.",
+    "why": "Few players know Karwin's SQL antipattern names, but the pun on 'avoiding the intersection' gets an instant groan of recognition once explained.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Metadata Tribbles",
+    "kind": "other",
+    "famous_for": "Bill Karwin's SQL Antipatterns names the habit of cloning tables or columns per year or customer after the self-multiplying tribbles from Star Trek's 'The Trouble with Tribbles'.",
+    "why": "It is a niche database smell that almost nobody types, but the Star Trek reference makes the reveal memorable.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Inner-platform Effect",
+    "kind": "other",
+    "famous_for": "The term was popularised by a 2006 The Daily WTF article describing systems so customisable that they become a poor replica of the platform they are built on, such as a database rebuilt inside a database.",
+    "why": "Players seldom think of it as a smell, but readers of The Daily WTF will recognise it with delight.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Jaywalking",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

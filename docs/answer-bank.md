@@ -70,6 +70,11 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   An answer's views count only from an article about computing (one of its categories reaches `discover.py`'s
   computing roots), with the prompt's subject tried first as a disambiguator: "Tiger" was the animal's 114k views.
   `calibrate-recall.py --rescore` measures the cached probes again after a rule change, with no model calls.
+- **Bit Flip review (2026-12-02, `scripts/bank/bitflip-review.py`):** every approved (and gate-passing draft) Bit
+  Flip judged by Opus under `BITFLIP_RULE` (rare AND storied), the current pick argued against first; 2-3 contenders
+  from the rarer tiers with their story, tier and Wikipedia views; a passing current pick stays the recommendation.
+  Cached in `design/bitflip/<id>.json`; writes root `REVIEW-bitflips.md` (tricky first). New drafts' `choose_pins`
+  runs the same judge.
 - **Gap sweep (2026-12-02, `scripts/bank/gap-sweep.py --model <role>`):** the calibration's well-known answers an
   approved bank lacks are judged by `misses.triage` and the real ones appended to that bank's Inbox (never played until
   promoted); report in `design/recall/gaps-<writer>.md`. The first Sonnet sweep found 15% of the head missing across

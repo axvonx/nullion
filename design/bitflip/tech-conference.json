@@ -1,0 +1,45 @@
+{
+ "cid": "tech-conference",
+ "prompt": "Name a tech conference or trade show",
+ "status": "draft",
+ "current": "Gulaschprogrammiernacht",
+ "current_views": 24,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Gulaschprogrammiernacht ('Goulash Programming Night') is the annual hacker event of Entropia, the Karlsruhe chapter of the Chaos Computer Club, named after the goulash cooked for attendees who code through the night.",
+   "why": "Case against: it is a regional CCC-scene event, and its only hook is a funny name and a food tradition rather than a historic first or feat, so it is close to merely obscure. Rarity is not in doubt: outside the German CCC scene almost nobody would type it. The name still gives an instant, retellable oddity that hacker-culture players enjoy, so it narrowly passes."
+  },
+  "contenders": [
+   {
+    "name": "Gulaschprogrammiernacht",
+    "kind": "oddity",
+    "famous_for": "It is the Karlsruhe CCC chapter Entropia's annual hacker event, named for the goulash served to people programming through the night.",
+    "why": "It is a German-language regional CCC event that almost no player outside that scene knows by name.",
+    "views": 24,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Joint Computer Conference",
+    "kind": "first",
+    "famous_for": "Douglas Engelbart gave the 'Mother of All Demos' at the 1968 Fall Joint Computer Conference in San Francisco, the first public showing of the mouse, hypertext, windows and live video conferencing.",
+    "why": "This defunct AFIPS series is remembered for the demo, not by its own name, so players almost never type the conference itself.",
+    "views": 151,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "West Coast Computer Faire",
+    "kind": "first",
+    "famous_for": "The Apple II made its public debut at the first West Coast Computer Faire in San Francisco in April 1977.",
+    "why": "It is a defunct 1977–1991 show that only computing-history buffs would name. It is a little better known than the Joint Computer Conference.",
+    "views": 212,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Gulaschprogrammiernacht",
+  "tricky": true,
+  "tricky_why": "The current pick passes only on a light naming oddity. The Joint Computer Conference is about equally rare and carries a much stronger, field-defining story (the Mother of All Demos). The owner should decide whether to keep the confirmed pick or switch."
+ },
+ "role": "claude-opus-5-5"
+}

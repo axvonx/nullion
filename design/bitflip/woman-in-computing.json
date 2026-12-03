@@ -1,0 +1,44 @@
+{
+ "cid": "woman-in-computing",
+ "prompt": "Name a woman in computing",
+ "status": "approved",
+ "current": "Tsong Yueh Chen",
+ "current_views": 47,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Tsong Yueh Chen is a male Swinburne University professor known for introducing metamorphic testing in 1998.",
+   "why": "Out of scope: Chen is a man, and the spec excludes men. Even setting gender aside, metamorphic testing is a niche technique most players have never heard of, so the case for a story is thin."
+  },
+  "contenders": [
+   {
+    "name": "Kathleen Booth",
+    "kind": "first",
+    "famous_for": "Wikipedia credits Kathleen Booth with writing the first assembly language, her 'Contracted Notation' for the ARC computer at Birkbeck in 1947.",
+    "why": "Players type Lovelace, Hopper and Hamilton. Booth is almost never named, yet an informed player recognises 'invented assembly language' the moment it is revealed.",
+    "views": 1828,
+    "tier": "Race condition"
+   },
+   {
+    "name": "Erna Schneider Hoover",
+    "kind": "first",
+    "famous_for": "Erna Schneider Hoover invented a computerized telephone switching system at Bell Labs and received one of the first software patents for it in 1971.",
+    "why": "She is barely known outside Bell Labs history, but 'one of the first software patents' is a memorable reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Evelyn Berezin",
+    "kind": "first",
+    "famous_for": "Evelyn Berezin designed the Data Secretary, one of the first computerized word processors, introduced in 1969 by her company Redactron.",
+    "why": "Few players know her name, but almost everyone uses the thing she pioneered, which gives the reveal real impact.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Kathleen Booth",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

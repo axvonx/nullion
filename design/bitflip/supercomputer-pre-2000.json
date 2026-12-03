@@ -1,0 +1,45 @@
+{
+ "cid": "supercomputer-pre-2000",
+ "prompt": "Name a supercomputer built before 2000",
+ "status": "approved",
+ "current": "Heterogeneous Element Processor",
+ "current_views": 15,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Denelcor's Heterogeneous Element Processor (HEP, first delivered around 1982), designed by Burton Smith, is widely cited as the first commercial computer with fine-grained hardware multithreading, an idea Smith later carried into the Tera MTA.",
+   "why": "Players don't type it: few were sold and it is overshadowed by Cray machines. The strongest case against it is that barrel-style switching already existed in the CDC 6600's peripheral processors, so 'first' needs the qualifier 'commercial multithreaded MIMD'. Even so, the story is real and retold in the field, and people know the name only as 'HEP', so it is not typed."
+  },
+  "contenders": [
+   {
+    "name": "Heterogeneous Element Processor",
+    "kind": "first",
+    "famous_for": "Denelcor's HEP (around 1982) is widely cited as the first commercial computer with fine-grained hardware multithreading and was the direct ancestor of Burton Smith's Tera MTA.",
+    "why": "It is a commercial flop that only a handful of sites bought. Almost no one recalls it unprompted.",
+    "views": 15,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Stone SouperComputer",
+    "kind": "oddity",
+    "famous_for": "In 1997 William Hargrove and Forrest Hoffman at Oak Ridge National Laboratory built a Beowulf cluster from discarded surplus PCs with no hardware budget, and named it after the Stone Soup folk tale.",
+    "why": "Players who reach for clusters type 'Beowulf'. This scavenged machine is almost never typed but delights once revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Teramac",
+    "kind": "feat",
+    "famous_for": "HP Labs' Teramac (mid-1990s) was built from custom FPGAs containing large numbers of known defects and still ran correctly by configuring around the bad parts, a result published in Science in 1998.",
+    "why": "It is a research machine known mainly to computer architects and is almost never typed.",
+    "views": 0,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Heterogeneous Element Processor",
+  "tricky": true,
+  "tricky_why": "HEP passes and is the confirmed pick, but the Stone SouperComputer's scavenged-PCs story is at least as charming and more instantly enjoyable to a general player. The owner should decide whether to keep HEP's architectural 'first' or switch to the Stone SouperComputer's oddity."
+ },
+ "role": "claude-opus-5-5"
+}

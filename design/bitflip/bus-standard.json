@@ -1,0 +1,44 @@
+{
+ "cid": "bus-standard",
+ "prompt": "Name a computer bus or peripheral interface standard",
+ "status": "approved",
+ "current": "IPMB",
+ "current_views": 3048,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "IPMB is the I2C-based bus that connects baseboard management controllers and satellite controllers inside IPMI-managed servers.",
+   "why": "Players rarely type it, but nothing about it is remarkable. It is a plumbing detail of IPMI, a niche management sideband with no first, feat, oddity or lesson attached. That is obscurity, not a story."
+  },
+  "contenders": [
+   {
+    "name": "Greybus",
+    "kind": "cautionary",
+    "famous_for": "Greybus was built as the module bus for Google's Project Ara modular phone; it was merged into the Linux kernel (4.9, 2016) the same year Google cancelled Ara, so the bus outlived the phone it was made for.",
+    "why": "Almost nobody types it: it only shipped as a kernel subsystem for a phone that never launched.",
+    "views": 28427,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "VMBus",
+    "kind": "oddity",
+    "famous_for": "VMBus is Hyper-V's bus that exists only in software: a shared-memory channel through which guest VMs reach synthetic devices, with no physical wires at all.",
+    "why": "Few think of a hypervisor channel as a bus, so it is rarely typed, but it is satisfying once revealed.",
+    "views": 4481,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Unibus",
+    "kind": "first",
+    "famous_for": "DEC's PDP-11 Unibus (1970) put memory and device registers on one shared bus and address space, popularising memory-mapped I/O.",
+    "why": "It is known to computing historians but rarely typed by ordinary players, who reach for PCI, USB or ISA.",
+    "views": 190,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Greybus",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

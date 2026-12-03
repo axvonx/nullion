@@ -1,0 +1,44 @@
+{
+ "cid": "software-metric",
+ "prompt": "Name a software metric",
+ "status": "approved",
+ "current": "DSQI",
+ "current_views": 0,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "DSQI (Design Structure Quality Index) is a design-quality index developed by the US Air Force Systems Command and presented in Pressman's software engineering textbook.",
+   "why": "It is rare: almost no one types it. But its only fact is where it came from, a USAF-built index carried in one textbook. Nothing about it is surprising, record-setting, cautionary or retold, so it is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "Halstead effort",
+    "kind": "oddity",
+    "famous_for": "Halstead turned effort into predicted programming time by dividing it by 18, the 'Stroud number', which he took from psychologist John Stroud's estimate of how many elementary mental discriminations a person makes per second.",
+    "why": "Players who reach for Halstead type 'Halstead volume' or the family name. The effort measure, and the psychology constant behind its time estimate, are rarely typed but are a delight once revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "MC/DC coverage",
+    "kind": "other",
+    "famous_for": "MC/DC (modified condition/decision coverage) is the structural coverage criterion that DO-178B/C requires for Level A airborne software, the flight code whose failure would be catastrophic.",
+    "why": "Ordinary players type statement or branch coverage. MC/DC is mostly known to avionics and safety-critical engineers, though it does appear in the scope's examples.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "ABC software metric",
+    "kind": "oddity",
+    "famous_for": "Jerry Fitzpatrick's 1997 ABC metric scores code as a three-dimensional vector of Assignments, Branches and Conditions and reports the vector's magnitude; RuboCop enforces it as Metrics/AbcSize.",
+    "why": "Almost nobody names it as a metric, but Ruby developers recognise it from RuboCop warnings when it is revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Halstead effort",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

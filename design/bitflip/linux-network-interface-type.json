@@ -1,0 +1,44 @@
+{
+ "cid": "linux-network-interface-type",
+ "prompt": "Name a Linux network interface type",
+ "status": "approved",
+ "current": "eql",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "eql (drivers/net/eql.c, Simon Janes, 1995) is the 'serial IP EQualizer' that load-balanced traffic across several dial-up modem SLIP/PPP lines as one link, years before the bonding driver, and only worked if the far end (e.g. a Livingston PortMaster) cooperated.",
+   "why": "Strongest case against it: it is just a deprecated legacy driver that is almost never configured today, so its rarity could be mere obscurity. It still passes because it has a story: link aggregation built for bonding 28.8k modems together. Almost no one types it because 'bond' and 'team' absorb every aggregation answer."
+  },
+  "contenders": [
+   {
+    "name": "eql",
+    "kind": "oddity",
+    "famous_for": "eql is the Linux 'serial IP EQualizer' from 1995 that bonded multiple dial-up modem SLIP/PPP lines into one load-balanced interface, needing a cooperating ISP terminal server such as a Livingston PortMaster.",
+    "why": "A dial-up-era relic that bond and team overshadow completely; players reaching for aggregation type bond.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "plip",
+    "kind": "oddity",
+    "famous_for": "plip runs IP over a PC's parallel printer port using a LapLink null-printer cable, so two machines can network through their printer sockets.",
+    "why": "Players remember slip and ppp for serial links but rarely recall that the parallel-port variant exists.",
+    "views": 179,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "virt_wifi",
+    "kind": "oddity",
+    "famous_for": "virt_wifi, contributed by Google around Linux 5.0, wraps an Ethernet device so that software sees a simulated Wi-Fi connection, which Android emulator testing relies on.",
+    "why": "A niche testing device that is absent from everyday networking. Almost nobody knows a fake Wi-Fi interface type exists.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "eql",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "domain-specific-language",
+ "prompt": "Name a domain-specific language",
+ "status": "approved",
+ "current": "GNU poke",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "GNU poke is José Marchesi's interactive editor for binary data, with a language that maps user-defined structures, including arbitrary-bit-width integers and unit-tagged offsets, onto file bytes.",
+   "why": "It is rare, since almost nobody types it. The strongest case against it is that it has no retold story: it is just a well-designed niche tool. A knowledgeable player is likely to think 'what is that?' rather than 'great one', so it is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "Game Oriented Assembly Lisp",
+    "kind": "feat",
+    "famous_for": "Andy Gavin created GOAL at Naughty Dog, implementing its compiler in Allegro Common Lisp, and the studio wrote most of Jak and Daxter (2001) for the PlayStation 2 in it.",
+    "why": "Few players know a hit console game was written in a custom Lisp, but game and Lisp fans enjoy it once it is revealed.",
+    "views": 913,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "HAL/S",
+    "kind": "other",
+    "famous_for": "Intermetrics developed HAL/S for NASA, and it was used to write the Space Shuttle's onboard flight software.",
+    "why": "Hardly anyone would think of an aerospace real-time language, yet the Space Shuttle connection is instantly impressive.",
+    "views": 464,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "BEFLIX",
+    "kind": "first",
+    "famous_for": "Ken Knowlton created BEFLIX at Bell Labs in 1963, and it is regarded as the first language for computer-generated animation.",
+    "why": "It is a 1960s research language almost no one types, with a clear origin story for computer animation.",
+    "views": 601,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Game Oriented Assembly Lisp",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

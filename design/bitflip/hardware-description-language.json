@@ -1,0 +1,36 @@
+{
+ "cid": "hardware-description-language",
+ "prompt": "Name a hardware description language",
+ "status": "approved",
+ "current": "ELLA",
+ "current_views": 29,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "ELLA was a hardware description language developed at the UK Royal Signals and Radar Establishment (RSRE) in Malvern and later sold commercially.",
+   "why": "It is rare, but the strongest case against it holds: its only claim is that it is an obscure British government HDL. Any link to a retold story, such as RSRE's VIPER verified-processor controversy, is not certain enough to state as a checkable fact."
+  },
+  "contenders": [
+   {
+    "name": "Lola",
+    "kind": "other",
+    "famous_for": "Lola is a hardware description language designed by Niklaus Wirth, creator of Pascal, and used with his Project Oberon hardware work.",
+    "why": "Players think of Wirth for Pascal, Modula-2 and Oberon, not hardware, so almost nobody types it, but the reveal lands immediately.",
+    "views": 44,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Superlog",
+    "kind": "first",
+    "famous_for": "Superlog was developed by Co-Design Automation, co-founded by Verilog co-creator Peter Flake, and was donated to Accellera as the main basis of SystemVerilog.",
+    "why": "Everyone types SystemVerilog, but hardly anyone knows the forgotten language it grew out of.",
+    "views": 1446,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Lola",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

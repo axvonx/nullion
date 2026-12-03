@@ -1,0 +1,44 @@
+{
+ "cid": "computational-model",
+ "prompt": "Name a computational model",
+ "status": "approved",
+ "current": "Wang B-machine",
+ "current_views": 84,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Hao Wang's 1954 B-machine can only mark tape squares and never erase them, using just four instruction types, yet he showed it can compute anything a Turing machine can.",
+   "why": "The case against it: it is a minor Turing-machine variant known mainly from Minsky's textbook, and its name alone tells players nothing. Still, 'a computer that can never erase is still universal' is a real oddity that knowledgeable players enjoy, and almost nobody types it over Turing machine, register machine or counter machine."
+  },
+  "contenders": [
+   {
+    "name": "Wang B-machine",
+    "kind": "oddity",
+    "famous_for": "Hao Wang proved in 1954 that a machine that can only write marks and never erase them is still Turing-complete.",
+    "why": "It is a textbook footnote overshadowed by the Turing machine and its common variants, so players almost never type it.",
+    "views": 84,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "billiard-ball computer",
+    "kind": "oddity",
+    "famous_for": "Edward Fredkin and Tommaso Toffoli's 1982 billiard-ball model computes reversibly using idealised elastic balls whose collisions act as logic gates.",
+    "why": "It is known in reversible-computing circles but is far from the answers players reach for first.",
+    "views": 478,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Wireworld",
+    "kind": "feat",
+    "famous_for": "Wireworld enthusiasts built a working computer inside this four-state cellular automaton that calculates prime numbers.",
+    "why": "Players reach for the Game of Life, not Wireworld, so few would type it.",
+    "views": 681,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Wang B-machine",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

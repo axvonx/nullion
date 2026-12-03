@@ -1,0 +1,45 @@
+{
+ "cid": "compiler-optimization",
+ "prompt": "Name a compiler optimization",
+ "status": "approved",
+ "current": "DFA jump threading",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "It exists largely because of the CoreMark benchmark: GCC bug 54742 (2012) asked for the switch-based state machine in CoreMark's core_state_transition to be threaded, and LLVM's DFAJumpThreading pass (review D99205, Huawei, 2021) cites the same CoreMark loop as its motivation.",
+   "why": "The case against it: the benchmark-special story is known mainly to compiler engineers, so for most players the reveal may land as 'what is that?' rather than as a story. It is not textbook material, and even players who know plain jump threading almost never add the DFA qualifier, so it is clearly rare. The benchmark-gaming angle is a real, checkable story that knowledgeable players enjoy, so it passes, if narrowly."
+  },
+  "contenders": [
+   {
+    "name": "DFA jump threading",
+    "kind": "cautionary",
+    "famous_for": "GCC bug 54742 and LLVM's DFAJumpThreading pass (D99205) were both motivated by the state-machine switch loop in the CoreMark benchmark, which made it a well-known 'benchmark special' optimization.",
+    "why": "Players who know plain jump threading do not type the DFA variant; it is absent from textbooks.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Partial evaluation",
+    "kind": "first",
+    "famous_for": "Yoshihiko Futamura showed in 1971 (the Futamura projections) that partially evaluating an interpreter with respect to a source program yields a compiled program, and that applying it to the evaluator itself yields a compiler.",
+    "why": "It sits in programming-language theory rather than in lists of compiler optimizations, so players rarely reach for it, but the Futamura projections are a much-retold, mind-bending result.",
+    "views": 1109,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "trace scheduling",
+    "kind": "first",
+    "famous_for": "Josh Fisher invented trace scheduling around 1979 to compact microcode; it became the basis for VLIW architectures and for Multiflow Computer, the company he co-founded in 1984.",
+    "why": "It is a historical scheduling technique that ordinary players do not name, yet it launched VLIW computing.",
+    "views": 39,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "DFA jump threading",
+  "tricky": true,
+  "tricky_why": "The current pick passes, but its CoreMark story is thin outside compiler circles. Partial evaluation has a stronger and more widely retold story (the Futamura projections), at some risk that clever players type it to show off. The owner should decide whether to keep the confirmed pick or switch to the better story."
+ },
+ "role": "claude-opus-5-5"
+}

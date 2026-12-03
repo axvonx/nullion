@@ -1,0 +1,44 @@
+{
+ "cid": "procedural-noise-function",
+ "prompt": "Name a procedural noise function",
+ "status": "approved",
+ "current": "psrdnoise",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "psrdnoise (Gustavson and McEwan, JCGT 2022) is a 2D/3D simplex noise with periodic tiling, rotating gradients and analytic derivatives; its name is an acronym of those features.",
+   "why": "Rare, since almost no player types it. The strongest case against it is that it has no story: it bundles existing features (tiling, Perlin-Neyret flow rotation, derivatives) into a modern shader variant. That is a minor-variant 'niche library' answer, so it fails the notable half."
+  },
+  "contenders": [
+   {
+    "name": "Weierstrass–Mandelbrot function",
+    "kind": "first",
+    "famous_for": "It descends from Weierstrass's 1872 function, the first published example of a function continuous everywhere but differentiable nowhere, which Hermite greeted with 'fright and horror'.",
+    "why": "Players think of graphics-era noise names, not a 19th-century mathematical 'monster' that became a fractal-surface generator.",
+    "views": 273,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Voronoise",
+    "kind": "oddity",
+    "famous_for": "Inigo Quilez's Voronoise (2014) is a single two-parameter function that morphs continuously between value noise, cell noise, Voronoi and smooth Voronoi.",
+    "why": "Players type 'Voronoi' or 'Worley'; Quilez's hybrid name is known mainly to Shadertoy readers.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "curl noise",
+    "kind": "feat",
+    "famous_for": "Bridson, Hourihan and Nordenstam (SIGGRAPH 2007) take the curl of a noise potential to get divergence-free, fluid-like velocity fields without running a fluid simulation.",
+    "why": "It is well known in VFX circles but rarely typed by general players, who stop at Perlin or simplex.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Weierstrass–Mandelbrot function",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

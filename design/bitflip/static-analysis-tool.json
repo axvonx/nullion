@@ -1,0 +1,44 @@
+{
+ "cid": "static-analysis-tool",
+ "prompt": "Name a static analysis tool",
+ "status": "approved",
+ "current": "Fluctuat",
+ "current_views": 10,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Fluctuat is a CEA abstract-interpretation tool that bounds floating-point rounding errors in C programs.",
+   "why": "Players almost never type it, but it has no retold story: it is a niche research tool whose only appeal is obscurity, and its industrial use is overshadowed by Astrée."
+  },
+  "contenders": [
+   {
+    "name": "Astrée",
+    "kind": "feat",
+    "famous_for": "In 2003 Astrée proved the absence of run-time errors in the primary fly-by-wire flight control software of the Airbus A340, and later did the same for the A380.",
+    "why": "It is a French academic abstract interpreter that ordinary players don't reach for, yet experts recognise its Airbus proof as a landmark result.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Sparse",
+    "kind": "other",
+    "famous_for": "Linus Torvalds wrote Sparse in 2003 to catch Linux kernel bugs such as dereferencing user-space pointers marked __user.",
+    "why": "It is a kernel-internal checker that only kernel developers name, though most players would enjoy learning that Linus wrote it.",
+    "views": 319,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Zoncolan",
+    "kind": "feat",
+    "famous_for": "Facebook's Zoncolan scans the company's entire Hack codebase for security bugs and is credited with finding more vulnerabilities than its human security reviewers.",
+    "why": "It is a proprietary in-house tool that is almost never typed, though security people recognise it from Facebook's engineering talks.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Astrée",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

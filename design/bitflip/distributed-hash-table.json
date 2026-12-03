@@ -1,0 +1,44 @@
+{
+ "cid": "distributed-hash-table",
+ "prompt": "Name a distributed hash table",
+ "status": "approved",
+ "current": "Kelips",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Kelips (Gupta, Birman, Linga, Demers, van Renesse, IPTPS 2003) is a gossip-based DHT that resolves lookups in O(1) hops by keeping O(sqrt n) state per node in affinity groups.",
+   "why": "It is rare: almost nobody types Kelips. But its only claim is a design trade-off, constant-hop lookup for more memory, and other one-hop DHTs made the same trade. It is not a clear first, feat or anecdote, so revealing it prompts 'what is that?' rather than 'great one'. It is obscure without a story."
+  },
+  "contenders": [
+   {
+    "name": "Overnet",
+    "kind": "other",
+    "famous_for": "Overnet was an early large-scale Kademlia network from eDonkey maker MetaMachine. MetaMachine shut it down after agreeing in 2006 to pay the RIAA $30 million, and in 2007 the Storm worm botnet used the Overnet protocol for peer-to-peer command and control.",
+    "why": "Players name Kademlia or Mainline DHT, not the defunct eDonkey-era network. Once revealed, the lawsuit and botnet stories land with anyone who remembers P2P history.",
+    "views": 637,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Jump consistent hashing",
+    "kind": "feat",
+    "famous_for": "Google's Lamping and Veach (2014, 'A Fast, Minimal Memory, Consistent Hash Algorithm') gave a consistent hash that needs no ring or stored state and fits in about seven lines of code.",
+    "why": "Players reach for consistent hashing or Dynamo's ring. The tiny, memoryless jump hash is known mostly to infrastructure engineers.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Plaxton mesh",
+    "kind": "first",
+    "famous_for": "Plaxton, Rajaraman and Richa's 1997 prefix-routing scheme for locating shared objects is the direct ancestor that Tapestry and Pastry built on, which makes it the origin of prefix-routing DHTs.",
+    "why": "It predates the famous 2001 DHTs and is cited, not typed. Players name Tapestry or Pastry rather than their precursor.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Overnet",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

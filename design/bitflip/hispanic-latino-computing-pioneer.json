@@ -1,0 +1,44 @@
+{
+ "cid": "hispanic-latino-computing-pioneer",
+ "prompt": "Name a Hispanic or Latino computing pioneer",
+ "status": "approved",
+ "current": "Manuel Sadosky",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Manuel Sadosky led the University of Buenos Aires effort that brought Clementina, a Ferranti Mercury that began operating in 1961 as Argentina's first computer for scientific research, before the 1966 Night of the Long Batons drove him into exile.",
+   "why": "The strongest case against him is that he is only known in Argentina. Most players outside Latin America have never heard of him and would type von Ahn, Blum or Ochoa instead. Being known only regionally is what makes him rare, though, and his story (a nation's first scientific computer, then a dictatorship scattering its team) is concrete and checkable, so this is not mere obscurity."
+  },
+  "contenders": [
+   {
+    "name": "Manuel Sadosky",
+    "kind": "first",
+    "famous_for": "He is regarded as the father of Argentine computing: he led the effort that brought Clementina, Argentina's first computer for scientific research, to the University of Buenos Aires, where it began operating in 1961.",
+    "why": "He is almost unknown outside Latin America and is never a reflex answer next to von Ahn, Blum or Ochoa.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Raúl Rojas",
+    "kind": "feat",
+    "famous_for": "In 1998 Mexican-born Raúl Rojas showed that Konrad Zuse's 1941 Z3, which had no conditional branch, was in principle Turing-complete.",
+    "why": "Players know Zuse and the Z3 but not the man who proved this about it, so he is rarely typed and makes for a satisfying reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Verónica Becher",
+    "kind": "first",
+    "famous_for": "With Santiago Figueira in 2002, Verónica Becher gave the first example of a computable absolutely normal number, a computable version of Sierpiński's construction.",
+    "why": "She is a niche figure in theoretical computer science that almost no player would type, yet her result is a clear, checkable first.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Manuel Sadosky",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "web-server",
+ "prompt": "Name a web server",
+ "status": "approved",
+ "current": "bozohttpd",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "bozohttpd is the small HTTP server Matthew Green wrote and ships in NetBSD's base system as httpd(8).",
+   "why": "Strongest case against it: it is merely obscure. Being the bundled server of a niche BSD is a distribution fact, not a first, feat, oddity or lesson, and the jokey name has no checkable story behind it. It is rarely typed, so it passes rarity, but the reveal draws 'what is that?' rather than 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "khttpd",
+    "kind": "oddity",
+    "famous_for": "khttpd was a web server that ran inside the Linux kernel itself; it shipped in the 2.4 kernel and was removed during the 2.5 development series.",
+    "why": "Almost no player thinks of a kernel module as a web server, but kernel-savvy players recognise the story at once.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "TUX web server",
+    "kind": "feat",
+    "famous_for": "Ingo Molnar wrote TUX at Red Hat as an in-kernel Linux web server, and around 2000 it posted record SPECweb99 benchmark results.",
+    "why": "It is a long-dead Red Hat kernel add-on that players never type, though the benchmark-record story is well remembered.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "CERN httpd",
+    "kind": "first",
+    "famous_for": "Tim Berners-Lee wrote CERN httpd on a NeXT computer in 1990, and it was the world's first web server.",
+    "why": "Players type Apache, nginx and IIS. The original server is recognised when revealed but seldom typed, though web-history buffs may type it.",
+    "views": 873,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "khttpd",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

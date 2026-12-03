@@ -1,0 +1,44 @@
+{
+ "cid": "code-formatter",
+ "prompt": "Name a code formatter",
+ "status": "approved",
+ "current": "txtpbfmt",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "txtpbfmt is Google's formatter for text-format Protocol Buffer (.textproto) files.",
+   "why": "It is certainly rare, since almost no player would type it. But nothing about it is a story: it is an internal-tooling formatter for a niche data format, with no first, feat, oddity, lesson or lore attached. That is obscurity, not notability."
+  },
+  "contenders": [
+   {
+    "name": "fourmolu",
+    "kind": "oddity",
+    "famous_for": "Fourmolu is a fork of the Haskell formatter Ormolu, which deliberately offers almost no configuration; the fork exists to add configuration options, and its name puns on its default of four-space indentation.",
+    "why": "Haskell players reach for ormolu, hindent or stylish-haskell; the fork is rarely named, but the 'forked an opinionated tool just to make it configurable' pun lands once revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "darker",
+    "kind": "oddity",
+    "famous_for": "Darker applies Black's reformatting only to the lines changed since a given commit, so a legacy codebase can adopt Black gradually without a whole-repo reformat.",
+    "why": "Python players type black, yapf or autopep8; darker is a little-known wrapper whose 'only reformat what you touched' trick is instantly appreciated.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "treefmt",
+    "kind": "oddity",
+    "famous_for": "treefmt formats a whole repository with one command while formatting no language itself: it dispatches each file to whichever other formatter is configured for it.",
+    "why": "Few players know it outside the Nix community, and a formatter that formats nothing on its own is a neat reveal.",
+    "views": null,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "fourmolu",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

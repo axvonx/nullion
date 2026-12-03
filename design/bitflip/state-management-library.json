@@ -1,0 +1,44 @@
+{
+ "cid": "state-management-library",
+ "prompt": "Name a state management library",
+ "status": "approved",
+ "current": "concent",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "concent is a React state management library by the Chinese developer fantasticsoul that markets itself as predictable, progressive and high-performance.",
+   "why": "It passes the rarity test, since almost nobody types it, but obscurity is its only distinction. It has no first, feat, oddity, failure or retold story; its claims are its own marketing, and few players would say 'oh, that's a great one' when it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "Flummox",
+    "kind": "other",
+    "famous_for": "Flummox's author Andrew Clark deprecated his own Flux library in favour of Redux, which he helped shape and whose README credits him, and he later joined the React core team.",
+    "why": "Flummox died in 2015 with the Flux-library wave and players almost never type it, but Redux-era veterans recognise the 'author retired his library for Redux' story.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "S.js",
+    "kind": "first",
+    "famous_for": "Adam Haile's S.js signal library, used by his Surplus framework, is the fine-grained reactivity model Ryan Carniato credits as a main inspiration for SolidJS.",
+    "why": "S.js is a tiny, rarely named package, but signal-era players will see its role as an ancestor of Solid's signals and enjoy the reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Unistore",
+    "kind": "feat",
+    "famous_for": "Unistore is a roughly 350-byte global store written by Jason Miller, the creator of Preact.",
+    "why": "Few players know it exists, but its tiny size and famous author give it a hook; the story is thinner than the other two.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Flummox",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

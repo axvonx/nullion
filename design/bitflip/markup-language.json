@@ -1,0 +1,44 @@
+{
+ "cid": "markup-language",
+ "prompt": "Name a markup language",
+ "status": "approved",
+ "current": "Information Presentation Facility",
+ "current_views": 52,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Information Presentation Facility was IBM's GML-derived tag language for OS/2 (and VM) online help and documents, compiled with the IPFC tool into .hlp/.inf files.",
+   "why": "It is certainly rare, since almost no player types it. But its only claim is being OS/2's help-file format, which makes it a forgotten product with nothing remarkable about it. There is no first, feat, oddity or retold story, so it is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "IBM Generalized Markup Language",
+    "kind": "first",
+    "famous_for": "GML, created at IBM in 1969 by Charles Goldfarb, Edward Mosher and Raymond Lorie, was the direct ancestor of SGML (and so of HTML and XML), and its name was chosen to match its inventors' initials G, M and L.",
+    "why": "Players type HTML, XML or at most SGML. Almost nobody reaches back to IBM's GML, yet the initials reveal lands as a delight.",
+    "views": 487,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Graffiti Markup Language",
+    "kind": "oddity",
+    "famous_for": "Graffiti Markup Language is an XML format from the Graffiti Research Lab / F.A.T. Lab circle for recording the motion of a graffiti tag over time, tied to the EyeWriter project, which let paralyzed graffiti artist TEMPT1 tag by eye movement.",
+    "why": "It is a niche art-hacker format that no ordinary player knows. Its name sounds like a joke until the story is revealed.",
+    "views": 12,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Scribe",
+    "kind": "other",
+    "famous_for": "Brian Reid's Scribe (1980 CMU thesis) was sold to Unilogic with time-bomb code that disabled unlicensed copies after a date, and Richard Stallman retold this as a formative example of proprietary software abuse.",
+    "why": "It is listed as a heisenbug-tier example, so a few markup historians may type it. Most players will not, and the time-bomb story is memorable.",
+    "views": 304,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "IBM Generalized Markup Language",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

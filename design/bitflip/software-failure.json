@@ -1,0 +1,44 @@
+{
+ "cid": "software-failure",
+ "prompt": "Name a software failure",
+ "status": "approved",
+ "current": "Ripple20",
+ "current_views": 55,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Ripple20 is a set of 19 vulnerabilities disclosed by JSOF in 2020 in Treck's small embedded TCP/IP stack, which had spread through the supply chain into hundreds of millions of IoT and industrial devices.",
+   "why": "It is rare, since almost no player would type it. But it is a vulnerability disclosure with no documented failure behind it. No crash, loss or accident is attached to it, so it misses the scope's bar for vulnerabilities that 'became a failure with a documented story'. Its reveal also reads as an obscure CVE bundle, not a 'great one' moment."
+  },
+  "contenders": [
+   {
+    "name": "Excel gene name bug",
+    "kind": "oddity",
+    "famous_for": "Excel's automatic conversion of gene symbols such as SEPT2 and MARCH1 into dates corrupted gene lists in roughly a fifth of sampled genomics papers (2016 study), so in 2020 the HGNC renamed 27 human genes, for example SEPT1 to SEPTIN1 and MARCH1 to MARCHF1.",
+    "why": "Players reach for spacecraft and radiation machines. Almost nobody thinks of a spreadsheet feature that forced scientists to rename human genes, yet once revealed it is instantly recognisable and delightful.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Phobos 1",
+    "kind": "cautionary",
+    "famous_for": "In 1988 the Soviet Mars probe Phobos 1 was lost after a ground controller uploaded a command sequence missing a single character, which switched off its attitude thrusters so its solar panels drifted away from the Sun.",
+    "why": "Mariner 1 and Mars Climate Orbiter are the space failures players type. The Soviet probe killed by one missing character is almost never named, but it has a crisp, retellable lesson.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Clementine",
+    "kind": "cautionary",
+    "famous_for": "In 1994 a software error aboard NASA/BMDO's Clementine probe fired an attitude thruster continuously until its fuel was exhausted, which cancelled its planned flyby of asteroid 1620 Geographos.",
+    "why": "It is a little-known lunar mission that few players would connect to software failure. The story is real, but less vivid than the other two.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Excel gene name bug",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "operating-system",
+ "prompt": "Name an operating system",
+ "status": "approved",
+ "current": "Atlas Supervisor",
+ "current_views": 136,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "The Atlas Supervisor, written for the Manchester/Ferranti Atlas computer in 1962, introduced paged virtual memory (the 'one-level store') and is widely called the first recognisably modern operating system.",
+   "why": "Case against: the spec already uses it as its 'first' example and it is in the heisenbug examples tier, so history buffs may type it, and GM-NAA I/O (1956) contests the 'first OS' title, which makes the claim 'arguably'. Even so, ordinary tech-literate players reach for Unix, Multics or OS/360, almost never Atlas, and its virtual-memory origin story is concrete and checkable, so it passes both halves."
+  },
+  "contenders": [
+   {
+    "name": "Atlas Supervisor",
+    "kind": "first",
+    "famous_for": "Built for the 1962 Manchester Atlas, it pioneered paged virtual memory and is often cited as the first modern operating system.",
+    "why": "Only computing-history enthusiasts know it. Most players stop at Multics or Unix.",
+    "views": 136,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Collapse OS",
+    "kind": "oddity",
+    "famous_for": "Collapse OS, by Virgil Dupras, is a Forth-based OS for Z80-class machines, designed to be built and run on electronics scavenged after a collapse of civilisation.",
+    "why": "It is a tiny niche project that almost nobody would type, yet its doomsday premise delights anyone who sees it revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Copland",
+    "kind": "cautionary",
+    "famous_for": "Apple cancelled its troubled Copland OS project in 1996 and bought NeXT instead, whose NeXTSTEP became the basis of Mac OS X and brought Steve Jobs back to Apple.",
+    "why": "It was never shipped and is remembered only by Apple-history fans, so players think of Mac OS rather than its failed successor.",
+    "views": 2229,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Atlas Supervisor",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

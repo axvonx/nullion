@@ -1,0 +1,45 @@
+{
+ "cid": "texture-compression-format",
+ "prompt": "Name a texture compression format",
+ "status": "approved",
+ "current": "FXT1",
+ "current_views": 16,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "FXT1 was 3dfx's 1999 texture compression format, which 3dfx released as open source to challenge S3's patented S3TC; it lost, and 3dfx itself collapsed in 2000.",
+   "why": "Strongest fail case: it is just a dead vendor format that few players remember, and its only distinction is that it lost. That case fails, because the open-format-versus-patent fight against S3TC is a story people retell, tied to 3dfx's fall. It is also rare: players reach for DXT, BC or ASTC, not a defunct 3dfx codec."
+  },
+  "contenders": [
+   {
+    "name": "FXT1",
+    "kind": "other",
+    "famous_for": "3dfx released FXT1 as an open-source alternative to the patented S3TC in 1999, but S3TC/DXT won and 3dfx went under the next year.",
+    "why": "It is a defunct 3dfx-era format, and almost nobody types it over DXT or BC names.",
+    "views": 16,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "S2TC",
+    "kind": "oddity",
+    "famous_for": "S2TC produces data that any S3TC/DXT decoder can read while avoiding the patented S3TC encoding methods, by never using the interpolated colours, and it was written so open-source drivers and games could ship texture compression without a patent licence.",
+    "why": "It is a niche Mesa and open-source workaround that players don't know, even though the S3TC patent saga is well known.",
+    "views": 64,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "3Dc",
+    "kind": "first",
+    "famous_for": "ATI's 3Dc, introduced with the Radeon X800 in 2004, was the first texture compression format designed specifically for two-channel normal maps, and it was later standardized as BC5.",
+    "why": "Players type BC5 or DXT names rather than ATI's original brand name.",
+    "views": 107,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "FXT1",
+  "tricky": true,
+  "tricky_why": "S2TC's patent-dodging trick is arguably as strong as FXT1's story, and is more of a clever oddity. The owner should decide whether to keep the confirmed FXT1 or switch to S2TC."
+ },
+ "role": "claude-opus-5-5"
+}

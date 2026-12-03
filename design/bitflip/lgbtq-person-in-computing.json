@@ -1,0 +1,44 @@
+{
+ "cid": "lgbtq-person-in-computing",
+ "prompt": "Name an LGBTQ+ person in computing",
+ "status": "approved",
+ "current": "Emma Haruka Iwao",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "feat",
+   "famous_for": "Emma Haruka Iwao set world records for computing pi on Google Cloud: 31.4 trillion digits in 2019 and 100 trillion digits in 2022.",
+   "why": "The pi records are a real feat, and few players would type her name. But I can't confirm that she has publicly identified as LGBTQ+ or that Wikipedia classifies her that way. That fails the category's In rule, so she can't be the Bit Flip."
+  },
+  "contenders": [
+   {
+    "name": "Rebecca Heineman",
+    "kind": "first",
+    "famous_for": "Rebecca Heineman won the 1980 Atari National Space Invaders Championship, widely cited as the first national video game tournament, and went on to co-found Interplay.",
+    "why": "Players reach for Turing, Conway, Wilson or Tim Cook. A game programmer known mainly to retro-gaming fans is almost never typed, but the first-national-champion story lands instantly.",
+    "views": 4434,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Tom Jennings",
+    "kind": "other",
+    "famous_for": "Tom Jennings created FidoNet, the 1980s dial-up BBS network, and also co-founded the queercore punk zine Homocore.",
+    "why": "FidoNet is half-remembered and its creator's name is rarely known, so almost nobody types him. The pairing of BBS pioneer and queer punk zinester is a memorable reveal.",
+    "views": 202,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Mary Ann Horton",
+    "kind": "first",
+    "famous_for": "Mary Ann Horton wrote uuencode and was a key early Usenet developer, and she later led the push that made Lucent one of the first large US companies to add gender identity to its equal-opportunity policy.",
+    "why": "uuencode is familiar to old-timers but its author is not, so she is rarely typed. The story is strong but needs a little more explanation than Heineman's.",
+    "views": 409,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Rebecca Heineman",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "removable-storage",
+ "prompt": "Name an optical disc or removable storage format",
+ "status": "approved",
+ "current": "Stacked Volumetric Optical Disc",
+ "current_views": 98,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Hitachi Maxell's early-2000s proposal for a terabyte-class optical disc built from many stacked thin recording layers, which never reached market.",
+   "why": "It is rare, but its only story is 'an announced high-capacity disc that never shipped', which also describes HVD, Archival Disc and others. Nothing memorable is attached to it, so it is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "DiscoVision",
+    "kind": "first",
+    "famous_for": "DiscoVision was MCA's brand for the first consumer optical video disc, the format later sold as LaserDisc, and its first North American title was Jaws in December 1978.",
+    "why": "Players type LaserDisc and almost never its original MCA brand name, yet enthusiasts recognise it at once as the start of consumer optical media.",
+    "views": 1090,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "DataPlay",
+    "kind": "cautionary",
+    "famous_for": "DataPlay was a write-once optical disc about the size of a coin, launched around 2002 with pre-recorded albums from major labels, and the company failed within about a year.",
+    "why": "Almost nobody remembers it unprompted, but the doomed 'digital music on a tiny disc' bet is a well-known media-format flop.",
+    "views": 272,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Video Floppy",
+    "kind": "first",
+    "famous_for": "Sony's 1981 Mavica prototype recorded analog still images on a 2-inch magnetic 'Mavipak' floppy, an early electronic still camera that used no film.",
+    "why": "Players never reach for it; it is the surprising link between floppy disks and the origin of digital cameras.",
+    "views": 356,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "DiscoVision",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

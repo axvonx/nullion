@@ -1,0 +1,45 @@
+{
+ "cid": "penetration-testing-tool",
+ "prompt": "Name a penetration testing tool",
+ "status": "approved",
+ "current": "Garak",
+ "current_views": 172,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Garak is an open-source scanner, now maintained under NVIDIA, that probes large language models for jailbreaks, prompt injection and data leakage instead of attacking networks or hosts, and it is named after Elim Garak, the Cardassian tailor and spy in Star Trek: Deep Space Nine.",
+   "why": "Strongest case against it: it is a new, niche AI red-teaming tool, and its Star Trek name is light trivia rather than a real story. Still, almost no player reaches for an LLM scanner when asked for a pen test tool. The reveal lands as a twist: pen testing has expanded to attacking chatbots. It passes, though its story is thinner than ZMap's."
+  },
+  "contenders": [
+   {
+    "name": "Garak",
+    "kind": "oddity",
+    "famous_for": "Garak is a vulnerability scanner for large language models, not for networks, named after Elim Garak, the spy-tailor in Star Trek: Deep Space Nine, and now maintained under NVIDIA.",
+    "why": "Players type nmap, Metasploit and Burp. An LLM-attacking tool falls outside almost everyone's mental model of the category.",
+    "views": 172,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "ZMap",
+    "kind": "feat",
+    "famous_for": "ZMap, presented at USENIX Security 2013 by Durumeric, Wustrow and Halderman of the University of Michigan, can scan the entire public IPv4 address space in under 45 minutes from a single machine.",
+    "why": "Players who think of scanners type nmap or at most masscan. ZMap is mostly known to researchers, yet its internet-in-45-minutes feat is instantly impressive.",
+    "views": 228,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Reaver",
+    "kind": "cautionary",
+    "famous_for": "Reaver brute-forces Wi-Fi Protected Setup PINs in at most about 11,000 guesses, because WPS checks the 8-digit PIN in two halves and the last digit is only a checksum, a design flaw disclosed in 2011.",
+    "why": "Wireless players type Aircrack-ng. Reaver is a second-tier wireless tool, and the WPS design flaw makes it a memorable lesson.",
+    "views": null,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Garak",
+  "tricky": true,
+  "tricky_why": "Garak passes as the owner's pick, but ZMap's whole-internet-in-45-minutes feat is a stronger, more checkable story with similar rarity. The owner should decide whether to keep Garak's LLM-scanner twist or switch to ZMap."
+ },
+ "role": "claude-opus-5-5"
+}

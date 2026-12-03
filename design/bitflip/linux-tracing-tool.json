@@ -1,0 +1,44 @@
+{
+ "cid": "linux-tracing-tool",
+ "prompt": "Name a Linux tracing tool",
+ "status": "approved",
+ "current": "criticalstat",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "criticalstat is a bcc tool by Joel Fernandes that uses the kernel's preemptirq tracepoints to report long stretches with preemption or IRQs disabled.",
+   "why": "Strongest case against: it is rare only because it is obscure. It needs a kernel built with CONFIG_PREEMPTIRQ_EVENTS, and it has no origin, feat, oddity or failure story. Revealing it prompts 'what is that?', not 'oh, great one'. Rarity holds, but notability fails."
+  },
+  "contenders": [
+   {
+    "name": "mmiotrace",
+    "kind": "other",
+    "famous_for": "mmiotrace is an ftrace tracer written for the Nouveau project to record every memory-mapped I/O access made by NVIDIA's closed binary driver, so its GPU register programming could be reverse-engineered.",
+    "why": "It is a niche ftrace tracer that almost no player types, but a knowledgeable player enjoys the reverse-engineering story once it is revealed.",
+    "views": null,
+    "tier": "Race condition"
+   },
+   {
+    "name": "hwlat",
+    "kind": "oddity",
+    "famous_for": "The hwlat tracer spins a CPU with interrupts disabled and records gaps in time, exposing latency the OS cannot see, typically System Management Interrupts where firmware silently takes over the CPU.",
+    "why": "It is an obscure built-in tracer known mainly to real-time kernel people, yet the idea of catching time stolen by firmware is memorable.",
+    "views": null,
+    "tier": "Race condition"
+   },
+   {
+    "name": "rr",
+    "kind": "feat",
+    "famous_for": "Mozilla built rr to debug intermittent Firefox failures; it records a process's execution using hardware performance counters and replays it deterministically, including running backwards in gdb.",
+    "why": "Most players think of debuggers rather than tracers for this prompt. Some clever players may still type it to show off, which pushes it toward Works on my machine.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "mmiotrace",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

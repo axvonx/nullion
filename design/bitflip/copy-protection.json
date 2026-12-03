@@ -1,0 +1,44 @@
+{
+ "cid": "copy-protection",
+ "prompt": "Name a DRM or copy-protection scheme",
+ "status": "draft",
+ "current": "Video Encoded Invisible Light",
+ "current_views": 28,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "VEIL began as the light signals hidden in the 1987 TV show Captain Power and the Soldiers of the Future, which let viewers' toy guns fire at the screen and register hits; it was later repurposed as the VEIL Rights Assertion Mark, proposed to plug the analog hole.",
+   "why": "Strongest case against: it could be just an obscure, never-adopted analog-hole proposal with no story, since the Captain Power origin is niche toy lore. That fails: the link from a 1980s interactive toy show to a DRM mark is a real, checkable story that a knowledgeable player would enjoy. Almost nobody types it because it never shipped as mainstream DRM and players reach for CSS, HDCP or Macrovision first."
+  },
+  "contenders": [
+   {
+    "name": "Video Encoded Invisible Light",
+    "kind": "oddity",
+    "famous_for": "The same embedded-light signal that let Captain Power toy guns interact with the 1987 TV show was later pitched as a copy-protection rights mark for analog video.",
+    "why": "A failed analog-hole proposal that players never think of; even people who know DRM rarely know the name.",
+    "views": 28,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Flexplay",
+    "kind": "oddity",
+    "famous_for": "Flexplay DVDs were sealed in airtight packaging and became unreadable about 48 hours after opening, because a dye layer darkened when exposed to oxygen.",
+    "why": "A short-lived rental gimmick (sold as ez-D) that players rarely remember as DRM.",
+    "views": 1381,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Key2Audio",
+    "kind": "cautionary",
+    "famous_for": "Sony's key2audio CD copy protection could be defeated by drawing around the outer edge of the disc with a felt-tip marker, as widely reported in 2002.",
+    "why": "Players who name CD protection usually say the Sony rootkit, SafeDisc or Cactus Data Shield, not key2audio.",
+    "views": 58,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Video Encoded Invisible Light",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

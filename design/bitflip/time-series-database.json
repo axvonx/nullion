@@ -1,0 +1,44 @@
+{
+ "cid": "time-series-database",
+ "prompt": "Name a time-series database",
+ "status": "approved",
+ "current": "FAME",
+ "current_views": 136,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "FAME (Forecasting Analysis and Modeling Environment) was among the earliest commercial time-series databases, dating from the early 1980s, and was for decades a standard store for economic data at central banks and statistics agencies.",
+   "why": "Strongest fail case: it is a finance and econometrics product with no open-source or DevOps footprint, so it could seem merely obscure. But its 'first' story (a dedicated time-series database decades before InfluxDB or Prometheus, run inside central banks) is real and recognisable. It is also too far from the metrics and monitoring world for players to type it, so it passes both halves."
+  },
+  "contenders": [
+   {
+    "name": "FAME",
+    "kind": "first",
+    "famous_for": "FAME was among the earliest commercial time-series databases, dating from the early 1980s, and was long used by central banks and statistics agencies for economic time series.",
+    "why": "Players think of DevOps metrics stores. A 1980s econometrics database almost never comes to mind.",
+    "views": 136,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "PI System",
+    "kind": "other",
+    "famous_for": "OSIsoft, founded in 1980, built the PI System industrial data historian, and AVEVA acquired OSIsoft for about $5 billion in a deal announced in 2020.",
+    "why": "Industrial historians sit outside most software players' view of time-series databases, so it is rarely typed despite its huge industrial footprint.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Gorilla",
+    "kind": "feat",
+    "famous_for": "Facebook's 2015 Gorilla paper introduced delta-of-delta timestamp and XOR float compression that cut data points to about 1.37 bytes on average, a scheme later copied by many time-series databases.",
+    "why": "It is well known to engineers who read storage papers but is seldom typed, because players name products rather than paper designs.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "FAME",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

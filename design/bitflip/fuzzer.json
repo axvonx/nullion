@@ -1,0 +1,44 @@
+{
+ "cid": "fuzzer",
+ "prompt": "Name a fuzzer",
+ "status": "approved",
+ "current": "TortoiseFuzz",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "TortoiseFuzz is an NDSS 2020 research fuzzer that ranks inputs by 'coverage accounting', weighting security-sensitive edges instead of treating all coverage equally.",
+   "why": "It is rare, but only because it is an obscure academic AFL variant. Its sole distinction is a new input-prioritisation heuristic, one among dozens of AFL derivatives, and there is no first, feat, oddity or retold story. A revealed answer would get 'what is that?', not 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "Csmith",
+    "kind": "feat",
+    "famous_for": "Csmith's random C programs found over 325 previously unknown bugs in GCC, LLVM and other compilers, yet it found no wrong-code bugs in the formally verified middle-end of CompCert (PLDI 2011, 'Finding and Understanding Bugs in C Compilers').",
+    "why": "Players naming a fuzzer reach for AFL, libFuzzer or syzkaller. Compiler-testing generators are a niche that few people type, but compiler and PL people recognise it instantly, and the CompCert result is a classic retold story.",
+    "views": 64,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "jsfunfuzz",
+    "kind": "feat",
+    "famous_for": "Jesse Ruderman's jsfunfuzz, released by Mozilla in 2007, found well over a thousand bugs in Firefox's SpiderMonkey JavaScript engine.",
+    "why": "It is an older, browser-specific tool that modern players don't think of, and it is a landmark in browser-security history for anyone who knows it.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Fuzzilli",
+    "kind": "other",
+    "famous_for": "Fuzzilli, written by Samuel Groß of Google Project Zero, mutates an intermediate language instead of raw JavaScript and has found many security bugs in V8, JavaScriptCore and SpiderMonkey.",
+    "why": "It is known among browser-exploit researchers but rarely typed by general players, who default to AFL or libFuzzer.",
+    "views": null,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Csmith",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

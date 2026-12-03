@@ -1,0 +1,44 @@
+{
+ "cid": "column-encoding-scheme",
+ "prompt": "Name a column encoding scheme",
+ "status": "approved",
+ "current": "pseudodecimal encoding",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Pseudodecimal encoding was introduced in the BtrBlocks paper (Kuschewski et al., SIGMOD 2023): it stores a double such as 3.25 as two integers, the digits 325 and the decimal exponent 2.",
+   "why": "It is rare, since almost nobody outside the BtrBlocks and ALP papers types it, but it has no story. It is one paper's float trick, later surpassed by ALP. That makes it merely obscure, not a first, a feat or an oddity."
+  },
+  "contenders": [
+   {
+    "name": "Varint-G8IU",
+    "kind": "other",
+    "famous_for": "Varint-G8IU was introduced in the CIKM 2011 paper 'SIMD-Based Decoding of Posting Lists' from Amazon's A9, co-authored by Alexander Stepanov, creator of the C++ Standard Template Library.",
+    "why": "Only people who know the SIMD integer-compression literature would type it, and the STL creator behind it is a satisfying reveal.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Rice coding",
+    "kind": "first",
+    "famous_for": "Rice coding was developed by Robert F. Rice at NASA's Jet Propulsion Laboratory to compress spacecraft data, and it became the basis of the CCSDS lossless data compression standard.",
+    "why": "Players reach for dictionary encoding, RLE or delta encoding. Rice coding is an information-theory code few would think of as a column encoding.",
+    "views": 1383,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Group varint",
+    "kind": "other",
+    "famous_for": "Jeff Dean described group varint encoding as a technique used in Google's search index in his WSDM 2009 keynote, 'Challenges in Building Large-Scale Information Retrieval Systems'.",
+    "why": "Plain varint is the answer players know. The grouped variant is search-engine insider knowledge.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Varint-G8IU",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

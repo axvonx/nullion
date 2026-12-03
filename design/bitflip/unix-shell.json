@@ -1,0 +1,44 @@
+{
+ "cid": "unix-shell",
+ "prompt": "Name a Unix shell",
+ "status": "approved",
+ "current": "schemesh",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "schemesh is an interactive Unix shell that also works as a Chez Scheme REPL, so shell syntax and Scheme can be mixed on one line.",
+   "why": "It is rare, since players almost never type it. Its only hook is 'a shell fused with a Lisp', but scsh did that in 1994. That makes it derivative and merely obscure, with no first, feat or retold story of its own."
+  },
+  "contenders": [
+   {
+    "name": "Thompson shell",
+    "kind": "first",
+    "famous_for": "Ken Thompson's shell was the first Unix shell (1971). Its 'if' and 'goto' were separate external programs, and goto worked by seeking within the shell's own input file.",
+    "why": "Players type sh or bash, not the original Thompson shell by name. Knowledgeable players will enjoy the external-goto oddity once it is revealed.",
+    "views": 436,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "scsh",
+    "kind": "other",
+    "famous_for": "Olin Shivers' Scheme shell (1994) has a reference manual that opens with a famously misanthropic joke 'Acknowledgements' section, still widely retold among hackers.",
+    "why": "It is a niche research shell that ordinary players do not reach for, but Lisp and Unix veterans recognise the manual's rant.",
+    "views": 147,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "mpibash",
+    "kind": "oddity",
+    "famous_for": "mpibash is GNU bash extended with MPI built-ins at Los Alamos, so shell scripts can run as parallel programs across supercomputer nodes.",
+    "why": "It is almost never typed. 'Bash on a supercomputer via MPI' is a strange, checkable twist rather than plain obscurity.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Thompson shell",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

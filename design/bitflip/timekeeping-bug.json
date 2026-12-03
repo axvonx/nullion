@@ -1,0 +1,45 @@
+{
+ "cid": "timekeeping-bug",
+ "prompt": "Name a timekeeping bug",
+ "status": "approved",
+ "current": "Windows NT 49.7-day rollover",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "Windows' GetTickCount returns milliseconds since boot in a 32-bit counter that wraps after about 49.7 days; the same wrap hung Windows 95 and 98 (Microsoft KB216641), a bug found only in 1999 because few of those machines had ever stayed up that long.",
+   "why": "Merely-obscure case: it is a dry API wraparound, and the story mostly belongs to Win9x rather than NT. Not-rare case: Raymond Chen readers and old sysadmins know '49.7 days' well. Even so, ordinary players reach for Y2K and Y2038 first, and the 'nobody kept it running long enough to notice' twist is a real story, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "Windows NT 49.7-day rollover",
+    "kind": "cautionary",
+    "famous_for": "The 32-bit millisecond tick counter wraps after about 49.7 days of uptime; on Windows 95 and 98 the wrap hung the system, a bug that went unnoticed until 1999 because almost no machine stayed up that long.",
+    "why": "Players type the dated year bugs (Y2K, Y2038), not uptime-counter wraps; 49.7 is a number few would recall unprompted.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Boeing 787 248-day bug",
+    "kind": "cautionary",
+    "famous_for": "A 2015 FAA airworthiness directive required Boeing 787 generator control units to be power-cycled, because after 248 days of continuous power a signed 32-bit centisecond counter overflowed and could shut down all AC electrical power, even in flight.",
+    "why": "Aviation is far from where players look for a timekeeping bug; almost nobody types it, yet 'you have to reboot the Dreamliner' lands instantly when revealed.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Y2K22 bug",
+    "kind": "oddity",
+    "famous_for": "On 1 January 2022 Microsoft Exchange's malware-scanning engine stopped delivering mail because it stored dates as yymmddHHMM in a signed 32-bit integer, and 2201010001 exceeds the maximum of 2,147,483,647.",
+    "why": "It is recent and sysadmin-famous, but most players stop at Y2K and Y2038 and never think of a 2022 sequel.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Windows NT 49.7-day rollover",
+  "tricky": true,
+  "tricky_why": "The current pick passes, but the Boeing 787 248-day bug is arguably the better Bit Flip: it is rarer, it has higher stakes (it could cut an airliner's electrical power), and its story belongs squarely to the named bug. The NT pick's best anecdote really comes from Win95/98. The owner should decide whether to keep the confirmed NT pick or switch to the 787."
+ },
+ "role": "claude-opus-5-5"
+}

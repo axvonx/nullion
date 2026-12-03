@@ -1,0 +1,44 @@
+{
+ "cid": "unix-command",
+ "prompt": "Name a Unix command",
+ "status": "approved",
+ "current": "pom",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "pom prints the current phase of the moon, a standard BSD command whose whole job nods to hacker 'phase of the moon' bug folklore.",
+   "why": "Strongest case against: it is a toy from the BSD games collection, and the moon-phase joke may seem thin rather than a real story. But almost no player would type it, and a Unix command that only reports the moon's phase is a genuine oddity that knowledgeable players enjoy."
+  },
+  "contenders": [
+   {
+    "name": "pom",
+    "kind": "oddity",
+    "famous_for": "pom prints the current phase of the moon, a standard BSD command whose whole job nods to hacker 'phase of the moon' bug folklore.",
+    "why": "It is a novelty tool outside everyday use, and players reach for working utilities instead.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "dc",
+    "kind": "first",
+    "famous_for": "dc, the reverse-Polish desk calculator, is one of the oldest Unix programs: it ran on early PDP-11 Unix before the C language existed.",
+    "why": "Players think of bc or expr for arithmetic, and few remember dc, let alone its age.",
+    "views": 645,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "enigma",
+    "kind": "oddity",
+    "famous_for": "enigma (crypt) is a one-rotor cipher modelled on the WWII Enigma machine, and Reeds and Weinberger showed how to break Unix crypt(1) in 1984.",
+    "why": "It is a deprecated BSD leftover that almost nobody types as a Unix command.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "pom",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

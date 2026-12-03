@@ -1,0 +1,44 @@
+{
+ "cid": "proof-system",
+ "prompt": "Name a proof system",
+ "status": "approved",
+ "current": "Cirquent calculus",
+ "current_views": 64,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Cirquent calculus is Giorgi Japaridze's proof system for computability logic, in which formulas are circuit-like graphs that can share subcomponents.",
+   "why": "It is rare, but its only distinction is a technical feature (sharing) from a niche research programme; no player would react 'oh, great one', so it is obscure, not storied."
+  },
+  "contenders": [
+   {
+    "name": "Logic for Computable Functions",
+    "kind": "first",
+    "famous_for": "Robin Milner's LCF prover (Edinburgh, 1970s) introduced the ML programming language as its 'meta language' and the LCF approach of theorems as an abstract type, which HOL and Isabelle inherited.",
+    "why": "Players type Coq, Lean or natural deduction; almost nobody names LCF, yet many know ML and enjoy learning it was born as a prover's scripting language.",
+    "views": 508,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Automath",
+    "kind": "first",
+    "famous_for": "N. G. de Bruijn's Automath (1967) was the first computer proof checker, and in 1977 L. S. van Benthem Jutting used it to check all of Landau's Grundlagen der Analysis.",
+    "why": "A historical Dutch research system that modern players skip in favour of Coq, Lean and Isabelle, though its 'first ever' status is instantly appreciated.",
+    "views": 306,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "System U",
+    "kind": "cautionary",
+    "famous_for": "Jean-Yves Girard showed System U inconsistent in 1972 (Girard's paradox), a result that also refuted Martin-Löf's original 1971 type theory with Type:Type.",
+    "why": "Players name System F or the Calculus of Constructions, not the inconsistent system behind the type-theory equivalent of Russell's paradox.",
+    "views": 902,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Logic for Computable Functions",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,45 @@
+{
+ "cid": "image-file-format",
+ "prompt": "Name an image file format",
+ "status": "approved",
+ "current": "Farbfeld",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Farbfeld, from the suckless project, has no built-in compression and no options: its whole spec is an 8-byte 'farbfeld' magic, two 32-bit dimensions and raw 16-bit big-endian RGBA pixels, and you are meant to compress it with bzip2 or similar.",
+   "why": "Strongest fail case: it is just a niche minimalist format that a few suckless fans might type. But almost no player reaches for it, and its deliberate refusal to compress anything, with a spec that fits in a few lines, is a real oddity that knowledgeable players enjoy, not mere obscurity."
+  },
+  "contenders": [
+   {
+    "name": "Farbfeld",
+    "kind": "oddity",
+    "famous_for": "Farbfeld's entire specification is an 8-byte magic string, width, height and raw 16-bit RGBA pixels, with compression deliberately left to external tools such as bzip2.",
+    "why": "Known only in suckless and minimalist circles; ordinary players never type it.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Sixel",
+    "kind": "oddity",
+    "famous_for": "DEC created Sixel in the 1980s for its printers and VT240/VT340 terminals; each printable character encodes a vertical column of six pixels, and modern terminal emulators have revived it to show images inline.",
+    "why": "Players think of image formats as files on disk, not escape sequences sent to a terminal, so few type it, though terminal enthusiasts might.",
+    "views": 2807,
+    "tier": "Race condition"
+   },
+   {
+    "name": "BPG",
+    "kind": "other",
+    "famous_for": "BPG (Better Portable Graphics) was created by Fabrice Bellard, author of QEMU and FFmpeg, and stores still images as HEVC intra frames.",
+    "why": "It never gained browser support and is rarely remembered, despite its famous author.",
+    "views": 385,
+    "tier": "Race condition"
+   }
+  ],
+  "recommended": "Farbfeld",
+  "tricky": true,
+  "tricky_why": "Farbfeld passes and stays the confirmed pick, but Sixel's story, pixels encoded six at a time as printable characters on DEC terminals, is arguably the bigger 'oh, nice' moment. The owner should decide whether Sixel is rare enough among terminal-savvy players to replace Farbfeld."
+ },
+ "role": "claude-opus-5-5"
+}

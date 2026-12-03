@@ -1,0 +1,45 @@
+{
+ "cid": "filesystem",
+ "prompt": "Name a filesystem",
+ "status": "approved",
+ "current": "spufs",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "On the Cell Broadband Engine (the PlayStation 3's processor), Linux exposes the SPU coprocessors through spufs: you create an SPU context with mkdir under the spufs mount and run it with the dedicated spu_run system call.",
+   "why": "Case against: it is a niche pseudo-filesystem tied to one dead architecture, so it risks reading as mere obscurity. Few players will connect it to the PS3, and the 'programming a CPU through files' idea is subtle. Still, it is essentially never typed, and the reveal (you mkdir a coprocessor context, the PS3's Cell) is a genuine Unix 'everything is a file' oddity, so it passes both halves."
+  },
+  "contenders": [
+   {
+    "name": "spufs",
+    "kind": "oddity",
+    "famous_for": "Linux exposes the Cell processor's SPU coprocessors, the ones inside the PlayStation 3, as a filesystem: an SPU context is created by mkdir in the spufs mount and run via the spu_run system call.",
+    "why": "A pseudo-filesystem for a single defunct CPU architecture; almost no player reaches for it when naming filesystems.",
+    "views": null,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Rubberhose",
+    "kind": "other",
+    "famous_for": "Rubberhose, a deniable-encryption storage system for Linux released in the late 1990s, was co-written by Julian Assange with Suelette Dreyfus and Ralf-Philipp Weinmann.",
+    "why": "Nobody lists a 1990s deniable-encryption filesystem, but the Assange authorship is an instant 'oh, that's a great one' reveal.",
+    "views": 2390,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "WinFS",
+    "kind": "cautionary",
+    "famous_for": "WinFS, the relational database-backed storage system promised as a pillar of Windows Longhorn, was dropped from Vista and then cancelled as a separate product in 2006.",
+    "why": "Players naming filesystems type real shipped ones; a cancelled Microsoft vaporware project rarely comes to mind, though its failure is well remembered.",
+    "views": 1344,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "spufs",
+  "tricky": true,
+  "tricky_why": "spufs is the confirmed pick and passes, but Rubberhose has an arguably stronger and more broadly recognisable story (Julian Assange as co-author). However, it sits closer to the scope edge, since it is an encryption/deniability system rather than a classic filesystem implementation. The owner should decide whether that scope risk is worth the better reveal."
+ },
+ "role": "claude-opus-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "cid": "x86-cpu-feature-flag",
+ "prompt": "Name an x86 CPU feature flag",
+ "status": "approved",
+ "current": "PSE-36",
+ "current_views": 58,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "PSE-36 let 32-bit non-PAE page tables reach physical memory above 4 GB, but only through 4 MB pages.",
+   "why": "It is rare, but the case against it is strong. It is a minor variant of PSE that PAE superseded, with no first, failure or retold anecdote, and the spec's own Sub-kinds list names it. Its obscurity is not a story."
+  },
+  "contenders": [
+   {
+    "name": "MPX",
+    "kind": "cautionary",
+    "famous_for": "Intel's Memory Protection Extensions shipped in Skylake for hardware bounds checking, then GCC dropped support in GCC 9, Linux removed it in kernel 5.6, and Intel left it out of later CPUs.",
+    "why": "It is a dead extension that few players remember, and its rise-and-abandonment arc is a known lesson in the field.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "HLE",
+    "kind": "cautionary",
+    "famous_for": "Intel disabled TSX (HLE and RTM) by microcode on Haswell and early Broadwell in 2014 after an erratum, and later deprecated HLE entirely.",
+    "why": "Players type TSX or RTM if anything, and the HLE half is almost never named.",
+    "views": 575,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "PadLock",
+    "kind": "first",
+    "famous_for": "VIA's PadLock engine put a hardware RNG and AES acceleration on x86 chips (C3 Nehemiah, 2003) years before Intel's AES-NI arrived in 2010.",
+    "why": "It is VIA-only and long forgotten, and few players think beyond Intel and AMD.",
+    "views": 51,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "MPX",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

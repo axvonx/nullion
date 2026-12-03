@@ -1,0 +1,44 @@
+{
+ "cid": "payment-system",
+ "prompt": "Name a payment system",
+ "status": "draft",
+ "current": "Zimswitch",
+ "current_views": null,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Zimswitch is Zimbabwe's national interbank switch, which links ATMs, POS terminals and mobile transfers between the country's banks.",
+   "why": "It is rare, since almost nobody types it, but it has no checkable first, feat, oddity or lesson. Its interest is only that it is obscure, which the rule excludes. Zimbabwe's hyperinflation story belongs to the currency, not the switch."
+  },
+  "contenders": [
+   {
+    "name": "Mondex",
+    "kind": "feat",
+    "famous_for": "The Mondex smart-card electronic purse was one of the first commercial systems formally proved correct in Z, earning ITSEC E6, the highest assurance level, and it later became a pilot problem of the Verified Software Grand Challenge.",
+    "why": "It is a 1990s UK smart-card cash pilot that players rarely recall. Formal-methods people recognise it at once.",
+    "views": 692,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Wirecard",
+    "kind": "cautionary",
+    "famous_for": "Wirecard, a German payment processor in the DAX index, collapsed into insolvency in June 2020 after admitting that €1.9 billion shown on its balance sheet probably did not exist.",
+    "why": "Players think of it as a fraud scandal rather than a payment processor, so they rarely type it, but they recognise the story once it is revealed.",
+    "views": 4763,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "E-gold",
+    "kind": "cautionary",
+    "famous_for": "E-gold, a digital payment system backed by gold, was one of the first web payment systems with millions of accounts; in 2008 its founders pleaded guilty to money laundering and running an unlicensed money transmitting business.",
+    "why": "It is a forgotten pioneer from before PayPal's dominance, rarely typed but well known to people who know internet payments history.",
+    "views": 607,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Mondex",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

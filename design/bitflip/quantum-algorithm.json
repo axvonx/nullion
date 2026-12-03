@@ -1,0 +1,44 @@
+{
+ "cid": "quantum-algorithm",
+ "prompt": "Name a quantum algorithm",
+ "status": "approved",
+ "current": "Aharonov–Jones–Landau algorithm",
+ "current_views": 116,
+ "judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "The Aharonov–Jones–Landau algorithm (2006) is a polynomial-time quantum algorithm that approximates the Jones polynomial, a knot invariant, at roots of unity, a problem later shown to be BQP-complete for suitable roots.",
+   "why": "Strongest case against: it is a technical result known mainly to complexity theorists, and the knot-theory link could read as mere specialism. But nobody reaches for it over Shor, Grover or VQE, and the reveal of 'a quantum algorithm for untangling knot invariants' is a strange, memorable story, not just obscurity. It passes on both counts."
+  },
+  "contenders": [
+   {
+    "name": "Aharonov–Jones–Landau algorithm",
+    "kind": "oddity",
+    "famous_for": "It approximates the Jones polynomial of knots and links at roots of unity in quantum polynomial time, and approximating that knot invariant is BQP-complete, so a knot-theory problem captures the full power of quantum computing.",
+    "why": "It sits outside the factoring, search and variational canon that players draw on, and only complexity and topology specialists know it by name.",
+    "views": 116,
+    "tier": "Bit Flip"
+   },
+   {
+    "name": "Regev's factoring algorithm",
+    "kind": "feat",
+    "famous_for": "Oded Regev's 2023 algorithm was the first substantial asymptotic improvement on Shor's factoring circuit in nearly 30 years, using about n^1.5 gates per run over roughly √n independent runs.",
+    "why": "It is recent and players type 'Shor' by reflex, so few would name its successor even though Quanta covered it.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Quantum sort",
+    "kind": "cautionary",
+    "famous_for": "Høyer, Neerbek and Shi proved in 2001 that comparison-based sorting on a quantum computer still needs Ω(n log n) comparisons, so quantum computers give no asymptotic speedup for sorting.",
+    "why": "Players name algorithms that achieve speedups, not a famous case of quantum computing failing to beat classical.",
+    "views": 197,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Aharonov–Jones–Landau algorithm",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

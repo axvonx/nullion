@@ -1,0 +1,44 @@
+{
+ "cid": "simd-extension",
+ "prompt": "Name a SIMD extension",
+ "status": "approved",
+ "current": "Extended MMX",
+ "current_views": 121,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Extended MMX was AMD's label for the integer subset of Intel's SSE that the Athlon added alongside Enhanced 3DNow!. Cyrix also used the name for its own MMX additions on the 6x86MX.",
+   "why": "It is rare, but it is only obscure. It is a marketing label for a borrowed subset, and its name is ambiguous between two vendors. A reveal gets 'what is that?', not 'great one'. It has no origin, feat, oddity or failure story."
+  },
+  "contenders": [
+   {
+    "name": "XTheadVector",
+    "kind": "cautionary",
+    "famous_for": "T-Head's XuanTie C910 implemented this pre-ratification RVV 0.7.1 vector extension. In 2024 CISPA researchers disclosed GhostWrite, a hardware bug in its vector store instructions that let unprivileged code write arbitrary physical memory. The fix was to disable the vector unit.",
+    "why": "Players reach for RVV, not a vendor-prefixed pre-standard draft. The GhostWrite story is well known among security and RISC-V people.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "AVX512VP2INTERSECT",
+    "kind": "oddity",
+    "famous_for": "Intel shipped it only in Tiger Lake and then dropped it. A 2022 paper showed that emulating it with other AVX-512 instructions was faster than the native instruction. AMD later implemented it in Zen 5.",
+    "why": "It is a deep AVX-512 subset name that almost nobody types, unlike AVX-512 itself or BW/VL.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "SSE5",
+    "kind": "cautionary",
+    "famous_for": "AMD announced SSE5 in 2007. After Intel announced AVX, AMD abandoned it and reworked it into XOP, FMA4 and F16C-compatible conversions, so it never shipped under that name.",
+    "why": "The never-shipped name is forgotten next to SSE through SSE4.2. Players stop at SSE4.",
+    "views": 118,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "XTheadVector",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}

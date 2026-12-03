@@ -1,0 +1,44 @@
+{
+ "cid": "cryptographic-hardness-assumption",
+ "prompt": "Name a cryptographic hardness assumption",
+ "status": "approved",
+ "current": "Sub-group hiding",
+ "current_views": 0,
+ "judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Subgroup hiding was introduced by Boneh, Goh and Nissim in 2005 for composite-order bilinear groups in the BGN cryptosystem, which allows unlimited additions and one multiplication on ciphertexts.",
+   "why": "It is rare: almost no player would type it. Its only story belongs to the BGN scheme, not to the assumption, and composite-order groups were later mostly replaced by prime-order versions. A player who sees it revealed is more likely to think 'what is that?' than 'great one', so it is merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "Computational supersingular isogeny problem",
+    "kind": "cautionary",
+    "famous_for": "In 2022 Castryck and Decru broke this assumption behind SIDH/SIKE, which had reached NIST's fourth post-quantum round, recovering a SIKEp434 key in about an hour on a single classical CPU core.",
+    "why": "Players type LWE, factoring or discrete log. The SIDH-specific isogeny problem is niche, but the dramatic collapse of a NIST finalist candidate is widely retold.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Merkle-Hellman Knapsack Problem",
+    "kind": "cautionary",
+    "famous_for": "Merkle offered $100 to anyone who could break his knapsack cryptosystem and paid Shamir after his 1982 polynomial-time attack, then paid $1,000 to Brickell for breaking the iterated version in 1984.",
+    "why": "Few players name a knapsack assumption at all, and the cash-prize story of an early public-key scheme being broken is a classic in the field.",
+    "views": null,
+    "tier": "Heisenbug"
+   },
+   {
+    "name": "Knowledge of Exponent Assumption",
+    "kind": "oddity",
+    "famous_for": "Bellare and Palacio showed at Crypto 2004 that Hada and Tanaka's second knowledge-of-exponent assumption (KEA2) is false, yet non-falsifiable knowledge assumptions of this kind later underpinned the SNARKs used in Zcash.",
+    "why": "It is a non-standard, non-falsifiable assumption that only specialists know by name, so players rarely type it.",
+    "views": null,
+    "tier": "Heisenbug"
+   }
+  ],
+  "recommended": "Computational supersingular isogeny problem",
+  "tricky": false
+ },
+ "role": "claude-opus-5-5"
+}
