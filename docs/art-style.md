@@ -75,8 +75,10 @@ Uarch multiplexer shape) and almost nothing (Runtime). These rules apply to ever
   - Then the rings strip things away: colour first (Ring −2 greyscale), then pixels (Ring −3 1-bit), then
     everything (Landauer).
   - So the top layers aren't sparse on purpose: a desktop or a heap is still a furnished place.
-- **S5 (proposed, not yet agreed).** Neighbouring layers differ in hue family, so a crossing reads as a new place.
-  Endless has four green layers in a row (Firmware, VMM, Ring −1, EPT), and Daily has two (Firmware, Ring −1).
+- **S5. Neighbouring layers differ in hue family,** so a crossing reads as a new place. Endless had four green
+  layers in a row (Firmware, VMM, Ring −1, EPT); Ring −1 moved to the `ice` blue-white phosphor on 2026-12-02.
+- **True Endless is exempt (owner, 2026-12-02).** The Slab Spa and the Kthread Kabin are the machine's dreams and
+  don't follow the dive's design rules: not these setpiece rules, and not the props' view rule (rule 5).
 
 ### Audit, 2026-12-02
 
@@ -91,7 +93,7 @@ code for Userspace only; check the other layers in motion before reworking them.
 | OS userspace | night skyline, spire | horizon | S3: searchlight, beacon blink and train all move | keep the train, still the rest |
 | Kernel | interlocking gears | machine | S2: the full-chroma orange gear outshines the props | gears in mid and dark tones |
 | Drivers | neon die and traces | machine | S2, borderline: bright traces | dim the traces one step |
-| Firmware | phosphor ring | machine | S5 next to Ring −1 | keep; move the neighbours off green |
+| Firmware | phosphor ring | machine | S5 next to Ring −1 (fixed in batch 1) | keep; move the neighbours off green |
 | Ring −1 | wireframe room, bar-chart panels | place | S1: bar charts; S5: green | panels become racks; new hue |
 | Ring −2 | frozen clock | machine | – | keep |
 | Ring −3 | 1-bit rails and buildings | place | – | keep |
@@ -114,8 +116,9 @@ code for Userspace only; check the other layers in motion before reworking them.
 | Lithography | wafer rings | machine | – | keep |
 | Bandgap | sine wave on a ladder | diagram | S1 | a physical apparatus (a tunnelling junction) |
 | Landauer | near-empty | exception | – | keep (intentional) |
-| Slab Spa | perspective room, pool | place | view rule 5 (perspective); far more detailed than any layer | owner call: a dream exception, or flatten it |
-| Kthread Kabin | log wall, waterfall | place | S2: high-contrast stripes | dim |
+| Slab Spa | perspective room, pool | place | exempt (True Endless) | keep |
+| Kthread Kabin | log wall, waterfall | place | exempt (True Endless) | keep |
 
-Tally: 7 need nothing (plus Firmware, which keeps its own art); S1 10, S2 5, S3 1, S4 8, S5 4
-(if agreed); 1 owner call (Slab Spa). A layer can break more than one rule.
+Tally (before the reworks): 7 need nothing, plus Firmware (keeps its own art) and the two exempt True Endless
+layers; S1 10, S2 4, S3 1, S4 8, S5 4. A layer can break more than one rule. Reworks go in thematic batches,
+most significant first: 1 Daily tuning (done 2026-12-02), 2 Daily redraws, 3 Endless diagrams, 4 Endless leftovers.
