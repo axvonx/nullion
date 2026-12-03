@@ -3,7 +3,7 @@ import { tiled, vgrad, vis } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import type { EntityDef } from '../render/v4/kit';
 import { kernel } from './kernel';
-import { KWALL, R, frame, line, mod, px, rect } from './shared/draw-kit';
+import { KWALL, R, frame, giantCog, px, rect } from './shared/draw-kit';
 import { cga, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -154,7 +154,14 @@ export const kernelEntry: LayerArt = {
   },
   setpiece: {
     base: ({ ctx, t, W, cx, top, bot, cy, H }) => {
-      // Full-bleed Syscall Containment Dam: full-width riveted bulkhead, flanking pressure towers, central sluice gate with animated clearance scanner!
+      // The syscall dam, in the Kernel's machine room (S6): steam manifolds above and below, buttresses, a bulkhead
+      // across the band and the sluice gate in the middle, raised and lowered by a cog beside it. One motion (S3): the
+      // gate and its cog. Low-intensity colours only (S2).
+      for (const py of [top + 10, bot - 18]) {
+        rect(ctx, 0, py, W, 8, '#00aaaa');
+        rect(ctx, 0, py + 6, W, 2, '#000000');
+        for (let x = 20; x < W; x += 40) rect(ctx, x, py - 2, 4, 12, '#555555');
+      }
       const wallY = cy - 36;
       rect(ctx, 0, wallY, W, 72, '#555555');
       rect(ctx, 0, wallY, W, 2, '#aaaaaa');
@@ -167,34 +174,23 @@ export const kernelEntry: LayerArt = {
       }
       // Central glowing syscall sluice gate with chunky striped blast-gate portcullis teeth
       rect(ctx, cx - 34, wallY + 4, 68, 64, '#000000');
-      frame(ctx, cx - 34, wallY + 4, 68, 64, '#55ffff');
-      for (let y = wallY + 10; y < wallY + 64; y += 6) rect(ctx, cx - 30, y, 60, 1, '#00aaaa');
+      frame(ctx, cx - 34, wallY + 4, 68, 64, '#00aaaa');
+      for (let y = wallY + 10; y < wallY + 64; y += 6) rect(ctx, cx - 30, y, 60, 1, '#005555');
       // Partially raised heavy portcullis teeth + hazard header beam inside the sluice
-      const gateLift = 18 + R(Math.sin(t * 0.7) * 4);
+      const swing = Math.sin(t * 0.35);
+      const gateLift = 18 + R(swing * 6);
       rect(ctx, cx - 32, wallY + 6, 64, gateLift, '#555555');
       for (let sx = cx - 30; sx < cx + 28; sx += 8) {
-        rect(ctx, sx, wallY + 6, 4, 4, '#ffff55');
+        rect(ctx, sx, wallY + 6, 4, 4, '#aa5500');
         rect(ctx, sx + 1, wallY + 6 + gateLift, 3, 7, '#aaaaaa');
-        rect(ctx, sx + 2, wallY + 13 + gateLift, 1, 3, '#ffffff');
       }
-      // Animated cyan clearance scanner bar inside the sluice gate
-      const scanY = wallY + 8 + Math.floor(mod(t * 22, 54));
-      rect(ctx, cx - 30, scanY, 60, 2, '#55ffff');
-      // Flanking pressure gauges
-      for (const gx of [cx - 56, cx + 48]) {
-        rect(ctx, gx, wallY + 8, 8, 56, '#000000');
-        const fill = 14 + Math.floor((Math.sin(t * 1.6 + gx) * 0.5 + 0.5) * 38);
-        rect(ctx, gx + 1, wallY + 63 - fill, 6, fill, '#55ffff');
-      }
+      // The cog that winds the gate, turning as it rises and falls, and a still pressure gauge on the other side.
+      giantCog(ctx, cx + 62, wallY + 18, 18, swing * 1.2, '#555555', '#000000', '#aaaaaa', 10);
+      rect(ctx, cx + 34, wallY + 16, 12, 3, '#555555');
+      rect(ctx, cx - 56, wallY + 8, 8, 56, '#000000');
+      rect(ctx, cx - 55, wallY + 34, 6, 29, '#00aaaa');
     },
-    detail: ({ ctx, t, W, top }) => {
-      for (const sx of [24, W - 32]) {
-        const on = Math.floor(t * 2) % 2 === 0;
-        rect(ctx, sx, top + 10, 8, 6, on ? '#ffff55' : '#aa5500');
-        const sa = Math.sin(t * 1.2 + sx) * 14;
-        line(ctx, sx + 4, top + 16, sx + 4 + sa, top + 70, on ? '#00aaaa' : '#005555');
-      }
-    },
+
   },
   critters: {
     motions: [MotionType.Patrol, MotionType.Perch],

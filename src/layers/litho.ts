@@ -1,9 +1,9 @@
 /** Layer `litho`: 13.5nm EUV interference fringes etched into crystalline silicon. */
-import { hash, prows, vis } from '../render/art-common';
+import { prows, vis } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef } from '../render/v4/kit';
 import { ringMinus3 } from './ring-3';
-import { R, disc, fill, line, mod, rect, ring } from './shared/draw-kit';
+import { R, disc, fill, frame, line, rect, ring } from './shared/draw-kit';
 import { E, K, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -114,47 +114,57 @@ export const litho: LayerArt = {
     entities();
   },
   setpiece: {
-    base: ({ ctx, t, W, cx, top, bot, cy, H }) => {
-      // Full-bleed 13.5nm EUV Fresnel Diffraction Target + giant curved EUV condenser mirror arcs focusing beams onto the central reticle!
-      for (let y = top + 12; y < bot - 12; y += 20) {
-        for (let x = 12 + ((y / 20) % 2) * 10; x < W - 12; x += 20) {
-          rect(ctx, x, y, 2, 2, '#555555');
-        }
+    base: ({ ctx, t, W, cx, top, bot, cy }) => {
+      // An EUV scanner, the machine that prints the chip: a vacuum chamber holding the light source (a tin-droplet
+      // vessel with its collector mirror), mirrors on posts bouncing the beam up to the reticle stage and back down to
+      // the wafer on its chuck. One motion (S3): the wafer stage scanning slowly under the beam. Mid and dark tones
+      // only (S2).
+      const x0 = R(W * 0.08);
+      const x1 = R(W * 0.92);
+      const y0 = top + 12;
+      const y1 = bot - 12;
+      frame(ctx, x0, y0, x1 - x0, y1 - y0, '#555555');
+      frame(ctx, x0 + 2, y0 + 2, x1 - x0 - 4, y1 - y0 - 4, '#555555');
+      for (let x = x0 + 8; x < x1 - 4; x += 24) {
+        rect(ctx, x, y0 + 4, 2, 2, '#aaaaaa');
+        rect(ctx, x, y1 - 6, 2, 2, '#aaaaaa');
       }
-      // Giant curved EUV condenser mirror arcs framing left & right edges + focused beam rays
-      const arcR = Math.min(82, R(H * 0.42));
-      for (let dy = -arcR; dy <= arcR; dy += 2) {
-        const bend = Math.floor((dy * dy) / (arcR * 2.2));
-        rect(ctx, 10 + bend, cy + dy, 5, 2, '#aaaaaa');
-        rect(ctx, 15 + bend, cy + dy, 2, 2, '#ffffff');
-        rect(ctx, W - 15 - bend, cy + dy, 5, 2, '#aaaaaa');
-        rect(ctx, W - 17 - bend, cy + dy, 2, 2, '#ffffff');
+      // The source vessel and its collector.
+      const sx = R(W * 0.2);
+      const sy = cy + 18;
+      disc(ctx, sx, sy, 18, '#555555');
+      ring(ctx, sx, sy, 18, '#aaaaaa');
+      for (let a = -60; a <= 60; a += 6) {
+        const r = (a * Math.PI) / 180;
+        rect(ctx, sx - R(Math.cos(r) * 12), sy + R(Math.sin(r) * 12), 2, 2, '#aaaaaa');
       }
-      for (const dy of [-arcR + 12, 0, arcR - 12]) {
-        line(ctx, 20, cy + dy, cx, cy, '#555555');
-        line(ctx, W - 20, cy + dy, cx, cy, '#555555');
+      disc(ctx, sx + 2, sy, 2, '#aaaaaa');
+      rect(ctx, sx - 4, sy + 18, 8, y1 - 4 - (sy + 18), '#555555');
+      // Mirrors on posts, the reticle stage at the top, the wafer stage at the bottom.
+      const m1 = [R(W * 0.34), y0 + 26] as const;
+      const ret = [cx, y0 + 14] as const;
+      const m2 = [R(W * 0.68), cy - 4] as const;
+      const scan = R(Math.sin(t * 0.3) * Math.min(40, W * 0.08));
+      const waf = [cx + 30 + scan, y1 - 24] as const;
+      line(ctx, sx, sy, m1[0], m1[1], '#555555');
+      line(ctx, m1[0], m1[1], ret[0], ret[1] + 4, '#555555');
+      line(ctx, ret[0], ret[1] + 4, m2[0], m2[1], '#555555');
+      line(ctx, m2[0], m2[1], cx + 30, waf[1], '#555555');
+      for (const [mx, my] of [m1, m2]) {
+        rect(ctx, mx - 8, my - 2, 16, 4, '#aaaaaa');
+        rect(ctx, mx - 1, my + 2, 2, Math.max(4, y1 - 4 - (my + 2)), '#555555');
       }
-      // Expanding animated EUV wavefront + static Fresnel interference rings
-      for (const rad of [92, 70, 50, 34, 18]) {
-        ring(ctx, cx, cy, rad, rad <= 34 ? '#aaaaaa' : '#555555');
-      }
-      const waveR = 12 + Math.floor(mod(t * 28, 88));
-      ring(ctx, cx, cy, waveR, '#ffffff');
-      disc(ctx, cx, cy, 4, '#ffffff');
-      rect(ctx, cx, top + 4, 1, H - 8, '#555555');
-      rect(ctx, 8, cy, W - 16, 1, '#555555');
-    },
-    detail: ({ ctx, t, W, top, H }) => {
-      for (let k = 0; k < 16; k++) {
-        if (Math.floor(t * 2 + k * 1.3) % 3 === 0) {
-          const x = hash(k * 17 + 3) * W;
-          const y = top + hash(k * 23 + 7) * H;
-          rect(ctx, x, y, 1, 3, '#ffffff');
-          rect(ctx, x - 1, y + 1, 3, 1, '#aaaaaa');
-        }
-      }
+      rect(ctx, ret[0] - 28, ret[1], 56, 4, '#aaaaaa');
+      for (let k = 0; k < 6; k++) rect(ctx, ret[0] - 22 + k * 8, ret[1] + 1, 4, 2, '#555555');
+      rect(ctx, ret[0] - 32, ret[1] - 3, 64, 3, '#555555');
+      // Wafer on its chuck, on the scanning stage's rails.
+      rect(ctx, x0 + 40, y1 - 12, x1 - x0 - 80, 3, '#555555');
+      rect(ctx, waf[0] - 30, waf[1] + 4, 60, 8, '#555555');
+      frame(ctx, waf[0] - 30, waf[1] + 4, 60, 8, '#aaaaaa');
+      rect(ctx, waf[0] - 22, waf[1] + 1, 44, 3, '#aaaaaa');
     },
   },
+
   critters: {
     motions: [MotionType.Fly, MotionType.Float],
     count: 3,

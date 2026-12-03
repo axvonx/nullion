@@ -7,6 +7,11 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Setpieces, more Endless layers join their families:** Bytecode and JIT stand in Runtime's heap cavern (truss
+  columns and crane rail; the crane holds JIT's crucible); Kernel entry and Arch & interrupt stand in the Kernel's
+  machine room (steam manifolds and cogs; a cog now winds the syscall gate, and Arch & interrupt turns magenta beside
+  the Kernel's red); the Dynamic linker is the reading room's card catalogue, in green and olive; Lithography is an EUV
+  scanner, its wafer stage scanning under the beam.
 - **Setpieces, Endless layers join their families:** VMM is the hypervisor as puppeteer in Ring −1's hall of
   mirrors, its eye in the control bar and rack guests swinging on the strings; EPT is Ring −1's mirror laid flat, the
   host page table the guest table's dim reflection; SMRAM is Ring −2's stopped time, a longcase clock chained shut in

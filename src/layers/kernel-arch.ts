@@ -3,7 +3,7 @@ import { SEAM_H, tiled, vgrad, vis } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef } from '../render/v4/kit';
 import { kernel } from './kernel';
-import { KWALL, R, disc, frame, mod, rect } from './shared/draw-kit';
+import { KWALL, R, disc, frame, giantCog, mod, rect } from './shared/draw-kit';
 import { cga, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -144,30 +144,37 @@ export const kernelArch: LayerArt = {
   setpiece: {
     base: ({ ctx, t, W, cx, top, bot, H }) => {
       // The interrupt relay spire: a stepped spire with a crown coil, busbars out to the IRQ lines either side.
-      // Low-intensity colours only (S2).
+      // It stands in the Kernel's machine room (S6): steam manifolds above and below, still cogs at the spire's base.
+      // Magenta, not the Kernel's red (S5). Low-intensity colours only (S2).
+      for (const py of [top + 2, bot - 10]) {
+        rect(ctx, 0, py, W, 7, '#555555');
+        rect(ctx, 0, py + 5, W, 2, '#000000');
+        for (let x = 20; x < W; x += 40) rect(ctx, x, py - 2, 4, 11, '#aa00aa');
+      }
       for (const sx of [6, W - 20]) {
         rect(ctx, sx, top + 8, 14, H - 16, '#555555');
         for (let y = top + 14; y < bot - 14; y += 10) rect(ctx, sx + 3, y, 8, 4, '#000000');
       }
       // Stepped Tesla relay spire silhouette (wide base, terraced middle, crown insulator rings)
       rect(ctx, cx - 28, bot - 44, 56, 36, '#555555');
-      frame(ctx, cx - 28, bot - 44, 56, 36, '#aa0000');
+      frame(ctx, cx - 28, bot - 44, 56, 36, '#aaaaaa');
       rect(ctx, cx - 18, top + 28, 36, H - 72, '#555555');
-      frame(ctx, cx - 18, top + 28, 36, H - 72, '#aa0000');
+      frame(ctx, cx - 18, top + 28, 36, H - 72, '#aaaaaa');
       rect(ctx, cx - 9, top + 14, 18, 16, '#aaaaaa');
-      rect(ctx, cx - 15, top + 18, 30, 3, '#aa0000');
-      rect(ctx, cx - 15, top + 24, 30, 3, '#aa0000');
-      disc(ctx, cx, top + 11, 6, '#aa0000');
+      rect(ctx, cx - 15, top + 18, 30, 3, '#aa00aa');
+      rect(ctx, cx - 15, top + 24, 30, 3, '#aa00aa');
+      disc(ctx, cx, top + 11, 6, '#aa00aa');
       for (let k = 0; k < 8; k++) {
         const ly = top + 34 + k * Math.floor((H - 50) / 8);
         const halfW = ly > bot - 44 ? 28 : 18;
         // Thick 2px copper busbars + bold IRQ pin collars
-        rect(ctx, 20, ly, cx - halfW - 20, 2, '#aa0000');
-        rect(ctx, cx + halfW, ly, W - 20 - (cx + halfW), 2, '#aa0000');
+        rect(ctx, 20, ly, cx - halfW - 20, 2, '#aa00aa');
+        rect(ctx, cx + halfW, ly, W - 20 - (cx + halfW), 2, '#aa00aa');
         rect(ctx, cx - halfW - 6, ly - 2, 6, 6, '#aaaaaa');
         rect(ctx, cx + halfW, ly - 2, 6, 6, '#aaaaaa');
         rect(ctx, cx - 10, ly - 1, 20, 4, '#000000');
       }
+      for (const side of [-1, 1] as const) giantCog(ctx, cx + side * 44, bot - 26, 16, side * 0.3, '#555555', '#000000', '#aaaaaa', 10);
       // The one motion (S3): a spark climbing the spire to the crown, slowly.
       const sparkY = R(bot - 46 - mod(t * 12, Math.max(20, bot - 46 - (top + 18))));
       rect(ctx, cx - 1, sparkY, 3, 3, '#aa5500');

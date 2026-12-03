@@ -3,7 +3,7 @@ import { prows, vis } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import type { EntityDef } from '../render/v4/kit';
 import { libraries } from './libraries';
-import { R, fill, frame, line, px, rect } from './shared/draw-kit';
+import { R, fill, frame, rect } from './shared/draw-kit';
 import { E, K, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -162,49 +162,61 @@ export const linker: LayerArt = {
     entities();
   },
   setpiece: {
-    base: ({ ctx, t, W, cx, top, bot, H }) => {
-      // The dynamic linker's patch-bay switchboard: jack racks either side, the GOT/PLT relay pillar in the middle,
-      // cords strung between. One motion (S3): two unplugged cords swaying. Mid and dark tones only (S2).
-      // Horizontal slate rack rails across full width
-      for (let y = top + 16; y < bot - 12; y += 24) {
-        rect(ctx, 0, y, W, 2, '#555555');
-      }
-      const leftX = 12;
-      const rightX = W - 34;
-      rect(ctx, leftX, top + 8, 22, H - 16, '#555555');
-      rect(ctx, rightX, top + 8, 22, H - 16, '#555555');
-      // Central vertical GOT/PLT relay pillar
-      rect(ctx, cx - 10, top + 8, 20, H - 16, '#555555');
-      frame(ctx, cx - 10, top + 8, 20, H - 16, '#aaaaaa');
-      for (let k = 0; k < 6; k++) {
-        const y0 = top + 20 + k * Math.floor((H - 36) / 6);
-        const y1 = top + 20 + ((k * 2 + 1) % 6) * Math.floor((H - 36) / 6);
-        rect(ctx, leftX + 4, y0 - 2, 12, 4, '#000000');
-        rect(ctx, rightX + 6, y1 - 2, 12, 4, '#000000');
-        // Chunky plug barrels protruding from the switchboard jack bays
-        rect(ctx, leftX + 16, y0 - 2, 7, 5, '#aaaaaa');
-        rect(ctx, leftX + 21, y0 - 1, 3, 3, '#aa5500');
-        rect(ctx, rightX - 1, y1 - 2, 7, 5, '#aaaaaa');
-        rect(ctx, rightX - 2, y1 - 1, 3, 3, '#aa5500');
-        rect(ctx, cx - 6, y0 - 1, 12, 3, '#000000');
-        for (let s = 0; s <= 32; s++) {
-          const q = s / 32;
-          const x = leftX + 24 + (rightX - 2 - (leftX + 24)) * q;
-          const y = y0 + (y1 - y0) * q + Math.sin(q * Math.PI) * (14 + (k % 3) * 6);
-          px(ctx, x, y, k % 2 ? '#aa5500' : '#555555');
+    base: ({ ctx, t, W, cx, top, bot, cy, H }) => {
+      // The dynamic linker as the reading room's card catalogue (S6: Libraries' reading room): every symbol is looked
+      // up in a drawer. Timber pillars and arches behind, the catalogue cabinet in the middle with a green banker's
+      // lamp on it, and one drawer pulled out with its cards. Green and olive, not Libraries' red-brown (S5). One
+      // motion (S3): the open drawer sliding slowly out and back. Mid and dark tones only (S2).
+      for (let x = 0; x < W; x += 48) {
+        rect(ctx, x, top, 8, H, '#555500');
+        for (let a = 0; a < 24; a++) {
+          const dx = a - 12;
+          const ay = top + 16 - Math.round(Math.sqrt(Math.max(0, 144 - dx * dx)) * 0.9);
+          rect(ctx, x + 8 + a * 1.6, top, 2, Math.max(2, ay - top), '#555500');
         }
       }
-      // Two dangling unplugged switchboard patch cords hanging from the bottom rack
-      for (const [ux, drop] of [[leftX + 24, 34], [rightX - 6, 28]] as const) {
-        const uy = bot - 42;
-        const sway = R(Math.sin(t * 0.5 + ux) * 3);
-        line(ctx, ux, uy, ux + sway, uy + drop, '#aa5500');
-        rect(ctx, ux + sway - 2, uy + drop, 4, 6, '#aaaaaa');
-        rect(ctx, ux + sway - 1, uy + drop + 6, 2, 3, '#aa5500');
+      // The cabinet: six columns of drawers, five high, each with a label card and a pull, on a plinth.
+      const cols = 6;
+      const rows = 5;
+      const dw = 18;
+      const dh = 12;
+      const cw = cols * dw + 8;
+      const ch = rows * dh + 8;
+      const cx0 = cx - R(cw / 2);
+      const cy0 = cy - R(ch / 2) + 6;
+      rect(ctx, cx0, cy0, cw, ch, '#555500');
+      frame(ctx, cx0, cy0, cw, ch, '#aaaa55');
+      rect(ctx, cx0 - 4, cy0 + ch, cw + 8, 6, '#555500');
+      rect(ctx, cx0 - 4, cy0 + ch, cw + 8, 1, '#aaaa55');
+      for (const lx of [cx0 + 4, cx0 + cw - 10]) rect(ctx, lx, cy0 + ch + 6, 6, Math.max(4, bot - 8 - (cy0 + ch + 6)), '#555500');
+      const openCol = 4;
+      const openRow = 2;
+      for (let r = 0; r < rows; r++) {
+        for (let c = 0; c < cols; c++) {
+          const x = cx0 + 4 + c * dw;
+          const y = cy0 + 4 + r * dh;
+          rect(ctx, x, y, dw - 2, dh - 2, c === openCol && r === openRow ? '#000000' : '#005500');
+          if (c === openCol && r === openRow) continue;
+          rect(ctx, x + 4, y + 2, dw - 10, 3, '#aaaa55');
+          rect(ctx, x + R(dw / 2) - 3, y + 7, 4, 1, '#aaaa55');
+        }
       }
+      // The pulled drawer, sliding out toward the reader, cards standing in it.
+      const out = 10 + R((Math.sin(t * 0.4) * 0.5 + 0.5) * 12);
+      const ox = cx0 + 4 + openCol * dw - 2;
+      const oy = cy0 + 4 + openRow * dh + 2;
+      rect(ctx, ox, oy + 4, dw + 2, 6 + out, '#555500');
+      frame(ctx, ox, oy + 4, dw + 2, 6 + out, '#aaaa55');
+      for (let k = 0; k < 4; k++) rect(ctx, ox + 3, oy + 6 + k * 3, dw - 4, 1, '#aaaa55');
+      // The banker's lamp on top: green shade, brass stem.
+      const lampX = cx0 + 18;
+      rect(ctx, lampX - 1, cy0 - 12, 2, 12, '#aaaa55');
+      rect(ctx, lampX - 6, cy0 - 2, 12, 2, '#aaaa55');
+      rect(ctx, lampX - 10, cy0 - 16, 22, 5, '#00aa55');
+      rect(ctx, lampX - 10, cy0 - 11, 22, 1, '#005500');
     },
-
   },
+
   critters: {
     motions: [MotionType.Patrol, MotionType.Hop],
     count: 3,

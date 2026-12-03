@@ -176,6 +176,25 @@ export const bytecode: LayerArt = {
     base: ({ ctx, t, W, cx, top, bot }) => {
       // A punched-tape reader: bytecode is a tape. Two reels on stands feed the tape through the reader cabinet. One
       // motion (S3): the tape advancing, the reels turning with it. Mid and dark tones only (S2).
+      // Runtime's heap cavern around it (S6): truss columns at the edges and the crane rail overhead.
+      for (const sx of [8, W - 22]) {
+        rect(ctx, sx, top, 14, bot - top, '#1a1a44');
+        rect(ctx, sx, top, 2, bot - top, '#333366');
+        rect(ctx, sx + 12, top, 2, bot - top, '#333366');
+        for (let y = top; y < bot; y += 16) line(ctx, sx + 2, y, sx + 12, y + 14, '#333366');
+      }
+      const beamY = top + 8;
+      rect(ctx, 0, beamY, W, 5, '#333366');
+      rect(ctx, 0, beamY, W, 1, '#666699');
+      for (let x = 0; x < W; x += 22) {
+        line(ctx, x, beamY + 5, x + 11, beamY + 14, '#333366');
+        line(ctx, x + 11, beamY + 14, x + 22, beamY + 5, '#333366');
+      }
+      // The crane, parked at the rail's left end with its hook raised: the reader works without it.
+      const craneX = 44;
+      rect(ctx, craneX - 10, beamY + 2, 20, 8, '#666699');
+      rect(ctx, craneX - 1, beamY + 10, 2, 10, '#666699');
+      rect(ctx, craneX - 6, beamY + 20, 12, 4, '#666699');
       const reelR = Math.max(18, Math.min(34, R((bot - top) * 0.2)));
       const ry = R(top + (bot - top) * 0.42);
       const lx = R(W * 0.18);

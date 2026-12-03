@@ -83,6 +83,9 @@ Uarch multiplexer shape) and almost nothing (Runtime). These rules apply to ever
   layer belongs to a Daily layer (`family` in its module) and takes that layer's setting and motifs: VMM and EPT are
   rooms of Ring −1's hall of mirrors, SMRAM is Ring −2's stopped clock. Its colours are related to the family's but
   not the same (S5): VMM `sodium` and EPT `teal` beside Ring −1's `ice`, SMRAM `sepia` beside Ring −2's grey.
+  Done 2026-12-03 for every Endless layer with a family to match: Bytecode and JIT (Runtime's cavern), Kernel entry
+  and Arch & interrupt (the Kernel's machine room; Arch & interrupt magenta), the Dynamic linker (Libraries' reading
+  room, as its card catalogue, green and olive), VMM, EPT and SMRAM.
 - **The deep silicon run is its own family in practice (owner, 2026-12-03).** Microarchitecture, RTL, CMOS,
   Lithography and Bandgap are machines on the way down through the chip; they don't have to look like Ring −3's die
   floorplan. Landauer is the finale's black hole and is left as it is.

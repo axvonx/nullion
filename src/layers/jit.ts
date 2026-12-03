@@ -3,7 +3,7 @@ import { SEAM_H, hash, prows, vgrad, vis } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef } from '../render/v4/kit';
 import { runtime } from './runtime';
-import { R, fill, frame, mod, rect } from './shared/draw-kit';
+import { R, fill, frame, line, mod, rect } from './shared/draw-kit';
 import { byc, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -166,6 +166,20 @@ export const jit: LayerArt = {
     base: ({ ctx, t, W, cx, cy, top, bot, H }) => {
       // The hot-loop forge: induction coils either side feed a crucible hung on a frame; it pours native code into
       // ingot moulds; an anvil stands at the left. One motion (S3): the pour. Mid and dark tones only (S2).
+      // Runtime's heap cavern around it (S6): truss columns at the edges and the crane rail overhead.
+      for (const sx of [8, W - 22]) {
+        rect(ctx, sx, top, 14, bot - top, '#1a0a1a');
+        rect(ctx, sx, top, 2, bot - top, '#330033');
+        rect(ctx, sx + 12, top, 2, bot - top, '#330033');
+        for (let y = top; y < bot; y += 16) line(ctx, sx + 2, y, sx + 12, y + 14, '#330033');
+      }
+      const beamY = top + 8;
+      rect(ctx, 0, beamY, W, 5, '#330033');
+      rect(ctx, 0, beamY, W, 1, '#663366');
+      for (let x = 0; x < W; x += 22) {
+        line(ctx, x, beamY + 5, x + 11, beamY + 14, '#330033');
+        line(ctx, x + 11, beamY + 14, x + 22, beamY + 5, '#330033');
+      }
       for (const sx of [14, W - 30]) {
         rect(ctx, sx, top + 10, 16, H - 20, '#330033');
         frame(ctx, sx, top + 10, 16, H - 20, '#663366');
@@ -191,6 +205,11 @@ export const jit: LayerArt = {
         rect(ctx, px0 - 4, bot - 12, 14, 4, '#663366');
       }
       rect(ctx, cx - vw / 2 - 8, vy + 14, vw + 16, 3, '#663366');
+      // Runtime's crane holds the crucible's bail: a trolley on the rail, a chain down to the pivot bar.
+      rect(ctx, cx - 10, beamY + 2, 20, 8, '#663366');
+      for (let y = beamY + 10; y < vy - 6; y += 4) rect(ctx, cx - 1, y, 2, 3, '#663366');
+      line(ctx, cx, vy - 6, cx - vw / 2 + 2, vy + 2, '#663366');
+      line(ctx, cx, vy - 6, cx + vw / 2 - 3, vy + 2, '#663366');
       // The pour: molten metal falling from the lip into the first mould.
       const pourX = cx + vw / 2 + 4;
       const mouldY = bot - 30;
