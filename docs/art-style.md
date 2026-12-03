@@ -87,7 +87,7 @@ code for Userspace only; check the other layers in motion before reworking them.
 
 | Layer | Setpiece | Kind | Breaks | Proposed fix |
 |---|---|---|---|---|
-| Application | sky, mountains, sun | horizon | S4: thin for a desktop; icons float in the sky | furnish a desktop surface the icons sit on |
+| Application | sky, mountains, sun | horizon | S4: thin for a desktop; icons float in the sky | furnish a desktop surface the icons sit on (done: a monitor bezel, owner 2026-12-02) |
 | Runtime | shelving girders | almost nothing | S4: barely reads as a place | a heap machine: shelves with a collector cart |
 | Libraries | card wheel, bookcases | machine | – | keep |
 | OS userspace | night skyline, spire | horizon | S3: searchlight, beacon blink and train all move | keep the train, still the rest |
@@ -121,4 +121,4 @@ code for Userspace only; check the other layers in motion before reworking them.
 
 Tally (before the reworks): 7 need nothing, plus Firmware (keeps its own art) and the two exempt True Endless
 layers; S1 10, S2 4, S3 1, S4 8, S5 4. A layer can break more than one rule. Reworks go in thematic batches,
-most significant first: 1 Daily tuning (done 2026-12-02), 2 Daily redraws (done 2026-12-02, except Application's furnishing), 3 Endless diagrams, 4 Endless leftovers.
+most significant first: 1 Daily tuning (done 2026-12-02), 2 Daily redraws (done 2026-12-02), 3 Endless diagrams, 4 Endless leftovers.

@@ -10,7 +10,7 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 - **Setpieces, Daily redraws:** Ring −1's two guest windows (with skylines that read as bar charts) are now two
   mirrored server racks, and only the hypervisor's eye moves; Runtime's heap cavern has a catwalk of memory blocks
   with freed gaps and a bigger compactor, and only the crane moves; Application's wallpaper keeps its drifting
-  clouds (no balloon or lake glints).
+  clouds (no balloon or lake glints) and sits on a monitor's bezel, so the desktop's props have a frame to stand on.
 - **Setpieces, Daily tuning:** the Kernel's gears and pipes sit back (no bright yellow gear, no rising sparks or
   pressure bubble); the Drivers board drops its white and its spinning fans and blinking LEDs, keeping the data
   pulses; Userspace keeps only its monorail train (no blimp, searchlight or blinking beacon); Ring −1 is now a

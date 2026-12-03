@@ -534,6 +534,17 @@ export const application: LayerArt = {
         const gx = R(hash(k * 41 + 7) * (W - 36)) + 10;
         rect(ctx, gx, base + 3 + (k % 3) * 3, 16, 1, k % 2 ? '#8fb4e4' : '#6a8ac8');
       }
+      // The monitor's lower bezel along the band's bottom edge: the wallpaper is a screen, and the desktop's props sit
+      // in front of it. A chin with an inner lip, a badge plate in the middle and a steady power lamp (S2, S3: still).
+      const chinY = bot - 9;
+      rect(ctx, 0, chinY - 1, W, 1, '#1a2238');
+      rect(ctx, 0, chinY, W, 9, '#2e3550');
+      rect(ctx, 0, chinY, W, 1, '#4a5378');
+      rect(ctx, 0, bot - 1, W, 1, '#1a2238');
+      const cxChin = R(W / 2);
+      rect(ctx, cxChin - 9, chinY + 3, 18, 3, '#3c4668');
+      rect(ctx, W - 22, chinY + 4, 2, 2, '#4c66a8');
+      rect(ctx, W - 30, chinY + 4, 5, 2, '#3c4668');
     },
   },
   ambient: ({ ctx, W, H, t, col, s1, s2, s3 }) => {
