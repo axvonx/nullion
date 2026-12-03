@@ -13,6 +13,8 @@ Reads scripts/bank/plans/<id>.json:
                                               (type "dir" or "file"; file names lose their extension)
     "wiki":     ["Category:Scheduling algorithms"],  Wikipedia category members (articles in it and its direct
                                               subcategories, via scripts/bank/recall.py's members())
+    "wikilist": ["List of Nvidia graphics processing units"],  Wikipedia list pages (fetched once, cached in
+                                              ~/nullion-corpora/wikipedia/lists): every bullet, table row and heading
     "repology": [{"repo": "gentoo", "category": "x11-terms"}],  a distro's package category in the local Repology
                                               extract: its package names are candidates
     "packages": [{"source": "google-fonts"}, {"source": "homebrew-cask", "prefix": "font-"},
@@ -138,6 +140,102 @@ def wiki_members(category: str) -> list[str]:
     return recall.members(category)[0]
 
 
+WIKILISTS = CORPORA / "wikipedia" / "lists"
+WIKILIST_MAX = 6000
+SKIP_SECTIONS = re.compile(r"^(See also|References|Notes|External links|Further reading|Bibliography|Sources|Citations|"
+                           r"Footnotes|Explanatory notes)$", re.I)
+
+
+def wikilist_text(title: str) -> str:
+    """A Wikipedia page's wikitext, fetched once through the API (recall.py's paced client) and cached in
+    ~/nullion-corpora/wikipedia/lists/ with a .source.json like every corpus file. A missing page raises."""
+    import datetime
+    WIKILISTS.mkdir(parents=True, exist_ok=True)
+    f = WIKILISTS / (re.sub(r"[^\w.-]+", "_", title) + ".wiki")
+    if f.exists():
+        return f.read_text()
+    sys.path.insert(0, str(REPO / "scripts" / "bank"))
+    import recall  # noqa: E402  # pyright: ignore[reportMissingImports]
+    d = recall.api({"action": "parse", "page": title, "prop": "wikitext", "format": "json", "formatversion": "2",
+                    "redirects": "1"})
+    text = (d.get("parse") or {}).get("wikitext")
+    if not text:
+        raise RuntimeError(f"Wikipedia page {title!r}: {d.get('error', {}).get('info', 'no wikitext')}")
+    f.write_text(text)
+    f.with_name(f.name + ".source.json").write_text(json.dumps(
+        {"url": f"https://en.wikipedia.org/wiki/{title.replace(' ', '_')}", "title": d["parse"].get("title", title),
+         "fetched": datetime.date.today().isoformat()}, indent=1) + "\n")
+    return text
+
+
+def wiki_plain(t: str) -> str:
+    """Wikitext markup to the text a reader sees (links to their labels; files, refs, templates and tags dropped)."""
+    t = re.sub(r"\[\[(?:File|Image):[^\[\]]*(?:\[\[[^\]]*\]\][^\[\]]*)*\]\]", "", t, flags=re.I)
+    t = re.sub(r"\[\[[^\]|]*\|([^\]]*)\]\]", r"\1", t)
+    t = re.sub(r"\[\[([^\]]*)\]\]", r"\1", t)
+    t = re.sub(r"\[https?://\S+ ([^\]]*)\]", r"\1", t)
+    t = re.sub(r"<br\s*/?>|&nbsp;|&#160;", " ", t, flags=re.I)
+    t = re.sub(r"<[^>]+>", "", t)
+    t = t.replace("'''", "").replace("''", "")
+    return re.sub(r"\s+", " ", t).strip(" -–—:;,|")
+
+
+def wikilist_lines(title: str) -> list[str]:
+    """The entries of a Wikipedia list page, one candidate line each: every bullet, every table row's first text
+    cell, every gallery caption, and every section heading (series names: "Helio X Series"). Raw-ish lines like a registry file's; the
+    filter decides what in them is an answer."""
+    t = wikilist_text(title)
+    t = re.sub(r"<!--.*?-->", "", t, flags=re.S)
+    t = re.sub(r"<ref[^>/]*/>|<ref[^>]*>.*?</ref>", "", t, flags=re.S | re.I)
+    t = re.sub(r"\{\{\s*(?:nbsp|nbs|snd|spaced ndash)\s*\}\}", " ", t, flags=re.I)
+    # Galleries first: pages wrap them in templates ({{Dark mode invert|<gallery>...}}) that the template pass drops.
+    # Their entries go to the top of the text, before any heading, so no skipped section swallows them.
+    gallery = r"<gallery[^>]*>(.*?)</gallery>"
+    galleries = re.findall(gallery, t, flags=re.S | re.I)
+    t = "\n".join(galleries) + "\n" + re.sub(gallery, "", t, flags=re.S | re.I)
+    while True:  # templates, innermost first (navboxes, infoboxes, citations, efn notes)
+        t2 = re.sub(r"\{\{[^{}]*\}\}", "", t)
+        if t2 == t:
+            break
+        t = t2
+    out, seen, skip = [], set(), False
+    row_done = False
+    for line in t.split("\n"):
+        line = line.strip()
+        m = re.match(r"^(=+)\s*(.*?)\s*\1$", line)
+        if m:
+            head = wiki_plain(m.group(2))
+            skip = bool(SKIP_SECTIONS.match(head))
+            cand = None if skip else head
+        elif skip:
+            continue
+        elif line.startswith("|-") or line.startswith("{|"):
+            row_done = False
+            continue
+        elif re.match(r"^(?:File|Image):[^|]*\|", line, re.I):  # a <gallery> entry: its caption names the member
+            cand = wiki_plain(re.sub(r"^(?:\s*[\w-]+\s*=[^|]*\|)*", "", line.split("|", 1)[1]))  # caption, options dropped
+        elif re.match(r"^[*#]+", line):
+            cand = wiki_plain(re.sub(r"^[*#:]+", "", line))
+        elif line[:1] in ("|", "!") and not line.startswith("|}") and not line.startswith("|+") and not row_done:
+            cand = None
+            for cell in re.split(r"\|\||!!", line[1:]):
+                cell = re.sub(r'^(?:\s*[\w-]+\s*=\s*"[^"]*")+\s*\|(?!\|)', "", cell)  # cell attributes
+                cell = re.sub(r"^\s*(?:rowspan|colspan|style|align|scope)\s*=\s*\S+\s*\|", "", cell)
+                c = wiki_plain(cell)
+                if c:
+                    cand = c
+                    break
+            row_done = cand is not None
+        else:
+            continue
+        if cand and len(cand) <= 160 and cand.lower() not in seen:
+            seen.add(cand.lower())
+            out.append(cand)
+    if len(out) > WIKILIST_MAX:
+        raise RuntimeError(f"Wikipedia page {title!r} gives {len(out)} lines (over {WIKILIST_MAX}): too broad a list")
+    return out
+
+
 def run(*cmd: str, cwd: pathlib.Path | None = None) -> str:
     r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
     if r.returncode != 0:
@@ -247,8 +345,8 @@ def main() -> None:
     cid = sys.argv[1]
     plan_path = REPO / "scripts" / "bank" / "plans" / f"{cid}.json"
     plan = json.loads(plan_path.read_text())
-    if not any(plan.get(k) for k in ("heads", "listings", "extract", "wiki", "repology", "packages")):
-        raise RuntimeError(f"{plan_path}: needs heads (with trees), listings, extract, wiki, repology or packages")
+    if not any(plan.get(k) for k in ("heads", "listings", "extract", "wiki", "wikilist", "repology", "packages")):
+        raise RuntimeError(f"{plan_path}: needs heads (with trees), listings, extract, wiki, wikilist, repology or packages")
     bank = [h for h in (REPO / "bank").glob(f"*/{cid}.md") if h.parent.name != "reports"]
     if len(bank) != 1:
         raise RuntimeError(f"{cid}: expected one bank file, found {len(bank)}")
@@ -274,6 +372,11 @@ def main() -> None:
         if len(names) < 8:
             raise RuntimeError(f"wiki source {cat!r} has only {len(names)} articles: not a useful source")
         sections.append((f"Wikipedia {cat} (article titles)", names, BATCH))
+    for title in plan.get("wikilist", []):  # a Wikipedia list page: bullets, table rows' first cells, headings
+        names = wikilist_lines(title)
+        if len(names) < 8:
+            raise RuntimeError(f"wikilist source {title!r} has only {len(names)} entries: not a useful source")
+        sections.append((f"Wikipedia page: {title} (list entries)", names, BATCH))
     for spec in plan.get("extract", []):  # a registry file in a local tree: one candidate per regex match
         sections.append((f"{spec['tree']}/{spec['file']} (registry lines)", extract(spec), BATCH))
     if plan.get("heads"):

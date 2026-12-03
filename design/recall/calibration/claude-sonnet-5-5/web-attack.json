@@ -1,0 +1,1122 @@
+{
+ "cid": "web-attack",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a web attack",
+ "probe_size": 123,
+ "head_how": "36 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "SQL injection",
+  "Command injection",
+  "Blind SQL injection",
+  "Code injection",
+  "Cross-site scripting",
+  "Reflected XSS",
+  "Stored XSS",
+  "Universal XSS",
+  "Cross-site request forgery",
+  "Server-side request forgery",
+  "DNS rebinding",
+  "Login CSRF",
+  "CRLF injection",
+  "Session hijacking",
+  "Credential stuffing",
+  "Password spraying",
+  "Cookie poisoning",
+  "Clickjacking",
+  "Open redirect",
+  "Likejacking",
+  "Cursorjacking",
+  "Drive-by download",
+  "Homograph attack",
+  "Malvertising",
+  "Remote file inclusion",
+  "XML external entity injection",
+  "XML bomb",
+  "Null byte injection",
+  "BREACH",
+  "CRIME",
+  "BEAST",
+  "POODLE",
+  "SSL stripping",
+  "Padding oracle attack",
+  "Sweet32",
+  "Slowloris"
+ ],
+ "head_missing": [
+  "Code injection",
+  "Universal XSS",
+  "Cookie poisoning",
+  "Cursorjacking",
+  "Drive-by download",
+  "Homograph attack",
+  "Malvertising",
+  "XML bomb",
+  "Null byte injection",
+  "POODLE",
+  "SSL stripping",
+  "Padding oracle attack",
+  "Sweet32"
+ ],
+ "share": 0.639,
+ "all_share": 0.52,
+ "probe": [
+  {
+   "name": "SQL injection",
+   "aliases": [
+    "SQLi",
+    "SQL inject",
+    "sql injection attack"
+   ],
+   "sub_kind": "Injection",
+   "depth": "common"
+  },
+  {
+   "name": "Command injection",
+   "aliases": [
+    "OS command injection",
+    "shell injection",
+    "cmd injection"
+   ],
+   "sub_kind": "Injection",
+   "depth": "common"
+  },
+  {
+   "name": "NoSQL injection",
+   "aliases": [
+    "NoSQLi",
+    "MongoDB injection"
+   ],
+   "sub_kind": "Injection",
+   "depth": "mid"
+  },
+  {
+   "name": "LDAP injection",
+   "aliases": [
+    "LDAPi"
+   ],
+   "sub_kind": "Injection",
+   "depth": "mid"
+  },
+  {
+   "name": "Server-side template injection",
+   "aliases": [
+    "SSTI",
+    "template injection"
+   ],
+   "sub_kind": "Injection",
+   "depth": "mid"
+  },
+  {
+   "name": "Blind SQL injection",
+   "aliases": [
+    "blind SQLi",
+    "boolean-based blind SQL injection"
+   ],
+   "sub_kind": "Injection",
+   "depth": "mid"
+  },
+  {
+   "name": "Second-order SQL injection",
+   "aliases": [
+    "second order injection",
+    "stored SQL injection"
+   ],
+   "sub_kind": "Injection",
+   "depth": "deep"
+  },
+  {
+   "name": "Time-based blind SQL injection",
+   "aliases": [
+    "time-based SQLi",
+    "time based injection"
+   ],
+   "sub_kind": "Injection",
+   "depth": "deep"
+  },
+  {
+   "name": "XPath injection",
+   "aliases": [
+    "XPath inject"
+   ],
+   "sub_kind": "Injection",
+   "depth": "mid"
+  },
+  {
+   "name": "Code injection",
+   "aliases": [
+    "eval injection",
+    "remote code execution via injection"
+   ],
+   "sub_kind": "Injection",
+   "depth": "mid"
+  },
+  {
+   "name": "Expression language injection",
+   "aliases": [
+    "EL injection",
+    "OGNL injection",
+    "SpEL injection"
+   ],
+   "sub_kind": "Injection",
+   "depth": "deep"
+  },
+  {
+   "name": "Server-side includes injection",
+   "aliases": [
+    "SSI injection",
+    "server side include injection"
+   ],
+   "sub_kind": "Injection",
+   "depth": "deep"
+  },
+  {
+   "name": "GraphQL injection",
+   "aliases": [
+    "GraphQL abuse"
+   ],
+   "sub_kind": "Injection",
+   "depth": "deep"
+  },
+  {
+   "name": "Email header injection",
+   "aliases": [
+    "SMTP header injection",
+    "mail header injection"
+   ],
+   "sub_kind": "Injection",
+   "depth": "deep"
+  },
+  {
+   "name": "Formula injection",
+   "aliases": [
+    "CSV injection",
+    "spreadsheet injection"
+   ],
+   "sub_kind": "Injection",
+   "depth": "deep"
+  },
+  {
+   "name": "XQuery injection",
+   "aliases": [
+    "XQuery inject"
+   ],
+   "sub_kind": "Injection",
+   "depth": "deep"
+  },
+  {
+   "name": "Log injection",
+   "aliases": [
+    "log forging",
+    "log poisoning"
+   ],
+   "sub_kind": "Injection",
+   "depth": "deep"
+  },
+  {
+   "name": "Out-of-band SQL injection",
+   "aliases": [
+    "OOB SQLi",
+    "out of band SQLi"
+   ],
+   "sub_kind": "Injection",
+   "depth": "deep"
+  },
+  {
+   "name": "Union-based SQL injection",
+   "aliases": [
+    "UNION SQLi",
+    "union injection"
+   ],
+   "sub_kind": "Injection",
+   "depth": "mid"
+  },
+  {
+   "name": "Error-based SQL injection",
+   "aliases": [
+    "error-based SQLi"
+   ],
+   "sub_kind": "Injection",
+   "depth": "mid"
+  },
+  {
+   "name": "Cross-site scripting",
+   "aliases": [
+    "XSS",
+    "cross site scripting"
+   ],
+   "sub_kind": "Cross-site scripting",
+   "depth": "common"
+  },
+  {
+   "name": "Reflected XSS",
+   "aliases": [
+    "reflected cross-site scripting",
+    "non-persistent XSS"
+   ],
+   "sub_kind": "Cross-site scripting",
+   "depth": "common"
+  },
+  {
+   "name": "Stored XSS",
+   "aliases": [
+    "persistent XSS",
+    "stored cross-site scripting"
+   ],
+   "sub_kind": "Cross-site scripting",
+   "depth": "common"
+  },
+  {
+   "name": "DOM-based XSS",
+   "aliases": [
+    "DOM XSS",
+    "DOM-based cross-site scripting"
+   ],
+   "sub_kind": "Cross-site scripting",
+   "depth": "common"
+  },
+  {
+   "name": "Mutation XSS",
+   "aliases": [
+    "mXSS",
+    "mutation cross-site scripting"
+   ],
+   "sub_kind": "Cross-site scripting",
+   "depth": "deep"
+  },
+  {
+   "name": "Blind XSS",
+   "aliases": [
+    "blind cross-site scripting"
+   ],
+   "sub_kind": "Cross-site scripting",
+   "depth": "deep"
+  },
+  {
+   "name": "Self-XSS",
+   "aliases": [
+    "self XSS"
+   ],
+   "sub_kind": "Cross-site scripting",
+   "depth": "mid"
+  },
+  {
+   "name": "Universal XSS",
+   "aliases": [
+    "UXSS",
+    "universal cross-site scripting"
+   ],
+   "sub_kind": "Cross-site scripting",
+   "depth": "deep"
+  },
+  {
+   "name": "Cross-site script inclusion",
+   "aliases": [
+    "XSSI"
+   ],
+   "sub_kind": "Cross-site scripting",
+   "depth": "deep"
+  },
+  {
+   "name": "Script gadget attack",
+   "aliases": [
+    "script gadgets",
+    "CSP bypass gadget"
+   ],
+   "sub_kind": "Cross-site scripting",
+   "depth": "deep"
+  },
+  {
+   "name": "Cross-site tracing",
+   "aliases": [
+    "XST"
+   ],
+   "sub_kind": "Cross-site scripting",
+   "depth": "deep"
+  },
+  {
+   "name": "Reflected file download",
+   "aliases": [
+    "RFD"
+   ],
+   "sub_kind": "Cross-site scripting",
+   "depth": "deep"
+  },
+  {
+   "name": "Cross-site request forgery",
+   "aliases": [
+    "CSRF",
+    "XSRF",
+    "cross site request forgery",
+    "session riding"
+   ],
+   "sub_kind": "Request forgery",
+   "depth": "common"
+  },
+  {
+   "name": "Server-side request forgery",
+   "aliases": [
+    "SSRF",
+    "server side request forgery"
+   ],
+   "sub_kind": "Request forgery",
+   "depth": "common"
+  },
+  {
+   "name": "DNS rebinding",
+   "aliases": [
+    "DNS rebind"
+   ],
+   "sub_kind": "Request forgery",
+   "depth": "mid"
+  },
+  {
+   "name": "Login CSRF",
+   "aliases": [
+    "login cross-site request forgery"
+   ],
+   "sub_kind": "Request forgery",
+   "depth": "deep"
+  },
+  {
+   "name": "Blind SSRF",
+   "aliases": [
+    "blind server-side request forgery"
+   ],
+   "sub_kind": "Request forgery",
+   "depth": "deep"
+  },
+  {
+   "name": "Cross-site WebSocket hijacking",
+   "aliases": [
+    "CSWSH",
+    "websocket hijacking"
+   ],
+   "sub_kind": "Request forgery",
+   "depth": "deep"
+  },
+  {
+   "name": "Cross-origin request forgery via JSON",
+   "aliases": [
+    "JSON CSRF"
+   ],
+   "sub_kind": "Request forgery",
+   "depth": "deep"
+  },
+  {
+   "name": "HTTP request smuggling",
+   "aliases": [
+    "request smuggling",
+    "HTTP desync",
+    "HTTP desync attack"
+   ],
+   "sub_kind": "Request and response splitting",
+   "depth": "mid"
+  },
+  {
+   "name": "HTTP response splitting",
+   "aliases": [
+    "response splitting"
+   ],
+   "sub_kind": "Request and response splitting",
+   "depth": "common"
+  },
+  {
+   "name": "CRLF injection",
+   "aliases": [
+    "CRLF",
+    "header injection",
+    "HTTP header injection"
+   ],
+   "sub_kind": "Request and response splitting",
+   "depth": "mid"
+  },
+  {
+   "name": "Host header injection",
+   "aliases": [
+    "host header attack",
+    "Host header poisoning"
+   ],
+   "sub_kind": "Request and response splitting",
+   "depth": "mid"
+  },
+  {
+   "name": "HTTP request splitting",
+   "aliases": [
+    "request splitting"
+   ],
+   "sub_kind": "Request and response splitting",
+   "depth": "deep"
+  },
+  {
+   "name": "HTTP/2 request smuggling",
+   "aliases": [
+    "H2 smuggling",
+    "HTTP2 downgrade smuggling",
+    "h2.CL"
+   ],
+   "sub_kind": "Request and response splitting",
+   "depth": "deep"
+  },
+  {
+   "name": "CL.TE smuggling",
+   "aliases": [
+    "CL.TE",
+    "TE.CL",
+    "TE.TE"
+   ],
+   "sub_kind": "Request and response splitting",
+   "depth": "deep"
+  },
+  {
+   "name": "HTTP parameter pollution",
+   "aliases": [
+    "HPP",
+    "parameter pollution"
+   ],
+   "sub_kind": "Request and response splitting",
+   "depth": "mid"
+  },
+  {
+   "name": "Password reset poisoning",
+   "aliases": [
+    "reset poisoning"
+   ],
+   "sub_kind": "Request and response splitting",
+   "depth": "deep"
+  },
+  {
+   "name": "Request smuggling via h2c",
+   "aliases": [
+    "h2c smuggling"
+   ],
+   "sub_kind": "Request and response splitting",
+   "depth": "deep"
+  },
+  {
+   "name": "Web cache poisoning",
+   "aliases": [
+    "cache poisoning",
+    "HTTP cache poisoning"
+   ],
+   "sub_kind": "Cache attacks",
+   "depth": "common"
+  },
+  {
+   "name": "Web cache deception",
+   "aliases": [
+    "cache deception"
+   ],
+   "sub_kind": "Cache attacks",
+   "depth": "mid"
+  },
+  {
+   "name": "Cache key injection",
+   "aliases": [
+    "cache key manipulation"
+   ],
+   "sub_kind": "Cache attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Cache poisoned denial of service",
+   "aliases": [
+    "CPDoS",
+    "cache-poisoned DoS"
+   ],
+   "sub_kind": "Cache attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Unkeyed header poisoning",
+   "aliases": [
+    "unkeyed input poisoning"
+   ],
+   "sub_kind": "Cache attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Fat GET request poisoning",
+   "aliases": [
+    "fat GET"
+   ],
+   "sub_kind": "Cache attacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Session hijacking",
+   "aliases": [
+    "cookie hijacking",
+    "session stealing",
+    "sidejacking"
+   ],
+   "sub_kind": "Session and login",
+   "depth": "common"
+  },
+  {
+   "name": "Session fixation",
+   "aliases": [
+    "session fixation attack"
+   ],
+   "sub_kind": "Session and login",
+   "depth": "common"
+  },
+  {
+   "name": "Credential stuffing",
+   "aliases": [
+    "password stuffing"
+   ],
+   "sub_kind": "Session and login",
+   "depth": "mid"
+  },
+  {
+   "name": "Password spraying",
+   "aliases": [
+    "spraying",
+    "password spray"
+   ],
+   "sub_kind": "Session and login",
+   "depth": "mid"
+  },
+  {
+   "name": "Cookie tossing",
+   "aliases": [
+    "cookie toss"
+   ],
+   "sub_kind": "Session and login",
+   "depth": "deep"
+  },
+  {
+   "name": "Cookie poisoning",
+   "aliases": [
+    "cookie tampering"
+   ],
+   "sub_kind": "Session and login",
+   "depth": "mid"
+  },
+  {
+   "name": "Session replay attack",
+   "aliases": [
+    "session replay"
+   ],
+   "sub_kind": "Session and login",
+   "depth": "mid"
+  },
+  {
+   "name": "Cookie bombing",
+   "aliases": [
+    "cookie bomb"
+   ],
+   "sub_kind": "Session and login",
+   "depth": "deep"
+  },
+  {
+   "name": "Session prediction",
+   "aliases": [
+    "session ID prediction"
+   ],
+   "sub_kind": "Session and login",
+   "depth": "deep"
+  },
+  {
+   "name": "Account takeover",
+   "aliases": [
+    "ATO"
+   ],
+   "sub_kind": "Session and login",
+   "depth": "mid"
+  },
+  {
+   "name": "JWT algorithm confusion",
+   "aliases": [
+    "JWT none attack",
+    "JWT attack",
+    "alg none"
+   ],
+   "sub_kind": "Session and login",
+   "depth": "deep"
+  },
+  {
+   "name": "Session donation",
+   "aliases": [
+    "session puzzling"
+   ],
+   "sub_kind": "Session and login",
+   "depth": "deep"
+  },
+  {
+   "name": "Insecure direct object reference",
+   "aliases": [
+    "IDOR",
+    "BOLA"
+   ],
+   "sub_kind": "Session and login",
+   "depth": "mid"
+  },
+  {
+   "name": "Clickjacking",
+   "aliases": [
+    "UI redress attack",
+    "click jacking",
+    "UI redressing"
+   ],
+   "sub_kind": "Client-side and redirect",
+   "depth": "common"
+  },
+  {
+   "name": "Open redirect",
+   "aliases": [
+    "unvalidated redirect",
+    "URL redirection attack"
+   ],
+   "sub_kind": "Client-side and redirect",
+   "depth": "common"
+  },
+  {
+   "name": "Dangling markup injection",
+   "aliases": [
+    "dangling markup"
+   ],
+   "sub_kind": "Client-side and redirect",
+   "depth": "deep"
+  },
+  {
+   "name": "XS-Leaks",
+   "aliases": [
+    "cross-site leaks",
+    "XSLeaks"
+   ],
+   "sub_kind": "Client-side and redirect",
+   "depth": "deep"
+  },
+  {
+   "name": "Tabnabbing",
+   "aliases": [
+    "reverse tabnabbing",
+    "tab nabbing"
+   ],
+   "sub_kind": "Client-side and redirect",
+   "depth": "deep"
+  },
+  {
+   "name": "Likejacking",
+   "aliases": [
+    "like jacking"
+   ],
+   "sub_kind": "Client-side and redirect",
+   "depth": "deep"
+  },
+  {
+   "name": "Cursorjacking",
+   "aliases": [
+    "cursor jacking"
+   ],
+   "sub_kind": "Client-side and redirect",
+   "depth": "deep"
+  },
+  {
+   "name": "Drive-by download",
+   "aliases": [
+    "drive by download"
+   ],
+   "sub_kind": "Client-side and redirect",
+   "depth": "mid"
+  },
+  {
+   "name": "Watering hole attack",
+   "aliases": [
+    "watering hole"
+   ],
+   "sub_kind": "Client-side and redirect",
+   "depth": "mid"
+  },
+  {
+   "name": "Homograph attack",
+   "aliases": [
+    "IDN homograph attack"
+   ],
+   "sub_kind": "Client-side and redirect",
+   "depth": "mid"
+  },
+  {
+   "name": "DOM clobbering",
+   "aliases": [
+    "DOM clobber"
+   ],
+   "sub_kind": "Client-side and redirect",
+   "depth": "deep"
+  },
+  {
+   "name": "Malvertising",
+   "aliases": [
+    "malicious advertising"
+   ],
+   "sub_kind": "Client-side and redirect",
+   "depth": "mid"
+  },
+  {
+   "name": "Magecart",
+   "aliases": [
+    "web skimming",
+    "formjacking"
+   ],
+   "sub_kind": "Client-side and redirect",
+   "depth": "mid"
+  },
+  {
+   "name": "Web defacement",
+   "aliases": [
+    "website defacement",
+    "defacement"
+   ],
+   "sub_kind": "Client-side and redirect",
+   "depth": "mid"
+  },
+  {
+   "name": "Path traversal",
+   "aliases": [
+    "directory traversal",
+    "dot dot slash",
+    "../ attack"
+   ],
+   "sub_kind": "Traversal, inclusion and XML",
+   "depth": "common"
+  },
+  {
+   "name": "Local file inclusion",
+   "aliases": [
+    "LFI"
+   ],
+   "sub_kind": "Traversal, inclusion and XML",
+   "depth": "mid"
+  },
+  {
+   "name": "Remote file inclusion",
+   "aliases": [
+    "RFI"
+   ],
+   "sub_kind": "Traversal, inclusion and XML",
+   "depth": "mid"
+  },
+  {
+   "name": "XML external entity injection",
+   "aliases": [
+    "XXE",
+    "XML external entity",
+    "XXE attack"
+   ],
+   "sub_kind": "Traversal, inclusion and XML",
+   "depth": "common"
+  },
+  {
+   "name": "File upload attack",
+   "aliases": [
+    "unrestricted file upload",
+    "malicious file upload"
+   ],
+   "sub_kind": "Traversal, inclusion and XML",
+   "depth": "mid"
+  },
+  {
+   "name": "Zip slip",
+   "aliases": [
+    "zipslip"
+   ],
+   "sub_kind": "Traversal, inclusion and XML",
+   "depth": "deep"
+  },
+  {
+   "name": "XML bomb",
+   "aliases": [
+    "billion laughs",
+    "billion laughs attack"
+   ],
+   "sub_kind": "Traversal, inclusion and XML",
+   "depth": "mid"
+  },
+  {
+   "name": "Web shell upload",
+   "aliases": [
+    "webshell"
+   ],
+   "sub_kind": "Traversal, inclusion and XML",
+   "depth": "mid"
+  },
+  {
+   "name": "Null byte injection",
+   "aliases": [
+    "poison null byte"
+   ],
+   "sub_kind": "Traversal, inclusion and XML",
+   "depth": "deep"
+  },
+  {
+   "name": "XSLT injection",
+   "aliases": [
+    "XSLT attack"
+   ],
+   "sub_kind": "Traversal, inclusion and XML",
+   "depth": "deep"
+  },
+  {
+   "name": "Forced browsing",
+   "aliases": [
+    "forceful browsing",
+    "directory brute force"
+   ],
+   "sub_kind": "Traversal, inclusion and XML",
+   "depth": "deep"
+  },
+  {
+   "name": "SOAP injection",
+   "aliases": [
+    "WSDL scanning"
+   ],
+   "sub_kind": "Traversal, inclusion and XML",
+   "depth": "deep"
+  },
+  {
+   "name": "Insecure deserialization",
+   "aliases": [
+    "deserialization attack",
+    "object injection",
+    "unsafe deserialization"
+   ],
+   "sub_kind": "Deserialization and pollution",
+   "depth": "mid"
+  },
+  {
+   "name": "Prototype pollution",
+   "aliases": [
+    "JavaScript prototype pollution",
+    "proto pollution"
+   ],
+   "sub_kind": "Deserialization and pollution",
+   "depth": "mid"
+  },
+  {
+   "name": "Mass assignment",
+   "aliases": [
+    "autobinding",
+    "over-posting",
+    "overposting"
+   ],
+   "sub_kind": "Deserialization and pollution",
+   "depth": "mid"
+  },
+  {
+   "name": "PHP object injection",
+   "aliases": [
+    "PHP unserialize attack"
+   ],
+   "sub_kind": "Deserialization and pollution",
+   "depth": "deep"
+  },
+  {
+   "name": "Java deserialization attack",
+   "aliases": [
+    "Java gadget chain",
+    "ysoserial attack"
+   ],
+   "sub_kind": "Deserialization and pollution",
+   "depth": "deep"
+  },
+  {
+   "name": "Client-side prototype pollution",
+   "aliases": [
+    "client side prototype pollution"
+   ],
+   "sub_kind": "Deserialization and pollution",
+   "depth": "deep"
+  },
+  {
+   "name": "Server-side prototype pollution",
+   "aliases": [
+    "server side prototype pollution"
+   ],
+   "sub_kind": "Deserialization and pollution",
+   "depth": "deep"
+  },
+  {
+   "name": "Pickle deserialization",
+   "aliases": [
+    "Python pickle attack"
+   ],
+   "sub_kind": "Deserialization and pollution",
+   "depth": "deep"
+  },
+  {
+   "name": "Race condition attack",
+   "aliases": [
+    "web race condition",
+    "single-packet attack"
+   ],
+   "sub_kind": "Deserialization and pollution",
+   "depth": "deep"
+  },
+  {
+   "name": "Business logic attack",
+   "aliases": [
+    "business logic abuse"
+   ],
+   "sub_kind": "Deserialization and pollution",
+   "depth": "deep"
+  },
+  {
+   "name": "BREACH",
+   "aliases": [
+    "BREACH attack"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "deep"
+  },
+  {
+   "name": "CRIME",
+   "aliases": [
+    "CRIME attack"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "deep"
+  },
+  {
+   "name": "BEAST",
+   "aliases": [
+    "BEAST attack"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "mid"
+  },
+  {
+   "name": "POODLE",
+   "aliases": [
+    "POODLE attack",
+    "padding oracle on downgraded legacy encryption"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "mid"
+  },
+  {
+   "name": "SSL stripping",
+   "aliases": [
+    "sslstrip",
+    "HTTPS stripping"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "mid"
+  },
+  {
+   "name": "Lucky Thirteen",
+   "aliases": [
+    "Lucky 13"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "deep"
+  },
+  {
+   "name": "TLS downgrade attack",
+   "aliases": [
+    "protocol downgrade attack",
+    "downgrade attack"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "mid"
+  },
+  {
+   "name": "Padding oracle attack",
+   "aliases": [
+    "padding oracle"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "deep"
+  },
+  {
+   "name": "TIME attack",
+   "aliases": [
+    "TIME compression attack"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "deep"
+  },
+  {
+   "name": "HEIST",
+   "aliases": [
+    "HEIST attack"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "deep"
+  },
+  {
+   "name": "DROWN",
+   "aliases": [
+    "DROWN attack"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "deep"
+  },
+  {
+   "name": "Sweet32",
+   "aliases": [
+    "Sweet32 attack"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "deep"
+  },
+  {
+   "name": "Raccoon attack",
+   "aliases": [
+    "Raccoon"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "deep"
+  },
+  {
+   "name": "ALPACA",
+   "aliases": [
+    "ALPACA attack"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "deep"
+  },
+  {
+   "name": "HTTP downgrade attack",
+   "aliases": [
+    "HSTS bypass"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "deep"
+  },
+  {
+   "name": "Slowloris",
+   "aliases": [
+    "slow loris",
+    "slowloris attack"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "mid"
+  },
+  {
+   "name": "HTTP flood",
+   "aliases": [
+    "HTTP GET flood",
+    "HTTP DDoS",
+    "layer 7 DDoS"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "mid"
+  },
+  {
+   "name": "HTTP/2 Rapid Reset",
+   "aliases": [
+    "Rapid Reset",
+    "rapid reset attack"
+   ],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "deep"
+  },
+  {
+   "name": "Cross-site scripting via TLS",
+   "aliases": [],
+   "sub_kind": "Compression and TLS side channels",
+   "depth": "deep"
+  }
+ ]
+}

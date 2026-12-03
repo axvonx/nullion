@@ -1,0 +1,597 @@
+{
+ "cid": "post-quantum-signature-scheme",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a post-quantum signature scheme",
+ "probe_size": 68,
+ "head_how": "2 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "ML-DSA",
+  "PRISM",
+  "Limbo",
+  "SLH-DSA",
+  "SPHINCS",
+  "Lamport signature",
+  "Merkle signature scheme",
+  "BLISS"
+ ],
+ "head_missing": [
+  "PRISM",
+  "Limbo"
+ ],
+ "share": 0.75,
+ "all_share": 0.662,
+ "probe": [
+  {
+   "name": "ML-DSA",
+   "aliases": [
+    "CRYSTALS-Dilithium",
+    "Dilithium",
+    "Module-Lattice-Based Digital Signature Algorithm"
+   ],
+   "sub_kind": "lattice-based",
+   "depth": "common"
+  },
+  {
+   "name": "Falcon",
+   "aliases": [
+    "FN-DSA",
+    "FFT over NTRU-Lattice-Based Digital Signature Algorithm"
+   ],
+   "sub_kind": "lattice-based",
+   "depth": "common"
+  },
+  {
+   "name": "BLISS",
+   "aliases": [
+    "Bimodal Lattice Signature Scheme"
+   ],
+   "sub_kind": "lattice-based",
+   "depth": "common"
+  },
+  {
+   "name": "qTESLA",
+   "aliases": [
+    "q-TESLA"
+   ],
+   "sub_kind": "lattice-based",
+   "depth": "common"
+  },
+  {
+   "name": "HAWK",
+   "aliases": [
+    "Hawk signature"
+   ],
+   "sub_kind": "lattice-based",
+   "depth": "mid"
+  },
+  {
+   "name": "NTRUSign",
+   "aliases": [
+    "NTRU Signature Scheme"
+   ],
+   "sub_kind": "lattice-based",
+   "depth": "mid"
+  },
+  {
+   "name": "Raccoon",
+   "aliases": [
+    "Raccoon signature"
+   ],
+   "sub_kind": "lattice-based",
+   "depth": "mid"
+  },
+  {
+   "name": "HuFu",
+   "aliases": [
+    "Hufu signature"
+   ],
+   "sub_kind": "lattice-based",
+   "depth": "deep"
+  },
+  {
+   "name": "HAETAE",
+   "aliases": [
+    "Haetae"
+   ],
+   "sub_kind": "lattice-based",
+   "depth": "deep"
+  },
+  {
+   "name": "SOLMAE",
+   "aliases": [
+    "Solmae"
+   ],
+   "sub_kind": "lattice-based",
+   "depth": "deep"
+  },
+  {
+   "name": "EagleSign",
+   "aliases": [
+    "Eagle Sign"
+   ],
+   "sub_kind": "lattice-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Peregrine",
+   "aliases": [
+    "Peregrine signature"
+   ],
+   "sub_kind": "lattice-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Squirrels",
+   "aliases": [
+    "Squirrels signature"
+   ],
+   "sub_kind": "lattice-based",
+   "depth": "deep"
+  },
+  {
+   "name": "pqNTRUSign",
+   "aliases": [
+    "pq-NTRU-Sign"
+   ],
+   "sub_kind": "lattice-based",
+   "depth": "deep"
+  },
+  {
+   "name": "SLH-DSA",
+   "aliases": [
+    "SPHINCS+",
+    "SPHINCS plus",
+    "Stateless Hash-Based Digital Signature Algorithm"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "common"
+  },
+  {
+   "name": "XMSS",
+   "aliases": [
+    "eXtended Merkle Signature Scheme"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "common"
+  },
+  {
+   "name": "LMS",
+   "aliases": [
+    "HSS",
+    "LMS/HSS",
+    "Leighton-Micali Signature",
+    "Hierarchical Signature System"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "common"
+  },
+  {
+   "name": "Lamport signature",
+   "aliases": [
+    "Lamport one-time signature",
+    "Lamport"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "common"
+  },
+  {
+   "name": "Merkle signature scheme",
+   "aliases": [
+    "MSS",
+    "Merkle tree signature"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "mid"
+  },
+  {
+   "name": "Winternitz one-time signature",
+   "aliases": [
+    "W-OTS",
+    "WOTS",
+    "Winternitz OTS"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "mid"
+  },
+  {
+   "name": "XMSS-MT",
+   "aliases": [
+    "XMSS^MT",
+    "Multi-tree XMSS"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "mid"
+  },
+  {
+   "name": "SPHINCS",
+   "aliases": [
+    "original SPHINCS"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "mid"
+  },
+  {
+   "name": "W-OTS+",
+   "aliases": [
+    "WOTS+",
+    "Winternitz OTS+"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "deep"
+  },
+  {
+   "name": "FORS",
+   "aliases": [
+    "Forest of Random Subsets"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "deep"
+  },
+  {
+   "name": "HORS",
+   "aliases": [
+    "Hash to Obtain Random Subset"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "deep"
+  },
+  {
+   "name": "HORST",
+   "aliases": [
+    "HORS with trees"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Gravity-SPHINCS",
+   "aliases": [
+    "Gravity SPHINCS"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Rainbow",
+   "aliases": [
+    "Rainbow signature"
+   ],
+   "sub_kind": "multivariate",
+   "depth": "common"
+  },
+  {
+   "name": "UOV",
+   "aliases": [
+    "Unbalanced Oil and Vinegar",
+    "Oil and Vinegar"
+   ],
+   "sub_kind": "multivariate",
+   "depth": "mid"
+  },
+  {
+   "name": "MAYO",
+   "aliases": [
+    "Mayo signature"
+   ],
+   "sub_kind": "multivariate",
+   "depth": "mid"
+  },
+  {
+   "name": "SNOVA",
+   "aliases": [
+    "Snova"
+   ],
+   "sub_kind": "multivariate",
+   "depth": "mid"
+  },
+  {
+   "name": "GeMSS",
+   "aliases": [
+    "Great Multivariate Signature Scheme"
+   ],
+   "sub_kind": "multivariate",
+   "depth": "mid"
+  },
+  {
+   "name": "MQDSS",
+   "aliases": [
+    "MQ Digital Signature Scheme"
+   ],
+   "sub_kind": "multivariate",
+   "depth": "mid"
+  },
+  {
+   "name": "QR-UOV",
+   "aliases": [
+    "Quotient Ring UOV"
+   ],
+   "sub_kind": "multivariate",
+   "depth": "deep"
+  },
+  {
+   "name": "TUOV",
+   "aliases": [
+    "Triangular UOV"
+   ],
+   "sub_kind": "multivariate",
+   "depth": "deep"
+  },
+  {
+   "name": "VOX",
+   "aliases": [
+    "Vox signature"
+   ],
+   "sub_kind": "multivariate",
+   "depth": "deep"
+  },
+  {
+   "name": "DME-Sign",
+   "aliases": [
+    "DME Sign",
+    "Diagonal Matrix Exponentiation signature"
+   ],
+   "sub_kind": "multivariate",
+   "depth": "deep"
+  },
+  {
+   "name": "LUOV",
+   "aliases": [
+    "Lifted UOV"
+   ],
+   "sub_kind": "multivariate",
+   "depth": "deep"
+  },
+  {
+   "name": "SFLASH",
+   "aliases": [
+    "Sflash"
+   ],
+   "sub_kind": "multivariate",
+   "depth": "deep"
+  },
+  {
+   "name": "Balanced Oil and Vinegar",
+   "aliases": [
+    "Oil and Vinegar scheme"
+   ],
+   "sub_kind": "multivariate",
+   "depth": "deep"
+  },
+  {
+   "name": "CFS",
+   "aliases": [
+    "Courtois-Finiasz-Sendrier",
+    "CFS signature"
+   ],
+   "sub_kind": "code-based",
+   "depth": "mid"
+  },
+  {
+   "name": "Wave",
+   "aliases": [
+    "Wave signature"
+   ],
+   "sub_kind": "code-based",
+   "depth": "mid"
+  },
+  {
+   "name": "LESS",
+   "aliases": [
+    "Linear Equivalence Signature Scheme"
+   ],
+   "sub_kind": "code-based",
+   "depth": "mid"
+  },
+  {
+   "name": "CROSS",
+   "aliases": [
+    "Codes and Restricted Objects Signature Scheme"
+   ],
+   "sub_kind": "code-based",
+   "depth": "mid"
+  },
+  {
+   "name": "SDitH",
+   "aliases": [
+    "Syndrome Decoding in the Head"
+   ],
+   "sub_kind": "code-based",
+   "depth": "deep"
+  },
+  {
+   "name": "RYDE",
+   "aliases": [
+    "Ryde signature"
+   ],
+   "sub_kind": "code-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Stern signature scheme",
+   "aliases": [
+    "Stern identification scheme",
+    "Stern signature"
+   ],
+   "sub_kind": "code-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Veron signature scheme",
+   "aliases": [
+    "Veron identification scheme",
+    "Veron signature"
+   ],
+   "sub_kind": "code-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Durandal",
+   "aliases": [
+    "Durandal signature"
+   ],
+   "sub_kind": "code-based",
+   "depth": "deep"
+  },
+  {
+   "name": "FuLeeca",
+   "aliases": [
+    "Fuleeca"
+   ],
+   "sub_kind": "code-based",
+   "depth": "deep"
+  },
+  {
+   "name": "pqsigRM",
+   "aliases": [
+    "pqsig RM",
+    "Reed-Muller signature"
+   ],
+   "sub_kind": "code-based",
+   "depth": "deep"
+  },
+  {
+   "name": "SQIsign",
+   "aliases": [
+    "SQISign",
+    "Short Quaternion and Isogeny Signature"
+   ],
+   "sub_kind": "isogeny-based",
+   "depth": "common"
+  },
+  {
+   "name": "CSI-FiSh",
+   "aliases": [
+    "CSIFiSh",
+    "CSI FiSh"
+   ],
+   "sub_kind": "isogeny-based",
+   "depth": "common"
+  },
+  {
+   "name": "SeaSign",
+   "aliases": [
+    "Sea Sign"
+   ],
+   "sub_kind": "isogeny-based",
+   "depth": "mid"
+  },
+  {
+   "name": "SQIsignHD",
+   "aliases": [
+    "SQISignHD"
+   ],
+   "sub_kind": "isogeny-based",
+   "depth": "deep"
+  },
+  {
+   "name": "SQIsign2D-West",
+   "aliases": [
+    "SQIsign2D West",
+    "SQISign2D-West"
+   ],
+   "sub_kind": "isogeny-based",
+   "depth": "deep"
+  },
+  {
+   "name": "SQIsign2D-East",
+   "aliases": [
+    "SQIsign2D East",
+    "SQISign2D-East"
+   ],
+   "sub_kind": "isogeny-based",
+   "depth": "deep"
+  },
+  {
+   "name": "PRISM",
+   "aliases": [
+    "PRISM isogeny signature"
+   ],
+   "sub_kind": "isogeny-based",
+   "depth": "deep"
+  },
+  {
+   "name": "De Feo-Jao-Plût signature",
+   "aliases": [
+    "DJP signature",
+    "De Feo Jao Plut"
+   ],
+   "sub_kind": "isogeny-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Picnic",
+   "aliases": [
+    "Picnic signature",
+    "Picnic2",
+    "Picnic3"
+   ],
+   "sub_kind": "zero-knowledge-based",
+   "depth": "common"
+  },
+  {
+   "name": "FAEST",
+   "aliases": [
+    "Faest"
+   ],
+   "sub_kind": "zero-knowledge-based",
+   "depth": "mid"
+  },
+  {
+   "name": "Banquet",
+   "aliases": [
+    "Banquet signature"
+   ],
+   "sub_kind": "zero-knowledge-based",
+   "depth": "deep"
+  },
+  {
+   "name": "AIMer",
+   "aliases": [
+    "Aimer"
+   ],
+   "sub_kind": "zero-knowledge-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Mirath",
+   "aliases": [
+    "Mirath signature"
+   ],
+   "sub_kind": "zero-knowledge-based",
+   "depth": "deep"
+  },
+  {
+   "name": "MQOM",
+   "aliases": [
+    "MQ on my Mind"
+   ],
+   "sub_kind": "zero-knowledge-based",
+   "depth": "deep"
+  },
+  {
+   "name": "PERK",
+   "aliases": [
+    "PERK signature",
+    "Permuted Kernel signature"
+   ],
+   "sub_kind": "zero-knowledge-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Biscuit",
+   "aliases": [
+    "Biscuit signature"
+   ],
+   "sub_kind": "zero-knowledge-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Limbo",
+   "aliases": [
+    "Limbo signature"
+   ],
+   "sub_kind": "zero-knowledge-based",
+   "depth": "deep"
+  }
+ ]
+}

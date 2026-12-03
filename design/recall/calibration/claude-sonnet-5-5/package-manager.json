@@ -1,0 +1,803 @@
+{
+ "cid": "package-manager",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a package manager",
+ "probe_size": 89,
+ "head_how": "22 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "apt",
+  "yum",
+  "dnf",
+  "pacman",
+  "rpm",
+  "Homebrew",
+  "Nix",
+  "Guix",
+  "Spack",
+  "npm",
+  "pip",
+  "Cargo",
+  "pnpm",
+  "Quicklisp",
+  "conda",
+  "Flatpak",
+  "Snap",
+  "Chocolatey",
+  "winget",
+  "OneGet",
+  "Npackd",
+  "AppGet"
+ ],
+ "head_missing": [
+  "Quicklisp",
+  "OneGet",
+  "Npackd",
+  "AppGet"
+ ],
+ "share": 0.818,
+ "all_share": 0.618,
+ "probe": [
+  {
+   "name": "apt",
+   "aliases": [
+    "APT",
+    "advanced package tool",
+    "apt-get"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "common"
+  },
+  {
+   "name": "dpkg",
+   "aliases": [
+    "Debian package manager"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "common"
+  },
+  {
+   "name": "yum",
+   "aliases": [
+    "Yellowdog Updater Modified"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "common"
+  },
+  {
+   "name": "dnf",
+   "aliases": [
+    "Dandified YUM",
+    "dandified yum"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "common"
+  },
+  {
+   "name": "pacman",
+   "aliases": [
+    "Arch package manager"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "common"
+  },
+  {
+   "name": "zypper",
+   "aliases": [
+    "openSUSE zypper"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "common"
+  },
+  {
+   "name": "rpm",
+   "aliases": [
+    "RPM Package Manager",
+    "Red Hat Package Manager"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "mid"
+  },
+  {
+   "name": "apk",
+   "aliases": [
+    "Alpine Package Keeper",
+    "apk-tools",
+    "Alpine package manager"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "mid"
+  },
+  {
+   "name": "xbps",
+   "aliases": [
+    "X Binary Package System",
+    "Void package manager"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "mid"
+  },
+  {
+   "name": "aptitude",
+   "aliases": [
+    "aptitude"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "mid"
+  },
+  {
+   "name": "opkg",
+   "aliases": [
+    "OpenWrt package manager",
+    "ipkg"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "deep"
+  },
+  {
+   "name": "slackpkg",
+   "aliases": [
+    "Slackware package manager",
+    "slackware pkgtools"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "deep"
+  },
+  {
+   "name": "installp",
+   "aliases": [
+    "AIX installp"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "deep"
+  },
+  {
+   "name": "IPS",
+   "aliases": [
+    "Image Packaging System",
+    "Solaris IPS",
+    "Solaris pkg"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "deep"
+  },
+  {
+   "name": "pkgadd",
+   "aliases": [
+    "Solaris SVR4 pkgadd",
+    "SVR4 packages"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "deep"
+  },
+  {
+   "name": "urpmi",
+   "aliases": [
+    "Mandriva urpmi",
+    "Mageia urpmi"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "deep"
+  },
+  {
+   "name": "Entropy",
+   "aliases": [
+    "Sabayon Entropy",
+    "Equo"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "deep"
+  },
+  {
+   "name": "swupd",
+   "aliases": [
+    "Clear Linux swupd"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "deep"
+  },
+  {
+   "name": "eopkg",
+   "aliases": [
+    "Solus eopkg",
+    "PiSi"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "deep"
+  },
+  {
+   "name": "tdnf",
+   "aliases": [
+    "Tiny DNF"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "deep"
+  },
+  {
+   "name": "Conary",
+   "aliases": [
+    "rPath Conary"
+   ],
+   "sub_kind": "Distro and system managers",
+   "depth": "deep"
+  },
+  {
+   "name": "FreeBSD pkg",
+   "aliases": [
+    "pkgng",
+    "FreeBSD package manager"
+   ],
+   "sub_kind": "BSD and ports systems",
+   "depth": "mid"
+  },
+  {
+   "name": "FreeBSD Ports",
+   "aliases": [
+    "ports collection",
+    "FreeBSD ports tree"
+   ],
+   "sub_kind": "BSD and ports systems",
+   "depth": "mid"
+  },
+  {
+   "name": "pkgsrc",
+   "aliases": [
+    "NetBSD pkgsrc",
+    "pkgsrc"
+   ],
+   "sub_kind": "BSD and ports systems",
+   "depth": "mid"
+  },
+  {
+   "name": "MacPorts",
+   "aliases": [
+    "Mac Ports",
+    "DarwinPorts"
+   ],
+   "sub_kind": "BSD and ports systems",
+   "depth": "mid"
+  },
+  {
+   "name": "pkg_add",
+   "aliases": [
+    "OpenBSD pkg_add",
+    "pkg_install"
+   ],
+   "sub_kind": "BSD and ports systems",
+   "depth": "deep"
+  },
+  {
+   "name": "pkgin",
+   "aliases": [
+    "NetBSD pkgin"
+   ],
+   "sub_kind": "BSD and ports systems",
+   "depth": "deep"
+  },
+  {
+   "name": "portmaster",
+   "aliases": [
+    "FreeBSD portmaster"
+   ],
+   "sub_kind": "BSD and ports systems",
+   "depth": "deep"
+  },
+  {
+   "name": "portupgrade",
+   "aliases": [
+    "FreeBSD portupgrade"
+   ],
+   "sub_kind": "BSD and ports systems",
+   "depth": "deep"
+  },
+  {
+   "name": "dports",
+   "aliases": [
+    "DragonFly dports",
+    "DragonFly BSD ports"
+   ],
+   "sub_kind": "BSD and ports systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Homebrew",
+   "aliases": [
+    "brew",
+    "Linuxbrew",
+    "Homebrew Cask"
+   ],
+   "sub_kind": "macOS",
+   "depth": "common"
+  },
+  {
+   "name": "Fink",
+   "aliases": [
+    "Fink package manager"
+   ],
+   "sub_kind": "macOS",
+   "depth": "deep"
+  },
+  {
+   "name": "Rudix",
+   "aliases": [
+    "Rudix packages"
+   ],
+   "sub_kind": "macOS",
+   "depth": "deep"
+  },
+  {
+   "name": "Tigerbrew",
+   "aliases": [
+    "Tiger brew"
+   ],
+   "sub_kind": "macOS",
+   "depth": "deep"
+  },
+  {
+   "name": "Munki",
+   "aliases": [
+    "Munki managed software"
+   ],
+   "sub_kind": "macOS",
+   "depth": "deep"
+  },
+  {
+   "name": "Nix",
+   "aliases": [
+    "Nix package manager",
+    "NixOS",
+    "nixpkgs"
+   ],
+   "sub_kind": "Source-based and functional",
+   "depth": "common"
+  },
+  {
+   "name": "Gentoo Portage",
+   "aliases": [
+    "Portage",
+    "emerge portage"
+   ],
+   "sub_kind": "Source-based and functional",
+   "depth": "mid"
+  },
+  {
+   "name": "Guix",
+   "aliases": [
+    "GNU Guix",
+    "Guix System"
+   ],
+   "sub_kind": "Source-based and functional",
+   "depth": "mid"
+  },
+  {
+   "name": "Spack",
+   "aliases": [
+    "Spack HPC",
+    "spack package manager"
+   ],
+   "sub_kind": "Source-based and functional",
+   "depth": "mid"
+  },
+  {
+   "name": "Paludis",
+   "aliases": [
+    "Paludis package mangler"
+   ],
+   "sub_kind": "Source-based and functional",
+   "depth": "deep"
+  },
+  {
+   "name": "pkgcore",
+   "aliases": [
+    "pkgcore Gentoo"
+   ],
+   "sub_kind": "Source-based and functional",
+   "depth": "deep"
+  },
+  {
+   "name": "Sorcery",
+   "aliases": [
+    "Source Mage Sorcery"
+   ],
+   "sub_kind": "Source-based and functional",
+   "depth": "deep"
+  },
+  {
+   "name": "EasyBuild",
+   "aliases": [
+    "Easy Build"
+   ],
+   "sub_kind": "Source-based and functional",
+   "depth": "deep"
+  },
+  {
+   "name": "prt-get",
+   "aliases": [
+    "CRUX prt-get",
+    "CRUX ports"
+   ],
+   "sub_kind": "Source-based and functional",
+   "depth": "deep"
+  },
+  {
+   "name": "sbopkg",
+   "aliases": [
+    "SlackBuilds sbopkg"
+   ],
+   "sub_kind": "Source-based and functional",
+   "depth": "deep"
+  },
+  {
+   "name": "npm",
+   "aliases": [
+    "node package manager",
+    "Node Package Manager"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "common"
+  },
+  {
+   "name": "pip",
+   "aliases": [
+    "pip3",
+    "pip install packages",
+    "Pip Installs Packages"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "common"
+  },
+  {
+   "name": "Cargo",
+   "aliases": [
+    "Rust cargo",
+    "cargo rust"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "common"
+  },
+  {
+   "name": "Yarn",
+   "aliases": [
+    "yarnpkg",
+    "Yarn package manager"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "common"
+  },
+  {
+   "name": "pnpm",
+   "aliases": [
+    "performant npm"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "common"
+  },
+  {
+   "name": "Poetry",
+   "aliases": [
+    "python poetry"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "common"
+  },
+  {
+   "name": "NuGet",
+   "aliases": [
+    "nuget package manager"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "common"
+  },
+  {
+   "name": "Composer",
+   "aliases": [
+    "PHP Composer"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "mid"
+  },
+  {
+   "name": "RubyGems",
+   "aliases": [
+    "gem",
+    "Ruby gems"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "mid"
+  },
+  {
+   "name": "Bundler",
+   "aliases": [
+    "Ruby Bundler"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "mid"
+  },
+  {
+   "name": "Hex",
+   "aliases": [
+    "hex.pm",
+    "Elixir Hex"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "mid"
+  },
+  {
+   "name": "CPAN",
+   "aliases": [
+    "Comprehensive Perl Archive Network",
+    "cpanm"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "mid"
+  },
+  {
+   "name": "Go modules",
+   "aliases": [
+    "go mod",
+    "Golang modules"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "mid"
+  },
+  {
+   "name": "uv",
+   "aliases": [
+    "astral uv"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "mid"
+  },
+  {
+   "name": "Pipenv",
+   "aliases": [
+    "pip env"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "mid"
+  },
+  {
+   "name": "Cabal",
+   "aliases": [
+    "Haskell Cabal",
+    "cabal-install"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "mid"
+  },
+  {
+   "name": "opam",
+   "aliases": [
+    "OCaml package manager",
+    "OCaml opam"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "deep"
+  },
+  {
+   "name": "Nimble",
+   "aliases": [
+    "Nim Nimble"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "deep"
+  },
+  {
+   "name": "Quicklisp",
+   "aliases": [
+    "Quick Lisp"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "deep"
+  },
+  {
+   "name": "Paket",
+   "aliases": [
+    "Paket .NET"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "deep"
+  },
+  {
+   "name": "Haxelib",
+   "aliases": [
+    "Haxe library manager"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "deep"
+  },
+  {
+   "name": "tlmgr",
+   "aliases": [
+    "TeX Live Manager"
+   ],
+   "sub_kind": "Language ecosystems",
+   "depth": "deep"
+  },
+  {
+   "name": "Conan",
+   "aliases": [
+    "Conan C++",
+    "conan.io"
+   ],
+   "sub_kind": "C and C++ packages",
+   "depth": "mid"
+  },
+  {
+   "name": "vcpkg",
+   "aliases": [
+    "Microsoft vcpkg",
+    "vc package"
+   ],
+   "sub_kind": "C and C++ packages",
+   "depth": "mid"
+  },
+  {
+   "name": "Hunter",
+   "aliases": [
+    "Hunter CMake package manager"
+   ],
+   "sub_kind": "C and C++ packages",
+   "depth": "deep"
+  },
+  {
+   "name": "Buckaroo",
+   "aliases": [
+    "Buckaroo C++"
+   ],
+   "sub_kind": "C and C++ packages",
+   "depth": "deep"
+  },
+  {
+   "name": "bpkg",
+   "aliases": [
+    "build2 bpkg"
+   ],
+   "sub_kind": "C and C++ packages",
+   "depth": "deep"
+  },
+  {
+   "name": "CPPAN",
+   "aliases": [
+    "C++ Archive Network"
+   ],
+   "sub_kind": "C and C++ packages",
+   "depth": "deep"
+  },
+  {
+   "name": "conda",
+   "aliases": [
+    "Anaconda",
+    "Miniconda"
+   ],
+   "sub_kind": "Environment managers",
+   "depth": "common"
+  },
+  {
+   "name": "mamba",
+   "aliases": [
+    "Mamba package manager"
+   ],
+   "sub_kind": "Environment managers",
+   "depth": "mid"
+  },
+  {
+   "name": "micromamba",
+   "aliases": [
+    "micro mamba"
+   ],
+   "sub_kind": "Environment managers",
+   "depth": "deep"
+  },
+  {
+   "name": "pixi",
+   "aliases": [
+    "prefix pixi"
+   ],
+   "sub_kind": "Environment managers",
+   "depth": "deep"
+  },
+  {
+   "name": "Enstaller",
+   "aliases": [
+    "Enthought Enstaller"
+   ],
+   "sub_kind": "Environment managers",
+   "depth": "deep"
+  },
+  {
+   "name": "Flatpak",
+   "aliases": [
+    "Flathub flatpak"
+   ],
+   "sub_kind": "Universal app packages",
+   "depth": "mid"
+  },
+  {
+   "name": "Snap",
+   "aliases": [
+    "snapd",
+    "Snappy",
+    "Ubuntu Snap"
+   ],
+   "sub_kind": "Universal app packages",
+   "depth": "mid"
+  },
+  {
+   "name": "Zero Install",
+   "aliases": [
+    "0install",
+    "zeroinstall"
+   ],
+   "sub_kind": "Universal app packages",
+   "depth": "deep"
+  },
+  {
+   "name": "AppMan",
+   "aliases": [
+    "AM appimage manager"
+   ],
+   "sub_kind": "Universal app packages",
+   "depth": "deep"
+  },
+  {
+   "name": "Chocolatey",
+   "aliases": [
+    "choco",
+    "choco package manager"
+   ],
+   "sub_kind": "Windows",
+   "depth": "common"
+  },
+  {
+   "name": "winget",
+   "aliases": [
+    "Windows Package Manager",
+    "WinGet"
+   ],
+   "sub_kind": "Windows",
+   "depth": "mid"
+  },
+  {
+   "name": "Scoop",
+   "aliases": [
+    "scoop.sh",
+    "Scoop Windows"
+   ],
+   "sub_kind": "Windows",
+   "depth": "mid"
+  },
+  {
+   "name": "OneGet",
+   "aliases": [
+    "PackageManagement",
+    "Windows PackageManagement"
+   ],
+   "sub_kind": "Windows",
+   "depth": "deep"
+  },
+  {
+   "name": "Npackd",
+   "aliases": [
+    "Npackd Windows"
+   ],
+   "sub_kind": "Windows",
+   "depth": "deep"
+  },
+  {
+   "name": "AppGet",
+   "aliases": [
+    "App Get"
+   ],
+   "sub_kind": "Windows",
+   "depth": "deep"
+  },
+  {
+   "name": "WAPT",
+   "aliases": [
+    "WAPT Windows"
+   ],
+   "sub_kind": "Windows",
+   "depth": "deep"
+  }
+ ]
+}

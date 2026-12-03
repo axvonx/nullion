@@ -1,0 +1,538 @@
+{
+ "cid": "build-tool",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a build tool",
+ "probe_size": 61,
+ "head_how": "17 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "make",
+  "nmake",
+  "GNU Make",
+  "mk",
+  "CMake",
+  "qmake",
+  "redo",
+  "Boost.Build",
+  "Bazel",
+  "Pants",
+  "Please",
+  "Maven",
+  "Gradle",
+  "Cargo",
+  "Vite",
+  "Parcel",
+  "Cons"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.902,
+ "probe": [
+  {
+   "name": "make",
+   "aliases": [
+    "gnu make",
+    "gmake",
+    "makefile build"
+   ],
+   "sub_kind": "make family",
+   "depth": "common"
+  },
+  {
+   "name": "nmake",
+   "aliases": [
+    "microsoft nmake"
+   ],
+   "sub_kind": "make family",
+   "depth": "mid"
+  },
+  {
+   "name": "GNU Make",
+   "aliases": [
+    "gmake"
+   ],
+   "sub_kind": "make family",
+   "depth": "deep"
+  },
+  {
+   "name": "BSD make",
+   "aliases": [
+    "bmake",
+    "pmake"
+   ],
+   "sub_kind": "make family",
+   "depth": "deep"
+  },
+  {
+   "name": "omake",
+   "aliases": [
+    "objective caml make"
+   ],
+   "sub_kind": "make family",
+   "depth": "deep"
+  },
+  {
+   "name": "mk",
+   "aliases": [
+    "plan 9 mk",
+    "plan9 mk"
+   ],
+   "sub_kind": "make family",
+   "depth": "deep"
+  },
+  {
+   "name": "Kbuild",
+   "aliases": [
+    "linux kbuild",
+    "kernel build system"
+   ],
+   "sub_kind": "make family",
+   "depth": "deep"
+  },
+  {
+   "name": "CMake",
+   "aliases": [
+    "cmake"
+   ],
+   "sub_kind": "generators",
+   "depth": "common"
+  },
+  {
+   "name": "Meson",
+   "aliases": [
+    "meson build",
+    "mesonbuild"
+   ],
+   "sub_kind": "generators",
+   "depth": "common"
+  },
+  {
+   "name": "Autoconf",
+   "aliases": [
+    "autotools",
+    "gnu autoconf"
+   ],
+   "sub_kind": "generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Automake",
+   "aliases": [
+    "gnu automake",
+    "autotools"
+   ],
+   "sub_kind": "generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Libtool",
+   "aliases": [
+    "gnu libtool"
+   ],
+   "sub_kind": "generators",
+   "depth": "mid"
+  },
+  {
+   "name": "qmake",
+   "aliases": [
+    "qt qmake"
+   ],
+   "sub_kind": "generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Premake",
+   "aliases": [
+    "premake5"
+   ],
+   "sub_kind": "generators",
+   "depth": "mid"
+  },
+  {
+   "name": "GYP",
+   "aliases": [
+    "generate your projects"
+   ],
+   "sub_kind": "generators",
+   "depth": "deep"
+  },
+  {
+   "name": "GN",
+   "aliases": [
+    "generate ninja"
+   ],
+   "sub_kind": "generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Ninja",
+   "aliases": [
+    "ninja build",
+    "ninja-build"
+   ],
+   "sub_kind": "graph and low-level builders",
+   "depth": "common"
+  },
+  {
+   "name": "Tup",
+   "aliases": [
+    "tup build"
+   ],
+   "sub_kind": "graph and low-level builders",
+   "depth": "mid"
+  },
+  {
+   "name": "Jam",
+   "aliases": [
+    "perforce jam",
+    "ftjam"
+   ],
+   "sub_kind": "graph and low-level builders",
+   "depth": "mid"
+  },
+  {
+   "name": "redo",
+   "aliases": [
+    "djb redo",
+    "apenwarr redo"
+   ],
+   "sub_kind": "graph and low-level builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Boost.Build",
+   "aliases": [
+    "b2",
+    "bjam",
+    "boost build"
+   ],
+   "sub_kind": "graph and low-level builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Samurai",
+   "aliases": [
+    "samu"
+   ],
+   "sub_kind": "graph and low-level builders",
+   "depth": "deep"
+  },
+  {
+   "name": "FASTBuild",
+   "aliases": [
+    "fast build"
+   ],
+   "sub_kind": "graph and low-level builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Shake",
+   "aliases": [
+    "shake build system"
+   ],
+   "sub_kind": "graph and low-level builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Bazel",
+   "aliases": [
+    "google bazel"
+   ],
+   "sub_kind": "hermetic and monorepo builders",
+   "depth": "common"
+  },
+  {
+   "name": "SCons",
+   "aliases": [
+    "scons build"
+   ],
+   "sub_kind": "hermetic and monorepo builders",
+   "depth": "mid"
+  },
+  {
+   "name": "Buck",
+   "aliases": [
+    "facebook buck"
+   ],
+   "sub_kind": "hermetic and monorepo builders",
+   "depth": "mid"
+  },
+  {
+   "name": "Pants",
+   "aliases": [
+    "pants build"
+   ],
+   "sub_kind": "hermetic and monorepo builders",
+   "depth": "mid"
+  },
+  {
+   "name": "Waf",
+   "aliases": [
+    "waf build"
+   ],
+   "sub_kind": "hermetic and monorepo builders",
+   "depth": "mid"
+  },
+  {
+   "name": "Buck2",
+   "aliases": [
+    "buck 2"
+   ],
+   "sub_kind": "hermetic and monorepo builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Please",
+   "aliases": [
+    "please.build"
+   ],
+   "sub_kind": "hermetic and monorepo builders",
+   "depth": "deep"
+  },
+  {
+   "name": "BitBake",
+   "aliases": [
+    "yocto bitbake"
+   ],
+   "sub_kind": "hermetic and monorepo builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Maven",
+   "aliases": [
+    "apache maven",
+    "mvn"
+   ],
+   "sub_kind": "JVM and .NET",
+   "depth": "common"
+  },
+  {
+   "name": "Gradle",
+   "aliases": [
+    "gradlew"
+   ],
+   "sub_kind": "JVM and .NET",
+   "depth": "common"
+  },
+  {
+   "name": "Ant",
+   "aliases": [
+    "apache ant"
+   ],
+   "sub_kind": "JVM and .NET",
+   "depth": "common"
+  },
+  {
+   "name": "sbt",
+   "aliases": [
+    "simple build tool",
+    "scala build tool"
+   ],
+   "sub_kind": "JVM and .NET",
+   "depth": "common"
+  },
+  {
+   "name": "MSBuild",
+   "aliases": [
+    "microsoft build engine",
+    "ms build"
+   ],
+   "sub_kind": "JVM and .NET",
+   "depth": "common"
+  },
+  {
+   "name": "Leiningen",
+   "aliases": [
+    "lein"
+   ],
+   "sub_kind": "JVM and .NET",
+   "depth": "mid"
+  },
+  {
+   "name": "NAnt",
+   "aliases": [
+    "n ant"
+   ],
+   "sub_kind": "JVM and .NET",
+   "depth": "deep"
+  },
+  {
+   "name": "Mill",
+   "aliases": [
+    "mill build tool"
+   ],
+   "sub_kind": "JVM and .NET",
+   "depth": "deep"
+  },
+  {
+   "name": "FAKE",
+   "aliases": [
+    "f# make"
+   ],
+   "sub_kind": "JVM and .NET",
+   "depth": "deep"
+  },
+  {
+   "name": "Cake",
+   "aliases": [
+    "c# make",
+    "cake build"
+   ],
+   "sub_kind": "JVM and .NET",
+   "depth": "deep"
+  },
+  {
+   "name": "Cargo",
+   "aliases": [
+    "rust cargo"
+   ],
+   "sub_kind": "language-native",
+   "depth": "common"
+  },
+  {
+   "name": "Mix",
+   "aliases": [
+    "elixir mix"
+   ],
+   "sub_kind": "language-native",
+   "depth": "mid"
+  },
+  {
+   "name": "Stack",
+   "aliases": [
+    "haskell stack"
+   ],
+   "sub_kind": "language-native",
+   "depth": "mid"
+  },
+  {
+   "name": "Dune",
+   "aliases": [
+    "ocaml dune"
+   ],
+   "sub_kind": "language-native",
+   "depth": "mid"
+  },
+  {
+   "name": "rebar3",
+   "aliases": [
+    "rebar",
+    "erlang rebar"
+   ],
+   "sub_kind": "language-native",
+   "depth": "mid"
+  },
+  {
+   "name": "Cabal",
+   "aliases": [
+    "haskell cabal"
+   ],
+   "sub_kind": "language-native",
+   "depth": "deep"
+  },
+  {
+   "name": "Rake",
+   "aliases": [
+    "ruby rake"
+   ],
+   "sub_kind": "task runners and bundlers",
+   "depth": "common"
+  },
+  {
+   "name": "webpack",
+   "aliases": [
+    "web pack"
+   ],
+   "sub_kind": "task runners and bundlers",
+   "depth": "common"
+  },
+  {
+   "name": "Gulp",
+   "aliases": [
+    "gulpjs"
+   ],
+   "sub_kind": "task runners and bundlers",
+   "depth": "common"
+  },
+  {
+   "name": "Grunt",
+   "aliases": [
+    "gruntjs"
+   ],
+   "sub_kind": "task runners and bundlers",
+   "depth": "common"
+  },
+  {
+   "name": "Rollup",
+   "aliases": [
+    "rollupjs"
+   ],
+   "sub_kind": "task runners and bundlers",
+   "depth": "mid"
+  },
+  {
+   "name": "esbuild",
+   "aliases": [
+    "es build"
+   ],
+   "sub_kind": "task runners and bundlers",
+   "depth": "mid"
+  },
+  {
+   "name": "Vite",
+   "aliases": [
+    "vitejs"
+   ],
+   "sub_kind": "task runners and bundlers",
+   "depth": "mid"
+  },
+  {
+   "name": "Parcel",
+   "aliases": [
+    "parcel bundler"
+   ],
+   "sub_kind": "task runners and bundlers",
+   "depth": "deep"
+  },
+  {
+   "name": "Browserify",
+   "aliases": [
+    "browserify bundler"
+   ],
+   "sub_kind": "task runners and bundlers",
+   "depth": "deep"
+  },
+  {
+   "name": "xcodebuild",
+   "aliases": [
+    "xcode build",
+    "xcode command line build"
+   ],
+   "sub_kind": "Apple and X11 legacy",
+   "depth": "mid"
+  },
+  {
+   "name": "imake",
+   "aliases": [
+    "i make"
+   ],
+   "sub_kind": "Apple and X11 legacy",
+   "depth": "deep"
+  },
+  {
+   "name": "Cons",
+   "aliases": [
+    "cons build"
+   ],
+   "sub_kind": "Apple and X11 legacy",
+   "depth": "deep"
+  },
+  {
+   "name": "xmkmf",
+   "aliases": [
+    "x makefile maker"
+   ],
+   "sub_kind": "Apple and X11 legacy",
+   "depth": "deep"
+  }
+ ]
+}

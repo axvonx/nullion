@@ -1,0 +1,580 @@
+{
+ "cid": "block-cipher",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a block cipher",
+ "probe_size": 62,
+ "head_how": "5 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "DES",
+  "AES",
+  "Anubis",
+  "LED",
+  "Twofish",
+  "XTEA",
+  "GOST 28147-89",
+  "TEA"
+ ],
+ "head_missing": [
+  "LED"
+ ],
+ "share": 0.875,
+ "all_share": 0.903,
+ "probe": [
+  {
+   "name": "DES",
+   "aliases": [
+    "Data Encryption Standard",
+    "Triple DES",
+    "3DES",
+    "TDEA"
+   ],
+   "sub_kind": "Feistel ciphers",
+   "depth": "common"
+  },
+  {
+   "name": "Blowfish",
+   "aliases": [
+    "bf"
+   ],
+   "sub_kind": "Feistel ciphers",
+   "depth": "common"
+  },
+  {
+   "name": "IDEA",
+   "aliases": [
+    "International Data Encryption Algorithm"
+   ],
+   "sub_kind": "Feistel ciphers",
+   "depth": "common"
+  },
+  {
+   "name": "Skipjack",
+   "aliases": [
+    "skipjack cipher"
+   ],
+   "sub_kind": "Feistel ciphers",
+   "depth": "common"
+  },
+  {
+   "name": "CAST-128",
+   "aliases": [
+    "CAST5",
+    "CAST-5",
+    "CAST 128"
+   ],
+   "sub_kind": "Feistel ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "MISTY1",
+   "aliases": [
+    "MISTY",
+    "MISTY-1"
+   ],
+   "sub_kind": "Feistel ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "FEAL",
+   "aliases": [
+    "Fast Data Encipherment Algorithm",
+    "FEAL-8"
+   ],
+   "sub_kind": "Feistel ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "KASUMI",
+   "aliases": [
+    "A5/3 cipher",
+    "UEA1"
+   ],
+   "sub_kind": "Feistel ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "Khufu",
+   "aliases": [
+    "Khufu cipher"
+   ],
+   "sub_kind": "Feistel ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "Khafre",
+   "aliases": [
+    "Khafre cipher"
+   ],
+   "sub_kind": "Feistel ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "LOKI91",
+   "aliases": [
+    "LOKI 91",
+    "LOKI89",
+    "LOKI"
+   ],
+   "sub_kind": "Feistel ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "CAST-256",
+   "aliases": [
+    "CAST6",
+    "CAST-6",
+    "CAST 256"
+   ],
+   "sub_kind": "Feistel ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "KATAN",
+   "aliases": [
+    "KTANTAN",
+    "KATAN32",
+    "KATAN64"
+   ],
+   "sub_kind": "Feistel ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "MacGuffin",
+   "aliases": [
+    "MacGuffin cipher"
+   ],
+   "sub_kind": "Feistel ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "AES",
+   "aliases": [
+    "Rijndael",
+    "Advanced Encryption Standard",
+    "AES-128"
+   ],
+   "sub_kind": "Substitution-permutation ciphers",
+   "depth": "common"
+  },
+  {
+   "name": "Serpent",
+   "aliases": [
+    "Serpent cipher"
+   ],
+   "sub_kind": "Substitution-permutation ciphers",
+   "depth": "common"
+  },
+  {
+   "name": "PRESENT",
+   "aliases": [
+    "PRESENT cipher",
+    "PRESENT-80"
+   ],
+   "sub_kind": "Substitution-permutation ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "Kuznyechik",
+   "aliases": [
+    "Kuznechik",
+    "Grasshopper",
+    "GOST R 34.12-2015"
+   ],
+   "sub_kind": "Substitution-permutation ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "SAFER",
+   "aliases": [
+    "SAFER K-64",
+    "SAFER+",
+    "SAFER++"
+   ],
+   "sub_kind": "Substitution-permutation ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "Anubis",
+   "aliases": [
+    "Anubis cipher"
+   ],
+   "sub_kind": "Substitution-permutation ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "SKINNY",
+   "aliases": [
+    "SKINNY-64",
+    "SKINNY-128",
+    "SKINNY cipher"
+   ],
+   "sub_kind": "Substitution-permutation ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "GIFT",
+   "aliases": [
+    "GIFT-64",
+    "GIFT-128",
+    "GIFT cipher"
+   ],
+   "sub_kind": "Substitution-permutation ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "PRINCE",
+   "aliases": [
+    "PRINCE cipher"
+   ],
+   "sub_kind": "Substitution-permutation ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "Midori",
+   "aliases": [
+    "Midori64",
+    "Midori128"
+   ],
+   "sub_kind": "Substitution-permutation ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "LED",
+   "aliases": [
+    "Light Encryption Device",
+    "LED-64",
+    "LED-128"
+   ],
+   "sub_kind": "Substitution-permutation ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "Khazad",
+   "aliases": [
+    "KHAZAD cipher"
+   ],
+   "sub_kind": "Substitution-permutation ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "RECTANGLE",
+   "aliases": [
+    "RECTANGLE cipher",
+    "RECTANGLE-80"
+   ],
+   "sub_kind": "Substitution-permutation ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "RC5",
+   "aliases": [
+    "Rivest Cipher 5",
+    "RC-5"
+   ],
+   "sub_kind": "ARX ciphers",
+   "depth": "common"
+  },
+  {
+   "name": "RC6",
+   "aliases": [
+    "Rivest Cipher 6",
+    "RC-6"
+   ],
+   "sub_kind": "ARX ciphers",
+   "depth": "common"
+  },
+  {
+   "name": "Speck",
+   "aliases": [
+    "Speck cipher",
+    "Speck128"
+   ],
+   "sub_kind": "ARX ciphers",
+   "depth": "common"
+  },
+  {
+   "name": "Simon",
+   "aliases": [
+    "Simon cipher",
+    "Simon128"
+   ],
+   "sub_kind": "ARX ciphers",
+   "depth": "common"
+  },
+  {
+   "name": "Threefish",
+   "aliases": [
+    "Threefish-256",
+    "Threefish-512",
+    "Skein cipher"
+   ],
+   "sub_kind": "ARX ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "TEA",
+   "aliases": [
+    "Tiny Encryption Algorithm"
+   ],
+   "sub_kind": "ARX ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "XTEA",
+   "aliases": [
+    "Extended TEA",
+    "eXtended Tiny Encryption Algorithm"
+   ],
+   "sub_kind": "ARX ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "XXTEA",
+   "aliases": [
+    "Corrected Block TEA",
+    "Block TEA"
+   ],
+   "sub_kind": "ARX ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "SPARX",
+   "aliases": [
+    "SPARX-64",
+    "SPARX-128"
+   ],
+   "sub_kind": "ARX ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "CHAM",
+   "aliases": [
+    "CHAM-64",
+    "CHAM-128"
+   ],
+   "sub_kind": "ARX ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "Camellia",
+   "aliases": [
+    "Camellia cipher",
+    "Camellia-128"
+   ],
+   "sub_kind": "Standardized national and regional ciphers",
+   "depth": "common"
+  },
+  {
+   "name": "SEED",
+   "aliases": [
+    "KISA SEED",
+    "SEED cipher"
+   ],
+   "sub_kind": "Standardized national and regional ciphers",
+   "depth": "common"
+  },
+  {
+   "name": "ARIA",
+   "aliases": [
+    "ARIA cipher",
+    "ARIA-128"
+   ],
+   "sub_kind": "Standardized national and regional ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "GOST 28147-89",
+   "aliases": [
+    "GOST",
+    "Magma",
+    "GOST 28147",
+    "GOST cipher"
+   ],
+   "sub_kind": "Standardized national and regional ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "SM4",
+   "aliases": [
+    "SMS4",
+    "SM4 cipher"
+   ],
+   "sub_kind": "Standardized national and regional ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "LEA",
+   "aliases": [
+    "Lightweight Encryption Algorithm",
+    "LEA cipher"
+   ],
+   "sub_kind": "Standardized national and regional ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "HIGHT",
+   "aliases": [
+    "High security and light weight",
+    "HIGHT cipher"
+   ],
+   "sub_kind": "Standardized national and regional ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "Kalyna",
+   "aliases": [
+    "DSTU 7624:2014",
+    "Kalyna cipher"
+   ],
+   "sub_kind": "Standardized national and regional ciphers",
+   "depth": "mid"
+  },
+  {
+   "name": "CLEFIA",
+   "aliases": [
+    "CLEFIA cipher",
+    "CLEFIA-128"
+   ],
+   "sub_kind": "Standardized national and regional ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "Hierocrypt-3",
+   "aliases": [
+    "Hierocrypt",
+    "Hierocrypt-L1",
+    "Hierocrypt 3"
+   ],
+   "sub_kind": "Standardized national and regional ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "SC2000",
+   "aliases": [
+    "SC-2000"
+   ],
+   "sub_kind": "Standardized national and regional ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "CIPHERUNICORN-E",
+   "aliases": [
+    "CIPHERUNICORN-A",
+    "Cipherunicorn",
+    "CIPHERUNICORN"
+   ],
+   "sub_kind": "Standardized national and regional ciphers",
+   "depth": "deep"
+  },
+  {
+   "name": "Twofish",
+   "aliases": [
+    "Twofish cipher"
+   ],
+   "sub_kind": "Historical and research designs",
+   "depth": "common"
+  },
+  {
+   "name": "MARS",
+   "aliases": [
+    "MARS cipher",
+    "IBM MARS"
+   ],
+   "sub_kind": "Historical and research designs",
+   "depth": "common"
+  },
+  {
+   "name": "Lucifer",
+   "aliases": [
+    "Lucifer cipher",
+    "Demonstration cipher"
+   ],
+   "sub_kind": "Historical and research designs",
+   "depth": "common"
+  },
+  {
+   "name": "RC2",
+   "aliases": [
+    "Rivest Cipher 2",
+    "RC-2"
+   ],
+   "sub_kind": "Historical and research designs",
+   "depth": "mid"
+  },
+  {
+   "name": "Square",
+   "aliases": [
+    "Square cipher",
+    "SQUARE block cipher"
+   ],
+   "sub_kind": "Historical and research designs",
+   "depth": "mid"
+  },
+  {
+   "name": "Hasty Pudding",
+   "aliases": [
+    "Hasty Pudding Cipher",
+    "HPC"
+   ],
+   "sub_kind": "Historical and research designs",
+   "depth": "deep"
+  },
+  {
+   "name": "NOEKEON",
+   "aliases": [
+    "Noekeon cipher"
+   ],
+   "sub_kind": "Historical and research designs",
+   "depth": "deep"
+  },
+  {
+   "name": "LOKI97",
+   "aliases": [
+    "LOKI 97"
+   ],
+   "sub_kind": "Historical and research designs",
+   "depth": "deep"
+  },
+  {
+   "name": "DFC",
+   "aliases": [
+    "Decorrelated Fast Cipher"
+   ],
+   "sub_kind": "Historical and research designs",
+   "depth": "deep"
+  },
+  {
+   "name": "E2",
+   "aliases": [
+    "E2 cipher",
+    "Efficient Encryption"
+   ],
+   "sub_kind": "Historical and research designs",
+   "depth": "deep"
+  },
+  {
+   "name": "FROG",
+   "aliases": [
+    "FROG cipher"
+   ],
+   "sub_kind": "Historical and research designs",
+   "depth": "deep"
+  },
+  {
+   "name": "MAGENTA",
+   "aliases": [
+    "Magenta cipher"
+   ],
+   "sub_kind": "Historical and research designs",
+   "depth": "deep"
+  },
+  {
+   "name": "DEAL",
+   "aliases": [
+    "Data Encryption Algorithm with Larger blocks"
+   ],
+   "sub_kind": "Historical and research designs",
+   "depth": "deep"
+  }
+ ]
+}

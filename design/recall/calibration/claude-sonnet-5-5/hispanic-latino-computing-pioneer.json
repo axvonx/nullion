@@ -1,0 +1,440 @@
+{
+ "cid": "hispanic-latino-computing-pioneer",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Hispanic or Latino computing pioneer",
+ "probe_size": 47,
+ "head_how": "7 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Manuel Blum",
+  "Luis von Ahn",
+  "Cecilia Aragon",
+  "Miguel de Icaza",
+  "Guillermo Rauch",
+  "Federico Mena Quintero",
+  "Juan Linietsky",
+  "Fernando Pérez"
+ ],
+ "head_missing": [
+  "Cecilia Aragon",
+  "Federico Mena Quintero",
+  "Juan Linietsky",
+  "Fernando Pérez"
+ ],
+ "share": 0.5,
+ "all_share": 0.447,
+ "probe": [
+  {
+   "name": "Manuel Blum",
+   "aliases": [
+    "Blum",
+    "Manuel Blum Turing"
+   ],
+   "sub_kind": "Theorists and algorithm designers",
+   "depth": "common"
+  },
+  {
+   "name": "Gonzalo Navarro",
+   "aliases": [
+    "Navarro"
+   ],
+   "sub_kind": "Theorists and algorithm designers",
+   "depth": "common"
+  },
+  {
+   "name": "Alejandro López-Ortiz",
+   "aliases": [
+    "Alejandro Lopez-Ortiz",
+    "Lopez-Ortiz"
+   ],
+   "sub_kind": "Theorists and algorithm designers",
+   "depth": "mid"
+  },
+  {
+   "name": "Patricio Poblete",
+   "aliases": [
+    "Poblete"
+   ],
+   "sub_kind": "Theorists and algorithm designers",
+   "depth": "mid"
+  },
+  {
+   "name": "Marcelo Weinberger",
+   "aliases": [
+    "Weinberger",
+    "Marcelo J. Weinberger"
+   ],
+   "sub_kind": "Theorists and algorithm designers",
+   "depth": "mid"
+  },
+  {
+   "name": "Alfredo Viola",
+   "aliases": [
+    "Viola"
+   ],
+   "sub_kind": "Theorists and algorithm designers",
+   "depth": "deep"
+  },
+  {
+   "name": "Pablo Moscato",
+   "aliases": [
+    "Moscato"
+   ],
+   "sub_kind": "Theorists and algorithm designers",
+   "depth": "deep"
+  },
+  {
+   "name": "Eduardo Sontag",
+   "aliases": [
+    "Eduardo D. Sontag",
+    "Sontag"
+   ],
+   "sub_kind": "Theorists and algorithm designers",
+   "depth": "deep"
+  },
+  {
+   "name": "Jorge Nocedal",
+   "aliases": [
+    "Nocedal"
+   ],
+   "sub_kind": "Theorists and algorithm designers",
+   "depth": "deep"
+  },
+  {
+   "name": "Ricardo Baeza-Yates",
+   "aliases": [
+    "Baeza-Yates",
+    "Ricardo Baeza Yates"
+   ],
+   "sub_kind": "Information retrieval and web search",
+   "depth": "common"
+  },
+  {
+   "name": "Gaston Gonnet",
+   "aliases": [
+    "Gastón Gonnet",
+    "Gonnet",
+    "Gaston H. Gonnet"
+   ],
+   "sub_kind": "Information retrieval and web search",
+   "depth": "common"
+  },
+  {
+   "name": "Jaime Carbonell",
+   "aliases": [
+    "Carbonell",
+    "Jaime G. Carbonell"
+   ],
+   "sub_kind": "Information retrieval and web search",
+   "depth": "mid"
+  },
+  {
+   "name": "Carlos Castillo",
+   "aliases": [
+    "Carlos Castillo Chato"
+   ],
+   "sub_kind": "Information retrieval and web search",
+   "depth": "mid"
+  },
+  {
+   "name": "Héctor García-Molina",
+   "aliases": [
+    "Hector Garcia-Molina",
+    "Garcia-Molina",
+    "Hector Garcia Molina"
+   ],
+   "sub_kind": "Databases and distributed systems",
+   "depth": "common"
+  },
+  {
+   "name": "Alberto Mendelzon",
+   "aliases": [
+    "Alberto O. Mendelzon",
+    "Mendelzon"
+   ],
+   "sub_kind": "Databases and distributed systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Marcelo Arenas",
+   "aliases": [
+    "Arenas"
+   ],
+   "sub_kind": "Databases and distributed systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Pablo Barceló",
+   "aliases": [
+    "Pablo Barcelo",
+    "Barceló"
+   ],
+   "sub_kind": "Databases and distributed systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Leopoldo Bertossi",
+   "aliases": [
+    "Bertossi"
+   ],
+   "sub_kind": "Databases and distributed systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Claudio Gutierrez",
+   "aliases": [
+    "Claudio Gutiérrez"
+   ],
+   "sub_kind": "Databases and distributed systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Jorge Pérez",
+   "aliases": [
+    "Jorge Perez"
+   ],
+   "sub_kind": "Databases and distributed systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Juan Reutter",
+   "aliases": [
+    "Juan L. Reutter",
+    "Reutter"
+   ],
+   "sub_kind": "Databases and distributed systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Gerardo Pardo-Castellote",
+   "aliases": [
+    "Pardo-Castellote",
+    "Gerardo Pardo Castellote"
+   ],
+   "sub_kind": "Databases and distributed systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Sergio Rajsbaum",
+   "aliases": [
+    "Rajsbaum"
+   ],
+   "sub_kind": "Databases and distributed systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Luis von Ahn",
+   "aliases": [
+    "von Ahn",
+    "Luis Von Ahn"
+   ],
+   "sub_kind": "Human computation and security",
+   "depth": "common"
+  },
+  {
+   "name": "Martín Abadi",
+   "aliases": [
+    "Martin Abadi",
+    "Abadi"
+   ],
+   "sub_kind": "Human computation and security",
+   "depth": "common"
+  },
+  {
+   "name": "Cecilia Aragon",
+   "aliases": [
+    "Cecilia R. Aragon",
+    "Aragon"
+   ],
+   "sub_kind": "Human computation and security",
+   "depth": "mid"
+  },
+  {
+   "name": "Juan Garay",
+   "aliases": [
+    "Juan A. Garay",
+    "Garay"
+   ],
+   "sub_kind": "Human computation and security",
+   "depth": "deep"
+  },
+  {
+   "name": "Ellen Ochoa",
+   "aliases": [
+    "Ochoa",
+    "Ellen Ochoa NASA"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "common"
+  },
+  {
+   "name": "Miguel de Icaza",
+   "aliases": [
+    "de Icaza",
+    "Miguel De Icaza",
+    "Icaza"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "common"
+  },
+  {
+   "name": "Fernando Pérez",
+   "aliases": [
+    "Fernando Perez",
+    "IPython creator"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "common"
+  },
+  {
+   "name": "Guillermo Rauch",
+   "aliases": [
+    "Rauch",
+    "Guillermo Rauch Vercel"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "common"
+  },
+  {
+   "name": "Franklin Chang-Díaz",
+   "aliases": [
+    "Franklin Chang Diaz",
+    "Chang-Diaz",
+    "Franklin Chang-Diaz"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "common"
+  },
+  {
+   "name": "Raúl Rojas",
+   "aliases": [
+    "Raul Rojas",
+    "Rojas"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "common"
+  },
+  {
+   "name": "Rafael Reif",
+   "aliases": [
+    "L. Rafael Reif",
+    "Reif"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "common"
+  },
+  {
+   "name": "Guillermo Sapiro",
+   "aliases": [
+    "Sapiro"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "common"
+  },
+  {
+   "name": "Tomás Lozano-Pérez",
+   "aliases": [
+    "Tomas Lozano-Perez",
+    "Lozano-Perez"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "mid"
+  },
+  {
+   "name": "Federico Mena Quintero",
+   "aliases": [
+    "Federico Mena",
+    "Mena Quintero"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "mid"
+  },
+  {
+   "name": "José M. Hernández",
+   "aliases": [
+    "Jose Hernandez",
+    "José Hernández",
+    "Jose M. Hernandez"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "mid"
+  },
+  {
+   "name": "Carlos Noriega",
+   "aliases": [
+    "Carlos I. Noriega",
+    "Noriega"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "mid"
+  },
+  {
+   "name": "Michael López-Alegría",
+   "aliases": [
+    "Michael Lopez-Alegria",
+    "Lopez-Alegria"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "mid"
+  },
+  {
+   "name": "Manuel Sadosky",
+   "aliases": [
+    "Sadosky"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "mid"
+  },
+  {
+   "name": "Cecilia Berdichevsky",
+   "aliases": [
+    "Berdichevsky"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "mid"
+  },
+  {
+   "name": "Rebeca Guber",
+   "aliases": [
+    "Guber"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "mid"
+  },
+  {
+   "name": "Juan Linietsky",
+   "aliases": [
+    "Juan Linietsky Godot",
+    "reduz",
+    "Linietsky"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "mid"
+  },
+  {
+   "name": "Fernando Flores",
+   "aliases": [
+    "Fernando Flores Cybersyn",
+    "Flores"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "mid"
+  },
+  {
+   "name": "Sebastián Uchitel",
+   "aliases": [
+    "Sebastian Uchitel",
+    "Uchitel"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "deep"
+  },
+  {
+   "name": "Arturo Rosenblueth",
+   "aliases": [
+    "Rosenblueth"
+   ],
+   "sub_kind": "Engineers and computing in space",
+   "depth": "deep"
+  }
+ ]
+}

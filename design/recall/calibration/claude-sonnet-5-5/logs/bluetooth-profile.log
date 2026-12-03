@@ -1,0 +1,25 @@
+--- sonnet call, 37s, exit 0, prompt 8917 chars, stdout 7062 chars
+liases":["Alert Notification Profile"],"depth":"deep"},
+{"name":"TIP","aliases":["Time Profile"],"depth":"deep"},
+{"name":"SDAP","aliases":["Service Discovery Application Profile"],"depth":"deep"},
+{"name":"ESDP","aliases":["Extended Service Discovery Profile"],"depth":"deep"}],
+"sources":[
+{"kind":"url","ref":"https://www.bluetooth.com/specifications/specs/","why":"SIG spec list"},
+{"kind":"wiki","ref":"Category:Bluetooth","why":"Bluetooth articles"}]},
+{"name":"LE Audio","answers":[
+{"name":"BAP","aliases":["Basic Audio Profile"],"depth":"npe"},
+{"name":"CAP","aliases":["Common Audio Profile"],"depth":"mid"},
+{"name":"VCP","aliases":["Volume Control Profile"],"depth":"mid"},
+{"name":"CCP","aliases":["Call Control Profile"],"depth":"mid"},
+{"name":"PBP","aliases":["Public Broadcast Profile"],"depth":"mid"},
+{"name":"TMAP","aliases":["Telephony and Media Audio Profile"],"depth":"mid"},
+{"name":"HAP","aliases":["Hearing Access Profile"],"depth":"mid"},
+{"name":"MCP","aliases":["Media Control Profile"],"depth":"mid"},
+{"name":"CSIP","aliases":["Coordinated Set Identification Profile"],"depth":"deep"},
+{"name":"MICP","aliases":["Microphone Control Profile"],"depth":"deep"},
+{"name":"GMAP","aliases":["Gaming Audio Profile"],"depth":"deep"}],
+"sources":[
+{"kind":"github","ref":"zephyrproject-rtos/zephyr","path":"subsys/bluetooth/audio","why":"Zephyr LE Audio profile implementations"},
+{"kind":"url","ref":"https://www.bluetooth.com/specifications/specs/","why":"SIG spec list"}]}
+]}
+stderr: usage: 5234 in, 6333 out

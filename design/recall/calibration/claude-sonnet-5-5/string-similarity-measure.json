@@ -1,0 +1,509 @@
+{
+ "cid": "string-similarity-measure",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a string similarity measure",
+ "probe_size": 49,
+ "head_how": "17 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Levenshtein distance",
+  "Hamming distance",
+  "Damerau-Levenshtein distance",
+  "Longest common subsequence",
+  "Optimal string alignment distance",
+  "Needleman-Wunsch algorithm",
+  "Smith-Waterman algorithm",
+  "Jaccard index",
+  "Sorensen-Dice coefficient",
+  "q-gram distance",
+  "Ochiai coefficient",
+  "Block distance",
+  "Jaro-Winkler",
+  "Jaro",
+  "Cosine similarity",
+  "TF-IDF cosine similarity",
+  "Trigram similarity"
+ ],
+ "head_missing": [
+  "Block distance",
+  "TF-IDF cosine similarity",
+  "Trigram similarity"
+ ],
+ "share": 0.824,
+ "all_share": 0.776,
+ "probe": [
+  {
+   "name": "Levenshtein distance",
+   "aliases": [
+    "Levenshtein",
+    "edit distance levenshtein",
+    "Levenshtein edit distance"
+   ],
+   "sub_kind": "edit distances",
+   "depth": "common"
+  },
+  {
+   "name": "Hamming distance",
+   "aliases": [
+    "Hamming"
+   ],
+   "sub_kind": "edit distances",
+   "depth": "common"
+  },
+  {
+   "name": "Damerau-Levenshtein distance",
+   "aliases": [
+    "Damerau-Levenshtein",
+    "Damerau Levenshtein",
+    "Damerau"
+   ],
+   "sub_kind": "edit distances",
+   "depth": "common"
+  },
+  {
+   "name": "Longest common subsequence",
+   "aliases": [
+    "LCS",
+    "LCSS",
+    "LCS distance"
+   ],
+   "sub_kind": "edit distances",
+   "depth": "common"
+  },
+  {
+   "name": "Optimal string alignment distance",
+   "aliases": [
+    "OSA",
+    "optimal string alignment",
+    "restricted Damerau-Levenshtein"
+   ],
+   "sub_kind": "edit distances",
+   "depth": "mid"
+  },
+  {
+   "name": "Indel distance",
+   "aliases": [
+    "indel",
+    "insertion deletion distance"
+   ],
+   "sub_kind": "edit distances",
+   "depth": "mid"
+  },
+  {
+   "name": "Weighted Levenshtein distance",
+   "aliases": [
+    "weighted Levenshtein",
+    "weighted edit distance"
+   ],
+   "sub_kind": "edit distances",
+   "depth": "mid"
+  },
+  {
+   "name": "Longest common substring",
+   "aliases": [
+    "LCSubstring",
+    "longest common substring distance"
+   ],
+   "sub_kind": "edit distances",
+   "depth": "mid"
+  },
+  {
+   "name": "Bag distance",
+   "aliases": [
+    "bag metric"
+   ],
+   "sub_kind": "edit distances",
+   "depth": "deep"
+  },
+  {
+   "name": "Lee distance",
+   "aliases": [
+    "Lee metric"
+   ],
+   "sub_kind": "edit distances",
+   "depth": "deep"
+  },
+  {
+   "name": "Needleman-Wunsch algorithm",
+   "aliases": [
+    "Needleman-Wunsch",
+    "Needleman Wunsch",
+    "global alignment"
+   ],
+   "sub_kind": "alignment scores",
+   "depth": "common"
+  },
+  {
+   "name": "Smith-Waterman algorithm",
+   "aliases": [
+    "Smith-Waterman",
+    "Smith Waterman",
+    "local alignment"
+   ],
+   "sub_kind": "alignment scores",
+   "depth": "common"
+  },
+  {
+   "name": "Gotoh",
+   "aliases": [
+    "Gotoh algorithm",
+    "affine gap alignment",
+    "affine gap penalty"
+   ],
+   "sub_kind": "alignment scores",
+   "depth": "deep"
+  },
+  {
+   "name": "Smith-Waterman-Gotoh",
+   "aliases": [
+    "Smith Waterman Gotoh",
+    "SWG"
+   ],
+   "sub_kind": "alignment scores",
+   "depth": "deep"
+  },
+  {
+   "name": "Waterman-Eggert algorithm",
+   "aliases": [
+    "Waterman-Eggert",
+    "Waterman Eggert"
+   ],
+   "sub_kind": "alignment scores",
+   "depth": "deep"
+  },
+  {
+   "name": "Jaccard index",
+   "aliases": [
+    "Jaccard",
+    "Jaccard similarity",
+    "Jaccard distance",
+    "Jaccard coefficient",
+    "Tanimoto coefficient"
+   ],
+   "sub_kind": "set and n-gram overlap",
+   "depth": "common"
+  },
+  {
+   "name": "Sorensen-Dice coefficient",
+   "aliases": [
+    "Dice coefficient",
+    "Sorensen-Dice",
+    "Dice",
+    "Sørensen–Dice",
+    "Dice similarity"
+   ],
+   "sub_kind": "set and n-gram overlap",
+   "depth": "common"
+  },
+  {
+   "name": "Tversky index",
+   "aliases": [
+    "Tversky",
+    "Tversky similarity"
+   ],
+   "sub_kind": "set and n-gram overlap",
+   "depth": "mid"
+  },
+  {
+   "name": "Overlap coefficient",
+   "aliases": [
+    "overlap similarity",
+    "Szymkiewicz-Simpson coefficient",
+    "Simpson coefficient"
+   ],
+   "sub_kind": "set and n-gram overlap",
+   "depth": "mid"
+  },
+  {
+   "name": "q-gram distance",
+   "aliases": [
+    "qgram distance",
+    "q-gram",
+    "Ukkonen q-gram distance",
+    "n-gram distance"
+   ],
+   "sub_kind": "set and n-gram overlap",
+   "depth": "mid"
+  },
+  {
+   "name": "Ochiai coefficient",
+   "aliases": [
+    "Ochiai",
+    "Otsuka-Ochiai coefficient"
+   ],
+   "sub_kind": "set and n-gram overlap",
+   "depth": "deep"
+  },
+  {
+   "name": "Kulczynski coefficient",
+   "aliases": [
+    "Kulczynski",
+    "Kulczynski similarity"
+   ],
+   "sub_kind": "set and n-gram overlap",
+   "depth": "deep"
+  },
+  {
+   "name": "Braun-Blanquet coefficient",
+   "aliases": [
+    "Braun-Blanquet",
+    "Braun Blanquet similarity"
+   ],
+   "sub_kind": "set and n-gram overlap",
+   "depth": "deep"
+  },
+  {
+   "name": "Matching coefficient",
+   "aliases": [
+    "simple matching coefficient",
+    "matching similarity"
+   ],
+   "sub_kind": "set and n-gram overlap",
+   "depth": "deep"
+  },
+  {
+   "name": "Block distance",
+   "aliases": [
+    "Manhattan distance on q-grams",
+    "city block distance",
+    "L1 q-gram distance"
+   ],
+   "sub_kind": "set and n-gram overlap",
+   "depth": "deep"
+  },
+  {
+   "name": "Spectrum kernel",
+   "aliases": [
+    "k-spectrum kernel",
+    "string spectrum kernel"
+   ],
+   "sub_kind": "set and n-gram overlap",
+   "depth": "deep"
+  },
+  {
+   "name": "Jaro-Winkler",
+   "aliases": [
+    "Jaro Winkler",
+    "Jaro-Winkler distance",
+    "Jaro-Winkler similarity",
+    "Winkler"
+   ],
+   "sub_kind": "character-prefix and sequence matching",
+   "depth": "common"
+  },
+  {
+   "name": "Jaro",
+   "aliases": [
+    "Jaro distance",
+    "Jaro similarity"
+   ],
+   "sub_kind": "character-prefix and sequence matching",
+   "depth": "common"
+  },
+  {
+   "name": "Ratcliff/Obershelp",
+   "aliases": [
+    "Ratcliff-Obershelp",
+    "Ratcliff Obershelp",
+    "gestalt pattern matching",
+    "gestalt",
+    "Gestalt practice matching"
+   ],
+   "sub_kind": "character-prefix and sequence matching",
+   "depth": "mid"
+  },
+  {
+   "name": "Sift4",
+   "aliases": [
+    "Sift 4",
+    "sift4 distance"
+   ],
+   "sub_kind": "character-prefix and sequence matching",
+   "depth": "deep"
+  },
+  {
+   "name": "Sift3",
+   "aliases": [
+    "Sift 3"
+   ],
+   "sub_kind": "character-prefix and sequence matching",
+   "depth": "deep"
+  },
+  {
+   "name": "Cosine similarity",
+   "aliases": [
+    "cosine",
+    "cosine distance",
+    "cosine measure",
+    "cosine similarity of n-grams"
+   ],
+   "sub_kind": "vector and hybrid",
+   "depth": "common"
+  },
+  {
+   "name": "Monge-Elkan",
+   "aliases": [
+    "Monge Elkan",
+    "Monge-Elkan similarity",
+    "MongeElkan"
+   ],
+   "sub_kind": "vector and hybrid",
+   "depth": "common"
+  },
+  {
+   "name": "TF-IDF cosine similarity",
+   "aliases": [
+    "TF-IDF",
+    "TFIDF",
+    "tf-idf cosine",
+    "TF IDF similarity"
+   ],
+   "sub_kind": "vector and hybrid",
+   "depth": "mid"
+  },
+  {
+   "name": "Soft TF-IDF",
+   "aliases": [
+    "SoftTFIDF",
+    "soft tfidf"
+   ],
+   "sub_kind": "vector and hybrid",
+   "depth": "deep"
+  },
+  {
+   "name": "Generalized Jaccard",
+   "aliases": [
+    "generalized Jaccard similarity",
+    "fuzzy Jaccard"
+   ],
+   "sub_kind": "vector and hybrid",
+   "depth": "deep"
+  },
+  {
+   "name": "Soft cosine measure",
+   "aliases": [
+    "soft cosine",
+    "soft cosine similarity"
+   ],
+   "sub_kind": "vector and hybrid",
+   "depth": "deep"
+  },
+  {
+   "name": "String subsequence kernel",
+   "aliases": [
+    "subsequence kernel",
+    "Lodhi string kernel",
+    "gap-weighted subsequence kernel"
+   ],
+   "sub_kind": "vector and hybrid",
+   "depth": "deep"
+  },
+  {
+   "name": "Mismatch kernel",
+   "aliases": [
+    "string mismatch kernel",
+    "k-mismatch kernel"
+   ],
+   "sub_kind": "vector and hybrid",
+   "depth": "deep"
+  },
+  {
+   "name": "Editex",
+   "aliases": [
+    "Editex distance",
+    "Zobel Dart Editex"
+   ],
+   "sub_kind": "phonetic-aware",
+   "depth": "mid"
+  },
+  {
+   "name": "ALINE",
+   "aliases": [
+    "ALINE algorithm",
+    "Kondrak ALINE",
+    "phonetic alignment ALINE"
+   ],
+   "sub_kind": "phonetic-aware",
+   "depth": "deep"
+  },
+  {
+   "name": "Normalized compression distance",
+   "aliases": [
+    "NCD",
+    "compression distance",
+    "normalised compression distance"
+   ],
+   "sub_kind": "compression",
+   "depth": "mid"
+  },
+  {
+   "name": "Normalized information distance",
+   "aliases": [
+    "NID",
+    "normalised information distance",
+    "information distance"
+   ],
+   "sub_kind": "compression",
+   "depth": "deep"
+  },
+  {
+   "name": "Compression-based dissimilarity measure",
+   "aliases": [
+    "CDM",
+    "Keogh compression dissimilarity"
+   ],
+   "sub_kind": "compression",
+   "depth": "deep"
+  },
+  {
+   "name": "Lempel-Ziv distance",
+   "aliases": [
+    "LZ distance",
+    "Lempel Ziv distance",
+    "LZ77 distance"
+   ],
+   "sub_kind": "compression",
+   "depth": "deep"
+  },
+  {
+   "name": "Ziv-Merhav cross parsing",
+   "aliases": [
+    "Ziv-Merhav",
+    "Ziv Merhav"
+   ],
+   "sub_kind": "compression",
+   "depth": "deep"
+  },
+  {
+   "name": "Strike a Match",
+   "aliases": [
+    "Simon White bigram",
+    "strike-a-match",
+    "bigram Dice",
+    "Strike A Match algorithm"
+   ],
+   "sub_kind": "bigram variants",
+   "depth": "deep"
+  },
+  {
+   "name": "Trigram similarity",
+   "aliases": [
+    "pg_trgm similarity",
+    "trigram",
+    "trigram distance",
+    "trigram Jaccard"
+   ],
+   "sub_kind": "bigram variants",
+   "depth": "mid"
+  },
+  {
+   "name": "Kondrak N-gram distance",
+   "aliases": [
+    "Kondrak n-gram",
+    "Kondrak bigram",
+    "N-gram Kondrak"
+   ],
+   "sub_kind": "bigram variants",
+   "depth": "deep"
+  }
+ ]
+}

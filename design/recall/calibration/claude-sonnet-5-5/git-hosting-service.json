@@ -1,0 +1,586 @@
+{
+ "cid": "git-hosting-service",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a git hosting service",
+ "probe_size": 63,
+ "head_how": "14 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "GitHub",
+  "GitLab",
+  "Bitbucket",
+  "Codeberg",
+  "SourceForge",
+  "GitGud",
+  "GitLab CE",
+  "Gitea",
+  "Forgejo",
+  "Phorge",
+  "Stash",
+  "Gerrit",
+  "Phabricator",
+  "Team Foundation Server"
+ ],
+ "head_missing": [
+  "GitGud",
+  "Stash"
+ ],
+ "share": 0.857,
+ "all_share": 0.762,
+ "probe": [
+  {
+   "name": "GitHub",
+   "aliases": [
+    "github.com",
+    "gh"
+   ],
+   "sub_kind": "hosted forges",
+   "depth": "common"
+  },
+  {
+   "name": "GitLab",
+   "aliases": [
+    "gitlab.com",
+    "git lab"
+   ],
+   "sub_kind": "hosted forges",
+   "depth": "common"
+  },
+  {
+   "name": "Bitbucket",
+   "aliases": [
+    "bitbucket.org",
+    "bit bucket"
+   ],
+   "sub_kind": "hosted forges",
+   "depth": "common"
+  },
+  {
+   "name": "Codeberg",
+   "aliases": [
+    "codeberg.org"
+   ],
+   "sub_kind": "hosted forges",
+   "depth": "common"
+  },
+  {
+   "name": "SourceForge",
+   "aliases": [
+    "source forge",
+    "sourceforge.net",
+    "sf.net"
+   ],
+   "sub_kind": "hosted forges",
+   "depth": "common"
+  },
+  {
+   "name": "SourceHut",
+   "aliases": [
+    "sr.ht",
+    "source hut",
+    "sourcehut.org"
+   ],
+   "sub_kind": "hosted forges",
+   "depth": "common"
+  },
+  {
+   "name": "Gitee",
+   "aliases": [
+    "gitee.com",
+    "oschina git"
+   ],
+   "sub_kind": "hosted forges",
+   "depth": "common"
+  },
+  {
+   "name": "repo.or.cz",
+   "aliases": [
+    "repo.or.cz",
+    "repo or cz"
+   ],
+   "sub_kind": "hosted forges",
+   "depth": "deep"
+  },
+  {
+   "name": "NotABug",
+   "aliases": [
+    "notabug.org",
+    "not a bug"
+   ],
+   "sub_kind": "hosted forges",
+   "depth": "deep"
+  },
+  {
+   "name": "Framagit",
+   "aliases": [
+    "framagit.org"
+   ],
+   "sub_kind": "hosted forges",
+   "depth": "deep"
+  },
+  {
+   "name": "GitGud",
+   "aliases": [
+    "gitgud.io",
+    "git gud"
+   ],
+   "sub_kind": "hosted forges",
+   "depth": "deep"
+  },
+  {
+   "name": "GitLab CE",
+   "aliases": [
+    "gitlab community edition",
+    "gitlab ee",
+    "gitlab self-managed"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "common"
+  },
+  {
+   "name": "Gitea",
+   "aliases": [
+    "gitea.io"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "common"
+  },
+  {
+   "name": "Forgejo",
+   "aliases": [
+    "forgejo.org"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "common"
+  },
+  {
+   "name": "Gogs",
+   "aliases": [
+    "go git service",
+    "gogs.io"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "common"
+  },
+  {
+   "name": "Phorge",
+   "aliases": [
+    "phorge.it"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "mid"
+  },
+  {
+   "name": "RhodeCode",
+   "aliases": [
+    "rhodecode ce",
+    "rhodecode ee",
+    "rhode code"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "mid"
+  },
+  {
+   "name": "GitBucket",
+   "aliases": [
+    "git bucket"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "mid"
+  },
+  {
+   "name": "GitHub Enterprise Server",
+   "aliases": [
+    "github enterprise",
+    "ghes"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "mid"
+  },
+  {
+   "name": "Bitbucket Data Center",
+   "aliases": [
+    "bitbucket server",
+    "bitbucket dc"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "mid"
+  },
+  {
+   "name": "Gitblit",
+   "aliases": [
+    "git blit"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "deep"
+  },
+  {
+   "name": "Bonobo Git Server",
+   "aliases": [
+    "bonobo",
+    "bonobo git"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "deep"
+  },
+  {
+   "name": "OneDev",
+   "aliases": [
+    "one dev",
+    "onedev.io"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "deep"
+  },
+  {
+   "name": "Soft Serve",
+   "aliases": [
+    "softserve",
+    "charm soft serve"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "deep"
+  },
+  {
+   "name": "Girocco",
+   "aliases": [
+    "girocco hosting"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "deep"
+  },
+  {
+   "name": "Stash",
+   "aliases": [
+    "atlassian stash"
+   ],
+   "sub_kind": "self-hosted forge software",
+   "depth": "deep"
+  },
+  {
+   "name": "Gerrit",
+   "aliases": [
+    "gerrit code review",
+    "gerritcodereview"
+   ],
+   "sub_kind": "code-review hosts",
+   "depth": "common"
+  },
+  {
+   "name": "Phabricator",
+   "aliases": [
+    "phab",
+    "phabricator.com"
+   ],
+   "sub_kind": "code-review hosts",
+   "depth": "common"
+  },
+  {
+   "name": "Review Board",
+   "aliases": [
+    "reviewboard",
+    "review-board"
+   ],
+   "sub_kind": "code-review hosts",
+   "depth": "mid"
+  },
+  {
+   "name": "Gitolite",
+   "aliases": [
+    "git olite"
+   ],
+   "sub_kind": "git-only servers",
+   "depth": "mid"
+  },
+  {
+   "name": "git-daemon",
+   "aliases": [
+    "git daemon",
+    "gitdaemon"
+   ],
+   "sub_kind": "git-only servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Gitosis",
+   "aliases": [
+    "git osis"
+   ],
+   "sub_kind": "git-only servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Gitano",
+   "aliases": [
+    "gitano git server"
+   ],
+   "sub_kind": "git-only servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Azure DevOps",
+   "aliases": [
+    "azure devops services",
+    "ado",
+    "vsts"
+   ],
+   "sub_kind": "cloud and enterprise",
+   "depth": "common"
+  },
+  {
+   "name": "AWS CodeCommit",
+   "aliases": [
+    "codecommit",
+    "aws code commit"
+   ],
+   "sub_kind": "cloud and enterprise",
+   "depth": "common"
+  },
+  {
+   "name": "Azure Repos",
+   "aliases": [
+    "azure git repos",
+    "microsoft azure repos"
+   ],
+   "sub_kind": "cloud and enterprise",
+   "depth": "mid"
+  },
+  {
+   "name": "Google Cloud Source Repositories",
+   "aliases": [
+    "cloud source repositories",
+    "gcp source repositories",
+    "google source repositories"
+   ],
+   "sub_kind": "cloud and enterprise",
+   "depth": "mid"
+  },
+  {
+   "name": "Assembla",
+   "aliases": [
+    "assembla.com"
+   ],
+   "sub_kind": "cloud and enterprise",
+   "depth": "mid"
+  },
+  {
+   "name": "JetBrains Space",
+   "aliases": [
+    "jetbrains space git",
+    "space by jetbrains"
+   ],
+   "sub_kind": "cloud and enterprise",
+   "depth": "mid"
+  },
+  {
+   "name": "Team Foundation Server",
+   "aliases": [
+    "tfs",
+    "azure devops server"
+   ],
+   "sub_kind": "cloud and enterprise",
+   "depth": "deep"
+  },
+  {
+   "name": "Alibaba Cloud Codeup",
+   "aliases": [
+    "codeup",
+    "aliyun codeup"
+   ],
+   "sub_kind": "cloud and enterprise",
+   "depth": "deep"
+  },
+  {
+   "name": "Coding.net",
+   "aliases": [
+    "tencent coding",
+    "coding devops"
+   ],
+   "sub_kind": "cloud and enterprise",
+   "depth": "deep"
+  },
+  {
+   "name": "Savannah",
+   "aliases": [
+    "gnu savannah",
+    "savannah.gnu.org"
+   ],
+   "sub_kind": "community and research forges",
+   "depth": "mid"
+  },
+  {
+   "name": "Pagure",
+   "aliases": [
+    "pagure.io",
+    "fedora pagure"
+   ],
+   "sub_kind": "community and research forges",
+   "depth": "mid"
+  },
+  {
+   "name": "Launchpad",
+   "aliases": [
+    "launchpad.net",
+    "ubuntu launchpad"
+   ],
+   "sub_kind": "community and research forges",
+   "depth": "mid"
+  },
+  {
+   "name": "Apache Allura",
+   "aliases": [
+    "allura"
+   ],
+   "sub_kind": "community and research forges",
+   "depth": "deep"
+  },
+  {
+   "name": "Salsa",
+   "aliases": [
+    "debian salsa",
+    "salsa.debian.org"
+   ],
+   "sub_kind": "community and research forges",
+   "depth": "deep"
+  },
+  {
+   "name": "KDE Invent",
+   "aliases": [
+    "invent.kde.org",
+    "kde gitlab"
+   ],
+   "sub_kind": "community and research forges",
+   "depth": "deep"
+  },
+  {
+   "name": "Sourceware",
+   "aliases": [
+    "sourceware.org",
+    "source ware"
+   ],
+   "sub_kind": "community and research forges",
+   "depth": "deep"
+  },
+  {
+   "name": "OpenDev",
+   "aliases": [
+    "opendev.org",
+    "openstack git"
+   ],
+   "sub_kind": "community and research forges",
+   "depth": "deep"
+  },
+  {
+   "name": "git.kernel.org",
+   "aliases": [
+    "kernel.org git",
+    "kernel git"
+   ],
+   "sub_kind": "community and research forges",
+   "depth": "deep"
+  },
+  {
+   "name": "Gitorious",
+   "aliases": [
+    "gitorious.org"
+   ],
+   "sub_kind": "historical",
+   "depth": "mid"
+  },
+  {
+   "name": "Google Code",
+   "aliases": [
+    "google code hosting",
+    "code.google.com"
+   ],
+   "sub_kind": "historical",
+   "depth": "mid"
+  },
+  {
+   "name": "CodePlex",
+   "aliases": [
+    "code plex",
+    "microsoft codeplex"
+   ],
+   "sub_kind": "historical",
+   "depth": "mid"
+  },
+  {
+   "name": "Alioth",
+   "aliases": [
+    "debian alioth",
+    "alioth.debian.org"
+   ],
+   "sub_kind": "historical",
+   "depth": "deep"
+  },
+  {
+   "name": "Fedora Hosted",
+   "aliases": [
+    "fedorahosted",
+    "fedorahosted.org"
+   ],
+   "sub_kind": "historical",
+   "depth": "deep"
+  },
+  {
+   "name": "Beanstalk",
+   "aliases": [
+    "beanstalkapp",
+    "beanstalk app"
+   ],
+   "sub_kind": "hosts that serve git among other VCSs",
+   "depth": "mid"
+  },
+  {
+   "name": "Kallithea",
+   "aliases": [
+    "kallithea scm"
+   ],
+   "sub_kind": "hosts that serve git among other VCSs",
+   "depth": "deep"
+  },
+  {
+   "name": "Kiln",
+   "aliases": [
+    "fogbugz kiln",
+    "fog creek kiln"
+   ],
+   "sub_kind": "hosts that serve git among other VCSs",
+   "depth": "deep"
+  },
+  {
+   "name": "SCM-Manager",
+   "aliases": [
+    "scm manager",
+    "scmmanager"
+   ],
+   "sub_kind": "hosts that serve git among other VCSs",
+   "depth": "deep"
+  },
+  {
+   "name": "Heptapod",
+   "aliases": [
+    "heptapod forge"
+   ],
+   "sub_kind": "hosts that serve git among other VCSs",
+   "depth": "deep"
+  },
+  {
+   "name": "Helix TeamHub",
+   "aliases": [
+    "teamhub",
+    "perforce teamhub"
+   ],
+   "sub_kind": "hosts that serve git among other VCSs",
+   "depth": "deep"
+  },
+  {
+   "name": "Unfuddle",
+   "aliases": [
+    "unfuddle.com"
+   ],
+   "sub_kind": "hosts that serve git among other VCSs",
+   "depth": "deep"
+  }
+ ]
+}

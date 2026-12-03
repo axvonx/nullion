@@ -3,33 +3,21 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a continuous integration service",
  "probe_size": 60,
- "head_how": "17 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "6 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "GitHub Actions",
-  "Semaphore",
   "Snap CI",
-  "Hercules CI",
   "Jenkins",
   "Bamboo",
   "Integrity",
   "GitLab CI",
-  "Woodpecker CI",
-  "Tekton",
-  "Concourse",
-  "Argo Workflows",
-  "Prow",
-  "Screwdriver",
-  "Evergreen",
-  "Zuul",
-  "Tinderbox"
+  "Hudson",
+  "Hydra"
  ],
  "head_missing": [
-  "Hercules CI",
-  "Integrity",
-  "Screwdriver",
-  "Evergreen"
+  "Integrity"
  ],
- "share": 0.765,
+ "share": 0.875,
  "all_share": 0.833,
  "probe": [
   {

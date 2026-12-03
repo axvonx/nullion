@@ -1,0 +1,833 @@
+{
+ "cid": "architectural-pattern",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an architectural pattern",
+ "probe_size": 84,
+ "head_how": "28 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Layered architecture",
+  "Three-tier architecture",
+  "Hexagonal architecture",
+  "Two-tier architecture",
+  "Model-View-Controller",
+  "Model-View-ViewModel",
+  "Model-View-Presenter",
+  "Microkernel architecture",
+  "Entity component system",
+  "Client-server",
+  "Microservices",
+  "Monolithic architecture",
+  "Peer-to-peer",
+  "Service-oriented architecture",
+  "Serverless architecture",
+  "Cell-based architecture",
+  "Event-driven architecture",
+  "Publish-subscribe",
+  "Enterprise service bus",
+  "CQRS",
+  "Lambda architecture",
+  "Kappa architecture",
+  "Data lakehouse",
+  "Actor model",
+  "Leader-follower",
+  "Communicating sequential processes",
+  "Primary-replica",
+  "MapReduce"
+ ],
+ "head_missing": [
+  "Two-tier architecture",
+  "Enterprise service bus",
+  "Data lakehouse",
+  "Communicating sequential processes",
+  "Primary-replica",
+  "MapReduce"
+ ],
+ "share": 0.786,
+ "all_share": 0.655,
+ "probe": [
+  {
+   "name": "Layered architecture",
+   "aliases": [
+    "layered pattern",
+    "n-tier architecture",
+    "n-tier",
+    "layers"
+   ],
+   "sub_kind": "Layering and boundaries",
+   "depth": "common"
+  },
+  {
+   "name": "Three-tier architecture",
+   "aliases": [
+    "3-tier architecture",
+    "three tier",
+    "3-tier"
+   ],
+   "sub_kind": "Layering and boundaries",
+   "depth": "common"
+  },
+  {
+   "name": "Hexagonal architecture",
+   "aliases": [
+    "ports and adapters",
+    "hexagonal",
+    "ports & adapters"
+   ],
+   "sub_kind": "Layering and boundaries",
+   "depth": "common"
+  },
+  {
+   "name": "Clean architecture",
+   "aliases": [
+    "clean arch",
+    "uncle bob architecture"
+   ],
+   "sub_kind": "Layering and boundaries",
+   "depth": "common"
+  },
+  {
+   "name": "Onion architecture",
+   "aliases": [
+    "onion",
+    "onion model"
+   ],
+   "sub_kind": "Layering and boundaries",
+   "depth": "mid"
+  },
+  {
+   "name": "Vertical slice architecture",
+   "aliases": [
+    "vertical slices",
+    "vertical slice"
+   ],
+   "sub_kind": "Layering and boundaries",
+   "depth": "mid"
+  },
+  {
+   "name": "Two-tier architecture",
+   "aliases": [
+    "2-tier architecture",
+    "two tier",
+    "2-tier"
+   ],
+   "sub_kind": "Layering and boundaries",
+   "depth": "mid"
+  },
+  {
+   "name": "Presentation-Domain-Data layering",
+   "aliases": [
+    "presentation domain data",
+    "PDD layering"
+   ],
+   "sub_kind": "Layering and boundaries",
+   "depth": "deep"
+  },
+  {
+   "name": "Screaming architecture",
+   "aliases": [
+    "screaming"
+   ],
+   "sub_kind": "Layering and boundaries",
+   "depth": "deep"
+  },
+  {
+   "name": "Entity-Control-Boundary",
+   "aliases": [
+    "boundary control entity",
+    "BCE pattern",
+    "ECB pattern"
+   ],
+   "sub_kind": "Layering and boundaries",
+   "depth": "deep"
+  },
+  {
+   "name": "Model-View-Controller",
+   "aliases": [
+    "MVC",
+    "model view controller"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "common"
+  },
+  {
+   "name": "Model-View-ViewModel",
+   "aliases": [
+    "MVVM",
+    "model view viewmodel"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "common"
+  },
+  {
+   "name": "Model-View-Presenter",
+   "aliases": [
+    "MVP",
+    "model view presenter"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "common"
+  },
+  {
+   "name": "Pipe and filter",
+   "aliases": [
+    "pipes and filters",
+    "pipe-and-filter",
+    "unix pipeline"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "common"
+  },
+  {
+   "name": "Microkernel architecture",
+   "aliases": [
+    "microkernel",
+    "plug-in architecture",
+    "plugin architecture",
+    "plugin pattern"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "mid"
+  },
+  {
+   "name": "Model-View-Update",
+   "aliases": [
+    "MVU",
+    "elm architecture",
+    "the elm architecture"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "mid"
+  },
+  {
+   "name": "Flux",
+   "aliases": [
+    "flux architecture",
+    "flux pattern"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "mid"
+  },
+  {
+   "name": "Entity component system",
+   "aliases": [
+    "ECS",
+    "entity-component-system"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "mid"
+  },
+  {
+   "name": "Component-based architecture",
+   "aliases": [
+    "component based architecture",
+    "CBSE"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "mid"
+  },
+  {
+   "name": "Micro frontends",
+   "aliases": [
+    "micro-frontends",
+    "microfrontends"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "mid"
+  },
+  {
+   "name": "Presentation-Abstraction-Control",
+   "aliases": [
+    "PAC",
+    "hierarchical model-view-controller",
+    "presentation abstraction control"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "deep"
+  },
+  {
+   "name": "Reflection architecture",
+   "aliases": [
+    "reflection pattern",
+    "reflective architecture"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "deep"
+  },
+  {
+   "name": "Model-View-Intent",
+   "aliases": [
+    "MVI",
+    "model view intent"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "deep"
+  },
+  {
+   "name": "Document-View",
+   "aliases": [
+    "document view architecture",
+    "document-view architecture"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "deep"
+  },
+  {
+   "name": "Model-View-Adapter",
+   "aliases": [
+    "MVA",
+    "mediating controller"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "deep"
+  },
+  {
+   "name": "Passive View",
+   "aliases": [
+    "passive view pattern"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "deep"
+  },
+  {
+   "name": "Supervising Controller",
+   "aliases": [
+    "supervising presenter"
+   ],
+   "sub_kind": "Component and UI structure",
+   "depth": "deep"
+  },
+  {
+   "name": "Client-server",
+   "aliases": [
+    "client server",
+    "client-server architecture",
+    "client/server"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "common"
+  },
+  {
+   "name": "Microservices",
+   "aliases": [
+    "microservice architecture",
+    "microservices architecture"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "common"
+  },
+  {
+   "name": "Monolithic architecture",
+   "aliases": [
+    "monolith",
+    "monolithic",
+    "monolithic application"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "common"
+  },
+  {
+   "name": "Peer-to-peer",
+   "aliases": [
+    "P2P",
+    "peer to peer",
+    "peer-to-peer architecture"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "common"
+  },
+  {
+   "name": "Service-oriented architecture",
+   "aliases": [
+    "SOA",
+    "service oriented architecture"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "common"
+  },
+  {
+   "name": "Serverless architecture",
+   "aliases": [
+    "serverless",
+    "function as a service",
+    "FaaS"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "mid"
+  },
+  {
+   "name": "Modular monolith",
+   "aliases": [
+    "modulith",
+    "modular monolithic"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "mid"
+  },
+  {
+   "name": "API gateway",
+   "aliases": [
+    "api gateway pattern",
+    "gateway pattern"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "mid"
+  },
+  {
+   "name": "Backend for frontend",
+   "aliases": [
+    "BFF",
+    "backends for frontends"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "mid"
+  },
+  {
+   "name": "Hub and spoke",
+   "aliases": [
+    "hub-and-spoke",
+    "hub spoke"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "mid"
+  },
+  {
+   "name": "Space-based architecture",
+   "aliases": [
+    "SBA",
+    "cloud architecture pattern",
+    "space based architecture"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "deep"
+  },
+  {
+   "name": "Cell-based architecture",
+   "aliases": [
+    "cellular architecture",
+    "cell based architecture"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "deep"
+  },
+  {
+   "name": "Sidecar pattern",
+   "aliases": [
+    "sidecar",
+    "sidecar architecture"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "deep"
+  },
+  {
+   "name": "Saga pattern",
+   "aliases": [
+    "saga",
+    "saga architecture"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "deep"
+  },
+  {
+   "name": "Client-queue-client",
+   "aliases": [
+    "client queue client",
+    "CQC architecture"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "deep"
+  },
+  {
+   "name": "Ambassador pattern",
+   "aliases": [
+    "ambassador",
+    "ambassador architecture"
+   ],
+   "sub_kind": "Distribution and deployment",
+   "depth": "deep"
+  },
+  {
+   "name": "Event-driven architecture",
+   "aliases": [
+    "EDA",
+    "event driven architecture",
+    "event-driven"
+   ],
+   "sub_kind": "Event and messaging",
+   "depth": "common"
+  },
+  {
+   "name": "Publish-subscribe",
+   "aliases": [
+    "pub/sub",
+    "pubsub",
+    "publish subscribe",
+    "pub-sub"
+   ],
+   "sub_kind": "Event and messaging",
+   "depth": "common"
+  },
+  {
+   "name": "Broker topology",
+   "aliases": [
+    "broker pattern",
+    "event broker topology",
+    "message broker architecture"
+   ],
+   "sub_kind": "Event and messaging",
+   "depth": "mid"
+  },
+  {
+   "name": "Mediator topology",
+   "aliases": [
+    "event mediator topology",
+    "mediator architecture"
+   ],
+   "sub_kind": "Event and messaging",
+   "depth": "deep"
+  },
+  {
+   "name": "Enterprise service bus",
+   "aliases": [
+    "ESB",
+    "service bus"
+   ],
+   "sub_kind": "Event and messaging",
+   "depth": "mid"
+  },
+  {
+   "name": "Message bus",
+   "aliases": [
+    "messaging bus",
+    "message bus architecture"
+   ],
+   "sub_kind": "Event and messaging",
+   "depth": "mid"
+  },
+  {
+   "name": "Staged event-driven architecture",
+   "aliases": [
+    "SEDA",
+    "staged event driven architecture"
+   ],
+   "sub_kind": "Event and messaging",
+   "depth": "deep"
+  },
+  {
+   "name": "Competing consumers",
+   "aliases": [
+    "competing consumer pattern",
+    "competing consumers pattern"
+   ],
+   "sub_kind": "Event and messaging",
+   "depth": "deep"
+  },
+  {
+   "name": "Event notification",
+   "aliases": [
+    "event-carried state transfer",
+    "event notification pattern"
+   ],
+   "sub_kind": "Event and messaging",
+   "depth": "deep"
+  },
+  {
+   "name": "Request-reply",
+   "aliases": [
+    "request reply",
+    "request-response messaging"
+   ],
+   "sub_kind": "Event and messaging",
+   "depth": "mid"
+  },
+  {
+   "name": "Reactive architecture",
+   "aliases": [
+    "reactive systems",
+    "reactive manifesto architecture"
+   ],
+   "sub_kind": "Event and messaging",
+   "depth": "mid"
+  },
+  {
+   "name": "Choreography",
+   "aliases": [
+    "service choreography",
+    "event choreography"
+   ],
+   "sub_kind": "Event and messaging",
+   "depth": "deep"
+  },
+  {
+   "name": "CQRS",
+   "aliases": [
+    "command query responsibility segregation",
+    "command-query responsibility segregation"
+   ],
+   "sub_kind": "Data flow and storage",
+   "depth": "common"
+  },
+  {
+   "name": "Event sourcing",
+   "aliases": [
+    "event-sourcing",
+    "event sourced"
+   ],
+   "sub_kind": "Data flow and storage",
+   "depth": "common"
+  },
+  {
+   "name": "Lambda architecture",
+   "aliases": [
+    "lambda arch",
+    "lambda data architecture"
+   ],
+   "sub_kind": "Data flow and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "Kappa architecture",
+   "aliases": [
+    "kappa arch",
+    "kappa"
+   ],
+   "sub_kind": "Data flow and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "Blackboard",
+   "aliases": [
+    "blackboard pattern",
+    "blackboard architecture",
+    "blackboard system"
+   ],
+   "sub_kind": "Data flow and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "Data mesh",
+   "aliases": [
+    "datamesh",
+    "data mesh architecture"
+   ],
+   "sub_kind": "Data flow and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "Medallion architecture",
+   "aliases": [
+    "bronze silver gold",
+    "multi-hop architecture"
+   ],
+   "sub_kind": "Data flow and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "Zeta architecture",
+   "aliases": [
+    "zeta arch",
+    "zeta"
+   ],
+   "sub_kind": "Data flow and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "Batch sequential",
+   "aliases": [
+    "batch sequential architecture",
+    "batch-sequential"
+   ],
+   "sub_kind": "Data flow and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "Dataflow architecture",
+   "aliases": [
+    "data flow architecture",
+    "dataflow"
+   ],
+   "sub_kind": "Data flow and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "Database per service",
+   "aliases": [
+    "database-per-service",
+    "database per microservice"
+   ],
+   "sub_kind": "Data flow and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "Data lakehouse",
+   "aliases": [
+    "lakehouse",
+    "lakehouse architecture"
+   ],
+   "sub_kind": "Data flow and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "Repository architecture",
+   "aliases": [
+    "data-centered architecture",
+    "shared data architecture",
+    "data centric architecture"
+   ],
+   "sub_kind": "Data flow and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "Actor model",
+   "aliases": [
+    "actors",
+    "actor-based architecture",
+    "actor system"
+   ],
+   "sub_kind": "Concurrency and actors",
+   "depth": "common"
+  },
+  {
+   "name": "Reactor pattern",
+   "aliases": [
+    "reactor",
+    "event loop",
+    "event loop architecture"
+   ],
+   "sub_kind": "Concurrency and actors",
+   "depth": "mid"
+  },
+  {
+   "name": "Leader-follower",
+   "aliases": [
+    "leader/followers",
+    "leader follower",
+    "leader and followers"
+   ],
+   "sub_kind": "Concurrency and actors",
+   "depth": "mid"
+  },
+  {
+   "name": "Proactor pattern",
+   "aliases": [
+    "proactor",
+    "asynchronous io proactor"
+   ],
+   "sub_kind": "Concurrency and actors",
+   "depth": "deep"
+  },
+  {
+   "name": "Active object",
+   "aliases": [
+    "active object pattern",
+    "concurrent object"
+   ],
+   "sub_kind": "Concurrency and actors",
+   "depth": "deep"
+  },
+  {
+   "name": "Acceptor-Connector",
+   "aliases": [
+    "acceptor connector",
+    "acceptor-connector pattern"
+   ],
+   "sub_kind": "Concurrency and actors",
+   "depth": "deep"
+  },
+  {
+   "name": "Half-Sync/Half-Async",
+   "aliases": [
+    "half-sync half-async",
+    "half sync half async"
+   ],
+   "sub_kind": "Concurrency and actors",
+   "depth": "deep"
+  },
+  {
+   "name": "Communicating sequential processes",
+   "aliases": [
+    "CSP",
+    "communicating sequential processes model"
+   ],
+   "sub_kind": "Concurrency and actors",
+   "depth": "deep"
+  },
+  {
+   "name": "Supervision tree",
+   "aliases": [
+    "erlang supervision tree",
+    "OTP supervisor tree",
+    "erlang process model"
+   ],
+   "sub_kind": "Concurrency and actors",
+   "depth": "deep"
+  },
+  {
+   "name": "Shared-nothing architecture",
+   "aliases": [
+    "shared nothing",
+    "SN architecture",
+    "shared-nothing"
+   ],
+   "sub_kind": "Shared-state and coordination",
+   "depth": "mid"
+  },
+  {
+   "name": "Master-worker",
+   "aliases": [
+    "master/worker",
+    "master slave",
+    "master-slave",
+    "manager-worker"
+   ],
+   "sub_kind": "Shared-state and coordination",
+   "depth": "mid"
+  },
+  {
+   "name": "Tuple space",
+   "aliases": [
+    "tuplespace",
+    "linda",
+    "linda coordination model"
+   ],
+   "sub_kind": "Shared-state and coordination",
+   "depth": "deep"
+  },
+  {
+   "name": "Shared-disk architecture",
+   "aliases": [
+    "shared disk",
+    "shared-disk"
+   ],
+   "sub_kind": "Shared-state and coordination",
+   "depth": "deep"
+  },
+  {
+   "name": "Shared-everything architecture",
+   "aliases": [
+    "shared everything",
+    "shared-everything"
+   ],
+   "sub_kind": "Shared-state and coordination",
+   "depth": "deep"
+  },
+  {
+   "name": "Primary-replica",
+   "aliases": [
+    "primary replica",
+    "leader-follower replication",
+    "primary-backup"
+   ],
+   "sub_kind": "Shared-state and coordination",
+   "depth": "deep"
+  },
+  {
+   "name": "MapReduce",
+   "aliases": [
+    "map reduce",
+    "map-reduce"
+   ],
+   "sub_kind": "Shared-state and coordination",
+   "depth": "deep"
+  }
+ ]
+}

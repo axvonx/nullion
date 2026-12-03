@@ -1,0 +1,19 @@
+--- sonnet call, 45s, exit 0, prompt 9489 chars, stdout 10792 chars
+:"qiskit-community/qiskit-algorithms","path":"qiskit_algorithms/eigensolvers","why":"VQD and related eigensolvers"},
+{"kind":"wiki","ref":"Category:Quantum algorithms","why":"category includes variational algorithms"}
+]},
+{"name":"Walks and minimum finding","answers":[
+{"name":"Quantum walk search","aliases":["quantum walk algorithm","quantum random walk search","quantum walk"],"depth":"npe"},
+{"name":"Continuous-time quantum walk","aliases":["CTQW","Farhi–Gutmann quantum walk"],"depth":"mid"},
+{"name":"Dürr–Høyer algorithm","aliases":["Durr-Hoyer","Dürr–Høyer minimum finding","quantum minimum finding","Durr Hoyer algorithm"],"depth":"mid"},
+{"name":"Szegedy quantum walk","aliases":["Szegedy walk","Szegedy's quantum walk"],"depth":"deep"},
+{"name":"Ambainis element distinctness algorithm","aliases":["Ambainis algorithm","quantum element distinctness","element distinctness quantum walk"],"depth":"deep"},
+{"name":"MNRS quantum walk framework","aliases":["MNRS","Magniez–Nayak–Roland–Santha","MNRS search"],"depth":"deep"},
+{"name":"Glued trees algorithm","aliases":["welded tree algorithm","Childs glued trees quantum walk"],"depth":"deep"}
+],"sources":[
+{"kind":"wiki","ref":"Category:Quantum algorithms","why":"category includes walk and minimum-finding algorithms"},
+{"kind":"url","ref":"https://quantumalgorithmzoo.org/","why":"zoo lists quantum walk algorithms"},
+{"kind":"url","ref":"https://en.wikipedia.org/wiki/Quantum_walk","why":"article listing quantum walk algorithms"}
+]}
+]}
+stderr: usage: 5328 in, 7618 out

@@ -1,0 +1,571 @@
+{
+ "cid": "string-matching-algorithm",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a string matching algorithm",
+ "probe_size": 58,
+ "head_how": "6 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Knuth-Morris-Pratt",
+  "Smith algorithm",
+  "Aho-Corasick",
+  "Set Backward Oracle Matching",
+  "Rabin-Karp",
+  "Simon's algorithm",
+  "Burrows-Wheeler search",
+  "Z-algorithm"
+ ],
+ "head_missing": [
+  "Smith algorithm",
+  "Simon's algorithm"
+ ],
+ "share": 0.75,
+ "all_share": 0.741,
+ "probe": [
+  {
+   "name": "Boyer-Moore",
+   "aliases": [
+    "Boyer Moore",
+    "BM algorithm",
+    "Boyer–Moore string-search"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "common"
+  },
+  {
+   "name": "Knuth-Morris-Pratt",
+   "aliases": [
+    "KMP",
+    "Knuth Morris Pratt",
+    "KMP algorithm"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "common"
+  },
+  {
+   "name": "Boyer-Moore-Horspool",
+   "aliases": [
+    "Horspool",
+    "Horspool algorithm",
+    "BMH",
+    "Boyer Moore Horspool"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "common"
+  },
+  {
+   "name": "Quick Search",
+   "aliases": [
+    "Sunday algorithm",
+    "Sunday's algorithm",
+    "QS algorithm"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "mid"
+  },
+  {
+   "name": "Two-way",
+   "aliases": [
+    "Two-way algorithm",
+    "Crochemore-Perrin",
+    "Two-way string matching",
+    "Crochemore Perrin"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "mid"
+  },
+  {
+   "name": "Galil-Seiferas",
+   "aliases": [
+    "Galil Seiferas",
+    "GS algorithm"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "mid"
+  },
+  {
+   "name": "Apostolico-Giancarlo",
+   "aliases": [
+    "Apostolico Giancarlo",
+    "AG algorithm"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "mid"
+  },
+  {
+   "name": "Turbo Boyer-Moore",
+   "aliases": [
+    "Turbo-BM",
+    "Turbo BM"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "mid"
+  },
+  {
+   "name": "Raita",
+   "aliases": [
+    "Raita algorithm"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "mid"
+  },
+  {
+   "name": "Backward Oracle Matching",
+   "aliases": [
+    "BOM",
+    "BOM algorithm"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "mid"
+  },
+  {
+   "name": "Zhu-Takaoka",
+   "aliases": [
+    "Zhu Takaoka",
+    "Zhu-Takaoka algorithm"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "deep"
+  },
+  {
+   "name": "Berry-Ravindran",
+   "aliases": [
+    "Berry Ravindran",
+    "BR algorithm"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "deep"
+  },
+  {
+   "name": "Not So Naive",
+   "aliases": [
+    "Not So Naive algorithm",
+    "NSN algorithm"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "deep"
+  },
+  {
+   "name": "Smith algorithm",
+   "aliases": [
+    "Smith's algorithm",
+    "Smith string search"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "deep"
+  },
+  {
+   "name": "Tuned Boyer-Moore",
+   "aliases": [
+    "Tuned BM",
+    "Tuned Boyer Moore"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "deep"
+  },
+  {
+   "name": "Maximal Shift",
+   "aliases": [
+    "Maximal Shift algorithm"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "deep"
+  },
+  {
+   "name": "Optimal Mismatch",
+   "aliases": [
+    "Optimal Mismatch algorithm"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "deep"
+  },
+  {
+   "name": "Reverse Factor",
+   "aliases": [
+    "RF algorithm",
+    "Reverse Factor algorithm"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "deep"
+  },
+  {
+   "name": "Backward DAWG Matching",
+   "aliases": [
+    "BDM",
+    "BDM algorithm"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "deep"
+  },
+  {
+   "name": "Skip Search",
+   "aliases": [
+    "Skip Search algorithm",
+    "Charras-Lecroq-Pehoushek"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "deep"
+  },
+  {
+   "name": "Alpha Skip Search",
+   "aliases": [
+    "Alpha Skip Search algorithm"
+   ],
+   "sub_kind": "single-pattern",
+   "depth": "deep"
+  },
+  {
+   "name": "Aho-Corasick",
+   "aliases": [
+    "Aho Corasick",
+    "Aho–Corasick algorithm",
+    "Aho-Corasick automaton"
+   ],
+   "sub_kind": "multi-pattern",
+   "depth": "common"
+  },
+  {
+   "name": "Wu-Manber",
+   "aliases": [
+    "Wu Manber",
+    "Wu-Manber algorithm",
+    "Wu–Manber multi-pattern"
+   ],
+   "sub_kind": "multi-pattern",
+   "depth": "common"
+  },
+  {
+   "name": "Commentz-Walter",
+   "aliases": [
+    "Commentz Walter",
+    "Commentz-Walter algorithm"
+   ],
+   "sub_kind": "multi-pattern",
+   "depth": "mid"
+  },
+  {
+   "name": "Set Horspool",
+   "aliases": [
+    "Set-Horspool"
+   ],
+   "sub_kind": "multi-pattern",
+   "depth": "deep"
+  },
+  {
+   "name": "Set Backward Oracle Matching",
+   "aliases": [
+    "SBOM",
+    "Set BOM"
+   ],
+   "sub_kind": "multi-pattern",
+   "depth": "deep"
+  },
+  {
+   "name": "Teddy",
+   "aliases": [
+    "Teddy algorithm",
+    "Teddy matcher"
+   ],
+   "sub_kind": "multi-pattern",
+   "depth": "deep"
+  },
+  {
+   "name": "Rabin-Karp",
+   "aliases": [
+    "Karp-Rabin",
+    "Rabin Karp",
+    "Karp Rabin",
+    "Rabin-Karp algorithm",
+    "Karp-Rabin fingerprint"
+   ],
+   "sub_kind": "hashing",
+   "depth": "common"
+  },
+  {
+   "name": "Karp-Miller-Rosenberg",
+   "aliases": [
+    "KMR",
+    "Karp Miller Rosenberg",
+    "KMR algorithm"
+   ],
+   "sub_kind": "hashing",
+   "depth": "deep"
+  },
+  {
+   "name": "HASHq",
+   "aliases": [
+    "Hash q-grams",
+    "HASHq algorithm"
+   ],
+   "sub_kind": "hashing",
+   "depth": "deep"
+  },
+  {
+   "name": "Bitap",
+   "aliases": [
+    "Baeza-Yates-Gonnet",
+    "Baeza-Yates Gonnet",
+    "bitap algorithm",
+    "Baeza-Yates–Gonnet"
+   ],
+   "sub_kind": "bit-parallel",
+   "depth": "common"
+  },
+  {
+   "name": "Shift-And",
+   "aliases": [
+    "Shift And",
+    "Shift-And algorithm"
+   ],
+   "sub_kind": "bit-parallel",
+   "depth": "common"
+  },
+  {
+   "name": "Shift-Or",
+   "aliases": [
+    "Shift Or",
+    "Shift-Or algorithm"
+   ],
+   "sub_kind": "bit-parallel",
+   "depth": "mid"
+  },
+  {
+   "name": "Myers' bit-vector algorithm",
+   "aliases": [
+    "Myers bit-vector",
+    "Myers bitvector",
+    "Myers 1999",
+    "Myers bit-parallel"
+   ],
+   "sub_kind": "bit-parallel",
+   "depth": "mid"
+  },
+  {
+   "name": "BNDM",
+   "aliases": [
+    "Backward Nondeterministic DAWG Matching",
+    "Backward Nondeterministic Dawg Matching algorithm"
+   ],
+   "sub_kind": "bit-parallel",
+   "depth": "mid"
+  },
+  {
+   "name": "SBNDM",
+   "aliases": [
+    "Simplified BNDM",
+    "Simplified Backward Nondeterministic DAWG Matching"
+   ],
+   "sub_kind": "bit-parallel",
+   "depth": "deep"
+  },
+  {
+   "name": "BNDMq",
+   "aliases": [
+    "BNDM with q-grams",
+    "BNDM q"
+   ],
+   "sub_kind": "bit-parallel",
+   "depth": "deep"
+  },
+  {
+   "name": "Landau-Vishkin",
+   "aliases": [
+    "Landau Vishkin",
+    "Landau-Vishkin k-differences",
+    "Landau–Vishkin algorithm"
+   ],
+   "sub_kind": "approximate",
+   "depth": "mid"
+  },
+  {
+   "name": "Wu-Manber k-errors",
+   "aliases": [
+    "agrep algorithm",
+    "Wu-Manber approximate",
+    "Wu Manber k errors"
+   ],
+   "sub_kind": "approximate",
+   "depth": "mid"
+  },
+  {
+   "name": "Sellers algorithm",
+   "aliases": [
+    "Sellers",
+    "Sellers' algorithm",
+    "Sellers approximate matching"
+   ],
+   "sub_kind": "approximate",
+   "depth": "mid"
+  },
+  {
+   "name": "Baeza-Yates-Perleberg",
+   "aliases": [
+    "Baeza-Yates Perleberg",
+    "BYP algorithm"
+   ],
+   "sub_kind": "approximate",
+   "depth": "mid"
+  },
+  {
+   "name": "Ukkonen's cutoff",
+   "aliases": [
+    "Ukkonen cutoff",
+    "Ukkonen cut-off algorithm",
+    "Ukkonen cutoff heuristic"
+   ],
+   "sub_kind": "approximate",
+   "depth": "deep"
+  },
+  {
+   "name": "Galil-Park",
+   "aliases": [
+    "Galil Park",
+    "Galil–Park algorithm"
+   ],
+   "sub_kind": "approximate",
+   "depth": "deep"
+  },
+  {
+   "name": "Chang-Lawler",
+   "aliases": [
+    "Chang Lawler",
+    "Chang–Lawler algorithm"
+   ],
+   "sub_kind": "approximate",
+   "depth": "deep"
+  },
+  {
+   "name": "Ukkonen's algorithm",
+   "aliases": [
+    "Ukkonen",
+    "Ukkonen suffix tree",
+    "Ukkonen's suffix tree algorithm"
+   ],
+   "sub_kind": "index-based",
+   "depth": "common"
+  },
+  {
+   "name": "FM-index",
+   "aliases": [
+    "FM index",
+    "Ferragina-Manzini",
+    "Ferragina Manzini index"
+   ],
+   "sub_kind": "index-based",
+   "depth": "common"
+  },
+  {
+   "name": "Burrows-Wheeler search",
+   "aliases": [
+    "BWT search",
+    "Burrows Wheeler backward search",
+    "backward search",
+    "Burrows-Wheeler"
+   ],
+   "sub_kind": "index-based",
+   "depth": "common"
+  },
+  {
+   "name": "Manber-Myers",
+   "aliases": [
+    "Manber Myers",
+    "Manber-Myers suffix array",
+    "Manber–Myers algorithm"
+   ],
+   "sub_kind": "index-based",
+   "depth": "mid"
+  },
+  {
+   "name": "McCreight's algorithm",
+   "aliases": [
+    "McCreight",
+    "McCreight suffix tree",
+    "McCreight's suffix tree algorithm"
+   ],
+   "sub_kind": "index-based",
+   "depth": "mid"
+  },
+  {
+   "name": "Weiner's algorithm",
+   "aliases": [
+    "Weiner",
+    "Weiner suffix tree",
+    "Weiner's suffix tree algorithm"
+   ],
+   "sub_kind": "index-based",
+   "depth": "mid"
+  },
+  {
+   "name": "Compressed suffix array",
+   "aliases": [
+    "Grossi-Vitter",
+    "Sadakane compressed suffix array",
+    "CSA index"
+   ],
+   "sub_kind": "index-based",
+   "depth": "deep"
+  },
+  {
+   "name": "r-index",
+   "aliases": [
+    "Gagie-Navarro-Prezza",
+    "run-length BWT index"
+   ],
+   "sub_kind": "index-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Z-algorithm",
+   "aliases": [
+    "Z algorithm",
+    "Z-function",
+    "Gusfield Z algorithm",
+    "Z array"
+   ],
+   "sub_kind": "prefix-function",
+   "depth": "common"
+  },
+  {
+   "name": "Morris-Pratt",
+   "aliases": [
+    "Morris Pratt",
+    "MP algorithm"
+   ],
+   "sub_kind": "prefix-function",
+   "depth": "mid"
+  },
+  {
+   "name": "Colussi",
+   "aliases": [
+    "Colussi algorithm"
+   ],
+   "sub_kind": "prefix-function",
+   "depth": "mid"
+  },
+  {
+   "name": "Apostolico-Crochemore",
+   "aliases": [
+    "Apostolico Crochemore",
+    "AXAMAC"
+   ],
+   "sub_kind": "prefix-function",
+   "depth": "deep"
+  },
+  {
+   "name": "Reverse Colussi",
+   "aliases": [
+    "Reverse Colussi algorithm"
+   ],
+   "sub_kind": "prefix-function",
+   "depth": "deep"
+  },
+  {
+   "name": "Simon's algorithm",
+   "aliases": [
+    "Simon algorithm",
+    "Simon string matching"
+   ],
+   "sub_kind": "prefix-function",
+   "depth": "deep"
+  }
+ ]
+}

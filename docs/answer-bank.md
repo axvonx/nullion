@@ -67,6 +67,18 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   `design/recall/calibration/`). An uncalibrated writer, or one calibrated on fewer than 10 categories, stops the gate.
   Why: round 3's Sonnet-written probes were bigger and labelled deeper answers common, so the fixed 85% bar (set on
   Haiku probes) failed banks that were fine, while Sonnet also found real, well-known gaps Haiku never asked about.
+  An answer's views count only from an article about computing (one of its categories reaches `discover.py`'s
+  computing roots), with the prompt's subject tried first as a disambiguator: "Tiger" was the animal's 114k views.
+  `calibrate-recall.py --rescore` measures the cached probes again after a rule change, with no model calls.
+- **Gap sweep (2026-12-02, `scripts/bank/gap-sweep.py --model <role>`):** the calibration's well-known answers an
+  approved bank lacks are judged by `misses.triage` and the real ones appended to that bank's Inbox (never played until
+  promoted); report in `design/recall/gaps-<writer>.md`. The first Sonnet sweep found 15% of the head missing across
+  193 banks (WebSocket, Unix philosophy, Lisa Su, Post Office Horizon scandal).
+- **List pages and venues as sources (2026-12-02):** a plan's `"wikilist"` names Wikipedia list or catalog pages
+  (`harvest.py` `wikilist_lines`: every bullet, table row's first cell and heading; fetched once into
+  `~/nullion-corpora/wikipedia/lists/`), for members with no article or category of their own: GPU and SoC models, ANT
+  catalog codenames. `scripts/derive-dblp-venues.py` writes `refs/dblp-venues.tsv` (academic venues with 150+ papers
+  over 5+ years) for an `"extract"` source.
 - **Mine before brainstorming (2026-12-02, `scripts/bank/discover.py`):** candidate categories come from structured
   data, not from free association: Wikipedia categories under each ACM CCS concept, scored on size, head, named
   share and novelty against the live bank, with a per-area shortlist so breadth is built in. Agents judge and write

@@ -1,0 +1,809 @@
+{
+ "cid": "orm",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an ORM",
+ "probe_size": 89,
+ "head_how": "4 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Django ORM",
+  "Eloquent",
+  "Bun",
+  "LINQ to SQL",
+  "Ormlite",
+  "Entity Framework",
+  "ActiveRecord",
+  "Hibernate"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.618,
+ "probe": [
+  {
+   "name": "Hibernate",
+   "aliases": [
+    "Hibernate ORM",
+    "JBoss Hibernate"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "common"
+  },
+  {
+   "name": "SQLAlchemy",
+   "aliases": [
+    "SQL Alchemy",
+    "sqla"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "common"
+  },
+  {
+   "name": "ActiveRecord",
+   "aliases": [
+    "Active Record",
+    "Rails ActiveRecord",
+    "Ruby on Rails ActiveRecord"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "common"
+  },
+  {
+   "name": "Entity Framework",
+   "aliases": [
+    "EF Core",
+    "Entity Framework Core",
+    "EF6",
+    "EntityFramework"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "common"
+  },
+  {
+   "name": "Django ORM",
+   "aliases": [
+    "Django models",
+    "Django"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "common"
+  },
+  {
+   "name": "Sequelize",
+   "aliases": [
+    "Sequelize.js",
+    "SequelizeJS"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "common"
+  },
+  {
+   "name": "Doctrine",
+   "aliases": [
+    "Doctrine ORM",
+    "Doctrine PHP"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "common"
+  },
+  {
+   "name": "Eloquent",
+   "aliases": [
+    "Laravel Eloquent",
+    "Eloquent ORM"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "common"
+  },
+  {
+   "name": "Propel",
+   "aliases": [
+    "Propel ORM",
+    "PropelORM"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "Pony ORM",
+   "aliases": [
+    "PonyORM",
+    "Pony"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "Tortoise ORM",
+   "aliases": [
+    "Tortoise-ORM",
+    "TortoiseORM"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "SQLModel",
+   "aliases": [
+    "SQL Model"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "DataMapper",
+   "aliases": [
+    "Data Mapper",
+    "Ruby DataMapper"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "Sequel",
+   "aliases": [
+    "Ruby Sequel",
+    "Sequel ORM"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "RedBeanPHP",
+   "aliases": [
+    "RedBean",
+    "Redbean PHP"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "SQLObject",
+   "aliases": [
+    "SQL Object"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Storm",
+   "aliases": [
+    "Storm ORM",
+    "Canonical Storm"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "ROM-rb",
+   "aliases": [
+    "ROM.rb",
+    "Ruby Object Mapper"
+   ],
+   "sub_kind": "full ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Dapper",
+   "aliases": [
+    "Dapper.NET",
+    "Dapper ORM"
+   ],
+   "sub_kind": "micro-ORMs",
+   "depth": "common"
+  },
+  {
+   "name": "Peewee",
+   "aliases": [
+    "peewee ORM"
+   ],
+   "sub_kind": "micro-ORMs",
+   "depth": "common"
+  },
+  {
+   "name": "Ormlite",
+   "aliases": [
+    "ORMLite",
+    "ServiceStack OrmLite",
+    "ServiceStack.OrmLite"
+   ],
+   "sub_kind": "micro-ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "Ebean",
+   "aliases": [
+    "Ebean ORM",
+    "Avaje Ebean"
+   ],
+   "sub_kind": "micro-ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "PetaPoco",
+   "aliases": [
+    "Peta Poco"
+   ],
+   "sub_kind": "micro-ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "NPoco",
+   "aliases": [
+    "N Poco"
+   ],
+   "sub_kind": "micro-ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Massive",
+   "aliases": [
+    "Massive ORM",
+    "Massive.Data"
+   ],
+   "sub_kind": "micro-ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Sql2o",
+   "aliases": [
+    "sql2o"
+   ],
+   "sub_kind": "micro-ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Ormar",
+   "aliases": [
+    "ormar ORM"
+   ],
+   "sub_kind": "micro-ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "RepoDb",
+   "aliases": [
+    "RepoDB",
+    "Repo DB"
+   ],
+   "sub_kind": "micro-ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "GORM",
+   "aliases": [
+    "Go ORM",
+    "gorm.io"
+   ],
+   "sub_kind": "Go and Rust ORMs",
+   "depth": "common"
+  },
+  {
+   "name": "Diesel",
+   "aliases": [
+    "Diesel ORM",
+    "diesel-rs",
+    "Diesel Rust"
+   ],
+   "sub_kind": "Go and Rust ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "SeaORM",
+   "aliases": [
+    "Sea ORM",
+    "Sea-ORM"
+   ],
+   "sub_kind": "Go and Rust ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "XORM",
+   "aliases": [
+    "xorm.io",
+    "Xorm Go"
+   ],
+   "sub_kind": "Go and Rust ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "Bun",
+   "aliases": [
+    "uptrace bun",
+    "Bun ORM",
+    "bun Go"
+   ],
+   "sub_kind": "Go and Rust ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "Ent",
+   "aliases": [
+    "entgo",
+    "Ent Go",
+    "ent framework"
+   ],
+   "sub_kind": "Go and Rust ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "SQLBoiler",
+   "aliases": [
+    "SQL Boiler"
+   ],
+   "sub_kind": "Go and Rust ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "Beego ORM",
+   "aliases": [
+    "Beego",
+    "beego orm"
+   ],
+   "sub_kind": "Go and Rust ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Gorp",
+   "aliases": [
+    "go-gorp"
+   ],
+   "sub_kind": "Go and Rust ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Rbatis",
+   "aliases": [
+    "RBatis"
+   ],
+   "sub_kind": "Go and Rust ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Pop",
+   "aliases": [
+    "gobuffalo pop",
+    "Buffalo Pop"
+   ],
+   "sub_kind": "Go and Rust ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Reform",
+   "aliases": [
+    "go-reform"
+   ],
+   "sub_kind": "Go and Rust ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "NHibernate",
+   "aliases": [
+    "N Hibernate",
+    "NHibernate ORM"
+   ],
+   "sub_kind": "JVM and .NET ORMs",
+   "depth": "common"
+  },
+  {
+   "name": "EclipseLink",
+   "aliases": [
+    "Eclipse Link"
+   ],
+   "sub_kind": "JVM and .NET ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "OpenJPA",
+   "aliases": [
+    "Apache OpenJPA",
+    "Open JPA"
+   ],
+   "sub_kind": "JVM and .NET ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "TopLink",
+   "aliases": [
+    "Oracle TopLink",
+    "Top Link"
+   ],
+   "sub_kind": "JVM and .NET ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "LINQ to SQL",
+   "aliases": [
+    "Linq2SQL",
+    "LINQ2SQL",
+    "LinqToSql"
+   ],
+   "sub_kind": "JVM and .NET ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "Exposed",
+   "aliases": [
+    "Kotlin Exposed",
+    "JetBrains Exposed"
+   ],
+   "sub_kind": "JVM and .NET ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "DataNucleus",
+   "aliases": [
+    "Data Nucleus",
+    "DataNucleus Access Platform"
+   ],
+   "sub_kind": "JVM and .NET ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Cayenne",
+   "aliases": [
+    "Apache Cayenne"
+   ],
+   "sub_kind": "JVM and .NET ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "LLBLGen Pro",
+   "aliases": [
+    "LLBLGen",
+    "LLBL Gen Pro",
+    "LLBLGenPro"
+   ],
+   "sub_kind": "JVM and .NET ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Squeryl",
+   "aliases": [
+    "Squeryl Scala"
+   ],
+   "sub_kind": "JVM and .NET ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Requery",
+   "aliases": [
+    "requery ORM"
+   ],
+   "sub_kind": "JVM and .NET ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Ktorm",
+   "aliases": [
+    "Ktorm Kotlin"
+   ],
+   "sub_kind": "JVM and .NET ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Speedment",
+   "aliases": [
+    "Speedment ORM"
+   ],
+   "sub_kind": "JVM and .NET ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "linq2db",
+   "aliases": [
+    "LINQ to DB",
+    "Linq2Db"
+   ],
+   "sub_kind": "JVM and .NET ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Prisma",
+   "aliases": [
+    "Prisma ORM",
+    "Prisma Client"
+   ],
+   "sub_kind": "TypeScript and JavaScript ORMs",
+   "depth": "common"
+  },
+  {
+   "name": "TypeORM",
+   "aliases": [
+    "Type ORM"
+   ],
+   "sub_kind": "TypeScript and JavaScript ORMs",
+   "depth": "common"
+  },
+  {
+   "name": "Drizzle",
+   "aliases": [
+    "Drizzle ORM",
+    "drizzle-orm"
+   ],
+   "sub_kind": "TypeScript and JavaScript ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "MikroORM",
+   "aliases": [
+    "Mikro ORM",
+    "Mikro-ORM"
+   ],
+   "sub_kind": "TypeScript and JavaScript ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "Objection.js",
+   "aliases": [
+    "Objection",
+    "ObjectionJS"
+   ],
+   "sub_kind": "TypeScript and JavaScript ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "Waterline",
+   "aliases": [
+    "Sails Waterline",
+    "Waterline ORM"
+   ],
+   "sub_kind": "TypeScript and JavaScript ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "Bookshelf.js",
+   "aliases": [
+    "Bookshelf",
+    "BookshelfJS"
+   ],
+   "sub_kind": "TypeScript and JavaScript ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Lucid",
+   "aliases": [
+    "AdonisJS Lucid",
+    "Adonis Lucid"
+   ],
+   "sub_kind": "TypeScript and JavaScript ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "JugglingDB",
+   "aliases": [
+    "Juggling DB"
+   ],
+   "sub_kind": "TypeScript and JavaScript ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Mongoose",
+   "aliases": [
+    "Mongoose.js",
+    "MongooseJS"
+   ],
+   "sub_kind": "ODMs for document stores",
+   "depth": "common"
+  },
+  {
+   "name": "Mongoid",
+   "aliases": [
+    "Mongoid ODM"
+   ],
+   "sub_kind": "ODMs for document stores",
+   "depth": "mid"
+  },
+  {
+   "name": "MongoEngine",
+   "aliases": [
+    "Mongo Engine"
+   ],
+   "sub_kind": "ODMs for document stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Objectify",
+   "aliases": [
+    "Objectify Datastore",
+    "Objectify GAE"
+   ],
+   "sub_kind": "ODMs for document stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Morphia",
+   "aliases": [
+    "Morphia ODM"
+   ],
+   "sub_kind": "ODMs for document stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Beanie",
+   "aliases": [
+    "Beanie ODM"
+   ],
+   "sub_kind": "ODMs for document stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Typegoose",
+   "aliases": [
+    "Type goose"
+   ],
+   "sub_kind": "ODMs for document stores",
+   "depth": "deep"
+  },
+  {
+   "name": "MongoMapper",
+   "aliases": [
+    "Mongo Mapper"
+   ],
+   "sub_kind": "ODMs for document stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Ecto",
+   "aliases": [
+    "Elixir Ecto",
+    "Ecto SQL"
+   ],
+   "sub_kind": "functional-language ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "Persistent",
+   "aliases": [
+    "Persistent Haskell",
+    "Haskell Persistent",
+    "persistent library"
+   ],
+   "sub_kind": "functional-language ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Squeal",
+   "aliases": [
+    "Squeal Haskell",
+    "squeal-postgresql"
+   ],
+   "sub_kind": "functional-language ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Beam",
+   "aliases": [
+    "Haskell Beam",
+    "Beam Haskell",
+    "beam-core"
+   ],
+   "sub_kind": "functional-language ORMs",
+   "depth": "deep"
+  },
+  {
+   "name": "Slick",
+   "aliases": [
+    "Scala Slick",
+    "Typesafe Slick",
+    "Lightbend Slick"
+   ],
+   "sub_kind": "functional-language ORMs",
+   "depth": "mid"
+  },
+  {
+   "name": "Core Data",
+   "aliases": [
+    "CoreData",
+    "Apple Core Data"
+   ],
+   "sub_kind": "mobile and embedded object stores",
+   "depth": "common"
+  },
+  {
+   "name": "Room",
+   "aliases": [
+    "Android Room",
+    "Jetpack Room",
+    "Room Persistence Library"
+   ],
+   "sub_kind": "mobile and embedded object stores",
+   "depth": "common"
+  },
+  {
+   "name": "Realm",
+   "aliases": [
+    "Realm Database",
+    "Realm DB",
+    "MongoDB Realm"
+   ],
+   "sub_kind": "mobile and embedded object stores",
+   "depth": "mid"
+  },
+  {
+   "name": "SwiftData",
+   "aliases": [
+    "Swift Data",
+    "Apple SwiftData"
+   ],
+   "sub_kind": "mobile and embedded object stores",
+   "depth": "mid"
+  },
+  {
+   "name": "ObjectBox",
+   "aliases": [
+    "Object Box"
+   ],
+   "sub_kind": "mobile and embedded object stores",
+   "depth": "mid"
+  },
+  {
+   "name": "greenDAO",
+   "aliases": [
+    "green DAO",
+    "GreenDAO"
+   ],
+   "sub_kind": "mobile and embedded object stores",
+   "depth": "deep"
+  },
+  {
+   "name": "DBFlow",
+   "aliases": [
+    "DB Flow",
+    "DBFlow Android"
+   ],
+   "sub_kind": "mobile and embedded object stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Drift",
+   "aliases": [
+    "Drift Flutter",
+    "Moor"
+   ],
+   "sub_kind": "mobile and embedded object stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Isar",
+   "aliases": [
+    "Isar Flutter",
+    "Isar database"
+   ],
+   "sub_kind": "mobile and embedded object stores",
+   "depth": "deep"
+  },
+  {
+   "name": "WatermelonDB",
+   "aliases": [
+    "Watermelon DB"
+   ],
+   "sub_kind": "mobile and embedded object stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Sugar ORM",
+   "aliases": [
+    "SugarORM",
+    "Sugar Android"
+   ],
+   "sub_kind": "mobile and embedded object stores",
+   "depth": "deep"
+  },
+  {
+   "name": "ActiveAndroid",
+   "aliases": [
+    "Active Android"
+   ],
+   "sub_kind": "mobile and embedded object stores",
+   "depth": "deep"
+  },
+  {
+   "name": "GRDB.swift",
+   "aliases": [
+    "GRDB",
+    "GRDB Swift"
+   ],
+   "sub_kind": "mobile and embedded object stores",
+   "depth": "deep"
+  }
+ ]
+}

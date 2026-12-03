@@ -1,0 +1,687 @@
+{
+ "cid": "debugger",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a debugger",
+ "probe_size": 78,
+ "head_how": "2 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "gdb",
+  "Omniscient Debugger",
+  "WinDbg",
+  "OllyDbg",
+  "x64dbg",
+  "SoftICE",
+  "DEBUG",
+  "gdbserver"
+ ],
+ "head_missing": [
+  "Omniscient Debugger"
+ ],
+ "share": 0.875,
+ "all_share": 0.705,
+ "probe": [
+  {
+   "name": "gdb",
+   "aliases": [
+    "GNU Debugger",
+    "gnu gdb"
+   ],
+   "sub_kind": "source-level debuggers",
+   "depth": "common"
+  },
+  {
+   "name": "lldb",
+   "aliases": [
+    "LLVM debugger"
+   ],
+   "sub_kind": "source-level debuggers",
+   "depth": "common"
+  },
+  {
+   "name": "pdb",
+   "aliases": [
+    "Python Debugger"
+   ],
+   "sub_kind": "source-level debuggers",
+   "depth": "common"
+  },
+  {
+   "name": "jdb",
+   "aliases": [
+    "Java Debugger"
+   ],
+   "sub_kind": "source-level debuggers",
+   "depth": "common"
+  },
+  {
+   "name": "Delve",
+   "aliases": [
+    "dlv"
+   ],
+   "sub_kind": "source-level debuggers",
+   "depth": "common"
+  },
+  {
+   "name": "dbx",
+   "aliases": [
+    "Unix dbx"
+   ],
+   "sub_kind": "source-level debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "ipdb",
+   "aliases": [
+    "IPython debugger"
+   ],
+   "sub_kind": "source-level debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "pudb",
+   "aliases": [
+    "PuDB"
+   ],
+   "sub_kind": "source-level debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "cgdb",
+   "aliases": [
+    "curses gdb"
+   ],
+   "sub_kind": "source-level debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "byebug",
+   "aliases": [
+    "Ruby byebug"
+   ],
+   "sub_kind": "source-level debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "gdbserver",
+   "aliases": [
+    "GDB server"
+   ],
+   "sub_kind": "source-level debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "PGDBG",
+   "aliases": [
+    "PGI debugger"
+   ],
+   "sub_kind": "source-level debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "WinDbg",
+   "aliases": [
+    "Windows Debugger",
+    "WinDbg Preview",
+    "windbgx"
+   ],
+   "sub_kind": "Windows and binary debuggers",
+   "depth": "common"
+  },
+  {
+   "name": "x64dbg",
+   "aliases": [
+    "x64 dbg"
+   ],
+   "sub_kind": "Windows and binary debuggers",
+   "depth": "common"
+  },
+  {
+   "name": "OllyDbg",
+   "aliases": [
+    "Olly",
+    "Ollydebug"
+   ],
+   "sub_kind": "Windows and binary debuggers",
+   "depth": "common"
+  },
+  {
+   "name": "SoftICE",
+   "aliases": [
+    "Soft-ICE",
+    "Soft ICE"
+   ],
+   "sub_kind": "Windows and binary debuggers",
+   "depth": "common"
+  },
+  {
+   "name": "Turbo Debugger",
+   "aliases": [
+    "TD",
+    "Borland Turbo Debugger",
+    "tdebug"
+   ],
+   "sub_kind": "Windows and binary debuggers",
+   "depth": "common"
+  },
+  {
+   "name": "Immunity Debugger",
+   "aliases": [
+    "ImmDbg",
+    "Immunity"
+   ],
+   "sub_kind": "Windows and binary debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "CodeView",
+   "aliases": [
+    "Microsoft CodeView",
+    "code view"
+   ],
+   "sub_kind": "Windows and binary debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "DEBUG",
+   "aliases": [
+    "debug.exe",
+    "MS-DOS Debug",
+    "DOS Debug"
+   ],
+   "sub_kind": "Windows and binary debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "x32dbg",
+   "aliases": [
+    "x32 dbg"
+   ],
+   "sub_kind": "Windows and binary debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "CDB",
+   "aliases": [
+    "Console Debugger",
+    "cdb.exe"
+   ],
+   "sub_kind": "Windows and binary debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "NTSD",
+   "aliases": [
+    "NT Symbolic Debugger"
+   ],
+   "sub_kind": "Windows and binary debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "SymDeb",
+   "aliases": [
+    "Symbolic Debugger",
+    "symdeb.exe"
+   ],
+   "sub_kind": "Windows and binary debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "Syser",
+   "aliases": [
+    "Syser Debugger"
+   ],
+   "sub_kind": "Windows and binary debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "DDD",
+   "aliases": [
+    "Data Display Debugger",
+    "ddd debugger"
+   ],
+   "sub_kind": "graphical front ends with their own name",
+   "depth": "common"
+  },
+  {
+   "name": "Nemiver",
+   "aliases": [
+    "nemiver gnome"
+   ],
+   "sub_kind": "graphical front ends with their own name",
+   "depth": "mid"
+  },
+  {
+   "name": "KDbg",
+   "aliases": [
+    "K Debugger"
+   ],
+   "sub_kind": "graphical front ends with their own name",
+   "depth": "mid"
+  },
+  {
+   "name": "pwndbg",
+   "aliases": [
+    "pwn dbg"
+   ],
+   "sub_kind": "graphical front ends with their own name",
+   "depth": "mid"
+  },
+  {
+   "name": "Insight",
+   "aliases": [
+    "Insight debugger",
+    "GDB Insight"
+   ],
+   "sub_kind": "graphical front ends with their own name",
+   "depth": "deep"
+  },
+  {
+   "name": "GEF",
+   "aliases": [
+    "GDB Enhanced Features"
+   ],
+   "sub_kind": "graphical front ends with their own name",
+   "depth": "deep"
+  },
+  {
+   "name": "PEDA",
+   "aliases": [
+    "Python Exploit Development Assistance"
+   ],
+   "sub_kind": "graphical front ends with their own name",
+   "depth": "deep"
+  },
+  {
+   "name": "gdbgui",
+   "aliases": [
+    "gdb gui"
+   ],
+   "sub_kind": "graphical front ends with their own name",
+   "depth": "deep"
+  },
+  {
+   "name": "Seer",
+   "aliases": [
+    "Seer gdb"
+   ],
+   "sub_kind": "graphical front ends with their own name",
+   "depth": "deep"
+  },
+  {
+   "name": "xxgdb",
+   "aliases": [
+    "X gdb"
+   ],
+   "sub_kind": "graphical front ends with their own name",
+   "depth": "deep"
+  },
+  {
+   "name": "Gede",
+   "aliases": [
+    "gede debugger"
+   ],
+   "sub_kind": "graphical front ends with their own name",
+   "depth": "deep"
+  },
+  {
+   "name": "kdb",
+   "aliases": [
+    "Kernel Debugger",
+    "linux kdb"
+   ],
+   "sub_kind": "kernel and firmware debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "kgdb",
+   "aliases": [
+    "Kernel GDB"
+   ],
+   "sub_kind": "kernel and firmware debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "MacsBug",
+   "aliases": [
+    "Macs Bug",
+    "Macintosh debugger"
+   ],
+   "sub_kind": "kernel and firmware debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "OpenOCD",
+   "aliases": [
+    "Open On-Chip Debugger"
+   ],
+   "sub_kind": "kernel and firmware debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "xmon",
+   "aliases": [
+    "PowerPC xmon"
+   ],
+   "sub_kind": "kernel and firmware debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "ddb",
+   "aliases": [
+    "BSD kernel debugger"
+   ],
+   "sub_kind": "kernel and firmware debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "kmdb",
+   "aliases": [
+    "Kernel Modular Debugger"
+   ],
+   "sub_kind": "kernel and firmware debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "Lauterbach TRACE32",
+   "aliases": [
+    "TRACE32",
+    "Trace 32",
+    "Lauterbach"
+   ],
+   "sub_kind": "kernel and firmware debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "Black Magic Probe",
+   "aliases": [
+    "Black Magic Debug",
+    "BMP"
+   ],
+   "sub_kind": "kernel and firmware debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "Segger Ozone",
+   "aliases": [
+    "Ozone"
+   ],
+   "sub_kind": "kernel and firmware debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "KD",
+   "aliases": [
+    "Windows Kernel Debugger",
+    "kd.exe"
+   ],
+   "sub_kind": "kernel and firmware debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "Firebug",
+   "aliases": [
+    "Fire bug"
+   ],
+   "sub_kind": "web and scripting debuggers",
+   "depth": "common"
+  },
+  {
+   "name": "Xdebug",
+   "aliases": [
+    "x-debug",
+    "php xdebug"
+   ],
+   "sub_kind": "web and scripting debuggers",
+   "depth": "common"
+  },
+  {
+   "name": "Venkman",
+   "aliases": [
+    "Mozilla Venkman"
+   ],
+   "sub_kind": "web and scripting debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "debugpy",
+   "aliases": [
+    "Python debug adapter"
+   ],
+   "sub_kind": "web and scripting debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "Zend Debugger",
+   "aliases": [
+    "Zend debug"
+   ],
+   "sub_kind": "web and scripting debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "Node Inspector",
+   "aliases": [
+    "node-inspector"
+   ],
+   "sub_kind": "web and scripting debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "ndb",
+   "aliases": [
+    "Node debugger ndb"
+   ],
+   "sub_kind": "web and scripting debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "rdebug",
+   "aliases": [
+    "ruby-debug",
+    "Ruby debug"
+   ],
+   "sub_kind": "web and scripting debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "rr",
+   "aliases": [
+    "Mozilla rr",
+    "record and replay"
+   ],
+   "sub_kind": "record-and-replay and reverse debuggers",
+   "depth": "common"
+  },
+  {
+   "name": "Pernosco",
+   "aliases": [
+    "Pernosco debugger"
+   ],
+   "sub_kind": "record-and-replay and reverse debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "UndoDB",
+   "aliases": [
+    "Undo DB",
+    "Undo LiveRecorder",
+    "LiveRecorder"
+   ],
+   "sub_kind": "record-and-replay and reverse debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "Time Travel Debugging",
+   "aliases": [
+    "TTD",
+    "WinDbg TTD"
+   ],
+   "sub_kind": "record-and-replay and reverse debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "Replay",
+   "aliases": [
+    "Replay.io",
+    "replayio"
+   ],
+   "sub_kind": "record-and-replay and reverse debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "Chronon",
+   "aliases": [
+    "Chronon debugger"
+   ],
+   "sub_kind": "record-and-replay and reverse debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "Omniscient Debugger",
+   "aliases": [
+    "ODB"
+   ],
+   "sub_kind": "record-and-replay and reverse debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "QIRA",
+   "aliases": [
+    "Quick Interactive Runtime Analyser"
+   ],
+   "sub_kind": "record-and-replay and reverse debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "TotalView",
+   "aliases": [
+    "Total View",
+    "Rogue Wave TotalView"
+   ],
+   "sub_kind": "parallel and commercial debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "Allinea DDT",
+   "aliases": [
+    "Arm DDT",
+    "Linaro DDT",
+    "Forge DDT"
+   ],
+   "sub_kind": "parallel and commercial debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "CUDA-GDB",
+   "aliases": [
+    "cuda gdb",
+    "cudagdb"
+   ],
+   "sub_kind": "parallel and commercial debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "ROCgdb",
+   "aliases": [
+    "ROC gdb",
+    "rocm gdb"
+   ],
+   "sub_kind": "parallel and commercial debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "Intel Distribution for GDB",
+   "aliases": [
+    "Intel GDB",
+    "gdb-oneapi"
+   ],
+   "sub_kind": "parallel and commercial debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "STAT",
+   "aliases": [
+    "Stack Trace Analysis Tool"
+   ],
+   "sub_kind": "parallel and commercial debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "mdb",
+   "aliases": [
+    "Modular Debugger",
+    "Solaris mdb"
+   ],
+   "sub_kind": "historical and classic debuggers",
+   "depth": "mid"
+  },
+  {
+   "name": "Sourcer",
+   "aliases": [
+    "V Communications Sourcer"
+   ],
+   "sub_kind": "historical and classic debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "adb",
+   "aliases": [
+    "Absolute Debugger",
+    "Unix adb",
+    "MPW adb"
+   ],
+   "sub_kind": "historical and classic debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "DDT",
+   "aliases": [
+    "Dynamic Debugging Technique",
+    "PDP-10 DDT"
+   ],
+   "sub_kind": "historical and classic debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "SID",
+   "aliases": [
+    "Symbolic Instruction Debugger"
+   ],
+   "sub_kind": "historical and classic debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "Ladebug",
+   "aliases": [
+    "Compaq Ladebug",
+    "DEC Ladebug"
+   ],
+   "sub_kind": "historical and classic debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "sdb",
+   "aliases": [
+    "Symbolic Debugger Unix"
+   ],
+   "sub_kind": "historical and classic debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "TMON",
+   "aliases": [
+    "Macintosh TMON"
+   ],
+   "sub_kind": "historical and classic debuggers",
+   "depth": "deep"
+  },
+  {
+   "name": "Periscope",
+   "aliases": [
+    "Periscope debugger"
+   ],
+   "sub_kind": "historical and classic debuggers",
+   "depth": "deep"
+  }
+ ]
+}

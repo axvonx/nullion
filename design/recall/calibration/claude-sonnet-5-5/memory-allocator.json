@@ -1,0 +1,609 @@
+{
+ "cid": "memory-allocator",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a memory allocator",
+ "probe_size": 63,
+ "head_how": "13 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "tcmalloc",
+  "jemalloc",
+  "dlmalloc",
+  "ptmalloc",
+  "Scudo",
+  "hardened_malloc",
+  "SLAB",
+  "arena allocator",
+  "region-based allocator",
+  "bump allocator",
+  "PostgreSQL memory contexts",
+  "best-fit",
+  "buddy system"
+ ],
+ "head_missing": [
+  "PostgreSQL memory contexts"
+ ],
+ "share": 0.923,
+ "all_share": 0.651,
+ "probe": [
+  {
+   "name": "tcmalloc",
+   "aliases": [
+    "thread-caching malloc",
+    "google tcmalloc",
+    "tc malloc"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "common"
+  },
+  {
+   "name": "jemalloc",
+   "aliases": [
+    "je malloc",
+    "jason evans malloc"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "common"
+  },
+  {
+   "name": "dlmalloc",
+   "aliases": [
+    "doug lea malloc",
+    "doug lea's malloc",
+    "lea allocator"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "common"
+  },
+  {
+   "name": "ptmalloc",
+   "aliases": [
+    "ptmalloc2",
+    "glibc malloc",
+    "glibc allocator"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "common"
+  },
+  {
+   "name": "mimalloc",
+   "aliases": [
+    "microsoft mimalloc"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "common"
+  },
+  {
+   "name": "Hoard",
+   "aliases": [
+    "hoard allocator",
+    "hoard malloc"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "common"
+  },
+  {
+   "name": "snmalloc",
+   "aliases": [
+    "snmalloc allocator"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "mid"
+  },
+  {
+   "name": "rpmalloc",
+   "aliases": [
+    "rpmalloc allocator"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "mid"
+  },
+  {
+   "name": "nedmalloc",
+   "aliases": [
+    "ned malloc"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "mid"
+  },
+  {
+   "name": "musl mallocng",
+   "aliases": [
+    "mallocng",
+    "musl malloc"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "mid"
+  },
+  {
+   "name": "TBB scalable allocator",
+   "aliases": [
+    "tbbmalloc",
+    "intel tbb malloc",
+    "scalable allocator"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "mid"
+  },
+  {
+   "name": "Windows Segment Heap",
+   "aliases": [
+    "segment heap"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "mid"
+  },
+  {
+   "name": "bmalloc",
+   "aliases": [
+    "webkit bmalloc"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "deep"
+  },
+  {
+   "name": "Mesh",
+   "aliases": [
+    "mesh allocator",
+    "mesh malloc"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "deep"
+  },
+  {
+   "name": "scalloc",
+   "aliases": [
+    "scalloc allocator"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "deep"
+  },
+  {
+   "name": "Streamflow",
+   "aliases": [
+    "streamflow allocator",
+    "streamflow malloc"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "deep"
+  },
+  {
+   "name": "Kingsley allocator",
+   "aliases": [
+    "kingsley malloc",
+    "bsd 4.2 malloc"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "deep"
+  },
+  {
+   "name": "phkmalloc",
+   "aliases": [
+    "poul-henning kamp malloc"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "deep"
+  },
+  {
+   "name": "Low Fragmentation Heap",
+   "aliases": [
+    "lfh",
+    "windows lfh"
+   ],
+   "sub_kind": "general-purpose",
+   "depth": "deep"
+  },
+  {
+   "name": "Scudo",
+   "aliases": [
+    "scudo allocator",
+    "scudo hardened allocator"
+   ],
+   "sub_kind": "hardened and security-focused",
+   "depth": "common"
+  },
+  {
+   "name": "hardened_malloc",
+   "aliases": [
+    "grapheneos malloc",
+    "grapheneos hardened malloc",
+    "hardened malloc"
+   ],
+   "sub_kind": "hardened and security-focused",
+   "depth": "mid"
+  },
+  {
+   "name": "DieHarder",
+   "aliases": [
+    "dieharder allocator"
+   ],
+   "sub_kind": "hardened and security-focused",
+   "depth": "mid"
+  },
+  {
+   "name": "OpenBSD malloc",
+   "aliases": [
+    "openbsd allocator",
+    "omalloc"
+   ],
+   "sub_kind": "hardened and security-focused",
+   "depth": "mid"
+  },
+  {
+   "name": "PartitionAlloc",
+   "aliases": [
+    "partition alloc",
+    "chromium partitionalloc"
+   ],
+   "sub_kind": "hardened and security-focused",
+   "depth": "mid"
+  },
+  {
+   "name": "DieHard",
+   "aliases": [
+    "diehard allocator",
+    "diehard"
+   ],
+   "sub_kind": "hardened and security-focused",
+   "depth": "deep"
+  },
+  {
+   "name": "isoalloc",
+   "aliases": [
+    "iso alloc",
+    "isolation alloc"
+   ],
+   "sub_kind": "hardened and security-focused",
+   "depth": "deep"
+  },
+  {
+   "name": "kalloc_type",
+   "aliases": [
+    "xnu kalloc_type",
+    "kalloc type"
+   ],
+   "sub_kind": "hardened and security-focused",
+   "depth": "deep"
+  },
+  {
+   "name": "TLSF",
+   "aliases": [
+    "two-level segregated fit",
+    "tlsf allocator",
+    "two level segregated fit"
+   ],
+   "sub_kind": "embedded and real-time",
+   "depth": "common"
+  },
+  {
+   "name": "FreeRTOS heap_4",
+   "aliases": [
+    "heap_4",
+    "heap4",
+    "freertos heap4"
+   ],
+   "sub_kind": "embedded and real-time",
+   "depth": "mid"
+  },
+  {
+   "name": "nano-malloc",
+   "aliases": [
+    "nanomalloc",
+    "newlib nano malloc",
+    "newlib malloc",
+    "nano malloc"
+   ],
+   "sub_kind": "embedded and real-time",
+   "depth": "mid"
+  },
+  {
+   "name": "FreeRTOS heap_1",
+   "aliases": [
+    "heap_1",
+    "heap1",
+    "freertos heap1"
+   ],
+   "sub_kind": "embedded and real-time",
+   "depth": "deep"
+  },
+  {
+   "name": "FreeRTOS heap_2",
+   "aliases": [
+    "heap_2",
+    "heap2",
+    "freertos heap2"
+   ],
+   "sub_kind": "embedded and real-time",
+   "depth": "deep"
+  },
+  {
+   "name": "umm_malloc",
+   "aliases": [
+    "umm malloc",
+    "ummalloc"
+   ],
+   "sub_kind": "embedded and real-time",
+   "depth": "deep"
+  },
+  {
+   "name": "Zephyr sys_heap",
+   "aliases": [
+    "sys_heap",
+    "zephyr heap",
+    "sys heap"
+   ],
+   "sub_kind": "embedded and real-time",
+   "depth": "deep"
+  },
+  {
+   "name": "o1heap",
+   "aliases": [
+    "o1 heap",
+    "o(1) heap"
+   ],
+   "sub_kind": "embedded and real-time",
+   "depth": "deep"
+  },
+  {
+   "name": "bget",
+   "aliases": [
+    "bget allocator",
+    "bget malloc"
+   ],
+   "sub_kind": "embedded and real-time",
+   "depth": "deep"
+  },
+  {
+   "name": "SLUB",
+   "aliases": [
+    "slub allocator",
+    "unqueued slab allocator"
+   ],
+   "sub_kind": "kernel object and slab allocators",
+   "depth": "common"
+  },
+  {
+   "name": "SLAB",
+   "aliases": [
+    "slab allocator",
+    "bonwick slab allocator",
+    "linux slab"
+   ],
+   "sub_kind": "kernel object and slab allocators",
+   "depth": "common"
+  },
+  {
+   "name": "SLOB",
+   "aliases": [
+    "slob allocator",
+    "simple list of blocks"
+   ],
+   "sub_kind": "kernel object and slab allocators",
+   "depth": "mid"
+  },
+  {
+   "name": "Linux page allocator",
+   "aliases": [
+    "page allocator",
+    "zoned buddy allocator",
+    "kernel buddy allocator"
+   ],
+   "sub_kind": "kernel object and slab allocators",
+   "depth": "mid"
+  },
+  {
+   "name": "SLQB",
+   "aliases": [
+    "slqb allocator",
+    "queued slab allocator"
+   ],
+   "sub_kind": "kernel object and slab allocators",
+   "depth": "deep"
+  },
+  {
+   "name": "UMA",
+   "aliases": [
+    "universal memory allocator",
+    "freebsd uma",
+    "uma zone allocator"
+   ],
+   "sub_kind": "kernel object and slab allocators",
+   "depth": "deep"
+  },
+  {
+   "name": "memblock",
+   "aliases": [
+    "memblock allocator",
+    "bootmem",
+    "boot memory allocator"
+   ],
+   "sub_kind": "kernel object and slab allocators",
+   "depth": "deep"
+  },
+  {
+   "name": "libumem",
+   "aliases": [
+    "umem",
+    "solaris umem"
+   ],
+   "sub_kind": "kernel object and slab allocators",
+   "depth": "deep"
+  },
+  {
+   "name": "vmem",
+   "aliases": [
+    "vmem allocator",
+    "bonwick vmem"
+   ],
+   "sub_kind": "kernel object and slab allocators",
+   "depth": "deep"
+  },
+  {
+   "name": "zalloc",
+   "aliases": [
+    "xnu zalloc",
+    "xnu zone allocator",
+    "zone allocator"
+   ],
+   "sub_kind": "kernel object and slab allocators",
+   "depth": "deep"
+  },
+  {
+   "name": "obstack",
+   "aliases": [
+    "obstacks",
+    "gnu obstack",
+    "object stack"
+   ],
+   "sub_kind": "arena, pool and region allocators",
+   "depth": "common"
+  },
+  {
+   "name": "Apache APR pools",
+   "aliases": [
+    "apr pools",
+    "apr_pool",
+    "apache portable runtime pools",
+    "apr pool"
+   ],
+   "sub_kind": "arena, pool and region allocators",
+   "depth": "common"
+  },
+  {
+   "name": "talloc",
+   "aliases": [
+    "samba talloc",
+    "hierarchical allocator"
+   ],
+   "sub_kind": "arena, pool and region allocators",
+   "depth": "mid"
+  },
+  {
+   "name": "arena allocator",
+   "aliases": [
+    "arena",
+    "memory arena"
+   ],
+   "sub_kind": "arena, pool and region allocators",
+   "depth": "mid"
+  },
+  {
+   "name": "region-based allocator",
+   "aliases": [
+    "region allocator",
+    "region-based memory management",
+    "memory regions"
+   ],
+   "sub_kind": "arena, pool and region allocators",
+   "depth": "mid"
+  },
+  {
+   "name": "bump allocator",
+   "aliases": [
+    "linear allocator",
+    "pointer bump allocator",
+    "bump pointer"
+   ],
+   "sub_kind": "arena, pool and region allocators",
+   "depth": "mid"
+  },
+  {
+   "name": "pool allocator",
+   "aliases": [
+    "memory pool",
+    "fixed-size pool allocator"
+   ],
+   "sub_kind": "arena, pool and region allocators",
+   "depth": "mid"
+  },
+  {
+   "name": "PostgreSQL memory contexts",
+   "aliases": [
+    "allocset",
+    "memory context",
+    "palloc contexts"
+   ],
+   "sub_kind": "arena, pool and region allocators",
+   "depth": "deep"
+  },
+  {
+   "name": "first-fit",
+   "aliases": [
+    "first fit"
+   ],
+   "sub_kind": "fit and placement algorithms",
+   "depth": "common"
+  },
+  {
+   "name": "best-fit",
+   "aliases": [
+    "best fit"
+   ],
+   "sub_kind": "fit and placement algorithms",
+   "depth": "common"
+  },
+  {
+   "name": "buddy system",
+   "aliases": [
+    "buddy allocator",
+    "buddy memory allocation",
+    "binary buddy",
+    "buddy algorithm"
+   ],
+   "sub_kind": "fit and placement algorithms",
+   "depth": "common"
+  },
+  {
+   "name": "next-fit",
+   "aliases": [
+    "next fit"
+   ],
+   "sub_kind": "fit and placement algorithms",
+   "depth": "common"
+  },
+  {
+   "name": "worst-fit",
+   "aliases": [
+    "worst fit"
+   ],
+   "sub_kind": "fit and placement algorithms",
+   "depth": "common"
+  },
+  {
+   "name": "segregated free lists",
+   "aliases": [
+    "segregated fit",
+    "segregated storage",
+    "segregated free list"
+   ],
+   "sub_kind": "fit and placement algorithms",
+   "depth": "mid"
+  },
+  {
+   "name": "Fibonacci buddy system",
+   "aliases": [
+    "fibonacci buddy",
+    "fibonacci buddy allocator"
+   ],
+   "sub_kind": "fit and placement algorithms",
+   "depth": "deep"
+  },
+  {
+   "name": "Half-Fit",
+   "aliases": [
+    "half fit",
+    "halffit"
+   ],
+   "sub_kind": "fit and placement algorithms",
+   "depth": "deep"
+  },
+  {
+   "name": "quick fit",
+   "aliases": [
+    "quickfit",
+    "quick-fit"
+   ],
+   "sub_kind": "fit and placement algorithms",
+   "depth": "deep"
+  }
+ ]
+}

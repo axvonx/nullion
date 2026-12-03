@@ -3,7 +3,7 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a video game console from the 1990s",
  "probe_size": 39,
- "head_how": "33 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "32 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "Super Nintendo",
   "Nintendo 64",
@@ -29,7 +29,6 @@
   "Commodore CDTV",
   "Neo Geo AES",
   "Neo Geo CD",
-  "Capcom CPS Changer",
   "FM Towns Marty",
   "PC-FX",
   "Bandai Playdia",
@@ -43,10 +42,9 @@
   "TurboExpress",
   "Tiger R-Zone",
   "Commodore CDTV",
-  "Capcom CPS Changer",
   "Commodore 64 Games System"
  ],
- "share": 0.848,
+ "share": 0.875,
  "all_share": 0.795,
  "probe": [
   {

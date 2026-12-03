@@ -1,0 +1,782 @@
+{
+ "cid": "error-code",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an error-detecting or error-correcting code",
+ "probe_size": 79,
+ "head_how": "27 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Parity bit",
+  "Even parity",
+  "Odd parity",
+  "Internet checksum",
+  "CRC-32",
+  "Cyclic redundancy check",
+  "CRC-16",
+  "CRC-8",
+  "CRC-32C",
+  "CRC-64",
+  "CRC-16-CCITT",
+  "CRC-24",
+  "CRC-12",
+  "CRC-32K",
+  "Luhn algorithm",
+  "ISBN-13 check digit",
+  "ISBN-10 check digit",
+  "Hamming code",
+  "Hamming(7,4)",
+  "Golay code",
+  "SECDED",
+  "BCH code",
+  "Reed-Solomon code",
+  "LDPC code",
+  "Turbo code",
+  "Convolutional code",
+  "Turbo product code"
+ ],
+ "head_missing": [
+  "CRC-16-CCITT",
+  "CRC-12",
+  "CRC-32K"
+ ],
+ "share": 0.889,
+ "all_share": 0.671,
+ "probe": [
+  {
+   "name": "Parity bit",
+   "aliases": [
+    "parity check",
+    "check bit",
+    "parity"
+   ],
+   "sub_kind": "parity",
+   "depth": "common"
+  },
+  {
+   "name": "Even parity",
+   "aliases": [
+    "even parity bit"
+   ],
+   "sub_kind": "parity",
+   "depth": "common"
+  },
+  {
+   "name": "Odd parity",
+   "aliases": [
+    "odd parity bit"
+   ],
+   "sub_kind": "parity",
+   "depth": "common"
+  },
+  {
+   "name": "Two-dimensional parity",
+   "aliases": [
+    "2D parity",
+    "row and column parity",
+    "two-dimensional parity check"
+   ],
+   "sub_kind": "parity",
+   "depth": "mid"
+  },
+  {
+   "name": "Longitudinal redundancy check",
+   "aliases": [
+    "LRC",
+    "longitudinal parity check"
+   ],
+   "sub_kind": "parity",
+   "depth": "deep"
+  },
+  {
+   "name": "Vertical redundancy check",
+   "aliases": [
+    "VRC",
+    "vertical parity"
+   ],
+   "sub_kind": "parity",
+   "depth": "deep"
+  },
+  {
+   "name": "Internet checksum",
+   "aliases": [
+    "RFC 1071 checksum",
+    "TCP checksum",
+    "IP checksum",
+    "ones' complement checksum"
+   ],
+   "sub_kind": "checksums",
+   "depth": "common"
+  },
+  {
+   "name": "Adler-32",
+   "aliases": [
+    "Adler32",
+    "Adler checksum"
+   ],
+   "sub_kind": "checksums",
+   "depth": "common"
+  },
+  {
+   "name": "Fletcher's checksum",
+   "aliases": [
+    "Fletcher-16",
+    "Fletcher-32",
+    "Fletcher checksum",
+    "Fletcher-64"
+   ],
+   "sub_kind": "checksums",
+   "depth": "mid"
+  },
+  {
+   "name": "BSD checksum",
+   "aliases": [
+    "BSD sum",
+    "sum -r"
+   ],
+   "sub_kind": "checksums",
+   "depth": "deep"
+  },
+  {
+   "name": "System V checksum",
+   "aliases": [
+    "SysV checksum",
+    "sysv sum",
+    "sum -s"
+   ],
+   "sub_kind": "checksums",
+   "depth": "deep"
+  },
+  {
+   "name": "CRC-32",
+   "aliases": [
+    "CRC32",
+    "CRC-32/ISO-HDLC",
+    "Ethernet CRC"
+   ],
+   "sub_kind": "cyclic redundancy checks",
+   "depth": "common"
+  },
+  {
+   "name": "Cyclic redundancy check",
+   "aliases": [
+    "CRC",
+    "cyclic redundancy code"
+   ],
+   "sub_kind": "cyclic redundancy checks",
+   "depth": "common"
+  },
+  {
+   "name": "CRC-16",
+   "aliases": [
+    "CRC16",
+    "CRC-16-IBM",
+    "CRC-16/ARC"
+   ],
+   "sub_kind": "cyclic redundancy checks",
+   "depth": "common"
+  },
+  {
+   "name": "CRC-8",
+   "aliases": [
+    "CRC8"
+   ],
+   "sub_kind": "cyclic redundancy checks",
+   "depth": "mid"
+  },
+  {
+   "name": "CRC-32C",
+   "aliases": [
+    "CRC32C",
+    "Castagnoli CRC",
+    "CRC-32/Castagnoli",
+    "iSCSI CRC"
+   ],
+   "sub_kind": "cyclic redundancy checks",
+   "depth": "mid"
+  },
+  {
+   "name": "CRC-64",
+   "aliases": [
+    "CRC64"
+   ],
+   "sub_kind": "cyclic redundancy checks",
+   "depth": "mid"
+  },
+  {
+   "name": "CRC-16-CCITT",
+   "aliases": [
+    "CRC-CCITT",
+    "CRC16-CCITT",
+    "CRC-16/CCITT-FALSE",
+    "CRC-16/XMODEM"
+   ],
+   "sub_kind": "cyclic redundancy checks",
+   "depth": "mid"
+  },
+  {
+   "name": "CRC-64-ECMA",
+   "aliases": [
+    "CRC-64/ECMA-182",
+    "CRC-64/XZ",
+    "ECMA-182 CRC"
+   ],
+   "sub_kind": "cyclic redundancy checks",
+   "depth": "deep"
+  },
+  {
+   "name": "CRC-24",
+   "aliases": [
+    "CRC24",
+    "CRC-24/OpenPGP"
+   ],
+   "sub_kind": "cyclic redundancy checks",
+   "depth": "deep"
+  },
+  {
+   "name": "CRC-12",
+   "aliases": [
+    "CRC12"
+   ],
+   "sub_kind": "cyclic redundancy checks",
+   "depth": "deep"
+  },
+  {
+   "name": "CRC-32K",
+   "aliases": [
+    "Koopman CRC",
+    "CRC-32K Koopman"
+   ],
+   "sub_kind": "cyclic redundancy checks",
+   "depth": "deep"
+  },
+  {
+   "name": "Luhn algorithm",
+   "aliases": [
+    "Luhn",
+    "Luhn check",
+    "mod 10 algorithm",
+    "Luhn formula"
+   ],
+   "sub_kind": "check digits",
+   "depth": "common"
+  },
+  {
+   "name": "Verhoeff algorithm",
+   "aliases": [
+    "Verhoeff",
+    "Verhoeff check digit"
+   ],
+   "sub_kind": "check digits",
+   "depth": "common"
+  },
+  {
+   "name": "ISBN-13 check digit",
+   "aliases": [
+    "ISBN-13",
+    "ISBN13 checksum"
+   ],
+   "sub_kind": "check digits",
+   "depth": "common"
+  },
+  {
+   "name": "ISBN-10 check digit",
+   "aliases": [
+    "ISBN-10",
+    "ISBN10 checksum"
+   ],
+   "sub_kind": "check digits",
+   "depth": "mid"
+  },
+  {
+   "name": "Damm algorithm",
+   "aliases": [
+    "Damm",
+    "Damm check digit"
+   ],
+   "sub_kind": "check digits",
+   "depth": "mid"
+  },
+  {
+   "name": "Modulus 11",
+   "aliases": [
+    "mod 11",
+    "mod-11 check digit",
+    "modulo 11"
+   ],
+   "sub_kind": "check digits",
+   "depth": "mid"
+  },
+  {
+   "name": "IBAN check digits",
+   "aliases": [
+    "IBAN checksum",
+    "mod 97-10",
+    "MOD-97"
+   ],
+   "sub_kind": "check digits",
+   "depth": "mid"
+  },
+  {
+   "name": "EAN-13 check digit",
+   "aliases": [
+    "UPC check digit",
+    "EAN check digit",
+    "UPC-A check digit"
+   ],
+   "sub_kind": "check digits",
+   "depth": "mid"
+  },
+  {
+   "name": "ISO 7064",
+   "aliases": [
+    "ISO/IEC 7064",
+    "MOD 11-2",
+    "MOD 37-2"
+   ],
+   "sub_kind": "check digits",
+   "depth": "deep"
+  },
+  {
+   "name": "VIN check digit",
+   "aliases": [
+    "VIN checksum",
+    "vehicle identification number check digit"
+   ],
+   "sub_kind": "check digits",
+   "depth": "deep"
+  },
+  {
+   "name": "CUSIP check digit",
+   "aliases": [
+    "CUSIP checksum"
+   ],
+   "sub_kind": "check digits",
+   "depth": "deep"
+  },
+  {
+   "name": "Hamming code",
+   "aliases": [
+    "Hamming",
+    "Hamming error correction"
+   ],
+   "sub_kind": "block codes",
+   "depth": "common"
+  },
+  {
+   "name": "Hamming(7,4)",
+   "aliases": [
+    "Hamming 7,4",
+    "Hamming (7,4)",
+    "Hamming 7-4"
+   ],
+   "sub_kind": "block codes",
+   "depth": "common"
+  },
+  {
+   "name": "Golay code",
+   "aliases": [
+    "binary Golay code",
+    "Golay (23,12)",
+    "Golay"
+   ],
+   "sub_kind": "block codes",
+   "depth": "common"
+  },
+  {
+   "name": "SECDED",
+   "aliases": [
+    "SEC-DED",
+    "SECDED Hamming",
+    "single error correction double error detection",
+    "extended Hamming code"
+   ],
+   "sub_kind": "block codes",
+   "depth": "mid"
+  },
+  {
+   "name": "BCH code",
+   "aliases": [
+    "BCH",
+    "Bose-Chaudhuri-Hocquenghem",
+    "Bose–Chaudhuri–Hocquenghem code"
+   ],
+   "sub_kind": "block codes",
+   "depth": "mid"
+  },
+  {
+   "name": "Reed-Muller code",
+   "aliases": [
+    "Reed–Muller code",
+    "Reed Muller",
+    "RM code"
+   ],
+   "sub_kind": "block codes",
+   "depth": "mid"
+  },
+  {
+   "name": "Extended Golay code",
+   "aliases": [
+    "Golay (24,12)",
+    "binary extended Golay code"
+   ],
+   "sub_kind": "block codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Hsiao code",
+   "aliases": [
+    "Hsiao SECDED",
+    "odd-weight-column code"
+   ],
+   "sub_kind": "block codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Simplex code",
+   "aliases": [
+    "simplex block code"
+   ],
+   "sub_kind": "block codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Goppa code",
+   "aliases": [
+    "binary Goppa code",
+    "Goppa"
+   ],
+   "sub_kind": "block codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Nordstrom-Robinson code",
+   "aliases": [
+    "Nordstrom–Robinson code"
+   ],
+   "sub_kind": "block codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Preparata code",
+   "aliases": [
+    "Preparata"
+   ],
+   "sub_kind": "block codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Quadratic residue code",
+   "aliases": [
+    "QR code (coding)",
+    "quadratic residue block code"
+   ],
+   "sub_kind": "block codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Product code",
+   "aliases": [
+    "product block code"
+   ],
+   "sub_kind": "block codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Tanner code",
+   "aliases": [
+    "Tanner graph code"
+   ],
+   "sub_kind": "block codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Reed-Solomon code",
+   "aliases": [
+    "Reed-Solomon",
+    "Reed Solomon",
+    "RS code",
+    "Reed–Solomon",
+    "RS(255,223)"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "common"
+  },
+  {
+   "name": "Repetition code",
+   "aliases": [
+    "repetition coding",
+    "triple modular repetition"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "common"
+  },
+  {
+   "name": "LDPC code",
+   "aliases": [
+    "LDPC",
+    "low-density parity-check code",
+    "low density parity check",
+    "Gallager code"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "mid"
+  },
+  {
+   "name": "Polar code",
+   "aliases": [
+    "polar codes",
+    "Arikan polar code"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "mid"
+  },
+  {
+   "name": "Hadamard code",
+   "aliases": [
+    "Walsh-Hadamard code",
+    "Walsh code",
+    "Hadamard"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "mid"
+  },
+  {
+   "name": "Fountain code",
+   "aliases": [
+    "rateless erasure code",
+    "rateless code",
+    "digital fountain"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "mid"
+  },
+  {
+   "name": "LT code",
+   "aliases": [
+    "Luby transform code",
+    "Luby transform",
+    "LT codes"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Raptor code",
+   "aliases": [
+    "Raptor",
+    "Raptor10",
+    "RFC 5053 code"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "deep"
+  },
+  {
+   "name": "RaptorQ",
+   "aliases": [
+    "RaptorQ code",
+    "RFC 6330 code"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Tornado code",
+   "aliases": [
+    "Tornado codes"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Online code",
+   "aliases": [
+    "online codes"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Gabidulin code",
+   "aliases": [
+    "rank-metric Gabidulin code",
+    "Gabidulin"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Algebraic geometry code",
+   "aliases": [
+    "AG code",
+    "Goppa geometric code",
+    "geometric Goppa code"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Cauchy Reed-Solomon code",
+   "aliases": [
+    "Cauchy RS",
+    "Cauchy Reed Solomon"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Locally repairable code",
+   "aliases": [
+    "LRC erasure code",
+    "local reconstruction code"
+   ],
+   "sub_kind": "algebraic and erasure codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Turbo code",
+   "aliases": [
+    "turbo codes",
+    "turbo coding"
+   ],
+   "sub_kind": "convolutional and turbo codes",
+   "depth": "mid"
+  },
+  {
+   "name": "Convolutional code",
+   "aliases": [
+    "convolutional coding",
+    "convolutional codes"
+   ],
+   "sub_kind": "convolutional and turbo codes",
+   "depth": "mid"
+  },
+  {
+   "name": "Trellis-coded modulation",
+   "aliases": [
+    "TCM",
+    "trellis coded modulation",
+    "Ungerboeck TCM"
+   ],
+   "sub_kind": "convolutional and turbo codes",
+   "depth": "mid"
+  },
+  {
+   "name": "Concatenated code",
+   "aliases": [
+    "concatenated coding",
+    "concatenated codes"
+   ],
+   "sub_kind": "convolutional and turbo codes",
+   "depth": "mid"
+  },
+  {
+   "name": "Tail-biting convolutional code",
+   "aliases": [
+    "tailbiting code",
+    "tail biting convolutional code"
+   ],
+   "sub_kind": "convolutional and turbo codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Punctured convolutional code",
+   "aliases": [
+    "punctured code",
+    "puncturing code"
+   ],
+   "sub_kind": "convolutional and turbo codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Recursive systematic convolutional code",
+   "aliases": [
+    "RSC code",
+    "RSC"
+   ],
+   "sub_kind": "convolutional and turbo codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Turbo product code",
+   "aliases": [
+    "TPC",
+    "block turbo code"
+   ],
+   "sub_kind": "convolutional and turbo codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Repeat-accumulate code",
+   "aliases": [
+    "RA code",
+    "repeat accumulate code"
+   ],
+   "sub_kind": "convolutional and turbo codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Duo-binary turbo code",
+   "aliases": [
+    "double-binary turbo code",
+    "duobinary turbo code"
+   ],
+   "sub_kind": "convolutional and turbo codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Berger code",
+   "aliases": [
+    "Berger check",
+    "Berger coding"
+   ],
+   "sub_kind": "constant-weight codes",
+   "depth": "common"
+  },
+  {
+   "name": "m-of-n code",
+   "aliases": [
+    "m-out-of-n code",
+    "M of N code",
+    "constant-weight code"
+   ],
+   "sub_kind": "constant-weight codes",
+   "depth": "mid"
+  },
+  {
+   "name": "2-out-of-5 code",
+   "aliases": [
+    "two-out-of-five code",
+    "2 of 5 code"
+   ],
+   "sub_kind": "constant-weight codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Two-rail code",
+   "aliases": [
+    "dual-rail code",
+    "two rail code",
+    "dual rail encoding"
+   ],
+   "sub_kind": "constant-weight codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Bose-Lin code",
+   "aliases": [
+    "Bose–Lin code"
+   ],
+   "sub_kind": "constant-weight codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Knuth balanced code",
+   "aliases": [
+    "Knuth balancing",
+    "balanced code",
+    "Knuth code"
+   ],
+   "sub_kind": "constant-weight codes",
+   "depth": "deep"
+  }
+ ]
+}

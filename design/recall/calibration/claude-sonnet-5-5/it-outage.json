@@ -1,0 +1,708 @@
+{
+ "cid": "it-outage",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a famous IT outage",
+ "probe_size": 70,
+ "head_how": "6 probe answers with >= 1000 monthly Wikipedia views, topped up to 6 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "AWS S3 outage 2017",
+  "Dyn DDoS 2016",
+  "Twitter fail whale",
+  "CrowdStrike outage",
+  "Healthcare.gov launch",
+  "PlayStation Network outage 2011"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.557,
+ "probe": [
+  {
+   "name": "AWS S3 outage 2017",
+   "aliases": [
+    "AWS outage",
+    "S3 outage",
+    "Amazon S3 outage 2017",
+    "AWS S3 typo outage"
+   ],
+   "sub_kind": "cloud and hosting providers",
+   "depth": "common"
+  },
+  {
+   "name": "AWS us-east-1 outage 2021",
+   "aliases": [
+    "AWS outage 2021",
+    "Amazon outage December 2021",
+    "us-east-1 outage"
+   ],
+   "sub_kind": "cloud and hosting providers",
+   "depth": "common"
+  },
+  {
+   "name": "Google Cloud outage 2019",
+   "aliases": [
+    "GCP outage 2019",
+    "Google Cloud networking outage"
+   ],
+   "sub_kind": "cloud and hosting providers",
+   "depth": "mid"
+  },
+  {
+   "name": "AWS outage 2025",
+   "aliases": [
+    "AWS DynamoDB DNS outage",
+    "AWS us-east-1 outage 2025",
+    "Amazon outage October 2025"
+   ],
+   "sub_kind": "cloud and hosting providers",
+   "depth": "mid"
+  },
+  {
+   "name": "Azure Front Door outage 2025",
+   "aliases": [
+    "Azure outage 2025",
+    "Microsoft Azure outage October 2025"
+   ],
+   "sub_kind": "cloud and hosting providers",
+   "depth": "deep"
+  },
+  {
+   "name": "Azure leap day outage 2012",
+   "aliases": [
+    "Azure outage 2012",
+    "Windows Azure leap day bug",
+    "Azure February 29 outage"
+   ],
+   "sub_kind": "cloud and hosting providers",
+   "depth": "deep"
+  },
+  {
+   "name": "Google Cloud outage 2025",
+   "aliases": [
+    "GCP outage 2025",
+    "Google Cloud Service Control outage"
+   ],
+   "sub_kind": "cloud and hosting providers",
+   "depth": "deep"
+  },
+  {
+   "name": "Microsoft 365 outage 2023",
+   "aliases": [
+    "Microsoft 365 WAN outage",
+    "Azure WAN outage January 2023"
+   ],
+   "sub_kind": "cloud and hosting providers",
+   "depth": "deep"
+  },
+  {
+   "name": "Rackspace Exchange outage 2022",
+   "aliases": [
+    "Rackspace ransomware outage",
+    "Rackspace hosted Exchange outage"
+   ],
+   "sub_kind": "cloud and hosting providers",
+   "depth": "deep"
+  },
+  {
+   "name": "Fastly outage 2021",
+   "aliases": [
+    "Fastly outage",
+    "Fastly CDN outage",
+    "Fastly June 2021 outage"
+   ],
+   "sub_kind": "CDN and DNS",
+   "depth": "common"
+  },
+  {
+   "name": "Cloudflare outage 2019",
+   "aliases": [
+    "Cloudflare outage",
+    "Cloudflare regex outage",
+    "Cloudflare WAF regex outage"
+   ],
+   "sub_kind": "CDN and DNS",
+   "depth": "common"
+  },
+  {
+   "name": "Dyn DDoS 2016",
+   "aliases": [
+    "Dyn outage",
+    "Dyn cyberattack",
+    "Mirai Dyn attack",
+    "Dyn DNS attack"
+   ],
+   "sub_kind": "CDN and DNS",
+   "depth": "common"
+  },
+  {
+   "name": "Cloudflare outage 2025",
+   "aliases": [
+    "Cloudflare November 2025 outage",
+    "Cloudflare bot management outage"
+   ],
+   "sub_kind": "CDN and DNS",
+   "depth": "mid"
+  },
+  {
+   "name": "Akamai outage 2021",
+   "aliases": [
+    "Akamai DNS outage",
+    "Akamai Edge DNS outage"
+   ],
+   "sub_kind": "CDN and DNS",
+   "depth": "deep"
+  },
+  {
+   "name": "Cloudflare outage 2022",
+   "aliases": [
+    "Cloudflare June 2022 outage",
+    "Cloudflare 19 data centers outage"
+   ],
+   "sub_kind": "CDN and DNS",
+   "depth": "deep"
+  },
+  {
+   "name": "Cloudflare outage 2013",
+   "aliases": [
+    "Cloudflare Juniper flowspec outage",
+    "Cloudflare Flowspec outage"
+   ],
+   "sub_kind": "CDN and DNS",
+   "depth": "deep"
+  },
+  {
+   "name": "Google BGP leak 2018",
+   "aliases": [
+    "Google outage BGP 2018",
+    "Google route leak 2018",
+    "Google Nigeria BGP leak"
+   ],
+   "sub_kind": "CDN and DNS",
+   "depth": "deep"
+  },
+  {
+   "name": "Verizon BGP leak 2019",
+   "aliases": [
+    "Verizon route leak",
+    "Cloudflare Verizon BGP leak",
+    "DQE Verizon BGP leak"
+   ],
+   "sub_kind": "CDN and DNS",
+   "depth": "deep"
+  },
+  {
+   "name": "CenturyLink Level 3 outage 2020",
+   "aliases": [
+    "Level 3 outage 2020",
+    "CenturyLink outage 2020",
+    "CenturyLink flowspec outage"
+   ],
+   "sub_kind": "CDN and DNS",
+   "depth": "deep"
+  },
+  {
+   "name": "Facebook outage 2021",
+   "aliases": [
+    "Facebook outage",
+    "Facebook BGP outage",
+    "Meta outage 2021",
+    "Facebook down October 2021",
+    "Facebook WhatsApp Instagram outage"
+   ],
+   "sub_kind": "platforms and apps",
+   "depth": "common"
+  },
+  {
+   "name": "Twitter fail whale",
+   "aliases": [
+    "Fail Whale",
+    "Twitter outages",
+    "Twitter over capacity"
+   ],
+   "sub_kind": "platforms and apps",
+   "depth": "mid"
+  },
+  {
+   "name": "Slack outage 2021",
+   "aliases": [
+    "Slack outage",
+    "Slack January 2021 outage",
+    "Slack down"
+   ],
+   "sub_kind": "platforms and apps",
+   "depth": "mid"
+  },
+  {
+   "name": "Roblox outage 2021",
+   "aliases": [
+    "Roblox outage",
+    "Roblox 73 hour outage",
+    "Roblox Consul outage"
+   ],
+   "sub_kind": "platforms and apps",
+   "depth": "mid"
+  },
+  {
+   "name": "Google outage 2020",
+   "aliases": [
+    "Gmail outage",
+    "Google authentication outage December 2020",
+    "Gmail YouTube outage"
+   ],
+   "sub_kind": "platforms and apps",
+   "depth": "mid"
+  },
+  {
+   "name": "Facebook outage 2010",
+   "aliases": [
+    "Facebook 2010 outage",
+    "Facebook configuration outage 2010"
+   ],
+   "sub_kind": "platforms and apps",
+   "depth": "deep"
+  },
+  {
+   "name": "Facebook outage 2019",
+   "aliases": [
+    "Facebook March 2019 outage",
+    "Facebook Instagram WhatsApp outage 2019"
+   ],
+   "sub_kind": "platforms and apps",
+   "depth": "deep"
+  },
+  {
+   "name": "WhatsApp outage 2022",
+   "aliases": [
+    "WhatsApp Diwali outage",
+    "WhatsApp down October 2022"
+   ],
+   "sub_kind": "platforms and apps",
+   "depth": "deep"
+  },
+  {
+   "name": "Atlassian outage 2022",
+   "aliases": [
+    "Atlassian two week outage",
+    "Atlassian Jira outage 2022"
+   ],
+   "sub_kind": "platforms and apps",
+   "depth": "deep"
+  },
+  {
+   "name": "Salesforce outage 2019",
+   "aliases": [
+    "Salesforce permissions outage",
+    "Salesforce Pardot outage"
+   ],
+   "sub_kind": "platforms and apps",
+   "depth": "deep"
+  },
+  {
+   "name": "Reddit Pi Day outage 2023",
+   "aliases": [
+    "Reddit outage 2023",
+    "Reddit Kubernetes outage",
+    "Reddit Pi Day outage"
+   ],
+   "sub_kind": "platforms and apps",
+   "depth": "deep"
+  },
+  {
+   "name": "YouTube outage 2018",
+   "aliases": [
+    "YouTube down 2018",
+    "YouTube global outage October 2018"
+   ],
+   "sub_kind": "platforms and apps",
+   "depth": "deep"
+  },
+  {
+   "name": "Allegro outage 2018",
+   "aliases": [
+    "Allegro outage",
+    "Allegro down"
+   ],
+   "sub_kind": "platforms and apps",
+   "depth": "deep"
+  },
+  {
+   "name": "CrowdStrike outage",
+   "aliases": [
+    "CrowdStrike",
+    "CrowdStrike 2024",
+    "CrowdStrike Falcon update outage",
+    "Windows BSOD July 2024",
+    "Channel File 291"
+   ],
+   "sub_kind": "bad updates",
+   "depth": "common"
+  },
+  {
+   "name": "McAfee update outage 2010",
+   "aliases": [
+    "McAfee svchost bug",
+    "McAfee DAT 5958",
+    "McAfee false positive 2010"
+   ],
+   "sub_kind": "bad updates",
+   "depth": "mid"
+  },
+  {
+   "name": "iOS 8.0.1 update",
+   "aliases": [
+    "iOS 8.0.1 bricking",
+    "iOS 8.0.1 cellular bug"
+   ],
+   "sub_kind": "bad updates",
+   "depth": "deep"
+  },
+  {
+   "name": "Symantec Norton update bricks Chinese Windows XP 2007",
+   "aliases": [
+    "Symantec Chinese XP false positive",
+    "Norton Chinese Windows XP 2007"
+   ],
+   "sub_kind": "bad updates",
+   "depth": "deep"
+  },
+  {
+   "name": "AT&T long-distance crash 1990",
+   "aliases": [
+    "AT&T 1990 crash",
+    "AT&T Martin Luther King Day crash",
+    "1990 AT&T network collapse",
+    "AT&T switch crash"
+   ],
+   "sub_kind": "telecom networks",
+   "depth": "common"
+  },
+  {
+   "name": "Rogers outage 2022",
+   "aliases": [
+    "Rogers outage",
+    "Rogers network outage",
+    "Rogers July 2022 outage"
+   ],
+   "sub_kind": "telecom networks",
+   "depth": "mid"
+  },
+  {
+   "name": "Optus outage 2023",
+   "aliases": [
+    "Optus outage",
+    "Optus November 2023 outage",
+    "Optus network outage"
+   ],
+   "sub_kind": "telecom networks",
+   "depth": "mid"
+  },
+  {
+   "name": "AT&T outage 2024",
+   "aliases": [
+    "AT&T cellular outage",
+    "AT&T February 2024 outage",
+    "AT&T 911 outage 2024"
+   ],
+   "sub_kind": "telecom networks",
+   "depth": "mid"
+  },
+  {
+   "name": "CenturyLink outage 2018",
+   "aliases": [
+    "CenturyLink 911 outage",
+    "CenturyLink December 2018 outage"
+   ],
+   "sub_kind": "telecom networks",
+   "depth": "deep"
+  },
+  {
+   "name": "Verizon outage 2024",
+   "aliases": [
+    "Verizon SOS outage",
+    "Verizon September 2024 outage"
+   ],
+   "sub_kind": "telecom networks",
+   "depth": "deep"
+  },
+  {
+   "name": "Healthcare.gov launch",
+   "aliases": [
+    "Healthcare.gov",
+    "Obamacare website launch",
+    "HealthCare.gov 2013",
+    "Obamacare website crash"
+   ],
+   "sub_kind": "launch and sale overloads",
+   "depth": "common"
+  },
+  {
+   "name": "Pokémon Go launch",
+   "aliases": [
+    "Pokemon Go launch",
+    "Pokemon Go servers",
+    "Pokémon Go server crash 2016"
+   ],
+   "sub_kind": "launch and sale overloads",
+   "depth": "common"
+  },
+  {
+   "name": "Diablo III Error 37",
+   "aliases": [
+    "Error 37",
+    "Diablo 3 launch",
+    "Diablo III launch"
+   ],
+   "sub_kind": "launch and sale overloads",
+   "depth": "common"
+  },
+  {
+   "name": "SimCity launch 2013",
+   "aliases": [
+    "SimCity 2013 launch",
+    "SimCity servers",
+    "SimCity always online launch"
+   ],
+   "sub_kind": "launch and sale overloads",
+   "depth": "mid"
+  },
+  {
+   "name": "Amazon Prime Day 2018",
+   "aliases": [
+    "Prime Day 2018 crash",
+    "Amazon Prime Day outage",
+    "Prime Day outage"
+   ],
+   "sub_kind": "launch and sale overloads",
+   "depth": "mid"
+  },
+  {
+   "name": "Ticketmaster Eras Tour presale",
+   "aliases": [
+    "Ticketmaster Taylor Swift crash",
+    "Ticketmaster Eras Tour crash 2022",
+    "Taylor Swift Ticketmaster outage"
+   ],
+   "sub_kind": "launch and sale overloads",
+   "depth": "mid"
+  },
+  {
+   "name": "Disney+ launch",
+   "aliases": [
+    "Disney Plus launch outage",
+    "Disney+ launch day crash"
+   ],
+   "sub_kind": "launch and sale overloads",
+   "depth": "mid"
+  },
+  {
+   "name": "Australian Census 2016",
+   "aliases": [
+    "Census 2016 outage",
+    "CensusFail",
+    "Australian eCensus failure"
+   ],
+   "sub_kind": "launch and sale overloads",
+   "depth": "mid"
+  },
+  {
+   "name": "Target Cyber Monday 2015",
+   "aliases": [
+    "Target Cyber Monday outage",
+    "Target website crash 2015"
+   ],
+   "sub_kind": "launch and sale overloads",
+   "depth": "deep"
+  },
+  {
+   "name": "PlayStation Network outage 2011",
+   "aliases": [
+    "PSN outage",
+    "PSN outage 2011",
+    "PlayStation Network outage",
+    "PSN hack 2011"
+   ],
+   "sub_kind": "gaming networks",
+   "depth": "common"
+  },
+  {
+   "name": "Xbox Live and PSN Christmas DDoS 2014",
+   "aliases": [
+    "Lizard Squad Christmas attack",
+    "Christmas 2014 DDoS",
+    "Xbox Live Christmas 2014 outage",
+    "Lizard Squad PSN Xbox Live"
+   ],
+   "sub_kind": "gaming networks",
+   "depth": "mid"
+  },
+  {
+   "name": "GitLab database deletion 2017",
+   "aliases": [
+    "GitLab outage 2017",
+    "GitLab rm -rf",
+    "GitLab data loss",
+    "GitLab database incident"
+   ],
+   "sub_kind": "operator mistakes and data loss",
+   "depth": "common"
+  },
+  {
+   "name": "Amazon S3 outage 2008",
+   "aliases": [
+    "S3 outage 2008",
+    "AWS S3 2008 outage",
+    "Amazon S3 gossip outage"
+   ],
+   "sub_kind": "operator mistakes and data loss",
+   "depth": "mid"
+  },
+  {
+   "name": "Toy Story 2 deletion",
+   "aliases": [
+    "Pixar Toy Story 2 rm -rf",
+    "Toy Story 2 deleted",
+    "Pixar deleted Toy Story 2"
+   ],
+   "sub_kind": "operator mistakes and data loss",
+   "depth": "mid"
+  },
+  {
+   "name": "Danger Sidekick data loss 2009",
+   "aliases": [
+    "Sidekick data loss",
+    "T-Mobile Sidekick outage",
+    "Microsoft Danger data loss"
+   ],
+   "sub_kind": "operator mistakes and data loss",
+   "depth": "deep"
+  },
+  {
+   "name": "Code Spaces 2014",
+   "aliases": [
+    "Code Spaces shutdown",
+    "Code Spaces AWS attack"
+   ],
+   "sub_kind": "operator mistakes and data loss",
+   "depth": "deep"
+  },
+  {
+   "name": "Delta outage 2016",
+   "aliases": [
+    "Delta Air Lines outage",
+    "Delta computer outage 2016",
+    "Delta power outage 2016",
+    "Delta meltdown 2016"
+   ],
+   "sub_kind": "airlines, banks and critical systems",
+   "depth": "common"
+  },
+  {
+   "name": "Southwest meltdown 2022",
+   "aliases": [
+    "Southwest Airlines meltdown",
+    "Southwest holiday meltdown",
+    "Southwest outage 2022",
+    "Southwest scheduling meltdown"
+   ],
+   "sub_kind": "airlines, banks and critical systems",
+   "depth": "common"
+  },
+  {
+   "name": "British Airways outage 2017",
+   "aliases": [
+    "British Airways IT failure",
+    "British Airways outage",
+    "BA IT meltdown 2017"
+   ],
+   "sub_kind": "airlines, banks and critical systems",
+   "depth": "common"
+  },
+  {
+   "name": "NYSE halt 2015",
+   "aliases": [
+    "NYSE outage 2015",
+    "NYSE trading halt",
+    "New York Stock Exchange halt July 2015"
+   ],
+   "sub_kind": "airlines, banks and critical systems",
+   "depth": "mid"
+  },
+  {
+   "name": "RBS outage 2012",
+   "aliases": [
+    "RBS NatWest IT failure",
+    "RBS computer failure",
+    "NatWest outage 2012"
+   ],
+   "sub_kind": "airlines, banks and critical systems",
+   "depth": "mid"
+  },
+  {
+   "name": "FAA NOTAM outage 2023",
+   "aliases": [
+    "FAA ground stop 2023",
+    "FAA NOTAM failure",
+    "FAA outage January 2023"
+   ],
+   "sub_kind": "airlines, banks and critical systems",
+   "depth": "mid"
+  },
+  {
+   "name": "TSB IT failure 2018",
+   "aliases": [
+    "TSB migration failure",
+    "TSB meltdown",
+    "TSB outage 2018"
+   ],
+   "sub_kind": "airlines, banks and critical systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Tokyo Stock Exchange outage 2020",
+   "aliases": [
+    "TSE outage 2020",
+    "Tokyo Stock Exchange halt",
+    "Arrowhead outage"
+   ],
+   "sub_kind": "airlines, banks and critical systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Nasdaq halt 2013",
+   "aliases": [
+    "Nasdaq flash freeze",
+    "Nasdaq outage 2013",
+    "Nasdaq SIP outage"
+   ],
+   "sub_kind": "airlines, banks and critical systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Visa outage 2018",
+   "aliases": [
+    "Visa Europe outage 2018",
+    "Visa card payments outage June 2018"
+   ],
+   "sub_kind": "airlines, banks and critical systems",
+   "depth": "deep"
+  },
+  {
+   "name": "NATS flight plan failure 2023",
+   "aliases": [
+    "NATS outage 2023",
+    "UK air traffic control failure August 2023",
+    "NATS August bank holiday failure"
+   ],
+   "sub_kind": "airlines, banks and critical systems",
+   "depth": "deep"
+  },
+  {
+   "name": "DBS outage 2023",
+   "aliases": [
+    "DBS Bank outage",
+    "DBS Singapore outage"
+   ],
+   "sub_kind": "airlines, banks and critical systems",
+   "depth": "deep"
+  }
+ ]
+}

@@ -1,0 +1,595 @@
+{
+ "cid": "woman-in-computing",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a woman in computing",
+ "probe_size": 59,
+ "head_how": "22 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Ada Lovelace",
+  "Grace Hopper",
+  "Barbara Liskov",
+  "Jean Bartik",
+  "Betty Holberton",
+  "Dorothy Vaughan",
+  "Kathleen Booth",
+  "Klára Dán von Neumann",
+  "Mary Kenneth Keller",
+  "Shafi Goldwasser",
+  "Radia Perlman",
+  "Sophie Wilson",
+  "Lynn Conway",
+  "Lisa Su",
+  "Limor Fried",
+  "Katie Bouman",
+  "Joanna Rutkowska",
+  "Fei-Fei Li",
+  "Daphne Koller",
+  "Joy Buolamwini",
+  "Timnit Gebru",
+  "Regina Barzilay"
+ ],
+ "head_missing": [
+  "Betty Holberton",
+  "Dorothy Vaughan",
+  "Klára Dán von Neumann",
+  "Mary Kenneth Keller",
+  "Lisa Su",
+  "Limor Fried",
+  "Katie Bouman",
+  "Joanna Rutkowska",
+  "Regina Barzilay"
+ ],
+ "share": 0.591,
+ "all_share": 0.525,
+ "probe": [
+  {
+   "name": "Ada Lovelace",
+   "aliases": [
+    "Augusta Ada King",
+    "Countess of Lovelace",
+    "Ada Byron",
+    "Lovelace"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "common"
+  },
+  {
+   "name": "Grace Hopper",
+   "aliases": [
+    "Grace Murray Hopper",
+    "Amazing Grace",
+    "Admiral Hopper",
+    "Hopper"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "common"
+  },
+  {
+   "name": "Jean Sammet",
+   "aliases": [
+    "Jean E. Sammet",
+    "Sammet"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "common"
+  },
+  {
+   "name": "Barbara Liskov",
+   "aliases": [
+    "Barbara Huberman Liskov",
+    "Liskov"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "common"
+  },
+  {
+   "name": "Jean Bartik",
+   "aliases": [
+    "Betty Jean Bartik",
+    "Betty Jennings",
+    "Bartik"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "common"
+  },
+  {
+   "name": "Betty Holberton",
+   "aliases": [
+    "Frances Elizabeth Holberton",
+    "Betty Snyder",
+    "Holberton"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "mid"
+  },
+  {
+   "name": "Dorothy Vaughan",
+   "aliases": [
+    "Dorothy Jean Johnson Vaughan",
+    "Vaughan"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "mid"
+  },
+  {
+   "name": "Kathleen Booth",
+   "aliases": [
+    "Kathleen Britten",
+    "Kathleen Hylda Valerie Britten",
+    "Booth"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "mid"
+  },
+  {
+   "name": "Kathleen Antonelli",
+   "aliases": [
+    "Kay McNulty",
+    "Kathleen McNulty",
+    "Kay Antonelli",
+    "Antonelli"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "deep"
+  },
+  {
+   "name": "Frances Spence",
+   "aliases": [
+    "Frances Bilas Spence",
+    "Frances Bilas",
+    "Spence"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "deep"
+  },
+  {
+   "name": "Marlyn Meltzer",
+   "aliases": [
+    "Marlyn Wescoff",
+    "Marlyn Wescoff Meltzer",
+    "Meltzer"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "deep"
+  },
+  {
+   "name": "Lois Haibt",
+   "aliases": [
+    "Lois Mitchell Haibt",
+    "Lois Haibt Mitchell",
+    "Haibt"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "deep"
+  },
+  {
+   "name": "Klára Dán von Neumann",
+   "aliases": [
+    "Klara Dan von Neumann",
+    "Klari von Neumann",
+    "Klara von Neumann"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "deep"
+  },
+  {
+   "name": "Mary Coombs",
+   "aliases": [
+    "Mary Blood",
+    "Mary Coombs LEO",
+    "Coombs"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "deep"
+  },
+  {
+   "name": "Adele Mildred Koss",
+   "aliases": [
+    "Adele Koss",
+    "Milly Koss",
+    "Koss"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "deep"
+  },
+  {
+   "name": "Mary Kenneth Keller",
+   "aliases": [
+    "Sister Mary Kenneth Keller",
+    "Keller"
+   ],
+   "sub_kind": "programmers and language designers",
+   "depth": "deep"
+  },
+  {
+   "name": "Shafi Goldwasser",
+   "aliases": [
+    "Goldwasser"
+   ],
+   "sub_kind": "mathematicians and theorists",
+   "depth": "common"
+  },
+  {
+   "name": "Cynthia Dwork",
+   "aliases": [
+    "Dwork"
+   ],
+   "sub_kind": "mathematicians and theorists",
+   "depth": "common"
+  },
+  {
+   "name": "Nancy Lynch",
+   "aliases": [
+    "Nancy Ann Lynch",
+    "Lynch"
+   ],
+   "sub_kind": "mathematicians and theorists",
+   "depth": "mid"
+  },
+  {
+   "name": "Lenore Blum",
+   "aliases": [
+    "Lenore Carol Blum",
+    "Blum"
+   ],
+   "sub_kind": "mathematicians and theorists",
+   "depth": "mid"
+  },
+  {
+   "name": "Evelyn Boyd Granville",
+   "aliases": [
+    "Evelyn Granville",
+    "Evelyn Boyd",
+    "Granville"
+   ],
+   "sub_kind": "mathematicians and theorists",
+   "depth": "mid"
+  },
+  {
+   "name": "Gladys West",
+   "aliases": [
+    "Gladys Mae West",
+    "Gladys B. West",
+    "West"
+   ],
+   "sub_kind": "mathematicians and theorists",
+   "depth": "mid"
+  },
+  {
+   "name": "Gertrude Blanch",
+   "aliases": [
+    "Blanch"
+   ],
+   "sub_kind": "mathematicians and theorists",
+   "depth": "deep"
+  },
+  {
+   "name": "Sheila Greibach",
+   "aliases": [
+    "Sheila A. Greibach",
+    "Greibach"
+   ],
+   "sub_kind": "mathematicians and theorists",
+   "depth": "deep"
+  },
+  {
+   "name": "Tal Rabin",
+   "aliases": [
+    "Rabin Tal"
+   ],
+   "sub_kind": "mathematicians and theorists",
+   "depth": "deep"
+  },
+  {
+   "name": "Joan Feigenbaum",
+   "aliases": [
+    "Feigenbaum"
+   ],
+   "sub_kind": "mathematicians and theorists",
+   "depth": "deep"
+  },
+  {
+   "name": "Éva Tardos",
+   "aliases": [
+    "Eva Tardos",
+    "Tardos"
+   ],
+   "sub_kind": "mathematicians and theorists",
+   "depth": "deep"
+  },
+  {
+   "name": "Radia Perlman",
+   "aliases": [
+    "Radia Joy Perlman",
+    "Mother of the Internet",
+    "Perlman"
+   ],
+   "sub_kind": "hardware and systems engineers",
+   "depth": "common"
+  },
+  {
+   "name": "Sophie Wilson",
+   "aliases": [
+    "Roger Wilson",
+    "Sophie Mary Wilson",
+    "Wilson"
+   ],
+   "sub_kind": "hardware and systems engineers",
+   "depth": "common"
+  },
+  {
+   "name": "Lynn Conway",
+   "aliases": [
+    "Lynn Ann Conway",
+    "Conway"
+   ],
+   "sub_kind": "hardware and systems engineers",
+   "depth": "common"
+  },
+  {
+   "name": "Lisa Su",
+   "aliases": [
+    "Lisa Tzwu-Fang Su",
+    "Su"
+   ],
+   "sub_kind": "hardware and systems engineers",
+   "depth": "common"
+  },
+  {
+   "name": "Mary Allen Wilkes",
+   "aliases": [
+    "Mary Wilkes",
+    "Wilkes"
+   ],
+   "sub_kind": "hardware and systems engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Limor Fried",
+   "aliases": [
+    "Ladyada",
+    "Lady Ada",
+    "Limor Ladyada Fried"
+   ],
+   "sub_kind": "hardware and systems engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Elizabeth Feinler",
+   "aliases": [
+    "Jake Feinler",
+    "Elizabeth J. Feinler",
+    "Feinler"
+   ],
+   "sub_kind": "hardware and systems engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Erna Schneider Hoover",
+   "aliases": [
+    "Erna Hoover",
+    "Erna Schneider",
+    "Hoover"
+   ],
+   "sub_kind": "hardware and systems engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Evelyn Berezin",
+   "aliases": [
+    "Evelyn Berezin word processor",
+    "Berezin"
+   ],
+   "sub_kind": "hardware and systems engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Marian Croak",
+   "aliases": [
+    "Marian Rogers Croak",
+    "Croak"
+   ],
+   "sub_kind": "hardware and systems engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Margaret Hamilton",
+   "aliases": [
+    "Margaret Heafield Hamilton",
+    "Margaret Hamilton Apollo",
+    "Hamilton"
+   ],
+   "sub_kind": "software engineers",
+   "depth": "common"
+  },
+  {
+   "name": "Katie Bouman",
+   "aliases": [
+    "Katherine Bouman",
+    "Katherine L. Bouman",
+    "Bouman"
+   ],
+   "sub_kind": "software engineers",
+   "depth": "common"
+  },
+  {
+   "name": "Adele Goldberg",
+   "aliases": [
+    "Adele Goldberg Smalltalk",
+    "Goldberg"
+   ],
+   "sub_kind": "software engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Mitchell Baker",
+   "aliases": [
+    "Mitchell Baker Mozilla",
+    "Baker"
+   ],
+   "sub_kind": "software engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Mary Shaw",
+   "aliases": [
+    "Mary Shaw software engineering",
+    "Shaw"
+   ],
+   "sub_kind": "software engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Parisa Tabriz",
+   "aliases": [
+    "Security Princess",
+    "Tabriz"
+   ],
+   "sub_kind": "software engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Joanna Rutkowska",
+   "aliases": [
+    "Rutkowska",
+    "Joanna Rutkowska Qubes"
+   ],
+   "sub_kind": "software engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Frances Allen",
+   "aliases": [
+    "Frances Elizabeth Allen",
+    "Fran Allen",
+    "Allen"
+   ],
+   "sub_kind": "researchers",
+   "depth": "common"
+  },
+  {
+   "name": "Fei-Fei Li",
+   "aliases": [
+    "Fei Fei Li",
+    "Feifei Li",
+    "Li Fei-Fei"
+   ],
+   "sub_kind": "researchers",
+   "depth": "common"
+  },
+  {
+   "name": "Karen Spärck Jones",
+   "aliases": [
+    "Karen Sparck Jones",
+    "Spärck Jones",
+    "Sparck Jones"
+   ],
+   "sub_kind": "researchers",
+   "depth": "mid"
+  },
+  {
+   "name": "Anita Borg",
+   "aliases": [
+    "Anita Borg Institute founder",
+    "Borg"
+   ],
+   "sub_kind": "researchers",
+   "depth": "mid"
+  },
+  {
+   "name": "Daphne Koller",
+   "aliases": [
+    "Koller",
+    "Daphne Koller Coursera"
+   ],
+   "sub_kind": "researchers",
+   "depth": "mid"
+  },
+  {
+   "name": "Joy Buolamwini",
+   "aliases": [
+    "Buolamwini",
+    "Poet of Code"
+   ],
+   "sub_kind": "researchers",
+   "depth": "mid"
+  },
+  {
+   "name": "Timnit Gebru",
+   "aliases": [
+    "Gebru"
+   ],
+   "sub_kind": "researchers",
+   "depth": "mid"
+  },
+  {
+   "name": "Cynthia Breazeal",
+   "aliases": [
+    "Breazeal",
+    "Cynthia Lynn Breazeal"
+   ],
+   "sub_kind": "researchers",
+   "depth": "mid"
+  },
+  {
+   "name": "Rosalind Picard",
+   "aliases": [
+    "Rosalind W. Picard",
+    "Picard"
+   ],
+   "sub_kind": "researchers",
+   "depth": "mid"
+  },
+  {
+   "name": "Jeannette Wing",
+   "aliases": [
+    "Jeannette M. Wing",
+    "Wing"
+   ],
+   "sub_kind": "researchers",
+   "depth": "mid"
+  },
+  {
+   "name": "Ruzena Bajcsy",
+   "aliases": [
+    "Ruzena Bajcsy robotics",
+    "Bajcsy"
+   ],
+   "sub_kind": "researchers",
+   "depth": "deep"
+  },
+  {
+   "name": "Jennifer Widom",
+   "aliases": [
+    "Widom"
+   ],
+   "sub_kind": "researchers",
+   "depth": "deep"
+  },
+  {
+   "name": "Margo Seltzer",
+   "aliases": [
+    "Margo I. Seltzer",
+    "Seltzer"
+   ],
+   "sub_kind": "researchers",
+   "depth": "deep"
+  },
+  {
+   "name": "Lixia Zhang",
+   "aliases": [
+    "Zhang Lixia"
+   ],
+   "sub_kind": "researchers",
+   "depth": "deep"
+  },
+  {
+   "name": "Regina Barzilay",
+   "aliases": [
+    "Barzilay"
+   ],
+   "sub_kind": "researchers",
+   "depth": "deep"
+  }
+ ]
+}

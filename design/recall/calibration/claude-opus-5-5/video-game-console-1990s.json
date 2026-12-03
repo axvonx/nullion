@@ -3,7 +3,7 @@
  "writer": "claude-opus-5-5",
  "prompt": "Name a video game console from the 1990s",
  "probe_size": 36,
- "head_how": "32 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "31 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "Super Nintendo Entertainment System",
   "Nintendo 64",
@@ -19,7 +19,6 @@
   "WonderSwan",
   "Tiger Game.com",
   "Watara Supervision",
-  "Game Master",
   "Tiger R-Zone",
   "3DO Interactive Multiplayer",
   "Philips CD-i",
@@ -39,12 +38,11 @@
   "Commodore 64 Games System"
  ],
  "head_missing": [
-  "Game Master",
   "Tiger R-Zone",
   "Commodore CDTV",
   "Commodore 64 Games System"
  ],
- "share": 0.875,
+ "share": 0.903,
  "all_share": 0.861,
  "probe": [
   {

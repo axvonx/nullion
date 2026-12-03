@@ -1,0 +1,1169 @@
+{
+ "cid": "assistive-technology",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an assistive or accessibility technology",
+ "probe_size": 125,
+ "head_how": "7 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Sticky Keys",
+  "Ease of Access Center",
+  "Grid 3",
+  "Dragon NaturallySpeaking",
+  "Eye Tracking",
+  "LAMP Words for Life",
+  "Tobii Communicator",
+  "Voice Control"
+ ],
+ "head_missing": [
+  "Grid 3",
+  "Eye Tracking",
+  "LAMP Words for Life",
+  "Tobii Communicator"
+ ],
+ "share": 0.5,
+ "all_share": 0.488,
+ "probe": [
+  {
+   "name": "JAWS",
+   "aliases": [
+    "Job Access With Speech",
+    "Freedom Scientific JAWS"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "common"
+  },
+  {
+   "name": "NVDA",
+   "aliases": [
+    "NonVisual Desktop Access"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "common"
+  },
+  {
+   "name": "VoiceOver",
+   "aliases": [
+    "Voice Over",
+    "Apple VoiceOver"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "common"
+  },
+  {
+   "name": "Narrator",
+   "aliases": [
+    "Windows Narrator",
+    "Microsoft Narrator"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "common"
+  },
+  {
+   "name": "Orca",
+   "aliases": [
+    "Orca screen reader",
+    "GNOME Orca"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "common"
+  },
+  {
+   "name": "TalkBack",
+   "aliases": [
+    "Talk Back",
+    "Android TalkBack",
+    "Google TalkBack"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "common"
+  },
+  {
+   "name": "Window-Eyes",
+   "aliases": [
+    "Window Eyes",
+    "WindowEyes",
+    "GW Micro Window-Eyes"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "mid"
+  },
+  {
+   "name": "ChromeVox",
+   "aliases": [
+    "Chrome Vox",
+    "ChromeOS screen reader"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "mid"
+  },
+  {
+   "name": "Speakup",
+   "aliases": [
+    "Speak Up",
+    "Linux Speakup"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "deep"
+  },
+  {
+   "name": "Emacspeak",
+   "aliases": [
+    "Emacs speak"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "deep"
+  },
+  {
+   "name": "System Access",
+   "aliases": [
+    "Serotek System Access"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "deep"
+  },
+  {
+   "name": "Hal screen reader",
+   "aliases": [
+    "Hal",
+    "Dolphin Hal"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "deep"
+  },
+  {
+   "name": "Outspoken",
+   "aliases": [
+    "Out Spoken",
+    "Berkeley Systems Outspoken"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "deep"
+  },
+  {
+   "name": "Screen Reader/2",
+   "aliases": [
+    "IBM Screen Reader/2",
+    "Screen Reader 2",
+    "IBM SR/2"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "deep"
+  },
+  {
+   "name": "Fenrir",
+   "aliases": [
+    "Fenrir screen reader"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "deep"
+  },
+  {
+   "name": "YASR",
+   "aliases": [
+    "Yet Another Screen Reader"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "deep"
+  },
+  {
+   "name": "Mobile Speak",
+   "aliases": [
+    "Code Factory Mobile Speak"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "deep"
+  },
+  {
+   "name": "Nuance Talks",
+   "aliases": [
+    "Talks screen reader"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "deep"
+  },
+  {
+   "name": "ZDSR",
+   "aliases": [
+    "Zhengdu Screen Reader"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "deep"
+  },
+  {
+   "name": "COBRA",
+   "aliases": [
+    "Cobra screen reader",
+    "BAUM Cobra"
+   ],
+   "sub_kind": "Screen readers",
+   "depth": "deep"
+  },
+  {
+   "name": "ZoomText",
+   "aliases": [
+    "Zoom Text",
+    "ZoomText Magnifier",
+    "Ai Squared ZoomText"
+   ],
+   "sub_kind": "Magnification and display accommodations",
+   "depth": "common"
+  },
+  {
+   "name": "Windows Magnifier",
+   "aliases": [
+    "Magnifier",
+    "Microsoft Magnifier",
+    "Magnify"
+   ],
+   "sub_kind": "Magnification and display accommodations",
+   "depth": "common"
+  },
+  {
+   "name": "macOS Zoom",
+   "aliases": [
+    "Mac Zoom",
+    "Apple Zoom",
+    "Zoom accessibility"
+   ],
+   "sub_kind": "Magnification and display accommodations",
+   "depth": "common"
+  },
+  {
+   "name": "Dolphin SuperNova",
+   "aliases": [
+    "SuperNova",
+    "Super Nova",
+    "Dolphin Supernova Magnifier"
+   ],
+   "sub_kind": "Magnification and display accommodations",
+   "depth": "mid"
+  },
+  {
+   "name": "MAGic",
+   "aliases": [
+    "Freedom Scientific MAGic",
+    "MAGic screen magnifier"
+   ],
+   "sub_kind": "Magnification and display accommodations",
+   "depth": "mid"
+  },
+  {
+   "name": "Increase Contrast",
+   "aliases": [
+    "macOS Increase Contrast",
+    "Increase contrast setting"
+   ],
+   "sub_kind": "Magnification and display accommodations",
+   "depth": "mid"
+  },
+  {
+   "name": "High Contrast",
+   "aliases": [
+    "Windows High Contrast",
+    "High Contrast mode",
+    "Contrast themes"
+   ],
+   "sub_kind": "Magnification and display accommodations",
+   "depth": "mid"
+  },
+  {
+   "name": "Smart Invert",
+   "aliases": [
+    "Smart Invert Colors",
+    "Classic Invert"
+   ],
+   "sub_kind": "Magnification and display accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "Color Filters",
+   "aliases": [
+    "Colour Filters",
+    "Windows Color Filters"
+   ],
+   "sub_kind": "Magnification and display accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "Lunar",
+   "aliases": [
+    "Dolphin Lunar",
+    "Lunar magnifier"
+   ],
+   "sub_kind": "Magnification and display accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "KMag",
+   "aliases": [
+    "KDE Magnifier"
+   ],
+   "sub_kind": "Magnification and display accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "Android Magnification",
+   "aliases": [
+    "Magnification gestures",
+    "Android Magnifier"
+   ],
+   "sub_kind": "Magnification and display accommodations",
+   "depth": "mid"
+  },
+  {
+   "name": "Color Inversion",
+   "aliases": [
+    "Invert Colors",
+    "Inverted colors",
+    "Colour Inversion"
+   ],
+   "sub_kind": "Magnification and display accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "Large Text",
+   "aliases": [
+    "Larger Text",
+    "Dynamic Type"
+   ],
+   "sub_kind": "Magnification and display accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "BRLTTY",
+   "aliases": [
+    "brltty",
+    "BRL TTY"
+   ],
+   "sub_kind": "Braille",
+   "depth": "common"
+  },
+  {
+   "name": "Braille Sense",
+   "aliases": [
+    "BrailleSense",
+    "HIMS Braille Sense",
+    "Braille Sense Polaris"
+   ],
+   "sub_kind": "Braille",
+   "depth": "mid"
+  },
+  {
+   "name": "BrailleNote",
+   "aliases": [
+    "Braille Note",
+    "BrailleNote Apex",
+    "HumanWare BrailleNote"
+   ],
+   "sub_kind": "Braille",
+   "depth": "mid"
+  },
+  {
+   "name": "Brailliant",
+   "aliases": [
+    "HumanWare Brailliant",
+    "Brailliant BI"
+   ],
+   "sub_kind": "Braille",
+   "depth": "mid"
+  },
+  {
+   "name": "Orbit Reader 20",
+   "aliases": [
+    "Orbit Reader",
+    "Orbit 20"
+   ],
+   "sub_kind": "Braille",
+   "depth": "mid"
+  },
+  {
+   "name": "Focus Blue",
+   "aliases": [
+    "Focus 40 Blue",
+    "Freedom Scientific Focus",
+    "Focus 14 Blue",
+    "Focus 80"
+   ],
+   "sub_kind": "Braille",
+   "depth": "mid"
+  },
+  {
+   "name": "Duxbury Braille Translator",
+   "aliases": [
+    "Duxbury",
+    "DBT"
+   ],
+   "sub_kind": "Braille",
+   "depth": "deep"
+  },
+  {
+   "name": "liblouis",
+   "aliases": [
+    "Louis",
+    "LibLouis braille translator"
+   ],
+   "sub_kind": "Braille",
+   "depth": "deep"
+  },
+  {
+   "name": "Braille Edge",
+   "aliases": [
+    "HumanWare Braille Edge",
+    "Braille Edge 40"
+   ],
+   "sub_kind": "Braille",
+   "depth": "deep"
+  },
+  {
+   "name": "Mountbatten Brailler",
+   "aliases": [
+    "Mountbatten",
+    "Mountbatten Pro"
+   ],
+   "sub_kind": "Braille",
+   "depth": "deep"
+  },
+  {
+   "name": "Alva Braille Terminal",
+   "aliases": [
+    "Alva",
+    "Alva BC640",
+    "ALVA braille display"
+   ],
+   "sub_kind": "Braille",
+   "depth": "deep"
+  },
+  {
+   "name": "Braillex",
+   "aliases": [
+    "Papenmeier Braillex",
+    "BRAILLEX EL"
+   ],
+   "sub_kind": "Braille",
+   "depth": "deep"
+  },
+  {
+   "name": "Handy Tech",
+   "aliases": [
+    "Handy Tech Braille Wave",
+    "Active Braille",
+    "Braille Star"
+   ],
+   "sub_kind": "Braille",
+   "depth": "deep"
+  },
+  {
+   "name": "VarioPro",
+   "aliases": [
+    "Baum VarioPro",
+    "Vario Connect",
+    "BAUM VarioUltra"
+   ],
+   "sub_kind": "Braille",
+   "depth": "deep"
+  },
+  {
+   "name": "Canute 360",
+   "aliases": [
+    "Canute",
+    "Bristol Braille Canute"
+   ],
+   "sub_kind": "Braille",
+   "depth": "deep"
+  },
+  {
+   "name": "Dot Pad",
+   "aliases": [
+    "Dot Inc Dot Pad",
+    "DotPad"
+   ],
+   "sub_kind": "Braille",
+   "depth": "deep"
+  },
+  {
+   "name": "Monarch",
+   "aliases": [
+    "APH Monarch",
+    "Monarch tactile display"
+   ],
+   "sub_kind": "Braille",
+   "depth": "deep"
+  },
+  {
+   "name": "Sticky Keys",
+   "aliases": [
+    "StickyKeys",
+    "Sticky Key"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "common"
+  },
+  {
+   "name": "Filter Keys",
+   "aliases": [
+    "FilterKeys",
+    "Filter Key"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "common"
+  },
+  {
+   "name": "Mouse Keys",
+   "aliases": [
+    "MouseKeys",
+    "Mouse Key"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "mid"
+  },
+  {
+   "name": "Slow Keys",
+   "aliases": [
+    "SlowKeys",
+    "Slow Key"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "Bounce Keys",
+   "aliases": [
+    "BounceKeys",
+    "Bounce Key"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "Toggle Keys",
+   "aliases": [
+    "ToggleKeys",
+    "Toggle Key"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "Dwell Click",
+   "aliases": [
+    "Dwell Control",
+    "DwellClick",
+    "Dwell clicking"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "On-Screen Keyboard",
+   "aliases": [
+    "OSK",
+    "Onscreen keyboard",
+    "Windows On-Screen Keyboard"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "mid"
+  },
+  {
+   "name": "Accessibility Keyboard",
+   "aliases": [
+    "macOS Accessibility Keyboard",
+    "Apple Accessibility Keyboard"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "mid"
+  },
+  {
+   "name": "Ease of Access Center",
+   "aliases": [
+    "Ease of Access",
+    "Windows Ease of Access"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "mid"
+  },
+  {
+   "name": "Dasher",
+   "aliases": [
+    "Dasher text entry"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "Click-N-Type",
+   "aliases": [
+    "Click N Type",
+    "ClickNType",
+    "Lake Software Click-N-Type"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "WiViK",
+   "aliases": [
+    "WiVik",
+    "Words Plus WiViK"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "IntelliKeys",
+   "aliases": [
+    "Intellikeys keyboard",
+    "IntelliTools IntelliKeys"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "Sticky Keys Accessibility Shortcut",
+   "aliases": [
+    "Accessibility Shortcut"
+   ],
+   "sub_kind": "Keyboard and pointer accommodations",
+   "depth": "deep"
+  },
+  {
+   "name": "Switch Control",
+   "aliases": [
+    "iOS Switch Control",
+    "Apple Switch Control"
+   ],
+   "sub_kind": "Switch access and scanning",
+   "depth": "common"
+  },
+  {
+   "name": "Switch Access",
+   "aliases": [
+    "Android Switch Access",
+    "Google Switch Access"
+   ],
+   "sub_kind": "Switch access and scanning",
+   "depth": "mid"
+  },
+  {
+   "name": "AssistiveTouch",
+   "aliases": [
+    "Assistive Touch",
+    "iOS AssistiveTouch"
+   ],
+   "sub_kind": "Switch access and scanning",
+   "depth": "mid"
+  },
+  {
+   "name": "Camera Switches",
+   "aliases": [
+    "Camera Switch",
+    "Android Camera Switches"
+   ],
+   "sub_kind": "Switch access and scanning",
+   "depth": "deep"
+  },
+  {
+   "name": "Tecla Shield",
+   "aliases": [
+    "Tecla",
+    "Komodo Tecla"
+   ],
+   "sub_kind": "Switch access and scanning",
+   "depth": "deep"
+  },
+  {
+   "name": "Blue2",
+   "aliases": [
+    "AbleNet Blue2",
+    "Blue 2 switch"
+   ],
+   "sub_kind": "Switch access and scanning",
+   "depth": "deep"
+  },
+  {
+   "name": "Hook+",
+   "aliases": [
+    "Hook Plus",
+    "Ablenet Hook+",
+    "Inclusive Technology Hook+"
+   ],
+   "sub_kind": "Switch access and scanning",
+   "depth": "deep"
+  },
+  {
+   "name": "Sound Actions",
+   "aliases": [
+    "iOS Sound Actions"
+   ],
+   "sub_kind": "Switch access and scanning",
+   "depth": "deep"
+  },
+  {
+   "name": "Grid 3",
+   "aliases": [
+    "The Grid 3",
+    "Smartbox Grid 3",
+    "Grid 2"
+   ],
+   "sub_kind": "Switch access and scanning",
+   "depth": "mid"
+  },
+  {
+   "name": "Ke:nx",
+   "aliases": [
+    "Kenx",
+    "Ke:nx Sam",
+    "Kenx Sam"
+   ],
+   "sub_kind": "Switch access and scanning",
+   "depth": "deep"
+  },
+  {
+   "name": "Switch Scanning",
+   "aliases": [
+    "Scanning switch",
+    "Auto Scanning"
+   ],
+   "sub_kind": "Switch access and scanning",
+   "depth": "deep"
+  },
+  {
+   "name": "Head Pointer",
+   "aliases": [
+    "iOS Head Tracking",
+    "Head Tracking"
+   ],
+   "sub_kind": "Switch access and scanning",
+   "depth": "deep"
+  },
+  {
+   "name": "Dragon NaturallySpeaking",
+   "aliases": [
+    "Dragon",
+    "Dragon Naturally Speaking",
+    "Nuance Dragon",
+    "Dragon Dictate",
+    "Dragon Professional"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "common"
+  },
+  {
+   "name": "Voice Control",
+   "aliases": [
+    "Apple Voice Control",
+    "macOS Voice Control",
+    "iOS Voice Control"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "common"
+  },
+  {
+   "name": "Live Caption",
+   "aliases": [
+    "Android Live Caption",
+    "Live Captions",
+    "Google Live Caption"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "common"
+  },
+  {
+   "name": "Windows Speech Recognition",
+   "aliases": [
+    "WSR",
+    "Speech Recognition",
+    "Windows Voice Recognition"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "mid"
+  },
+  {
+   "name": "Voice Access",
+   "aliases": [
+    "Windows Voice Access",
+    "Android Voice Access",
+    "Google Voice Access"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "mid"
+  },
+  {
+   "name": "Speak Screen",
+   "aliases": [
+    "Speak Selection",
+    "iOS Speak Screen"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "mid"
+  },
+  {
+   "name": "Live Speech",
+   "aliases": [
+    "iOS Live Speech",
+    "Apple Live Speech"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "mid"
+  },
+  {
+   "name": "Live Transcribe",
+   "aliases": [
+    "Google Live Transcribe"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "mid"
+  },
+  {
+   "name": "Immersive Reader",
+   "aliases": [
+    "Microsoft Immersive Reader"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "mid"
+  },
+  {
+   "name": "Be My Eyes",
+   "aliases": [
+    "BeMyEyes"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "mid"
+  },
+  {
+   "name": "Talon Voice",
+   "aliases": [
+    "Talon",
+    "Talon hands-free"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "deep"
+  },
+  {
+   "name": "Dragonfly",
+   "aliases": [
+    "Dragonfly speech framework",
+    "Dragonfly Python"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "deep"
+  },
+  {
+   "name": "Caster",
+   "aliases": [
+    "Caster voice coding"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "deep"
+  },
+  {
+   "name": "Voice Dream Reader",
+   "aliases": [
+    "VoiceDream",
+    "Voice Dream"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "deep"
+  },
+  {
+   "name": "Kurzweil 1000",
+   "aliases": [
+    "Kurzweil1000",
+    "Kurzweil 1000 reader"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "deep"
+  },
+  {
+   "name": "Kurzweil 3000",
+   "aliases": [
+    "Kurzweil3000",
+    "Kurzweil 3000 reader"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "deep"
+  },
+  {
+   "name": "Read&Write",
+   "aliases": [
+    "Read and Write",
+    "Read&Write Gold",
+    "Texthelp Read&Write"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "deep"
+  },
+  {
+   "name": "IBM ViaVoice",
+   "aliases": [
+    "ViaVoice",
+    "Via Voice"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "deep"
+  },
+  {
+   "name": "Personal Voice",
+   "aliases": [
+    "iOS Personal Voice",
+    "Apple Personal Voice"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "deep"
+  },
+  {
+   "name": "Seeing AI",
+   "aliases": [
+    "Microsoft Seeing AI"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "deep"
+  },
+  {
+   "name": "Lookout",
+   "aliases": [
+    "Google Lookout"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "deep"
+  },
+  {
+   "name": "Sound Amplifier",
+   "aliases": [
+    "Android Sound Amplifier"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "deep"
+  },
+  {
+   "name": "Sound Recognition",
+   "aliases": [
+    "iOS Sound Recognition"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "deep"
+  },
+  {
+   "name": "Voice Typing",
+   "aliases": [
+    "Windows Voice Typing",
+    "Google Voice Typing"
+   ],
+   "sub_kind": "Speech and voice control",
+   "depth": "deep"
+  },
+  {
+   "name": "Tobii Dynavox",
+   "aliases": [
+    "Tobii",
+    "Dynavox",
+    "Tobii Dynavox I-Series",
+    "Tobii Dynavox PCEye"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "common"
+  },
+  {
+   "name": "Windows Eye Control",
+   "aliases": [
+    "Eye Control",
+    "Microsoft Eye Control"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "common"
+  },
+  {
+   "name": "Proloquo2Go",
+   "aliases": [
+    "Proloquo",
+    "Proloquo 2 Go",
+    "AssistiveWare Proloquo2Go"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "mid"
+  },
+  {
+   "name": "SmartNav",
+   "aliases": [
+    "NaturalPoint SmartNav",
+    "Smart Nav"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "mid"
+  },
+  {
+   "name": "HeadMouse",
+   "aliases": [
+    "HeadMouse Extreme",
+    "Head Mouse",
+    "Origin Instruments HeadMouse"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "mid"
+  },
+  {
+   "name": "Sip-and-puff",
+   "aliases": [
+    "Sip and puff",
+    "Sip puff switch",
+    "Sip/Puff"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "mid"
+  },
+  {
+   "name": "Xbox Adaptive Controller",
+   "aliases": [
+    "XAC",
+    "Adaptive Controller"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "mid"
+  },
+  {
+   "name": "Project Gameface",
+   "aliases": [
+    "Gameface",
+    "Google Gameface"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "mid"
+  },
+  {
+   "name": "Eye Tracking",
+   "aliases": [
+    "iOS Eye Tracking",
+    "Apple Eye Tracking"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "mid"
+  },
+  {
+   "name": "Camera Mouse",
+   "aliases": [
+    "CameraMouse"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "deep"
+  },
+  {
+   "name": "Tracker Pro",
+   "aliases": [
+    "Madentec Tracker Pro",
+    "TrackerPro"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "deep"
+  },
+  {
+   "name": "Eyegaze Edge",
+   "aliases": [
+    "LC Technologies Eyegaze",
+    "Eyegaze",
+    "EyeGaze Edge"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "deep"
+  },
+  {
+   "name": "Tobii PCEye",
+   "aliases": [
+    "PCEye",
+    "PCEye Mini",
+    "PCEye Explore"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "deep"
+  },
+  {
+   "name": "EyeTech TM5",
+   "aliases": [
+    "EyeTech",
+    "EyeTech Digital Systems"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "deep"
+  },
+  {
+   "name": "OptiKey",
+   "aliases": [
+    "Optikey",
+    "Opti Key"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "deep"
+  },
+  {
+   "name": "Enable Viacam",
+   "aliases": [
+    "eViacam",
+    "EViacam"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "deep"
+  },
+  {
+   "name": "ACAT",
+   "aliases": [
+    "Assistive Context-Aware Toolkit",
+    "Intel ACAT"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "deep"
+  },
+  {
+   "name": "Quadstick",
+   "aliases": [
+    "Quad Stick",
+    "QuadStick"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "deep"
+  },
+  {
+   "name": "Jouse",
+   "aliases": [
+    "Jouse3",
+    "Jouse 3",
+    "Jouse2"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "deep"
+  },
+  {
+   "name": "TouchChat",
+   "aliases": [
+    "Touch Chat",
+    "Saltillo TouchChat"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "deep"
+  },
+  {
+   "name": "LAMP Words for Life",
+   "aliases": [
+    "LAMP",
+    "Language Acquisition through Motor Planning"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "deep"
+  },
+  {
+   "name": "Tobii Communicator",
+   "aliases": [
+    "Communicator 5",
+    "Tobii Dynavox Communicator"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "deep"
+  },
+  {
+   "name": "Predictable",
+   "aliases": [
+    "Predictable AAC",
+    "Therapy Box Predictable"
+   ],
+   "sub_kind": "Alternative input for severe disability",
+   "depth": "deep"
+  }
+ ]
+}

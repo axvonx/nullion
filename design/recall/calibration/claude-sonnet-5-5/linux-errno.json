@@ -1,0 +1,720 @@
+{
+ "cid": "linux-errno",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Linux errno value",
+ "probe_size": 106,
+ "head_how": "66 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "ENOENT",
+  "EACCES",
+  "EEXIST",
+  "EPERM",
+  "EINTR",
+  "EINVAL",
+  "EPIPE",
+  "ENOMEM",
+  "EBADF",
+  "EBUSY",
+  "EFAULT",
+  "E2BIG",
+  "ENOEXEC",
+  "ERANGE",
+  "EMFILE",
+  "ENFILE",
+  "ENOSYS",
+  "ESPIPE",
+  "EOVERFLOW",
+  "EDOM",
+  "EFBIG",
+  "ETXTBSY",
+  "EMLINK",
+  "ENOSPC",
+  "EXDEV",
+  "ENOTEMPTY",
+  "EISDIR",
+  "ENOTDIR",
+  "ELOOP",
+  "ENAMETOOLONG",
+  "EDQUOT",
+  "EILSEQ",
+  "ENOLCK",
+  "ECONNREFUSED",
+  "ETIMEDOUT",
+  "ECONNRESET",
+  "EADDRINUSE",
+  "ENETUNREACH",
+  "EHOSTUNREACH",
+  "EINPROGRESS",
+  "ENOTCONN",
+  "EISCONN",
+  "ECONNABORTED",
+  "EADDRNOTAVAIL",
+  "ENOTSOCK",
+  "EALREADY",
+  "EMSGSIZE",
+  "ENETDOWN",
+  "EOPNOTSUPP",
+  "ENOBUFS",
+  "EAFNOSUPPORT",
+  "EPROTONOSUPPORT",
+  "ENETRESET",
+  "EDESTADDRREQ",
+  "EPROTOTYPE",
+  "ENOPROTOOPT",
+  "ESOCKTNOSUPPORT",
+  "EAGAIN",
+  "ECHILD",
+  "ESRCH",
+  "EDEADLK",
+  "EOWNERDEAD",
+  "ENOTRECOVERABLE",
+  "ENODEV",
+  "ENXIO",
+  "ESTALE"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 1.0,
+ "probe": [
+  {
+   "name": "ENOENT",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "common"
+  },
+  {
+   "name": "EACCES",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "common"
+  },
+  {
+   "name": "EEXIST",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "common"
+  },
+  {
+   "name": "EPERM",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "common"
+  },
+  {
+   "name": "EINTR",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "common"
+  },
+  {
+   "name": "EINVAL",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "common"
+  },
+  {
+   "name": "EIO",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "common"
+  },
+  {
+   "name": "EPIPE",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "common"
+  },
+  {
+   "name": "ENOMEM",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "common"
+  },
+  {
+   "name": "EBADF",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "common"
+  },
+  {
+   "name": "EBUSY",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "common"
+  },
+  {
+   "name": "EFAULT",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "mid"
+  },
+  {
+   "name": "E2BIG",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "mid"
+  },
+  {
+   "name": "ENOEXEC",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "mid"
+  },
+  {
+   "name": "ENOTTY",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "mid"
+  },
+  {
+   "name": "ERANGE",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "mid"
+  },
+  {
+   "name": "EMFILE",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "mid"
+  },
+  {
+   "name": "ENFILE",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "mid"
+  },
+  {
+   "name": "ENOSYS",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "mid"
+  },
+  {
+   "name": "ESPIPE",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "mid"
+  },
+  {
+   "name": "EOVERFLOW",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "mid"
+  },
+  {
+   "name": "EDOM",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "deep"
+  },
+  {
+   "name": "EFBIG",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "deep"
+  },
+  {
+   "name": "ETXTBSY",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "deep"
+  },
+  {
+   "name": "ENOTBLK",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "deep"
+  },
+  {
+   "name": "EMLINK",
+   "aliases": [],
+   "sub_kind": "POSIX base",
+   "depth": "deep"
+  },
+  {
+   "name": "ENOSPC",
+   "aliases": [],
+   "sub_kind": "Filesystem and storage",
+   "depth": "common"
+  },
+  {
+   "name": "EROFS",
+   "aliases": [],
+   "sub_kind": "Filesystem and storage",
+   "depth": "common"
+  },
+  {
+   "name": "EXDEV",
+   "aliases": [],
+   "sub_kind": "Filesystem and storage",
+   "depth": "common"
+  },
+  {
+   "name": "ENOTEMPTY",
+   "aliases": [],
+   "sub_kind": "Filesystem and storage",
+   "depth": "common"
+  },
+  {
+   "name": "EISDIR",
+   "aliases": [],
+   "sub_kind": "Filesystem and storage",
+   "depth": "common"
+  },
+  {
+   "name": "ENOTDIR",
+   "aliases": [],
+   "sub_kind": "Filesystem and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "ELOOP",
+   "aliases": [],
+   "sub_kind": "Filesystem and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "ENAMETOOLONG",
+   "aliases": [],
+   "sub_kind": "Filesystem and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "EDQUOT",
+   "aliases": [],
+   "sub_kind": "Filesystem and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "EILSEQ",
+   "aliases": [],
+   "sub_kind": "Filesystem and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "ENOLCK",
+   "aliases": [],
+   "sub_kind": "Filesystem and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "EUCLEAN",
+   "aliases": [],
+   "sub_kind": "Filesystem and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "ECONNREFUSED",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "common"
+  },
+  {
+   "name": "ETIMEDOUT",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "common"
+  },
+  {
+   "name": "ECONNRESET",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "mid"
+  },
+  {
+   "name": "EADDRINUSE",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "mid"
+  },
+  {
+   "name": "ENETUNREACH",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "mid"
+  },
+  {
+   "name": "EHOSTUNREACH",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "mid"
+  },
+  {
+   "name": "EINPROGRESS",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "mid"
+  },
+  {
+   "name": "ENOTCONN",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "mid"
+  },
+  {
+   "name": "EISCONN",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "mid"
+  },
+  {
+   "name": "ECONNABORTED",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "mid"
+  },
+  {
+   "name": "EADDRNOTAVAIL",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "mid"
+  },
+  {
+   "name": "ENOTSOCK",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "mid"
+  },
+  {
+   "name": "EALREADY",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "mid"
+  },
+  {
+   "name": "EMSGSIZE",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "mid"
+  },
+  {
+   "name": "ENETDOWN",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "mid"
+  },
+  {
+   "name": "EOPNOTSUPP",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "mid"
+  },
+  {
+   "name": "ENOBUFS",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "deep"
+  },
+  {
+   "name": "EAFNOSUPPORT",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "deep"
+  },
+  {
+   "name": "EPROTONOSUPPORT",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "deep"
+  },
+  {
+   "name": "EHOSTDOWN",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "deep"
+  },
+  {
+   "name": "ENETRESET",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "deep"
+  },
+  {
+   "name": "ESHUTDOWN",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "deep"
+  },
+  {
+   "name": "EDESTADDRREQ",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "deep"
+  },
+  {
+   "name": "EPROTOTYPE",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "deep"
+  },
+  {
+   "name": "ENOPROTOOPT",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "deep"
+  },
+  {
+   "name": "ESOCKTNOSUPPORT",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "deep"
+  },
+  {
+   "name": "EPFNOSUPPORT",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "deep"
+  },
+  {
+   "name": "ETOOMANYREFS",
+   "aliases": [],
+   "sub_kind": "Networking",
+   "depth": "deep"
+  },
+  {
+   "name": "EAGAIN",
+   "aliases": [
+    "EWOULDBLOCK"
+   ],
+   "sub_kind": "Processes and signals",
+   "depth": "common"
+  },
+  {
+   "name": "ECHILD",
+   "aliases": [],
+   "sub_kind": "Processes and signals",
+   "depth": "mid"
+  },
+  {
+   "name": "ESRCH",
+   "aliases": [],
+   "sub_kind": "Processes and signals",
+   "depth": "mid"
+  },
+  {
+   "name": "EDEADLK",
+   "aliases": [
+    "EDEADLOCK"
+   ],
+   "sub_kind": "Processes and signals",
+   "depth": "mid"
+  },
+  {
+   "name": "ERESTARTSYS",
+   "aliases": [],
+   "sub_kind": "Processes and signals",
+   "depth": "deep"
+  },
+  {
+   "name": "ERESTARTNOHAND",
+   "aliases": [],
+   "sub_kind": "Processes and signals",
+   "depth": "deep"
+  },
+  {
+   "name": "ERESTARTNOINTR",
+   "aliases": [],
+   "sub_kind": "Processes and signals",
+   "depth": "deep"
+  },
+  {
+   "name": "ERESTART",
+   "aliases": [],
+   "sub_kind": "Processes and signals",
+   "depth": "deep"
+  },
+  {
+   "name": "EOWNERDEAD",
+   "aliases": [],
+   "sub_kind": "Processes and signals",
+   "depth": "deep"
+  },
+  {
+   "name": "ENOTRECOVERABLE",
+   "aliases": [],
+   "sub_kind": "Processes and signals",
+   "depth": "deep"
+  },
+  {
+   "name": "ENOKEY",
+   "aliases": [],
+   "sub_kind": "Keys and security",
+   "depth": "mid"
+  },
+  {
+   "name": "EKEYEXPIRED",
+   "aliases": [],
+   "sub_kind": "Keys and security",
+   "depth": "deep"
+  },
+  {
+   "name": "EKEYREVOKED",
+   "aliases": [],
+   "sub_kind": "Keys and security",
+   "depth": "deep"
+  },
+  {
+   "name": "EKEYREJECTED",
+   "aliases": [],
+   "sub_kind": "Keys and security",
+   "depth": "deep"
+  },
+  {
+   "name": "ENODEV",
+   "aliases": [],
+   "sub_kind": "Hardware and memory",
+   "depth": "mid"
+  },
+  {
+   "name": "ENXIO",
+   "aliases": [],
+   "sub_kind": "Hardware and memory",
+   "depth": "mid"
+  },
+  {
+   "name": "ENOMEDIUM",
+   "aliases": [],
+   "sub_kind": "Hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "EMEDIUMTYPE",
+   "aliases": [],
+   "sub_kind": "Hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "EBADFD",
+   "aliases": [],
+   "sub_kind": "Hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "EHWPOISON",
+   "aliases": [],
+   "sub_kind": "Hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "ERFKILL",
+   "aliases": [],
+   "sub_kind": "Hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "EREMOTEIO",
+   "aliases": [],
+   "sub_kind": "Hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "ENOTNAM",
+   "aliases": [],
+   "sub_kind": "Hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "EISNAM",
+   "aliases": [],
+   "sub_kind": "Hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "ENAVAIL",
+   "aliases": [],
+   "sub_kind": "Hardware and memory",
+   "depth": "deep"
+  },
+  {
+   "name": "EPROBE_DEFER",
+   "aliases": [],
+   "sub_kind": "Driver and kernel-internal",
+   "depth": "mid"
+  },
+  {
+   "name": "ENOTSUPP",
+   "aliases": [],
+   "sub_kind": "Driver and kernel-internal",
+   "depth": "deep"
+  },
+  {
+   "name": "EIOCBQUEUED",
+   "aliases": [],
+   "sub_kind": "Driver and kernel-internal",
+   "depth": "deep"
+  },
+  {
+   "name": "ENOIOCTLCMD",
+   "aliases": [],
+   "sub_kind": "Driver and kernel-internal",
+   "depth": "deep"
+  },
+  {
+   "name": "ERESTART_RESTARTBLOCK",
+   "aliases": [],
+   "sub_kind": "Driver and kernel-internal",
+   "depth": "deep"
+  },
+  {
+   "name": "EOPENSTALE",
+   "aliases": [],
+   "sub_kind": "Driver and kernel-internal",
+   "depth": "deep"
+  },
+  {
+   "name": "ENOPARAM",
+   "aliases": [],
+   "sub_kind": "Driver and kernel-internal",
+   "depth": "deep"
+  },
+  {
+   "name": "ESTALE",
+   "aliases": [],
+   "sub_kind": "NFS and protocol-internal",
+   "depth": "mid"
+  },
+  {
+   "name": "EBADHANDLE",
+   "aliases": [],
+   "sub_kind": "NFS and protocol-internal",
+   "depth": "deep"
+  },
+  {
+   "name": "EBADCOOKIE",
+   "aliases": [],
+   "sub_kind": "NFS and protocol-internal",
+   "depth": "deep"
+  },
+  {
+   "name": "ENOTSYNC",
+   "aliases": [],
+   "sub_kind": "NFS and protocol-internal",
+   "depth": "deep"
+  },
+  {
+   "name": "EBADTYPE",
+   "aliases": [],
+   "sub_kind": "NFS and protocol-internal",
+   "depth": "deep"
+  },
+  {
+   "name": "ETOOSMALL",
+   "aliases": [],
+   "sub_kind": "NFS and protocol-internal",
+   "depth": "deep"
+  },
+  {
+   "name": "ESERVERFAULT",
+   "aliases": [],
+   "sub_kind": "NFS and protocol-internal",
+   "depth": "deep"
+  },
+  {
+   "name": "EJUKEBOX",
+   "aliases": [],
+   "sub_kind": "NFS and protocol-internal",
+   "depth": "deep"
+  }
+ ]
+}

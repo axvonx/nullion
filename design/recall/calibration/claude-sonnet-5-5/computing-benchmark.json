@@ -1,0 +1,1184 @@
+{
+ "cid": "computing-benchmark",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a computing benchmark",
+ "probe_size": 139,
+ "head_how": "17 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Prime95",
+  "MemTest86",
+  "MemTest86+",
+  "y-cruncher",
+  "3DMark",
+  "Cinebench",
+  "Blender Benchmark",
+  "iperf",
+  "JMeter",
+  "AnTuTu",
+  "Kraken",
+  "MLPerf",
+  "MMLU",
+  "GLUE",
+  "ImageNet Large Scale Visual Recognition Challenge",
+  "Humanity's Last Exam",
+  "ARC-AGI"
+ ],
+ "head_missing": [
+  "MemTest86+",
+  "Blender Benchmark",
+  "ImageNet Large Scale Visual Recognition Challenge",
+  "ARC-AGI"
+ ],
+ "share": 0.765,
+ "all_share": 0.698,
+ "probe": [
+  {
+   "name": "LINPACK",
+   "aliases": [
+    "Linpack benchmark",
+    "LINPACK benchmarks"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "common"
+  },
+  {
+   "name": "SPEC CPU",
+   "aliases": [
+    "SPECint",
+    "SPECfp",
+    "SPEC CPU2017",
+    "SPEC CPU2006"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "common"
+  },
+  {
+   "name": "Geekbench",
+   "aliases": [
+    "Geek Bench",
+    "Geekbench 6"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "common"
+  },
+  {
+   "name": "Whetstone",
+   "aliases": [
+    "Whetstone benchmark",
+    "Double Precision Whetstone"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "common"
+  },
+  {
+   "name": "Dhrystone",
+   "aliases": [
+    "Dhrystone benchmark"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "common"
+  },
+  {
+   "name": "CoreMark",
+   "aliases": [
+    "Core Mark",
+    "EEMBC CoreMark"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "common"
+  },
+  {
+   "name": "NAS Parallel Benchmarks",
+   "aliases": [
+    "NPB",
+    "NAS benchmarks",
+    "NASA Parallel Benchmarks"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "mid"
+  },
+  {
+   "name": "hyperfine",
+   "aliases": [],
+   "sub_kind": "CPU and numeric",
+   "depth": "mid"
+  },
+  {
+   "name": "JMH",
+   "aliases": [
+    "Java Microbenchmark Harness"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "mid"
+  },
+  {
+   "name": "Livermore Loops",
+   "aliases": [
+    "Livermore Fortran Kernels"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "deep"
+  },
+  {
+   "name": "SPLASH-2",
+   "aliases": [
+    "SPLASH2"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "deep"
+  },
+  {
+   "name": "PARSEC",
+   "aliases": [
+    "PARSEC benchmark suite"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "deep"
+  },
+  {
+   "name": "SPECjvm2008",
+   "aliases": [
+    "SPECjvm"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "deep"
+  },
+  {
+   "name": "DaCapo",
+   "aliases": [
+    "DaCapo benchmark suite"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "deep"
+  },
+  {
+   "name": "Google Benchmark",
+   "aliases": [
+    "google/benchmark"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "deep"
+  },
+  {
+   "name": "UnixBench",
+   "aliases": [
+    "Unix Bench",
+    "byte-unixbench"
+   ],
+   "sub_kind": "CPU and numeric",
+   "depth": "deep"
+  },
+  {
+   "name": "STREAM",
+   "aliases": [
+    "STREAM benchmark",
+    "McCalpin STREAM"
+   ],
+   "sub_kind": "memory and storage",
+   "depth": "common"
+  },
+  {
+   "name": "fio",
+   "aliases": [
+    "Flexible I/O Tester",
+    "Flexible IO tester"
+   ],
+   "sub_kind": "memory and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "CrystalDiskMark",
+   "aliases": [
+    "Crystal Disk Mark"
+   ],
+   "sub_kind": "memory and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "lmbench",
+   "aliases": [
+    "LMbench",
+    "lmbench3"
+   ],
+   "sub_kind": "memory and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "IOzone",
+   "aliases": [
+    "IOzone Filesystem Benchmark"
+   ],
+   "sub_kind": "memory and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "Bonnie++",
+   "aliases": [
+    "Bonnie",
+    "Bonnie plus plus"
+   ],
+   "sub_kind": "memory and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "Phoronix Test Suite",
+   "aliases": [
+    "PTS",
+    "Phoronix"
+   ],
+   "sub_kind": "memory and storage",
+   "depth": "mid"
+  },
+  {
+   "name": "Iometer",
+   "aliases": [
+    "IOmeter"
+   ],
+   "sub_kind": "memory and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "Filebench",
+   "aliases": [],
+   "sub_kind": "memory and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "ATTO Disk Benchmark",
+   "aliases": [
+    "ATTO"
+   ],
+   "sub_kind": "memory and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "DiskSpd",
+   "aliases": [],
+   "sub_kind": "memory and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "IOR",
+   "aliases": [
+    "IOR benchmark"
+   ],
+   "sub_kind": "memory and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "Intel Memory Latency Checker",
+   "aliases": [
+    "Intel MLC"
+   ],
+   "sub_kind": "memory and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "PostMark",
+   "aliases": [
+    "Postmark benchmark"
+   ],
+   "sub_kind": "memory and storage",
+   "depth": "deep"
+  },
+  {
+   "name": "Prime95",
+   "aliases": [
+    "Prime 95",
+    "mprime"
+   ],
+   "sub_kind": "stress and reliability",
+   "depth": "common"
+  },
+  {
+   "name": "MemTest86",
+   "aliases": [
+    "Memtest",
+    "MemTest 86"
+   ],
+   "sub_kind": "stress and reliability",
+   "depth": "mid"
+  },
+  {
+   "name": "stress-ng",
+   "aliases": [
+    "stress ng",
+    "stressng"
+   ],
+   "sub_kind": "stress and reliability",
+   "depth": "mid"
+  },
+  {
+   "name": "OCCT",
+   "aliases": [
+    "OverClock Checking Tool"
+   ],
+   "sub_kind": "stress and reliability",
+   "depth": "deep"
+  },
+  {
+   "name": "FurMark",
+   "aliases": [
+    "Fur Mark"
+   ],
+   "sub_kind": "stress and reliability",
+   "depth": "deep"
+  },
+  {
+   "name": "MemTest86+",
+   "aliases": [
+    "Memtest86 plus",
+    "Memtest86plus"
+   ],
+   "sub_kind": "stress and reliability",
+   "depth": "deep"
+  },
+  {
+   "name": "BurnInTest",
+   "aliases": [
+    "Burn-in",
+    "PassMark BurnInTest"
+   ],
+   "sub_kind": "stress and reliability",
+   "depth": "deep"
+  },
+  {
+   "name": "IntelBurnTest",
+   "aliases": [
+    "Intel Burn Test"
+   ],
+   "sub_kind": "stress and reliability",
+   "depth": "deep"
+  },
+  {
+   "name": "y-cruncher",
+   "aliases": [
+    "ycruncher"
+   ],
+   "sub_kind": "stress and reliability",
+   "depth": "deep"
+  },
+  {
+   "name": "cpuburn",
+   "aliases": [
+    "burnP6"
+   ],
+   "sub_kind": "stress and reliability",
+   "depth": "deep"
+  },
+  {
+   "name": "stressapptest",
+   "aliases": [
+    "Stressful Application Test"
+   ],
+   "sub_kind": "stress and reliability",
+   "depth": "deep"
+  },
+  {
+   "name": "3DMark",
+   "aliases": [
+    "3D Mark",
+    "Futuremark 3DMark"
+   ],
+   "sub_kind": "graphics and rendering",
+   "depth": "common"
+  },
+  {
+   "name": "Cinebench",
+   "aliases": [
+    "Cinebench R23",
+    "Cinebench R15",
+    "Cinebench 2024"
+   ],
+   "sub_kind": "graphics and rendering",
+   "depth": "common"
+  },
+  {
+   "name": "Unigine Superposition",
+   "aliases": [
+    "Superposition",
+    "Superposition Benchmark"
+   ],
+   "sub_kind": "graphics and rendering",
+   "depth": "mid"
+  },
+  {
+   "name": "GFXBench",
+   "aliases": [
+    "GLBenchmark",
+    "Kishonti GFXBench"
+   ],
+   "sub_kind": "graphics and rendering",
+   "depth": "mid"
+  },
+  {
+   "name": "SPECviewperf",
+   "aliases": [
+    "SPEC viewperf",
+    "viewperf"
+   ],
+   "sub_kind": "graphics and rendering",
+   "depth": "mid"
+  },
+  {
+   "name": "Unigine Heaven",
+   "aliases": [
+    "Heaven Benchmark"
+   ],
+   "sub_kind": "graphics and rendering",
+   "depth": "deep"
+  },
+  {
+   "name": "Unigine Valley",
+   "aliases": [
+    "Valley Benchmark"
+   ],
+   "sub_kind": "graphics and rendering",
+   "depth": "deep"
+  },
+  {
+   "name": "Blender Benchmark",
+   "aliases": [
+    "Blender Open Data"
+   ],
+   "sub_kind": "graphics and rendering",
+   "depth": "deep"
+  },
+  {
+   "name": "PCMark",
+   "aliases": [
+    "PC Mark",
+    "PCMark 10"
+   ],
+   "sub_kind": "graphics and rendering",
+   "depth": "deep"
+  },
+  {
+   "name": "glmark2",
+   "aliases": [
+    "glmark"
+   ],
+   "sub_kind": "graphics and rendering",
+   "depth": "deep"
+  },
+  {
+   "name": "Basemark GPU",
+   "aliases": [
+    "Basemark"
+   ],
+   "sub_kind": "graphics and rendering",
+   "depth": "deep"
+  },
+  {
+   "name": "SPECworkstation",
+   "aliases": [
+    "SPECworkstation 3"
+   ],
+   "sub_kind": "graphics and rendering",
+   "depth": "deep"
+  },
+  {
+   "name": "TPC-C",
+   "aliases": [
+    "TPCC",
+    "TPC C"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "common"
+  },
+  {
+   "name": "sysbench",
+   "aliases": [
+    "SysBench"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "common"
+  },
+  {
+   "name": "TPC-H",
+   "aliases": [
+    "TPCH",
+    "TPC H"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "mid"
+  },
+  {
+   "name": "pgbench",
+   "aliases": [
+    "PostgreSQL pgbench"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "mid"
+  },
+  {
+   "name": "TPC-DS",
+   "aliases": [
+    "TPCDS",
+    "TPC DS"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "mid"
+  },
+  {
+   "name": "YCSB",
+   "aliases": [
+    "Yahoo Cloud Serving Benchmark",
+    "Yahoo! Cloud Serving Benchmark"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "mid"
+  },
+  {
+   "name": "HammerDB",
+   "aliases": [
+    "Hammer DB"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "mid"
+  },
+  {
+   "name": "TPC-E",
+   "aliases": [
+    "TPCE",
+    "TPC E"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "deep"
+  },
+  {
+   "name": "redis-benchmark",
+   "aliases": [
+    "redis benchmark"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "deep"
+  },
+  {
+   "name": "mysqlslap",
+   "aliases": [],
+   "sub_kind": "databases and transactions",
+   "depth": "deep"
+  },
+  {
+   "name": "TPC-DI",
+   "aliases": [
+    "TPCDI"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "deep"
+  },
+  {
+   "name": "TPC-W",
+   "aliases": [
+    "TPCW"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "deep"
+  },
+  {
+   "name": "Wisconsin Benchmark",
+   "aliases": [
+    "DeWitt benchmark"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "deep"
+  },
+  {
+   "name": "Star Schema Benchmark",
+   "aliases": [
+    "SSB"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "deep"
+  },
+  {
+   "name": "Join Order Benchmark",
+   "aliases": [
+    "JOB benchmark"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "deep"
+  },
+  {
+   "name": "LinkBench",
+   "aliases": [
+    "Link Bench"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "deep"
+  },
+  {
+   "name": "BenchBase",
+   "aliases": [
+    "OLTP-Bench",
+    "OLTPBench"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "deep"
+  },
+  {
+   "name": "ClickBench",
+   "aliases": [
+    "Click Bench"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "deep"
+  },
+  {
+   "name": "LDBC Social Network Benchmark",
+   "aliases": [
+    "LDBC SNB",
+    "LDBC"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "deep"
+  },
+  {
+   "name": "db_bench",
+   "aliases": [
+    "RocksDB db_bench"
+   ],
+   "sub_kind": "databases and transactions",
+   "depth": "deep"
+  },
+  {
+   "name": "iperf",
+   "aliases": [
+    "iperf3",
+    "iPerf"
+   ],
+   "sub_kind": "network and web",
+   "depth": "common"
+  },
+  {
+   "name": "JMeter",
+   "aliases": [
+    "Apache JMeter"
+   ],
+   "sub_kind": "network and web",
+   "depth": "common"
+  },
+  {
+   "name": "netperf",
+   "aliases": [
+    "Netperf"
+   ],
+   "sub_kind": "network and web",
+   "depth": "mid"
+  },
+  {
+   "name": "wrk",
+   "aliases": [
+    "wrk http benchmark"
+   ],
+   "sub_kind": "network and web",
+   "depth": "mid"
+  },
+  {
+   "name": "ApacheBench",
+   "aliases": [
+    "Apache Bench",
+    "Apache benchmark"
+   ],
+   "sub_kind": "network and web",
+   "depth": "mid"
+  },
+  {
+   "name": "Locust",
+   "aliases": [
+    "Locust.io"
+   ],
+   "sub_kind": "network and web",
+   "depth": "mid"
+  },
+  {
+   "name": "k6",
+   "aliases": [
+    "Grafana k6",
+    "k6.io"
+   ],
+   "sub_kind": "network and web",
+   "depth": "mid"
+  },
+  {
+   "name": "Gatling",
+   "aliases": [
+    "Gatling load test"
+   ],
+   "sub_kind": "network and web",
+   "depth": "deep"
+  },
+  {
+   "name": "SPECjbb",
+   "aliases": [
+    "SPECjbb2015",
+    "SPEC JBB"
+   ],
+   "sub_kind": "network and web",
+   "depth": "deep"
+  },
+  {
+   "name": "siege",
+   "aliases": [
+    "Siege load tester"
+   ],
+   "sub_kind": "network and web",
+   "depth": "deep"
+  },
+  {
+   "name": "SPECweb",
+   "aliases": [
+    "SPECweb2009",
+    "SPECweb99"
+   ],
+   "sub_kind": "network and web",
+   "depth": "deep"
+  },
+  {
+   "name": "httperf",
+   "aliases": [],
+   "sub_kind": "network and web",
+   "depth": "deep"
+  },
+  {
+   "name": "wrk2",
+   "aliases": [],
+   "sub_kind": "network and web",
+   "depth": "deep"
+  },
+  {
+   "name": "vegeta",
+   "aliases": [
+    "Vegeta load tester"
+   ],
+   "sub_kind": "network and web",
+   "depth": "deep"
+  },
+  {
+   "name": "Tsung",
+   "aliases": [],
+   "sub_kind": "network and web",
+   "depth": "deep"
+  },
+  {
+   "name": "nuttcp",
+   "aliases": [],
+   "sub_kind": "network and web",
+   "depth": "deep"
+  },
+  {
+   "name": "Flent",
+   "aliases": [
+    "FLExible Network Tester"
+   ],
+   "sub_kind": "network and web",
+   "depth": "deep"
+  },
+  {
+   "name": "TRex",
+   "aliases": [
+    "Cisco TRex"
+   ],
+   "sub_kind": "network and web",
+   "depth": "deep"
+  },
+  {
+   "name": "AnTuTu",
+   "aliases": [
+    "Antutu",
+    "AnTuTu Benchmark"
+   ],
+   "sub_kind": "embedded and mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "EEMBC",
+   "aliases": [
+    "Embedded Microprocessor Benchmark Consortium"
+   ],
+   "sub_kind": "embedded and mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "Octane",
+   "aliases": [
+    "Google Octane",
+    "Octane 2.0"
+   ],
+   "sub_kind": "embedded and mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "JetStream",
+   "aliases": [
+    "JetStream 2",
+    "JetStream2"
+   ],
+   "sub_kind": "embedded and mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "Speedometer",
+   "aliases": [
+    "Speedometer 3"
+   ],
+   "sub_kind": "embedded and mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "SunSpider",
+   "aliases": [
+    "Sun Spider"
+   ],
+   "sub_kind": "embedded and mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "Kraken",
+   "aliases": [
+    "Kraken benchmark"
+   ],
+   "sub_kind": "embedded and mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "MotionMark",
+   "aliases": [
+    "Motion Mark"
+   ],
+   "sub_kind": "embedded and mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "ULPMark",
+   "aliases": [
+    "EEMBC ULPMark"
+   ],
+   "sub_kind": "embedded and mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "MLMark",
+   "aliases": [
+    "EEMBC MLMark"
+   ],
+   "sub_kind": "embedded and mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "AndEBench",
+   "aliases": [
+    "EEMBC AndEBench"
+   ],
+   "sub_kind": "embedded and mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "MobileMark",
+   "aliases": [
+    "BAPCo MobileMark"
+   ],
+   "sub_kind": "embedded and mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "SYSmark",
+   "aliases": [
+    "BAPCo SYSmark"
+   ],
+   "sub_kind": "embedded and mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "Vellamo",
+   "aliases": [
+    "Qualcomm Vellamo"
+   ],
+   "sub_kind": "embedded and mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "MLPerf",
+   "aliases": [
+    "ML Perf",
+    "MLCommons",
+    "MLPerf Inference",
+    "MLPerf Training"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "common"
+  },
+  {
+   "name": "MMLU",
+   "aliases": [
+    "Massive Multitask Language Understanding"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "common"
+  },
+  {
+   "name": "HumanEval",
+   "aliases": [
+    "Human Eval"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "common"
+  },
+  {
+   "name": "GLUE",
+   "aliases": [
+    "General Language Understanding Evaluation"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "mid"
+  },
+  {
+   "name": "SuperGLUE",
+   "aliases": [
+    "Super GLUE"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "mid"
+  },
+  {
+   "name": "BIG-bench",
+   "aliases": [
+    "BIG bench",
+    "BigBench",
+    "Beyond the Imitation Game"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "mid"
+  },
+  {
+   "name": "SWE-bench",
+   "aliases": [
+    "SWE bench",
+    "SWEbench"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "mid"
+  },
+  {
+   "name": "GSM8K",
+   "aliases": [
+    "Grade School Math 8K"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "deep"
+  },
+  {
+   "name": "ImageNet Large Scale Visual Recognition Challenge",
+   "aliases": [
+    "ILSVRC",
+    "ImageNet challenge"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "deep"
+  },
+  {
+   "name": "HellaSwag",
+   "aliases": [
+    "Hella Swag"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "deep"
+  },
+  {
+   "name": "TruthfulQA",
+   "aliases": [
+    "Truthful QA"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "deep"
+  },
+  {
+   "name": "DAWNBench",
+   "aliases": [
+    "DAWN Bench"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "deep"
+  },
+  {
+   "name": "GPQA",
+   "aliases": [
+    "GPQA Diamond"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "deep"
+  },
+  {
+   "name": "MBPP",
+   "aliases": [
+    "Mostly Basic Python Problems"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "deep"
+  },
+  {
+   "name": "MT-Bench",
+   "aliases": [
+    "MT bench"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "deep"
+  },
+  {
+   "name": "HELM",
+   "aliases": [
+    "Holistic Evaluation of Language Models"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "deep"
+  },
+  {
+   "name": "Humanity's Last Exam",
+   "aliases": [
+    "HLE"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "deep"
+  },
+  {
+   "name": "ARC-AGI",
+   "aliases": [
+    "ARC AGI",
+    "ARC Prize"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "deep"
+  },
+  {
+   "name": "LiveCodeBench",
+   "aliases": [
+    "Live Code Bench"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "deep"
+  },
+  {
+   "name": "IFEval",
+   "aliases": [
+    "Instruction-Following Eval"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "deep"
+  },
+  {
+   "name": "WinoGrande",
+   "aliases": [
+    "Wino Grande"
+   ],
+   "sub_kind": "machine learning and AI",
+   "depth": "deep"
+  },
+  {
+   "name": "HPL",
+   "aliases": [
+    "High-Performance Linpack",
+    "High Performance LINPACK"
+   ],
+   "sub_kind": "quantum and HPC",
+   "depth": "mid"
+  },
+  {
+   "name": "HPCG",
+   "aliases": [
+    "High Performance Conjugate Gradients"
+   ],
+   "sub_kind": "quantum and HPC",
+   "depth": "mid"
+  },
+  {
+   "name": "Graph500",
+   "aliases": [
+    "Graph 500"
+   ],
+   "sub_kind": "quantum and HPC",
+   "depth": "mid"
+  },
+  {
+   "name": "HPC Challenge",
+   "aliases": [
+    "HPCC"
+   ],
+   "sub_kind": "quantum and HPC",
+   "depth": "deep"
+  },
+  {
+   "name": "QASMBench",
+   "aliases": [
+    "QASM Bench"
+   ],
+   "sub_kind": "quantum and HPC",
+   "depth": "deep"
+  },
+  {
+   "name": "OSU Micro-Benchmarks",
+   "aliases": [
+    "OMB",
+    "OSU benchmarks"
+   ],
+   "sub_kind": "quantum and HPC",
+   "depth": "deep"
+  },
+  {
+   "name": "Intel MPI Benchmarks",
+   "aliases": [
+    "IMB"
+   ],
+   "sub_kind": "quantum and HPC",
+   "depth": "deep"
+  },
+  {
+   "name": "LULESH",
+   "aliases": [
+    "Livermore Unstructured Lagrangian Explicit Shock Hydrodynamics"
+   ],
+   "sub_kind": "quantum and HPC",
+   "depth": "deep"
+  },
+  {
+   "name": "SPEChpc 2021",
+   "aliases": [
+    "SPEChpc"
+   ],
+   "sub_kind": "quantum and HPC",
+   "depth": "deep"
+  },
+  {
+   "name": "SPEC MPI2007",
+   "aliases": [
+    "SPEC MPI"
+   ],
+   "sub_kind": "quantum and HPC",
+   "depth": "deep"
+  },
+  {
+   "name": "SupermarQ",
+   "aliases": [
+    "Supermar Q"
+   ],
+   "sub_kind": "quantum and HPC",
+   "depth": "deep"
+  },
+  {
+   "name": "MQT Bench",
+   "aliases": [
+    "MQTBench"
+   ],
+   "sub_kind": "quantum and HPC",
+   "depth": "deep"
+  },
+  {
+   "name": "IO500",
+   "aliases": [
+    "IO 500"
+   ],
+   "sub_kind": "quantum and HPC",
+   "depth": "deep"
+  }
+ ]
+}

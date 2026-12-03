@@ -1,0 +1,582 @@
+{
+ "cid": "join-algorithm",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a join algorithm",
+ "probe_size": 58,
+ "head_how": "1 probe answers with >= 1000 monthly Wikipedia views, topped up to 6 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Tetris",
+  "hash join",
+  "sort-merge join",
+  "Yannakakis algorithm",
+  "nested-loop join",
+  "symmetric hash join"
+ ],
+ "head_missing": [
+  "Tetris"
+ ],
+ "share": 0.833,
+ "all_share": 0.672,
+ "probe": [
+  {
+   "name": "nested-loop join",
+   "aliases": [
+    "nested loop join",
+    "nested loops join",
+    "NLJ",
+    "nestloop"
+   ],
+   "sub_kind": "Nested-loop family",
+   "depth": "common"
+  },
+  {
+   "name": "index nested-loop join",
+   "aliases": [
+    "index nested loop join",
+    "indexed nested loop join",
+    "INLJ",
+    "index join"
+   ],
+   "sub_kind": "Nested-loop family",
+   "depth": "common"
+  },
+  {
+   "name": "block nested-loop join",
+   "aliases": [
+    "block nested loop join",
+    "BNL",
+    "BNLJ",
+    "block nested loops"
+   ],
+   "sub_kind": "Nested-loop family",
+   "depth": "common"
+  },
+  {
+   "name": "simple nested-loop join",
+   "aliases": [
+    "naive nested loop join",
+    "tuple nested loop join",
+    "tuple-at-a-time nested loop"
+   ],
+   "sub_kind": "Nested-loop family",
+   "depth": "common"
+  },
+  {
+   "name": "batched key access",
+   "aliases": [
+    "BKA",
+    "BKA join",
+    "batched key access join"
+   ],
+   "sub_kind": "Nested-loop family",
+   "depth": "mid"
+  },
+  {
+   "name": "hash join",
+   "aliases": [
+    "hashjoin",
+    "classic hash join",
+    "in-memory hash join"
+   ],
+   "sub_kind": "Hash family",
+   "depth": "common"
+  },
+  {
+   "name": "Grace hash join",
+   "aliases": [
+    "grace join",
+    "GHJ",
+    "grace hash"
+   ],
+   "sub_kind": "Hash family",
+   "depth": "common"
+  },
+  {
+   "name": "hybrid hash join",
+   "aliases": [
+    "hybrid hash",
+    "HHJ",
+    "hybrid join"
+   ],
+   "sub_kind": "Hash family",
+   "depth": "common"
+  },
+  {
+   "name": "radix hash join",
+   "aliases": [
+    "radix join",
+    "radix-partitioned hash join",
+    "radix cluster join"
+   ],
+   "sub_kind": "Hash family",
+   "depth": "mid"
+  },
+  {
+   "name": "partitioned hash join",
+   "aliases": [
+    "partition hash join",
+    "partitioning hash join"
+   ],
+   "sub_kind": "Hash family",
+   "depth": "mid"
+  },
+  {
+   "name": "parallel hash join",
+   "aliases": [
+    "parallel hash",
+    "shared hash join"
+   ],
+   "sub_kind": "Hash family",
+   "depth": "mid"
+  },
+  {
+   "name": "no-partitioning join",
+   "aliases": [
+    "no partitioning hash join",
+    "NPO join",
+    "no-partition join"
+   ],
+   "sub_kind": "Hash family",
+   "depth": "mid"
+  },
+  {
+   "name": "simple hash join",
+   "aliases": [
+    "simple hash",
+    "simple hash-join"
+   ],
+   "sub_kind": "Hash family",
+   "depth": "deep"
+  },
+  {
+   "name": "concise hash table join",
+   "aliases": [
+    "CHT join",
+    "CHTJ",
+    "concise hash join"
+   ],
+   "sub_kind": "Hash family",
+   "depth": "deep"
+  },
+  {
+   "name": "hash teams",
+   "aliases": [
+    "hash team join",
+    "hash teams join"
+   ],
+   "sub_kind": "Hash family",
+   "depth": "deep"
+  },
+  {
+   "name": "sort-merge join",
+   "aliases": [
+    "sort merge join",
+    "merge join",
+    "sortmerge join",
+    "SMJ",
+    "sort-merge"
+   ],
+   "sub_kind": "Sort-based",
+   "depth": "common"
+  },
+  {
+   "name": "progressive merge join",
+   "aliases": [
+    "PMJ",
+    "progressive merge"
+   ],
+   "sub_kind": "Sort-based",
+   "depth": "deep"
+  },
+  {
+   "name": "MPSM join",
+   "aliases": [
+    "massively parallel sort-merge join",
+    "MPSM",
+    "massively parallel sort merge"
+   ],
+   "sub_kind": "Sort-based",
+   "depth": "deep"
+  },
+  {
+   "name": "broadcast hash join",
+   "aliases": [
+    "BHJ",
+    "broadcast join",
+    "map-side broadcast join"
+   ],
+   "sub_kind": "Distributed and MapReduce",
+   "depth": "common"
+  },
+  {
+   "name": "shuffle hash join",
+   "aliases": [
+    "SHJ",
+    "shuffled hash join",
+    "shuffle join"
+   ],
+   "sub_kind": "Distributed and MapReduce",
+   "depth": "common"
+  },
+  {
+   "name": "map-side join",
+   "aliases": [
+    "map side join",
+    "mapside join",
+    "map join"
+   ],
+   "sub_kind": "Distributed and MapReduce",
+   "depth": "common"
+  },
+  {
+   "name": "reduce-side join",
+   "aliases": [
+    "reduce side join",
+    "reducer-side join",
+    "reduce join"
+   ],
+   "sub_kind": "Distributed and MapReduce",
+   "depth": "common"
+  },
+  {
+   "name": "skew join",
+   "aliases": [
+    "skewed join",
+    "skew-aware join",
+    "skewjoin"
+   ],
+   "sub_kind": "Distributed and MapReduce",
+   "depth": "common"
+  },
+  {
+   "name": "fragment-replicate join",
+   "aliases": [
+    "fragment replicate join",
+    "replicated join",
+    "FR join"
+   ],
+   "sub_kind": "Distributed and MapReduce",
+   "depth": "mid"
+  },
+  {
+   "name": "sort-merge bucket join",
+   "aliases": [
+    "SMB join",
+    "bucket sort merge join",
+    "sort merge bucket map join"
+   ],
+   "sub_kind": "Distributed and MapReduce",
+   "depth": "mid"
+  },
+  {
+   "name": "bucket map join",
+   "aliases": [
+    "bucketed map join",
+    "bucket mapjoin"
+   ],
+   "sub_kind": "Distributed and MapReduce",
+   "depth": "mid"
+  },
+  {
+   "name": "broadcast nested loop join",
+   "aliases": [
+    "BNLJ broadcast",
+    "broadcast nested-loop join"
+   ],
+   "sub_kind": "Distributed and MapReduce",
+   "depth": "mid"
+  },
+  {
+   "name": "HyperCube join",
+   "aliases": [
+    "hypercube",
+    "shares algorithm",
+    "shares join",
+    "HyperCube shuffle"
+   ],
+   "sub_kind": "Distributed and MapReduce",
+   "depth": "deep"
+  },
+  {
+   "name": "track join",
+   "aliases": [
+    "trackjoin",
+    "track-join"
+   ],
+   "sub_kind": "Distributed and MapReduce",
+   "depth": "deep"
+  },
+  {
+   "name": "Flow-Join",
+   "aliases": [
+    "flow join",
+    "flowjoin"
+   ],
+   "sub_kind": "Distributed and MapReduce",
+   "depth": "deep"
+  },
+  {
+   "name": "cyclo-join",
+   "aliases": [
+    "cyclo join",
+    "cyclojoin"
+   ],
+   "sub_kind": "Distributed and MapReduce",
+   "depth": "deep"
+  },
+  {
+   "name": "symmetric hash join",
+   "aliases": [
+    "SHJ symmetric",
+    "pipelined hash join",
+    "symmetric hash",
+    "doubly pipelined join"
+   ],
+   "sub_kind": "Streaming and adaptive",
+   "depth": "common"
+  },
+  {
+   "name": "double pipelined hash join",
+   "aliases": [
+    "DPHJ",
+    "double pipelined join",
+    "doubly pipelined hash join"
+   ],
+   "sub_kind": "Streaming and adaptive",
+   "depth": "mid"
+  },
+  {
+   "name": "XJoin",
+   "aliases": [
+    "X-Join",
+    "xjoin algorithm"
+   ],
+   "sub_kind": "Streaming and adaptive",
+   "depth": "mid"
+  },
+  {
+   "name": "ripple join",
+   "aliases": [
+    "rippling join",
+    "online ripple join"
+   ],
+   "sub_kind": "Streaming and adaptive",
+   "depth": "mid"
+  },
+  {
+   "name": "hash-merge join",
+   "aliases": [
+    "hash merge join",
+    "HMJ"
+   ],
+   "sub_kind": "Streaming and adaptive",
+   "depth": "deep"
+  },
+  {
+   "name": "MJoin",
+   "aliases": [
+    "M-Join",
+    "multiway stream join"
+   ],
+   "sub_kind": "Streaming and adaptive",
+   "depth": "deep"
+  },
+  {
+   "name": "handshake join",
+   "aliases": [
+    "handshake-join"
+   ],
+   "sub_kind": "Streaming and adaptive",
+   "depth": "deep"
+  },
+  {
+   "name": "SplitJoin",
+   "aliases": [
+    "split join",
+    "splitjoin"
+   ],
+   "sub_kind": "Streaming and adaptive",
+   "depth": "deep"
+  },
+  {
+   "name": "early hash join",
+   "aliases": [
+    "EHJ",
+    "early hash"
+   ],
+   "sub_kind": "Streaming and adaptive",
+   "depth": "deep"
+  },
+  {
+   "name": "rank join",
+   "aliases": [
+    "hash rank join",
+    "HRJN",
+    "pipelined rank join"
+   ],
+   "sub_kind": "Streaming and adaptive",
+   "depth": "deep"
+  },
+  {
+   "name": "Bloom join",
+   "aliases": [
+    "bloomjoin",
+    "bloom filter join",
+    "bloom-filtered join"
+   ],
+   "sub_kind": "Bloom and filtering",
+   "depth": "common"
+  },
+  {
+   "name": "zig-zag join",
+   "aliases": [
+    "zigzag join",
+    "zig zag join"
+   ],
+   "sub_kind": "Bloom and filtering",
+   "depth": "mid"
+  },
+  {
+   "name": "predicate transfer",
+   "aliases": [
+    "predicate transfer join",
+    "robust predicate transfer"
+   ],
+   "sub_kind": "Bloom and filtering",
+   "depth": "deep"
+  },
+  {
+   "name": "Leapfrog triejoin",
+   "aliases": [
+    "leapfrog trie join",
+    "LFTJ",
+    "leapfrog join",
+    "leapfrog"
+   ],
+   "sub_kind": "Multiway and worst-case optimal",
+   "depth": "mid"
+  },
+  {
+   "name": "Generic Join",
+   "aliases": [
+    "generic join algorithm",
+    "GJ"
+   ],
+   "sub_kind": "Multiway and worst-case optimal",
+   "depth": "mid"
+  },
+  {
+   "name": "NPRR",
+   "aliases": [
+    "NPRR algorithm",
+    "NPRR join",
+    "Ngo Porat Re Rudra"
+   ],
+   "sub_kind": "Multiway and worst-case optimal",
+   "depth": "deep"
+  },
+  {
+   "name": "Free Join",
+   "aliases": [
+    "free join algorithm",
+    "freejoin"
+   ],
+   "sub_kind": "Multiway and worst-case optimal",
+   "depth": "deep"
+  },
+  {
+   "name": "Minesweeper",
+   "aliases": [
+    "minesweeper join",
+    "minesweeper algorithm"
+   ],
+   "sub_kind": "Multiway and worst-case optimal",
+   "depth": "deep"
+  },
+  {
+   "name": "Tetris",
+   "aliases": [
+    "tetris join",
+    "tetris algorithm"
+   ],
+   "sub_kind": "Multiway and worst-case optimal",
+   "depth": "deep"
+  },
+  {
+   "name": "Yannakakis algorithm",
+   "aliases": [
+    "Yannakakis",
+    "Yannakakis's algorithm",
+    "yannakakis join"
+   ],
+   "sub_kind": "Acyclic queries",
+   "depth": "mid"
+  },
+  {
+   "name": "TwigStack",
+   "aliases": [
+    "twig stack",
+    "holistic twig join",
+    "twigstack join"
+   ],
+   "sub_kind": "Acyclic queries",
+   "depth": "deep"
+  },
+  {
+   "name": "band join",
+   "aliases": [
+    "band-join",
+    "partitioned band join"
+   ],
+   "sub_kind": "Band and interval",
+   "depth": "mid"
+  },
+  {
+   "name": "interval join",
+   "aliases": [
+    "interval overlap join",
+    "overlap join",
+    "interval-join"
+   ],
+   "sub_kind": "Band and interval",
+   "depth": "mid"
+  },
+  {
+   "name": "forward scan join",
+   "aliases": [
+    "forward-scan join",
+    "FS join"
+   ],
+   "sub_kind": "Band and interval",
+   "depth": "deep"
+  },
+  {
+   "name": "overlap interval partition join",
+   "aliases": [
+    "OIP join",
+    "OIP",
+    "overlap interval partitioning"
+   ],
+   "sub_kind": "Band and interval",
+   "depth": "deep"
+  },
+  {
+   "name": "Stack-Tree join",
+   "aliases": [
+    "stack tree join",
+    "stacktree join",
+    "stack-tree"
+   ],
+   "sub_kind": "Band and interval",
+   "depth": "deep"
+  },
+  {
+   "name": "staircase join",
+   "aliases": [
+    "staircase-join"
+   ],
+   "sub_kind": "Band and interval",
+   "depth": "deep"
+  }
+ ]
+}

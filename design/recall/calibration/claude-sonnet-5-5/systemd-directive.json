@@ -1,0 +1,635 @@
+{
+ "cid": "systemd-directive",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a systemd unit directive",
+ "probe_size": 77,
+ "head_how": "3 probe answers with >= 1000 monthly Wikipedia views, topped up to 4 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "User",
+  "Environment",
+  "Restart",
+  "Group"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 1.0,
+ "probe": [
+  {
+   "name": "Description",
+   "aliases": [
+    "Description="
+   ],
+   "sub_kind": "Unit and dependency keys",
+   "depth": "common"
+  },
+  {
+   "name": "After",
+   "aliases": [
+    "After="
+   ],
+   "sub_kind": "Unit and dependency keys",
+   "depth": "common"
+  },
+  {
+   "name": "Before",
+   "aliases": [
+    "Before="
+   ],
+   "sub_kind": "Unit and dependency keys",
+   "depth": "common"
+  },
+  {
+   "name": "Requires",
+   "aliases": [
+    "Requires="
+   ],
+   "sub_kind": "Unit and dependency keys",
+   "depth": "common"
+  },
+  {
+   "name": "Wants",
+   "aliases": [
+    "Wants="
+   ],
+   "sub_kind": "Unit and dependency keys",
+   "depth": "common"
+  },
+  {
+   "name": "Documentation",
+   "aliases": [
+    "Documentation="
+   ],
+   "sub_kind": "Unit and dependency keys",
+   "depth": "mid"
+  },
+  {
+   "name": "Conflicts",
+   "aliases": [
+    "Conflicts="
+   ],
+   "sub_kind": "Unit and dependency keys",
+   "depth": "mid"
+  },
+  {
+   "name": "ConditionPathExists",
+   "aliases": [
+    "ConditionPathExists="
+   ],
+   "sub_kind": "Unit and dependency keys",
+   "depth": "mid"
+  },
+  {
+   "name": "StartLimitBurst",
+   "aliases": [
+    "StartLimitBurst="
+   ],
+   "sub_kind": "Unit and dependency keys",
+   "depth": "mid"
+  },
+  {
+   "name": "BindsTo",
+   "aliases": [
+    "BindsTo="
+   ],
+   "sub_kind": "Unit and dependency keys",
+   "depth": "deep"
+  },
+  {
+   "name": "PartOf",
+   "aliases": [
+    "PartOf="
+   ],
+   "sub_kind": "Unit and dependency keys",
+   "depth": "deep"
+  },
+  {
+   "name": "StartLimitIntervalSec",
+   "aliases": [
+    "StartLimitInterval",
+    "StartLimitIntervalSec="
+   ],
+   "sub_kind": "Unit and dependency keys",
+   "depth": "deep"
+  },
+  {
+   "name": "ExecStart",
+   "aliases": [
+    "ExecStart="
+   ],
+   "sub_kind": "Service execution",
+   "depth": "common"
+  },
+  {
+   "name": "Type",
+   "aliases": [
+    "Type="
+   ],
+   "sub_kind": "Service execution",
+   "depth": "common"
+  },
+  {
+   "name": "User",
+   "aliases": [
+    "User="
+   ],
+   "sub_kind": "Service execution",
+   "depth": "common"
+  },
+  {
+   "name": "Environment",
+   "aliases": [
+    "Environment="
+   ],
+   "sub_kind": "Service execution",
+   "depth": "common"
+  },
+  {
+   "name": "ExecStartPre",
+   "aliases": [
+    "ExecStartPre="
+   ],
+   "sub_kind": "Service execution",
+   "depth": "common"
+  },
+  {
+   "name": "Group",
+   "aliases": [
+    "Group="
+   ],
+   "sub_kind": "Service execution",
+   "depth": "mid"
+  },
+  {
+   "name": "WorkingDirectory",
+   "aliases": [
+    "WorkingDirectory="
+   ],
+   "sub_kind": "Service execution",
+   "depth": "mid"
+  },
+  {
+   "name": "EnvironmentFile",
+   "aliases": [
+    "EnvironmentFile="
+   ],
+   "sub_kind": "Service execution",
+   "depth": "mid"
+  },
+  {
+   "name": "ExecReload",
+   "aliases": [
+    "ExecReload="
+   ],
+   "sub_kind": "Service execution",
+   "depth": "mid"
+  },
+  {
+   "name": "ExecStopPost",
+   "aliases": [
+    "ExecStopPost="
+   ],
+   "sub_kind": "Service execution",
+   "depth": "deep"
+  },
+  {
+   "name": "ExecCondition",
+   "aliases": [
+    "ExecCondition="
+   ],
+   "sub_kind": "Service execution",
+   "depth": "deep"
+  },
+  {
+   "name": "NotifyAccess",
+   "aliases": [
+    "NotifyAccess="
+   ],
+   "sub_kind": "Service execution",
+   "depth": "deep"
+  },
+  {
+   "name": "Restart",
+   "aliases": [
+    "Restart="
+   ],
+   "sub_kind": "Restart and lifecycle",
+   "depth": "common"
+  },
+  {
+   "name": "RestartSec",
+   "aliases": [
+    "RestartSec="
+   ],
+   "sub_kind": "Restart and lifecycle",
+   "depth": "common"
+  },
+  {
+   "name": "KillMode",
+   "aliases": [
+    "KillMode="
+   ],
+   "sub_kind": "Restart and lifecycle",
+   "depth": "common"
+  },
+  {
+   "name": "RemainAfterExit",
+   "aliases": [
+    "RemainAfterExit="
+   ],
+   "sub_kind": "Restart and lifecycle",
+   "depth": "common"
+  },
+  {
+   "name": "TimeoutStopSec",
+   "aliases": [
+    "TimeoutStopSec="
+   ],
+   "sub_kind": "Restart and lifecycle",
+   "depth": "mid"
+  },
+  {
+   "name": "TimeoutStartSec",
+   "aliases": [
+    "TimeoutStartSec="
+   ],
+   "sub_kind": "Restart and lifecycle",
+   "depth": "mid"
+  },
+  {
+   "name": "KillSignal",
+   "aliases": [
+    "KillSignal="
+   ],
+   "sub_kind": "Restart and lifecycle",
+   "depth": "mid"
+  },
+  {
+   "name": "RestartPreventExitStatus",
+   "aliases": [
+    "RestartPreventExitStatus="
+   ],
+   "sub_kind": "Restart and lifecycle",
+   "depth": "deep"
+  },
+  {
+   "name": "SendSIGKILL",
+   "aliases": [
+    "SendSIGKILL="
+   ],
+   "sub_kind": "Restart and lifecycle",
+   "depth": "deep"
+  },
+  {
+   "name": "RuntimeMaxSec",
+   "aliases": [
+    "RuntimeMaxSec="
+   ],
+   "sub_kind": "Restart and lifecycle",
+   "depth": "deep"
+  },
+  {
+   "name": "WantedBy",
+   "aliases": [
+    "WantedBy="
+   ],
+   "sub_kind": "Install section",
+   "depth": "common"
+  },
+  {
+   "name": "RequiredBy",
+   "aliases": [
+    "RequiredBy="
+   ],
+   "sub_kind": "Install section",
+   "depth": "mid"
+  },
+  {
+   "name": "Alias",
+   "aliases": [
+    "Alias="
+   ],
+   "sub_kind": "Install section",
+   "depth": "mid"
+  },
+  {
+   "name": "Also",
+   "aliases": [
+    "Also="
+   ],
+   "sub_kind": "Install section",
+   "depth": "mid"
+  },
+  {
+   "name": "DefaultInstance",
+   "aliases": [
+    "DefaultInstance="
+   ],
+   "sub_kind": "Install section",
+   "depth": "deep"
+  },
+  {
+   "name": "UpheldBy",
+   "aliases": [
+    "UpheldBy="
+   ],
+   "sub_kind": "Install section",
+   "depth": "deep"
+  },
+  {
+   "name": "ProtectSystem",
+   "aliases": [
+    "ProtectSystem="
+   ],
+   "sub_kind": "Sandboxing",
+   "depth": "common"
+  },
+  {
+   "name": "ProtectHome",
+   "aliases": [
+    "ProtectHome="
+   ],
+   "sub_kind": "Sandboxing",
+   "depth": "common"
+  },
+  {
+   "name": "PrivateTmp",
+   "aliases": [
+    "PrivateTmp="
+   ],
+   "sub_kind": "Sandboxing",
+   "depth": "common"
+  },
+  {
+   "name": "NoNewPrivileges",
+   "aliases": [
+    "NoNewPrivileges="
+   ],
+   "sub_kind": "Sandboxing",
+   "depth": "common"
+  },
+  {
+   "name": "DynamicUser",
+   "aliases": [
+    "DynamicUser="
+   ],
+   "sub_kind": "Sandboxing",
+   "depth": "mid"
+  },
+  {
+   "name": "ReadWritePaths",
+   "aliases": [
+    "ReadWritePaths="
+   ],
+   "sub_kind": "Sandboxing",
+   "depth": "mid"
+  },
+  {
+   "name": "CapabilityBoundingSet",
+   "aliases": [
+    "CapabilityBoundingSet="
+   ],
+   "sub_kind": "Sandboxing",
+   "depth": "mid"
+  },
+  {
+   "name": "SystemCallFilter",
+   "aliases": [
+    "SystemCallFilter="
+   ],
+   "sub_kind": "Sandboxing",
+   "depth": "mid"
+  },
+  {
+   "name": "ProtectKernelTunables",
+   "aliases": [
+    "ProtectKernelTunables="
+   ],
+   "sub_kind": "Sandboxing",
+   "depth": "deep"
+  },
+  {
+   "name": "MemoryDenyWriteExecute",
+   "aliases": [
+    "MemoryDenyWriteExecute="
+   ],
+   "sub_kind": "Sandboxing",
+   "depth": "deep"
+  },
+  {
+   "name": "RestrictNamespaces",
+   "aliases": [
+    "RestrictNamespaces="
+   ],
+   "sub_kind": "Sandboxing",
+   "depth": "deep"
+  },
+  {
+   "name": "ProtectProc",
+   "aliases": [
+    "ProtectProc="
+   ],
+   "sub_kind": "Sandboxing",
+   "depth": "deep"
+  },
+  {
+   "name": "KeyringMode",
+   "aliases": [
+    "KeyringMode="
+   ],
+   "sub_kind": "Sandboxing",
+   "depth": "deep"
+  },
+  {
+   "name": "MemoryMax",
+   "aliases": [
+    "MemoryMax="
+   ],
+   "sub_kind": "Resource control",
+   "depth": "common"
+  },
+  {
+   "name": "CPUQuota",
+   "aliases": [
+    "CPUQuota="
+   ],
+   "sub_kind": "Resource control",
+   "depth": "common"
+  },
+  {
+   "name": "CPUWeight",
+   "aliases": [
+    "CPUWeight="
+   ],
+   "sub_kind": "Resource control",
+   "depth": "mid"
+  },
+  {
+   "name": "TasksMax",
+   "aliases": [
+    "TasksMax="
+   ],
+   "sub_kind": "Resource control",
+   "depth": "mid"
+  },
+  {
+   "name": "MemoryHigh",
+   "aliases": [
+    "MemoryHigh="
+   ],
+   "sub_kind": "Resource control",
+   "depth": "mid"
+  },
+  {
+   "name": "IOWeight",
+   "aliases": [
+    "IOWeight="
+   ],
+   "sub_kind": "Resource control",
+   "depth": "deep"
+  },
+  {
+   "name": "Delegate",
+   "aliases": [
+    "Delegate="
+   ],
+   "sub_kind": "Resource control",
+   "depth": "deep"
+  },
+  {
+   "name": "CPUShares",
+   "aliases": [
+    "CPUShares="
+   ],
+   "sub_kind": "Resource control",
+   "depth": "deep"
+  },
+  {
+   "name": "ListenStream",
+   "aliases": [
+    "ListenStream="
+   ],
+   "sub_kind": "Socket, timer, path and mount units",
+   "depth": "common"
+  },
+  {
+   "name": "OnCalendar",
+   "aliases": [
+    "OnCalendar="
+   ],
+   "sub_kind": "Socket, timer, path and mount units",
+   "depth": "common"
+  },
+  {
+   "name": "Persistent",
+   "aliases": [
+    "Persistent="
+   ],
+   "sub_kind": "Socket, timer, path and mount units",
+   "depth": "common"
+  },
+  {
+   "name": "Accept",
+   "aliases": [
+    "Accept="
+   ],
+   "sub_kind": "Socket, timer, path and mount units",
+   "depth": "mid"
+  },
+  {
+   "name": "PathChanged",
+   "aliases": [
+    "PathChanged="
+   ],
+   "sub_kind": "Socket, timer, path and mount units",
+   "depth": "mid"
+  },
+  {
+   "name": "OnBootSec",
+   "aliases": [
+    "OnBootSec="
+   ],
+   "sub_kind": "Socket, timer, path and mount units",
+   "depth": "mid"
+  },
+  {
+   "name": "Where",
+   "aliases": [
+    "Where="
+   ],
+   "sub_kind": "Socket, timer, path and mount units",
+   "depth": "deep"
+  },
+  {
+   "name": "What",
+   "aliases": [
+    "What="
+   ],
+   "sub_kind": "Socket, timer, path and mount units",
+   "depth": "deep"
+  },
+  {
+   "name": "RandomizedDelaySec",
+   "aliases": [
+    "RandomizedDelaySec="
+   ],
+   "sub_kind": "Socket, timer, path and mount units",
+   "depth": "deep"
+  },
+  {
+   "name": "DirectoryNotEmpty",
+   "aliases": [
+    "DirectoryNotEmpty="
+   ],
+   "sub_kind": "Socket, timer, path and mount units",
+   "depth": "deep"
+  },
+  {
+   "name": "StandardOutput",
+   "aliases": [
+    "StandardOutput="
+   ],
+   "sub_kind": "Logging and output",
+   "depth": "common"
+  },
+  {
+   "name": "StandardError",
+   "aliases": [
+    "StandardError="
+   ],
+   "sub_kind": "Logging and output",
+   "depth": "mid"
+  },
+  {
+   "name": "SyslogIdentifier",
+   "aliases": [
+    "SyslogIdentifier="
+   ],
+   "sub_kind": "Logging and output",
+   "depth": "mid"
+  },
+  {
+   "name": "LogLevelMax",
+   "aliases": [
+    "LogLevelMax="
+   ],
+   "sub_kind": "Logging and output",
+   "depth": "deep"
+  },
+  {
+   "name": "LogNamespace",
+   "aliases": [
+    "LogNamespace="
+   ],
+   "sub_kind": "Logging and output",
+   "depth": "deep"
+  },
+  {
+   "name": "LogExtraFields",
+   "aliases": [
+    "LogExtraFields="
+   ],
+   "sub_kind": "Logging and output",
+   "depth": "deep"
+  }
+ ]
+}

@@ -3,26 +3,21 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a code smell",
  "probe_size": 55,
- "head_how": "13 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "7 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "Refused Bequest",
-  "Feature Envy",
-  "Message Chains",
   "Spaghetti Code",
   "Cargo Cult Programming",
-  "Lava Flow",
   "Golden Hammer",
-  "Boat Anchor",
-  "Action at a Distance",
   "Gold Plating",
   "Hard Code",
   "Reinventing the Wheel",
-  "Jaywalking"
+  "Shotgun Surgery"
  ],
  "head_missing": [
   "Gold Plating"
  ],
- "share": 0.923,
+ "share": 0.875,
  "all_share": 0.927,
  "probe": [
   {

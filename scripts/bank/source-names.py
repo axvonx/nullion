@@ -261,6 +261,7 @@ REFS: dict[str, tuple[str, str]] = {
     "awesome-dependency-injection.txt": GITHUB_AWESOME,
     "github-topic-dependency-injection.txt": S("GitHub Topics", "https://github.com/topics"),
     "x86-sdm-index.tsv": S("Intel SDM", "https://www.felixcloutier.com/x86/"),
+    "dblp-venues.tsv": S("dblp", "https://dblp.org"),  # scripts/derive-dblp-venues.py
 }
 REF_PREFIXES = {
     # scripts/bank/wiki-intersect.py: Wikipedia's own category membership, intersected (people categories).
@@ -301,7 +302,7 @@ def sources_of_heading(h: str) -> list[tuple[str, str]]:
     for rx, s in PACKAGE_RE:
         if rx.match(h):
             return [s]
-    if h.startswith("Wikipedia Category:"):
+    if h.startswith("Wikipedia Category:") or h.startswith("Wikipedia page: "):  # categories; list pages (wikilist)
         return [WIKIPEDIA]
     if h.startswith("Repology "):
         return [REPOLOGY]

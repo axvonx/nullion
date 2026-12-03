@@ -1,0 +1,662 @@
+{
+ "cid": "ide",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an IDE",
+ "probe_size": 67,
+ "head_how": "28 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Visual Studio",
+  "Eclipse",
+  "IntelliJ IDEA",
+  "Xcode",
+  "NetBeans",
+  "RAD Studio",
+  "PyCharm",
+  "WebStorm",
+  "Delphi",
+  "CLion",
+  "Lazarus",
+  "RubyMine",
+  "PhpStorm",
+  "Rider",
+  "IDLE",
+  "Thonny",
+  "Dev-C++",
+  "Visual Studio Code",
+  "Cursor",
+  "Android Studio",
+  "Arduino IDE",
+  "Code::Blocks",
+  "Turbo Pascal",
+  "Turbo C",
+  "Symbolics Genera",
+  "RStudio",
+  "Spyder",
+  "Replit"
+ ],
+ "head_missing": [
+  "Cursor"
+ ],
+ "share": 0.964,
+ "all_share": 0.776,
+ "probe": [
+  {
+   "name": "Visual Studio",
+   "aliases": [
+    "MS Visual Studio",
+    "Microsoft Visual Studio",
+    "Visual Studio IDE"
+   ],
+   "sub_kind": "general-purpose suites",
+   "depth": "common"
+  },
+  {
+   "name": "Eclipse",
+   "aliases": [
+    "Eclipse IDE",
+    "Eclipse Foundation IDE"
+   ],
+   "sub_kind": "general-purpose suites",
+   "depth": "common"
+  },
+  {
+   "name": "IntelliJ IDEA",
+   "aliases": [
+    "IntelliJ",
+    "IDEA",
+    "IntelliJ IDEA Community",
+    "IntelliJ IDEA Ultimate"
+   ],
+   "sub_kind": "general-purpose suites",
+   "depth": "common"
+  },
+  {
+   "name": "Xcode",
+   "aliases": [
+    "Apple Xcode",
+    "Xcode IDE"
+   ],
+   "sub_kind": "general-purpose suites",
+   "depth": "common"
+  },
+  {
+   "name": "NetBeans",
+   "aliases": [
+    "Apache NetBeans",
+    "NetBeans IDE"
+   ],
+   "sub_kind": "general-purpose suites",
+   "depth": "common"
+  },
+  {
+   "name": "JDeveloper",
+   "aliases": [
+    "Oracle JDeveloper"
+   ],
+   "sub_kind": "general-purpose suites",
+   "depth": "mid"
+  },
+  {
+   "name": "RAD Studio",
+   "aliases": [
+    "Embarcadero RAD Studio",
+    "Delphi RAD Studio"
+   ],
+   "sub_kind": "general-purpose suites",
+   "depth": "deep"
+  },
+  {
+   "name": "Aptana Studio",
+   "aliases": [
+    "Aptana"
+   ],
+   "sub_kind": "general-purpose suites",
+   "depth": "deep"
+  },
+  {
+   "name": "PyCharm",
+   "aliases": [
+    "JetBrains PyCharm",
+    "Py Charm"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "common"
+  },
+  {
+   "name": "WebStorm",
+   "aliases": [
+    "JetBrains WebStorm",
+    "Web Storm"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "common"
+  },
+  {
+   "name": "Delphi",
+   "aliases": [
+    "Borland Delphi",
+    "Embarcadero Delphi"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "common"
+  },
+  {
+   "name": "CLion",
+   "aliases": [
+    "JetBrains CLion",
+    "C Lion"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "common"
+  },
+  {
+   "name": "Lazarus",
+   "aliases": [
+    "Lazarus IDE",
+    "Free Pascal Lazarus"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "MonoDevelop",
+   "aliases": [
+    "Mono Develop",
+    "Xamarin Studio"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "RubyMine",
+   "aliases": [
+    "JetBrains RubyMine",
+    "Ruby Mine"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "PhpStorm",
+   "aliases": [
+    "JetBrains PhpStorm",
+    "PHP Storm"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "Rider",
+   "aliases": [
+    "JetBrains Rider"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "IDLE",
+   "aliases": [
+    "Python IDLE",
+    "IDLE Python"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "BlueJ",
+   "aliases": [
+    "Blue J"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "Thonny",
+   "aliases": [
+    "Thonny Python IDE"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "Dev-C++",
+   "aliases": [
+    "Dev C++",
+    "DevCpp",
+    "Bloodshed Dev-C++"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "Xojo",
+   "aliases": [
+    "REALbasic",
+    "Real Studio"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "Zend Studio",
+   "aliases": [
+    "Zend IDE"
+   ],
+   "sub_kind": "language-specific IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "Visual Studio Code",
+   "aliases": [
+    "VS Code",
+    "VSCode",
+    "Code OSS",
+    "Microsoft VS Code"
+   ],
+   "sub_kind": "editor-based IDEs",
+   "depth": "common"
+  },
+  {
+   "name": "KDevelop",
+   "aliases": [
+    "K Develop",
+    "KDE Develop"
+   ],
+   "sub_kind": "editor-based IDEs",
+   "depth": "common"
+  },
+  {
+   "name": "Geany",
+   "aliases": [
+    "Geany IDE"
+   ],
+   "sub_kind": "editor-based IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "CodeLite",
+   "aliases": [
+    "Code Lite"
+   ],
+   "sub_kind": "editor-based IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "Anjuta",
+   "aliases": [
+    "Anjuta DevStudio"
+   ],
+   "sub_kind": "editor-based IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "Cursor",
+   "aliases": [
+    "Cursor IDE",
+    "Cursor AI",
+    "Cursor editor"
+   ],
+   "sub_kind": "editor-based IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "Komodo IDE",
+   "aliases": [
+    "Komodo",
+    "ActiveState Komodo"
+   ],
+   "sub_kind": "editor-based IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "Android Studio",
+   "aliases": [
+    "Google Android Studio",
+    "Android IDE"
+   ],
+   "sub_kind": "platform and vendor IDEs",
+   "depth": "common"
+  },
+  {
+   "name": "Arduino IDE",
+   "aliases": [
+    "Arduino",
+    "Arduino Software",
+    "Arduino IDE 2"
+   ],
+   "sub_kind": "platform and vendor IDEs",
+   "depth": "common"
+  },
+  {
+   "name": "Qt Creator",
+   "aliases": [
+    "QtCreator",
+    "Qt IDE",
+    "Qt Designer Studio"
+   ],
+   "sub_kind": "platform and vendor IDEs",
+   "depth": "common"
+  },
+  {
+   "name": "MPLAB X",
+   "aliases": [
+    "MPLAB X IDE",
+    "MPLAB",
+    "Microchip MPLAB"
+   ],
+   "sub_kind": "platform and vendor IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "Keil µVision",
+   "aliases": [
+    "Keil uVision",
+    "uVision",
+    "Keil MDK",
+    "Keil"
+   ],
+   "sub_kind": "platform and vendor IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "CodeWarrior",
+   "aliases": [
+    "Metrowerks CodeWarrior",
+    "Code Warrior",
+    "Freescale CodeWarrior"
+   ],
+   "sub_kind": "platform and vendor IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "IAR Embedded Workbench",
+   "aliases": [
+    "IAR Workbench",
+    "IAR EWARM",
+    "Embedded Workbench"
+   ],
+   "sub_kind": "platform and vendor IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "Code Composer Studio",
+   "aliases": [
+    "TI Code Composer Studio",
+    "CCS",
+    "Code Composer"
+   ],
+   "sub_kind": "platform and vendor IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "STM32CubeIDE",
+   "aliases": [
+    "STM32 Cube IDE",
+    "CubeIDE",
+    "STM32Cube IDE"
+   ],
+   "sub_kind": "platform and vendor IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "Atmel Studio",
+   "aliases": [
+    "Microchip Studio",
+    "AVR Studio",
+    "Atmel AVR Studio"
+   ],
+   "sub_kind": "platform and vendor IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "SEGGER Embedded Studio",
+   "aliases": [
+    "Segger Studio",
+    "Embedded Studio"
+   ],
+   "sub_kind": "platform and vendor IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "Code::Blocks",
+   "aliases": [
+    "CodeBlocks",
+    "Code Blocks"
+   ],
+   "sub_kind": "historical IDEs",
+   "depth": "common"
+  },
+  {
+   "name": "Turbo Pascal",
+   "aliases": [
+    "Borland Turbo Pascal",
+    "Turbo Pascal IDE"
+   ],
+   "sub_kind": "historical IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "Turbo C",
+   "aliases": [
+    "Borland Turbo C",
+    "Turbo C++",
+    "Borland C++"
+   ],
+   "sub_kind": "historical IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "Borland C++ Builder",
+   "aliases": [
+    "C++ Builder",
+    "C++Builder",
+    "Embarcadero C++Builder"
+   ],
+   "sub_kind": "historical IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "Think C",
+   "aliases": [
+    "THINK C",
+    "Symantec Think C",
+    "Lightspeed C"
+   ],
+   "sub_kind": "historical IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "Think Pascal",
+   "aliases": [
+    "THINK Pascal",
+    "Symantec Think Pascal",
+    "Lightspeed Pascal"
+   ],
+   "sub_kind": "historical IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "Quick C",
+   "aliases": [
+    "QuickC",
+    "Microsoft QuickC",
+    "Microsoft Quick C"
+   ],
+   "sub_kind": "historical IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "JBuilder",
+   "aliases": [
+    "Borland JBuilder",
+    "J Builder"
+   ],
+   "sub_kind": "historical IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "Pharo",
+   "aliases": [
+    "Pharo Smalltalk"
+   ],
+   "sub_kind": "Smalltalk and Lisp environments",
+   "depth": "mid"
+  },
+  {
+   "name": "Squeak",
+   "aliases": [
+    "Squeak Smalltalk",
+    "Squeak environment"
+   ],
+   "sub_kind": "Smalltalk and Lisp environments",
+   "depth": "deep"
+  },
+  {
+   "name": "Symbolics Genera",
+   "aliases": [
+    "Genera",
+    "Symbolics Lisp Machine",
+    "Symbolics"
+   ],
+   "sub_kind": "Smalltalk and Lisp environments",
+   "depth": "deep"
+  },
+  {
+   "name": "VisualAge for Java",
+   "aliases": [
+    "VisualAge",
+    "IBM VisualAge",
+    "VisualAge Java"
+   ],
+   "sub_kind": "Smalltalk and Lisp environments",
+   "depth": "deep"
+  },
+  {
+   "name": "LispWorks",
+   "aliases": [
+    "LispWorks IDE",
+    "Lisp Works"
+   ],
+   "sub_kind": "Smalltalk and Lisp environments",
+   "depth": "deep"
+  },
+  {
+   "name": "Allegro Common Lisp",
+   "aliases": [
+    "Allegro CL",
+    "Franz Allegro",
+    "Allegro Lisp"
+   ],
+   "sub_kind": "Smalltalk and Lisp environments",
+   "depth": "deep"
+  },
+  {
+   "name": "Dolphin Smalltalk",
+   "aliases": [
+    "Dolphin",
+    "Object Arts Dolphin"
+   ],
+   "sub_kind": "Smalltalk and Lisp environments",
+   "depth": "deep"
+  },
+  {
+   "name": "VisualWorks",
+   "aliases": [
+    "Cincom VisualWorks",
+    "Visual Works",
+    "Cincom Smalltalk"
+   ],
+   "sub_kind": "Smalltalk and Lisp environments",
+   "depth": "deep"
+  },
+  {
+   "name": "RStudio",
+   "aliases": [
+    "R Studio",
+    "Posit RStudio",
+    "RStudio IDE"
+   ],
+   "sub_kind": "data and science IDEs",
+   "depth": "common"
+  },
+  {
+   "name": "Spyder",
+   "aliases": [
+    "Spyder IDE",
+    "Scientific Python Development Environment"
+   ],
+   "sub_kind": "data and science IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "Positron",
+   "aliases": [
+    "Posit Positron",
+    "Positron IDE"
+   ],
+   "sub_kind": "data and science IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "RKWard",
+   "aliases": [
+    "RK Ward"
+   ],
+   "sub_kind": "data and science IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "Replit",
+   "aliases": [
+    "Repl.it",
+    "Repl it"
+   ],
+   "sub_kind": "browser and cloud IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "Cloud9",
+   "aliases": [
+    "AWS Cloud9",
+    "Cloud9 IDE",
+    "Cloud 9"
+   ],
+   "sub_kind": "browser and cloud IDEs",
+   "depth": "mid"
+  },
+  {
+   "name": "Gitpod",
+   "aliases": [
+    "Git Pod"
+   ],
+   "sub_kind": "browser and cloud IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "StackBlitz",
+   "aliases": [
+    "Stack Blitz",
+    "WebContainers StackBlitz"
+   ],
+   "sub_kind": "browser and cloud IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "CodeSandbox",
+   "aliases": [
+    "Code Sandbox"
+   ],
+   "sub_kind": "browser and cloud IDEs",
+   "depth": "deep"
+  },
+  {
+   "name": "Eclipse Che",
+   "aliases": [
+    "Che IDE",
+    "Codenvy Che"
+   ],
+   "sub_kind": "browser and cloud IDEs",
+   "depth": "deep"
+  }
+ ]
+}

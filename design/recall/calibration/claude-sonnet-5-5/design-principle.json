@@ -3,7 +3,7 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a software design principle",
  "probe_size": 86,
- "head_how": "42 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "38 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "SOLID",
   "Single responsibility principle",
@@ -14,9 +14,7 @@
   "Law of Demeter",
   "Composition over inheritance",
   "DRY",
-  "KISS",
   "YAGNI",
-  "Occam's razor",
   "Unix philosophy",
   "Convention over configuration",
   "Separation of concerns",
@@ -28,7 +26,6 @@
   "Principle of least astonishment",
   "End-to-end principle",
   "Hyrum's law",
-  "Law of leaky abstractions",
   "Rule of least surprise",
   "Principle of least privilege",
   "Defence in depth",
@@ -37,7 +34,6 @@
   "Principle of least authority",
   "Conway's law",
   "Brooks's law",
-  "Gall's law",
   "Linus's law",
   "Zawinski's law",
   "Amdahl's law",
@@ -61,7 +57,7 @@
   "Wirth's law",
   "Little's law"
  ],
- "share": 0.738,
+ "share": 0.711,
  "all_share": 0.64,
  "probe": [
   {

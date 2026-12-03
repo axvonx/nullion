@@ -1,0 +1,421 @@
+{
+ "cid": "static-site-generator",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a static site generator",
+ "probe_size": 61,
+ "head_how": "3 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Jekyll",
+  "Hugo",
+  "Astro",
+  "Eleventy",
+  "Quarto",
+  "MkDocs",
+  "Gatsby",
+  "Ikiwiki"
+ ],
+ "head_missing": [
+  "Ikiwiki"
+ ],
+ "share": 0.875,
+ "all_share": 0.951,
+ "probe": [
+  {
+   "name": "Jekyll",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "common"
+  },
+  {
+   "name": "Hugo",
+   "aliases": [
+    "gohugo"
+   ],
+   "sub_kind": "file-based generators",
+   "depth": "common"
+  },
+  {
+   "name": "Pelican",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "common"
+  },
+  {
+   "name": "Hexo",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "common"
+  },
+  {
+   "name": "Zola",
+   "aliases": [
+    "Gutenberg"
+   ],
+   "sub_kind": "file-based generators",
+   "depth": "common"
+  },
+  {
+   "name": "Middleman",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "common"
+  },
+  {
+   "name": "Nikola",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "common"
+  },
+  {
+   "name": "Nanoc",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Cobalt",
+   "aliases": [
+    "cobalt.rs"
+   ],
+   "sub_kind": "file-based generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Publii",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Jigsaw",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Bridgetown",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Hyde",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Blogofile",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Acrylamid",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Tinkerer",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Cactus",
+   "aliases": [
+    "Cactus static site generator"
+   ],
+   "sub_kind": "file-based generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Poole",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "deep"
+  },
+  {
+   "name": "JBake",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Ikiwiki",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Statiq",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Wyam",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Pretzel",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Zine",
+   "aliases": [],
+   "sub_kind": "file-based generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Eleventy",
+   "aliases": [
+    "11ty"
+   ],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "common"
+  },
+  {
+   "name": "Gatsby",
+   "aliases": [
+    "GatsbyJS"
+   ],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "common"
+  },
+  {
+   "name": "Astro",
+   "aliases": [],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "common"
+  },
+  {
+   "name": "VuePress",
+   "aliases": [],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "common"
+  },
+  {
+   "name": "Docusaurus",
+   "aliases": [],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "common"
+  },
+  {
+   "name": "Metalsmith",
+   "aliases": [],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "mid"
+  },
+  {
+   "name": "VitePress",
+   "aliases": [],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Gridsome",
+   "aliases": [],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "mid"
+  },
+  {
+   "name": "DocPad",
+   "aliases": [],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Wintersmith",
+   "aliases": [],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Harp",
+   "aliases": [
+    "harp.js",
+    "harpjs"
+   ],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Lume",
+   "aliases": [],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Scully",
+   "aliases": [],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Roots",
+   "aliases": [
+    "roots.cx"
+   ],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Assemble",
+   "aliases": [],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Stasis",
+   "aliases": [],
+   "sub_kind": "JavaScript and framework generators",
+   "depth": "deep"
+  },
+  {
+   "name": "MkDocs",
+   "aliases": [
+    "Material for MkDocs"
+   ],
+   "sub_kind": "documentation site generators",
+   "depth": "common"
+  },
+  {
+   "name": "Sphinx",
+   "aliases": [
+    "Sphinx documentation"
+   ],
+   "sub_kind": "documentation site generators",
+   "depth": "common"
+  },
+  {
+   "name": "Antora",
+   "aliases": [],
+   "sub_kind": "documentation site generators",
+   "depth": "mid"
+  },
+  {
+   "name": "mdBook",
+   "aliases": [
+    "mdbook"
+   ],
+   "sub_kind": "documentation site generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Slate",
+   "aliases": [],
+   "sub_kind": "documentation site generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Quarto",
+   "aliases": [],
+   "sub_kind": "documentation site generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Jupyter Book",
+   "aliases": [
+    "jupyterbook"
+   ],
+   "sub_kind": "documentation site generators",
+   "depth": "mid"
+  },
+  {
+   "name": "GitBook",
+   "aliases": [
+    "gitbook-cli"
+   ],
+   "sub_kind": "documentation site generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Orchid",
+   "aliases": [],
+   "sub_kind": "documentation site generators",
+   "depth": "deep"
+  },
+  {
+   "name": "DocFX",
+   "aliases": [],
+   "sub_kind": "documentation site generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Octopress",
+   "aliases": [],
+   "sub_kind": "language-based publishing systems",
+   "depth": "common"
+  },
+  {
+   "name": "Hakyll",
+   "aliases": [],
+   "sub_kind": "language-based publishing systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Lektor",
+   "aliases": [],
+   "sub_kind": "language-based publishing systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Pollen",
+   "aliases": [],
+   "sub_kind": "language-based publishing systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Frog",
+   "aliases": [],
+   "sub_kind": "language-based publishing systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Blogdown",
+   "aliases": [
+    "R blogdown"
+   ],
+   "sub_kind": "language-based publishing systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Franklin.jl",
+   "aliases": [
+    "Franklin"
+   ],
+   "sub_kind": "language-based publishing systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Coleslaw",
+   "aliases": [],
+   "sub_kind": "language-based publishing systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Yst",
+   "aliases": [],
+   "sub_kind": "language-based publishing systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Soupault",
+   "aliases": [],
+   "sub_kind": "language-based publishing systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Serum",
+   "aliases": [],
+   "sub_kind": "language-based publishing systems",
+   "depth": "deep"
+  }
+ ]
+}

@@ -131,6 +131,7 @@ def plan_source_ids(plan: dict) -> set[str]:
     """Every source of a plan under the id a plan's "main" mapping (and "covers") may use."""
     ids = {f"{l['repo']}/{l['path']}" for l in plan.get("listings", []) if isinstance(l, dict) and {"repo", "path"} <= set(l)}
     ids |= {c for c in plan.get("wiki", []) if isinstance(c, str)}
+    ids |= {t for t in plan.get("wikilist", []) if isinstance(t, str)}
     ids |= {f"repology:{r['repo']}/{r['category']}" for r in plan.get("repology", []) if isinstance(r, dict) and {"repo", "category"} <= set(r)}
     ids |= {f"{e['tree']}/{e['file']}" for e in plan.get("extract", []) if isinstance(e, dict) and {"tree", "file"} <= set(e)}
     ids |= {t for t in plan.get("trees", []) if isinstance(t, str)}
@@ -355,6 +356,9 @@ PLAN_SCHEMA = """A plan is JSON: {
                                           its package names are candidates; best for software kinds; at least 8 projects
   "wiki":     ["Category:Disk scheduling algorithms"],   Wikipedia categories: their article titles are candidates
                                           (articles in the category and its direct subcategories; each must hold at least 8)
+  "wikilist": ["List of Nvidia graphics processing units", "ANT catalog"]   Wikipedia LIST PAGES and catalog articles:
+                                          every bullet, table row (first cell) and section heading is a candidate line;
+                                          for members that have no article of their own (models, codenames, venues)
   "packages": [{"source": "google-fonts"}, {"source": "homebrew-cask", "prefix": "font-"}, {"source": "debian", "prefix": "fonts-"}]
                                           package registries (local corpora): every Google Fonts family; Homebrew casks / Debian
                                           packages whose name starts with the prefix (names cleaned to what a player types)
@@ -365,7 +369,7 @@ PLAN_SCHEMA = """A plan is JSON: {
                                           sources above (repo/path, tree, or category title) that name its members
   "context":  ["file system"]             optional: scorer counts must co-occur with one of these phrases (for short proper nouns)
 }
-At least one of heads (with trees), listings, extract, wiki, repology or packages. Source choice is the biggest lever on recall: prefer a listing whose
+At least one of heads (with trees), listings, extract, wiki, wikilist, repology or packages. Source choice is the biggest lever on recall: prefer a listing whose
 entry NAMES are the kinds themselves (one directory or file per compiler, per DNS record type, per codec...), in the
 canonical project or registry repo. Several listings are fine. Mixed plans (listings + head-noun mining) are fine."""
 
@@ -377,11 +381,11 @@ def check_plan(plan, run: Run, kept: frozenset[str] = frozenset(), notes: list[s
     noted in `notes` instead of failing (the floor screens new sources). `gaps`: only a re-source passes it; scope
     sub-kinds no source covers go there (the caller must report them) instead of failing, so the covered ones still
     grow. A new plan (the full pipeline) keeps the hard check."""
-    keys = {"sparse", "heads", "trees", "listings", "extract", "wiki", "repology", "packages", "main", "covers", "context", "reference"}
+    keys = {"sparse", "heads", "trees", "listings", "extract", "wiki", "wikilist", "repology", "packages", "main", "covers", "context", "reference"}
     if not isinstance(plan, dict) or not set(plan) <= keys:
         raise ValueError(f"plan must be an object with only the keys {sorted(keys)}")
-    if not any(plan.get(k) for k in ("listings", "extract", "wiki", "repology", "packages")) and not (plan.get("heads") and plan.get("trees")):
-        raise ValueError("plan needs listings, extract, wiki, repology, packages, or heads together with trees")
+    if not any(plan.get(k) for k in ("listings", "extract", "wiki", "wikilist", "repology", "packages")) and not (plan.get("heads") and plan.get("trees")):
+        raise ValueError("plan needs listings, extract, wiki, wikilist, repology, packages, or heads together with trees")
     scope = scope_text(run.cid)
     if scope is not None:
         main = scope_main_sources(scope)
@@ -444,6 +448,15 @@ def check_plan(plan, run: Run, kept: frozenset[str] = frozenset(), notes: list[s
         if n > MAX_WIKI_ARTICLES:
             raise ValueError(f"wiki category {cat!r} has {n} articles: too broad (at most {MAX_WIKI_ARTICLES}; "
                              "\"Windows software\" lists every program for Windows): pick a narrower one")
+    for title in plan.get("wikilist", []):
+        if not (isinstance(title, str) and title and not title.startswith("Category:")):
+            raise ValueError(f"wikilist entries are Wikipedia page titles (not categories: those go in wiki), got {title!r}")
+        try:  # exactly what harvest will read (fetched once, cached in the corpora)
+            n = len(load_module("harvest", REPO / "scripts" / "harvest.py").wikilist_lines(title))
+        except RuntimeError as e:
+            raise ValueError(str(e)) from e
+        if n < 8:
+            raise ValueError(f"wikilist page {title!r} gives {n} entries (needs 8; check the exact title)")
     for l in plan.get("listings", []):
         if not (isinstance(l, dict) and {"repo", "path"} <= set(l) <= {"repo", "path", "type", "exclude"}
                 and l.get("type", "dir") in ("dir", "file")):
@@ -666,6 +679,9 @@ kinds no single repo lists, but use ONLY titles from this verified list (searche
 Categories that actually hold the scope spec's own example answers (the strongest evidence a category lists this kind;
 also verified, also usable):
 {example_suggestions(run.cid)}
+Wikipedia LIST pages ("wikilist": "List of Nvidia graphics processing units", "List of computer science conferences",
+"ANT catalog") name members that have no article of their own (models, codenames, venues, catalog items), which no
+category holds: add one for every sub-kind whose members live mostly in a list or table. Exact page titles only.
 When the prompt names a closed set (award winners, a company's products, a decade's machines), the category that lists
 exactly that set ("Category:Turing Award laureates") is the source; broad topic categories around it are not.
 Category membership is noisy (people, companies, concepts): the filter passes remove those, so a broad category is fine,
@@ -1537,7 +1553,7 @@ def stage_recall(run: Run) -> None:
     share_all = (len(covered) + aliased) / real if real else 0.0
     # Head by evidence (headrecall.py): the probe answers with real public attention, whatever depth the writer gave
     # them; measured before triage, exactly as calibrate-recall.py measures the approved banks the bar comes from.
-    head, head_how = HR.evidence_head(probe)
+    head, head_how = HR.evidence_head(probe, prompt_subject(b["prompt"]))
     share = HR.share(head, lambda x: x in covered)
     head_ok = sum(1 for x in head if x in covered)
     try:

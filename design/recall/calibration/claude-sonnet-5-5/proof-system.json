@@ -1,0 +1,707 @@
+{
+ "cid": "proof-system",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a proof system",
+ "probe_size": 74,
+ "head_how": "20 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Hilbert system",
+  "Frege's Begriffsschrift",
+  "Principia Mathematica",
+  "Natural deduction",
+  "Sequent calculus",
+  "Linear logic sequent calculus",
+  "Resolution",
+  "Paramodulation",
+  "Analytic tableaux",
+  "Semantic tableaux",
+  "Calculus of Inductive Constructions",
+  "Lean's kernel",
+  "Isabelle/HOL",
+  "Agda",
+  "Martin-Löf type theory",
+  "Calculus of Constructions",
+  "Homotopy type theory",
+  "Idris",
+  "Pure type systems",
+  "Hoare logic"
+ ],
+ "head_missing": [
+  "Paramodulation",
+  "Homotopy type theory",
+  "Idris"
+ ],
+ "share": 0.85,
+ "all_share": 0.676,
+ "probe": [
+  {
+   "name": "Hilbert system",
+   "aliases": [
+    "Hilbert-style calculus",
+    "Hilbert calculus",
+    "Hilbert-style proof system"
+   ],
+   "sub_kind": "Hilbert-style calculi",
+   "depth": "common"
+  },
+  {
+   "name": "Frege's Begriffsschrift",
+   "aliases": [
+    "Begriffsschrift",
+    "Frege's calculus"
+   ],
+   "sub_kind": "Hilbert-style calculi",
+   "depth": "common"
+  },
+  {
+   "name": "Principia Mathematica",
+   "aliases": [
+    "Principia calculus",
+    "Russell and Whitehead's system"
+   ],
+   "sub_kind": "Hilbert-style calculi",
+   "depth": "mid"
+  },
+  {
+   "name": "Frege system",
+   "aliases": [
+    "Frege proof system",
+    "Frege proofs"
+   ],
+   "sub_kind": "Hilbert-style calculi",
+   "depth": "mid"
+  },
+  {
+   "name": "Łukasiewicz's axiom calculus",
+   "aliases": [
+    "Lukasiewicz calculus",
+    "Łukasiewicz three-axiom system",
+    "Lukasiewicz axioms"
+   ],
+   "sub_kind": "Hilbert-style calculi",
+   "depth": "mid"
+  },
+  {
+   "name": "Hilbert's epsilon calculus",
+   "aliases": [
+    "epsilon calculus",
+    "Hilbert epsilon calculus"
+   ],
+   "sub_kind": "Hilbert-style calculi",
+   "depth": "deep"
+  },
+  {
+   "name": "Natural deduction",
+   "aliases": [
+    "Gentzen natural deduction",
+    "natural deduction system"
+   ],
+   "sub_kind": "Natural deduction",
+   "depth": "common"
+  },
+  {
+   "name": "Gentzen's NK",
+   "aliases": [
+    "NK",
+    "classical natural deduction"
+   ],
+   "sub_kind": "Natural deduction",
+   "depth": "mid"
+  },
+  {
+   "name": "Gentzen's NJ",
+   "aliases": [
+    "NJ",
+    "intuitionistic natural deduction"
+   ],
+   "sub_kind": "Natural deduction",
+   "depth": "mid"
+  },
+  {
+   "name": "Fitch-style deduction",
+   "aliases": [
+    "Fitch system",
+    "Fitch calculus",
+    "Fitch notation"
+   ],
+   "sub_kind": "Natural deduction",
+   "depth": "mid"
+  },
+  {
+   "name": "Prawitz's natural deduction",
+   "aliases": [
+    "Prawitz natural deduction",
+    "Prawitz system"
+   ],
+   "sub_kind": "Natural deduction",
+   "depth": "deep"
+  },
+  {
+   "name": "Jaśkowski's natural deduction",
+   "aliases": [
+    "Jaskowski system",
+    "Jaśkowski system"
+   ],
+   "sub_kind": "Natural deduction",
+   "depth": "deep"
+  },
+  {
+   "name": "Sequent calculus",
+   "aliases": [
+    "Gentzen sequent calculus",
+    "sequent system"
+   ],
+   "sub_kind": "Sequent calculi",
+   "depth": "common"
+  },
+  {
+   "name": "Gentzen's LK",
+   "aliases": [
+    "LK",
+    "classical sequent calculus"
+   ],
+   "sub_kind": "Sequent calculi",
+   "depth": "common"
+  },
+  {
+   "name": "Gentzen's LJ",
+   "aliases": [
+    "LJ",
+    "intuitionistic sequent calculus"
+   ],
+   "sub_kind": "Sequent calculi",
+   "depth": "mid"
+  },
+  {
+   "name": "Linear logic sequent calculus",
+   "aliases": [
+    "Girard's LL",
+    "LL",
+    "linear logic"
+   ],
+   "sub_kind": "Sequent calculi",
+   "depth": "mid"
+  },
+  {
+   "name": "Kleene's G3",
+   "aliases": [
+    "G3",
+    "G3c",
+    "G3i"
+   ],
+   "sub_kind": "Sequent calculi",
+   "depth": "deep"
+  },
+  {
+   "name": "Proof nets",
+   "aliases": [
+    "Girard proof nets",
+    "proof structures"
+   ],
+   "sub_kind": "Sequent calculi",
+   "depth": "deep"
+  },
+  {
+   "name": "Display calculus",
+   "aliases": [
+    "Belnap's display logic",
+    "display logic"
+   ],
+   "sub_kind": "Sequent calculi",
+   "depth": "deep"
+  },
+  {
+   "name": "Calculus of structures",
+   "aliases": [
+    "deep inference",
+    "Guglielmi's calculus of structures"
+   ],
+   "sub_kind": "Sequent calculi",
+   "depth": "deep"
+  },
+  {
+   "name": "Resolution",
+   "aliases": [
+    "resolution principle",
+    "resolution refutation",
+    "resolution calculus"
+   ],
+   "sub_kind": "Resolution and refutation",
+   "depth": "common"
+  },
+  {
+   "name": "SLD resolution",
+   "aliases": [
+    "SLD",
+    "Selective Linear Definite resolution"
+   ],
+   "sub_kind": "Resolution and refutation",
+   "depth": "mid"
+  },
+  {
+   "name": "Robinson resolution calculus",
+   "aliases": [
+    "Robinson's resolution",
+    "Robinson resolution"
+   ],
+   "sub_kind": "Resolution and refutation",
+   "depth": "mid"
+  },
+  {
+   "name": "Superposition calculus",
+   "aliases": [
+    "superposition",
+    "Bachmair-Ganzinger superposition"
+   ],
+   "sub_kind": "Resolution and refutation",
+   "depth": "mid"
+  },
+  {
+   "name": "Paramodulation",
+   "aliases": [
+    "paramodulation calculus"
+   ],
+   "sub_kind": "Resolution and refutation",
+   "depth": "deep"
+  },
+  {
+   "name": "Hyperresolution",
+   "aliases": [
+    "hyper-resolution"
+   ],
+   "sub_kind": "Resolution and refutation",
+   "depth": "deep"
+  },
+  {
+   "name": "Model elimination",
+   "aliases": [
+    "Loveland's model elimination",
+    "ME calculus"
+   ],
+   "sub_kind": "Resolution and refutation",
+   "depth": "deep"
+  },
+  {
+   "name": "Extended resolution",
+   "aliases": [
+    "Tseitin extended resolution"
+   ],
+   "sub_kind": "Resolution and refutation",
+   "depth": "deep"
+  },
+  {
+   "name": "Analytic tableaux",
+   "aliases": [
+    "tableau method",
+    "method of analytic tableaux",
+    "tableaux"
+   ],
+   "sub_kind": "Tableaux",
+   "depth": "common"
+  },
+  {
+   "name": "Semantic tableaux",
+   "aliases": [
+    "semantic tableau",
+    "truth trees"
+   ],
+   "sub_kind": "Tableaux",
+   "depth": "mid"
+  },
+  {
+   "name": "Smullyan's tableaux",
+   "aliases": [
+    "Smullyan analytic tableaux",
+    "signed tableaux"
+   ],
+   "sub_kind": "Tableaux",
+   "depth": "deep"
+  },
+  {
+   "name": "Connection method",
+   "aliases": [
+    "Bibel connection method",
+    "connection calculus"
+   ],
+   "sub_kind": "Tableaux",
+   "depth": "deep"
+  },
+  {
+   "name": "Calculus of Inductive Constructions",
+   "aliases": [
+    "CIC",
+    "Coq's CIC",
+    "Coq kernel",
+    "Coq",
+    "Rocq"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "common"
+  },
+  {
+   "name": "Lean's kernel",
+   "aliases": [
+    "Lean",
+    "Lean 4",
+    "Lean kernel"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "common"
+  },
+  {
+   "name": "Isabelle/HOL",
+   "aliases": [
+    "Isabelle",
+    "Isabelle HOL"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "common"
+  },
+  {
+   "name": "Agda",
+   "aliases": [
+    "Agda type theory"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "common"
+  },
+  {
+   "name": "Martin-Löf type theory",
+   "aliases": [
+    "MLTT",
+    "Martin-Lof type theory",
+    "intuitionistic type theory"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "common"
+  },
+  {
+   "name": "Calculus of Constructions",
+   "aliases": [
+    "CoC",
+    "Coquand-Huet calculus"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "mid"
+  },
+  {
+   "name": "HOL Light",
+   "aliases": [
+    "HOL-Light"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "mid"
+  },
+  {
+   "name": "HOL4",
+   "aliases": [
+    "HOL",
+    "HOL theorem prover"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Mizar",
+   "aliases": [
+    "Mizar system"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Metamath",
+   "aliases": [
+    "set.mm"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "mid"
+  },
+  {
+   "name": "ACL2",
+   "aliases": [
+    "A Computational Logic for Applicative Common Lisp"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "mid"
+  },
+  {
+   "name": "PVS",
+   "aliases": [
+    "Prototype Verification System"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Nuprl",
+   "aliases": [
+    "NuPRL",
+    "Constructive Type Theory"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Homotopy type theory",
+   "aliases": [
+    "HoTT"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Idris",
+   "aliases": [
+    "Idris 2"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Cubical type theory",
+   "aliases": [
+    "Cubical Agda",
+    "CCHM type theory"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Pure type systems",
+   "aliases": [
+    "PTS",
+    "lambda cube"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Edinburgh Logical Framework",
+   "aliases": [
+    "LF",
+    "Twelf"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Isabelle/Pure",
+   "aliases": [
+    "Isabelle meta-logic"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Automath",
+   "aliases": [
+    "de Bruijn's Automath"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "deep"
+  },
+  {
+   "name": "LCF",
+   "aliases": [
+    "Logic for Computable Functions",
+    "Edinburgh LCF"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Dedukti",
+   "aliases": [
+    "lambda-Pi modulo rewriting"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Predicative CIC",
+   "aliases": [
+    "pCIC",
+    "pCuIC"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Quantitative type theory",
+   "aliases": [
+    "QTT"
+   ],
+   "sub_kind": "Type-theoretic and proof-assistant systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Nullstellensatz certificates",
+   "aliases": [
+    "Nullstellensatz proof system",
+    "Nullstellensatz proofs"
+   ],
+   "sub_kind": "Algebraic and computational proof methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Gröbner basis certificates",
+   "aliases": [
+    "Groebner basis proofs",
+    "Gröbner basis proofs"
+   ],
+   "sub_kind": "Algebraic and computational proof methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Positivstellensatz refutations",
+   "aliases": [
+    "Positivstellensatz",
+    "Positivstellensatz certificates"
+   ],
+   "sub_kind": "Algebraic and computational proof methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Polynomial calculus",
+   "aliases": [
+    "PC proof system",
+    "polynomial calculus resolution"
+   ],
+   "sub_kind": "Algebraic and computational proof methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Sum-of-squares proofs",
+   "aliases": [
+    "SOS proofs",
+    "sum of squares proof system",
+    "Lasserre hierarchy"
+   ],
+   "sub_kind": "Algebraic and computational proof methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Cutting planes",
+   "aliases": [
+    "Chvátal-Gomory cutting planes",
+    "cutting planes proof system"
+   ],
+   "sub_kind": "Algebraic and computational proof methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Ideal proof system",
+   "aliases": [
+    "IPS",
+    "Grochow-Pitassi proof system"
+   ],
+   "sub_kind": "Algebraic and computational proof methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Hoare logic",
+   "aliases": [
+    "Floyd-Hoare logic",
+    "Hoare triples",
+    "Hoare calculus"
+   ],
+   "sub_kind": "Proof-theoretic calculi for specific logics",
+   "depth": "common"
+  },
+  {
+   "name": "Separation logic",
+   "aliases": [
+    "Reynolds separation logic",
+    "O'Hearn separation logic"
+   ],
+   "sub_kind": "Proof-theoretic calculi for specific logics",
+   "depth": "common"
+  },
+  {
+   "name": "Dynamic logic (KeY)",
+   "aliases": [
+    "KeY",
+    "Java dynamic logic",
+    "JavaDL",
+    "Harel dynamic logic",
+    "dynamic logic"
+   ],
+   "sub_kind": "Proof-theoretic calculi for specific logics",
+   "depth": "mid"
+  },
+  {
+   "name": "Weakest precondition calculus",
+   "aliases": [
+    "Dijkstra's wp",
+    "predicate transformers",
+    "wp calculus"
+   ],
+   "sub_kind": "Proof-theoretic calculi for specific logics",
+   "depth": "mid"
+  },
+  {
+   "name": "Incorrectness logic",
+   "aliases": [
+    "O'Hearn incorrectness logic"
+   ],
+   "sub_kind": "Proof-theoretic calculi for specific logics",
+   "depth": "mid"
+  },
+  {
+   "name": "Concurrent separation logic",
+   "aliases": [
+    "CSL"
+   ],
+   "sub_kind": "Proof-theoretic calculi for specific logics",
+   "depth": "deep"
+  },
+  {
+   "name": "Differential dynamic logic",
+   "aliases": [
+    "KeYmaera X logic",
+    "dL calculus"
+   ],
+   "sub_kind": "Proof-theoretic calculi for specific logics",
+   "depth": "deep"
+  },
+  {
+   "name": "Cut-free LK",
+   "aliases": [
+    "LK without cut",
+    "cut-free sequent calculus",
+    "Gentzen Hauptsatz calculus"
+   ],
+   "sub_kind": "Frege-style and cut-free variants",
+   "depth": "mid"
+  },
+  {
+   "name": "Extended Frege",
+   "aliases": [
+    "Extended Frege system",
+    "EF proof system"
+   ],
+   "sub_kind": "Frege-style and cut-free variants",
+   "depth": "deep"
+  },
+  {
+   "name": "Tait calculus",
+   "aliases": [
+    "Schütte-Tait calculus",
+    "Tait's calculus",
+    "Schutte calculus"
+   ],
+   "sub_kind": "Frege-style and cut-free variants",
+   "depth": "deep"
+  },
+  {
+   "name": "PK",
+   "aliases": [
+    "propositional sequent calculus PK",
+    "propositional LK"
+   ],
+   "sub_kind": "Frege-style and cut-free variants",
+   "depth": "deep"
+  }
+ ]
+}

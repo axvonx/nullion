@@ -1,0 +1,708 @@
+{
+ "cid": "parser-generator",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a parser generator",
+ "probe_size": 76,
+ "head_how": "9 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "yacc",
+  "Bison",
+  "ocamlyacc",
+  "PEG.js",
+  "Mouse",
+  "Pegged",
+  "Lark",
+  "SPARK",
+  "tree-sitter"
+ ],
+ "head_missing": [
+  "Mouse",
+  "Pegged",
+  "SPARK"
+ ],
+ "share": 0.667,
+ "all_share": 0.592,
+ "probe": [
+  {
+   "name": "yacc",
+   "aliases": [
+    "Yet Another Compiler Compiler",
+    "yacc"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "common"
+  },
+  {
+   "name": "Bison",
+   "aliases": [
+    "GNU Bison",
+    "GNU yacc"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "common"
+  },
+  {
+   "name": "Lemon",
+   "aliases": [
+    "Lemon parser generator",
+    "lemon.c"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "common"
+  },
+  {
+   "name": "Menhir",
+   "aliases": [
+    "menhir parser generator"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "common"
+  },
+  {
+   "name": "Happy",
+   "aliases": [
+    "Happy parser generator",
+    "Haskell Happy"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "common"
+  },
+  {
+   "name": "Byacc",
+   "aliases": [
+    "Berkeley Yacc",
+    "Berkeley yacc",
+    "byacc"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "common"
+  },
+  {
+   "name": "ocamlyacc",
+   "aliases": [
+    "OCaml yacc",
+    "ocaml-yacc"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "mid"
+  },
+  {
+   "name": "LALRPOP",
+   "aliases": [
+    "lalrpop"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "mid"
+  },
+  {
+   "name": "racc",
+   "aliases": [
+    "Ruby yacc",
+    "Racc"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Jison",
+   "aliases": [
+    "jison"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "mid"
+  },
+  {
+   "name": "goyacc",
+   "aliases": [
+    "go yacc",
+    "go tool yacc"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "mid"
+  },
+  {
+   "name": "ML-Yacc",
+   "aliases": [
+    "mlyacc",
+    "ML Yacc",
+    "SML/NJ ML-Yacc"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Hyacc",
+   "aliases": [
+    "hyacc",
+    "Hyacc parser generator"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "deep"
+  },
+  {
+   "name": "BTYACC",
+   "aliases": [
+    "btyacc",
+    "Backtracking yacc"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Lrama",
+   "aliases": [
+    "lrama"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "deep"
+  },
+  {
+   "name": "yecc",
+   "aliases": [
+    "Erlang yecc",
+    "leex and yecc"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Bisonc++",
+   "aliases": [
+    "bisonc++",
+    "bisonc"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "deep"
+  },
+  {
+   "name": "MSTA",
+   "aliases": [
+    "msta",
+    "Msta parser generator"
+   ],
+   "sub_kind": "LR and LALR generators",
+   "depth": "deep"
+  },
+  {
+   "name": "ANTLR",
+   "aliases": [
+    "ANother Tool for Language Recognition",
+    "ANTLR4",
+    "ANTLR 4",
+    "antlr3"
+   ],
+   "sub_kind": "LL and recursive-descent generators",
+   "depth": "common"
+  },
+  {
+   "name": "Coco/R",
+   "aliases": [
+    "Coco",
+    "CocoR",
+    "Coco R"
+   ],
+   "sub_kind": "LL and recursive-descent generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Parse::RecDescent",
+   "aliases": [
+    "Parse RecDescent",
+    "RecDescent"
+   ],
+   "sub_kind": "LL and recursive-descent generators",
+   "depth": "mid"
+  },
+  {
+   "name": "LLgen",
+   "aliases": [
+    "llgen",
+    "LL(1) generator"
+   ],
+   "sub_kind": "LL and recursive-descent generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Yapps",
+   "aliases": [
+    "yapps",
+    "Yet Another Python Parser System"
+   ],
+   "sub_kind": "LL and recursive-descent generators",
+   "depth": "deep"
+  },
+  {
+   "name": "PCCTS",
+   "aliases": [
+    "Purdue Compiler Construction Tool Set",
+    "pccts"
+   ],
+   "sub_kind": "LL and recursive-descent generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Grammatica",
+   "aliases": [
+    "grammatica"
+   ],
+   "sub_kind": "LL and recursive-descent generators",
+   "depth": "deep"
+  },
+  {
+   "name": "LLnextgen",
+   "aliases": [
+    "llnextgen"
+   ],
+   "sub_kind": "LL and recursive-descent generators",
+   "depth": "deep"
+  },
+  {
+   "name": "JavaCC",
+   "aliases": [
+    "Java Compiler Compiler",
+    "Java CC"
+   ],
+   "sub_kind": "Generators for Java and .NET",
+   "depth": "common"
+  },
+  {
+   "name": "CUP",
+   "aliases": [
+    "Java CUP",
+    "Construct Useful Parsers",
+    "JavaCUP"
+   ],
+   "sub_kind": "Generators for Java and .NET",
+   "depth": "common"
+  },
+  {
+   "name": "SableCC",
+   "aliases": [
+    "Sable CC",
+    "sablecc"
+   ],
+   "sub_kind": "Generators for Java and .NET",
+   "depth": "mid"
+  },
+  {
+   "name": "Gardens Point Parser Generator",
+   "aliases": [
+    "GPPG",
+    "Gardens Point LEX/YACC",
+    "gppg"
+   ],
+   "sub_kind": "Generators for Java and .NET",
+   "depth": "deep"
+  },
+  {
+   "name": "Jacc",
+   "aliases": [
+    "jacc",
+    "Just Another Compiler Compiler"
+   ],
+   "sub_kind": "Generators for Java and .NET",
+   "depth": "deep"
+  },
+  {
+   "name": "Beaver",
+   "aliases": [
+    "Beaver parser generator",
+    "beaver"
+   ],
+   "sub_kind": "Generators for Java and .NET",
+   "depth": "deep"
+  },
+  {
+   "name": "jay",
+   "aliases": [
+    "Jay parser generator",
+    "jay yacc"
+   ],
+   "sub_kind": "Generators for Java and .NET",
+   "depth": "deep"
+  },
+  {
+   "name": "GOLD Parser",
+   "aliases": [
+    "GOLD Parsing System",
+    "GOLD Parser Builder"
+   ],
+   "sub_kind": "Generators for Java and .NET",
+   "depth": "deep"
+  },
+  {
+   "name": "PEG.js",
+   "aliases": [
+    "pegjs",
+    "PEGjs",
+    "peg js"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "common"
+  },
+  {
+   "name": "Peggy",
+   "aliases": [
+    "peggyjs",
+    "Peggy.js"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "common"
+  },
+  {
+   "name": "Pest",
+   "aliases": [
+    "pest.rs",
+    "pest parser"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "common"
+  },
+  {
+   "name": "Canopy",
+   "aliases": [
+    "canopy parser generator",
+    "Canopy PEG"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Ohm",
+   "aliases": [
+    "Ohm.js",
+    "ohm-js"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Parsimonious",
+   "aliases": [
+    "parsimonious"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "mid"
+  },
+  {
+   "name": "pegen",
+   "aliases": [
+    "CPython PEG generator",
+    "peg_generator"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Rats!",
+   "aliases": [
+    "Rats",
+    "Rats parser generator"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Waxeye",
+   "aliases": [
+    "waxeye"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "deep"
+  },
+  {
+   "name": "TatSu",
+   "aliases": [
+    "Grako",
+    "tatsu"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Arpeggio",
+   "aliases": [
+    "arpeggio"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "deep"
+  },
+  {
+   "name": "peg/leg",
+   "aliases": [
+    "Piumarta peg",
+    "leg parser generator"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Treetop",
+   "aliases": [
+    "treetop"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Mouse",
+   "aliases": [
+    "Mouse PEG",
+    "Mouse parser generator"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Pegged",
+   "aliases": [
+    "pegged",
+    "D Pegged"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "deep"
+  },
+  {
+   "name": "cpp-peglib",
+   "aliases": [
+    "peglib",
+    "cpp peglib"
+   ],
+   "sub_kind": "PEG generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Lark",
+   "aliases": [
+    "lark-parser",
+    "Lark parser",
+    "Python Lark"
+   ],
+   "sub_kind": "General and GLR generators",
+   "depth": "common"
+  },
+  {
+   "name": "Nearley",
+   "aliases": [
+    "nearley.js",
+    "nearleyjs"
+   ],
+   "sub_kind": "General and GLR generators",
+   "depth": "common"
+  },
+  {
+   "name": "Elkhound",
+   "aliases": [
+    "elkhound GLR"
+   ],
+   "sub_kind": "General and GLR generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Spirit",
+   "aliases": [
+    "Boost.Spirit",
+    "Boost Spirit",
+    "Spirit Parser Framework"
+   ],
+   "sub_kind": "General and GLR generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Marpa",
+   "aliases": [
+    "Marpa::R2",
+    "Marpa parser"
+   ],
+   "sub_kind": "General and GLR generators",
+   "depth": "mid"
+  },
+  {
+   "name": "DParser",
+   "aliases": [
+    "dparser",
+    "D Parser"
+   ],
+   "sub_kind": "General and GLR generators",
+   "depth": "deep"
+  },
+  {
+   "name": "SPARK",
+   "aliases": [
+    "Scanning Parsing and Rewriting Kit",
+    "spark parser"
+   ],
+   "sub_kind": "General and GLR generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Accent",
+   "aliases": [
+    "Accent compiler-compiler",
+    "Accent parser generator"
+   ],
+   "sub_kind": "General and GLR generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Dypgen",
+   "aliases": [
+    "dypgen"
+   ],
+   "sub_kind": "General and GLR generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Instaparse",
+   "aliases": [
+    "instaparse"
+   ],
+   "sub_kind": "General and GLR generators",
+   "depth": "deep"
+  },
+  {
+   "name": "tree-sitter",
+   "aliases": [
+    "Tree-sitter",
+    "treesitter",
+    "tree sitter"
+   ],
+   "sub_kind": "Editor and incremental generators",
+   "depth": "common"
+  },
+  {
+   "name": "Lezer",
+   "aliases": [
+    "lezer parser",
+    "CodeMirror Lezer"
+   ],
+   "sub_kind": "Editor and incremental generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Langium",
+   "aliases": [
+    "langium"
+   ],
+   "sub_kind": "Editor and incremental generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Grammar-Kit",
+   "aliases": [
+    "GrammarKit",
+    "JetBrains Grammar-Kit",
+    "Grammar Kit"
+   ],
+   "sub_kind": "Editor and incremental generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Meta-II",
+   "aliases": [
+    "META II",
+    "Meta II",
+    "METAII"
+   ],
+   "sub_kind": "Historical compiler-compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "TMG",
+   "aliases": [
+    "TransMoGrifier",
+    "tmg compiler-compiler"
+   ],
+   "sub_kind": "Historical compiler-compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "TREE-META",
+   "aliases": [
+    "Tree Meta",
+    "TREEMETA"
+   ],
+   "sub_kind": "Historical compiler-compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "CWIC",
+   "aliases": [
+    "Compiler for Writing and Implementing Compilers"
+   ],
+   "sub_kind": "Historical compiler-compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Brooker-Morris Compiler Compiler",
+   "aliases": [
+    "Atlas Compiler Compiler",
+    "Brooker Morris compiler compiler"
+   ],
+   "sub_kind": "Historical compiler-compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "PQCC",
+   "aliases": [
+    "Production Quality Compiler-Compiler",
+    "Production Quality Compiler Compiler"
+   ],
+   "sub_kind": "Historical compiler-compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Xtext",
+   "aliases": [
+    "Eclipse Xtext"
+   ],
+   "sub_kind": "Language-workbench generators",
+   "depth": "mid"
+  },
+  {
+   "name": "Rascal",
+   "aliases": [
+    "Rascal MPL",
+    "Rascal metaprogramming language"
+   ],
+   "sub_kind": "Language-workbench generators",
+   "depth": "mid"
+  },
+  {
+   "name": "SDF",
+   "aliases": [
+    "SGLR",
+    "Syntax Definition Formalism",
+    "SDF3"
+   ],
+   "sub_kind": "Language-workbench generators",
+   "depth": "deep"
+  },
+  {
+   "name": "Spoofax",
+   "aliases": [
+    "Spoofax language workbench"
+   ],
+   "sub_kind": "Language-workbench generators",
+   "depth": "deep"
+  },
+  {
+   "name": "ASF+SDF",
+   "aliases": [
+    "ASF+SDF Meta-Environment",
+    "Meta-Environment"
+   ],
+   "sub_kind": "Language-workbench generators",
+   "depth": "deep"
+  },
+  {
+   "name": "TXL",
+   "aliases": [
+    "TXL transformation language",
+    "Turing eXtender Language"
+   ],
+   "sub_kind": "Language-workbench generators",
+   "depth": "deep"
+  }
+ ]
+}

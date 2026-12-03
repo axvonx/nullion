@@ -1,0 +1,446 @@
+{
+ "cid": "python-stdlib-module",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Python standard library module",
+ "probe_size": 64,
+ "head_how": "17 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "json",
+  "re",
+  "random",
+  "zlib",
+  "mmap",
+  "syslog",
+  "posix",
+  "time",
+  "gc",
+  "signal",
+  "errno",
+  "pwd",
+  "logging",
+  "unittest",
+  "sqlite3",
+  "email",
+  "encodings"
+ ],
+ "head_missing": [
+  "encodings"
+ ],
+ "share": 0.941,
+ "all_share": 0.984,
+ "probe": [
+  {
+   "name": "json",
+   "aliases": [],
+   "sub_kind": "pure-Python modules",
+   "depth": "common"
+  },
+  {
+   "name": "os",
+   "aliases": [],
+   "sub_kind": "pure-Python modules",
+   "depth": "common"
+  },
+  {
+   "name": "re",
+   "aliases": [
+    "regex",
+    "regular expressions"
+   ],
+   "sub_kind": "pure-Python modules",
+   "depth": "common"
+  },
+  {
+   "name": "random",
+   "aliases": [],
+   "sub_kind": "pure-Python modules",
+   "depth": "common"
+  },
+  {
+   "name": "datetime",
+   "aliases": [],
+   "sub_kind": "pure-Python modules",
+   "depth": "common"
+  },
+  {
+   "name": "collections",
+   "aliases": [],
+   "sub_kind": "pure-Python modules",
+   "depth": "common"
+  },
+  {
+   "name": "argparse",
+   "aliases": [],
+   "sub_kind": "pure-Python modules",
+   "depth": "common"
+  },
+  {
+   "name": "pathlib",
+   "aliases": [],
+   "sub_kind": "pure-Python modules",
+   "depth": "mid"
+  },
+  {
+   "name": "textwrap",
+   "aliases": [],
+   "sub_kind": "pure-Python modules",
+   "depth": "mid"
+  },
+  {
+   "name": "this",
+   "aliases": [
+    "zen of python"
+   ],
+   "sub_kind": "pure-Python modules",
+   "depth": "mid"
+  },
+  {
+   "name": "tabnanny",
+   "aliases": [],
+   "sub_kind": "pure-Python modules",
+   "depth": "deep"
+  },
+  {
+   "name": "colorsys",
+   "aliases": [],
+   "sub_kind": "pure-Python modules",
+   "depth": "deep"
+  },
+  {
+   "name": "graphlib",
+   "aliases": [],
+   "sub_kind": "pure-Python modules",
+   "depth": "deep"
+  },
+  {
+   "name": "symtable",
+   "aliases": [],
+   "sub_kind": "pure-Python modules",
+   "depth": "deep"
+  },
+  {
+   "name": "modulefinder",
+   "aliases": [],
+   "sub_kind": "pure-Python modules",
+   "depth": "deep"
+  },
+  {
+   "name": "math",
+   "aliases": [],
+   "sub_kind": "C extension modules",
+   "depth": "common"
+  },
+  {
+   "name": "zlib",
+   "aliases": [],
+   "sub_kind": "C extension modules",
+   "depth": "common"
+  },
+  {
+   "name": "select",
+   "aliases": [],
+   "sub_kind": "C extension modules",
+   "depth": "mid"
+  },
+  {
+   "name": "unicodedata",
+   "aliases": [],
+   "sub_kind": "C extension modules",
+   "depth": "mid"
+  },
+  {
+   "name": "binascii",
+   "aliases": [],
+   "sub_kind": "C extension modules",
+   "depth": "mid"
+  },
+  {
+   "name": "cmath",
+   "aliases": [],
+   "sub_kind": "C extension modules",
+   "depth": "mid"
+  },
+  {
+   "name": "mmap",
+   "aliases": [],
+   "sub_kind": "C extension modules",
+   "depth": "mid"
+  },
+  {
+   "name": "termios",
+   "aliases": [],
+   "sub_kind": "C extension modules",
+   "depth": "deep"
+  },
+  {
+   "name": "resource",
+   "aliases": [],
+   "sub_kind": "C extension modules",
+   "depth": "deep"
+  },
+  {
+   "name": "syslog",
+   "aliases": [],
+   "sub_kind": "C extension modules",
+   "depth": "deep"
+  },
+  {
+   "name": "grp",
+   "aliases": [],
+   "sub_kind": "C extension modules",
+   "depth": "deep"
+  },
+  {
+   "name": "posix",
+   "aliases": [],
+   "sub_kind": "C extension modules",
+   "depth": "deep"
+  },
+  {
+   "name": "sys",
+   "aliases": [],
+   "sub_kind": "built-in modules compiled into the interpreter",
+   "depth": "common"
+  },
+  {
+   "name": "time",
+   "aliases": [],
+   "sub_kind": "built-in modules compiled into the interpreter",
+   "depth": "common"
+  },
+  {
+   "name": "itertools",
+   "aliases": [],
+   "sub_kind": "built-in modules compiled into the interpreter",
+   "depth": "common"
+  },
+  {
+   "name": "gc",
+   "aliases": [
+    "garbage collector"
+   ],
+   "sub_kind": "built-in modules compiled into the interpreter",
+   "depth": "mid"
+  },
+  {
+   "name": "builtins",
+   "aliases": [],
+   "sub_kind": "built-in modules compiled into the interpreter",
+   "depth": "mid"
+  },
+  {
+   "name": "atexit",
+   "aliases": [],
+   "sub_kind": "built-in modules compiled into the interpreter",
+   "depth": "mid"
+  },
+  {
+   "name": "signal",
+   "aliases": [],
+   "sub_kind": "built-in modules compiled into the interpreter",
+   "depth": "mid"
+  },
+  {
+   "name": "faulthandler",
+   "aliases": [],
+   "sub_kind": "built-in modules compiled into the interpreter",
+   "depth": "mid"
+  },
+  {
+   "name": "errno",
+   "aliases": [],
+   "sub_kind": "built-in modules compiled into the interpreter",
+   "depth": "mid"
+  },
+  {
+   "name": "marshal",
+   "aliases": [],
+   "sub_kind": "built-in modules compiled into the interpreter",
+   "depth": "deep"
+  },
+  {
+   "name": "zipimport",
+   "aliases": [],
+   "sub_kind": "built-in modules compiled into the interpreter",
+   "depth": "deep"
+  },
+  {
+   "name": "pwd",
+   "aliases": [],
+   "sub_kind": "built-in modules compiled into the interpreter",
+   "depth": "deep"
+  },
+  {
+   "name": "logging",
+   "aliases": [],
+   "sub_kind": "packages and documented submodules",
+   "depth": "common"
+  },
+  {
+   "name": "multiprocessing",
+   "aliases": [],
+   "sub_kind": "packages and documented submodules",
+   "depth": "common"
+  },
+  {
+   "name": "unittest",
+   "aliases": [],
+   "sub_kind": "packages and documented submodules",
+   "depth": "common"
+  },
+  {
+   "name": "asyncio",
+   "aliases": [],
+   "sub_kind": "packages and documented submodules",
+   "depth": "mid"
+  },
+  {
+   "name": "sqlite3",
+   "aliases": [],
+   "sub_kind": "packages and documented submodules",
+   "depth": "mid"
+  },
+  {
+   "name": "email",
+   "aliases": [],
+   "sub_kind": "packages and documented submodules",
+   "depth": "mid"
+  },
+  {
+   "name": "urllib",
+   "aliases": [],
+   "sub_kind": "packages and documented submodules",
+   "depth": "mid"
+  },
+  {
+   "name": "xml.etree.ElementTree",
+   "aliases": [
+    "ElementTree",
+    "xml.etree",
+    "etree"
+   ],
+   "sub_kind": "packages and documented submodules",
+   "depth": "mid"
+  },
+  {
+   "name": "concurrent.futures",
+   "aliases": [
+    "concurrent",
+    "futures"
+   ],
+   "sub_kind": "packages and documented submodules",
+   "depth": "mid"
+  },
+  {
+   "name": "xml.dom.minidom",
+   "aliases": [
+    "minidom"
+   ],
+   "sub_kind": "packages and documented submodules",
+   "depth": "deep"
+  },
+  {
+   "name": "importlib.metadata",
+   "aliases": [
+    "importlib_metadata"
+   ],
+   "sub_kind": "packages and documented submodules",
+   "depth": "deep"
+  },
+  {
+   "name": "wsgiref",
+   "aliases": [],
+   "sub_kind": "packages and documented submodules",
+   "depth": "deep"
+  },
+  {
+   "name": "xmlrpc",
+   "aliases": [
+    "xmlrpc.server",
+    "xmlrpc.client"
+   ],
+   "sub_kind": "packages and documented submodules",
+   "depth": "deep"
+  },
+  {
+   "name": "email.mime",
+   "aliases": [],
+   "sub_kind": "packages and documented submodules",
+   "depth": "deep"
+  },
+  {
+   "name": "encodings",
+   "aliases": [],
+   "sub_kind": "packages and documented submodules",
+   "depth": "deep"
+  },
+  {
+   "name": "pdb",
+   "aliases": [
+    "python debugger"
+   ],
+   "sub_kind": "runnable tool modules (python -m)",
+   "depth": "mid"
+  },
+  {
+   "name": "timeit",
+   "aliases": [],
+   "sub_kind": "runnable tool modules (python -m)",
+   "depth": "mid"
+  },
+  {
+   "name": "venv",
+   "aliases": [
+    "virtualenv"
+   ],
+   "sub_kind": "runnable tool modules (python -m)",
+   "depth": "mid"
+  },
+  {
+   "name": "zipapp",
+   "aliases": [],
+   "sub_kind": "runnable tool modules (python -m)",
+   "depth": "deep"
+  },
+  {
+   "name": "ensurepip",
+   "aliases": [],
+   "sub_kind": "runnable tool modules (python -m)",
+   "depth": "deep"
+  },
+  {
+   "name": "compileall",
+   "aliases": [],
+   "sub_kind": "runnable tool modules (python -m)",
+   "depth": "deep"
+  },
+  {
+   "name": "py_compile",
+   "aliases": [
+    "pycompile"
+   ],
+   "sub_kind": "runnable tool modules (python -m)",
+   "depth": "deep"
+  },
+  {
+   "name": "cProfile",
+   "aliases": [
+    "cprofile"
+   ],
+   "sub_kind": "runnable tool modules (python -m)",
+   "depth": "deep"
+  },
+  {
+   "name": "json.tool",
+   "aliases": [],
+   "sub_kind": "runnable tool modules (python -m)",
+   "depth": "deep"
+  },
+  {
+   "name": "pickletools",
+   "aliases": [],
+   "sub_kind": "runnable tool modules (python -m)",
+   "depth": "deep"
+  }
+ ]
+}

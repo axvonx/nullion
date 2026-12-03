@@ -1,0 +1,915 @@
+{
+ "cid": "emulator",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an emulator",
+ "probe_size": 104,
+ "head_how": "22 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "MAME",
+  "MAMEUI",
+  "DOSBox",
+  "PCem",
+  "86Box",
+  "DOSBox-X",
+  "Previous",
+  "Dolphin",
+  "PCSX2",
+  "Yuzu",
+  "RPCS3",
+  "Cemu",
+  "Ryujinx",
+  "bsnes",
+  "Snes9x",
+  "Citra",
+  "PPSSPP",
+  "Gens",
+  "Kronos",
+  "FreeDO",
+  "PCSX-Reloaded",
+  "QEMU"
+ ],
+ "head_missing": [
+  "MAMEUI",
+  "DOSBox-X",
+  "Kronos",
+  "FreeDO"
+ ],
+ "share": 0.818,
+ "all_share": 0.606,
+ "probe": [
+  {
+   "name": "MAME",
+   "aliases": [
+    "Multiple Arcade Machine Emulator",
+    "mame"
+   ],
+   "sub_kind": "arcade and multi-system emulators",
+   "depth": "common"
+  },
+  {
+   "name": "Mednafen",
+   "aliases": [
+    "Mednafen emulator"
+   ],
+   "sub_kind": "arcade and multi-system emulators",
+   "depth": "common"
+  },
+  {
+   "name": "FinalBurn Neo",
+   "aliases": [
+    "FBNeo",
+    "FinalBurn Alpha",
+    "FBAlpha",
+    "FB Neo"
+   ],
+   "sub_kind": "arcade and multi-system emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "MESS",
+   "aliases": [
+    "Multi Emulator Super System"
+   ],
+   "sub_kind": "arcade and multi-system emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "Kawaks",
+   "aliases": [
+    "Kawaks emulator"
+   ],
+   "sub_kind": "arcade and multi-system emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Nebula",
+   "aliases": [
+    "Nebula emulator"
+   ],
+   "sub_kind": "arcade and multi-system emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Raine",
+   "aliases": [
+    "Raine emulator"
+   ],
+   "sub_kind": "arcade and multi-system emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "MAMEUI",
+   "aliases": [
+    "MAME32",
+    "MAMEUIFX"
+   ],
+   "sub_kind": "arcade and multi-system emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Daphne",
+   "aliases": [
+    "Daphne laserdisc emulator"
+   ],
+   "sub_kind": "arcade and multi-system emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Hypseus Singe",
+   "aliases": [
+    "Hypseus",
+    "Singe"
+   ],
+   "sub_kind": "arcade and multi-system emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Model 2 Emulator",
+   "aliases": [
+    "Model2 emulator",
+    "M2 Emulator"
+   ],
+   "sub_kind": "arcade and multi-system emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Supermodel",
+   "aliases": [
+    "Supermodel Sega Model 3"
+   ],
+   "sub_kind": "arcade and multi-system emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Demul",
+   "aliases": [
+    "DEMUL"
+   ],
+   "sub_kind": "arcade and multi-system emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "DOSBox",
+   "aliases": [
+    "Dos Box"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "common"
+  },
+  {
+   "name": "UAE",
+   "aliases": [
+    "Unix Amiga Emulator",
+    "Ultimate Amiga Emulator"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "common"
+  },
+  {
+   "name": "VICE",
+   "aliases": [
+    "Versatile Commodore Emulator",
+    "x64 emulator"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "common"
+  },
+  {
+   "name": "Basilisk II",
+   "aliases": [
+    "BasiliskII",
+    "Basilisk"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "WinUAE",
+   "aliases": [
+    "Windows UAE"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "Hatari",
+   "aliases": [
+    "Hatari Atari ST"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "Fuse",
+   "aliases": [
+    "Free Unix Spectrum Emulator",
+    "Fuse Spectrum"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "PCem",
+   "aliases": [
+    "PC em"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "86Box",
+   "aliases": [
+    "86 Box",
+    "eighty-six box"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "DOSBox-X",
+   "aliases": [
+    "DOSBox X"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "SheepShaver",
+   "aliases": [
+    "Sheep Shaver"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "FS-UAE",
+   "aliases": [
+    "Fellow Amiga Emulator",
+    "FSUAE"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "AppleWin",
+   "aliases": [
+    "Apple Win"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "DOSBox Staging",
+   "aliases": [
+    "DOSBox-Staging"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Atari++",
+   "aliases": [
+    "AtariPlusPlus",
+    "Atari plus plus"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Atari800",
+   "aliases": [
+    "Atari 800 emulator"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Amiberry",
+   "aliases": [
+    "Amiberry Amiga"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Mini vMac",
+   "aliases": [
+    "MinivMac",
+    "vMac"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Previous",
+   "aliases": [
+    "Previous NeXT emulator"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Steem",
+   "aliases": [
+    "Steem Engine"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "openMSX",
+   "aliases": [
+    "open MSX"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "blueMSX",
+   "aliases": [
+    "Blue MSX"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "BeebEm",
+   "aliases": [
+    "Beeb Em"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "RPCEmu",
+   "aliases": [
+    "RPC Emu"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Arculator",
+   "aliases": [
+    "Arculator Archimedes"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Caprice32",
+   "aliases": [
+    "Caprice 32"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Hoxs64",
+   "aliases": [
+    "Hoxs 64"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Frodo",
+   "aliases": [
+    "Frodo C64"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Neko Project II",
+   "aliases": [
+    "NP2",
+    "Neko Project 2"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "ZEsarUX",
+   "aliases": [
+    "Zesarux"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Executor",
+   "aliases": [
+    "Executor Mac emulator"
+   ],
+   "sub_kind": "home-computer emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Dolphin",
+   "aliases": [
+    "Dolphin emulator",
+    "Dolphin Emu"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "common"
+  },
+  {
+   "name": "PCSX2",
+   "aliases": [
+    "PCSX 2",
+    "PS2 emulator"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "common"
+  },
+  {
+   "name": "Yuzu",
+   "aliases": [
+    "yuzu emulator"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "common"
+  },
+  {
+   "name": "RPCS3",
+   "aliases": [
+    "RPCS 3",
+    "PS3 emulator"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "common"
+  },
+  {
+   "name": "Cemu",
+   "aliases": [
+    "Cemu Wii U"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "common"
+  },
+  {
+   "name": "Ryujinx",
+   "aliases": [
+    "Ryujinx Switch"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "common"
+  },
+  {
+   "name": "bsnes",
+   "aliases": [
+    "higan",
+    "byuu"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "common"
+  },
+  {
+   "name": "Snes9x",
+   "aliases": [
+    "Snes9x emulator",
+    "Snes 9x"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "common"
+  },
+  {
+   "name": "Citra",
+   "aliases": [
+    "Citra 3DS"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "common"
+  },
+  {
+   "name": "PPSSPP",
+   "aliases": [
+    "PSP emulator"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "common"
+  },
+  {
+   "name": "Project64",
+   "aliases": [
+    "Project 64",
+    "PJ64"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "common"
+  },
+  {
+   "name": "ZSNES",
+   "aliases": [
+    "Z SNES"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "common"
+  },
+  {
+   "name": "DeSmuME",
+   "aliases": [
+    "Desmume",
+    "DS emulator"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "common"
+  },
+  {
+   "name": "VisualBoyAdvance",
+   "aliases": [
+    "VBA",
+    "Visual Boy Advance"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "common"
+  },
+  {
+   "name": "Mupen64Plus",
+   "aliases": [
+    "Mupen64",
+    "Mupen"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "ares",
+   "aliases": [
+    "ares emulator"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "Nestopia",
+   "aliases": [
+    "Nestopia UE"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "FCEUX",
+   "aliases": [
+    "FCEU",
+    "FCE Ultra"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "Mesen",
+   "aliases": [
+    "Mesen2",
+    "Mesen-S"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "DuckStation",
+   "aliases": [
+    "Duck Station"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "melonDS",
+   "aliases": [
+    "melon DS"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "mGBA",
+   "aliases": [
+    "m GBA"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "Flycast",
+   "aliases": [
+    "Reicast"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "Xenia",
+   "aliases": [
+    "Xenia Xbox 360"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "ePSXe",
+   "aliases": [
+    "ePSXe PlayStation"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "Stella",
+   "aliases": [
+    "Stella Atari 2600"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "Kega Fusion",
+   "aliases": [
+    "Fusion",
+    "Kega"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "Gens",
+   "aliases": [
+    "Gens/GS",
+    "Gens GS"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Genesis Plus GX",
+   "aliases": [
+    "Genesis Plus",
+    "GPGX"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "BlastEm",
+   "aliases": [
+    "Blast Em"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "SameBoy",
+   "aliases": [
+    "Same Boy"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Gambatte",
+   "aliases": [
+    "Gambatte Game Boy"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "VBA-M",
+   "aliases": [
+    "VisualBoyAdvance-M",
+    "VBA Merge"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "NO$GBA",
+   "aliases": [
+    "No Cash GBA",
+    "NOGBA"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Nintendulator",
+   "aliases": [
+    "Nintendulator NES"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "puNES",
+   "aliases": [
+    "pu NES"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Cxbx-Reloaded",
+   "aliases": [
+    "Cxbx",
+    "Cxbx Reloaded"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "xemu",
+   "aliases": [
+    "xemu Xbox"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Vita3K",
+   "aliases": [
+    "Vita 3K"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Yabause",
+   "aliases": [
+    "Yabause Saturn"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Kronos",
+   "aliases": [
+    "Yabause Kronos"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "NullDC",
+   "aliases": [
+    "null DC"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Virtual Jaguar",
+   "aliases": [
+    "VirtualJaguar"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "FreeDO",
+   "aliases": [
+    "Free DO"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "PCSX-Reloaded",
+   "aliases": [
+    "PCSX Reloaded",
+    "PCSX"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Lime3DS",
+   "aliases": [
+    "Lime 3DS"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "GnGeo",
+   "aliases": [
+    "GnGeo Neo Geo"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "jzIntv",
+   "aliases": [
+    "jz Intv"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "ProSystem",
+   "aliases": [
+    "Pro System"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "ColEm",
+   "aliases": [
+    "Col Em"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Ootake",
+   "aliases": [
+    "Ootake PC Engine"
+   ],
+   "sub_kind": "console emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "QEMU",
+   "aliases": [
+    "Quick Emulator",
+    "qemu-system"
+   ],
+   "sub_kind": "full-system and mainframe emulators",
+   "depth": "common"
+  },
+  {
+   "name": "Bochs",
+   "aliases": [
+    "Bochs x86",
+    "Bochs emulator"
+   ],
+   "sub_kind": "full-system and mainframe emulators",
+   "depth": "common"
+  },
+  {
+   "name": "Hercules",
+   "aliases": [
+    "Hercules emulator",
+    "Hercules S/370"
+   ],
+   "sub_kind": "full-system and mainframe emulators",
+   "depth": "common"
+  },
+  {
+   "name": "SIMH",
+   "aliases": [
+    "SIMH simulator",
+    "Computer History Simulation Project"
+   ],
+   "sub_kind": "full-system and mainframe emulators",
+   "depth": "mid"
+  },
+  {
+   "name": "PearPC",
+   "aliases": [
+    "Pear PC"
+   ],
+   "sub_kind": "full-system and mainframe emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "ARAnyM",
+   "aliases": [
+    "Aranym",
+    "Atari Running on Any Machine"
+   ],
+   "sub_kind": "full-system and mainframe emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Charon",
+   "aliases": [
+    "Charon-VAX",
+    "Stromasys Charon"
+   ],
+   "sub_kind": "full-system and mainframe emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "DOSEMU",
+   "aliases": [
+    "dosemu2",
+    "DOS emulator"
+   ],
+   "sub_kind": "full-system and mainframe emulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Flex-ES",
+   "aliases": [
+    "FLEX-ES",
+    "FLEX ES"
+   ],
+   "sub_kind": "full-system and mainframe emulators",
+   "depth": "deep"
+  }
+ ]
+}

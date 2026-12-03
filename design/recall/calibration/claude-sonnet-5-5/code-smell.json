@@ -3,33 +3,21 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a code smell",
  "probe_size": 83,
- "head_how": "19 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "7 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
-  "God Class",
-  "Message Chains",
-  "Inappropriate Intimacy",
-  "Insider Trading",
-  "Spaghetti Code",
   "Copy-Paste Programming",
   "Cargo Cult Programming",
   "Golden Hammer",
   "Big Ball of Mud",
   "Not Invented Here",
   "Hard Coding",
-  "Ravioli Code",
-  "Lasagna Code",
-  "Poltergeists",
-  "Object Orgy",
   "Input Kludge",
-  "N+1 Query Problem",
-  "Jaywalking",
-  "Metadata Tribbles"
+  "Dead Code"
  ],
  "head_missing": [
-  "Input Kludge",
-  "N+1 Query Problem"
+  "Input Kludge"
  ],
- "share": 0.895,
+ "share": 0.875,
  "all_share": 0.795,
  "probe": [
   {

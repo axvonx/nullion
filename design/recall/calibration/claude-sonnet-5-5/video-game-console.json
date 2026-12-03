@@ -1,0 +1,672 @@
+{
+ "cid": "video-game-console",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a video game console",
+ "probe_size": 63,
+ "head_how": "61 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "PlayStation",
+  "Xbox",
+  "Nintendo Switch",
+  "Wii",
+  "Nintendo Entertainment System",
+  "Atari 2600",
+  "PlayStation 2",
+  "Super Nintendo",
+  "Nintendo 64",
+  "Sega Genesis",
+  "Sega Dreamcast",
+  "GameCube",
+  "Sega Saturn",
+  "Xbox 360",
+  "PlayStation 4",
+  "Wii U",
+  "Sega Master System",
+  "Atari 7800",
+  "Intellivision",
+  "ColecoVision",
+  "TurboGrafx-16",
+  "Vectrex",
+  "Neo Geo AES",
+  "Atari Jaguar",
+  "3DO Interactive Multiplayer",
+  "PC-FX",
+  "Sega Pico",
+  "Apple Bandai Pippin",
+  "Fairchild Channel F",
+  "Philips CD-i",
+  "Mattel Intellivision II",
+  "Magnavox Odyssey 2",
+  "Amiga CD32",
+  "Sega SG-1000",
+  "Atari 5200",
+  "Game Boy",
+  "Game Boy Advance",
+  "Nintendo DS",
+  "PlayStation Portable",
+  "Nintendo 3DS",
+  "PlayStation Vita",
+  "Game Gear",
+  "Atari Lynx",
+  "Virtual Boy",
+  "Game & Watch",
+  "Tiger Game.com",
+  "Gizmondo",
+  "WonderSwan",
+  "N-Gage",
+  "Neo Geo Pocket Color",
+  "Watara Supervision",
+  "Pokémon Mini",
+  "Sega Nomad",
+  "Microvision",
+  "Magnavox Odyssey",
+  "Home Pong",
+  "NES Classic Edition",
+  "Atari Flashback",
+  "Coleco Telstar",
+  "Emerson Arcadia 2001",
+  "Color TV-Game"
+ ],
+ "head_missing": [
+  "Apple Bandai Pippin"
+ ],
+ "share": 0.984,
+ "all_share": 0.984,
+ "probe": [
+  {
+   "name": "PlayStation",
+   "aliases": [
+    "PS1",
+    "PSX",
+    "PSone",
+    "Sony PlayStation"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Xbox",
+   "aliases": [
+    "Original Xbox",
+    "Microsoft Xbox"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Nintendo Switch",
+   "aliases": [
+    "Switch",
+    "Nintendo Switch 2",
+    "Switch 2"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Wii",
+   "aliases": [
+    "Nintendo Wii"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Nintendo Entertainment System",
+   "aliases": [
+    "NES",
+    "Famicom",
+    "Family Computer"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Atari 2600",
+   "aliases": [
+    "Atari VCS",
+    "Video Computer System",
+    "Atari 2600 VCS"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "PlayStation 2",
+   "aliases": [
+    "PS2"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Super Nintendo",
+   "aliases": [
+    "SNES",
+    "Super NES",
+    "Super Famicom",
+    "Super Nintendo Entertainment System"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Nintendo 64",
+   "aliases": [
+    "N64",
+    "Nintendo Ultra 64"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Sega Genesis",
+   "aliases": [
+    "Genesis",
+    "Mega Drive",
+    "Sega Mega Drive"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Sega Dreamcast",
+   "aliases": [
+    "Dreamcast",
+    "DC"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "common"
+  },
+  {
+   "name": "GameCube",
+   "aliases": [
+    "Nintendo GameCube",
+    "GCN"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Sega Saturn",
+   "aliases": [
+    "Saturn"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Xbox 360",
+   "aliases": [
+    "X360",
+    "Xenon"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "PlayStation 4",
+   "aliases": [
+    "PS4"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Wii U",
+   "aliases": [
+    "Nintendo Wii U"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Sega Master System",
+   "aliases": [
+    "Master System",
+    "SMS",
+    "Sega Mark III"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Atari 7800",
+   "aliases": [
+    "Atari 7800 ProSystem",
+    "ProSystem"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Intellivision",
+   "aliases": [
+    "Mattel Intellivision"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "ColecoVision",
+   "aliases": [
+    "Coleco Vision"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "TurboGrafx-16",
+   "aliases": [
+    "PC Engine",
+    "TurboGrafx",
+    "PC-Engine",
+    "TG-16"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Vectrex",
+   "aliases": [
+    "GCE Vectrex",
+    "MB Vectrex"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Neo Geo AES",
+   "aliases": [
+    "Neo Geo",
+    "Neo-Geo",
+    "Neo Geo Advanced Entertainment System"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Atari Jaguar",
+   "aliases": [
+    "Jaguar"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "3DO Interactive Multiplayer",
+   "aliases": [
+    "3DO",
+    "Panasonic 3DO",
+    "3DO Multiplayer"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "PC-FX",
+   "aliases": [
+    "NEC PC-FX",
+    "PCFX"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Sega Pico",
+   "aliases": [
+    "Pico",
+    "Kids Computer Pico"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Apple Bandai Pippin",
+   "aliases": [
+    "Pippin",
+    "Bandai Pippin",
+    "Pippin Atmark"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Fairchild Channel F",
+   "aliases": [
+    "Channel F",
+    "Video Entertainment System Fairchild"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Epoch Super Cassette Vision",
+   "aliases": [
+    "Super Cassette Vision",
+    "Epoch Cassette Vision",
+    "Cassette Vision"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Casio PV-1000",
+   "aliases": [
+    "PV-1000",
+    "Casio PV1000"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Philips CD-i",
+   "aliases": [
+    "CD-i",
+    "Compact Disc Interactive",
+    "Philips CDi"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Mattel Intellivision II",
+   "aliases": [
+    "Intellivision II",
+    "Intellivision 2"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Magnavox Odyssey 2",
+   "aliases": [
+    "Odyssey 2",
+    "Odyssey2",
+    "Philips Videopac",
+    "Videopac G7000"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Amiga CD32",
+   "aliases": [
+    "CD32",
+    "Commodore CD32"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Sega SG-1000",
+   "aliases": [
+    "SG-1000",
+    "SG1000"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Atari 5200",
+   "aliases": [
+    "Atari 5200 SuperSystem",
+    "5200 SuperSystem"
+   ],
+   "sub_kind": "home consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Game Boy",
+   "aliases": [
+    "Nintendo Game Boy",
+    "Gameboy",
+    "Game Boy Color",
+    "GBC",
+    "Game Boy Pocket"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Game Boy Advance",
+   "aliases": [
+    "GBA",
+    "Gameboy Advance"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Nintendo DS",
+   "aliases": [
+    "DS",
+    "NDS",
+    "Nintendo DS Lite",
+    "DS Lite"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "common"
+  },
+  {
+   "name": "PlayStation Portable",
+   "aliases": [
+    "PSP",
+    "Sony PSP"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "common"
+  },
+  {
+   "name": "Nintendo 3DS",
+   "aliases": [
+    "3DS",
+    "New Nintendo 3DS",
+    "2DS",
+    "Nintendo 2DS"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "PlayStation Vita",
+   "aliases": [
+    "PS Vita",
+    "Vita",
+    "PSVita",
+    "PCH-1000"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Game Gear",
+   "aliases": [
+    "Sega Game Gear"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Atari Lynx",
+   "aliases": [
+    "Lynx",
+    "Handy"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Virtual Boy",
+   "aliases": [
+    "Nintendo Virtual Boy",
+    "VUE-001"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Game & Watch",
+   "aliases": [
+    "Game and Watch",
+    "Nintendo Game & Watch",
+    "Game&Watch"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Tiger Game.com",
+   "aliases": [
+    "Game.com",
+    "Game com",
+    "Tiger Gamecom"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Gizmondo",
+   "aliases": [
+    "Gizmondo handheld"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "WonderSwan",
+   "aliases": [
+    "Bandai WonderSwan",
+    "WonderSwan Color",
+    "SwanCrystal"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "N-Gage",
+   "aliases": [
+    "Nokia N-Gage",
+    "NGage",
+    "N Gage"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Neo Geo Pocket Color",
+   "aliases": [
+    "Neo Geo Pocket",
+    "NGPC",
+    "NGP"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Watara Supervision",
+   "aliases": [
+    "Supervision",
+    "Quickshot Supervision"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Pokémon Mini",
+   "aliases": [
+    "Pokemon Mini",
+    "Nintendo Pokemon Mini"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Sega Nomad",
+   "aliases": [
+    "Nomad",
+    "Genesis Nomad"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Microvision",
+   "aliases": [
+    "Milton Bradley Microvision",
+    "MB Microvision"
+   ],
+   "sub_kind": "handheld consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Magnavox Odyssey",
+   "aliases": [
+    "Odyssey",
+    "Odyssey 1",
+    "Magnavox Odyssey 1972"
+   ],
+   "sub_kind": "dedicated consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Home Pong",
+   "aliases": [
+    "Atari Pong",
+    "Pong console",
+    "Atari Home Pong",
+    "Pong"
+   ],
+   "sub_kind": "dedicated consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "NES Classic Edition",
+   "aliases": [
+    "NES Classic",
+    "Nintendo Classic Mini",
+    "Famicom Classic Mini",
+    "Classic Mini NES"
+   ],
+   "sub_kind": "dedicated consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Atari Flashback",
+   "aliases": [
+    "Flashback",
+    "Atari Flashback 2"
+   ],
+   "sub_kind": "dedicated consoles",
+   "depth": "mid"
+  },
+  {
+   "name": "Coleco Telstar",
+   "aliases": [
+    "Telstar",
+    "Telstar Arcade"
+   ],
+   "sub_kind": "dedicated consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Emerson Arcadia 2001",
+   "aliases": [
+    "Arcadia 2001",
+    "Emerson Arcadia"
+   ],
+   "sub_kind": "dedicated consoles",
+   "depth": "deep"
+  },
+  {
+   "name": "Color TV-Game",
+   "aliases": [
+    "Nintendo Color TV-Game",
+    "Color TV Game",
+    "Color TV-Game 6"
+   ],
+   "sub_kind": "dedicated consoles",
+   "depth": "deep"
+  }
+ ]
+}

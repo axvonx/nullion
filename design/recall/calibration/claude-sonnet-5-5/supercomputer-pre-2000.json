@@ -1,0 +1,836 @@
+{
+ "cid": "supercomputer-pre-2000",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a supercomputer built before 2000",
+ "probe_size": 89,
+ "head_how": "11 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Cray-1",
+  "Cray X-MP",
+  "Cray-2",
+  "Cray Y-MP",
+  "Cray-1S",
+  "CDC 6600",
+  "IBM 7030 Stretch",
+  "Connection Machine",
+  "CM-5",
+  "Beowulf",
+  "Berkeley NOW"
+ ],
+ "head_missing": [
+  "Cray-1S",
+  "IBM 7030 Stretch"
+ ],
+ "share": 0.818,
+ "all_share": 0.697,
+ "probe": [
+  {
+   "name": "Cray-1",
+   "aliases": [
+    "Cray 1",
+    "Cray1"
+   ],
+   "sub_kind": "vector machines",
+   "depth": "common"
+  },
+  {
+   "name": "Cray X-MP",
+   "aliases": [
+    "X-MP",
+    "Cray XMP"
+   ],
+   "sub_kind": "vector machines",
+   "depth": "common"
+  },
+  {
+   "name": "Cray-2",
+   "aliases": [
+    "Cray 2",
+    "Cray2"
+   ],
+   "sub_kind": "vector machines",
+   "depth": "common"
+  },
+  {
+   "name": "Cray Y-MP",
+   "aliases": [
+    "Y-MP",
+    "Cray YMP"
+   ],
+   "sub_kind": "vector machines",
+   "depth": "common"
+  },
+  {
+   "name": "CDC STAR-100",
+   "aliases": [
+    "STAR-100",
+    "CDC Star 100"
+   ],
+   "sub_kind": "vector machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Cray C90",
+   "aliases": [
+    "Cray C-90",
+    "C90"
+   ],
+   "sub_kind": "vector machines",
+   "depth": "mid"
+  },
+  {
+   "name": "CDC Cyber 205",
+   "aliases": [
+    "Cyber 205",
+    "Control Data Cyber 205"
+   ],
+   "sub_kind": "vector machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Cray-3",
+   "aliases": [
+    "Cray 3",
+    "Cray3"
+   ],
+   "sub_kind": "vector machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Fujitsu VP series",
+   "aliases": [
+    "Fujitsu VP",
+    "VP-200",
+    "Fujitsu VP-200"
+   ],
+   "sub_kind": "vector machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Cray J90",
+   "aliases": [
+    "J90",
+    "Cray J-90"
+   ],
+   "sub_kind": "vector machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Cray T90",
+   "aliases": [
+    "T90",
+    "Cray T-90"
+   ],
+   "sub_kind": "vector machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Cray-1S",
+   "aliases": [
+    "Cray 1S",
+    "Cray-1M"
+   ],
+   "sub_kind": "vector machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Cray Y-MP C90",
+   "aliases": [
+    "Y-MP C90"
+   ],
+   "sub_kind": "vector machines",
+   "depth": "deep"
+  },
+  {
+   "name": "CDC 6600",
+   "aliases": [
+    "Control Data 6600",
+    "CDC6600"
+   ],
+   "sub_kind": "early high-speed designs",
+   "depth": "common"
+  },
+  {
+   "name": "ILLIAC IV",
+   "aliases": [
+    "Illiac 4",
+    "ILLIAC-IV"
+   ],
+   "sub_kind": "early high-speed designs",
+   "depth": "common"
+  },
+  {
+   "name": "CDC 7600",
+   "aliases": [
+    "Control Data 7600",
+    "CDC7600"
+   ],
+   "sub_kind": "early high-speed designs",
+   "depth": "common"
+  },
+  {
+   "name": "IBM 7030 Stretch",
+   "aliases": [
+    "IBM Stretch",
+    "Stretch",
+    "IBM 7030"
+   ],
+   "sub_kind": "early high-speed designs",
+   "depth": "common"
+  },
+  {
+   "name": "IBM System/360 Model 91",
+   "aliases": [
+    "IBM 360/91",
+    "System/360 Model 91",
+    "360/91"
+   ],
+   "sub_kind": "early high-speed designs",
+   "depth": "mid"
+  },
+  {
+   "name": "Atlas",
+   "aliases": [
+    "Manchester Atlas",
+    "Ferranti Atlas"
+   ],
+   "sub_kind": "early high-speed designs",
+   "depth": "mid"
+  },
+  {
+   "name": "CDC 8600",
+   "aliases": [
+    "Control Data 8600",
+    "CDC8600"
+   ],
+   "sub_kind": "early high-speed designs",
+   "depth": "deep"
+  },
+  {
+   "name": "UNIVAC LARC",
+   "aliases": [
+    "LARC",
+    "Livermore Advanced Research Computer"
+   ],
+   "sub_kind": "early high-speed designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Burroughs BSP",
+   "aliases": [
+    "Burroughs Scientific Processor",
+    "BSP"
+   ],
+   "sub_kind": "early high-speed designs",
+   "depth": "deep"
+  },
+  {
+   "name": "IBM System/360 Model 195",
+   "aliases": [
+    "IBM 360/195",
+    "360/195",
+    "System/360 Model 195"
+   ],
+   "sub_kind": "early high-speed designs",
+   "depth": "deep"
+  },
+  {
+   "name": "TI ASC",
+   "aliases": [
+    "Texas Instruments ASC",
+    "Advanced Scientific Computer"
+   ],
+   "sub_kind": "early high-speed designs",
+   "depth": "deep"
+  },
+  {
+   "name": "CDC 6400",
+   "aliases": [
+    "Control Data 6400"
+   ],
+   "sub_kind": "early high-speed designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Connection Machine",
+   "aliases": [
+    "Thinking Machines Connection Machine",
+    "CM"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "common"
+  },
+  {
+   "name": "Intel Paragon",
+   "aliases": [
+    "Paragon",
+    "Intel Paragon XP/S",
+    "Paragon XP/S"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "common"
+  },
+  {
+   "name": "CM-5",
+   "aliases": [
+    "Connection Machine 5",
+    "CM5",
+    "CM-5E"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "common"
+  },
+  {
+   "name": "CM-2",
+   "aliases": [
+    "Connection Machine 2",
+    "CM2"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "mid"
+  },
+  {
+   "name": "MasPar MP-1",
+   "aliases": [
+    "MasPar",
+    "MP-1",
+    "MasPar MP1"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "mid"
+  },
+  {
+   "name": "nCUBE",
+   "aliases": [
+    "nCUBE 2",
+    "nCUBE2",
+    "N-Cube"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "mid"
+  },
+  {
+   "name": "Intel iPSC",
+   "aliases": [
+    "iPSC",
+    "iPSC/860",
+    "Intel iPSC/2"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "mid"
+  },
+  {
+   "name": "Intel Touchstone Delta",
+   "aliases": [
+    "Touchstone Delta",
+    "Intel Delta"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "mid"
+  },
+  {
+   "name": "CM-1",
+   "aliases": [
+    "Connection Machine 1",
+    "CM1"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "deep"
+  },
+  {
+   "name": "Goodyear MPP",
+   "aliases": [
+    "Massively Parallel Processor",
+    "MPP Goodyear"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "deep"
+  },
+  {
+   "name": "MasPar MP-2",
+   "aliases": [
+    "MP-2",
+    "MasPar MP2"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "deep"
+  },
+  {
+   "name": "CM-200",
+   "aliases": [
+    "Connection Machine 200",
+    "CM200"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "deep"
+  },
+  {
+   "name": "ICL DAP",
+   "aliases": [
+    "Distributed Array Processor",
+    "DAP"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "deep"
+  },
+  {
+   "name": "Kendall Square Research KSR1",
+   "aliases": [
+    "KSR1",
+    "KSR-1",
+    "Kendall Square KSR1"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "deep"
+  },
+  {
+   "name": "Intel Touchstone Sigma",
+   "aliases": [
+    "Touchstone Sigma",
+    "Intel Sigma"
+   ],
+   "sub_kind": "massively parallel",
+   "depth": "deep"
+  },
+  {
+   "name": "Cray T3E",
+   "aliases": [
+    "T3E",
+    "Cray T3E-1200",
+    "T3E-900"
+   ],
+   "sub_kind": "MPP and cluster systems",
+   "depth": "common"
+  },
+  {
+   "name": "Cray T3D",
+   "aliases": [
+    "T3D"
+   ],
+   "sub_kind": "MPP and cluster systems",
+   "depth": "common"
+  },
+  {
+   "name": "Intel ASCI Red",
+   "aliases": [
+    "ASCI Red",
+    "Intel ASCI Option Red",
+    "Option Red"
+   ],
+   "sub_kind": "MPP and cluster systems",
+   "depth": "common"
+  },
+  {
+   "name": "IBM SP2",
+   "aliases": [
+    "SP2",
+    "IBM SP-2",
+    "RS/6000 SP2"
+   ],
+   "sub_kind": "MPP and cluster systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Fujitsu Numerical Wind Tunnel",
+   "aliases": [
+    "Numerical Wind Tunnel",
+    "NWT",
+    "Fujitsu NWT"
+   ],
+   "sub_kind": "MPP and cluster systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Hitachi SR8000",
+   "aliases": [
+    "SR8000",
+    "SR-8000"
+   ],
+   "sub_kind": "MPP and cluster systems",
+   "depth": "mid"
+  },
+  {
+   "name": "ASCI Blue Pacific",
+   "aliases": [
+    "IBM ASCI Blue Pacific",
+    "Blue Pacific"
+   ],
+   "sub_kind": "MPP and cluster systems",
+   "depth": "mid"
+  },
+  {
+   "name": "ASCI Blue Mountain",
+   "aliases": [
+    "SGI ASCI Blue Mountain",
+    "Blue Mountain"
+   ],
+   "sub_kind": "MPP and cluster systems",
+   "depth": "mid"
+  },
+  {
+   "name": "IBM SP1",
+   "aliases": [
+    "SP1",
+    "IBM SP-1"
+   ],
+   "sub_kind": "MPP and cluster systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Meiko CS-2",
+   "aliases": [
+    "CS-2",
+    "Meiko CS2"
+   ],
+   "sub_kind": "MPP and cluster systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Cray T3E-1200",
+   "aliases": [
+    "T3E 1200"
+   ],
+   "sub_kind": "MPP and cluster systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Fujitsu AP1000",
+   "aliases": [
+    "AP1000",
+    "Fujitsu AP-1000"
+   ],
+   "sub_kind": "MPP and cluster systems",
+   "depth": "deep"
+  },
+  {
+   "name": "ASCI Red Storm",
+   "aliases": [
+    "Red Storm"
+   ],
+   "sub_kind": "MPP and cluster systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Cosmic Cube",
+   "aliases": [
+    "Caltech Cosmic Cube"
+   ],
+   "sub_kind": "research prototypes",
+   "depth": "mid"
+  },
+  {
+   "name": "ETA-10",
+   "aliases": [
+    "ETA10",
+    "ETA Systems ETA-10"
+   ],
+   "sub_kind": "research prototypes",
+   "depth": "mid"
+  },
+  {
+   "name": "Tera MTA",
+   "aliases": [
+    "MTA",
+    "Tera Multithreaded Architecture",
+    "Tera MTA-1"
+   ],
+   "sub_kind": "research prototypes",
+   "depth": "mid"
+  },
+  {
+   "name": "Denelcor HEP",
+   "aliases": [
+    "HEP",
+    "Heterogeneous Element Processor"
+   ],
+   "sub_kind": "research prototypes",
+   "depth": "mid"
+  },
+  {
+   "name": "J-Machine",
+   "aliases": [
+    "MIT J-Machine",
+    "J Machine"
+   ],
+   "sub_kind": "research prototypes",
+   "depth": "deep"
+  },
+  {
+   "name": "NYU Ultracomputer",
+   "aliases": [
+    "Ultracomputer"
+   ],
+   "sub_kind": "research prototypes",
+   "depth": "deep"
+  },
+  {
+   "name": "IBM RP3",
+   "aliases": [
+    "RP3",
+    "Research Parallel Processor Prototype"
+   ],
+   "sub_kind": "research prototypes",
+   "depth": "deep"
+  },
+  {
+   "name": "Stanford DASH",
+   "aliases": [
+    "DASH",
+    "DASH multiprocessor"
+   ],
+   "sub_kind": "research prototypes",
+   "depth": "deep"
+  },
+  {
+   "name": "C.mmp",
+   "aliases": [
+    "Cmmp",
+    "C.mmp CMU"
+   ],
+   "sub_kind": "research prototypes",
+   "depth": "deep"
+  },
+  {
+   "name": "IBM GF11",
+   "aliases": [
+    "GF11"
+   ],
+   "sub_kind": "research prototypes",
+   "depth": "deep"
+  },
+  {
+   "name": "MIT Alewife",
+   "aliases": [
+    "Alewife"
+   ],
+   "sub_kind": "research prototypes",
+   "depth": "deep"
+  },
+  {
+   "name": "Cedar",
+   "aliases": [
+    "Illinois Cedar",
+    "Cedar multiprocessor"
+   ],
+   "sub_kind": "research prototypes",
+   "depth": "deep"
+  },
+  {
+   "name": "Beowulf",
+   "aliases": [
+    "Beowulf cluster",
+    "NASA Beowulf"
+   ],
+   "sub_kind": "commodity-parts clusters",
+   "depth": "common"
+  },
+  {
+   "name": "Berkeley NOW",
+   "aliases": [
+    "NOW",
+    "Network of Workstations",
+    "Berkeley Network of Workstations"
+   ],
+   "sub_kind": "commodity-parts clusters",
+   "depth": "mid"
+  },
+  {
+   "name": "Avalon",
+   "aliases": [
+    "Avalon cluster",
+    "Avalon Los Alamos"
+   ],
+   "sub_kind": "commodity-parts clusters",
+   "depth": "deep"
+  },
+  {
+   "name": "Stone Soupercomputer",
+   "aliases": [
+    "Stone SouperComputer",
+    "Stone Supercomputer"
+   ],
+   "sub_kind": "commodity-parts clusters",
+   "depth": "deep"
+  },
+  {
+   "name": "Loki",
+   "aliases": [
+    "Loki Los Alamos",
+    "Loki Beowulf"
+   ],
+   "sub_kind": "commodity-parts clusters",
+   "depth": "deep"
+  },
+  {
+   "name": "Hyglac",
+   "aliases": [
+    "Hyglac Caltech",
+    "Hyglac Beowulf"
+   ],
+   "sub_kind": "commodity-parts clusters",
+   "depth": "deep"
+  },
+  {
+   "name": "BESM-6",
+   "aliases": [
+    "BESM6",
+    "BESM 6"
+   ],
+   "sub_kind": "Soviet and Eastern-bloc",
+   "depth": "mid"
+  },
+  {
+   "name": "Elbrus-2",
+   "aliases": [
+    "Elbrus 2",
+    "Elbrus2"
+   ],
+   "sub_kind": "Soviet and Eastern-bloc",
+   "depth": "mid"
+  },
+  {
+   "name": "Elbrus-1",
+   "aliases": [
+    "Elbrus 1",
+    "Elbrus1"
+   ],
+   "sub_kind": "Soviet and Eastern-bloc",
+   "depth": "deep"
+  },
+  {
+   "name": "Elbrus-3",
+   "aliases": [
+    "Elbrus 3",
+    "Elbrus3"
+   ],
+   "sub_kind": "Soviet and Eastern-bloc",
+   "depth": "deep"
+  },
+  {
+   "name": "M-10",
+   "aliases": [
+    "M10 Soviet",
+    "M-10 computer"
+   ],
+   "sub_kind": "Soviet and Eastern-bloc",
+   "depth": "deep"
+  },
+  {
+   "name": "M-13",
+   "aliases": [
+    "M13 Soviet",
+    "M-13 computer"
+   ],
+   "sub_kind": "Soviet and Eastern-bloc",
+   "depth": "deep"
+  },
+  {
+   "name": "PS-2000",
+   "aliases": [
+    "PS2000",
+    "PS 2000"
+   ],
+   "sub_kind": "Soviet and Eastern-bloc",
+   "depth": "deep"
+  },
+  {
+   "name": "NEC SX-4",
+   "aliases": [
+    "SX-4",
+    "NEC SX4"
+   ],
+   "sub_kind": "Japanese national and laboratory machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Fujitsu VPP500",
+   "aliases": [
+    "VPP500",
+    "Fujitsu VPP-500"
+   ],
+   "sub_kind": "Japanese national and laboratory machines",
+   "depth": "mid"
+  },
+  {
+   "name": "NEC SX-3",
+   "aliases": [
+    "SX-3",
+    "NEC SX3"
+   ],
+   "sub_kind": "Japanese national and laboratory machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Hitachi SR2201",
+   "aliases": [
+    "SR2201",
+    "SR-2201"
+   ],
+   "sub_kind": "Japanese national and laboratory machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Hitachi S-3800",
+   "aliases": [
+    "S-3800",
+    "Hitachi S3800"
+   ],
+   "sub_kind": "Japanese national and laboratory machines",
+   "depth": "deep"
+  },
+  {
+   "name": "NEC SX-2",
+   "aliases": [
+    "SX-2",
+    "NEC SX2"
+   ],
+   "sub_kind": "Japanese national and laboratory machines",
+   "depth": "deep"
+  },
+  {
+   "name": "NEC SX-5",
+   "aliases": [
+    "SX-5",
+    "NEC SX5"
+   ],
+   "sub_kind": "Japanese national and laboratory machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Fujitsu VPP5000",
+   "aliases": [
+    "VPP5000",
+    "Fujitsu VPP-5000"
+   ],
+   "sub_kind": "Japanese national and laboratory machines",
+   "depth": "deep"
+  },
+  {
+   "name": "CP-PACS",
+   "aliases": [
+    "CP PACS",
+    "CPPACS"
+   ],
+   "sub_kind": "Japanese national and laboratory machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Hitachi S-810",
+   "aliases": [
+    "S-810",
+    "Hitachi S810"
+   ],
+   "sub_kind": "Japanese national and laboratory machines",
+   "depth": "deep"
+  },
+  {
+   "name": "GRAPE",
+   "aliases": [
+    "GRAPE-4",
+    "GRAPE-6 predecessor"
+   ],
+   "sub_kind": "Japanese national and laboratory machines",
+   "depth": "deep"
+  }
+ ]
+}

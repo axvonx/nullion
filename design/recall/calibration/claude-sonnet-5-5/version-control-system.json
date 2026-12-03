@@ -1,0 +1,550 @@
+{
+ "cid": "version-control-system",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a version control system",
+ "probe_size": 59,
+ "head_how": "12 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Subversion",
+  "CVS",
+  "Perforce",
+  "OpenCVS",
+  "Piper",
+  "git",
+  "Mercurial",
+  "Fossil",
+  "BitKeeper",
+  "RCS",
+  "DEC CMS",
+  "Team Foundation Version Control"
+ ],
+ "head_missing": [
+  "OpenCVS"
+ ],
+ "share": 0.917,
+ "all_share": 0.814,
+ "probe": [
+  {
+   "name": "Subversion",
+   "aliases": [
+    "svn",
+    "apache subversion"
+   ],
+   "sub_kind": "centralised",
+   "depth": "common"
+  },
+  {
+   "name": "CVS",
+   "aliases": [
+    "concurrent versions system"
+   ],
+   "sub_kind": "centralised",
+   "depth": "common"
+  },
+  {
+   "name": "Perforce",
+   "aliases": [
+    "helix core",
+    "p4",
+    "perforce helix core"
+   ],
+   "sub_kind": "centralised",
+   "depth": "common"
+  },
+  {
+   "name": "IBM ClearCase",
+   "aliases": [
+    "clearcase",
+    "rational clearcase"
+   ],
+   "sub_kind": "centralised",
+   "depth": "common"
+  },
+  {
+   "name": "Visual SourceSafe",
+   "aliases": [
+    "vss",
+    "sourcesafe",
+    "microsoft visual sourcesafe"
+   ],
+   "sub_kind": "centralised",
+   "depth": "common"
+  },
+  {
+   "name": "CVSNT",
+   "aliases": [
+    "cvs nt"
+   ],
+   "sub_kind": "centralised",
+   "depth": "mid"
+  },
+  {
+   "name": "OpenCVS",
+   "aliases": [
+    "open cvs"
+   ],
+   "sub_kind": "centralised",
+   "depth": "deep"
+  },
+  {
+   "name": "Meta-CVS",
+   "aliases": [
+    "metacvs",
+    "meta cvs"
+   ],
+   "sub_kind": "centralised",
+   "depth": "deep"
+  },
+  {
+   "name": "Piper",
+   "aliases": [
+    "google piper"
+   ],
+   "sub_kind": "centralised",
+   "depth": "deep"
+  },
+  {
+   "name": "git",
+   "aliases": [
+    "git scm"
+   ],
+   "sub_kind": "distributed",
+   "depth": "common"
+  },
+  {
+   "name": "Mercurial",
+   "aliases": [
+    "hg"
+   ],
+   "sub_kind": "distributed",
+   "depth": "common"
+  },
+  {
+   "name": "Bazaar",
+   "aliases": [
+    "bzr",
+    "gnu bazaar",
+    "bazaar-ng"
+   ],
+   "sub_kind": "distributed",
+   "depth": "common"
+  },
+  {
+   "name": "Fossil",
+   "aliases": [
+    "fossil scm"
+   ],
+   "sub_kind": "distributed",
+   "depth": "common"
+  },
+  {
+   "name": "BitKeeper",
+   "aliases": [
+    "bk",
+    "bitkeeper scm"
+   ],
+   "sub_kind": "distributed",
+   "depth": "common"
+  },
+  {
+   "name": "Monotone",
+   "aliases": [
+    "mtn"
+   ],
+   "sub_kind": "distributed",
+   "depth": "mid"
+  },
+  {
+   "name": "GNU Arch",
+   "aliases": [
+    "tla",
+    "arch",
+    "tla arch"
+   ],
+   "sub_kind": "distributed",
+   "depth": "mid"
+  },
+  {
+   "name": "SVK",
+   "aliases": [
+    "svk vcs"
+   ],
+   "sub_kind": "distributed",
+   "depth": "mid"
+  },
+  {
+   "name": "Breezy",
+   "aliases": [
+    "brz",
+    "breezy vcs"
+   ],
+   "sub_kind": "distributed",
+   "depth": "mid"
+  },
+  {
+   "name": "Veracity",
+   "aliases": [
+    "sourcegear veracity"
+   ],
+   "sub_kind": "distributed",
+   "depth": "deep"
+  },
+  {
+   "name": "Got",
+   "aliases": [
+    "game of trees"
+   ],
+   "sub_kind": "distributed",
+   "depth": "deep"
+  },
+  {
+   "name": "Code Co-op",
+   "aliases": [
+    "code coop",
+    "codecoop"
+   ],
+   "sub_kind": "distributed",
+   "depth": "deep"
+  },
+  {
+   "name": "ArX",
+   "aliases": [
+    "arx vcs"
+   ],
+   "sub_kind": "distributed",
+   "depth": "deep"
+  },
+  {
+   "name": "Darcs",
+   "aliases": [
+    "darcs vcs"
+   ],
+   "sub_kind": "patch-theory",
+   "depth": "common"
+  },
+  {
+   "name": "Pijul",
+   "aliases": [
+    "pijul vcs"
+   ],
+   "sub_kind": "patch-theory",
+   "depth": "mid"
+  },
+  {
+   "name": "Camp",
+   "aliases": [
+    "camp vcs"
+   ],
+   "sub_kind": "patch-theory",
+   "depth": "deep"
+  },
+  {
+   "name": "SCCS",
+   "aliases": [
+    "source code control system"
+   ],
+   "sub_kind": "file-level revision control",
+   "depth": "common"
+  },
+  {
+   "name": "RCS",
+   "aliases": [
+    "revision control system",
+    "gnu rcs"
+   ],
+   "sub_kind": "file-level revision control",
+   "depth": "common"
+  },
+  {
+   "name": "CSSC",
+   "aliases": [
+    "gnu cssc",
+    "compatibly stupid source control"
+   ],
+   "sub_kind": "file-level revision control",
+   "depth": "deep"
+  },
+  {
+   "name": "SRC",
+   "aliases": [
+    "simple revision control"
+   ],
+   "sub_kind": "file-level revision control",
+   "depth": "deep"
+  },
+  {
+   "name": "DEC CMS",
+   "aliases": [
+    "code management system",
+    "vms cms"
+   ],
+   "sub_kind": "file-level revision control",
+   "depth": "deep"
+  },
+  {
+   "name": "TeamWare",
+   "aliases": [
+    "sun teamware",
+    "sun workshop teamware"
+   ],
+   "sub_kind": "file-level revision control",
+   "depth": "deep"
+  },
+  {
+   "name": "Jujutsu",
+   "aliases": [
+    "jj",
+    "jj vcs",
+    "jujutsu vcs"
+   ],
+   "sub_kind": "change-set and stacked workflow",
+   "depth": "mid"
+  },
+  {
+   "name": "Sapling",
+   "aliases": [
+    "sapling scm",
+    "edenscm",
+    "sl"
+   ],
+   "sub_kind": "change-set and stacked workflow",
+   "depth": "mid"
+  },
+  {
+   "name": "Plastic SCM",
+   "aliases": [
+    "plastic",
+    "unity version control",
+    "unity devops version control"
+   ],
+   "sub_kind": "change-set and stacked workflow",
+   "depth": "mid"
+  },
+  {
+   "name": "Diversion",
+   "aliases": [
+    "diversion vcs"
+   ],
+   "sub_kind": "change-set and stacked workflow",
+   "depth": "deep"
+  },
+  {
+   "name": "Aegis",
+   "aliases": [
+    "aegis cm",
+    "aegis change management"
+   ],
+   "sub_kind": "change and configuration management",
+   "depth": "mid"
+  },
+  {
+   "name": "Vesta",
+   "aliases": [
+    "vesta scm"
+   ],
+   "sub_kind": "change and configuration management",
+   "depth": "mid"
+  },
+  {
+   "name": "Codeville",
+   "aliases": [
+    "codeville vcs"
+   ],
+   "sub_kind": "change and configuration management",
+   "depth": "mid"
+  },
+  {
+   "name": "Dimensions CM",
+   "aliases": [
+    "serena dimensions",
+    "pvcs dimensions",
+    "dimensions"
+   ],
+   "sub_kind": "change and configuration management",
+   "depth": "mid"
+  },
+  {
+   "name": "DSEE",
+   "aliases": [
+    "domain software engineering environment",
+    "apollo dsee"
+   ],
+   "sub_kind": "change and configuration management",
+   "depth": "deep"
+  },
+  {
+   "name": "Harvest",
+   "aliases": [
+    "ca harvest",
+    "ca software change manager",
+    "harvest scm"
+   ],
+   "sub_kind": "change and configuration management",
+   "depth": "deep"
+  },
+  {
+   "name": "Endevor",
+   "aliases": [
+    "ca endevor",
+    "endevor scm"
+   ],
+   "sub_kind": "change and configuration management",
+   "depth": "deep"
+  },
+  {
+   "name": "ChangeMan",
+   "aliases": [
+    "serena changeman",
+    "changeman zmf"
+   ],
+   "sub_kind": "change and configuration management",
+   "depth": "deep"
+  },
+  {
+   "name": "Telelogic Synergy",
+   "aliases": [
+    "rational synergy",
+    "continuus",
+    "cm synergy"
+   ],
+   "sub_kind": "change and configuration management",
+   "depth": "deep"
+  },
+  {
+   "name": "PTC Integrity",
+   "aliases": [
+    "mks integrity",
+    "integrity lifecycle manager"
+   ],
+   "sub_kind": "change and configuration management",
+   "depth": "deep"
+  },
+  {
+   "name": "Librarian",
+   "aliases": [
+    "ca librarian",
+    "librarian mainframe"
+   ],
+   "sub_kind": "change and configuration management",
+   "depth": "deep"
+  },
+  {
+   "name": "Panvalet",
+   "aliases": [
+    "ca panvalet"
+   ],
+   "sub_kind": "change and configuration management",
+   "depth": "deep"
+  },
+  {
+   "name": "CMVC",
+   "aliases": [
+    "configuration management version control",
+    "ibm cmvc"
+   ],
+   "sub_kind": "change and configuration management",
+   "depth": "deep"
+  },
+  {
+   "name": "Sablime",
+   "aliases": [
+    "sablime scm",
+    "bell labs sablime"
+   ],
+   "sub_kind": "change and configuration management",
+   "depth": "deep"
+  },
+  {
+   "name": "Team Foundation Version Control",
+   "aliases": [
+    "tfvc",
+    "tfs",
+    "team foundation server",
+    "team foundation"
+   ],
+   "sub_kind": "historical and proprietary",
+   "depth": "common"
+  },
+  {
+   "name": "PVCS",
+   "aliases": [
+    "pvcs version manager",
+    "merant pvcs",
+    "polytron version control system"
+   ],
+   "sub_kind": "historical and proprietary",
+   "depth": "mid"
+  },
+  {
+   "name": "StarTeam",
+   "aliases": [
+    "borland starteam",
+    "micro focus starteam"
+   ],
+   "sub_kind": "historical and proprietary",
+   "depth": "mid"
+  },
+  {
+   "name": "ClearCase UCM",
+   "aliases": [
+    "unified change management",
+    "ucm"
+   ],
+   "sub_kind": "historical and proprietary",
+   "depth": "mid"
+  },
+  {
+   "name": "Rational Team Concert",
+   "aliases": [
+    "rtc",
+    "ibm rtc",
+    "engineering workflow management"
+   ],
+   "sub_kind": "historical and proprietary",
+   "depth": "mid"
+  },
+  {
+   "name": "AccuRev",
+   "aliases": [
+    "accurev scm"
+   ],
+   "sub_kind": "historical and proprietary",
+   "depth": "mid"
+  },
+  {
+   "name": "Vault",
+   "aliases": [
+    "sourcegear vault"
+   ],
+   "sub_kind": "historical and proprietary",
+   "depth": "mid"
+  },
+  {
+   "name": "Surround SCM",
+   "aliases": [
+    "seapine surround",
+    "surround scm"
+   ],
+   "sub_kind": "historical and proprietary",
+   "depth": "mid"
+  },
+  {
+   "name": "Alienbrain",
+   "aliases": [
+    "alienbrain studio",
+    "avid alienbrain"
+   ],
+   "sub_kind": "historical and proprietary",
+   "depth": "deep"
+  },
+  {
+   "name": "MKS Source Integrity",
+   "aliases": [
+    "source integrity",
+    "mks si"
+   ],
+   "sub_kind": "historical and proprietary",
+   "depth": "deep"
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+{
+ "cid": "dynamic-programming-problem",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a dynamic programming problem",
+ "probe_size": 58,
+ "head_how": "24 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Edit distance",
+  "Needleman–Wunsch",
+  "Smith–Waterman",
+  "Damerau–Levenshtein distance",
+  "Dynamic time warping",
+  "Longest common subsequence",
+  "Longest increasing subsequence",
+  "Kadane's algorithm",
+  "Longest palindromic substring",
+  "Knapsack problem",
+  "Subset sum problem",
+  "Partition problem",
+  "Unbounded knapsack",
+  "Bounded knapsack",
+  "Binomial coefficient",
+  "Integer partition",
+  "CYK algorithm",
+  "Floyd–Warshall",
+  "Bellman–Ford",
+  "Held–Karp",
+  "Shortest path in a DAG",
+  "Seam carving",
+  "Viterbi algorithm",
+  "Baum–Welch algorithm"
+ ],
+ "head_missing": [
+  "Longest palindromic substring",
+  "Binomial coefficient",
+  "Shortest path in a DAG",
+  "Seam carving"
+ ],
+ "share": 0.833,
+ "all_share": 0.759,
+ "probe": [
+  {
+   "name": "Edit distance",
+   "aliases": [
+    "Levenshtein distance",
+    "Wagner–Fischer",
+    "Wagner-Fischer algorithm",
+    "minimum edit distance",
+    "Levenshtein"
+   ],
+   "sub_kind": "sequence alignment and distance",
+   "depth": "common"
+  },
+  {
+   "name": "Needleman–Wunsch",
+   "aliases": [
+    "Needleman-Wunsch algorithm",
+    "Needleman Wunsch",
+    "global alignment"
+   ],
+   "sub_kind": "sequence alignment and distance",
+   "depth": "common"
+  },
+  {
+   "name": "Smith–Waterman",
+   "aliases": [
+    "Smith-Waterman algorithm",
+    "Smith Waterman",
+    "local alignment"
+   ],
+   "sub_kind": "sequence alignment and distance",
+   "depth": "mid"
+  },
+  {
+   "name": "Damerau–Levenshtein distance",
+   "aliases": [
+    "Damerau-Levenshtein",
+    "Damerau Levenshtein",
+    "Damerau distance"
+   ],
+   "sub_kind": "sequence alignment and distance",
+   "depth": "mid"
+  },
+  {
+   "name": "Dynamic time warping",
+   "aliases": [
+    "DTW"
+   ],
+   "sub_kind": "sequence alignment and distance",
+   "depth": "mid"
+  },
+  {
+   "name": "Hirschberg's algorithm",
+   "aliases": [
+    "Hirschberg algorithm",
+    "Hirschberg"
+   ],
+   "sub_kind": "sequence alignment and distance",
+   "depth": "deep"
+  },
+  {
+   "name": "Gotoh algorithm",
+   "aliases": [
+    "Gotoh",
+    "affine gap alignment",
+    "Smith–Waterman–Gotoh"
+   ],
+   "sub_kind": "sequence alignment and distance",
+   "depth": "deep"
+  },
+  {
+   "name": "Sellers algorithm",
+   "aliases": [
+    "Sellers",
+    "Sellers' algorithm"
+   ],
+   "sub_kind": "sequence alignment and distance",
+   "depth": "deep"
+  },
+  {
+   "name": "Waterman–Eggert algorithm",
+   "aliases": [
+    "Waterman-Eggert",
+    "Waterman Eggert"
+   ],
+   "sub_kind": "sequence alignment and distance",
+   "depth": "deep"
+  },
+  {
+   "name": "Hunt–Szymanski algorithm",
+   "aliases": [
+    "Hunt-Szymanski",
+    "Hunt Szymanski"
+   ],
+   "sub_kind": "sequence alignment and distance",
+   "depth": "deep"
+  },
+  {
+   "name": "Longest common subsequence",
+   "aliases": [
+    "LCS",
+    "longest common subsequence problem"
+   ],
+   "sub_kind": "longest-subsequence problems",
+   "depth": "common"
+  },
+  {
+   "name": "Longest increasing subsequence",
+   "aliases": [
+    "LIS",
+    "longest increasing subsequence problem"
+   ],
+   "sub_kind": "longest-subsequence problems",
+   "depth": "common"
+  },
+  {
+   "name": "Kadane's algorithm",
+   "aliases": [
+    "Kadane",
+    "maximum subarray problem",
+    "maximum subarray",
+    "max subarray"
+   ],
+   "sub_kind": "longest-subsequence problems",
+   "depth": "common"
+  },
+  {
+   "name": "Longest palindromic subsequence",
+   "aliases": [
+    "LPS",
+    "longest palindromic subsequence problem"
+   ],
+   "sub_kind": "longest-subsequence problems",
+   "depth": "mid"
+  },
+  {
+   "name": "Longest palindromic substring",
+   "aliases": [
+    "longest palindrome substring",
+    "longest palindromic substring problem"
+   ],
+   "sub_kind": "longest-subsequence problems",
+   "depth": "mid"
+  },
+  {
+   "name": "Longest common substring",
+   "aliases": [
+    "longest common substring problem"
+   ],
+   "sub_kind": "longest-subsequence problems",
+   "depth": "mid"
+  },
+  {
+   "name": "Shortest common supersequence",
+   "aliases": [
+    "SCS",
+    "shortest common supersequence problem"
+   ],
+   "sub_kind": "longest-subsequence problems",
+   "depth": "mid"
+  },
+  {
+   "name": "Longest bitonic subsequence",
+   "aliases": [
+    "longest bitonic sequence",
+    "LBS"
+   ],
+   "sub_kind": "longest-subsequence problems",
+   "depth": "deep"
+  },
+  {
+   "name": "Maximum sum increasing subsequence",
+   "aliases": [
+    "MSIS",
+    "max sum increasing subsequence"
+   ],
+   "sub_kind": "longest-subsequence problems",
+   "depth": "deep"
+  },
+  {
+   "name": "Box stacking problem",
+   "aliases": [
+    "box stacking",
+    "stacking boxes"
+   ],
+   "sub_kind": "longest-subsequence problems",
+   "depth": "deep"
+  },
+  {
+   "name": "Longest repeated subsequence",
+   "aliases": [
+    "longest repeating subsequence"
+   ],
+   "sub_kind": "longest-subsequence problems",
+   "depth": "deep"
+  },
+  {
+   "name": "Knapsack problem",
+   "aliases": [
+    "0/1 knapsack",
+    "0-1 knapsack",
+    "01 knapsack",
+    "knapsack"
+   ],
+   "sub_kind": "knapsack and subset problems",
+   "depth": "common"
+  },
+  {
+   "name": "Subset sum problem",
+   "aliases": [
+    "subset sum",
+    "subset-sum"
+   ],
+   "sub_kind": "knapsack and subset problems",
+   "depth": "common"
+  },
+  {
+   "name": "Partition problem",
+   "aliases": [
+    "partition",
+    "equal sum partition",
+    "number partitioning"
+   ],
+   "sub_kind": "knapsack and subset problems",
+   "depth": "mid"
+  },
+  {
+   "name": "Unbounded knapsack",
+   "aliases": [
+    "unbounded knapsack problem",
+    "complete knapsack"
+   ],
+   "sub_kind": "knapsack and subset problems",
+   "depth": "mid"
+  },
+  {
+   "name": "Bounded knapsack",
+   "aliases": [
+    "bounded knapsack problem"
+   ],
+   "sub_kind": "knapsack and subset problems",
+   "depth": "mid"
+  },
+  {
+   "name": "Multiple-choice knapsack",
+   "aliases": [
+    "multiple choice knapsack",
+    "MCKP"
+   ],
+   "sub_kind": "knapsack and subset problems",
+   "depth": "deep"
+  },
+  {
+   "name": "Coin change",
+   "aliases": [
+    "coin change problem",
+    "change-making problem",
+    "making change",
+    "minimum coin change"
+   ],
+   "sub_kind": "counting and change",
+   "depth": "common"
+  },
+  {
+   "name": "Rod cutting",
+   "aliases": [
+    "rod cutting problem",
+    "cutting a rod"
+   ],
+   "sub_kind": "counting and change",
+   "depth": "common"
+  },
+  {
+   "name": "Egg dropping problem",
+   "aliases": [
+    "egg drop",
+    "egg drop problem",
+    "egg dropping"
+   ],
+   "sub_kind": "counting and change",
+   "depth": "common"
+  },
+  {
+   "name": "Word break",
+   "aliases": [
+    "word break problem",
+    "text segmentation"
+   ],
+   "sub_kind": "counting and change",
+   "depth": "mid"
+  },
+  {
+   "name": "Binomial coefficient",
+   "aliases": [
+    "binomial coefficients",
+    "n choose k",
+    "Pascal's triangle"
+   ],
+   "sub_kind": "counting and change",
+   "depth": "mid"
+  },
+  {
+   "name": "Integer partition",
+   "aliases": [
+    "integer partition problem",
+    "partition function",
+    "partition numbers"
+   ],
+   "sub_kind": "counting and change",
+   "depth": "deep"
+  },
+  {
+   "name": "Wagner–Whitin algorithm",
+   "aliases": [
+    "Wagner-Whitin",
+    "Wagner Whitin"
+   ],
+   "sub_kind": "counting and change",
+   "depth": "deep"
+  },
+  {
+   "name": "House robber problem",
+   "aliases": [
+    "house robber",
+    "maximum non-adjacent sum"
+   ],
+   "sub_kind": "counting and change",
+   "depth": "deep"
+  },
+  {
+   "name": "Matrix chain multiplication",
+   "aliases": [
+    "matrix chain order",
+    "matrix chain problem",
+    "matrix chain ordering"
+   ],
+   "sub_kind": "interval and tree splits",
+   "depth": "common"
+  },
+  {
+   "name": "Optimal binary search tree",
+   "aliases": [
+    "optimal BST",
+    "optimal binary search trees"
+   ],
+   "sub_kind": "interval and tree splits",
+   "depth": "mid"
+  },
+  {
+   "name": "Optimal polygon triangulation",
+   "aliases": [
+    "minimum weight triangulation",
+    "polygon triangulation",
+    "minimum cost polygon triangulation"
+   ],
+   "sub_kind": "interval and tree splits",
+   "depth": "mid"
+  },
+  {
+   "name": "Weighted interval scheduling",
+   "aliases": [
+    "weighted job scheduling",
+    "job scheduling problem"
+   ],
+   "sub_kind": "interval and tree splits",
+   "depth": "mid"
+  },
+  {
+   "name": "CYK algorithm",
+   "aliases": [
+    "CYK",
+    "Cocke–Younger–Kasami",
+    "Cocke-Younger-Kasami",
+    "CKY algorithm"
+   ],
+   "sub_kind": "interval and tree splits",
+   "depth": "mid"
+  },
+  {
+   "name": "Knuth–Plass line breaking",
+   "aliases": [
+    "Knuth-Plass algorithm",
+    "Knuth Plass",
+    "optimal line breaking",
+    "text justification"
+   ],
+   "sub_kind": "interval and tree splits",
+   "depth": "deep"
+  },
+  {
+   "name": "Nussinov algorithm",
+   "aliases": [
+    "Nussinov",
+    "Nussinov RNA folding"
+   ],
+   "sub_kind": "interval and tree splits",
+   "depth": "deep"
+  },
+  {
+   "name": "Zuker algorithm",
+   "aliases": [
+    "Zuker",
+    "Zuker–Stiegler",
+    "mfold"
+   ],
+   "sub_kind": "interval and tree splits",
+   "depth": "deep"
+  },
+  {
+   "name": "Floyd–Warshall",
+   "aliases": [
+    "Floyd-Warshall algorithm",
+    "Floyd Warshall",
+    "Warshall's algorithm",
+    "Floyd's algorithm"
+   ],
+   "sub_kind": "graph DP",
+   "depth": "common"
+  },
+  {
+   "name": "Bellman–Ford",
+   "aliases": [
+    "Bellman-Ford algorithm",
+    "Bellman Ford",
+    "Bellman–Ford–Moore"
+   ],
+   "sub_kind": "graph DP",
+   "depth": "common"
+  },
+  {
+   "name": "Held–Karp",
+   "aliases": [
+    "Held-Karp algorithm",
+    "Held Karp",
+    "Bellman–Held–Karp"
+   ],
+   "sub_kind": "graph DP",
+   "depth": "common"
+  },
+  {
+   "name": "Shortest path in a DAG",
+   "aliases": [
+    "DAG shortest path",
+    "DAG shortest paths",
+    "shortest paths in directed acyclic graph"
+   ],
+   "sub_kind": "graph DP",
+   "depth": "mid"
+  },
+  {
+   "name": "Seam carving",
+   "aliases": [
+    "content-aware image resizing",
+    "seam carving algorithm"
+   ],
+   "sub_kind": "graph DP",
+   "depth": "mid"
+  },
+  {
+   "name": "Bitonic tour problem",
+   "aliases": [
+    "bitonic traveling salesman",
+    "bitonic TSP",
+    "bitonic tour"
+   ],
+   "sub_kind": "graph DP",
+   "depth": "deep"
+  },
+  {
+   "name": "Dreyfus–Wagner algorithm",
+   "aliases": [
+    "Dreyfus-Wagner",
+    "Dreyfus Wagner",
+    "Steiner tree DP"
+   ],
+   "sub_kind": "graph DP",
+   "depth": "deep"
+  },
+  {
+   "name": "Longest path problem in a DAG",
+   "aliases": [
+    "longest path in DAG",
+    "DAG longest path"
+   ],
+   "sub_kind": "graph DP",
+   "depth": "deep"
+  },
+  {
+   "name": "Viterbi algorithm",
+   "aliases": [
+    "Viterbi",
+    "Viterbi decoding"
+   ],
+   "sub_kind": "sequence models",
+   "depth": "common"
+  },
+  {
+   "name": "Forward algorithm",
+   "aliases": [
+    "HMM forward algorithm",
+    "forward procedure"
+   ],
+   "sub_kind": "sequence models",
+   "depth": "mid"
+  },
+  {
+   "name": "Forward–backward algorithm",
+   "aliases": [
+    "forward-backward algorithm",
+    "forward backward"
+   ],
+   "sub_kind": "sequence models",
+   "depth": "mid"
+  },
+  {
+   "name": "Backward algorithm",
+   "aliases": [
+    "HMM backward algorithm",
+    "backward procedure"
+   ],
+   "sub_kind": "sequence models",
+   "depth": "deep"
+  },
+  {
+   "name": "Baum–Welch algorithm",
+   "aliases": [
+    "Baum-Welch",
+    "Baum Welch"
+   ],
+   "sub_kind": "sequence models",
+   "depth": "deep"
+  },
+  {
+   "name": "Inside–outside algorithm",
+   "aliases": [
+    "inside-outside algorithm",
+    "inside outside"
+   ],
+   "sub_kind": "sequence models",
+   "depth": "deep"
+  },
+  {
+   "name": "Earley parser",
+   "aliases": [
+    "Earley algorithm",
+    "Earley"
+   ],
+   "sub_kind": "sequence models",
+   "depth": "deep"
+  }
+ ]
+}

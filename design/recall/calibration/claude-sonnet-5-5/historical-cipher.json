@@ -3,7 +3,7 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a historical cipher",
  "probe_size": 118,
- "head_how": "40 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "34 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "Caesar cipher",
   "Vigenère cipher",
@@ -29,40 +29,28 @@
   "Double transposition cipher",
   "Myszkowski transposition",
   "ADFGVX cipher",
-  "Checkerboard cipher",
+  "Enigma",
   "Lorenz cipher",
   "Typex",
   "Sigaba",
-  "Purple",
-  "Red cipher machine",
   "Enigma Abwehr",
   "Enigma Commercial",
   "ECM Mark I",
-  "Sturgeon",
   "Enigma I",
-  "Fish cipher",
-  "Siemens T52",
   "Lorenz SZ40/42",
-  "SIGSALY",
-  "Alexander Hagelin B-21"
+  "SIGSALY"
  ],
  "head_missing": [
   "Homophonic substitution cipher",
   "Copiale cipher",
   "Double transposition cipher",
-  "Checkerboard cipher",
-  "Red cipher machine",
   "Enigma Abwehr",
   "Enigma Commercial",
   "ECM Mark I",
-  "Sturgeon",
   "Enigma I",
-  "Fish cipher",
-  "Siemens T52",
-  "SIGSALY",
-  "Alexander Hagelin B-21"
+  "SIGSALY"
  ],
- "share": 0.65,
+ "share": 0.765,
  "all_share": 0.492,
  "probe": [
   {

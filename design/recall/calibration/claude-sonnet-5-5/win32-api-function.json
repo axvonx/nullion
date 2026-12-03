@@ -12,15 +12,14 @@
   "DeviceIoControl",
   "KeBugCheckEx",
   "closesocket",
-  "send"
+  "CryptAcquireContext"
  ],
  "head_missing": [
   "WriteProcessMemory",
   "KeBugCheckEx",
-  "closesocket",
-  "send"
+  "closesocket"
  ],
- "share": 0.5,
+ "share": 0.625,
  "all_share": 0.359,
  "probe": [
   {

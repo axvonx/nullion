@@ -1,0 +1,604 @@
+{
+ "cid": "hypervisor",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a hypervisor",
+ "probe_size": 63,
+ "head_how": "18 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Xen",
+  "VMware ESXi",
+  "Hyper-V",
+  "Citrix Hypervisor",
+  "VMware ESX",
+  "IBM PowerVM",
+  "OKL4 Microvisor",
+  "VirtualBox",
+  "VMware Workstation",
+  "Parallels Desktop",
+  "Windows Virtual PC",
+  "VMware Fusion",
+  "VMware Player",
+  "Microsoft Virtual PC",
+  "KVM",
+  "Firecracker",
+  "QEMU",
+  "KQEMU"
+ ],
+ "head_missing": [
+  "KQEMU"
+ ],
+ "share": 0.944,
+ "all_share": 0.841,
+ "probe": [
+  {
+   "name": "Xen",
+   "aliases": [
+    "Xen Project",
+    "Xen hypervisor"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "common"
+  },
+  {
+   "name": "VMware ESXi",
+   "aliases": [
+    "ESXi",
+    "vSphere Hypervisor",
+    "VMware vSphere Hypervisor"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "common"
+  },
+  {
+   "name": "Hyper-V",
+   "aliases": [
+    "Microsoft Hyper-V",
+    "HyperV",
+    "Hyper V",
+    "Windows Hyper-V"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "common"
+  },
+  {
+   "name": "Citrix Hypervisor",
+   "aliases": [
+    "XenServer",
+    "Citrix XenServer"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "common"
+  },
+  {
+   "name": "Nutanix AHV",
+   "aliases": [
+    "AHV",
+    "Acropolis Hypervisor"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "mid"
+  },
+  {
+   "name": "Oracle VM Server for x86",
+   "aliases": [
+    "Oracle VM Server",
+    "Oracle VM"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "mid"
+  },
+  {
+   "name": "VMware ESX",
+   "aliases": [
+    "ESX",
+    "ESX Server"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "mid"
+  },
+  {
+   "name": "PikeOS",
+   "aliases": [
+    "SYSGO PikeOS"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "mid"
+  },
+  {
+   "name": "QNX Hypervisor",
+   "aliases": [
+    "QNX Hypervisor for Safety"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "mid"
+  },
+  {
+   "name": "ACRN",
+   "aliases": [
+    "ACRN hypervisor",
+    "Project ACRN"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "mid"
+  },
+  {
+   "name": "z/VM",
+   "aliases": [
+    "IBM z/VM",
+    "zVM"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "mid"
+  },
+  {
+   "name": "IBM PowerVM",
+   "aliases": [
+    "PowerVM",
+    "POWER Hypervisor",
+    "PHYP"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "mid"
+  },
+  {
+   "name": "PR/SM",
+   "aliases": [
+    "Processor Resource/Systems Manager"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "deep"
+  },
+  {
+   "name": "Oracle VM Server for SPARC",
+   "aliases": [
+    "LDoms",
+    "Logical Domains"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "deep"
+  },
+  {
+   "name": "INTEGRITY Multivisor",
+   "aliases": [
+    "Green Hills Multivisor",
+    "Multivisor"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "deep"
+  },
+  {
+   "name": "OKL4 Microvisor",
+   "aliases": [
+    "OKL4",
+    "Open Kernel Labs OKL4"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "deep"
+  },
+  {
+   "name": "Bromium Microvisor",
+   "aliases": [
+    "Bromium vSentry",
+    "Microvisor"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "deep"
+  },
+  {
+   "name": "BitVisor",
+   "aliases": [
+    "Bit Visor"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "deep"
+  },
+  {
+   "name": "Gunyah",
+   "aliases": [
+    "Gunyah hypervisor",
+    "Qualcomm Gunyah"
+   ],
+   "sub_kind": "type 1 (bare metal)",
+   "depth": "deep"
+  },
+  {
+   "name": "VirtualBox",
+   "aliases": [
+    "Oracle VirtualBox",
+    "VirtualBox VM",
+    "Oracle VM VirtualBox",
+    "VBox"
+   ],
+   "sub_kind": "type 2 (hosted)",
+   "depth": "common"
+  },
+  {
+   "name": "VMware Workstation",
+   "aliases": [
+    "VMware Workstation Pro",
+    "Workstation Pro"
+   ],
+   "sub_kind": "type 2 (hosted)",
+   "depth": "common"
+  },
+  {
+   "name": "Parallels Desktop",
+   "aliases": [
+    "Parallels",
+    "Parallels Desktop for Mac"
+   ],
+   "sub_kind": "type 2 (hosted)",
+   "depth": "common"
+  },
+  {
+   "name": "Windows Virtual PC",
+   "aliases": [
+    "Virtual PC 2007"
+   ],
+   "sub_kind": "type 2 (hosted)",
+   "depth": "common"
+  },
+  {
+   "name": "VMware Fusion",
+   "aliases": [
+    "Fusion"
+   ],
+   "sub_kind": "type 2 (hosted)",
+   "depth": "common"
+  },
+  {
+   "name": "VMware Player",
+   "aliases": [
+    "VMware Workstation Player",
+    "Workstation Player"
+   ],
+   "sub_kind": "type 2 (hosted)",
+   "depth": "common"
+  },
+  {
+   "name": "Microsoft Virtual PC",
+   "aliases": [
+    "Virtual PC",
+    "Connectix Virtual PC"
+   ],
+   "sub_kind": "type 2 (hosted)",
+   "depth": "mid"
+  },
+  {
+   "name": "VMware Server",
+   "aliases": [
+    "VMware Server 2"
+   ],
+   "sub_kind": "type 2 (hosted)",
+   "depth": "mid"
+  },
+  {
+   "name": "VMware GSX Server",
+   "aliases": [
+    "GSX Server",
+    "GSX"
+   ],
+   "sub_kind": "type 2 (hosted)",
+   "depth": "mid"
+  },
+  {
+   "name": "xhyve",
+   "aliases": [
+    "xhyve hypervisor"
+   ],
+   "sub_kind": "type 2 (hosted)",
+   "depth": "mid"
+  },
+  {
+   "name": "HyperKit",
+   "aliases": [
+    "Hyperkit",
+    "Docker HyperKit"
+   ],
+   "sub_kind": "type 2 (hosted)",
+   "depth": "deep"
+  },
+  {
+   "name": "KVM",
+   "aliases": [
+    "Kernel-based Virtual Machine",
+    "Linux KVM",
+    "kernel based virtual machine"
+   ],
+   "sub_kind": "kernel-integrated",
+   "depth": "common"
+  },
+  {
+   "name": "bhyve",
+   "aliases": [
+    "BSD Hypervisor",
+    "FreeBSD bhyve",
+    "beehive"
+   ],
+   "sub_kind": "kernel-integrated",
+   "depth": "common"
+  },
+  {
+   "name": "OpenBSD vmm",
+   "aliases": [
+    "vmm(4)",
+    "vmd",
+    "OpenBSD VMM"
+   ],
+   "sub_kind": "kernel-integrated",
+   "depth": "mid"
+  },
+  {
+   "name": "pKVM",
+   "aliases": [
+    "protected KVM",
+    "Protected KVM",
+    "Android pKVM"
+   ],
+   "sub_kind": "kernel-integrated",
+   "depth": "mid"
+  },
+  {
+   "name": "HAXM",
+   "aliases": [
+    "Intel HAXM",
+    "Hardware Accelerated Execution Manager"
+   ],
+   "sub_kind": "kernel-integrated",
+   "depth": "mid"
+  },
+  {
+   "name": "NVMM",
+   "aliases": [
+    "NetBSD Virtual Machine Monitor",
+    "NetBSD NVMM"
+   ],
+   "sub_kind": "kernel-integrated",
+   "depth": "deep"
+  },
+  {
+   "name": "SeKVM",
+   "aliases": [
+    "Secure KVM",
+    "Verified KVM"
+   ],
+   "sub_kind": "kernel-integrated",
+   "depth": "deep"
+  },
+  {
+   "name": "Jailhouse",
+   "aliases": [
+    "Jailhouse hypervisor",
+    "Siemens Jailhouse"
+   ],
+   "sub_kind": "separation kernels and microhypervisors",
+   "depth": "mid"
+  },
+  {
+   "name": "Hafnium",
+   "aliases": [
+    "Hafnium SPM",
+    "Arm Hafnium"
+   ],
+   "sub_kind": "separation kernels and microhypervisors",
+   "depth": "deep"
+  },
+  {
+   "name": "Xvisor",
+   "aliases": [
+    "Xvisor hypervisor"
+   ],
+   "sub_kind": "separation kernels and microhypervisors",
+   "depth": "deep"
+  },
+  {
+   "name": "Bareflank",
+   "aliases": [
+    "Bareflank hypervisor",
+    "Bareflank Hypervisor SDK"
+   ],
+   "sub_kind": "separation kernels and microhypervisors",
+   "depth": "deep"
+  },
+  {
+   "name": "NOVA",
+   "aliases": [
+    "NOVA microhypervisor",
+    "NOVA hypervisor"
+   ],
+   "sub_kind": "separation kernels and microhypervisors",
+   "depth": "deep"
+  },
+  {
+   "name": "Muen",
+   "aliases": [
+    "Muen separation kernel"
+   ],
+   "sub_kind": "separation kernels and microhypervisors",
+   "depth": "deep"
+  },
+  {
+   "name": "XtratuM",
+   "aliases": [
+    "Xtratum",
+    "XtratuM hypervisor"
+   ],
+   "sub_kind": "separation kernels and microhypervisors",
+   "depth": "deep"
+  },
+  {
+   "name": "SimpleVisor",
+   "aliases": [
+    "Simple Visor"
+   ],
+   "sub_kind": "separation kernels and microhypervisors",
+   "depth": "deep"
+  },
+  {
+   "name": "Palacios",
+   "aliases": [
+    "Palacios VMM"
+   ],
+   "sub_kind": "separation kernels and microhypervisors",
+   "depth": "deep"
+  },
+  {
+   "name": "Firecracker",
+   "aliases": [
+    "AWS Firecracker",
+    "Firecracker microVM"
+   ],
+   "sub_kind": "microVM and device monitors",
+   "depth": "common"
+  },
+  {
+   "name": "Cloud Hypervisor",
+   "aliases": [
+    "Intel Cloud Hypervisor",
+    "cloud-hypervisor"
+   ],
+   "sub_kind": "microVM and device monitors",
+   "depth": "mid"
+  },
+  {
+   "name": "crosvm",
+   "aliases": [
+    "Chrome OS Virtual Machine Monitor",
+    "ChromeOS crosvm"
+   ],
+   "sub_kind": "microVM and device monitors",
+   "depth": "mid"
+  },
+  {
+   "name": "kvmtool",
+   "aliases": [
+    "Native Linux KVM tool",
+    "kvm tool",
+    "lkvm"
+   ],
+   "sub_kind": "microVM and device monitors",
+   "depth": "deep"
+  },
+  {
+   "name": "QEMU",
+   "aliases": [
+    "Quick Emulator",
+    "qemu-kvm",
+    "QEMU/KVM"
+   ],
+   "sub_kind": "emulator-hypervisors",
+   "depth": "common"
+  },
+  {
+   "name": "KQEMU",
+   "aliases": [
+    "QEMU Accelerator",
+    "kqemu module"
+   ],
+   "sub_kind": "emulator-hypervisors",
+   "depth": "deep"
+  },
+  {
+   "name": "AWS Nitro Hypervisor",
+   "aliases": [
+    "Nitro",
+    "Nitro hypervisor",
+    "AWS Nitro",
+    "Amazon Nitro"
+   ],
+   "sub_kind": "cloud-vendor hypervisors",
+   "depth": "common"
+  },
+  {
+   "name": "Dragonball",
+   "aliases": [
+    "Dragonball Sandbox",
+    "Alibaba Dragonball"
+   ],
+   "sub_kind": "cloud-vendor hypervisors",
+   "depth": "deep"
+  },
+  {
+   "name": "VM/370",
+   "aliases": [
+    "VM370",
+    "IBM VM/370",
+    "CP/CMS",
+    "VM/CMS"
+   ],
+   "sub_kind": "historical",
+   "depth": "mid"
+  },
+  {
+   "name": "CP-67",
+   "aliases": [
+    "CP67",
+    "CP-67/CMS",
+    "IBM CP-67"
+   ],
+   "sub_kind": "historical",
+   "depth": "deep"
+  },
+  {
+   "name": "lguest",
+   "aliases": [
+    "Lguest",
+    "Linux lguest"
+   ],
+   "sub_kind": "historical",
+   "depth": "deep"
+  },
+  {
+   "name": "Denali",
+   "aliases": [
+    "Denali isolation kernel",
+    "Denali VMM"
+   ],
+   "sub_kind": "historical",
+   "depth": "deep"
+  },
+  {
+   "name": "Disco",
+   "aliases": [
+    "Stanford Disco",
+    "Disco VMM"
+   ],
+   "sub_kind": "historical",
+   "depth": "deep"
+  },
+  {
+   "name": "Microsoft Virtual Server",
+   "aliases": [
+    "Virtual Server 2005",
+    "MS Virtual Server"
+   ],
+   "sub_kind": "historical",
+   "depth": "mid"
+  },
+  {
+   "name": "Virtual Iron",
+   "aliases": [
+    "Virtual Iron hypervisor"
+   ],
+   "sub_kind": "historical",
+   "depth": "deep"
+  },
+  {
+   "name": "Sun xVM",
+   "aliases": [
+    "xVM Server",
+    "Sun xVM Server"
+   ],
+   "sub_kind": "historical",
+   "depth": "deep"
+  },
+  {
+   "name": "Parallels Workstation",
+   "aliases": [
+    "Parallels Workstation 2.2"
+   ],
+   "sub_kind": "historical",
+   "depth": "deep"
+  }
+ ]
+}

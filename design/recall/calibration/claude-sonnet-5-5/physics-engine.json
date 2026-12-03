@@ -1,0 +1,587 @@
+{
+ "cid": "physics-engine",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a physics engine",
+ "probe_size": 61,
+ "head_how": "4 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Bullet",
+  "PhysX",
+  "Havok",
+  "Novodex",
+  "Box2D",
+  "MuJoCo",
+  "Digital Molecular Matter",
+  "ODE"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.754,
+ "probe": [
+  {
+   "name": "Box2D",
+   "aliases": [
+    "Box 2D"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "common"
+  },
+  {
+   "name": "Bullet",
+   "aliases": [
+    "Bullet Physics",
+    "Bullet Physics Library",
+    "Bullet3"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "common"
+  },
+  {
+   "name": "PhysX",
+   "aliases": [
+    "NVIDIA PhysX",
+    "Nvidia Physx",
+    "Phys X"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "common"
+  },
+  {
+   "name": "Havok",
+   "aliases": [
+    "Havok Physics",
+    "Havok Engine"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "common"
+  },
+  {
+   "name": "Chipmunk",
+   "aliases": [
+    "Chipmunk2D",
+    "Chipmunk Physics"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "common"
+  },
+  {
+   "name": "Rapier",
+   "aliases": [
+    "Rapier Physics",
+    "dimforge rapier"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "common"
+  },
+  {
+   "name": "Jolt Physics",
+   "aliases": [
+    "Jolt",
+    "JoltPhysics"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "common"
+  },
+  {
+   "name": "Chaos",
+   "aliases": [
+    "Chaos Physics",
+    "Unreal Chaos"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "common"
+  },
+  {
+   "name": "Newton Game Dynamics",
+   "aliases": [
+    "Newton Dynamics",
+    "Newton Physics Engine"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "mid"
+  },
+  {
+   "name": "Farseer Physics Engine",
+   "aliases": [
+    "Farseer",
+    "FarseerPhysics"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "mid"
+  },
+  {
+   "name": "Nape",
+   "aliases": [
+    "Nape Physics",
+    "Nape Physics Engine"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "mid"
+  },
+  {
+   "name": "BEPUphysics",
+   "aliases": [
+    "Bepu Physics",
+    "BEPU",
+    "Bepu"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "mid"
+  },
+  {
+   "name": "Tokamak",
+   "aliases": [
+    "Tokamak Physics Engine",
+    "Tokamak Physics"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "mid"
+  },
+  {
+   "name": "ReactPhysics3D",
+   "aliases": [
+    "React Physics 3D",
+    "reactphysics3d"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "mid"
+  },
+  {
+   "name": "Vortex",
+   "aliases": [
+    "Vortex Studio",
+    "CM Labs Vortex",
+    "Vortex Dynamics"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "mid"
+  },
+  {
+   "name": "Avian",
+   "aliases": [
+    "Avian Physics",
+    "Bevy XPBD",
+    "bevy_xpbd"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "deep"
+  },
+  {
+   "name": "nphysics",
+   "aliases": [
+    "nphysics2d",
+    "nphysics3d"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "deep"
+  },
+  {
+   "name": "Aether.Physics2D",
+   "aliases": [
+    "Aether Physics 2D",
+    "Aether Physics",
+    "Aether2D"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "deep"
+  },
+  {
+   "name": "Physics Abstraction Layer",
+   "aliases": [
+    "PAL physics",
+    "PAL"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "deep"
+  },
+  {
+   "name": "OpenTissue",
+   "aliases": [
+    "Open Tissue"
+   ],
+   "sub_kind": "rigid-body engines for games",
+   "depth": "deep"
+  },
+  {
+   "name": "Matter.js",
+   "aliases": [
+    "Matter",
+    "MatterJS",
+    "matterjs"
+   ],
+   "sub_kind": "web and JavaScript engines",
+   "depth": "common"
+  },
+  {
+   "name": "Cannon.js",
+   "aliases": [
+    "Cannon",
+    "CannonJS",
+    "cannonjs"
+   ],
+   "sub_kind": "web and JavaScript engines",
+   "depth": "common"
+  },
+  {
+   "name": "Ammo.js",
+   "aliases": [
+    "Ammo",
+    "AmmoJS"
+   ],
+   "sub_kind": "web and JavaScript engines",
+   "depth": "common"
+  },
+  {
+   "name": "Planck.js",
+   "aliases": [
+    "Planck",
+    "PlanckJS"
+   ],
+   "sub_kind": "web and JavaScript engines",
+   "depth": "common"
+  },
+  {
+   "name": "p2.js",
+   "aliases": [
+    "p2",
+    "p2 physics"
+   ],
+   "sub_kind": "web and JavaScript engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Oimo.js",
+   "aliases": [
+    "Oimo",
+    "OimoPhysics",
+    "OimoJS"
+   ],
+   "sub_kind": "web and JavaScript engines",
+   "depth": "mid"
+  },
+  {
+   "name": "cannon-es",
+   "aliases": [
+    "cannon es",
+    "cannones"
+   ],
+   "sub_kind": "web and JavaScript engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Box2D.js",
+   "aliases": [
+    "box2djs",
+    "Box2D JS",
+    "box2d-wasm"
+   ],
+   "sub_kind": "web and JavaScript engines",
+   "depth": "deep"
+  },
+  {
+   "name": "JigLibJS",
+   "aliases": [
+    "JigLib JS",
+    "JigLib"
+   ],
+   "sub_kind": "web and JavaScript engines",
+   "depth": "deep"
+  },
+  {
+   "name": "MuJoCo",
+   "aliases": [
+    "Mujoco",
+    "Multi-Joint dynamics with Contact",
+    "Multi Joint dynamics with Contact"
+   ],
+   "sub_kind": "robotics and multibody dynamics",
+   "depth": "common"
+  },
+  {
+   "name": "ODE",
+   "aliases": [
+    "Open Dynamics Engine",
+    "OpenDynamicsEngine"
+   ],
+   "sub_kind": "robotics and multibody dynamics",
+   "depth": "common"
+  },
+  {
+   "name": "DART",
+   "aliases": [
+    "Dynamic Animation and Robotics Toolkit",
+    "DART Physics"
+   ],
+   "sub_kind": "robotics and multibody dynamics",
+   "depth": "mid"
+  },
+  {
+   "name": "Simbody",
+   "aliases": [
+    "Simbody physics"
+   ],
+   "sub_kind": "robotics and multibody dynamics",
+   "depth": "mid"
+  },
+  {
+   "name": "Drake",
+   "aliases": [
+    "Drake Toolbox",
+    "Drake robotics"
+   ],
+   "sub_kind": "robotics and multibody dynamics",
+   "depth": "mid"
+  },
+  {
+   "name": "Project Chrono",
+   "aliases": [
+    "Chrono",
+    "Chrono Engine",
+    "Chrono::Engine"
+   ],
+   "sub_kind": "robotics and multibody dynamics",
+   "depth": "mid"
+  },
+  {
+   "name": "RaiSim",
+   "aliases": [
+    "Rai Sim",
+    "RaiSim physics"
+   ],
+   "sub_kind": "robotics and multibody dynamics",
+   "depth": "deep"
+  },
+  {
+   "name": "Newton",
+   "aliases": [
+    "Newton Physics",
+    "NVIDIA Newton",
+    "Newton physics engine"
+   ],
+   "sub_kind": "robotics and multibody dynamics",
+   "depth": "deep"
+  },
+  {
+   "name": "NVIDIA Flex",
+   "aliases": [
+    "Flex",
+    "FleX",
+    "PhysX FleX"
+   ],
+   "sub_kind": "particles, soft bodies and fluids",
+   "depth": "common"
+  },
+  {
+   "name": "LiquidFun",
+   "aliases": [
+    "Liquid Fun",
+    "Google LiquidFun"
+   ],
+   "sub_kind": "particles, soft bodies and fluids",
+   "depth": "mid"
+  },
+  {
+   "name": "Obi",
+   "aliases": [
+    "Obi Fluid",
+    "Obi Softbody",
+    "Obi Rope",
+    "Unity Obi"
+   ],
+   "sub_kind": "particles, soft bodies and fluids",
+   "depth": "mid"
+  },
+  {
+   "name": "SOFA",
+   "aliases": [
+    "Simulation Open Framework Architecture",
+    "SOFA Framework"
+   ],
+   "sub_kind": "particles, soft bodies and fluids",
+   "depth": "mid"
+  },
+  {
+   "name": "Mantaflow",
+   "aliases": [
+    "Manta Flow",
+    "mantaflow"
+   ],
+   "sub_kind": "particles, soft bodies and fluids",
+   "depth": "deep"
+  },
+  {
+   "name": "NvCloth",
+   "aliases": [
+    "NVIDIA NvCloth",
+    "Nv Cloth"
+   ],
+   "sub_kind": "particles, soft bodies and fluids",
+   "depth": "deep"
+  },
+  {
+   "name": "SPlisHSPlasH",
+   "aliases": [
+    "SPlisH SPlasH",
+    "Splishsplash"
+   ],
+   "sub_kind": "particles, soft bodies and fluids",
+   "depth": "deep"
+  },
+  {
+   "name": "PhysBAM",
+   "aliases": [
+    "Phys BAM"
+   ],
+   "sub_kind": "particles, soft bodies and fluids",
+   "depth": "deep"
+  },
+  {
+   "name": "Magica Cloth",
+   "aliases": [
+    "MagicaCloth",
+    "Magica Cloth 2"
+   ],
+   "sub_kind": "particles, soft bodies and fluids",
+   "depth": "deep"
+  },
+  {
+   "name": "Brax",
+   "aliases": [
+    "Google Brax",
+    "Brax physics"
+   ],
+   "sub_kind": "differentiable and machine-learning simulators",
+   "depth": "mid"
+  },
+  {
+   "name": "Genesis",
+   "aliases": [
+    "Genesis physics",
+    "Genesis simulator",
+    "Genesis World"
+   ],
+   "sub_kind": "differentiable and machine-learning simulators",
+   "depth": "mid"
+  },
+  {
+   "name": "NVIDIA Warp",
+   "aliases": [
+    "Warp",
+    "Nvidia Warp",
+    "warp-lang"
+   ],
+   "sub_kind": "differentiable and machine-learning simulators",
+   "depth": "deep"
+  },
+  {
+   "name": "MuJoCo MJX",
+   "aliases": [
+    "MJX",
+    "Mujoco XLA"
+   ],
+   "sub_kind": "differentiable and machine-learning simulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Dojo",
+   "aliases": [
+    "Dojo.jl",
+    "Dojo physics"
+   ],
+   "sub_kind": "differentiable and machine-learning simulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Tiny Differentiable Simulator",
+   "aliases": [
+    "TDS",
+    "Tiny Diff Simulator"
+   ],
+   "sub_kind": "differentiable and machine-learning simulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Nimble Physics",
+   "aliases": [
+    "NimblePhysics",
+    "Nimble"
+   ],
+   "sub_kind": "differentiable and machine-learning simulators",
+   "depth": "deep"
+  },
+  {
+   "name": "Karma",
+   "aliases": [
+    "Karma physics",
+    "Unreal Karma",
+    "MathEngine Karma"
+   ],
+   "sub_kind": "historic and engine-internal physics",
+   "depth": "mid"
+  },
+  {
+   "name": "Godot Physics",
+   "aliases": [
+    "GodotPhysics",
+    "Godot Physics 3D",
+    "Godot Physics 2D"
+   ],
+   "sub_kind": "historic and engine-internal physics",
+   "depth": "mid"
+  },
+  {
+   "name": "Unity Physics",
+   "aliases": [
+    "Unity DOTS Physics",
+    "Unity physics engine"
+   ],
+   "sub_kind": "historic and engine-internal physics",
+   "depth": "mid"
+  },
+  {
+   "name": "Novodex",
+   "aliases": [
+    "NovodeX",
+    "NovodeX SDK"
+   ],
+   "sub_kind": "historic and engine-internal physics",
+   "depth": "deep"
+  },
+  {
+   "name": "Meqon",
+   "aliases": [
+    "Meqon Physics",
+    "Meqon SDK"
+   ],
+   "sub_kind": "historic and engine-internal physics",
+   "depth": "deep"
+  },
+  {
+   "name": "CryPhysics",
+   "aliases": [
+    "Cry Physics",
+    "CryEngine Physics"
+   ],
+   "sub_kind": "historic and engine-internal physics",
+   "depth": "deep"
+  },
+  {
+   "name": "Digital Molecular Matter",
+   "aliases": [
+    "DMM",
+    "Pixelux DMM"
+   ],
+   "sub_kind": "historic and engine-internal physics",
+   "depth": "deep"
+  },
+  {
+   "name": "VPhysics",
+   "aliases": [
+    "Source VPhysics",
+    "Valve VPhysics"
+   ],
+   "sub_kind": "historic and engine-internal physics",
+   "depth": "deep"
+  }
+ ]
+}

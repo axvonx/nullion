@@ -3,7 +3,7 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name an Asian American or Pacific Islander computing pioneer",
  "probe_size": 32,
- "head_how": "24 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "20 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "An Wang",
   "Lisa Su",
@@ -12,14 +12,10 @@
   "Vinod Khosla",
   "Steve Chen",
   "Eric Yuan",
-  "Satya Nadella",
-  "Sundar Pichai",
-  "Sabeer Bhatia",
   "Sanjay Mehrotra",
   "Shantanu Narayen",
   "Arvind Krishna",
   "Pradeep Sindhu",
-  "Sanjay Ghemawat",
   "Fei-Fei Li",
   "Raj Reddy",
   "Kai-Fu Lee",
@@ -34,7 +30,7 @@
   "Eric Yuan",
   "Ashish Vaswani"
  ],
- "share": 0.917,
+ "share": 0.9,
  "all_share": 0.875,
  "probe": [
   {

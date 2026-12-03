@@ -1,0 +1,528 @@
+{
+ "cid": "linux-kernel-thread",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Linux kernel thread",
+ "probe_size": 61,
+ "head_how": "2 probe answers with >= 1000 monthly Wikipedia views, topped up to 2 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "watchdog",
+  "nfsd"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.738,
+ "probe": [
+  {
+   "name": "kswapd",
+   "aliases": [
+    "kswapd0",
+    "swap daemon"
+   ],
+   "sub_kind": "memory",
+   "depth": "common"
+  },
+  {
+   "name": "khugepaged",
+   "aliases": [
+    "huge page daemon"
+   ],
+   "sub_kind": "memory",
+   "depth": "common"
+  },
+  {
+   "name": "kcompactd",
+   "aliases": [
+    "compaction daemon"
+   ],
+   "sub_kind": "memory",
+   "depth": "common"
+  },
+  {
+   "name": "oom_reaper",
+   "aliases": [
+    "oom reaper",
+    "oomreaper"
+   ],
+   "sub_kind": "memory",
+   "depth": "common"
+  },
+  {
+   "name": "ksmd",
+   "aliases": [
+    "ksm daemon",
+    "kernel samepage merging"
+   ],
+   "sub_kind": "memory",
+   "depth": "mid"
+  },
+  {
+   "name": "kdamond",
+   "aliases": [
+    "damon thread"
+   ],
+   "sub_kind": "memory",
+   "depth": "mid"
+  },
+  {
+   "name": "kmemleak",
+   "aliases": [
+    "kmemleak thread"
+   ],
+   "sub_kind": "memory",
+   "depth": "mid"
+  },
+  {
+   "name": "kthreadd",
+   "aliases": [
+    "kthread daemon"
+   ],
+   "sub_kind": "spawning and scheduling",
+   "depth": "common"
+  },
+  {
+   "name": "migration",
+   "aliases": [
+    "migration thread",
+    "stopper thread"
+   ],
+   "sub_kind": "spawning and scheduling",
+   "depth": "common"
+  },
+  {
+   "name": "watchdog",
+   "aliases": [
+    "lockup detector"
+   ],
+   "sub_kind": "spawning and scheduling",
+   "depth": "common"
+  },
+  {
+   "name": "khungtaskd",
+   "aliases": [
+    "hung task detector",
+    "hung task daemon"
+   ],
+   "sub_kind": "spawning and scheduling",
+   "depth": "common"
+  },
+  {
+   "name": "cpuhp",
+   "aliases": [
+    "cpu hotplug thread"
+   ],
+   "sub_kind": "spawning and scheduling",
+   "depth": "mid"
+  },
+  {
+   "name": "idle_inject",
+   "aliases": [
+    "idle injection thread"
+   ],
+   "sub_kind": "spawning and scheduling",
+   "depth": "mid"
+  },
+  {
+   "name": "watchdogd",
+   "aliases": [
+    "watchdog daemon"
+   ],
+   "sub_kind": "spawning and scheduling",
+   "depth": "deep"
+  },
+  {
+   "name": "kstopmachine",
+   "aliases": [
+    "kstop machine"
+   ],
+   "sub_kind": "spawning and scheduling",
+   "depth": "deep"
+  },
+  {
+   "name": "ksoftirqd",
+   "aliases": [
+    "softirq daemon",
+    "ksoftirqd0"
+   ],
+   "sub_kind": "softirq and deferred work",
+   "depth": "common"
+  },
+  {
+   "name": "kworker",
+   "aliases": [
+    "kernel worker",
+    "workqueue worker"
+   ],
+   "sub_kind": "softirq and deferred work",
+   "depth": "common"
+  },
+  {
+   "name": "kblockd",
+   "aliases": [
+    "block workqueue",
+    "kblockd workqueue"
+   ],
+   "sub_kind": "softirq and deferred work",
+   "depth": "common"
+  },
+  {
+   "name": "kcryptd",
+   "aliases": [
+    "dm-crypt thread",
+    "dmcrypt thread"
+   ],
+   "sub_kind": "softirq and deferred work",
+   "depth": "mid"
+  },
+  {
+   "name": "kcopyd",
+   "aliases": [
+    "dm copy daemon"
+   ],
+   "sub_kind": "softirq and deferred work",
+   "depth": "mid"
+  },
+  {
+   "name": "keventd",
+   "aliases": [
+    "events thread",
+    "event daemon"
+   ],
+   "sub_kind": "softirq and deferred work",
+   "depth": "mid"
+  },
+  {
+   "name": "kintegrityd",
+   "aliases": [
+    "integrity daemon"
+   ],
+   "sub_kind": "softirq and deferred work",
+   "depth": "deep"
+  },
+  {
+   "name": "kpsmoused",
+   "aliases": [
+    "ps/2 mouse thread",
+    "psmouse workqueue"
+   ],
+   "sub_kind": "softirq and deferred work",
+   "depth": "deep"
+  },
+  {
+   "name": "kmpathd",
+   "aliases": [
+    "multipath daemon"
+   ],
+   "sub_kind": "softirq and deferred work",
+   "depth": "deep"
+  },
+  {
+   "name": "kdmflush",
+   "aliases": [
+    "dm flush thread"
+   ],
+   "sub_kind": "softirq and deferred work",
+   "depth": "deep"
+  },
+  {
+   "name": "ktimersoftd",
+   "aliases": [
+    "timer softirq thread"
+   ],
+   "sub_kind": "softirq and deferred work",
+   "depth": "deep"
+  },
+  {
+   "name": "rcu_preempt",
+   "aliases": [
+    "rcu preempt",
+    "rcu_preempt thread"
+   ],
+   "sub_kind": "RCU",
+   "depth": "common"
+  },
+  {
+   "name": "rcu_sched",
+   "aliases": [
+    "rcu sched",
+    "rcu_sched thread"
+   ],
+   "sub_kind": "RCU",
+   "depth": "mid"
+  },
+  {
+   "name": "rcu_bh",
+   "aliases": [
+    "rcu bh",
+    "rcu bottom half"
+   ],
+   "sub_kind": "RCU",
+   "depth": "mid"
+  },
+  {
+   "name": "rcuc",
+   "aliases": [
+    "rcu callback thread",
+    "rcuc kthread"
+   ],
+   "sub_kind": "RCU",
+   "depth": "deep"
+  },
+  {
+   "name": "rcub",
+   "aliases": [
+    "rcu boost thread",
+    "rcub kthread"
+   ],
+   "sub_kind": "RCU",
+   "depth": "deep"
+  },
+  {
+   "name": "rcuog",
+   "aliases": [
+    "rcu nocb gp",
+    "rcuog kthread"
+   ],
+   "sub_kind": "RCU",
+   "depth": "deep"
+  },
+  {
+   "name": "rcuop",
+   "aliases": [
+    "rcu nocb offload",
+    "rcuop kthread"
+   ],
+   "sub_kind": "RCU",
+   "depth": "deep"
+  },
+  {
+   "name": "rcu_tasks_kthread",
+   "aliases": [
+    "rcu tasks kthread",
+    "rcu_tasks"
+   ],
+   "sub_kind": "RCU",
+   "depth": "deep"
+  },
+  {
+   "name": "jbd2",
+   "aliases": [
+    "jbd2 journal",
+    "ext4 journal thread"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "common"
+  },
+  {
+   "name": "kdevtmpfs",
+   "aliases": [
+    "devtmpfs thread"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "mid"
+  },
+  {
+   "name": "kjournald",
+   "aliases": [
+    "ext3 journal thread",
+    "kjournald2"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "mid"
+  },
+  {
+   "name": "kthrotld",
+   "aliases": [
+    "block throttle thread"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "mid"
+  },
+  {
+   "name": "scsi_eh",
+   "aliases": [
+    "scsi error handler"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "mid"
+  },
+  {
+   "name": "xfsaild",
+   "aliases": [
+    "xfs ail daemon"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "mid"
+  },
+  {
+   "name": "nfsd",
+   "aliases": [
+    "nfs daemon thread"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "mid"
+  },
+  {
+   "name": "lockd",
+   "aliases": [
+    "nfs lock daemon"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "mid"
+  },
+  {
+   "name": "rpciod",
+   "aliases": [
+    "rpc io daemon"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "mid"
+  },
+  {
+   "name": "kmmpd",
+   "aliases": [
+    "multi mount protection thread"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "deep"
+  },
+  {
+   "name": "jfsIO",
+   "aliases": [
+    "jfs io thread"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "deep"
+  },
+  {
+   "name": "jfsCommit",
+   "aliases": [
+    "jfs commit thread"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "deep"
+  },
+  {
+   "name": "jfsSync",
+   "aliases": [
+    "jfs sync thread"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "deep"
+  },
+  {
+   "name": "btrfs-transaction",
+   "aliases": [
+    "btrfs transaction thread"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "deep"
+  },
+  {
+   "name": "btrfs-cleaner",
+   "aliases": [
+    "btrfs cleaner thread"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "deep"
+  },
+  {
+   "name": "khubd",
+   "aliases": [
+    "usb hub daemon"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "deep"
+  },
+  {
+   "name": "kseriod",
+   "aliases": [
+    "serio daemon"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "deep"
+  },
+  {
+   "name": "kapmd",
+   "aliases": [
+    "apm daemon"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "deep"
+  },
+  {
+   "name": "knodemgrd",
+   "aliases": [
+    "firewire node manager"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "deep"
+  },
+  {
+   "name": "kipmi",
+   "aliases": [
+    "ipmi thread"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "deep"
+  },
+  {
+   "name": "krfcommd",
+   "aliases": [
+    "rfcomm daemon"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "deep"
+  },
+  {
+   "name": "hwrng",
+   "aliases": [
+    "hw random thread"
+   ],
+   "sub_kind": "filesystems and block",
+   "depth": "deep"
+  },
+  {
+   "name": "kauditd",
+   "aliases": [
+    "audit daemon thread",
+    "kernel audit daemon"
+   ],
+   "sub_kind": "audit",
+   "depth": "common"
+  },
+  {
+   "name": "pdflush",
+   "aliases": [
+    "page dirty flush"
+   ],
+   "sub_kind": "historical writeback",
+   "depth": "common"
+  },
+  {
+   "name": "bdflush",
+   "aliases": [
+    "buffer dirty flush"
+   ],
+   "sub_kind": "historical writeback",
+   "depth": "mid"
+  },
+  {
+   "name": "kupdated",
+   "aliases": [
+    "kupdate",
+    "update daemon"
+   ],
+   "sub_kind": "historical writeback",
+   "depth": "mid"
+  },
+  {
+   "name": "bdi-default",
+   "aliases": [
+    "bdi default",
+    "bdi flusher"
+   ],
+   "sub_kind": "historical writeback",
+   "depth": "deep"
+  }
+ ]
+}

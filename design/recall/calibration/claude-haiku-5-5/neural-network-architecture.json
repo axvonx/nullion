@@ -3,7 +3,7 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a neural network architecture",
  "probe_size": 61,
- "head_how": "32 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "29 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "Perceptron",
   "Multilayer perceptron",
@@ -21,9 +21,6 @@
   "Transformer",
   "BERT",
   "Vision Transformer",
-  "Performer",
-  "Mamba",
-  "Hyena",
   "GCN",
   "GAT",
   "Autoencoder",
@@ -39,10 +36,9 @@
   "Self-organizing map"
  ],
  "head_missing": [
-  "Performer",
   "Sparse autoencoder"
  ],
- "share": 0.938,
+ "share": 0.966,
  "all_share": 0.918,
  "probe": [
   {

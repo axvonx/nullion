@@ -1,34 +1,197 @@
 # Head-recall calibration: claude-sonnet-5-5
 
-30 approved categories. Bar (p25) 75%, median 81%. Each row: head recall, then the well-known probe answers the approved bank lacks.
+193 approved categories. Bar (p25) 80%, median 88%. Each row: head recall, then the well-known probe answers the approved bank lacks.
 
-- **win32-api-function** 50% of 8: WriteProcessMemory, KeBugCheckEx, closesocket, send
-- **historical-cipher** 65% of 40: Homophonic substitution cipher, Copiale cipher, Double transposition cipher, Checkerboard cipher, Red cipher machine, Enigma Abwehr, Enigma Commercial, ECM Mark I, Sturgeon, Enigma I, Fish cipher, Siemens T52, SIGSALY, Alexander Hagelin B-21
-- **software-metric** 67% of 27: abstractness, statement coverage, MC/DC, function coverage, latency, error rate, requests per second, burndown, burnup chart
-- **cryptographic-attack** 67% of 36: Banburismus, hill climbing cryptanalysis, second-preimage attack, herding attack, baby-step giant-step, Fermat's factorization attack, ROBOT attack, Raccoon attack, triple handshake attack, TIME attack, Dragonblood, Plundervolt
-- **testing-technique** 68% of 37: Function coverage, Loop coverage, Edge coverage, Failure mode and effects analysis, Alpha testing, Benchmarking, Bug bash, Dogfooding, Static testing, Static code analysis, Code review, Mocking
-- **design-principle** 74% of 42: Composition over inheritance, Unix philosophy, Inversion of control, Hyrum's law, Rule of least surprise, Secure by design, Principle of least authority, Linus's law, Zawinski's law, Wirth's law, Little's law
+- **storage-engine** 33% of 9: Gemini, Bigtable tablet server, BadgerDB value log, DuckDB, MMAPv1, Lucene
+- **game-ai-technique** 33% of 51: breadth-first search, depth-first search, pushdown automaton, expert system, fuzzy logic, Bayesian network, hidden Markov model, Markov decision process, POMDP, wander behaviour, neural network, genetic algorithm, AlphaZero, deep reinforcement learning, temporal difference learning, policy gradient, actor-critic, inverse reinforcement learning, MuZero, trust region policy optimization, AlphaStar league training, genetic programming, supervised learning, particle filter, Kalman filter, cover system, procedural content generation, wave function collapse, Perlin noise, cellular automata generation, L-system, dialogue trees, OpenAI Gym, OpenAI Five
+- **assistive-technology** 50% of 8: Grid 3, Eye Tracking, LAMP Words for Life, Tobii Communicator
+- **hispanic-latino-computing-pioneer** 50% of 8: Cecilia Aragon, Federico Mena Quintero, Juan Linietsky, Fernando Pérez
+- **image-filter** 53% of 53: Savitzky-Golay filter, 2xSaI, Eagle, Hermite, Hann window, Super resolution, Seam carving, Blue noise dithering, Interleaved gradient noise, Black hat transform, Watershed, Grayscale, Otsu's method, Reinhard tone mapping, Gray world, CIELAB transform, YCbCr transform, Richardson-Lucy, Kalman filter, Wavelet denoising, Despeckle, Low-pass filter, Chromatic aberration, Cartoon, CRT scanlines
+- **serialization-format** 53% of 47: JSON5, HJSON, HOCON, JSONC, HDF5, NetCDF, CER, Simple Binary Encoding, HTML, XHTML, SOAP, JSON-RPC, Atom, RSS, KML, GPX, Microdata, EDI, EDIFACT, HL7, FIX, MQTT
+- **software-failure** 55% of 20: Knight Capital, Hawaii false missile alert, Post Office Horizon scandal, Healthcare.gov launch failure, 2010 Flash Crash, Northeast blackout of 2003, Robodebt, Soviet nuclear false alarm incident, Debian OpenSSL weak key bug
+- **static-analysis-tool** 56% of 9: pycodestyle, Snyk Code, SPARK, Dafny
+- **woman-in-computing** 59% of 22: Betty Holberton, Dorothy Vaughan, Klára Dán von Neumann, Mary Kenneth Keller, Lisa Su, Limor Fried, Katie Bouman, Joanna Rutkowska, Regina Barzilay
+- **win32-api-function** 62% of 8: WriteProcessMemory, KeBugCheckEx, closesocket
+- **bootloader** 64% of 11: Smart Boot Manager, shim, winresume.exe, Little Kernel
+- **keyboard-layout** 64% of 11: Brazilian ABNT2, QZERTY, Sebeolsik 390, Sebeolsik Final
+- **web-attack** 64% of 36: Code injection, Universal XSS, Cookie poisoning, Cursorjacking, Drive-by download, Homograph attack, Malvertising, XML bomb, Null byte injection, POODLE, SSL stripping, Padding oracle attack, Sweet32
+- **top-level-domain** 67% of 12: .ninja, .mov, .horse, .pizza
+- **parser-generator** 67% of 9: Mouse, Pegged, SPARK
+- **x86-cpu-feature-flag** 68% of 31: avx512_bf16, avx_vnni, sse4a, fma4, gfni, sha512, hypervisor, monitor, pcid, cx16
+- **software-metric** 68% of 22: statement coverage, MC/DC, function coverage, error rate, requests per second, burndown, burnup chart
+- **spreadsheet-function** 69% of 13: MMULT, UNICODE, XOR, ERF
+- **distributed-hash-table** 69% of 13: Vivaldi-coordinate overlays, ScyllaDB, OpenStack Swift ring, Distributed sloppy hash table
+- **windows-version** 70% of 63: Windows 98 Second Edition, Windows for Workgroups 3.11, Windows/386, Windows/286, Windows 3.2, Windows for Workgroups 3.1, Windows RT, Windows Server 2003 R2, Windows NT Server, Windows Storage Server, Windows IoT, Pocket PC, Windows CE .NET, Windows 10 IoT Core, Windows Embedded Industry, Windows Embedded Compact 2013, Windows Phone, Memphis, Vienna
+- **profiler** 70% of 10: function_graph tracer, dotMemory, dotTrace
+- **stream-cipher** 70% of 10: GEA-1, GEA-2, DECT Standard Cipher
+- **testing-technique** 71% of 34: Function coverage, Loop coverage, Edge coverage, Alpha testing, Benchmarking, Bug bash, Dogfooding, Static testing, Static code analysis, Code review
+- **design-principle** 71% of 38: Composition over inheritance, Unix philosophy, Inversion of control, Hyrum's law, Rule of least surprise, Secure by design, Principle of least authority, Linus's law, Zawinski's law, Wirth's law, Little's law
+- **cryptographic-attack** 72% of 32: Banburismus, hill climbing cryptanalysis, second-preimage attack, baby-step giant-step, Fermat's factorization attack, ROBOT attack, triple handshake attack, Dragonblood, Plundervolt
+- **collision-detection-algorithm** 73% of 11: R-tree, PQP, Continuous collision detection
+- **floating-point-format** 73% of 15: IEEE 754, minifloat, FP8, Java BigDecimal
+- **simd-extension** 74% of 19: FMA3, FMA4, iWMMXt, MIPS-3D, HiFi
 - **linux-sysctl-key** 75% of 4: kernel.ctrl-alt-del
-- **fft-algorithm** 75% of 8: Schönhage-Strassen, Sparse FFT
-- **aapi-computing-pioneer** 75% of 40: Hock Tan, Dado Banatao, Sehat Sutardja, Weili Dai, Eric Yuan, Neal Mohan, Charles Wang, Min Kao, Kanwal Rekhi, Gururaj Deshpande
-- **consensus-protocol** 76% of 25: Atlas, Tempo, GHOST, Snow White, Lachesis, SPECTRE
-- **ci-service** 76% of 17: Hercules CI, Integrity, Screwdriver, Evergreen
-- **logging-library** 77% of 13: Reload4j, signale, CocoaLumberjack
-- **fuzzer** 77% of 13: Ijon, Moonshine, Echidna
-- **instruction-set-architecture** 78% of 50: Intel i960, LC-3, 65816, 8085, RCA 1802, TMS9900, PDP-10, CDC 6600, Burroughs B5000, Cray-1, TMS320C54x
-- **cache-replacement-policy** 80% of 10: Aging, LIFO
-- **display-technology** 81% of 32: Mini-LED, Super AMOLED, LED-backlit LCD, Vector display, Numitron, Nipkow disk
-- **microprocessor** 82% of 38: Ricoh 2A03, iAPX 432, Sandy Bridge, Cortex-A72, Bulldozer, Golden Cove, Firestorm
-- **domain-specific-language** 83% of 66: TeX, Typst, Textile, BBCode, Gradle, m4, Nickel, BNF, Cg, Glade XML, Vimscript
-- **video-game-console-1990s** 85% of 33: TurboExpress, Tiger R-Zone, Commodore CDTV, Capcom CPS Changer, Commodore 64 Games System
-- **shading-technique** 86% of 28: Smooth shading, Percentage-closer soft shadows, Bidirectional path tracing, Horizon-based ambient occlusion
+- **fft-algorithm** 75% of 8: Schönhage-Strassen, Nonuniform FFT
+- **string-matching-algorithm** 75% of 8: Smith algorithm, Simon's algorithm
+- **linux-device-node** 75% of 8: /dev/network_throughput, /dev/network_latency
+- **post-quantum-signature-scheme** 75% of 8: PRISM, Limbo
+- **riscv-extension** 75% of 8: I, J
+- **template-engine** 75% of 8: Emblem.js, Stencil
+- **code-formatter** 75% of 4: jq
+- **timekeeping-bug** 75% of 8: Year 2010 problem, Unix billennium
+- **home-computer-1980s** 75% of 61: Apple IIc, Atari 130XE, Exidy Sorcerer, Texas Instruments TI-99/4, Amstrad PCW, NEC PC-9801, FM Towns, Amiga 2000, Atari Mega ST, Acorn Archimedes A3000, Amstrad PC1512, IBM PC, TRS-80 Model 100, Apple Lisa, Compaq Portable
+- **historical-cipher** 76% of 34: Homophonic substitution cipher, Copiale cipher, Double transposition cipher, Enigma Abwehr, Enigma Commercial, ECM Mark I, Enigma I, SIGSALY
+- **computing-benchmark** 76% of 17: MemTest86+, Blender Benchmark, ImageNet Large Scale Visual Recognition Challenge, ARC-AGI
+- **instruction-set-architecture** 77% of 48: Intel i960, LC-3, 65816, 8085, RCA 1802, TMS9900, PDP-10, CDC 6600, Burroughs B5000, Cray-1, TMS320C54x
+- **cryptographic-hardness-assumption** 78% of 9: Square roots modulo a composite, Knapsack problem
+- **architectural-pattern** 79% of 28: Two-tier architecture, Enterprise service bus, Data lakehouse, Communicating sequential processes, Primary-replica, MapReduce
+- **intel-microarchitecture** 79% of 24: i486, P54C, Meteor Lake, Skylake-X, Lunar Lake
+- **gpu-microarchitecture** 79% of 34: GeForce 256, Graphics Synthesizer, Reality Coprocessor, Cell Broadband Engine, RDNA 3.5, GCN 5, GCN 3
+- **unix-command** 80% of 54: free, gunzip, bunzip2, wget, traceroute, scp, nslookup, sudo, visudo, lsblk, mkswap
+- **fuzzer** 80% of 5: CATS
+- **non-cryptographic-hash-function** 80% of 15: Internet checksum, CRC-24, CRC-32K
+- **javascript-engine** 80% of 10: Mocha, Linear A
+- **web-browser** 80% of 55: Spyglass Mosaic, Phoenix, Emacs/W3, Lynx for DOS, Mobile Safari, Firefox for Android, Vanadium, Opera GX, Konqueror Embedded, Gosub, Mosaic for X
+- **3d-model-file-format** 80% of 20: BREP, Parasolid, XSI, GR2
+- **pseudorandom-number-generator** 80% of 10: Multiplicative congruential generator, RC4
+- **compiler** 81% of 26: g++, DMD, Poly/ML, ClojureScript, Pascal-P
+- **linux-network-interface-type** 81% of 21: bluetooth, ipsec, pppoe, hdlc
+- **removable-storage** 81% of 37: DVD+R, BD-R, CD-ROM XA, DIVX disc, Quick Disk, Famicom Disk System disk, Nintendo 64DD disk
+- **apple-macintosh-model** 81% of 16: Power Macintosh 5200, Twentieth Anniversary Macintosh, MacBook Pro Retina
+- **microprocessor** 82% of 33: Ricoh 2A03, iAPX 432, Sandy Bridge, Bulldozer, Golden Cove, Firestorm
+- **emulator** 82% of 22: MAMEUI, DOSBox-X, Kronos, FreeDO
+- **supercomputer-pre-2000** 82% of 11: Cray-1S, IBM 7030 Stretch
+- **package-manager** 82% of 22: Quicklisp, OneGet, Npackd, AppGet
+- **aapi-computing-pioneer** 82% of 28: Hock Tan, Sehat Sutardja, Weili Dai, Eric Yuan, Neal Mohan
+- **chatbot** 82% of 34: Julia, My AI, Bard, YouChat, Sydney, Agentforce
+- **string-similarity-measure** 82% of 17: Block distance, TF-IDF cosine similarity, Trigram similarity
+- **file-sharing** 83% of 23: FlylinkDC++, Mainline DHT, FrostWire, Nicotine+
+- **combinatorial-optimization-heuristic** 83% of 12: random-restart hill climbing, quantum annealing
+- **join-algorithm** 83% of 6: Tetris
+- **dynamic-programming-problem** 83% of 24: Longest palindromic substring, Binomial coefficient, Shortest path in a DAG, Seam carving
+- **computer-port** 84% of 49: Component video, Winchester connector, 6.35 mm jack, TRRS, SFF-8482, 12VHPWR, Apple 30-pin dock connector, Surface Connect
+- **display-technology** 84% of 31: Mini-LED, Super AMOLED, LED-backlit LCD, Numitron, Nipkow disk
+- **domain-specific-language** 84% of 57: TeX, Typst, BBCode, Gradle, m4, BNF, Cg, Glade XML, Vimscript
+- **graph-algorithm** 85% of 26: Warshall's algorithm, Uniform-cost search, Kuhn's algorithm, Leiden algorithm
+- **computational-model** 85% of 33: branching program, artificial neural network, recurrent neural network, Fractran, mu-recursive functions
+- **game-engine** 85% of 46: Spring, Void Engine, OGRE, Disrupt Engine, Zero Engine, Z-machine, Kirikiri
+- **proof-system** 85% of 20: Paramodulation, Homotopy type theory, Idris
+- **exploit-mitigation** 86% of 14: Scudo, AppContainer
+- **numerical-root-finding-method** 86% of 14: Gauss–Newton method, Levenberg–Marquardt algorithm
+- **git-hosting-service** 86% of 14: GitGud, Stash
+- **penetration-testing-tool** 86% of 14: Netcat, searchsploit
+- **monitoring-system** 86% of 14: SolarWinds, Bluepill
+- **mobile-operating-system** 86% of 36: Garnet OS, Palm OS Cobalt, Windows RT, LiMo, Maemo Leste
+- **bug** 86% of 37: wild pointer, catastrophic cancellation, silent data corruption, phase-of-the-moon bug, thundering herd
+- **shading-technique** 87% of 23: Smooth shading, Bidirectional path tracing, Horizon-based ambient occlusion
+- **sorting-algorithm** 87% of 23: natural merge sort, postman sort, bozosort
+- **video-game-console-1990s** 88% of 32: TurboExpress, Tiger R-Zone, Commodore CDTV, Commodore 64 Games System
+- **documentation-generator** 88% of 8: Scalar
+- **logging-library** 88% of 8: Reload4j
+- **ci-service** 88% of 8: Integrity
 - **memory-consistency-model** 88% of 8: z/Architecture memory model
-- **code-smell** 90% of 19: Input Kludge, N+1 Query Problem
-- **exploit-mitigation** 90% of 19: Scudo, AppContainer
-- **terminal-emulator** 90% of 21: Termite, Cathode
-- **typeface** 91% of 46: Bahnschrift, Textura, Wingdings 2, Topaz
-- **column-encoding-scheme** 92% of 12: Huffman coding
-- **network-protocol** 92% of 66: MPTCP, WebSocket, RTSP, Token Ring, RIPng
-- **neural-network-architecture** 94% of 33: Bidirectional RNN, Jordan network
-- **cryptographic-hash-function** 96% of 28: SHA-512/224
-- **documentation-generator** 100% of 8: -
+- **typeface** 88% of 8: Wingdings 2
+- **code-smell** 88% of 8: Input Kludge
+- **cache-replacement-policy** 88% of 8: LIFO
+- **column-encoding-scheme** 88% of 8: Huffman coding
+- **texture-compression-format** 88% of 8: Morton order
+- **disassembler** 88% of 8: Mocha
+- **debugger** 88% of 8: Omniscient Debugger
+- **defunct-computer-company** 88% of 40: MIPS Computer Systems, Cray Computer Corporation, Diamond Multimedia, VideoLogic, Hitachi Global Storage Technologies
+- **block-cipher** 88% of 8: LED
+- **socket-address-family** 88% of 16: AF_MPLS, AF_IB
+- **approximate-nearest-neighbor-index** 88% of 8: GNAT
+- **procedural-noise-function** 88% of 8: 1/f noise
+- **css-framework** 88% of 8: Bamboo CSS
+- **static-site-generator** 88% of 8: Ikiwiki
+- **hardware-description-language** 88% of 8: Confluence
+- **cpu-socket** 88% of 8: Socket 615
+- **dependency-injection-framework** 88% of 8: NestJS
+- **bug-tracker** 88% of 8: ChiliProject
+- **mcmc-sampling-algorithm** 88% of 8: Blocked Gibbs sampling
+- **lgbtq-person-in-computing** 88% of 8: Zoe Quinn
+- **garbage-collection-algorithm** 88% of 8: tracing garbage collection
+- **programming-paradigm** 88% of 33: concurrent programming, parallel programming, Petri net, reflective programming
+- **unix-daemon** 89% of 36: routed, cronie, udisksd, mongod
+- **window-manager** 89% of 18: Beryl, Spectacle
+- **black-computing-pioneer** 89% of 9: Christine Darden
+- **scheduling-algorithm** 89% of 9: Bin packing scheduling
+- **error-code** 89% of 27: CRC-16-CCITT, CRC-12, CRC-32K
+- **dec-computer** 90% of 19: PDP-11/44, VAX-11/785
+- **instant-messenger** 90% of 39: Wickr, Zulip, Xfire, Jitsi
+- **social-network** 90% of 49: Google Buzz, Snapchat, SoundCloud, Photobucket, 500px
+- **tcp-congestion-control-algorithm** 90% of 10: Agile-SD
+- **linux-kernel-config-option** 91% of 32: TCP BBR, network namespaces, livepatch
+- **numerical-quadrature-rule** 91% of 11: Euler–Maclaurin formula
+- **version-control-system** 92% of 12: OpenCVS
+- **complexity-class** 92% of 12: NQP
+- **markup-language** 92% of 25: GPX, Javadoc
+- **data-structure** 92% of 64: circular linked list, perfect hash table, file allocation table, inverted page table, inode table
+- **network-protocol** 92% of 65: MPTCP, WebSocket, RTSP, Token Ring, RIPng
+- **clustering-algorithm** 92% of 13: possibilistic c-means
+- **memory-allocator** 92% of 13: PostgreSQL memory contexts
+- **parsing-algorithm** 93% of 14: predictive parsing
+- **media-player** 93% of 14: ffplay
+- **neural-network-architecture** 94% of 31: Bidirectional RNN, Jordan network
+- **arm-core** 94% of 33: Oryon, Blizzard
+- **python-stdlib-module** 94% of 17: encodings
+- **matrix-factorization** 94% of 18: QZ decomposition
+- **hypervisor** 94% of 18: KQEMU
+- **text-editor** 95% of 19: SOS
+- **filesystem** 95% of 19: initramfs
+- **image-file-format** 95% of 20: APNG
+- **cryptographic-hash-function** 95% of 21: SHA-512/224
+- **lossless-compression-algorithm** 96% of 26: CCITT Group 4
+- **ide** 96% of 28: Cursor
+- **database** 97% of 34: Visual FoxPro
+- **search-engine** 97% of 35: AOL Search
+- **software-license** 97% of 37: Commons Clause
+- **video-game-console** 98% of 61: Apple Bandai Pippin
+- **terminal-emulator** 100% of 15: -
+- **git-subcommand** 100% of 15: -
+- **consensus-protocol** 100% of 8: -
+- **turing-award-winner** 100% of 51: -
+- **dns-record-type** 100% of 30: -
+- **state-management-library** 100% of 8: -
+- **rust-crate** 100% of 8: -
+- **elf-section** 100% of 8: -
+- **ode-solver** 100% of 15: -
+- **it-outage** 100% of 6: -
+- **routing-protocol** 100% of 12: -
+- **cpu-side-channel-attack** 100% of 10: -
+- **elliptic-curve** 100% of 8: -
+- **ieee-802-standard** 100% of 32: -
+- **unix-shell** 100% of 13: -
+- **bluetooth-profile** 100% of 16: -
+- **computational-geometry-algorithm** 100% of 8: -
+- **refactoring** 100% of 3: -
+- **malware-family** 100% of 11: -
+- **build-tool** 100% of 17: -
+- **linux-capability** 100% of 7: -
+- **linux-perf-event** 100% of 2: -
+- **frontend-ui-library** 100% of 15: -
+- **linux-kernel-thread** 100% of 2: -
+- **gradient-based-optimizer** 100% of 9: -
+- **linux-system-call** 100% of 15: -
+- **linux-errno** 100% of 66: -
+- **http-status-code** 100% of 59: -
+- **acpi-table** 100% of 8: -
+- **time-series-database** 100% of 8: -
+- **systemd-directive** 100% of 4: -
+- **unix-signal** 100% of 30: -
+- **compiler-optimization** 100% of 8: -
+- **conflict-free-replicated-data-type** 100% of 1: -
+- **operating-system** 100% of 68: -
+- **kubernetes-resource-kind** 100% of 8: -
+- **linux-boot-parameter** 100% of 13: -
+- **physics-engine** 100% of 8: -
+- **quantum-algorithm** 100% of 8: -
+- **test-framework** 100% of 8: -
+- **web-server** 100% of 8: -
+- **concurrency-control-protocol** 100% of 8: -
+- **lock** 100% of 12: -
+- **linux-tracing-tool** 100% of 8: -
+- **orm** 100% of 8: -
+- **programming-language** 100% of 63: -
+- **multiplication-algorithm** 100% of 12: -
+- **stream-processing-system** 100% of 8: -

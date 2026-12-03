@@ -1,0 +1,618 @@
+{
+ "cid": "unix-signal",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Unix signal",
+ "probe_size": 61,
+ "head_how": "30 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "SIGINT",
+  "SIGTERM",
+  "SIGKILL",
+  "SIGQUIT",
+  "SIGSEGV",
+  "SIGILL",
+  "SIGFPE",
+  "SIGTRAP",
+  "SIGSYS",
+  "SIGABRT",
+  "SIGXCPU",
+  "SIGXFSZ",
+  "SIGALRM",
+  "SIGVTALRM",
+  "SIGPROF",
+  "SIGPIPE",
+  "SIGWINCH",
+  "SIGIO",
+  "SIGPOLL",
+  "SIGUSR1",
+  "SIGUSR2",
+  "SIGRTMIN",
+  "SIGRTMAX",
+  "SIGINFO",
+  "SIGPWR",
+  "SIGEMT",
+  "SIGSTKFLT",
+  "SIGLOST",
+  "SIGTHAW",
+  "SIGUNUSED"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.951,
+ "probe": [
+  {
+   "name": "SIGINT",
+   "aliases": [
+    "INT",
+    "interrupt",
+    "keyboard interrupt"
+   ],
+   "sub_kind": "Termination and interrupt",
+   "depth": "common"
+  },
+  {
+   "name": "SIGTERM",
+   "aliases": [
+    "TERM",
+    "terminate",
+    "termination signal"
+   ],
+   "sub_kind": "Termination and interrupt",
+   "depth": "common"
+  },
+  {
+   "name": "SIGKILL",
+   "aliases": [
+    "KILL",
+    "kill signal"
+   ],
+   "sub_kind": "Termination and interrupt",
+   "depth": "common"
+  },
+  {
+   "name": "SIGHUP",
+   "aliases": [
+    "HUP",
+    "hangup",
+    "hang up"
+   ],
+   "sub_kind": "Termination and interrupt",
+   "depth": "common"
+  },
+  {
+   "name": "SIGQUIT",
+   "aliases": [
+    "QUIT",
+    "quit signal"
+   ],
+   "sub_kind": "Termination and interrupt",
+   "depth": "common"
+  },
+  {
+   "name": "SIGSEGV",
+   "aliases": [
+    "SEGV",
+    "segmentation fault",
+    "segfault",
+    "segmentation violation"
+   ],
+   "sub_kind": "Faults and traps",
+   "depth": "common"
+  },
+  {
+   "name": "SIGBUS",
+   "aliases": [
+    "BUS",
+    "bus error"
+   ],
+   "sub_kind": "Faults and traps",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGILL",
+   "aliases": [
+    "ILL",
+    "illegal instruction"
+   ],
+   "sub_kind": "Faults and traps",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGFPE",
+   "aliases": [
+    "FPE",
+    "floating point exception",
+    "arithmetic exception"
+   ],
+   "sub_kind": "Faults and traps",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGTRAP",
+   "aliases": [
+    "TRAP",
+    "trace trap",
+    "breakpoint trap"
+   ],
+   "sub_kind": "Faults and traps",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGSYS",
+   "aliases": [
+    "SYS",
+    "bad system call",
+    "bad argument to system call"
+   ],
+   "sub_kind": "Faults and traps",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGABRT",
+   "aliases": [
+    "ABRT",
+    "abort",
+    "SIGIOT",
+    "IOT"
+   ],
+   "sub_kind": "Abnormal exit",
+   "depth": "common"
+  },
+  {
+   "name": "SIGXCPU",
+   "aliases": [
+    "XCPU",
+    "CPU time limit exceeded"
+   ],
+   "sub_kind": "Abnormal exit",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGXFSZ",
+   "aliases": [
+    "XFSZ",
+    "file size limit exceeded"
+   ],
+   "sub_kind": "Abnormal exit",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGSTOP",
+   "aliases": [
+    "STOP",
+    "stop signal"
+   ],
+   "sub_kind": "Job control",
+   "depth": "common"
+  },
+  {
+   "name": "SIGCONT",
+   "aliases": [
+    "CONT",
+    "continue"
+   ],
+   "sub_kind": "Job control",
+   "depth": "common"
+  },
+  {
+   "name": "SIGTSTP",
+   "aliases": [
+    "TSTP",
+    "terminal stop",
+    "keyboard stop"
+   ],
+   "sub_kind": "Job control",
+   "depth": "common"
+  },
+  {
+   "name": "SIGTTIN",
+   "aliases": [
+    "TTIN",
+    "background read from tty"
+   ],
+   "sub_kind": "Job control",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGTTOU",
+   "aliases": [
+    "TTOU",
+    "background write to tty"
+   ],
+   "sub_kind": "Job control",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGALRM",
+   "aliases": [
+    "ALRM",
+    "alarm",
+    "alarm clock"
+   ],
+   "sub_kind": "Timers and profiling",
+   "depth": "common"
+  },
+  {
+   "name": "SIGVTALRM",
+   "aliases": [
+    "VTALRM",
+    "virtual alarm clock",
+    "virtual timer"
+   ],
+   "sub_kind": "Timers and profiling",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGPROF",
+   "aliases": [
+    "PROF",
+    "profiling timer",
+    "profiling alarm"
+   ],
+   "sub_kind": "Timers and profiling",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGPIPE",
+   "aliases": [
+    "PIPE",
+    "broken pipe"
+   ],
+   "sub_kind": "Child, pipe and I/O notices",
+   "depth": "common"
+  },
+  {
+   "name": "SIGCHLD",
+   "aliases": [
+    "CHLD",
+    "child",
+    "SIGCLD",
+    "CLD",
+    "child terminated"
+   ],
+   "sub_kind": "Child, pipe and I/O notices",
+   "depth": "common"
+  },
+  {
+   "name": "SIGWINCH",
+   "aliases": [
+    "WINCH",
+    "window change",
+    "window resize",
+    "terminal resize"
+   ],
+   "sub_kind": "Child, pipe and I/O notices",
+   "depth": "common"
+  },
+  {
+   "name": "SIGIO",
+   "aliases": [
+    "asynchronous I/O",
+    "async io"
+   ],
+   "sub_kind": "Child, pipe and I/O notices",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGURG",
+   "aliases": [
+    "URG",
+    "urgent condition",
+    "urgent socket data"
+   ],
+   "sub_kind": "Child, pipe and I/O notices",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGPOLL",
+   "aliases": [
+    "POLL",
+    "pollable event"
+   ],
+   "sub_kind": "Child, pipe and I/O notices",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGUSR1",
+   "aliases": [
+    "USR1",
+    "user signal 1",
+    "user defined signal 1"
+   ],
+   "sub_kind": "User-defined",
+   "depth": "common"
+  },
+  {
+   "name": "SIGUSR2",
+   "aliases": [
+    "USR2",
+    "user signal 2",
+    "user defined signal 2"
+   ],
+   "sub_kind": "User-defined",
+   "depth": "common"
+  },
+  {
+   "name": "SIGRTMIN",
+   "aliases": [
+    "RTMIN",
+    "real-time minimum",
+    "first real-time signal"
+   ],
+   "sub_kind": "Real-time range",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGRTMAX",
+   "aliases": [
+    "RTMAX",
+    "real-time maximum",
+    "last real-time signal"
+   ],
+   "sub_kind": "Real-time range",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGINFO",
+   "aliases": [
+    "INFO",
+    "information request",
+    "status request"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGPWR",
+   "aliases": [
+    "PWR",
+    "power failure"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGEMT",
+   "aliases": [
+    "EMT",
+    "emulator trap"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGSTKFLT",
+   "aliases": [
+    "STKFLT",
+    "stack fault"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "mid"
+  },
+  {
+   "name": "SIGLOST",
+   "aliases": [
+    "LOST",
+    "resource lost"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGLWP",
+   "aliases": [
+    "LWP",
+    "lwp signal"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGWAITING",
+   "aliases": [
+    "WAITING",
+    "all lwps blocked"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGCANCEL",
+   "aliases": [
+    "CANCEL",
+    "thread cancellation signal"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGTHR",
+   "aliases": [
+    "THR",
+    "thread library signal"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGFREEZE",
+   "aliases": [
+    "FREEZE",
+    "checkpoint freeze"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGTHAW",
+   "aliases": [
+    "THAW",
+    "checkpoint thaw"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGXRES",
+   "aliases": [
+    "XRES",
+    "resource control exceeded"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGJVM1",
+   "aliases": [
+    "JVM1",
+    "Java virtual machine 1"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGJVM2",
+   "aliases": [
+    "JVM2",
+    "Java virtual machine 2"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGDANGER",
+   "aliases": [
+    "DANGER",
+    "system crash imminent"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGMIGRATE",
+   "aliases": [
+    "MIGRATE",
+    "migrate process"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGGRANT",
+   "aliases": [
+    "GRANT",
+    "HFT monitor mode granted"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGRETRACT",
+   "aliases": [
+    "RETRACT",
+    "HFT monitor mode retracted"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGSOUND",
+   "aliases": [
+    "SOUND",
+    "HFT sound control complete"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGSAK",
+   "aliases": [
+    "SAK",
+    "secure attention key"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGMSG",
+   "aliases": [
+    "MSG",
+    "HFT input data pending"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGPRE",
+   "aliases": [
+    "PRE",
+    "programming exception"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGVIRT",
+   "aliases": [
+    "VIRT",
+    "AIX virtual time alarm"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGCPUFAIL",
+   "aliases": [
+    "CPUFAIL",
+    "processor failure predicted"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGKAP",
+   "aliases": [
+    "KAP",
+    "keep alive poll"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGLIBRT",
+   "aliases": [
+    "LIBRT",
+    "librt internal signal"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGCKPT",
+   "aliases": [
+    "CKPT",
+    "checkpoint signal"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGCKPTEXIT",
+   "aliases": [
+    "CKPTEXIT",
+    "checkpoint and exit"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  },
+  {
+   "name": "SIGUNUSED",
+   "aliases": [
+    "UNUSED",
+    "unused signal"
+   ],
+   "sub_kind": "Historical and platform-specific",
+   "depth": "deep"
+  }
+ ]
+}

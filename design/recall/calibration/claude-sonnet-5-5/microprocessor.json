@@ -3,7 +3,7 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a microprocessor",
  "probe_size": 72,
- "head_how": "38 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "33 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "6502",
   "Z80",
@@ -27,33 +27,27 @@
   "Itanium",
   "PowerPC 601",
   "Clipper",
-  "Zen",
   "Skylake",
-  "Cortex-A53",
   "Haswell",
   "Sandy Bridge",
-  "Cortex-A72",
   "Bulldozer",
   "Golden Cove",
   "Firestorm",
   "Rocket",
   "Xtensa",
-  "Ibex",
   "Transputer",
   "i860",
-  "Elbrus",
   "i960"
  ],
  "head_missing": [
   "Ricoh 2A03",
   "iAPX 432",
   "Sandy Bridge",
-  "Cortex-A72",
   "Bulldozer",
   "Golden Cove",
   "Firestorm"
  ],
- "share": 0.816,
+ "share": 0.818,
  "all_share": 0.792,
  "probe": [
   {

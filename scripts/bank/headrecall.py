@@ -27,7 +27,8 @@ HEAD_VIEWS = 1000       # monthly article views that make a probe answer part of
 MIN_HEAD = 8            # a head smaller than this is filled with the next most-viewed answers that have an article
 HEAD_PERCENTILE = 25    # the bar: a new draft must reach the head recall of the weaker quarter of approved banks
 MIN_CALIBRATION = 10    # approved categories a writer's bar needs before the gate trusts it
-SUFFIXES = ("", " (software)", " (company)", " (programming language)", " (computing)")
+SUFFIXES = (" (software)", " (computing)", " (programming language)", " (protocol)", " (algorithm)", " (company)", "")
+COMPUTING_DEPTH = 3     # an article counts only when one of its categories reaches a computing root within this many hops
 
 _lock = threading.Lock()
 _clicks: dict[str, int] | None = None
@@ -48,21 +49,44 @@ def clicks() -> dict[str, int]:
         return _clicks
 
 
-def views(entry: dict) -> int | None:
-    """Monthly views of the entry's Wikipedia article (its name or an alias, a few disambiguating suffixes tried);
-    None when no article is found."""
+_computing: dict[str, bool] = {}
+
+
+def computing(title: str) -> bool:
+    """Whether a Wikipedia article is about computing: one of its categories reaches discover.py's computing roots.
+    Why (2026-12-02): "Tiger" resolved to the animal (114k views) and "Mamba" to the snake, so ambiguous answer names
+    counted as famous and entered the head."""
+    if title not in _computing:
+        import discover  # noqa: E402  # pyright: ignore[reportMissingImports]
+        _computing[title] = any(discover.under_computing(c, COMPUTING_DEPTH) for c in wikilocal.page_categories(title))
+    return _computing[title]
+
+
+def qualifiers(subject: str) -> list[str]:
+    """Disambiguators to try first, from the prompt's subject: "cryptographic hash function" -> " (cryptographic hash
+    function)", " (hash function)"; then the generic ones."""
+    words = subject.split()
+    own = [" (" + " ".join(words[i:]) + ")" for i in range(max(0, len(words) - 2), len(words) - 1)] if len(words) > 1 else []
+    own = ([" (" + subject + ")"] if subject else []) + own
+    return list(dict.fromkeys(own + list(SUFFIXES)))
+
+
+def views(entry: dict, subject: str = "") -> int | None:
+    """Monthly views of the entry's Wikipedia article about computing (its name or an alias, the prompt's subject and
+    a few disambiguators tried first, the bare title last); None when no computing article is found."""
     clk = clicks()
     for n in [entry["name"], *entry.get("aliases", [])]:
-        for suf in SUFFIXES:
+        for suf in qualifiers(subject):
             t = wikilocal.resolve(n + suf)
-            if t and not wikilocal.is_disambiguation(t):
+            if t and not wikilocal.is_disambiguation(t) and computing(t):
                 return clk.get(t, 0)
     return None
 
 
-def evidence_head(probe: list[dict]) -> tuple[list[dict], str]:
-    """The probe answers that are head by evidence, and how the head was formed (for the report)."""
-    scored = [(views(x), x) for x in probe]
+def evidence_head(probe: list[dict], subject: str = "") -> tuple[list[dict], str]:
+    """The probe answers that are head by evidence, and how the head was formed (for the report). `subject`: the
+    prompt's subject (pipeline.prompt_subject), used to disambiguate article titles."""
+    scored = [(views(x, subject), x) for x in probe]
     head = [x for v, x in scored if v is not None and v >= HEAD_VIEWS]
     how = f"{len(head)} probe answers with >= {HEAD_VIEWS} monthly Wikipedia views"
     if len(head) < MIN_HEAD:

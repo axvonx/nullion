@@ -1,0 +1,189 @@
+{
+ "cid": "lgbtq-person-in-computing",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an LGBTQ+ person in computing",
+ "probe_size": 19,
+ "head_how": "8 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Alan Turing",
+  "Lynn Conway",
+  "Audrey Tang",
+  "Sophie Wilson",
+  "Danielle Bunten Berry",
+  "Rebecca Heineman",
+  "Zoe Quinn",
+  "Peter Thiel"
+ ],
+ "head_missing": [
+  "Zoe Quinn"
+ ],
+ "share": 0.875,
+ "all_share": 0.579,
+ "probe": [
+  {
+   "name": "Alan Turing",
+   "aliases": [
+    "Turing",
+    "Alan Mathison Turing"
+   ],
+   "sub_kind": "computer scientists and mathematicians",
+   "depth": "common"
+  },
+  {
+   "name": "Lynn Conway",
+   "aliases": [
+    "Lynn Ann Conway",
+    "Conway"
+   ],
+   "sub_kind": "computer scientists and mathematicians",
+   "depth": "common"
+  },
+  {
+   "name": "Audrey Tang",
+   "aliases": [
+    "Tang Feng",
+    "唐鳳"
+   ],
+   "sub_kind": "computer scientists and mathematicians",
+   "depth": "common"
+  },
+  {
+   "name": "Mary Ann Horton",
+   "aliases": [
+    "Mark Horton",
+    "Horton"
+   ],
+   "sub_kind": "computer scientists and mathematicians",
+   "depth": "mid"
+  },
+  {
+   "name": "Coraline Ada Ehmke",
+   "aliases": [
+    "Coraline Ehmke",
+    "Ehmke"
+   ],
+   "sub_kind": "computer scientists and mathematicians",
+   "depth": "mid"
+  },
+  {
+   "name": "Sage Sharp",
+   "aliases": [
+    "Sarah Sharp"
+   ],
+   "sub_kind": "computer scientists and mathematicians",
+   "depth": "mid"
+  },
+  {
+   "name": "Naomi Ceder",
+   "aliases": [
+    "Ceder"
+   ],
+   "sub_kind": "computer scientists and mathematicians",
+   "depth": "deep"
+  },
+  {
+   "name": "Sophie Wilson",
+   "aliases": [
+    "Roger Wilson",
+    "Wilson"
+   ],
+   "sub_kind": "hardware and chip engineers",
+   "depth": "common"
+  },
+  {
+   "name": "Danielle Bunten Berry",
+   "aliases": [
+    "Dan Bunten",
+    "Dani Bunten Berry",
+    "Bunten"
+   ],
+   "sub_kind": "software developers and engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Rebecca Heineman",
+   "aliases": [
+    "Bill Heineman",
+    "Heineman"
+   ],
+   "sub_kind": "software developers and engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Zoe Quinn",
+   "aliases": [
+    "Zoë Quinn",
+    "Quinn"
+   ],
+   "sub_kind": "software developers and engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Anna Anthropy",
+   "aliases": [
+    "Auntie Pixelante",
+    "Anthropy"
+   ],
+   "sub_kind": "software developers and engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Tim Cook",
+   "aliases": [
+    "Timothy Cook",
+    "Timothy Donald Cook"
+   ],
+   "sub_kind": "technology executives and founders",
+   "depth": "common"
+  },
+  {
+   "name": "Peter Thiel",
+   "aliases": [
+    "Thiel",
+    "Peter Andreas Thiel"
+   ],
+   "sub_kind": "technology executives and founders",
+   "depth": "common"
+  },
+  {
+   "name": "Megan Smith",
+   "aliases": [
+    "Megan J. Smith"
+   ],
+   "sub_kind": "technology executives and founders",
+   "depth": "mid"
+  },
+  {
+   "name": "Chris Hughes",
+   "aliases": [
+    "Christopher Hughes"
+   ],
+   "sub_kind": "technology executives and founders",
+   "depth": "mid"
+  },
+  {
+   "name": "Martine Rothblatt",
+   "aliases": [
+    "Rothblatt"
+   ],
+   "sub_kind": "technology executives and founders",
+   "depth": "mid"
+  },
+  {
+   "name": "David Bohnett",
+   "aliases": [
+    "Bohnett"
+   ],
+   "sub_kind": "technology executives and founders",
+   "depth": "deep"
+  },
+  {
+   "name": "Tim Gill",
+   "aliases": [
+    "Timothy Gill"
+   ],
+   "sub_kind": "technology executives and founders",
+   "depth": "deep"
+  }
+ ]
+}

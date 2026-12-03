@@ -1,0 +1,899 @@
+{
+ "cid": "linux-perf-event",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Linux perf event",
+ "probe_size": 109,
+ "head_how": "1 probe answers with >= 1000 monthly Wikipedia views, topped up to 2 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "cache-misses",
+  "IPC"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.56,
+ "probe": [
+  {
+   "name": "cycles",
+   "aliases": [
+    "cpu-cycles",
+    "cpu cycles"
+   ],
+   "sub_kind": "hardware events",
+   "depth": "common"
+  },
+  {
+   "name": "instructions",
+   "aliases": [
+    "instrs",
+    "retired instructions"
+   ],
+   "sub_kind": "hardware events",
+   "depth": "common"
+  },
+  {
+   "name": "cache-misses",
+   "aliases": [
+    "cache misses"
+   ],
+   "sub_kind": "hardware events",
+   "depth": "common"
+  },
+  {
+   "name": "cache-references",
+   "aliases": [
+    "cache references"
+   ],
+   "sub_kind": "hardware events",
+   "depth": "common"
+  },
+  {
+   "name": "branches",
+   "aliases": [
+    "branch-instructions",
+    "branch instructions"
+   ],
+   "sub_kind": "hardware events",
+   "depth": "common"
+  },
+  {
+   "name": "branch-misses",
+   "aliases": [
+    "branch misses",
+    "branch mispredicts"
+   ],
+   "sub_kind": "hardware events",
+   "depth": "common"
+  },
+  {
+   "name": "ref-cycles",
+   "aliases": [
+    "reference cycles"
+   ],
+   "sub_kind": "hardware events",
+   "depth": "common"
+  },
+  {
+   "name": "stalled-cycles-backend",
+   "aliases": [
+    "backend stalls",
+    "idle-cycles-backend"
+   ],
+   "sub_kind": "hardware events",
+   "depth": "common"
+  },
+  {
+   "name": "stalled-cycles-frontend",
+   "aliases": [
+    "frontend stalls",
+    "idle-cycles-frontend"
+   ],
+   "sub_kind": "hardware events",
+   "depth": "mid"
+  },
+  {
+   "name": "bus-cycles",
+   "aliases": [
+    "bus cycles"
+   ],
+   "sub_kind": "hardware events",
+   "depth": "mid"
+  },
+  {
+   "name": "cpu-cycles",
+   "aliases": [
+    "cpu cycles"
+   ],
+   "sub_kind": "hardware events",
+   "depth": "mid"
+  },
+  {
+   "name": "L1-dcache-loads",
+   "aliases": [
+    "L1 dcache loads"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "mid"
+  },
+  {
+   "name": "L1-dcache-load-misses",
+   "aliases": [
+    "L1 dcache load misses"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "mid"
+  },
+  {
+   "name": "LLC-loads",
+   "aliases": [
+    "LLC loads"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "mid"
+  },
+  {
+   "name": "LLC-load-misses",
+   "aliases": [
+    "LLC load misses"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "mid"
+  },
+  {
+   "name": "dTLB-load-misses",
+   "aliases": [
+    "dTLB load misses"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "mid"
+  },
+  {
+   "name": "iTLB-load-misses",
+   "aliases": [
+    "iTLB load misses"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "mid"
+  },
+  {
+   "name": "L1-icache-load-misses",
+   "aliases": [
+    "L1 icache load misses"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "mid"
+  },
+  {
+   "name": "LLC-store-misses",
+   "aliases": [
+    "LLC store misses"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "deep"
+  },
+  {
+   "name": "LLC-stores",
+   "aliases": [
+    "LLC stores"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "deep"
+  },
+  {
+   "name": "dTLB-loads",
+   "aliases": [
+    "dTLB loads"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "mid"
+  },
+  {
+   "name": "L1-dcache-stores",
+   "aliases": [
+    "L1 dcache stores"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "deep"
+  },
+  {
+   "name": "branch-loads",
+   "aliases": [
+    "branch loads"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "deep"
+  },
+  {
+   "name": "branch-load-misses",
+   "aliases": [
+    "branch load misses"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "deep"
+  },
+  {
+   "name": "node-loads",
+   "aliases": [
+    "node loads"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "deep"
+  },
+  {
+   "name": "node-load-misses",
+   "aliases": [
+    "node load misses"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "deep"
+  },
+  {
+   "name": "node-stores",
+   "aliases": [
+    "node stores"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "deep"
+  },
+  {
+   "name": "node-store-misses",
+   "aliases": [
+    "node store misses"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "deep"
+  },
+  {
+   "name": "dTLB-store-misses",
+   "aliases": [
+    "dTLB store misses"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "deep"
+  },
+  {
+   "name": "L1-dcache-prefetches",
+   "aliases": [
+    "L1 dcache prefetches"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "deep"
+  },
+  {
+   "name": "iTLB-loads",
+   "aliases": [
+    "iTLB loads"
+   ],
+   "sub_kind": "hardware cache events",
+   "depth": "deep"
+  },
+  {
+   "name": "page-faults",
+   "aliases": [
+    "page faults",
+    "faults"
+   ],
+   "sub_kind": "software events",
+   "depth": "common"
+  },
+  {
+   "name": "context-switches",
+   "aliases": [
+    "context switches",
+    "cs"
+   ],
+   "sub_kind": "software events",
+   "depth": "common"
+  },
+  {
+   "name": "task-clock",
+   "aliases": [
+    "task clock"
+   ],
+   "sub_kind": "software events",
+   "depth": "common"
+  },
+  {
+   "name": "cpu-clock",
+   "aliases": [
+    "cpu clock"
+   ],
+   "sub_kind": "software events",
+   "depth": "common"
+  },
+  {
+   "name": "cpu-migrations",
+   "aliases": [
+    "cpu migrations",
+    "migrations"
+   ],
+   "sub_kind": "software events",
+   "depth": "common"
+  },
+  {
+   "name": "minor-faults",
+   "aliases": [
+    "minor faults"
+   ],
+   "sub_kind": "software events",
+   "depth": "mid"
+  },
+  {
+   "name": "major-faults",
+   "aliases": [
+    "major faults"
+   ],
+   "sub_kind": "software events",
+   "depth": "mid"
+  },
+  {
+   "name": "alignment-faults",
+   "aliases": [
+    "alignment faults"
+   ],
+   "sub_kind": "software events",
+   "depth": "deep"
+  },
+  {
+   "name": "emulation-faults",
+   "aliases": [
+    "emulation faults"
+   ],
+   "sub_kind": "software events",
+   "depth": "deep"
+  },
+  {
+   "name": "bpf-output",
+   "aliases": [
+    "bpf output"
+   ],
+   "sub_kind": "software events",
+   "depth": "deep"
+  },
+  {
+   "name": "dummy",
+   "aliases": [
+    "dummy event"
+   ],
+   "sub_kind": "software events",
+   "depth": "deep"
+  },
+  {
+   "name": "cgroup-switches",
+   "aliases": [
+    "cgroup switches"
+   ],
+   "sub_kind": "software events",
+   "depth": "deep"
+  },
+  {
+   "name": "sched:sched_switch",
+   "aliases": [
+    "sched_switch"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "common"
+  },
+  {
+   "name": "sched:sched_migrate_task",
+   "aliases": [
+    "sched_migrate_task"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "mid"
+  },
+  {
+   "name": "sched:sched_wakeup",
+   "aliases": [
+    "sched_wakeup"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "mid"
+  },
+  {
+   "name": "block:block_rq_issue",
+   "aliases": [
+    "block_rq_issue"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "mid"
+  },
+  {
+   "name": "block:block_rq_complete",
+   "aliases": [
+    "block_rq_complete"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "mid"
+  },
+  {
+   "name": "irq:irq_handler_entry",
+   "aliases": [
+    "irq_handler_entry"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "mid"
+  },
+  {
+   "name": "irq:softirq_entry",
+   "aliases": [
+    "softirq_entry"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "deep"
+  },
+  {
+   "name": "syscalls:sys_enter_read",
+   "aliases": [
+    "sys_enter_read"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "mid"
+  },
+  {
+   "name": "syscalls:sys_enter_openat",
+   "aliases": [
+    "sys_enter_openat"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "mid"
+  },
+  {
+   "name": "raw_syscalls:sys_enter",
+   "aliases": [
+    "raw_syscalls sys_enter"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "deep"
+  },
+  {
+   "name": "kmem:kmalloc",
+   "aliases": [
+    "kmalloc tracepoint"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "mid"
+  },
+  {
+   "name": "kmem:kfree",
+   "aliases": [
+    "kfree tracepoint"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "deep"
+  },
+  {
+   "name": "kmem:mm_page_alloc",
+   "aliases": [
+    "mm_page_alloc"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "deep"
+  },
+  {
+   "name": "sched:sched_process_exec",
+   "aliases": [
+    "sched_process_exec"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "deep"
+  },
+  {
+   "name": "sched:sched_process_fork",
+   "aliases": [
+    "sched_process_fork"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "deep"
+  },
+  {
+   "name": "sched:sched_process_exit",
+   "aliases": [
+    "sched_process_exit"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "deep"
+  },
+  {
+   "name": "tcp:tcp_retransmit_skb",
+   "aliases": [
+    "tcp_retransmit_skb"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "deep"
+  },
+  {
+   "name": "net:netif_receive_skb",
+   "aliases": [
+    "netif_receive_skb"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "deep"
+  },
+  {
+   "name": "power:cpu_idle",
+   "aliases": [
+    "cpu_idle tracepoint"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "deep"
+  },
+  {
+   "name": "sock:inet_sock_set_state",
+   "aliases": [
+    "inet_sock_set_state"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "deep"
+  },
+  {
+   "name": "signal:signal_generate",
+   "aliases": [
+    "signal_generate"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "deep"
+  },
+  {
+   "name": "timer:timer_start",
+   "aliases": [
+    "timer_start"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "deep"
+  },
+  {
+   "name": "task:task_newtask",
+   "aliases": [
+    "task_newtask"
+   ],
+   "sub_kind": "tracepoints",
+   "depth": "deep"
+  },
+  {
+   "name": "MEM_LOAD_RETIRED.L3_MISS",
+   "aliases": [
+    "mem_load_retired.l3_miss"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "INST_RETIRED.ANY",
+   "aliases": [
+    "inst_retired.any"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "mid"
+  },
+  {
+   "name": "CPU_CLK_UNHALTED.THREAD",
+   "aliases": [
+    "cpu_clk_unhalted.thread"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "mid"
+  },
+  {
+   "name": "BR_INST_RETIRED.ALL_BRANCHES",
+   "aliases": [
+    "br_inst_retired.all_branches"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "BR_MISP_RETIRED.ALL_BRANCHES",
+   "aliases": [
+    "br_misp_retired.all_branches"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "L1D.REPLACEMENT",
+   "aliases": [
+    "l1d.replacement"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "LONGEST_LAT_CACHE.MISS",
+   "aliases": [
+    "longest_lat_cache.miss"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "UOPS_ISSUED.ANY",
+   "aliases": [
+    "uops_issued.any"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "UOPS_RETIRED.RETIRE_SLOTS",
+   "aliases": [
+    "uops_retired.retire_slots"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "CPU_CLK_UNHALTED.REF_TSC",
+   "aliases": [
+    "cpu_clk_unhalted.ref_tsc"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "MEM_INST_RETIRED.ALL_LOADS",
+   "aliases": [
+    "mem_inst_retired.all_loads"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "ex_ret_instr",
+   "aliases": [
+    "ex_ret_instr amd"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "ex_ret_brn_misp",
+   "aliases": [
+    "ex ret brn misp"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "ex_ret_brn",
+   "aliases": [
+    "ex ret brn"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "ex_ret_cops",
+   "aliases": [
+    "ex ret cops"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "CPU_CYCLES",
+   "aliases": [
+    "armv8 cpu_cycles"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "INST_RETIRED",
+   "aliases": [
+    "armv8 inst_retired"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "L1D_CACHE_REFILL",
+   "aliases": [
+    "l1d_cache_refill"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "BR_MIS_PRED",
+   "aliases": [
+    "br_mis_pred"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "L1I_CACHE_REFILL",
+   "aliases": [
+    "l1i_cache_refill"
+   ],
+   "sub_kind": "vendor PMU events",
+   "depth": "deep"
+  },
+  {
+   "name": "power/energy-pkg/",
+   "aliases": [
+    "energy-pkg",
+    "rapl package energy"
+   ],
+   "sub_kind": "uncore and RAPL energy events",
+   "depth": "mid"
+  },
+  {
+   "name": "power/energy-cores/",
+   "aliases": [
+    "energy-cores"
+   ],
+   "sub_kind": "uncore and RAPL energy events",
+   "depth": "mid"
+  },
+  {
+   "name": "power/energy-ram/",
+   "aliases": [
+    "energy-ram"
+   ],
+   "sub_kind": "uncore and RAPL energy events",
+   "depth": "mid"
+  },
+  {
+   "name": "power/energy-gpu/",
+   "aliases": [
+    "energy-gpu"
+   ],
+   "sub_kind": "uncore and RAPL energy events",
+   "depth": "deep"
+  },
+  {
+   "name": "power/energy-psys/",
+   "aliases": [
+    "energy-psys"
+   ],
+   "sub_kind": "uncore and RAPL energy events",
+   "depth": "deep"
+  },
+  {
+   "name": "uncore_imc/cas_count_read/",
+   "aliases": [
+    "cas_count_read"
+   ],
+   "sub_kind": "uncore and RAPL energy events",
+   "depth": "deep"
+  },
+  {
+   "name": "uncore_imc/cas_count_write/",
+   "aliases": [
+    "cas_count_write"
+   ],
+   "sub_kind": "uncore and RAPL energy events",
+   "depth": "deep"
+  },
+  {
+   "name": "msr/tsc/",
+   "aliases": [
+    "msr tsc"
+   ],
+   "sub_kind": "uncore and RAPL energy events",
+   "depth": "deep"
+  },
+  {
+   "name": "msr/aperf/",
+   "aliases": [
+    "msr aperf"
+   ],
+   "sub_kind": "uncore and RAPL energy events",
+   "depth": "deep"
+  },
+  {
+   "name": "msr/mperf/",
+   "aliases": [
+    "msr mperf"
+   ],
+   "sub_kind": "uncore and RAPL energy events",
+   "depth": "deep"
+  },
+  {
+   "name": "msr/smi/",
+   "aliases": [
+    "msr smi"
+   ],
+   "sub_kind": "uncore and RAPL energy events",
+   "depth": "deep"
+  },
+  {
+   "name": "cstate_core/c6-residency/",
+   "aliases": [
+    "c6-residency"
+   ],
+   "sub_kind": "uncore and RAPL energy events",
+   "depth": "deep"
+  },
+  {
+   "name": "cstate_pkg/c2-residency/",
+   "aliases": [
+    "c2-residency"
+   ],
+   "sub_kind": "uncore and RAPL energy events",
+   "depth": "deep"
+  },
+  {
+   "name": "topdown-retiring",
+   "aliases": [
+    "topdown retiring"
+   ],
+   "sub_kind": "derived metrics",
+   "depth": "mid"
+  },
+  {
+   "name": "topdown-fe-bound",
+   "aliases": [
+    "topdown frontend bound"
+   ],
+   "sub_kind": "derived metrics",
+   "depth": "mid"
+  },
+  {
+   "name": "topdown-be-bound",
+   "aliases": [
+    "topdown backend bound"
+   ],
+   "sub_kind": "derived metrics",
+   "depth": "mid"
+  },
+  {
+   "name": "topdown-bad-spec",
+   "aliases": [
+    "topdown bad speculation"
+   ],
+   "sub_kind": "derived metrics",
+   "depth": "mid"
+  },
+  {
+   "name": "slots",
+   "aliases": [
+    "topdown slots"
+   ],
+   "sub_kind": "derived metrics",
+   "depth": "deep"
+  },
+  {
+   "name": "IPC",
+   "aliases": [
+    "insn per cycle",
+    "instructions per cycle"
+   ],
+   "sub_kind": "derived metrics",
+   "depth": "mid"
+  },
+  {
+   "name": "topdown-fetch-lat",
+   "aliases": [
+    "topdown fetch latency"
+   ],
+   "sub_kind": "derived metrics",
+   "depth": "deep"
+  },
+  {
+   "name": "topdown-mem-bound",
+   "aliases": [
+    "topdown memory bound"
+   ],
+   "sub_kind": "derived metrics",
+   "depth": "deep"
+  },
+  {
+   "name": "topdown-heavy-ops",
+   "aliases": [
+    "topdown heavy operations"
+   ],
+   "sub_kind": "derived metrics",
+   "depth": "deep"
+  },
+  {
+   "name": "topdown-br-mispredict",
+   "aliases": [
+    "topdown branch mispredict"
+   ],
+   "sub_kind": "derived metrics",
+   "depth": "deep"
+  }
+ ]
+}

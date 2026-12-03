@@ -3,16 +3,16 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a documentation generator",
  "probe_size": 59,
- "head_how": "6 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head_how": "3 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "Doxygen",
   "Javadoc",
-  "Haddock",
-  "Sphinx",
-  "Widdershins",
-  "Slate",
   "Spectacle",
-  "Sandcastle Help File Builder"
+  "Sphinx",
+  "makeinfo",
+  "JSDoc",
+  "MkDocs",
+  "NDoc"
  ],
  "head_missing": [
   "Spectacle"

@@ -33,6 +33,7 @@ import llm  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline as P  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 OUT = P.REPO / "design" / "recall" / "calibration"
+RESCORE = False
 
 
 def sample(n: int) -> list[str]:
@@ -55,22 +56,25 @@ def safe(writer: str) -> str:
 
 def one(role: str, writer: str, cid: str) -> dict:
     path = OUT / safe(writer) / f"{cid}.json"
-    if path.exists():
+    if path.exists() and not RESCORE:
         return json.loads(path.read_text())
     run = P.Run(cid)
     b = P.parse_bank(run.bank)
-    n_answers = sum(len(v) for h, v in b["tiers"].items() if h != "Inbox")
-    log = OUT / safe(writer) / "logs" / f"{cid}.log"
-    log.parent.mkdir(parents=True, exist_ok=True)
-    memory = llm.call(role, P.memory_prompt(run, b, 15), lambda d: P.check_memory(d, n_answers, False), log=log)
-    probe = P.memory_probe(memory)
+    if path.exists():  # --rescore: the cached probe, measured again (the head rule or the bank changed)
+        probe = json.loads(path.read_text())["probe"]
+    else:
+        n_answers = sum(len(v) for h, v in b["tiers"].items() if h != "Inbox")
+        log = OUT / safe(writer) / "logs" / f"{cid}.log"
+        log.parent.mkdir(parents=True, exist_ok=True)
+        memory = llm.call(role, P.memory_prompt(run, b, 15), lambda d: P.check_memory(d, n_answers, False), log=log)
+        probe = P.memory_probe(memory)
     misses = P.load_module("misses", HERE / "misses.py")
     playable = misses.playable_keys(run.bank.read_text())
     subj = P.prompt_subject(b["prompt"])
 
     def ok(x: dict) -> bool:
         return bool(P.probe_keys(x["name"], x.get("aliases", []), subj, misses.norm) & playable)
-    head, how = HR.evidence_head(probe)
+    head, how = HR.evidence_head(probe, subj)
     res = {"cid": cid, "writer": writer, "prompt": b["prompt"], "probe_size": len(probe), "head_how": how,
            "head": [x["name"] for x in head], "head_missing": [x["name"] for x in head if not ok(x)],
            "share": round(HR.share(head, ok), 3), "all_share": round(sum(map(ok, probe)) / len(probe), 3),
@@ -117,7 +121,10 @@ def main() -> None:
     ap.add_argument("--model", required=True, help="the role: haiku, sonnet or opus")
     ap.add_argument("--sample", type=int, default=30)
     ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--rescore", action="store_true", help="measure the cached probes again (no model calls for them)")
     a = ap.parse_args()
+    global RESCORE
+    RESCORE = a.rescore
     writer = llm.model_id(a.model)
     ids = sample(a.sample)
     HR.clicks()  # load once, before the threads

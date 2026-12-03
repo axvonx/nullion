@@ -1,0 +1,599 @@
+{
+ "cid": "quantum-algorithm",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a quantum algorithm",
+ "probe_size": 61,
+ "head_how": "8 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Shor's algorithm",
+  "Grover's algorithm",
+  "Deutsch–Jozsa algorithm",
+  "Deutsch's algorithm",
+  "Simon's algorithm",
+  "Quantum Fourier transform",
+  "Quantum phase estimation",
+  "QAOA"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.689,
+ "probe": [
+  {
+   "name": "Shor's algorithm",
+   "aliases": [
+    "Shor",
+    "Shors algorithm",
+    "Shor algorithm",
+    "Shor's factoring algorithm"
+   ],
+   "sub_kind": "Factoring and period finding",
+   "depth": "common"
+  },
+  {
+   "name": "Shor's discrete logarithm algorithm",
+   "aliases": [
+    "quantum discrete logarithm",
+    "Shor discrete log",
+    "Shor's discrete logarithm variant"
+   ],
+   "sub_kind": "Factoring and period finding",
+   "depth": "mid"
+  },
+  {
+   "name": "Quantum period finding",
+   "aliases": [
+    "period finding algorithm",
+    "order finding"
+   ],
+   "sub_kind": "Factoring and period finding",
+   "depth": "mid"
+  },
+  {
+   "name": "Hidden subgroup algorithm",
+   "aliases": [
+    "hidden subgroup problem algorithm",
+    "abelian hidden subgroup algorithm",
+    "HSP algorithm"
+   ],
+   "sub_kind": "Factoring and period finding",
+   "depth": "mid"
+  },
+  {
+   "name": "Kuperberg's algorithm",
+   "aliases": [
+    "Kuperberg",
+    "Kuperberg sieve",
+    "dihedral hidden subgroup algorithm"
+   ],
+   "sub_kind": "Factoring and period finding",
+   "depth": "deep"
+  },
+  {
+   "name": "Regev's algorithm",
+   "aliases": [
+    "Regev factoring",
+    "Regev's factoring algorithm",
+    "Regev"
+   ],
+   "sub_kind": "Factoring and period finding",
+   "depth": "deep"
+  },
+  {
+   "name": "Ekerå–Håstad algorithm",
+   "aliases": [
+    "Ekera-Hastad",
+    "Ekerå-Håstad",
+    "Ekera Hastad algorithm"
+   ],
+   "sub_kind": "Factoring and period finding",
+   "depth": "deep"
+  },
+  {
+   "name": "Grover's algorithm",
+   "aliases": [
+    "Grover",
+    "Grovers algorithm",
+    "Grover search",
+    "Grover's search algorithm"
+   ],
+   "sub_kind": "Search and amplitude methods",
+   "depth": "common"
+  },
+  {
+   "name": "Amplitude estimation",
+   "aliases": [
+    "quantum amplitude estimation",
+    "QAE"
+   ],
+   "sub_kind": "Search and amplitude methods",
+   "depth": "common"
+  },
+  {
+   "name": "Amplitude amplification",
+   "aliases": [
+    "quantum amplitude amplification",
+    "Brassard amplitude amplification"
+   ],
+   "sub_kind": "Search and amplitude methods",
+   "depth": "mid"
+  },
+  {
+   "name": "Quantum counting",
+   "aliases": [
+    "Brassard–Høyer–Tapp counting",
+    "quantum counting algorithm"
+   ],
+   "sub_kind": "Search and amplitude methods",
+   "depth": "mid"
+  },
+  {
+   "name": "Quantum Monte Carlo integration",
+   "aliases": [
+    "quantum mean estimation",
+    "Montanaro quantum Monte Carlo"
+   ],
+   "sub_kind": "Search and amplitude methods",
+   "depth": "mid"
+  },
+  {
+   "name": "BHT algorithm",
+   "aliases": [
+    "Brassard–Høyer–Tapp algorithm",
+    "quantum collision finding",
+    "BHT collision algorithm"
+   ],
+   "sub_kind": "Search and amplitude methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Fixed-point amplitude amplification",
+   "aliases": [
+    "Yoder–Low–Chuang",
+    "fixed-point quantum search"
+   ],
+   "sub_kind": "Search and amplitude methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Oblivious amplitude amplification",
+   "aliases": [
+    "oblivious amplification"
+   ],
+   "sub_kind": "Search and amplitude methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Grover–Rudolph state preparation",
+   "aliases": [
+    "Grover-Rudolph",
+    "Grover Rudolph algorithm"
+   ],
+   "sub_kind": "Search and amplitude methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Deutsch–Jozsa algorithm",
+   "aliases": [
+    "Deutsch-Jozsa",
+    "Deutsch Jozsa",
+    "Deutsch–Jozsa",
+    "DJ algorithm"
+   ],
+   "sub_kind": "Oracle-query algorithms",
+   "depth": "common"
+  },
+  {
+   "name": "Deutsch's algorithm",
+   "aliases": [
+    "Deutsch algorithm",
+    "Deutsch"
+   ],
+   "sub_kind": "Oracle-query algorithms",
+   "depth": "common"
+  },
+  {
+   "name": "Bernstein–Vazirani algorithm",
+   "aliases": [
+    "Bernstein-Vazirani",
+    "Bernstein Vazirani",
+    "BV algorithm"
+   ],
+   "sub_kind": "Oracle-query algorithms",
+   "depth": "common"
+  },
+  {
+   "name": "Simon's algorithm",
+   "aliases": [
+    "Simon",
+    "Simon's problem algorithm",
+    "Simons algorithm"
+   ],
+   "sub_kind": "Oracle-query algorithms",
+   "depth": "common"
+  },
+  {
+   "name": "Recursive Fourier sampling",
+   "aliases": [
+    "Bernstein–Vazirani recursive Fourier sampling",
+    "RFS"
+   ],
+   "sub_kind": "Oracle-query algorithms",
+   "depth": "deep"
+  },
+  {
+   "name": "Quantum hidden shift algorithm",
+   "aliases": [
+    "hidden shift algorithm",
+    "van Dam–Hallgren–Ip hidden shift"
+   ],
+   "sub_kind": "Oracle-query algorithms",
+   "depth": "deep"
+  },
+  {
+   "name": "Forrelation algorithm",
+   "aliases": [
+    "Forrelation",
+    "Aaronson–Ambainis forrelation"
+   ],
+   "sub_kind": "Oracle-query algorithms",
+   "depth": "deep"
+  },
+  {
+   "name": "Quantum Fourier transform",
+   "aliases": [
+    "QFT",
+    "quantum FT"
+   ],
+   "sub_kind": "Phase estimation and the Fourier transform",
+   "depth": "common"
+  },
+  {
+   "name": "Quantum phase estimation",
+   "aliases": [
+    "QPE",
+    "phase estimation",
+    "quantum phase estimation algorithm"
+   ],
+   "sub_kind": "Phase estimation and the Fourier transform",
+   "depth": "common"
+  },
+  {
+   "name": "Kitaev's iterative phase estimation",
+   "aliases": [
+    "iterative phase estimation",
+    "Kitaev phase estimation",
+    "IPE",
+    "Kitaev's algorithm"
+   ],
+   "sub_kind": "Phase estimation and the Fourier transform",
+   "depth": "mid"
+  },
+  {
+   "name": "Approximate quantum Fourier transform",
+   "aliases": [
+    "Coppersmith approximate QFT",
+    "AQFT"
+   ],
+   "sub_kind": "Phase estimation and the Fourier transform",
+   "depth": "deep"
+  },
+  {
+   "name": "Semiclassical quantum Fourier transform",
+   "aliases": [
+    "Griffiths–Niu semiclassical QFT",
+    "semiclassical QFT"
+   ],
+   "sub_kind": "Phase estimation and the Fourier transform",
+   "depth": "deep"
+  },
+  {
+   "name": "Quantum eigenvalue estimation",
+   "aliases": [
+    "eigenvalue estimation algorithm",
+    "quantum eigenvalue estimation algorithm"
+   ],
+   "sub_kind": "Phase estimation and the Fourier transform",
+   "depth": "deep"
+  },
+  {
+   "name": "Abelian stabilizer problem algorithm",
+   "aliases": [
+    "Kitaev abelian stabilizer",
+    "abelian stabilizer algorithm"
+   ],
+   "sub_kind": "Phase estimation and the Fourier transform",
+   "depth": "deep"
+  },
+  {
+   "name": "HHL algorithm",
+   "aliases": [
+    "HHL",
+    "Harrow–Hassidim–Lloyd",
+    "Harrow Hassidim Lloyd",
+    "quantum linear systems algorithm",
+    "quantum matrix inversion"
+   ],
+   "sub_kind": "Linear algebra",
+   "depth": "common"
+  },
+  {
+   "name": "Quantum singular value transformation",
+   "aliases": [
+    "QSVT",
+    "singular value transformation"
+   ],
+   "sub_kind": "Linear algebra",
+   "depth": "mid"
+  },
+  {
+   "name": "Quantum signal processing",
+   "aliases": [
+    "QSP"
+   ],
+   "sub_kind": "Linear algebra",
+   "depth": "mid"
+  },
+  {
+   "name": "Quantum support vector machine",
+   "aliases": [
+    "QSVM",
+    "quantum SVM"
+   ],
+   "sub_kind": "Linear algebra",
+   "depth": "mid"
+  },
+  {
+   "name": "Quantum principal component analysis",
+   "aliases": [
+    "qPCA",
+    "quantum PCA"
+   ],
+   "sub_kind": "Linear algebra",
+   "depth": "mid"
+  },
+  {
+   "name": "Linear combination of unitaries",
+   "aliases": [
+    "LCU",
+    "LCU method"
+   ],
+   "sub_kind": "Linear algebra",
+   "depth": "deep"
+  },
+  {
+   "name": "Qubitization",
+   "aliases": [
+    "Low–Chuang qubitization",
+    "quantum eigenvalue transformation"
+   ],
+   "sub_kind": "Linear algebra",
+   "depth": "deep"
+  },
+  {
+   "name": "Childs–Kothari–Somma algorithm",
+   "aliases": [
+    "CKS algorithm",
+    "Childs Kothari Somma",
+    "CKS"
+   ],
+   "sub_kind": "Linear algebra",
+   "depth": "deep"
+  },
+  {
+   "name": "Kerenidis–Prakash recommendation algorithm",
+   "aliases": [
+    "quantum recommendation systems",
+    "Kerenidis Prakash",
+    "quantum recommendation algorithm"
+   ],
+   "sub_kind": "Linear algebra",
+   "depth": "deep"
+  },
+  {
+   "name": "Variational quantum linear solver",
+   "aliases": [
+    "VQLS",
+    "variational linear solver"
+   ],
+   "sub_kind": "Linear algebra",
+   "depth": "deep"
+  },
+  {
+   "name": "Hamiltonian simulation",
+   "aliases": [
+    "Lloyd's Hamiltonian simulation",
+    "quantum simulation algorithm",
+    "Lloyd universal quantum simulator"
+   ],
+   "sub_kind": "Simulation",
+   "depth": "mid"
+  },
+  {
+   "name": "Trotter–Suzuki decomposition",
+   "aliases": [
+    "Trotterization",
+    "Trotter-Suzuki",
+    "Trotter simulation",
+    "Suzuki–Trotter",
+    "Trotter product formula"
+   ],
+   "sub_kind": "Simulation",
+   "depth": "mid"
+  },
+  {
+   "name": "qDRIFT",
+   "aliases": [
+    "Campbell qDRIFT",
+    "random compiler Hamiltonian simulation"
+   ],
+   "sub_kind": "Simulation",
+   "depth": "deep"
+  },
+  {
+   "name": "Taylor series Hamiltonian simulation",
+   "aliases": [
+    "Berry–Childs–Cleve–Kothari–Somma",
+    "truncated Taylor series simulation",
+    "BCCKS"
+   ],
+   "sub_kind": "Simulation",
+   "depth": "deep"
+  },
+  {
+   "name": "Quantum phase estimation for chemistry",
+   "aliases": [
+    "QPE ground state energy",
+    "phase estimation chemistry"
+   ],
+   "sub_kind": "Simulation",
+   "depth": "deep"
+  },
+  {
+   "name": "Quantum simulation by qubitization",
+   "aliases": [
+    "Hamiltonian simulation by qubitization",
+    "Low–Chuang Hamiltonian simulation"
+   ],
+   "sub_kind": "Simulation",
+   "depth": "deep"
+  },
+  {
+   "name": "VQE",
+   "aliases": [
+    "variational quantum eigensolver",
+    "variational eigensolver"
+   ],
+   "sub_kind": "Variational and hybrid",
+   "depth": "common"
+  },
+  {
+   "name": "QAOA",
+   "aliases": [
+    "quantum approximate optimization algorithm",
+    "quantum approximate optimisation algorithm"
+   ],
+   "sub_kind": "Variational and hybrid",
+   "depth": "common"
+  },
+  {
+   "name": "ADAPT-VQE",
+   "aliases": [
+    "adaptive VQE",
+    "ADAPT VQE"
+   ],
+   "sub_kind": "Variational and hybrid",
+   "depth": "mid"
+  },
+  {
+   "name": "Quantum imaginary time evolution",
+   "aliases": [
+    "QITE",
+    "QITE algorithm"
+   ],
+   "sub_kind": "Variational and hybrid",
+   "depth": "mid"
+  },
+  {
+   "name": "Variational quantum imaginary time evolution",
+   "aliases": [
+    "VarQITE",
+    "variational QITE"
+   ],
+   "sub_kind": "Variational and hybrid",
+   "depth": "deep"
+  },
+  {
+   "name": "Variational quantum deflation",
+   "aliases": [
+    "VQD"
+   ],
+   "sub_kind": "Variational and hybrid",
+   "depth": "deep"
+  },
+  {
+   "name": "Subspace-search variational quantum eigensolver",
+   "aliases": [
+    "SSVQE",
+    "subspace search VQE"
+   ],
+   "sub_kind": "Variational and hybrid",
+   "depth": "deep"
+  },
+  {
+   "name": "Quantum natural gradient",
+   "aliases": [
+    "QNG"
+   ],
+   "sub_kind": "Variational and hybrid",
+   "depth": "deep"
+  },
+  {
+   "name": "Quantum walk search",
+   "aliases": [
+    "quantum walk algorithm",
+    "quantum random walk search",
+    "quantum walk"
+   ],
+   "sub_kind": "Walks and minimum finding",
+   "depth": "common"
+  },
+  {
+   "name": "Continuous-time quantum walk",
+   "aliases": [
+    "CTQW",
+    "Farhi–Gutmann quantum walk"
+   ],
+   "sub_kind": "Walks and minimum finding",
+   "depth": "mid"
+  },
+  {
+   "name": "Dürr–Høyer algorithm",
+   "aliases": [
+    "Durr-Hoyer",
+    "Dürr–Høyer minimum finding",
+    "quantum minimum finding",
+    "Durr Hoyer algorithm"
+   ],
+   "sub_kind": "Walks and minimum finding",
+   "depth": "mid"
+  },
+  {
+   "name": "Szegedy quantum walk",
+   "aliases": [
+    "Szegedy walk",
+    "Szegedy's quantum walk"
+   ],
+   "sub_kind": "Walks and minimum finding",
+   "depth": "deep"
+  },
+  {
+   "name": "Ambainis element distinctness algorithm",
+   "aliases": [
+    "Ambainis algorithm",
+    "quantum element distinctness",
+    "element distinctness quantum walk"
+   ],
+   "sub_kind": "Walks and minimum finding",
+   "depth": "deep"
+  },
+  {
+   "name": "MNRS quantum walk framework",
+   "aliases": [
+    "MNRS",
+    "Magniez–Nayak–Roland–Santha",
+    "MNRS search"
+   ],
+   "sub_kind": "Walks and minimum finding",
+   "depth": "deep"
+  },
+  {
+   "name": "Glued trees algorithm",
+   "aliases": [
+    "welded tree algorithm",
+    "Childs glued trees quantum walk"
+   ],
+   "sub_kind": "Walks and minimum finding",
+   "depth": "deep"
+  }
+ ]
+}

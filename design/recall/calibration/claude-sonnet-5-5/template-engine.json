@@ -1,0 +1,850 @@
+{
+ "cid": "template-engine",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a template engine",
+ "probe_size": 111,
+ "head_how": "4 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Jinja",
+  "Emblem.js",
+  "Blade",
+  "Stencil",
+  "Mustache",
+  "Handlebars",
+  "Django templates",
+  "Razor"
+ ],
+ "head_missing": [
+  "Emblem.js",
+  "Stencil"
+ ],
+ "share": 0.75,
+ "all_share": 0.532,
+ "probe": [
+  {
+   "name": "Mustache",
+   "aliases": [
+    "mustache.js"
+   ],
+   "sub_kind": "logic-less engines",
+   "depth": "common"
+  },
+  {
+   "name": "Handlebars",
+   "aliases": [
+    "handlebars.js",
+    "hbs"
+   ],
+   "sub_kind": "logic-less engines",
+   "depth": "common"
+  },
+  {
+   "name": "Dust.js",
+   "aliases": [
+    "dust",
+    "LinkedIn Dust"
+   ],
+   "sub_kind": "logic-less engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Pystache",
+   "aliases": [],
+   "sub_kind": "logic-less engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Hogan.js",
+   "aliases": [
+    "hogan"
+   ],
+   "sub_kind": "logic-less engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Chevron",
+   "aliases": [],
+   "sub_kind": "logic-less engines",
+   "depth": "deep"
+  },
+  {
+   "name": "JMustache",
+   "aliases": [],
+   "sub_kind": "logic-less engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Mustache.java",
+   "aliases": [],
+   "sub_kind": "logic-less engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Handlebars.java",
+   "aliases": [],
+   "sub_kind": "logic-less engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Mstch",
+   "aliases": [],
+   "sub_kind": "logic-less engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Hastache",
+   "aliases": [],
+   "sub_kind": "logic-less engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Stubble",
+   "aliases": [],
+   "sub_kind": "logic-less engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Trimou",
+   "aliases": [],
+   "sub_kind": "logic-less engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Jinja",
+   "aliases": [
+    "Jinja2",
+    "jinja template"
+   ],
+   "sub_kind": "full-featured server engines",
+   "depth": "common"
+  },
+  {
+   "name": "Twig",
+   "aliases": [
+    "Twig PHP"
+   ],
+   "sub_kind": "full-featured server engines",
+   "depth": "common"
+  },
+  {
+   "name": "Smarty",
+   "aliases": [
+    "Smarty PHP"
+   ],
+   "sub_kind": "full-featured server engines",
+   "depth": "common"
+  },
+  {
+   "name": "Django templates",
+   "aliases": [
+    "Django template language",
+    "DTL",
+    "Django template engine"
+   ],
+   "sub_kind": "full-featured server engines",
+   "depth": "common"
+  },
+  {
+   "name": "Latte",
+   "aliases": [
+    "Nette Latte"
+   ],
+   "sub_kind": "full-featured server engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Tornado templates",
+   "aliases": [
+    "Tornado template"
+   ],
+   "sub_kind": "full-featured server engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Chameleon",
+   "aliases": [
+    "Chameleon ZPT"
+   ],
+   "sub_kind": "full-featured server engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Volt",
+   "aliases": [
+    "Phalcon Volt"
+   ],
+   "sub_kind": "full-featured server engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Swig",
+   "aliases": [
+    "swig templates"
+   ],
+   "sub_kind": "full-featured server engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Plush",
+   "aliases": [
+    "Buffalo Plush"
+   ],
+   "sub_kind": "full-featured server engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Jinja-like Tenjin",
+   "aliases": [
+    "Tenjin"
+   ],
+   "sub_kind": "full-featured server engines",
+   "depth": "deep"
+  },
+  {
+   "name": "ERB",
+   "aliases": [
+    "Embedded Ruby",
+    "eRuby"
+   ],
+   "sub_kind": "embedded-code engines",
+   "depth": "common"
+  },
+  {
+   "name": "EJS",
+   "aliases": [
+    "Embedded JavaScript",
+    "Embedded JavaScript templates"
+   ],
+   "sub_kind": "embedded-code engines",
+   "depth": "common"
+  },
+  {
+   "name": "Razor",
+   "aliases": [
+    "ASP.NET Razor",
+    "Razor syntax"
+   ],
+   "sub_kind": "embedded-code engines",
+   "depth": "common"
+  },
+  {
+   "name": "Mako",
+   "aliases": [
+    "Mako templates"
+   ],
+   "sub_kind": "embedded-code engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Genshi",
+   "aliases": [],
+   "sub_kind": "embedded-code engines",
+   "depth": "mid"
+  },
+  {
+   "name": "EEx",
+   "aliases": [
+    "Embedded Elixir"
+   ],
+   "sub_kind": "embedded-code engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Erubi",
+   "aliases": [],
+   "sub_kind": "embedded-code engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Kid",
+   "aliases": [
+    "Kid templates"
+   ],
+   "sub_kind": "embedded-code engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Underscore templates",
+   "aliases": [
+    "_.template",
+    "Underscore template"
+   ],
+   "sub_kind": "embedded-code engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Eta",
+   "aliases": [
+    "eta.js"
+   ],
+   "sub_kind": "embedded-code engines",
+   "depth": "deep"
+  },
+  {
+   "name": "doT",
+   "aliases": [
+    "doT.js"
+   ],
+   "sub_kind": "embedded-code engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Squirrelly",
+   "aliases": [],
+   "sub_kind": "embedded-code engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Mojo::Template",
+   "aliases": [
+    "Mojolicious templates",
+    "Mojolicious EP"
+   ],
+   "sub_kind": "embedded-code engines",
+   "depth": "deep"
+  },
+  {
+   "name": "HTML::Mason",
+   "aliases": [
+    "Mason",
+    "Mason templates"
+   ],
+   "sub_kind": "embedded-code engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Embperl",
+   "aliases": [],
+   "sub_kind": "embedded-code engines",
+   "depth": "deep"
+  },
+  {
+   "name": "ECR",
+   "aliases": [
+    "Embedded Crystal"
+   ],
+   "sub_kind": "embedded-code engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Twirl",
+   "aliases": [
+    "Play Twirl"
+   ],
+   "sub_kind": "embedded-code engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Scalate",
+   "aliases": [],
+   "sub_kind": "embedded-code engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Pug",
+   "aliases": [
+    "Jade",
+    "Pug.js",
+    "Jade templates"
+   ],
+   "sub_kind": "indentation-based markup engines",
+   "depth": "common"
+  },
+  {
+   "name": "Haml",
+   "aliases": [
+    "HTML Abstraction Markup Language"
+   ],
+   "sub_kind": "indentation-based markup engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Slim",
+   "aliases": [
+    "Slim templates",
+    "Slim Ruby"
+   ],
+   "sub_kind": "indentation-based markup engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Hamlit",
+   "aliases": [],
+   "sub_kind": "indentation-based markup engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Emblem.js",
+   "aliases": [
+    "Emblem"
+   ],
+   "sub_kind": "indentation-based markup engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Plim",
+   "aliases": [],
+   "sub_kind": "indentation-based markup engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Shpaml",
+   "aliases": [],
+   "sub_kind": "indentation-based markup engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Hamlet",
+   "aliases": [
+    "Shakespeare Hamlet",
+    "Yesod Hamlet"
+   ],
+   "sub_kind": "indentation-based markup engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Slm",
+   "aliases": [],
+   "sub_kind": "indentation-based markup engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Jade4j",
+   "aliases": [],
+   "sub_kind": "indentation-based markup engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Liquid",
+   "aliases": [
+    "Shopify Liquid"
+   ],
+   "sub_kind": "static-site and content engines",
+   "depth": "common"
+  },
+  {
+   "name": "Go templates",
+   "aliases": [
+    "html/template",
+    "text/template",
+    "Go template"
+   ],
+   "sub_kind": "static-site and content engines",
+   "depth": "common"
+  },
+  {
+   "name": "Blade",
+   "aliases": [
+    "Laravel Blade"
+   ],
+   "sub_kind": "static-site and content engines",
+   "depth": "common"
+  },
+  {
+   "name": "Nunjucks",
+   "aliases": [
+    "njk"
+   ],
+   "sub_kind": "static-site and content engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Templ",
+   "aliases": [
+    "a-h/templ"
+   ],
+   "sub_kind": "static-site and content engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Pongo2",
+   "aliases": [],
+   "sub_kind": "static-site and content engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Quicktemplate",
+   "aliases": [],
+   "sub_kind": "static-site and content engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Jet",
+   "aliases": [
+    "Jet templates",
+    "CloudyKit Jet"
+   ],
+   "sub_kind": "static-site and content engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Edge",
+   "aliases": [
+    "AdonisJS Edge",
+    "Edge.js"
+   ],
+   "sub_kind": "static-site and content engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Antlers",
+   "aliases": [
+    "Statamic Antlers"
+   ],
+   "sub_kind": "static-site and content engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Leaf",
+   "aliases": [
+    "Vapor Leaf"
+   ],
+   "sub_kind": "static-site and content engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Plates",
+   "aliases": [
+    "League Plates"
+   ],
+   "sub_kind": "static-site and content engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Thymeleaf",
+   "aliases": [],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "common"
+  },
+  {
+   "name": "Velocity",
+   "aliases": [
+    "Apache Velocity"
+   ],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "common"
+  },
+  {
+   "name": "FreeMarker",
+   "aliases": [
+    "Apache FreeMarker"
+   ],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "common"
+  },
+  {
+   "name": "Pebble",
+   "aliases": [
+    "Pebble templates"
+   ],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "mid"
+  },
+  {
+   "name": "StringTemplate",
+   "aliases": [
+    "ST4",
+    "String Template"
+   ],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Closure Templates",
+   "aliases": [
+    "Soy",
+    "Google Closure Templates"
+   ],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "mid"
+  },
+  {
+   "name": "jte",
+   "aliases": [
+    "Java Template Engine"
+   ],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Jinjava",
+   "aliases": [],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Rocker",
+   "aliases": [],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Rythm",
+   "aliases": [
+    "Rythm Engine"
+   ],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Beetl",
+   "aliases": [],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Chunk Templates",
+   "aliases": [
+    "Chunk"
+   ],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "deep"
+  },
+  {
+   "name": "WebMacro",
+   "aliases": [],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Groovy templates",
+   "aliases": [
+    "Groovy MarkupTemplateEngine",
+    "Groovy template engine"
+   ],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Selmer",
+   "aliases": [],
+   "sub_kind": "JVM and enterprise engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Tera",
+   "aliases": [
+    "Tera Rust"
+   ],
+   "sub_kind": "compiled-language engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Askama",
+   "aliases": [],
+   "sub_kind": "compiled-language engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Inja",
+   "aliases": [],
+   "sub_kind": "compiled-language engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Cheetah",
+   "aliases": [
+    "Cheetah3",
+    "Cheetah Template Engine"
+   ],
+   "sub_kind": "compiled-language engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Scriban",
+   "aliases": [],
+   "sub_kind": "compiled-language engines",
+   "depth": "mid"
+  },
+  {
+   "name": "DotLiquid",
+   "aliases": [],
+   "sub_kind": "compiled-language engines",
+   "depth": "mid"
+  },
+  {
+   "name": "ctemplate",
+   "aliases": [
+    "Google CTemplate",
+    "Google Template System"
+   ],
+   "sub_kind": "compiled-language engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Maud",
+   "aliases": [],
+   "sub_kind": "compiled-language engines",
+   "depth": "deep"
+  },
+  {
+   "name": "MiniJinja",
+   "aliases": [],
+   "sub_kind": "compiled-language engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Sailfish",
+   "aliases": [],
+   "sub_kind": "compiled-language engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Ramhorn",
+   "aliases": [],
+   "sub_kind": "compiled-language engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Kainjow Mustache",
+   "aliases": [],
+   "sub_kind": "compiled-language engines",
+   "depth": "deep"
+  },
+  {
+   "name": "CTPP",
+   "aliases": [],
+   "sub_kind": "compiled-language engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Jinja2Cpp",
+   "aliases": [],
+   "sub_kind": "compiled-language engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Grantlee",
+   "aliases": [],
+   "sub_kind": "compiled-language engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Fluid",
+   "aliases": [
+    "Fluid Liquid"
+   ],
+   "sub_kind": "compiled-language engines",
+   "depth": "deep"
+  },
+  {
+   "name": "RazorLight",
+   "aliases": [],
+   "sub_kind": "compiled-language engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Ginger",
+   "aliases": [
+    "Ginger Haskell"
+   ],
+   "sub_kind": "compiled-language engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Heist",
+   "aliases": [
+    "Snap Heist"
+   ],
+   "sub_kind": "compiled-language engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Stencil",
+   "aliases": [
+    "Stencil Swift"
+   ],
+   "sub_kind": "compiled-language engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Template Toolkit",
+   "aliases": [
+    "Template::Toolkit",
+    "TT2"
+   ],
+   "sub_kind": "classic Perl and older engines",
+   "depth": "mid"
+  },
+  {
+   "name": "HTML::Template",
+   "aliases": [
+    "HTML Template"
+   ],
+   "sub_kind": "classic Perl and older engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Text::Template",
+   "aliases": [],
+   "sub_kind": "classic Perl and older engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Text::Xslate",
+   "aliases": [
+    "Xslate"
+   ],
+   "sub_kind": "classic Perl and older engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Petal",
+   "aliases": [
+    "Perl Petal"
+   ],
+   "sub_kind": "classic Perl and older engines",
+   "depth": "deep"
+  },
+  {
+   "name": "PHPTAL",
+   "aliases": [],
+   "sub_kind": "classic Perl and older engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Dwoo",
+   "aliases": [],
+   "sub_kind": "classic Perl and older engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Savant",
+   "aliases": [
+    "Savant PHP"
+   ],
+   "sub_kind": "classic Perl and older engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Zope Page Templates",
+   "aliases": [
+    "TAL",
+    "Template Attribute Language",
+    "ZPT"
+   ],
+   "sub_kind": "classic Perl and older engines",
+   "depth": "deep"
+  },
+  {
+   "name": "ClearSilver",
+   "aliases": [
+    "Clearsilver"
+   ],
+   "sub_kind": "classic Perl and older engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Djula",
+   "aliases": [],
+   "sub_kind": "classic Perl and older engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Teng",
+   "aliases": [],
+   "sub_kind": "classic Perl and older engines",
+   "depth": "deep"
+  }
+ ]
+}

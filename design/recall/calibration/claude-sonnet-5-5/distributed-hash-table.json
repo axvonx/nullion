@@ -1,0 +1,779 @@
+{
+ "cid": "distributed-hash-table",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a distributed hash table",
+ "probe_size": 81,
+ "head_how": "13 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Kademlia",
+  "Bamboo DHT",
+  "Mainline DHT",
+  "Tox DHT",
+  "Vivaldi-coordinate overlays",
+  "Dynamo",
+  "Cassandra token ring",
+  "ScyllaDB",
+  "OpenStack Swift ring",
+  "Consistent hashing",
+  "Rendezvous hashing",
+  "Freenet",
+  "Distributed sloppy hash table"
+ ],
+ "head_missing": [
+  "Vivaldi-coordinate overlays",
+  "ScyllaDB",
+  "OpenStack Swift ring",
+  "Distributed sloppy hash table"
+ ],
+ "share": 0.692,
+ "all_share": 0.63,
+ "probe": [
+  {
+   "name": "Chord",
+   "aliases": [
+    "Chord DHT",
+    "Chord protocol"
+   ],
+   "sub_kind": "Ring-based DHTs",
+   "depth": "common"
+  },
+  {
+   "name": "Kademlia",
+   "aliases": [
+    "Kademlia DHT",
+    "Kad DHT"
+   ],
+   "sub_kind": "Ring-based DHTs",
+   "depth": "common"
+  },
+  {
+   "name": "Pastry",
+   "aliases": [
+    "Pastry DHT",
+    "FreePastry"
+   ],
+   "sub_kind": "Ring-based DHTs",
+   "depth": "common"
+  },
+  {
+   "name": "Tapestry",
+   "aliases": [
+    "Tapestry DHT",
+    "Tapestry routing"
+   ],
+   "sub_kind": "Ring-based DHTs",
+   "depth": "common"
+  },
+  {
+   "name": "Koorde",
+   "aliases": [
+    "Koorde DHT",
+    "de Bruijn DHT"
+   ],
+   "sub_kind": "Ring-based DHTs",
+   "depth": "mid"
+  },
+  {
+   "name": "Bamboo DHT",
+   "aliases": [
+    "Bamboo",
+    "Bamboo OpenDHT"
+   ],
+   "sub_kind": "Ring-based DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "Chord#",
+   "aliases": [
+    "Chord sharp",
+    "Chord-sharp"
+   ],
+   "sub_kind": "Ring-based DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "Symphony",
+   "aliases": [
+    "Symphony DHT",
+    "Symphony overlay"
+   ],
+   "sub_kind": "Ring-based DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "Kelips",
+   "aliases": [
+    "Kelips DHT"
+   ],
+   "sub_kind": "Ring-based DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "EpiChord",
+   "aliases": [
+    "Epi-Chord"
+   ],
+   "sub_kind": "Ring-based DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "Accordion",
+   "aliases": [
+    "Accordion DHT"
+   ],
+   "sub_kind": "Ring-based DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "D1HT",
+   "aliases": [
+    "One-hop DHT",
+    "D1HT DHT"
+   ],
+   "sub_kind": "Ring-based DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "S/Kademlia",
+   "aliases": [
+    "SKademlia",
+    "Secure Kademlia"
+   ],
+   "sub_kind": "Ring-based DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "P-Grid",
+   "aliases": [
+    "PGrid",
+    "P-Grid overlay"
+   ],
+   "sub_kind": "Ring-based DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "Mainline DHT",
+   "aliases": [
+    "BitTorrent DHT",
+    "BitTorrent Mainline DHT",
+    "Mainline"
+   ],
+   "sub_kind": "Content-addressed and P2P networks",
+   "depth": "common"
+  },
+  {
+   "name": "IPFS DHT",
+   "aliases": [
+    "IPFS Kademlia DHT",
+    "IPFS Kademlia",
+    "libp2p DHT"
+   ],
+   "sub_kind": "Content-addressed and P2P networks",
+   "depth": "common"
+  },
+  {
+   "name": "Kad network",
+   "aliases": [
+    "Kad",
+    "eMule Kad",
+    "Kad DHT network"
+   ],
+   "sub_kind": "Content-addressed and P2P networks",
+   "depth": "mid"
+  },
+  {
+   "name": "Azureus DHT",
+   "aliases": [
+    "Vuze DHT",
+    "Azureus Kademlia"
+   ],
+   "sub_kind": "Content-addressed and P2P networks",
+   "depth": "mid"
+  },
+  {
+   "name": "Overnet",
+   "aliases": [
+    "Overnet network",
+    "eDonkey Overnet"
+   ],
+   "sub_kind": "Content-addressed and P2P networks",
+   "depth": "mid"
+  },
+  {
+   "name": "Ethereum discv5",
+   "aliases": [
+    "discv5",
+    "Node Discovery Protocol v5",
+    "Discovery v5"
+   ],
+   "sub_kind": "Content-addressed and P2P networks",
+   "depth": "mid"
+  },
+  {
+   "name": "libp2p Kademlia DHT",
+   "aliases": [
+    "libp2p Kad-DHT",
+    "go-libp2p-kad-dht",
+    "kad-dht"
+   ],
+   "sub_kind": "Content-addressed and P2P networks",
+   "depth": "mid"
+  },
+  {
+   "name": "Ethereum discv4",
+   "aliases": [
+    "discv4",
+    "Node Discovery Protocol v4",
+    "Discovery v4"
+   ],
+   "sub_kind": "Content-addressed and P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "Tox DHT",
+   "aliases": [
+    "Tox DHT network",
+    "Tox"
+   ],
+   "sub_kind": "Content-addressed and P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "GNUnet R5N",
+   "aliases": [
+    "R5N",
+    "GNUnet DHT"
+   ],
+   "sub_kind": "Content-addressed and P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "I2P NetDB",
+   "aliases": [
+    "I2P network database",
+    "NetDB",
+    "I2P floodfill"
+   ],
+   "sub_kind": "Content-addressed and P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "Storj Kademlia",
+   "aliases": [
+    "Storj DHT",
+    "Storj Kademlia DHT"
+   ],
+   "sub_kind": "Content-addressed and P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "CAN",
+   "aliases": [
+    "Content-Addressable Network",
+    "Content Addressable Network"
+   ],
+   "sub_kind": "CAN-style and coordinate-space DHTs",
+   "depth": "common"
+  },
+  {
+   "name": "Vivaldi-coordinate overlays",
+   "aliases": [
+    "Vivaldi",
+    "Vivaldi coordinates",
+    "Vivaldi overlay"
+   ],
+   "sub_kind": "CAN-style and coordinate-space DHTs",
+   "depth": "mid"
+  },
+  {
+   "name": "Pastry's locality variant",
+   "aliases": [
+    "Pastry locality",
+    "Pastry proximity neighbor selection",
+    "Pastry proximity"
+   ],
+   "sub_kind": "CAN-style and coordinate-space DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "eCAN",
+   "aliases": [
+    "Expressway CAN",
+    "Expressway routing CAN"
+   ],
+   "sub_kind": "CAN-style and coordinate-space DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "Meghdoot",
+   "aliases": [
+    "Meghdoot pub/sub",
+    "Meghdoot CAN"
+   ],
+   "sub_kind": "CAN-style and coordinate-space DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "Viceroy",
+   "aliases": [
+    "Viceroy DHT",
+    "Viceroy butterfly"
+   ],
+   "sub_kind": "Hypercube and skip-graph overlays",
+   "depth": "common"
+  },
+  {
+   "name": "Skip Graphs",
+   "aliases": [
+    "Skip graph",
+    "Skip Graph DHT"
+   ],
+   "sub_kind": "Hypercube and skip-graph overlays",
+   "depth": "mid"
+  },
+  {
+   "name": "SkipNet",
+   "aliases": [
+    "Skip Net",
+    "SkipNet overlay"
+   ],
+   "sub_kind": "Hypercube and skip-graph overlays",
+   "depth": "mid"
+  },
+  {
+   "name": "Cycloid",
+   "aliases": [
+    "Cycloid DHT",
+    "Cycloid overlay"
+   ],
+   "sub_kind": "Hypercube and skip-graph overlays",
+   "depth": "deep"
+  },
+  {
+   "name": "HyperCup",
+   "aliases": [
+    "Hypercup",
+    "HyperCuP"
+   ],
+   "sub_kind": "Hypercube and skip-graph overlays",
+   "depth": "deep"
+  },
+  {
+   "name": "Distance Halving DHT",
+   "aliases": [
+    "Distance Halving",
+    "Naor-Wieder DHT"
+   ],
+   "sub_kind": "Hypercube and skip-graph overlays",
+   "depth": "deep"
+  },
+  {
+   "name": "Ulysses",
+   "aliases": [
+    "Ulysses DHT",
+    "Ulysses overlay"
+   ],
+   "sub_kind": "Hypercube and skip-graph overlays",
+   "depth": "deep"
+  },
+  {
+   "name": "Rainbow Skip Graph",
+   "aliases": [
+    "Rainbow skip graphs"
+   ],
+   "sub_kind": "Hypercube and skip-graph overlays",
+   "depth": "deep"
+  },
+  {
+   "name": "Dynamo",
+   "aliases": [
+    "Amazon Dynamo",
+    "Dynamo paper",
+    "Dynamo DHT"
+   ],
+   "sub_kind": "Distributed storage DHTs",
+   "depth": "common"
+  },
+  {
+   "name": "Cassandra token ring",
+   "aliases": [
+    "Apache Cassandra",
+    "Cassandra",
+    "Cassandra ring",
+    "Cassandra vnodes"
+   ],
+   "sub_kind": "Distributed storage DHTs",
+   "depth": "common"
+  },
+  {
+   "name": "Riak",
+   "aliases": [
+    "Riak KV",
+    "Basho Riak",
+    "Riak ring"
+   ],
+   "sub_kind": "Distributed storage DHTs",
+   "depth": "common"
+  },
+  {
+   "name": "Voldemort",
+   "aliases": [
+    "Project Voldemort",
+    "LinkedIn Voldemort"
+   ],
+   "sub_kind": "Distributed storage DHTs",
+   "depth": "mid"
+  },
+  {
+   "name": "ScyllaDB",
+   "aliases": [
+    "Scylla",
+    "Scylla token ring"
+   ],
+   "sub_kind": "Distributed storage DHTs",
+   "depth": "mid"
+  },
+  {
+   "name": "OpenStack Swift ring",
+   "aliases": [
+    "Swift ring",
+    "OpenStack Swift"
+   ],
+   "sub_kind": "Distributed storage DHTs",
+   "depth": "mid"
+  },
+  {
+   "name": "HyperDex",
+   "aliases": [
+    "HyperDex hyperspace hashing",
+    "Hyperspace hashing"
+   ],
+   "sub_kind": "Distributed storage DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "Dynomite",
+   "aliases": [
+    "Netflix Dynomite"
+   ],
+   "sub_kind": "Distributed storage DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "ZHT",
+   "aliases": [
+    "Zero-hop distributed hash table",
+    "Zero-hop DHT"
+   ],
+   "sub_kind": "Distributed storage DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "GlusterFS elastic hash",
+   "aliases": [
+    "Gluster DHT",
+    "GlusterFS DHT",
+    "Elastic hashing algorithm"
+   ],
+   "sub_kind": "Distributed storage DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "Consistent hashing",
+   "aliases": [
+    "Consistent hash",
+    "Hash ring",
+    "Karger consistent hashing"
+   ],
+   "sub_kind": "Consistent-hashing primitives",
+   "depth": "common"
+  },
+  {
+   "name": "Rendezvous hashing",
+   "aliases": [
+    "Highest random weight",
+    "HRW hashing",
+    "Highest random weight hashing"
+   ],
+   "sub_kind": "Consistent-hashing primitives",
+   "depth": "common"
+  },
+  {
+   "name": "Jump consistent hashing",
+   "aliases": [
+    "Jump hash",
+    "Jump consistent hash",
+    "JumpHash"
+   ],
+   "sub_kind": "Consistent-hashing primitives",
+   "depth": "mid"
+  },
+  {
+   "name": "Maglev hashing",
+   "aliases": [
+    "Maglev",
+    "Maglev consistent hashing"
+   ],
+   "sub_kind": "Consistent-hashing primitives",
+   "depth": "mid"
+  },
+  {
+   "name": "Ketama",
+   "aliases": [
+    "Ketama hashing",
+    "Ketama consistent hashing"
+   ],
+   "sub_kind": "Consistent-hashing primitives",
+   "depth": "mid"
+  },
+  {
+   "name": "Bounded-load consistent hashing",
+   "aliases": [
+    "Consistent hashing with bounded loads",
+    "Bounded loads"
+   ],
+   "sub_kind": "Consistent-hashing primitives",
+   "depth": "deep"
+  },
+  {
+   "name": "Multi-probe consistent hashing",
+   "aliases": [
+    "Multiprobe consistent hashing",
+    "Multi-probe hashing"
+   ],
+   "sub_kind": "Consistent-hashing primitives",
+   "depth": "deep"
+  },
+  {
+   "name": "Weighted rendezvous hashing",
+   "aliases": [
+    "Weighted HRW",
+    "Weighted highest random weight"
+   ],
+   "sub_kind": "Consistent-hashing primitives",
+   "depth": "deep"
+  },
+  {
+   "name": "AnchorHash",
+   "aliases": [
+    "Anchor hash",
+    "Anchor hashing"
+   ],
+   "sub_kind": "Consistent-hashing primitives",
+   "depth": "deep"
+  },
+  {
+   "name": "DxHash",
+   "aliases": [
+    "Dx hash",
+    "DxHash consistent hashing"
+   ],
+   "sub_kind": "Consistent-hashing primitives",
+   "depth": "deep"
+  },
+  {
+   "name": "CARP",
+   "aliases": [
+    "Cache Array Routing Protocol",
+    "Cache Array Routing"
+   ],
+   "sub_kind": "Consistent-hashing primitives",
+   "depth": "deep"
+  },
+  {
+   "name": "Kademlia k-buckets",
+   "aliases": [
+    "k-buckets",
+    "k buckets",
+    "Kademlia routing table"
+   ],
+   "sub_kind": "Membership and routing protocols used inside DHTs",
+   "depth": "mid"
+  },
+  {
+   "name": "Chord finger tables",
+   "aliases": [
+    "Finger table",
+    "Finger tables",
+    "Chord fingers"
+   ],
+   "sub_kind": "Membership and routing protocols used inside DHTs",
+   "depth": "mid"
+  },
+  {
+   "name": "Pastry leaf sets",
+   "aliases": [
+    "Leaf set",
+    "Leaf sets",
+    "Pastry leaf set"
+   ],
+   "sub_kind": "Membership and routing protocols used inside DHTs",
+   "depth": "mid"
+  },
+  {
+   "name": "XOR metric",
+   "aliases": [
+    "Kademlia XOR metric",
+    "XOR distance",
+    "XOR routing"
+   ],
+   "sub_kind": "Membership and routing protocols used inside DHTs",
+   "depth": "mid"
+  },
+  {
+   "name": "Plaxton mesh",
+   "aliases": [
+    "Plaxton routing",
+    "Plaxton tree",
+    "Plaxton scheme"
+   ],
+   "sub_kind": "Membership and routing protocols used inside DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "Chord successor list",
+   "aliases": [
+    "Successor list",
+    "Chord successors"
+   ],
+   "sub_kind": "Membership and routing protocols used inside DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "Pastry neighborhood set",
+   "aliases": [
+    "Neighborhood set",
+    "Pastry neighbourhood set"
+   ],
+   "sub_kind": "Membership and routing protocols used inside DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "Surrogate routing",
+   "aliases": [
+    "Tapestry surrogate routing"
+   ],
+   "sub_kind": "Membership and routing protocols used inside DHTs",
+   "depth": "deep"
+  },
+  {
+   "name": "Freenet",
+   "aliases": [
+    "Freenet key routing",
+    "Freenet routing",
+    "Hyphanet"
+   ],
+   "sub_kind": "Named DHT systems and services",
+   "depth": "mid"
+  },
+  {
+   "name": "OpenDHT",
+   "aliases": [
+    "Open DHT",
+    "OpenDHT service"
+   ],
+   "sub_kind": "Named DHT systems and services",
+   "depth": "mid"
+  },
+  {
+   "name": "Coral",
+   "aliases": [
+    "Coral DSHT",
+    "Coral sloppy DHT"
+   ],
+   "sub_kind": "Named DHT systems and services",
+   "depth": "mid"
+  },
+  {
+   "name": "CoralCDN",
+   "aliases": [
+    "Coral CDN",
+    "Coral Content Distribution Network"
+   ],
+   "sub_kind": "Named DHT systems and services",
+   "depth": "mid"
+  },
+  {
+   "name": "Hyperswarm",
+   "aliases": [
+    "Hyperswarm DHT",
+    "Hypercore Hyperswarm"
+   ],
+   "sub_kind": "Named DHT systems and services",
+   "depth": "mid"
+  },
+  {
+   "name": "Distributed sloppy hash table",
+   "aliases": [
+    "DSHT",
+    "Sloppy hash table",
+    "Sloppy DHT"
+   ],
+   "sub_kind": "Named DHT systems and services",
+   "depth": "deep"
+  },
+  {
+   "name": "DHash",
+   "aliases": [
+    "DHash DHT",
+    "Chord DHash"
+   ],
+   "sub_kind": "Named DHT systems and services",
+   "depth": "deep"
+  },
+  {
+   "name": "CFS",
+   "aliases": [
+    "Cooperative File System",
+    "Chord CFS"
+   ],
+   "sub_kind": "Named DHT systems and services",
+   "depth": "deep"
+  },
+  {
+   "name": "OceanStore",
+   "aliases": [
+    "OceanStore Tapestry",
+    "Ocean Store"
+   ],
+   "sub_kind": "Named DHT systems and services",
+   "depth": "deep"
+  },
+  {
+   "name": "Scribe",
+   "aliases": [
+    "Scribe multicast",
+    "Scribe Pastry"
+   ],
+   "sub_kind": "Named DHT systems and services",
+   "depth": "deep"
+  },
+  {
+   "name": "SplitStream",
+   "aliases": [
+    "Split Stream",
+    "SplitStream multicast"
+   ],
+   "sub_kind": "Named DHT systems and services",
+   "depth": "deep"
+  },
+  {
+   "name": "PAST",
+   "aliases": [
+    "PAST storage",
+    "PAST Pastry storage"
+   ],
+   "sub_kind": "Named DHT systems and services",
+   "depth": "deep"
+  },
+  {
+   "name": "Squirrel",
+   "aliases": [
+    "Squirrel web cache",
+    "Squirrel P2P cache"
+   ],
+   "sub_kind": "Named DHT systems and services",
+   "depth": "deep"
+  }
+ ]
+}

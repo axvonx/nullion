@@ -3,11 +3,10 @@
  "writer": "claude-opus-5-5",
  "prompt": "Name a software metric",
  "probe_size": 73,
- "head_how": "20 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "16 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "lines of code",
   "cyclomatic complexity",
-  "abstractness",
   "mean time between failures",
   "mean time to failure",
   "code coverage",
@@ -19,19 +18,15 @@
   "throughput",
   "availability",
   "Apdex",
-  "p99 latency",
   "error rate",
-  "velocity",
-  "lead time",
   "DORA metrics",
   "story points"
  ],
  "head_missing": [
-  "abstractness",
   "statement coverage",
   "error rate"
  ],
- "share": 0.85,
+ "share": 0.875,
  "all_share": 0.74,
  "probe": [
   {

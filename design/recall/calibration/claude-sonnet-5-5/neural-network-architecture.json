@@ -3,7 +3,7 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a neural network architecture",
  "probe_size": 61,
- "head_how": "33 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "31 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "Perceptron",
   "Multilayer perceptron",
@@ -26,8 +26,6 @@
   "Transformer",
   "BERT",
   "Vision Transformer",
-  "Mamba",
-  "Hyena",
   "GCN",
   "GAT",
   "Graph neural network",
@@ -43,7 +41,7 @@
   "Bidirectional RNN",
   "Jordan network"
  ],
- "share": 0.939,
+ "share": 0.935,
  "all_share": 0.934,
  "probe": [
   {

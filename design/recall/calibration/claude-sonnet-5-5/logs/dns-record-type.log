@@ -1,0 +1,24 @@
+--- sonnet call, 38s, exit 0, prompt 9017 chars, stdout 9041 chars
+dns/rdtypes/IN","why":"IN-class rdata modules"}
+]},
+{"name":"obsolete and experimental","answers":[
+{"name":"WKS","aliases":["well known services","WKS record"],"depth":"mid"},
+{"name":"MD","aliases":["mail destination","MD record"],"depth":"deep"},
+{"name":"MF","aliases":["mail forwarder","MF record"],"depth":"deep"},
+{"name":"MR","aliases":["mail rename","MR record"],"depth":"deep"},
+{"name":"NULL","aliases":["NULL record","null RR"],"depth":"deep"},
+{"name":"NB","aliases":["NetBIOS general name service","NB record"],"depth":"deep"},
+{"name":"NBSTAT","aliases":["NetBIOS node status","NBSTAT record"],"depth":"deep"},
+{"name":"NIMLOC","aliases":["Nimrod locator","NIMLOC record"],"depth":"deep"},
+{"name":"EID","aliases":["endpoint identifier","EID record"],"depth":"deep"},
+{"name":"ATMA","aliases":["ATM address","ATMA record"],"depth":"deep"},
+{"name":"NINFO","aliases":["NINFO record"],"depth":"deep"},
+{"name":"UINFO","aliases":["user information","UINFO record"],"depth":"deep"},
+{"name":"UNSPEC","aliases":["unspecified format","UNSPEC record"],"depth":"deep"}
+],"sources":[
+{"kind":"local","ref":"refs/iana-dns-parameters.csv","path":"","why":"IANA registry of DNS parameters incl. RR types"},
+{"kind":"local","ref":"refs/wikipedia-lists/List_of_DNS_record_types.links.txt","path":"","why":"links from Wikipedia list of DNS record types"},
+{"kind":"url","ref":"https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml","path":"","why":"IANA DNS parameters registry"}
+]}
+]}
+stderr: usage: 5294 in, 6587 out

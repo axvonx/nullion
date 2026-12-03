@@ -1,0 +1,812 @@
+{
+ "cid": "rust-crate",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Rust crate",
+ "probe_size": 112,
+ "head_how": "6 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "toml",
+  "rocket",
+  "http",
+  "loom",
+  "regex",
+  "bytes",
+  "tokio",
+  "tracing"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.902,
+ "probe": [
+  {
+   "name": "tokio",
+   "aliases": [
+    "Tokio"
+   ],
+   "sub_kind": "async runtimes",
+   "depth": "common"
+  },
+  {
+   "name": "futures",
+   "aliases": [
+    "futures-rs",
+    "futures crate"
+   ],
+   "sub_kind": "async runtimes",
+   "depth": "common"
+  },
+  {
+   "name": "async-std",
+   "aliases": [
+    "async std"
+   ],
+   "sub_kind": "async runtimes",
+   "depth": "common"
+  },
+  {
+   "name": "smol",
+   "aliases": [
+    "smol-rs"
+   ],
+   "sub_kind": "async runtimes",
+   "depth": "mid"
+  },
+  {
+   "name": "tokio-util",
+   "aliases": [
+    "tokio util"
+   ],
+   "sub_kind": "async runtimes",
+   "depth": "mid"
+  },
+  {
+   "name": "async-trait",
+   "aliases": [
+    "async trait"
+   ],
+   "sub_kind": "async runtimes",
+   "depth": "mid"
+  },
+  {
+   "name": "tokio-stream",
+   "aliases": [
+    "tokio stream"
+   ],
+   "sub_kind": "async runtimes",
+   "depth": "deep"
+  },
+  {
+   "name": "glommio",
+   "aliases": [],
+   "sub_kind": "async runtimes",
+   "depth": "deep"
+  },
+  {
+   "name": "monoio",
+   "aliases": [],
+   "sub_kind": "async runtimes",
+   "depth": "deep"
+  },
+  {
+   "name": "mio",
+   "aliases": [
+    "Metal IO"
+   ],
+   "sub_kind": "async runtimes",
+   "depth": "deep"
+  },
+  {
+   "name": "serde",
+   "aliases": [
+    "Serde"
+   ],
+   "sub_kind": "serialization",
+   "depth": "common"
+  },
+  {
+   "name": "serde_json",
+   "aliases": [
+    "serde json"
+   ],
+   "sub_kind": "serialization",
+   "depth": "common"
+  },
+  {
+   "name": "bincode",
+   "aliases": [],
+   "sub_kind": "serialization",
+   "depth": "common"
+  },
+  {
+   "name": "toml",
+   "aliases": [
+    "toml-rs"
+   ],
+   "sub_kind": "serialization",
+   "depth": "common"
+  },
+  {
+   "name": "prost",
+   "aliases": [],
+   "sub_kind": "serialization",
+   "depth": "mid"
+  },
+  {
+   "name": "serde_derive",
+   "aliases": [
+    "serde derive"
+   ],
+   "sub_kind": "serialization",
+   "depth": "mid"
+  },
+  {
+   "name": "serde_yaml",
+   "aliases": [
+    "serde yaml"
+   ],
+   "sub_kind": "serialization",
+   "depth": "mid"
+  },
+  {
+   "name": "postcard",
+   "aliases": [],
+   "sub_kind": "serialization",
+   "depth": "deep"
+  },
+  {
+   "name": "rmp-serde",
+   "aliases": [
+    "rmp serde"
+   ],
+   "sub_kind": "serialization",
+   "depth": "deep"
+  },
+  {
+   "name": "ciborium",
+   "aliases": [],
+   "sub_kind": "serialization",
+   "depth": "deep"
+  },
+  {
+   "name": "borsh",
+   "aliases": [],
+   "sub_kind": "serialization",
+   "depth": "deep"
+  },
+  {
+   "name": "reqwest",
+   "aliases": [],
+   "sub_kind": "web frameworks and HTTP",
+   "depth": "common"
+  },
+  {
+   "name": "axum",
+   "aliases": [],
+   "sub_kind": "web frameworks and HTTP",
+   "depth": "common"
+  },
+  {
+   "name": "actix-web",
+   "aliases": [
+    "actix web",
+    "actix"
+   ],
+   "sub_kind": "web frameworks and HTTP",
+   "depth": "common"
+  },
+  {
+   "name": "hyper",
+   "aliases": [],
+   "sub_kind": "web frameworks and HTTP",
+   "depth": "common"
+  },
+  {
+   "name": "rocket",
+   "aliases": [
+    "Rocket"
+   ],
+   "sub_kind": "web frameworks and HTTP",
+   "depth": "common"
+  },
+  {
+   "name": "warp",
+   "aliases": [],
+   "sub_kind": "web frameworks and HTTP",
+   "depth": "mid"
+  },
+  {
+   "name": "tower",
+   "aliases": [],
+   "sub_kind": "web frameworks and HTTP",
+   "depth": "mid"
+  },
+  {
+   "name": "tonic",
+   "aliases": [],
+   "sub_kind": "web frameworks and HTTP",
+   "depth": "mid"
+  },
+  {
+   "name": "http",
+   "aliases": [],
+   "sub_kind": "web frameworks and HTTP",
+   "depth": "mid"
+  },
+  {
+   "name": "ureq",
+   "aliases": [],
+   "sub_kind": "web frameworks and HTTP",
+   "depth": "mid"
+  },
+  {
+   "name": "tide",
+   "aliases": [],
+   "sub_kind": "web frameworks and HTTP",
+   "depth": "deep"
+  },
+  {
+   "name": "poem",
+   "aliases": [],
+   "sub_kind": "web frameworks and HTTP",
+   "depth": "deep"
+  },
+  {
+   "name": "isahc",
+   "aliases": [],
+   "sub_kind": "web frameworks and HTTP",
+   "depth": "deep"
+  },
+  {
+   "name": "clap",
+   "aliases": [
+    "Clap"
+   ],
+   "sub_kind": "command-line parsing",
+   "depth": "common"
+  },
+  {
+   "name": "structopt",
+   "aliases": [
+    "struct opt"
+   ],
+   "sub_kind": "command-line parsing",
+   "depth": "mid"
+  },
+  {
+   "name": "indicatif",
+   "aliases": [],
+   "sub_kind": "command-line parsing",
+   "depth": "mid"
+  },
+  {
+   "name": "crossterm",
+   "aliases": [],
+   "sub_kind": "command-line parsing",
+   "depth": "mid"
+  },
+  {
+   "name": "ratatui",
+   "aliases": [
+    "tui-rs"
+   ],
+   "sub_kind": "command-line parsing",
+   "depth": "mid"
+  },
+  {
+   "name": "argh",
+   "aliases": [],
+   "sub_kind": "command-line parsing",
+   "depth": "deep"
+  },
+  {
+   "name": "clap_derive",
+   "aliases": [
+    "clap derive"
+   ],
+   "sub_kind": "command-line parsing",
+   "depth": "deep"
+  },
+  {
+   "name": "pico-args",
+   "aliases": [
+    "pico args"
+   ],
+   "sub_kind": "command-line parsing",
+   "depth": "deep"
+  },
+  {
+   "name": "lexopt",
+   "aliases": [],
+   "sub_kind": "command-line parsing",
+   "depth": "deep"
+  },
+  {
+   "name": "dialoguer",
+   "aliases": [],
+   "sub_kind": "command-line parsing",
+   "depth": "deep"
+  },
+  {
+   "name": "anyhow",
+   "aliases": [],
+   "sub_kind": "errors",
+   "depth": "common"
+  },
+  {
+   "name": "thiserror",
+   "aliases": [
+    "this error"
+   ],
+   "sub_kind": "errors",
+   "depth": "common"
+  },
+  {
+   "name": "eyre",
+   "aliases": [],
+   "sub_kind": "errors",
+   "depth": "mid"
+  },
+  {
+   "name": "color-eyre",
+   "aliases": [
+    "color eyre"
+   ],
+   "sub_kind": "errors",
+   "depth": "deep"
+  },
+  {
+   "name": "snafu",
+   "aliases": [],
+   "sub_kind": "errors",
+   "depth": "deep"
+  },
+  {
+   "name": "miette",
+   "aliases": [],
+   "sub_kind": "errors",
+   "depth": "deep"
+  },
+  {
+   "name": "failure",
+   "aliases": [],
+   "sub_kind": "errors",
+   "depth": "deep"
+  },
+  {
+   "name": "log",
+   "aliases": [
+    "log crate"
+   ],
+   "sub_kind": "logging and tracing",
+   "depth": "common"
+  },
+  {
+   "name": "env_logger",
+   "aliases": [
+    "env logger"
+   ],
+   "sub_kind": "logging and tracing",
+   "depth": "common"
+  },
+  {
+   "name": "tracing",
+   "aliases": [],
+   "sub_kind": "logging and tracing",
+   "depth": "common"
+  },
+  {
+   "name": "tracing-subscriber",
+   "aliases": [
+    "tracing subscriber"
+   ],
+   "sub_kind": "logging and tracing",
+   "depth": "mid"
+  },
+  {
+   "name": "slog",
+   "aliases": [],
+   "sub_kind": "logging and tracing",
+   "depth": "mid"
+  },
+  {
+   "name": "fern",
+   "aliases": [],
+   "sub_kind": "logging and tracing",
+   "depth": "deep"
+  },
+  {
+   "name": "flexi_logger",
+   "aliases": [
+    "flexi logger"
+   ],
+   "sub_kind": "logging and tracing",
+   "depth": "deep"
+  },
+  {
+   "name": "log4rs",
+   "aliases": [],
+   "sub_kind": "logging and tracing",
+   "depth": "deep"
+  },
+  {
+   "name": "tracing-core",
+   "aliases": [
+    "tracing core"
+   ],
+   "sub_kind": "logging and tracing",
+   "depth": "deep"
+  },
+  {
+   "name": "rayon",
+   "aliases": [
+    "Rayon"
+   ],
+   "sub_kind": "parallelism and concurrency",
+   "depth": "common"
+  },
+  {
+   "name": "crossbeam",
+   "aliases": [],
+   "sub_kind": "parallelism and concurrency",
+   "depth": "common"
+  },
+  {
+   "name": "parking_lot",
+   "aliases": [
+    "parking lot"
+   ],
+   "sub_kind": "parallelism and concurrency",
+   "depth": "mid"
+  },
+  {
+   "name": "crossbeam-channel",
+   "aliases": [
+    "crossbeam channel"
+   ],
+   "sub_kind": "parallelism and concurrency",
+   "depth": "mid"
+  },
+  {
+   "name": "dashmap",
+   "aliases": [],
+   "sub_kind": "parallelism and concurrency",
+   "depth": "mid"
+  },
+  {
+   "name": "flume",
+   "aliases": [],
+   "sub_kind": "parallelism and concurrency",
+   "depth": "deep"
+  },
+  {
+   "name": "crossbeam-epoch",
+   "aliases": [
+    "crossbeam epoch"
+   ],
+   "sub_kind": "parallelism and concurrency",
+   "depth": "deep"
+  },
+  {
+   "name": "rayon-core",
+   "aliases": [
+    "rayon core"
+   ],
+   "sub_kind": "parallelism and concurrency",
+   "depth": "deep"
+  },
+  {
+   "name": "loom",
+   "aliases": [],
+   "sub_kind": "parallelism and concurrency",
+   "depth": "deep"
+  },
+  {
+   "name": "arc-swap",
+   "aliases": [
+    "arc swap"
+   ],
+   "sub_kind": "parallelism and concurrency",
+   "depth": "deep"
+  },
+  {
+   "name": "rand",
+   "aliases": [],
+   "sub_kind": "randomness",
+   "depth": "common"
+  },
+  {
+   "name": "fastrand",
+   "aliases": [
+    "fast rand"
+   ],
+   "sub_kind": "randomness",
+   "depth": "mid"
+  },
+  {
+   "name": "rand_core",
+   "aliases": [
+    "rand core"
+   ],
+   "sub_kind": "randomness",
+   "depth": "mid"
+  },
+  {
+   "name": "getrandom",
+   "aliases": [
+    "get random"
+   ],
+   "sub_kind": "randomness",
+   "depth": "mid"
+  },
+  {
+   "name": "rand_chacha",
+   "aliases": [
+    "rand chacha"
+   ],
+   "sub_kind": "randomness",
+   "depth": "deep"
+  },
+  {
+   "name": "rand_distr",
+   "aliases": [
+    "rand distr"
+   ],
+   "sub_kind": "randomness",
+   "depth": "deep"
+  },
+  {
+   "name": "nanorand",
+   "aliases": [],
+   "sub_kind": "randomness",
+   "depth": "deep"
+  },
+  {
+   "name": "oorandom",
+   "aliases": [],
+   "sub_kind": "randomness",
+   "depth": "deep"
+  },
+  {
+   "name": "regex",
+   "aliases": [],
+   "sub_kind": "parsing",
+   "depth": "common"
+  },
+  {
+   "name": "nom",
+   "aliases": [],
+   "sub_kind": "parsing",
+   "depth": "common"
+  },
+  {
+   "name": "syn",
+   "aliases": [],
+   "sub_kind": "parsing",
+   "depth": "common"
+  },
+  {
+   "name": "quote",
+   "aliases": [],
+   "sub_kind": "parsing",
+   "depth": "common"
+  },
+  {
+   "name": "pest",
+   "aliases": [],
+   "sub_kind": "parsing",
+   "depth": "mid"
+  },
+  {
+   "name": "chumsky",
+   "aliases": [],
+   "sub_kind": "parsing",
+   "depth": "mid"
+  },
+  {
+   "name": "winnow",
+   "aliases": [],
+   "sub_kind": "parsing",
+   "depth": "mid"
+  },
+  {
+   "name": "proc-macro2",
+   "aliases": [
+    "proc macro2"
+   ],
+   "sub_kind": "parsing",
+   "depth": "mid"
+  },
+  {
+   "name": "lalrpop",
+   "aliases": [],
+   "sub_kind": "parsing",
+   "depth": "deep"
+  },
+  {
+   "name": "logos",
+   "aliases": [],
+   "sub_kind": "parsing",
+   "depth": "deep"
+  },
+  {
+   "name": "combine",
+   "aliases": [],
+   "sub_kind": "parsing",
+   "depth": "deep"
+  },
+  {
+   "name": "tree-sitter",
+   "aliases": [
+    "tree sitter"
+   ],
+   "sub_kind": "parsing",
+   "depth": "deep"
+  },
+  {
+   "name": "wasmparser",
+   "aliases": [
+    "wasm parser"
+   ],
+   "sub_kind": "parsing",
+   "depth": "deep"
+  },
+  {
+   "name": "itertools",
+   "aliases": [],
+   "sub_kind": "data structures and numerics",
+   "depth": "common"
+  },
+  {
+   "name": "bytes",
+   "aliases": [],
+   "sub_kind": "data structures and numerics",
+   "depth": "common"
+  },
+  {
+   "name": "smallvec",
+   "aliases": [
+    "small vec"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "common"
+  },
+  {
+   "name": "indexmap",
+   "aliases": [
+    "index map"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "common"
+  },
+  {
+   "name": "once_cell",
+   "aliases": [
+    "once cell"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "common"
+  },
+  {
+   "name": "lazy_static",
+   "aliases": [
+    "lazy static"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "common"
+  },
+  {
+   "name": "chrono",
+   "aliases": [],
+   "sub_kind": "data structures and numerics",
+   "depth": "common"
+  },
+  {
+   "name": "bitflags",
+   "aliases": [
+    "bit flags"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "common"
+  },
+  {
+   "name": "petgraph",
+   "aliases": [
+    "pet graph"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "mid"
+  },
+  {
+   "name": "ndarray",
+   "aliases": [
+    "nd array"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "mid"
+  },
+  {
+   "name": "arrayvec",
+   "aliases": [
+    "array vec"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "mid"
+  },
+  {
+   "name": "slab",
+   "aliases": [],
+   "sub_kind": "data structures and numerics",
+   "depth": "mid"
+  },
+  {
+   "name": "hashbrown",
+   "aliases": [
+    "hash brown"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "mid"
+  },
+  {
+   "name": "nalgebra",
+   "aliases": [],
+   "sub_kind": "data structures and numerics",
+   "depth": "mid"
+  },
+  {
+   "name": "roaring",
+   "aliases": [
+    "roaring bitmap"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "deep"
+  },
+  {
+   "name": "tinyvec",
+   "aliases": [
+    "tiny vec"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "deep"
+  },
+  {
+   "name": "bitvec",
+   "aliases": [
+    "bit vec"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "deep"
+  },
+  {
+   "name": "im",
+   "aliases": [
+    "im-rs"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "deep"
+  },
+  {
+   "name": "ordered-float",
+   "aliases": [
+    "ordered float"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "deep"
+  },
+  {
+   "name": "ahash",
+   "aliases": [
+    "a hash"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "deep"
+  },
+  {
+   "name": "fxhash",
+   "aliases": [
+    "fx hash"
+   ],
+   "sub_kind": "data structures and numerics",
+   "depth": "deep"
+  }
+ ]
+}

@@ -3,7 +3,7 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a display technology",
  "probe_size": 60,
- "head_how": "32 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "31 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "OLED",
   "AMOLED",
@@ -29,7 +29,6 @@
   "CRT",
   "VFD",
   "Trinitron",
-  "Vector display",
   "Numitron",
   "Magic eye tube",
   "DLP",
@@ -42,11 +41,10 @@
   "Mini-LED",
   "Super AMOLED",
   "LED-backlit LCD",
-  "Vector display",
   "Numitron",
   "Nipkow disk"
  ],
- "share": 0.812,
+ "share": 0.839,
  "all_share": 0.8,
  "probe": [
   {

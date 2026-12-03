@@ -1,0 +1,596 @@
+{
+ "cid": "concurrency-control-protocol",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a concurrency control protocol",
+ "probe_size": 63,
+ "head_how": "2 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Optimistic concurrency control",
+  "Multiversion concurrency control",
+  "Two-phase locking",
+  "Strict two-phase locking",
+  "Conservative two-phase locking",
+  "Rigorous two-phase locking",
+  "Strong strict two-phase locking",
+  "Snapshot isolation"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.778,
+ "probe": [
+  {
+   "name": "Two-phase locking",
+   "aliases": [
+    "2PL",
+    "two phase locking",
+    "basic 2PL"
+   ],
+   "sub_kind": "Two-phase locking family",
+   "depth": "common"
+  },
+  {
+   "name": "Strict two-phase locking",
+   "aliases": [
+    "strict 2PL",
+    "S2PL",
+    "strict two phase locking"
+   ],
+   "sub_kind": "Two-phase locking family",
+   "depth": "common"
+  },
+  {
+   "name": "Conservative two-phase locking",
+   "aliases": [
+    "conservative 2PL",
+    "static 2PL",
+    "static two-phase locking",
+    "C2PL"
+   ],
+   "sub_kind": "Two-phase locking family",
+   "depth": "common"
+  },
+  {
+   "name": "Rigorous two-phase locking",
+   "aliases": [
+    "rigorous 2PL",
+    "rigorous two phase locking"
+   ],
+   "sub_kind": "Two-phase locking family",
+   "depth": "mid"
+  },
+  {
+   "name": "Strong strict two-phase locking",
+   "aliases": [
+    "strong strict 2PL",
+    "SS2PL",
+    "strongly strict 2PL"
+   ],
+   "sub_kind": "Two-phase locking family",
+   "depth": "mid"
+  },
+  {
+   "name": "Multiple granularity locking",
+   "aliases": [
+    "multigranularity locking",
+    "hierarchical locking",
+    "granular locking",
+    "intention locking"
+   ],
+   "sub_kind": "Two-phase locking family",
+   "depth": "mid"
+  },
+  {
+   "name": "Multiversion two-phase locking",
+   "aliases": [
+    "MV2PL",
+    "multiversion 2PL"
+   ],
+   "sub_kind": "Two-phase locking family",
+   "depth": "mid"
+  },
+  {
+   "name": "Two-version two-phase locking",
+   "aliases": [
+    "2V2PL",
+    "two-version 2PL"
+   ],
+   "sub_kind": "Two-phase locking family",
+   "depth": "deep"
+  },
+  {
+   "name": "Altruistic locking",
+   "aliases": [
+    "altruistic locking protocol"
+   ],
+   "sub_kind": "Two-phase locking family",
+   "depth": "deep"
+  },
+  {
+   "name": "Ordered shared locks",
+   "aliases": [
+    "ordered sharing"
+   ],
+   "sub_kind": "Two-phase locking family",
+   "depth": "deep"
+  },
+  {
+   "name": "Lock coupling",
+   "aliases": [
+    "latch coupling",
+    "latch crabbing",
+    "crabbing",
+    "hand-over-hand locking"
+   ],
+   "sub_kind": "Tree and page latching",
+   "depth": "mid"
+  },
+  {
+   "name": "Lehman–Yao B-link protocol",
+   "aliases": [
+    "B-link tree",
+    "B-link protocol",
+    "Lehman-Yao",
+    "Lehman Yao",
+    "blink tree"
+   ],
+   "sub_kind": "Tree and page latching",
+   "depth": "mid"
+  },
+  {
+   "name": "Tree protocol",
+   "aliases": [
+    "tree locking protocol",
+    "tree locking"
+   ],
+   "sub_kind": "Tree and page latching",
+   "depth": "mid"
+  },
+  {
+   "name": "Silberschatz–Kedem tree locking",
+   "aliases": [
+    "Silberschatz-Kedem",
+    "Silberschatz Kedem protocol"
+   ],
+   "sub_kind": "Tree and page latching",
+   "depth": "deep"
+  },
+  {
+   "name": "Bayer–Schkolnick B-tree locking",
+   "aliases": [
+    "Bayer-Schkolnick",
+    "Bayer Schkolnick",
+    "Bayer and Schkolnick"
+   ],
+   "sub_kind": "Tree and page latching",
+   "depth": "deep"
+  },
+  {
+   "name": "Optimistic lock coupling",
+   "aliases": [
+    "OLC",
+    "optimistic latch coupling"
+   ],
+   "sub_kind": "Tree and page latching",
+   "depth": "deep"
+  },
+  {
+   "name": "ARIES/IM",
+   "aliases": [
+    "ARIES IM",
+    "ARIES index management"
+   ],
+   "sub_kind": "Tree and page latching",
+   "depth": "deep"
+  },
+  {
+   "name": "Wound-wait",
+   "aliases": [
+    "wound wait",
+    "wound-wait scheme"
+   ],
+   "sub_kind": "Deadlock-handling rules",
+   "depth": "common"
+  },
+  {
+   "name": "Wait-die",
+   "aliases": [
+    "wait die",
+    "wait-die scheme"
+   ],
+   "sub_kind": "Deadlock-handling rules",
+   "depth": "common"
+  },
+  {
+   "name": "No-wait",
+   "aliases": [
+    "no wait",
+    "NO_WAIT",
+    "no-wait 2PL"
+   ],
+   "sub_kind": "Deadlock-handling rules",
+   "depth": "mid"
+  },
+  {
+   "name": "Cautious waiting",
+   "aliases": [
+    "cautious wait"
+   ],
+   "sub_kind": "Deadlock-handling rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Wait-depth limited",
+   "aliases": [
+    "WDL",
+    "wait depth limited"
+   ],
+   "sub_kind": "Deadlock-handling rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Predicate locking",
+   "aliases": [
+    "predicate locks",
+    "predicate lock"
+   ],
+   "sub_kind": "Predicate and key-range locking",
+   "depth": "common"
+  },
+  {
+   "name": "Next-key locking",
+   "aliases": [
+    "next key locking",
+    "next-key lock"
+   ],
+   "sub_kind": "Predicate and key-range locking",
+   "depth": "mid"
+  },
+  {
+   "name": "Key-range locking",
+   "aliases": [
+    "key range locking",
+    "range locking",
+    "index-range locking"
+   ],
+   "sub_kind": "Predicate and key-range locking",
+   "depth": "mid"
+  },
+  {
+   "name": "Precision locking",
+   "aliases": [
+    "precision locks"
+   ],
+   "sub_kind": "Predicate and key-range locking",
+   "depth": "deep"
+  },
+  {
+   "name": "ARIES/KVL",
+   "aliases": [
+    "ARIES KVL",
+    "key-value locking"
+   ],
+   "sub_kind": "Predicate and key-range locking",
+   "depth": "deep"
+  },
+  {
+   "name": "Orthogonal key-value locking",
+   "aliases": [
+    "orthogonal key value locking"
+   ],
+   "sub_kind": "Predicate and key-range locking",
+   "depth": "deep"
+  },
+  {
+   "name": "Timestamp ordering",
+   "aliases": [
+    "basic timestamp ordering",
+    "TO protocol",
+    "timestamp ordering protocol",
+    "timestamp-based concurrency control"
+   ],
+   "sub_kind": "Timestamp ordering",
+   "depth": "common"
+  },
+  {
+   "name": "Thomas write rule",
+   "aliases": [
+    "Thomas's write rule",
+    "Thomas rule"
+   ],
+   "sub_kind": "Timestamp ordering",
+   "depth": "common"
+  },
+  {
+   "name": "Multiversion timestamp ordering",
+   "aliases": [
+    "MVTO",
+    "Reed's multiversion timestamping",
+    "multiversion timestamping"
+   ],
+   "sub_kind": "Timestamp ordering",
+   "depth": "mid"
+  },
+  {
+   "name": "Serialization graph testing",
+   "aliases": [
+    "SGT",
+    "serialization graph certifier",
+    "serialization graph test"
+   ],
+   "sub_kind": "Timestamp ordering",
+   "depth": "mid"
+  },
+  {
+   "name": "Commitment ordering",
+   "aliases": [
+    "CO protocol",
+    "commit ordering"
+   ],
+   "sub_kind": "Timestamp ordering",
+   "depth": "mid"
+  },
+  {
+   "name": "Conservative timestamp ordering",
+   "aliases": [
+    "conservative TO"
+   ],
+   "sub_kind": "Timestamp ordering",
+   "depth": "deep"
+  },
+  {
+   "name": "MaaT",
+   "aliases": [
+    "MaaT protocol",
+    "dynamic timestamp allocation"
+   ],
+   "sub_kind": "Timestamp ordering",
+   "depth": "deep"
+  },
+  {
+   "name": "Sundial",
+   "aliases": [
+    "Sundial concurrency control"
+   ],
+   "sub_kind": "Timestamp ordering",
+   "depth": "deep"
+  },
+  {
+   "name": "Optimistic concurrency control",
+   "aliases": [
+    "OCC",
+    "optimistic CC",
+    "validation-based protocol"
+   ],
+   "sub_kind": "Optimistic protocols",
+   "depth": "common"
+  },
+  {
+   "name": "Silo",
+   "aliases": [
+    "Silo OCC",
+    "Silo database"
+   ],
+   "sub_kind": "Optimistic protocols",
+   "depth": "common"
+  },
+  {
+   "name": "Kung–Robinson optimistic concurrency control",
+   "aliases": [
+    "Kung-Robinson",
+    "Kung Robinson OCC",
+    "Kung and Robinson"
+   ],
+   "sub_kind": "Optimistic protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "Hekaton optimistic MVCC",
+   "aliases": [
+    "Hekaton",
+    "Hekaton MVCC",
+    "SQL Server Hekaton"
+   ],
+   "sub_kind": "Optimistic protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "TicToc",
+   "aliases": [
+    "TicToc OCC"
+   ],
+   "sub_kind": "Optimistic protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "MOCC",
+   "aliases": [
+    "mixed optimistic concurrency control"
+   ],
+   "sub_kind": "Optimistic protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "FOEDUS",
+   "aliases": [
+    "FOEDUS OCC",
+    "master-tree OCC"
+   ],
+   "sub_kind": "Optimistic protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Multiversion concurrency control",
+   "aliases": [
+    "MVCC",
+    "multi-version concurrency control",
+    "multiversion CC"
+   ],
+   "sub_kind": "Multiversion protocols",
+   "depth": "common"
+  },
+  {
+   "name": "Snapshot isolation",
+   "aliases": [
+    "SI",
+    "snapshot isolation protocol"
+   ],
+   "sub_kind": "Multiversion protocols",
+   "depth": "common"
+  },
+  {
+   "name": "Serializable snapshot isolation",
+   "aliases": [
+    "SSI",
+    "PostgreSQL SSI",
+    "serializable SI"
+   ],
+   "sub_kind": "Multiversion protocols",
+   "depth": "common"
+  },
+  {
+   "name": "HyPer MVCC",
+   "aliases": [
+    "HyPer multiversion",
+    "HyPer"
+   ],
+   "sub_kind": "Multiversion protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "Cicada",
+   "aliases": [
+    "Cicada MVCC"
+   ],
+   "sub_kind": "Multiversion protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Serial safety net",
+   "aliases": [
+    "SSN",
+    "ERMIA SSN"
+   ],
+   "sub_kind": "Multiversion protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Write snapshot isolation",
+   "aliases": [
+    "WSI",
+    "write-snapshot isolation"
+   ],
+   "sub_kind": "Multiversion protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Parallel snapshot isolation",
+   "aliases": [
+    "PSI",
+    "Walter PSI"
+   ],
+   "sub_kind": "Multiversion protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Generalized snapshot isolation",
+   "aliases": [
+    "GSI",
+    "generalised snapshot isolation"
+   ],
+   "sub_kind": "Multiversion protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "Calvin",
+   "aliases": [
+    "Calvin protocol",
+    "Calvin database"
+   ],
+   "sub_kind": "Deterministic and transactional-memory protocols",
+   "depth": "common"
+  },
+  {
+   "name": "TL2",
+   "aliases": [
+    "Transactional Locking II",
+    "transactional locking 2"
+   ],
+   "sub_kind": "Deterministic and transactional-memory protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "NOrec",
+   "aliases": [
+    "NOrec STM",
+    "no ownership records"
+   ],
+   "sub_kind": "Deterministic and transactional-memory protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "TinySTM",
+   "aliases": [
+    "tiny STM"
+   ],
+   "sub_kind": "Deterministic and transactional-memory protocols",
+   "depth": "mid"
+  },
+  {
+   "name": "SwissTM",
+   "aliases": [
+    "Swiss TM"
+   ],
+   "sub_kind": "Deterministic and transactional-memory protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "DSTM",
+   "aliases": [
+    "dynamic software transactional memory"
+   ],
+   "sub_kind": "Deterministic and transactional-memory protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "BOHM",
+   "aliases": [
+    "Bohm",
+    "BOHM multiversion"
+   ],
+   "sub_kind": "Deterministic and transactional-memory protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "RingSTM",
+   "aliases": [
+    "Ring STM"
+   ],
+   "sub_kind": "Deterministic and transactional-memory protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "LSA",
+   "aliases": [
+    "lazy snapshot algorithm"
+   ],
+   "sub_kind": "Deterministic and transactional-memory protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "McRT-STM",
+   "aliases": [
+    "McRT STM"
+   ],
+   "sub_kind": "Deterministic and transactional-memory protocols",
+   "depth": "deep"
+  },
+  {
+   "name": "QueCC",
+   "aliases": [
+    "queue-oriented control"
+   ],
+   "sub_kind": "Deterministic and transactional-memory protocols",
+   "depth": "deep"
+  }
+ ]
+}

@@ -3,7 +3,7 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a network protocol",
  "probe_size": 60,
- "head_how": "40 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "38 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "TCP",
   "UDP",
@@ -31,7 +31,6 @@
   "Kerberos",
   "Ethernet",
   "PPP",
-  "GRE",
   "L2TP",
   "PPPoE",
   "Token Ring",
@@ -42,16 +41,14 @@
   "IS-IS",
   "RIP",
   "EIGRP",
-  "HELLO",
   "AppleTalk",
   "IPX"
  ],
  "head_missing": [
   "RTSP",
-  "Token Ring",
-  "HELLO"
+  "Token Ring"
  ],
- "share": 0.925,
+ "share": 0.947,
  "all_share": 0.9,
  "probe": [
   {

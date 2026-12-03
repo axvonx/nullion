@@ -3,7 +3,7 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a network protocol",
  "probe_size": 97,
- "head_how": "66 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "65 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "TCP",
   "UDP",
@@ -47,7 +47,6 @@
   "Ethernet",
   "ARP",
   "PPP",
-  "GRE",
   "IPsec",
   "L2TP",
   "Wi-Fi",
@@ -79,7 +78,7 @@
   "Token Ring",
   "RIPng"
  ],
- "share": 0.924,
+ "share": 0.923,
  "all_share": 0.897,
  "probe": [
   {

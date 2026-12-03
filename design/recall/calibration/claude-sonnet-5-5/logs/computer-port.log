@@ -1,0 +1,26 @@
+--- sonnet call, 51s, exit 0, prompt 8788 chars, stdout 8219 chars
+"deep"},
+{"name":"12VHPWR","aliases":["16-pin PCIe power","12V-2x6","12VHPWR connector"],"depth":"deep"}
+],
+"sources":[
+{"kind":"wiki","ref":"Category:Mains power connectors","why":"mains plugs and IEC couplers"},
+{"kind":"wiki","ref":"Category:Electrical connectors","why":"power connector articles"}
+]},
+{"name":"universal and proprietary","answers":[
+{"name":"USB-A","aliases":["USB Type-A","USB A","Type-A","USB port","USB"],"depth":"off-by-one"},
+{"name":"USB-C","aliases":["USB Type-C","Type-C","USB C"],"depth":"npe"},
+{"name":"Lightning","aliases":["Apple Lightning","Lightning connector","Lightning port"],"depth":"npe"},
+{"name":"Thunderbolt","aliases":["Thunderbolt port","Thunderbolt 3","Thunderbolt 4","Light Peak"],"depth":"npe"},
+{"name":"FireWire","aliases":["IEEE 1394","FireWire 400","FireWire 800","i.LINK","1394"],"depth":"npe"},
+{"name":"Micro-USB","aliases":["Micro USB","micro-B","Micro-B USB"],"depth":"mid"},
+{"name":"Mini-USB","aliases":["Mini USB","mini-B"],"depth":"mid"},
+{"name":"USB-B","aliases":["USB Type-B","Type-B","USB printer port"],"depth":"mid"},
+{"name":"Apple 30-pin dock connector","aliases":["30-pin connector","Dock connector","iPod dock connector"],"depth":"deep"},
+{"name":"Surface Connect","aliases":["Microsoft Surface Connect","Surface charging port"],"depth":"deep"}
+],
+"sources":[
+{"kind":"wiki","ref":"Category:Computer connectors","why":"USB, FireWire and others"},
+{"kind":"wiki","ref":"Category:Serial buses","why":"USB and 1394 articles"}
+]}
+]}
+stderr: usage: 5152 in, 7947 out

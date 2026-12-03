@@ -3,7 +3,7 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name an instruction set architecture",
  "probe_size": 59,
- "head_how": "36 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "34 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "x86",
   "x86-64",
@@ -20,7 +20,6 @@
   "Intel i860",
   "IA-64",
   "TI C6000",
-  "Elbrus",
   "LC-3",
   "6502",
   "Z80",
@@ -39,17 +38,15 @@
   "CDC 6600",
   "Clipper",
   "Xtensa",
-  "Hexagon",
   "Epiphany"
  ],
  "head_missing": [
-  "Elbrus",
   "LC-3",
   "eZ80",
   "TMS9900",
   "CDC 6600"
  ],
- "share": 0.861,
+ "share": 0.882,
  "all_share": 0.814,
  "probe": [
   {

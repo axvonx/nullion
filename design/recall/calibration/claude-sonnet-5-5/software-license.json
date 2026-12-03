@@ -1,0 +1,782 @@
+{
+ "cid": "software-license",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a software license",
+ "probe_size": 80,
+ "head_how": "37 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "MIT",
+  "Apache-2.0",
+  "BSD-3-Clause",
+  "BSD-2-Clause",
+  "ISC",
+  "Zlib",
+  "Boost-1.0",
+  "X11",
+  "PostgreSQL",
+  "OpenSSL",
+  "BSD-4-Clause",
+  "curl",
+  "Ruby",
+  "W3C",
+  "GPL-3.0",
+  "GPL-2.0",
+  "LGPL-2.1",
+  "LGPL-3.0",
+  "AGPL-3.0",
+  "MPL-2.0",
+  "MS-PL",
+  "GPL-1.0",
+  "MS-RL",
+  "Unlicense",
+  "CC0-1.0",
+  "WTFPL",
+  "0BSD",
+  "MIT-0",
+  "SSPL-1.0",
+  "BUSL-1.1",
+  "Commons Clause",
+  "Vim",
+  "NTP",
+  "Sendmail",
+  "JSON",
+  "Zed",
+  "Intel"
+ ],
+ "head_missing": [
+  "Commons Clause"
+ ],
+ "share": 0.973,
+ "all_share": 0.963,
+ "probe": [
+  {
+   "name": "MIT",
+   "aliases": [
+    "MIT License",
+    "Expat",
+    "MIT/X11"
+   ],
+   "sub_kind": "permissive",
+   "depth": "common"
+  },
+  {
+   "name": "Apache-2.0",
+   "aliases": [
+    "Apache License 2.0",
+    "Apache 2",
+    "Apache License",
+    "ASL 2.0"
+   ],
+   "sub_kind": "permissive",
+   "depth": "common"
+  },
+  {
+   "name": "BSD-3-Clause",
+   "aliases": [
+    "BSD 3-Clause",
+    "New BSD",
+    "Modified BSD",
+    "BSD License",
+    "3-clause BSD"
+   ],
+   "sub_kind": "permissive",
+   "depth": "common"
+  },
+  {
+   "name": "BSD-2-Clause",
+   "aliases": [
+    "BSD 2-Clause",
+    "Simplified BSD",
+    "FreeBSD License",
+    "2-clause BSD"
+   ],
+   "sub_kind": "permissive",
+   "depth": "common"
+  },
+  {
+   "name": "ISC",
+   "aliases": [
+    "ISC License",
+    "Internet Systems Consortium License"
+   ],
+   "sub_kind": "permissive",
+   "depth": "common"
+  },
+  {
+   "name": "Zlib",
+   "aliases": [
+    "zlib License",
+    "zlib/libpng"
+   ],
+   "sub_kind": "permissive",
+   "depth": "common"
+  },
+  {
+   "name": "Boost-1.0",
+   "aliases": [
+    "BSL-1.0",
+    "Boost Software License",
+    "Boost License"
+   ],
+   "sub_kind": "permissive",
+   "depth": "mid"
+  },
+  {
+   "name": "X11",
+   "aliases": [
+    "X11 License",
+    "X Consortium License"
+   ],
+   "sub_kind": "permissive",
+   "depth": "mid"
+  },
+  {
+   "name": "PostgreSQL",
+   "aliases": [
+    "PostgreSQL License"
+   ],
+   "sub_kind": "permissive",
+   "depth": "mid"
+  },
+  {
+   "name": "Python-2.0",
+   "aliases": [
+    "PSF License",
+    "Python Software Foundation License"
+   ],
+   "sub_kind": "permissive",
+   "depth": "mid"
+  },
+  {
+   "name": "OpenSSL",
+   "aliases": [
+    "OpenSSL License"
+   ],
+   "sub_kind": "permissive",
+   "depth": "mid"
+  },
+  {
+   "name": "BSD-4-Clause",
+   "aliases": [
+    "BSD 4-Clause",
+    "Original BSD License",
+    "Advertising clause BSD"
+   ],
+   "sub_kind": "permissive",
+   "depth": "mid"
+  },
+  {
+   "name": "Apache-1.1",
+   "aliases": [
+    "Apache License 1.1"
+   ],
+   "sub_kind": "permissive",
+   "depth": "mid"
+  },
+  {
+   "name": "Unicode-3.0",
+   "aliases": [
+    "Unicode License",
+    "Unicode License v3"
+   ],
+   "sub_kind": "permissive",
+   "depth": "deep"
+  },
+  {
+   "name": "curl",
+   "aliases": [
+    "curl License",
+    "cURL License"
+   ],
+   "sub_kind": "permissive",
+   "depth": "deep"
+  },
+  {
+   "name": "Libpng",
+   "aliases": [
+    "libpng License",
+    "libpng-2.0"
+   ],
+   "sub_kind": "permissive",
+   "depth": "deep"
+  },
+  {
+   "name": "FTL",
+   "aliases": [
+    "FreeType Project License",
+    "FreeType License"
+   ],
+   "sub_kind": "permissive",
+   "depth": "deep"
+  },
+  {
+   "name": "IJG",
+   "aliases": [
+    "Independent JPEG Group License",
+    "IJG License"
+   ],
+   "sub_kind": "permissive",
+   "depth": "deep"
+  },
+  {
+   "name": "NCSA",
+   "aliases": [
+    "University of Illinois/NCSA Open Source License",
+    "NCSA Open Source License"
+   ],
+   "sub_kind": "permissive",
+   "depth": "deep"
+  },
+  {
+   "name": "AFL-3.0",
+   "aliases": [
+    "Academic Free License",
+    "Academic Free License 3.0"
+   ],
+   "sub_kind": "permissive",
+   "depth": "deep"
+  },
+  {
+   "name": "Ruby",
+   "aliases": [
+    "Ruby License"
+   ],
+   "sub_kind": "permissive",
+   "depth": "deep"
+  },
+  {
+   "name": "PHP-3.01",
+   "aliases": [
+    "PHP License",
+    "PHP License 3.01"
+   ],
+   "sub_kind": "permissive",
+   "depth": "deep"
+  },
+  {
+   "name": "W3C",
+   "aliases": [
+    "W3C Software License",
+    "W3C License"
+   ],
+   "sub_kind": "permissive",
+   "depth": "deep"
+  },
+  {
+   "name": "HPND",
+   "aliases": [
+    "Historical Permission Notice and Disclaimer"
+   ],
+   "sub_kind": "permissive",
+   "depth": "deep"
+  },
+  {
+   "name": "Libtiff",
+   "aliases": [
+    "libtiff License"
+   ],
+   "sub_kind": "permissive",
+   "depth": "deep"
+  },
+  {
+   "name": "GPL-3.0",
+   "aliases": [
+    "GNU General Public License v3",
+    "GPLv3",
+    "GPL 3",
+    "GNU GPL 3",
+    "GPL-3.0-only"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "common"
+  },
+  {
+   "name": "GPL-2.0",
+   "aliases": [
+    "GNU General Public License v2",
+    "GPLv2",
+    "GPL 2",
+    "GNU GPL 2",
+    "GPL-2.0-only"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "common"
+  },
+  {
+   "name": "LGPL-2.1",
+   "aliases": [
+    "GNU Lesser General Public License 2.1",
+    "LGPLv2.1",
+    "LGPL 2.1",
+    "LGPL-2.1-only"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "common"
+  },
+  {
+   "name": "LGPL-3.0",
+   "aliases": [
+    "GNU Lesser General Public License v3",
+    "LGPLv3",
+    "LGPL 3",
+    "LGPL-3.0-only"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "common"
+  },
+  {
+   "name": "AGPL-3.0",
+   "aliases": [
+    "GNU Affero General Public License",
+    "AGPLv3",
+    "Affero GPL",
+    "AGPL-3.0-only"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "common"
+  },
+  {
+   "name": "MPL-2.0",
+   "aliases": [
+    "Mozilla Public License 2.0",
+    "Mozilla Public License",
+    "MPL 2.0"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "common"
+  },
+  {
+   "name": "EPL-2.0",
+   "aliases": [
+    "Eclipse Public License 2.0",
+    "Eclipse Public License"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "mid"
+  },
+  {
+   "name": "EPL-1.0",
+   "aliases": [
+    "Eclipse Public License 1.0"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "mid"
+  },
+  {
+   "name": "CDDL-1.0",
+   "aliases": [
+    "Common Development and Distribution License",
+    "CDDL"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "mid"
+  },
+  {
+   "name": "MS-PL",
+   "aliases": [
+    "Microsoft Public License",
+    "Ms-PL"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "mid"
+  },
+  {
+   "name": "Artistic-2.0",
+   "aliases": [
+    "Artistic License 2.0",
+    "Artistic License"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "mid"
+  },
+  {
+   "name": "GPL-1.0",
+   "aliases": [
+    "GNU General Public License v1",
+    "GPLv1",
+    "GPL 1"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "deep"
+  },
+  {
+   "name": "MPL-1.1",
+   "aliases": [
+    "Mozilla Public License 1.1"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "deep"
+  },
+  {
+   "name": "NPL-1.1",
+   "aliases": [
+    "Netscape Public License",
+    "Netscape Public License 1.1"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "deep"
+  },
+  {
+   "name": "CPL-1.0",
+   "aliases": [
+    "Common Public License",
+    "Common Public License 1.0"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "deep"
+  },
+  {
+   "name": "MS-RL",
+   "aliases": [
+    "Microsoft Reciprocal License",
+    "Ms-RL"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "deep"
+  },
+  {
+   "name": "OSL-3.0",
+   "aliases": [
+    "Open Software License",
+    "Open Software License 3.0"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "deep"
+  },
+  {
+   "name": "EUPL-1.2",
+   "aliases": [
+    "European Union Public License",
+    "EUPL"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "deep"
+  },
+  {
+   "name": "CECILL-2.1",
+   "aliases": [
+    "CeCILL",
+    "CeCILL License"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "deep"
+  },
+  {
+   "name": "Sleepycat",
+   "aliases": [
+    "Sleepycat License",
+    "Berkeley DB License"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "deep"
+  },
+  {
+   "name": "RPL-1.5",
+   "aliases": [
+    "Reciprocal Public License",
+    "Reciprocal Public License 1.5"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "deep"
+  },
+  {
+   "name": "APSL-2.0",
+   "aliases": [
+    "Apple Public Source License",
+    "Apple Public Source License 2.0"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "deep"
+  },
+  {
+   "name": "CPAL-1.0",
+   "aliases": [
+    "Common Public Attribution License"
+   ],
+   "sub_kind": "copyleft",
+   "depth": "deep"
+  },
+  {
+   "name": "Unlicense",
+   "aliases": [
+    "The Unlicense",
+    "UNLICENSE"
+   ],
+   "sub_kind": "public-domain dedications and do-what-you-want",
+   "depth": "common"
+  },
+  {
+   "name": "CC0-1.0",
+   "aliases": [
+    "CC0",
+    "Creative Commons Zero",
+    "Creative Commons CC0 1.0"
+   ],
+   "sub_kind": "public-domain dedications and do-what-you-want",
+   "depth": "common"
+  },
+  {
+   "name": "WTFPL",
+   "aliases": [
+    "Do What The Fuck You Want To Public License",
+    "Do What The F*ck You Want To Public License"
+   ],
+   "sub_kind": "public-domain dedications and do-what-you-want",
+   "depth": "common"
+  },
+  {
+   "name": "0BSD",
+   "aliases": [
+    "Zero-Clause BSD",
+    "BSD Zero Clause",
+    "Zero Clause BSD"
+   ],
+   "sub_kind": "public-domain dedications and do-what-you-want",
+   "depth": "mid"
+  },
+  {
+   "name": "MIT-0",
+   "aliases": [
+    "MIT No Attribution",
+    "MIT-0 License"
+   ],
+   "sub_kind": "public-domain dedications and do-what-you-want",
+   "depth": "mid"
+  },
+  {
+   "name": "GLWTPL",
+   "aliases": [
+    "Good Luck With That Public License"
+   ],
+   "sub_kind": "public-domain dedications and do-what-you-want",
+   "depth": "deep"
+  },
+  {
+   "name": "BlueOak-1.0.0",
+   "aliases": [
+    "Blue Oak Model License",
+    "Blue Oak Model License 1.0.0"
+   ],
+   "sub_kind": "public-domain dedications and do-what-you-want",
+   "depth": "deep"
+  },
+  {
+   "name": "SAX-PD",
+   "aliases": [
+    "Sax Public Domain Notice"
+   ],
+   "sub_kind": "public-domain dedications and do-what-you-want",
+   "depth": "deep"
+  },
+  {
+   "name": "PDDL-1.0",
+   "aliases": [
+    "Open Data Commons Public Domain Dedication and License",
+    "ODC PDDL"
+   ],
+   "sub_kind": "public-domain dedications and do-what-you-want",
+   "depth": "deep"
+  },
+  {
+   "name": "NIST-PD",
+   "aliases": [
+    "NIST Public Domain Notice"
+   ],
+   "sub_kind": "public-domain dedications and do-what-you-want",
+   "depth": "deep"
+  },
+  {
+   "name": "SSPL-1.0",
+   "aliases": [
+    "Server Side Public License",
+    "SSPL"
+   ],
+   "sub_kind": "source-available and network-restricted",
+   "depth": "mid"
+  },
+  {
+   "name": "BUSL-1.1",
+   "aliases": [
+    "Business Source License",
+    "BSL 1.1",
+    "Business Source License 1.1"
+   ],
+   "sub_kind": "source-available and network-restricted",
+   "depth": "mid"
+  },
+  {
+   "name": "Elastic-2.0",
+   "aliases": [
+    "Elastic License 2.0",
+    "Elastic License",
+    "ELv2"
+   ],
+   "sub_kind": "source-available and network-restricted",
+   "depth": "mid"
+  },
+  {
+   "name": "Commons Clause",
+   "aliases": [
+    "Commons Clause License Condition",
+    "Commons Clause License"
+   ],
+   "sub_kind": "source-available and network-restricted",
+   "depth": "mid"
+  },
+  {
+   "name": "PolyForm-Noncommercial-1.0.0",
+   "aliases": [
+    "PolyForm Noncommercial",
+    "PolyForm Noncommercial License"
+   ],
+   "sub_kind": "source-available and network-restricted",
+   "depth": "deep"
+  },
+  {
+   "name": "PolyForm-Shield-1.0.0",
+   "aliases": [
+    "PolyForm Shield",
+    "PolyForm Shield License"
+   ],
+   "sub_kind": "source-available and network-restricted",
+   "depth": "deep"
+  },
+  {
+   "name": "FSL-1.1-MIT",
+   "aliases": [
+    "Functional Source License",
+    "FSL",
+    "Functional Source License MIT Future"
+   ],
+   "sub_kind": "source-available and network-restricted",
+   "depth": "deep"
+  },
+  {
+   "name": "Confluent Community License",
+   "aliases": [
+    "Confluent Community",
+    "CCL Confluent"
+   ],
+   "sub_kind": "source-available and network-restricted",
+   "depth": "deep"
+  },
+  {
+   "name": "Beerware",
+   "aliases": [
+    "Beer-ware",
+    "Beerware License",
+    "The Beerware License"
+   ],
+   "sub_kind": "academic, historical and joke",
+   "depth": "mid"
+  },
+  {
+   "name": "Vim",
+   "aliases": [
+    "Vim License",
+    "Charityware"
+   ],
+   "sub_kind": "academic, historical and joke",
+   "depth": "mid"
+  },
+  {
+   "name": "NTP",
+   "aliases": [
+    "NTP License"
+   ],
+   "sub_kind": "academic, historical and joke",
+   "depth": "mid"
+  },
+  {
+   "name": "Sendmail",
+   "aliases": [
+    "Sendmail License"
+   ],
+   "sub_kind": "academic, historical and joke",
+   "depth": "mid"
+  },
+  {
+   "name": "Fair",
+   "aliases": [
+    "Fair License"
+   ],
+   "sub_kind": "academic, historical and joke",
+   "depth": "mid"
+  },
+  {
+   "name": "Spencer-86",
+   "aliases": [
+    "Spencer License 86",
+    "Henry Spencer Regex License"
+   ],
+   "sub_kind": "academic, historical and joke",
+   "depth": "deep"
+  },
+  {
+   "name": "Naumen",
+   "aliases": [
+    "Naumen Public License"
+   ],
+   "sub_kind": "academic, historical and joke",
+   "depth": "deep"
+  },
+  {
+   "name": "Crossword",
+   "aliases": [
+    "Crossword License"
+   ],
+   "sub_kind": "academic, historical and joke",
+   "depth": "deep"
+  },
+  {
+   "name": "Watcom-1.0",
+   "aliases": [
+    "Sybase Open Watcom Public License",
+    "Watcom Public License"
+   ],
+   "sub_kind": "academic, historical and joke",
+   "depth": "deep"
+  },
+  {
+   "name": "JSON",
+   "aliases": [
+    "JSON License",
+    "Good not Evil license"
+   ],
+   "sub_kind": "academic, historical and joke",
+   "depth": "deep"
+  },
+  {
+   "name": "Glulxe",
+   "aliases": [
+    "Glulxe License"
+   ],
+   "sub_kind": "academic, historical and joke",
+   "depth": "deep"
+  },
+  {
+   "name": "Xnet",
+   "aliases": [
+    "X.Net License"
+   ],
+   "sub_kind": "academic, historical and joke",
+   "depth": "deep"
+  },
+  {
+   "name": "Zed",
+   "aliases": [
+    "Zed License"
+   ],
+   "sub_kind": "academic, historical and joke",
+   "depth": "deep"
+  },
+  {
+   "name": "Intel",
+   "aliases": [
+    "Intel Open Source License"
+   ],
+   "sub_kind": "academic, historical and joke",
+   "depth": "deep"
+  }
+ ]
+}

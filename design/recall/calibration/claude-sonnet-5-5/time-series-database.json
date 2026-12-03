@@ -1,0 +1,536 @@
+{
+ "cid": "time-series-database",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a time-series database",
+ "probe_size": 58,
+ "head_how": "5 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "InfluxDB",
+  "Prometheus",
+  "TimescaleDB",
+  "kdb+",
+  "ClickHouse",
+  "Timely",
+  "RRDtool",
+  "Graphite"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.741,
+ "probe": [
+  {
+   "name": "InfluxDB",
+   "aliases": [
+    "Influx",
+    "Influx DB",
+    "InfluxData"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "common"
+  },
+  {
+   "name": "Prometheus",
+   "aliases": [
+    "Prometheus TSDB",
+    "prom"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "common"
+  },
+  {
+   "name": "VictoriaMetrics",
+   "aliases": [
+    "Victoria Metrics",
+    "VM"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "common"
+  },
+  {
+   "name": "QuestDB",
+   "aliases": [
+    "Quest DB"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "common"
+  },
+  {
+   "name": "TDengine",
+   "aliases": [
+    "TAOS",
+    "TAOSData",
+    "Tao Data"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "common"
+  },
+  {
+   "name": "M3DB",
+   "aliases": [
+    "M3",
+    "Uber M3"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Grafana Mimir",
+   "aliases": [
+    "Mimir"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Cortex",
+   "aliases": [
+    "Cortex metrics",
+    "CortexMetrics"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "mid"
+  },
+  {
+   "name": "GreptimeDB",
+   "aliases": [
+    "Greptime"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "mid"
+  },
+  {
+   "name": "InfluxDB 3",
+   "aliases": [
+    "InfluxDB3",
+    "Influx 3"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "mid"
+  },
+  {
+   "name": "InfluxDB IOx",
+   "aliases": [
+    "IOx",
+    "InfluxDB IOX"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Akumuli",
+   "aliases": [
+    "Akumuli TSDB"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "deep"
+  },
+  {
+   "name": "SiriDB",
+   "aliases": [
+    "Siri DB"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Machbase",
+   "aliases": [
+    "Mach base"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Warp 10",
+   "aliases": [
+    "Warp10",
+    "Warp 10 platform"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "deep"
+  },
+  {
+   "name": "TSM",
+   "aliases": [
+    "Time-Structured Merge Tree",
+    "TSM engine"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Riak TS",
+   "aliases": [
+    "Riak Time Series",
+    "RiakTS"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Axibase Time Series Database",
+   "aliases": [
+    "ATSD",
+    "Axibase"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Chronix",
+   "aliases": [
+    "Chronix Server",
+    "Chronix TSDB"
+   ],
+   "sub_kind": "standalone engines",
+   "depth": "deep"
+  },
+  {
+   "name": "TimescaleDB",
+   "aliases": [
+    "Timescale",
+    "Timescale DB",
+    "TigerData"
+   ],
+   "sub_kind": "relational extensions",
+   "depth": "common"
+  },
+  {
+   "name": "Promscale",
+   "aliases": [
+    "Timescale Promscale"
+   ],
+   "sub_kind": "relational extensions",
+   "depth": "deep"
+  },
+  {
+   "name": "Tgres",
+   "aliases": [
+    "Tgres Graphite"
+   ],
+   "sub_kind": "relational extensions",
+   "depth": "deep"
+  },
+  {
+   "name": "pg_timeseries",
+   "aliases": [
+    "pg timeseries",
+    "pgtimeseries"
+   ],
+   "sub_kind": "relational extensions",
+   "depth": "deep"
+  },
+  {
+   "name": "RRDtool",
+   "aliases": [
+    "RRD",
+    "Round Robin Database",
+    "rrdtool",
+    "Round-robin database"
+   ],
+   "sub_kind": "round-robin and fixed-size stores",
+   "depth": "common"
+  },
+  {
+   "name": "Graphite",
+   "aliases": [
+    "Graphite Carbon",
+    "Graphite metrics"
+   ],
+   "sub_kind": "round-robin and fixed-size stores",
+   "depth": "common"
+  },
+  {
+   "name": "Whisper",
+   "aliases": [
+    "Graphite Whisper",
+    "Whisper database",
+    "wsp"
+   ],
+   "sub_kind": "round-robin and fixed-size stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Ceres",
+   "aliases": [
+    "Graphite Ceres",
+    "Ceres database"
+   ],
+   "sub_kind": "round-robin and fixed-size stores",
+   "depth": "deep"
+  },
+  {
+   "name": "OpenTSDB",
+   "aliases": [
+    "Open TSDB",
+    "Open Time Series Database"
+   ],
+   "sub_kind": "wide-column and Hadoop-backed",
+   "depth": "common"
+  },
+  {
+   "name": "KairosDB",
+   "aliases": [
+    "Kairos DB",
+    "Kairos"
+   ],
+   "sub_kind": "wide-column and Hadoop-backed",
+   "depth": "mid"
+  },
+  {
+   "name": "Apache IoTDB",
+   "aliases": [
+    "IoTDB",
+    "Apache IoT DB"
+   ],
+   "sub_kind": "wide-column and Hadoop-backed",
+   "depth": "mid"
+  },
+  {
+   "name": "Heroic",
+   "aliases": [
+    "Spotify Heroic",
+    "Heroic TSDB"
+   ],
+   "sub_kind": "wide-column and Hadoop-backed",
+   "depth": "deep"
+  },
+  {
+   "name": "Newts",
+   "aliases": [
+    "NewTS",
+    "OpenNMS Newts"
+   ],
+   "sub_kind": "wide-column and Hadoop-backed",
+   "depth": "deep"
+  },
+  {
+   "name": "Blueflood",
+   "aliases": [
+    "Rackspace Blueflood"
+   ],
+   "sub_kind": "wide-column and Hadoop-backed",
+   "depth": "deep"
+  },
+  {
+   "name": "Hawkular Metrics",
+   "aliases": [
+    "Hawkular"
+   ],
+   "sub_kind": "wide-column and Hadoop-backed",
+   "depth": "deep"
+  },
+  {
+   "name": "Timely",
+   "aliases": [
+    "NSA Timely",
+    "Timely Accumulo"
+   ],
+   "sub_kind": "wide-column and Hadoop-backed",
+   "depth": "deep"
+  },
+  {
+   "name": "TsFile",
+   "aliases": [
+    "Apache TsFile",
+    "TsFile format"
+   ],
+   "sub_kind": "wide-column and Hadoop-backed",
+   "depth": "deep"
+  },
+  {
+   "name": "kdb+",
+   "aliases": [
+    "kdb",
+    "KDB",
+    "kdb plus",
+    "Kx",
+    "q language kdb"
+   ],
+   "sub_kind": "columnar and analytic",
+   "depth": "common"
+  },
+  {
+   "name": "ClickHouse",
+   "aliases": [
+    "Click House"
+   ],
+   "sub_kind": "columnar and analytic",
+   "depth": "common"
+  },
+  {
+   "name": "Apache Druid",
+   "aliases": [
+    "Druid",
+    "Druid.io"
+   ],
+   "sub_kind": "columnar and analytic",
+   "depth": "common"
+  },
+  {
+   "name": "Apache Pinot",
+   "aliases": [
+    "Pinot",
+    "LinkedIn Pinot"
+   ],
+   "sub_kind": "columnar and analytic",
+   "depth": "mid"
+  },
+  {
+   "name": "DolphinDB",
+   "aliases": [
+    "Dolphin DB"
+   ],
+   "sub_kind": "columnar and analytic",
+   "depth": "mid"
+  },
+  {
+   "name": "OSIsoft PI",
+   "aliases": [
+    "PI System",
+    "AVEVA PI",
+    "PI Data Archive"
+   ],
+   "sub_kind": "columnar and analytic",
+   "depth": "deep"
+  },
+  {
+   "name": "Hydrolix",
+   "aliases": [
+    "Hydrolix data lake"
+   ],
+   "sub_kind": "columnar and analytic",
+   "depth": "deep"
+  },
+  {
+   "name": "Gorilla",
+   "aliases": [
+    "Facebook Gorilla",
+    "Gorilla TSDB"
+   ],
+   "sub_kind": "in-house and project designs",
+   "depth": "mid"
+  },
+  {
+   "name": "Beringei",
+   "aliases": [
+    "Facebook Beringei"
+   ],
+   "sub_kind": "in-house and project designs",
+   "depth": "mid"
+  },
+  {
+   "name": "Monarch",
+   "aliases": [
+    "Google Monarch"
+   ],
+   "sub_kind": "in-house and project designs",
+   "depth": "mid"
+  },
+  {
+   "name": "Atlas",
+   "aliases": [
+    "Netflix Atlas"
+   ],
+   "sub_kind": "in-house and project designs",
+   "depth": "mid"
+  },
+  {
+   "name": "Gnocchi",
+   "aliases": [
+    "OpenStack Gnocchi"
+   ],
+   "sub_kind": "in-house and project designs",
+   "depth": "mid"
+  },
+  {
+   "name": "BtrDB",
+   "aliases": [
+    "Berkeley Tree Database",
+    "Btr DB"
+   ],
+   "sub_kind": "in-house and project designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Amazon Timestream",
+   "aliases": [
+    "AWS Timestream",
+    "Timestream",
+    "Timestream for LiveAnalytics"
+   ],
+   "sub_kind": "managed cloud services",
+   "depth": "common"
+  },
+  {
+   "name": "Azure Data Explorer",
+   "aliases": [
+    "ADX",
+    "Kusto",
+    "Azure Kusto"
+   ],
+   "sub_kind": "managed cloud services",
+   "depth": "common"
+  },
+  {
+   "name": "Amazon Managed Service for Prometheus",
+   "aliases": [
+    "AMP",
+    "AWS Managed Prometheus"
+   ],
+   "sub_kind": "managed cloud services",
+   "depth": "mid"
+  },
+  {
+   "name": "InfluxDB Cloud",
+   "aliases": [
+    "Influx Cloud"
+   ],
+   "sub_kind": "managed cloud services",
+   "depth": "mid"
+  },
+  {
+   "name": "Azure Time Series Insights",
+   "aliases": [
+    "Time Series Insights",
+    "TSI"
+   ],
+   "sub_kind": "managed cloud services",
+   "depth": "mid"
+  },
+  {
+   "name": "Google Cloud Managed Service for Prometheus",
+   "aliases": [
+    "Google Managed Prometheus",
+    "GMP"
+   ],
+   "sub_kind": "managed cloud services",
+   "depth": "deep"
+  },
+  {
+   "name": "Amazon Timestream for InfluxDB",
+   "aliases": [
+    "Timestream for InfluxDB"
+   ],
+   "sub_kind": "managed cloud services",
+   "depth": "deep"
+  },
+  {
+   "name": "Timescale Cloud",
+   "aliases": [
+    "Tiger Cloud",
+    "Timescale Cloud service"
+   ],
+   "sub_kind": "managed cloud services",
+   "depth": "deep"
+  },
+  {
+   "name": "Chronosphere",
+   "aliases": [
+    "Chronosphere observability"
+   ],
+   "sub_kind": "managed cloud services",
+   "depth": "deep"
+  }
+ ]
+}

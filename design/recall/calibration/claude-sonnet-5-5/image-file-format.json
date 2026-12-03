@@ -1,0 +1,594 @@
+{
+ "cid": "image-file-format",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an image file format",
+ "probe_size": 62,
+ "head_how": "20 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "PNG",
+  "JPEG",
+  "BMP",
+  "WebP",
+  "ICO",
+  "HEIC",
+  "JPEG XL",
+  "JPEG 2000",
+  "OpenEXR",
+  "APNG",
+  "DNG",
+  "MacPaint",
+  "SVG",
+  "EPS",
+  "AI",
+  "PPM",
+  "PBM",
+  "PGM",
+  "PNM",
+  "GEM IMG"
+ ],
+ "head_missing": [
+  "APNG"
+ ],
+ "share": 0.95,
+ "all_share": 0.839,
+ "probe": [
+  {
+   "name": "PNG",
+   "aliases": [
+    "Portable Network Graphics",
+    ".png"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "common"
+  },
+  {
+   "name": "JPEG",
+   "aliases": [
+    "JPG",
+    "Joint Photographic Experts Group",
+    ".jpeg",
+    ".jpg"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "common"
+  },
+  {
+   "name": "GIF",
+   "aliases": [
+    "Graphics Interchange Format",
+    ".gif"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "common"
+  },
+  {
+   "name": "BMP",
+   "aliases": [
+    "Bitmap",
+    "Windows Bitmap",
+    "DIB",
+    ".bmp"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "common"
+  },
+  {
+   "name": "TIFF",
+   "aliases": [
+    "TIF",
+    "Tagged Image File Format",
+    ".tiff"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "common"
+  },
+  {
+   "name": "WebP",
+   "aliases": [
+    "WEBP",
+    ".webp"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "common"
+  },
+  {
+   "name": "ICO",
+   "aliases": [
+    "Windows icon",
+    "favicon",
+    ".ico"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "common"
+  },
+  {
+   "name": "HEIC",
+   "aliases": [
+    "HEIF",
+    "High Efficiency Image File Format"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "common"
+  },
+  {
+   "name": "AVIF",
+   "aliases": [
+    "AV1 Image File Format"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "common"
+  },
+  {
+   "name": "PSD",
+   "aliases": [
+    "Photoshop Document",
+    "Photoshop file"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "common"
+  },
+  {
+   "name": "TGA",
+   "aliases": [
+    "Targa",
+    "TARGA",
+    "Truevision TGA"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "mid"
+  },
+  {
+   "name": "PCX",
+   "aliases": [
+    "PC Paintbrush",
+    "ZSoft PCX"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "mid"
+  },
+  {
+   "name": "ILBM",
+   "aliases": [
+    "IFF ILBM",
+    "Interleaved Bitmap",
+    "Amiga IFF",
+    "IFF"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "mid"
+  },
+  {
+   "name": "QOI",
+   "aliases": [
+    "Quite OK Image",
+    "Quite OK Image Format"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "mid"
+  },
+  {
+   "name": "JPEG XL",
+   "aliases": [
+    "JXL",
+    ".jxl"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "mid"
+  },
+  {
+   "name": "JPEG 2000",
+   "aliases": [
+    "JP2",
+    "J2K",
+    "JPEG2000"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "mid"
+  },
+  {
+   "name": "DDS",
+   "aliases": [
+    "DirectDraw Surface"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "mid"
+  },
+  {
+   "name": "OpenEXR",
+   "aliases": [
+    "EXR",
+    "OpenEXR image"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "mid"
+  },
+  {
+   "name": "Radiance HDR",
+   "aliases": [
+    "RGBE",
+    "HDR image"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "mid"
+  },
+  {
+   "name": "APNG",
+   "aliases": [
+    "Animated PNG"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "mid"
+  },
+  {
+   "name": "ICNS",
+   "aliases": [
+    "Apple Icon Image",
+    "macOS icon"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "mid"
+  },
+  {
+   "name": "DNG",
+   "aliases": [
+    "Digital Negative"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "mid"
+  },
+  {
+   "name": "FLIF",
+   "aliases": [
+    "Free Lossless Image Format"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "mid"
+  },
+  {
+   "name": "CUR",
+   "aliases": [
+    "Windows cursor",
+    "cursor file"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "mid"
+  },
+  {
+   "name": "Sun Rasterfile",
+   "aliases": [
+    "Sun Raster",
+    "RAS",
+    "Sun raster image"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "SGI RGB",
+   "aliases": [
+    "SGI image",
+    "Silicon Graphics RGB",
+    "SGI"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Utah RLE",
+   "aliases": [
+    "Utah Raster Toolkit RLE",
+    "URT RLE"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "PICT",
+   "aliases": [
+    "Macintosh PICT",
+    "QuickDraw Picture"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "MacPaint",
+   "aliases": [
+    "PNTG",
+    "MacPaint image"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "DPX",
+   "aliases": [
+    "Digital Picture Exchange"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Cineon",
+   "aliases": [
+    "Kodak Cineon"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "KTX",
+   "aliases": [
+    "Khronos Texture",
+    "KTX2"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "JBIG2",
+   "aliases": [
+    "JBIG 2"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "JBIG",
+   "aliases": [
+    "JBIG1",
+    "Joint Bi-level Image Experts Group"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "PhotoCD",
+   "aliases": [
+    "Kodak Photo CD",
+    "PCD"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "XCF",
+   "aliases": [
+    "GIMP native format",
+    "eXperimental Computing Facility"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "DEGAS",
+   "aliases": [
+    "Degas Elite",
+    "Atari DEGAS"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "NEOchrome",
+   "aliases": [
+    "NEO",
+    "Atari NEOchrome"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Koala Painter",
+   "aliases": [
+    "Koala",
+    "Koala Pad"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "WBMP",
+   "aliases": [
+    "Wireless Bitmap",
+    "Wireless Application Protocol Bitmap"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "BPG",
+   "aliases": [
+    "Better Portable Graphics"
+   ],
+   "sub_kind": "raster bitmap formats",
+   "depth": "deep"
+  },
+  {
+   "name": "SVG",
+   "aliases": [
+    "Scalable Vector Graphics",
+    ".svg"
+   ],
+   "sub_kind": "vector formats",
+   "depth": "common"
+  },
+  {
+   "name": "EPS",
+   "aliases": [
+    "Encapsulated PostScript",
+    ".eps"
+   ],
+   "sub_kind": "vector formats",
+   "depth": "common"
+  },
+  {
+   "name": "AI",
+   "aliases": [
+    "Adobe Illustrator",
+    "Adobe Illustrator Artwork"
+   ],
+   "sub_kind": "vector formats",
+   "depth": "common"
+  },
+  {
+   "name": "WMF",
+   "aliases": [
+    "Windows Metafile"
+   ],
+   "sub_kind": "vector formats",
+   "depth": "mid"
+  },
+  {
+   "name": "EMF",
+   "aliases": [
+    "Enhanced Metafile",
+    "Enhanced Windows Metafile"
+   ],
+   "sub_kind": "vector formats",
+   "depth": "mid"
+  },
+  {
+   "name": "CGM",
+   "aliases": [
+    "Computer Graphics Metafile"
+   ],
+   "sub_kind": "vector formats",
+   "depth": "mid"
+  },
+  {
+   "name": "CDR",
+   "aliases": [
+    "CorelDRAW",
+    "CorelDRAW file"
+   ],
+   "sub_kind": "vector formats",
+   "depth": "mid"
+  },
+  {
+   "name": "VML",
+   "aliases": [
+    "Vector Markup Language"
+   ],
+   "sub_kind": "vector formats",
+   "depth": "deep"
+  },
+  {
+   "name": "WebCGM",
+   "aliases": [
+    "Web CGM"
+   ],
+   "sub_kind": "vector formats",
+   "depth": "deep"
+  },
+  {
+   "name": "GEM Metafile",
+   "aliases": [
+    "GEM VDI metafile",
+    "GEM GEM"
+   ],
+   "sub_kind": "vector formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Xfig FIG",
+   "aliases": [
+    "FIG",
+    "XFig format"
+   ],
+   "sub_kind": "vector formats",
+   "depth": "deep"
+  },
+  {
+   "name": "PPM",
+   "aliases": [
+    "Portable Pixmap",
+    "Portable PixMap",
+    ".ppm"
+   ],
+   "sub_kind": "pixel-map and interchange families",
+   "depth": "common"
+  },
+  {
+   "name": "XPM",
+   "aliases": [
+    "X PixMap",
+    "X11 Pixmap",
+    ".xpm"
+   ],
+   "sub_kind": "pixel-map and interchange families",
+   "depth": "common"
+  },
+  {
+   "name": "PBM",
+   "aliases": [
+    "Portable Bitmap",
+    ".pbm"
+   ],
+   "sub_kind": "pixel-map and interchange families",
+   "depth": "mid"
+  },
+  {
+   "name": "PGM",
+   "aliases": [
+    "Portable Graymap",
+    "Portable Greymap",
+    ".pgm"
+   ],
+   "sub_kind": "pixel-map and interchange families",
+   "depth": "mid"
+  },
+  {
+   "name": "PNM",
+   "aliases": [
+    "Portable Anymap",
+    "Netpbm format"
+   ],
+   "sub_kind": "pixel-map and interchange families",
+   "depth": "mid"
+  },
+  {
+   "name": "XBM",
+   "aliases": [
+    "X BitMap",
+    "X11 Bitmap",
+    ".xbm"
+   ],
+   "sub_kind": "pixel-map and interchange families",
+   "depth": "mid"
+  },
+  {
+   "name": "PAM",
+   "aliases": [
+    "Portable Arbitrary Map"
+   ],
+   "sub_kind": "pixel-map and interchange families",
+   "depth": "deep"
+  },
+  {
+   "name": "PFM",
+   "aliases": [
+    "Portable Float Map"
+   ],
+   "sub_kind": "pixel-map and interchange families",
+   "depth": "deep"
+  },
+  {
+   "name": "GEM IMG",
+   "aliases": [
+    "GEM Image",
+    "IMG"
+   ],
+   "sub_kind": "pixel-map and interchange families",
+   "depth": "deep"
+  },
+  {
+   "name": "Farbfeld",
+   "aliases": [
+    "farbfeld image"
+   ],
+   "sub_kind": "pixel-map and interchange families",
+   "depth": "deep"
+  }
+ ]
+}

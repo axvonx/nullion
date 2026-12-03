@@ -3,17 +3,14 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a terminal emulator",
  "probe_size": 62,
- "head_how": "21 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "15 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "xterm",
   "Eterm",
   "GNOME Terminal",
   "Tilix",
   "xfce4-terminal",
-  "Sakura",
-  "Termite",
   "GNOME Console",
-  "Pantheon Terminal",
   "Terminology",
   "Yakuake",
   "Terminal.app",
@@ -22,16 +19,10 @@
   "PuTTY",
   "Tera Term",
   "Alacritty",
-  "foot",
-  "Rio",
-  "Tabby",
-  "Cathode"
+  "Rio"
  ],
- "head_missing": [
-  "Termite",
-  "Cathode"
- ],
- "share": 0.905,
+ "head_missing": [],
+ "share": 1.0,
  "all_share": 0.871,
  "probe": [
   {

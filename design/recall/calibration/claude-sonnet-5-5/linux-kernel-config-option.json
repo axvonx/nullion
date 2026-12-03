@@ -1,0 +1,723 @@
+{
+ "cid": "linux-kernel-config-option",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Linux kernel config option",
+ "probe_size": 74,
+ "head_how": "32 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "swap",
+  "zram",
+  "transparent huge pages",
+  "SELinux",
+  "AppArmor",
+  "seccomp",
+  "KASLR",
+  "PREEMPT_RT",
+  "IPv6",
+  "WireGuard",
+  "Bluetooth",
+  "netfilter",
+  "bridging",
+  "MPTCP",
+  "TCP BBR",
+  "ext4",
+  "Btrfs",
+  "XFS",
+  "OverlayFS",
+  "FUSE",
+  "NFS client",
+  "F2FS",
+  "SquashFS",
+  "bcachefs",
+  "cgroups",
+  "namespaces",
+  "PID namespace",
+  "network namespaces",
+  "ACPI",
+  "initramfs",
+  "kdump",
+  "livepatch"
+ ],
+ "head_missing": [
+  "TCP BBR",
+  "network namespaces",
+  "livepatch"
+ ],
+ "share": 0.906,
+ "all_share": 0.797,
+ "probe": [
+  {
+   "name": "swap",
+   "aliases": [
+    "swap support",
+    "swapping",
+    "swap space"
+   ],
+   "sub_kind": "memory",
+   "depth": "common"
+  },
+  {
+   "name": "zswap",
+   "aliases": [
+    "compressed swap cache",
+    "compressed swap"
+   ],
+   "sub_kind": "memory",
+   "depth": "common"
+  },
+  {
+   "name": "zram",
+   "aliases": [
+    "compressed ram block device",
+    "zram swap"
+   ],
+   "sub_kind": "memory",
+   "depth": "mid"
+  },
+  {
+   "name": "transparent huge pages",
+   "aliases": [
+    "THP",
+    "transparent hugepage",
+    "huge pages"
+   ],
+   "sub_kind": "memory",
+   "depth": "mid"
+  },
+  {
+   "name": "KSM",
+   "aliases": [
+    "kernel samepage merging",
+    "kernel same-page merging",
+    "same page merging"
+   ],
+   "sub_kind": "memory",
+   "depth": "mid"
+  },
+  {
+   "name": "NUMA balancing",
+   "aliases": [
+    "automatic NUMA balancing",
+    "numa memory balancing"
+   ],
+   "sub_kind": "memory",
+   "depth": "deep"
+  },
+  {
+   "name": "CMA",
+   "aliases": [
+    "contiguous memory allocator"
+   ],
+   "sub_kind": "memory",
+   "depth": "deep"
+  },
+  {
+   "name": "memory hotplug",
+   "aliases": [
+    "memory hot-add",
+    "memory hot-remove",
+    "hotplug memory"
+   ],
+   "sub_kind": "memory",
+   "depth": "deep"
+  },
+  {
+   "name": "DAMON",
+   "aliases": [
+    "data access monitor",
+    "data access monitoring"
+   ],
+   "sub_kind": "memory",
+   "depth": "deep"
+  },
+  {
+   "name": "SELinux",
+   "aliases": [
+    "security enhanced linux",
+    "security-enhanced linux"
+   ],
+   "sub_kind": "security",
+   "depth": "common"
+  },
+  {
+   "name": "AppArmor",
+   "aliases": [
+    "app armor"
+   ],
+   "sub_kind": "security",
+   "depth": "common"
+  },
+  {
+   "name": "seccomp",
+   "aliases": [
+    "secure computing",
+    "seccomp filter",
+    "seccomp-bpf"
+   ],
+   "sub_kind": "security",
+   "depth": "common"
+  },
+  {
+   "name": "KASLR",
+   "aliases": [
+    "kernel address space layout randomization",
+    "address space layout randomization",
+    "kernel aslr"
+   ],
+   "sub_kind": "security",
+   "depth": "common"
+  },
+  {
+   "name": "Landlock",
+   "aliases": [
+    "landlock lsm"
+   ],
+   "sub_kind": "security",
+   "depth": "mid"
+  },
+  {
+   "name": "lockdown",
+   "aliases": [
+    "kernel lockdown",
+    "lockdown lsm",
+    "security lockdown"
+   ],
+   "sub_kind": "security",
+   "depth": "mid"
+  },
+  {
+   "name": "Smack",
+   "aliases": [
+    "simplified mandatory access control kernel",
+    "smack lsm"
+   ],
+   "sub_kind": "security",
+   "depth": "deep"
+  },
+  {
+   "name": "TOMOYO",
+   "aliases": [
+    "tomoyo linux"
+   ],
+   "sub_kind": "security",
+   "depth": "deep"
+  },
+  {
+   "name": "Yama",
+   "aliases": [
+    "yama lsm",
+    "ptrace scope"
+   ],
+   "sub_kind": "security",
+   "depth": "deep"
+  },
+  {
+   "name": "IMA",
+   "aliases": [
+    "integrity measurement architecture"
+   ],
+   "sub_kind": "security",
+   "depth": "deep"
+  },
+  {
+   "name": "PREEMPT_RT",
+   "aliases": [
+    "real-time preemption",
+    "preempt rt",
+    "rt preempt",
+    "fully preemptible kernel"
+   ],
+   "sub_kind": "scheduling and preemption",
+   "depth": "mid"
+  },
+  {
+   "name": "PREEMPT_VOLUNTARY",
+   "aliases": [
+    "voluntary preemption",
+    "voluntary kernel preemption"
+   ],
+   "sub_kind": "scheduling and preemption",
+   "depth": "mid"
+  },
+  {
+   "name": "autogroup",
+   "aliases": [
+    "sched autogroup",
+    "automatic process group scheduling"
+   ],
+   "sub_kind": "scheduling and preemption",
+   "depth": "mid"
+  },
+  {
+   "name": "cgroup CPU controller",
+   "aliases": [
+    "cgroup cpu control",
+    "cpu controller",
+    "group scheduling",
+    "fair group scheduling"
+   ],
+   "sub_kind": "scheduling and preemption",
+   "depth": "mid"
+  },
+  {
+   "name": "sched_ext",
+   "aliases": [
+    "extensible scheduler class",
+    "scx",
+    "ext scheduler"
+   ],
+   "sub_kind": "scheduling and preemption",
+   "depth": "deep"
+  },
+  {
+   "name": "utilization clamping",
+   "aliases": [
+    "uclamp",
+    "util clamp"
+   ],
+   "sub_kind": "scheduling and preemption",
+   "depth": "deep"
+  },
+  {
+   "name": "CFS bandwidth control",
+   "aliases": [
+    "cfs bandwidth",
+    "cpu bandwidth control"
+   ],
+   "sub_kind": "scheduling and preemption",
+   "depth": "deep"
+  },
+  {
+   "name": "NO_HZ",
+   "aliases": [
+    "tickless kernel",
+    "dynamic ticks",
+    "nohz full",
+    "tickless"
+   ],
+   "sub_kind": "scheduling and preemption",
+   "depth": "deep"
+  },
+  {
+   "name": "IPv6",
+   "aliases": [
+    "ipv6 support",
+    "ip version 6"
+   ],
+   "sub_kind": "networking",
+   "depth": "common"
+  },
+  {
+   "name": "WireGuard",
+   "aliases": [
+    "wireguard vpn"
+   ],
+   "sub_kind": "networking",
+   "depth": "common"
+  },
+  {
+   "name": "Bluetooth",
+   "aliases": [
+    "bluetooth stack",
+    "bluez"
+   ],
+   "sub_kind": "networking",
+   "depth": "common"
+  },
+  {
+   "name": "netfilter",
+   "aliases": [
+    "iptables",
+    "nftables",
+    "network packet filtering"
+   ],
+   "sub_kind": "networking",
+   "depth": "mid"
+  },
+  {
+   "name": "bridging",
+   "aliases": [
+    "ethernet bridging",
+    "network bridge",
+    "802.1d bridge"
+   ],
+   "sub_kind": "networking",
+   "depth": "mid"
+  },
+  {
+   "name": "MPTCP",
+   "aliases": [
+    "multipath tcp"
+   ],
+   "sub_kind": "networking",
+   "depth": "deep"
+  },
+  {
+   "name": "XDP",
+   "aliases": [
+    "express data path"
+   ],
+   "sub_kind": "networking",
+   "depth": "deep"
+  },
+  {
+   "name": "TCP BBR",
+   "aliases": [
+    "bbr",
+    "bbr congestion control"
+   ],
+   "sub_kind": "networking",
+   "depth": "deep"
+  },
+  {
+   "name": "ext4",
+   "aliases": [
+    "ext4 filesystem",
+    "fourth extended filesystem"
+   ],
+   "sub_kind": "filesystems",
+   "depth": "common"
+  },
+  {
+   "name": "Btrfs",
+   "aliases": [
+    "butterfs",
+    "better fs",
+    "btree filesystem"
+   ],
+   "sub_kind": "filesystems",
+   "depth": "common"
+  },
+  {
+   "name": "XFS",
+   "aliases": [
+    "xfs filesystem"
+   ],
+   "sub_kind": "filesystems",
+   "depth": "common"
+  },
+  {
+   "name": "OverlayFS",
+   "aliases": [
+    "overlay filesystem",
+    "overlay fs"
+   ],
+   "sub_kind": "filesystems",
+   "depth": "mid"
+  },
+  {
+   "name": "FUSE",
+   "aliases": [
+    "filesystem in userspace"
+   ],
+   "sub_kind": "filesystems",
+   "depth": "mid"
+  },
+  {
+   "name": "NFS client",
+   "aliases": [
+    "nfs",
+    "network file system",
+    "nfs support"
+   ],
+   "sub_kind": "filesystems",
+   "depth": "mid"
+  },
+  {
+   "name": "F2FS",
+   "aliases": [
+    "flash-friendly file system",
+    "flash friendly file system"
+   ],
+   "sub_kind": "filesystems",
+   "depth": "deep"
+  },
+  {
+   "name": "SquashFS",
+   "aliases": [
+    "squash fs"
+   ],
+   "sub_kind": "filesystems",
+   "depth": "deep"
+  },
+  {
+   "name": "EROFS",
+   "aliases": [
+    "enhanced read-only file system"
+   ],
+   "sub_kind": "filesystems",
+   "depth": "deep"
+  },
+  {
+   "name": "bcachefs",
+   "aliases": [
+    "bcache fs"
+   ],
+   "sub_kind": "filesystems",
+   "depth": "deep"
+  },
+  {
+   "name": "cgroups",
+   "aliases": [
+    "control groups",
+    "cgroup",
+    "control group support"
+   ],
+   "sub_kind": "containers",
+   "depth": "common"
+  },
+  {
+   "name": "namespaces",
+   "aliases": [
+    "linux namespaces",
+    "namespace support"
+   ],
+   "sub_kind": "containers",
+   "depth": "common"
+  },
+  {
+   "name": "user namespaces",
+   "aliases": [
+    "user namespace",
+    "user ns"
+   ],
+   "sub_kind": "containers",
+   "depth": "mid"
+  },
+  {
+   "name": "PID namespace",
+   "aliases": [
+    "pid namespaces",
+    "pid ns"
+   ],
+   "sub_kind": "containers",
+   "depth": "deep"
+  },
+  {
+   "name": "network namespaces",
+   "aliases": [
+    "network namespace",
+    "net namespace"
+   ],
+   "sub_kind": "containers",
+   "depth": "deep"
+  },
+  {
+   "name": "memory cgroup",
+   "aliases": [
+    "memcg",
+    "memory controller",
+    "memory resource controller"
+   ],
+   "sub_kind": "containers",
+   "depth": "deep"
+  },
+  {
+   "name": "cpuset",
+   "aliases": [
+    "cpusets",
+    "cpuset cgroup"
+   ],
+   "sub_kind": "containers",
+   "depth": "deep"
+  },
+  {
+   "name": "ftrace",
+   "aliases": [
+    "function tracer",
+    "function tracing"
+   ],
+   "sub_kind": "debugging and tracing",
+   "depth": "common"
+  },
+  {
+   "name": "KASAN",
+   "aliases": [
+    "kernel address sanitizer",
+    "address sanitizer"
+   ],
+   "sub_kind": "debugging and tracing",
+   "depth": "common"
+  },
+  {
+   "name": "kprobes",
+   "aliases": [
+    "kprobe",
+    "kernel probes"
+   ],
+   "sub_kind": "debugging and tracing",
+   "depth": "mid"
+  },
+  {
+   "name": "lockdep",
+   "aliases": [
+    "lock dependency validator",
+    "lock debugging",
+    "runtime locking correctness validator"
+   ],
+   "sub_kind": "debugging and tracing",
+   "depth": "mid"
+  },
+  {
+   "name": "KCOV",
+   "aliases": [
+    "kernel coverage",
+    "code coverage for fuzzing"
+   ],
+   "sub_kind": "debugging and tracing",
+   "depth": "mid"
+  },
+  {
+   "name": "KFENCE",
+   "aliases": [
+    "kernel electric fence",
+    "electric fence"
+   ],
+   "sub_kind": "debugging and tracing",
+   "depth": "mid"
+  },
+  {
+   "name": "UBSAN",
+   "aliases": [
+    "undefined behavior sanitizer",
+    "undefined behaviour sanitizer"
+   ],
+   "sub_kind": "debugging and tracing",
+   "depth": "mid"
+  },
+  {
+   "name": "KGDB",
+   "aliases": [
+    "kernel gdb",
+    "kernel debugger"
+   ],
+   "sub_kind": "debugging and tracing",
+   "depth": "deep"
+  },
+  {
+   "name": "KMSAN",
+   "aliases": [
+    "kernel memory sanitizer"
+   ],
+   "sub_kind": "debugging and tracing",
+   "depth": "deep"
+  },
+  {
+   "name": "KCSAN",
+   "aliases": [
+    "kernel concurrency sanitizer"
+   ],
+   "sub_kind": "debugging and tracing",
+   "depth": "deep"
+  },
+  {
+   "name": "kmemleak",
+   "aliases": [
+    "kernel memory leak detector",
+    "memory leak detector"
+   ],
+   "sub_kind": "debugging and tracing",
+   "depth": "deep"
+  },
+  {
+   "name": "uprobes",
+   "aliases": [
+    "uprobe",
+    "user space probes"
+   ],
+   "sub_kind": "debugging and tracing",
+   "depth": "deep"
+  },
+  {
+   "name": "KUnit",
+   "aliases": [
+    "kernel unit testing"
+   ],
+   "sub_kind": "debugging and tracing",
+   "depth": "deep"
+  },
+  {
+   "name": "modules",
+   "aliases": [
+    "loadable module support",
+    "loadable modules",
+    "kernel modules"
+   ],
+   "sub_kind": "boot and power",
+   "depth": "common"
+  },
+  {
+   "name": "kexec",
+   "aliases": [
+    "kexec system call",
+    "kexec support"
+   ],
+   "sub_kind": "boot and power",
+   "depth": "common"
+  },
+  {
+   "name": "ACPI",
+   "aliases": [
+    "advanced configuration and power interface"
+   ],
+   "sub_kind": "boot and power",
+   "depth": "common"
+  },
+  {
+   "name": "hibernation",
+   "aliases": [
+    "hibernate",
+    "suspend to disk",
+    "software suspend"
+   ],
+   "sub_kind": "boot and power",
+   "depth": "mid"
+  },
+  {
+   "name": "initramfs",
+   "aliases": [
+    "initial ram filesystem",
+    "initrd",
+    "initial ramdisk"
+   ],
+   "sub_kind": "boot and power",
+   "depth": "mid"
+  },
+  {
+   "name": "cpufreq",
+   "aliases": [
+    "cpu frequency scaling",
+    "cpu frequency scaling support"
+   ],
+   "sub_kind": "boot and power",
+   "depth": "mid"
+  },
+  {
+   "name": "kdump",
+   "aliases": [
+    "crash dump",
+    "kernel crash dump"
+   ],
+   "sub_kind": "boot and power",
+   "depth": "deep"
+  },
+  {
+   "name": "EFI stub",
+   "aliases": [
+    "efi boot stub",
+    "efi stub support"
+   ],
+   "sub_kind": "boot and power",
+   "depth": "deep"
+  },
+  {
+   "name": "livepatch",
+   "aliases": [
+    "kernel live patching",
+    "live patching"
+   ],
+   "sub_kind": "boot and power",
+   "depth": "deep"
+  }
+ ]
+}

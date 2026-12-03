@@ -1,0 +1,631 @@
+{
+ "cid": "code-formatter",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a code formatter",
+ "probe_size": 72,
+ "head_how": "3 probe answers with >= 1000 monthly Wikipedia views, topped up to 4 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "rustfmt",
+  "Black",
+  "jq",
+  "indent"
+ ],
+ "head_missing": [
+  "jq"
+ ],
+ "share": 0.75,
+ "all_share": 0.819,
+ "probe": [
+  {
+   "name": "gofmt",
+   "aliases": [
+    "go fmt tool"
+   ],
+   "sub_kind": "Language-official formatters",
+   "depth": "common"
+  },
+  {
+   "name": "rustfmt",
+   "aliases": [
+    "rust fmt"
+   ],
+   "sub_kind": "Language-official formatters",
+   "depth": "common"
+  },
+  {
+   "name": "Black",
+   "aliases": [
+    "black python formatter"
+   ],
+   "sub_kind": "Language-official formatters",
+   "depth": "common"
+  },
+  {
+   "name": "autopep8",
+   "aliases": [
+    "pep8 formatter"
+   ],
+   "sub_kind": "Language-official formatters",
+   "depth": "common"
+  },
+  {
+   "name": "perltidy",
+   "aliases": [
+    "perl tidy"
+   ],
+   "sub_kind": "Language-official formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "gofumpt",
+   "aliases": [
+    "gofumports"
+   ],
+   "sub_kind": "Language-official formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "StyLua",
+   "aliases": [
+    "stylua"
+   ],
+   "sub_kind": "Language-official formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "CSharpier",
+   "aliases": [
+    "csharp ier"
+   ],
+   "sub_kind": "Language-official formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "swift-format",
+   "aliases": [
+    "swiftformat",
+    "swift format"
+   ],
+   "sub_kind": "Language-official formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "rubyfmt",
+   "aliases": [
+    "ruby fmt"
+   ],
+   "sub_kind": "Language-official formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "nimpretty",
+   "aliases": [
+    "nim pretty"
+   ],
+   "sub_kind": "Language-official formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "odinfmt",
+   "aliases": [
+    "odin fmt"
+   ],
+   "sub_kind": "Language-official formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "clang-format",
+   "aliases": [
+    "clangformat",
+    "clang format"
+   ],
+   "sub_kind": "Configurable C-family formatters",
+   "depth": "common"
+  },
+  {
+   "name": "astyle",
+   "aliases": [
+    "Artistic Style",
+    "artistic style"
+   ],
+   "sub_kind": "Configurable C-family formatters",
+   "depth": "common"
+  },
+  {
+   "name": "uncrustify",
+   "aliases": [
+    "uncrustify c"
+   ],
+   "sub_kind": "Configurable C-family formatters",
+   "depth": "common"
+  },
+  {
+   "name": "indent",
+   "aliases": [
+    "GNU indent",
+    "gnu indent"
+   ],
+   "sub_kind": "Configurable C-family formatters",
+   "depth": "common"
+  },
+  {
+   "name": "pgindent",
+   "aliases": [
+    "postgres indent",
+    "pg indent"
+   ],
+   "sub_kind": "Configurable C-family formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "bcpp",
+   "aliases": [
+    "C++ beautifier",
+    "bcpp beautifier"
+   ],
+   "sub_kind": "Configurable C-family formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "cb",
+   "aliases": [
+    "C beautifier",
+    "c program beautifier"
+   ],
+   "sub_kind": "Configurable C-family formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "Lindent",
+   "aliases": [
+    "linux lindent"
+   ],
+   "sub_kind": "Configurable C-family formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "BSD indent",
+   "aliases": [
+    "FreeBSD indent",
+    "bsdindent"
+   ],
+   "sub_kind": "Configurable C-family formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "Prettier",
+   "aliases": [
+    "prettier js",
+    "prettierjs"
+   ],
+   "sub_kind": "Multi-language formatters",
+   "depth": "common"
+  },
+  {
+   "name": "Biome",
+   "aliases": [
+    "biomejs",
+    "biome formatter"
+   ],
+   "sub_kind": "Multi-language formatters",
+   "depth": "common"
+  },
+  {
+   "name": "dprint",
+   "aliases": [
+    "dprint formatter"
+   ],
+   "sub_kind": "Multi-language formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "Eclipse code formatter",
+   "aliases": [
+    "Eclipse formatter",
+    "eclipse jdt formatter"
+   ],
+   "sub_kind": "Multi-language formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "Rome",
+   "aliases": [
+    "rome tools",
+    "rome formatter"
+   ],
+   "sub_kind": "Multi-language formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "Topiary",
+   "aliases": [
+    "tweag topiary",
+    "topiary formatter"
+   ],
+   "sub_kind": "Multi-language formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "google-java-format",
+   "aliases": [
+    "googlejavaformat",
+    "google java format"
+   ],
+   "sub_kind": "JVM and other language formatters",
+   "depth": "common"
+  },
+  {
+   "name": "yapf",
+   "aliases": [
+    "yet another python formatter"
+   ],
+   "sub_kind": "JVM and other language formatters",
+   "depth": "common"
+  },
+  {
+   "name": "scalafmt",
+   "aliases": [
+    "scala fmt"
+   ],
+   "sub_kind": "JVM and other language formatters",
+   "depth": "common"
+  },
+  {
+   "name": "shfmt",
+   "aliases": [
+    "shell formatter",
+    "sh fmt"
+   ],
+   "sub_kind": "JVM and other language formatters",
+   "depth": "common"
+  },
+  {
+   "name": "ktlint",
+   "aliases": [
+    "kt lint"
+   ],
+   "sub_kind": "JVM and other language formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "Fantomas",
+   "aliases": [
+    "fantomas fsharp"
+   ],
+   "sub_kind": "JVM and other language formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "ktfmt",
+   "aliases": [
+    "kotlin fmt",
+    "kt fmt"
+   ],
+   "sub_kind": "JVM and other language formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "palantir-java-format",
+   "aliases": [
+    "palantir java format"
+   ],
+   "sub_kind": "JVM and other language formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "scalariform",
+   "aliases": [
+    "scala riform"
+   ],
+   "sub_kind": "JVM and other language formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "gdformat",
+   "aliases": [
+    "gdtoolkit",
+    "gd format"
+   ],
+   "sub_kind": "JVM and other language formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "jq",
+   "aliases": [
+    "jq pretty print",
+    "jq formatter"
+   ],
+   "sub_kind": "Data and query formatters",
+   "depth": "common"
+  },
+  {
+   "name": "sql-formatter",
+   "aliases": [
+    "sql formatter",
+    "sqlformatter"
+   ],
+   "sub_kind": "Data and query formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "pgFormatter",
+   "aliases": [
+    "pg_format",
+    "pg format"
+   ],
+   "sub_kind": "Data and query formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "sqlfluff",
+   "aliases": [
+    "sql fluff"
+   ],
+   "sub_kind": "Data and query formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "taplo",
+   "aliases": [
+    "taplo toml"
+   ],
+   "sub_kind": "Data and query formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "yamlfmt",
+   "aliases": [
+    "yaml fmt"
+   ],
+   "sub_kind": "Data and query formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "sqlfmt",
+   "aliases": [
+    "sql fmt",
+    "shandy sqlfmt"
+   ],
+   "sub_kind": "Data and query formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "sqlformat",
+   "aliases": [
+    "sqlparse formatter",
+    "sqlparse"
+   ],
+   "sub_kind": "Data and query formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "cmake-format",
+   "aliases": [
+    "cmakelang",
+    "cmake format"
+   ],
+   "sub_kind": "Build and config formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "buildifier",
+   "aliases": [
+    "bazel buildifier",
+    "build ifier"
+   ],
+   "sub_kind": "Build and config formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "terraform fmt",
+   "aliases": [
+    "terraform formatter",
+    "tf fmt"
+   ],
+   "sub_kind": "Build and config formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "nixfmt",
+   "aliases": [
+    "nix fmt",
+    "nixfmt rfc"
+   ],
+   "sub_kind": "Build and config formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "gersemi",
+   "aliases": [
+    "gersemi cmake"
+   ],
+   "sub_kind": "Build and config formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "nixpkgs-fmt",
+   "aliases": [
+    "nixpkgs fmt"
+   ],
+   "sub_kind": "Build and config formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "alejandra",
+   "aliases": [
+    "alejandra nix"
+   ],
+   "sub_kind": "Build and config formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "ormolu",
+   "aliases": [
+    "ormolu haskell"
+   ],
+   "sub_kind": "Functional-language formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "stylish-haskell",
+   "aliases": [
+    "stylish haskell"
+   ],
+   "sub_kind": "Functional-language formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "elm-format",
+   "aliases": [
+    "elm format"
+   ],
+   "sub_kind": "Functional-language formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "ocamlformat",
+   "aliases": [
+    "ocaml format"
+   ],
+   "sub_kind": "Functional-language formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "zprint",
+   "aliases": [
+    "zprint clojure"
+   ],
+   "sub_kind": "Functional-language formatters",
+   "depth": "mid"
+  },
+  {
+   "name": "fourmolu",
+   "aliases": [
+    "four molu"
+   ],
+   "sub_kind": "Functional-language formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "brittany",
+   "aliases": [
+    "brittany haskell"
+   ],
+   "sub_kind": "Functional-language formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "hindent",
+   "aliases": [
+    "hind ent"
+   ],
+   "sub_kind": "Functional-language formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "ocp-indent",
+   "aliases": [
+    "ocp indent"
+   ],
+   "sub_kind": "Functional-language formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "refmt",
+   "aliases": [
+    "reason refmt",
+    "reasonml refmt"
+   ],
+   "sub_kind": "Functional-language formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "purs-tidy",
+   "aliases": [
+    "purs tidy",
+    "purescript tidy"
+   ],
+   "sub_kind": "Functional-language formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "erlfmt",
+   "aliases": [
+    "erlang fmt"
+   ],
+   "sub_kind": "Functional-language formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "cljfmt",
+   "aliases": [
+    "clj fmt",
+    "clojure fmt"
+   ],
+   "sub_kind": "Functional-language formatters",
+   "depth": "deep"
+  },
+  {
+   "name": "js-beautify",
+   "aliases": [
+    "jsbeautifier",
+    "js beautify",
+    "jsbeautify"
+   ],
+   "sub_kind": "Beautifiers",
+   "depth": "common"
+  },
+  {
+   "name": "fprettify",
+   "aliases": [
+    "fortran prettify",
+    "f prettify"
+   ],
+   "sub_kind": "Beautifiers",
+   "depth": "mid"
+  },
+  {
+   "name": "HTML Tidy",
+   "aliases": [
+    "tidy-html5",
+    "htmltidy",
+    "html tidy"
+   ],
+   "sub_kind": "Beautifiers",
+   "depth": "deep"
+  },
+  {
+   "name": "latexindent",
+   "aliases": [
+    "latex indent"
+   ],
+   "sub_kind": "Beautifiers",
+   "depth": "deep"
+  },
+  {
+   "name": "findent",
+   "aliases": [
+    "fortran indenter"
+   ],
+   "sub_kind": "Beautifiers",
+   "depth": "deep"
+  },
+  {
+   "name": "beautysh",
+   "aliases": [
+    "bash beautifier"
+   ],
+   "sub_kind": "Beautifiers",
+   "depth": "deep"
+  },
+  {
+   "name": "PHP_Beautifier",
+   "aliases": [
+    "php beautifier",
+    "phpbeautifier"
+   ],
+   "sub_kind": "Beautifiers",
+   "depth": "deep"
+  }
+ ]
+}

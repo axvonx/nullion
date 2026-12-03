@@ -1,0 +1,909 @@
+{
+ "cid": "serialization-format",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a data serialization format",
+ "probe_size": 98,
+ "head_how": "47 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "JSON",
+  "YAML",
+  "XML",
+  "INI",
+  "TOML",
+  "TSV",
+  "JSON Lines",
+  "NDJSON",
+  "S-expressions",
+  "JSON5",
+  "EDN",
+  "HJSON",
+  "HOCON",
+  "JSONC",
+  "JSON-LD",
+  "Turtle",
+  "BSON",
+  "CBOR",
+  "Apache Parquet",
+  "HDF5",
+  "NetCDF",
+  "Protocol Buffers",
+  "Apache Avro",
+  "ASN.1",
+  "BER",
+  "DER",
+  "PER",
+  "CER",
+  "XER",
+  "Simple Binary Encoding",
+  "HTML",
+  "SGML",
+  "XHTML",
+  "SOAP",
+  "JSON-RPC",
+  "Atom",
+  "RSS",
+  "GeoJSON",
+  "KML",
+  "GPX",
+  "Microdata",
+  "EDI",
+  "EDIFACT",
+  "HL7",
+  "FIX",
+  "MQTT",
+  "D-Bus wire format"
+ ],
+ "head_missing": [
+  "JSON5",
+  "HJSON",
+  "HOCON",
+  "JSONC",
+  "HDF5",
+  "NetCDF",
+  "CER",
+  "Simple Binary Encoding",
+  "HTML",
+  "XHTML",
+  "SOAP",
+  "JSON-RPC",
+  "Atom",
+  "RSS",
+  "KML",
+  "GPX",
+  "Microdata",
+  "EDI",
+  "EDIFACT",
+  "HL7",
+  "FIX",
+  "MQTT"
+ ],
+ "share": 0.532,
+ "all_share": 0.48,
+ "probe": [
+  {
+   "name": "JSON",
+   "aliases": [
+    "JavaScript Object Notation"
+   ],
+   "sub_kind": "text formats",
+   "depth": "common"
+  },
+  {
+   "name": "CSV",
+   "aliases": [
+    "Comma-separated values",
+    "comma separated values"
+   ],
+   "sub_kind": "text formats",
+   "depth": "common"
+  },
+  {
+   "name": "YAML",
+   "aliases": [
+    "YAML Ain't Markup Language",
+    "yml"
+   ],
+   "sub_kind": "text formats",
+   "depth": "common"
+  },
+  {
+   "name": "XML",
+   "aliases": [
+    "Extensible Markup Language"
+   ],
+   "sub_kind": "text formats",
+   "depth": "common"
+  },
+  {
+   "name": "INI",
+   "aliases": [
+    "INI file",
+    "ini format"
+   ],
+   "sub_kind": "text formats",
+   "depth": "common"
+  },
+  {
+   "name": "TOML",
+   "aliases": [
+    "Tom's Obvious Minimal Language"
+   ],
+   "sub_kind": "text formats",
+   "depth": "common"
+  },
+  {
+   "name": "TSV",
+   "aliases": [
+    "Tab-separated values",
+    "tab separated values"
+   ],
+   "sub_kind": "text formats",
+   "depth": "common"
+  },
+  {
+   "name": "JSON Lines",
+   "aliases": [
+    "JSONL"
+   ],
+   "sub_kind": "text formats",
+   "depth": "common"
+  },
+  {
+   "name": "NDJSON",
+   "aliases": [
+    "Newline Delimited JSON",
+    "newline-delimited JSON"
+   ],
+   "sub_kind": "text formats",
+   "depth": "mid"
+  },
+  {
+   "name": "S-expressions",
+   "aliases": [
+    "S-expression",
+    "sexp",
+    "symbolic expression"
+   ],
+   "sub_kind": "text formats",
+   "depth": "mid"
+  },
+  {
+   "name": "JSON5",
+   "aliases": [
+    "JSON 5"
+   ],
+   "sub_kind": "text formats",
+   "depth": "mid"
+  },
+  {
+   "name": "EDN",
+   "aliases": [
+    "Extensible Data Notation"
+   ],
+   "sub_kind": "text formats",
+   "depth": "mid"
+  },
+  {
+   "name": "HJSON",
+   "aliases": [
+    "Human JSON"
+   ],
+   "sub_kind": "text formats",
+   "depth": "mid"
+  },
+  {
+   "name": "HOCON",
+   "aliases": [
+    "Human-Optimized Config Object Notation"
+   ],
+   "sub_kind": "text formats",
+   "depth": "mid"
+  },
+  {
+   "name": "JSONC",
+   "aliases": [
+    "JSON with Comments"
+   ],
+   "sub_kind": "text formats",
+   "depth": "mid"
+  },
+  {
+   "name": "Java properties",
+   "aliases": [
+    ".properties",
+    "properties file"
+   ],
+   "sub_kind": "text formats",
+   "depth": "mid"
+  },
+  {
+   "name": "NestedText",
+   "aliases": [
+    "Nested Text"
+   ],
+   "sub_kind": "text formats",
+   "depth": "deep"
+  },
+  {
+   "name": "KDL",
+   "aliases": [
+    "KDL Document Language"
+   ],
+   "sub_kind": "text formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Canonical S-expressions",
+   "aliases": [
+    "csexp",
+    "canonical sexp"
+   ],
+   "sub_kind": "text formats",
+   "depth": "deep"
+  },
+  {
+   "name": "RON",
+   "aliases": [
+    "Rusty Object Notation"
+   ],
+   "sub_kind": "text formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Jsonnet",
+   "aliases": [
+    "jsonnet data templating"
+   ],
+   "sub_kind": "text formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Dhall",
+   "aliases": [
+    "Dhall configuration language"
+   ],
+   "sub_kind": "text formats",
+   "depth": "deep"
+  },
+  {
+   "name": "JSON-LD",
+   "aliases": [
+    "JSON for Linked Data",
+    "JSONLD"
+   ],
+   "sub_kind": "text formats",
+   "depth": "mid"
+  },
+  {
+   "name": "Turtle",
+   "aliases": [
+    "Terse RDF Triple Language"
+   ],
+   "sub_kind": "text formats",
+   "depth": "deep"
+  },
+  {
+   "name": "MessagePack",
+   "aliases": [
+    "msgpack",
+    "message pack"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "common"
+  },
+  {
+   "name": "BSON",
+   "aliases": [
+    "Binary JSON"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "common"
+  },
+  {
+   "name": "CBOR",
+   "aliases": [
+    "Concise Binary Object Representation"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "mid"
+  },
+  {
+   "name": "Ion",
+   "aliases": [
+    "Amazon Ion"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Smile",
+   "aliases": [
+    "Smile format",
+    "Jackson Smile"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Bencode",
+   "aliases": [
+    "B-encoding",
+    "bencoding"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "mid"
+  },
+  {
+   "name": "Fast Infoset",
+   "aliases": [
+    "FastInfoset"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "UBJSON",
+   "aliases": [
+    "Universal Binary JSON"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "BJSON",
+   "aliases": [
+    "Binary JSON BJSON"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "EXI",
+   "aliases": [
+    "Efficient XML Interchange"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "BinaryPack",
+   "aliases": [
+    "Binary Pack"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Binary XML",
+   "aliases": [
+    "WBXML",
+    "WAP Binary XML"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Apache Parquet",
+   "aliases": [
+    "Parquet"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "mid"
+  },
+  {
+   "name": "Apache Arrow IPC",
+   "aliases": [
+    "Arrow IPC",
+    "Arrow",
+    "Feather"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "HDF5",
+   "aliases": [
+    "Hierarchical Data Format"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "mid"
+  },
+  {
+   "name": "NetCDF",
+   "aliases": [
+    "Network Common Data Form"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "ORC",
+   "aliases": [
+    "Apache ORC",
+    "Optimized Row Columnar"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Pickle",
+   "aliases": [
+    "Python pickle"
+   ],
+   "sub_kind": "binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Protocol Buffers",
+   "aliases": [
+    "protobuf",
+    "Protobuf",
+    "proto3",
+    "proto2"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "common"
+  },
+  {
+   "name": "Apache Avro",
+   "aliases": [
+    "Avro"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "common"
+  },
+  {
+   "name": "Apache Thrift",
+   "aliases": [
+    "Thrift",
+    "Thrift binary protocol",
+    "Thrift compact protocol"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "common"
+  },
+  {
+   "name": "Cap'n Proto",
+   "aliases": [
+    "Capnproto",
+    "Capn Proto",
+    "capnp"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "mid"
+  },
+  {
+   "name": "FlatBuffers",
+   "aliases": [
+    "flatbuffers",
+    "Flat Buffers"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "mid"
+  },
+  {
+   "name": "ASN.1",
+   "aliases": [
+    "Abstract Syntax Notation One",
+    "ASN1"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "mid"
+  },
+  {
+   "name": "BER",
+   "aliases": [
+    "Basic Encoding Rules"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "mid"
+  },
+  {
+   "name": "DER",
+   "aliases": [
+    "Distinguished Encoding Rules"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "mid"
+  },
+  {
+   "name": "PER",
+   "aliases": [
+    "Packed Encoding Rules"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "CER",
+   "aliases": [
+    "Canonical Encoding Rules"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "XER",
+   "aliases": [
+    "XML Encoding Rules"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "OER",
+   "aliases": [
+    "Octet Encoding Rules"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Simple Binary Encoding",
+   "aliases": [
+    "SBE"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "MS-NRBF",
+   "aliases": [
+    "NRBF",
+    ".NET Remoting Binary Format"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "FlexBuffers",
+   "aliases": [
+    "Flex Buffers"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Bond",
+   "aliases": [
+    "Microsoft Bond"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Colfer",
+   "aliases": [
+    "Colfer serialization"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Protobuf Text Format",
+   "aliases": [
+    "protobuf text format",
+    "TextProto"
+   ],
+   "sub_kind": "schema-based binary formats",
+   "depth": "deep"
+  },
+  {
+   "name": "HTML",
+   "aliases": [
+    "HyperText Markup Language"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "mid"
+  },
+  {
+   "name": "SGML",
+   "aliases": [
+    "Standard Generalized Markup Language"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "mid"
+  },
+  {
+   "name": "RDF/XML",
+   "aliases": [
+    "RDF XML",
+    "RDFXML"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "mid"
+  },
+  {
+   "name": "Plist",
+   "aliases": [
+    "Property list",
+    "property lists",
+    "Apple plist",
+    "plist file"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "mid"
+  },
+  {
+   "name": "XHTML",
+   "aliases": [
+    "Extensible HTML"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "mid"
+  },
+  {
+   "name": "SOAP",
+   "aliases": [
+    "Simple Object Access Protocol"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "mid"
+  },
+  {
+   "name": "XML-RPC",
+   "aliases": [
+    "XMLRPC"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "mid"
+  },
+  {
+   "name": "JSON-RPC",
+   "aliases": [
+    "JSONRPC"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "mid"
+  },
+  {
+   "name": "Atom",
+   "aliases": [
+    "Atom Syndication Format"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "deep"
+  },
+  {
+   "name": "RSS",
+   "aliases": [
+    "Really Simple Syndication",
+    "Rich Site Summary"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "mid"
+  },
+  {
+   "name": "GraphML",
+   "aliases": [
+    "Graph Markup Language"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "deep"
+  },
+  {
+   "name": "GeoJSON",
+   "aliases": [
+    "Geo JSON"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "mid"
+  },
+  {
+   "name": "KML",
+   "aliases": [
+    "Keyhole Markup Language"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "deep"
+  },
+  {
+   "name": "GPX",
+   "aliases": [
+    "GPS Exchange Format"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "deep"
+  },
+  {
+   "name": "OPML",
+   "aliases": [
+    "Outline Processor Markup Language"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Microdata",
+   "aliases": [
+    "HTML microdata"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "deep"
+  },
+  {
+   "name": "N-Triples",
+   "aliases": [
+    "NTriples"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "deep"
+  },
+  {
+   "name": "CSVW",
+   "aliases": [
+    "CSV on the Web"
+   ],
+   "sub_kind": "markup and document-object formats",
+   "depth": "deep"
+  },
+  {
+   "name": "XDR",
+   "aliases": [
+    "External Data Representation"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "mid"
+  },
+  {
+   "name": "NDR",
+   "aliases": [
+    "Network Data Representation"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "netstrings",
+   "aliases": [
+    "netstring"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "Hessian",
+   "aliases": [
+    "Hessian protocol",
+    "Hessian serialization"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "Ion text",
+   "aliases": [
+    "Amazon Ion text"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "tnetstrings",
+   "aliases": [
+    "tagged netstrings",
+    "tnetstring"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "CDR",
+   "aliases": [
+    "Common Data Representation"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "RESP",
+   "aliases": [
+    "Redis Serialization Protocol",
+    "REdis Serialization Protocol"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "mid"
+  },
+  {
+   "name": "EDI",
+   "aliases": [
+    "Electronic Data Interchange"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "mid"
+  },
+  {
+   "name": "EDIFACT",
+   "aliases": [
+    "UN/EDIFACT"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "ASN.1 DER",
+   "aliases": [
+    "DER encoding"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "HL7",
+   "aliases": [
+    "HL7 v2",
+    "Health Level Seven"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "FIX",
+   "aliases": [
+    "Financial Information eXchange",
+    "FIX protocol"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "SDXF",
+   "aliases": [
+    "Structured Data Exchange Format"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "Transit",
+   "aliases": [
+    "Cognitect Transit"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "Gob",
+   "aliases": [
+    "Go gob",
+    "encoding/gob"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "Avro Object Container File",
+   "aliases": [
+    "Avro container file"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "MQTT",
+   "aliases": [
+    "MQ Telemetry Transport"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "D-Bus wire format",
+   "aliases": [
+    "D-Bus marshalling",
+    "DBus"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  },
+  {
+   "name": "X12",
+   "aliases": [
+    "ANSI X12",
+    "ASC X12"
+   ],
+   "sub_kind": "data-interchange and wire encodings",
+   "depth": "deep"
+  }
+ ]
+}

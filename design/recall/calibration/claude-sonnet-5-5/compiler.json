@@ -1,0 +1,893 @@
+{
+ "cid": "compiler",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a compiler",
+ "probe_size": 101,
+ "head_how": "26 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "gcc",
+  "clang",
+  "rustc",
+  "g++",
+  "MSVC",
+  "GHC",
+  "TinyCC",
+  "Free Pascal",
+  "DMD",
+  "Zig compiler",
+  "Poly/ML",
+  "Roslyn",
+  "tsc",
+  "Cython",
+  "Haxe",
+  "emcc",
+  "valac",
+  "Nim compiler",
+  "CoffeeScript",
+  "ClojureScript",
+  "Turbo Pascal",
+  "Borland C++",
+  "Turbo C",
+  "Open Watcom",
+  "Pascal-P",
+  "FASM"
+ ],
+ "head_missing": [
+  "g++",
+  "DMD",
+  "Poly/ML",
+  "ClojureScript",
+  "Pascal-P"
+ ],
+ "share": 0.808,
+ "all_share": 0.733,
+ "probe": [
+  {
+   "name": "gcc",
+   "aliases": [
+    "GNU Compiler Collection",
+    "GNU C Compiler"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "common"
+  },
+  {
+   "name": "clang",
+   "aliases": [
+    "LLVM clang",
+    "clang++"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "common"
+  },
+  {
+   "name": "rustc",
+   "aliases": [
+    "Rust compiler"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "common"
+  },
+  {
+   "name": "g++",
+   "aliases": [
+    "GNU C++ Compiler"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "common"
+  },
+  {
+   "name": "MSVC",
+   "aliases": [
+    "cl.exe",
+    "Microsoft Visual C++",
+    "Visual C++"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "common"
+  },
+  {
+   "name": "GHC",
+   "aliases": [
+    "Glasgow Haskell Compiler"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "common"
+  },
+  {
+   "name": "Go compiler",
+   "aliases": [
+    "Go gc",
+    "gc compiler"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "common"
+  },
+  {
+   "name": "Intel C++ Compiler",
+   "aliases": [
+    "icc",
+    "icx",
+    "ICX",
+    "Intel oneAPI DPC++/C++ Compiler"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "ocamlopt",
+   "aliases": [
+    "OCaml native compiler"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "gfortran",
+   "aliases": [
+    "GNU Fortran"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "TinyCC",
+   "aliases": [
+    "tcc",
+    "Tiny C Compiler"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "NVCC",
+   "aliases": [
+    "NVIDIA CUDA Compiler",
+    "nvcc"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "swiftc",
+   "aliases": [
+    "Swift compiler"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "Free Pascal",
+   "aliases": [
+    "fpc",
+    "Free Pascal Compiler"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "DMD",
+   "aliases": [
+    "Digital Mars D",
+    "dmd"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "Zig compiler",
+   "aliases": [
+    "zig cc",
+    "ziglang"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "LDC",
+   "aliases": [
+    "LLVM D Compiler"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "GDC",
+   "aliases": [
+    "GNU D Compiler"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "MLton",
+   "aliases": [
+    "mlton"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Poly/ML",
+   "aliases": [
+    "polyml"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "IBM XL C/C++",
+   "aliases": [
+    "xlc",
+    "IBM XL compilers"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "PGI compilers",
+   "aliases": [
+    "Portland Group compilers",
+    "pgcc"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "AOCC",
+   "aliases": [
+    "AMD Optimizing C/C++ Compiler"
+   ],
+   "sub_kind": "native-code compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "javac",
+   "aliases": [
+    "Java compiler",
+    "OpenJDK javac"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "common"
+  },
+  {
+   "name": "kotlinc",
+   "aliases": [
+    "Kotlin compiler"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "common"
+  },
+  {
+   "name": "Roslyn",
+   "aliases": [
+    "csc",
+    "C# compiler",
+    ".NET Compiler Platform"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "common"
+  },
+  {
+   "name": "scalac",
+   "aliases": [
+    "Scala compiler"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "common"
+  },
+  {
+   "name": "erlc",
+   "aliases": [
+    "Erlang compiler"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "ECJ",
+   "aliases": [
+    "Eclipse Compiler for Java"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "solc",
+   "aliases": [
+    "Solidity compiler"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "groovyc",
+   "aliases": [
+    "Groovy compiler"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "luac",
+   "aliases": [
+    "Lua compiler"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Jikes",
+   "aliases": [
+    "IBM Jikes"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "GCJ",
+   "aliases": [
+    "GNU Compiler for Java"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Mono C# Compiler",
+   "aliases": [
+    "mcs",
+    "Mono mcs"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "dotc",
+   "aliases": [
+    "Scala 3 compiler",
+    "Dotty"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "elixirc",
+   "aliases": [
+    "Elixir compiler"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Kawa",
+   "aliases": [
+    "Kawa Scheme"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Hermes compiler",
+   "aliases": [
+    "hermesc"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Ceylon compiler",
+   "aliases": [
+    "ceylonc"
+   ],
+   "sub_kind": "bytecode and VM-target compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "tsc",
+   "aliases": [
+    "TypeScript compiler",
+    "TypeScript"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "common"
+  },
+  {
+   "name": "Babel",
+   "aliases": [
+    "Babel.js",
+    "babeljs"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "common"
+  },
+  {
+   "name": "Cython",
+   "aliases": [
+    "cythonize"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "common"
+  },
+  {
+   "name": "Haxe",
+   "aliases": [
+    "haxe compiler"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "common"
+  },
+  {
+   "name": "Nuitka",
+   "aliases": [
+    "nuitka"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "common"
+  },
+  {
+   "name": "emcc",
+   "aliases": [
+    "Emscripten"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "common"
+  },
+  {
+   "name": "valac",
+   "aliases": [
+    "Vala compiler",
+    "Vala"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "mid"
+  },
+  {
+   "name": "CHICKEN",
+   "aliases": [
+    "CHICKEN Scheme",
+    "csc chicken"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "mid"
+  },
+  {
+   "name": "Nim compiler",
+   "aliases": [
+    "nim",
+    "nimc"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "mid"
+  },
+  {
+   "name": "CoffeeScript",
+   "aliases": [
+    "coffee compiler"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "PureScript",
+   "aliases": [
+    "purs"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "Elm compiler",
+   "aliases": [
+    "elm make"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "Closure Compiler",
+   "aliases": [
+    "Google Closure Compiler"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "ClojureScript",
+   "aliases": [
+    "cljs"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "SWC",
+   "aliases": [
+    "Speedy Web Compiler"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "dart2js",
+   "aliases": [
+    "Dart to JavaScript compiler"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "f2c",
+   "aliases": [
+    "Fortran to C"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "GopherJS",
+   "aliases": [
+    "gopherjs"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "js_of_ocaml",
+   "aliases": [
+    "jsoo",
+    "Js_of_ocaml"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "Opal",
+   "aliases": [
+    "Opal Ruby compiler"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "Pythran",
+   "aliases": [
+    "pythran"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "Shed Skin",
+   "aliases": [
+    "shedskin"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "mypyc",
+   "aliases": [
+    "Mypyc"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "AssemblyScript",
+   "aliases": [
+    "asc"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "ReScript",
+   "aliases": [
+    "BuckleScript",
+    "Bucklescript"
+   ],
+   "sub_kind": "source-to-source translators",
+   "depth": "deep"
+  },
+  {
+   "name": "SBCL",
+   "aliases": [
+    "Steel Bank Common Lisp"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "Gambit",
+   "aliases": [
+    "Gambit Scheme",
+    "gsc"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "Bigloo",
+   "aliases": [
+    "Bigloo Scheme"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "Chez Scheme",
+   "aliases": [
+    "Chez",
+    "Petite Chez Scheme"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "Clozure CL",
+   "aliases": [
+    "CCL",
+    "Clozure Common Lisp"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "CMUCL",
+   "aliases": [
+    "CMU Common Lisp"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "ECL",
+   "aliases": [
+    "Embeddable Common Lisp"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Allegro CL",
+   "aliases": [
+    "Allegro Common Lisp"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "LispWorks",
+   "aliases": [
+    "Lispworks compiler"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Stalin",
+   "aliases": [
+    "Stalin Scheme"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Larceny",
+   "aliases": [
+    "Larceny Scheme"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Cyclone Scheme",
+   "aliases": [
+    "Cyclone"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Ikarus",
+   "aliases": [
+    "Ikarus Scheme"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Clasp",
+   "aliases": [
+    "Clasp Common Lisp"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "GCL",
+   "aliases": [
+    "GNU Common Lisp"
+   ],
+   "sub_kind": "Lisp and Scheme native compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Turbo Pascal",
+   "aliases": [
+    "Borland Turbo Pascal"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "common"
+  },
+  {
+   "name": "pcc",
+   "aliases": [
+    "Portable C Compiler"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "lcc",
+   "aliases": [
+    "Little C Compiler",
+    "Local C Compiler"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "Borland C++",
+   "aliases": [
+    "Turbo C++",
+    "Borland C++ Builder"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "mid"
+  },
+  {
+   "name": "mrustc",
+   "aliases": [
+    "Mutabah's Rust Compiler"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Plan 9 8c",
+   "aliases": [
+    "8c",
+    "Plan 9 C compiler"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Zortech C++",
+   "aliases": [
+    "Zortech",
+    "Digital Mars C++"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Turbo C",
+   "aliases": [
+    "Borland Turbo C"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "cfront",
+   "aliases": [
+    "Cfront"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Open Watcom",
+   "aliases": [
+    "Watcom C",
+    "Watcom C/C++"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "A-0 System",
+   "aliases": [
+    "A-0",
+    "A-0 compiler"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Amsterdam Compiler Kit",
+   "aliases": [
+    "ACK"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Small-C",
+   "aliases": [
+    "Small C"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "chibicc",
+   "aliases": [
+    "chibicc C compiler"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "8cc",
+   "aliases": [
+    "8cc C compiler"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "M2-Planet",
+   "aliases": [
+    "M2 Planet"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Lattice C",
+   "aliases": [
+    "Lattice C compiler"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Aztec C",
+   "aliases": [
+    "Manx Aztec C"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Pascal-P",
+   "aliases": [
+    "Pascal P4",
+    "P4 compiler"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "Metrowerks CodeWarrior",
+   "aliases": [
+    "CodeWarrior",
+    "MWCC"
+   ],
+   "sub_kind": "bootstrap and historical compilers",
+   "depth": "deep"
+  },
+  {
+   "name": "FASM",
+   "aliases": [
+    "flat assembler",
+    "Flat Assembler"
+   ],
+   "sub_kind": "assembler-compilers the owner has confirmed",
+   "depth": "mid"
+  }
+ ]
+}

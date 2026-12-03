@@ -1,0 +1,614 @@
+{
+ "cid": "ieee-802-standard",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an IEEE 802 standard",
+ "probe_size": 61,
+ "head_how": "32 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "802.3",
+  "Ethernet",
+  "802.3ab",
+  "802.3ae",
+  "802.3u",
+  "802.3af",
+  "802.3at",
+  "802.3bz",
+  "802.3bt",
+  "802.5",
+  "802.11",
+  "Wi-Fi",
+  "802.11ax",
+  "802.11ac",
+  "802.11n",
+  "802.11g",
+  "802.11b",
+  "802.11a",
+  "802.11be",
+  "802.11ah",
+  "802.1Q",
+  "802.1w",
+  "802.1AX",
+  "802.1ad",
+  "802.1X",
+  "802.1AE",
+  "802.15.4",
+  "Bluetooth",
+  "Zigbee",
+  "802.15.6",
+  "WiMAX",
+  "802.1AB"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.967,
+ "probe": [
+  {
+   "name": "802.3",
+   "aliases": [
+    "IEEE 802.3",
+    "802.3 Ethernet"
+   ],
+   "sub_kind": "Wired LAN",
+   "depth": "common"
+  },
+  {
+   "name": "Ethernet",
+   "aliases": [
+    "IEEE Ethernet",
+    "Ethernet standard"
+   ],
+   "sub_kind": "Wired LAN",
+   "depth": "common"
+  },
+  {
+   "name": "802.3ab",
+   "aliases": [
+    "Gigabit Ethernet",
+    "1000BASE-T"
+   ],
+   "sub_kind": "Wired LAN",
+   "depth": "mid"
+  },
+  {
+   "name": "802.3ae",
+   "aliases": [
+    "10 Gigabit Ethernet",
+    "10GbE",
+    "10GBASE-SR"
+   ],
+   "sub_kind": "Wired LAN",
+   "depth": "mid"
+  },
+  {
+   "name": "802.3u",
+   "aliases": [
+    "Fast Ethernet",
+    "100BASE-TX"
+   ],
+   "sub_kind": "Wired LAN",
+   "depth": "mid"
+  },
+  {
+   "name": "802.3af",
+   "aliases": [
+    "PoE",
+    "Power over Ethernet"
+   ],
+   "sub_kind": "Wired LAN",
+   "depth": "mid"
+  },
+  {
+   "name": "802.3at",
+   "aliases": [
+    "PoE+",
+    "PoE plus"
+   ],
+   "sub_kind": "Wired LAN",
+   "depth": "mid"
+  },
+  {
+   "name": "802.3bz",
+   "aliases": [
+    "multi-gig",
+    "NBASE-T",
+    "2.5GBASE-T",
+    "5GBASE-T"
+   ],
+   "sub_kind": "Wired LAN",
+   "depth": "mid"
+  },
+  {
+   "name": "802.3bt",
+   "aliases": [
+    "PoE++",
+    "4PPoE"
+   ],
+   "sub_kind": "Wired LAN",
+   "depth": "deep"
+  },
+  {
+   "name": "802.3by",
+   "aliases": [
+    "25 Gigabit Ethernet",
+    "25GbE"
+   ],
+   "sub_kind": "Wired LAN",
+   "depth": "deep"
+  },
+  {
+   "name": "802.3cd",
+   "aliases": [
+    "50 Gigabit Ethernet",
+    "50GbE"
+   ],
+   "sub_kind": "Wired LAN",
+   "depth": "deep"
+  },
+  {
+   "name": "802.4",
+   "aliases": [
+    "Token Bus",
+    "IEEE 802.4"
+   ],
+   "sub_kind": "Wired LAN",
+   "depth": "deep"
+  },
+  {
+   "name": "802.5",
+   "aliases": [
+    "Token Ring",
+    "IEEE 802.5"
+   ],
+   "sub_kind": "Wired LAN",
+   "depth": "deep"
+  },
+  {
+   "name": "802.12",
+   "aliases": [
+    "Demand Priority",
+    "100VG-AnyLAN"
+   ],
+   "sub_kind": "Wired LAN",
+   "depth": "deep"
+  },
+  {
+   "name": "802.11",
+   "aliases": [
+    "IEEE 802.11",
+    "802.11 WLAN"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "common"
+  },
+  {
+   "name": "Wi-Fi",
+   "aliases": [
+    "WiFi",
+    "Wireless LAN",
+    "WLAN"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "common"
+  },
+  {
+   "name": "802.11ax",
+   "aliases": [
+    "Wi-Fi 6",
+    "WiFi 6",
+    "HE WLAN"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "common"
+  },
+  {
+   "name": "802.11ac",
+   "aliases": [
+    "Wi-Fi 5",
+    "WiFi 5",
+    "VHT"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "common"
+  },
+  {
+   "name": "802.11n",
+   "aliases": [
+    "Wi-Fi 4",
+    "WiFi 4",
+    "HT"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "common"
+  },
+  {
+   "name": "802.11g",
+   "aliases": [
+    "IEEE 802.11g"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "common"
+  },
+  {
+   "name": "802.11b",
+   "aliases": [
+    "IEEE 802.11b"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "common"
+  },
+  {
+   "name": "802.11a",
+   "aliases": [
+    "IEEE 802.11a"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "common"
+  },
+  {
+   "name": "802.11be",
+   "aliases": [
+    "Wi-Fi 7",
+    "WiFi 7",
+    "EHT"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "mid"
+  },
+  {
+   "name": "802.11s",
+   "aliases": [
+    "Wi-Fi mesh",
+    "WLAN mesh networking"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "mid"
+  },
+  {
+   "name": "802.11e",
+   "aliases": [
+    "WMM",
+    "Wi-Fi QoS"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "mid"
+  },
+  {
+   "name": "802.11ad",
+   "aliases": [
+    "WiGig",
+    "60 GHz Wi-Fi"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "deep"
+  },
+  {
+   "name": "802.11ah",
+   "aliases": [
+    "Wi-Fi HaLow",
+    "HaLow"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "deep"
+  },
+  {
+   "name": "802.11p",
+   "aliases": [
+    "WAVE",
+    "vehicular Wi-Fi"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "deep"
+  },
+  {
+   "name": "802.11k",
+   "aliases": [
+    "radio resource measurement"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "deep"
+  },
+  {
+   "name": "802.11ay",
+   "aliases": [
+    "Enhanced Directional Multi-Gigabit",
+    "EDMG"
+   ],
+   "sub_kind": "Wireless LAN",
+   "depth": "deep"
+  },
+  {
+   "name": "802.1Q",
+   "aliases": [
+    "VLAN tagging",
+    "VLAN",
+    "IEEE 802.1Q",
+    "dot1q"
+   ],
+   "sub_kind": "Bridging and switching",
+   "depth": "common"
+  },
+  {
+   "name": "802.1D",
+   "aliases": [
+    "STP",
+    "Spanning Tree Protocol",
+    "Spanning Tree"
+   ],
+   "sub_kind": "Bridging and switching",
+   "depth": "common"
+  },
+  {
+   "name": "802.1w",
+   "aliases": [
+    "RSTP",
+    "Rapid Spanning Tree Protocol",
+    "Rapid Spanning Tree"
+   ],
+   "sub_kind": "Bridging and switching",
+   "depth": "mid"
+  },
+  {
+   "name": "802.1AX",
+   "aliases": [
+    "link aggregation",
+    "LACP",
+    "802.3ad"
+   ],
+   "sub_kind": "Bridging and switching",
+   "depth": "mid"
+  },
+  {
+   "name": "802.1ad",
+   "aliases": [
+    "QinQ",
+    "Provider Bridges",
+    "stacked VLAN"
+   ],
+   "sub_kind": "Bridging and switching",
+   "depth": "mid"
+  },
+  {
+   "name": "802.1p",
+   "aliases": [
+    "traffic class expediting",
+    "CoS priority"
+   ],
+   "sub_kind": "Bridging and switching",
+   "depth": "deep"
+  },
+  {
+   "name": "802.1ah",
+   "aliases": [
+    "Provider Backbone Bridges",
+    "PBB",
+    "MAC-in-MAC"
+   ],
+   "sub_kind": "Bridging and switching",
+   "depth": "deep"
+  },
+  {
+   "name": "802.1Qbb",
+   "aliases": [
+    "Priority Flow Control",
+    "PFC"
+   ],
+   "sub_kind": "Bridging and switching",
+   "depth": "deep"
+  },
+  {
+   "name": "802.1Qav",
+   "aliases": [
+    "Forwarding and Queuing for Time-Sensitive Streams",
+    "credit-based shaper"
+   ],
+   "sub_kind": "Bridging and switching",
+   "depth": "deep"
+  },
+  {
+   "name": "802.1AS",
+   "aliases": [
+    "gPTP",
+    "Timing and Synchronization for Time-Sensitive Applications"
+   ],
+   "sub_kind": "Bridging and switching",
+   "depth": "deep"
+  },
+  {
+   "name": "802.1X",
+   "aliases": [
+    "port-based network access control",
+    "dot1x",
+    "IEEE 802.1X",
+    "PNAC"
+   ],
+   "sub_kind": "Access control and security",
+   "depth": "common"
+  },
+  {
+   "name": "802.11i",
+   "aliases": [
+    "WPA2",
+    "RSN",
+    "Robust Security Network"
+   ],
+   "sub_kind": "Access control and security",
+   "depth": "mid"
+  },
+  {
+   "name": "802.1AE",
+   "aliases": [
+    "MACsec",
+    "MAC Security"
+   ],
+   "sub_kind": "Access control and security",
+   "depth": "mid"
+  },
+  {
+   "name": "802.10",
+   "aliases": [
+    "Standard for Interoperable LAN Security",
+    "SILS"
+   ],
+   "sub_kind": "Access control and security",
+   "depth": "deep"
+  },
+  {
+   "name": "802.15.4",
+   "aliases": [
+    "IEEE 802.15.4",
+    "LR-WPAN",
+    "low-rate WPAN"
+   ],
+   "sub_kind": "Wireless personal area",
+   "depth": "common"
+  },
+  {
+   "name": "Bluetooth",
+   "aliases": [
+    "802.15.1",
+    "Bluetooth standard"
+   ],
+   "sub_kind": "Wireless personal area",
+   "depth": "common"
+  },
+  {
+   "name": "Zigbee",
+   "aliases": [
+    "ZigBee",
+    "802.15.4 Zigbee"
+   ],
+   "sub_kind": "Wireless personal area",
+   "depth": "mid"
+  },
+  {
+   "name": "802.15.1",
+   "aliases": [
+    "IEEE 802.15.1",
+    "Bluetooth WPAN"
+   ],
+   "sub_kind": "Wireless personal area",
+   "depth": "mid"
+  },
+  {
+   "name": "802.15.3",
+   "aliases": [
+    "high-rate WPAN",
+    "UWB WPAN"
+   ],
+   "sub_kind": "Wireless personal area",
+   "depth": "deep"
+  },
+  {
+   "name": "802.15.6",
+   "aliases": [
+    "WBAN",
+    "wireless body area network"
+   ],
+   "sub_kind": "Wireless personal area",
+   "depth": "deep"
+  },
+  {
+   "name": "WiMAX",
+   "aliases": [
+    "Worldwide Interoperability for Microwave Access",
+    "Mobile WiMAX"
+   ],
+   "sub_kind": "Metropolitan and broadband",
+   "depth": "mid"
+  },
+  {
+   "name": "802.16",
+   "aliases": [
+    "IEEE 802.16",
+    "Broadband Wireless Access",
+    "802.16e"
+   ],
+   "sub_kind": "Metropolitan and broadband",
+   "depth": "mid"
+  },
+  {
+   "name": "802.17",
+   "aliases": [
+    "Resilient Packet Ring",
+    "RPR"
+   ],
+   "sub_kind": "Metropolitan and broadband",
+   "depth": "deep"
+  },
+  {
+   "name": "802.20",
+   "aliases": [
+    "Mobile Broadband Wireless Access",
+    "MBWA"
+   ],
+   "sub_kind": "Metropolitan and broadband",
+   "depth": "deep"
+  },
+  {
+   "name": "802.6",
+   "aliases": [
+    "DQDB",
+    "Distributed Queue Dual Bus"
+   ],
+   "sub_kind": "Metropolitan and broadband",
+   "depth": "deep"
+  },
+  {
+   "name": "802.2",
+   "aliases": [
+    "LLC",
+    "Logical Link Control",
+    "IEEE 802.2"
+   ],
+   "sub_kind": "Logical link and framework",
+   "depth": "mid"
+  },
+  {
+   "name": "802.1AB",
+   "aliases": [
+    "LLDP",
+    "Link Layer Discovery Protocol"
+   ],
+   "sub_kind": "Logical link and framework",
+   "depth": "mid"
+  },
+  {
+   "name": "802.1AR",
+   "aliases": [
+    "Secure Device Identity",
+    "DevID",
+    "IDevID"
+   ],
+   "sub_kind": "Logical link and framework",
+   "depth": "deep"
+  },
+  {
+   "name": "802.19",
+   "aliases": [
+    "wireless coexistence",
+    "IEEE 802.19"
+   ],
+   "sub_kind": "Coexistence and emerging",
+   "depth": "deep"
+  },
+  {
+   "name": "802.21",
+   "aliases": [
+    "Media Independent Handover",
+    "MIH"
+   ],
+   "sub_kind": "Coexistence and emerging",
+   "depth": "deep"
+  },
+  {
+   "name": "802.22",
+   "aliases": [
+    "white space TV",
+    "wireless regional area network",
+    "WRAN"
+   ],
+   "sub_kind": "Coexistence and emerging",
+   "depth": "deep"
+  }
+ ]
+}

@@ -1,0 +1,591 @@
+{
+ "cid": "instant-messenger",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an instant messenger",
+ "probe_size": 61,
+ "head_how": "39 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "ICQ",
+  "AIM",
+  "WhatsApp",
+  "Skype",
+  "Telegram",
+  "Yahoo! Messenger",
+  "Signal",
+  "MSN Messenger",
+  "Google Talk",
+  "Slack",
+  "Discord",
+  "Facebook Messenger",
+  "iMessage",
+  "Google Hangouts",
+  "WeChat",
+  "Viber",
+  "LINE",
+  "BlackBerry Messenger",
+  "Microsoft Lync",
+  "Threema",
+  "Microsoft Teams",
+  "KakaoTalk",
+  "Kik",
+  "Tencent QQ",
+  "Wickr",
+  "Wire",
+  "Session",
+  "Briar",
+  "Zulip",
+  "Xfire",
+  "Pidgin",
+  "Jitsi",
+  "Element",
+  "XMPP",
+  "Tox",
+  "Matrix",
+  "YMSG",
+  "MTProto",
+  "Signal Protocol"
+ ],
+ "head_missing": [
+  "Wickr",
+  "Zulip",
+  "Xfire",
+  "Jitsi"
+ ],
+ "share": 0.897,
+ "all_share": 0.852,
+ "probe": [
+  {
+   "name": "ICQ",
+   "aliases": [
+    "I Seek You"
+   ],
+   "sub_kind": "service",
+   "depth": "common"
+  },
+  {
+   "name": "AIM",
+   "aliases": [
+    "AOL Instant Messenger",
+    "AOL IM"
+   ],
+   "sub_kind": "service",
+   "depth": "common"
+  },
+  {
+   "name": "WhatsApp",
+   "aliases": [
+    "WhatsApp Messenger",
+    "whats app"
+   ],
+   "sub_kind": "service",
+   "depth": "common"
+  },
+  {
+   "name": "Skype",
+   "aliases": [
+    "Skype Messenger"
+   ],
+   "sub_kind": "service",
+   "depth": "common"
+  },
+  {
+   "name": "Telegram",
+   "aliases": [
+    "Telegram Messenger"
+   ],
+   "sub_kind": "service",
+   "depth": "common"
+  },
+  {
+   "name": "Yahoo! Messenger",
+   "aliases": [
+    "Yahoo Messenger",
+    "Yahoo IM",
+    "YIM"
+   ],
+   "sub_kind": "service",
+   "depth": "common"
+  },
+  {
+   "name": "Signal",
+   "aliases": [
+    "Signal Messenger",
+    "Signal Private Messenger"
+   ],
+   "sub_kind": "service",
+   "depth": "common"
+  },
+  {
+   "name": "MSN Messenger",
+   "aliases": [
+    "MSN",
+    "Windows Live Messenger",
+    "WLM"
+   ],
+   "sub_kind": "service",
+   "depth": "common"
+  },
+  {
+   "name": "Google Talk",
+   "aliases": [
+    "GTalk",
+    "Gchat",
+    "Google Chat"
+   ],
+   "sub_kind": "service",
+   "depth": "common"
+  },
+  {
+   "name": "Slack",
+   "aliases": [
+    "Slack Technologies"
+   ],
+   "sub_kind": "service",
+   "depth": "common"
+  },
+  {
+   "name": "Discord",
+   "aliases": [
+    "Discord chat"
+   ],
+   "sub_kind": "service",
+   "depth": "common"
+  },
+  {
+   "name": "Facebook Messenger",
+   "aliases": [
+    "Messenger",
+    "FB Messenger"
+   ],
+   "sub_kind": "service",
+   "depth": "common"
+  },
+  {
+   "name": "iMessage",
+   "aliases": [
+    "Apple Messages",
+    "Messages"
+   ],
+   "sub_kind": "service",
+   "depth": "common"
+  },
+  {
+   "name": "Google Hangouts",
+   "aliases": [
+    "Hangouts",
+    "Google Talk Hangouts"
+   ],
+   "sub_kind": "service",
+   "depth": "mid"
+  },
+  {
+   "name": "WeChat",
+   "aliases": [
+    "Weixin"
+   ],
+   "sub_kind": "service",
+   "depth": "mid"
+  },
+  {
+   "name": "Viber",
+   "aliases": [
+    "Rakuten Viber"
+   ],
+   "sub_kind": "service",
+   "depth": "mid"
+  },
+  {
+   "name": "LINE",
+   "aliases": [
+    "Line Messenger",
+    "LINE app"
+   ],
+   "sub_kind": "service",
+   "depth": "mid"
+  },
+  {
+   "name": "BlackBerry Messenger",
+   "aliases": [
+    "BBM",
+    "BlackBerry Messenger Enterprise"
+   ],
+   "sub_kind": "service",
+   "depth": "mid"
+  },
+  {
+   "name": "Microsoft Lync",
+   "aliases": [
+    "Lync",
+    "Lync Server",
+    "Skype for Business"
+   ],
+   "sub_kind": "service",
+   "depth": "mid"
+  },
+  {
+   "name": "IBM Sametime",
+   "aliases": [
+    "Sametime",
+    "Lotus Sametime"
+   ],
+   "sub_kind": "service",
+   "depth": "mid"
+  },
+  {
+   "name": "Threema",
+   "aliases": [
+    "Threema messenger"
+   ],
+   "sub_kind": "service",
+   "depth": "mid"
+  },
+  {
+   "name": "Microsoft Teams",
+   "aliases": [
+    "Teams",
+    "MS Teams"
+   ],
+   "sub_kind": "service",
+   "depth": "mid"
+  },
+  {
+   "name": "KakaoTalk",
+   "aliases": [
+    "Kakao Talk",
+    "KakaoTalk Messenger"
+   ],
+   "sub_kind": "service",
+   "depth": "mid"
+  },
+  {
+   "name": "Kik",
+   "aliases": [
+    "Kik Messenger"
+   ],
+   "sub_kind": "service",
+   "depth": "mid"
+  },
+  {
+   "name": "Gadu-Gadu",
+   "aliases": [
+    "GG",
+    "Gadu Gadu"
+   ],
+   "sub_kind": "service",
+   "depth": "deep"
+  },
+  {
+   "name": "Windows Messenger",
+   "aliases": [
+    "MSN Messenger Service Windows XP"
+   ],
+   "sub_kind": "service",
+   "depth": "deep"
+  },
+  {
+   "name": "Meebo",
+   "aliases": [
+    "Meebo Messenger"
+   ],
+   "sub_kind": "service",
+   "depth": "deep"
+  },
+  {
+   "name": "Tencent QQ",
+   "aliases": [
+    "QQ",
+    "OICQ"
+   ],
+   "sub_kind": "service",
+   "depth": "deep"
+  },
+  {
+   "name": "Wickr",
+   "aliases": [
+    "Wickr Me",
+    "Wickr Pro"
+   ],
+   "sub_kind": "service",
+   "depth": "deep"
+  },
+  {
+   "name": "Wire",
+   "aliases": [
+    "Wire messenger",
+    "Wire Swiss"
+   ],
+   "sub_kind": "service",
+   "depth": "deep"
+  },
+  {
+   "name": "Session",
+   "aliases": [
+    "Session messenger",
+    "Oxen Session"
+   ],
+   "sub_kind": "service",
+   "depth": "deep"
+  },
+  {
+   "name": "Briar",
+   "aliases": [
+    "Briar messenger"
+   ],
+   "sub_kind": "service",
+   "depth": "deep"
+  },
+  {
+   "name": "Zulip",
+   "aliases": [
+    "Zulip chat"
+   ],
+   "sub_kind": "service",
+   "depth": "deep"
+  },
+  {
+   "name": "HipChat",
+   "aliases": [
+    "Hip Chat",
+    "Atlassian HipChat"
+   ],
+   "sub_kind": "service",
+   "depth": "deep"
+  },
+  {
+   "name": "Tlen",
+   "aliases": [
+    "Tlen.pl",
+    "Tlen messenger"
+   ],
+   "sub_kind": "service",
+   "depth": "deep"
+  },
+  {
+   "name": "Xfire",
+   "aliases": [
+    "X-Fire"
+   ],
+   "sub_kind": "service",
+   "depth": "deep"
+  },
+  {
+   "name": "Zephyr",
+   "aliases": [
+    "Zephyr Notification Service",
+    "Project Athena Zephyr"
+   ],
+   "sub_kind": "service",
+   "depth": "deep"
+  },
+  {
+   "name": "Unix talk",
+   "aliases": [
+    "talk",
+    "ntalk",
+    "BSD talk"
+   ],
+   "sub_kind": "service",
+   "depth": "deep"
+  },
+  {
+   "name": "Pidgin",
+   "aliases": [
+    "Gaim",
+    "GAIM"
+   ],
+   "sub_kind": "client",
+   "depth": "common"
+  },
+  {
+   "name": "Trillian",
+   "aliases": [
+    "Trillian Astra",
+    "Trillian Pro"
+   ],
+   "sub_kind": "client",
+   "depth": "common"
+  },
+  {
+   "name": "Miranda IM",
+   "aliases": [
+    "Miranda",
+    "Miranda NG"
+   ],
+   "sub_kind": "client",
+   "depth": "mid"
+  },
+  {
+   "name": "Kopete",
+   "aliases": [
+    "KDE Kopete"
+   ],
+   "sub_kind": "client",
+   "depth": "mid"
+  },
+  {
+   "name": "Adium",
+   "aliases": [
+    "Adium X"
+   ],
+   "sub_kind": "client",
+   "depth": "mid"
+  },
+  {
+   "name": "Gajim",
+   "aliases": [
+    "Gajim XMPP"
+   ],
+   "sub_kind": "client",
+   "depth": "mid"
+  },
+  {
+   "name": "Psi",
+   "aliases": [
+    "Psi XMPP",
+    "Psi+"
+   ],
+   "sub_kind": "client",
+   "depth": "mid"
+  },
+  {
+   "name": "Conversations",
+   "aliases": [
+    "Conversations XMPP",
+    "Conversations Android"
+   ],
+   "sub_kind": "client",
+   "depth": "deep"
+  },
+  {
+   "name": "Jitsi",
+   "aliases": [
+    "SIP Communicator",
+    "Jitsi Desktop"
+   ],
+   "sub_kind": "client",
+   "depth": "deep"
+  },
+  {
+   "name": "Empathy",
+   "aliases": [
+    "GNOME Empathy"
+   ],
+   "sub_kind": "client",
+   "depth": "deep"
+  },
+  {
+   "name": "Element",
+   "aliases": [
+    "Riot",
+    "Riot.im",
+    "Element Matrix client"
+   ],
+   "sub_kind": "client",
+   "depth": "deep"
+  },
+  {
+   "name": "XMPP",
+   "aliases": [
+    "Jabber",
+    "Extensible Messaging and Presence Protocol"
+   ],
+   "sub_kind": "protocol",
+   "depth": "common"
+  },
+  {
+   "name": "OSCAR",
+   "aliases": [
+    "Open System for Communication in Realtime",
+    "AIM protocol"
+   ],
+   "sub_kind": "protocol",
+   "depth": "mid"
+  },
+  {
+   "name": "MSNP",
+   "aliases": [
+    "Microsoft Notification Protocol",
+    "MSN Messenger Protocol"
+   ],
+   "sub_kind": "protocol",
+   "depth": "mid"
+  },
+  {
+   "name": "Tox",
+   "aliases": [
+    "Tox protocol",
+    "Tox messenger"
+   ],
+   "sub_kind": "protocol",
+   "depth": "mid"
+  },
+  {
+   "name": "Matrix",
+   "aliases": [
+    "Matrix protocol",
+    "Matrix.org"
+   ],
+   "sub_kind": "protocol",
+   "depth": "mid"
+  },
+  {
+   "name": "TOC",
+   "aliases": [
+    "Talk to OSCAR",
+    "TOC protocol"
+   ],
+   "sub_kind": "protocol",
+   "depth": "deep"
+  },
+  {
+   "name": "YMSG",
+   "aliases": [
+    "Yahoo Messenger protocol"
+   ],
+   "sub_kind": "protocol",
+   "depth": "deep"
+  },
+  {
+   "name": "SILC",
+   "aliases": [
+    "Secure Internet Live Conferencing"
+   ],
+   "sub_kind": "protocol",
+   "depth": "deep"
+  },
+  {
+   "name": "MTProto",
+   "aliases": [
+    "Telegram protocol",
+    "MTProto protocol"
+   ],
+   "sub_kind": "protocol",
+   "depth": "deep"
+  },
+  {
+   "name": "Signal Protocol",
+   "aliases": [
+    "Double Ratchet",
+    "Axolotl"
+   ],
+   "sub_kind": "protocol",
+   "depth": "deep"
+  },
+  {
+   "name": "SIMPLE",
+   "aliases": [
+    "SIP for Instant Messaging and Presence Leveraging Extensions"
+   ],
+   "sub_kind": "protocol",
+   "depth": "deep"
+  },
+  {
+   "name": "IMPP",
+   "aliases": [
+    "Instant Messaging and Presence Protocol"
+   ],
+   "sub_kind": "protocol",
+   "depth": "deep"
+  }
+ ]
+}

@@ -1,0 +1,553 @@
+{
+ "cid": "state-management-library",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a state management library",
+ "probe_size": 60,
+ "head_how": "3 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Robot",
+  "Relay",
+  "The Elm Architecture",
+  "Redux",
+  "Backbone.js",
+  "Kea",
+  "Knockout.js",
+  "Pinia"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.833,
+ "probe": [
+  {
+   "name": "Redux",
+   "aliases": [
+    "reduxjs",
+    "react-redux"
+   ],
+   "sub_kind": "Flux-style stores",
+   "depth": "common"
+  },
+  {
+   "name": "Redux Toolkit",
+   "aliases": [
+    "RTK",
+    "reduxjs toolkit",
+    "@reduxjs/toolkit"
+   ],
+   "sub_kind": "Flux-style stores",
+   "depth": "common"
+  },
+  {
+   "name": "Flux",
+   "aliases": [
+    "Facebook Flux",
+    "Flux architecture",
+    "Flux pattern"
+   ],
+   "sub_kind": "Flux-style stores",
+   "depth": "common"
+  },
+  {
+   "name": "Reflux",
+   "aliases": [
+    "RefluxJS"
+   ],
+   "sub_kind": "Flux-style stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Alt.js",
+   "aliases": [
+    "alt",
+    "altjs"
+   ],
+   "sub_kind": "Flux-style stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Rematch",
+   "aliases": [
+    "rematch js"
+   ],
+   "sub_kind": "Flux-style stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Fluxxor",
+   "aliases": [],
+   "sub_kind": "Flux-style stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Flummox",
+   "aliases": [],
+   "sub_kind": "Flux-style stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Marty.js",
+   "aliases": [
+    "Marty",
+    "martyjs"
+   ],
+   "sub_kind": "Flux-style stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Fluxible",
+   "aliases": [
+    "fluxible js"
+   ],
+   "sub_kind": "Flux-style stores",
+   "depth": "deep"
+  },
+  {
+   "name": "McFly",
+   "aliases": [
+    "mcfly flux"
+   ],
+   "sub_kind": "Flux-style stores",
+   "depth": "deep"
+  },
+  {
+   "name": "DeLorean.js",
+   "aliases": [
+    "DeLorean",
+    "delorean flux"
+   ],
+   "sub_kind": "Flux-style stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Redux Zero",
+   "aliases": [
+    "redux-zero"
+   ],
+   "sub_kind": "Flux-style stores",
+   "depth": "deep"
+  },
+  {
+   "name": "MobX",
+   "aliases": [
+    "mobx-react"
+   ],
+   "sub_kind": "Observable and proxy stores",
+   "depth": "common"
+  },
+  {
+   "name": "Valtio",
+   "aliases": [
+    "valtio proxy"
+   ],
+   "sub_kind": "Observable and proxy stores",
+   "depth": "common"
+  },
+  {
+   "name": "MobX State Tree",
+   "aliases": [
+    "MST",
+    "mobx-state-tree"
+   ],
+   "sub_kind": "Observable and proxy stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Legend-State",
+   "aliases": [
+    "Legend State",
+    "legendapp state"
+   ],
+   "sub_kind": "Observable and proxy stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Knockout.js",
+   "aliases": [
+    "Knockout",
+    "KnockoutJS",
+    "knockout observables"
+   ],
+   "sub_kind": "Observable and proxy stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Overmind",
+   "aliases": [
+    "overmindjs"
+   ],
+   "sub_kind": "Observable and proxy stores",
+   "depth": "mid"
+  },
+  {
+   "name": "mobx-keystone",
+   "aliases": [
+    "MobX Keystone",
+    "keystone mobx"
+   ],
+   "sub_kind": "Observable and proxy stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Cerebral",
+   "aliases": [
+    "cerebral js",
+    "cerebraljs"
+   ],
+   "sub_kind": "Observable and proxy stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Recoil",
+   "aliases": [
+    "recoiljs"
+   ],
+   "sub_kind": "Atomic and signal stores",
+   "depth": "common"
+  },
+  {
+   "name": "Jotai",
+   "aliases": [
+    "jotai atoms"
+   ],
+   "sub_kind": "Atomic and signal stores",
+   "depth": "common"
+  },
+  {
+   "name": "Nanostores",
+   "aliases": [
+    "nano stores",
+    "nanostores js"
+   ],
+   "sub_kind": "Atomic and signal stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Hookstate",
+   "aliases": [
+    "hookstate js",
+    "@hookstate/core"
+   ],
+   "sub_kind": "Atomic and signal stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Preact Signals",
+   "aliases": [
+    "@preact/signals",
+    "preact signal"
+   ],
+   "sub_kind": "Atomic and signal stores",
+   "depth": "mid"
+  },
+  {
+   "name": "S.js",
+   "aliases": [
+    "S js",
+    "adamhaile S"
+   ],
+   "sub_kind": "Atomic and signal stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Reatom",
+   "aliases": [
+    "reatom js"
+   ],
+   "sub_kind": "Atomic and signal stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Zustand",
+   "aliases": [
+    "zustand react",
+    "pmndrs zustand"
+   ],
+   "sub_kind": "Minimal hook stores",
+   "depth": "common"
+  },
+  {
+   "name": "Easy Peasy",
+   "aliases": [
+    "easy-peasy",
+    "easypeasy"
+   ],
+   "sub_kind": "Minimal hook stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Effector",
+   "aliases": [
+    "effector js",
+    "effector-react"
+   ],
+   "sub_kind": "Minimal hook stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Akita",
+   "aliases": [
+    "datorama akita",
+    "@datorama/akita"
+   ],
+   "sub_kind": "Minimal hook stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Unistore",
+   "aliases": [
+    "unistore js"
+   ],
+   "sub_kind": "Minimal hook stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Storeon",
+   "aliases": [
+    "storeon js"
+   ],
+   "sub_kind": "Minimal hook stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Kea",
+   "aliases": [
+    "kea js",
+    "keajs"
+   ],
+   "sub_kind": "Minimal hook stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Concent",
+   "aliases": [
+    "concent react"
+   ],
+   "sub_kind": "Minimal hook stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Freactal",
+   "aliases": [
+    "freactal js"
+   ],
+   "sub_kind": "Minimal hook stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Vuex",
+   "aliases": [
+    "vuex store"
+   ],
+   "sub_kind": "Framework-bound stores",
+   "depth": "common"
+  },
+  {
+   "name": "Pinia",
+   "aliases": [
+    "vue pinia"
+   ],
+   "sub_kind": "Framework-bound stores",
+   "depth": "common"
+  },
+  {
+   "name": "NgRx",
+   "aliases": [
+    "ngrx store",
+    "@ngrx/store",
+    "ng rx"
+   ],
+   "sub_kind": "Framework-bound stores",
+   "depth": "common"
+  },
+  {
+   "name": "NGXS",
+   "aliases": [
+    "@ngxs/store",
+    "ngxs store"
+   ],
+   "sub_kind": "Framework-bound stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Elf",
+   "aliases": [
+    "ngneat elf",
+    "@ngneat/elf"
+   ],
+   "sub_kind": "Framework-bound stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Ember Data",
+   "aliases": [
+    "ember-data",
+    "emberdata"
+   ],
+   "sub_kind": "Framework-bound stores",
+   "depth": "deep"
+  },
+  {
+   "name": "NgRx SignalStore",
+   "aliases": [
+    "signalstore",
+    "ngrx signals"
+   ],
+   "sub_kind": "Framework-bound stores",
+   "depth": "deep"
+  },
+  {
+   "name": "XState",
+   "aliases": [
+    "x state",
+    "xstate js",
+    "statelyai xstate"
+   ],
+   "sub_kind": "State machines",
+   "depth": "common"
+  },
+  {
+   "name": "Robot",
+   "aliases": [
+    "robot3",
+    "Robot3",
+    "robot fsm"
+   ],
+   "sub_kind": "State machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Cycle.js",
+   "aliases": [
+    "Cycle",
+    "CycleJS"
+   ],
+   "sub_kind": "State machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Machina.js",
+   "aliases": [
+    "machina",
+    "machinajs"
+   ],
+   "sub_kind": "State machines",
+   "depth": "deep"
+  },
+  {
+   "name": "XState Store",
+   "aliases": [
+    "@xstate/store",
+    "xstate store"
+   ],
+   "sub_kind": "State machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Zag.js",
+   "aliases": [
+    "Zag",
+    "zagjs"
+   ],
+   "sub_kind": "State machines",
+   "depth": "deep"
+  },
+  {
+   "name": "TanStack Query",
+   "aliases": [
+    "React Query",
+    "react-query",
+    "tanstack",
+    "@tanstack/react-query"
+   ],
+   "sub_kind": "Server-state caches",
+   "depth": "common"
+  },
+  {
+   "name": "SWR",
+   "aliases": [
+    "stale-while-revalidate",
+    "vercel swr",
+    "useSWR"
+   ],
+   "sub_kind": "Server-state caches",
+   "depth": "common"
+  },
+  {
+   "name": "Apollo Client",
+   "aliases": [
+    "Apollo",
+    "apollo graphql",
+    "apollo-client"
+   ],
+   "sub_kind": "Server-state caches",
+   "depth": "common"
+  },
+  {
+   "name": "RTK Query",
+   "aliases": [
+    "redux toolkit query",
+    "rtkq"
+   ],
+   "sub_kind": "Server-state caches",
+   "depth": "mid"
+  },
+  {
+   "name": "Relay",
+   "aliases": [
+    "Relay Modern",
+    "relay store",
+    "facebook relay"
+   ],
+   "sub_kind": "Server-state caches",
+   "depth": "mid"
+  },
+  {
+   "name": "urql",
+   "aliases": [
+    "URQL",
+    "formidable urql"
+   ],
+   "sub_kind": "Server-state caches",
+   "depth": "deep"
+  },
+  {
+   "name": "Backbone.js",
+   "aliases": [
+    "Backbone",
+    "BackboneJS",
+    "backbone models"
+   ],
+   "sub_kind": "Historical",
+   "depth": "mid"
+  },
+  {
+   "name": "The Elm Architecture",
+   "aliases": [
+    "Elm Architecture",
+    "TEA",
+    "Elm",
+    "Model View Update"
+   ],
+   "sub_kind": "Historical",
+   "depth": "mid"
+  },
+  {
+   "name": "Spine.js",
+   "aliases": [
+    "Spine",
+    "spinejs"
+   ],
+   "sub_kind": "Historical",
+   "depth": "deep"
+  },
+  {
+   "name": "Ampersand State",
+   "aliases": [
+    "ampersand-state",
+    "ampersand.js"
+   ],
+   "sub_kind": "Historical",
+   "depth": "deep"
+  }
+ ]
+}

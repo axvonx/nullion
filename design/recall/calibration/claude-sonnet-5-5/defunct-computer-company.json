@@ -1,0 +1,1175 @@
+{
+ "cid": "defunct-computer-company",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a computer hardware company that no longer exists",
+ "probe_size": 134,
+ "head_how": "40 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Commodore",
+  "Osborne Computer Corporation",
+  "Acorn Computers",
+  "Kaypro",
+  "Digital Equipment Corporation",
+  "Wang Laboratories",
+  "Data General",
+  "Control Data Corporation",
+  "Burroughs Corporation",
+  "UNIVAC",
+  "Amdahl Corporation",
+  "Tandem Computers",
+  "International Computers Limited",
+  "English Electric",
+  "Sun Microsystems",
+  "NeXT",
+  "Apollo Computer",
+  "Silicon Graphics",
+  "Symbolics",
+  "MIPS Computer Systems",
+  "Cray Research",
+  "Thinking Machines Corporation",
+  "Cray Computer Corporation",
+  "Compaq",
+  "AST Research",
+  "Escom",
+  "Cyrix",
+  "Fairchild Semiconductor",
+  "Transmeta",
+  "MOS Technology",
+  "National Semiconductor",
+  "3dfx Interactive",
+  "ATI Technologies",
+  "S3 Graphics",
+  "Diamond Multimedia",
+  "Rendition",
+  "VideoLogic",
+  "Iomega",
+  "Micropolis",
+  "Hitachi Global Storage Technologies"
+ ],
+ "head_missing": [
+  "MIPS Computer Systems",
+  "Cray Computer Corporation",
+  "Diamond Multimedia",
+  "VideoLogic",
+  "Hitachi Global Storage Technologies"
+ ],
+ "share": 0.875,
+ "all_share": 0.843,
+ "probe": [
+  {
+   "name": "Commodore",
+   "aliases": [
+    "Commodore International",
+    "Commodore Business Machines",
+    "CBM"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "common"
+  },
+  {
+   "name": "Osborne Computer Corporation",
+   "aliases": [
+    "Osborne Computer",
+    "Osborne"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "common"
+  },
+  {
+   "name": "Acorn Computers",
+   "aliases": [
+    "Acorn",
+    "Acorn Computer Group"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "common"
+  },
+  {
+   "name": "Amiga Corporation",
+   "aliases": [
+    "Amiga Inc",
+    "Hi-Toro"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "mid"
+  },
+  {
+   "name": "Coleco",
+   "aliases": [
+    "Coleco Industries",
+    "Connecticut Leather Company"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "mid"
+  },
+  {
+   "name": "Kaypro",
+   "aliases": [
+    "Kaypro Corporation",
+    "Non-Linear Systems"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "mid"
+  },
+  {
+   "name": "MITS",
+   "aliases": [
+    "Micro Instrumentation and Telemetry Systems"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "mid"
+  },
+  {
+   "name": "Dragon Data",
+   "aliases": [
+    "Dragon Data Ltd"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "deep"
+  },
+  {
+   "name": "Oric Products International",
+   "aliases": [
+    "Tangerine Computer Systems",
+    "Oric"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "deep"
+  },
+  {
+   "name": "Eagle Computer",
+   "aliases": [
+    "Eagle Computer Inc"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "deep"
+  },
+  {
+   "name": "Morrow Designs",
+   "aliases": [
+    "Morrow Computers"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "deep"
+  },
+  {
+   "name": "Cromemco",
+   "aliases": [
+    "Cromemco Inc"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "deep"
+  },
+  {
+   "name": "IMSAI",
+   "aliases": [
+    "IMS Associates",
+    "IMSAI Manufacturing Corporation"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "deep"
+  },
+  {
+   "name": "Processor Technology",
+   "aliases": [
+    "Processor Technology Corporation"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "deep"
+  },
+  {
+   "name": "North Star Computers",
+   "aliases": [
+    "North Star"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "deep"
+  },
+  {
+   "name": "Jupiter Cantab",
+   "aliases": [
+    "Jupiter Ace Ltd"
+   ],
+   "sub_kind": "Home and personal computers",
+   "depth": "deep"
+  },
+  {
+   "name": "Digital Equipment Corporation",
+   "aliases": [
+    "DEC",
+    "Digital",
+    "Digital Equipment"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "common"
+  },
+  {
+   "name": "Wang Laboratories",
+   "aliases": [
+    "Wang",
+    "Wang Labs"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "common"
+  },
+  {
+   "name": "Data General",
+   "aliases": [
+    "Data General Corporation"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "common"
+  },
+  {
+   "name": "Control Data Corporation",
+   "aliases": [
+    "CDC",
+    "Control Data"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "common"
+  },
+  {
+   "name": "Prime Computer",
+   "aliases": [
+    "Prime",
+    "PR1ME Computer"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "mid"
+  },
+  {
+   "name": "Burroughs Corporation",
+   "aliases": [
+    "Burroughs"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "mid"
+  },
+  {
+   "name": "UNIVAC",
+   "aliases": [
+    "Sperry Rand",
+    "Sperry Univac",
+    "Remington Rand"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "mid"
+  },
+  {
+   "name": "Amdahl Corporation",
+   "aliases": [
+    "Amdahl"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "mid"
+  },
+  {
+   "name": "Tandem Computers",
+   "aliases": [
+    "Tandem"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "mid"
+  },
+  {
+   "name": "Nixdorf Computer",
+   "aliases": [
+    "Nixdorf",
+    "Nixdorf Computer AG"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "mid"
+  },
+  {
+   "name": "International Computers Limited",
+   "aliases": [
+    "ICL"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "mid"
+  },
+  {
+   "name": "Norsk Data",
+   "aliases": [
+    "Norsk Data AS"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "Scientific Data Systems",
+   "aliases": [
+    "SDS"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "Four-Phase Systems",
+   "aliases": [
+    "Four Phase Systems"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "Datapoint",
+   "aliases": [
+    "Datapoint Corporation",
+    "Computer Terminal Corporation",
+    "CTC"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "English Electric",
+   "aliases": [
+    "English Electric Company"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "Elliott Brothers",
+   "aliases": [
+    "Elliott Automation"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "Modular Computer Systems",
+   "aliases": [
+    "Modcomp"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "Siemens Nixdorf",
+   "aliases": [
+    "Siemens Nixdorf Informationssysteme",
+    "SNI"
+   ],
+   "sub_kind": "Mainframes and minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "Sun Microsystems",
+   "aliases": [
+    "Sun",
+    "Sun Micro"
+   ],
+   "sub_kind": "Workstations",
+   "depth": "common"
+  },
+  {
+   "name": "NeXT",
+   "aliases": [
+    "NeXT Computer",
+    "NeXT Inc"
+   ],
+   "sub_kind": "Workstations",
+   "depth": "common"
+  },
+  {
+   "name": "Apollo Computer",
+   "aliases": [
+    "Apollo"
+   ],
+   "sub_kind": "Workstations",
+   "depth": "common"
+  },
+  {
+   "name": "Silicon Graphics",
+   "aliases": [
+    "SGI",
+    "Silicon Graphics Inc"
+   ],
+   "sub_kind": "Workstations",
+   "depth": "common"
+  },
+  {
+   "name": "Symbolics",
+   "aliases": [
+    "Symbolics Inc"
+   ],
+   "sub_kind": "Workstations",
+   "depth": "mid"
+  },
+  {
+   "name": "Intergraph",
+   "aliases": [
+    "Intergraph Corporation"
+   ],
+   "sub_kind": "Workstations",
+   "depth": "mid"
+  },
+  {
+   "name": "MIPS Computer Systems",
+   "aliases": [
+    "MIPS Computer"
+   ],
+   "sub_kind": "Workstations",
+   "depth": "deep"
+  },
+  {
+   "name": "Three Rivers Computer Corporation",
+   "aliases": [
+    "Three Rivers",
+    "PERQ"
+   ],
+   "sub_kind": "Workstations",
+   "depth": "deep"
+  },
+  {
+   "name": "Lisp Machines Inc",
+   "aliases": [
+    "LMI",
+    "Lisp Machines"
+   ],
+   "sub_kind": "Workstations",
+   "depth": "deep"
+  },
+  {
+   "name": "Ardent Computer",
+   "aliases": [
+    "Ardent",
+    "Stardent"
+   ],
+   "sub_kind": "Workstations",
+   "depth": "deep"
+  },
+  {
+   "name": "Stellar Computer",
+   "aliases": [
+    "Stellar"
+   ],
+   "sub_kind": "Workstations",
+   "depth": "deep"
+  },
+  {
+   "name": "Whitechapel Computer Works",
+   "aliases": [
+    "Whitechapel Computers",
+    "Whitechapel Workstations"
+   ],
+   "sub_kind": "Workstations",
+   "depth": "deep"
+  },
+  {
+   "name": "Cray Research",
+   "aliases": [
+    "Cray",
+    "Cray Inc"
+   ],
+   "sub_kind": "Supercomputers and parallel machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Thinking Machines Corporation",
+   "aliases": [
+    "Thinking Machines"
+   ],
+   "sub_kind": "Supercomputers and parallel machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Convex Computer",
+   "aliases": [
+    "Convex",
+    "Convex Computer Corporation"
+   ],
+   "sub_kind": "Supercomputers and parallel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Kendall Square Research",
+   "aliases": [
+    "KSR"
+   ],
+   "sub_kind": "Supercomputers and parallel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "MasPar",
+   "aliases": [
+    "MasPar Computer Corporation"
+   ],
+   "sub_kind": "Supercomputers and parallel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "ETA Systems",
+   "aliases": [
+    "ETA"
+   ],
+   "sub_kind": "Supercomputers and parallel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Cray Computer Corporation",
+   "aliases": [
+    "CCC"
+   ],
+   "sub_kind": "Supercomputers and parallel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Supercomputer Systems Inc",
+   "aliases": [
+    "SSI"
+   ],
+   "sub_kind": "Supercomputers and parallel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "nCUBE",
+   "aliases": [
+    "nCUBE Corporation"
+   ],
+   "sub_kind": "Supercomputers and parallel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Meiko Scientific",
+   "aliases": [
+    "Meiko"
+   ],
+   "sub_kind": "Supercomputers and parallel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Denelcor",
+   "aliases": [
+    "Denelcor Inc"
+   ],
+   "sub_kind": "Supercomputers and parallel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Floating Point Systems",
+   "aliases": [
+    "FPS"
+   ],
+   "sub_kind": "Supercomputers and parallel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Parsytec",
+   "aliases": [
+    "Parsytec GmbH"
+   ],
+   "sub_kind": "Supercomputers and parallel machines",
+   "depth": "deep"
+  },
+  {
+   "name": "Sequent Computer Systems",
+   "aliases": [
+    "Sequent"
+   ],
+   "sub_kind": "Supercomputers and parallel machines",
+   "depth": "mid"
+  },
+  {
+   "name": "Compaq",
+   "aliases": [
+    "Compaq Computer",
+    "Compaq Computer Corporation"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "common"
+  },
+  {
+   "name": "Everex Systems",
+   "aliases": [
+    "Everex"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "mid"
+  },
+  {
+   "name": "Tandon Corporation",
+   "aliases": [
+    "Tandon"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "mid"
+  },
+  {
+   "name": "Zenith Data Systems",
+   "aliases": [
+    "ZDS",
+    "Zenith"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "mid"
+  },
+  {
+   "name": "AST Research",
+   "aliases": [
+    "AST",
+    "AST Computer"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "mid"
+  },
+  {
+   "name": "Leading Edge",
+   "aliases": [
+    "Leading Edge Products"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "mid"
+  },
+  {
+   "name": "Escom",
+   "aliases": [
+    "Escom AG"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "mid"
+  },
+  {
+   "name": "Northgate Computer Systems",
+   "aliases": [
+    "Northgate"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "deep"
+  },
+  {
+   "name": "CompuAdd",
+   "aliases": [
+    "CompuAdd Computer Corporation"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Zeos International",
+   "aliases": [
+    "Zeos"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Elonex",
+   "aliases": [
+    "Elonex plc"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Tulip Computers",
+   "aliases": [
+    "Tulip"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Vobis",
+   "aliases": [
+    "Vobis Microcomputer"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Micron Electronics",
+   "aliases": [
+    "MicronPC"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Apricot Computers",
+   "aliases": [
+    "Apricot",
+    "ACT Apricot"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "deep"
+  },
+  {
+   "name": "Fujitsu Siemens Computers",
+   "aliases": [
+    "Fujitsu Siemens"
+   ],
+   "sub_kind": "PC makers and clone builders",
+   "depth": "mid"
+  },
+  {
+   "name": "Cyrix",
+   "aliases": [
+    "Cyrix Corporation"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "common"
+  },
+  {
+   "name": "Mostek",
+   "aliases": [
+    "Mostek Corporation"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "common"
+  },
+  {
+   "name": "Fairchild Semiconductor",
+   "aliases": [
+    "Fairchild"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "common"
+  },
+  {
+   "name": "Transmeta",
+   "aliases": [
+    "Transmeta Corporation"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "mid"
+  },
+  {
+   "name": "Inmos",
+   "aliases": [
+    "INMOS Limited"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "mid"
+  },
+  {
+   "name": "MOS Technology",
+   "aliases": [
+    "MOS Tech",
+    "MOS"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "mid"
+  },
+  {
+   "name": "NexGen",
+   "aliases": [
+    "NexGen Inc"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "mid"
+  },
+  {
+   "name": "National Semiconductor",
+   "aliases": [
+    "National Semi"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "mid"
+  },
+  {
+   "name": "Chips and Technologies",
+   "aliases": [
+    "C&T"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "mid"
+  },
+  {
+   "name": "Weitek",
+   "aliases": [
+    "Weitek Corporation"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "deep"
+  },
+  {
+   "name": "Rise Technology",
+   "aliases": [
+    "Rise mP6"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "deep"
+  },
+  {
+   "name": "Centaur Technology",
+   "aliases": [
+    "Centaur"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "deep"
+  },
+  {
+   "name": "Exponential Technology",
+   "aliases": [
+    "Exponential"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "deep"
+  },
+  {
+   "name": "Signetics",
+   "aliases": [
+    "Signetics Corporation"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "deep"
+  },
+  {
+   "name": "Synertek",
+   "aliases": [
+    "Synertek Inc"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "deep"
+  },
+  {
+   "name": "SiByte",
+   "aliases": [
+    "SiByte Inc"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "deep"
+  },
+  {
+   "name": "Alchemy Semiconductor",
+   "aliases": [
+    "Alchemy"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "deep"
+  },
+  {
+   "name": "Tilera",
+   "aliases": [
+    "Tilera Corporation"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "deep"
+  },
+  {
+   "name": "Calxeda",
+   "aliases": [
+    "Calxeda Inc"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "deep"
+  },
+  {
+   "name": "American Microsystems",
+   "aliases": [
+    "AMI"
+   ],
+   "sub_kind": "Processors and chips",
+   "depth": "deep"
+  },
+  {
+   "name": "3dfx Interactive",
+   "aliases": [
+    "3dfx",
+    "Voodoo maker"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "common"
+  },
+  {
+   "name": "ATI Technologies",
+   "aliases": [
+    "ATI",
+    "ATI Tech"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "common"
+  },
+  {
+   "name": "S3 Graphics",
+   "aliases": [
+    "S3",
+    "S3 Incorporated"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "mid"
+  },
+  {
+   "name": "Tseng Labs",
+   "aliases": [
+    "Tseng"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "mid"
+  },
+  {
+   "name": "Trident Microsystems",
+   "aliases": [
+    "Trident"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "mid"
+  },
+  {
+   "name": "3Dlabs",
+   "aliases": [
+    "3Dlabs Inc"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "mid"
+  },
+  {
+   "name": "Hercules Computer Technology",
+   "aliases": [
+    "Hercules"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "mid"
+  },
+  {
+   "name": "Diamond Multimedia",
+   "aliases": [
+    "Diamond Multimedia Systems"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "mid"
+  },
+  {
+   "name": "Rendition",
+   "aliases": [
+    "Rendition Inc"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "mid"
+  },
+  {
+   "name": "Ageia",
+   "aliases": [
+    "Ageia Technologies"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "mid"
+  },
+  {
+   "name": "Chromatic Research",
+   "aliases": [
+    "Chromatic"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "deep"
+  },
+  {
+   "name": "Number Nine Visual Technology",
+   "aliases": [
+    "Number Nine",
+    "#9"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "deep"
+  },
+  {
+   "name": "STB Systems",
+   "aliases": [
+    "STB"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "deep"
+  },
+  {
+   "name": "Orchid Technology",
+   "aliases": [
+    "Orchid"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "deep"
+  },
+  {
+   "name": "Oak Technology",
+   "aliases": [
+    "Oak Technology Inc"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "deep"
+  },
+  {
+   "name": "VideoLogic",
+   "aliases": [
+    "VideoLogic Systems"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "deep"
+  },
+  {
+   "name": "Bitboys",
+   "aliases": [
+    "Bitboys Oy"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "deep"
+  },
+  {
+   "name": "Advanced Gravis",
+   "aliases": [
+    "Gravis",
+    "Advanced Gravis Computer Technology"
+   ],
+   "sub_kind": "Graphics and game hardware",
+   "depth": "deep"
+  },
+  {
+   "name": "Maxtor",
+   "aliases": [
+    "Maxtor Corporation"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "common"
+  },
+  {
+   "name": "Iomega",
+   "aliases": [
+    "Iomega Corporation"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "common"
+  },
+  {
+   "name": "SyQuest Technology",
+   "aliases": [
+    "SyQuest"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "mid"
+  },
+  {
+   "name": "Conner Peripherals",
+   "aliases": [
+    "Conner"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "mid"
+  },
+  {
+   "name": "Micropolis",
+   "aliases": [
+    "Micropolis Corporation"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "mid"
+  },
+  {
+   "name": "Priam Corporation",
+   "aliases": [
+    "Priam"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "mid"
+  },
+  {
+   "name": "Shugart Associates",
+   "aliases": [
+    "Shugart"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "mid"
+  },
+  {
+   "name": "Exabyte",
+   "aliases": [
+    "Exabyte Corporation"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "mid"
+  },
+  {
+   "name": "Storage Technology Corporation",
+   "aliases": [
+    "StorageTek",
+    "StorageTek Corporation"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "mid"
+  },
+  {
+   "name": "OCZ Technology",
+   "aliases": [
+    "OCZ"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "mid"
+  },
+  {
+   "name": "MiniScribe",
+   "aliases": [
+    "Miniscribe Corporation"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "deep"
+  },
+  {
+   "name": "Rodime",
+   "aliases": [
+    "Rodime plc"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "deep"
+  },
+  {
+   "name": "JTS Corporation",
+   "aliases": [
+    "JTS",
+    "Atari JTS"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "deep"
+  },
+  {
+   "name": "Xebec",
+   "aliases": [
+    "Xebec Corporation"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "deep"
+  },
+  {
+   "name": "Areal Technology",
+   "aliases": [
+    "Areal"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "deep"
+  },
+  {
+   "name": "Integral Peripherals",
+   "aliases": [
+    "Integral"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "deep"
+  },
+  {
+   "name": "Fusion-io",
+   "aliases": [
+    "Fusion io",
+    "Fusion-io Inc"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "deep"
+  },
+  {
+   "name": "Mylex",
+   "aliases": [
+    "Mylex Corporation"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "deep"
+  },
+  {
+   "name": "Hitachi Global Storage Technologies",
+   "aliases": [
+    "HGST",
+    "Hitachi GST"
+   ],
+   "sub_kind": "Storage and peripherals",
+   "depth": "deep"
+  }
+ ]
+}

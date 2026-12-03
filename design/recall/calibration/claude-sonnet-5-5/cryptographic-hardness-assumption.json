@@ -1,0 +1,673 @@
+{
+ "cid": "cryptographic-hardness-assumption",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a cryptographic hardness assumption",
+ "probe_size": 66,
+ "head_how": "9 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Integer factorization",
+  "Square roots modulo a composite",
+  "Discrete logarithm problem",
+  "Elliptic curve discrete logarithm problem",
+  "Learning With Errors",
+  "Shortest vector problem",
+  "Closest vector problem",
+  "Subset sum problem",
+  "Knapsack problem"
+ ],
+ "head_missing": [
+  "Square roots modulo a composite",
+  "Knapsack problem"
+ ],
+ "share": 0.778,
+ "all_share": 0.727,
+ "probe": [
+  {
+   "name": "Integer factorization",
+   "aliases": [
+    "factoring",
+    "integer factoring",
+    "factorization problem",
+    "prime factorization"
+   ],
+   "sub_kind": "factoring family",
+   "depth": "common"
+  },
+  {
+   "name": "RSA problem",
+   "aliases": [
+    "RSA assumption",
+    "RSA inversion",
+    "eth root problem"
+   ],
+   "sub_kind": "factoring family",
+   "depth": "common"
+  },
+  {
+   "name": "Quadratic residuosity problem",
+   "aliases": [
+    "quadratic residuosity",
+    "QRP",
+    "quadratic residuosity assumption"
+   ],
+   "sub_kind": "factoring family",
+   "depth": "common"
+  },
+  {
+   "name": "Strong RSA",
+   "aliases": [
+    "strong RSA assumption",
+    "strong RSA problem",
+    "flexible RSA problem"
+   ],
+   "sub_kind": "factoring family",
+   "depth": "mid"
+  },
+  {
+   "name": "Square roots modulo a composite",
+   "aliases": [
+    "Rabin problem",
+    "modular square root problem",
+    "square root modulo n"
+   ],
+   "sub_kind": "factoring family",
+   "depth": "mid"
+  },
+  {
+   "name": "Decisional composite residuosity",
+   "aliases": [
+    "DCR",
+    "DCRA",
+    "decisional composite residuosity assumption",
+    "Paillier assumption"
+   ],
+   "sub_kind": "factoring family",
+   "depth": "deep"
+  },
+  {
+   "name": "Phi-hiding assumption",
+   "aliases": [
+    "phi-hiding",
+    "phi hiding",
+    "PHA"
+   ],
+   "sub_kind": "factoring family",
+   "depth": "deep"
+  },
+  {
+   "name": "One-more RSA inversion",
+   "aliases": [
+    "one-more RSA",
+    "one more RSA problem",
+    "OMRSA"
+   ],
+   "sub_kind": "factoring family",
+   "depth": "deep"
+  },
+  {
+   "name": "Higher residuosity problem",
+   "aliases": [
+    "higher residuosity",
+    "residuosity problem",
+    "composite residuosity"
+   ],
+   "sub_kind": "factoring family",
+   "depth": "deep"
+  },
+  {
+   "name": "Discrete logarithm problem",
+   "aliases": [
+    "discrete log",
+    "DLP",
+    "discrete logarithm",
+    "DLOG"
+   ],
+   "sub_kind": "discrete-log family",
+   "depth": "common"
+  },
+  {
+   "name": "Diffie-Hellman problem",
+   "aliases": [
+    "CDH",
+    "computational Diffie-Hellman",
+    "computational Diffie-Hellman problem",
+    "DHP"
+   ],
+   "sub_kind": "discrete-log family",
+   "depth": "common"
+  },
+  {
+   "name": "Decisional Diffie-Hellman",
+   "aliases": [
+    "DDH",
+    "decisional Diffie-Hellman assumption",
+    "DDH assumption"
+   ],
+   "sub_kind": "discrete-log family",
+   "depth": "common"
+  },
+  {
+   "name": "Gap Diffie-Hellman",
+   "aliases": [
+    "GDH",
+    "gap DH",
+    "gap Diffie-Hellman problem"
+   ],
+   "sub_kind": "discrete-log family",
+   "depth": "mid"
+  },
+  {
+   "name": "Decisional Linear assumption",
+   "aliases": [
+    "DLIN",
+    "decision linear",
+    "decisional linear"
+   ],
+   "sub_kind": "discrete-log family",
+   "depth": "mid"
+  },
+  {
+   "name": "q-Strong Diffie-Hellman",
+   "aliases": [
+    "q-SDH",
+    "SDH assumption",
+    "strong Diffie-Hellman"
+   ],
+   "sub_kind": "discrete-log family",
+   "depth": "mid"
+  },
+  {
+   "name": "Knowledge of exponent",
+   "aliases": [
+    "KEA",
+    "knowledge of exponent assumption",
+    "knowledge-of-exponent"
+   ],
+   "sub_kind": "discrete-log family",
+   "depth": "deep"
+  },
+  {
+   "name": "Square Diffie-Hellman",
+   "aliases": [
+    "square DH",
+    "SDH square",
+    "square computational Diffie-Hellman"
+   ],
+   "sub_kind": "discrete-log family",
+   "depth": "deep"
+  },
+  {
+   "name": "One-more discrete logarithm",
+   "aliases": [
+    "OMDL",
+    "one more discrete log",
+    "one-more DL"
+   ],
+   "sub_kind": "discrete-log family",
+   "depth": "deep"
+  },
+  {
+   "name": "Bilinear Diffie-Hellman",
+   "aliases": [
+    "BDH",
+    "bilinear DH problem",
+    "BDHP"
+   ],
+   "sub_kind": "pairing-based",
+   "depth": "mid"
+  },
+  {
+   "name": "Decisional Bilinear Diffie-Hellman",
+   "aliases": [
+    "DBDH",
+    "decision BDH",
+    "decisional BDH"
+   ],
+   "sub_kind": "pairing-based",
+   "depth": "mid"
+  },
+  {
+   "name": "co-CDH",
+   "aliases": [
+    "co-computational Diffie-Hellman",
+    "coCDH",
+    "co-Diffie-Hellman"
+   ],
+   "sub_kind": "pairing-based",
+   "depth": "mid"
+  },
+  {
+   "name": "SXDH",
+   "aliases": [
+    "symmetric external Diffie-Hellman",
+    "SXDH assumption"
+   ],
+   "sub_kind": "pairing-based",
+   "depth": "mid"
+  },
+  {
+   "name": "q-Bilinear Diffie-Hellman Exponent",
+   "aliases": [
+    "q-BDHE",
+    "BDHE",
+    "bilinear Diffie-Hellman exponent"
+   ],
+   "sub_kind": "pairing-based",
+   "depth": "deep"
+  },
+  {
+   "name": "External Diffie-Hellman",
+   "aliases": [
+    "XDH",
+    "XDH assumption",
+    "external DH"
+   ],
+   "sub_kind": "pairing-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Elliptic curve discrete logarithm problem",
+   "aliases": [
+    "ECDLP",
+    "EC discrete log",
+    "elliptic curve discrete log"
+   ],
+   "sub_kind": "elliptic-curve",
+   "depth": "common"
+  },
+  {
+   "name": "Elliptic curve Diffie-Hellman problem",
+   "aliases": [
+    "ECDHP",
+    "ECCDH",
+    "EC Diffie-Hellman problem"
+   ],
+   "sub_kind": "elliptic-curve",
+   "depth": "mid"
+  },
+  {
+   "name": "Elliptic curve decisional Diffie-Hellman",
+   "aliases": [
+    "ECDDH",
+    "EC DDH",
+    "elliptic curve DDH"
+   ],
+   "sub_kind": "elliptic-curve",
+   "depth": "mid"
+  },
+  {
+   "name": "Pairing inversion problem",
+   "aliases": [
+    "pairing inversion",
+    "Tate pairing inversion"
+   ],
+   "sub_kind": "elliptic-curve",
+   "depth": "deep"
+  },
+  {
+   "name": "Hyperelliptic curve discrete logarithm problem",
+   "aliases": [
+    "HECDLP",
+    "hyperelliptic discrete log",
+    "HCDLP"
+   ],
+   "sub_kind": "elliptic-curve",
+   "depth": "deep"
+  },
+  {
+   "name": "Learning With Errors",
+   "aliases": [
+    "LWE",
+    "learning with errors problem",
+    "LWE problem"
+   ],
+   "sub_kind": "lattice",
+   "depth": "common"
+  },
+  {
+   "name": "Short Integer Solution",
+   "aliases": [
+    "SIS",
+    "SIS problem",
+    "short integer solution problem"
+   ],
+   "sub_kind": "lattice",
+   "depth": "common"
+  },
+  {
+   "name": "Shortest vector problem",
+   "aliases": [
+    "SVP",
+    "shortest vector",
+    "shortest lattice vector"
+   ],
+   "sub_kind": "lattice",
+   "depth": "common"
+  },
+  {
+   "name": "Closest vector problem",
+   "aliases": [
+    "CVP",
+    "closest vector",
+    "closest lattice vector"
+   ],
+   "sub_kind": "lattice",
+   "depth": "common"
+  },
+  {
+   "name": "Ring-LWE",
+   "aliases": [
+    "RLWE",
+    "ring learning with errors",
+    "Ring-LWE problem"
+   ],
+   "sub_kind": "lattice",
+   "depth": "common"
+  },
+  {
+   "name": "Module-LWE",
+   "aliases": [
+    "MLWE",
+    "module learning with errors"
+   ],
+   "sub_kind": "lattice",
+   "depth": "mid"
+  },
+  {
+   "name": "NTRU problem",
+   "aliases": [
+    "NTRU assumption",
+    "NTRU lattice problem",
+    "NTRU"
+   ],
+   "sub_kind": "lattice",
+   "depth": "mid"
+  },
+  {
+   "name": "Ring-SIS",
+   "aliases": [
+    "RSIS",
+    "ring short integer solution",
+    "Ring-SIS problem"
+   ],
+   "sub_kind": "lattice",
+   "depth": "mid"
+  },
+  {
+   "name": "Learning With Rounding",
+   "aliases": [
+    "LWR",
+    "learning with rounding problem"
+   ],
+   "sub_kind": "lattice",
+   "depth": "mid"
+  },
+  {
+   "name": "Module-SIS",
+   "aliases": [
+    "MSIS",
+    "module short integer solution"
+   ],
+   "sub_kind": "lattice",
+   "depth": "deep"
+  },
+  {
+   "name": "Shortest independent vectors problem",
+   "aliases": [
+    "SIVP",
+    "shortest independent vector problem"
+   ],
+   "sub_kind": "lattice",
+   "depth": "deep"
+  },
+  {
+   "name": "GapSVP",
+   "aliases": [
+    "gap shortest vector problem",
+    "approximate SVP",
+    "approximate shortest vector problem"
+   ],
+   "sub_kind": "lattice",
+   "depth": "deep"
+  },
+  {
+   "name": "Bounded distance decoding",
+   "aliases": [
+    "BDD",
+    "bounded distance decoding problem"
+   ],
+   "sub_kind": "lattice",
+   "depth": "deep"
+  },
+  {
+   "name": "Inhomogeneous SIS",
+   "aliases": [
+    "ISIS",
+    "inhomogeneous short integer solution"
+   ],
+   "sub_kind": "lattice",
+   "depth": "deep"
+  },
+  {
+   "name": "Unique shortest vector problem",
+   "aliases": [
+    "uSVP",
+    "unique SVP"
+   ],
+   "sub_kind": "lattice",
+   "depth": "deep"
+  },
+  {
+   "name": "Middle-product learning with errors",
+   "aliases": [
+    "MP-LWE",
+    "middle product LWE"
+   ],
+   "sub_kind": "lattice",
+   "depth": "deep"
+  },
+  {
+   "name": "Approximate GCD problem",
+   "aliases": [
+    "approximate GCD",
+    "AGCD",
+    "approximate common divisor"
+   ],
+   "sub_kind": "lattice",
+   "depth": "deep"
+  },
+  {
+   "name": "Syndrome decoding problem",
+   "aliases": [
+    "syndrome decoding",
+    "SDP",
+    "SD problem"
+   ],
+   "sub_kind": "code-based",
+   "depth": "common"
+  },
+  {
+   "name": "Learning Parity with Noise",
+   "aliases": [
+    "LPN",
+    "learning parity with noise problem"
+   ],
+   "sub_kind": "code-based",
+   "depth": "common"
+  },
+  {
+   "name": "McEliece assumption",
+   "aliases": [
+    "Niederreiter assumption",
+    "McEliece problem",
+    "Niederreiter problem"
+   ],
+   "sub_kind": "code-based",
+   "depth": "mid"
+  },
+  {
+   "name": "General decoding problem",
+   "aliases": [
+    "decoding random linear codes",
+    "random linear code decoding",
+    "generic decoding"
+   ],
+   "sub_kind": "code-based",
+   "depth": "mid"
+  },
+  {
+   "name": "Goppa code distinguishing problem",
+   "aliases": [
+    "Goppa distinguishing",
+    "Goppa code indistinguishability"
+   ],
+   "sub_kind": "code-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Rank syndrome decoding",
+   "aliases": [
+    "RSD",
+    "rank decoding problem",
+    "rank syndrome decoding problem"
+   ],
+   "sub_kind": "code-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Regular syndrome decoding",
+   "aliases": [
+    "RSD regular",
+    "regular syndrome decoding problem"
+   ],
+   "sub_kind": "code-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Quasi-cyclic syndrome decoding",
+   "aliases": [
+    "QCSD",
+    "quasi-cyclic SD",
+    "QC syndrome decoding"
+   ],
+   "sub_kind": "code-based",
+   "depth": "deep"
+  },
+  {
+   "name": "MQ problem",
+   "aliases": [
+    "multivariate quadratic problem",
+    "multivariate quadratic",
+    "MQ"
+   ],
+   "sub_kind": "multivariate and isogeny",
+   "depth": "mid"
+  },
+  {
+   "name": "Supersingular isogeny problem",
+   "aliases": [
+    "supersingular isogeny",
+    "isogeny problem",
+    "computational supersingular isogeny problem"
+   ],
+   "sub_kind": "multivariate and isogeny",
+   "depth": "mid"
+  },
+  {
+   "name": "MinRank problem",
+   "aliases": [
+    "MinRank",
+    "min-rank problem"
+   ],
+   "sub_kind": "multivariate and isogeny",
+   "depth": "deep"
+  },
+  {
+   "name": "Isomorphism of polynomials",
+   "aliases": [
+    "IP problem",
+    "polynomial isomorphism",
+    "isomorphism of polynomials problem"
+   ],
+   "sub_kind": "multivariate and isogeny",
+   "depth": "deep"
+  },
+  {
+   "name": "SIDH problem",
+   "aliases": [
+    "supersingular isogeny Diffie-Hellman problem",
+    "SIDH assumption",
+    "SSI-DH"
+   ],
+   "sub_kind": "multivariate and isogeny",
+   "depth": "deep"
+  },
+  {
+   "name": "CSIDH group action problem",
+   "aliases": [
+    "CSIDH problem",
+    "group action problem",
+    "CSIDH assumption"
+   ],
+   "sub_kind": "multivariate and isogeny",
+   "depth": "deep"
+  },
+  {
+   "name": "Endomorphism ring problem",
+   "aliases": [
+    "supersingular endomorphism ring problem",
+    "isogeny endomorphism ring"
+   ],
+   "sub_kind": "multivariate and isogeny",
+   "depth": "deep"
+  },
+  {
+   "name": "Subset sum problem",
+   "aliases": [
+    "subset sum",
+    "SSP",
+    "subset-sum"
+   ],
+   "sub_kind": "knapsack and subset-sum",
+   "depth": "common"
+  },
+  {
+   "name": "Knapsack problem",
+   "aliases": [
+    "knapsack",
+    "cryptographic knapsack",
+    "knapsack assumption"
+   ],
+   "sub_kind": "knapsack and subset-sum",
+   "depth": "mid"
+  },
+  {
+   "name": "Merkle-Hellman knapsack",
+   "aliases": [
+    "Merkle Hellman",
+    "Merkle–Hellman knapsack",
+    "knapsack cryptosystem"
+   ],
+   "sub_kind": "knapsack and subset-sum",
+   "depth": "deep"
+  },
+  {
+   "name": "Modular subset sum",
+   "aliases": [
+    "random modular subset sum",
+    "modular knapsack"
+   ],
+   "sub_kind": "knapsack and subset-sum",
+   "depth": "deep"
+  },
+  {
+   "name": "Hidden subset sum problem",
+   "aliases": [
+    "hidden subset sum",
+    "HSSP"
+   ],
+   "sub_kind": "knapsack and subset-sum",
+   "depth": "deep"
+  }
+ ]
+}

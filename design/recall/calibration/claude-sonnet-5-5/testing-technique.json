@@ -3,7 +3,7 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a software testing technique",
  "probe_size": 127,
- "head_how": "37 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "34 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "Statement coverage",
   "Branch coverage",
@@ -17,8 +17,6 @@
   "Model checking",
   "Mutation testing",
   "Regression testing",
-  "Fault tree analysis",
-  "Failure mode and effects analysis",
   "Unit testing",
   "Integration testing",
   "Acceptance testing",
@@ -40,24 +38,21 @@
   "Dogfooding",
   "Static testing",
   "Static code analysis",
-  "Code review",
-  "Mocking"
+  "Code review"
  ],
  "head_missing": [
   "Function coverage",
   "Loop coverage",
   "Edge coverage",
-  "Failure mode and effects analysis",
   "Alpha testing",
   "Benchmarking",
   "Bug bash",
   "Dogfooding",
   "Static testing",
   "Static code analysis",
-  "Code review",
-  "Mocking"
+  "Code review"
  ],
- "share": 0.676,
+ "share": 0.706,
  "all_share": 0.606,
  "probe": [
   {

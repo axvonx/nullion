@@ -1,0 +1,619 @@
+{
+ "cid": "frontend-ui-library",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a front-end UI library",
+ "probe_size": 67,
+ "head_how": "15 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "React",
+  "Angular",
+  "AngularJS",
+  "Svelte",
+  "Next.js",
+  "Remix",
+  "SvelteKit",
+  "Astro",
+  "Bootstrap",
+  "Tailwind CSS",
+  "Bulma",
+  "jQuery",
+  "htmx",
+  "Zepto",
+  "Stencil"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.806,
+ "probe": [
+  {
+   "name": "React",
+   "aliases": [
+    "ReactJS",
+    "React.js"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "common"
+  },
+  {
+   "name": "Vue",
+   "aliases": [
+    "Vue.js",
+    "VueJS"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "common"
+  },
+  {
+   "name": "Angular",
+   "aliases": [
+    "Angular 2",
+    "Angular.js"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "common"
+  },
+  {
+   "name": "AngularJS",
+   "aliases": [
+    "Angular 1",
+    "Angular.js 1"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "common"
+  },
+  {
+   "name": "Svelte",
+   "aliases": [
+    "Svelte.js"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "common"
+  },
+  {
+   "name": "Preact",
+   "aliases": [
+    "Preact.js"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "common"
+  },
+  {
+   "name": "Ember",
+   "aliases": [
+    "Ember.js",
+    "EmberJS"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "common"
+  },
+  {
+   "name": "Mithril",
+   "aliases": [
+    "Mithril.js"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "Inferno",
+   "aliases": [
+    "InfernoJS",
+    "Inferno.js"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "Solid",
+   "aliases": [
+    "SolidJS",
+    "Solid.js"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "Polymer",
+   "aliases": [
+    "Polymer Project",
+    "Polymer.js"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "Qwik",
+   "aliases": [
+    "QwikJS"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "Riot.js",
+   "aliases": [
+    "Riot",
+    "RiotJS"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "Marko",
+   "aliases": [
+    "Marko.js",
+    "MarkoJS"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "Hyperapp",
+   "aliases": [
+    "Hyperapp.js"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "Aurelia",
+   "aliases": [
+    "Aurelia.js",
+    "AureliaJS"
+   ],
+   "sub_kind": "view and component libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "Next.js",
+   "aliases": [
+    "Next",
+    "NextJS"
+   ],
+   "sub_kind": "meta-frameworks and rendering layers",
+   "depth": "common"
+  },
+  {
+   "name": "Nuxt",
+   "aliases": [
+    "Nuxt.js",
+    "NuxtJS"
+   ],
+   "sub_kind": "meta-frameworks and rendering layers",
+   "depth": "mid"
+  },
+  {
+   "name": "Remix",
+   "aliases": [
+    "Remix Run",
+    "Remix.run"
+   ],
+   "sub_kind": "meta-frameworks and rendering layers",
+   "depth": "mid"
+  },
+  {
+   "name": "SvelteKit",
+   "aliases": [
+    "Svelte Kit"
+   ],
+   "sub_kind": "meta-frameworks and rendering layers",
+   "depth": "mid"
+  },
+  {
+   "name": "Gatsby",
+   "aliases": [
+    "GatsbyJS",
+    "Gatsby.js"
+   ],
+   "sub_kind": "meta-frameworks and rendering layers",
+   "depth": "mid"
+  },
+  {
+   "name": "Astro",
+   "aliases": [
+    "Astro.build",
+    "AstroJS"
+   ],
+   "sub_kind": "meta-frameworks and rendering layers",
+   "depth": "mid"
+  },
+  {
+   "name": "Bootstrap",
+   "aliases": [
+    "Twitter Bootstrap",
+    "Bootstrap CSS"
+   ],
+   "sub_kind": "component kits and design systems",
+   "depth": "common"
+  },
+  {
+   "name": "Material UI",
+   "aliases": [
+    "MUI",
+    "Material-UI"
+   ],
+   "sub_kind": "component kits and design systems",
+   "depth": "common"
+  },
+  {
+   "name": "Chakra UI",
+   "aliases": [
+    "Chakra"
+   ],
+   "sub_kind": "component kits and design systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Ant Design",
+   "aliases": [
+    "AntD",
+    "Ant Design React"
+   ],
+   "sub_kind": "component kits and design systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Vuetify",
+   "aliases": [
+    "Vuetify.js"
+   ],
+   "sub_kind": "component kits and design systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Carbon",
+   "aliases": [
+    "Carbon Design System",
+    "IBM Carbon"
+   ],
+   "sub_kind": "component kits and design systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Radix UI",
+   "aliases": [
+    "Radix",
+    "Radix Primitives"
+   ],
+   "sub_kind": "component kits and design systems",
+   "depth": "deep"
+  },
+  {
+   "name": "shadcn/ui",
+   "aliases": [
+    "shadcn",
+    "shadcn ui"
+   ],
+   "sub_kind": "component kits and design systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Mantine",
+   "aliases": [
+    "Mantine UI"
+   ],
+   "sub_kind": "component kits and design systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Blueprint",
+   "aliases": [
+    "BlueprintJS",
+    "Blueprint.js"
+   ],
+   "sub_kind": "component kits and design systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Quasar",
+   "aliases": [
+    "Quasar Framework"
+   ],
+   "sub_kind": "component kits and design systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Fluent UI",
+   "aliases": [
+    "Fabric UI",
+    "Office UI Fabric"
+   ],
+   "sub_kind": "component kits and design systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Materialize",
+   "aliases": [
+    "Materialize CSS",
+    "MaterializeCSS"
+   ],
+   "sub_kind": "component kits and design systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Tailwind CSS",
+   "aliases": [
+    "Tailwind",
+    "TailwindCSS"
+   ],
+   "sub_kind": "CSS and styling libraries",
+   "depth": "common"
+  },
+  {
+   "name": "Bulma",
+   "aliases": [
+    "Bulma CSS"
+   ],
+   "sub_kind": "CSS and styling libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "Foundation",
+   "aliases": [
+    "Zurb Foundation",
+    "Foundation CSS"
+   ],
+   "sub_kind": "CSS and styling libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "styled-components",
+   "aliases": [
+    "styled components"
+   ],
+   "sub_kind": "CSS and styling libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "Emotion",
+   "aliases": [
+    "Emotion CSS",
+    "emotion.sh"
+   ],
+   "sub_kind": "CSS and styling libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "Semantic UI",
+   "aliases": [
+    "Semantic-UI",
+    "Fomantic UI"
+   ],
+   "sub_kind": "CSS and styling libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "DaisyUI",
+   "aliases": [
+    "daisy ui"
+   ],
+   "sub_kind": "CSS and styling libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "Redux",
+   "aliases": [
+    "Redux Toolkit",
+    "React Redux"
+   ],
+   "sub_kind": "state and data-binding libraries",
+   "depth": "common"
+  },
+  {
+   "name": "Backbone",
+   "aliases": [
+    "Backbone.js",
+    "BackboneJS"
+   ],
+   "sub_kind": "state and data-binding libraries",
+   "depth": "common"
+  },
+  {
+   "name": "Knockout",
+   "aliases": [
+    "Knockout.js",
+    "KnockoutJS"
+   ],
+   "sub_kind": "state and data-binding libraries",
+   "depth": "common"
+  },
+  {
+   "name": "MobX",
+   "aliases": [
+    "MobX React",
+    "Mobx.js"
+   ],
+   "sub_kind": "state and data-binding libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "Zustand",
+   "aliases": [
+    "Zustand React"
+   ],
+   "sub_kind": "state and data-binding libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "jQuery",
+   "aliases": [
+    "jQ",
+    "JQuery.js"
+   ],
+   "sub_kind": "DOM and utility libraries for UI work",
+   "depth": "common"
+  },
+  {
+   "name": "Alpine.js",
+   "aliases": [
+    "Alpine",
+    "AlpineJS"
+   ],
+   "sub_kind": "DOM and utility libraries for UI work",
+   "depth": "mid"
+  },
+  {
+   "name": "htmx",
+   "aliases": [
+    "HTMX",
+    "hx"
+   ],
+   "sub_kind": "DOM and utility libraries for UI work",
+   "depth": "mid"
+  },
+  {
+   "name": "Stimulus",
+   "aliases": [
+    "Stimulus.js",
+    "StimulusJS"
+   ],
+   "sub_kind": "DOM and utility libraries for UI work",
+   "depth": "mid"
+  },
+  {
+   "name": "Lit",
+   "aliases": [
+    "Lit Element",
+    "LitElement",
+    "lit-html"
+   ],
+   "sub_kind": "DOM and utility libraries for UI work",
+   "depth": "deep"
+  },
+  {
+   "name": "Zepto",
+   "aliases": [
+    "Zepto.js",
+    "ZeptoJS"
+   ],
+   "sub_kind": "DOM and utility libraries for UI work",
+   "depth": "deep"
+  },
+  {
+   "name": "Stencil",
+   "aliases": [
+    "StencilJS",
+    "Stencil.js"
+   ],
+   "sub_kind": "DOM and utility libraries for UI work",
+   "depth": "deep"
+  },
+  {
+   "name": "jQuery UI",
+   "aliases": [
+    "JQueryUI",
+    "jQ UI"
+   ],
+   "sub_kind": "widget and grid libraries",
+   "depth": "common"
+  },
+  {
+   "name": "ExtJS",
+   "aliases": [
+    "Ext JS",
+    "Sencha Ext JS",
+    "Sencha"
+   ],
+   "sub_kind": "widget and grid libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "Dojo Toolkit",
+   "aliases": [
+    "Dojo",
+    "DojoJS"
+   ],
+   "sub_kind": "widget and grid libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "Kendo UI",
+   "aliases": [
+    "Kendo",
+    "Telerik Kendo UI"
+   ],
+   "sub_kind": "widget and grid libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "AG Grid",
+   "aliases": [
+    "ag-grid",
+    "AgGrid"
+   ],
+   "sub_kind": "widget and grid libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "YUI",
+   "aliases": [
+    "Yahoo User Interface",
+    "YUI Library",
+    "Yahoo UI"
+   ],
+   "sub_kind": "widget and grid libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "Prototype.js",
+   "aliases": [
+    "Prototype",
+    "PrototypeJS"
+   ],
+   "sub_kind": "historical and browser-era kits",
+   "depth": "deep"
+  },
+  {
+   "name": "MooTools",
+   "aliases": [
+    "Moo Tools",
+    "MooTools.js"
+   ],
+   "sub_kind": "historical and browser-era kits",
+   "depth": "deep"
+  },
+  {
+   "name": "script.aculo.us",
+   "aliases": [
+    "Scriptaculous",
+    "Script.aculo.us"
+   ],
+   "sub_kind": "historical and browser-era kits",
+   "depth": "deep"
+  },
+  {
+   "name": "qooxdoo",
+   "aliases": [
+    "Qooxdoo"
+   ],
+   "sub_kind": "historical and browser-era kits",
+   "depth": "deep"
+  },
+  {
+   "name": "SproutCore",
+   "aliases": [
+    "Sprout Core"
+   ],
+   "sub_kind": "historical and browser-era kits",
+   "depth": "deep"
+  },
+  {
+   "name": "Closure Library",
+   "aliases": [
+    "Google Closure Library",
+    "Google Closure"
+   ],
+   "sub_kind": "historical and browser-era kits",
+   "depth": "deep"
+  },
+  {
+   "name": "Cappuccino",
+   "aliases": [
+    "Cappuccino framework",
+    "Objective-J Cappuccino"
+   ],
+   "sub_kind": "historical and browser-era kits",
+   "depth": "deep"
+  }
+ ]
+}

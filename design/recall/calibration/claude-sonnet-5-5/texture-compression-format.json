@@ -1,0 +1,917 @@
+{
+ "cid": "texture-compression-format",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a texture compression format",
+ "probe_size": 107,
+ "head_how": "7 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "DXT1",
+  "DXT5",
+  "DXT3",
+  "S3TC",
+  "DXT2",
+  "DXT4",
+  "Morton order",
+  "ASTC"
+ ],
+ "head_missing": [
+  "Morton order"
+ ],
+ "share": 0.875,
+ "all_share": 0.393,
+ "probe": [
+  {
+   "name": "DXT1",
+   "aliases": [
+    "DXT",
+    "S3TC",
+    "DXT-1"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "common"
+  },
+  {
+   "name": "BC1",
+   "aliases": [
+    "BC-1",
+    "Block Compression 1"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "common"
+  },
+  {
+   "name": "DXT5",
+   "aliases": [
+    "DXT-5"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "common"
+  },
+  {
+   "name": "BC7",
+   "aliases": [
+    "BPTC",
+    "BC-7"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "common"
+  },
+  {
+   "name": "BC3",
+   "aliases": [
+    "BC-3"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "common"
+  },
+  {
+   "name": "BC5",
+   "aliases": [
+    "BC-5",
+    "ATI2"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "common"
+  },
+  {
+   "name": "BC4",
+   "aliases": [
+    "BC-4",
+    "ATI1"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "common"
+  },
+  {
+   "name": "BC6H",
+   "aliases": [
+    "BC-6H",
+    "BC6",
+    "BPTC_FLOAT"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "common"
+  },
+  {
+   "name": "DXT3",
+   "aliases": [
+    "DXT-3"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "mid"
+  },
+  {
+   "name": "BC2",
+   "aliases": [
+    "BC-2"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "mid"
+  },
+  {
+   "name": "S3TC",
+   "aliases": [
+    "S3 Texture Compression"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "mid"
+  },
+  {
+   "name": "BPTC",
+   "aliases": [
+    "Block Partitioned Texture Compression"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "mid"
+  },
+  {
+   "name": "RGTC",
+   "aliases": [
+    "Red Green Texture Compression"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "mid"
+  },
+  {
+   "name": "DXT2",
+   "aliases": [
+    "DXT-2"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "deep"
+  },
+  {
+   "name": "DXT4",
+   "aliases": [
+    "DXT-4"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "deep"
+  },
+  {
+   "name": "ATI1N",
+   "aliases": [
+    "ATI1"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "deep"
+  },
+  {
+   "name": "ATI2N",
+   "aliases": [
+    "ATI2",
+    "DXN"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "deep"
+  },
+  {
+   "name": "YCoCg-DXT5",
+   "aliases": [
+    "YCoCg DXT5",
+    "scaled YCoCg"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "deep"
+  },
+  {
+   "name": "BC3nm",
+   "aliases": [
+    "DXT5nm",
+    "DXT5 normal map"
+   ],
+   "sub_kind": "Desktop block codecs",
+   "depth": "deep"
+  },
+  {
+   "name": "ASTC",
+   "aliases": [
+    "Adaptive Scalable Texture Compression"
+   ],
+   "sub_kind": "Mobile ASTC and ETC",
+   "depth": "common"
+  },
+  {
+   "name": "ETC1",
+   "aliases": [
+    "ETC",
+    "Ericsson Texture Compression"
+   ],
+   "sub_kind": "Mobile ASTC and ETC",
+   "depth": "common"
+  },
+  {
+   "name": "ETC2",
+   "aliases": [
+    "ETC-2"
+   ],
+   "sub_kind": "Mobile ASTC and ETC",
+   "depth": "common"
+  },
+  {
+   "name": "EAC",
+   "aliases": [
+    "ETC2 EAC",
+    "Ericsson Alpha Compression"
+   ],
+   "sub_kind": "Mobile ASTC and ETC",
+   "depth": "common"
+  },
+  {
+   "name": "ASTC HDR",
+   "aliases": [
+    "ASTC-HDR"
+   ],
+   "sub_kind": "Mobile ASTC and ETC",
+   "depth": "mid"
+  },
+  {
+   "name": "EAC R11",
+   "aliases": [
+    "R11 EAC"
+   ],
+   "sub_kind": "Mobile ASTC and ETC",
+   "depth": "mid"
+  },
+  {
+   "name": "EAC RG11",
+   "aliases": [
+    "RG11 EAC"
+   ],
+   "sub_kind": "Mobile ASTC and ETC",
+   "depth": "mid"
+  },
+  {
+   "name": "ASTC LDR",
+   "aliases": [
+    "ASTC-LDR"
+   ],
+   "sub_kind": "Mobile ASTC and ETC",
+   "depth": "mid"
+  },
+  {
+   "name": "ASTC 3D",
+   "aliases": [
+    "ASTC volume textures"
+   ],
+   "sub_kind": "Mobile ASTC and ETC",
+   "depth": "deep"
+  },
+  {
+   "name": "ETC2 punchthrough alpha",
+   "aliases": [
+    "ETC2 PA",
+    "punchthrough alpha"
+   ],
+   "sub_kind": "Mobile ASTC and ETC",
+   "depth": "deep"
+  },
+  {
+   "name": "iPACKMAN",
+   "aliases": [
+    "PACKMAN"
+   ],
+   "sub_kind": "Mobile ASTC and ETC",
+   "depth": "deep"
+  },
+  {
+   "name": "ETC2 RGBA8",
+   "aliases": [
+    "ETC2_RGBA8"
+   ],
+   "sub_kind": "Mobile ASTC and ETC",
+   "depth": "deep"
+  },
+  {
+   "name": "PVRTC",
+   "aliases": [
+    "PowerVR Texture Compression"
+   ],
+   "sub_kind": "PowerVR and Adreno/Mali legacy",
+   "depth": "common"
+  },
+  {
+   "name": "ATC",
+   "aliases": [
+    "Adreno Texture Compression",
+    "ATITC"
+   ],
+   "sub_kind": "PowerVR and Adreno/Mali legacy",
+   "depth": "common"
+  },
+  {
+   "name": "ATITC",
+   "aliases": [
+    "ATI Texture Compression"
+   ],
+   "sub_kind": "PowerVR and Adreno/Mali legacy",
+   "depth": "common"
+  },
+  {
+   "name": "3DC",
+   "aliases": [
+    "ATI 3Dc"
+   ],
+   "sub_kind": "PowerVR and Adreno/Mali legacy",
+   "depth": "mid"
+  },
+  {
+   "name": "PVRTC2",
+   "aliases": [
+    "PVRTC 2"
+   ],
+   "sub_kind": "PowerVR and Adreno/Mali legacy",
+   "depth": "mid"
+  },
+  {
+   "name": "PVRTC1",
+   "aliases": [
+    "PVRTC 1"
+   ],
+   "sub_kind": "PowerVR and Adreno/Mali legacy",
+   "depth": "mid"
+  },
+  {
+   "name": "QTC",
+   "aliases": [
+    "Qualcomm Texture Compression"
+   ],
+   "sub_kind": "PowerVR and Adreno/Mali legacy",
+   "depth": "mid"
+  },
+  {
+   "name": "PVRTC 4bpp",
+   "aliases": [
+    "PVRTC4"
+   ],
+   "sub_kind": "PowerVR and Adreno/Mali legacy",
+   "depth": "deep"
+  },
+  {
+   "name": "PVRTC 2bpp",
+   "aliases": [
+    "PVRTC2bpp"
+   ],
+   "sub_kind": "PowerVR and Adreno/Mali legacy",
+   "depth": "deep"
+  },
+  {
+   "name": "VQ texture compression",
+   "aliases": [
+    "vector quantization texture",
+    "Dreamcast VQ"
+   ],
+   "sub_kind": "PowerVR and Adreno/Mali legacy",
+   "depth": "deep"
+  },
+  {
+   "name": "FXT1",
+   "aliases": [
+    "3dfx FXT1"
+   ],
+   "sub_kind": "PowerVR and Adreno/Mali legacy",
+   "depth": "deep"
+  },
+  {
+   "name": "Adreno ATC Explicit Alpha",
+   "aliases": [
+    "ATC_RGBA_EXPLICIT_ALPHA"
+   ],
+   "sub_kind": "PowerVR and Adreno/Mali legacy",
+   "depth": "deep"
+  },
+  {
+   "name": "AFRC",
+   "aliases": [
+    "Arm Fixed Rate Compression"
+   ],
+   "sub_kind": "PowerVR and Adreno/Mali legacy",
+   "depth": "deep"
+  },
+  {
+   "name": "GNF",
+   "aliases": [
+    "Gnm texture format"
+   ],
+   "sub_kind": "Console and vendor formats",
+   "depth": "mid"
+  },
+  {
+   "name": "Nvidia Texture Tools BC",
+   "aliases": [
+    "NVTT"
+   ],
+   "sub_kind": "Console and vendor formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Xbox DXT",
+   "aliases": [
+    "Xbox texture compression"
+   ],
+   "sub_kind": "Console and vendor formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Gamecube CMPR",
+   "aliases": [
+    "CMPR",
+    "GX_TF_CMPR"
+   ],
+   "sub_kind": "Console and vendor formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Dreamcast VQ",
+   "aliases": [
+    "VQ"
+   ],
+   "sub_kind": "Console and vendor formats",
+   "depth": "deep"
+  },
+  {
+   "name": "3DS ETC1A4",
+   "aliases": [
+    "ETC1A4",
+    "PICA200 ETC1"
+   ],
+   "sub_kind": "Console and vendor formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Wii CMPR",
+   "aliases": [
+    "GX CMPR"
+   ],
+   "sub_kind": "Console and vendor formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Switch ASTC",
+   "aliases": [
+    "Tegra X1 ASTC"
+   ],
+   "sub_kind": "Console and vendor formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Xbox 360 DXN",
+   "aliases": [
+    "DXN"
+   ],
+   "sub_kind": "Console and vendor formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Xbox 360 CTX1",
+   "aliases": [
+    "CTX1"
+   ],
+   "sub_kind": "Console and vendor formats",
+   "depth": "deep"
+  },
+  {
+   "name": "DXT5A",
+   "aliases": [
+    "DXT5A Xbox 360",
+    "BC4 Xbox 360"
+   ],
+   "sub_kind": "Console and vendor formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Xbox 360 DXT3A",
+   "aliases": [
+    "DXT3A"
+   ],
+   "sub_kind": "Console and vendor formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Basis Universal",
+   "aliases": [
+    "Basis",
+    "basisu",
+    "Basis Universal texture"
+   ],
+   "sub_kind": "Supercompressed and transcoding",
+   "depth": "common"
+  },
+  {
+   "name": "Crunch",
+   "aliases": [
+    "crnlib",
+    "Crunch texture compression",
+    ".crn"
+   ],
+   "sub_kind": "Supercompressed and transcoding",
+   "depth": "common"
+  },
+  {
+   "name": "UASTC",
+   "aliases": [
+    "Universal ASTC"
+   ],
+   "sub_kind": "Supercompressed and transcoding",
+   "depth": "mid"
+  },
+  {
+   "name": "ETC1S",
+   "aliases": [
+    "ETC1-S"
+   ],
+   "sub_kind": "Supercompressed and transcoding",
+   "depth": "mid"
+  },
+  {
+   "name": "Rate-Distortion Optimized formats",
+   "aliases": [
+    "RDO texture compression",
+    "RDO"
+   ],
+   "sub_kind": "Supercompressed and transcoding",
+   "depth": "mid"
+  },
+  {
+   "name": "BasisLZ",
+   "aliases": [
+    "Basis LZ"
+   ],
+   "sub_kind": "Supercompressed and transcoding",
+   "depth": "mid"
+  },
+  {
+   "name": "UASTC HDR",
+   "aliases": [
+    "UASTC HDR 4x4"
+   ],
+   "sub_kind": "Supercompressed and transcoding",
+   "depth": "deep"
+  },
+  {
+   "name": "XUASTC",
+   "aliases": [
+    "XUASTC LDR"
+   ],
+   "sub_kind": "Supercompressed and transcoding",
+   "depth": "deep"
+  },
+  {
+   "name": "ASTC HDR 6x6 Intermediate",
+   "aliases": [
+    "ASTC HDR 6x6i"
+   ],
+   "sub_kind": "Supercompressed and transcoding",
+   "depth": "deep"
+  },
+  {
+   "name": "Binomial Basis Universal",
+   "aliases": [
+    "Binomial"
+   ],
+   "sub_kind": "Supercompressed and transcoding",
+   "depth": "deep"
+  },
+  {
+   "name": "Oodle Texture",
+   "aliases": [
+    "Oodle RDO",
+    "Oodle"
+   ],
+   "sub_kind": "Supercompressed and transcoding",
+   "depth": "deep"
+  },
+  {
+   "name": "Unity Crunch",
+   "aliases": [
+    "Unity crunched textures"
+   ],
+   "sub_kind": "Supercompressed and transcoding",
+   "depth": "deep"
+  },
+  {
+   "name": "Universal Texture Compression",
+   "aliases": [
+    "UTC"
+   ],
+   "sub_kind": "Supercompressed and transcoding",
+   "depth": "deep"
+  },
+  {
+   "name": "Granite",
+   "aliases": [
+    "Granite SDK texture format"
+   ],
+   "sub_kind": "Supercompressed and transcoding",
+   "depth": "deep"
+  },
+  {
+   "name": "RGBE",
+   "aliases": [
+    "Radiance RGBE",
+    "Shared exponent RGBE"
+   ],
+   "sub_kind": "Lossless and HDR texture formats",
+   "depth": "common"
+  },
+  {
+   "name": "RGB9E5",
+   "aliases": [
+    "Shared exponent RGB9_E5",
+    "RGB9_E5"
+   ],
+   "sub_kind": "Lossless and HDR texture formats",
+   "depth": "mid"
+  },
+  {
+   "name": "R11G11B10F",
+   "aliases": [
+    "R11F_G11F_B10F",
+    "packed float"
+   ],
+   "sub_kind": "Lossless and HDR texture formats",
+   "depth": "mid"
+  },
+  {
+   "name": "LogLuv",
+   "aliases": [
+    "LogLuv encoding"
+   ],
+   "sub_kind": "Lossless and HDR texture formats",
+   "depth": "deep"
+  },
+  {
+   "name": "RGBM",
+   "aliases": [
+    "RGBM encoding"
+   ],
+   "sub_kind": "Lossless and HDR texture formats",
+   "depth": "deep"
+  },
+  {
+   "name": "RGBD",
+   "aliases": [
+    "RGBD encoding"
+   ],
+   "sub_kind": "Lossless and HDR texture formats",
+   "depth": "deep"
+  },
+  {
+   "name": "HDR ASTC",
+   "aliases": [
+    "ASTC HDR profile"
+   ],
+   "sub_kind": "Lossless and HDR texture formats",
+   "depth": "deep"
+  },
+  {
+   "name": "BC6H UF16",
+   "aliases": [
+    "BC6H unsigned float"
+   ],
+   "sub_kind": "Lossless and HDR texture formats",
+   "depth": "deep"
+  },
+  {
+   "name": "BC6H SF16",
+   "aliases": [
+    "BC6H signed float"
+   ],
+   "sub_kind": "Lossless and HDR texture formats",
+   "depth": "deep"
+  },
+  {
+   "name": "DXGI R9G9B9E5",
+   "aliases": [
+    "R9G9B9E5_SHAREDEXP"
+   ],
+   "sub_kind": "Lossless and HDR texture formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Apple lossless texture compression",
+   "aliases": [
+    "Apple Metal lossless compression",
+    "Metal lossless compression"
+   ],
+   "sub_kind": "Lossless and HDR texture formats",
+   "depth": "deep"
+  },
+  {
+   "name": "ARM Frame Buffer Compression",
+   "aliases": [
+    "AFBC"
+   ],
+   "sub_kind": "Lossless and HDR texture formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Delta color compression",
+   "aliases": [
+    "DCC",
+    "AMD DCC"
+   ],
+   "sub_kind": "Lossless and HDR texture formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Neural Texture Compression",
+   "aliases": [
+    "NTC",
+    "neural texture block compression"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "mid"
+  },
+  {
+   "name": "Random-access neural compression of material textures",
+   "aliases": [
+    "NTC Nvidia 2023"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Texture compression using wavelets",
+   "aliases": [
+    "wavelet texture compression"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Block Truncation Coding",
+   "aliases": [
+    "BTC"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Color Cell Compression",
+   "aliases": [
+    "CCC"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Vector quantization texture compression",
+   "aliases": [
+    "VQ texture"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Hardware texture compression with chroma subsampling",
+   "aliases": [
+    "chroma subsampled texture"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "deep"
+  },
+  {
+   "name": "POOMA texture compression",
+   "aliases": [
+    "POOMA"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Packman",
+   "aliases": [
+    "PACKMAN codec"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Scalable Texture Compression",
+   "aliases": [
+    "STC",
+    "Nystad ASTC paper"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Tiled texture compression",
+   "aliases": [
+    "tiled texture block scheme"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Morton-ordered block scheme",
+   "aliases": [
+    "Z-order block compression"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Fixed-rate neural texture codec",
+   "aliases": [
+    "neural fixed rate texture codec"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Real-Time DXT Compression",
+   "aliases": [
+    "Waveren DXT",
+    "fast DXT compression"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "deep"
+  },
+  {
+   "name": "ispc texcomp",
+   "aliases": [
+    "ISPCTextureCompressor"
+   ],
+   "sub_kind": "Research and paper formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Morton order",
+   "aliases": [
+    "Z-order",
+    "Morton swizzle"
+   ],
+   "sub_kind": "Tiling and layout names that are formats in their own right",
+   "depth": "deep"
+  },
+  {
+   "name": "Tegra block linear",
+   "aliases": [
+    "Block Linear",
+    "NVN block linear"
+   ],
+   "sub_kind": "Tiling and layout names that are formats in their own right",
+   "depth": "deep"
+  },
+  {
+   "name": "Xbox 360 tiled",
+   "aliases": [
+    "Xenos tiled"
+   ],
+   "sub_kind": "Tiling and layout names that are formats in their own right",
+   "depth": "deep"
+  },
+  {
+   "name": "PS4 tiled",
+   "aliases": [
+    "GCN tiling",
+    "Gnm tiling"
+   ],
+   "sub_kind": "Tiling and layout names that are formats in their own right",
+   "depth": "deep"
+  },
+  {
+   "name": "PS3 swizzled",
+   "aliases": [
+    "RSX swizzle"
+   ],
+   "sub_kind": "Tiling and layout names that are formats in their own right",
+   "depth": "deep"
+  },
+  {
+   "name": "AMD Tahiti tiling",
+   "aliases": [
+    "GCN macro tiling"
+   ],
+   "sub_kind": "Tiling and layout names that are formats in their own right",
+   "depth": "deep"
+  },
+  {
+   "name": "Standard Swizzle",
+   "aliases": [
+    "D3D standard swizzle"
+   ],
+   "sub_kind": "Tiling and layout names that are formats in their own right",
+   "depth": "deep"
+  },
+  {
+   "name": "Hilbert curve layout",
+   "aliases": [
+    "Hilbert texture layout"
+   ],
+   "sub_kind": "Tiling and layout names that are formats in their own right",
+   "depth": "deep"
+  },
+  {
+   "name": "Apple twiddled",
+   "aliases": [
+    "Twiddled",
+    "PowerVR twiddled"
+   ],
+   "sub_kind": "Tiling and layout names that are formats in their own right",
+   "depth": "deep"
+  }
+ ]
+}

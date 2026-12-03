@@ -3,7 +3,7 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a software testing technique",
  "probe_size": 64,
- "head_how": "23 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "22 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "Branch coverage",
   "Statement coverage",
@@ -13,7 +13,6 @@
   "Fuzzing",
   "Property-based testing",
   "Mutation testing",
-  "Fault tree analysis",
   "Regression testing",
   "Unit testing",
   "Integration testing",
@@ -32,7 +31,7 @@
  "head_missing": [
   "Alpha testing"
  ],
- "share": 0.957,
+ "share": 0.955,
  "all_share": 0.906,
  "probe": [
   {

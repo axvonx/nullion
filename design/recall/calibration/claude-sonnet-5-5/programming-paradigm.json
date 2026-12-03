@@ -1,0 +1,682 @@
+{
+ "cid": "programming-paradigm",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a programming paradigm",
+ "probe_size": 67,
+ "head_how": "33 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "imperative",
+  "procedural",
+  "structured programming",
+  "modular programming",
+  "object-oriented",
+  "class-based",
+  "prototype-based",
+  "functional",
+  "pure functional programming",
+  "lambda calculus",
+  "combinatory logic",
+  "logic programming",
+  "answer set programming",
+  "relational programming",
+  "declarative",
+  "constraint programming",
+  "concurrent programming",
+  "actor model",
+  "event-driven programming",
+  "parallel programming",
+  "communicating sequential processes",
+  "Petri net",
+  "reactive programming",
+  "array programming",
+  "stack-oriented programming",
+  "generic programming",
+  "metaprogramming",
+  "aspect-oriented programming",
+  "reflective programming",
+  "literate programming",
+  "term rewriting",
+  "quantum programming",
+  "reversible computing"
+ ],
+ "head_missing": [
+  "concurrent programming",
+  "parallel programming",
+  "Petri net",
+  "reflective programming"
+ ],
+ "share": 0.879,
+ "all_share": 0.806,
+ "probe": [
+  {
+   "name": "imperative",
+   "aliases": [
+    "imperative programming"
+   ],
+   "sub_kind": "imperative and procedural",
+   "depth": "common"
+  },
+  {
+   "name": "procedural",
+   "aliases": [
+    "procedural programming"
+   ],
+   "sub_kind": "imperative and procedural",
+   "depth": "common"
+  },
+  {
+   "name": "structured programming",
+   "aliases": [
+    "structured",
+    "structured code"
+   ],
+   "sub_kind": "imperative and procedural",
+   "depth": "common"
+  },
+  {
+   "name": "modular programming",
+   "aliases": [
+    "modular"
+   ],
+   "sub_kind": "imperative and procedural",
+   "depth": "mid"
+  },
+  {
+   "name": "Jackson structured programming",
+   "aliases": [
+    "JSP",
+    "Jackson structured"
+   ],
+   "sub_kind": "imperative and procedural",
+   "depth": "deep"
+  },
+  {
+   "name": "object-oriented",
+   "aliases": [
+    "object oriented programming",
+    "OOP",
+    "object-oriented programming"
+   ],
+   "sub_kind": "object-oriented",
+   "depth": "common"
+  },
+  {
+   "name": "class-based",
+   "aliases": [
+    "class-based programming",
+    "class based",
+    "class-based object-oriented"
+   ],
+   "sub_kind": "object-oriented",
+   "depth": "common"
+  },
+  {
+   "name": "prototype-based",
+   "aliases": [
+    "prototype-based programming",
+    "prototypal",
+    "prototype based",
+    "prototypal inheritance programming"
+   ],
+   "sub_kind": "object-oriented",
+   "depth": "mid"
+  },
+  {
+   "name": "object-based",
+   "aliases": [
+    "object-based programming",
+    "object based"
+   ],
+   "sub_kind": "object-oriented",
+   "depth": "deep"
+  },
+  {
+   "name": "role-oriented programming",
+   "aliases": [
+    "role-oriented",
+    "role oriented"
+   ],
+   "sub_kind": "object-oriented",
+   "depth": "deep"
+  },
+  {
+   "name": "context-oriented programming",
+   "aliases": [
+    "context-oriented",
+    "COP programming"
+   ],
+   "sub_kind": "object-oriented",
+   "depth": "deep"
+  },
+  {
+   "name": "subject-oriented programming",
+   "aliases": [
+    "subject-oriented",
+    "subject oriented"
+   ],
+   "sub_kind": "object-oriented",
+   "depth": "deep"
+  },
+  {
+   "name": "functional",
+   "aliases": [
+    "functional programming",
+    "FP"
+   ],
+   "sub_kind": "functional",
+   "depth": "common"
+  },
+  {
+   "name": "pure functional programming",
+   "aliases": [
+    "purely functional",
+    "pure functional",
+    "purely functional programming"
+   ],
+   "sub_kind": "functional",
+   "depth": "mid"
+  },
+  {
+   "name": "lambda calculus",
+   "aliases": [
+    "lambda-calculus",
+    "λ-calculus",
+    "lambda calc"
+   ],
+   "sub_kind": "functional",
+   "depth": "mid"
+  },
+  {
+   "name": "function-level programming",
+   "aliases": [
+    "function level programming",
+    "function-level"
+   ],
+   "sub_kind": "functional",
+   "depth": "deep"
+  },
+  {
+   "name": "combinatory logic",
+   "aliases": [
+    "combinator calculus",
+    "combinatory"
+   ],
+   "sub_kind": "functional",
+   "depth": "deep"
+  },
+  {
+   "name": "logic programming",
+   "aliases": [
+    "logic",
+    "logical programming"
+   ],
+   "sub_kind": "logic",
+   "depth": "common"
+  },
+  {
+   "name": "answer set programming",
+   "aliases": [
+    "ASP",
+    "answer-set programming"
+   ],
+   "sub_kind": "logic",
+   "depth": "mid"
+  },
+  {
+   "name": "inductive logic programming",
+   "aliases": [
+    "ILP",
+    "inductive logic"
+   ],
+   "sub_kind": "logic",
+   "depth": "deep"
+  },
+  {
+   "name": "relational programming",
+   "aliases": [
+    "relational",
+    "relational logic programming"
+   ],
+   "sub_kind": "logic",
+   "depth": "deep"
+  },
+  {
+   "name": "functional logic programming",
+   "aliases": [
+    "functional-logic programming",
+    "functional logic"
+   ],
+   "sub_kind": "logic",
+   "depth": "deep"
+  },
+  {
+   "name": "declarative",
+   "aliases": [
+    "declarative programming"
+   ],
+   "sub_kind": "declarative and constraint",
+   "depth": "common"
+  },
+  {
+   "name": "constraint programming",
+   "aliases": [
+    "constraint",
+    "constraint-based programming",
+    "constraint based",
+    "constraint solving"
+   ],
+   "sub_kind": "declarative and constraint",
+   "depth": "mid"
+  },
+  {
+   "name": "constraint logic programming",
+   "aliases": [
+    "CLP",
+    "constraint logic"
+   ],
+   "sub_kind": "declarative and constraint",
+   "depth": "mid"
+  },
+  {
+   "name": "rule-based programming",
+   "aliases": [
+    "rule-based",
+    "rule based",
+    "production rule programming"
+   ],
+   "sub_kind": "declarative and constraint",
+   "depth": "mid"
+  },
+  {
+   "name": "constraint imperative programming",
+   "aliases": [
+    "constraint-imperative",
+    "constraint imperative"
+   ],
+   "sub_kind": "declarative and constraint",
+   "depth": "deep"
+  },
+  {
+   "name": "concurrent programming",
+   "aliases": [
+    "concurrent",
+    "concurrency",
+    "concurrent computing",
+    "concurrency-oriented programming"
+   ],
+   "sub_kind": "concurrent and message-passing",
+   "depth": "common"
+  },
+  {
+   "name": "actor model",
+   "aliases": [
+    "actors",
+    "actor-based",
+    "actor programming",
+    "actor model of computation"
+   ],
+   "sub_kind": "concurrent and message-passing",
+   "depth": "common"
+  },
+  {
+   "name": "event-driven programming",
+   "aliases": [
+    "event-driven",
+    "event driven",
+    "event based programming"
+   ],
+   "sub_kind": "concurrent and message-passing",
+   "depth": "common"
+  },
+  {
+   "name": "parallel programming",
+   "aliases": [
+    "parallel",
+    "parallel computing"
+   ],
+   "sub_kind": "concurrent and message-passing",
+   "depth": "mid"
+  },
+  {
+   "name": "communicating sequential processes",
+   "aliases": [
+    "CSP",
+    "communicating sequential"
+   ],
+   "sub_kind": "concurrent and message-passing",
+   "depth": "mid"
+  },
+  {
+   "name": "process calculus",
+   "aliases": [
+    "process algebra",
+    "process calculi"
+   ],
+   "sub_kind": "concurrent and message-passing",
+   "depth": "mid"
+  },
+  {
+   "name": "pi-calculus",
+   "aliases": [
+    "π-calculus",
+    "pi calculus"
+   ],
+   "sub_kind": "concurrent and message-passing",
+   "depth": "deep"
+  },
+  {
+   "name": "join calculus",
+   "aliases": [
+    "join-calculus"
+   ],
+   "sub_kind": "concurrent and message-passing",
+   "depth": "deep"
+  },
+  {
+   "name": "Linda tuple spaces",
+   "aliases": [
+    "tuple space",
+    "Linda",
+    "tuple spaces",
+    "Linda coordination"
+   ],
+   "sub_kind": "concurrent and message-passing",
+   "depth": "deep"
+  },
+  {
+   "name": "agent-oriented programming",
+   "aliases": [
+    "agent-oriented",
+    "agent oriented",
+    "AOP agents"
+   ],
+   "sub_kind": "concurrent and message-passing",
+   "depth": "deep"
+  },
+  {
+   "name": "data-parallel programming",
+   "aliases": [
+    "data parallelism",
+    "data parallel",
+    "data-parallel"
+   ],
+   "sub_kind": "concurrent and message-passing",
+   "depth": "deep"
+  },
+  {
+   "name": "Petri net",
+   "aliases": [
+    "Petri nets",
+    "Petri-net-based programming"
+   ],
+   "sub_kind": "concurrent and message-passing",
+   "depth": "deep"
+  },
+  {
+   "name": "reactive programming",
+   "aliases": [
+    "reactive",
+    "RP",
+    "reactive extensions"
+   ],
+   "sub_kind": "dataflow and reactive",
+   "depth": "common"
+  },
+  {
+   "name": "dataflow programming",
+   "aliases": [
+    "dataflow",
+    "data flow programming",
+    "data-flow programming"
+   ],
+   "sub_kind": "dataflow and reactive",
+   "depth": "common"
+  },
+  {
+   "name": "functional reactive programming",
+   "aliases": [
+    "FRP",
+    "functional reactive"
+   ],
+   "sub_kind": "dataflow and reactive",
+   "depth": "mid"
+  },
+  {
+   "name": "synchronous programming",
+   "aliases": [
+    "synchronous",
+    "synchronous languages",
+    "synchronous reactive programming"
+   ],
+   "sub_kind": "dataflow and reactive",
+   "depth": "mid"
+  },
+  {
+   "name": "flow-based programming",
+   "aliases": [
+    "FBP",
+    "flow based programming"
+   ],
+   "sub_kind": "dataflow and reactive",
+   "depth": "mid"
+  },
+  {
+   "name": "stream processing",
+   "aliases": [
+    "stream programming",
+    "stream-oriented programming",
+    "event stream processing"
+   ],
+   "sub_kind": "dataflow and reactive",
+   "depth": "mid"
+  },
+  {
+   "name": "synchronous dataflow",
+   "aliases": [
+    "SDF",
+    "synchronous data flow"
+   ],
+   "sub_kind": "dataflow and reactive",
+   "depth": "deep"
+  },
+  {
+   "name": "automata-based programming",
+   "aliases": [
+    "automata-based",
+    "finite-state machine programming",
+    "automata based"
+   ],
+   "sub_kind": "dataflow and reactive",
+   "depth": "deep"
+  },
+  {
+   "name": "array programming",
+   "aliases": [
+    "array-oriented programming",
+    "vector programming",
+    "array",
+    "array-oriented"
+   ],
+   "sub_kind": "array and stack-based",
+   "depth": "common"
+  },
+  {
+   "name": "concatenative programming",
+   "aliases": [
+    "concatenative",
+    "concatenative languages"
+   ],
+   "sub_kind": "array and stack-based",
+   "depth": "mid"
+  },
+  {
+   "name": "stack-oriented programming",
+   "aliases": [
+    "stack-based",
+    "stack-based programming",
+    "stack oriented",
+    "stack-oriented"
+   ],
+   "sub_kind": "array and stack-based",
+   "depth": "mid"
+  },
+  {
+   "name": "tacit programming",
+   "aliases": [
+    "point-free style programming",
+    "tacit",
+    "point-free programming"
+   ],
+   "sub_kind": "array and stack-based",
+   "depth": "deep"
+  },
+  {
+   "name": "generic programming",
+   "aliases": [
+    "generic",
+    "generics programming"
+   ],
+   "sub_kind": "aspect-oriented, generic and metaprogramming",
+   "depth": "common"
+  },
+  {
+   "name": "metaprogramming",
+   "aliases": [
+    "meta-programming",
+    "meta programming"
+   ],
+   "sub_kind": "aspect-oriented, generic and metaprogramming",
+   "depth": "common"
+  },
+  {
+   "name": "aspect-oriented programming",
+   "aliases": [
+    "AOP",
+    "aspect-oriented",
+    "aspect oriented"
+   ],
+   "sub_kind": "aspect-oriented, generic and metaprogramming",
+   "depth": "mid"
+  },
+  {
+   "name": "reflective programming",
+   "aliases": [
+    "reflection programming",
+    "reflective",
+    "computational reflection"
+   ],
+   "sub_kind": "aspect-oriented, generic and metaprogramming",
+   "depth": "mid"
+  },
+  {
+   "name": "literate programming",
+   "aliases": [
+    "literate",
+    "Knuth literate programming"
+   ],
+   "sub_kind": "aspect-oriented, generic and metaprogramming",
+   "depth": "mid"
+  },
+  {
+   "name": "multi-stage programming",
+   "aliases": [
+    "staged programming",
+    "multistage programming",
+    "MSP"
+   ],
+   "sub_kind": "aspect-oriented, generic and metaprogramming",
+   "depth": "deep"
+  },
+  {
+   "name": "term rewriting",
+   "aliases": [
+    "term rewriting systems",
+    "rewriting",
+    "rewrite systems"
+   ],
+   "sub_kind": "aspect-oriented, generic and metaprogramming",
+   "depth": "deep"
+  },
+  {
+   "name": "generative programming",
+   "aliases": [
+    "generative"
+   ],
+   "sub_kind": "aspect-oriented, generic and metaprogramming",
+   "depth": "deep"
+  },
+  {
+   "name": "feature-oriented programming",
+   "aliases": [
+    "FOP",
+    "feature oriented programming"
+   ],
+   "sub_kind": "aspect-oriented, generic and metaprogramming",
+   "depth": "deep"
+  },
+  {
+   "name": "language-oriented programming",
+   "aliases": [
+    "LOP",
+    "language oriented programming"
+   ],
+   "sub_kind": "aspect-oriented, generic and metaprogramming",
+   "depth": "deep"
+  },
+  {
+   "name": "quantum programming",
+   "aliases": [
+    "quantum",
+    "quantum computing programming"
+   ],
+   "sub_kind": "research and niche models",
+   "depth": "mid"
+  },
+  {
+   "name": "probabilistic programming",
+   "aliases": [
+    "probabilistic",
+    "probabilistic programming languages"
+   ],
+   "sub_kind": "research and niche models",
+   "depth": "mid"
+  },
+  {
+   "name": "reversible computing",
+   "aliases": [
+    "reversible programming",
+    "reversible",
+    "reversible computation"
+   ],
+   "sub_kind": "research and niche models",
+   "depth": "deep"
+  },
+  {
+   "name": "differentiable programming",
+   "aliases": [
+    "differentiable",
+    "automatic differentiation programming"
+   ],
+   "sub_kind": "research and niche models",
+   "depth": "deep"
+  },
+  {
+   "name": "inductive programming",
+   "aliases": [
+    "program synthesis programming",
+    "inductive synthesis"
+   ],
+   "sub_kind": "research and niche models",
+   "depth": "deep"
+  },
+  {
+   "name": "self-adjusting computation",
+   "aliases": [
+    "self adjusting computation",
+    "incremental computation"
+   ],
+   "sub_kind": "research and niche models",
+   "depth": "deep"
+  }
+ ]
+}

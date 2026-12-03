@@ -3,21 +3,20 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name an FFT algorithm",
  "probe_size": 42,
- "head_how": "5 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head_how": "4 probe answers with >= 1000 monthly Wikipedia views, topped up to 7 with the next most-viewed (a low-traffic category)",
  "head": [
   "Cooley-Tukey",
-  "Yavne algorithm",
   "Goertzel",
   "Schönhage-Strassen",
   "Stockham autosort",
   "chirp z-transform",
-  "number-theoretic transform",
-  "mixed-radix"
+  "split-radix",
+  "four-step FFT"
  ],
  "head_missing": [
   "Schönhage-Strassen"
  ],
- "share": 0.875,
+ "share": 0.857,
  "all_share": 0.929,
  "probe": [
   {

@@ -1,0 +1,719 @@
+{
+ "cid": "removable-storage",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an optical disc or removable storage format",
+ "probe_size": 66,
+ "head_how": "37 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "CD",
+  "DVD",
+  "CD-ROM",
+  "Blu-ray",
+  "LaserDisc",
+  "CD-R",
+  "CD-RW",
+  "DVD-R",
+  "DVD-RAM",
+  "HD DVD",
+  "Video CD",
+  "Super Audio CD",
+  "Audio CD",
+  "DVD+R",
+  "DVD+RW",
+  "DVD-Video",
+  "DVD-Audio",
+  "BD-R",
+  "BD-RE",
+  "Ultra HD Blu-ray",
+  "CD-i",
+  "Super Video CD",
+  "CD+G",
+  "CD-ROM XA",
+  "Archival Disc",
+  "DIVX disc",
+  "GD-ROM",
+  "GameCube Mini-DVD",
+  "MiniDisc",
+  "MO disc",
+  "Floppy disk",
+  "3.5-inch floppy",
+  "5.25-inch floppy",
+  "8-inch floppy",
+  "Quick Disk",
+  "Famicom Disk System disk",
+  "Nintendo 64DD disk"
+ ],
+ "head_missing": [
+  "DVD+R",
+  "BD-R",
+  "CD-ROM XA",
+  "DIVX disc",
+  "Quick Disk",
+  "Famicom Disk System disk",
+  "Nintendo 64DD disk"
+ ],
+ "share": 0.811,
+ "all_share": 0.803,
+ "probe": [
+  {
+   "name": "CD",
+   "aliases": [
+    "compact disc",
+    "compact disk",
+    "cd disc"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "common"
+  },
+  {
+   "name": "DVD",
+   "aliases": [
+    "digital versatile disc",
+    "digital video disc",
+    "dvd disc"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "common"
+  },
+  {
+   "name": "CD-ROM",
+   "aliases": [
+    "cdrom",
+    "cd rom",
+    "compact disc read-only memory"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "common"
+  },
+  {
+   "name": "Blu-ray",
+   "aliases": [
+    "bluray",
+    "blu ray",
+    "blu-ray disc",
+    "bd"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "common"
+  },
+  {
+   "name": "LaserDisc",
+   "aliases": [
+    "laser disc",
+    "laserdisk",
+    "laser disk",
+    "ld"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "common"
+  },
+  {
+   "name": "CD-R",
+   "aliases": [
+    "cdr",
+    "cd recordable",
+    "cd-recordable"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "common"
+  },
+  {
+   "name": "CD-RW",
+   "aliases": [
+    "cdrw",
+    "cd rewritable",
+    "cd-rewritable"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "common"
+  },
+  {
+   "name": "DVD-R",
+   "aliases": [
+    "dvdr",
+    "dvd-recordable",
+    "dvd recordable"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "common"
+  },
+  {
+   "name": "DVD-RAM",
+   "aliases": [
+    "dvdram",
+    "dvd ram"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "common"
+  },
+  {
+   "name": "HD DVD",
+   "aliases": [
+    "hddvd",
+    "hd-dvd",
+    "high definition dvd"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "mid"
+  },
+  {
+   "name": "Video CD",
+   "aliases": [
+    "vcd",
+    "video compact disc"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "mid"
+  },
+  {
+   "name": "Super Audio CD",
+   "aliases": [
+    "sacd",
+    "super audio compact disc"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "mid"
+  },
+  {
+   "name": "Audio CD",
+   "aliases": [
+    "cd-da",
+    "cdda",
+    "compact disc digital audio",
+    "red book"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "mid"
+  },
+  {
+   "name": "DVD+R",
+   "aliases": [
+    "dvdplusr",
+    "dvd plus r",
+    "dvd+recordable"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "mid"
+  },
+  {
+   "name": "DVD+RW",
+   "aliases": [
+    "dvdplusrw",
+    "dvd-rw",
+    "dvd rewritable",
+    "dvdrw"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "mid"
+  },
+  {
+   "name": "DVD-Video",
+   "aliases": [
+    "dvd video",
+    "video dvd"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "mid"
+  },
+  {
+   "name": "DVD-Audio",
+   "aliases": [
+    "dvd audio",
+    "dvd-a"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "mid"
+  },
+  {
+   "name": "BD-R",
+   "aliases": [
+    "bdr",
+    "blu-ray recordable",
+    "bd recordable"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "mid"
+  },
+  {
+   "name": "BD-RE",
+   "aliases": [
+    "bdre",
+    "blu-ray rewritable",
+    "bd rewritable"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "mid"
+  },
+  {
+   "name": "Ultra HD Blu-ray",
+   "aliases": [
+    "uhd blu-ray",
+    "4k blu-ray",
+    "uhd bd"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "mid"
+  },
+  {
+   "name": "CD-i",
+   "aliases": [
+    "cdi",
+    "compact disc interactive",
+    "cd-interactive",
+    "green book"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "mid"
+  },
+  {
+   "name": "Photo CD",
+   "aliases": [
+    "kodak photo cd",
+    "photocd"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "Super Video CD",
+   "aliases": [
+    "svcd",
+    "super vcd"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "CD+G",
+   "aliases": [
+    "cd+graphics",
+    "cdg",
+    "cd graphics"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "CD-ROM XA",
+   "aliases": [
+    "cd-xa",
+    "cdrom xa",
+    "extended architecture cd"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "Professional Disc",
+   "aliases": [
+    "pfd",
+    "sony professional disc",
+    "xdcam disc"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "Archival Disc",
+   "aliases": [
+    "ad disc",
+    "sony archival disc",
+    "panasonic archival disc"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "Holographic Versatile Disc",
+   "aliases": [
+    "hvd",
+    "holographic disc"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "Enhanced Versatile Disc",
+   "aliases": [
+    "evd",
+    "china evd"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "Forward Versatile Disc",
+   "aliases": [
+    "fvd"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "Versatile Multilayer Disc",
+   "aliases": [
+    "vmd",
+    "vmd disc"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "DataPlay",
+   "aliases": [
+    "dataplay disc",
+    "data play"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "Ultra Density Optical",
+   "aliases": [
+    "udo",
+    "plasmon udo"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "DIVX disc",
+   "aliases": [
+    "divx",
+    "digital video express",
+    "divx dvd"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "GD-ROM",
+   "aliases": [
+    "gdrom",
+    "gigabyte disc",
+    "dreamcast gd-rom"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "GameCube Mini-DVD",
+   "aliases": [
+    "nintendo gamecube optical disc",
+    "gamecube disc",
+    "mini-dvd",
+    "minidvd"
+   ],
+   "sub_kind": "Optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "MiniDisc",
+   "aliases": [
+    "mini disc",
+    "minidisk",
+    "md",
+    "sony minidisc"
+   ],
+   "sub_kind": "Magneto-optical discs",
+   "depth": "common"
+  },
+  {
+   "name": "MO disc",
+   "aliases": [
+    "magneto-optical disc",
+    "magneto-optical disk",
+    "magneto optical",
+    "mo disk"
+   ],
+   "sub_kind": "Magneto-optical discs",
+   "depth": "mid"
+  },
+  {
+   "name": "UMD",
+   "aliases": [
+    "universal media disc",
+    "psp umd",
+    "sony umd"
+   ],
+   "sub_kind": "Magneto-optical discs",
+   "depth": "mid"
+  },
+  {
+   "name": "Hi-MD",
+   "aliases": [
+    "himd",
+    "hi md",
+    "high-md"
+   ],
+   "sub_kind": "Magneto-optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "Sony MD Data",
+   "aliases": [
+    "md data",
+    "minidisc data",
+    "md-data"
+   ],
+   "sub_kind": "Magneto-optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "DynaMO",
+   "aliases": [
+    "fujitsu dynamo",
+    "dyna mo"
+   ],
+   "sub_kind": "Magneto-optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "GIGAMO",
+   "aliases": [
+    "giga mo",
+    "fujitsu gigamo"
+   ],
+   "sub_kind": "Magneto-optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "5.25-inch magneto-optical disc",
+   "aliases": [
+    "5.25 mo",
+    "5.25 inch mo disc",
+    "5.25 magneto-optical"
+   ],
+   "sub_kind": "Magneto-optical discs",
+   "depth": "deep"
+  },
+  {
+   "name": "Floppy disk",
+   "aliases": [
+    "floppy",
+    "diskette",
+    "floppy diskette",
+    "floppy disc"
+   ],
+   "sub_kind": "Floppy disks",
+   "depth": "common"
+  },
+  {
+   "name": "3.5-inch floppy",
+   "aliases": [
+    "3.5 floppy",
+    "3.5 inch floppy disk",
+    "3.5-inch diskette",
+    "microfloppy"
+   ],
+   "sub_kind": "Floppy disks",
+   "depth": "common"
+  },
+  {
+   "name": "5.25-inch floppy",
+   "aliases": [
+    "5.25 floppy",
+    "5.25 inch floppy disk",
+    "5.25-inch diskette",
+    "minifloppy",
+    "5 1/4 floppy"
+   ],
+   "sub_kind": "Floppy disks",
+   "depth": "mid"
+  },
+  {
+   "name": "8-inch floppy",
+   "aliases": [
+    "8 inch floppy",
+    "8-inch diskette",
+    "8 inch floppy disk"
+   ],
+   "sub_kind": "Floppy disks",
+   "depth": "mid"
+  },
+  {
+   "name": "Floptical",
+   "aliases": [
+    "floptical disk",
+    "floptical disc"
+   ],
+   "sub_kind": "Floppy disks",
+   "depth": "deep"
+  },
+  {
+   "name": "Amstrad 3-inch disk",
+   "aliases": [
+    "3-inch floppy",
+    "3 inch compact floppy",
+    "amstrad cf2",
+    "compact floppy disk"
+   ],
+   "sub_kind": "Floppy disks",
+   "depth": "deep"
+  },
+  {
+   "name": "Quick Disk",
+   "aliases": [
+    "mitsumi quick disk",
+    "quickdisk"
+   ],
+   "sub_kind": "Floppy disks",
+   "depth": "deep"
+  },
+  {
+   "name": "Video Floppy",
+   "aliases": [
+    "still video floppy",
+    "2-inch video floppy",
+    "mavica floppy"
+   ],
+   "sub_kind": "Floppy disks",
+   "depth": "deep"
+  },
+  {
+   "name": "Famicom Disk System disk",
+   "aliases": [
+    "famicom disk system",
+    "disk card",
+    "disk system",
+    "fds disk"
+   ],
+   "sub_kind": "Floppy disks",
+   "depth": "deep"
+  },
+  {
+   "name": "Nintendo 64DD disk",
+   "aliases": [
+    "64dd disk",
+    "64dd",
+    "n64dd disk"
+   ],
+   "sub_kind": "Floppy disks",
+   "depth": "deep"
+  },
+  {
+   "name": "Zip",
+   "aliases": [
+    "zip disk",
+    "zip drive disk",
+    "iomega zip",
+    "zip 100",
+    "zip cartridge"
+   ],
+   "sub_kind": "Removable cartridge disks",
+   "depth": "common"
+  },
+  {
+   "name": "Jaz",
+   "aliases": [
+    "iomega jaz",
+    "jaz disk",
+    "jaz cartridge"
+   ],
+   "sub_kind": "Removable cartridge disks",
+   "depth": "common"
+  },
+  {
+   "name": "SuperDisk",
+   "aliases": [
+    "ls-120",
+    "ls120",
+    "super disk",
+    "superdisk ls-120"
+   ],
+   "sub_kind": "Removable cartridge disks",
+   "depth": "common"
+  },
+  {
+   "name": "SyQuest EZ135",
+   "aliases": [
+    "ez135",
+    "syquest ez 135",
+    "ez 135"
+   ],
+   "sub_kind": "Removable cartridge disks",
+   "depth": "mid"
+  },
+  {
+   "name": "Bernoulli Box",
+   "aliases": [
+    "bernoulli disk",
+    "iomega bernoulli",
+    "bernoulli cartridge"
+   ],
+   "sub_kind": "Removable cartridge disks",
+   "depth": "deep"
+  },
+  {
+   "name": "Clik!",
+   "aliases": [
+    "iomega clik",
+    "clik disk",
+    "pocketzip",
+    "iomega pocketzip",
+    "clik"
+   ],
+   "sub_kind": "Removable cartridge disks",
+   "depth": "deep"
+  },
+  {
+   "name": "HiFD",
+   "aliases": [
+    "sony hifd",
+    "hi-fd"
+   ],
+   "sub_kind": "Removable cartridge disks",
+   "depth": "deep"
+  },
+  {
+   "name": "SparQ",
+   "aliases": [
+    "iomega sparq",
+    "sparq disk"
+   ],
+   "sub_kind": "Removable cartridge disks",
+   "depth": "deep"
+  },
+  {
+   "name": "Castlewood ORB",
+   "aliases": [
+    "orb drive disk",
+    "orb disk",
+    "iomega orb",
+    "orb cartridge"
+   ],
+   "sub_kind": "Removable cartridge disks",
+   "depth": "deep"
+  },
+  {
+   "name": "REV disk",
+   "aliases": [
+    "iomega rev",
+    "rev drive",
+    "rev cartridge"
+   ],
+   "sub_kind": "Removable cartridge disks",
+   "depth": "deep"
+  },
+  {
+   "name": "SyQuest SyJet",
+   "aliases": [
+    "syjet",
+    "syjet cartridge"
+   ],
+   "sub_kind": "Removable cartridge disks",
+   "depth": "deep"
+  },
+  {
+   "name": "Panasonic PD",
+   "aliases": [
+    "phase-change dual",
+    "pd disc",
+    "pd cartridge",
+    "panasonic pd disc"
+   ],
+   "sub_kind": "Removable cartridge disks",
+   "depth": "deep"
+  }
+ ]
+}

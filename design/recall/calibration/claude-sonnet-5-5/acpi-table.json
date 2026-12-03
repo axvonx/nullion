@@ -1,0 +1,544 @@
+{
+ "cid": "acpi-table",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an ACPI table",
+ "probe_size": 61,
+ "head_how": "6 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "DSDT",
+  "SSDT",
+  "MADT",
+  "SRAT",
+  "MSCT",
+  "DMAR",
+  "HPET",
+  "BGRT"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.885,
+ "probe": [
+  {
+   "name": "RSDT",
+   "aliases": [
+    "Root System Description Table",
+    "root system description"
+   ],
+   "sub_kind": "root pointers",
+   "depth": "common"
+  },
+  {
+   "name": "XSDT",
+   "aliases": [
+    "Extended System Description Table",
+    "Extended Root System Description Table"
+   ],
+   "sub_kind": "root pointers",
+   "depth": "common"
+  },
+  {
+   "name": "RSDP",
+   "aliases": [
+    "Root System Description Pointer",
+    "RSD PTR",
+    "root pointer"
+   ],
+   "sub_kind": "root pointers",
+   "depth": "common"
+  },
+  {
+   "name": "DSDT",
+   "aliases": [
+    "Differentiated System Description Table",
+    "differentiated system description"
+   ],
+   "sub_kind": "definition blocks",
+   "depth": "common"
+  },
+  {
+   "name": "SSDT",
+   "aliases": [
+    "Secondary System Description Table",
+    "Secondary SDT",
+    "Supplemental System Description Table"
+   ],
+   "sub_kind": "definition blocks",
+   "depth": "common"
+  },
+  {
+   "name": "PSDT",
+   "aliases": [
+    "Persistent System Description Table"
+   ],
+   "sub_kind": "definition blocks",
+   "depth": "deep"
+  },
+  {
+   "name": "FADT",
+   "aliases": [
+    "FACP",
+    "Fixed ACPI Description Table",
+    "fixed acpi description"
+   ],
+   "sub_kind": "fixed hardware",
+   "depth": "common"
+  },
+  {
+   "name": "FACS",
+   "aliases": [
+    "Firmware ACPI Control Structure",
+    "firmware waking vector"
+   ],
+   "sub_kind": "fixed hardware",
+   "depth": "common"
+  },
+  {
+   "name": "FPDT",
+   "aliases": [
+    "Firmware Performance Data Table"
+   ],
+   "sub_kind": "fixed hardware",
+   "depth": "mid"
+  },
+  {
+   "name": "MADT",
+   "aliases": [
+    "APIC",
+    "Multiple APIC Description Table",
+    "multiple apic description"
+   ],
+   "sub_kind": "interrupts and topology",
+   "depth": "common"
+  },
+  {
+   "name": "SRAT",
+   "aliases": [
+    "System Resource Affinity Table",
+    "NUMA affinity table"
+   ],
+   "sub_kind": "interrupts and topology",
+   "depth": "common"
+  },
+  {
+   "name": "SLIT",
+   "aliases": [
+    "System Locality Information Table",
+    "System Locality Distance Information Table",
+    "NUMA distance table"
+   ],
+   "sub_kind": "interrupts and topology",
+   "depth": "common"
+  },
+  {
+   "name": "PPTT",
+   "aliases": [
+    "Processor Properties Topology Table",
+    "Processor Topology Table"
+   ],
+   "sub_kind": "interrupts and topology",
+   "depth": "mid"
+  },
+  {
+   "name": "HMAT",
+   "aliases": [
+    "Heterogeneous Memory Attribute Table"
+   ],
+   "sub_kind": "interrupts and topology",
+   "depth": "mid"
+  },
+  {
+   "name": "NFIT",
+   "aliases": [
+    "NVDIMM Firmware Interface Table"
+   ],
+   "sub_kind": "interrupts and topology",
+   "depth": "mid"
+  },
+  {
+   "name": "MSCT",
+   "aliases": [
+    "Maximum System Characteristics Table"
+   ],
+   "sub_kind": "interrupts and topology",
+   "depth": "deep"
+  },
+  {
+   "name": "PMTT",
+   "aliases": [
+    "Platform Memory Topology Table"
+   ],
+   "sub_kind": "interrupts and topology",
+   "depth": "deep"
+  },
+  {
+   "name": "MPST",
+   "aliases": [
+    "Memory Power State Table"
+   ],
+   "sub_kind": "interrupts and topology",
+   "depth": "deep"
+  },
+  {
+   "name": "CEDT",
+   "aliases": [
+    "CXL Early Discovery Table"
+   ],
+   "sub_kind": "interrupts and topology",
+   "depth": "deep"
+  },
+  {
+   "name": "HPET",
+   "aliases": [
+    "High Precision Event Timer",
+    "event timer"
+   ],
+   "sub_kind": "timers and buses",
+   "depth": "common"
+  },
+  {
+   "name": "MCFG",
+   "aliases": [
+    "PCI Express memory mapped configuration",
+    "PCIe config space base",
+    "Memory Mapped Configuration Table"
+   ],
+   "sub_kind": "timers and buses",
+   "depth": "common"
+  },
+  {
+   "name": "WDAT",
+   "aliases": [
+    "Watchdog Action Table"
+   ],
+   "sub_kind": "timers and buses",
+   "depth": "mid"
+  },
+  {
+   "name": "WDRT",
+   "aliases": [
+    "Watchdog Resource Table"
+   ],
+   "sub_kind": "timers and buses",
+   "depth": "deep"
+  },
+  {
+   "name": "SPMI",
+   "aliases": [
+    "Server Platform Management Interface Table"
+   ],
+   "sub_kind": "timers and buses",
+   "depth": "deep"
+  },
+  {
+   "name": "SBST",
+   "aliases": [
+    "Smart Battery Specification Table"
+   ],
+   "sub_kind": "timers and buses",
+   "depth": "deep"
+  },
+  {
+   "name": "DMAR",
+   "aliases": [
+    "DMA Remapping Table",
+    "Intel VT-d table",
+    "VT-d"
+   ],
+   "sub_kind": "IOMMU",
+   "depth": "common"
+  },
+  {
+   "name": "IVRS",
+   "aliases": [
+    "I/O Virtualization Reporting Structure",
+    "AMD-Vi table",
+    "AMD IOMMU table"
+   ],
+   "sub_kind": "IOMMU",
+   "depth": "mid"
+  },
+  {
+   "name": "VIOT",
+   "aliases": [
+    "Virtual I/O Translation Table"
+   ],
+   "sub_kind": "IOMMU",
+   "depth": "deep"
+  },
+  {
+   "name": "HEST",
+   "aliases": [
+    "Hardware Error Source Table"
+   ],
+   "sub_kind": "error reporting",
+   "depth": "mid"
+  },
+  {
+   "name": "BERT",
+   "aliases": [
+    "Boot Error Record Table"
+   ],
+   "sub_kind": "error reporting",
+   "depth": "mid"
+  },
+  {
+   "name": "ERST",
+   "aliases": [
+    "Error Record Serialization Table"
+   ],
+   "sub_kind": "error reporting",
+   "depth": "mid"
+  },
+  {
+   "name": "EINJ",
+   "aliases": [
+    "Error Injection Table"
+   ],
+   "sub_kind": "error reporting",
+   "depth": "mid"
+  },
+  {
+   "name": "RASF",
+   "aliases": [
+    "RAS Feature Table",
+    "ACPI RAS Feature Table"
+   ],
+   "sub_kind": "error reporting",
+   "depth": "deep"
+  },
+  {
+   "name": "RAS2",
+   "aliases": [
+    "RAS2 Feature Table",
+    "ACPI RAS2 Feature Table"
+   ],
+   "sub_kind": "error reporting",
+   "depth": "deep"
+  },
+  {
+   "name": "CPEP",
+   "aliases": [
+    "Corrected Platform Error Polling Table"
+   ],
+   "sub_kind": "error reporting",
+   "depth": "deep"
+  },
+  {
+   "name": "AEST",
+   "aliases": [
+    "Arm Error Source Table"
+   ],
+   "sub_kind": "error reporting",
+   "depth": "deep"
+  },
+  {
+   "name": "BGRT",
+   "aliases": [
+    "Boot Graphics Resource Table",
+    "boot logo table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "common"
+  },
+  {
+   "name": "SPCR",
+   "aliases": [
+    "Serial Port Console Redirection",
+    "Serial Port Console Redirection Table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "common"
+  },
+  {
+   "name": "TPM2",
+   "aliases": [
+    "TPM 2.0 table",
+    "Trusted Platform Module 2 table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "mid"
+  },
+  {
+   "name": "ECDT",
+   "aliases": [
+    "Embedded Controller Boot Resources Table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "mid"
+  },
+  {
+   "name": "MSDM",
+   "aliases": [
+    "Microsoft Data Management Table",
+    "Microsoft Data Management"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "mid"
+  },
+  {
+   "name": "SLIC",
+   "aliases": [
+    "Software Licensing Description Table",
+    "Microsoft Software Licensing table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "mid"
+  },
+  {
+   "name": "DBG2",
+   "aliases": [
+    "Debug Port Table 2",
+    "Microsoft Debug Port Table 2"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "mid"
+  },
+  {
+   "name": "WAET",
+   "aliases": [
+    "Windows ACPI Emulated Devices Table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "mid"
+  },
+  {
+   "name": "WPBT",
+   "aliases": [
+    "Windows Platform Binary Table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "mid"
+  },
+  {
+   "name": "LPIT",
+   "aliases": [
+    "Low Power Idle Table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "mid"
+  },
+  {
+   "name": "DBGP",
+   "aliases": [
+    "Debug Port Table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "deep"
+  },
+  {
+   "name": "TCPA",
+   "aliases": [
+    "Trusted Computing Platform Alliance table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "deep"
+  },
+  {
+   "name": "BOOT",
+   "aliases": [
+    "Simple Boot Flag Table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "deep"
+  },
+  {
+   "name": "WSMT",
+   "aliases": [
+    "Windows SMM Security Mitigations Table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "deep"
+  },
+  {
+   "name": "PCCT",
+   "aliases": [
+    "Platform Communications Channel Table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "deep"
+  },
+  {
+   "name": "PRMT",
+   "aliases": [
+    "Platform Runtime Mechanism Table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "deep"
+  },
+  {
+   "name": "CRAT",
+   "aliases": [
+    "Component Resource Association Table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "deep"
+  },
+  {
+   "name": "NHLT",
+   "aliases": [
+    "Non-HD Audio Link Table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "deep"
+  },
+  {
+   "name": "STAO",
+   "aliases": [
+    "Status Override Table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "deep"
+  },
+  {
+   "name": "SDEV",
+   "aliases": [
+    "Secure Devices Table"
+   ],
+   "sub_kind": "platform and boot",
+   "depth": "deep"
+  },
+  {
+   "name": "GTDT",
+   "aliases": [
+    "Generic Timer Description Table"
+   ],
+   "sub_kind": "ARM",
+   "depth": "mid"
+  },
+  {
+   "name": "IORT",
+   "aliases": [
+    "I/O Remapping Table",
+    "IO Remapping Table"
+   ],
+   "sub_kind": "ARM",
+   "depth": "mid"
+  },
+  {
+   "name": "CSRT",
+   "aliases": [
+    "Core System Resources Table",
+    "Core System Resource Table"
+   ],
+   "sub_kind": "ARM",
+   "depth": "deep"
+  },
+  {
+   "name": "MPAM",
+   "aliases": [
+    "Memory Partitioning and Monitoring Table",
+    "Memory System Resource Partitioning and Monitoring"
+   ],
+   "sub_kind": "ARM",
+   "depth": "deep"
+  },
+  {
+   "name": "APMT",
+   "aliases": [
+    "Arm Performance Monitoring Unit Table"
+   ],
+   "sub_kind": "ARM",
+   "depth": "deep"
+  }
+ ]
+}

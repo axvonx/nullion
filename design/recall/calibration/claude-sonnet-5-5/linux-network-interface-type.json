@@ -1,0 +1,731 @@
+{
+ "cid": "linux-network-interface-type",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Linux network interface type",
+ "probe_size": 80,
+ "head_how": "21 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "ethernet",
+  "wlan",
+  "infiniband",
+  "bluetooth",
+  "token ring",
+  "ieee802154",
+  "loopback",
+  "bond",
+  "vlan",
+  "macvlan",
+  "wireguard",
+  "l2tp",
+  "tun",
+  "tap",
+  "macsec",
+  "ipsec",
+  "vrf",
+  "pppoe",
+  "lowpan",
+  "hdlc",
+  "x25"
+ ],
+ "head_missing": [
+  "bluetooth",
+  "ipsec",
+  "pppoe",
+  "hdlc"
+ ],
+ "share": 0.81,
+ "all_share": 0.738,
+ "probe": [
+  {
+   "name": "ethernet",
+   "aliases": [
+    "eth",
+    "ether",
+    "802.3"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "common"
+  },
+  {
+   "name": "wlan",
+   "aliases": [
+    "wifi",
+    "wi-fi",
+    "wireless",
+    "802.11",
+    "mac80211"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "common"
+  },
+  {
+   "name": "infiniband",
+   "aliases": [
+    "ipoib",
+    "ib"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "mid"
+  },
+  {
+   "name": "can",
+   "aliases": [
+    "can bus",
+    "socketcan",
+    "controller area network"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "mid"
+  },
+  {
+   "name": "vcan",
+   "aliases": [
+    "virtual can"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "mid"
+  },
+  {
+   "name": "vxcan",
+   "aliases": [
+    "virtual can tunnel"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "deep"
+  },
+  {
+   "name": "bluetooth",
+   "aliases": [
+    "bnep",
+    "bt"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "mid"
+  },
+  {
+   "name": "wwan",
+   "aliases": [
+    "wireless wan"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "deep"
+  },
+  {
+   "name": "fddi",
+   "aliases": [
+    "fiber distributed data interface"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "deep"
+  },
+  {
+   "name": "token ring",
+   "aliases": [
+    "tokenring",
+    "tr"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "deep"
+  },
+  {
+   "name": "ieee802154",
+   "aliases": [
+    "802.15.4",
+    "wpan",
+    "lowpan",
+    "6lowpan"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "deep"
+  },
+  {
+   "name": "arcnet",
+   "aliases": [
+    "arc net"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "deep"
+  },
+  {
+   "name": "caif",
+   "aliases": [
+    "cellular analog interface"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "deep"
+  },
+  {
+   "name": "ipoib",
+   "aliases": [
+    "ip over infiniband"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "deep"
+  },
+  {
+   "name": "netdevsim",
+   "aliases": [
+    "net dev sim"
+   ],
+   "sub_kind": "physical and wireless",
+   "depth": "deep"
+  },
+  {
+   "name": "loopback",
+   "aliases": [
+    "lo",
+    "loop back",
+    "loopback interface"
+   ],
+   "sub_kind": "loopback and dummy",
+   "depth": "common"
+  },
+  {
+   "name": "dummy",
+   "aliases": [
+    "dummy interface",
+    "dummy0"
+   ],
+   "sub_kind": "loopback and dummy",
+   "depth": "common"
+  },
+  {
+   "name": "nlmon",
+   "aliases": [
+    "netlink monitor"
+   ],
+   "sub_kind": "loopback and dummy",
+   "depth": "deep"
+  },
+  {
+   "name": "ifb",
+   "aliases": [
+    "intermediate functional block"
+   ],
+   "sub_kind": "loopback and dummy",
+   "depth": "deep"
+  },
+  {
+   "name": "netkit",
+   "aliases": [
+    "netkit device"
+   ],
+   "sub_kind": "loopback and dummy",
+   "depth": "deep"
+  },
+  {
+   "name": "gtp",
+   "aliases": [
+    "gprs tunneling protocol"
+   ],
+   "sub_kind": "loopback and dummy",
+   "depth": "deep"
+  },
+  {
+   "name": "bridge",
+   "aliases": [
+    "br",
+    "linux bridge",
+    "bridging"
+   ],
+   "sub_kind": "virtual switching and bonding",
+   "depth": "common"
+  },
+  {
+   "name": "bond",
+   "aliases": [
+    "bonding",
+    "link aggregation",
+    "lacp",
+    "bond0"
+   ],
+   "sub_kind": "virtual switching and bonding",
+   "depth": "common"
+  },
+  {
+   "name": "vlan",
+   "aliases": [
+    "802.1q",
+    "8021q",
+    "virtual lan"
+   ],
+   "sub_kind": "virtual switching and bonding",
+   "depth": "common"
+  },
+  {
+   "name": "team",
+   "aliases": [
+    "teaming",
+    "teamd",
+    "libteam"
+   ],
+   "sub_kind": "virtual switching and bonding",
+   "depth": "common"
+  },
+  {
+   "name": "bond_slave",
+   "aliases": [
+    "bond slave"
+   ],
+   "sub_kind": "virtual switching and bonding",
+   "depth": "deep"
+  },
+  {
+   "name": "bridge_slave",
+   "aliases": [
+    "bridge slave"
+   ],
+   "sub_kind": "virtual switching and bonding",
+   "depth": "deep"
+  },
+  {
+   "name": "hsr",
+   "aliases": [
+    "high-availability seamless redundancy",
+    "seamless redundancy"
+   ],
+   "sub_kind": "virtual switching and bonding",
+   "depth": "deep"
+  },
+  {
+   "name": "prp",
+   "aliases": [
+    "parallel redundancy protocol"
+   ],
+   "sub_kind": "virtual switching and bonding",
+   "depth": "deep"
+  },
+  {
+   "name": "dsa",
+   "aliases": [
+    "distributed switch architecture"
+   ],
+   "sub_kind": "virtual switching and bonding",
+   "depth": "deep"
+  },
+  {
+   "name": "vlan filtering bridge",
+   "aliases": [
+    "vlan aware bridge"
+   ],
+   "sub_kind": "virtual switching and bonding",
+   "depth": "deep"
+  },
+  {
+   "name": "veth",
+   "aliases": [
+    "virtual ethernet",
+    "veth pair",
+    "virtual ethernet pair"
+   ],
+   "sub_kind": "virtual pairs and containers",
+   "depth": "common"
+  },
+  {
+   "name": "macvlan",
+   "aliases": [
+    "mac vlan"
+   ],
+   "sub_kind": "virtual pairs and containers",
+   "depth": "common"
+  },
+  {
+   "name": "ipvlan",
+   "aliases": [
+    "ip vlan"
+   ],
+   "sub_kind": "virtual pairs and containers",
+   "depth": "mid"
+  },
+  {
+   "name": "macvtap",
+   "aliases": [
+    "mac vtap"
+   ],
+   "sub_kind": "virtual pairs and containers",
+   "depth": "mid"
+  },
+  {
+   "name": "ipvtap",
+   "aliases": [
+    "ip vtap"
+   ],
+   "sub_kind": "virtual pairs and containers",
+   "depth": "deep"
+  },
+  {
+   "name": "ipvlan l3s",
+   "aliases": [
+    "l3s"
+   ],
+   "sub_kind": "virtual pairs and containers",
+   "depth": "deep"
+  },
+  {
+   "name": "virt_wifi",
+   "aliases": [
+    "virtual wifi",
+    "virt wifi"
+   ],
+   "sub_kind": "virtual pairs and containers",
+   "depth": "deep"
+  },
+  {
+   "name": "vxlan",
+   "aliases": [
+    "virtual extensible lan"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "common"
+  },
+  {
+   "name": "wireguard",
+   "aliases": [
+    "wg",
+    "wireguard tunnel"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "common"
+  },
+  {
+   "name": "gre",
+   "aliases": [
+    "generic routing encapsulation",
+    "gre tunnel"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "common"
+  },
+  {
+   "name": "gretap",
+   "aliases": [
+    "gre tap"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "mid"
+  },
+  {
+   "name": "ipip",
+   "aliases": [
+    "ip in ip",
+    "ipinip"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "mid"
+  },
+  {
+   "name": "sit",
+   "aliases": [
+    "6in4",
+    "simple internet transition"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "mid"
+  },
+  {
+   "name": "geneve",
+   "aliases": [
+    "generic network virtualization encapsulation"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "mid"
+  },
+  {
+   "name": "ip6gre",
+   "aliases": [
+    "ipv6 gre"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "mid"
+  },
+  {
+   "name": "ip6gretap",
+   "aliases": [
+    "ipv6 gretap"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "ip6tnl",
+   "aliases": [
+    "ipv6 tunnel",
+    "ip6 tunnel"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "mid"
+  },
+  {
+   "name": "vti",
+   "aliases": [
+    "virtual tunnel interface",
+    "ipsec vti"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "mid"
+  },
+  {
+   "name": "vti6",
+   "aliases": [
+    "ipv6 vti"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "bareudp",
+   "aliases": [
+    "bare udp"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "erspan",
+   "aliases": [
+    "ip6erspan"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "xfrm",
+   "aliases": [
+    "xfrm interface",
+    "xfrmi"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "l2tp",
+   "aliases": [
+    "l2tpeth",
+    "layer 2 tunneling protocol"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "mid"
+  },
+  {
+   "name": "vsockmon",
+   "aliases": [
+    "vsock monitor"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "ipoib tunnel",
+   "aliases": [
+    "ipip6"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "nsh",
+   "aliases": [
+    "network service header"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "pfcp",
+   "aliases": [
+    "pfcp tunnel"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "amt",
+   "aliases": [
+    "automatic multicast tunneling"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "ip6ip6",
+   "aliases": [
+    "ipv6 in ipv6"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "openvswitch vport",
+   "aliases": [
+    "ovs vport"
+   ],
+   "sub_kind": "tunnels and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "tun",
+   "aliases": [
+    "tun/tap",
+    "tuntap",
+    "tun device"
+   ],
+   "sub_kind": "user-space attached",
+   "depth": "common"
+  },
+  {
+   "name": "tap",
+   "aliases": [
+    "tap device",
+    "tuntap"
+   ],
+   "sub_kind": "user-space attached",
+   "depth": "common"
+  },
+  {
+   "name": "vhost-net",
+   "aliases": [
+    "vhost net",
+    "vhost"
+   ],
+   "sub_kind": "user-space attached",
+   "depth": "deep"
+  },
+  {
+   "name": "virtio-net",
+   "aliases": [
+    "virtio net",
+    "virtio"
+   ],
+   "sub_kind": "user-space attached",
+   "depth": "mid"
+  },
+  {
+   "name": "xdp",
+   "aliases": [
+    "af_xdp"
+   ],
+   "sub_kind": "user-space attached",
+   "depth": "deep"
+  },
+  {
+   "name": "macsec",
+   "aliases": [
+    "802.1ae",
+    "mac security"
+   ],
+   "sub_kind": "security and filtering",
+   "depth": "mid"
+  },
+  {
+   "name": "ipsec",
+   "aliases": [
+    "ipsec interface"
+   ],
+   "sub_kind": "security and filtering",
+   "depth": "deep"
+  },
+  {
+   "name": "vrf",
+   "aliases": [
+    "virtual routing and forwarding",
+    "vrf device"
+   ],
+   "sub_kind": "routing and monitoring",
+   "depth": "mid"
+  },
+  {
+   "name": "ppp",
+   "aliases": [
+    "pppd",
+    "point-to-point protocol",
+    "ppp0"
+   ],
+   "sub_kind": "routing and monitoring",
+   "depth": "mid"
+  },
+  {
+   "name": "slip",
+   "aliases": [
+    "serial line ip",
+    "sl0"
+   ],
+   "sub_kind": "routing and monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "plip",
+   "aliases": [
+    "parallel line ip"
+   ],
+   "sub_kind": "routing and monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "pppoe",
+   "aliases": [
+    "ppp over ethernet"
+   ],
+   "sub_kind": "routing and monitoring",
+   "depth": "mid"
+  },
+  {
+   "name": "slcan",
+   "aliases": [
+    "serial line can"
+   ],
+   "sub_kind": "routing and monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "lowpan",
+   "aliases": [
+    "6lowpan"
+   ],
+   "sub_kind": "routing and monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "mctp",
+   "aliases": [
+    "management component transport protocol"
+   ],
+   "sub_kind": "routing and monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "mctpserial",
+   "aliases": [
+    "mctp serial"
+   ],
+   "sub_kind": "routing and monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "hdlc",
+   "aliases": [
+    "hdlc0",
+    "high-level data link control"
+   ],
+   "sub_kind": "routing and monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "x25",
+   "aliases": [
+    "x.25",
+    "lapb"
+   ],
+   "sub_kind": "routing and monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "ax25",
+   "aliases": [
+    "ax.25",
+    "amateur radio"
+   ],
+   "sub_kind": "routing and monitoring",
+   "depth": "deep"
+  }
+ ]
+}

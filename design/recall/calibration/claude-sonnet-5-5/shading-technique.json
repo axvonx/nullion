@@ -3,7 +3,7 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a shading technique",
  "probe_size": 64,
- "head_how": "28 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "23 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "Flat shading",
   "Phong shading",
@@ -16,19 +16,14 @@
   "GGX",
   "Cel shading",
   "Physically based rendering",
-  "Hatching",
   "Normal mapping",
   "Bump mapping",
   "Shadow mapping",
   "Shadow volumes",
-  "Percentage-closer soft shadows",
   "Path tracing",
-  "Global illumination",
   "Ambient occlusion",
   "Screen space ambient occlusion",
-  "Subsurface scattering",
   "Bidirectional path tracing",
-  "Voxel cone tracing",
   "Horizon-based ambient occlusion",
   "Deferred shading",
   "Forward+",
@@ -36,11 +31,10 @@
  ],
  "head_missing": [
   "Smooth shading",
-  "Percentage-closer soft shadows",
   "Bidirectional path tracing",
   "Horizon-based ambient occlusion"
  ],
- "share": 0.857,
+ "share": 0.87,
  "all_share": 0.844,
  "probe": [
   {

@@ -1,0 +1,664 @@
+{
+ "cid": "text-editor",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a text editor",
+ "probe_size": 77,
+ "head_how": "19 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Vim",
+  "vi",
+  "Neovim",
+  "Emacs",
+  "nano",
+  "Tilde",
+  "ed",
+  "ex",
+  "MS-DOS Edit",
+  "SOS",
+  "Notepad",
+  "TextEdit",
+  "Kate",
+  "VS Code",
+  "Sublime Text",
+  "Notepad++",
+  "Atom",
+  "Zed",
+  "acme"
+ ],
+ "head_missing": [
+  "SOS"
+ ],
+ "share": 0.947,
+ "all_share": 0.948,
+ "probe": [
+  {
+   "name": "Vim",
+   "aliases": [
+    "Vi IMproved",
+    "gvim"
+   ],
+   "sub_kind": "vi family and modal editors",
+   "depth": "common"
+  },
+  {
+   "name": "vi",
+   "aliases": [
+    "visual editor"
+   ],
+   "sub_kind": "vi family and modal editors",
+   "depth": "common"
+  },
+  {
+   "name": "Neovim",
+   "aliases": [
+    "nvim"
+   ],
+   "sub_kind": "vi family and modal editors",
+   "depth": "common"
+  },
+  {
+   "name": "Helix",
+   "aliases": [
+    "helix editor",
+    "hx editor"
+   ],
+   "sub_kind": "vi family and modal editors",
+   "depth": "mid"
+  },
+  {
+   "name": "Kakoune",
+   "aliases": [
+    "kak"
+   ],
+   "sub_kind": "vi family and modal editors",
+   "depth": "mid"
+  },
+  {
+   "name": "nvi",
+   "aliases": [
+    "new vi"
+   ],
+   "sub_kind": "vi family and modal editors",
+   "depth": "mid"
+  },
+  {
+   "name": "elvis",
+   "aliases": [
+    "elvis editor"
+   ],
+   "sub_kind": "vi family and modal editors",
+   "depth": "deep"
+  },
+  {
+   "name": "vile",
+   "aliases": [
+    "vi like emacs"
+   ],
+   "sub_kind": "vi family and modal editors",
+   "depth": "deep"
+  },
+  {
+   "name": "vis",
+   "aliases": [
+    "vis editor"
+   ],
+   "sub_kind": "vi family and modal editors",
+   "depth": "deep"
+  },
+  {
+   "name": "Emacs",
+   "aliases": [
+    "GNU Emacs"
+   ],
+   "sub_kind": "Emacs family",
+   "depth": "common"
+  },
+  {
+   "name": "XEmacs",
+   "aliases": [
+    "Lucid Emacs"
+   ],
+   "sub_kind": "Emacs family",
+   "depth": "mid"
+  },
+  {
+   "name": "mg",
+   "aliases": [
+    "micro GNU Emacs",
+    "MicroGnuEmacs"
+   ],
+   "sub_kind": "Emacs family",
+   "depth": "deep"
+  },
+  {
+   "name": "Zile",
+   "aliases": [
+    "Zile is lossy Emacs"
+   ],
+   "sub_kind": "Emacs family",
+   "depth": "deep"
+  },
+  {
+   "name": "JOVE",
+   "aliases": [
+    "Jonathan's Own Version of Emacs"
+   ],
+   "sub_kind": "Emacs family",
+   "depth": "deep"
+  },
+  {
+   "name": "MicroEMACS",
+   "aliases": [
+    "uEmacs",
+    "micro emacs"
+   ],
+   "sub_kind": "Emacs family",
+   "depth": "deep"
+  },
+  {
+   "name": "Epsilon",
+   "aliases": [
+    "Epsilon editor"
+   ],
+   "sub_kind": "Emacs family",
+   "depth": "deep"
+  },
+  {
+   "name": "Hemlock",
+   "aliases": [
+    "Hemlock editor"
+   ],
+   "sub_kind": "Emacs family",
+   "depth": "deep"
+  },
+  {
+   "name": "Lem",
+   "aliases": [
+    "Lem editor"
+   ],
+   "sub_kind": "Emacs family",
+   "depth": "deep"
+  },
+  {
+   "name": "nano",
+   "aliases": [
+    "GNU nano"
+   ],
+   "sub_kind": "modeless terminal editors",
+   "depth": "common"
+  },
+  {
+   "name": "pico",
+   "aliases": [
+    "Pine composer"
+   ],
+   "sub_kind": "modeless terminal editors",
+   "depth": "common"
+  },
+  {
+   "name": "micro",
+   "aliases": [
+    "micro editor"
+   ],
+   "sub_kind": "modeless terminal editors",
+   "depth": "mid"
+  },
+  {
+   "name": "JOE",
+   "aliases": [
+    "Joe's Own Editor"
+   ],
+   "sub_kind": "modeless terminal editors",
+   "depth": "mid"
+  },
+  {
+   "name": "jed",
+   "aliases": [
+    "John E. Davis editor"
+   ],
+   "sub_kind": "modeless terminal editors",
+   "depth": "deep"
+  },
+  {
+   "name": "ne",
+   "aliases": [
+    "nice editor"
+   ],
+   "sub_kind": "modeless terminal editors",
+   "depth": "deep"
+  },
+  {
+   "name": "dte",
+   "aliases": [
+    "dte editor"
+   ],
+   "sub_kind": "modeless terminal editors",
+   "depth": "deep"
+  },
+  {
+   "name": "mle",
+   "aliases": [
+    "mle editor"
+   ],
+   "sub_kind": "modeless terminal editors",
+   "depth": "deep"
+  },
+  {
+   "name": "Tilde",
+   "aliases": [
+    "tilde editor"
+   ],
+   "sub_kind": "modeless terminal editors",
+   "depth": "deep"
+  },
+  {
+   "name": "Kilo",
+   "aliases": [
+    "kilo editor"
+   ],
+   "sub_kind": "modeless terminal editors",
+   "depth": "deep"
+  },
+  {
+   "name": "Fresh",
+   "aliases": [
+    "fresh editor"
+   ],
+   "sub_kind": "modeless terminal editors",
+   "depth": "deep"
+  },
+  {
+   "name": "ed",
+   "aliases": [
+    "GNU ed",
+    "line editor"
+   ],
+   "sub_kind": "line and historical editors",
+   "depth": "common"
+  },
+  {
+   "name": "ex",
+   "aliases": [
+    "ex editor"
+   ],
+   "sub_kind": "line and historical editors",
+   "depth": "mid"
+  },
+  {
+   "name": "TECO",
+   "aliases": [
+    "Tape Editor and Corrector",
+    "Text Editor and Corrector"
+   ],
+   "sub_kind": "line and historical editors",
+   "depth": "mid"
+  },
+  {
+   "name": "Edlin",
+   "aliases": [
+    "MS-DOS Edlin"
+   ],
+   "sub_kind": "line and historical editors",
+   "depth": "mid"
+  },
+  {
+   "name": "MS-DOS Edit",
+   "aliases": [
+    "EDIT.COM",
+    "DOS Editor"
+   ],
+   "sub_kind": "line and historical editors",
+   "depth": "mid"
+  },
+  {
+   "name": "QED",
+   "aliases": [
+    "QED editor"
+   ],
+   "sub_kind": "line and historical editors",
+   "depth": "deep"
+  },
+  {
+   "name": "SOS",
+   "aliases": [
+    "Son of Stopgap"
+   ],
+   "sub_kind": "line and historical editors",
+   "depth": "deep"
+  },
+  {
+   "name": "XEDIT",
+   "aliases": [
+    "VM/CMS XEDIT"
+   ],
+   "sub_kind": "line and historical editors",
+   "depth": "deep"
+  },
+  {
+   "name": "EDT",
+   "aliases": [
+    "DEC EDT"
+   ],
+   "sub_kind": "line and historical editors",
+   "depth": "deep"
+  },
+  {
+   "name": "KEDIT",
+   "aliases": [
+    "Kedit"
+   ],
+   "sub_kind": "line and historical editors",
+   "depth": "deep"
+  },
+  {
+   "name": "Brief",
+   "aliases": [
+    "Basic Reconfigurable Interactive Editing Facility"
+   ],
+   "sub_kind": "line and historical editors",
+   "depth": "deep"
+  },
+  {
+   "name": "Notepad",
+   "aliases": [
+    "Windows Notepad",
+    "notepad.exe"
+   ],
+   "sub_kind": "desktop GUI editors",
+   "depth": "common"
+  },
+  {
+   "name": "TextEdit",
+   "aliases": [
+    "Mac TextEdit"
+   ],
+   "sub_kind": "desktop GUI editors",
+   "depth": "common"
+  },
+  {
+   "name": "gedit",
+   "aliases": [
+    "GNOME gedit"
+   ],
+   "sub_kind": "desktop GUI editors",
+   "depth": "common"
+  },
+  {
+   "name": "Kate",
+   "aliases": [
+    "KDE Advanced Text Editor"
+   ],
+   "sub_kind": "desktop GUI editors",
+   "depth": "common"
+  },
+  {
+   "name": "Mousepad",
+   "aliases": [
+    "Xfce Mousepad"
+   ],
+   "sub_kind": "desktop GUI editors",
+   "depth": "mid"
+  },
+  {
+   "name": "Leafpad",
+   "aliases": [
+    "leafpad editor"
+   ],
+   "sub_kind": "desktop GUI editors",
+   "depth": "mid"
+  },
+  {
+   "name": "GNOME Text Editor",
+   "aliases": [
+    "gnome-text-editor"
+   ],
+   "sub_kind": "desktop GUI editors",
+   "depth": "mid"
+  },
+  {
+   "name": "KWrite",
+   "aliases": [
+    "KDE KWrite"
+   ],
+   "sub_kind": "desktop GUI editors",
+   "depth": "mid"
+  },
+  {
+   "name": "CotEditor",
+   "aliases": [
+    "Cot Editor"
+   ],
+   "sub_kind": "desktop GUI editors",
+   "depth": "mid"
+  },
+  {
+   "name": "Pluma",
+   "aliases": [
+    "MATE Pluma"
+   ],
+   "sub_kind": "desktop GUI editors",
+   "depth": "deep"
+  },
+  {
+   "name": "Xed",
+   "aliases": [
+    "Linux Mint Xed"
+   ],
+   "sub_kind": "desktop GUI editors",
+   "depth": "deep"
+  },
+  {
+   "name": "Notepad2",
+   "aliases": [
+    "Notepad 2"
+   ],
+   "sub_kind": "desktop GUI editors",
+   "depth": "deep"
+  },
+  {
+   "name": "NEdit",
+   "aliases": [
+    "Nirvana Editor"
+   ],
+   "sub_kind": "desktop GUI editors",
+   "depth": "deep"
+  },
+  {
+   "name": "VS Code",
+   "aliases": [
+    "Visual Studio Code",
+    "vscode"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "common"
+  },
+  {
+   "name": "Sublime Text",
+   "aliases": [
+    "Sublime",
+    "sublime text editor"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "common"
+  },
+  {
+   "name": "Notepad++",
+   "aliases": [
+    "Notepad plus plus",
+    "notepadpp"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "common"
+  },
+  {
+   "name": "Atom",
+   "aliases": [
+    "GitHub Atom"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "common"
+  },
+  {
+   "name": "TextMate",
+   "aliases": [
+    "Text Mate"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "common"
+  },
+  {
+   "name": "Zed",
+   "aliases": [
+    "Zed editor"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "mid"
+  },
+  {
+   "name": "BBEdit",
+   "aliases": [
+    "Bare Bones Edit"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "mid"
+  },
+  {
+   "name": "UltraEdit",
+   "aliases": [
+    "Ultra Edit"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "mid"
+  },
+  {
+   "name": "Geany",
+   "aliases": [
+    "Geany editor"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "mid"
+  },
+  {
+   "name": "jEdit",
+   "aliases": [
+    "j Edit"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "mid"
+  },
+  {
+   "name": "Brackets",
+   "aliases": [
+    "Adobe Brackets"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "mid"
+  },
+  {
+   "name": "Textadept",
+   "aliases": [
+    "Text adept"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "deep"
+  },
+  {
+   "name": "Lite XL",
+   "aliases": [
+    "lite-xl",
+    "Lite editor"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "deep"
+  },
+  {
+   "name": "SciTE",
+   "aliases": [
+    "Scintilla Text Editor"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "deep"
+  },
+  {
+   "name": "CudaText",
+   "aliases": [
+    "Cuda Text"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "deep"
+  },
+  {
+   "name": "Bluefish",
+   "aliases": [
+    "Bluefish editor"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "deep"
+  },
+  {
+   "name": "Komodo Edit",
+   "aliases": [
+    "Komodo"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "deep"
+  },
+  {
+   "name": "Pulsar",
+   "aliases": [
+    "Pulsar editor"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "deep"
+  },
+  {
+   "name": "EditPlus",
+   "aliases": [
+    "Edit Plus"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "deep"
+  },
+  {
+   "name": "PSPad",
+   "aliases": [
+    "PSPad editor"
+   ],
+   "sub_kind": "programmer's and code editors",
+   "depth": "deep"
+  },
+  {
+   "name": "sam",
+   "aliases": [
+    "Sam editor"
+   ],
+   "sub_kind": "Plan 9 and research editors",
+   "depth": "mid"
+  },
+  {
+   "name": "acme",
+   "aliases": [
+    "Acme editor",
+    "Plan 9 acme"
+   ],
+   "sub_kind": "Plan 9 and research editors",
+   "depth": "mid"
+  },
+  {
+   "name": "Wily",
+   "aliases": [
+    "Wily editor"
+   ],
+   "sub_kind": "Plan 9 and research editors",
+   "depth": "deep"
+  },
+  {
+   "name": "Edwood",
+   "aliases": [
+    "edwood editor"
+   ],
+   "sub_kind": "Plan 9 and research editors",
+   "depth": "deep"
+  }
+ ]
+}

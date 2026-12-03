@@ -1,0 +1,751 @@
+{
+ "cid": "gpu-microarchitecture",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a GPU microarchitecture",
+ "probe_size": 90,
+ "head_how": "34 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Pascal",
+  "Fermi",
+  "Ada Lovelace",
+  "Tesla",
+  "Curie",
+  "Rankine",
+  "Kelvin",
+  "Celsius",
+  "Feynman",
+  "RDNA",
+  "GCN",
+  "Xe",
+  "Xe-HPG",
+  "Adreno",
+  "PowerVR Rogue",
+  "PowerVR SGX",
+  "RSX",
+  "Voodoo",
+  "GeForce 256",
+  "Rage",
+  "Radeon R100",
+  "Radeon R300",
+  "Radeon R500",
+  "Graphics Synthesizer",
+  "Reality Coprocessor",
+  "Knights Corner",
+  "Cell Broadband Engine",
+  "Graphcore IPU",
+  "RDNA 2",
+  "RDNA 3",
+  "RDNA 4",
+  "RDNA 3.5",
+  "GCN 5",
+  "GCN 3"
+ ],
+ "head_missing": [
+  "GeForce 256",
+  "Graphics Synthesizer",
+  "Reality Coprocessor",
+  "Cell Broadband Engine",
+  "RDNA 3.5",
+  "GCN 5",
+  "GCN 3"
+ ],
+ "share": 0.794,
+ "all_share": 0.733,
+ "probe": [
+  {
+   "name": "Pascal",
+   "aliases": [],
+   "sub_kind": "NVIDIA",
+   "depth": "common"
+  },
+  {
+   "name": "Turing",
+   "aliases": [],
+   "sub_kind": "NVIDIA",
+   "depth": "common"
+  },
+  {
+   "name": "Ampere",
+   "aliases": [],
+   "sub_kind": "NVIDIA",
+   "depth": "common"
+  },
+  {
+   "name": "Hopper",
+   "aliases": [],
+   "sub_kind": "NVIDIA",
+   "depth": "common"
+  },
+  {
+   "name": "Maxwell",
+   "aliases": [],
+   "sub_kind": "NVIDIA",
+   "depth": "common"
+  },
+  {
+   "name": "Volta",
+   "aliases": [],
+   "sub_kind": "NVIDIA",
+   "depth": "common"
+  },
+  {
+   "name": "Kepler",
+   "aliases": [],
+   "sub_kind": "NVIDIA",
+   "depth": "common"
+  },
+  {
+   "name": "Fermi",
+   "aliases": [],
+   "sub_kind": "NVIDIA",
+   "depth": "common"
+  },
+  {
+   "name": "Ada Lovelace",
+   "aliases": [
+    "Lovelace",
+    "Ada"
+   ],
+   "sub_kind": "NVIDIA",
+   "depth": "common"
+  },
+  {
+   "name": "Blackwell",
+   "aliases": [],
+   "sub_kind": "NVIDIA",
+   "depth": "common"
+  },
+  {
+   "name": "Tesla",
+   "aliases": [
+    "NVIDIA Tesla",
+    "G80"
+   ],
+   "sub_kind": "NVIDIA",
+   "depth": "mid"
+  },
+  {
+   "name": "Rubin",
+   "aliases": [
+    "Vera Rubin"
+   ],
+   "sub_kind": "NVIDIA",
+   "depth": "mid"
+  },
+  {
+   "name": "Curie",
+   "aliases": [
+    "NV40"
+   ],
+   "sub_kind": "NVIDIA",
+   "depth": "mid"
+  },
+  {
+   "name": "Rankine",
+   "aliases": [
+    "NV30"
+   ],
+   "sub_kind": "NVIDIA",
+   "depth": "deep"
+  },
+  {
+   "name": "Kelvin",
+   "aliases": [
+    "NV20"
+   ],
+   "sub_kind": "NVIDIA",
+   "depth": "deep"
+  },
+  {
+   "name": "Celsius",
+   "aliases": [
+    "NV10"
+   ],
+   "sub_kind": "NVIDIA",
+   "depth": "deep"
+  },
+  {
+   "name": "Fahrenheit",
+   "aliases": [
+    "NV04"
+   ],
+   "sub_kind": "NVIDIA",
+   "depth": "deep"
+  },
+  {
+   "name": "Feynman",
+   "aliases": [],
+   "sub_kind": "NVIDIA",
+   "depth": "deep"
+  },
+  {
+   "name": "RDNA",
+   "aliases": [
+    "RDNA 1",
+    "Radeon DNA"
+   ],
+   "sub_kind": "AMD consumer and compute",
+   "depth": "common"
+  },
+  {
+   "name": "GCN",
+   "aliases": [
+    "Graphics Core Next"
+   ],
+   "sub_kind": "AMD consumer and compute",
+   "depth": "common"
+  },
+  {
+   "name": "Polaris",
+   "aliases": [],
+   "sub_kind": "AMD consumer and compute",
+   "depth": "common"
+  },
+  {
+   "name": "Vega",
+   "aliases": [],
+   "sub_kind": "AMD consumer and compute",
+   "depth": "common"
+  },
+  {
+   "name": "Navi",
+   "aliases": [],
+   "sub_kind": "AMD consumer and compute",
+   "depth": "mid"
+  },
+  {
+   "name": "CDNA",
+   "aliases": [
+    "Compute DNA",
+    "CDNA 1"
+   ],
+   "sub_kind": "AMD consumer and compute",
+   "depth": "mid"
+  },
+  {
+   "name": "TeraScale",
+   "aliases": [
+    "Terascale"
+   ],
+   "sub_kind": "AMD consumer and compute",
+   "depth": "mid"
+  },
+  {
+   "name": "UDNA",
+   "aliases": [],
+   "sub_kind": "AMD consumer and compute",
+   "depth": "deep"
+  },
+  {
+   "name": "Evergreen",
+   "aliases": [],
+   "sub_kind": "AMD consumer and compute",
+   "depth": "deep"
+  },
+  {
+   "name": "Northern Islands",
+   "aliases": [],
+   "sub_kind": "AMD consumer and compute",
+   "depth": "deep"
+  },
+  {
+   "name": "Southern Islands",
+   "aliases": [],
+   "sub_kind": "AMD consumer and compute",
+   "depth": "deep"
+  },
+  {
+   "name": "Sea Islands",
+   "aliases": [],
+   "sub_kind": "AMD consumer and compute",
+   "depth": "deep"
+  },
+  {
+   "name": "Volcanic Islands",
+   "aliases": [],
+   "sub_kind": "AMD consumer and compute",
+   "depth": "deep"
+  },
+  {
+   "name": "CDNA 3",
+   "aliases": [],
+   "sub_kind": "AMD consumer and compute",
+   "depth": "deep"
+  },
+  {
+   "name": "Xe",
+   "aliases": [
+    "Intel Xe",
+    "Xe architecture"
+   ],
+   "sub_kind": "Intel graphics",
+   "depth": "common"
+  },
+  {
+   "name": "Xe-HPG",
+   "aliases": [
+    "Xe HPG"
+   ],
+   "sub_kind": "Intel graphics",
+   "depth": "mid"
+  },
+  {
+   "name": "Xe2",
+   "aliases": [
+    "Xe 2",
+    "Xe2-HPG"
+   ],
+   "sub_kind": "Intel graphics",
+   "depth": "mid"
+  },
+  {
+   "name": "Xe-LP",
+   "aliases": [
+    "Xe LP"
+   ],
+   "sub_kind": "Intel graphics",
+   "depth": "mid"
+  },
+  {
+   "name": "Xe-HPC",
+   "aliases": [
+    "Xe HPC"
+   ],
+   "sub_kind": "Intel graphics",
+   "depth": "mid"
+  },
+  {
+   "name": "Gen9",
+   "aliases": [
+    "Intel Gen9",
+    "Gen 9"
+   ],
+   "sub_kind": "Intel graphics",
+   "depth": "deep"
+  },
+  {
+   "name": "Gen11",
+   "aliases": [
+    "Intel Gen11",
+    "Gen 11"
+   ],
+   "sub_kind": "Intel graphics",
+   "depth": "deep"
+  },
+  {
+   "name": "Gen12",
+   "aliases": [
+    "Intel Gen12",
+    "Gen 12"
+   ],
+   "sub_kind": "Intel graphics",
+   "depth": "deep"
+  },
+  {
+   "name": "Xe3",
+   "aliases": [
+    "Xe 3"
+   ],
+   "sub_kind": "Intel graphics",
+   "depth": "deep"
+  },
+  {
+   "name": "Intel i740",
+   "aliases": [
+    "i740",
+    "Auburn"
+   ],
+   "sub_kind": "Intel graphics",
+   "depth": "deep"
+  },
+  {
+   "name": "Valhall",
+   "aliases": [],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "mid"
+  },
+  {
+   "name": "Bifrost",
+   "aliases": [],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "mid"
+  },
+  {
+   "name": "Mali",
+   "aliases": [
+    "Arm Mali"
+   ],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "mid"
+  },
+  {
+   "name": "Adreno",
+   "aliases": [
+    "Qualcomm Adreno"
+   ],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "mid"
+  },
+  {
+   "name": "PowerVR Rogue",
+   "aliases": [
+    "Rogue",
+    "PowerVR"
+   ],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "mid"
+  },
+  {
+   "name": "Midgard",
+   "aliases": [],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "deep"
+  },
+  {
+   "name": "Utgard",
+   "aliases": [],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "deep"
+  },
+  {
+   "name": "Immortalis",
+   "aliases": [
+    "Arm Immortalis"
+   ],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "deep"
+  },
+  {
+   "name": "PowerVR Series6",
+   "aliases": [
+    "Series6",
+    "Series 6"
+   ],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "deep"
+  },
+  {
+   "name": "PowerVR Series8",
+   "aliases": [
+    "Series8",
+    "Series 8"
+   ],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "deep"
+  },
+  {
+   "name": "PowerVR SGX",
+   "aliases": [
+    "SGX"
+   ],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "deep"
+  },
+  {
+   "name": "IMG A-Series",
+   "aliases": [
+    "Albiorix"
+   ],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "deep"
+  },
+  {
+   "name": "Apple G13",
+   "aliases": [
+    "G13"
+   ],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "deep"
+  },
+  {
+   "name": "Apple G14",
+   "aliases": [
+    "G14"
+   ],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "deep"
+  },
+  {
+   "name": "Apple G15",
+   "aliases": [
+    "G15"
+   ],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "deep"
+  },
+  {
+   "name": "Apple G16",
+   "aliases": [
+    "G16"
+   ],
+   "sub_kind": "Mobile and embedded GPUs",
+   "depth": "deep"
+  },
+  {
+   "name": "Xenos",
+   "aliases": [
+    "Xbox 360 GPU",
+    "C1"
+   ],
+   "sub_kind": "Console and legacy vendor designs",
+   "depth": "mid"
+  },
+  {
+   "name": "RSX",
+   "aliases": [
+    "RSX Reality Synthesizer",
+    "Reality Synthesizer"
+   ],
+   "sub_kind": "Console and legacy vendor designs",
+   "depth": "mid"
+  },
+  {
+   "name": "Voodoo",
+   "aliases": [
+    "3dfx Voodoo",
+    "Voodoo Graphics"
+   ],
+   "sub_kind": "Console and legacy vendor designs",
+   "depth": "mid"
+  },
+  {
+   "name": "GeForce 256",
+   "aliases": [
+    "NV10"
+   ],
+   "sub_kind": "Console and legacy vendor designs",
+   "depth": "mid"
+  },
+  {
+   "name": "Latte",
+   "aliases": [
+    "Wii U GPU"
+   ],
+   "sub_kind": "Console and legacy vendor designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Flipper",
+   "aliases": [
+    "GameCube GPU"
+   ],
+   "sub_kind": "Console and legacy vendor designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Rage",
+   "aliases": [
+    "ATI Rage"
+   ],
+   "sub_kind": "Console and legacy vendor designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Radeon R100",
+   "aliases": [
+    "R100"
+   ],
+   "sub_kind": "Console and legacy vendor designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Radeon R300",
+   "aliases": [
+    "R300"
+   ],
+   "sub_kind": "Console and legacy vendor designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Radeon R500",
+   "aliases": [
+    "R500",
+    "R520"
+   ],
+   "sub_kind": "Console and legacy vendor designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Graphics Synthesizer",
+   "aliases": [
+    "PS2 GPU"
+   ],
+   "sub_kind": "Console and legacy vendor designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Reality Coprocessor",
+   "aliases": [
+    "Reality Co-Processor",
+    "N64 RCP"
+   ],
+   "sub_kind": "Console and legacy vendor designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Larrabee",
+   "aliases": [
+    "Intel Larrabee"
+   ],
+   "sub_kind": "Historical and research parallel designs",
+   "depth": "mid"
+  },
+  {
+   "name": "Knights Landing",
+   "aliases": [
+    "KNL"
+   ],
+   "sub_kind": "Historical and research parallel designs",
+   "depth": "mid"
+  },
+  {
+   "name": "Knights Corner",
+   "aliases": [
+    "KNC"
+   ],
+   "sub_kind": "Historical and research parallel designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Knights Ferry",
+   "aliases": [],
+   "sub_kind": "Historical and research parallel designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Cell Broadband Engine",
+   "aliases": [
+    "Cell",
+    "Cell SPE"
+   ],
+   "sub_kind": "Historical and research parallel designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Graphcore IPU",
+   "aliases": [
+    "IPU",
+    "Intelligence Processing Unit"
+   ],
+   "sub_kind": "Historical and research parallel designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Cerebras WSE",
+   "aliases": [
+    "Wafer Scale Engine",
+    "WSE-2"
+   ],
+   "sub_kind": "Historical and research parallel designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Nyuzi",
+   "aliases": [
+    "Nyuzi GPGPU"
+   ],
+   "sub_kind": "Historical and research parallel designs",
+   "depth": "deep"
+  },
+  {
+   "name": "MIAOW",
+   "aliases": [
+    "MIAOW GPU"
+   ],
+   "sub_kind": "Historical and research parallel designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Pixel-Planes",
+   "aliases": [
+    "Pixel Planes"
+   ],
+   "sub_kind": "Historical and research parallel designs",
+   "depth": "deep"
+  },
+  {
+   "name": "Da Vinci",
+   "aliases": [
+    "Huawei Da Vinci",
+    "DaVinci architecture"
+   ],
+   "sub_kind": "Vendor-named AI accelerator families",
+   "depth": "deep"
+  },
+  {
+   "name": "Gaudi",
+   "aliases": [
+    "Habana Gaudi",
+    "Intel Gaudi"
+   ],
+   "sub_kind": "Vendor-named AI accelerator families",
+   "depth": "deep"
+  },
+  {
+   "name": "Colossus",
+   "aliases": [
+    "Graphcore Colossus"
+   ],
+   "sub_kind": "Vendor-named AI accelerator families",
+   "depth": "deep"
+  },
+  {
+   "name": "Cerebras CS-2",
+   "aliases": [
+    "CS-2"
+   ],
+   "sub_kind": "Vendor-named AI accelerator families",
+   "depth": "deep"
+  },
+  {
+   "name": "RDNA 2",
+   "aliases": [
+    "RDNA2"
+   ],
+   "sub_kind": "Shader or ISA-level named designs",
+   "depth": "mid"
+  },
+  {
+   "name": "RDNA 3",
+   "aliases": [
+    "RDNA3"
+   ],
+   "sub_kind": "Shader or ISA-level named designs",
+   "depth": "mid"
+  },
+  {
+   "name": "RDNA 4",
+   "aliases": [
+    "RDNA4"
+   ],
+   "sub_kind": "Shader or ISA-level named designs",
+   "depth": "mid"
+  },
+  {
+   "name": "RDNA 3.5",
+   "aliases": [
+    "RDNA3.5"
+   ],
+   "sub_kind": "Shader or ISA-level named designs",
+   "depth": "deep"
+  },
+  {
+   "name": "GCN 5",
+   "aliases": [
+    "GCN5",
+    "Vega ISA"
+   ],
+   "sub_kind": "Shader or ISA-level named designs",
+   "depth": "deep"
+  },
+  {
+   "name": "GCN 3",
+   "aliases": [
+    "GCN3",
+    "GCN Gen3"
+   ],
+   "sub_kind": "Shader or ISA-level named designs",
+   "depth": "deep"
+  }
+ ]
+}

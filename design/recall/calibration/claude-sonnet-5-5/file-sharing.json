@@ -1,0 +1,574 @@
+{
+ "cid": "file-sharing",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a file-sharing network or program",
+ "probe_size": 61,
+ "head_how": "23 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Napster",
+  "Hotline",
+  "DC++",
+  "FlylinkDC++",
+  "Gnutella",
+  "Freenet",
+  "Perfect Dark",
+  "BitTorrent",
+  "µTorrent",
+  "Vuze",
+  "qBittorrent",
+  "Transmission",
+  "Azureus",
+  "IPFS",
+  "I2P",
+  "Mainline DHT",
+  "Kazaa",
+  "Soulseek",
+  "LimeWire",
+  "eMule",
+  "BearShare",
+  "FrostWire",
+  "Nicotine+"
+ ],
+ "head_missing": [
+  "FlylinkDC++",
+  "Mainline DHT",
+  "FrostWire",
+  "Nicotine+"
+ ],
+ "share": 0.826,
+ "all_share": 0.787,
+ "probe": [
+  {
+   "name": "Napster",
+   "aliases": [
+    "Napster P2P"
+   ],
+   "sub_kind": "centralized P2P networks",
+   "depth": "common"
+  },
+  {
+   "name": "Hotline",
+   "aliases": [
+    "Hotline Connect",
+    "Hotline Communications",
+    "Hotline Client"
+   ],
+   "sub_kind": "centralized P2P networks",
+   "depth": "mid"
+  },
+  {
+   "name": "Direct Connect",
+   "aliases": [
+    "NMDC",
+    "Neo-Modus Direct Connect",
+    "DC network"
+   ],
+   "sub_kind": "centralized P2P networks",
+   "depth": "mid"
+  },
+  {
+   "name": "DC++",
+   "aliases": [
+    "DCPP",
+    "DC plus plus"
+   ],
+   "sub_kind": "centralized P2P networks",
+   "depth": "mid"
+  },
+  {
+   "name": "Audiogalaxy",
+   "aliases": [
+    "Audiogalaxy Satellite"
+   ],
+   "sub_kind": "centralized P2P networks",
+   "depth": "mid"
+  },
+  {
+   "name": "OpenNap",
+   "aliases": [
+    "Open Napster"
+   ],
+   "sub_kind": "centralized P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "Scour Exchange",
+   "aliases": [
+    "Scour",
+    "Scour Media"
+   ],
+   "sub_kind": "centralized P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "ADC",
+   "aliases": [
+    "Advanced Direct Connect",
+    "ADC protocol"
+   ],
+   "sub_kind": "centralized P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "AirDC++",
+   "aliases": [
+    "AirDC",
+    "Air DC++"
+   ],
+   "sub_kind": "centralized P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "StrongDC++",
+   "aliases": [
+    "StrongDC",
+    "Strong DC++"
+   ],
+   "sub_kind": "centralized P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "FlylinkDC++",
+   "aliases": [
+    "FlylinkDC",
+    "Flylink DC++"
+   ],
+   "sub_kind": "centralized P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "Gnutella",
+   "aliases": [
+    "Gnutella network",
+    "Gnutella protocol"
+   ],
+   "sub_kind": "decentralized P2P networks",
+   "depth": "common"
+  },
+  {
+   "name": "eDonkey",
+   "aliases": [
+    "eDonkey2000",
+    "ed2k",
+    "eDonkey network",
+    "edonkey 2000"
+   ],
+   "sub_kind": "decentralized P2P networks",
+   "depth": "common"
+  },
+  {
+   "name": "Freenet",
+   "aliases": [
+    "Hyphanet"
+   ],
+   "sub_kind": "decentralized P2P networks",
+   "depth": "common"
+  },
+  {
+   "name": "FastTrack",
+   "aliases": [
+    "FastTrack network",
+    "FastTrack protocol"
+   ],
+   "sub_kind": "decentralized P2P networks",
+   "depth": "mid"
+  },
+  {
+   "name": "Kad",
+   "aliases": [
+    "Kademlia network",
+    "Kad network",
+    "eMule Kad"
+   ],
+   "sub_kind": "decentralized P2P networks",
+   "depth": "mid"
+  },
+  {
+   "name": "GNUnet",
+   "aliases": [
+    "GNU net"
+   ],
+   "sub_kind": "decentralized P2P networks",
+   "depth": "mid"
+  },
+  {
+   "name": "Overnet",
+   "aliases": [
+    "Overnet network"
+   ],
+   "sub_kind": "decentralized P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "Gnutella2",
+   "aliases": [
+    "G2",
+    "Gnutella 2"
+   ],
+   "sub_kind": "decentralized P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "Perfect Dark",
+   "aliases": [
+    "PerfectDark"
+   ],
+   "sub_kind": "decentralized P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "Winny",
+   "aliases": [
+    "WinNY"
+   ],
+   "sub_kind": "decentralized P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "WASTE",
+   "aliases": [
+    "Waste P2P"
+   ],
+   "sub_kind": "decentralized P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "Blubster",
+   "aliases": [
+    "MP2P",
+    "Piolet"
+   ],
+   "sub_kind": "decentralized P2P networks",
+   "depth": "deep"
+  },
+  {
+   "name": "BitTorrent",
+   "aliases": [
+    "BT",
+    "Bit Torrent",
+    "BitTorrent client"
+   ],
+   "sub_kind": "BitTorrent family",
+   "depth": "common"
+  },
+  {
+   "name": "µTorrent",
+   "aliases": [
+    "uTorrent",
+    "utorrent",
+    "micro torrent",
+    "mu torrent"
+   ],
+   "sub_kind": "BitTorrent family",
+   "depth": "common"
+  },
+  {
+   "name": "Vuze",
+   "aliases": [
+    "Vuze client"
+   ],
+   "sub_kind": "BitTorrent family",
+   "depth": "common"
+  },
+  {
+   "name": "qBittorrent",
+   "aliases": [
+    "qbt",
+    "q bittorrent"
+   ],
+   "sub_kind": "BitTorrent family",
+   "depth": "common"
+  },
+  {
+   "name": "Transmission",
+   "aliases": [
+    "Transmission BitTorrent",
+    "transmission-daemon"
+   ],
+   "sub_kind": "BitTorrent family",
+   "depth": "common"
+  },
+  {
+   "name": "Azureus",
+   "aliases": [
+    "Azureus Vuze"
+   ],
+   "sub_kind": "BitTorrent family",
+   "depth": "mid"
+  },
+  {
+   "name": "Tribler",
+   "aliases": [
+    "Tribler client"
+   ],
+   "sub_kind": "BitTorrent family",
+   "depth": "mid"
+  },
+  {
+   "name": "BitComet",
+   "aliases": [
+    "Bit Comet"
+   ],
+   "sub_kind": "BitTorrent family",
+   "depth": "mid"
+  },
+  {
+   "name": "Deluge",
+   "aliases": [
+    "Deluge BitTorrent"
+   ],
+   "sub_kind": "BitTorrent family",
+   "depth": "mid"
+  },
+  {
+   "name": "rTorrent",
+   "aliases": [
+    "rtorrent",
+    "ruTorrent"
+   ],
+   "sub_kind": "BitTorrent family",
+   "depth": "deep"
+  },
+  {
+   "name": "KTorrent",
+   "aliases": [
+    "K Torrent"
+   ],
+   "sub_kind": "BitTorrent family",
+   "depth": "deep"
+  },
+  {
+   "name": "Tixati",
+   "aliases": [
+    "Tixati client"
+   ],
+   "sub_kind": "BitTorrent family",
+   "depth": "deep"
+  },
+  {
+   "name": "BiglyBT",
+   "aliases": [
+    "Bigly BT"
+   ],
+   "sub_kind": "BitTorrent family",
+   "depth": "deep"
+  },
+  {
+   "name": "WebTorrent",
+   "aliases": [
+    "Web Torrent",
+    "WebTorrent Desktop"
+   ],
+   "sub_kind": "BitTorrent family",
+   "depth": "deep"
+  },
+  {
+   "name": "IPFS",
+   "aliases": [
+    "InterPlanetary File System",
+    "Inter Planetary File System"
+   ],
+   "sub_kind": "swarm and DHT-based sharing systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Retroshare",
+   "aliases": [
+    "RetroShare",
+    "Retro Share"
+   ],
+   "sub_kind": "swarm and DHT-based sharing systems",
+   "depth": "mid"
+  },
+  {
+   "name": "I2P",
+   "aliases": [
+    "Invisible Internet Project",
+    "I2PSnark"
+   ],
+   "sub_kind": "swarm and DHT-based sharing systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Mainline DHT",
+   "aliases": [
+    "BitTorrent DHT",
+    "Mainline Kademlia"
+   ],
+   "sub_kind": "swarm and DHT-based sharing systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Hypercore",
+   "aliases": [
+    "Hypercore Protocol",
+    "Dat protocol",
+    "Dat"
+   ],
+   "sub_kind": "swarm and DHT-based sharing systems",
+   "depth": "deep"
+  },
+  {
+   "name": "OnionShare",
+   "aliases": [
+    "Onion Share"
+   ],
+   "sub_kind": "swarm and DHT-based sharing systems",
+   "depth": "deep"
+  },
+  {
+   "name": "ZeroNet",
+   "aliases": [
+    "Zero Net"
+   ],
+   "sub_kind": "swarm and DHT-based sharing systems",
+   "depth": "deep"
+  },
+  {
+   "name": "OneSwarm",
+   "aliases": [
+    "One Swarm"
+   ],
+   "sub_kind": "swarm and DHT-based sharing systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Kazaa",
+   "aliases": [
+    "KaZaA",
+    "Kazaa Media Desktop",
+    "KMD"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "common"
+  },
+  {
+   "name": "Soulseek",
+   "aliases": [
+    "SoulseekQt",
+    "slsk",
+    "Soul Seek"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "common"
+  },
+  {
+   "name": "LimeWire",
+   "aliases": [
+    "Lime Wire"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "common"
+  },
+  {
+   "name": "eMule",
+   "aliases": [
+    "e-Mule"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "common"
+  },
+  {
+   "name": "Morpheus",
+   "aliases": [
+    "Morpheus P2P"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "common"
+  },
+  {
+   "name": "BearShare",
+   "aliases": [
+    "Bear Share"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "common"
+  },
+  {
+   "name": "Shareaza",
+   "aliases": [
+    "Shareaza P2P"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "mid"
+  },
+  {
+   "name": "WinMX",
+   "aliases": [
+    "Win MX",
+    "WinMX Peer Network",
+    "WPNP"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "mid"
+  },
+  {
+   "name": "Ares Galaxy",
+   "aliases": [
+    "Ares",
+    "Ares P2P"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "mid"
+  },
+  {
+   "name": "iMesh",
+   "aliases": [
+    "i-Mesh",
+    "iMesh Light"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "mid"
+  },
+  {
+   "name": "FrostWire",
+   "aliases": [
+    "Frost Wire"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "mid"
+  },
+  {
+   "name": "Grokster",
+   "aliases": [
+    "Grokster P2P"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "mid"
+  },
+  {
+   "name": "aMule",
+   "aliases": [
+    "a-Mule"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "mid"
+  },
+  {
+   "name": "MLDonkey",
+   "aliases": [
+    "ML Donkey",
+    "mldonkey"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "deep"
+  },
+  {
+   "name": "Phex",
+   "aliases": [
+    "Phex Gnutella"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "deep"
+  },
+  {
+   "name": "Nicotine+",
+   "aliases": [
+    "Nicotine plus",
+    "Nicotine"
+   ],
+   "sub_kind": "file-transfer and sharing programs",
+   "depth": "deep"
+  }
+ ]
+}

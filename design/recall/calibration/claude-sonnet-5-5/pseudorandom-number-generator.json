@@ -1,0 +1,685 @@
+{
+ "cid": "pseudorandom-number-generator",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a pseudorandom number generator",
+ "probe_size": 64,
+ "head_how": "10 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Linear congruential generator",
+  "Multiplicative congruential generator",
+  "xorshift",
+  "xoshiro",
+  "xoshiro256**",
+  "xoroshiro128+",
+  "Mersenne Twister",
+  "ChaCha20",
+  "Dual_EC_DRBG",
+  "RC4"
+ ],
+ "head_missing": [
+  "Multiplicative congruential generator",
+  "RC4"
+ ],
+ "share": 0.8,
+ "all_share": 0.828,
+ "probe": [
+  {
+   "name": "Linear congruential generator",
+   "aliases": [
+    "LCG",
+    "linear congruential",
+    "congruential generator"
+   ],
+   "sub_kind": "Linear congruential",
+   "depth": "common"
+  },
+  {
+   "name": "Park-Miller minimal standard",
+   "aliases": [
+    "MINSTD",
+    "minimal standard",
+    "Park Miller",
+    "Lehmer RNG",
+    "minstd_rand"
+   ],
+   "sub_kind": "Linear congruential",
+   "depth": "common"
+  },
+  {
+   "name": "RANDU",
+   "aliases": [
+    "IBM RANDU"
+   ],
+   "sub_kind": "Linear congruential",
+   "depth": "common"
+  },
+  {
+   "name": "Lehmer generator",
+   "aliases": [
+    "Lehmer RNG",
+    "Lehmer random number generator",
+    "Lehmer algorithm"
+   ],
+   "sub_kind": "Linear congruential",
+   "depth": "mid"
+  },
+  {
+   "name": "Multiplicative congruential generator",
+   "aliases": [
+    "MCG",
+    "multiplicative LCG",
+    "Lehmer multiplicative"
+   ],
+   "sub_kind": "Linear congruential",
+   "depth": "deep"
+  },
+  {
+   "name": "Coveyou-Macpherson generator",
+   "aliases": [
+    "Coveyou generator",
+    "Coveyou Macpherson"
+   ],
+   "sub_kind": "Linear congruential",
+   "depth": "deep"
+  },
+  {
+   "name": "Inversive congruential generator",
+   "aliases": [
+    "ICG",
+    "inversive generator"
+   ],
+   "sub_kind": "Linear congruential",
+   "depth": "deep"
+  },
+  {
+   "name": "xorshift",
+   "aliases": [
+    "Xorshift RNG",
+    "Marsaglia xorshift",
+    "xorshift32",
+    "xorshift64"
+   ],
+   "sub_kind": "Shift-register and xorshift",
+   "depth": "common"
+  },
+  {
+   "name": "xoshiro",
+   "aliases": [
+    "xoshiro256",
+    "xoshiro128",
+    "Blackman Vigna xoshiro",
+    "xoshiro256++"
+   ],
+   "sub_kind": "Shift-register and xorshift",
+   "depth": "common"
+  },
+  {
+   "name": "xoroshiro",
+   "aliases": [
+    "xoroshiro128",
+    "xoroshiro128++",
+    "xoroshiro64"
+   ],
+   "sub_kind": "Shift-register and xorshift",
+   "depth": "common"
+  },
+  {
+   "name": "xoshiro256**",
+   "aliases": [
+    "xoshiro256 starstar",
+    "xoshiro256ss"
+   ],
+   "sub_kind": "Shift-register and xorshift",
+   "depth": "mid"
+  },
+  {
+   "name": "xorshift128+",
+   "aliases": [
+    "xorshift128plus",
+    "xorshift plus"
+   ],
+   "sub_kind": "Shift-register and xorshift",
+   "depth": "mid"
+  },
+  {
+   "name": "WELL",
+   "aliases": [
+    "Well equidistributed long-period linear",
+    "WELL512",
+    "WELL1024a",
+    "WELL19937"
+   ],
+   "sub_kind": "Shift-register and xorshift",
+   "depth": "mid"
+  },
+  {
+   "name": "Tausworthe generator",
+   "aliases": [
+    "Tausworthe",
+    "taus",
+    "taus88",
+    "taus113",
+    "LFSR generator"
+   ],
+   "sub_kind": "Shift-register and xorshift",
+   "depth": "deep"
+  },
+  {
+   "name": "xorwow",
+   "aliases": [
+    "xorshift with Weyl",
+    "XORWOW"
+   ],
+   "sub_kind": "Shift-register and xorshift",
+   "depth": "deep"
+  },
+  {
+   "name": "xorshift*",
+   "aliases": [
+    "xorshift star",
+    "xorshift64*",
+    "xorshift1024*"
+   ],
+   "sub_kind": "Shift-register and xorshift",
+   "depth": "deep"
+  },
+  {
+   "name": "xoroshiro128+",
+   "aliases": [
+    "xoroshiro128 plus",
+    "xoroshiro128plus"
+   ],
+   "sub_kind": "Shift-register and xorshift",
+   "depth": "deep"
+  },
+  {
+   "name": "Lagged Fibonacci generator",
+   "aliases": [
+    "LFG",
+    "lagged Fibonacci",
+    "additive lagged Fibonacci",
+    "Fibonacci generator"
+   ],
+   "sub_kind": "Lagged and additive",
+   "depth": "common"
+  },
+  {
+   "name": "Knuth's subtractive generator",
+   "aliases": [
+    "Knuth subtractive",
+    "subtractive generator",
+    "Knuth random",
+    "ran3"
+   ],
+   "sub_kind": "Lagged and additive",
+   "depth": "mid"
+  },
+  {
+   "name": "RANLUX",
+   "aliases": [
+    "ranlux",
+    "Luscher RANLUX",
+    "ranlux48",
+    "ranlux24",
+    "ranlxs"
+   ],
+   "sub_kind": "Lagged and additive",
+   "depth": "mid"
+  },
+  {
+   "name": "Subtract-with-borrow generator",
+   "aliases": [
+    "SWB",
+    "subtract with borrow",
+    "subtract_with_carry",
+    "Marsaglia Zaman"
+   ],
+   "sub_kind": "Lagged and additive",
+   "depth": "deep"
+  },
+  {
+   "name": "Additive lagged Fibonacci generator",
+   "aliases": [
+    "ALFG",
+    "additive Fibonacci"
+   ],
+   "sub_kind": "Lagged and additive",
+   "depth": "deep"
+  },
+  {
+   "name": "Ranmar",
+   "aliases": [
+    "RANMAR",
+    "ranmar generator"
+   ],
+   "sub_kind": "Lagged and additive",
+   "depth": "deep"
+  },
+  {
+   "name": "Mersenne Twister",
+   "aliases": [
+    "MT19937",
+    "MT",
+    "mt19937",
+    "twister",
+    "mt_rand",
+    "std::mt19937"
+   ],
+   "sub_kind": "Twisted and large-state",
+   "depth": "common"
+  },
+  {
+   "name": "MT19937-64",
+   "aliases": [
+    "mt19937_64",
+    "64-bit Mersenne Twister",
+    "MT64"
+   ],
+   "sub_kind": "Twisted and large-state",
+   "depth": "mid"
+  },
+  {
+   "name": "SFMT",
+   "aliases": [
+    "SIMD-oriented Fast Mersenne Twister",
+    "SFMT19937"
+   ],
+   "sub_kind": "Twisted and large-state",
+   "depth": "mid"
+  },
+  {
+   "name": "Xorgens",
+   "aliases": [
+    "xorgens4096",
+    "Brent xorgens",
+    "xorgens generator"
+   ],
+   "sub_kind": "Twisted and large-state",
+   "depth": "deep"
+  },
+  {
+   "name": "dSFMT",
+   "aliases": [
+    "double precision SFMT",
+    "double-precision SIMD Mersenne Twister"
+   ],
+   "sub_kind": "Twisted and large-state",
+   "depth": "deep"
+  },
+  {
+   "name": "MTGP",
+   "aliases": [
+    "Mersenne Twister for Graphic Processors",
+    "MTGP32",
+    "MTGP11213"
+   ],
+   "sub_kind": "Twisted and large-state",
+   "depth": "deep"
+  },
+  {
+   "name": "TinyMT",
+   "aliases": [
+    "Tiny Mersenne Twister",
+    "TinyMT32",
+    "TinyMT64"
+   ],
+   "sub_kind": "Twisted and large-state",
+   "depth": "deep"
+  },
+  {
+   "name": "TT800",
+   "aliases": [
+    "Twisted GFSR",
+    "twisted GFSR",
+    "TGFSR"
+   ],
+   "sub_kind": "Twisted and large-state",
+   "depth": "deep"
+  },
+  {
+   "name": "KISS",
+   "aliases": [
+    "Keep It Simple Stupid",
+    "Marsaglia KISS",
+    "KISS99",
+    "KISS64"
+   ],
+   "sub_kind": "Multiple recursive and combined",
+   "depth": "mid"
+  },
+  {
+   "name": "MRG32k3a",
+   "aliases": [
+    "L'Ecuyer MRG32k3a",
+    "MRG32K3A",
+    "mrg32k3a"
+   ],
+   "sub_kind": "Multiple recursive and combined",
+   "depth": "mid"
+  },
+  {
+   "name": "Wichmann-Hill",
+   "aliases": [
+    "Wichmann Hill",
+    "WH generator",
+    "Wichmann-Hill generator"
+   ],
+   "sub_kind": "Multiple recursive and combined",
+   "depth": "mid"
+  },
+  {
+   "name": "Multiply-with-carry",
+   "aliases": [
+    "MWC",
+    "multiply with carry",
+    "Marsaglia MWC",
+    "complementary multiply-with-carry",
+    "CMWC"
+   ],
+   "sub_kind": "Multiple recursive and combined",
+   "depth": "mid"
+  },
+  {
+   "name": "Combined multiple recursive generator",
+   "aliases": [
+    "CMRG",
+    "combined MRG",
+    "L'Ecuyer combined MRG"
+   ],
+   "sub_kind": "Multiple recursive and combined",
+   "depth": "deep"
+  },
+  {
+   "name": "MRG31k3p",
+   "aliases": [
+    "MRG31K3P",
+    "mrg31k3p"
+   ],
+   "sub_kind": "Multiple recursive and combined",
+   "depth": "deep"
+  },
+  {
+   "name": "LFSR113",
+   "aliases": [
+    "LFSR258",
+    "L'Ecuyer LFSR113"
+   ],
+   "sub_kind": "Multiple recursive and combined",
+   "depth": "deep"
+  },
+  {
+   "name": "Mother-of-all",
+   "aliases": [
+    "Mother of all random number generators",
+    "Marsaglia Mother",
+    "mother generator"
+   ],
+   "sub_kind": "Multiple recursive and combined",
+   "depth": "deep"
+  },
+  {
+   "name": "PCG",
+   "aliases": [
+    "Permuted Congruential Generator",
+    "permuted congruential",
+    "pcg32",
+    "PCG64",
+    "pcg_random",
+    "O'Neill PCG"
+   ],
+   "sub_kind": "Counter-based and splittable",
+   "depth": "common"
+  },
+  {
+   "name": "SplitMix",
+   "aliases": [
+    "SplitMix64",
+    "splitmix",
+    "SplittableRandom",
+    "SplitMix32"
+   ],
+   "sub_kind": "Counter-based and splittable",
+   "depth": "common"
+  },
+  {
+   "name": "Philox",
+   "aliases": [
+    "Philox4x32",
+    "Philox4x32-10",
+    "philox",
+    "Philox2x64",
+    "Philox4x64"
+   ],
+   "sub_kind": "Counter-based and splittable",
+   "depth": "mid"
+  },
+  {
+   "name": "Threefry",
+   "aliases": [
+    "Threefry4x32",
+    "Threefry2x64",
+    "threefry",
+    "Threefry4x64"
+   ],
+   "sub_kind": "Counter-based and splittable",
+   "depth": "mid"
+  },
+  {
+   "name": "PCG-XSH-RR",
+   "aliases": [
+    "PCG XSH RR",
+    "XSH-RR",
+    "pcg32 xsh rr"
+   ],
+   "sub_kind": "Counter-based and splittable",
+   "depth": "deep"
+  },
+  {
+   "name": "PCG-XSL-RR",
+   "aliases": [
+    "PCG XSL RR",
+    "XSL-RR",
+    "pcg64 xsl rr"
+   ],
+   "sub_kind": "Counter-based and splittable",
+   "depth": "deep"
+  },
+  {
+   "name": "PCG64 DXSM",
+   "aliases": [
+    "PCG DXSM",
+    "pcg64dxsm",
+    "cheap multiplier DXSM"
+   ],
+   "sub_kind": "Counter-based and splittable",
+   "depth": "deep"
+  },
+  {
+   "name": "ARS",
+   "aliases": [
+    "ARS-5",
+    "ARS-7",
+    "Advanced Randomization System",
+    "ARS4x32"
+   ],
+   "sub_kind": "Counter-based and splittable",
+   "depth": "deep"
+  },
+  {
+   "name": "Squares RNG",
+   "aliases": [
+    "Squares",
+    "Widynski Squares",
+    "squares32",
+    "squares64"
+   ],
+   "sub_kind": "Counter-based and splittable",
+   "depth": "deep"
+  },
+  {
+   "name": "LXM",
+   "aliases": [
+    "L64X128MixRandom",
+    "L64X128StarStarRandom",
+    "LXM generator",
+    "L32X64MixRandom"
+   ],
+   "sub_kind": "Counter-based and splittable",
+   "depth": "deep"
+  },
+  {
+   "name": "ChaCha20",
+   "aliases": [
+    "ChaCha",
+    "ChaCha20 CSPRNG",
+    "ChaCha12",
+    "ChaCha8",
+    "chacha20 rng"
+   ],
+   "sub_kind": "Cryptographic",
+   "depth": "common"
+  },
+  {
+   "name": "Blum Blum Shub",
+   "aliases": [
+    "BBS",
+    "Blum-Blum-Shub",
+    "BBS generator"
+   ],
+   "sub_kind": "Cryptographic",
+   "depth": "common"
+  },
+  {
+   "name": "Dual_EC_DRBG",
+   "aliases": [
+    "Dual EC DRBG",
+    "Dual_EC",
+    "Dual Elliptic Curve",
+    "DualEC"
+   ],
+   "sub_kind": "Cryptographic",
+   "depth": "common"
+  },
+  {
+   "name": "Fortuna",
+   "aliases": [
+    "Fortuna PRNG",
+    "Fortuna CSPRNG",
+    "Ferguson Schneier Fortuna"
+   ],
+   "sub_kind": "Cryptographic",
+   "depth": "common"
+  },
+  {
+   "name": "RC4",
+   "aliases": [
+    "ARC4",
+    "ARCFOUR",
+    "Alleged RC4",
+    "RC4 PRNG"
+   ],
+   "sub_kind": "Cryptographic",
+   "depth": "mid"
+  },
+  {
+   "name": "Yarrow",
+   "aliases": [
+    "Yarrow-160",
+    "Yarrow-256",
+    "Yarrow algorithm",
+    "Yarrow PRNG"
+   ],
+   "sub_kind": "Cryptographic",
+   "depth": "mid"
+  },
+  {
+   "name": "CTR_DRBG",
+   "aliases": [
+    "CTR DRBG",
+    "AES-CTR DRBG",
+    "counter mode DRBG"
+   ],
+   "sub_kind": "Cryptographic",
+   "depth": "mid"
+  },
+  {
+   "name": "ISAAC",
+   "aliases": [
+    "ISAAC PRNG",
+    "Indirection Shift Accumulate Add Count",
+    "ISAAC64"
+   ],
+   "sub_kind": "Cryptographic",
+   "depth": "mid"
+  },
+  {
+   "name": "Hash_DRBG",
+   "aliases": [
+    "Hash DRBG",
+    "hash-based DRBG"
+   ],
+   "sub_kind": "Cryptographic",
+   "depth": "mid"
+  },
+  {
+   "name": "HMAC_DRBG",
+   "aliases": [
+    "HMAC DRBG",
+    "HMAC-based DRBG"
+   ],
+   "sub_kind": "Cryptographic",
+   "depth": "deep"
+  },
+  {
+   "name": "ANSI X9.31",
+   "aliases": [
+    "X9.31 PRNG",
+    "ANSI X9.17",
+    "X9.17 generator",
+    "ANSI X9.31 RNG"
+   ],
+   "sub_kind": "Cryptographic",
+   "depth": "deep"
+  },
+  {
+   "name": "Blum-Micali algorithm",
+   "aliases": [
+    "Blum Micali",
+    "Blum-Micali generator"
+   ],
+   "sub_kind": "Cryptographic",
+   "depth": "deep"
+  },
+  {
+   "name": "Middle-square method",
+   "aliases": [
+    "middle square",
+    "von Neumann middle-square",
+    "middle-square generator",
+    "von Neumann generator"
+   ],
+   "sub_kind": "Historical",
+   "depth": "common"
+  },
+  {
+   "name": "Middle-square Weyl sequence",
+   "aliases": [
+    "MSWS",
+    "middle square Weyl",
+    "Widynski middle-square"
+   ],
+   "sub_kind": "Historical",
+   "depth": "deep"
+  },
+  {
+   "name": "Lehmer's 1949 generator",
+   "aliases": [
+    "Lehmer 1949",
+    "D. H. Lehmer generator",
+    "Lehmer 1951"
+   ],
+   "sub_kind": "Historical",
+   "depth": "deep"
+  }
+ ]
+}

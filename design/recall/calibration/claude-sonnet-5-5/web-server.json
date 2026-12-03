@@ -1,0 +1,769 @@
+{
+ "cid": "web-server",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a web server",
+ "probe_size": 84,
+ "head_how": "8 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Apache HTTP Server",
+  "nginx",
+  "Microsoft IIS",
+  "Caddy",
+  "NGINX Unit",
+  "Apache Tomcat",
+  "Uvicorn",
+  "Thin"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.774,
+ "probe": [
+  {
+   "name": "Apache HTTP Server",
+   "aliases": [
+    "Apache",
+    "httpd",
+    "Apache httpd",
+    "Apache web server"
+   ],
+   "sub_kind": "general-purpose HTTP servers",
+   "depth": "common"
+  },
+  {
+   "name": "nginx",
+   "aliases": [
+    "Nginx",
+    "engine x",
+    "NGINX"
+   ],
+   "sub_kind": "general-purpose HTTP servers",
+   "depth": "common"
+  },
+  {
+   "name": "Microsoft IIS",
+   "aliases": [
+    "IIS",
+    "Internet Information Services",
+    "Internet Information Server"
+   ],
+   "sub_kind": "general-purpose HTTP servers",
+   "depth": "common"
+  },
+  {
+   "name": "Caddy",
+   "aliases": [
+    "Caddy server",
+    "Caddy web server",
+    "Caddyserver"
+   ],
+   "sub_kind": "general-purpose HTTP servers",
+   "depth": "common"
+  },
+  {
+   "name": "lighttpd",
+   "aliases": [
+    "lighty",
+    "Lighttpd"
+   ],
+   "sub_kind": "general-purpose HTTP servers",
+   "depth": "common"
+  },
+  {
+   "name": "LiteSpeed",
+   "aliases": [
+    "LiteSpeed Web Server",
+    "LSWS"
+   ],
+   "sub_kind": "general-purpose HTTP servers",
+   "depth": "common"
+  },
+  {
+   "name": "H2O",
+   "aliases": [
+    "h2o server",
+    "H2O HTTP server"
+   ],
+   "sub_kind": "general-purpose HTTP servers",
+   "depth": "deep"
+  },
+  {
+   "name": "NGINX Unit",
+   "aliases": [
+    "Nginx Unit",
+    "Unit"
+   ],
+   "sub_kind": "general-purpose HTTP servers",
+   "depth": "deep"
+  },
+  {
+   "name": "IBM HTTP Server",
+   "aliases": [
+    "IHS",
+    "IBM HTTP"
+   ],
+   "sub_kind": "general-purpose HTTP servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Google Web Server",
+   "aliases": [
+    "GWS"
+   ],
+   "sub_kind": "general-purpose HTTP servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Cherokee",
+   "aliases": [
+    "Cherokee web server",
+    "Cherokee HTTP server"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "common"
+  },
+  {
+   "name": "Hiawatha",
+   "aliases": [
+    "Hiawatha web server"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "common"
+  },
+  {
+   "name": "thttpd",
+   "aliases": [
+    "tiny httpd",
+    "tiny/turbo/throttling HTTP server"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "common"
+  },
+  {
+   "name": "Boa",
+   "aliases": [
+    "Boa web server",
+    "Boa webserver"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "common"
+  },
+  {
+   "name": "Mongoose",
+   "aliases": [
+    "Mongoose web server",
+    "Cesanta Mongoose"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "common"
+  },
+  {
+   "name": "Monkey HTTP Server",
+   "aliases": [
+    "Monkey server",
+    "monkeyd",
+    "Monkey HTTPd"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "mid"
+  },
+  {
+   "name": "BusyBox httpd",
+   "aliases": [
+    "busybox http",
+    "httpd busybox"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Civetweb",
+   "aliases": [
+    "CivetWeb"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "mid"
+  },
+  {
+   "name": "darkhttpd",
+   "aliases": [
+    "dark httpd"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "mid"
+  },
+  {
+   "name": "mini_httpd",
+   "aliases": [
+    "mini httpd",
+    "minihttpd"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "deep"
+  },
+  {
+   "name": "GoAhead",
+   "aliases": [
+    "GoAhead web server",
+    "Embedthis GoAhead"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Nostromo",
+   "aliases": [
+    "nhttpd",
+    "Nostromo nhttpd"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Mathopd",
+   "aliases": [
+    "mathopd server"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "deep"
+  },
+  {
+   "name": "publicfile",
+   "aliases": [
+    "djb publicfile"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "deep"
+  },
+  {
+   "name": "micro_httpd",
+   "aliases": [
+    "micro httpd"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Merecat",
+   "aliases": [
+    "merecat httpd"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Tiny HTTPd",
+   "aliases": [
+    "tinyhttpd",
+    "Tiny HTTP server"
+   ],
+   "sub_kind": "lightweight and embedded servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Traefik",
+   "aliases": [
+    "Traefik proxy",
+    "Traefik Proxy",
+    "Traefic"
+   ],
+   "sub_kind": "reverse proxies that also serve pages",
+   "depth": "common"
+  },
+  {
+   "name": "OpenResty",
+   "aliases": [
+    "Open Resty",
+    "ngx_openresty"
+   ],
+   "sub_kind": "reverse proxies that also serve pages",
+   "depth": "mid"
+  },
+  {
+   "name": "Angie",
+   "aliases": [
+    "Angie web server",
+    "Angie server"
+   ],
+   "sub_kind": "reverse proxies that also serve pages",
+   "depth": "mid"
+  },
+  {
+   "name": "Tengine",
+   "aliases": [
+    "Taobao Tengine",
+    "Tengine server"
+   ],
+   "sub_kind": "reverse proxies that also serve pages",
+   "depth": "deep"
+  },
+  {
+   "name": "Apache Tomcat",
+   "aliases": [
+    "Tomcat",
+    "Catalina"
+   ],
+   "sub_kind": "servlet containers and app servers",
+   "depth": "common"
+  },
+  {
+   "name": "Jetty",
+   "aliases": [
+    "Eclipse Jetty",
+    "Jetty server"
+   ],
+   "sub_kind": "servlet containers and app servers",
+   "depth": "common"
+  },
+  {
+   "name": "Undertow",
+   "aliases": [
+    "JBoss Undertow",
+    "Undertow server"
+   ],
+   "sub_kind": "servlet containers and app servers",
+   "depth": "mid"
+  },
+  {
+   "name": "GlassFish",
+   "aliases": [
+    "Eclipse GlassFish",
+    "Glassfish server"
+   ],
+   "sub_kind": "servlet containers and app servers",
+   "depth": "mid"
+  },
+  {
+   "name": "WildFly",
+   "aliases": [
+    "JBoss WildFly",
+    "WildFly server"
+   ],
+   "sub_kind": "servlet containers and app servers",
+   "depth": "mid"
+  },
+  {
+   "name": "JBoss",
+   "aliases": [
+    "JBoss AS",
+    "JBoss Application Server"
+   ],
+   "sub_kind": "servlet containers and app servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Resin",
+   "aliases": [
+    "Caucho Resin",
+    "Resin server"
+   ],
+   "sub_kind": "servlet containers and app servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Grizzly",
+   "aliases": [
+    "Project Grizzly",
+    "Grizzly NIO"
+   ],
+   "sub_kind": "servlet containers and app servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Apache TomEE",
+   "aliases": [
+    "TomEE"
+   ],
+   "sub_kind": "servlet containers and app servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Payara Server",
+   "aliases": [
+    "Payara"
+   ],
+   "sub_kind": "servlet containers and app servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Open Liberty",
+   "aliases": [
+    "WebSphere Liberty",
+    "Liberty server"
+   ],
+   "sub_kind": "servlet containers and app servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Kestrel",
+   "aliases": [
+    "Kestrel web server",
+    "ASP.NET Kestrel"
+   ],
+   "sub_kind": "platform servers in their own stacks",
+   "depth": "common"
+  },
+  {
+   "name": "OpenLiteSpeed",
+   "aliases": [
+    "Open LiteSpeed",
+    "OLS"
+   ],
+   "sub_kind": "platform servers in their own stacks",
+   "depth": "mid"
+  },
+  {
+   "name": "Yaws",
+   "aliases": [
+    "Yet Another Web Server"
+   ],
+   "sub_kind": "platform servers in their own stacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Cowboy",
+   "aliases": [
+    "Erlang Cowboy",
+    "Cowboy server"
+   ],
+   "sub_kind": "platform servers in their own stacks",
+   "depth": "deep"
+  },
+  {
+   "name": "NaviServer",
+   "aliases": [
+    "Navi Server"
+   ],
+   "sub_kind": "platform servers in their own stacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Twisted Web",
+   "aliases": [
+    "Twisted web server"
+   ],
+   "sub_kind": "platform servers in their own stacks",
+   "depth": "deep"
+  },
+  {
+   "name": "Hunchentoot",
+   "aliases": [
+    "Hunchentoot server"
+   ],
+   "sub_kind": "platform servers in their own stacks",
+   "depth": "deep"
+  },
+  {
+   "name": "HTTP.sys",
+   "aliases": [
+    "http sys",
+    "HTTPSYS"
+   ],
+   "sub_kind": "platform servers in their own stacks",
+   "depth": "deep"
+  },
+  {
+   "name": "NCSA HTTPd",
+   "aliases": [
+    "NCSA httpd",
+    "NCSA web server"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "mid"
+  },
+  {
+   "name": "CERN httpd",
+   "aliases": [
+    "CERN HTTPd",
+    "CERN web server"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Netscape Enterprise Server",
+   "aliases": [
+    "NES",
+    "Netscape server",
+    "Netscape Enterprise"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Zeus Web Server",
+   "aliases": [
+    "Zeus",
+    "Zeus server"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Roxen",
+   "aliases": [
+    "Roxen WebServer",
+    "Roxen Challenger",
+    "Spinner"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "deep"
+  },
+  {
+   "name": "AOLserver",
+   "aliases": [
+    "AOL server",
+    "AOLServer"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Jigsaw",
+   "aliases": [
+    "W3C Jigsaw"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Tux",
+   "aliases": [
+    "TUX web server",
+    "Red Hat TUX"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "deep"
+  },
+  {
+   "name": "kHTTPd",
+   "aliases": [
+    "khttpd",
+    "Linux kHTTPd"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "deep"
+  },
+  {
+   "name": "WebSTAR",
+   "aliases": [
+    "WebSTAR server",
+    "StarNine WebSTAR"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "deep"
+  },
+  {
+   "name": "O'Reilly WebSite",
+   "aliases": [
+    "WebSite Professional",
+    "O'Reilly WebSite Professional"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Sun Java System Web Server",
+   "aliases": [
+    "iPlanet Web Server",
+    "Sun ONE Web Server",
+    "Oracle iPlanet Web Server"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Netscape FastTrack Server",
+   "aliases": [
+    "FastTrack Server",
+    "Netscape FastTrack"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Plexus",
+   "aliases": [
+    "Plexus web server"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "deep"
+  },
+  {
+   "name": "WN",
+   "aliases": [
+    "WN server",
+    "WN web server"
+   ],
+   "sub_kind": "historical servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Abyss Web Server",
+   "aliases": [
+    "Abyss",
+    "Aprelium Abyss"
+   ],
+   "sub_kind": "Windows-era and shareware servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Xitami",
+   "aliases": [
+    "Xitami web server",
+    "iMatix Xitami"
+   ],
+   "sub_kind": "Windows-era and shareware servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Savant",
+   "aliases": [
+    "Savant web server",
+    "Savant httpd"
+   ],
+   "sub_kind": "Windows-era and shareware servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Microsoft Personal Web Server",
+   "aliases": [
+    "Personal Web Server",
+    "PWS"
+   ],
+   "sub_kind": "Windows-era and shareware servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Sambar Server",
+   "aliases": [
+    "Sambar",
+    "Sambar web server"
+   ],
+   "sub_kind": "Windows-era and shareware servers",
+   "depth": "deep"
+  },
+  {
+   "name": "OmniHTTPd",
+   "aliases": [
+    "Omni HTTPd",
+    "OmniHTTP"
+   ],
+   "sub_kind": "Windows-era and shareware servers",
+   "depth": "deep"
+  },
+  {
+   "name": "TinyWeb",
+   "aliases": [
+    "Tiny Web server",
+    "TinyWeb server"
+   ],
+   "sub_kind": "Windows-era and shareware servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Gunicorn",
+   "aliases": [
+    "Green Unicorn",
+    "gunicorn server"
+   ],
+   "sub_kind": "WSGI, Rack and similar gateways",
+   "depth": "mid"
+  },
+  {
+   "name": "uWSGI",
+   "aliases": [
+    "uwsgi server",
+    "micro WSGI"
+   ],
+   "sub_kind": "WSGI, Rack and similar gateways",
+   "depth": "mid"
+  },
+  {
+   "name": "Puma",
+   "aliases": [
+    "Puma server",
+    "Puma web server"
+   ],
+   "sub_kind": "WSGI, Rack and similar gateways",
+   "depth": "mid"
+  },
+  {
+   "name": "Unicorn",
+   "aliases": [
+    "Unicorn server",
+    "Unicorn Rack server"
+   ],
+   "sub_kind": "WSGI, Rack and similar gateways",
+   "depth": "mid"
+  },
+  {
+   "name": "Phusion Passenger",
+   "aliases": [
+    "Passenger",
+    "mod_rails"
+   ],
+   "sub_kind": "WSGI, Rack and similar gateways",
+   "depth": "mid"
+  },
+  {
+   "name": "Uvicorn",
+   "aliases": [
+    "uvicorn server"
+   ],
+   "sub_kind": "WSGI, Rack and similar gateways",
+   "depth": "deep"
+  },
+  {
+   "name": "Waitress",
+   "aliases": [
+    "Waitress server",
+    "Waitress WSGI"
+   ],
+   "sub_kind": "WSGI, Rack and similar gateways",
+   "depth": "deep"
+  },
+  {
+   "name": "Hypercorn",
+   "aliases": [
+    "hypercorn server"
+   ],
+   "sub_kind": "WSGI, Rack and similar gateways",
+   "depth": "deep"
+  },
+  {
+   "name": "Daphne",
+   "aliases": [
+    "Daphne server",
+    "Django Daphne"
+   ],
+   "sub_kind": "WSGI, Rack and similar gateways",
+   "depth": "deep"
+  },
+  {
+   "name": "Thin",
+   "aliases": [
+    "Thin server",
+    "Thin web server"
+   ],
+   "sub_kind": "WSGI, Rack and similar gateways",
+   "depth": "deep"
+  },
+  {
+   "name": "WEBrick",
+   "aliases": [
+    "Webrick",
+    "Ruby WEBrick"
+   ],
+   "sub_kind": "WSGI, Rack and similar gateways",
+   "depth": "deep"
+  },
+  {
+   "name": "Granian",
+   "aliases": [
+    "granian server"
+   ],
+   "sub_kind": "WSGI, Rack and similar gateways",
+   "depth": "deep"
+  }
+ ]
+}

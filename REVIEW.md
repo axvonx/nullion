@@ -11,10 +11,14 @@ Format: `docs/review-sheets.md` (WIP). Each sheet is ranked inside too: read fro
 1. **`REVIEW-categories.md`: new categories, round 3, mined (2026-12-02).** 36 candidates mined from the ACM CCS and
    Wikipedia (`scripts/bank/discover.py`) and judged by agents, 20 ticked, with a breadth grid. Round 2's 105 (50 ticked)
    are archived at `design/discover/round-2-sheet-2026-12-02.md`. Tick, then tell Claude which round(s) to build.
-2. **`REVIEW-picks.md`: Bit Flip and Works on my machine for the round-3 drafts (2026-12-02).** 11 built drafts so far,
+2. **`REVIEW-picks.md`: Bit Flip and Works on my machine for the round-3 drafts (2026-12-02).** The drafts that passed
+   the calibrated head-recall gate (failed ones join once re-sourced),
    closest to approval first, each with an approve box; read them in full under `bank/drafts/`. Regenerate with
    `python3 -I scripts/bank/picks-review.py`. (Round 2's picks sheet is archived at `design/womm/picks-round2-2026-11-30.md`.)
-3. `REVIEW-merges.md`: duplicate-answer merges in approved categories (small). Still links to `/tmp`.
+3. **`REVIEW-tiers.md`: answers both probe models call common but banked as Heisenbug (2026-12-02).** 8 ranked
+   cases with view evidence (3DO, Neo Geo AES ticked), the ambiguous-name ones, and the expert-only ones that are
+   probably right. Tick, then tell Claude: it moves them as owner edits.
+4. `REVIEW-merges.md`: duplicate-answer merges in approved categories (small). Still links to `/tmp`.
 
 ## 0. Content decisions to confirm (the 11 categories approved 2026-11-27)
 

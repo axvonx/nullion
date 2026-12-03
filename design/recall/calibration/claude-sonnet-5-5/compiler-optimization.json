@@ -1,0 +1,636 @@
+{
+ "cid": "compiler-optimization",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a compiler optimization",
+ "probe_size": 68,
+ "head_how": "4 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "loop unrolling",
+  "tail call optimization",
+  "devirtualization",
+  "tail recursion elimination",
+  "loop unswitching",
+  "return value optimization",
+  "constant folding",
+  "constant propagation"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.824,
+ "probe": [
+  {
+   "name": "constant folding",
+   "aliases": [
+    "constant expression evaluation",
+    "compile-time evaluation"
+   ],
+   "sub_kind": "local rewrites",
+   "depth": "common"
+  },
+  {
+   "name": "constant propagation",
+   "aliases": [
+    "const propagation"
+   ],
+   "sub_kind": "local rewrites",
+   "depth": "common"
+  },
+  {
+   "name": "peephole optimization",
+   "aliases": [
+    "peephole optimisation",
+    "peephole",
+    "peepholing"
+   ],
+   "sub_kind": "local rewrites",
+   "depth": "common"
+  },
+  {
+   "name": "strength reduction",
+   "aliases": [
+    "operator strength reduction",
+    "multiply to shift"
+   ],
+   "sub_kind": "local rewrites",
+   "depth": "common"
+  },
+  {
+   "name": "algebraic simplification",
+   "aliases": [
+    "algebraic optimization",
+    "algebraic identities",
+    "instruction simplification"
+   ],
+   "sub_kind": "local rewrites",
+   "depth": "mid"
+  },
+  {
+   "name": "sparse conditional constant propagation",
+   "aliases": [
+    "SCCP",
+    "conditional constant propagation"
+   ],
+   "sub_kind": "local rewrites",
+   "depth": "mid"
+  },
+  {
+   "name": "instruction combining",
+   "aliases": [
+    "instcombine",
+    "instruction combine"
+   ],
+   "sub_kind": "local rewrites",
+   "depth": "deep"
+  },
+  {
+   "name": "reassociation",
+   "aliases": [
+    "expression reassociation",
+    "algebraic reassociation"
+   ],
+   "sub_kind": "local rewrites",
+   "depth": "deep"
+  },
+  {
+   "name": "value range propagation",
+   "aliases": [
+    "VRP",
+    "range propagation"
+   ],
+   "sub_kind": "local rewrites",
+   "depth": "deep"
+  },
+  {
+   "name": "superoptimization",
+   "aliases": [
+    "superoptimisation",
+    "superoptimizer"
+   ],
+   "sub_kind": "local rewrites",
+   "depth": "deep"
+  },
+  {
+   "name": "common subexpression elimination",
+   "aliases": [
+    "CSE",
+    "common subexpression"
+   ],
+   "sub_kind": "redundancy elimination",
+   "depth": "common"
+  },
+  {
+   "name": "copy propagation",
+   "aliases": [
+    "copy prop"
+   ],
+   "sub_kind": "redundancy elimination",
+   "depth": "common"
+  },
+  {
+   "name": "global value numbering",
+   "aliases": [
+    "GVN"
+   ],
+   "sub_kind": "redundancy elimination",
+   "depth": "mid"
+  },
+  {
+   "name": "partial redundancy elimination",
+   "aliases": [
+    "PRE"
+   ],
+   "sub_kind": "redundancy elimination",
+   "depth": "mid"
+  },
+  {
+   "name": "value numbering",
+   "aliases": [
+    "local value numbering",
+    "LVN"
+   ],
+   "sub_kind": "redundancy elimination",
+   "depth": "mid"
+  },
+  {
+   "name": "lazy code motion",
+   "aliases": [
+    "LCM"
+   ],
+   "sub_kind": "redundancy elimination",
+   "depth": "deep"
+  },
+  {
+   "name": "global code motion",
+   "aliases": [
+    "GCM"
+   ],
+   "sub_kind": "redundancy elimination",
+   "depth": "deep"
+  },
+  {
+   "name": "dominator-based value numbering",
+   "aliases": [
+    "DVNT",
+    "dominator value numbering"
+   ],
+   "sub_kind": "redundancy elimination",
+   "depth": "deep"
+  },
+  {
+   "name": "dead code elimination",
+   "aliases": [
+    "DCE",
+    "dead code removal"
+   ],
+   "sub_kind": "dead code removal",
+   "depth": "common"
+  },
+  {
+   "name": "dead store elimination",
+   "aliases": [
+    "DSE",
+    "dead store removal"
+   ],
+   "sub_kind": "dead code removal",
+   "depth": "common"
+  },
+  {
+   "name": "unreachable code elimination",
+   "aliases": [
+    "unreachable code removal",
+    "unreachable code"
+   ],
+   "sub_kind": "dead code removal",
+   "depth": "common"
+  },
+  {
+   "name": "aggressive dead code elimination",
+   "aliases": [
+    "ADCE",
+    "aggressive DCE"
+   ],
+   "sub_kind": "dead code removal",
+   "depth": "mid"
+  },
+  {
+   "name": "tree shaking",
+   "aliases": [
+    "dead code stripping",
+    "tree-shaking"
+   ],
+   "sub_kind": "dead code removal",
+   "depth": "mid"
+  },
+  {
+   "name": "dead argument elimination",
+   "aliases": [
+    "DAE",
+    "dead arg elimination"
+   ],
+   "sub_kind": "dead code removal",
+   "depth": "deep"
+  },
+  {
+   "name": "linker section garbage collection",
+   "aliases": [
+    "gc-sections",
+    "section garbage collection"
+   ],
+   "sub_kind": "dead code removal",
+   "depth": "deep"
+  },
+  {
+   "name": "jump threading",
+   "aliases": [
+    "thread jumps"
+   ],
+   "sub_kind": "control-flow transformations",
+   "depth": "mid"
+  },
+  {
+   "name": "if-conversion",
+   "aliases": [
+    "predication",
+    "if conversion",
+    "predicated execution"
+   ],
+   "sub_kind": "control-flow transformations",
+   "depth": "mid"
+  },
+  {
+   "name": "block layout",
+   "aliases": [
+    "basic block reordering",
+    "code layout",
+    "block placement",
+    "basic block placement"
+   ],
+   "sub_kind": "control-flow transformations",
+   "depth": "mid"
+  },
+  {
+   "name": "branch chaining",
+   "aliases": [
+    "jump chaining",
+    "branch to branch elimination"
+   ],
+   "sub_kind": "control-flow transformations",
+   "depth": "mid"
+  },
+  {
+   "name": "tail merging",
+   "aliases": [
+    "branch folding",
+    "cross jumping"
+   ],
+   "sub_kind": "control-flow transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "DFA jump threading",
+   "aliases": [
+    "dfa-jump-thread"
+   ],
+   "sub_kind": "control-flow transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "superblock formation",
+   "aliases": [
+    "superblock",
+    "superblock scheduling"
+   ],
+   "sub_kind": "control-flow transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "trace scheduling",
+   "aliases": [
+    "trace scheduling compaction"
+   ],
+   "sub_kind": "control-flow transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "tail duplication",
+   "aliases": [
+    "tail dup"
+   ],
+   "sub_kind": "control-flow transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "hot/cold splitting",
+   "aliases": [
+    "function splitting",
+    "hot cold splitting"
+   ],
+   "sub_kind": "control-flow transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "loop unrolling",
+   "aliases": [
+    "loop unroll",
+    "loop unwinding",
+    "unrolling"
+   ],
+   "sub_kind": "loop transformations",
+   "depth": "common"
+  },
+  {
+   "name": "loop-invariant code motion",
+   "aliases": [
+    "LICM",
+    "code hoisting",
+    "hoisting",
+    "loop invariant hoisting"
+   ],
+   "sub_kind": "loop transformations",
+   "depth": "common"
+  },
+  {
+   "name": "loop fusion",
+   "aliases": [
+    "loop jamming",
+    "loop merging"
+   ],
+   "sub_kind": "loop transformations",
+   "depth": "mid"
+  },
+  {
+   "name": "loop interchange",
+   "aliases": [
+    "loop permutation",
+    "loop swap"
+   ],
+   "sub_kind": "loop transformations",
+   "depth": "mid"
+  },
+  {
+   "name": "loop unswitching",
+   "aliases": [
+    "loop unswitch"
+   ],
+   "sub_kind": "loop transformations",
+   "depth": "mid"
+  },
+  {
+   "name": "loop peeling",
+   "aliases": [
+    "loop peel"
+   ],
+   "sub_kind": "loop transformations",
+   "depth": "mid"
+  },
+  {
+   "name": "software pipelining",
+   "aliases": [
+    "modulo scheduling",
+    "loop pipelining"
+   ],
+   "sub_kind": "loop transformations",
+   "depth": "mid"
+  },
+  {
+   "name": "loop fission",
+   "aliases": [
+    "loop distribution",
+    "loop splitting"
+   ],
+   "sub_kind": "loop transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "loop tiling",
+   "aliases": [
+    "loop blocking",
+    "loop tile"
+   ],
+   "sub_kind": "loop transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "loop rotation",
+   "aliases": [
+    "loop inversion"
+   ],
+   "sub_kind": "loop transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "induction variable elimination",
+   "aliases": [
+    "induction variable optimization",
+    "IV elimination"
+   ],
+   "sub_kind": "loop transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "loop unroll and jam",
+   "aliases": [
+    "unroll and jam",
+    "unroll-and-jam"
+   ],
+   "sub_kind": "loop transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "inlining",
+   "aliases": [
+    "function inlining",
+    "inline expansion",
+    "inline substitution",
+    "procedure inlining"
+   ],
+   "sub_kind": "interprocedural transformations",
+   "depth": "common"
+  },
+  {
+   "name": "tail call optimization",
+   "aliases": [
+    "TCO",
+    "tail call elimination",
+    "tail-call optimization"
+   ],
+   "sub_kind": "interprocedural transformations",
+   "depth": "common"
+  },
+  {
+   "name": "return value optimization",
+   "aliases": [
+    "RVO",
+    "copy elision",
+    "named return value optimization",
+    "NRVO"
+   ],
+   "sub_kind": "interprocedural transformations",
+   "depth": "common"
+  },
+  {
+   "name": "devirtualization",
+   "aliases": [
+    "devirtualisation",
+    "virtual call devirtualization"
+   ],
+   "sub_kind": "interprocedural transformations",
+   "depth": "mid"
+  },
+  {
+   "name": "interprocedural constant propagation",
+   "aliases": [
+    "IPCP",
+    "interprocedural CP"
+   ],
+   "sub_kind": "interprocedural transformations",
+   "depth": "mid"
+  },
+  {
+   "name": "tail recursion elimination",
+   "aliases": [
+    "tail recursion optimization",
+    "tail recursion"
+   ],
+   "sub_kind": "interprocedural transformations",
+   "depth": "mid"
+  },
+  {
+   "name": "identical code folding",
+   "aliases": [
+    "ICF",
+    "identical code merging"
+   ],
+   "sub_kind": "interprocedural transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "function specialization",
+   "aliases": [
+    "procedure cloning",
+    "function cloning",
+    "function multiversioning"
+   ],
+   "sub_kind": "interprocedural transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "argument promotion",
+   "aliases": [
+    "promote by-reference arguments"
+   ],
+   "sub_kind": "interprocedural transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "partial inlining",
+   "aliases": [
+    "partial inline"
+   ],
+   "sub_kind": "interprocedural transformations",
+   "depth": "deep"
+  },
+  {
+   "name": "auto-vectorization",
+   "aliases": [
+    "automatic vectorization",
+    "autovectorization",
+    "vectorization",
+    "loop vectorization"
+   ],
+   "sub_kind": "memory and scheduling",
+   "depth": "common"
+  },
+  {
+   "name": "instruction scheduling",
+   "aliases": [
+    "instruction reordering",
+    "code scheduling",
+    "list scheduling"
+   ],
+   "sub_kind": "memory and scheduling",
+   "depth": "mid"
+  },
+  {
+   "name": "mem2reg",
+   "aliases": [
+    "promote memory to register",
+    "memory to register promotion"
+   ],
+   "sub_kind": "memory and scheduling",
+   "depth": "mid"
+  },
+  {
+   "name": "scalar replacement",
+   "aliases": [
+    "scalar replacement of aggregates",
+    "SRA"
+   ],
+   "sub_kind": "memory and scheduling",
+   "depth": "mid"
+  },
+  {
+   "name": "store-to-load forwarding",
+   "aliases": [
+    "store forwarding",
+    "load forwarding"
+   ],
+   "sub_kind": "memory and scheduling",
+   "depth": "mid"
+  },
+  {
+   "name": "SLP vectorization",
+   "aliases": [
+    "superword level parallelism",
+    "SLP vectorizer",
+    "SLP"
+   ],
+   "sub_kind": "memory and scheduling",
+   "depth": "mid"
+  },
+  {
+   "name": "bounds check elimination",
+   "aliases": [
+    "array bounds check elimination",
+    "BCE"
+   ],
+   "sub_kind": "memory and scheduling",
+   "depth": "mid"
+  },
+  {
+   "name": "SROA",
+   "aliases": [
+    "scalar replacement of aggregates SROA"
+   ],
+   "sub_kind": "memory and scheduling",
+   "depth": "deep"
+  },
+  {
+   "name": "delay slot filling",
+   "aliases": [
+    "branch delay slot scheduling",
+    "delay slot scheduling"
+   ],
+   "sub_kind": "memory and scheduling",
+   "depth": "deep"
+  },
+  {
+   "name": "lock elision",
+   "aliases": [
+    "lock coarsening",
+    "lock removal"
+   ],
+   "sub_kind": "memory and scheduling",
+   "depth": "deep"
+  },
+  {
+   "name": "memcpy optimization",
+   "aliases": [
+    "memcpy elimination",
+    "memcpyopt"
+   ],
+   "sub_kind": "memory and scheduling",
+   "depth": "deep"
+  }
+ ]
+}

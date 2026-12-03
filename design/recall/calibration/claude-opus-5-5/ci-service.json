@@ -3,27 +3,19 @@
  "writer": "claude-opus-5-5",
  "prompt": "Name a continuous integration service",
  "probe_size": 59,
- "head_how": "14 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "5 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "GitHub Actions",
-  "Semaphore",
   "Jenkins",
   "Bamboo",
   "QuickBuild",
-  "Abstruse CI",
-  "Woodpecker CI",
-  "Tekton",
-  "Concourse",
-  "Dagger",
-  "Prow",
-  "Zuul",
   "Visual Studio App Center",
-  "Tinderbox"
+  "Hudson",
+  "Hydra",
+  "CircleCI"
  ],
- "head_missing": [
-  "Abstruse CI"
- ],
- "share": 0.929,
+ "head_missing": [],
+ "share": 1.0,
  "all_share": 0.864,
  "probe": [
   {

@@ -1,0 +1,19 @@
+--- sonnet call, 45s, exit 0, prompt 10705 chars, stdout 10361 chars
+why":"collision detection methods"},
+{"kind":"github","ref":"bulletphysics/bullet3","path":"src/BulletCollision/NarrowPhaseCollision","why":"GJK, EPA, MPR sources"}]},
+{"name":"simplification and curves","answers":[
+{"name":"Douglas–Peucker","aliases":["Ramer–Douglas–Peucker","Ramer-Douglas-Peucker","RDP algorithm","Douglas-Peucker algorithm"],"depth":"off-by-one"},
+{"name":"de Casteljau's algorithm","aliases":["de Casteljau subdivision","De Casteljau","Casteljau"],"depth":"mid"},
+{"name":"Visvalingam–Whyatt","aliases":["Visvalingam-Whyatt","Visvalingam Whyatt","Visvalingam's algorithm"],"depth":"mid"},
+{"name":"Chaikin's algorithm","aliases":["Chaikin corner cutting","corner cutting"],"depth":"mid"},
+{"name":"Quadric error metrics","aliases":["Garland–Heckbert","Garland-Heckbert simplification","QEM"],"depth":"mid"},
+{"name":"Lang simplification","aliases":["Lang algorithm","Lang line simplification"],"depth":"deep"},
+{"name":"Reumann–Witkam","aliases":["Reumann-Witkam","Reumann Witkam algorithm"],"depth":"deep"},
+{"name":"Opheim simplification","aliases":["Opheim algorithm"],"depth":"deep"},
+{"name":"Zhao–Saalfeld","aliases":["Zhao-Saalfeld","Zhao Saalfeld algorithm"],"depth":"deep"},
+{"name":"Imai–Iri algorithm","aliases":["Imai-Iri","Imai Iri"],"depth":"deep"}],
+"sources":[
+{"kind":"wiki","ref":"Category:Computer graphics algorithms","why":"curve and mesh simplification methods"},
+{"kind":"wiki","ref":"Category:Geometric algorithms","why":"simplification algorithms"}]}
+]}
+stderr: usage: 5833 in, 7535 out

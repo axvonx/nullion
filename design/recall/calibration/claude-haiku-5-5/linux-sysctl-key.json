@@ -3,20 +3,19 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a Linux sysctl key",
  "probe_size": 59,
- "head_how": "4 probe answers with >= 1000 monthly Wikipedia views, topped up to 7 with the next most-viewed (a low-traffic category)",
+ "head_how": "4 probe answers with >= 1000 monthly Wikipedia views, topped up to 6 with the next most-viewed (a low-traffic category)",
  "head": [
   "vm.swappiness",
   "kernel.panic",
   "kernel.sysrq",
   "kernel.hostname",
   "net.ipv4.tcp_syncookies",
-  "abi.vsyscall32",
   "vm.overcommit_memory"
  ],
  "head_missing": [
   "kernel.hostname"
  ],
- "share": 0.857,
+ "share": 0.833,
  "all_share": 0.814,
  "probe": [
   {

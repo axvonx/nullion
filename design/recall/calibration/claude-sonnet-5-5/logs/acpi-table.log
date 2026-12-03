@@ -1,0 +1,22 @@
+--- sonnet call, 57s, exit 0, prompt 8825 chars, stdout 8964 chars
+e"],"depth":"deep"},
+{"name":"CRAT","aliases":["Component Resource Association Table"],"depth":"deep"},
+{"name":"NHLT","aliases":["Non-HD Audio Link Table"],"depth":"deep"},
+{"name":"STAO","aliases":["Status Override Table"],"depth":"deep"},
+{"name":"SDEV","aliases":["Secure Devices Table"],"depth":"deep"}],
+"sources":[
+{"kind":"local","ref":"src/acpica/source/include","path":"actbl3.h","why":"SPCR, TPM2, SLIC, WAET, WPBT, DBG2 definitions"},
+{"kind":"github","ref":"acpica/acpica","path":"source/include","why":"ACPICA table headers"},
+{"kind":"local","ref":"kernel/linux-src/include/acpi","path":"","why":"Linux copy of ACPICA table headers"}]},
+{"name":"ARM","answers":[
+{"name":"GTDT","aliases":["Generic Timer Description Table"],"depth":"mid"},
+{"name":"IORT","aliases":["I/O Remapping Table","IO Remapping Table"],"depth":"mid"},
+{"name":"CSRT","aliases":["Core System Resources Table","Core System Resource Table"],"depth":"deep"},
+{"name":"MPAM","aliases":["Memory Partitioning and Monitoring Table","Memory System Resource Partitioning and Monitoring"],"depth":"deep"},
+{"name":"APMT","aliases":["Arm Performance Monitoring Unit Table"],"depth":"deep"}],
+"sources":[
+{"kind":"local","ref":"src/acpica/source/include","path":"actbl2.h","why":"GTDT, IORT, MPAM, CSRT definitions"},
+{"kind":"github","ref":"acpica/acpica","path":"source/include","why":"ACPICA table headers"},
+{"kind":"local","ref":"kernel/linux-src/include/acpi","path":"","why":"Linux copy of ACPICA table headers"}]}
+]}
+stderr: usage: 5201 in, 9011 out

@@ -1,0 +1,687 @@
+{
+ "cid": "software-failure",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a software failure",
+ "probe_size": 61,
+ "head_how": "20 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Ariane 5 Flight 501",
+  "Therac-25",
+  "Knight Capital",
+  "Hawaii false missile alert",
+  "Post Office Horizon scandal",
+  "Healthcare.gov launch failure",
+  "2010 Flash Crash",
+  "Northeast blackout of 2003",
+  "Robodebt",
+  "Soviet nuclear false alarm incident",
+  "Y2K bug",
+  "Pentium FDIV bug",
+  "Rowhammer",
+  "Intel F00F bug",
+  "Heartbleed",
+  "Spectre",
+  "Meltdown",
+  "Shellshock",
+  "Log4Shell",
+  "Debian OpenSSL weak key bug"
+ ],
+ "head_missing": [
+  "Knight Capital",
+  "Hawaii false missile alert",
+  "Post Office Horizon scandal",
+  "Healthcare.gov launch failure",
+  "2010 Flash Crash",
+  "Northeast blackout of 2003",
+  "Robodebt",
+  "Soviet nuclear false alarm incident",
+  "Debian OpenSSL weak key bug"
+ ],
+ "share": 0.55,
+ "all_share": 0.393,
+ "probe": [
+  {
+   "name": "Ariane 5 Flight 501",
+   "aliases": [
+    "Ariane 5",
+    "Ariane 5 explosion",
+    "Ariane flight 501",
+    "Ariane 501"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "common"
+  },
+  {
+   "name": "Therac-25",
+   "aliases": [
+    "Therac 25",
+    "Therac25"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "common"
+  },
+  {
+   "name": "Mars Climate Orbiter",
+   "aliases": [
+    "MCO",
+    "Mars Climate Orbiter metric mix-up"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "common"
+  },
+  {
+   "name": "Knight Capital",
+   "aliases": [
+    "Knight Capital 2012",
+    "Knight Capital trading loss",
+    "Knightmare"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "common"
+  },
+  {
+   "name": "Boeing 737 MAX MCAS",
+   "aliases": [
+    "MCAS",
+    "737 MAX",
+    "737 MAX crashes",
+    "Lion Air 610"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "common"
+  },
+  {
+   "name": "Toyota unintended acceleration",
+   "aliases": [
+    "Toyota sudden acceleration",
+    "Toyota ETCS",
+    "Toyota recall"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "common"
+  },
+  {
+   "name": "Hawaii false missile alert",
+   "aliases": [
+    "Hawaii missile alert",
+    "2018 Hawaii false alarm",
+    "Hawaii ballistic missile false alarm"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "mid"
+  },
+  {
+   "name": "Mars Polar Lander",
+   "aliases": [
+    "MPL",
+    "Mars Polar Lander loss"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "mid"
+  },
+  {
+   "name": "Qantas Flight 72",
+   "aliases": [
+    "QF72",
+    "Qantas 72"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "mid"
+  },
+  {
+   "name": "Uber Tempe crash",
+   "aliases": [
+    "Uber self-driving crash",
+    "Elaine Herzberg crash",
+    "Uber autonomous crash"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "mid"
+  },
+  {
+   "name": "Boeing Starliner OFT",
+   "aliases": [
+    "Starliner",
+    "Starliner timer bug",
+    "Starliner OFT-1",
+    "Boeing Starliner software error"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "mid"
+  },
+  {
+   "name": "Post Office Horizon scandal",
+   "aliases": [
+    "Horizon scandal",
+    "Post Office Horizon",
+    "Horizon IT system",
+    "Horizon"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "mid"
+  },
+  {
+   "name": "Healthcare.gov launch failure",
+   "aliases": [
+    "Healthcare.gov",
+    "Obamacare website failure",
+    "HealthCare.gov launch"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "mid"
+  },
+  {
+   "name": "2010 Flash Crash",
+   "aliases": [
+    "Flash Crash",
+    "May 6 2010 flash crash",
+    "Flash crash 2010"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "mid"
+  },
+  {
+   "name": "Apollo 11 1202 alarm",
+   "aliases": [
+    "1202 alarm",
+    "Apollo guidance computer overload",
+    "Apollo 11 program alarm"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "mid"
+  },
+  {
+   "name": "Denver airport baggage system",
+   "aliases": [
+    "Denver International Airport baggage",
+    "DIA automated baggage system",
+    "Denver baggage system"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "mid"
+  },
+  {
+   "name": "Mariner 1",
+   "aliases": [
+    "Mariner 1 hyphen",
+    "Mariner 1 missing hyphen",
+    "Mariner I"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "mid"
+  },
+  {
+   "name": "Northeast blackout of 2003",
+   "aliases": [
+    "2003 blackout",
+    "Northeast blackout",
+    "XA/21 alarm bug",
+    "2003 North America blackout"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "mid"
+  },
+  {
+   "name": "London Ambulance Service CAD failure",
+   "aliases": [
+    "LAS CAD",
+    "London Ambulance computer failure",
+    "London Ambulance CAD",
+    "LASCAD"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "USS Yorktown smart ship failure",
+   "aliases": [
+    "USS Yorktown",
+    "Smart Ship",
+    "USS Yorktown divide by zero",
+    "Yorktown Windows NT"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "Sleipner A platform collapse",
+   "aliases": [
+    "Sleipner A",
+    "Sleipner platform",
+    "Sleipner A sinking"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "Titan IV Centaur failure",
+   "aliases": [
+    "Titan IVB Centaur",
+    "Titan 4 Centaur",
+    "Titan IV B-32",
+    "Titan IV Milstar loss"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "Schiaparelli lander crash",
+   "aliases": [
+    "Schiaparelli",
+    "ExoMars Schiaparelli",
+    "Schiaparelli EDM"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "Hitomi satellite loss",
+   "aliases": [
+    "Hitomi",
+    "ASTRO-H loss",
+    "ASTRO-H"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "Fobos-Grunt",
+   "aliases": [
+    "Phobos-Grunt",
+    "Phobos Grunt"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "Phobos 1",
+   "aliases": [
+    "Phobos 1 lost command",
+    "Phobos 1 Soviet probe"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "Airbus A400M Seville crash",
+   "aliases": [
+    "A400M crash",
+    "A400M Seville",
+    "Airbus A400M crash 2015"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "F-22 International Date Line",
+   "aliases": [
+    "F-22 date line",
+    "F-22 Raptor date line bug",
+    "F-22 Kadena"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "Boeing 787 49-day bug",
+   "aliases": [
+    "787 power bug",
+    "787 248 days",
+    "Boeing 787 generator control bug",
+    "787 248-day bug"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "Panama radiation therapy overdoses",
+   "aliases": [
+    "Panama Multidata",
+    "Multidata overdose",
+    "Panama cancer therapy accident",
+    "National Cancer Institute Panama"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "TSB migration failure",
+   "aliases": [
+    "TSB IT meltdown",
+    "TSB 2018",
+    "TSB Bank IT failure",
+    "TSB Banking Group migration"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "Bank of New York 1985 computer failure",
+   "aliases": [
+    "BoNY 1985",
+    "Bank of New York overflow",
+    "BoNY computer glitch"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "Robodebt",
+   "aliases": [
+    "Robodebt scheme",
+    "Online Compliance Intervention",
+    "Robodebt scandal"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "AT&T 1990 long-distance network crash",
+   "aliases": [
+    "AT&T crash 1990",
+    "Martin Luther King Day crash",
+    "1990 AT&T network collapse",
+    "AT&T Martin Luther King Day Crash"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "Soviet nuclear false alarm incident",
+   "aliases": [
+    "1983 Soviet nuclear false alarm",
+    "Stanislav Petrov incident",
+    "Petrov false alarm",
+    "Oko false alarm"
+   ],
+   "sub_kind": "named incidents",
+   "depth": "deep"
+  },
+  {
+   "name": "Y2K bug",
+   "aliases": [
+    "Y2K",
+    "Year 2000 problem",
+    "Millennium bug",
+    "Year 2000 bug"
+   ],
+   "sub_kind": "named defects",
+   "depth": "common"
+  },
+  {
+   "name": "Pentium FDIV bug",
+   "aliases": [
+    "FDIV bug",
+    "Pentium bug",
+    "Intel Pentium floating point bug",
+    "FDIV"
+   ],
+   "sub_kind": "named defects",
+   "depth": "common"
+  },
+  {
+   "name": "Mars Pathfinder priority inversion",
+   "aliases": [
+    "Mars Pathfinder bug",
+    "Pathfinder priority inversion",
+    "Mars Pathfinder reset bug",
+    "Mars Pathfinder"
+   ],
+   "sub_kind": "named defects",
+   "depth": "common"
+  },
+  {
+   "name": "Zune leap year bug",
+   "aliases": [
+    "Zune 30 bug",
+    "Zune December 31 2008 bug",
+    "Zune freeze",
+    "Zune leap year"
+   ],
+   "sub_kind": "named defects",
+   "depth": "mid"
+  },
+  {
+   "name": "Windows 95 49.7 day bug",
+   "aliases": [
+    "Windows 95 49.7 days",
+    "Windows 95 uptime crash",
+    "Windows 95 49 day bug",
+    "49.7 day bug"
+   ],
+   "sub_kind": "named defects",
+   "depth": "mid"
+  },
+  {
+   "name": "2012 leap second bug",
+   "aliases": [
+    "leap second bug",
+    "2012 leap second outage",
+    "Linux leap second bug",
+    "leap second crash"
+   ],
+   "sub_kind": "named defects",
+   "depth": "mid"
+  },
+  {
+   "name": "Rowhammer",
+   "aliases": [
+    "Row hammer",
+    "Rowhammer bug",
+    "Row hammer attack",
+    "RowHammer"
+   ],
+   "sub_kind": "named defects",
+   "depth": "mid"
+  },
+  {
+   "name": "Intel F00F bug",
+   "aliases": [
+    "F00F",
+    "Pentium F00F bug",
+    "F00F bug",
+    "F00F instruction"
+   ],
+   "sub_kind": "named defects",
+   "depth": "mid"
+  },
+  {
+   "name": "AMD Barcelona TLB bug",
+   "aliases": [
+    "Phenom TLB bug",
+    "AMD TLB erratum",
+    "AMD Phenom TLB bug",
+    "Barcelona TLB erratum"
+   ],
+   "sub_kind": "named defects",
+   "depth": "deep"
+  },
+  {
+   "name": "Skylake hyperthreading bug",
+   "aliases": [
+    "Skylake HT bug",
+    "Skylake SKL150",
+    "Kaby Lake hyperthreading bug",
+    "SKL150"
+   ],
+   "sub_kind": "named defects",
+   "depth": "deep"
+  },
+  {
+   "name": "Haswell TSX bug",
+   "aliases": [
+    "Intel TSX erratum",
+    "Haswell TSX erratum",
+    "TSX bug",
+    "Intel TSX bug"
+   ],
+   "sub_kind": "named defects",
+   "depth": "deep"
+  },
+  {
+   "name": "Ryzen segfault bug",
+   "aliases": [
+    "Ryzen segmentation fault bug",
+    "Ryzen Linux segfault",
+    "Ryzen compile segfault",
+    "Ryzen kill-ryzen bug"
+   ],
+   "sub_kind": "named defects",
+   "depth": "deep"
+  },
+  {
+   "name": "Y2K22 Exchange bug",
+   "aliases": [
+    "Y2K22",
+    "Exchange Y2K22",
+    "Microsoft Exchange 2022 bug",
+    "Exchange 2201010001 bug"
+   ],
+   "sub_kind": "named defects",
+   "depth": "deep"
+  },
+  {
+   "name": "Intel Cougar Point SATA bug",
+   "aliases": [
+    "Cougar Point flaw",
+    "Sandy Bridge chipset SATA bug",
+    "Intel 6 Series SATA bug",
+    "Cougar Point SATA flaw"
+   ],
+   "sub_kind": "named defects",
+   "depth": "deep"
+  },
+  {
+   "name": "Heartbleed",
+   "aliases": [
+    "Heartbleed bug",
+    "CVE-2014-0160",
+    "OpenSSL Heartbleed"
+   ],
+   "sub_kind": "named computing errors",
+   "depth": "common"
+  },
+  {
+   "name": "Patriot missile Dhahran failure",
+   "aliases": [
+    "Dhahran",
+    "Patriot missile bug",
+    "Patriot missile failure",
+    "Dhahran Patriot failure",
+    "Patriot missile software error"
+   ],
+   "sub_kind": "named computing errors",
+   "depth": "common"
+  },
+  {
+   "name": "Spectre",
+   "aliases": [
+    "Spectre vulnerability",
+    "Spectre CPU bug",
+    "Spectre attack",
+    "CVE-2017-5753"
+   ],
+   "sub_kind": "named computing errors",
+   "depth": "common"
+  },
+  {
+   "name": "Meltdown",
+   "aliases": [
+    "Meltdown vulnerability",
+    "Meltdown CPU bug",
+    "Meltdown attack",
+    "CVE-2017-5754"
+   ],
+   "sub_kind": "named computing errors",
+   "depth": "common"
+  },
+  {
+   "name": "Shellshock",
+   "aliases": [
+    "Bashdoor",
+    "Shellshock bug",
+    "Bash Shellshock",
+    "CVE-2014-6271"
+   ],
+   "sub_kind": "named computing errors",
+   "depth": "common"
+  },
+  {
+   "name": "Log4Shell",
+   "aliases": [
+    "Log4j vulnerability",
+    "Log4j",
+    "Log4j bug",
+    "CVE-2021-44228"
+   ],
+   "sub_kind": "named computing errors",
+   "depth": "common"
+  },
+  {
+   "name": "goto fail",
+   "aliases": [
+    "Apple goto fail",
+    "Apple SSL bug",
+    "gotofail",
+    "Apple goto fail bug"
+   ],
+   "sub_kind": "named computing errors",
+   "depth": "mid"
+  },
+  {
+   "name": "Dirty COW",
+   "aliases": [
+    "DirtyCow",
+    "Dirty Cow bug",
+    "CVE-2016-5195",
+    "Dirty COW vulnerability"
+   ],
+   "sub_kind": "named computing errors",
+   "depth": "mid"
+  },
+  {
+   "name": "Cloudbleed",
+   "aliases": [
+    "Cloudflare Cloudbleed",
+    "Cloudflare leak 2017",
+    "Cloudbleed bug",
+    "Cloudflare parser bug"
+   ],
+   "sub_kind": "named computing errors",
+   "depth": "mid"
+  },
+  {
+   "name": "Vancouver Stock Exchange index error",
+   "aliases": [
+    "Vancouver Stock Exchange",
+    "Vancouver index truncation",
+    "VSE index bug",
+    "Vancouver Stock Exchange truncation"
+   ],
+   "sub_kind": "named computing errors",
+   "depth": "deep"
+  },
+  {
+   "name": "Debian OpenSSL weak key bug",
+   "aliases": [
+    "Debian OpenSSL bug",
+    "Debian weak keys",
+    "Debian OpenSSL vulnerability",
+    "CVE-2008-0166"
+   ],
+   "sub_kind": "named computing errors",
+   "depth": "deep"
+  },
+  {
+   "name": "Excel COVID-19 case loss",
+   "aliases": [
+    "Public Health England Excel error",
+    "PHE Excel error",
+    "UK COVID Excel bug",
+    "Excel xls row limit COVID"
+   ],
+   "sub_kind": "named computing errors",
+   "depth": "deep"
+  }
+ ]
+}

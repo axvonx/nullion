@@ -1,0 +1,420 @@
+{
+ "cid": "conflict-free-replicated-data-type",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a conflict-free replicated data type",
+ "probe_size": 43,
+ "head_how": "1 probe answers with >= 1000 monthly Wikipedia views, topped up to 1 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "G-Counter"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.628,
+ "probe": [
+  {
+   "name": "G-Counter",
+   "aliases": [
+    "grow-only counter",
+    "gcounter",
+    "g counter"
+   ],
+   "sub_kind": "counters",
+   "depth": "common"
+  },
+  {
+   "name": "PN-Counter",
+   "aliases": [
+    "positive-negative counter",
+    "pncounter",
+    "pn counter"
+   ],
+   "sub_kind": "counters",
+   "depth": "common"
+  },
+  {
+   "name": "Bounded counter",
+   "aliases": [
+    "bounded-counter",
+    "escrow counter"
+   ],
+   "sub_kind": "counters",
+   "depth": "mid"
+  },
+  {
+   "name": "Resettable counter",
+   "aliases": [
+    "reset counter",
+    "resettable-counter"
+   ],
+   "sub_kind": "counters",
+   "depth": "deep"
+  },
+  {
+   "name": "G-Set",
+   "aliases": [
+    "grow-only set",
+    "gset",
+    "g set"
+   ],
+   "sub_kind": "sets",
+   "depth": "common"
+  },
+  {
+   "name": "OR-Set",
+   "aliases": [
+    "observed-remove set",
+    "orset",
+    "or set",
+    "add-wins set"
+   ],
+   "sub_kind": "sets",
+   "depth": "common"
+  },
+  {
+   "name": "2P-Set",
+   "aliases": [
+    "two-phase set",
+    "2pset",
+    "two phase set"
+   ],
+   "sub_kind": "sets",
+   "depth": "common"
+  },
+  {
+   "name": "LWW-Element-Set",
+   "aliases": [
+    "lww set",
+    "lww-set",
+    "last-writer-wins element set",
+    "lww element set"
+   ],
+   "sub_kind": "sets",
+   "depth": "common"
+  },
+  {
+   "name": "Add-wins set",
+   "aliases": [
+    "AWSet",
+    "aw-set",
+    "add wins set"
+   ],
+   "sub_kind": "sets",
+   "depth": "mid"
+  },
+  {
+   "name": "Remove-wins set",
+   "aliases": [
+    "RWSet",
+    "rw-set",
+    "remove wins set"
+   ],
+   "sub_kind": "sets",
+   "depth": "mid"
+  },
+  {
+   "name": "OR-SWOT",
+   "aliases": [
+    "orswot",
+    "observed-remove set without tombstones"
+   ],
+   "sub_kind": "sets",
+   "depth": "mid"
+  },
+  {
+   "name": "Optimized OR-Set",
+   "aliases": [
+    "optimised or-set",
+    "optimized observed-remove set"
+   ],
+   "sub_kind": "sets",
+   "depth": "mid"
+  },
+  {
+   "name": "U-Set",
+   "aliases": [
+    "unique set",
+    "uset"
+   ],
+   "sub_kind": "sets",
+   "depth": "mid"
+  },
+  {
+   "name": "C-Set",
+   "aliases": [
+    "counting set",
+    "cset"
+   ],
+   "sub_kind": "sets",
+   "depth": "mid"
+  },
+  {
+   "name": "PN-Set",
+   "aliases": [
+    "pnset",
+    "positive-negative set"
+   ],
+   "sub_kind": "sets",
+   "depth": "mid"
+  },
+  {
+   "name": "Causal length set",
+   "aliases": [
+    "CLSet",
+    "causal-length set"
+   ],
+   "sub_kind": "sets",
+   "depth": "deep"
+  },
+  {
+   "name": "LWW-Register",
+   "aliases": [
+    "last-writer-wins register",
+    "lww register",
+    "lwwregister",
+    "last write wins register"
+   ],
+   "sub_kind": "registers",
+   "depth": "common"
+  },
+  {
+   "name": "MV-Register",
+   "aliases": [
+    "multi-value register",
+    "mvregister",
+    "mv register",
+    "multivalue register"
+   ],
+   "sub_kind": "registers",
+   "depth": "common"
+  },
+  {
+   "name": "Enable-wins flag",
+   "aliases": [
+    "EW-flag",
+    "enable wins flag"
+   ],
+   "sub_kind": "registers",
+   "depth": "mid"
+  },
+  {
+   "name": "Disable-wins flag",
+   "aliases": [
+    "DW-flag",
+    "disable wins flag"
+   ],
+   "sub_kind": "registers",
+   "depth": "mid"
+  },
+  {
+   "name": "RGA",
+   "aliases": [
+    "replicated growable array",
+    "replicated growable arrays"
+   ],
+   "sub_kind": "sequences and text",
+   "depth": "common"
+  },
+  {
+   "name": "WOOT",
+   "aliases": [
+    "without operational transformation",
+    "woot algorithm"
+   ],
+   "sub_kind": "sequences and text",
+   "depth": "common"
+  },
+  {
+   "name": "Logoot",
+   "aliases": [
+    "logoot algorithm"
+   ],
+   "sub_kind": "sequences and text",
+   "depth": "common"
+  },
+  {
+   "name": "Treedoc",
+   "aliases": [
+    "tree doc"
+   ],
+   "sub_kind": "sequences and text",
+   "depth": "common"
+  },
+  {
+   "name": "YATA",
+   "aliases": [
+    "yet another transformation approach",
+    "yjs algorithm"
+   ],
+   "sub_kind": "sequences and text",
+   "depth": "common"
+  },
+  {
+   "name": "LSEQ",
+   "aliases": [
+    "lseq algorithm"
+   ],
+   "sub_kind": "sequences and text",
+   "depth": "mid"
+  },
+  {
+   "name": "Causal Tree",
+   "aliases": [
+    "causal trees",
+    "CT"
+   ],
+   "sub_kind": "sequences and text",
+   "depth": "mid"
+  },
+  {
+   "name": "Fugue",
+   "aliases": [
+    "fugue max",
+    "fuguemax"
+   ],
+   "sub_kind": "sequences and text",
+   "depth": "mid"
+  },
+  {
+   "name": "LogootSplit",
+   "aliases": [
+    "logoot split",
+    "logoot-split"
+   ],
+   "sub_kind": "sequences and text",
+   "depth": "mid"
+  },
+  {
+   "name": "Logoot-Undo",
+   "aliases": [
+    "logootundo",
+    "logoot undo"
+   ],
+   "sub_kind": "sequences and text",
+   "depth": "deep"
+  },
+  {
+   "name": "RGASplit",
+   "aliases": [
+    "rga split",
+    "rga-split"
+   ],
+   "sub_kind": "sequences and text",
+   "depth": "deep"
+  },
+  {
+   "name": "WOOTO",
+   "aliases": [
+    "woot optimized",
+    "wooto algorithm"
+   ],
+   "sub_kind": "sequences and text",
+   "depth": "deep"
+  },
+  {
+   "name": "WOOTH",
+   "aliases": [
+    "woot hash",
+    "wooth algorithm"
+   ],
+   "sub_kind": "sequences and text",
+   "depth": "deep"
+  },
+  {
+   "name": "Replicated Fixed-Size Array",
+   "aliases": [
+    "RFA",
+    "replicated fixed size array"
+   ],
+   "sub_kind": "sequences and text",
+   "depth": "deep"
+  },
+  {
+   "name": "Peritext",
+   "aliases": [
+    "peritext crdt",
+    "ink and switch peritext"
+   ],
+   "sub_kind": "rich text",
+   "depth": "common"
+  },
+  {
+   "name": "JSON CRDT",
+   "aliases": [
+    "json crdt kleppmann",
+    "kleppmann json crdt",
+    "json-crdt"
+   ],
+   "sub_kind": "maps and documents",
+   "depth": "common"
+  },
+  {
+   "name": "Riak DT map",
+   "aliases": [
+    "riak map",
+    "riak crdt map",
+    "riak dt-map"
+   ],
+   "sub_kind": "maps and documents",
+   "depth": "mid"
+  },
+  {
+   "name": "OR-Map",
+   "aliases": [
+    "observed-remove map",
+    "ormap",
+    "or map",
+    "add-wins map"
+   ],
+   "sub_kind": "maps and documents",
+   "depth": "mid"
+  },
+  {
+   "name": "Riak flag",
+   "aliases": [
+    "riak dt flag"
+   ],
+   "sub_kind": "maps and documents",
+   "depth": "deep"
+  },
+  {
+   "name": "Kleppmann's replicated tree",
+   "aliases": [
+    "replicated tree with move operation",
+    "move operation tree",
+    "kleppmann tree",
+    "tree move crdt",
+    "highly-available move operation for replicated trees"
+   ],
+   "sub_kind": "trees and graphs",
+   "depth": "mid"
+  },
+  {
+   "name": "2P2P-Graph",
+   "aliases": [
+    "two-phase two-phase graph",
+    "2p2p graph",
+    "2p2pgraph"
+   ],
+   "sub_kind": "trees and graphs",
+   "depth": "mid"
+  },
+  {
+   "name": "Add-only monotonic DAG",
+   "aliases": [
+    "monotonic dag",
+    "add-only dag"
+   ],
+   "sub_kind": "trees and graphs",
+   "depth": "deep"
+  },
+  {
+   "name": "Add-Remove Partial Order",
+   "aliases": [
+    "ARPO",
+    "add remove partial order"
+   ],
+   "sub_kind": "trees and graphs",
+   "depth": "deep"
+  }
+ ]
+}

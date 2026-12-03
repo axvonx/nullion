@@ -3,7 +3,7 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a software design principle",
  "probe_size": 54,
- "head_how": "31 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "28 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "SOLID",
   "Single responsibility principle",
@@ -14,9 +14,7 @@
   "Law of Demeter",
   "Composition over inheritance",
   "DRY",
-  "KISS",
   "YAGNI",
-  "Occam's razor",
   "Separation of concerns",
   "Information hiding",
   "Hollywood principle",
@@ -30,7 +28,6 @@
   "Conway's law",
   "Brooks's law",
   "Hyrum's law",
-  "Gall's law",
   "Amdahl's law",
   "Principle of locality",
   "Gustafson's law",
@@ -42,7 +39,7 @@
   "Hyrum's law",
   "Wirth's law"
  ],
- "share": 0.903,
+ "share": 0.893,
  "all_share": 0.852,
  "probe": [
   {

@@ -1,0 +1,590 @@
+{
+ "cid": "numerical-quadrature-rule",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a numerical quadrature rule",
+ "probe_size": 56,
+ "head_how": "11 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Trapezoidal rule",
+  "Simpson's rule",
+  "Midpoint rule",
+  "Newton–Cotes formulas",
+  "Gaussian quadrature",
+  "Gauss–Legendre quadrature",
+  "Gauss–Hermite quadrature",
+  "Gauss–Lobatto quadrature",
+  "Euler–Maclaurin formula",
+  "Sobol sequence",
+  "Hammersley point set"
+ ],
+ "head_missing": [
+  "Euler–Maclaurin formula"
+ ],
+ "share": 0.909,
+ "all_share": 0.804,
+ "probe": [
+  {
+   "name": "Trapezoidal rule",
+   "aliases": [
+    "trapezoid rule",
+    "trapezium rule",
+    "trapezoidal method"
+   ],
+   "sub_kind": "interpolatory Newton–Cotes rules",
+   "depth": "common"
+  },
+  {
+   "name": "Simpson's rule",
+   "aliases": [
+    "Simpson rule",
+    "Simpson's 1/3 rule",
+    "Simpson's method"
+   ],
+   "sub_kind": "interpolatory Newton–Cotes rules",
+   "depth": "common"
+  },
+  {
+   "name": "Midpoint rule",
+   "aliases": [
+    "rectangle rule",
+    "midpoint method",
+    "midpoint rectangle rule"
+   ],
+   "sub_kind": "interpolatory Newton–Cotes rules",
+   "depth": "common"
+  },
+  {
+   "name": "Riemann sum",
+   "aliases": [
+    "left Riemann sum",
+    "right Riemann sum",
+    "Riemann rule"
+   ],
+   "sub_kind": "interpolatory Newton–Cotes rules",
+   "depth": "common"
+  },
+  {
+   "name": "Newton–Cotes formulas",
+   "aliases": [
+    "Newton-Cotes",
+    "Newton Cotes rules",
+    "Newton–Cotes quadrature"
+   ],
+   "sub_kind": "interpolatory Newton–Cotes rules",
+   "depth": "common"
+  },
+  {
+   "name": "Simpson's 3/8 rule",
+   "aliases": [
+    "Simpson's three-eighths rule",
+    "3/8 rule",
+    "Simpson 3/8"
+   ],
+   "sub_kind": "interpolatory Newton–Cotes rules",
+   "depth": "mid"
+  },
+  {
+   "name": "Boole's rule",
+   "aliases": [
+    "Boole rule",
+    "Bode's rule",
+    "Villarceau's rule"
+   ],
+   "sub_kind": "interpolatory Newton–Cotes rules",
+   "depth": "mid"
+  },
+  {
+   "name": "Weddle's rule",
+   "aliases": [
+    "Weddle rule",
+    "Weddle's formula"
+   ],
+   "sub_kind": "interpolatory Newton–Cotes rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Hardy's rule",
+   "aliases": [
+    "Hardy rule",
+    "Hardy's formula"
+   ],
+   "sub_kind": "interpolatory Newton–Cotes rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Gaussian quadrature",
+   "aliases": [
+    "Gauss quadrature",
+    "Gaussian integration",
+    "Gauss rule"
+   ],
+   "sub_kind": "Gaussian rules",
+   "depth": "common"
+  },
+  {
+   "name": "Gauss–Legendre quadrature",
+   "aliases": [
+    "Gauss-Legendre",
+    "Legendre quadrature",
+    "Gauss Legendre"
+   ],
+   "sub_kind": "Gaussian rules",
+   "depth": "common"
+  },
+  {
+   "name": "Gauss–Hermite quadrature",
+   "aliases": [
+    "Gauss-Hermite",
+    "Hermite quadrature",
+    "Gauss Hermite"
+   ],
+   "sub_kind": "Gaussian rules",
+   "depth": "mid"
+  },
+  {
+   "name": "Gauss–Laguerre quadrature",
+   "aliases": [
+    "Gauss-Laguerre",
+    "Laguerre quadrature",
+    "Gauss Laguerre"
+   ],
+   "sub_kind": "Gaussian rules",
+   "depth": "mid"
+  },
+  {
+   "name": "Gauss–Chebyshev quadrature",
+   "aliases": [
+    "Gauss-Chebyshev",
+    "Chebyshev–Gauss quadrature",
+    "Chebyshev quadrature"
+   ],
+   "sub_kind": "Gaussian rules",
+   "depth": "mid"
+  },
+  {
+   "name": "Gauss–Lobatto quadrature",
+   "aliases": [
+    "Gauss-Lobatto",
+    "Lobatto quadrature",
+    "Lobatto rule"
+   ],
+   "sub_kind": "Gaussian rules",
+   "depth": "mid"
+  },
+  {
+   "name": "Gauss–Radau quadrature",
+   "aliases": [
+    "Gauss-Radau",
+    "Radau quadrature",
+    "Radau rule"
+   ],
+   "sub_kind": "Gaussian rules",
+   "depth": "mid"
+  },
+  {
+   "name": "Gauss–Jacobi quadrature",
+   "aliases": [
+    "Gauss-Jacobi",
+    "Jacobi quadrature",
+    "Gauss Jacobi"
+   ],
+   "sub_kind": "Gaussian rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Gauss–Gegenbauer quadrature",
+   "aliases": [
+    "Gauss-Gegenbauer",
+    "Gegenbauer quadrature",
+    "Gauss ultraspherical quadrature"
+   ],
+   "sub_kind": "Gaussian rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Gauss–Kronrod quadrature",
+   "aliases": [
+    "Gauss-Kronrod",
+    "Kronrod rule",
+    "G7-K15",
+    "Gauss Kronrod"
+   ],
+   "sub_kind": "nested error-estimating rules",
+   "depth": "common"
+  },
+  {
+   "name": "Clenshaw–Curtis quadrature",
+   "aliases": [
+    "Clenshaw-Curtis",
+    "Clenshaw Curtis",
+    "Clenshaw–Curtis rule"
+   ],
+   "sub_kind": "nested error-estimating rules",
+   "depth": "mid"
+  },
+  {
+   "name": "Fejér quadrature",
+   "aliases": [
+    "Fejer quadrature",
+    "Fejér rules",
+    "Fejer rule"
+   ],
+   "sub_kind": "nested error-estimating rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Gauss–Patterson quadrature",
+   "aliases": [
+    "Gauss-Patterson",
+    "Patterson quadrature",
+    "Patterson rule"
+   ],
+   "sub_kind": "nested error-estimating rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Genz–Keister quadrature",
+   "aliases": [
+    "Genz-Keister",
+    "Genz Keister",
+    "Genz–Keister rule"
+   ],
+   "sub_kind": "nested error-estimating rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Romberg's method",
+   "aliases": [
+    "Romberg integration",
+    "Romberg rule",
+    "Romberg quadrature",
+    "Romberg"
+   ],
+   "sub_kind": "extrapolation schemes",
+   "depth": "common"
+  },
+  {
+   "name": "Euler–Maclaurin formula",
+   "aliases": [
+    "Euler-Maclaurin",
+    "Euler Maclaurin summation",
+    "Euler–Maclaurin summation"
+   ],
+   "sub_kind": "extrapolation schemes",
+   "depth": "deep"
+  },
+  {
+   "name": "Gregory's formula",
+   "aliases": [
+    "Gregory integration",
+    "Gregory quadrature",
+    "Gregory's rule"
+   ],
+   "sub_kind": "extrapolation schemes",
+   "depth": "deep"
+  },
+  {
+   "name": "Corrected trapezoidal rule",
+   "aliases": [
+    "end-corrected trapezoid",
+    "corrected trapezoid rule",
+    "Euler trapezoidal rule"
+   ],
+   "sub_kind": "extrapolation schemes",
+   "depth": "deep"
+  },
+  {
+   "name": "Tensor-product Gauss rule",
+   "aliases": [
+    "product Gauss rule",
+    "tensor product quadrature",
+    "product rule",
+    "tensor grid quadrature"
+   ],
+   "sub_kind": "product and sparse-grid rules",
+   "depth": "mid"
+  },
+  {
+   "name": "Smolyak sparse grid",
+   "aliases": [
+    "Smolyak algorithm",
+    "sparse grid quadrature",
+    "Smolyak quadrature",
+    "sparse grids"
+   ],
+   "sub_kind": "product and sparse-grid rules",
+   "depth": "mid"
+  },
+  {
+   "name": "Stroud's cube rules",
+   "aliases": [
+    "Stroud rules",
+    "Stroud cubature",
+    "Stroud formulas"
+   ],
+   "sub_kind": "product and sparse-grid rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Genz–Malik rule",
+   "aliases": [
+    "Genz-Malik",
+    "Genz Malik cubature",
+    "Genz–Malik cubature"
+   ],
+   "sub_kind": "product and sparse-grid rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Smolyak–Gauss–Patterson",
+   "aliases": [
+    "Gauss-Patterson sparse grid",
+    "Smolyak Gauss Patterson",
+    "Patterson sparse grid"
+   ],
+   "sub_kind": "product and sparse-grid rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Dunavant triangle rules",
+   "aliases": [
+    "Dunavant rules",
+    "Dunavant quadrature",
+    "Dunavant"
+   ],
+   "sub_kind": "simplex and triangle cubature",
+   "depth": "deep"
+  },
+  {
+   "name": "Strang–Fix rules",
+   "aliases": [
+    "Strang-Fix",
+    "Strang Fix quadrature",
+    "Strang–Fix formulas"
+   ],
+   "sub_kind": "simplex and triangle cubature",
+   "depth": "deep"
+  },
+  {
+   "name": "Hammer–Stroud rules",
+   "aliases": [
+    "Hammer-Stroud",
+    "Hammer Stroud",
+    "Hammer rules"
+   ],
+   "sub_kind": "simplex and triangle cubature",
+   "depth": "deep"
+  },
+  {
+   "name": "Radon's rules",
+   "aliases": [
+    "Radon rules",
+    "Radon cubature",
+    "Radon's formula"
+   ],
+   "sub_kind": "simplex and triangle cubature",
+   "depth": "deep"
+  },
+  {
+   "name": "Cowper triangle rules",
+   "aliases": [
+    "Cowper rules",
+    "Cowper quadrature",
+    "Cowper's formulas"
+   ],
+   "sub_kind": "simplex and triangle cubature",
+   "depth": "deep"
+  },
+  {
+   "name": "Keast rules",
+   "aliases": [
+    "Keast quadrature",
+    "Keast tetrahedron rules",
+    "Keast formulas"
+   ],
+   "sub_kind": "simplex and triangle cubature",
+   "depth": "deep"
+  },
+  {
+   "name": "Grundmann–Möller rules",
+   "aliases": [
+    "Grundmann-Moller",
+    "Grundmann Moller",
+    "Grundmann–Möller simplex rule"
+   ],
+   "sub_kind": "simplex and triangle cubature",
+   "depth": "deep"
+  },
+  {
+   "name": "Xiao–Gimbutas rules",
+   "aliases": [
+    "Xiao-Gimbutas",
+    "Xiao Gimbutas",
+    "Gimbutas quadrature"
+   ],
+   "sub_kind": "simplex and triangle cubature",
+   "depth": "deep"
+  },
+  {
+   "name": "Sobol sequence",
+   "aliases": [
+    "Sobol' sequence",
+    "Sobol points",
+    "Sobol quasi-random"
+   ],
+   "sub_kind": "quasi-Monte Carlo rules",
+   "depth": "mid"
+  },
+  {
+   "name": "Halton sequence",
+   "aliases": [
+    "Halton points",
+    "Halton set",
+    "Halton quasi-random"
+   ],
+   "sub_kind": "quasi-Monte Carlo rules",
+   "depth": "mid"
+  },
+  {
+   "name": "Rank-1 lattice rule",
+   "aliases": [
+    "lattice rule",
+    "rank-1 lattice",
+    "lattice quadrature"
+   ],
+   "sub_kind": "quasi-Monte Carlo rules",
+   "depth": "mid"
+  },
+  {
+   "name": "Korobov lattice rule",
+   "aliases": [
+    "Korobov rule",
+    "Korobov lattice",
+    "Korobov points"
+   ],
+   "sub_kind": "quasi-Monte Carlo rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Niederreiter sequence",
+   "aliases": [
+    "Niederreiter points",
+    "Niederreiter low-discrepancy",
+    "Niederreiter-Xing"
+   ],
+   "sub_kind": "quasi-Monte Carlo rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Faure sequence",
+   "aliases": [
+    "Faure points",
+    "Faure low-discrepancy",
+    "Faure set"
+   ],
+   "sub_kind": "quasi-Monte Carlo rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Hammersley point set",
+   "aliases": [
+    "Hammersley set",
+    "Hammersley sequence",
+    "Hammersley points"
+   ],
+   "sub_kind": "quasi-Monte Carlo rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Fibonacci lattice",
+   "aliases": [
+    "Fibonacci lattice rule",
+    "Fibonacci rule",
+    "Fibonacci points"
+   ],
+   "sub_kind": "quasi-Monte Carlo rules",
+   "depth": "deep"
+  },
+  {
+   "name": "Tanh–sinh quadrature",
+   "aliases": [
+    "tanh-sinh",
+    "double exponential quadrature",
+    "DE quadrature",
+    "Takahasi–Mori"
+   ],
+   "sub_kind": "adaptive and domain-specific named schemes",
+   "depth": "mid"
+  },
+  {
+   "name": "Adaptive Simpson's method",
+   "aliases": [
+    "adaptive Simpson",
+    "adaptive Simpson's rule",
+    "adaptive Simpson quadrature"
+   ],
+   "sub_kind": "adaptive and domain-specific named schemes",
+   "depth": "mid"
+  },
+  {
+   "name": "Filon quadrature",
+   "aliases": [
+    "Filon's method",
+    "Filon-type quadrature",
+    "Filon rule"
+   ],
+   "sub_kind": "adaptive and domain-specific named schemes",
+   "depth": "deep"
+  },
+  {
+   "name": "Levin method",
+   "aliases": [
+    "Levin collocation",
+    "Levin-type quadrature",
+    "Levin integration"
+   ],
+   "sub_kind": "adaptive and domain-specific named schemes",
+   "depth": "deep"
+  },
+  {
+   "name": "Exp–sinh quadrature",
+   "aliases": [
+    "exp-sinh",
+    "exp sinh quadrature",
+    "exponential-sinh quadrature"
+   ],
+   "sub_kind": "adaptive and domain-specific named schemes",
+   "depth": "deep"
+  },
+  {
+   "name": "Sinc quadrature",
+   "aliases": [
+    "sinc method",
+    "Sinc rule",
+    "sinc integration"
+   ],
+   "sub_kind": "adaptive and domain-specific named schemes",
+   "depth": "deep"
+  },
+  {
+   "name": "Ooura–Mori quadrature",
+   "aliases": [
+    "Ooura-Mori",
+    "Ooura double exponential",
+    "Ooura Fourier integral rule"
+   ],
+   "sub_kind": "adaptive and domain-specific named schemes",
+   "depth": "deep"
+  },
+  {
+   "name": "Gander–Gautschi adaptive Lobatto",
+   "aliases": [
+    "adaptive Lobatto",
+    "Gander-Gautschi",
+    "adaptlob"
+   ],
+   "sub_kind": "adaptive and domain-specific named schemes",
+   "depth": "deep"
+  }
+ ]
+}

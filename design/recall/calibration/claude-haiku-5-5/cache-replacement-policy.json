@@ -3,16 +3,16 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a cache replacement policy",
  "probe_size": 45,
- "head_how": "8 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "5 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "LRU",
   "LFU",
   "FIFO",
   "Random replacement",
-  "CLOCK",
-  "CAR",
   "RRIP",
-  "Mockingjay"
+  "NRU",
+  "Second chance",
+  "CAR"
  ],
  "head_missing": [],
  "share": 1.0,

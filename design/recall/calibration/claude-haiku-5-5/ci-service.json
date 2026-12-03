@@ -3,27 +3,19 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a continuous integration service",
  "probe_size": 54,
- "head_how": "14 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "3 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "GitHub Actions",
-  "Semaphore",
   "Jenkins",
   "Bamboo",
-  "Woodpecker CI",
-  "Tekton",
-  "Concourse",
-  "Dagger",
-  "Brigade",
-  "Kubernetes Prow",
-  "Zuul",
-  "Screwdriver",
-  "Mozilla Tinderbox",
-  "Pulse"
+  "Hudson",
+  "Hydra",
+  "CircleCI",
+  "CloudBees CI",
+  "TeamCity"
  ],
- "head_missing": [
-  "Screwdriver"
- ],
- "share": 0.929,
+ "head_missing": [],
+ "share": 1.0,
  "all_share": 0.926,
  "probe": [
   {

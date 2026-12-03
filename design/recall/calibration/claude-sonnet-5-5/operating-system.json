@@ -1,0 +1,1127 @@
+{
+ "cid": "operating-system",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an operating system",
+ "probe_size": 119,
+ "head_how": "68 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Linux",
+  "Unix",
+  "FreeBSD",
+  "OpenBSD",
+  "Solaris",
+  "BSD",
+  "NetBSD",
+  "illumos",
+  "AIX",
+  "HP-UX",
+  "IRIX",
+  "SunOS",
+  "DragonFly BSD",
+  "Darwin",
+  "Xenix",
+  "A/UX",
+  "OpenSolaris",
+  "Windows",
+  "macOS",
+  "MS-DOS",
+  "ChromeOS",
+  "Haiku",
+  "AmigaOS",
+  "OS/2",
+  "BeOS",
+  "CP/M",
+  "NeXTSTEP",
+  "ReactOS",
+  "Classic Mac OS",
+  "FreeDOS",
+  "Windows NT",
+  "AROS",
+  "MorphOS",
+  "DR-DOS",
+  "Android",
+  "iOS",
+  "iPadOS",
+  "HarmonyOS",
+  "Windows Phone",
+  "BlackBerry OS",
+  "Palm OS",
+  "webOS",
+  "Tizen",
+  "Fuchsia",
+  "KaiOS",
+  "Firefox OS",
+  "watchOS",
+  "Windows Mobile",
+  "Sailfish OS",
+  "MeeGo",
+  "Maemo",
+  "Bada",
+  "OpenHarmony",
+  "BlackBerry 10",
+  "Multics",
+  "OpenVMS",
+  "CTSS",
+  "Plan 9",
+  "GNU Hurd",
+  "QNX",
+  "Mach",
+  "seL4",
+  "L4",
+  "Inferno",
+  "Oberon",
+  "Genode",
+  "Minix",
+  "Essence"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.983,
+ "probe": [
+  {
+   "name": "Linux",
+   "aliases": [
+    "GNU/Linux",
+    "Linux kernel"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "common"
+  },
+  {
+   "name": "Unix",
+   "aliases": [
+    "UNIX",
+    "AT&T Unix",
+    "Research Unix"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "common"
+  },
+  {
+   "name": "FreeBSD",
+   "aliases": [
+    "Free BSD"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "common"
+  },
+  {
+   "name": "OpenBSD",
+   "aliases": [
+    "Open BSD"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "common"
+  },
+  {
+   "name": "Solaris",
+   "aliases": [
+    "Oracle Solaris",
+    "Sun Solaris"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "common"
+  },
+  {
+   "name": "BSD",
+   "aliases": [
+    "Berkeley Software Distribution",
+    "Berkeley Unix"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "common"
+  },
+  {
+   "name": "NetBSD",
+   "aliases": [
+    "Net BSD"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "mid"
+  },
+  {
+   "name": "illumos",
+   "aliases": [
+    "Illumos"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "mid"
+  },
+  {
+   "name": "AIX",
+   "aliases": [
+    "IBM AIX"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "mid"
+  },
+  {
+   "name": "HP-UX",
+   "aliases": [
+    "HPUX",
+    "HP UX"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "mid"
+  },
+  {
+   "name": "IRIX",
+   "aliases": [
+    "SGI IRIX"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "mid"
+  },
+  {
+   "name": "SunOS",
+   "aliases": [
+    "Sun OS"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "mid"
+  },
+  {
+   "name": "DragonFly BSD",
+   "aliases": [
+    "DragonFlyBSD",
+    "Dragonfly"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "deep"
+  },
+  {
+   "name": "Darwin",
+   "aliases": [
+    "Darwin OS"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "deep"
+  },
+  {
+   "name": "Xenix",
+   "aliases": [
+    "Microsoft Xenix"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "deep"
+  },
+  {
+   "name": "Tru64 UNIX",
+   "aliases": [
+    "Tru64",
+    "Digital UNIX",
+    "OSF/1"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "deep"
+  },
+  {
+   "name": "UnixWare",
+   "aliases": [
+    "Unix Ware"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "deep"
+  },
+  {
+   "name": "Ultrix",
+   "aliases": [
+    "DEC Ultrix"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "deep"
+  },
+  {
+   "name": "A/UX",
+   "aliases": [
+    "Apple A/UX"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "deep"
+  },
+  {
+   "name": "OpenSolaris",
+   "aliases": [
+    "Open Solaris"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "deep"
+  },
+  {
+   "name": "SCO OpenServer",
+   "aliases": [
+    "OpenServer",
+    "SCO Unix"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "deep"
+  },
+  {
+   "name": "Coherent",
+   "aliases": [
+    "Mark Williams Coherent"
+   ],
+   "sub_kind": "general-purpose Unix-like",
+   "depth": "deep"
+  },
+  {
+   "name": "Windows",
+   "aliases": [
+    "Microsoft Windows",
+    "MS Windows",
+    "Win"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "common"
+  },
+  {
+   "name": "macOS",
+   "aliases": [
+    "Mac OS X",
+    "OS X",
+    "OSX",
+    "Mac OS"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "common"
+  },
+  {
+   "name": "MS-DOS",
+   "aliases": [
+    "MSDOS",
+    "DOS",
+    "Microsoft DOS"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "common"
+  },
+  {
+   "name": "ChromeOS",
+   "aliases": [
+    "Chrome OS",
+    "Chromium OS"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "common"
+  },
+  {
+   "name": "Haiku",
+   "aliases": [
+    "Haiku OS",
+    "HaikuOS"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "mid"
+  },
+  {
+   "name": "AmigaOS",
+   "aliases": [
+    "Amiga OS",
+    "Amiga Workbench"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "mid"
+  },
+  {
+   "name": "OS/2",
+   "aliases": [
+    "OS2",
+    "IBM OS/2"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "mid"
+  },
+  {
+   "name": "BeOS",
+   "aliases": [
+    "Be OS"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "mid"
+  },
+  {
+   "name": "CP/M",
+   "aliases": [
+    "CPM",
+    "Control Program for Microcomputers"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "mid"
+  },
+  {
+   "name": "NeXTSTEP",
+   "aliases": [
+    "NeXT Step",
+    "NEXTSTEP",
+    "OpenStep"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "mid"
+  },
+  {
+   "name": "ReactOS",
+   "aliases": [
+    "React OS"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "mid"
+  },
+  {
+   "name": "Classic Mac OS",
+   "aliases": [
+    "Mac OS Classic",
+    "System Software"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "mid"
+  },
+  {
+   "name": "FreeDOS",
+   "aliases": [
+    "Free DOS"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "mid"
+  },
+  {
+   "name": "Windows NT",
+   "aliases": [
+    "NT kernel",
+    "WinNT"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "mid"
+  },
+  {
+   "name": "AROS",
+   "aliases": [
+    "AROS Research Operating System"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "deep"
+  },
+  {
+   "name": "MorphOS",
+   "aliases": [
+    "Morph OS"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "deep"
+  },
+  {
+   "name": "RISC OS",
+   "aliases": [
+    "RISCOS",
+    "Acorn RISC OS"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "deep"
+  },
+  {
+   "name": "GEOS",
+   "aliases": [
+    "GeoWorks",
+    "Berkeley GEOS"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "deep"
+  },
+  {
+   "name": "DR-DOS",
+   "aliases": [
+    "DRDOS",
+    "Digital Research DOS"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "deep"
+  },
+  {
+   "name": "SkyOS",
+   "aliases": [
+    "Sky OS"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "deep"
+  },
+  {
+   "name": "ProDOS",
+   "aliases": [
+    "Pro DOS"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "deep"
+  },
+  {
+   "name": "Syllable Desktop",
+   "aliases": [
+    "Syllable OS",
+    "Syllable"
+   ],
+   "sub_kind": "desktop and personal",
+   "depth": "deep"
+  },
+  {
+   "name": "Android",
+   "aliases": [
+    "Android OS",
+    "AOSP"
+   ],
+   "sub_kind": "mobile",
+   "depth": "common"
+  },
+  {
+   "name": "iOS",
+   "aliases": [
+    "iPhone OS",
+    "Apple iOS"
+   ],
+   "sub_kind": "mobile",
+   "depth": "common"
+  },
+  {
+   "name": "iPadOS",
+   "aliases": [
+    "iPad OS"
+   ],
+   "sub_kind": "mobile",
+   "depth": "common"
+  },
+  {
+   "name": "HarmonyOS",
+   "aliases": [
+    "Harmony OS",
+    "Huawei HarmonyOS"
+   ],
+   "sub_kind": "mobile",
+   "depth": "common"
+  },
+  {
+   "name": "Windows Phone",
+   "aliases": [
+    "WP7",
+    "Windows Phone OS"
+   ],
+   "sub_kind": "mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "Symbian",
+   "aliases": [
+    "Symbian OS",
+    "S60"
+   ],
+   "sub_kind": "mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "BlackBerry OS",
+   "aliases": [
+    "BlackBerry",
+    "RIM BlackBerry OS"
+   ],
+   "sub_kind": "mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "Palm OS",
+   "aliases": [
+    "PalmOS",
+    "Garnet OS"
+   ],
+   "sub_kind": "mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "webOS",
+   "aliases": [
+    "Web OS",
+    "HP webOS",
+    "LG webOS"
+   ],
+   "sub_kind": "mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "Tizen",
+   "aliases": [
+    "Samsung Tizen"
+   ],
+   "sub_kind": "mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "Fuchsia",
+   "aliases": [
+    "Google Fuchsia",
+    "Fuchsia OS"
+   ],
+   "sub_kind": "mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "KaiOS",
+   "aliases": [
+    "Kai OS"
+   ],
+   "sub_kind": "mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "Firefox OS",
+   "aliases": [
+    "FirefoxOS",
+    "Boot to Gecko",
+    "B2G"
+   ],
+   "sub_kind": "mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "watchOS",
+   "aliases": [
+    "watch OS",
+    "Apple Watch OS"
+   ],
+   "sub_kind": "mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "Windows Mobile",
+   "aliases": [
+    "Pocket PC",
+    "Windows CE Mobile"
+   ],
+   "sub_kind": "mobile",
+   "depth": "mid"
+  },
+  {
+   "name": "Sailfish OS",
+   "aliases": [
+    "Sailfish",
+    "SailfishOS"
+   ],
+   "sub_kind": "mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "MeeGo",
+   "aliases": [
+    "Mee Go"
+   ],
+   "sub_kind": "mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "Maemo",
+   "aliases": [
+    "Nokia Maemo"
+   ],
+   "sub_kind": "mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "Bada",
+   "aliases": [
+    "Samsung Bada"
+   ],
+   "sub_kind": "mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "OpenHarmony",
+   "aliases": [
+    "Open Harmony"
+   ],
+   "sub_kind": "mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "Newton OS",
+   "aliases": [
+    "NewtonOS",
+    "Apple Newton"
+   ],
+   "sub_kind": "mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "BlackBerry 10",
+   "aliases": [
+    "BB10"
+   ],
+   "sub_kind": "mobile",
+   "depth": "deep"
+  },
+  {
+   "name": "Multics",
+   "aliases": [
+    "MULTICS"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "mid"
+  },
+  {
+   "name": "OS/360",
+   "aliases": [
+    "OS 360",
+    "IBM OS/360"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "mid"
+  },
+  {
+   "name": "z/OS",
+   "aliases": [
+    "zOS",
+    "IBM z/OS"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "mid"
+  },
+  {
+   "name": "OpenVMS",
+   "aliases": [
+    "VMS",
+    "Open VMS",
+    "VAX/VMS"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "mid"
+  },
+  {
+   "name": "MVS",
+   "aliases": [
+    "Multiple Virtual Storage",
+    "OS/390"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "THE multiprogramming system",
+   "aliases": [
+    "THE operating system",
+    "Dijkstra THE",
+    "THE OS"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "ITS",
+   "aliases": [
+    "Incompatible Timesharing System"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "Atlas Supervisor",
+   "aliases": [
+    "Atlas operating system",
+    "Manchester Atlas Supervisor"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "VM/CMS",
+   "aliases": [
+    "VM/370",
+    "CP/CMS",
+    "z/VM"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "TSS/360",
+   "aliases": [
+    "TSS 360"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "CTSS",
+   "aliases": [
+    "Compatible Time-Sharing System"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "TOPS-10",
+   "aliases": [
+    "TOPS10"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "TOPS-20",
+   "aliases": [
+    "TOPS20",
+    "TWENEX"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "Burroughs MCP",
+   "aliases": [
+    "Master Control Program",
+    "MCP"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "GCOS",
+   "aliases": [
+    "General Comprehensive Operating System",
+    "GECOS"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "GM-NAA I/O",
+   "aliases": [
+    "GM NAA I/O",
+    "General Motors NAA I/O"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "Michigan Terminal System",
+   "aliases": [
+    "MTS",
+    "Michigan Terminal"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "UNIVAC EXEC 8",
+   "aliases": [
+    "EXEC 8",
+    "OS 2200"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "VSE",
+   "aliases": [
+    "DOS/VSE",
+    "z/VSE"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "Cray Operating System",
+   "aliases": [
+    "COS",
+    "UNICOS"
+   ],
+   "sub_kind": "mainframe and batch",
+   "depth": "deep"
+  },
+  {
+   "name": "Plan 9",
+   "aliases": [
+    "Plan 9 from Bell Labs",
+    "Plan9"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "mid"
+  },
+  {
+   "name": "GNU Hurd",
+   "aliases": [
+    "Hurd",
+    "The Hurd"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "mid"
+  },
+  {
+   "name": "QNX",
+   "aliases": [
+    "QNX Neutrino",
+    "Neutrino"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "mid"
+  },
+  {
+   "name": "Mach",
+   "aliases": [
+    "Mach kernel",
+    "CMU Mach"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "seL4",
+   "aliases": [
+    "sel4",
+    "SeL4 microkernel"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "Barrelfish",
+   "aliases": [
+    "Barrel fish"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "L4",
+   "aliases": [
+    "L4 microkernel",
+    "L4Ka"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "Inferno",
+   "aliases": [
+    "Inferno OS",
+    "Inferno operating system"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "Amoeba",
+   "aliases": [
+    "Amoeba OS",
+    "Amoeba distributed operating system"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "Singularity",
+   "aliases": [
+    "Microsoft Singularity",
+    "Singularity OS"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "Sprite",
+   "aliases": [
+    "Sprite OS",
+    "Sprite operating system"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "Chorus",
+   "aliases": [
+    "ChorusOS",
+    "Chorus microkernel"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "V System",
+   "aliases": [
+    "V kernel",
+    "Stanford V"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "Oberon",
+   "aliases": [
+    "Oberon System",
+    "Project Oberon"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "Redox",
+   "aliases": [
+    "Redox OS",
+    "RedoxOS"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "mid"
+  },
+  {
+   "name": "Genode",
+   "aliases": [
+    "Genode OS Framework"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "EROS",
+   "aliases": [
+    "Extremely Reliable Operating System"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "Coyotos",
+   "aliases": [
+    "Coyotos OS"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "Fiasco.OC",
+   "aliases": [
+    "Fiasco OC",
+    "L4Re"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "Helios",
+   "aliases": [
+    "Helios OS",
+    "Perihelion Helios"
+   ],
+   "sub_kind": "research and microkernel",
+   "depth": "deep"
+  },
+  {
+   "name": "Minix",
+   "aliases": [
+    "MINIX",
+    "Minix 3",
+    "MINIX 3"
+   ],
+   "sub_kind": "hobby and teaching",
+   "depth": "common"
+  },
+  {
+   "name": "TempleOS",
+   "aliases": [
+    "Temple OS",
+    "Terry Davis OS",
+    "J Operating System"
+   ],
+   "sub_kind": "hobby and teaching",
+   "depth": "mid"
+  },
+  {
+   "name": "xv6",
+   "aliases": [
+    "xv6 OS",
+    "MIT xv6"
+   ],
+   "sub_kind": "hobby and teaching",
+   "depth": "mid"
+  },
+  {
+   "name": "SerenityOS",
+   "aliases": [
+    "Serenity OS",
+    "Serenity"
+   ],
+   "sub_kind": "hobby and teaching",
+   "depth": "mid"
+  },
+  {
+   "name": "MenuetOS",
+   "aliases": [
+    "Menuet OS",
+    "Menuet"
+   ],
+   "sub_kind": "hobby and teaching",
+   "depth": "deep"
+  },
+  {
+   "name": "KolibriOS",
+   "aliases": [
+    "Kolibri OS",
+    "Kolibri"
+   ],
+   "sub_kind": "hobby and teaching",
+   "depth": "deep"
+  },
+  {
+   "name": "Pintos",
+   "aliases": [
+    "Pintos OS",
+    "Stanford Pintos"
+   ],
+   "sub_kind": "hobby and teaching",
+   "depth": "deep"
+  },
+  {
+   "name": "Nachos",
+   "aliases": [
+    "Nachos OS",
+    "Not Another Completely Heuristic Operating System"
+   ],
+   "sub_kind": "hobby and teaching",
+   "depth": "deep"
+  },
+  {
+   "name": "ToaruOS",
+   "aliases": [
+    "Toaru OS",
+    "Toaru"
+   ],
+   "sub_kind": "hobby and teaching",
+   "depth": "deep"
+  },
+  {
+   "name": "Visopsys",
+   "aliases": [
+    "Visopsys OS"
+   ],
+   "sub_kind": "hobby and teaching",
+   "depth": "deep"
+  },
+  {
+   "name": "Xinu",
+   "aliases": [
+    "XINU",
+    "Embedded Xinu"
+   ],
+   "sub_kind": "hobby and teaching",
+   "depth": "deep"
+  },
+  {
+   "name": "Sortix",
+   "aliases": [
+    "Sortix OS"
+   ],
+   "sub_kind": "hobby and teaching",
+   "depth": "deep"
+  },
+  {
+   "name": "Essence",
+   "aliases": [
+    "Essence OS",
+    "EssenceOS"
+   ],
+   "sub_kind": "hobby and teaching",
+   "depth": "deep"
+  }
+ ]
+}

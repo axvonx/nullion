@@ -1,0 +1,1063 @@
+{
+ "cid": "storage-engine",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a storage engine",
+ "probe_size": 122,
+ "head_how": "9 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "SQLite",
+  "LMDB",
+  "Gemini",
+  "RocksDB",
+  "Bigtable tablet server",
+  "BadgerDB value log",
+  "DuckDB",
+  "MMAPv1",
+  "Lucene"
+ ],
+ "head_missing": [
+  "Gemini",
+  "Bigtable tablet server",
+  "BadgerDB value log",
+  "DuckDB",
+  "MMAPv1",
+  "Lucene"
+ ],
+ "share": 0.333,
+ "all_share": 0.492,
+ "probe": [
+  {
+   "name": "InnoDB",
+   "aliases": [
+    "innodb engine"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "common"
+  },
+  {
+   "name": "SQLite",
+   "aliases": [
+    "sqlite3"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "common"
+  },
+  {
+   "name": "WiredTiger",
+   "aliases": [
+    "wired tiger"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "common"
+  },
+  {
+   "name": "LMDB",
+   "aliases": [
+    "Lightning Memory-Mapped Database",
+    "lightning mdb"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "common"
+  },
+  {
+   "name": "Berkeley DB",
+   "aliases": [
+    "BerkeleyDB",
+    "BDB",
+    "sleepycat"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "common"
+  },
+  {
+   "name": "BoltDB",
+   "aliases": [
+    "bolt",
+    "bbolt",
+    "etcd bbolt"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Tokyo Cabinet",
+   "aliases": [
+    "tokyocabinet"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "mid"
+  },
+  {
+   "name": "hamsterdb",
+   "aliases": [
+    "upscaledb",
+    "hamster db"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Btrieve",
+   "aliases": [
+    "pervasive btrieve"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "mid"
+  },
+  {
+   "name": "libmdbx",
+   "aliases": [
+    "mdbx"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "deep"
+  },
+  {
+   "name": "GDBM",
+   "aliases": [
+    "GNU dbm",
+    "gnu gdbm"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Gemini",
+   "aliases": [
+    "mysql gemini",
+    "nusphere gemini"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "deep"
+  },
+  {
+   "name": "InnoBase",
+   "aliases": [
+    "innobase oy"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "deep"
+  },
+  {
+   "name": "NDB",
+   "aliases": [
+    "NDBCLUSTER",
+    "ndb cluster"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "mid"
+  },
+  {
+   "name": "BDB",
+   "aliases": [
+    "mysql bdb",
+    "berkeleydb engine"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Jet Engine",
+   "aliases": [
+    "Microsoft Jet",
+    "Jet Database Engine",
+    "JET Blue"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "mid"
+  },
+  {
+   "name": "ESE",
+   "aliases": [
+    "Extensible Storage Engine",
+    "JET Blue ESE"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Xodus",
+   "aliases": [
+    "jetbrains xodus"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "deep"
+  },
+  {
+   "name": "MapDB",
+   "aliases": [
+    "map db"
+   ],
+   "sub_kind": "B-tree engines",
+   "depth": "deep"
+  },
+  {
+   "name": "RocksDB",
+   "aliases": [
+    "rocks db"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "common"
+  },
+  {
+   "name": "LevelDB",
+   "aliases": [
+    "level db"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "common"
+  },
+  {
+   "name": "Pebble",
+   "aliases": [
+    "cockroach pebble",
+    "pebbledb"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "common"
+  },
+  {
+   "name": "Badger",
+   "aliases": [
+    "BadgerDB",
+    "dgraph badger"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "common"
+  },
+  {
+   "name": "Vinyl",
+   "aliases": [
+    "tarantool vinyl"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Sophia",
+   "aliases": [
+    "sophia db",
+    "sophia engine"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "mid"
+  },
+  {
+   "name": "WiredTiger LSM",
+   "aliases": [
+    "wt lsm"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Titan",
+   "aliases": [
+    "tikv titan",
+    "titandb"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "deep"
+  },
+  {
+   "name": "HyperLevelDB",
+   "aliases": [
+    "hyper leveldb"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Speedb",
+   "aliases": [
+    "speedb db"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "deep"
+  },
+  {
+   "name": "BlobDB",
+   "aliases": [
+    "rocksdb blobdb",
+    "blob db"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "deep"
+  },
+  {
+   "name": "SlateDB",
+   "aliases": [
+    "slate db"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Fjall",
+   "aliases": [
+    "fjall lsm"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "deep"
+  },
+  {
+   "name": "BadgerDB",
+   "aliases": [
+    "badger db"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "deep"
+  },
+  {
+   "name": "MyRocks",
+   "aliases": [
+    "my rocks",
+    "rocksdb mysql"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "mid"
+  },
+  {
+   "name": "LSM-tree store LevelDB fork Basho eleveldb",
+   "aliases": [
+    "eleveldb"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Bigtable tablet server",
+   "aliases": [
+    "bigtable"
+   ],
+   "sub_kind": "LSM engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Bitcask",
+   "aliases": [
+    "riak bitcask"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "common"
+  },
+  {
+   "name": "Kyoto Cabinet",
+   "aliases": [
+    "kyotocabinet",
+    "kyoto"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "mid"
+  },
+  {
+   "name": "HaloDB",
+   "aliases": [
+    "halo db"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "deep"
+  },
+  {
+   "name": "SkimpyStash",
+   "aliases": [
+    "skimpy stash"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Sled",
+   "aliases": [
+    "sled db",
+    "sled embedded"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "mid"
+  },
+  {
+   "name": "FASTER",
+   "aliases": [
+    "microsoft faster",
+    "faster kv"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Memory",
+   "aliases": [
+    "MEMORY engine",
+    "Heap",
+    "mysql heap"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "mid"
+  },
+  {
+   "name": "BadgerDB value log",
+   "aliases": [
+    "vlog"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Cask",
+   "aliases": [
+    "cask store"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "deep"
+  },
+  {
+   "name": "FlashStore",
+   "aliases": [
+    "flash store"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "deep"
+  },
+  {
+   "name": "BitcaskDB",
+   "aliases": [
+    "bitcask db"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Redis Dict",
+   "aliases": [
+    "redis hash store"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "deep"
+  },
+  {
+   "name": "CDB",
+   "aliases": [
+    "constant database",
+    "tinycdb"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "deep"
+  },
+  {
+   "name": "DBM",
+   "aliases": [
+    "dbm database",
+    "ndbm"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "mid"
+  },
+  {
+   "name": "SDBM",
+   "aliases": [
+    "sdbm database"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Redb",
+   "aliases": [
+    "redb"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Riak LevelDB backend",
+   "aliases": [
+    "riak leveldb"
+   ],
+   "sub_kind": "Log-structured and hash engines",
+   "depth": "deep"
+  },
+  {
+   "name": "TokuDB",
+   "aliases": [
+    "toku db",
+    "tokudb engine"
+   ],
+   "sub_kind": "Fractal and buffered-tree engines",
+   "depth": "mid"
+  },
+  {
+   "name": "TokuFT",
+   "aliases": [
+    "toku ft",
+    "fractal tree index"
+   ],
+   "sub_kind": "Fractal and buffered-tree engines",
+   "depth": "deep"
+  },
+  {
+   "name": "PerconaFT",
+   "aliases": [
+    "percona ft"
+   ],
+   "sub_kind": "Fractal and buffered-tree engines",
+   "depth": "deep"
+  },
+  {
+   "name": "TokuMX",
+   "aliases": [
+    "toku mx"
+   ],
+   "sub_kind": "Fractal and buffered-tree engines",
+   "depth": "deep"
+  },
+  {
+   "name": "BetrFS",
+   "aliases": [
+    "betr fs"
+   ],
+   "sub_kind": "Fractal and buffered-tree engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Tokutek Fractal Tree",
+   "aliases": [
+    "tokutek"
+   ],
+   "sub_kind": "Fractal and buffered-tree engines",
+   "depth": "deep"
+  },
+  {
+   "name": "ft-index",
+   "aliases": [
+    "ft index"
+   ],
+   "sub_kind": "Fractal and buffered-tree engines",
+   "depth": "deep"
+  },
+  {
+   "name": "MyISAM",
+   "aliases": [
+    "my isam",
+    "myisam engine"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "common"
+  },
+  {
+   "name": "Aria",
+   "aliases": [
+    "maria engine",
+    "mariadb aria"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "mid"
+  },
+  {
+   "name": "CSV",
+   "aliases": [
+    "csv engine",
+    "csv storage engine"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "mid"
+  },
+  {
+   "name": "ARCHIVE",
+   "aliases": [
+    "archive engine"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "mid"
+  },
+  {
+   "name": "BLACKHOLE",
+   "aliases": [
+    "blackhole engine"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "mid"
+  },
+  {
+   "name": "FEDERATED",
+   "aliases": [
+    "federated engine",
+    "federatedx"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "mid"
+  },
+  {
+   "name": "MERGE",
+   "aliases": [
+    "merge engine",
+    "mrg_myisam"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "deep"
+  },
+  {
+   "name": "XtraDB",
+   "aliases": [
+    "xtra db",
+    "percona xtradb"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Spider",
+   "aliases": [
+    "spider engine"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "deep"
+  },
+  {
+   "name": "CONNECT",
+   "aliases": [
+    "connect engine"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Mroonga",
+   "aliases": [
+    "groonga mysql"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "deep"
+  },
+  {
+   "name": "ColumnStore",
+   "aliases": [
+    "mariadb columnstore",
+    "infinidb"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Falcon",
+   "aliases": [
+    "falcon engine"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Maria",
+   "aliases": [
+    "maria storage engine"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "deep"
+  },
+  {
+   "name": "PBXT",
+   "aliases": [
+    "primebase xt"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Infobright",
+   "aliases": [
+    "brighthouse"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "deep"
+  },
+  {
+   "name": "SQLite engine",
+   "aliases": [
+    "sqlite storage engine mariadb"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "deep"
+  },
+  {
+   "name": "OQGRAPH",
+   "aliases": [
+    "oqgraph engine"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "deep"
+  },
+  {
+   "name": "SEQUENCE",
+   "aliases": [
+    "sequence engine"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "deep"
+  },
+  {
+   "name": "ISAM",
+   "aliases": [
+    "indexed sequential access method"
+   ],
+   "sub_kind": "Pluggable MySQL engines",
+   "depth": "mid"
+  },
+  {
+   "name": "heap",
+   "aliases": [
+    "postgres heap",
+    "heapam",
+    "PostgreSQL heap"
+   ],
+   "sub_kind": "Table access methods",
+   "depth": "mid"
+  },
+  {
+   "name": "zheap",
+   "aliases": [
+    "z heap"
+   ],
+   "sub_kind": "Table access methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Citus columnar",
+   "aliases": [
+    "citus columnar engine",
+    "cstore_fdw"
+   ],
+   "sub_kind": "Table access methods",
+   "depth": "deep"
+  },
+  {
+   "name": "OrioleDB",
+   "aliases": [
+    "oriole db",
+    "oriole"
+   ],
+   "sub_kind": "Table access methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Hydra columnar",
+   "aliases": [
+    "hydra"
+   ],
+   "sub_kind": "Table access methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Neon storage",
+   "aliases": [
+    "neon pageserver"
+   ],
+   "sub_kind": "Table access methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Postgres-XL",
+   "aliases": [
+    "postgres xl"
+   ],
+   "sub_kind": "Table access methods",
+   "depth": "deep"
+  },
+  {
+   "name": "POSTGRES storage manager",
+   "aliases": [
+    "inversion",
+    "pg storage manager"
+   ],
+   "sub_kind": "Table access methods",
+   "depth": "deep"
+  },
+  {
+   "name": "blackhole_am",
+   "aliases": [
+    "blackhole am"
+   ],
+   "sub_kind": "Table access methods",
+   "depth": "deep"
+  },
+  {
+   "name": "MergeTree",
+   "aliases": [
+    "ClickHouse MergeTree",
+    "merge tree"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "mid"
+  },
+  {
+   "name": "TSM",
+   "aliases": [
+    "InfluxDB TSM",
+    "time-structured merge tree",
+    "tsm engine"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Gorilla",
+   "aliases": [
+    "facebook gorilla"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "mid"
+  },
+  {
+   "name": "TSI",
+   "aliases": [
+    "time series index",
+    "influx tsi"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "deep"
+  },
+  {
+   "name": "IOx",
+   "aliases": [
+    "influxdb iox",
+    "influx iox"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "deep"
+  },
+  {
+   "name": "C-Store",
+   "aliases": [
+    "cstore",
+    "c store"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Vertica ROS",
+   "aliases": [
+    "read optimized store"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Kudu",
+   "aliases": [
+    "apache kudu"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Druid segments",
+   "aliases": [
+    "druid segment"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Prometheus TSDB",
+   "aliases": [
+    "prometheus tsdb",
+    "tsdb"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Whisper",
+   "aliases": [
+    "graphite whisper"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "deep"
+  },
+  {
+   "name": "RRDtool",
+   "aliases": [
+    "rrd",
+    "round robin database"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "mid"
+  },
+  {
+   "name": "MonetDB",
+   "aliases": [
+    "monet db"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "mid"
+  },
+  {
+   "name": "DuckDB",
+   "aliases": [
+    "duck db"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "mid"
+  },
+  {
+   "name": "VictoriaMetrics",
+   "aliases": [
+    "victoria metrics"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Parquet engine Velox",
+   "aliases": [
+    "velox"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Cassandra storage engine",
+   "aliases": [
+    "cassandra engine"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "deep"
+  },
+  {
+   "name": "BTrDB",
+   "aliases": [
+    "berkeley tree database"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Akumuli",
+   "aliases": [
+    "akumuli tsdb"
+   ],
+   "sub_kind": "Columnar and time-series engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Neo4j native store",
+   "aliases": [
+    "neo4j store",
+    "neostore",
+    "neo4j native"
+   ],
+   "sub_kind": "Graph and document stores' native engines",
+   "depth": "mid"
+  },
+  {
+   "name": "ForestDB",
+   "aliases": [
+    "forest db",
+    "couchbase forestdb"
+   ],
+   "sub_kind": "Graph and document stores' native engines",
+   "depth": "mid"
+  },
+  {
+   "name": "MMAPv1",
+   "aliases": [
+    "mmap v1",
+    "mongodb mmapv1",
+    "mmap"
+   ],
+   "sub_kind": "Graph and document stores' native engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Couchstore",
+   "aliases": [
+    "couch store"
+   ],
+   "sub_kind": "Graph and document stores' native engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Magma",
+   "aliases": [
+    "couchbase magma"
+   ],
+   "sub_kind": "Graph and document stores' native engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Nitro",
+   "aliases": [
+    "couchbase nitro"
+   ],
+   "sub_kind": "Graph and document stores' native engines",
+   "depth": "deep"
+  },
+  {
+   "name": "RocksDB MongoRocks",
+   "aliases": [
+    "mongorocks",
+    "mongo rocks"
+   ],
+   "sub_kind": "Graph and document stores' native engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Sanakirja",
+   "aliases": [
+    "sanakirja db"
+   ],
+   "sub_kind": "Graph and document stores' native engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Titan graph backends",
+   "aliases": [
+    "janusgraph backend"
+   ],
+   "sub_kind": "Graph and document stores' native engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Bw-Tree",
+   "aliases": [
+    "bwtree",
+    "hekaton bw-tree"
+   ],
+   "sub_kind": "Graph and document stores' native engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Hekaton",
+   "aliases": [
+    "sql server hekaton",
+    "in-memory oltp"
+   ],
+   "sub_kind": "Graph and document stores' native engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Sparksee",
+   "aliases": [
+    "dex graph"
+   ],
+   "sub_kind": "Graph and document stores' native engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Lucene",
+   "aliases": [
+    "apache lucene"
+   ],
+   "sub_kind": "Graph and document stores' native engines",
+   "depth": "mid"
+  },
+  {
+   "name": "CouchDB B-tree",
+   "aliases": [
+    "couchdb btree",
+    "couch_btree"
+   ],
+   "sub_kind": "Graph and document stores' native engines",
+   "depth": "deep"
+  }
+ ]
+}

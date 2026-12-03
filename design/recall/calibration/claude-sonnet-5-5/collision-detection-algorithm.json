@@ -1,0 +1,589 @@
+{
+ "cid": "collision-detection-algorithm",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a collision detection algorithm",
+ "probe_size": 57,
+ "head_how": "11 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Quadtree",
+  "Octree",
+  "Spatial hash",
+  "k-d tree",
+  "Bounding volume hierarchy",
+  "BSP tree",
+  "R-tree",
+  "GJK",
+  "SWIFT",
+  "PQP",
+  "Continuous collision detection"
+ ],
+ "head_missing": [
+  "R-tree",
+  "PQP",
+  "Continuous collision detection"
+ ],
+ "share": 0.727,
+ "all_share": 0.649,
+ "probe": [
+  {
+   "name": "Quadtree",
+   "aliases": [
+    "quad tree",
+    "quad-tree"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "common"
+  },
+  {
+   "name": "Octree",
+   "aliases": [
+    "oct-tree",
+    "oct tree"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "common"
+  },
+  {
+   "name": "Uniform grid",
+   "aliases": [
+    "grid",
+    "spatial grid",
+    "regular grid",
+    "grid partitioning"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "common"
+  },
+  {
+   "name": "Spatial hash",
+   "aliases": [
+    "spatial hashing",
+    "spatial hash grid",
+    "hash grid"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "common"
+  },
+  {
+   "name": "k-d tree",
+   "aliases": [
+    "kd-tree",
+    "kd tree",
+    "k-dimensional tree",
+    "kdtree"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "common"
+  },
+  {
+   "name": "Bounding volume hierarchy",
+   "aliases": [
+    "BVH",
+    "bounding volume tree",
+    "BV hierarchy"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "common"
+  },
+  {
+   "name": "AABB tree",
+   "aliases": [
+    "dynamic AABB tree",
+    "Box2D dynamic tree",
+    "dynamic tree",
+    "AABB hierarchy"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "common"
+  },
+  {
+   "name": "BSP tree",
+   "aliases": [
+    "binary space partitioning",
+    "binary space partition",
+    "BSP"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "common"
+  },
+  {
+   "name": "R-tree",
+   "aliases": [
+    "R tree",
+    "rtree"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "mid"
+  },
+  {
+   "name": "Cell list",
+   "aliases": [
+    "cell linked list",
+    "linked-cell method",
+    "linked cell list",
+    "cell lists"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "mid"
+  },
+  {
+   "name": "Hierarchical grid",
+   "aliases": [
+    "hgrid",
+    "hierarchical spatial hash",
+    "multi-level grid"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "mid"
+  },
+  {
+   "name": "Sphere tree",
+   "aliases": [
+    "bounding sphere hierarchy",
+    "sphere hierarchy"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "mid"
+  },
+  {
+   "name": "Loose octree",
+   "aliases": [
+    "loose quadtree",
+    "loose tree"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "deep"
+  },
+  {
+   "name": "Verlet list",
+   "aliases": [
+    "neighbor list",
+    "neighbour list",
+    "Verlet neighbor list"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "deep"
+  },
+  {
+   "name": "Linear BVH",
+   "aliases": [
+    "LBVH",
+    "linear bounding volume hierarchy"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "deep"
+  },
+  {
+   "name": "Optimized spatial hashing",
+   "aliases": [
+    "Teschner spatial hashing",
+    "Teschner hashing"
+   ],
+   "sub_kind": "Broad-phase partitioning",
+   "depth": "deep"
+  },
+  {
+   "name": "Sweep and prune",
+   "aliases": [
+    "sort and sweep",
+    "sort-and-sweep",
+    "SAP",
+    "sweep & prune"
+   ],
+   "sub_kind": "Sweep methods",
+   "depth": "common"
+  },
+  {
+   "name": "I-COLLIDE",
+   "aliases": [
+    "icollide",
+    "I COLLIDE"
+   ],
+   "sub_kind": "Sweep methods",
+   "depth": "mid"
+  },
+  {
+   "name": "Bentley–Ottmann algorithm",
+   "aliases": [
+    "Bentley-Ottmann",
+    "Bentley Ottmann",
+    "sweep line algorithm",
+    "plane sweep"
+   ],
+   "sub_kind": "Sweep methods",
+   "depth": "mid"
+  },
+  {
+   "name": "Multi-SAP",
+   "aliases": [
+    "multi sweep and prune",
+    "multiple SAP",
+    "multi-box pruning"
+   ],
+   "sub_kind": "Sweep methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Box pruning",
+   "aliases": [
+    "box pruning algorithm",
+    "Terdiman box pruning"
+   ],
+   "sub_kind": "Sweep methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Shamos–Hoey algorithm",
+   "aliases": [
+    "Shamos-Hoey",
+    "Shamos Hoey"
+   ],
+   "sub_kind": "Sweep methods",
+   "depth": "deep"
+  },
+  {
+   "name": "GJK",
+   "aliases": [
+    "Gilbert–Johnson–Keerthi",
+    "Gilbert-Johnson-Keerthi",
+    "GJK algorithm",
+    "Gilbert Johnson Keerthi"
+   ],
+   "sub_kind": "Convex narrow phase",
+   "depth": "common"
+  },
+  {
+   "name": "EPA",
+   "aliases": [
+    "expanding polytope algorithm",
+    "expanding polytope"
+   ],
+   "sub_kind": "Convex narrow phase",
+   "depth": "common"
+  },
+  {
+   "name": "MPR",
+   "aliases": [
+    "Minkowski portal refinement",
+    "XenoCollide",
+    "Minkowski portal"
+   ],
+   "sub_kind": "Convex narrow phase",
+   "depth": "mid"
+  },
+  {
+   "name": "Cameron's enhanced GJK",
+   "aliases": [
+    "enhanced GJK",
+    "Cameron GJK",
+    "Cameron enhanced GJK"
+   ],
+   "sub_kind": "Convex narrow phase",
+   "depth": "deep"
+  },
+  {
+   "name": "Nesterov-accelerated GJK",
+   "aliases": [
+    "accelerated GJK",
+    "Nesterov GJK",
+    "Nesterov accelerated GJK"
+   ],
+   "sub_kind": "Convex narrow phase",
+   "depth": "deep"
+  },
+  {
+   "name": "Chung–Wang separating vector",
+   "aliases": [
+    "Chung-Wang",
+    "Chung Wang algorithm",
+    "separating vector algorithm"
+   ],
+   "sub_kind": "Convex narrow phase",
+   "depth": "deep"
+  },
+  {
+   "name": "Separating axis theorem",
+   "aliases": [
+    "SAT",
+    "separating axis test",
+    "separating axis",
+    "SAT collision"
+   ],
+   "sub_kind": "Separating-axis tests",
+   "depth": "common"
+  },
+  {
+   "name": "Hyperplane separation theorem",
+   "aliases": [
+    "separating hyperplane theorem",
+    "separating hyperplane"
+   ],
+   "sub_kind": "Separating-axis tests",
+   "depth": "mid"
+  },
+  {
+   "name": "OBB tree",
+   "aliases": [
+    "OBBTree",
+    "oriented bounding box tree",
+    "oriented bounding box hierarchy"
+   ],
+   "sub_kind": "Separating-axis tests",
+   "depth": "mid"
+  },
+  {
+   "name": "k-DOP tree",
+   "aliases": [
+    "k-DOP",
+    "kdop",
+    "discrete oriented polytope",
+    "DOP tree"
+   ],
+   "sub_kind": "Separating-axis tests",
+   "depth": "mid"
+  },
+  {
+   "name": "Rotating calipers",
+   "aliases": [
+    "rotating callipers",
+    "rotating caliper"
+   ],
+   "sub_kind": "Separating-axis tests",
+   "depth": "mid"
+  },
+  {
+   "name": "Gottschalk OBB overlap test",
+   "aliases": [
+    "OBB-OBB test",
+    "OBB overlap test",
+    "oriented bounding box overlap"
+   ],
+   "sub_kind": "Separating-axis tests",
+   "depth": "deep"
+  },
+  {
+   "name": "Lin–Canny",
+   "aliases": [
+    "Lin-Canny",
+    "Lin Canny closest features",
+    "closest features algorithm",
+    "Lin-Canny algorithm"
+   ],
+   "sub_kind": "Feature-based tracking",
+   "depth": "mid"
+  },
+  {
+   "name": "V-Clip",
+   "aliases": [
+    "vclip",
+    "Voronoi clip",
+    "Voronoi-clip",
+    "Voronoi clipping"
+   ],
+   "sub_kind": "Feature-based tracking",
+   "depth": "mid"
+  },
+  {
+   "name": "SWIFT",
+   "aliases": [
+    "SWIFT++",
+    "SWIFT collision library"
+   ],
+   "sub_kind": "Feature-based tracking",
+   "depth": "deep"
+  },
+  {
+   "name": "Möller triangle–triangle test",
+   "aliases": [
+    "Möller triangle-triangle intersection",
+    "Moller triangle triangle",
+    "Tomas Möller triangle test",
+    "Moller triangle test"
+   ],
+   "sub_kind": "Mesh and triangle tests",
+   "depth": "common"
+  },
+  {
+   "name": "RAPID",
+   "aliases": [
+    "RAPID collision",
+    "robust and accurate polygon interference detection"
+   ],
+   "sub_kind": "Mesh and triangle tests",
+   "depth": "mid"
+  },
+  {
+   "name": "V-COLLIDE",
+   "aliases": [
+    "VCOLLIDE",
+    "V COLLIDE"
+   ],
+   "sub_kind": "Mesh and triangle tests",
+   "depth": "mid"
+  },
+  {
+   "name": "Signed distance field collision",
+   "aliases": [
+    "SDF collision",
+    "distance field collision",
+    "signed distance field"
+   ],
+   "sub_kind": "Mesh and triangle tests",
+   "depth": "mid"
+  },
+  {
+   "name": "PQP",
+   "aliases": [
+    "Proximity Query Package"
+   ],
+   "sub_kind": "Mesh and triangle tests",
+   "depth": "deep"
+  },
+  {
+   "name": "Devillers–Guigue triangle test",
+   "aliases": [
+    "Guigue-Devillers",
+    "Devillers-Guigue",
+    "Guigue Devillers"
+   ],
+   "sub_kind": "Mesh and triangle tests",
+   "depth": "deep"
+  },
+  {
+   "name": "CULLIDE",
+   "aliases": [
+    "GPU collision culling"
+   ],
+   "sub_kind": "Mesh and triangle tests",
+   "depth": "deep"
+  },
+  {
+   "name": "Voxmap-PointShell",
+   "aliases": [
+    "VPS",
+    "voxmap pointshell",
+    "voxmap point shell"
+   ],
+   "sub_kind": "Mesh and triangle tests",
+   "depth": "deep"
+  },
+  {
+   "name": "Continuous collision detection",
+   "aliases": [
+    "CCD",
+    "continuous collision",
+    "continuous collision test"
+   ],
+   "sub_kind": "Continuous collision detection",
+   "depth": "common"
+  },
+  {
+   "name": "Swept AABB",
+   "aliases": [
+    "swept AABB test",
+    "swept AABB collision",
+    "swept bounding box"
+   ],
+   "sub_kind": "Continuous collision detection",
+   "depth": "mid"
+  },
+  {
+   "name": "Conservative advancement",
+   "aliases": [
+    "Mirtich conservative advancement",
+    "conservative advancement algorithm"
+   ],
+   "sub_kind": "Continuous collision detection",
+   "depth": "mid"
+  },
+  {
+   "name": "Time of impact",
+   "aliases": [
+    "TOI",
+    "time-of-impact",
+    "TOI solver"
+   ],
+   "sub_kind": "Continuous collision detection",
+   "depth": "mid"
+  },
+  {
+   "name": "Speculative contacts",
+   "aliases": [
+    "speculative collision",
+    "speculative CCD",
+    "speculative contact"
+   ],
+   "sub_kind": "Continuous collision detection",
+   "depth": "mid"
+  },
+  {
+   "name": "Bridson continuous collision",
+   "aliases": [
+    "Bridson CCD",
+    "Bridson robust collision",
+    "robust treatment of collisions"
+   ],
+   "sub_kind": "Continuous collision detection",
+   "depth": "deep"
+  },
+  {
+   "name": "Tight-Inclusion CCD",
+   "aliases": [
+    "Tight Inclusion",
+    "tight-inclusion continuous collision detection"
+   ],
+   "sub_kind": "Continuous collision detection",
+   "depth": "deep"
+  },
+  {
+   "name": "Kinetic data structure",
+   "aliases": [
+    "KDS",
+    "kinetic collision detection",
+    "kinetic data structures"
+   ],
+   "sub_kind": "Continuous collision detection",
+   "depth": "deep"
+  },
+  {
+   "name": "Dobkin–Kirkpatrick hierarchy",
+   "aliases": [
+    "Dobkin-Kirkpatrick",
+    "Kirkpatrick hierarchy",
+    "DK hierarchy",
+    "Dobkin Kirkpatrick"
+   ],
+   "sub_kind": "Hierarchical polyhedral point location",
+   "depth": "deep"
+  },
+  {
+   "name": "Muller–Preparata algorithm",
+   "aliases": [
+    "Muller-Preparata",
+    "Muller Preparata"
+   ],
+   "sub_kind": "Hierarchical polyhedral point location",
+   "depth": "deep"
+  },
+  {
+   "name": "Chazelle–Dobkin intersection detection",
+   "aliases": [
+    "Chazelle-Dobkin",
+    "Chazelle Dobkin",
+    "detection is easier than computation"
+   ],
+   "sub_kind": "Hierarchical polyhedral point location",
+   "depth": "deep"
+  },
+  {
+   "name": "O'Rourke convex polygon intersection",
+   "aliases": [
+    "O'Rourke Chien Olson Naddor",
+    "ORourke convex polygon intersection",
+    "O'Rourke algorithm"
+   ],
+   "sub_kind": "Hierarchical polyhedral point location",
+   "depth": "deep"
+  }
+ ]
+}

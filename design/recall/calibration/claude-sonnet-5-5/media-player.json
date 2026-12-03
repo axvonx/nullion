@@ -1,0 +1,579 @@
+{
+ "cid": "media-player",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a media player",
+ "probe_size": 63,
+ "head_how": "14 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "foobar2000",
+  "Winamp",
+  "iTunes",
+  "AIMP",
+  "VLC",
+  "Windows Media Player",
+  "QuickTime Player",
+  "mpv",
+  "PotPlayer",
+  "ogg123",
+  "ffplay",
+  "Kodi",
+  "XBMC",
+  "Windows Media Center"
+ ],
+ "head_missing": [
+  "ffplay"
+ ],
+ "share": 0.929,
+ "all_share": 0.905,
+ "probe": [
+  {
+   "name": "foobar2000",
+   "aliases": [
+    "foobar",
+    "foobar 2000"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "common"
+  },
+  {
+   "name": "Winamp",
+   "aliases": [
+    "Nullsoft Winamp",
+    "wanamp"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "common"
+  },
+  {
+   "name": "iTunes",
+   "aliases": [
+    "Apple Music app",
+    "Music app",
+    "apple itunes"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "common"
+  },
+  {
+   "name": "Audacious",
+   "aliases": [
+    "Audacious player"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "common"
+  },
+  {
+   "name": "Amarok",
+   "aliases": [
+    "Amarok player",
+    "KDE Amarok"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "common"
+  },
+  {
+   "name": "Rhythmbox",
+   "aliases": [
+    "rhythm box"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "common"
+  },
+  {
+   "name": "Banshee",
+   "aliases": [
+    "Banshee media player"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "mid"
+  },
+  {
+   "name": "Clementine",
+   "aliases": [
+    "Clementine player",
+    "Clementine music player"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "mid"
+  },
+  {
+   "name": "MusicBee",
+   "aliases": [
+    "music bee"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "mid"
+  },
+  {
+   "name": "AIMP",
+   "aliases": [
+    "AIMP player",
+    "Artem Izmaylov Media Player"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "mid"
+  },
+  {
+   "name": "XMMS",
+   "aliases": [
+    "X Multimedia System",
+    "X11MultiMedia System"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "mid"
+  },
+  {
+   "name": "DeaDBeeF",
+   "aliases": [
+    "deadbeef",
+    "DeaDBeeF player"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "mid"
+  },
+  {
+   "name": "Qmmp",
+   "aliases": [
+    "Qt-based Multimedia Player"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "deep"
+  },
+  {
+   "name": "Exaile",
+   "aliases": [
+    "Exaile player"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "deep"
+  },
+  {
+   "name": "Sonique",
+   "aliases": [
+    "Sonique player"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "deep"
+  },
+  {
+   "name": "MusicMatch Jukebox",
+   "aliases": [
+    "MusicMatch",
+    "Musicmatch Jukebox"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "deep"
+  },
+  {
+   "name": "FreeAmp",
+   "aliases": [
+    "Free Amp",
+    "Zinf"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "deep"
+  },
+  {
+   "name": "Guayadeque",
+   "aliases": [
+    "Guayadeque Music Player"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "deep"
+  },
+  {
+   "name": "Cog",
+   "aliases": [
+    "Cog audio player",
+    "Cog player"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "deep"
+  },
+  {
+   "name": "Nightingale",
+   "aliases": [
+    "Nightingale player",
+    "Songbird"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "deep"
+  },
+  {
+   "name": "JuK",
+   "aliases": [
+    "KDE JuK"
+   ],
+   "sub_kind": "desktop audio players",
+   "depth": "deep"
+  },
+  {
+   "name": "VLC",
+   "aliases": [
+    "VLC media player",
+    "VideoLAN",
+    "VideoLAN Client",
+    "vlc player"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "common"
+  },
+  {
+   "name": "Windows Media Player",
+   "aliases": [
+    "WMP",
+    "media player windows"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "common"
+  },
+  {
+   "name": "QuickTime Player",
+   "aliases": [
+    "QuickTime",
+    "Apple QuickTime"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "common"
+  },
+  {
+   "name": "RealPlayer",
+   "aliases": [
+    "Real Player",
+    "RealMedia player",
+    "RealNetworks RealPlayer"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "common"
+  },
+  {
+   "name": "MPC-HC",
+   "aliases": [
+    "Media Player Classic",
+    "Media Player Classic Home Cinema",
+    "MPC"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "common"
+  },
+  {
+   "name": "MPlayer",
+   "aliases": [
+    "mplayer"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "common"
+  },
+  {
+   "name": "mpv",
+   "aliases": [
+    "mpv player",
+    "mpv media player"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "common"
+  },
+  {
+   "name": "Totem",
+   "aliases": [
+    "GNOME Totem",
+    "Totem movie player"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "common"
+  },
+  {
+   "name": "SMPlayer",
+   "aliases": [
+    "SM Player"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "mid"
+  },
+  {
+   "name": "GNOME Videos",
+   "aliases": [
+    "Gnome Video",
+    "Videos GNOME"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "mid"
+  },
+  {
+   "name": "PotPlayer",
+   "aliases": [
+    "Pot Player",
+    "Daum PotPlayer"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "mid"
+  },
+  {
+   "name": "KMPlayer",
+   "aliases": [
+    "KM Player",
+    "The KMPlayer"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "mid"
+  },
+  {
+   "name": "IINA",
+   "aliases": [
+    "IINA player"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "mid"
+  },
+  {
+   "name": "Zoom Player",
+   "aliases": [
+    "ZoomPlayer"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "deep"
+  },
+  {
+   "name": "BSPlayer",
+   "aliases": [
+    "BS.Player",
+    "BS Player"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "deep"
+  },
+  {
+   "name": "xine",
+   "aliases": [
+    "xine player",
+    "xine-ui"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "deep"
+  },
+  {
+   "name": "Kaffeine",
+   "aliases": [
+    "KDE Kaffeine"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "deep"
+  },
+  {
+   "name": "Dragon Player",
+   "aliases": [
+    "KDE Dragon Player",
+    "Dragon media player"
+   ],
+   "sub_kind": "desktop video players",
+   "depth": "deep"
+  },
+  {
+   "name": "cmus",
+   "aliases": [
+    "C* Music Player",
+    "cmus player"
+   ],
+   "sub_kind": "terminal players",
+   "depth": "mid"
+  },
+  {
+   "name": "moc",
+   "aliases": [
+    "mocp",
+    "Music On Console"
+   ],
+   "sub_kind": "terminal players",
+   "depth": "mid"
+  },
+  {
+   "name": "mpg123",
+   "aliases": [
+    "mpg 123"
+   ],
+   "sub_kind": "terminal players",
+   "depth": "mid"
+  },
+  {
+   "name": "ogg123",
+   "aliases": [
+    "vorbis-tools ogg123"
+   ],
+   "sub_kind": "terminal players",
+   "depth": "deep"
+  },
+  {
+   "name": "mpg321",
+   "aliases": [
+    "mpg 321"
+   ],
+   "sub_kind": "terminal players",
+   "depth": "deep"
+  },
+  {
+   "name": "madplay",
+   "aliases": [
+    "MAD player"
+   ],
+   "sub_kind": "terminal players",
+   "depth": "deep"
+  },
+  {
+   "name": "musikcube",
+   "aliases": [
+    "musik cube"
+   ],
+   "sub_kind": "terminal players",
+   "depth": "deep"
+  },
+  {
+   "name": "mp3blaster",
+   "aliases": [
+    "mp3 blaster"
+   ],
+   "sub_kind": "terminal players",
+   "depth": "deep"
+  },
+  {
+   "name": "herrie",
+   "aliases": [
+    "Herrie player"
+   ],
+   "sub_kind": "terminal players",
+   "depth": "deep"
+  },
+  {
+   "name": "ffplay",
+   "aliases": [
+    "FFplay",
+    "ffmpeg player"
+   ],
+   "sub_kind": "terminal players",
+   "depth": "deep"
+  },
+  {
+   "name": "alsaplayer",
+   "aliases": [
+    "ALSA Player",
+    "AlsaPlayer"
+   ],
+   "sub_kind": "terminal players",
+   "depth": "deep"
+  },
+  {
+   "name": "Kodi",
+   "aliases": [
+    "Kodi media center",
+    "Kodi Media Center"
+   ],
+   "sub_kind": "media-center suites",
+   "depth": "common"
+  },
+  {
+   "name": "XBMC",
+   "aliases": [
+    "Xbox Media Center",
+    "XBMC Media Center"
+   ],
+   "sub_kind": "media-center suites",
+   "depth": "mid"
+  },
+  {
+   "name": "Miro",
+   "aliases": [
+    "Miro Player",
+    "Democracy Player",
+    "Miro Media Player"
+   ],
+   "sub_kind": "media-center suites",
+   "depth": "mid"
+  },
+  {
+   "name": "Boxee",
+   "aliases": [
+    "Boxee Box software",
+    "Boxee media center"
+   ],
+   "sub_kind": "media-center suites",
+   "depth": "mid"
+  },
+  {
+   "name": "MediaPortal",
+   "aliases": [
+    "Media Portal"
+   ],
+   "sub_kind": "media-center suites",
+   "depth": "mid"
+  },
+  {
+   "name": "Windows Media Center",
+   "aliases": [
+    "WMC",
+    "Media Center Edition",
+    "Windows MCE"
+   ],
+   "sub_kind": "media-center suites",
+   "depth": "mid"
+  },
+  {
+   "name": "MythTV",
+   "aliases": [
+    "Myth TV",
+    "MythTV frontend"
+   ],
+   "sub_kind": "media-center suites",
+   "depth": "mid"
+  },
+  {
+   "name": "Freevo",
+   "aliases": [
+    "Freevo media center"
+   ],
+   "sub_kind": "media-center suites",
+   "depth": "deep"
+  },
+  {
+   "name": "Plex Home Theater",
+   "aliases": [
+    "PHT",
+    "Plex Media Player"
+   ],
+   "sub_kind": "media-center suites",
+   "depth": "deep"
+  },
+  {
+   "name": "Movian",
+   "aliases": [
+    "Showtime media center",
+    "Showtime"
+   ],
+   "sub_kind": "media-center suites",
+   "depth": "deep"
+  },
+  {
+   "name": "SageTV",
+   "aliases": [
+    "Sage TV"
+   ],
+   "sub_kind": "media-center suites",
+   "depth": "deep"
+  },
+  {
+   "name": "Front Row",
+   "aliases": [
+    "Apple Front Row"
+   ],
+   "sub_kind": "media-center suites",
+   "depth": "deep"
+  },
+  {
+   "name": "Elisa Media Center",
+   "aliases": [
+    "Moovida",
+    "Fluendo Elisa"
+   ],
+   "sub_kind": "media-center suites",
+   "depth": "deep"
+  }
+ ]
+}

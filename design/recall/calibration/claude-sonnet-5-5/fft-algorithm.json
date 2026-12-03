@@ -3,20 +3,20 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name an FFT algorithm",
  "probe_size": 57,
- "head_how": "6 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head_how": "4 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "Cooley-Tukey",
   "Stockham autosort FFT",
-  "Yavne's algorithm",
   "Goertzel algorithm",
   "Schönhage-Strassen",
-  "Sparse FFT",
+  "Bluestein's algorithm",
   "Chirp Z-transform",
-  "FFTW"
+  "FFTW",
+  "Nonuniform FFT"
  ],
  "head_missing": [
   "Schönhage-Strassen",
-  "Sparse FFT"
+  "Nonuniform FFT"
  ],
  "share": 0.75,
  "all_share": 0.702,

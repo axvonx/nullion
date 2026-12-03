@@ -1,0 +1,881 @@
+{
+ "cid": "linux-tracing-tool",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Linux tracing tool",
+ "probe_size": 100,
+ "head_how": "5 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "eBPF",
+  "function",
+  "function_graph",
+  "branch",
+  "CoreSight",
+  "DTrace",
+  "strace",
+  "SystemTap"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.73,
+ "probe": [
+  {
+   "name": "perf",
+   "aliases": [
+    "perf_events",
+    "linux perf",
+    "perf tool"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "common"
+  },
+  {
+   "name": "ftrace",
+   "aliases": [
+    "function tracer",
+    "kernel ftrace"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "common"
+  },
+  {
+   "name": "eBPF",
+   "aliases": [
+    "BPF",
+    "extended BPF",
+    "ebpf tracing"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "common"
+  },
+  {
+   "name": "bpftrace",
+   "aliases": [
+    "bpf trace"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "common"
+  },
+  {
+   "name": "BCC",
+   "aliases": [
+    "bcc tools",
+    "BPF Compiler Collection"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "common"
+  },
+  {
+   "name": "LTTng",
+   "aliases": [
+    "Linux Trace Toolkit next generation",
+    "lttng-tools"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "common"
+  },
+  {
+   "name": "SystemTap",
+   "aliases": [
+    "stap",
+    "systemtap"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "common"
+  },
+  {
+   "name": "trace-cmd",
+   "aliases": [
+    "trace cmd",
+    "tracecmd"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "common"
+  },
+  {
+   "name": "DTrace",
+   "aliases": [
+    "dtrace4linux",
+    "DTrace for Linux"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "common"
+  },
+  {
+   "name": "sysdig",
+   "aliases": [
+    "sysdig chisels"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "mid"
+  },
+  {
+   "name": "Perfetto",
+   "aliases": [
+    "perfetto tracing"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "mid"
+  },
+  {
+   "name": "blktrace",
+   "aliases": [
+    "blkparse",
+    "block trace"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "mid"
+  },
+  {
+   "name": "perf-tools",
+   "aliases": [
+    "perf tools",
+    "Brendan Gregg perf-tools"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "mid"
+  },
+  {
+   "name": "Tracee",
+   "aliases": [
+    "aquasecurity tracee"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "mid"
+  },
+  {
+   "name": "rtla",
+   "aliases": [
+    "real-time linux analysis",
+    "Real-Time Linux Analysis tool"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "deep"
+  },
+  {
+   "name": "ply",
+   "aliases": [
+    "ply tracer"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "deep"
+  },
+  {
+   "name": "ktap",
+   "aliases": [
+    "ktap tracer"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "deep"
+  },
+  {
+   "name": "LTT",
+   "aliases": [
+    "Linux Trace Toolkit",
+    "LTTng predecessor"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "deep"
+  },
+  {
+   "name": "Inspektor Gadget",
+   "aliases": [
+    "inspektor-gadget",
+    "ig gadget"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "deep"
+  },
+  {
+   "name": "kubectl-trace",
+   "aliases": [
+    "kubectl trace"
+   ],
+   "sub_kind": "toolkits and front-ends",
+   "depth": "deep"
+  },
+  {
+   "name": "function",
+   "aliases": [
+    "function tracer"
+   ],
+   "sub_kind": "ftrace built-in tracers",
+   "depth": "mid"
+  },
+  {
+   "name": "function_graph",
+   "aliases": [
+    "function graph",
+    "function graph tracer"
+   ],
+   "sub_kind": "ftrace built-in tracers",
+   "depth": "mid"
+  },
+  {
+   "name": "mmiotrace",
+   "aliases": [
+    "mmio trace",
+    "memory mapped io trace"
+   ],
+   "sub_kind": "ftrace built-in tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "hwlat",
+   "aliases": [
+    "hardware latency tracer",
+    "hwlat_detector"
+   ],
+   "sub_kind": "ftrace built-in tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "osnoise",
+   "aliases": [
+    "OS noise tracer",
+    "osnoise tracer"
+   ],
+   "sub_kind": "ftrace built-in tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "timerlat",
+   "aliases": [
+    "timer latency tracer"
+   ],
+   "sub_kind": "ftrace built-in tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "irqsoff",
+   "aliases": [
+    "irqs off tracer",
+    "irqsoff tracer"
+   ],
+   "sub_kind": "ftrace built-in tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "preemptoff",
+   "aliases": [
+    "preempt off tracer",
+    "preemptoff tracer"
+   ],
+   "sub_kind": "ftrace built-in tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "preemptirqsoff",
+   "aliases": [
+    "preempt irqs off tracer"
+   ],
+   "sub_kind": "ftrace built-in tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "wakeup",
+   "aliases": [
+    "wakeup tracer",
+    "wakeup latency tracer"
+   ],
+   "sub_kind": "ftrace built-in tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "wakeup_rt",
+   "aliases": [
+    "wakeup rt tracer"
+   ],
+   "sub_kind": "ftrace built-in tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "wakeup_dl",
+   "aliases": [
+    "wakeup deadline tracer"
+   ],
+   "sub_kind": "ftrace built-in tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "blk",
+   "aliases": [
+    "blk tracer",
+    "block tracer"
+   ],
+   "sub_kind": "ftrace built-in tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "branch",
+   "aliases": [
+    "branch tracer",
+    "branch profiler"
+   ],
+   "sub_kind": "ftrace built-in tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "kprobes",
+   "aliases": [
+    "kprobe",
+    "kernel probes"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "common"
+  },
+  {
+   "name": "uprobes",
+   "aliases": [
+    "uprobe",
+    "user probes"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "common"
+  },
+  {
+   "name": "tracepoints",
+   "aliases": [
+    "tracepoint",
+    "kernel tracepoints"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "common"
+  },
+  {
+   "name": "trace events",
+   "aliases": [
+    "trace event",
+    "ftrace events",
+    "event tracing"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "mid"
+  },
+  {
+   "name": "USDT",
+   "aliases": [
+    "user statically defined tracing",
+    "userspace probes sdt"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "mid"
+  },
+  {
+   "name": "kretprobes",
+   "aliases": [
+    "kretprobe",
+    "return probes"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "deep"
+  },
+  {
+   "name": "uretprobes",
+   "aliases": [
+    "uretprobe"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "deep"
+  },
+  {
+   "name": "fprobe",
+   "aliases": [
+    "function probe",
+    "fprobe events"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "deep"
+  },
+  {
+   "name": "eprobes",
+   "aliases": [
+    "eprobe",
+    "event probes"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "deep"
+  },
+  {
+   "name": "user_events",
+   "aliases": [
+    "user events",
+    "user_events tracing"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "deep"
+  },
+  {
+   "name": "synthetic events",
+   "aliases": [
+    "synthetic event"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "deep"
+  },
+  {
+   "name": "hist triggers",
+   "aliases": [
+    "histogram triggers",
+    "trigger histograms"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "deep"
+  },
+  {
+   "name": "raw tracepoints",
+   "aliases": [
+    "raw_tracepoint",
+    "raw tracepoint"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "deep"
+  },
+  {
+   "name": "jprobes",
+   "aliases": [
+    "jprobe"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "deep"
+  },
+  {
+   "name": "kernel markers",
+   "aliases": [
+    "linux kernel markers",
+    "LTTng markers"
+   ],
+   "sub_kind": "probe and event mechanisms",
+   "depth": "deep"
+  },
+  {
+   "name": "execsnoop",
+   "aliases": [
+    "exec snoop"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "mid"
+  },
+  {
+   "name": "opensnoop",
+   "aliases": [
+    "open snoop"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "mid"
+  },
+  {
+   "name": "biolatency",
+   "aliases": [
+    "bio latency"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "mid"
+  },
+  {
+   "name": "biosnoop",
+   "aliases": [
+    "bio snoop"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "mid"
+  },
+  {
+   "name": "tcpconnect",
+   "aliases": [
+    "tcp connect"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "mid"
+  },
+  {
+   "name": "funccount",
+   "aliases": [
+    "func count"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "mid"
+  },
+  {
+   "name": "syscount",
+   "aliases": [
+    "sys count"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "mid"
+  },
+  {
+   "name": "iosnoop",
+   "aliases": [
+    "io snoop"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "mid"
+  },
+  {
+   "name": "criticalstat",
+   "aliases": [
+    "critical stat"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "funclatency",
+   "aliases": [
+    "func latency"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "stackcount",
+   "aliases": [
+    "stack count"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "argdist",
+   "aliases": [
+    "arg dist"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "runqlat",
+   "aliases": [
+    "run queue latency"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "tcplife",
+   "aliases": [
+    "tcp life"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "killsnoop",
+   "aliases": [
+    "kill snoop"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "ext4slower",
+   "aliases": [
+    "ext4 slower"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "cachestat",
+   "aliases": [
+    "cache stat"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "funcgraph",
+   "aliases": [
+    "func graph"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "tpoint",
+   "aliases": [
+    "tracepoint wrapper"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "offcputime",
+   "aliases": [
+    "off cpu time"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "dcsnoop",
+   "aliases": [
+    "dc snoop"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "mountsnoop",
+   "aliases": [
+    "mount snoop"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "funcslower",
+   "aliases": [
+    "func slower"
+   ],
+   "sub_kind": "named bcc, bpftrace and perf-tools tools",
+   "depth": "deep"
+  },
+  {
+   "name": "strace",
+   "aliases": [
+    "system call tracer",
+    "syscall tracer"
+   ],
+   "sub_kind": "user-space tracers",
+   "depth": "common"
+  },
+  {
+   "name": "ltrace",
+   "aliases": [
+    "library call tracer",
+    "library trace"
+   ],
+   "sub_kind": "user-space tracers",
+   "depth": "common"
+  },
+  {
+   "name": "uftrace",
+   "aliases": [
+    "function tracer user space",
+    "uf trace"
+   ],
+   "sub_kind": "user-space tracers",
+   "depth": "mid"
+  },
+  {
+   "name": "rr",
+   "aliases": [
+    "rr debugger",
+    "record and replay",
+    "mozilla rr"
+   ],
+   "sub_kind": "user-space tracers",
+   "depth": "mid"
+  },
+  {
+   "name": "apitrace",
+   "aliases": [
+    "api trace"
+   ],
+   "sub_kind": "user-space tracers",
+   "depth": "mid"
+  },
+  {
+   "name": "perf trace",
+   "aliases": [
+    "perf-trace"
+   ],
+   "sub_kind": "user-space tracers",
+   "depth": "mid"
+  },
+  {
+   "name": "fatrace",
+   "aliases": [
+    "file access trace"
+   ],
+   "sub_kind": "user-space tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "latrace",
+   "aliases": [
+    "la trace"
+   ],
+   "sub_kind": "user-space tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "LLVM XRay",
+   "aliases": [
+    "XRay",
+    "xray tracing"
+   ],
+   "sub_kind": "user-space tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "Undo LiveRecorder",
+   "aliases": [
+    "UndoDB",
+    "Undo Software",
+    "live recorder"
+   ],
+   "sub_kind": "user-space tracers",
+   "depth": "deep"
+  },
+  {
+   "name": "KernelShark",
+   "aliases": [
+    "kernel shark"
+   ],
+   "sub_kind": "trace viewers and formats",
+   "depth": "common"
+  },
+  {
+   "name": "Trace Compass",
+   "aliases": [
+    "TraceCompass",
+    "Eclipse Trace Compass"
+   ],
+   "sub_kind": "trace viewers and formats",
+   "depth": "mid"
+  },
+  {
+   "name": "Perfetto UI",
+   "aliases": [
+    "ui.perfetto.dev",
+    "perfetto viewer"
+   ],
+   "sub_kind": "trace viewers and formats",
+   "depth": "deep"
+  },
+  {
+   "name": "CTF",
+   "aliases": [
+    "Common Trace Format"
+   ],
+   "sub_kind": "trace viewers and formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Babeltrace",
+   "aliases": [
+    "babeltrace2",
+    "babel trace"
+   ],
+   "sub_kind": "trace viewers and formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Hotspot",
+   "aliases": [
+    "KDAB hotspot",
+    "hotspot perf gui"
+   ],
+   "sub_kind": "trace viewers and formats",
+   "depth": "deep"
+  },
+  {
+   "name": "perf script",
+   "aliases": [
+    "perf-script"
+   ],
+   "sub_kind": "trace viewers and formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Pernosco",
+   "aliases": [
+    "pernosco debugger"
+   ],
+   "sub_kind": "trace viewers and formats",
+   "depth": "deep"
+  },
+  {
+   "name": "LTTng Analyses",
+   "aliases": [
+    "lttng-analyses"
+   ],
+   "sub_kind": "trace viewers and formats",
+   "depth": "deep"
+  },
+  {
+   "name": "Intel PT",
+   "aliases": [
+    "Intel Processor Trace",
+    "processor trace",
+    "intel_pt"
+   ],
+   "sub_kind": "hardware tracing on Linux",
+   "depth": "mid"
+  },
+  {
+   "name": "CoreSight",
+   "aliases": [
+    "ARM CoreSight",
+    "cs-etm"
+   ],
+   "sub_kind": "hardware tracing on Linux",
+   "depth": "deep"
+  },
+  {
+   "name": "Intel Trace Hub",
+   "aliases": [
+    "Intel TH",
+    "intel_th"
+   ],
+   "sub_kind": "hardware tracing on Linux",
+   "depth": "deep"
+  },
+  {
+   "name": "ETM",
+   "aliases": [
+    "Embedded Trace Macrocell",
+    "ARM ETM",
+    "ETMv4"
+   ],
+   "sub_kind": "hardware tracing on Linux",
+   "depth": "deep"
+  },
+  {
+   "name": "Branch Trace Store",
+   "aliases": [
+    "Intel BTS",
+    "BTS"
+   ],
+   "sub_kind": "hardware tracing on Linux",
+   "depth": "deep"
+  },
+  {
+   "name": "Last Branch Record",
+   "aliases": [
+    "LBR",
+    "last branch records"
+   ],
+   "sub_kind": "hardware tracing on Linux",
+   "depth": "deep"
+  },
+  {
+   "name": "System Trace Module",
+   "aliases": [
+    "STM",
+    "stm_core"
+   ],
+   "sub_kind": "hardware tracing on Linux",
+   "depth": "deep"
+  },
+  {
+   "name": "ARM ETE",
+   "aliases": [
+    "Embedded Trace Extension"
+   ],
+   "sub_kind": "hardware tracing on Linux",
+   "depth": "deep"
+  },
+  {
+   "name": "TRBE",
+   "aliases": [
+    "Trace Buffer Extension",
+    "ARM TRBE"
+   ],
+   "sub_kind": "hardware tracing on Linux",
+   "depth": "deep"
+  }
+ ]
+}

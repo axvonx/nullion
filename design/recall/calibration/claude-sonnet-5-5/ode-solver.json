@@ -1,0 +1,1240 @@
+{
+ "cid": "ode-solver",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an ODE solver",
+ "probe_size": 132,
+ "head_how": "15 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Euler method",
+  "Runge-Kutta",
+  "RK4",
+  "Heun's method",
+  "Dormand-Prince",
+  "RKF45",
+  "Backward Euler",
+  "Midpoint method",
+  "Adams-Bashforth",
+  "Adams-Moulton",
+  "BDF",
+  "Störmer-Verlet",
+  "Leapfrog",
+  "Symplectic Euler",
+  "Velocity Verlet"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.5,
+ "probe": [
+  {
+   "name": "Euler method",
+   "aliases": [
+    "Euler's method",
+    "forward Euler",
+    "explicit Euler",
+    "Euler"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "common"
+  },
+  {
+   "name": "Runge-Kutta",
+   "aliases": [
+    "Runge-Kutta methods",
+    "Runge Kutta",
+    "RK methods"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "common"
+  },
+  {
+   "name": "RK4",
+   "aliases": [
+    "classic Runge-Kutta",
+    "fourth-order Runge-Kutta",
+    "RK4 method"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "common"
+  },
+  {
+   "name": "Heun's method",
+   "aliases": [
+    "Heun",
+    "improved Euler",
+    "explicit trapezoidal rule"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "common"
+  },
+  {
+   "name": "Dormand-Prince",
+   "aliases": [
+    "Dormand Prince",
+    "DOPRI",
+    "RK5(4)",
+    "DP5"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "common"
+  },
+  {
+   "name": "RKF45",
+   "aliases": [
+    "Runge-Kutta-Fehlberg",
+    "RKF",
+    "Fehlberg method"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "common"
+  },
+  {
+   "name": "Backward Euler",
+   "aliases": [
+    "implicit Euler",
+    "backward Euler method"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "common"
+  },
+  {
+   "name": "Midpoint method",
+   "aliases": [
+    "explicit midpoint",
+    "RK2",
+    "second-order Runge-Kutta"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "mid"
+  },
+  {
+   "name": "Cash-Karp",
+   "aliases": [
+    "Cash Karp",
+    "Cash-Karp method"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "mid"
+  },
+  {
+   "name": "Bogacki-Shampine",
+   "aliases": [
+    "Bogacki Shampine",
+    "BS3",
+    "RK3(2)"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "mid"
+  },
+  {
+   "name": "Taylor series method",
+   "aliases": [
+    "Taylor method",
+    "Taylor integrator"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "mid"
+  },
+  {
+   "name": "Verner's methods",
+   "aliases": [
+    "Verner",
+    "Verner Runge-Kutta",
+    "Jim Verner"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Tsit5",
+   "aliases": [
+    "Tsitouras",
+    "Tsitouras 5/4",
+    "Tsitouras method"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Ralston's method",
+   "aliases": [
+    "Ralston",
+    "Ralston Runge-Kutta"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Kutta's third-order method",
+   "aliases": [
+    "Kutta method",
+    "Kutta's method",
+    "Kutta 3rd order"
+   ],
+   "sub_kind": "Classical one-step methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Adams-Bashforth",
+   "aliases": [
+    "Adams Bashforth",
+    "Adams-Bashforth method",
+    "AB methods"
+   ],
+   "sub_kind": "Multistep methods",
+   "depth": "common"
+  },
+  {
+   "name": "Adams-Moulton",
+   "aliases": [
+    "Adams Moulton",
+    "Adams-Moulton method",
+    "AM methods"
+   ],
+   "sub_kind": "Multistep methods",
+   "depth": "common"
+  },
+  {
+   "name": "LSODE",
+   "aliases": [
+    "Livermore Solver for ODEs",
+    "Livermore Solver for Ordinary Differential Equations"
+   ],
+   "sub_kind": "Multistep methods",
+   "depth": "common"
+  },
+  {
+   "name": "BDF",
+   "aliases": [
+    "backward differentiation formula",
+    "backward differentiation formulas",
+    "BDF methods"
+   ],
+   "sub_kind": "Multistep methods",
+   "depth": "mid"
+  },
+  {
+   "name": "Adams-Bashforth-Moulton",
+   "aliases": [
+    "ABM",
+    "predictor-corrector",
+    "Adams predictor-corrector"
+   ],
+   "sub_kind": "Multistep methods",
+   "depth": "mid"
+  },
+  {
+   "name": "VODE",
+   "aliases": [
+    "variable-coefficient ODE solver",
+    "DVODE",
+    "variable coefficient ODE"
+   ],
+   "sub_kind": "Multistep methods",
+   "depth": "mid"
+  },
+  {
+   "name": "ODEPACK",
+   "aliases": [
+    "ODE package",
+    "Hindmarsh ODEPACK"
+   ],
+   "sub_kind": "Multistep methods",
+   "depth": "mid"
+  },
+  {
+   "name": "Milne's method",
+   "aliases": [
+    "Milne",
+    "Milne-Simpson",
+    "Milne Simpson method"
+   ],
+   "sub_kind": "Multistep methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Nordsieck method",
+   "aliases": [
+    "Nordsieck",
+    "Nordsieck vector",
+    "Nordsieck form"
+   ],
+   "sub_kind": "Multistep methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Hamming's method",
+   "aliases": [
+    "Hamming",
+    "Hamming predictor-corrector"
+   ],
+   "sub_kind": "Multistep methods",
+   "depth": "deep"
+  },
+  {
+   "name": "NDF",
+   "aliases": [
+    "numerical differentiation formulas",
+    "numerical differentiation formula",
+    "Klopfenstein-Shampine"
+   ],
+   "sub_kind": "Multistep methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Numerov method",
+   "aliases": [
+    "Numerov",
+    "Numerov's method",
+    "Cowell method"
+   ],
+   "sub_kind": "Multistep methods",
+   "depth": "deep"
+  },
+  {
+   "name": "LSODAR",
+   "aliases": [
+    "LSODA with root finding"
+   ],
+   "sub_kind": "Multistep methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Rosenbrock",
+   "aliases": [
+    "Rosenbrock methods",
+    "Rosenbrock method",
+    "Rosenbrock-Wanner",
+    "ROW methods"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "mid"
+  },
+  {
+   "name": "LSODA",
+   "aliases": [
+    "Livermore Solver for ODEs with Automatic method switching"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "mid"
+  },
+  {
+   "name": "CVODE",
+   "aliases": [
+    "CVode solver"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "mid"
+  },
+  {
+   "name": "SUNDIALS",
+   "aliases": [
+    "Suite of Nonlinear and Differential/Algebraic Equation Solvers"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "mid"
+  },
+  {
+   "name": "RADAU5",
+   "aliases": [
+    "Radau",
+    "RADAU",
+    "Radau IIA",
+    "Radau5"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "mid"
+  },
+  {
+   "name": "Rodas",
+   "aliases": [
+    "RODAS",
+    "Rodas4",
+    "Rodas5"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "deep"
+  },
+  {
+   "name": "SEULEX",
+   "aliases": [
+    "extrapolated linearly implicit Euler"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "deep"
+  },
+  {
+   "name": "ARKODE",
+   "aliases": [
+    "additive Runge-Kutta ODE solver",
+    "SUNDIALS ARKODE"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "deep"
+  },
+  {
+   "name": "CVODES",
+   "aliases": [
+    "CVODE with sensitivities"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "deep"
+  },
+  {
+   "name": "TR-BDF2",
+   "aliases": [
+    "TRBDF2",
+    "trapezoidal BDF2"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "deep"
+  },
+  {
+   "name": "KenCarp4",
+   "aliases": [
+    "KenCarp",
+    "Kennedy-Carpenter",
+    "KenCarp3",
+    "KenCarp5"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "deep"
+  },
+  {
+   "name": "MEBDFI",
+   "aliases": [
+    "modified extended BDF",
+    "MEBDF"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "deep"
+  },
+  {
+   "name": "LIMEX",
+   "aliases": [
+    "linearly implicit extrapolation",
+    "extrapolation DAE solver"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "deep"
+  },
+  {
+   "name": "SDIRK",
+   "aliases": [
+    "singly diagonally implicit Runge-Kutta",
+    "diagonally implicit Runge-Kutta",
+    "DIRK"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "deep"
+  },
+  {
+   "name": "Rosenbrock-W",
+   "aliases": [
+    "W-methods",
+    "ROS34PW3",
+    "Rosenbrock W methods"
+   ],
+   "sub_kind": "Stiff integrators",
+   "depth": "deep"
+  },
+  {
+   "name": "Störmer-Verlet",
+   "aliases": [
+    "Stormer-Verlet",
+    "Verlet integration",
+    "Verlet",
+    "Stormer Verlet",
+    "Störmer Verlet"
+   ],
+   "sub_kind": "Extrapolation and symplectic methods",
+   "depth": "common"
+  },
+  {
+   "name": "Leapfrog",
+   "aliases": [
+    "leapfrog integration",
+    "leap-frog",
+    "leapfrog method"
+   ],
+   "sub_kind": "Extrapolation and symplectic methods",
+   "depth": "common"
+  },
+  {
+   "name": "Bulirsch-Stoer",
+   "aliases": [
+    "Bulirsch Stoer",
+    "Bulirsch-Stoer method",
+    "BS method"
+   ],
+   "sub_kind": "Extrapolation and symplectic methods",
+   "depth": "mid"
+  },
+  {
+   "name": "Gragg-Bulirsch-Stoer",
+   "aliases": [
+    "GBS",
+    "Gragg Bulirsch Stoer",
+    "GBS extrapolation"
+   ],
+   "sub_kind": "Extrapolation and symplectic methods",
+   "depth": "mid"
+  },
+  {
+   "name": "Symplectic Euler",
+   "aliases": [
+    "semi-implicit Euler",
+    "symplectic Euler method",
+    "Euler-Cromer",
+    "Euler Cromer"
+   ],
+   "sub_kind": "Extrapolation and symplectic methods",
+   "depth": "mid"
+  },
+  {
+   "name": "Velocity Verlet",
+   "aliases": [
+    "velocity-Verlet",
+    "velocity Verlet algorithm"
+   ],
+   "sub_kind": "Extrapolation and symplectic methods",
+   "depth": "mid"
+  },
+  {
+   "name": "ODEX",
+   "aliases": [
+    "Hairer ODEX",
+    "extrapolation code ODEX"
+   ],
+   "sub_kind": "Extrapolation and symplectic methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Yoshida integrator",
+   "aliases": [
+    "Yoshida",
+    "Yoshida 4th order",
+    "Yoshida method"
+   ],
+   "sub_kind": "Extrapolation and symplectic methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Forest-Ruth",
+   "aliases": [
+    "Forest Ruth",
+    "Forest-Ruth integrator",
+    "Ruth-Forest"
+   ],
+   "sub_kind": "Extrapolation and symplectic methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Wisdom-Holman",
+   "aliases": [
+    "Wisdom Holman",
+    "Wisdom-Holman map",
+    "WH integrator"
+   ],
+   "sub_kind": "Extrapolation and symplectic methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Modified midpoint method",
+   "aliases": [
+    "Gragg's method",
+    "Gragg modified midpoint",
+    "modified midpoint"
+   ],
+   "sub_kind": "Extrapolation and symplectic methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Blanes-Moan",
+   "aliases": [
+    "Blanes Moan",
+    "Blanes-Moan splitting"
+   ],
+   "sub_kind": "Extrapolation and symplectic methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Beeman's algorithm",
+   "aliases": [
+    "Beeman",
+    "Beeman integration"
+   ],
+   "sub_kind": "Extrapolation and symplectic methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Newmark-beta",
+   "aliases": [
+    "Newmark",
+    "Newmark beta method",
+    "Newmark method"
+   ],
+   "sub_kind": "Extrapolation and symplectic methods",
+   "depth": "deep"
+  },
+  {
+   "name": "Shooting method",
+   "aliases": [
+    "shooting",
+    "simple shooting",
+    "shooting methods"
+   ],
+   "sub_kind": "Boundary-value and collocation solvers",
+   "depth": "mid"
+  },
+  {
+   "name": "bvp4c",
+   "aliases": [
+    "MATLAB bvp4c"
+   ],
+   "sub_kind": "Boundary-value and collocation solvers",
+   "depth": "common"
+  },
+  {
+   "name": "COLNEW",
+   "aliases": [
+    "COLSYS successor",
+    "colnew.f"
+   ],
+   "sub_kind": "Boundary-value and collocation solvers",
+   "depth": "mid"
+  },
+  {
+   "name": "SOLVE_BVP",
+   "aliases": [
+    "scipy solve_bvp",
+    "solve_bvp"
+   ],
+   "sub_kind": "Boundary-value and collocation solvers",
+   "depth": "mid"
+  },
+  {
+   "name": "Collocation method",
+   "aliases": [
+    "collocation",
+    "collocation methods",
+    "collocation solver"
+   ],
+   "sub_kind": "Boundary-value and collocation solvers",
+   "depth": "mid"
+  },
+  {
+   "name": "bvp5c",
+   "aliases": [
+    "MATLAB bvp5c"
+   ],
+   "sub_kind": "Boundary-value and collocation solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "Multiple shooting",
+   "aliases": [
+    "multiple shooting method",
+    "multi-shooting"
+   ],
+   "sub_kind": "Boundary-value and collocation solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "COLSYS",
+   "aliases": [
+    "COLSYS code",
+    "Ascher COLSYS"
+   ],
+   "sub_kind": "Boundary-value and collocation solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "TWPBVP",
+   "aliases": [
+    "TWPBVPC",
+    "TWPBVPL",
+    "twpbvp solver"
+   ],
+   "sub_kind": "Boundary-value and collocation solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "MIRKDC",
+   "aliases": [
+    "MIRK collocation",
+    "mono-implicit Runge-Kutta BVP"
+   ],
+   "sub_kind": "Boundary-value and collocation solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "BVP_SOLVER",
+   "aliases": [
+    "bvp_solver Fortran 90",
+    "BVP SOLVER"
+   ],
+   "sub_kind": "Boundary-value and collocation solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "ACDC",
+   "aliases": [
+    "ACDC solver",
+    "automatic continuation BVP"
+   ],
+   "sub_kind": "Boundary-value and collocation solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "Orthogonal collocation",
+   "aliases": [
+    "orthogonal collocation on finite elements",
+    "OCFE"
+   ],
+   "sub_kind": "Boundary-value and collocation solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "PASVA3",
+   "aliases": [
+    "PASVA"
+   ],
+   "sub_kind": "Boundary-value and collocation solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "DASSL",
+   "aliases": [
+    "Differential Algebraic System Solver",
+    "DDASSL"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "common"
+  },
+  {
+   "name": "dde23",
+   "aliases": [
+    "MATLAB dde23"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "mid"
+  },
+  {
+   "name": "IDA",
+   "aliases": [
+    "SUNDIALS IDA",
+    "IDA solver"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "mid"
+  },
+  {
+   "name": "DASPK",
+   "aliases": [
+    "DASPK solver",
+    "DASPK3"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "RADAR5",
+   "aliases": [
+    "Radar5",
+    "RADAR 5"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "ddesd",
+   "aliases": [
+    "MATLAB ddesd"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "ddensd",
+   "aliases": [
+    "MATLAB ddensd"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "DDVERK",
+   "aliases": [
+    "DDVERK solver",
+    "Enright Hayashi DDVERK"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "DKLAG6",
+   "aliases": [
+    "DKLAG",
+    "DKLAG6 solver"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "DASKR",
+   "aliases": [
+    "DASKR solver"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "DASRT",
+   "aliases": [
+    "DASRT solver"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "IDAS",
+   "aliases": [
+    "SUNDIALS IDAS"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "PSIDE",
+   "aliases": [
+    "PSIDE solver",
+    "parallel stiff DAE integrator"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "ode15i",
+   "aliases": [
+    "MATLAB ode15i"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "Method of steps",
+   "aliases": [
+    "method of steps DDE",
+    "MethodOfSteps"
+   ],
+   "sub_kind": "Delay and differential-algebraic solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "ode45",
+   "aliases": [
+    "MATLAB ode45",
+    "MATLAB ODE solver"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "common"
+  },
+  {
+   "name": "solve_ivp",
+   "aliases": [
+    "scipy solve_ivp",
+    "scipy.integrate.solve_ivp"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "common"
+  },
+  {
+   "name": "odeint",
+   "aliases": [
+    "scipy odeint",
+    "scipy.integrate.odeint"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "common"
+  },
+  {
+   "name": "ode23",
+   "aliases": [
+    "MATLAB ode23"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "mid"
+  },
+  {
+   "name": "ode15s",
+   "aliases": [
+    "MATLAB ode15s"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "mid"
+  },
+  {
+   "name": "ode113",
+   "aliases": [
+    "MATLAB ode113"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "mid"
+  },
+  {
+   "name": "GSL odeiv2",
+   "aliases": [
+    "gsl_odeiv2",
+    "GNU Scientific Library ODE",
+    "odeiv2"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "mid"
+  },
+  {
+   "name": "Boost.Odeint",
+   "aliases": [
+    "odeint-v2",
+    "Boost odeint",
+    "boost::numeric::odeint"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "mid"
+  },
+  {
+   "name": "DifferentialEquations.jl",
+   "aliases": [
+    "Julia DifferentialEquations",
+    "DiffEq.jl",
+    "DifferentialEquations"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "mid"
+  },
+  {
+   "name": "deSolve",
+   "aliases": [
+    "R deSolve",
+    "desolve package"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "mid"
+  },
+  {
+   "name": "torchdiffeq",
+   "aliases": [
+    "torch diffeq",
+    "Neural ODE solver"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "mid"
+  },
+  {
+   "name": "OrdinaryDiffEq.jl",
+   "aliases": [
+    "OrdinaryDiffEq"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "deep"
+  },
+  {
+   "name": "diffrax",
+   "aliases": [
+    "Diffrax JAX"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "deep"
+  },
+  {
+   "name": "ode23tb",
+   "aliases": [
+    "MATLAB ode23tb"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "deep"
+  },
+  {
+   "name": "ode23s",
+   "aliases": [
+    "MATLAB ode23s"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "deep"
+  },
+  {
+   "name": "ode23t",
+   "aliases": [
+    "MATLAB ode23t"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "deep"
+  },
+  {
+   "name": "ode78",
+   "aliases": [
+    "MATLAB ode78"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "deep"
+  },
+  {
+   "name": "ode89",
+   "aliases": [
+    "MATLAB ode89"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "deep"
+  },
+  {
+   "name": "FATODE",
+   "aliases": [
+    "Fortran adjoint ODE solvers"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "deep"
+  },
+  {
+   "name": "PETSc TS",
+   "aliases": [
+    "PETSc time steppers",
+    "TS PETSc",
+    "petsc ts"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "deep"
+  },
+  {
+   "name": "Apache Commons Math ODE",
+   "aliases": [
+    "commons-math ODE",
+    "Commons Math integrators"
+   ],
+   "sub_kind": "Library and toolbox routines",
+   "depth": "deep"
+  },
+  {
+   "name": "SymPy dsolve",
+   "aliases": [
+    "sympy.dsolve",
+    "dsolve sympy",
+    "SymPy ODE solver"
+   ],
+   "sub_kind": "Symbolic and computer-algebra solvers",
+   "depth": "common"
+  },
+  {
+   "name": "Mathematica DSolve",
+   "aliases": [
+    "DSolve",
+    "Wolfram DSolve"
+   ],
+   "sub_kind": "Symbolic and computer-algebra solvers",
+   "depth": "mid"
+  },
+  {
+   "name": "NDSolve",
+   "aliases": [
+    "Mathematica NDSolve",
+    "Wolfram NDSolve"
+   ],
+   "sub_kind": "Symbolic and computer-algebra solvers",
+   "depth": "mid"
+  },
+  {
+   "name": "Maple dsolve",
+   "aliases": [
+    "Maple ODE solver",
+    "dsolve Maple"
+   ],
+   "sub_kind": "Symbolic and computer-algebra solvers",
+   "depth": "mid"
+  },
+  {
+   "name": "MATLAB dsolve",
+   "aliases": [
+    "Symbolic Math Toolbox dsolve"
+   ],
+   "sub_kind": "Symbolic and computer-algebra solvers",
+   "depth": "mid"
+  },
+  {
+   "name": "Maxima ode2",
+   "aliases": [
+    "ode2",
+    "Maxima ode2 solver"
+   ],
+   "sub_kind": "Symbolic and computer-algebra solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "Maxima desolve",
+   "aliases": [
+    "desolve",
+    "Maxima desolve Laplace"
+   ],
+   "sub_kind": "Symbolic and computer-algebra solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "Sage desolve",
+   "aliases": [
+    "SageMath desolve"
+   ],
+   "sub_kind": "Symbolic and computer-algebra solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "contrib_ode",
+   "aliases": [
+    "Maxima contrib_ode"
+   ],
+   "sub_kind": "Symbolic and computer-algebra solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "Reduce odesolve",
+   "aliases": [
+    "odesolve",
+    "REDUCE ODESolve"
+   ],
+   "sub_kind": "Symbolic and computer-algebra solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "Mathcad odesolve",
+   "aliases": [
+    "Mathcad Odesolve",
+    "Odesolve"
+   ],
+   "sub_kind": "Symbolic and computer-algebra solvers",
+   "depth": "deep"
+  },
+  {
+   "name": "GEAR",
+   "aliases": [
+    "Gear's method",
+    "Gear package",
+    "GEAR code"
+   ],
+   "sub_kind": "Historical and early codes",
+   "depth": "mid"
+  },
+  {
+   "name": "EPISODE",
+   "aliases": [
+    "EPISODE code",
+    "EPISODEB"
+   ],
+   "sub_kind": "Historical and early codes",
+   "depth": "deep"
+  },
+  {
+   "name": "DIFSUB",
+   "aliases": [
+    "Gear DIFSUB"
+   ],
+   "sub_kind": "Historical and early codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Gill's method",
+   "aliases": [
+    "Runge-Kutta-Gill",
+    "Gill method",
+    "Runge Kutta Gill"
+   ],
+   "sub_kind": "Historical and early codes",
+   "depth": "deep"
+  },
+  {
+   "name": "Merson's method",
+   "aliases": [
+    "Kutta-Merson",
+    "Runge-Kutta-Merson",
+    "Merson"
+   ],
+   "sub_kind": "Historical and early codes",
+   "depth": "deep"
+  },
+  {
+   "name": "DVERK",
+   "aliases": [
+    "IMSL DVERK",
+    "Verner DVERK"
+   ],
+   "sub_kind": "Historical and early codes",
+   "depth": "deep"
+  },
+  {
+   "name": "DEABM",
+   "aliases": [
+    "SLATEC DEABM"
+   ],
+   "sub_kind": "Historical and early codes",
+   "depth": "deep"
+  },
+  {
+   "name": "DEBDF",
+   "aliases": [
+    "SLATEC DEBDF"
+   ],
+   "sub_kind": "Historical and early codes",
+   "depth": "deep"
+  },
+  {
+   "name": "RKSUITE",
+   "aliases": [
+    "Runge-Kutta Suite",
+    "RKSUITE package"
+   ],
+   "sub_kind": "Historical and early codes",
+   "depth": "deep"
+  },
+  {
+   "name": "DOPRI5",
+   "aliases": [
+    "dopri5 code",
+    "DOPRI5 Fortran"
+   ],
+   "sub_kind": "Historical and early codes",
+   "depth": "deep"
+  },
+  {
+   "name": "DOP853",
+   "aliases": [
+    "DOP853 code",
+    "Dormand-Prince 8(5,3)"
+   ],
+   "sub_kind": "Historical and early codes",
+   "depth": "deep"
+  },
+  {
+   "name": "STRIDE",
+   "aliases": [
+    "STRIDE solver",
+    "Burrage Butcher STRIDE"
+   ],
+   "sub_kind": "Historical and early codes",
+   "depth": "deep"
+  },
+  {
+   "name": "DE/STEP/INTRP",
+   "aliases": [
+    "DE STEP INTRP",
+    "Shampine-Gordon DE",
+    "ODE/STEP/INTRP"
+   ],
+   "sub_kind": "Historical and early codes",
+   "depth": "deep"
+  },
+  {
+   "name": "DDRIV",
+   "aliases": [
+    "SLATEC DDRIV",
+    "DDRIV package"
+   ],
+   "sub_kind": "Historical and early codes",
+   "depth": "deep"
+  }
+ ]
+}

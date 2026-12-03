@@ -3,7 +3,7 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a cryptographic attack",
  "probe_size": 63,
- "head_how": "22 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "21 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "brute force",
   "dictionary attack",
@@ -23,7 +23,6 @@
   "BEAST",
   "CRIME",
   "POODLE",
-  "Logjam",
   "timing attack",
   "Rowhammer",
   "cold boot attack"
@@ -31,7 +30,7 @@
  "head_missing": [
   "Banburismus"
  ],
- "share": 0.955,
+ "share": 0.952,
  "all_share": 0.81,
  "probe": [
   {

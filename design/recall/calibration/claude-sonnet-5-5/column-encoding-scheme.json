@@ -3,25 +3,21 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a column encoding scheme",
  "probe_size": 58,
- "head_how": "12 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "6 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "run-length encoding",
   "delta encoding",
-  "delta-of-delta",
-  "frame of reference",
   "Golomb coding",
   "Huffman coding",
   "Rice coding",
-  "Gorilla",
-  "Chimp",
-  "Patas",
-  "Elf",
-  "Pseudodecimal"
+  "Pseudodecimal",
+  "varint",
+  "VByte"
  ],
  "head_missing": [
   "Huffman coding"
  ],
- "share": 0.917,
+ "share": 0.875,
  "all_share": 0.81,
  "probe": [
   {

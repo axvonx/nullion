@@ -1,0 +1,19 @@
+--- sonnet call, 58s, exit 0, prompt 11246 chars, stdout 9572 chars
+ses":["automatic vectorization","autovectorization","vectorization","loop vectorization"],"depth":"npe"},
+{"name":"instruction scheduling","aliases":["instruction reordering","code scheduling","list scheduling"],"depth":"mid"},
+{"name":"mem2reg","aliases":["promote memory to register","memory to register promotion"],"depth":"mid"},
+{"name":"scalar replacement","aliases":["scalar replacement of aggregates","SRA"],"depth":"mid"},
+{"name":"store-to-load forwarding","aliases":["store forwarding","load forwarding"],"depth":"mid"},
+{"name":"SLP vectorization","aliases":["superword level parallelism","SLP vectorizer","SLP"],"depth":"mid"},
+{"name":"bounds check elimination","aliases":["array bounds check elimination","BCE"],"depth":"mid"},
+{"name":"SROA","aliases":["scalar replacement of aggregates SROA"],"depth":"deep"},
+{"name":"delay slot filling","aliases":["branch delay slot scheduling","delay slot scheduling"],"depth":"deep"},
+{"name":"lock elision","aliases":["lock coarsening","lock removal"],"depth":"deep"},
+{"name":"memcpy optimization","aliases":["memcpy elimination","memcpyopt"],"depth":"deep"}
+],"sources":[
+{"kind":"github","ref":"llvm/llvm-project","path":"llvm/lib/Transforms/Vectorize","why":"loop and SLP vectorizers"},
+{"kind":"github","ref":"llvm/llvm-project","path":"llvm/lib/Transforms/Scalar","why":"SROA, MemCpyOpt, scheduling-related scalar passes"},
+{"kind":"wiki","ref":"Category:Compiler optimizations","path":"","why":"vectorization, scheduling articles"}
+]}
+]}
+stderr: usage: 5913 in, 9103 out

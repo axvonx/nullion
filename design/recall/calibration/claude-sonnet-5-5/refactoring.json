@@ -1,0 +1,682 @@
+{
+ "cid": "refactoring",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a refactoring",
+ "probe_size": 80,
+ "head_how": "2 probe answers with >= 1000 monthly Wikipedia views, topped up to 3 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Extract Method",
+  "Extract Class",
+  "Encapsulate Field"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.812,
+ "probe": [
+  {
+   "name": "Extract Method",
+   "aliases": [
+    "Extract Function",
+    "extract func"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "common"
+  },
+  {
+   "name": "Inline Variable",
+   "aliases": [
+    "Inline Temp",
+    "Inline Temporary Variable"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "common"
+  },
+  {
+   "name": "Extract Variable",
+   "aliases": [
+    "Extract Temp",
+    "Introduce Explaining Variable",
+    "Extract Local Variable"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "common"
+  },
+  {
+   "name": "Extract Class",
+   "aliases": [
+    "extract new class"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "common"
+  },
+  {
+   "name": "Inline Function",
+   "aliases": [
+    "Inline Method"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "common"
+  },
+  {
+   "name": "Remove Dead Code",
+   "aliases": [
+    "Delete Dead Code"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "common"
+  },
+  {
+   "name": "Replace Temp with Query",
+   "aliases": [
+    "Replace Temporary Variable with Query"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "mid"
+  },
+  {
+   "name": "Split Loop",
+   "aliases": [
+    "Split Loops"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "mid"
+  },
+  {
+   "name": "Replace Loop with Pipeline",
+   "aliases": [
+    "Loop to Pipeline",
+    "Replace Loop with Collection Pipeline"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "mid"
+  },
+  {
+   "name": "Split Variable",
+   "aliases": [
+    "Remove Assignments to Parameters",
+    "Split Temporary Variable"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "mid"
+  },
+  {
+   "name": "Hide Delegate",
+   "aliases": [
+    "Hide Delegation"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "mid"
+  },
+  {
+   "name": "Slide Statements",
+   "aliases": [
+    "Consolidate Duplicate Conditional Fragments"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "deep"
+  },
+  {
+   "name": "Split Phase",
+   "aliases": [
+    "Split Phases"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "deep"
+  },
+  {
+   "name": "Replace Function with Command",
+   "aliases": [
+    "Replace Method with Method Object"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "deep"
+  },
+  {
+   "name": "Combine Functions into Class",
+   "aliases": [
+    "Combine Functions into a Class"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "deep"
+  },
+  {
+   "name": "Substitute Algorithm",
+   "aliases": [
+    "Replace Algorithm"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "deep"
+  },
+  {
+   "name": "Remove Middle Man",
+   "aliases": [
+    "Remove the Middle Man"
+   ],
+   "sub_kind": "catalogue refactorings",
+   "depth": "deep"
+  },
+  {
+   "name": "Move Method",
+   "aliases": [
+    "Move Function"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "common"
+  },
+  {
+   "name": "Move Field",
+   "aliases": [
+    "Move Property"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "common"
+  },
+  {
+   "name": "Pull Up Method",
+   "aliases": [
+    "Pull Up Function",
+    "Pull Members Up"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "mid"
+  },
+  {
+   "name": "Pull Up Field",
+   "aliases": [
+    "Pull Up Property"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "mid"
+  },
+  {
+   "name": "Push Down Method",
+   "aliases": [
+    "Push Down Function",
+    "Push Members Down"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "mid"
+  },
+  {
+   "name": "Push Down Field",
+   "aliases": [
+    "Push Down Property"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "mid"
+  },
+  {
+   "name": "Extract Superclass",
+   "aliases": [
+    "Extract Parent Class",
+    "Extract Base Class"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "mid"
+  },
+  {
+   "name": "Extract Interface",
+   "aliases": [
+    "Introduce Interface"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "mid"
+  },
+  {
+   "name": "Replace Inheritance with Delegation",
+   "aliases": [
+    "Replace Superclass with Delegate",
+    "Composition over Inheritance refactoring"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "mid"
+  },
+  {
+   "name": "Replace Delegation with Inheritance",
+   "aliases": [
+    "Replace Delegate with Inheritance"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "deep"
+  },
+  {
+   "name": "Collapse Hierarchy",
+   "aliases": [
+    "Collapse Class Hierarchy"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "deep"
+  },
+  {
+   "name": "Pull Up Constructor Body",
+   "aliases": [
+    "Pull Up Constructor"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "deep"
+  },
+  {
+   "name": "Replace Subclass with Delegate",
+   "aliases": [
+    "Replace Subclasses with Delegates"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "deep"
+  },
+  {
+   "name": "Replace Type Code with Subclasses",
+   "aliases": [
+    "Replace Type Code with Subclass"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "deep"
+  },
+  {
+   "name": "Move Statements into Function",
+   "aliases": [
+    "Move Statements into Method"
+   ],
+   "sub_kind": "class and member moves",
+   "depth": "deep"
+  },
+  {
+   "name": "Encapsulate Field",
+   "aliases": [
+    "Encapsulate Property",
+    "Self Encapsulate Field"
+   ],
+   "sub_kind": "data and encapsulation",
+   "depth": "common"
+  },
+  {
+   "name": "Introduce Null Object",
+   "aliases": [
+    "Introduce Special Case",
+    "Null Object refactoring"
+   ],
+   "sub_kind": "data and encapsulation",
+   "depth": "common"
+  },
+  {
+   "name": "Replace Magic Number with Symbolic Constant",
+   "aliases": [
+    "Replace Magic Literal",
+    "Extract Constant"
+   ],
+   "sub_kind": "data and encapsulation",
+   "depth": "common"
+  },
+  {
+   "name": "Encapsulate Variable",
+   "aliases": [
+    "Encapsulate Data"
+   ],
+   "sub_kind": "data and encapsulation",
+   "depth": "mid"
+  },
+  {
+   "name": "Encapsulate Collection",
+   "aliases": [
+    "Encapsulate Collections"
+   ],
+   "sub_kind": "data and encapsulation",
+   "depth": "mid"
+  },
+  {
+   "name": "Replace Primitive with Object",
+   "aliases": [
+    "Replace Data Value with Object",
+    "Primitive Obsession fix"
+   ],
+   "sub_kind": "data and encapsulation",
+   "depth": "mid"
+  },
+  {
+   "name": "Introduce Parameter Object",
+   "aliases": [
+    "Parameter Object"
+   ],
+   "sub_kind": "data and encapsulation",
+   "depth": "mid"
+  },
+  {
+   "name": "Change Reference to Value",
+   "aliases": [
+    "Change Value to Reference"
+   ],
+   "sub_kind": "data and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "Replace Derived Variable with Query",
+   "aliases": [
+    "Replace Derived Variable"
+   ],
+   "sub_kind": "data and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "Replace Record with Data Class",
+   "aliases": [
+    "Replace Array with Object"
+   ],
+   "sub_kind": "data and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "Replace Type Code with State/Strategy",
+   "aliases": [
+    "Replace Type Code with Strategy",
+    "Replace Type Code with State"
+   ],
+   "sub_kind": "data and encapsulation",
+   "depth": "deep"
+  },
+  {
+   "name": "Rename Method",
+   "aliases": [
+    "Rename Function"
+   ],
+   "sub_kind": "naming",
+   "depth": "common"
+  },
+  {
+   "name": "Rename Variable",
+   "aliases": [
+    "Rename Local Variable"
+   ],
+   "sub_kind": "naming",
+   "depth": "common"
+  },
+  {
+   "name": "Rename Field",
+   "aliases": [
+    "Rename Property",
+    "Rename Member"
+   ],
+   "sub_kind": "naming",
+   "depth": "mid"
+  },
+  {
+   "name": "Rename Class",
+   "aliases": [
+    "Rename Type"
+   ],
+   "sub_kind": "naming",
+   "depth": "mid"
+  },
+  {
+   "name": "Change Function Declaration",
+   "aliases": [
+    "Change Method Signature",
+    "Change Signature",
+    "Rename Function Declaration"
+   ],
+   "sub_kind": "naming",
+   "depth": "mid"
+  },
+  {
+   "name": "Add Parameter",
+   "aliases": [
+    "Add Method Parameter"
+   ],
+   "sub_kind": "naming",
+   "depth": "mid"
+  },
+  {
+   "name": "Remove Parameter",
+   "aliases": [
+    "Remove Method Parameter"
+   ],
+   "sub_kind": "naming",
+   "depth": "mid"
+  },
+  {
+   "name": "Parameterize Function",
+   "aliases": [
+    "Parameterize Method"
+   ],
+   "sub_kind": "naming",
+   "depth": "deep"
+  },
+  {
+   "name": "Remove Flag Argument",
+   "aliases": [
+    "Replace Parameter with Explicit Methods"
+   ],
+   "sub_kind": "naming",
+   "depth": "deep"
+  },
+  {
+   "name": "Decompose Conditional",
+   "aliases": [
+    "Decompose Conditionals"
+   ],
+   "sub_kind": "conditionals and control flow",
+   "depth": "common"
+  },
+  {
+   "name": "Replace Conditional with Polymorphism",
+   "aliases": [
+    "Replace Conditional with Subclasses",
+    "Replace Switch with Polymorphism"
+   ],
+   "sub_kind": "conditionals and control flow",
+   "depth": "common"
+  },
+  {
+   "name": "Replace Nested Conditional with Guard Clauses",
+   "aliases": [
+    "Guard Clauses",
+    "Replace Nested Conditionals with Guard Clauses"
+   ],
+   "sub_kind": "conditionals and control flow",
+   "depth": "common"
+  },
+  {
+   "name": "Consolidate Conditional Expression",
+   "aliases": [
+    "Consolidate Conditionals"
+   ],
+   "sub_kind": "conditionals and control flow",
+   "depth": "mid"
+  },
+  {
+   "name": "Introduce Assertion",
+   "aliases": [
+    "Introduce Assert"
+   ],
+   "sub_kind": "conditionals and control flow",
+   "depth": "mid"
+  },
+  {
+   "name": "Remove Control Flag",
+   "aliases": [
+    "Remove Control Flags"
+   ],
+   "sub_kind": "conditionals and control flow",
+   "depth": "deep"
+  },
+  {
+   "name": "Replace Exception with Test",
+   "aliases": [
+    "Replace Exception with Precheck"
+   ],
+   "sub_kind": "conditionals and control flow",
+   "depth": "deep"
+  },
+  {
+   "name": "Replace Error Code with Exception",
+   "aliases": [
+    "Replace Return Code with Exception"
+   ],
+   "sub_kind": "conditionals and control flow",
+   "depth": "deep"
+  },
+  {
+   "name": "Reverse Conditional",
+   "aliases": [
+    "Invert Condition",
+    "Invert If"
+   ],
+   "sub_kind": "conditionals and control flow",
+   "depth": "deep"
+  },
+  {
+   "name": "Separate Query from Modifier",
+   "aliases": [
+    "Command Query Separation refactoring"
+   ],
+   "sub_kind": "conditionals and control flow",
+   "depth": "deep"
+  },
+  {
+   "name": "Strangler Fig",
+   "aliases": [
+    "Strangler Pattern",
+    "Strangler Fig Application",
+    "Strangler Application"
+   ],
+   "sub_kind": "migration patterns",
+   "depth": "common"
+  },
+  {
+   "name": "Branch by Abstraction",
+   "aliases": [
+    "Branch by Abstraction layer"
+   ],
+   "sub_kind": "migration patterns",
+   "depth": "mid"
+  },
+  {
+   "name": "Parallel Change",
+   "aliases": [
+    "Expand and Contract",
+    "Expand Contract",
+    "Expand-Contract"
+   ],
+   "sub_kind": "migration patterns",
+   "depth": "mid"
+  },
+  {
+   "name": "Event Interception",
+   "aliases": [
+    "Legacy Event Interception"
+   ],
+   "sub_kind": "migration patterns",
+   "depth": "deep"
+  },
+  {
+   "name": "Asset Capture",
+   "aliases": [
+    "Legacy Asset Capture"
+   ],
+   "sub_kind": "migration patterns",
+   "depth": "deep"
+  },
+  {
+   "name": "Transitional Architecture",
+   "aliases": [
+    "Transitional Architectures"
+   ],
+   "sub_kind": "migration patterns",
+   "depth": "deep"
+  },
+  {
+   "name": "Rename Column",
+   "aliases": [
+    "Rename Database Column"
+   ],
+   "sub_kind": "database refactorings",
+   "depth": "mid"
+  },
+  {
+   "name": "Split Table",
+   "aliases": [
+    "Split Database Table"
+   ],
+   "sub_kind": "database refactorings",
+   "depth": "mid"
+  },
+  {
+   "name": "Introduce Surrogate Key",
+   "aliases": [
+    "Add Surrogate Key"
+   ],
+   "sub_kind": "database refactorings",
+   "depth": "mid"
+  },
+  {
+   "name": "Rename Table",
+   "aliases": [
+    "Rename Database Table"
+   ],
+   "sub_kind": "database refactorings",
+   "depth": "mid"
+  },
+  {
+   "name": "Merge Tables",
+   "aliases": [
+    "Merge Table"
+   ],
+   "sub_kind": "database refactorings",
+   "depth": "deep"
+  },
+  {
+   "name": "Move Column",
+   "aliases": [
+    "Move Database Column"
+   ],
+   "sub_kind": "database refactorings",
+   "depth": "deep"
+  },
+  {
+   "name": "Split Column",
+   "aliases": [
+    "Split Database Column"
+   ],
+   "sub_kind": "database refactorings",
+   "depth": "deep"
+  },
+  {
+   "name": "Introduce Index",
+   "aliases": [
+    "Add Index"
+   ],
+   "sub_kind": "database refactorings",
+   "depth": "deep"
+  },
+  {
+   "name": "Replace Surrogate Key with Natural Key",
+   "aliases": [
+    "Replace Surrogate with Natural Key"
+   ],
+   "sub_kind": "database refactorings",
+   "depth": "deep"
+  },
+  {
+   "name": "Introduce Calculated Column",
+   "aliases": [
+    "Add Calculated Column"
+   ],
+   "sub_kind": "database refactorings",
+   "depth": "deep"
+  },
+  {
+   "name": "Replace Method with View",
+   "aliases": [
+    "Replace Stored Procedure with View"
+   ],
+   "sub_kind": "database refactorings",
+   "depth": "deep"
+  },
+  {
+   "name": "Introduce Column Constraint",
+   "aliases": [
+    "Add Column Constraint"
+   ],
+   "sub_kind": "database refactorings",
+   "depth": "deep"
+  }
+ ]
+}

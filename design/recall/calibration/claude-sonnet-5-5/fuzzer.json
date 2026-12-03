@@ -3,28 +3,18 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a fuzzer",
  "probe_size": 64,
- "head_how": "13 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "2 probe answers with >= 1000 monthly Wikipedia views, topped up to 5 with the next most-viewed (a low-traffic category)",
  "head": [
   "AFL",
   "AFL++",
-  "Ijon",
-  "Peach Fuzzer",
-  "Mutiny",
-  "Dharma",
-  "Nautilus",
-  "trinity",
-  "Moonshine",
-  "Jazzer",
-  "JQF",
-  "Atheris",
-  "Echidna"
+  "syzkaller",
+  "Csmith",
+  "CATS"
  ],
  "head_missing": [
-  "Ijon",
-  "Moonshine",
-  "Echidna"
+  "CATS"
  ],
- "share": 0.769,
+ "share": 0.8,
  "all_share": 0.703,
  "probe": [
   {

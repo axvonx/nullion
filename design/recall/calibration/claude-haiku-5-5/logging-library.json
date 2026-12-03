@@ -3,26 +3,19 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a logging library",
  "probe_size": 60,
- "head_how": "11 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "5 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "log4j",
   "Logbook",
-  "Eliot",
-  "fern",
   "log4js",
   "log4c",
   "log4net",
-  "Lager",
-  "Timbre",
-  "CocoaLumberjack",
-  "Timber"
+  "NLog",
+  "tracing",
+  "SLF4J"
  ],
- "head_missing": [
-  "Timbre",
-  "CocoaLumberjack",
-  "Timber"
- ],
- "share": 0.727,
+ "head_missing": [],
+ "share": 1.0,
  "all_share": 0.767,
  "probe": [
   {

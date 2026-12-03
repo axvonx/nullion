@@ -1,0 +1,1189 @@
+{
+ "cid": "unix-command",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Unix command",
+ "probe_size": 172,
+ "head_how": "54 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "ls",
+  "cat",
+  "grep",
+  "sed",
+  "awk",
+  "diff",
+  "ed",
+  "pwd",
+  "printf",
+  "sleep",
+  "pathchk",
+  "printenv",
+  "uptime",
+  "df",
+  "free",
+  "hostname",
+  "lscpu",
+  "renice",
+  "tar",
+  "gzip",
+  "gunzip",
+  "unzip",
+  "bzip2",
+  "zcat",
+  "cpio",
+  "bunzip2",
+  "ssh",
+  "curl",
+  "wget",
+  "traceroute",
+  "netstat",
+  "scp",
+  "telnet",
+  "ftp",
+  "nslookup",
+  "nc",
+  "finger",
+  "whois",
+  "sudo",
+  "chmod",
+  "newgrp",
+  "visudo",
+  "lsblk",
+  "mkswap",
+  "swapon",
+  "fstrim",
+  "make",
+  "nohup",
+  "crontab",
+  "script",
+  "m4",
+  "flock",
+  "getconf",
+  "time"
+ ],
+ "head_missing": [
+  "free",
+  "gunzip",
+  "bunzip2",
+  "wget",
+  "traceroute",
+  "scp",
+  "nslookup",
+  "sudo",
+  "visudo",
+  "lsblk",
+  "mkswap"
+ ],
+ "share": 0.796,
+ "all_share": 0.785,
+ "probe": [
+  {
+   "name": "ls",
+   "aliases": [
+    "list"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "common"
+  },
+  {
+   "name": "cat",
+   "aliases": [
+    "concatenate"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "common"
+  },
+  {
+   "name": "grep",
+   "aliases": [
+    "egrep",
+    "fgrep"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "common"
+  },
+  {
+   "name": "cp",
+   "aliases": [
+    "copy"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "common"
+  },
+  {
+   "name": "mv",
+   "aliases": [
+    "move"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "common"
+  },
+  {
+   "name": "rm",
+   "aliases": [
+    "remove"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "common"
+  },
+  {
+   "name": "sed",
+   "aliases": [
+    "stream editor"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "common"
+  },
+  {
+   "name": "awk",
+   "aliases": [
+    "gawk",
+    "nawk",
+    "mawk"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "common"
+  },
+  {
+   "name": "find",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "common"
+  },
+  {
+   "name": "sort",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "common"
+  },
+  {
+   "name": "head",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "tail",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "wc",
+   "aliases": [
+    "word count"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "uniq",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "cut",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "tr",
+   "aliases": [
+    "translate"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "diff",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "tee",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "touch",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "mkdir",
+   "aliases": [
+    "make directory"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "paste",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "join",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "comm",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "fold",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "expand",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "unexpand",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "csplit",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "nl",
+   "aliases": [
+    "number lines"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "od",
+   "aliases": [
+    "octal dump"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "tsort",
+   "aliases": [
+    "topological sort"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "pr",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "fmt",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "shuf",
+   "aliases": [
+    "shuffle"
+   ],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "rev",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "column",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "colrm",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "ed",
+   "aliases": [],
+   "sub_kind": "file and text utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "echo",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "common"
+  },
+  {
+   "name": "pwd",
+   "aliases": [
+    "print working directory"
+   ],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "common"
+  },
+  {
+   "name": "kill",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "common"
+  },
+  {
+   "name": "true",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "mid"
+  },
+  {
+   "name": "false",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "mid"
+  },
+  {
+   "name": "test",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "mid"
+  },
+  {
+   "name": "printf",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "mid"
+  },
+  {
+   "name": "sleep",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "mid"
+  },
+  {
+   "name": "yes",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "mid"
+  },
+  {
+   "name": "basename",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "deep"
+  },
+  {
+   "name": "dirname",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "deep"
+  },
+  {
+   "name": "realpath",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "deep"
+  },
+  {
+   "name": "pathchk",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "deep"
+  },
+  {
+   "name": "printenv",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "deep"
+  },
+  {
+   "name": "nproc",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "deep"
+  },
+  {
+   "name": "logname",
+   "aliases": [],
+   "sub_kind": "shell builtins that also ship as standalone programs",
+   "depth": "deep"
+  },
+  {
+   "name": "ps",
+   "aliases": [
+    "process status"
+   ],
+   "sub_kind": "process and system inspection",
+   "depth": "common"
+  },
+  {
+   "name": "top",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "mid"
+  },
+  {
+   "name": "uname",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "mid"
+  },
+  {
+   "name": "uptime",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "mid"
+  },
+  {
+   "name": "df",
+   "aliases": [
+    "disk free"
+   ],
+   "sub_kind": "process and system inspection",
+   "depth": "mid"
+  },
+  {
+   "name": "du",
+   "aliases": [
+    "disk usage"
+   ],
+   "sub_kind": "process and system inspection",
+   "depth": "mid"
+  },
+  {
+   "name": "free",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "mid"
+  },
+  {
+   "name": "lsof",
+   "aliases": [
+    "list open files"
+   ],
+   "sub_kind": "process and system inspection",
+   "depth": "mid"
+  },
+  {
+   "name": "pgrep",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "mid"
+  },
+  {
+   "name": "pkill",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "mid"
+  },
+  {
+   "name": "hostname",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "mid"
+  },
+  {
+   "name": "vmstat",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "deep"
+  },
+  {
+   "name": "fuser",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "deep"
+  },
+  {
+   "name": "pstree",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "deep"
+  },
+  {
+   "name": "pmap",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "deep"
+  },
+  {
+   "name": "slabtop",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "deep"
+  },
+  {
+   "name": "sysctl",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "deep"
+  },
+  {
+   "name": "dmesg",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "deep"
+  },
+  {
+   "name": "lsns",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "deep"
+  },
+  {
+   "name": "lscpu",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "deep"
+  },
+  {
+   "name": "renice",
+   "aliases": [],
+   "sub_kind": "process and system inspection",
+   "depth": "deep"
+  },
+  {
+   "name": "tar",
+   "aliases": [
+    "tape archive"
+   ],
+   "sub_kind": "archiving and compression",
+   "depth": "common"
+  },
+  {
+   "name": "gzip",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "mid"
+  },
+  {
+   "name": "gunzip",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "mid"
+  },
+  {
+   "name": "zip",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "mid"
+  },
+  {
+   "name": "unzip",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "mid"
+  },
+  {
+   "name": "bzip2",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "mid"
+  },
+  {
+   "name": "xz",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "mid"
+  },
+  {
+   "name": "zcat",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "mid"
+  },
+  {
+   "name": "cpio",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "deep"
+  },
+  {
+   "name": "pax",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "deep"
+  },
+  {
+   "name": "compress",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "deep"
+  },
+  {
+   "name": "uncompress",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "deep"
+  },
+  {
+   "name": "ar",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "deep"
+  },
+  {
+   "name": "bunzip2",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "deep"
+  },
+  {
+   "name": "unxz",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "deep"
+  },
+  {
+   "name": "zgrep",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "deep"
+  },
+  {
+   "name": "uuencode",
+   "aliases": [],
+   "sub_kind": "archiving and compression",
+   "depth": "deep"
+  },
+  {
+   "name": "ping",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "common"
+  },
+  {
+   "name": "ssh",
+   "aliases": [
+    "secure shell"
+   ],
+   "sub_kind": "networking clients and tools",
+   "depth": "mid"
+  },
+  {
+   "name": "curl",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "mid"
+  },
+  {
+   "name": "wget",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "mid"
+  },
+  {
+   "name": "ifconfig",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "mid"
+  },
+  {
+   "name": "traceroute",
+   "aliases": [
+    "tracert"
+   ],
+   "sub_kind": "networking clients and tools",
+   "depth": "mid"
+  },
+  {
+   "name": "netstat",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "mid"
+  },
+  {
+   "name": "scp",
+   "aliases": [
+    "secure copy"
+   ],
+   "sub_kind": "networking clients and tools",
+   "depth": "mid"
+  },
+  {
+   "name": "telnet",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "mid"
+  },
+  {
+   "name": "ftp",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "mid"
+  },
+  {
+   "name": "nslookup",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "deep"
+  },
+  {
+   "name": "dig",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "deep"
+  },
+  {
+   "name": "nc",
+   "aliases": [
+    "netcat"
+   ],
+   "sub_kind": "networking clients and tools",
+   "depth": "deep"
+  },
+  {
+   "name": "ss",
+   "aliases": [
+    "socket statistics"
+   ],
+   "sub_kind": "networking clients and tools",
+   "depth": "deep"
+  },
+  {
+   "name": "arp",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "deep"
+  },
+  {
+   "name": "route",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "deep"
+  },
+  {
+   "name": "rsh",
+   "aliases": [
+    "remote shell"
+   ],
+   "sub_kind": "networking clients and tools",
+   "depth": "deep"
+  },
+  {
+   "name": "rlogin",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "deep"
+  },
+  {
+   "name": "rcp",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "deep"
+  },
+  {
+   "name": "talk",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "deep"
+  },
+  {
+   "name": "finger",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "deep"
+  },
+  {
+   "name": "whois",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "deep"
+  },
+  {
+   "name": "host",
+   "aliases": [],
+   "sub_kind": "networking clients and tools",
+   "depth": "deep"
+  },
+  {
+   "name": "sudo",
+   "aliases": [
+    "superuser do"
+   ],
+   "sub_kind": "user and permission tools",
+   "depth": "common"
+  },
+  {
+   "name": "chmod",
+   "aliases": [
+    "change mode"
+   ],
+   "sub_kind": "user and permission tools",
+   "depth": "common"
+  },
+  {
+   "name": "chown",
+   "aliases": [
+    "change owner"
+   ],
+   "sub_kind": "user and permission tools",
+   "depth": "mid"
+  },
+  {
+   "name": "su",
+   "aliases": [
+    "switch user"
+   ],
+   "sub_kind": "user and permission tools",
+   "depth": "mid"
+  },
+  {
+   "name": "passwd",
+   "aliases": [
+    "password"
+   ],
+   "sub_kind": "user and permission tools",
+   "depth": "mid"
+  },
+  {
+   "name": "id",
+   "aliases": [],
+   "sub_kind": "user and permission tools",
+   "depth": "mid"
+  },
+  {
+   "name": "who",
+   "aliases": [],
+   "sub_kind": "user and permission tools",
+   "depth": "mid"
+  },
+  {
+   "name": "whoami",
+   "aliases": [],
+   "sub_kind": "user and permission tools",
+   "depth": "mid"
+  },
+  {
+   "name": "chgrp",
+   "aliases": [
+    "change group"
+   ],
+   "sub_kind": "user and permission tools",
+   "depth": "deep"
+  },
+  {
+   "name": "groups",
+   "aliases": [],
+   "sub_kind": "user and permission tools",
+   "depth": "deep"
+  },
+  {
+   "name": "newgrp",
+   "aliases": [],
+   "sub_kind": "user and permission tools",
+   "depth": "deep"
+  },
+  {
+   "name": "visudo",
+   "aliases": [],
+   "sub_kind": "user and permission tools",
+   "depth": "deep"
+  },
+  {
+   "name": "useradd",
+   "aliases": [],
+   "sub_kind": "user and permission tools",
+   "depth": "deep"
+  },
+  {
+   "name": "last",
+   "aliases": [],
+   "sub_kind": "user and permission tools",
+   "depth": "deep"
+  },
+  {
+   "name": "w",
+   "aliases": [],
+   "sub_kind": "user and permission tools",
+   "depth": "deep"
+  },
+  {
+   "name": "chage",
+   "aliases": [],
+   "sub_kind": "user and permission tools",
+   "depth": "deep"
+  },
+  {
+   "name": "vipw",
+   "aliases": [],
+   "sub_kind": "user and permission tools",
+   "depth": "deep"
+  },
+  {
+   "name": "write",
+   "aliases": [],
+   "sub_kind": "user and permission tools",
+   "depth": "deep"
+  },
+  {
+   "name": "wall",
+   "aliases": [],
+   "sub_kind": "user and permission tools",
+   "depth": "deep"
+  },
+  {
+   "name": "mesg",
+   "aliases": [],
+   "sub_kind": "user and permission tools",
+   "depth": "deep"
+  },
+  {
+   "name": "mail",
+   "aliases": [
+    "mailx"
+   ],
+   "sub_kind": "user and permission tools",
+   "depth": "deep"
+  },
+  {
+   "name": "mount",
+   "aliases": [],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "mid"
+  },
+  {
+   "name": "umount",
+   "aliases": [
+    "unmount"
+   ],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "mid"
+  },
+  {
+   "name": "dd",
+   "aliases": [
+    "disk dump"
+   ],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "mid"
+  },
+  {
+   "name": "fdisk",
+   "aliases": [],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "mid"
+  },
+  {
+   "name": "lsblk",
+   "aliases": [
+    "list block devices"
+   ],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "mid"
+  },
+  {
+   "name": "mkfs",
+   "aliases": [],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "mid"
+  },
+  {
+   "name": "fsck",
+   "aliases": [],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "mid"
+  },
+  {
+   "name": "blkid",
+   "aliases": [],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "deep"
+  },
+  {
+   "name": "findmnt",
+   "aliases": [],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "deep"
+  },
+  {
+   "name": "mkswap",
+   "aliases": [],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "deep"
+  },
+  {
+   "name": "swapon",
+   "aliases": [],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "deep"
+  },
+  {
+   "name": "wipefs",
+   "aliases": [],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "deep"
+  },
+  {
+   "name": "fstrim",
+   "aliases": [],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "deep"
+  },
+  {
+   "name": "sfdisk",
+   "aliases": [],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "deep"
+  },
+  {
+   "name": "cfdisk",
+   "aliases": [],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "deep"
+  },
+  {
+   "name": "losetup",
+   "aliases": [],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "deep"
+  },
+  {
+   "name": "sync",
+   "aliases": [],
+   "sub_kind": "disk and filesystem tools",
+   "depth": "deep"
+  },
+  {
+   "name": "make",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "env",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "xargs",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "nohup",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "expr",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "timeout",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "nice",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "crontab",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "mid"
+  },
+  {
+   "name": "at",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "batch",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "script",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "m4",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "install",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "mktemp",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "flock",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "getconf",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "logger",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "stdbuf",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "seq",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "deep"
+  },
+  {
+   "name": "time",
+   "aliases": [],
+   "sub_kind": "build and scripting utilities",
+   "depth": "deep"
+  }
+ ]
+}

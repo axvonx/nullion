@@ -1,0 +1,1031 @@
+{
+ "cid": "profiler",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a profiler",
+ "probe_size": 119,
+ "head_how": "10 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Callgrind",
+  "function_graph tracer",
+  "jemalloc",
+  "tcmalloc",
+  "dotMemory",
+  "Valgrind",
+  "memcheck",
+  "Intel PCM",
+  "dotTrace",
+  "KCachegrind"
+ ],
+ "head_missing": [
+  "function_graph tracer",
+  "dotMemory",
+  "dotTrace"
+ ],
+ "share": 0.7,
+ "all_share": 0.487,
+ "probe": [
+  {
+   "name": "perf",
+   "aliases": [
+    "perf_events",
+    "linux perf",
+    "perf tool"
+   ],
+   "sub_kind": "CPU sampling",
+   "depth": "common"
+  },
+  {
+   "name": "gprof",
+   "aliases": [
+    "GNU gprof",
+    "gnu profiler"
+   ],
+   "sub_kind": "CPU sampling",
+   "depth": "common"
+  },
+  {
+   "name": "Intel VTune",
+   "aliases": [
+    "VTune",
+    "VTune Profiler",
+    "VTune Amplifier"
+   ],
+   "sub_kind": "CPU sampling",
+   "depth": "common"
+  },
+  {
+   "name": "OProfile",
+   "aliases": [
+    "oprofile"
+   ],
+   "sub_kind": "CPU sampling",
+   "depth": "mid"
+  },
+  {
+   "name": "bpftrace",
+   "aliases": [
+    "bpf trace"
+   ],
+   "sub_kind": "CPU sampling",
+   "depth": "mid"
+  },
+  {
+   "name": "gperftools",
+   "aliases": [
+    "Google Performance Tools",
+    "google-perftools",
+    "gperftools CPU profiler"
+   ],
+   "sub_kind": "CPU sampling",
+   "depth": "mid"
+  },
+  {
+   "name": "Very Sleepy",
+   "aliases": [
+    "verysleepy"
+   ],
+   "sub_kind": "CPU sampling",
+   "depth": "mid"
+  },
+  {
+   "name": "samply",
+   "aliases": [
+    "samply profiler"
+   ],
+   "sub_kind": "CPU sampling",
+   "depth": "deep"
+  },
+  {
+   "name": "Parca",
+   "aliases": [
+    "parca-agent"
+   ],
+   "sub_kind": "CPU sampling",
+   "depth": "deep"
+  },
+  {
+   "name": "Pyroscope",
+   "aliases": [
+    "Grafana Pyroscope"
+   ],
+   "sub_kind": "CPU sampling",
+   "depth": "deep"
+  },
+  {
+   "name": "Arm Streamline",
+   "aliases": [
+    "Streamline Performance Analyzer",
+    "ARM DS-5 Streamline"
+   ],
+   "sub_kind": "CPU sampling",
+   "depth": "deep"
+  },
+  {
+   "name": "AMD CodeXL",
+   "aliases": [
+    "CodeXL"
+   ],
+   "sub_kind": "CPU sampling",
+   "depth": "deep"
+  },
+  {
+   "name": "prof",
+   "aliases": [
+    "Unix prof",
+    "unix profiler"
+   ],
+   "sub_kind": "CPU sampling",
+   "depth": "deep"
+  },
+  {
+   "name": "Poor man's profiler",
+   "aliases": [
+    "poor mans profiler",
+    "pmp"
+   ],
+   "sub_kind": "CPU sampling",
+   "depth": "deep"
+  },
+  {
+   "name": "Tracy",
+   "aliases": [
+    "Tracy Profiler"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "common"
+  },
+  {
+   "name": "DTrace",
+   "aliases": [
+    "dtrace"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "common"
+  },
+  {
+   "name": "Callgrind",
+   "aliases": [
+    "valgrind callgrind"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "mid"
+  },
+  {
+   "name": "ftrace",
+   "aliases": [
+    "function tracer",
+    "Linux ftrace"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "mid"
+  },
+  {
+   "name": "Pin",
+   "aliases": [
+    "Intel Pin",
+    "Pin tool",
+    "pintool"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "mid"
+  },
+  {
+   "name": "Superluminal",
+   "aliases": [
+    "Superluminal Performance"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "mid"
+  },
+  {
+   "name": "Score-P",
+   "aliases": [
+    "scorep",
+    "score p"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "deep"
+  },
+  {
+   "name": "TAU",
+   "aliases": [
+    "Tuning and Analysis Utilities"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "deep"
+  },
+  {
+   "name": "Extrae",
+   "aliases": [
+    "BSC Extrae"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "deep"
+  },
+  {
+   "name": "Scalasca",
+   "aliases": [
+    "scalasca"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "deep"
+  },
+  {
+   "name": "uftrace",
+   "aliases": [
+    "user space function tracer"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "deep"
+  },
+  {
+   "name": "Dyninst",
+   "aliases": [
+    "DynInst"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "deep"
+  },
+  {
+   "name": "Optick",
+   "aliases": [
+    "Optick profiler"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "deep"
+  },
+  {
+   "name": "Remotery",
+   "aliases": [
+    "Remotery profiler"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "deep"
+  },
+  {
+   "name": "function_graph tracer",
+   "aliases": [
+    "function_graph",
+    "function graph tracer"
+   ],
+   "sub_kind": "tracing and instrumenting",
+   "depth": "deep"
+  },
+  {
+   "name": "massif",
+   "aliases": [
+    "Valgrind massif",
+    "ms_print"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "common"
+  },
+  {
+   "name": "VisualVM",
+   "aliases": [
+    "Visual VM"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "common"
+  },
+  {
+   "name": "heaptrack",
+   "aliases": [
+    "heaptrack profiler"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "mid"
+  },
+  {
+   "name": "jemalloc",
+   "aliases": [
+    "jemalloc heap profiler"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "mid"
+  },
+  {
+   "name": "tcmalloc",
+   "aliases": [
+    "TCMalloc heap profiler",
+    "gperftools heap profiler"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "mid"
+  },
+  {
+   "name": "Memray",
+   "aliases": [
+    "memray"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "mid"
+  },
+  {
+   "name": "Eclipse MAT",
+   "aliases": [
+    "Memory Analyzer",
+    "MAT"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "mid"
+  },
+  {
+   "name": "YourKit",
+   "aliases": [
+    "YourKit Java Profiler"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "mid"
+  },
+  {
+   "name": "JProfiler",
+   "aliases": [
+    "jprofiler"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "mid"
+  },
+  {
+   "name": "memory_profiler",
+   "aliases": [
+    "memory profiler",
+    "python memory_profiler"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "mid"
+  },
+  {
+   "name": "tracemalloc",
+   "aliases": [
+    "python tracemalloc"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "mid"
+  },
+  {
+   "name": "DHAT",
+   "aliases": [
+    "Valgrind DHAT",
+    "dynamic heap analysis tool"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "deep"
+  },
+  {
+   "name": "bytehound",
+   "aliases": [
+    "Bytehound"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "deep"
+  },
+  {
+   "name": "dotMemory",
+   "aliases": [
+    "JetBrains dotMemory"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "deep"
+  },
+  {
+   "name": "Fil",
+   "aliases": [
+    "Fil profiler",
+    "filprofiler"
+   ],
+   "sub_kind": "heap and allocation",
+   "depth": "deep"
+  },
+  {
+   "name": "Valgrind",
+   "aliases": [
+    "valgrind"
+   ],
+   "sub_kind": "memory-error checking",
+   "depth": "common"
+  },
+  {
+   "name": "memcheck",
+   "aliases": [
+    "Valgrind memcheck"
+   ],
+   "sub_kind": "memory-error checking",
+   "depth": "common"
+  },
+  {
+   "name": "AddressSanitizer",
+   "aliases": [
+    "ASan",
+    "address sanitizer"
+   ],
+   "sub_kind": "memory-error checking",
+   "depth": "common"
+  },
+  {
+   "name": "Electric Fence",
+   "aliases": [
+    "efence",
+    "electricfence"
+   ],
+   "sub_kind": "memory-error checking",
+   "depth": "mid"
+  },
+  {
+   "name": "Dr. Memory",
+   "aliases": [
+    "Dr Memory",
+    "drmemory"
+   ],
+   "sub_kind": "memory-error checking",
+   "depth": "mid"
+  },
+  {
+   "name": "LeakSanitizer",
+   "aliases": [
+    "LSan",
+    "leak sanitizer"
+   ],
+   "sub_kind": "memory-error checking",
+   "depth": "mid"
+  },
+  {
+   "name": "Purify",
+   "aliases": [
+    "IBM Purify",
+    "Rational Purify"
+   ],
+   "sub_kind": "memory-error checking",
+   "depth": "mid"
+  },
+  {
+   "name": "Insure++",
+   "aliases": [
+    "Insure plus plus",
+    "insure"
+   ],
+   "sub_kind": "memory-error checking",
+   "depth": "deep"
+  },
+  {
+   "name": "DUMA",
+   "aliases": [
+    "D.U.M.A."
+   ],
+   "sub_kind": "memory-error checking",
+   "depth": "deep"
+  },
+  {
+   "name": "BoundsChecker",
+   "aliases": [
+    "Bounds Checker"
+   ],
+   "sub_kind": "memory-error checking",
+   "depth": "deep"
+  },
+  {
+   "name": "MemorySanitizer",
+   "aliases": [
+    "MSan",
+    "memory sanitizer"
+   ],
+   "sub_kind": "memory-error checking",
+   "depth": "deep"
+  },
+  {
+   "name": "GWP-ASan",
+   "aliases": [
+    "GWP ASan"
+   ],
+   "sub_kind": "memory-error checking",
+   "depth": "deep"
+  },
+  {
+   "name": "likwid",
+   "aliases": [
+    "LIKWID",
+    "likwid-perfctr"
+   ],
+   "sub_kind": "hardware-counter",
+   "depth": "mid"
+  },
+  {
+   "name": "AMD uProf",
+   "aliases": [
+    "uProf",
+    "AMD μProf",
+    "AMD u-Prof"
+   ],
+   "sub_kind": "hardware-counter",
+   "depth": "mid"
+  },
+  {
+   "name": "PAPI",
+   "aliases": [
+    "Performance Application Programming Interface"
+   ],
+   "sub_kind": "hardware-counter",
+   "depth": "mid"
+  },
+  {
+   "name": "Nsight Systems",
+   "aliases": [
+    "NVIDIA Nsight Systems",
+    "nsys"
+   ],
+   "sub_kind": "hardware-counter",
+   "depth": "mid"
+  },
+  {
+   "name": "Nsight Compute",
+   "aliases": [
+    "NVIDIA Nsight Compute"
+   ],
+   "sub_kind": "hardware-counter",
+   "depth": "mid"
+  },
+  {
+   "name": "nvprof",
+   "aliases": [
+    "NVIDIA nvprof"
+   ],
+   "sub_kind": "hardware-counter",
+   "depth": "mid"
+  },
+  {
+   "name": "Intel PCM",
+   "aliases": [
+    "Performance Counter Monitor",
+    "pcm"
+   ],
+   "sub_kind": "hardware-counter",
+   "depth": "deep"
+  },
+  {
+   "name": "pmu-tools",
+   "aliases": [
+    "pmu tools"
+   ],
+   "sub_kind": "hardware-counter",
+   "depth": "deep"
+  },
+  {
+   "name": "toplev",
+   "aliases": [
+    "Linux toplev"
+   ],
+   "sub_kind": "hardware-counter",
+   "depth": "deep"
+  },
+  {
+   "name": "Intel Advisor",
+   "aliases": [
+    "Advisor"
+   ],
+   "sub_kind": "hardware-counter",
+   "depth": "deep"
+  },
+  {
+   "name": "HPCToolkit",
+   "aliases": [
+    "hpctoolkit"
+   ],
+   "sub_kind": "hardware-counter",
+   "depth": "deep"
+  },
+  {
+   "name": "perfmon2",
+   "aliases": [
+    "perfmon"
+   ],
+   "sub_kind": "hardware-counter",
+   "depth": "deep"
+  },
+  {
+   "name": "rocprof",
+   "aliases": [
+    "ROCm profiler"
+   ],
+   "sub_kind": "hardware-counter",
+   "depth": "deep"
+  },
+  {
+   "name": "cProfile",
+   "aliases": [
+    "python cProfile"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "common"
+  },
+  {
+   "name": "pprof",
+   "aliases": [
+    "Go pprof",
+    "google pprof"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "common"
+  },
+  {
+   "name": "py-spy",
+   "aliases": [
+    "pyspy"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "common"
+  },
+  {
+   "name": "Java Flight Recorder",
+   "aliases": [
+    "JFR",
+    "Flight Recorder"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "common"
+  },
+  {
+   "name": "line_profiler",
+   "aliases": [
+    "line profiler",
+    "kernprof"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "Scalene",
+   "aliases": [
+    "scalene"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "pyinstrument",
+   "aliases": [
+    "py instrument"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "async-profiler",
+   "aliases": [
+    "async profiler"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "Java Mission Control",
+   "aliases": [
+    "JMC",
+    "Mission Control"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "Xdebug",
+   "aliases": [
+    "xdebug profiler"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "cargo-flamegraph",
+   "aliases": [
+    "cargo flamegraph",
+    "Rust flamegraph"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "dotTrace",
+   "aliases": [
+    "JetBrains dotTrace"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "PerfView",
+   "aliases": [
+    "perfview"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "mid"
+  },
+  {
+   "name": "XHProf",
+   "aliases": [
+    "xhprof"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "deep"
+  },
+  {
+   "name": "stackprof",
+   "aliases": [
+    "Ruby stackprof"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "deep"
+  },
+  {
+   "name": "rbspy",
+   "aliases": [
+    "rbspy profiler"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "deep"
+  },
+  {
+   "name": "ruby-prof",
+   "aliases": [
+    "ruby prof"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "deep"
+  },
+  {
+   "name": "dotnet-trace",
+   "aliases": [
+    "dotnet trace"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "deep"
+  },
+  {
+   "name": "Devel::NYTProf",
+   "aliases": [
+    "NYTProf"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "deep"
+  },
+  {
+   "name": "ThreadScope",
+   "aliases": [
+    "threadscope"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "deep"
+  },
+  {
+   "name": "eprof",
+   "aliases": [
+    "Erlang eprof"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "deep"
+  },
+  {
+   "name": "fprof",
+   "aliases": [
+    "Erlang fprof"
+   ],
+   "sub_kind": "language runtime",
+   "depth": "deep"
+  },
+  {
+   "name": "Instruments",
+   "aliases": [
+    "Xcode Instruments",
+    "Apple Instruments"
+   ],
+   "sub_kind": "system and kernel-level",
+   "depth": "common"
+  },
+  {
+   "name": "Time Profiler",
+   "aliases": [
+    "Apple Time Profiler",
+    "Instruments Time Profiler"
+   ],
+   "sub_kind": "system and kernel-level",
+   "depth": "mid"
+  },
+  {
+   "name": "SystemTap",
+   "aliases": [
+    "systemtap",
+    "stap"
+   ],
+   "sub_kind": "system and kernel-level",
+   "depth": "mid"
+  },
+  {
+   "name": "Sysprof",
+   "aliases": [
+    "sysprof"
+   ],
+   "sub_kind": "system and kernel-level",
+   "depth": "mid"
+  },
+  {
+   "name": "Windows Performance Analyzer",
+   "aliases": [
+    "WPA",
+    "Windows Performance Toolkit"
+   ],
+   "sub_kind": "system and kernel-level",
+   "depth": "mid"
+  },
+  {
+   "name": "Perfetto",
+   "aliases": [
+    "perfetto"
+   ],
+   "sub_kind": "system and kernel-level",
+   "depth": "mid"
+  },
+  {
+   "name": "BCC",
+   "aliases": [
+    "bcc tools",
+    "BPF Compiler Collection"
+   ],
+   "sub_kind": "system and kernel-level",
+   "depth": "mid"
+  },
+  {
+   "name": "tprof",
+   "aliases": [
+    "AIX tprof"
+   ],
+   "sub_kind": "system and kernel-level",
+   "depth": "deep"
+  },
+  {
+   "name": "Xperf",
+   "aliases": [
+    "xperf"
+   ],
+   "sub_kind": "system and kernel-level",
+   "depth": "deep"
+  },
+  {
+   "name": "lockstat",
+   "aliases": [
+    "Solaris lockstat"
+   ],
+   "sub_kind": "system and kernel-level",
+   "depth": "deep"
+  },
+  {
+   "name": "Solaris Studio Performance Analyzer",
+   "aliases": [
+    "Oracle Performance Analyzer",
+    "Sun Studio Analyzer"
+   ],
+   "sub_kind": "system and kernel-level",
+   "depth": "deep"
+  },
+  {
+   "name": "HP Caliper",
+   "aliases": [
+    "Caliper"
+   ],
+   "sub_kind": "system and kernel-level",
+   "depth": "deep"
+  },
+  {
+   "name": "KUtrace",
+   "aliases": [
+    "kutrace"
+   ],
+   "sub_kind": "system and kernel-level",
+   "depth": "deep"
+  },
+  {
+   "name": "Shark",
+   "aliases": [
+    "Apple Shark",
+    "CHUD Shark"
+   ],
+   "sub_kind": "system and kernel-level",
+   "depth": "deep"
+  },
+  {
+   "name": "flame graphs",
+   "aliases": [
+    "flamegraph",
+    "FlameGraph",
+    "flame graph"
+   ],
+   "sub_kind": "visualization and analysis",
+   "depth": "common"
+  },
+  {
+   "name": "Chrome DevTools",
+   "aliases": [
+    "DevTools profiler",
+    "Chrome profiler"
+   ],
+   "sub_kind": "visualization and analysis",
+   "depth": "common"
+  },
+  {
+   "name": "KCachegrind",
+   "aliases": [
+    "kcachegrind",
+    "QCachegrind"
+   ],
+   "sub_kind": "visualization and analysis",
+   "depth": "mid"
+  },
+  {
+   "name": "speedscope",
+   "aliases": [
+    "Speedscope"
+   ],
+   "sub_kind": "visualization and analysis",
+   "depth": "mid"
+  },
+  {
+   "name": "Firefox Profiler",
+   "aliases": [
+    "Gecko Profiler",
+    "Perf.html"
+   ],
+   "sub_kind": "visualization and analysis",
+   "depth": "mid"
+  },
+  {
+   "name": "Hotspot",
+   "aliases": [
+    "KDAB Hotspot"
+   ],
+   "sub_kind": "visualization and analysis",
+   "depth": "mid"
+  },
+  {
+   "name": "SnakeViz",
+   "aliases": [
+    "snakeviz"
+   ],
+   "sub_kind": "visualization and analysis",
+   "depth": "mid"
+  },
+  {
+   "name": "gprof2dot",
+   "aliases": [
+    "gprof2dot.py"
+   ],
+   "sub_kind": "visualization and analysis",
+   "depth": "mid"
+  },
+  {
+   "name": "Vampir",
+   "aliases": [
+    "vampir"
+   ],
+   "sub_kind": "visualization and analysis",
+   "depth": "deep"
+  },
+  {
+   "name": "Paraver",
+   "aliases": [
+    "BSC Paraver"
+   ],
+   "sub_kind": "visualization and analysis",
+   "depth": "deep"
+  },
+  {
+   "name": "Jumpshot",
+   "aliases": [
+    "jumpshot"
+   ],
+   "sub_kind": "visualization and analysis",
+   "depth": "deep"
+  },
+  {
+   "name": "FlameScope",
+   "aliases": [
+    "Netflix FlameScope"
+   ],
+   "sub_kind": "visualization and analysis",
+   "depth": "deep"
+  },
+  {
+   "name": "inferno",
+   "aliases": [
+    "Rust inferno"
+   ],
+   "sub_kind": "visualization and analysis",
+   "depth": "deep"
+  },
+  {
+   "name": "Cube",
+   "aliases": [
+    "CubeGUI",
+    "Cube GUI"
+   ],
+   "sub_kind": "visualization and analysis",
+   "depth": "deep"
+  }
+ ]
+}

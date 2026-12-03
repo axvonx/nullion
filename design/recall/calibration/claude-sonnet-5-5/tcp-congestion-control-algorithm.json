@@ -1,0 +1,455 @@
+{
+ "cid": "tcp-congestion-control-algorithm",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a TCP congestion control algorithm",
+ "probe_size": 45,
+ "head_how": "10 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Reno",
+  "NewReno",
+  "Tahoe",
+  "TCP Hybla",
+  "Binomial congestion control",
+  "Agile-SD",
+  "TCP-NV",
+  "BBR",
+  "DCTCP",
+  "TCP Prague"
+ ],
+ "head_missing": [
+  "Agile-SD"
+ ],
+ "share": 0.9,
+ "all_share": 0.644,
+ "probe": [
+  {
+   "name": "Reno",
+   "aliases": [
+    "TCP Reno",
+    "Reno TCP"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "common"
+  },
+  {
+   "name": "CUBIC",
+   "aliases": [
+    "TCP CUBIC",
+    "TCP Cubic",
+    "cubic"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "common"
+  },
+  {
+   "name": "NewReno",
+   "aliases": [
+    "TCP NewReno",
+    "New Reno",
+    "TCP New Reno"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "common"
+  },
+  {
+   "name": "Tahoe",
+   "aliases": [
+    "TCP Tahoe"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "common"
+  },
+  {
+   "name": "BIC",
+   "aliases": [
+    "TCP BIC",
+    "Binary Increase Congestion control",
+    "TCP-BIC"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "common"
+  },
+  {
+   "name": "HighSpeed TCP",
+   "aliases": [
+    "HSTCP",
+    "High Speed TCP",
+    "highspeed",
+    "RFC 3649"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "mid"
+  },
+  {
+   "name": "Scalable TCP",
+   "aliases": [
+    "STCP",
+    "scalable"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "mid"
+  },
+  {
+   "name": "TCP Hybla",
+   "aliases": [
+    "Hybla",
+    "TCP-Hybla"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "mid"
+  },
+  {
+   "name": "Westwood+",
+   "aliases": [
+    "TCP Westwood+",
+    "Westwood plus",
+    "TCP Westwood Plus"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "mid"
+  },
+  {
+   "name": "H-TCP",
+   "aliases": [
+    "HTCP",
+    "Hamilton TCP",
+    "Hamilton-TCP"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "mid"
+  },
+  {
+   "name": "MPTCP LIA",
+   "aliases": [
+    "LIA",
+    "Linked Increases Algorithm",
+    "MPTCP coupled congestion control",
+    "RFC 6356"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "mid"
+  },
+  {
+   "name": "OLIA",
+   "aliases": [
+    "Opportunistic Linked Increases Algorithm",
+    "MPTCP OLIA"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "deep"
+  },
+  {
+   "name": "BALIA",
+   "aliases": [
+    "Balanced Linked Adaptation",
+    "MPTCP BALIA"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "deep"
+  },
+  {
+   "name": "TCP-Libra",
+   "aliases": [
+    "Libra",
+    "TCP Libra"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "deep"
+  },
+  {
+   "name": "TCP-Peach",
+   "aliases": [
+    "Peach",
+    "TCP Peach"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Binomial congestion control",
+   "aliases": [
+    "IIAD",
+    "SQRT",
+    "binomial algorithms"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "deep"
+  },
+  {
+   "name": "A-Reno",
+   "aliases": [
+    "Adaptive Reno",
+    "TCP Adaptive Reno",
+    "ARENO"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Agile-SD",
+   "aliases": [
+    "Agile SD",
+    "Agile-SD TCP"
+   ],
+   "sub_kind": "loss-based",
+   "depth": "deep"
+  },
+  {
+   "name": "TCP Vegas",
+   "aliases": [
+    "Vegas",
+    "TCP-Vegas"
+   ],
+   "sub_kind": "delay-based",
+   "depth": "common"
+  },
+  {
+   "name": "FAST TCP",
+   "aliases": [
+    "FastTCP",
+    "FAST",
+    "Fast AQM Scalable TCP"
+   ],
+   "sub_kind": "delay-based",
+   "depth": "common"
+  },
+  {
+   "name": "CDG",
+   "aliases": [
+    "CAIA Delay-Gradient",
+    "CAIA Delay Gradient",
+    "TCP CDG"
+   ],
+   "sub_kind": "delay-based",
+   "depth": "mid"
+  },
+  {
+   "name": "TCP-NV",
+   "aliases": [
+    "NV",
+    "New Vegas",
+    "TCP New Vegas"
+   ],
+   "sub_kind": "delay-based",
+   "depth": "mid"
+  },
+  {
+   "name": "wVegas",
+   "aliases": [
+    "Weighted Vegas",
+    "MPTCP wVegas"
+   ],
+   "sub_kind": "delay-based",
+   "depth": "deep"
+  },
+  {
+   "name": "TCP Santa Cruz",
+   "aliases": [
+    "Santa Cruz",
+    "TCP-Santa Cruz"
+   ],
+   "sub_kind": "delay-based",
+   "depth": "deep"
+  },
+  {
+   "name": "TCP Lola",
+   "aliases": [
+    "LoLa",
+    "Low Latency TCP",
+    "TCP-LoLa"
+   ],
+   "sub_kind": "delay-based",
+   "depth": "deep"
+  },
+  {
+   "name": "BBR",
+   "aliases": [
+    "TCP BBR",
+    "BBRv1",
+    "Bottleneck Bandwidth and RTT",
+    "Bottleneck Bandwidth and Round-trip propagation time"
+   ],
+   "sub_kind": "model- or rate-based",
+   "depth": "common"
+  },
+  {
+   "name": "BBRv2",
+   "aliases": [
+    "BBR v2",
+    "BBR2",
+    "TCP BBRv2"
+   ],
+   "sub_kind": "model- or rate-based",
+   "depth": "common"
+  },
+  {
+   "name": "BBRv3",
+   "aliases": [
+    "BBR v3",
+    "BBR3",
+    "TCP BBRv3"
+   ],
+   "sub_kind": "model- or rate-based",
+   "depth": "mid"
+  },
+  {
+   "name": "TCP Westwood",
+   "aliases": [
+    "Westwood",
+    "TCP-Westwood"
+   ],
+   "sub_kind": "model- or rate-based",
+   "depth": "mid"
+  },
+  {
+   "name": "TCP-Jersey",
+   "aliases": [
+    "Jersey",
+    "TCP Jersey"
+   ],
+   "sub_kind": "model- or rate-based",
+   "depth": "deep"
+  },
+  {
+   "name": "DCTCP",
+   "aliases": [
+    "Data Center TCP",
+    "Datacenter TCP",
+    "TCP DCTCP"
+   ],
+   "sub_kind": "ECN-based",
+   "depth": "common"
+  },
+  {
+   "name": "TCP Prague",
+   "aliases": [
+    "Prague",
+    "Prague congestion control",
+    "L4S Prague"
+   ],
+   "sub_kind": "ECN-based",
+   "depth": "mid"
+  },
+  {
+   "name": "D2TCP",
+   "aliases": [
+    "Deadline-Aware Datacenter TCP",
+    "Deadline Aware Data Center TCP"
+   ],
+   "sub_kind": "ECN-based",
+   "depth": "mid"
+  },
+  {
+   "name": "L2DCT",
+   "aliases": [
+    "Low Latency Data Center Transport",
+    "L2DCT TCP"
+   ],
+   "sub_kind": "ECN-based",
+   "depth": "deep"
+  },
+  {
+   "name": "A2DTCP",
+   "aliases": [
+    "Adaptive Acceleration Datacenter TCP",
+    "A2DTCP datacenter"
+   ],
+   "sub_kind": "ECN-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Compound TCP",
+   "aliases": [
+    "CTCP",
+    "C-TCP",
+    "TCP Compound"
+   ],
+   "sub_kind": "hybrid",
+   "depth": "common"
+  },
+  {
+   "name": "TCP Illinois",
+   "aliases": [
+    "Illinois",
+    "TCP-Illinois"
+   ],
+   "sub_kind": "hybrid",
+   "depth": "mid"
+  },
+  {
+   "name": "TCP Veno",
+   "aliases": [
+    "Veno",
+    "TCP-Veno"
+   ],
+   "sub_kind": "hybrid",
+   "depth": "mid"
+  },
+  {
+   "name": "YeAH-TCP",
+   "aliases": [
+    "YeAH",
+    "Yet Another HighSpeed TCP",
+    "TCP YeAH"
+   ],
+   "sub_kind": "hybrid",
+   "depth": "mid"
+  },
+  {
+   "name": "TCP Africa",
+   "aliases": [
+    "TCP-Africa",
+    "Africa",
+    "Adaptive and Fair Rapid Increase Congestion Avoidance"
+   ],
+   "sub_kind": "hybrid",
+   "depth": "deep"
+  },
+  {
+   "name": "TCP-Fit",
+   "aliases": [
+    "TCP Fit",
+    "Fit TCP"
+   ],
+   "sub_kind": "hybrid",
+   "depth": "deep"
+  },
+  {
+   "name": "TCP-Fusion",
+   "aliases": [
+    "Fusion",
+    "TCP Fusion"
+   ],
+   "sub_kind": "hybrid",
+   "depth": "deep"
+  },
+  {
+   "name": "Elastic-TCP",
+   "aliases": [
+    "Elastic TCP",
+    "ElasticTCP"
+   ],
+   "sub_kind": "hybrid",
+   "depth": "deep"
+  },
+  {
+   "name": "TCP-LP",
+   "aliases": [
+    "TCP Low Priority",
+    "TCP LP",
+    "Low Priority TCP"
+   ],
+   "sub_kind": "low-priority or background",
+   "depth": "mid"
+  },
+  {
+   "name": "TCP Nice",
+   "aliases": [
+    "Nice",
+    "TCP-Nice"
+   ],
+   "sub_kind": "low-priority or background",
+   "depth": "deep"
+  }
+ ]
+}

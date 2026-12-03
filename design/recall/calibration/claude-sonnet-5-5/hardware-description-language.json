@@ -1,0 +1,532 @@
+{
+ "cid": "hardware-description-language",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a hardware description language",
+ "probe_size": 59,
+ "head_how": "4 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Verilog",
+  "VHDL",
+  "SystemVerilog",
+  "Confluence",
+  "SystemC",
+  "Hydra",
+  "Chisel",
+  "Magma"
+ ],
+ "head_missing": [
+  "Confluence"
+ ],
+ "share": 0.875,
+ "all_share": 0.78,
+ "probe": [
+  {
+   "name": "Verilog",
+   "aliases": [
+    "Verilog HDL",
+    "Verilog-2001",
+    "Verilog-95",
+    "IEEE 1364"
+   ],
+   "sub_kind": "RTL and digital HDLs",
+   "depth": "common"
+  },
+  {
+   "name": "VHDL",
+   "aliases": [
+    "VHSIC Hardware Description Language",
+    "VHDL-2008",
+    "VHDL-93"
+   ],
+   "sub_kind": "RTL and digital HDLs",
+   "depth": "common"
+  },
+  {
+   "name": "SystemVerilog",
+   "aliases": [
+    "System Verilog",
+    "SV"
+   ],
+   "sub_kind": "RTL and digital HDLs",
+   "depth": "common"
+  },
+  {
+   "name": "AHDL",
+   "aliases": [
+    "Altera Hardware Description Language"
+   ],
+   "sub_kind": "RTL and digital HDLs",
+   "depth": "mid"
+  },
+  {
+   "name": "UDL/I",
+   "aliases": [
+    "UDL-I",
+    "Unified Design Language for Integrated circuits"
+   ],
+   "sub_kind": "RTL and digital HDLs",
+   "depth": "mid"
+  },
+  {
+   "name": "ELLA",
+   "aliases": [
+    "ELLA HDL"
+   ],
+   "sub_kind": "RTL and digital HDLs",
+   "depth": "deep"
+  },
+  {
+   "name": "Lola",
+   "aliases": [
+    "LOLA HDL",
+    "Logic Language"
+   ],
+   "sub_kind": "RTL and digital HDLs",
+   "depth": "deep"
+  },
+  {
+   "name": "SFL",
+   "aliases": [
+    "Structured Function description Language"
+   ],
+   "sub_kind": "RTL and digital HDLs",
+   "depth": "deep"
+  },
+  {
+   "name": "TL-Verilog",
+   "aliases": [
+    "Transaction-Level Verilog",
+    "TLV"
+   ],
+   "sub_kind": "RTL and digital HDLs",
+   "depth": "deep"
+  },
+  {
+   "name": "Confluence",
+   "aliases": [
+    "Confluence HDL"
+   ],
+   "sub_kind": "RTL and digital HDLs",
+   "depth": "deep"
+  },
+  {
+   "name": "Verilog-A",
+   "aliases": [
+    "VerilogA",
+    "Verilog A"
+   ],
+   "sub_kind": "Analog and mixed-signal",
+   "depth": "common"
+  },
+  {
+   "name": "Verilog-AMS",
+   "aliases": [
+    "Verilog AMS",
+    "VerilogAMS"
+   ],
+   "sub_kind": "Analog and mixed-signal",
+   "depth": "common"
+  },
+  {
+   "name": "VHDL-AMS",
+   "aliases": [
+    "VHDL AMS",
+    "IEEE 1076.1"
+   ],
+   "sub_kind": "Analog and mixed-signal",
+   "depth": "mid"
+  },
+  {
+   "name": "SystemC-AMS",
+   "aliases": [
+    "SystemC AMS"
+   ],
+   "sub_kind": "Analog and mixed-signal",
+   "depth": "mid"
+  },
+  {
+   "name": "ABEL",
+   "aliases": [
+    "Advanced Boolean Expression Language",
+    "ABEL-HDL"
+   ],
+   "sub_kind": "Programmable-logic (PLD) languages",
+   "depth": "common"
+  },
+  {
+   "name": "PALASM",
+   "aliases": [
+    "PAL Assembler",
+    "PALASM2"
+   ],
+   "sub_kind": "Programmable-logic (PLD) languages",
+   "depth": "common"
+  },
+  {
+   "name": "CUPL",
+   "aliases": [
+    "Compiler for Universal Programmable Logic"
+   ],
+   "sub_kind": "Programmable-logic (PLD) languages",
+   "depth": "mid"
+  },
+  {
+   "name": "SystemC",
+   "aliases": [
+    "System C",
+    "IEEE 1666"
+   ],
+   "sub_kind": "System-level modelling",
+   "depth": "common"
+  },
+  {
+   "name": "Handel-C",
+   "aliases": [
+    "HandelC",
+    "Handel C"
+   ],
+   "sub_kind": "System-level modelling",
+   "depth": "common"
+  },
+  {
+   "name": "SpecC",
+   "aliases": [
+    "Spec C"
+   ],
+   "sub_kind": "System-level modelling",
+   "depth": "mid"
+  },
+  {
+   "name": "HardwareC",
+   "aliases": [
+    "Hardware C"
+   ],
+   "sub_kind": "System-level modelling",
+   "depth": "mid"
+  },
+  {
+   "name": "SAFL",
+   "aliases": [
+    "Statically Allocated Parallel Functional Language"
+   ],
+   "sub_kind": "System-level modelling",
+   "depth": "deep"
+  },
+  {
+   "name": "PipelineC",
+   "aliases": [
+    "Pipeline C"
+   ],
+   "sub_kind": "System-level modelling",
+   "depth": "deep"
+  },
+  {
+   "name": "ForSyDe",
+   "aliases": [
+    "Formal System Design"
+   ],
+   "sub_kind": "System-level modelling",
+   "depth": "deep"
+  },
+  {
+   "name": "Chisel",
+   "aliases": [
+    "Chisel3",
+    "Chisel HDL",
+    "Constructing Hardware in a Scala Embedded Language"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "common"
+  },
+  {
+   "name": "MyHDL",
+   "aliases": [
+    "My HDL"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "common"
+  },
+  {
+   "name": "Amaranth",
+   "aliases": [
+    "Amaranth HDL",
+    "nMigen"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "common"
+  },
+  {
+   "name": "Clash",
+   "aliases": [
+    "CλaSH",
+    "CLaSH"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "common"
+  },
+  {
+   "name": "SpinalHDL",
+   "aliases": [
+    "Spinal HDL",
+    "Spinal"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "common"
+  },
+  {
+   "name": "Lava",
+   "aliases": [
+    "Haskell Lava",
+    "Chalmers Lava",
+    "Xilinx Lava"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "mid"
+  },
+  {
+   "name": "Hardcaml",
+   "aliases": [
+    "HardCaml",
+    "Hardcaml OCaml"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "mid"
+  },
+  {
+   "name": "PyRTL",
+   "aliases": [
+    "Py RTL"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "mid"
+  },
+  {
+   "name": "Migen",
+   "aliases": [
+    "Migen Python"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "mid"
+  },
+  {
+   "name": "Magma",
+   "aliases": [
+    "Magma Python",
+    "phanrahan magma"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "mid"
+  },
+  {
+   "name": "JHDL",
+   "aliases": [
+    "Java HDL",
+    "Just Another Hardware Description Language"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "mid"
+  },
+  {
+   "name": "PyMTL",
+   "aliases": [
+    "PyMTL3",
+    "Py MTL"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "mid"
+  },
+  {
+   "name": "ROHD",
+   "aliases": [
+    "Rapid Open Hardware Development"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "mid"
+  },
+  {
+   "name": "Hydra",
+   "aliases": [
+    "Hydra HDL"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "deep"
+  },
+  {
+   "name": "RHDL",
+   "aliases": [
+    "Ruby HDL"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "deep"
+  },
+  {
+   "name": "HDCaml",
+   "aliases": [
+    "HDCaml OCaml"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "deep"
+  },
+  {
+   "name": "Hawk",
+   "aliases": [
+    "Hawk Haskell"
+   ],
+   "sub_kind": "Hardware construction embedded in a host language",
+   "depth": "deep"
+  },
+  {
+   "name": "Bluespec",
+   "aliases": [
+    "BSV",
+    "Bluespec SystemVerilog",
+    "Bluespec Haskell",
+    "Bluespec Classic"
+   ],
+   "sub_kind": "Typed or high-level hardware languages",
+   "depth": "common"
+  },
+  {
+   "name": "Spade",
+   "aliases": [
+    "Spade HDL"
+   ],
+   "sub_kind": "Typed or high-level hardware languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Filament",
+   "aliases": [
+    "Filament HDL"
+   ],
+   "sub_kind": "Typed or high-level hardware languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Kôika",
+   "aliases": [
+    "Koika",
+    "Cuttlesim"
+   ],
+   "sub_kind": "Typed or high-level hardware languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Silice",
+   "aliases": [
+    "Silice HDL"
+   ],
+   "sub_kind": "Typed or high-level hardware languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Veryl",
+   "aliases": [
+    "Veryl HDL"
+   ],
+   "sub_kind": "Typed or high-level hardware languages",
+   "depth": "mid"
+  },
+  {
+   "name": "Lucid",
+   "aliases": [
+    "Lucid HDL",
+    "Alchitry Lucid"
+   ],
+   "sub_kind": "Typed or high-level hardware languages",
+   "depth": "mid"
+  },
+  {
+   "name": "DSLX",
+   "aliases": [
+    "XLS DSLX",
+    "DSL X"
+   ],
+   "sub_kind": "Typed or high-level hardware languages",
+   "depth": "mid"
+  },
+  {
+   "name": "Dahlia",
+   "aliases": [
+    "Dahlia HLS"
+   ],
+   "sub_kind": "Typed or high-level hardware languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Pyrope",
+   "aliases": [
+    "Pyrope HDL"
+   ],
+   "sub_kind": "Typed or high-level hardware languages",
+   "depth": "deep"
+  },
+  {
+   "name": "Gezel",
+   "aliases": [
+    "GEZEL",
+    "Gezel HDL"
+   ],
+   "sub_kind": "Hardware/software co-design",
+   "depth": "deep"
+  },
+  {
+   "name": "ISPS",
+   "aliases": [
+    "Instruction Set Processor Specification",
+    "Instruction Set Processor Specifications"
+   ],
+   "sub_kind": "Historical",
+   "depth": "mid"
+  },
+  {
+   "name": "AHPL",
+   "aliases": [
+    "A Hardware Programming Language"
+   ],
+   "sub_kind": "Historical",
+   "depth": "deep"
+  },
+  {
+   "name": "CDL",
+   "aliases": [
+    "Computer Design Language"
+   ],
+   "sub_kind": "Historical",
+   "depth": "deep"
+  },
+  {
+   "name": "DDL",
+   "aliases": [
+    "Digital Design Language"
+   ],
+   "sub_kind": "Historical",
+   "depth": "deep"
+  },
+  {
+   "name": "HILO",
+   "aliases": [
+    "HILO-2",
+    "Genrad HILO"
+   ],
+   "sub_kind": "Historical",
+   "depth": "deep"
+  },
+  {
+   "name": "TEGAS",
+   "aliases": [
+    "Test Generation and Simulation"
+   ],
+   "sub_kind": "Historical",
+   "depth": "deep"
+  },
+  {
+   "name": "CONLAN",
+   "aliases": [
+    "Consensus Language"
+   ],
+   "sub_kind": "Historical",
+   "depth": "deep"
+  }
+ ]
+}

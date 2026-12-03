@@ -6,38 +6,33 @@ Shared categories: 10
 
 | category | claude-haiku-5-5: share (head n, probe n) | claude-opus-5-5: share (head n, probe n) | claude-sonnet-5-5: share (head n, probe n) |
 |---|---|---|---|
-| ci-service | 93% (14, 54) | 93% (14, 59) | 76% (17, 60) |
-| documentation-generator | 88% (8, 59) | 75% (8, 68) | 100% (8, 63) |
-| historical-cipher | 81% (21, 52) | 96% (27, 60) | 65% (40, 118) |
-| linux-sysctl-key | 86% (7, 59) | 75% (4, 103) | 75% (4, 96) |
-| logging-library | 73% (11, 60) | 83% (12, 66) | 77% (13, 64) |
-| shading-technique | 90% (21, 54) | 83% (29, 60) | 86% (28, 64) |
-| software-metric | 75% (20, 68) | 85% (20, 73) | 67% (27, 98) |
-| typeface | 98% (44, 68) | 94% (53, 86) | 91% (46, 70) |
-| video-game-console-1990s | 93% (30, 34) | 88% (32, 36) | 85% (33, 39) |
-| win32-api-function | 100% (3, 60) | 75% (4, 87) | 50% (8, 181) |
-| **median** | **89%** (17, 59) | **84%** (17, 67) | **77%** (22, 67) |
+| ci-service | 100% (8, 54) | 100% (8, 59) | 88% (8, 60) |
+| documentation-generator | 88% (8, 59) | 100% (8, 68) | 88% (8, 63) |
+| historical-cipher | 86% (21, 52) | 96% (27, 60) | 76% (34, 118) |
+| linux-sysctl-key | 83% (6, 59) | 75% (4, 103) | 75% (4, 96) |
+| logging-library | 100% (8, 60) | 100% (8, 66) | 88% (8, 64) |
+| shading-technique | 90% (20, 54) | 84% (25, 60) | 87% (23, 64) |
+| software-metric | 75% (16, 68) | 88% (16, 73) | 68% (22, 98) |
+| typeface | 92% (12, 68) | 92% (13, 86) | 88% (8, 70) |
+| video-game-console-1990s | 93% (30, 34) | 90% (31, 36) | 88% (32, 39) |
+| win32-api-function | 100% (3, 60) | 75% (4, 87) | 62% (8, 181) |
+| **median** | **91%** (10, 59) | **91%** (10, 67) | **87%** (8, 67) |
 
 ## Well-known answers only one writer's probe found missing
 
-- ci-service · claude-opus-5-5: Abstruse CI
-- ci-service · claude-sonnet-5-5: Evergreen, Hercules CI, Integrity
+- ci-service · claude-sonnet-5-5: Integrity
 - documentation-generator · claude-haiku-5-5: Spectacle
-- documentation-generator · claude-opus-5-5: Hawkmoth, Starlight
-- historical-cipher · claude-haiku-5-5: Hagelin B-21, Lorenz SZ42, Purple cipher machine
-- historical-cipher · claude-sonnet-5-5: Alexander Hagelin B-21, Checkerboard cipher, Copiale cipher, Double transposition cipher, ECM Mark I, Enigma Abwehr, Enigma Commercial, Enigma I, Fish cipher, Homophonic substitution cipher, Red cipher machine, SIGSALY, Siemens T52, Sturgeon
+- documentation-generator · claude-sonnet-5-5: Scalar
+- historical-cipher · claude-haiku-5-5: Lorenz SZ42, Purple cipher machine
+- historical-cipher · claude-sonnet-5-5: Copiale cipher, Double transposition cipher, ECM Mark I, Enigma Abwehr, Enigma Commercial, Enigma I, Homophonic substitution cipher, SIGSALY
 - linux-sysctl-key · claude-haiku-5-5: kernel.hostname
-- logging-library · claude-haiku-5-5: Timbre
-- logging-library · claude-opus-5-5: Signale
-- logging-library · claude-sonnet-5-5: Reload4j, signale
+- logging-library · claude-sonnet-5-5: Reload4j
 - shading-technique · claude-haiku-5-5: Per-vertex lighting
-- shading-technique · claude-opus-5-5: bidirectional path tracing, horizon-based ambient occlusion, non-photorealistic rendering, percentage-closer soft shadows, ray marching
-- shading-technique · claude-sonnet-5-5: Horizon-based ambient occlusion, Percentage-closer soft shadows, Smooth shading
-- software-metric · claude-haiku-5-5: Abstractness, Burndown, Error rate, Requests per second, Statement coverage
-- software-metric · claude-sonnet-5-5: MC/DC, burndown, burnup chart, function coverage, latency, requests per second
-- typeface · claude-opus-5-5: Chiller, Lucida Handwriting
-- typeface · claude-sonnet-5-5: Bahnschrift, Textura
+- shading-technique · claude-opus-5-5: bidirectional path tracing, horizon-based ambient occlusion, non-photorealistic rendering, ray marching
+- shading-technique · claude-sonnet-5-5: Horizon-based ambient occlusion, Smooth shading
+- software-metric · claude-haiku-5-5: Burndown, Error rate, Requests per second, Statement coverage
+- software-metric · claude-sonnet-5-5: MC/DC, burndown, burnup chart, function coverage, requests per second
+- typeface · claude-opus-5-5: Lucida Handwriting
 - video-game-console-1990s · claude-haiku-5-5: Sega Mega Jet
-- video-game-console-1990s · claude-opus-5-5: Game Master
-- video-game-console-1990s · claude-sonnet-5-5: Capcom CPS Changer, TurboExpress
-- win32-api-function · claude-sonnet-5-5: WriteProcessMemory, closesocket, send
+- video-game-console-1990s · claude-sonnet-5-5: TurboExpress
+- win32-api-function · claude-sonnet-5-5: WriteProcessMemory, closesocket

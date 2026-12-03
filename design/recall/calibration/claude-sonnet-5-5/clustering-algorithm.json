@@ -1,0 +1,587 @@
+{
+ "cid": "clustering-algorithm",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a clustering algorithm",
+ "probe_size": 60,
+ "head_how": "13 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "k-means",
+  "k-means++",
+  "possibilistic c-means",
+  "agglomerative clustering",
+  "Ward's method",
+  "DIANA",
+  "SLINK",
+  "DBSCAN",
+  "HDBSCAN",
+  "Gaussian mixture model",
+  "spectral clustering",
+  "Markov clustering",
+  "self-organizing map"
+ ],
+ "head_missing": [
+  "possibilistic c-means"
+ ],
+ "share": 0.923,
+ "all_share": 0.767,
+ "probe": [
+  {
+   "name": "k-means",
+   "aliases": [
+    "kmeans",
+    "k means",
+    "k-means clustering",
+    "Lloyd's algorithm"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "common"
+  },
+  {
+   "name": "k-medoids",
+   "aliases": [
+    "kmedoids",
+    "k medoids",
+    "medoid clustering"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "common"
+  },
+  {
+   "name": "fuzzy c-means",
+   "aliases": [
+    "FCM",
+    "fuzzy cmeans",
+    "fuzzy k-means",
+    "c-means"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "common"
+  },
+  {
+   "name": "PAM",
+   "aliases": [
+    "partitioning around medoids"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "mid"
+  },
+  {
+   "name": "k-means++",
+   "aliases": [
+    "kmeans++",
+    "k means plus plus"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "mid"
+  },
+  {
+   "name": "k-modes",
+   "aliases": [
+    "kmodes",
+    "k modes"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "mid"
+  },
+  {
+   "name": "bisecting k-means",
+   "aliases": [
+    "bisecting kmeans",
+    "divisive k-means"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "mid"
+  },
+  {
+   "name": "mini-batch k-means",
+   "aliases": [
+    "minibatch kmeans",
+    "mini batch k-means"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "mid"
+  },
+  {
+   "name": "CLARANS",
+   "aliases": [
+    "clustering large applications based on randomized search"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "mid"
+  },
+  {
+   "name": "kernel k-means",
+   "aliases": [
+    "kernel kmeans"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "mid"
+  },
+  {
+   "name": "CLARA",
+   "aliases": [
+    "clustering large applications"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "deep"
+  },
+  {
+   "name": "X-means",
+   "aliases": [
+    "xmeans",
+    "x means"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "deep"
+  },
+  {
+   "name": "G-means",
+   "aliases": [
+    "gmeans",
+    "g means"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "deep"
+  },
+  {
+   "name": "k-prototypes",
+   "aliases": [
+    "kprototypes",
+    "k prototypes"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "deep"
+  },
+  {
+   "name": "possibilistic c-means",
+   "aliases": [
+    "PCM",
+    "possibilistic clustering"
+   ],
+   "sub_kind": "Partitioning",
+   "depth": "deep"
+  },
+  {
+   "name": "agglomerative clustering",
+   "aliases": [
+    "hierarchical clustering",
+    "agglomerative hierarchical clustering",
+    "HAC",
+    "hierarchical agglomerative clustering"
+   ],
+   "sub_kind": "Hierarchical",
+   "depth": "common"
+  },
+  {
+   "name": "Ward's method",
+   "aliases": [
+    "Ward",
+    "Ward linkage",
+    "Ward's minimum variance",
+    "Ward clustering"
+   ],
+   "sub_kind": "Hierarchical",
+   "depth": "common"
+  },
+  {
+   "name": "BIRCH",
+   "aliases": [
+    "CF-tree",
+    "balanced iterative reducing and clustering using hierarchies"
+   ],
+   "sub_kind": "Hierarchical",
+   "depth": "common"
+  },
+  {
+   "name": "single-linkage clustering",
+   "aliases": [
+    "single linkage",
+    "single-linkage",
+    "nearest neighbor clustering"
+   ],
+   "sub_kind": "Hierarchical",
+   "depth": "mid"
+  },
+  {
+   "name": "complete-linkage clustering",
+   "aliases": [
+    "complete linkage",
+    "complete-linkage",
+    "furthest neighbor clustering"
+   ],
+   "sub_kind": "Hierarchical",
+   "depth": "mid"
+  },
+  {
+   "name": "UPGMA",
+   "aliases": [
+    "average linkage",
+    "average-linkage clustering",
+    "unweighted pair group method with arithmetic mean"
+   ],
+   "sub_kind": "Hierarchical",
+   "depth": "mid"
+  },
+  {
+   "name": "CURE",
+   "aliases": [
+    "clustering using representatives"
+   ],
+   "sub_kind": "Hierarchical",
+   "depth": "mid"
+  },
+  {
+   "name": "Chameleon",
+   "aliases": [
+    "chameleon clustering",
+    "CHAMELEON"
+   ],
+   "sub_kind": "Hierarchical",
+   "depth": "mid"
+  },
+  {
+   "name": "DIANA",
+   "aliases": [
+    "divisive analysis",
+    "divisive clustering"
+   ],
+   "sub_kind": "Hierarchical",
+   "depth": "deep"
+  },
+  {
+   "name": "WPGMA",
+   "aliases": [
+    "weighted pair group method with arithmetic mean",
+    "McQuitty's method"
+   ],
+   "sub_kind": "Hierarchical",
+   "depth": "deep"
+  },
+  {
+   "name": "SLINK",
+   "aliases": [
+    "single-linkage algorithm SLINK"
+   ],
+   "sub_kind": "Hierarchical",
+   "depth": "deep"
+  },
+  {
+   "name": "DBSCAN",
+   "aliases": [
+    "density-based spatial clustering of applications with noise",
+    "db scan"
+   ],
+   "sub_kind": "Density-based",
+   "depth": "common"
+  },
+  {
+   "name": "OPTICS",
+   "aliases": [
+    "OPTICS algorithm",
+    "ordering points to identify the clustering structure"
+   ],
+   "sub_kind": "Density-based",
+   "depth": "common"
+  },
+  {
+   "name": "HDBSCAN",
+   "aliases": [
+    "hierarchical DBSCAN",
+    "hdb scan"
+   ],
+   "sub_kind": "Density-based",
+   "depth": "common"
+  },
+  {
+   "name": "DENCLUE",
+   "aliases": [
+    "density clustering",
+    "density-based clustering DENCLUE"
+   ],
+   "sub_kind": "Density-based",
+   "depth": "mid"
+  },
+  {
+   "name": "OPTICS-xi",
+   "aliases": [
+    "OPTICS xi",
+    "xi clustering"
+   ],
+   "sub_kind": "Density-based",
+   "depth": "deep"
+  },
+  {
+   "name": "DBSCAN++",
+   "aliases": [
+    "DBSCAN plus plus",
+    "dbscanpp"
+   ],
+   "sub_kind": "Density-based",
+   "depth": "deep"
+  },
+  {
+   "name": "GDBSCAN",
+   "aliases": [
+    "generalized DBSCAN"
+   ],
+   "sub_kind": "Density-based",
+   "depth": "deep"
+  },
+  {
+   "name": "DBCLASD",
+   "aliases": [
+    "distribution-based clustering of large spatial databases"
+   ],
+   "sub_kind": "Density-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Mean Shift",
+   "aliases": [
+    "mean-shift",
+    "meanshift",
+    "mean shift clustering"
+   ],
+   "sub_kind": "Mode-seeking and exemplar-based",
+   "depth": "common"
+  },
+  {
+   "name": "Affinity Propagation",
+   "aliases": [
+    "AP clustering",
+    "affinity propagation clustering"
+   ],
+   "sub_kind": "Mode-seeking and exemplar-based",
+   "depth": "common"
+  },
+  {
+   "name": "density peaks clustering",
+   "aliases": [
+    "density peak clustering",
+    "Rodriguez-Laio",
+    "clustering by fast search and find of density peaks",
+    "DPC"
+   ],
+   "sub_kind": "Mode-seeking and exemplar-based",
+   "depth": "mid"
+  },
+  {
+   "name": "Quick Shift",
+   "aliases": [
+    "quickshift",
+    "quick-shift"
+   ],
+   "sub_kind": "Mode-seeking and exemplar-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Gaussian mixture model",
+   "aliases": [
+    "GMM",
+    "Gaussian mixture models",
+    "mixture of Gaussians",
+    "EM clustering",
+    "expectation maximization",
+    "expectation-maximization"
+   ],
+   "sub_kind": "Model-based",
+   "depth": "common"
+  },
+  {
+   "name": "Dirichlet process mixture model",
+   "aliases": [
+    "DPMM",
+    "Dirichlet process mixture",
+    "DP mixture",
+    "Dirichlet process clustering"
+   ],
+   "sub_kind": "Model-based",
+   "depth": "mid"
+  },
+  {
+   "name": "latent class analysis",
+   "aliases": [
+    "LCA",
+    "latent class model",
+    "latent class clustering"
+   ],
+   "sub_kind": "Model-based",
+   "depth": "mid"
+  },
+  {
+   "name": "COBWEB",
+   "aliases": [
+    "cobweb clustering",
+    "COBWEB algorithm"
+   ],
+   "sub_kind": "Model-based",
+   "depth": "deep"
+  },
+  {
+   "name": "AutoClass",
+   "aliases": [
+    "auto class",
+    "AutoClass clustering"
+   ],
+   "sub_kind": "Model-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Bayesian hierarchical clustering",
+   "aliases": [
+    "BHC"
+   ],
+   "sub_kind": "Model-based",
+   "depth": "deep"
+  },
+  {
+   "name": "STING",
+   "aliases": [
+    "statistical information grid",
+    "statistical information grid-based clustering"
+   ],
+   "sub_kind": "Grid and subspace",
+   "depth": "mid"
+  },
+  {
+   "name": "CLIQUE",
+   "aliases": [
+    "clustering in quest",
+    "CLIQUE clustering"
+   ],
+   "sub_kind": "Grid and subspace",
+   "depth": "mid"
+  },
+  {
+   "name": "WaveCluster",
+   "aliases": [
+    "wave cluster",
+    "wavelet clustering"
+   ],
+   "sub_kind": "Grid and subspace",
+   "depth": "deep"
+  },
+  {
+   "name": "PROCLUS",
+   "aliases": [
+    "projected clustering"
+   ],
+   "sub_kind": "Grid and subspace",
+   "depth": "deep"
+  },
+  {
+   "name": "ORCLUS",
+   "aliases": [
+    "arbitrarily oriented projected clustering"
+   ],
+   "sub_kind": "Grid and subspace",
+   "depth": "deep"
+  },
+  {
+   "name": "SUBCLU",
+   "aliases": [
+    "density-connected subspace clustering"
+   ],
+   "sub_kind": "Grid and subspace",
+   "depth": "deep"
+  },
+  {
+   "name": "spectral clustering",
+   "aliases": [
+    "spectral cluster",
+    "spectral partitioning"
+   ],
+   "sub_kind": "Spectral and graph-similarity",
+   "depth": "common"
+  },
+  {
+   "name": "Markov clustering",
+   "aliases": [
+    "MCL",
+    "Markov cluster algorithm",
+    "MCL algorithm"
+   ],
+   "sub_kind": "Spectral and graph-similarity",
+   "depth": "common"
+  },
+  {
+   "name": "normalized cut",
+   "aliases": [
+    "Ncut",
+    "Shi-Malik",
+    "Shi–Malik",
+    "normalized cuts"
+   ],
+   "sub_kind": "Spectral and graph-similarity",
+   "depth": "mid"
+  },
+  {
+   "name": "ROCK",
+   "aliases": [
+    "robust clustering using links"
+   ],
+   "sub_kind": "Spectral and graph-similarity",
+   "depth": "deep"
+  },
+  {
+   "name": "Jarvis–Patrick clustering",
+   "aliases": [
+    "Jarvis-Patrick",
+    "shared nearest neighbor clustering",
+    "SNN clustering"
+   ],
+   "sub_kind": "Spectral and graph-similarity",
+   "depth": "deep"
+  },
+  {
+   "name": "spectral co-clustering",
+   "aliases": [
+    "spectral coclustering",
+    "Dhillon co-clustering",
+    "bipartite spectral graph partitioning"
+   ],
+   "sub_kind": "Spectral and graph-similarity",
+   "depth": "deep"
+  },
+  {
+   "name": "self-organizing map",
+   "aliases": [
+    "SOM",
+    "self-organising map",
+    "Kohonen map",
+    "Kohonen network",
+    "self organizing maps"
+   ],
+   "sub_kind": "Competitive and neural",
+   "depth": "common"
+  },
+  {
+   "name": "growing neural gas",
+   "aliases": [
+    "GNG",
+    "growing neural gas network"
+   ],
+   "sub_kind": "Competitive and neural",
+   "depth": "mid"
+  },
+  {
+   "name": "adaptive resonance theory",
+   "aliases": [
+    "ART",
+    "ART clustering",
+    "ART1",
+    "ART2"
+   ],
+   "sub_kind": "Competitive and neural",
+   "depth": "deep"
+  },
+  {
+   "name": "neural gas",
+   "aliases": [
+    "neural gas algorithm"
+   ],
+   "sub_kind": "Competitive and neural",
+   "depth": "deep"
+  }
+ ]
+}

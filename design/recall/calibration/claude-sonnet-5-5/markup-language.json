@@ -1,0 +1,581 @@
+{
+ "cid": "markup-language",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a markup language",
+ "probe_size": 63,
+ "head_how": "25 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "HTML",
+  "XML",
+  "SGML",
+  "Office Open XML",
+  "OpenDocument",
+  "Markdown",
+  "reStructuredText",
+  "AsciiDoc",
+  "Org-mode",
+  "Gemtext",
+  "MediaWiki wikitext",
+  "BBCode",
+  "LaTeX",
+  "TeX",
+  "Typst",
+  "troff",
+  "groff",
+  "SVG",
+  "MathML",
+  "RSS",
+  "MusicXML",
+  "Atom",
+  "KML",
+  "GPX",
+  "Javadoc"
+ ],
+ "head_missing": [
+  "GPX",
+  "Javadoc"
+ ],
+ "share": 0.92,
+ "all_share": 0.889,
+ "probe": [
+  {
+   "name": "HTML",
+   "aliases": [
+    "HyperText Markup Language",
+    "HTML5",
+    "XHTML"
+   ],
+   "sub_kind": "document standards",
+   "depth": "common"
+  },
+  {
+   "name": "XML",
+   "aliases": [
+    "Extensible Markup Language"
+   ],
+   "sub_kind": "document standards",
+   "depth": "common"
+  },
+  {
+   "name": "SGML",
+   "aliases": [
+    "Standard Generalized Markup Language"
+   ],
+   "sub_kind": "document standards",
+   "depth": "common"
+  },
+  {
+   "name": "DocBook",
+   "aliases": [
+    "Docbook XML"
+   ],
+   "sub_kind": "document standards",
+   "depth": "mid"
+  },
+  {
+   "name": "DITA",
+   "aliases": [
+    "Darwin Information Typing Architecture"
+   ],
+   "sub_kind": "document standards",
+   "depth": "mid"
+  },
+  {
+   "name": "TEI",
+   "aliases": [
+    "Text Encoding Initiative"
+   ],
+   "sub_kind": "document standards",
+   "depth": "deep"
+  },
+  {
+   "name": "S1000D",
+   "aliases": [
+    "S1000D XML"
+   ],
+   "sub_kind": "document standards",
+   "depth": "deep"
+  },
+  {
+   "name": "JATS",
+   "aliases": [
+    "Journal Article Tag Suite"
+   ],
+   "sub_kind": "document standards",
+   "depth": "deep"
+  },
+  {
+   "name": "HyTime",
+   "aliases": [
+    "Hypermedia/Time-based Structuring Language"
+   ],
+   "sub_kind": "document standards",
+   "depth": "deep"
+  },
+  {
+   "name": "Office Open XML",
+   "aliases": [
+    "OOXML"
+   ],
+   "sub_kind": "document standards",
+   "depth": "deep"
+  },
+  {
+   "name": "OpenDocument",
+   "aliases": [
+    "ODF",
+    "OpenDocument Format"
+   ],
+   "sub_kind": "document standards",
+   "depth": "deep"
+  },
+  {
+   "name": "Generalized Markup Language",
+   "aliases": [
+    "IBM GML",
+    "GML (IBM)"
+   ],
+   "sub_kind": "document standards",
+   "depth": "deep"
+  },
+  {
+   "name": "Markdown",
+   "aliases": [
+    "MD",
+    "CommonMark",
+    "GitHub Flavored Markdown"
+   ],
+   "sub_kind": "lightweight markup",
+   "depth": "common"
+  },
+  {
+   "name": "reStructuredText",
+   "aliases": [
+    "reST",
+    "RST"
+   ],
+   "sub_kind": "lightweight markup",
+   "depth": "common"
+  },
+  {
+   "name": "AsciiDoc",
+   "aliases": [
+    "Asciidoctor markup",
+    "adoc"
+   ],
+   "sub_kind": "lightweight markup",
+   "depth": "common"
+  },
+  {
+   "name": "Textile",
+   "aliases": [
+    "Textile markup"
+   ],
+   "sub_kind": "lightweight markup",
+   "depth": "common"
+  },
+  {
+   "name": "Org-mode",
+   "aliases": [
+    "Org mode",
+    "Org markup",
+    "org-mode markup"
+   ],
+   "sub_kind": "lightweight markup",
+   "depth": "mid"
+  },
+  {
+   "name": "Creole",
+   "aliases": [
+    "WikiCreole",
+    "Wiki Creole"
+   ],
+   "sub_kind": "lightweight markup",
+   "depth": "mid"
+  },
+  {
+   "name": "Setext",
+   "aliases": [
+    "Structure Enhanced Text"
+   ],
+   "sub_kind": "lightweight markup",
+   "depth": "deep"
+  },
+  {
+   "name": "Djot",
+   "aliases": [
+    "Djot markup"
+   ],
+   "sub_kind": "lightweight markup",
+   "depth": "deep"
+  },
+  {
+   "name": "Gemtext",
+   "aliases": [
+    "Gemini markup",
+    "text/gemini"
+   ],
+   "sub_kind": "lightweight markup",
+   "depth": "deep"
+  },
+  {
+   "name": "AsciiMath",
+   "aliases": [
+    "ASCIIMathML"
+   ],
+   "sub_kind": "lightweight markup",
+   "depth": "deep"
+  },
+  {
+   "name": "MediaWiki wikitext",
+   "aliases": [
+    "wikitext",
+    "MediaWiki markup",
+    "Wikipedia markup",
+    "wiki markup"
+   ],
+   "sub_kind": "wiki markup",
+   "depth": "mid"
+  },
+  {
+   "name": "Confluence wiki markup",
+   "aliases": [
+    "Confluence markup",
+    "Confluence wiki syntax"
+   ],
+   "sub_kind": "wiki markup",
+   "depth": "deep"
+  },
+  {
+   "name": "DokuWiki syntax",
+   "aliases": [
+    "DokuWiki markup",
+    "DokuWiki"
+   ],
+   "sub_kind": "wiki markup",
+   "depth": "deep"
+  },
+  {
+   "name": "PmWiki markup",
+   "aliases": [
+    "PmWiki syntax"
+   ],
+   "sub_kind": "wiki markup",
+   "depth": "deep"
+  },
+  {
+   "name": "BBCode",
+   "aliases": [
+    "Bulletin Board Code",
+    "bb code",
+    "phpBB code"
+   ],
+   "sub_kind": "forum markup",
+   "depth": "common"
+  },
+  {
+   "name": "Wakka markup",
+   "aliases": [
+    "WikkaWiki markup",
+    "Wakka"
+   ],
+   "sub_kind": "forum markup",
+   "depth": "deep"
+  },
+  {
+   "name": "mrkdwn",
+   "aliases": [
+    "Slack mrkdwn",
+    "Slack markup"
+   ],
+   "sub_kind": "forum markup",
+   "depth": "deep"
+  },
+  {
+   "name": "LaTeX",
+   "aliases": [
+    "LaTeX2e",
+    "pdfLaTeX"
+   ],
+   "sub_kind": "typesetting",
+   "depth": "common"
+  },
+  {
+   "name": "TeX",
+   "aliases": [
+    "plain TeX",
+    "Knuth TeX"
+   ],
+   "sub_kind": "typesetting",
+   "depth": "common"
+  },
+  {
+   "name": "ConTeXt",
+   "aliases": [
+    "Con TeXt"
+   ],
+   "sub_kind": "typesetting",
+   "depth": "mid"
+  },
+  {
+   "name": "Typst",
+   "aliases": [
+    "Typst markup"
+   ],
+   "sub_kind": "typesetting",
+   "depth": "mid"
+  },
+  {
+   "name": "Lout",
+   "aliases": [
+    "Lout typesetting system"
+   ],
+   "sub_kind": "typesetting",
+   "depth": "deep"
+  },
+  {
+   "name": "Scribe",
+   "aliases": [
+    "Scribe markup"
+   ],
+   "sub_kind": "typesetting",
+   "depth": "deep"
+  },
+  {
+   "name": "troff",
+   "aliases": [
+    "ditroff",
+    "typesetter roff"
+   ],
+   "sub_kind": "roff family",
+   "depth": "common"
+  },
+  {
+   "name": "nroff",
+   "aliases": [
+    "new roff"
+   ],
+   "sub_kind": "roff family",
+   "depth": "common"
+  },
+  {
+   "name": "groff",
+   "aliases": [
+    "GNU troff",
+    "GNU roff"
+   ],
+   "sub_kind": "roff family",
+   "depth": "mid"
+  },
+  {
+   "name": "Texinfo",
+   "aliases": [
+    "GNU Texinfo"
+   ],
+   "sub_kind": "roff family",
+   "depth": "mid"
+  },
+  {
+   "name": "RUNOFF",
+   "aliases": [
+    "DEC RUNOFF",
+    "TYPSET and RUNOFF"
+   ],
+   "sub_kind": "roff family",
+   "depth": "deep"
+  },
+  {
+   "name": "mdoc",
+   "aliases": [
+    "mdoc macros",
+    "BSD mdoc"
+   ],
+   "sub_kind": "roff family",
+   "depth": "deep"
+  },
+  {
+   "name": "eqn",
+   "aliases": [
+    "troff eqn",
+    "eqn preprocessor"
+   ],
+   "sub_kind": "roff family",
+   "depth": "deep"
+  },
+  {
+   "name": "SVG",
+   "aliases": [
+    "Scalable Vector Graphics"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "common"
+  },
+  {
+   "name": "MathML",
+   "aliases": [
+    "Mathematical Markup Language"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "common"
+  },
+  {
+   "name": "RSS",
+   "aliases": [
+    "Really Simple Syndication",
+    "RDF Site Summary"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "common"
+  },
+  {
+   "name": "XAML",
+   "aliases": [
+    "Extensible Application Markup Language"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "mid"
+  },
+  {
+   "name": "SMIL",
+   "aliases": [
+    "Synchronized Multimedia Integration Language"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "mid"
+  },
+  {
+   "name": "MusicXML",
+   "aliases": [
+    "Music XML"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "mid"
+  },
+  {
+   "name": "Atom",
+   "aliases": [
+    "Atom Syndication Format",
+    "Atom feed"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "mid"
+  },
+  {
+   "name": "KML",
+   "aliases": [
+    "Keyhole Markup Language"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "mid"
+  },
+  {
+   "name": "GML",
+   "aliases": [
+    "Geography Markup Language"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "mid"
+  },
+  {
+   "name": "XUL",
+   "aliases": [
+    "XML User Interface Language"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "mid"
+  },
+  {
+   "name": "GPX",
+   "aliases": [
+    "GPS Exchange Format"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "mid"
+  },
+  {
+   "name": "OPML",
+   "aliases": [
+    "Outline Processor Markup Language"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "mid"
+  },
+  {
+   "name": "GraphML",
+   "aliases": [
+    "Graph Markup Language"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "deep"
+  },
+  {
+   "name": "QuakeML",
+   "aliases": [
+    "Quake ML"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "deep"
+  },
+  {
+   "name": "OpenDRIVE",
+   "aliases": [
+    "ASAM OpenDRIVE"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "deep"
+  },
+  {
+   "name": "VoiceXML",
+   "aliases": [
+    "VXML"
+   ],
+   "sub_kind": "XML vocabularies",
+   "depth": "deep"
+  },
+  {
+   "name": "POD",
+   "aliases": [
+    "Plain Old Documentation",
+    "Perl POD"
+   ],
+   "sub_kind": "in-source documentation markup",
+   "depth": "mid"
+  },
+  {
+   "name": "Doxygen markup",
+   "aliases": [
+    "Doxygen comments",
+    "Doxygen tags"
+   ],
+   "sub_kind": "in-source documentation markup",
+   "depth": "mid"
+  },
+  {
+   "name": "Javadoc",
+   "aliases": [
+    "Javadoc tags",
+    "Javadoc comments"
+   ],
+   "sub_kind": "in-source documentation markup",
+   "depth": "mid"
+  },
+  {
+   "name": "RDoc",
+   "aliases": [
+    "RDoc markup",
+    "Ruby RDoc"
+   ],
+   "sub_kind": "in-source documentation markup",
+   "depth": "deep"
+  },
+  {
+   "name": "Haddock markup",
+   "aliases": [
+    "Haddock",
+    "Haddock comments"
+   ],
+   "sub_kind": "in-source documentation markup",
+   "depth": "deep"
+  }
+ ]
+}

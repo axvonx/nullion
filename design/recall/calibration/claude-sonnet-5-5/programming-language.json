@@ -1,0 +1,801 @@
+{
+ "cid": "programming-language",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a programming language",
+ "probe_size": 78,
+ "head_how": "63 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "C",
+  "C++",
+  "Rust",
+  "Objective-C",
+  "Zig",
+  "Ada",
+  "D",
+  "BCPL",
+  "Python",
+  "JavaScript",
+  "Java",
+  "C#",
+  "Go",
+  "Ruby",
+  "PHP",
+  "Swift",
+  "Kotlin",
+  "TypeScript",
+  "Perl",
+  "Bash",
+  "Lua",
+  "R",
+  "Julia",
+  "Scala",
+  "Smalltalk",
+  "Raku",
+  "REXX",
+  "Haskell",
+  "Lisp",
+  "Scheme",
+  "Clojure",
+  "Erlang",
+  "Elixir",
+  "OCaml",
+  "ML",
+  "Idris",
+  "Prolog",
+  "Datalog",
+  "APL",
+  "Forth",
+  "PostScript",
+  "J",
+  "K",
+  "COBOL",
+  "Fortran",
+  "Pascal",
+  "BASIC",
+  "ALGOL",
+  "Simula",
+  "Plankalkül",
+  "FLOW-MATIC",
+  "JOVIAL",
+  "MUMPS",
+  "SNOBOL",
+  "PL/I",
+  "Brainfuck",
+  "Whitespace",
+  "LOLCODE",
+  "Befunge",
+  "Malbolge",
+  "Shakespeare",
+  "Unlambda",
+  "FRACTRAN"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.974,
+ "probe": [
+  {
+   "name": "C",
+   "aliases": [
+    "c language",
+    "c programming language"
+   ],
+   "sub_kind": "systems",
+   "depth": "common"
+  },
+  {
+   "name": "C++",
+   "aliases": [
+    "cpp",
+    "c plus plus",
+    "cplusplus"
+   ],
+   "sub_kind": "systems",
+   "depth": "common"
+  },
+  {
+   "name": "Rust",
+   "aliases": [
+    "rust-lang",
+    "rustlang"
+   ],
+   "sub_kind": "systems",
+   "depth": "common"
+  },
+  {
+   "name": "Objective-C",
+   "aliases": [
+    "objc",
+    "obj-c",
+    "objective c"
+   ],
+   "sub_kind": "systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Zig",
+   "aliases": [
+    "ziglang",
+    "zig lang"
+   ],
+   "sub_kind": "systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Ada",
+   "aliases": [
+    "ada 95",
+    "ada programming language"
+   ],
+   "sub_kind": "systems",
+   "depth": "mid"
+  },
+  {
+   "name": "D",
+   "aliases": [
+    "dlang",
+    "d language",
+    "d programming language"
+   ],
+   "sub_kind": "systems",
+   "depth": "mid"
+  },
+  {
+   "name": "BCPL",
+   "aliases": [
+    "basic combined programming language"
+   ],
+   "sub_kind": "systems",
+   "depth": "deep"
+  },
+  {
+   "name": "BLISS",
+   "aliases": [
+    "bliss language",
+    "bliss-11",
+    "bliss-32"
+   ],
+   "sub_kind": "systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Odin",
+   "aliases": [
+    "odin-lang",
+    "odin language"
+   ],
+   "sub_kind": "systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Python",
+   "aliases": [
+    "python3",
+    "python 3",
+    "python 2",
+    "cpython",
+    "py"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "common"
+  },
+  {
+   "name": "JavaScript",
+   "aliases": [
+    "js",
+    "ecmascript",
+    "node.js",
+    "nodejs"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "common"
+  },
+  {
+   "name": "Java",
+   "aliases": [
+    "java se",
+    "openjdk"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "common"
+  },
+  {
+   "name": "C#",
+   "aliases": [
+    "c sharp",
+    "csharp",
+    "c-sharp"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "common"
+  },
+  {
+   "name": "Go",
+   "aliases": [
+    "golang",
+    "go lang",
+    "go language"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "common"
+  },
+  {
+   "name": "Ruby",
+   "aliases": [
+    "ruby on rails",
+    "jruby",
+    "mri ruby"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "common"
+  },
+  {
+   "name": "PHP",
+   "aliases": [
+    "php hypertext preprocessor",
+    "php5",
+    "php7"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "common"
+  },
+  {
+   "name": "Swift",
+   "aliases": [
+    "apple swift",
+    "swift language"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "common"
+  },
+  {
+   "name": "Kotlin",
+   "aliases": [
+    "kotlin jvm",
+    "kotlin native"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "common"
+  },
+  {
+   "name": "TypeScript",
+   "aliases": [
+    "ts",
+    "type script"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "common"
+  },
+  {
+   "name": "Perl",
+   "aliases": [
+    "perl5",
+    "perl 5",
+    "perl 6"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "mid"
+  },
+  {
+   "name": "Bash",
+   "aliases": [
+    "bourne again shell",
+    "bash shell",
+    "bash script"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "mid"
+  },
+  {
+   "name": "Lua",
+   "aliases": [
+    "luajit",
+    "lua script"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "mid"
+  },
+  {
+   "name": "R",
+   "aliases": [
+    "r language",
+    "r programming language",
+    "gnu s"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "mid"
+  },
+  {
+   "name": "Julia",
+   "aliases": [
+    "julia lang",
+    "julialang"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "mid"
+  },
+  {
+   "name": "Scala",
+   "aliases": [
+    "scala 3",
+    "scala language"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "mid"
+  },
+  {
+   "name": "Smalltalk",
+   "aliases": [
+    "squeak",
+    "pharo",
+    "smalltalk-80"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "mid"
+  },
+  {
+   "name": "Raku",
+   "aliases": [
+    "perl 6",
+    "perl6"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "deep"
+  },
+  {
+   "name": "REXX",
+   "aliases": [
+    "rexx",
+    "regina rexx",
+    "object rexx"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "deep"
+  },
+  {
+   "name": "Icon",
+   "aliases": [
+    "icon language",
+    "icon programming language"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "deep"
+  },
+  {
+   "name": "Io",
+   "aliases": [
+    "io language",
+    "io programming language"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "deep"
+  },
+  {
+   "name": "Self",
+   "aliases": [
+    "self language",
+    "self programming language"
+   ],
+   "sub_kind": "general-purpose and scripting",
+   "depth": "deep"
+  },
+  {
+   "name": "Haskell",
+   "aliases": [
+    "ghc haskell",
+    "haskell 98"
+   ],
+   "sub_kind": "functional",
+   "depth": "common"
+  },
+  {
+   "name": "Lisp",
+   "aliases": [
+    "common lisp",
+    "lisp 1.5",
+    "emacs lisp",
+    "elisp"
+   ],
+   "sub_kind": "functional",
+   "depth": "mid"
+  },
+  {
+   "name": "Scheme",
+   "aliases": [
+    "mit scheme",
+    "guile",
+    "r5rs"
+   ],
+   "sub_kind": "functional",
+   "depth": "mid"
+  },
+  {
+   "name": "Clojure",
+   "aliases": [
+    "clojurescript",
+    "clj"
+   ],
+   "sub_kind": "functional",
+   "depth": "mid"
+  },
+  {
+   "name": "Erlang",
+   "aliases": [
+    "erlang otp",
+    "erlang/otp"
+   ],
+   "sub_kind": "functional",
+   "depth": "mid"
+  },
+  {
+   "name": "Elixir",
+   "aliases": [
+    "elixir lang"
+   ],
+   "sub_kind": "functional",
+   "depth": "mid"
+  },
+  {
+   "name": "OCaml",
+   "aliases": [
+    "ocaml",
+    "objective caml",
+    "caml"
+   ],
+   "sub_kind": "functional",
+   "depth": "mid"
+  },
+  {
+   "name": "ML",
+   "aliases": [
+    "meta language",
+    "standard ml",
+    "sml"
+   ],
+   "sub_kind": "functional",
+   "depth": "mid"
+  },
+  {
+   "name": "Miranda",
+   "aliases": [
+    "miranda language"
+   ],
+   "sub_kind": "functional",
+   "depth": "deep"
+  },
+  {
+   "name": "Idris",
+   "aliases": [
+    "idris 2",
+    "idris2"
+   ],
+   "sub_kind": "functional",
+   "depth": "deep"
+  },
+  {
+   "name": "Curry",
+   "aliases": [
+    "curry language",
+    "pakcs"
+   ],
+   "sub_kind": "functional",
+   "depth": "deep"
+  },
+  {
+   "name": "Clean",
+   "aliases": [
+    "clean language",
+    "concurrent clean"
+   ],
+   "sub_kind": "functional",
+   "depth": "deep"
+  },
+  {
+   "name": "Prolog",
+   "aliases": [
+    "swi-prolog",
+    "swi prolog",
+    "gnu prolog"
+   ],
+   "sub_kind": "logic",
+   "depth": "mid"
+  },
+  {
+   "name": "Datalog",
+   "aliases": [
+    "datalog language"
+   ],
+   "sub_kind": "logic",
+   "depth": "deep"
+  },
+  {
+   "name": "Mercury",
+   "aliases": [
+    "mercury language",
+    "mercury programming language"
+   ],
+   "sub_kind": "logic",
+   "depth": "deep"
+  },
+  {
+   "name": "miniKanren",
+   "aliases": [
+    "minikanren",
+    "kanren"
+   ],
+   "sub_kind": "logic",
+   "depth": "deep"
+  },
+  {
+   "name": "Oz",
+   "aliases": [
+    "mozart oz",
+    "mozart programming system"
+   ],
+   "sub_kind": "logic",
+   "depth": "deep"
+  },
+  {
+   "name": "Picat",
+   "aliases": [
+    "picat language"
+   ],
+   "sub_kind": "logic",
+   "depth": "deep"
+  },
+  {
+   "name": "APL",
+   "aliases": [
+    "a programming language",
+    "dyalog apl",
+    "dyalog"
+   ],
+   "sub_kind": "array and stack",
+   "depth": "mid"
+  },
+  {
+   "name": "Forth",
+   "aliases": [
+    "gforth",
+    "forth language"
+   ],
+   "sub_kind": "array and stack",
+   "depth": "mid"
+  },
+  {
+   "name": "PostScript",
+   "aliases": [
+    "post script",
+    "ghostscript language"
+   ],
+   "sub_kind": "array and stack",
+   "depth": "mid"
+  },
+  {
+   "name": "J",
+   "aliases": [
+    "j language",
+    "j programming language"
+   ],
+   "sub_kind": "array and stack",
+   "depth": "deep"
+  },
+  {
+   "name": "K",
+   "aliases": [
+    "k language",
+    "kona",
+    "kx k"
+   ],
+   "sub_kind": "array and stack",
+   "depth": "deep"
+  },
+  {
+   "name": "BQN",
+   "aliases": [
+    "bqn language"
+   ],
+   "sub_kind": "array and stack",
+   "depth": "deep"
+  },
+  {
+   "name": "Factor",
+   "aliases": [
+    "factor language"
+   ],
+   "sub_kind": "array and stack",
+   "depth": "deep"
+  },
+  {
+   "name": "Joy",
+   "aliases": [
+    "joy language"
+   ],
+   "sub_kind": "array and stack",
+   "depth": "deep"
+  },
+  {
+   "name": "COBOL",
+   "aliases": [
+    "common business oriented language",
+    "cobol 85"
+   ],
+   "sub_kind": "historical and business",
+   "depth": "common"
+  },
+  {
+   "name": "Fortran",
+   "aliases": [
+    "formula translation",
+    "fortran 77",
+    "fortran 90"
+   ],
+   "sub_kind": "historical and business",
+   "depth": "mid"
+  },
+  {
+   "name": "Pascal",
+   "aliases": [
+    "turbo pascal",
+    "object pascal",
+    "delphi"
+   ],
+   "sub_kind": "historical and business",
+   "depth": "mid"
+  },
+  {
+   "name": "BASIC",
+   "aliases": [
+    "visual basic",
+    "qbasic",
+    "gw-basic",
+    "vb6"
+   ],
+   "sub_kind": "historical and business",
+   "depth": "mid"
+  },
+  {
+   "name": "ALGOL",
+   "aliases": [
+    "algol 60",
+    "algol 68",
+    "algol60",
+    "algol68"
+   ],
+   "sub_kind": "historical and business",
+   "depth": "mid"
+  },
+  {
+   "name": "Simula",
+   "aliases": [
+    "simula 67",
+    "simula67"
+   ],
+   "sub_kind": "historical and business",
+   "depth": "mid"
+  },
+  {
+   "name": "Plankalkül",
+   "aliases": [
+    "plankalkul",
+    "plankalkuel"
+   ],
+   "sub_kind": "historical and business",
+   "depth": "deep"
+  },
+  {
+   "name": "FLOW-MATIC",
+   "aliases": [
+    "flowmatic",
+    "flow matic"
+   ],
+   "sub_kind": "historical and business",
+   "depth": "deep"
+  },
+  {
+   "name": "JOVIAL",
+   "aliases": [
+    "jovial language"
+   ],
+   "sub_kind": "historical and business",
+   "depth": "deep"
+  },
+  {
+   "name": "MUMPS",
+   "aliases": [
+    "m language",
+    "cache objectscript"
+   ],
+   "sub_kind": "historical and business",
+   "depth": "deep"
+  },
+  {
+   "name": "SNOBOL",
+   "aliases": [
+    "snobol4",
+    "snobol 4"
+   ],
+   "sub_kind": "historical and business",
+   "depth": "deep"
+  },
+  {
+   "name": "PL/I",
+   "aliases": [
+    "pl1",
+    "pl/1",
+    "pli"
+   ],
+   "sub_kind": "historical and business",
+   "depth": "deep"
+  },
+  {
+   "name": "Brainfuck",
+   "aliases": [
+    "brainf***",
+    "bf",
+    "brain fuck"
+   ],
+   "sub_kind": "esoteric",
+   "depth": "mid"
+  },
+  {
+   "name": "Whitespace",
+   "aliases": [
+    "white space",
+    "whitespace language"
+   ],
+   "sub_kind": "esoteric",
+   "depth": "mid"
+  },
+  {
+   "name": "LOLCODE",
+   "aliases": [
+    "lol code",
+    "lolcode language"
+   ],
+   "sub_kind": "esoteric",
+   "depth": "mid"
+  },
+  {
+   "name": "Befunge",
+   "aliases": [
+    "befunge-93",
+    "befunge-98"
+   ],
+   "sub_kind": "esoteric",
+   "depth": "deep"
+  },
+  {
+   "name": "Malbolge",
+   "aliases": [
+    "malbolge language"
+   ],
+   "sub_kind": "esoteric",
+   "depth": "deep"
+  },
+  {
+   "name": "Shakespeare",
+   "aliases": [
+    "shakespeare programming language",
+    "spl"
+   ],
+   "sub_kind": "esoteric",
+   "depth": "deep"
+  },
+  {
+   "name": "Unlambda",
+   "aliases": [
+    "unlambda language"
+   ],
+   "sub_kind": "esoteric",
+   "depth": "deep"
+  },
+  {
+   "name": "FRACTRAN",
+   "aliases": [
+    "fractran language"
+   ],
+   "sub_kind": "esoteric",
+   "depth": "deep"
+  }
+ ]
+}

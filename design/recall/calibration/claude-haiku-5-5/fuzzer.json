@@ -3,27 +3,15 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a fuzzer",
  "probe_size": 52,
- "head_how": "14 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "2 probe answers with >= 1000 monthly Wikipedia views, topped up to 4 with the next most-viewed (a low-traffic category)",
  "head": [
   "AFL",
   "AFL++",
-  "Ankou",
-  "Dharma",
-  "Superion",
-  "Nautilus",
-  "Peach",
-  "Mutiny",
-  "trinity",
-  "Nyx",
-  "Snowboard",
-  "Jazzer",
-  "JQF",
-  "Atheris"
+  "syzkaller",
+  "Csmith"
  ],
- "head_missing": [
-  "Snowboard"
- ],
- "share": 0.929,
+ "head_missing": [],
+ "share": 1.0,
  "all_share": 0.904,
  "probe": [
   {

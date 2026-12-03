@@ -3,7 +3,7 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a shading technique",
  "probe_size": 54,
- "head_how": "21 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "20 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "Flat shading",
   "Gouraud shading",
@@ -20,7 +20,6 @@
   "Shadow mapping",
   "Shadow volumes",
   "Ambient occlusion",
-  "Subsurface scattering",
   "Path tracing",
   "Bidirectional path tracing",
   "Deferred shading",
@@ -31,7 +30,7 @@
   "Per-vertex lighting",
   "Bidirectional path tracing"
  ],
- "share": 0.905,
+ "share": 0.9,
  "all_share": 0.889,
  "probe": [
   {

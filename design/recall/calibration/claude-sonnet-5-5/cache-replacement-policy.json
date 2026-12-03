@@ -3,24 +3,21 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a cache replacement policy",
  "probe_size": 59,
- "head_how": "10 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "5 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "LRU",
   "LFU",
-  "Aging",
   "FIFO",
   "Random replacement",
-  "CLOCK",
   "LIFO",
-  "CAR",
-  "Mockingjay",
-  "SDBP"
+  "NRU",
+  "Second chance",
+  "CAR"
  ],
  "head_missing": [
-  "Aging",
   "LIFO"
  ],
- "share": 0.8,
+ "share": 0.875,
  "all_share": 0.864,
  "probe": [
   {

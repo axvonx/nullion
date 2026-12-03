@@ -1,0 +1,554 @@
+{
+ "cid": "linux-device-node",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Linux device node",
+ "probe_size": 65,
+ "head_how": "4 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "/dev/null",
+  "/dev/network_throughput",
+  "/dev/rtc",
+  "/dev/scanners/cuecat",
+  "/dev/random",
+  "/dev/urandom",
+  "/dev/network_latency",
+  "/dev/zero"
+ ],
+ "head_missing": [
+  "/dev/network_throughput",
+  "/dev/network_latency"
+ ],
+ "share": 0.75,
+ "all_share": 0.677,
+ "probe": [
+  {
+   "name": "/dev/null",
+   "aliases": [
+    "dev null",
+    "null device"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/zero",
+   "aliases": [
+    "dev zero",
+    "zero device"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/random",
+   "aliases": [
+    "dev random"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/urandom",
+   "aliases": [
+    "dev urandom"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/full",
+   "aliases": [
+    "dev full"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/mem",
+   "aliases": [
+    "dev mem"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/kmsg",
+   "aliases": [
+    "dev kmsg"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/kmem",
+   "aliases": [
+    "dev kmem"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/port",
+   "aliases": [
+    "dev port"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/cpu_dma_latency",
+   "aliases": [
+    "cpu_dma_latency"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/userfaultfd",
+   "aliases": [
+    "userfaultfd"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/oldmem",
+   "aliases": [
+    "dev oldmem"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/network_latency",
+   "aliases": [
+    "network_latency"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/network_throughput",
+   "aliases": [
+    "network_throughput"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/snapshot",
+   "aliases": [
+    "dev snapshot"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/udmabuf",
+   "aliases": [
+    "udmabuf"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/vga_arbiter",
+   "aliases": [
+    "vga_arbiter"
+   ],
+   "sub_kind": "memory and kernel pseudo-devices",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/tty",
+   "aliases": [
+    "dev tty"
+   ],
+   "sub_kind": "terminals and pseudo-terminals",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/console",
+   "aliases": [
+    "dev console"
+   ],
+   "sub_kind": "terminals and pseudo-terminals",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/ptmx",
+   "aliases": [
+    "dev ptmx",
+    "pty master multiplexer"
+   ],
+   "sub_kind": "terminals and pseudo-terminals",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/vcs",
+   "aliases": [
+    "dev vcs"
+   ],
+   "sub_kind": "terminals and pseudo-terminals",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/vcsa",
+   "aliases": [
+    "dev vcsa"
+   ],
+   "sub_kind": "terminals and pseudo-terminals",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/vcsu",
+   "aliases": [
+    "dev vcsu"
+   ],
+   "sub_kind": "terminals and pseudo-terminals",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/ttyprintk",
+   "aliases": [
+    "ttyprintk"
+   ],
+   "sub_kind": "terminals and pseudo-terminals",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/pts/ptmx",
+   "aliases": [
+    "pts ptmx"
+   ],
+   "sub_kind": "terminals and pseudo-terminals",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/loop-control",
+   "aliases": [
+    "loop-control",
+    "loop control"
+   ],
+   "sub_kind": "block and mapper control nodes",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/fuse",
+   "aliases": [
+    "dev fuse"
+   ],
+   "sub_kind": "block and mapper control nodes",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/mapper/control",
+   "aliases": [
+    "mapper control",
+    "device mapper control"
+   ],
+   "sub_kind": "block and mapper control nodes",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/btrfs-control",
+   "aliases": [
+    "btrfs-control"
+   ],
+   "sub_kind": "block and mapper control nodes",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/autofs",
+   "aliases": [
+    "dev autofs"
+   ],
+   "sub_kind": "block and mapper control nodes",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/ublk-control",
+   "aliases": [
+    "ublk-control"
+   ],
+   "sub_kind": "block and mapper control nodes",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/nvme-fabrics",
+   "aliases": [
+    "nvme-fabrics"
+   ],
+   "sub_kind": "block and mapper control nodes",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/rawctl",
+   "aliases": [
+    "dev rawctl"
+   ],
+   "sub_kind": "block and mapper control nodes",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/ubi_ctrl",
+   "aliases": [
+    "ubi_ctrl"
+   ],
+   "sub_kind": "block and mapper control nodes",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/cuse",
+   "aliases": [
+    "dev cuse"
+   ],
+   "sub_kind": "block and mapper control nodes",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/watchdog",
+   "aliases": [
+    "dev watchdog"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/rtc",
+   "aliases": [
+    "dev rtc"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/kvm",
+   "aliases": [
+    "dev kvm"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/uinput",
+   "aliases": [
+    "dev uinput"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/hpet",
+   "aliases": [
+    "dev hpet"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/nvram",
+   "aliases": [
+    "dev nvram"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/hwrng",
+   "aliases": [
+    "dev hwrng"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/vhost-net",
+   "aliases": [
+    "vhost-net"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/rfkill",
+   "aliases": [
+    "dev rfkill"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/uhid",
+   "aliases": [
+    "dev uhid"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/psaux",
+   "aliases": [
+    "dev psaux"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/ppp",
+   "aliases": [
+    "dev ppp"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/agpgart",
+   "aliases": [
+    "dev agpgart"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/kfd",
+   "aliases": [
+    "dev kfd"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/mcelog",
+   "aliases": [
+    "dev mcelog"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/apm_bios",
+   "aliases": [
+    "apm_bios"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/sgx_enclave",
+   "aliases": [
+    "sgx_enclave"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/sev",
+   "aliases": [
+    "dev sev"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/vsock",
+   "aliases": [
+    "dev vsock"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/vhost-vsock",
+   "aliases": [
+    "vhost-vsock"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/vhci",
+   "aliases": [
+    "dev vhci"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/capi20",
+   "aliases": [
+    "capi20"
+   ],
+   "sub_kind": "hardware and platform nodes",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/input/mice",
+   "aliases": [
+    "input mice",
+    "dev input mice"
+   ],
+   "sub_kind": "subsystem and vendor subdirectories",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/net/tun",
+   "aliases": [
+    "net tun",
+    "tun device"
+   ],
+   "sub_kind": "subsystem and vendor subdirectories",
+   "depth": "common"
+  },
+  {
+   "name": "/dev/dri/renderD128",
+   "aliases": [
+    "renderD128",
+    "dri renderD128"
+   ],
+   "sub_kind": "subsystem and vendor subdirectories",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/snd/seq",
+   "aliases": [
+    "snd seq"
+   ],
+   "sub_kind": "subsystem and vendor subdirectories",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/snd/timer",
+   "aliases": [
+    "snd timer"
+   ],
+   "sub_kind": "subsystem and vendor subdirectories",
+   "depth": "mid"
+  },
+  {
+   "name": "/dev/vfio/vfio",
+   "aliases": [
+    "vfio vfio"
+   ],
+   "sub_kind": "subsystem and vendor subdirectories",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/infiniband/rdma_cm",
+   "aliases": [
+    "rdma_cm"
+   ],
+   "sub_kind": "subsystem and vendor subdirectories",
+   "depth": "deep"
+  },
+  {
+   "name": "/dev/scanners/cuecat",
+   "aliases": [
+    "cuecat",
+    "scanners cuecat"
+   ],
+   "sub_kind": "subsystem and vendor subdirectories",
+   "depth": "deep"
+  }
+ ]
+}

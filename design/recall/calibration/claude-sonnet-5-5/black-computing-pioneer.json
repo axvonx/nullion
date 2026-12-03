@@ -1,0 +1,355 @@
+{
+ "cid": "black-computing-pioneer",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Black pioneer in computing",
+ "probe_size": 37,
+ "head_how": "9 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Mark Dean",
+  "Philip Emeagwali",
+  "Katherine Johnson",
+  "Dorothy Vaughan",
+  "Mary Jackson",
+  "Christine Darden",
+  "Timnit Gebru",
+  "Joy Buolamwini",
+  "Rediet Abebe"
+ ],
+ "head_missing": [
+  "Christine Darden"
+ ],
+ "share": 0.889,
+ "all_share": 0.622,
+ "probe": [
+  {
+   "name": "Mark Dean",
+   "aliases": [
+    "Mark Edward Dean",
+    "Dr. Mark Dean"
+   ],
+   "sub_kind": "Hardware and systems engineers",
+   "depth": "common"
+  },
+  {
+   "name": "Philip Emeagwali",
+   "aliases": [
+    "Emeagwali",
+    "Philip Chukwuemeka Emeagwali"
+   ],
+   "sub_kind": "Hardware and systems engineers",
+   "depth": "common"
+  },
+  {
+   "name": "Alan Emtage",
+   "aliases": [
+    "Emtage",
+    "Alan Emtage Archie"
+   ],
+   "sub_kind": "Hardware and systems engineers",
+   "depth": "common"
+  },
+  {
+   "name": "Roy Clay",
+   "aliases": [
+    "Roy L. Clay Sr.",
+    "Roy Clay Sr."
+   ],
+   "sub_kind": "Hardware and systems engineers",
+   "depth": "common"
+  },
+  {
+   "name": "Marc Hannah",
+   "aliases": [
+    "Marc R. Hannah"
+   ],
+   "sub_kind": "Hardware and systems engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Lisa Gelobter",
+   "aliases": [
+    "Gelobter"
+   ],
+   "sub_kind": "Hardware and systems engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Kwabena Boahen",
+   "aliases": [
+    "Boahen"
+   ],
+   "sub_kind": "Hardware and systems engineers",
+   "depth": "mid"
+  },
+  {
+   "name": "Jesse Eugene Russell",
+   "aliases": [
+    "Jesse Russell",
+    "Jesse E. Russell"
+   ],
+   "sub_kind": "Hardware and systems engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Otis Boykin",
+   "aliases": [
+    "Otis Frank Boykin",
+    "Boykin"
+   ],
+   "sub_kind": "Hardware and systems engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Thomas Mensah",
+   "aliases": [
+    "Thomas Mensah engineer",
+    "Tom Mensah"
+   ],
+   "sub_kind": "Hardware and systems engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Frank Greene",
+   "aliases": [
+    "Frank S. Greene",
+    "Frank Greene Jr."
+   ],
+   "sub_kind": "Hardware and systems engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Janet Emerson Bashen",
+   "aliases": [
+    "Janet Bashen",
+    "Bashen"
+   ],
+   "sub_kind": "Hardware and systems engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Gerald Lawson",
+   "aliases": [
+    "Jerry Lawson",
+    "Gerald A. Lawson",
+    "Gerald Anderson Lawson"
+   ],
+   "sub_kind": "Video game hardware and software engineers",
+   "depth": "common"
+  },
+  {
+   "name": "Shawn Alexander Allen",
+   "aliases": [
+    "Shawn Allen"
+   ],
+   "sub_kind": "Video game hardware and software engineers",
+   "depth": "deep"
+  },
+  {
+   "name": "Katherine Johnson",
+   "aliases": [
+    "Katherine G. Johnson",
+    "Katherine Coleman Goble Johnson",
+    "Katherine Coleman"
+   ],
+   "sub_kind": "Mathematicians and NASA computing staff",
+   "depth": "common"
+  },
+  {
+   "name": "Dorothy Vaughan",
+   "aliases": [
+    "Dorothy Johnson Vaughan"
+   ],
+   "sub_kind": "Mathematicians and NASA computing staff",
+   "depth": "common"
+  },
+  {
+   "name": "Mary Jackson",
+   "aliases": [
+    "Mary Winston Jackson"
+   ],
+   "sub_kind": "Mathematicians and NASA computing staff",
+   "depth": "common"
+  },
+  {
+   "name": "Annie Easley",
+   "aliases": [
+    "Annie J. Easley",
+    "Annie Jean Easley"
+   ],
+   "sub_kind": "Mathematicians and NASA computing staff",
+   "depth": "common"
+  },
+  {
+   "name": "Gladys West",
+   "aliases": [
+    "Gladys Mae West",
+    "Gladys B. West"
+   ],
+   "sub_kind": "Mathematicians and NASA computing staff",
+   "depth": "common"
+  },
+  {
+   "name": "Christine Darden",
+   "aliases": [
+    "Christine Mann Darden",
+    "Darden"
+   ],
+   "sub_kind": "Mathematicians and NASA computing staff",
+   "depth": "mid"
+  },
+  {
+   "name": "Melba Roy Mouton",
+   "aliases": [
+    "Melba Roy",
+    "Melba Mouton"
+   ],
+   "sub_kind": "Mathematicians and NASA computing staff",
+   "depth": "mid"
+  },
+  {
+   "name": "Evelyn Boyd Granville",
+   "aliases": [
+    "Evelyn Granville",
+    "Evelyn Boyd"
+   ],
+   "sub_kind": "Mathematicians and NASA computing staff",
+   "depth": "mid"
+  },
+  {
+   "name": "Valerie Thomas",
+   "aliases": [
+    "Valerie L. Thomas",
+    "Valerie Thomas NASA"
+   ],
+   "sub_kind": "Mathematicians and NASA computing staff",
+   "depth": "deep"
+  },
+  {
+   "name": "Jeanette Scissum",
+   "aliases": [
+    "Jeanette Scissum NASA",
+    "Scissum"
+   ],
+   "sub_kind": "Mathematicians and NASA computing staff",
+   "depth": "deep"
+  },
+  {
+   "name": "Marian Croak",
+   "aliases": [
+    "Marian Rogers Croak",
+    "Croak"
+   ],
+   "sub_kind": "Academic computer scientists and roboticists",
+   "depth": "common"
+  },
+  {
+   "name": "Ayanna Howard",
+   "aliases": [
+    "Ayanna Maccalla Howard",
+    "Howard roboticist"
+   ],
+   "sub_kind": "Academic computer scientists and roboticists",
+   "depth": "common"
+  },
+  {
+   "name": "Timnit Gebru",
+   "aliases": [
+    "Gebru",
+    "Dr. Timnit Gebru"
+   ],
+   "sub_kind": "Academic computer scientists and roboticists",
+   "depth": "common"
+  },
+  {
+   "name": "Joy Buolamwini",
+   "aliases": [
+    "Buolamwini",
+    "Dr. Joy Buolamwini"
+   ],
+   "sub_kind": "Academic computer scientists and roboticists",
+   "depth": "common"
+  },
+  {
+   "name": "Latanya Sweeney",
+   "aliases": [
+    "LaTanya Sweeney",
+    "Sweeney"
+   ],
+   "sub_kind": "Academic computer scientists and roboticists",
+   "depth": "mid"
+  },
+  {
+   "name": "Clarence Ellis",
+   "aliases": [
+    "Clarence Skip Ellis",
+    "Skip Ellis",
+    "Clarence A. Ellis"
+   ],
+   "sub_kind": "Academic computer scientists and roboticists",
+   "depth": "mid"
+  },
+  {
+   "name": "Juan Gilbert",
+   "aliases": [
+    "Juan E. Gilbert",
+    "Dr. Juan Gilbert"
+   ],
+   "sub_kind": "Academic computer scientists and roboticists",
+   "depth": "mid"
+  },
+  {
+   "name": "Valerie Taylor",
+   "aliases": [
+    "Valerie E. Taylor",
+    "Dr. Valerie Taylor"
+   ],
+   "sub_kind": "Academic computer scientists and roboticists",
+   "depth": "mid"
+  },
+  {
+   "name": "Jelani Nelson",
+   "aliases": [
+    "Nelson Berkeley",
+    "Jelani Osei Nelson"
+   ],
+   "sub_kind": "Academic computer scientists and roboticists",
+   "depth": "mid"
+  },
+  {
+   "name": "Rediet Abebe",
+   "aliases": [
+    "Abebe",
+    "Dr. Rediet Abebe"
+   ],
+   "sub_kind": "Academic computer scientists and roboticists",
+   "depth": "mid"
+  },
+  {
+   "name": "Anne-Marie Imafidon",
+   "aliases": [
+    "Anne Marie Imafidon",
+    "Imafidon"
+   ],
+   "sub_kind": "Academic computer scientists and roboticists",
+   "depth": "mid"
+  },
+  {
+   "name": "Kimberly Bryant",
+   "aliases": [
+    "Kimberly Bryant engineer",
+    "Bryant Black Girls Code"
+   ],
+   "sub_kind": "Academic computer scientists and roboticists",
+   "depth": "mid"
+  },
+  {
+   "name": "Carol Espy-Wilson",
+   "aliases": [
+    "Carol Y. Espy-Wilson",
+    "Espy-Wilson"
+   ],
+   "sub_kind": "Academic computer scientists and roboticists",
+   "depth": "deep"
+  }
+ ]
+}

@@ -3,7 +3,7 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a cryptographic hash function",
  "probe_size": 50,
- "head_how": "28 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "23 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "MD5",
   "SHA-1",
@@ -24,20 +24,15 @@
   "Keccak",
   "BLAKE2",
   "Whirlpool",
-  "Tiger",
   "BLAKE",
   "BLAKE2b",
   "BLAKE2s",
-  "BLAKE3",
-  "Panama",
-  "ECHO",
-  "Fugue",
-  "Blue Midnight Wish"
+  "BLAKE3"
  ],
  "head_missing": [
   "SHA-512/224"
  ],
- "share": 0.964,
+ "share": 0.957,
  "all_share": 0.98,
  "probe": [
   {

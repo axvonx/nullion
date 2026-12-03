@@ -3,22 +3,19 @@
  "writer": "claude-opus-5-5",
  "prompt": "Name a documentation generator",
  "probe_size": 68,
- "head_how": "8 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "2 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "Doxygen",
   "Javadoc",
-  "Haddock",
   "Sphinx",
-  "Starlight",
-  "Slate",
-  "Widdershins",
-  "Hawkmoth"
+  "makeinfo",
+  "JSDoc",
+  "MkDocs",
+  "NDoc",
+  "pydoc"
  ],
- "head_missing": [
-  "Starlight",
-  "Hawkmoth"
- ],
- "share": 0.75,
+ "head_missing": [],
+ "share": 1.0,
  "all_share": 0.75,
  "probe": [
   {

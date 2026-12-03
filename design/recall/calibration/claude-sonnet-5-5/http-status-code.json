@@ -1,0 +1,697 @@
+{
+ "cid": "http-status-code",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an HTTP status code",
+ "probe_size": 62,
+ "head_how": "59 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "100 Continue",
+  "101 Switching Protocols",
+  "102 Processing",
+  "103 Early Hints",
+  "200 OK",
+  "201 Created",
+  "204 No Content",
+  "202 Accepted",
+  "203 Non-Authoritative Information",
+  "205 Reset Content",
+  "207 Multi-Status",
+  "208 Already Reported",
+  "226 IM Used",
+  "301 Moved Permanently",
+  "302 Found",
+  "304 Not Modified",
+  "303 See Other",
+  "307 Temporary Redirect",
+  "308 Permanent Redirect",
+  "300 Multiple Choices",
+  "305 Use Proxy",
+  "404 Not Found",
+  "403 Forbidden",
+  "401 Unauthorized",
+  "400 Bad Request",
+  "429 Too Many Requests",
+  "418 I'm a Teapot",
+  "402 Payment Required",
+  "405 Method Not Allowed",
+  "406 Not Acceptable",
+  "407 Proxy Authentication Required",
+  "408 Request Timeout",
+  "409 Conflict",
+  "410 Gone",
+  "412 Precondition Failed",
+  "414 URI Too Long",
+  "415 Unsupported Media Type",
+  "416 Range Not Satisfiable",
+  "411 Length Required",
+  "417 Expectation Failed",
+  "421 Misdirected Request",
+  "423 Locked",
+  "424 Failed Dependency",
+  "425 Too Early",
+  "426 Upgrade Required",
+  "428 Precondition Required",
+  "431 Request Header Fields Too Large",
+  "451 Unavailable For Legal Reasons",
+  "500 Internal Server Error",
+  "503 Service Unavailable",
+  "502 Bad Gateway",
+  "504 Gateway Timeout",
+  "501 Not Implemented",
+  "505 HTTP Version Not Supported",
+  "506 Variant Also Negotiates",
+  "507 Insufficient Storage",
+  "508 Loop Detected",
+  "510 Not Extended",
+  "511 Network Authentication Required"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 1.0,
+ "probe": [
+  {
+   "name": "100 Continue",
+   "aliases": [
+    "100",
+    "Continue",
+    "HTTP 100"
+   ],
+   "sub_kind": "informational (1xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "101 Switching Protocols",
+   "aliases": [
+    "101",
+    "Switching Protocols",
+    "HTTP 101"
+   ],
+   "sub_kind": "informational (1xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "102 Processing",
+   "aliases": [
+    "102",
+    "Processing",
+    "HTTP 102"
+   ],
+   "sub_kind": "informational (1xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "103 Early Hints",
+   "aliases": [
+    "103",
+    "Early Hints",
+    "HTTP 103"
+   ],
+   "sub_kind": "informational (1xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "200 OK",
+   "aliases": [
+    "200",
+    "HTTP 200",
+    "200 Okay"
+   ],
+   "sub_kind": "success (2xx)",
+   "depth": "common"
+  },
+  {
+   "name": "201 Created",
+   "aliases": [
+    "201",
+    "Created",
+    "HTTP 201"
+   ],
+   "sub_kind": "success (2xx)",
+   "depth": "common"
+  },
+  {
+   "name": "204 No Content",
+   "aliases": [
+    "204",
+    "No Content",
+    "HTTP 204"
+   ],
+   "sub_kind": "success (2xx)",
+   "depth": "common"
+  },
+  {
+   "name": "202 Accepted",
+   "aliases": [
+    "202",
+    "Accepted",
+    "HTTP 202"
+   ],
+   "sub_kind": "success (2xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "206 Partial Content",
+   "aliases": [
+    "206",
+    "Partial Content",
+    "HTTP 206"
+   ],
+   "sub_kind": "success (2xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "203 Non-Authoritative Information",
+   "aliases": [
+    "203",
+    "Non-Authoritative Information",
+    "HTTP 203"
+   ],
+   "sub_kind": "success (2xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "205 Reset Content",
+   "aliases": [
+    "205",
+    "Reset Content",
+    "HTTP 205"
+   ],
+   "sub_kind": "success (2xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "207 Multi-Status",
+   "aliases": [
+    "207",
+    "Multi-Status",
+    "Multistatus"
+   ],
+   "sub_kind": "success (2xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "208 Already Reported",
+   "aliases": [
+    "208",
+    "Already Reported",
+    "HTTP 208"
+   ],
+   "sub_kind": "success (2xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "226 IM Used",
+   "aliases": [
+    "226",
+    "IM Used",
+    "HTTP 226"
+   ],
+   "sub_kind": "success (2xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "301 Moved Permanently",
+   "aliases": [
+    "301",
+    "Moved Permanently",
+    "HTTP 301"
+   ],
+   "sub_kind": "redirection (3xx)",
+   "depth": "common"
+  },
+  {
+   "name": "302 Found",
+   "aliases": [
+    "302",
+    "Moved Temporarily",
+    "HTTP 302"
+   ],
+   "sub_kind": "redirection (3xx)",
+   "depth": "common"
+  },
+  {
+   "name": "304 Not Modified",
+   "aliases": [
+    "304",
+    "Not Modified",
+    "HTTP 304"
+   ],
+   "sub_kind": "redirection (3xx)",
+   "depth": "common"
+  },
+  {
+   "name": "303 See Other",
+   "aliases": [
+    "303",
+    "See Other",
+    "HTTP 303"
+   ],
+   "sub_kind": "redirection (3xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "307 Temporary Redirect",
+   "aliases": [
+    "307",
+    "Temporary Redirect",
+    "HTTP 307"
+   ],
+   "sub_kind": "redirection (3xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "308 Permanent Redirect",
+   "aliases": [
+    "308",
+    "Permanent Redirect",
+    "HTTP 308"
+   ],
+   "sub_kind": "redirection (3xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "300 Multiple Choices",
+   "aliases": [
+    "300",
+    "Multiple Choices",
+    "HTTP 300"
+   ],
+   "sub_kind": "redirection (3xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "305 Use Proxy",
+   "aliases": [
+    "305",
+    "Use Proxy",
+    "HTTP 305"
+   ],
+   "sub_kind": "redirection (3xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "404 Not Found",
+   "aliases": [
+    "404",
+    "Not Found",
+    "HTTP 404",
+    "Page Not Found"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "common"
+  },
+  {
+   "name": "403 Forbidden",
+   "aliases": [
+    "403",
+    "Forbidden",
+    "HTTP 403"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "common"
+  },
+  {
+   "name": "401 Unauthorized",
+   "aliases": [
+    "401",
+    "Unauthorized",
+    "HTTP 401"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "common"
+  },
+  {
+   "name": "400 Bad Request",
+   "aliases": [
+    "400",
+    "Bad Request",
+    "HTTP 400"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "common"
+  },
+  {
+   "name": "429 Too Many Requests",
+   "aliases": [
+    "429",
+    "Too Many Requests",
+    "HTTP 429"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "common"
+  },
+  {
+   "name": "418 I'm a Teapot",
+   "aliases": [
+    "418",
+    "I'm a teapot",
+    "Im a teapot",
+    "teapot"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "common"
+  },
+  {
+   "name": "402 Payment Required",
+   "aliases": [
+    "402",
+    "Payment Required",
+    "HTTP 402"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "405 Method Not Allowed",
+   "aliases": [
+    "405",
+    "Method Not Allowed",
+    "HTTP 405"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "406 Not Acceptable",
+   "aliases": [
+    "406",
+    "Not Acceptable",
+    "HTTP 406"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "407 Proxy Authentication Required",
+   "aliases": [
+    "407",
+    "Proxy Authentication Required",
+    "HTTP 407"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "408 Request Timeout",
+   "aliases": [
+    "408",
+    "Request Timeout",
+    "HTTP 408"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "409 Conflict",
+   "aliases": [
+    "409",
+    "Conflict",
+    "HTTP 409"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "410 Gone",
+   "aliases": [
+    "410",
+    "Gone",
+    "HTTP 410"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "412 Precondition Failed",
+   "aliases": [
+    "412",
+    "Precondition Failed",
+    "HTTP 412"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "413 Content Too Large",
+   "aliases": [
+    "413",
+    "Payload Too Large",
+    "Request Entity Too Large",
+    "Content Too Large"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "414 URI Too Long",
+   "aliases": [
+    "414",
+    "URI Too Long",
+    "Request-URI Too Long",
+    "Request URI Too Long"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "415 Unsupported Media Type",
+   "aliases": [
+    "415",
+    "Unsupported Media Type",
+    "HTTP 415"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "416 Range Not Satisfiable",
+   "aliases": [
+    "416",
+    "Range Not Satisfiable",
+    "Requested Range Not Satisfiable"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "422 Unprocessable Content",
+   "aliases": [
+    "422",
+    "Unprocessable Entity",
+    "Unprocessable Content"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "411 Length Required",
+   "aliases": [
+    "411",
+    "Length Required",
+    "HTTP 411"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "417 Expectation Failed",
+   "aliases": [
+    "417",
+    "Expectation Failed",
+    "HTTP 417"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "421 Misdirected Request",
+   "aliases": [
+    "421",
+    "Misdirected Request",
+    "HTTP 421"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "423 Locked",
+   "aliases": [
+    "423",
+    "Locked",
+    "HTTP 423"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "424 Failed Dependency",
+   "aliases": [
+    "424",
+    "Failed Dependency",
+    "HTTP 424"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "425 Too Early",
+   "aliases": [
+    "425",
+    "Too Early",
+    "HTTP 425"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "426 Upgrade Required",
+   "aliases": [
+    "426",
+    "Upgrade Required",
+    "HTTP 426"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "428 Precondition Required",
+   "aliases": [
+    "428",
+    "Precondition Required",
+    "HTTP 428"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "431 Request Header Fields Too Large",
+   "aliases": [
+    "431",
+    "Request Header Fields Too Large",
+    "HTTP 431"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "451 Unavailable For Legal Reasons",
+   "aliases": [
+    "451",
+    "Unavailable For Legal Reasons",
+    "HTTP 451"
+   ],
+   "sub_kind": "client error (4xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "500 Internal Server Error",
+   "aliases": [
+    "500",
+    "Internal Server Error",
+    "HTTP 500"
+   ],
+   "sub_kind": "server error (5xx)",
+   "depth": "common"
+  },
+  {
+   "name": "503 Service Unavailable",
+   "aliases": [
+    "503",
+    "Service Unavailable",
+    "HTTP 503"
+   ],
+   "sub_kind": "server error (5xx)",
+   "depth": "common"
+  },
+  {
+   "name": "502 Bad Gateway",
+   "aliases": [
+    "502",
+    "Bad Gateway",
+    "HTTP 502"
+   ],
+   "sub_kind": "server error (5xx)",
+   "depth": "common"
+  },
+  {
+   "name": "504 Gateway Timeout",
+   "aliases": [
+    "504",
+    "Gateway Timeout",
+    "HTTP 504"
+   ],
+   "sub_kind": "server error (5xx)",
+   "depth": "common"
+  },
+  {
+   "name": "501 Not Implemented",
+   "aliases": [
+    "501",
+    "Not Implemented",
+    "HTTP 501"
+   ],
+   "sub_kind": "server error (5xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "505 HTTP Version Not Supported",
+   "aliases": [
+    "505",
+    "HTTP Version Not Supported",
+    "HTTP 505"
+   ],
+   "sub_kind": "server error (5xx)",
+   "depth": "mid"
+  },
+  {
+   "name": "506 Variant Also Negotiates",
+   "aliases": [
+    "506",
+    "Variant Also Negotiates",
+    "HTTP 506"
+   ],
+   "sub_kind": "server error (5xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "507 Insufficient Storage",
+   "aliases": [
+    "507",
+    "Insufficient Storage",
+    "HTTP 507"
+   ],
+   "sub_kind": "server error (5xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "508 Loop Detected",
+   "aliases": [
+    "508",
+    "Loop Detected",
+    "HTTP 508"
+   ],
+   "sub_kind": "server error (5xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "510 Not Extended",
+   "aliases": [
+    "510",
+    "Not Extended",
+    "HTTP 510"
+   ],
+   "sub_kind": "server error (5xx)",
+   "depth": "deep"
+  },
+  {
+   "name": "511 Network Authentication Required",
+   "aliases": [
+    "511",
+    "Network Authentication Required",
+    "HTTP 511"
+   ],
+   "sub_kind": "server error (5xx)",
+   "depth": "deep"
+  }
+ ]
+}

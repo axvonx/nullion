@@ -1,0 +1,553 @@
+{
+ "cid": "css-framework",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a CSS framework",
+ "probe_size": 59,
+ "head_how": "6 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "Bootstrap",
+  "Bulma",
+  "Metro UI",
+  "Tailwind CSS",
+  "Tacit",
+  "Bamboo CSS",
+  "Vanilla Framework",
+  "Carbon"
+ ],
+ "head_missing": [
+  "Bamboo CSS"
+ ],
+ "share": 0.875,
+ "all_share": 0.78,
+ "probe": [
+  {
+   "name": "Bootstrap",
+   "aliases": [
+    "Twitter Bootstrap",
+    "Bootstrap 5",
+    "Bootstrap 4",
+    "Bootstrap 3"
+   ],
+   "sub_kind": "component kits",
+   "depth": "common"
+  },
+  {
+   "name": "Bulma",
+   "aliases": [
+    "Bulma CSS"
+   ],
+   "sub_kind": "component kits",
+   "depth": "common"
+  },
+  {
+   "name": "Foundation",
+   "aliases": [
+    "Foundation for Sites",
+    "ZURB Foundation"
+   ],
+   "sub_kind": "component kits",
+   "depth": "common"
+  },
+  {
+   "name": "Materialize",
+   "aliases": [
+    "Materialize CSS",
+    "MaterializeCSS"
+   ],
+   "sub_kind": "component kits",
+   "depth": "common"
+  },
+  {
+   "name": "Semantic UI",
+   "aliases": [
+    "Semantic-UI",
+    "SemanticUI"
+   ],
+   "sub_kind": "component kits",
+   "depth": "common"
+  },
+  {
+   "name": "UIkit",
+   "aliases": [
+    "UI kit",
+    "YOOtheme UIkit"
+   ],
+   "sub_kind": "component kits",
+   "depth": "common"
+  },
+  {
+   "name": "Spectre.css",
+   "aliases": [
+    "Spectre",
+    "SpectreCSS"
+   ],
+   "sub_kind": "component kits",
+   "depth": "common"
+  },
+  {
+   "name": "Fomantic-UI",
+   "aliases": [
+    "Fomantic UI",
+    "Fomantic"
+   ],
+   "sub_kind": "component kits",
+   "depth": "mid"
+  },
+  {
+   "name": "Metro UI",
+   "aliases": [
+    "Metro UI CSS",
+    "Metro 4"
+   ],
+   "sub_kind": "component kits",
+   "depth": "mid"
+  },
+  {
+   "name": "Material Design Lite",
+   "aliases": [
+    "MDL",
+    "Material Design Lite CSS"
+   ],
+   "sub_kind": "component kits",
+   "depth": "mid"
+  },
+  {
+   "name": "Cirrus CSS",
+   "aliases": [
+    "Cirrus",
+    "Cirrus UI"
+   ],
+   "sub_kind": "component kits",
+   "depth": "deep"
+  },
+  {
+   "name": "Blaze UI",
+   "aliases": [
+    "BlazeUI",
+    "Blaze CSS"
+   ],
+   "sub_kind": "component kits",
+   "depth": "deep"
+  },
+  {
+   "name": "NES.css",
+   "aliases": [
+    "NES CSS",
+    "NESCSS"
+   ],
+   "sub_kind": "component kits",
+   "depth": "deep"
+  },
+  {
+   "name": "98.css",
+   "aliases": [
+    "98 CSS"
+   ],
+   "sub_kind": "component kits",
+   "depth": "deep"
+  },
+  {
+   "name": "PaperCSS",
+   "aliases": [
+    "Paper CSS"
+   ],
+   "sub_kind": "component kits",
+   "depth": "deep"
+  },
+  {
+   "name": "Bootflat",
+   "aliases": [
+    "Bootflat UI"
+   ],
+   "sub_kind": "component kits",
+   "depth": "deep"
+  },
+  {
+   "name": "Tailwind CSS",
+   "aliases": [
+    "Tailwind",
+    "TailwindCSS",
+    "Tailwind 4",
+    "Tailwind 3"
+   ],
+   "sub_kind": "utility-first",
+   "depth": "common"
+  },
+  {
+   "name": "Tachyons",
+   "aliases": [
+    "Tachyons CSS"
+   ],
+   "sub_kind": "utility-first",
+   "depth": "common"
+  },
+  {
+   "name": "Basscss",
+   "aliases": [
+    "Bass CSS",
+    "Basscss CSS"
+   ],
+   "sub_kind": "utility-first",
+   "depth": "mid"
+  },
+  {
+   "name": "Windi CSS",
+   "aliases": [
+    "WindiCSS",
+    "Windi"
+   ],
+   "sub_kind": "utility-first",
+   "depth": "mid"
+  },
+  {
+   "name": "UnoCSS",
+   "aliases": [
+    "Uno CSS",
+    "Unocss"
+   ],
+   "sub_kind": "utility-first",
+   "depth": "mid"
+  },
+  {
+   "name": "Atomic CSS",
+   "aliases": [
+    "Atomizer",
+    "ACSS",
+    "Yahoo Atomic CSS"
+   ],
+   "sub_kind": "utility-first",
+   "depth": "deep"
+  },
+  {
+   "name": "Skeleton",
+   "aliases": [
+    "Skeleton CSS",
+    "Skeleton framework"
+   ],
+   "sub_kind": "grid systems",
+   "depth": "common"
+  },
+  {
+   "name": "Pure",
+   "aliases": [
+    "Pure.css",
+    "Pure CSS",
+    "PureCSS",
+    "Yahoo Pure"
+   ],
+   "sub_kind": "grid systems",
+   "depth": "common"
+  },
+  {
+   "name": "960 Grid System",
+   "aliases": [
+    "960gs",
+    "960.gs",
+    "960 Grid"
+   ],
+   "sub_kind": "grid systems",
+   "depth": "mid"
+  },
+  {
+   "name": "YUI CSS",
+   "aliases": [
+    "YUI Grids",
+    "YUI CSS Grids",
+    "YUI Library CSS"
+   ],
+   "sub_kind": "grid systems",
+   "depth": "mid"
+  },
+  {
+   "name": "1140 Grid",
+   "aliases": [
+    "1140 CSS Grid",
+    "CSS Grid 1140"
+   ],
+   "sub_kind": "grid systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Unsemantic",
+   "aliases": [
+    "Unsemantic grid"
+   ],
+   "sub_kind": "grid systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Flexboxgrid",
+   "aliases": [
+    "flexboxgrid.com",
+    "Flexbox Grid"
+   ],
+   "sub_kind": "grid systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Concise CSS",
+   "aliases": [
+    "Concise CSS Framework",
+    "Concise"
+   ],
+   "sub_kind": "grid systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Milligram",
+   "aliases": [
+    "Milligram CSS"
+   ],
+   "sub_kind": "minimal and small kits",
+   "depth": "common"
+  },
+  {
+   "name": "Pico CSS",
+   "aliases": [
+    "Pico.css",
+    "PicoCSS",
+    "Pico"
+   ],
+   "sub_kind": "minimal and small kits",
+   "depth": "common"
+  },
+  {
+   "name": "Mini.css",
+   "aliases": [
+    "Mini CSS",
+    "MiniCSS"
+   ],
+   "sub_kind": "minimal and small kits",
+   "depth": "mid"
+  },
+  {
+   "name": "Chota",
+   "aliases": [
+    "Chota CSS"
+   ],
+   "sub_kind": "minimal and small kits",
+   "depth": "mid"
+  },
+  {
+   "name": "Halfmoon",
+   "aliases": [
+    "Halfmoon CSS",
+    "Halfmoon UI"
+   ],
+   "sub_kind": "minimal and small kits",
+   "depth": "mid"
+  },
+  {
+   "name": "Furtive",
+   "aliases": [
+    "Furtive CSS"
+   ],
+   "sub_kind": "minimal and small kits",
+   "depth": "deep"
+  },
+  {
+   "name": "Siimple",
+   "aliases": [
+    "Siimple CSS"
+   ],
+   "sub_kind": "minimal and small kits",
+   "depth": "deep"
+  },
+  {
+   "name": "Water.css",
+   "aliases": [
+    "Water CSS",
+    "WaterCSS"
+   ],
+   "sub_kind": "classless defaults",
+   "depth": "mid"
+  },
+  {
+   "name": "Picnic CSS",
+   "aliases": [
+    "Picnic",
+    "PicnicCSS"
+   ],
+   "sub_kind": "classless defaults",
+   "depth": "mid"
+  },
+  {
+   "name": "Sakura",
+   "aliases": [
+    "Sakura CSS",
+    "Sakura.css"
+   ],
+   "sub_kind": "classless defaults",
+   "depth": "mid"
+  },
+  {
+   "name": "Tacit",
+   "aliases": [
+    "Tacit CSS"
+   ],
+   "sub_kind": "classless defaults",
+   "depth": "mid"
+  },
+  {
+   "name": "Concrete",
+   "aliases": [
+    "Concrete CSS",
+    "Concrete.css"
+   ],
+   "sub_kind": "classless defaults",
+   "depth": "mid"
+  },
+  {
+   "name": "MVP.css",
+   "aliases": [
+    "MVP CSS",
+    "MVPCSS"
+   ],
+   "sub_kind": "classless defaults",
+   "depth": "deep"
+  },
+  {
+   "name": "Simple.css",
+   "aliases": [
+    "Simple CSS",
+    "SimpleCSS"
+   ],
+   "sub_kind": "classless defaults",
+   "depth": "deep"
+  },
+  {
+   "name": "new.css",
+   "aliases": [
+    "new CSS",
+    "newcss"
+   ],
+   "sub_kind": "classless defaults",
+   "depth": "deep"
+  },
+  {
+   "name": "Marx",
+   "aliases": [
+    "Marx CSS"
+   ],
+   "sub_kind": "classless defaults",
+   "depth": "deep"
+  },
+  {
+   "name": "Writ",
+   "aliases": [
+    "Writ CSS",
+    "Writ.css"
+   ],
+   "sub_kind": "classless defaults",
+   "depth": "deep"
+  },
+  {
+   "name": "Bamboo CSS",
+   "aliases": [
+    "Bamboo",
+    "Bamboo.css"
+   ],
+   "sub_kind": "classless defaults",
+   "depth": "deep"
+  },
+  {
+   "name": "Primer CSS",
+   "aliases": [
+    "Primer",
+    "GitHub Primer"
+   ],
+   "sub_kind": "design-system CSS",
+   "depth": "common"
+  },
+  {
+   "name": "Carbon",
+   "aliases": [
+    "Carbon Design System",
+    "IBM Carbon"
+   ],
+   "sub_kind": "design-system CSS",
+   "depth": "mid"
+  },
+  {
+   "name": "Lightning Design System",
+   "aliases": [
+    "SLDS",
+    "Salesforce Lightning Design System"
+   ],
+   "sub_kind": "design-system CSS",
+   "depth": "deep"
+  },
+  {
+   "name": "GOV.UK Frontend",
+   "aliases": [
+    "GOV.UK Design System",
+    "govuk-frontend"
+   ],
+   "sub_kind": "design-system CSS",
+   "depth": "deep"
+  },
+  {
+   "name": "U.S. Web Design System",
+   "aliases": [
+    "USWDS",
+    "US Web Design System"
+   ],
+   "sub_kind": "design-system CSS",
+   "depth": "deep"
+  },
+  {
+   "name": "Vanilla Framework",
+   "aliases": [
+    "Vanilla",
+    "Canonical Vanilla"
+   ],
+   "sub_kind": "design-system CSS",
+   "depth": "deep"
+  },
+  {
+   "name": "Blueprint CSS",
+   "aliases": [
+    "Blueprint",
+    "BlueprintCSS"
+   ],
+   "sub_kind": "historical",
+   "depth": "mid"
+  },
+  {
+   "name": "Gumby",
+   "aliases": [
+    "Gumby Framework",
+    "Gumby CSS"
+   ],
+   "sub_kind": "historical",
+   "depth": "mid"
+  },
+  {
+   "name": "Compass",
+   "aliases": [
+    "Compass framework",
+    "Compass Sass"
+   ],
+   "sub_kind": "historical",
+   "depth": "deep"
+  },
+  {
+   "name": "Topcoat",
+   "aliases": [
+    "Topcoat CSS",
+    "Adobe Topcoat"
+   ],
+   "sub_kind": "historical",
+   "depth": "deep"
+  },
+  {
+   "name": "Ink",
+   "aliases": [
+    "Ink CSS",
+    "SAPO Ink"
+   ],
+   "sub_kind": "historical",
+   "depth": "deep"
+  }
+ ]
+}

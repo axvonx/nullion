@@ -1,0 +1,679 @@
+{
+ "cid": "dec-computer",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Digital Equipment Corporation computer",
+ "probe_size": 70,
+ "head_how": "19 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "PDP-1",
+  "PDP-7",
+  "PDP-8",
+  "PDP-8/S",
+  "PDP-11",
+  "PDP-11/70",
+  "PDP-11/20",
+  "PDP-11/03",
+  "LSI-11",
+  "PDP-11/45",
+  "PDP-11/40",
+  "PDP-11/44",
+  "PDP-11/23",
+  "PDP-10",
+  "DECsystem-10",
+  "VAX-11/780",
+  "VAX",
+  "VAX-11/750",
+  "VAX-11/785"
+ ],
+ "head_missing": [
+  "PDP-11/44",
+  "VAX-11/785"
+ ],
+ "share": 0.895,
+ "all_share": 0.757,
+ "probe": [
+  {
+   "name": "PDP-1",
+   "aliases": [
+    "PDP1",
+    "PDP 1",
+    "Programmed Data Processor-1"
+   ],
+   "sub_kind": "18-bit minicomputers",
+   "depth": "common"
+  },
+  {
+   "name": "PDP-7",
+   "aliases": [
+    "PDP7",
+    "PDP 7"
+   ],
+   "sub_kind": "18-bit minicomputers",
+   "depth": "common"
+  },
+  {
+   "name": "PDP-9",
+   "aliases": [
+    "PDP9",
+    "PDP 9"
+   ],
+   "sub_kind": "18-bit minicomputers",
+   "depth": "mid"
+  },
+  {
+   "name": "PDP-15",
+   "aliases": [
+    "PDP15",
+    "PDP 15"
+   ],
+   "sub_kind": "18-bit minicomputers",
+   "depth": "mid"
+  },
+  {
+   "name": "PDP-4",
+   "aliases": [
+    "PDP4",
+    "PDP 4"
+   ],
+   "sub_kind": "18-bit minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "PDP-14",
+   "aliases": [
+    "PDP14",
+    "PDP 14"
+   ],
+   "sub_kind": "18-bit minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "PDP-16",
+   "aliases": [
+    "PDP16",
+    "PDP 16"
+   ],
+   "sub_kind": "18-bit minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "PDP-8",
+   "aliases": [
+    "PDP8",
+    "PDP 8"
+   ],
+   "sub_kind": "12-bit minicomputers",
+   "depth": "common"
+  },
+  {
+   "name": "PDP-5",
+   "aliases": [
+    "PDP5",
+    "PDP 5"
+   ],
+   "sub_kind": "12-bit minicomputers",
+   "depth": "common"
+  },
+  {
+   "name": "PDP-12",
+   "aliases": [
+    "PDP12",
+    "PDP 12"
+   ],
+   "sub_kind": "12-bit minicomputers",
+   "depth": "mid"
+  },
+  {
+   "name": "PDP-8/E",
+   "aliases": [
+    "PDP-8E",
+    "PDP8/E",
+    "PDP 8/E"
+   ],
+   "sub_kind": "12-bit minicomputers",
+   "depth": "mid"
+  },
+  {
+   "name": "PDP-8/I",
+   "aliases": [
+    "PDP-8I",
+    "PDP8/I",
+    "PDP 8/I"
+   ],
+   "sub_kind": "12-bit minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "PDP-8/S",
+   "aliases": [
+    "PDP-8S",
+    "PDP8/S"
+   ],
+   "sub_kind": "12-bit minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "PDP-8/L",
+   "aliases": [
+    "PDP-8L",
+    "PDP8/L"
+   ],
+   "sub_kind": "12-bit minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "PDP-8/A",
+   "aliases": [
+    "PDP-8A",
+    "PDP8/A"
+   ],
+   "sub_kind": "12-bit minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "LINC-8",
+   "aliases": [
+    "LINC8",
+    "LINC 8"
+   ],
+   "sub_kind": "12-bit minicomputers",
+   "depth": "deep"
+  },
+  {
+   "name": "PDP-11",
+   "aliases": [
+    "PDP11",
+    "PDP 11"
+   ],
+   "sub_kind": "16-bit PDP-11 family",
+   "depth": "common"
+  },
+  {
+   "name": "PDP-11/70",
+   "aliases": [
+    "PDP11/70",
+    "PDP 11/70"
+   ],
+   "sub_kind": "16-bit PDP-11 family",
+   "depth": "mid"
+  },
+  {
+   "name": "PDP-11/20",
+   "aliases": [
+    "PDP11/20",
+    "PDP 11/20"
+   ],
+   "sub_kind": "16-bit PDP-11 family",
+   "depth": "mid"
+  },
+  {
+   "name": "PDP-11/03",
+   "aliases": [
+    "PDP11/03",
+    "PDP 11/03"
+   ],
+   "sub_kind": "16-bit PDP-11 family",
+   "depth": "mid"
+  },
+  {
+   "name": "LSI-11",
+   "aliases": [
+    "LSI11",
+    "LSI 11"
+   ],
+   "sub_kind": "16-bit PDP-11 family",
+   "depth": "mid"
+  },
+  {
+   "name": "PDP-11/45",
+   "aliases": [
+    "PDP11/45",
+    "PDP 11/45"
+   ],
+   "sub_kind": "16-bit PDP-11 family",
+   "depth": "mid"
+  },
+  {
+   "name": "PDP-11/40",
+   "aliases": [
+    "PDP11/40",
+    "PDP 11/40"
+   ],
+   "sub_kind": "16-bit PDP-11 family",
+   "depth": "deep"
+  },
+  {
+   "name": "PDP-11/34",
+   "aliases": [
+    "PDP11/34",
+    "PDP 11/34"
+   ],
+   "sub_kind": "16-bit PDP-11 family",
+   "depth": "deep"
+  },
+  {
+   "name": "PDP-11/44",
+   "aliases": [
+    "PDP11/44",
+    "PDP 11/44"
+   ],
+   "sub_kind": "16-bit PDP-11 family",
+   "depth": "deep"
+  },
+  {
+   "name": "PDP-11/23",
+   "aliases": [
+    "PDP11/23",
+    "PDP 11/23"
+   ],
+   "sub_kind": "16-bit PDP-11 family",
+   "depth": "deep"
+  },
+  {
+   "name": "PDP-11/73",
+   "aliases": [
+    "PDP11/73",
+    "PDP 11/73"
+   ],
+   "sub_kind": "16-bit PDP-11 family",
+   "depth": "deep"
+  },
+  {
+   "name": "PDP-10",
+   "aliases": [
+    "PDP10",
+    "PDP 10"
+   ],
+   "sub_kind": "36-bit systems",
+   "depth": "common"
+  },
+  {
+   "name": "PDP-6",
+   "aliases": [
+    "PDP6",
+    "PDP 6"
+   ],
+   "sub_kind": "36-bit systems",
+   "depth": "mid"
+  },
+  {
+   "name": "DECSYSTEM-20",
+   "aliases": [
+    "DECsystem 20",
+    "DEC-20",
+    "DECSYSTEM20"
+   ],
+   "sub_kind": "36-bit systems",
+   "depth": "mid"
+  },
+  {
+   "name": "DECsystem-10",
+   "aliases": [
+    "DECsystem 10",
+    "DEC-10",
+    "DECSYSTEM10"
+   ],
+   "sub_kind": "36-bit systems",
+   "depth": "mid"
+  },
+  {
+   "name": "DECSYSTEM-2020",
+   "aliases": [
+    "DECsystem 2020",
+    "DEC 2020"
+   ],
+   "sub_kind": "36-bit systems",
+   "depth": "deep"
+  },
+  {
+   "name": "DECSYSTEM-2060",
+   "aliases": [
+    "DECsystem 2060",
+    "DEC 2060"
+   ],
+   "sub_kind": "36-bit systems",
+   "depth": "deep"
+  },
+  {
+   "name": "VAX-11/780",
+   "aliases": [
+    "VAX 11/780",
+    "VAX780",
+    "VAX-780"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "common"
+  },
+  {
+   "name": "VAX",
+   "aliases": [
+    "VAX computer",
+    "Virtual Address eXtension"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "common"
+  },
+  {
+   "name": "MicroVAX II",
+   "aliases": [
+    "MicroVAX 2",
+    "MicroVAX-II"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "common"
+  },
+  {
+   "name": "VAX-11/750",
+   "aliases": [
+    "VAX 11/750",
+    "VAX750"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "mid"
+  },
+  {
+   "name": "VAX 8600",
+   "aliases": [
+    "VAX-8600",
+    "VAX8600"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "mid"
+  },
+  {
+   "name": "VAX 9000",
+   "aliases": [
+    "VAX-9000",
+    "VAX9000"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "mid"
+  },
+  {
+   "name": "VAXstation",
+   "aliases": [
+    "VAX station",
+    "VAXstation 2000"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "mid"
+  },
+  {
+   "name": "MicroVAX",
+   "aliases": [
+    "MicroVAX I",
+    "Micro VAX"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "mid"
+  },
+  {
+   "name": "VAX-11/730",
+   "aliases": [
+    "VAX 11/730",
+    "VAX730"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "deep"
+  },
+  {
+   "name": "VAX-11/785",
+   "aliases": [
+    "VAX 11/785",
+    "VAX785"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "deep"
+  },
+  {
+   "name": "VAX 8800",
+   "aliases": [
+    "VAX-8800",
+    "VAX8800"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "deep"
+  },
+  {
+   "name": "VAX 6000",
+   "aliases": [
+    "VAX-6000",
+    "VAX6000"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "deep"
+  },
+  {
+   "name": "VAX 4000",
+   "aliases": [
+    "VAX-4000",
+    "VAX4000"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "deep"
+  },
+  {
+   "name": "VAX 7000",
+   "aliases": [
+    "VAX-7000",
+    "VAX7000"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "deep"
+  },
+  {
+   "name": "MicroVAX 3100",
+   "aliases": [
+    "MicroVAX3100",
+    "uVAX 3100"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "deep"
+  },
+  {
+   "name": "VAXserver",
+   "aliases": [
+    "VAXserver 3100",
+    "VAX server"
+   ],
+   "sub_kind": "32-bit VAX systems",
+   "depth": "deep"
+  },
+  {
+   "name": "DECstation 3100",
+   "aliases": [
+    "DECstation3100",
+    "DEC 3100",
+    "DECstation"
+   ],
+   "sub_kind": "Workstations and desktops",
+   "depth": "common"
+  },
+  {
+   "name": "Rainbow 100",
+   "aliases": [
+    "DEC Rainbow",
+    "Rainbow",
+    "Rainbow 100+"
+   ],
+   "sub_kind": "Workstations and desktops",
+   "depth": "common"
+  },
+  {
+   "name": "DECmate",
+   "aliases": [
+    "DECmate II",
+    "DEC mate"
+   ],
+   "sub_kind": "Workstations and desktops",
+   "depth": "mid"
+  },
+  {
+   "name": "Professional 350",
+   "aliases": [
+    "PRO-350",
+    "PRO 350",
+    "DEC Professional"
+   ],
+   "sub_kind": "Workstations and desktops",
+   "depth": "mid"
+  },
+  {
+   "name": "DECstation 5000",
+   "aliases": [
+    "DECstation5000",
+    "DEC 5000"
+   ],
+   "sub_kind": "Workstations and desktops",
+   "depth": "mid"
+  },
+  {
+   "name": "DECstation 2100",
+   "aliases": [
+    "DECstation2100",
+    "DEC 2100"
+   ],
+   "sub_kind": "Workstations and desktops",
+   "depth": "deep"
+  },
+  {
+   "name": "Professional 380",
+   "aliases": [
+    "PRO-380",
+    "PRO 380"
+   ],
+   "sub_kind": "Workstations and desktops",
+   "depth": "deep"
+  },
+  {
+   "name": "Professional 325",
+   "aliases": [
+    "PRO-325",
+    "PRO 325"
+   ],
+   "sub_kind": "Workstations and desktops",
+   "depth": "deep"
+  },
+  {
+   "name": "Professional 300",
+   "aliases": [
+    "PRO-300",
+    "Professional 300 series"
+   ],
+   "sub_kind": "Workstations and desktops",
+   "depth": "deep"
+  },
+  {
+   "name": "DECmate III",
+   "aliases": [
+    "DECmate 3",
+    "DECmate-III"
+   ],
+   "sub_kind": "Workstations and desktops",
+   "depth": "deep"
+  },
+  {
+   "name": "AlphaServer",
+   "aliases": [
+    "Alpha Server",
+    "DEC AlphaServer",
+    "Digital AlphaServer"
+   ],
+   "sub_kind": "64-bit Alpha systems",
+   "depth": "common"
+  },
+  {
+   "name": "AlphaStation",
+   "aliases": [
+    "Alpha Station",
+    "DEC AlphaStation",
+    "Digital AlphaStation"
+   ],
+   "sub_kind": "64-bit Alpha systems",
+   "depth": "mid"
+  },
+  {
+   "name": "DEC 3000 AXP",
+   "aliases": [
+    "DEC 3000",
+    "3000 AXP",
+    "DEC3000"
+   ],
+   "sub_kind": "64-bit Alpha systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Multia",
+   "aliases": [
+    "DEC Multia",
+    "Digital Multia",
+    "VX40"
+   ],
+   "sub_kind": "64-bit Alpha systems",
+   "depth": "mid"
+  },
+  {
+   "name": "DEC 4000 AXP",
+   "aliases": [
+    "DEC 4000",
+    "4000 AXP"
+   ],
+   "sub_kind": "64-bit Alpha systems",
+   "depth": "deep"
+  },
+  {
+   "name": "DEC 7000 AXP",
+   "aliases": [
+    "DEC 7000",
+    "7000 AXP"
+   ],
+   "sub_kind": "64-bit Alpha systems",
+   "depth": "deep"
+  },
+  {
+   "name": "DEC 10000 AXP",
+   "aliases": [
+    "DEC 10000",
+    "10000 AXP"
+   ],
+   "sub_kind": "64-bit Alpha systems",
+   "depth": "deep"
+  },
+  {
+   "name": "DEC 2000 AXP",
+   "aliases": [
+    "DEC 2000",
+    "2000 AXP"
+   ],
+   "sub_kind": "64-bit Alpha systems",
+   "depth": "deep"
+  },
+  {
+   "name": "AlphaServer 8400",
+   "aliases": [
+    "AlphaServer 8200",
+    "TurboLaser"
+   ],
+   "sub_kind": "64-bit Alpha systems",
+   "depth": "deep"
+  },
+  {
+   "name": "AlphaServer 4100",
+   "aliases": [
+    "AlphaServer 4000",
+    "Digital 4100"
+   ],
+   "sub_kind": "64-bit Alpha systems",
+   "depth": "deep"
+  },
+  {
+   "name": "AlphaPC 164",
+   "aliases": [
+    "AlphaPC",
+    "AlphaPC 164LX"
+   ],
+   "sub_kind": "64-bit Alpha systems",
+   "depth": "deep"
+  }
+ ]
+}

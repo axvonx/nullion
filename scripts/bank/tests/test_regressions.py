@@ -901,6 +901,53 @@ class SourceNamesAwesome(unittest.TestCase):
             SN.sources_of_heading("src/not-a-known-tree/README.md (registry lines)")
 
 
+class WikiList(unittest.TestCase):
+    """2026-12-02: sigint-codename, graphics-card and system-on-chip failed head recall on members that live only in
+    Wikipedia list pages and tables (ANT catalog items, GPU models, SoC series), which no category holds."""
+
+    PAGE = """Intro text with a [[link]].
+{{Infobox thing|name=X|{{nested|y}}}}
+== Catalog ==
+{| class="wikitable"
+! Image !! Name !! Description
+|-
+| [[File:NSA HOWLERMONKEY.jpg|50px]] || HOWLERMONKEY || An [[Radio frequency|RF]] transceiver.<ref>cite</ref>
+|-
+| style="text-align:left;" | GeForce<br>8800&nbsp;GTX{{efn|note}} || 2006
+|}
+=== Helio X Series ===
+* NDSS - [[NDSS Symposium|Network and Distributed System Security]]
+* [[SIGMOD]]<!-- hidden -->
+{{Dark mode invert 2|
+<gallery>
+File:Petersen1 tiny.svg|[[Petersen graph]]
+File:Complete bipartite graph K3,3.svg|[[Complete bipartite graph|utility graph]]
+</gallery>
+}}
+== See also ==
+* [[Something unrelated]]
+"""
+
+    def test_lines(self):
+        HV2 = load("harvest_wl", "scripts/harvest.py")
+        with mock.patch.object(HV2, "wikilist_text", lambda t: self.PAGE):
+            lines = HV2.wikilist_lines("X")
+        for want in ("HOWLERMONKEY", "GeForce 8800 GTX", "Helio X Series", "NDSS - Network and Distributed System Security",
+                     "SIGMOD", "Catalog", "Petersen graph", "utility graph"):
+            self.assertIn(want, lines)
+        self.assertNotIn("Something unrelated", lines)  # See also is not the list
+        self.assertFalse(any("hidden" in l or "cite" in l or "efn" in l or "File:" in l for l in lines), lines)
+
+    def test_source_names(self):
+        SN = load("source_names", "scripts/bank/source-names.py")
+        self.assertEqual(SN.sources_of_heading("Wikipedia page: ANT catalog (list entries)"), [SN.WIKIPEDIA])
+
+    def test_plan_ids_and_check(self):
+        self.assertIn("ANT catalog", P.plan_source_ids({"wikilist": ["ANT catalog"]}))
+        with self.assertRaises(ValueError):  # a category belongs in wiki
+            P.check_plan({"wikilist": ["Category:X"]}, mock.Mock(cid="no-such-category-xyz"))
+
+
 class HeadRecall(unittest.TestCase):
     """2026-12-02: the gate trusted the probe writer's own depth labels and one fixed 85% bar set on Haiku probes;
     Sonnet probes failed fine banks. The head is now evidence-defined and the bar per writer, failing loudly."""
@@ -912,7 +959,7 @@ class HeadRecall(unittest.TestCase):
         HR = self.HR
         views = {"Big": 50_000, "Mid": 2_000, "Small": 10, "Nowiki": None}
         probe = [{"name": n, "depth": "deep" if n == "Big" else "common"} for n in views]
-        with mock.patch.object(HR, "views", lambda x: views[x["name"]]), mock.patch.object(HR, "MIN_HEAD", 2):
+        with mock.patch.object(HR, "views", lambda x, subject="": views[x["name"]]), mock.patch.object(HR, "MIN_HEAD", 2):
             head, _ = HR.evidence_head(probe)
         self.assertEqual([x["name"] for x in head], ["Big", "Mid"])  # a "deep" label does not hide a famous answer
 
@@ -920,10 +967,24 @@ class HeadRecall(unittest.TestCase):
         HR = self.HR
         views = {"A": 5_000, "B": 300, "C": 900, "D": None}
         probe = [{"name": n} for n in views]
-        with mock.patch.object(HR, "views", lambda x: views[x["name"]]), mock.patch.object(HR, "MIN_HEAD", 2):
+        with mock.patch.object(HR, "views", lambda x, subject="": views[x["name"]]), mock.patch.object(HR, "MIN_HEAD", 2):
             head, how = HR.evidence_head(probe)
         self.assertEqual([x["name"] for x in head], ["A", "C"])
         self.assertIn("topped up", how)
+
+    def test_views_skip_articles_outside_computing(self):
+        """"Tiger" resolved to the animal (114k views) and counted as a famous hash function."""
+        HR = self.HR
+        arts = {"Tiger": "Tiger", "Tiger (cryptographic hash function)": None, "Tiger (hash function)": "Tiger (hash function)"}
+        with mock.patch.object(HR.wikilocal, "resolve", lambda t: arts.get(t)), \
+                mock.patch.object(HR.wikilocal, "is_disambiguation", lambda t: False), \
+                mock.patch.object(HR, "computing", lambda t: t != "Tiger"), \
+                mock.patch.object(HR, "clicks", lambda: {"Tiger": 114_000, "Tiger (hash function)": 287}):
+            self.assertEqual(HR.views({"name": "Tiger"}, "cryptographic hash function"), 287)
+        with mock.patch.object(HR.wikilocal, "resolve", lambda t: "Tiger" if t == "Tiger" else None), \
+                mock.patch.object(HR.wikilocal, "is_disambiguation", lambda t: False), \
+                mock.patch.object(HR, "computing", lambda t: False), mock.patch.object(HR, "clicks", lambda: {"Tiger": 114_000}):
+            self.assertIsNone(HR.views({"name": "Tiger"}, "cryptographic hash function"))  # no computing article: not head
 
     def test_bar_fails_loudly_without_calibration(self):
         HR = self.HR

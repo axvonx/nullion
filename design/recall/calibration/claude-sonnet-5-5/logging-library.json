@@ -3,28 +3,21 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a logging library",
  "probe_size": 64,
- "head_how": "13 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "7 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "log4j",
   "Reload4j",
   "logging",
-  "Eliot",
   "Logbook",
-  "fern",
   "log4js",
-  "signale",
   "log4c",
-  "Quill",
   "log4net",
-  "CocoaLumberjack",
-  "lager"
+  "tracing"
  ],
  "head_missing": [
-  "Reload4j",
-  "signale",
-  "CocoaLumberjack"
+  "Reload4j"
  ],
- "share": 0.769,
+ "share": 0.875,
  "all_share": 0.844,
  "probe": [
   {

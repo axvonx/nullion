@@ -3,7 +3,7 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a terminal emulator",
  "probe_size": 56,
- "head_how": "22 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "16 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "xterm",
   "Eterm",
@@ -11,11 +11,7 @@
   "Tilix",
   "xfce4-terminal",
   "Terminology",
-  "Sakura",
-  "Ptyxis",
   "GNOME Console",
-  "Termite",
-  "Blackbox",
   "Yakuake",
   "Terminal.app",
   "iTerm2",
@@ -24,14 +20,10 @@
   "Tera Term",
   "Alacritty",
   "kitty",
-  "foot",
-  "Rio",
-  "Tabby"
+  "Rio"
  ],
- "head_missing": [
-  "Termite"
- ],
- "share": 0.955,
+ "head_missing": [],
+ "share": 1.0,
  "all_share": 0.964,
  "probe": [
   {

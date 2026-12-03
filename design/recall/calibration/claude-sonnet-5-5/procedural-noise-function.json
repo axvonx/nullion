@@ -1,0 +1,559 @@
+{
+ "cid": "procedural-noise-function",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a procedural noise function",
+ "probe_size": 53,
+ "head_how": "8 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Perlin noise",
+  "Simplex noise",
+  "Worley noise",
+  "Voronoi noise",
+  "fBm",
+  "Turbulence",
+  "Fourier-synthesis noise",
+  "1/f noise"
+ ],
+ "head_missing": [
+  "1/f noise"
+ ],
+ "share": 0.875,
+ "all_share": 0.679,
+ "probe": [
+  {
+   "name": "Perlin noise",
+   "aliases": [
+    "Perlin",
+    "Ken Perlin noise",
+    "classic Perlin noise",
+    "perlin noise 1983"
+   ],
+   "sub_kind": "gradient noise",
+   "depth": "common"
+  },
+  {
+   "name": "Simplex noise",
+   "aliases": [
+    "simplex",
+    "Perlin simplex noise",
+    "simplex noise 2001"
+   ],
+   "sub_kind": "gradient noise",
+   "depth": "common"
+  },
+  {
+   "name": "OpenSimplex noise",
+   "aliases": [
+    "OpenSimplex",
+    "open simplex",
+    "open simplex noise"
+   ],
+   "sub_kind": "gradient noise",
+   "depth": "common"
+  },
+  {
+   "name": "OpenSimplex2",
+   "aliases": [
+    "OpenSimplex 2",
+    "open simplex 2",
+    "OpenSimplex2 noise"
+   ],
+   "sub_kind": "gradient noise",
+   "depth": "common"
+  },
+  {
+   "name": "Improved Perlin noise",
+   "aliases": [
+    "improved noise",
+    "Perlin 2002",
+    "Perlin improved noise"
+   ],
+   "sub_kind": "gradient noise",
+   "depth": "common"
+  },
+  {
+   "name": "OpenSimplex2S",
+   "aliases": [
+    "OpenSimplex2 smooth",
+    "open simplex 2s",
+    "OpenSimplex2 S"
+   ],
+   "sub_kind": "gradient noise",
+   "depth": "mid"
+  },
+  {
+   "name": "OpenSimplex2F",
+   "aliases": [
+    "OpenSimplex2 fast",
+    "open simplex 2f",
+    "OpenSimplex2 F"
+   ],
+   "sub_kind": "gradient noise",
+   "depth": "mid"
+  },
+  {
+   "name": "Supersimplex noise",
+   "aliases": [
+    "super simplex",
+    "SuperSimplex",
+    "super simplex noise"
+   ],
+   "sub_kind": "gradient noise",
+   "depth": "deep"
+  },
+  {
+   "name": "Value noise",
+   "aliases": [
+    "lattice value noise",
+    "value-noise",
+    "smooth value noise"
+   ],
+   "sub_kind": "value noise",
+   "depth": "common"
+  },
+  {
+   "name": "Lattice noise",
+   "aliases": [
+    "lattice-based noise",
+    "integer lattice noise",
+    "lattice texture noise"
+   ],
+   "sub_kind": "value noise",
+   "depth": "mid"
+  },
+  {
+   "name": "Cubic noise",
+   "aliases": [
+    "value cubic noise",
+    "FastNoise cubic",
+    "Value Cubic"
+   ],
+   "sub_kind": "value noise",
+   "depth": "deep"
+  },
+  {
+   "name": "Worley noise",
+   "aliases": [
+    "Worley",
+    "Steven Worley noise",
+    "Worley cellular noise",
+    "cell noise"
+   ],
+   "sub_kind": "cellular noise",
+   "depth": "common"
+  },
+  {
+   "name": "Voronoi noise",
+   "aliases": [
+    "Voronoi",
+    "Voronoi texture",
+    "Voronoi cells noise"
+   ],
+   "sub_kind": "cellular noise",
+   "depth": "common"
+  },
+  {
+   "name": "Cellular noise",
+   "aliases": [
+    "cellular",
+    "cellular texture",
+    "cellular basis function"
+   ],
+   "sub_kind": "cellular noise",
+   "depth": "common"
+  },
+  {
+   "name": "Voronoise",
+   "aliases": [
+    "Quilez Voronoise",
+    "iq voronoise",
+    "voronoi noise blend"
+   ],
+   "sub_kind": "cellular noise",
+   "depth": "mid"
+  },
+  {
+   "name": "Worley F2-F1 noise",
+   "aliases": [
+    "F2-F1",
+    "F2 minus F1",
+    "Worley F2-F1"
+   ],
+   "sub_kind": "cellular noise",
+   "depth": "deep"
+  },
+  {
+   "name": "Wavelet noise",
+   "aliases": [
+    "Cook DeRose wavelet noise",
+    "wavelet turbulence noise",
+    "wavelet noise 2005"
+   ],
+   "sub_kind": "wavelet and sparse-convolution noise",
+   "depth": "common"
+  },
+  {
+   "name": "Gabor noise",
+   "aliases": [
+    "Gabor kernel noise",
+    "Lagae Gabor noise",
+    "sparse Gabor noise"
+   ],
+   "sub_kind": "wavelet and sparse-convolution noise",
+   "depth": "common"
+  },
+  {
+   "name": "Sparse convolution noise",
+   "aliases": [
+    "sparse convolution",
+    "sparse convolution texture",
+    "Lewis sparse convolution"
+   ],
+   "sub_kind": "wavelet and sparse-convolution noise",
+   "depth": "mid"
+  },
+  {
+   "name": "Spot noise",
+   "aliases": [
+    "van Wijk spot noise",
+    "spot noise texture",
+    "spot noise synthesis"
+   ],
+   "sub_kind": "wavelet and sparse-convolution noise",
+   "depth": "mid"
+  },
+  {
+   "name": "Phasor noise",
+   "aliases": [
+    "Tricard phasor noise",
+    "phasor noise 2019",
+    "phasor texture noise"
+   ],
+   "sub_kind": "wavelet and sparse-convolution noise",
+   "depth": "deep"
+  },
+  {
+   "name": "Texton noise",
+   "aliases": [
+    "Galerne texton noise",
+    "texton noise by example",
+    "textons noise"
+   ],
+   "sub_kind": "wavelet and sparse-convolution noise",
+   "depth": "deep"
+  },
+  {
+   "name": "Local random-phase noise",
+   "aliases": [
+    "random-phase noise",
+    "LRP noise",
+    "Gilet random phase noise"
+   ],
+   "sub_kind": "wavelet and sparse-convolution noise",
+   "depth": "deep"
+  },
+  {
+   "name": "Gabor noise by example",
+   "aliases": [
+    "Galerne Gabor noise",
+    "example-based Gabor noise",
+    "Gabor by example"
+   ],
+   "sub_kind": "wavelet and sparse-convolution noise",
+   "depth": "deep"
+  },
+  {
+   "name": "Anisotropic Gabor noise",
+   "aliases": [
+    "anisotropic Gabor",
+    "oriented Gabor noise",
+    "Gabor anisotropic noise"
+   ],
+   "sub_kind": "wavelet and sparse-convolution noise",
+   "depth": "deep"
+  },
+  {
+   "name": "fBm",
+   "aliases": [
+    "fractional Brownian motion",
+    "fractal Brownian motion",
+    "fractal noise",
+    "fractal brownian motion"
+   ],
+   "sub_kind": "fractal and sum variants",
+   "depth": "common"
+  },
+  {
+   "name": "Turbulence",
+   "aliases": [
+    "turbulence noise",
+    "Perlin turbulence",
+    "turbulence function"
+   ],
+   "sub_kind": "fractal and sum variants",
+   "depth": "common"
+  },
+  {
+   "name": "Domain warping",
+   "aliases": [
+    "domain-warped noise",
+    "warped noise",
+    "domain distortion noise"
+   ],
+   "sub_kind": "fractal and sum variants",
+   "depth": "common"
+  },
+  {
+   "name": "Ridged multifractal",
+   "aliases": [
+    "ridged noise",
+    "ridged multifractal noise",
+    "ridge noise"
+   ],
+   "sub_kind": "fractal and sum variants",
+   "depth": "mid"
+  },
+  {
+   "name": "Multifractal",
+   "aliases": [
+    "Musgrave multifractal",
+    "multifractal noise",
+    "multi fractal"
+   ],
+   "sub_kind": "fractal and sum variants",
+   "depth": "mid"
+  },
+  {
+   "name": "Billow noise",
+   "aliases": [
+    "billow",
+    "billowy noise",
+    "libnoise billow"
+   ],
+   "sub_kind": "fractal and sum variants",
+   "depth": "mid"
+  },
+  {
+   "name": "Hybrid multifractal",
+   "aliases": [
+    "hybrid multi fractal",
+    "Musgrave hybrid multifractal",
+    "hybrid fractal noise"
+   ],
+   "sub_kind": "fractal and sum variants",
+   "depth": "deep"
+  },
+  {
+   "name": "Heterogeneous terrain",
+   "aliases": [
+    "hetero terrain",
+    "hetero-terrain",
+    "Musgrave hetero terrain"
+   ],
+   "sub_kind": "fractal and sum variants",
+   "depth": "deep"
+  },
+  {
+   "name": "Swiss turbulence",
+   "aliases": [
+    "swiss noise",
+    "de Carpentier swiss turbulence",
+    "swiss terrain noise"
+   ],
+   "sub_kind": "fractal and sum variants",
+   "depth": "deep"
+  },
+  {
+   "name": "Jordan turbulence",
+   "aliases": [
+    "jordan noise",
+    "de Carpentier jordan turbulence",
+    "jordan terrain noise"
+   ],
+   "sub_kind": "fractal and sum variants",
+   "depth": "deep"
+  },
+  {
+   "name": "Perlin permutation-table noise",
+   "aliases": [
+    "permutation table noise",
+    "Perlin permutation table",
+    "Perlin hash noise"
+   ],
+   "sub_kind": "hash and lattice primitives",
+   "depth": "deep"
+  },
+  {
+   "name": "Jenkins hash noise",
+   "aliases": [
+    "Bob Jenkins hash noise",
+    "lookup3 noise",
+    "Jenkins noise"
+   ],
+   "sub_kind": "hash and lattice primitives",
+   "depth": "deep"
+  },
+  {
+   "name": "PCG hash noise",
+   "aliases": [
+    "PCG noise",
+    "PCG hash",
+    "pcg-based noise"
+   ],
+   "sub_kind": "hash and lattice primitives",
+   "depth": "deep"
+  },
+  {
+   "name": "Squirrel noise",
+   "aliases": [
+    "SquirrelNoise",
+    "Squirrel Eiserloh noise",
+    "SquirrelNoise5"
+   ],
+   "sub_kind": "hash and lattice primitives",
+   "depth": "deep"
+  },
+  {
+   "name": "Hash without Sine",
+   "aliases": [
+    "Hoskins hash",
+    "hash without sin",
+    "Dave Hoskins hash"
+   ],
+   "sub_kind": "hash and lattice primitives",
+   "depth": "deep"
+  },
+  {
+   "name": "Wang hash noise",
+   "aliases": [
+    "Wang hash",
+    "Thomas Wang hash noise",
+    "wang noise"
+   ],
+   "sub_kind": "hash and lattice primitives",
+   "depth": "deep"
+  },
+  {
+   "name": "Curl noise",
+   "aliases": [
+    "Bridson curl noise",
+    "curl-noise",
+    "divergence-free noise"
+   ],
+   "sub_kind": "gradient-based alternatives",
+   "depth": "common"
+  },
+  {
+   "name": "Gradient noise",
+   "aliases": [
+    "gradient-noise",
+    "Gonzalez gradient noise",
+    "lattice gradient noise"
+   ],
+   "sub_kind": "gradient-based alternatives",
+   "depth": "common"
+  },
+  {
+   "name": "Flow noise",
+   "aliases": [
+    "Perlin Neyret flow noise",
+    "flow-noise",
+    "rotating gradient noise"
+   ],
+   "sub_kind": "gradient-based alternatives",
+   "depth": "mid"
+  },
+  {
+   "name": "Ashima simplex noise",
+   "aliases": [
+    "Ashima noise",
+    "webgl-noise",
+    "Stefan Gustavson simplex noise",
+    "McEwan simplex noise"
+   ],
+   "sub_kind": "procedural texture noise in shading",
+   "depth": "mid"
+  },
+  {
+   "name": "Inigo Quilez gradient noise",
+   "aliases": [
+    "iq noise",
+    "Quilez noise",
+    "iq gradient noise",
+    "Inigo Quilez noise"
+   ],
+   "sub_kind": "procedural texture noise in shading",
+   "depth": "mid"
+  },
+  {
+   "name": "Gustavson classic noise",
+   "aliases": [
+    "classic noise GLSL",
+    "Gustavson classic Perlin noise",
+    "Gustavson Perlin noise"
+   ],
+   "sub_kind": "procedural texture noise in shading",
+   "depth": "deep"
+  },
+  {
+   "name": "Perlin-Worley noise",
+   "aliases": [
+    "Perlin Worley",
+    "Worley-Perlin noise",
+    "cloud noise Perlin-Worley"
+   ],
+   "sub_kind": "spectral and random-field noise",
+   "depth": "mid"
+  },
+  {
+   "name": "Gaussian random field",
+   "aliases": [
+    "Gaussian field",
+    "GRF noise",
+    "Gaussian random fields"
+   ],
+   "sub_kind": "spectral and random-field noise",
+   "depth": "mid"
+  },
+  {
+   "name": "Spectral noise synthesis",
+   "aliases": [
+    "spectral synthesis",
+    "spectral synthesis noise",
+    "frequency-domain noise synthesis"
+   ],
+   "sub_kind": "spectral and random-field noise",
+   "depth": "mid"
+  },
+  {
+   "name": "Fourier-synthesis noise",
+   "aliases": [
+    "Fourier synthesis",
+    "Fourier noise",
+    "Fourier filtering noise"
+   ],
+   "sub_kind": "spectral and random-field noise",
+   "depth": "deep"
+  },
+  {
+   "name": "Lévy noise",
+   "aliases": [
+    "Levy noise",
+    "Lévy flight noise",
+    "Levy noise texture"
+   ],
+   "sub_kind": "spectral and random-field noise",
+   "depth": "deep"
+  },
+  {
+   "name": "1/f noise",
+   "aliases": [
+    "pink noise",
+    "one over f noise",
+    "flicker noise"
+   ],
+   "sub_kind": "spectral and random-field noise",
+   "depth": "deep"
+  }
+ ]
+}

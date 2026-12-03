@@ -1,0 +1,646 @@
+{
+ "cid": "cpu-side-channel-attack",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a CPU side-channel attack",
+ "probe_size": 66,
+ "head_how": "10 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Spectre",
+  "Meltdown",
+  "Zenbleed",
+  "Spectre v1",
+  "Spectre-RSB",
+  "CROSSTalk",
+  "SGAxe",
+  "NetSpectre",
+  "Spectre v2",
+  "PortSmash"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.712,
+ "probe": [
+  {
+   "name": "Flush+Reload",
+   "aliases": [
+    "Flush and Reload",
+    "Flush Reload",
+    "flush+reload attack"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "common"
+  },
+  {
+   "name": "Prime+Probe",
+   "aliases": [
+    "Prime and Probe",
+    "Prime Probe",
+    "prime+probe attack"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "common"
+  },
+  {
+   "name": "Evict+Time",
+   "aliases": [
+    "Evict and Time",
+    "Evict Time"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "mid"
+  },
+  {
+   "name": "FLUSH+FLUSH",
+   "aliases": [
+    "Flush+Flush",
+    "Flush and Flush",
+    "Flush Flush"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "mid"
+  },
+  {
+   "name": "Evict+Reload",
+   "aliases": [
+    "Evict and Reload",
+    "Evict Reload"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "mid"
+  },
+  {
+   "name": "GoFetch",
+   "aliases": [
+    "Go Fetch",
+    "DMP attack",
+    "data memory-dependent prefetcher attack"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "mid"
+  },
+  {
+   "name": "Bernstein's AES cache-timing attack",
+   "aliases": [
+    "Bernstein cache timing",
+    "AES cache-timing attack",
+    "Cache-timing attacks on AES"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "deep"
+  },
+  {
+   "name": "Prime+Abort",
+   "aliases": [
+    "Prime and Abort",
+    "Prime Abort"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "deep"
+  },
+  {
+   "name": "Prime+Scope",
+   "aliases": [
+    "Prime and Scope",
+    "Prime Scope"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "deep"
+  },
+  {
+   "name": "Reload+Refresh",
+   "aliases": [
+    "Reload and Refresh",
+    "Reload Refresh"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "deep"
+  },
+  {
+   "name": "Streamline",
+   "aliases": [
+    "Streamline covert channel",
+    "Streamline attack"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "deep"
+  },
+  {
+   "name": "CacheBleed",
+   "aliases": [
+    "Cache Bleed",
+    "Cache-Bleed"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "deep"
+  },
+  {
+   "name": "Cache Template Attacks",
+   "aliases": [
+    "Cache Template Attack",
+    "cache templates"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "deep"
+  },
+  {
+   "name": "Collide+Probe",
+   "aliases": [
+    "Collide and Probe",
+    "Collide Probe"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "deep"
+  },
+  {
+   "name": "Load+Reload",
+   "aliases": [
+    "Load and Reload",
+    "Load Reload"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "deep"
+  },
+  {
+   "name": "Augury",
+   "aliases": [
+    "Apple Augury",
+    "Augury DMP"
+   ],
+   "sub_kind": "cache timing",
+   "depth": "deep"
+  },
+  {
+   "name": "Spectre",
+   "aliases": [
+    "Spectre attack",
+    "Spectre vulnerability"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "common"
+  },
+  {
+   "name": "Meltdown",
+   "aliases": [
+    "Meltdown attack",
+    "Meltdown vulnerability",
+    "Rogue Data Cache Load"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "common"
+  },
+  {
+   "name": "Foreshadow",
+   "aliases": [
+    "L1 Terminal Fault",
+    "L1TF",
+    "Foreshadow-NG"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "common"
+  },
+  {
+   "name": "ZombieLoad",
+   "aliases": [
+    "Zombie Load",
+    "ZombieLoad attack"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "common"
+  },
+  {
+   "name": "Downfall",
+   "aliases": [
+    "Gather Data Sampling",
+    "GDS",
+    "Downfall attack"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "common"
+  },
+  {
+   "name": "MDS",
+   "aliases": [
+    "Microarchitectural Data Sampling",
+    "MDS attacks"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "common"
+  },
+  {
+   "name": "Zenbleed",
+   "aliases": [
+    "Zen Bleed",
+    "CVE-2023-20593 Zenbleed"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "common"
+  },
+  {
+   "name": "Retbleed",
+   "aliases": [
+    "Ret Bleed",
+    "Retbleed attack"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "common"
+  },
+  {
+   "name": "Spectre v1",
+   "aliases": [
+    "Bounds Check Bypass",
+    "Spectre variant 1",
+    "Spectre-PHT"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "common"
+  },
+  {
+   "name": "RIDL",
+   "aliases": [
+    "Rogue In-Flight Data Load",
+    "Rogue In Flight Data Load"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "mid"
+  },
+  {
+   "name": "Fallout",
+   "aliases": [
+    "Fallout attack",
+    "Fallout store buffer leak"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "mid"
+  },
+  {
+   "name": "Load Value Injection",
+   "aliases": [
+    "LVI",
+    "Load Value Injection attack"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "mid"
+  },
+  {
+   "name": "Spectre v4",
+   "aliases": [
+    "Speculative Store Bypass",
+    "SSB",
+    "Spectre variant 4",
+    "Spectre-STL"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "mid"
+  },
+  {
+   "name": "Spectre-RSB",
+   "aliases": [
+    "SpectreRSB",
+    "ret2spec",
+    "Return Stack Buffer attack"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "mid"
+  },
+  {
+   "name": "CacheOut",
+   "aliases": [
+    "Cache Out",
+    "L1D Eviction Sampling",
+    "L1DES"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "mid"
+  },
+  {
+   "name": "Inception",
+   "aliases": [
+    "Inception AMD",
+    "Speculative Return Stack Overflow",
+    "SRSO"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "mid"
+  },
+  {
+   "name": "SWAPGS",
+   "aliases": [
+    "SWAPGS attack",
+    "SWAPGS vulnerability"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "deep"
+  },
+  {
+   "name": "TAA",
+   "aliases": [
+    "TSX Asynchronous Abort",
+    "TSX Async Abort"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "deep"
+  },
+  {
+   "name": "CROSSTalk",
+   "aliases": [
+    "SRBDS",
+    "Special Register Buffer Data Sampling",
+    "Crosstalk attack"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "deep"
+  },
+  {
+   "name": "Lazy FP State Restore",
+   "aliases": [
+    "Lazy FPU",
+    "LazyFP",
+    "Lazy FP"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "deep"
+  },
+  {
+   "name": "SGAxe",
+   "aliases": [
+    "SGAxe attack",
+    "SGX Axe"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "deep"
+  },
+  {
+   "name": "NetSpectre",
+   "aliases": [
+    "Net Spectre",
+    "NetSpectre attack"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "deep"
+  },
+  {
+   "name": "SpectreRewind",
+   "aliases": [
+    "Spectre Rewind"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "deep"
+  },
+  {
+   "name": "GhostRace",
+   "aliases": [
+    "Ghost Race",
+    "Speculative Race Conditions"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "deep"
+  },
+  {
+   "name": "Phantom",
+   "aliases": [
+    "Phantom speculation",
+    "Phantom attack",
+    "PhantomJMP"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "deep"
+  },
+  {
+   "name": "Training Solo",
+   "aliases": [
+    "Training Solo attack",
+    "Self-training Spectre"
+   ],
+   "sub_kind": "transient execution",
+   "depth": "deep"
+  },
+  {
+   "name": "Spectre v2",
+   "aliases": [
+    "Branch Target Injection",
+    "Spectre variant 2",
+    "Spectre-BTB",
+    "BTI"
+   ],
+   "sub_kind": "branch predictor",
+   "depth": "common"
+  },
+  {
+   "name": "BranchScope",
+   "aliases": [
+    "Branch Scope",
+    "BranchScope attack"
+   ],
+   "sub_kind": "branch predictor",
+   "depth": "mid"
+  },
+  {
+   "name": "Spectre-BHB",
+   "aliases": [
+    "Branch History Injection",
+    "BHI",
+    "Spectre BHB"
+   ],
+   "sub_kind": "branch predictor",
+   "depth": "mid"
+  },
+  {
+   "name": "Jump Over ASLR",
+   "aliases": [
+    "JumpOverASLR",
+    "Jump over ASLR attack",
+    "BTB ASLR bypass"
+   ],
+   "sub_kind": "branch predictor",
+   "depth": "deep"
+  },
+  {
+   "name": "Branch Shadowing",
+   "aliases": [
+    "Branch shadowing attack",
+    "SGX branch shadowing"
+   ],
+   "sub_kind": "branch predictor",
+   "depth": "deep"
+  },
+  {
+   "name": "Pathfinder",
+   "aliases": [
+    "Pathfinder attack",
+    "Pathfinder PHR"
+   ],
+   "sub_kind": "branch predictor",
+   "depth": "deep"
+  },
+  {
+   "name": "Indirector",
+   "aliases": [
+    "Indirector attack",
+    "Indirector IBP"
+   ],
+   "sub_kind": "branch predictor",
+   "depth": "deep"
+  },
+  {
+   "name": "Half&Half",
+   "aliases": [
+    "Half and Half",
+    "Half&Half attack"
+   ],
+   "sub_kind": "branch predictor",
+   "depth": "deep"
+  },
+  {
+   "name": "PortSmash",
+   "aliases": [
+    "Port Smash",
+    "PortSmash attack",
+    "CVE-2018-5407 PortSmash"
+   ],
+   "sub_kind": "execution-unit contention",
+   "depth": "mid"
+  },
+  {
+   "name": "SMoTher Spectre",
+   "aliases": [
+    "SMoTherSpectre",
+    "SMoTher",
+    "Smother Spectre"
+   ],
+   "sub_kind": "execution-unit contention",
+   "depth": "deep"
+  },
+  {
+   "name": "SQUIP",
+   "aliases": [
+    "Scheduler Queue Usage via Interference Probing",
+    "SQUIP attack"
+   ],
+   "sub_kind": "execution-unit contention",
+   "depth": "deep"
+  },
+  {
+   "name": "MemJam",
+   "aliases": [
+    "Mem Jam",
+    "MemJam attack"
+   ],
+   "sub_kind": "execution-unit contention",
+   "depth": "deep"
+  },
+  {
+   "name": "TLBleed",
+   "aliases": [
+    "TLB Bleed",
+    "TLBleed attack"
+   ],
+   "sub_kind": "TLB and DRAM timing",
+   "depth": "mid"
+  },
+  {
+   "name": "DRAMA",
+   "aliases": [
+    "DRAMA attack",
+    "DRAM Addressing attack",
+    "Exploring DRAM Addressing"
+   ],
+   "sub_kind": "TLB and DRAM timing",
+   "depth": "mid"
+  },
+  {
+   "name": "Spoiler",
+   "aliases": [
+    "SPOILER",
+    "Spoiler attack",
+    "Speculative Load Hazards Boost Rowhammer"
+   ],
+   "sub_kind": "TLB and DRAM timing",
+   "depth": "mid"
+  },
+  {
+   "name": "AnC",
+   "aliases": [
+    "ASLR on the Cache",
+    "ASLR Cache attack",
+    "AnC attack"
+   ],
+   "sub_kind": "TLB and DRAM timing",
+   "depth": "deep"
+  },
+  {
+   "name": "TagBleed",
+   "aliases": [
+    "Tag Bleed",
+    "TagBleed attack"
+   ],
+   "sub_kind": "TLB and DRAM timing",
+   "depth": "deep"
+  },
+  {
+   "name": "Differential power analysis",
+   "aliases": [
+    "DPA",
+    "differential power attack"
+   ],
+   "sub_kind": "power analysis",
+   "depth": "common"
+  },
+  {
+   "name": "Collide+Power",
+   "aliases": [
+    "Collide Power",
+    "Collide and Power",
+    "CollidePower"
+   ],
+   "sub_kind": "power analysis",
+   "depth": "mid"
+  },
+  {
+   "name": "Simple power analysis",
+   "aliases": [
+    "SPA",
+    "simple power attack"
+   ],
+   "sub_kind": "power analysis",
+   "depth": "mid"
+  },
+  {
+   "name": "Correlation power analysis",
+   "aliases": [
+    "CPA",
+    "correlation power attack"
+   ],
+   "sub_kind": "power analysis",
+   "depth": "deep"
+  },
+  {
+   "name": "Hertzbleed",
+   "aliases": [
+    "Hertz Bleed",
+    "Hertzbleed attack",
+    "CVE-2022-23823 Hertzbleed"
+   ],
+   "sub_kind": "power and frequency",
+   "depth": "common"
+  },
+  {
+   "name": "PLATYPUS",
+   "aliases": [
+    "Platypus",
+    "Platypus attack",
+    "Power Leakage Attacks Targeting Your Protected User Secrets"
+   ],
+   "sub_kind": "power and frequency",
+   "depth": "mid"
+  },
+  {
+   "name": "Hot Pixels",
+   "aliases": [
+    "Hot Pixels attack",
+    "Hot Pixels frequency attack"
+   ],
+   "sub_kind": "power and frequency",
+   "depth": "deep"
+  }
+ ]
+}

@@ -3,12 +3,10 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a software metric",
  "probe_size": 68,
- "head_how": "20 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "16 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "LOC",
   "Cyclomatic complexity",
-  "Abstractness",
-  "Method hiding factor",
   "MTBF",
   "MTTF",
   "Failure intensity",
@@ -20,14 +18,11 @@
   "Availability",
   "Error rate",
   "Requests per second",
-  "Lead time",
-  "Velocity",
   "Burndown",
   "DORA metrics",
   "Story points"
  ],
  "head_missing": [
-  "Abstractness",
   "Statement coverage",
   "Error rate",
   "Requests per second",

@@ -3,7 +3,7 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a cryptographic hash function",
  "probe_size": 60,
- "head_how": "28 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "21 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "MD5",
   "SHA-256",
@@ -23,21 +23,14 @@
   "BLAKE2",
   "Whirlpool",
   "BLAKE3",
-  "Tiger",
   "BLAKE",
   "BLAKE2b",
-  "BLAKE2s",
-  "Panama",
-  "Fugue",
-  "Blue Midnight Wish",
-  "Luffa",
-  "SIMD",
-  "Lane"
+  "BLAKE2s"
  ],
  "head_missing": [
   "SHA-512/224"
  ],
- "share": 0.964,
+ "share": 0.952,
  "all_share": 0.933,
  "probe": [
   {

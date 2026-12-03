@@ -1,0 +1,745 @@
+{
+ "cid": "garbage-collection-algorithm",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a garbage collection algorithm",
+ "probe_size": 73,
+ "head_how": "5 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "mark-sweep",
+  "tracing garbage collection",
+  "tri-color marking",
+  "conservative garbage collection",
+  "generational garbage collection",
+  "Boehm GC",
+  "reference counting",
+  "Baker's real-time copying"
+ ],
+ "head_missing": [
+  "tracing garbage collection"
+ ],
+ "share": 0.875,
+ "all_share": 0.562,
+ "probe": [
+  {
+   "name": "mark-sweep",
+   "aliases": [
+    "mark and sweep",
+    "mark & sweep",
+    "mark sweep"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "common"
+  },
+  {
+   "name": "mark-compact",
+   "aliases": [
+    "mark and compact",
+    "mark-compact collector",
+    "compacting collector"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "common"
+  },
+  {
+   "name": "tracing garbage collection",
+   "aliases": [
+    "tracing collector",
+    "tracing gc",
+    "tracing"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "common"
+  },
+  {
+   "name": "tri-color marking",
+   "aliases": [
+    "tricolor marking",
+    "three-color marking",
+    "tri-color",
+    "tricolor"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "mid"
+  },
+  {
+   "name": "Boehm GC",
+   "aliases": [
+    "Boehm-Demers-Weiser",
+    "Boehm collector",
+    "bdwgc",
+    "libgc"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "mid"
+  },
+  {
+   "name": "conservative garbage collection",
+   "aliases": [
+    "conservative gc",
+    "conservative collector"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "mid"
+  },
+  {
+   "name": "mark-sweep-compact",
+   "aliases": [
+    "mark sweep compact",
+    "mark-sweep-compact collector"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "mid"
+  },
+  {
+   "name": "lazy sweeping",
+   "aliases": [
+    "lazy sweep",
+    "incremental sweeping"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Lisp 2 algorithm",
+   "aliases": [
+    "Lisp2",
+    "Lisp 2 compaction",
+    "LISP2 collector"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Morris sliding compaction",
+   "aliases": [
+    "Morris algorithm",
+    "Morris compaction",
+    "Morris collector"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Jonkers compaction",
+   "aliases": [
+    "Jonkers algorithm",
+    "Jonkers collector"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "two-finger compaction",
+   "aliases": [
+    "two finger compaction",
+    "two-finger algorithm"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Compressor",
+   "aliases": [
+    "Compressor collector",
+    "Kermany-Petrank Compressor"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Schorr-Waite algorithm",
+   "aliases": [
+    "Schorr-Waite",
+    "pointer reversal marking",
+    "Schorr Waite"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "McCarthy's mark-sweep",
+   "aliases": [
+    "McCarthy garbage collector",
+    "original Lisp garbage collector"
+   ],
+   "sub_kind": "tracing collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "copying collector",
+   "aliases": [
+    "copying garbage collection",
+    "copying gc",
+    "copying",
+    "stop-and-copy",
+    "stop and copy"
+   ],
+   "sub_kind": "copying collectors",
+   "depth": "common"
+  },
+  {
+   "name": "Cheney's algorithm",
+   "aliases": [
+    "Cheney copying",
+    "Cheney's copying collector",
+    "Cheney algorithm",
+    "Cheney's copying"
+   ],
+   "sub_kind": "copying collectors",
+   "depth": "mid"
+  },
+  {
+   "name": "semispace",
+   "aliases": [
+    "semi-space",
+    "semispace collector",
+    "two-space collector",
+    "semispace copying"
+   ],
+   "sub_kind": "copying collectors",
+   "depth": "mid"
+  },
+  {
+   "name": "Baker's real-time copying",
+   "aliases": [
+    "Baker's algorithm",
+    "Baker copying collector",
+    "Baker real-time collector",
+    "Baker's collector"
+   ],
+   "sub_kind": "copying collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Fenichel-Yochelson",
+   "aliases": [
+    "Fenichel-Yochelson collector",
+    "Fenichel Yochelson algorithm"
+   ],
+   "sub_kind": "copying collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "mostly-copying collection",
+   "aliases": [
+    "Bartlett mostly-copying",
+    "mostly copying collector"
+   ],
+   "sub_kind": "copying collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "mark-copy",
+   "aliases": [
+    "mark copy collector",
+    "MC2"
+   ],
+   "sub_kind": "copying collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Hickey-Cohen collector",
+   "aliases": [
+    "Hickey Cohen",
+    "Hickey-Cohen"
+   ],
+   "sub_kind": "copying collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "incremental garbage collection",
+   "aliases": [
+    "incremental collection",
+    "incremental gc",
+    "incremental collector",
+    "incremental mark-sweep"
+   ],
+   "sub_kind": "incremental collectors",
+   "depth": "common"
+  },
+  {
+   "name": "Train algorithm",
+   "aliases": [
+    "train collector",
+    "train gc",
+    "Hudson-Moss train",
+    "mature object space"
+   ],
+   "sub_kind": "incremental collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Baker's treadmill",
+   "aliases": [
+    "treadmill",
+    "treadmill collector",
+    "Baker treadmill"
+   ],
+   "sub_kind": "incremental collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Dijkstra on-the-fly collector",
+   "aliases": [
+    "Dijkstra on the fly",
+    "on-the-fly garbage collection",
+    "Dijkstra-Lamport collector"
+   ],
+   "sub_kind": "incremental collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Steele's collector",
+   "aliases": [
+    "Steele on-the-fly collector",
+    "Steele multiprocessing collector"
+   ],
+   "sub_kind": "incremental collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Yuasa snapshot-at-the-beginning",
+   "aliases": [
+    "Yuasa's collector",
+    "snapshot-at-the-beginning",
+    "SATB collector"
+   ],
+   "sub_kind": "incremental collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Appel-Ellis-Li",
+   "aliases": [
+    "Appel Ellis Li collector",
+    "Appel-Ellis-Li concurrent collector"
+   ],
+   "sub_kind": "incremental collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Metronome",
+   "aliases": [
+    "Metronome collector",
+    "IBM Metronome",
+    "Metronome real-time GC"
+   ],
+   "sub_kind": "incremental collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Sapphire",
+   "aliases": [
+    "Sapphire collector",
+    "Sapphire concurrent copying"
+   ],
+   "sub_kind": "incremental collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Doligez-Leroy-Gonthier",
+   "aliases": [
+    "DLG collector",
+    "Doligez-Leroy",
+    "Doligez Leroy Gonthier"
+   ],
+   "sub_kind": "incremental collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "ZGC",
+   "aliases": [
+    "Z Garbage Collector",
+    "Z GC",
+    "Z collector"
+   ],
+   "sub_kind": "concurrent collectors",
+   "depth": "common"
+  },
+  {
+   "name": "Shenandoah",
+   "aliases": [
+    "Shenandoah GC",
+    "Shenandoah collector"
+   ],
+   "sub_kind": "concurrent collectors",
+   "depth": "common"
+  },
+  {
+   "name": "CMS",
+   "aliases": [
+    "Concurrent Mark Sweep",
+    "concurrent mark-sweep",
+    "CMS collector",
+    "concurrent mark and sweep"
+   ],
+   "sub_kind": "concurrent collectors",
+   "depth": "common"
+  },
+  {
+   "name": "Go's concurrent tri-color collector",
+   "aliases": [
+    "Go garbage collector",
+    "Go GC",
+    "golang gc",
+    "go concurrent gc"
+   ],
+   "sub_kind": "concurrent collectors",
+   "depth": "common"
+  },
+  {
+   "name": "concurrent garbage collection",
+   "aliases": [
+    "concurrent gc",
+    "concurrent collector",
+    "concurrent collection"
+   ],
+   "sub_kind": "concurrent collectors",
+   "depth": "mid"
+  },
+  {
+   "name": "Generational ZGC",
+   "aliases": [
+    "ZGC generational",
+    "generational Z garbage collector"
+   ],
+   "sub_kind": "concurrent collectors",
+   "depth": "mid"
+  },
+  {
+   "name": "Azul C4",
+   "aliases": [
+    "C4 collector",
+    "Continuously Concurrent Compacting Collector",
+    "C4 GC"
+   ],
+   "sub_kind": "concurrent collectors",
+   "depth": "mid"
+  },
+  {
+   "name": "Pauseless GC",
+   "aliases": [
+    "Pauseless garbage collector",
+    "Azul Pauseless",
+    "Pauseless collector"
+   ],
+   "sub_kind": "concurrent collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Orinoco",
+   "aliases": [
+    "V8 Orinoco",
+    "Orinoco garbage collector",
+    "V8 garbage collector"
+   ],
+   "sub_kind": "concurrent collectors",
+   "depth": "mid"
+  },
+  {
+   "name": "mostly parallel collection",
+   "aliases": [
+    "Boehm-Demers-Shenker",
+    "mostly concurrent collector",
+    "mostly parallel collector"
+   ],
+   "sub_kind": "concurrent collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "LXR",
+   "aliases": [
+    "LXR collector",
+    "Latency-critical Immix with Reference counting"
+   ],
+   "sub_kind": "concurrent collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "generational garbage collection",
+   "aliases": [
+    "generational",
+    "generational gc",
+    "generational collector",
+    "generational collection"
+   ],
+   "sub_kind": "generational collectors",
+   "depth": "common"
+  },
+  {
+   "name": "Serial GC",
+   "aliases": [
+    "Serial collector",
+    "SerialGC",
+    "HotSpot Serial",
+    "serial garbage collector"
+   ],
+   "sub_kind": "generational collectors",
+   "depth": "common"
+  },
+  {
+   "name": "Parallel GC",
+   "aliases": [
+    "Parallel collector",
+    "ParallelGC",
+    "throughput collector",
+    "Parallel Scavenge"
+   ],
+   "sub_kind": "generational collectors",
+   "depth": "common"
+  },
+  {
+   "name": ".NET garbage collector",
+   "aliases": [
+    ".NET GC",
+    "CLR garbage collector",
+    "dotnet gc",
+    "CLR GC"
+   ],
+   "sub_kind": "generational collectors",
+   "depth": "mid"
+  },
+  {
+   "name": "generation scavenging",
+   "aliases": [
+    "Ungar generation scavenging",
+    "generation scavenge",
+    "Ungar's scavenger"
+   ],
+   "sub_kind": "generational collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "ParNew",
+   "aliases": [
+    "Par New",
+    "ParNew collector"
+   ],
+   "sub_kind": "generational collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Appel-style generational collector",
+   "aliases": [
+    "Appel generational",
+    "Appel's simple generational collector",
+    "Appel collector"
+   ],
+   "sub_kind": "generational collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "older-first",
+   "aliases": [
+    "older-first collector",
+    "older first garbage collection"
+   ],
+   "sub_kind": "generational collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "sticky mark bits",
+   "aliases": [
+    "sticky mark-bit collector",
+    "sticky mark bit"
+   ],
+   "sub_kind": "generational collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Gencon",
+   "aliases": [
+    "OpenJ9 gencon",
+    "generational concurrent policy"
+   ],
+   "sub_kind": "generational collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "G1",
+   "aliases": [
+    "Garbage-First",
+    "G1GC",
+    "Garbage First collector",
+    "G1 collector",
+    "garbage first"
+   ],
+   "sub_kind": "region-based collectors",
+   "depth": "common"
+  },
+  {
+   "name": "Immix",
+   "aliases": [
+    "Immix collector",
+    "mark-region",
+    "Immix GC"
+   ],
+   "sub_kind": "region-based collectors",
+   "depth": "mid"
+  },
+  {
+   "name": "Beltway",
+   "aliases": [
+    "Beltway collector",
+    "Beltway framework"
+   ],
+   "sub_kind": "region-based collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "RC Immix",
+   "aliases": [
+    "RCImmix",
+    "reference counting Immix"
+   ],
+   "sub_kind": "region-based collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Sticky Immix",
+   "aliases": [
+    "StickyImmix",
+    "generational Immix"
+   ],
+   "sub_kind": "region-based collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Balanced GC",
+   "aliases": [
+    "OpenJ9 balanced",
+    "balanced policy",
+    "Balanced collector"
+   ],
+   "sub_kind": "region-based collectors",
+   "depth": "deep"
+  },
+  {
+   "name": "reference counting",
+   "aliases": [
+    "refcounting",
+    "ref counting",
+    "refcount",
+    "reference count"
+   ],
+   "sub_kind": "reference counting",
+   "depth": "common"
+  },
+  {
+   "name": "CPython refcount with cycle collector",
+   "aliases": [
+    "Python garbage collector",
+    "Python gc",
+    "CPython GC",
+    "python cycle collector",
+    "cycle collector"
+   ],
+   "sub_kind": "reference counting",
+   "depth": "common"
+  },
+  {
+   "name": "Automatic Reference Counting",
+   "aliases": [
+    "ARC",
+    "Swift ARC",
+    "Objective-C ARC"
+   ],
+   "sub_kind": "reference counting",
+   "depth": "common"
+  },
+  {
+   "name": "deferred reference counting",
+   "aliases": [
+    "deferred refcounting",
+    "deferred RC",
+    "Deutsch-Bobrow"
+   ],
+   "sub_kind": "reference counting",
+   "depth": "mid"
+  },
+  {
+   "name": "weighted reference counting",
+   "aliases": [
+    "weighted refcount",
+    "weighted RC"
+   ],
+   "sub_kind": "reference counting",
+   "depth": "mid"
+  },
+  {
+   "name": "Collins's reference counting",
+   "aliases": [
+    "Collins reference counting",
+    "Collins algorithm",
+    "Collins' method"
+   ],
+   "sub_kind": "reference counting",
+   "depth": "deep"
+  },
+  {
+   "name": "trial deletion",
+   "aliases": [
+    "Bacon-Rajan",
+    "Bacon Rajan cycle collection",
+    "synchronous cycle collection"
+   ],
+   "sub_kind": "reference counting",
+   "depth": "deep"
+  },
+  {
+   "name": "Recycler",
+   "aliases": [
+    "Recycler collector",
+    "Bacon Recycler",
+    "concurrent cycle collector"
+   ],
+   "sub_kind": "reference counting",
+   "depth": "deep"
+  },
+  {
+   "name": "biased reference counting",
+   "aliases": [
+    "biased refcounting",
+    "BRC"
+   ],
+   "sub_kind": "reference counting",
+   "depth": "deep"
+  },
+  {
+   "name": "coalesced reference counting",
+   "aliases": [
+    "Levanoni-Petrank",
+    "coalescing reference counting",
+    "coalesced RC"
+   ],
+   "sub_kind": "reference counting",
+   "depth": "deep"
+  },
+  {
+   "name": "ulterior reference counting",
+   "aliases": [
+    "ulterior refcounting",
+    "URC"
+   ],
+   "sub_kind": "reference counting",
+   "depth": "deep"
+  },
+  {
+   "name": "lazy mark-scan cycle collection",
+   "aliases": [
+    "Lins cycle collection",
+    "Lins' lazy cycle collector",
+    "lazy cycle collection"
+   ],
+   "sub_kind": "reference counting",
+   "depth": "deep"
+  },
+  {
+   "name": "generational reference counting",
+   "aliases": [
+    "generational refcounting"
+   ],
+   "sub_kind": "reference counting",
+   "depth": "deep"
+  }
+ ]
+}

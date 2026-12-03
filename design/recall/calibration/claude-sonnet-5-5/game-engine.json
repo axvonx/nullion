@@ -1,0 +1,852 @@
+{
+ "cid": "game-engine",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a game engine",
+ "probe_size": 93,
+ "head_how": "46 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Unity",
+  "Unreal Engine",
+  "Godot",
+  "Source",
+  "id Tech",
+  "CryEngine",
+  "Source 2",
+  "Frostbite",
+  "Creation Engine",
+  "Lumberyard",
+  "Open 3D Engine",
+  "Gamebryo",
+  "LithTech",
+  "Torque",
+  "Cocos2d-x",
+  "Cube 2: Sauerbraten",
+  "Babylon.js",
+  "Spring",
+  "GoldSrc",
+  "Quake Engine",
+  "Doom Engine",
+  "Void Engine",
+  "OGRE",
+  "RAGE",
+  "Decima",
+  "Dunia",
+  "Anvil",
+  "Snowdrop",
+  "RE Engine",
+  "Fox Engine",
+  "Build",
+  "Infinity Engine",
+  "Luminous Engine",
+  "Panta Rhei",
+  "Disrupt Engine",
+  "MT Framework",
+  "Zero Engine",
+  "GameMaker",
+  "RPG Maker",
+  "Ren'Py",
+  "Twine",
+  "Adventure Game Studio",
+  "Z-machine",
+  "Clickteam Fusion",
+  "Kirikiri",
+  "NScripter"
+ ],
+ "head_missing": [
+  "Spring",
+  "Void Engine",
+  "OGRE",
+  "Disrupt Engine",
+  "Zero Engine",
+  "Z-machine",
+  "Kirikiri"
+ ],
+ "share": 0.848,
+ "all_share": 0.71,
+ "probe": [
+  {
+   "name": "Unity",
+   "aliases": [
+    "Unity3D",
+    "Unity 3D",
+    "Unity Engine"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "common"
+  },
+  {
+   "name": "Unreal Engine",
+   "aliases": [
+    "Unreal",
+    "UE4",
+    "UE5",
+    "UE",
+    "Unreal Engine 5",
+    "Unreal Engine 4"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "common"
+  },
+  {
+   "name": "Godot",
+   "aliases": [
+    "Godot Engine"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "common"
+  },
+  {
+   "name": "Source",
+   "aliases": [
+    "Source Engine",
+    "Valve Source"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "common"
+  },
+  {
+   "name": "id Tech",
+   "aliases": [
+    "idTech",
+    "id Tech Engine",
+    "Quake engine"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "common"
+  },
+  {
+   "name": "CryEngine",
+   "aliases": [
+    "Cry Engine",
+    "CryENGINE"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "common"
+  },
+  {
+   "name": "Source 2",
+   "aliases": [
+    "Source2",
+    "Source Engine 2"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "common"
+  },
+  {
+   "name": "Frostbite",
+   "aliases": [
+    "Frostbite Engine"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "common"
+  },
+  {
+   "name": "Creation Engine",
+   "aliases": [
+    "Gamebryo Creation Engine"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "common"
+  },
+  {
+   "name": "Lumberyard",
+   "aliases": [
+    "Amazon Lumberyard"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Open 3D Engine",
+   "aliases": [
+    "O3DE",
+    "Open3D Engine"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Gamebryo",
+   "aliases": [
+    "NetImmerse"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "mid"
+  },
+  {
+   "name": "LithTech",
+   "aliases": [
+    "Lith Tech",
+    "Jupiter Engine"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Torque",
+   "aliases": [
+    "Torque Game Engine",
+    "Torque 3D"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Cocos2d-x",
+   "aliases": [
+    "Cocos2d",
+    "Cocos Creator",
+    "Cocos"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Defold",
+   "aliases": [],
+   "sub_kind": "real-time engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Stride",
+   "aliases": [
+    "Xenko",
+    "Paradox Engine"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Flax Engine",
+   "aliases": [
+    "Flax"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Panda3D",
+   "aliases": [
+    "Panda 3D"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "mid"
+  },
+  {
+   "name": "jMonkeyEngine",
+   "aliases": [
+    "jME",
+    "jMonkey Engine"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Irrlicht",
+   "aliases": [
+    "Irrlicht Engine"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Cube 2: Sauerbraten",
+   "aliases": [
+    "Sauerbraten",
+    "Cube Engine",
+    "Cube 2"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Bevy",
+   "aliases": [
+    "Bevy Engine"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "mid"
+  },
+  {
+   "name": "PlayCanvas",
+   "aliases": [
+    "Play Canvas"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Babylon.js",
+   "aliases": [
+    "BabylonJS",
+    "Babylon"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Phaser",
+   "aliases": [
+    "Phaser.js",
+    "Phaser 3"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Spring",
+   "aliases": [
+    "Spring RTS Engine",
+    "Spring Engine"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Xash3D",
+   "aliases": [
+    "Xash 3D",
+    "Xash"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "deep"
+  },
+  {
+   "name": "GoldSrc",
+   "aliases": [
+    "Gold Source",
+    "GoldSource"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Quake Engine",
+   "aliases": [
+    "Quake 1 engine",
+    "id Tech 1"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Doom Engine",
+   "aliases": [
+    "id Tech 1 Doom",
+    "Doom engine"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Void Engine",
+   "aliases": [
+    "Void"
+   ],
+   "sub_kind": "real-time engines",
+   "depth": "deep"
+  },
+  {
+   "name": "OGRE",
+   "aliases": [],
+   "sub_kind": "real-time engines",
+   "depth": "deep"
+  },
+  {
+   "name": "RAGE",
+   "aliases": [
+    "Rockstar Advanced Game Engine",
+    "RAGE Engine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "common"
+  },
+  {
+   "name": "Decima",
+   "aliases": [
+    "Decima Engine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Glacier",
+   "aliases": [
+    "Glacier Engine",
+    "Glacier 2"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Dunia",
+   "aliases": [
+    "Dunia Engine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Anvil",
+   "aliases": [
+    "AnvilNext",
+    "Anvil Engine",
+    "Scimitar"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Snowdrop",
+   "aliases": [
+    "Snowdrop Engine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "mid"
+  },
+  {
+   "name": "REDengine",
+   "aliases": [
+    "RED Engine",
+    "RED Engine 4"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "mid"
+  },
+  {
+   "name": "RE Engine",
+   "aliases": [
+    "Reach for the Moon Engine",
+    "REEngine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Fox Engine",
+   "aliases": [
+    "FOX Engine",
+    "Fox"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Havok Vision Engine",
+   "aliases": [
+    "Vision Engine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Build",
+   "aliases": [
+    "Build Engine",
+    "BUILD"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Infinity Engine",
+   "aliases": [
+    "Infinity"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "mid"
+  },
+  {
+   "name": "IW Engine",
+   "aliases": [
+    "IW engine",
+    "Infinity Ward engine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Luminous Engine",
+   "aliases": [
+    "Luminous Studio",
+    "Luminous"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Panta Rhei",
+   "aliases": [
+    "Panta Rhei Engine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Northlight",
+   "aliases": [
+    "Northlight Engine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Foundation Engine",
+   "aliases": [
+    "Foundation"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Disrupt Engine",
+   "aliases": [
+    "Disrupt"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "MT Framework",
+   "aliases": [
+    "MT Framework Mobile",
+    "Capcom MT Framework"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Crystal Engine",
+   "aliases": [
+    "Crystal Dynamics Engine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Zero Engine",
+   "aliases": [
+    "Zero"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Jade",
+   "aliases": [
+    "Jade Engine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Hero Engine",
+   "aliases": [
+    "HeroEngine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Gamebryo Havok",
+   "aliases": [],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Unigine",
+   "aliases": [
+    "UNIGINE Engine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Serious Engine",
+   "aliases": [
+    "Serious Sam Engine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Chrome Engine",
+   "aliases": [
+    "Chrome"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Dagor Engine",
+   "aliases": [
+    "Dagor"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Avalanche Engine",
+   "aliases": [
+    "Apex Engine",
+    "Avalanche"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Naughty Dog Engine",
+   "aliases": [
+    "ND Engine"
+   ],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Medium Engine",
+   "aliases": [],
+   "sub_kind": "proprietary studio engines",
+   "depth": "deep"
+  },
+  {
+   "name": "GameMaker",
+   "aliases": [
+    "GameMaker Studio",
+    "Game Maker",
+    "GMS"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "common"
+  },
+  {
+   "name": "RPG Maker",
+   "aliases": [
+    "RPGMaker",
+    "RPG Maker MV",
+    "RPG Maker MZ"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "common"
+  },
+  {
+   "name": "Ren'Py",
+   "aliases": [
+    "RenPy",
+    "Ren Py"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "common"
+  },
+  {
+   "name": "Twine",
+   "aliases": [],
+   "sub_kind": "adventure and story engines",
+   "depth": "common"
+  },
+  {
+   "name": "SCUMM",
+   "aliases": [
+    "Script Creation Utility for Maniac Mansion"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "common"
+  },
+  {
+   "name": "Adventure Game Studio",
+   "aliases": [
+    "AGS"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "common"
+  },
+  {
+   "name": "Construct",
+   "aliases": [
+    "Construct 2",
+    "Construct 3"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Tinsel",
+   "aliases": [
+    "Tinsel Engine"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Sierra Creative Interpreter",
+   "aliases": [
+    "SCI",
+    "SCI engine"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Adventure Game Interpreter",
+   "aliases": [
+    "AGI",
+    "AGI engine"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Inform",
+   "aliases": [
+    "Inform 7",
+    "Inform 6"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Visionaire Studio",
+   "aliases": [
+    "Visionaire"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Wintermute Engine",
+   "aliases": [
+    "Wintermute",
+    "WME"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Telltale Tool",
+   "aliases": [
+    "Telltale Engine"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Virtual Theatre",
+   "aliases": [
+    "Revolution Virtual Theatre"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "GrimE",
+   "aliases": [
+    "Grim Engine"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Adrift",
+   "aliases": [
+    "ADRIFT"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Tads",
+   "aliases": [
+    "TADS",
+    "Text Adventure Development System"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Z-machine",
+   "aliases": [
+    "Z machine",
+    "Infocom Z-machine"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Daedalic Engine",
+   "aliases": [
+    "Daedalic"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "MV Engine",
+   "aliases": [
+    "RPG Maker MV engine"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Stencyl",
+   "aliases": [],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Clickteam Fusion",
+   "aliases": [
+    "Fusion",
+    "Multimedia Fusion",
+    "MMF"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Kirikiri",
+   "aliases": [
+    "KiriKiri",
+    "Kirikiri2",
+    "吉里吉里"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "NScripter",
+   "aliases": [
+    "NScripter engine"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "TyranoScript",
+   "aliases": [
+    "Tyrano"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Ink",
+   "aliases": [
+    "inkle Ink"
+   ],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Adventure Creator",
+   "aliases": [],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Game Builder Garage",
+   "aliases": [],
+   "sub_kind": "adventure and story engines",
+   "depth": "deep"
+  }
+ ]
+}

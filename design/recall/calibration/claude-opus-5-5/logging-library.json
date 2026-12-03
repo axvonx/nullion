@@ -3,26 +3,19 @@
  "writer": "claude-opus-5-5",
  "prompt": "Name a logging library",
  "probe_size": 66,
- "head_how": "12 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "6 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "log4j",
   "logging",
-  "Eliot",
   "Logbook",
-  "fern",
   "log4js",
-  "Signale",
   "log4c",
-  "Quill",
   "log4net",
-  "Timber",
-  "Lager"
+  "NLog",
+  "tracing"
  ],
- "head_missing": [
-  "Signale",
-  "Timber"
- ],
- "share": 0.833,
+ "head_missing": [],
+ "share": 1.0,
  "all_share": 0.788,
  "probe": [
   {

@@ -3,19 +3,21 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name a documentation generator",
  "probe_size": 63,
- "head_how": "5 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head_how": "2 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "Doxygen",
   "Javadoc",
-  "Haddock",
   "Sphinx",
-  "Widdershins",
-  "Sandcastle",
   "makeinfo",
-  "JSDoc"
+  "JSDoc",
+  "Scalar",
+  "MkDocs",
+  "NDoc"
  ],
- "head_missing": [],
- "share": 1.0,
+ "head_missing": [
+  "Scalar"
+ ],
+ "share": 0.875,
  "all_share": 0.762,
  "probe": [
   {

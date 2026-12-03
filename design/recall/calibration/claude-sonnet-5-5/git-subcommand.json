@@ -1,0 +1,1206 @@
+{
+ "cid": "git-subcommand",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a git subcommand",
+ "probe_size": 148,
+ "head_how": "15 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "add",
+  "branch",
+  "diff",
+  "stash",
+  "init",
+  "reset",
+  "cherry-pick",
+  "switch",
+  "grep",
+  "archive",
+  "notes",
+  "cherry",
+  "svn",
+  "credential",
+  "daemon"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.946,
+ "probe": [
+  {
+   "name": "commit",
+   "aliases": [
+    "git commit"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "push",
+   "aliases": [
+    "git push"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "pull",
+   "aliases": [
+    "git pull"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "clone",
+   "aliases": [
+    "git clone"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "add",
+   "aliases": [
+    "git add"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "status",
+   "aliases": [
+    "git status"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "checkout",
+   "aliases": [
+    "git checkout"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "branch",
+   "aliases": [
+    "git branch"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "merge",
+   "aliases": [
+    "git merge"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "log",
+   "aliases": [
+    "git log"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "diff",
+   "aliases": [
+    "git diff"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "rebase",
+   "aliases": [
+    "git rebase"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "stash",
+   "aliases": [
+    "git stash"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "init",
+   "aliases": [
+    "git init"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "fetch",
+   "aliases": [
+    "git fetch"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "reset",
+   "aliases": [
+    "git reset"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "tag",
+   "aliases": [
+    "git tag"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "remote",
+   "aliases": [
+    "git remote"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "cherry-pick",
+   "aliases": [
+    "cherrypick",
+    "git cherry-pick"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "revert",
+   "aliases": [
+    "git revert"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "show",
+   "aliases": [
+    "git show"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "bisect",
+   "aliases": [
+    "git bisect"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "blame",
+   "aliases": [
+    "git blame"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "switch",
+   "aliases": [
+    "git switch"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "restore",
+   "aliases": [
+    "git restore"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "submodule",
+   "aliases": [
+    "git submodule"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "common"
+  },
+  {
+   "name": "worktree",
+   "aliases": [
+    "git worktree"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "reflog",
+   "aliases": [
+    "git reflog"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "mv",
+   "aliases": [
+    "git mv"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "rm",
+   "aliases": [
+    "git rm"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "clean",
+   "aliases": [
+    "git clean"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "config",
+   "aliases": [
+    "git config"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "grep",
+   "aliases": [
+    "git grep"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "describe",
+   "aliases": [
+    "git describe"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "shortlog",
+   "aliases": [
+    "git shortlog"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "gc",
+   "aliases": [
+    "git gc",
+    "garbage collect"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "archive",
+   "aliases": [
+    "git archive"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "apply",
+   "aliases": [
+    "git apply"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "am",
+   "aliases": [
+    "git am"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "format-patch",
+   "aliases": [
+    "git format-patch"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "bundle",
+   "aliases": [
+    "git bundle"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "maintenance",
+   "aliases": [
+    "git maintenance"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "sparse-checkout",
+   "aliases": [
+    "git sparse-checkout"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "help",
+   "aliases": [
+    "git help"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "mid"
+  },
+  {
+   "name": "citool",
+   "aliases": [
+    "git citool"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "gui",
+   "aliases": [
+    "git gui"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "range-diff",
+   "aliases": [
+    "git range-diff"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "whatchanged",
+   "aliases": [
+    "git whatchanged"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "send-email",
+   "aliases": [
+    "git send-email"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "request-pull",
+   "aliases": [
+    "git request-pull"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "notes",
+   "aliases": [
+    "git notes"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "bugreport",
+   "aliases": [
+    "git bugreport"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "difftool",
+   "aliases": [
+    "git difftool"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "mergetool",
+   "aliases": [
+    "git mergetool"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "cherry",
+   "aliases": [
+    "git cherry"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "annotate",
+   "aliases": [
+    "git annotate"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "scalar",
+   "aliases": [
+    "git scalar"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "instaweb",
+   "aliases": [
+    "git instaweb"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "gitk",
+   "aliases": [
+    "git gitk"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "svn",
+   "aliases": [
+    "git svn",
+    "git-svn"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "fsck",
+   "aliases": [
+    "git fsck"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "prune",
+   "aliases": [
+    "git prune"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "count-objects",
+   "aliases": [
+    "git count-objects"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "diagnose",
+   "aliases": [
+    "git diagnose"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "fast-export",
+   "aliases": [
+    "git fast-export"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "filter-branch",
+   "aliases": [
+    "git filter-branch"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "quiltimport",
+   "aliases": [
+    "git quiltimport"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "merge-base",
+   "aliases": [
+    "git merge-base"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "show-branch",
+   "aliases": [
+    "git show-branch"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "pack-refs",
+   "aliases": [
+    "git pack-refs"
+   ],
+   "sub_kind": "porcelain",
+   "depth": "deep"
+  },
+  {
+   "name": "update-index",
+   "aliases": [
+    "git update-index"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "mid"
+  },
+  {
+   "name": "hash-object",
+   "aliases": [
+    "git hash-object"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "mid"
+  },
+  {
+   "name": "update-ref",
+   "aliases": [
+    "git update-ref"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "mid"
+  },
+  {
+   "name": "read-tree",
+   "aliases": [
+    "git read-tree"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "mid"
+  },
+  {
+   "name": "write-tree",
+   "aliases": [
+    "git write-tree"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "mid"
+  },
+  {
+   "name": "commit-tree",
+   "aliases": [
+    "git commit-tree"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "mid"
+  },
+  {
+   "name": "checkout-index",
+   "aliases": [
+    "git checkout-index"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "mid"
+  },
+  {
+   "name": "symbolic-ref",
+   "aliases": [
+    "git symbolic-ref"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "mid"
+  },
+  {
+   "name": "mktag",
+   "aliases": [
+    "git mktag"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "mktree",
+   "aliases": [
+    "git mktree"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "rerere",
+   "aliases": [
+    "git rerere"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "stripspace",
+   "aliases": [
+    "git stripspace"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "fast-import",
+   "aliases": [
+    "git fast-import"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "pack-objects",
+   "aliases": [
+    "git pack-objects"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "index-pack",
+   "aliases": [
+    "git index-pack"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "unpack-objects",
+   "aliases": [
+    "git unpack-objects"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "repack",
+   "aliases": [
+    "git repack"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "replace",
+   "aliases": [
+    "git replace"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "merge-file",
+   "aliases": [
+    "git merge-file"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "merge-index",
+   "aliases": [
+    "git merge-index"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "merge-tree",
+   "aliases": [
+    "git merge-tree"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "multi-pack-index",
+   "aliases": [
+    "git multi-pack-index"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "commit-graph",
+   "aliases": [
+    "git commit-graph"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "pack-redundant",
+   "aliases": [
+    "git pack-redundant"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "prune-packed",
+   "aliases": [
+    "git prune-packed"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "update-server-info",
+   "aliases": [
+    "git update-server-info"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "unpack-file",
+   "aliases": [
+    "git unpack-file"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "mailsplit",
+   "aliases": [
+    "git mailsplit"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "mailinfo",
+   "aliases": [
+    "git mailinfo"
+   ],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "checkout--",
+   "aliases": [],
+   "sub_kind": "plumbing manipulators",
+   "depth": "deep"
+  },
+  {
+   "name": "cat-file",
+   "aliases": [
+    "git cat-file"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "common"
+  },
+  {
+   "name": "rev-parse",
+   "aliases": [
+    "git rev-parse"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "common"
+  },
+  {
+   "name": "ls-files",
+   "aliases": [
+    "git ls-files"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "mid"
+  },
+  {
+   "name": "ls-tree",
+   "aliases": [
+    "git ls-tree"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "mid"
+  },
+  {
+   "name": "for-each-ref",
+   "aliases": [
+    "git for-each-ref"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "mid"
+  },
+  {
+   "name": "rev-list",
+   "aliases": [
+    "git rev-list"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "mid"
+  },
+  {
+   "name": "diff-tree",
+   "aliases": [
+    "git diff-tree"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "mid"
+  },
+  {
+   "name": "diff-index",
+   "aliases": [
+    "git diff-index"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "mid"
+  },
+  {
+   "name": "diff-files",
+   "aliases": [
+    "git diff-files"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "mid"
+  },
+  {
+   "name": "show-ref",
+   "aliases": [
+    "git show-ref"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "mid"
+  },
+  {
+   "name": "check-ignore",
+   "aliases": [
+    "git check-ignore"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "mid"
+  },
+  {
+   "name": "name-rev",
+   "aliases": [
+    "git name-rev"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "mid"
+  },
+  {
+   "name": "ls-remote",
+   "aliases": [
+    "git ls-remote"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "mid"
+  },
+  {
+   "name": "verify-pack",
+   "aliases": [
+    "git verify-pack"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "verify-commit",
+   "aliases": [
+    "git verify-commit"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "verify-tag",
+   "aliases": [
+    "git verify-tag"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "check-attr",
+   "aliases": [
+    "git check-attr"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "check-ref-format",
+   "aliases": [
+    "git check-ref-format"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "check-mailmap",
+   "aliases": [
+    "git check-mailmap"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "get-tar-commit-id",
+   "aliases": [
+    "git get-tar-commit-id"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "var",
+   "aliases": [
+    "git var"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "column",
+   "aliases": [
+    "git column"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "patch-id",
+   "aliases": [
+    "git patch-id"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "difftool--helper",
+   "aliases": [],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "fmt-merge-msg",
+   "aliases": [
+    "git fmt-merge-msg"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "interpret-trailers",
+   "aliases": [
+    "git interpret-trailers"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "credential",
+   "aliases": [
+    "git credential"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "hook",
+   "aliases": [
+    "git hook"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "ls-files--unmerged",
+   "aliases": [],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "for-each-repo",
+   "aliases": [
+    "git for-each-repo"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "write-tree--missing-ok",
+   "aliases": [],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "sh-i18n",
+   "aliases": [
+    "git sh-i18n"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "sh-setup",
+   "aliases": [
+    "git sh-setup"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "version",
+   "aliases": [
+    "git version"
+   ],
+   "sub_kind": "plumbing interrogators",
+   "depth": "deep"
+  },
+  {
+   "name": "upload-pack",
+   "aliases": [
+    "git upload-pack"
+   ],
+   "sub_kind": "plumbing transfer",
+   "depth": "mid"
+  },
+  {
+   "name": "receive-pack",
+   "aliases": [
+    "git receive-pack"
+   ],
+   "sub_kind": "plumbing transfer",
+   "depth": "mid"
+  },
+  {
+   "name": "send-pack",
+   "aliases": [
+    "git send-pack"
+   ],
+   "sub_kind": "plumbing transfer",
+   "depth": "deep"
+  },
+  {
+   "name": "fetch-pack",
+   "aliases": [
+    "git fetch-pack"
+   ],
+   "sub_kind": "plumbing transfer",
+   "depth": "deep"
+  },
+  {
+   "name": "upload-archive",
+   "aliases": [
+    "git upload-archive"
+   ],
+   "sub_kind": "plumbing transfer",
+   "depth": "deep"
+  },
+  {
+   "name": "http-fetch",
+   "aliases": [
+    "git http-fetch"
+   ],
+   "sub_kind": "plumbing transfer",
+   "depth": "deep"
+  },
+  {
+   "name": "http-push",
+   "aliases": [
+    "git http-push"
+   ],
+   "sub_kind": "plumbing transfer",
+   "depth": "deep"
+  },
+  {
+   "name": "remote-http",
+   "aliases": [
+    "git remote-http"
+   ],
+   "sub_kind": "plumbing transfer",
+   "depth": "deep"
+  },
+  {
+   "name": "imap-send",
+   "aliases": [
+    "git imap-send"
+   ],
+   "sub_kind": "plumbing transfer",
+   "depth": "deep"
+  },
+  {
+   "name": "daemon",
+   "aliases": [],
+   "sub_kind": "plumbing transfer",
+   "depth": "deep"
+  },
+  {
+   "name": "archimport",
+   "aliases": [
+    "git archimport"
+   ],
+   "sub_kind": "plumbing transfer",
+   "depth": "deep"
+  },
+  {
+   "name": "cvsimport",
+   "aliases": [
+    "git cvsimport"
+   ],
+   "sub_kind": "plumbing transfer",
+   "depth": "deep"
+  },
+  {
+   "name": "cvsexportcommit",
+   "aliases": [
+    "git cvsexportcommit"
+   ],
+   "sub_kind": "plumbing transfer",
+   "depth": "deep"
+  },
+  {
+   "name": "cvsserver",
+   "aliases": [
+    "git cvsserver"
+   ],
+   "sub_kind": "plumbing transfer",
+   "depth": "deep"
+  }
+ ]
+}

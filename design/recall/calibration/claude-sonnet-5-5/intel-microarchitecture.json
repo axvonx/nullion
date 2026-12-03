@@ -1,0 +1,670 @@
+{
+ "cid": "intel-microarchitecture",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an Intel microarchitecture",
+ "probe_size": 76,
+ "head_how": "24 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "P6",
+  "P5",
+  "Pentium Pro",
+  "i486",
+  "P54C",
+  "NetBurst",
+  "Skylake",
+  "Haswell",
+  "Sandy Bridge",
+  "Nehalem",
+  "Alder Lake",
+  "Kaby Lake",
+  "Coffee Lake",
+  "Tiger Lake",
+  "Raptor Lake",
+  "Comet Lake",
+  "Merom",
+  "Cascade Lake",
+  "Golden Cove",
+  "Meteor Lake",
+  "Skylake-X",
+  "Lunar Lake",
+  "Knights Corner",
+  "Knights Mill"
+ ],
+ "head_missing": [
+  "i486",
+  "P54C",
+  "Meteor Lake",
+  "Skylake-X",
+  "Lunar Lake"
+ ],
+ "share": 0.792,
+ "all_share": 0.763,
+ "probe": [
+  {
+   "name": "P6",
+   "aliases": [
+    "P6 microarchitecture",
+    "Intel P6"
+   ],
+   "sub_kind": "P5 and P6 family",
+   "depth": "mid"
+  },
+  {
+   "name": "P5",
+   "aliases": [
+    "Pentium P5",
+    "P5 microarchitecture"
+   ],
+   "sub_kind": "P5 and P6 family",
+   "depth": "mid"
+  },
+  {
+   "name": "Pentium Pro",
+   "aliases": [
+    "PPro",
+    "Pentium Pro P6"
+   ],
+   "sub_kind": "P5 and P6 family",
+   "depth": "mid"
+  },
+  {
+   "name": "Coppermine",
+   "aliases": [
+    "Pentium III Coppermine"
+   ],
+   "sub_kind": "P5 and P6 family",
+   "depth": "mid"
+  },
+  {
+   "name": "i486",
+   "aliases": [
+    "486",
+    "80486",
+    "Intel 486"
+   ],
+   "sub_kind": "P5 and P6 family",
+   "depth": "mid"
+  },
+  {
+   "name": "Katmai",
+   "aliases": [
+    "Pentium III Katmai"
+   ],
+   "sub_kind": "P5 and P6 family",
+   "depth": "deep"
+  },
+  {
+   "name": "Klamath",
+   "aliases": [
+    "Pentium II Klamath"
+   ],
+   "sub_kind": "P5 and P6 family",
+   "depth": "deep"
+  },
+  {
+   "name": "Deschutes",
+   "aliases": [
+    "Pentium II Deschutes"
+   ],
+   "sub_kind": "P5 and P6 family",
+   "depth": "deep"
+  },
+  {
+   "name": "Tualatin",
+   "aliases": [
+    "Pentium III Tualatin"
+   ],
+   "sub_kind": "P5 and P6 family",
+   "depth": "deep"
+  },
+  {
+   "name": "P54C",
+   "aliases": [
+    "P54",
+    "Pentium P54C"
+   ],
+   "sub_kind": "P5 and P6 family",
+   "depth": "deep"
+  },
+  {
+   "name": "Mendocino",
+   "aliases": [
+    "Celeron Mendocino"
+   ],
+   "sub_kind": "P5 and P6 family",
+   "depth": "deep"
+  },
+  {
+   "name": "Tillamook",
+   "aliases": [
+    "Mobile Pentium MMX Tillamook"
+   ],
+   "sub_kind": "P5 and P6 family",
+   "depth": "deep"
+  },
+  {
+   "name": "NetBurst",
+   "aliases": [
+    "Net Burst",
+    "Intel NetBurst",
+    "P68"
+   ],
+   "sub_kind": "NetBurst",
+   "depth": "common"
+  },
+  {
+   "name": "Prescott",
+   "aliases": [
+    "Pentium 4 Prescott"
+   ],
+   "sub_kind": "NetBurst",
+   "depth": "common"
+  },
+  {
+   "name": "Northwood",
+   "aliases": [
+    "Pentium 4 Northwood"
+   ],
+   "sub_kind": "NetBurst",
+   "depth": "common"
+  },
+  {
+   "name": "Willamette",
+   "aliases": [
+    "Pentium 4 Willamette"
+   ],
+   "sub_kind": "NetBurst",
+   "depth": "mid"
+  },
+  {
+   "name": "Tejas",
+   "aliases": [
+    "Tejas and Jayhawk",
+    "Pentium 4 Tejas"
+   ],
+   "sub_kind": "NetBurst",
+   "depth": "deep"
+  },
+  {
+   "name": "Cedar Mill",
+   "aliases": [
+    "Pentium 4 Cedar Mill"
+   ],
+   "sub_kind": "NetBurst",
+   "depth": "deep"
+  },
+  {
+   "name": "Smithfield",
+   "aliases": [
+    "Pentium D Smithfield"
+   ],
+   "sub_kind": "NetBurst",
+   "depth": "deep"
+  },
+  {
+   "name": "Presler",
+   "aliases": [
+    "Pentium D Presler"
+   ],
+   "sub_kind": "NetBurst",
+   "depth": "deep"
+  },
+  {
+   "name": "Gallatin",
+   "aliases": [
+    "Pentium 4 Extreme Edition Gallatin"
+   ],
+   "sub_kind": "NetBurst",
+   "depth": "deep"
+  },
+  {
+   "name": "Silvermont",
+   "aliases": [
+    "Silvermont Atom"
+   ],
+   "sub_kind": "Mobile and low-power",
+   "depth": "mid"
+  },
+  {
+   "name": "Goldmont",
+   "aliases": [
+    "Goldmont Atom"
+   ],
+   "sub_kind": "Mobile and low-power",
+   "depth": "mid"
+  },
+  {
+   "name": "Tremont",
+   "aliases": [
+    "Tremont Atom"
+   ],
+   "sub_kind": "Mobile and low-power",
+   "depth": "mid"
+  },
+  {
+   "name": "Bonnell",
+   "aliases": [
+    "Bonnell Atom",
+    "Intel Bonnell"
+   ],
+   "sub_kind": "Mobile and low-power",
+   "depth": "mid"
+  },
+  {
+   "name": "Banias",
+   "aliases": [
+    "Pentium M Banias"
+   ],
+   "sub_kind": "Mobile and low-power",
+   "depth": "mid"
+  },
+  {
+   "name": "Dothan",
+   "aliases": [
+    "Pentium M Dothan"
+   ],
+   "sub_kind": "Mobile and low-power",
+   "depth": "mid"
+  },
+  {
+   "name": "Yonah",
+   "aliases": [
+    "Core Duo Yonah"
+   ],
+   "sub_kind": "Mobile and low-power",
+   "depth": "mid"
+  },
+  {
+   "name": "Gracemont",
+   "aliases": [
+    "Gracemont E-core"
+   ],
+   "sub_kind": "Mobile and low-power",
+   "depth": "mid"
+  },
+  {
+   "name": "Saltwell",
+   "aliases": [
+    "Saltwell Atom"
+   ],
+   "sub_kind": "Mobile and low-power",
+   "depth": "deep"
+  },
+  {
+   "name": "Airmont",
+   "aliases": [
+    "Airmont Atom"
+   ],
+   "sub_kind": "Mobile and low-power",
+   "depth": "deep"
+  },
+  {
+   "name": "Goldmont Plus",
+   "aliases": [
+    "Goldmont+"
+   ],
+   "sub_kind": "Mobile and low-power",
+   "depth": "deep"
+  },
+  {
+   "name": "Crestmont",
+   "aliases": [
+    "Crestmont E-core"
+   ],
+   "sub_kind": "Mobile and low-power",
+   "depth": "deep"
+  },
+  {
+   "name": "Skymont",
+   "aliases": [
+    "Skymont E-core"
+   ],
+   "sub_kind": "Mobile and low-power",
+   "depth": "deep"
+  },
+  {
+   "name": "Lakemont",
+   "aliases": [
+    "Quark Lakemont"
+   ],
+   "sub_kind": "Mobile and low-power",
+   "depth": "deep"
+  },
+  {
+   "name": "Skylake",
+   "aliases": [
+    "Skylake microarchitecture",
+    "Sky Lake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "common"
+  },
+  {
+   "name": "Haswell",
+   "aliases": [
+    "Haswell microarchitecture"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "common"
+  },
+  {
+   "name": "Sandy Bridge",
+   "aliases": [
+    "SandyBridge",
+    "Sandy Bridge microarchitecture"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "common"
+  },
+  {
+   "name": "Nehalem",
+   "aliases": [
+    "Nehalem microarchitecture"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "common"
+  },
+  {
+   "name": "Ivy Bridge",
+   "aliases": [
+    "IvyBridge"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "common"
+  },
+  {
+   "name": "Alder Lake",
+   "aliases": [
+    "AlderLake",
+    "12th gen Intel"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "common"
+  },
+  {
+   "name": "Broadwell",
+   "aliases": [
+    "Broadwell microarchitecture"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "common"
+  },
+  {
+   "name": "Kaby Lake",
+   "aliases": [
+    "KabyLake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "common"
+  },
+  {
+   "name": "Coffee Lake",
+   "aliases": [
+    "CoffeeLake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "common"
+  },
+  {
+   "name": "Ice Lake",
+   "aliases": [
+    "IceLake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "common"
+  },
+  {
+   "name": "Tiger Lake",
+   "aliases": [
+    "TigerLake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "common"
+  },
+  {
+   "name": "Raptor Lake",
+   "aliases": [
+    "RaptorLake",
+    "13th gen Intel"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "common"
+  },
+  {
+   "name": "Westmere",
+   "aliases": [
+    "Westmere microarchitecture"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "mid"
+  },
+  {
+   "name": "Comet Lake",
+   "aliases": [
+    "CometLake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "mid"
+  },
+  {
+   "name": "Rocket Lake",
+   "aliases": [
+    "RocketLake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "mid"
+  },
+  {
+   "name": "Penryn",
+   "aliases": [
+    "Penryn microarchitecture"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "mid"
+  },
+  {
+   "name": "Merom",
+   "aliases": [
+    "Merom microarchitecture",
+    "Core microarchitecture"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "mid"
+  },
+  {
+   "name": "Cascade Lake",
+   "aliases": [
+    "CascadeLake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "mid"
+  },
+  {
+   "name": "Cannon Lake",
+   "aliases": [
+    "CannonLake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "mid"
+  },
+  {
+   "name": "Whiskey Lake",
+   "aliases": [
+    "WhiskeyLake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "mid"
+  },
+  {
+   "name": "Sunny Cove",
+   "aliases": [
+    "Sunny Cove core"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "deep"
+  },
+  {
+   "name": "Golden Cove",
+   "aliases": [
+    "Golden Cove core"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "deep"
+  },
+  {
+   "name": "Meteor Lake",
+   "aliases": [
+    "MeteorLake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "deep"
+  },
+  {
+   "name": "Cooper Lake",
+   "aliases": [
+    "CooperLake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "deep"
+  },
+  {
+   "name": "Amber Lake",
+   "aliases": [
+    "AmberLake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "deep"
+  },
+  {
+   "name": "Skylake-X",
+   "aliases": [
+    "Skylake X",
+    "Skylake-X microarchitecture"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "deep"
+  },
+  {
+   "name": "Lunar Lake",
+   "aliases": [
+    "LunarLake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "deep"
+  },
+  {
+   "name": "Arrow Lake",
+   "aliases": [
+    "ArrowLake"
+   ],
+   "sub_kind": "Core line, desktop and server",
+   "depth": "deep"
+  },
+  {
+   "name": "Knights Landing",
+   "aliases": [
+    "KNL",
+    "Xeon Phi Knights Landing"
+   ],
+   "sub_kind": "Accelerator and many-core",
+   "depth": "mid"
+  },
+  {
+   "name": "Knights Corner",
+   "aliases": [
+    "KNC",
+    "Xeon Phi Knights Corner"
+   ],
+   "sub_kind": "Accelerator and many-core",
+   "depth": "mid"
+  },
+  {
+   "name": "Knights Ferry",
+   "aliases": [
+    "KNF"
+   ],
+   "sub_kind": "Accelerator and many-core",
+   "depth": "deep"
+  },
+  {
+   "name": "Knights Mill",
+   "aliases": [
+    "KNM"
+   ],
+   "sub_kind": "Accelerator and many-core",
+   "depth": "deep"
+  },
+  {
+   "name": "Larrabee",
+   "aliases": [
+    "Intel Larrabee"
+   ],
+   "sub_kind": "Accelerator and many-core",
+   "depth": "deep"
+  },
+  {
+   "name": "Knights Hill",
+   "aliases": [
+    "KNH"
+   ],
+   "sub_kind": "Accelerator and many-core",
+   "depth": "deep"
+  },
+  {
+   "name": "Merced",
+   "aliases": [
+    "Itanium Merced"
+   ],
+   "sub_kind": "Itanium (IA-64) cores",
+   "depth": "deep"
+  },
+  {
+   "name": "McKinley",
+   "aliases": [
+    "Itanium 2 McKinley"
+   ],
+   "sub_kind": "Itanium (IA-64) cores",
+   "depth": "deep"
+  },
+  {
+   "name": "Poulson",
+   "aliases": [
+    "Itanium 9500 Poulson"
+   ],
+   "sub_kind": "Itanium (IA-64) cores",
+   "depth": "deep"
+  },
+  {
+   "name": "Madison",
+   "aliases": [
+    "Itanium 2 Madison"
+   ],
+   "sub_kind": "Itanium (IA-64) cores",
+   "depth": "deep"
+  },
+  {
+   "name": "Montecito",
+   "aliases": [
+    "Itanium 2 9000 Montecito"
+   ],
+   "sub_kind": "Itanium (IA-64) cores",
+   "depth": "deep"
+  },
+  {
+   "name": "Tukwila",
+   "aliases": [
+    "Itanium 9300 Tukwila"
+   ],
+   "sub_kind": "Itanium (IA-64) cores",
+   "depth": "deep"
+  },
+  {
+   "name": "Kittson",
+   "aliases": [
+    "Itanium 9700 Kittson"
+   ],
+   "sub_kind": "Itanium (IA-64) cores",
+   "depth": "deep"
+  }
+ ]
+}

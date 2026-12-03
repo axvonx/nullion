@@ -1,0 +1,589 @@
+{
+ "cid": "search-engine",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a search engine",
+ "probe_size": 63,
+ "head_how": "35 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Google",
+  "Bing",
+  "DuckDuckGo",
+  "Yahoo",
+  "Baidu",
+  "Yandex",
+  "AltaVista",
+  "Ask Jeeves",
+  "Lycos",
+  "Brave Search",
+  "Ecosia",
+  "Kagi",
+  "Qwant",
+  "Naver",
+  "Seznam",
+  "Sogou",
+  "Mojeek",
+  "AOL Search",
+  "Startpage",
+  "Teoma",
+  "Marginalia Search",
+  "YaCy",
+  "Google Images",
+  "Google Scholar",
+  "PubMed",
+  "Shodan",
+  "Semantic Scholar",
+  "Dogpile",
+  "MetaCrawler",
+  "SearX",
+  "SearXNG",
+  "Ixquick",
+  "WebCrawler",
+  "Magellan",
+  "Open Text"
+ ],
+ "head_missing": [
+  "AOL Search"
+ ],
+ "share": 0.971,
+ "all_share": 0.873,
+ "probe": [
+  {
+   "name": "Google",
+   "aliases": [
+    "Google Search",
+    "google.com"
+   ],
+   "sub_kind": "general web search",
+   "depth": "common"
+  },
+  {
+   "name": "Bing",
+   "aliases": [
+    "Microsoft Bing",
+    "Bing Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "common"
+  },
+  {
+   "name": "DuckDuckGo",
+   "aliases": [
+    "DDG",
+    "Duck Duck Go"
+   ],
+   "sub_kind": "general web search",
+   "depth": "common"
+  },
+  {
+   "name": "Yahoo",
+   "aliases": [
+    "Yahoo Search",
+    "Yahoo!",
+    "Yahoo! Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "common"
+  },
+  {
+   "name": "Baidu",
+   "aliases": [
+    "百度"
+   ],
+   "sub_kind": "general web search",
+   "depth": "common"
+  },
+  {
+   "name": "Yandex",
+   "aliases": [
+    "Yandex Search",
+    "Яндекс"
+   ],
+   "sub_kind": "general web search",
+   "depth": "common"
+  },
+  {
+   "name": "AltaVista",
+   "aliases": [
+    "Alta Vista",
+    "Altavista"
+   ],
+   "sub_kind": "general web search",
+   "depth": "common"
+  },
+  {
+   "name": "Ask Jeeves",
+   "aliases": [
+    "Ask.com",
+    "Ask",
+    "Jeeves"
+   ],
+   "sub_kind": "general web search",
+   "depth": "common"
+  },
+  {
+   "name": "Lycos",
+   "aliases": [
+    "Lycos Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "common"
+  },
+  {
+   "name": "Excite",
+   "aliases": [
+    "Excite Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "common"
+  },
+  {
+   "name": "Infoseek",
+   "aliases": [
+    "Info seek",
+    "Go.com"
+   ],
+   "sub_kind": "general web search",
+   "depth": "common"
+  },
+  {
+   "name": "Brave Search",
+   "aliases": [
+    "Brave"
+   ],
+   "sub_kind": "general web search",
+   "depth": "common"
+  },
+  {
+   "name": "Ecosia",
+   "aliases": [
+    "Ecosia Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "common"
+  },
+  {
+   "name": "Kagi",
+   "aliases": [
+    "Kagi Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "mid"
+  },
+  {
+   "name": "Cuil",
+   "aliases": [
+    "Cuil Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "mid"
+  },
+  {
+   "name": "Qwant",
+   "aliases": [
+    "Qwant Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "mid"
+  },
+  {
+   "name": "Naver",
+   "aliases": [
+    "Naver Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "mid"
+  },
+  {
+   "name": "Seznam",
+   "aliases": [
+    "Seznam.cz"
+   ],
+   "sub_kind": "general web search",
+   "depth": "mid"
+  },
+  {
+   "name": "Sogou",
+   "aliases": [
+    "Sogou Search",
+    "搜狗"
+   ],
+   "sub_kind": "general web search",
+   "depth": "mid"
+  },
+  {
+   "name": "Mojeek",
+   "aliases": [
+    "Mojeek Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "mid"
+  },
+  {
+   "name": "HotBot",
+   "aliases": [
+    "Hot Bot"
+   ],
+   "sub_kind": "general web search",
+   "depth": "mid"
+  },
+  {
+   "name": "AOL Search",
+   "aliases": [
+    "AOL",
+    "America Online Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "mid"
+  },
+  {
+   "name": "Northern Light",
+   "aliases": [
+    "NorthernLight"
+   ],
+   "sub_kind": "general web search",
+   "depth": "mid"
+  },
+  {
+   "name": "AlltheWeb",
+   "aliases": [
+    "All the Web",
+    "FAST Search",
+    "alltheweb.com"
+   ],
+   "sub_kind": "general web search",
+   "depth": "mid"
+  },
+  {
+   "name": "Neeva",
+   "aliases": [
+    "Neeva Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "mid"
+  },
+  {
+   "name": "Startpage",
+   "aliases": [
+    "Start Page",
+    "Ixquick Startpage"
+   ],
+   "sub_kind": "general web search",
+   "depth": "common"
+  },
+  {
+   "name": "Teoma",
+   "aliases": [
+    "Teoma Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "deep"
+  },
+  {
+   "name": "Gigablast",
+   "aliases": [
+    "Giga blast"
+   ],
+   "sub_kind": "general web search",
+   "depth": "deep"
+  },
+  {
+   "name": "Blekko",
+   "aliases": [
+    "Blekko Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "deep"
+  },
+  {
+   "name": "Exalead",
+   "aliases": [
+    "Exalead Search"
+   ],
+   "sub_kind": "general web search",
+   "depth": "deep"
+  },
+  {
+   "name": "Marginalia Search",
+   "aliases": [
+    "Marginalia",
+    "search.marginalia.nu"
+   ],
+   "sub_kind": "general web search",
+   "depth": "deep"
+  },
+  {
+   "name": "YaCy",
+   "aliases": [
+    "Yacy",
+    "YaCy Peer-to-Peer"
+   ],
+   "sub_kind": "general web search",
+   "depth": "deep"
+  },
+  {
+   "name": "Wiby",
+   "aliases": [
+    "Wiby.me"
+   ],
+   "sub_kind": "general web search",
+   "depth": "deep"
+  },
+  {
+   "name": "Google Images",
+   "aliases": [
+    "Google Image Search",
+    "Google Image"
+   ],
+   "sub_kind": "vertical search",
+   "depth": "common"
+  },
+  {
+   "name": "Google Scholar",
+   "aliases": [
+    "Scholar",
+    "scholar.google.com"
+   ],
+   "sub_kind": "vertical search",
+   "depth": "mid"
+  },
+  {
+   "name": "PubMed",
+   "aliases": [
+    "Pub Med",
+    "MEDLINE PubMed"
+   ],
+   "sub_kind": "vertical search",
+   "depth": "mid"
+  },
+  {
+   "name": "Shodan",
+   "aliases": [
+    "Shodan.io"
+   ],
+   "sub_kind": "vertical search",
+   "depth": "mid"
+  },
+  {
+   "name": "Semantic Scholar",
+   "aliases": [
+    "SemanticScholar"
+   ],
+   "sub_kind": "vertical search",
+   "depth": "mid"
+  },
+  {
+   "name": "Censys",
+   "aliases": [
+    "Censys Search"
+   ],
+   "sub_kind": "vertical search",
+   "depth": "deep"
+  },
+  {
+   "name": "ZoomEye",
+   "aliases": [
+    "Zoom Eye"
+   ],
+   "sub_kind": "vertical search",
+   "depth": "deep"
+  },
+  {
+   "name": "CiteSeerX",
+   "aliases": [
+    "CiteSeer",
+    "Cite Seer X"
+   ],
+   "sub_kind": "vertical search",
+   "depth": "deep"
+  },
+  {
+   "name": "Scirus",
+   "aliases": [
+    "Scirus Search"
+   ],
+   "sub_kind": "vertical search",
+   "depth": "deep"
+  },
+  {
+   "name": "Google Patents",
+   "aliases": [
+    "Google Patent Search"
+   ],
+   "sub_kind": "vertical search",
+   "depth": "deep"
+  },
+  {
+   "name": "Searchcode",
+   "aliases": [
+    "searchcode.com",
+    "Search code"
+   ],
+   "sub_kind": "vertical search",
+   "depth": "deep"
+  },
+  {
+   "name": "Dogpile",
+   "aliases": [
+    "Dog pile",
+    "dogpile.com"
+   ],
+   "sub_kind": "metasearch engines",
+   "depth": "common"
+  },
+  {
+   "name": "MetaCrawler",
+   "aliases": [
+    "Meta Crawler",
+    "Metacrawler"
+   ],
+   "sub_kind": "metasearch engines",
+   "depth": "mid"
+  },
+  {
+   "name": "SearX",
+   "aliases": [
+    "Searx"
+   ],
+   "sub_kind": "metasearch engines",
+   "depth": "mid"
+  },
+  {
+   "name": "SearXNG",
+   "aliases": [
+    "Searx NG",
+    "SearX-NG"
+   ],
+   "sub_kind": "metasearch engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Yippy",
+   "aliases": [
+    "Yippy Search"
+   ],
+   "sub_kind": "metasearch engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Clusty",
+   "aliases": [
+    "Clusty Search",
+    "Vivisimo Clusty"
+   ],
+   "sub_kind": "metasearch engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Ixquick",
+   "aliases": [
+    "IXQuick",
+    "Ix quick"
+   ],
+   "sub_kind": "metasearch engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Mamma",
+   "aliases": [
+    "Mamma.com"
+   ],
+   "sub_kind": "metasearch engines",
+   "depth": "deep"
+  },
+  {
+   "name": "SavvySearch",
+   "aliases": [
+    "Savvy Search"
+   ],
+   "sub_kind": "metasearch engines",
+   "depth": "deep"
+  },
+  {
+   "name": "MetaGer",
+   "aliases": [
+    "Meta Ger",
+    "metager.org"
+   ],
+   "sub_kind": "metasearch engines",
+   "depth": "deep"
+  },
+  {
+   "name": "WebCrawler",
+   "aliases": [
+    "Web Crawler",
+    "Webcrawler"
+   ],
+   "sub_kind": "early web search",
+   "depth": "mid"
+  },
+  {
+   "name": "Aliweb",
+   "aliases": [
+    "ALIWEB",
+    "Archie Like Indexing for the Web"
+   ],
+   "sub_kind": "early web search",
+   "depth": "deep"
+  },
+  {
+   "name": "JumpStation",
+   "aliases": [
+    "Jump Station",
+    "Jumpstation"
+   ],
+   "sub_kind": "early web search",
+   "depth": "deep"
+  },
+  {
+   "name": "World Wide Web Worm",
+   "aliases": [
+    "WWWW",
+    "WWW Worm"
+   ],
+   "sub_kind": "early web search",
+   "depth": "deep"
+  },
+  {
+   "name": "Wandex",
+   "aliases": [
+    "World Wide Web Wanderer index"
+   ],
+   "sub_kind": "early web search",
+   "depth": "deep"
+  },
+  {
+   "name": "Magellan",
+   "aliases": [
+    "Magellan Internet Guide",
+    "McKinley Magellan"
+   ],
+   "sub_kind": "early web search",
+   "depth": "deep"
+  },
+  {
+   "name": "Inktomi",
+   "aliases": [
+    "Inktomi Search"
+   ],
+   "sub_kind": "early web search",
+   "depth": "deep"
+  },
+  {
+   "name": "Open Text",
+   "aliases": [
+    "Open Text Index",
+    "OpenText"
+   ],
+   "sub_kind": "early web search",
+   "depth": "deep"
+  },
+  {
+   "name": "Million Short",
+   "aliases": [
+    "MillionShort"
+   ],
+   "sub_kind": "early web search",
+   "depth": "deep"
+  }
+ ]
+}

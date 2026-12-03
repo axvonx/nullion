@@ -1,0 +1,892 @@
+{
+ "cid": "unix-daemon",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a Unix daemon",
+ "probe_size": 100,
+ "head_how": "36 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "init",
+  "systemd",
+  "launchd",
+  "runit",
+  "supervise-daemon",
+  "httpd",
+  "nginx",
+  "named",
+  "smbd",
+  "nfsd",
+  "telnetd",
+  "tftpd",
+  "routed",
+  "fingerd",
+  "sendmail",
+  "postfix",
+  "cron",
+  "cronie",
+  "syslogd",
+  "systemd-journald",
+  "udevd",
+  "cupsd",
+  "dbus-daemon",
+  "NetworkManager",
+  "pulseaudio",
+  "avahi-daemon",
+  "pipewire",
+  "udisksd",
+  "mDNSResponder",
+  "mds",
+  "dockerd",
+  "mysqld",
+  "postgres",
+  "memcached",
+  "containerd",
+  "mongod"
+ ],
+ "head_missing": [
+  "routed",
+  "cronie",
+  "udisksd",
+  "mongod"
+ ],
+ "share": 0.889,
+ "all_share": 0.92,
+ "probe": [
+  {
+   "name": "init",
+   "aliases": [
+    "sysvinit",
+    "sysv init",
+    "system v init"
+   ],
+   "sub_kind": "init and service managers",
+   "depth": "common"
+  },
+  {
+   "name": "systemd",
+   "aliases": [
+    "system d"
+   ],
+   "sub_kind": "init and service managers",
+   "depth": "common"
+  },
+  {
+   "name": "launchd",
+   "aliases": [
+    "launch daemon"
+   ],
+   "sub_kind": "init and service managers",
+   "depth": "common"
+  },
+  {
+   "name": "upstart",
+   "aliases": [
+    "ubuntu upstart"
+   ],
+   "sub_kind": "init and service managers",
+   "depth": "deep"
+  },
+  {
+   "name": "runit",
+   "aliases": [
+    "runsvdir"
+   ],
+   "sub_kind": "init and service managers",
+   "depth": "deep"
+  },
+  {
+   "name": "s6",
+   "aliases": [
+    "s6-svscan",
+    "skarnet s6"
+   ],
+   "sub_kind": "init and service managers",
+   "depth": "deep"
+  },
+  {
+   "name": "svc.startd",
+   "aliases": [
+    "svcstartd",
+    "smf",
+    "service management facility"
+   ],
+   "sub_kind": "init and service managers",
+   "depth": "deep"
+  },
+  {
+   "name": "supervise-daemon",
+   "aliases": [
+    "openrc supervisor",
+    "openrc"
+   ],
+   "sub_kind": "init and service managers",
+   "depth": "deep"
+  },
+  {
+   "name": "sshd",
+   "aliases": [
+    "openssh daemon",
+    "ssh daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "common"
+  },
+  {
+   "name": "httpd",
+   "aliases": [
+    "apache",
+    "apache httpd",
+    "apache2"
+   ],
+   "sub_kind": "network services",
+   "depth": "common"
+  },
+  {
+   "name": "nginx",
+   "aliases": [
+    "engine x"
+   ],
+   "sub_kind": "network services",
+   "depth": "common"
+  },
+  {
+   "name": "named",
+   "aliases": [
+    "bind",
+    "isc bind"
+   ],
+   "sub_kind": "network services",
+   "depth": "common"
+  },
+  {
+   "name": "ntpd",
+   "aliases": [
+    "ntp daemon",
+    "ntp"
+   ],
+   "sub_kind": "network services",
+   "depth": "common"
+  },
+  {
+   "name": "inetd",
+   "aliases": [
+    "internet super-server",
+    "internet daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "mid"
+  },
+  {
+   "name": "xinetd",
+   "aliases": [
+    "extended inetd"
+   ],
+   "sub_kind": "network services",
+   "depth": "mid"
+  },
+  {
+   "name": "chronyd",
+   "aliases": [
+    "chrony"
+   ],
+   "sub_kind": "network services",
+   "depth": "mid"
+  },
+  {
+   "name": "dhcpd",
+   "aliases": [
+    "isc dhcp",
+    "dhcp daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "mid"
+  },
+  {
+   "name": "smbd",
+   "aliases": [
+    "samba",
+    "samba daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "mid"
+  },
+  {
+   "name": "nfsd",
+   "aliases": [
+    "nfs daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "mid"
+  },
+  {
+   "name": "rpcbind",
+   "aliases": [
+    "portmap",
+    "portmapper"
+   ],
+   "sub_kind": "network services",
+   "depth": "mid"
+  },
+  {
+   "name": "ftpd",
+   "aliases": [
+    "ftp daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "deep"
+  },
+  {
+   "name": "telnetd",
+   "aliases": [
+    "telnet daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "deep"
+  },
+  {
+   "name": "tftpd",
+   "aliases": [
+    "tftp daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "deep"
+  },
+  {
+   "name": "routed",
+   "aliases": [
+    "rip daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "deep"
+  },
+  {
+   "name": "rwhod",
+   "aliases": [
+    "rwho daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "deep"
+  },
+  {
+   "name": "talkd",
+   "aliases": [
+    "ntalkd",
+    "talk daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "deep"
+  },
+  {
+   "name": "fingerd",
+   "aliases": [
+    "finger daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "deep"
+  },
+  {
+   "name": "timed",
+   "aliases": [
+    "time daemon",
+    "timed daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "deep"
+  },
+  {
+   "name": "bootparamd",
+   "aliases": [
+    "boot parameter daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "deep"
+  },
+  {
+   "name": "rrenumd",
+   "aliases": [
+    "router renumbering daemon"
+   ],
+   "sub_kind": "network services",
+   "depth": "deep"
+  },
+  {
+   "name": "sendmail",
+   "aliases": [
+    "send mail"
+   ],
+   "sub_kind": "mail",
+   "depth": "common"
+  },
+  {
+   "name": "postfix",
+   "aliases": [
+    "postfix master"
+   ],
+   "sub_kind": "mail",
+   "depth": "mid"
+  },
+  {
+   "name": "exim",
+   "aliases": [
+    "exim4"
+   ],
+   "sub_kind": "mail",
+   "depth": "mid"
+  },
+  {
+   "name": "dovecot",
+   "aliases": [
+    "dovecot imap"
+   ],
+   "sub_kind": "mail",
+   "depth": "mid"
+  },
+  {
+   "name": "qmail",
+   "aliases": [
+    "qmail-send"
+   ],
+   "sub_kind": "mail",
+   "depth": "deep"
+  },
+  {
+   "name": "comsat",
+   "aliases": [
+    "biff daemon"
+   ],
+   "sub_kind": "mail",
+   "depth": "deep"
+  },
+  {
+   "name": "opensmtpd",
+   "aliases": [
+    "smtpd"
+   ],
+   "sub_kind": "mail",
+   "depth": "deep"
+  },
+  {
+   "name": "fetchmail",
+   "aliases": [
+    "fetch mail"
+   ],
+   "sub_kind": "mail",
+   "depth": "deep"
+  },
+  {
+   "name": "cron",
+   "aliases": [
+    "crond",
+    "vixie cron"
+   ],
+   "sub_kind": "scheduling",
+   "depth": "common"
+  },
+  {
+   "name": "atd",
+   "aliases": [
+    "at daemon"
+   ],
+   "sub_kind": "scheduling",
+   "depth": "mid"
+  },
+  {
+   "name": "anacron",
+   "aliases": [
+    "ana cron"
+   ],
+   "sub_kind": "scheduling",
+   "depth": "mid"
+  },
+  {
+   "name": "fcron",
+   "aliases": [
+    "f cron"
+   ],
+   "sub_kind": "scheduling",
+   "depth": "deep"
+  },
+  {
+   "name": "cronie",
+   "aliases": [
+    "cronie daemon"
+   ],
+   "sub_kind": "scheduling",
+   "depth": "deep"
+  },
+  {
+   "name": "syslogd",
+   "aliases": [
+    "syslog daemon",
+    "syslog"
+   ],
+   "sub_kind": "logging and auditing",
+   "depth": "common"
+  },
+  {
+   "name": "rsyslogd",
+   "aliases": [
+    "rsyslog"
+   ],
+   "sub_kind": "logging and auditing",
+   "depth": "mid"
+  },
+  {
+   "name": "syslog-ng",
+   "aliases": [
+    "syslogng",
+    "syslog ng"
+   ],
+   "sub_kind": "logging and auditing",
+   "depth": "deep"
+  },
+  {
+   "name": "systemd-journald",
+   "aliases": [
+    "journald"
+   ],
+   "sub_kind": "logging and auditing",
+   "depth": "deep"
+  },
+  {
+   "name": "auditd",
+   "aliases": [
+    "audit daemon",
+    "linux audit daemon"
+   ],
+   "sub_kind": "logging and auditing",
+   "depth": "deep"
+  },
+  {
+   "name": "klogd",
+   "aliases": [
+    "kernel log daemon"
+   ],
+   "sub_kind": "logging and auditing",
+   "depth": "deep"
+  },
+  {
+   "name": "udevd",
+   "aliases": [
+    "udev",
+    "systemd-udevd"
+   ],
+   "sub_kind": "hardware and devices",
+   "depth": "mid"
+  },
+  {
+   "name": "devd",
+   "aliases": [
+    "device daemon"
+   ],
+   "sub_kind": "hardware and devices",
+   "depth": "deep"
+  },
+  {
+   "name": "acpid",
+   "aliases": [
+    "acpi daemon"
+   ],
+   "sub_kind": "hardware and devices",
+   "depth": "deep"
+  },
+  {
+   "name": "moused",
+   "aliases": [
+    "mouse daemon"
+   ],
+   "sub_kind": "hardware and devices",
+   "depth": "deep"
+  },
+  {
+   "name": "gpm",
+   "aliases": [
+    "general purpose mouse"
+   ],
+   "sub_kind": "hardware and devices",
+   "depth": "deep"
+  },
+  {
+   "name": "bluetoothd",
+   "aliases": [
+    "bluez",
+    "bluetooth daemon"
+   ],
+   "sub_kind": "hardware and devices",
+   "depth": "deep"
+  },
+  {
+   "name": "upowerd",
+   "aliases": [
+    "upower"
+   ],
+   "sub_kind": "hardware and devices",
+   "depth": "deep"
+  },
+  {
+   "name": "smartd",
+   "aliases": [
+    "smartmontools daemon"
+   ],
+   "sub_kind": "hardware and devices",
+   "depth": "deep"
+  },
+  {
+   "name": "irqbalance",
+   "aliases": [
+    "irq balance"
+   ],
+   "sub_kind": "hardware and devices",
+   "depth": "deep"
+  },
+  {
+   "name": "hald",
+   "aliases": [
+    "hal daemon"
+   ],
+   "sub_kind": "hardware and devices",
+   "depth": "deep"
+  },
+  {
+   "name": "cupsd",
+   "aliases": [
+    "cups",
+    "cups daemon"
+   ],
+   "sub_kind": "printing",
+   "depth": "common"
+  },
+  {
+   "name": "lpd",
+   "aliases": [
+    "line printer daemon",
+    "lpr daemon"
+   ],
+   "sub_kind": "printing",
+   "depth": "deep"
+  },
+  {
+   "name": "cups-browsed",
+   "aliases": [
+    "cupsbrowsed"
+   ],
+   "sub_kind": "printing",
+   "depth": "deep"
+  },
+  {
+   "name": "lpsched",
+   "aliases": [
+    "lp scheduler"
+   ],
+   "sub_kind": "printing",
+   "depth": "deep"
+  },
+  {
+   "name": "dbus-daemon",
+   "aliases": [
+    "dbus",
+    "d-bus"
+   ],
+   "sub_kind": "desktop and IPC",
+   "depth": "mid"
+  },
+  {
+   "name": "NetworkManager",
+   "aliases": [
+    "network manager",
+    "networkmanager"
+   ],
+   "sub_kind": "desktop and IPC",
+   "depth": "mid"
+  },
+  {
+   "name": "pulseaudio",
+   "aliases": [
+    "pulse audio"
+   ],
+   "sub_kind": "desktop and IPC",
+   "depth": "mid"
+  },
+  {
+   "name": "avahi-daemon",
+   "aliases": [
+    "avahi"
+   ],
+   "sub_kind": "desktop and IPC",
+   "depth": "mid"
+  },
+  {
+   "name": "polkitd",
+   "aliases": [
+    "polkit",
+    "policykit"
+   ],
+   "sub_kind": "desktop and IPC",
+   "depth": "deep"
+  },
+  {
+   "name": "pipewire",
+   "aliases": [
+    "pipe wire"
+   ],
+   "sub_kind": "desktop and IPC",
+   "depth": "deep"
+  },
+  {
+   "name": "wpa_supplicant",
+   "aliases": [
+    "wpa supplicant"
+   ],
+   "sub_kind": "desktop and IPC",
+   "depth": "deep"
+  },
+  {
+   "name": "udisksd",
+   "aliases": [
+    "udisks",
+    "udisks2"
+   ],
+   "sub_kind": "desktop and IPC",
+   "depth": "deep"
+  },
+  {
+   "name": "colord",
+   "aliases": [
+    "color daemon"
+   ],
+   "sub_kind": "desktop and IPC",
+   "depth": "deep"
+  },
+  {
+   "name": "gvfsd",
+   "aliases": [
+    "gvfs daemon"
+   ],
+   "sub_kind": "desktop and IPC",
+   "depth": "deep"
+  },
+  {
+   "name": "WindowServer",
+   "aliases": [
+    "window server"
+   ],
+   "sub_kind": "macOS",
+   "depth": "mid"
+  },
+  {
+   "name": "mDNSResponder",
+   "aliases": [
+    "bonjour",
+    "mdns responder"
+   ],
+   "sub_kind": "macOS",
+   "depth": "mid"
+  },
+  {
+   "name": "mds",
+   "aliases": [
+    "spotlight",
+    "metadata server"
+   ],
+   "sub_kind": "macOS",
+   "depth": "deep"
+  },
+  {
+   "name": "coreaudiod",
+   "aliases": [
+    "core audio daemon"
+   ],
+   "sub_kind": "macOS",
+   "depth": "deep"
+  },
+  {
+   "name": "configd",
+   "aliases": [
+    "system configuration daemon"
+   ],
+   "sub_kind": "macOS",
+   "depth": "deep"
+  },
+  {
+   "name": "cfprefsd",
+   "aliases": [
+    "preferences daemon"
+   ],
+   "sub_kind": "macOS",
+   "depth": "deep"
+  },
+  {
+   "name": "opendirectoryd",
+   "aliases": [
+    "open directory"
+   ],
+   "sub_kind": "macOS",
+   "depth": "deep"
+  },
+  {
+   "name": "diskarbitrationd",
+   "aliases": [
+    "disk arbitration"
+   ],
+   "sub_kind": "macOS",
+   "depth": "deep"
+  },
+  {
+   "name": "distnoted",
+   "aliases": [
+    "distributed notification daemon"
+   ],
+   "sub_kind": "macOS",
+   "depth": "deep"
+  },
+  {
+   "name": "kswapd",
+   "aliases": [
+    "kernel swap daemon",
+    "kswapd0"
+   ],
+   "sub_kind": "kernel daemons",
+   "depth": "mid"
+  },
+  {
+   "name": "kthreadd",
+   "aliases": [
+    "kernel thread daemon"
+   ],
+   "sub_kind": "kernel daemons",
+   "depth": "deep"
+  },
+  {
+   "name": "khugepaged",
+   "aliases": [
+    "huge page daemon"
+   ],
+   "sub_kind": "kernel daemons",
+   "depth": "deep"
+  },
+  {
+   "name": "kcompactd",
+   "aliases": [
+    "kcompactd0"
+   ],
+   "sub_kind": "kernel daemons",
+   "depth": "deep"
+  },
+  {
+   "name": "ksoftirqd",
+   "aliases": [
+    "softirq daemon"
+   ],
+   "sub_kind": "kernel daemons",
+   "depth": "deep"
+  },
+  {
+   "name": "pdflush",
+   "aliases": [
+    "page dirty flush"
+   ],
+   "sub_kind": "kernel daemons",
+   "depth": "deep"
+  },
+  {
+   "name": "bdflush",
+   "aliases": [
+    "buffer dirty flush"
+   ],
+   "sub_kind": "kernel daemons",
+   "depth": "deep"
+  },
+  {
+   "name": "update",
+   "aliases": [
+    "update daemon"
+   ],
+   "sub_kind": "kernel daemons",
+   "depth": "deep"
+  },
+  {
+   "name": "kauditd",
+   "aliases": [
+    "kernel audit daemon"
+   ],
+   "sub_kind": "kernel daemons",
+   "depth": "deep"
+  },
+  {
+   "name": "pagedaemon",
+   "aliases": [
+    "page daemon",
+    "vm pagedaemon"
+   ],
+   "sub_kind": "kernel daemons",
+   "depth": "deep"
+  },
+  {
+   "name": "dockerd",
+   "aliases": [
+    "docker daemon",
+    "docker"
+   ],
+   "sub_kind": "servers run as daemons",
+   "depth": "common"
+  },
+  {
+   "name": "mysqld",
+   "aliases": [
+    "mysql",
+    "mysql server"
+   ],
+   "sub_kind": "servers run as daemons",
+   "depth": "common"
+  },
+  {
+   "name": "postgres",
+   "aliases": [
+    "postgresql",
+    "postmaster"
+   ],
+   "sub_kind": "servers run as daemons",
+   "depth": "common"
+  },
+  {
+   "name": "redis-server",
+   "aliases": [
+    "redis"
+   ],
+   "sub_kind": "servers run as daemons",
+   "depth": "mid"
+  },
+  {
+   "name": "memcached",
+   "aliases": [
+    "memcache daemon"
+   ],
+   "sub_kind": "servers run as daemons",
+   "depth": "deep"
+  },
+  {
+   "name": "containerd",
+   "aliases": [
+    "container d"
+   ],
+   "sub_kind": "servers run as daemons",
+   "depth": "mid"
+  },
+  {
+   "name": "mongod",
+   "aliases": [
+    "mongodb"
+   ],
+   "sub_kind": "servers run as daemons",
+   "depth": "deep"
+  },
+  {
+   "name": "slapd",
+   "aliases": [
+    "openldap",
+    "ldap daemon"
+   ],
+   "sub_kind": "servers run as daemons",
+   "depth": "deep"
+  }
+ ]
+}

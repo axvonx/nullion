@@ -1,0 +1,881 @@
+{
+ "cid": "database",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a database",
+ "probe_size": 92,
+ "head_how": "34 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "MySQL",
+  "PostgreSQL",
+  "Oracle Database",
+  "Microsoft SQL Server",
+  "MariaDB",
+  "IBM Db2",
+  "CockroachDB",
+  "Google Spanner",
+  "SAP HANA",
+  "Teradata",
+  "Ingres",
+  "POSTGRES",
+  "TiDB",
+  "SQLite",
+  "DuckDB",
+  "LMDB",
+  "ClickHouse",
+  "Google BigQuery",
+  "MongoDB",
+  "Cassandra",
+  "Neo4j",
+  "Amazon DynamoDB",
+  "InfluxDB",
+  "ScyllaDB",
+  "Azure Cosmos DB",
+  "Google Bigtable",
+  "Valkey",
+  "Microsoft Access",
+  "FileMaker",
+  "dBASE",
+  "FoxPro",
+  "Visual FoxPro",
+  "LibreOffice Base",
+  "Airtable"
+ ],
+ "head_missing": [
+  "Visual FoxPro"
+ ],
+ "share": 0.971,
+ "all_share": 0.87,
+ "probe": [
+  {
+   "name": "MySQL",
+   "aliases": [
+    "my sql"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "common"
+  },
+  {
+   "name": "PostgreSQL",
+   "aliases": [
+    "postgres",
+    "psql database",
+    "pgsql"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "common"
+  },
+  {
+   "name": "Oracle Database",
+   "aliases": [
+    "oracle",
+    "oracle db",
+    "oracle rdbms"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "common"
+  },
+  {
+   "name": "Microsoft SQL Server",
+   "aliases": [
+    "sql server",
+    "mssql",
+    "ms sql",
+    "t-sql server"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "common"
+  },
+  {
+   "name": "MariaDB",
+   "aliases": [
+    "maria db",
+    "maria"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "common"
+  },
+  {
+   "name": "Firebird",
+   "aliases": [
+    "firebirdsql",
+    "firebird sql"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "common"
+  },
+  {
+   "name": "IBM Db2",
+   "aliases": [
+    "db2",
+    "ibm db2",
+    "db/2"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "mid"
+  },
+  {
+   "name": "CockroachDB",
+   "aliases": [
+    "cockroach",
+    "cockroach db",
+    "crdb"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Amazon Aurora",
+   "aliases": [
+    "aurora",
+    "aws aurora"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Google Spanner",
+   "aliases": [
+    "spanner",
+    "cloud spanner"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Informix",
+   "aliases": [
+    "ibm informix"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Sybase",
+   "aliases": [
+    "sybase ase",
+    "adaptive server enterprise"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "mid"
+  },
+  {
+   "name": "SAP HANA",
+   "aliases": [
+    "hana",
+    "sap hana db"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Teradata",
+   "aliases": [
+    "teradata database"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "mid"
+  },
+  {
+   "name": "Ingres",
+   "aliases": [
+    "ingres database",
+    "actian ingres"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "deep"
+  },
+  {
+   "name": "POSTGRES",
+   "aliases": [
+    "berkeley postgres",
+    "postgres project"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "deep"
+  },
+  {
+   "name": "System R",
+   "aliases": [
+    "ibm system r"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "deep"
+  },
+  {
+   "name": "TiDB",
+   "aliases": [
+    "ti db",
+    "pingcap tidb"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "deep"
+  },
+  {
+   "name": "YugabyteDB",
+   "aliases": [
+    "yugabyte",
+    "yugabyte db"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "deep"
+  },
+  {
+   "name": "VoltDB",
+   "aliases": [
+    "volt db",
+    "h-store"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "deep"
+  },
+  {
+   "name": "Mimer SQL",
+   "aliases": [
+    "mimer"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "deep"
+  },
+  {
+   "name": "NuoDB",
+   "aliases": [
+    "nuo db"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "deep"
+  },
+  {
+   "name": "SingleStore",
+   "aliases": [
+    "memsql",
+    "single store"
+   ],
+   "sub_kind": "relational servers",
+   "depth": "deep"
+  },
+  {
+   "name": "SQLite",
+   "aliases": [
+    "sqlite3",
+    "sqlite 3",
+    "sql lite"
+   ],
+   "sub_kind": "embedded libraries",
+   "depth": "common"
+  },
+  {
+   "name": "DuckDB",
+   "aliases": [
+    "duck db"
+   ],
+   "sub_kind": "embedded libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "Berkeley DB",
+   "aliases": [
+    "bdb",
+    "berkeleydb",
+    "sleepycat db"
+   ],
+   "sub_kind": "embedded libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "H2",
+   "aliases": [
+    "h2 database",
+    "h2database",
+    "h2 db"
+   ],
+   "sub_kind": "embedded libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "HSQLDB",
+   "aliases": [
+    "hypersonic sql",
+    "hsql",
+    "hyper sql"
+   ],
+   "sub_kind": "embedded libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "Apache Derby",
+   "aliases": [
+    "derby",
+    "java db",
+    "javadb"
+   ],
+   "sub_kind": "embedded libraries",
+   "depth": "mid"
+  },
+  {
+   "name": "LMDB",
+   "aliases": [
+    "lightning memory-mapped database",
+    "lightning db"
+   ],
+   "sub_kind": "embedded libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "Realm",
+   "aliases": [
+    "realm db",
+    "realm database",
+    "mongodb realm"
+   ],
+   "sub_kind": "embedded libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "Microsoft Jet",
+   "aliases": [
+    "jet database engine",
+    "jet engine",
+    "jet db"
+   ],
+   "sub_kind": "embedded libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "SQL Server Compact",
+   "aliases": [
+    "sql ce",
+    "sqlce",
+    "sql compact"
+   ],
+   "sub_kind": "embedded libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "UnQLite",
+   "aliases": [
+    "un qlite"
+   ],
+   "sub_kind": "embedded libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "BoltDB",
+   "aliases": [
+    "bolt db",
+    "bbolt"
+   ],
+   "sub_kind": "embedded libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "KuzuDB",
+   "aliases": [
+    "kuzu"
+   ],
+   "sub_kind": "embedded libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "libmdbx",
+   "aliases": [
+    "mdbx"
+   ],
+   "sub_kind": "embedded libraries",
+   "depth": "deep"
+  },
+  {
+   "name": "Snowflake",
+   "aliases": [
+    "snowflake db",
+    "snowflake data warehouse",
+    "snowflake computing"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "common"
+  },
+  {
+   "name": "ClickHouse",
+   "aliases": [
+    "click house"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Vertica",
+   "aliases": [
+    "hp vertica",
+    "micro focus vertica",
+    "opentext vertica"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Amazon Redshift",
+   "aliases": [
+    "redshift",
+    "aws redshift"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Google BigQuery",
+   "aliases": [
+    "bigquery",
+    "big query"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "mid"
+  },
+  {
+   "name": "Greenplum",
+   "aliases": [
+    "greenplum database",
+    "pivotal greenplum"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Ocient",
+   "aliases": [
+    "ocient hyperscale data warehouse"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "deep"
+  },
+  {
+   "name": "MonetDB",
+   "aliases": [
+    "monet db",
+    "monet"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Exasol",
+   "aliases": [
+    "exasolution"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Apache Druid",
+   "aliases": [
+    "druid"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Apache Pinot",
+   "aliases": [
+    "pinot"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "deep"
+  },
+  {
+   "name": "StarRocks",
+   "aliases": [
+    "star rocks"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Apache Doris",
+   "aliases": [
+    "doris",
+    "palo"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Netezza",
+   "aliases": [
+    "ibm netezza",
+    "ibm pure data for analytics"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Sybase IQ",
+   "aliases": [
+    "sap iq",
+    "sap sybase iq"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "deep"
+  },
+  {
+   "name": "Actian Vector",
+   "aliases": [
+    "vectorwise",
+    "vector db actian"
+   ],
+   "sub_kind": "analytical and MPP engines",
+   "depth": "deep"
+  },
+  {
+   "name": "MongoDB",
+   "aliases": [
+    "mongo",
+    "mongo db"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "common"
+  },
+  {
+   "name": "Redis",
+   "aliases": [
+    "redis db",
+    "remote dictionary server"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "common"
+  },
+  {
+   "name": "Cassandra",
+   "aliases": [
+    "apache cassandra"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "common"
+  },
+  {
+   "name": "Neo4j",
+   "aliases": [
+    "neo4",
+    "neo 4j"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "common"
+  },
+  {
+   "name": "Amazon DynamoDB",
+   "aliases": [
+    "dynamodb",
+    "dynamo db",
+    "aws dynamodb"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "common"
+  },
+  {
+   "name": "Apache CouchDB",
+   "aliases": [
+    "couchdb",
+    "couch db"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Apache HBase",
+   "aliases": [
+    "hbase",
+    "h base"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Couchbase",
+   "aliases": [
+    "couchbase server",
+    "couch base"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "mid"
+  },
+  {
+   "name": "InfluxDB",
+   "aliases": [
+    "influx db",
+    "influx"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "mid"
+  },
+  {
+   "name": "ScyllaDB",
+   "aliases": [
+    "scylla",
+    "scylla db"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Azure Cosmos DB",
+   "aliases": [
+    "cosmos db",
+    "cosmosdb",
+    "cosmos"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Google Bigtable",
+   "aliases": [
+    "bigtable",
+    "big table",
+    "cloud bigtable"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "mid"
+  },
+  {
+   "name": "Firebase Firestore",
+   "aliases": [
+    "firestore",
+    "cloud firestore",
+    "firebase realtime database"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "mid"
+  },
+  {
+   "name": "RavenDB",
+   "aliases": [
+    "raven db",
+    "raven"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "deep"
+  },
+  {
+   "name": "ArangoDB",
+   "aliases": [
+    "arango db",
+    "arango"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Riak",
+   "aliases": [
+    "riak kv",
+    "basho riak"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "deep"
+  },
+  {
+   "name": "JanusGraph",
+   "aliases": [
+    "janus graph",
+    "titan graph"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "deep"
+  },
+  {
+   "name": "FoundationDB",
+   "aliases": [
+    "foundation db",
+    "fdb"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Aerospike",
+   "aliases": [
+    "aerospike db"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Datomic",
+   "aliases": [
+    "datomic db"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "deep"
+  },
+  {
+   "name": "MarkLogic",
+   "aliases": [
+    "mark logic"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "deep"
+  },
+  {
+   "name": "OrientDB",
+   "aliases": [
+    "orient db"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Amazon Neptune",
+   "aliases": [
+    "neptune",
+    "aws neptune"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Valkey",
+   "aliases": [
+    "valkey db"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "deep"
+  },
+  {
+   "name": "SurrealDB",
+   "aliases": [
+    "surreal db",
+    "surreal"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Dgraph",
+   "aliases": [
+    "dgraph db",
+    "d graph"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "deep"
+  },
+  {
+   "name": "TigerGraph",
+   "aliases": [
+    "tiger graph"
+   ],
+   "sub_kind": "non-relational stores",
+   "depth": "deep"
+  },
+  {
+   "name": "Microsoft Access",
+   "aliases": [
+    "ms access",
+    "access db",
+    "msaccess"
+   ],
+   "sub_kind": "desktop and spreadsheet data tools",
+   "depth": "common"
+  },
+  {
+   "name": "Microsoft Excel",
+   "aliases": [
+    "excel",
+    "ms excel",
+    "xls"
+   ],
+   "sub_kind": "desktop and spreadsheet data tools",
+   "depth": "common"
+  },
+  {
+   "name": "FileMaker",
+   "aliases": [
+    "filemaker pro",
+    "claris filemaker",
+    "file maker"
+   ],
+   "sub_kind": "desktop and spreadsheet data tools",
+   "depth": "mid"
+  },
+  {
+   "name": "dBASE",
+   "aliases": [
+    "dbase ii",
+    "dbase iii",
+    "dbase iv",
+    "dbase db"
+   ],
+   "sub_kind": "desktop and spreadsheet data tools",
+   "depth": "deep"
+  },
+  {
+   "name": "Paradox",
+   "aliases": [
+    "borland paradox",
+    "corel paradox"
+   ],
+   "sub_kind": "desktop and spreadsheet data tools",
+   "depth": "deep"
+  },
+  {
+   "name": "FoxPro",
+   "aliases": [
+    "foxbase",
+    "fox pro",
+    "microsoft foxpro"
+   ],
+   "sub_kind": "desktop and spreadsheet data tools",
+   "depth": "deep"
+  },
+  {
+   "name": "Visual FoxPro",
+   "aliases": [
+    "vfp",
+    "visual fox pro"
+   ],
+   "sub_kind": "desktop and spreadsheet data tools",
+   "depth": "deep"
+  },
+  {
+   "name": "LibreOffice Base",
+   "aliases": [
+    "openoffice base",
+    "libreoffice db",
+    "oo base"
+   ],
+   "sub_kind": "desktop and spreadsheet data tools",
+   "depth": "mid"
+  },
+  {
+   "name": "Airtable",
+   "aliases": [
+    "air table"
+   ],
+   "sub_kind": "desktop and spreadsheet data tools",
+   "depth": "mid"
+  },
+  {
+   "name": "4th Dimension",
+   "aliases": [
+    "4d",
+    "4d database",
+    "fourth dimension"
+   ],
+   "sub_kind": "desktop and spreadsheet data tools",
+   "depth": "deep"
+  },
+  {
+   "name": "Kexi",
+   "aliases": [
+    "calligra kexi"
+   ],
+   "sub_kind": "desktop and spreadsheet data tools",
+   "depth": "deep"
+  },
+  {
+   "name": "Lotus Approach",
+   "aliases": [
+    "lotus smartsuite approach",
+    "approach"
+   ],
+   "sub_kind": "desktop and spreadsheet data tools",
+   "depth": "deep"
+  }
+ ]
+}

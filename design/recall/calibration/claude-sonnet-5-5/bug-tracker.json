@@ -1,0 +1,622 @@
+{
+ "cid": "bug-tracker",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a bug tracker",
+ "probe_size": 66,
+ "head_how": "8 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Jira",
+  "Lighthouse",
+  "Bugzilla",
+  "Trac",
+  "Redmine",
+  "ChiliProject",
+  "Phabricator Maniphest",
+  "Phorge"
+ ],
+ "head_missing": [
+  "ChiliProject"
+ ],
+ "share": 0.875,
+ "all_share": 0.652,
+ "probe": [
+  {
+   "name": "Jira",
+   "aliases": [
+    "JIRA",
+    "Atlassian Jira",
+    "Jira Software"
+   ],
+   "sub_kind": "hosted commercial trackers",
+   "depth": "common"
+  },
+  {
+   "name": "YouTrack",
+   "aliases": [
+    "JetBrains YouTrack",
+    "You Track"
+   ],
+   "sub_kind": "hosted commercial trackers",
+   "depth": "common"
+  },
+  {
+   "name": "Linear",
+   "aliases": [
+    "Linear.app",
+    "Linear issue tracker"
+   ],
+   "sub_kind": "hosted commercial trackers",
+   "depth": "common"
+  },
+  {
+   "name": "Pivotal Tracker",
+   "aliases": [
+    "Tracker",
+    "Pivotal"
+   ],
+   "sub_kind": "hosted commercial trackers",
+   "depth": "common"
+  },
+  {
+   "name": "FogBugz",
+   "aliases": [
+    "Fog Bugz",
+    "Fog Creek FogBugz"
+   ],
+   "sub_kind": "hosted commercial trackers",
+   "depth": "common"
+  },
+  {
+   "name": "Zoho BugTracker",
+   "aliases": [
+    "Zoho Bug Tracker",
+    "Zoho Projects Bug Tracker"
+   ],
+   "sub_kind": "hosted commercial trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "Backlog",
+   "aliases": [
+    "Nulab Backlog"
+   ],
+   "sub_kind": "hosted commercial trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Lighthouse",
+   "aliases": [
+    "Lighthouse App",
+    "lighthouseapp"
+   ],
+   "sub_kind": "hosted commercial trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Axosoft",
+   "aliases": [
+    "Axosoft OnTime",
+    "OnTime"
+   ],
+   "sub_kind": "hosted commercial trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "BugHerd",
+   "aliases": [
+    "Bug Herd"
+   ],
+   "sub_kind": "hosted commercial trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "GitHub Issues",
+   "aliases": [
+    "GitHub issue tracker",
+    "GH Issues",
+    "GitHub issues"
+   ],
+   "sub_kind": "forge-integrated issue lists",
+   "depth": "common"
+  },
+  {
+   "name": "GitLab Issues",
+   "aliases": [
+    "GitLab issue tracker",
+    "GitLab issues"
+   ],
+   "sub_kind": "forge-integrated issue lists",
+   "depth": "common"
+  },
+  {
+   "name": "Bitbucket Issues",
+   "aliases": [
+    "Bitbucket issue tracker",
+    "Bitbucket issues"
+   ],
+   "sub_kind": "forge-integrated issue lists",
+   "depth": "common"
+  },
+  {
+   "name": "Gitea issues",
+   "aliases": [
+    "Gitea Issues",
+    "Gitea issue tracker"
+   ],
+   "sub_kind": "forge-integrated issue lists",
+   "depth": "mid"
+  },
+  {
+   "name": "SourceForge Tickets",
+   "aliases": [
+    "SourceForge tracker",
+    "SourceForge Trackers",
+    "SourceForge bug tracker"
+   ],
+   "sub_kind": "forge-integrated issue lists",
+   "depth": "mid"
+  },
+  {
+   "name": "Forgejo issues",
+   "aliases": [
+    "Forgejo Issues",
+    "Codeberg issues"
+   ],
+   "sub_kind": "forge-integrated issue lists",
+   "depth": "deep"
+  },
+  {
+   "name": "Gogs issues",
+   "aliases": [
+    "Gogs Issues",
+    "Gogs issue tracker"
+   ],
+   "sub_kind": "forge-integrated issue lists",
+   "depth": "deep"
+  },
+  {
+   "name": "Pagure issues",
+   "aliases": [
+    "Pagure Issues",
+    "Pagure issue tracker"
+   ],
+   "sub_kind": "forge-integrated issue lists",
+   "depth": "deep"
+  },
+  {
+   "name": "todo.sr.ht",
+   "aliases": [
+    "SourceHut todo",
+    "sourcehut tickets"
+   ],
+   "sub_kind": "forge-integrated issue lists",
+   "depth": "deep"
+  },
+  {
+   "name": "Allura tickets",
+   "aliases": [
+    "Apache Allura tickets",
+    "Allura tracker"
+   ],
+   "sub_kind": "forge-integrated issue lists",
+   "depth": "deep"
+  },
+  {
+   "name": "Bugzilla",
+   "aliases": [
+    "Bugzilla bug tracker",
+    "Mozilla Bugzilla software"
+   ],
+   "sub_kind": "classic open-source web trackers",
+   "depth": "common"
+  },
+  {
+   "name": "Trac",
+   "aliases": [
+    "Edgewall Trac",
+    "Trac issue tracker"
+   ],
+   "sub_kind": "classic open-source web trackers",
+   "depth": "common"
+  },
+  {
+   "name": "Mantis Bug Tracker",
+   "aliases": [
+    "MantisBT",
+    "Mantis",
+    "Mantis BT"
+   ],
+   "sub_kind": "classic open-source web trackers",
+   "depth": "common"
+  },
+  {
+   "name": "Redmine",
+   "aliases": [
+    "Redmine issue tracker"
+   ],
+   "sub_kind": "classic open-source web trackers",
+   "depth": "common"
+  },
+  {
+   "name": "Flyspray",
+   "aliases": [
+    "Fly Spray",
+    "Flyspray bug tracker"
+   ],
+   "sub_kind": "classic open-source web trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "Roundup",
+   "aliases": [
+    "Roundup Issue Tracker",
+    "Roundup tracker"
+   ],
+   "sub_kind": "classic open-source web trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "Request Tracker",
+   "aliases": [
+    "RT",
+    "Best Practical RT",
+    "RT Request Tracker"
+   ],
+   "sub_kind": "classic open-source web trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "The Bug Genie",
+   "aliases": [
+    "Bug Genie",
+    "thebuggenie"
+   ],
+   "sub_kind": "classic open-source web trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "BugTracker.NET",
+   "aliases": [
+    "BugTracker net",
+    "BugTrackerNET"
+   ],
+   "sub_kind": "classic open-source web trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "ChiliProject",
+   "aliases": [
+    "Chili Project"
+   ],
+   "sub_kind": "classic open-source web trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "eTraxis",
+   "aliases": [
+    "etraxis bug tracker"
+   ],
+   "sub_kind": "classic open-source web trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Itracker",
+   "aliases": [
+    "iTracker",
+    "Itracker issue tracker"
+   ],
+   "sub_kind": "classic open-source web trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Launchpad Bugs",
+   "aliases": [
+    "Launchpad",
+    "Launchpad bug tracker",
+    "Ubuntu Launchpad"
+   ],
+   "sub_kind": "project-run trackers",
+   "depth": "common"
+  },
+  {
+   "name": "Phabricator Maniphest",
+   "aliases": [
+    "Maniphest",
+    "Phabricator",
+    "Phabricator tasks"
+   ],
+   "sub_kind": "project-run trackers",
+   "depth": "common"
+  },
+  {
+   "name": "Monorail",
+   "aliases": [
+    "Chromium Monorail",
+    "Chromium issue tracker",
+    "crbug"
+   ],
+   "sub_kind": "project-run trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "Savannah",
+   "aliases": [
+    "GNU Savannah",
+    "Savannah bug tracker"
+   ],
+   "sub_kind": "project-run trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "Buganizer",
+   "aliases": [
+    "Google Issue Tracker",
+    "Google Buganizer"
+   ],
+   "sub_kind": "project-run trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "Phorge",
+   "aliases": [
+    "Phorge Maniphest"
+   ],
+   "sub_kind": "project-run trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "FusionForge",
+   "aliases": [
+    "Fusion Forge"
+   ],
+   "sub_kind": "project-run trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "GForge",
+   "aliases": [
+    "G Forge",
+    "GForge tracker"
+   ],
+   "sub_kind": "project-run trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Tuleap",
+   "aliases": [
+    "Tuleap trackers"
+   ],
+   "sub_kind": "project-run trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Debbugs",
+   "aliases": [
+    "Debian Bug Tracking System",
+    "Debian BTS",
+    "debbugs.gnu.org"
+   ],
+   "sub_kind": "email-driven trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "GNATS",
+   "aliases": [
+    "GNU GNATS",
+    "GNU Problem Report Management System",
+    "Gnats"
+   ],
+   "sub_kind": "email-driven trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "Gnatsweb",
+   "aliases": [
+    "Gnats web",
+    "gnatsweb"
+   ],
+   "sub_kind": "email-driven trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Jitterbug",
+   "aliases": [
+    "Samba Jitterbug",
+    "Jitter bug"
+   ],
+   "sub_kind": "email-driven trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Bugs Everywhere",
+   "aliases": [
+    "BugsEverywhere",
+    "be bugs everywhere"
+   ],
+   "sub_kind": "distributed and file-based trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "git-bug",
+   "aliases": [
+    "git bug",
+    "gitbug"
+   ],
+   "sub_kind": "distributed and file-based trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "ditz",
+   "aliases": [
+    "Ditz",
+    "ditz issue tracker"
+   ],
+   "sub_kind": "distributed and file-based trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "TicGit",
+   "aliases": [
+    "ticgit",
+    "Tic Git"
+   ],
+   "sub_kind": "distributed and file-based trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Fossil ticket system",
+   "aliases": [
+    "Fossil tickets",
+    "Fossil tickets system",
+    "Fossil SCM tickets"
+   ],
+   "sub_kind": "distributed and file-based trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Artemis",
+   "aliases": [
+    "Artemis distributed bug tracker",
+    "Artemis tracker"
+   ],
+   "sub_kind": "distributed and file-based trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "SD",
+   "aliases": [
+    "SD Simple Defects",
+    "Simple Defects"
+   ],
+   "sub_kind": "distributed and file-based trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Pitz",
+   "aliases": [
+    "pitz tracker"
+   ],
+   "sub_kind": "distributed and file-based trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Veracity",
+   "aliases": [
+    "SourceGear Veracity"
+   ],
+   "sub_kind": "distributed and file-based trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Remedy",
+   "aliases": [
+    "BMC Remedy",
+    "Remedy ARS",
+    "Action Request System"
+   ],
+   "sub_kind": "historical trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "IBM ClearQuest",
+   "aliases": [
+    "ClearQuest",
+    "Rational ClearQuest",
+    "IBM Rational ClearQuest"
+   ],
+   "sub_kind": "historical trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "Eventum",
+   "aliases": [
+    "MySQL Eventum",
+    "Eventum issue tracker"
+   ],
+   "sub_kind": "historical trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "Google Code Issue Tracker",
+   "aliases": [
+    "Google Code issues",
+    "Google Code tracker",
+    "code.google.com issues"
+   ],
+   "sub_kind": "historical trackers",
+   "depth": "mid"
+  },
+  {
+   "name": "Scarab",
+   "aliases": [
+    "Tigris Scarab",
+    "Scarab issue tracker"
+   ],
+   "sub_kind": "historical trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Issuezilla",
+   "aliases": [
+    "Tigris Issuezilla",
+    "Issue Zilla"
+   ],
+   "sub_kind": "historical trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "PVCS Tracker",
+   "aliases": [
+    "Serena PVCS Tracker",
+    "PVCS"
+   ],
+   "sub_kind": "historical trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "TestTrack",
+   "aliases": [
+    "Seapine TestTrack",
+    "TestTrack Pro"
+   ],
+   "sub_kind": "historical trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "ClearDDTS",
+   "aliases": [
+    "Rational ClearDDTS",
+    "DDTS",
+    "Distributed Defect Tracking System"
+   ],
+   "sub_kind": "historical trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "CMVC",
+   "aliases": [
+    "IBM CMVC",
+    "Configuration Management Version Control"
+   ],
+   "sub_kind": "historical trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "Visual Intercept",
+   "aliases": [
+    "Elsinore Visual Intercept"
+   ],
+   "sub_kind": "historical trackers",
+   "depth": "deep"
+  },
+  {
+   "name": "TeamTrack",
+   "aliases": [
+    "Serena TeamTrack",
+    "Team Track"
+   ],
+   "sub_kind": "historical trackers",
+   "depth": "deep"
+  }
+ ]
+}

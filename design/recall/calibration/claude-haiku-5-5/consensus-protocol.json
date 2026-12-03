@@ -3,27 +3,19 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a consensus protocol",
  "probe_size": 46,
- "head_how": "14 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "4 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
  "head": [
   "Paxos",
-  "Synod",
   "Raft",
-  "Mencius",
   "PBFT",
-  "Dumbo",
-  "Aardvark",
   "Nakamoto consensus",
-  "Ouroboros",
   "Avalanche",
-  "Casper the Friendly Ghost",
-  "Bullshark",
-  "Aleph",
-  "Streamlet"
+  "Algorand",
+  "Hashgraph",
+  "Ouroboros"
  ],
- "head_missing": [
-  "Casper the Friendly Ghost"
- ],
- "share": 0.929,
+ "head_missing": [],
+ "share": 1.0,
  "all_share": 0.891,
  "probe": [
   {

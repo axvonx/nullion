@@ -1,0 +1,26 @@
+--- sonnet call, 44s, exit 0, prompt 9405 chars, stdout 9585 chars
+name":"kcompactd","aliases":["kcompactd0"],"depth":"deep"},
+{"name":"ksoftirqd","aliases":["softirq daemon"],"depth":"deep"},
+{"name":"pdflush","aliases":["page dirty flush"],"depth":"deep"},
+{"name":"bdflush","aliases":["buffer dirty flush"],"depth":"deep"},
+{"name":"update","aliases":["update daemon"],"depth":"deep"},
+{"name":"kauditd","aliases":["kernel audit daemon"],"depth":"deep"},
+{"name":"pagedaemon","aliases":["page daemon","vm pagedaemon"],"depth":"deep"}],
+"sources":[
+{"kind":"local","ref":"kernel/linux-src/mm","path":"","why":"kswapd, khugepaged, kcompactd"},
+{"kind":"local","ref":"kernel/linux-src/kernel","path":"","why":"kthreadd, ksoftirqd"},
+{"kind":"local","ref":"src/freebsd","path":"","why":"BSD pagedaemon and kernel daemons"}]},
+{"name":"servers run as daemons","answers":[
+{"name":"dockerd","aliases":["docker daemon","docker"],"depth":"npe"},
+{"name":"mysqld","aliases":["mysql","mysql server"],"depth":"npe"},
+{"name":"postgres","aliases":["postgresql","postmaster"],"depth":"npe"},
+{"name":"redis-server","aliases":["redis"],"depth":"mid"},
+{"name":"memcached","aliases":["memcache daemon"],"depth":"deep"},
+{"name":"containerd","aliases":["container d"],"depth":"mid"},
+{"name":"mongod","aliases":["mongodb"],"depth":"deep"},
+{"name":"slapd","aliases":["openldap","ldap daemon"],"depth":"deep"}],
+"sources":[
+{"kind":"local","ref":"src/redis","path":"","why":"redis-server source"},
+{"kind":"local","ref":"src/postgres","path":"","why":"postgres server source"}]}
+]}
+stderr: usage: 5459 in, 7503 out

@@ -1,0 +1,950 @@
+{
+ "cid": "top-level-domain",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a top-level domain",
+ "probe_size": 105,
+ "head_how": "12 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  ".app",
+  ".dev",
+  ".online",
+  ".ninja",
+  ".zip",
+  ".mov",
+  ".horse",
+  ".pizza",
+  ".xxx",
+  ".ai",
+  ".su",
+  ".ws"
+ ],
+ "head_missing": [
+  ".ninja",
+  ".mov",
+  ".horse",
+  ".pizza"
+ ],
+ "share": 0.667,
+ "all_share": 0.819,
+ "probe": [
+  {
+   "name": ".com",
+   "aliases": [
+    "com",
+    "dot com"
+   ],
+   "sub_kind": "generic",
+   "depth": "common"
+  },
+  {
+   "name": ".org",
+   "aliases": [
+    "org",
+    "dot org"
+   ],
+   "sub_kind": "generic",
+   "depth": "common"
+  },
+  {
+   "name": ".net",
+   "aliases": [
+    "net",
+    "dot net"
+   ],
+   "sub_kind": "generic",
+   "depth": "common"
+  },
+  {
+   "name": ".info",
+   "aliases": [
+    "info",
+    "dot info"
+   ],
+   "sub_kind": "generic",
+   "depth": "common"
+  },
+  {
+   "name": ".xyz",
+   "aliases": [
+    "xyz",
+    "dot xyz"
+   ],
+   "sub_kind": "generic",
+   "depth": "mid"
+  },
+  {
+   "name": ".app",
+   "aliases": [
+    "app",
+    "dot app"
+   ],
+   "sub_kind": "generic",
+   "depth": "mid"
+  },
+  {
+   "name": ".dev",
+   "aliases": [
+    "dev",
+    "dot dev"
+   ],
+   "sub_kind": "generic",
+   "depth": "mid"
+  },
+  {
+   "name": ".online",
+   "aliases": [
+    "online"
+   ],
+   "sub_kind": "generic",
+   "depth": "mid"
+  },
+  {
+   "name": ".shop",
+   "aliases": [
+    "shop"
+   ],
+   "sub_kind": "generic",
+   "depth": "mid"
+  },
+  {
+   "name": ".blog",
+   "aliases": [
+    "blog"
+   ],
+   "sub_kind": "generic",
+   "depth": "mid"
+  },
+  {
+   "name": ".tech",
+   "aliases": [
+    "tech"
+   ],
+   "sub_kind": "generic",
+   "depth": "mid"
+  },
+  {
+   "name": ".club",
+   "aliases": [
+    "club"
+   ],
+   "sub_kind": "generic",
+   "depth": "mid"
+  },
+  {
+   "name": ".site",
+   "aliases": [
+    "site"
+   ],
+   "sub_kind": "generic",
+   "depth": "mid"
+  },
+  {
+   "name": ".cloud",
+   "aliases": [
+    "cloud"
+   ],
+   "sub_kind": "generic",
+   "depth": "mid"
+  },
+  {
+   "name": ".top",
+   "aliases": [
+    "top"
+   ],
+   "sub_kind": "generic",
+   "depth": "deep"
+  },
+  {
+   "name": ".wtf",
+   "aliases": [
+    "wtf"
+   ],
+   "sub_kind": "generic",
+   "depth": "deep"
+  },
+  {
+   "name": ".ninja",
+   "aliases": [
+    "ninja"
+   ],
+   "sub_kind": "generic",
+   "depth": "deep"
+  },
+  {
+   "name": ".guru",
+   "aliases": [
+    "guru"
+   ],
+   "sub_kind": "generic",
+   "depth": "deep"
+  },
+  {
+   "name": ".zip",
+   "aliases": [
+    "zip"
+   ],
+   "sub_kind": "generic",
+   "depth": "deep"
+  },
+  {
+   "name": ".mov",
+   "aliases": [
+    "mov"
+   ],
+   "sub_kind": "generic",
+   "depth": "deep"
+  },
+  {
+   "name": ".lol",
+   "aliases": [
+    "lol"
+   ],
+   "sub_kind": "generic",
+   "depth": "deep"
+  },
+  {
+   "name": ".sucks",
+   "aliases": [
+    "sucks"
+   ],
+   "sub_kind": "generic",
+   "depth": "deep"
+  },
+  {
+   "name": ".horse",
+   "aliases": [
+    "horse"
+   ],
+   "sub_kind": "generic",
+   "depth": "deep"
+  },
+  {
+   "name": ".pizza",
+   "aliases": [
+    "pizza"
+   ],
+   "sub_kind": "generic",
+   "depth": "deep"
+  },
+  {
+   "name": ".gmbh",
+   "aliases": [
+    "gmbh"
+   ],
+   "sub_kind": "generic",
+   "depth": "deep"
+  },
+  {
+   "name": ".gov",
+   "aliases": [
+    "gov",
+    "dot gov"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "common"
+  },
+  {
+   "name": ".edu",
+   "aliases": [
+    "edu",
+    "dot edu"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "common"
+  },
+  {
+   "name": ".mil",
+   "aliases": [
+    "mil",
+    "dot mil"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "common"
+  },
+  {
+   "name": ".int",
+   "aliases": [
+    "int",
+    "dot int"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "common"
+  },
+  {
+   "name": ".biz",
+   "aliases": [
+    "biz",
+    "dot biz"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "mid"
+  },
+  {
+   "name": ".name",
+   "aliases": [
+    "name"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "mid"
+  },
+  {
+   "name": ".museum",
+   "aliases": [
+    "museum"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "mid"
+  },
+  {
+   "name": ".coop",
+   "aliases": [
+    "coop"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "mid"
+  },
+  {
+   "name": ".aero",
+   "aliases": [
+    "aero"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "mid"
+  },
+  {
+   "name": ".travel",
+   "aliases": [
+    "travel"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "mid"
+  },
+  {
+   "name": ".asia",
+   "aliases": [
+    "asia"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "mid"
+  },
+  {
+   "name": ".xxx",
+   "aliases": [
+    "xxx"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "mid"
+  },
+  {
+   "name": ".mobi",
+   "aliases": [
+    "mobi"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "mid"
+  },
+  {
+   "name": ".pro",
+   "aliases": [
+    "pro"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "mid"
+  },
+  {
+   "name": ".jobs",
+   "aliases": [
+    "jobs"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "deep"
+  },
+  {
+   "name": ".cat",
+   "aliases": [
+    "cat",
+    "dot cat"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "deep"
+  },
+  {
+   "name": ".tel",
+   "aliases": [
+    "tel",
+    "dot tel"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "deep"
+  },
+  {
+   "name": ".post",
+   "aliases": [
+    "post"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "deep"
+  },
+  {
+   "name": ".bank",
+   "aliases": [
+    "bank"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "deep"
+  },
+  {
+   "name": ".insurance",
+   "aliases": [
+    "insurance"
+   ],
+   "sub_kind": "restricted and sponsored",
+   "depth": "deep"
+  },
+  {
+   "name": ".arpa",
+   "aliases": [
+    "arpa",
+    "dot arpa",
+    "Address and Routing Parameter Area"
+   ],
+   "sub_kind": "infrastructure",
+   "depth": "mid"
+  },
+  {
+   "name": ".uk",
+   "aliases": [
+    "dot uk",
+    "united kingdom domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "common"
+  },
+  {
+   "name": ".de",
+   "aliases": [
+    "dot de",
+    "germany domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "common"
+  },
+  {
+   "name": ".jp",
+   "aliases": [
+    "dot jp",
+    "japan domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "common"
+  },
+  {
+   "name": ".us",
+   "aliases": [
+    "dot us",
+    "usa domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "common"
+  },
+  {
+   "name": ".ru",
+   "aliases": [
+    "dot ru",
+    "russia domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "common"
+  },
+  {
+   "name": ".cn",
+   "aliases": [
+    "dot cn",
+    "china domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "common"
+  },
+  {
+   "name": ".io",
+   "aliases": [
+    "dot io"
+   ],
+   "sub_kind": "country-code",
+   "depth": "common"
+  },
+  {
+   "name": ".fr",
+   "aliases": [
+    "dot fr",
+    "france domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "mid"
+  },
+  {
+   "name": ".ca",
+   "aliases": [
+    "dot ca",
+    "canada domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "mid"
+  },
+  {
+   "name": ".au",
+   "aliases": [
+    "dot au",
+    "australia domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "mid"
+  },
+  {
+   "name": ".in",
+   "aliases": [
+    "dot in",
+    "india domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "mid"
+  },
+  {
+   "name": ".br",
+   "aliases": [
+    "dot br",
+    "brazil domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "mid"
+  },
+  {
+   "name": ".tv",
+   "aliases": [
+    "dot tv",
+    "tuvalu domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "mid"
+  },
+  {
+   "name": ".ai",
+   "aliases": [
+    "dot ai",
+    "anguilla domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "mid"
+  },
+  {
+   "name": ".su",
+   "aliases": [
+    "dot su",
+    "soviet union domain",
+    "ussr domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "mid"
+  },
+  {
+   "name": ".eu",
+   "aliases": [
+    "dot eu",
+    "european union domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "mid"
+  },
+  {
+   "name": ".me",
+   "aliases": [
+    "dot me",
+    "montenegro domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "mid"
+  },
+  {
+   "name": ".ly",
+   "aliases": [
+    "dot ly",
+    "libya domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "mid"
+  },
+  {
+   "name": ".co",
+   "aliases": [
+    "dot co",
+    "colombia domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "mid"
+  },
+  {
+   "name": ".fm",
+   "aliases": [
+    "dot fm",
+    "micronesia domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "mid"
+  },
+  {
+   "name": ".sh",
+   "aliases": [
+    "dot sh",
+    "saint helena domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "deep"
+  },
+  {
+   "name": ".tk",
+   "aliases": [
+    "dot tk",
+    "tokelau domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "deep"
+  },
+  {
+   "name": ".ws",
+   "aliases": [
+    "dot ws",
+    "samoa domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "deep"
+  },
+  {
+   "name": ".cc",
+   "aliases": [
+    "dot cc",
+    "cocos islands domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "deep"
+  },
+  {
+   "name": ".cx",
+   "aliases": [
+    "dot cx",
+    "christmas island domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "deep"
+  },
+  {
+   "name": ".nu",
+   "aliases": [
+    "dot nu",
+    "niue domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "deep"
+  },
+  {
+   "name": ".tf",
+   "aliases": [
+    "dot tf",
+    "french southern territories domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "deep"
+  },
+  {
+   "name": ".gs",
+   "aliases": [
+    "dot gs",
+    "south georgia domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "deep"
+  },
+  {
+   "name": ".pn",
+   "aliases": [
+    "dot pn",
+    "pitcairn domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "deep"
+  },
+  {
+   "name": ".ax",
+   "aliases": [
+    "dot ax",
+    "aland domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "deep"
+  },
+  {
+   "name": ".ss",
+   "aliases": [
+    "dot ss",
+    "south sudan domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "deep"
+  },
+  {
+   "name": ".vu",
+   "aliases": [
+    "dot vu",
+    "vanuatu domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "deep"
+  },
+  {
+   "name": ".kp",
+   "aliases": [
+    "dot kp",
+    "north korea domain"
+   ],
+   "sub_kind": "country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "рф",
+   "aliases": [
+    "xn--p1ai",
+    "russian federation domain",
+    "dot рф"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "mid"
+  },
+  {
+   "name": "中国",
+   "aliases": [
+    "xn--fiqs8s",
+    "china idn",
+    "dot 中国"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "mid"
+  },
+  {
+   "name": "中國",
+   "aliases": [
+    "xn--fiqz9s",
+    "traditional china idn"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "日本",
+   "aliases": [
+    "xn--wgbl6a",
+    "japan idn"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "한국",
+   "aliases": [
+    "xn--3e0b707e",
+    "korea idn"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "भारत",
+   "aliases": [
+    "xn--h2brj9c",
+    "bharat",
+    "india idn"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "السعودية",
+   "aliases": [
+    "xn--mgberp4a5d4ar",
+    "saudi arabia idn"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "укр",
+   "aliases": [
+    "xn--j1amh",
+    "ukraine idn"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "бг",
+   "aliases": [
+    "xn--90ae",
+    "bulgaria idn"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "ею",
+   "aliases": [
+    "xn--e1a4c",
+    "eu cyrillic"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "ελ",
+   "aliases": [
+    "xn--qxam",
+    "greece idn"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "հայ",
+   "aliases": [
+    "xn--y9a3aq",
+    "armenia idn"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "ไทย",
+   "aliases": [
+    "xn--o3cw4h",
+    "thailand idn"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "新加坡",
+   "aliases": [
+    "xn--yfro4i67o",
+    "singapore idn"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "台灣",
+   "aliases": [
+    "xn--kpry57d",
+    "taiwan idn"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "مصر",
+   "aliases": [
+    "xn--wgbh1c",
+    "egypt idn"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": "срб",
+   "aliases": [
+    "xn--90a3ac",
+    "serbia idn"
+   ],
+   "sub_kind": "internationalised country-code",
+   "depth": "deep"
+  },
+  {
+   "name": ".yu",
+   "aliases": [
+    "dot yu",
+    "yugoslavia domain"
+   ],
+   "sub_kind": "retired",
+   "depth": "mid"
+  },
+  {
+   "name": ".cs",
+   "aliases": [
+    "dot cs",
+    "serbia and montenegro domain",
+    "czechoslovakia domain"
+   ],
+   "sub_kind": "retired",
+   "depth": "mid"
+  },
+  {
+   "name": ".zr",
+   "aliases": [
+    "dot zr",
+    "zaire domain"
+   ],
+   "sub_kind": "retired",
+   "depth": "deep"
+  },
+  {
+   "name": ".an",
+   "aliases": [
+    "dot an",
+    "netherlands antilles domain"
+   ],
+   "sub_kind": "retired",
+   "depth": "mid"
+  },
+  {
+   "name": ".tp",
+   "aliases": [
+    "dot tp",
+    "east timor domain"
+   ],
+   "sub_kind": "retired",
+   "depth": "deep"
+  },
+  {
+   "name": ".um",
+   "aliases": [
+    "dot um",
+    "us minor outlying islands domain"
+   ],
+   "sub_kind": "retired",
+   "depth": "deep"
+  },
+  {
+   "name": "测试",
+   "aliases": [
+    "xn--0zwm56d",
+    "chinese idn test"
+   ],
+   "sub_kind": "retired",
+   "depth": "deep"
+  },
+  {
+   "name": "テスト",
+   "aliases": [
+    "xn--zckzah",
+    "japanese idn test"
+   ],
+   "sub_kind": "retired",
+   "depth": "deep"
+  },
+  {
+   "name": "испытание",
+   "aliases": [
+    "xn--80akhbyknj4f",
+    "russian idn test"
+   ],
+   "sub_kind": "retired",
+   "depth": "deep"
+  }
+ ]
+}

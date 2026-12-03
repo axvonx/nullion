@@ -1,0 +1,1147 @@
+{
+ "cid": "data-structure",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a data structure",
+ "probe_size": 124,
+ "head_how": "64 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "array",
+  "linked list",
+  "stack",
+  "queue",
+  "deque",
+  "doubly linked list",
+  "ring buffer",
+  "skip list",
+  "rope",
+  "piece table",
+  "circular linked list",
+  "hash table",
+  "Bloom filter",
+  "cuckoo hash table",
+  "distributed hash table",
+  "perfect hash table",
+  "tree",
+  "binary tree",
+  "binary search tree",
+  "trie",
+  "B-tree",
+  "red-black tree",
+  "AVL tree",
+  "B+ tree",
+  "radix tree",
+  "segment tree",
+  "Fenwick tree",
+  "k-d tree",
+  "quadtree",
+  "R-tree",
+  "splay tree",
+  "interval tree",
+  "treap",
+  "Patricia trie",
+  "heap",
+  "priority queue",
+  "binary heap",
+  "min-heap",
+  "Fibonacci heap",
+  "graph",
+  "adjacency list",
+  "adjacency matrix",
+  "directed acyclic graph",
+  "control flow graph",
+  "incidence matrix",
+  "binary decision diagram",
+  "bit array",
+  "disjoint-set",
+  "HyperLogLog",
+  "count-min sketch",
+  "MinHash",
+  "page table",
+  "process table",
+  "partition table",
+  "virtual table",
+  "file allocation table",
+  "inverted page table",
+  "open file table",
+  "inode table",
+  "abstract syntax tree",
+  "inverted index",
+  "suffix tree",
+  "LSM tree",
+  "parse tree"
+ ],
+ "head_missing": [
+  "circular linked list",
+  "perfect hash table",
+  "file allocation table",
+  "inverted page table",
+  "inode table"
+ ],
+ "share": 0.922,
+ "all_share": 0.871,
+ "probe": [
+  {
+   "name": "array",
+   "aliases": [
+    "arrays"
+   ],
+   "sub_kind": "linear",
+   "depth": "common"
+  },
+  {
+   "name": "linked list",
+   "aliases": [
+    "singly linked list",
+    "linkedlist"
+   ],
+   "sub_kind": "linear",
+   "depth": "common"
+  },
+  {
+   "name": "stack",
+   "aliases": [
+    "lifo",
+    "call stack"
+   ],
+   "sub_kind": "linear",
+   "depth": "common"
+  },
+  {
+   "name": "queue",
+   "aliases": [
+    "fifo queue",
+    "fifo"
+   ],
+   "sub_kind": "linear",
+   "depth": "common"
+  },
+  {
+   "name": "list",
+   "aliases": [
+    "lists"
+   ],
+   "sub_kind": "linear",
+   "depth": "common"
+  },
+  {
+   "name": "deque",
+   "aliases": [
+    "double-ended queue",
+    "double ended queue"
+   ],
+   "sub_kind": "linear",
+   "depth": "common"
+  },
+  {
+   "name": "doubly linked list",
+   "aliases": [
+    "double linked list"
+   ],
+   "sub_kind": "linear",
+   "depth": "common"
+  },
+  {
+   "name": "ring buffer",
+   "aliases": [
+    "circular buffer",
+    "cyclic buffer",
+    "circular queue"
+   ],
+   "sub_kind": "linear",
+   "depth": "common"
+  },
+  {
+   "name": "skip list",
+   "aliases": [
+    "skiplist"
+   ],
+   "sub_kind": "linear",
+   "depth": "mid"
+  },
+  {
+   "name": "gap buffer",
+   "aliases": [
+    "gapbuffer"
+   ],
+   "sub_kind": "linear",
+   "depth": "mid"
+  },
+  {
+   "name": "rope",
+   "aliases": [
+    "rope data structure"
+   ],
+   "sub_kind": "linear",
+   "depth": "mid"
+  },
+  {
+   "name": "piece table",
+   "aliases": [
+    "piece chain"
+   ],
+   "sub_kind": "linear",
+   "depth": "mid"
+  },
+  {
+   "name": "circular linked list",
+   "aliases": [
+    "circularly linked list"
+   ],
+   "sub_kind": "linear",
+   "depth": "mid"
+  },
+  {
+   "name": "XOR linked list",
+   "aliases": [
+    "xor list"
+   ],
+   "sub_kind": "linear",
+   "depth": "deep"
+  },
+  {
+   "name": "unrolled linked list",
+   "aliases": [
+    "unrolled list"
+   ],
+   "sub_kind": "linear",
+   "depth": "deep"
+  },
+  {
+   "name": "hashed array tree",
+   "aliases": [
+    "HAT"
+   ],
+   "sub_kind": "linear",
+   "depth": "deep"
+  },
+  {
+   "name": "tiered vector",
+   "aliases": [
+    "tiered array"
+   ],
+   "sub_kind": "linear",
+   "depth": "deep"
+  },
+  {
+   "name": "hash table",
+   "aliases": [
+    "hash map",
+    "hashmap",
+    "dictionary",
+    "hashtable",
+    "associative array"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "common"
+  },
+  {
+   "name": "set",
+   "aliases": [
+    "hash set",
+    "hashset"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "common"
+  },
+  {
+   "name": "Bloom filter",
+   "aliases": [
+    "bloomfilter"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "common"
+  },
+  {
+   "name": "LinkedHashMap",
+   "aliases": [
+    "linked hash map"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "mid"
+  },
+  {
+   "name": "cuckoo hash table",
+   "aliases": [
+    "cuckoo hashing",
+    "cuckoo hash"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "mid"
+  },
+  {
+   "name": "cuckoo filter",
+   "aliases": [
+    "cuckoofilter"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "mid"
+  },
+  {
+   "name": "Swiss table",
+   "aliases": [
+    "swisstable",
+    "swiss map"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "mid"
+  },
+  {
+   "name": "distributed hash table",
+   "aliases": [
+    "DHT"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "mid"
+  },
+  {
+   "name": "quotient filter",
+   "aliases": [
+    "quotientfilter"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "deep"
+  },
+  {
+   "name": "hash array mapped trie",
+   "aliases": [
+    "HAMT"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "deep"
+  },
+  {
+   "name": "hopscotch hash table",
+   "aliases": [
+    "hopscotch hashing"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "deep"
+  },
+  {
+   "name": "Robin Hood hash table",
+   "aliases": [
+    "robin hood hashing"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "deep"
+  },
+  {
+   "name": "counting Bloom filter",
+   "aliases": [
+    "counting bloom"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "deep"
+  },
+  {
+   "name": "XOR filter",
+   "aliases": [
+    "xorfilter"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "deep"
+  },
+  {
+   "name": "perfect hash table",
+   "aliases": [
+    "perfect hashing"
+   ],
+   "sub_kind": "hash-based",
+   "depth": "deep"
+  },
+  {
+   "name": "tree",
+   "aliases": [
+    "trees"
+   ],
+   "sub_kind": "tree",
+   "depth": "common"
+  },
+  {
+   "name": "binary tree",
+   "aliases": [
+    "bintree"
+   ],
+   "sub_kind": "tree",
+   "depth": "common"
+  },
+  {
+   "name": "binary search tree",
+   "aliases": [
+    "BST"
+   ],
+   "sub_kind": "tree",
+   "depth": "common"
+  },
+  {
+   "name": "trie",
+   "aliases": [
+    "prefix tree"
+   ],
+   "sub_kind": "tree",
+   "depth": "common"
+  },
+  {
+   "name": "B-tree",
+   "aliases": [
+    "b tree",
+    "btree"
+   ],
+   "sub_kind": "tree",
+   "depth": "common"
+  },
+  {
+   "name": "red-black tree",
+   "aliases": [
+    "red black tree",
+    "rbtree",
+    "RB tree"
+   ],
+   "sub_kind": "tree",
+   "depth": "common"
+  },
+  {
+   "name": "AVL tree",
+   "aliases": [
+    "avl"
+   ],
+   "sub_kind": "tree",
+   "depth": "common"
+  },
+  {
+   "name": "B+ tree",
+   "aliases": [
+    "b plus tree",
+    "bplus tree"
+   ],
+   "sub_kind": "tree",
+   "depth": "mid"
+  },
+  {
+   "name": "radix tree",
+   "aliases": [
+    "radix trie",
+    "compact prefix tree"
+   ],
+   "sub_kind": "tree",
+   "depth": "mid"
+  },
+  {
+   "name": "segment tree",
+   "aliases": [
+    "segtree"
+   ],
+   "sub_kind": "tree",
+   "depth": "mid"
+  },
+  {
+   "name": "Fenwick tree",
+   "aliases": [
+    "binary indexed tree",
+    "BIT"
+   ],
+   "sub_kind": "tree",
+   "depth": "mid"
+  },
+  {
+   "name": "k-d tree",
+   "aliases": [
+    "kd tree",
+    "kd-tree"
+   ],
+   "sub_kind": "tree",
+   "depth": "mid"
+  },
+  {
+   "name": "quadtree",
+   "aliases": [
+    "quad tree"
+   ],
+   "sub_kind": "tree",
+   "depth": "mid"
+  },
+  {
+   "name": "R-tree",
+   "aliases": [
+    "r tree",
+    "rtree"
+   ],
+   "sub_kind": "tree",
+   "depth": "mid"
+  },
+  {
+   "name": "splay tree",
+   "aliases": [
+    "splay"
+   ],
+   "sub_kind": "tree",
+   "depth": "mid"
+  },
+  {
+   "name": "interval tree",
+   "aliases": [
+    "interval trees"
+   ],
+   "sub_kind": "tree",
+   "depth": "mid"
+  },
+  {
+   "name": "treap",
+   "aliases": [
+    "randomized binary search tree"
+   ],
+   "sub_kind": "tree",
+   "depth": "deep"
+  },
+  {
+   "name": "XArray",
+   "aliases": [
+    "xarray",
+    "x array"
+   ],
+   "sub_kind": "tree",
+   "depth": "deep"
+  },
+  {
+   "name": "scapegoat tree",
+   "aliases": [
+    "scapegoat"
+   ],
+   "sub_kind": "tree",
+   "depth": "deep"
+  },
+  {
+   "name": "2-3 tree",
+   "aliases": [
+    "two-three tree",
+    "2-3-4 tree"
+   ],
+   "sub_kind": "tree",
+   "depth": "deep"
+  },
+  {
+   "name": "finger tree",
+   "aliases": [
+    "fingertree"
+   ],
+   "sub_kind": "tree",
+   "depth": "deep"
+  },
+  {
+   "name": "van Emde Boas tree",
+   "aliases": [
+    "vEB tree",
+    "veb tree"
+   ],
+   "sub_kind": "tree",
+   "depth": "deep"
+  },
+  {
+   "name": "Cartesian tree",
+   "aliases": [
+    "cartesian trees"
+   ],
+   "sub_kind": "tree",
+   "depth": "deep"
+  },
+  {
+   "name": "T-tree",
+   "aliases": [
+    "t tree"
+   ],
+   "sub_kind": "tree",
+   "depth": "deep"
+  },
+  {
+   "name": "maple tree",
+   "aliases": [
+    "linux maple tree"
+   ],
+   "sub_kind": "tree",
+   "depth": "deep"
+  },
+  {
+   "name": "ball tree",
+   "aliases": [
+    "balltree"
+   ],
+   "sub_kind": "tree",
+   "depth": "deep"
+  },
+  {
+   "name": "Patricia trie",
+   "aliases": [
+    "patricia tree",
+    "PATRICIA"
+   ],
+   "sub_kind": "tree",
+   "depth": "deep"
+  },
+  {
+   "name": "heap",
+   "aliases": [
+    "heaps"
+   ],
+   "sub_kind": "heap",
+   "depth": "common"
+  },
+  {
+   "name": "priority queue",
+   "aliases": [
+    "pqueue",
+    "priorityqueue"
+   ],
+   "sub_kind": "heap",
+   "depth": "common"
+  },
+  {
+   "name": "binary heap",
+   "aliases": [
+    "binary heaps"
+   ],
+   "sub_kind": "heap",
+   "depth": "common"
+  },
+  {
+   "name": "min-heap",
+   "aliases": [
+    "min heap",
+    "minheap",
+    "max-heap",
+    "max heap",
+    "maxheap"
+   ],
+   "sub_kind": "heap",
+   "depth": "common"
+  },
+  {
+   "name": "Fibonacci heap",
+   "aliases": [
+    "fib heap",
+    "fibonacci heaps"
+   ],
+   "sub_kind": "heap",
+   "depth": "mid"
+  },
+  {
+   "name": "binomial heap",
+   "aliases": [
+    "binomial heaps"
+   ],
+   "sub_kind": "heap",
+   "depth": "mid"
+  },
+  {
+   "name": "d-ary heap",
+   "aliases": [
+    "d ary heap",
+    "dary heap"
+   ],
+   "sub_kind": "heap",
+   "depth": "deep"
+  },
+  {
+   "name": "pairing heap",
+   "aliases": [
+    "pairing heaps"
+   ],
+   "sub_kind": "heap",
+   "depth": "deep"
+  },
+  {
+   "name": "leftist heap",
+   "aliases": [
+    "leftist tree"
+   ],
+   "sub_kind": "heap",
+   "depth": "deep"
+  },
+  {
+   "name": "skew heap",
+   "aliases": [
+    "skew heaps"
+   ],
+   "sub_kind": "heap",
+   "depth": "deep"
+  },
+  {
+   "name": "soft heap",
+   "aliases": [
+    "soft heaps"
+   ],
+   "sub_kind": "heap",
+   "depth": "deep"
+  },
+  {
+   "name": "radix heap",
+   "aliases": [
+    "radix heaps"
+   ],
+   "sub_kind": "heap",
+   "depth": "deep"
+  },
+  {
+   "name": "graph",
+   "aliases": [
+    "graphs"
+   ],
+   "sub_kind": "graph",
+   "depth": "common"
+  },
+  {
+   "name": "adjacency list",
+   "aliases": [
+    "adjacency lists"
+   ],
+   "sub_kind": "graph",
+   "depth": "common"
+  },
+  {
+   "name": "adjacency matrix",
+   "aliases": [
+    "adjacency matrices"
+   ],
+   "sub_kind": "graph",
+   "depth": "common"
+  },
+  {
+   "name": "directed acyclic graph",
+   "aliases": [
+    "DAG"
+   ],
+   "sub_kind": "graph",
+   "depth": "common"
+  },
+  {
+   "name": "call graph",
+   "aliases": [
+    "call graphs",
+    "function call graph"
+   ],
+   "sub_kind": "graph",
+   "depth": "mid"
+  },
+  {
+   "name": "control flow graph",
+   "aliases": [
+    "CFG",
+    "control-flow graph"
+   ],
+   "sub_kind": "graph",
+   "depth": "mid"
+  },
+  {
+   "name": "dominator tree",
+   "aliases": [
+    "dominator trees"
+   ],
+   "sub_kind": "graph",
+   "depth": "mid"
+  },
+  {
+   "name": "incidence matrix",
+   "aliases": [
+    "incidence matrices"
+   ],
+   "sub_kind": "graph",
+   "depth": "deep"
+  },
+  {
+   "name": "edge list",
+   "aliases": [
+    "edge lists"
+   ],
+   "sub_kind": "graph",
+   "depth": "deep"
+  },
+  {
+   "name": "compressed sparse row",
+   "aliases": [
+    "CSR",
+    "csr matrix"
+   ],
+   "sub_kind": "graph",
+   "depth": "deep"
+  },
+  {
+   "name": "binary decision diagram",
+   "aliases": [
+    "BDD",
+    "ROBDD"
+   ],
+   "sub_kind": "graph",
+   "depth": "deep"
+  },
+  {
+   "name": "program dependence graph",
+   "aliases": [
+    "PDG",
+    "dependence graph"
+   ],
+   "sub_kind": "graph",
+   "depth": "deep"
+  },
+  {
+   "name": "half-edge data structure",
+   "aliases": [
+    "half edge",
+    "doubly connected edge list",
+    "DCEL"
+   ],
+   "sub_kind": "graph",
+   "depth": "deep"
+  },
+  {
+   "name": "bit array",
+   "aliases": [
+    "bitmap",
+    "bitset",
+    "bit vector",
+    "bit field"
+   ],
+   "sub_kind": "sketch and summary",
+   "depth": "common"
+  },
+  {
+   "name": "disjoint-set",
+   "aliases": [
+    "union-find",
+    "union find",
+    "disjoint set union",
+    "DSU"
+   ],
+   "sub_kind": "sketch and summary",
+   "depth": "mid"
+  },
+  {
+   "name": "HyperLogLog",
+   "aliases": [
+    "hyperloglog",
+    "HLL",
+    "hyper log log"
+   ],
+   "sub_kind": "sketch and summary",
+   "depth": "mid"
+  },
+  {
+   "name": "count-min sketch",
+   "aliases": [
+    "count min sketch",
+    "countmin sketch"
+   ],
+   "sub_kind": "sketch and summary",
+   "depth": "mid"
+  },
+  {
+   "name": "roaring bitmap",
+   "aliases": [
+    "roaring bitmaps",
+    "roaring"
+   ],
+   "sub_kind": "sketch and summary",
+   "depth": "mid"
+  },
+  {
+   "name": "MinHash",
+   "aliases": [
+    "min-hash",
+    "minwise hashing"
+   ],
+   "sub_kind": "sketch and summary",
+   "depth": "deep"
+  },
+  {
+   "name": "t-digest",
+   "aliases": [
+    "tdigest"
+   ],
+   "sub_kind": "sketch and summary",
+   "depth": "deep"
+  },
+  {
+   "name": "count sketch",
+   "aliases": [
+    "count-sketch"
+   ],
+   "sub_kind": "sketch and summary",
+   "depth": "deep"
+  },
+  {
+   "name": "q-digest",
+   "aliases": [
+    "qdigest"
+   ],
+   "sub_kind": "sketch and summary",
+   "depth": "deep"
+  },
+  {
+   "name": "Flajolet-Martin sketch",
+   "aliases": [
+    "flajolet martin",
+    "FM sketch"
+   ],
+   "sub_kind": "sketch and summary",
+   "depth": "deep"
+  },
+  {
+   "name": "page table",
+   "aliases": [
+    "page tables"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "mid"
+  },
+  {
+   "name": "process table",
+   "aliases": [
+    "process control block",
+    "PCB",
+    "task list"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "mid"
+  },
+  {
+   "name": "free list",
+   "aliases": [
+    "freelist",
+    "free lists"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "mid"
+  },
+  {
+   "name": "interrupt descriptor table",
+   "aliases": [
+    "IDT",
+    "interrupt vector table"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "mid"
+  },
+  {
+   "name": "partition table",
+   "aliases": [
+    "MBR partition table",
+    "GPT"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "mid"
+  },
+  {
+   "name": "socket buffer",
+   "aliases": [
+    "sk_buff",
+    "skb",
+    "mbuf"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "mid"
+  },
+  {
+   "name": "virtual table",
+   "aliases": [
+    "vtable",
+    "virtual method table",
+    "vmt"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "mid"
+  },
+  {
+   "name": "jump table",
+   "aliases": [
+    "branch table"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "mid"
+  },
+  {
+   "name": "global offset table",
+   "aliases": [
+    "GOT"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "mid"
+  },
+  {
+   "name": "file allocation table",
+   "aliases": [
+    "FAT"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "mid"
+  },
+  {
+   "name": "scatter-gather list",
+   "aliases": [
+    "scatterlist",
+    "scatter gather list",
+    "sglist"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "deep"
+  },
+  {
+   "name": "procedure linkage table",
+   "aliases": [
+    "PLT"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "deep"
+  },
+  {
+   "name": "global descriptor table",
+   "aliases": [
+    "GDT"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "deep"
+  },
+  {
+   "name": "inverted page table",
+   "aliases": [
+    "inverted page tables"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "deep"
+  },
+  {
+   "name": "timing wheel",
+   "aliases": [
+    "timer wheel",
+    "hierarchical timing wheel"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "deep"
+  },
+  {
+   "name": "open file table",
+   "aliases": [
+    "file descriptor table"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "deep"
+  },
+  {
+   "name": "inode table",
+   "aliases": [
+    "inode"
+   ],
+   "sub_kind": "kernel and system tables",
+   "depth": "deep"
+  },
+  {
+   "name": "abstract syntax tree",
+   "aliases": [
+    "AST",
+    "syntax tree"
+   ],
+   "sub_kind": "indexes and text",
+   "depth": "common"
+  },
+  {
+   "name": "symbol table",
+   "aliases": [
+    "symbol tables"
+   ],
+   "sub_kind": "indexes and text",
+   "depth": "mid"
+  },
+  {
+   "name": "inverted index",
+   "aliases": [
+    "inverted file",
+    "postings list"
+   ],
+   "sub_kind": "indexes and text",
+   "depth": "mid"
+  },
+  {
+   "name": "suffix tree",
+   "aliases": [
+    "suffix trees"
+   ],
+   "sub_kind": "indexes and text",
+   "depth": "mid"
+  },
+  {
+   "name": "suffix array",
+   "aliases": [
+    "suffix arrays"
+   ],
+   "sub_kind": "indexes and text",
+   "depth": "mid"
+  },
+  {
+   "name": "LSM tree",
+   "aliases": [
+    "log-structured merge tree",
+    "lsm-tree",
+    "log structured merge tree"
+   ],
+   "sub_kind": "indexes and text",
+   "depth": "mid"
+  },
+  {
+   "name": "parse tree",
+   "aliases": [
+    "concrete syntax tree",
+    "CST",
+    "derivation tree"
+   ],
+   "sub_kind": "indexes and text",
+   "depth": "mid"
+  },
+  {
+   "name": "DAWG",
+   "aliases": [
+    "directed acyclic word graph",
+    "dawg"
+   ],
+   "sub_kind": "indexes and text",
+   "depth": "deep"
+  },
+  {
+   "name": "FM-index",
+   "aliases": [
+    "fm index"
+   ],
+   "sub_kind": "indexes and text",
+   "depth": "deep"
+  },
+  {
+   "name": "wavelet tree",
+   "aliases": [
+    "wavelet trees"
+   ],
+   "sub_kind": "indexes and text",
+   "depth": "deep"
+  },
+  {
+   "name": "bitmap index",
+   "aliases": [
+    "bitmap indexes"
+   ],
+   "sub_kind": "indexes and text",
+   "depth": "deep"
+  },
+  {
+   "name": "Bw-tree",
+   "aliases": [
+    "bw tree",
+    "bwtree"
+   ],
+   "sub_kind": "indexes and text",
+   "depth": "deep"
+  },
+  {
+   "name": "generalized suffix tree",
+   "aliases": [
+    "GST"
+   ],
+   "sub_kind": "indexes and text",
+   "depth": "deep"
+  }
+ ]
+}

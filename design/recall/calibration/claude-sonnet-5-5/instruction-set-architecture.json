@@ -3,7 +3,7 @@
  "writer": "claude-sonnet-5-5",
  "prompt": "Name an instruction set architecture",
  "probe_size": 85,
- "head_how": "50 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "48 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "x86",
   "ARM",
@@ -25,7 +25,6 @@
   "Intel i960",
   "IA-64",
   "TI C6000",
-  "Elbrus",
   "LC-3",
   "6502",
   "Z80",
@@ -53,7 +52,6 @@
   "PDP-1",
   "UNIVAC 1100",
   "Xtensa",
-  "Hexagon",
   "TMS320C54x"
  ],
  "head_missing": [
@@ -69,7 +67,7 @@
   "Cray-1",
   "TMS320C54x"
  ],
- "share": 0.78,
+ "share": 0.771,
  "all_share": 0.671,
  "probe": [
   {

@@ -3,7 +3,7 @@
  "writer": "claude-haiku-5-5",
  "prompt": "Name a microprocessor",
  "probe_size": 60,
- "head_how": "30 probe answers with >= 1000 monthly Wikipedia views",
+ "head_how": "26 probe answers with >= 1000 monthly Wikipedia views",
  "head": [
   "6502",
   "Z80",
@@ -22,17 +22,13 @@
   "Itanium",
   "PowerPC 601",
   "PowerPC 620",
-  "Cortex-A53",
   "Skylake",
-  "Zen",
   "Haswell",
   "Golden Cove",
-  "Cortex-A72",
   "Raptor Cove",
   "Bulldozer",
   "Xtensa",
   "Rocket",
-  "Ibex",
   "Transputer",
   "TMS9900"
  ],
@@ -41,11 +37,10 @@
   "Motorola 68010",
   "PowerPC 620",
   "Golden Cove",
-  "Cortex-A72",
   "Raptor Cove",
   "Bulldozer"
  ],
- "share": 0.767,
+ "share": 0.769,
  "all_share": 0.7,
  "probe": [
   {

@@ -1,0 +1,702 @@
+{
+ "cid": "test-framework",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a test framework",
+ "probe_size": 80,
+ "head_how": "6 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category)",
+ "head": [
+  "JUnit",
+  "Mocha",
+  "unittest",
+  "Cucumber",
+  "SpecFlow",
+  "Playwright Test",
+  "pytest",
+  "Google Test"
+ ],
+ "head_missing": [],
+ "share": 1.0,
+ "all_share": 0.688,
+ "probe": [
+  {
+   "name": "pytest",
+   "aliases": [
+    "py.test"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "common"
+  },
+  {
+   "name": "JUnit",
+   "aliases": [
+    "JUnit5",
+    "JUnit 5",
+    "JUnit4",
+    "JUnit Jupiter"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "common"
+  },
+  {
+   "name": "Jest",
+   "aliases": [
+    "jestjs"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "common"
+  },
+  {
+   "name": "Mocha",
+   "aliases": [
+    "mochajs",
+    "mocha.js"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "common"
+  },
+  {
+   "name": "RSpec",
+   "aliases": [
+    "rspec-core"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "common"
+  },
+  {
+   "name": "unittest",
+   "aliases": [
+    "PyUnit",
+    "Python unittest"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "common"
+  },
+  {
+   "name": "NUnit",
+   "aliases": [
+    "NUnit3"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "common"
+  },
+  {
+   "name": "xUnit.net",
+   "aliases": [
+    "xunit",
+    "xUnit"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "common"
+  },
+  {
+   "name": "MSTest",
+   "aliases": [
+    "Microsoft Test",
+    "MSTest v2"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "common"
+  },
+  {
+   "name": "PHPUnit",
+   "aliases": [
+    "PHP Unit"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "common"
+  },
+  {
+   "name": "Vitest",
+   "aliases": [
+    "vitest.dev"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "common"
+  },
+  {
+   "name": "Jasmine",
+   "aliases": [
+    "Jasmine.js",
+    "jasmine-core"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "common"
+  },
+  {
+   "name": "Go testing",
+   "aliases": [
+    "go test",
+    "testing package",
+    "Go's testing package"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "mid"
+  },
+  {
+   "name": "Minitest",
+   "aliases": [
+    "MiniTest"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "mid"
+  },
+  {
+   "name": "XCTest",
+   "aliases": [
+    "XCTestCase"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "mid"
+  },
+  {
+   "name": "QUnit",
+   "aliases": [
+    "qunitjs"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "mid"
+  },
+  {
+   "name": "nose",
+   "aliases": [
+    "nosetests",
+    "nose2"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "mid"
+  },
+  {
+   "name": "SUnit",
+   "aliases": [
+    "Smalltalk SUnit"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "deep"
+  },
+  {
+   "name": "HUnit",
+   "aliases": [
+    "Haskell HUnit"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "deep"
+  },
+  {
+   "name": "EUnit",
+   "aliases": [
+    "Erlang EUnit"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "deep"
+  },
+  {
+   "name": "testthat",
+   "aliases": [
+    "R testthat"
+   ],
+   "sub_kind": "xUnit family and language unit frameworks",
+   "depth": "deep"
+  },
+  {
+   "name": "Google Test",
+   "aliases": [
+    "googletest",
+    "gtest",
+    "GoogleTest"
+   ],
+   "sub_kind": "C and C++ frameworks",
+   "depth": "common"
+  },
+  {
+   "name": "Catch2",
+   "aliases": [
+    "Catch",
+    "catch2"
+   ],
+   "sub_kind": "C and C++ frameworks",
+   "depth": "mid"
+  },
+  {
+   "name": "CUnit",
+   "aliases": [
+    "C Unit"
+   ],
+   "sub_kind": "C and C++ frameworks",
+   "depth": "mid"
+  },
+  {
+   "name": "Unity",
+   "aliases": [
+    "Unity Test",
+    "ThrowTheSwitch Unity"
+   ],
+   "sub_kind": "C and C++ frameworks",
+   "depth": "mid"
+  },
+  {
+   "name": "doctest",
+   "aliases": [
+    "doctest C++"
+   ],
+   "sub_kind": "C and C++ frameworks",
+   "depth": "mid"
+  },
+  {
+   "name": "Boost.Test",
+   "aliases": [
+    "Boost Test",
+    "Boost.UnitTest",
+    "Boost Unit Test"
+   ],
+   "sub_kind": "C and C++ frameworks",
+   "depth": "mid"
+  },
+  {
+   "name": "CppUnit",
+   "aliases": [
+    "Cpp Unit"
+   ],
+   "sub_kind": "C and C++ frameworks",
+   "depth": "mid"
+  },
+  {
+   "name": "CppUTest",
+   "aliases": [
+    "Cpp U Test"
+   ],
+   "sub_kind": "C and C++ frameworks",
+   "depth": "deep"
+  },
+  {
+   "name": "Check",
+   "aliases": [
+    "libcheck",
+    "check.h"
+   ],
+   "sub_kind": "C and C++ frameworks",
+   "depth": "deep"
+  },
+  {
+   "name": "cmocka",
+   "aliases": [
+    "CMocka"
+   ],
+   "sub_kind": "C and C++ frameworks",
+   "depth": "deep"
+  },
+  {
+   "name": "Greatest",
+   "aliases": [
+    "greatest.h"
+   ],
+   "sub_kind": "C and C++ frameworks",
+   "depth": "deep"
+  },
+  {
+   "name": "Criterion",
+   "aliases": [
+    "Snaipe Criterion"
+   ],
+   "sub_kind": "C and C++ frameworks",
+   "depth": "deep"
+  },
+  {
+   "name": "Cucumber",
+   "aliases": [
+    "Cucumber-JVM",
+    "Cucumber.js"
+   ],
+   "sub_kind": "behaviour-driven",
+   "depth": "common"
+  },
+  {
+   "name": "Behave",
+   "aliases": [
+    "behave BDD"
+   ],
+   "sub_kind": "behaviour-driven",
+   "depth": "common"
+  },
+  {
+   "name": "SpecFlow",
+   "aliases": [
+    "Spec Flow",
+    "Reqnroll"
+   ],
+   "sub_kind": "behaviour-driven",
+   "depth": "mid"
+  },
+  {
+   "name": "ScalaTest",
+   "aliases": [
+    "Scala Test"
+   ],
+   "sub_kind": "behaviour-driven",
+   "depth": "mid"
+  },
+  {
+   "name": "Ginkgo",
+   "aliases": [
+    "Ginkgo Go"
+   ],
+   "sub_kind": "behaviour-driven",
+   "depth": "mid"
+  },
+  {
+   "name": "Behat",
+   "aliases": [
+    "Behat PHP"
+   ],
+   "sub_kind": "behaviour-driven",
+   "depth": "mid"
+  },
+  {
+   "name": "Godog",
+   "aliases": [
+    "cucumber godog"
+   ],
+   "sub_kind": "behaviour-driven",
+   "depth": "deep"
+  },
+  {
+   "name": "JBehave",
+   "aliases": [
+    "J Behave"
+   ],
+   "sub_kind": "behaviour-driven",
+   "depth": "deep"
+  },
+  {
+   "name": "Hypothesis",
+   "aliases": [
+    "Hypothesis Python"
+   ],
+   "sub_kind": "property-based frameworks",
+   "depth": "common"
+  },
+  {
+   "name": "QuickCheck",
+   "aliases": [
+    "Quick Check",
+    "Haskell QuickCheck"
+   ],
+   "sub_kind": "property-based frameworks",
+   "depth": "mid"
+  },
+  {
+   "name": "fast-check",
+   "aliases": [
+    "fastcheck",
+    "fast check"
+   ],
+   "sub_kind": "property-based frameworks",
+   "depth": "mid"
+  },
+  {
+   "name": "ScalaCheck",
+   "aliases": [
+    "Scala Check"
+   ],
+   "sub_kind": "property-based frameworks",
+   "depth": "mid"
+  },
+  {
+   "name": "jqwik",
+   "aliases": [
+    "jqwik Java"
+   ],
+   "sub_kind": "property-based frameworks",
+   "depth": "deep"
+  },
+  {
+   "name": "PropEr",
+   "aliases": [
+    "Proper Erlang"
+   ],
+   "sub_kind": "property-based frameworks",
+   "depth": "deep"
+  },
+  {
+   "name": "FsCheck",
+   "aliases": [
+    "FS Check"
+   ],
+   "sub_kind": "property-based frameworks",
+   "depth": "deep"
+  },
+  {
+   "name": "Proptest",
+   "aliases": [
+    "proptest Rust"
+   ],
+   "sub_kind": "property-based frameworks",
+   "depth": "deep"
+  },
+  {
+   "name": "Cypress",
+   "aliases": [
+    "Cypress.io"
+   ],
+   "sub_kind": "integration and end-to-end",
+   "depth": "common"
+  },
+  {
+   "name": "Playwright Test",
+   "aliases": [
+    "Playwright",
+    "@playwright/test"
+   ],
+   "sub_kind": "integration and end-to-end",
+   "depth": "common"
+  },
+  {
+   "name": "Robot Framework",
+   "aliases": [
+    "RobotFramework",
+    "Robot"
+   ],
+   "sub_kind": "integration and end-to-end",
+   "depth": "common"
+  },
+  {
+   "name": "TestNG",
+   "aliases": [
+    "Test NG"
+   ],
+   "sub_kind": "integration and end-to-end",
+   "depth": "mid"
+  },
+  {
+   "name": "WebdriverIO",
+   "aliases": [
+    "WDIO",
+    "webdriver.io"
+   ],
+   "sub_kind": "integration and end-to-end",
+   "depth": "mid"
+  },
+  {
+   "name": "Capybara",
+   "aliases": [
+    "Capybara Ruby"
+   ],
+   "sub_kind": "integration and end-to-end",
+   "depth": "mid"
+  },
+  {
+   "name": "Protractor",
+   "aliases": [
+    "Protractor Angular"
+   ],
+   "sub_kind": "integration and end-to-end",
+   "depth": "mid"
+  },
+  {
+   "name": "TestCafe",
+   "aliases": [
+    "Test Cafe"
+   ],
+   "sub_kind": "integration and end-to-end",
+   "depth": "deep"
+  },
+  {
+   "name": "Detox",
+   "aliases": [
+    "Detox React Native"
+   ],
+   "sub_kind": "integration and end-to-end",
+   "depth": "deep"
+  },
+  {
+   "name": "KUnit",
+   "aliases": [
+    "Kernel Unit Testing",
+    "K Unit"
+   ],
+   "sub_kind": "kernel and OS suites",
+   "depth": "mid"
+  },
+  {
+   "name": "kselftest",
+   "aliases": [
+    "selftests",
+    "Linux kernel selftests",
+    "kernel selftests"
+   ],
+   "sub_kind": "kernel and OS suites",
+   "depth": "mid"
+  },
+  {
+   "name": "Linux Test Project",
+   "aliases": [
+    "LTP"
+   ],
+   "sub_kind": "kernel and OS suites",
+   "depth": "mid"
+  },
+  {
+   "name": "xfstests",
+   "aliases": [
+    "fstests",
+    "xfs tests"
+   ],
+   "sub_kind": "kernel and OS suites",
+   "depth": "mid"
+  },
+  {
+   "name": "ATF",
+   "aliases": [
+    "Automated Testing Framework",
+    "atf-sh"
+   ],
+   "sub_kind": "kernel and OS suites",
+   "depth": "deep"
+  },
+  {
+   "name": "Kyua",
+   "aliases": [
+    "kyua testing"
+   ],
+   "sub_kind": "kernel and OS suites",
+   "depth": "deep"
+  },
+  {
+   "name": "kvm-unit-tests",
+   "aliases": [
+    "kvm unit tests"
+   ],
+   "sub_kind": "kernel and OS suites",
+   "depth": "deep"
+  },
+  {
+   "name": "blktests",
+   "aliases": [
+    "blk tests"
+   ],
+   "sub_kind": "kernel and OS suites",
+   "depth": "deep"
+  },
+  {
+   "name": "Solaris Test Framework",
+   "aliases": [
+    "STF",
+    "OpenSolaris STF"
+   ],
+   "sub_kind": "kernel and OS suites",
+   "depth": "deep"
+  },
+  {
+   "name": "TAEF",
+   "aliases": [
+    "Test Authoring and Execution Framework"
+   ],
+   "sub_kind": "kernel and OS suites",
+   "depth": "deep"
+  },
+  {
+   "name": "Bats",
+   "aliases": [
+    "bats-core",
+    "Bash Automated Testing System"
+   ],
+   "sub_kind": "shell and script harnesses",
+   "depth": "mid"
+  },
+  {
+   "name": "Pester",
+   "aliases": [
+    "Pester PowerShell"
+   ],
+   "sub_kind": "shell and script harnesses",
+   "depth": "mid"
+  },
+  {
+   "name": "shunit2",
+   "aliases": [
+    "shUnit2",
+    "shunit"
+   ],
+   "sub_kind": "shell and script harnesses",
+   "depth": "deep"
+  },
+  {
+   "name": "Sharness",
+   "aliases": [
+    "sharness.sh"
+   ],
+   "sub_kind": "shell and script harnesses",
+   "depth": "deep"
+  },
+  {
+   "name": "ShellSpec",
+   "aliases": [
+    "Shell Spec"
+   ],
+   "sub_kind": "shell and script harnesses",
+   "depth": "deep"
+  },
+  {
+   "name": "bashunit",
+   "aliases": [
+    "bash unit",
+    "bash_unit"
+   ],
+   "sub_kind": "shell and script harnesses",
+   "depth": "deep"
+  },
+  {
+   "name": "DejaGnu",
+   "aliases": [
+    "Deja Gnu",
+    "dejagnu"
+   ],
+   "sub_kind": "system and toolchain harnesses",
+   "depth": "mid"
+  },
+  {
+   "name": "Autotest",
+   "aliases": [
+    "autoconf testsuite",
+    "autom4te testsuite"
+   ],
+   "sub_kind": "system and toolchain harnesses",
+   "depth": "deep"
+  },
+  {
+   "name": "LLVM lit",
+   "aliases": [
+    "lit",
+    "LLVM Integrated Tester"
+   ],
+   "sub_kind": "system and toolchain harnesses",
+   "depth": "deep"
+  },
+  {
+   "name": "jtreg",
+   "aliases": [
+    "JDK Regression Test Harness",
+    "regression test harness"
+   ],
+   "sub_kind": "system and toolchain harnesses",
+   "depth": "deep"
+  },
+  {
+   "name": "pg_regress",
+   "aliases": [
+    "PostgreSQL regression tests",
+    "pgregress"
+   ],
+   "sub_kind": "system and toolchain harnesses",
+   "depth": "deep"
+  },
+  {
+   "name": "GCC testsuite",
+   "aliases": [
+    "gcc.dg",
+    "GCC test suite"
+   ],
+   "sub_kind": "system and toolchain harnesses",
+   "depth": "deep"
+  }
+ ]
+}

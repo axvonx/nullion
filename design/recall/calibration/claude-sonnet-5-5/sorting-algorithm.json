@@ -1,0 +1,585 @@
+{
+ "cid": "sorting-algorithm",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a sorting algorithm",
+ "probe_size": 65,
+ "head_how": "23 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "bubble sort",
+  "insertion sort",
+  "selection sort",
+  "gnome sort",
+  "binary insertion sort",
+  "exchange sort",
+  "shell sort",
+  "quicksort",
+  "merge sort",
+  "heapsort",
+  "timsort",
+  "introsort",
+  "powersort",
+  "natural merge sort",
+  "counting sort",
+  "radix sort",
+  "bucket sort",
+  "postman sort",
+  "bitonic sort",
+  "bogosort",
+  "pancake sorting",
+  "bozosort",
+  "quantum bogosort"
+ ],
+ "head_missing": [
+  "natural merge sort",
+  "postman sort",
+  "bozosort"
+ ],
+ "share": 0.87,
+ "all_share": 0.815,
+ "probe": [
+  {
+   "name": "bubble sort",
+   "aliases": [
+    "bubblesort",
+    "sinking sort"
+   ],
+   "sub_kind": "exchange and selection sorts",
+   "depth": "common"
+  },
+  {
+   "name": "insertion sort",
+   "aliases": [
+    "insertionsort"
+   ],
+   "sub_kind": "exchange and selection sorts",
+   "depth": "common"
+  },
+  {
+   "name": "selection sort",
+   "aliases": [
+    "selectionsort"
+   ],
+   "sub_kind": "exchange and selection sorts",
+   "depth": "common"
+  },
+  {
+   "name": "cocktail shaker sort",
+   "aliases": [
+    "cocktail sort",
+    "shaker sort",
+    "bidirectional bubble sort"
+   ],
+   "sub_kind": "exchange and selection sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "gnome sort",
+   "aliases": [
+    "stupid sort",
+    "gnomesort"
+   ],
+   "sub_kind": "exchange and selection sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "cycle sort",
+   "aliases": [
+    "cyclesort"
+   ],
+   "sub_kind": "exchange and selection sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "binary insertion sort",
+   "aliases": [
+    "binary insertion"
+   ],
+   "sub_kind": "exchange and selection sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "strand sort",
+   "aliases": [
+    "strandsort"
+   ],
+   "sub_kind": "exchange and selection sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "patience sorting",
+   "aliases": [
+    "patience sort"
+   ],
+   "sub_kind": "exchange and selection sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "exchange sort",
+   "aliases": [
+    "exchangesort"
+   ],
+   "sub_kind": "exchange and selection sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "shell sort",
+   "aliases": [
+    "shellsort",
+    "shell's sort"
+   ],
+   "sub_kind": "gap sorts",
+   "depth": "common"
+  },
+  {
+   "name": "comb sort",
+   "aliases": [
+    "combsort"
+   ],
+   "sub_kind": "gap sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "library sort",
+   "aliases": [
+    "gapped insertion sort",
+    "librarysort"
+   ],
+   "sub_kind": "gap sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "quicksort",
+   "aliases": [
+    "quick sort",
+    "qsort algorithm"
+   ],
+   "sub_kind": "divide-and-conquer sorts",
+   "depth": "common"
+  },
+  {
+   "name": "merge sort",
+   "aliases": [
+    "mergesort"
+   ],
+   "sub_kind": "divide-and-conquer sorts",
+   "depth": "common"
+  },
+  {
+   "name": "pdqsort",
+   "aliases": [
+    "pattern-defeating quicksort",
+    "pattern defeating quicksort"
+   ],
+   "sub_kind": "divide-and-conquer sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "samplesort",
+   "aliases": [
+    "sample sort"
+   ],
+   "sub_kind": "divide-and-conquer sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "block sort",
+   "aliases": [
+    "blocksort",
+    "wikisort"
+   ],
+   "sub_kind": "divide-and-conquer sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "polyphase merge sort",
+   "aliases": [
+    "polyphase merge"
+   ],
+   "sub_kind": "divide-and-conquer sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "ips4o",
+   "aliases": [
+    "in-place parallel super scalar samplesort"
+   ],
+   "sub_kind": "divide-and-conquer sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "cascade merge sort",
+   "aliases": [
+    "cascade merge"
+   ],
+   "sub_kind": "divide-and-conquer sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "heapsort",
+   "aliases": [
+    "heap sort"
+   ],
+   "sub_kind": "heap and tree sorts",
+   "depth": "common"
+  },
+  {
+   "name": "tree sort",
+   "aliases": [
+    "binary tree sort",
+    "treesort"
+   ],
+   "sub_kind": "heap and tree sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "smoothsort",
+   "aliases": [
+    "smooth sort"
+   ],
+   "sub_kind": "heap and tree sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "tournament sort",
+   "aliases": [
+    "tournament selection sort"
+   ],
+   "sub_kind": "heap and tree sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "cartesian tree sort",
+   "aliases": [
+    "cartesian tree sorting"
+   ],
+   "sub_kind": "heap and tree sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "splaysort",
+   "aliases": [
+    "splay sort"
+   ],
+   "sub_kind": "heap and tree sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "weak heap sort",
+   "aliases": [
+    "weak-heap sort",
+    "weak heapsort"
+   ],
+   "sub_kind": "heap and tree sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "timsort",
+   "aliases": [
+    "tim sort"
+   ],
+   "sub_kind": "hybrid adaptive sorts",
+   "depth": "common"
+  },
+  {
+   "name": "introsort",
+   "aliases": [
+    "introspective sort"
+   ],
+   "sub_kind": "hybrid adaptive sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "powersort",
+   "aliases": [
+    "power sort"
+   ],
+   "sub_kind": "hybrid adaptive sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "driftsort",
+   "aliases": [
+    "drift sort"
+   ],
+   "sub_kind": "hybrid adaptive sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "ipnsort",
+   "aliases": [
+    "ipn sort"
+   ],
+   "sub_kind": "hybrid adaptive sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "grailsort",
+   "aliases": [
+    "grail sort"
+   ],
+   "sub_kind": "hybrid adaptive sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "natural merge sort",
+   "aliases": [
+    "natural mergesort"
+   ],
+   "sub_kind": "hybrid adaptive sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "cubesort",
+   "aliases": [
+    "cube sort"
+   ],
+   "sub_kind": "hybrid adaptive sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "counting sort",
+   "aliases": [
+    "countingsort"
+   ],
+   "sub_kind": "distribution and digit sorts",
+   "depth": "common"
+  },
+  {
+   "name": "radix sort",
+   "aliases": [
+    "radixsort",
+    "lsd radix sort",
+    "msd radix sort"
+   ],
+   "sub_kind": "distribution and digit sorts",
+   "depth": "common"
+  },
+  {
+   "name": "bucket sort",
+   "aliases": [
+    "bin sort",
+    "bucketsort"
+   ],
+   "sub_kind": "distribution and digit sorts",
+   "depth": "common"
+  },
+  {
+   "name": "pigeonhole sort",
+   "aliases": [
+    "pigeonholesort"
+   ],
+   "sub_kind": "distribution and digit sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "flashsort",
+   "aliases": [
+    "flash sort"
+   ],
+   "sub_kind": "distribution and digit sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "american flag sort",
+   "aliases": [
+    "american flag"
+   ],
+   "sub_kind": "distribution and digit sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "burstsort",
+   "aliases": [
+    "burst sort"
+   ],
+   "sub_kind": "distribution and digit sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "proxmap sort",
+   "aliases": [
+    "proxmapsort"
+   ],
+   "sub_kind": "distribution and digit sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "spreadsort",
+   "aliases": [
+    "spread sort"
+   ],
+   "sub_kind": "distribution and digit sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "postman sort",
+   "aliases": [
+    "postmansort"
+   ],
+   "sub_kind": "distribution and digit sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "bitonic sort",
+   "aliases": [
+    "bitonic sorter",
+    "bitonic mergesort"
+   ],
+   "sub_kind": "network and parallel sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "odd-even transposition sort",
+   "aliases": [
+    "odd-even sort",
+    "brick sort",
+    "odd even sort"
+   ],
+   "sub_kind": "network and parallel sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "batcher odd-even mergesort",
+   "aliases": [
+    "odd-even mergesort",
+    "batcher's sort"
+   ],
+   "sub_kind": "network and parallel sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "pairwise sorting network",
+   "aliases": [
+    "pairwise network"
+   ],
+   "sub_kind": "network and parallel sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "AKS sorting network",
+   "aliases": [
+    "aks network",
+    "aks sort"
+   ],
+   "sub_kind": "network and parallel sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "shearsort",
+   "aliases": [
+    "shear sort"
+   ],
+   "sub_kind": "network and parallel sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "columnsort",
+   "aliases": [
+    "column sort"
+   ],
+   "sub_kind": "network and parallel sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "bogosort",
+   "aliases": [
+    "bogo sort",
+    "stupid sort",
+    "permutation sort",
+    "monkey sort",
+    "shotgun sort"
+   ],
+   "sub_kind": "joke and physical sorts",
+   "depth": "common"
+  },
+  {
+   "name": "sleep sort",
+   "aliases": [
+    "sleepsort"
+   ],
+   "sub_kind": "joke and physical sorts",
+   "depth": "common"
+  },
+  {
+   "name": "stooge sort",
+   "aliases": [
+    "stoogesort"
+   ],
+   "sub_kind": "joke and physical sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "spaghetti sort",
+   "aliases": [
+    "spaghetti"
+   ],
+   "sub_kind": "joke and physical sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "stalin sort",
+   "aliases": [
+    "stalinsort"
+   ],
+   "sub_kind": "joke and physical sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "bead sort",
+   "aliases": [
+    "gravity sort",
+    "beadsort"
+   ],
+   "sub_kind": "joke and physical sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "pancake sorting",
+   "aliases": [
+    "pancake sort"
+   ],
+   "sub_kind": "joke and physical sorts",
+   "depth": "mid"
+  },
+  {
+   "name": "bozosort",
+   "aliases": [
+    "bozo sort"
+   ],
+   "sub_kind": "joke and physical sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "slowsort",
+   "aliases": [
+    "slow sort"
+   ],
+   "sub_kind": "joke and physical sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "miracle sort",
+   "aliases": [
+    "miraclesort"
+   ],
+   "sub_kind": "joke and physical sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "quantum bogosort",
+   "aliases": [
+    "quantum sort"
+   ],
+   "sub_kind": "joke and physical sorts",
+   "depth": "deep"
+  },
+  {
+   "name": "intelligent design sort",
+   "aliases": [
+    "intelligentdesignsort"
+   ],
+   "sub_kind": "joke and physical sorts",
+   "depth": "deep"
+  }
+ ]
+}

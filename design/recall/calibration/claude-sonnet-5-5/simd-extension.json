@@ -1,0 +1,566 @@
+{
+ "cid": "simd-extension",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a SIMD extension",
+ "probe_size": 60,
+ "head_how": "19 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "SSE",
+  "SSE2",
+  "AVX2",
+  "AVX-512",
+  "3DNow!",
+  "SSE4.2",
+  "SSE4.1",
+  "AVX10",
+  "FMA3",
+  "SSE4a",
+  "FMA4",
+  "AVX-VNNI",
+  "AVX-IFMA",
+  "NEON",
+  "SVE",
+  "SVE2",
+  "iWMMXt",
+  "MIPS-3D",
+  "HiFi"
+ ],
+ "head_missing": [
+  "FMA3",
+  "FMA4",
+  "iWMMXt",
+  "MIPS-3D",
+  "HiFi"
+ ],
+ "share": 0.737,
+ "all_share": 0.8,
+ "probe": [
+  {
+   "name": "MMX",
+   "aliases": [
+    "MultiMedia eXtensions",
+    "Matrix Math eXtensions"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "common"
+  },
+  {
+   "name": "SSE",
+   "aliases": [
+    "Streaming SIMD Extensions"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "common"
+  },
+  {
+   "name": "AVX",
+   "aliases": [
+    "Advanced Vector Extensions",
+    "AVX1"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "common"
+  },
+  {
+   "name": "SSE2",
+   "aliases": [
+    "Streaming SIMD Extensions 2"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "common"
+  },
+  {
+   "name": "AVX2",
+   "aliases": [
+    "Advanced Vector Extensions 2"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "common"
+  },
+  {
+   "name": "AVX-512",
+   "aliases": [
+    "AVX512",
+    "AVX-512F",
+    "AVX512F"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "common"
+  },
+  {
+   "name": "3DNow!",
+   "aliases": [
+    "3DNow",
+    "AMD 3DNow"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "common"
+  },
+  {
+   "name": "SSE4.2",
+   "aliases": [
+    "SSE42",
+    "SSE 4.2"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "common"
+  },
+  {
+   "name": "SSE3",
+   "aliases": [
+    "Prescott New Instructions",
+    "PNI"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "common"
+  },
+  {
+   "name": "SSE4.1",
+   "aliases": [
+    "SSE41",
+    "SSE 4.1"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "common"
+  },
+  {
+   "name": "SSSE3",
+   "aliases": [
+    "Supplemental SSE3",
+    "Supplemental Streaming SIMD Extensions 3"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "mid"
+  },
+  {
+   "name": "AVX10",
+   "aliases": [
+    "AVX10.1",
+    "AVX10.2"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "mid"
+  },
+  {
+   "name": "FMA3",
+   "aliases": [
+    "FMA",
+    "Fused Multiply-Add"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "mid"
+  },
+  {
+   "name": "F16C",
+   "aliases": [
+    "CVT16"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "mid"
+  },
+  {
+   "name": "SSE4a",
+   "aliases": [
+    "SSE4A"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "mid"
+  },
+  {
+   "name": "FMA4",
+   "aliases": [
+    "4-operand FMA"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "mid"
+  },
+  {
+   "name": "AVX-VNNI",
+   "aliases": [
+    "AVXVNNI"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "mid"
+  },
+  {
+   "name": "AVX512-VNNI",
+   "aliases": [
+    "AVX-512 VNNI",
+    "AVX512VNNI"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "mid"
+  },
+  {
+   "name": "AVX512-FP16",
+   "aliases": [
+    "AVX-512 FP16",
+    "AVX512FP16"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "mid"
+  },
+  {
+   "name": "AVX512-BF16",
+   "aliases": [
+    "AVX-512 BF16",
+    "AVX512BF16"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "mid"
+  },
+  {
+   "name": "AVX-IFMA",
+   "aliases": [
+    "AVXIFMA"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "deep"
+  },
+  {
+   "name": "AVX-VNNI-INT8",
+   "aliases": [
+    "AVXVNNIINT8"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "deep"
+  },
+  {
+   "name": "AVX-NE-CONVERT",
+   "aliases": [
+    "AVXNECONVERT"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "deep"
+  },
+  {
+   "name": "AVX512-VBMI",
+   "aliases": [
+    "AVX-512 VBMI",
+    "AVX512VBMI"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "deep"
+  },
+  {
+   "name": "AVX512-VPOPCNTDQ",
+   "aliases": [
+    "AVX-512 VPOPCNTDQ"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "deep"
+  },
+  {
+   "name": "AVX512-BITALG",
+   "aliases": [
+    "AVX-512 BITALG"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "deep"
+  },
+  {
+   "name": "Extended MMX",
+   "aliases": [
+    "EMMX",
+    "MMX+",
+    "MMXEXT"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "deep"
+  },
+  {
+   "name": "IMCI",
+   "aliases": [
+    "Initial Many Core Instructions",
+    "Knights Corner instructions"
+   ],
+   "sub_kind": "x86 vector extensions",
+   "depth": "deep"
+  },
+  {
+   "name": "NEON",
+   "aliases": [
+    "Advanced SIMD",
+    "ARM NEON",
+    "Arm Neon"
+   ],
+   "sub_kind": "Arm",
+   "depth": "common"
+  },
+  {
+   "name": "SVE",
+   "aliases": [
+    "Scalable Vector Extension",
+    "Scalable Vector Extensions"
+   ],
+   "sub_kind": "Arm",
+   "depth": "common"
+  },
+  {
+   "name": "SVE2",
+   "aliases": [
+    "Scalable Vector Extension 2"
+   ],
+   "sub_kind": "Arm",
+   "depth": "common"
+  },
+  {
+   "name": "Helium",
+   "aliases": [
+    "MVE",
+    "M-Profile Vector Extension",
+    "Arm Helium"
+   ],
+   "sub_kind": "Arm",
+   "depth": "mid"
+  },
+  {
+   "name": "iWMMXt",
+   "aliases": [
+    "Wireless MMX",
+    "Intel Wireless MMX"
+   ],
+   "sub_kind": "Arm",
+   "depth": "deep"
+  },
+  {
+   "name": "SVE2.1",
+   "aliases": [
+    "SVE2p1"
+   ],
+   "sub_kind": "Arm",
+   "depth": "deep"
+  },
+  {
+   "name": "AltiVec",
+   "aliases": [
+    "VMX",
+    "Velocity Engine",
+    "Vector Multimedia Extension"
+   ],
+   "sub_kind": "Power",
+   "depth": "common"
+  },
+  {
+   "name": "VSX",
+   "aliases": [
+    "Vector Scalar Extension",
+    "Vector-Scalar Extension"
+   ],
+   "sub_kind": "Power",
+   "depth": "common"
+  },
+  {
+   "name": "VMX128",
+   "aliases": [
+    "Xbox 360 VMX"
+   ],
+   "sub_kind": "Power",
+   "depth": "deep"
+  },
+  {
+   "name": "SPE",
+   "aliases": [
+    "Signal Processing Engine",
+    "Signal Processing Extension"
+   ],
+   "sub_kind": "Power",
+   "depth": "deep"
+  },
+  {
+   "name": "Paired singles",
+   "aliases": [
+    "Paired-single",
+    "Gekko paired singles"
+   ],
+   "sub_kind": "Power",
+   "depth": "deep"
+  },
+  {
+   "name": "MSA",
+   "aliases": [
+    "MIPS SIMD Architecture"
+   ],
+   "sub_kind": "MIPS",
+   "depth": "mid"
+  },
+  {
+   "name": "MMI",
+   "aliases": [
+    "Loongson MMI",
+    "MultiMedia Instructions"
+   ],
+   "sub_kind": "MIPS",
+   "depth": "mid"
+  },
+  {
+   "name": "MDMX",
+   "aliases": [
+    "MIPS Digital Media Extension"
+   ],
+   "sub_kind": "MIPS",
+   "depth": "mid"
+  },
+  {
+   "name": "MIPS-3D",
+   "aliases": [
+    "MIPS3D"
+   ],
+   "sub_kind": "MIPS",
+   "depth": "deep"
+  },
+  {
+   "name": "MXU",
+   "aliases": [
+    "Ingenic MXU"
+   ],
+   "sub_kind": "MIPS",
+   "depth": "deep"
+  },
+  {
+   "name": "MIPS DSP ASE",
+   "aliases": [
+    "DSP ASE",
+    "MIPS DSP"
+   ],
+   "sub_kind": "MIPS",
+   "depth": "deep"
+  },
+  {
+   "name": "LSX",
+   "aliases": [
+    "Loongson SIMD Extension"
+   ],
+   "sub_kind": "LoongArch",
+   "depth": "mid"
+  },
+  {
+   "name": "LASX",
+   "aliases": [
+    "Loongson Advanced SIMD Extension"
+   ],
+   "sub_kind": "LoongArch",
+   "depth": "mid"
+  },
+  {
+   "name": "VIS",
+   "aliases": [
+    "Visual Instruction Set",
+    "VIS 1"
+   ],
+   "sub_kind": "SPARC",
+   "depth": "mid"
+  },
+  {
+   "name": "VIS 2.0",
+   "aliases": [
+    "VIS2",
+    "VIS 2"
+   ],
+   "sub_kind": "SPARC",
+   "depth": "deep"
+  },
+  {
+   "name": "VIS 3",
+   "aliases": [
+    "VIS3",
+    "VIS 3.0"
+   ],
+   "sub_kind": "SPARC",
+   "depth": "deep"
+  },
+  {
+   "name": "RVV",
+   "aliases": [
+    "RISC-V Vector Extension",
+    "V extension",
+    "RISC-V V"
+   ],
+   "sub_kind": "RISC-V",
+   "depth": "mid"
+  },
+  {
+   "name": "Zve32x",
+   "aliases": [
+    "Zve64x",
+    "Zve64d"
+   ],
+   "sub_kind": "RISC-V",
+   "depth": "deep"
+  },
+  {
+   "name": "Zvfh",
+   "aliases": [
+    "Zvfhmin"
+   ],
+   "sub_kind": "RISC-V",
+   "depth": "deep"
+  },
+  {
+   "name": "RISC-V P extension",
+   "aliases": [
+    "P extension",
+    "RVP",
+    "Packed SIMD extension"
+   ],
+   "sub_kind": "RISC-V",
+   "depth": "deep"
+  },
+  {
+   "name": "XTheadVector",
+   "aliases": [
+    "T-Head Vector",
+    "THead Vector"
+   ],
+   "sub_kind": "RISC-V",
+   "depth": "deep"
+  },
+  {
+   "name": "HVX",
+   "aliases": [
+    "Hexagon HVX",
+    "Hexagon Vector eXtensions",
+    "Hexagon Vector Extensions"
+   ],
+   "sub_kind": "DSP and accelerator cores",
+   "depth": "mid"
+  },
+  {
+   "name": "XOP",
+   "aliases": [
+    "eXtended Operations",
+    "AMD XOP"
+   ],
+   "sub_kind": "DSP and accelerator cores",
+   "depth": "mid"
+  },
+  {
+   "name": "MAX",
+   "aliases": [
+    "MAX-2",
+    "PA-RISC MAX",
+    "Multimedia Acceleration eXtensions"
+   ],
+   "sub_kind": "DSP and accelerator cores",
+   "depth": "deep"
+  },
+  {
+   "name": "MVI",
+   "aliases": [
+    "Alpha MVI",
+    "Motion Video Instructions"
+   ],
+   "sub_kind": "DSP and accelerator cores",
+   "depth": "deep"
+  },
+  {
+   "name": "HiFi",
+   "aliases": [
+    "Xtensa HiFi",
+    "HiFi DSP"
+   ],
+   "sub_kind": "DSP and accelerator cores",
+   "depth": "deep"
+  }
+ ]
+}

@@ -1,0 +1,762 @@
+{
+ "cid": "monitoring-system",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name a monitoring system",
+ "probe_size": 93,
+ "head_how": "14 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Zabbix",
+  "Prometheus",
+  "CloudWatch",
+  "Google Cloud Monitoring",
+  "SolarWinds",
+  "Splunk",
+  "Datadog",
+  "Dynatrace",
+  "Jaeger",
+  "New Relic",
+  "Hyperic",
+  "Bluepill",
+  "Grafana",
+  "Kibana"
+ ],
+ "head_missing": [
+  "SolarWinds",
+  "Bluepill"
+ ],
+ "share": 0.857,
+ "all_share": 0.602,
+ "probe": [
+  {
+   "name": "Nagios",
+   "aliases": [
+    "Nagios Core",
+    "Nagios XI",
+    "Nagios 4"
+   ],
+   "sub_kind": "check and alerting systems",
+   "depth": "common"
+  },
+  {
+   "name": "Zabbix",
+   "aliases": [
+    "Zabbix server"
+   ],
+   "sub_kind": "check and alerting systems",
+   "depth": "common"
+  },
+  {
+   "name": "Icinga",
+   "aliases": [
+    "Icinga 2",
+    "Icinga2",
+    "Icinga Web"
+   ],
+   "sub_kind": "check and alerting systems",
+   "depth": "common"
+  },
+  {
+   "name": "Checkmk",
+   "aliases": [
+    "Check_MK",
+    "Check MK"
+   ],
+   "sub_kind": "check and alerting systems",
+   "depth": "common"
+  },
+  {
+   "name": "Sensu",
+   "aliases": [
+    "Sensu Go",
+    "Sensu Core"
+   ],
+   "sub_kind": "check and alerting systems",
+   "depth": "common"
+  },
+  {
+   "name": "Uptime Kuma",
+   "aliases": [
+    "UptimeKuma"
+   ],
+   "sub_kind": "check and alerting systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Pingdom",
+   "aliases": [
+    "SolarWinds Pingdom"
+   ],
+   "sub_kind": "check and alerting systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Centreon",
+   "aliases": [
+    "Centreon Monitoring"
+   ],
+   "sub_kind": "check and alerting systems",
+   "depth": "mid"
+  },
+  {
+   "name": "UptimeRobot",
+   "aliases": [
+    "Uptime Robot"
+   ],
+   "sub_kind": "check and alerting systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Naemon",
+   "aliases": [],
+   "sub_kind": "check and alerting systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Shinken",
+   "aliases": [],
+   "sub_kind": "check and alerting systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Opsview",
+   "aliases": [
+    "Opsview Monitor"
+   ],
+   "sub_kind": "check and alerting systems",
+   "depth": "deep"
+  },
+  {
+   "name": "StatusCake",
+   "aliases": [
+    "Status Cake"
+   ],
+   "sub_kind": "check and alerting systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Healthchecks.io",
+   "aliases": [
+    "Healthchecks",
+    "healthchecks io"
+   ],
+   "sub_kind": "check and alerting systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Gatus",
+   "aliases": [],
+   "sub_kind": "check and alerting systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Bosun",
+   "aliases": [
+    "Bosun monitoring"
+   ],
+   "sub_kind": "check and alerting systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Prometheus",
+   "aliases": [
+    "Prometheus monitoring"
+   ],
+   "sub_kind": "metrics and time-series systems",
+   "depth": "common"
+  },
+  {
+   "name": "Graphite",
+   "aliases": [
+    "Graphite monitoring",
+    "Graphite-web"
+   ],
+   "sub_kind": "metrics and time-series systems",
+   "depth": "common"
+  },
+  {
+   "name": "Munin",
+   "aliases": [],
+   "sub_kind": "metrics and time-series systems",
+   "depth": "common"
+  },
+  {
+   "name": "CloudWatch",
+   "aliases": [
+    "Amazon CloudWatch",
+    "AWS CloudWatch"
+   ],
+   "sub_kind": "metrics and time-series systems",
+   "depth": "common"
+  },
+  {
+   "name": "Netdata",
+   "aliases": [
+    "Netdata Cloud"
+   ],
+   "sub_kind": "metrics and time-series systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Ganglia",
+   "aliases": [
+    "Ganglia monitoring",
+    "gmond"
+   ],
+   "sub_kind": "metrics and time-series systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Azure Monitor",
+   "aliases": [
+    "Microsoft Azure Monitor"
+   ],
+   "sub_kind": "metrics and time-series systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Google Cloud Monitoring",
+   "aliases": [
+    "Stackdriver",
+    "Google Stackdriver",
+    "Cloud Monitoring"
+   ],
+   "sub_kind": "metrics and time-series systems",
+   "depth": "mid"
+  },
+  {
+   "name": "VictoriaMetrics",
+   "aliases": [
+    "Victoria Metrics"
+   ],
+   "sub_kind": "metrics and time-series systems",
+   "depth": "mid"
+  },
+  {
+   "name": "Circonus",
+   "aliases": [],
+   "sub_kind": "metrics and time-series systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Librato",
+   "aliases": [
+    "Librato Metrics"
+   ],
+   "sub_kind": "metrics and time-series systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Wavefront",
+   "aliases": [
+    "VMware Wavefront",
+    "Tanzu Observability"
+   ],
+   "sub_kind": "metrics and time-series systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Mackerel",
+   "aliases": [
+    "Hatena Mackerel"
+   ],
+   "sub_kind": "metrics and time-series systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Nightingale",
+   "aliases": [
+    "N9E"
+   ],
+   "sub_kind": "metrics and time-series systems",
+   "depth": "deep"
+  },
+  {
+   "name": "Cacti",
+   "aliases": [
+    "Cacti monitoring"
+   ],
+   "sub_kind": "network monitors",
+   "depth": "common"
+  },
+  {
+   "name": "MRTG",
+   "aliases": [
+    "Multi Router Traffic Grapher"
+   ],
+   "sub_kind": "network monitors",
+   "depth": "mid"
+  },
+  {
+   "name": "SmokePing",
+   "aliases": [
+    "Smoke Ping"
+   ],
+   "sub_kind": "network monitors",
+   "depth": "mid"
+  },
+  {
+   "name": "LibreNMS",
+   "aliases": [
+    "Libre NMS"
+   ],
+   "sub_kind": "network monitors",
+   "depth": "mid"
+  },
+  {
+   "name": "OpenNMS",
+   "aliases": [
+    "Open NMS",
+    "OpenNMS Horizon"
+   ],
+   "sub_kind": "network monitors",
+   "depth": "mid"
+  },
+  {
+   "name": "Zenoss",
+   "aliases": [
+    "Zenoss Core"
+   ],
+   "sub_kind": "network monitors",
+   "depth": "mid"
+  },
+  {
+   "name": "PRTG",
+   "aliases": [
+    "PRTG Network Monitor",
+    "Paessler PRTG"
+   ],
+   "sub_kind": "network monitors",
+   "depth": "mid"
+  },
+  {
+   "name": "SolarWinds",
+   "aliases": [
+    "SolarWinds NPM",
+    "Network Performance Monitor",
+    "Orion"
+   ],
+   "sub_kind": "network monitors",
+   "depth": "mid"
+  },
+  {
+   "name": "Observium",
+   "aliases": [],
+   "sub_kind": "network monitors",
+   "depth": "mid"
+  },
+  {
+   "name": "Pandora FMS",
+   "aliases": [
+    "PandoraFMS",
+    "Pandora"
+   ],
+   "sub_kind": "network monitors",
+   "depth": "deep"
+  },
+  {
+   "name": "WhatsUp Gold",
+   "aliases": [
+    "WhatsUp",
+    "Ipswitch WhatsUp Gold"
+   ],
+   "sub_kind": "network monitors",
+   "depth": "deep"
+  },
+  {
+   "name": "ManageEngine OpManager",
+   "aliases": [
+    "OpManager"
+   ],
+   "sub_kind": "network monitors",
+   "depth": "deep"
+  },
+  {
+   "name": "ntopng",
+   "aliases": [
+    "ntop"
+   ],
+   "sub_kind": "network monitors",
+   "depth": "deep"
+  },
+  {
+   "name": "NeDi",
+   "aliases": [],
+   "sub_kind": "network monitors",
+   "depth": "deep"
+  },
+  {
+   "name": "Splunk",
+   "aliases": [
+    "Splunk Enterprise"
+   ],
+   "sub_kind": "log and event analysis",
+   "depth": "common"
+  },
+  {
+   "name": "ELK Stack",
+   "aliases": [
+    "ELK",
+    "Elastic Stack",
+    "Elasticsearch Logstash Kibana"
+   ],
+   "sub_kind": "log and event analysis",
+   "depth": "mid"
+  },
+  {
+   "name": "Graylog",
+   "aliases": [],
+   "sub_kind": "log and event analysis",
+   "depth": "mid"
+  },
+  {
+   "name": "Loki",
+   "aliases": [
+    "Grafana Loki"
+   ],
+   "sub_kind": "log and event analysis",
+   "depth": "mid"
+  },
+  {
+   "name": "Sumo Logic",
+   "aliases": [
+    "SumoLogic"
+   ],
+   "sub_kind": "log and event analysis",
+   "depth": "mid"
+  },
+  {
+   "name": "Riemann",
+   "aliases": [
+    "Riemann monitoring"
+   ],
+   "sub_kind": "log and event analysis",
+   "depth": "deep"
+  },
+  {
+   "name": "Papertrail",
+   "aliases": [
+    "SolarWinds Papertrail"
+   ],
+   "sub_kind": "log and event analysis",
+   "depth": "deep"
+  },
+  {
+   "name": "Loggly",
+   "aliases": [],
+   "sub_kind": "log and event analysis",
+   "depth": "deep"
+  },
+  {
+   "name": "Logz.io",
+   "aliases": [
+    "Logzio"
+   ],
+   "sub_kind": "log and event analysis",
+   "depth": "deep"
+  },
+  {
+   "name": "Humio",
+   "aliases": [
+    "Falcon LogScale",
+    "LogScale"
+   ],
+   "sub_kind": "log and event analysis",
+   "depth": "deep"
+  },
+  {
+   "name": "Seq",
+   "aliases": [
+    "Datalust Seq"
+   ],
+   "sub_kind": "log and event analysis",
+   "depth": "deep"
+  },
+  {
+   "name": "Datadog",
+   "aliases": [
+    "Datadog APM",
+    "DataDog"
+   ],
+   "sub_kind": "tracing and observability platforms",
+   "depth": "common"
+  },
+  {
+   "name": "Dynatrace",
+   "aliases": [
+    "Dynatrace OneAgent"
+   ],
+   "sub_kind": "tracing and observability platforms",
+   "depth": "mid"
+  },
+  {
+   "name": "Jaeger",
+   "aliases": [
+    "Jaeger tracing"
+   ],
+   "sub_kind": "tracing and observability platforms",
+   "depth": "mid"
+  },
+  {
+   "name": "Zipkin",
+   "aliases": [
+    "OpenZipkin"
+   ],
+   "sub_kind": "tracing and observability platforms",
+   "depth": "mid"
+  },
+  {
+   "name": "Honeycomb",
+   "aliases": [
+    "Honeycomb.io"
+   ],
+   "sub_kind": "tracing and observability platforms",
+   "depth": "mid"
+  },
+  {
+   "name": "Grafana Tempo",
+   "aliases": [
+    "Tempo"
+   ],
+   "sub_kind": "tracing and observability platforms",
+   "depth": "deep"
+  },
+  {
+   "name": "Lightstep",
+   "aliases": [
+    "ServiceNow Cloud Observability"
+   ],
+   "sub_kind": "tracing and observability platforms",
+   "depth": "deep"
+  },
+  {
+   "name": "SigNoz",
+   "aliases": [],
+   "sub_kind": "tracing and observability platforms",
+   "depth": "deep"
+  },
+  {
+   "name": "Apache SkyWalking",
+   "aliases": [
+    "SkyWalking"
+   ],
+   "sub_kind": "tracing and observability platforms",
+   "depth": "deep"
+  },
+  {
+   "name": "Instana",
+   "aliases": [
+    "IBM Instana"
+   ],
+   "sub_kind": "tracing and observability platforms",
+   "depth": "deep"
+  },
+  {
+   "name": "Uptrace",
+   "aliases": [],
+   "sub_kind": "tracing and observability platforms",
+   "depth": "deep"
+  },
+  {
+   "name": "Dapper",
+   "aliases": [
+    "Google Dapper"
+   ],
+   "sub_kind": "tracing and observability platforms",
+   "depth": "deep"
+  },
+  {
+   "name": "Pinpoint",
+   "aliases": [
+    "Naver Pinpoint"
+   ],
+   "sub_kind": "tracing and observability platforms",
+   "depth": "deep"
+  },
+  {
+   "name": "New Relic",
+   "aliases": [
+    "NewRelic"
+   ],
+   "sub_kind": "application performance monitoring",
+   "depth": "common"
+  },
+  {
+   "name": "Sentry",
+   "aliases": [
+    "Sentry.io"
+   ],
+   "sub_kind": "application performance monitoring",
+   "depth": "common"
+  },
+  {
+   "name": "AppDynamics",
+   "aliases": [
+    "AppDynamics APM",
+    "AppD"
+   ],
+   "sub_kind": "application performance monitoring",
+   "depth": "mid"
+  },
+  {
+   "name": "Rollbar",
+   "aliases": [],
+   "sub_kind": "application performance monitoring",
+   "depth": "mid"
+  },
+  {
+   "name": "Bugsnag",
+   "aliases": [],
+   "sub_kind": "application performance monitoring",
+   "depth": "mid"
+  },
+  {
+   "name": "Elastic APM",
+   "aliases": [
+    "Elastic Application Performance Monitoring"
+   ],
+   "sub_kind": "application performance monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "Raygun",
+   "aliases": [],
+   "sub_kind": "application performance monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "Scout APM",
+   "aliases": [
+    "Scout"
+   ],
+   "sub_kind": "application performance monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "Stackify",
+   "aliases": [
+    "Stackify Retrace"
+   ],
+   "sub_kind": "application performance monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "Airbrake",
+   "aliases": [],
+   "sub_kind": "application performance monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "Glowroot",
+   "aliases": [],
+   "sub_kind": "application performance monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "Honeybadger",
+   "aliases": [],
+   "sub_kind": "application performance monitoring",
+   "depth": "deep"
+  },
+  {
+   "name": "Monit",
+   "aliases": [
+    "Monit daemon"
+   ],
+   "sub_kind": "host and service watchers",
+   "depth": "mid"
+  },
+  {
+   "name": "Glances",
+   "aliases": [
+    "Glances monitor"
+   ],
+   "sub_kind": "host and service watchers",
+   "depth": "mid"
+  },
+  {
+   "name": "Collectd",
+   "aliases": [
+    "collectd daemon"
+   ],
+   "sub_kind": "host and service watchers",
+   "depth": "mid"
+  },
+  {
+   "name": "Big Brother",
+   "aliases": [
+    "Big Brother monitor",
+    "bbdisplay"
+   ],
+   "sub_kind": "host and service watchers",
+   "depth": "deep"
+  },
+  {
+   "name": "Big Sister",
+   "aliases": [
+    "Big Sister monitor"
+   ],
+   "sub_kind": "host and service watchers",
+   "depth": "deep"
+  },
+  {
+   "name": "Monitorix",
+   "aliases": [],
+   "sub_kind": "host and service watchers",
+   "depth": "deep"
+  },
+  {
+   "name": "Xymon",
+   "aliases": [
+    "Hobbit",
+    "Hobbit monitor"
+   ],
+   "sub_kind": "host and service watchers",
+   "depth": "deep"
+  },
+  {
+   "name": "Hyperic",
+   "aliases": [
+    "Hyperic HQ",
+    "SpringSource Hyperic"
+   ],
+   "sub_kind": "host and service watchers",
+   "depth": "deep"
+  },
+  {
+   "name": "Bluepill",
+   "aliases": [
+    "Blue Pill"
+   ],
+   "sub_kind": "host and service watchers",
+   "depth": "deep"
+  },
+  {
+   "name": "Grafana",
+   "aliases": [
+    "Grafana dashboards"
+   ],
+   "sub_kind": "dashboards",
+   "depth": "common"
+  },
+  {
+   "name": "Kibana",
+   "aliases": [
+    "Kibana dashboard"
+   ],
+   "sub_kind": "dashboards",
+   "depth": "common"
+  },
+  {
+   "name": "Chronograf",
+   "aliases": [],
+   "sub_kind": "dashboards",
+   "depth": "deep"
+  },
+  {
+   "name": "Perses",
+   "aliases": [],
+   "sub_kind": "dashboards",
+   "depth": "deep"
+  }
+ ]
+}

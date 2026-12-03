@@ -1,0 +1,1502 @@
+{
+ "cid": "image-filter",
+ "writer": "claude-sonnet-5-5",
+ "prompt": "Name an image filter",
+ "probe_size": 150,
+ "head_how": "53 probe answers with >= 1000 monthly Wikipedia views",
+ "head": [
+  "Gaussian blur",
+  "Sobel",
+  "Unsharp mask",
+  "Scharr",
+  "Gabor filter",
+  "Savitzky-Golay filter",
+  "Difference of Gaussians",
+  "Canny",
+  "Laplacian of Gaussian",
+  "Bilinear",
+  "Bicubic",
+  "Nearest neighbour",
+  "Lanczos",
+  "Catmull-Rom",
+  "Scale2x",
+  "2xSaI",
+  "Eagle",
+  "Hermite",
+  "Hann window",
+  "Super resolution",
+  "Seam carving",
+  "Floyd-Steinberg",
+  "Ordered dithering",
+  "Blue noise dithering",
+  "Riemersma dithering",
+  "Interleaved gradient noise",
+  "Erosion",
+  "Black hat transform",
+  "Watershed",
+  "Grayscale",
+  "Histogram equalization",
+  "Gamma correction",
+  "Posterize",
+  "CLAHE",
+  "Otsu's method",
+  "Color matrix",
+  "Reinhard tone mapping",
+  "Gray world",
+  "CIELAB transform",
+  "YCbCr transform",
+  "Median filter",
+  "Bilateral filter",
+  "Wiener filter",
+  "Richardson-Lucy",
+  "Kalman filter",
+  "Wavelet denoising",
+  "Despeckle",
+  "Low-pass filter",
+  "Kuwahara",
+  "Butterworth filter",
+  "Chromatic aberration",
+  "Cartoon",
+  "CRT scanlines"
+ ],
+ "head_missing": [
+  "Savitzky-Golay filter",
+  "2xSaI",
+  "Eagle",
+  "Hermite",
+  "Hann window",
+  "Super resolution",
+  "Seam carving",
+  "Blue noise dithering",
+  "Interleaved gradient noise",
+  "Black hat transform",
+  "Watershed",
+  "Grayscale",
+  "Otsu's method",
+  "Reinhard tone mapping",
+  "Gray world",
+  "CIELAB transform",
+  "YCbCr transform",
+  "Richardson-Lucy",
+  "Kalman filter",
+  "Wavelet denoising",
+  "Despeckle",
+  "Low-pass filter",
+  "Chromatic aberration",
+  "Cartoon",
+  "CRT scanlines"
+ ],
+ "share": 0.528,
+ "all_share": 0.407,
+ "probe": [
+  {
+   "name": "Gaussian blur",
+   "aliases": [
+    "gaussian filter",
+    "gaussian smoothing",
+    "gaussian"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "common"
+  },
+  {
+   "name": "Sobel",
+   "aliases": [
+    "sobel filter",
+    "sobel operator"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "common"
+  },
+  {
+   "name": "Box blur",
+   "aliases": [
+    "box filter",
+    "mean filter",
+    "average filter"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "common"
+  },
+  {
+   "name": "Sharpen",
+   "aliases": [
+    "sharpen kernel",
+    "sharpening filter"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "common"
+  },
+  {
+   "name": "Unsharp mask",
+   "aliases": [
+    "unsharp masking",
+    "usm"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "common"
+  },
+  {
+   "name": "Emboss",
+   "aliases": [
+    "emboss filter",
+    "emboss kernel"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "common"
+  },
+  {
+   "name": "Laplacian",
+   "aliases": [
+    "laplacian filter",
+    "laplace operator",
+    "laplacian kernel"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "common"
+  },
+  {
+   "name": "Prewitt",
+   "aliases": [
+    "prewitt operator",
+    "prewitt filter"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "mid"
+  },
+  {
+   "name": "Scharr",
+   "aliases": [
+    "scharr operator",
+    "scharr filter"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "mid"
+  },
+  {
+   "name": "Motion blur",
+   "aliases": [
+    "motion blur kernel"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "mid"
+  },
+  {
+   "name": "Kirsch",
+   "aliases": [
+    "kirsch operator",
+    "kirsch compass"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "deep"
+  },
+  {
+   "name": "Robinson compass",
+   "aliases": [
+    "robinson operator",
+    "robinson compass mask"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "deep"
+  },
+  {
+   "name": "Gabor filter",
+   "aliases": [
+    "gabor",
+    "gabor kernel"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "deep"
+  },
+  {
+   "name": "Savitzky-Golay filter",
+   "aliases": [
+    "savgol",
+    "savitzky golay"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "deep"
+  },
+  {
+   "name": "Difference of Gaussians",
+   "aliases": [
+    "dog",
+    "dog filter"
+   ],
+   "sub_kind": "convolution kernels",
+   "depth": "mid"
+  },
+  {
+   "name": "Canny",
+   "aliases": [
+    "canny edge detector",
+    "canny edge detection",
+    "canny filter"
+   ],
+   "sub_kind": "edge detectors",
+   "depth": "common"
+  },
+  {
+   "name": "Roberts cross",
+   "aliases": [
+    "roberts operator",
+    "roberts filter"
+   ],
+   "sub_kind": "edge detectors",
+   "depth": "mid"
+  },
+  {
+   "name": "Laplacian of Gaussian",
+   "aliases": [
+    "log filter",
+    "mexican hat",
+    "laplace of gaussian"
+   ],
+   "sub_kind": "edge detectors",
+   "depth": "mid"
+  },
+  {
+   "name": "Marr-Hildreth",
+   "aliases": [
+    "marr hildreth",
+    "marr-hildreth edge detector"
+   ],
+   "sub_kind": "edge detectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Frei-Chen",
+   "aliases": [
+    "frei chen",
+    "frei-chen operator"
+   ],
+   "sub_kind": "edge detectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Holistically-nested edge detection",
+   "aliases": [
+    "hed",
+    "hed edge detector"
+   ],
+   "sub_kind": "edge detectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Harris corner detector",
+   "aliases": [
+    "harris",
+    "harris corner",
+    "harris detector"
+   ],
+   "sub_kind": "edge detectors",
+   "depth": "mid"
+  },
+  {
+   "name": "Sobel-Feldman",
+   "aliases": [
+    "sobel feldman operator",
+    "sobel-feldman operator"
+   ],
+   "sub_kind": "edge detectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Difference of Gaussians edge detection",
+   "aliases": [
+    "dog edge detector",
+    "xdog"
+   ],
+   "sub_kind": "edge detectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Shen-Castan",
+   "aliases": [
+    "shen castan filter",
+    "iseF"
+   ],
+   "sub_kind": "edge detectors",
+   "depth": "deep"
+  },
+  {
+   "name": "Bilinear",
+   "aliases": [
+    "bilinear interpolation",
+    "bilinear filter",
+    "bilinear scaling"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "common"
+  },
+  {
+   "name": "Bicubic",
+   "aliases": [
+    "bicubic interpolation",
+    "bicubic filter",
+    "bicubic scaling"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "common"
+  },
+  {
+   "name": "Nearest neighbour",
+   "aliases": [
+    "nearest neighbor",
+    "nearest-neighbor",
+    "nearest-neighbour interpolation",
+    "point sampling"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "common"
+  },
+  {
+   "name": "Lanczos",
+   "aliases": [
+    "lanczos resampling",
+    "lanczos3",
+    "lanczos filter",
+    "lanczos-3"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "common"
+  },
+  {
+   "name": "Mitchell-Netravali",
+   "aliases": [
+    "mitchell filter",
+    "mitchell netravali",
+    "mitchell"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "mid"
+  },
+  {
+   "name": "Catmull-Rom",
+   "aliases": [
+    "catmull rom",
+    "catmull-rom spline",
+    "catmullrom"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "mid"
+  },
+  {
+   "name": "xBR",
+   "aliases": [
+    "xbr scaler",
+    "xbrz",
+    "xbr filter"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "mid"
+  },
+  {
+   "name": "hq2x",
+   "aliases": [
+    "hqx",
+    "hq3x",
+    "hq4x"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "mid"
+  },
+  {
+   "name": "Scale2x",
+   "aliases": [
+    "scale2x",
+    "scale3x",
+    "eagle2x",
+    "advmame2x"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "mid"
+  },
+  {
+   "name": "2xSaI",
+   "aliases": [
+    "super eagle",
+    "supereagle",
+    "super 2xsai",
+    "sai"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "deep"
+  },
+  {
+   "name": "Eagle",
+   "aliases": [
+    "eagle scaling",
+    "eagle algorithm"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "deep"
+  },
+  {
+   "name": "Hermite",
+   "aliases": [
+    "hermite filter",
+    "hermite interpolation"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "deep"
+  },
+  {
+   "name": "Hann window",
+   "aliases": [
+    "hanning",
+    "hann filter",
+    "hann"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "deep"
+  },
+  {
+   "name": "Lanczos-2",
+   "aliases": [
+    "lanczos2"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "deep"
+  },
+  {
+   "name": "Area averaging",
+   "aliases": [
+    "inter_area",
+    "pixel area relation",
+    "area resampling"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "deep"
+  },
+  {
+   "name": "Kaiser filter",
+   "aliases": [
+    "kaiser window",
+    "kaiser resampling"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "deep"
+  },
+  {
+   "name": "Super resolution",
+   "aliases": [
+    "esrgan",
+    "waifu2x",
+    "real-esrgan"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "deep"
+  },
+  {
+   "name": "Seam carving",
+   "aliases": [
+    "content-aware scaling",
+    "seam carve"
+   ],
+   "sub_kind": "resampling and scaling",
+   "depth": "deep"
+  },
+  {
+   "name": "Floyd-Steinberg",
+   "aliases": [
+    "floyd steinberg",
+    "floyd-steinberg dithering",
+    "fs dithering"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "common"
+  },
+  {
+   "name": "Ordered dithering",
+   "aliases": [
+    "bayer dithering",
+    "bayer matrix",
+    "bayer ordered dithering",
+    "bayer"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "common"
+  },
+  {
+   "name": "Atkinson",
+   "aliases": [
+    "atkinson dithering",
+    "atkinson dither"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "mid"
+  },
+  {
+   "name": "Error diffusion",
+   "aliases": [
+    "error-diffusion dithering"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "mid"
+  },
+  {
+   "name": "Halftone",
+   "aliases": [
+    "halftoning",
+    "halftone screen"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "common"
+  },
+  {
+   "name": "Jarvis-Judice-Ninke",
+   "aliases": [
+    "jarvis dithering",
+    "jjn",
+    "jarvis judice ninke"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "deep"
+  },
+  {
+   "name": "Stucki",
+   "aliases": [
+    "stucki dithering",
+    "stucki dither"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "deep"
+  },
+  {
+   "name": "Burkes",
+   "aliases": [
+    "burkes dithering",
+    "burkes dither"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "deep"
+  },
+  {
+   "name": "Sierra",
+   "aliases": [
+    "sierra dithering",
+    "sierra lite",
+    "sierra-3",
+    "two-row sierra"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "deep"
+  },
+  {
+   "name": "Blue noise dithering",
+   "aliases": [
+    "blue noise",
+    "void and cluster",
+    "void-and-cluster"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "deep"
+  },
+  {
+   "name": "Riemersma dithering",
+   "aliases": [
+    "riemersma",
+    "hilbert curve dithering"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "deep"
+  },
+  {
+   "name": "Random dithering",
+   "aliases": [
+    "white noise dithering",
+    "random dither"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "deep"
+  },
+  {
+   "name": "Interleaved gradient noise",
+   "aliases": [
+    "ign",
+    "interleaved gradient"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "deep"
+  },
+  {
+   "name": "Ostromoukhov",
+   "aliases": [
+    "ostromoukhov dithering",
+    "variable-coefficient error diffusion"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "deep"
+  },
+  {
+   "name": "Clustered-dot dithering",
+   "aliases": [
+    "clustered dot",
+    "cluster dot halftone",
+    "amplitude modulated halftone"
+   ],
+   "sub_kind": "dithering and halftoning",
+   "depth": "deep"
+  },
+  {
+   "name": "Erosion",
+   "aliases": [
+    "erode",
+    "morphological erosion"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "common"
+  },
+  {
+   "name": "Dilation",
+   "aliases": [
+    "dilate",
+    "morphological dilation"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "common"
+  },
+  {
+   "name": "Opening",
+   "aliases": [
+    "morphological opening",
+    "open operator"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "mid"
+  },
+  {
+   "name": "Closing",
+   "aliases": [
+    "morphological closing",
+    "close operator"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "mid"
+  },
+  {
+   "name": "Top-hat transform",
+   "aliases": [
+    "top hat",
+    "tophat",
+    "white top-hat"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "mid"
+  },
+  {
+   "name": "Morphological gradient",
+   "aliases": [
+    "morph gradient",
+    "beucher gradient"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "mid"
+  },
+  {
+   "name": "Black hat transform",
+   "aliases": [
+    "black hat",
+    "blackhat",
+    "bottom-hat"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "deep"
+  },
+  {
+   "name": "Hit-or-miss transform",
+   "aliases": [
+    "hit or miss",
+    "hit-and-miss"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "deep"
+  },
+  {
+   "name": "Skeletonization",
+   "aliases": [
+    "thinning",
+    "zhang-suen",
+    "skeleton",
+    "zhang suen"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "deep"
+  },
+  {
+   "name": "Watershed",
+   "aliases": [
+    "watershed transform",
+    "watershed segmentation"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "deep"
+  },
+  {
+   "name": "Morphological reconstruction",
+   "aliases": [
+    "geodesic reconstruction",
+    "reconstruction by dilation"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "deep"
+  },
+  {
+   "name": "Distance transform",
+   "aliases": [
+    "euclidean distance transform",
+    "chamfer distance"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "deep"
+  },
+  {
+   "name": "Convex hull filter",
+   "aliases": [
+    "morphological convex hull"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "deep"
+  },
+  {
+   "name": "Area opening",
+   "aliases": [
+    "area closing",
+    "attribute opening"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "deep"
+  },
+  {
+   "name": "Pruning",
+   "aliases": [
+    "morphological pruning",
+    "spur removal"
+   ],
+   "sub_kind": "morphological operators",
+   "depth": "deep"
+  },
+  {
+   "name": "Grayscale",
+   "aliases": [
+    "greyscale",
+    "grayscale luminance",
+    "black and white",
+    "desaturate"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "common"
+  },
+  {
+   "name": "Sepia",
+   "aliases": [
+    "sepia tone",
+    "sepia filter"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "common"
+  },
+  {
+   "name": "Invert",
+   "aliases": [
+    "negative",
+    "color inversion",
+    "invert colors"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "common"
+  },
+  {
+   "name": "Histogram equalization",
+   "aliases": [
+    "histogram equalisation",
+    "hist eq",
+    "equalize",
+    "equalise"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "common"
+  },
+  {
+   "name": "Gamma correction",
+   "aliases": [
+    "gamma",
+    "gamma adjustment"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "common"
+  },
+  {
+   "name": "Posterize",
+   "aliases": [
+    "posterise",
+    "posterization",
+    "posterisation"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "common"
+  },
+  {
+   "name": "Solarize",
+   "aliases": [
+    "solarise",
+    "solarization",
+    "solarisation"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "mid"
+  },
+  {
+   "name": "CLAHE",
+   "aliases": [
+    "contrast limited adaptive histogram equalization",
+    "adaptive histogram equalization",
+    "ahe"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "mid"
+  },
+  {
+   "name": "Threshold",
+   "aliases": [
+    "binarize",
+    "binary threshold",
+    "thresholding"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "common"
+  },
+  {
+   "name": "Otsu's method",
+   "aliases": [
+    "otsu",
+    "otsu threshold",
+    "otsu thresholding"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "mid"
+  },
+  {
+   "name": "Duotone",
+   "aliases": [
+    "duotone effect",
+    "duotone filter"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "mid"
+  },
+  {
+   "name": "Levels",
+   "aliases": [
+    "levels adjustment",
+    "auto levels"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "mid"
+  },
+  {
+   "name": "Curves",
+   "aliases": [
+    "tone curve",
+    "curves adjustment"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "mid"
+  },
+  {
+   "name": "HSV transform",
+   "aliases": [
+    "rgb to hsv",
+    "hsl",
+    "hue saturation"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "mid"
+  },
+  {
+   "name": "Color matrix",
+   "aliases": [
+    "feColorMatrix",
+    "colour matrix",
+    "color matrix filter"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "mid"
+  },
+  {
+   "name": "Sauvola thresholding",
+   "aliases": [
+    "sauvola",
+    "niblack",
+    "adaptive threshold"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "deep"
+  },
+  {
+   "name": "Retinex",
+   "aliases": [
+    "multiscale retinex",
+    "msrcr",
+    "ssr retinex"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "deep"
+  },
+  {
+   "name": "Reinhard tone mapping",
+   "aliases": [
+    "reinhard",
+    "reinhard operator",
+    "tone mapping"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "deep"
+  },
+  {
+   "name": "Histogram matching",
+   "aliases": [
+    "histogram specification",
+    "histogram specification matching"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "deep"
+  },
+  {
+   "name": "Gray world",
+   "aliases": [
+    "gray world assumption",
+    "white balance",
+    "grey world"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "deep"
+  },
+  {
+   "name": "CIELAB transform",
+   "aliases": [
+    "lab color",
+    "cie lab",
+    "rgb to lab"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "deep"
+  },
+  {
+   "name": "YCbCr transform",
+   "aliases": [
+    "ycbcr",
+    "rgb to ycbcr",
+    "yuv"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "deep"
+  },
+  {
+   "name": "ACES tone mapping",
+   "aliases": [
+    "aces filmic",
+    "aces",
+    "hable filmic",
+    "uncharted 2 tone mapping"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "deep"
+  },
+  {
+   "name": "Bradford transform",
+   "aliases": [
+    "bradford adaptation",
+    "chromatic adaptation"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "deep"
+  },
+  {
+   "name": "Vibrance",
+   "aliases": [
+    "vibrance adjustment"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "deep"
+  },
+  {
+   "name": "Color quantization",
+   "aliases": [
+    "median cut",
+    "octree quantization",
+    "k-means quantization"
+   ],
+   "sub_kind": "colour and tone",
+   "depth": "deep"
+  },
+  {
+   "name": "Median filter",
+   "aliases": [
+    "median blur",
+    "median filtering",
+    "median"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "common"
+  },
+  {
+   "name": "Bilateral filter",
+   "aliases": [
+    "bilateral",
+    "bilateral blur",
+    "bilateral filtering"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "mid"
+  },
+  {
+   "name": "Non-local means",
+   "aliases": [
+    "nlm",
+    "non local means",
+    "nl-means"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "mid"
+  },
+  {
+   "name": "Wiener filter",
+   "aliases": [
+    "wiener deconvolution",
+    "wiener"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "mid"
+  },
+  {
+   "name": "Anisotropic diffusion",
+   "aliases": [
+    "perona-malik",
+    "perona malik",
+    "perona-malik diffusion"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "BM3D",
+   "aliases": [
+    "block-matching 3d",
+    "block matching and 3d filtering"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "Guided filter",
+   "aliases": [
+    "guided image filter",
+    "he guided filter"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "Total variation denoising",
+   "aliases": [
+    "tv denoising",
+    "rudin-osher-fatemi",
+    "rof model"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "Richardson-Lucy",
+   "aliases": [
+    "richardson lucy deconvolution",
+    "lucy-richardson",
+    "richardson-lucy deconvolution"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "Kalman filter",
+   "aliases": [
+    "kalman"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "mid"
+  },
+  {
+   "name": "Wavelet denoising",
+   "aliases": [
+    "wavelet shrinkage",
+    "visushrink",
+    "bayesshrink"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "Despeckle",
+   "aliases": [
+    "despeckle filter",
+    "lee filter",
+    "frost filter"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "Alpha-trimmed mean",
+   "aliases": [
+    "alpha trimmed mean filter",
+    "trimmed mean filter"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "Gaussian mixture denoising",
+   "aliases": [
+    "epll",
+    "expected patch log likelihood"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "Rolling guidance filter",
+   "aliases": [
+    "rolling guidance"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "Domain transform filter",
+   "aliases": [
+    "recursive filter",
+    "edge-preserving domain transform"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "Mean shift filtering",
+   "aliases": [
+    "mean shift",
+    "meanshift"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "Weighted median filter",
+   "aliases": [
+    "weighted median"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "Noise2Noise",
+   "aliases": [
+    "noise2void",
+    "n2n"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "Adaptive median filter",
+   "aliases": [
+    "adaptive median"
+   ],
+   "sub_kind": "denoising and smoothing",
+   "depth": "deep"
+  },
+  {
+   "name": "Pixelate",
+   "aliases": [
+    "pixelation",
+    "pixelize",
+    "pixelise"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "common"
+  },
+  {
+   "name": "Mosaic",
+   "aliases": [
+    "mosaic filter",
+    "mosaic effect"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "common"
+  },
+  {
+   "name": "Vignette",
+   "aliases": [
+    "vignetting",
+    "vignette effect"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "common"
+  },
+  {
+   "name": "Oil paint",
+   "aliases": [
+    "oil painting",
+    "oilify",
+    "oil paint effect"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "mid"
+  },
+  {
+   "name": "High-pass filter",
+   "aliases": [
+    "high pass",
+    "highpass"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "mid"
+  },
+  {
+   "name": "Low-pass filter",
+   "aliases": [
+    "low pass",
+    "lowpass"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "mid"
+  },
+  {
+   "name": "Kuwahara",
+   "aliases": [
+    "kuwahara filter",
+    "anisotropic kuwahara",
+    "generalized kuwahara"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "mid"
+  },
+  {
+   "name": "Butterworth filter",
+   "aliases": [
+    "butterworth",
+    "butterworth high-pass",
+    "butterworth low-pass"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "Bloom",
+   "aliases": [
+    "glow",
+    "bloom effect",
+    "gaussian bloom"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "mid"
+  },
+  {
+   "name": "Chromatic aberration",
+   "aliases": [
+    "chromatic aberration effect",
+    "rgb split"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "mid"
+  },
+  {
+   "name": "Film grain",
+   "aliases": [
+    "grain",
+    "film grain effect"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "mid"
+  },
+  {
+   "name": "Tilt-shift",
+   "aliases": [
+    "tilt shift",
+    "miniature effect"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "mid"
+  },
+  {
+   "name": "Lens blur",
+   "aliases": [
+    "bokeh blur",
+    "bokeh",
+    "depth of field blur"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "mid"
+  },
+  {
+   "name": "Radial blur",
+   "aliases": [
+    "zoom blur",
+    "spin blur"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "mid"
+  },
+  {
+   "name": "Swirl",
+   "aliases": [
+    "twirl",
+    "swirl distortion",
+    "whirl"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "Ideal low-pass filter",
+   "aliases": [
+    "ideal lowpass",
+    "ilpf"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "Homomorphic filter",
+   "aliases": [
+    "homomorphic filtering"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "Notch filter",
+   "aliases": [
+    "notch reject filter",
+    "band reject"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "Gaussian high-pass",
+   "aliases": [
+    "gaussian highpass",
+    "ghpf"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "Halation",
+   "aliases": [
+    "halation effect"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "Cartoon",
+   "aliases": [
+    "toon shading",
+    "cel shading",
+    "cartoonify"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "mid"
+  },
+  {
+   "name": "Crystallize",
+   "aliases": [
+    "voronoi mosaic",
+    "crystallise"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "CRT scanlines",
+   "aliases": [
+    "scanlines",
+    "crt filter",
+    "crt-royale",
+    "crt-geom"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "Charcoal",
+   "aliases": [
+    "charcoal effect",
+    "charcoal sketch"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "Gaussian pyramid",
+   "aliases": [
+    "laplacian pyramid",
+    "image pyramid"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "Displacement map",
+   "aliases": [
+    "fedisplacementmap",
+    "displacement filter"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "feGaussianBlur",
+   "aliases": [
+    "svg gaussian blur"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "feMorphology",
+   "aliases": [
+    "svg morphology"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "feTurbulence",
+   "aliases": [
+    "svg turbulence",
+    "perlin turbulence filter"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "feConvolveMatrix",
+   "aliases": [
+    "svg convolve matrix"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  },
+  {
+   "name": "feDropShadow",
+   "aliases": [
+    "svg drop shadow"
+   ],
+   "sub_kind": "frequency-domain and photo effects",
+   "depth": "deep"
+  }
+ ]
+}
