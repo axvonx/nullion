@@ -36,6 +36,44 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     undefined, NaN, void, the empty string, negative zero) and the erased (unsaved documents, dropped tables, closed
     tabs). Earlier framings still open: dreams as residue of the day's answers, an afterlife for dead tech, a resort,
     undefined behaviour.
+  - *How things get here (WIP lore, 2026-12-03):* a bit is overwritten, the cost is paid as heat, the heat sinks
+    (the realm is the bottom of every heat sink) and settles as a warm zero. Zeros are the soil; what grows from them
+    is a reconstruction of what was erased, usually right, sometimes wrong. Zeroed data, reaped processes and paged-out
+    pages all land here (owner's ideas), so a critter REAPED! in today's daily could turn up the same day. The project's
+    own cut props and old setpiece versions can retire here too.
+  - *What we see:* the Zero Page is the bedrock (one shared page of zeros, so every blank patch of ground is the same
+    tile; also a candidate layer, owner) and copy-on-write COWs graze on it, splitting in two when touched. Every
+    machine's null is the same place, so this is the commons where all machines meet: a quarter per architecture and
+    era. Residents trade by swapping; nothing is spent. PID 0, the idle task, runs the place. Residents are retired,
+    never waiting to go back, or the exit turns cruel.
+  - *Why we are here:* the player is a stack frame with a return address, the only thing here with somewhere to go
+    back to. Looking is free, since only erasure costs. Summoning the limit is `return`: popping the frame is the
+    erasure and the black hole is the stack unwinding. **Undecided:** whether each answer calls its subject back into
+    the scene ("a thing is lost only when nothing refers to it"), which would give prompts a job in a stroll.
+  - *Inversion:* what removes things upstairs brings them in here. PAGED OUT! is an entity's **intro** animation
+    (owner); idea: play the upstairs exit backwards, stamp first, entity assembling under it. Other inversions:
+    predators become staff (the reaper drives the shuttle, the out-of-memory killer is a concierge, the garbage
+    collector runs lost property), the watchdog is asleep at the gate (no timer), the commonest answers are the
+    crowds and the rare ones hermits, animations play forward then back.
+  - *Forms (decided, owner, 2026-12-03):* an upstairs entity that lands here has forms, e.g. a Kernel bot with a rarer
+    Reaped form; not every arrival is paged out. The form is how it arrived and how settled it is: paged out (common;
+    dozing day visitors who may be called back), reaped (permanent residents), killed (frozen mid-gesture), core
+    dumped (arrived with luggage), zombie (waiting at the gate, uncollected), leaked (wandered in, unknown to anyone).
+  - *Corruption is its own rare event (owner), not a form:* weather, e.g. a cosmic-ray shower crossing a region, during
+    which entities in view go wrong and can be logged. Looks to draw from: bit-flipped, inverted palette,
+    endian-swapped (back to front), torn write (half one entity, half another), truncated, off-by-one (rows shifted),
+    dangling (translucent; a double free is twins), mojibake (garbled name), stale (an older draft of the art). Most
+    are a filter over a snapshot of the entity. Other happenings: a page-in call (dozers leave with PAGED IN!),
+    defrag (a settlement slides into tidy rows), backup night (everything doubles), the collector's census, a leap
+    second. The event-day system (`docs/events.md`) could carry them.
+  - *Field Manual: three volumes (decided, owner, 2026-12-03):* Daily, Endless and The Nulland Void, on a shelf; the
+    book opens to the volume of the mode being played and zooms out to the shelf. This replaces the "Show Endless
+    creatures" toggle and the lettered supplement chapters (`docs/field-manual.md`). One registry underneath: a volume
+    is a view of one stack's chapters; the Endless volume holds all 29, and a sighting in either mode counts for both.
+    Each volume shows its own rarity figure (% of days, % of runs). Volume III's spine stays blank until unlocked;
+    its tags could all be section 0 (`KERNEL-BOT(0)`). In Volume III, **natives** (the falsy family, COWs, PID 0) get
+    full written pages and **arrivals** get a slim card that points to the upstairs page and collects form stamps; a
+    form's prose is one line for the whole realm, never one per entity (the writing backlog is already 279 items).
   - *The exit:* summoning the limit is the one irreversible act down here. A black hole flies in (position varies),
     pulls everything into orbit and absorbs it, entities first and setpieces last, then opens into the Endless finale
     with its own message ("Nothing was lost." is a candidate). It must read as waking or paying the bill, not as

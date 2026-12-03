@@ -180,6 +180,10 @@ The approved `writing/manual/**/*.md` entries (names, blurbs, notes) are scaffol
 
 ## The Endless edition
 
+**Superseded in part (owner, 2026-12-03):** the manual becomes three volumes (Daily, Endless, The Nulland Void), so
+the toggle and the lettered supplement chapters below are no longer the plan. The decision and its rules are pinned in
+`docs/decisions.md` ("True Endless: name, fiction and shape"); rewrite this section when the volumes are designed.
+
 - **Already in debug builds (2026-12-03):** `bookChapters` in `src/game/manual-book.ts` lays out the Endless edition's
   chapters (numbers in `ENDLESS_CHAPTER_NO`, in stack order), so every page, drafts included, can be opened. The
   production book stays Daily-only until the rest of this section ships (ROADMAP.md, Milestone 3).
