@@ -284,6 +284,9 @@ async function boot() {
         endlessDebugMode = 'endless';
         teleport = false;
         await startDay(true);
+        // The finale's run is a played run: arriving from scroll-only mode (or with the scroll setting on), the wheel
+        // must not move the camera while it plays.
+        hud.setScrollMode(false);
         // Procedurally fill the Endless run quickly with real bank answers up to the Landauer circle center.
         const maxSteps = 180;
         let simNow = clock() - maxSteps * (READ_MS + 1);

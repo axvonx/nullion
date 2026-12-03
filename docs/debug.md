@@ -16,6 +16,11 @@ screenshots of the old surfaces and the B × D hybrid prototypes, is in `.lavish
   in `main.ts`), and the UI says so instead of surprising you.
 - **`src/debug/demos.ts`**: the demos (tier dives, sink, sample day, end card, watchdog, glitch lines, table check),
   playing real answers from the live game's prompts.
+- **`src/debug/scroll-finale.ts`**: scrolling to the bottom of Endless in scroll-only mode plays the Singularity finale
+  the way the Events button does (`playFinale` in `entries.ts`: a simulated run of real bank answers, so the end card
+  has frames and answers). Toggle: Events → "Scrolling to the end of Endless plays the finale" (on by default; stored
+  in `nullion.debug.scrollFinale`). Needed because the scroll stops at 2,560 frames, short of the hole's centre
+  (2,562), and scroll-only mode never runs the answering loop that starts the finale in play.
 - **`src/debug/inspector.ts` + `.css`**: the view. Status line, pins, one search, tabs. **Now** shows every change
   from the defaults as chips (✕ reverts one), Revert all, ⧉ Link, then your pins as full rows.
 - **`src/debug/menu.ts`**: mounts it all (and the debug-only player icon and menu). `DebugHooks` is what `main.ts`

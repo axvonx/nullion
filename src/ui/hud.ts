@@ -840,6 +840,11 @@ ${REVEAL_HTML}`;
     wrap.append(rc);
   }
 
+  /** Whether scrolling moves the camera (scroll-only mode), not answers. */
+  get isScrollMode(): boolean {
+    return this.scrollMode;
+  }
+
   setScrollMode(on: boolean) {
     this.scrollMode = on;
     this.root.classList.toggle('scroll-mode', on);

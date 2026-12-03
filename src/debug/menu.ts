@@ -14,7 +14,8 @@ import { PlayerMenu, type PlayerProfile } from '../ui/player-menu';
 import { sampleExtras, sampleProfile } from './player-sample';
 import { enforce } from '../core/enforce';
 import { makeDemos } from './demos';
-import { DEFAULT_PINS, debugEntries, statusLine } from './entries';
+import { DEFAULT_PINS, debugEntries, playFinale, statusLine } from './entries';
+import { scrollFinale } from './scroll-finale';
 import { mountInspector } from './inspector';
 import { Registry } from './registry';
 
@@ -50,6 +51,13 @@ export function mountDebugMenu(h: DebugHooks) {
   };
   reg.add(...debugEntries(h, demos, ui)).seal(DEFAULT_PINS);
   const inspector = mountInspector(reg, { status: () => statusLine(h), copy: ui.copy });
+
+  // Scrolling to the bottom of Endless in scroll-only mode plays the finale (toggle in Events; scroll-finale.ts).
+  scrollFinale.watch({
+    depth: () => h.scene.displayDepth,
+    active: () => h.hud.isScrollMode && h.game().mode === 'endless',
+    play: () => playFinale(h, demos, ui),
+  });
 
   // Anything that changes a control's value outside the inspector (a restart, the game, another tab) refreshes it.
   settings.subscribe(() => reg.changed());

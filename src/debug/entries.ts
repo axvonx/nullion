@@ -9,6 +9,7 @@ import { BANK_LABEL, VERSION_LABEL } from '../version';
 import { GLITCH_LINES, TABLE_CHECK_ANIMS, type Demos } from './demos';
 import type { DebugHooks, StackChoice } from './menu';
 import { playerMode } from './player-mode';
+import { scrollFinale } from './scroll-finale';
 import { quipPanel } from './quip-panel';
 import type { Entry } from './registry';
 
@@ -30,6 +31,21 @@ const plain = (line: string) => line.replace(/\{[a-z]+:([^|}]*)[^}]*\}/g, '$1').
 const clip = (s: string, n: number) => (s.length > n ? `${s.slice(0, n - 1)}…` : s);
 
 const opts = <T extends string>(ids: readonly T[], label: (id: T) => string) => Object.fromEntries(ids.map((id) => [id, label(id)])) as Record<T, string>;
+
+/**
+ * The Singularity finale as the Events button plays it: a simulated Endless run of real bank answers down to the
+ * Landauer hole, in player mode (no debug UI until the end card has finished rendering). Also what scrolling to the
+ * end of Endless plays (`scroll-finale.ts`).
+ */
+export function playFinale(h: DebugHooks, demos: Demos, ui: InspectorUi): void {
+  ui.close();
+  demos.cancel();
+  const done = playerMode.enter();
+  h.triggerSingularity({ onCardRendered: done }).catch((err: unknown) => {
+    done();
+    throw err;
+  });
+}
 
 /** A one-line summary of where the game is: the inspector's status line. */
 export function statusLine(h: DebugHooks): string {
@@ -226,16 +242,17 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
       label: 'Singularity finale',
       kind: 'action',
       keywords: 'landauer limit endless black hole',
-      run: () => {
-        ui.close();
-        demos.cancel();
-        // Player mode: no debug UI until the end card has finished rendering.
-        const done = playerMode.enter();
-        h.triggerSingularity({ onCardRendered: done }).catch((err: unknown) => {
-          done();
-          throw err;
-        });
-      },
+      run: () => playFinale(h, demos, ui),
+    },
+    {
+      id: 'events.scrollFinale',
+      group: 'Events',
+      label: 'Scrolling to the end of Endless plays the finale',
+      kind: 'toggle',
+      keywords: 'singularity landauer limit scroll-only bottom black hole',
+      get: () => scrollFinale.isOn(),
+      set: (v) => scrollFinale.set(v),
+      default: true,
     },
     {
       id: 'events.playerMode',
