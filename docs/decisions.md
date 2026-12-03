@@ -66,14 +66,24 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     are a filter over a snapshot of the entity. Other happenings: a page-in call (dozers leave with PAGED IN!),
     defrag (a settlement slides into tidy rows), backup night (everything doubles), the collector's census, a leap
     second. The event-day system (`docs/events.md`) could carry them.
-  - *Field Manual: three volumes (decided, owner, 2026-12-03):* Daily, Endless and The Nulland Void, on a shelf; the
-    book opens to the volume of the mode being played and zooms out to the shelf. This replaces the "Show Endless
-    creatures" toggle and the lettered supplement chapters (`docs/field-manual.md`). One registry underneath: a volume
-    is a view of one stack's chapters; the Endless volume holds all 29, and a sighting in either mode counts for both.
-    Each volume shows its own rarity figure (% of days, % of runs). Volume III's spine stays blank until unlocked;
-    its tags could all be section 0 (`KERNEL-BOT(0)`). In Volume III, **natives** (the falsy family, COWs, PID 0) get
-    full written pages and **arrivals** get a slim card that points to the upstairs page and collects form stamps; a
-    form's prose is one line for the whole realm, never one per entity (the writing backlog is already 279 items).
+  - *Field Manual: three volumes (decided, owner, 2026-12-03; can be built before any Nulland Void work):* Daily,
+    Endless and The Nulland Void, on a shelf. One registry underneath, and **every entry has one home volume**:
+    Volume I holds anything that appears in a Daily layer (about 200 of today's 385 entries), Volume II only what
+    lives in the 19 Endless-only layers (185), Volume III the Void's natives and arrival cards. This is the book's
+    existing rule (home is the shallowest Daily chapter, deeper chapters get cross-listed stubs) applied one level up;
+    an "Endless volume of all 29 chapters" was dropped because about 200 pages would sit in two volumes. Volume II
+    keeps all 29 chapter tabs so the stack reads in order, its Daily chapters holding stubs that jump to Volume I, and
+    the lettered chapter numbers (`0a`, `2b`) stay; only the "Show Endless creatures" toggle is superseded. The book
+    opens to the page for the layer the player is at, in whichever volume holds it, and zooms out to the shelf. Each
+    volume shows its own rarity figure (% of days, % of runs). Volume III's spine stays blank until unlocked; its
+    tags could all be section 0 (`KERNEL-BOT(0)`).
+  - *Habitat strip (decided, owner, 2026-12-03):* a page shows only its own volume's strip (10 cells in Volume I,
+    the full 29 in Volume II), replacing today's stacked Daily, Endless-only and Void rows. A small I · II · III
+    spine mark lights where the entity also appears and jumps to its page, stub or card there. Volume III's strip
+    has one cell per region, lit if the entity is in any of its layers, so a new layer never widens it.
+  - *Volume III's pages:* **natives** (the falsy family, COWs, PID 0) get full written pages and **arrivals** get a
+    slim card that points to the upstairs page and collects form stamps; a form's prose is one line for the whole
+    realm, never one per entity (the writing backlog is already 279 items).
   - *The exit:* summoning the limit is the one irreversible act down here. A black hole flies in (position varies),
     pulls everything into orbit and absorbs it, entities first and setpieces last, then opens into the Endless finale
     with its own message ("Nothing was lost." is a candidate). It must read as waking or paying the bill, not as

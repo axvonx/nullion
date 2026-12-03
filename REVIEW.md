@@ -54,7 +54,8 @@ proposed name as a write-in. Named entities get draft Field Manual pages from `p
 
 - **True Endless's name (2026-12-03):** working names agreed: the Nulland Void, nicknamed Nothing, with
   Nulltopia as its main region. Also agreed: it is a stroll, arrivals have forms,
-  corruption is a rare event, and the Field Manual becomes three volumes. Still open: the copy lines, whether an
+  corruption is a rare event, and the Field Manual becomes three volumes (one home volume per
+  entry, one habitat strip per page), which can be built first. Still open: the copy lines, whether an
   answer calls its subject into the scene, and which lore threads to keep. All of it is pinned in `docs/decisions.md` ("True Endless: name, fiction and shape").
 
 - **Setpieces (2026-12-02):** the reworks run in batches (`docs/art-style.md`, "Setpieces"); look at each batch in

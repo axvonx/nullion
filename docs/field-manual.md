@@ -181,7 +181,8 @@ The approved `writing/manual/**/*.md` entries (names, blurbs, notes) are scaffol
 ## The Endless edition
 
 **Superseded in part (owner, 2026-12-03):** the manual becomes three volumes (Daily, Endless, The Nulland Void), so
-the toggle and the lettered supplement chapters below are no longer the plan. The decision and its rules are pinned in
+the toggle below is no longer the plan; the lettered chapter numbers stay. Every entry has one home volume, and a
+page shows only its own volume's habitat strip with a spine mark for the others. The decisions are pinned in
 `docs/decisions.md` ("True Endless: name, fiction and shape"); rewrite this section when the volumes are designed.
 
 - **Already in debug builds (2026-12-03):** `bookChapters` in `src/game/manual-book.ts` lays out the Endless edition's
