@@ -1,0 +1,740 @@
+{
+ "decimal64": [
+  [
+   "decimal64",
+   null
+  ],
+  [
+   "ieee 754 decimal64",
+   null
+  ],
+  [
+   "dec64",
+   "decimal"
+  ]
+ ],
+ "VAX H_floating": [
+  [
+   "h-floating",
+   "vax"
+  ],
+  [
+   "vax h_floating",
+   null
+  ]
+ ],
+ "Unum type II": [
+  [
+   "unum type ii",
+   null
+  ],
+  [
+   "type ii unum",
+   null
+  ],
+  [
+   "unum type 2",
+   null
+  ]
+ ],
+ "binary16": [
+  [
+   "binary16",
+   null
+  ],
+  [
+   "fp16",
+   null
+  ],
+  [
+   "half precision",
+   "floating"
+  ],
+  [
+   "ieee half",
+   null
+  ]
+ ],
+ "MXFP4": [
+  [
+   "mxfp4",
+   null
+  ]
+ ],
+ "posit8": [
+  [
+   "posit8",
+   null
+  ],
+  [
+   "posit8",
+   "posit"
+  ]
+ ],
+ "MXFP6": [
+  [
+   "mxfp6",
+   null
+  ]
+ ],
+ "ARM alternative half-precision": [
+  [
+   "arm alternative half-precision",
+   null
+  ],
+  [
+   "alternative half-precision",
+   "arm"
+  ],
+  [
+   "ahp",
+   "arm"
+  ]
+ ],
+ "MXFP8": [
+  [
+   "mxfp8",
+   null
+  ]
+ ],
+ "Turbo Pascal Real48": [
+  [
+   "real48",
+   null
+  ],
+  [
+   "turbo pascal real48",
+   null
+  ],
+  [
+   "real48",
+   "pascal"
+  ]
+ ],
+ "PowerPC double-double": [
+  [
+   "powerpc double-double",
+   null
+  ],
+  [
+   "ibm double-double",
+   null
+  ],
+  [
+   "double-double",
+   "powerpc"
+  ]
+ ],
+ "PDP-10 floating point": [
+  [
+   "pdp-10 floating point",
+   null
+  ],
+  [
+   "pdp-10 floating-point",
+   null
+  ],
+  [
+   "pdp10 floating point",
+   null
+  ]
+ ],
+ "posit32": [
+  [
+   "posit32",
+   null
+  ],
+  [
+   "posit32",
+   "posit"
+  ],
+  [
+   "posit<32,2>",
+   null
+  ]
+ ],
+ "UNIVAC 1100 floating point": [
+  [
+   "univac 1100 floating point",
+   null
+  ],
+  [
+   "univac 1100 floating-point",
+   null
+  ]
+ ],
+ "Intel 8087 80-bit extended": [
+  [
+   "8087 extended precision",
+   null
+  ],
+  [
+   "80-bit extended precision",
+   null
+  ],
+  [
+   "x87",
+   "extended"
+  ]
+ ],
+ "quad-double": [
+  [
+   "quad-double",
+   null
+  ],
+  [
+   "quad double",
+   "precision"
+  ]
+ ],
+ "IBM Decimal Floating Point": [
+  [
+   "ibm decimal floating point",
+   null
+  ],
+  [
+   "ibm dfp",
+   null
+  ],
+  [
+   "dfp",
+   "decimal"
+  ]
+ ],
+ "Burroughs B6700 floating point": [
+  [
+   "b6700 floating point",
+   null
+  ],
+  [
+   "burroughs b6700 floating point",
+   null
+  ],
+  [
+   "b6700 floating-point",
+   null
+  ]
+ ],
+ "Radiance RGBE": [
+  [
+   "rgbe",
+   "radiance"
+  ],
+  [
+   "radiance rgbe",
+   null
+  ],
+  [
+   "rgbe",
+   "hdr"
+  ]
+ ],
+ "NVFP4": [
+  [
+   "nvfp4",
+   null
+  ],
+  [
+   "nvidia fp4",
+   null
+  ]
+ ],
+ "NVIDIA fp16": [
+  [
+   "nvidia fp16",
+   "cuda"
+  ]
+ ],
+ "binary32": [
+  [
+   "binary32",
+   null
+  ],
+  [
+   "ieee 754 single",
+   null
+  ],
+  [
+   "fp32",
+   null
+  ],
+  [
+   "single precision",
+   "floating"
+  ]
+ ],
+ "TF32": [
+  [
+   "tf32",
+   null
+  ],
+  [
+   "tensorfloat-32",
+   null
+  ],
+  [
+   "tensorfloat32",
+   null
+  ]
+ ],
+ "VAX F_floating": [
+  [
+   "f-floating",
+   "vax"
+  ],
+  [
+   "vax f_floating",
+   null
+  ]
+ ],
+ "double-double": [
+  [
+   "double-double",
+   "precision"
+  ],
+  [
+   "double-double arithmetic",
+   null
+  ],
+  [
+   "double double",
+   "precision"
+  ]
+ ],
+ "Burroughs B5000 format": [
+  [
+   "b5000 floating point",
+   null
+  ],
+  [
+   "burroughs b5000",
+   "floating"
+  ],
+  [
+   "b5000",
+   "floating-point"
+  ]
+ ],
+ "Type III unum": [
+  [
+   "type iii unum",
+   null
+  ],
+  [
+   "unum iii",
+   null
+  ],
+  [
+   "posit",
+   "unum"
+  ]
+ ],
+ "PDP-11 floating point": [
+  [
+   "pdp-11 floating point",
+   null
+  ],
+  [
+   "pdp-11 floating-point",
+   null
+  ],
+  [
+   "pdp11 floating point",
+   null
+  ]
+ ],
+ "VAX D_floating": [
+  [
+   "d-floating",
+   "vax"
+  ],
+  [
+   "vax d_floating",
+   null
+  ]
+ ],
+ "FP24": [
+  [
+   "fp24",
+   "ati"
+  ],
+  [
+   "fp24",
+   "r300"
+  ],
+  [
+   "fp24",
+   "float"
+  ],
+  [
+   "ati fp24",
+   null
+  ]
+ ],
+ "Motorola 68881 extended precision": [
+  [
+   "68881 extended precision",
+   null
+  ]
+ ],
+ "Apple SANE extended": [
+  [
+   "sane extended",
+   null
+  ],
+  [
+   "apple sane",
+   "extended"
+  ],
+  [
+   "sane",
+   "apple"
+  ]
+ ],
+ "CDC 6600 60-bit floating point": [
+  [
+   "cdc 6600 floating point",
+   null
+  ],
+  [
+   "cdc 6600 floating-point",
+   null
+  ],
+  [
+   "cdc 6600",
+   "60-bit"
+  ]
+ ],
+ "decimal32": [
+  [
+   "decimal32",
+   null
+  ],
+  [
+   "ieee 754 decimal32",
+   null
+  ],
+  [
+   "dec32",
+   "decimal"
+  ]
+ ],
+ "Microsoft Binary Format": [
+  [
+   "microsoft binary format",
+   null
+  ],
+  [
+   "mbf",
+   "basic"
+  ],
+  [
+   "ms binary format",
+   null
+  ]
+ ],
+ "unum": [
+  [
+   "unum",
+   "floating"
+  ],
+  [
+   "unums",
+   null
+  ],
+  [
+   "unum",
+   "gustafson"
+  ]
+ ],
+ "UNIVAC 1108 floating point": [
+  [
+   "univac 1108 floating point",
+   null
+  ],
+  [
+   "univac 1108 floating-point",
+   null
+  ]
+ ],
+ "R11G11B10F": [
+  [
+   "r11g11b10f",
+   null
+  ],
+  [
+   "r11g11b10_float",
+   null
+  ],
+  [
+   "r11g11b10",
+   null
+  ]
+ ],
+ "Cray floating point": [
+  [
+   "cray floating point",
+   null
+  ],
+  [
+   "cray floating-point",
+   null
+  ],
+  [
+   "cray",
+   "floating"
+  ]
+ ],
+ "double-single": [
+  [
+   "double-single",
+   "float"
+  ],
+  [
+   "float-float",
+   "precision"
+  ],
+  [
+   "float-float arithmetic",
+   null
+  ]
+ ],
+ "posit": [
+  [
+   "posit",
+   "unum"
+  ],
+  [
+   "posits",
+   "floating"
+  ],
+  [
+   "posit arithmetic",
+   null
+  ]
+ ],
+ "Zilog Z80 BCD-float": [
+  [
+   "z80 bcd float",
+   null
+  ],
+  [
+   "z80",
+   "bcd"
+  ],
+  [
+   "z80 floating point",
+   null
+  ]
+ ],
+ "MIL-STD-1750A floating point": [
+  [
+   "mil-std-1750a",
+   null
+  ],
+  [
+   "1750a floating point",
+   null
+  ],
+  [
+   "mil-std-1750a floating-point",
+   null
+  ]
+ ],
+ "IBM HFP extended": [
+  [
+   "ibm hfp extended",
+   null
+  ],
+  [
+   "hfp extended",
+   "ibm"
+  ],
+  [
+   "extended hexadecimal floating point",
+   null
+  ]
+ ],
+ "Unum type I": [
+  [
+   "unum type i",
+   null
+  ],
+  [
+   "type i unum",
+   null
+  ],
+  [
+   "unum type 1",
+   null
+  ]
+ ],
+ "FP8 E4M3": [
+  [
+   "e4m3",
+   null
+  ],
+  [
+   "fp8 e4m3",
+   null
+  ],
+  [
+   "e4m3fn",
+   null
+  ]
+ ],
+ "decimal128": [
+  [
+   "decimal128",
+   null
+  ],
+  [
+   "ieee 754 decimal128",
+   null
+  ],
+  [
+   "dec128",
+   "decimal"
+  ]
+ ],
+ "VAX G_floating": [
+  [
+   "g-floating",
+   "vax"
+  ],
+  [
+   "vax g_floating",
+   null
+  ]
+ ],
+ "binary64": [
+  [
+   "binary64",
+   null
+  ],
+  [
+   "ieee 754 double",
+   null
+  ],
+  [
+   "fp64",
+   null
+  ],
+  [
+   "double precision",
+   "floating"
+  ]
+ ],
+ "FP8 E5M2": [
+  [
+   "e5m2",
+   null
+  ],
+  [
+   "fp8 e5m2",
+   null
+  ]
+ ],
+ "posit16": [
+  [
+   "posit16",
+   null
+  ],
+  [
+   "posit16",
+   "posit"
+  ],
+  [
+   "posit<16,1>",
+   null
+  ]
+ ],
+ "binary256": [
+  [
+   "binary256",
+   null
+  ],
+  [
+   "octuple precision",
+   "floating"
+  ],
+  [
+   "octuple-precision",
+   null
+  ]
+ ],
+ "IBM HFP": [
+  [
+   "ibm hfp",
+   null
+  ],
+  [
+   "ibm hexadecimal floating point",
+   null
+  ],
+  [
+   "hexadecimal floating point",
+   null
+  ]
+ ],
+ "bfloat16": [
+  [
+   "bfloat16",
+   null
+  ],
+  [
+   "bf16",
+   null
+  ],
+  [
+   "brain floating point",
+   null
+  ],
+  [
+   "brain float",
+   null
+  ]
+ ],
+ "IBM 7094 floating point": [
+  [
+   "ibm 7094 floating point",
+   null
+  ],
+  [
+   "7094 floating point",
+   null
+  ],
+  [
+   "7094 floating-point",
+   null
+  ]
+ ],
+ "binary128": [
+  [
+   "binary128",
+   null
+  ],
+  [
+   "quad precision",
+   "floating"
+  ],
+  [
+   "quadruple precision",
+   "floating"
+  ]
+ ],
+ "posit64": [
+  [
+   "posit64",
+   null
+  ],
+  [
+   "posit64",
+   "posit"
+  ],
+  [
+   "posit<64,2>",
+   null
+  ]
+ ]
+}

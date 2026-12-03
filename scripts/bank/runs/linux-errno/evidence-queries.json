@@ -1,0 +1,914 @@
+{
+ "EKEYREJECTED": [
+  [
+   "ekeyrejected",
+   null
+  ]
+ ],
+ "EHOSTDOWN": [
+  [
+   "ehostdown",
+   null
+  ]
+ ],
+ "ENOLINK": [
+  [
+   "enolink",
+   null
+  ]
+ ],
+ "EFSCORRUPTED": [
+  [
+   "efscorrupted",
+   null
+  ]
+ ],
+ "EISDIR": [
+  [
+   "eisdir",
+   null
+  ]
+ ],
+ "ENOEXEC": [
+  [
+   "enoexec",
+   null
+  ]
+ ],
+ "ENOSR": [
+  [
+   "enosr",
+   null
+  ]
+ ],
+ "ESTRPIPE": [
+  [
+   "estrpipe",
+   null
+  ]
+ ],
+ "ERANGE": [
+  [
+   "erange",
+   "errno"
+  ]
+ ],
+ "ENOBUFS": [
+  [
+   "enobufs",
+   null
+  ]
+ ],
+ "ELIBACC": [
+  [
+   "elibacc",
+   null
+  ]
+ ],
+ "ECONNRESET": [
+  [
+   "econnreset",
+   null
+  ]
+ ],
+ "ENOMSG": [
+  [
+   "enomsg",
+   null
+  ]
+ ],
+ "ELNRNG": [
+  [
+   "elnrng",
+   null
+  ]
+ ],
+ "EFSBADCRC": [
+  [
+   "efsbadcrc",
+   null
+  ]
+ ],
+ "EDOM": [
+  [
+   "edom",
+   "errno"
+  ]
+ ],
+ "EBADCOOKIE": [
+  [
+   "ebadcookie",
+   null
+  ]
+ ],
+ "EADDRNOTAVAIL": [
+  [
+   "eaddrnotavail",
+   null
+  ]
+ ],
+ "ENOCSI": [
+  [
+   "enocsi",
+   null
+  ]
+ ],
+ "ENETUNREACH": [
+  [
+   "enetunreach",
+   null
+  ]
+ ],
+ "ENETRESET": [
+  [
+   "enetreset",
+   null
+  ]
+ ],
+ "ELIBMAX": [
+  [
+   "elibmax",
+   null
+  ]
+ ],
+ "EBADTYPE": [
+  [
+   "ebadtype",
+   null
+  ]
+ ],
+ "EDEADLK": [
+  [
+   "edeadlk",
+   null
+  ],
+  [
+   "edeadlock",
+   null
+  ]
+ ],
+ "ECONNABORTED": [
+  [
+   "econnaborted",
+   null
+  ]
+ ],
+ "ELIBBAD": [
+  [
+   "elibbad",
+   null
+  ]
+ ],
+ "EPFNOSUPPORT": [
+  [
+   "epfnosupport",
+   null
+  ]
+ ],
+ "ENAMETOOLONG": [
+  [
+   "enametoolong",
+   null
+  ]
+ ],
+ "EAFNOSUPPORT": [
+  [
+   "eafnosupport",
+   null
+  ]
+ ],
+ "E2BIG": [
+  [
+   "e2big",
+   null
+  ]
+ ],
+ "EPIPE": [
+  [
+   "epipe",
+   null
+  ]
+ ],
+ "EIDRM": [
+  [
+   "eidrm",
+   null
+  ]
+ ],
+ "ETOOMANYREFS": [
+  [
+   "etoomanyrefs",
+   null
+  ]
+ ],
+ "ENOSYS": [
+  [
+   "enosys",
+   null
+  ]
+ ],
+ "EBADF": [
+  [
+   "ebadf",
+   null
+  ]
+ ],
+ "ESOCKTNOSUPPORT": [
+  [
+   "esocktnosupport",
+   null
+  ]
+ ],
+ "EBADSLT": [
+  [
+   "ebadslt",
+   null
+  ]
+ ],
+ "ENOTEMPTY": [
+  [
+   "enotempty",
+   null
+  ]
+ ],
+ "EALREADY": [
+  [
+   "ealready",
+   null
+  ]
+ ],
+ "ECANCELED": [
+  [
+   "ecanceled",
+   null
+  ]
+ ],
+ "ENOTCONN": [
+  [
+   "enotconn",
+   null
+  ]
+ ],
+ "EDOTDOT": [
+  [
+   "edotdot",
+   null
+  ]
+ ],
+ "ECONNREFUSED": [
+  [
+   "econnrefused",
+   null
+  ]
+ ],
+ "EXDEV": [
+  [
+   "exdev",
+   null
+  ]
+ ],
+ "EAGAIN": [
+  [
+   "eagain",
+   null
+  ],
+  [
+   "ewouldblock",
+   null
+  ]
+ ],
+ "ENOMEM": [
+  [
+   "enomem",
+   null
+  ]
+ ],
+ "EL3HLT": [
+  [
+   "el3hlt",
+   null
+  ]
+ ],
+ "ETXTBSY": [
+  [
+   "etxtbsy",
+   null
+  ]
+ ],
+ "EISCONN": [
+  [
+   "eisconn",
+   null
+  ]
+ ],
+ "ENOKEY": [
+  [
+   "enokey",
+   null
+  ]
+ ],
+ "EXFULL": [
+  [
+   "exfull",
+   null
+  ]
+ ],
+ "EUSERS": [
+  [
+   "eusers",
+   "errno"
+  ]
+ ],
+ "ENOSTR": [
+  [
+   "enostr",
+   null
+  ]
+ ],
+ "EUCLEAN": [
+  [
+   "euclean",
+   null
+  ]
+ ],
+ "ERESTART_RESTARTBLOCK": [
+  [
+   "erestart_restartblock",
+   null
+  ]
+ ],
+ "ENODATA": [
+  [
+   "enodata",
+   null
+  ]
+ ],
+ "EBADRQC": [
+  [
+   "ebadrqc",
+   null
+  ]
+ ],
+ "EL2NSYNC": [
+  [
+   "el2nsync",
+   null
+  ]
+ ],
+ "EFAULT": [
+  [
+   "efault",
+   null
+  ]
+ ],
+ "EISNAM": [
+  [
+   "eisnam",
+   null
+  ]
+ ],
+ "EBADR": [
+  [
+   "ebadr",
+   null
+  ]
+ ],
+ "EADV": [
+  [
+   "eadv",
+   "errno"
+  ]
+ ],
+ "EROFS": [
+  [
+   "erofs",
+   null
+  ]
+ ],
+ "ENOENT": [
+  [
+   "enoent",
+   null
+  ]
+ ],
+ "EBADMSG": [
+  [
+   "ebadmsg",
+   null
+  ]
+ ],
+ "ECOMM": [
+  [
+   "ecomm",
+   "errno"
+  ]
+ ],
+ "EL3RST": [
+  [
+   "el3rst",
+   null
+  ]
+ ],
+ "EEXIST": [
+  [
+   "eexist",
+   null
+  ]
+ ],
+ "ENOANO": [
+  [
+   "enoano",
+   null
+  ]
+ ],
+ "EMULTIHOP": [
+  [
+   "emultihop",
+   null
+  ]
+ ],
+ "ENONET": [
+  [
+   "enonet",
+   null
+  ]
+ ],
+ "ELIBSCN": [
+  [
+   "elibscn",
+   null
+  ]
+ ],
+ "EADDRINUSE": [
+  [
+   "eaddrinuse",
+   null
+  ]
+ ],
+ "ENODEV": [
+  [
+   "enodev",
+   null
+  ]
+ ],
+ "EBADFD": [
+  [
+   "ebadfd",
+   null
+  ]
+ ],
+ "EREMCHG": [
+  [
+   "eremchg",
+   null
+  ]
+ ],
+ "EKEYREVOKED": [
+  [
+   "ekeyrevoked",
+   null
+  ]
+ ],
+ "ELIBEXEC": [
+  [
+   "elibexec",
+   null
+  ]
+ ],
+ "EDQUOT": [
+  [
+   "edquot",
+   null
+  ]
+ ],
+ "ENOTNAM": [
+  [
+   "enotnam",
+   null
+  ]
+ ],
+ "ENOPKG": [
+  [
+   "enopkg",
+   null
+  ]
+ ],
+ "EBFONT": [
+  [
+   "ebfont",
+   null
+  ]
+ ],
+ "EBADHANDLE": [
+  [
+   "ebadhandle",
+   null
+  ]
+ ],
+ "EIO": [
+  [
+   "eio",
+   "errno"
+  ]
+ ],
+ "EMFILE": [
+  [
+   "emfile",
+   null
+  ]
+ ],
+ "EFBIG": [
+  [
+   "efbig",
+   null
+  ]
+ ],
+ "EINVAL": [
+  [
+   "einval",
+   null
+  ]
+ ],
+ "EDESTADDRREQ": [
+  [
+   "edestaddrreq",
+   null
+  ]
+ ],
+ "ECHILD": [
+  [
+   "echild",
+   null
+  ]
+ ],
+ "ENXIO": [
+  [
+   "enxio",
+   null
+  ]
+ ],
+ "ESPIPE": [
+  [
+   "espipe",
+   null
+  ]
+ ],
+ "EBADE": [
+  [
+   "ebade",
+   null
+  ]
+ ],
+ "EMLINK": [
+  [
+   "emlink",
+   null
+  ]
+ ],
+ "ERFKILL": [
+  [
+   "erfkill",
+   null
+  ]
+ ],
+ "EKEYEXPIRED": [
+  [
+   "ekeyexpired",
+   null
+  ]
+ ],
+ "EINPROGRESS": [
+  [
+   "einprogress",
+   null
+  ]
+ ],
+ "EPERM": [
+  [
+   "eperm",
+   null
+  ]
+ ],
+ "EOPNOTSUPP": [
+  [
+   "eopnotsupp",
+   null
+  ],
+  [
+   "enotsup",
+   null
+  ]
+ ],
+ "EREMOTE": [
+  [
+   "eremote",
+   "errno"
+  ]
+ ],
+ "EACCES": [
+  [
+   "eacces",
+   null
+  ]
+ ],
+ "ENOTUNIQ": [
+  [
+   "enotuniq",
+   null
+  ]
+ ],
+ "EL2HLT": [
+  [
+   "el2hlt",
+   null
+  ]
+ ],
+ "ECHRNG": [
+  [
+   "echrng",
+   null
+  ]
+ ],
+ "EHWPOISON": [
+  [
+   "ehwpoison",
+   null
+  ]
+ ],
+ "ENOTDIR": [
+  [
+   "enotdir",
+   null
+  ]
+ ],
+ "EINTR": [
+  [
+   "eintr",
+   null
+  ]
+ ],
+ "ESRCH": [
+  [
+   "esrch",
+   null
+  ]
+ ],
+ "EHOSTUNREACH": [
+  [
+   "ehostunreach",
+   null
+  ]
+ ],
+ "EMSGSIZE": [
+  [
+   "emsgsize",
+   null
+  ]
+ ],
+ "ESRMNT": [
+  [
+   "esrmnt",
+   null
+  ]
+ ],
+ "EREMOTEIO": [
+  [
+   "eremoteio",
+   null
+  ]
+ ],
+ "ETIMEDOUT": [
+  [
+   "etimedout",
+   null
+  ]
+ ],
+ "ELOOP": [
+  [
+   "eloop",
+   "errno"
+  ]
+ ],
+ "ENETDOWN": [
+  [
+   "enetdown",
+   null
+  ]
+ ],
+ "EMEDIUMTYPE": [
+  [
+   "emediumtype",
+   null
+  ]
+ ],
+ "ENAVAIL": [
+  [
+   "enavail",
+   null
+  ]
+ ],
+ "EBUSY": [
+  [
+   "ebusy",
+   null
+  ]
+ ],
+ "EUNATCH": [
+  [
+   "eunatch",
+   null
+  ]
+ ],
+ "ENOSPC": [
+  [
+   "enospc",
+   null
+  ]
+ ],
+ "ENFILE": [
+  [
+   "enfile",
+   "errno"
+  ]
+ ],
+ "ENOTSOCK": [
+  [
+   "enotsock",
+   null
+  ]
+ ],
+ "ENOPARAM": [
+  [
+   "enoparam",
+   null
+  ]
+ ],
+ "ENOTRECOVERABLE": [
+  [
+   "enotrecoverable",
+   null
+  ]
+ ],
+ "EPROTO": [
+  [
+   "eproto",
+   "errno"
+  ]
+ ],
+ "ENOLCK": [
+  [
+   "enolck",
+   null
+  ]
+ ],
+ "ERESTARTNOHAND": [
+  [
+   "erestartnohand",
+   null
+  ]
+ ],
+ "ETIME": [
+  [
+   "etime",
+   "errno"
+  ]
+ ],
+ "EILSEQ": [
+  [
+   "eilseq",
+   null
+  ]
+ ],
+ "EPROTONOSUPPORT": [
+  [
+   "eprotonosupport",
+   null
+  ]
+ ],
+ "ERESTARTNOINTR": [
+  [
+   "erestartnointr",
+   null
+  ]
+ ],
+ "EOWNERDEAD": [
+  [
+   "eownerdead",
+   null
+  ]
+ ],
+ "EPROBE_DEFER": [
+  [
+   "eprobe_defer",
+   null
+  ]
+ ],
+ "ESHUTDOWN": [
+  [
+   "eshutdown",
+   null
+  ]
+ ],
+ "ERESTART": [
+  [
+   "erestart",
+   "errno"
+  ]
+ ],
+ "ESTALE": [
+  [
+   "estale",
+   null
+  ]
+ ],
+ "ENOTSUPP": [
+  [
+   "enotsupp",
+   null
+  ]
+ ],
+ "ESERVERFAULT": [
+  [
+   "eserverfault",
+   null
+  ]
+ ],
+ "EPROTOTYPE": [
+  [
+   "eprototype",
+   null
+  ]
+ ],
+ "ENOPROTOOPT": [
+  [
+   "enoprotoopt",
+   null
+  ]
+ ],
+ "ENOTSYNC": [
+  [
+   "enotsync",
+   null
+  ]
+ ],
+ "EIOCBQUEUED": [
+  [
+   "eiocbqueued",
+   null
+  ]
+ ],
+ "ETOOSMALL": [
+  [
+   "etoosmall",
+   null
+  ]
+ ],
+ "ENOIOCTLCMD": [
+  [
+   "enoioctlcmd",
+   null
+  ]
+ ],
+ "EOVERFLOW": [
+  [
+   "eoverflow",
+   null
+  ]
+ ],
+ "ENOMEDIUM": [
+  [
+   "enomedium",
+   null
+  ]
+ ],
+ "ENOGRACE": [
+  [
+   "enograce",
+   null
+  ]
+ ],
+ "ERESTARTSYS": [
+  [
+   "erestartsys",
+   null
+  ]
+ ],
+ "EOPENSTALE": [
+  [
+   "eopenstale",
+   null
+  ]
+ ],
+ "EJUKEBOX": [
+  [
+   "ejukebox",
+   null
+  ]
+ ],
+ "ENOTBLK": [
+  [
+   "enotblk",
+   null
+  ]
+ ]
+}

@@ -8,15 +8,13 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. One signal only: not a confirmed rise (1)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **file lock** (Null pointer exception today) — hn "flock + file": 40 in the two years to 2024-12, 80 since (60 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **file lock** (Null pointer exception today) — hn "flock + file": 40 in the two years to 2024-12, 80 since (60 of them in the last 12 months) (a new name for a known thing: "file locking" had 82 before and 93 since)
 
-## 4. Fallen (report only, by the owner's rule) (3)
+## 4. Fallen (report only, by the owner's rule) (1)
 
 - **two-phase locking** (Null pointer exception today) — wiki Two-phase_locking: 2,473 -> 520 readers a month
-- **global interpreter lock** (Null pointer exception today) — hn "gil + python": 934 -> 372
-- **Priority ceiling protocol** (Heisenbug today) — wiki Priority_ceiling_protocol: 417 -> 120 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

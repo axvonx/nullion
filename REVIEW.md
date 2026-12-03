@@ -30,10 +30,17 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
 ## 0. Open decisions from the bank work
 
 - **Recency lift (dry-run, 2026-12-03):** `design/recency/summary.md` lists every `(auto)` tail line a confirmed
-  two-year rise would lift one tier (`scripts/bank/recency.py`, rule in `docs/answer-bank.md`). On the 14 pilot
-  categories: 8 lifts (402 Payment Required, GPQA, Humanity's Last Exam, Richard Sutton, Comet, Waterfox, Kimi,
-  IceWM), none in the static categories. Nothing is applied: `score.py --recency --apply` waits for your yes, after
-  the wider batches.
+  two-year rise would lift one tier (`scripts/bank/recency.py`, rule in `docs/answer-bank.md`). On 44 categories
+  (3,923 answers): 10 lifts (402 Payment Required, GPQA, Humanity's Last Exam, Richard Sutton, Comet, Waterfox, Kimi,
+  Forgejo Actions, MXFP4, NVFP4), each with the people behind its mentions; none in 14 of the 15 static control
+  categories (floating-point-format's two are new formats). Nothing is applied: `score.py --recency --apply` waits
+  for your yes, after the whole-bank dry-run.
+- **Wrong or borrowed Wikipedia links the recency run surfaced** (each report's section 5; they feed the scorer's
+  tier today): image-file-format's WPG is linked to Winnipeg (48,603 readers a month); game-engine's Sherlock engine
+  to Apple's Sherlock; five game engines to their studio's article (EGO: Codemasters, Kinetica: Santa Monica Studio,
+  Enforce: Bohemia Interactive, Cobra: Frontier Developments, Jade: Ubisoft Montpellier); window-manager's dtwm to
+  Common Desktop Environment. Unlink the wrong two? Does a maker's article count as the answer's own renown?
+- **Luanti has no Minetest alias** (game-engine): the name it had until 2024-10 is not accepted. Add it?
 - **system-on-chip scope (blocks the draft):** it fails head recall (69%) because the probe counts Intel laptop chips
   (Lunar Lake, Meteor Lake) and server chips (Ampere Altra, A64FX) as SoCs, and the scope doesn't say. In or out?
 - **game-ai-technique scope:** the gap sweep's judge let general ML and search into its Inbox (Kalman filter, policy

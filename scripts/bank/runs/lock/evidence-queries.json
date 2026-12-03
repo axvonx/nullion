@@ -605,10 +605,6 @@
    null
   ],
   [
-   "raw_spin_lock",
-   null
-  ],
-  [
    "raw spinlock",
    null
   ]
@@ -681,10 +677,6 @@
   [
    "critical section",
    null
-  ],
-  [
-   "critical_section",
-   null
   ]
  ],
  "SHARE UPDATE EXCLUSIVE lock": [
@@ -736,10 +728,6 @@
   ]
  ],
  "local lock": [
-  [
-   "local_lock",
-   null
-  ],
   [
    "local lock",
    "kernel"
@@ -814,10 +802,6 @@
   ]
  ],
  "bit spinlock": [
-  [
-   "bit_spin_lock",
-   null
-  ],
   [
    "bit spinlock",
    null

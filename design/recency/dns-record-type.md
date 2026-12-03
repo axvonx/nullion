@@ -8,7 +8,7 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. One signal only: not a confirmed rise (3)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (3)
 
 - **DS** (Heisenbug today) — hn "ds records": 7 in the two years to 2024-12, 23 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **SPF** (Null pointer exception today) — wiki Sender_Policy_Framework: 8,217 readers a month in 2024-11, 16,543 now (Hacker News does not agree)

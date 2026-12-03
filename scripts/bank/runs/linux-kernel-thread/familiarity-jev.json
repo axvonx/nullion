@@ -230,5 +230,9 @@
  "kthreadd": {
   "score": 3.03,
   "confidence": 0.67
+ },
+ "rcu_bh": {
+  "score": 1.1,
+  "confidence": 0.65
  }
 }

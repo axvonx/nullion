@@ -8,7 +8,7 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. One signal only: not a confirmed rise (4)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (4)
 
 - **DNG** (Memory leak today) — hn "dng + raw": 46 in the two years to 2024-12, 92 since (27 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **JPEG XL** (Memory leak today) — wiki JPEG_XL: 5,980 readers a month in 2024-11, 18,737 now (Hacker News does not agree)

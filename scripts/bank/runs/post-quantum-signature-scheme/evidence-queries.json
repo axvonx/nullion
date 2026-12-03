@@ -1,0 +1,530 @@
+{
+ "RankSign": [
+  [
+   "ranksign",
+   null
+  ]
+ ],
+ "Rainbow": [
+  [
+   "rainbow",
+   "signature"
+  ],
+  [
+   "rainbow",
+   "multivariate"
+  ],
+  [
+   "rainbow",
+   "uov"
+  ]
+ ],
+ "ML-DSA": [
+  [
+   "ml-dsa",
+   null
+  ],
+  [
+   "crystals-dilithium",
+   null
+  ],
+  [
+   "dilithium",
+   "signature"
+  ]
+ ],
+ "SNOVA": [
+  [
+   "snova",
+   null
+  ]
+ ],
+ "GeMSS": [
+  [
+   "gemss",
+   null
+  ]
+ ],
+ "PERK": [
+  [
+   "perk",
+   "signature"
+  ],
+  [
+   "perk",
+   "rank"
+  ]
+ ],
+ "Merkle signature scheme": [
+  [
+   "merkle signature scheme",
+   null
+  ],
+  [
+   "mss",
+   "merkle"
+  ]
+ ],
+ "HAWK": [
+  [
+   "hawk",
+   "signature"
+  ],
+  [
+   "hawk",
+   "lattice"
+  ]
+ ],
+ "CROSS": [
+  [
+   "cross",
+   "signature"
+  ],
+  [
+   "cross",
+   "syndrome"
+  ]
+ ],
+ "Raccoon": [
+  [
+   "raccoon",
+   "signature"
+  ],
+  [
+   "raccoon",
+   "masking"
+  ]
+ ],
+ "SOFIA": [
+  [
+   "sofia",
+   "signature"
+  ],
+  [
+   "sofia",
+   "multivariate"
+  ]
+ ],
+ "Giophantus": [
+  [
+   "giophantus",
+   null
+  ]
+ ],
+ "MAYO": [
+  [
+   "mayo",
+   "signature"
+  ],
+  [
+   "mayo",
+   "multivariate"
+  ],
+  [
+   "mayo",
+   "uov"
+  ]
+ ],
+ "UOV": [
+  [
+   "uov",
+   "signature"
+  ],
+  [
+   "unbalanced oil and vinegar",
+   null
+  ],
+  [
+   "tuov",
+   null
+  ]
+ ],
+ "NTRUSign": [
+  [
+   "ntrusign",
+   null
+  ]
+ ],
+ "LUOV": [
+  [
+   "luov",
+   null
+  ]
+ ],
+ "GLP": [
+  [
+   "glp",
+   "signature"
+  ],
+  [
+   "glp",
+   "lattice"
+  ]
+ ],
+ "XMSS": [
+  [
+   "xmss",
+   null
+  ],
+  [
+   "extended merkle signature scheme",
+   null
+  ]
+ ],
+ "MQOM": [
+  [
+   "mqom",
+   null
+  ]
+ ],
+ "Lamport": [
+  [
+   "lamport",
+   "signature"
+  ],
+  [
+   "lamport",
+   "hash"
+  ]
+ ],
+ "SDitH": [
+  [
+   "sdith",
+   null
+  ],
+  [
+   "sd-in-the-head",
+   null
+  ],
+  [
+   "syndrome decoding in the head",
+   null
+  ]
+ ],
+ "HSS": [
+  [
+   "hss",
+   "lms"
+  ],
+  [
+   "hss",
+   "hash-based"
+  ],
+  [
+   "hierarchical signature system",
+   null
+  ]
+ ],
+ "FAEST": [
+  [
+   "faest",
+   null
+  ]
+ ],
+ "SPHINCS": [
+  [
+   "sphincs",
+   null
+  ]
+ ],
+ "Biscuit": [
+  [
+   "biscuit",
+   "signature"
+  ],
+  [
+   "biscuit",
+   "nist"
+  ]
+ ],
+ "DualModeMS": [
+  [
+   "dualmodems",
+   null
+  ]
+ ],
+ "RYDE": [
+  [
+   "ryde",
+   "signature"
+  ],
+  [
+   "ryde",
+   "rank"
+  ]
+ ],
+ "SLH-DSA": [
+  [
+   "slh-dsa",
+   null
+  ],
+  [
+   "sphincs+",
+   null
+  ],
+  [
+   "sphincs-alpha",
+   null
+  ]
+ ],
+ "QR-UOV": [
+  [
+   "qr-uov",
+   null
+  ]
+ ],
+ "pqsigRM": [
+  [
+   "pqsigrm",
+   null
+  ]
+ ],
+ "Picnic": [
+  [
+   "picnic",
+   "signature"
+  ],
+  [
+   "picnic",
+   "post-quantum"
+  ]
+ ],
+ "HiMQ-3": [
+  [
+   "himq-3",
+   null
+  ],
+  [
+   "himq",
+   null
+  ]
+ ],
+ "SQUIRRELS": [
+  [
+   "squirrels",
+   "signature"
+  ],
+  [
+   "squirrels",
+   "lattice"
+  ]
+ ],
+ "Mirath": [
+  [
+   "mirath",
+   null
+  ]
+ ],
+ "ALTEQ": [
+  [
+   "alteq",
+   null
+  ]
+ ],
+ "Winternitz one-time signature": [
+  [
+   "winternitz one-time signature",
+   null
+  ],
+  [
+   "w-ots+",
+   null
+  ],
+  [
+   "winternitz ots",
+   null
+  ],
+  [
+   "w-ots",
+   null
+  ]
+ ],
+ "XMSS-MT": [
+  [
+   "xmss-mt",
+   null
+  ],
+  [
+   "xmss^mt",
+   null
+  ],
+  [
+   "xmssmt",
+   null
+  ]
+ ],
+ "MQDSS": [
+  [
+   "mqdss",
+   null
+  ]
+ ],
+ "HAETAE": [
+  [
+   "haetae",
+   null
+  ]
+ ],
+ "Gravity-SPHINCS": [
+  [
+   "gravity-sphincs",
+   null
+  ]
+ ],
+ "GGH": [
+  [
+   "ggh",
+   "signature"
+  ],
+  [
+   "ggh",
+   "lattice"
+  ]
+ ],
+ "DME-Sign": [
+  [
+   "dme-sign",
+   null
+  ]
+ ],
+ "MIRA": [
+  [
+   "mira",
+   "signature"
+  ],
+  [
+   "mira",
+   "minrank"
+  ]
+ ],
+ "Wave": [
+  [
+   "wave",
+   "signature"
+  ],
+  [
+   "wave",
+   "code-based"
+  ],
+  [
+   "wave",
+   "syndrome"
+  ]
+ ],
+ "Gui": [
+  [
+   "gui",
+   "multivariate"
+  ],
+  [
+   "gui",
+   "signature"
+  ]
+ ],
+ "RaCoSS": [
+  [
+   "racoss",
+   null
+  ]
+ ],
+ "FuLeeca": [
+  [
+   "fuleeca",
+   null
+  ]
+ ],
+ "LESS": [
+  [
+   "less",
+   "signature"
+  ],
+  [
+   "less",
+   "code"
+  ]
+ ],
+ "qTESLA": [
+  [
+   "qtesla",
+   null
+  ]
+ ],
+ "Falcon": [
+  [
+   "fn-dsa",
+   null
+  ],
+  [
+   "falcon",
+   "signature"
+  ],
+  [
+   "falcon",
+   "lattice"
+  ]
+ ],
+ "HuFu": [
+  [
+   "hufu",
+   null
+  ]
+ ],
+ "BLISS": [
+  [
+   "bliss",
+   "lattice"
+  ],
+  [
+   "bliss",
+   "signature"
+  ],
+  [
+   "bimodal lattice signature scheme",
+   null
+  ]
+ ],
+ "EagleSign": [
+  [
+   "eaglesign",
+   null
+  ]
+ ],
+ "Lamport signature": [
+  [
+   "lamport signature",
+   null
+  ],
+  [
+   "lamport one-time signature",
+   null
+  ],
+  [
+   "lamport ots",
+   null
+  ]
+ ],
+ "MEDS": [
+  [
+   "meds",
+   "signature"
+  ],
+  [
+   "meds",
+   "equivalence"
+  ]
+ ],
+ "LMS": [
+  [
+   "lms",
+   "hash-based"
+  ],
+  [
+   "lms",
+   "signature"
+  ],
+  [
+   "leighton-micali signature",
+   null
+  ]
+ ]
+}

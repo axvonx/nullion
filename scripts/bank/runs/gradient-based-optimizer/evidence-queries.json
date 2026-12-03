@@ -1,0 +1,542 @@
+{
+ "Mirror descent": [
+  [
+   "mirror descent",
+   null
+  ]
+ ],
+ "AdaBelief": [
+  [
+   "adabelief",
+   null
+  ]
+ ],
+ "Schedule-Free AdamW": [
+  [
+   "schedule-free",
+   null
+  ],
+  [
+   "schedule free",
+   "optimizer"
+  ]
+ ],
+ "ASGD": [
+  [
+   "asgd",
+   null
+  ],
+  [
+   "averaged sgd",
+   null
+  ]
+ ],
+ "Rprop": [
+  [
+   "rprop",
+   null
+  ],
+  [
+   "resilient backpropagation",
+   null
+  ]
+ ],
+ "L-BFGS": [
+  [
+   "l-bfgs",
+   null
+  ],
+  [
+   "lbfgs",
+   null
+  ],
+  [
+   "limited-memory bfgs",
+   null
+  ]
+ ],
+ "Conjugate gradient": [
+  [
+   "conjugate gradient",
+   null
+  ],
+  [
+   "conjugate gradient method",
+   null
+  ]
+ ],
+ "AdaGrad-Norm": [
+  [
+   "adagrad-norm",
+   null
+  ]
+ ],
+ "QHAdam": [
+  [
+   "qhadam",
+   null
+  ]
+ ],
+ "NAdam": [
+  [
+   "nadam",
+   null
+  ],
+  [
+   "nadamw",
+   null
+  ]
+ ],
+ "Momentum": [
+  [
+   "sgd with momentum",
+   null
+  ],
+  [
+   "momentum sgd",
+   null
+  ],
+  [
+   "heavy ball",
+   null
+  ]
+ ],
+ "Newton's method": [
+  [
+   "newton's method",
+   null
+  ],
+  [
+   "newton-raphson",
+   null
+  ]
+ ],
+ "LAMB": [
+  [
+   "lamb",
+   "optimizer"
+  ],
+  [
+   "layer-wise adaptive moments",
+   null
+  ]
+ ],
+ "Yogi": [
+  [
+   "yogi",
+   "optimizer"
+  ]
+ ],
+ "Adamax": [
+  [
+   "adamax",
+   null
+  ]
+ ],
+ "nonlinear conjugate gradient": [
+  [
+   "nonlinear conjugate gradient",
+   null
+  ]
+ ],
+ "signSGD": [
+  [
+   "signsgd",
+   null
+  ]
+ ],
+ "Hessian-free optimization": [
+  [
+   "hessian-free",
+   null
+  ],
+  [
+   "hessian free",
+   null
+  ]
+ ],
+ "Apollo": [
+  [
+   "apollo",
+   "optimizer"
+  ]
+ ],
+ "AdEMAMix": [
+  [
+   "ademamix",
+   null
+  ]
+ ],
+ "DoG": [
+  [
+   "distance over gradients",
+   null
+  ],
+  [
+   "dog",
+   "optimizer"
+  ]
+ ],
+ "ADOPT": [
+  [
+   "adopt",
+   "adam"
+  ]
+ ],
+ "Adagrad": [
+  [
+   "adagrad",
+   null
+  ]
+ ],
+ "Muon": [
+  [
+   "muon",
+   "optimizer"
+  ]
+ ],
+ "SGD": [
+  [
+   "sgd",
+   "optimizer"
+  ],
+  [
+   "stochastic gradient descent",
+   null
+  ],
+  [
+   "gradient descent",
+   null
+  ]
+ ],
+ "Coordinate descent": [
+  [
+   "coordinate descent",
+   null
+  ]
+ ],
+ "AdaBound": [
+  [
+   "adabound",
+   null
+  ]
+ ],
+ "SOAP": [
+  [
+   "soap",
+   "optimizer"
+  ]
+ ],
+ "Adan": [
+  [
+   "adan",
+   "optimizer"
+  ]
+ ],
+ "LARS": [
+  [
+   "lars",
+   "optimizer"
+  ],
+  [
+   "layer-wise adaptive rate scaling",
+   null
+  ]
+ ],
+ "Nesterov accelerated gradient": [
+  [
+   "nesterov momentum",
+   null
+  ],
+  [
+   "nesterov accelerated gradient",
+   null
+  ],
+  [
+   "nag",
+   "nesterov"
+  ]
+ ],
+ "Signum": [
+  [
+   "signum",
+   "optimizer"
+  ]
+ ],
+ "SparseAdam": [
+  [
+   "sparseadam",
+   null
+  ]
+ ],
+ "AdaHessian": [
+  [
+   "adahessian",
+   null
+  ]
+ ],
+ "Gauss-Newton": [
+  [
+   "gauss-newton",
+   null
+  ],
+  [
+   "gauss newton",
+   null
+  ]
+ ],
+ "Ranger": [
+  [
+   "ranger",
+   "optimizer"
+  ]
+ ],
+ "K-FAC": [
+  [
+   "k-fac",
+   null
+  ],
+  [
+   "kfac",
+   null
+  ]
+ ],
+ "AdamW": [
+  [
+   "adamw",
+   null
+  ]
+ ],
+ "Adafactor": [
+  [
+   "adafactor",
+   null
+  ]
+ ],
+ "Adam-mini": [
+  [
+   "adam-mini",
+   null
+  ]
+ ],
+ "RAdam": [
+  [
+   "radam",
+   null
+  ],
+  [
+   "rectified adam",
+   null
+  ]
+ ],
+ "RMSProp": [
+  [
+   "rmsprop",
+   null
+  ]
+ ],
+ "Novograd": [
+  [
+   "novograd",
+   null
+  ]
+ ],
+ "FTRL": [
+  [
+   "ftrl",
+   null
+  ],
+  [
+   "follow-the-regularized-leader",
+   null
+  ]
+ ],
+ "D-Adaptation": [
+  [
+   "d-adaptation",
+   null
+  ],
+  [
+   "dadaptadam",
+   null
+  ]
+ ],
+ "Barzilai–Borwein method": [
+  [
+   "barzilai-borwein",
+   null
+  ],
+  [
+   "barzilai borwein",
+   null
+  ]
+ ],
+ "Proximal gradient descent": [
+  [
+   "proximal gradient",
+   null
+  ],
+  [
+   "ista",
+   "proximal"
+  ]
+ ],
+ "Levenberg-Marquardt": [
+  [
+   "levenberg-marquardt",
+   null
+  ],
+  [
+   "levenberg marquardt",
+   null
+  ],
+  [
+   "damped least-squares",
+   null
+  ]
+ ],
+ "Prodigy": [
+  [
+   "prodigy",
+   "optimizer"
+  ]
+ ],
+ "Sharpness-Aware Minimization": [
+  [
+   "sharpness-aware minimization",
+   null
+  ],
+  [
+   "sam",
+   "sharpness"
+  ]
+ ],
+ "SM3": [
+  [
+   "sm3",
+   "optimizer"
+  ]
+ ],
+ "Madgrad": [
+  [
+   "madgrad",
+   null
+  ]
+ ],
+ "Fromage": [
+  [
+   "fromage",
+   "optimizer"
+  ]
+ ],
+ "Frank-Wolfe": [
+  [
+   "frank-wolfe",
+   null
+  ],
+  [
+   "conditional gradient",
+   null
+  ],
+  [
+   "frank wolfe",
+   null
+  ]
+ ],
+ "COCOB": [
+  [
+   "cocob",
+   null
+  ]
+ ],
+ "Landweber iteration": [
+  [
+   "landweber iteration",
+   null
+  ]
+ ],
+ "GaLore": [
+  [
+   "galore",
+   "optimizer"
+  ]
+ ],
+ "Lion": [
+  [
+   "lion",
+   "optimizer"
+  ],
+  [
+   "evolved sign momentum",
+   null
+  ]
+ ],
+ "BFGS": [
+  [
+   "bfgs",
+   null
+  ]
+ ],
+ "Lookahead": [
+  [
+   "lookahead",
+   "optimizer"
+  ]
+ ],
+ "diffGrad": [
+  [
+   "diffgrad",
+   null
+  ]
+ ],
+ "Adadelta": [
+  [
+   "adadelta",
+   null
+  ]
+ ],
+ "MoMo": [
+  [
+   "momo",
+   "optimizer"
+  ]
+ ],
+ "ACProp": [
+  [
+   "acprop",
+   null
+  ]
+ ],
+ "Sophia": [
+  [
+   "sophia",
+   "optimizer"
+  ]
+ ],
+ "Adam": [
+  [
+   "adam",
+   "optimizer"
+  ],
+  [
+   "adaptive moment estimation",
+   null
+  ]
+ ],
+ "natural gradient": [
+  [
+   "natural gradient",
+   null
+  ],
+  [
+   "natural gradient descent",
+   null
+  ]
+ ],
+ "AMSGrad": [
+  [
+   "amsgrad",
+   null
+  ]
+ ]
+}

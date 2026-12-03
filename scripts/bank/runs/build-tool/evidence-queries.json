@@ -1,0 +1,760 @@
+{
+ "pmake": [
+  [
+   "pmake",
+   "make"
+  ],
+  [
+   "pmake",
+   "build"
+  ]
+ ],
+ "pdpmake": [
+  [
+   "pdpmake",
+   null
+  ]
+ ],
+ "Turborepo": [
+  [
+   "turborepo",
+   null
+  ],
+  [
+   "turbo",
+   "monorepo"
+  ]
+ ],
+ "Ninja": [
+  [
+   "ninja-build",
+   null
+  ],
+  [
+   "ninja",
+   "build"
+  ],
+  [
+   "ninja",
+   "cmake"
+  ]
+ ],
+ "Vite": [
+  [
+   "vite",
+   "javascript"
+  ],
+  [
+   "vite",
+   "build"
+  ],
+  [
+   "vite",
+   "vue"
+  ]
+ ],
+ "Buck2": [
+  [
+   "buck2",
+   null
+  ]
+ ],
+ "Mix": [
+  [
+   "mix",
+   "elixir"
+  ],
+  [
+   "mix",
+   "build"
+  ]
+ ],
+ "NAnt": [
+  [
+   "nant",
+   "build"
+  ]
+ ],
+ "Bazel": [
+  [
+   "bazel",
+   "build"
+  ],
+  [
+   "bazel",
+   "google"
+  ]
+ ],
+ "Imake": [
+  [
+   "imake",
+   null
+  ]
+ ],
+ "xmake": [
+  [
+   "xmake",
+   null
+  ]
+ ],
+ "kas": [
+  [
+   "kas",
+   "yocto"
+  ],
+  [
+   "kas",
+   "bitbake"
+  ]
+ ],
+ "Ant": [
+  [
+   "apache ant",
+   null
+  ],
+  [
+   "ant",
+   "build"
+  ],
+  [
+   "ant",
+   "java"
+  ]
+ ],
+ "Rebar3": [
+  [
+   "rebar3",
+   null
+  ]
+ ],
+ "Leiningen": [
+  [
+   "leiningen",
+   null
+  ],
+  [
+   "lein",
+   "clojure"
+  ]
+ ],
+ "Bam": [
+  [
+   "bam",
+   "build"
+  ],
+  [
+   "bam",
+   "lua"
+  ]
+ ],
+ "Rolldown": [
+  [
+   "rolldown",
+   null
+  ]
+ ],
+ "Rebar": [
+  [
+   "rebar",
+   "erlang"
+  ],
+  [
+   "rebar",
+   "build"
+  ]
+ ],
+ "cargo-make": [
+  [
+   "cargo-make",
+   null
+  ],
+  [
+   "cargo make",
+   "rust"
+  ]
+ ],
+ "Automake": [
+  [
+   "automake",
+   null
+  ]
+ ],
+ "remake": [
+  [
+   "remake",
+   "make"
+  ],
+  [
+   "remake",
+   "gnu"
+  ]
+ ],
+ "CMake": [
+  [
+   "cmake",
+   null
+  ],
+  [
+   "kitware cmake",
+   null
+  ]
+ ],
+ "Buck": [
+  [
+   "buck",
+   "facebook"
+  ],
+  [
+   "buck",
+   "build"
+  ],
+  [
+   "buck",
+   "meta"
+  ]
+ ],
+ "mk-configure": [
+  [
+   "mk-configure",
+   null
+  ]
+ ],
+ "BuildStream": [
+  [
+   "buildstream",
+   null
+  ]
+ ],
+ "esbuild": [
+  [
+   "esbuild",
+   null
+  ]
+ ],
+ "NMAKE": [
+  [
+   "nmake",
+   null
+  ]
+ ],
+ "Stack": [
+  [
+   "haskell stack",
+   null
+  ],
+  [
+   "stack",
+   "haskell"
+  ],
+  [
+   "stack",
+   "cabal"
+  ]
+ ],
+ "Autoconf": [
+  [
+   "autoconf",
+   null
+  ]
+ ],
+ "Mill": [
+  [
+   "mill",
+   "scala"
+  ],
+  [
+   "mill",
+   "build"
+  ]
+ ],
+ "make": [
+  [
+   "gnu make",
+   null
+  ],
+  [
+   "gmake",
+   null
+  ],
+  [
+   "makefile",
+   "make"
+  ]
+ ],
+ "Boot": [
+  [
+   "boot",
+   "clojure"
+  ],
+  [
+   "boot-clj",
+   null
+  ]
+ ],
+ "Libtool": [
+  [
+   "libtool",
+   null
+  ]
+ ],
+ "Dune": [
+  [
+   "dune",
+   "ocaml"
+  ],
+  [
+   "dune",
+   "build"
+  ]
+ ],
+ "Premake": [
+  [
+   "premake",
+   "build"
+  ],
+  [
+   "premake4",
+   null
+  ],
+  [
+   "premake5",
+   null
+  ]
+ ],
+ "Grunt": [
+  [
+   "gruntjs",
+   null
+  ],
+  [
+   "grunt",
+   "javascript"
+  ],
+  [
+   "grunt",
+   "task"
+  ]
+ ],
+ "Parcel": [
+  [
+   "parcel",
+   "bundler"
+  ],
+  [
+   "parcel",
+   "javascript"
+  ],
+  [
+   "parcel",
+   "build"
+  ]
+ ],
+ "Pants": [
+  [
+   "pants",
+   "build"
+  ],
+  [
+   "pantsbuild",
+   null
+  ],
+  [
+   "pants",
+   "python"
+  ]
+ ],
+ "mk": [],
+ "webpack": [
+  [
+   "webpack",
+   null
+  ],
+  [
+   "webpack.js",
+   null
+  ]
+ ],
+ "Gradle": [
+  [
+   "gradle",
+   null
+  ],
+  [
+   "gradle build",
+   null
+  ]
+ ],
+ "dmake": [
+  [
+   "dmake",
+   "make"
+  ],
+  [
+   "dmake",
+   "build"
+  ]
+ ],
+ "Please": [
+  [
+   "please.build",
+   null
+  ]
+ ],
+ "Cons": [
+  [
+   "cons",
+   "perl"
+  ],
+  [
+   "cons",
+   "build"
+  ]
+ ],
+ "Jam": [
+  [
+   "perforce jam",
+   null
+  ],
+  [
+   "jam",
+   "build"
+  ],
+  [
+   "ftjam",
+   null
+  ]
+ ],
+ "Cargo": [
+  [
+   "cargo",
+   "rust"
+  ],
+  [
+   "rust cargo",
+   null
+  ],
+  [
+   "cargo",
+   "crate"
+  ]
+ ],
+ "Mage": [
+  [
+   "mage",
+   "go"
+  ],
+  [
+   "mage",
+   "magefile"
+  ],
+  [
+   "magefile",
+   null
+  ]
+ ],
+ "Gulp": [
+  [
+   "gulp.js",
+   null
+  ],
+  [
+   "gulp",
+   "javascript"
+  ],
+  [
+   "gulp",
+   "task"
+  ]
+ ],
+ "GYP": [
+  [
+   "generate your projects",
+   null
+  ],
+  [
+   "gyp",
+   "chromium"
+  ],
+  [
+   "gyp",
+   "build"
+  ]
+ ],
+ "Kbuild": [
+  [
+   "kbuild",
+   null
+  ]
+ ],
+ "OMake": [
+  [
+   "omake",
+   null
+  ]
+ ],
+ "xcodebuild": [
+  [
+   "xcodebuild",
+   null
+  ]
+ ],
+ "sbt": [
+  [
+   "sbt",
+   "scala"
+  ],
+  [
+   "scala build tool",
+   null
+  ],
+  [
+   "simple build tool",
+   "scala"
+  ]
+ ],
+ "muon": [
+  [
+   "muon",
+   "meson"
+  ],
+  [
+   "muon",
+   "build"
+  ]
+ ],
+ "Nx": [
+  [
+   "nx.dev",
+   null
+  ]
+ ],
+ "Waf": [
+  [
+   "waf",
+   "build"
+  ],
+  [
+   "waf",
+   "python"
+  ],
+  [
+   "waf",
+   "wscript"
+  ]
+ ],
+ "Qbs": [
+  [
+   "qbs",
+   "qt"
+  ],
+  [
+   "qt build suite",
+   null
+  ]
+ ],
+ "redo": [
+  [
+   "redo",
+   "build"
+  ],
+  [
+   "goredo",
+   null
+  ],
+  [
+   "redo",
+   "djb"
+  ]
+ ],
+ "MSBuild": [
+  [
+   "msbuild",
+   null
+  ],
+  [
+   "microsoft build engine",
+   null
+  ]
+ ],
+ "Meson": [
+  [
+   "meson",
+   "build"
+  ],
+  [
+   "meson",
+   "ninja"
+  ],
+  [
+   "mesonbuild",
+   null
+  ]
+ ],
+ "Shake": [
+  [
+   "shake",
+   "haskell"
+  ],
+  [
+   "shake",
+   "build"
+  ]
+ ],
+ "Cabal": [
+  [
+   "cabal",
+   "haskell"
+  ],
+  [
+   "cabal",
+   "build"
+  ],
+  [
+   "cabal-install",
+   null
+  ]
+ ],
+ "Tup": [
+  [
+   "tup",
+   "build"
+  ],
+  [
+   "tup",
+   "incremental"
+  ]
+ ],
+ "node-gyp": [
+  [
+   "node-gyp",
+   null
+  ]
+ ],
+ "Maven": [
+  [
+   "apache maven",
+   null
+  ],
+  [
+   "maven",
+   "java"
+  ],
+  [
+   "mvn",
+   "build"
+  ]
+ ],
+ "Justbuild": [
+  [
+   "justbuild",
+   null
+  ]
+ ],
+ "Rake": [
+  [
+   "rake",
+   "ruby"
+  ],
+  [
+   "rakefile",
+   null
+  ]
+ ],
+ "FoBiS": [
+  [
+   "fobis",
+   null
+  ],
+  [
+   "fobis.py",
+   null
+  ]
+ ],
+ "Just": [
+  [
+   "just",
+   "justfile"
+  ],
+  [
+   "justfile",
+   null
+  ],
+  [
+   "just",
+   "command"
+  ]
+ ],
+ "SCons": [
+  [
+   "scons",
+   null
+  ]
+ ],
+ "qmake": [
+  [
+   "qmake",
+   null
+  ]
+ ],
+ "samurai": [
+  [
+   "samurai",
+   "ninja"
+  ],
+  [
+   "samurai",
+   "build"
+  ]
+ ],
+ "GN": [],
+ "Rollup": [
+  [
+   "rollup.js",
+   null
+  ],
+  [
+   "rollup",
+   "bundler"
+  ],
+  [
+   "rollup",
+   "javascript"
+  ]
+ ],
+ "Buildr": [
+  [
+   "buildr",
+   "apache"
+  ],
+  [
+   "buildr",
+   "ruby"
+  ]
+ ],
+ "EasyBuild": [
+  [
+   "easybuild",
+   null
+  ]
+ ],
+ "bmake": [
+  [
+   "bmake",
+   null
+  ],
+  [
+   "bsd make",
+   null
+  ]
+ ],
+ "Boost.Build": [
+  [
+   "boost.build",
+   null
+  ],
+  [
+   "boost build",
+   "b2"
+  ]
+ ]
+}

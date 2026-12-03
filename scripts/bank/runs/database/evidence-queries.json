@@ -1,0 +1,1777 @@
+{
+ "MonetDB": [
+  [
+   "monetdb",
+   null
+  ]
+ ],
+ "MySQL": [
+  [
+   "mysql",
+   null
+  ]
+ ],
+ "MySQL Cluster": [
+  [
+   "mysql cluster",
+   null
+  ]
+ ],
+ "Firestore": [
+  [
+   "firestore",
+   null
+  ],
+  [
+   "cloud firestore",
+   null
+  ]
+ ],
+ "Datomic": [
+  [
+   "datomic",
+   null
+  ]
+ ],
+ "InterBase": [
+  [
+   "interbase",
+   null
+  ]
+ ],
+ "Berkeley DB": [
+  [
+   "berkeley db",
+   null
+  ]
+ ],
+ "DuckDB": [
+  [
+   "duckdb",
+   null
+  ]
+ ],
+ "Btrieve": [
+  [
+   "btrieve",
+   null
+  ]
+ ],
+ "Cloud Spanner": [
+  [
+   "cloud spanner",
+   null
+  ],
+  [
+   "spanner",
+   "google"
+  ]
+ ],
+ "Essbase": [
+  [
+   "essbase",
+   null
+  ]
+ ],
+ "HSQLDB": [
+  [
+   "hsqldb",
+   null
+  ]
+ ],
+ "UniData": [
+  [
+   "unidata",
+   "database"
+  ]
+ ],
+ "CrateDB": [
+  [
+   "cratedb",
+   null
+  ]
+ ],
+ "Oracle Database": [
+  [
+   "oracle database",
+   null
+  ],
+  [
+   "oracle db",
+   null
+  ],
+  [
+   "oracle",
+   "sql"
+  ]
+ ],
+ "MarkLogic Server": [
+  [
+   "marklogic",
+   null
+  ]
+ ],
+ "Milvus": [
+  [
+   "milvus",
+   null
+  ]
+ ],
+ "MaxDB": [
+  [
+   "maxdb",
+   null
+  ]
+ ],
+ "ObjectDB": [
+  [
+   "objectdb",
+   null
+  ]
+ ],
+ "Amazon Aurora": [
+  [
+   "amazon aurora",
+   null
+  ],
+  [
+   "aurora",
+   "mysql"
+  ],
+  [
+   "aurora",
+   "rds"
+  ]
+ ],
+ "Couchbase": [
+  [
+   "couchbase",
+   null
+  ]
+ ],
+ "Google Cloud Datastore": [
+  [
+   "cloud datastore",
+   null
+  ],
+  [
+   "google cloud datastore",
+   null
+  ],
+  [
+   "datastore",
+   "google"
+  ]
+ ],
+ "Apache Kylin": [
+  [
+   "apache kylin",
+   null
+  ],
+  [
+   "kylin",
+   "olap"
+  ]
+ ],
+ "Realm": [
+  [
+   "realm",
+   "mobile"
+  ],
+  [
+   "realm",
+   "database"
+  ]
+ ],
+ "CUBRID": [
+  [
+   "cubrid",
+   null
+  ]
+ ],
+ "FileMaker Pro": [
+  [
+   "filemaker pro",
+   null
+  ],
+  [
+   "filemaker",
+   "database"
+  ]
+ ],
+ "Polyhedra": [
+  [
+   "polyhedra",
+   "database"
+  ]
+ ],
+ "dBase": [
+  [
+   "dbase",
+   null
+  ]
+ ],
+ "LibreOffice Base": [
+  [
+   "libreoffice base",
+   null
+  ]
+ ],
+ "Apache HBase": [
+  [
+   "hbase",
+   null
+  ]
+ ],
+ "FoxPro": [
+  [
+   "foxpro",
+   null
+  ],
+  [
+   "visual foxpro",
+   null
+  ]
+ ],
+ "Riak": [
+  [
+   "riak",
+   null
+  ]
+ ],
+ "SQL Anywhere": [
+  [
+   "sql anywhere",
+   null
+  ]
+ ],
+ "Aerospike": [
+  [
+   "aerospike",
+   null
+  ]
+ ],
+ "CouchDB": [
+  [
+   "couchdb",
+   null
+  ]
+ ],
+ "TimescaleDB": [
+  [
+   "timescaledb",
+   null
+  ]
+ ],
+ "Exasol": [
+  [
+   "exasol",
+   null
+  ]
+ ],
+ "Valkey": [
+  [
+   "valkey",
+   null
+  ]
+ ],
+ "Tarantool": [
+  [
+   "tarantool",
+   null
+  ]
+ ],
+ "SAP HANA": [
+  [
+   "sap hana",
+   null
+  ],
+  [
+   "hana",
+   "database"
+  ]
+ ],
+ "Greenplum": [
+  [
+   "greenplum",
+   null
+  ]
+ ],
+ "Redis": [
+  [
+   "redis",
+   null
+  ]
+ ],
+ "Bigtable": [
+  [
+   "bigtable",
+   null
+  ]
+ ],
+ "Prometheus": [
+  [
+   "prometheus",
+   "metrics"
+  ],
+  [
+   "prometheus tsdb",
+   null
+  ]
+ ],
+ "MongoDB": [
+  [
+   "mongodb",
+   null
+  ],
+  [
+   "mongo",
+   "database"
+  ]
+ ],
+ "Airtable": [
+  [
+   "airtable",
+   null
+  ]
+ ],
+ "VoltDB": [
+  [
+   "voltdb",
+   null
+  ]
+ ],
+ "InfluxDB": [
+  [
+   "influxdb",
+   null
+  ]
+ ],
+ "SAP IQ": [
+  [
+   "sap iq",
+   null
+  ],
+  [
+   "sybase iq",
+   null
+  ]
+ ],
+ "Informix": [
+  [
+   "informix",
+   null
+  ]
+ ],
+ "RethinkDB": [
+  [
+   "rethinkdb",
+   null
+  ]
+ ],
+ "TDengine": [
+  [
+   "tdengine",
+   null
+  ]
+ ],
+ "Advantage Database Server": [
+  [
+   "advantage database server",
+   null
+  ],
+  [
+   "ads",
+   "advantage"
+  ]
+ ],
+ "TiDB": [
+  [
+   "tidb",
+   null
+  ]
+ ],
+ "OrientDB": [
+  [
+   "orientdb",
+   null
+  ]
+ ],
+ "Db4o": [
+  [
+   "db4o",
+   null
+  ]
+ ],
+ "Amazon Redshift": [
+  [
+   "amazon redshift",
+   null
+  ],
+  [
+   "redshift",
+   "aws"
+  ]
+ ],
+ "Snowflake": [
+  [
+   "snowflake",
+   "warehouse"
+  ],
+  [
+   "snowflake",
+   "sql"
+  ]
+ ],
+ "InfiniDB": [
+  [
+   "infinidb",
+   null
+  ]
+ ],
+ "Azure SQL Database": [
+  [
+   "azure sql database",
+   null
+  ],
+  [
+   "sql azure",
+   null
+  ],
+  [
+   "azure sql",
+   null
+  ]
+ ],
+ "SQL Server Compact": [
+  [
+   "sql server compact",
+   null
+  ]
+ ],
+ "NexusDB": [
+  [
+   "nexusdb",
+   null
+  ]
+ ],
+ "Neo4j": [
+  [
+   "neo4j",
+   null
+  ]
+ ],
+ "LevelDB": [
+  [
+   "leveldb",
+   null
+  ]
+ ],
+ "Microsoft Access": [
+  [
+   "microsoft access",
+   null
+  ],
+  [
+   "ms access",
+   null
+  ]
+ ],
+ "Apache Druid": [
+  [
+   "apache druid",
+   null
+  ],
+  [
+   "druid",
+   "olap"
+  ]
+ ],
+ "Teradata": [
+  [
+   "teradata",
+   null
+  ]
+ ],
+ "Amazon DynamoDB": [
+  [
+   "dynamodb",
+   null
+  ],
+  [
+   "dynamo",
+   "amazon"
+  ]
+ ],
+ "Elasticsearch": [
+  [
+   "elasticsearch",
+   null
+  ]
+ ],
+ "H2": [
+  [
+   "h2 database",
+   null
+  ],
+  [
+   "h2 jdbc",
+   null
+  ],
+  [
+   "h2 in-memory",
+   null
+  ],
+  [
+   "h2 db",
+   null
+  ]
+ ],
+ "FoundationDB": [
+  [
+   "foundationdb",
+   null
+  ]
+ ],
+ "ScyllaDB": [
+  [
+   "scylladb",
+   null
+  ]
+ ],
+ "Voldemort": [
+  [
+   "project voldemort",
+   null
+  ],
+  [
+   "voldemort",
+   "linkedin"
+  ]
+ ],
+ "LMDB": [
+  [
+   "lmdb",
+   null
+  ]
+ ],
+ "Apache IoTDB": [
+  [
+   "iotdb",
+   null
+  ],
+  [
+   "apache iotdb",
+   null
+  ]
+ ],
+ "SingleStore": [
+  [
+   "singlestore",
+   null
+  ],
+  [
+   "memsql",
+   null
+  ]
+ ],
+ "InterSystems Caché": [
+  [
+   "intersystems caché",
+   null
+  ],
+  [
+   "intersystems cache",
+   null
+  ]
+ ],
+ "Vertica": [
+  [
+   "vertica",
+   null
+  ]
+ ],
+ "Amazon SimpleDB": [
+  [
+   "simpledb",
+   null
+  ],
+  [
+   "amazon simpledb",
+   null
+  ]
+ ],
+ "Azure Cosmos DB": [
+  [
+   "cosmos db",
+   null
+  ],
+  [
+   "azure cosmos db",
+   null
+  ]
+ ],
+ "Extensible Storage Engine": [
+  [
+   "extensible storage engine",
+   null
+  ],
+  [
+   "esent",
+   null
+  ]
+ ],
+ "SQLite": [
+  [
+   "sqlite",
+   null
+  ],
+  [
+   "sqlite3",
+   null
+  ]
+ ],
+ "Google Fusion Tables": [
+  [
+   "fusion tables",
+   null
+  ]
+ ],
+ "Vectorwise": [
+  [
+   "vectorwise",
+   null
+  ]
+ ],
+ "RocksDB": [
+  [
+   "rocksdb",
+   null
+  ]
+ ],
+ "Microsoft SQL Server": [
+  [
+   "microsoft sql server",
+   null
+  ],
+  [
+   "sql server",
+   null
+  ],
+  [
+   "mssql",
+   null
+  ]
+ ],
+ "RavenDB": [
+  [
+   "ravendb",
+   null
+  ]
+ ],
+ "OpenSearch": [
+  [
+   "opensearch",
+   null
+  ]
+ ],
+ "PostgreSQL": [
+  [
+   "postgresql",
+   null
+  ],
+  [
+   "postgres",
+   null
+  ]
+ ],
+ "Azure Data Explorer": [
+  [
+   "azure data explorer",
+   null
+  ],
+  [
+   "kusto",
+   "azure"
+  ]
+ ],
+ "NuoDB": [
+  [
+   "nuodb",
+   null
+  ]
+ ],
+ "Apache Phoenix": [
+  [
+   "apache phoenix",
+   null
+  ],
+  [
+   "phoenix",
+   "hbase"
+  ]
+ ],
+ "Postgres-XL": [
+  [
+   "postgres-xl",
+   null
+  ]
+ ],
+ "OpenLink Virtuoso": [
+  [
+   "openlink virtuoso",
+   null
+  ],
+  [
+   "virtuoso",
+   "sparql"
+  ]
+ ],
+ "Apache Cassandra": [
+  [
+   "apache cassandra",
+   null
+  ],
+  [
+   "cassandra",
+   "database"
+  ]
+ ],
+ "YugabyteDB": [
+  [
+   "yugabytedb",
+   null
+  ]
+ ],
+ "Access Database Engine": [
+  [
+   "access database engine",
+   null
+  ],
+  [
+   "ace oledb",
+   null
+  ]
+ ],
+ "IBM Db2": [
+  [
+   "db2",
+   "database"
+  ],
+  [
+   "ibm db2",
+   null
+  ]
+ ],
+ "IBM Netezza": [
+  [
+   "netezza",
+   null
+  ]
+ ],
+ "Infobright": [
+  [
+   "infobright",
+   null
+  ]
+ ],
+ "etcd": [
+  [
+   "etcd",
+   null
+  ]
+ ],
+ "Sybase": [
+  [
+   "sybase",
+   null
+  ],
+  [
+   "sap ase",
+   null
+  ],
+  [
+   "sybase ase",
+   null
+  ]
+ ],
+ "DataFlex": [
+  [
+   "dataflex",
+   null
+  ]
+ ],
+ "BaseX": [
+  [
+   "basex",
+   null
+  ]
+ ],
+ "CockroachDB": [
+  [
+   "cockroachdb",
+   null
+  ]
+ ],
+ "Apache Ignite": [
+  [
+   "apache ignite",
+   null
+  ],
+  [
+   "ignite",
+   "cache"
+  ]
+ ],
+ "Apache Derby": [
+  [
+   "apache derby",
+   null
+  ],
+  [
+   "derby",
+   "java"
+  ]
+ ],
+ "Ingres": [
+  [
+   "ingres",
+   "database"
+  ],
+  [
+   "ingres",
+   "postgres"
+  ]
+ ],
+ "Amazon Neptune": [
+  [
+   "amazon neptune",
+   null
+  ],
+  [
+   "neptune",
+   "graph"
+  ]
+ ],
+ "MariaDB": [
+  [
+   "mariadb",
+   null
+  ]
+ ],
+ "StarRocks": [
+  [
+   "starrocks",
+   null
+  ]
+ ],
+ "SQLBase": [
+  [
+   "sqlbase",
+   null
+  ]
+ ],
+ "Apache Pinot": [
+  [
+   "apache pinot",
+   null
+  ],
+  [
+   "pinot",
+   "olap"
+  ]
+ ],
+ "TimesTen": [
+  [
+   "timesten",
+   null
+  ]
+ ],
+ "ClickHouse": [
+  [
+   "clickhouse",
+   null
+  ]
+ ],
+ "Hypertable": [
+  [
+   "hypertable",
+   null
+  ]
+ ],
+ "Google BigQuery": [
+  [
+   "bigquery",
+   null
+  ]
+ ],
+ "Apache Solr": [
+  [
+   "apache solr",
+   null
+  ],
+  [
+   "solr",
+   "lucene"
+  ]
+ ],
+ "Zope Object Database": [
+  [
+   "zodb",
+   null
+  ],
+  [
+   "zope object database",
+   null
+  ]
+ ],
+ "ArangoDB": [
+  [
+   "arangodb",
+   null
+  ]
+ ],
+ "Tkrzw": [
+  [
+   "tkrzw",
+   null
+  ]
+ ],
+ "Transbase": [
+  [
+   "transbase",
+   null
+  ]
+ ],
+ "IBM Lotus Approach": [
+  [
+   "lotus approach",
+   null
+  ]
+ ],
+ "NonStop SQL": [
+  [
+   "nonstop sql",
+   null
+  ]
+ ],
+ "IBM Peterlee Relational Test Vehicle": [
+  [
+   "peterlee relational test vehicle",
+   null
+  ],
+  [
+   "prtv",
+   "peterlee"
+  ]
+ ],
+ "Integrated Data Store": [
+  [
+   "integrated data store",
+   null
+  ]
+ ],
+ "Cdb": [
+  [
+   "cdb",
+   "constant"
+  ]
+ ],
+ "GPUdb": [
+  [
+   "gpudb",
+   null
+  ]
+ ],
+ "ArcSDE": [
+  [
+   "arcsde",
+   null
+  ]
+ ],
+ "Microsoft Visual FoxPro": [
+  [
+   "visual foxpro",
+   null
+  ],
+  [
+   "foxpro",
+   null
+  ]
+ ],
+ "PRTV": [
+  [
+   "prtv",
+   "relational"
+  ]
+ ],
+ "GaussDB": [
+  [
+   "gaussdb",
+   null
+  ]
+ ],
+ "Actian Zen": [
+  [
+   "actian zen",
+   null
+  ]
+ ],
+ "IMS": [
+  [
+   "ibm ims",
+   null
+  ],
+  [
+   "ims",
+   "mainframe"
+  ]
+ ],
+ "Prevayler": [
+  [
+   "prevayler",
+   null
+  ]
+ ],
+ "Perst": [
+  [
+   "perst",
+   "embedded"
+  ]
+ ],
+ "FrontBase": [
+  [
+   "frontbase",
+   null
+  ]
+ ],
+ "WebScaleSQL": [
+  [
+   "webscalesql",
+   null
+  ]
+ ],
+ "IBM IS1": [
+  [
+   "is1",
+   "ibm"
+  ]
+ ],
+ "Actian NoSQL Object Database": [
+  [
+   "actian nosql",
+   null
+  ]
+ ],
+ "ADABAS": [
+  [
+   "adabas",
+   null
+  ]
+ ],
+ "MUMPS": [
+  [
+   "mumps",
+   "database"
+  ]
+ ],
+ "InfiniteGraph": [
+  [
+   "infinitegraph",
+   null
+  ]
+ ],
+ "SAND CDBMS": [
+  [
+   "sand cdbms",
+   null
+  ]
+ ],
+ "Apache Trafodion": [
+  [
+   "trafodion",
+   null
+  ]
+ ],
+ "Drizzle": [
+  [
+   "drizzle",
+   "mysql"
+  ]
+ ],
+ "SciDB": [
+  [
+   "scidb",
+   null
+  ]
+ ],
+ "Borland Database Engine": [
+  [
+   "borland database engine",
+   null
+  ]
+ ],
+ "Windows Internal Database": [
+  [
+   "windows internal database",
+   null
+  ]
+ ],
+ "MICRO Relational Database Management System": [
+  [
+   "micro relational database management system",
+   null
+  ]
+ ],
+ "Butler SQL": [
+  [
+   "butler sql",
+   null
+  ]
+ ],
+ "Panorama": [
+  [
+   "panorama",
+   "database"
+  ]
+ ],
+ "eXtremeDB": [
+  [
+   "extremedb",
+   null
+  ]
+ ],
+ "NitrosBase": [
+  [
+   "nitrosbase",
+   null
+  ]
+ ],
+ "YDB": [
+  [
+   "ydb",
+   "yandex"
+  ]
+ ],
+ "MaxCompute": [
+  [
+   "maxcompute",
+   null
+  ],
+  [
+   "odps",
+   "alibaba"
+  ]
+ ],
+ "Firebird": [
+  [
+   "firebird",
+   "database"
+  ],
+  [
+   "firebirdsql",
+   null
+  ]
+ ],
+ "Truviso": [
+  [
+   "truviso",
+   null
+  ]
+ ],
+ "Clusterpoint": [
+  [
+   "clusterpoint",
+   null
+  ]
+ ],
+ "Paradox": [
+  [
+   "paradox",
+   "database"
+  ]
+ ],
+ "SequoiaDB": [
+  [
+   "sequoiadb",
+   null
+  ]
+ ],
+ "InfinityDB": [
+  [
+   "infinitydb",
+   null
+  ]
+ ],
+ "IDMS": [
+  [
+   "idms",
+   null
+  ]
+ ],
+ "Clustrix": [
+  [
+   "clustrix",
+   null
+  ]
+ ],
+ "Palo": [
+  [
+   "palo",
+   "olap"
+  ]
+ ],
+ "Apache Doris": [
+  [
+   "apache doris",
+   null
+  ],
+  [
+   "doris",
+   "olap"
+  ]
+ ],
+ "RisingWave": [
+  [
+   "risingwave",
+   null
+  ]
+ ],
+ "Firebolt": [
+  [
+   "firebolt",
+   "database"
+  ]
+ ],
+ "IBM System R": [
+  [
+   "ibm system r",
+   null
+  ],
+  [
+   "system r",
+   "relational"
+  ]
+ ],
+ "Multics Relational Data Store": [
+  [
+   "multics relational data store",
+   null
+  ]
+ ],
+ "Britton Lee IDM": [
+  [
+   "britton lee",
+   null
+  ]
+ ],
+ "GUN": [
+  [
+   "gun",
+   "graph"
+  ],
+  [
+   "gun.js",
+   null
+  ]
+ ],
+ "REAL Server": [
+  [
+   "real server",
+   "database"
+  ]
+ ],
+ "ObjectStore": [
+  [
+   "objectstore",
+   "database"
+  ]
+ ],
+ "Apache OpenOffice Base": [
+  [
+   "openoffice base",
+   null
+  ]
+ ],
+ "Keyspace": [
+  [
+   "keyspace",
+   "paxos"
+  ]
+ ],
+ "CA Datacom/DB": [
+  [
+   "datacom/db",
+   null
+  ],
+  [
+   "ca datacom",
+   null
+  ]
+ ],
+ "Mimer SQL": [
+  [
+   "mimer sql",
+   null
+  ]
+ ],
+ "DBOMP": [
+  [
+   "dbomp",
+   null
+  ]
+ ],
+ "C-Store": [
+  [
+   "c-store",
+   "column"
+  ]
+ ],
+ "StarBase": [
+  [
+   "starbase",
+   "database"
+  ]
+ ],
+ "Postgres Plus Advanced Server": [
+  [
+   "postgres plus advanced server",
+   null
+  ]
+ ],
+ "Hologres": [
+  [
+   "hologres",
+   null
+  ]
+ ],
+ "Bento": [
+  [
+   "bento",
+   "database"
+  ]
+ ],
+ "Comdb2": [
+  [
+   "comdb2",
+   null
+  ]
+ ],
+ "Altibase": [
+  [
+   "altibase",
+   null
+  ]
+ ],
+ "GemStone/S": [
+  [
+   "gemstone/s",
+   null
+  ],
+  [
+   "gemstone",
+   "smalltalk"
+  ]
+ ],
+ "Adabas D": [
+  [
+   "adabas d",
+   null
+  ]
+ ],
+ "Actian Vector": [
+  [
+   "actian vector",
+   null
+  ]
+ ],
+ "Basis Database": [
+  [
+   "basis database",
+   null
+  ]
+ ],
+ "solidDB": [
+  [
+   "soliddb",
+   null
+  ]
+ ],
+ "Apache Accumulo": [
+  [
+   "accumulo",
+   null
+  ]
+ ],
+ "Amazon DocumentDB": [
+  [
+   "amazon documentdb",
+   null
+  ],
+  [
+   "documentdb",
+   "aws"
+  ]
+ ],
+ "R:Base": [],
+ "Oracle NoSQL Database": [
+  [
+   "oracle nosql database",
+   null
+  ],
+  [
+   "oracle nosql",
+   null
+  ]
+ ],
+ "IBM Business System 12": [
+  [
+   "business system 12",
+   null
+  ]
+ ],
+ "Rasdaman": [
+  [
+   "rasdaman",
+   null
+  ]
+ ],
+ "Strozzi NoSQL": [
+  [
+   "strozzi nosql",
+   null
+  ]
+ ],
+ "Elliptics": [
+  [
+   "elliptics",
+   null
+  ]
+ ],
+ "mSQL": [
+  [
+   "msql",
+   null
+  ]
+ ],
+ "Borland Reflex": [
+  [
+   "borland reflex",
+   null
+  ]
+ ],
+ "Cloudflare D1": [
+  [
+   "cloudflare d1",
+   null
+  ],
+  [
+   "d1 database",
+   null
+  ],
+  [
+   "d1 sqlite",
+   null
+  ]
+ ],
+ "LucidDB": [
+  [
+   "luciddb",
+   null
+  ]
+ ],
+ "IBM SQL/DS": [
+  [
+   "sql/ds",
+   null
+  ]
+ ],
+ "Umbra": [
+  [
+   "umbra",
+   "database"
+  ]
+ ],
+ "UniVerse": [
+  [
+   "universe",
+   "unidata"
+  ]
+ ],
+ "EXist": [
+  [
+   "exist-db",
+   null
+  ],
+  [
+   "exist",
+   "xquery"
+  ]
+ ],
+ "Oracle Rdb": [
+  [
+   "oracle rdb",
+   null
+  ],
+  [
+   "rdb",
+   "openvms"
+  ]
+ ],
+ "NoSQLz": [
+  [
+   "nosqlz",
+   null
+  ]
+ ],
+ "SESAM": [
+  [
+   "sesam",
+   "database"
+  ]
+ ],
+ "Kirix Strata": [
+  [
+   "kirix strata",
+   null
+  ]
+ ],
+ "Sedna": [
+  [
+   "sedna",
+   "xml"
+  ]
+ ],
+ "Dataphor": [
+  [
+   "dataphor",
+   null
+  ]
+ ],
+ "OpenEdge Database": [
+  [
+   "openedge database",
+   null
+  ],
+  [
+   "openedge",
+   null
+  ]
+ ],
+ "Percona Server for MySQL": [
+  [
+   "percona server",
+   null
+  ]
+ ],
+ "Rocket U2": [
+  [
+   "rocket u2",
+   null
+  ]
+ ],
+ "ObjectDatabase++": [
+  [
+   "objectdatabase++",
+   null
+  ]
+ ],
+ "Odaba": [
+  [
+   "odaba",
+   null
+  ]
+ ],
+ "Superbase": [
+  [
+   "superbase",
+   "database"
+  ]
+ ],
+ "Fluidinfo": [
+  [
+   "fluidinfo",
+   null
+  ]
+ ],
+ "4th Dimension": [
+  [
+   "4th dimension",
+   "database"
+  ]
+ ],
+ "Databend": [
+  [
+   "databend",
+   null
+  ]
+ ],
+ "SQream DB": [
+  [
+   "sqream",
+   null
+  ]
+ ],
+ "IdeaList": [
+  [
+   "idealist",
+   "database"
+  ]
+ ],
+ "XLeratorDB": [
+  [
+   "xleratordb",
+   null
+  ]
+ ],
+ "Polyhedra DBMS": [
+  [
+   "polyhedra",
+   "database"
+  ]
+ ],
+ "Starcounter": [
+  [
+   "starcounter",
+   null
+  ]
+ ],
+ "System 2000": [
+  [
+   "system 2000",
+   "database"
+  ]
+ ],
+ "Objectivity/DB": [
+  [
+   "objectivity/db",
+   null
+  ]
+ ],
+ "OceanBase": [
+  [
+   "oceanbase",
+   null
+  ]
+ ],
+ "Empress Embedded Database": [
+  [
+   "empress database",
+   null
+  ],
+  [
+   "empress embedded database",
+   null
+  ]
+ ],
+ "PointBase": [
+  [
+   "pointbase",
+   null
+  ]
+ ],
+ "QuickDex": [
+  [
+   "quickdex",
+   null
+  ]
+ ],
+ "ELDIS": [
+  [
+   "eldis",
+   "database"
+  ]
+ ],
+ "Unisys RDMS 2200": [
+  [
+   "rdms 2200",
+   null
+  ]
+ ],
+ "Linter SQL RDBMS": [
+  [
+   "linter",
+   "sql"
+  ]
+ ],
+ "EDB Postgres Advanced Server": [
+  [
+   "edb postgres advanced server",
+   null
+  ],
+  [
+   "enterprisedb",
+   null
+  ],
+  [
+   "edb",
+   "postgres"
+  ]
+ ],
+ "TerminusDB": [
+  [
+   "terminusdb",
+   null
+  ]
+ ],
+ "IMAGE": [
+  [
+   "image/3000",
+   null
+  ],
+  [
+   "image",
+   "hp3000"
+  ]
+ ],
+ "Xeround": [
+  [
+   "xeround",
+   null
+  ]
+ ],
+ "DataEase": [
+  [
+   "dataease",
+   null
+  ]
+ ],
+ "Aster Data nCluster": [
+  [
+   "aster data ncluster",
+   null
+  ],
+  [
+   "ncluster",
+   "aster"
+  ],
+  [
+   "aster data",
+   null
+  ]
+ ],
+ "Progress OpenEdge": [
+  [
+   "openedge",
+   null
+  ],
+  [
+   "progress openedge",
+   null
+  ],
+  [
+   "openedge",
+   "progress"
+  ]
+ ],
+ "IBM PRTV": [
+  [
+   "prtv",
+   "ibm"
+  ],
+  [
+   "ibm prtv",
+   null
+  ]
+ ]
+}

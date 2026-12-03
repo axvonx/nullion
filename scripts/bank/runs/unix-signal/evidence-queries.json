@@ -1,0 +1,446 @@
+{
+ "SIGCANCEL": [
+  [
+   "sigcancel",
+   null
+  ]
+ ],
+ "SIGTHAW": [
+  [
+   "sigthaw",
+   null
+  ]
+ ],
+ "SIGVTALRM": [
+  [
+   "sigvtalrm",
+   null
+  ],
+  [
+   "vtalrm",
+   "signal"
+  ]
+ ],
+ "SIGTERM": [
+  [
+   "sigterm",
+   null
+  ]
+ ],
+ "SIGJVM2": [
+  [
+   "sigjvm2",
+   null
+  ]
+ ],
+ "SIGMSG": [
+  [
+   "sigmsg",
+   null
+  ]
+ ],
+ "SIGKILL": [
+  [
+   "sigkill",
+   null
+  ]
+ ],
+ "SIGALRM": [
+  [
+   "sigalrm",
+   null
+  ],
+  [
+   "alrm",
+   "signal"
+  ]
+ ],
+ "SIGIO": [
+  [
+   "sigio",
+   null
+  ],
+  [
+   "sigpoll",
+   null
+  ]
+ ],
+ "SIGWINCH": [
+  [
+   "sigwinch",
+   null
+  ],
+  [
+   "winch",
+   "signal"
+  ]
+ ],
+ "SIGRTMIN": [
+  [
+   "sigrtmin",
+   null
+  ],
+  [
+   "rtmin",
+   "signal"
+  ]
+ ],
+ "SIGTRAP": [
+  [
+   "sigtrap",
+   null
+  ],
+  [
+   "trace trap",
+   "signal"
+  ]
+ ],
+ "SIGJVM1": [
+  [
+   "sigjvm1",
+   null
+  ]
+ ],
+ "SIGILL": [
+  [
+   "sigill",
+   null
+  ],
+  [
+   "illegal instruction",
+   "signal"
+  ]
+ ],
+ "SIGFREEZE": [
+  [
+   "sigfreeze",
+   null
+  ]
+ ],
+ "SIGCHLD": [
+  [
+   "sigchld",
+   null
+  ],
+  [
+   "sigcld",
+   null
+  ]
+ ],
+ "SIGTHR": [
+  [
+   "sigthr",
+   null
+  ]
+ ],
+ "SIGCPUFAIL": [
+  [
+   "sigcpufail",
+   null
+  ]
+ ],
+ "SIGTSTP": [
+  [
+   "sigtstp",
+   null
+  ],
+  [
+   "tstp",
+   "signal"
+  ]
+ ],
+ "SIGPRE": [
+  [
+   "sigpre",
+   null
+  ]
+ ],
+ "SIGPWR": [
+  [
+   "sigpwr",
+   null
+  ],
+  [
+   "power failure",
+   "signal"
+  ]
+ ],
+ "SIGUSR1": [
+  [
+   "sigusr1",
+   null
+  ],
+  [
+   "usr1",
+   "signal"
+  ]
+ ],
+ "SIGINFO": [
+  [
+   "siginfo",
+   null
+  ]
+ ],
+ "SIGSTOP": [
+  [
+   "sigstop",
+   null
+  ]
+ ],
+ "SIGTTOU": [
+  [
+   "sigttou",
+   null
+  ],
+  [
+   "ttou",
+   "signal"
+  ]
+ ],
+ "SIGKAP": [
+  [
+   "sigkap",
+   null
+  ]
+ ],
+ "SIGXFSZ": [
+  [
+   "sigxfsz",
+   null
+  ],
+  [
+   "xfsz",
+   "signal"
+  ]
+ ],
+ "SIGCONT": [
+  [
+   "sigcont",
+   null
+  ]
+ ],
+ "SIGEMT": [
+  [
+   "sigemt",
+   null
+  ],
+  [
+   "emt",
+   "signal"
+  ]
+ ],
+ "SIGMIGRATE": [
+  [
+   "sigmigrate",
+   null
+  ]
+ ],
+ "SIGUSR2": [
+  [
+   "sigusr2",
+   null
+  ],
+  [
+   "usr2",
+   "signal"
+  ]
+ ],
+ "SIGLOST": [
+  [
+   "siglost",
+   null
+  ]
+ ],
+ "SIGSAK": [
+  [
+   "sigsak",
+   null
+  ],
+  [
+   "secure attention key",
+   "signal"
+  ]
+ ],
+ "SIGABRT": [
+  [
+   "sigabrt",
+   null
+  ],
+  [
+   "sigiot",
+   null
+  ]
+ ],
+ "SIGXCPU": [
+  [
+   "sigxcpu",
+   null
+  ],
+  [
+   "xcpu",
+   "signal"
+  ]
+ ],
+ "SIGBUS": [
+  [
+   "sigbus",
+   null
+  ],
+  [
+   "bus error",
+   "signal"
+  ]
+ ],
+ "SIGSYS": [
+  [
+   "sigsys",
+   null
+  ],
+  [
+   "sigunused",
+   null
+  ],
+  [
+   "bad system call",
+   "signal"
+  ]
+ ],
+ "SIGQUIT": [
+  [
+   "sigquit",
+   null
+  ]
+ ],
+ "SIGVIRT": [
+  [
+   "sigvirt",
+   null
+  ]
+ ],
+ "SIGRTMAX": [
+  [
+   "sigrtmax",
+   null
+  ],
+  [
+   "rtmax",
+   "signal"
+  ]
+ ],
+ "SIGDANGER": [
+  [
+   "sigdanger",
+   null
+  ]
+ ],
+ "SIGPROF": [
+  [
+   "sigprof",
+   null
+  ],
+  [
+   "prof",
+   "signal"
+  ]
+ ],
+ "SIGHUP": [
+  [
+   "sighup",
+   null
+  ],
+  [
+   "hup",
+   "signal"
+  ],
+  [
+   "hangup",
+   "signal"
+  ]
+ ],
+ "SIGWAITING": [
+  [
+   "sigwaiting",
+   null
+  ]
+ ],
+ "SIGINT": [
+  [
+   "sigint",
+   null
+  ]
+ ],
+ "SIGTTIN": [
+  [
+   "sigttin",
+   null
+  ],
+  [
+   "ttin",
+   "signal"
+  ]
+ ],
+ "SIGFPE": [
+  [
+   "sigfpe",
+   null
+  ],
+  [
+   "fpe",
+   "signal"
+  ]
+ ],
+ "SIGSOUND": [
+  [
+   "sigsound",
+   null
+  ]
+ ],
+ "SIGSEGV": [
+  [
+   "sigsegv",
+   null
+  ],
+  [
+   "segv",
+   "signal"
+  ]
+ ],
+ "SIGURG": [
+  [
+   "sigurg",
+   null
+  ],
+  [
+   "urg",
+   "signal"
+  ]
+ ],
+ "SIGGRANT": [
+  [
+   "siggrant",
+   null
+  ]
+ ],
+ "SIGPIPE": [
+  [
+   "sigpipe",
+   null
+  ],
+  [
+   "broken pipe",
+   "signal"
+  ]
+ ],
+ "SIGRETRACT": [
+  [
+   "sigretract",
+   null
+  ]
+ ],
+ "SIGLIBRT": [
+  [
+   "siglibrt",
+   null
+  ]
+ ]
+}

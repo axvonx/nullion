@@ -278,5 +278,25 @@
  "Strangler Fig": {
   "score": 2.27,
   "confidence": 0.58
+ },
+ "Rename Column": {
+  "score": 2.84,
+  "confidence": 0.4
+ },
+ "Introduce Surrogate Key": {
+  "score": 2.21,
+  "confidence": 0.5
+ },
+ "Form Template Method": {
+  "score": 2.15,
+  "confidence": 0.3
+ },
+ "Replace Column with Table": {
+  "score": 1.79,
+  "confidence": 0.46
+ },
+ "Drop Column": {
+  "score": 2.45,
+  "confidence": 0.2
  }
 }

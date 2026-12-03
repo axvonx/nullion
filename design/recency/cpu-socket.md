@@ -8,7 +8,7 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. One signal only: not a confirmed rise (1)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
 - **LGA 1954** (Race condition today) — wiki LGA_1954: no recorded readers in 2024-11 under this or a former title, 4,523 a month now (Hacker News does not agree)
 

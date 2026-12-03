@@ -4,16 +4,16 @@
 
 ## 1. Lifted one tier by a confirmed rise (1; 1 would move in the bank)
 
-- **Kimi**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "kimi + moonshot": 2 in the two years to 2024-12, 402 since (316 of them in the last 12 months); wiki Kimi_(AI): no recorded readers in 2024-11 under this or a former title, 26,098 a month now
+- **Kimi**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "kimi + moonshot": 2 in the two years to 2024-12, 402 since (316 of them in the last 12 months), by 2 people before and 303 since in 235 threads; wiki Kimi_(AI): no recorded readers in 2024-11 under this or a former title, 26,098 a month now
 
 ## 2. Risen, but already in the head: no lift (4)
 
-- **Claude** (Off-by-one today) — hn "anthropic claude": 240 in the two years to 2024-12, 845 since (604 of them in the last 12 months); wiki Claude_(AI): 57,279 readers a month in 2024-11, 205,177 now
-- **DeepSeek** (Null pointer exception today) — hn "deepseek": 294 in the two years to 2024-12, 18,111 since (10,250 of them in the last 12 months); wiki DeepSeek_(AI): no recorded readers in 2024-11 under this or a former title, 16,051 a month now
-- **Doubao** (Null pointer exception today) — hn "doubao": 2 in the two years to 2024-12, 55 since (44 of them in the last 12 months); wiki Doubao: no recorded readers in 2024-11 under this or a former title, 8,292 a month now
-- **Tongyi Qianwen** (Null pointer exception today) — hn "qwen": 253 in the two years to 2024-12, 9,164 since (7,324 of them in the last 12 months)
+- **Claude** (Off-by-one today) — hn "anthropic claude": 240 in the two years to 2024-12, 845 since (604 of them in the last 12 months), by 201 people before and 708 since in 766 threads; wiki Claude_(AI): 57,279 readers a month in 2024-11, 205,177 now
+- **DeepSeek** (Null pointer exception today) — hn "deepseek": 294 in the two years to 2024-12, 18,111 since (10,250 of them in the last 12 months), by 201 people before and 7,708 since in 6,412 threads; wiki DeepSeek_(AI): no recorded readers in 2024-11 under this or a former title, 16,051 a month now
+- **Doubao** (Null pointer exception today) — hn "doubao": 2 in the two years to 2024-12, 55 since (44 of them in the last 12 months), by 2 people before and 45 since in 48 threads; wiki Doubao: no recorded readers in 2024-11 under this or a former title, 8,292 a month now
+- **Tongyi Qianwen** (Null pointer exception today) — hn "qwen": 253 in the two years to 2024-12, 9,164 since (7,324 of them in the last 12 months), by 187 people before and 4,197 since in 3,462 threads
 
-## 3. One signal only: not a confirmed rise (7)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (7)
 
 - **Brave Leo** (Race condition today) — wiki Brave_Leo: 615 readers a month in 2024-11, 1,689 now (Hacker News does not agree)
 - **GigaChat** (Race condition today) — wiki GigaChat: 933 readers a month in 2024-11, 1,875 now (Hacker News does not agree)

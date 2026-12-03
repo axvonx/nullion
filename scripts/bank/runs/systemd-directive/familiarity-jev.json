@@ -1242,5 +1242,777 @@
  "ExecCondition": {
   "score": 1.31,
   "confidence": 0.66
+ },
+ "PrivateNetwork": {
+  "score": 2.14,
+  "confidence": 0.53
+ },
+ "PrivateDevices": {
+  "score": 1.88,
+  "confidence": 0.52
+ },
+ "ReadOnlyPaths": {
+  "score": 1.82,
+  "confidence": 0.54
+ },
+ "LimitNOFILE": {
+  "score": 2.54,
+  "confidence": 0.68
+ },
+ "Nice": {
+  "score": 2.43,
+  "confidence": 0.56
+ },
+ "Slice": {
+  "score": 1.9,
+  "confidence": 0.45
+ },
+ "BlockIOAccounting": {
+  "score": 1.62,
+  "confidence": 0.6
+ },
+ "CPUAccounting": {
+  "score": 2.01,
+  "confidence": 0.48
+ },
+ "CPUAffinity": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "CoredumpFilter": {
+  "score": 1.69,
+  "confidence": 0.55
+ },
+ "DeviceAllow": {
+  "score": 1.38,
+  "confidence": 0.67
+ },
+ "DevicePolicy": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "InaccessiblePaths": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ "KillSignal": {
+  "score": 2.17,
+  "confidence": 0.64
+ },
+ "MemoryLow": {
+  "score": 1.56,
+  "confidence": 0.53
+ },
+ "MemoryMin": {
+  "score": 1.72,
+  "confidence": 0.55
+ },
+ "TemporaryFileSystem": {
+  "score": 1.74,
+  "confidence": 0.56
+ },
+ "RuntimeDirectory": {
+  "score": 2.12,
+  "confidence": 0.62
+ },
+ "IPCNamespacePath": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "NetworkNamespacePath": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "Personality": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ "PrivateIPC": {
+  "score": 1.73,
+  "confidence": 0.57
+ },
+ "ImportCredential": {
+  "score": 0.9,
+  "confidence": 0.57
+ },
+ "AppArmorProfile": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "AllowedCPUs": {
+  "score": 1.51,
+  "confidence": 0.59
+ },
+ "BindReadOnlyPaths": {
+  "score": 1.52,
+  "confidence": 0.61
+ },
+ "CPUSchedulingPolicy": {
+  "score": 1.1,
+  "confidence": 0.66
+ },
+ "CPUSchedulingPriority": {
+  "score": 1.47,
+  "confidence": 0.59
+ },
+ "CPUSchedulingResetOnFork": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "CacheDirectory": {
+  "score": 1.73,
+  "confidence": 0.55
+ },
+ "ConfigurationDirectory": {
+  "score": 1.76,
+  "confidence": 0.48
+ },
+ "ExecPaths": {
+  "score": 1.46,
+  "confidence": 0.53
+ },
+ "FinalKillSignal": {
+  "score": 1.12,
+  "confidence": 0.44
+ },
+ "IODeviceWeight": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "IOSchedulingClass": {
+  "score": 1.14,
+  "confidence": 0.66
+ },
+ "IOSchedulingPriority": {
+  "score": 1.27,
+  "confidence": 0.64
+ },
+ "IPAccounting": {
+  "score": 1.35,
+  "confidence": 0.66
+ },
+ "IPAddressAllow": {
+  "score": 1.29,
+  "confidence": 0.62
+ },
+ "IgnoreSIGPIPE": {
+  "score": 1.35,
+  "confidence": 0.64
+ },
+ "LimitAS": {
+  "score": 1.14,
+  "confidence": 0.68
+ },
+ "LimitCORE": {
+  "score": 1.6,
+  "confidence": 0.6
+ },
+ "LimitCPU": {
+  "score": 1.95,
+  "confidence": 0.49
+ },
+ "LimitDATA": {
+  "score": 1.64,
+  "confidence": 0.5
+ },
+ "LimitFSIZE": {
+  "score": 1.59,
+  "confidence": 0.57
+ },
+ "LimitLOCKS": {
+  "score": 1.37,
+  "confidence": 0.6
+ },
+ "LimitMEMLOCK": {
+  "score": 1.8,
+  "confidence": 0.53
+ },
+ "LimitMSGQUEUE": {
+  "score": 0.93,
+  "confidence": 0.64
+ },
+ "LimitNICE": {
+  "score": 1.62,
+  "confidence": 0.56
+ },
+ "LimitNPROC": {
+  "score": 2.19,
+  "confidence": 0.55
+ },
+ "LimitRSS": {
+  "score": 1.78,
+  "confidence": 0.54
+ },
+ "LimitRTPRIO": {
+  "score": 1.05,
+  "confidence": 0.66
+ },
+ "LimitRTTIME": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "LimitSIGPENDING": {
+  "score": 1.18,
+  "confidence": 0.66
+ },
+ "LimitSTACK": {
+  "score": 1.74,
+  "confidence": 0.54
+ },
+ "LoadCredential": {
+  "score": 1.29,
+  "confidence": 0.67
+ },
+ "LogExtraFields": {
+  "score": 0.89,
+  "confidence": 0.57
+ },
+ "LogFilterPatterns": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "LogNamespace": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "LogRateLimitBurst": {
+  "score": 1.38,
+  "confidence": 0.68
+ },
+ "LogRateLimitIntervalSec": {
+  "score": 1.35,
+  "confidence": 0.66
+ },
+ "LogsDirectory": {
+  "score": 1.92,
+  "confidence": 0.48
+ },
+ "MemoryAccounting": {
+  "score": 1.73,
+  "confidence": 0.55
+ },
+ "MemoryHigh": {
+  "score": 1.84,
+  "confidence": 0.49
+ },
+ "MemoryKSM": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "MemorySwapMax": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "MemoryTHP": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "MountFlags": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "NUMAMask": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "NUMAPolicy": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "NoExecPaths": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "PAMName": {
+  "score": 0.99,
+  "confidence": 0.51
+ },
+ "PassEnvironment": {
+  "score": 1.91,
+  "confidence": 0.64
+ },
+ "PrivateBPF": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "PrivateMounts": {
+  "score": 1.89,
+  "confidence": 0.52
+ },
+ "PrivatePIDs": {
+  "score": 1.36,
+  "confidence": 0.66
+ },
+ "PrivateUsers": {
+  "score": 1.65,
+  "confidence": 0.58
+ },
+ "ProcSubset": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "ProtectClock": {
+  "score": 1.4,
+  "confidence": 0.66
+ },
+ "ProtectControlGroups": {
+  "score": 1.5,
+  "confidence": 0.64
+ },
+ "ProtectHostname": {
+  "score": 1.44,
+  "confidence": 0.63
+ },
+ "ProtectKernelLogs": {
+  "score": 1.55,
+  "confidence": 0.6
+ },
+ "ProtectKernelModules": {
+  "score": 1.38,
+  "confidence": 0.64
+ },
+ "RestartKillSignal": {
+  "score": 1.51,
+  "confidence": 0.62
+ },
+ "RestrictAddressFamilies": {
+  "score": 1.39,
+  "confidence": 0.66
+ },
+ "RestrictFileSystems": {
+  "score": 1.57,
+  "confidence": 0.62
+ },
+ "RestrictRealtime": {
+  "score": 1.21,
+  "confidence": 0.68
+ },
+ "RestrictSUIDSGID": {
+  "score": 1.43,
+  "confidence": 0.64
+ },
+ "RootImage": {
+  "score": 1.1,
+  "confidence": 0.64
+ },
+ "SELinuxContext": {
+  "score": 1.26,
+  "confidence": 0.67
+ },
+ "SecureBits": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "SendSIGHUP": {
+  "score": 1.84,
+  "confidence": 0.48
+ },
+ "SendSIGKILL": {
+  "score": 1.52,
+  "confidence": 0.53
+ },
+ "SetLoginEnvironment": {
+  "score": 1.08,
+  "confidence": 0.62
+ },
+ "SmackProcessLabel": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "StandardError": {
+  "score": 2.11,
+  "confidence": 0.36
+ },
+ "StandardInput": {
+  "score": 2.58,
+  "confidence": 0.64
+ },
+ "StandardInputData": {
+  "score": 1.35,
+  "confidence": 0.62
+ },
+ "StandardInputText": {
+  "score": 1.61,
+  "confidence": 0.54
+ },
+ "StateDirectory": {
+  "score": 2.01,
+  "confidence": 0.61
+ },
+ "SyslogFacility": {
+  "score": 1.79,
+  "confidence": 0.52
+ },
+ "SyslogLevel": {
+  "score": 1.71,
+  "confidence": 0.48
+ },
+ "SyslogLevelPrefix": {
+  "score": 0.95,
+  "confidence": 0.64
+ },
+ "SystemCallArchitectures": {
+  "score": 0.88,
+  "confidence": 0.55
+ },
+ "SystemCallErrorNumber": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "SystemCallLog": {
+  "score": 0.71,
+  "confidence": 0.68
+ },
+ "TTYColumns": {
+  "score": 1.17,
+  "confidence": 0.62
+ },
+ "TTYPath": {
+  "score": 1.46,
+  "confidence": 0.54
+ },
+ "TTYReset": {
+  "score": 1.57,
+  "confidence": 0.6
+ },
+ "TTYRows": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "TTYVHangup": {
+  "score": 1.25,
+  "confidence": 0.6
+ },
+ "TTYVTDisallocate": {
+  "score": 0.91,
+  "confidence": 0.66
+ },
+ "TasksAccounting": {
+  "score": 1.54,
+  "confidence": 0.61
+ },
+ "TimerSlackNSec": {
+  "score": 0.9,
+  "confidence": 0.67
+ },
+ "UMask": {
+  "score": 2.15,
+  "confidence": 0.52
+ },
+ "UnsetEnvironment": {
+  "score": 1.23,
+  "confidence": 0.66
+ },
+ "UserNamespacePath": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "UtmpIdentifier": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "UtmpMode": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "WatchdogSignal": {
+  "score": 1.24,
+  "confidence": 0.7
+ },
+ "RemoveIPC": {
+  "score": 1.92,
+  "confidence": 0.63
+ },
+ "RootDirectory": {
+  "score": 1.38,
+  "confidence": 0.63
+ },
+ "SupplementaryGroups": {
+  "score": 1.9,
+  "confidence": 0.5
+ },
+ "AllowedMemoryNodes": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "BPFDelegateAttachments": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "BPFDelegateCommands": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "BPFDelegateMaps": {
+  "score": 0.12,
+  "confidence": 0.93
+ },
+ "BPFDelegatePrograms": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "BPFProgram": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "BindLogSockets": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "BindNetworkInterface": {
+  "score": 0.94,
+  "confidence": 0.56
+ },
+ "CPUPressureThresholdSec": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "CPUPressureWatch": {
+  "score": 0.27,
+  "confidence": 0.9
+ },
+ "CPUSetPartition": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "CacheDirectoryAccounting": {
+  "score": 1.02,
+  "confidence": 0.68
+ },
+ "CacheDirectoryMode": {
+  "score": 1.28,
+  "confidence": 0.64
+ },
+ "CacheDirectoryQuota": {
+  "score": 1.02,
+  "confidence": 0.66
+ },
+ "ConfigurationDirectoryMode": {
+  "score": 1.1,
+  "confidence": 0.67
+ },
+ "CoredumpReceive": {
+  "score": 0.81,
+  "confidence": 0.58
+ },
+ "DelegateNamespaces": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "DelegateSubgroup": {
+  "score": 0.73,
+  "confidence": 0.63
+ },
+ "DisableControllers": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "ExecSearchPath": {
+  "score": 1.28,
+  "confidence": 0.6
+ },
+ "ExtensionDirectories": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "ExtensionImagePolicy": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "ExtensionImages": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "IOPressureThresholdSec": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "IOPressureWatch": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "IOUringFilter": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "IPEgressFilterPath": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "IPIngressFilterPath": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "LoadCredentialEncrypted": {
+  "score": 0.77,
+  "confidence": 0.61
+ },
+ "LogsDirectoryAccounting": {
+  "score": 1.09,
+  "confidence": 0.65
+ },
+ "LogsDirectoryMode": {
+  "score": 1.27,
+  "confidence": 0.66
+ },
+ "LogsDirectoryQuota": {
+  "score": 1.12,
+  "confidence": 0.66
+ },
+ "ManagedOOMMemoryPressure": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "ManagedOOMMemoryPressureDurationSec": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "ManagedOOMMemoryPressureLimit": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "MemoryPressureThresholdSec": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "MemoryPressureWatch": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "MemoryZSwapMax": {
+  "score": 1.12,
+  "confidence": 0.46
+ },
+ "MemoryZSwapWriteback": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "MountAPIVFS": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "MountImagePolicy": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "MountImages": {
+  "score": 0.86,
+  "confidence": 0.6
+ },
+ "NFTSet": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "RestrictNetworkInterfaces": {
+  "score": 1.39,
+  "confidence": 0.66
+ },
+ "RootEphemeral": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "RootHash": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "RootHashSignature": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "RootImageOptions": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "RootImagePolicy": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "RootMStack": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "RootVerity": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "RuntimeDirectoryMode": {
+  "score": 1.46,
+  "confidence": 0.66
+ },
+ "RuntimeDirectoryPreserve": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "SetCredential": {
+  "score": 1.24,
+  "confidence": 0.59
+ },
+ "SetCredentialEncrypted": {
+  "score": 0.88,
+  "confidence": 0.68
+ },
+ "StartupAllowedCPUs": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "StartupAllowedMemoryNodes": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "StartupCPUWeight": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "StartupIOWeight": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "StartupMemoryHigh": {
+  "score": 0.97,
+  "confidence": 0.53
+ },
+ "StartupMemoryLow": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "StartupMemoryMax": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "StartupMemorySwapMax": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "StartupMemoryZSwapMax": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "StateDirectoryAccounting": {
+  "score": 1.08,
+  "confidence": 0.66
+ },
+ "StateDirectoryMode": {
+  "score": 1.47,
+  "confidence": 0.64
+ },
+ "StateDirectoryQuota": {
+  "score": 0.97,
+  "confidence": 0.69
+ },
+ "SocketBindAllow": {
+  "score": 1.01,
+  "confidence": 0.68
+ },
+ "SocketBindDeny": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "CPUQuotaPeriodSec": {
+  "score": 1.08,
+  "confidence": 0.69
+ },
+ "TimeoutCleanSec": {
+  "score": 1.23,
+  "confidence": 0.66
  }
 }

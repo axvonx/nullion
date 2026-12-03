@@ -586,5 +586,13 @@
  "vsyscall": {
   "score": 0.44,
   "confidence": 0.78
+ },
+ "slub_debug": {
+  "score": 1.01,
+  "confidence": 0.71
+ },
+ "scsi_mod.scan": {
+  "score": 0.65,
+  "confidence": 0.69
  }
 }

@@ -2262,5 +2262,29 @@
  "RFCOMM": {
   "score": 1.06,
   "confidence": 0.76
+ },
+ "SAP": {
+  "score": 1.72,
+  "confidence": 0.45
+ },
+ "LLC": {
+  "score": 1.2,
+  "confidence": 0.62
+ },
+ "SCCP": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "TUP": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "ASP": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "ZIP": {
+  "score": 0.34,
+  "confidence": 0.84
  }
 }

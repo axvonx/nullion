@@ -8,14 +8,13 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. One signal only: not a confirmed rise (1)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
 - **Powersort** (Race condition today) — wiki Powersort: no recorded readers in 2024-11 under this or a former title, 2,057 a month now (Hacker News does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (3)
+## 4. Fallen (report only, by the owner's rule) (2)
 
 - **selection sort** (Off-by-one today) — wiki Selection_sort: 10,282 -> 2,728 readers a month
-- **merge-insertion sort** (Heisenbug today) — wiki Merge-insertion_sort: 1,886 -> 565 readers a month
 - **Polyphase merge sort** (Heisenbug today) — wiki Polyphase_merge_sort: 320 -> 40 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?

@@ -1068,17 +1068,55 @@ class Recency(unittest.TestCase):
 
     TIDE = {"wiki": 0.61, "hn": 0.84}
 
-    def row(self, series, wiki0=0, wiki=0, bare=False):
+    def row(self, series, wiki0=0, wiki=0, bare=False, who=None):
+        """`who`: per query, the different people who wrote it (before, in the first 12 months since, in the last 12,
+        since), as recency.py's second fetch finds them; a query without it has not been fetched yet."""
         RC = load("recency_t", "scripts/bank/recency.py")
-        r = {"series": [{"q": q, "bare": " + " not in q, "prev": a, "now": z, "y2": y2} for q, a, z, y2 in series],
+        people = {q: {w: {"mentions": 0, "people": n, "threads": n, "top": 1} for w, n in zip(("prev", "y1", "y2", "now"), ns)}
+                  for q, ns in (who or {}).items()}
+        r = {"series": [{"q": q, "bare": " + " not in q, "prev": a, "now": z, "y2": y2, "who": people.get(q)}
+                        for q, a, z, y2 in series],
              "title": "Article", "bare": bare, "wiki0": wiki0, "wiki": wiki}
         RC.rise(r, self.TIDE)
         return r
 
     def test_a_bare_phrase_rise_on_hacker_news_is_enough(self):
-        r = self.row([("402 payment required", 40, 65, 43), ("http 402", 23, 93, 73)])  # x402: a burst on one query
+        series = [("402 payment required", 40, 65, 43), ("http 402", 23, 93, 73)]  # x402: a burst on one query
+        r = self.row(series, who={"http 402": (17, 19, 59, 77)})
         self.assertEqual(r["rise"], "solo")
         self.assertIn('"http 402": 23', r["signals"])
+        self.assertIn("by 17 people before and 77 since", r["signals"])
+        r = self.row(series)  # before the second fetch nothing is confirmed, and the query is asked for
+        self.assertIsNone(r["rise"])
+        self.assertEqual([s["q"] for s in r["ask"]], ["http 402"])
+
+    def test_mentions_from_a_few_accounts_are_not_a_rise(self):
+        # "exasol": 69 mentions since, 28 of them from three accounts (one the vendor's). 23 people is not 50.
+        r = self.row([("exasol", 1, 69, 41)], who={"exasol": (1, 14, 15, 23)})
+        self.assertIsNone(r["rise"])
+        self.assertIn("under 50 people", r["near"])
+        # "icewm": 40 of its 105 mentions were one thread; its people went 39 -> 67, neither 3x nor a burst.
+        r = self.row([("icewm", 64, 105, 81)], who={"icewm": (39, 20, 53, 67)})
+        self.assertIsNone(r["rise"])
+
+    def test_a_new_name_for_a_known_thing_is_not_a_rise(self):
+        # Minetest became Luanti in 2024-10: the new name's counts rose from nothing, the thing's did not.
+        who = {"luanti": (14, 38, 56, 89)}
+        r = self.row([("luanti", 15, 127, 65), ("minetest", 138, 75, 31)], who=who)
+        self.assertIsNone(r["rise"])
+        self.assertEqual(r["ask"], [])
+        self.assertIn('"minetest" had 138 before and 75 since', r["near"])
+        self.assertEqual(self.row([("luanti", 15, 127, 65)], who=who)["rise"], "solo")  # what it was without the old name
+        # A smaller older form does not take a rise back: "402 payment required" (40) is under "http 402" now (93).
+
+    def test_symbols_the_search_drops_cannot_carry_a_query(self):
+        # "all(*)" was searched as "all": 82,828 -> 151,883 "mentions" lifted ALL(*) parsing a tier.
+        RC = load("recency_u", "scripts/bank/recency.py")
+        words = {"all", "code", "blocks", "parsing", "parser", "box", "last", "exam"}
+        for bad in ("all(*)", "all(*) parsing", "ll(*)", "code::blocks", "s&box", "#p", "c=p", "402"):
+            self.assertIsNotNone(RC.unusable(bad, words), bad)
+        for fine in ("lr(1) parser", "c++", "ml-dsa", "humanity's last exam", "xterm.js", "gitlab ci/cd", "http 402"):
+            self.assertIsNone(RC.unusable(fine, words), fine)
 
     def test_counts_of_different_queries_are_never_mixed(self):
         # The second pass took each window's best query: 5 before (one query) against 100 since (another) was a "rise".
@@ -1090,7 +1128,8 @@ class Recency(unittest.TestCase):
         r = self.row([("bolt + browser", 28, 58, 27)], wiki0=333, wiki=278)  # bolt.new, not the browser
         self.assertIsNone(r["rise"])
         self.assertIn("a context query", r["near"])
-        r = self.row([("kimi + moonshot", 2, 402, 316)], wiki0=0, wiki=26098)  # with Wikipedia agreeing it does
+        # With Wikipedia agreeing it does (its counts are fetched a second time first, like every rise's).
+        r = self.row([("kimi + moonshot", 2, 402, 316)], wiki0=0, wiki=26098, who={"kimi + moonshot": (2, 60, 200, 250)})
         self.assertEqual(r["rise"], "both")
 
     def test_a_new_article_about_an_old_thing_is_not_a_rise(self):
@@ -1138,6 +1177,42 @@ class Recency(unittest.TestCase):
         with self.assertRaises(SystemExit):
             self.scored(True, measured="2026-01-01")
         self.assertIsNone(self.scored(False, measured="2026-01-01")["Risen"]["rise"])  # without the flag: left out
+
+    def test_one_unusable_query_does_not_fail_the_batch(self):
+        # Sonnet wrote "mk + plan9" for a two-character name twice running, and the whole 44-category run stopped.
+        RC = load("recency_q", "scripts/bank/recency.py")
+        reply = {"_context": "build", "mk": ["mk + plan9", "MK FILE"], "GNU Make": ["gnu make"]}
+        answers = [{"name": "mk", "aliases": []}, {"name": "GNU Make", "aliases": ["gmake"]}]
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(RC, "HERE", pathlib.Path(t)), \
+                mock.patch.object(RC.llm, "call", lambda model, text, validate, log: validate(reply)), \
+                contextlib.redirect_stdout(io.StringIO()) as out:
+            qs = RC.queries_for("x", {"prompt": "Name a build tool", "accepts": ""}, answers, set())
+        self.assertEqual(qs, {"mk": [], "GNU Make": [("gnu make", None)]})  # mk is left for the report's "no query" list
+        self.assertIn("dropped 2 unusable queries", out.getvalue())
+
+    def queries(self, reply, answers, cached=None):
+        RC = load("recency_q2", "scripts/bank/recency.py")
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(RC, "HERE", pathlib.Path(t)), \
+                mock.patch.object(RC.llm, "call", lambda model, text, validate, log: validate(reply)), \
+                contextlib.redirect_stdout(io.StringIO()) as out:
+            if cached is not None:
+                (pathlib.Path(t) / "runs" / "x").mkdir(parents=True)
+                (pathlib.Path(t) / "runs" / "x" / "evidence-queries.json").write_text(json.dumps(cached))
+            return RC.queries_for("x", {"prompt": "Name a thing", "accepts": ""}, [{"name": n, "aliases": []} for n in answers],
+                                  {"all"}), out.getvalue()
+
+    def test_quoted_queries_are_read_and_a_reply_that_loses_most_answers_is_asked_again(self):
+        # Sonnet quoted all 118 queries of string-matching-algorithm; each was dropped and 57 of 57 answers went unmeasured.
+        qs, _ = self.queries({"_context": "matching", "Set Horspool": ['"set horspool"'], "Raita": ['"raita" + matching']},
+                             ["Set Horspool", "Raita"])
+        self.assertEqual(qs, {"Set Horspool": [("set horspool", None)], "Raita": [("raita", "matching")]})
+        with self.assertRaisesRegex(ValueError, "2 of 3 answers lost every query"):  # llm.call asks again on this
+            self.queries({"_context": "class", "A": ["a + class"], "B": ["b + class"], "Cee": ["cee class"]}, ["A", "B", "Cee"])
+
+    def test_a_cached_query_meets_todays_rules(self):
+        qs, out = self.queries({}, ["ALL(*) parsing"], cached={"ALL(*) parsing": [["all(*)", None], ["antlr4 adaptive ll", None]]})
+        self.assertEqual(qs, {"ALL(*) parsing": [("antlr4 adaptive ll", None)]})
+        self.assertIn("removed 1 cached queries", out)
 
     def test_the_lift_never_reaches_off_by_one(self):
         import score as S  # pyright: ignore[reportMissingImports]

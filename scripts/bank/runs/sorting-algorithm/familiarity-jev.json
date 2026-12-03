@@ -242,5 +242,21 @@
  "X + Y sorting": {
   "score": 2.18,
   "confidence": 0.0
+ },
+ "Fluxsort": {
+  "score": 0.16,
+  "confidence": 0.95
+ },
+ "Crumsort": {
+  "score": 0.25,
+  "confidence": 0.86
+ },
+ "Weak-heap sort": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Cartesian tree sort": {
+  "score": 0.24,
+  "confidence": 0.88
  }
 }

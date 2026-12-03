@@ -502,5 +502,17 @@
  "Lottery scheduling": {
   "score": 1.9,
   "confidence": 0.66
+ },
+ "SCHED_RR": {
+  "score": 3.53,
+  "confidence": 0.57
+ },
+ "BEAM scheduler": {
+  "score": 0.99,
+  "confidence": 0.64
+ },
+ "FINO": {
+  "score": 2.58,
+  "confidence": 0.09
  }
 }

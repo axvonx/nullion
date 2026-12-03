@@ -1,0 +1,487 @@
+{
+ ".dynsym": [
+  [
+   ".dynsym",
+   null
+  ]
+ ],
+ ".strtab": [
+  [
+   ".strtab",
+   null
+  ],
+  [
+   "string table",
+   "elf"
+  ]
+ ],
+ ".gnu.version": [
+  [
+   ".gnu.version",
+   null
+  ],
+  [
+   "versym",
+   null
+  ]
+ ],
+ ".BTF_ids": [
+  [
+   ".btf_ids",
+   null
+  ]
+ ],
+ ".tdata": [
+  [
+   ".tdata",
+   null
+  ]
+ ],
+ ".interp": [
+  [
+   ".interp",
+   null
+  ]
+ ],
+ ".eh_frame": [],
+ ".rel.plt": [
+  [
+   ".rel.plt",
+   null
+  ]
+ ],
+ ".rodata": [
+  [
+   ".rodata",
+   null
+  ],
+  [
+   "rodata",
+   "section"
+  ],
+  [
+   "read-only data",
+   "elf"
+  ]
+ ],
+ ".fini_array": [
+  [
+   ".fini_array",
+   null
+  ]
+ ],
+ ".stack_sizes": [],
+ ".gcc_except_table": [
+  [
+   ".gcc_except_table",
+   null
+  ]
+ ],
+ ".llvm.call-graph-profile": [
+  [
+   ".llvm.call-graph-profile",
+   null
+  ]
+ ],
+ ".comment": [
+  [
+   ".comment",
+   "section"
+  ],
+  [
+   ".comment",
+   "elf"
+  ]
+ ],
+ ".debug_info": [
+  [
+   ".debug_info",
+   null
+  ],
+  [
+   "debug_info",
+   "dwarf"
+  ]
+ ],
+ ".linker-options": [
+  [
+   ".linker-options",
+   "section"
+  ]
+ ],
+ ".note.Linux": [
+  [
+   ".note.linux",
+   null
+  ]
+ ],
+ "__ex_table": [
+  [
+   "exception table",
+   "kernel"
+  ]
+ ],
+ ".gnu_debugaltlink": [
+  [
+   ".gnu_debugaltlink",
+   null
+  ]
+ ],
+ ".eh_frame_hdr": [
+  [
+   ".eh_frame_hdr",
+   null
+  ]
+ ],
+ ".fini": [
+  [
+   ".fini",
+   "init"
+  ],
+  [
+   ".fini",
+   "section"
+  ]
+ ],
+ ".got.plt": [
+  [
+   ".got.plt",
+   null
+  ]
+ ],
+ "__param": [],
+ ".gnu_debuglink": [
+  [
+   ".gnu_debuglink",
+   null
+  ]
+ ],
+ ".debug_line": [
+  [
+   ".debug_line",
+   null
+  ]
+ ],
+ ".debug_abbrev": [
+  [
+   ".debug_abbrev",
+   null
+  ]
+ ],
+ ".symtab": [
+  [
+   ".symtab",
+   null
+  ],
+  [
+   "symbol table",
+   "elf"
+  ]
+ ],
+ ".debug_aranges": [
+  [
+   ".debug_aranges",
+   null
+  ]
+ ],
+ ".note.ABI-tag": [
+  [
+   ".note.abi-tag",
+   null
+  ]
+ ],
+ "__ksymtab": [
+  [
+   "__ksymtab",
+   null
+  ]
+ ],
+ ".tm_clone_table": [
+  [
+   ".tm_clone_table",
+   null
+  ]
+ ],
+ ".dynamic": [
+  [
+   ".dynamic",
+   "section"
+  ],
+  [
+   "dynamic section",
+   "elf"
+  ]
+ ],
+ ".init_array": [
+  [
+   ".init_array",
+   null
+  ]
+ ],
+ ".rel.dyn": [
+  [
+   ".rel.dyn",
+   null
+  ]
+ ],
+ ".tbss": [
+  [
+   ".tbss",
+   null
+  ]
+ ],
+ ".note.gnu.build-id": [
+  [
+   ".note.gnu.build-id",
+   null
+  ]
+ ],
+ ".gnu.version_r": [
+  [
+   "verneed",
+   null
+  ]
+ ],
+ ".data": [
+  [
+   ".data",
+   "section"
+  ],
+  [
+   ".data",
+   "elf"
+  ]
+ ],
+ ".dtors": [
+  [
+   ".dtors",
+   null
+  ]
+ ],
+ ".note.gnu.property": [
+  [
+   ".note.gnu.property",
+   null
+  ]
+ ],
+ ".llvm_faultmaps": [
+  [
+   ".llvm_faultmaps",
+   null
+  ]
+ ],
+ ".plt": [
+  [
+   ".plt",
+   "got"
+  ],
+  [
+   "procedure linkage table",
+   null
+  ]
+ ],
+ ".plt.got": [
+  [
+   ".plt.got",
+   null
+  ]
+ ],
+ ".init.data": [
+  [
+   ".init.data",
+   null
+  ]
+ ],
+ ".BTF": [
+  [
+   ".btf",
+   "section"
+  ],
+  [
+   "btf",
+   "bpf"
+  ]
+ ],
+ ".text": [
+  [
+   ".text",
+   "section"
+  ],
+  [
+   ".text",
+   "elf"
+  ]
+ ],
+ ".got": [
+  [
+   ".got",
+   "plt"
+  ],
+  [
+   "global offset table",
+   null
+  ],
+  [
+   ".got",
+   "elf"
+  ]
+ ],
+ ".rodata.str1.1": [
+  [
+   ".rodata.str1.1",
+   null
+  ]
+ ],
+ ".note.stapsdt": [
+  [
+   ".note.stapsdt",
+   null
+  ]
+ ],
+ ".init.text": [
+  [
+   ".init.text",
+   null
+  ]
+ ],
+ ".debug_ranges": [
+  [
+   ".debug_ranges",
+   null
+  ]
+ ],
+ ".dynstr": [
+  [
+   ".dynstr",
+   null
+  ]
+ ],
+ ".gnu.hash": [
+  [
+   ".gnu.hash",
+   null
+  ]
+ ],
+ ".init": [
+  [
+   ".init",
+   "fini"
+  ],
+  [
+   ".init",
+   "section"
+  ]
+ ],
+ ".ARM.attributes": [
+  [
+   ".arm.attributes",
+   null
+  ]
+ ],
+ ".data..percpu": [
+  [
+   ".data..percpu",
+   null
+  ]
+ ],
+ ".stab": [
+  [
+   ".stab",
+   "section"
+  ],
+  [
+   ".stab",
+   "debug"
+  ]
+ ],
+ ".hash": [
+  [
+   ".hash",
+   "section"
+  ],
+  [
+   ".hash",
+   "elf"
+  ]
+ ],
+ ".stapsdt.base": [
+  [
+   ".stapsdt.base",
+   null
+  ]
+ ],
+ ".bss": [
+  [
+   ".bss",
+   null
+  ],
+  [
+   "bss",
+   "section"
+  ]
+ ],
+ ".gnu.linkonce.this_module": [
+  [
+   ".gnu.linkonce.this_module",
+   null
+  ]
+ ],
+ ".rela.dyn": [
+  [
+   ".rela.dyn",
+   null
+  ]
+ ],
+ ".llvm_stackmaps": [
+  [
+   ".llvm_stackmaps",
+   null
+  ]
+ ],
+ ".debug_str": [
+  [
+   ".debug_str",
+   null
+  ]
+ ],
+ ".rela.plt": [
+  [
+   ".rela.plt",
+   null
+  ]
+ ],
+ ".debug_frame": [
+  [
+   ".debug_frame",
+   null
+  ]
+ ],
+ ".ctors": [
+  [
+   ".ctors",
+   null
+  ]
+ ],
+ ".modinfo": [
+  [
+   ".modinfo",
+   null
+  ]
+ ],
+ ".shstrtab": [
+  [
+   ".shstrtab",
+   null
+  ],
+  [
+   "section header string table",
+   null
+  ]
+ ],
+ ".rela.text": [
+  [
+   ".rela.text",
+   null
+  ]
+ ]
+}

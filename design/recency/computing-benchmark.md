@@ -4,13 +4,13 @@
 
 ## 1. Lifted one tier by a confirmed rise (2; 2 would move in the bank)
 
-- **GPQA**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "gpqa": 21 in the two years to 2024-12, 129 since (71 of them in the last 12 months)
-- **Humanity's Last Exam**: scored Memory leak -> Null pointer exception; `--apply` moves it from Heisenbug (the bank is already off the scorer's Memory leak) — hn "humanity's last exam": 4 in the two years to 2024-12, 124 since (56 of them in the last 12 months); wiki Humanity's_Last_Exam: no recorded readers in 2024-11 under this or a former title, 7,709 a month now
+- **GPQA**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "gpqa": 21 in the two years to 2024-12, 129 since (71 of them in the last 12 months), by 17 people before and 102 since in 103 threads
+- **Humanity's Last Exam**: scored Memory leak -> Null pointer exception; `--apply` moves it from Heisenbug (the bank is already off the scorer's Memory leak) — hn "humanity's last exam": 4 in the two years to 2024-12, 124 since (56 of them in the last 12 months), by 3 people before and 118 since in 91 threads; wiki Humanity's_Last_Exam: no recorded readers in 2024-11 under this or a former title, 7,709 a month now
 
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. One signal only: not a confirmed rise (8)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (8)
 
 - **EQ-Bench** (Heisenbug today) — hn "eqbench": 2 in the two years to 2024-12, 38 since (14 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **IFEval** (Heisenbug today) — hn "ifeval": 6 in the two years to 2024-12, 21 since (14 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
@@ -37,7 +37,7 @@
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
 
-## 6. Answers no query can find (0)
+## 6. Answers no query can find (1)
 
-(none)
+k6
 

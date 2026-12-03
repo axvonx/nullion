@@ -8,7 +8,7 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. One signal only: not a confirmed rise (2)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
 - **KIM-1** (Heisenbug today) — hn "kim-1 + 6502": 6 in the two years to 2024-12, 31 since (16 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Oric-1** (Heisenbug today) — hn "oric-1": 8 in the two years to 2024-12, 27 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)

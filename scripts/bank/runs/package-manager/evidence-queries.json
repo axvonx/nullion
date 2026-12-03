@@ -1,0 +1,606 @@
+{
+ "Pipenv": [
+  [
+   "pipenv",
+   null
+  ]
+ ],
+ "Zypper": [
+  [
+   "zypper",
+   null
+  ]
+ ],
+ "Conda": [
+  [
+   "conda",
+   null
+  ]
+ ],
+ "Conan": [
+  [
+   "conan",
+   "c++"
+  ],
+  [
+   "conan",
+   "package"
+  ]
+ ],
+ "pnpm": [
+  [
+   "pnpm",
+   null
+  ],
+  [
+   "performant npm",
+   null
+  ]
+ ],
+ "rpm": [
+  [
+   "rpm",
+   "package"
+  ],
+  [
+   "rpm",
+   "fedora"
+  ],
+  [
+   "red hat package manager",
+   null
+  ]
+ ],
+ "aptitude": [
+  [
+   "aptitude",
+   "package"
+  ]
+ ],
+ "CocoaPods": [
+  [
+   "cocoapods",
+   null
+  ]
+ ],
+ "opam": [
+  [
+   "opam",
+   "ocaml"
+  ],
+  [
+   "opam",
+   null
+  ]
+ ],
+ "pacman": [
+  [
+   "pacman",
+   "arch"
+  ],
+  [
+   "pacman",
+   "linux"
+  ]
+ ],
+ "Chocolatey": [
+  [
+   "chocolatey",
+   "windows"
+  ],
+  [
+   "choco",
+   "windows"
+  ]
+ ],
+ "Carthage": [
+  [
+   "carthage",
+   "swift"
+  ],
+  [
+   "carthage",
+   "ios"
+  ]
+ ],
+ "vcpkg": [
+  [
+   "vcpkg",
+   null
+  ]
+ ],
+ "Guix": [
+  [
+   "guix",
+   null
+  ],
+  [
+   "gnu guix",
+   null
+  ]
+ ],
+ "Windows Installer": [
+  [
+   "windows installer",
+   null
+  ],
+  [
+   "msiexec",
+   null
+  ]
+ ],
+ "apt": [
+  [
+   "apt",
+   "debian"
+  ],
+  [
+   "apt",
+   "ubuntu"
+  ],
+  [
+   "advanced package tool",
+   null
+  ]
+ ],
+ "MacPorts": [
+  [
+   "macports",
+   null
+  ]
+ ],
+ "Fink": [
+  [
+   "fink",
+   "macos"
+  ],
+  [
+   "fink",
+   "package"
+  ]
+ ],
+ "swupd": [
+  [
+   "swupd",
+   null
+  ]
+ ],
+ "lix": [
+  [
+   "lix",
+   "nix"
+  ]
+ ],
+ "XBPS": [
+  [
+   "xbps",
+   null
+  ],
+  [
+   "x binary package system",
+   null
+  ]
+ ],
+ "Spack": [
+  [
+   "spack",
+   "hpc"
+  ],
+  [
+   "spack",
+   "package"
+  ]
+ ],
+ "CPAN": [
+  [
+   "cpan",
+   "perl"
+  ]
+ ],
+ "nix": [
+  [
+   "nix",
+   "nixos"
+  ],
+  [
+   "nix package manager",
+   null
+  ],
+  [
+   "nix",
+   "package"
+  ]
+ ],
+ "Cargo": [
+  [
+   "cargo",
+   "rust"
+  ]
+ ],
+ "Composer": [
+  [
+   "composer",
+   "php"
+  ],
+  [
+   "php composer",
+   null
+  ]
+ ],
+ "FreeBSD Ports": [
+  [
+   "freebsd ports",
+   null
+  ],
+  [
+   "ports collection",
+   null
+  ]
+ ],
+ "mamba": [
+  [
+   "mamba",
+   "conda"
+  ],
+  [
+   "mamba",
+   "package"
+  ]
+ ],
+ "pkg_add": [
+  [
+   "pkg_add",
+   null
+  ]
+ ],
+ "pkgin": [
+  [
+   "pkgin",
+   null
+  ]
+ ],
+ "Flatpak": [
+  [
+   "flatpak",
+   null
+  ]
+ ],
+ "Homebrew": [
+  [
+   "homebrew",
+   "macos"
+  ],
+  [
+   "brew",
+   "macos"
+  ],
+  [
+   "linuxbrew",
+   null
+  ]
+ ],
+ "slackpkg": [
+  [
+   "slackpkg",
+   null
+  ]
+ ],
+ "Scoop": [
+  [
+   "scoop",
+   "windows"
+  ],
+  [
+   "scoop",
+   "powershell"
+  ]
+ ],
+ "Hex": [
+  [
+   "hex",
+   "elixir"
+  ],
+  [
+   "hex",
+   "erlang"
+  ]
+ ],
+ "Portage": [
+  [
+   "portage",
+   "gentoo"
+  ],
+  [
+   "gentoo portage",
+   null
+  ]
+ ],
+ "eepm": [
+  [
+   "eepm",
+   null
+  ],
+  [
+   "easy package manager",
+   null
+  ]
+ ],
+ "Synaptic": [
+  [
+   "synaptic",
+   "package"
+  ],
+  [
+   "synaptic",
+   "debian"
+  ]
+ ],
+ "OpenBSD ports": [
+  [
+   "openbsd ports",
+   null
+  ],
+  [
+   "ports",
+   "openbsd"
+  ]
+ ],
+ "FreeBSD pkg": [
+  [
+   "pkgng",
+   null
+  ],
+  [
+   "pkg",
+   "freebsd"
+  ]
+ ],
+ "Poetry": [
+  [
+   "poetry",
+   "python"
+  ],
+  [
+   "python poetry",
+   null
+  ]
+ ],
+ "Snap": [
+  [
+   "snap",
+   "ubuntu"
+  ],
+  [
+   "snapd",
+   null
+  ]
+ ],
+ "apk": [
+  [
+   "apk",
+   "alpine"
+  ],
+  [
+   "alpine package keeper",
+   null
+  ]
+ ],
+ "IPS": [
+  [
+   "image packaging system",
+   null
+  ],
+  [
+   "ips",
+   "solaris"
+  ]
+ ],
+ "stplr": [
+  [
+   "stplr",
+   null
+  ]
+ ],
+ "yum": [
+  [
+   "yum",
+   "package"
+  ],
+  [
+   "yellowdog updater modified",
+   null
+  ]
+ ],
+ "winget": [
+  [
+   "winget",
+   null
+  ],
+  [
+   "windows package manager",
+   null
+  ]
+ ],
+ "npm": [
+  [
+   "npm",
+   "package"
+  ],
+  [
+   "node package manager",
+   null
+  ]
+ ],
+ "Emdebian Grip": [
+  [
+   "emdebian grip",
+   null
+  ],
+  [
+   "emdebian",
+   null
+  ]
+ ],
+ "DUB": [
+  [
+   "dub",
+   "dlang"
+  ],
+  [
+   "dub",
+   "package"
+  ]
+ ],
+ "pip": [
+  [
+   "pip",
+   "python"
+  ],
+  [
+   "pip3",
+   null
+  ]
+ ],
+ "urpmi": [
+  [
+   "urpmi",
+   null
+  ]
+ ],
+ "Julia Pkg": [
+  [
+   "pkg",
+   "julia"
+  ],
+  [
+   "julia pkg",
+   null
+  ]
+ ],
+ "RubyGems": [
+  [
+   "rubygems",
+   null
+  ],
+  [
+   "gem",
+   "ruby"
+  ]
+ ],
+ "PackageKit": [
+  [
+   "packagekit",
+   null
+  ]
+ ],
+ "Cabal": [
+  [
+   "cabal",
+   "haskell"
+  ],
+  [
+   "cabal",
+   "package"
+  ]
+ ],
+ "installp": [
+  [
+   "installp",
+   "aix"
+  ]
+ ],
+ "Yarn": [
+  [
+   "yarn",
+   "npm"
+  ],
+  [
+   "yarn package manager",
+   null
+  ]
+ ],
+ "dnf": [
+  [
+   "dnf",
+   "package"
+  ],
+  [
+   "dnf5",
+   null
+  ],
+  [
+   "dandified yum",
+   null
+  ]
+ ],
+ "SwiftPM": [
+  [
+   "swiftpm",
+   null
+  ],
+  [
+   "swift package manager",
+   null
+  ]
+ ],
+ "pkgsrc": [
+  [
+   "pkgsrc",
+   null
+  ]
+ ],
+ "Nimble": [
+  [
+   "nimble",
+   "nim"
+  ]
+ ],
+ "NuGet": [
+  [
+   "nuget",
+   null
+  ]
+ ],
+ "eopkg": [
+  [
+   "eopkg",
+   null
+  ]
+ ],
+ "Entropy": [
+  [
+   "sabayon entropy",
+   null
+  ],
+  [
+   "entropy",
+   "sabayon"
+  ]
+ ],
+ "Pub": [
+  [
+   "pub",
+   "dart"
+  ],
+  [
+   "dart pub",
+   null
+  ]
+ ],
+ "Bundler": [
+  [
+   "bundler",
+   "ruby"
+  ],
+  [
+   "bundler",
+   "gem"
+  ]
+ ],
+ "dpkg": [
+  [
+   "dpkg",
+   null
+  ]
+ ]
+}

@@ -1,0 +1,462 @@
+{
+ "Forgejo Actions": [
+  [
+   "forgejo actions",
+   null
+  ]
+ ],
+ "Agola": [
+  [
+   "agola",
+   null
+  ]
+ ],
+ "Apache Continuum": [
+  [
+   "apache continuum",
+   null
+  ],
+  [
+   "continuum",
+   "maven"
+  ]
+ ],
+ "Bitten": [
+  [
+   "bitten",
+   "trac"
+  ]
+ ],
+ "Google Cloud Build": [
+  [
+   "google cloud build",
+   null
+  ],
+  [
+   "cloud build",
+   "google"
+  ]
+ ],
+ "Concourse": [
+  [
+   "concourse ci",
+   null
+  ],
+  [
+   "concourse",
+   "pipeline"
+  ]
+ ],
+ "buddybuild": [
+  [
+   "buddybuild",
+   null
+  ]
+ ],
+ "GitLab CI": [
+  [
+   "gitlab ci",
+   null
+  ],
+  [
+   "gitlab-ci",
+   null
+  ],
+  [
+   "gitlab ci/cd",
+   null
+  ]
+ ],
+ "TeamCity": [
+  [
+   "teamcity",
+   null
+  ]
+ ],
+ "Dagger": [
+  [
+   "dagger",
+   "pipeline"
+  ]
+ ],
+ "Snap CI": [
+  [
+   "snap ci",
+   null
+  ]
+ ],
+ "Argo Workflows": [
+  [
+   "argo workflows",
+   null
+  ],
+  [
+   "argo workflow",
+   null
+  ]
+ ],
+ "QuickBuild": [
+  [
+   "quickbuild",
+   null
+  ]
+ ],
+ "Vexor": [
+  [
+   "vexor",
+   "ci"
+  ]
+ ],
+ "Tinderbox": [
+  [
+   "tinderbox",
+   "mozilla"
+  ]
+ ],
+ "Jenkins": [
+  [
+   "jenkins",
+   "build"
+  ],
+  [
+   "jenkins ci",
+   null
+  ]
+ ],
+ "Azure Pipelines": [
+  [
+   "azure pipelines",
+   null
+  ],
+  [
+   "azure pipeline",
+   null
+  ],
+  [
+   "azure devops pipelines",
+   null
+  ]
+ ],
+ "Hudson": [
+  [
+   "hudson",
+   "jenkins"
+  ]
+ ],
+ "Pulse": [
+  [
+   "pulse",
+   "zutubi"
+  ],
+  [
+   "pulse",
+   "continuous"
+  ]
+ ],
+ "Xcode Cloud": [
+  [
+   "xcode cloud",
+   null
+  ]
+ ],
+ "Cirrus CI": [
+  [
+   "cirrus ci",
+   null
+  ]
+ ],
+ "Bamboo": [
+  [
+   "bamboo",
+   "atlassian"
+  ],
+  [
+   "bamboo",
+   "build"
+  ]
+ ],
+ "GoCD": [
+  [
+   "gocd",
+   null
+  ],
+  [
+   "go continuous delivery",
+   null
+  ]
+ ],
+ "Brigade": [
+  [
+   "brigade",
+   "kubernetes"
+  ]
+ ],
+ "Laminar": [
+  [
+   "laminar",
+   "ci"
+  ]
+ ],
+ "Appcircle": [
+  [
+   "appcircle",
+   null
+  ]
+ ],
+ "AWS CodeBuild": [
+  [
+   "codebuild",
+   null
+  ],
+  [
+   "aws codebuild",
+   null
+  ]
+ ],
+ "Buildkite": [
+  [
+   "buildkite",
+   null
+  ]
+ ],
+ "AppVeyor": [
+  [
+   "appveyor",
+   null
+  ]
+ ],
+ "Prow": [
+  [
+   "prow",
+   "kubernetes"
+  ]
+ ],
+ "Travis CI": [
+  [
+   "travis ci",
+   null
+  ],
+  [
+   "travis-ci",
+   null
+  ]
+ ],
+ "Buddy": [
+  [
+   "buddy.works",
+   null
+  ],
+  [
+   "buddy",
+   "pipeline"
+  ]
+ ],
+ "Heroku CI": [
+  [
+   "heroku ci",
+   null
+  ]
+ ],
+ "CloudBees CI": [
+  [
+   "cloudbees ci",
+   null
+  ],
+  [
+   "cloudbees core",
+   null
+  ]
+ ],
+ "Bitbucket Pipelines": [
+  [
+   "bitbucket pipelines",
+   null
+  ],
+  [
+   "bitbucket pipeline",
+   null
+  ]
+ ],
+ "Tekton": [
+  [
+   "tekton",
+   null
+  ],
+  [
+   "tekton pipelines",
+   null
+  ]
+ ],
+ "Bitrise": [
+  [
+   "bitrise",
+   null
+  ]
+ ],
+ "Drone": [
+  [
+   "drone ci",
+   null
+  ],
+  [
+   "drone",
+   "pipeline"
+  ]
+ ],
+ "CircleCI": [
+  [
+   "circleci",
+   null
+  ],
+  [
+   "circle ci",
+   null
+  ]
+ ],
+ "Gitea Actions": [
+  [
+   "gitea actions",
+   null
+  ]
+ ],
+ "Nevercode": [
+  [
+   "nevercode",
+   null
+  ]
+ ],
+ "Taskcluster": [
+  [
+   "taskcluster",
+   null
+  ]
+ ],
+ "Visual Studio App Center": [
+  [
+   "visual studio app center",
+   null
+  ],
+  [
+   "app center",
+   "microsoft"
+  ]
+ ],
+ "Strider CI": [
+  [
+   "strider ci",
+   null
+  ]
+ ],
+ "Harness CI": [
+  [
+   "harness ci",
+   null
+  ]
+ ],
+ "Hydra": [
+  [
+   "hydra",
+   "nixos"
+  ]
+ ],
+ "Wercker": [
+  [
+   "wercker",
+   null
+  ]
+ ],
+ "Codeship": [
+  [
+   "codeship",
+   null
+  ]
+ ],
+ "builds.sr.ht": [
+  [
+   "builds.sr.ht",
+   null
+  ]
+ ],
+ "Semaphore CI": [
+  [
+   "semaphore ci",
+   null
+  ],
+  [
+   "semaphoreci",
+   null
+  ]
+ ],
+ "Shippable": [
+  [
+   "shippable",
+   "pipeline"
+  ]
+ ],
+ "Apache Gump": [
+  [
+   "apache gump",
+   null
+  ]
+ ],
+ "Buildbot": [
+  [
+   "buildbot",
+   null
+  ]
+ ],
+ "Codemagic": [
+  [
+   "codemagic",
+   null
+  ]
+ ],
+ "CruiseControl": [
+  [
+   "cruisecontrol",
+   null
+  ],
+  [
+   "cruise control",
+   "build"
+  ]
+ ],
+ "Zuul": [
+  [
+   "zuul",
+   "openstack"
+  ],
+  [
+   "zuul ci",
+   null
+  ]
+ ],
+ "GitHub Actions": [
+  [
+   "github actions",
+   null
+  ],
+  [
+   "gh actions",
+   null
+  ]
+ ],
+ "Solano CI": [
+  [
+   "solano ci",
+   null
+  ]
+ ],
+ "Woodpecker CI": [
+  [
+   "woodpecker ci",
+   null
+  ]
+ ],
+ "Probo": [
+  [
+   "probo",
+   "preview"
+  ]
+ ]
+}

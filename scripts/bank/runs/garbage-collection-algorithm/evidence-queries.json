@@ -1,0 +1,574 @@
+{
+ "Metronome": [
+  [
+   "metronome",
+   "gc"
+  ],
+  [
+   "metronome",
+   "garbage"
+  ],
+  [
+   "metronome",
+   "realtime"
+  ]
+ ],
+ "Brooks forwarding pointer": [
+  [
+   "brooks forwarding pointer",
+   null
+  ],
+  [
+   "brooks pointer",
+   null
+  ],
+  [
+   "brooks",
+   "forwarding"
+  ]
+ ],
+ "LXR": [
+  [
+   "lxr",
+   "gc"
+  ],
+  [
+   "lxr",
+   "garbage"
+  ],
+  [
+   "lxr",
+   "immix"
+  ]
+ ],
+ "Concurrent garbage collection": [
+  [
+   "concurrent garbage collection",
+   null
+  ],
+  [
+   "concurrent gc",
+   null
+  ],
+  [
+   "concurrent collector",
+   "garbage"
+  ]
+ ],
+ "RC Immix": [
+  [
+   "rc immix",
+   null
+  ],
+  [
+   "rcimmix",
+   null
+  ],
+  [
+   "rc-immix",
+   null
+  ]
+ ],
+ "deferred reference counting": [
+  [
+   "deferred reference counting",
+   null
+  ],
+  [
+   "deferred refcounting",
+   null
+  ],
+  [
+   "drc",
+   "reference"
+  ]
+ ],
+ "Baker's algorithm": [
+  [
+   "baker's algorithm",
+   "garbage"
+  ],
+  [
+   "baker's treadmill",
+   null
+  ],
+  [
+   "incremental copying",
+   null
+  ]
+ ],
+ "mark-sweep": [
+  [
+   "mark-sweep",
+   null
+  ],
+  [
+   "mark and sweep",
+   null
+  ],
+  [
+   "mark-and-sweep",
+   null
+  ]
+ ],
+ "Cheney's algorithm": [
+  [
+   "cheney's algorithm",
+   null
+  ],
+  [
+   "cheney copying",
+   null
+  ],
+  [
+   "cheney",
+   "copying"
+  ]
+ ],
+ "ZGC": [
+  [
+   "zgc",
+   "garbage"
+  ],
+  [
+   "z garbage collector",
+   null
+  ]
+ ],
+ "Oilpan": [
+  [
+   "oilpan",
+   null
+  ],
+  [
+   "blink oilpan",
+   null
+  ],
+  [
+   "oilpan",
+   "gc"
+  ]
+ ],
+ "C4": [
+  [
+   "pauseless gc",
+   null
+  ]
+ ],
+ "Sapphire": [
+  [
+   "sapphire",
+   "gc"
+  ],
+  [
+   "sapphire",
+   "garbage"
+  ],
+  [
+   "sapphire",
+   "collector"
+  ]
+ ],
+ "tri-color marking": [
+  [
+   "tri-color marking",
+   null
+  ],
+  [
+   "tricolor marking",
+   null
+  ],
+  [
+   "tri-color abstraction",
+   null
+  ]
+ ],
+ "Lisp2 algorithm": [
+  [
+   "lisp2 algorithm",
+   null
+  ],
+  [
+   "lisp 2",
+   "compaction"
+  ],
+  [
+   "lisp2",
+   "gc"
+  ]
+ ],
+ "Mostly Parallel GC": [
+  [
+   "mostly parallel gc",
+   null
+  ],
+  [
+   "mostly parallel garbage collection",
+   null
+  ],
+  [
+   "mostly concurrent",
+   "gc"
+  ]
+ ],
+ "mark-compact": [
+  [
+   "mark-compact",
+   null
+  ],
+  [
+   "mark and compact",
+   null
+  ],
+  [
+   "mark-sweep-compact",
+   null
+  ]
+ ],
+ "Bacon-Rajan cycle collection": [
+  [
+   "bacon-rajan",
+   null
+  ],
+  [
+   "bacon and rajan",
+   null
+  ],
+  [
+   "bacon rajan",
+   "cycle"
+  ]
+ ],
+ "Boehm GC": [
+  [
+   "boehm gc",
+   null
+  ],
+  [
+   "boehm-demers-weiser",
+   null
+  ],
+  [
+   "boehm collector",
+   null
+  ]
+ ],
+ "Shenandoah": [
+  [
+   "shenandoah gc",
+   null
+  ],
+  [
+   "shenandoah",
+   "gc"
+  ],
+  [
+   "shenandoah",
+   "openjdk"
+  ]
+ ],
+ "Orinoco": [
+  [
+   "orinoco",
+   "v8"
+  ],
+  [
+   "v8 orinoco",
+   null
+  ],
+  [
+   "orinoco",
+   "gc"
+  ]
+ ],
+ "Trial deletion": [
+  [
+   "trial deletion",
+   null
+  ],
+  [
+   "cycle collection",
+   "garbage"
+  ],
+  [
+   "cycle collector",
+   "gc"
+  ]
+ ],
+ "weighted reference counting": [
+  [
+   "weighted reference counting",
+   null
+  ],
+  [
+   "weighted reference count",
+   null
+  ],
+  [
+   "weighted refcount",
+   null
+  ]
+ ],
+ "Appel collector": [
+  [
+   "appel collector",
+   null
+  ],
+  [
+   "appel's collector",
+   null
+  ],
+  [
+   "appel",
+   "generational"
+  ]
+ ],
+ "snapshot-at-the-beginning": [
+  [
+   "snapshot-at-the-beginning",
+   null
+  ],
+  [
+   "snapshot at the beginning",
+   null
+  ],
+  [
+   "satb",
+   "gc"
+  ]
+ ],
+ "Immix": [
+  [
+   "immix",
+   "garbage"
+  ],
+  [
+   "mark-region",
+   "gc"
+  ],
+  [
+   "immix gc",
+   null
+  ]
+ ],
+ "conservative garbage collection": [
+  [
+   "conservative garbage collection",
+   null
+  ],
+  [
+   "conservative gc",
+   null
+  ],
+  [
+   "conservative collector",
+   null
+  ]
+ ],
+ "Deutsch-Schorr-Waite algorithm": [
+  [
+   "deutsch-schorr-waite",
+   null
+  ],
+  [
+   "schorr-waite",
+   null
+  ],
+  [
+   "pointer reversal",
+   "marking"
+  ]
+ ],
+ "Ulterior reference counting": [
+  [
+   "ulterior reference counting",
+   null
+  ],
+  [
+   "ulterior",
+   "refcounting"
+  ],
+  [
+   "urc",
+   "reference"
+  ]
+ ],
+ "Copying garbage collection": [
+  [
+   "copying collector",
+   null
+  ],
+  [
+   "copying gc",
+   null
+  ],
+  [
+   "semispace",
+   null
+  ],
+  [
+   "stop-and-copy",
+   null
+  ]
+ ],
+ "Beltway": [
+  [
+   "beltway",
+   "gc"
+  ],
+  [
+   "beltway",
+   "garbage"
+  ],
+  [
+   "beltway",
+   "collector"
+  ]
+ ],
+ "accurate garbage collection": [
+  [
+   "precise garbage collection",
+   null
+  ],
+  [
+   "accurate garbage collection",
+   null
+  ],
+  [
+   "exact garbage collection",
+   null
+  ]
+ ],
+ "Generational ZGC": [
+  [
+   "generational zgc",
+   null
+  ],
+  [
+   "zgc",
+   "generational"
+  ]
+ ],
+ "G1": [
+  [
+   "g1gc",
+   null
+  ],
+  [
+   "garbage-first",
+   null
+  ]
+ ],
+ "Compressor": [
+  [
+   "compressor",
+   "gc"
+  ],
+  [
+   "compressor",
+   "compaction"
+  ],
+  [
+   "compressor",
+   "garbage"
+  ]
+ ],
+ "Parallel GC": [
+  [
+   "parallel gc",
+   null
+  ],
+  [
+   "parallel scavenge",
+   null
+  ],
+  [
+   "parallel old",
+   null
+  ]
+ ],
+ "Serial GC": [
+  [
+   "serial gc",
+   null
+  ],
+  [
+   "serial collector",
+   "gc"
+  ],
+  [
+   "serialgc",
+   null
+  ]
+ ],
+ "reference counting": [
+  [
+   "reference counting",
+   null
+  ],
+  [
+   "refcounting",
+   null
+  ],
+  [
+   "refcount",
+   "gc"
+  ]
+ ],
+ "Concurrent Mark Sweep": [
+  [
+   "concurrent mark sweep",
+   null
+  ],
+  [
+   "concurrent mark-sweep",
+   null
+  ],
+  [
+   "cms",
+   "gc"
+  ]
+ ],
+ "Morris algorithm": [
+  [
+   "morris algorithm",
+   "garbage"
+  ],
+  [
+   "morris",
+   "compaction"
+  ],
+  [
+   "morris",
+   "gc"
+  ]
+ ],
+ "generational garbage collection": [
+  [
+   "generational garbage collection",
+   null
+  ],
+  [
+   "generational gc",
+   null
+  ],
+  [
+   "generational",
+   "garbage"
+  ]
+ ],
+ "incremental garbage collection": [
+  [
+   "incremental garbage collection",
+   null
+  ],
+  [
+   "incremental gc",
+   null
+  ],
+  [
+   "incremental collector",
+   "garbage"
+  ]
+ ]
+}

@@ -4,12 +4,12 @@
 
 ## 1. Lifted one tier by a confirmed rise (1; 1 would move in the bank)
 
-- **Richard Sutton**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "richard sutton": 10 in the two years to 2024-12, 75 since (39 of them in the last 12 months); wiki Richard_S._Sutton: 3,078 readers a month in 2024-11, 6,793 now
+- **Richard Sutton**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "richard sutton": 10 in the two years to 2024-12, 75 since (39 of them in the last 12 months), by 10 people before and 67 since in 69 threads; wiki Richard_S._Sutton: 3,078 readers a month in 2024-11, 6,793 now
 
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. One signal only: not a confirmed rise (4)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (4)
 
 - **Andrew Barto** (Heisenbug today) — wiki Andrew_Barto: 413 readers a month in 2024-11, 1,462 now (Hacker News does not agree)
 - **Gilles Brassard** (Race condition today) — wiki Gilles_Brassard: 543 readers a month in 2024-11, 1,643 now (Hacker News does not agree)

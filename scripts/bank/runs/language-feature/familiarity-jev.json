@@ -210,5 +210,21 @@
  "static polymorphism": {
   "score": 1.69,
   "confidence": 0.58
+ },
+ "algebraic effects": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "delimited continuations": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "multiple dispatch": {
+  "score": 1.63,
+  "confidence": 0.64
+ },
+ "macro hygiene": {
+  "score": 1.07,
+  "confidence": 0.75
  }
 }

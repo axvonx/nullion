@@ -1074,5 +1074,209 @@
  "ntpath": {
   "score": 0.75,
   "confidence": 0.64
+ },
+ "email.mime.text": {
+  "score": 1.49,
+  "confidence": 0.67
+ },
+ "email.mime.application": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "email.mime.audio": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "email.mime.base": {
+  "score": 1.04,
+  "confidence": 0.76
+ },
+ "email.mime.image": {
+  "score": 1.08,
+  "confidence": 0.78
+ },
+ "email.mime.message": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "email.mime.multipart": {
+  "score": 1.22,
+  "confidence": 0.75
+ },
+ "importlib.abc": {
+  "score": 0.98,
+  "confidence": 0.73
+ },
+ "importlib.machinery": {
+  "score": 0.91,
+  "confidence": 0.71
+ },
+ "importlib.util": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "multiprocessing.connection": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "multiprocessing.managers": {
+  "score": 1.24,
+  "confidence": 0.72
+ },
+ "multiprocessing.pool": {
+  "score": 2.3,
+  "confidence": 0.56
+ },
+ "tkinter.filedialog": {
+  "score": 2.13,
+  "confidence": 0.64
+ },
+ "wsgiref.simple_server": {
+  "score": 1.55,
+  "confidence": 0.63
+ },
+ "xml.parsers.expat": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "curses.textpad": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "dbm.dumb": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "json.tool": {
+  "score": 2.72,
+  "confidence": 0.1
+ },
+ "multiprocessing.dummy": {
+  "score": 1.09,
+  "confidence": 0.73
+ },
+ "multiprocessing.sharedctypes": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "test.support": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "tkinter.simpledialog": {
+  "score": 1.52,
+  "confidence": 0.7
+ },
+ "wsgiref.handlers": {
+  "score": 0.93,
+  "confidence": 0.71
+ },
+ "wsgiref.util": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "xml.sax.saxutils": {
+  "score": 0.61,
+  "confidence": 0.74
+ },
+ "sitecustomize": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "dbm.gnu": {
+  "score": 0.78,
+  "confidence": 0.73
+ },
+ "dbm.ndbm": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "dbm.sqlite3": {
+  "score": 1.17,
+  "confidence": 0.6
+ },
+ "email.mime.nonmultipart": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "encodings.idna": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "encodings.mbcs": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "encodings.utf_8_sig": {
+  "score": 1.04,
+  "confidence": 0.68
+ },
+ "pathlib.types": {
+  "score": 0.87,
+  "confidence": 0.69
+ },
+ "profiling": {
+  "score": 2.0,
+  "confidence": 0.45
+ },
+ "test.support.bytecode_helper": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "test.support.import_helper": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "test.support.os_helper": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "test.support.script_helper": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "test.support.socket_helper": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "test.support.threading_helper": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "test.support.warnings_helper": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "tkinter.commondialog": {
+  "score": 1.18,
+  "confidence": 0.72
+ },
+ "turtledemo": {
+  "score": 1.19,
+  "confidence": 0.78
+ },
+ "wsgiref.headers": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "wsgiref.types": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "wsgiref.validate": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "xml.parsers.expat.errors": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "xml.parsers.expat.model": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "xml.sax.xmlreader": {
+  "score": 0.87,
+  "confidence": 0.74
  }
 }

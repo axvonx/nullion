@@ -19,25 +19,34 @@ Queries (scripts/bank/runs/<id>/evidence-queries.json, written once per answer b
 exact phrase that is unambiguous alone ("ghostty", "http 402"), or the form people really write plus one context
 word that must appear in the same comment ("foot + terminal"). A number or a one- or two-character name never
 takes a context word. A context query is loose ("bolt + browser" finds bolt.new), so it never confirms a rise alone.
+The search indexes letters, digits, + and # only: a phrase whose other symbols are what make it a name ("all(*)" is
+searched as "all", "code::blocks" as "code blocks") is not asked.
 
 A rise is confirmed (a series is ONE query's counts; counts of different queries are never mixed) when either
   solo  a bare-phrase query has at least HN_SOLO mentions since T0 and either SOLO_FACTOR times what it had before,
         or a burst: the last 12 months hold BURST times the 12 before and at least as many as the two years before T0;
+        and the same holds counting the different people who wrote them, not the mentions (every story and comment is
+        fetched for these few): 69 mentions of a database were 23 people, 28 of the mentions from three accounts;
   both  any query has at least HN_BOTH mentions and BOTH_FACTOR times what it had before, AND the article has at
         least WIKI_MIN readers a month and BOTH_FACTOR times its 2024-11 readers (an article that did not exist
         then counts, but only here: an article written about an old thing is not new renown by itself).
 "What it had before" is scaled up by the source's tide when the source as a whole grew (the median now/then ratio
 over answers it saw then); a shrinking source never makes flat counts a rise.
+A new name for a known thing is not a rise: no rise is confirmed on one name while another bare-phrase query of the
+same answer had at least as many mentions before as the rising one has now and has not itself grown ("luanti" 15 ->
+127 while "minetest" went 138 -> 75). The counts behind every confirmed rise are fetched a second time.
 
 A confirmed rise goes to scripts/bank/runs/<id>/recency.json, where `score.py --recency` lifts the answer's scored
 tier by one, tail only (RECENCY_LIFT there). Falls and unconfirmed rises are listed in the report and change nothing
 (owner, 2026-12-03: people do not forget a thing as fast as they stop posting about it).
 
 Writes design/recency/<id>.md and design/recency/summary.md (every lift the scorer would make, with its signals).
-Caches: Hacker News counts in ~/nullion-corpora/derived/hn-counts.json, the 2024-11 click totals beside the others.
+Caches: Hacker News counts in ~/nullion-corpora/derived/hn-counts.json and who wrote them in hn-people.json, the
+2024-11 click totals beside the others.
 """
 import argparse
 import atexit
+import collections
 import concurrent.futures
 import datetime
 import gzip
@@ -69,11 +78,12 @@ OUT = REPO / "design" / "recency"
 T_PREV, T0, T_MID, NOW = "2022-12-01", "2024-12-01", "2025-12-01", "2026-12-01"
 OLD_CLICKS = CORPORA / "refs" / "clickstream-history" / "clickstream-enwiki-2024-11.tsv.gz"
 HN_CACHE = CORPORA / "derived" / "hn-counts.json"
+HN_PEOPLE = CORPORA / "derived" / "hn-people.json"
 # "y1" is no longer asked for: it is `now` minus `y2`. The cache still holds it from the pilot's runs.
 HN_WINDOWS = {"prev": (T_PREV, T0), "now": (T0, NOW), "y2": (T_MID, NOW), "y1": (T0, T_MID)}
 HN_SPACING = 0.4                               # seconds between requests, all threads: 9,000 an hour
 
-HN_SOLO, SOLO_FACTOR = 50, 3                   # Hacker News alone: a bare-phrase query, this many and this multiple
+HN_SOLO, SOLO_FACTOR = 50, 3                   # Hacker News alone: a bare-phrase query, this many (mentions, and people) and this multiple
 HN_BOTH, WIKI_MIN, BOTH_FACTOR = 20, 300, 2    # with Wikipedia agreeing: lower bars on each
 BURST = 3                                      # the last 12 months against the 12 before
 BURST_ASK = 20                                 # mentions since T0 below which the last 12 months are not fetched
@@ -96,7 +106,8 @@ For each answer give 1 to 3 search queries, the most common written form first. 
 
 Rules:
 - Write the forms people really write: the bare name, its usual spellings and abbreviations. Never invent a longer
-  phrase nobody writes.
+  phrase nobody writes. No quotation marks inside a query.
+- If the thing was renamed, give its former name as a query too (it is the same answer).
 - Only this answer: no queries for related things, its maker, its successor or its family.
 - A context word is a single word with no spaces, and is not a word of the phrase.
 - A number, or a name of one or two characters, never takes a context word (they turn up in every text: "300"
@@ -136,6 +147,21 @@ def needs_context(phrase: str, words: set[str]) -> bool:
     return " " not in phrase and (len(phrase) <= 3 or phrase in words)
 
 
+JOINERS = set(" -.'’–/,")  # breaks between words that cost a phrase nothing: the search splits on them too
+
+
+def unusable(phrase: str, words: set[str]) -> str | None:
+    """Why Hacker News' search cannot find this phrase, or None. It indexes letters, digits, + and # ("c++" and
+    "c#" are found as written) and treats every other character as a space."""
+    toks = re.findall(r"(?:[^\W_]|[+#])+", phrase)
+    if re.fullmatch(r"[\d.]+", phrase) or sum(map(len, toks)) <= 2:
+        return "is a bare number or a one- or two-character name"
+    lost = sorted({ch for ch in phrase if not ch.isalnum() and ch not in "+#" and ch not in JOINERS})
+    if lost and (len(toks) == 1 and needs_context(toks[0], words) or all(len(t) == 1 or t in words for t in toks)):
+        return f"is searched as \"{' '.join(toks)}\": the search drops {''.join(lost)}, which is what makes it a name"
+    return None
+
+
 def parse_query(name: str, q) -> tuple[str, str | None]:
     if not isinstance(q, str) or q != q.lower().strip() or '"' in q:
         raise ValueError(f"{name!r}: {q!r} must be a lowercase query without quotes")
@@ -162,7 +188,10 @@ def queries_for(cid: str, b: dict, answers: list[dict], words: set[str]) -> dict
         names = {a["name"] for a in part}
         enforce("_context" not in names, f"{cid}: an answer is named _context")
 
-        def validate(obj, names=names):
+        dropped: list[str] = []
+
+        def validate(obj, names=names, dropped=dropped):
+            dropped.clear()
             if not isinstance(obj, dict) or set(obj) != names | {"_context"}:
                 got = set(obj) if isinstance(obj, dict) else set()
                 raise ValueError(f"keys must be \"_context\" and exactly the {len(names)} answer names; missing "
@@ -176,22 +205,41 @@ def queries_for(cid: str, b: dict, answers: list[dict], words: set[str]) -> dict
                     raise ValueError(f"{n!r}: give a list of at most 4 queries")
                 qs = []
                 for q in obj[n]:
-                    p, c = parse_query(n, q)
-                    if re.fullmatch(r"[\d.]+", p) or len(p) <= 2:
-                        raise ValueError(f"{n!r}: {q!r} is a bare number or a one- or two-character name; write the "
-                                         f"words people put around it (\"http 402\", \"a record\"), with no context word")
+                    # One unusable query is dropped, not the batch of 120 (the writer repeated "mk + plan9" on the
+                    # retry and stopped a 44-category run): an answer left with no query is listed in its report.
+                    if isinstance(q, str):
+                        q = q.replace('"', "").strip()  # the prompt shows queries in quotes, and some come back so
+                    try:
+                        p, c = parse_query(n, q)
+                    except ValueError as e:
+                        dropped.append(str(e))
+                        continue
+                    if why := unusable(p, words):
+                        dropped.append(f"{n!r}: {q!r} {why}")
+                        continue
                     if c is None and needs_context(p, words) and p != ctx:
                         c = ctx  # a bare dictionary word or short name never counts alone
                     if [p, c] not in qs and not (c is None and needs_context(p, words)):
                         qs.append([p, c])
                 out[n] = qs
+            lost = [n for n in names if obj[n] and not out[n]]
+            if len(lost) * 2 > len(names):  # the reply as a whole is off (every query quoted, say): ask again
+                raise ValueError(f"{len(lost)} of {len(names)} answers lost every query: " + "; ".join(dropped[:5]))
             return out
 
         text = PROMPT.format(prompt=b["prompt"], scope=scope or "(none)", answers="\n".join(
             " | ".join([a["name"], *a["aliases"]]) for a in part))
         print(f"  {cid}: asking Sonnet for evidence queries of {len(part)} answers...", flush=True)
         have.update(llm.call("sonnet", text, validate, log=HERE / "runs" / cid / "logs" / "evidence-queries.log"))
+        if dropped:
+            print(f"  {cid}: dropped {len(dropped)} unusable queries: " + "; ".join(dropped[:4]), flush=True)
         path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(have, indent=1, ensure_ascii=False) + "\n")
+    # Queries written before a rule existed (or by hand) meet today's rules too.
+    stale = [(n, p, why) for n, lst in have.items() for p, _ in lst if (why := unusable(p, words))]
+    if stale:
+        print(f"  {cid}: removed {len(stale)} cached queries: " + "; ".join(f"{n!r}: {p!r} {why}" for n, p, why in stale[:4]), flush=True)
+        have = {n: [[p, c] for p, c in lst if not unusable(p, words)] for n, lst in have.items()}
         path.write_text(json.dumps(have, indent=1, ensure_ascii=False) + "\n")
     return {a["name"]: [(p, c) for p, c in have[a["name"]]] for a in answers}
 
@@ -211,14 +259,19 @@ class HackerNews:
 
     def __init__(self) -> None:
         self.cache: dict[str, int] = json.loads(HN_CACHE.read_text()) if HN_CACHE.exists() else {}
+        self.who: dict[str, dict] = json.loads(HN_PEOPLE.read_text()) if HN_PEOPLE.exists() else {}
         self.lock = threading.Lock()
         self.asked = 0
         self.todo = 0
         self.next = 0.0
 
     @staticmethod
+    def label(q: Query) -> str:
+        return f"{q[0]} + {q[1]}" if q[1] else q[0]
+
+    @staticmethod
     def key(q: Query, window: str) -> str:
-        return f"{q[0]} + {q[1]}\t{window}" if q[1] else f"{q[0]}\t{window}"
+        return f"{HackerNews.label(q)}\t{window}"
 
     def get(self, q: Query, window: str) -> int | None:
         n = self.cache.get(self.key(q, window))
@@ -232,16 +285,17 @@ class HackerNews:
         tmp.write_text(json.dumps(self.cache, indent=0, ensure_ascii=False, sort_keys=True) + "\n")
         tmp.replace(HN_CACHE)
 
-    def one(self, q: Query, window: str) -> None:
+    def ask(self, q: Query, lo: int, hi: int, hits: int = 0) -> dict:
+        """One search of [lo, hi): the count, and with `hits` up to that many stories and comments (1000 at most)."""
         with self.lock:  # one request every HN_SPACING seconds across the pool
             wait = self.next - time.time()
             self.next = max(self.next, time.time()) + HN_SPACING
         if wait > 0:
             time.sleep(wait)
-        lo, hi = HN_WINDOWS[window]
         url = "https://hn.algolia.com/api/v1/search?" + urllib.parse.urlencode({
-            "query": f'"{q[0]}"' + (f" {q[1]}" if q[1] else ""), "hitsPerPage": 0, "typoTolerance": "false",
-            "numericFilters": f"created_at_i>={ts(lo)},created_at_i<{ts(hi)}"})
+            "query": f'"{q[0]}"' + (f" {q[1]}" if q[1] else ""), "hitsPerPage": hits, "typoTolerance": "false",
+            "numericFilters": f"created_at_i>={lo},created_at_i<{hi}",
+            **({"attributesToRetrieve": "author,story_id,created_at_i", "attributesToHighlight": ""} if hits else {})})
         req = urllib.request.Request(url, headers={"User-Agent": "corpus-count/0.1"})
         try:
             d = json.load(urllib.request.urlopen(req, timeout=60))
@@ -250,8 +304,12 @@ class HackerNews:
                 raise
             time.sleep(60)
             d = json.load(urllib.request.urlopen(req, timeout=60))
-        n = d["nbHits"]
-        enforce(isinstance(n, int), f"Hacker News search returned no hit count for {q!r}")
+        enforce(isinstance(d.get("nbHits"), int), f"Hacker News search returned no hit count for {q!r}")
+        return d
+
+    def one(self, q: Query, window: str) -> None:
+        lo, hi = HN_WINDOWS[window]
+        n = self.ask(q, ts(lo), ts(hi))["nbHits"]
         with self.lock:
             self.cache[self.key(q, window)] = n
             self.asked += 1
@@ -280,12 +338,54 @@ class HackerNews:
         self.fetch([(q, "y2") for q in qs if (self.get(q, "now") or 0) >= BURST_ASK and self.get(q, "y2") is None],
                    "the last 12 months")
 
+    def people(self, q: Query) -> None:
+        """Who wrote about a query: every story and comment since T_PREV is fetched (a request returns 1000 at most,
+        so a fuller span is halved), and each window keeps its mentions, the different authors and the different
+        threads (a story with its comments is one). This is the second fetch of a rise's counts: the count cache
+        takes these, and a count that was wrong the first time is said."""
+        def span(lo: int, hi: int) -> list[dict]:
+            d = self.ask(q, lo, hi, 1000)
+            if d["nbHits"] <= len(d["hits"]):
+                return d["hits"]
+            enforce(hi - lo > 1, f"Hacker News has over 1000 mentions of {q!r} in one second")
+            mid = (lo + hi) // 2
+            return span(lo, mid) + span(mid, hi)
+
+        hits, out = span(ts(T_PREV), ts(NOW)), {}
+        for w in ("prev", "now", "y1", "y2"):
+            lo, hi = (ts(d) for d in HN_WINDOWS[w])
+            part = [h for h in hits if lo <= h["created_at_i"] < hi]
+            threads = collections.Counter(h.get("story_id") or h["objectID"] for h in part)
+            out[w] = {"mentions": len(part), "people": len({h["author"] for h in part}), "threads": len(threads),
+                      "top": max(threads.values(), default=0)}
+        name = self.label(q)
+        with self.lock:
+            for w in ("prev", "now", "y2"):
+                was = self.get(q, w)
+                if was is not None and abs(was - out[w]["mentions"]) > max(2, was // 50):
+                    print(f"    hacker news: \"{name}\" {w} was counted {was:,} and is {out[w]['mentions']:,}: corrected", flush=True)
+                self.cache[self.key(q, w)] = out[w]["mentions"]
+            self.who[name] = out
+
+    def confirm(self, queries: list[Query]) -> None:
+        """people() for each, saved."""
+        try:
+            with concurrent.futures.ThreadPoolExecutor(4) as pool:
+                list(pool.map(self.people, queries))
+        finally:
+            self.save()
+            tmp = HN_PEOPLE.with_name(HN_PEOPLE.name + ".part")
+            tmp.write_text(json.dumps(self.who, indent=0, ensure_ascii=False, sort_keys=True) + "\n")
+            tmp.replace(HN_PEOPLE)
+
     def series(self, q: Query) -> dict:
-        """One query's counts: before T0, since T0, and in the last 12 months (None where that was not asked)."""
+        """One query's counts: before T0, since T0, and in the last 12 months (None where that was not asked); and
+        who wrote them, where people() has asked."""
         prev, now = self.get(q, "prev"), self.get(q, "now")
         enforce(prev is not None and now is not None, f"Hacker News counts for {q!r} were never fetched")
-        return {"q": f"{q[0]} + {q[1]}" if q[1] else q[0], "bare": q[1] is None, "prev": prev, "now": now,
-                "y2": self.get(q, "y2") if (now or 0) >= BURST_ASK else None}
+        name = self.label(q)
+        return {"q": name, "query": q, "bare": q[1] is None, "prev": prev, "now": now,
+                "y2": self.get(q, "y2") if (now or 0) >= BURST_ASK else None, "who": self.who.get(name)}
 
 
 # ---------------------------------------------------------------- Wikipedia, two years ago
@@ -361,25 +461,58 @@ def burst(s: dict) -> bool:
     return y2 is not None and y2 >= BURST * (s["now"] - y2) and y2 >= s["prev"]
 
 
+def crowd(s: dict, tide: float) -> bool:
+    """The solo test again, on the different people who wrote the mentions."""
+    w = {k: v["people"] for k, v in s["who"].items()}
+    return w["now"] >= HN_SOLO and (grew(w["prev"], w["now"], SOLO_FACTOR, tide)
+                                    or (w["y2"] >= BURST * w["y1"] and w["y2"] >= w["prev"]))
+
+
 def rise(r: dict, tide: dict[str, float]) -> None:
-    """Sets r['rise'] ('solo', 'both' or None), r['signals'] (what confirmed it) and r['near'] (a rise on one
-    signal only: listed, never acted on)."""
+    """Sets r['rise'] ('solo', 'both' or None), r['signals'] (what confirmed it), r['near'] (a rise on one signal
+    only, or one the people or an older name take back: listed, never acted on) and r['ask'] (the series whose
+    stories and comments have to be fetched before this row is settled: main() fetches them and calls again)."""
     wiki_up = (not r["bare"] and r["wiki"] >= WIKI_MIN and grew(r["wiki0"], r["wiki"], BOTH_FACTOR, tide["wiki"]))
     wiki_s = (f"wiki {r['title']}: {r['wiki0']:,} readers a month in 2024-11, {r['wiki']:,} now" if r["wiki0"] else
               f"wiki {r['title']}: no recorded readers in 2024-11 under this or a former title, {r['wiki']:,} a month now")
-    hn_s = lambda s: (f"hn \"{s['q']}\": {s['prev']:,} in the two years to {T0[:7]}, {s['now']:,} since"  # noqa: E731
-                      + (f" ({s['y2']:,} of them in the last 12 months)" if s["y2"] is not None else ""))
-    solo = [s for s in r["series"] if s["bare"] and s["now"] >= HN_SOLO and (grew(s["prev"], s["now"], SOLO_FACTOR, tide["hn"]) or burst(s))]
+
+    def hn_s(s: dict) -> str:
+        out = f"hn \"{s['q']}\": {s['prev']:,} in the two years to {T0[:7]}, {s['now']:,} since"
+        if s["y2"] is not None:
+            out += f" ({s['y2']:,} of them in the last 12 months)"
+        if w := s.get("who"):
+            out += f", by {w['prev']['people']:,} people before and {w['now']['people']:,} since in {w['now']['threads']:,} threads"
+        return out
+
+    def older(s: dict) -> dict | None:
+        """Another name of this answer that was written at least as often before as `s` is now and has not grown."""
+        return next((o for o in r["series"] if o is not s and o["bare"] and o["prev"] >= s["now"]
+                     and not grew(o["prev"], o["now"], BOTH_FACTOR, tide["hn"])), None)
+
+    loud = [s for s in r["series"] if s["bare"] and s["now"] >= HN_SOLO and (grew(s["prev"], s["now"], SOLO_FACTOR, tide["hn"]) or burst(s))]
     weak = [s for s in r["series"] if s["now"] >= HN_BOTH and grew(s["prev"], s["now"], BOTH_FACTOR, tide["hn"])]
     best = lambda ss: max(ss, key=lambda s: s["now"])  # noqa: E731
+    renamed = [s for s in loud + weak if older(s)]
+    loud, weak = [s for s in loud if not older(s)], [s for s in weak if not older(s)]
     r["rise"], r["signals"], r["near"] = None, None, None
+    r["ask"] = [s for s in loud + ([best(weak)] if weak and wiki_up else []) if not s.get("who")]
+    if r["ask"]:
+        return
+    solo = [s for s in loud if crowd(s, tide["hn"])]
     if solo:
         r["rise"], r["signals"] = "solo", hn_s(best(solo)) + ("; " + wiki_s if wiki_up else "")
     elif weak and wiki_up:
         r["rise"], r["signals"] = "both", hn_s(best(weak)) + "; " + wiki_s
+    elif loud:
+        r["near"] = hn_s(best(loud)) + f" (under {HN_SOLO} people or {SOLO_FACTOR}x the people before, and Wikipedia does not agree)"
     elif weak:
         why = "a context query" if not best(weak)["bare"] else f"under {HN_SOLO} mentions or {SOLO_FACTOR}x"
         r["near"] = hn_s(best(weak)) + f" ({why}, and Wikipedia does not agree)"
+    elif renamed:
+        o = older(best(renamed))
+        assert o is not None
+        r["near"] = hn_s(best(renamed)) + (f" (a new name for a known thing: \"{o['q']}\" had {o['prev']:,} before "
+                                           f"and {o['now']:,} since)")
     elif wiki_up:
         r["near"] = wiki_s + " (Hacker News does not agree)"
 
@@ -447,7 +580,7 @@ def report(cid: str, b: dict, rows: list[dict], up: list[dict], tide: dict[str, 
          *[lift_line(a) for a in sorted(up, key=lambda a: a["name"].lower())],
          "", f"## 2. Risen, but already in the head: no lift ({len(risen_head)})", "",
          *[f"- **{r['name']}** ({NAME[r['bank']]} today) — {r['signals']}" for r in risen_head],
-         "", f"## 3. One signal only: not a confirmed rise ({len(near)})", "",
+         "", f"## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing ({len(near)})", "",
          *[f"- **{r['name']}** ({NAME[r['bank']]} today) — {r['near']}" for r in near],
          "", f"## 4. Fallen (report only, by the owner's rule) ({len(falls)})", "",
          *[f"- **{r['name']}** ({NAME[r['bank']]} today) — {f}" for r, f in falls],
@@ -487,8 +620,19 @@ def main() -> int:
         if r["title"] and r["wiki"] > 0:  # an article shared by several answers counts for none, then as now
             r["wiki0"] = old.get(r["title"], 0)
     tide = tides(rows)
-    for r in rows:
-        rise(r, tide)
+    for turn in range(4):  # a rise's counts are fetched a second time, with who wrote them; fresh counts can change which series confirms
+        for r in rows:
+            rise(r, tide)
+        ask = sorted({s["query"] for r in rows for s in r["ask"]}, key=str)
+        if not ask:
+            break
+        enforce(turn < 3, f"rises still unsettled after three fetches: {ask[:5]}")
+        job_status("who wrote it", 0, len(ask))
+        print(f"  hacker news, who wrote the {len(ask)} rising queries...", flush=True)
+        hn.confirm(ask)
+        for r in rows:
+            r["series"] = [hn.series(s["query"]) for s in r["series"]]
+            r["main"] = max(r["series"], key=lambda s: s["prev"] + s["now"]) if r["series"] else None
     OUT.mkdir(parents=True, exist_ok=True)
     table = ["| category | answers | `(auto)` tail lines | lifted | would move in the bank | risen in the head | one signal only | fallen | article? | no query |",
              "|---|---|---|---|---|---|---|---|---|---|"]
