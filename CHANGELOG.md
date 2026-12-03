@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.6.0-alpha — 2026-12-03
+
 - **Setpieces, more Endless layers join their families:** Bytecode and JIT stand in Runtime's heap cavern (truss
   columns and crane rail; the crane holds JIT's crucible); Kernel entry and Arch & interrupt stand in the Kernel's
   machine room (steam manifolds and cogs; a cog now winds the syscall gate, and Arch & interrupt turns magenta beside
