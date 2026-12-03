@@ -7,6 +7,10 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Setpieces, Daily tuning:** the Kernel's gears and pipes sit back (no bright yellow gear, no rising sparks or
+  pressure bubble); the Drivers board drops its white and its spinning fans and blinking LEDs, keeping the data
+  pulses; Userspace keeps only its monorail train (no blimp, searchlight or blinking beacon); Ring −1 is now a
+  blue-white phosphor instead of Firmware's green.
 - **Sound: the game is in C.** Every layer's room tone is retuned to a descending C minor (Application C4 down to
   Ring −3 C1, Endless holding C1 down to the Landauer limit, True Endless in C major). Beds now breathe (a slow swell
   and a chorus twin) and thin out after 75 s on one layer, and the Endless layers that were silent have one.

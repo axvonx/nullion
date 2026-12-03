@@ -1813,7 +1813,7 @@ export class Scene {
     const baseHex = morphing ? '#ffffff' : this.lowTime ? '#ff5f7a' : '#ffb000';
     const accent = !perLayer
       ? baseHex
-      : pal === 'green' || pal === 'gray' || pal === 'onebit'
+      : pal === 'green' || pal === 'ice' || pal === 'gray' || pal === 'onebit'
         ? snapColor('#ffffff', pal)
         : snapColor(baseHex, pal);
     for (const [sx, sy] of [[-1, -1], [1, -1], [-1, 1], [1, 1]] as const) {

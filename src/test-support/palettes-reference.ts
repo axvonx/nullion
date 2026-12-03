@@ -9,6 +9,7 @@ export type PaletteMode =
   | 'gray'
   | 'onebit'
   | 'amber'
+  | 'ice'
   | 'blueprint'
   | 'wafer'
   | 'euv'
@@ -26,6 +27,7 @@ const GRAY: RGB[] = [[12, 12, 12], [70, 70, 70], [130, 130, 130], [190, 190, 190
 const ONEBIT: RGB[] = [[4, 4, 6], [232, 238, 255]];
 /** Uncanny miniature amber-phosphor CRT for ME / MINIX 3. */
 const AMBER: RGB[] = [[10, 5, 0], [88, 44, 4], [196, 114, 16], [255, 208, 96]];
+const ICE: RGB[] = [[2, 6, 16], [16, 44, 86], [60, 130, 200], [186, 230, 255]];
 /** Crisp cyan/white blueprint schematic for Microarchitecture & RTL. */
 const BLUEPRINT: RGB[] = [[4, 12, 24], [18, 56, 102], [58, 178, 230], [228, 248, 255]];
 /** 4-color semiconductor lithography wafer masks (substrate, teal diffusion, violet poly, copper metal, white via). */
@@ -145,6 +147,7 @@ const RAMP_MAP = {
   gray: makeRamp(GRAY),
   onebit: makeRamp(ONEBIT),
   amber: makeRamp(AMBER),
+  ice: makeRamp(ICE),
   blueprint: makeRamp(BLUEPRINT),
   euv: makeRamp(EUV),
   abyss: makeRamp(ABYSS),

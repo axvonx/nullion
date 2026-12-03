@@ -469,12 +469,12 @@ export const drivers: LayerArt = {
         rect(ctx, sx + 5, cy - 38, 4, 76, '#ff55ff');
         rect(ctx, sx + 4, cy + 4, 6, 4, '#000000'); // key notch
         for (let py = cy - 36; py < cy + 36; py += 6) {
-          rect(ctx, sx + 2, py, 2, 2, '#ffffff');
-          rect(ctx, sx + 10, py, 2, 2, '#ffffff');
+          rect(ctx, sx + 2, py, 2, 2, '#55ffff');
+          rect(ctx, sx + 10, py, 2, 2, '#55ffff');
         }
         // Retention latches at top & bottom of slot
-        rect(ctx, sx - 2, cy - 46, 18, 4, '#ffffff');
-        rect(ctx, sx - 2, cy + 42, 18, 4, '#ffffff');
+        rect(ctx, sx - 2, cy - 46, 18, 4, '#ff55ff');
+        rect(ctx, sx - 2, cy + 42, 18, 4, '#ff55ff');
       }
       // 45° trace highways fanning out to both screen edges
       for (let k = -4; k <= 4; k++) {
@@ -487,8 +487,8 @@ export const drivers: LayerArt = {
       }
       // Traveling data pulses along two trace lanes
       const pxL = 32 + mod(t * 50, Math.max(20, bx - 52));
-      rect(ctx, pxL, cy - 9, 5, 2, '#ffffff');
-      rect(ctx, W - pxL, cy + 9, 5, 2, '#ffffff');
+      rect(ctx, pxL, cy - 9, 5, 2, '#ff55ff');
+      rect(ctx, W - pxL, cy + 9, 5, 2, '#55ffff');
       // Central Northbridge with bold extruded heatsink fin array & diagonal heatpipes
       rect(ctx, bx, by, bw, bw, '#000000');
       frame(ctx, bx, by, bw, bw, '#55ffff');
@@ -496,32 +496,30 @@ export const drivers: LayerArt = {
       // Vertical extruded heatsink cooling fins
       for (let fx = bx + 6; fx <= bx + bw - 8; fx += 6) {
         rect(ctx, fx, by + 6, 3, bw - 12, '#55ffff');
-        rect(ctx, fx, by + 6, 1, bw - 12, '#ffffff');
       }
       // Diagonal copper-colored (magenta/white) heatpipes crossing the fin stack
       for (let d = -2; d <= 2; d++) {
-        line(ctx, bx + 6, by + 12 + d, bx + bw - 12, by + bw - 6 + d, d === 0 ? '#ffffff' : '#ff55ff');
-        line(ctx, bx + 12, by + 6 + d, bx + bw - 6, by + bw - 12 + d, d === 0 ? '#ffffff' : '#ff55ff');
+        line(ctx, bx + 6, by + 12 + d, bx + bw - 12, by + bw - 6 + d, '#ff55ff');
+        line(ctx, bx + 12, by + 6 + d, bx + bw - 6, by + bw - 12 + d, '#ff55ff');
       }
       // Center die badge & perimeter BGA pins
       rect(ctx, cx - 10, cy - 10, 20, 20, '#000000');
-      frame(ctx, cx - 10, cy - 10, 20, 20, '#ffffff');
+      frame(ctx, cx - 10, cy - 10, 20, 20, '#55ffff');
       rect(ctx, cx - 6, cy - 6, 12, 12, '#ff55ff');
       for (let p = 8; p < bw - 8; p += 6) {
-        rect(ctx, bx + p, by - 3, 2, 3, '#ffffff');
-        rect(ctx, bx + p, by + bw, 2, 3, '#ffffff');
+        rect(ctx, bx + p, by - 3, 2, 3, '#55ffff');
+        rect(ctx, bx + p, by + bw, 2, 3, '#55ffff');
       }
     },
-    detail: ({ ctx, t, W, top, bot, lamps }) => {
-      // Corner cooling fans spinning, plus blinking LEDs along the rails.
+    detail: ({ ctx, W, top, bot }) => {
+      // Corner cooling fans, still: the data pulses are the one motion (S3).
       for (const [fx, fy] of [[26, top + 24], [W - 26, top + 24], [26, bot - 24], [W - 26, bot - 24]] as const) {
         ring(ctx, fx, fy, 10, '#55ffff');
         for (let k = 0; k < 3; k++) {
-          const a = t * 9 + (k * TAU) / 3;
+          const a = 0.4 + (k * TAU) / 3; // still (S3: the data pulses are the one motion)
           line(ctx, fx, fy, fx + Math.cos(a) * 9, fy + Math.sin(a) * 9, '#ff55ff');
         }
       }
-      lamps(top + 3, 16, '#ffffff', '#55ffff', 4);
     },
   },
   ambient: irqPulse('#55ffff'),

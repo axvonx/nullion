@@ -6,9 +6,9 @@ import { quantizeRow as referenceRow } from '../test-support/palettes-reference'
  * The shipped quantizer is all table lookups on whole-pixel words (it runs on every pixel of every frame below the
  * first layers). The reference is the straightforward per-channel version it replaced; they must agree.
  */
-const MODES: PaletteMode[] = ['rgb6', 'rgb4', 'cga16', 'cga4', 'wafer', 'green', 'gray', 'onebit', 'amber', 'blueprint', 'euv', 'abyss'];
+const MODES: PaletteMode[] = ['rgb6', 'rgb4', 'cga16', 'cga4', 'wafer', 'green', 'gray', 'onebit', 'amber', 'ice', 'blueprint', 'euv', 'abyss'];
 
-const RAMPS = new Set<PaletteMode>(['green', 'gray', 'onebit', 'amber', 'blueprint', 'euv', 'abyss']);
+const RAMPS = new Set<PaletteMode>(['green', 'gray', 'onebit', 'amber', 'ice', 'blueprint', 'euv', 'abyss']);
 const lumaOf = (px: Uint8ClampedArray, i: number) => (30 * px[i]! + 59 * px[i + 1]! + 11 * px[i + 2]!) / 100;
 
 function rng(seed: number) {

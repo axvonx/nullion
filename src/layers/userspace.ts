@@ -4,7 +4,7 @@ import { MotionType } from '../render/motion';
 import { ent, type EntityDef } from '../render/v4/kit';
 import type { Rect } from '../render/v4/place';
 import { irqPulse } from './shared/ambient-kit';
-import { R, fill, line, mod, rect } from './shared/draw-kit';
+import { R, fill, mod, rect } from './shared/draw-kit';
 import { C } from './shared/mid-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -449,7 +449,7 @@ export const userspace: LayerArt = {
   },
   setpiece: {
     base: ({ ctx, t, W, cx, bot, H }) => {
-      // Full-bleed Midnight Metropolis: 2-tier depth skyline edge-to-edge + elevated transit monorail + colossal PID 1 spire + sweeping searchlight!
+      // Full-bleed Midnight Metropolis: 2-tier depth skyline edge-to-edge + elevated transit monorail + colossal PID 1 spire.
       const base = bot - 6;
       // Distant dark silhouette skyscrapers (tallest tier)
       for (let x = 0; x < W; x += 22) {
@@ -478,25 +478,13 @@ export const userspace: LayerArt = {
       rect(ctx, cx - 18, base - spireH, 2, spireH, '#5555ff');
       rect(ctx, cx - 10, base - spireH - 22, 20, 22, '#555555');
       rect(ctx, cx - 1, base - spireH - 42, 2, 20, '#aaaaaa');
-      // Sweeping diagonal searchlight beam from PID 1 spire
-      const sa = -Math.PI / 2 + Math.sin(t * 0.6) * 0.7;
-      line(ctx, cx, base - spireH - 42, cx + Math.cos(sa) * 90, base - spireH - 42 + Math.sin(sa) * 70, '#00aaaa');
-      rect(ctx, cx - 2, base - spireH - 44, 4, 3, Math.floor(t * 1.8) % 2 ? '#55ff55' : '#00aa00');
-      // Elevated night-city monorail track with moving lit train!
+      rect(ctx, cx - 2, base - spireH - 44, 4, 3, '#00aa00');
+      // Elevated monorail with a train passing: the setpiece's one motion (S3).
       const railY = base - 22;
       rect(ctx, 0, railY, W, 2, '#555555');
       const trainX = mod(t * 28, W + 40) - 20;
       rect(ctx, trainX, railY - 4, 22, 4, '#aaaaaa');
       rect(ctx, trainX + 2, railY - 3, 18, 2, '#ffff55');
-    },
-    detail: ({ ctx, t, W, top }) => {
-      // An advertising blimp crosses the night sky.
-      const bx = mod(t * 9 + W * 0.6, W + 80) - 40;
-      const by = top + 22;
-      rect(ctx, bx - 16, by, 32, 9, '#555555');
-      rect(ctx, bx - 14, by - 2, 28, 2, '#aaaaaa');
-      for (let k = 0; k < 6; k++) if (Math.floor(t * 3 + k) % 2 === 0) rect(ctx, bx - 12 + k * 4, by + 3, 2, 3, '#ffff55');
-      rect(ctx, bx + 14, by + 3, 4, 3, '#aaaaaa');
     },
   },
   ambient: irqPulse('#7ee0a1'),

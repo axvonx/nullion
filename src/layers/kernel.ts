@@ -505,7 +505,7 @@ export const kernel: LayerArt = {
       // Upper & lower industrial steam pipes across entire width with flanged collars
       for (const py of [top + 16, bot - 20]) {
         rect(ctx, 0, py, W, 8, '#aa0000');
-        rect(ctx, 0, py, W, 2, '#ff5555');
+        rect(ctx, 0, py + 6, W, 2, '#000000'); // shade under the pipe (S2: no bright highlight)
         for (let x = 20; x < W; x += 40) rect(ctx, x, py - 2, 4, 12, '#555555');
       }
       // 3 huge interlocking flywheel gears with matched circular pitch and exact meshing phase
@@ -524,15 +524,9 @@ export const kernel: LayerArt = {
       const a2 = phi12 + Math.PI + (Math.PI - n1 * (a1 - phi12)) / n2;
       const a3 = phi23 + Math.PI + (Math.PI - n2 * (a2 - phi23)) / n3;
       giantCog(ctx, g1x, g1y, 52, a1, '#555555', '#000000', '#aaaaaa', n1);
-      giantCog(ctx, g2x, g2y, 42, a2, '#aa5500', '#000000', '#ffff55', n2);
+      giantCog(ctx, g2x, g2y, 42, a2, '#aa5500', '#000000', '#aaaaaa', n2);
       giantCog(ctx, g3x, g3y, 34, a3, '#555555', '#000000', '#aaaaaa', n3);
-      // Traveling pressure bubbles along the bottom steam pipe
-      const bx = mod(t * 36, W);
-      rect(ctx, bx, bot - 18, 8, 3, '#ffff55');
-    },
-    detail: ({ rise }) => {
-      rise(14, 26, 33, '#ffaa00', 5);
-    },
+          },
   },
   // syscall: a bulkhead with a single gate in the middle, the only way down.
   seam: (ctx, y, b) => {

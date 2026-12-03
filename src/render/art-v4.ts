@@ -177,6 +177,7 @@ const NAME_INK: Record<PaletteMode, [string, NamePattern]> = {
   cga16: ['#555555', 'checker'],
   cga4: ['#55ffff', 'dots'],
   green: ['#1ea046', 'dots'],
+  ice: ['#3c82c8', 'dots'],
   gray: ['#464646', 'checker'],
   onebit: ['#e8eeff', 'dots'],
   amber: ['#582c04', 'checker'],
