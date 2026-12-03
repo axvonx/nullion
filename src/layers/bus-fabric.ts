@@ -137,20 +137,21 @@ export const busFabric: LayerArt = {
   },
   setpiece: {
     base: ({ ctx, t, W, cx, top, cy, H }) => {
-      // Full-bleed Chunky 4-Lane PCIe Ribbon Highways + 2× scaled PCIe Arbiter Crossbar with internal switch matrix!
+      // PCIe ribbon cables crossing the band into the arbiter's crossbar switch. One motion (S3): packets riding the
+      // ribbons. No white (S2).
       for (let g = 0; g < 4; g++) {
         const y0 = top + 14 + g * Math.floor((H - 36) / 4);
         const col = g % 2 ? '#ff55ff' : '#55ffff';
         // 4-lane bundled ribbon highway
         for (let lane = 0; lane < 4; lane++) {
-          line(ctx, 0, y0 + lane * 3, W, y0 + 22 + lane * 3, lane === 0 ? '#ffffff' : col);
+          line(ctx, 0, y0 + lane * 3, W, y0 + 22 + lane * 3, col);
         }
         // Directional chevron & synchronized packet train
         const q = mod(t * (0.38 + (g % 3) * 0.12) + g * 0.17, 1);
         const pxX = R(q * W);
         const pxY = R(y0 + q * 22 + 4);
-        rect(ctx, pxX - 4, pxY - 2, 9, 5, '#ffffff');
-        px(ctx, pxX + 6, pxY, '#ffffff');
+        rect(ctx, pxX - 4, pxY - 2, 9, 5, g % 2 ? '#55ffff' : '#ff55ff');
+        px(ctx, pxX + 6, pxY, g % 2 ? '#55ffff' : '#ff55ff');
       }
       // 2× Scaled Central PCIe Arbiter Crossbar Diamond (radius 44) with internal switch matrix
       const rad = 44;
@@ -159,32 +160,23 @@ export const busFabric: LayerArt = {
         rect(ctx, cx - d, cy + rad - d, d * 2, 1, '#000000');
       }
       for (let t0 = 0; t0 < 2; t0++) {
-        line(ctx, cx, cy - rad + t0, cx + rad - t0, cy, '#ffffff');
-        line(ctx, cx + rad - t0, cy, cx, cy + rad - t0, '#ffffff');
-        line(ctx, cx, cy + rad - t0, cx - rad + t0, cy, '#ffffff');
-        line(ctx, cx - rad + t0, cy, cx, cy - rad + t0, '#ffffff');
+        line(ctx, cx, cy - rad + t0, cx + rad - t0, cy, '#55ffff');
+        line(ctx, cx + rad - t0, cy, cx, cy + rad - t0, '#55ffff');
+        line(ctx, cx, cy + rad - t0, cx - rad + t0, cy, '#55ffff');
+        line(ctx, cx - rad + t0, cy, cx, cy - rad + t0, '#55ffff');
       }
       // Internal 4×4 crossbar switch matrix inside the diamond
       for (let r = -1; r <= 1; r++) {
         rect(ctx, cx - 18, cy + r * 8, 36, 1, '#55ffff');
         rect(ctx, cx + r * 8, cy - 18, 1, 36, '#ff55ff');
       }
-      const hotNode = Math.floor(t * 4) % 9;
       for (let r = 0; r < 3; r++) {
         for (let k = 0; k < 3; k++) {
-          const on = r * 3 + k === hotNode;
-          rect(ctx, cx - 10 + k * 8, cy - 10 + r * 8, 4, 4, on ? '#ffffff' : '#55ffff');
+          rect(ctx, cx - 10 + k * 8, cy - 10 + r * 8, 4, 4, '#55ffff');
         }
       }
     },
-    detail: ({ ctx, t, W, top, H }) => {
-      for (const sx of [0, W - 10]) {
-        for (let k = 0; k < 8; k++) {
-          const y = top + 14 + k * Math.floor((H - 28) / 8);
-          rect(ctx, sx, y, 10, 3, Math.floor(t * 5 + k) % 4 === 0 ? '#ffffff' : '#ff55ff');
-        }
-      }
-    },
+
   },
   critters: {
     motions: [MotionType.Scuttle, MotionType.Zip],

@@ -12,6 +12,8 @@ export type PaletteMode =
   | 'onebit'
   | 'amber'
   | 'ice'
+  | 'sodium'
+  | 'teal'
   | 'blueprint'
   | 'wafer'
   | 'euv'
@@ -31,6 +33,9 @@ const ONEBIT: RGB[] = [[4, 4, 6], [232, 238, 255]];
 const AMBER: RGB[] = [[10, 5, 0], [88, 44, 4], [196, 114, 16], [255, 208, 96]];
 /** Blue-white phosphor (P7-like) for Ring −1, so it reads apart from Firmware's green (docs/art-style.md S5). */
 const ICE: RGB[] = [[2, 6, 16], [16, 44, 86], [60, 130, 200], [186, 230, 255]];
+/** Warm yellow phosphor for VMM, and teal phosphor for EPT: Endless reads green, sodium, ice, teal (S5). */
+const SODIUM: RGB[] = [[12, 9, 0], [84, 66, 6], [196, 160, 32], [255, 240, 150]];
+const TEAL: RGB[] = [[0, 12, 12], [6, 62, 60], [28, 156, 142], [160, 252, 236]];
 /** Crisp cyan/white blueprint schematic for Microarchitecture & RTL. */
 const BLUEPRINT: RGB[] = [[4, 12, 24], [18, 56, 102], [58, 178, 230], [228, 248, 255]];
 /** 4-color semiconductor lithography wafer masks (substrate, teal diffusion, violet poly, copper metal, white via). */
@@ -151,6 +156,8 @@ const RAMP_MAP = {
   onebit: makeRamp(ONEBIT),
   amber: makeRamp(AMBER),
   ice: makeRamp(ICE),
+  sodium: makeRamp(SODIUM),
+  teal: makeRamp(TEAL),
   blueprint: makeRamp(BLUEPRINT),
   euv: makeRamp(EUV),
   abyss: makeRamp(ABYSS),

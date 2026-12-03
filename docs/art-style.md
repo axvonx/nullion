@@ -76,7 +76,7 @@ Uarch multiplexer shape) and almost nothing (Runtime). These rules apply to ever
     everything (Landauer).
   - So the top layers aren't sparse on purpose: a desktop or a heap is still a furnished place.
 - **S5. Neighbouring layers differ in hue family,** so a crossing reads as a new place. Endless had four green
-  layers in a row (Firmware, VMM, Ring −1, EPT); Ring −1 moved to the `ice` blue-white phosphor on 2026-12-02.
+  layers in a row (Firmware, VMM, Ring −1, EPT); on 2026-12-02 they became green, `sodium`, `ice` and `teal`.
 - **True Endless is exempt (owner, 2026-12-02).** The Slab Spa and the Kthread Kabin are the machine's dreams and
   don't follow the dive's design rules: not these setpiece rules, and not the props' view rule (rule 5).
 
@@ -121,4 +121,7 @@ code for Userspace only; check the other layers in motion before reworking them.
 
 Tally (before the reworks): 7 need nothing, plus Firmware (keeps its own art) and the two exempt True Endless
 layers; S1 10, S2 4, S3 1, S4 8, S5 4. A layer can break more than one rule. Reworks go in thematic batches,
-most significant first: 1 Daily tuning (done 2026-12-02), 2 Daily redraws (done 2026-12-02), 3 Endless diagrams (done 2026-12-02), 4 Endless leftovers.
+most significant first: 1 Daily tuning (done 2026-12-02), 2 Daily redraws (done 2026-12-02), 3 Endless diagrams and 4 Endless leftovers (both done
+2026-12-02). Still open: Dynamic linker and Arch & interrupt look thin on screen although their code draws a
+patch-bay switchboard and a relay spire, because both are dark 1-pixel strokes; making them read means more
+contrast or scale, which S2 limits.

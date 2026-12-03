@@ -120,29 +120,24 @@ export const cmos: LayerArt = {
   },
   setpiece: {
     base: ({ ctx, t, W, top, bot, cy, H }) => {
-      // Full-bleed 4-Color Semiconductor Lithography Wafer Mask Cross-Section covering the entire band!
+      // A cross-section of the chip's metal stack: metal rows, vias, polysilicon columns and two orange gate lines.
+      // Thinner and sparser than before so props read above it (S2). One motion (S3): a pulse along each gate line.
       for (let y = top + 16; y < bot - 20; y += 44) {
-        rect(ctx, 10, y, W - 20, 20, '#24989c');
+        rect(ctx, 10, y + 6, W - 20, 8, '#24989c');
       }
       for (let x = 24; x < W - 20; x += 32) {
-        rect(ctx, x, top + 4, 8, H - 8, '#9448d4');
+        rect(ctx, x + 2, top + 4, 4, H - 8, '#9448d4');
         for (let y = top + 24; y < bot - 20; y += 44) {
-          rect(ctx, x + 2, y, 4, 4, '#ffffff');
+          rect(ctx, x + 2, y + 6, 4, 4, '#24989c');
         }
       }
       for (const my of [cy - 18, cy + 16]) {
-        rect(ctx, 0, my, W, 10, '#e88438');
-        const cxP = mod(t * 44 + my, W);
-        rect(ctx, cxP, my + 3, 12, 4, '#ffffff');
+        rect(ctx, 0, my + 3, W, 4, '#e88438');
+        const cxP = mod(t * 20 + my, W);
+        rect(ctx, cxP, my + 3, 12, 4, '#24989c');
       }
     },
-    detail: ({ ctx, t, W, top }) => {
-      for (let k = 0; k < 12; k++) {
-        const x = mod(t * (12 + (k % 3) * 6) + k * 37, W);
-        const y = top + 22 + (k % 3) * 44;
-        rect(ctx, x, y, 2, 2, k % 2 ? '#ffffff' : '#e88438');
-      }
-    },
+
   },
   critters: {
     motions: [MotionType.Scuttle, MotionType.Float],

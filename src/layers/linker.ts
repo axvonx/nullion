@@ -3,7 +3,7 @@ import { prows, vis } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import type { EntityDef } from '../render/v4/kit';
 import { libraries } from './libraries';
-import { R, fill, frame, line, mod, px, rect } from './shared/draw-kit';
+import { R, fill, frame, line, px, rect } from './shared/draw-kit';
 import { E, K, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -163,7 +163,8 @@ export const linker: LayerArt = {
   },
   setpiece: {
     base: ({ ctx, t, W, cx, top, bot, H }) => {
-      // Full-bleed Great Patch-Bay Switchboard Wall: left & right jack racks, central symbol bus, sweeping animated catenary trunk cables!
+      // The dynamic linker's patch-bay switchboard: jack racks either side, the GOT/PLT relay pillar in the middle,
+      // cords strung between. One motion (S3): two unplugged cords swaying. Mid and dark tones only (S2).
       // Horizontal slate rack rails across full width
       for (let y = top + 16; y < bot - 12; y += 24) {
         rect(ctx, 0, y, W, 2, '#555555');
@@ -175,7 +176,6 @@ export const linker: LayerArt = {
       // Central vertical GOT/PLT relay pillar
       rect(ctx, cx - 10, top + 8, 20, H - 16, '#555555');
       frame(ctx, cx - 10, top + 8, 20, H - 16, '#aaaaaa');
-      const activeCable = Math.floor(t * 2.2) % 6;
       for (let k = 0; k < 6; k++) {
         const y0 = top + 20 + k * Math.floor((H - 36) / 6);
         const y1 = top + 20 + ((k * 2 + 1) % 6) * Math.floor((H - 36) / 6);
@@ -183,37 +183,27 @@ export const linker: LayerArt = {
         rect(ctx, rightX + 6, y1 - 2, 12, 4, '#000000');
         // Chunky plug barrels protruding from the switchboard jack bays
         rect(ctx, leftX + 16, y0 - 2, 7, 5, '#aaaaaa');
-        rect(ctx, leftX + 21, y0 - 1, 3, 3, k === activeCable ? '#ffff55' : '#aa5500');
+        rect(ctx, leftX + 21, y0 - 1, 3, 3, '#aa5500');
         rect(ctx, rightX - 1, y1 - 2, 7, 5, '#aaaaaa');
-        rect(ctx, rightX - 2, y1 - 1, 3, 3, k === activeCable ? '#ffff55' : '#aa5500');
-        rect(ctx, cx - 6, y0 - 1, 12, 3, k === activeCable ? '#ffff55' : '#000000');
+        rect(ctx, rightX - 2, y1 - 1, 3, 3, '#aa5500');
+        rect(ctx, cx - 6, y0 - 1, 12, 3, '#000000');
         for (let s = 0; s <= 32; s++) {
           const q = s / 32;
           const x = leftX + 24 + (rightX - 2 - (leftX + 24)) * q;
           const y = y0 + (y1 - y0) * q + Math.sin(q * Math.PI) * (14 + (k % 3) * 6);
-          px(ctx, x, y, k === activeCable ? '#ffff55' : k % 2 ? '#aa5500' : '#555555');
-        }
-        // Signal pulse traveling along active cable
-        if (k === activeCable) {
-          const pq = mod(t * 1.4, 1);
-          const x = leftX + 24 + (rightX - 2 - (leftX + 24)) * pq;
-          const y = y0 + (y1 - y0) * pq + Math.sin(pq * Math.PI) * (14 + (k % 3) * 6);
-          rect(ctx, x - 2, y - 1, 4, 3, '#ffffff');
+          px(ctx, x, y, k % 2 ? '#aa5500' : '#555555');
         }
       }
       // Two dangling unplugged switchboard patch cords hanging from the bottom rack
       for (const [ux, drop] of [[leftX + 24, 34], [rightX - 6, 28]] as const) {
         const uy = bot - 42;
-        const sway = R(Math.sin(t * 1.1 + ux) * 3);
+        const sway = R(Math.sin(t * 0.5 + ux) * 3);
         line(ctx, ux, uy, ux + sway, uy + drop, '#aa5500');
         rect(ctx, ux + sway - 2, uy + drop, 4, 6, '#aaaaaa');
-        rect(ctx, ux + sway - 1, uy + drop + 6, 2, 3, '#ffff55');
+        rect(ctx, ux + sway - 1, uy + drop + 6, 2, 3, '#aa5500');
       }
     },
-    detail: ({ top, bot, lamps }) => {
-      lamps(top + 12, 14, '#ffff55', '#555555', 3);
-      lamps(bot - 16, 14, '#55aaaa', '#555555', 2);
-    },
+
   },
   critters: {
     motions: [MotionType.Patrol, MotionType.Hop],

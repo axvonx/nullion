@@ -7,6 +7,10 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Setpieces, Endless leftovers:** VMM is a warm sodium-yellow phosphor and EPT a teal one, so Endless no longer
+  runs four greens in a row; Internet's routing arcs are cables sagging between poles; Browser, Linker,
+  Arch & interrupt, PCIe / DMA, EPT and CMOS each keep at most one slow motion and drop their brightest tones (CMOS's
+  metal layers are thinner and sparser).
 - **Setpieces, Endless diagrams become machines:** AST & Bytecode is a punched-tape reader; JIT's crucible is a
   vessel pouring into ingot moulds; the MINIX userspace chip holds a real little city; the MINIX microkernel is a
   pneumatic-tube exchange; Microarchitecture is an assembly line; RTL is a breadboard of logic chips; Bandgap is a

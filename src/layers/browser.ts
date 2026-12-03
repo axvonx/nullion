@@ -3,7 +3,7 @@ import { SEAM_H, prows, vgrad } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef } from '../render/v4/kit';
 import { application } from './application';
-import { R, disc, fill, frame, mod, px, rect, ring } from './shared/draw-kit';
+import { R, disc, fill, frame, px, rect, ring } from './shared/draw-kit';
 import { net, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -183,7 +183,8 @@ export const browser: LayerArt = {
   },
   setpiece: {
     base: ({ ctx, t, W, top, bot, H }) => {
-      // Full-bleed Giant Browser & DevTools Inspector Diorama + pixel scrollbar + magnifying glass!
+      // A browser window with DevTools open: page cards, the inspector tree and a magnifying glass on one card.
+      // One motion (S3): the scrollbar thumb. No white (S2).
       frame(ctx, 6, top + 6, W - 12, H - 12, '#6c9cd4');
       rect(ctx, 6, top + 6, W - 12, 14, '#8fb8e8');
       rect(ctx, 11, top + 10, 3, 3, '#d0605e');
@@ -205,10 +206,8 @@ export const browser: LayerArt = {
       rect(ctx, sbX + 2, thumbY + 10, 4, 1, '#d8ecfc');
       rect(ctx, 14, top + 26, pageW, 28, '#9cc2ee');
       frame(ctx, 14, top + 26, pageW, 28, '#7ea8dc');
-      const shimX = 16 + Math.floor(mod(t * 42, Math.max(20, pageW - 18)));
-      rect(ctx, shimX, top + 28, 14, 24, '#cfe6fc');
       const cardW = Math.max(16, Math.floor((pageW - 12) / 3));
-      const focusCard = Math.floor(t * 0.5) % 3;
+      const focusCard = 1;
       for (let k = 0; k < 3; k++) {
         const kx = 14 + k * (cardW + 6);
         const ky = top + 62;
@@ -225,21 +224,19 @@ export const browser: LayerArt = {
       disc(ctx, mgX, mgY, 13, '#d8ecfc');
       ring(ctx, mgX, mgY, 14, '#3d6cc4');
       ring(ctx, mgX, mgY, 13, '#5b8ee6');
-      rect(ctx, mgX - 6, mgY - 6, 4, 2, '#ffffff');
+      rect(ctx, mgX - 6, mgY - 6, 4, 2, '#a8cef4');
       for (let d = 0; d < 14; d++) {
         rect(ctx, mgX + 9 + d, mgY + 9 + d, 4, 3, '#3d6cc4');
         px(ctx, mgX + 10 + d, mgY + 9 + d, '#8fb8e8');
       }
-      const hiRow = Math.floor(t * 1.6) % 7;
+      const hiRow = 2;
       for (let r = 0; r < 7; r++) {
         const ry = top + 28 + r * 14;
         if (ry > bot - 16) break;
         const indent = (r % 3) * 6;
-        if (r === hiRow) rect(ctx, splitX + 4, ry - 2, W - splitX - 14, 9, '#7edba8');
-        rect(ctx, splitX + 8 + indent, ry, Math.max(12, W - splitX - 24 - indent), 3, r === hiRow ? '#ffffff' : '#8fb8e8');
+        if (r === hiRow) rect(ctx, splitX + 4, ry - 2, W - splitX - 14, 9, '#a8cef4');
+        rect(ctx, splitX + 8 + indent, ry, Math.max(12, W - splitX - 24 - indent), 3, r === hiRow ? '#5b8ee6' : '#8fb8e8');
       }
-      const sy = top + 22 + Math.floor(mod(t * 28, Math.max(20, H - 34)));
-      rect(ctx, 10, sy, splitX - 22, 2, '#59c08a');
     },
   },
   critters: {

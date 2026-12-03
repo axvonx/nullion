@@ -143,42 +143,36 @@ export const kernelArch: LayerArt = {
   },
   setpiece: {
     base: ({ ctx, t, W, cx, top, bot, H }) => {
-      // Full-bleed Colossal Interrupt / Tesla Relay Spire: stepped tapered spire + crown coil + thick copper busbars & bold IRQ pin collars!
+      // The interrupt relay spire: a stepped spire with a crown coil, busbars out to the IRQ lines either side.
+      // Low-intensity colours only (S2).
       for (const sx of [6, W - 20]) {
         rect(ctx, sx, top + 8, 14, H - 16, '#555555');
         for (let y = top + 14; y < bot - 14; y += 10) rect(ctx, sx + 3, y, 8, 4, '#000000');
       }
       // Stepped Tesla relay spire silhouette (wide base, terraced middle, crown insulator rings)
       rect(ctx, cx - 28, bot - 44, 56, 36, '#555555');
-      frame(ctx, cx - 28, bot - 44, 56, 36, '#ff5555');
+      frame(ctx, cx - 28, bot - 44, 56, 36, '#aa0000');
       rect(ctx, cx - 18, top + 28, 36, H - 72, '#555555');
-      frame(ctx, cx - 18, top + 28, 36, H - 72, '#ff5555');
+      frame(ctx, cx - 18, top + 28, 36, H - 72, '#aa0000');
       rect(ctx, cx - 9, top + 14, 18, 16, '#aaaaaa');
-      rect(ctx, cx - 15, top + 18, 30, 3, '#ff5555');
-      rect(ctx, cx - 15, top + 24, 30, 3, '#ff5555');
-      disc(ctx, cx, top + 11, 6, Math.floor(t * 6) % 2 ? '#ffff55' : '#ff5555');
-      const activeLine = Math.floor(t * 5) % 8;
+      rect(ctx, cx - 15, top + 18, 30, 3, '#aa0000');
+      rect(ctx, cx - 15, top + 24, 30, 3, '#aa0000');
+      disc(ctx, cx, top + 11, 6, '#aa0000');
       for (let k = 0; k < 8; k++) {
         const ly = top + 34 + k * Math.floor((H - 50) / 8);
-        const hot = k === activeLine;
         const halfW = ly > bot - 44 ? 28 : 18;
         // Thick 2px copper busbars + bold IRQ pin collars
-        rect(ctx, 20, ly, cx - halfW - 20, 2, hot ? '#ffff55' : '#aa0000');
-        rect(ctx, cx + halfW, ly, W - 20 - (cx + halfW), 2, hot ? '#ffff55' : '#aa0000');
-        rect(ctx, cx - halfW - 6, ly - 2, 6, 6, hot ? '#ffffff' : '#aaaaaa');
-        rect(ctx, cx + halfW, ly - 2, 6, 6, hot ? '#ffffff' : '#aaaaaa');
-        rect(ctx, cx - 10, ly - 1, 20, 4, hot ? '#ff5555' : '#000000');
-        if (hot) {
-          const d = mod(t * 90, Math.max(12, cx - halfW - 26));
-          rect(ctx, cx - halfW - 8 - d, ly - 1, 7, 4, '#ffffff');
-          rect(ctx, cx + halfW + 6 + d, ly - 1, 7, 4, '#ffffff');
-        }
+        rect(ctx, 20, ly, cx - halfW - 20, 2, '#aa0000');
+        rect(ctx, cx + halfW, ly, W - 20 - (cx + halfW), 2, '#aa0000');
+        rect(ctx, cx - halfW - 6, ly - 2, 6, 6, '#aaaaaa');
+        rect(ctx, cx + halfW, ly - 2, 6, 6, '#aaaaaa');
+        rect(ctx, cx - 10, ly - 1, 20, 4, '#000000');
       }
+      // The one motion (S3): a spark climbing the spire to the crown, slowly.
+      const sparkY = R(bot - 46 - mod(t * 12, Math.max(20, bot - 46 - (top + 18))));
+      rect(ctx, cx - 1, sparkY, 3, 3, '#aa5500');
     },
-    detail: ({ top, bot, lamps }) => {
-      lamps(top + 12, 10, '#ff5555', '#550000', 4);
-      lamps(bot - 14, 10, '#ffff55', '#550000', 3);
-    },
+
   },
   critters: {
     motions: [MotionType.Zip, MotionType.Scuttle],

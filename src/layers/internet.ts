@@ -3,7 +3,7 @@ import { SEAM_H, hash, prows, vgrad } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef } from '../render/v4/kit';
 import { application } from './application';
-import { R, fill, line, mod, px, rect, ring } from './shared/draw-kit';
+import { R, fill, line, mod, rect } from './shared/draw-kit';
 import { net, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -184,14 +184,14 @@ export const internet: LayerArt = {
   },
   setpiece: {
     base: ({ ctx, t, W, cx, top, bot }) => {
-      // Full-bleed stratosphere LEO constellation + twin flanking satellite dishes with radar sweeps + curved Earth horizon + ocean shimmer + 5 fiber arcs!
+      // The Internet from the ground: satellites overhead, the curved horizon, two dish stations, poles carrying
+      // cables between them and the fibre trunk diving down. One motion (S3): the satellites drifting. No white (S2).
       for (let s = 0; s < 5; s++) {
         const sx = mod(hash(s * 19 + 3) * W + t * (4 + s * 1.5), W + 30) - 15;
         const sy = top + 14 + s * 13;
         rect(ctx, sx - 6, sy, 4, 2, '#7ab0e4');
         rect(ctx, sx + 4, sy, 4, 2, '#7ab0e4');
         rect(ctx, sx - 2, sy - 1, 5, 4, '#dfe6f6');
-        if (Math.floor(t * 2 + s) % 2 === 0) px(ctx, sx, sy - 2, '#ffffff');
       }
       const base = bot;
       for (let x = 0; x < W; x += 2) {
@@ -203,10 +203,6 @@ export const internet: LayerArt = {
           if (x % 22 === 0) rect(ctx, x, base - lh + 4, 1, Math.max(2, lh - 4), '#7aaae0');
         }
       }
-      for (let k = 0; k < 5; k++) {
-        const gx = mod(t * (10 + k * 3) + k * 73, W - 20) + 10;
-        rect(ctx, gx, base - 8 - (k % 3) * 6, 10, 1, '#c8e4fb');
-      }
       // Twin flanking ground-station satellite dishes with animated radar sweeps
       for (const [fx, dir] of [[0.09, 1], [0.91, -1]] as const) {
         const dx0 = R(W * fx);
@@ -214,9 +210,8 @@ export const internet: LayerArt = {
         rect(ctx, dx0 - 4, dy0, 8, 18, '#3d6cc4');
         line(ctx, dx0 - 10, dy0 - 6, dx0 + 10, dy0 - 12, '#dfe6f6');
         line(ctx, dx0 - 9, dy0 - 5, dx0 + 9, dy0 - 11, '#8fb8e8');
-        line(ctx, dx0, dy0 - 9, dx0 + dir * 6, dy0 - 17, '#ffffff');
-        const pulse = Math.floor(t * 3 + fx * 10) % 3;
-        ring(ctx, dx0 + dir * 6, dy0 - 17, 4 + pulse * 4, '#b4dcf8');
+        line(ctx, dx0, dy0 - 9, dx0 + dir * 6, dy0 - 17, '#8fb8e8');
+        rect(ctx, dx0 + dir * 6 - 1, dy0 - 18, 3, 3, '#3d6cc4');
       }
       const towers = [0.18, 0.38, 0.62, 0.82].map((f) => {
         const tx = R(W * f);
@@ -224,39 +219,27 @@ export const internet: LayerArt = {
         const ty = base - Math.max(0, Math.round((1 - dx * dx) * 52));
         rect(ctx, tx - 2, ty - 14, 4, 14, '#3d6cc4');
         rect(ctx, tx - 5, ty - 10, 10, 1, '#7ab0e4');
-        rect(ctx, tx - 1, ty - 17, 2, 3, Math.floor(t * 3 + tx) % 2 ? '#ffffff' : '#59c08a');
+        rect(ctx, tx - 1, ty - 17, 2, 3, '#59c08a');
         return [tx, ty - 14] as const;
       });
-      const links: [number, number, number][] = [
-        [0, 1, 42],
-        [1, 2, 58],
-        [2, 3, 42],
-        [0, 2, 78],
-        [1, 3, 86],
-      ];
-      links.forEach(([a, bIdx, lift], k) => {
-        const [x0, y0] = towers[a]!;
-        const [x1, y1] = towers[bIdx]!;
-        for (let s = 0; s <= 40; s++) {
-          const q = s / 40;
-          const x = x0 + (x1 - x0) * q;
-          const y = y0 + (y1 - y0) * q - Math.sin(q * Math.PI) * lift;
-          rect(ctx, x, y, 2, 1, k < 3 ? '#8fc4f0' : '#b4dcf8');
+      // Cables strung pole to pole, sagging under their own weight (S1: cables, not routing arcs).
+      for (let k = 0; k < towers.length - 1; k++) {
+        const [x0, y0] = towers[k]!;
+        const [x1, y1] = towers[k + 1]!;
+        for (const [sag, col] of [[10, '#8fc4f0'], [14, '#7ab0e4']] as const) {
+          for (let s = 0; s <= 40; s++) {
+            const q = s / 40;
+            rect(ctx, x0 + (x1 - x0) * q, y0 + (k % 2) * 3 + (y1 - y0) * q + Math.sin(q * Math.PI) * sag, 2, 1, col);
+          }
         }
-        const pq = mod(t * (0.28 + k * 0.06) + k * 0.23, 1);
-        const pxX = x0 + (x1 - x0) * pq;
-        const pxY = y0 + (y1 - y0) * pq - Math.sin(pq * Math.PI) * lift;
-        rect(ctx, pxX - 2, pxY - 1, 5, 2, '#ffffff');
-      });
+      }
       // Thick undersea fiber-optic trunk plunging from the curved horizon down into the Browser seam
       rect(ctx, cx - 7, base - 26, 14, 34, '#2a4f96');
       rect(ctx, cx - 5, base - 26, 10, 34, '#3d6cc4');
       rect(ctx, cx - 2, base - 26, 4, 34, '#8fc4f0');
       for (let fy = base - 22; fy < base + 6; fy += 8) {
-        rect(ctx, cx - 8, fy, 16, 2, '#dfe6f6');
+        rect(ctx, cx - 8, fy, 16, 2, '#8fb8e8');
       }
-      const trunkPulse = base - 24 + Math.floor(mod(t * 28, 30));
-      rect(ctx, cx - 2, trunkPulse, 4, 5, '#ffffff');
     },
   },
   critters: {

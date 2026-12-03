@@ -95,10 +95,10 @@ export const ept: LayerArt = {
   family: 'ring-1',
   wiki: 'https://en.wikipedia.org/wiki/Second_Level_Address_Translation',
   blurb: text('layers.ept.blurb'),
-  palette: 'green',
+  palette: 'teal',
   form: 'hyper',
   cursor: 'bit',
-  stackTheme: ringMinus1.stackTheme,
+  stackTheme: { ...ringMinus1.stackTheme, accent: '#1c9c8e', hi: '#a0fcec', tint: 'rgba(28, 156, 142, 0.13)', border: 'rgba(28, 156, 142, 0.36)' },
   topicTags: ['os', 'hardware', 'dsa'],
   library: { own: PROPS, anchors: ANCHORS, borrow: { from: 'ring-1', prefix: 'ept', upTo: 20 }, density: 4.0, anchorCount: 2, far: 0.35 },
   fog: [0, 0, 0],
@@ -110,8 +110,9 @@ export const ept: LayerArt = {
     entities();
   },
   setpiece: {
-    base: ({ ctx, t, W, cx, top, bot, cy }) => {
-      // Full-bleed Isometric Checkerboard Page-Table Slabs (Guest Physical above, Host Physical below) + padlocked IOMMU quarantine rings!
+    base: ({ ctx, W, cx, top, bot, cy }) => {
+      // Two stacks of page-table slabs (guest physical above, host physical below), joined by three translation shafts
+      // clamped with IOMMU padlocks. Still (S3); no brightest tone (S2).
       const drawIsoSlab = (sy: number, hi: string, mid: string) => {
         const rows = 5;
         const cols = 8;
@@ -132,29 +133,22 @@ export const ept: LayerArt = {
       const topP = top + 16;
       const botP = bot - 48;
       drawIsoSlab(topP, '#aaaaaa', '#555555');
-      drawIsoSlab(botP, '#ffffff', '#555555');
+      drawIsoSlab(botP, '#aaaaaa', '#555555');
       // 3 bold address-translation beams passing through padlocked IOMMU quarantine rings
       for (let k = 0; k < 3; k++) {
-        const lx = R(W * (0.22 + k * 0.28) + Math.sin(t * (0.45 + k * 0.14) + k) * 20);
-        rect(ctx, lx - 1, topP + 26, 3, Math.max(12, botP - (topP + 26)), k === 1 ? '#ffffff' : '#aaaaaa');
+        const lx = R(W * (0.22 + k * 0.28));
+        rect(ctx, lx - 1, topP + 26, 3, Math.max(12, botP - (topP + 26)), '#555555');
         // Quarantine ring + mini padlock clamp mid-beam
-        ring(ctx, lx, cy, 11, '#ffffff');
-        ring(ctx, lx, cy, 9, '#aaaaaa');
+        ring(ctx, lx, cy, 11, '#aaaaaa');
+        ring(ctx, lx, cy, 9, '#555555');
         rect(ctx, lx - 5, cy - 2, 11, 8, '#000000');
-        frame(ctx, lx - 5, cy - 2, 11, 8, '#ffffff');
+        frame(ctx, lx - 5, cy - 2, 11, 8, '#aaaaaa');
         rect(ctx, lx - 3, cy - 6, 7, 4, '#aaaaaa');
         rect(ctx, lx - 1, cy - 4, 3, 2, '#000000');
-        rect(ctx, lx, cy + 1, 1, 3, '#ffffff');
+        rect(ctx, lx, cy + 1, 1, 3, '#aaaaaa');
       }
     },
-    detail: ({ ctx, t, W, cy }) => {
-      for (let k = 0; k < 6; k++) {
-        const x = 24 + k * Math.floor((W - 48) / 6);
-        const v = Math.floor(t * 2 + k * 3) % 4;
-        rect(ctx, x, cy - 4, 10, 2, '#555555');
-        rect(ctx, x + v * 2, cy - 4, 2, 2, '#ffffff');
-      }
-    },
+
   },
   critters: {
     motions: [MotionType.Grid, MotionType.Mirror],
