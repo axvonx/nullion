@@ -52,3 +52,70 @@ These rules can be measured, so they belong in `src/render/v4/place.test.ts` nex
 the 8 px minimum (rule 7), text glyph count (rule 2), each Endless layer's own-prop count (rule 10), and an outline
 probe that renders each sprite and checks its silhouette edge is the palette's darkest ink (rule 3). Rules 1, 5, 6 and
 8 need eyes; review them on the contact sheets.
+
+## Setpieces (owner, 2026-12-02)
+
+A setpiece is the large background structure each layer draws behind its props (`setpiece.base` and `.detail` in
+its module; `src/render/v4/setpieces.ts` runs them). The props rules above don't cover setpieces, and setpieces had
+drifted into four different kinds: machines (Kernel gears), horizons (the Application mountains), diagrams (the
+Uarch multiplexer shape) and almost nothing (Runtime). These rules apply to every new or reworked setpiece.
+
+- **S1. A place or a machine,** like props rule 1. No diagram strokes standing in for the thing: a tree of nodes, a
+  sine wave, a target or a bar chart is a symbol. The named exceptions are:
+  - Landauer (its emptiness is the point);
+  - the GUI layers' windows, which are the place.
+- **S2. It sits behind.** Use only the palette's mid and dark tones: no brightest highlight and no full-chroma
+  accent, so props, critters and the cursor always read above it. Checked in code when the redraw starts: render
+  the setpiece alone and compare its brightest pixel with the palette.
+- **S3. One slow, looping motion, no flicker.** One thing moves (gears turn, a train passes), slowly enough to loop
+  seamlessly. Blinking or flicker reads as a bug. The `detail` pass's lamps and particles count toward the one
+  motion.
+- **S4. Detail follows physicality.**
+  - Detail climbs from the GUI layers toward Drivers and Firmware, where the machine is most physical.
+  - Then the rings strip things away: colour first (Ring −2 greyscale), then pixels (Ring −3 1-bit), then
+    everything (Landauer).
+  - So the top layers aren't sparse on purpose: a desktop or a heap is still a furnished place.
+- **S5 (proposed, not yet agreed).** Neighbouring layers differ in hue family, so a crossing reads as a new place.
+  Endless has four green layers in a row (Firmware, VMM, Ring −1, EPT), and Daily has two (Firmware, Ring −1).
+
+### Audit, 2026-12-02
+
+The audit is by eye, from screenshots at seed 7 (`.lavish/art-review/`, local only). Motion (S3) was read from the
+code for Userspace only; check the other layers in motion before reworking them. A layer marked "keep" needs nothing.
+
+| Layer | Setpiece | Kind | Breaks | Proposed fix |
+|---|---|---|---|---|
+| Application | sky, mountains, sun | horizon | S4: thin for a desktop; icons float in the sky | furnish a desktop surface the icons sit on |
+| Runtime | shelving girders | almost nothing | S4: barely reads as a place | a heap machine: shelves with a collector cart |
+| Libraries | card wheel, bookcases | machine | – | keep |
+| OS userspace | night skyline, spire | horizon | S3: searchlight, beacon blink and train all move | keep the train, still the rest |
+| Kernel | interlocking gears | machine | S2: the full-chroma orange gear outshines the props | gears in mid and dark tones |
+| Drivers | neon die and traces | machine | S2, borderline: bright traces | dim the traces one step |
+| Firmware | phosphor ring | machine | S5 next to Ring −1 | keep; move the neighbours off green |
+| Ring −1 | wireframe room, bar-chart panels | place | S1: bar charts; S5: green | panels become racks; new hue |
+| Ring −2 | frozen clock | machine | – | keep |
+| Ring −3 | 1-bit rails and buildings | place | – | keep |
+| Internet | sky, hill, routing arcs | horizon | S1: arcs are strokes; S4: thin | arcs become cables on poles |
+| Browser | window panes | place (GUI) | S4: thin | furnish |
+| AST & Bytecode | tree of diamond nodes | diagram | S1 | an object, e.g. a hanging mobile of nodes |
+| JIT | concentric target and cross | diagram | S1 | a machine, e.g. a forge or furnace |
+| Dynamic linker | grey pillars and rails | almost nothing | S4: thin | a switchyard or patch bay |
+| Kernel entry | gate hall, portcullis | place | – | keep |
+| Arch & interrupt | red rails, central conduit | almost nothing | S1, S4 | an interrupt controller machine |
+| PCIe / DMA | chip and traces | machine | S2: bright traces | dim |
+| VMM | wireframe room, monitor | place | S5: green | new hue |
+| EPT & IOMMU | grid and pipe | almost nothing | S4: thin; S5: green | new hue; a machine |
+| SMRAM | vault padlock | machine | – | keep |
+| ME MINIX userspace | frame with a bar chart | diagram | S1 | racks or a small city |
+| MINIX microkernel | hub with spokes | diagram | S1: star topology | a machine |
+| Microarchitecture | multiplexer trapezoid | diagram | S1 | a die or pipeline machinery |
+| RTL & gates | wire and a gate glyph | diagram | S1, S4 | a breadboard of gates |
+| CMOS & metal | metal-layer stripes | place | S2: saturated stripes | dim |
+| Lithography | wafer rings | machine | – | keep |
+| Bandgap | sine wave on a ladder | diagram | S1 | a physical apparatus (a tunnelling junction) |
+| Landauer | near-empty | exception | – | keep (intentional) |
+| Slab Spa | perspective room, pool | place | view rule 5 (perspective); far more detailed than any layer | owner call: a dream exception, or flatten it |
+| Kthread Kabin | log wall, waterfall | place | S2: high-contrast stripes | dim |
+
+Tally: 7 need nothing (plus Firmware, which keeps its own art); S1 10, S2 5, S3 1, S4 8, S5 4
+(if agreed); 1 owner call (Slab Spa). A layer can break more than one rule.

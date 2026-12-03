@@ -70,3 +70,25 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   alternating days before any layer thresholds are trusted. Precedents: Bandle/Heardle (clue ladder), Chronophoto,
   WhenTaken, Musiqal (year closeness), Pokedle/Loldle (attribute feedback), Globle (distance), Contexto/Semantle
   (embedding distance, rejected as opaque).
+- **Hand-made props through Aseprite (pinned 2026-12-02, for a later session).** Props stay TypeScript where they are
+  parametric (turning gears, lamps); hand-drawn and hand-animated props come from Aseprite. The plan:
+  - The format is the indexed PNG plus the JSON (frames, animation tags) that Aseprite exports, never SVG: the
+    game's look is integer pixels snapped to the layer palette.
+  - Colours are palette roles (ink, base, light, shade, accent) that each layer's palette fills when the asset
+    loads.
+  - The asset feeds the same `ent()` entity as code art, so placement, the library builder and the Field Manual
+    can't tell where a drawing came from.
+  - The prop's Field Manual page could become its record (`art: code` or `art: assets/<id>.png`).
+  - Build it with the first real hand-drawn prop as the pilot, not before: a pipeline with nothing in it is upkeep
+    without benefit.
+- **Player-uploaded props (someday, pinned 2026-12-02 as a watch-out, not a plan).** Keep the Aseprite format above
+  upload-safe:
+  - Accept only indexed PNG plus JSON, checked for size class and palette roles. Never SVG or any other format
+    that can carry script.
+  - Submissions arrive like missed-answer reports: through GitHub, never auto-accepted, and the owner approves
+    each one.
+  - Nothing gets built for this until the owner asks.
+- **Queued for the session after 2026-12-02's:**
+  - Endless props borrowed by topic pool instead of by donor layer: one silicon pool written once, instead of six
+    layers copying Ring −3's management-engine props. The 20-type minimum stays.
+  - A per-layer prop brief template (the front half of a prop pipeline, ending in `REVIEW-props.md` for ticks).

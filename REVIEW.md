@@ -47,6 +47,15 @@ proposed name as a write-in. Named entities get draft Field Manual pages from `p
 
 ## 2. Smaller decisions
 
+- **Setpieces (2026-12-02):** the audit table is in `docs/art-style.md`, "Setpieces".
+  - Agree or veto S5: neighbouring layers differ in hue, which would recolour VMM, Ring −1 and EPT off green.
+  - Slab Spa: is it a dream exception to the front-on view rule, or does it get flattened?
+  - Pick which reworks to start: 10 diagram setpieces, 8 thin ones, 5 too bright, Userspace's three motions.
+- **Field Manual gaps (2026-12-02):** 58 world things have no page. They are listed exactly in `KNOWN_UNPAGED`
+  (`src/game/manual-registry.test.ts`): 26 Daily props, 1 copy of one of them, 29 True Endless props and both True
+  Endless critters. Name them in the naming desk (`npm run naming`), then `python3 -I scripts/manual-from-desk.py`
+  drafts their pages. The True Endless ones first need an inventory rebuild (`scripts/naming-inventory.mjs`).
+  A new prop without a page now fails `npm test`.
 - **Duplicate answers in approved categories:** `python3 -I scripts/bank-dupes.py` lists 60 (e.g. "Sinusoidal" vs
   "Sinusoidal projection"; RISC-V "M" vs "M extension"). Each should become one entry with the other as an alias.
   A few are false alarms (`logins` and `login` are different commands).
