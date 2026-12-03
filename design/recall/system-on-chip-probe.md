@@ -1,102 +1,20 @@
 # Head-recall probe: system-on-chip (Name a system on a chip)
 
-Head (39 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 69% playable, bar 80%. All depths: 62 of 142 real probe answers are playable (44%); 80 only in the Inbox; 0 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
+Head (39 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 100% playable, bar 80%. All depths: 137 of 143 real probe answers are playable (96%); 6 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
-- FPGA and hybrid SoCs: Intel Cyclone V SoC, Microchip PolarFire SoC, Intel Arria 10 SoC, Intel Stratix 10 SoC, Intel Agilex SoC, Microsemi SmartFusion2, Zynq UltraScale+ RFSoC, Altera Arria V SoC
-- console and gaming SoCs: Oberon, Scarlett, Aerith, Durango, Liverpool, Scorpio Engine, Lockhart, Ryzen Z1 Extreme, Sephiroth
-- desktop and laptop SoCs: Intel Lunar Lake, Intel Meteor Lake, AMD Ryzen Z1, AMD Ryzen AI 300, Intel Alder Lake-N
-- microcontroller and IoT SoCs: ESP32-S3, ESP32-C3, STM32WB, Nordic nRF5340, TI CC2640, Silicon Labs EFR32, TI CC3200, Realtek RTL8720DN, Beken BK7231, Telink TLSR8258, ESP32-C6, NXP Kinetis KW41Z
-- mobile application processors: Unisoc Tiger, Samsung S5L8900
-- network, automotive and embedded SoCs: Mobileye EyeQ5, NVIDIA Drive Orin, NVIDIA BlueField-3, Broadcom BCM5871X, Snapdragon Ride, TI TDA4VM, Hailo-8, Google Edge TPU, Intel Movidius Myriad X, Marvell Armada, StrongARM SA-1110, DragonBall MC68328, Cirrus Logic EP7312, Ambarella CV
-- open-source and research SoCs: PULPino, OpenTitan, LiteX, Kendryte K210, PULP, BOOM, OpenPiton, Chipyard, SiFive FU740, Freedom E310, Caravel, Cheshire, PULPissimo, OpenSPARC T1, SweRVolf, Occamy
-- server and data-center SoCs: Ampere Altra, Fujitsu A64FX, Intel Xeon D, Microsoft Cobalt 100, Google Axion, Marvell ThunderX2, Cavium ThunderX, AmpereOne, Alibaba Yitian 710, Huawei Kunpeng 920, Phytium FT-2000, UltraSPARC T2
-- single-board computer SoCs: NXP i.MX 8M, Allwinner D1, StarFive JH7110
+- console and gaming SoCs: Durango, Liverpool, Lockhart
+- open-source and research SoCs: BOOM, Chipyard, Cheshire
 
 ## Inbox only (rejected in play until promoted)
-- Unisoc Tiger
-- Samsung S5L8900
-- Intel Lunar Lake
-- Intel Meteor Lake
-- AMD Ryzen Z1
-- AMD Ryzen AI 300
-- Intel Alder Lake-N
-- Ampere Altra
-- Fujitsu A64FX
-- Intel Xeon D
-- Microsoft Cobalt 100
-- Google Axion
-- Marvell ThunderX2
-- Cavium ThunderX
-- AmpereOne
-- Alibaba Yitian 710
-- Huawei Kunpeng 920
-- Phytium FT-2000
-- UltraSPARC T2
-- NXP i.MX 8M
-- Allwinner D1
-- StarFive JH7110
-- ESP32-S3
-- ESP32-C3
-- STM32WB
-- Nordic nRF5340
-- TI CC2640
-- Silicon Labs EFR32
-- TI CC3200
-- Realtek RTL8720DN
-- Beken BK7231
-- Telink TLSR8258
-- ESP32-C6
-- NXP Kinetis KW41Z
-- Oberon
-- Scarlett
-- Aerith
 - Durango
 - Liverpool
-- Scorpio Engine
 - Lockhart
-- Ryzen Z1 Extreme
-- Intel Cyclone V SoC
-- Microchip PolarFire SoC
-- Intel Arria 10 SoC
-- Intel Stratix 10 SoC
-- Intel Agilex SoC
-- Microsemi SmartFusion2
-- Zynq UltraScale+ RFSoC
-- Altera Arria V SoC
-- PULPino
-- OpenTitan
-- LiteX
-- Kendryte K210
-- PULP
 - BOOM
-- OpenPiton
 - Chipyard
-- SiFive FU740
-- Freedom E310
-- Caravel
 - Cheshire
-- PULPissimo
-- OpenSPARC T1
-- SweRVolf
-- Occamy
-- Mobileye EyeQ5
-- NVIDIA Drive Orin
-- NVIDIA BlueField-3
-- Broadcom BCM5871X
-- Snapdragon Ride
-- TI TDA4VM
-- Hailo-8
-- Google Edge TPU
-- Intel Movidius Myriad X
-- Marvell Armada
-- StrongARM SA-1110
-- DragonBall MC68328
-- Cirrus Logic EP7312
-- Ambarella CV
 
 ## Judged
-- Sephiroth (×1): not an answer: Final Fantasy villain; no known SoC by this name.
 
 ## Covered
 - Snapdragon
@@ -111,53 +29,128 @@ Head (39 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - MediaTek Helio
 - Apple S-series
 - OMAP 3430
+- Unisoc Tiger
 - ST-Ericsson NovaThor
 - Qualcomm MSM8996
+- Samsung S5L8900
 - Apple M1
 - Apple M2
 - Apple M3
 - Snapdragon X Elite
 - Apple M4
 - Apple M1 Ultra
+- Intel Lunar Lake
+- Intel Meteor Lake
+- AMD Ryzen Z1
 - Apple T2
 - Microsoft SQ1
 - Snapdragon 8cx
+- AMD Ryzen AI 300
 - AMD Phoenix
+- Intel Alder Lake-N
 - AWS Graviton
+- Ampere Altra
 - NVIDIA Grace
+- Fujitsu A64FX
+- Intel Xeon D
+- Microsoft Cobalt 100
+- Google Axion
+- Marvell ThunderX2
+- Cavium ThunderX
+- AmpereOne
+- Alibaba Yitian 710
+- Huawei Kunpeng 920
 - Applied Micro X-Gene
+- Phytium FT-2000
+- UltraSPARC T2
 - Broadcom BCM2711
 - Broadcom BCM2835
 - Broadcom BCM2712
 - Rockchip RK3588
 - Rockchip RK3399
 - Amlogic S905
+- NXP i.MX 8M
 - NVIDIA Jetson Orin
 - TI Sitara AM335x
 - Allwinner H6
 - Allwinner A64
 - Allwinner H3
+- Allwinner D1
 - Rockchip RK3568
 - Rockchip RK3288
 - Amlogic S922X
+- StarFive JH7110
 - ESP32
 - RP2040
 - ESP8266
 - nRF52840
 - RP2350
+- ESP32-S3
+- ESP32-C3
+- STM32WB
+- Nordic nRF5340
+- TI CC2640
+- Silicon Labs EFR32
+- TI CC3200
 - Cypress PSoC 6
+- Realtek RTL8720DN
+- Beken BK7231
+- Telink TLSR8258
+- ESP32-C6
+- NXP Kinetis KW41Z
 - Cell Broadband Engine
 - Tegra X1
+- Oberon
+- Scarlett
+- Aerith
 - Nvidia T239
+- Sephiroth
+- Scorpio Engine
+- Ryzen Z1 Extreme
 - Zynq-7000
 - Zynq UltraScale+ MPSoC
+- Intel Cyclone V SoC
+- Microchip PolarFire SoC
 - Versal
+- Intel Arria 10 SoC
+- Intel Stratix 10 SoC
+- Intel Agilex SoC
+- Microsemi SmartFusion2
 - Microsemi SmartFusion
+- Zynq UltraScale+ RFSoC
+- Altera Arria V SoC
 - Rocket Chip
+- PULPino
+- OpenTitan
+- LiteX
 - SiFive FU540
+- Kendryte K210
+- PULP
+- OpenPiton
+- SiFive FU740
+- Freedom E310
+- Caravel
+- PULPissimo
+- OpenSPARC T1
+- SweRVolf
+- Occamy
 - Tesla FSD chip
+- Mobileye EyeQ5
+- NVIDIA Drive Orin
 - Renesas R-Car
+- NVIDIA BlueField-3
 - Marvell Octeon
 - NXP Layerscape
+- Broadcom BCM5871X
+- Snapdragon Ride
 - NVIDIA Drive Xavier
+- TI TDA4VM
+- Hailo-8
+- Google Edge TPU
+- Intel Movidius Myriad X
+- Marvell Armada
+- StrongARM SA-1110
+- DragonBall MC68328
+- Cirrus Logic EP7312
+- Ambarella CV
 - Qualcomm IPQ

@@ -506,11 +506,99 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## system-on-chip
+_Name a system on a chip_
+
+Works on my machine:
+- [ ] Snapdragon 845
+- [ ] Rockchip RK3399
+- [ ] Allwinner A64
+- [ ] Snapdragon 835
+- [ ] Amlogic S905
+- [ ] Tegra
+- [ ] Apple T2
+- [ ] Versal
+- [ ] Tegra X1
+- [ ] Zynq UltraScale+ MPSoC
+- [ ] RP2040
+- [ ] Apple M1
+- [ ] OMAP
+- [ ] AWS Graviton
+- [ ] Allwinner H3
+- [ ] Exynos 7420
+- [ ] Allwinner A10
+- [ ] MediaTek Filogic
+- [ ] Orin
+- [ ] Xavier
+- [ ] other: 
+
+Bit Flip:
+- [ ] Rockchip RK3308
+- [ ] Allwinner A133
+- [ ] Snapdragon 8cx
+- [ ] Qualcomm IPQ8074
+- [ ] Snapdragon 808
+- [ ] Tegra K1 64-bit
+- [ ] NXP S32V234
+- [ ] MediaTek Helio X10
+- [ ] Tegra Parker
+- [ ] Exynos Auto V9
+- [ ] NXP LS1028A
+- [ ] Sony Handheld Engine
+- [ ] Vortex86
+- [ ] SigmaTel STMP3700
+- [ ] Motorola X8 Mobile Computing System
+- [ ] MediaTek MT3620
+- [ ] Allwinner F1C200s
+- [ ] MediaTek Pentonic
+- [ ] Hummingbird
+- [ ] MT3620
+- [ ] Allwinner F1C100s
+- [ ] Tegra APX
+- [ ] Lantiq XWAY
+- [ ] AMD Crowned Eagle
+- [ ] Great Horned Owl
+- [ ] Brown Falcon
+- [ ] Pistachio
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 6 |
+| harvest | done | 19 |
+| filter | done | 86 |
+| compare | done | 0 |
+| escalate | done | 90 |
+| merge | done | 27 |
+| aliases | done | 113 |
+| recall | failed | 17 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-03 23:37 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (125): MediaTek MT6858, Qualcomm SA8775P, Axis ARTPEC-9, Unisoc Tiger, Intel Moorestown, Intel Lunar Lake, Intel Meteor Lake, AMD Strix Point, Ampere Altra, Fujitsu A64FX, Intel Xeon D, Microsoft Cobalt 100, Google Axion, Marvell ThunderX2, Cavium ThunderX, Huawei Kunpeng 920, Alibaba Yitian 710, UltraSPARC T1, AMD Opteron A1100, Annapurna Labs Alpine, StarFive JH7110, STM32WB, Kendryte K210, TI CC2640, Silicon Labs EFR32, TI CC3200, TI CC1352, Dialog DA14531, Realtek RTL8710, Beken BK7231, Bouffalo BL602, PS5 Oberon, Xbox Series X Scarlett, Steam Deck Aerith, Nvidia Tegra T239, Xbox One Durango, PS4 Liverpool, Xbox 360 Vejle, Xbox Series S Lockhart, Steam Deck OLED Sephiroth, Intel Cyclone V SoC, AMD Versal, Microchip PolarFire SoC, Intel Arria 10 SoC, Intel Stratix 10 SoC, Altera Excalibur, Xilinx Zynq UltraScale+ RFSoC, Microchip SmartFusion2, Intel Agilex SoC FPGA, PULPino, OpenTitan, LiteX, SiFive Freedom E310, OpenPiton, PULPissimo, Occamy, OpenSPARC T1, Caravel, Mobileye EyeQ5, NVIDIA BlueField-3, Hailo-8, NVIDIA Drive Orin, Marvell Armada, Freescale QorIQ, Qualcomm Snapdragon Ride, Broadcom BCM5871X, NXP S32G, TI TDA4VM, Google Edge TPU, Intel Movidius Myriad 2, StrongARM SA-1110, Motorola DragonBall, Cirrus Logic EP7312, Intel XScale PXA255, Intel Quark, Atmel AT91SAM9, Apple A20 Pro, Apple A-series, Intel Atom Z2460, Marvell PXA270, Samsung S5PC100, AMD Ryzen Z1, Sun UltraSPARC T2, SpacemiT K1, Nordic nRF5340, Scorpio Engine, SiFive FU540, SiFive FU740, TI Jacinto, Mobileye EyeQ6, StrongARM SA-1100, DragonBall MC68328, NXP i.MX 8M, SiFive FE310, Qualcomm MSM7200, Intel Lakefield, AmpereOne, Microsoft Azure Cobalt 100, TI Sitara AM335x, Allwinner D1, Samsung Exynos 5422, Telink TLSR8258, Zynq UltraScale+ RFSoC, Intel Movidius Myriad X, MediaTek MT7621, Amlogic S7, Allwinner H313, Allwinner H618, Allwinner A527, RZ/G2LC, Exynos 5422, AMD R-Series, Samsung S5L8900, AMD Ryzen AI 300, Intel Alder Lake-N, Phytium FT-2000, Realtek RTL8720DN, ESP32-C6, NXP Kinetis KW41Z, AMD Ryzen Z1 Extreme, Microsemi SmartFusion2, Altera Arria V SoC, PULP, SweRVolf, Ambarella CV.
+- Folded into an existing answer as an alias (2): ESP32-S3 -> ESP32, ESP32-C3 -> ESP32.
+- Rejected to design/inbox-rejected/system-on-chip.md: 0.
+- Left for you in the Inbox: 19 (17 unsure, 2 titles to name, 0 clash with a tiered name).
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 17/20 also have an acceptable tier. Not members: none.
+
 ## Pipeline report
 
-Generated 2026-12-03 00:36 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 27/39 well-known probe answers playable (69%, bar 80% for claude-sonnet-5-5); all depths 62/142 (44%); 80 Inbox-only, 0 added to the Inbox; misses: Unisoc Tiger, Samsung S5L8900, Intel Lunar Lake, Intel Meteor Lake, AMD Ryzen Z1, AMD Ryzen AI 300, Intel Alder Lake-N, A**
+Generated 2026-12-03 23:40 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - Bit Flip / Works on my machine are PRELIMINARY (Sony Handheld Engine; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)
@@ -520,9 +608,11 @@ Needs a human look:
 | gate | result | detail |
 |---|---|---|
 | filter kept | PASS | pass A kept 481, pass B kept 388 of 5499 harvested lines |
-| obvious coverage | PASS | 28/28 obvious answers accepted; skipped: Snapdragon (its names match 2 different answers); Exynos (its names match 2 different answers); Apple A-series (its names match 2 different answers); MediaTek Dimensity (its names match 2 different answers) |
-| head recall | FAIL | head 27/39 well-known probe answers playable (69%, bar 80% for claude-sonnet-5-5); all depths 62/142 (44%); 80 Inbox-only, 0 added to the Inbox; misses: Unisoc Tiger, Samsung S5L8900, Intel Lunar Lake, Intel Meteor Lake, AMD Ryzen Z1, AMD Ryzen AI 300, Intel Alder Lake-N, Ampere Altra, Fujitsu A64FX, Intel Xeon D, Microsoft Cobalt 100, Google Axion ... (design/recall/system-on-chip-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 415 tiered answers (roadmap admission test: at least 40) |
+| obvious coverage | PASS | 28/28 obvious answers accepted; skipped: Snapdragon (its names match 2 different answers); Exynos (its names match 2 different answers); Apple A-series (its names match 3 different answers); MediaTek Dimensity (its names match 2 different answers) |
+| head recall | PASS | head 39/39 well-known probe answers playable (100%, bar 80% for claude-sonnet-5-5); all depths 137/143 (96%); 6 Inbox-only, 0 added to the Inbox; misses: Durango, Liverpool, Lockhart, BOOM, Chipyard, Cheshire (design/recall/system-on-chip-probe.md) |
+| link coverage | WARN | 27/540 answers have an article (0 found now) (5%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 17/20 with acceptable tier |
+| answer count | PASS | 540 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
@@ -532,15 +622,15 @@ Needs a human look:
 |---|---|---|
 | Off-by-one | 6 | 6 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 34 | 34 |
-| Memory leak | 66 | 66 |
-| Race condition | 151 | 151 |
-| Heisenbug | 157 | 157 |
+| Null pointer exception | 35 | 35 |
+| Memory leak | 79 | 79 |
+| Race condition | 207 | 207 |
+| Heisenbug | 212 | 212 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 146.
+Inbox (never accepted in play): 19.
 
-Source gaps (report only, adopting a source is the owner's call): 81 listed answers the bank lacks; 24 proposed sources exist (design/source-audit/system-on-chip.md).
+Source gaps (report only, adopting a source is the owner's call): 6 listed answers the bank lacks; 24 proposed sources exist (design/source-audit/system-on-chip.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -626,9 +716,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 90 |
 | merge | done | 27 |
-| aliases | done | 113 |
-| recall | failed | 17 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| aliases | done | 64 |
+| recall | done | 17 |
+| links | done | 0 |
+| precision | done | 24 |
+| search | done | 0 |
+| report | running |  |

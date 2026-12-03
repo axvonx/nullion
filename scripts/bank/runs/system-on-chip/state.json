@@ -51,17 +51,51 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-12-03T00:17:44+00:00",
-   "seconds": 113,
+   "started": "2026-12-03T23:37:02+00:00",
+   "seconds": 64,
    "pipeline": 1,
-   "commit": "6f61acf9+dirty",
-   "finished": "2026-12-03T00:19:37+00:00"
+   "commit": "a4894a9f",
+   "finished": "2026-12-03T23:38:06+00:00"
   },
   "recall": {
-   "status": "failed",
-   "started": "2026-12-03T00:36:39+00:00",
+   "status": "done",
+   "started": "2026-12-03T23:39:24+00:00",
    "seconds": 17,
-   "error": "GATE FAILED: head recall: head 27/39 well-known probe answers playable (69%, bar 80% for claude-sonnet-5-5); all depths 62/142 (44%); 80 Inbox-only, 0 added to the Inbox; misses: Unisoc Tiger, Samsung S5L8900, Intel Lunar Lake, Intel Meteor Lake, AMD Ryzen Z1, AMD Ryzen AI 300, Intel Alder Lake-N, Ampere Altra, Fujitsu A64FX, Intel Xeon D, Microsoft Cobalt 100, Google Axion ... (design/recall/system-on-chip-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+   "pipeline": 1,
+   "commit": "a4894a9f",
+   "finished": "2026-12-03T23:39:41+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-03T23:39:41+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "a4894a9f",
+   "finished": "2026-12-03T23:39:41+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-12-03T23:39:41+00:00",
+   "seconds": 24,
+   "pipeline": 1,
+   "commit": "a4894a9f",
+   "finished": "2026-12-03T23:40:05+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-03T23:40:05+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "a4894a9f",
+   "finished": "2026-12-03T23:40:05+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-12-03T23:40:05+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "a4894a9f",
+   "finished": "2026-12-03T23:40:05+00:00"
   }
  },
  "gates": {
@@ -73,12 +107,22 @@
   "obvious coverage": {
    "stage": "recall",
    "level": "pass",
-   "detail": "28/28 obvious answers accepted; skipped: Snapdragon (its names match 2 different answers); Exynos (its names match 2 different answers); Apple A-series (its names match 2 different answers); MediaTek Dimensity (its names match 2 different answers)"
+   "detail": "28/28 obvious answers accepted; skipped: Snapdragon (its names match 2 different answers); Exynos (its names match 2 different answers); Apple A-series (its names match 3 different answers); MediaTek Dimensity (its names match 2 different answers)"
   },
   "head recall": {
    "stage": "recall",
-   "level": "fail",
-   "detail": "head 27/39 well-known probe answers playable (69%, bar 80% for claude-sonnet-5-5); all depths 62/142 (44%); 80 Inbox-only, 0 added to the Inbox; misses: Unisoc Tiger, Samsung S5L8900, Intel Lunar Lake, Intel Meteor Lake, AMD Ryzen Z1, AMD Ryzen AI 300, Intel Alder Lake-N, Ampere Altra, Fujitsu A64FX, Intel Xeon D, Microsoft Cobalt 100, Google Axion ... (design/recall/system-on-chip-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+   "level": "pass",
+   "detail": "head 39/39 well-known probe answers playable (100%, bar 80% for claude-sonnet-5-5); all depths 137/143 (96%); 6 Inbox-only, 0 added to the Inbox; misses: Durango, Liverpool, Lockhart, BOOM, Chipyard, Cheshire (design/recall/system-on-chip-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "27/540 answers have an article (0 found now) (5%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 17/20 with acceptable tier"
   }
  },
  "warnings": [
@@ -113,20 +157,23 @@
   "womm": []
  },
  "merge": "405 tiered answers, 131 in the Inbox",
- "aliases": "1 categories: 0 entries got aliases, 0 proposals",
+ "aliases": "1 categories: 55 entries got aliases, 1 proposals",
  "obvious_origin": "existing",
- "obvious": "system-on-chip: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Snapdragon (its names match 2 different answers); Exynos (its names match 2 different answers); Apple A-series (its names match 2 different answers); MediaTek Dimensity (its names match 2 different answers)",
- "sources": "81 listed answers the bank lacks; 24 proposed sources exist (design/source-audit/system-on-chip.md)",
+ "obvious": "system-on-chip: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Snapdragon (its names match 2 different answers); Exynos (its names match 2 different answers); Apple A-series (its names match 3 different answers); MediaTek Dimensity (its names match 2 different answers)",
+ "sources": "6 listed answers the bank lacks; 24 proposed sources exist (design/source-audit/system-on-chip.md)",
  "recall": {
-  "head_share": 0.692,
+  "head_share": 1.0,
   "head_n": 39,
   "bar": 0.8,
   "writer": "claude-sonnet-5-5",
-  "playable": 62,
-  "real": 142,
-  "inbox_only": 80,
+  "playable": 137,
+  "real": 143,
+  "inbox_only": 6,
   "added": 0,
-  "not_members": 1,
+  "not_members": 0,
   "report": "design/recall/system-on-chip-probe.md"
- }
+ },
+ "links": "27/540 answers have an article (0 found now)",
+ "search": "system-on-chip: 540 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/system-on-chip.md"
 }

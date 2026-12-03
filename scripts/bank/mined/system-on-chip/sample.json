@@ -1,0 +1,143 @@
+[
+ {
+  "name": "Apple S1",
+  "aliases": [
+   "Apple S-series"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Snapdragon 7c",
+  "aliases": [
+   "sc7180"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Unisoc Tiger",
+  "aliases": [
+   "Spreadtrum Tiger"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "IPQ6018",
+  "aliases": [
+   "Qualcomm IPQ6018"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TI J784S4",
+  "aliases": [
+   "J784S4"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "StrongARM SA-1100",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Rocket Chip",
+  "aliases": [
+   "Rocket"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Rockchip RK3582",
+  "aliases": [
+   "rk3582"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LiteX",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AMD Brown Falcon",
+  "aliases": [
+   "Brown Falcon"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Snapdragon 630",
+  "aliases": [
+   "sdm630"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AMD Ryzen AI 300",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Tegra X1",
+  "aliases": [
+   "tegra210",
+   "T210",
+   "Nintendo Switch SoC",
+   "Nvidia Tegra X1"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Geode",
+  "aliases": [
+   "Geode processor",
+   "AMD Geode"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Snapdragon",
+  "aliases": [
+   "Qualcomm Snapdragon"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Allwinner A523",
+  "aliases": [
+   "sun55i-a523",
+   "A527",
+   "T527",
+   "A523",
+   "Allwinner T527"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AMD Versal",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Pistachio",
+  "aliases": [
+   "Imagination Pistachio"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sitara",
+  "aliases": [
+   "Sitara ARM processor",
+   "TI Sitara"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MediaTek Kompanio",
+  "aliases": [
+   "Kompanio"
+  ],
+  "tier": "Race condition"
+ }
+]

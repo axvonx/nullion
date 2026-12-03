@@ -144,7 +144,7 @@
 | simd-extension | Name a SIMD extension | hardware-security-history | approved | 73 | 71 | 4 |
 | stream-cipher | Name a stream cipher | hardware-security-history | approved | 83 | 81 | 4 |
 | supercomputer-pre-2000 | Name a supercomputer built before 2000 | hardware-security-history | approved | 87 | 85 | 1 |
-| system-on-chip | Name a system on a chip | hardware-security-history | draft | 415 | 414 | 146 |
+| system-on-chip | Name a system on a chip | hardware-security-history | draft | 540 | 539 | 19 |
 | tpm2-command | Name a TPM 2.0 command | hardware-security-history | retired | 0 | 0 | 7 |
 | turing-award-winner | Name a Turing Award winner | hardware-security-history | approved | 81 | 80 | 0 |
 | uefi-protocol | Name a UEFI protocol | hardware-security-history | retired | 0 | 0 | 7 |

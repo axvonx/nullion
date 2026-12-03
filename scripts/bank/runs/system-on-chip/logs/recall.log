@@ -99,3 +99,6 @@ system-on-chip: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Sn
 --- haiku call, 2s, exit 0, prompt 5157 chars, stdout 134 chars
 [{"guess": "Sephiroth", "member": false, "name": "Sephiroth", "tier": "", "why": "Final Fantasy villain; no known SoC by this name."}]
 stderr: usage: 3685 in, 134 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py system-on-chip  [0s, exit 0]
+system-on-chip: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Snapdragon (its names match 2 different answers); Exynos (its names match 2 different answers); Apple A-series (its names match 3 different answers); MediaTek Dimensity (its names match 2 different answers)
+

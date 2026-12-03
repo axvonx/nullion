@@ -24,6 +24,11 @@ Format: `docs/review-sheets.md` (WIP). Each sheet is ranked inside too: read fro
    three other additions, and every compound name reduced to one noun phrase. Tick, then tell Claude: nothing is
    renamed or built until you do. The rules are pinned in `docs/decisions.md` ("Machines, zones and layer names").
 
+5. **`REVIEW-inbox.md`: the gap sweep's 468 Inbox lines, judged (2026-12-03).** 113 the Sonnet judge would not call
+   (43 ticked on Claude's own call, from memory), 4 that need a name from you, 304 it accepts, 35 aliases and 12
+   rejects. A tick promotes the line as an `(auto)` answer. Tick, then tell Claude. game-ai-technique's 25 lines
+   were judged under the new Out rule (4 accepted, 6 rejected, 15 unsure).
+
 Archived (decided): round 3's category sheet at `design/discover/round-3-sheet-2026-12-02.md` (20 ticked, all built),
 round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `design/womm/picks-round2-2026-11-30.md`.
 
@@ -47,15 +52,10 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
   Enforce: Bohemia Interactive, Cobra: Frontier Developments, Jade: Ubisoft Montpellier); window-manager's dtwm to
   Common Desktop Environment. Unlink the wrong two? Does a maker's article count as the answer's own renown?
 - **Luanti has no Minetest alias** (game-engine): the name it had until 2024-10 is not accepted. Add it?
-- **system-on-chip (decided 2026-12-03: laptop and server chips are in).** The scope spec already lists them
-  (`scripts/bank/scopes/system-on-chip.md`), so the 69% head recall is a real gap in the bank, and the last build
-  failed a different gate (obvious coverage: the matcher rejects Apple Bionic, A-series, Broadcom BCM2711, Raspberry
-  Pi 4 SoC, A64). Two things left: the bank file's `>` line still says only "to a server", and `bankedit` refuses a
-  script edit to it, so edit it yourself or tell Claude to hand-edit; then rerun the build.
-- **Inbox lines to promote: 468 from the gap sweep** (`design/recall/gaps-claude-sonnet-5-5.md`). Decided
-  2026-12-03: Claude makes a ranked promotion sheet (`REVIEW-inbox.md`). Not made yet. game-ai-technique's Out list
-  now excludes general ML and search methods (`scripts/bank/scopes/game-ai-technique.md`), so its 25 Inbox lines need
-  re-triage first.
+- **system-on-chip now passes its gates (2026-12-03), still a draft:** laptop chips are in the scope line, the Inbox
+  triage promoted 125 of 146 lines, and head recall went from 69% to 100% (39 of 39). It needs your picks like the
+  round-3 drafts: the Bit Flip is preliminary (Sony Handheld Engine) and there is no Works on my machine. It is not
+  on `REVIEW-picks.md` yet (that sheet has your uncommitted ticks; Claude regenerates it when you say).
 - **Answer-key casing (decided 2026-12-03):** lowercase except proper nouns and acronyms, applied to `(auto)` lines;
   confirmed lines come to you as a sheet. Not started: it needs a model pass over the whole bank.
 - **Notes to vet:** every Bit Flip and Works on my machine pick has a `note:` whisper, written from model memory; a
