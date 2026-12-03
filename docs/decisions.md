@@ -190,3 +190,25 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     The owner ticks ideas in `REVIEW-props.md`; the props themselves stay the record.
   - **Draft Field Manual pages stay,** scatter props included, though the Endless edition's plan gives scatter props
     plates only.
+- **Machines, zones and layer names (owner, 2026-12-03; pinned from a brainstorm, nothing built).**
+  - **Machines.** The Endless stack today is one machine, x86 Linux. Other machines (x86 Windows, PPC Linux, rarer
+    ones like RSX-11) are to be unlockable (conditions undecided). The word is **machine**, labelled by target
+    triple (`x86_64-linux-gnu`, `powerpc64le-linux`, `pdp11-rsx11m`); "theme" and "stack" already mean other things
+    here (`bank/themes.md`, `stackTheme`, `StackMode`).
+  - **A machine is a diff over fixed zones,** never a second full stack. The zones are the A–F comments in
+    `ENDLESS_LAYERS` (above the application, runtime and libraries, userspace and kernel, drivers and firmware, the
+    hidden rings, silicon and physics). Zones own the depth budget, so pacing, balance and sound beds key on zones
+    and a machine divides a zone into whatever layers it has. Every machine shares the Internet at the top and the
+    Landauer limit at the bottom.
+  - **Endless only.** Daily keeps its ten x86 layers and one world per day for everyone.
+  - **Don't build the variant mechanism until a second machine is being drawn** (a system with one member is upkeep
+    without benefit). What already assumes x86 and will need a seam then: the crossing effects in `scene.ts` (syscall
+    tear, VM-exit mirror, SMI freeze, ME 1-bit), the Field Manual's Volume II at 29 chapter tabs, and `family`.
+  - **No achievement keys on a layer id.** Achievements key on frames, tiers, hearts, zones and collection. The
+    Field Manual's per-layer chapters are exempt (they are collection). "The Full Stack" means reaching the bottom
+    of any machine.
+  - **The kernel is split along one request, not by subsystem diagram:** the layers a blocking disk read or write
+    passes through, in the order it meets them. Later option: the run seed picks the path (file, network, page
+    fault). The draft split is section A of `REVIEW-layers.md`.
+  - **Layer names:** one noun phrase a practitioner would say, three words at most, no `&` or `/`, sentence case;
+    what falls off goes to the blurb or the boundary label. Ids don't change in a rename.

@@ -1,6 +1,6 @@
 # Owner review queue
 
-Updated 2026-12-02 (0.5.2-alpha). Things only the owner can decide, most important first. Tick or delete items as
+Updated 2026-12-03 (0.5.2-alpha). Things only the owner can decide, most important first. Tick or delete items as
 they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
@@ -18,6 +18,11 @@ Format: `docs/review-sheets.md` (WIP). Each sheet is ranked inside too: read fro
    `bank/drafts/`. Regenerate with `python3 -I scripts/bank/picks-review.py`.
 3. **`REVIEW-tiers.md`: answers both probe models call common but banked as Heisenbug (2026-12-02).** 8 ranked cases
    with view evidence (3DO, Neo Geo AES ticked). Tick, then tell Claude: it moves them as owner edits.
+
+4. **`REVIEW-layers.md`: the Endless kernel split, four candidate layers and 22 renames (2026-12-03).** Kernel Core
+   split along one disk request (five layers recommended, with a warning that thin bands get jumped), Microcode and
+   three other additions, and every compound name reduced to one noun phrase. Tick, then tell Claude: nothing is
+   renamed or built until you do. The rules are pinned in `docs/decisions.md` ("Machines, zones and layer names").
 
 Archived (decided): round 3's category sheet at `design/discover/round-3-sheet-2026-12-02.md` (20 ticked, all built),
 round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `design/womm/picks-round2-2026-11-30.md`.
