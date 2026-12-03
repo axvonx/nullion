@@ -52,6 +52,9 @@ proposed name as a write-in. Named entities get draft Field Manual pages from `p
 
 ## 2. Smaller decisions
 
+- **True Endless's name (2026-12-03):** a Null-based name with lore behind it is the direction; the name itself is
+  open. Candidates and the lore threads are pinned in `docs/decisions.md` ("True Endless: name, fiction and shape").
+
 - **Setpieces (2026-12-02):** the reworks run in batches (`docs/art-style.md`, "Setpieces"); look at each batch in
   the browser as it lands. S5 is agreed and True Endless is exempt.
 - **Field Manual gaps (2026-12-02):** 58 world things have no page. They are listed exactly in `KNOWN_UNPAGED`

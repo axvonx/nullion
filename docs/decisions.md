@@ -9,6 +9,39 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
 
 - **Other players' answers:** each row of the end-of-day backtrace will get a dropdown arrow that reveals what other players answered for that question (requested 2026-11-26). It needs server-side answer counts, so it waits for a backend. The row layout already leaves room for it.
 - **Achievements, progress & True Endless (pinned 2026-11-27; updated 2026-11-28):** reaching the Landauer limit (`2,500` frames) in Endless triggers a milestone ("You have reached the end of endless." → "But, there is a *true endless* beyond" — not real computing, fantasy/procedural layers + critters beyond). Stopping / claiming the milestone awards an achievement (part of a broader achievements/progress system to design); achievement holders unlock a sparkly rainbow fast-dive button at the start of Endless to blast straight down to the Landauer limit and continue into True Endless to collect entities and creatures. **Designated Landauer End Button for True Endless (pinned 2026-11-28):** lore-wise, True Endless is the machine's dreams and fantasies; True Endless will include a designated Landauer end button that summons the Landauer Limit to pull the machine back into reality, consuming everything on screen into the black-hole singularity and triggering the finale end screen.
+- **True Endless: name, fiction and shape (WIP, pinned 2026-12-03; a brainstorm, nothing here is built or final).**
+  Extends the pin above; where they differ, this one is newer.
+  - *Decided (owner):* it is **a stroll**: no watchdog, no hearts; you leave only by summoning the Landauer limit.
+    "Endless" keeps its name and only "True Endless" is renamed. "The Full Stack" is held as a candidate name for the
+    achievement of reaching the Landauer limit. It stays a separate stack from Endless, with fast travel once unlocked.
+  - *Name: a Null-based name, with lore behind it (owner's direction; the name itself is open).* "The Null" alone says
+    too little and "The Null Page" is a layer's name, not the mode's. Candidates: Nullspace (in linear algebra the
+    null space of a map is everything it sends to zero, and its other name is the kernel), Null Island (the real joke
+    place at 0°N 0°E where broken coordinates land), Null and Void, Nullwhere, Nullaby, /dev/null, and Nullion itself
+    as a title drop. Reveal line candidate: "You have reached the end of Endless." then "Nothing lies beyond."
+  - *Lore threads (combine freely):* (a) Landauer's limit is the price of erasing a bit, erasing means resetting to
+    zero, and the price is paid in heat, so every bit ever erased ended up here and the place is warm (the slab spa's
+    hot water); (b) below the limit nothing can be erased, so nothing is lost: no hearts, and everything can be
+    undone; (c) reversible computing only stays free if it goes slowly, which is why this is a stroll; (d) every null
+    pointer points here, and the far side of `/dev/null` rains down; (e) the natives are the falsy family (nil, None,
+    undefined, NaN, void, the empty string, negative zero) and the erased (unsaved documents, dropped tables, closed
+    tabs). Earlier framings still open: dreams as residue of the day's answers, an afterlife for dead tech, a resort,
+    undefined behaviour.
+  - *The exit:* summoning the limit is the one irreversible act down here. A black hole flies in (position varies),
+    pulls everything into orbit and absorbs it, entities first and setpieces last, then opens into the Endless finale
+    with its own message ("Nothing was lost." is a candidate). It must read as waking or paying the bill, not as
+    destroying a place the player collects in. Build idea: snapshot each entity to an offscreen canvas when triggered
+    and spiral the snapshots in, so it works however an entity is drawn. The end card shows what was found this visit.
+  - *Region and setpiece seeds:* Deadlock Diner (five philosophers, five forks), the Sleeping Barber's shop with a yak
+    waiting, the Big-Endian and Little-Endian egg islands, Cache Coast (the tide evicts), Port Town (docks 22, 80,
+    443), a semaphore railway, Turing's tape as a railway to the horizon, a Game of Life meadow, the Epoch Observatory
+    counting to 2038, a billiard-ball computer as a pool hall, Maxwell's demon retired with a full memory, a
+    Heisenbug sanctuary whose critters vanish near the cursor. A special day reskins one region, not the realm.
+  - *Code and size (measured 2026-12-03):* the build is 3.9 MB of JS (about 1.1 MB gzipped), mostly lazy bank chunks;
+    art is code, and a layer is 8–23 KB of source. So per-region download packs are not worth building: one
+    whole-site service worker behind a Settings toggle covers offline play, and its hard part is not serving a stale
+    bank. What will not scale is every layer id living in `src/core/layers.ts` and being statically imported into
+    `LAYER_ART`: move to an eager region manifest plus one lazily imported folder per region when regions multiply.
 - **Character bibles (pinned 2026-11-27, folded 2026-11-27):** settled designs are catalogued by `writing/manual/` (one page per entity) and `docs/art-style.md`; add a separate art directory only for things those can't hold (design sketches, turnarounds).
 - **Hearts (decided 2026-11-27, Endless):** see Endless mode. **Revives (pinned 2026-11-27):** none yet; achievements should let players collect revives, and extra hearts may someday be offered by small easter eggs on screen.
 - **Field Manual as a book, and the header reorganized (pinned 2026-11-27, implemented 2026-11-27; spec in `docs/ui-style.md`):** the Field Manual lives as a persistent standalone top-left pixel book icon (`.hud-book`) with an amber unread counter badge; first-sighting prop snapshots fly to its live screen rect (`Scene.snapTarget`) and bounce it (`.is-catching`), catching quietly during active prompts and opening straight to the new entry when idle/stowed/on the End Card. Top-left LED + `#puzzle` chip and the standalone header mute button are retired; Settings `⚙` and `?` Help sit top-right beside `N stack frames`, leaving the top-left dock open for future Achievements & Profile icons.
