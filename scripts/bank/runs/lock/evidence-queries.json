@@ -1,0 +1,1164 @@
+{
+ "Peterson lock": [
+  [
+   "peterson's algorithm",
+   null
+  ],
+  [
+   "peterson lock",
+   null
+  ]
+ ],
+ "MCS lock": [
+  [
+   "mcs lock",
+   null
+  ],
+  [
+   "mcs_spinlock",
+   null
+  ],
+  [
+   "mellor-crummey scott lock",
+   null
+  ]
+ ],
+ "Malthusian lock": [
+  [
+   "malthusian lock",
+   null
+  ]
+ ],
+ "fast mutex": [
+  [
+   "fast mutex",
+   null
+  ],
+  [
+   "fast_mutex",
+   null
+  ]
+ ],
+ "lockmgr lock": [
+  [
+   "lockmgr",
+   "freebsd"
+  ]
+ ],
+ "adaptive mutex": [
+  [
+   "adaptive mutex",
+   null
+  ],
+  [
+   "adaptive lock",
+   "thread"
+  ]
+ ],
+ "gap lock": [
+  [
+   "gap lock",
+   null
+  ]
+ ],
+ "sleep mutex": [
+  [
+   "sleep mutex",
+   null
+  ]
+ ],
+ "next-key lock": [
+  [
+   "next-key lock",
+   null
+  ],
+  [
+   "next key lock",
+   null
+  ]
+ ],
+ "global interpreter lock": [
+  [
+   "global interpreter lock",
+   null
+  ],
+  [
+   "gil",
+   "python"
+  ]
+ ],
+ "LWLock": [
+  [
+   "lwlock",
+   null
+  ],
+  [
+   "lightweight lock",
+   "postgres"
+  ]
+ ],
+ "SHARE ROW EXCLUSIVE lock": [
+  [
+   "share row exclusive lock",
+   null
+  ],
+  [
+   "sharerowexclusivelock",
+   null
+  ]
+ ],
+ "insert intention lock": [
+  [
+   "insert intention lock",
+   null
+  ]
+ ],
+ "semaphore": [
+  [
+   "semaphore",
+   "thread"
+  ],
+  [
+   "semaphores",
+   "thread"
+  ]
+ ],
+ "Lamport's distributed mutual exclusion algorithm": [
+  [
+   "lamport's distributed mutual exclusion algorithm",
+   null
+  ]
+ ],
+ "room synchronization": [
+  [
+   "room synchronization",
+   null
+  ]
+ ],
+ "lock cohorting": [
+  [
+   "lock cohorting",
+   null
+  ],
+  [
+   "cohort lock",
+   null
+  ]
+ ],
+ "IX lock": [
+  [
+   "intention exclusive lock",
+   null
+  ],
+  [
+   "ix lock",
+   "database"
+  ]
+ ],
+ "latch": [
+  [
+   "latch",
+   "buffer"
+  ],
+  [
+   "latch",
+   "database"
+  ]
+ ],
+ "Dekker's algorithm": [
+  [
+   "dekker's algorithm",
+   null
+  ],
+  [
+   "dekkers algorithm",
+   null
+  ]
+ ],
+ "ACCESS EXCLUSIVE lock": [
+  [
+   "access exclusive lock",
+   null
+  ],
+  [
+   "accessexclusivelock",
+   null
+  ]
+ ],
+ "update lock": [
+  [
+   "update lock",
+   "database"
+  ],
+  [
+   "u lock",
+   "database"
+  ]
+ ],
+ "Eisenberg & McGuire algorithm": [
+  [
+   "eisenberg & mcguire algorithm",
+   null
+  ],
+  [
+   "eisenberg and mcguire",
+   null
+  ]
+ ],
+ "bakery lock": [
+  [
+   "bakery algorithm",
+   null
+  ],
+  [
+   "lamport's bakery algorithm",
+   null
+  ],
+  [
+   "bakery lock",
+   null
+  ]
+ ],
+ "shuffle lock": [
+  [
+   "shfllock",
+   null
+  ],
+  [
+   "shuffle lock",
+   "numa"
+  ]
+ ],
+ "in-stack queued spin lock": [
+  [
+   "in-stack queued spin lock",
+   null
+  ],
+  [
+   "in-stack queued spinlock",
+   null
+  ]
+ ],
+ "recursive mutex": [
+  [
+   "recursive mutex",
+   null
+  ],
+  [
+   "reentrant lock",
+   null
+  ],
+  [
+   "recursive lock",
+   null
+  ]
+ ],
+ "partitioned ticket lock": [
+  [
+   "partitioned ticket lock",
+   null
+  ]
+ ],
+ "CLH lock": [
+  [
+   "clh lock",
+   null
+  ]
+ ],
+ "seqlock": [
+  [
+   "seqlock",
+   null
+  ],
+  [
+   "seqcount",
+   null
+  ],
+  [
+   "sequence lock",
+   null
+  ]
+ ],
+ "schema lock": [
+  [
+   "schema lock",
+   null
+  ],
+  [
+   "sch-m lock",
+   null
+  ]
+ ],
+ "StampedLock": [
+  [
+   "stampedlock",
+   null
+  ],
+  [
+   "stamped lock",
+   null
+  ]
+ ],
+ "table lock": [
+  [
+   "table lock",
+   null
+  ],
+  [
+   "table-level lock",
+   null
+  ]
+ ],
+ "guarded mutex": [
+  [
+   "guarded mutex",
+   null
+  ],
+  [
+   "kguarded_mutex",
+   null
+  ]
+ ],
+ "counting semaphore": [
+  [
+   "counting semaphore",
+   null
+  ]
+ ],
+ "CNA lock": [
+  [
+   "cna lock",
+   null
+  ],
+  [
+   "compact numa-aware lock",
+   null
+  ]
+ ],
+ "intrinsic lock": [
+  [
+   "intrinsic lock",
+   null
+  ],
+  [
+   "monitor lock",
+   null
+  ]
+ ],
+ "page lock": [
+  [
+   "page lock",
+   "database"
+  ],
+  [
+   "page-level lock",
+   null
+  ]
+ ],
+ "shared lock": [
+  [
+   "shared lock",
+   null
+  ],
+  [
+   "sharelock",
+   null
+  ],
+  [
+   "read lock",
+   "database"
+  ]
+ ],
+ "reciprocating lock": [
+  [
+   "reciprocating lock",
+   null
+  ]
+ ],
+ "big kernel lock": [
+  [
+   "big kernel lock",
+   null
+  ],
+  [
+   "bkl",
+   "kernel"
+  ]
+ ],
+ "heavyweight lock": [
+  [
+   "heavyweight lock",
+   null
+  ]
+ ],
+ "Giant": [
+  [
+   "giant lock",
+   null
+  ],
+  [
+   "giant mutex",
+   null
+  ],
+  [
+   "giant",
+   "freebsd"
+  ]
+ ],
+ "Redlock": [
+  [
+   "redlock",
+   null
+  ]
+ ],
+ "predicate lock": [
+  [
+   "predicate lock",
+   null
+  ],
+  [
+   "siread lock",
+   null
+  ]
+ ],
+ "osq lock": [
+  [
+   "osq lock",
+   null
+  ],
+  [
+   "optimistic spin queue",
+   null
+  ]
+ ],
+ "spin mutex": [
+  [
+   "spin mutex",
+   "freebsd"
+  ]
+ ],
+ "Priority ceiling protocol": [
+  [
+   "priority ceiling protocol",
+   null
+  ]
+ ],
+ "queue lock": [
+  [
+   "queue lock",
+   null
+  ],
+  [
+   "queue-based lock",
+   null
+  ],
+  [
+   "queuing lock",
+   null
+  ]
+ ],
+ "ROW SHARE lock": [
+  [
+   "row share lock",
+   null
+  ],
+  [
+   "rowsharelock",
+   null
+  ]
+ ],
+ "IS lock": [
+  [
+   "intention shared lock",
+   null
+  ],
+  [
+   "is lock",
+   "database"
+  ]
+ ],
+ "thin lock": [
+  [
+   "thin lock",
+   null
+  ],
+  [
+   "thin locks",
+   null
+  ]
+ ],
+ "ww mutex": [
+  [
+   "ww_mutex",
+   null
+  ],
+  [
+   "ww mutex",
+   null
+  ],
+  [
+   "wound/wait mutex",
+   null
+  ]
+ ],
+ "Fair lock": [
+  [
+   "fair lock",
+   "thread"
+  ],
+  [
+   "fifo lock",
+   "thread"
+  ]
+ ],
+ "row-level lock": [
+  [
+   "row-level lock",
+   null
+  ],
+  [
+   "row lock",
+   null
+  ],
+  [
+   "row-level locking",
+   null
+  ]
+ ],
+ "executive spin lock": [
+  [
+   "kspin_lock",
+   null
+  ],
+  [
+   "executive spin lock",
+   null
+  ]
+ ],
+ "Multiple granularity locking": [
+  [
+   "multiple granularity locking",
+   null
+  ],
+  [
+   "multigranularity locking",
+   null
+  ]
+ ],
+ "Hemlock": [
+  [
+   "hemlock",
+   "lock"
+  ]
+ ],
+ "SIX lock": [
+  [
+   "shared intention exclusive lock",
+   null
+  ],
+  [
+   "six lock",
+   "database"
+  ]
+ ],
+ "named mutex": [
+  [
+   "named mutex",
+   null
+  ]
+ ],
+ "futex": [
+  [
+   "futex",
+   null
+  ],
+  [
+   "fast userspace mutex",
+   null
+  ]
+ ],
+ "filter lock": [
+  [
+   "filter lock",
+   "mutual"
+  ]
+ ],
+ "brlock": [
+  [
+   "brlock",
+   null
+  ],
+  [
+   "big reader lock",
+   null
+  ]
+ ],
+ "remove lock": [
+  [
+   "remove lock",
+   "driver"
+  ]
+ ],
+ "raw spinlock": [
+  [
+   "raw_spinlock",
+   null
+  ],
+  [
+   "raw_spin_lock",
+   null
+  ],
+  [
+   "raw spinlock",
+   null
+  ]
+ ],
+ "TWA lock": [
+  [
+   "ticket lock with waiting array",
+   null
+  ],
+  [
+   "twa lock",
+   null
+  ]
+ ],
+ "file lock": [
+  [
+   "flock",
+   "file"
+  ],
+  [
+   "file lock",
+   null
+  ],
+  [
+   "file locking",
+   null
+  ]
+ ],
+ "key-range lock": [
+  [
+   "key-range lock",
+   null
+  ]
+ ],
+ "push lock": [
+  [
+   "pushlock",
+   null
+  ],
+  [
+   "push lock",
+   "windows"
+  ]
+ ],
+ "record lock": [
+  [
+   "record lock",
+   null
+  ],
+  [
+   "record locking",
+   null
+  ],
+  [
+   "posix lock",
+   null
+  ]
+ ],
+ "qrwlock": [
+  [
+   "qrwlock",
+   null
+  ],
+  [
+   "queued rwlock",
+   null
+  ]
+ ],
+ "critical section": [
+  [
+   "critical section",
+   null
+  ],
+  [
+   "critical_section",
+   null
+  ]
+ ],
+ "SHARE UPDATE EXCLUSIVE lock": [
+  [
+   "share update exclusive lock",
+   null
+  ],
+  [
+   "shareupdateexclusivelock",
+   null
+  ]
+ ],
+ "HMCS lock": [
+  [
+   "hmcs lock",
+   null
+  ],
+  [
+   "hierarchical mcs lock",
+   null
+  ]
+ ],
+ "rt mutex": [
+  [
+   "rt_mutex",
+   null
+  ],
+  [
+   "rtmutex",
+   null
+  ],
+  [
+   "rt mutex",
+   null
+  ]
+ ],
+ "spinlock": [
+  [
+   "spinlock",
+   null
+  ],
+  [
+   "spin lock",
+   null
+  ],
+  [
+   "spinlock_t",
+   null
+  ]
+ ],
+ "local lock": [
+  [
+   "local_lock",
+   null
+  ],
+  [
+   "local lock",
+   "kernel"
+  ]
+ ],
+ "intention lock": [
+  [
+   "intention lock",
+   null
+  ],
+  [
+   "intent lock",
+   "database"
+  ]
+ ],
+ "sx lock": [
+  [
+   "sx lock",
+   "freebsd"
+  ],
+  [
+   "sx(9)",
+   null
+  ]
+ ],
+ "ROW EXCLUSIVE lock": [
+  [
+   "row exclusive lock",
+   null
+  ],
+  [
+   "rowexclusivelock",
+   null
+  ]
+ ],
+ "rw semaphore": [
+  [
+   "rwsem",
+   null
+  ],
+  [
+   "rw_semaphore",
+   null
+  ],
+  [
+   "read-write semaphore",
+   null
+  ]
+ ],
+ "Anderson lock": [
+  [
+   "anderson lock",
+   null
+  ],
+  [
+   "array-based queue lock",
+   null
+  ],
+  [
+   "array lock",
+   "spin"
+  ]
+ ],
+ "biased lock": [
+  [
+   "biased locking",
+   null
+  ],
+  [
+   "biased lock",
+   null
+  ]
+ ],
+ "bit spinlock": [
+  [
+   "bit_spin_lock",
+   null
+  ],
+  [
+   "bit spinlock",
+   null
+  ]
+ ],
+ "Maekawa's algorithm": [
+  [
+   "maekawa's algorithm",
+   null
+  ]
+ ],
+ "advisory lock": [
+  [
+   "advisory lock",
+   null
+  ],
+  [
+   "advisory locking",
+   null
+  ]
+ ],
+ "qspinlock": [
+  [
+   "qspinlock",
+   null
+  ],
+  [
+   "queued spinlock",
+   null
+  ]
+ ],
+ "relation extension lock": [
+  [
+   "relation extension lock",
+   null
+  ]
+ ],
+ "binary semaphore": [
+  [
+   "binary semaphore",
+   null
+  ]
+ ],
+ "optimistic lock": [
+  [
+   "optimistic locking",
+   null
+  ],
+  [
+   "optimistic lock",
+   null
+  ],
+  [
+   "optimistic concurrency control",
+   null
+  ]
+ ],
+ "read-write lock": [
+  [
+   "rwlock",
+   null
+  ],
+  [
+   "read-write lock",
+   null
+  ],
+  [
+   "readers-writer lock",
+   null
+  ]
+ ],
+ "percpu rwsem": [
+  [
+   "percpu rwsem",
+   null
+  ],
+  [
+   "percpu_rw_semaphore",
+   null
+  ],
+  [
+   "per-cpu rwsem",
+   null
+  ]
+ ],
+ "Szymański's algorithm": [
+  [
+   "szymanski's algorithm",
+   null
+  ],
+  [
+   "szymański's algorithm",
+   null
+  ]
+ ],
+ "Raymond's algorithm": [
+  [
+   "raymond's algorithm",
+   "mutual"
+  ]
+ ],
+ "test-and-set lock": [
+  [
+   "test-and-set lock",
+   null
+  ],
+  [
+   "test and set lock",
+   null
+  ],
+  [
+   "tas lock",
+   "spin"
+  ]
+ ],
+ "mandatory lock": [
+  [
+   "mandatory lock",
+   null
+  ],
+  [
+   "mandatory locking",
+   null
+  ]
+ ],
+ "Naimi–Trehel algorithm": [
+  [
+   "naimi-trehel algorithm",
+   null
+  ],
+  [
+   "naimi-trehel",
+   null
+  ]
+ ],
+ "ACCESS SHARE lock": [
+  [
+   "access share lock",
+   null
+  ],
+  [
+   "accesssharelock",
+   null
+  ]
+ ],
+ "ticket lock": [
+  [
+   "ticket lock",
+   null
+  ],
+  [
+   "ticket spinlock",
+   null
+  ]
+ ],
+ "pessimistic lock": [
+  [
+   "pessimistic locking",
+   null
+  ],
+  [
+   "pessimistic lock",
+   null
+  ]
+ ],
+ "exclusive lock": [
+  [
+   "exclusive lock",
+   null
+  ],
+  [
+   "write lock",
+   null
+  ],
+  [
+   "exclusivelock",
+   null
+  ]
+ ],
+ "SRW lock": [
+  [
+   "srwlock",
+   null
+  ],
+  [
+   "slim reader/writer lock",
+   null
+  ],
+  [
+   "srw lock",
+   null
+  ]
+ ],
+ "ERESOURCE": [
+  [
+   "eresource",
+   "kernel"
+  ],
+  [
+   "executive resource",
+   "kernel"
+  ]
+ ],
+ "test-and-test-and-set lock": [
+  [
+   "ttas lock",
+   null
+  ],
+  [
+   "test-and-test-and-set",
+   null
+  ],
+  [
+   "test and test and set",
+   null
+  ]
+ ],
+ "backoff lock": [
+  [
+   "backoff lock",
+   null
+  ],
+  [
+   "exponential backoff lock",
+   null
+  ]
+ ],
+ "Priority inheritance": [
+  [
+   "priority inheritance",
+   null
+  ]
+ ],
+ "rmlock": [
+  [
+   "rmlock",
+   null
+  ],
+  [
+   "read-mostly lock",
+   null
+  ]
+ ],
+ "distributed lock": [
+  [
+   "distributed lock",
+   null
+  ],
+  [
+   "distributed locking",
+   null
+  ]
+ ],
+ "parking lot lock": [
+  [
+   "wtf::lock",
+   null
+  ],
+  [
+   "parking lot lock",
+   null
+  ]
+ ],
+ "BPF spin lock": [
+  [
+   "bpf_spin_lock",
+   null
+  ],
+  [
+   "bpf spin lock",
+   null
+  ]
+ ],
+ "two-phase locking": [
+  [
+   "two-phase locking",
+   null
+  ],
+  [
+   "two phase locking",
+   null
+  ],
+  [
+   "2pl",
+   "transaction"
+  ]
+ ],
+ "mutex": [
+  [
+   "mutex",
+   null
+  ],
+  [
+   "mutual exclusion lock",
+   null
+  ],
+  [
+   "pthread_mutex",
+   null
+  ]
+ ],
+ "hierarchical backoff lock": [
+  [
+   "hierarchical backoff lock",
+   null
+  ],
+  [
+   "hbo lock",
+   null
+  ]
+ ],
+ "AUTO-INC lock": [
+  [
+   "auto-inc lock",
+   null
+  ],
+  [
+   "auto-increment lock",
+   "innodb"
+  ]
+ ],
+ "lglock": [
+  [
+   "lglock",
+   null
+  ],
+  [
+   "local/global lock",
+   null
+  ]
+ ],
+ "Locks with ordered sharing": [
+  [
+   "locks with ordered sharing",
+   null
+  ]
+ ],
+ "interrupt spin lock": [
+  [
+   "interrupt spin lock",
+   null
+  ]
+ ]
+}

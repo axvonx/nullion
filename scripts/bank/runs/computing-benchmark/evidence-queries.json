@@ -1,0 +1,1898 @@
+{
+ "IMB": [
+  [
+   "imb",
+   "mpi"
+  ],
+  [
+   "intel mpi benchmarks",
+   null
+  ]
+ ],
+ "PassMark": [
+  [
+   "passmark",
+   null
+  ],
+  [
+   "performancetest",
+   "passmark"
+  ]
+ ],
+ "IOR": [
+  [
+   "ior",
+   "mdtest"
+  ],
+  [
+   "ior",
+   "hpc"
+  ]
+ ],
+ "speedtest-cli": [
+  [
+   "speedtest-cli",
+   null
+  ]
+ ],
+ "PCMark": [
+  [
+   "pcmark",
+   null
+  ],
+  [
+   "pcmark 10",
+   null
+  ]
+ ],
+ "fio": [
+  [
+   "fio",
+   "benchmark"
+  ],
+  [
+   "fio",
+   "iops"
+  ],
+  [
+   "flexible i/o tester",
+   null
+  ]
+ ],
+ "llcbench": [
+  [
+   "llcbench",
+   null
+  ],
+  [
+   "low-level characterization benchmark",
+   null
+  ]
+ ],
+ "SunSpider": [
+  [
+   "sunspider",
+   null
+  ]
+ ],
+ "Bonnie": [
+  [
+   "bonnie",
+   "benchmark"
+  ],
+  [
+   "bonnie",
+   "disk"
+  ]
+ ],
+ "TPC-H": [
+  [
+   "tpc-h",
+   null
+  ],
+  [
+   "tpch",
+   null
+  ]
+ ],
+ "Kraken": [
+  [
+   "kraken",
+   "javascript"
+  ],
+  [
+   "kraken",
+   "benchmark"
+  ]
+ ],
+ "UnixBench": [
+  [
+   "unixbench",
+   null
+  ],
+  [
+   "byte-unixbench",
+   null
+  ]
+ ],
+ "Geekbench AI": [
+  [
+   "geekbench ai",
+   null
+  ]
+ ],
+ "redis-benchmark": [
+  [
+   "redis-benchmark",
+   null
+  ]
+ ],
+ "Locust": [
+  [
+   "locust",
+   "load"
+  ],
+  [
+   "locust",
+   "python"
+  ],
+  [
+   "locust.io",
+   null
+  ]
+ ],
+ "lmbench": [
+  [
+   "lmbench",
+   null
+  ]
+ ],
+ "Unigine Superposition": [
+  [
+   "unigine superposition",
+   null
+  ],
+  [
+   "superposition",
+   "unigine"
+  ]
+ ],
+ "JMeter": [
+  [
+   "jmeter",
+   null
+  ],
+  [
+   "apache jmeter",
+   null
+  ]
+ ],
+ "C-Ray": [
+  [
+   "c-ray",
+   "benchmark"
+  ],
+  [
+   "c-ray",
+   "raytracer"
+  ]
+ ],
+ "HammerDB": [
+  [
+   "hammerdb",
+   null
+  ]
+ ],
+ "SPEC CPU": [
+  [
+   "spec cpu",
+   null
+  ],
+  [
+   "specint",
+   null
+  ],
+  [
+   "specfp",
+   null
+  ]
+ ],
+ "SIPp": [
+  [
+   "sipp",
+   "sip"
+  ],
+  [
+   "sipp",
+   null
+  ]
+ ],
+ "UserBenchmark": [
+  [
+   "userbenchmark",
+   null
+  ]
+ ],
+ "glmark2": [
+  [
+   "glmark2",
+   null
+  ]
+ ],
+ "Prime95": [
+  [
+   "prime95",
+   null
+  ],
+  [
+   "mprime",
+   null
+  ]
+ ],
+ "plow": [
+  [
+   "plow",
+   "http"
+  ],
+  [
+   "plow",
+   "benchmark"
+  ]
+ ],
+ "BIG-Bench Hard": [
+  [
+   "big-bench hard",
+   null
+  ],
+  [
+   "bbh",
+   "benchmark"
+  ],
+  [
+   "bbh",
+   "reasoning"
+  ]
+ ],
+ "Benchmark.js": [
+  [
+   "benchmark.js",
+   null
+  ]
+ ],
+ "PARSEC": [
+  [
+   "parsec",
+   "benchmark"
+  ],
+  [
+   "parsec",
+   "splash"
+  ]
+ ],
+ "Iometer": [
+  [
+   "iometer",
+   null
+  ]
+ ],
+ "ApacheBench": [
+  [
+   "apachebench",
+   null
+  ],
+  [
+   "ab",
+   "apache"
+  ],
+  [
+   "apache bench",
+   null
+  ]
+ ],
+ "The Computer Language Benchmarks Game": [
+  [
+   "benchmarks game",
+   null
+  ],
+  [
+   "computer language benchmarks game",
+   null
+  ]
+ ],
+ "CMMLU": [
+  [
+   "cmmlu",
+   null
+  ]
+ ],
+ "Speedometer": [
+  [
+   "speedometer",
+   "browser"
+  ],
+  [
+   "speedometer benchmark",
+   null
+  ],
+  [
+   "speedometer 3",
+   null
+  ]
+ ],
+ "Creative Computing Benchmark": [
+  [
+   "creative computing benchmark",
+   null
+  ]
+ ],
+ "GLUE": [
+  [
+   "glue benchmark",
+   null
+  ],
+  [
+   "glue",
+   "nlp"
+  ],
+  [
+   "general language understanding evaluation",
+   null
+  ]
+ ],
+ "Sysbench": [
+  [
+   "sysbench",
+   null
+  ]
+ ],
+ "JMH": [
+  [
+   "jmh",
+   "benchmark"
+  ],
+  [
+   "java microbenchmark harness",
+   null
+  ]
+ ],
+ "httperf": [
+  [
+   "httperf",
+   null
+  ]
+ ],
+ "memtier_benchmark": [
+  [
+   "memtier_benchmark",
+   null
+  ],
+  [
+   "memtier",
+   null
+  ]
+ ],
+ "Phoronix Test Suite": [
+  [
+   "phoronix test suite",
+   null
+  ],
+  [
+   "phoronix",
+   null
+  ],
+  [
+   "pts",
+   "phoronix"
+  ]
+ ],
+ "Bonnie++": [
+  [
+   "bonnie++",
+   null
+  ]
+ ],
+ "Windows System Assessment Tool": [
+  [
+   "winsat",
+   null
+  ],
+  [
+   "windows system assessment tool",
+   null
+  ]
+ ],
+ "hyperfine": [
+  [
+   "hyperfine",
+   "benchmark"
+  ]
+ ],
+ "pmbw": [
+  [
+   "pmbw",
+   null
+  ],
+  [
+   "parallel memory bandwidth benchmark",
+   null
+  ]
+ ],
+ "wrk": [
+  [
+   "wrk",
+   "http"
+  ],
+  [
+   "wrk2",
+   null
+  ]
+ ],
+ "MLPerf": [
+  [
+   "mlperf",
+   null
+  ]
+ ],
+ "LongBench": [
+  [
+   "longbench",
+   null
+  ]
+ ],
+ "asv": [
+  [
+   "asv",
+   "benchmark"
+  ],
+  [
+   "airspeed velocity",
+   null
+  ]
+ ],
+ "Rugg/Feldman benchmarks": [
+  [
+   "rugg/feldman",
+   null
+  ],
+  [
+   "rugg feldman benchmarks",
+   null
+  ]
+ ],
+ "criterion": [
+  [
+   "criterion",
+   "rust"
+  ],
+  [
+   "criterion.rs",
+   null
+  ],
+  [
+   "criterion",
+   "benchmark"
+  ]
+ ],
+ "LINPACK": [
+  [
+   "linpack",
+   null
+  ]
+ ],
+ "CrystalDiskMark": [
+  [
+   "crystaldiskmark",
+   null
+  ],
+  [
+   "cdm",
+   "disk"
+  ]
+ ],
+ "hey": [
+  [
+   "hey",
+   "load"
+  ],
+  [
+   "hey",
+   "http"
+  ]
+ ],
+ "C-Eval": [
+  [
+   "c-eval",
+   null
+  ]
+ ],
+ "RULER": [
+  [
+   "ruler",
+   "context"
+  ],
+  [
+   "ruler",
+   "long-context"
+  ]
+ ],
+ "Octane": [
+  [
+   "octane",
+   "javascript"
+  ],
+  [
+   "octane",
+   "benchmark"
+  ]
+ ],
+ "interbench": [
+  [
+   "interbench",
+   null
+  ]
+ ],
+ "Vellamo": [
+  [
+   "vellamo",
+   null
+  ]
+ ],
+ "Tsung": [
+  [
+   "tsung",
+   null
+  ]
+ ],
+ "HD Tach": [
+  [
+   "hd tach",
+   null
+  ],
+  [
+   "hdtach",
+   null
+  ]
+ ],
+ "MemTest86": [
+  [
+   "memtest86",
+   null
+  ],
+  [
+   "memtest86+",
+   null
+  ]
+ ],
+ "Geekbench": [
+  [
+   "geekbench",
+   null
+  ]
+ ],
+ "GpuTest": [
+  [
+   "gputest",
+   null
+  ]
+ ],
+ "BenchmarkDotNet": [
+  [
+   "benchmarkdotnet",
+   null
+  ]
+ ],
+ "vegeta": [
+  [
+   "vegeta",
+   "http"
+  ],
+  [
+   "vegeta",
+   "load"
+  ]
+ ],
+ "JetStream": [
+  [
+   "jetstream",
+   "javascript"
+  ],
+  [
+   "jetstream 2",
+   null
+  ],
+  [
+   "jetstream",
+   "benchmark"
+  ]
+ ],
+ "Super PI": [
+  [
+   "super pi",
+   null
+  ],
+  [
+   "superpi",
+   null
+  ]
+ ],
+ "YCSB": [
+  [
+   "ycsb",
+   null
+  ],
+  [
+   "yahoo cloud serving benchmark",
+   null
+  ]
+ ],
+ "oha": [
+  [
+   "oha",
+   "http"
+  ],
+  [
+   "oha",
+   "load"
+  ]
+ ],
+ "Unigine Valley": [
+  [
+   "unigine valley",
+   null
+  ],
+  [
+   "valley",
+   "unigine"
+  ]
+ ],
+ "RAMspeed": [
+  [
+   "ramspeed",
+   null
+  ]
+ ],
+ "netperf": [
+  [
+   "netperf",
+   null
+  ]
+ ],
+ "Commercial Processing Workload": [
+  [
+   "commercial processing workload",
+   null
+  ],
+  [
+   "cpw",
+   "ibm"
+  ]
+ ],
+ "blogbench": [
+  [
+   "blogbench",
+   null
+  ]
+ ],
+ "LingOly": [
+  [
+   "lingoly",
+   null
+  ]
+ ],
+ "stress-ng": [
+  [
+   "stress-ng",
+   null
+  ]
+ ],
+ "Webbench": [
+  [
+   "webbench",
+   null
+  ]
+ ],
+ "Himeno benchmark": [
+  [
+   "himeno benchmark",
+   null
+  ],
+  [
+   "himenobench",
+   null
+  ],
+  [
+   "himeno",
+   "benchmark"
+  ]
+ ],
+ "STREAM": [
+  [
+   "stream benchmark",
+   null
+  ],
+  [
+   "mccalpin stream",
+   null
+  ],
+  [
+   "stream",
+   "bandwidth"
+  ]
+ ],
+ "lzbench": [
+  [
+   "lzbench",
+   null
+  ]
+ ],
+ "ioping": [
+  [
+   "ioping",
+   null
+  ]
+ ],
+ "Cinebench": [
+  [
+   "cinebench",
+   null
+  ]
+ ],
+ "Fhourstones": [
+  [
+   "fhourstones",
+   null
+  ]
+ ],
+ "3DMark": [
+  [
+   "3dmark",
+   null
+  ],
+  [
+   "time spy",
+   "3dmark"
+  ]
+ ],
+ "autobench": [
+  [
+   "autobench",
+   "httperf"
+  ],
+  [
+   "autobench",
+   "benchmark"
+  ]
+ ],
+ "SPEC SFS": [
+  [
+   "spec sfs",
+   null
+  ],
+  [
+   "specsfs",
+   null
+  ]
+ ],
+ "SPECpower": [
+  [
+   "specpower",
+   null
+  ],
+  [
+   "specpower_ssj",
+   null
+  ]
+ ],
+ "InfiniteBench": [
+  [
+   "infinitebench",
+   null
+  ],
+  [
+   "infinite bench",
+   null
+  ]
+ ],
+ "mdtest": [
+  [
+   "mdtest",
+   null
+  ]
+ ],
+ "IOzone": [
+  [
+   "iozone",
+   null
+  ]
+ ],
+ "CoreMark": [
+  [
+   "coremark",
+   null
+  ],
+  [
+   "eembc coremark",
+   null
+  ]
+ ],
+ "HPC Challenge Benchmark": [
+  [
+   "hpc challenge",
+   null
+  ],
+  [
+   "hpcc",
+   "benchmark"
+  ],
+  [
+   "hpcc",
+   "hpl"
+  ]
+ ],
+ "siege": [
+  [
+   "siege",
+   "http"
+  ],
+  [
+   "siege",
+   "benchmark"
+  ]
+ ],
+ "AnTuTu": [
+  [
+   "antutu",
+   null
+  ]
+ ],
+ "iperf": [
+  [
+   "iperf",
+   null
+  ],
+  [
+   "iperf3",
+   null
+  ],
+  [
+   "iperf2",
+   null
+  ]
+ ],
+ "pgbench": [
+  [
+   "pgbench",
+   null
+  ]
+ ],
+ "Whetstone": [
+  [
+   "whetstone",
+   "benchmark"
+  ]
+ ],
+ "Transaction Processing over XML": [
+  [
+   "tpox",
+   null
+  ],
+  [
+   "transaction processing over xml",
+   null
+  ]
+ ],
+ "kdiskmark": [
+  [
+   "kdiskmark",
+   null
+  ]
+ ],
+ "Putnam-AXIOM": [
+  [
+   "putnam-axiom",
+   null
+  ]
+ ],
+ "CRUXEval": [
+  [
+   "cruxeval",
+   null
+  ]
+ ],
+ "Khornerstone": [
+  [
+   "khornerstone",
+   null
+  ]
+ ],
+ "GFXBench": [
+  [
+   "gfxbench",
+   null
+  ]
+ ],
+ "GPMark": [
+  [
+   "gpmark",
+   null
+  ]
+ ],
+ "bombardier": [
+  [
+   "bombardier",
+   "http"
+  ],
+  [
+   "bombardier",
+   "benchmark"
+  ]
+ ],
+ "Byte Sieve": [
+  [
+   "byte sieve",
+   null
+  ]
+ ],
+ "Vdbench": [
+  [
+   "vdbench",
+   null
+  ]
+ ],
+ "nttcp": [
+  [
+   "nttcp",
+   null
+  ]
+ ],
+ "DiskSpd": [
+  [
+   "diskspd",
+   null
+  ]
+ ],
+ "Gatling": [
+  [
+   "gatling",
+   "load"
+  ],
+  [
+   "gatling",
+   "scala"
+  ]
+ ],
+ "Google Benchmark": [
+  [
+   "google benchmark",
+   null
+  ],
+  [
+   "gbenchmark",
+   null
+  ]
+ ],
+ "k6": [
+  [
+   "k6",
+   "load"
+  ],
+  [
+   "k6",
+   "grafana"
+  ]
+ ],
+ "FFSB": [
+  [
+   "ffsb",
+   null
+  ],
+  [
+   "flexible filesystem benchmark",
+   null
+  ]
+ ],
+ "JSONSchemaBench": [
+  [
+   "jsonschemabench",
+   null
+  ]
+ ],
+ "DaCapo": [
+  [
+   "dacapo",
+   null
+  ]
+ ],
+ "HPL": [
+  [
+   "high performance linpack",
+   null
+  ],
+  [
+   "hpl",
+   "linpack"
+  ],
+  [
+   "high-performance linpack",
+   null
+  ]
+ ],
+ "TPC-C": [
+  [
+   "tpc-c",
+   null
+  ],
+  [
+   "tpcc",
+   null
+  ]
+ ],
+ "Unigine Heaven": [
+  [
+   "unigine heaven",
+   null
+  ],
+  [
+   "heaven benchmark",
+   null
+  ]
+ ],
+ "MMLU": [
+  [
+   "mmlu",
+   null
+  ],
+  [
+   "massive multitask language understanding",
+   null
+  ]
+ ],
+ "SciMark": [
+  [
+   "scimark",
+   null
+  ],
+  [
+   "scimark2",
+   null
+  ]
+ ],
+ "netperfmeter": [
+  [
+   "netperfmeter",
+   null
+  ]
+ ],
+ "tinymembench": [
+  [
+   "tinymembench",
+   null
+  ]
+ ],
+ "WorldBench": [
+  [
+   "worldbench",
+   "benchmark"
+  ]
+ ],
+ "iorate": [
+  [
+   "iorate",
+   null
+  ]
+ ],
+ "derailed benchmarks": [
+  [
+   "derailed_benchmarks",
+   null
+  ],
+  [
+   "derailed benchmarks",
+   null
+  ]
+ ],
+ "libmicro": [
+  [
+   "libmicro",
+   null
+  ]
+ ],
+ "EQ-Bench": [
+  [
+   "eq-bench",
+   null
+  ],
+  [
+   "eqbench",
+   null
+  ]
+ ],
+ "SPECweb": [
+  [
+   "specweb",
+   null
+  ]
+ ],
+ "ddosify": [
+  [
+   "ddosify",
+   null
+  ]
+ ],
+ "Renaissance": [
+  [
+   "renaissance",
+   "jvm"
+  ],
+  [
+   "renaissance",
+   "benchmark"
+  ]
+ ],
+ "pathload": [
+  [
+   "pathload",
+   null
+  ]
+ ],
+ "pathchirp": [
+  [
+   "pathchirp",
+   null
+  ]
+ ],
+ "ipc-bench": [
+  [
+   "ipc-bench",
+   null
+  ]
+ ],
+ "vkpeak": [
+  [
+   "vkpeak",
+   null
+  ]
+ ],
+ "dkftpbench": [
+  [
+   "dkftpbench",
+   null
+  ]
+ ],
+ "POPLmark challenge": [
+  [
+   "poplmark",
+   null
+  ]
+ ],
+ "Novabench": [
+  [
+   "novabench",
+   null
+  ]
+ ],
+ "Unigine Tropics": [
+  [
+   "unigine tropics",
+   null
+  ],
+  [
+   "tropics",
+   "unigine"
+  ]
+ ],
+ "hipercontracer": [
+  [
+   "hipercontracer",
+   null
+  ]
+ ],
+ "vkmark": [
+  [
+   "vkmark",
+   null
+  ]
+ ],
+ "BenchBase": [
+  [
+   "benchbase",
+   null
+  ],
+  [
+   "oltpbench",
+   null
+  ]
+ ],
+ "gtkperf": [
+  [
+   "gtkperf",
+   null
+  ]
+ ],
+ "randomio": [
+  [
+   "randomio",
+   null
+  ]
+ ],
+ "NBench": [
+  [
+   "nbench",
+   null
+  ],
+  [
+   "bytemark",
+   null
+  ]
+ ],
+ "AGIEval": [
+  [
+   "agieval",
+   null
+  ]
+ ],
+ "hackbench": [
+  [
+   "hackbench",
+   null
+  ]
+ ],
+ "SPECviewperf": [
+  [
+   "specviewperf",
+   null
+  ]
+ ],
+ "Dumbbench": [
+  [
+   "dumbbench",
+   null
+  ]
+ ],
+ "Web Polygraph": [
+  [
+   "web polygraph",
+   null
+  ],
+  [
+   "polygraph",
+   "proxy"
+  ]
+ ],
+ "MBPP": [
+  [
+   "mbpp",
+   null
+  ],
+  [
+   "mostly basic python problems",
+   null
+  ]
+ ],
+ "stressapptest": [
+  [
+   "stressapptest",
+   null
+  ]
+ ],
+ "NoSQLBench": [
+  [
+   "nosqlbench",
+   null
+  ]
+ ],
+ "fs_mark": [
+  [
+   "fs_mark",
+   null
+  ],
+  [
+   "fsmark",
+   null
+  ]
+ ],
+ "Unigine Sanctuary": [
+  [
+   "unigine sanctuary",
+   null
+  ],
+  [
+   "sanctuary",
+   "unigine"
+  ]
+ ],
+ "netio": [
+  [
+   "netio",
+   "benchmark"
+  ]
+ ],
+ "Server Efficiency Rating Tool": [
+  [
+   "server efficiency rating tool",
+   null
+  ],
+  [
+   "sert",
+   "spec"
+  ]
+ ],
+ "shellbench": [
+  [
+   "shellbench",
+   null
+  ]
+ ],
+ "poop": [
+  [
+   "poop",
+   "benchmark"
+  ]
+ ],
+ "SPEC MPI2007": [
+  [
+   "spec mpi2007",
+   null
+  ],
+  [
+   "mpi2007",
+   null
+  ]
+ ],
+ "SPECvirt": [
+  [
+   "specvirt",
+   null
+  ]
+ ],
+ "SuperGLUE": [
+  [
+   "superglue",
+   null
+  ],
+  [
+   "super glue",
+   "benchmark"
+  ]
+ ],
+ "QASMBench": [
+  [
+   "qasmbench",
+   null
+  ]
+ ],
+ "HumanEval": [
+  [
+   "humaneval",
+   null
+  ],
+  [
+   "human eval",
+   "code"
+  ]
+ ],
+ "MMLU-Redux": [
+  [
+   "mmlu-redux",
+   null
+  ],
+  [
+   "mmlu redux",
+   null
+  ]
+ ],
+ "bashmark": [
+  [
+   "bashmark",
+   null
+  ]
+ ],
+ "tinyBenchmarks": [
+  [
+   "tinybenchmarks",
+   null
+  ]
+ ],
+ "dbench": [
+  [
+   "dbench",
+   null
+  ],
+  [
+   "dbench4",
+   null
+  ]
+ ],
+ "Humanity's Last Exam": [
+  [
+   "humanity's last exam",
+   null
+  ],
+  [
+   "hle",
+   "benchmark"
+  ]
+ ],
+ "uperf": [
+  [
+   "uperf",
+   null
+  ]
+ ],
+ "filebench": [
+  [
+   "filebench",
+   null
+  ]
+ ],
+ "pathrate": [
+  [
+   "pathrate",
+   null
+  ]
+ ],
+ "mysqlslap": [
+  [
+   "mysqlslap",
+   null
+  ]
+ ],
+ "benchmark-ips": [
+  [
+   "benchmark-ips",
+   null
+  ],
+  [
+   "benchmark/ips",
+   null
+  ]
+ ],
+ "libc-bench": [
+  [
+   "libc-bench",
+   null
+  ]
+ ],
+ "BABILong": [
+  [
+   "babilong",
+   null
+  ]
+ ],
+ "Belebele": [
+  [
+   "belebele",
+   null
+  ]
+ ],
+ "PerfKitBenchmarker": [
+  [
+   "perfkitbenchmarker",
+   null
+  ],
+  [
+   "pkb",
+   "perfkit"
+  ]
+ ],
+ "VMmark": [
+  [
+   "vmmark",
+   null
+  ]
+ ],
+ "apib": [
+  [
+   "apib",
+   "benchmark"
+  ]
+ ],
+ "benchmark-memory": [
+  [
+   "benchmark-memory",
+   null
+  ]
+ ],
+ "Java Grande": [
+  [
+   "java grande",
+   null
+  ],
+  [
+   "jgf",
+   "benchmark"
+  ]
+ ],
+ "SCROLLS": [
+  [
+   "scrolls",
+   "benchmark"
+  ]
+ ],
+ "ebizzy": [
+  [
+   "ebizzy",
+   null
+  ]
+ ],
+ "Y-cruncher": [
+  [
+   "y-cruncher",
+   null
+  ],
+  [
+   "ycruncher",
+   null
+  ]
+ ],
+ "Livermore loops": [
+  [
+   "livermore loops",
+   null
+  ],
+  [
+   "livermore fortran kernels",
+   null
+  ],
+  [
+   "lfk",
+   "livermore"
+  ]
+ ],
+ "HPCG": [
+  [
+   "hpcg",
+   null
+  ],
+  [
+   "high performance conjugate gradient",
+   null
+  ],
+  [
+   "hpcg",
+   "benchmark"
+  ]
+ ],
+ "LFR benchmark": [
+  [
+   "lfr benchmark",
+   null
+  ],
+  [
+   "lancichinetti-fortunato-radicchi",
+   null
+  ]
+ ],
+ "IFEval": [
+  [
+   "ifeval",
+   null
+  ],
+  [
+   "instruction-following evaluation",
+   null
+  ]
+ ],
+ "TPC-DS": [
+  [
+   "tpc-ds",
+   null
+  ],
+  [
+   "tpcds",
+   null
+  ]
+ ],
+ "Graph500": [
+  [
+   "graph500",
+   null
+  ],
+  [
+   "graph 500",
+   "benchmark"
+  ]
+ ],
+ "nuttcp": [
+  [
+   "nuttcp",
+   null
+  ]
+ ],
+ "BIG-bench": [
+  [
+   "big-bench",
+   null
+  ],
+  [
+   "beyond the imitation game benchmark",
+   null
+  ],
+  [
+   "bigbench",
+   null
+  ]
+ ],
+ "SMHasher": [
+  [
+   "smhasher",
+   null
+  ]
+ ],
+ "pytest-benchmark": [
+  [
+   "pytest-benchmark",
+   null
+  ]
+ ],
+ "pipebench": [
+  [
+   "pipebench",
+   null
+  ]
+ ],
+ "DAWNBench": [
+  [
+   "dawnbench",
+   null
+  ]
+ ],
+ "vkoverhead": [
+  [
+   "vkoverhead",
+   null
+  ]
+ ],
+ "raidtest": [
+  [
+   "raidtest",
+   null
+  ]
+ ],
+ "TruthfulQA": [
+  [
+   "truthfulqa",
+   null
+  ],
+  [
+   "truthful qa",
+   null
+  ]
+ ],
+ "Rodinia": [
+  [
+   "rodinia",
+   null
+  ]
+ ],
+ "thrulay": [
+  [
+   "thrulay",
+   null
+  ]
+ ],
+ "HellaSwag": [
+  [
+   "hellaswag",
+   null
+  ]
+ ],
+ "flowgrind": [
+  [
+   "flowgrind",
+   null
+  ]
+ ],
+ "perftest": [
+  [
+   "perftest",
+   "rdma"
+  ],
+  [
+   "ib_write_bw",
+   null
+  ]
+ ],
+ "MMLU-Pro": [
+  [
+   "mmlu-pro",
+   null
+  ],
+  [
+   "mmlu pro",
+   null
+  ]
+ ],
+ "EEMBC": [
+  [
+   "eembc",
+   null
+  ]
+ ],
+ "Metabench": [
+  [
+   "metabench",
+   "benchmark"
+  ]
+ ],
+ "ubench": [
+  [
+   "ubench",
+   "benchmark"
+  ]
+ ],
+ "GPQA": [
+  [
+   "gpqa",
+   null
+  ],
+  [
+   "gpqa diamond",
+   null
+  ],
+  [
+   "graduate-level google-proof q&a",
+   null
+  ]
+ ],
+ "Dromaeo": [
+  [
+   "dromaeo",
+   null
+  ]
+ ],
+ "NAS Parallel Benchmarks": [
+  [
+   "nas parallel benchmarks",
+   null
+  ],
+  [
+   "npb",
+   "benchmarks"
+  ],
+  [
+   "nas benchmarks",
+   null
+  ]
+ ],
+ "TPC-W": [
+  [
+   "tpc-w",
+   null
+  ],
+  [
+   "tpcw",
+   null
+  ]
+ ],
+ "CodeXGLUE": [
+  [
+   "codexglue",
+   null
+  ]
+ ],
+ "clpeak": [
+  [
+   "clpeak",
+   null
+  ]
+ ],
+ "ttcp": [
+  [
+   "ttcp",
+   null
+  ]
+ ],
+ "xbench": [
+  [
+   "xbench",
+   "benchmark"
+  ]
+ ],
+ "MMMU": [
+  [
+   "mmmu",
+   null
+  ],
+  [
+   "massive multi-discipline multimodal understanding",
+   null
+  ]
+ ],
+ "tiobench": [
+  [
+   "tiobench",
+   null
+  ]
+ ],
+ "typometer": [
+  [
+   "typometer",
+   null
+  ]
+ ],
+ "AIM Multiuser Benchmark": [
+  [
+   "aim7",
+   null
+  ],
+  [
+   "aim multiuser benchmark",
+   null
+  ]
+ ],
+ "PostMark": [
+  [
+   "postmark",
+   "benchmark"
+  ],
+  [
+   "postmark",
+   "filesystem"
+  ]
+ ],
+ "SPECjbb": [
+  [
+   "specjbb",
+   null
+  ],
+  [
+   "spec java business benchmark",
+   null
+  ]
+ ],
+ "railsbench": [
+  [
+   "railsbench",
+   null
+  ]
+ ],
+ "libcelero": [
+  [
+   "libcelero",
+   null
+  ]
+ ],
+ "postal": [
+  [
+   "postal",
+   "smtp"
+  ],
+  [
+   "postal",
+   "benchmark"
+  ]
+ ],
+ "TPC-E": [
+  [
+   "tpc-e",
+   null
+  ]
+ ],
+ "tcpblast": [
+  [
+   "tcpblast",
+   null
+  ]
+ ],
+ "LegalBench": [
+  [
+   "legalbench",
+   null
+  ]
+ ],
+ "OSU Micro-Benchmarks": [
+  [
+   "osu micro-benchmarks",
+   null
+  ],
+  [
+   "osu micro benchmarks",
+   null
+  ],
+  [
+   "omb",
+   "mpi"
+  ]
+ ]
+}

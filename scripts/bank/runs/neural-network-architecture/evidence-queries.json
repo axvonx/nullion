@@ -1,0 +1,934 @@
+{
+ "Hyper basis function network": [
+  [
+   "hyper basis function network",
+   null
+  ]
+ ],
+ "LeNet": [
+  [
+   "lenet",
+   null
+  ],
+  [
+   "lenet-5",
+   null
+  ]
+ ],
+ "Reformer": [
+  [
+   "reformer",
+   "attention"
+  ]
+ ],
+ "Highway network": [
+  [
+   "highway network",
+   "gating"
+  ]
+ ],
+ "RegNet": [
+  [
+   "regnet",
+   null
+  ]
+ ],
+ "Mamba": [
+  [
+   "mamba",
+   "state"
+  ],
+  [
+   "mamba",
+   "ssm"
+  ],
+  [
+   "mamba",
+   "selective"
+  ]
+ ],
+ "Kolmogorov–Arnold network": [
+  [
+   "kolmogorov-arnold network",
+   null
+  ],
+  [
+   "kolmogorov-arnold networks",
+   null
+  ],
+  [
+   "kan",
+   "kolmogorov"
+  ]
+ ],
+ "Message passing neural network": [
+  [
+   "message passing neural network",
+   null
+  ],
+  [
+   "mpnn",
+   "graph"
+  ]
+ ],
+ "Recursive neural network": [
+  [
+   "recursive neural network",
+   null
+  ]
+ ],
+ "MaxViT": [
+  [
+   "maxvit",
+   null
+  ]
+ ],
+ "Liquid state machine": [
+  [
+   "liquid state machine",
+   null
+  ]
+ ],
+ "Inception": [
+  [
+   "googlenet",
+   null
+  ],
+  [
+   "inception",
+   "convolutional"
+  ],
+  [
+   "inception v1",
+   null
+  ]
+ ],
+ "Receptron": [
+  [
+   "receptron",
+   null
+  ]
+ ],
+ "S4": [
+  [
+   "s4 model",
+   null
+  ],
+  [
+   "s4 layer",
+   null
+  ],
+  [
+   "s4 ssm",
+   null
+  ],
+  [
+   "structured state space sequence model",
+   null
+  ]
+ ],
+ "Deep belief network": [
+  [
+   "deep belief network",
+   null
+  ]
+ ],
+ "Extreme learning machine": [
+  [
+   "extreme learning machine",
+   null
+  ],
+  [
+   "elm",
+   "neural"
+  ]
+ ],
+ "Cascade-correlation network": [
+  [
+   "cascade-correlation",
+   null
+  ]
+ ],
+ "Neural ODE": [
+  [
+   "neural ode",
+   null
+  ],
+  [
+   "neural ordinary differential equation",
+   null
+  ]
+ ],
+ "NASNet": [
+  [
+   "nasnet",
+   null
+  ]
+ ],
+ "Adaptive neuro fuzzy inference system": [
+  [
+   "anfis",
+   null
+  ],
+  [
+   "adaptive neuro fuzzy inference system",
+   null
+  ]
+ ],
+ "Transformer-XL": [
+  [
+   "transformer-xl",
+   null
+  ]
+ ],
+ "Early-exit network": [
+  [
+   "early-exit network",
+   null
+  ],
+  [
+   "early exit network",
+   null
+  ]
+ ],
+ "GCN": [
+  [
+   "graph convolutional network",
+   null
+  ],
+  [
+   "gcn",
+   "graph"
+  ],
+  [
+   "graph convolution network",
+   null
+  ]
+ ],
+ "Oscillatory neural network": [
+  [
+   "oscillatory neural network",
+   null
+  ]
+ ],
+ "Boltzmann machine": [
+  [
+   "boltzmann machine",
+   null
+  ]
+ ],
+ "Swin Transformer": [
+  [
+   "swin transformer",
+   null
+  ]
+ ],
+ "Graph isomorphism network": [
+  [
+   "graph isomorphism network",
+   null
+  ]
+ ],
+ "Radial basis function network": [
+  [
+   "radial basis function network",
+   null
+  ],
+  [
+   "rbf network",
+   null
+  ]
+ ],
+ "MobileNet": [
+  [
+   "mobilenet",
+   null
+  ]
+ ],
+ "AlexNet": [
+  [
+   "alexnet",
+   null
+  ]
+ ],
+ "Hopfield network": [
+  [
+   "hopfield network",
+   null
+  ],
+  [
+   "hopfield net",
+   null
+  ]
+ ],
+ "Deep Boltzmann machine": [
+  [
+   "deep boltzmann machine",
+   null
+  ]
+ ],
+ "Wasserstein GAN": [
+  [
+   "wgan",
+   null
+  ],
+  [
+   "wasserstein gan",
+   null
+  ]
+ ],
+ "Probabilistic neural network": [
+  [
+   "probabilistic neural network",
+   null
+  ]
+ ],
+ "ConvNeXt": [
+  [
+   "convnext",
+   null
+  ]
+ ],
+ "Relation network": [
+  [
+   "relation network",
+   "reasoning"
+  ]
+ ],
+ "Stacked autoencoder": [
+  [
+   "stacked autoencoder",
+   null
+  ]
+ ],
+ "WaveNet": [
+  [
+   "wavenet",
+   null
+  ]
+ ],
+ "Cerebellar model articulation controller": [
+  [
+   "cerebellar model articulation controller",
+   null
+  ],
+  [
+   "cmac",
+   null
+  ]
+ ],
+ "Memory network": [
+  [
+   "memory network",
+   "question"
+  ]
+ ],
+ "Siamese neural network": [
+  [
+   "siamese network",
+   null
+  ],
+  [
+   "siamese neural network",
+   null
+  ]
+ ],
+ "Neural Turing machine": [
+  [
+   "neural turing machine",
+   null
+  ],
+  [
+   "ntm",
+   "memory"
+  ]
+ ],
+ "Autoencoder": [
+  [
+   "autoencoder",
+   null
+  ]
+ ],
+ "Helmholtz machine": [
+  [
+   "helmholtz machine",
+   null
+  ]
+ ],
+ "Variational autoencoder": [
+  [
+   "variational autoencoder",
+   null
+  ],
+  [
+   "vae",
+   "latent"
+  ]
+ ],
+ "Group method of data handling": [
+  [
+   "gmdh",
+   null
+  ],
+  [
+   "group method of data handling",
+   null
+  ]
+ ],
+ "Bidirectional associative memory": [
+  [
+   "bidirectional associative memory",
+   null
+  ]
+ ],
+ "Efficiently updatable neural network": [
+  [
+   "nnue",
+   null
+  ],
+  [
+   "efficiently updatable neural network",
+   null
+  ]
+ ],
+ "Self-organizing map": [
+  [
+   "self-organizing map",
+   null
+  ],
+  [
+   "self-organising map",
+   null
+  ],
+  [
+   "som",
+   "kohonen"
+  ]
+ ],
+ "Graph neural network": [
+  [
+   "graph neural network",
+   null
+  ],
+  [
+   "gnn",
+   "graph"
+  ]
+ ],
+ "Perceiver": [
+  [
+   "perceiver",
+   "attention"
+  ]
+ ],
+ "Hypernetwork": [
+  [
+   "hypernetwork",
+   "weights"
+  ]
+ ],
+ "Longformer": [
+  [
+   "longformer",
+   null
+  ]
+ ],
+ "Counter-propagation network": [
+  [
+   "counter-propagation network",
+   null
+  ],
+  [
+   "counterpropagation network",
+   null
+  ]
+ ],
+ "RWKV": [
+  [
+   "rwkv",
+   null
+  ]
+ ],
+ "Interactive activation and competition networks": [
+  [
+   "interactive activation and competition",
+   null
+  ]
+ ],
+ "Xception": [
+  [
+   "xception",
+   null
+  ]
+ ],
+ "Feedforward neural network": [
+  [
+   "feedforward neural network",
+   null
+  ],
+  [
+   "feedforward network",
+   null
+  ],
+  [
+   "ffnn",
+   null
+  ]
+ ],
+ "Capsule neural network": [
+  [
+   "capsule network",
+   null
+  ],
+  [
+   "capsnet",
+   null
+  ],
+  [
+   "capsule neural network",
+   null
+  ]
+ ],
+ "DenseNet": [
+  [
+   "densenet",
+   null
+  ]
+ ],
+ "Spatial transformer network": [
+  [
+   "spatial transformer network",
+   null
+  ]
+ ],
+ "Tensor product network": [
+  [
+   "tensor product network",
+   null
+  ]
+ ],
+ "Denoising autoencoder": [
+  [
+   "denoising autoencoder",
+   null
+  ]
+ ],
+ "Transformer": [
+  [
+   "transformer",
+   "attention"
+  ],
+  [
+   "transformer model",
+   "attention"
+  ],
+  [
+   "transformer network",
+   "attention"
+  ]
+ ],
+ "U-Net": [
+  [
+   "u-net",
+   null
+  ]
+ ],
+ "SqueezeNet": [
+  [
+   "squeezenet",
+   null
+  ]
+ ],
+ "Perceptron": [
+  [
+   "perceptron",
+   null
+  ],
+  [
+   "single-layer perceptron",
+   null
+  ]
+ ],
+ "ShuffleNetV2": [
+  [
+   "shufflenet v2",
+   null
+  ],
+  [
+   "shufflenetv2",
+   null
+  ],
+  [
+   "shufflenet",
+   null
+  ]
+ ],
+ "Echo state network": [
+  [
+   "echo state network",
+   null
+  ]
+ ],
+ "Grossberg network": [
+  [
+   "grossberg network",
+   null
+  ]
+ ],
+ "Region-based convolutional neural network": [
+  [
+   "r-cnn",
+   null
+  ],
+  [
+   "region-based convolutional neural network",
+   null
+  ]
+ ],
+ "Mixture density network": [
+  [
+   "mixture density network",
+   null
+  ]
+ ],
+ "Multilayer perceptron": [
+  [
+   "multilayer perceptron",
+   null
+  ],
+  [
+   "mlp",
+   "layer"
+  ],
+  [
+   "multi-layer perceptron",
+   null
+  ]
+ ],
+ "Convolutional neural network": [
+  [
+   "convolutional neural network",
+   null
+  ],
+  [
+   "cnn",
+   "neural"
+  ],
+  [
+   "convnet",
+   null
+  ]
+ ],
+ "GAT": [
+  [
+   "graph attention network",
+   null
+  ],
+  [
+   "gat",
+   "graph"
+  ]
+ ],
+ "BERT": [
+  [
+   "bert",
+   "language"
+  ],
+  [
+   "bidirectional encoder representations from transformers",
+   null
+  ]
+ ],
+ "Restricted Boltzmann machine": [
+  [
+   "restricted boltzmann machine",
+   null
+  ],
+  [
+   "rbm",
+   "hidden"
+  ]
+ ],
+ "Neocognitron": [
+  [
+   "neocognitron",
+   null
+  ]
+ ],
+ "Gated recurrent unit": [
+  [
+   "gated recurrent unit",
+   null
+  ],
+  [
+   "gru",
+   "lstm"
+  ]
+ ],
+ "Convolutional deep belief network": [
+  [
+   "convolutional deep belief network",
+   null
+  ]
+ ],
+ "PixelCNN": [
+  [
+   "pixelcnn",
+   null
+  ]
+ ],
+ "General regression neural network": [
+  [
+   "general regression neural network",
+   null
+  ]
+ ],
+ "Recurrent neural network": [
+  [
+   "recurrent neural network",
+   null
+  ],
+  [
+   "rnn",
+   "neural"
+  ],
+  [
+   "vanilla rnn",
+   null
+  ]
+ ],
+ "Bidirectional recurrent neural network": [
+  [
+   "bidirectional recurrent neural network",
+   null
+  ],
+  [
+   "bidirectional rnn",
+   null
+  ]
+ ],
+ "Hyena": [
+  [
+   "hyena",
+   "hierarchy"
+  ],
+  [
+   "hyena",
+   "attention"
+  ]
+ ],
+ "Long short-term memory": [
+  [
+   "lstm",
+   null
+  ],
+  [
+   "long short-term memory",
+   null
+  ]
+ ],
+ "Vision transformer": [
+  [
+   "vision transformer",
+   null
+  ],
+  [
+   "vit",
+   "image"
+  ]
+ ],
+ "GraphSAGE": [
+  [
+   "graphsage",
+   null
+  ]
+ ],
+ "Pointer network": [
+  [
+   "pointer network",
+   null
+  ],
+  [
+   "ptr-net",
+   null
+  ]
+ ],
+ "Modular neural network": [
+  [
+   "modular neural network",
+   null
+  ]
+ ],
+ "MNASNet": [
+  [
+   "mnasnet",
+   null
+  ]
+ ],
+ "MobileNetV3": [
+  [
+   "mobilenetv3",
+   null
+  ],
+  [
+   "mobilenet v3",
+   null
+  ]
+ ],
+ "EfficientNet": [
+  [
+   "efficientnet",
+   null
+  ]
+ ],
+ "Elman network": [
+  [
+   "elman network",
+   null
+  ],
+  [
+   "simple recurrent network",
+   null
+  ]
+ ],
+ "Residual neural network": [
+  [
+   "resnet",
+   null
+  ],
+  [
+   "residual neural network",
+   null
+  ],
+  [
+   "residual network",
+   "neural"
+  ]
+ ],
+ "Neural gas": [
+  [
+   "neural gas",
+   null
+  ]
+ ],
+ "Generative adversarial network": [
+  [
+   "generative adversarial network",
+   null
+  ],
+  [
+   "gan",
+   "generator"
+  ]
+ ],
+ "MobileNetV2": [
+  [
+   "mobilenetv2",
+   null
+  ],
+  [
+   "mobilenet v2",
+   null
+  ]
+ ],
+ "Hierarchical temporal memory": [
+  [
+   "hierarchical temporal memory",
+   null
+  ]
+ ],
+ "VGGNet": [
+  [
+   "vgg",
+   "neural"
+  ],
+  [
+   "vgg-16",
+   null
+  ],
+  [
+   "vggnet",
+   null
+  ]
+ ],
+ "Modern Hopfield network": [
+  [
+   "modern hopfield network",
+   null
+  ]
+ ],
+ "ADALINE": [
+  [
+   "adaline",
+   null
+  ],
+  [
+   "adaptive linear neuron",
+   null
+  ]
+ ],
+ "Cellular neural network": [
+  [
+   "cellular neural network",
+   null
+  ]
+ ],
+ "Random neural network": [
+  [
+   "random neural network",
+   null
+  ]
+ ],
+ "Spiking neural network": [
+  [
+   "spiking neural network",
+   null
+  ],
+  [
+   "snn",
+   "spiking"
+  ]
+ ],
+ "Learning Vector Quantization": [
+  [
+   "learning vector quantization",
+   null
+  ],
+  [
+   "lvq",
+   "neural"
+  ]
+ ],
+ "Inception-ResNet-v2": [
+  [
+   "inception-resnet-v2",
+   null
+  ],
+  [
+   "inception-resnet",
+   null
+  ]
+ ],
+ "Adaptive resonance theory": [
+  [
+   "adaptive resonance theory",
+   null
+  ]
+ ],
+ "Time delay neural network": [
+  [
+   "time delay neural network",
+   null
+  ],
+  [
+   "tdnn",
+   null
+  ]
+ ],
+ "Differentiable neural computer": [
+  [
+   "differentiable neural computer",
+   null
+  ]
+ ]
+}

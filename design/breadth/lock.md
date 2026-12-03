@@ -1,83 +1,57 @@
 # Breadth pilot: lock (Name a type of lock)
 
-Report only. 117 answers (the owner's picks left out): 29 in the head (the decision model's call, untouched), 88 in the tail, tiered here by how many audiences attest them.
-Cut-offs: wiki 1,500 / 5,000 clicks a month (some / strong); hn 50 / 464 mentions in 24 months (linked to wiki's); se 10 / 30 questions; stars 1,000 / 5,000; specialist sources attest at arXiv 10, dblp 10, kernel 10, distro families 20.
+Report only. 117 answers (the owner's picks left out). A general audience sees 63 of them (26 of the 29 head answers): Wikipedia 23, Hacker News 59.
+Bank tier against evidence tier: same 70, one tier apart 28, two or more 19.
 
-| tail tier | bank today | by breadth | by breadth, as of 2024-12 |
+| tier | bank today | evidence tier | evidence tier, as of 2024-12 |
 |---|---|---|---|
-| Null pointer exception | 0 | 0 | 0 |
-| Memory leak | 11 | 0 | 0 |
-| Race condition | 20 | 2 | 4 |
-| Heisenbug | 57 | 86 | 84 |
+| Off-by-one | 3 | 0 | 2 |
+| Null pointer exception | 13 | 12 | 10 |
+| Memory leak | 19 | 5 | 3 |
+| Race condition | 20 | 6 | 11 |
+| Heisenbug | 62 | 94 | 91 |
 
-## 1. Tail answers breadth would move (32 of 88), biggest moves first
+## 1. Drift since 2024-12 (2; 11 more were rank shuffles)
 
-- **adaptive mutex**: Memory leak -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 1 · arXiv 3 · dblp 9 · se 0 · stars 0 · kernel 0 · distros 0
-- **advisory lock**: Memory leak -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 11 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 2 · distros 0
-- **backoff lock**: Memory leak -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 0 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **bakery lock**: Memory leak -> Heisenbug (confirmed line: would only be reported) — wiki 770 · hn 2 · arXiv 6 · dblp 10 · se 0 · stars 0 · kernel 2 · distros 0
-- **Dekker's algorithm**: Memory leak -> Heisenbug (confirmed line: would only be reported) — wiki 872 · hn 3 · arXiv 1 · dblp 3 · se 0 · stars 0 · kernel 0 · distros 0
-- **Peterson lock**: Memory leak -> Heisenbug (confirmed line: would only be reported) — wiki 1,497 · hn 7 · arXiv 6 · dblp 3 · se 0 · stars 0 · kernel 0 · distros 0
-- **queue lock**: Memory leak -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 2 · arXiv 4 · dblp 4 · se 0 · stars 0 · kernel 13 · distros 0
-- **record lock**: Memory leak -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 3 · arXiv 0 · dblp 1 · se 25 · stars 0 · kernel 0 · distros 0
-- **test-and-test-and-set lock**: Memory leak -> Heisenbug (confirmed line: would only be reported) — wiki 162 · hn 0 · arXiv 1 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **ticket lock**: Memory leak -> Heisenbug (confirmed line: would only be reported) — wiki 159 · hn 1 · arXiv 4 · dblp 2 · se 0 · stars 0 · kernel 0 · distros 0
-- **Priority inheritance**: Heisenbug -> Race condition — wiki 190 · hn 12 · arXiv 15 · dblp 28 · se 0 · stars 0 · kernel 21 · distros 0
-- **seqlock**: Memory leak -> Race condition (confirmed line: would only be reported) — wiki 577 · hn 6 · arXiv 3 · dblp 2 · se 10 · stars 0 · kernel 86 · distros 0
-- **ACCESS EXCLUSIVE lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 7 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **Anderson lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 0 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **biased lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 0 · arXiv 1 · dblp 4 · se 8 · stars 0 · kernel 0 · distros 0
-- **big kernel lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 158 · hn 1 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 2 · distros 0
-- **CLH lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 1 · arXiv 2 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **executive spin lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 0 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **filter lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 1 · arXiv 1 · dblp 0 · se 0 · stars 0 · kernel 1 · distros 0
-- **gap lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 1 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **Giant**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 12 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **intention lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 0 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **IS lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 0 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **IX lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 0 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **mandatory lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 7 · arXiv 1 · dblp 0 · se 0 · stars 0 · kernel 3 · distros 0
-- **MCS lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 0 · arXiv 9 · dblp 2 · se 0 · stars 0 · kernel 3 · distros 0
-- **next-key lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 0 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **predicate lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 0 · arXiv 0 · dblp 6 · se 0 · stars 0 · kernel 0 · distros 0
-- **qspinlock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 0 · arXiv 2 · dblp 0 · se 0 · stars 0 · kernel 2 · distros 0
-- **Redlock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 30 · arXiv 1 · dblp 0 · se 9 · stars 0 · kernel 0 · distros 0
-- **SRW lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 20 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **update lock**: Race condition -> Heisenbug (confirmed line: would only be reported) — wiki 0 · hn 9 · arXiv 20 · dblp 0 · se 0 · stars 0 · kernel 3 · distros 0
+- **two-phase locking** (Null pointer exception today (confirmed line) (head: the decision model's call)): evidence tier Null pointer exception -> Race condition (2 tiers) — wiki: 2,473 -> 520 (the source as a whole moved x0.61)
+- **global interpreter lock** (Null pointer exception today (confirmed line) (head: the decision model's call)): evidence tier Off-by-one -> Null pointer exception (1 tier) — hn: 934 -> 372 (the source as a whole moved x0.86)
 
-## 2. Backtest: tail tiers that drifted between 2024-12 and now (2)
-
-- **Dekker's algorithm**: Race condition -> Heisenbug (1 tier) — wiki: 1,692 -> 872
-- **Peterson lock**: Race condition -> Heisenbug (1 tier) — wiki: 2,780 -> 1,497
-
-## 3. Hacker News bursts: mentions at least tripled in the last 12 months (0)
+## 2. Hacker News bursts: mentions at least tripled in the last 12 months (0)
 
 
-## 4. The two general audiences disagree outright (0): a namesake or a missing link?
+## 3. Banked deeper than its attention suggests, by 2+ tiers (1)
+
+- **Priority inheritance**: banked Heisenbug, evidence tier Memory leak — wiki 190 · hn 12 · se 0 · stars 0 · papers 43 · kernel 21 · distros 0 · standing 60
+
+## 4. Banked shallower than its attention suggests, by 2+ tiers (18)
+
+- **test-and-set lock**: banked Null pointer exception (confirmed line) (head: the decision model's call), evidence tier Heisenbug — wiki 747 · hn 0 · se 0 · stars 0 · papers 1 · kernel 0 · distros 0 · standing 45
+- **counting semaphore**: banked Null pointer exception (confirmed line) (head: the decision model's call), evidence tier Heisenbug — wiki 0 · hn 4 · se 4 · stars 0 · papers 1 · kernel 2 · distros 0 · standing 48
+- **row-level lock**: banked Null pointer exception (confirmed line) (head: the decision model's call), evidence tier Heisenbug — wiki 0 · hn 17 · se 0 · stars 0 · papers 1 · kernel 0 · distros 0 · standing 48
+- **binary semaphore**: banked Null pointer exception (confirmed line) (head: the decision model's call), evidence tier Heisenbug — wiki 0 · hn 4 · se 45 · stars 0 · papers 8 · kernel 1 · distros 0 · standing 49
+- **semaphore**: banked Off-by-one (confirmed line) (head: the decision model's call), evidence tier Race condition — wiki 0 · hn 46 · se 0 · stars 0 · papers 9 · kernel 4 · distros 0 · standing 52
+- **backoff lock**: banked Memory leak (confirmed line), evidence tier Heisenbug — wiki 0 · hn 0 · se 0 · stars 0 · papers 0 · kernel 0 · distros 0 · standing 25
+- **page lock**: banked Memory leak (confirmed line) (head: the decision model's call), evidence tier Heisenbug — wiki 0 · hn 0 · se 0 · stars 0 · papers 1 · kernel 0 · distros 0 · standing 25
+- **adaptive mutex**: banked Memory leak (confirmed line), evidence tier Heisenbug — wiki 0 · hn 1 · se 0 · stars 0 · papers 1 · kernel 0 · distros 0 · standing 33
+- **queue lock**: banked Memory leak (confirmed line), evidence tier Heisenbug — wiki 0 · hn 2 · se 0 · stars 0 · papers 8 · kernel 13 · distros 0 · standing 37
+- **test-and-test-and-set lock**: banked Memory leak (confirmed line), evidence tier Heisenbug — wiki 162 · hn 0 · se 0 · stars 0 · papers 1 · kernel 0 · distros 0 · standing 39
+- **named mutex**: banked Memory leak (confirmed line) (head: the decision model's call), evidence tier Heisenbug — wiki 0 · hn 3 · se 0 · stars 0 · papers 1 · kernel 4 · distros 0 · standing 39
+- **latch**: banked Memory leak (confirmed line) (head: the decision model's call), evidence tier Heisenbug — wiki 0 · hn 10 · se 0 · stars 0 · papers 19 · kernel 1 · distros 1 · standing 45
+- **advisory lock**: banked Memory leak (confirmed line), evidence tier Heisenbug — wiki 0 · hn 11 · se 0 · stars 0 · papers 0 · kernel 2 · distros 0 · standing 46
+- **ticket lock**: banked Memory leak (confirmed line), evidence tier Heisenbug — wiki 159 · hn 1 · se 0 · stars 0 · papers 6 · kernel 0 · distros 0 · standing 47
+- **record lock**: banked Memory leak (confirmed line), evidence tier Heisenbug — wiki 0 · hn 3 · se 25 · stars 0 · papers 1 · kernel 3 · distros 0 · standing 47
+- **shared lock**: banked Null pointer exception (confirmed line) (head: the decision model's call), evidence tier Race condition — wiki 0 · hn 16 · se 4 · stars 0 · papers 10 · kernel 15 · distros 19 · standing 55
+- **table lock**: banked Null pointer exception (confirmed line) (head: the decision model's call), evidence tier Race condition — wiki 0 · hn 13 · se 42 · stars 0 · papers 2 · kernel 55 · distros 0 · standing 55
+- **two-phase locking**: banked Null pointer exception (confirmed line) (head: the decision model's call), evidence tier Race condition — wiki 520 · hn 3 · se 0 · stars 0 · papers 62 · kernel 0 · distros 0 · standing 57
+
+## 5. High on Wikipedia, absent from Hacker News (0): a wrong article?
 
 
-## 5. Head answers neither general audience attests (18 of 29)
+## 6. Loud on Hacker News, no Wikipedia traffic (1): no article, or no link
 
-- **distributed lock** (Null pointer exception, familiarity 3.6) — wiki 188 · hn 29 · arXiv 13 · dblp 16 · se 53 · stars 0 · kernel 5 · distros 0
-- **row-level lock** (Null pointer exception, familiarity 3.4) — wiki 0 · hn 17 · arXiv 0 · dblp 1 · se 0 · stars 0 · kernel 0 · distros 0
-- **named mutex** (Memory leak, familiarity 3.0) — wiki 0 · hn 3 · arXiv 1 · dblp 0 · se 0 · stars 0 · kernel 4 · distros 0
-- **shared lock** (Null pointer exception, familiarity 3.0) — wiki 0 · hn 19 · arXiv 3 · dblp 6 · se 4 · stars 0 · kernel 256 · distros 19
-- **two-phase locking** (Null pointer exception, familiarity 2.9) — wiki 520 · hn 3 · arXiv 15 · dblp 43 · se 0 · stars 0 · kernel 0 · distros 0
-- **test-and-set lock** (Null pointer exception, familiarity 2.8) — wiki 747 · hn 0 · arXiv 1 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **binary semaphore** (Null pointer exception, familiarity 2.8) — wiki 0 · hn 4 · arXiv 4 · dblp 4 · se 45 · stars 0 · kernel 1 · distros 0
-- **intrinsic lock** (Memory leak, familiarity 2.7) — wiki 1,120 · hn 7 · arXiv 2 · dblp 1 · se 0 · stars 0 · kernel 1 · distros 2
-- **heavyweight lock** (Heisenbug, familiarity 2.7) — wiki 0 · hn 3 · arXiv 1 · dblp 0 · se 0 · stars 0 · kernel 1 · distros 0
-- **table lock** (Null pointer exception, familiarity 2.7) — wiki 0 · hn 13 · arXiv 2 · dblp 0 · se 42 · stars 0 · kernel 55 · distros 0
-- **counting semaphore** (Null pointer exception, familiarity 2.6) — wiki 0 · hn 4 · arXiv 0 · dblp 1 · se 4 · stars 0 · kernel 2 · distros 0
-- **rw semaphore** (Heisenbug, familiarity 2.6) — wiki 0 · hn 1 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 115 · distros 0
-- **recursive mutex** (Memory leak, familiarity 2.5) — wiki 193 · hn 4 · arXiv 8 · dblp 4 · se 233 · stars 0 · kernel 10 · distros 0
-- **spin mutex** (Heisenbug, familiarity 2.3) — wiki 0 · hn 0 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **page lock** (Memory leak, familiarity 2.3) — wiki 0 · hn 2 · arXiv 3 · dblp 1 · se 0 · stars 0 · kernel 25 · distros 0
-- **thin lock** (Heisenbug, familiarity 2.2) — wiki 0 · hn 0 · arXiv 0 · dblp 1 · se 0 · stars 0 · kernel 0 · distros 0
-- **key-range lock** (Heisenbug, familiarity 2.1) — wiki 0 · hn 0 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 0
-- **latch** (Memory leak, familiarity 2.0) — wiki 0 · hn 0 · arXiv 0 · dblp 0 · se 0 · stars 0 · kernel 0 · distros 1
+- **file lock** (Null pointer exception today) — wiki 0 · hn 111 · se 376 · stars 991 · papers 5 · kernel 31 · distros 1 · standing 65
 
-## 6. Answers with no unambiguous phrase (2): text sources cannot see them
+## 7. Answers no query can find (0): text sources cannot see them
 
-latch, Hemlock
+(none)
 

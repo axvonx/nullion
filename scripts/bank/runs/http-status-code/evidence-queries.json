@@ -1,0 +1,1074 @@
+{
+ "408 Request Timeout": [
+  [
+   "408 request timeout",
+   null
+  ],
+  [
+   "http 408",
+   null
+  ],
+  [
+   "error 408",
+   null
+  ],
+  [
+   "status 408",
+   null
+  ]
+ ],
+ "204 No Content": [
+  [
+   "204 no content",
+   null
+  ],
+  [
+   "http 204",
+   null
+  ],
+  [
+   "status 204",
+   null
+  ],
+  [
+   "status code 204",
+   null
+  ]
+ ],
+ "428 Precondition Required": [
+  [
+   "428 precondition required",
+   null
+  ],
+  [
+   "precondition required",
+   null
+  ],
+  [
+   "http 428",
+   null
+  ],
+  [
+   "status 428",
+   null
+  ]
+ ],
+ "407 Proxy Authentication Required": [
+  [
+   "407 proxy authentication required",
+   null
+  ],
+  [
+   "proxy authentication required",
+   null
+  ],
+  [
+   "http 407",
+   null
+  ],
+  [
+   "error 407",
+   null
+  ]
+ ],
+ "431 Request Header Fields Too Large": [
+  [
+   "431 request header fields too large",
+   null
+  ],
+  [
+   "request header fields too large",
+   null
+  ],
+  [
+   "http 431",
+   null
+  ],
+  [
+   "error 431",
+   null
+  ]
+ ],
+ "400 Bad Request": [
+  [
+   "400 bad request",
+   null
+  ],
+  [
+   "http 400",
+   null
+  ],
+  [
+   "error 400",
+   null
+  ],
+  [
+   "status 400",
+   null
+  ]
+ ],
+ "404 Not Found": [
+  [
+   "404 not found",
+   null
+  ],
+  [
+   "404 error",
+   null
+  ],
+  [
+   "http 404",
+   null
+  ],
+  [
+   "error 404",
+   null
+  ]
+ ],
+ "103 Early Hints": [
+  [
+   "103 early hints",
+   null
+  ],
+  [
+   "early hints",
+   null
+  ],
+  [
+   "http 103",
+   null
+  ],
+  [
+   "status 103",
+   null
+  ]
+ ],
+ "421 Misdirected Request": [
+  [
+   "421 misdirected request",
+   null
+  ],
+  [
+   "misdirected request",
+   null
+  ],
+  [
+   "http 421",
+   null
+  ],
+  [
+   "status 421",
+   null
+  ]
+ ],
+ "506 Variant Also Negotiates": [
+  [
+   "506 variant also negotiates",
+   null
+  ],
+  [
+   "variant also negotiates",
+   null
+  ],
+  [
+   "http 506",
+   null
+  ],
+  [
+   "status 506",
+   null
+  ]
+ ],
+ "417 Expectation Failed": [
+  [
+   "417 expectation failed",
+   null
+  ],
+  [
+   "expectation failed",
+   "http"
+  ],
+  [
+   "http 417",
+   null
+  ],
+  [
+   "error 417",
+   null
+  ]
+ ],
+ "415 Unsupported Media Type": [
+  [
+   "415 unsupported media type",
+   null
+  ],
+  [
+   "unsupported media type",
+   null
+  ],
+  [
+   "http 415",
+   null
+  ],
+  [
+   "error 415",
+   null
+  ]
+ ],
+ "416 Range Not Satisfiable": [
+  [
+   "416 range not satisfiable",
+   null
+  ],
+  [
+   "range not satisfiable",
+   null
+  ],
+  [
+   "http 416",
+   null
+  ],
+  [
+   "error 416",
+   null
+  ]
+ ],
+ "425 Too Early": [
+  [
+   "425 too early",
+   null
+  ],
+  [
+   "too early",
+   "http"
+  ],
+  [
+   "http 425",
+   null
+  ],
+  [
+   "status 425",
+   null
+  ]
+ ],
+ "410 Gone": [
+  [
+   "410 gone",
+   null
+  ],
+  [
+   "http 410",
+   null
+  ],
+  [
+   "error 410",
+   null
+  ],
+  [
+   "status 410",
+   null
+  ]
+ ],
+ "451 Unavailable For Legal Reasons": [
+  [
+   "451 unavailable for legal reasons",
+   null
+  ],
+  [
+   "http 451",
+   null
+  ],
+  [
+   "error 451",
+   null
+  ],
+  [
+   "status 451",
+   null
+  ]
+ ],
+ "203 Non-Authoritative Information": [
+  [
+   "203 non-authoritative information",
+   null
+  ],
+  [
+   "non-authoritative information",
+   null
+  ],
+  [
+   "http 203",
+   null
+  ],
+  [
+   "status 203",
+   null
+  ]
+ ],
+ "501 Not Implemented": [
+  [
+   "501 not implemented",
+   null
+  ],
+  [
+   "http 501",
+   null
+  ],
+  [
+   "error 501",
+   null
+  ],
+  [
+   "status 501",
+   null
+  ]
+ ],
+ "409 Conflict": [
+  [
+   "409 conflict",
+   null
+  ],
+  [
+   "http 409",
+   null
+  ],
+  [
+   "error 409",
+   null
+  ],
+  [
+   "status 409",
+   null
+  ]
+ ],
+ "424 Failed Dependency": [
+  [
+   "424 failed dependency",
+   null
+  ],
+  [
+   "failed dependency",
+   "http"
+  ],
+  [
+   "http 424",
+   null
+  ],
+  [
+   "status 424",
+   null
+  ]
+ ],
+ "305 Use Proxy": [
+  [
+   "305 use proxy",
+   null
+  ],
+  [
+   "http 305",
+   null
+  ],
+  [
+   "status 305",
+   null
+  ]
+ ],
+ "429 Too Many Requests": [
+  [
+   "429 too many requests",
+   null
+  ],
+  [
+   "http 429",
+   null
+  ],
+  [
+   "error 429",
+   null
+  ],
+  [
+   "status 429",
+   null
+  ]
+ ],
+ "302 Found": [
+  [
+   "302 found",
+   null
+  ],
+  [
+   "302 redirect",
+   null
+  ],
+  [
+   "http 302",
+   null
+  ],
+  [
+   "status 302",
+   null
+  ]
+ ],
+ "412 Precondition Failed": [
+  [
+   "412 precondition failed",
+   null
+  ],
+  [
+   "precondition failed",
+   null
+  ],
+  [
+   "http 412",
+   null
+  ],
+  [
+   "error 412",
+   null
+  ]
+ ],
+ "507 Insufficient Storage": [
+  [
+   "507 insufficient storage",
+   null
+  ],
+  [
+   "insufficient storage",
+   "http"
+  ],
+  [
+   "http 507",
+   null
+  ],
+  [
+   "error 507",
+   null
+  ]
+ ],
+ "401 Unauthorized": [
+  [
+   "401 unauthorized",
+   null
+  ],
+  [
+   "http 401",
+   null
+  ],
+  [
+   "error 401",
+   null
+  ],
+  [
+   "status 401",
+   null
+  ]
+ ],
+ "500 Internal Server Error": [
+  [
+   "500 internal server error",
+   null
+  ],
+  [
+   "http 500",
+   null
+  ],
+  [
+   "error 500",
+   null
+  ],
+  [
+   "status 500",
+   null
+  ]
+ ],
+ "308 Permanent Redirect": [
+  [
+   "308 permanent redirect",
+   null
+  ],
+  [
+   "permanent redirect",
+   "http"
+  ],
+  [
+   "http 308",
+   null
+  ],
+  [
+   "status 308",
+   null
+  ]
+ ],
+ "405 Method Not Allowed": [
+  [
+   "405 method not allowed",
+   null
+  ],
+  [
+   "http 405",
+   null
+  ],
+  [
+   "error 405",
+   null
+  ],
+  [
+   "status 405",
+   null
+  ]
+ ],
+ "508 Loop Detected": [
+  [
+   "508 loop detected",
+   null
+  ],
+  [
+   "loop detected",
+   "http"
+  ],
+  [
+   "http 508",
+   null
+  ],
+  [
+   "status 508",
+   null
+  ]
+ ],
+ "201 Created": [
+  [
+   "201 created",
+   null
+  ],
+  [
+   "http 201",
+   null
+  ],
+  [
+   "status 201",
+   null
+  ],
+  [
+   "status code 201",
+   null
+  ]
+ ],
+ "406 Not Acceptable": [
+  [
+   "406 not acceptable",
+   null
+  ],
+  [
+   "http 406",
+   null
+  ],
+  [
+   "error 406",
+   null
+  ],
+  [
+   "status 406",
+   null
+  ]
+ ],
+ "206 Partial Content": [
+  [
+   "206 partial content",
+   null
+  ],
+  [
+   "http 206",
+   null
+  ],
+  [
+   "status 206",
+   null
+  ],
+  [
+   "partial content",
+   "http"
+  ]
+ ],
+ "505 HTTP Version Not Supported": [
+  [
+   "505 http version not supported",
+   null
+  ],
+  [
+   "http version not supported",
+   null
+  ],
+  [
+   "http 505",
+   null
+  ],
+  [
+   "error 505",
+   null
+  ]
+ ],
+ "208 Already Reported": [
+  [
+   "208 already reported",
+   null
+  ],
+  [
+   "already reported",
+   "http"
+  ],
+  [
+   "http 208",
+   null
+  ],
+  [
+   "status 208",
+   null
+  ]
+ ],
+ "207 Multi-Status": [
+  [
+   "207 multi-status",
+   null
+  ],
+  [
+   "multi-status",
+   "webdav"
+  ],
+  [
+   "http 207",
+   null
+  ],
+  [
+   "status 207",
+   null
+  ]
+ ],
+ "303 See Other": [
+  [
+   "303 see other",
+   null
+  ],
+  [
+   "see other",
+   "redirect"
+  ],
+  [
+   "http 303",
+   null
+  ],
+  [
+   "status 303",
+   null
+  ]
+ ],
+ "503 Service Unavailable": [
+  [
+   "503 service unavailable",
+   null
+  ],
+  [
+   "http 503",
+   null
+  ],
+  [
+   "error 503",
+   null
+  ],
+  [
+   "status 503",
+   null
+  ]
+ ],
+ "403 Forbidden": [
+  [
+   "403 forbidden",
+   null
+  ],
+  [
+   "http 403",
+   null
+  ],
+  [
+   "error 403",
+   null
+  ],
+  [
+   "status 403",
+   null
+  ]
+ ],
+ "300 Multiple Choices": [
+  [
+   "300 multiple choices",
+   null
+  ],
+  [
+   "multiple choices",
+   "http"
+  ],
+  [
+   "http 300",
+   null
+  ],
+  [
+   "status 300",
+   null
+  ]
+ ],
+ "307 Temporary Redirect": [
+  [
+   "307 temporary redirect",
+   null
+  ],
+  [
+   "temporary redirect",
+   "http"
+  ],
+  [
+   "http 307",
+   null
+  ],
+  [
+   "status 307",
+   null
+  ]
+ ],
+ "423 Locked": [
+  [
+   "423 locked",
+   null
+  ],
+  [
+   "http 423",
+   null
+  ],
+  [
+   "error 423",
+   null
+  ],
+  [
+   "status 423",
+   null
+  ]
+ ],
+ "502 Bad Gateway": [
+  [
+   "502 bad gateway",
+   null
+  ],
+  [
+   "bad gateway",
+   null
+  ],
+  [
+   "http 502",
+   null
+  ],
+  [
+   "error 502",
+   null
+  ]
+ ],
+ "304 Not Modified": [
+  [
+   "304 not modified",
+   null
+  ],
+  [
+   "not modified",
+   "http"
+  ],
+  [
+   "http 304",
+   null
+  ],
+  [
+   "status 304",
+   null
+  ]
+ ],
+ "413 Content Too Large": [
+  [
+   "413 payload too large",
+   null
+  ],
+  [
+   "413 request entity too large",
+   null
+  ],
+  [
+   "payload too large",
+   null
+  ],
+  [
+   "http 413",
+   null
+  ]
+ ],
+ "200 OK": [
+  [
+   "200 ok",
+   null
+  ],
+  [
+   "http 200",
+   null
+  ],
+  [
+   "status 200",
+   null
+  ],
+  [
+   "status code 200",
+   null
+  ]
+ ],
+ "202 Accepted": [
+  [
+   "202 accepted",
+   null
+  ],
+  [
+   "http 202",
+   null
+  ],
+  [
+   "status 202",
+   null
+  ],
+  [
+   "status code 202",
+   null
+  ]
+ ],
+ "301 Moved Permanently": [
+  [
+   "301 moved permanently",
+   null
+  ],
+  [
+   "301 redirect",
+   null
+  ],
+  [
+   "http 301",
+   null
+  ],
+  [
+   "status 301",
+   null
+  ]
+ ],
+ "426 Upgrade Required": [
+  [
+   "426 upgrade required",
+   null
+  ],
+  [
+   "upgrade required",
+   "http"
+  ],
+  [
+   "http 426",
+   null
+  ],
+  [
+   "status 426",
+   null
+  ]
+ ],
+ "205 Reset Content": [
+  [
+   "205 reset content",
+   null
+  ],
+  [
+   "reset content",
+   "http"
+  ],
+  [
+   "http 205",
+   null
+  ],
+  [
+   "status 205",
+   null
+  ]
+ ],
+ "510 Not Extended": [
+  [
+   "510 not extended",
+   null
+  ],
+  [
+   "not extended",
+   "http"
+  ],
+  [
+   "http 510",
+   null
+  ],
+  [
+   "status 510",
+   null
+  ]
+ ],
+ "504 Gateway Timeout": [
+  [
+   "504 gateway timeout",
+   null
+  ],
+  [
+   "gateway timeout",
+   null
+  ],
+  [
+   "http 504",
+   null
+  ],
+  [
+   "error 504",
+   null
+  ]
+ ],
+ "511 Network Authentication Required": [
+  [
+   "511 network authentication required",
+   null
+  ],
+  [
+   "network authentication required",
+   null
+  ],
+  [
+   "http 511",
+   null
+  ],
+  [
+   "status 511",
+   null
+  ]
+ ],
+ "102 Processing": [
+  [
+   "102 processing",
+   null
+  ],
+  [
+   "http 102",
+   null
+  ],
+  [
+   "status 102",
+   null
+  ]
+ ],
+ "402 Payment Required": [
+  [
+   "402 payment required",
+   null
+  ],
+  [
+   "payment required",
+   "http"
+  ],
+  [
+   "http 402",
+   null
+  ],
+  [
+   "status 402",
+   null
+  ]
+ ],
+ "101 Switching Protocols": [
+  [
+   "101 switching protocols",
+   null
+  ],
+  [
+   "switching protocols",
+   null
+  ],
+  [
+   "http 101",
+   null
+  ],
+  [
+   "status 101",
+   null
+  ]
+ ],
+ "100 Continue": [
+  [
+   "100 continue",
+   null
+  ],
+  [
+   "100-continue",
+   null
+  ],
+  [
+   "http 100",
+   null
+  ],
+  [
+   "status 100",
+   null
+  ]
+ ],
+ "414 URI Too Long": [
+  [
+   "414 uri too long",
+   null
+  ],
+  [
+   "uri too long",
+   null
+  ],
+  [
+   "http 414",
+   null
+  ],
+  [
+   "error 414",
+   null
+  ]
+ ],
+ "422 Unprocessable Content": [
+  [
+   "422 unprocessable entity",
+   null
+  ],
+  [
+   "422 unprocessable content",
+   null
+  ],
+  [
+   "http 422",
+   null
+  ],
+  [
+   "error 422",
+   null
+  ]
+ ],
+ "411 Length Required": [
+  [
+   "411 length required",
+   null
+  ],
+  [
+   "length required",
+   "http"
+  ],
+  [
+   "http 411",
+   null
+  ],
+  [
+   "error 411",
+   null
+  ]
+ ]
+}

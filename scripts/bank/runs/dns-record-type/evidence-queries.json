@@ -1,0 +1,828 @@
+{
+ "MB": [
+  [
+   "mb record",
+   null
+  ]
+ ],
+ "A6": [
+  [
+   "a6 record",
+   null
+  ],
+  [
+   "a6 rr",
+   null
+  ]
+ ],
+ "HHIT": [
+  [
+   "hhit",
+   null
+  ]
+ ],
+ "CNAME": [
+  [
+   "cname",
+   null
+  ],
+  [
+   "cname record",
+   null
+  ],
+  [
+   "canonical name record",
+   null
+  ]
+ ],
+ "NBSTAT": [
+  [
+   "nbstat",
+   null
+  ]
+ ],
+ "KEY": [
+  [
+   "key record",
+   null
+  ],
+  [
+   "key rr",
+   null
+  ]
+ ],
+ "APL": [
+  [
+   "apl record",
+   null
+  ],
+  [
+   "apl",
+   "dns"
+  ]
+ ],
+ "PTR": [
+  [
+   "ptr record",
+   null
+  ],
+  [
+   "ptr",
+   "dns"
+  ],
+  [
+   "pointer record",
+   null
+  ]
+ ],
+ "TSIG": [
+  [
+   "tsig",
+   null
+  ]
+ ],
+ "MINFO": [
+  [
+   "minfo",
+   null
+  ]
+ ],
+ "MR": [
+  [
+   "mr record",
+   null
+  ]
+ ],
+ "L32": [
+  [
+   "l32 record",
+   null
+  ],
+  [
+   "l32",
+   "ilnp"
+  ]
+ ],
+ "RKEY": [
+  [
+   "rkey",
+   "dns"
+  ]
+ ],
+ "RT": [
+  [
+   "rt record",
+   null
+  ],
+  [
+   "rt rr",
+   null
+  ]
+ ],
+ "UID": [
+  [
+   "uid",
+   "dns"
+  ],
+  [
+   "uid rr",
+   null
+  ]
+ ],
+ "EUI48": [
+  [
+   "eui48",
+   null
+  ],
+  [
+   "eui-48",
+   null
+  ]
+ ],
+ "CDNSKEY": [
+  [
+   "cdnskey",
+   null
+  ]
+ ],
+ "SOA": [
+  [
+   "soa record",
+   null
+  ],
+  [
+   "start of authority",
+   null
+  ],
+  [
+   "soa",
+   "dns"
+  ]
+ ],
+ "NULL": [
+  [
+   "null record",
+   null
+  ],
+  [
+   "null rr",
+   null
+  ]
+ ],
+ "AVC": [
+  [
+   "avc",
+   "dns"
+  ],
+  [
+   "avc record",
+   null
+  ]
+ ],
+ "URI": [
+  [
+   "uri record",
+   null
+  ],
+  [
+   "uri",
+   "dns"
+  ]
+ ],
+ "CDS": [
+  [
+   "cds record",
+   null
+  ],
+  [
+   "cds",
+   "dnssec"
+  ],
+  [
+   "child ds",
+   null
+  ]
+ ],
+ "OPENPGPKEY": [
+  [
+   "openpgpkey",
+   null
+  ]
+ ],
+ "BRID": [
+  [
+   "brid",
+   "dns"
+  ]
+ ],
+ "NXT": [
+  [
+   "nxt record",
+   null
+  ],
+  [
+   "nxt",
+   "dnssec"
+  ]
+ ],
+ "NINFO": [
+  [
+   "ninfo",
+   null
+  ]
+ ],
+ "MG": [
+  [
+   "mg record",
+   null
+  ]
+ ],
+ "MF": [
+  [
+   "mf record",
+   null
+  ]
+ ],
+ "A": [
+  [
+   "a record",
+   null
+  ],
+  [
+   "a records",
+   null
+  ],
+  [
+   "address record",
+   null
+  ],
+  [
+   "ipv4 address record",
+   null
+  ]
+ ],
+ "AMTRELAY": [
+  [
+   "amtrelay",
+   null
+  ]
+ ],
+ "HTTPS": [
+  [
+   "https record",
+   null
+  ],
+  [
+   "https rr",
+   null
+  ],
+  [
+   "https",
+   "svcb"
+  ]
+ ],
+ "AAAA": [
+  [
+   "aaaa",
+   null
+  ],
+  [
+   "aaaa record",
+   null
+  ],
+  [
+   "quad a record",
+   null
+  ]
+ ],
+ "L64": [
+  [
+   "l64 record",
+   null
+  ],
+  [
+   "l64",
+   "ilnp"
+  ]
+ ],
+ "NSAP-PTR": [
+  [
+   "nsap-ptr",
+   null
+  ]
+ ],
+ "DSYNC": [
+  [
+   "dsync",
+   "dns"
+  ],
+  [
+   "dsync record",
+   null
+  ]
+ ],
+ "ZONEMD": [
+  [
+   "zonemd",
+   null
+  ]
+ ],
+ "NB": [
+  [
+   "nb record",
+   null
+  ],
+  [
+   "nb rr",
+   null
+  ]
+ ],
+ "KX": [
+  [
+   "kx record",
+   null
+  ],
+  [
+   "kx rr",
+   null
+  ]
+ ],
+ "SVCB": [
+  [
+   "svcb",
+   null
+  ],
+  [
+   "service binding",
+   null
+  ]
+ ],
+ "NSEC": [
+  [
+   "nsec",
+   "dnssec"
+  ],
+  [
+   "nsec record",
+   null
+  ]
+ ],
+ "TKEY": [
+  [
+   "tkey",
+   null
+  ]
+ ],
+ "NAPTR": [
+  [
+   "naptr",
+   null
+  ]
+ ],
+ "SMIMEA": [
+  [
+   "smimea",
+   null
+  ]
+ ],
+ "IPSECKEY": [
+  [
+   "ipseckey",
+   null
+  ]
+ ],
+ "PX": [
+  [
+   "px record",
+   null
+  ],
+  [
+   "px rr",
+   null
+  ]
+ ],
+ "UINFO": [
+  [
+   "uinfo",
+   null
+  ]
+ ],
+ "DNSKEY": [
+  [
+   "dnskey",
+   null
+  ]
+ ],
+ "NID": [
+  [
+   "nid record",
+   null
+  ],
+  [
+   "nid",
+   "ilnp"
+  ]
+ ],
+ "SPF": [
+  [
+   "spf record",
+   null
+  ],
+  [
+   "spf",
+   "dns"
+  ],
+  [
+   "sender policy framework",
+   null
+  ]
+ ],
+ "NSAP": [
+  [
+   "nsap record",
+   null
+  ],
+  [
+   "nsap",
+   "dns"
+  ]
+ ],
+ "MD": [
+  [
+   "md record",
+   null
+  ],
+  [
+   "md rr",
+   null
+  ]
+ ],
+ "OPT": [
+  [
+   "opt record",
+   null
+  ],
+  [
+   "opt rr",
+   null
+  ],
+  [
+   "opt",
+   "edns"
+  ]
+ ],
+ "ISDN": [
+  [
+   "isdn record",
+   null
+  ],
+  [
+   "isdn",
+   "dns"
+  ]
+ ],
+ "LP": [
+  [
+   "lp record",
+   null
+  ],
+  [
+   "lp rr",
+   null
+  ]
+ ],
+ "NSEC3": [
+  [
+   "nsec3",
+   null
+  ]
+ ],
+ "ATMA": [
+  [
+   "atma",
+   "dns"
+  ]
+ ],
+ "CERT": [
+  [
+   "cert record",
+   null
+  ],
+  [
+   "cert",
+   "dns"
+  ]
+ ],
+ "CSYNC": [
+  [
+   "csync",
+   null
+  ]
+ ],
+ "TLSA": [
+  [
+   "tlsa",
+   null
+  ],
+  [
+   "tlsa record",
+   null
+  ]
+ ],
+ "MX": [
+  [
+   "mx record",
+   null
+  ],
+  [
+   "mx records",
+   null
+  ],
+  [
+   "mail exchanger",
+   null
+  ],
+  [
+   "mail exchange record",
+   null
+  ]
+ ],
+ "TXT": [
+  [
+   "txt record",
+   null
+  ],
+  [
+   "txt records",
+   null
+  ],
+  [
+   "txt",
+   "dns"
+  ]
+ ],
+ "HINFO": [
+  [
+   "hinfo",
+   null
+  ]
+ ],
+ "DNAME": [
+  [
+   "dname record",
+   null
+  ],
+  [
+   "dname",
+   "dns"
+  ]
+ ],
+ "NS": [
+  [
+   "ns record",
+   null
+  ],
+  [
+   "ns records",
+   null
+  ],
+  [
+   "name server record",
+   null
+  ],
+  [
+   "nameserver record",
+   null
+  ]
+ ],
+ "TA": [
+  [
+   "ta record",
+   null
+  ],
+  [
+   "ta rr",
+   null
+  ]
+ ],
+ "SIG": [
+  [
+   "sig record",
+   null
+  ],
+  [
+   "sig",
+   "dns"
+  ]
+ ],
+ "RP": [
+  [
+   "rp record",
+   null
+  ],
+  [
+   "rp rr",
+   null
+  ]
+ ],
+ "GID": [
+  [
+   "gid record",
+   null
+  ],
+  [
+   "gid",
+   "dns"
+  ]
+ ],
+ "EID": [
+  [
+   "eid",
+   "dns"
+  ],
+  [
+   "eid record",
+   null
+  ]
+ ],
+ "WKS": [
+  [
+   "wks record",
+   null
+  ],
+  [
+   "wks",
+   "dns"
+  ]
+ ],
+ "SINK": [
+  [
+   "sink record",
+   null
+  ],
+  [
+   "sink",
+   "dns"
+  ]
+ ],
+ "UNSPEC": [
+  [
+   "unspec",
+   "dns"
+  ]
+ ],
+ "DOA": [
+  [
+   "doa record",
+   null
+  ],
+  [
+   "doa",
+   "dns"
+  ]
+ ],
+ "CAA": [
+  [
+   "caa record",
+   null
+  ],
+  [
+   "caa",
+   "dns"
+  ],
+  [
+   "certification authority authorization",
+   null
+  ]
+ ],
+ "SRV": [
+  [
+   "srv record",
+   null
+  ],
+  [
+   "srv records",
+   null
+  ],
+  [
+   "srv",
+   "dns"
+  ]
+ ],
+ "RESINFO": [
+  [
+   "resinfo",
+   null
+  ]
+ ],
+ "NSEC3PARAM": [
+  [
+   "nsec3param",
+   null
+  ],
+  [
+   "nsec3 parameters",
+   null
+  ]
+ ],
+ "WALLET": [
+  [
+   "wallet record",
+   null
+  ],
+  [
+   "wallet",
+   "dns"
+  ]
+ ],
+ "AFSDB": [
+  [
+   "afsdb",
+   null
+  ]
+ ],
+ "DS": [
+  [
+   "ds record",
+   null
+  ],
+  [
+   "ds records",
+   null
+  ],
+  [
+   "delegation signer",
+   null
+  ]
+ ],
+ "RRSIG": [
+  [
+   "rrsig",
+   null
+  ]
+ ],
+ "HIP": [
+  [
+   "hip record",
+   null
+  ],
+  [
+   "hip",
+   "dns"
+  ]
+ ],
+ "DLV": [
+  [
+   "dlv",
+   "dnssec"
+  ],
+  [
+   "dlv record",
+   null
+  ]
+ ],
+ "NIMLOC": [
+  [
+   "nimloc",
+   null
+  ]
+ ],
+ "GPOS": [
+  [
+   "gpos record",
+   null
+  ],
+  [
+   "gpos",
+   "dns"
+  ]
+ ],
+ "EUI64": [
+  [
+   "eui64 record",
+   null
+  ],
+  [
+   "eui64",
+   "dns"
+  ]
+ ],
+ "DHCID": [
+  [
+   "dhcid",
+   null
+  ]
+ ],
+ "SSHFP": [
+  [
+   "sshfp",
+   null
+  ]
+ ],
+ "TALINK": [
+  [
+   "talink",
+   null
+  ]
+ ]
+}

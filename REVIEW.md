@@ -24,11 +24,14 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
 
 ## 0. Open decisions from the bank work
 
-- **Rarity by audiences (pilot, report only; 2026-12-02):** `design/breadth/summary.md` and one report per
-  category. Each corpus is an audience (Wikipedia, Hacker News, Stack Exchange, stars, papers, kernel docs,
-  distros); the pilot tiers the tail by how many attest an answer and backtests the drift since 2024-12. First
-  pass: it catches drift (402 Payment Required, one tier) and wrong links (plow, fixed), but exact phrases
-  undercount, so it is not a tier rule yet. A second pass is under way; nothing moves in the bank from it.
+- **Rarity by audiences (pilot, report only; second pass 2026-12-03):** `design/breadth/summary.md` and one report
+  per category, 14 categories, 1,306 answers. Each corpus is an audience (Wikipedia, Hacker News, Stack Exchange,
+  stars, papers, kernel docs, distros). What held up: comparing an answer with itself two years ago (402 Payment
+  Required is flagged, one tier; nothing that existed in 2024 moved two on a general audience without a news event).
+  What did not: the cross-category "evidence tier" mostly measures whether a category's answers have their own
+  Wikipedia articles (web browsers read shallower, HTTP codes and benchmarks deeper), so sections 3 and 4 of the
+  reports are not tier advice. Open: whether a confirmed rise may lift an `(auto)` tail line one tier. Nothing moves
+  in the bank from the pilot.
 - **system-on-chip scope (blocks the draft):** it fails head recall (69%) because the probe counts Intel laptop chips
   (Lunar Lake, Meteor Lake) and server chips (Ampere Altra, A64FX) as SoCs, and the scope doesn't say. In or out?
 - **game-ai-technique scope:** the gap sweep's judge let general ML and search into its Inbox (Kalman filter, policy
