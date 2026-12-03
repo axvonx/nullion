@@ -24,14 +24,11 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
 
 ## 0. Open decisions from the bank work
 
-- **Rarity by audiences (pilot, report only; second pass 2026-12-03):** `design/breadth/summary.md` and one report
-  per category, 14 categories, 1,306 answers. Each corpus is an audience (Wikipedia, Hacker News, Stack Exchange,
-  stars, papers, kernel docs, distros). What held up: comparing an answer with itself two years ago (402 Payment
-  Required is flagged, one tier; nothing that existed in 2024 moved two on a general audience without a news event).
-  What did not: the cross-category "evidence tier" mostly measures whether a category's answers have their own
-  Wikipedia articles (web browsers read shallower, HTTP codes and benchmarks deeper), so sections 3 and 4 of the
-  reports are not tier advice. Open: whether a confirmed rise may lift an `(auto)` tail line one tier. Nothing moves
-  in the bank from the pilot.
+- **Recency lift (dry-run, 2026-12-03):** `design/recency/summary.md` lists every `(auto)` tail line a confirmed
+  two-year rise would lift one tier (`scripts/bank/recency.py`, rule in `docs/answer-bank.md`). On the 14 pilot
+  categories: 8 lifts (402 Payment Required, GPQA, Humanity's Last Exam, Richard Sutton, Comet, Waterfox, Kimi,
+  IceWM), none in the static categories. Nothing is applied: `score.py --recency --apply` waits for your yes, after
+  the wider batches.
 - **system-on-chip scope (blocks the draft):** it fails head recall (69%) because the probe counts Intel laptop chips
   (Lunar Lake, Meteor Lake) and server chips (Ampere Altra, A64FX) as SoCs, and the scope doesn't say. In or out?
 - **game-ai-technique scope:** the gap sweep's judge let general ML and search into its Inbox (Kalman filter, policy

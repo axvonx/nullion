@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Score every tiered bank category: a decision model ranks the head, evidence splits the tail. Stdlib only.
 
-Usage: python3 -I scripts/bank/score.py [<id>... | --all] [--apply] [--calibrate]
+Usage: python3 -I scripts/bank/score.py [<id>... | --all] [--apply] [--recency] [--calibrate]
 
 For each category (every bank file with tiered answers, retired ones skipped), for each tiered answer except
 Bit Flip and Works on my machine (the owner hand-picks those):
@@ -19,11 +19,16 @@ Bit Flip and Works on my machine (the owner hand-picks those):
      head, Jev cannot tell answers apart (its scores flatten into near-ties), so evidence decides: LIFT-level ->
      Null pointer exception (Jev underrates what is new or outside its training: Ghostty, Zig, Objective-C), strong
      -> Memory leak, some -> Race condition ("deep, but documented"), none -> Heisenbug ("deep and barely documented").
+  4. recency (`--recency`; owner, 2026-12-03): a tail answer with a confirmed rise in public attention over the last
+     two years (scripts/bank/runs/<id>/recency.json, measured by scripts/bank/recency.py) goes one tier shallower
+     (RECENCY_LIFT), never into Off-by-one and never from the head: "402 Payment Required" after x402. Without the
+     flag the risen answers are only listed in the report.
 Writes design/scoring/<id>.md per category and design/scoring/summary.md. `--apply` moves `(auto)` lines to their
 new tier (a confirmed line, one without `(auto)`, is never moved: it is listed when the scores disagree with it),
 then regenerates bank/index.md. `--calibrate` prints how the head thresholds would cut every category, and stops.
 """
 import argparse
+import datetime
 import gzip
 import json
 import pathlib
@@ -63,6 +68,11 @@ STARS = {"strong": 5000, "some": 1000}
 # Stack Exchange only with some clicks or stars too): what a typical Null pointer exception answer has. Never into
 # Off-by-one, which stays Jev's call.
 LIFT = {"clicks": 30000, "se": 1000, "stars": 20000}
+# Recency: one tier and no more (owner, 2026-12-03: nothing that existed two years earlier rose two tiers on a
+# general audience without a news event), tail only. A measurement older than RECENCY_MAX_DAYS is refused: a rise
+# that old is in the ordinary evidence by now, or was a blip.
+RECENCY_LIFT = {"heisenbug": "race", "race": "leak", "leak": "npe"}
+RECENCY_MAX_DAYS = 180
 TIERS = ["off-by-one", "npe", "leak", "race", "heisenbug"]
 HEADINGS = {"off-by-one": "Off-by-one", "npe": "Null pointer exception", "leak": "Memory leak",
             "race": "Race condition", "heisenbug": "Heisenbug"}
@@ -296,7 +306,29 @@ def categories() -> list[str]:
     return out
 
 
-def score(cid: str, ev: Evidence | None) -> list[dict]:
+STALE: dict[str, str] = {}  # category -> why its recency measurement is not used (said in its report)
+
+
+def rises(cid: str, strict: bool, today: datetime.date | None = None) -> dict[str, str]:
+    """Answer -> what confirmed its rise, from recency.py's last measurement of this category; {} when it was never
+    measured. A measurement too old to act on stops a `--recency` run (strict); otherwise it is left out and the
+    category's report says so."""
+    path = REPO / "scripts" / "bank" / "runs" / cid / "recency.json"
+    if not path.exists():
+        return {}
+    d = json.loads(path.read_text())
+    age = ((today or datetime.date.today()) - datetime.date.fromisoformat(d["measured"])).days
+    if age > RECENCY_MAX_DAYS:
+        why = (f"recency was measured {d['measured']}, {age} days ago (over {RECENCY_MAX_DAYS}): "
+               f"python3 -I scripts/bank/recency.py {cid}")
+        if strict:
+            raise SystemExit(f"{cid}: {why}")
+        STALE[cid] = why
+        return {}
+    return {name: v["signals"] for name, v in d["rises"].items()}
+
+
+def score(cid: str, ev: Evidence | None, recency: bool = False) -> list[dict]:
     b = pipeline.parse_bank(pipeline.bank_path(cid))
     answers = [{**a, "bank": HEADING_TIER[h]} for h, lst in b["tiers"].items() if h in HEADING_TIER for a in lst]
     if not answers:
@@ -325,7 +357,15 @@ def score(cid: str, ev: Evidence | None) -> list[dict]:
     if ev is not None and not any(a["tier"] == "off-by-one" for a in answers):
         for a in sorted(answers, key=lambda a: -a["fam"])[:MIN_HEAD]:
             a["tier"] = "off-by-one"
+    if ev is not None:
+        up = rises(cid, strict=recency)
+        for a in answers:
+            a["base"] = a["tier"]  # the tier before recency
+            a["rise"] = up.get(a["name"]) if a["tier"] in RECENCY_LIFT else None
+            if recency and a["rise"]:
+                a["tier"] = RECENCY_LIFT[a["tier"]]
     return answers
+
 
 
 def report(cid: str, prompt: str, rows: list[dict]) -> str:
@@ -347,6 +387,14 @@ def report(cid: str, prompt: str, rows: list[dict]) -> str:
     for t in TIERS:
         g = sorted((r for r in rows if r["tier"] == t), key=lambda r: (-r["fam"], -r["ev"]["clicks"]))
         lines += [f"## {HEADINGS[t]} ({len(g)})", "", ", ".join(fmt(r) for r in g[:60]) + (" ..." if len(g) > 60 else ""), ""]
+    if cid in STALE:
+        lines += [f"Recency not used: {STALE[cid]}", ""]
+    risen = [r for r in rows if r["rise"]]
+    if risen:
+        lifted = risen[0]["tier"] != risen[0]["base"]
+        lines += ["## Recency: " + ("lifted one tier by a rise in the last two years" if lifted else
+                                    "risen in the last two years (`--recency` would lift these one tier)"), "",
+                  *[f"- {r['name']}: {HEADINGS[r['base']]} -> {HEADINGS[RECENCY_LIFT[r['base']]]} — {r['rise']}" for r in risen], ""]
     dis = [r for r in rows if not r["auto"] and r["bank"] != r["tier"]]
     if dis:
         lines += ["## Confirmed lines the scores disagree with (never moved)", "",
@@ -375,6 +423,7 @@ def main() -> int:
     ap.add_argument("ids", nargs="*")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--recency", action="store_true", help="lift risen tail answers one tier (see step 4 above)")
     ap.add_argument("--calibrate", action="store_true")
     a = ap.parse_args()
     ids = categories() if a.all else a.ids
@@ -386,7 +435,7 @@ def main() -> int:
                "|---|---|---|---|---|---|---|---|---|---|---|"]
     totals = {t: 0 for t in TIERS}
     for cid in ids:
-        rows = score(cid, ev)
+        rows = score(cid, ev, a.recency)
         if not rows:
             continue
         if a.calibrate:

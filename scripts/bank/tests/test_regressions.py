@@ -1063,6 +1063,87 @@ class PicksReviewComplete(unittest.TestCase):
                 self.assertTrue(PR.complete("x"))
 
 
+class Recency(unittest.TestCase):
+    """recency.py's rule (owner, 2026-12-03) and score.py's one-tier lift. The counts are real ones from the pilot."""
+
+    TIDE = {"wiki": 0.61, "hn": 0.84}
+
+    def row(self, series, wiki0=0, wiki=0, bare=False):
+        RC = load("recency_t", "scripts/bank/recency.py")
+        r = {"series": [{"q": q, "bare": " + " not in q, "prev": a, "now": z, "y2": y2} for q, a, z, y2 in series],
+             "title": "Article", "bare": bare, "wiki0": wiki0, "wiki": wiki}
+        RC.rise(r, self.TIDE)
+        return r
+
+    def test_a_bare_phrase_rise_on_hacker_news_is_enough(self):
+        r = self.row([("402 payment required", 40, 65, 43), ("http 402", 23, 93, 73)])  # x402: a burst on one query
+        self.assertEqual(r["rise"], "solo")
+        self.assertIn('"http 402": 23', r["signals"])
+
+    def test_counts_of_different_queries_are_never_mixed(self):
+        # The second pass took each window's best query: 5 before (one query) against 100 since (another) was a "rise".
+        r = self.row([("old name", 5, 5, None), ("new name", 100, 100, 50)])
+        self.assertIsNone(r["rise"])
+        self.assertIsNone(r["near"])
+
+    def test_a_context_query_never_confirms_alone(self):
+        r = self.row([("bolt + browser", 28, 58, 27)], wiki0=333, wiki=278)  # bolt.new, not the browser
+        self.assertIsNone(r["rise"])
+        self.assertIn("a context query", r["near"])
+        r = self.row([("kimi + moonshot", 2, 402, 316)], wiki0=0, wiki=26098)  # with Wikipedia agreeing it does
+        self.assertEqual(r["rise"], "both")
+
+    def test_a_new_article_about_an_old_thing_is_not_a_rise(self):
+        r = self.row([("userbenchmark", 51, 15, None)], wiki0=0, wiki=628)  # the article was written in 2025
+        self.assertIsNone(r["rise"])
+        self.assertIn("Hacker News does not agree", r["near"])
+
+    def test_under_three_times_without_a_burst_is_one_signal_only(self):
+        r = self.row([("peter naur", 29, 85, 48)], wiki0=799, wiki=874)
+        self.assertIsNone(r["rise"])
+        self.assertIsNotNone(r["near"])
+
+    def test_a_shrinking_source_never_makes_flat_counts_a_rise(self):
+        r = self.row([("falkon", 60, 60, 30)], wiki0=2522, wiki=2600)  # Wikipedia fell x0.61 as a whole; flat is flat
+        self.assertIsNone(r["rise"])
+        self.assertIsNone(r["near"])
+
+    def scored(self, recency, measured="2026-12-01"):
+        import score as S  # pyright: ignore[reportMissingImports]
+        bank = {"prompt": "Name a test thing", "tiers": {"Heisenbug": [
+            {"name": n, "aliases": [], "auto": True} for n in ("Obvious", "Risen", "Quiet", "Known")]}}
+        fam = {"Obvious": 5.0, "Risen": 0.5, "Quiet": 0.5, "Known": 3.0}
+        ev = mock.Mock()
+        ev.of.return_value = {"clicks": 0, "wiki": None, "bare": False, "se": 0, "families": 0, "stars": 0, "repo": None}
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(S, "REPO", pathlib.Path(t)), \
+                mock.patch.object(S.pipeline, "parse_bank", return_value=bank), mock.patch.object(S.pipeline, "bank_path"), \
+                mock.patch.object(S.F, "jev", return_value={n: {"score": f, "confidence": 0.9} for n, f in fam.items()}):
+            rdir = pathlib.Path(t) / "scripts" / "bank" / "runs" / "x"
+            rdir.mkdir(parents=True)
+            (rdir / "recency.json").write_text(json.dumps({"measured": measured, "rises": {
+                "Risen": {"how": "solo", "signals": "hn: 23 -> 93"}, "Known": {"how": "solo", "signals": "hn: 1 -> 99"}}}))
+            real, today = S.rises, S.datetime.date(2026, 12, 3)
+            with mock.patch.object(S, "rises", lambda cid, strict: real(cid, strict, today)):
+                return {a["name"]: a for a in S.score("x", ev, recency=recency)}
+
+    def test_the_lift_is_one_tier_tail_only_and_off_by_default(self):
+        off, on = self.scored(False), self.scored(True)
+        self.assertEqual([off[n]["tier"] for n in ("Risen", "Quiet", "Known")], ["heisenbug", "heisenbug", "npe"])
+        self.assertEqual(off["Risen"]["rise"], "hn: 23 -> 93")  # listed in the report, not acted on
+        self.assertEqual([on[n]["tier"] for n in ("Risen", "Quiet", "Known")], ["race", "heisenbug", "npe"])
+        self.assertEqual(on["Risen"]["base"], "heisenbug")
+        self.assertIsNone(on["Known"]["rise"])  # the head is the decision model's call
+
+    def test_an_old_measurement_stops_a_recency_run(self):
+        with self.assertRaises(SystemExit):
+            self.scored(True, measured="2026-01-01")
+        self.assertIsNone(self.scored(False, measured="2026-01-01")["Risen"]["rise"])  # without the flag: left out
+
+    def test_the_lift_never_reaches_off_by_one(self):
+        import score as S  # pyright: ignore[reportMissingImports]
+        self.assertEqual(S.RECENCY_LIFT, {"heisenbug": "race", "race": "leak", "leak": "npe"})
+
+
 if __name__ == "__main__":
     unittest.main()
 

@@ -1,0 +1,527 @@
+#!/usr/bin/env python3
+"""Recency: which answers have risen in public attention over the last two years. Writes the per-category file
+score.py's one-tier lift reads, and a report; never edits the bank. Stdlib only.
+
+Usage: python3 -I scripts/bank/recency.py <id>...
+
+Why (owner, 2026-12-02/03): the decision model and a month of Wikipedia traffic both lag what is new, so
+"402 Payment Required" sat in Heisenbug while x402 made it a known thing. An answer is compared only with itself two
+years earlier: comparing answers with each other across categories mostly measured whether a category's answers
+have their own Wikipedia articles (second pass, design/recency/summary.md history), so there is no evidence tier here.
+
+Sources (the two general audiences):
+  hn    Hacker News stories and comments matching a query (Algolia's search API), in the 24 months before T0 and
+        the 24 months since; the last 12 months too, where there is enough to ask about a burst.
+  wiki  readers reaching the answer's Wikipedia article in a month: score.py's Evidence now, the 2024-11 clickstream
+        then (former titles included, so a renamed article is not a rise).
+
+Queries (scripts/bank/runs/<id>/evidence-queries.json, written once per answer by Sonnet; hand edits are kept): an
+exact phrase that is unambiguous alone ("ghostty", "http 402"), or the form people really write plus one context
+word that must appear in the same comment ("foot + terminal"). A number or a one- or two-character name never
+takes a context word. A context query is loose ("bolt + browser" finds bolt.new), so it never confirms a rise alone.
+
+A rise is confirmed (a series is ONE query's counts; counts of different queries are never mixed) when either
+  solo  a bare-phrase query has at least HN_SOLO mentions since T0 and either SOLO_FACTOR times what it had before,
+        or a burst: the last 12 months hold BURST times the 12 before and at least as many as the two years before T0;
+  both  any query has at least HN_BOTH mentions and BOTH_FACTOR times what it had before, AND the article has at
+        least WIKI_MIN readers a month and BOTH_FACTOR times its 2024-11 readers (an article that did not exist
+        then counts, but only here: an article written about an old thing is not new renown by itself).
+"What it had before" is scaled up by the source's tide when the source as a whole grew (the median now/then ratio
+over answers it saw then); a shrinking source never makes flat counts a rise.
+
+A confirmed rise goes to scripts/bank/runs/<id>/recency.json, where `score.py --recency` lifts the answer's scored
+tier by one, tail only (RECENCY_LIFT there). Falls and unconfirmed rises are listed in the report and change nothing
+(owner, 2026-12-03: people do not forget a thing as fast as they stop posting about it).
+
+Writes design/recency/<id>.md and design/recency/summary.md (every lift the scorer would make, with its signals).
+Caches: Hacker News counts in ~/nullion-corpora/derived/hn-counts.json, the 2024-11 click totals beside the others.
+"""
+import argparse
+import atexit
+import concurrent.futures
+import datetime
+import gzip
+import json
+import os
+import pathlib
+import re
+import statistics
+import sys
+import threading
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+HERE = pathlib.Path(__file__).resolve().parent
+REPO = HERE.parent.parent
+sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(REPO / "scripts" / "sources"))
+import common  # noqa: E402  # pyright: ignore[reportMissingImports]  (scripts/sources/common.py)
+import llm  # noqa: E402  # pyright: ignore[reportMissingImports]
+import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]
+import score as S  # noqa: E402  # pyright: ignore[reportMissingImports]
+import wikilocal  # noqa: E402  # pyright: ignore[reportMissingImports]
+from common import enforce  # noqa: E402  # pyright: ignore[reportMissingImports]
+
+CORPORA = S.CORPORA
+OUT = REPO / "design" / "recency"
+T_PREV, T0, T_MID, NOW = "2022-12-01", "2024-12-01", "2025-12-01", "2026-12-01"
+OLD_CLICKS = CORPORA / "refs" / "clickstream-history" / "clickstream-enwiki-2024-11.tsv.gz"
+HN_CACHE = CORPORA / "derived" / "hn-counts.json"
+# "y1" is no longer asked for: it is `now` minus `y2`. The cache still holds it from the pilot's runs.
+HN_WINDOWS = {"prev": (T_PREV, T0), "now": (T0, NOW), "y2": (T_MID, NOW), "y1": (T0, T_MID)}
+HN_SPACING = 0.4                               # seconds between requests, all threads: 9,000 an hour
+
+HN_SOLO, SOLO_FACTOR = 50, 3                   # Hacker News alone: a bare-phrase query, this many and this multiple
+HN_BOTH, WIKI_MIN, BOTH_FACTOR = 20, 300, 2    # with Wikipedia agreeing: lower bars on each
+BURST = 3                                      # the last 12 months against the 12 before
+BURST_ASK = 20                                 # mentions since T0 below which the last 12 months are not fetched
+TIDE_FLOOR = {"wiki": 200, "hn": 20}           # counts at T0 that make an answer part of a source's tide
+FALL_FLOOR = {"wiki": 300, "hn": 50}           # a fall is from at least this
+ARTICLE_CHECK = S.SOME[0]                      # clicks that move a tier; with no Hacker News mention at all: check
+NAME = S.HEADINGS
+
+PROMPT = """A trivia category's prompt: "{prompt}"
+Scope: {scope}
+
+We count how often each answer is mentioned in forum comments, paper abstracts and docs, with exact-phrase search.
+For each answer give 1 to 3 search queries, the most common written form first. A query is one of:
+  "phrase"          an exact lowercase phrase that, alone in computing text, means this answer and almost nothing
+                    else ("ghostty", "seqlock", "402 payment required").
+  "phrase + word"   the form people really write, which alone is ambiguous (a common word, a number, a short name,
+                    a name shared with something better known), plus ONE lowercase context word that almost always
+                    appears in the same comment or abstract when this answer is meant ("foot + terminal",
+                    "rope + string", "giant + freebsd").
+
+Rules:
+- Write the forms people really write: the bare name, its usual spellings and abbreviations. Never invent a longer
+  phrase nobody writes.
+- Only this answer: no queries for related things, its maker, its successor or its family.
+- A context word is a single word with no spaces, and is not a word of the phrase.
+- A number, or a name of one or two characters, never takes a context word (they turn up in every text: "300"
+  next to "http" is mostly "300 ms", and "a" next to "dns" is every sentence). Write the adjacent words people put
+  around it instead ("http 402", "402 error", "status 402", "a record", "mx record"); for these, up to 4 queries.
+- If nothing people write would find it, give [].
+
+Also give "_context": the one lowercase word that best marks a text as being about this category.
+
+Reply with JSON only: {{"_context": "word", "<answer name exactly as given>": ["query", ...], ...}}, one key per answer.
+
+Answers (name | aliases):
+{answers}
+"""
+
+
+# ---------------------------------------------------------------- progress for the status line
+
+JOB_STATUS = pathlib.Path("~/.claude/job-status").expanduser() / f"{os.getpid()}.json"
+
+
+def job_status(stage: str, done: int | None = None, total: int | None = None) -> None:
+    """Tell the Claude Code status line where this run is (its background-jobs line reads
+    ~/.claude/job-status/<pid>.json): a stage name, and done/total only where the total is really known."""
+    rec: dict = {"pid": os.getpid(), "name": "recency", "stage": stage}
+    if total:
+        rec.update(done=done or 0, total=total)
+    JOB_STATUS.parent.mkdir(parents=True, exist_ok=True)
+    tmp = JOB_STATUS.with_name(JOB_STATUS.name + ".part")
+    tmp.write_text(json.dumps(rec))
+    tmp.replace(JOB_STATUS)
+
+
+# ---------------------------------------------------------------- evidence queries (lean Sonnet calls, cached)
+
+def needs_context(phrase: str, words: set[str]) -> bool:
+    return " " not in phrase and (len(phrase) <= 3 or phrase in words)
+
+
+def parse_query(name: str, q) -> tuple[str, str | None]:
+    if not isinstance(q, str) or q != q.lower().strip() or '"' in q:
+        raise ValueError(f"{name!r}: {q!r} must be a lowercase query without quotes")
+    parts = [p.strip() for p in q.split(" + ")]
+    if len(parts) > 2 or not 1 <= len(parts[0]) <= 80 or not any(ch.isalnum() for ch in parts[0]):  # any script: 文心一言
+        raise ValueError(f"{name!r}: {q!r} must be \"phrase\" or \"phrase + word\"")
+    if len(parts) == 2 and (not re.fullmatch(r"[a-z0-9][a-z0-9.+#-]*", parts[1]) or parts[1] in parts[0].split()):
+        raise ValueError(f"{name!r}: the context in {q!r} must be one word that is not part of the phrase")
+    return parts[0], parts[1] if len(parts) == 2 else None
+
+
+def queries_for(cid: str, b: dict, answers: list[dict], words: set[str]) -> dict[str, list[tuple[str, str | None]]]:
+    path = HERE / "runs" / cid / "evidence-queries.json"
+    have: dict = json.loads(path.read_text()) if path.exists() else {}
+    todo = [a for a in answers if a["name"] not in have]
+    scope_file = HERE / "scopes" / f"{cid}.md"
+    scope = b["accepts"]
+    if scope_file.exists():
+        paras = scope_file.read_text().split("\n\n")
+        if len(paras) > 1 and paras[1].strip():
+            scope = paras[1].strip()
+    for i in range(0, len(todo), 120):
+        part = todo[i:i + 120]
+        names = {a["name"] for a in part}
+        enforce("_context" not in names, f"{cid}: an answer is named _context")
+
+        def validate(obj, names=names):
+            if not isinstance(obj, dict) or set(obj) != names | {"_context"}:
+                got = set(obj) if isinstance(obj, dict) else set()
+                raise ValueError(f"keys must be \"_context\" and exactly the {len(names)} answer names; missing "
+                                 f"{sorted(names - got)[:5]}, unknown {sorted(got - names - {'_context'})[:5]}")
+            ctx = obj["_context"]
+            if not isinstance(ctx, str) or not re.fullmatch(r"[a-z][a-z0-9-]{2,}", ctx):
+                raise ValueError(f"\"_context\" must be one lowercase word, got {ctx!r}")
+            out = {}
+            for n in names:
+                if not isinstance(obj[n], list) or len(obj[n]) > 4:
+                    raise ValueError(f"{n!r}: give a list of at most 4 queries")
+                qs = []
+                for q in obj[n]:
+                    p, c = parse_query(n, q)
+                    if re.fullmatch(r"[\d.]+", p) or len(p) <= 2:
+                        raise ValueError(f"{n!r}: {q!r} is a bare number or a one- or two-character name; write the "
+                                         f"words people put around it (\"http 402\", \"a record\"), with no context word")
+                    if c is None and needs_context(p, words) and p != ctx:
+                        c = ctx  # a bare dictionary word or short name never counts alone
+                    if [p, c] not in qs and not (c is None and needs_context(p, words)):
+                        qs.append([p, c])
+                out[n] = qs
+            return out
+
+        text = PROMPT.format(prompt=b["prompt"], scope=scope or "(none)", answers="\n".join(
+            " | ".join([a["name"], *a["aliases"]]) for a in part))
+        print(f"  {cid}: asking Sonnet for evidence queries of {len(part)} answers...", flush=True)
+        have.update(llm.call("sonnet", text, validate, log=HERE / "runs" / cid / "logs" / "evidence-queries.log"))
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(have, indent=1, ensure_ascii=False) + "\n")
+    return {a["name"]: [(p, c) for p, c in have[a["name"]]] for a in answers}
+
+
+# ---------------------------------------------------------------- Hacker News (Algolia search API, cached)
+
+Query = tuple[str, str | None]
+
+
+def ts(day: str) -> int:
+    return int(datetime.datetime.fromisoformat(day).replace(tzinfo=datetime.timezone.utc).timestamp())
+
+
+class HackerNews:
+    """Stories and comments containing an exact phrase (and a context word, when the query has one) in a window.
+    Keyless and public; a closed window never changes, so counts are cached for good."""
+
+    def __init__(self) -> None:
+        self.cache: dict[str, int] = json.loads(HN_CACHE.read_text()) if HN_CACHE.exists() else {}
+        self.lock = threading.Lock()
+        self.asked = 0
+        self.todo = 0
+        self.next = 0.0
+
+    @staticmethod
+    def key(q: Query, window: str) -> str:
+        return f"{q[0]} + {q[1]}\t{window}" if q[1] else f"{q[0]}\t{window}"
+
+    def get(self, q: Query, window: str) -> int | None:
+        n = self.cache.get(self.key(q, window))
+        if n is None and window == "now":  # the pilot fetched the two years since T0 as two halves
+            a, b = self.cache.get(self.key(q, "y1")), self.cache.get(self.key(q, "y2"))
+            return None if a is None or b is None else a + b
+        return n
+
+    def save(self) -> None:
+        tmp = HN_CACHE.with_name(HN_CACHE.name + ".part")
+        tmp.write_text(json.dumps(self.cache, indent=0, ensure_ascii=False, sort_keys=True) + "\n")
+        tmp.replace(HN_CACHE)
+
+    def one(self, q: Query, window: str) -> None:
+        with self.lock:  # one request every HN_SPACING seconds across the pool
+            wait = self.next - time.time()
+            self.next = max(self.next, time.time()) + HN_SPACING
+        if wait > 0:
+            time.sleep(wait)
+        lo, hi = HN_WINDOWS[window]
+        url = "https://hn.algolia.com/api/v1/search?" + urllib.parse.urlencode({
+            "query": f'"{q[0]}"' + (f" {q[1]}" if q[1] else ""), "hitsPerPage": 0, "typoTolerance": "false",
+            "numericFilters": f"created_at_i>={ts(lo)},created_at_i<{ts(hi)}"})
+        req = urllib.request.Request(url, headers={"User-Agent": "corpus-count/0.1"})
+        try:
+            d = json.load(urllib.request.urlopen(req, timeout=60))
+        except urllib.error.HTTPError as e:  # throttled or a server hiccup: wait once; a second failure propagates
+            if e.code not in (429, 500, 502, 503):
+                raise
+            time.sleep(60)
+            d = json.load(urllib.request.urlopen(req, timeout=60))
+        n = d["nbHits"]
+        enforce(isinstance(n, int), f"Hacker News search returned no hit count for {q!r}")
+        with self.lock:
+            self.cache[self.key(q, window)] = n
+            self.asked += 1
+            if self.asked % 25 == 0:
+                job_status("hacker news", self.asked, self.todo)
+            if self.asked % 250 == 0:
+                self.save()
+                print(f"    hacker news: {self.asked} counts fetched", flush=True)
+
+    def fetch(self, jobs: list[tuple[Query, str]], what: str) -> None:
+        if not jobs:
+            return
+        print(f"  hacker news, {what}: {len(jobs)} counts to fetch, about {len(jobs) * HN_SPACING / 60:.0f} minutes", flush=True)
+        self.asked, self.todo = 0, len(jobs)
+        job_status("hacker news", 0, self.todo)
+        try:
+            with concurrent.futures.ThreadPoolExecutor(4) as pool:
+                list(pool.map(lambda j: self.one(*j), jobs))
+        finally:
+            self.save()
+
+    def fill(self, queries: set[Query]) -> None:
+        """Both two-year windows for every query; the last 12 months only where a burst could matter."""
+        qs = sorted(queries, key=str)
+        self.fetch([(q, w) for q in qs for w in ("prev", "now") if self.get(q, w) is None], "two years before and since")
+        self.fetch([(q, "y2") for q in qs if (self.get(q, "now") or 0) >= BURST_ASK and self.get(q, "y2") is None],
+                   "the last 12 months")
+
+    def series(self, q: Query) -> dict:
+        """One query's counts: before T0, since T0, and in the last 12 months (None where that was not asked)."""
+        prev, now = self.get(q, "prev"), self.get(q, "now")
+        enforce(prev is not None and now is not None, f"Hacker News counts for {q!r} were never fetched")
+        return {"q": f"{q[0]} + {q[1]}" if q[1] else q[0], "bare": q[1] is None, "prev": prev, "now": now,
+                "y2": self.get(q, "y2") if (now or 0) >= BURST_ASK else None}
+
+
+# ---------------------------------------------------------------- Wikipedia, two years ago
+
+def former_titles(titles: set[str]) -> dict[str, str]:
+    """Every title that redirects to one of these articles today -> that article. An article renamed since T0
+    (Gemini (chatbot) -> Google Gemini) had its T0 traffic under the old name, which is a redirect now; without
+    this a rename reads as "no traffic then" and a rise of several tiers."""
+    want, out = sorted(titles), {}
+    for i in range(0, len(want), 500):  # the redirect table has no index on its target: one scan per 500 titles
+        part = want[i:i + 500]
+        for target, src in wikilocal.db().execute(
+                "SELECT r.title, p.title FROM redirect r JOIN page p ON p.id = r.src "
+                f"WHERE p.ns = 0 AND r.title IN ({','.join('?' * len(part))})", part):
+            out[src] = target
+    return out
+
+
+def old_clicks(titles: set[str]) -> dict[str, int]:
+    """Monthly clicks per article in the T0 clickstream (2024-11), summed once into a totals file like score.py's;
+    an article's clicks include those of the titles that redirect to it today (its former names)."""
+    enforce(OLD_CLICKS.exists(), f"no {OLD_CLICKS}: download https://dumps.wikimedia.org/other/clickstream/2024-11/"
+                                 f"{OLD_CLICKS.name} there (the backtest's Wikipedia month)")
+    cache = CORPORA / "derived" / OLD_CLICKS.name.replace(".tsv.gz", "-totals.tsv.gz")
+    if not cache.exists():
+        print(f"  summing {OLD_CLICKS.name} once (about a minute)...", flush=True)
+        tot: dict[str, int] = {}
+        with gzip.open(OLD_CLICKS, "rt", errors="replace") as f:
+            for line in f:
+                p = line.rstrip("\n").split("\t")
+                if len(p) == 4:
+                    tot[p[1]] = tot.get(p[1], 0) + int(p[3])
+        enforce(len(tot) > 1_000_000, f"only {len(tot)} titles in {OLD_CLICKS.name}: a truncated download?")
+        tmp = cache.with_name(cache.name + ".part")
+        with gzip.open(tmp, "wt") as g:
+            for t, n in tot.items():
+                g.write(f"{t}\t{n}\n")
+        tmp.replace(cache)
+    former = former_titles(titles)
+    out: dict[str, int] = {}
+    with gzip.open(cache, "rt") as f:
+        for line in f:
+            t, _, n = line.rstrip("\n").partition("\t")
+            if t in titles:
+                out[t] = out.get(t, 0) + int(n)
+            elif t in former:
+                out[former[t]] = out.get(former[t], 0) + int(n)
+    return out
+
+
+# ---------------------------------------------------------------- the rule
+
+def tides(rows: list[dict]) -> dict[str, float]:
+    """How much each source's counts moved as a whole between T0 and now: the median ratio over answers the source
+    saw then (for Hacker News, on each answer's busiest query)."""
+    pairs = {"wiki": [(r["wiki0"], r["wiki"]) for r in rows], "hn": [(r["main"]["prev"], r["main"]["now"]) for r in rows if r["main"]]}
+    out = {}
+    for s, ps in pairs.items():
+        ratios = [z / a for a, z in ps if a >= TIDE_FLOOR[s]]
+        enforce(len(ratios) >= 30, f"only {len(ratios)} answers had {s} counts at T0: too few to measure its tide; "
+                                   f"run more categories together")
+        out[s] = statistics.median(ratios)
+    return out
+
+
+def grew(then: int, now: int, factor: int, tide: float) -> bool:
+    """`now` is `factor` times what `then` would be today; a source that shrank as a whole never makes flat counts a rise."""
+    return now >= factor * then * max(1.0, tide)
+
+
+def burst(s: dict) -> bool:
+    y2 = s["y2"]
+    return y2 is not None and y2 >= BURST * (s["now"] - y2) and y2 >= s["prev"]
+
+
+def rise(r: dict, tide: dict[str, float]) -> None:
+    """Sets r['rise'] ('solo', 'both' or None), r['signals'] (what confirmed it) and r['near'] (a rise on one
+    signal only: listed, never acted on)."""
+    wiki_up = (not r["bare"] and r["wiki"] >= WIKI_MIN and grew(r["wiki0"], r["wiki"], BOTH_FACTOR, tide["wiki"]))
+    wiki_s = (f"wiki {r['title']}: {r['wiki0']:,} readers a month in 2024-11, {r['wiki']:,} now" if r["wiki0"] else
+              f"wiki {r['title']}: no recorded readers in 2024-11 under this or a former title, {r['wiki']:,} a month now")
+    hn_s = lambda s: (f"hn \"{s['q']}\": {s['prev']:,} in the two years to {T0[:7]}, {s['now']:,} since"  # noqa: E731
+                      + (f" ({s['y2']:,} of them in the last 12 months)" if s["y2"] is not None else ""))
+    solo = [s for s in r["series"] if s["bare"] and s["now"] >= HN_SOLO and (grew(s["prev"], s["now"], SOLO_FACTOR, tide["hn"]) or burst(s))]
+    weak = [s for s in r["series"] if s["now"] >= HN_BOTH and grew(s["prev"], s["now"], BOTH_FACTOR, tide["hn"])]
+    best = lambda ss: max(ss, key=lambda s: s["now"])  # noqa: E731
+    r["rise"], r["signals"], r["near"] = None, None, None
+    if solo:
+        r["rise"], r["signals"] = "solo", hn_s(best(solo)) + ("; " + wiki_s if wiki_up else "")
+    elif weak and wiki_up:
+        r["rise"], r["signals"] = "both", hn_s(best(weak)) + "; " + wiki_s
+    elif weak:
+        why = "a context query" if not best(weak)["bare"] else f"under {HN_SOLO} mentions or {SOLO_FACTOR}x"
+        r["near"] = hn_s(best(weak)) + f" ({why}, and Wikipedia does not agree)"
+    elif wiki_up:
+        r["near"] = wiki_s + " (Hacker News does not agree)"
+
+
+def fall(r: dict, tide: dict[str, float]) -> str | None:
+    """Report only: a general source's count at most half what the source's own tide would leave of it."""
+    out = []
+    m = r["main"]
+    if m and m["prev"] >= FALL_FLOOR["hn"] and m["now"] * 2 <= m["prev"] * min(1.0, tide["hn"]):
+        out.append(f"hn \"{m['q']}\": {m['prev']:,} -> {m['now']:,}")
+    if not r["bare"] and r["wiki0"] >= FALL_FLOOR["wiki"] and r["wiki"] * 2 <= r["wiki0"] * min(1.0, tide["wiki"]):
+        out.append(f"wiki {r['title']}: {r['wiki0']:,} -> {r['wiki']:,} readers a month")
+    return "; ".join(out) or None
+
+
+# ---------------------------------------------------------------- per category
+
+def gather(cid: str, b: dict, answers: list[dict], qs: dict[str, list[Query]], ev: "S.Evidence", hn: HackerNews) -> list[dict]:
+    rows = []
+    for a in answers:
+        e = ev.of(cid, b["prompt"], a)
+        series = [hn.series(q) for q in qs[a["name"]]]
+        rows.append({"cid": cid, "name": a["name"], "bank": a["bank"], "auto": a["auto"], "series": series,
+                     "main": max(series, key=lambda s: s["prev"] + s["now"]) if series else None,
+                     "title": e["wiki"], "bare": e["bare"], "wiki": e["clicks"], "wiki0": 0})
+    return rows
+
+
+def write_rises(cid: str, rows: list[dict], tide: dict[str, float]) -> None:
+    """What score.py reads. Written for every measured category, risen answers or none."""
+    path = HERE / "runs" / cid / "recency.json"
+    path.write_text(json.dumps({
+        "measured": NOW, "since": T0, "tide": {s: round(v, 3) for s, v in tide.items()},
+        "rises": {r["name"]: {"how": r["rise"], "signals": r["signals"]} for r in rows if r["rise"]}},
+        indent=1, ensure_ascii=False) + "\n")
+
+
+def lifts(cid: str, ev: "S.Evidence") -> list[dict]:
+    """The scorer's own answer, with the lift on: every answer whose scored tier a rise moves (score.py, RECENCY_LIFT)."""
+    return [a for a in S.score(cid, ev, recency=True) if a["tier"] != a["base"]]
+
+
+def lift_line(a: dict) -> str:
+    if not a["auto"]:
+        does = f"a confirmed line: stays {NAME[a['bank']]}"
+    elif a["bank"] == a["tier"]:
+        does = "already there in the bank: no move"
+    else:
+        does = f"`--apply` moves it from {NAME[a['bank']]}" + (
+            "" if a["bank"] == a["base"] else f" (the bank is already off the scorer's {NAME[a['base']]})")
+    return f"- **{a['name']}**: scored {NAME[a['base']]} -> {NAME[a['tier']]}; {does} — {a['rise']}"
+
+
+def report(cid: str, b: dict, rows: list[dict], up: list[dict], tide: dict[str, float]) -> tuple[str, dict]:
+    near = sorted((r for r in rows if r["near"]), key=lambda r: r["name"].lower())
+    risen_head = [r for r in rows if r["rise"] and r["name"] not in {a["name"] for a in up}]
+    falls = [(r, f) for r in rows if (f := fall(r, tide))]
+    check = [r for r in rows if not r["bare"] and r["wiki"] >= ARTICLE_CHECK and r["main"] and r["main"]["now"] + r["main"]["prev"] == 0]
+    blind = [r for r in rows if not r["series"]]
+    moves = [a for a in up if a["auto"] and a["bank"] != a["tier"]]
+    L = [f"# Recency: {cid} ({b['prompt']})", "",
+         f"{len(rows)} answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits "
+         f"the bank: `score.py --recency --apply` does, for the lines in section 1.", "",
+         f"## 1. Lifted one tier by a confirmed rise ({len(up)}; {len(moves)} would move in the bank)", "",
+         *[lift_line(a) for a in sorted(up, key=lambda a: a["name"].lower())],
+         "", f"## 2. Risen, but already in the head: no lift ({len(risen_head)})", "",
+         *[f"- **{r['name']}** ({NAME[r['bank']]} today) — {r['signals']}" for r in risen_head],
+         "", f"## 3. One signal only: not a confirmed rise ({len(near)})", "",
+         *[f"- **{r['name']}** ({NAME[r['bank']]} today) — {r['near']}" for r in near],
+         "", f"## 4. Fallen (report only, by the owner's rule) ({len(falls)})", "",
+         *[f"- **{r['name']}** ({NAME[r['bank']]} today) — {f}" for r, f in falls],
+         "", f"## 5. An article with tier-moving traffic and no Hacker News mention ever ({len(check)}): the right article?", "",
+         *[f"- **{r['name']}** — article {r['title']}, {r['wiki']:,} readers a month; queries {[s['q'] for s in r['series']]}" for r in check],
+         "", f"## 6. Answers no query can find ({len(blind)})", "", ", ".join(r["name"] for r in blind) or "(none)", ""]
+    stats = {"n": len(rows), "tail": sum(r["bank"] in S.RECENCY_LIFT and r["auto"] for r in rows), "lifts": len(up),
+             "moves": len(moves), "head": len(risen_head), "near": len(near), "falls": len(falls), "check": len(check),
+             "blind": len(blind)}
+    return "\n".join(L) + "\n", stats
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=(__doc__ or "").split("\n")[0])
+    ap.add_argument("ids", nargs="+")
+    a = ap.parse_args()
+    ids = a.ids
+    words = common.dictionary_words()
+    atexit.register(lambda: JOB_STATUS.unlink(missing_ok=True))
+    job_status("queries")
+    banks, answers = {}, {}
+    for cid in ids:
+        banks[cid] = b = pipeline.parse_bank(pipeline.bank_path(cid))
+        answers[cid] = [{**x, "bank": S.HEADING_TIER[h]} for h, lst in b["tiers"].items() if h in S.HEADING_TIER for x in lst]
+        enforce(bool(answers[cid]), f"{cid} has no tiered answers")
+    with concurrent.futures.ThreadPoolExecutor(4) as pool:  # one category per worker; each writes only its own file
+        qs = dict(zip(ids, pool.map(lambda cid: queries_for(cid, banks[cid], answers[cid], words), ids)))
+    hn = HackerNews()
+    hn.fill({q for per in qs.values() for lst in per.values() for q in lst})
+    job_status("evidence")
+    print("loading evidence (clickstream, Stack Exchange, Repology, stars)...", flush=True)
+    ev = S.Evidence(ids)
+    cats = {cid: gather(cid, banks[cid], answers[cid], qs[cid], ev, hn) for cid in ids}
+    rows = [r for rs in cats.values() for r in rs]
+    old = old_clicks({r["title"] for r in rows if r["title"]})
+    for r in rows:
+        if r["title"] and r["wiki"] > 0:  # an article shared by several answers counts for none, then as now
+            r["wiki0"] = old.get(r["title"], 0)
+    tide = tides(rows)
+    for r in rows:
+        rise(r, tide)
+    OUT.mkdir(parents=True, exist_ok=True)
+    table = ["| category | answers | `(auto)` tail lines | lifted | would move in the bank | risen in the head | one signal only | fallen | article? | no query |",
+             "|---|---|---|---|---|---|---|---|---|---|"]
+    tot: dict[str, int] = {}
+    listing = []
+    job_status("scoring")
+    for cid, rs in cats.items():
+        write_rises(cid, rs, tide)
+        up = lifts(cid, ev)
+        text, s = report(cid, banks[cid], rs, up, tide)
+        (OUT / f"{cid}.md").write_text(text)
+        for k, v in s.items():
+            tot[k] = tot.get(k, 0) + v
+        table.append(f"| {cid} | {s['n']} | {s['tail']} | {s['lifts']} | {s['moves']} | {s['head']} | {s['near']} | "
+                     f"{s['falls']} | {s['check']} | {s['blind']} |")
+        if up:
+            listing += [f"### {cid}", "", *[lift_line(x) for x in sorted(up, key=lambda x: x["name"].lower())], ""]
+        print(f"{cid}: {s['lifts']} lifted ({s['moves']} would move), {s['near']} on one signal, {s['falls']} fallen", flush=True)
+    summary = ["# Recency: summary", "",
+               f"{len(ids)} categories, {tot['n']} answers, each compared with itself two years ago ({T0[:7]} against now). "
+               f"Nothing here edits the bank. The rule is in `scripts/bank/recency.py`'s docstring.", "",
+               f"- Confirmed rises that lift a scored tail tier by one: {tot['lifts']} ({tot['moves']} are `(auto)` lines "
+               f"`score.py --recency --apply` would move), out of {tot['tail']} `(auto)` tail lines.",
+               f"- Risen but already in the head: {tot['head']}. One signal only (not acted on): {tot['near']}. "
+               f"Fallen (report only): {tot['falls']}.",
+               f"- Tides, {T0[:7]} to now (median over answers each source saw then): Wikipedia x{tide['wiki']:.2f}, "
+               f"Hacker News x{tide['hn']:.2f}.",
+               f"- Articles to check: {tot['check']}. Answers no query finds: {tot['blind']}.", "", *table, "",
+               "## Every lift", "", *listing]
+    (OUT / "summary.md").write_text("\n".join(summary) + "\n")
+    print("\n".join(summary[4:8]))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
