@@ -41,18 +41,17 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
   Enforce: Bohemia Interactive, Cobra: Frontier Developments, Jade: Ubisoft Montpellier); window-manager's dtwm to
   Common Desktop Environment. Unlink the wrong two? Does a maker's article count as the answer's own renown?
 - **Luanti has no Minetest alias** (game-engine): the name it had until 2024-10 is not accepted. Add it?
-- **system-on-chip scope (blocks the draft):** it fails head recall (69%) because the probe counts Intel laptop chips
-  (Lunar Lake, Meteor Lake) and server chips (Ampere Altra, A64FX) as SoCs, and the scope doesn't say. In or out?
-- **game-ai-technique scope:** the gap sweep's judge let general ML and search into its Inbox (Kalman filter, policy
-  gradient, breadth-first search) because the Out list doesn't exclude them. Add "general ML and search algorithms"
-  to Out before promoting?
-- **Inbox lines to promote: 468 from the gap sweep** (`design/recall/gaps-claude-sonnet-5-5.md`, banks with the most
-  real gaps first: game-ai-technique, windows-version, image-filter, serialization-format). Well-known answers the
-  approved banks lacked (WebSocket, Unix philosophy, Lisa Su). Inbox lines never play. Promote by hand, or ask Claude
-  for a ranked promotion sheet.
-- **Two leftover merge proposals** (Claude recommends no change to either): block-cipher keeps the alias **Magma** on
-  GOST 28147-89 (it is the cipher's official name); bug keeps **stack overflow** and **Stack-based buffer overflow**
-  apart (exhausting the stack is not overrunning a buffer on it).
+- **system-on-chip (decided 2026-12-03: laptop and server chips are in).** The scope spec already lists them
+  (`scripts/bank/scopes/system-on-chip.md`), so the 69% head recall is a real gap in the bank, and the last build
+  failed a different gate (obvious coverage: the matcher rejects Apple Bionic, A-series, Broadcom BCM2711, Raspberry
+  Pi 4 SoC, A64). Two things left: the bank file's `>` line still says only "to a server", and `bankedit` refuses a
+  script edit to it, so edit it yourself or tell Claude to hand-edit; then rerun the build.
+- **Inbox lines to promote: 468 from the gap sweep** (`design/recall/gaps-claude-sonnet-5-5.md`). Decided
+  2026-12-03: Claude makes a ranked promotion sheet (`REVIEW-inbox.md`). Not made yet. game-ai-technique's Out list
+  now excludes general ML and search methods (`scripts/bank/scopes/game-ai-technique.md`), so its 25 Inbox lines need
+  re-triage first.
+- **Answer-key casing (decided 2026-12-03):** lowercase except proper nouns and acronyms, applied to `(auto)` lines;
+  confirmed lines come to you as a sheet. Not started: it needs a model pass over the whole bank.
 - **Notes to vet:** every Bit Flip and Works on my machine pick has a `note:` whisper, written from model memory; a
   skim for anything wrong is worth it (the Bit Flip review rewrites the ones you change).
 - Keep copying Settings → Missed guesses into `design/misses/<date>.md` as you play; `scripts/bank/misses.py` triages it.
@@ -60,7 +59,10 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
 ## 1. Naming desk: 221 new entities
 
 `npm run naming` → http://127.0.0.1:4870, status filter **"new in the art pass"**. Each has Gemini's
-proposed name as a write-in. Named entities get draft Field Manual pages from `python3 -I scripts/manual-from-desk.py`.
+proposed name as a write-in. **Name Daily-layer entities only for now (decided 2026-12-03):** the prop pools
+(`docs/decisions.md`, "Props for Endless layers") remove the borrowed copies. Of the desk's 632 entries without an
+owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear in a Daily layer (counted from
+`design/naming/inventory.json` and `decisions.json`; a wider set than the 221 the filter shows). Named entities get draft Field Manual pages from `python3 -I scripts/manual-from-desk.py`.
 
 ## 2. Smaller decisions
 
@@ -77,14 +79,10 @@ proposed name as a write-in. Named entities get draft Field Manual pages from `p
   Endless critters. Name them in the naming desk (`npm run naming`), then `python3 -I scripts/manual-from-desk.py`
   drafts their pages. The True Endless ones first need an inventory rebuild (`scripts/naming-inventory.mjs`).
   A new prop without a page now fails `npm test`.
-- **Duplicate answers in approved categories:** `python3 -I scripts/bank-dupes.py` lists 60 (e.g. "Sinusoidal" vs
-  "Sinusoidal projection"; RISC-V "M" vs "M extension"). Each should become one entry with the other as an alias.
-  A few are false alarms (`logins` and `login` are different commands).
-- **Reference links left out:** `design/links/review.txt` lists 2,498 links on 878 hosts outside the allowlist
-  (mysql.com, redis.io, …). Say which hosts to trust and they get added.
-- **Outside answers (debug, Wikipedia check):** ship it or not, and at what tier (4 of 18 wrong guesses got through in
-  the probe; it sends guesses to Wikipedia).
-- **Domain weighting:** which domains are first-class (202 approved categories now).
+- **Reference links (27 hosts approved 2026-12-03, not applied yet):** the hosts are in `scripts/verify-links.py`'s
+  `HOSTS` (they carry 1,512 of the 2,498 links in `design/links/review.txt`). Running that script on its own rewrote
+  `bank/links/` from the proposals and dropped 2,847 link lines in 66 files (restored from git), so the links wait
+  until Claude finds the entry point that keeps the other link sources. The other 850 or so hosts stay out.
 
 ## 3. Writing (whenever you want to start)
 
@@ -93,6 +91,11 @@ proposed name as a write-in. Named entities get draft Field Manual pages from `p
   agents never overwrite those. `npm run writing:report` shows draft vs owner counts.
 - `writing/manual/`: 38 approved Field Manual pages (with recorded style debt) and 347 LLM drafts (debug builds
   only). Promote a draft by editing it and setting `status: approved`.
+
+## Next design session: achievements (decided 2026-12-03)
+
+A brainstorm like the layers one. Five pins wait on it: revives, past runs as tape cartridges, "The Full Stack", the
+fast-dive button, and machine unlocks.
 
 ## 4. Feel checks in the browser (can't be judged from screenshots)
 

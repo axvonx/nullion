@@ -1,16 +1,17 @@
 # nullion roadmap
 
-Last updated 2026-11-27. This file is the single place for what's next. Locked decisions live in `CLAUDE.md`. The Endless stack design lives in `docs/archive/endless-plan.md`.
+Last updated 2026-12-03. This file is the single place for what's next. Locked decisions live in `CLAUDE.md`. The Endless stack design lives in `docs/archive/endless-plan.md`.
 
 ## Where things stand
 
-Updated 2026-11-27.
+Updated 2026-12-03 (the bank line and the Endless chain; the rest is from 2026-11-27).
 
 - **GUI, world and code: far ahead of content.** Title, reveal, tier reactions, console forms, sound, favicon done. 29 + 2 layers (one module each in `src/layers/`), 588 prop types at 20+ per layer, all following `docs/art-style.md`. Endless is released (offered on the end card after the daily; hearts, saved runs, a personal best); True Endless is debug-only. The refactor of 2026-11-27 left one module per layer, per mode, per entity.
-- **Answer bank: thin.** 45 approved categories (2026-11-27) and 148 drafts, 7 of them pipeline-complete and waiting for review (REVIEW.md). With 7 prompts a day, the 45 repeat about every 6 days.
+- **Answer bank: past the launch bar.** 202 approved categories and 20 drafts (counted 2026-12-03; 45 approved on 2026-11-27). The 150-category bar is met and the count no longer gates launch (owner, 2026-12-03). What is open is quality: the Bit Flip re-judging, picks and tiers on the review sheets (`REVIEW.md`).
 - **Answer matching: fixed 2026-11-27** (phrasings, four-letter swaps, sure corrections; `docs/answer-bank.md`). Guesses outside the bank: a debug-only Wikipedia check is being evaluated (`src/game/outside-check.ts`).
 - **Field Manual: built, mostly unwritten.** The binder ships; 38 approved pages, 347 LLM-drafted pages (debug only) from the naming desk, about 220 new entities still unnamed there.
 - **Recall is measurable now:** `scripts/bank/recall.py` (Wikipedia categories as references, members judged) and the missed-guesses log (`scripts/bank/misses.py`) feed the Inbox. The database showed the gap: 13+ well-known systems missing from a two-listing plan.
+- **The Endless world has an order (2026-12-03):** the kernel split and added layers (`REVIEW-layers.md`) → prop pools per family → naming and the Field Manual gaps → the Field Manual's Endless edition → written pages; machines (other stacks, `docs/decisions.md`) come after all of it. Achievements are the next design session: five pins wait on them.
 - **Content is the bottleneck**, then matching. Further art passes have little value until there are enough questions to play the world through.
 
 ## Milestone 1: question and answer generation (next)
@@ -73,9 +74,9 @@ The user's time is the scarce resource, so per category the only manual work sho
   - Option (a): Claude Code subagents on the Pro subscription. It costs nothing extra, but it's slow and hits usage limits (we already hit one).
   - Option (b): an Anthropic API key with about $10 of credits for a Batch job. That covers roughly 250 categories, with headroom for re-runs at Haiku or Sonnet prices.
   - (b) is the same key the launch judge needs anyway, and it matches "money goes to API credits". Recommendation: (b), once the stage-0 fixes and three hand-verified categories prove the prompts.
-- **Bank size at launch.** About 150 categories means each one recurs roughly every 3 weeks. Is that acceptable, or should launch wait for about 300?
-- **Spoilers.** The repo is public, so the answer lists are public too. That's normal for this genre, and I'd accept it. Obfuscating the lists is cheap and could be added later.
-- **Domain weighting.** Which domains are first-class and which are occasional?
+- **Bank size at launch.** Decided 2026-12-03: the 150 bar is met; the count no longer gates launch.
+- **Spoilers.** Decided 2026-12-03: accepted. Obfuscating the lists is cheap and could be added later.
+- **Domain weighting.** Decided 2026-12-03: `everyday-computing` first-class, the other four regular; not wired into the schedule yet.
 
 ## Milestone 2: launch
 

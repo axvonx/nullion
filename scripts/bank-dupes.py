@@ -8,6 +8,7 @@ Two entries are flagged when one's name, with a plural made singular or the prom
 other's name or alias: "Sinusoidal" vs "Sinusoidal projection", RISC-V "M" vs "M extension". The matcher already
 lands both phrasings on an answer, but they are separate entries with separate tiers, which the content pass should
 merge (one entry, the other as an alias). Read-only: it prints, it never edits a bank file.
+Pairs the owner ruled to be two different answers are listed in scripts/bank-dupes-known.txt and skipped.
 Only approved categories are checked unless --include-draft is given (the content pipeline uses it).
 """
 import glob
@@ -50,6 +51,8 @@ def main() -> None:
     drafts = "--include-draft" in sys.argv
     want = set(a for a in sys.argv[1:] if a != "--include-draft")
     total = 0
+    known = {l for l in (ROOT / "scripts" / "bank-dupes-known.txt").read_text().splitlines() if l and not l.startswith("#")}
+    seen_known = set()
     for f in sorted(glob.glob(str(ROOT / "bank" / "*" / "*.md"))):
         text = pathlib.Path(f).read_text()
         cid = re.search(r"^id: ([^ ]+)", text, re.M)
@@ -67,9 +70,17 @@ def main() -> None:
             for s in stripped(name, tails):
                 other = owner.get(s)
                 if other and other != name:
-                    print(f"{cid.group(1)}: '{name}' duplicates '{other}'")
+                    line = f"{cid.group(1)}: '{name}' duplicates '{other}'"
+                    if line in known:
+                        seen_known.add(line)
+                        continue
+                    print(line)
                     total += 1
-    print(f"{total} likely duplicates")
+    print(f"{total} likely duplicates ({len(seen_known)} known distinct pairs skipped, scripts/bank-dupes-known.txt)")
+    # A known pair that is no longer flagged is stale (an entry was renamed or removed). Only a full run can tell.
+    stale = sorted(known - seen_known) if not want and not drafts else []
+    if stale:
+        sys.exit("stale lines in scripts/bank-dupes-known.txt (no longer flagged, remove them):\n" + "\n".join(stale))
 
 
 if __name__ == "__main__":

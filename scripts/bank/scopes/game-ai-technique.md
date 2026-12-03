@@ -24,6 +24,7 @@ A named technique, algorithm, architecture or framework for making a non-player 
 - Generic words that are not a technique: "AI", "bot", "NPC", "enemy", "pathfinding" alone, "state machine" alone (FSM is the name).
 - Game engines and tools as products (Unity, Godot, Unreal): only their named features count.
 - Chess engines and Go programs as products (Stockfish, AlphaGo): the technique counts, not the program.
+- General machine-learning and search algorithms that the game-AI literature does not name as its own (Kalman filter, policy gradient, breadth-first search, hidden Markov model): a general method counts only when it is listed under Sub-kinds or a game-AI source names it as a game technique (owner, 2026-12-03).
 
 ## Examples
 - off-by-one: A*, minimax, flocking, Q-learning, finite state machine

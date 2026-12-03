@@ -34,6 +34,12 @@ HOSTS = {
     "docs.python.org", "en.cppreference.com", "www.postgresql.org", "git-scm.com", "kubernetes.io", "docs.oracle.com",
     "github.com", "www.gnu.org", "docs.rs", "doc.rust-lang.org", "go.dev", "pkg.go.dev", "www.sqlite.org",
     "spdx.org", "opensource.org", "csrc.nist.gov", "www.iana.org", "riscv.org", "www.khronos.org",
+    # Owner-approved 2026-12-03: the 27 hosts that carried 1,512 of the 2,498 links left out for review.
+    "crates.io", "www.freedesktop.org", "refactoring.com", "proj.org", "martinfowler.com", "portswigger.net",
+    "llvm.org", "hackage.haskell.org", "www.secg.org", "metacpan.org", "owasp.org", "pytorch.org",
+    "prng.di.unimi.it", "gameprogrammingpatterns.com", "dev.mysql.com", "clang.llvm.org", "www.mathworks.com",
+    "arxiv.org", "safecurves.cr.yp.to", "www.w3.org", "www.spec.org", "www.erlang.org", "valgrind.org",
+    "parquet.apache.org", "mariadb.com", "hexdocs.pm", "gitlab.gnome.org",
 }
 
 
@@ -112,7 +118,9 @@ def main() -> None:
         if unknown:
             raise SystemExit(f"{cid}: proposed links for answers not in the bank: {sorted(unknown)[:5]}")
         props[cid] = p
-    urls = {u for p in props.values() for u in [p.get("prompt"), *p["answers"].values()] if u} - set(cache)
+    # A cached "review" verdict means "host not allowed, never fetched": it expires when its host joins HOSTS.
+    settled = {u for u, v in cache.items() if not (v.startswith("review") and urllib.parse.urlsplit(u).netloc in HOSTS)}
+    urls = {u for p in props.values() for u in [p.get("prompt"), *p["answers"].values()] if u} - settled
     wiki = sorted(u for u in urls if urllib.parse.urlsplit(u).netloc == "en.wikipedia.org" and urllib.parse.urlsplit(u).path.startswith("/wiki/") and "Special:" not in u)
     for i in range(0, len(wiki), 50):
         cache.update(check_wikipedia_batch(wiki[i : i + 50]))
