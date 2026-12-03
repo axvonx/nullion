@@ -4,7 +4,7 @@ import { MotionType } from '../render/motion';
 import { ent, type EntityDef } from '../render/v4/kit';
 import { litho } from './litho';
 import { ringMinus3 } from './ring-3';
-import { R, disc, fill, frame, mod, rect, ring } from './shared/draw-kit';
+import { R, disc, fill, frame, rect, ring } from './shared/draw-kit';
 import { aby, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -137,50 +137,45 @@ export const bandgap: LayerArt = {
     entities();
   },
   setpiece: {
-    base: ({ ctx, t, W, cx, top, bot, cy }) => {
-      // Full-bleed Twin Energy-Band Horizon + tall bold quantum potential barrier + evanescent exponential decay wave tunneling into bright electron orbs!
-      rect(ctx, 0, top + 8, W, 24, '#555555');
-      rect(ctx, 0, top + 32, W, 2, '#aaaaaa');
-      rect(ctx, 0, bot - 32, W, 24, '#555555');
-      rect(ctx, 0, bot - 34, W, 2, '#aaaaaa');
-      // Tall, bold central quantum potential barrier wall spanning the forbidden gap
-      const bw = 22;
-      const bTop = top + 28;
-      const bH = Math.max(30, bot - 56 - top);
-      rect(ctx, cx - R(bw / 2), bTop, bw, bH, '#555555');
-      frame(ctx, cx - R(bw / 2), bTop, bw, bH, '#ffffff');
-      for (let hy = bTop + 6; hy < bTop + bH - 4; hy += 8) {
-        rect(ctx, cx - R(bw / 2) + 3, hy, bw - 6, 1, '#aaaaaa');
+    base: ({ ctx, t, W, cx, top, bot }) => {
+      // Tunnelling you can stand next to: a scanning tunnelling microscope. A frame on a damped table holds a piezo
+      // tube whose tip scans a row of atoms. One motion (S3): the tip scanning. Mid and dark tones only (S2).
+      const tableY = bot - 22;
+      rect(ctx, 20, tableY, W - 40, 6, '#555555');
+      rect(ctx, 20, tableY, W - 40, 1, '#aaaaaa');
+      // Damping springs under the table.
+      for (const x of [40, W - 48]) {
+        for (let y = tableY + 6; y < bot - 6; y += 3) rect(ctx, x + ((y >> 1) % 2 ? 0 : 3), y, 6, 1, '#555555');
+        rect(ctx, x - 4, bot - 6, 14, 3, '#555555');
       }
-      // Incident wave (left, large amplitude) -> evanescent exponential decay inside barrier -> transmitted wave (right, smaller amplitude)
-      for (let x = 4; x < W - 4; x += 2) {
-        let amp = 18;
-        if (x >= cx - R(bw / 2) && x <= cx + R(bw / 2)) {
-          const frac = (x - (cx - R(bw / 2))) / bw;
-          amp = 18 * Math.exp(-frac * 1.9);
-        } else if (x > cx + R(bw / 2)) {
-          amp = 5;
-        }
-        const wy = cy + R(Math.sin(x * 0.1 - t * 2.8) * amp);
-        rect(ctx, x, wy, 2, 2, x > cx + R(bw / 2) ? '#ffffff' : '#aaaaaa');
+      // The sample: a slab with a row of atoms on it.
+      const sw = Math.min(W - 120, 220);
+      const sx = cx - R(sw / 2);
+      const sy = tableY - 10;
+      rect(ctx, sx, sy, sw, 10, '#555555');
+      frame(ctx, sx, sy, sw, 10, '#aaaaaa');
+      for (let x = sx + 6; x < sx + sw - 4; x += 10) {
+        disc(ctx, x, sy - 3, 4, '#555555');
+        ring(ctx, x, sy - 3, 4, '#aaaaaa');
       }
-      // Bright tunneled electron orbs emerging on the far right side of the barrier
-      for (let k = 0; k < 2; k++) {
-        const q = mod(t * (0.34 + k * 0.12) + k * 0.5, 1);
-        const ex = cx + R(bw / 2) + 8 + R(q * (W - (cx + R(bw / 2) + 20)));
-        const ey = cy + (k === 0 ? -12 : 12);
-        disc(ctx, ex, ey, 3, '#ffffff');
-        ring(ctx, ex, ey, 5, '#aaaaaa');
+      // The frame: two posts and a crossbeam; the piezo tube hangs from a carriage on the beam.
+      const beamY = R(top + (tableY - top) * 0.25);
+      for (const x of [sx - 14, sx + sw + 8]) {
+        rect(ctx, x, beamY, 6, tableY - beamY, '#555555');
+        rect(ctx, x, beamY, 1, tableY - beamY, '#aaaaaa');
       }
-    },
-    detail: ({ ctx, t, W, top, bot }) => {
-      for (let k = 0; k < 6; k++) {
-        const x = mod(t * (14 + k * 3) + k * 61, W);
-        rect(ctx, x, top + 18 + (k % 2) * 6, 2, 2, '#ffffff');
-        rect(ctx, W - x, bot - 22 - (k % 2) * 6, 2, 2, '#aaaaaa');
-      }
+      rect(ctx, sx - 14, beamY - 6, sw + 28, 6, '#555555');
+      rect(ctx, sx - 14, beamY - 6, sw + 28, 1, '#aaaaaa');
+      const tipX = R(cx + Math.sin(t * 0.3) * (sw / 2 - 12));
+      rect(ctx, tipX - 8, beamY, 16, 8, '#555555');
+      frame(ctx, tipX - 8, beamY, 16, 8, '#aaaaaa');
+      const tubeBot = sy - 14;
+      rect(ctx, tipX - 4, beamY + 8, 8, tubeBot - beamY - 8, '#555555');
+      for (let y = beamY + 12; y < tubeBot - 4; y += 8) rect(ctx, tipX - 4, y, 8, 1, '#aaaaaa');
+      for (let r = 0; r < 6; r++) rect(ctx, tipX - 3 + R(r / 2), tubeBot + r, 6 - r, 1, '#aaaaaa');
     },
   },
+
   critters: {
     motions: [MotionType.Float, MotionType.Grid],
     count: 3,

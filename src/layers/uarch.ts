@@ -3,7 +3,7 @@ import { prows, vis } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import type { EntityDef } from '../render/v4/kit';
 import { drivers } from './drivers';
-import { fill, frame, line, mod, rect } from './shared/draw-kit';
+import { R, disc, fill, frame, mod, rect } from './shared/draw-kit';
 import { bpr, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -150,65 +150,70 @@ export const uarch: LayerArt = {
     entities();
   },
   setpiece: {
-    base: ({ ctx, t, W, cx, cy }) => {
-      // Full-bleed Giant Iconic ALU Chevron (V-notched trapezoid) centerpiece + bold parallel pipeline lanes + flickering mispredict branch!
-      const aluX = cx - 24;
-      // Bold parallel operand pipeline lanes feeding into the ALU's upper and lower jaws
-      for (const dy of [-22, -16, 16, 22]) {
-        rect(ctx, 8, cy + dy, Math.max(12, aluX - 8), 2, Math.abs(dy) === 22 ? '#aaaaaa' : '#555555');
+    base: ({ ctx, t, W, cy, bot }) => {
+      // The pipeline as an assembly line: five machine stations (fetch, decode, execute, memory, write-back) over a
+      // conveyor on legs, each a different machine: a hopper, a sorter, a press, a rack of bins, a stamper. One motion
+      // (S3): instruction blocks riding the belt. Mid and dark tones only (S2).
+      const beltY = cy + 18;
+      const x0 = 18;
+      const x1 = W - 18;
+      rect(ctx, x0, beltY, x1 - x0, 6, '#555555');
+      rect(ctx, x0, beltY, x1 - x0, 1, '#aaaaaa');
+      for (let x = x0 + 4; x < x1; x += 24) {
+        rect(ctx, x, beltY + 6, 3, bot - 8 - (beltY + 6), '#555555');
+        rect(ctx, x - 3, bot - 8, 9, 3, '#555555');
       }
-      // Giant iconic V-notched ALU trapezoid silhouette
-      const aluW = 54;
-      const aluH = 44;
-      for (let i = 0; i < aluW; i++) {
-        const yTop = cy - aluH + Math.floor((i * 18) / aluW);
-        const yBot = cy + aluH - Math.floor((i * 18) / aluW);
-        rect(ctx, aluX + i, yTop, 1, yBot - yTop, '#000000');
+      for (const ex of [x0, x1]) disc(ctx, ex, beltY + 3, 4, '#555555');
+      // Blocks on the belt, evenly spaced, moving right.
+      const gap = 30;
+      const off = mod(t * 9, gap);
+      for (let x = x0 + off; x < x1 - 8; x += gap) {
+        rect(ctx, R(x), beltY - 6, 8, 6, '#555555');
+        frame(ctx, R(x), beltY - 6, 8, 6, '#aaaaaa');
       }
-      // Cut the iconic V-notch on the left edge of the ALU
-      for (let d = 0; d < 14; d++) {
-        rect(ctx, aluX, cy - 14 + d, d, 1, '#000000');
-        rect(ctx, aluX, cy + 14 - d, d, 1, '#000000');
-      }
-      // Bold 2px ALU outline
-      for (let t0 = 0; t0 < 2; t0++) {
-        line(ctx, aluX, cy - aluH + t0, aluX + aluW, cy - 26 + t0, '#ffffff');
-        line(ctx, aluX, cy + aluH - t0, aluX + aluW, cy + 26 - t0, '#ffffff');
-        rect(ctx, aluX + aluW - t0, cy - 26, 1, 52, '#ffffff');
-        rect(ctx, aluX + t0, cy - aluH, 1, 30, '#ffffff');
-        rect(ctx, aluX + t0, cy + 14, 1, 30, '#ffffff');
-        line(ctx, aluX, cy - 14 + t0, aluX + 14, cy + t0, '#aaaaaa');
-        line(ctx, aluX, cy + 14 - t0, aluX + 14, cy - t0, '#aaaaaa');
-      }
-      // Taken branch (upper right, bright solid with moving μop pulses)
-      const outX = aluX + aluW;
-      for (let d = 0; d < 2; d++) line(ctx, outX, cy - 10 + d, W - 18, cy - 48 + d, '#ffffff');
-      const uq = mod(t * 0.7, 1);
-      rect(ctx, outX + (W - 18 - outX) * uq - 2, cy - 10 - 38 * uq - 2, 5, 5, '#ffffff');
-      frame(ctx, W - 44, cy - 58, 30, 20, '#ffffff');
-      rect(ctx, W - 38, cy - 50, 18, 3, '#aaaaaa');
-      // Larger, clearer flickering mispredict ghost branch (lower right)
-      const alive = mod(t * 0.42, 1) < 0.72;
-      if (alive) {
-        for (let s = 0; s < 14; s++) {
-          if (s % 2 === 0) {
-            const q = s / 14;
-            rect(ctx, outX + (W - 44 - outX) * q, cy + 10 + 34 * q, 5, 2, '#aaaaaa');
+      // The five stations.
+      const n = 5;
+      for (let i = 0; i < n; i++) {
+        const sx = R(x0 + ((i + 0.5) * (x1 - x0)) / n);
+        const sy = beltY - 52;
+        // A gantry over the belt.
+        rect(ctx, sx - 16, sy, 2, 44, '#555555');
+        rect(ctx, sx + 14, sy, 2, 44, '#555555');
+        rect(ctx, sx - 18, sy, 36, 4, '#555555');
+        rect(ctx, sx - 18, sy, 36, 1, '#aaaaaa');
+        if (i === 0) {
+          // Fetch: a hopper funnel.
+          for (let r = 0; r < 12; r++) rect(ctx, sx - 12 + r / 2, sy + 4 + r, 24 - r, 1, r === 0 ? '#aaaaaa' : '#555555');
+          rect(ctx, sx - 3, sy + 16, 6, 10, '#555555');
+        } else if (i === 1) {
+          // Decode: a sorter with three chutes.
+          rect(ctx, sx - 12, sy + 4, 24, 10, '#555555');
+          frame(ctx, sx - 12, sy + 4, 24, 10, '#aaaaaa');
+          for (let k = -1; k <= 1; k++) rect(ctx, sx + k * 8 - 1, sy + 14, 3, 10 + Math.abs(k) * 4, '#555555');
+        } else if (i === 2) {
+          // Execute: a press with a ram.
+          rect(ctx, sx - 10, sy + 4, 20, 12, '#555555');
+          frame(ctx, sx - 10, sy + 4, 20, 12, '#aaaaaa');
+          rect(ctx, sx - 2, sy + 16, 4, 14, '#aaaaaa');
+          rect(ctx, sx - 7, sy + 30, 14, 4, '#555555');
+        } else if (i === 3) {
+          // Memory: a rack of bins.
+          for (let k = 0; k < 3; k++) {
+            rect(ctx, sx - 12, sy + 6 + k * 9, 24, 7, '#555555');
+            rect(ctx, sx - 10, sy + 8 + k * 9, 4, 3, '#000000');
+            rect(ctx, sx + 6, sy + 8 + k * 9, 4, 3, '#000000');
           }
+        } else {
+          // Write-back: a stamper over the belt.
+          rect(ctx, sx - 8, sy + 4, 16, 8, '#555555');
+          rect(ctx, sx - 1, sy + 12, 2, 18, '#555555');
+          rect(ctx, sx - 6, sy + 30, 12, 6, '#555555');
+          frame(ctx, sx - 6, sy + 30, 12, 6, '#aaaaaa');
         }
-        frame(ctx, W - 44, cy + 36, 30, 20, '#aaaaaa');
-        line(ctx, W - 40, cy + 40, W - 18, cy + 52, '#555555');
-        line(ctx, W - 18, cy + 40, W - 40, cy + 52, '#555555');
       }
-    },
-    detail: ({ ctx, t, cx, bot, cy }) => {
-      for (let k = 0; k < 5; k++) {
-        const x = 12 + mod(t * 30 + k * 40, Math.max(40, cx - 40));
-        rect(ctx, x, cy - 1, 3, 3, '#ffffff');
-      }
-      for (let k = 0; k < 8; k++) rect(ctx, 14 + k * 6, bot - 18, 4, 8, k < Math.floor(mod(t * 3, 9)) ? '#aaaaaa' : '#555555');
     },
   },
+
   critters: {
     motions: [MotionType.Zip, MotionType.Mirror],
     count: 3,

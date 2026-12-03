@@ -1,9 +1,9 @@
 /** Layer `bytecode`: Parsed syntax trees and virtual instructions before execution. */
-import { SEAM_H, vgrad, vis } from '../render/art-common';
+import { SEAM_H, hash, vgrad, vis } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef } from '../render/v4/kit';
 import { runtime } from './runtime';
-import { fill, frame, line, mod, rect } from './shared/draw-kit';
+import { R, TAU, disc, fill, frame, line, mod, rect, ring } from './shared/draw-kit';
 import { byc, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -173,59 +173,62 @@ export const bytecode: LayerArt = {
     entities();
   },
   setpiece: {
-    base: ({ ctx, t, W, cx, top, bot, H }) => {
-      // Full-bleed World-Tree Abstract Syntax Canopy + sprocketed tape columns + diamond branches vs rounded leaf pills!
-      for (const sx of [10, W - 26]) {
-        rect(ctx, sx, top + 6, 16, H - 12, '#1a1a44');
-        frame(ctx, sx, top + 6, 16, H - 12, '#333366');
-        const off = Math.floor(t * 6) % 6;
-        for (let y = top + 10 + off; y < bot - 10; y += 6) {
-          // Film-style sprocket holes on both edges of the bytecode tape
-          rect(ctx, sx + 1, y, 2, 2, '#000033');
-          rect(ctx, sx + 13, y, 2, 2, '#000033');
-          rect(ctx, sx + 4, y, 8, 2, y % 12 === 0 ? '#ffcc33' : '#666699');
-        }
+    base: ({ ctx, t, W, cx, top, bot }) => {
+      // A punched-tape reader: bytecode is a tape. Two reels on stands feed the tape through the reader cabinet. One
+      // motion (S3): the tape advancing, the reels turning with it. Mid and dark tones only (S2).
+      const reelR = Math.max(18, Math.min(34, R((bot - top) * 0.2)));
+      const ry = R(top + (bot - top) * 0.42);
+      const lx = R(W * 0.18);
+      const rx = R(W * 0.82);
+      const tapeY = ry + reelR - 7;
+      for (const x of [lx, rx]) {
+        rect(ctx, x - 3, ry, 6, bot - 10 - ry, '#333366');
+        rect(ctx, x - 16, bot - 10, 32, 4, '#333366');
+        rect(ctx, x - 16, bot - 10, 32, 1, '#666699');
       }
-      // Central colossal AST trunk & multi-tier boughs spanning the whole band
-      rect(ctx, cx - 3, top + 14, 6, H - 24, '#333366');
-      rect(ctx, cx - 16, top + 4, 32, 12, '#666699');
-      rect(ctx, cx - 12, top + 7, 24, 6, '#ffcc33');
-      const tiers = 4;
-      for (let r = 0; r < tiers; r++) {
-        const y0 = top + 24 + r * Math.floor((H - 44) / tiers);
-        const y1 = y0 + 26;
-        const spread = Math.min(W * 0.36, 46 + r * 28);
-        for (const side of [-1, 1]) {
-          const bx = cx + side * spread;
-          line(ctx, cx, y0, bx, y1, '#333366');
-          line(ctx, cx, y0 + 1, bx, y1 + 1, '#666699');
-          // Diamond-shaped branch operator node
-          for (let d = 0; d <= 7; d++) {
-            rect(ctx, bx - d, y1 - 7 + d, d * 2 + 1, 1, '#333366');
-            rect(ctx, bx - d, y1 + 7 - d, d * 2 + 1, 1, '#333366');
-          }
-          line(ctx, bx, y1 - 7, bx + 7, y1, '#9999cc');
-          line(ctx, bx + 7, y1, bx, y1 + 7, '#9999cc');
-          line(ctx, bx, y1 + 7, bx - 7, y1, '#9999cc');
-          line(ctx, bx - 7, y1, bx, y1 - 7, '#9999cc');
-          rect(ctx, bx - 1, y1 - 1, 3, 3, '#ffcc33');
-          // Rounded pill leaf literal node
-          line(ctx, bx, y1 + 7, bx + side * 14, y1 + 17, '#333366');
-          const lx = bx + side * 14;
-          const ly = y1 + 15;
-          rect(ctx, lx - 5, ly, 10, 6, '#336666');
-          rect(ctx, lx - 6, ly + 1, 12, 4, '#66cc99');
-          rect(ctx, lx - 4, ly + 2, 8, 2, '#99ffcc');
-          // Cascading token pulse
-          const q = mod(t * 0.5 + r * 0.21 + (side > 0 ? 0.35 : 0), 1);
-          rect(ctx, cx + side * spread * q - 2, y0 + (y1 - y0) * q - 1, 4, 3, '#ffcc33');
-        }
+      // The tape: three tracks, a small sprocket hole in the middle, bit holes scrolling right to left.
+      const pitch = 5;
+      const shift = t * 10;
+      const off = mod(shift, pitch);
+      const first = Math.floor(shift / pitch);
+      rect(ctx, lx, tapeY, rx - lx, 7, '#666699');
+      rect(ctx, lx, tapeY, rx - lx, 1, '#9999cc');
+      for (let k = 0; lx + k * pitch - off < rx; k++) {
+        const x = R(lx + k * pitch - off);
+        if (x < lx) continue;
+        const bits = hash((first + k) * 7 + 3);
+        if (bits > 0.45) rect(ctx, x, tapeY + 1, 2, 2, '#1a1a44');
+        rect(ctx, x, tapeY + 3, 1, 1, '#333366');
+        if (hash((first + k) * 13 + 1) > 0.5) rect(ctx, x, tapeY + 5, 2, 2, '#1a1a44');
       }
-    },
-    detail: ({ fall }) => {
-      fall(8, 14, 3, '#ffcc33');
+      // Reels: a tape pack, a hub and three spokes turning with the tape.
+      for (const x of [lx, rx]) {
+        disc(ctx, x, ry, reelR, '#1a1a44');
+        ring(ctx, x, ry, reelR, '#666699');
+        disc(ctx, x, ry, reelR - 7, '#333366');
+        ring(ctx, x, ry, reelR - 7, '#666699');
+        const a = -t * (10 / reelR);
+        for (let k = 0; k < 3; k++) {
+          const ang = a + (k * TAU) / 3;
+          line(ctx, x, ry, x + Math.cos(ang) * (reelR - 9), ry + Math.sin(ang) * (reelR - 9), '#1a1a44');
+        }
+        disc(ctx, x, ry, 4, '#666699');
+      }
+      // The reader cabinet the tape runs through, on feet, with a read head over the tape and a row of still lamps.
+      const cw = 56;
+      const cyTop = tapeY - 34;
+      rect(ctx, cx - cw / 2, cyTop, cw, 34, '#333366');
+      frame(ctx, cx - cw / 2, cyTop, cw, 34, '#666699');
+      rect(ctx, cx - cw / 2, tapeY + 7, cw, 24, '#333366');
+      frame(ctx, cx - cw / 2, tapeY + 7, cw, 24, '#666699');
+      rect(ctx, cx - 4, tapeY - 3, 8, 3, '#9999cc');
+      for (let k = 0; k < 5; k++) rect(ctx, cx - 18 + k * 8, cyTop + 8, 4, 3, hash(k * 5 + 2) > 0.5 ? '#996633' : '#1a1a44');
+      rect(ctx, cx - 20, cyTop + 18, 40, 8, '#1a1a44');
+      rect(ctx, cx - cw / 2 + 3, tapeY + 31, 6, 4, '#333366');
+      rect(ctx, cx + cw / 2 - 9, tapeY + 31, 6, 4, '#333366');
     },
   },
+
   critters: {
     motions: [MotionType.Hop, MotionType.Perch],
     count: 3,

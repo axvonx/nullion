@@ -139,7 +139,9 @@ export const meMinixUser: LayerArt = {
   },
   setpiece: {
     base: ({ ctx, t, W, cx, cy, H }) => {
-      // Full-bleed Miniature City-in-a-Chip + tiny amber antenna spire & miniature monorail inside the chip cavity!
+      // A city in a chip: MINIX's userspace, a whole little town inside the ME's package, seen through the open lid.
+      // Towers with rooftops (spires, stepped tops, water tanks), lit windows and a monorail. One motion (S3): the
+      // monorail. Mid and dark tones only (S2).
       const cw = Math.min(220, W - 44);
       const ch = Math.min(120, H - 36);
       const rx = cx - R(cw / 2);
@@ -156,30 +158,37 @@ export const meMinixUser: LayerArt = {
       frame(ctx, rx, ry, cw, ch, '#aaaaaa');
       frame(ctx, rx + 4, ry + 4, cw - 8, ch - 8, '#555555');
       const base = ry + ch - 8;
-      for (let x = rx + 10; x < rx + cw - 14; x += 9) {
-        const th = 16 + Math.floor(hash(x * 19 + 5) * (ch - 36));
-        rect(ctx, x, base - th, 7, th, '#555555');
-        rect(ctx, x, base - th, 7, 1, '#aaaaaa');
-        if (hash(x * 7) > 0.35) rect(ctx, x + 2, base - th + 4, 2, 2, '#ffffff');
-        if (hash(x * 13) > 0.5) rect(ctx, x + 2, base - th + 10, 2, 2, '#aaaaaa');
+      let x = rx + 10;
+      let k = 0;
+      while (x < rx + cw - 16) {
+        const bw = 8 + Math.floor(hash(k * 29 + 4) * 3) * 3;
+        const th = 14 + Math.floor(hash(k * 19 + 5) * (ch - 44));
+        const top0 = base - th;
+        rect(ctx, x, top0, bw, th, '#555555');
+        rect(ctx, x, top0, 1, th, '#aaaaaa');
+        // Windows in a grid, some lit.
+        for (let wy = top0 + 3; wy < base - 3; wy += 4)
+          for (let wx = x + 2; wx < x + bw - 1; wx += 3) if (hash(wx * 7 + wy * 3) > 0.62) rect(ctx, wx, wy, 1, 2, '#aaaaaa');
+        // A rooftop: a spire, a stepped crown or a water tank.
+        const roof = k % 3;
+        if (roof === 0) rect(ctx, x + R(bw / 2), top0 - 6, 1, 6, '#aaaaaa');
+        else if (roof === 1) rect(ctx, x + 2, top0 - 3, bw - 4, 3, '#555555');
+        else {
+          rect(ctx, x + 2, top0 - 5, 4, 4, '#555555');
+          rect(ctx, x + 2, top0 - 1, 1, 1, '#aaaaaa');
+          rect(ctx, x + 5, top0 - 1, 1, 1, '#aaaaaa');
+        }
+        x += bw + 2;
+        k++;
       }
-      // Central miniature PID-1 amber antenna spire inside the chip cavity
-      rect(ctx, cx - 6, base - (ch - 26), 12, ch - 26, '#555555');
-      rect(ctx, cx - 6, base - (ch - 26), 12, 2, '#aaaaaa');
-      rect(ctx, cx - 1, ry + 10, 2, 16, '#aaaaaa');
-      if (Math.floor(t * 2) % 2 === 0) rect(ctx, cx - 2, ry + 8, 4, 3, '#ffffff');
-      // Miniature elevated monorail zipping across the chip's tiny skyline
-      const mRailY = base - 14;
+      const mRailY = base - 12;
       rect(ctx, rx + 8, mRailY, cw - 16, 1, '#aaaaaa');
-      const mTrainX = rx + 10 + Math.floor(mod(t * 26, Math.max(20, cw - 34)));
-      rect(ctx, mTrainX, mRailY - 3, 12, 3, '#ffffff');
-    },
-    detail: ({ ctx, t, W, bot }) => {
-      // Scrolling dot-matrix ticker across the bottom of the chip cavity.
-      const off = Math.floor(t * 8) % 6;
-      for (let x = 24 - off; x < W - 24; x += 6) if (hash(x + off * 0) > 0.4) rect(ctx, x, bot - 8, 3, 3, '#aaaaaa');
+      const mTrainX = rx + 10 + Math.floor(mod(t * 14, Math.max(20, cw - 34)));
+      rect(ctx, mTrainX, mRailY - 3, 12, 3, '#aaaaaa');
+      rect(ctx, mTrainX + 2, mRailY - 2, 8, 1, '#555555');
     },
   },
+
   critters: {
     motions: [MotionType.Patrol, MotionType.Perch],
     count: 4,

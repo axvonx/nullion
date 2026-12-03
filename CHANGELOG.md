@@ -7,6 +7,10 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Setpieces, Endless diagrams become machines:** AST & Bytecode is a punched-tape reader; JIT's crucible is a
+  vessel pouring into ingot moulds; the MINIX userspace chip holds a real little city; the MINIX microkernel is a
+  pneumatic-tube exchange; Microarchitecture is an assembly line; RTL is a breadboard of logic chips; Bandgap is a
+  scanning tunnelling microscope. Each has at most one slow motion and no brightest tone.
 - **Setpieces, Daily redraws:** Ring −1's two guest windows (with skylines that read as bar charts) are now two
   mirrored server racks, and only the hypervisor's eye moves; Runtime's heap cavern has a catwalk of memory blocks
   with freed gaps and a bigger compactor, and only the crane moves; Application's wallpaper keeps its drifting

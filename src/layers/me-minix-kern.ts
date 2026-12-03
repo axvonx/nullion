@@ -4,7 +4,7 @@ import { MotionType } from '../render/motion';
 import type { EntityDef } from '../render/v4/kit';
 import { kernel } from './kernel';
 import { meMinixUser } from './me-minix-user';
-import { R, TAU, disc, fill, frame, line, mod, px, rect, ring } from './shared/draw-kit';
+import { R, fill, frame, mod, rect, ring } from './shared/draw-kit';
 import { amb, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -143,58 +143,73 @@ export const meMinixKern: LayerArt = {
     entities();
   },
   setpiece: {
-    base: ({ ctx, t, W, cx, cy, H }) => {
-      // Full-bleed Radial IPC Star-Hub: chunky pneumatic ring-switch hub + 12 satellite servers with distinct tiny server icons (disk, clock, net, tty)!
-      disc(ctx, cx, cy, 32, '#000000');
-      ring(ctx, cx, cy, 32, '#aaaaaa');
-      ring(ctx, cx, cy, 30, '#555555');
-      ring(ctx, cx, cy, 24, '#ffffff');
-      ring(ctx, cx, cy, 22, '#aaaaaa');
-      disc(ctx, cx, cy, 10, '#555555');
-      ring(ctx, cx, cy, 10, '#ffffff');
-      disc(ctx, cx, cy, 4, '#ffffff');
-      const rx = Math.min(W * 0.44, 145);
-      const ry = Math.min(H * 0.42, 74);
-      for (let k = 0; k < 12; k++) {
-        const a = (k * TAU) / 12;
-        const ex = R(cx + Math.cos(a) * rx);
-        const ey = R(cy + Math.sin(a) * ry);
-        line(ctx, cx + Math.cos(a) * 32, cy + Math.sin(a) * 32, ex, ey, '#555555');
-        rect(ctx, ex - 7, ey - 7, 14, 14, '#000000');
-        frame(ctx, ex - 7, ey - 7, 14, 14, '#aaaaaa');
-        // Distinct tiny server glyph per satellite: disk (0), clock (1), net (2), tty (3)
-        const kind = k % 4;
-        if (kind === 0) {
-          // Disk platter
-          disc(ctx, ex, ey, 4, '#555555');
-          ring(ctx, ex, ey, 4, '#ffffff');
-          px(ctx, ex, ey, '#ffffff');
-        } else if (kind === 1) {
-          // Clock face + hands
-          ring(ctx, ex, ey, 4, '#aaaaaa');
-          rect(ctx, ex, ey - 3, 1, 3, '#ffffff');
-          rect(ctx, ex, ey, 3, 1, '#ffffff');
-        } else if (kind === 2) {
-          // Net packet diamonds
-          rect(ctx, ex - 4, ey, 9, 1, '#aaaaaa');
-          rect(ctx, ex - 2, ey - 2, 5, 5, '#ffffff');
-          rect(ctx, ex - 1, ey - 1, 3, 3, '#000000');
-        } else {
-          // TTY prompt `>_`
-          line(ctx, ex - 4, ey - 2, ex - 1, ey, '#ffffff');
-          line(ctx, ex - 4, ey + 2, ex - 1, ey, '#ffffff');
-          rect(ctx, ex + 1, ey + 2, 3, 1, '#aaaaaa');
+    base: ({ ctx, t, W, cx, cy, top, bot }) => {
+      // The microkernel as a pneumatic-tube exchange: every message between servers goes through the hub. A drum hub
+      // in the middle, six stations (cabinets with a tube mouth) on the side walls, tubes with collars between them.
+      // One motion (S3): a capsule travelling from the hub to one station at a time. Mid and dark tones only (S2).
+      const hubW = 40;
+      const hubH = 52;
+      rect(ctx, cx - hubW / 2, cy - hubH / 2, hubW, hubH, '#555555');
+      frame(ctx, cx - hubW / 2, cy - hubH / 2, hubW, hubH, '#aaaaaa');
+      for (let y = cy - hubH / 2 + 8; y < cy + hubH / 2 - 4; y += 10) rect(ctx, cx - hubW / 2, y, hubW, 2, '#000000');
+      rect(ctx, cx - 6, cy - 6, 12, 12, '#000000');
+      ring(ctx, cx, cy, 5, '#aaaaaa');
+      rect(ctx, cx - hubW / 2 - 4, cy + hubH / 2, hubW + 8, 4, '#555555');
+      // Stations: three on each wall, each a cabinet with a door and a tube mouth facing the hub.
+      const span = Math.max(60, bot - top - 40);
+      const stations: [number, number, number][] = [];
+      for (const side of [-1, 1] as const) {
+        const sx = side < 0 ? 16 : W - 40;
+        for (let i = 0; i < 3; i++) {
+          const sy = R(top + 20 + (i * span) / 3);
+          rect(ctx, sx, sy, 24, 22, '#555555');
+          frame(ctx, sx, sy, 24, 22, '#aaaaaa');
+          rect(ctx, sx + 4, sy + 6, 10, 12, '#000000');
+          rect(ctx, sx + 11, sy + 12, 2, 2, '#aaaaaa');
+          stations.push([side, side < 0 ? sx + 24 : sx, sy + 4]);
         }
-        const q = mod(t * (0.45 + (k % 3) * 0.12) + k * 0.09, 1);
-        rect(ctx, cx + Math.cos(a) * (32 + q * (rx - 36)) - 1, cy + Math.sin(a) * (32 + q * (ry - 36)) - 1, 3, 3, '#ffffff');
       }
-    },
-    detail: ({ ctx, t, cx, cy }) => {
-      const a = t * 1.4;
-      rect(ctx, cx + Math.cos(a) * 36 - 2, cy + Math.sin(a) * 36 - 2, 4, 4, '#ffffff');
-      rect(ctx, cx + Math.cos(a + Math.PI) * 36 - 2, cy + Math.sin(a + Math.PI) * 36 - 2, 4, 4, '#aaaaaa');
+      // Tubes: out of the hub's side, along at the station's height, into its mouth; a collar every 14 px.
+      const tube = (x0: number, x1: number, yh: number, side: number) => {
+        const hx = cx + side * (hubW / 2);
+        const midX = R((hx + x0) / 2);
+        rect(ctx, Math.min(hx, midX), cy - 2, Math.abs(midX - hx), 4, '#555555');
+        rect(ctx, midX - 2, Math.min(cy, yh) - 2, 4, Math.abs(yh - cy) + 4, '#555555');
+        rect(ctx, Math.min(midX, x1), yh - 2, Math.abs(x1 - midX), 4, '#555555');
+        for (let x = Math.min(midX, x1) + 6; x < Math.max(midX, x1); x += 14) rect(ctx, x, yh - 3, 2, 6, '#aaaaaa');
+        return midX;
+      };
+      const mids = stations.map(([side, mouthX, yh]) => tube(mouthX, mouthX, yh + 7, side));
+      // The capsule: hub to station, one station after another.
+      const cycle = 6;
+      const step = mod(t * 0.35, cycle);
+      const which = Math.floor(step);
+      const q = step - which;
+      const [side, mouthX, yh0] = stations[which]!;
+      const yh = yh0 + 7;
+      const hx = cx + side * (hubW / 2);
+      const midX = mids[which]!;
+      const leg1 = Math.abs(midX - hx);
+      const leg2 = Math.abs(yh - cy);
+      const leg3 = Math.abs(mouthX - midX);
+      let d = q * (leg1 + leg2 + leg3);
+      let px0: number;
+      let py0: number;
+      if (d < leg1) {
+        px0 = hx + Math.sign(midX - hx) * d;
+        py0 = cy;
+      } else if ((d -= leg1) < leg2) {
+        px0 = midX;
+        py0 = cy + Math.sign(yh - cy) * d;
+      } else {
+        d -= leg2;
+        px0 = midX + Math.sign(mouthX - midX) * d;
+        py0 = yh;
+      }
+      rect(ctx, R(px0) - 2, R(py0) - 1, 5, 3, '#aaaaaa');
     },
   },
+
   critters: {
     motions: [MotionType.Zip],
     count: 3,

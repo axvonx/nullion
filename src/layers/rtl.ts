@@ -2,7 +2,7 @@
 import { prows, vis } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import type { EntityDef } from '../render/v4/kit';
-import { R, fill, line, mod, rect, ring } from './shared/draw-kit';
+import { R, fill, frame, mod, rect } from './shared/draw-kit';
 import { bpr, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -159,73 +159,55 @@ export const rtl: LayerArt = {
     entities();
   },
   setpiece: {
-    base: ({ ctx, t, W, cx, cy, H }) => {
-      // Full-bleed Thickened Fractal Clock H-Tree + 4 large unmistakable logic gate silhouettes (AND, OR, XOR, NOT) at the major branch junctions!
-      const phase = Math.floor(t * 4) % 3;
-      const c0 = phase === 0 ? '#ffffff' : '#aaaaaa';
-      const c1 = phase === 1 ? '#ffffff' : '#555555';
-      const c2 = phase === 2 ? '#ffffff' : '#555555';
-      const sw = W - 52;
-      const sh = Math.max(82, H - 56);
-      // Thickened Level 0 & 1 central H trunks
-      rect(ctx, cx - R(sw / 2), cy - 1, sw, 3, c0);
-      rect(ctx, cx - R(sw / 2) - 1, cy - R(sh / 2), 3, sh, c1);
-      rect(ctx, cx + R(sw / 2) - 2, cy - R(sh / 2), 3, sh, c1);
-      const drawGate = (gx: number, gy: number, kind: 'and' | 'or' | 'xor' | 'not', col: string) => {
-        rect(ctx, gx - 12, gy - 10, 24, 20, '#000000');
-        if (kind === 'and') {
-          rect(ctx, gx - 10, gy - 9, 2, 18, col);
-          rect(ctx, gx - 10, gy - 9, 10, 2, col);
-          rect(ctx, gx - 10, gy + 7, 10, 2, col);
-          for (let dy = -8; dy <= 8; dy++) {
-            const dx = Math.floor(Math.sqrt(Math.max(0, 64 - dy * dy)));
-            rect(ctx, gx + dx - 1, gy + dy, 2, 1, col);
-          }
-        } else if (kind === 'or' || kind === 'xor') {
-          for (let dy = -8; dy <= 8; dy++) {
-            const curve = Math.floor((dy * dy) / 16);
-            rect(ctx, gx - 10 + curve, gy + dy, 2, 1, col);
-            if (kind === 'xor') rect(ctx, gx - 14 + curve, gy + dy, 2, 1, '#ffffff');
-          }
-          line(ctx, gx - 6, gy - 8, gx + 10, gy, col);
-          line(ctx, gx - 6, gy - 7, gx + 10, gy, col);
-          line(ctx, gx - 6, gy + 8, gx + 10, gy, col);
-          line(ctx, gx - 6, gy + 7, gx + 10, gy, col);
-        } else {
-          // NOT triangle + inversion bubble
-          rect(ctx, gx - 10, gy - 9, 2, 18, col);
-          line(ctx, gx - 8, gy - 8, gx + 6, gy, col);
-          line(ctx, gx - 8, gy - 7, gx + 6, gy, col);
-          line(ctx, gx - 8, gy + 8, gx + 6, gy, col);
-          line(ctx, gx - 8, gy + 7, gx + 6, gy, col);
-          ring(ctx, gx + 10, gy, 3, '#ffffff');
+    base: ({ ctx, W, cx, cy, H }) => {
+      // Logic on a breadboard: a solderless board with its rows of holes and the centre channel, logic chips straddling
+      // the channel, jumper wires arching between them, and the power rails along both edges. Still (S3: no motion
+      // needed). Mid and dark tones only (S2).
+      const bw = Math.min(W - 40, 300);
+      const bh = Math.min(H - 40, 120);
+      const bx = cx - R(bw / 2);
+      const by = cy - R(bh / 2);
+      rect(ctx, bx, by, bw, bh, '#000000');
+      frame(ctx, bx, by, bw, bh, '#555555');
+      // Power rails top and bottom: a line and a row of holes each.
+      for (const ry of [by + 4, by + bh - 10]) {
+        rect(ctx, bx + 6, ry, bw - 12, 1, '#555555');
+        for (let x = bx + 8; x < bx + bw - 8; x += 4) if ((x - bx) % 24 !== 0) rect(ctx, x, ry + 3, 1, 1, '#555555');
+      }
+      // Hole field in two halves with the centre channel between them.
+      const chTop = cy - 2;
+      for (let y = by + 16; y < by + bh - 16; y += 4) {
+        if (y >= chTop - 1 && y <= chTop + 4) continue;
+        for (let x = bx + 8; x < bx + bw - 8; x += 4) rect(ctx, x, y, 1, 1, '#555555');
+      }
+      rect(ctx, bx + 6, chTop + 1, bw - 12, 2, '#555555');
+      // Chips across the channel, pins along both long edges and a notch.
+      const chips = Math.max(2, Math.floor((bw - 40) / 64));
+      for (let i = 0; i < chips; i++) {
+        const cw = 36;
+        const cxi = R(bx + ((i + 0.5) * bw) / chips) - cw / 2;
+        rect(ctx, cxi, chTop - 10, cw, 24, '#555555');
+        frame(ctx, cxi, chTop - 10, cw, 24, '#aaaaaa');
+        rect(ctx, cxi, chTop + 1, 2, 2, '#000000');
+        for (let p = 3; p < cw - 2; p += 4) {
+          rect(ctx, cxi + p, chTop - 12, 2, 2, '#aaaaaa');
+          rect(ctx, cxi + p, chTop + 14, 2, 2, '#aaaaaa');
+        }
+      }
+      // Jumper wires: arches from chip pins to the rails and between chips.
+      const arch = (xa: number, xb: number, ya: number, rise: number) => {
+        const n = Math.max(8, Math.abs(xb - xa));
+        for (let k = 0; k <= n; k++) {
+          const q = k / n;
+          rect(ctx, R(xa + (xb - xa) * q), R(ya - Math.sin(q * Math.PI) * rise), 2, 2, '#555555');
         }
       };
-      const corners: [number, number, 'and' | 'or' | 'xor' | 'not'][] = [
-        [cx - R(sw / 2), cy - R(sh / 2), 'and'],
-        [cx + R(sw / 2), cy - R(sh / 2), 'or'],
-        [cx - R(sw / 2), cy + R(sh / 2), 'xor'],
-        [cx + R(sw / 2), cy + R(sh / 2), 'not'],
-      ];
-      for (const [lx, ly, kind] of corners) {
-        rect(ctx, lx - 22, ly - 1, 44, 2, c1);
-        rect(ctx, lx - 22, ly - 14, 2, 28, c2);
-        rect(ctx, lx + 21, ly - 14, 2, 28, c2);
-        drawGate(lx, ly, kind, c0);
-      }
-      rect(ctx, cx - 5, cy - 5, 10, 10, '#ffffff');
-      rect(ctx, cx - 2, cy - 2, 4, 4, '#000000');
-    },
-    detail: ({ ctx, t, W, top, bot }) => {
-      // Scrolling timing-diagram waveforms in the top and bottom lanes.
-      for (const [wy, ph] of [[top + 8, 0], [bot - 16, 2]] as const) {
-        for (let x = 8; x < W - 8; x += 4) {
-          const hi = ((x >> 2) + Math.floor(t * 6) + ph) % 3 === 0;
-          rect(ctx, x, wy + (hi ? 0 : 5), 4, 1, '#aaaaaa');
-        }
-      }
+      arch(bx + 30, bx + 90, by + 16, 10);
+      arch(bx + bw - 120, bx + bw - 40, by + bh - 18, -10);
+      arch(R(bx + bw * 0.35), R(bx + bw * 0.62), chTop - 16, 14);
     },
   },
+
   critters: {
     motions: [MotionType.Scuttle, MotionType.Grid],
     count: 4,

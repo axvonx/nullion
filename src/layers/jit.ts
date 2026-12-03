@@ -3,7 +3,7 @@ import { SEAM_H, hash, prows, vgrad, vis } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef } from '../render/v4/kit';
 import { runtime } from './runtime';
-import { R, TAU, disc, fill, frame, mod, rect, ring } from './shared/draw-kit';
+import { R, fill, frame, mod, rect } from './shared/draw-kit';
 import { byc, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -163,59 +163,59 @@ export const jit: LayerArt = {
     });
   },
   setpiece: {
-    base: ({ ctx, t, W, cx, top, bot, cy, H }) => {
-      // Full-bleed Molten Hot-Loop Crucible + twin side induction coils + giant forge anvil & glowing ingot molds!
+    base: ({ ctx, t, W, cx, cy, top, bot, H }) => {
+      // The hot-loop forge: induction coils either side feed a crucible hung on a frame; it pours native code into
+      // ingot moulds; an anvil stands at the left. One motion (S3): the pour. Mid and dark tones only (S2).
       for (const sx of [14, W - 30]) {
         rect(ctx, sx, top + 10, 16, H - 20, '#330033');
         frame(ctx, sx, top + 10, 16, H - 20, '#663366');
-        const hot = Math.floor(t * 4) % 5;
-        for (let k = 0; k < 5; k++) {
-          const ry = top + 18 + k * Math.floor((H - 36) / 5);
-          rect(ctx, sx + 2, ry, 12, 4, k === hot ? '#ffcc33' : '#993333');
-        }
+        for (let k = 0; k < 5; k++) rect(ctx, sx + 2, top + 18 + k * Math.floor((H - 36) / 5), 12, 4, '#993333');
       }
-      // Horizontal molten feed pipes from pylons into central crucible
-      rect(ctx, 30, cy - 4, W - 60, 8, '#663333');
-      rect(ctx, 30, cy - 2, W - 60, 4, '#993333');
-      const pulseX = 32 + Math.floor(mod(t * 48, Math.max(20, W - 68)));
-      rect(ctx, pulseX, cy - 2, 10, 4, '#ffff66');
-      // Colossal central crucible ring
-      disc(ctx, cx, cy, 56, '#330033');
-      ring(ctx, cx, cy, 56, '#993333');
-      ring(ctx, cx, cy, 50, '#cc6633');
-      ring(ctx, cx, cy, 40, '#663366');
-      disc(ctx, cx, cy, 24, '#330033');
-      ring(ctx, cx, cy, 24, '#ff9933');
-      // 6 orbiting hot-loop sparks
-      for (let k = 0; k < 6; k++) {
-        const a = t * 1.2 + (k * TAU) / 6;
-        rect(ctx, cx + Math.cos(a) * 46 - 2, cy + Math.sin(a) * 46 - 2, 4, 4, k % 2 ? '#ffff66' : '#ff6633');
+      // Feed pipe from the left coil to the crucible.
+      rect(ctx, 30, cy - 30, cx - 60, 6, '#663333');
+      rect(ctx, 30, cy - 30, cx - 60, 1, '#993333');
+      // The crucible: a tapered vessel on a frame with two posts and a pivot, its lip on the right.
+      const vw = 64;
+      const vh = 40;
+      const vy = cy - 34;
+      for (let r = 0; r < vh; r++) {
+        const half = R(vw / 2 - (r * 10) / vh);
+        rect(ctx, cx - half, vy + r, half * 2, 1, r < 2 ? '#993366' : '#663333');
+        rect(ctx, cx - half, vy + r, 1, 1, '#993366');
+        rect(ctx, cx + half - 1, vy + r, 1, 1, '#330033');
       }
-      // Vertical ingot chute top & native-code molten pour bottom
-      rect(ctx, cx - 8, top, 16, Math.max(10, cy - 56 - top), '#333366');
-      rect(ctx, cx - 8, cy + 56, 16, Math.max(10, bot - (cy + 56)), '#993333');
-      rect(ctx, cx - 3, cy + 56, 6, Math.max(10, bot - (cy + 56)), '#ff9933');
-      // Giant forge anvil on the lower-left wing + glowing ingot molds on the lower-right wing
+      rect(ctx, cx - vw / 2 + 3, vy + 2, vw - 6, 4, '#cc6633');
+      rect(ctx, cx + vw / 2 - 2, vy, 8, 3, '#663366');
+      for (const px0 of [cx - vw / 2 - 8, cx + vw / 2 + 2]) {
+        rect(ctx, px0, vy + 8, 6, bot - 12 - (vy + 8), '#663366');
+        rect(ctx, px0 - 4, bot - 12, 14, 4, '#663366');
+      }
+      rect(ctx, cx - vw / 2 - 8, vy + 14, vw + 16, 3, '#663366');
+      // The pour: molten metal falling from the lip into the first mould.
+      const pourX = cx + vw / 2 + 4;
+      const mouldY = bot - 30;
+      for (let y = vy + 3; y < mouldY; y += 4) {
+        const d = mod(y - vy + t * 18, 8);
+        if (d < 5) rect(ctx, pourX, y, 2, 3, '#cc6633');
+      }
+      // Ingot moulds: the first filling (a still glow), the second cooled.
+      for (let k = 0; k < 2; k++) {
+        const ix = pourX - 7 + k * 22;
+        rect(ctx, ix, mouldY, 18, 12, '#663333');
+        rect(ctx, ix + 2, mouldY + 2, 14, 6, k === 0 ? '#993333' : '#330033');
+      }
+      // Anvil on the lower left.
       const ax = Math.max(38, cx - 102);
       const ay = bot - 34;
       rect(ctx, ax - 14, ay, 34, 8, '#663366');
-      rect(ctx, ax - 22, ay + 1, 10, 5, '#993366');
-      rect(ctx, ax - 14, ay, 34, 2, '#cc6699');
+      rect(ctx, ax - 22, ay + 1, 10, 5, '#663366');
+      rect(ctx, ax - 14, ay, 34, 2, '#993366');
       rect(ctx, ax - 6, ay + 8, 18, 10, '#330033');
       frame(ctx, ax - 6, ay + 8, 18, 10, '#663366');
       rect(ctx, ax - 12, ay + 18, 30, 6, '#663366');
-      // Glowing native-code ingot molds on lower-right
-      const mx = Math.min(W - 72, cx + 68);
-      for (let k = 0; k < 2; k++) {
-        const ix = mx + k * 20;
-        rect(ctx, ix, ay + 10, 16, 12, '#663333');
-        rect(ctx, ix + 2, ay + 12, 12, 6, k === Math.floor(t * 2) % 2 ? '#ffff66' : '#ff9933');
-      }
-    },
-    detail: ({ rise }) => {
-      rise(10, 20, 5, '#ffcc33');
     },
   },
+
   critters: {
     motions: [MotionType.Zip, MotionType.Perch],
     count: 3,
