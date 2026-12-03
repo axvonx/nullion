@@ -10,3 +10,4 @@ A grey-bezeled CRT monitor showing green text bars and a bright green block curs
 ## Sightings
 - userspace · us-tty · A grey-bezeled CRT monitor showing green text bars and a bright green block cursor on a black screen.
 - me-minix-user · mx-us-tty · A small brown-bezelled CRT terminal on a pedestal showing two dark lines and an amber block cursor.
+- kthread-kabin · kabin-us-tty

@@ -8,3 +8,9 @@ One tiny switch out of billions — open or closed, 0 or 1, holding up the entir
 
 ## Sightings
 - ring-3 · r3-sram
+- uarch · ua-r3-sram
+- rtl · rtl-r3-sram
+- cmos · cm-r3-sram
+- litho · li-r3-sram
+- bandgap · bg-r3-sram
+- landauer · la-r3-sram

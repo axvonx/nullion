@@ -10,3 +10,4 @@ A grey horizontal pipe manifold fitted with four square sight-glass ports glowin
 ## Sightings
 - userspace · us-manifold · A grey horizontal pipe manifold fitted with four square sight-glass ports glowing cyan and green.
 - me-minix-user · mx-us-manifold · Four slotted dark-brown valve blocks mounted along a horizontal ochre pipe rail, one glowing amber.
+- kthread-kabin · kabin-us-manifold

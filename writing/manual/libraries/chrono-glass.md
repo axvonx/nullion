@@ -10,3 +10,4 @@ Measures quiet study in Libraries, guest CPU quotas in Ring −1, and frozen san
 - libraries · lib-hourglass · Brass-framed reading-room timer.
 - ring-1 · r1-stealmeter · Phosphor green steal-time gauge counting a guest’s lost CPU slices.
 - ring-2 · r2-hourglass · Sand grains frozen mid-fall in monochrome stillness.
+- smram · sm-r2-hourglass

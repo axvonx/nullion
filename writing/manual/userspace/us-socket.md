@@ -10,3 +10,4 @@ A grey two-prong plug hovering beside a dark-grey two-hole receptacle.
 ## Sightings
 - userspace · us-socket · A grey two-prong plug hovering beside a dark-grey two-hole receptacle.
 - me-minix-user · mx-us-socket · A two-pronged amber plug facing a two-hole dark-brown receptacle.
+- kthread-kabin · kabin-us-socket

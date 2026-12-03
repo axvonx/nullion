@@ -9,5 +9,7 @@ Starts as a humble bus chip, grows a quartz UV window in Firmware, and reveals t
 
 ## Sightings
 - drivers · dr-chip · Cyan-legged IC chip soldered onto the bus.
+- bus-fabric · bf-dr-chip
 - firmware · fw-ucode · Ceramic DIP EPROM with a glowing circular UV-erase window.
 - ring-3 · r3-me · Full 1-bit QFP Management Engine die with a pulsing heartbeat.
+- me-minix-kern · mk-fw-ucode

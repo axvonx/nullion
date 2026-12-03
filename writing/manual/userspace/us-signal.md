@@ -10,3 +10,4 @@ A tall grey flagpole flying a waving two-tone red pennant.
 ## Sightings
 - userspace · us-signal · A tall grey flagpole flying a waving two-tone red pennant.
 - me-minix-user · mx-us-signal · A vertical ochre flagpole on a dark base flying a two-tone amber-and-brown pennant.
+- kthread-kabin · kabin-us-signal

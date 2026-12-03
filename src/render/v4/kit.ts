@@ -1,4 +1,5 @@
 import { enforce } from '../../core/enforce';
+import type { LayerId } from '../../core/layers';
 import { FONT, hash } from '../art-common';
 import { darkestInk, snapColor, type PaletteMode } from '../palettes';
 import type { TopicTag } from './topics';
@@ -203,6 +204,9 @@ export interface EntityDef {
    * the defaults too to add to them. The library builder fills this in, so every built entity has tags.
    */
   tags?: readonly TopicTag[];
+  /** Set by the library builder on a borrowed copy only: the donor layer and the donor's own id. The Field Manual
+   * lists a copy as a sighting on the donor's page. */
+  copyOf?: { layer: LayerId; id: string };
 }
 
 export const LOOKS = 3;

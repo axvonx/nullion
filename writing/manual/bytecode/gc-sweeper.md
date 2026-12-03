@@ -7,4 +7,6 @@ Patrols the runtime cavern sweeping up unreachable objects with ruthless tidines
 > Mark-and-sweep garbage collectors find live objects and reclaim everything nobody points to.
 
 ## Sightings
+- bytecode · bc-rt-sweeper
+- jit · jit-rt-sweeper
 - runtime · rt-sweeper

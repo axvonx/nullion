@@ -8,3 +8,4 @@ Caught leaning right at the peak of its swing — waiting for an RSM instruction
 
 ## Sightings
 - ring-2 · r2-metronome
+- smram · sm-r2-metronome

@@ -62,7 +62,7 @@ export function buildLibraries(specs: Record<LayerId, LayerSpec>, layerTags: Rec
       enforce(donor.length >= need, `v4: layer ${id} needs ${need} props from ${from}, which has ${donor.length}`);
       for (const d of donor.slice(0, need)) {
         const { floor: _floor, ...rest } = d;
-        near.push(tagged({ ...rest, id: `${prefix}-${d.id}` }));
+        near.push(tagged({ ...rest, id: `${prefix}-${d.id}`, copyOf: { layer: from, id: d.id } }));
       }
     }
     for (const d of spec.events ?? []) {

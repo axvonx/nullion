@@ -9,3 +9,5 @@ A corrugated green shipping container with a grey-framed door panel on the right
 
 ## Sightings
 - userspace · us-container · A corrugated green shipping container with a grey-framed door panel on the right.
+- me-minix-user · mx-us-container
+- kthread-kabin · kabin-us-container

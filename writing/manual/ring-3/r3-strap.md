@@ -9,3 +9,9 @@ PCH Soft-Strap / Configuration Jumper. An upright three-pin header block on a da
 
 ## Sightings
 - ring-3 · r3-strap
+- uarch · ua-r3-strap
+- rtl · rtl-r3-strap
+- cmos · cm-r3-strap
+- litho · li-r3-strap
+- bandgap · bg-r3-strap
+- landauer · la-r3-strap

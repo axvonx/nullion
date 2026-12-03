@@ -7,4 +7,6 @@ Glances left and right across virtual memory, catching every guest page fault be
 > Hypervisors intercept guest memory tables so VMs stay safely isolated from one another.
 
 ## Sightings
+- vmm · vmm-r1-shadowpage
 - ring-1 · r1-shadowpage
+- ept · ept-r1-shadowpage

@@ -10,3 +10,4 @@ A grey signpost splitting into two staggered green-and-white street-name blades.
 ## Sightings
 - userspace · us-fork · A grey signpost splitting into two staggered green-and-white street-name blades.
 - me-minix-user · mx-us-fork · A vertical ochre post topped by two staggered brown-and-yellow sign arms pointing left and right.
+- kthread-kabin · kabin-us-fork

@@ -8,3 +8,4 @@ Hums quietly on the workbench, drawing a crisp cyan sine wave that never misses 
 
 ## Sightings
 - drivers · dr-scope
+- bus-fabric · bf-dr-scope

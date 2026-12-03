@@ -9,3 +9,4 @@ Process IDs (unique numeric identifiers assigned to each running process). A com
 
 ## Sightings
 - userspace · us-pidpunch
+- kthread-kabin · kabin-us-pidpunch

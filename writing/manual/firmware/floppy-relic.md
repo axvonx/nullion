@@ -8,3 +8,4 @@ Younger users swear someone 3D-printed the Save icon and hid it in the BIOS vaul
 
 ## Sightings
 - firmware · fw-floppy
+- me-minix-kern · mk-fw-floppy

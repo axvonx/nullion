@@ -10,3 +10,4 @@ A cyan water-tower tank with a pale-cyan level window resting on a cross-braced 
 ## Sightings
 - userspace · us-shm · A cyan water-tower tank with a pale-cyan level window resting on a cross-braced grey steel trestle.
 - me-minix-user · mx-us-shm · A brown storage tank with an ochre cap perched on X-braced stilts like a water tower.
+- kthread-kabin · kabin-us-shm

@@ -10,3 +10,4 @@ An overhead grey horizontal conduit with two vertical drop-legs and two cyan flo
 ## Sightings
 - userspace · us-pipe · An overhead grey horizontal conduit with two vertical drop-legs and two cyan flow indicators.
 - me-minix-user · mx-us-pipe · A horizontal flanged ochre pipe resting on two dark-brown vertical stanchions.
+- kthread-kabin · kabin-us-pipe

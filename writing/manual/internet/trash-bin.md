@@ -7,4 +7,6 @@ Politely holds onto deleted files until you finally click Empty — and immediat
 > Deleting a file usually just unlinks its directory entry until the space is overwritten.
 
 ## Sightings
+- internet · net-app-trash
+- browser · br-app-trash
 - application · app-trash

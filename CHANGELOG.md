@@ -7,6 +7,9 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Field Manual: the recoloured copies of a prop that Endless layers borrow now count as sightings on the prop's page
+  (102 new habitats across 40 pages), so they can be caught and show on the page's appearance strip.
+
 ## 0.5.2-alpha — 2026-12-02
 
 - Reveal lines rewritten: more lines per tier, Works on my machine joked about as the predictable clever pick, no

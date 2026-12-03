@@ -3,6 +3,30 @@ import { ManualFormatError, formatManualEntry, type ManualEntry } from '../data/
 import { compareEntries, currentWorld, loadManualEntries, validateManualEntries, type ManualWorld } from './manual-registry';
 import { styleProblems } from './manual-style';
 import manualFiles from 'virtual:manual-files';
+import { ALL_LAYER_IDS, type LayerId } from '../core/layers';
+import { V4_LIBRARIES } from '../render/v4/libraries';
+
+/**
+ * World things with no Field Manual page yet (2026-12-02): props named nowhere in the naming desk, the True Endless
+ * layers (never inventoried), and the two True Endless critters. The coverage test below requires the unpaged set to
+ * equal this table exactly, so a new prop without a page fails, and so does a paged one still listed: the list can
+ * only shrink. Page one by naming it in the desk (npm run naming) and running scripts/manual-from-desk.py, then delete
+ * it here. A borrowed copy is never listed: it goes on its donor's page as a sighting line (the failure names it).
+ */
+const KNOWN_UNPAGED: Partial<Record<LayerId, readonly string[]>> = {
+  'application': ['app-mail', 'app-printer', 'ev-503', 'ev-cart-error', 'ev-throbber'],
+  'drivers': ['dr-hotplug', 'dr-knifeswitch'],
+  'kernel': ['kr-dentry', 'kr-elevator', 'kr-sysrq'],
+  'kthread-kabin': ['kabin-antlers', 'kabin-hearth-anchor', 'kabin-kettle', 'kabin-lantern', 'kabin-pine', 'kabin-rocker', 'kabin-stump', 'kabin-woodpile', 'critter'],
+  'libraries': ['lib-bookdrop'],
+  'ring-1': ['r1-vmxon'],
+  'ring-2': ['r2-b2port', 'r2-clock', 'r2-smbase', 'r2-smrr'],
+  'ring-3': ['r3-bga', 'r3-fusebank', 'r3-microswitch'],
+  'runtime': ['rt-alarm', 'rt-profiler'],
+  'slab-spa': ['spa-bamboo', 'spa-basin', 'spa-bucket', 'spa-candle', 'spa-fountain', 'spa-gong', 'spa-incense', 'spa-lantern', 'spa-mat', 'spa-oil', 'spa-pillow', 'spa-pool-anchor', 'spa-robe', 'spa-rocks', 'spa-sauna', 'spa-screen', 'spa-slab', 'spa-slippers', 'spa-stool', 'spa-teapot', 'spa-towels', 'critter'],
+  'smram': ['sm-r2-clock'],
+  'userspace': ['ev-dead-rack', 'ev-server-fire', 'us-swaptrunk', 'us-ulimit', 'us-velvet'],
+};
 
 /**
  * Style problems the 38 hand-written entries that predate the style guide still have. The test below requires each
@@ -79,7 +103,6 @@ const LEGACY_STYLE_DEBT: Record<string, readonly string[]> = {
   'interrupt-flag': [
     "manTag says chapter 4 but the home chapter (first Daily sighting, \"drivers\") is 6",
     "rumour is missing; every entry needs a hand-written locked-page rumour",
-    "sightings must run shallowest first; \"kernel-arch\" comes after a deeper layer",
   ],
   'spinner-wheel': [
     "blurb must be exactly one sentence (found 2)",
@@ -253,5 +276,37 @@ describe('validateManualEntries', () => {
     expect(() => validateManualEntries([SAMPLE, { ...other, id: SAMPLE.id }], world)).toThrow(/two entries have id/);
     expect(() => validateManualEntries([SAMPLE, { ...other, sightings: SAMPLE.sightings }], world)).toThrow(/claimed by both/);
     expect(() => validateManualEntries([{ ...SAMPLE, seeAlso: ['prop-missing'] }], world)).toThrow(/SEE ALSO prop-missing/);
+  });
+});
+
+describe('Field Manual coverage', () => {
+  it('pages every prop, anchor and core critter in the world, except the known unpaged ones', () => {
+    const entries = loadManualEntries(manualFiles, true);
+    const claimed = new Map<string, ManualEntry>();
+    for (const e of entries)
+      for (const s of e.sightings) {
+        if (s.entityId) claimed.set(`${s.layer}/${s.entityId}`, e);
+        if (s.critterLayer) claimed.set(`${s.critterLayer}/critter`, e);
+      }
+    const unpaged: string[] = [];
+    const copies: string[] = [];
+    for (const layer of ALL_LAYER_IDS) {
+      const lib = V4_LIBRARIES[layer];
+      for (const d of [...lib.near, ...lib.anchors]) {
+        if (claimed.has(`${layer}/${d.id}`)) continue;
+        const donor = d.copyOf && claimed.get(`${d.copyOf.layer}/${d.copyOf.id}`);
+        if (donor && d.copyOf)
+          copies.push(`writing/manual/<first sighting>/${donor.id}.md needs the sighting line "- ${layer} · ${d.id}" (a copy of ${d.copyOf.layer} · ${d.copyOf.id})`);
+        else unpaged.push(`${layer}/${d.id}`);
+      }
+      if (!claimed.has(`${layer}/critter`)) unpaged.push(`${layer}/critter`);
+    }
+    expect(copies, 'borrowed copies missing from their donor page').toEqual([]);
+    const known = Object.entries(KNOWN_UNPAGED).flatMap(([layer, ids]) => (ids ?? []).map((id) => `${layer}/${id}`));
+    expect(
+      unpaged.filter((k) => !known.includes(k)),
+      'new world things with no Field Manual page (name them in the desk, then run scripts/manual-from-desk.py)',
+    ).toEqual([]);
+    expect(known.filter((k) => !unpaged.includes(k)), 'paged now: delete these from KNOWN_UNPAGED').toEqual([]);
   });
 });

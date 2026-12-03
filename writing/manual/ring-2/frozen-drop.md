@@ -8,3 +8,4 @@ A single teardrop hovering forever over a crown of silver pixels.
 
 ## Sightings
 - ring-2 · r2-pause
+- smram · sm-r2-pause

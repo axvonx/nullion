@@ -9,3 +9,9 @@ Hardware Clock Pulse Generator. A small standing pulse-generator box on four fee
 
 ## Sightings
 - ring-3 · r3-pulser
+- uarch · ua-r3-pulser
+- rtl · rtl-r3-pulser
+- cmos · cm-r3-pulser
+- litho · li-r3-pulser
+- bandgap · bg-r3-pulser
+- landauer · la-r3-pulser

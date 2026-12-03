@@ -8,3 +8,5 @@ Keeps its little red flag up whenever a background process has unread mail.
 
 ## Sightings
 - userspace · us-mailbox
+- me-minix-user · mx-us-mailbox
+- kthread-kabin · kabin-us-mailbox
