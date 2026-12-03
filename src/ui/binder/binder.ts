@@ -4,7 +4,7 @@ import './binder.css';
 import { sound } from '../../audio/sound';
 import { enforce } from '../../core/enforce';
 import { DAILY_LAYERS, ENDLESS_LAYERS, LAYERS, TRUE_ENDLESS_LAYERS, type LayerId } from '../../core/layers';
-import { buildBook, bookChapters, manTag, spreadOf, type Chapter, type Leaf, type Spread } from '../../game/manual-book';
+import { BOOK_LAYERS, buildBook, bookChapters, chapterNo, manTag, spreadOf, type Chapter, type Leaf, type Spread } from '../../game/manual-book';
 import { MANUAL_RARITIES, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
 import { formatRate, shownRate } from '../../game/rarity';
 import { storageKey } from '../../keys';
@@ -725,13 +725,16 @@ export class FieldManualBinder {
     return this.frame(`CHAPTER ${c.no}`, folio, side, [el('div', 'bd-ms', 'IN THIS CHAPTER'), list]);
   }
 
-  private dailySightings(e: ManualEntry): ManualSighting[] {
-    return e.sightings.filter((s) => DAILY.includes(s.layer));
+  /** The entry's appearances in layers this book has chapters for (Daily, or all of Endless in debug builds). */
+  private bookSightings(e: ManualEntry): ManualSighting[] {
+    const ds = e.sightings.filter((s) => BOOK_LAYERS.has(s.layer));
+    enforce(ds.length > 0, `binder: ${e.id} has no appearance in a layer the book has a chapter for`);
+    return ds;
   }
 
   /** The appearance a found entry's pages show: the one picked in the figure strip, else the shallowest found. */
   private shown(e: ManualEntry): ManualSighting {
-    const ds = this.dailySightings(e);
+    const ds = this.bookSightings(e);
     const pick = this.selected.get(e.id);
     const found = ds.filter((s) => manualStore.hasLayer(e.id, s.layer));
     return found.find((s) => s.layer === pick) ?? found[0] ?? ds[0]!;
@@ -739,7 +742,7 @@ export class FieldManualBinder {
 
   private plateLeaf(e: ManualEntry, folio: string, side: 'l' | 'r'): Node[] {
     const tag = manTag(e);
-    const ds = this.dailySightings(e);
+    const ds = this.bookSightings(e);
     if (!manualStore.isFound(e.id)) {
       const ghost = el('div', 'bd-ghost');
       ghost.append(plateCanvas(ds[0]!, 300, 220, 'silhouette', this.live));
@@ -759,7 +762,7 @@ export class FieldManualBinder {
       fig.disabled = !seen;
       const box = el('div', 'bd-fig-box');
       box.append(plateCanvas(x, 46, 36, seen ? 'sprite' : 'silhouette', this.live));
-      fig.append(box, el('span', 'bd-fig-cap', `(${letter(i)}) ch. ${DAILY.indexOf(x.layer) + 1}${seen ? '' : ' ?'}`));
+      fig.append(box, el('span', 'bd-fig-cap', `(${letter(i)}) ch. ${chapterNo(x.layer)}${seen ? '' : ' ?'}`));
       if (seen)
         fig.addEventListener('click', () => {
           this.selected.set(e.id, x.layer);
@@ -857,7 +860,7 @@ export class FieldManualBinder {
         cell.addEventListener('focus', open);
         cell.addEventListener('pointerleave', () => this.hideHabPop());
         cell.addEventListener('blur', () => this.hideHabPop());
-        if (seen && DAILY.includes(l)) {
+        if (seen && BOOK_LAYERS.has(l)) {
           cell.addEventListener('click', () => {
             this.selected.set(e.id, l);
             this.render();
@@ -961,7 +964,7 @@ export class FieldManualBinder {
 
       // Layer discovery bitmap: one tiny colored square per possible layer; found layers filled, unfound outlined.
       const bits = el('span', 'bd-idx-bits');
-      for (const s of this.dailySightings(e)) {
+      for (const s of this.bookSightings(e)) {
         const found = manualStore.hasLayer(e.id, s.layer);
         const sq = el('i', `bd-idx-bit${found ? ' on' : ''}`);
         sq.style.setProperty('--hb-accent', LAYER_ART[s.layer].stackTheme.accent);

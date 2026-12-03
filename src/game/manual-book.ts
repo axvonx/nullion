@@ -102,6 +102,16 @@ export function manTag(e: ManualEntry, chapters: readonly Chapter[] = CHAPTERS):
 
 const CHAPTERS = bookChapters();
 
+/** The layers this build's book has chapters for: the Daily ten, or all of Endless in debug builds (EDITION). */
+export const BOOK_LAYERS: ReadonlySet<LayerId> = new Set(CHAPTERS.map((c) => c.layer));
+
+/** A layer's chapter number in the book ("5", or "0b" in the Endless edition). */
+export function chapterNo(layer: LayerId, chapters: readonly Chapter[] = CHAPTERS): string {
+  const c = chapters.find((x) => x.layer === layer);
+  enforce(c, `manual-book: no chapter for layer ${layer}`);
+  return c.no;
+}
+
 export function buildBook(isSealed: (layer: LayerId) => boolean, chapters: readonly Chapter[] = CHAPTERS): Spread[] {
   const book: Spread[] = [
     { left: { kind: 'title' }, right: { kind: 'intro' }, folios: ['i', 'ii'] },
