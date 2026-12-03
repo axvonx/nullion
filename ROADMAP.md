@@ -134,6 +134,11 @@ The user's time is the scarce resource, so per category the only manual work sho
 
 - **Other players' answers:** a dropdown per backtrace row, which needs a backend for answer counts. Pinned in `docs/decisions.md`.
 - **Custom recorded sound:** un-ignore `sounds/` when real assets arrive.
+- **The Field Manual's Endless edition (owner, 2026-12-03).** Endless is released, but a prop seen only in Endless
+  collects into nothing: the production book has Daily chapters only, so 185 pages have no place in it. Debug builds
+  already file them in the edition's lettered chapters (`src/game/manual-book.ts`); shipping it means the rest of
+  `docs/field-manual.md`'s "The Endless edition": the player-facing toggle, Endless sealing by best depth, the species
+  sprite pass and the written pages. It comes after the per-family prop pools, which decide which props get pages.
 
 ## GUI loose ends (small, carried over from the Antigravity session)
 

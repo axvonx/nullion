@@ -125,7 +125,15 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   - Submissions arrive like missed-answer reports: through GitHub, never auto-accepted, and the owner approves
     each one.
   - Nothing gets built for this until the owner asks.
-- **Queued for the session after 2026-12-02's:**
-  - Endless props borrowed by topic pool instead of by donor layer: one silicon pool written once, instead of six
-    layers copying Ring −3's management-engine props. The 20-type minimum stays.
-  - A per-layer prop brief template (the front half of a prop pipeline, ending in `REVIEW-props.md` for ticks).
+- **Props for Endless layers (owner, 2026-12-03; discussed, not built):**
+  - **Pools per family,** following S6 (`docs/art-style.md`): a family's layers share one prop pool (the Kernel's
+    machine room, Ring −1's hall of mirrors, Runtime's cavern; the deep silicon run is one pool of its own), and each
+    layer adds its own signature props. A pool prop is one entity sighted in several layers, so the borrowed
+    `prefix-donor` copies go away. Open: how much of a layer is its own and how much comes from the pool (a feel
+    question for playtests). The 20-type minimum stays.
+  - **The prop brief is a skill, not stored files:** it writes a layer's brief on demand from the layer's family,
+    its existing props and the bank's topics (setting, what the place is for, prop ideas tied to real terms, size
+    classes and palette roles, what the family pool already has, one signature prop with a story, code or Aseprite).
+    The owner ticks ideas in `REVIEW-props.md`; the props themselves stay the record.
+  - **Draft Field Manual pages stay,** scatter props included, though the Endless edition's plan gives scatter props
+    plates only.

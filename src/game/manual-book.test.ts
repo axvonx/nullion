@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { LAYERS } from '../core/layers';
+import { ENDLESS_LAYERS, LAYERS } from '../core/layers';
 import { MANUAL_ENTRIES } from './manual';
 import { buildBook, bookChapters, kwicRows, manTag } from './manual-book';
 
 describe('Field Manual book structure', () => {
-  const chapters = bookChapters();
+  const chapters = bookChapters(MANUAL_ENTRIES, 'daily');
 
   it('has one chapter per Daily layer, numbered 1–10 in descent order', () => {
     expect(chapters.map((c) => c.layer)).toEqual(LAYERS.map((l) => l.id));
@@ -21,11 +21,31 @@ describe('Field Manual book structure', () => {
       expect(stubs, e.id).toEqual(daily.slice(1).map((s) => s.layer));
     }
     // Lock Ness: home in the Kernel (chapter 5), stubs in Firmware, Ring −2 and Ring −3.
-    expect(manTag(MANUAL_ENTRIES.find((e) => e.id === 'lock-ness')!)).toBe('LOCK-NESS(5)');
+    expect(manTag(MANUAL_ENTRIES.find((e) => e.id === 'lock-ness')!, chapters)).toBe('LOCK-NESS(5)');
+  });
+
+  it('the Endless edition (debug builds) gives every page a home, in a chapter of every Endless layer', () => {
+    const endless = bookChapters(MANUAL_ENTRIES, 'endless');
+    expect(endless.map((c) => c.layer)).toEqual(ENDLESS_LAYERS.map((l) => l.id));
+    expect(endless.filter((c) => LAYERS.some((l) => l.id === c.layer)).map((c) => c.no)).toEqual(chapters.map((c) => c.no));
+    expect(new Set(endless.map((c) => c.no)).size).toBe(endless.length);
+    for (const e of MANUAL_ENTRIES) {
+      if (!e.sightings.some((s) => ENDLESS_LAYERS.some((l) => l.id === s.layer))) continue;
+      expect(endless.filter((c) => c.entries.includes(e)).length, e.id).toBe(1);
+      // An entry seen in a Daily layer keeps its Daily home, so its man tag is the same in both editions.
+      expect(manTag(e, endless), e.id).toBe(chapters.some((c) => c.entries.includes(e)) ? manTag(e, chapters) : manTag(e, endless));
+    }
+    // The bug this fixes (2026-12-03): the Preflight Turnstile, seen only in Browser, had no page to open.
+    const turnstile = MANUAL_ENTRIES.find((e) => e.id === 'br-cors-turnstile')!;
+    expect(chapters.some((c) => c.entries.includes(turnstile))).toBe(false);
+    expect(manTag(turnstile, endless)).toMatch(/\(0b\)$/);
+    const book = buildBook(() => false, endless);
+    const folios = book.flatMap((s) => s.folios);
+    expect(new Set(folios).size).toBe(folios.length);
   });
 
   it('lays out front matter, chapters and the index as spreads with unique section-style folios', () => {
-    const book = buildBook(() => false);
+    const book = buildBook(() => false, chapters);
     expect(book[0]!.left.kind).toBe('title');
     expect(book.at(-1)!.left.kind).toBe('index');
     const folios = book.flatMap((s) => s.folios);
@@ -35,10 +55,10 @@ describe('Field Manual book structure', () => {
   });
 
   it('a sealed chapter keeps its divider but none of its entry pages', () => {
-    const sealed = buildBook((layer) => layer === 'firmware');
+    const sealed = buildBook((layer) => layer === 'firmware', chapters);
     const fw = sealed.filter((s) => s.chapter === '7');
     expect(fw.map((s) => s.left.kind)).toEqual(['divider']);
-    expect(sealed.length).toBeLessThan(buildBook(() => false).length);
+    expect(sealed.length).toBeLessThan(buildBook(() => false, chapters).length);
   });
 
   it('the permuted index rotates every word of each NAME line to the keyword column, alphabetised', () => {

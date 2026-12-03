@@ -690,7 +690,8 @@ export class FieldManualBinder {
 
   private dividerLeaf(c: Chapter, folio: string): Node[] {
     const open = manualStore.hasReached(c.layer);
-    const d = el('div', `bd-divider${open ? '' : ' sealed'} tint-${Number(c.no) % 3}`);
+    // Lettered Endless supplements ("5a") take their Daily neighbour's tint.
+    const d = el('div', `bd-divider${open ? '' : ' sealed'} tint-${Number.parseInt(c.no, 10) % 3}`);
     d.append(el('div', 'bd-div-num', c.no), el('div', 'bd-div-name', c.name), el('div', 'bd-div-sub', open ? LAYER_ART[c.layer].blurb : text('binder.divider.sealed')));
     if (!open) d.append(el('div', 'bd-seal', 'SEALED'));
     d.append(el('div', 'bd-div-folio', folio));

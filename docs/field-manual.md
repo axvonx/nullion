@@ -180,6 +180,9 @@ The approved `writing/manual/**/*.md` entries (names, blurbs, notes) are scaffol
 
 ## The Endless edition
 
+- **Already in debug builds (2026-12-03):** `bookChapters` in `src/game/manual-book.ts` lays out the Endless edition's
+  chapters (numbers in `ENDLESS_CHAPTER_NO`, in stack order), so every page, drafts included, can be opened. The
+  production book stays Daily-only until the rest of this section ships (ROADMAP.md, Milestone 3).
 - **Toggle.** "Show Endless creatures" expands the binder to all 29 layers. The toggle stays hidden until Endless
   ships, or until the player's first Endless run.
 - **Chapters.**

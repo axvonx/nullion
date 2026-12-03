@@ -1,4 +1,6 @@
-import { LAYERS, type LayerId } from '../core/layers';
+import { enforce } from '../core/enforce';
+import { ENDLESS_LAYERS, LAYERS, type LayerId } from '../core/layers';
+import { DEBUG } from '../keys';
 import { MANUAL_ENTRIES, type ManualEntry } from './manual';
 
 /**
@@ -7,7 +9,38 @@ import { MANUAL_ENTRIES, type ManualEntry } from './manual';
  * - An entry lives in the chapter of its shallowest Daily appearance; each deeper appearance gets a stub there.
  * - A chapter the player hasn't reached is sealed: its divider stays, its pages don't.
  * - Folios are section-style, as in the old manuals: chapter 4, page 6 is "4-6".
+ * - Two editions. The Daily edition (production) has the 10 Daily chapters, and a page seen only in Endless has no
+ *   place in it. The Endless edition (debug builds, until it ships) adds a chapter for each of the 19 Endless-only
+ *   layers, numbered as docs/field-manual.md's "The Endless edition" says, so every page can be reached. Daily
+ *   chapter numbers and man tags are the same in both: an entry seen in any Daily layer stays home there.
  */
+
+export type Edition = 'daily' | 'endless';
+/** Debug builds show the Endless edition, so pages seen only in Endless can be read and reviewed. */
+export const EDITION: Edition = DEBUG ? 'endless' : 'daily';
+
+/** Chapter numbers of the Endless-only layers (docs/field-manual.md, "The Endless edition"). */
+export const ENDLESS_CHAPTER_NO: Readonly<Partial<Record<LayerId, string>>> = {
+  internet: '0a',
+  browser: '0b',
+  bytecode: '2a',
+  jit: '2b',
+  linker: '3a',
+  'kernel-entry': '5a',
+  'kernel-arch': '5b',
+  'bus-fabric': '6a',
+  vmm: '8a',
+  ept: '8b',
+  smram: '9a',
+  'me-minix-user': '10a',
+  'me-minix-kern': '10b',
+  uarch: '11',
+  rtl: '12',
+  cmos: '13',
+  litho: '14',
+  bandgap: '15',
+  landauer: '16',
+};
 
 export interface Chapter {
   no: string;
@@ -40,16 +73,22 @@ export interface Spread {
   chapter?: string;
 }
 
-const DAILY = new Set<LayerId>(LAYERS.map((l) => l.id));
-
-export function bookChapters(entries: readonly ManualEntry[] = MANUAL_ENTRIES): Chapter[] {
-  const chapters: Chapter[] = LAYERS.map((l, i) => ({ no: String(i + 1), layer: l.id, name: l.name, entries: [], stubs: [] }));
+export function bookChapters(entries: readonly ManualEntry[] = MANUAL_ENTRIES, edition: Edition = EDITION): Chapter[] {
+  const dailyNo = new Map(LAYERS.map((l, i) => [l.id, String(i + 1)]));
+  const layers = edition === 'daily' ? LAYERS : ENDLESS_LAYERS;
+  const chapters: Chapter[] = layers.map((l) => {
+    const no = dailyNo.get(l.id) ?? ENDLESS_CHAPTER_NO[l.id];
+    enforce(no, `manual-book: Endless layer ${l.id} has no chapter number in ENDLESS_CHAPTER_NO`);
+    return { no, layer: l.id, name: l.name, entries: [], stubs: [] };
+  });
   const byLayer = new Map(chapters.map((c) => [c.layer, c]));
   for (const e of entries) {
-    const daily = e.sightings.filter((s) => DAILY.has(s.layer));
-    if (!daily.length) continue; // Endless-only: the Endless edition's business
-    byLayer.get(daily[0]!.layer)!.entries.push(e);
-    for (const s of daily.slice(1)) byLayer.get(s.layer)!.stubs.push({ entry: e, layer: s.layer });
+    const shown = e.sightings.filter((s) => byLayer.has(s.layer));
+    if (!shown.length) continue; // Daily edition: a page seen only in Endless has no chapter.
+    // Home: the shallowest Daily appearance when there is one (so man tags match between editions), else the shallowest.
+    const home = shown.find((s) => dailyNo.has(s.layer)) ?? shown[0]!;
+    byLayer.get(home.layer)!.entries.push(e);
+    for (const s of shown) if (s !== home) byLayer.get(s.layer)!.stubs.push({ entry: e, layer: s.layer });
   }
   return chapters;
 }
