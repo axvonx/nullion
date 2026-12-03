@@ -13,7 +13,7 @@ import { browserStorage, canPersistDaily, clearDaily, loadDaily, saveDaily, type
 import { Game } from './game/game';
 import { mountDynamicQuips } from './ui/dynamic-quips';
 import { finishDaily } from './game/stats';
-import { canPersistRun, clearRun, hasRun, loadBest, loadRun, newRunSeed, savedRunSeed, saveRun } from './game/endless-save';
+import { canPersistRun, clearRun, hasRun, loadBest, loadRun, loadRuns, newRunSeed, savedRunSeed, saveRun } from './game/endless-save';
 import { LOOK_SLOTS, looks, type LookSlot } from './looks';
 import { Scene } from './render/scene';
 import { ENDLESS_SINGULARITY_DEPTH, prepareSingularityScore } from './render/singularity';
@@ -168,6 +168,8 @@ async function boot() {
       else if (res.kind === 'resumed') notice = { text: text('notices.endless.resumed'), kind: 'info' };
       const best = loadBest(storage);
       if (best.kind === 'invalid') notice = { text: text('notices.endless.invalid', { reason: best.reason }), kind: 'error' };
+      const runs = loadRuns(storage);
+      if (runs.kind === 'invalid') notice = { text: text('notices.endless.invalid', { reason: runs.reason }), kind: 'error' };
     }
     // Endless is offered on the end card once the day is done (released 2026-11-27).
     hud.endless = () => {

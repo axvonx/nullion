@@ -1,6 +1,7 @@
 import { enforce } from '../core/enforce';
 import type { StackMode } from '../core/layers';
 import { rulesFor } from '../core/modes';
+import { TIER_IDS, type TierId } from '../core/tiers';
 import { storageKey } from '../keys';
 import { InvalidSaveError, type Game } from './game';
 import type { SaveStorage } from './daily-save';
@@ -9,11 +10,103 @@ import type { SaveStorage } from './daily-save';
  * The Endless run save and personal best. One run at a time: `nullion.endless.run` holds the run in progress (its
  * mode, prompt seed, rounds and phase, as `Game.snapshot`), so a reload, a closed tab or a new day resumes it with
  * the same wall-clock deadlines as the daily game. A finished run is removed and its depth kept as the best when it
- * beats it (`nullion.endless.best`). Storage trouble means no persistence, never an error; a save that is present
- * but unusable is removed and reported, like the daily save.
+ * beats it (`nullion.endless.best`), and every finished run adds one compact record to the run log
+ * (`nullion.endless.runs`), which is what achievements and a profile can count later: history cannot be rebuilt
+ * from a best. Storage trouble means no persistence, never an error; a save that is present but unusable is removed
+ * and reported, like the daily save.
  */
 const RUN_KEY = storageKey('endless.run');
 const BEST_KEY = storageKey('endless.best');
+const RUNS_KEY = storageKey('endless.runs');
+
+/** One finished Endless run, as played (frames per answer change with depth, so depth is stored, never recomputed). */
+export interface RunResult {
+  /** When it ended (wall-clock ms). */
+  at: number;
+  /** The run's seed. */
+  s: number;
+  /** Final depth in frames. */
+  d: number;
+  /** Answers per tier; a tier with none is absent. */
+  t: Partial<Record<TierId, number>>;
+  /** Rounds that ended without an answer. */
+  m: number;
+  /** Hearts left when it ended. */
+  h: number;
+}
+
+interface RunsFile {
+  v: 1;
+  runs: RunResult[];
+}
+
+const count = (x: unknown): x is number => typeof x === 'number' && Number.isInteger(x) && x >= 0;
+
+/** Null when `raw` is not a run log. */
+function parseRuns(raw: string): RunsFile | null {
+  let j: unknown;
+  try {
+    j = JSON.parse(raw);
+  } catch {
+    return null;
+  }
+  if (typeof j !== 'object' || j === null) return null;
+  const f = j as { v?: unknown; runs?: unknown };
+  if (f.v !== 1 || !Array.isArray(f.runs)) return null;
+  for (const r of f.runs as (Partial<RunResult> | null)[]) {
+    if (!r || typeof r.at !== 'number' || !Number.isInteger(r.s) || !count(r.d) || !count(r.m) || !count(r.h)) return null;
+    if (typeof r.t !== 'object' || r.t === null || Array.isArray(r.t)) return null;
+    for (const [k, n] of Object.entries(r.t)) if (!(TIER_IDS as readonly string[]).includes(k) || !count(n) || n === 0) return null;
+  }
+  return j as RunsFile;
+}
+
+function resultOf(game: Game, now: number): RunResult {
+  const t: Partial<Record<TierId, number>> = {};
+  let m = 0;
+  for (const r of game.rounds) {
+    if (r.locked) t[r.locked.entry.tier] = (t[r.locked.entry.tier] ?? 0) + 1;
+    else m++;
+  }
+  return { at: now, s: game.seed, d: game.depth, t, m, h: game.hearts };
+}
+
+/**
+ * Add a finished run to the log, once: a second call for the same run (same seed, depth and rounds as the newest
+ * record) adds nothing. An unreadable log is left alone here; `loadRuns` removes and reports it at the next start.
+ */
+function logRun(storage: SaveStorage, game: Game, now: number): void {
+  const raw = storage.getItem(RUNS_KEY);
+  const file = raw === null ? { v: 1 as const, runs: [] } : parseRuns(raw);
+  if (!file) return;
+  const r = resultOf(game, now);
+  const last = file.runs[file.runs.length - 1];
+  if (last && last.s === r.s && last.d === r.d && last.m === r.m && JSON.stringify(last.t) === JSON.stringify(r.t)) return;
+  file.runs.push(r);
+  storage.setItem(RUNS_KEY, JSON.stringify(file));
+}
+
+export type RunsLoad = { kind: 'none' } | { kind: 'runs'; runs: RunResult[] } | { kind: 'invalid'; reason: string };
+
+/** The log of finished runs, oldest first. One that is stored but malformed is removed and reported, like a bad save. */
+export function loadRuns(storage: SaveStorage | null): RunsLoad {
+  if (!storage) return { kind: 'none' };
+  let raw: string | null;
+  try {
+    raw = storage.getItem(RUNS_KEY);
+  } catch {
+    return { kind: 'none' };
+  }
+  if (raw === null) return { kind: 'none' };
+  const file = parseRuns(raw);
+  if (file) return { kind: 'runs', runs: file.runs };
+  try {
+    storage.removeItem(RUNS_KEY);
+  } catch {
+    /* unavailable storage */
+  }
+  return { kind: 'invalid', reason: `the stored Endless run log was not readable: ${raw.slice(0, 80)}` };
+}
 
 export interface EndlessBest {
   depth: number;
@@ -65,8 +158,8 @@ export function loadRun(storage: SaveStorage | null, game: Game): RunLoad {
 }
 
 /**
- * Write the run in progress. When it has ended, drop it and keep its depth if it is the best; returns the new best
- * then (so the end card can say so), otherwise null.
+ * Write the run in progress. When it has ended, drop it, add it to the run log and keep its depth if it is the best;
+ * returns the new best then (so the end card can say so), otherwise null.
  */
 export function saveRun(storage: SaveStorage | null, game: Game, now: number): EndlessBest | null {
   if (!storage) return null;
@@ -78,6 +171,7 @@ export function saveRun(storage: SaveStorage | null, game: Game, now: number): E
       return null;
     }
     storage.removeItem(RUN_KEY);
+    logRun(storage, game, now);
     const prev = loadBest(storage);
     if (prev.kind === 'best' && prev.best.depth >= game.depth) return null;
     const best: EndlessBest = { depth: game.depth, rounds: game.rounds.filter((r) => r.locked).length, at: now };

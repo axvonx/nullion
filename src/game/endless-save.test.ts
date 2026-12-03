@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { bankTestSet } from '../test-support/bank-set';
 import { Game, READ_MS } from './game';
 import type { SaveStorage } from './daily-save';
-import { canPersistRun, hasRun, loadBest, loadRun, saveRun, savedRunSeed } from './endless-save';
+import { canPersistRun, hasRun, loadBest, loadRun, loadRuns, saveRun, savedRunSeed } from './endless-save';
 
 class MemStorage implements SaveStorage {
   private m = new Map<string, string>();
@@ -99,5 +99,56 @@ describe('endless run save', () => {
     store.setItem('nullion.endless.best', 'nope');
     expect(loadBest(store).kind).toBe('invalid');
     expect(loadBest(store).kind).toBe('none');
+  });
+
+  it('every finished run is logged once, as played, whether or not it is the best', () => {
+    const store = new MemStorage();
+    expect(loadRuns(store)).toEqual({ kind: 'none' });
+    const p = play(1234);
+    p.answer();
+    p.answer();
+    saveRun(store, p.g, 1);
+    expect(loadRuns(store)).toEqual({ kind: 'none' }); // a run in progress is not history
+    p.timeout();
+    p.timeout();
+    p.timeout();
+    saveRun(store, p.g, 99);
+    saveRun(store, p.g, 120); // a second flush of the same finished run
+    const first = loadRuns(store);
+    if (first.kind !== 'runs') throw new Error(`expected a run log, got ${first.kind}`);
+    expect(first.runs).toHaveLength(1);
+    const r = first.runs[0]!;
+    expect(r).toMatchObject({ at: 99, s: 1234, d: p.g.depth, m: 3, h: 0 });
+    expect(Object.values(r.t).reduce((a, b) => a + b, 0)).toBe(2);
+    for (const round of p.g.rounds) if (round.locked) expect(r.t[round.locked.entry.tier]).toBeGreaterThan(0);
+
+    // A shallower run is no best, and is still logged, after the first.
+    const q = play(5);
+    q.timeout();
+    q.timeout();
+    q.timeout();
+    expect(saveRun(store, q.g, 200)).toBeNull();
+    const both = loadRuns(store);
+    if (both.kind !== 'runs') throw new Error(`expected a run log, got ${both.kind}`);
+    expect(both.runs.map((x) => [x.s, x.d, x.m])).toEqual([
+      [1234, p.g.depth, 3],
+      [5, 0, 3],
+    ]);
+  });
+
+  it('an unreadable run log is left alone by a finishing run, then removed and reported', () => {
+    for (const bad of ['nope', '{"v":2,"runs":[]}', '{"v":1,"runs":[{"at":1,"s":1,"d":-4,"t":{},"m":0,"h":0}]}', '{"v":1,"runs":[{"at":1,"s":1,"d":4,"t":{"nonsense":1},"m":0,"h":0}]}']) {
+      const store = new MemStorage();
+      store.setItem('nullion.debug.endless.runs', bad);
+      store.setItem('nullion.endless.runs', bad);
+      const q = play(5);
+      q.timeout();
+      q.timeout();
+      q.timeout();
+      saveRun(store, q.g, 200);
+      expect(store.getItem('nullion.endless.runs') ?? store.getItem('nullion.debug.endless.runs')).toBe(bad);
+      expect(loadRuns(store).kind).toBe('invalid');
+      expect(loadRuns(store).kind).toBe('none');
+    }
   });
 });

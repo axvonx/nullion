@@ -7,6 +7,10 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Endless keeps a run log:** every finished run adds a compact record (depth, answers per tier, misses, hearts,
+  when) under `nullion.endless.runs`, so achievements and a profile can count runs later. Nothing shows it yet. A
+  save-format addition.
+
 - **Saves ask to be kept:** finishing a day asks the browser not to clear the game's storage when the site sits
   idle (`navigator.storage.persist()`).
 
