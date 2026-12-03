@@ -7,6 +7,9 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Saves ask to be kept:** finishing a day asks the browser not to clear the game's storage when the site sits
+  idle (`navigator.storage.persist()`).
+
 ## 0.7.0-alpha — 2026-12-03
 
 - **Dailies draw on the whole bank, curated:** every day has one everyday-computing prompt, an easy opener and at

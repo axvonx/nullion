@@ -115,7 +115,7 @@ The user's time is the scarce resource, so per category the only manual work sho
   - Day records are immutable and keyed by puzzle, so importing is a union merge: no conflicts, and nothing like version control is needed. Streaks and averages are recomputed. If the same day was played on two devices, keep the earliest completion.
   - Old versions upgrade forward. A file from a newer version is refused loudly.
   - Transport: download or upload a file, copy and paste text, and later a QR code.
-- **Safari storage eviction:** iOS Safari deletes script-written storage after 7 days without a visit. Call `navigator.storage.persist()`, and prompt an export after long streaks.
+- **Safari storage eviction:** iOS Safari deletes script-written storage after 7 days without a visit. `navigator.storage.persist()` is requested when a day is finished (2026-12-03; whether Safari honours it against the 7-day rule is unverified). Still to do: prompt an export after long streaks.
 - **History is stored as played** (tier and frames per answer), so re-tiering or retiring a category never rewrites past days.
 - **Stats are self-reported.** That's fine until leaderboards exist; those need server-issued signed receipts per answer, as krillion does.
 - **Shared state needs a small API next to the static site,** not a hosting move:

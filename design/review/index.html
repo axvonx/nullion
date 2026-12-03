@@ -90,7 +90,7 @@ textarea { width: 100%; min-height: 64px; background: var(--bg); border: 1px sol
 .decision-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
 .decision-bar select { background: var(--bg); border: 1px solid var(--rule); border-radius: 3px; padding: 5px 8px; }
 
-/* Single-column tabs (Triage, Dupes, Links, Misc) */
+/* Single-column tabs (Triage, Dupes, Misc) */
 .page { max-width: 1180px; margin: 0 auto; padding: 16px 20px 60px; }
 .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
 .toolbar input[type=search], .toolbar select { background: var(--panel); border: 1px solid var(--rule); border-radius: 3px; padding: 5px 8px; }
@@ -144,9 +144,8 @@ const state = {
   triageFilter: 'all',
   triageSearch: '',
   dupesFilter: 'all',
-  linksFilter: 'all',
   data: null,
-  decisions: { drafts: {}, triage: {}, dupes: {}, linkHosts: {}, misc: {} },
+  decisions: { drafts: {}, triage: {}, dupes: {}, misc: {} },
 };
 
 let saveTimer = null;
@@ -182,14 +181,12 @@ function renderTabs() {
     drafts: [Object.values(dec.drafts).filter((x) => x.verdict).length, d.drafts.length],
     triage: [Object.values(dec.triage).filter((x) => x.verdict).length, d.triage.length],
     dupes: [Object.values(dec.dupes).filter((x) => x.action).length, d.dupes.pairs.length],
-    links: [Object.values(dec.linkHosts).filter((x) => x.action).length, d.linkHosts.length],
     misc: [Object.values(dec.misc).filter((x) => x.choice).length, d.misc.length],
   };
   const defs = [
     ['drafts', 'Drafts'],
     ['triage', 'Triage'],
     ['dupes', 'Dupes'],
-    ['links', 'Link Hosts'],
     ['misc', 'Misc & Feel'],
   ];
   const nav = $('#tabs');
@@ -646,72 +643,6 @@ function renderDupes() {
   );
 }
 
-function renderLinks() {
-  const hosts = state.data.linkHosts.filter((h) => {
-    const act = state.decisions.linkHosts[h.host]?.action;
-    if (state.linksFilter === 'undecided') return !act;
-    return true;
-  });
-
-  const toolbar = el(
-    'div',
-    { class: 'toolbar' },
-    el(
-      'select',
-      {
-        onchange: (e) => {
-          state.linksFilter = e.target.value;
-          render();
-        },
-      },
-      el('option', { value: 'all', selected: state.linksFilter === 'all' }, `All hosts (${state.data.linkHosts.length})`),
-      el('option', { value: 'undecided', selected: state.linksFilter === 'undecided' }, 'Undecided only'),
-    ),
-    el('span', { class: 'muted mono' }, `${hosts.length} hosts shown`),
-  );
-
-  return el(
-    'div',
-    { class: 'page' },
-    toolbar,
-    ...hosts.map((h) => {
-      const dec = state.decisions.linkHosts[h.host] ?? {};
-      const setA = (action) => {
-        state.decisions.linkHosts[h.host] = { action: dec.action === action ? undefined : action, count: h.items.length };
-        save();
-        render();
-      };
-      return el(
-        'div',
-        { class: 'card' },
-        el(
-          'div',
-          { class: 'card-row' },
-          el('div', {}, el('b', { class: 'mono' }, h.host), ' ', el('span', { class: 'pill' }, `${h.items.length} link${h.items.length === 1 ? '' : 's'}`)),
-          el(
-            'div',
-            { class: 'actions' },
-            el('button', { type: 'button', class: `btn ok ${dec.action === 'allow' ? 'active' : ''}`, onclick: () => setA('allow') }, 'Allow host'),
-            el('button', { type: 'button', class: `btn fault ${dec.action === 'skip' ? 'active' : ''}`, onclick: () => setA('skip') }, 'Skip'),
-          ),
-        ),
-        el(
-          'details',
-          { style: 'margin-top:6px' },
-          el('summary', {}, `Sample links (${h.items.slice(0, 3).map((x) => x.answer).join(', ')}${h.items.length > 3 ? '…' : ''})`),
-          el(
-            'ul',
-            { class: 'url-list' },
-            ...h.items.map((it) =>
-              el('li', {}, el('span', { class: 'mono muted' }, `${it.category} · `), el('b', {}, it.answer), ' — ', el('a', { href: it.url, target: '_blank', rel: 'noopener' }, it.url)),
-            ),
-          ),
-        ),
-      );
-    }),
-  );
-}
-
 function renderMisc() {
   return el(
     'div',
@@ -780,9 +711,7 @@ function render() {
         ? renderTriage()
         : state.tab === 'dupes'
           ? renderDupes()
-          : state.tab === 'links'
-            ? renderLinks()
-            : renderMisc();
+          : renderMisc();
   view.replaceChildren(body);
 }
 
@@ -812,11 +741,6 @@ $('#copySummary').addEventListener('click', async () => {
   if (dupes.length) {
     lines.push('\n## Dupes');
     for (const [, v] of dupes) lines.push(`- ${v.category}: "${v.a}" / "${v.b}" -> ${v.action}`);
-  }
-  const hosts = Object.entries(dec.linkHosts).filter(([, v]) => v.action === 'allow');
-  if (hosts.length) {
-    lines.push('\n## Allow link hosts');
-    lines.push(hosts.map(([h]) => `- ${h}`).join('\n'));
   }
   const misc = Object.entries(dec.misc).filter(([, v]) => v.choice || v.note);
   if (misc.length) {
@@ -852,7 +776,6 @@ window.addEventListener('keydown', (e) => {
         drafts: saved.drafts ?? {},
         triage: saved.triage ?? {},
         dupes: saved.dupes ?? {},
-        linkHosts: saved.linkHosts ?? {},
         misc: saved.misc ?? {},
       };
     }

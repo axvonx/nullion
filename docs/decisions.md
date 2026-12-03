@@ -196,8 +196,8 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     got through the probe).
   - *Launch bank size:* the 150-category bar is met; the count no longer gates launch.
   - *Spoilers:* public answer lists in the repo are accepted; obfuscation can come later.
-  - *Domain weighting:* `everyday-computing` is first-class (every day); the other four domains are regular. Not
-    wired into the schedule yet.
+  - *Domain weighting:* `everyday-computing` is first-class (every day); the other four domains are regular. Wired
+    the same day (`FIRST_CLASS` in `src/data/schedule.ts`).
   - *Answer-key casing:* lowercase except proper nouns and acronyms, for `(auto)` lines; confirmed lines go to the
     owner as a sheet. Supersedes "consider" in the casing pin above.
   - *Duplicates:* the 60 pairs `scripts/bank-dupes.py` flagged that day are distinct answers
@@ -205,6 +205,11 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   - *Merges closed with no change:* Magma stays an alias on GOST 28147-89; stack overflow stays apart from
     stack-based buffer overflow.
   - *Naming waits for the prop pools:* only Daily-layer entities are named for now.
+  - *Link hosts (withdrawn the same day):* the sheet also approved 27 non-Wikipedia hosts for reference links. It
+    changed nothing and never will: players have not seen `bank/links` since 2026-11-29 and the scorer reads only its
+    Wikipedia URLs. `scripts/verify-links.py`, `design/links/` and the review desk's Link Hosts tab were deleted
+    (run alone, the script rewrote `bank/links/` from old proposals and dropped 2,847 link lines). The pipeline's
+    links stage owns `bank/links/`.
 - **Machines, zones and layer names (owner, 2026-12-03; pinned from a brainstorm, nothing built).**
   - **Machines.** The Endless stack today is one machine, x86 Linux. Other machines (x86 Windows, PPC Linux, rarer
     ones like RSX-11) are to be unlockable (conditions undecided). The word is **machine**, labelled by target

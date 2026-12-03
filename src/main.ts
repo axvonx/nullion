@@ -19,6 +19,7 @@ import { Scene } from './render/scene';
 import { ENDLESS_SINGULARITY_DEPTH, prepareSingularityScore } from './render/singularity';
 import { DEFAULT_SETTINGS, settings, type Settings } from './settings';
 import { prefs } from './prefs';
+import { requestPersistentStorage } from './store';
 import { sound } from './audio/sound';
 import { startFavicon } from './ui/favicon';
 import { rowsOf } from './ui/end-card';
@@ -193,7 +194,12 @@ async function boot() {
     scene.setWorldSeed(worldSeed, seedOverride ?? worldSeed * 997);
     // Only a real daily game counts toward stats: the same rule as the save (Endless and every debug mode never do).
     const counted = game;
-    hud.setGame(game, formatLocalDate(date), persisting ? () => finishDaily(storage, counted) : undefined);
+    hud.setGame(game, formatLocalDate(date), persisting
+      ? () => {
+          requestPersistentStorage();
+          return finishDaily(storage, counted);
+        }
+      : undefined);
     hud.setScrollMode(s.mode === 'scroll' || rules.forcesScrollMode);
     if (notice) hud.notify(notice.text, notice.kind);
     // Field Manual stamps record the day and the prompt being answered; a save it couldn't read is reported once.

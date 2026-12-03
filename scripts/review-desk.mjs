@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-// The review desk: a local interactive UI for REVIEW.md (drafted categories, triage, dupes, link hosts, feel checks).
+// The review desk: a local interactive UI for REVIEW.md (drafted categories, triage, dupes, feel checks).
 //   npm run review  (or: node scripts/review-desk.mjs) → http://127.0.0.1:4871
-// Reads live from bank/, bank/reports/, scripts/bank/obvious-draft/, design/triage/ranked.md, design/links/review.txt,
+// Reads live from bank/, bank/reports/, scripts/bank/obvious-draft/, design/triage/ranked.md,
 // and scripts/bank-dupes.py; reads/writes design/review/decisions.json (atomic rename on each save). Zero dependencies.
 import http from 'node:http';
 import fs from 'node:fs';
@@ -245,25 +245,6 @@ function loadDupes() {
   }
 }
 
-function loadLinkHosts() {
-  const txt = readText(path.join(REPO, 'design', 'links', 'review.txt'));
-  const byHost = new Map();
-  for (const line of txt.split(/\r?\n/)) {
-    const parts = line.split(' · ').map((s) => s.trim());
-    if (parts.length < 3) continue;
-    const [category, answer, url] = parts;
-    let host = '';
-    try {
-      host = new URL(url).hostname.replace(/^www\./, '');
-    } catch {
-      continue;
-    }
-    if (!byHost.has(host)) byHost.set(host, { host, items: [] });
-    byHost.get(host).items.push({ category, answer, url });
-  }
-  return [...byHost.values()].sort((a, b) => b.items.length - a.items.length || a.host.localeCompare(b.host));
-}
-
 const MISC_ITEMS = [
   {
     id: 'turing-award-winner',
@@ -321,7 +302,7 @@ http
     if (url.pathname === '/api/data' && req.method === 'GET') {
       let payload;
       try {
-        payload = { drafts: loadDrafts(), triage: loadTriage(), dupes: loadDupes(), linkHosts: loadLinkHosts(), misc: MISC_ITEMS };
+        payload = { drafts: loadDrafts(), triage: loadTriage(), dupes: loadDupes(), misc: MISC_ITEMS };
       } catch (e) {
         console.error(e);
         return send(res, 500, JSON.stringify({ error: e.message }));

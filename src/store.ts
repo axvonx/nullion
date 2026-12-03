@@ -25,3 +25,14 @@ export function persisted<T extends object>(key: string, defaults: T) {
     },
   };
 }
+
+/**
+ * Ask the browser to keep this site's storage (saves, stats, the Field Manual) when it clears idle sites. Called once
+ * a day is finished, not at load: Firefox asks the player, and a prompt on first paint would be noise. A browser
+ * without the API, or one that answers no, is an expected condition; the game plays the same either way.
+ */
+export function requestPersistentStorage(): void {
+  const storage = (navigator as Navigator & { storage?: StorageManager }).storage;
+  if (!storage?.persist) return;
+  void storage.persist();
+}

@@ -1,6 +1,6 @@
 # Owner review queue
 
-Updated 2026-12-03 (0.5.2-alpha). Things only the owner can decide, most important first. Tick or delete items as
+Updated 2026-12-03 (0.7.0-alpha). Things only the owner can decide, most important first. Tick or delete items as
 they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
@@ -85,10 +85,6 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
   Endless critters. Name them in the naming desk (`npm run naming`), then `python3 -I scripts/manual-from-desk.py`
   drafts their pages. The True Endless ones first need an inventory rebuild (`scripts/naming-inventory.mjs`).
   A new prop without a page now fails `npm test`.
-- **Reference links (27 hosts approved 2026-12-03, not applied yet):** the hosts are in `scripts/verify-links.py`'s
-  `HOSTS` (they carry 1,512 of the 2,498 links in `design/links/review.txt`). Running that script on its own rewrote
-  `bank/links/` from the proposals and dropped 2,847 link lines in 66 files (restored from git), so the links wait
-  until Claude finds the entry point that keeps the other link sources. The other 850 or so hosts stay out.
 
 ## 3. Writing (whenever you want to start)
 
@@ -123,7 +119,7 @@ fast-dive button, and machine unlocks.
 | "stack frames" in the end card's summary line | Call stack (Wikipedia) |
 | Each layer badge in the end card's stack (bitmaps, so the link carries the name for hover and screen readers) | that layer's article (`wiki` in `src/layers/<id>.ts`, all checked to exist) |
 | Tier names: backtrace hover line, answer-sheet group heads, all-time stats rows, title "How to play" tier guide | Off-by-one error, Null pointer, Memory leak, Race condition, Heisenbug, Soft error (Bit Flip) |
-| Answers in the answer sheet, and the row's ↗ | checked reference links (`bank/links/`), else a Wikipedia search |
+| Answers in the answer sheet, and the row's ↗ | a web search for the answer (engine chosen in Settings); `bank/links/` is scoring evidence only since 2026-11-29 |
 
 Left unlinked on purpose (accepted by the owner 2026-11-27):
 
