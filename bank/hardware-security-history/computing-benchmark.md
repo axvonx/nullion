@@ -88,7 +88,6 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - bombardier (auto)
 - SIPp (auto)
 - oha (auto)
-- plow (auto)
 
 ## Race condition
 - glmark2 (auto)
@@ -105,6 +104,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - autobench (auto)
 - asv | py-asv | airspeed velocity (auto)
 - ioping (auto)
+- plow (auto)
 
 ## Heisenbug
 - BIG-Bench Hard | BBH (auto)
