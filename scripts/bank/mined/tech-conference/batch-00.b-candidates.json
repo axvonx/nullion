@@ -47,9 +47,9 @@
    "evidence": "Games Convention Asia (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
-   "name": "IFA",
+   "name": "IFA Berlin",
    "aliases": [
-    "IFA Berlin"
+    "IFA"
    ],
    "judge": "leak",
    "evidence": "IFA Berlin (Wikipedia Category:Computer-related trade shows (article titles))"
@@ -57,7 +57,7 @@
   {
    "name": "Tokyo Game Show",
    "aliases": [],
-   "judge": "race",
+   "judge": "leak",
    "evidence": "Tokyo Game Show (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
@@ -79,27 +79,6 @@
    "evidence": "ChinaJoy (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
-   "name": "Apple Expo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Apple Expo (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  {
-   "name": "Macworld Expo",
-   "aliases": [
-    "Macworld/iWorld",
-    "Macworld"
-   ],
-   "judge": "race",
-   "evidence": "Macworld/iWorld (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "MacExpo London",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "MacExpo London (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  {
    "name": "Paris Games Week",
    "aliases": [],
    "judge": "race",
@@ -116,13 +95,13 @@
   {
    "name": "Summer Game Fest",
    "aliases": [],
-   "judge": "leak",
+   "judge": "race",
    "evidence": "Summer Game Fest (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
    "name": "PlayStation Experience",
    "aliases": [],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "PlayStation Experience (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
@@ -132,34 +111,30 @@
    "evidence": "Nordic Game (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
-   "name": "Taipei Game Show",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Taipei Game Show (Wikipedia Category:Computer-related trade shows (article titles))"
+   "name": "Game Developers Conference",
+   "aliases": [
+    "GDC"
+   ],
+   "judge": "npe",
+   "evidence": "Russian Game Developers Conference (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
-   "name": "Brasil Game Show",
+   "name": "Apple Expo",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Brasil Game Show (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  {
-   "name": "G-Star",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "G-Star (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  {
-   "name": "GITEX",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "GITEX (Wikipedia Category:Computer-related trade shows (article titles))"
+   "evidence": "Apple Expo (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
    "name": "CEATEC",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "CEATEC (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  {
+   "name": "GITEX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GITEX (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
    "name": "Dmexco",
@@ -174,10 +149,40 @@
    "evidence": "Ad:tech (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
-   "name": "Game Connection",
+   "name": "Brasil Game Show",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Game Connection (Wikipedia Category:Computer-related trade shows (article titles))"
+   "evidence": "Brasil Game Show (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  {
+   "name": "Taipei Game Show",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taipei Game Show (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  {
+   "name": "G-Star",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G-Star (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  {
+   "name": "Asia Game Show",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Asia Game Show (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  {
+   "name": "IgroMir",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IgroMir (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  {
+   "name": "Lisboa Games Week",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lisboa Games Week (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
    "name": "Midwest Gaming Classic",
@@ -199,7 +204,9 @@
   },
   {
    "name": "Nintendo Space World",
-   "aliases": [],
+   "aliases": [
+    "Space World"
+   ],
    "judge": "heisenbug",
    "evidence": "Nintendo Space World (Wikipedia Category:Video game trade shows (article titles))"
   },
@@ -212,36 +219,10 @@
    "evidence": "European Computer Trade Show (Wikipedia Category:Video game trade shows (article titles))"
   },
   {
-   "name": "Lisboa Games Week",
+   "name": "Game Connection",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Lisboa Games Week (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  {
-   "name": "IgroMir",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "IgroMir (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  {
-   "name": "Game Developers Conference",
-   "aliases": [
-    "GDC"
-   ],
-   "judge": "leak",
-   "evidence": "Russian Game Developers Conference (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  {
-   "name": "Australian Game Developers Conference",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Australian Game Developers Conference (Wikipedia Category:Video game trade shows (article titles))"
-  },
-  {
-   "name": "Russian Game Developers Conference",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Russian Game Developers Conference (Wikipedia Category:Computer-related trade shows (article titles))"
+   "evidence": "Game Connection (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
    "name": "Bengaluru Tech Summit",
@@ -250,10 +231,16 @@
    "evidence": "Bengaluru Tech Summit (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
-   "name": "World of Commodore",
+   "name": "Amusement Expo",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "World of Commodore (Wikipedia Category:Computer-related trade shows (article titles))"
+   "evidence": "Amusement Expo (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  {
+   "name": "Japan Amusement Expo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japan Amusement Expo (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
    "name": "Search Engine Strategies",
@@ -262,22 +249,34 @@
    "evidence": "Search Engine Strategies (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
-   "name": "SIMO TCI",
+   "name": "MacExpo London",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "SIMO TCI (Wikipedia Category:Computer-related trade shows (article titles))"
+   "evidence": "MacExpo London (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
-   "name": "Asia Game Show",
+   "name": "World of Commodore",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Asia Game Show (Wikipedia Category:Computer-related trade shows (article titles))"
+   "evidence": "World of Commodore (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
-   "name": "Games Convention Asia",
+   "name": "SAScon",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Games Convention Asia (Wikipedia Category:Computer-related trade shows (article titles))"
+   "evidence": "SAScon (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  {
+   "name": "Ludicious",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ludicious (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  {
+   "name": "Nvision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nvision (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
    "name": "EB Games Expo",
@@ -292,22 +291,46 @@
    "evidence": "Tehran Game Convention (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
-   "name": "Japan Amusement Expo",
+   "name": "Russian Game Developers Conference",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Japan Amusement Expo (Wikipedia Category:Computer-related trade shows (article titles))"
+   "evidence": "Russian Game Developers Conference (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
-   "name": "Amusement Expo",
+   "name": "Australian Game Developers Conference",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Amusement Expo (Wikipedia Category:Computer-related trade shows (article titles))"
+   "evidence": "Australian Game Developers Conference (Wikipedia Category:Video game trade shows (article titles))"
   },
   {
-   "name": "DreamHack",
+   "name": "Gamers' Day",
    "aliases": [],
-   "judge": "race",
-   "evidence": "memory (no source)"
+   "judge": "heisenbug",
+   "evidence": "Gamers' Day (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  {
+   "name": "Game Design Expo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Game Design Expo (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  {
+   "name": "Gamercom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gamercom (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  {
+   "name": "SIMO TCI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIMO TCI (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  {
+   "name": "EComXpo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EComXpo (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   {
    "name": "Chaos Communication Congress",
@@ -340,66 +363,16 @@
    "evidence": "Black Hat (conference) (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "ShmooCon",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ShmooCon (Wikipedia Category:Hacker conventions (article titles))"
-  },
-  {
-   "name": "Summercon",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Summercon (Wikipedia Category:Hacker conventions (article titles))"
-  },
-  {
-   "name": "Hackers on Planet Earth",
-   "aliases": [
-    "HOPE"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Hackers on Planet Earth (Wikipedia Category:Hacker conventions (article titles))"
-  },
-  {
-   "name": "Hacking at Random",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Hacking at Random (Wikipedia Category:Hacker conventions (article titles))"
-  },
-  {
-   "name": "May Contain Hackers",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "May Contain Hackers (Wikipedia Category:Hacker conventions (article titles))"
-  },
-  {
-   "name": "What the Hack",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "What the Hack (Wikipedia Category:Hacker conventions (article titles))"
-  },
-  {
-   "name": "Still Hacking Anyway",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Still Hacking Anyway (Wikipedia Category:Hacker conventions (article titles))"
-  },
-  {
-   "name": "Observe. Hack. Make.",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Observe. Hack. Make. (Wikipedia Category:Hacker conventions (article titles))"
-  },
-  {
-   "name": "What Hackers Yearn",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "What Hackers Yearn (Wikipedia Category:Hacker conventions (article titles))"
-  },
-  {
    "name": "BornHack",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "BornHack (Wikipedia Category:Hacker conventions (article titles))"
+  },
+  {
+   "name": "Easterhegg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Easterhegg (Wikipedia Category:Hacker conventions (article titles))"
   },
   {
    "name": "Electromagnetic Field",
@@ -416,10 +389,18 @@
    "evidence": "Gulaschprogrammiernacht (Wikipedia Category:Hacker conventions (article titles))"
   },
   {
-   "name": "Easterhegg",
+   "name": "Hacking at Random",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Easterhegg (Wikipedia Category:Hacker conventions (article titles))"
+   "evidence": "Hacking at Random (Wikipedia Category:Hacker conventions (article titles))"
+  },
+  {
+   "name": "Hackers on Planet Earth",
+   "aliases": [
+    "HOPE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hackers on Planet Earth (Wikipedia Category:Hacker conventions (article titles))"
   },
   {
    "name": "HoHoCon",
@@ -440,16 +421,16 @@
    "evidence": "MalCon (Wikipedia Category:Hacker conventions (article titles))"
   },
   {
+   "name": "May Contain Hackers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "May Contain Hackers (Wikipedia Category:Hacker conventions (article titles))"
+  },
+  {
    "name": "PhreakNIC",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "PhreakNIC (Wikipedia Category:Hacker conventions (article titles))"
-  },
-  {
-   "name": "THOTCON",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "THOTCON (Wikipedia Category:Hacker conventions (article titles))"
   },
   {
    "name": "Security BSides",
@@ -460,10 +441,54 @@
    "evidence": "Security BSides (Wikipedia Category:Hacker conventions (article titles))"
   },
   {
+   "name": "ShmooCon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ShmooCon (Wikipedia Category:Hacker conventions (article titles))"
+  },
+  {
+   "name": "Still Hacking Anyway",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Still Hacking Anyway (Wikipedia Category:Hacker conventions (article titles))"
+  },
+  {
+   "name": "Summercon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Summercon (Wikipedia Category:Hacker conventions (article titles))"
+  },
+  {
+   "name": "THOTCON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "THOTCON (Wikipedia Category:Hacker conventions (article titles))"
+  },
+  {
+   "name": "What Hackers Yearn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "What Hackers Yearn (Wikipedia Category:Hacker conventions (article titles))"
+  },
+  {
+   "name": "What the Hack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "What the Hack (Wikipedia Category:Hacker conventions (article titles))"
+  },
+  {
    "name": "Wireless Battle of the Mesh",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "Wireless Battle of the Mesh (Wikipedia Category:Hacker conventions (article titles))"
+  },
+  {
+   "name": "Observe. Hack. Make.",
+   "aliases": [
+    "OHM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Observe. Hack. Make. (Wikipedia Category:Hacker conventions (article titles))"
   },
   {
    "name": "DerbyCon",
@@ -476,12 +501,6 @@
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "Ekoparty (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "RootedCON",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "RootedCON (Wikipedia Category:Computer conferences (article titles))"
   },
   {
    "name": "Hack.lu",
@@ -500,6 +519,12 @@
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "Positive Hack Days (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "RootedCON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RootedCON (Wikipedia Category:Computer conferences (article titles))"
   },
   {
    "name": "SIGINT",
@@ -522,59 +547,10 @@
    "evidence": "Computers, Freedom and Privacy Conference (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "HackMIT",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "HackMIT (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "HackTX",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "HackTX (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "BattleHack",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "BattleHack (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
    "name": "The Diana Initiative",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "The Diana Initiative (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "RSA Conference",
-   "aliases": [
-    "RSAC Conference",
-    "RSAC"
-   ],
-   "judge": "leak",
-   "evidence": "RSAC Conference (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "IEEE Symposium on Security and Privacy",
-   "aliases": [
-    "IEEE S&P"
-   ],
-   "judge": "race",
-   "evidence": "IEEE Symposium on Security and Privacy (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "FOSDEM",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "FOSDEM (Wikipedia Category:Linux conferences (article titles))"
-  },
-  {
-   "name": "linux.conf.au",
-   "aliases": [
-    "Linux.conf.au"
-   ],
-   "judge": "race",
-   "evidence": "Linux.conf.au (Wikipedia Category:Linux conferences (article titles))"
   },
   {
    "name": "Chemnitz Linux Days",
@@ -603,6 +579,12 @@
    "evidence": "FLISOL (Wikipedia Category:Linux conferences (article titles))"
   },
   {
+   "name": "FOSDEM",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "FOSDEM (Wikipedia Category:Linux conferences (article titles))"
+  },
+  {
    "name": "FOSS.IN",
    "aliases": [],
    "judge": "heisenbug",
@@ -628,12 +610,8 @@
   },
   {
    "name": "Linux Kernel Developers Summit",
-   "aliases": [
-    "kernel summit",
-    "Maintainer Summit",
-    "maintainers summit"
-   ],
-   "judge": "race",
+   "aliases": [],
+   "judge": "heisenbug",
    "evidence": "Linux Kernel Developers Summit (Wikipedia Category:Linux conferences (article titles))"
   },
   {
@@ -647,16 +625,16 @@
    "aliases": [
     "Ottawa Linux Symposium"
    ],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "Linux Symposium (Wikipedia Category:Linux conferences (article titles))"
   },
   {
-   "name": "Linux Plumbers Conference",
+   "name": "linux.conf.au",
    "aliases": [
-    "plumbers conference"
+    "LCA"
    ],
    "judge": "race",
-   "evidence": "2  plumbers conference (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
+   "evidence": "Linux.conf.au (Wikipedia Category:Linux conferences (article titles))"
   },
   {
    "name": "LinuxFest Northwest",
@@ -685,16 +663,8 @@
    "evidence": "Ontario Linux Fest (Wikipedia Category:Linux conferences (article titles))"
   },
   {
-   "name": "Open Source Day",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Open Source Day (Wikipedia Category:Linux conferences (article titles))"
-  },
-  {
    "name": "Open Source Summit",
-   "aliases": [
-    "LinuxCon"
-   ],
+   "aliases": [],
    "judge": "race",
    "evidence": "Open Source Summit (Wikipedia Category:Linux conferences (article titles))"
   },
@@ -715,7 +685,7 @@
    "aliases": [
     "SCALE"
    ],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "Southern California Linux Expo (Wikipedia Category:Linux conferences (article titles))"
   },
   {
@@ -781,14 +751,12 @@
    "aliases": [
     "OSCON"
    ],
-   "judge": "leak",
+   "judge": "race",
    "evidence": "O'Reilly Open Source Convention (Wikipedia Category:Free-software conferences (article titles))"
   },
   {
    "name": "Open Source Developers' Conference",
-   "aliases": [
-    "OSDC"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
    "evidence": "Open Source Developers' Conference (Wikipedia Category:Free-software conferences (article titles))"
   },
@@ -799,22 +767,12 @@
    "evidence": "Wizards of OS (Wikipedia Category:Free-software conferences (article titles))"
   },
   {
-   "name": "Linux Vacation / Eastern Europe",
-   "aliases": [],
+   "name": "ACM Conference on Fairness, Accountability, and Transparency",
+   "aliases": [
+    "FAccT"
+   ],
    "judge": "heisenbug",
-   "evidence": "Linux Vacation / Eastern Europe (Wikipedia Category:Linux conferences (article titles))"
-  },
-  {
-   "name": "CIFSTCon",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "2  CIFSTCon (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
-  },
-  {
-   "name": "Euromicro Conference",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "2  euromicro conference (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
+   "evidence": "ACM Conference on Fairness, Accountability, and Transparency (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
    "name": "AAAI/ACM Conference on AI, Ethics, and Society",
@@ -825,18 +783,8 @@
    "evidence": "AAAI/ACM Conference on AI, Ethics, and Society (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
-   "name": "ACM Conference on Fairness, Accountability, and Transparency",
-   "aliases": [
-    "FAccT"
-   ],
-   "judge": "race",
-   "evidence": "ACM Conference on Fairness, Accountability, and Transparency (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
-  },
-  {
    "name": "ACM Conference on Hypertext and Social Media",
-   "aliases": [
-    "ACM Hypertext"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
    "evidence": "ACM Conference on Hypertext and Social Media (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
@@ -845,22 +793,22 @@
    "aliases": [
     "RecSys"
    ],
-   "judge": "race",
-   "evidence": "ACM Conference on Recommender Systems (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
-  },
-  {
-   "name": "ACM International Conference on the Foundations of Software Engineering",
-   "aliases": [
-    "ESEC/FSE"
-   ],
    "judge": "heisenbug",
-   "evidence": "ACM International Conference on the Foundations of Software Engineering (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
+   "evidence": "ACM Conference on Recommender Systems (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
    "name": "ACM Multimedia",
    "aliases": [],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "ACM Multimedia (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
+  },
+  {
+   "name": "ACM International Conference on the Foundations of Software Engineering",
+   "aliases": [
+    "FSE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ACM International Conference on the Foundations of Software Engineering (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
    "name": "ACM Symposium on User Interface Software and Technology",
@@ -871,36 +819,28 @@
    "evidence": "ACM Symposium on User Interface Software and Technology (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
-   "name": "Supercomputing",
+   "name": "Supercomputing Conference",
    "aliases": [
-    "ACM/IEEE Supercomputing Conference",
-    "SC Conference"
+    "SC",
+    "ACM/IEEE Supercomputing Conference"
    ],
-   "judge": "leak",
+   "judge": "race",
    "evidence": "ACM/IEEE Supercomputing Conference (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
-   "name": "ACM/IEEE Virtual Reality International Conference",
+   "name": "IEEE Virtual Reality",
    "aliases": [
-    "IEEE VR"
+    "ACM/IEEE Virtual Reality International Conference"
    ],
    "judge": "heisenbug",
    "evidence": "ACM/IEEE Virtual Reality International Conference (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
-  },
-  {
-   "name": "CHI",
-   "aliases": [
-    "Conference on Human Factors in Computing Systems"
-   ],
-   "judge": "leak",
-   "evidence": "Conference on Human Factors in Computing Systems (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
    "name": "Design Automation Conference",
    "aliases": [
     "DAC"
    ],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "Design Automation Conference (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
@@ -924,7 +864,7 @@
    "aliases": [
     "GECCO"
    ],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "Genetic and Evolutionary Computation Conference (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
@@ -932,7 +872,7 @@
    "aliases": [
     "Grace Hopper Celebration"
    ],
-   "judge": "leak",
+   "judge": "race",
    "evidence": "Grace Hopper Celebration of Women in Computing (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
@@ -948,7 +888,7 @@
    "aliases": [
     "ISCA"
    ],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "International Symposium on Computer Architecture (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
@@ -982,9 +922,9 @@
    "evidence": "OOPSLA (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
-   "name": "PLDI",
+   "name": "Programming Language Design and Implementation",
    "aliases": [
-    "Programming Language Design and Implementation"
+    "PLDI"
    ],
    "judge": "race",
    "evidence": "Programming Language Design and Implementation (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
@@ -1002,7 +942,7 @@
    "aliases": [
     "SIGCSE"
    ],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "SIGCSE Technical Symposium on Computer Science Education (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
@@ -1024,13 +964,13 @@
    "aliases": [
     "SODA"
    ],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "Symposium on Discrete Algorithms (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
-   "name": "SOSP",
+   "name": "Symposium on Operating Systems Principles",
    "aliases": [
-    "Symposium on Operating Systems Principles"
+    "SOSP"
    ],
    "judge": "race",
    "evidence": "Symposium on Operating Systems Principles (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
@@ -1048,21 +988,21 @@
    "aliases": [
     "PODC"
    ],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "Symposium on Principles of Distributed Computing (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
-   "name": "POPL",
+   "name": "Symposium on Principles of Programming Languages",
    "aliases": [
-    "Symposium on Principles of Programming Languages"
+    "POPL"
    ],
    "judge": "race",
    "evidence": "Symposium on Principles of Programming Languages (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
-   "name": "STOC",
+   "name": "Symposium on Theory of Computing",
    "aliases": [
-    "Symposium on Theory of Computing"
+    "STOC"
    ],
    "judge": "race",
    "evidence": "Symposium on Theory of Computing (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
@@ -1070,10 +1010,10 @@
   {
    "name": "The Web Conference",
    "aliases": [
-    "WWW Conference",
-    "International World Wide Web Conference"
+    "WWW",
+    "World Wide Web Conference"
    ],
-   "judge": "race",
+   "judge": "leak",
    "evidence": "The Web Conference (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
@@ -1085,49 +1025,45 @@
    "evidence": "AAAI/ACM Conference on AI, Ethics, and Society (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
-   "name": "Conference on Artificial General Intelligence",
+   "name": "Conference on Computer Vision and Pattern Recognition",
    "aliases": [
-    "AGI Conference"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Conference on Artificial General Intelligence (Wikipedia Category:Artificial intelligence conferences (article titles))"
-  },
-  {
-   "name": "CVPR",
-   "aliases": [
-    "Conference on Computer Vision and Pattern Recognition"
+    "CVPR"
    ],
    "judge": "leak",
    "evidence": "Conference on Computer Vision and Pattern Recognition (Wikipedia Category:Artificial intelligence conferences (article titles))"
   },
   {
-   "name": "NeurIPS",
+   "name": "Conference on Neural Information Processing Systems",
    "aliases": [
-    "Conference on Neural Information Processing Systems",
+    "NeurIPS",
     "NIPS"
    ],
    "judge": "leak",
    "evidence": "Conference on Neural Information Processing Systems (Wikipedia Category:Artificial intelligence conferences (article titles))"
   },
   {
-   "name": "Deep Learning Indaba",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Deep Learning Indaba (Wikipedia Category:Artificial intelligence conferences (article titles))"
-  },
-  {
-   "name": "ECML PKDD",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ECML PKDD (Wikipedia Category:Artificial intelligence conferences (article titles))"
-  },
-  {
-   "name": "European Conference on Artificial Intelligence",
+   "name": "International Conference on Machine Learning",
    "aliases": [
-    "ECAI"
+    "ICML"
    ],
-   "judge": "heisenbug",
-   "evidence": "European Conference on Artificial Intelligence (Wikipedia Category:Artificial intelligence conferences (article titles))"
+   "judge": "leak",
+   "evidence": "International Conference on Machine Learning (Wikipedia Category:Artificial intelligence conferences (article titles))"
+  },
+  {
+   "name": "International Conference on Learning Representations",
+   "aliases": [
+    "ICLR"
+   ],
+   "judge": "leak",
+   "evidence": "International Conference on Learning Representations (Wikipedia Category:Artificial intelligence conferences (article titles))"
+  },
+  {
+   "name": "International Joint Conference on Artificial Intelligence",
+   "aliases": [
+    "IJCAI"
+   ],
+   "judge": "race",
+   "evidence": "International Joint Conference on Artificial Intelligence (Wikipedia Category:Artificial intelligence conferences (article titles))"
   },
   {
    "name": "European Conference on Computer Vision",
@@ -1138,25 +1074,19 @@
    "evidence": "European Conference on Computer Vision (Wikipedia Category:Artificial intelligence conferences (article titles))"
   },
   {
-   "name": "ICAART",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ICAART (Wikipedia Category:Artificial intelligence conferences (article titles))"
-  },
-  {
-   "name": "ITU AI for Good",
+   "name": "International Conference on Computer Vision",
    "aliases": [
-    "AI for Good"
-   ],
-   "judge": "heisenbug",
-   "evidence": "ITU AI for Good (Wikipedia Category:Artificial intelligence conferences (article titles))"
-  },
-  {
-   "name": "ICASSP",
-   "aliases": [
-    "International Conference on Acoustics, Speech, and Signal Processing"
+    "ICCV"
    ],
    "judge": "race",
+   "evidence": "International Conference on Computer Vision (Wikipedia Category:Artificial intelligence conferences (article titles))"
+  },
+  {
+   "name": "International Conference on Acoustics, Speech, and Signal Processing",
+   "aliases": [
+    "ICASSP"
+   ],
+   "judge": "heisenbug",
    "evidence": "International Conference on Acoustics, Speech, and Signal Processing (Wikipedia Category:Artificial intelligence conferences (article titles))"
   },
   {
@@ -1176,58 +1106,54 @@
    "evidence": "International Conference on Autonomous Agents and Multiagent Systems (Wikipedia Category:Artificial intelligence conferences (article titles))"
   },
   {
-   "name": "International Conference on Computer Vision",
-   "aliases": [
-    "ICCV"
-   ],
-   "judge": "race",
-   "evidence": "International Conference on Computer Vision (Wikipedia Category:Artificial intelligence conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Learning Representations",
-   "aliases": [
-    "ICLR"
-   ],
-   "judge": "leak",
-   "evidence": "International Conference on Learning Representations (Wikipedia Category:Artificial intelligence conferences (article titles))"
-  },
-  {
-   "name": "ICML",
-   "aliases": [
-    "International Conference on Machine Learning"
-   ],
-   "judge": "leak",
-   "evidence": "International Conference on Machine Learning (Wikipedia Category:Artificial intelligence conferences (article titles))"
-  },
-  {
-   "name": "International Joint Conference on Artificial Intelligence",
-   "aliases": [
-    "IJCAI"
-   ],
-   "judge": "race",
-   "evidence": "International Joint Conference on Artificial Intelligence (Wikipedia Category:Artificial intelligence conferences (article titles))"
-  },
-  {
-   "name": "International Semantic Web Conference",
-   "aliases": [
-    "ISWC"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Semantic Web Conference (Wikipedia Category:Artificial intelligence conferences (article titles))"
-  },
-  {
-   "name": "Mexican International Conference on Artificial Intelligence",
-   "aliases": [
-    "MICAI"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Mexican International Conference on Artificial Intelligence (Wikipedia Category:Artificial intelligence conferences (article titles))"
-  },
-  {
-   "name": "RuleML Symposium",
+   "name": "ECML PKDD",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "RuleML Symposium (Wikipedia Category:Artificial intelligence conferences (article titles))"
+   "evidence": "ECML PKDD (Wikipedia Category:Artificial intelligence conferences (article titles))"
+  },
+  {
+   "name": "European Conference on Artificial Intelligence",
+   "aliases": [
+    "ECAI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "European Conference on Artificial Intelligence (Wikipedia Category:Artificial intelligence conferences (article titles))"
+  },
+  {
+   "name": "Deep Learning Indaba",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deep Learning Indaba (Wikipedia Category:Artificial intelligence conferences (article titles))"
+  },
+  {
+   "name": "CogX Festival",
+   "aliases": [
+    "CogX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CogX Festival (Wikipedia Category:Artificial intelligence conferences (article titles))"
+  },
+  {
+   "name": "Conference on Artificial General Intelligence",
+   "aliases": [
+    "AGI Conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Conference on Artificial General Intelligence (Wikipedia Category:Artificial intelligence conferences (article titles))"
+  },
+  {
+   "name": "ICAART",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ICAART (Wikipedia Category:Artificial intelligence conferences (article titles))"
+  },
+  {
+   "name": "ITU AI for Good",
+   "aliases": [
+    "AI for Good"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ITU AI for Good (Wikipedia Category:Artificial intelligence conferences (article titles))"
   },
   {
    "name": "Nvidia GTC",
@@ -1247,21 +1173,37 @@
    "evidence": "World Artificial Intelligence Conference (Wikipedia Category:Artificial intelligence conferences (article titles))"
   },
   {
-   "name": "CogX Festival",
+   "name": "Empirical Methods in Natural Language Processing",
    "aliases": [
-    "CogX"
+    "EMNLP"
    ],
-   "judge": "heisenbug",
-   "evidence": "CogX Festival (Wikipedia Category:Artificial intelligence conferences (article titles))"
+   "judge": "race",
+   "evidence": "Empirical Methods in Natural Language Processing (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "USENIX ATC",
+   "name": "USENIX Annual Technical Conference",
    "aliases": [
-    "ACM SIGOPS Annual Technical Conference",
-    "USENIX Annual Technical Conference"
+    "USENIX ATC",
+    "ACM SIGOPS Annual Technical Conference"
    ],
    "judge": "race",
    "evidence": "ACM SIGOPS Annual Technical Conference (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "Operating Systems Design and Implementation",
+   "aliases": [
+    "OSDI"
+   ],
+   "judge": "race",
+   "evidence": "Operating Systems Design and Implementation (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "Symposium on Networked Systems Design and Implementation",
+   "aliases": [
+    "NSDI"
+   ],
+   "judge": "race",
+   "evidence": "Symposium on Networked Systems Design and Implementation (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
    "name": "ARITH Symposium on Computer Arithmetic",
@@ -1288,22 +1230,6 @@
    "evidence": "Americas Conference on Information Systems (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "Australasian Conference on Information Systems",
-   "aliases": [
-    "ACIS"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Australasian Conference on Information Systems (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Asia and South Pacific Design Automation Conference",
-   "aliases": [
-    "ASP-DAC"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Asia and South Pacific Design Automation Conference (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
    "name": "BIOSTEC",
    "aliases": [],
    "judge": "heisenbug",
@@ -1326,16 +1252,8 @@
    "aliases": [
     "CAV"
    ],
-   "judge": "race",
-   "evidence": "Computer Aided Verification (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Computer Applications and Quantitative Methods in Archaeology",
-   "aliases": [
-    "CAA"
-   ],
    "judge": "heisenbug",
-   "evidence": "Computer Applications and Quantitative Methods in Archaeology (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "Computer Aided Verification (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
    "name": "Conference on Automated Deduction",
@@ -1346,110 +1264,12 @@
    "evidence": "Conference on Automated Deduction (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "Conference on Implementation and Application of Automata",
+   "name": "Conference on Human Factors in Computing Systems",
    "aliases": [
-    "CIAA"
+    "CHI"
    ],
-   "judge": "heisenbug",
-   "evidence": "Conference on Implementation and Application of Automata (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Descriptional Complexity of Formal Systems",
-   "aliases": [
-    "DCFS"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Descriptional Complexity of Formal Systems (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Digital Humanities conference",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Digital Humanities conference (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Empirical Methods in Natural Language Processing",
-   "aliases": [
-    "EMNLP"
-   ],
-   "judge": "race",
-   "evidence": "Empirical Methods in Natural Language Processing (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "ETAPS",
-   "aliases": [
-    "ETAPS International Joint Conferences on Theory and Practice of Software"
-   ],
-   "judge": "heisenbug",
-   "evidence": "ETAPS International Joint Conferences on Theory and Practice of Software (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "EuroVis",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "EuroVis (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "European Conference on Computational Biology",
-   "aliases": [
-    "ECCB"
-   ],
-   "judge": "heisenbug",
-   "evidence": "European Conference on Computational Biology (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "European Conference on Information Retrieval",
-   "aliases": [
-    "ECIR"
-   ],
-   "judge": "heisenbug",
-   "evidence": "European Conference on Information Retrieval (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "European Conference on Wireless Sensor Networks",
-   "aliases": [
-    "EWSN"
-   ],
-   "judge": "heisenbug",
-   "evidence": "European Conference on Wireless Sensor Networks (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "European Symposium on Algorithms",
-   "aliases": [
-    "ESA"
-   ],
-   "judge": "heisenbug",
-   "evidence": "European Symposium on Algorithms (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "European Symposium on Programming",
-   "aliases": [
-    "ESOP"
-   ],
-   "judge": "heisenbug",
-   "evidence": "European Symposium on Programming (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "EvoStar",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "EvoStar (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Extended Semantic Web Conference",
-   "aliases": [
-    "ESWC"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Extended Semantic Web Conference (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Global Communications Conference",
-   "aliases": [
-    "GLOBECOM"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Global Communications Conference (Wikipedia Category:Computer science conferences (article titles))"
+   "judge": "leak",
+   "evidence": "Conference on Human Factors in Computing Systems (Wikipedia Category:Association for Computing Machinery conferences (article titles))"
   },
   {
    "name": "Hawaii International Conference on System Sciences",
@@ -1468,6 +1288,15 @@
    "evidence": "IEEE Congress on Evolutionary Computation (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
+   "name": "IEEE Symposium on Security and Privacy",
+   "aliases": [
+    "IEEE S&P",
+    "Oakland"
+   ],
+   "judge": "race",
+   "evidence": "IEEE Symposium on Security and Privacy (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
    "name": "IEEE Visualization",
    "aliases": [
     "IEEE VIS"
@@ -1484,40 +1313,10 @@
    "evidence": "ISC High Performance (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "ISCB Africa ASBCB Conference on Bioinformatics",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ISCB Africa ASBCB Conference on Bioinformatics (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
    "name": "ISSRE",
-   "aliases": [
-    "International Symposium on Software Reliability Engineering"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
    "evidence": "ISSRE (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Information Processing in Medical Imaging",
-   "aliases": [
-    "IPMI"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Information Processing in Medical Imaging (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Information Systems International Conference",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Information Systems International Conference (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Information Systems Research in Scandinavia",
-   "aliases": [
-    "IRIS"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Information Systems Research in Scandinavia (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
    "name": "Innovations in Theoretical Computer Science",
@@ -1544,14 +1343,6 @@
    "evidence": "International Colloquium on Automata, Languages and Programming (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "International Colloquium on Structural Information and Communication Complexity",
-   "aliases": [
-    "SIROCCO"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Colloquium on Structural Information and Communication Complexity (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
    "name": "International Computer Music Conference",
    "aliases": [
     "ICMC"
@@ -1560,20 +1351,20 @@
    "evidence": "International Computer Music Conference (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "International Conference on Advances in ICT for Emerging Regions",
+   "name": "International Conference on Architectural Support for Programming Languages and Operating Systems",
    "aliases": [
-    "ICTer"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Advances in ICT for Emerging Regions (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "ASPLOS",
-   "aliases": [
-    "International Conference on Architectural Support for Programming Languages and Operating Systems"
+    "ASPLOS"
    ],
    "judge": "race",
    "evidence": "International Conference on Architectural Support for Programming Languages and Operating Systems (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "International Conference on Software Engineering",
+   "aliases": [
+    "ICSE"
+   ],
+   "judge": "race",
+   "evidence": "International Conference on Software Engineering (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
    "name": "International Conference on Automated Software Engineering",
@@ -1584,58 +1375,12 @@
    "evidence": "International Conference on Automated Software Engineering (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "International Conference on Big Data and Smart Computing",
+   "name": "International Conference on Functional Programming",
    "aliases": [
-    "BigComp"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Big Data and Smart Computing (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Bioinformatics",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Bioinformatics (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Business Process Management",
-   "aliases": [
-    "BPM"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Business Process Management (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Communications",
-   "aliases": [
-    "ICC"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Communications (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Computational Linguistics and Intelligent Text Processing",
-   "aliases": [
-    "CICLing"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Computational Linguistics and Intelligent Text Processing (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Computer Communications",
-   "aliases": [
-    "INFOCOM"
+    "ICFP"
    ],
    "judge": "race",
-   "evidence": "International Conference on Computer Communications (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Computer and Information Technology",
-   "aliases": [
-    "ICCIT"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Computer and Information Technology (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "International Conference on Functional Programming (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
    "name": "International Conference on Computer-Aided Design",
@@ -1670,14 +1415,6 @@
    "evidence": "International Conference on Dependable Systems and Networks (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "International Conference on Developments in Language Theory",
-   "aliases": [
-    "DLT"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Developments in Language Theory (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
    "name": "International Conference on Distributed Computing Systems",
    "aliases": [
     "ICDCS"
@@ -1686,28 +1423,12 @@
    "evidence": "International Conference on Distributed Computing Systems (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "International Conference on Document Analysis and Recognition",
+   "name": "International Conference on Mobile Computing and Networking",
    "aliases": [
-    "ICDAR"
+    "MobiCom"
    ],
    "judge": "heisenbug",
-   "evidence": "International Conference on Document Analysis and Recognition (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Formal Techniques for Networked and Distributed Systems",
-   "aliases": [
-    "FORTE"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Formal Techniques for Networked and Distributed Systems (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Functional Programming",
-   "aliases": [
-    "ICFP"
-   ],
-   "judge": "race",
-   "evidence": "International Conference on Functional Programming (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "International Conference on Mobile Computing and Networking (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
    "name": "International Conference on High Performance Computing",
@@ -1718,108 +1439,12 @@
    "evidence": "International Conference on High Performance Computing (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "International Conference on Human–Robot Interaction",
-   "aliases": [
-    "HRI"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Human–Robot Interaction (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Information Systems",
-   "aliases": [
-    "ICIS"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Information Systems (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Information Systems Security and Privacy",
-   "aliases": [
-    "ICISSP"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Information Systems Security and Privacy (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Language Resources and Evaluation",
-   "aliases": [
-    "LREC"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Language Resources and Evaluation (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Logic Programming",
-   "aliases": [
-    "ICLP"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Logic Programming (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Mobile Computing and Networking",
-   "aliases": [
-    "MobiCom"
-   ],
-   "judge": "race",
-   "evidence": "International Conference on Mobile Computing and Networking (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Pattern Recognition and Image Analysis",
-   "aliases": [
-    "IbPRIA"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Pattern Recognition and Image Analysis (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "ICSE",
-   "aliases": [
-    "International Conference on Software Engineering"
-   ],
-   "judge": "race",
-   "evidence": "International Conference on Software Engineering (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Software Engineering and Formal Methods",
-   "aliases": [
-    "SEFM"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Software Engineering and Formal Methods (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Software Reuse",
-   "aliases": [
-    "ICSR"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Software Reuse (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Conference on Web Services",
-   "aliases": [
-    "ICWS"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Conference on Web Services (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
    "name": "International Electron Devices Meeting",
    "aliases": [
     "IEDM"
    ],
    "judge": "heisenbug",
    "evidence": "International Electron Devices Meeting (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Joint Conference on Automated Reasoning",
-   "aliases": [
-    "IJCAR"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Joint Conference on Automated Reasoning (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
    "name": "International Parallel and Distributed Processing Symposium",
@@ -1830,76 +1455,36 @@
    "evidence": "International Parallel and Distributed Processing Symposium (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "International Society for Music Information Retrieval",
+   "name": "International Semantic Web Conference",
    "aliases": [
-    "ISMIR"
+    "ISWC"
    ],
    "judge": "heisenbug",
-   "evidence": "International Society for Music Information Retrieval (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "International Semantic Web Conference (Wikipedia Category:Artificial intelligence conferences (article titles))"
   },
   {
-   "name": "ISSCC",
+   "name": "International Solid-State Circuits Conference",
    "aliases": [
-    "International Solid-State Circuits Conference"
+    "ISSCC"
    ],
    "judge": "heisenbug",
    "evidence": "International Solid-State Circuits Conference (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Symposium on Algorithms and Computation",
-   "aliases": [
-    "ISAAC"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Symposium on Algorithms and Computation (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Symposium on Distributed Computing",
-   "aliases": [
-    "DISC"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Symposium on Distributed Computing (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Symposium on Fundamentals of Computation Theory",
-   "aliases": [
-    "FCT"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Symposium on Fundamentals of Computation Theory (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Symposium on Graph Drawing",
-   "aliases": [
-    "GD"
-   ],
-   "judge": "heisenbug",
-   "evidence": "International Symposium on Graph Drawing (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "International Symposium on High-Performance Computer Architecture",
-   "aliases": [
-    "HPCA"
-   ],
-   "judge": "race",
-   "evidence": "International Symposium on High-Performance Computer Architecture (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
    "name": "International Symposium on Microarchitecture",
    "aliases": [
     "MICRO"
    ],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "International Symposium on Microarchitecture (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "International Symposium on Reliable Distributed Systems",
+   "name": "International Symposium on High-Performance Computer Architecture",
    "aliases": [
-    "SRDS"
+    "HPCA"
    ],
    "judge": "heisenbug",
-   "evidence": "International Symposium on Reliable Distributed Systems (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "International Symposium on High-Performance Computer Architecture (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
    "name": "International Symposium on Wearable Computers",
@@ -1908,126 +1493,10 @@
    "evidence": "International Symposium on Wearable Computers (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "Internet Identity Workshop",
-   "aliases": [
-    "IIW"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Internet Identity Workshop (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Local Computer Networks Conference",
-   "aliases": [
-    "LCN"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Local Computer Networks Conference (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Logic for Programming, Artificial Intelligence and Reasoning",
-   "aliases": [
-    "LPAR"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Logic for Programming, Artificial Intelligence and Reasoning (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "MobileHCI",
+   "name": "International Symposium on Graph Drawing",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "MobileHCI (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "New Interfaces for Musical Expression",
-   "aliases": [
-    "NIME"
-   ],
-   "judge": "heisenbug",
-   "evidence": "New Interfaces for Musical Expression (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Operating Systems Design and Implementation",
-   "aliases": [
-    "OSDI"
-   ],
-   "judge": "race",
-   "evidence": "Operating Systems Design and Implementation (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Pacific Symposium on Biocomputing",
-   "aliases": [
-    "PSB"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Pacific Symposium on Biocomputing (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Parallel Problem Solving from Nature",
-   "aliases": [
-    "PPSN"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Parallel Problem Solving from Nature (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Pattern Languages of Programs",
-   "aliases": [
-    "PLoP"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Pattern Languages of Programs (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "RAMiCS",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "RAMiCS (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Research in Computational Molecular Biology",
-   "aliases": [
-    "RECOMB"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Research in Computational Molecular Biology (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Scandinavian Conference on Image Analysis",
-   "aliases": [
-    "SCIA"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Scandinavian Conference on Image Analysis (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Selected Areas in Cryptography",
-   "aliases": [
-    "SAC conference"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Selected Areas in Cryptography (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Software Product Line Conference",
-   "aliases": [
-    "SPLC"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Software Product Line Conference (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Symposium on Applied Computing",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Symposium on Applied Computing (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Symposium on Experimental Algorithms",
-   "aliases": [
-    "SEA"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Symposium on Experimental Algorithms (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "International Symposium on Graph Drawing (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
    "name": "Symposium on Foundations of Computer Science",
@@ -2046,14 +1515,6 @@
    "evidence": "Symposium on Logic in Computer Science (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "Symposium on Networked Systems Design and Implementation",
-   "aliases": [
-    "NSDI"
-   ],
-   "judge": "race",
-   "evidence": "Symposium on Networked Systems Design and Implementation (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
    "name": "Symposium on Theoretical Aspects of Computer Science",
    "aliases": [
     "STACS"
@@ -2062,75 +1523,74 @@
    "evidence": "Symposium on Theoretical Aspects of Computer Science (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "SWAT and WADS conferences",
+   "name": "European Symposium on Algorithms",
    "aliases": [
-    "SWAT",
-    "WADS"
+    "ESA"
    ],
    "judge": "heisenbug",
-   "evidence": "SWAT and WADS conferences (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "European Symposium on Algorithms (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "TOOLS conference series",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "TOOLS conference series (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Text, Speech and Dialogue",
+   "name": "European Symposium on Programming",
    "aliases": [
-    "TSD"
+    "ESOP"
    ],
    "judge": "heisenbug",
-   "evidence": "Text, Speech and Dialogue (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "European Symposium on Programming (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "Webist",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Webist (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  {
-   "name": "Workshop on Information Technologies and Systems",
+   "name": "ETAPS",
    "aliases": [
-    "WITS"
+    "ETAPS International Joint Conferences on Theory and Practice of Software"
    ],
    "judge": "heisenbug",
-   "evidence": "Workshop on Information Technologies and Systems (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "ETAPS International Joint Conferences on Theory and Practice of Software (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "Workshop on Logic, Language, Information and Computation",
+   "name": "EvoStar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EvoStar (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "Parallel Problem Solving from Nature",
    "aliases": [
-    "WoLLIC"
+    "PPSN"
    ],
    "judge": "heisenbug",
-   "evidence": "Workshop on Logic, Language, Information and Computation (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "Parallel Problem Solving from Nature (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "World Multiconference on Systemics, Cybernetics and Informatics",
+   "name": "Pacific Symposium on Biocomputing",
    "aliases": [
-    "WMSCI"
+    "PSB"
    ],
    "judge": "heisenbug",
-   "evidence": "World Multiconference on Systemics, Cybernetics and Informatics (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "Pacific Symposium on Biocomputing (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "XLDB",
-   "aliases": [],
+   "name": "Research in Computational Molecular Biology",
+   "aliases": [
+    "RECOMB"
+   ],
    "judge": "heisenbug",
-   "evidence": "XLDB (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "Research in Computational Molecular Biology (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "ICORES",
-   "aliases": [],
+   "name": "Pattern Languages of Programs",
+   "aliases": [
+    "PLoP"
+   ],
    "judge": "heisenbug",
-   "evidence": "ICORES (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "Pattern Languages of Programs (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "ICPRAM",
-   "aliases": [],
+   "name": "Software Product Line Conference",
+   "aliases": [
+    "SPLC"
+   ],
    "judge": "heisenbug",
-   "evidence": "ICPRAM (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "Software Product Line Conference (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
    "name": "SIGCOMM",
@@ -2145,10 +1605,59 @@
    "evidence": "SIGMETRICS (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "Computer Graphics International",
+   "name": "SIGMOD",
    "aliases": [],
+   "judge": "race",
+   "evidence": "SIGMOD - ACM Special Interest Group on Management of Data (Wikipedia page: List of computer science conferences (list entries))"
+  },
+  {
+   "name": "Symposium on Principles of Database Systems",
+   "aliases": [
+    "PODS"
+   ],
    "judge": "heisenbug",
-   "evidence": "Computer Graphics International (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "PODS - ACM Symposium on Principles of Database Systems (Wikipedia page: List of computer science conferences (list entries))"
+  },
+  {
+   "name": "Network and Distributed System Security Symposium",
+   "aliases": [
+    "NDSS"
+   ],
+   "judge": "race",
+   "evidence": "NDSS - Network and Distributed System Security (Wikipedia page: List of computer science conferences (list entries))"
+  },
+  {
+   "name": "Computer and Communications Security",
+   "aliases": [
+    "ACM CCS"
+   ],
+   "judge": "race",
+   "evidence": "CCS - Computer and Communications Security (Wikipedia page: List of computer science conferences (list entries))"
+  },
+  {
+   "name": "USENIX Security Symposium",
+   "aliases": [
+    "USENIX Security"
+   ],
+   "judge": "race",
+   "evidence": "USENIX Security - USENIX Security Symposium (Wikipedia page: List of computer science conferences (list entries))"
+  },
+  {
+   "name": "RSA Conference",
+   "aliases": [
+    "RSAC",
+    "RSAC Conference"
+   ],
+   "judge": "leak",
+   "evidence": "RSAC Conference (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "Symposium on Geometry Processing",
+   "aliases": [
+    "SGP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SGP - Symposium on Geometry Processing (Wikipedia page: List of computer science conferences (list entries))"
   },
   {
    "name": "Graphics Interface",
@@ -2157,30 +1666,220 @@
    "evidence": "Graphics Interface (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "GraphiCon",
+   "name": "MobileHCI",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "GraphiCon (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "MobileHCI (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "NATO Software Engineering Conferences",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "NATO Software Engineering Conferences (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "Fall Joint Computer Conference",
+   "name": "New Interfaces for Musical Expression",
    "aliases": [
-    "Joint Computer Conference"
+    "NIME"
    ],
    "judge": "heisenbug",
-   "evidence": "Joint Computer Conference (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "New Interfaces for Musical Expression (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "International Society for Music Information Retrieval",
+   "aliases": [
+    "ISMIR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Society for Music Information Retrieval (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "European Conference on Information Retrieval",
+   "aliases": [
+    "ECIR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "European Conference on Information Retrieval (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "International Conference on Information Systems",
+   "aliases": [
+    "ICIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Conference on Information Systems (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "European Conference on Information Systems",
+   "aliases": [
+    "ECIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ECIS - European Conference on Information Systems (Wikipedia page: List of computer science conferences (list entries))"
+  },
+  {
+   "name": "International Conference on Language Resources and Evaluation",
+   "aliases": [
+    "LREC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Conference on Language Resources and Evaluation (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "International Conference on Business Process Management",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "International Conference on Business Process Management (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "International Conference on Web Services",
+   "aliases": [
+    "ICWS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Conference on Web Services (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "International Conference on Document Analysis and Recognition",
+   "aliases": [
+    "ICDAR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Conference on Document Analysis and Recognition (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "International Conference on Logic Programming",
+   "aliases": [
+    "ICLP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Conference on Logic Programming (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "International Joint Conference on Automated Reasoning",
+   "aliases": [
+    "IJCAR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Joint Conference on Automated Reasoning (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "International Conference on Compiler Construction",
+   "aliases": [
+    "CC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CC International Conference on Compiler Construction (Wikipedia page: List of computer science conferences (list entries))"
+  },
+  {
+   "name": "History of Programming Languages Conference",
+   "aliases": [
+    "HOPL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HOPL – ACM SIGPLAN History of Programming Languages Conference (Wikipedia page: List of computer science conferences (list entries))"
+  },
+  {
+   "name": "Logic for Programming, Artificial Intelligence and Reasoning",
+   "aliases": [
+    "LPAR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Logic for Programming, Artificial Intelligence and Reasoning (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "International Symposium on Algorithms and Computation",
+   "aliases": [
+    "ISAAC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Symposium on Algorithms and Computation (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "International Symposium on Distributed Computing",
+   "aliases": [
+    "DISC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Symposium on Distributed Computing (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "International Symposium on Reliable Distributed Systems",
+   "aliases": [
+    "SRDS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Symposium on Reliable Distributed Systems (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "International Symposium on Fundamentals of Computation Theory",
+   "aliases": [
+    "FCT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Symposium on Fundamentals of Computation Theory (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "Symposium on Experimental Algorithms",
+   "aliases": [
+    "SEA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Symposium on Experimental Algorithms (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "Scandinavian Conference on Image Analysis",
+   "aliases": [
+    "SCIA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Scandinavian Conference on Image Analysis (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "Text, Speech and Dialogue",
+   "aliases": [
+    "TSD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Text, Speech and Dialogue (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "Asia and South Pacific Design Automation Conference",
+   "aliases": [
+    "ASP-DAC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Asia and South Pacific Design Automation Conference (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "IEEE Global Communications Conference",
+   "aliases": [
+    "GlobeCom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GlobeCom - IEEE Global Communications Conference (Wikipedia page: List of computer science conferences (list entries))"
+  },
+  {
+   "name": "European Conference on Wireless Sensor Networks",
+   "aliases": [
+    "EWSN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "European Conference on Wireless Sensor Networks (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "Symposium on Applied Computing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Symposium on Applied Computing (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
    "name": "Google I/O",
    "aliases": [],
    "judge": "off-by-one",
    "evidence": "Google I/O (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  {
+   "name": "Worldwide Developers Conference",
+   "aliases": [
+    "WWDC"
+   ],
+   "judge": "off-by-one",
+   "evidence": "WWDC - Worldwide Developers Conference (Wikipedia page: List of computer science conferences (list entries))"
   },
   {
    "name": "Microsoft Build",
@@ -2201,28 +1900,12 @@
    "evidence": "Microsoft Inspire (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "MIX",
+   "name": "Facebook F8",
    "aliases": [
-    "MIX (Microsoft)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "MIX (Microsoft) (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "Professional Developers Conference",
-   "aliases": [
-    "PDC"
+    "F8"
    ],
    "judge": "race",
-   "evidence": "Professional Developers Conference (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "Windows Hardware Engineering Conference",
-   "aliases": [
-    "WinHEC"
-   ],
-   "judge": "race",
-   "evidence": "Windows Hardware Engineering Conference (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "Facebook F8 (Wikipedia Category:Computer conferences (article titles))"
   },
   {
    "name": "Intel Developer Forum",
@@ -2235,7 +1918,7 @@
   {
    "name": "JavaOne",
    "aliases": [],
-   "judge": "leak",
+   "judge": "race",
    "evidence": "JavaOne (Wikipedia Category:Computer conferences (article titles))"
   },
   {
@@ -2243,6 +1926,14 @@
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "Lotusphere (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "MIX (Microsoft)",
+   "aliases": [
+    "MIX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MIX (Microsoft) (Wikipedia Category:Computer conferences (article titles))"
   },
   {
    "name": "Novell BrainShare",
@@ -2253,18 +1944,26 @@
    "evidence": "Novell BrainShare (Wikipedia Category:Computer conferences (article titles))"
   },
   {
+   "name": "Professional Developers Conference",
+   "aliases": [
+    "PDC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Professional Developers Conference (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
    "name": "VMworld",
    "aliases": [],
-   "judge": "leak",
+   "judge": "race",
    "evidence": "VMworld (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "Facebook F8",
+   "name": "Windows Hardware Engineering Conference",
    "aliases": [
-    "F8"
+    "WinHEC"
    ],
-   "judge": "race",
-   "evidence": "Facebook F8 (Wikipedia Category:Computer conferences (article titles))"
+   "judge": "heisenbug",
+   "evidence": "Windows Hardware Engineering Conference (Wikipedia Category:Computer conferences (article titles))"
   },
   {
    "name": "SCO Forum",
@@ -2273,30 +1972,14 @@
    "evidence": "SCO Forum (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "Droidcon",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Droidcon (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "Devoxx",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Devoxx (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "SQLBits",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "SQLBits (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "Macoun Developers Conference",
+   "name": "Macworld/iWorld",
    "aliases": [
-    "Macoun"
+    "Macworld",
+    "Macworld Expo",
+    "iWorld"
    ],
-   "judge": "heisenbug",
-   "evidence": "Macoun Developers Conference (Wikipedia Category:Computer conferences (article titles))"
+   "judge": "leak",
+   "evidence": "Macworld/iWorld (Wikipedia Category:Computer conferences (article titles))"
   },
   {
    "name": "MacHack",
@@ -2311,16 +1994,38 @@
    "evidence": "KansasFest (Wikipedia Category:Computer conferences (article titles))"
   },
   {
+   "name": "Macoun Developers Conference",
+   "aliases": [
+    "Macoun"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Macoun Developers Conference (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
    "name": "Developer! Developer! Developer!",
-   "aliases": [],
+   "aliases": [
+    "DDD"
+   ],
    "judge": "heisenbug",
    "evidence": "Developer! Developer! Developer! (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "Webstock",
+   "name": "Devoxx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Devoxx (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "Droidcon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Droidcon (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "SQLBits",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Webstock (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "SQLBits (Wikipedia Category:Computer conferences (article titles))"
   },
   {
    "name": "Web Summit",
@@ -2329,20 +2034,10 @@
    "evidence": "Web Summit (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "Web 2.0 Summit",
-   "aliases": [
-    "Web 2.0 Conference"
-   ],
-   "judge": "race",
-   "evidence": "Web 2.0 Summit (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "DEMO conference",
-   "aliases": [
-    "DEMO"
-   ],
+   "name": "Webstock",
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "DEMO conference (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "Webstock (Wikipedia Category:Computer conferences (article titles))"
   },
   {
    "name": "Wikimania",
@@ -2351,17 +2046,11 @@
    "evidence": "Wikimania (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "WikiConference North America",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "WikiConference North America (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
    "name": "South by Southwest",
    "aliases": [
     "SXSW"
    ],
-   "judge": "npe",
+   "judge": "leak",
    "evidence": "SXSW V2V (Wikipedia Category:Computer conferences (article titles))"
   },
   {
@@ -2379,17 +2068,9 @@
    "evidence": "XOXO (festival) (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "Eyeo festival",
-   "aliases": [
-    "Eyeo"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Eyeo festival (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
    "name": "Re:publica",
    "aliases": [
-    "re:publica"
+    "republica"
    ],
    "judge": "heisenbug",
    "evidence": "Re:publica (Wikipedia Category:Computer conferences (article titles))"
@@ -2401,22 +2082,132 @@
    "evidence": "Campus Party (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "IndieWebCamp",
+   "name": "Dublin Tech Summit",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "IndieWebCamp (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "RecentChangesCamp",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "RecentChangesCamp (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "Dublin Tech Summit (Wikipedia Category:Computer conferences (article titles))"
   },
   {
    "name": "Foo Camp",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "Foo Camp (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "IndieWebCamp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IndieWebCamp (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "Over the Air",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Over the Air (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "Eyeo Festival",
+   "aliases": [
+    "Eyeo festival"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Eyeo festival (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "FMX",
+   "aliases": [
+    "FMX (conference)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FMX (conference) (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "GraphiCon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GraphiCon (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "Computer Graphics International",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Computer Graphics International (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "West Coast Computer Faire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "West Coast Computer Faire (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "Interop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Interop (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "Joint Computer Conference",
+   "aliases": [
+    "Fall Joint Computer Conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Joint Computer Conference (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "Unix Expo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unix Expo (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "Web 2.0 Summit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Web 2.0 Summit (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "Storage Networking World",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Storage Networking World (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "Seybold Seminars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Seybold Seminars (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "DEMO conference",
+   "aliases": [
+    "DEMO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DEMO conference (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "HackMIT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HackMIT (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "HackTX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HackTX (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "BattleHack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BattleHack (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "Random Hacks of Kindness",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Random Hacks of Kindness (Wikipedia Category:Computer conferences (article titles))"
   },
   {
    "name": "Startup Weekend",
@@ -2427,10 +2218,16 @@
    "evidence": "Startup Weekend (organization) (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "Code Camp",
+   "name": "Tech Field Day",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Code Camp (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "Tech Field Day (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "VidCon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "VidCon (Wikipedia Category:Computer conferences (article titles))"
   },
   {
    "name": "BloggerCon",
@@ -2445,28 +2242,30 @@
    "evidence": "BlogHer (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "Northern Voice",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Northern Voice (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "Over the Air",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Over the Air (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
    "name": "Rewired State",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "Rewired State (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "Random Hacks of Kindness",
+   "name": "WikiConference North America",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Random Hacks of Kindness (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "WikiConference North America (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "Code Camp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code Camp (Wikipedia Category:Computer conferences (article titles))"
+  },
+  {
+   "name": "EuroSTAR Conference",
+   "aliases": [
+    "EuroSTAR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EuroSTAR Conference (Wikipedia Category:Computer conferences (article titles))"
   },
   {
    "name": "Bled eConference",
@@ -2481,94 +2280,28 @@
    "evidence": "MuseWeb (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "FMX",
-   "aliases": [
-    "FMX (conference)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "FMX (conference) (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "C4",
-   "aliases": [
-    "C4 (conference)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "C4 (conference) (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "Interop",
+   "name": "Northern Voice",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Interop (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "Northern Voice (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "Unix Expo",
+   "name": "RecentChangesCamp",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Unix Expo (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "RecentChangesCamp (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "Seybold Seminars",
+   "name": "Games, Learning & Society Conference",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Seybold Seminars (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "Games, Learning & Society Conference (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "Storage Networking World",
+   "name": "GameSoundCon",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Storage Networking World (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "Storage Decisions",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Storage Decisions (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "Dublin Tech Summit",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Dublin Tech Summit (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "Superhighway Summit",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Superhighway Summit (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "West Coast Computer Faire",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "West Coast Computer Faire (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "World Internet Conference",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "World Internet Conference (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "Tech Field Day",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Tech Field Day (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "EuroSTAR Conference",
-   "aliases": [
-    "EuroSTAR"
-   ],
-   "judge": "heisenbug",
-   "evidence": "EuroSTAR Conference (Wikipedia Category:Computer conferences (article titles))"
-  },
-  {
-   "name": "Hackathon",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "Hackathon (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "GameSoundCon (Wikipedia Category:Computer conferences (article titles))"
   },
   {
    "name": "Internet Identity Workshop",
@@ -2577,38 +2310,28 @@
    "evidence": "Internet Identity Workshop (Wikipedia Category:Computer science conferences (article titles))"
   },
   {
-   "name": "WWDC",
+   "name": "C4 (conference)",
    "aliases": [
-    "Worldwide Developers Conference"
+    "C4"
    ],
-   "judge": "off-by-one",
-   "evidence": "memory (no source)"
+   "judge": "heisenbug",
+   "evidence": "C4 (conference) (Wikipedia Category:Computer conferences (article titles))"
   },
   {
-   "name": "Hot Chips",
-   "aliases": [
-    "Hot Chips Symposium"
-   ],
-   "judge": "leak",
-   "evidence": "memory (no source)"
-  },
-  {
-   "name": "PyCon",
-   "aliases": [
-    "PyCon US"
-   ],
-   "judge": "npe",
-   "evidence": "memory (no source)"
+   "name": "Kinnernet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kinnernet (Wikipedia Category:Computer conferences (article titles))"
   }
  ],
  "womm_candidates": [
   "COMDEX",
-  "Hot Chips",
-  "ShmooCon"
+  "ShmooCon",
+  "linux.conf.au"
  ],
  "bitflip_candidates": [
+  "Gulaschprogrammiernacht",
   "Developer! Developer! Developer!",
-  "KansasFest",
-  "Gulaschprogrammiernacht"
+  "KansasFest"
  ]
 }

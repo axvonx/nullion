@@ -59,43 +59,43 @@
   },
   "recall": {
    "status": "done",
-   "started": "2026-12-02T23:45:03+00:00",
-   "seconds": 87,
+   "started": "2026-12-03T00:36:22+00:00",
+   "seconds": 6,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:46:30+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:28+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-12-02T23:46:30+00:00",
+   "started": "2026-12-03T00:36:28+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:46:30+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:28+00:00"
   },
   "precision": {
    "status": "done",
-   "started": "2026-12-02T23:46:30+00:00",
+   "started": "2026-12-03T00:36:28+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:46:31+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:28+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-12-02T23:46:31+00:00",
+   "started": "2026-12-03T00:36:28+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:46:31+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:29+00:00"
   },
   "report": {
    "status": "done",
-   "started": "2026-12-02T23:46:31+00:00",
+   "started": "2026-12-03T00:36:29+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:46:31+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:29+00:00"
   }
  },
  "gates": {
@@ -112,7 +112,7 @@
   "head recall": {
    "stage": "recall",
    "level": "pass",
-   "detail": "head 31/39 well-known probe answers playable (79%, bar 75% for claude-sonnet-5-5); all depths 69/99 (70%); 25 Inbox-only, 5 added to the Inbox; misses: Furnace, FamiTracker, DefleMask, Dr.T's KCS, TidalCycles, Strudel, Orca, FoxDot, Gibber, Overtone, Serum, Vital ... (design/recall/music-software-probe.md)"
+   "detail": "head 24/27 well-known probe answers playable (89%, bar 80% for claude-sonnet-5-5); all depths 69/99 (70%); 30 Inbox-only, 0 added to the Inbox; misses: Furnace, FamiTracker, DefleMask, Dr.T's KCS, Notator, Common Music, TidalCycles, Strudel, Orca, FoxDot, Gibber, Overtone ... (design/recall/music-software-probe.md)"
   },
   "link coverage": {
    "stage": "links",
@@ -154,14 +154,14 @@
  "obvious": "music-software: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "sources": "30 listed answers the bank lacks; 11 proposed sources exist (design/source-audit/music-software.md)",
  "recall": {
-  "head_share": 0.795,
-  "head_n": 39,
-  "bar": 0.75,
+  "head_share": 0.889,
+  "head_n": 27,
+  "bar": 0.8,
   "writer": "claude-sonnet-5-5",
   "playable": 69,
   "real": 99,
-  "inbox_only": 25,
-  "added": 5,
+  "inbox_only": 30,
+  "added": 0,
   "not_members": 0,
   "report": "design/recall/music-software-probe.md"
  },

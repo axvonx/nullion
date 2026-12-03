@@ -59,43 +59,43 @@
   },
   "recall": {
    "status": "done",
-   "started": "2026-12-02T23:44:38+00:00",
-   "seconds": 53,
+   "started": "2026-12-03T00:36:13+00:00",
+   "seconds": 21,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:31+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:34+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-12-02T23:45:31+00:00",
+   "started": "2026-12-03T00:36:34+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:31+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:35+00:00"
   },
   "precision": {
    "status": "done",
-   "started": "2026-12-02T23:45:31+00:00",
-   "seconds": 8,
+   "started": "2026-12-03T00:36:35+00:00",
+   "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:38+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:35+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-12-02T23:45:38+00:00",
+   "started": "2026-12-03T00:36:35+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:39+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:35+00:00"
   },
   "report": {
    "status": "done",
-   "started": "2026-12-02T23:45:39+00:00",
+   "started": "2026-12-03T00:36:35+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:39+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:35+00:00"
   }
  },
  "gates": {
@@ -112,7 +112,7 @@
   "head recall": {
    "stage": "recall",
    "level": "pass",
-   "detail": "head 25/30 well-known probe answers playable (83%, bar 75% for claude-sonnet-5-5); all depths 75/80 (94%); 4 Inbox-only, 1 added to the Inbox; misses: UCS-4, Hollerith code, IBM 029 card code, IBM 026 card code, Baudot-Murray code (design/recall/character-encoding-probe.md)"
+   "detail": "head 21/26 well-known probe answers playable (81%, bar 80% for claude-sonnet-5-5); all depths 75/80 (94%); 5 Inbox-only, 0 added to the Inbox; misses: UCS-4, Hollerith code, IBM 029 card code, IBM 026 card code, Baudot-Murray code (design/recall/character-encoding-probe.md)"
   },
   "link coverage": {
    "stage": "links",
@@ -166,14 +166,14 @@
  "obvious": "character-encoding: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "sources": "6 listed answers the bank lacks; 20 proposed sources exist (design/source-audit/character-encoding.md)",
  "recall": {
-  "head_share": 0.833,
-  "head_n": 30,
-  "bar": 0.75,
+  "head_share": 0.808,
+  "head_n": 26,
+  "bar": 0.8,
   "writer": "claude-sonnet-5-5",
   "playable": 75,
   "real": 80,
-  "inbox_only": 4,
-  "added": 1,
+  "inbox_only": 5,
+  "added": 0,
   "not_members": 1,
   "report": "design/recall/character-encoding-probe.md"
  },

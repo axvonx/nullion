@@ -1,39 +1,39 @@
 # Head-recall probe: map-software (Name a map app or GIS program)
 
-Head (40 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 88% playable, bar 75%. All depths: 107 of 126 real probe answers are playable (85%); 8 only in the Inbox; 11 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
+Head (27 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 89% playable, bar 80%. All depths: 107 of 126 real probe answers are playable (85%); 19 only in the Inbox; 0 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
 - consumer map and navigation apps: Garmin, Sygic, CoPilot, Magic Earth
-- data projects and map platforms: Pelias, OpenTripPlanner, Nominatim
+- data projects and map platforms: Nominatim, Pelias, OpenTripPlanner
 - desktop GIS: SYMAP, Intergraph MGE
-- remote sensing and field tools: QField, Avenza Maps, Gaia GPS, Survey123
+- remote sensing and field tools: Gaia GPS, QField, Avenza Maps, Survey123
 - tile and rendering tools: Maperitive, Tilemaker, Mapsforge
 - virtual globes and earth viewers: ArcGlobe, Bing Maps 3D
 - web mapping and GIS servers: TileServer GL, QGIS Server
 
 ## Inbox only (rejected in play until promoted)
+- Garmin
+- Sygic
+- CoPilot
+- Magic Earth
 - SYMAP
 - Intergraph MGE
+- TileServer GL
+- QGIS Server
 - Maperitive
 - Tilemaker
+- Mapsforge
+- ArcGlobe
+- Nominatim
 - Pelias
 - OpenTripPlanner
+- Gaia GPS
 - QField
 - Avenza Maps
+- Survey123
 
 ## Judged
-- Garmin (×1): **to the Inbox** as Garmin (npe): Scope lists dedicated navigation software on devices such as Garmin, though the device itself is out; people say Garmin for its navigation software.
-- Sygic (×1): **to the Inbox** as Sygic (leak): Sygic is a named turn-by-turn navigation app, listed in the In rulings.
-- CoPilot (×1): **to the Inbox** as CoPilot (leak): CoPilot GPS is a dedicated navigation app, listed in the In rulings.
-- Magic Earth (×1): **to the Inbox** as Magic Earth (race): Magic Earth is an offline OpenStreetMap-based navigation app.
-- TileServer GL (×1): **to the Inbox** as TileServer GL (race): TileServer GL is a vector and raster map tile server project from Klokan Technologies.
-- QGIS Server (×1): **to the Inbox** as QGIS Server (race): QGIS Server is a standalone OGC web map server, a named part of the QGIS project.
-- Mapsforge (×1): **to the Inbox** as Mapsforge (race): Mapsforge is an open source Java library and map format for offline vector maps, used by Android map apps.
-- ArcGlobe (×1): **to the Inbox** as ArcGlobe (race): ArcGlobe is Esri's 3D globe viewer application within ArcGIS 3D Analyst for ArcMap.
-- Bing Maps 3D (×1): not an answer: Bing Maps 3D is a feature or mode of Bing Maps rather than a distinct named program, so unsure.
-- Nominatim (×1): **to the Inbox** as Nominatim (race): Nominatim is the OpenStreetMap geocoding engine, listed in the In rulings.
-- Gaia GPS (×1): **to the Inbox** as Gaia GPS (race): Gaia GPS is a popular outdoor navigation and mapping app.
-- Survey123 (×1): **to the Inbox** as Survey123 (heisenbug): Survey123 for ArcGIS is Esri's form-based field data collection app for geographic data.
+- Bing Maps 3D (×1): not an answer: It is a 3D mode or plugin of Bing Maps rather than a distinct, widely named program; the answer would be Bing Maps.
 
 ## Covered
 - Google Maps

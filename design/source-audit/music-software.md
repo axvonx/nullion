@@ -37,7 +37,7 @@ Missing: Wavosaur, GoldWave, Ocenaudio
 
 Missing: MUSIC, GROOVE, Music Mouse
 
-- ✓ wiki `Category:Electronic music software`: 104 entries, 48 already in the bank, 56 new, 44% of it already in the tiers; lists 1 of the missing (MUSIC). New: 112dB, Arturia, BeaTunes, Beta Monkey Music, Black MIDI, DJ controller, Delay, Downloadable Sounds, Dynacord Add One, Electronic drum
+- ✓ wiki `Category:Electronic music software`: 104 entries, 49 already in the bank, 55 new, 44% of it already in the tiers; lists 1 of the missing (MUSIC). New: 112dB, Arturia, BeaTunes, Beta Monkey Music, Black MIDI, DJ controller, Delay, Downloadable Sounds, Dynacord Add One, Electronic drum
 
 ## Sequencers and MIDI editors · ~6 in bank · 2 verified missing
 

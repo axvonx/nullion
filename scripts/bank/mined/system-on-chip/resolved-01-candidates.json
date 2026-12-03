@@ -1,0 +1,288 @@
+{
+ "system-on-chip": [
+  {
+   "name": "Amlogic A311D2",
+   "aliases": [
+    "Amlogic T7",
+    "T7"
+   ],
+   "judge": "heisenbug",
+   "why": "T7 and A311D2 are one chip"
+  },
+  {
+   "name": "Allwinner H313",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real chip, no batch line"
+  },
+  {
+   "name": "Allwinner H618",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "real chip, no batch line"
+  },
+  {
+   "name": "Allwinner A527",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real chip, no batch line"
+  },
+  {
+   "name": "Allwinner T527",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real chip, no batch line"
+  },
+  {
+   "name": "Amlogic S905Y4",
+   "aliases": [
+    "Amlogic S4"
+   ],
+   "judge": "heisenbug",
+   "why": "S4 family SoC, dts evidence"
+  },
+  {
+   "name": "NXP QorIQ",
+   "aliases": [
+    "QorIQ",
+    "Layerscape"
+   ],
+   "judge": "race",
+   "why": "named NXP SoC family"
+  },
+  {
+   "name": "Tegra",
+   "aliases": [],
+   "judge": "npe",
+   "why": "NVIDIA SoC family"
+  },
+  {
+   "name": "Apple A18",
+   "aliases": [
+    "t8140"
+   ],
+   "judge": "leak",
+   "why": "Apple phone SoC, dts evidence"
+  },
+  {
+   "name": "NXP i.MX 8DXP",
+   "aliases": [
+    "i.MX8DXP",
+    "imx8dxp"
+   ],
+   "judge": "heisenbug",
+   "why": "i.MX 8 variant SoC"
+  },
+  {
+   "name": "MSM7000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Qualcomm MSM SoC, Wikipedia category"
+  },
+  {
+   "name": "Snapdragon 7c",
+   "aliases": [],
+   "judge": "race",
+   "why": "Snapdragon compute SoC"
+  },
+  {
+   "name": "Snapdragon XR1",
+   "aliases": [
+    "XR1"
+   ],
+   "judge": "race",
+   "why": "Snapdragon XR SoC"
+  },
+  {
+   "name": "MSM8974",
+   "aliases": [
+    "Snapdragon 800"
+   ],
+   "judge": "race",
+   "why": "Snapdragon 800 SoC"
+  },
+  {
+   "name": "QCS605",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Qualcomm IoT SoC, listed"
+  },
+  {
+   "name": "QCS404",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Qualcomm IoT SoC, listed"
+  },
+  {
+   "name": "Snapdragon Wear 3100",
+   "aliases": [
+    "Wear 3100"
+   ],
+   "judge": "race",
+   "why": "wearable SoC, listed"
+  },
+  {
+   "name": "R-Car H3",
+   "aliases": [
+    "r8a77951"
+   ],
+   "judge": "race",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car M3-W",
+   "aliases": [
+    "r8a77960"
+   ],
+   "judge": "race",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car M3-N",
+   "aliases": [
+    "r8a77965"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car V3M",
+   "aliases": [
+    "r8a77970"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car V3H",
+   "aliases": [
+    "r8a77980"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car E3",
+   "aliases": [
+    "r8a77990"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car D3",
+   "aliases": [
+    "r8a77995"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car V3U",
+   "aliases": [
+    "r8a779a0"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car S4",
+   "aliases": [
+    "r8a779f0"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car V4H",
+   "aliases": [
+    "r8a779g0"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car V4M",
+   "aliases": [
+    "r8a779h0"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car X5H",
+   "aliases": [
+    "r8a78000"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "RZ/G2UL",
+   "aliases": [
+    "r9a07g043"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ microprocessor SoC"
+  },
+  {
+   "name": "RZ/V2L",
+   "aliases": [
+    "r9a07g054"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ SoC"
+  },
+  {
+   "name": "RZ/G3S",
+   "aliases": [
+    "r9a08g045"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ SoC"
+  },
+  {
+   "name": "RZ/G2LC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real chip, no batch line"
+  },
+  {
+   "name": "RZ/V2M",
+   "aliases": [
+    "r9a09g011"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ SoC"
+  },
+  {
+   "name": "RZ/G3E",
+   "aliases": [
+    "r9a09g047"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ SoC"
+  },
+  {
+   "name": "RZ/V2N",
+   "aliases": [
+    "r9a09g056"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ SoC"
+  },
+  {
+   "name": "RZ/T2H",
+   "aliases": [
+    "r9a09g077"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ SoC"
+  }
+ ]
+}

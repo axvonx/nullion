@@ -7,3 +7,9 @@ stderr: usage: 6573 in, 1131 out
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py portable-media-player score  [0s, exit 0]
 portable-media-player: precision 90% (18/20), tier ok 17/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py portable-media-player sample  [0s, exit 0]
+portable-media-player: sampled 20 of 45 unconfirmed answers -> scripts/bank/mined/portable-media-player/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py portable-media-player score  [0s, exit 0]
+portable-media-player: precision 90% (18/20), tier ok 17/20
+

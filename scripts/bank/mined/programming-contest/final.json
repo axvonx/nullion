@@ -2,9 +2,7 @@
  "programming-contest": [
   {
    "name": "Advent of Code",
-   "aliases": [
-    "AoC"
-   ],
+   "aliases": [],
    "judge": "npe"
   },
   {
@@ -28,27 +26,6 @@
    "judge": "leak"
   },
   {
-   "name": "Google Code Jam",
-   "aliases": [
-    "Code Jam"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Halite AI Programming Competition",
-   "aliases": [
-    "Halite"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Hash Code",
-   "aliases": [
-    "Google Hash Code"
-   ],
-   "judge": "leak"
-  },
-  {
    "name": "HackerEarth",
    "aliases": [],
    "judge": "leak"
@@ -59,86 +36,9 @@
    "judge": "off-by-one"
   },
   {
-   "name": "ICFP Programming Contest",
-   "aliases": [
-    "ICFP Contest"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "IEEEXtreme",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "IEEEmadC",
-   "aliases": [
-    "IEEE Madness Challenge"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Collegiate Programming Contest",
-   "aliases": [
-    "ICPC",
-    "ACM ICPC",
-    "ACM International Collegiate Programming Contest"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "International Obfuscated C Code Contest",
-   "aliases": [
-    "IOCCC"
-   ],
-   "judge": "leak",
-   "pin": "womm"
-  },
-  {
-   "name": "International Olympiad in Informatics",
-   "aliases": [
-    "IOI"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Kaggle",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
    "name": "LeetCode",
    "aliases": [],
    "judge": "off-by-one"
-  },
-  {
-   "name": "Meta Hacker Cup",
-   "aliases": [
-    "Facebook Hacker Cup",
-    "Hacker Cup"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Multi-Agent Programming Contest",
-   "aliases": [
-    "MAPC"
-   ],
-   "judge": "heisenbug",
-   "pin": "bitflip"
-  },
-  {
-   "name": "Obfuscated Perl Contest",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "PC²",
-   "aliases": [
-    "PC^2",
-    "PC2"
-   ],
-   "judge": "race"
   },
   {
    "name": "Project Euler",
@@ -146,23 +46,11 @@
    "judge": "leak"
   },
   {
-   "name": "Russian AI Cup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
    "name": "SPOJ",
    "aliases": [
     "Sphere Online Judge"
    ],
    "judge": "npe"
-  },
-  {
-   "name": "TechGig",
-   "aliases": [
-    "TechGig.com"
-   ],
-   "judge": "heisenbug"
   },
   {
    "name": "Topcoder",
@@ -174,7 +62,7 @@
    "aliases": [
     "TCO"
    ],
-   "judge": "race"
+   "judge": "leak"
   },
   {
    "name": "UVa Online Judge",
@@ -190,19 +78,142 @@
    "judge": "heisenbug"
   },
   {
+   "name": "Google Code Jam",
+   "aliases": [
+    "GCJ",
+    "Code Jam"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ICPC",
+   "aliases": [
+    "International Collegiate Programming Contest",
+    "ACM ICPC",
+    "ACM International Collegiate Programming Contest"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IOI",
+   "aliases": [
+    "International Olympiad in Informatics"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Meta Hacker Cup",
+   "aliases": [
+    "Facebook Hacker Cup",
+    "Hacker Cup"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kaggle",
+   "aliases": [
+    "Kaggle competitions"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Halite AI Programming Competition",
+   "aliases": [
+    "Halite"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Russian AI Cup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Multi-Agent Programming Contest",
+   "aliases": [
+    "MAPC"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "IOCCC",
+   "aliases": [
+    "International Obfuscated C Code Contest"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "ICFP Programming Contest",
+   "aliases": [
+    "ICFP Contest"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IEEEXtreme",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hash Code",
+   "aliases": [
+    "Google Hash Code"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PC²",
+   "aliases": [
+    "PC^2",
+    "PC2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Obfuscated Perl Contest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AI Challenge",
+   "aliases": [
+    "Google AI Challenge"
+   ],
+   "judge": "race"
+  },
+  {
    "name": "Zero Robotics",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Core War",
-   "aliases": [],
+   "name": "TechGig",
+   "aliases": [
+    "TechGig.com"
+   ],
    "judge": "race"
+  },
+  {
+   "name": "IEEEmadC",
+   "aliases": [
+    "IEEE Madness Programming Contest"
+   ],
+   "judge": "heisenbug"
   },
   {
    "name": "Java 4K Game Programming Contest",
    "aliases": [
-    "Java4K"
+    "Java 4K"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Js13kGames",
+   "aliases": [
+    "js13k"
    ],
    "judge": "heisenbug",
    "confidence": "low"
@@ -213,31 +224,31 @@
   "joined": [],
   "decisions": [
    {
-    "a": "Google Code Jam",
-    "b": "Hash Code",
-    "score": 1.0,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "ICFP Programming Contest",
-    "b": "Multi-Agent Programming Contest",
-    "score": 0.28,
-    "vetted": null,
-    "same": false
-   },
-   {
     "a": "SPOJ",
     "b": "UVa Online Judge",
-    "score": 0.65,
+    "score": 0.58,
     "vetted": null,
     "same": false
    },
    {
     "a": "Topcoder",
     "b": "Topcoder Open",
-    "score": 1.1,
+    "score": 1.06,
     "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google Code Jam",
+    "b": "Hash Code",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Multi-Agent Programming Contest",
+    "b": "ICFP Programming Contest",
+    "score": 0.16,
+    "vetted": null,
     "same": false
    }
   ]

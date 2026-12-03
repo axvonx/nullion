@@ -1,12 +1,12 @@
 # Head-recall probe: classic-ai-program (Name an AI program from before 2012)
 
-Head (33 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 88% playable, bar 75%. All depths: 58 of 82 real probe answers are playable (71%); 23 only in the Inbox; 1 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+Head (27 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 93% playable, bar 80%. All depths: 58 of 82 real probe answers are playable (71%); 24 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
 - AI languages and shells: OPS5, KEE
 - cognitive architectures: EPIC
 - expert systems: PROSPECTOR, EMYCIN, PUFF
-- game players: Maven, Rybka, Belle, Crafty, MoGo, Mac Hack
+- game players: Maven, Rybka, Belle, Crafty, Mac Hack, MoGo
 - machine learning systems: ID3, C4.5, SpamAssassin, SVMlight
 - planners and robot control: Graphplan, SHOP, FF, Fast Downward, CLARAty, ABSTRIPS
 - theorem provers and reasoners: Vampire
@@ -17,6 +17,7 @@ Head (33 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Rybka
 - Belle
 - Crafty
+- Mac Hack
 - MoGo
 - PROSPECTOR
 - EMYCIN
@@ -38,7 +39,6 @@ Head (33 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - KEE
 
 ## Judged
-- Mac Hack (×1): **to the Inbox** as Mac Hack (heisenbug): Richard Greenblatt's MIT chess program (Mac Hack VI, 1966-67), the first to compete in human tournaments.
 
 ## Covered
 - Deep Blue

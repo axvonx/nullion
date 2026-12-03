@@ -1,6 +1,6 @@
 # Head-recall probe: character-encoding (Name a character encoding)
 
-Head (30 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 83% playable, bar 75%. All depths: 75 of 80 real probe answers are playable (94%); 4 only in the Inbox; 1 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
+Head (26 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 81% playable, bar 80%. All depths: 75 of 80 real probe answers are playable (94%); 5 only in the Inbox; 0 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
 - Punched-card and telegraph: Hollerith code, IBM 029 card code, IBM 026 card code, Baudot-Murray code, EBCDIC card code
@@ -11,10 +11,10 @@ Head (30 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Hollerith code
 - IBM 029 card code
 - IBM 026 card code
+- Baudot-Murray code
 
 ## Judged
-- Baudot-Murray code (×1): **to the Inbox** as Baudot-Murray code (heisenbug): Baudot-Murray is the teleprinter code that led to ITA2, and the scope spec lists it under punched-card and telegraph codes.
-- EBCDIC card code (×1): not an answer: It is not an established standalone encoding name, since it is either plain EBCDIC or the IBM 026/029 card codes under other names.
+- EBCDIC card code (×1): not an answer: Not a distinct, standard named encoding; it is a descriptive phrase for the punched-card form of EBCDIC, whose named codes are EBCDIC, Hollerith or IBM 029.
 
 ## Covered
 - UTF-8

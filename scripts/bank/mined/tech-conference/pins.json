@@ -1,35 +1,30 @@
 {
  "bitflip": {
   "name": "Gulaschprogrammiernacht",
-  "why": "A real, long-running Karlsruhe hacker event run by the CCC community whose name nobody would type, and it's verifiable and memorable."
+  "why": "A real, long-running CCC-adjacent hacker event in Karlsruhe, with a name almost no one would think to type."
  },
  "womm": [],
- "womm_none": "The proposed names are either known sincerely by HN-reading players (COMDEX, Chaos Communication Congress) or are specialist or mid-depth names without a famous in-joke reputation (ShmooCon, Hot Chips).",
+ "womm_none": "No answer passes all three tests: COMDEX, ShmooCon and Interop are sincere answers for older or security-minded players, and the academic conferences are textbook answers. Developer! Developer! Developer! is the nearest joke pick, but it is too obscure for most players to reach for.",
  "contenders": {
   "bitflip": [
    {
     "name": "KansasFest",
-    "why": "The long-running Apple II enthusiast convention is real and verifiable, but few players would think of it."
+    "why": "A real annual Apple II enthusiast convention, still running and almost never named."
    },
    {
     "name": "Wizards of OS",
-    "why": "A real German free-software and culture conference that almost nobody would name."
+    "why": "A real Berlin conference on free software and open culture, now mostly forgotten."
    },
    {
-    "name": "Developer! Developer! Developer!",
-    "why": "A real UK community developer day whose name is distinctive, though it echoes the Ballmer chant and is a little more guessable."
+    "name": "Koli Calling",
+    "why": "A real Finnish computing education research conference that very few people know."
    }
   ],
   "womm": [
    {
-    "name": "ShmooCon",
-    "kind": "insider",
-    "why": "Hackers drop it to show they know the DC con circuit, with its tickets selling out in seconds, but it is mid-depth and has no strong in-joke reputation."
-   },
-   {
-    "name": "Hot Chips",
-    "kind": "insider",
-    "why": "Chip-architecture people cite it as the place where CPU designs are unveiled, but that is specialist knowledge more than a shibboleth."
+    "name": "Developer! Developer! Developer!",
+    "kind": "joke",
+    "why": "The event is named after Steve Ballmer's sweaty-keynote chant, so typing it is an in-joke, but few players would know the event itself."
    }
   ]
  },

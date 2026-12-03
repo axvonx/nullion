@@ -59,43 +59,43 @@
   },
   "recall": {
    "status": "done",
-   "started": "2026-12-02T23:46:21+00:00",
-   "seconds": 52,
+   "started": "2026-12-03T00:36:32+00:00",
+   "seconds": 7,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:13+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:39+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-12-02T23:47:13+00:00",
+   "started": "2026-12-03T00:36:39+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:14+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:39+00:00"
   },
   "precision": {
    "status": "done",
-   "started": "2026-12-02T23:47:14+00:00",
+   "started": "2026-12-03T00:36:39+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:14+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:39+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-12-02T23:47:14+00:00",
+   "started": "2026-12-03T00:36:39+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:14+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:40+00:00"
   },
   "report": {
    "status": "done",
-   "started": "2026-12-02T23:47:14+00:00",
+   "started": "2026-12-03T00:36:40+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:14+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:40+00:00"
   }
  },
  "gates": {
@@ -112,7 +112,7 @@
   "head recall": {
    "stage": "recall",
    "level": "pass",
-   "detail": "head 29/33 well-known probe answers playable (88%, bar 75% for claude-sonnet-5-5); all depths 58/82 (71%); 23 Inbox-only, 1 added to the Inbox; misses: Maven, Rybka, Belle, Crafty, MoGo, PROSPECTOR, EMYCIN, PUFF, Vampire, Graphplan, SHOP, FF ... (design/recall/classic-ai-program-probe.md)"
+   "detail": "head 25/27 well-known probe answers playable (93%, bar 80% for claude-sonnet-5-5); all depths 58/82 (71%); 24 Inbox-only, 0 added to the Inbox; misses: Maven, Rybka, Belle, Crafty, Mac Hack, MoGo, PROSPECTOR, EMYCIN, PUFF, Vampire, Graphplan, SHOP ... (design/recall/classic-ai-program-probe.md)"
   },
   "link coverage": {
    "stage": "links",
@@ -160,14 +160,14 @@
  "obvious": "classic-ai-program: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Dragon NaturallySpeaking (its names match 2 different answers)",
  "sources": "24 listed answers the bank lacks; 21 proposed sources exist (design/source-audit/classic-ai-program.md)",
  "recall": {
-  "head_share": 0.879,
-  "head_n": 33,
-  "bar": 0.75,
+  "head_share": 0.926,
+  "head_n": 27,
+  "bar": 0.8,
   "writer": "claude-sonnet-5-5",
   "playable": 58,
   "real": 82,
-  "inbox_only": 23,
-  "added": 1,
+  "inbox_only": 24,
+  "added": 0,
   "not_members": 0,
   "report": "design/recall/classic-ai-program-probe.md"
  },

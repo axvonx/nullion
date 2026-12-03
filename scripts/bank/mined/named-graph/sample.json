@@ -1,93 +1,70 @@
 [
  {
-  "name": "Robertson graph",
+  "name": "highly irregular graph",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "pancyclic graph",
+  "name": "trapezoid graph",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "mesh network",
-  "aliases": [
-   "mesh",
-   "mesh topology",
-   "2D mesh"
-  ],
+  "name": "expression tree",
+  "aliases": [],
   "tier": "Null pointer exception"
  },
  {
-  "name": "Johnson graph",
-  "aliases": [],
+  "name": "Watts–Strogatz graph",
+  "aliases": [
+   "Watts–Strogatz model",
+   "small-world network",
+   "small-world graph"
+  ],
   "tier": "Memory leak"
  },
  {
-  "name": "Bull graph",
+  "name": "Kronecker graph",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "Schläfli graph",
+  "name": "leaf power",
   "aliases": [
-   "Schlafli graph"
-  ],
-  "tier": "Heisenbug"
- },
- {
-  "name": "toroidal graph",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Turán graph",
-  "aliases": [
-   "Turan graph"
+   "leaf power graph"
   ],
   "tier": "Race condition"
  },
  {
-  "name": "Barnette–Bosák–Lederberg graph",
+  "name": "Higman–Sims graph",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "asteroidal triple-free graph",
+  "name": "multipartite graph",
   "aliases": [
-   "AT-free graph"
+   "k-partite graph"
   ],
-  "tier": "Heisenbug"
- },
- {
-  "name": "arborescence",
-  "aliases": [],
   "tier": "Memory leak"
  },
  {
-  "name": "king's graph",
+  "name": "Rado graph",
   "aliases": [
-   "king graph"
+   "random graph countable",
+   "Erdős–Rényi infinite graph",
+   "random graph of Rado"
   ],
-  "tier": "Race condition"
+  "tier": "Heisenbug"
  },
  {
-  "name": "hypertree",
+  "name": "Biggs–Smith graph",
   "aliases": [],
-  "tier": "Race condition"
+  "tier": "Heisenbug"
  },
  {
-  "name": "hypercube graph",
-  "aliases": [
-   "hypercube",
-   "Qn",
-   "n-cube",
-   "cube graph",
-   "hypercube network",
-   "n-cube network",
-   "binary hypercube"
-  ],
-  "tier": "Null pointer exception"
+  "name": "vertex-transitive graph",
+  "aliases": [],
+  "tier": "Memory leak"
  },
  {
   "name": "Laman graph",
@@ -95,30 +72,50 @@
   "tier": "Race condition"
  },
  {
-  "name": "forest",
-  "aliases": [],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Poussin graph",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
   "name": "Chang graphs",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "cograph",
-  "aliases": [
-   "complement-reducible graph"
-  ],
-  "tier": "Memory leak"
+  "name": "Petersen family",
+  "aliases": [],
+  "tier": "Heisenbug"
  },
  {
-  "name": "circular-arc graph",
+  "name": "planar graph",
+  "aliases": [
+   "planar",
+   "planar graphs"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "trivially perfect graph",
   "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "regular graph",
+  "aliases": [
+   "k-regular graph"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "partial k-tree",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Moore graph",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Clos network",
+  "aliases": [
+   "Clos topology"
+  ],
   "tier": "Memory leak"
  }
 ]

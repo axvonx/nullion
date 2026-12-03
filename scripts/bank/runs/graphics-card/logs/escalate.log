@@ -32,3 +32,57 @@ U card"},
 {"name":"Cirrus QEMU adapter","aliases":["cirrus-qemu"],"judge":"heisenbug","confidence":"low","why":"virtual Cirrus adapter, descriptive name"}
 ]},"scripts/bank/mined/graphics-card/resolved-00-aliases.json":{}}}
 stderr: usage: 10419 in, 3396 out
+--- gemini via claude:claude-sonnet-5-5 call, 22s, exit 0, prompt 4633 chars, stdout 4678 chars
+ "GeForce", "aliases": ["Nvidia GeForce"], "judge": "off-by-one", "why": "Core NVIDIA graphics line"},
+{"name": "GeForce4", "aliases": ["GeForce 4"], "judge": "npe", "why": "NVIDIA product series"},
+{"name": "GeForce 6600 GT", "aliases": ["GeForce 6600"], "judge": "leak", "why": "Named NVIDIA model"},
+{"name": "GeForce GTX 980 Ti", "aliases": [], "judge": "npe", "why": "Well-known NVIDIA model"},
+{"name": "GeForce GTX 750 Ti", "aliases": ["GeForce GTX 750"], "judge": "leak", "why": "Named NVIDIA model"},
+{"name": "GeForce GTX 1060", "aliases": [], "judge": "npe", "why": "Popular NVIDIA model"},
+{"name": "GeForce GTX 1070", "aliases": ["GeForce GTX 1070 Ti"], "judge": "npe", "why": "Popular NVIDIA model"},
+{"name": "GeForce GTX 1080", "aliases": ["GTX 1080"], "judge": "npe", "why": "Popular NVIDIA model"},
+{"name": "GeForce GTX 1080 Ti", "aliases": ["GTX 1080 Ti"], "judge": "npe", "why": "Popular NVIDIA model"},
+{"name": "GeForce GTX 1660 Ti", "aliases": ["GeForce GTX 1660", "GeForce GTX 1660 Super"], "judge": "npe", "why": "Popular NVIDIA model"},
+{"name": "GeForce RTX 2070", "aliases": ["GeForce RTX 2070 Super"], "judge": "npe", "why": "Popular NVIDIA model"},
+{"name": "GeForce RTX 2080 Ti", "aliases": ["GeForce RTX 2080", "GeForce RTX 2080 Super"], "judge": "npe", "why": "Popular NVIDIA model"},
+{"name": "GeForce RTX 3070", "aliases": ["GeForce RTX 3070 Ti"], "judge": "npe", "why": "Popular NVIDIA model"}
+]}, "scripts/bank/mined/graphics-card/resolved-00-aliases.json": {}}}
+stderr: usage: 10599 in, 3931 out
+--- gemini via claude:claude-sonnet-5-5 call, 19s, exit 0, prompt 4633 chars, stdout 4001 chars
+es":[],"judge":"race","why":"named dual-GPU card"},
+{"name":"GeForce GT 1030","aliases":[],"judge":"race","why":"named GeForce model"},
+{"name":"GeForce GTX 1630","aliases":[],"judge":"race","why":"named GeForce model"},
+{"name":"GeForce RTX 2050","aliases":[],"judge":"race","why":"named GeForce model"},
+{"name":"GeForce 8M","aliases":["GeForce 8800M GTX"],"judge":"heisenbug","confidence":"low","why":"series heading, not product name"},
+{"name":"GeForce 9M","aliases":["GeForce 9800M GTX"],"judge":"heisenbug","confidence":"low","why":"series heading, not product name"},
+{"name":"GeForce GTX TITAN Z","aliases":[],"judge":"race","why":"named TITAN card"},
+{"name":"GeForce GTX TITAN X","aliases":["TITAN X Maxwell"],"judge":"leak","why":"named TITAN card"},
+{"name":"TITAN Xp","aliases":[],"judge":"race","why":"named TITAN card"},
+{"name":"Mobility Quadro NVS","aliases":["Quadro NVS 110M","Quadro NVS 140M"],"judge":"heisenbug","confidence":"low","why":"series heading, uncertain naming"},
+{"name":"Quadro DDR","aliases":[],"judge":"heisenbug","why":"early Quadro product"},
+{"name":"Quadro DCC","aliases":[],"judge":"heisenbug","why":"early Quadro product"},
+{"name":"Quadro Go GL","aliases":["Quadro4 500 Go GL","Quadro4 700 Go GL"],"judge":"heisenbug","confidence":"low","why":"series heading, uncertain naming"},
+{"name":"Quadro FX Go","aliases":["Quadro FX Go 1000"],"judge":"heisenbug","why":"named mobile Quadro line"}
+]},"scripts/bank/mined/graphics-card/resolved-01-aliases.json":{}}}
+stderr: usage: 11094 in, 3401 out
+--- gemini via claude:claude-sonnet-5-5 call, 21s, exit 0, prompt 4633 chars, stdout 3388 chars
+ FirePro server card"},
+{"name": "FirePro Remote", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "Obscure series label, unsure"},
+{"name": "Intel 810", "aliases": [], "judge": "heisenbug", "why": "Intel integrated graphics chipset"},
+{"name": "GMA 950", "aliases": [], "judge": "race", "why": "Named Intel GMA product"},
+{"name": "GMA 3100", "aliases": [], "judge": "heisenbug", "why": "Named Intel GMA product"},
+{"name": "GMA X3000", "aliases": [], "judge": "heisenbug", "why": "Named Intel GMA product"},
+{"name": "GMA X4500", "aliases": ["GMA 4500"], "judge": "heisenbug", "why": "Named Intel GMA product"},
+{"name": "GMA 500", "aliases": [], "judge": "race", "why": "Named Intel GMA product"},
+{"name": "GMA 3600", "aliases": [], "judge": "heisenbug", "why": "Named Intel GMA product"},
+{"name": "Iris Pro Graphics", "aliases": [], "judge": "race", "why": "Named Intel Iris line"},
+{"name": "Larrabee", "aliases": [], "judge": "race", "confidence": "low", "why": "Cancelled GPU project, not product"},
+{"name": "Radeon X600", "aliases": ["Radeon X600 Pro"], "judge": "race", "why": "Named Radeon X model"},
+{"name": "Radeon X700", "aliases": ["Radeon X700 Pro"], "judge": "race", "why": "Named Radeon X model"},
+{"name": "Radeon X1300", "aliases": [], "judge": "race", "why": "Named Radeon X model"},
+{"name": "Radeon X1600", "aliases": ["Radeon X1600 Pro"], "judge": "race", "why": "Named Radeon X model"}
+]}, "scripts/bank/mined/graphics-card/resolved-02-aliases.json": {}}}
+stderr: usage: 11050 in, 3493 out
+--- gemini via claude:claude-sonnet-5-5 call, 4s, exit 0, prompt 4632 chars, stdout 260 chars
+{"files": {"scripts/bank/mined/graphics-card/resolved-03-candidates.json": {"graphics-card": [{"name": "Radeon RX 9000", "aliases": [], "judge": "leak", "why": "Real AMD Radeon series, 2025"}]}, "scripts/bank/mined/graphics-card/resolved-03-aliases.json": {}}}
+stderr: usage: 5098 in, 396 out

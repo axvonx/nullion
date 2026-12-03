@@ -1,0 +1,367 @@
+[
+ {
+  "name": "SLE",
+  "a": {
+   "name": "SLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SLE (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SOFSEM",
+  "a": {
+   "name": "SOFSEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SOFSEM (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SRDS",
+  "a": {
+   "name": "SRDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SRDS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "STACS",
+  "a": {
+   "name": "STACS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STACS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SecureComm",
+  "a": {
+   "name": "SecureComm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SecureComm (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TENCON",
+  "a": {
+   "name": "TENCON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TENCON (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "VISSOFT",
+  "a": {
+   "name": "VISSOFT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VISSOFT (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "VL/HCC",
+  "a": {
+   "name": "VL/HCC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VL/HCC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "VRST",
+  "a": {
+   "name": "VRST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VRST (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WASPAA",
+  "a": {
+   "name": "WASPAA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WASPAA (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WCNC",
+  "a": {
+   "name": "WCNC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WCNC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WebSci",
+  "a": {
+   "name": "WebSci",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebSci (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Web3D",
+  "a": {
+   "name": "Web3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Web3D (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WISEC",
+  "a": {
+   "name": "WISEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WISEC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WoLLIC",
+  "a": {
+   "name": "WoLLIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WoLLIC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WSC",
+  "a": {
+   "name": "WSC",
+   "aliases": [
+    "Winter Simulation Conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WSC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WSCG",
+  "a": {
+   "name": "WSCG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WSCG (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "CIFSTCon",
+  "a": {
+   "name": "CIFSTCon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  CIFSTCon (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Euromicro Conference",
+  "a": {
+   "name": "Euromicro Conference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  euromicro conference (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SIGMIS-CPR",
+  "a": {
+   "name": "SIGMIS-CPR",
+   "aliases": [
+    "SIGCPR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SIGCPR (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "MobiQuitous",
+  "a": {
+   "name": "MobiQuitous",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MobiQuitous (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PERSUASIVE",
+  "a": {
+   "name": "PERSUASIVE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PERSUASIVE (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SYSTOR",
+  "a": {
+   "name": "SYSTOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SYSTOR (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "UMAP",
+  "a": {
+   "name": "UMAP",
+   "aliases": [
+    "UMAP (Adjunct Publication)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UMAP (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WMT",
+  "a": {
+   "name": "WMT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WMT (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SPLC",
+  "a": {
+   "name": "SPLC",
+   "aliases": [
+    "SPLC (A)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPLC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TCC",
+  "a": {
+   "name": "TCC",
+   "aliases": [
+    "TCC (1)",
+    "TCC (2)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TCC (1) (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "iPRES",
+  "a": {
+   "name": "iPRES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iPRES (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "NetSoft",
+  "a": {
+   "name": "NetSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetSoft (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SPIRE",
+  "a": {
+   "name": "SPIRE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SPIRE (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WiOpt",
+  "a": {
+   "name": "WiOpt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WiOpt (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Maintainer Summit",
+  "a": null,
+  "b": {
+   "name": "Maintainer Summit",
+   "aliases": [
+    "Maintainers Summit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  maintainer summit (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

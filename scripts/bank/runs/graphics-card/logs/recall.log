@@ -108,3 +108,15 @@ mber":true,"name":"Radeon 9800 Pro","tier":"npe","why":"A well-known ATI Radeon 
 {"guess":"Intel GVT-g","member":false,"name":"Intel GVT-g","tier":"","why":"A GPU virtualization technology, not a named graphics card product."},
 {"guess":"QEMU stdvga","member":true,"name":"QEMU stdvga","tier":"heisenbug","why":"QEMU's standard emulated VGA adapter, a virtual graphics card."}]
 stderr: usage: 3426 in, 834 out
+--- sonnet call, 53s, exit 0, prompt 10809 chars, stdout 9815 chars
+":"deep"},{"name":"Sun Creator3D","aliases":["Creator3D","Sun Creator 3D"],"depth":"deep"},{"name":"3Dlabs Wildcat","aliases":["Wildcat","Intense3D Wildcat"],"depth":"deep"},{"name":"SGI RealityEngine","aliases":["RealityEngine","Reality Engine"],"depth":"deep"},{"name":"3Dlabs GLINT","aliases":["GLINT","Glint"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:Graphics chips","why":"includes legacy and workstation chips"},{"kind":"github","ref":"mamedev/mame","path":"src/devices/video","why":"emulated workstation graphics"}]},{"name":"Virtual GPUs","answers":[{"name":"virtio-gpu","aliases":["virtio gpu","VirtIO GPU","virtio-vga"],"depth":"mid"},{"name":"NVIDIA vGPU","aliases":["vGPU","GRID vGPU"],"depth":"mid"},{"name":"Microsoft Basic Display Adapter","aliases":["Basic Display Adapter","Microsoft Basic Display Driver"],"depth":"mid"},{"name":"VMware SVGA II","aliases":["VMware SVGA","SVGA II","vmwgfx"],"depth":"deep"},{"name":"QXL","aliases":["QXL GPU","qxl-vga","SPICE QXL"],"depth":"deep"},{"name":"Bochs VBE adapter","aliases":["Bochs VBE","Bochs display adapter","bochs-vga"],"depth":"deep"},{"name":"VMSVGA","aliases":["VirtualBox VMSVGA","VBoxSVGA"],"depth":"deep"}],"sources":[{"kind":"github","ref":"torvalds/linux","path":"drivers/gpu/drm/qxl","why":"QXL driver"},{"kind":"github","ref":"torvalds/linux","path":"drivers/gpu/drm/vmwgfx","why":"VMware SVGA driver"},{"kind":"github","ref":"torvalds/linux","path":"drivers/gpu/drm/virtio","why":"virtio-gpu driver"}]}]}
+stderr: usage: 6147 in, 9210 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py graphics-card  [0s, exit 0]
+graphics-card: 31 aliases, 8 new answers, 0 promoted from the Inbox; skipped: TITAN (its names match 2 different answers)
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py graphics-card  [0s, exit 0]
+graphics-card: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: TITAN (its names match 2 different answers)
+
+--- haiku call, 2s, exit 0, prompt 4421 chars, stdout 224 chars
+[{"guess": "MI300X", "member": true, "name": "MI300X", "tier": "race", "why": "AMD Instinct MI300X is a named datacenter GPU accelerator, explicitly listed in the scope's In rulings as a compute accelerator sold as a GPU."}]
+stderr: usage: 3296 in, 98 out

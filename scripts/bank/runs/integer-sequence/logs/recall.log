@@ -41,3 +41,6 @@ integer-sequence: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: 
 --- haiku call, 3s, exit 0, prompt 6434 chars, stdout 512 chars
 [{"guess": "Divisor sum sigma sequence", "member": true, "name": "Divisor sum sigma sequence", "tier": "race", "why": "The sum-of-divisors function sigma(n) is a named arithmetic function listed in the scope as a sequence (OEIS A000203)."}, {"guess": "Hofstadter Figure-Figure sequences", "member": true, "name": "Hofstadter Figure-Figure sequences", "tier": "heisenbug", "why": "Hofstadter's R and S Figure-Figure sequences from Gödel, Escher, Bach are named integer sequences in the OEIS (A005228, A030124)."}]
 stderr: usage: 3741 in, 225 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py integer-sequence  [2s, exit 0]
+integer-sequence: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Lucas numbers (its names match 2 different answers)
+

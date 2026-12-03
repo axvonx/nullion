@@ -1,0 +1,102 @@
+{
+ "International Conference on Database Theory": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category lines; recurring academic conference (ICDT). Race is plausible."
+ },
+ "International Conference on Autonomous Agents and Multiagent Systems": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article; AAMAS is a recurring academic conference. Deep-specialist tier fits."
+ },
+ "ICDE": {
+  "member": true,
+  "tier_ok": false,
+  "why": "dblp venue, IEEE International Conference on Data Engineering, a major DB conference. Known mainly to database specialists, so race fits better than leak."
+ },
+ "International Conference on Concurrency Theory": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article; CONCUR is a recurring theory conference. Heisenbug tier is plausible."
+ },
+ "PERSUASIVE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "dblp venue for the International Conference on Persuasive Technology, a recurring conference. Obscure, so a deep tier fits."
+ },
+ "PETRA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "dblp venue: PETRA, the Pervasive Technologies Related to Assistive Environments conference. The Wikipedia hit is an unrelated accelerator namesake. Race is acceptable."
+ },
+ "ICWSM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "dblp venue; a known recurring conference on web and social media. Race fits."
+ },
+ "SoCC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "dblp venue; the ACM Symposium on Cloud Computing is a recurring conference. Race fits."
+ },
+ "Web 2.0 Summit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article; a defunct recurring conference series. Race fits. Web 2.0 Expo is a separate event, but it is only listed as an alias."
+ },
+ "FLISOL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category lines; a recurring Latin American free-software install festival. Deep tier fits."
+ },
+ "Linux Kongress": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article; a recurring German Linux conference. Heisenbug fits."
+ },
+ "WSDM": {
+  "member": true,
+  "tier_ok": false,
+  "why": "dblp venue, the ACM Web Search and Data Mining conference. A specialist venue, so race fits better than leak."
+ },
+ "ECML PKDD": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Wikipedia article; a recurring ML conference. Known mainly to ML researchers, so race fits better than leak."
+ },
+ "NOSSDAV": {
+  "member": true,
+  "tier_ok": true,
+  "why": "dblp venue; a recurring workshop on network and OS support for digital audio and video, branded as its own event. Deep tier fits."
+ },
+ "Institutional Web Management Workshop": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article; a recurring UK event branded as its own series, so it is not just a workshop inside another conference. Obscure."
+ },
+ "SOFSEM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "dblp venue; a recurring Czech and Slovak computer science conference. Race or deeper fits."
+ },
+ "ICPRAM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and dblp; a recurring pattern recognition conference. Obscure, so a deep tier fits."
+ },
+ "MacExpo London": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article; a defunct recurring Mac trade show. Obscure."
+ },
+ "Windows Hardware Engineering Conference": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article; WinHEC was a recurring Microsoft conference, now defunct. Deep tier fits."
+ },
+ "Web Summit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article; a large recurring tech conference in Lisbon. Leak is plausible."
+ }
+}

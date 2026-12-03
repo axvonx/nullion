@@ -202,13 +202,50 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## process-vm
+_Name a bytecode virtual machine_
+
+Works on my machine:
+- [ ] Parrot virtual machine
+- [ ] Z-machine
+- [ ] Kaffe
+- [ ] Dalvik
+- [ ] other: 
+
+Bit Flip:
+- [ ] Transterpreter
+- [ ] Squawk virtual machine
+- [ ] Wonka VM
+- [ ] AML interpreter
+- [ ] SWEET16
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 10 |
+| harvest | done | 13 |
+| filter | done | 74 |
+| compare | done | 0 |
+| escalate | done | 13 |
+| merge | done | 15 |
+| aliases | done | 12 |
+| recall | done | 60 |
+| links | done | 0 |
+| precision | done | 7 |
+| search | done | 3 |
+| report | running |  |
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-12-02 23:48 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-03 00:36 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/process-vm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -220,8 +257,8 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 67, pass B kept 66 of 498 harvested lines |
 | obvious coverage | PASS | 23/23 obvious answers accepted |
-| head recall | PASS | head 30/36 well-known probe answers playable (83%, bar 75% for claude-sonnet-5-5); all depths 47/77 (61%); 23 Inbox-only, 7 added to the Inbox; misses: mruby, Emacs Lisp bytecode, Ignition, QuickJS, Hermes, Duktape, LLInt, Squeak, Pharo, Racket BC, Self, Smalltalk-80 ... (design/recall/process-vm-probe.md) |
-| link coverage | PASS | 62/81 answers have an article (62 found now) (77%); score.py looks up the rest itself |
+| head recall | PASS | head 25/28 well-known probe answers playable (89%, bar 80% for claude-sonnet-5-5); all depths 47/77 (61%); 30 Inbox-only, 0 added to the Inbox; misses: Zing, mruby, Emacs Lisp bytecode, Ignition, QuickJS, Hermes, Duktape, LLInt, Squeak, Pharo, Racket BC, Cog ... (design/recall/process-vm-probe.md) |
+| link coverage | PASS | 62/81 answers have an article (0 found now) (77%); score.py looks up the rest itself |
 | precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
 | answer count | PASS | 81 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | programming-language: 14/81 (17%) already score there, e.g. lua, webassembly, android runtime, graalvm, chip-8 |
@@ -291,8 +328,8 @@ Bit Flip:
 | escalate | done | 13 |
 | merge | done | 15 |
 | aliases | done | 12 |
-| recall | done | 60 |
+| recall | done | 12 |
 | links | done | 0 |
-| precision | done | 7 |
-| search | done | 3 |
+| precision | done | 0 |
+| search | done | 0 |
 | report | running |  |

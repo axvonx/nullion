@@ -1,0 +1,635 @@
+{
+ "system-on-chip": [
+  {
+   "name": "Tegra",
+   "aliases": [
+    "Nvidia Tegra"
+   ],
+   "judge": "npe",
+   "evidence": "Tegra APX (Wikipedia page: Tegra (list entries))"
+  },
+  {
+   "name": "OMAP",
+   "aliases": [
+    "TI OMAP",
+    "Texas Instruments OMAP"
+   ],
+   "judge": "npe",
+   "evidence": "7  ti omap (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "Exynos",
+   "aliases": [
+    "Samsung Exynos"
+   ],
+   "judge": "npe",
+   "evidence": "2  samsung exynos (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "Tegra APX",
+   "aliases": [
+    "APX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tegra APX (Wikipedia page: Tegra (list entries))"
+  },
+  {
+   "name": "Tegra 2",
+   "aliases": [
+    "T20"
+   ],
+   "judge": "leak",
+   "evidence": "Tegra 2 (Wikipedia page: Tegra (list entries))"
+  },
+  {
+   "name": "Tegra 3",
+   "aliases": [
+    "T30",
+    "Kal-El"
+   ],
+   "judge": "leak",
+   "evidence": "G-Series T30L (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "Tegra 4",
+   "aliases": [
+    "T114"
+   ],
+   "judge": "leak",
+   "evidence": "Tegra 4 (Wikipedia page: Tegra (list entries))"
+  },
+  {
+   "name": "Tegra 4i",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tegra 4i (Wikipedia page: Tegra (list entries))"
+  },
+  {
+   "name": "Tegra K1",
+   "aliases": [
+    "T124"
+   ],
+   "judge": "leak",
+   "evidence": "Tegra K1 (Wikipedia page: Tegra (list entries))"
+  },
+  {
+   "name": "Tegra X1",
+   "aliases": [
+    "T210"
+   ],
+   "judge": "leak",
+   "evidence": "Tegra X1 (Wikipedia page: Tegra (list entries))"
+  },
+  {
+   "name": "Tegra X2",
+   "aliases": [
+    "T186",
+    "Parker"
+   ],
+   "judge": "race",
+   "evidence": "Tegra X2 (Wikipedia page: Tegra (list entries))"
+  },
+  {
+   "name": "Xavier",
+   "aliases": [
+    "Nvidia Xavier",
+    "T194"
+   ],
+   "judge": "race",
+   "evidence": "Xavier (Wikipedia page: Tegra (list entries))"
+  },
+  {
+   "name": "Orin",
+   "aliases": [
+    "Nvidia Orin",
+    "T234"
+   ],
+   "judge": "leak",
+   "evidence": "Orin (Wikipedia page: Tegra (list entries))"
+  },
+  {
+   "name": "Nvidia Grace",
+   "aliases": [
+    "Grace",
+    "T241"
+   ],
+   "judge": "leak",
+   "evidence": "Grace (Wikipedia page: Tegra (list entries))"
+  },
+  {
+   "name": "Nvidia Thor",
+   "aliases": [
+    "Thor",
+    "T264",
+    "Drive Thor"
+   ],
+   "judge": "race",
+   "evidence": "Thor (Wikipedia page: Tegra (list entries))"
+  },
+  {
+   "name": "Nvidia Atlan",
+   "aliases": [
+    "Atlan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Atlan (Wikipedia page: Tegra (list entries))"
+  },
+  {
+   "name": "Tegra T239",
+   "aliases": [
+    "T239",
+    "Drake"
+   ],
+   "judge": "heisenbug",
+   "evidence": "T239 \"Drake\" (Wikipedia page: Tegra (list entries))"
+  },
+  {
+   "name": "AMD Llano",
+   "aliases": [
+    "Llano",
+    "Sabine"
+   ],
+   "judge": "race",
+   "evidence": "Lynx: \"Llano\" (2011) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Trinity",
+   "aliases": [
+    "Trinity",
+    "Virgo",
+    "Comal"
+   ],
+   "judge": "race",
+   "evidence": "Virgo: \"Trinity\" (2012) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Richland",
+   "aliases": [
+    "Richland"
+   ],
+   "judge": "race",
+   "evidence": "\"Richland\" (2013) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Kabini",
+   "aliases": [
+    "Kabini"
+   ],
+   "judge": "race",
+   "evidence": "\"Kabini\" (2013, SoC) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Temash",
+   "aliases": [
+    "Temash"
+   ],
+   "judge": "heisenbug",
+   "evidence": "\"Kabini\", \"Temash\" (2013) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Kaveri",
+   "aliases": [
+    "Kaveri",
+    "Godavari"
+   ],
+   "judge": "race",
+   "evidence": "\"Kaveri\" (2014) & \"Godavari\" (2015) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Carrizo",
+   "aliases": [
+    "Carrizo"
+   ],
+   "judge": "race",
+   "evidence": "\"Carrizo\" (2016) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Carrizo-L",
+   "aliases": [
+    "Carrizo-L"
+   ],
+   "judge": "heisenbug",
+   "evidence": "\"Carrizo-L\" (2015) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Bristol Ridge",
+   "aliases": [
+    "Bristol Ridge"
+   ],
+   "judge": "race",
+   "evidence": "\"Bristol Ridge\" (2016) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Stoney Ridge",
+   "aliases": [
+    "Stoney Ridge"
+   ],
+   "judge": "heisenbug",
+   "evidence": "\"Stoney Ridge\" (2016) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Raven Ridge",
+   "aliases": [
+    "Raven Ridge"
+   ],
+   "judge": "race",
+   "evidence": "\"Raven Ridge\" (2018) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Picasso",
+   "aliases": [
+    "Picasso"
+   ],
+   "judge": "race",
+   "evidence": "\"Picasso\" (2019) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Renoir",
+   "aliases": [
+    "Renoir"
+   ],
+   "judge": "race",
+   "evidence": "\"Renoir\" (2020) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Lucienne",
+   "aliases": [
+    "Lucienne"
+   ],
+   "judge": "heisenbug",
+   "evidence": "\"Lucienne\" (2021) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Cezanne",
+   "aliases": [
+    "Cezanne"
+   ],
+   "judge": "race",
+   "evidence": "\"Cezanne\" (2021) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Barceló",
+   "aliases": [
+    "Barcelo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "AMD Rembrandt",
+   "aliases": [
+    "Rembrandt"
+   ],
+   "judge": "race",
+   "evidence": "\"Rembrandt\" (2022) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Phoenix",
+   "aliases": [
+    "Phoenix",
+    "Ryzen 7040"
+   ],
+   "judge": "race",
+   "evidence": "\"Phoenix\" (2024) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Dragon Range",
+   "aliases": [
+    "Dragon Range"
+   ],
+   "judge": "heisenbug",
+   "evidence": "\"Dragon Range\" (2023) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Mendocino",
+   "aliases": [
+    "Mendocino"
+   ],
+   "judge": "heisenbug",
+   "evidence": "\"Mendocino\" (2022) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Dalí",
+   "aliases": [
+    "Dali"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "AMD Pollock",
+   "aliases": [
+    "Pollock"
+   ],
+   "judge": "heisenbug",
+   "evidence": "\"Pollock\" (2020) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Gorgon Point",
+   "aliases": [
+    "Gorgon Point",
+    "Ryzen AI 400"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ryzen AI 400 Series (2026) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Brazos",
+   "aliases": [
+    "Brazos",
+    "Zacate",
+    "Ontario",
+    "Desna"
+   ],
+   "judge": "race",
+   "evidence": "Brazos: \"Desna\", \"Ontario\", \"Zacate\" (2011) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Hondo",
+   "aliases": [
+    "Hondo",
+    "Brazos-T"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Brazos-T: \"Hondo\" (2012) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Beema",
+   "aliases": [
+    "Beema"
+   ],
+   "judge": "heisenbug",
+   "evidence": "\"Beema\", \"Mullins\" (2014) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Mullins",
+   "aliases": [
+    "Mullins"
+   ],
+   "judge": "heisenbug",
+   "evidence": "\"Beema\", \"Mullins\" (2014) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Steppe Eagle",
+   "aliases": [
+    "Steppe Eagle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Opteron X2100-series \"Kyoto\" (2013) & \"Steppe Eagle\" (2016) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Crowned Eagle",
+   "aliases": [
+    "Crowned Eagle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "\"Crowned Eagle\" (2014, SoC) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Bald Eagle",
+   "aliases": [
+    "Bald Eagle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "\"Bald Eagle\" (2014) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Merlin Falcon",
+   "aliases": [
+    "Merlin Falcon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "\"Merlin Falcon\" (2015, SoC) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Brown Falcon",
+   "aliases": [
+    "Brown Falcon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "I-Family: \"Brown Falcon\" (2016, SoC) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Prairie Falcon",
+   "aliases": [
+    "Prairie Falcon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "J-Family: \"Prairie Falcon\" (2016, SoC) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Great Horned Owl",
+   "aliases": [
+    "Great Horned Owl",
+    "V1000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V1000-Family: \"Great Horned Owl\" (2018, SoC) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Banded Kestrel",
+   "aliases": [
+    "Banded Kestrel",
+    "R1000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "R1000-Family: \"Banded Kestrel\" (2019, SoC) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Grey Hawk",
+   "aliases": [
+    "Grey Hawk",
+    "V2000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V2000-Family: \"Grey Hawk\" (2020, SoC) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD River Hawk",
+   "aliases": [
+    "River Hawk",
+    "R2000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "R2000-Family: \"River Hawk\" (2022, SoC) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Kyoto",
+   "aliases": [
+    "Kyoto",
+    "Opteron X2100"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Opteron X2100-series \"Kyoto\" (2013) & \"Steppe Eagle\" (2016) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "AMD Toronto",
+   "aliases": [
+    "Toronto",
+    "Opteron X3000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Opteron X3000-series \"Toronto\" (2017) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  {
+   "name": "Marvell Orion",
+   "aliases": [
+    "Orion",
+    "Orion5x"
+   ],
+   "judge": "race",
+   "evidence": "3  marvell orion soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "Marvell Dove",
+   "aliases": [
+    "Dove"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  dove soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "Pistachio",
+   "aliases": [
+    "Imagination Pistachio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "4  pistachio soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "Qualcomm Centriq",
+   "aliases": [
+    "Centriq"
+   ],
+   "judge": "race",
+   "evidence": "2  centriq soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "APM X-Gene",
+   "aliases": [
+    "X-Gene"
+   ],
+   "judge": "race",
+   "evidence": "2  apm x-gene soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "Rockchip RK3399",
+   "aliases": [
+    "RK3399"
+   ],
+   "judge": "npe",
+   "evidence": "2  rk3399 soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "TI Keystone",
+   "aliases": [
+    "Keystone"
+   ],
+   "judge": "race",
+   "evidence": "2  keystone soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "ST SPEAr",
+   "aliases": [
+    "SPEAr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  spear soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "Lantiq XWAY",
+   "aliases": [
+    "XWAY",
+    "Lantiq"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  lantiq xway soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "Lantiq XRX200",
+   "aliases": [
+    "XRX200"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  xrx200 soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "NXP LPC32xx",
+   "aliases": [
+    "LPC32xx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3  lpc32xx soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "Atmel AT91",
+   "aliases": [
+    "AT91"
+   ],
+   "judge": "race",
+   "evidence": "2  at91 soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "TI AM43xx",
+   "aliases": [
+    "AM43xx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  am43xx soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "NXP DPAA2",
+   "aliases": [
+    "DPAA2",
+    "Layerscape"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  dpaa2 soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "Broadcom BCM63xx",
+   "aliases": [
+    "BCM63xx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  bcm63xx soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "HiSilicon",
+   "aliases": [
+    "Hisilicon SoC"
+   ],
+   "judge": "race",
+   "evidence": "2  hisilicon soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "Marvell Octeon",
+   "aliases": [
+    "Octeon",
+    "CN6xxx",
+    "cn6xxx"
+   ],
+   "judge": "race",
+   "evidence": "7  cn6xxx soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  {
+   "name": "i.MX",
+   "aliases": [
+    "NXP i.MX",
+    "Freescale i.MX"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  }
+ ],
+ "womm_candidates": [
+  "Tegra",
+  "OMAP",
+  "Orin"
+ ],
+ "bitflip_candidates": [
+  "Tegra APX",
+  "Lantiq XWAY",
+  "AMD Crowned Eagle"
+ ]
+}

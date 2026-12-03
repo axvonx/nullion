@@ -12,3 +12,44 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 tech-conference: filled 386 answers
 then: npm run bank:index && npm test
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py tech-conference /Users/axvon/nullion/scripts/bank/mined/tech-conference/final.json /Users/axvon/nullion/scripts/bank/mined/tech-conference/agreed /Users/axvon/nullion/scripts/bank/mined/tech-conference/resolved  [0s, exit 0]
+note: Chaos Communication Congress: batches disagree (race vs heisenbug); keeping the shallower
+note: International Joint Conference on Artificial Intelligence: batches disagree (race vs leak); keeping the shallower
+note: International Conference on Computer Vision: batches disagree (race vs leak); keeping the shallower
+note: European Conference on Computer Vision: batches disagree (race vs leak); keeping the shallower
+note: Empirical Methods in Natural Language Processing: batches disagree (race vs leak); keeping the shallower
+note: International Symposium on Microarchitecture: batches disagree (heisenbug vs race); keeping the shallower
+note: International Symposium on High-Performance Computer Architecture: batches disagree (heisenbug vs race); keeping the shallower
+note: International Conference on Computer-Aided Design: batches disagree (heisenbug vs race); keeping the shallower
+note: International Colloquium on Automata, Languages and Programming: batches disagree (heisenbug vs race); keeping the shallower
+note: International Conference on Acoustics, Speech, and Signal Processing: batches disagree (heisenbug vs race); keeping the shallower
+note: IEEE Global Communications Conference: batches disagree (heisenbug vs race); keeping the shallower
+note: International Conference on Mobile Computing and Networking: batches disagree (heisenbug vs race); keeping the shallower
+note: ISC High Performance: batches disagree (race vs leak); keeping the shallower
+note: ACM International Conference on the Foundations of Software Engineering: batches disagree (heisenbug vs race); keeping the shallower
+note: International Conference on Automated Software Engineering: batches disagree (heisenbug vs race); keeping the shallower
+note: ACM Multimedia: batches disagree (heisenbug vs race); keeping the shallower
+note: IEEE Visualization: batches disagree (heisenbug vs race); keeping the shallower
+note: Genetic and Evolutionary Computation Conference: batches disagree (heisenbug vs race); keeping the shallower
+note: ECML PKDD: batches disagree (heisenbug vs race); keeping the shallower
+note: International Conference on Dependable Systems and Networks: batches disagree (heisenbug vs race); keeping the shallower
+note: SIGMETRICS: batches disagree (heisenbug vs race); keeping the shallower
+note: USENIX Security Symposium: batches disagree (race vs leak); keeping the shallower
+note: Linux Kernel Developers Summit: batches disagree (race vs heisenbug); keeping the shallower
+note: INFOCOM: batches disagree (race vs heisenbug); keeping the shallower
+note: COLING: batches disagree (race vs heisenbug); keeping the shallower
+note: International Conference on Computer-Aided Design: batches disagree (race vs heisenbug); keeping the shallower
+note: International Conference on Autonomous Agents and Multiagent Systems: batches disagree (heisenbug vs race); keeping the shallower
+note: Linux Kernel Developers Summit: batches disagree (race vs heisenbug); keeping the shallower
+tech-conference: 497 new candidates -> /Users/axvon/nullion/scripts/bank/mined/tech-conference/final.json; 0 aliases added to bank/everyday-computing/tech-conference.md
+
+--- haiku call, 1s, exit 0, prompt 1585 chars, stdout 185 chars
+{"0":"same","1":"same","2":"different","3":"different","4":"different","5":"different","6":"different","7":"different","8":"different","9":"different","10":"different","11":"different"}
+stderr: usage: 1936 in, 65 out
+--- haiku call, 9s, exit 0, prompt 20118 chars, stdout 1051 chars
+{"bitflip":{"name":"Gulaschprogrammiernacht","why":"A real, long-running CCC-adjacent hacker event in Karlsruhe, with a name almost no one would think to type."},"womm":[],"womm_none":"No answer passes all three tests: COMDEX, ShmooCon and Interop are sincere answers for older or security-minded players, and the academic conferences are textbook answers. Developer! Developer! Developer! is the nearest joke pick, but it is too obscure for most players to reach for.","contenders":{"bitflip":[{"name":"KansasFest","why":"A real annual Apple II enthusiast convention, still running and almost never named."},{"name":"Wizards of OS","why":"A real Berlin conference on free software and open culture, now mostly forgotten."},{"name":"Koli Calling","why":"A real Finnish computing education research conference that very few people know."}],"womm":[{"name":"Developer! Developer! Developer!","kind":"joke","why":"The event is named after Steve Ballmer's sweaty-keynote chant, so typing it is an in-joke, but few players would know the event itself."}]}}
+stderr: usage: 10190 in, 920 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/tech-conference/final.json /Users/axvon/nullion-corpora  [6s, exit 0]
+tech-conference: filled 495 answers
+then: npm run bank:index && npm test
+

@@ -59,43 +59,43 @@
   },
   "recall": {
    "status": "done",
-   "started": "2026-12-02T23:45:09+00:00",
-   "seconds": 70,
+   "started": "2026-12-03T00:36:29+00:00",
+   "seconds": 8,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:46:19+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:38+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-12-02T23:46:19+00:00",
+   "started": "2026-12-03T00:36:38+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:46:19+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:38+00:00"
   },
   "precision": {
    "status": "done",
-   "started": "2026-12-02T23:46:19+00:00",
-   "seconds": 9,
+   "started": "2026-12-03T00:36:38+00:00",
+   "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:46:28+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:38+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-12-02T23:46:28+00:00",
+   "started": "2026-12-03T00:36:38+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:46:29+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:38+00:00"
   },
   "report": {
    "status": "done",
-   "started": "2026-12-02T23:46:29+00:00",
+   "started": "2026-12-03T00:36:38+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:46:29+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:38+00:00"
   }
  },
  "gates": {
@@ -112,12 +112,12 @@
   "head recall": {
    "stage": "recall",
    "level": "pass",
-   "detail": "head 27/30 well-known probe answers playable (90%, bar 75% for claude-sonnet-5-5); all depths 39/62 (63%); 10 Inbox-only, 13 added to the Inbox; misses: RealWear, Meta Orion, Lenovo ThinkReality, Even Realities, Zeiss VR One, Merge VR, Sony Glasstron, Half Dome, Trimble XR, EagleEye, Fove, StarVR ... (design/recall/xr-headset-probe.md)"
+   "detail": "head 19/20 well-known probe answers playable (95%, bar 80% for claude-sonnet-5-5); all depths 39/62 (63%); 23 Inbox-only, 0 added to the Inbox; misses: Fove, StarVR, OSVR, Dell Visor, Atari Jaguar VR, Play For Dream, RealWear, Meta Orion, Atheer AiR, ODG R-7, Lenovo ThinkReality, Viture ... (design/recall/xr-headset-probe.md)"
   },
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "35/51 answers have an article (35 found now) (69%); score.py looks up the rest itself"
+   "detail": "35/51 answers have an article (0 found now) (69%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -153,21 +153,21 @@
  "merge": "51 tiered answers, 29 in the Inbox",
  "aliases": "1 categories: 4 entries got aliases, 0 proposals",
  "obvious_origin": "existing",
- "obvious": "xr-headset: 20 aliases, 0 new answers, 0 promoted from the Inbox",
+ "obvious": "xr-headset: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "sources": "23 listed answers the bank lacks; 14 proposed sources exist (design/source-audit/xr-headset.md)",
  "recall": {
-  "head_share": 0.9,
-  "head_n": 30,
-  "bar": 0.75,
+  "head_share": 0.95,
+  "head_n": 20,
+  "bar": 0.8,
   "writer": "claude-sonnet-5-5",
   "playable": 39,
   "real": 62,
-  "inbox_only": 10,
-  "added": 13,
+  "inbox_only": 23,
+  "added": 0,
   "not_members": 0,
   "report": "design/recall/xr-headset-probe.md"
  },
- "links": "35/51 answers have an article (35 found now)",
+ "links": "35/51 answers have an article (0 found now)",
  "search": "xr-headset: 51 answers, 0 asked, 0 stale dropped",
  "report": "bank/reports/xr-headset.md"
 }

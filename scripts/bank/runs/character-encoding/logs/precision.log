@@ -16,3 +16,9 @@ stderr: usage: 6725 in, 1103 out
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py character-encoding score  [0s, exit 0]
 character-encoding: precision 100% (20/20), tier ok 18/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py character-encoding sample  [0s, exit 0]
+character-encoding: sampled 20 of 422 unconfirmed answers -> scripts/bank/mined/character-encoding/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py character-encoding score  [0s, exit 0]
+character-encoding: precision 100% (20/20), tier ok 18/20
+

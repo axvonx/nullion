@@ -59,43 +59,43 @@
   },
   "recall": {
    "status": "done",
-   "started": "2026-12-02T23:47:14+00:00",
-   "seconds": 79,
+   "started": "2026-12-03T00:36:40+00:00",
+   "seconds": 13,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:48:33+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:52+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-12-02T23:48:33+00:00",
+   "started": "2026-12-03T00:36:52+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:48:33+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:53+00:00"
   },
   "precision": {
    "status": "done",
-   "started": "2026-12-02T23:48:33+00:00",
-   "seconds": 9,
+   "started": "2026-12-03T00:36:53+00:00",
+   "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:48:42+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:53+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-12-02T23:48:42+00:00",
+   "started": "2026-12-03T00:36:53+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:48:42+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:53+00:00"
   },
   "report": {
    "status": "done",
-   "started": "2026-12-02T23:48:42+00:00",
+   "started": "2026-12-03T00:36:53+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:48:42+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:53+00:00"
   }
  },
  "gates": {
@@ -112,7 +112,7 @@
   "head recall": {
    "stage": "recall",
    "level": "pass",
-   "detail": "head 30/35 well-known probe answers playable (86%, bar 75% for claude-sonnet-5-5); all depths 53/66 (80%); 11 Inbox-only, 2 added to the Inbox; misses: José Valim, Andrew Kelley, Raymond Boyce, Urban Müller, Chris Pressey, David Morgan-Mar, Ben Olmstead, Wouter van Oortmerssen, Don Woods, ALGOL 60 committee, Haskell Committee, Cleve Moler ... (design/recall/language-designer-probe.md)"
+   "detail": "head 31/35 well-known probe answers playable (89%, bar 80% for claude-sonnet-5-5); all depths 53/66 (80%); 13 Inbox-only, 0 added to the Inbox; misses: José Valim, Andrew Kelley, Raymond Boyce, Cleve Moler, Urban Müller, Chris Pressey, David Morgan-Mar, Ben Olmstead, Wouter van Oortmerssen, Don Woods, ALGOL 60 committee, Haskell Committee ... (design/recall/language-designer-probe.md)"
   },
   "link coverage": {
    "stage": "links",
@@ -162,14 +162,14 @@
  "obvious": "language-designer: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "sources": "13 listed answers the bank lacks; 22 proposed sources exist (design/source-audit/language-designer.md)",
  "recall": {
-  "head_share": 0.857,
+  "head_share": 0.886,
   "head_n": 35,
-  "bar": 0.75,
+  "bar": 0.8,
   "writer": "claude-sonnet-5-5",
   "playable": 53,
   "real": 66,
-  "inbox_only": 11,
-  "added": 2,
+  "inbox_only": 13,
+  "added": 0,
   "not_members": 0,
   "report": "design/recall/language-designer-probe.md"
  },

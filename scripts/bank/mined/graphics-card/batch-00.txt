@@ -949,37 +949,3 @@ IBM Monochrome Display Adapter
 Multi-Color Graphics Array
 Professional Graphics Controller
 Video Graphics Array
-## source: kernel (head nouns: GeForce, Radeon, Voodoo, Quadro, GTX, RTX, Tesla, Rage, FirePro, Iris, Arc, Adreno, Mali, VideoCore, Wildcat, Permedia, Millennium, Mystique, ViRGE, Instinct, Titan, Riva)
-     7  xfs_rtb_to_rtx
-     6  arm mali
-     6  UltraSPARC
-     3  SCTP_RTXR_T3_RTX
-     3  sctp_transport_immediate_rtx
-     3  CEC_MSG_INITIATE_ARC
-     3  ati radeon
-     3  start_rtx
-     3  xfs_rtxnum_t rtx
-     3  end_rtx
-     3  xfs_rgbno_to_rtx
-     3  designware arc
-     3  synopsys designware arc
-     2  SCTP_LOWER_CWND_FAST_RTX
-     2  sctp_transport_reset_t3_rtx
-     2  SCTP_LOWER_CWND_T3_RTX
-     2  sctp_sf_do_6_3_3_rtx
-     2  SCTP_EVENT_TIMEOUT_T3_RTX
-     2  SCTP_RTXR_T1_RTX
-     2  CEC_MSG_TERMINATE_ARC
-     2  s3 virge
-     2  nvidia riva
-     2  features arc
-     2  automatic iris
-## source: src/linux (head nouns: GeForce, Radeon, Voodoo, Quadro, GTX, RTX, Tesla, Rage, FirePro, Iris, Arc, Adreno, Mali, VideoCore, Wildcat, Permedia, Millennium, Mystique, ViRGE, Instinct, Titan, Riva)
-     3  arm mali
-     2  CEC_MSG_INITIATE_ARC
-     2  CEC_MSG_TERMINATE_ARC
-## source: src/freebsd (head nouns: GeForce, Radeon, Voodoo, Quadro, GTX, RTX, Tesla, Rage, FirePro, Iris, Arc, Adreno, Mali, VideoCore, Wildcat, Permedia, Millennium, Mystique, ViRGE, Instinct, Titan, Riva)
-## source: src/xnu (head nouns: GeForce, Radeon, Voodoo, Quadro, GTX, RTX, Tesla, Rage, FirePro, Iris, Arc, Adreno, Mali, VideoCore, Wildcat, Permedia, Millennium, Mystique, ViRGE, Instinct, Titan, Riva)
-## source: src/llvm (head nouns: GeForce, Radeon, Voodoo, Quadro, GTX, RTX, Tesla, Rage, FirePro, Iris, Arc, Adreno, Mali, VideoCore, Wildcat, Permedia, Millennium, Mystique, ViRGE, Instinct, Titan, Riva)
-     2  ObjCARC
-## source: src/windows-driver-docs (head nouns: GeForce, Radeon, Voodoo, Quadro, GTX, RTX, Tesla, Rage, FirePro, Iris, Arc, Adreno, Mali, VideoCore, Wildcat, Permedia, Millennium, Mystique, ViRGE, Instinct, Titan, Riva)

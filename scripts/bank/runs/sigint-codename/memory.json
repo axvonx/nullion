@@ -7,39 +7,39 @@
      "name": "PRISM",
      "aliases": [
       "US-984XN program",
-      "Planning Tool for Resource Integration"
+      "Prism program"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Tempora",
+     "aliases": [
+      "TEMPORA",
+      "Mastering the Internet"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "Upstream",
      "aliases": [
-      "Upstream collection",
-      "UPSTREAM program"
+      "UPSTREAM",
+      "Upstream collection"
      ],
      "depth": "npe"
     },
     {
      "name": "MUSCULAR",
      "aliases": [
-      "Muscular program",
+      "Muscular",
       "DS-200B"
      ],
      "depth": "npe"
     },
     {
-     "name": "Tempora",
-     "aliases": [
-      "TEMPORA",
-      "Project Tempora"
-     ],
-     "depth": "off-by-one"
-    },
-    {
      "name": "Optic Nerve",
      "aliases": [
       "OPTIC NERVE",
-      "Optic Nerve webcam"
+      "Opticnerve"
      ],
      "depth": "npe"
     },
@@ -54,40 +54,29 @@
     {
      "name": "Mastering the Internet",
      "aliases": [
-      "MTI",
-      "MASTERING THE INTERNET"
+      "MTI"
      ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
      "name": "SHELLTRUMPET",
      "aliases": [
-      "Shell Trumpet",
-      "ShellTrumpet"
+      "Shelltrumpet",
+      "Shell Trumpet"
      ],
      "depth": "deep"
     },
     {
-     "name": "TRAFFICTHIEF",
+     "name": "PREFER",
      "aliases": [
-      "Traffic Thief",
-      "TrafficThief"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "LIFESAVER",
-     "aliases": [
-      "Lifesaver",
-      "Life Saver"
+      "Prefer"
      ],
      "depth": "deep"
     },
     {
      "name": "WINDSTOP",
      "aliases": [
-      "Windstop",
-      "Wind Stop"
+      "Windstop"
      ],
      "depth": "deep"
     },
@@ -97,26 +86,39 @@
       "Incenser"
      ],
      "depth": "deep"
+    },
+    {
+     "name": "ROYAL CONCIERGE",
+     "aliases": [
+      "Royal Concierge",
+      "Royalconcierge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DANCINGOASIS",
+     "aliases": [
+      "Dancing Oasis",
+      "Dancingoasis"
+     ],
+     "depth": "deep"
     }
    ],
    "sources": [
     {
      "kind": "wiki",
+     "ref": "Category:Intelligence agency programmes revealed by Edward Snowden",
+     "why": "Snowden-revealed programmes"
+    },
+    {
+     "kind": "wiki",
      "ref": "Category:Mass surveillance",
-     "path": "",
-     "why": "mass surveillance programs incl. PRISM, Tempora"
+     "why": "mass surveillance programmes"
     },
     {
      "kind": "url",
      "ref": "https://en.wikipedia.org/wiki/List_of_government_mass_surveillance_projects",
-     "path": "",
-     "why": "lists NSA/GCHQ programs by country"
-    },
-    {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/Tempora",
-     "path": "",
-     "why": "Tempora and related GCHQ programs"
+     "why": "list of surveillance projects"
     }
    ]
   },
@@ -126,10 +128,9 @@
     {
      "name": "FAIRVIEW",
      "aliases": [
-      "Fairview",
-      "Fair View"
+      "Fairview"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "BLARNEY",
@@ -155,66 +156,48 @@
      "depth": "mid"
     },
     {
+     "name": "STATEROOM",
+     "aliases": [
+      "Stateroom"
+     ],
+     "depth": "deep"
+    },
+    {
      "name": "RAMPART-A",
      "aliases": [
-      "RAMPART A",
-      "Rampart-A",
-      "Rampart"
+      "Rampart A",
+      "RAMPARTA",
+      "Rampart-A"
      ],
      "depth": "deep"
     },
     {
-     "name": "SILVERZEPHYR",
+     "name": "YACHTSHOP",
      "aliases": [
-      "Silver Zephyr",
-      "Silverzephyr"
+      "Yachtshop",
+      "Yacht Shop"
      ],
      "depth": "deep"
     },
     {
-     "name": "SPINNERET",
+     "name": "ORANGECRUSH",
      "aliases": [
-      "Spinneret"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "MOONLIGHTPATH",
-     "aliases": [
-      "Moonlight Path",
-      "Moonlightpath"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Sentry Eagle",
-     "aliases": [
-      "SENTRY EAGLE",
-      "SentryEagle"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "GHOSTMACHINE",
-     "aliases": [
-      "Ghostmachine",
-      "Ghost Machine"
+      "Orangecrush",
+      "Orange Crush"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/Room_641A",
-     "path": "",
-     "why": "related upstream tapping background"
+     "kind": "wiki",
+     "ref": "Category:National Security Agency operations",
+     "why": "NSA operations and programmes"
     },
     {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/List_of_government_mass_surveillance_projects",
-     "path": "",
-     "why": "includes FAIRVIEW, BLARNEY, STORMBREW, OAKSTAR"
+     "kind": "wiki",
+     "ref": "Category:Intelligence agency programmes revealed by Edward Snowden",
+     "why": "Snowden-revealed programmes"
     }
    ]
   },
@@ -225,8 +208,8 @@
      "name": "XKeyscore",
      "aliases": [
       "XKEYSCORE",
-      "X-Keyscore",
-      "XKS"
+      "XKS",
+      "X-Keyscore"
      ],
      "depth": "off-by-one"
     },
@@ -239,33 +222,30 @@
      "depth": "npe"
     },
     {
-     "name": "Karma Police",
+     "name": "PINWALE",
      "aliases": [
-      "KARMA POLICE"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "MAINWAY",
-     "aliases": [
-      "Mainway",
-      "Main Way"
+      "Pinwale"
      ],
      "depth": "mid"
     },
     {
-     "name": "PINWALE",
+     "name": "MAINWAY",
      "aliases": [
-      "Pinwale",
-      "Pin Wale"
+      "Mainway"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Karma Police",
+     "aliases": [
+      "KARMA POLICE"
      ],
      "depth": "mid"
     },
     {
      "name": "MARINA",
      "aliases": [
-      "Marina",
-      "Marina database"
+      "Marina"
      ],
      "depth": "mid"
     },
@@ -274,7 +254,7 @@
      "aliases": [
       "Nucleon"
      ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
      "name": "ANCHORY",
@@ -284,41 +264,44 @@
      "depth": "deep"
     },
     {
-     "name": "BLACK HOLE",
+     "name": "TRACFIN",
      "aliases": [
-      "Black Hole",
-      "Blackhole GCHQ"
+      "Tracfin"
      ],
      "depth": "deep"
     },
     {
-     "name": "MUTANT BROTH",
+     "name": "Flying Pig",
      "aliases": [
-      "Mutant Broth",
-      "MutantBroth"
+      "FLYING PIG",
+      "Flyingpig"
      ],
      "depth": "deep"
     },
     {
-     "name": "TUTELAGE",
+     "name": "Hush Puppy",
      "aliases": [
-      "Tutelage"
+      "HUSH PUPPY",
+      "Hushpuppy"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/XKeyscore",
-     "path": "",
-     "why": "XKeyscore and related analysis systems"
+     "kind": "wiki",
+     "ref": "Category:Computer surveillance",
+     "why": "surveillance systems"
     },
     {
      "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/Boundless_Informant",
-     "path": "",
-     "why": "Boundless Informant article"
+     "ref": "https://en.wikipedia.org/wiki/XKeyscore",
+     "why": "XKeyscore article with related systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Global_surveillance_disclosures_(2013%E2%80%93present)",
+     "why": "overview naming many programs"
     }
    ]
   },
@@ -326,28 +309,26 @@
    "name": "exploitation and implant systems",
    "answers": [
     {
-     "name": "QUANTUMINSERT",
+     "name": "FOXACID",
      "aliases": [
-      "Quantum Insert",
-      "QUANTUM INSERT",
-      "QUANTUM",
-      "Quantum Theory program"
+      "FoxAcid",
+      "Fox Acid"
      ],
      "depth": "npe"
     },
     {
-     "name": "FOXACID",
+     "name": "QUANTUMINSERT",
      "aliases": [
-      "Foxacid",
-      "Fox Acid"
+      "Quantum Insert",
+      "QUANTUM INSERT",
+      "Quantuminsert"
      ],
      "depth": "npe"
     },
     {
      "name": "TURBINE",
      "aliases": [
-      "Turbine",
-      "Turbine implant system"
+      "Turbine"
      ],
      "depth": "mid"
     },
@@ -366,10 +347,49 @@
      "depth": "mid"
     },
     {
+     "name": "QUANTUMTHEORY",
+     "aliases": [
+      "Quantum Theory",
+      "Quantumtheory"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QUANTUMHAND",
+     "aliases": [
+      "Quantum Hand",
+      "Quantumhand"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QUANTUMSKY",
+     "aliases": [
+      "Quantum Sky",
+      "Quantumsky"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QUANTUMCOPPER",
+     "aliases": [
+      "Quantum Copper",
+      "Quantumcopper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VALIDATOR",
+     "aliases": [
+      "Validator"
+     ],
+     "depth": "deep"
+    },
+    {
      "name": "UNITEDRAKE",
      "aliases": [
-      "United Rake",
-      "Unitedrake"
+      "UnitedRake",
+      "United Rake"
      ],
      "depth": "deep"
     },
@@ -382,50 +402,23 @@
      "depth": "deep"
     },
     {
-     "name": "EGOTISTICALGIRAFFE",
+     "name": "GENIE",
      "aliases": [
-      "Egotistical Giraffe",
-      "EGOTISTICAL GIRAFFE"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "QUANTUMTHEORY",
-     "aliases": [
-      "Quantum Theory",
-      "QUANTUM THEORY"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "QUANTUMCOOKIE",
-     "aliases": [
-      "Quantum Cookie",
-      "QUANTUM COOKIE"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "VALIDATOR",
-     "aliases": [
-      "Validator",
-      "Validator implant"
+      "Genie program"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/Tailored_Access_Operations",
-     "path": "",
-     "why": "TAO tools and implants"
+     "kind": "wiki",
+     "ref": "Category:Cyberwarfare in the United States",
+     "why": "US cyber operations and tools"
     },
     {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/Shadow_Brokers",
-     "path": "",
-     "why": "leaked tools incl. UNITEDRAKE"
+     "kind": "wiki",
+     "ref": "Category:National Security Agency",
+     "why": "NSA articles including tools"
     }
    ]
   },
@@ -436,10 +429,9 @@
      "name": "COTTONMOUTH",
      "aliases": [
       "Cottonmouth",
-      "COTTONMOUTH-I",
-      "COTTONMOUTH-II"
+      "COTTONMOUTH-I"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "DROPOUTJEEP",
@@ -452,16 +444,14 @@
     {
      "name": "NIGHTSTAND",
      "aliases": [
-      "Nightstand",
-      "Night Stand"
+      "Nightstand"
      ],
      "depth": "mid"
     },
     {
      "name": "GUMFISH",
      "aliases": [
-      "Gumfish",
-      "Gum Fish"
+      "Gumfish"
      ],
      "depth": "deep"
     },
@@ -474,42 +464,18 @@
      "depth": "deep"
     },
     {
-     "name": "HOWLERMONKEY",
+     "name": "IRONCHEF",
      "aliases": [
-      "Howler Monkey",
-      "Howlermonkey"
+      "Iron Chef",
+      "Ironchef"
      ],
      "depth": "deep"
     },
     {
-     "name": "IRATEMONK",
+     "name": "SOMBERKNAVE",
      "aliases": [
-      "Irate Monk",
-      "Iratemonk"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "SOUFFLETROUGH",
-     "aliases": [
-      "Souffle Trough",
-      "Souffletrough"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "JETPLOW",
-     "aliases": [
-      "Jet Plow",
-      "Jetplow"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "FEEDTROUGH",
-     "aliases": [
-      "Feed Trough",
-      "Feedtrough"
+      "Somber Knave",
+      "Somberknave"
      ],
      "depth": "deep"
     },
@@ -522,10 +488,10 @@
      "depth": "deep"
     },
     {
-     "name": "LOUDAUTO",
+     "name": "HOWLERMONKEY",
      "aliases": [
-      "Loud Auto",
-      "Loudauto"
+      "Howler Monkey",
+      "Howlermonkey"
      ],
      "depth": "deep"
     },
@@ -538,14 +504,6 @@
      "depth": "deep"
     },
     {
-     "name": "TOTEGHOSTLY",
-     "aliases": [
-      "Tote Ghostly",
-      "Toteghostly"
-     ],
-     "depth": "deep"
-    },
-    {
      "name": "WATERWITCH",
      "aliases": [
       "Water Witch",
@@ -554,18 +512,10 @@
      "depth": "deep"
     },
     {
-     "name": "GODSURGE",
+     "name": "CANDYGRAM",
      "aliases": [
-      "God Surge",
-      "Godsurge"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "FIREWALK",
-     "aliases": [
-      "Fire Walk",
-      "Firewalk"
+      "Candy Gram",
+      "Candygram"
      ],
      "depth": "deep"
     }
@@ -574,14 +524,12 @@
     {
      "kind": "url",
      "ref": "https://en.wikipedia.org/wiki/ANT_catalog",
-     "path": "",
-     "why": "full list of ANT catalog items"
+     "why": "lists the catalog items"
     },
     {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/Tailored_Access_Operations",
-     "path": "",
-     "why": "ANT division context"
+     "kind": "wiki",
+     "ref": "Category:Tailored Access Operations",
+     "why": "TAO related articles"
     }
    ]
   },
@@ -635,37 +583,13 @@
       "ETERNALSYNERGY",
       "Eternal Synergy"
      ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
-     "name": "EXTRABACON",
+     "name": "DanderSpritz",
      "aliases": [
-      "Extra Bacon",
-      "Extrabacon"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "DANDERSPRITZ",
-     "aliases": [
-      "Danderspritz",
+      "DANDERSPRITZ",
       "Dander Spritz"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "ODDJOB",
-     "aliases": [
-      "Odd Job",
-      "Oddjob"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "ErraticGopher",
-     "aliases": [
-      "ERRATICGOPHER",
-      "Erratic Gopher"
      ],
      "depth": "deep"
     },
@@ -678,10 +602,10 @@
      "depth": "deep"
     },
     {
-     "name": "EducatedScholar",
+     "name": "ErraticGopher",
      "aliases": [
-      "EDUCATEDSCHOLAR",
-      "Educated Scholar"
+      "ERRATICGOPHER",
+      "Erratic Gopher"
      ],
      "depth": "deep"
     },
@@ -694,64 +618,30 @@
      "depth": "deep"
     },
     {
-     "name": "EnglishmanDentist",
+     "name": "EmeraldThread",
      "aliases": [
-      "ENGLISHMANDENTIST",
-      "Englishman Dentist"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "ExplodingCan",
-     "aliases": [
-      "EXPLODINGCAN",
-      "Exploding Can"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "EPICBANANA",
-     "aliases": [
-      "Epic Banana",
-      "Epicbanana"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "EGREGIOUSBLUNDER",
-     "aliases": [
-      "Egregious Blunder",
-      "Egregiousblunder"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "ZIPPYBEER",
-     "aliases": [
-      "Zippy Beer",
-      "Zippybeer"
+      "EMERALDTHREAD",
+      "Emerald Thread"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/Shadow_Brokers",
-     "path": "",
-     "why": "leak timeline and tool names"
+     "kind": "github",
+     "ref": "x0rz/EQGRP_Lost_in_Translation",
+     "path": "windows",
+     "why": "leaked Windows tool dump contents"
     },
     {
      "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/EternalBlue",
-     "path": "",
-     "why": "EternalBlue and related exploits"
+     "ref": "https://en.wikipedia.org/wiki/The_Shadow_Brokers",
+     "why": "Shadow Brokers leaks and tool names"
     },
     {
      "kind": "wiki",
      "ref": "Category:Computer security exploits",
-     "path": "",
-     "why": "exploit articles incl. EternalBlue"
+     "why": "exploit articles"
     }
    ]
   },
@@ -762,24 +652,22 @@
      "name": "Bullrun",
      "aliases": [
       "BULLRUN",
-      "Project Bullrun",
-      "Bull Run"
+      "Project Bullrun"
      ],
      "depth": "npe"
     },
     {
      "name": "Edgehill",
      "aliases": [
-      "EDGEHILL",
-      "Edge Hill"
+      "EDGEHILL"
      ],
      "depth": "mid"
     },
     {
-     "name": "SIGINT Enabling Project",
+     "name": "Sigint Enabling Project",
      "aliases": [
-      "Sigint Enabling",
-      "SIGINT Enabling"
+      "SIGINT Enabling",
+      "Sigint Enabling"
      ],
      "depth": "deep"
     },
@@ -787,23 +675,7 @@
      "name": "Cheesy Name",
      "aliases": [
       "CHEESY NAME",
-      "Project Cheesy Name"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Flying Pig",
-     "aliases": [
-      "FLYING PIG",
-      "Flyingpig"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Sentry Raven",
-     "aliases": [
-      "SENTRY RAVEN",
-      "Sentryraven"
+      "Cheesyname"
      ],
      "depth": "deep"
     }
@@ -812,14 +684,12 @@
     {
      "kind": "url",
      "ref": "https://en.wikipedia.org/wiki/Bullrun_(decryption_program)",
-     "path": "",
-     "why": "Bullrun and Edgehill"
+     "why": "Bullrun and Edgehill details"
     },
     {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/Cryptanalysis",
-     "path": "",
-     "why": "background only; weak enumerator"
+     "kind": "wiki",
+     "ref": "Category:GCHQ",
+     "why": "GCHQ articles"
     }
    ]
   },
@@ -845,71 +715,69 @@
     {
      "name": "MYSTIC",
      "aliases": [
-      "Mystic",
-      "Mystic program"
+      "Mystic"
      ],
      "depth": "mid"
     },
     {
      "name": "HAPPYFOOT",
      "aliases": [
-      "Happy Foot",
-      "Happyfoot"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "GOPHERSET",
-     "aliases": [
-      "Gopher Set",
-      "Gopherset"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "DREAMY SMURF",
-     "aliases": [
-      "Dreamy Smurf",
-      "Smurf Suite"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "TRACKER SMURF",
-     "aliases": [
-      "Tracker Smurf"
+      "Happyfoot",
+      "Happy Foot"
      ],
      "depth": "deep"
     },
     {
      "name": "AURORAGOLD",
      "aliases": [
-      "Aurora Gold",
-      "Auroragold"
+      "Auroragold",
+      "Aurora Gold"
      ],
      "depth": "deep"
     },
     {
-     "name": "FASCIA",
+     "name": "Nosey Smurf",
      "aliases": [
-      "Fascia",
-      "Fascia database"
+      "NOSEY SMURF",
+      "Noseysmurf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dreamy Smurf",
+     "aliases": [
+      "DREAMY SMURF",
+      "Dreamysmurf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tracker Smurf",
+     "aliases": [
+      "TRACKER SMURF",
+      "Trackersmurf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Irritant Horn",
+     "aliases": [
+      "IRRITANT HORN",
+      "Irritanthorn"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/MYSTIC_(surveillance_program)",
-     "path": "",
-     "why": "MYSTIC and SOMALGET"
+     "kind": "wiki",
+     "ref": "Category:Intelligence agency programmes revealed by Edward Snowden",
+     "why": "Snowden-revealed programmes"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Computer surveillance",
-     "path": "",
-     "why": "surveillance tool articles"
+     "ref": "Category:GCHQ operations",
+     "why": "GCHQ operations"
     }
    ]
   },
@@ -919,9 +787,9 @@
     {
      "name": "Stellar Wind",
      "aliases": [
-      "STELLAR WIND",
       "STELLARWIND",
-      "President's Surveillance Program"
+      "STELLAR WIND",
+      "Stellarwind"
      ],
      "depth": "npe"
     },
@@ -929,15 +797,7 @@
      "name": "RAGTIME",
      "aliases": [
       "Ragtime",
-      "Ragtime program"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "RAGTIME-P",
-     "aliases": [
-      "Ragtime P",
-      "Ragtime-P"
+      "Ragtime-A"
      ],
      "depth": "deep"
     }
@@ -946,14 +806,12 @@
     {
      "kind": "url",
      "ref": "https://en.wikipedia.org/wiki/Stellar_Wind",
-     "path": "",
-     "why": "Stellar Wind and RAGTIME context"
+     "why": "Stellar Wind and related programs"
     },
     {
      "kind": "wiki",
-     "ref": "Category:National Security Agency operations",
-     "path": "",
-     "why": "NSA operations category"
+     "ref": "Category:Secret government programs",
+     "why": "secret programs"
     }
    ]
   },
@@ -963,8 +821,7 @@
     {
      "name": "Hacienda",
      "aliases": [
-      "HACIENDA",
-      "Operation Hacienda"
+      "HACIENDA"
      ],
      "depth": "mid"
     },
@@ -979,7 +836,7 @@
     {
      "name": "Operation Socialist",
      "aliases": [
-      "OPERATION SOCIALIST",
+      "SOCIALIST",
       "Socialist"
      ],
      "depth": "mid"
@@ -992,61 +849,44 @@
      "depth": "deep"
     },
     {
-     "name": "Royal Concierge",
+     "name": "HAMMERCHANT",
      "aliases": [
-      "ROYAL CONCIERGE",
-      "RoyalConcierge"
+      "Hammerchant"
      ],
      "depth": "deep"
     },
     {
-     "name": "Angry Pirate",
+     "name": "FLATLIQUID",
      "aliases": [
-      "ANGRY PIRATE",
-      "Angrypirate"
+      "Flatliquid",
+      "Flat Liquid"
      ],
      "depth": "deep"
     },
     {
-     "name": "Gestator",
+     "name": "WHITETAMALE",
      "aliases": [
-      "GESTATOR"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Ambassadors Reception",
-     "aliases": [
-      "AMBASSADORS RECEPTION"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Predators Face",
-     "aliases": [
-      "PREDATORS FACE"
+      "Whitetamale",
+      "White Tamale"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/Joint_Threat_Research_Intelligence_Group",
-     "path": "",
-     "why": "JTRIG tools"
-    },
-    {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/Operation_Socialist",
-     "path": "",
-     "why": "Operation Socialist article"
+     "kind": "wiki",
+     "ref": "Category:GCHQ operations",
+     "why": "GCHQ operations"
     },
     {
      "kind": "wiki",
-     "ref": "Category:GCHQ operations",
-     "path": "",
-     "why": "GCHQ operations category"
+     "ref": "Category:National Security Agency operations",
+     "why": "NSA operations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Tailored_Access_Operations",
+     "why": "TAO operations and tools"
     }
    ]
   }

@@ -2,9 +2,7 @@
  "programming-contest": [
   {
    "name": "Advent of Code",
-   "aliases": [
-    "AoC"
-   ],
+   "aliases": [],
    "judge": "npe",
    "evidence": "Advent of Code (Wikipedia Category:Programming contests (article titles))"
   },
@@ -35,7 +33,7 @@
   {
    "name": "Google Code Jam",
    "aliases": [
-    "Code Jam"
+    "GCJ"
    ],
    "judge": "npe",
    "evidence": "Google Code Jam (Wikipedia Category:Programming contests (article titles))"
@@ -117,10 +115,18 @@
   {
    "name": "Java 4K Game Programming Contest",
    "aliases": [
-    "Java4K"
+    "Java 4K"
    ],
    "judge": "heisenbug",
    "evidence": "Java 4K Game Programming Contest (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "Js13kGames",
+   "aliases": [
+    "js13k"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Js13kGames (Wikipedia Category:Programming contests (article titles))"
   },
   {
    "name": "Kaggle",
@@ -175,7 +181,7 @@
   {
    "name": "Russian AI Cup",
    "aliases": [],
-   "judge": "heisenbug",
+   "judge": "race",
    "evidence": "Russian AI Cup (Wikipedia Category:Programming contests (article titles))"
   },
   {
@@ -185,14 +191,6 @@
    ],
    "judge": "npe",
    "evidence": "SPOJ (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "TechGig.com",
-   "aliases": [
-    "TechGig"
-   ],
-   "judge": "heisenbug",
-   "evidence": "TechGig.com (Wikipedia Category:Programming contests (article titles))"
   },
   {
    "name": "Topcoder",
@@ -207,14 +205,14 @@
    "aliases": [
     "TCO"
    ],
-   "judge": "race",
+   "judge": "leak",
    "evidence": "Topcoder Open (Wikipedia Category:Programming contests (article titles))"
   },
   {
    "name": "UVa Online Judge",
    "aliases": [
     "UVa",
-    "UVa Online Judge"
+    "UVA Online Judge"
    ],
    "judge": "leak",
    "evidence": "UVa Online Judge (Wikipedia Category:Programming contests (article titles))"
@@ -230,16 +228,32 @@
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "Zero Robotics (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "AI Challenge",
+   "aliases": [
+    "Google AI Challenge"
+   ],
+   "judge": "race",
+   "evidence": "AI Challenge (Wikipedia page: Competitive programming (list entries))"
+  },
+  {
+   "name": "TechGig",
+   "aliases": [
+    "TechGig.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TechGig.com (Wikipedia Category:Programming contests (article titles))"
   }
  ],
  "womm_candidates": [
   "Project Euler",
   "International Obfuscated C Code Contest",
-  "Topcoder"
+  "UVa Online Judge"
  ],
  "bitflip_candidates": [
-  "Multi-Agent Programming Contest",
-  "IEEEmadC",
-  "Zero Robotics"
+  "Obfuscated Perl Contest",
+  "Zero Robotics",
+  "ICFP Programming Contest"
  ]
 }

@@ -5,3 +5,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 sigint-codename: {'cid': 'sigint-codename', 'applied': 5, 'proposed': 0, 'dropped': 2}
 1 categories: 5 entries got aliases, 0 proposals
 
+--- haiku call, 18s, exit 0, prompt 8115 chars, stdout 6043 chars
+ENDAR": "MONKEYCALENDAR NSA ANT catalog SIM card implant", "NEBULA": "NEBULA NSA ANT catalog GSM base station", "NIGHTSTAND": "NIGHTSTAND NSA ANT catalog wireless exploitation", "NIGHTWATCH": "NIGHTWATCH NSA ANT catalog video signal reconstruction", "PICASSO": "PICASSO NSA ANT catalog GSM handset bug", "PHOTOANGLO": "PHOTOANGLO NSA GCHQ radar project", "RAGEMASTER": "RAGEMASTER NSA ANT catalog VGA video bug", "SCHOOLMONTANA": "SCHOOLMONTANA NSA ANT catalog Juniper J-series implant", "SIERRAMONTANA": "SIERRAMONTANA NSA ANT catalog Juniper M-series implant", "STUCCOMONTANA": "STUCCOMONTANA NSA ANT catalog Juniper T-series implant", "SOMBERKNAVE": "SOMBERKNAVE NSA ANT catalog Windows XP wireless implant", "SOUFFLETROUGH": "SOUFFLETROUGH NSA ANT catalog Juniper SSG firewall implant", "SPARROW II": "SPARROW II NSA ANT catalog WLAN collection", "SURLYSPAWN": "SURLYSPAWN NSA ANT catalog keystroke monitor", "SWAP": "SWAP NSA ANT catalog BIOS firmware implant", "TAWDRYYARD": "TAWDRYYARD NSA ANT catalog RFID radar retroreflector", "TOTECHASER": "TOTECHASER NSA ANT catalog Windows CE implant", "TOTEGHOSTLY": "TOTEGHOSTLY NSA ANT catalog Windows Mobile implant", "TRINITY": "TRINITY NSA ANT catalog multi-chip module", "TYPHON HX": "TYPHON HX NSA ANT catalog GSM base station", "WATERWITCH": "WATERWITCH NSA ANT catalog handheld finishing tool", "WISTFULTOLL": "WISTFULTOLL NSA ANT catalog plug-in UTP implant", "Royal Concierge": "Royal Concierge GCHQ hotel reservation surveillance program"}}
+stderr: usage: 5268 in, 3183 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py sigint-codename --bare-only --with-search  [19s, exit 0]
+sigint-codename: {'cid': 'sigint-codename', 'applied': 4, 'proposed': 0, 'dropped': 2}
+1 categories: 4 entries got aliases, 0 proposals
+

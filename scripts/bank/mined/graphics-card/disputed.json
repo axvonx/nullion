@@ -1,296 +1,73 @@
 [
  {
-  "name": "GeForce 100 series",
+  "name": "GeForce 7600 GS",
   "a": {
-   "name": "GeForce 100 series",
+   "name": "GeForce 7600 GS",
    "aliases": [
-    "GeForce 100"
+    "gf7600gs"
    ],
-   "judge": "leak",
-   "evidence": "GeForce 100 series (Wikipedia Category:Graphics cards (article titles))"
+   "judge": "race",
+   "evidence": "gf7600gs (mamedev/mame/src/devices/video (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "GeForce 300 series",
+  "name": "GeForce 300",
   "a": {
-   "name": "GeForce 300 series",
+   "name": "GeForce 300",
    "aliases": [
-    "GeForce 300"
+    "GeForce 300 series"
    ],
-   "judge": "leak",
+   "judge": "race",
    "evidence": "GeForce 300 series (Wikipedia Category:Graphics cards (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "GeForce 500 series",
+  "name": "Radeon R430",
   "a": {
-   "name": "GeForce 500 series",
-   "aliases": [
-    "GeForce 500"
-   ],
-   "judge": "leak",
-   "evidence": "GeForce 500 series (Wikipedia Category:Graphics cards (article titles))"
+   "name": "Radeon R430",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Radeon R430 (Wikipedia Category:Graphics cards (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "GeForce 600 series",
+  "name": "ATI Mach32",
   "a": {
-   "name": "GeForce 600 series",
+   "name": "ATI Mach32",
    "aliases": [
-    "GeForce 600"
+    "Mach32"
    ],
-   "judge": "leak",
-   "evidence": "GeForce 600 series (Wikipedia Category:Graphics cards (article titles))"
+   "judge": "heisenbug",
+   "evidence": "ati_mach32 (mamedev/mame/src/devices/video (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "GeForce 700 series",
+  "name": "ATI Mach8",
   "a": {
-   "name": "GeForce 700 series",
+   "name": "ATI Mach8",
    "aliases": [
-    "GeForce 700"
+    "Mach8"
    ],
-   "judge": "leak",
-   "evidence": "GeForce 700 series (Wikipedia Category:Graphics cards (article titles))"
+   "judge": "heisenbug",
+   "evidence": "ati_mach8 (mamedev/mame/src/devices/video (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "GeForce 800M series",
+  "name": "Chrome 500",
   "a": {
-   "name": "GeForce 800M series",
+   "name": "Chrome 500",
    "aliases": [
-    "GeForce 800M"
-   ],
-   "judge": "race",
-   "evidence": "GeForce 800M series (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon 200 series",
-  "a": {
-   "name": "Radeon 200 series",
-   "aliases": [
-    "Radeon 200"
-   ],
-   "judge": "leak",
-   "evidence": "Radeon 200 series (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon 300 series",
-  "a": {
-   "name": "Radeon 300 series",
-   "aliases": [
-    "Radeon 300"
-   ],
-   "judge": "leak",
-   "evidence": "Radeon 300 series (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon 400 series",
-  "a": {
-   "name": "Radeon 400 series",
-   "aliases": [
-    "Radeon 400"
-   ],
-   "judge": "leak",
-   "evidence": "Radeon 400 series (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon 600 series",
-  "a": {
-   "name": "Radeon 600 series",
-   "aliases": [
-    "Radeon 600"
-   ],
-   "judge": "leak",
-   "evidence": "Radeon 600 series (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon 8000 series",
-  "a": {
-   "name": "Radeon 8000 series",
-   "aliases": [
-    "Radeon 8500"
-   ],
-   "judge": "race",
-   "evidence": "Radeon 8000 series (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon HD 2000 series",
-  "a": {
-   "name": "Radeon HD 2000 series",
-   "aliases": [
-    "Radeon HD 2000"
-   ],
-   "judge": "leak",
-   "evidence": "Radeon HD 2000 series (Wikipedia Category:AMD graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon HD 3000 series",
-  "a": {
-   "name": "Radeon HD 3000 series",
-   "aliases": [
-    "Radeon HD 3000"
-   ],
-   "judge": "leak",
-   "evidence": "Radeon HD 3000 series (Wikipedia Category:AMD graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon HD 6000 series",
-  "a": {
-   "name": "Radeon HD 6000 series",
-   "aliases": [
-    "Radeon HD 6000"
-   ],
-   "judge": "leak",
-   "evidence": "Radeon HD 6000 series (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon HD 8000 series",
-  "a": {
-   "name": "Radeon HD 8000 series",
-   "aliases": [
-    "Radeon HD 8000"
-   ],
-   "judge": "race",
-   "evidence": "Radeon HD 8000 series (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon X300-X600 series",
-  "a": {
-   "name": "Radeon X300-X600 series",
-   "aliases": [
-    "Radeon X300"
-   ],
-   "judge": "race",
-   "evidence": "Radeon X300-X600 series (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon X700 series",
-  "a": {
-   "name": "Radeon X700 series",
-   "aliases": [
-    "Radeon X700"
-   ],
-   "judge": "race",
-   "evidence": "Radeon X700 series (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon R100 series",
-  "a": {
-   "name": "Radeon R100 series",
-   "aliases": [
-    "Radeon R100"
-   ],
-   "judge": "race",
-   "evidence": "Radeon R100 series (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon R200 series",
-  "a": {
-   "name": "Radeon R200 series",
-   "aliases": [
-    "Radeon R200"
-   ],
-   "judge": "race",
-   "evidence": "Radeon R200 series (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon R300 series",
-  "a": {
-   "name": "Radeon R300 series",
-   "aliases": [
-    "Radeon R300"
-   ],
-   "judge": "race",
-   "evidence": "Radeon R300 series (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Radeon R400 series",
-  "a": {
-   "name": "Radeon R400 series",
-   "aliases": [
-    "Radeon R400"
-   ],
-   "judge": "race",
-   "evidence": "Radeon R400 series (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Matrox Millennium",
-  "a": {
-   "name": "Matrox Millennium",
-   "aliases": [
-    "Millennium"
-   ],
-   "judge": "npe",
-   "evidence": "memory (no source)"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Chrome 500 series",
-  "a": {
-   "name": "Chrome 500 series",
-   "aliases": [
-    "Chrome 500"
+    "Chrome 500 series"
    ],
    "judge": "heisenbug",
    "evidence": "Chrome 500 series (Wikipedia Category:Graphics cards (article titles))"
@@ -299,11 +76,11 @@
   "batch": "batch-00.txt"
  },
  {
-  "name": "Chrome S20 series",
+  "name": "Chrome S20",
   "a": {
-   "name": "Chrome S20 series",
+   "name": "Chrome S20",
    "aliases": [
-    "Chrome S20"
+    "Chrome S20 series"
    ],
    "judge": "heisenbug",
    "evidence": "Chrome S20 series (Wikipedia Category:Graphics cards (article titles))"
@@ -312,127 +89,153 @@
   "batch": "batch-00.txt"
  },
  {
-  "name": "SiS 630/730",
+  "name": "Extended Video Graphics Array",
   "a": {
-   "name": "SiS 630/730",
+   "name": "Extended Video Graphics Array",
    "aliases": [
-    "SiS 630"
+    "EVGA adapter"
    ],
    "judge": "heisenbug",
-   "evidence": "SiS 630/730 (Wikipedia Category:Graphics processing units (article titles))"
+   "evidence": "Extended Video Graphics Array (Wikipedia Category:Graphics cards (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Volari V5",
+  "name": "RealMagic",
   "a": {
-   "name": "Volari V5",
+   "name": "RealMagic",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Volari V5 (Wikipedia Category:Graphics cards (article titles))"
+   "evidence": "RealMagic (Wikipedia Category:Graphics cards (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Volari Duo",
+  "name": "ULTRAY2000",
   "a": {
-   "name": "Volari Duo",
+   "name": "ULTRAY2000",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Volari Duo (Wikipedia Category:Graphics cards (article titles))"
+   "evidence": "ULTRAY2000 (Wikipedia Category:Graphics processing units (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "PC Weasel 2000",
-  "a": {
-   "name": "PC Weasel 2000",
-   "aliases": [],
+  "name": "AMD XGP",
+  "a": null,
+  "b": {
+   "name": "AMD XGP",
+   "aliases": [
+    "XGP"
+   ],
    "judge": "heisenbug",
-   "evidence": "PC Weasel 2000 (Wikipedia Category:Graphics cards (article titles))"
+   "evidence": "AMD XGP (Wikipedia Category:Graphics cards (article titles))"
   },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Elan Graphics",
-  "a": {
-   "name": "Elan Graphics",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Elan Graphics (Wikipedia Category:Graphics processing units (article titles))"
-  },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
   "name": "PICA200",
-  "a": {
+  "a": null,
+  "b": {
    "name": "PICA200",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "PICA200 (Wikipedia Category:Graphics processing units (article titles))"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Amiga Original Chip Set",
-  "a": {
-   "name": "Amiga Original Chip Set",
+  "name": "Hollywood",
+  "a": null,
+  "b": {
+   "name": "Hollywood",
    "aliases": [
-    "OCS"
+    "Hollywood (graphics chip)"
    ],
-   "judge": "race",
-   "evidence": "Amiga Original Chip Set (Wikipedia Category:Graphics processing units (article titles))"
+   "judge": "heisenbug",
+   "evidence": "Hollywood (graphics chip) (Wikipedia Category:Graphics processing units (article titles))"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Amiga Enhanced Chip Set",
-  "a": {
-   "name": "Amiga Enhanced Chip Set",
+  "name": "SiS 630",
+  "a": null,
+  "b": {
+   "name": "SiS 630",
    "aliases": [
-    "ECS"
+    "SiS 630/730"
    ],
-   "judge": "race",
-   "evidence": "Amiga Enhanced Chip Set (Wikipedia Category:Graphics processing units (article titles))"
+   "judge": "heisenbug",
+   "evidence": "SiS 630/730 (Wikipedia Category:Graphics processing units (article titles))"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Amiga Advanced Graphics Architecture",
-  "a": {
-   "name": "Amiga Advanced Graphics Architecture",
-   "aliases": [
-    "AGA",
-    "Advanced Amiga Architecture chipset"
-   ],
-   "judge": "race",
-   "evidence": "Advanced Amiga Architecture chipset (Wikipedia Category:Graphics processing units (article titles))"
+  "name": "Apple 80-Column Text Card",
+  "a": null,
+  "b": {
+   "name": "Apple 80-Column Text Card",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple 80-Column Text Card (Wikipedia Category:Graphics cards (article titles))"
   },
-  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Inmos G364",
+  "a": null,
+  "b": {
+   "name": "Inmos G364",
+   "aliases": [
+    "Inmos G364 framebuffer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Inmos G364 framebuffer (Wikipedia Category:Graphics cards (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TMS34010",
+  "a": null,
+  "b": {
+   "name": "TMS34010",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TMS34010 (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TMS9918",
+  "a": null,
+  "b": {
+   "name": "TMS9918",
+   "aliases": [
+    "TMS9918A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TMS9918 (Wikipedia Category:Graphics processing units (article titles))"
+  },
   "batch": "batch-00.txt"
  },
  {
   "name": "ANTIC",
-  "a": {
+  "a": null,
+  "b": {
    "name": "ANTIC",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "ANTIC (Wikipedia Category:Graphics cards (article titles))"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
   "name": "MOS Technology VIC-II",
-  "a": {
+  "a": null,
+  "b": {
    "name": "MOS Technology VIC-II",
    "aliases": [
     "VIC-II"
@@ -440,25 +243,64 @@
    "judge": "race",
    "evidence": "MOS Technology VIC-II (Wikipedia Category:Graphics cards (article titles))"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "TMS9918",
-  "a": {
-   "name": "TMS9918",
+  "name": "Amiga Original Chip Set",
+  "a": null,
+  "b": {
+   "name": "Amiga Original Chip Set",
    "aliases": [
-    "tms9928a"
+    "OCS"
+   ],
+   "judge": "race",
+   "evidence": "Amiga Original Chip Set (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amiga Enhanced Chip Set",
+  "a": null,
+  "b": {
+   "name": "Amiga Enhanced Chip Set",
+   "aliases": [
+    "ECS"
+   ],
+   "judge": "race",
+   "evidence": "Amiga Enhanced Chip Set (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amiga Advanced Graphics Architecture",
+  "a": null,
+  "b": {
+   "name": "Amiga Advanced Graphics Architecture",
+   "aliases": [
+    "AGA"
+   ],
+   "judge": "race",
+   "evidence": "Amiga Advanced Graphics Architecture (Wikipedia Category:Graphics processing units (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NEC μPD7220",
+  "a": null,
+  "b": {
+   "name": "NEC μPD7220",
+   "aliases": [
+    "uPD7220"
    ],
    "judge": "heisenbug",
-   "evidence": "tms9928a (mamedev/mame/src/devices/video (file names))"
+   "evidence": "upd7220 (mamedev/mame/src/devices/video (file names))"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
   "name": "Yamaha V9938",
-  "a": {
+  "a": null,
+  "b": {
    "name": "Yamaha V9938",
    "aliases": [
     "V9938"
@@ -466,42 +308,1235 @@
    "judge": "heisenbug",
    "evidence": "v9938 (mamedev/mame/src/devices/video (file names))"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Sup'R'Terminal",
+  "name": "Motorola 6845",
   "a": null,
   "b": {
-   "name": "Sup'R'Terminal",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Sup'R'Terminal (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "TXGA",
-  "a": null,
-  "b": {
-   "name": "TXGA",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "TXGA (Wikipedia Category:Graphics cards (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Cirrus QEMU adapter",
-  "a": null,
-  "b": {
-   "name": "Cirrus QEMU adapter",
+   "name": "Motorola 6845",
    "aliases": [
-    "cirrus-qemu"
+    "MC6845"
    ],
    "judge": "heisenbug",
-   "evidence": "cirrus-qemu (torvalds/linux/drivers/gpu/drm/tiny (file names))"
+   "evidence": "mc6845 (mamedev/mame/src/devices/video (file names))"
   },
   "batch": "batch-00.txt"
+ },
+ {
+  "name": "PC Weasel 2000",
+  "a": null,
+  "b": {
+   "name": "PC Weasel 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PC Weasel 2000 (Wikipedia Category:Graphics cards (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GeForce",
+  "a": {
+   "name": "GeForce",
+   "aliases": [
+    "Nvidia GeForce"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Pre-GeForce (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce4",
+  "a": {
+   "name": "GeForce4",
+   "aliases": [
+    "GeForce 4"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce4 series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce 6600 GT",
+  "a": {
+   "name": "GeForce 6600 GT",
+   "aliases": [
+    "GeForce 6600"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce 6600 VE (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 980 Ti",
+  "a": {
+   "name": "GeForce GTX 980 Ti",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeForce GTX 980 Ti (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 750 Ti",
+  "a": {
+   "name": "GeForce GTX 750 Ti",
+   "aliases": [
+    "GeForce GTX 750"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce GTX 750 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 1060",
+  "a": {
+   "name": "GeForce GTX 1060",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeForce GTX 1060 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 1070",
+  "a": {
+   "name": "GeForce GTX 1070",
+   "aliases": [
+    "GeForce GTX 1070 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce GTX 1070 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 1080",
+  "a": {
+   "name": "GeForce GTX 1080",
+   "aliases": [
+    "GTX 1080"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce GTX 1080 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 1080 Ti",
+  "a": {
+   "name": "GeForce GTX 1080 Ti",
+   "aliases": [
+    "GTX 1080 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce GTX 1080 Ti (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 1660 Ti",
+  "a": {
+   "name": "GeForce GTX 1660 Ti",
+   "aliases": [
+    "GeForce GTX 1660",
+    "GeForce GTX 1660 Super"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce GTX 1660 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 2070",
+  "a": {
+   "name": "GeForce RTX 2070",
+   "aliases": [
+    "GeForce RTX 2070 Super"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 2070 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 2080 Ti",
+  "a": {
+   "name": "GeForce RTX 2080 Ti",
+   "aliases": [
+    "GeForce RTX 2080",
+    "GeForce RTX 2080 Super"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 2080 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 3070",
+  "a": {
+   "name": "GeForce RTX 3070",
+   "aliases": [
+    "GeForce RTX 3070 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 3070 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 3080",
+  "a": {
+   "name": "GeForce RTX 3080",
+   "aliases": [
+    "GeForce RTX 3080 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 3080 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 3090",
+  "a": {
+   "name": "GeForce RTX 3090",
+   "aliases": [
+    "GeForce RTX 3090 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 3090 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 4070",
+  "a": {
+   "name": "GeForce RTX 4070",
+   "aliases": [
+    "GeForce RTX 4070 Super",
+    "GeForce RTX 4070 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 4070 GDDR6 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 4080",
+  "a": {
+   "name": "GeForce RTX 4080",
+   "aliases": [
+    "GeForce RTX 4080 Super"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 4080 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 4090",
+  "a": {
+   "name": "GeForce RTX 4090",
+   "aliases": [
+    "RTX 4090",
+    "GeForce RTX 4090 D"
+   ],
+   "judge": "off-by-one",
+   "evidence": "GeForce RTX 4090 D (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": {
+   "name": "GeForce RTX 4090 D",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce RTX 4090 D (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 5080",
+  "a": {
+   "name": "GeForce RTX 5080",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeForce RTX 5080 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 5090",
+  "a": {
+   "name": "GeForce RTX 5090",
+   "aliases": [
+    "RTX 5090"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 5090 D (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 5060",
+  "a": {
+   "name": "GeForce RTX 5060",
+   "aliases": [
+    "GeForce RTX 5060 Ti",
+    "GeForce RTX 5050"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce RTX 5050 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "STG-2000",
+  "a": {
+   "name": "STG-2000",
+   "aliases": [
+    "STG2000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "STG-2000 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quadro GP100",
+  "a": {
+   "name": "Quadro GP100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quadro GP100 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tegra",
+  "a": {
+   "name": "Tegra",
+   "aliases": [
+    "Nvidia Tegra"
+   ],
+   "judge": "leak",
+   "evidence": "Tegra GPU (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Riva TNT2",
+  "a": null,
+  "b": {
+   "name": "Riva TNT2",
+   "aliases": [
+    "Riva TNT2 Pro",
+    "Riva TNT2 Ultra",
+    "Riva TNT2 M64"
+   ],
+   "judge": "leak",
+   "evidence": "Riva TNT2 M64 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce2 Ti",
+  "a": null,
+  "b": {
+   "name": "GeForce2 Ti",
+   "aliases": [
+    "GeForce2 Ti VX"
+   ],
+   "judge": "race",
+   "evidence": "GeForce2 Ti (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce2 Go",
+  "a": null,
+  "b": {
+   "name": "GeForce2 Go",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce2 Go series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce4 Go",
+  "a": null,
+  "b": {
+   "name": "GeForce4 Go",
+   "aliases": [
+    "GeForce4 Go 440"
+   ],
+   "judge": "race",
+   "evidence": "GeForce4 Go series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce FX Go",
+  "a": null,
+  "b": {
+   "name": "GeForce FX Go",
+   "aliases": [
+    "GeForce FX Go 5600"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GeForce FX Go 5 (Go 5xxx) series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce Go 6",
+  "a": null,
+  "b": {
+   "name": "GeForce Go 6",
+   "aliases": [
+    "GeForce Go 6800"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GeForce Go 6 (Go 6xxx) series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce 9800 GX2",
+  "a": null,
+  "b": {
+   "name": "GeForce 9800 GX2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce 9800 GX2 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce 100 series",
+  "a": null,
+  "b": {
+   "name": "GeForce 100 series",
+   "aliases": [
+    "GeForce GT 120",
+    "GeForce GT 130"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GeForce 100 series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 260",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX 260",
+   "aliases": [
+    "GeForce GTX 275"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce GTX 260 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 295",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX 295",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce GTX 295 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GT 240",
+  "a": null,
+  "b": {
+   "name": "GeForce GT 240",
+   "aliases": [
+    "GeForce GT 220"
+   ],
+   "judge": "race",
+   "evidence": "GeForce GT 220 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 590",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX 590",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce GTX 590 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 690",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX 690",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce GTX 690 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GT 1030",
+  "a": null,
+  "b": {
+   "name": "GeForce GT 1030",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce GT 1030 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 1630",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX 1630",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce GTX 1630 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 5090 D",
+  "a": null,
+  "b": {
+   "name": "GeForce RTX 5090 D",
+   "aliases": [
+    "GeForce RTX 5090 D V2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GeForce RTX 5090 D (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 2050",
+  "a": null,
+  "b": {
+   "name": "GeForce RTX 2050",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeForce RTX 2050 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce 8M",
+  "a": null,
+  "b": {
+   "name": "GeForce 8M",
+   "aliases": [
+    "GeForce 8800M GTX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GeForce 8M (8xxxM) series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce 9M",
+  "a": null,
+  "b": {
+   "name": "GeForce 9M",
+   "aliases": [
+    "GeForce 9800M GTX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GeForce 9M (9xxxM) series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX Max-Q",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX Max-Q",
+   "aliases": [
+    "GeForce GTX 1080 Max-Q"
+   ],
+   "judge": "race",
+   "evidence": "GeForce GTX 1080 Max-Q (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX Mobile",
+  "a": null,
+  "b": {
+   "name": "GeForce RTX Mobile",
+   "aliases": [
+    "GeForce RTX 4090 Mobile",
+    "GeForce RTX 3080 Mobile"
+   ],
+   "judge": "race",
+   "evidence": "GeForce RTX 3080 Mobile/ Laptop (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX TITAN Z",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX TITAN Z",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce GTX TITAN Z (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX TITAN X",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX TITAN X",
+   "aliases": [
+    "TITAN X Maxwell"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce GTX TITAN X (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TITAN Xp",
+  "a": null,
+  "b": {
+   "name": "TITAN Xp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TITAN Xp (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Mobility Quadro NVS",
+  "a": null,
+  "b": {
+   "name": "Mobility Quadro NVS",
+   "aliases": [
+    "Quadro NVS 110M",
+    "Quadro NVS 140M"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mobility Quadro NVS series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quadro DDR",
+  "a": null,
+  "b": {
+   "name": "Quadro DDR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quadro DDR (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quadro DCC",
+  "a": null,
+  "b": {
+   "name": "Quadro DCC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quadro DCC (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quadro Go GL",
+  "a": null,
+  "b": {
+   "name": "Quadro Go GL",
+   "aliases": [
+    "Quadro4 500 Go GL",
+    "Quadro4 700 Go GL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quadro Go (GL) & Quadro FX Go series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quadro FX Go",
+  "a": null,
+  "b": {
+   "name": "Quadro FX Go",
+   "aliases": [
+    "Quadro FX Go 1000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quadro Go (GL) & Quadro FX Go series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quadro 6000",
+  "a": null,
+  "b": {
+   "name": "Quadro 6000",
+   "aliases": [
+    "Quadro 2000",
+    "Quadro 4000",
+    "Quadro 5000",
+    "Quadro 7000"
+   ],
+   "judge": "race",
+   "evidence": "Quadro 2000 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quadro T Mobile",
+  "a": null,
+  "b": {
+   "name": "Quadro T Mobile",
+   "aliases": [
+    "Quadro T2000 Mobile",
+    "Quadro T1000 Mobile",
+    "Quadro T500 Mobile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quadro T500 Mobile (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RTX A Mobile",
+  "a": null,
+  "b": {
+   "name": "RTX A Mobile",
+   "aliases": [
+    "RTX A3000 Mobile",
+    "RTX A5000 Mobile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RTX A3000 Mobile (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RTX Mobile Ada Generation",
+  "a": null,
+  "b": {
+   "name": "RTX Mobile Ada Generation",
+   "aliases": [
+    "RTX 5000 Mobile Ada Generation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RTX 5000 Mobile Ada Generation (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RTX PRO Blackwell Mobile",
+  "a": null,
+  "b": {
+   "name": "RTX PRO Blackwell Mobile",
+   "aliases": [
+    "RTX PRO 5000 Blackwell Mobile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RTX PRO 5000 Blackwell Mobile (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Radeon HD 4670",
+  "a": {
+   "name": "Radeon HD 4670",
+   "aliases": [
+    "Radeon HD 4650"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon HD 4650 (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 6000 series",
+  "a": {
+   "name": "Radeon HD 6000 series",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Radeon HD 6000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 7000 series",
+  "a": {
+   "name": "Radeon HD 7000 series",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Radeon HD 7000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 8000 series",
+  "a": {
+   "name": "Radeon HD 8000 series",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Radeon HD 8000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 3200 Graphics",
+  "a": {
+   "name": "Radeon HD 3200 Graphics",
+   "aliases": [
+    "Radeon HD 3300 Graphics",
+    "Radeon 3000 Graphics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Radeon 3000 Graphics (760G Chipset) (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 4200 Graphics",
+  "a": {
+   "name": "Radeon HD 4200 Graphics",
+   "aliases": [
+    "Radeon HD 4250 Graphics",
+    "Radeon HD 4290 Graphics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Radeon HD 4200 Graphics (785G Chipset) (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 5000 series",
+  "a": {
+   "name": "Radeon RX 5000 series",
+   "aliases": [
+    "Radeon RX 5000M series"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 5000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 6000 series",
+  "a": {
+   "name": "Radeon RX 6000 series",
+   "aliases": [
+    "Radeon RX 6000M series"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 6000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 7000 series",
+  "a": {
+   "name": "Radeon RX 7000 series",
+   "aliases": [
+    "Radeon RX 7000M series"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 7000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 9000 series",
+  "a": {
+   "name": "Radeon RX 9000 series",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Radeon RX 9000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon Pro Vega",
+  "a": {
+   "name": "Radeon Pro Vega",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Radeon Pro Vega series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon Pro W6000 series",
+  "a": {
+   "name": "Radeon Pro W6000 series",
+   "aliases": [
+    "Radeon Pro W5000 series",
+    "Radeon Pro W7000 series"
+   ],
+   "judge": "race",
+   "evidence": "Radeon Pro W5000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon Pro V series",
+  "a": {
+   "name": "Radeon Pro V series",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Radeon Pro V series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon Embedded",
+  "a": {
+   "name": "Radeon Embedded",
+   "aliases": [
+    "Radeon E8860",
+    "Radeon E9560",
+    "Radeon E6760"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Radeon E6760 (Turks) (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "FirePro S9150",
+  "a": {
+   "name": "FirePro S9150",
+   "aliases": [
+    "FirePro S9170",
+    "FirePro S9300 x2",
+    "FirePro Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FirePro Server series (S000x/Sxx 000) (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "FirePro Remote",
+  "a": {
+   "name": "FirePro Remote",
+   "aliases": [
+    "FirePro RG220"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FirePro Remote series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Intel 810",
+  "a": {
+   "name": "Intel 810",
+   "aliases": [
+    "810E",
+    "810-DC100"
+   ],
+   "judge": "heisenbug",
+   "evidence": "810-DC100 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GMA 950",
+  "a": {
+   "name": "GMA 950",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GMA 950 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GMA 3100",
+  "a": {
+   "name": "GMA 3100",
+   "aliases": [
+    "GMA 3150"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GMA 3100 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GMA X3000",
+  "a": {
+   "name": "GMA X3000",
+   "aliases": [
+    "GMA X3100",
+    "GMA X3500"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GMA X3000 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GMA X4500",
+  "a": {
+   "name": "GMA X4500",
+   "aliases": [
+    "GMA X4500HD",
+    "GMA 4500",
+    "GMA 4500MHD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GMA 4500 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GMA 500",
+  "a": {
+   "name": "GMA 500",
+   "aliases": [
+    "GMA 600"
+   ],
+   "judge": "race",
+   "evidence": "GMA 500 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GMA 3600",
+  "a": {
+   "name": "GMA 3600",
+   "aliases": [
+    "GMA 3650"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GMA 3600 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Iris Pro Graphics",
+  "a": {
+   "name": "Iris Pro Graphics",
+   "aliases": [
+    "Iris Pro Graphics 5200",
+    "Iris Pro Graphics 6200",
+    "Iris Pro Graphics P6300"
+   ],
+   "judge": "race",
+   "evidence": "Iris Pro Graphics 5200 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Larrabee",
+  "a": {
+   "name": "Larrabee",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Larrabee based (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon X600",
+  "a": null,
+  "b": {
+   "name": "Radeon X600",
+   "aliases": [
+    "Radeon X600 Pro"
+   ],
+   "judge": "race",
+   "evidence": "Radeon X600 SE (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon X700",
+  "a": null,
+  "b": {
+   "name": "Radeon X700",
+   "aliases": [
+    "Radeon X700 Pro"
+   ],
+   "judge": "race",
+   "evidence": "Radeon X700 (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon X1300",
+  "a": null,
+  "b": {
+   "name": "Radeon X1300",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Radeon X1300 (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon X1600",
+  "a": null,
+  "b": {
+   "name": "Radeon X1600",
+   "aliases": [
+    "Radeon X1600 Pro"
+   ],
+   "judge": "race",
+   "evidence": "Radeon X1600 PRO (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 6000",
+  "a": null,
+  "b": {
+   "name": "Radeon HD 6000",
+   "aliases": [
+    "Radeon HD 6970"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon HD 6000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 7000",
+  "a": null,
+  "b": {
+   "name": "Radeon HD 7000",
+   "aliases": [
+    "Radeon HD 7970"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon HD 7000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 8000",
+  "a": null,
+  "b": {
+   "name": "Radeon HD 8000",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Radeon HD 8000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 5000",
+  "a": null,
+  "b": {
+   "name": "Radeon RX 5000",
+   "aliases": [
+    "Radeon RX 5700 XT"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 5000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 6000",
+  "a": null,
+  "b": {
+   "name": "Radeon RX 6000",
+   "aliases": [
+    "Radeon RX 6800 XT"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 6000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 7000",
+  "a": null,
+  "b": {
+   "name": "Radeon RX 7000",
+   "aliases": [
+    "Radeon RX 7900 XTX"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 7000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 9000",
+  "a": null,
+  "b": {
+   "name": "Radeon RX 9000",
+   "aliases": [
+    "Radeon RX 9070 XT"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon RX 9000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
  }
 ]

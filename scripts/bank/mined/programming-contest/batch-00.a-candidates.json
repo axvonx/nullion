@@ -27,40 +27,8 @@
   {
    "name": "CodinGame",
    "aliases": [],
-   "judge": "race",
+   "judge": "leak",
    "evidence": "CodinGame (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "Core War",
-   "aliases": [
-    "Corewar"
-   ],
-   "judge": "leak",
-   "evidence": "Core War (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "Google Code Jam",
-   "aliases": [
-    "Code Jam"
-   ],
-   "judge": "npe",
-   "evidence": "Google Code Jam (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "Halite AI Programming Competition",
-   "aliases": [
-    "Halite"
-   ],
-   "judge": "race",
-   "evidence": "Halite AI Programming Competition (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "Hash Code",
-   "aliases": [
-    "Google Hash Code"
-   ],
-   "judge": "leak",
-   "evidence": "Hash Code (programming competition) (Wikipedia Category:Programming contests (article titles))"
   },
   {
    "name": "HackerEarth",
@@ -75,98 +43,10 @@
    "evidence": "HackerRank (Wikipedia Category:Programming contests (article titles))"
   },
   {
-   "name": "ICFP Programming Contest",
-   "aliases": [
-    "ICFP Contest"
-   ],
-   "judge": "race",
-   "evidence": "ICFP Programming Contest (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "IEEEXtreme",
-   "aliases": [
-    "IEEE Xtreme"
-   ],
-   "judge": "race",
-   "evidence": "IEEEXtreme (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "IEEEmadC",
-   "aliases": [
-    "IEEE Madness Challenge"
-   ],
-   "judge": "heisenbug",
-   "evidence": "IEEEmadC (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "International Collegiate Programming Contest",
-   "aliases": [
-    "ICPC",
-    "ACM ICPC",
-    "ACM International Collegiate Programming Contest"
-   ],
-   "judge": "off-by-one",
-   "evidence": "ACM ICPC Dhaka Site (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "International Obfuscated C Code Contest",
-   "aliases": [
-    "IOCCC"
-   ],
-   "judge": "leak",
-   "evidence": "International Obfuscated C Code Contest (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "International Olympiad in Informatics",
-   "aliases": [
-    "IOI"
-   ],
-   "judge": "off-by-one",
-   "evidence": "International Olympiad in Informatics (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "Kaggle",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "Kaggle (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
    "name": "LeetCode",
    "aliases": [],
    "judge": "off-by-one",
    "evidence": "LeetCode (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "Meta Hacker Cup",
-   "aliases": [
-    "Facebook Hacker Cup",
-    "Hacker Cup"
-   ],
-   "judge": "leak",
-   "evidence": "Meta Hacker Cup (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "Multi-Agent Programming Contest",
-   "aliases": [
-    "MAPC"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Multi-Agent Programming Contest (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "Obfuscated Perl Contest",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Obfuscated Perl Contest (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "PC²",
-   "aliases": [
-    "PC^2",
-    "PC2"
-   ],
-   "judge": "race",
-   "evidence": "PC² (Wikipedia Category:Programming contests (article titles))"
   },
   {
    "name": "Project Euler",
@@ -175,26 +55,12 @@
    "evidence": "Project Euler (Wikipedia Category:Programming contests (article titles))"
   },
   {
-   "name": "Russian AI Cup",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Russian AI Cup (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
    "name": "SPOJ",
    "aliases": [
     "Sphere Online Judge"
    ],
    "judge": "npe",
    "evidence": "SPOJ (Wikipedia Category:Programming contests (article titles))"
-  },
-  {
-   "name": "TechGig",
-   "aliases": [
-    "TechGig.com"
-   ],
-   "judge": "heisenbug",
-   "evidence": "TechGig.com (Wikipedia Category:Programming contests (article titles))"
   },
   {
    "name": "Topcoder",
@@ -207,9 +73,10 @@
   {
    "name": "Topcoder Open",
    "aliases": [
-    "TCO"
+    "TCO",
+    "TopCoder Open"
    ],
-   "judge": "race",
+   "judge": "leak",
    "evidence": "Topcoder Open (Wikipedia Category:Programming contests (article titles))"
   },
   {
@@ -228,20 +95,157 @@
    "evidence": "Underhanded C Contest (Wikipedia Category:Programming contests (article titles))"
   },
   {
+   "name": "Google Code Jam",
+   "aliases": [
+    "GCJ",
+    "Code Jam"
+   ],
+   "judge": "npe",
+   "evidence": "Google Code Jam (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "ICPC",
+   "aliases": [
+    "International Collegiate Programming Contest",
+    "ACM ICPC",
+    "ACM International Collegiate Programming Contest"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ACM ICPC Dhaka Site (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "IOI",
+   "aliases": [
+    "International Olympiad in Informatics"
+   ],
+   "judge": "off-by-one",
+   "evidence": "International Olympiad in Informatics (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "Meta Hacker Cup",
+   "aliases": [
+    "Facebook Hacker Cup",
+    "Hacker Cup"
+   ],
+   "judge": "leak",
+   "evidence": "Meta Hacker Cup (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "Kaggle",
+   "aliases": [
+    "Kaggle competitions"
+   ],
+   "judge": "npe",
+   "evidence": "Kaggle (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "Halite AI Programming Competition",
+   "aliases": [
+    "Halite"
+   ],
+   "judge": "race",
+   "evidence": "Halite AI Programming Competition (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "Russian AI Cup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Russian AI Cup (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "Multi-Agent Programming Contest",
+   "aliases": [
+    "MAPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multi-Agent Programming Contest (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "IOCCC",
+   "aliases": [
+    "International Obfuscated C Code Contest"
+   ],
+   "judge": "leak",
+   "evidence": "International Obfuscated C Code Contest (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "ICFP Programming Contest",
+   "aliases": [
+    "ICFP Contest"
+   ],
+   "judge": "race",
+   "evidence": "ICFP Programming Contest (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "IEEEXtreme",
+   "aliases": [
+    "IEEE Xtreme"
+   ],
+   "judge": "race",
+   "evidence": "IEEEXtreme (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "Hash Code",
+   "aliases": [
+    "Google Hash Code"
+   ],
+   "judge": "race",
+   "evidence": "Hash Code (programming competition) (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "PC²",
+   "aliases": [
+    "PC^2",
+    "PC2"
+   ],
+   "judge": "race",
+   "evidence": "PC² (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "Obfuscated Perl Contest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Obfuscated Perl Contest (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "AI Challenge",
+   "aliases": [
+    "Google AI Challenge"
+   ],
+   "judge": "race",
+   "evidence": "AI Challenge (Wikipedia page: Competitive programming (list entries))"
+  },
+  {
    "name": "Zero Robotics",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "Zero Robotics (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "TechGig",
+   "aliases": [
+    "TechGig.com"
+   ],
+   "judge": "race",
+   "evidence": "TechGig.com (Wikipedia Category:Programming contests (article titles))"
+  },
+  {
+   "name": "IEEEmadC",
+   "aliases": [
+    "IEEE Madness Programming Contest"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IEEEmadC (Wikipedia Category:Programming contests (article titles))"
   }
  ],
  "womm_candidates": [
-  "Core War",
   "Project Euler",
-  "ICFP Programming Contest"
+  "SPOJ",
+  "IOCCC"
  ],
  "bitflip_candidates": [
-  "Obfuscated Perl Contest",
-  "Multi-Agent Programming Contest",
-  "Zero Robotics"
+  "Underhanded C Contest",
+  "ICFP Programming Contest",
+  "Multi-Agent Programming Contest"
  ]
 }

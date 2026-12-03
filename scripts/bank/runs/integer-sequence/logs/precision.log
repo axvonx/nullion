@@ -16,3 +16,9 @@ stderr: usage: 6954 in, 1044 out
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py integer-sequence score  [0s, exit 0]
 integer-sequence: precision 100% (20/20), tier ok 18/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py integer-sequence sample  [0s, exit 0]
+integer-sequence: sampled 20 of 257 unconfirmed answers -> scripts/bank/mined/integer-sequence/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py integer-sequence score  [0s, exit 0]
+integer-sequence: precision 100% (20/20), tier ok 18/20
+

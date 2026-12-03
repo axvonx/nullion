@@ -1,0 +1,102 @@
+{
+ "TRINITY": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ANT catalog implant (source line); obscure, heisenbug fits."
+ },
+ "FUZZBUNCH": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Shadow Brokers exploit framework named in scope spec; known to security people, so leak or race rather than npe."
+ },
+ "MUSCULAR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Snowden-leaked NSA/GCHQ program with Wikipedia article; scope lists it as npe."
+ },
+ "TAWDRYYARD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ANT catalog RF retro-reflector; obscure."
+ },
+ "SIERRAMONTANA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ANT catalog implant for Juniper routers; obscure."
+ },
+ "SURLYSPAWN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ANT catalog keystroke monitor; obscure."
+ },
+ "GENESIS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ANT catalog modified GSM handset; obscure."
+ },
+ "HALLUXWATER": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ANT catalog Huawei firewall backdoor; obscure."
+ },
+ "Global Telecoms Exploitation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GCHQ leaked programme with Wikipedia article; GTE is an abbreviation alias, not a separate entry."
+ },
+ "COTTONMOUTH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ANT catalog USB implant family; -I/-II/-III are variants of one entry; scope lists it as race."
+ },
+ "Squeaky Dolphin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GCHQ social media monitoring program; scope lists it as race."
+ },
+ "DoublePulsar": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Shadow Brokers implant; scope lists it as race."
+ },
+ "MAINWAY": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NSA call-records database revealed via leaks; named in scope; leak-ish tier, memory leak is a plausible fit."
+ },
+ "MONKEYCALENDAR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ANT catalog GSM software implant; obscure."
+ },
+ "ICREACH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NSA metadata sharing system revealed by Snowden documents (2014); specialist-level knowledge."
+ },
+ "Trailblazer": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Trailblazer was a publicly known NSA data-analysis program revealed by whistleblowers (Drake) and acknowledged, not a leaked-document codename in the Snowden/ANT sense; the source line is a Wikipedia article on the Trailblazer Project. Marked false: it surfaced via whistleblower/press rather than leaked documents."
+ },
+ "TYPHON HX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ANT catalog GSM base station; TYPHON is an alias."
+ },
+ "SWAP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ANT catalog BIOS exploit entry (source line); obscure."
+ },
+ "GOPHERSET": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ANT catalog GSM SIM implant; obscure."
+ },
+ "IRONCHEF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ANT catalog persistence implant; obscure."
+ }
+}

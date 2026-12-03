@@ -32,3 +32,6 @@ me":"VAIO Pocket","tier":"heisenbug","why":"VAIO Pocket was a Sony portable digi
 {"guess":"Linux4Nano","member":true,"name":"Linux4Nano","tier":"heisenbug","why":"Linux4Nano was a Linux port to the iPod nano."},
 {"guess":"HiBy OS","member":true,"name":"HiBy OS","tier":"heisenbug","why":"HiBy OS is the firmware platform on HiBy digital audio players."}]
 stderr: usage: 3329 in, 1078 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py portable-media-player  [0s, exit 0]
+portable-media-player: 0 aliases, 0 new answers, 0 promoted from the Inbox
+

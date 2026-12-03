@@ -54,3 +54,23 @@ stderr: usage: 3481 in, 3753 out
 --- haiku call, 9s, exit 0, prompt 4503 chars, stdout 800 chars
 [{"guess":"TRACKER SMURF","member":true,"name":"TRACKER SMURF","tier":"heisenbug","why":"GCHQ Smurf Suite implant for covertly geolocating smartphones, revealed in Snowden documents."},{"guess":"FASCIA","member":true,"name":"FASCIA","tier":"heisenbug","why":"NSA database of device location records, revealed in Snowden documents."},{"guess":"RAGTIME-P","member":true,"name":"RAGTIME-P","tier":"heisenbug","why":"Component of the NSA RAGTIME domestic collection program, revealed in Snowden documents."},{"guess":"Gestator","member":false,"name":"Gestator","tier":"","why":"Could not confirm it as a leaked NSA or GCHQ program codename."},{"guess":"Predators Face","member":true,"name":"PREDATORS FACE","tier":"heisenbug","why":"GCHQ JTRIG denial-of-service tool named in leaked Snowden documents."}]
 stderr: usage: 3256 in, 1073 out
+--- sonnet call, 69s, exit 0, prompt 10408 chars, stdout 9811 chars
+urces":[{"kind":"wiki","ref":"Category:Intelligence agency programmes revealed by Edward Snowden","why":"Snowden-revealed programmes"},{"kind":"wiki","ref":"Category:GCHQ operations","why":"GCHQ operations"}]},{"name":"warrantless-era and legacy programs","answers":[{"name":"Stellar Wind","aliases":["STELLARWIND","STELLAR WIND","Stellarwind"],"depth":"npe"},{"name":"RAGTIME","aliases":["Ragtime","Ragtime-A"],"depth":"deep"}],"sources":[{"kind":"url","ref":"https://en.wikipedia.org/wiki/Stellar_Wind","why":"Stellar Wind and related programs"},{"kind":"wiki","ref":"Category:Secret government programs","why":"secret programs"}]},{"name":"online operations and network exploitation","answers":[{"name":"Hacienda","aliases":["HACIENDA"],"depth":"mid"},{"name":"Squeaky Dolphin","aliases":["SQUEAKY DOLPHIN","Squeakydolphin"],"depth":"mid"},{"name":"Operation Socialist","aliases":["SOCIALIST","Socialist"],"depth":"mid"},{"name":"HAMMERSTEIN","aliases":["Hammerstein"],"depth":"deep"},{"name":"HAMMERCHANT","aliases":["Hammerchant"],"depth":"deep"},{"name":"FLATLIQUID","aliases":["Flatliquid","Flat Liquid"],"depth":"deep"},{"name":"WHITETAMALE","aliases":["Whitetamale","White Tamale"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:GCHQ operations","why":"GCHQ operations"},{"kind":"wiki","ref":"Category:National Security Agency operations","why":"NSA operations"},{"kind":"url","ref":"https://en.wikipedia.org/wiki/Tailored_Access_Operations","why":"TAO operations and tools"}]}]}
+stderr: usage: 5820 in, 10560 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py sigint-codename  [0s, exit 0]
+sigint-codename: 4 aliases, 2 new answers, 0 promoted from the Inbox
+
+--- haiku call, 17s, exit 0, prompt 4656 chars, stdout 2464 chars
+:"EmeraldThread","member":true,"name":"EmeraldThread","tier":"race","why":"Windows SMB exploit from the Shadow Brokers dump."},
+{"guess":"Sigint Enabling Project","member":true,"name":"SIGINT Enabling Project","tier":"heisenbug","why":"NSA program to weaken encryption, named in leaked budget documents; the umbrella for Bullrun."},
+{"guess":"SOMALGET","member":true,"name":"SOMALGET","tier":"race","why":"NSA mobile call-recording sub-program of MYSTIC, leaked by Snowden."},
+{"guess":"Nosey Smurf","member":true,"name":"Nosey Smurf","tier":"race","why":"GCHQ implant component of the Smurf Suite for activating phone microphones, leaked by Snowden."},
+{"guess":"Dreamy Smurf","member":true,"name":"Dreamy Smurf","tier":"heisenbug","why":"GCHQ Smurf Suite tool for phone power management, leaked by Snowden."},
+{"guess":"Irritant Horn","member":true,"name":"Irritant Horn","tier":"heisenbug","why":"Five Eyes (GCHQ and partners) program for man-in-the-middle attacks on app stores, leaked by Snowden."},
+{"guess":"HAMMERCHANT","member":true,"name":"HAMMERCHANT","tier":"heisenbug","why":"GCHQ/NSA VoIP exploitation system paired with HAMMERSTEIN, leaked by Snowden."},
+{"guess":"FLATLIQUID","member":true,"name":"FLATLIQUID","tier":"heisenbug","why":"NSA TAO operation against the Mexican president's email, leaked by Snowden."},
+{"guess":"WHITETAMALE","member":true,"name":"WHITETAMALE","tier":"heisenbug","why":"NSA TAO operation against Mexico's Public Security Secretariat, leaked by Snowden."}]
+stderr: usage: 3367 in, 2472 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py sigint-codename  [1s, exit 0]
+sigint-codename: 0 aliases, 0 new answers, 0 promoted from the Inbox
+

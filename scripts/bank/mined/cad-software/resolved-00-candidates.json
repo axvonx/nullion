@@ -1,41 +1,18 @@
 {
  "cad-software": [
   {
-   "name": "AutoCAD Architecture",
-   "aliases": [],
-   "judge": "race",
-   "why": "separate Autodesk architectural CAD product"
+   "name": "Autodesk 123D",
+   "aliases": [
+    "123D"
+   ],
+   "judge": "heisenbug",
+   "why": "Autodesk 123D Design family"
   },
   {
    "name": "RattleCAD",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "bicycle frame CAD program"
-  },
-  {
-   "name": "Russian Geometric Kernel",
-   "aliases": [
-    "RGK"
-   ],
-   "judge": "heisenbug",
-   "why": "named geometry kernel"
-  },
-  {
-   "name": "Grasshopper 3D",
-   "aliases": [
-    "Grasshopper"
-   ],
-   "judge": "race",
-   "why": "parametric modeling environment for Rhino"
-  },
-  {
-   "name": "Autodesk 123D",
-   "aliases": [
-    "123D",
-    "123D Design"
-   ],
-   "judge": "race",
-   "why": "Autodesk hobbyist CAD suite"
+   "why": "Bicycle frame CAD program"
   },
   {
    "name": "ASD OptiPlant",
@@ -43,68 +20,103 @@
     "OptiPlant"
    ],
    "judge": "heisenbug",
-   "confidence": "low",
-   "why": "plant layout; unsure it's CAD"
+   "why": "Plant layout design software"
   },
   {
-   "name": "OpenVSP",
+   "name": "Sketchpad",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "parametric aircraft geometry modeler"
+   "why": "1960s founding CAD system"
   },
   {
-   "name": "Computervision",
+   "name": "FastCAD",
    "aliases": [],
    "judge": "race",
-   "confidence": "low",
-   "why": "company, CADDS vendor; not program"
+   "why": "Classic 2D drafting program"
   },
   {
-   "name": "Applicon",
+   "name": "LTspice",
    "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "company, historical CAD systems"
+   "judge": "leak",
+   "why": "Schematic editor named in scope"
+  },
+  {
+   "name": "NI Multisim",
+   "aliases": [
+    "Multisim"
+   ],
+   "judge": "race",
+   "why": "Schematic capture EDA tool"
+  },
+  {
+   "name": "Parasolid",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named geometry kernel"
   },
   {
    "name": "SCALD",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "historical EDA schematic system"
+   "why": "Historic Valid schematic design system"
+  },
+  {
+   "name": "Specctra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PCB autorouter ECAD tool"
   },
   {
    "name": "Digigraphics",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "historical Itek CAD system"
+   "why": "1960s historical CAD system"
   },
   {
-   "name": "Archimedes",
-   "aliases": [
-    "Archimedes (CAD)"
-   ],
+   "name": "CR-8000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Zuken PCB design suite"
+  },
+  {
+   "name": "CR-5000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Zuken PCB design suite"
+  },
+  {
+   "name": "Advanced Design System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Keysight RF EDA software"
+  },
+  {
+   "name": "SolidThinking",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Altair modeling; borderline engineering focus"
+  },
+  {
+   "name": "Salome",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Geometry/meshing platform; mostly pre-processing"
+  },
+  {
+   "name": "TransMagic",
+   "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "ambiguous name; obscure CAD program"
+   "why": "Translator; maybe interchange only"
   },
   {
-   "name": "Visioncivil",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "civil design software"
-  },
-  {
-   "name": "ColorCAM",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "CAM program for engraving"
-  },
-  {
-   "name": "Delcam",
+   "name": "ABViewer",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "company, not a program"
+   "why": "Viewer with limited editing"
   }
  ]
 }

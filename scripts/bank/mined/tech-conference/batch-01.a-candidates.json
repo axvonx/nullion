@@ -1,0 +1,749 @@
+{
+ "tech-conference": [
+  {
+   "name": "CHI",
+   "aliases": [
+    "ACM CHI",
+    "Conference on Human Factors in Computing Systems"
+   ],
+   "judge": "leak",
+   "evidence": "AfriCHI (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "CVPR",
+   "aliases": [
+    "Conference on Computer Vision and Pattern Recognition"
+   ],
+   "judge": "leak",
+   "evidence": "CVPR (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ICML",
+   "aliases": [
+    "International Conference on Machine Learning"
+   ],
+   "judge": "leak",
+   "evidence": "ICML (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ICLR",
+   "aliases": [
+    "International Conference on Learning Representations"
+   ],
+   "judge": "leak",
+   "evidence": "ICLR (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "AAAI",
+   "aliases": [
+    "AAAI Conference on Artificial Intelligence"
+   ],
+   "judge": "leak",
+   "evidence": "AAAI (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "IJCAI",
+   "aliases": [
+    "International Joint Conference on Artificial Intelligence"
+   ],
+   "judge": "leak",
+   "evidence": "IJCAI (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ICCV",
+   "aliases": [
+    "International Conference on Computer Vision"
+   ],
+   "judge": "leak",
+   "evidence": "ICCV (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ECCV",
+   "aliases": [
+    "European Conference on Computer Vision"
+   ],
+   "judge": "race",
+   "evidence": "ECCV (1) (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ACL",
+   "aliases": [
+    "Association for Computational Linguistics annual meeting"
+   ],
+   "judge": "race",
+   "evidence": "ACL (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "EMNLP",
+   "aliases": [
+    "Empirical Methods in Natural Language Processing"
+   ],
+   "judge": "race",
+   "evidence": "EMNLP (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "KDD",
+   "aliases": [
+    "ACM SIGKDD Conference"
+   ],
+   "judge": "race",
+   "evidence": "KDD (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ICSE",
+   "aliases": [
+    "International Conference on Software Engineering"
+   ],
+   "judge": "race",
+   "evidence": "AST@ICSE (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ASPLOS",
+   "aliases": [
+    "Architectural Support for Programming Languages and Operating Systems"
+   ],
+   "judge": "race",
+   "evidence": "ASPLOS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ISCA",
+   "aliases": [
+    "International Symposium on Computer Architecture"
+   ],
+   "judge": "race",
+   "evidence": "ISCA (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "MICRO",
+   "aliases": [
+    "International Symposium on Microarchitecture"
+   ],
+   "judge": "race",
+   "evidence": "MICRO (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "HPCA",
+   "aliases": [
+    "High-Performance Computer Architecture"
+   ],
+   "judge": "race",
+   "evidence": "HPCA (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "EuroSys",
+   "aliases": [
+    "European Conference on Computer Systems"
+   ],
+   "judge": "race",
+   "evidence": "EuroSys (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "FAST",
+   "aliases": [
+    "USENIX Conference on File and Storage Technologies"
+   ],
+   "judge": "race",
+   "evidence": "FAST (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "HotOS",
+   "aliases": [
+    "Workshop on Hot Topics in Operating Systems"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HotOS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "HotNets",
+   "aliases": [
+    "Workshop on Hot Topics in Networks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HotNets (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "HotCloud",
+   "aliases": [
+    "Workshop on Hot Topics in Cloud Computing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HotCloud (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "HotStorage",
+   "aliases": [
+    "Workshop on Hot Topics in Storage and File Systems"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HotStorage (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ISSCC",
+   "aliases": [
+    "International Solid-State Circuits Conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISSCC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "DAC",
+   "aliases": [
+    "Design Automation Conference"
+   ],
+   "judge": "race",
+   "evidence": "ASP-DAC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ICCAD",
+   "aliases": [
+    "International Conference on Computer-Aided Design"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICCAD (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "DATE",
+   "aliases": [
+    "Design, Automation and Test in Europe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DATE (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "FPGA",
+   "aliases": [
+    "International Symposium on Field-Programmable Gate Arrays"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FPGA (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "FOCS",
+   "aliases": [
+    "Symposium on Foundations of Computer Science"
+   ],
+   "judge": "race",
+   "evidence": "FOCS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ICALP",
+   "aliases": [
+    "International Colloquium on Automata, Languages and Programming"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICALP (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "LICS",
+   "aliases": [
+    "Logic in Computer Science"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LICS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "CONCUR",
+   "aliases": [
+    "International Conference on Concurrency Theory"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CONCUR (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "COLT",
+   "aliases": [
+    "Conference on Learning Theory"
+   ],
+   "judge": "heisenbug",
+   "evidence": "COLT (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "AISTATS",
+   "aliases": [
+    "International Conference on Artificial Intelligence and Statistics"
+   ],
+   "judge": "race",
+   "evidence": "AISTATS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "CoRL",
+   "aliases": [
+    "Conference on Robot Learning"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CoRL (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ICRA",
+   "aliases": [
+    "International Conference on Robotics and Automation"
+   ],
+   "judge": "race",
+   "evidence": "ICRA (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "IROS",
+   "aliases": [
+    "International Conference on Intelligent Robots and Systems"
+   ],
+   "judge": "race",
+   "evidence": "IROS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ICASSP",
+   "aliases": [
+    "International Conference on Acoustics, Speech and Signal Processing"
+   ],
+   "judge": "race",
+   "evidence": "ICASSP (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "INTERSPEECH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "INTERSPEECH (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ISMIR",
+   "aliases": [
+    "International Society for Music Information Retrieval Conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISMIR (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "MICCAI",
+   "aliases": [
+    "Medical Image Computing and Computer Assisted Intervention"
+   ],
+   "judge": "race",
+   "evidence": "MICCAI (1) (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "NDSS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "IEEE Symposium on Security and Privacy",
+   "aliases": [
+    "IEEE S&P",
+    "Oakland"
+   ],
+   "judge": "race",
+   "evidence": "IEEE Symposium on Security and Privacy (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "CRYPTO",
+   "aliases": [
+    "International Cryptology Conference"
+   ],
+   "judge": "race",
+   "evidence": "CRYPTO (1) (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "EUROCRYPT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EUROCRYPT (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ESORICS",
+   "aliases": [
+    "European Symposium on Research in Computer Security"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ESORICS (1) (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ACSAC",
+   "aliases": [
+    "Annual Computer Security Applications Conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ACSAC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "CCS",
+   "aliases": [
+    "ACM Conference on Computer and Communications Security"
+   ],
+   "judge": "race",
+   "evidence": "AsiaCCS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "Financial Cryptography",
+   "aliases": [
+    "Financial Cryptography and Data Security"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Financial Cryptography (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "INFOCOM",
+   "aliases": [
+    "IEEE INFOCOM"
+   ],
+   "judge": "race",
+   "evidence": "INFOCOM (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "GLOBECOM",
+   "aliases": [
+    "IEEE Global Communications Conference"
+   ],
+   "judge": "race",
+   "evidence": "GLOBECOM (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "MobiCom",
+   "aliases": [
+    "ACM MobiCom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MobiCom (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "CoNEXT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CoNEXT (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "Internet Measurement Conference",
+   "aliases": [
+    "IMC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IMC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "IPDPS",
+   "aliases": [
+    "International Parallel and Distributed Processing Symposium"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IPDPS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ISC High Performance",
+   "aliases": [
+    "ISC"
+   ],
+   "judge": "leak",
+   "evidence": "ISC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "HPDC",
+   "aliases": [
+    "High-Performance Parallel and Distributed Computing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HPDC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ECOOP",
+   "aliases": [
+    "European Conference on Object-Oriented Programming"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ECOOP (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "MoDELS",
+   "aliases": [
+    "ACM/IEEE International Conference on Model Driven Engineering Languages and Systems"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MoDELS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ISSTA",
+   "aliases": [
+    "International Symposium on Software Testing and Analysis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISSTA (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ICSME",
+   "aliases": [
+    "International Conference on Software Maintenance and Evolution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICSME (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "MSR",
+   "aliases": [
+    "Mining Software Repositories"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MSR (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ESEC/SIGSOFT FSE",
+   "aliases": [
+    "ESEC/FSE",
+    "FSE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ESEC/SIGSOFT FSE (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ASE",
+   "aliases": [
+    "Automated Software Engineering conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ASE (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "EuroPLoP",
+   "aliases": [
+    "European Conference on Pattern Languages of Programs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EuroPLoP (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "CSCW",
+   "aliases": [
+    "Computer-Supported Cooperative Work"
+   ],
+   "judge": "race",
+   "evidence": "CSCW (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ECSCW",
+   "aliases": [
+    "European Conference on Computer-Supported Cooperative Work"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ECSCW (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ACM Multimedia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ACM Multimedia (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ISMAR",
+   "aliases": [
+    "International Symposium on Mixed and Augmented Reality"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISMAR (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "IEEE Visualization",
+   "aliases": [
+    "IEEE VIS"
+   ],
+   "judge": "race",
+   "evidence": "IEEE VIS (Short Papers) (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "CIDR",
+   "aliases": [
+    "Conference on Innovative Data Systems Research"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CIDR (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ICDE",
+   "aliases": [
+    "International Conference on Data Engineering"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICDE (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "EDBT",
+   "aliases": [
+    "Extending Database Technology"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EDBT (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "CIKM",
+   "aliases": [
+    "Conference on Information and Knowledge Management"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CIKM (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "GECCO",
+   "aliases": [
+    "Genetic and Evolutionary Computation Conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GECCO (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "HICSS",
+   "aliases": [
+    "Hawaii International Conference on System Sciences"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HICSS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "COMPCON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "COMPCON (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "AFIPS National Computer Conference",
+   "aliases": [
+    "NCC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AFIPS National Computer Conference (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "Koli Calling",
+   "aliases": [
+    "Koli Calling International Conference on Computing Education Research"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Koli Calling (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "Allerton",
+   "aliases": [
+    "Allerton Conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Allerton (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "LISA",
+   "aliases": [
+    "Large Installation System Administration Conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LISA (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "MindTrek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MindTrek (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "IWOCL",
+   "aliases": [
+    "International Workshop on OpenCL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IWOCL (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "CASCON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CASCON (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "FAccT",
+   "aliases": [
+    "Conference on Fairness, Accountability, and Transparency"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FAccT (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ICWSM",
+   "aliases": [
+    "International AAAI Conference on Web and Social Media"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICWSM (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ITiCSE",
+   "aliases": [
+    "Innovation and Technology in Computer Science Education"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ITiCSE (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "Graphics Interface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Graphics Interface (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "EACL",
+   "aliases": [
+    "European Chapter of the ACL conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EACL (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "COLING",
+   "aliases": [
+    "International Conference on Computational Linguistics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "COLING (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "LREC",
+   "aliases": [
+    "Language Resources and Evaluation Conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LREC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ECML/PKDD",
+   "aliases": [
+    "European Conference on Machine Learning and Principles and Practice of Knowledge Discovery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ECML/PKDD (1) (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "IPSN",
+   "aliases": [
+    "Information Processing in Sensor Networks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IPSN (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "DSN",
+   "aliases": [
+    "Dependable Systems and Networks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DSN (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "ICCAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ICCAD (refs/dblp-venues.tsv (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "ICML",
+  "CVPR",
+  "ISSCC"
+ ],
+ "bitflip_candidates": [
+  "Koli Calling",
+  "EuroPLoP",
+  "AFIPS National Computer Conference"
+ ]
+}

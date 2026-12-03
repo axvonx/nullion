@@ -1,6 +1,6 @@
 # Head-recall probe: copy-protection (Name a DRM or copy-protection scheme)
 
-Head (13 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 85% playable, bar 75%. All depths: 52 of 71 real probe answers are playable (73%); 16 only in the Inbox; 3 new ones added to the Inbox; 2 probe answers judged not members (out of scope or not real).
+Head (10 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 100% playable, bar 80%. All depths: 52 of 71 real probe answers are playable (73%); 19 only in the Inbox; 0 new ones added to the Inbox; 2 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
 - Audio and music DRM: SDMI, ATRAC DRM
@@ -15,6 +15,7 @@ Head (13 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 
 ## Inbox only (rejected in play until promoted)
 - CPPM
+- ProtectDisc
 - Irdeto
 - OMA DRM
 - Verimatrix
@@ -22,6 +23,8 @@ Head (13 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Microsoft Reader DRM
 - Arxan
 - Armadillo
+- ASProtect
+- Sentinel LDK
 - Rockey
 - Sentinel SuperPro
 - V-Max!
@@ -32,11 +35,8 @@ Head (13 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Civolution
 
 ## Judged
-- ProtectDisc (×1): **to the Inbox** as ProtectDisc (heisenbug): Optical disc copy-protection scheme by Protect Disc (used on CDs/DVDs and some PC games), a named product.
-- ATRAC DRM (×1): not an answer: ATRAC is an audio codec; Sony's DRM was OpenMG, so this is not a distinct named DRM scheme.
-- ASProtect (×1): **to the Inbox** as ASProtect (heisenbug): Software protection and licensing packer/protector by ASPack Software.
-- Sentinel LDK (×1): **to the Inbox** as Sentinel LDK (race): Thales (SafeNet) software licensing and protection platform, successor to Sentinel HASP.
-- Nielsen Audio Watermarking (×1): not an answer: Used for audience measurement, not to enforce or trace licensed copying.
+- ATRAC DRM (×1): not an answer: ATRAC is Sony's audio codec; the DRM schemes around it are named OpenMG and MagicGate, so this is not a scheme name itself.
+- Nielsen Audio Watermarking (×1): not an answer: It is an audience-measurement watermark, not a system for enforcing or tracing licensed copying.
 
 ## Covered
 - CSS

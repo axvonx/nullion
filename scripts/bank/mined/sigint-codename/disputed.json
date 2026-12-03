@@ -1,13 +1,52 @@
 [
  {
-  "name": "ECHELON",
+  "name": "Unified Targeting Tool",
   "a": {
-   "name": "ECHELON",
+   "name": "Unified Targeting Tool",
    "aliases": [
-    "Echelon"
+    "UTT"
    ],
-   "judge": "npe",
-   "evidence": "ECHELON (Wikipedia Category:Privacy of telecommunications (article titles))"
+   "judge": "heisenbug",
+   "evidence": "Unified Targeting Tool (Wikipedia Category:National Security Agency (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Olympic Games",
+  "a": null,
+  "b": {
+   "name": "Olympic Games",
+   "aliases": [
+    "Operation Olympic Games"
+   ],
+   "judge": "race",
+   "evidence": "Operation Olympic Games (Wikipedia Category:National Security Agency (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Upstream",
+  "a": null,
+  "b": {
+   "name": "Upstream",
+   "aliases": [
+    "Upstream collection"
+   ],
+   "judge": "leak",
+   "evidence": "Upstream collection (Wikipedia Category:National Security Agency (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Titan",
+  "a": {
+   "name": "Titan",
+   "aliases": [
+    "Titan traffic database"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Titan traffic database (Wikipedia Category:Privacy of telecommunications (article titles))"
   },
   "b": null,
   "batch": "batch-01.txt"
@@ -22,19 +61,6 @@
    ],
    "judge": "race",
    "evidence": "Perfect Citizen (Wikipedia Category:Privacy of telecommunications (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Nitro Zeus",
-  "a": null,
-  "b": {
-   "name": "Nitro Zeus",
-   "aliases": [
-    "NITRO ZEUS"
-   ],
-   "judge": "race",
-   "evidence": "Nitro Zeus (Wikipedia Category:Computer security exploits (article titles))"
   },
   "batch": "batch-01.txt"
  }

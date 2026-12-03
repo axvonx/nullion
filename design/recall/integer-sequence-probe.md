@@ -1,11 +1,11 @@
 # Head-recall probe: integer-sequence (Name an integer sequence)
 
-Head (46 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 87% playable, bar 75%. All depths: 57 of 69 real probe answers are playable (83%); 10 only in the Inbox; 2 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+Head (46 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 87% playable, bar 80%. All depths: 57 of 69 real probe answers are playable (83%); 12 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
 - computing-specific sequences: Josephus numbers, Sprague-Grundy nim-sequence
 - iteration and conjecture sequences: Van Eck's sequence, Hofstadter G-sequence, Hofstadter Figure-Figure sequences
-- multiplicative and arithmetic functions as sequences: Möbius function sequence, Liouville lambda sequence, Divisor sum sigma sequence
+- multiplicative and arithmetic functions as sequences: Möbius function sequence, Divisor sum sigma sequence, Liouville lambda sequence
 - prime-related sequences: Sophie Germain primes, Wieferich primes
 - self-referential and word-derived sequences: Stern's diatomic sequence, Ruler function
 
@@ -13,17 +13,17 @@ Head (46 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Sophie Germain primes
 - Wieferich primes
 - Möbius function sequence
+- Divisor sum sigma sequence
 - Liouville lambda sequence
 - Van Eck's sequence
 - Hofstadter G-sequence
+- Hofstadter Figure-Figure sequences
 - Stern's diatomic sequence
 - Ruler function
 - Josephus numbers
 - Sprague-Grundy nim-sequence
 
 ## Judged
-- Divisor sum sigma sequence (×1): **to the Inbox** as Divisor sum sigma sequence (race): The sum-of-divisors function sigma(n) is a named arithmetic function listed in the scope as a sequence (OEIS A000203).
-- Hofstadter Figure-Figure sequences (×1): **to the Inbox** as Hofstadter Figure-Figure sequences (heisenbug): Hofstadter's R and S Figure-Figure sequences from Gödel, Escher, Bach are named integer sequences in the OEIS (A005228, A030124).
 
 ## Covered
 - Fibonacci numbers

@@ -1,37 +1,37 @@
 {
  "bitflip": {
-  "name": "Wiener–Araya graph",
-  "why": "A real 42-vertex planar hypohamiltonian graph from a 2009 paper, listed on Wikipedia, and almost no player would think of it."
+  "name": "Krackhardt kite graph",
+  "why": "A real 10-vertex social-network example graph (shipped in NetworkX) that almost no one would type."
  },
  "womm": [
   {
    "name": "Zachary's karate club",
-   "kind": "insider",
-   "why": "Network scientists tease each other about it: it is the dataset every community-detection paper uses, and the 'Zachary Karate Club Club' gives a prize to the first paper at each conference that doesn't use it.",
-   "sceptic": "Strongest case against: it is a standard textbook dataset that network-science people cite sincerely, but an ordinary tech-literate player would reach for Petersen or Königsberg instead, so it is not a sincere answer for them; its reputation as the over-used toy network of community-detection papers, with the Zachary Karate Club Club in-joke (the prize goes to the first speaker at a conference to use it, not the first to avoid it), is something the field teases itself about, so it held."
+   "kind": "joke",
+   "why": "Network scientists run the in-joke of the 'Zachary Karate Club Club', which gives a prize to the first speaker to show this graph, so typing it is a wink at that tradition.",
+   "sceptic": "Strongest case against: it is the textbook example in every network-science course, so a tech-literate player might type it sincerely, but most HN-level readers wouldn't name it unprompted for 'named graph' (they'd say Petersen or complete graphs), and its reputation as the clever answer is well known: the 'Zachary Karate Club Club' prize for the first speaker to show it in a network-science talk, plus the famous community-detection benchmark meme, so the objection fails and it is kept."
   }
  ],
  "womm_none": "",
  "contenders": {
   "bitflip": [
    {
+    "name": "Wiener–Araya graph",
+    "why": "A real 42-vertex planar hypohamiltonian graph with a Wikipedia entry that almost no one would name."
+   },
+   {
     "name": "Kittell graph",
-    "why": "A real small planar graph with 23 vertices from the Wikipedia lists, but it is very obscure and little known."
+    "why": "A real 23-vertex planar graph made of triangles, known only to specialists."
    },
    {
-    "name": "Sousselier graph",
-    "why": "A real hypohamiltonian graph with 16 vertices, tied to a puzzle in a Sousselier-Pósa problem, and almost no one would type it."
-   },
-   {
-    "name": "Krackhardt kite graph",
-    "why": "A real 10-vertex graph used in social network centrality examples and shipped in NetworkX, but it is obscure outside network science."
+    "name": "Moser spindle",
+    "why": "A real 7-vertex unit-distance graph from the Hadwiger–Nelson problem, but graph theorists do know it."
    }
   ],
   "womm": [
    {
     "name": "Petersen graph",
-    "kind": "insider",
-    "why": "Graph theorists joke that it is the counterexample to everything, but most tech-literate players would type it sincerely, so it likely fails the second test."
+    "kind": "joke",
+    "why": "It has the in-joke reputation of being the counterexample to everything, but every tech-literate player would type it sincerely, so it signals nothing."
    }
   ]
  },

@@ -279,13 +279,50 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## cms
+_Name a CMS or website builder_
+
+Works on my machine:
+- [ ] Joomla
+- [ ] Textpattern
+- [ ] Movable Type
+- [ ] Grav
+- [ ] Ghost
+- [ ] other: 
+
+Bit Flip:
+- [ ] Greymatter
+- [ ] Blosxom
+- [ ] Radio UserLand
+- [ ] ArsDigita Community System
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 7 |
+| harvest | done | 0 |
+| filter | done | 51 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 12 |
+| aliases | done | 45 |
+| recall | done | 28 |
+| links | done | 0 |
+| precision | done | 8 |
+| search | done | 3 |
+| report | running |  |
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-12-02 23:47 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-03 00:36 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/cms.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -297,8 +334,8 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 141, pass B kept 145 of 1189 harvested lines |
 | obvious coverage | PASS | 23/23 obvious answers accepted |
-| head recall | PASS | head 25/26 well-known probe answers playable (96%, bar 75% for claude-sonnet-5-5); all depths 45/60 (75%); 15 Inbox-only, 0 added to the Inbox; misses: Kirby, Statamic, ClassicPress, Directus, Payload, Storyblok, Prismic, Habari, Framer, Duda, Carrd, NodeBB ... (design/recall/cms-probe.md) |
-| link coverage | PASS | 124/157 answers have an article (124 found now) (79%); score.py looks up the rest itself |
+| head recall | PASS | head 18/19 well-known probe answers playable (95%, bar 80% for claude-sonnet-5-5); all depths 45/60 (75%); 15 Inbox-only, 0 added to the Inbox; misses: Kirby, Statamic, ClassicPress, Directus, Payload, Storyblok, Prismic, Habari, Framer, Duda, Carrd, NodeBB ... (design/recall/cms-probe.md) |
+| link coverage | PASS | 124/157 answers have an article (0 found now) (79%); score.py looks up the rest itself |
 | precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
 | answer count | PASS | 157 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
@@ -368,8 +405,8 @@ Bit Flip:
 | escalate | done | 11 |
 | merge | done | 12 |
 | aliases | done | 45 |
-| recall | done | 28 |
+| recall | done | 5 |
 | links | done | 0 |
-| precision | done | 8 |
-| search | done | 3 |
+| precision | done | 0 |
+| search | done | 0 |
 | report | running |  |

@@ -1,9 +1,9 @@
 {
  "tech-conference": [
   {
-   "name": "Consumer Electronics Show",
+   "name": "CES",
    "aliases": [
-    "CES"
+    "Consumer Electronics Show"
    ],
    "judge": "off-by-one"
   },
@@ -27,7 +27,7 @@
    "aliases": [
     "Electronic Entertainment Expo"
    ],
-   "judge": "npe"
+   "judge": "leak"
   },
   {
    "name": "Gamescom",
@@ -47,7 +47,7 @@
    "judge": "leak"
   },
   {
-   "name": "BlizzCon",
+   "name": "Tokyo Game Show",
    "aliases": [],
    "judge": "leak"
   },
@@ -57,7 +57,7 @@
    "judge": "race"
   },
   {
-   "name": "Tokyo Game Show",
+   "name": "BlizzCon",
    "aliases": [],
    "judge": "leak"
   },
@@ -67,9 +67,9 @@
    "judge": "race"
   },
   {
-   "name": "DreamHack",
+   "name": "CEATEC",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "Apple Expo",
@@ -77,16 +77,62 @@
    "judge": "heisenbug"
   },
   {
-   "name": "CEATEC",
+   "name": "Macworld Expo",
+   "aliases": [
+    "Macworld",
+    "Macworld/iWorld",
+    "iWorld"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MacExpo London",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
+   "name": "Paris Games Week",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PlayStation Experience",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Summer Game Fest",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Brasil Game Show",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Taipei Game Show",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Asia Game Show",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tehran Game Convention",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "G-Star",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
    "name": "GITEX",
-   "aliases": [
-    "GITEX AI Europe",
-    "GITEX Vietnam"
-   ],
+   "aliases": [],
    "judge": "race"
   },
   {
@@ -107,31 +153,12 @@
   {
    "name": "Bengaluru Tech Summit",
    "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Brasil Game Show",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Paris Games Week",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Summer Game Fest",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "PlayStation Experience",
-   "aliases": [],
    "judge": "race"
   },
   {
    "name": "EGX",
    "aliases": [
+    "Eurogamer Expo",
     "EGX (expo)"
    ],
    "judge": "race"
@@ -142,49 +169,22 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Game Developers Conference",
-   "aliases": [
-    "GDC"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Nordic Game",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
    "name": "Game Connection",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Taipei Game Show",
+   "name": "Nordic Game",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "race"
   },
   {
-   "name": "Asia Game Show",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Tehran Game Convention",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "G-Star",
+   "name": "Lisboa Games Week",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
    "name": "IgroMir",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Lisboa Games Week",
    "aliases": [],
    "judge": "heisenbug"
   },
@@ -205,8 +205,10 @@
   },
   {
    "name": "Nintendo Space World",
-   "aliases": [],
-   "judge": "heisenbug"
+   "aliases": [
+    "Space World"
+   ],
+   "judge": "race"
   },
   {
    "name": "European Computer Trade Show",
@@ -216,22 +218,39 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Japan Amusement Expo",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Amusement Expo",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
    "name": "Russian Game Developers Conference",
-   "aliases": [],
+   "aliases": [
+    "KRI"
+   ],
    "judge": "heisenbug"
   },
   {
    "name": "Australian Game Developers Conference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Game Developers Conference",
+   "aliases": [
+    "GDC"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nvision",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nvidia GTC",
+   "aliases": [
+    "GTC",
+    "GPU Technology Conference"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SIMO TCI",
    "aliases": [],
    "judge": "heisenbug"
   },
@@ -241,7 +260,7 @@
    "judge": "heisenbug"
   },
   {
-   "name": "SIMO TCI",
+   "name": "EComXpo",
    "aliases": [],
    "judge": "heisenbug"
   },
@@ -253,6 +272,7 @@
   {
    "name": "Black Hat",
    "aliases": [
+    "Black Hat USA",
     "Black Hat (conference)"
    ],
    "judge": "npe"
@@ -288,7 +308,9 @@
   },
   {
    "name": "Gulaschprogrammiernacht",
-   "aliases": [],
+   "aliases": [
+    "GPN"
+   ],
    "judge": "heisenbug"
   },
   {
@@ -296,7 +318,7 @@
    "aliases": [
     "HOPE"
    ],
-   "judge": "heisenbug"
+   "judge": "race"
   },
   {
    "name": "Hacking at Random",
@@ -325,7 +347,9 @@
   },
   {
    "name": "Observe. Hack. Make.",
-   "aliases": [],
+   "aliases": [
+    "OHM"
+   ],
    "judge": "heisenbug"
   },
   {
@@ -371,7 +395,17 @@
    "judge": "heisenbug"
   },
   {
+   "name": "Wireless Battle of the Mesh",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
    "name": "DerbyCon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hack.lu",
    "aliases": [],
    "judge": "heisenbug"
   },
@@ -381,12 +415,7 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Hack.lu",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Hacker Halted",
+   "name": "RootedCON",
    "aliases": [],
    "judge": "heisenbug"
   },
@@ -396,7 +425,7 @@
    "judge": "heisenbug"
   },
   {
-   "name": "RootedCON",
+   "name": "Hacker Halted",
    "aliases": [],
    "judge": "heisenbug"
   },
@@ -413,13 +442,35 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Computers, Freedom and Privacy Conference",
+   "name": "HackMIT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HackTX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BattleHack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Random Hacks of Kindness",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
    "name": "The Diana Initiative",
    "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computers, Freedom and Privacy Conference",
+   "aliases": [
+    "CFP"
+   ],
    "judge": "heisenbug"
   },
   {
@@ -431,38 +482,35 @@
    "judge": "leak"
   },
   {
-   "name": "IEEE Symposium on Security and Privacy",
-   "aliases": [
-    "IEEE S&P"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "FOSDEM",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
    "name": "Chemnitz Linux Days",
-   "aliases": [],
+   "aliases": [
+    "Chemnitzer Linux-Tage"
+   ],
    "judge": "heisenbug"
   },
   {
-   "name": "Debian Conference",
+   "name": "DebConf",
    "aliases": [
-    "DebConf"
+    "Debian Conference"
    ],
    "judge": "race"
   },
   {
    "name": "DevConf.cz",
-   "aliases": [],
+   "aliases": [
+    "DevConf"
+   ],
    "judge": "heisenbug"
   },
   {
    "name": "FLISOL",
    "aliases": [],
    "judge": "heisenbug"
+  },
+  {
+   "name": "FOSDEM",
+   "aliases": [],
+   "judge": "npe"
   },
   {
    "name": "FOSS.IN",
@@ -485,11 +533,9 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Kernel Summit",
+   "name": "Linux Kernel Developers Summit",
    "aliases": [
-    "Linux Kernel Developers Summit",
-    "Maintainer Summit",
-    "maintainers summit"
+    "Kernel Summit"
    ],
    "judge": "race"
   },
@@ -506,23 +552,10 @@
    "judge": "race"
   },
   {
-   "name": "Linux Plumbers Conference",
-   "aliases": [
-    "Plumbers Conference",
-    "plumbers conference"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "LinuxCon",
-   "aliases": [
-    "Open Source Summit"
-   ],
-   "judge": "race"
-  },
-  {
    "name": "linux.conf.au",
-   "aliases": [],
+   "aliases": [
+    "LCA"
+   ],
    "judge": "race"
   },
   {
@@ -548,9 +581,9 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Open Source Day",
+   "name": "Open Source Summit",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "race"
   },
   {
    "name": "Penguicon",
@@ -592,11 +625,6 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Free and Open Source Software Conference India",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
    "name": "FreedomHEC",
    "aliases": [],
    "judge": "heisenbug"
@@ -611,7 +639,7 @@
   {
    "name": "GUADEC",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "race"
   },
   {
    "name": "Libre Graphics Meeting",
@@ -638,19 +666,102 @@
    "judge": "heisenbug"
   },
   {
-   "name": "CIFSTCon",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Euromicro Conference",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
    "name": "SIGGRAPH",
    "aliases": [],
    "judge": "off-by-one"
+  },
+  {
+   "name": "OOPSLA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Programming Language Design and Implementation",
+   "aliases": [
+    "PLDI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Symposium on Principles of Programming Languages",
+   "aliases": [
+    "POPL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Symposium on Theory of Computing",
+   "aliases": [
+    "STOC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Symposium on Foundations of Computer Science",
+   "aliases": [
+    "FOCS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Symposium on Operating Systems Principles",
+   "aliases": [
+    "SOSP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Operating Systems Design and Implementation",
+   "aliases": [
+    "OSDI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "USENIX Annual Technical Conference",
+   "aliases": [
+    "USENIX ATC",
+    "ATC",
+    "ACM SIGOPS Annual Technical Conference"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Symposium on Networked Systems Design and Implementation",
+   "aliases": [
+    "NSDI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "USENIX Security Symposium",
+   "aliases": [
+    "USENIX Security"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IEEE Symposium on Security and Privacy",
+   "aliases": [
+    "IEEE S&P",
+    "Oakland"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Network and Distributed System Security",
+   "aliases": [
+    "NDSS",
+    "Network and Distributed System Security Symposium"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Computer and Communications Security",
+   "aliases": [
+    "ACM CCS"
+   ],
+   "judge": "race"
   },
   {
    "name": "Conference on Human Factors in Computing Systems",
@@ -658,6 +769,105 @@
     "CHI"
    ],
    "judge": "leak"
+  },
+  {
+   "name": "ACM Symposium on User Interface Software and Technology",
+   "aliases": [
+    "UIST"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "International Symposium on Computer Architecture",
+   "aliases": [
+    "ISCA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "International Symposium on Microarchitecture",
+   "aliases": [
+    "MICRO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Symposium on High-Performance Computer Architecture",
+   "aliases": [
+    "HPCA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+   "aliases": [
+    "ASPLOS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "International Solid-State Circuits Conference",
+   "aliases": [
+    "ISSCC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Electron Devices Meeting",
+   "aliases": [
+    "IEDM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Supercomputing",
+   "aliases": [
+    "ACM/IEEE Supercomputing Conference",
+    "Supercomputing Conference"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ISC High Performance",
+   "aliases": [
+    "ISC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Design Automation Conference",
+   "aliases": [
+    "DAC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Design Automation and Test in Europe",
+   "aliases": [
+    "DATE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Computer-Aided Design",
+   "aliases": [
+    "ICCAD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Asia and South Pacific Design Automation Conference",
+   "aliases": [
+    "ASP-DAC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Symposium on Physical Design",
+   "aliases": [
+    "ISPD"
+   ],
+   "judge": "heisenbug"
   },
   {
    "name": "Conference on Neural Information Processing Systems",
@@ -675,16 +885,16 @@
    "judge": "leak"
   },
   {
-   "name": "Conference on Computer Vision and Pattern Recognition",
+   "name": "International Conference on Learning Representations",
    "aliases": [
-    "CVPR"
+    "ICLR"
    ],
    "judge": "leak"
   },
   {
-   "name": "International Conference on Learning Representations",
+   "name": "Conference on Computer Vision and Pattern Recognition",
    "aliases": [
-    "ICLR"
+    "CVPR"
    ],
    "judge": "leak"
   },
@@ -724,16 +934,11 @@
    "judge": "heisenbug"
   },
   {
-   "name": "ECML PKDD",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Acoustics, Speech, and Signal Processing",
+   "name": "International Conference on Autonomous Agents and Multiagent Systems",
    "aliases": [
-    "ICASSP"
+    "AAMAS"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "International Conference on Automated Planning and Scheduling",
@@ -743,383 +948,49 @@
    "judge": "heisenbug"
   },
   {
-   "name": "International Conference on Autonomous Agents and Multiagent Systems",
+   "name": "Empirical Methods in Natural Language Processing",
    "aliases": [
-    "AAMAS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Semantic Web Conference",
-   "aliases": [
-    "ISWC"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Extended Semantic Web Conference",
-   "aliases": [
-    "ESWC"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "World Artificial Intelligence Conference",
-   "aliases": [
-    "WAIC"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Deep Learning Indaba",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CogX Festival",
-   "aliases": [
-    "CogX"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ITU AI for Good",
-   "aliases": [
-    "AI for Good"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Conference on Artificial General Intelligence",
-   "aliases": [
-    "AGI Conference"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ICAART",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "RuleML Symposium",
-   "aliases": [
-    "RuleML"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Nvidia GTC",
-   "aliases": [
-    "GTC",
-    "GPU Technology Conference"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Google I/O",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Microsoft Build",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Microsoft Ignite",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Microsoft Inspire",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MIX",
-   "aliases": [
-    "MIX (Microsoft)"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Professional Developers Conference",
-   "aliases": [
-    "PDC"
+    "EMNLP"
    ],
    "judge": "race"
   },
   {
-   "name": "Windows Hardware Engineering Conference",
+   "name": "International Conference on Acoustics, Speech, and Signal Processing",
    "aliases": [
-    "WinHEC"
+    "ICASSP"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "Facebook F8",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Intel Developer Forum",
-   "aliases": [
-    "IDF"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "JavaOne",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Lotusphere",
+   "name": "ECML PKDD",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "VMworld",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Novell BrainShare",
+   "name": "Genetic and Evolutionary Computation Conference",
    "aliases": [
-    "BrainShare"
+    "GECCO"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "SCO Forum",
-   "aliases": [],
+   "name": "Parallel Problem Solving from Nature",
+   "aliases": [
+    "PPSN"
+   ],
    "judge": "heisenbug"
   },
   {
-   "name": "Macworld/iWorld",
+   "name": "IEEE Congress on Evolutionary Computation",
    "aliases": [
-    "Macworld Expo",
-    "Macworld"
+    "CEC"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "MacExpo London",
+   "name": "EvoStar",
    "aliases": [],
    "judge": "heisenbug"
-  },
-  {
-   "name": "MacHack",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "KansasFest",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Macoun Developers Conference",
-   "aliases": [
-    "Macoun"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "West Coast Computer Faire",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Interop",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Joint Computer Conference",
-   "aliases": [
-    "Fall Joint Computer Conference"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Unix Expo",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Seybold Seminars",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Superhighway Summit",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NATO Software Engineering Conferences",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Storage Networking World",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Storage Decisions",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Supercomputing Conference",
-   "aliases": [
-    "ACM/IEEE Supercomputing Conference",
-    "Supercomputing",
-    "SC Conference"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "ISC High Performance",
-   "aliases": [
-    "ISC"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "International Solid-State Circuits Conference",
-   "aliases": [
-    "ISSCC"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Electron Devices Meeting",
-   "aliases": [
-    "IEDM"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Symposium on Operating Systems Principles",
-   "aliases": [
-    "SOSP"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Operating Systems Design and Implementation",
-   "aliases": [
-    "OSDI"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "USENIX Annual Technical Conference",
-   "aliases": [
-    "USENIX ATC",
-    "ACM SIGOPS Annual Technical Conference"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Symposium on Networked Systems Design and Implementation",
-   "aliases": [
-    "NSDI"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "International Conference on Architectural Support for Programming Languages and Operating Systems",
-   "aliases": [
-    "ASPLOS"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "International Symposium on Computer Architecture",
-   "aliases": [
-    "ISCA"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "International Symposium on High-Performance Computer Architecture",
-   "aliases": [
-    "HPCA"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "International Symposium on Microarchitecture",
-   "aliases": [
-    "MICRO"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Design Automation Conference",
-   "aliases": [
-    "DAC"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Design Automation and Test in Europe",
-   "aliases": [
-    "DATE"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Asia and South Pacific Design Automation Conference",
-   "aliases": [
-    "ASP-DAC"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Computer-Aided Design",
-   "aliases": [
-    "ICCAD"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Symposium on Physical Design",
-   "aliases": [
-    "ISPD"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Programming Language Design and Implementation",
-   "aliases": [
-    "PLDI"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Symposium on Principles of Programming Languages",
-   "aliases": [
-    "POPL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "OOPSLA",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "International Conference on Functional Programming",
-   "aliases": [
-    "ICFP"
-   ],
-   "judge": "race"
   },
   {
    "name": "International Conference on Software Engineering",
@@ -1129,13 +1000,6 @@
    "judge": "race"
   },
   {
-   "name": "ACM International Conference on the Foundations of Software Engineering",
-   "aliases": [
-    "ESEC/FSE"
-   ],
-   "judge": "heisenbug"
-  },
-  {
    "name": "International Conference on Automated Software Engineering",
    "aliases": [
     "ASE"
@@ -1143,24 +1007,36 @@
    "judge": "heisenbug"
   },
   {
-   "name": "International Conference on Software Engineering and Formal Methods",
+   "name": "ACM International Conference on the Foundations of Software Engineering",
    "aliases": [
-    "SEFM"
+    "FSE"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "International Conference on Software Reuse",
+   "name": "International Conference on Functional Programming",
    "aliases": [
-    "ICSR"
+    "ICFP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "International Conference on Logic Programming",
+   "aliases": [
+    "ICLP"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Software Product Line Conference",
+   "name": "History of Programming Languages Conference",
    "aliases": [
-    "SPLC"
+    "HOPL"
    ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Compiler Construction",
+   "aliases": [],
    "judge": "heisenbug"
   },
   {
@@ -1171,86 +1047,31 @@
    "judge": "heisenbug"
   },
   {
-   "name": "TOOLS conference series",
+   "name": "ETAPS",
    "aliases": [
-    "TOOLS"
+    "European Joint Conferences on Theory and Practice of Software",
+    "ETAPS International Joint Conferences on Theory and Practice of Software"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Pattern Languages of Programs",
+   "name": "European Symposium on Programming",
    "aliases": [
-    "PLoP"
+    "ESOP"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "EuroSTAR Conference",
+   "name": "Computer Aided Verification",
    "aliases": [
-    "EuroSTAR"
+    "CAV"
    ],
    "judge": "heisenbug"
-  },
-  {
-   "name": "Symposium on Theory of Computing",
-   "aliases": [
-    "STOC"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Symposium on Foundations of Computer Science",
-   "aliases": [
-    "FOCS"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Symposium on Discrete Algorithms",
-   "aliases": [
-    "SODA"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Symposium on Computational Geometry",
-   "aliases": [
-    "SoCG"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Symposium on Parallelism in Algorithms and Architectures",
-   "aliases": [
-    "SPAA"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Symposium on Principles of Distributed Computing",
-   "aliases": [
-    "PODC"
-   ],
-   "judge": "race"
   },
   {
    "name": "Symposium on Logic in Computer Science",
    "aliases": [
     "LICS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Symposium on Theoretical Aspects of Computer Science",
-   "aliases": [
-    "STACS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Colloquium on Automata, Languages and Programming",
-   "aliases": [
-    "ICALP"
    ],
    "judge": "heisenbug"
   },
@@ -1262,72 +1083,25 @@
    "judge": "heisenbug"
   },
   {
-   "name": "International Conference on Database Theory",
+   "name": "International Colloquium on Automata, Languages and Programming",
    "aliases": [
-    "ICDT"
+    "ICALP"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Innovations in Theoretical Computer Science",
+   "name": "Symposium on Theoretical Aspects of Computer Science",
    "aliases": [
-    "ITCS"
+    "STACS"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Computational Complexity Conference",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Computer Aided Verification",
+   "name": "Symposium on Discrete Algorithms",
    "aliases": [
-    "CAV"
+    "SODA"
    ],
    "judge": "race"
-  },
-  {
-   "name": "Conference on Automated Deduction",
-   "aliases": [
-    "CADE"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Joint Conference on Automated Reasoning",
-   "aliases": [
-    "IJCAR"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Logic for Programming, Artificial Intelligence and Reasoning",
-   "aliases": [
-    "LPAR"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Logic Programming",
-   "aliases": [
-    "ICLP"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ETAPS International Joint Conferences on Theory and Practice of Software",
-   "aliases": [
-    "ETAPS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "European Symposium on Programming",
-   "aliases": [
-    "ESOP"
-   ],
-   "judge": "heisenbug"
   },
   {
    "name": "European Symposium on Algorithms",
@@ -1344,9 +1118,16 @@
    "judge": "heisenbug"
   },
   {
-   "name": "International Symposium on Fundamentals of Computation Theory",
+   "name": "Computational Complexity Conference",
    "aliases": [
-    "FCT"
+    "CCC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symposium on Computational Geometry",
+   "aliases": [
+    "SoCG"
    ],
    "judge": "heisenbug"
   },
@@ -1358,16 +1139,9 @@
    "judge": "heisenbug"
   },
   {
-   "name": "International Symposium on Distributed Computing",
+   "name": "International Symposium on Symbolic and Algebraic Computation",
    "aliases": [
-    "DISC"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Symposium on Experimental Algorithms",
-   "aliases": [
-    "SEA"
+    "ISSAC"
    ],
    "judge": "heisenbug"
   },
@@ -1379,76 +1153,37 @@
    "judge": "heisenbug"
   },
   {
-   "name": "International Symposium on Symbolic and Algebraic Computation",
+   "name": "Symposium on Experimental Algorithms",
    "aliases": [
-    "ISSAC"
+    "SEA"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "ARITH Symposium on Computer Arithmetic",
+   "name": "Symposium on Principles of Distributed Computing",
    "aliases": [
-    "ARITH"
+    "PODC"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Selected Areas in Cryptography",
+   "name": "International Symposium on Distributed Computing",
    "aliases": [
-    "SAC conference"
+    "DISC"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Computability in Europe",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Conference on Implementation and Application of Automata",
+   "name": "Symposium on Parallelism in Algorithms and Architectures",
    "aliases": [
-    "CIAA"
+    "SPAA"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Descriptional Complexity of Formal Systems",
+   "name": "International Parallel and Distributed Processing Symposium",
    "aliases": [
-    "DCFS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Developments in Language Theory",
-   "aliases": [
-    "DLT"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Colloquium on Structural Information and Communication Complexity",
-   "aliases": [
-    "SIROCCO"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SWAT and WADS conferences",
-   "aliases": [
-    "SWAT",
-    "WADS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "RAMiCS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Dependable Systems and Networks",
-   "aliases": [
-    "DSN"
+    "IPDPS"
    ],
    "judge": "heisenbug"
   },
@@ -1460,23 +1195,16 @@
    "judge": "heisenbug"
   },
   {
+   "name": "International Conference on Dependable Systems and Networks",
+   "aliases": [
+    "DSN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
    "name": "International Symposium on Reliable Distributed Systems",
    "aliases": [
     "SRDS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Formal Techniques for Networked and Distributed Systems",
-   "aliases": [
-    "FORTE"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Parallel and Distributed Processing Symposium",
-   "aliases": [
-    "IPDPS"
    ],
    "judge": "heisenbug"
   },
@@ -1498,37 +1226,40 @@
    "judge": "heisenbug"
   },
   {
+   "name": "SIGMOD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Symposium on Principles of Database Systems",
+   "aliases": [
+    "PODS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Conference on Database Theory",
+   "aliases": [
+    "ICDT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
    "name": "International Conference on Mobile Computing and Networking",
    "aliases": [
     "MobiCom"
    ],
-   "judge": "race"
-  },
-  {
-   "name": "International Conference on Computer Communications",
-   "aliases": [
-    "INFOCOM"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "International Conference on Communications",
-   "aliases": [
-    "ICC"
-   ],
    "judge": "heisenbug"
   },
   {
-   "name": "Global Communications Conference",
-   "aliases": [
-    "GLOBECOM"
-   ],
+   "name": "MobileHCI",
+   "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Local Computer Networks Conference",
+   "name": "International Symposium on Wearable Computers",
    "aliases": [
-    "LCN"
+    "ISWC"
    ],
    "judge": "heisenbug"
   },
@@ -1540,223 +1271,24 @@
    "judge": "heisenbug"
   },
   {
-   "name": "MobileHCI",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ACM Symposium on User Interface Software and Technology",
+   "name": "IEEE Global Communications Conference",
    "aliases": [
-    "UIST"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "ACM/IEEE Virtual Reality International Conference",
-   "aliases": [
-    "IEEE VR"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Symposium on Wearable Computers",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Human–Robot Interaction",
-   "aliases": [
-    "HRI"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "New Interfaces for Musical Expression",
-   "aliases": [
-    "NIME"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Computer Music Conference",
-   "aliases": [
-    "ICMC"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Society for Music Information Retrieval",
-   "aliases": [
-    "ISMIR"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ACM Multimedia",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "IEEE Visualization",
-   "aliases": [
-    "IEEE VIS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "EuroVis",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Computer Graphics International",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Graphics Interface",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "GraphiCon",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FMX",
-   "aliases": [
-    "FMX (conference)"
+    "GlobeCom"
    ],
    "judge": "heisenbug"
   },
   {
    "name": "The Web Conference",
    "aliases": [
-    "International World Wide Web Conference",
-    "WWW Conference"
+    "WWW",
+    "World Wide Web Conference"
    ],
-   "judge": "race"
+   "judge": "leak"
   },
   {
-   "name": "ACM Conference on Recommender Systems",
+   "name": "International Semantic Web Conference",
    "aliases": [
-    "RecSys"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "ACM Conference on Hypertext and Social Media",
-   "aliases": [
-    "ACM Hypertext"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ACM Conference on Fairness, Accountability, and Transparency",
-   "aliases": [
-    "FAccT"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "AAAI/ACM Conference on AI, Ethics, and Society",
-   "aliases": [
-    "AIES"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on User Modeling, Adaptation, and Personalization",
-   "aliases": [
-    "UMAP"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Genetic and Evolutionary Computation Conference",
-   "aliases": [
-    "GECCO"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "IEEE Congress on Evolutionary Computation",
-   "aliases": [
-    "CEC"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "EvoStar",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Parallel Problem Solving from Nature",
-   "aliases": [
-    "PPSN"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Empirical Methods in Natural Language Processing",
-   "aliases": [
-    "EMNLP"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "International Conference on Language Resources and Evaluation",
-   "aliases": [
-    "LREC"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Computational Linguistics and Intelligent Text Processing",
-   "aliases": [
-    "CICLing"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Text, Speech and Dialogue",
-   "aliases": [
-    "TSD"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Document Analysis and Recognition",
-   "aliases": [
-    "ICDAR"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Pattern Recognition and Image Analysis",
-   "aliases": [
-    "IbPRIA"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ICPRAM",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Scandinavian Conference on Image Analysis",
-   "aliases": [
-    "SCIA"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Information Processing in Medical Imaging",
-   "aliases": [
-    "IPMI"
+    "ISWC"
    ],
    "judge": "heisenbug"
   },
@@ -1775,42 +1307,50 @@
    "judge": "heisenbug"
   },
   {
-   "name": "International Conference on Web Services",
+   "name": "ACM Conference on Recommender Systems",
    "aliases": [
-    "ICWS"
+    "RecSys"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ACM Conference on Fairness, Accountability, and Transparency",
+   "aliases": [
+    "FAccT"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "International Conference on Business Process Management",
+   "name": "AAAI/ACM Conference on AI, Ethics, and Society",
    "aliases": [
-    "BPM"
+    "AIES"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Internet Identity Workshop",
+   "name": "ACM Conference on Hypertext and Social Media",
    "aliases": [
-    "IIW"
+    "Hypertext"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Webist",
+   "name": "ACM Multimedia",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Symposium on Applied Computing",
+   "name": "ACM/IEEE Virtual Reality International Conference",
    "aliases": [
-    "SAC"
+    "IEEE VR",
+    "IEEE Virtual Reality"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Hawaii International Conference on System Sciences",
+   "name": "International Conference on User Modeling, Adaptation, and Personalization",
    "aliases": [
-    "HICSS"
+    "UMAP"
    ],
    "judge": "heisenbug"
   },
@@ -1829,156 +1369,9 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Australasian Conference on Information Systems",
+   "name": "Hawaii International Conference on System Sciences",
    "aliases": [
-    "ACIS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Information Systems Research in Scandinavia",
-   "aliases": [
-    "IRIS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Information Systems International Conference",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Information Systems Security and Privacy",
-   "aliases": [
-    "ICISSP"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Workshop on Information Technologies and Systems",
-   "aliases": [
-    "WITS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Workshop on Logic, Language, Information and Computation",
-   "aliases": [
-    "WoLLIC"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "World Multiconference on Systemics, Cybernetics and Informatics",
-   "aliases": [
-    "WMSCI"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "XLDB",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "BIOSTEC",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ICORES",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Bioinformatics",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Intelligent Systems for Molecular Biology",
-   "aliases": [
-    "ISMB"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Research in Computational Molecular Biology",
-   "aliases": [
-    "RECOMB"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Pacific Symposium on Biocomputing",
-   "aliases": [
-    "PSB"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "European Conference on Computational Biology",
-   "aliases": [
-    "ECCB"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ISCB Africa ASBCB Conference on Bioinformatics",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Computer Applications and Quantitative Methods in Archaeology",
-   "aliases": [
-    "CAA"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Digital Humanities conference",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Big Data and Smart Computing",
-   "aliases": [
-    "BigComp"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Computer and Information Technology",
-   "aliases": [
-    "ICCIT"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "International Conference on Advances in ICT for Emerging Regions",
-   "aliases": [
-    "ICTer"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MICAI",
-   "aliases": [
-    "Mexican International Conference on Artificial Intelligence"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Grace Hopper Celebration of Women in Computing",
-   "aliases": [
-    "Grace Hopper Celebration"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Richard Tapia Celebration of Diversity in Computing",
-   "aliases": [
-    "Tapia Conference"
+    "HICSS"
    ],
    "judge": "heisenbug"
   },
@@ -1990,6 +1383,21 @@
    "judge": "race"
   },
   {
+   "name": "Grace Hopper Celebration of Women in Computing",
+   "aliases": [
+    "Grace Hopper Celebration",
+    "GHC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Richard Tapia Celebration of Diversity in Computing",
+   "aliases": [
+    "Tapia Conference"
+   ],
+   "judge": "heisenbug"
+  },
+  {
    "name": "Federated Computing Research Conference",
    "aliases": [
     "FCRC"
@@ -1997,54 +1405,274 @@
    "judge": "heisenbug"
   },
   {
-   "name": "BattleHack",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Bled eConference",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "BlogHer",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "BloggerCon",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "C4",
+   "name": "International Conference on Language Resources and Evaluation",
    "aliases": [
-    "C4 (conference)"
+    "LREC"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Campus Party",
+   "name": "Text, Speech and Dialogue",
+   "aliases": [
+    "TSD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symposium on Geometry Processing",
+   "aliases": [
+    "SGP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Graphics Interface",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computer Graphics International",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GraphiCon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IEEE Visualization",
+   "aliases": [
+    "IEEE VIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Computer Music Conference",
+   "aliases": [
+    "ICMC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "New Interfaces for Musical Expression",
+   "aliases": [
+    "NIME"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Society for Music Information Retrieval",
+   "aliases": [
+    "ISMIR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intelligent Systems for Molecular Biology",
+   "aliases": [
+    "ISMB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pacific Symposium on Biocomputing",
+   "aliases": [
+    "PSB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Research in Computational Molecular Biology",
+   "aliases": [
+    "RECOMB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pattern Languages of Programs",
+   "aliases": [
+    "PLoP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Identity Workshop",
+   "aliases": [
+    "IIW"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scandinavian Conference on Image Analysis",
+   "aliases": [
+    "SCIA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Conference on Artificial General Intelligence",
+   "aliases": [
+    "AGI Conference"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deep Learning Indaba",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CogX Festival",
+   "aliases": [
+    "CogX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "World Artificial Intelligence Conference",
+   "aliases": [
+    "WAIC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ITU AI for Good",
+   "aliases": [
+    "AI for Good"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google I/O",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Worldwide Developers Conference",
+   "aliases": [
+    "WWDC"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Build",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Microsoft Ignite",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft Inspire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Professional Developers Conference",
+   "aliases": [
+    "PDC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MIX",
+   "aliases": [
+    "Microsoft MIX",
+    "MIX (Microsoft)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Hardware Engineering Conference",
+   "aliases": [
+    "WinHEC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VMworld",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JavaOne",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lotusphere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Novell BrainShare",
+   "aliases": [
+    "BrainShare"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intel Developer Forum",
+   "aliases": [
+    "IDF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Facebook F8",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Code Camp",
+   "name": "SCO Forum",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "DEMO conference",
+   "name": "Interop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seybold Seminars",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unix Expo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "West Coast Computer Faire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Joint Computer Conference",
    "aliases": [
-    "DEMO"
+    "Fall Joint Computer Conference"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Developer! Developer! Developer!",
+   "name": "Macoun Developers Conference",
    "aliases": [
-    "DDD"
+    "Macoun"
    ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MacHack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KansasFest",
+   "aliases": [],
    "judge": "heisenbug"
   },
   {
@@ -2058,100 +1686,9 @@
    "judge": "race"
   },
   {
-   "name": "Dublin Tech Summit",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Eyeo Festival",
-   "aliases": [
-    "Eyeo"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Foo Camp",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "HackMIT",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "HackTX",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "IndieWebCamp",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MuseWeb",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Northern Voice",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Over the Air",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Random Hacks of Kindness",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "re:publica",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "RecentChangesCamp",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Rewired State",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
    "name": "SQLBits",
    "aliases": [],
    "judge": "heisenbug"
-  },
-  {
-   "name": "South by Southwest",
-   "aliases": [
-    "SXSW"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "SXSW V2V",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Tech Field Day",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Web 2.0 Summit",
-   "aliases": [
-    "Web 2.0 Conference"
-   ],
-   "judge": "race"
   },
   {
    "name": "Web Summit",
@@ -2164,26 +1701,1037 @@
    "judge": "heisenbug"
   },
   {
-   "name": "WikiConference North America",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
    "name": "Wikimania",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "World Internet Conference",
+   "name": "WikiConference North America",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "XOXO",
+   "name": "Re:publica",
    "aliases": [
-    "XOXO (festival)"
+    "republica"
    ],
    "judge": "heisenbug"
+  },
+  {
+   "name": "South by Southwest",
+   "aliases": [
+    "SXSW"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Campus Party",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Code Camp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Foo Camp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IndieWebCamp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RecentChangesCamp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tech Field Day",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Storage Networking World",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Over the Air",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rewired State",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eyeo Festival",
+   "aliases": [
+    "eyeo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMX",
+   "aliases": [
+    "FMX (conference)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEMO conference",
+   "aliases": [
+    "DEMO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GameSoundCon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Games, Learning & Society Conference",
+   "aliases": [
+    "GLS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dublin Tech Summit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bled eConference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BloggerCon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Northern Voice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EuroSTAR Conference",
+   "aliases": [
+    "EuroSTAR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Web 2.0 Summit",
+   "aliases": [
+    "Web 2.0 Expo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MuseWeb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C4",
+   "aliases": [
+    "C4 conference",
+    "C4 (conference)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Developer! Developer! Developer!",
+   "aliases": [
+    "DDD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kinnernet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICAART",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BIOSTEC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CHI",
+   "aliases": [
+    "ACM CHI",
+    "Conference on Human Factors in Computing Systems"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CVPR",
+   "aliases": [
+    "Conference on Computer Vision and Pattern Recognition",
+    "Computer Vision and Pattern Recognition"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ICML",
+   "aliases": [
+    "International Conference on Machine Learning"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ICLR",
+   "aliases": [
+    "International Conference on Learning Representations"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AAAI",
+   "aliases": [
+    "AAAI Conference on Artificial Intelligence",
+    "AAAI/IAAI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IJCAI",
+   "aliases": [
+    "International Joint Conference on Artificial Intelligence"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ICCV",
+   "aliases": [
+    "International Conference on Computer Vision"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ECCV",
+   "aliases": [
+    "European Conference on Computer Vision"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ACL",
+   "aliases": [
+    "Association for Computational Linguistics annual meeting",
+    "Association for Computational Linguistics"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EMNLP",
+   "aliases": [
+    "Empirical Methods in Natural Language Processing"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "KDD",
+   "aliases": [
+    "ACM SIGKDD Conference",
+    "SIGKDD"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ICSE",
+   "aliases": [
+    "International Conference on Software Engineering"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ASPLOS",
+   "aliases": [
+    "Architectural Support for Programming Languages and Operating Systems"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISCA",
+   "aliases": [
+    "International Symposium on Computer Architecture"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MICRO",
+   "aliases": [
+    "International Symposium on Microarchitecture"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HPCA",
+   "aliases": [
+    "High-Performance Computer Architecture"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EuroSys",
+   "aliases": [
+    "European Conference on Computer Systems"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FAST",
+   "aliases": [
+    "USENIX Conference on File and Storage Technologies",
+    "USENIX FAST",
+    "File and Storage Technologies"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HotOS",
+   "aliases": [
+    "Workshop on Hot Topics in Operating Systems"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HotNets",
+   "aliases": [
+    "Workshop on Hot Topics in Networks"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HotCloud",
+   "aliases": [
+    "Workshop on Hot Topics in Cloud Computing"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HotStorage",
+   "aliases": [
+    "Workshop on Hot Topics in Storage and File Systems"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISSCC",
+   "aliases": [
+    "International Solid-State Circuits Conference"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DAC",
+   "aliases": [
+    "Design Automation Conference"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ICCAD",
+   "aliases": [
+    "International Conference on Computer-Aided Design"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DATE",
+   "aliases": [
+    "Design, Automation and Test in Europe"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FPGA",
+   "aliases": [
+    "International Symposium on Field-Programmable Gate Arrays",
+    "ACM/SIGDA FPGA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FOCS",
+   "aliases": [
+    "Symposium on Foundations of Computer Science",
+    "Foundations of Computer Science"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ICALP",
+   "aliases": [
+    "International Colloquium on Automata, Languages and Programming"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LICS",
+   "aliases": [
+    "Logic in Computer Science"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CONCUR",
+   "aliases": [
+    "International Conference on Concurrency Theory"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COLT",
+   "aliases": [
+    "Conference on Learning Theory"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AISTATS",
+   "aliases": [
+    "International Conference on Artificial Intelligence and Statistics"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ICASSP",
+   "aliases": [
+    "International Conference on Acoustics, Speech and Signal Processing"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "INTERSPEECH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MICCAI",
+   "aliases": [
+    "Medical Image Computing and Computer Assisted Intervention"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IEEE Symposium on Security and Privacy",
+   "aliases": [
+    "IEEE S&P",
+    "Oakland"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CRYPTO",
+   "aliases": [
+    "International Cryptology Conference"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EUROCRYPT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ESORICS",
+   "aliases": [
+    "European Symposium on Research in Computer Security"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACSAC",
+   "aliases": [
+    "Annual Computer Security Applications Conference"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "INFOCOM",
+   "aliases": [
+    "IEEE INFOCOM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GLOBECOM",
+   "aliases": [
+    "IEEE Global Communications Conference",
+    "IEEE GLOBECOM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MobiCom",
+   "aliases": [
+    "ACM MobiCom"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Internet Measurement Conference",
+   "aliases": [
+    "IMC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IPDPS",
+   "aliases": [
+    "International Parallel and Distributed Processing Symposium"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISC High Performance",
+   "aliases": [
+    "ISC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HPDC",
+   "aliases": [
+    "High-Performance Parallel and Distributed Computing"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECOOP",
+   "aliases": [
+    "European Conference on Object-Oriented Programming"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MoDELS",
+   "aliases": [
+    "ACM/IEEE International Conference on Model Driven Engineering Languages and Systems"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISSTA",
+   "aliases": [
+    "International Symposium on Software Testing and Analysis"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSR",
+   "aliases": [
+    "Mining Software Repositories"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ESEC/SIGSOFT FSE",
+   "aliases": [
+    "ESEC/FSE",
+    "FSE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ASE",
+   "aliases": [
+    "Automated Software Engineering conference",
+    "Automated Software Engineering"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EuroPLoP",
+   "aliases": [
+    "European Conference on Pattern Languages of Programs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSCW",
+   "aliases": [
+    "Computer-Supported Cooperative Work"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ECSCW",
+   "aliases": [
+    "European Conference on Computer-Supported Cooperative Work"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACM Multimedia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ISMAR",
+   "aliases": [
+    "International Symposium on Mixed and Augmented Reality"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IEEE Visualization",
+   "aliases": [
+    "IEEE VIS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CIDR",
+   "aliases": [
+    "Conference on Innovative Data Systems Research"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ICDE",
+   "aliases": [
+    "International Conference on Data Engineering"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CIKM",
+   "aliases": [
+    "Conference on Information and Knowledge Management"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GECCO",
+   "aliases": [
+    "Genetic and Evolutionary Computation Conference"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HICSS",
+   "aliases": [
+    "Hawaii International Conference on System Sciences"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COMPCON",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AFIPS National Computer Conference",
+   "aliases": [
+    "NCC",
+    "National Computer Conference"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Koli Calling",
+   "aliases": [
+    "Koli Calling International Conference on Computing Education Research"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Allerton",
+   "aliases": [
+    "Allerton Conference"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LISA",
+   "aliases": [
+    "Large Installation System Administration Conference",
+    "Large Installation System Administration"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "COLING",
+   "aliases": [
+    "International Conference on Computational Linguistics"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ECML/PKDD",
+   "aliases": [
+    "European Conference on Machine Learning and Principles and Practice of Knowledge Discovery",
+    "ECML PKDD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DSN",
+   "aliases": [
+    "Dependable Systems and Networks"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MobiSys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MobiHoc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NDSS",
+   "aliases": [
+    "Network and Distributed System Security Symposium"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NSDI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NeurIPS",
+   "aliases": [
+    "NIPS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NIME",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NOSSDAV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OFC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OOPSLA",
+   "aliases": [
+    "OOPSLA Companion",
+    "OOPSLA Addendum"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OSDI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Onward!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PerCom",
+   "aliases": [
+    "PerCom Workshops"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PLDI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PODC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "POPL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PPoPP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pacific Symposium on Biocomputing",
+   "aliases": [
+    "PSB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PEARC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RAID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RECOMB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RecSys",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Robotics: Science and Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RTSS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SC",
+   "aliases": [
+    "Supercomputing"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGCOMM",
+   "aliases": [
+    "SIGCOMM Posters and Demos"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SIGCSE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SIGDIAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIGGRAPH Asia",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGIR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SIGMETRICS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SIGMOD Conference",
+   "aliases": [
+    "SIGMOD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SIGSOFT FSE",
+   "aliases": [
+    "ESEC/FSE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SIGSPATIAL/GIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIGUCCS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SODA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SOSP",
+   "aliases": [
+    "Symposium on Operating Systems Principles"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SPAA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STOC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SciPy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SenSys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SoCC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SoCG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TEI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UAI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UIST",
+   "aliases": [
+    "UIST (Adjunct Volume)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UbiComp",
+   "aliases": [
+    "UbiComp/ISWC Adjunct"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "USENIX Security Symposium",
+   "aliases": [
+    "USENIX Security"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "USENIX Summer",
+   "aliases": [
+    "USENIX ATC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VEE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VLDB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VLSI Circuits",
+   "aliases": [
+    "VLSI Symposium"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WACV",
+   "aliases": [
+    "WACV (Workshops)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WSDM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WWW",
+   "aliases": [
+    "WWW (Companion Volume)",
+    "The Web Conference"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "S&P",
+   "aliases": [
+    "IEEE Symposium on Security and Privacy",
+    "IEEE S&P",
+    "Oakland",
+    "S&amp;P"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LinuxCon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kernel Summit",
+   "aliases": [
+    "Maintainer Summit",
+    "Maintainers Summit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Linux Plumbers Conference",
+   "aliases": [
+    "Plumbers Conference"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ottawa Linux Symposium",
+   "aliases": [
+    "Linux Symposium"
+   ],
+   "judge": "race"
   }
  ]
 }

@@ -15,9 +15,9 @@
    "evidence": "Alibre Design (Wikipedia Category:3D graphics software (article titles))"
   },
   {
-   "name": "ArchiCAD",
+   "name": "Archicad",
    "aliases": [
-    "Archicad"
+    "ArchiCAD"
    ],
    "judge": "leak",
    "evidence": "Archicad (Wikipedia Category:3D graphics software (article titles))"
@@ -35,14 +35,6 @@
    "evidence": "AutoCAD Architecture (Wikipedia Category:3D graphics software (article titles))"
   },
   {
-   "name": "Autodesk 123D",
-   "aliases": [
-    "123D Design"
-   ],
-   "judge": "race",
-   "evidence": "Autodesk 123D (Wikipedia Category:3D graphics software (article titles))"
-  },
-  {
    "name": "BricsCAD",
    "aliases": [],
    "judge": "leak",
@@ -54,12 +46,14 @@
     "C3D",
     "Russian Geometric Kernel"
    ],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "C3D Toolkit (Wikipedia Category:3D graphics software (article titles))"
   },
   {
    "name": "Cadwork",
-   "aliases": [],
+   "aliases": [
+    "Cadwork Engineer"
+   ],
    "judge": "race",
    "evidence": "Cadwork (Wikipedia Category:3D graphics software (article titles))"
   },
@@ -84,7 +78,8 @@
   {
    "name": "Form-Z",
    "aliases": [
-    "formZ"
+    "formZ",
+    "form•Z"
    ],
    "judge": "race",
    "evidence": "Form-Z (Wikipedia Category:3D graphics software (article titles))"
@@ -113,7 +108,8 @@
    "name": "Open Cascade Technology",
    "aliases": [
     "OpenCASCADE",
-    "OCCT"
+    "OCCT",
+    "Open CASCADE"
    ],
    "judge": "race",
    "evidence": "Open Cascade Technology (Wikipedia Category:3D graphics software (article titles))"
@@ -127,7 +123,8 @@
   {
    "name": "Rhinoceros 3D",
    "aliases": [
-    "Rhino"
+    "Rhino",
+    "Rhinoceros"
    ],
    "judge": "leak",
    "evidence": "Rhinoceros 3D (Wikipedia Category:3D graphics software (article titles))"
@@ -157,12 +154,6 @@
    "evidence": "SketchUp (Wikipedia Category:3D graphics software (article titles))"
   },
   {
-   "name": "SolidThinking",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "SolidThinking (Wikipedia Category:3D graphics software (article titles))"
-  },
-  {
    "name": "SolidWorks",
    "aliases": [],
    "judge": "off-by-one",
@@ -170,25 +161,234 @@
   },
   {
    "name": "SpaceClaim",
-   "aliases": [],
+   "aliases": [
+    "SpaceClaim Engineer"
+   ],
    "judge": "race",
    "evidence": "SpaceClaim (Wikipedia Category:3D graphics software (article titles))"
   },
   {
    "name": "Tinkercad",
    "aliases": [],
-   "judge": "npe",
+   "judge": "leak",
    "evidence": "Tinkercad (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "BRL-CAD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BRL-CAD by United States Army Research Laboratory (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "ABViewer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ABViewer by CADSoftTools (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "Allplan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Allplan by Allplan GmbH (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "Autodesk Inventor",
+   "aliases": [
+    "Inventor"
+   ],
+   "judge": "npe",
+   "evidence": "Autodesk Inventor (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "Autodesk Fusion",
+   "aliases": [
+    "Fusion 360",
+    "Fusion"
+   ],
+   "judge": "npe",
+   "evidence": "WireFusion (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "Caddie Professional",
+   "aliases": [
+    "Caddie"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Caddie Professional by Advanced Computer Solutions (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "CATIA",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CATIA by Dassault Systèmes (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "Creo",
+   "aliases": [
+    "Pro/ENGINEER",
+    "Pro/E"
+   ],
+   "judge": "leak",
+   "evidence": "Creo Elements/View (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "DataCAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DataCAD by DATACAD LLC (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "Digital Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital Project by Gehry Technologies (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "FINE MEP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FINE MEP by 4M (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "FreeCAD",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "FreeCAD (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "IntelliCAD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IntelliCAD by IntelliCAD Technology Consortium (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "IRONCAD",
+   "aliases": [
+    "IronCAD"
+   ],
+   "judge": "race",
+   "evidence": "IRONCAD by IronCAD LLC (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "KeyCreator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KeyCreator by Kubotek (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "LibreCAD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LibreCAD (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "MicroStation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MicroStation by Bentley Systems (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "NX",
+   "aliases": [
+    "Siemens NX",
+    "Unigraphics"
+   ],
+   "judge": "leak",
+   "evidence": "NX by Siemens Digital Industries Software (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "Onshape",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Onshape by PTC (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "OrthoGraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OrthoGraph (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "PowerCADD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PowerCADD by Engineered Software (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "QCAD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "QCAD by Ribbon Soft (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "Autodesk Revit",
+   "aliases": [
+    "Revit"
+   ],
+   "judge": "npe",
+   "evidence": "Autodesk Revit (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "Solid Edge",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Solid Edge by Siemens Digital Industries Software (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "SolveSpace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SolveSpace by Jonathan Westhues (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "Tekla Structures",
+   "aliases": [
+    "Tekla"
+   ],
+   "judge": "race",
+   "evidence": "Tekla Structures by Trimble (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "T-FLEX CAD",
+   "aliases": [
+    "TFLEX CAD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "T-FLEX CAD by Top Systems Ltd. (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "TurboCAD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TurboCAD by IMSI/Design, LLC (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "VariCAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VariCAD by VariCAD (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "VisualARQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VisualARQ by Asuni CAD S.A. (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  {
+   "name": "ZWCAD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ZWCAD by ZWSOFT (Wikipedia page: Comparison of computer-aided design software (list entries))"
   }
  ],
  "womm_candidates": [
-  "Open Cascade Technology",
-  "ACIS",
-  "OpenSCAD"
+  "SolveSpace",
+  "OpenSCAD",
+  "BRL-CAD"
  ],
  "bitflip_candidates": [
   "Romulus",
-  "Cobalt",
-  "MPDS4"
+  "ShapeManager",
+  "MEDUSA4"
  ]
 }

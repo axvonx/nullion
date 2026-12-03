@@ -510,13 +510,68 @@ Bit Flip:
 | search | done | 2 |
 | report | running |  |
 
+## payment-system
+_Name a payment system_
+
+Works on my machine:
+- [ ] Adyen
+- [ ] Klarna
+- [ ] Paytm
+- [ ] Braintree
+- [ ] Razorpay
+- [ ] M-Pesa
+- [ ] Mondex
+- [ ] Interledger
+- [ ] CyberCash
+- [ ] DigiCash
+- [ ] Hawala
+- [ ] WebMoney
+- [ ] other: 
+
+Bit Flip:
+- [ ] Viaklix
+- [ ] Plug'n Pay
+- [ ] Netaxept
+- [ ] Skipjack
+- [ ] Pac-Net Raven
+- [ ] CashToCode
+- [ ] Zimswitch
+- [ ] BASE24
+- [ ] Zolotaya Korona
+- [ ] Peppercoin
+- [ ] Beenz.com
+- [ ] Osaifu-Keitai
+- [ ] Lingnan Pass
+- [ ] Universal Air Travel Plan
+- [ ] MintChip
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 14 |
+| harvest | done | 2 |
+| filter | done | 111 |
+| compare | done | 0 |
+| escalate | done | 73 |
+| merge | done | 16 |
+| aliases | done | 115 |
+| recall | done | 48 |
+| links | done | 0 |
+| precision | done | 8 |
+| search | done | 0 |
+| report | running |  |
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-12-02 23:46 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-03 00:36 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/payment-system.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -528,7 +583,7 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 526, pass B kept 526 of 2242 harvested lines |
 | obvious coverage | PASS | 30/30 obvious answers accepted; skipped: ACH (its names match 2 different answers) |
-| head recall | PASS | head 37/46 well-known probe answers playable (80%, bar 75% for claude-sonnet-5-5); all depths 63/82 (77%); 16 Inbox-only, 3 added to the Inbox; misses: JCB, Carte Bancaire, Troy, Zengin, CNAPS, RTP, SEPA Instant, PromptPay, Kill Bill, Open Payments, Octopus, First Virtual ... (design/recall/payment-system-probe.md) |
+| head recall | PASS | head 28/31 well-known probe answers playable (90%, bar 80% for claude-sonnet-5-5); all depths 63/82 (77%); 19 Inbox-only, 0 added to the Inbox; misses: JCB, Maestro, Carte Bancaire, Troy, Zengin, CNAPS, RTP, SEPA Instant, PromptPay, e-CNY, 2Checkout, Kill Bill ... (design/recall/payment-system-probe.md) |
 | link coverage | WARN | 138/406 answers have an article (0 found now) (34%); score.py looks up the rest itself |
 | precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
 | answer count | PASS | 406 tiered answers (roadmap admission test: at least 40) |
@@ -617,8 +672,8 @@ Bit Flip:
 | escalate | done | 73 |
 | merge | done | 16 |
 | aliases | done | 115 |
-| recall | done | 48 |
+| recall | done | 10 |
 | links | done | 0 |
-| precision | done | 8 |
+| precision | done | 0 |
 | search | done | 0 |
 | report | running |  |

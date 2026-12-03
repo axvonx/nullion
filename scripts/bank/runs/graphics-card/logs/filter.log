@@ -48,3 +48,91 @@ stderr: usage: 13334 in, 7073 out
 "womm_candidates": ["Voodoo2","RIVA TNT","ATI Rage"],
 "bitflip_candidates": ["Cromemco Dazzler","PC Weasel 2000","IBM 8514/A"]}}}
 stderr: usage: 13356 in, 11920 out
+--- gemini via claude:claude-sonnet-5-5 call, 28s, exit 0, prompt 7292 chars, stdout 7785 chars
+judge":"race","src":true},
+{"name":"Quadro P","aliases":["Quadro P2000","Quadro P4000","Quadro P6000"],"judge":"race","src":true},
+{"name":"Quadro GP100","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Quadro GV100","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Quadro RTX","aliases":["Quadro RTX 8000","Quadro RTX 6000","Quadro RTX 4000"],"judge":"leak","src":true},
+{"name":"Quadro VX 200","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Quadro CX","aliases":[],"judge":"heisenbug","src":true},
+{"name":"RTX A6000","aliases":["RTX A5000","RTX A4000","RTX A2000"],"judge":"leak","src":true},
+{"name":"RTX Ada Generation","aliases":["RTX 6000 Ada Generation","RTX 5000 Ada Generation"],"judge":"race","src":true},
+{"name":"RTX PRO Blackwell","aliases":["RTX PRO 6000 Blackwell","RTX PRO 6000"],"judge":"race","src":true},
+{"name":"NVIDIA T1000","aliases":["NVIDIA T400","NVIDIA T600"],"judge":"heisenbug","src":true},
+{"name":"GRID","aliases":["GRID K520","GRID K2","GRID K1","Nvidia GRID"],"judge":"race","src":true},
+{"name":"Tesla","aliases":["Nvidia Tesla"],"judge":"npe","src":true},
+{"name":"A10G","aliases":[],"judge":"race","src":true},
+{"name":"Tegra","aliases":["Nvidia Tegra"],"judge":"leak","src":true},
+{"name":"RSX","aliases":["RSX Reality Synthesizer"],"judge":"race","src":true},
+{"name":"XGPU","aliases":["Xbox XGPU"],"judge":"heisenbug","src":true}
+],
+"womm_candidates":["Riva TNT","NV1","GeForce FX"],
+"bitflip_candidates":["STG-2000","Quadro Plex","RSX"]}}}
+stderr: usage: 21413 in, 5221 out
+--- haiku call, 33s, exit 0, prompt 36116 chars, stdout 9664 chars
+me":"Quadro T Mobile","aliases":["Quadro T2000 Mobile","Quadro T1000 Mobile","Quadro T500 Mobile"],"judge":"heisenbug","src":true},
+{"name":"RTX A6000","aliases":["RTX A5000","RTX A4000","RTX A2000","RTX A5500","RTX A4500"],"judge":"leak","src":true},
+{"name":"RTX A Mobile","aliases":["RTX A3000 Mobile","RTX A5000 Mobile"],"judge":"heisenbug","src":true},
+{"name":"RTX Ada Generation","aliases":["RTX 6000 Ada Generation","RTX 5000 Ada Generation","RTX 4000 Ada Generation","RTX 4000 SFF Ada Generation","RTX 5880 Ada Generation"],"judge":"race","src":true},
+{"name":"RTX Mobile Ada Generation","aliases":["RTX 5000 Mobile Ada Generation"],"judge":"heisenbug","src":true},
+{"name":"RTX PRO Blackwell","aliases":["RTX PRO 6000 Blackwell Workstation Edition","RTX PRO 6000 Blackwell","RTX PRO 5000 Blackwell"],"judge":"race","src":true},
+{"name":"RTX PRO Blackwell Mobile","aliases":["RTX PRO 5000 Blackwell Mobile"],"judge":"heisenbug","src":true},
+{"name":"GRID","aliases":["NVIDIA GRID","GRID K1","GRID K2","GRID K340","GRID K520"],"judge":"race","src":true},
+{"name":"Tesla","aliases":["NVIDIA Tesla"],"judge":"leak","src":true},
+{"name":"NVIDIA A10G","aliases":["A10G"],"judge":"heisenbug","src":true},
+{"name":"NVIDIA XGPU","aliases":["XGPU","Xbox XGPU"],"judge":"heisenbug","src":true},
+{"name":"RSX Reality Synthesizer","aliases":["RSX"],"judge":"race","src":true}
+],
+"womm_candidates":["Riva TNT","GeForce 256","Quadro FX"],
+"bitflip_candidates":["NVIDIA NV1","Quadro VX 200","GeForce PCX"]}
+stderr: usage: 21391 in, 6187 out
+--- gemini via claude:claude-sonnet-5-5 call, 43s, exit 0, prompt 7292 chars, stdout 11666 chars
+r"],"judge":"heisenbug","src":true},
+{"name":"VDM-1","aliases":[],"judge":"heisenbug","src":true},
+{"name":"MicroAngelo","aliases":[],"judge":"heisenbug","src":true},
+{"name":"IrisVision","aliases":[],"judge":"heisenbug","src":true},
+{"name":"NeXTdimension","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Sup'R'Terminal","aliases":[],"judge":"heisenbug","src":true},
+{"name":"RealMagic","aliases":[],"judge":"heisenbug","src":true},
+{"name":"InfiniteReality","aliases":["SGI InfiniteReality"],"judge":"heisenbug","src":true},
+{"name":"RealityEngine","aliases":["SGI RealityEngine"],"judge":"heisenbug","src":true},
+{"name":"SGI IMPACT","aliases":["IMPACT"],"judge":"heisenbug","src":true},
+{"name":"SGI VPro","aliases":["VPro"],"judge":"heisenbug","src":true},
+{"name":"Visualize EG","aliases":[],"judge":"heisenbug","src":true},
+{"name":"ULTRAY2000","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Elan Graphics","aliases":[],"judge":"heisenbug","src":true},
+{"name":"QXL","aliases":[],"judge":"race","src":true},
+{"name":"Bochs VBE adapter","aliases":["bochs"],"judge":"heisenbug","src":true},
+{"name":"virtio-gpu","aliases":["virtio"],"judge":"race","src":true},
+{"name":"VMware SVGA II","aliases":["vmwgfx","VMware SVGA"],"judge":"race","src":true},
+{"name":"Cirrus Logic GD5446","aliases":["cirrus-qemu","Cirrus Logic"],"judge":"race","src":true}
+],
+"womm_candidates":["Voodoo2","RIVA TNT","S3 ViRGE"],
+"bitflip_candidates":["Cromemco Dazzler","IBM 8514/A","Bochs VBE adapter"]}}}
+stderr: usage: 12220 in, 7977 out
+--- haiku call, 56s, exit 0, prompt 21772 chars, stdout 11457 chars
+dge":"heisenbug","src":true},{"name":"InfiniteReality","aliases":["SGI InfiniteReality"],"judge":"heisenbug","src":true},{"name":"RealityEngine","aliases":["SGI RealityEngine"],"judge":"heisenbug","src":true},{"name":"SGI VPro","aliases":["VPro"],"judge":"heisenbug","src":true},{"name":"IMPACT (computer graphics)","aliases":["SGI IMPACT"],"judge":"heisenbug","src":true},{"name":"Elan Graphics","aliases":["Sun Elan"],"judge":"heisenbug","src":true},{"name":"Inmos G364","aliases":["Inmos G364 framebuffer"],"judge":"heisenbug","src":true},{"name":"TMS34010","aliases":[],"judge":"heisenbug","src":true},{"name":"TMS9918","aliases":["TMS9918A"],"judge":"heisenbug","src":true},{"name":"ANTIC","aliases":[],"judge":"heisenbug","src":true},{"name":"MOS Technology VIC-II","aliases":["VIC-II"],"judge":"race","src":true},{"name":"Amiga Original Chip Set","aliases":["OCS"],"judge":"race","src":true},{"name":"Amiga Enhanced Chip Set","aliases":["ECS"],"judge":"race","src":true},{"name":"Amiga Advanced Graphics Architecture","aliases":["AGA"],"judge":"race","src":true},{"name":"NEC μPD7220","aliases":["uPD7220"],"judge":"heisenbug","src":true},{"name":"Yamaha V9938","aliases":["V9938"],"judge":"heisenbug","src":true},{"name":"Motorola 6845","aliases":["MC6845"],"judge":"heisenbug","src":true},{"name":"PC Weasel 2000","aliases":[],"judge":"heisenbug","src":true}],"womm_candidates":["S3 ViRGE","Matrox Parhelia","ATI Rage"],"bitflip_candidates":["IBM 8514/A","Cromemco Dazzler","NeXTdimension"]}
+stderr: usage: 12198 in, 10347 out
+--- haiku call, 29s, exit 0, prompt 29002 chars, stdout 6021 chars
+","aliases":["AMD FireStream"],"judge":"heisenbug","src":true},{"name":"Radeon Sky","aliases":["Radeon Sky 900"],"judge":"heisenbug","src":true},{"name":"Radeon Pro","aliases":["Radeon Pro WX","Radeon Pro W6000"],"judge":"race","src":true},{"name":"Radeon Instinct","aliases":["AMD Instinct"],"judge":"leak","src":true},{"name":"Intel i740","aliases":["i740","Intel740"],"judge":"leak","src":true},{"name":"Intel i752","aliases":["i752"],"judge":"heisenbug","src":true},{"name":"Intel Extreme Graphics","aliases":["Extreme Graphics 2"],"judge":"race","src":true},{"name":"Intel GMA","aliases":["Graphics Media Accelerator","GMA 950","GMA 3150","GMA X3100","GMA X4500","GMA 500","GMA 600","GMA 3600"],"judge":"leak","src":true},{"name":"Intel HD Graphics","aliases":["HD Graphics 4000","HD Graphics 4600","HD Graphics 5500"],"judge":"npe","src":true},{"name":"Intel UHD Graphics","aliases":["UHD Graphics 770","UHD Graphics 630"],"judge":"npe","src":true},{"name":"Intel Iris Graphics","aliases":["Iris Pro Graphics","Iris Graphics 5100","Iris Pro Graphics 5200"],"judge":"leak","src":true},{"name":"Iris Xe","aliases":["Iris Xe Graphics","Iris Xe Pod"],"judge":"leak","src":true},{"name":"Mali","aliases":["ARM Mali"],"judge":"leak","src":true},{"name":"Riva","aliases":["NVIDIA Riva"],"judge":"leak","src":true},{"name":"S3 ViRGE","aliases":["ViRGE"],"judge":"leak","src":true}],"womm_candidates":["ATI Rage","Intel i740","Radeon 9700 Pro"],"bitflip_candidates":["Mach 8","ATI Wonder","Radeon Sky"]}
+stderr: usage: 16756 in, 5015 out
+--- gemini via claude:claude-sonnet-5-5 call, 36s, exit 0, prompt 7292 chars, stdout 8533 chars
+MA 3150"], "judge": "heisenbug", "src": true},
+{"name": "GMA X3000", "aliases": ["GMA X3100", "GMA X3500"], "judge": "heisenbug", "src": true},
+{"name": "GMA X4500", "aliases": ["GMA X4500HD", "GMA 4500", "GMA 4500MHD"], "judge": "heisenbug", "src": true},
+{"name": "GMA 500", "aliases": ["GMA 600"], "judge": "race", "src": true},
+{"name": "GMA 3600", "aliases": ["GMA 3650"], "judge": "heisenbug", "src": true},
+{"name": "Intel HD Graphics", "aliases": ["HD Graphics 4000", "HD Graphics 4600", "HD Graphics 5500"], "judge": "npe", "src": true},
+{"name": "Intel Iris Graphics", "aliases": ["Iris Graphics 5100", "Iris Graphics 6100", "Intel Iris"], "judge": "leak", "src": true},
+{"name": "Iris Pro Graphics", "aliases": ["Iris Pro Graphics 5200", "Iris Pro Graphics 6200", "Iris Pro Graphics P6300"], "judge": "race", "src": true},
+{"name": "Iris Xe Graphics", "aliases": ["Iris Xe"], "judge": "leak", "src": true},
+{"name": "Intel UHD Graphics", "aliases": ["UHD Graphics 770", "UHD Graphics 730", "UHD Graphics 710"], "judge": "npe", "src": true},
+{"name": "Larrabee", "aliases": [], "judge": "race", "src": true},
+{"name": "Mali", "aliases": ["arm mali", "ARM Mali"], "judge": "leak", "src": true},
+{"name": "Riva", "aliases": ["nvidia riva"], "judge": "leak", "src": true},
+{"name": "S3 ViRGE", "aliases": ["s3 virge", "ViRGE"], "judge": "leak", "src": true}
+],
+"womm_candidates": ["S3 ViRGE", "Intel i740", "ATI Rage"],
+"bitflip_candidates": ["Rage Fury MAXX", "Larrabee", "FirePro Remote"]}}}
+stderr: usage: 16778 in, 6468 out

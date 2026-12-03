@@ -30,3 +30,15 @@ ossbar switch","member":false,"name":"crossbar switch","tier":"","why":"A hardwa
 {"guess":"subdivision graph","member":true,"name":"subdivision graph","tier":"heisenbug","why":"Named derived graph from subdividing edges, on Wikipedia and MathWorld."},
 {"guess":"square of a graph","member":true,"name":"square of a graph","tier":"heisenbug","why":"Named derived graph (graph power G²) in the literature."}]
 stderr: usage: 3597 in, 1481 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py named-graph  [0s, exit 0]
+named-graph: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Forest (its names match 2 different answers)
+
+--- haiku call, 5s, exit 0, prompt 5536 chars, stdout 413 chars
+[{"guess": "Prüfer tree", "member": false, "name": "Prüfer tree", "tier": "", "why": "Prüfer sequence encodes labeled trees, but 'Prüfer tree' is not an established named graph or family."}, {"guess": "crossbar switch", "member": true, "name": "crossbar network", "tier": "race", "why": "The crossbar is a classic interconnection topology (fully connected inputs to outputs), alongside Clos and Beneš networks."}]
+stderr: usage: 3418 in, 538 out
+--- sonnet call, 49s, exit 0, prompt 11415 chars, stdout 7901 chars
+s network","torus topology"],"depth":"mid"},{"name":"mesh","aliases":["mesh network","mesh topology"],"depth":"mid"},{"name":"butterfly network","aliases":["butterfly","butterfly graph"],"depth":"mid"},{"name":"Beneš network","aliases":["benes network","benes"],"depth":"deep"},{"name":"cube-connected cycles","aliases":["ccc","cube connected cycles"],"depth":"deep"},{"name":"shuffle-exchange network","aliases":["shuffle exchange","shuffle-exchange graph"],"depth":"deep"},{"name":"dragonfly topology","aliases":["dragonfly","dragonfly network"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:Network topology","why":"network topologies"},{"kind":"url","ref":"https://en.wikipedia.org/wiki/Network_topology","why":"topology overview"}]},{"name":"derived and product graphs","answers":[{"name":"line graph","aliases":["edge graph","line graphs"],"depth":"mid"},{"name":"Cayley graph","aliases":["cayley"],"depth":"mid"},{"name":"complement graph","aliases":["graph complement","complementary graph"],"depth":"mid"},{"name":"Johnson graph","aliases":["johnson"],"depth":"deep"},{"name":"Hamming graph","aliases":["hamming"],"depth":"deep"},{"name":"Mycielskian","aliases":["mycielski graph","mycielski"],"depth":"deep"}],"sources":[{"kind":"wiki","ref":"Category:Graph operations","why":"derived graph constructions"},{"kind":"wiki","ref":"Category:Graph products","why":"product graphs"},{"kind":"wiki","ref":"Category:Algebraic graph theory","why":"Cayley, Johnson, Hamming graphs"}]}]}
+stderr: usage: 6021 in, 7888 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py named-graph  [0s, exit 0]
+named-graph: 45 aliases, 6 new answers, 0 promoted from the Inbox; skipped: Forest (its names match 2 different answers)
+

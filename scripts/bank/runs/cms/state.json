@@ -59,43 +59,43 @@
   },
   "recall": {
    "status": "done",
-   "started": "2026-12-02T23:47:10+00:00",
-   "seconds": 28,
+   "started": "2026-12-03T00:36:40+00:00",
+   "seconds": 5,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:38+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:45+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-12-02T23:47:38+00:00",
+   "started": "2026-12-03T00:36:45+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:38+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:45+00:00"
   },
   "precision": {
    "status": "done",
-   "started": "2026-12-02T23:47:38+00:00",
-   "seconds": 8,
+   "started": "2026-12-03T00:36:45+00:00",
+   "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:45+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:45+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-12-02T23:47:45+00:00",
-   "seconds": 3,
+   "started": "2026-12-03T00:36:45+00:00",
+   "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:48+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:45+00:00"
   },
   "report": {
    "status": "done",
-   "started": "2026-12-02T23:47:48+00:00",
-   "seconds": 0,
+   "started": "2026-12-03T00:36:45+00:00",
+   "seconds": 1,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:48+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:46+00:00"
   }
  },
  "gates": {
@@ -112,12 +112,12 @@
   "head recall": {
    "stage": "recall",
    "level": "pass",
-   "detail": "head 25/26 well-known probe answers playable (96%, bar 75% for claude-sonnet-5-5); all depths 45/60 (75%); 15 Inbox-only, 0 added to the Inbox; misses: Kirby, Statamic, ClassicPress, Directus, Payload, Storyblok, Prismic, Habari, Framer, Duda, Carrd, NodeBB ... (design/recall/cms-probe.md)"
+   "detail": "head 18/19 well-known probe answers playable (95%, bar 80% for claude-sonnet-5-5); all depths 45/60 (75%); 15 Inbox-only, 0 added to the Inbox; misses: Kirby, Statamic, ClassicPress, Directus, Payload, Storyblok, Prismic, Habari, Framer, Duda, Carrd, NodeBB ... (design/recall/cms-probe.md)"
   },
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "124/157 answers have an article (124 found now) (79%); score.py looks up the rest itself"
+   "detail": "124/157 answers have an article (0 found now) (79%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -158,9 +158,9 @@
  "obvious": "cms: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "sources": "15 listed answers the bank lacks; 9 proposed sources exist (design/source-audit/cms.md)",
  "recall": {
-  "head_share": 0.962,
-  "head_n": 26,
-  "bar": 0.75,
+  "head_share": 0.947,
+  "head_n": 19,
+  "bar": 0.8,
   "writer": "claude-sonnet-5-5",
   "playable": 45,
   "real": 60,
@@ -169,7 +169,7 @@
   "not_members": 0,
   "report": "design/recall/cms-probe.md"
  },
- "links": "124/157 answers have an article (124 found now)",
- "search": "cms: 157 answers, 13 asked, 0 stale dropped",
+ "links": "124/157 answers have an article (0 found now)",
+ "search": "cms: 157 answers, 0 asked, 0 stale dropped",
  "report": "bank/reports/cms.md"
 }

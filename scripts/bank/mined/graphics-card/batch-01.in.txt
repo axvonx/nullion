@@ -1,0 +1,1246 @@
+## source: Wikipedia page: List of Nvidia graphics processing units (list entries)
+Field explanations
+Model – The marketing name for the processor, assigned by Nvidia.
+Launch Date – Date of release for the processor.
+Fab – Fabrication process. Average feature size of components of the processor.
+Bus interface – Bus by which the graphics processor is attached to the system (typically an expansion slot, such as PCI, AGP, or PCI-Express).
+Memory – The amount of graphics memory available to the processor.
+Memory subsection
+Bandwidth – Maximum theoretical bandwidth for the processor at factory clock with factory bus width. GHz = 10 Hz.
+Bus type – Type of memory bus or buses used.
+Bus width – Maximum bit width of the memory bus or buses used. This will always be a factory bus width.
+API support section
+Direct3D – Maximum version of Direct3D fully supported.
+OpenGL – Maximum version of OpenGL fully supported.
+OpenCL – Maximum version of OpenCL fully supported.
+Vulkan – Maximum version of Vulkan fully supported.
+CUDA - Maximum version of Cuda fully supported.
+Features – Added features that are not standard as a part of the two graphics libraries.
+Desktop GPUs
+Pre-GeForce
+Model
+Core (MHz)
+STG-2000
+NV1
+Riva 128
+Riva 128ZX
+Riva TNT
+Riva Vanta LT
+Riva Vanta
+Riva TNT2 M64
+Riva TNT2
+Riva TNT2 Pro
+Riva TNT2 Ultra
+GeForce 256 series
+All models are built on the TSMC 220 nm process and support Direct3D 7.0,OpenGL 1.2, hardware Transform, Lighting (T&L), & Cube Environment Mapping.
+GeForce 256 SDR
+GeForce 256 DDR
+GeForce2 series
+All GeForce2 MX models support OpenGL 1.2 & Digital Vibrance Control (DVC).
+All GeForce2 non-MX models support OpenGL 1.5.
+GeForce2 MX IGP + nForce 220/420
+GeForce2 MX 200
+GeForce2 MX
+GeForce2 MX 400
+GeForce2 GTS
+GeForce2 Pro
+GeForce2 Ti
+GeForce2 Ti VX
+GeForce2 Ultra
+GeForce3 series
+GeForce3 Ti200
+GeForce3
+GeForce3 Ti500
+GeForce4 series
+All models are built on the TSMC 150 nm process and support VPE 1.0, Accuview Antialiasing (AA), Lightspeed Memory Architecture II (LMA II), & nView.
+GeForce4 MX IGP + nForce2
+GeForce4 MX 420
+AGP 4x
+166 (332)
+GeForce4 MX 440 SE
+NV17
+GeForce4 MX 440
+GeForce4 MX 440 Mac Edition
+GeForce4 MX 440 8x
+NV18-A2
+64
+128
+GeForce4 MX 460
+GeForce4 MX 4000
+NV18
+GeForce4 MX 4000 Rev. 2
+GeForce4 Ti 4200
+GeForce4 Ti 4200 8x
+GeForce PCX 4300
+GeForce4 Ti 4400
+GeForce4 Ti 4600
+GeForce4 Ti 4800 SE
+GeForce4 Ti 4800
+Clock Rate
+GeForce FX (5xxx) series
+All models support VPE 2.0, Direct3D 9.0a, & OpenGL 1.5 (Full) and 2.0 (Partial), but supports version 2.1 via software with latest drivers.
+GeForce FX 5100
+GeForce FX 5200 LE
+GeForce FX 5200
+NV18C
+NV34
+GeForce FX 5200 Rev. 2
+GeForce FX 5200 Ultra Mac Edition
+GeForce FX 5200 Ultra
+GeForce PCX 5300
+GeForce FX 5500
+AGP 8x
+GeForce FX 5600 XT
+GeForce FX 5600
+GeForce FX 5600 Ultra
+GeForce FX 5700 VE
+GeForce FX 5700 LE
+GeForce FX 5700 EP
+GeForce FX 5700
+GeForce FX 5700 Ultra
+GeForce PCX 5750
+GeForce FX 5800
+GeForce FX 5800 Ultra
+GeForce FX 5900 ZT
+GeForce FX 5900 XT
+GeForce FX 5900
+GeForce PCX 5900
+GeForce FX 5900 Ultra
+GeForce FX 5950 Ultra
+GeForce 6 (6xxx) series
+All models support Transparency AA (starting with version 91.47 of the ForceWare drivers).
+GeForce 6100
+GeForce 6100 + nForce 400
+GeForce 6100 + nForce 405
+GeForce 6100 + nForce 410
+GeForce 6100 + nForce 420
+GeForce 6100 + nForce 430
+GeForce 6150 SE + nForce 430
+GeForce 6150 LE + nForce 430
+GeForce 6150 + nForce 430
+GeForce 6200 SE TurboCache
+GeForce 6200 LE
+April 4, 2005
+GeForce 6200 LE 512
+GeForce 6200 PCI
+GeForce 6200 TurboCache
+GeForce 6200 AGP
+266 (532)
+GeForce 6200
+GeForce 6200 X2
+GeForce 6500
+GeForce 6600 VE
+GeForce 6600 LE
+PCIe 1.0 x16
+GeForce 6600
+GeForce 6600 GT
+August 12, 2004
+GeForce 6600 GT Dual
+GeForce 6610 XL
+GeForce 6700 XL
+GeForce 6800 XE
+GeForce 6800 LE AGP
+January 16, 2005
+GeForce 6800 XT
+NV40
+NV42
+NV41
+GeForce 6800
+November 8, 2004
+GeForce 6800 GTO
+GeForce 6800 GS
+November 7, 2005
+GeForce 6800 GT AGP
+NV48
+GeForce 6800 GT
+GeForce 6800 GT Dual
+GeForce 6800 Ultra AGP
+GeForce 6800 Ultra
+GeForce 7 (7xxx) series
+All models support Direct3D 9.0c (9_3), PureVideo 1 with VP1 Engine, & Transparency AA (starting with version 91.47 of the ForceWare drivers)
+All models using a based core support gamma-correct antialiasing & 64-bit OpenEXR HDR.
+Models 7050 + nForce 610i through the 7300 GS support TurboCache.
+Core (Boost) (MHz)
+GeForce 7025 + nForce 630a
+C68
+GeForce 7050 SE + nForce 630a
+GeForce 7050 PV + nForce 630a
+GeForce 7050 + nForce 610i
+GeForce 7050 + nForce 620i
+GeForce 7050 + nForce 630i
+GeForce 7100 + nForce 630i
+GeForce 7150 + nForce 630i
+GeForce 7100 GS
+GeForce 7200 GS
+GeForce 7300 SE
+GeForce 7300 LE
+GeForce 7350 LE
+GeForce 7300 GS
+GeForce 7300 GT AGP
+512
+GeForce 7300 GT
+G73B
+GeForce 7300 GT Mac Edition
+GeForce 7500 LE
+GeForce 7600 LE
+GeForce 7600 GS AGP
+G71
+GeForce 7600 GS
+GeForce 7650 GS
+GeForce 7600 GT AGP
+GeForce 7600 GT
+GeForce 7600 GT Mac Edition
+GeForce 7800 GS AGP
+GeForce 7800 GS+ AGP
+GeForce 7800 GS AGP (20 Pipelines)
+GeForce 7800 GS+ AGP (20 Pipelines)
+GeForce 7800 GS AGP (24 Pipelines)
+GeForce 7800 GS+ AGP (24 Pipelines)
+GeForce 7800 GT
+GeForce 7800 GT Dual
+GeForce 7800 GTX
+GeForce 7800 GTX 512
+GeForce 7900 GS AGP
+GeForce 7900 GS
+GeForce 7900 GT
+GeForce 7900 GTO
+GeForce 7900 GTX
+GeForce 7900 GX2
+GeForce 7950 GT AGP
+GeForce 7950 GT
+GeForce 7950 GX2
+GeForce 8 (8xxx) series
+All models support coverage sample anti-aliasing, angle-independent anisotropic filtering, & 128-bit OpenEXR HDR.
+All models support OpenGL 3.3 & 1.1.
+All non-mGPU models support OpenCL 1.1.
+All models support Direct3D 11.1 (10_0) except the 8400 GS Rev. 3, which supports 11.1 (10.1) instead.
+GeForce 8100 + nForce 720a
+GeForce 8200
+GeForce 8300
+GeForce 8300 GS
+GeForce 8400
+GeForce 8400 GS PCI
+GeForce 8400 GS PCI Rev.2
+GeForce 8400 SE
+GeForce 8400 GS
+GeForce 8400 GS Rev. 2
+GeForce 8400 GS Rev. 3
+GeForce 8500 GT
+GeForce 8600 GS
+GeForce 8600 GT
+GeForce 8600 GT Mac Edition
+GeForce 8600 GTS
+GeForce 8600 GTS Mac Edition
+GeForce 8800 GS
+GeForce 8800 GT
+GeForce 8800 GT Mac Edition
+GeForce 8800 GTS 320
+GeForce 8800 GTS 640
+GeForce 8800 GTS Core 112
+GeForce 8800 GTS 512
+GeForce 8800 GTX
+GeForce 8800 Ultra
+GeForce 9 (9xxx) series
+All models support Direct3D 11.1 (10_0), OpenGL 3.3, CUDA 1.1, & 1.1.
+All models support 2-Way SLI except for the 9800 GTX & 9800 GTX+ which support 3-Way.
+GeForce 9100
+GeForce 9200
+GeForce 9200 (C79 Core)
+GeForce 9300 + nForce 730i
+GeForce 9400
+GeForce 9400 (C7A Core)
+GeForce 9300 SE
+GeForce 9300 GE
+GeForce 9300 GS
+GeForce 9300 GS Rev. 2
+GeForce 9400 GT (G86 Core)
+GeForce 9400 GT PCI
+GeForce 9400 GT
+GeForce 9400 GT Rev. 2
+GeForce 9400 GT Rev. 3
+GeForce 9500 GS
+GeForce 9500 GS Rev. 2
+GeForce 9500 GT
+GeForce 9500 GT Rev. 2
+GeForce 9500 GT Rev. 3
+GeForce 9500 GT Mac Edition
+GeForce 9600 GS
+GeForce 9600 GSO
+GeForce 9600 GSO 512
+GeForce 9600 GT Green Edition
+GeForce 9600 GT
+GeForce 9600 GT Rev. 2
+GeForce 9600 GT Mac Edition
+GeForce 9600 GTX
+GeForce 9800 GT
+GeForce 9800 GT Rebrand
+GeForce 9800 GTX
+GeForce 9800 GTX+
+GeForce 9800 GX2
+GeForce 100 series
+All models are OEM only and support Direct3D 11.1 (10_0), OpenGL 3.3, OpenCL 1.1, & CUDA 1.1.
+GeForce G 100 OEM
+GeForce GT 120 OEM
+GeForce GT 120 Mac Edition
+GeForce GT 130 OEM
+GeForce GT 130 Mac Edition
+GeForce GT 140 OEM
+GeForce GTS 150 OEM
+GeForce 200 series
+All models support Coverage Sample Anti-Aliasing, Angle-Independent Anisotropic Filtering, 240-bit OpenEXR HDR.
+All models support Direct3D 10.0 and OpenGL 3.3, except the GeForce 205, 210, 220, & GT 240, which support Direct3D 10.1 instead.
+Compute Capability: 1.1 (G92 [GTS250] GPU).
+Compute Capability: 1.2 (GT215, GT216, GT218 GPUs).
+Compute Capability: 1.3 has double precision support for use in GPGPU applications (GT200a/b GPUs only).
+GeForce 205 OEM
+GeForce 210 PCI
+GeForce 210
+GeForce 210 Rev. 2
+GeForce 210 OEM
+GeForce G210 OEM
+GeForce G210 OEM Rev. 2
+GDDR3
+256
+DDR3
+1024
+GeForce GT 220
+January 26, 2010
+GeForce GT 220 OEM
+GeForce GT 230
+GeForce GT 230 OEM
+GeForce GT 240
+GeForce GTS 240 OEM
+GeForce GTS 250
+G92-428-B1
+GeForce GTX 260
+GeForce GTX 260 Rev. 2
+GeForce GTX 260 Core 216
+GeForce GTX 260 Core 216 Rev. 2
+GeForce GTX 260 OEM
+GeForce GTX 275
+GeForce GTX 275 PhysX Edition
+GeForce GTX 280
+GeForce GTX 285
+GeForce GTX 285 Mac Edition
+GeForce GTX 285 X2
+GeForce GTX 295
+GeForce GTX 295 Single PCB
+GeForce 300 series
+All models are OEM only using no power connectors and support Direct3D 11.1 (10_1), OpenGL 3.3, & CUDA 1.2.
+GeForce 310
+GeForce 315
+April 28, 2011
+March 31, 2010
+GeForce GT 320
+GeForce GT 330
+550
+G92
+G92-168-B1
+GeForce GT 340
+GeForce 400 series
+GeForce 405
+GT216
+800 (1.6)
+GeForce GT 415 OEM
+GeForce GT 420 OEM
+GeForce GT 430
+PCIe 2.0 x16
+1024 2048 4096
+800 (3.2)
+GeForce GT 430 OEM
+GeForce GT 440
+900 (3.6)
+GeForce GT 440 Mac Edition
+GeForce GT 440 OEM
+GeForce GTS 450
+GeForce GTS 450 OEM
+October 11, 2010
+GeForce GTS 450 Rev. 2
+GeForce GTS 450 Rev. 3
+GeForce GTX 460 SE
+GeForce GTX 460 SE V2
+GeForce GTX 460
+GF104-300-KB-A1
+GF104-325-A1
+GeForce GTX 460 OEM
+GeForce GTX 460 V2
+GeForce GTX 460 X2
+GeForce GTX 465
+GeForce GTX 470
+GeForce GTX 480
+GeForce 500 series
+GeForce 505 OEM
+February 17, 2013
+GeForce 510 OEM
+GeForce GT 520
+PCIe 2.0 x1
+GeForce GT 520 OEM
+February 1, 2012
+GeForce GT 530 OEM
+GeForce GT 545
+GeForce GT 545 OEM
+GeForce GTX 550 Ti
+GeForce GTX 555 OEM
+GeForce GTX 560 SE
+GeForce GTX 560
+GeForce GTX 560 OEM
+GeForce GTX 560 Ti
+GeForce GTX 560 Ti OEM
+March 30, 2011
+GeForce GTX 560 Ti 448
+GeForce GTX 560 Ti X2
+GeForce GTX 570
+GeForce GTX 570 Rev. 2
+GeForce GTX 580
+GeForce GTX 580 Rev. 2
+GeForce GTX 590
+GeForce 600 series
+All models support Direct3D 12 (11_0) & OpenGL 4.6.
+All GF core models support OpenCL 1.1 & CUDA 2.1
+All GK core models support OpenCL 3.0 & Vulkan 1.2.175.
+All GK100 core models support CUDA 3.0.
+All GK200 core models support CUDA 3.5.
+Core (MHz) (Boost)
+GeForce 605 OEM
+GeForce GT 610
+GeForce GT 610 OEM
+April 2, 2016
+GeForce 615 OEM
+GeForce GT 620
+GeForce GT 620 OEM
+GeForce GT 625 OEM
+GeForce GT 630
+GeForce GT 630 Rev. 2
+GeForce GT 630 OEM
+GeForce GT 635 OEM
+GeForce GT 640
+GeForce GT 640 Rev. 2
+GeForce GT 640 OEM
+891 (3.6)
+GeForce GT 640 OEM Rebrand
+GeForce GT 645 OEM
+GeForce GTX 645 OEM
+GeForce GTX 650
+November 27, 2013
+GeForce GTX 650 Ti
+GeForce GTX 650 Ti OEM
+GeForce GTX 650 Ti Boost
+GeForce GTX 660
+GeForce GTX 660 Rev. 2
+GeForce GTX 660 OEM
+2048
+GeForce GTX 660 Ti
+GeForce GTX 670
+GeForce GTX 680
+GeForce GTX 680 Mac Edition
+GeForce GTX 690
+GeForce 700 series
+All GM107-chips are Maxwell-based, all GF1xx are Fermi-based, and all GKxxx-chips are Kepler-based.
+Many models are rebranded cards from previous generations.
+API Support
+All models support Direct3D 12 (11_0). OpenGL 4.6.
+Vulkan: Maxwell chips support 1.3, Kepler chips support 1.2, & Fermi lacks support.
+OpenCL: Maxwell and Kepler chips support 3.0, while Fermi chips only support 1.1.
+GTX TITAN class cards use Double precision 1:3 instead of 1:24 or 1:32 found on other GTX 700 series cards.
+GeForce GT 705 OEM
+GeForce GT 710 OEM
+GeForce GT 710
+PCIe 2x8
+January 26, 2016
+GeForce GT 720 OEM
+GeForce GT 720
+GeForce GT 730 OEM
+GeForce GT 730
+GF108-400-A1
+800 (1600)
+GeForce GT 740 OEM
+980 (1033)
+GeForce GT 740
+GeForce GTX 745 OEM
+GeForce GTX 750
+November 17, 2015
+GeForce GTX 750 Ti OEM
+GeForce GTX 750 Ti
+GeForce GTX 760 OEM
+GeForce GTX 760 OEM (Rebrand)
+GeForce GTX 760 OEM (Core 1344)
+GeForce GTX 760
+GeForce GTX 760 X2
+GeForce GTX 760 Ti OEM
+GeForce GTX 760 Ti OEM (Rebrand)
+GeForce GTX 770
+GeForce GTX 780
+GeForce GTX 780 Rev. 2
+GK110-301-B1
+GeForce GTX 780 Ti
+GeForce GTX TITAN
+GeForce GTX TITAN Black
+GeForce GTX TITAN Z
+GeForce 900 series
+All models support Direct3D 12 (12_1), OpenGL 4.6, OpenCL 3.0, and Vulkan 1.4.
+All models are built on the TSMC 28HP process and interface with a PCIe 3x16 connector.
+Base (Boost) (MHz)
+GeForce GTX 950 Low Power
+GeForce GTX 950
+GeForce GTX 950 OEM
+GeForce GTX 960
+GeForce GTX 960 OEM
+GM204
+GeForce GTX 970
+GeForce GTX 980
+GeForce GTX 980 Ti
+GeForce GTX TITAN X
+GeForce 10 series
+All models support Direct3D 12 (12_1), OpenGL 4.6, OpenCL 3.0, Vulkan 1.4, and CUDA 6.1.
+GeForce GT 1010 OEM
+1152 (1380)
+GeForce GT 1030
+May 17, 2017
+September 30, 2018
+GeForce GTX 1050
+May 21, 2018
+GeForce GTX 1050 Ti
+GeForce GTX 1060
+August 18, 2016
+GeForce GTX 1060 OEM
+GeForce GTX 1060 6 GB
+GeForce GTX 1060 6 GB GDDR5X
+GeForce GTX 1060 Rev. 2
+April 20, 2017
+GeForce GTX 1070
+GeForce GTX 1070 GDDR5X
+GeForce GTX 1070 Ti
+GeForce GTX 1080
+GeForce GTX 1080 Ti
+TITAN X Pascal
+TITAN Xp
+Volta series
+All models support Direct3D 12 (12_1), OpenGL 4.6, OpenCL 3.0, Vulkan 1.4, and CUDA 7.0.
+NVENC 6th gen.
+Tensor core 1st gen.
+All models are built on the TSMC 12FFN process with 21.1 billion transistors and a die size of 815 mm2.
+Nvidia Titan V
+Nvidia Titan V (CEO Edition)
+GeForce GTX 16 series
+All models support Direct3D 12 (12_1), OpenGL 4.6, OpenCL 3.0, Vulkan 1.4, and CUDA 7.5.
+NVENC 5th gen.
+All models are built on the TSMC 12FFN process and interface with a PCIe 3x16 connector.
+GeForce GTX 1630
+GeForce GTX 1650
+April 1, 2020
+July 7, 2020
+June 18, 2020
+GeForce GTX 1650 Super
+GeForce GTX 1660
+GeForce GTX 1660 Super
+GeForce GTX 1660 Ti
+GeForce RTX 20 series
+All models support Direct3D 12 Ultimate (12_2), OpenGL 4.6, OpenCL 3.0, Vulkan 1.3, and CUDA 7.5.
+NVENC 7th gen.
+Tensor core 2nd gen.
+RT Core 1st gen.
+NVIDIA DLSS 1.0.
+Founder's Edition variants come from the factory with a higher boost clock.
+Ray Tracing performance has been omitted from the table as it is fundamentally not possible to calculate exact performance values for RT Cores.
+Base Boost (MHz)
+GeForce RTX 2060
+January 10, 2020
+December 7, 2021
+GeForce RTX 2060 SUPER
+GeForce RTX 2070
+GeForce RTX 2070 SUPER
+GeForce RTX 2080
+GeForce RTX 2080 SUPER
+GeForce RTX 2080 Ti
+Titan RTX
+GeForce RTX 30 series
+All models support Direct3D 12 Ultimate (12_2), OpenGL 4.6, OpenCL 3.0, Vulkan 1.3 and CUDA 8.6.
+Tensor core 3rd gen.
+RT Core 2nd gen.
+NVIDIA DLSS 2.0.
+All models are built on the Samsung 8LPP process.
+Only the RTX 3090 and RTX 3090 Ti support NVLink.
+GeForce RTX 3050 6 GB
+GeForce RTX 3050
+January 4, 2022
+GeForce RTX 3050 OEM
+GeForce RTX 3060
+October 2022
+GeForce RTX 3060 12 GB
+September 1, 2021
+GeForce RTX 3060 OEM
+GeForce RTX 3060 Ti
+February 23, 2022
+GeForce RTX 3060 Ti GDDR6X
+GeForce RTX 3070
+GeForce RTX 3070 Ti
+October 21, 2022
+GA102-150-KCD
+GeForce RTX 3080
+GeForce RTX 3080 12 GB
+GeForce RTX 3080 Ti
+GeForce RTX 3080 Ti 20 GB
+GeForce RTX 3090
+GeForce RTX 3090 Ti
+GeForce RTX 40 series
+All models support Direct3D 12 Ultimate (12_2), OpenGL 4.6, OpenCL 3.0, Vulkan 1.3 and CUDA 8.9.
+Tensor core 4th gen.
+RT core 3rd gen.
+NVIDIA DLSS 3 & 3.5.
+NVENC 8th gen.
+NVLink is no longer supported.
+SER 1.0. (Shader Execution Reordering)
+All models are built on the TSMC 4N process.
+GeForce RTX 4060
+April 2024
+GeForce RTX 4060 Ti
+GeForce RTX 4060 Ti 16 GB
+GeForce RTX 4070 GDDR6
+GeForce RTX 4070
+March 2024
+GeForce RTX 4070 Super
+GeForce RTX 4070 Ti
+GeForce RTX 4070 Ti Super
+June 10, 2024
+GeForce RTX 4080
+GeForce RTX 4080 Super
+GeForce RTX 4090 D
+GeForce RTX 4090
+GeForce RTX 50 series
+The GeForce RTX 50 series desktop GPUs are the first consumer GPUs to utilize GDDR7 VRAM.
+All models support Direct3D 12 Ultimate (12_2), OpenGL 4.6, OpenCL 3.0, Vulkan 1.4 and CUDA 12.0.
+NVENC 9th gen.
+NVIDIA DLSS 4.
+Tensor core 5th gen.
+RT core 4th gen.
+SER 2.0.
+LSS 1.0. (Linear Swept Spheres)
+Dense FP16 (1:1)
+GeForce RTX 5050
+GeForce RTX 5060
+GeForce RTX 5060 Ti
+GeForce RTX 5060 Ti 16 GB
+GeForce RTX 5070
+GeForce RTX 5070 Ti
+GeForce RTX 5080
+GeForce RTX 5090 D
+GeForce RTX 5090 D V2
+GeForce RTX 5090
+Mobile GPUs
+GeForce2 Go series
+All models are manufactured with a 180 nm manufacturing process
+All models support Direct3D 7.0 and OpenGL 1.2
+Celsius (microarchitecture)
+Size (MiB)
+GeForce2 Go 100
+GeForce2 Go
+GeForce2 Go 200
+GeForce4 Go series
+All models are made via 150 nm fabrication process
+GeForce4 Go 410
+GeForce4 Go 420
+GeForce4 Go 440
+GeForce4 Go 460
+GeForce4 Go 488
+GeForce4 Go 4200
+GeForce FX Go 5 (Go 5xxx) series
+1 Vertex shaders: pixel shaders: texture mapping units: render output units
+* The GeForce FX series runs vertex shaders in an array
+** GeForce FX series has limited OpenGL 2.1 support(with the last Windows XP driver released for it, 175.19).
+Rankine (microarchitecture)
+Hardware
+GeForce FX Go 5100*
+GeForce FX Go 5500*
+GeForce FX Go 5600*
+GeForce FX Go 5650*
+GeForce FX Go 5700*
+GeForce Go 6 (Go 6xxx) series
+All models support Direct3D 9.0c and OpenGL 2.1
+Curie (microarchitecture)
+GeForce Go 6100 + nForce Go 430
+GeForce Go 6150 + nForce Go 430
+GeForce Go 6200
+GeForce Go 6400
+GeForce Go 6600
+GeForce Go 6800
+GeForce Go 6800 Ultra
+1 Pixel shaders: vertex shaders: texture mapping units: render output units
+GeForce Go 7 (Go 7xxx) series
+2 Graphics card supports TurboCache, memory size entries in bold indicate total memory (graphics + system RAM), otherwise entries are graphics RAM only
+GeForce 7000M
+GeForce 7150M
+GeForce Go 72002
+GeForce Go 73002
+GeForce Go 74002
+GeForce Go 7600
+GeForce Go 7600 GT
+GeForce Go 7700
+GeForce Go 7800
+GeForce Go 7800 GTX
+GeForce Go 7900 GS
+GeForce Go 7900 GTX
+GeForce Go 7950 GTX
+GeForce 8M (8xxxM) series
+1 Unified shaders: texture mapping units: render output units
+GeForce 8200M G
+GeForce 8400M G
+GeForce 8400M GS
+GeForce 8400M GT
+GeForce 8600M GS
+GeForce 8600M GT
+GeForce 8700M GT
+GeForce 8800M GTS
+GeForce 8800M GTX
+GeForce 9M (9xxxM) series
+GeForce 9100M G mGPU
+GeForce 9200M GS
+GeForce 9300M G
+GeForce 9300M GS
+GeForce 9400M G
+GeForce 9500M G
+GeForce 9500M GS
+GeForce 9600M GS
+GeForce 9600M GT
+GeForce 9650M GS
+GeForce 9650M GT
+GeForce 9700M GT
+GeForce 9700M GTS
+GeForce 9800M GS
+GeForce 9800M GTS
+GeForce 9800M GT
+GeForce 9800M GTX
+Clock speed
+GeForce 100M (1xxM) series
+GeForce G 102M
+GeForce G 103M
+GeForce G 105M
+GeForce G 110M
+GeForce GT 120M
+GeForce GT 130M
+GeForce GTS 150M
+GeForce GTS 160M
+GeForce 200M (2xxM) series
+GeForce G210M
+GeForce GT 220M
+GeForce GT 230M
+GeForce GT 240M
+GeForce GTS 250M
+GeForce GTS 260M
+GeForce GTX 260M
+GeForce GTX 280M
+GeForce GTX 285M
+GeForce 300M (3xxM) series
+2 To calculate the processing power see Tesla (microarchitecture)#Performance.
+GeForce 305M
+GeForce 310M
+GeForce 315M
+GeForce 320M
+GeForce GT 320M
+GeForce GT 325M
+GeForce GT 330M
+GeForce GT 335M
+GeForce GTS 350M
+GeForce GTS 360M
+GeForce 400M (4xxM) series
+2 To calculate the processing power see Fermi (microarchitecture)#Performance.
+GeForce 410M
+GeForce GT 415M
+GeForce GT 420M
+GeForce GT 425M
+GeForce GT 435M
+GeForce GT 445M
+GeForce GTX 460M
+GeForce GTX 470M
+GeForce GTX 480M
+GeForce GTX 485M
+GeForce 500M (5xxM) series
+2 On Some Dell XPS17
+GeForce GT 520M
+GeForce GT 520MX
+GeForce GT 525M
+GeForce GT 540M
+GeForce GT 550M
+GeForce GT 555M
+GeForce GTX 560M
+GeForce GTX 570M
+GeForce GTX 580M
+GeForce 600M (6xxM) series
+Non GTX Graphics, lack support NVENC
+GeForce 610M
+GeForce GT 620M
+GeForce GT 625M
+GeForce GT 630M
+GeForce GT 635M
+GeForce GT 640M LE
+GeForce GT 640M
+GeForce GT 645M
+GeForce GT 650M
+GeForce GTX 660M
+GeForce GTX 670M
+GeForce GTX 670MX
+GeForce GTX 675M
+GeForce GTX 675MX
+GeForce GTX 680M
+GeForce GTX 680MX
+GeForce 700M (7xxM) series
+Non GTX variants lack NVENC support
+GeForce 710M
+GeForce GT 720M
+GeForce GT 730M
+GeForce GT 735M
+GeForce GT 740M
+GeForce GT 745M
+GeForce GT 750M
+GeForce GT 755M
+GeForce GTX 760M
+GeForce GTX 765M
+GeForce GTX 770M
+GeForce GTX 780M
+GeForce 800M (8xxM) series
+810M to 845M lack NVENC support
+GeForce 810M
+GeForce 820M
+GeForce 825M
+GeForce 830M
+GeForce 840M
+GeForce 845M
+August 16, 2015
+GeForce GTX 850M
+936+Boost
+rowspan=2 style="text-align:left;" | GeForce GTX 860M
+GK104
+GeForce GTX 870M
+GeForce GTX 880M
+GeForce 900M (9xxM) series
+920M to 940M lack NVENC support
+Min (MHz)
+GeForce 910M
+GeForce 920M
+GeForce 930M
+GeForce 940M
+GeForce 940MX
+June 28, 2016
+GeForce GTX 950M
+2
+GeForce GTX 960M
+GeForce GTX 965M
+GeForce GTX 970M
+GeForce GTX 980M
+Unified shaders: texture mapping units: render output units
+Improved NVENC (Better support for H265, VP9,...)
+Supported APIs: Direct3D 12 (12_1), OpenGL 4.6, OpenCL 3.0, Vulkan 1.3 and CUDA 6.1
+Modelname
+Base core clock (MHz)
+GeForce GTX 1050 (Notebook)
+GeForce GTX 1050 Ti (Notebook)
+GeForce GTX 1060 (Notebook)
+GeForce GTX 1060 Max-Q
+GP106B
+GeForce GTX 1070 (Notebook)
+GeForce GTX 1070 Max-Q
+GeForce GTX 1080 (Notebook)
+GeForce GTX 1080 Max-Q
+GeForce 16 series
+Supported APIs: Direct3D 12 (12_1), OpenGL 4.6, OpenCL 3.0, Vulkan 1.3 and CUDA 7.5, improve NVENC
+No SLI, no TensorCore, and no Raytracing hardware acceleration.
+GeForce GTX 1650 (Laptop)
+GeForce GTX 1650 Max-Q
+GeForce GTX 1650 Ti Max-Q
+GeForce GTX 1650 Ti
+GeForce GTX 1660 (Laptop)
+GeForce GTX 1660 Ti Max-Q
+GeForce GTX 1660 Ti (Laptop)
+Supported APIs: Direct3D 12 (12_2), OpenGL 4.6, OpenCL 3.0, Vulkan 1.3 and CUDA 7.5, improve NVENC (Support B-Frame on H265...)
+MX Graphics lack NVENC and they are based on Pascal architecture.
+Add TensorCore and Ray tracing hardware acceleration, RTX IO (Only on RTX cards)
+Nvidia DLSS
+GeForce RTX 2050
+GeForce RTX 2060 Max-Q
+GeForce RTX 2070 Max-Q
+GeForce RTX 2070 Super Max-Q
+GeForce RTX 2080 Max-Q
+GeForce RTX 2080 Super Max-Q
+Supported APIs: Direct3D 12 Ultimate (12_2), OpenGL 4.6, OpenCL 3.0, Vulkan 1.3 and CUDA 8.6
+Tensor core 3rd gen
+RT core 2nd gen
+RTX IO
+Improve NVDEC (Add AV1)
+Base core (MHz)
+GeForce RTX 3050 Mobile/ Laptop
+GeForce RTX 3050 Ti Mobile/ Laptop
+GeForce RTX 3060 Mobile/ Laptop
+GeForce RTX 3070 Mobile/ Laptop
+GeForce RTX 3070 Ti Mobile/ Laptop
+GeForce RTX 3080 Mobile/ Laptop
+GeForce RTX 3080 Ti Mobile/ Laptop
+Supported APIs: Direct3D 12 Ultimate (12_2), OpenGL 4.6, OpenCL 3.0, Vulkan 1.3 and CUDA 8.9
+Tensor core 4th gen
+RT core 3rd gen
+DLSS 3 (Super Resolution + Frame Generation)
+SER
+GeForce RTX 4050 Mobile/ Laptop
+GeForce RTX 4060 Mobile/ Laptop
+GeForce RTX 4070 Mobile/ Laptop
+GeForce RTX 4080 Mobile/ Laptop
+GeForce RTX 4090 Mobile/ Laptop
+GeForce RTX
+Release date
+GPU die
+Transistors (billion)
+Die size
+Core
+Texture mapping unit
+Render output unit
+Ray tracing cores
+Tensor cores
+Clock speed (GHz) Boost value (GHz)
+Streaming multiprocessors
+Cache
+L2
+Memory
+Size
+Clock (Gb/s)
+Bandwidth (GB/s)
+Bus width
+Fillrate
+Texture (Gtex/s)
+Processing power (TFLOPS)
+FP64
+Tensor compute [sparse]
+Interface
+TDP
+Boost
+GeForce MX series
+Model (Architecture)
+GeForce MX110 (Maxwell)
+GeForce MX130 (Maxwell)
+GeForce MX150 (Pascal)
+GP108-650-A1 (N17S-G1-A1)
+GeForce MX230 (Pascal)
+GeForce MX250 (Pascal)
+GP108 (N17S-G2-A1)
+GeForce MX330 (Pascal)
+GeForce MX350 (Pascal)
+style="text-align:left;" rowspan=2| GeForce MX450 (Turing)
+10
+GeForce MX550 (Turing)
+GeForce MX570 (Ampere)
+Workstation / Mobile Workstation GPUs
+Quadro NVS
+2 Unified shaders: texture mapping units: render output units
+* NV31, NV34 and NV36 are 2x2 pipeline designs if running vertex shader, otherwise they are 4x1 pipeline designs.
+NVS 50
+NVS 100
+NVS 200
+NVS 210S
+NVS 280
+NVS 285
+NVS 290
+NVS 295
+NVS 300
+NVS 310
+NVS 315
+NVS 400
+NVS 420
+NVS 440
+NVS 450
+NVS 510
+NVS 810
+Mobility Quadro NVS series
+Quadro NVS 110M
+Quadro NVS 120M
+Quadro NVS 130M
+Quadro NVS 135M
+Quadro NVS 140M
+Quadro NVS 150M
+Quadro NVS 160M
+Quadro NVS 300M
+Quadro NVS 320M
+Quadro NVS 510M
+Mobility NVS series
+1Unified shaders: texture mapping units: render output units
+NVS 2100M
+NVS 3100M
+NVS 4200M
+NVS 5100M
+NVS 5200M
+NVS 5400M
+Quadro
+Quadro DDR
+Quadro2 MXR
+Quadro2 EX
+Quadro2 PRO
+Quadro DCC
+Quadro4 380XGL
+Quadro4 500XGL
+Quadro4 550XGL
+Quadro4 580XGL
+Quadro4 700XGL
+Quadro4 750XGL
+Quadro4 900XGL
+Quadro4 980XGL
+Quadro Go (GL) & Quadro FX Go series
+Quadro2 Go
+Quadro4 500 Go GL
+Quadro4 700 Go GL
+Quadro FX Go 700
+Quadro FX Go 1000
+Quadro FX Go 1400
+Quadro FX series
+Quadro FX 500
+Quadro FX 600
+Quadro FX 700
+Quadro FX 1000
+Quadro FX 1100
+Quadro FX 2000
+Quadro FX 3000
+Quadro FX 3000G
+Quadro FX 4000
+Quadro FX 4000 SDI
+Quadro FX (x300) series
+Pixel (GP/s)
+Quadro FX 330
+Quadro FX 1300
+Quadro FX (x400) series
+Quadro FX 540
+Quadro FX 1400
+Quadro FX 3400
+Quadro FX 3450
+Quadro FX 4400
+Quadro FX (x500) series
+Quadro FX 350
+Quadro FX 550
+Quadro FX 1500
+Quadro FX 3500
+Quadro FX 4500
+Quadro FX 4500 SDI
+Quadro FX 4500X2
+Quadro FX 5500
+Quadro FX 5500 SDI
+Quadro FX 350M
+Quadro FX 1500M
+Quadro FX 2500M
+Quadro FX 3500M
+Quadro FX (x600) series
+Quadro FX 560
+Quadro FX 46002
+Quadro FX 4600 SDI2
+Quadro FX 56002
+Quadro FX 360M
+Quadro FX 560M
+Quadro FX 1600M
+Quadro FX 3600M
+Quadro FX (x700) series
+Quadro FX 370
+Quadro FX 370 LP
+Quadro FX 470
+Quadro FX 570
+Quadro FX 1700
+Quadro FX 3700
+Quadro FX 4700X2
+Quadro VX 200
+Quadro FX 370M
+Quadro FX 570M
+Quadro FX 770M
+Quadro FX 1700M
+Quadro FX 2700M
+Quadro FX 3700M
+Quadro FX (x800) series
+Quadro FX 380
+Quadro FX 380 LP
+Quadro FX 580
+Quadro FX 1800
+Quadro FX 3800
+Quadro FX 4800
+Quadro FX 5800
+Quadro CX
+Quadro FX 380M
+Quadro FX 880M
+Quadro FX 1800M
+Quadro FX 2800M
+Quadro FX 3800M
+Quadro x000 series
+Size (GiB)
+Quadro 400
+Quadro 600
+Quadro 2000
+Quadro 4000
+Quadro 5000
+Quadro 6000
+Quadro 7000
+Quadro Plex 7000
+Quadro 500M
+Quadro 1000M
+Quadro 2000M
+Quadro 3000M
+Quadro 4000M
+Quadro 5000M
+Quadro 5010M
+Quadro Kxxx series
+L1/SM (KiB)
+Quadro 410
+Quadro K600
+Quadro K2000
+Quadro K2000D
+Quadro K4000
+Quadro K5000
+Quadro K6000
+Quadro K420
+Quadro K620
+Quadro K1200
+Quadro K2200
+Quadro K4200
+Quadro K5200
+Quadro K500M
+Quadro K1000M
+Quadro K2000M
+Quadro K3000M
+Quadro K4000M
+Quadro K5000M
+Quadro K510M
+Quadro K610M
+Quadro K1100M
+Quadro K2100M
+Quadro K3100M
+Quadro K4100M
+Quadro K5100M
+Quadro K2200M
+Quadro Mxxx series
+1Unified shaders: texture mapping units: render output units: streaming multiprocessors
+Quadro M2000
+Quadro M4000
+Quadro M5000
+Quadro M6000
+Quadro M500M
+Quadro M600M
+Quadro M1000M
+Quadro M2000M
+Quadro M3000M
+Quadro M4000M
+Quadro M5000M
+Quadro M520 Mobile
+Quadro M620 Mobile
+Quadro M1200 Mobile
+Quadro M2200 Mobile
+Quadro M5500 Mobile
+Quadro Pxxx series
+Quadro P400
+Quadro P600
+Quadro P620
+Quadro P1000
+Quadro P2000
+Quadro P2200
+Quadro P4000
+Quadro P5000
+Quadro P6000
+Quadro GP100
+Quadro P500 Mobile
+Quadro P600 Mobile
+Quadro P1000 Mobile
+Quadro P2000 Mobile
+Quadro P3000 Mobile
+Quadro P4000 Mobile
+Quadro P5000 Mobile
+Quadro P3200 Mobile
+Quadro P4200 Mobile
+Quadro P4200 Max-Q
+Quadro P5200 Mobile
+Quadro P5200 Max-Q
+Quadro GVxxx series
+1 Unified shaders: texture mapping units: render output units: streaming multiprocessors: tensor cores
+Quadro GV100
+Quadro RTX x000 / Tx00 / Tx000 series
+Quadro RTX 4000
+Quadro RTX 5000
+Quadro RTX 6000
+Quadro RTX 8000
+1 Unified shaders: texture mapping units: render output units: streaming multiprocessors
+NVIDIA T400
+NVIDIA T600
+NVIDIA T1000
+1 Unified shaders: texture mapping units: render output units: streaming multiprocessors: tensor cores (or FP16 Cores in T x000 Series)
+Quadro T500 Mobile
+4
+Quadro T550 Mobile
+Quadro T600 Mobile
+Quadro T1000 Mobile
+Quadro T1200 Mobile
+Quadro T2000 Mobile
+Quadro T2000 Max-Q
+Quadro RTX 3000 Mobile
+Quadro RTX 3000 Max-Q
+Quadro RTX 4000 Mobile
+Quadro RTX 4000 Max-Q
+Quadro RTX 5000 Mobile
+Quadro RTX 5000 Max-Q
+Quadro RTX 6000 Mobile
+RTX Ax000 series
+RTX A400
+RTX A1000
+RTX A2000
+12
+RTX A4000
+RTX A4500
+RTX A5000
+RTX A5500
+RTX A6000
+RTX A500 Mobile
+RTX A1000 Mobile
+RTX A1000 Mobile 6GB
+RTX A2000 Mobile
+RTX A3000 Mobile
+RTX A3000 Mobile 12GB
+RTX A4000 Mobile
+RTX A4500 Mobile
+RTX A5000 Mobile
+RTX A5500 Mobile
+RTX Ada Generation
+RTX 2000 Ada Generation
+RTX 4000 SFF Ada Generation
+RTX 4000 Ada Generation
+RTX 4500 Ada Generation
+RTX 5000 Ada Generation
+RTX 5880 Ada Generation
+RTX 6000 Ada Generation
+1 CUDA cores: RT cores: Tensor cores
+RTX 500 Mobile Ada Generation
+RTX 1000 Mobile Ada Generation
+RTX 2000 Mobile Ada Generation
+RTX 3000 Mobile Ada Generation
+RTX 3500 Mobile Ada Generation
+RTX 4000 Mobile Ada Generation
+RTX 5000 Mobile Ada Generation
+RTX PRO Blackwell series
+1 Unified shaders: texture mapping units: render output units: Tensor cores: RT cores
+RTX PRO 2000 Blackwell
+RTX PRO 4000 Blackwell SFF Edition
+RTX PRO 4000 Blackwell
+RTX PRO 4500 Blackwell
+RTX PRO 5000 Blackwell
+RTX PRO 6000 Blackwell Max-Q Workstation Edition
+RTX PRO 6000 Blackwell Workstation Edition
+RTX PRO 500 Blackwell Mobile
+RTX PRO 1000 Blackwell Mobile
+RTX PRO 2000 Blackwell Mobile
+RTX PRO 3000 Blackwell Mobile
+RTX PRO 4000 Blackwell Mobile
+RTX PRO 5000 Blackwell Mobile
+Tegra GPU
+Data center GPUs
+GRID
+Bus type
+GRID K1
+GRID K2
+GRID K340
+GRID K520
+Data from GRID GPUS
+Tesla
+A10G GPU accelerator (PCIe card)-300W TDP, Ampere, 24GB GDDR6@600GB/s, 80 RT Cores
+Console/handheld GPUs
+XGPU(Xbox)
+RSX (PS3)
+NX-SoC (Nintendo Switch)
+August 30, 2019
+Drake (Nintendo Switch 2)
+2 Unified shaders: Texture mapping units : Render output units
+3 Unified shaders (SM count): Texture mapping units : Render output units : Ray tracing cores : Tensor Core

@@ -25,3 +25,76 @@ PacINET","aliases":[],"judge":"heisenbug","src":true},
 "womm_candidates":["COMDEX","ShmooCon","Chaos Communication Congress"],
 "bitflip_candidates":["Developer! Developer! Developer!","Gulaschprogrammiernacht","Wizards of OS"]}}}
 stderr: usage: 15774 in, 20633 out
+--- haiku call, 29s, exit 0, prompt 19571 chars, stdout 6459 chars
+e":"race","src":true},{"name":"INTERSPEECH","aliases":["Interspeech"],"judge":"race","src":true},{"name":"IPDPS","aliases":[],"judge":"heisenbug","src":true},{"name":"ISC High Performance","aliases":["ISC"],"judge":"race","src":true},{"name":"ISCA","aliases":["International Symposium on Computer Architecture"],"judge":"race","src":true},{"name":"ISMAR","aliases":[],"judge":"heisenbug","src":true},{"name":"ISMB","aliases":[],"judge":"heisenbug","src":true},{"name":"ISSCC","aliases":["International Solid-State Circuits Conference"],"judge":"heisenbug","src":true},{"name":"ISSTA","aliases":[],"judge":"heisenbug","src":true},{"name":"KDD","aliases":["SIGKDD"],"judge":"leak","src":true},{"name":"Koli Calling","aliases":[],"judge":"heisenbug","src":true},{"name":"LICS","aliases":["Logic in Computer Science"],"judge":"heisenbug","src":true},{"name":"LISA","aliases":["Large Installation System Administration"],"judge":"race","src":true},{"name":"MICCAI","aliases":[],"judge":"race","src":true},{"name":"MICRO","aliases":["International Symposium on Microarchitecture"],"judge":"race","src":true},{"name":"Middleware","aliases":["ACM Middleware"],"judge":"heisenbug","src":true},{"name":"MobiCom","aliases":[],"judge":"race","src":true},{"name":"MoDELS","aliases":[],"judge":"heisenbug","src":true},{"name":"MSR","aliases":["Mining Software Repositories"],"judge":"heisenbug","src":true}],"womm_candidates":["HICSS","COMPCON","ISSCC"],"bitflip_candidates":["Koli Calling","EuroPLoP","Allerton"]}
+stderr: usage: 13526 in, 5273 out
+--- gemini via claude:claude-sonnet-5-5 call, 33s, exit 0, prompt 7816 chars, stdout 10596 chars
+], "judge": "heisenbug", "src": true},
+{"name": "CASCON", "aliases": [], "judge": "heisenbug", "src": true},
+{"name": "FAccT", "aliases": ["Conference on Fairness, Accountability, and Transparency"], "judge": "heisenbug", "src": true},
+{"name": "ICWSM", "aliases": ["International AAAI Conference on Web and Social Media"], "judge": "heisenbug", "src": true},
+{"name": "ITiCSE", "aliases": ["Innovation and Technology in Computer Science Education"], "judge": "heisenbug", "src": true},
+{"name": "Graphics Interface", "aliases": [], "judge": "heisenbug", "src": true},
+{"name": "EACL", "aliases": ["European Chapter of the ACL conference"], "judge": "heisenbug", "src": true},
+{"name": "COLING", "aliases": ["International Conference on Computational Linguistics"], "judge": "heisenbug", "src": true},
+{"name": "LREC", "aliases": ["Language Resources and Evaluation Conference"], "judge": "heisenbug", "src": true},
+{"name": "ECML/PKDD", "aliases": ["European Conference on Machine Learning and Principles and Practice of Knowledge Discovery"], "judge": "heisenbug", "src": true},
+{"name": "IPSN", "aliases": ["Information Processing in Sensor Networks"], "judge": "heisenbug", "src": true},
+{"name": "DSN", "aliases": ["Dependable Systems and Networks"], "judge": "heisenbug", "src": true},
+{"name": "ICCAD", "aliases": [], "judge": "heisenbug", "src": true}
+], "womm_candidates": ["ICML", "CVPR", "ISSCC"], "bitflip_candidates": ["Koli Calling", "EuroPLoP", "AFIPS National Computer Conference"]}}}
+stderr: usage: 13548 in, 5931 out
+--- haiku call, 26s, exit 0, prompt 15937 chars, stdout 4006 chars
+c":true},{"name":"PPoPP","aliases":[],"judge":"heisenbug","src":true},{"name":"SIGMETRICS","aliases":[],"judge":"heisenbug","src":true},{"name":"SoCG","aliases":[],"judge":"heisenbug","src":true},{"name":"WACV","aliases":[],"judge":"race","src":true},{"name":"SPAA","aliases":[],"judge":"heisenbug","src":true},{"name":"PODC","aliases":[],"judge":"heisenbug","src":true},{"name":"Pacific Symposium on Biocomputing","aliases":["PSB"],"judge":"heisenbug","src":true},{"name":"OFC","aliases":[],"judge":"heisenbug","src":true},{"name":"RTSS","aliases":[],"judge":"heisenbug","src":true},{"name":"VEE","aliases":[],"judge":"heisenbug","src":true},{"name":"SoCC","aliases":["SOCC"],"judge":"heisenbug","src":true},{"name":"TEI","aliases":[],"judge":"heisenbug","src":true},{"name":"SIGDIAL","aliases":[],"judge":"heisenbug","src":true},{"name":"NOSSDAV","aliases":[],"judge":"heisenbug","src":true},{"name":"SIGUCCS","aliases":[],"judge":"heisenbug","src":true},{"name":"MobiHoc","aliases":[],"judge":"heisenbug","src":true},{"name":"VLSI Symposium","aliases":["VLSI Circuits"],"judge":"heisenbug","src":true},{"name":"RECOMB","aliases":[],"judge":"heisenbug","src":true},{"name":"PEARC","aliases":[],"judge":"heisenbug","src":true},{"name":"SIGSPATIAL/GIS","aliases":[],"judge":"heisenbug","src":true},{"name":"PerCom","aliases":[],"judge":"heisenbug","src":true}],"womm_candidates":["Linux Plumbers Conference","SIGGRAPH Asia","SIGCOMM"],"bitflip_candidates":["Onward!","NIME","Ottawa Linux Symposium"]}
+stderr: usage: 9348 in, 4405 out
+--- gemini via claude:claude-sonnet-5-5 call, 47s, exit 0, prompt 7816 chars, stdout 8615 chars
+dge":"race","src":true},
+{"name":"LinuxCon","aliases":[],"judge":"race","src":true},
+{"name":"Kernel Summit","aliases":["Maintainer Summit","Maintainers Summit"],"judge":"heisenbug","src":true},
+{"name":"Linux Plumbers Conference","aliases":["Plumbers Conference"],"judge":"race","src":true},
+{"name":"Ottawa Linux Symposium","aliases":["Linux Symposium"],"judge":"race","src":true},
+{"name":"CIFSTCon","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Euromicro Conference","aliases":[],"judge":"heisenbug","src":true},
+{"name":"SIGMIS-CPR","aliases":["SIGCPR"],"judge":"heisenbug","src":true},
+{"name":"MobiQuitous","aliases":[],"judge":"heisenbug","src":true},
+{"name":"PERSUASIVE","aliases":[],"judge":"heisenbug","src":true},
+{"name":"SYSTOR","aliases":[],"judge":"heisenbug","src":true},
+{"name":"UMAP","aliases":["UMAP (Adjunct Publication)"],"judge":"heisenbug","src":true},
+{"name":"WMT","aliases":[],"judge":"heisenbug","src":true},
+{"name":"SPLC","aliases":["SPLC (A)"],"judge":"heisenbug","src":true},
+{"name":"TCC","aliases":["TCC (1)","TCC (2)"],"judge":"heisenbug","src":true},
+{"name":"iPRES","aliases":[],"judge":"heisenbug","src":true},
+{"name":"NetSoft","aliases":[],"judge":"heisenbug","src":true},
+{"name":"SPIRE","aliases":[],"judge":"heisenbug","src":true},
+{"name":"WiOpt","aliases":[],"judge":"heisenbug","src":true}
+],
+"womm_candidates":["Ottawa Linux Symposium","SIGGRAPH Asia","OOPSLA"],
+"bitflip_candidates":["CIFSTCon","Pacific Symposium on Biocomputing","NIME"]}}}
+stderr: usage: 9370 in, 8620 out
+--- haiku call, 84s, exit 0, prompt 40326 chars, stdout 28499 chars
+"heisenbug","src":true},{"name":"Startup Weekend","aliases":["Startup Weekend (organization)"],"judge":"heisenbug","src":true},{"name":"Tech Field Day","aliases":[],"judge":"heisenbug","src":true},{"name":"VidCon","aliases":[],"judge":"leak","src":true},{"name":"BloggerCon","aliases":[],"judge":"heisenbug","src":true},{"name":"BlogHer","aliases":[],"judge":"heisenbug","src":true},{"name":"Rewired State","aliases":[],"judge":"heisenbug","src":true},{"name":"WikiConference North America","aliases":[],"judge":"heisenbug","src":true},{"name":"Code Camp","aliases":[],"judge":"heisenbug","src":true},{"name":"EuroSTAR Conference","aliases":["EuroSTAR"],"judge":"heisenbug","src":true},{"name":"Bled eConference","aliases":[],"judge":"heisenbug","src":true},{"name":"MuseWeb","aliases":[],"judge":"heisenbug","src":true},{"name":"Northern Voice","aliases":[],"judge":"heisenbug","src":true},{"name":"RecentChangesCamp","aliases":[],"judge":"heisenbug","src":true},{"name":"Games, Learning & Society Conference","aliases":[],"judge":"heisenbug","src":true},{"name":"GameSoundCon","aliases":[],"judge":"heisenbug","src":true},{"name":"Internet Identity Workshop","aliases":[],"judge":"heisenbug","src":true},{"name":"C4 (conference)","aliases":["C4"],"judge":"heisenbug","src":true},{"name":"Kinnernet","aliases":[],"judge":"heisenbug","src":true}],"womm_candidates":["COMDEX","ShmooCon","linux.conf.au"],"bitflip_candidates":["Gulaschprogrammiernacht","Developer! Developer! Developer!","KansasFest"]}
+stderr: usage: 17119 in, 16712 out
+--- gemini via claude:claude-sonnet-5-5 call, 86s, exit 0, prompt 7816 chars, stdout 29026 chars
+judge":"heisenbug","src":true},
+{"name":"EuroSTAR Conference","aliases":["EuroSTAR"],"judge":"heisenbug","src":true},
+{"name":"Superhighway Summit","aliases":[],"judge":"heisenbug","src":true},
+{"name":"Web 2.0 Summit","aliases":["Web 2.0 Expo"],"judge":"race","src":true},
+{"name":"World Internet Conference","aliases":[],"judge":"heisenbug","src":true},
+{"name":"PacINET","aliases":[],"judge":"heisenbug","src":true},
+{"name":"VIEW Conference","aliases":[],"judge":"heisenbug","src":true},
+{"name":"MuseWeb","aliases":[],"judge":"heisenbug","src":true},
+{"name":"C4","aliases":["C4 conference"],"judge":"heisenbug","src":true},
+{"name":"Developer! Developer! Developer!","aliases":["DDD"],"judge":"heisenbug","src":true},
+{"name":"Institutional Web Management Workshop","aliases":["IWMW"],"judge":"heisenbug","src":true},
+{"name":"Kinnernet","aliases":[],"judge":"heisenbug","src":true},
+{"name":"OMR Festival","aliases":["OMR"],"judge":"heisenbug","src":true},
+{"name":"Webist","aliases":[],"judge":"heisenbug","src":true},
+{"name":"ICAART","aliases":[],"judge":"heisenbug","src":true},
+{"name":"ICORES","aliases":[],"judge":"heisenbug","src":true},
+{"name":"ICPRAM","aliases":[],"judge":"heisenbug","src":true},
+{"name":"BIOSTEC","aliases":[],"judge":"heisenbug","src":true},
+{"name":"TOOLS conference series","aliases":["TOOLS"],"judge":"heisenbug","src":true}
+],
+"womm_candidates":["COMDEX","ShmooCon","Interop"],
+"bitflip_candidates":["Gulaschprogrammiernacht","Wizards of OS","KansasFest"]}}}
+stderr: usage: 17141 in, 17026 out

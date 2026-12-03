@@ -3,8 +3,7 @@
   "name": "IOI",
   "aliases": [
    "International Olympiad in Informatics",
-   "International Olympiad of Informatics",
-   "informatics olympiad"
+   "Informatics Olympiad"
   ],
   "sub_kind": "international olympiads",
   "depth": "common"
@@ -19,12 +18,20 @@
   "depth": "mid"
  },
  {
+  "name": "IATI",
+  "aliases": [
+   "International Autumn Tournament in Informatics",
+   "Shumen IATI"
+  ],
+  "sub_kind": "international olympiads",
+  "depth": "deep"
+ },
+ {
   "name": "ICPC",
   "aliases": [
    "ACM ICPC",
-   "ACM-ICPC",
-   "International Collegiate Programming Contest",
-   "ACM International Collegiate Programming Contest"
+   "ACM International Collegiate Programming Contest",
+   "International Collegiate Programming Contest"
   ],
   "sub_kind": "university contests",
   "depth": "common"
@@ -40,6 +47,15 @@
   "depth": "mid"
  },
  {
+  "name": "Universal Cup",
+  "aliases": [
+   "The Universal Cup",
+   "UCup"
+  ],
+  "sub_kind": "university contests",
+  "depth": "mid"
+ },
+ {
   "name": "IEEEXtreme",
   "aliases": [
    "IEEE Xtreme",
@@ -49,10 +65,18 @@
   "depth": "mid"
  },
  {
-  "name": "Universal Cup",
+  "name": "Challenge24",
   "aliases": [
-   "The Universal Cup",
-   "UCup"
+   "Challenge 24",
+   "Challenge24 Hungary"
+  ],
+  "sub_kind": "university contests",
+  "depth": "deep"
+ },
+ {
+  "name": "IPSC",
+  "aliases": [
+   "Internet Problem Solving Contest"
   ],
   "sub_kind": "university contests",
   "depth": "deep"
@@ -60,37 +84,8 @@
  {
   "name": "Bubble Cup",
   "aliases": [
-   "Microsoft Bubble Cup",
-   "Bubble Cup Finals"
-  ],
-  "sub_kind": "university contests",
-  "depth": "deep"
- },
- {
-  "name": "Challenge24",
-  "aliases": [
-   "Challenge 24",
-   "Ericsson Challenge24"
-  ],
-  "sub_kind": "university contests",
-  "depth": "deep"
- },
- {
-  "name": "Petrozavodsk Training Camp",
-  "aliases": [
-   "Petrozavodsk Camp",
-   "Petrozavodsk Contest",
-   "Open Cup",
-   "Petrozavodsk"
-  ],
-  "sub_kind": "university contests",
-  "depth": "deep"
- },
- {
-  "name": "Deadline24",
-  "aliases": [
-   "Deadline 24",
-   "Marathon24"
+   "Bubble Cup Finals",
+   "Microsoft Bubble Cup"
   ],
   "sub_kind": "university contests",
   "depth": "deep"
@@ -99,8 +94,7 @@
   "name": "Google Code Jam",
   "aliases": [
    "Code Jam",
-   "GCJ",
-   "Codejam"
+   "GCJ"
   ],
   "sub_kind": "company-run contests",
   "depth": "common"
@@ -109,8 +103,17 @@
   "name": "Meta Hacker Cup",
   "aliases": [
    "Facebook Hacker Cup",
-   "Hacker Cup",
-   "FB Hacker Cup"
+   "Hacker Cup"
+  ],
+  "sub_kind": "company-run contests",
+  "depth": "common"
+ },
+ {
+  "name": "TopCoder",
+  "aliases": [
+   "Topcoder",
+   "Top Coder",
+   "TopCoder SRM"
   ],
   "sub_kind": "company-run contests",
   "depth": "common"
@@ -125,9 +128,18 @@
   "depth": "mid"
  },
  {
-  "name": "Imagine Cup",
+  "name": "Google Hash Code",
   "aliases": [
-   "Microsoft Imagine Cup"
+   "Hash Code",
+   "HashCode"
+  ],
+  "sub_kind": "company-run contests",
+  "depth": "mid"
+ },
+ {
+  "name": "Microsoft Imagine Cup",
+  "aliases": [
+   "Imagine Cup"
   ],
   "sub_kind": "company-run contests",
   "depth": "mid"
@@ -142,57 +154,10 @@
   "depth": "mid"
  },
  {
-  "name": "Google Hash Code",
+  "name": "Yandex Cup",
   "aliases": [
-   "Hash Code",
-   "Hashcode"
-  ],
-  "sub_kind": "company-run contests",
-  "depth": "mid"
- },
- {
-  "name": "Topcoder SRM",
-  "aliases": [
-   "Single Round Match",
-   "SRM",
-   "TopCoder Single Round Matches"
-  ],
-  "sub_kind": "company-run contests",
-  "depth": "mid"
- },
- {
-  "name": "Yandex Algorithm",
-  "aliases": [
-   "Yandex Algorithm Contest",
-   "Yandex Cup",
-   "Yandex Algorithm Competition"
-  ],
-  "sub_kind": "company-run contests",
-  "depth": "deep"
- },
- {
-  "name": "Russian Code Cup",
-  "aliases": [
-   "RCC",
-   "Russian CodeCup"
-  ],
-  "sub_kind": "company-run contests",
-  "depth": "deep"
- },
- {
-  "name": "Code Jam to I/O for Women",
-  "aliases": [
-   "Code Jam I/O for Women",
-   "Google Code Jam I/O for Women"
-  ],
-  "sub_kind": "company-run contests",
-  "depth": "deep"
- },
- {
-  "name": "TCS CodeVita",
-  "aliases": [
-   "CodeVita",
-   "TCS Code Vita"
+   "Yandex Algorithm",
+   "Yandex Algorithm Contest"
   ],
   "sub_kind": "company-run contests",
   "depth": "deep"
@@ -207,10 +172,28 @@
   "depth": "deep"
  },
  {
+  "name": "Codeforces Global Round",
+  "aliases": [
+   "Codeforces Global Rounds",
+   "CF Global Round"
+  ],
+  "sub_kind": "company-run contests",
+  "depth": "deep"
+ },
+ {
+  "name": "Google APAC",
+  "aliases": [
+   "Google APAC Test",
+   "APAC University Test"
+  ],
+  "sub_kind": "company-run contests",
+  "depth": "deep"
+ },
+ {
   "name": "Codeforces",
   "aliases": [
    "CF",
-   "code forces"
+   "Code Forces"
   ],
   "sub_kind": "online judges",
   "depth": "common"
@@ -219,7 +202,7 @@
   "name": "LeetCode",
   "aliases": [
    "Leet Code",
-   "leetcode.com"
+   "Leetcode"
   ],
   "sub_kind": "online judges",
   "depth": "common"
@@ -228,17 +211,7 @@
   "name": "AtCoder",
   "aliases": [
    "Atcoder",
-   "AtCoder Grand Contest",
    "AtCoder Beginner Contest"
-  ],
-  "sub_kind": "online judges",
-  "depth": "common"
- },
- {
-  "name": "SPOJ",
-  "aliases": [
-   "Sphere Online Judge",
-   "Sphere Online"
   ],
   "sub_kind": "online judges",
   "depth": "common"
@@ -246,11 +219,18 @@
  {
   "name": "Kattis",
   "aliases": [
-   "Open Kattis",
-   "open.kattis.com"
+   "Open Kattis"
   ],
   "sub_kind": "online judges",
-  "depth": "mid"
+  "depth": "common"
+ },
+ {
+  "name": "SPOJ",
+  "aliases": [
+   "Sphere Online Judge"
+  ],
+  "sub_kind": "online judges",
+  "depth": "common"
  },
  {
   "name": "UVa Online Judge",
@@ -258,15 +238,15 @@
    "UVa",
    "UVA",
    "Valladolid Online Judge",
-   "UVa OJ"
+   "onlinejudge.org"
   ],
   "sub_kind": "online judges",
   "depth": "mid"
  },
  {
-  "name": "Timus",
+  "name": "Timus Online Judge",
   "aliases": [
-   "Timus Online Judge",
+   "Timus",
    "acm.timus.ru",
    "Ural Online Judge"
   ],
@@ -286,40 +266,46 @@
   "name": "e-olymp",
   "aliases": [
    "Eolymp",
-   "E-Olymp",
-   "eolymp.com"
+   "E-Olymp"
   ],
   "sub_kind": "online judges",
   "depth": "mid"
  },
  {
-  "name": "CSES Problem Set",
+  "name": "Codeforces Gym",
   "aliases": [
-   "CSES",
-   "CSES.fi"
+   "Gym",
+   "CF Gym"
   ],
   "sub_kind": "online judges",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
-  "name": "Baekjoon Online Judge",
+  "name": "Aizu Online Judge",
   "aliases": [
-   "BOJ",
-   "Baekjoon",
-   "acmicpc.net"
+   "AOJ",
+   "Aizu"
   ],
   "sub_kind": "online judges",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
   "name": "POJ",
   "aliases": [
-   "Peking University Online Judge",
-   "PKU Online Judge",
-   "Peking Online Judge"
+   "Peking Online Judge",
+   "PKU Judge Online"
   ],
   "sub_kind": "online judges",
-  "depth": "mid"
+  "depth": "deep"
+ },
+ {
+  "name": "Beecrowd",
+  "aliases": [
+   "URI Online Judge",
+   "URI Judge"
+  ],
+  "sub_kind": "online judges",
+  "depth": "deep"
  },
  {
   "name": "Luogu",
@@ -331,126 +317,9 @@
   "depth": "deep"
  },
  {
-  "name": "Aizu Online Judge",
-  "aliases": [
-   "AOJ",
-   "Aizu OJ"
-  ],
-  "sub_kind": "online judges",
-  "depth": "deep"
- },
- {
-  "name": "HDU Online Judge",
-  "aliases": [
-   "HDOJ",
-   "HDU OJ",
-   "Hangzhou Dianzi University Online Judge"
-  ],
-  "sub_kind": "online judges",
-  "depth": "deep"
- },
- {
-  "name": "ZOJ",
-  "aliases": [
-   "Zhejiang University Online Judge",
-   "ZJU Online Judge"
-  ],
-  "sub_kind": "online judges",
-  "depth": "deep"
- },
- {
-  "name": "LightOJ",
-  "aliases": [
-   "Light OJ",
-   "lightoj.com"
-  ],
-  "sub_kind": "online judges",
-  "depth": "deep"
- },
- {
-  "name": "Toph",
-  "aliases": [
-   "toph.co"
-  ],
-  "sub_kind": "online judges",
-  "depth": "deep"
- },
- {
-  "name": "Library Checker",
-  "aliases": [
-   "Library Checker Online Judge",
-   "yosupo judge"
-  ],
-  "sub_kind": "online judges",
-  "depth": "deep"
- },
- {
-  "name": "LibreOJ",
-  "aliases": [
-   "Libre OJ",
-   "LOJ"
-  ],
-  "sub_kind": "online judges",
-  "depth": "deep"
- },
- {
-  "name": "UOJ",
-  "aliases": [
-   "Universal Online Judge"
-  ],
-  "sub_kind": "online judges",
-  "depth": "deep"
- },
- {
-  "name": "CS Academy",
-  "aliases": [
-   "CSAcademy",
-   "csacademy.com"
-  ],
-  "sub_kind": "online judges",
-  "depth": "deep"
- },
- {
-  "name": "ICPC Live Archive",
-  "aliases": [
-   "Live Archive",
-   "ACM ICPC Live Archive"
-  ],
-  "sub_kind": "online judges",
-  "depth": "deep"
- },
- {
-  "name": "Virtual Judge",
-  "aliases": [
-   "vjudge",
-   "VJudge"
-  ],
-  "sub_kind": "online judges",
-  "depth": "deep"
- },
- {
-  "name": "CodeAbbey",
-  "aliases": [
-   "Code Abbey",
-   "codeabbey.com"
-  ],
-  "sub_kind": "online judges",
-  "depth": "deep"
- },
- {
-  "name": "Caribbean Online Judge",
-  "aliases": [
-   "COJ",
-   "coj.uci.cu"
-  ],
-  "sub_kind": "online judges",
-  "depth": "deep"
- },
- {
   "name": "HackerRank",
   "aliases": [
-   "Hacker Rank",
-   "hackerrank.com"
+   "Hacker Rank"
   ],
   "sub_kind": "practice and interview platforms",
   "depth": "common"
@@ -458,35 +327,7 @@
  {
   "name": "CodeChef",
   "aliases": [
-   "Code Chef",
-   "codechef.com"
-  ],
-  "sub_kind": "practice and interview platforms",
-  "depth": "common"
- },
- {
-  "name": "Codewars",
-  "aliases": [
-   "Code Wars",
-   "codewars.com"
-  ],
-  "sub_kind": "practice and interview platforms",
-  "depth": "common"
- },
- {
-  "name": "HackerEarth",
-  "aliases": [
-   "Hacker Earth",
-   "hackerearth.com"
-  ],
-  "sub_kind": "practice and interview platforms",
-  "depth": "common"
- },
- {
-  "name": "TopCoder",
-  "aliases": [
-   "Topcoder",
-   "topcoder.com"
+   "Code Chef"
   ],
   "sub_kind": "practice and interview platforms",
   "depth": "common"
@@ -501,6 +342,22 @@
   "depth": "common"
  },
  {
+  "name": "Codewars",
+  "aliases": [
+   "Code Wars"
+  ],
+  "sub_kind": "practice and interview platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "HackerEarth",
+  "aliases": [
+   "Hacker Earth"
+  ],
+  "sub_kind": "practice and interview platforms",
+  "depth": "mid"
+ },
+ {
   "name": "Exercism",
   "aliases": [
    "exercism.io",
@@ -513,7 +370,7 @@
   "name": "CodinGame",
   "aliases": [
    "Coding Game",
-   "codingame.com"
+   "Clash of Code"
   ],
   "sub_kind": "practice and interview platforms",
   "depth": "mid"
@@ -521,52 +378,32 @@
  {
   "name": "Codility",
   "aliases": [
-   "codility.com"
+   "Codility Lessons"
   ],
   "sub_kind": "practice and interview platforms",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
   "name": "CodeSignal",
   "aliases": [
-   "Code Signal",
-   "codesignal.com"
-  ],
-  "sub_kind": "practice and interview platforms",
-  "depth": "mid"
- },
- {
-  "name": "Edabit",
-  "aliases": [
-   "edabit.com"
+   "Code Signal"
   ],
   "sub_kind": "practice and interview platforms",
   "depth": "deep"
  },
  {
-  "name": "Coderbyte",
+  "name": "CodeAbbey",
   "aliases": [
-   "Coder Byte",
-   "coderbyte.com"
+   "Code Abbey"
   ],
   "sub_kind": "practice and interview platforms",
   "depth": "deep"
  },
  {
-  "name": "CheckiO",
+  "name": "Rosalind",
   "aliases": [
-   "Checkio",
-   "checkio.org"
-  ],
-  "sub_kind": "practice and interview platforms",
-  "depth": "deep"
- },
- {
-  "name": "GeeksforGeeks Practice",
-  "aliases": [
-   "GeeksforGeeks",
-   "GfG Practice",
-   "GeeksForGeeks"
+   "Rosalind bioinformatics",
+   "rosalind.info"
   ],
   "sub_kind": "practice and interview platforms",
   "depth": "deep"
@@ -575,8 +412,7 @@
   "name": "Kaggle",
   "aliases": [
    "Kaggle competitions",
-   "Kaggle Competition",
-   "kaggle.com"
+   "Kaggle Competition"
   ],
   "sub_kind": "marathon and heuristic contests",
   "depth": "common"
@@ -591,29 +427,29 @@
   "depth": "mid"
  },
  {
-  "name": "Netflix Prize",
+  "name": "Topcoder Marathon Match",
   "aliases": [
-   "Netflix Challenge",
-   "Netflix Prize competition"
+   "TopCoder Marathon Match",
+   "Marathon Match",
+   "TC Marathon"
   ],
   "sub_kind": "marathon and heuristic contests",
   "depth": "mid"
- },
- {
-  "name": "Topcoder Marathon Match",
-  "aliases": [
-   "Marathon Match",
-   "TopCoder Marathon",
-   "Topcoder Marathon Matches"
-  ],
-  "sub_kind": "marathon and heuristic contests",
-  "depth": "deep"
  },
  {
   "name": "ICFP Programming Contest",
   "aliases": [
    "ICFP Contest",
    "ICFPC"
+  ],
+  "sub_kind": "marathon and heuristic contests",
+  "depth": "deep"
+ },
+ {
+  "name": "Halite",
+  "aliases": [
+   "Halite AI Challenge",
+   "Halite Challenge"
   ],
   "sub_kind": "marathon and heuristic contests",
   "depth": "deep"
@@ -628,47 +464,10 @@
   "depth": "deep"
  },
  {
-  "name": "Halite",
+  "name": "Al Zimmermann's Programming Contests",
   "aliases": [
-   "Halite AI Challenge",
-   "Halite Challenge",
-   "Two Sigma Halite"
-  ],
-  "sub_kind": "marathon and heuristic contests",
-  "depth": "deep"
- },
- {
-  "name": "Google AI Challenge",
-  "aliases": [
-   "AI Challenge",
-   "Ants AI Challenge"
-  ],
-  "sub_kind": "marathon and heuristic contests",
-  "depth": "deep"
- },
- {
-  "name": "SIGMOD Programming Contest",
-  "aliases": [
-   "ACM SIGMOD Programming Contest",
-   "SIGMOD Contest"
-  ],
-  "sub_kind": "marathon and heuristic contests",
-  "depth": "deep"
- },
- {
-  "name": "Russian AI Cup",
-  "aliases": [
-   "RAIC",
-   "Russian AI Cup contest"
-  ],
-  "sub_kind": "marathon and heuristic contests",
-  "depth": "deep"
- },
- {
-  "name": "DrivenData",
-  "aliases": [
-   "DrivenData competitions",
-   "drivendata.org"
+   "Al Zimmermann Contest",
+   "Al Zimmermann Programming Contest"
   ],
   "sub_kind": "marathon and heuristic contests",
   "depth": "deep"
@@ -677,8 +476,7 @@
   "name": "Advent of Code",
   "aliases": [
    "AoC",
-   "AdventOfCode",
-   "adventofcode.com"
+   "AdventOfCode"
   ],
   "sub_kind": "code-golf and puzzle contests",
   "depth": "common"
@@ -686,9 +484,9 @@
  {
   "name": "Code Golf Stack Exchange",
   "aliases": [
+   "Code Golf SE",
    "Programming Puzzles & Code Golf",
    "PPCG",
-   "Code Golf SE",
    "codegolf.stackexchange.com"
   ],
   "sub_kind": "code-golf and puzzle contests",
@@ -707,26 +505,16 @@
   "name": "Underhanded C Contest",
   "aliases": [
    "Underhanded C",
-   "UCC"
+   "Underhanded Coding Contest"
   ],
   "sub_kind": "code-golf and puzzle contests",
-  "depth": "deep"
+  "depth": "mid"
  },
  {
   "name": "Anarchy Golf",
   "aliases": [
-   "Anarchy Golf contest",
-   "golf.shinh.org",
-   "shinh golf"
-  ],
-  "sub_kind": "code-golf and puzzle contests",
-  "depth": "deep"
- },
- {
-  "name": "Code Golf (codegolf.com)",
-  "aliases": [
-   "codegolf.com",
-   "Code Golf Anarchy"
+   "Anarchy Code Golf",
+   "golf.shinh.org"
   ],
   "sub_kind": "code-golf and puzzle contests",
   "depth": "deep"
@@ -734,36 +522,8 @@
  {
   "name": "Obfuscated Perl Contest",
   "aliases": [
-   "Perl Obfuscation Contest",
-   "Obfuscated Perl"
-  ],
-  "sub_kind": "code-golf and puzzle contests",
-  "depth": "deep"
- },
- {
-  "name": "The Weekly Challenge",
-  "aliases": [
-   "Perl Weekly Challenge",
-   "Raku Weekly Challenge",
-   "theweeklychallenge.org"
-  ],
-  "sub_kind": "code-golf and puzzle contests",
-  "depth": "deep"
- },
- {
-  "name": "Everybody Codes",
-  "aliases": [
-   "everybody.codes",
-   "Everybody Codes event"
-  ],
-  "sub_kind": "code-golf and puzzle contests",
-  "depth": "deep"
- },
- {
-  "name": "Underhanded Solidity Contest",
-  "aliases": [
-   "Underhanded Solidity",
-   "USC"
+   "Obfuscated Perl",
+   "TPC Obfuscated Perl"
   ],
   "sub_kind": "code-golf and puzzle contests",
   "depth": "deep"
@@ -772,7 +532,7 @@
   "name": "DOMjudge",
   "aliases": [
    "DOM judge",
-   "DOMJudge"
+   "domjudge.org"
   ],
   "sub_kind": "judging systems",
   "depth": "mid"
@@ -781,18 +541,34 @@
   "name": "CMS",
   "aliases": [
    "Contest Management System",
-   "cms-dev"
+   "CMS Contest Management System"
   ],
   "sub_kind": "judging systems",
-  "depth": "deep"
+  "depth": "mid"
  },
  {
   "name": "PC^2",
   "aliases": [
    "PC2",
    "Programming Contest Control System",
-   "PC squared",
-   "PC-squared"
+   "PC squared"
+  ],
+  "sub_kind": "judging systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Codeforces Polygon",
+  "aliases": [
+   "Polygon",
+   "Polygon platform"
+  ],
+  "sub_kind": "judging systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Mooshak",
+  "aliases": [
+   "Mooshak judge"
   ],
   "sub_kind": "judging systems",
   "depth": "deep"
@@ -807,73 +583,10 @@
   "depth": "deep"
  },
  {
-  "name": "Mooshak",
+  "name": "BOCA",
   "aliases": [
-   "Mooshak judge",
-   "Mooshak system"
-  ],
-  "sub_kind": "judging systems",
-  "depth": "deep"
- },
- {
-  "name": "Codeforces Polygon",
-  "aliases": [
-   "Polygon",
-   "polygon.codeforces.com"
-  ],
-  "sub_kind": "judging systems",
-  "depth": "deep"
- },
- {
-  "name": "BOCA Online Contest Administrator",
-  "aliases": [
-   "BOCA",
-   "BOCA judge"
-  ],
-  "sub_kind": "judging systems",
-  "depth": "deep"
- },
- {
-  "name": "Sphere Engine",
-  "aliases": [
-   "SphereEngine",
-   "Sphere Engine judge"
-  ],
-  "sub_kind": "judging systems",
-  "depth": "deep"
- },
- {
-  "name": "SIO2",
-  "aliases": [
-   "OIOIOI",
-   "sio2project"
-  ],
-  "sub_kind": "judging systems",
-  "depth": "deep"
- },
- {
-  "name": "HUSTOJ",
-  "aliases": [
-   "HUST OJ",
-   "HUST Online Judge"
-  ],
-  "sub_kind": "judging systems",
-  "depth": "deep"
- },
- {
-  "name": "QDUOJ",
-  "aliases": [
-   "QDU OJ",
-   "OnlineJudge QDU"
-  ],
-  "sub_kind": "judging systems",
-  "depth": "deep"
- },
- {
-  "name": "Judgels",
-  "aliases": [
-   "TLX",
-   "TOKI Learning eXperience"
+   "BOCA Online Contest Administrator",
+   "BOCA Judge"
   ],
   "sub_kind": "judging systems",
   "depth": "deep"
@@ -883,15 +596,6 @@
   "aliases": [
    "Judge 0",
    "Judge0 CE"
-  ],
-  "sub_kind": "judging systems",
-  "depth": "deep"
- },
- {
-  "name": "Hydro OJ",
-  "aliases": [
-   "HydroOJ",
-   "Hydro Online Judge"
   ],
   "sub_kind": "judging systems",
   "depth": "deep"

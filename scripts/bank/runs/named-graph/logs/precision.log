@@ -7,3 +7,12 @@ stderr: usage: 6759 in, 4409 out
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py named-graph score  [0s, exit 0]
 named-graph: precision 100% (20/20), tier ok 18/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py named-graph sample  [0s, exit 0]
+named-graph: sampled 20 of 375 unconfirmed answers -> scripts/bank/mined/named-graph/sample.json
+
+--- haiku call, 7s, exit 0, prompt 14780 chars, stdout 2379 chars
+te graph":{"member":true,"tier_ok":false,"why":"Named graph class; well known generalization of bipartite, race more plausible than leak"},"Rado graph":{"member":true,"tier_ok":true,"why":"Named infinite graph in Gallery of named graphs; deep"},"Biggs–Smith graph":{"member":true,"tier_ok":true,"why":"Named special graph, deep specialist"},"vertex-transitive graph":{"member":true,"tier_ok":false,"why":"Named graph class; specialist knowledge, race fits better than leak"},"Laman graph":{"member":true,"tier_ok":true,"why":"Named graph class from rigidity theory; specialist"},"Chang graphs":{"member":true,"tier_ok":false,"why":"Named special graphs (three strongly regular graphs); deep, Heisenbug fits better"},"Petersen family":{"member":true,"tier_ok":true,"why":"Named family of seven graphs (Wikipedia); deep specialist"},"planar graph":{"member":true,"tier_ok":true,"why":"Scope lists planar graph as npe"},"trivially perfect graph":{"member":true,"tier_ok":false,"why":"Named graph class, very obscure; Heisenbug fits better"},"regular graph":{"member":true,"tier_ok":true,"why":"Named graph class; widely known, npe plausible"},"partial k-tree":{"member":true,"tier_ok":true,"why":"Named graph class equivalent to bounded treewidth; deep"},"Moore graph":{"member":true,"tier_ok":false,"why":"Named graph family; specialist but Heisenbug-ish rather than race"},"Clos network":{"member":true,"tier_ok":true,"why":"Interconnection topology named in scope; Wikipedia article; leak/race fit"}}
+stderr: usage: 6818 in, 1008 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py named-graph score  [0s, exit 0]
+named-graph: precision 100% (20/20), tier ok 14/20
+

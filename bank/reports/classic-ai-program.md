@@ -293,13 +293,50 @@ Bit Flip:
 | search | done | 3 |
 | report | running |  |
 
+## classic-ai-program
+_Name an AI program from before 2012_
+
+Works on my machine:
+- [ ] Racter
+- [ ] Cyc
+- [ ] Mark V. Shaney
+- [ ] SHRDLU
+- [ ] other: 
+
+Bit Flip:
+- [ ] Los Alamos chess
+- [ ] Rog-O-Matic
+- [ ] CHAOS
+- [ ] Mark V. Shaney
+- [ ] DAYDREAMER
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 19 |
+| harvest | done | 0 |
+| filter | done | 57 |
+| compare | done | 0 |
+| escalate | done | 28 |
+| merge | done | 17 |
+| aliases | done | 65 |
+| recall | done | 52 |
+| links | done | 0 |
+| precision | done | 0 |
+| search | done | 0 |
+| report | running |  |
+
 ## Precision sample
 
 19/20 sampled answers are members (95%); 17/20 also have an acceptable tier. Not members: Pandorabots (Primarily a chatbot hosting company and service (companies are out of scope), not a named AI program or system. Tier is plausible if it were kept.).
 
 ## Pipeline report
 
-Generated 2026-12-02 23:47 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-03 00:36 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/classic-ai-program.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -311,7 +348,7 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 150, pass B kept 160 of 1116 harvested lines |
 | obvious coverage | PASS | 30/30 obvious answers accepted; skipped: Dragon NaturallySpeaking (its names match 2 different answers) |
-| head recall | PASS | head 29/33 well-known probe answers playable (88%, bar 75% for claude-sonnet-5-5); all depths 58/82 (71%); 23 Inbox-only, 1 added to the Inbox; misses: Maven, Rybka, Belle, Crafty, MoGo, PROSPECTOR, EMYCIN, PUFF, Vampire, Graphplan, SHOP, FF ... (design/recall/classic-ai-program-probe.md) |
+| head recall | PASS | head 25/27 well-known probe answers playable (93%, bar 80% for claude-sonnet-5-5); all depths 58/82 (71%); 24 Inbox-only, 0 added to the Inbox; misses: Maven, Rybka, Belle, Crafty, Mac Hack, MoGo, PROSPECTOR, EMYCIN, PUFF, Vampire, Graphplan, SHOP ... (design/recall/classic-ai-program-probe.md) |
 | link coverage | PASS | 114/175 answers have an article (0 found now) (65%); score.py looks up the rest itself |
 | precision | PASS | 19/20 sampled answers are members (95%), 17/20 with acceptable tier |
 | answer count | PASS | 175 tiered answers (roadmap admission test: at least 40) |
@@ -383,7 +420,7 @@ Bit Flip:
 | escalate | done | 28 |
 | merge | done | 17 |
 | aliases | done | 65 |
-| recall | done | 52 |
+| recall | done | 7 |
 | links | done | 0 |
 | precision | done | 0 |
 | search | done | 0 |

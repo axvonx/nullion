@@ -1,91 +1,16 @@
 {
  "cad-software": [
   {
-   "name": "AutoCAD",
+   "name": "ACIS",
    "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "AutoCAD (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "race",
+   "evidence": "ACIS (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "SolidWorks",
+   "name": "Alibre Design",
    "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "SolidWorks (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "FreeCAD",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "FreeCAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "KiCad",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "KiCad (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "SketchUp",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "SketchUp (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Fusion 360",
-   "aliases": [
-    "Autodesk Fusion",
-    "Fusion"
-   ],
-   "judge": "npe",
-   "evidence": "Autodesk Fusion (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Inventor",
-   "aliases": [
-    "Autodesk Inventor"
-   ],
-   "judge": "npe",
-   "evidence": "Autodesk Inventor (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "CATIA",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "CATIA (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Revit",
-   "aliases": [
-    "Autodesk Revit"
-   ],
-   "judge": "npe",
-   "evidence": "Autodesk Revit (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "OpenSCAD",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "OpenSCAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Rhino",
-   "aliases": [
-    "Rhinoceros 3D"
-   ],
-   "judge": "leak",
-   "evidence": "Rhinoceros 3D (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Onshape",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Onshape (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Solid Edge",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Solid Edge (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "race",
+   "evidence": "Alibre Design (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
    "name": "Altium Designer",
@@ -104,29 +29,84 @@
    "evidence": "Archicad (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "LibreCAD",
+   "name": "Archimedes",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "LibreCAD (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "heisenbug",
+   "evidence": "Archimedes (CAD) (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "Creo",
-   "aliases": [
-    "Creo Parametric",
-    "PTC Creo",
-    "Pro/ENGINEER",
-    "Pro/E"
-   ],
-   "judge": "leak",
-   "evidence": "Creo Elements/View (Wikipedia Category:Computer-aided design software (article titles))"
+   "name": "ArtiosCAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArtiosCAD (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "Siemens NX",
+   "name": "AutoCAD",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AutoCAD (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "AutoCAD Architecture",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AutoCAD Architecture (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "AutoSketch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AutoSketch (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Fusion 360",
    "aliases": [
-    "NX"
+    "Autodesk Fusion"
    ],
-   "judge": "leak",
-   "evidence": "Siemens NX (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "npe",
+   "evidence": "Autodesk Fusion (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Inventor",
+   "aliases": [
+    "Autodesk Inventor"
+   ],
+   "judge": "npe",
+   "evidence": "Autodesk Inventor (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Revit",
+   "aliases": [
+    "Autodesk Revit"
+   ],
+   "judge": "npe",
+   "evidence": "Autodesk Revit (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Autodesk Alias",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Autodesk Alias (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Autotrax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Autotrax (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "PDMS",
+   "aliases": [
+    "AVEVA PDMS"
+   ],
+   "judge": "race",
+   "evidence": "PDMS (software) (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "BRL-CAD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BRL-CAD (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
    "name": "BricsCAD",
@@ -135,81 +115,191 @@
    "evidence": "BricsCAD (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "Vectorworks",
+   "name": "LeoCAD",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "Vectorworks (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "race",
+   "evidence": "LeoCAD (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "Tinkercad",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Tinkercad (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Eagle",
+   "name": "C3D Toolkit",
    "aliases": [
-    "EAGLE (program)"
+    "C3D",
+    "CAD Kernel (C3D)"
+   ],
+   "judge": "race",
+   "evidence": "C3D Toolkit (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "CADAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CADAM (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "CADKEY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CADKEY (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "CADSTAR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CADSTAR (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "CATIA",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CATIA (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Caddie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Caddie (CAD system) (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Cadwork",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cadwork (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Chief Architect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chief Architect Software (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Cimatron",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cimatron (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "CircuitMaker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CircuitMaker (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Claris CAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Claris CAD (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "CorelCAD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CorelCAD (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Creo Parametric",
+   "aliases": [
+    "Creo",
+    "PTC Creo",
+    "Pro/ENGINEER"
+   ],
+   "judge": "npe",
+   "evidence": "Creo Elements/View (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "DAC-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DAC-1 (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "DataCAD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DataCAD (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "DesignSpark Mechanical",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DesignSpark Mechanical (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "DesignSpark PCB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DesignSpark PCB (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Digital Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital Project (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "DipTrace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DipTrace (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "EAGLE",
+   "aliases": [
+    "Eagle"
    ],
    "judge": "leak",
    "evidence": "EAGLE (program) (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "OrCAD",
+   "name": "EasyEDA",
    "aliases": [],
    "judge": "leak",
-   "evidence": "OrCAD (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "EasyEDA (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "TurboCAD",
+   "name": "Electric",
+   "aliases": [
+    "Electric VLSI Design System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Electric (software) (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Euclid",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "TurboCAD (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "heisenbug",
+   "evidence": "Euclid (computer program) (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "Shapr3D",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Shapr3D (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Parasolid",
+   "name": "FastCAD",
    "aliases": [],
    "judge": "race",
-   "evidence": "Parasolid (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "FastCAD (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "OpenCASCADE",
+   "name": "Form-Z",
    "aliases": [
-    "Open Cascade Technology",
-    "OCCT"
+    "formZ"
    ],
    "judge": "race",
-   "evidence": "Open Cascade Technology (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "Form-Z (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "ACIS",
+   "name": "FreeCAD",
    "aliases": [],
-   "judge": "race",
-   "evidence": "ACIS (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "off-by-one",
+   "evidence": "FreeCAD (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "SolveSpace",
+   "name": "FreePCB",
    "aliases": [],
-   "judge": "race",
-   "evidence": "SolveSpace (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "heisenbug",
+   "evidence": "FreePCB (Wikipedia Category:Free computer-aided design software (article titles))"
   },
   {
-   "name": "Mastercam",
+   "name": "Fritzing",
    "aliases": [],
-   "judge": "race",
-   "evidence": "Mastercam (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "MicroStation",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "MicroStation (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "leak",
+   "evidence": "Fritzing (Wikipedia Category:Free computer-aided design software (article titles))"
   },
   {
    "name": "gEDA",
@@ -220,24 +310,54 @@
    "evidence": "GEDA (Wikipedia Category:Free computer-aided design software (article titles))"
   },
   {
-   "name": "Magic",
+   "name": "GenerativeComponents",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GenerativeComponents (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Grasshopper 3D",
    "aliases": [
-    "Magic (software)"
+    "Grasshopper"
    ],
    "judge": "race",
-   "evidence": "Magic (software) (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "Grasshopper 3D (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "LTspice",
+   "name": "GstarCAD",
    "aliases": [],
    "judge": "race",
-   "evidence": "LTspice (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "GstarCAD (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "Alibre Design",
+   "name": "HiCAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HiCAD (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "I-DEAS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "I-DEAS (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "ICEM Surf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ICEM Surf (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "ICAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ICAD (software) (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "IntelliCAD",
    "aliases": [],
    "judge": "race",
-   "evidence": "Alibre Design (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "IntelliCAD (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
    "name": "IRONCAD",
@@ -246,60 +366,151 @@
    "evidence": "IRONCAD (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "SpaceClaim",
+   "name": "KeyCreator",
    "aliases": [],
-   "judge": "race",
-   "evidence": "SpaceClaim (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "heisenbug",
+   "evidence": "KeyCreator (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "Tekla Structures",
+   "name": "KiCad",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "KiCad (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "LibreCAD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LibreCAD (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "LTspice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LTspice (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Magic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Magic (software) (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "MacDraft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MacDraft (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Mastercam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mastercam (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "MEDUSA4",
    "aliases": [
-    "Tekla"
+    "Medusa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MEDUSA4 (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "MicroStation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MicroStation (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "MPDS4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MPDS4 (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "NI Multisim",
+   "aliases": [
+    "Multisim"
    ],
    "judge": "race",
-   "evidence": "Tekla (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "NI Multisim (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "Form-Z",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Form-Z (Wikipedia Category:Computer-aided design software (article titles))"
+   "name": "NI Ultiboard",
+   "aliases": [
+    "Ultiboard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NI Ultiboard (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "QCAD",
+   "name": "Onshape",
    "aliases": [],
-   "judge": "race",
-   "evidence": "QCAD (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "leak",
+   "evidence": "Onshape (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "BRL-CAD",
-   "aliases": [],
+   "name": "Open Cascade Technology",
+   "aliases": [
+    "OpenCASCADE",
+    "OCCT"
+   ],
    "judge": "race",
-   "evidence": "BRL-CAD (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "Open Cascade Technology (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "Fritzing",
+   "name": "OpenSCAD",
    "aliases": [],
-   "judge": "race",
-   "evidence": "Fritzing (Wikipedia Category:Free computer-aided design software (article titles))"
+   "judge": "npe",
+   "evidence": "OpenSCAD (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "DipTrace",
+   "name": "OpenVSP",
    "aliases": [],
-   "judge": "race",
-   "evidence": "DipTrace (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "heisenbug",
+   "evidence": "OpenVSP (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "EasyEDA",
+   "name": "OrCAD",
    "aliases": [],
    "judge": "race",
-   "evidence": "EasyEDA (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "OrCAD (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "CADSTAR",
+   "name": "P-CAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "P-CAD (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "PCB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DesignSpark PCB (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Parasolid",
    "aliases": [],
    "judge": "race",
-   "evidence": "CADSTAR (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "Parasolid (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Pcb-rnd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pcb-rnd (Wikipedia Category:Free computer-aided design software (article titles))"
+  },
+  {
+   "name": "PowerCADD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PowerCADD (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Pro/DESKTOP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pro/DESKTOP (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
    "name": "Proteus Design Suite",
@@ -316,354 +527,32 @@
    "evidence": "Pulsonix (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "DesignSpark Mechanical",
+   "name": "QCAD",
    "aliases": [],
-   "judge": "race",
-   "evidence": "DesignSpark Mechanical (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "leak",
+   "evidence": "QCAD (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "DesignSpark PCB",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "DesignSpark PCB (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Sweet Home 3D",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Sweet Home 3D (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "VariCAD",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "VariCAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "ZWCAD",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "ZWCAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "GstarCAD",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "GstarCAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "IntelliCAD",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "IntelliCAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "CorelCAD",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "CorelCAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "CADKEY",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "CADKEY (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "DataCAD",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "DataCAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Chief Architect",
+   "name": "Rhinoceros 3D",
    "aliases": [
-    "Chief Architect Software"
+    "Rhino"
    ],
-   "judge": "race",
-   "evidence": "Chief Architect Software (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Cimatron",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Cimatron (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "T-FLEX CAD",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "T-FLEX CAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "HiCAD",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "HiCAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Cadwork",
-   "aliases": [
-    "Cadwork Engineer"
-   ],
-   "judge": "race",
-   "evidence": "Cadwork (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Autodesk Alias",
-   "aliases": [
-    "Alias"
-   ],
-   "judge": "race",
-   "evidence": "Autodesk Alias (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "I-DEAS",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "I-DEAS (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Computervision",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Computervision (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "AVEVA PDMS",
-   "aliases": [
-    "PDMS (software)",
-    "Aveva"
-   ],
-   "judge": "race",
-   "evidence": "Aveva (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "KeyCreator",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "KeyCreator (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "PowerCADD",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "PowerCADD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "MacDraft",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "MacDraft (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "AutoSketch",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "AutoSketch (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "FastCAD",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "FastCAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "P-CAD",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "P-CAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Specctra",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Specctra (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "CircuitMaker",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "CircuitMaker (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "NI Multisim",
-   "aliases": [
-    "Multisim"
-   ],
-   "judge": "race",
-   "evidence": "NI Multisim (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "NI Ultiboard",
-   "aliases": [
-    "Ultiboard"
-   ],
-   "judge": "race",
-   "evidence": "NI Ultiboard (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Upverter",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Upverter (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "XCircuit",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "XCircuit (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "LeoCAD",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "LeoCAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Advanced Design System",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Advanced Design System (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "FreePCB",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "FreePCB (Wikipedia Category:Free computer-aided design software (article titles))"
-  },
-  {
-   "name": "pcb-rnd",
-   "aliases": [
-    "Pcb-rnd"
-   ],
-   "judge": "race",
-   "evidence": "Pcb-rnd (Wikipedia Category:Free computer-aided design software (article titles))"
-  },
-  {
-   "name": "Electric",
-   "aliases": [
-    "Electric (software)"
-   ],
-   "judge": "race",
-   "evidence": "Electric (software) (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "TopoR",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "TopoR (Wikipedia Category:Electronic design automation software (article titles))"
-  },
-  {
-   "name": "Digital Project",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Digital Project (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "GenerativeComponents",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "GenerativeComponents (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "VisualARQ",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "VisualARQ (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "ArtiosCAD",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "ArtiosCAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "SolidThinking",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "SolidThinking (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "C3D Toolkit",
-   "aliases": [
-    "C3D",
-    "Russian Geometric Kernel"
-   ],
-   "judge": "race",
-   "evidence": "C3D Toolkit (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "ShapeManager",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ShapeManager (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "leak",
+   "evidence": "Rhinoceros 3D (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
    "name": "Romulus",
-   "aliases": [
-    "Romulus (modelling kernel)"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
    "evidence": "Romulus (modelling kernel) (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "Digital Geometric Kernel",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Digital Geometric Kernel (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "CADAM",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "CADAM (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "DAC-1",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "DAC-1 (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "MEDUSA",
+   "name": "Russian Geometric Kernel",
    "aliases": [
-    "MEDUSA4"
+    "RGK"
    ],
    "judge": "heisenbug",
-   "evidence": "MEDUSA4 (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "MPDS4",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "MPDS4 (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Applicon",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Applicon (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Euclid",
-   "aliases": [
-    "Euclid (computer program)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Euclid (computer program) (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "ICEM Surf",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ICEM Surf (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "UNISURF",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "UNISURF (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "Russian Geometric Kernel (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
    "name": "SCALD",
@@ -672,66 +561,170 @@
    "evidence": "SCALD (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
+   "name": "ShapeManager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ShapeManager (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Shapr3D",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Shapr3D (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Siemens NX",
+   "aliases": [
+    "Unigraphics"
+   ],
+   "judge": "npe",
+   "evidence": "Siemens NX (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "SketchUp",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "SketchUp (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Solid Edge",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Solid Edge (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "SolidThinking",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SolidThinking (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "SolidWorks",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "SolidWorks (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "SolveSpace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SolveSpace (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "SpaceClaim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SpaceClaim (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Sweet Home 3D",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sweet Home 3D (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "T-FLEX CAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "T-FLEX CAD (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Tebis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tebis (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Tekla Structures",
+   "aliases": [
+    "Tekla"
+   ],
+   "judge": "race",
+   "evidence": "Tekla (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Tinkercad",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Tinkercad (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "TopoR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TopoR (Wikipedia Category:Electronic design automation software (article titles))"
+  },
+  {
+   "name": "TurboCAD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TurboCAD (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Upverter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Upverter (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Vectorworks",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Vectorworks (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "VariCAD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VariCAD (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "VisualARQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VisualARQ (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "WorkNC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WorkNC (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "XCircuit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XCircuit (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "ZWCAD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ZWCAD (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Specctra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Specctra (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
    "name": "Digigraphics",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "Digigraphics (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "RUCAPS",
+   "name": "UNISURF",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "RUCAPS (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Caddie",
-   "aliases": [
-    "Caddie (CAD system)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Caddie (CAD system) (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Claris CAD",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Claris CAD (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "UNISURF (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
    "name": "Cobalt",
-   "aliases": [
-    "Cobalt (CAD program)"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
    "evidence": "Cobalt (CAD program) (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Pro/DESKTOP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Pro/DESKTOP (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "ICAD",
-   "aliases": [
-    "ICAD (software)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "ICAD (software) (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Autotrax",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Autotrax (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Archimedes",
-   "aliases": [
-    "Archimedes (CAD)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Archimedes (CAD) (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
    "name": "Gable CAD",
@@ -741,19 +734,37 @@
   },
   {
    "name": "Reflex",
-   "aliases": [
-    "Reflex (building design software)"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
    "evidence": "Reflex (building design software) (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
    "name": "Sonata",
-   "aliases": [
-    "Sonata (building design software)"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
    "evidence": "Sonata (building design software) (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "RUCAPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RUCAPS (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "TARGET 3001",
+   "aliases": [
+    "TARGET"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Morph target animation (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  {
+   "name": "Digital Geometric Kernel",
+   "aliases": [
+    "DGK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Digital Geometric Kernel (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
    "name": "FORAN",
@@ -764,64 +775,32 @@
    "evidence": "FORAN System (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "CR-5000",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "CR-5000 (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
    "name": "CR-8000",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "CR-8000 (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "TARGET",
-   "aliases": [
-    "TARGET (CAD software)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Morph target animation (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Visioncivil",
+   "name": "CR-5000",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Visioncivil (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "CR-5000 (Wikipedia Category:Computer-aided design software (article titles))"
   },
   {
-   "name": "ColorCAM",
+   "name": "Advanced Design System",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "ColorCAM (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Tebis",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Tebis (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "WorkNC",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "WorkNC (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  {
-   "name": "Delcam",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Delcam (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "Advanced Design System (Wikipedia Category:Computer-aided design software (article titles))"
   }
  ],
  "womm_candidates": [
-  "BRL-CAD",
+  "Open Cascade Technology",
   "SolveSpace",
   "gEDA"
  ],
  "bitflip_candidates": [
-  "SCALD",
   "UNISURF",
-  "Digigraphics"
+  "SCALD",
+  "DAC-1"
  ]
 }

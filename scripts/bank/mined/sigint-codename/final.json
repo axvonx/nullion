@@ -1,7 +1,7 @@
 {
  "sigint-codename": [
   {
-   "name": "BLARNEY",
+   "name": "Blarney",
    "aliases": [
     "Blarney (code name)"
    ],
@@ -14,9 +14,7 @@
   },
   {
    "name": "Bullrun",
-   "aliases": [
-    "Bullrun (decryption program)"
-   ],
+   "aliases": [],
    "judge": "off-by-one"
   },
   {
@@ -28,24 +26,19 @@
    "judge": "heisenbug"
   },
   {
-   "name": "DISHFIRE",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
    "name": "DoublePulsar",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "DROPMIRE",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ECHELON",
+   "name": "DISHFIRE",
    "aliases": [],
    "judge": "npe"
+  },
+  {
+   "name": "DROPMIRE",
+   "aliases": [],
+   "judge": "race"
   },
   {
    "name": "EternalBlue",
@@ -97,7 +90,7 @@
   {
    "name": "OAKSTAR",
    "aliases": [],
-   "judge": "leak"
+   "judge": "heisenbug"
   },
   {
    "name": "Operation Eikonal",
@@ -107,15 +100,10 @@
    "judge": "race"
   },
   {
-   "name": "Operation Olympic Games",
-   "aliases": [
-    "Olympic Games"
-   ],
-   "judge": "leak"
-  },
-  {
    "name": "Operation Anarchist",
-   "aliases": [],
+   "aliases": [
+    "Anarchist"
+   ],
    "judge": "heisenbug"
   },
   {
@@ -129,6 +117,11 @@
    "judge": "leak"
   },
   {
+   "name": "PRISM",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
    "name": "RAMPART-A",
    "aliases": [
     "RAMPART"
@@ -140,14 +133,14 @@
    "aliases": [
     "Ragtime (code name)"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "Real Time Regional Gateway",
    "aliases": [
     "RTRG"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "Sentry Eagle",
@@ -172,7 +165,7 @@
    "judge": "race"
   },
   {
-   "name": "STATEROOM",
+   "name": "Stateroom",
    "aliases": [
     "Stateroom (surveillance program)"
    ],
@@ -180,7 +173,11 @@
   },
   {
    "name": "Stellar Wind",
-   "aliases": [],
+   "aliases": [
+    "President's Surveillance Program",
+    "Terrorist Surveillance Program",
+    "Stellar Wind (code name)"
+   ],
    "judge": "off-by-one"
   },
   {
@@ -203,6 +200,28 @@
    "judge": "leak"
   },
   {
+   "name": "ThinThread",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Trailblazer",
+   "aliases": [
+    "Trailblazer Project"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WARRIOR PRIDE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "XKeyscore",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
    "name": "Tempora",
    "aliases": [],
    "judge": "off-by-one"
@@ -223,7 +242,9 @@
   },
   {
    "name": "Operation Socialist",
-   "aliases": [],
+   "aliases": [
+    "Socialist"
+   ],
    "judge": "race"
   },
   {
@@ -238,13 +259,279 @@
    "aliases": [
     "GTE"
    ],
-   "judge": "heisenbug"
+   "judge": "race"
   },
   {
    "name": "Royal Concierge",
    "aliases": [],
-   "judge": "heisenbug",
+   "judge": "race",
    "pin": "bitflip"
+  },
+  {
+   "name": "QUANTUM",
+   "aliases": [
+    "QUANTUM attacks"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "COTTONMOUTH",
+   "aliases": [
+    "COTTONMOUTH-I",
+    "COTTONMOUTH-II",
+    "COTTONMOUTH-III"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DROPOUTJEEP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CANDYGRAM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CROSSBEAM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CTX4000",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CYCLONE-HX9",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEITYBOUNCE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBSR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENTOURAGE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FEEDTROUGH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FIREWALK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GENESIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GODSURGE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GINSU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GOPHERSET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GOURMETTROUGH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HALLUXWATER",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HEADWATER",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HOWLERMONKEY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IRATEMONK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IRONCHEF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JUNIORMINT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JETPLOW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LOUDAUTO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MAESTRO-II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MONKEYCALENDAR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NEBULA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NIGHTSTAND",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NIGHTWATCH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PICASSO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PHOTOANGLO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RAGEMASTER",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCHOOLMONTANA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIERRAMONTANA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STUCCOMONTANA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SOMBERKNAVE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SOUFFLETROUGH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPARROW II",
+   "aliases": [
+    "SPARROW 2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SURLYSPAWN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SWAP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TAWDRYYARD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TOTECHASER",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TOTEGHOSTLY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRINITY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TYPHON HX",
+   "aliases": [
+    "TYPHON"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WATERWITCH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WISTFULTOLL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unified Targeting Tool",
+   "aliases": [
+    "UTT"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Olympic Games",
+   "aliases": [
+    "Operation Olympic Games"
+   ],
+   "judge": "race",
+   "confidence": "low"
   },
   {
    "name": "Upstream",
@@ -252,33 +539,6 @@
     "Upstream collection"
    ],
    "judge": "leak"
-  },
-  {
-   "name": "WARRIOR PRIDE",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "XKeyscore",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "PRISM",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Trailblazer",
-   "aliases": [
-    "Trailblazer Project"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "ThinThread",
-   "aliases": [],
-   "judge": "race"
   }
  ],
  "_samename": {
@@ -286,30 +546,51 @@
   "joined": [],
   "decisions": [
    {
-    "a": "BLARNEY",
+    "a": "Blarney",
     "b": "RAGTIME",
-    "score": 0.42,
+    "score": 0.39,
     "vetted": null,
     "same": false
    },
    {
     "a": "FAIRVIEW",
     "b": "SKYNET",
-    "score": 0.42,
+    "score": 0.52,
     "vetted": null,
     "same": false
    },
    {
     "a": "FAIRVIEW",
-    "b": "STATEROOM",
-    "score": 0.48,
+    "b": "Stateroom",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FAIRVIEW",
+    "b": "Stellar Wind",
+    "score": 0.76,
     "vetted": null,
     "same": false
    },
    {
     "a": "SKYNET",
-    "b": "STATEROOM",
-    "score": 0.19,
+    "b": "Stateroom",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SKYNET",
+    "b": "Stellar Wind",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stateroom",
+    "b": "Stellar Wind",
+    "score": 0.3,
     "vetted": null,
     "same": false
    }

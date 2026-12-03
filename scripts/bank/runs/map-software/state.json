@@ -59,43 +59,43 @@
   },
   "recall": {
    "status": "done",
-   "started": "2026-12-02T23:44:54+00:00",
-   "seconds": 61,
+   "started": "2026-12-03T00:36:13+00:00",
+   "seconds": 15,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:56+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:29+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-12-02T23:45:56+00:00",
+   "started": "2026-12-03T00:36:29+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:56+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:29+00:00"
   },
   "precision": {
    "status": "done",
-   "started": "2026-12-02T23:45:56+00:00",
+   "started": "2026-12-03T00:36:29+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:56+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:29+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-12-02T23:45:56+00:00",
+   "started": "2026-12-03T00:36:29+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:56+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:29+00:00"
   },
   "report": {
    "status": "done",
-   "started": "2026-12-02T23:45:56+00:00",
+   "started": "2026-12-03T00:36:29+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:56+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:29+00:00"
   }
  },
  "gates": {
@@ -112,7 +112,7 @@
   "head recall": {
    "stage": "recall",
    "level": "pass",
-   "detail": "head 35/40 well-known probe answers playable (88%, bar 75% for claude-sonnet-5-5); all depths 107/126 (85%); 8 Inbox-only, 11 added to the Inbox; misses: SYMAP, Intergraph MGE, Maperitive, Tilemaker, Pelias, OpenTripPlanner, QField, Avenza Maps, Garmin, Sygic, CoPilot, Magic Earth ... (design/recall/map-software-probe.md)"
+   "detail": "head 24/27 well-known probe answers playable (89%, bar 80% for claude-sonnet-5-5); all depths 107/126 (85%); 19 Inbox-only, 0 added to the Inbox; misses: Garmin, Sygic, CoPilot, Magic Earth, SYMAP, Intergraph MGE, TileServer GL, QGIS Server, Maperitive, Tilemaker, Mapsforge, ArcGlobe ... (design/recall/map-software-probe.md)"
   },
   "link coverage": {
    "stage": "links",
@@ -164,14 +164,14 @@
  "obvious": "map-software: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: ArcMap (its names match 2 different answers); Mapbox (its names match 2 different answers)",
  "sources": "20 listed answers the bank lacks; 17 proposed sources exist (design/source-audit/map-software.md)",
  "recall": {
-  "head_share": 0.875,
-  "head_n": 40,
-  "bar": 0.75,
+  "head_share": 0.889,
+  "head_n": 27,
+  "bar": 0.8,
   "writer": "claude-sonnet-5-5",
   "playable": 107,
   "real": 126,
-  "inbox_only": 8,
-  "added": 11,
+  "inbox_only": 19,
+  "added": 0,
   "not_members": 1,
   "report": "design/recall/map-software-probe.md"
  },

@@ -835,19 +835,149 @@ Trophic coherence
 Wait-for graph
 Why–because analysis
 Woodall's conjecture
+## source: Wikipedia page: Gallery of named graphs (list entries)
+Balaban 10-cage
+Balaban 11-cage
+Bidiakis cube
+Brinkmann graph
+Bull graph
+Butterfly graph
+Chvátal graph
+Diamond graph
+Dürer graph
+Ellingham–Horton 54-graph
+Ellingham–Horton 78-graph
+Errera graph
+Franklin graph
+Frucht graph
+Goldner–Harary graph
+Golomb graph
+Grötzsch graph
+Harries graph
+Harries–Wong graph
+Herschel graph
+Hoffman graph
+Hofman Graph H(12,4)
+Holt graph
+Horton graph
+Kittell graph
+Markström graph
+McGee graph
+Meredith graph
+Moser spindle
+Sousselier graph
+Poussin graph
+Robertson graph
+Sylvester graph
+Tutte's fragment
+Tutte graph
+Young–Fibonacci graph
+Wagner graph
+Wells graph
+Wiener–Araya graph
+Windmill graph
+Clebsch graph
+Cameron graph
+Petersen graph
+Hall–Janko graph
+Hoffman–Singleton graph
+Higman–Sims graph
+Paley graph of order 13
+Shrikhande graph
+Schläfli graph
+Brouwer–Haemers graph
+Local McLaughlin graph
+Perkel graph
+Gewirtz graph
+Heawood graph
+Möbius–Kantor graph
+Pappus graph
+Desargues graph
+Nauru graph
+Coxeter graph
+Tutte–Coxeter graph
+Dyck graph
+Klein graph
+Foster graph
+Biggs–Smith graph
+The Rado graph
+Folkman graph
+Gray graph
+Ljubljana graph
+Tutte 12-cage
+K_1
+K_2
+K_3
+K_4
+K_5
+K_6
+K_7
+K_8
+K_{2,3}
+K_{3,3}, the utility graph
+K_{2,4}
+K_{3,4}
+C_3
+C_4
+C_5
+C_6
+20-fullerene (dodecahedral graph)
+24-fullerene (Hexagonal truncated trapezohedron graph)
+26-fullerene graph
+60-fullerene (truncated icosahedral graph)
+70-fullerene
+Cube n=8, m=12
+Octahedron n=6, m=12
+Dodecahedron n=20, m=30
+Icosahedron n=12, m=30
+Truncated tetrahedron
+Truncated cube
+Truncated octahedron
+Truncated dodecahedron
+Truncated icosahedron
+Blanuša snark (first)
+Blanuša snark (second)
+Double-star snark
+Flower snark
+Loupekine snark (first)
+Loupekine snark (second)
+Szekeres snark
+Tietze graph
+Watkins snark
+Individual graphs
+Highly symmetric graphs
+Strongly regular graphs
+Symmetric graphs
+Semi-symmetric graphs
+Graph families
+Complete graphs
+Complete bipartite graphs
+Cycles
+Friendship graphs
+Fullerene graphs
+Platonic solids
+Truncated solids
+Snarks
+Star
+Wheel graphs
+Other graphs
+Gear
+Helm
+Lobster
+Web
 ## source: dblp (head nouns: graph, graphs, tree, network, topology, digraph)
 ## source: src/complexity-zoology (head nouns: graph, graphs, tree, network, topology, digraph)
-2  output graph
 2  current_graph
+2  output graph
 ## source: src/llvm (head nouns: graph, graphs, tree, network, topology, digraph)
-15  flow graph
 15  control flow graph
+15  flow graph
 13  call graph
 8  acyclic graph
 8  directed acyclic graph
 8  source tree
-7  abstract syntax tree
 7  syntax tree
+7  abstract syntax tree
 6  dominator tree
 6  llvm source tree
 5  directed graph
@@ -858,28 +988,27 @@ Woodall's conjecture
 3  into tree
 3  spanning tree
 3  dependence graph
-3  CallGraph
 3  DominatorTree
+3  CallGraph
 3  function call graph
 3  dependency graph
 3  ViewGraph
 3  tip tree
-2  separate directory tree
 2  directory tree
-2  getEmptyTree
+2  separate directory tree
+2  filterTree
 2  ImutAVLTree
 2  getCanonicalTree
-2  filterTree
-2  balanced tree
+2  getEmptyTree
 2  search tree
-2  over graph
 2  generic graph
-2  RadixTree
+2  over graph
 2  radix tree
+2  RadixTree
 2  prefix tree
 2  walk tree
-2  light tree
 2  IntervalTree
+2  light tree
 2  DeltaTree
 2  DirectedGraph
 2  cycle tree
@@ -911,8 +1040,8 @@ Woodall's conjecture
 3  async call graph
 2  document tree
 2  parse tree
-2  task graph
 2  interactive flame graph
+2  task graph
 2  flame graph
 2  partial dom tree
 2  large directory tree
@@ -923,8 +1052,8 @@ Woodall's conjecture
 2  form network
 ## source: src/rust (head nouns: graph, graphs, tree, network, topology, digraph)
 3  entire tree
-2  drop_tree
 2  like tree
+2  drop_tree
 2  search_tree
 ## source: src/openjdk (head nouns: graph, graphs, tree, network, topology, digraph)
 6  up tree
@@ -932,13 +1061,12 @@ Woodall's conjecture
 6  computation tree
 4  red-black tree
 4  entire tree
-4  balanced tree
 3  converted tree
 3  object graph
 2  empty tree
 2  binary tree
-2  create tree
 2  we tree
+2  create tree
 2  swap tree
 2  down tree
 2  node tree
@@ -956,9 +1084,9 @@ Woodall's conjecture
 2  length network
 2  kernel source tree
 2  socket network
+2  extent tree
 2  free space tree
 2  space tree
-2  extent tree
 2  different network
 2  spanning tree
 2  host network

@@ -39,3 +39,50 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 system-on-chip: filled 270 answers
 then: npm run bank:index && npm test
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py system-on-chip /Users/axvon/nullion/scripts/bank/mined/system-on-chip/final.json /Users/axvon/nullion/scripts/bank/mined/system-on-chip/agreed /Users/axvon/nullion/scripts/bank/mined/system-on-chip/resolved  [0s, exit 0]
+note: Apple T2: batches disagree (race vs leak); keeping the shallower
+note: Snapdragon X Elite: batches disagree (leak vs npe); keeping the shallower
+note: Snapdragon X Plus: batches disagree (race vs leak); keeping the shallower
+note: MediaTek MT8173: batches disagree (heisenbug vs race); keeping the shallower
+note: MediaTek MT8195: batches disagree (heisenbug vs race); keeping the shallower
+note: Exynos 7420: batches disagree (race vs leak); keeping the shallower
+note: Exynos 9810: batches disagree (leak vs race); keeping the shallower
+note: Exynos 990: batches disagree (leak vs race); keeping the shallower
+note: Apple A4: batches disagree (leak vs npe); keeping the shallower
+note: Apple A7: batches disagree (leak vs npe); keeping the shallower
+note: Apple A17 Pro: batches disagree (leak vs npe); keeping the shallower
+note: Apple M5: batches disagree (npe vs leak); keeping the shallower
+note: Rockchip RK3308: batches disagree (heisenbug vs race); keeping the shallower
+note: Rockchip RK3368: batches disagree (heisenbug vs race); keeping the shallower
+note: Allwinner H6: batches disagree (race vs leak); keeping the shallower
+note: Tegra K1 64-bit: batches disagree (race vs leak); keeping the shallower
+note: Tegra X2: batches disagree (race vs leak); keeping the shallower
+note: Tegra Xavier: batches disagree (race vs leak); keeping the shallower
+note: Tegra Thor: batches disagree (race vs leak); keeping the shallower
+note: NXP DPAA2: batches disagree (heisenbug vs race); keeping the shallower
+note: Apple M3 Max: batches disagree (npe vs leak); keeping the shallower
+note: Allwinner A523: batches disagree (heisenbug vs race); keeping the shallower
+system-on-chip: 416 new candidates -> /Users/axvon/nullion/scripts/bank/mined/system-on-chip/final.json; 0 aliases added to bank/hardware-security-history/system-on-chip.md
+
+--- haiku call, 6s, exit 0, prompt 6001 chars, stdout 1001 chars
+{"0":"same","1":"different","2":"different","3":"different","4":"different","5":"different","6":"different","7":"different","8":"different","9":"different","10":"different","11":"different","12":"different","13":"different","14":"different","15":"different","16":"different","17":"different","18":"different","19":"different","20":"different","21":"different","22":"different","23":"different","24":"different","25":"different","26":"different","27":"same","28":"different","29":"different","30":"different","31":"different","32":"different","33":"different","34":"different","35":"different","36":"different","37":"different","38":"different","39":"different","40":"different","41":"different","42":"different","43":"different","44":"different","45":"different","46":"different","47":"different","48":"different","49":"different","50":"different","51":"different","52":"different","53":"different","54":"different","55":"different","56":"different","57":"different","58":"different","59":"different"}
+stderr: usage: 4463 in, 716 out
+--- haiku call, 3s, exit 0, prompt 5931 chars, stdout 1011 chars
+{"0":"different","1":"different","2":"different","3":"different","4":"different","5":"different","6":"different","7":"different","8":"different","9":"different","10":"different","11":"different","12":"different","13":"different","14":"different","15":"different","16":"different","17":"different","18":"different","19":"different","20":"different","21":"different","22":"different","23":"different","24":"different","25":"different","26":"different","27":"different","28":"different","29":"different","30":"different","31":"different","32":"different","33":"different","34":"different","35":"different","36":"different","37":"different","38":"different","39":"different","40":"different","41":"different","42":"different","43":"different","44":"different","45":"different","46":"different","47":"different","48":"different","49":"different","50":"different","51":"different","52":"different","53":"different","54":"different","55":"different","56":"different","57":"different","58":"different","59":"different"}
+stderr: usage: 4528 in, 386 out
+--- haiku call, 4s, exit 0, prompt 6368 chars, stdout 1011 chars
+{"0":"different","1":"different","2":"different","3":"different","4":"different","5":"different","6":"different","7":"different","8":"different","9":"different","10":"different","11":"different","12":"different","13":"different","14":"different","15":"different","16":"different","17":"different","18":"different","19":"different","20":"different","21":"different","22":"different","23":"different","24":"different","25":"different","26":"different","27":"different","28":"different","29":"different","30":"different","31":"different","32":"different","33":"different","34":"different","35":"different","36":"different","37":"different","38":"different","39":"different","40":"different","41":"different","42":"different","43":"different","44":"different","45":"different","46":"different","47":"different","48":"different","49":"different","50":"different","51":"different","52":"different","53":"different","54":"different","55":"different","56":"different","57":"different","58":"different","59":"different"}
+stderr: usage: 4999 in, 515 out
+--- haiku call, 3s, exit 0, prompt 5157 chars, stdout 1011 chars
+{"0":"different","1":"different","2":"different","3":"different","4":"different","5":"different","6":"different","7":"different","8":"different","9":"different","10":"different","11":"different","12":"different","13":"different","14":"different","15":"different","16":"different","17":"different","18":"different","19":"different","20":"different","21":"different","22":"different","23":"different","24":"different","25":"different","26":"different","27":"different","28":"different","29":"different","30":"different","31":"different","32":"different","33":"different","34":"different","35":"different","36":"different","37":"different","38":"different","39":"different","40":"different","41":"different","42":"different","43":"different","44":"different","45":"different","46":"different","47":"different","48":"different","49":"different","50":"different","51":"different","52":"different","53":"different","54":"different","55":"different","56":"different","57":"different","58":"different","59":"different"}
+stderr: usage: 4169 in, 305 out
+--- haiku call, 1s, exit 0, prompt 1080 chars, stdout 161 chars
+{"0":"different","1":"different","2":"different","3":"different","4":"different","5":"different","6":"different","7":"different","8":"different","9":"different"}
+stderr: usage: 1846 in, 55 out
+--- haiku call, 6s, exit 0, prompt 15374 chars, stdout 884 chars
+{"bitflip":{"name":"Sony Handheld Engine","why":"A real Sony SoC from the mid-2000s Clié PDA era, documented but almost nobody would think to type it."},"womm":[],"womm_none":"No answer here has a nameable in-joke or shibboleth reputation. The famous SoCs (Snapdragon, M1, RP2040, Tegra) are sincere answers for any tech-literate player, and the deep cuts are merely obscure, not known as the clever pick.","contenders":{"bitflip":[{"name":"Motorola X8 Mobile Computing System","why":"The Moto X's custom multi-core SoC with dedicated contextual and language processors; real and documented, but few would recall the name."},{"name":"Vortex86","why":"An x86-compatible SoC line from DM&P in Taiwan, used in industrial boards; real and very rarely named."},{"name":"Lantiq XWAY","why":"A MIPS-based router and VoIP gateway SoC family, known mainly to OpenWrt developers."}],"womm":[]}}
+stderr: usage: 9682 in, 686 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/system-on-chip/final.json /Users/axvon/nullion-corpora  [2s, exit 0]
+system-on-chip: filled 414 answers
+then: npm run bank:index && npm test
+

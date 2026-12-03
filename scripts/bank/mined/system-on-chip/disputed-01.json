@@ -1,0 +1,501 @@
+[
+ {
+  "name": "Amlogic T7",
+  "a": {
+   "name": "Amlogic T7",
+   "aliases": [
+    "a311d2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "amlogic-t7 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Allwinner H313",
+  "a": {
+   "name": "Allwinner H313",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Allwinner H618",
+  "a": {
+   "name": "Allwinner H618",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Allwinner A527",
+  "a": {
+   "name": "Allwinner A527",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Allwinner T527",
+  "a": {
+   "name": "Allwinner T527",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Allwinner H728",
+  "a": {
+   "name": "Allwinner H728",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amlogic S905Y4",
+  "a": null,
+  "b": {
+   "name": "Amlogic S905Y4",
+   "aliases": [
+    "S4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "meson-s4 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amlogic A311D2",
+  "a": null,
+  "b": {
+   "name": "Amlogic A311D2",
+   "aliases": [
+    "T7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "amlogic-t7 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NXP QorIQ",
+  "a": {
+   "name": "NXP QorIQ",
+   "aliases": [
+    "QorIQ",
+    "Layerscape"
+   ],
+   "judge": "race",
+   "evidence": "qoriq-bman-portals (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tegra",
+  "a": {
+   "name": "Tegra",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Apple A18",
+  "a": {
+   "name": "Apple A18",
+   "aliases": [
+    "t8140",
+    "T8140"
+   ],
+   "judge": "leak",
+   "evidence": "t8140 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NXP i.MX 8DXP",
+  "a": null,
+  "b": {
+   "name": "NXP i.MX 8DXP",
+   "aliases": [
+    "i.MX8DXP",
+    "imx8dxp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imx8dxp (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MSM7000",
+  "a": {
+   "name": "MSM7000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSM7000 (Wikipedia Category:System on a chip (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Snapdragon 7c",
+  "a": {
+   "name": "Snapdragon 7c",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Snapdragon 7c/7c+ Compute Platforms (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Snapdragon XR1",
+  "a": {
+   "name": "Snapdragon XR1",
+   "aliases": [
+    "XR1"
+   ],
+   "judge": "race",
+   "evidence": "Snapdragon XR1 was announced in May 2018, is designed for Augmented reality, Virtual reality and mixed reality. (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "MSM8974",
+  "a": {
+   "name": "MSM8974",
+   "aliases": [
+    "Snapdragon 800"
+   ],
+   "judge": "race",
+   "evidence": "Snapdragon 800 series (2013–2021) (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "QCS605",
+  "a": {
+   "name": "QCS605",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QCS605 (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "QCS404",
+  "a": {
+   "name": "QCS404",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QCS404 (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Snapdragon Wear 3100",
+  "a": {
+   "name": "Snapdragon Wear 3100",
+   "aliases": [
+    "Wear 3100"
+   ],
+   "judge": "race",
+   "evidence": "Wear 3100 (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "R-Car H3",
+  "a": {
+   "name": "R-Car H3",
+   "aliases": [
+    "r8a77951"
+   ],
+   "judge": "race",
+   "evidence": "r8a77951 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "R-Car M3-W",
+  "a": {
+   "name": "R-Car M3-W",
+   "aliases": [
+    "r8a77960"
+   ],
+   "judge": "race",
+   "evidence": "r8a77960 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "R-Car M3-N",
+  "a": {
+   "name": "R-Car M3-N",
+   "aliases": [
+    "r8a77965"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r8a77965 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "R-Car V3M",
+  "a": {
+   "name": "R-Car V3M",
+   "aliases": [
+    "r8a77970"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r8a77970 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "R-Car V3H",
+  "a": {
+   "name": "R-Car V3H",
+   "aliases": [
+    "r8a77980"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r8a77980 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "R-Car E3",
+  "a": {
+   "name": "R-Car E3",
+   "aliases": [
+    "r8a77990"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r8a77990 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "R-Car D3",
+  "a": {
+   "name": "R-Car D3",
+   "aliases": [
+    "r8a77995"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r8a77995 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "R-Car V3U",
+  "a": {
+   "name": "R-Car V3U",
+   "aliases": [
+    "r8a779a0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r8a779a0 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "R-Car S4",
+  "a": {
+   "name": "R-Car S4",
+   "aliases": [
+    "r8a779f0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r8a779f0 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "R-Car V4H",
+  "a": {
+   "name": "R-Car V4H",
+   "aliases": [
+    "r8a779g0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r8a779g0 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "R-Car V4M",
+  "a": {
+   "name": "R-Car V4M",
+   "aliases": [
+    "r8a779h0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r8a779h0 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "R-Car X5H",
+  "a": {
+   "name": "R-Car X5H",
+   "aliases": [
+    "r8a78000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r8a78000 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RZ/G2UL",
+  "a": {
+   "name": "RZ/G2UL",
+   "aliases": [
+    "r9a07g043"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r9a07g043 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RZ/V2L",
+  "a": {
+   "name": "RZ/V2L",
+   "aliases": [
+    "r9a07g054"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r9a07g054 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RZ/G3S",
+  "a": {
+   "name": "RZ/G3S",
+   "aliases": [
+    "r9a08g045"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r9a08g045 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RZ/G2LC",
+  "a": {
+   "name": "RZ/G2LC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RZ/V2M",
+  "a": {
+   "name": "RZ/V2M",
+   "aliases": [
+    "r9a09g011"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r9a09g011 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RZ/G3E",
+  "a": {
+   "name": "RZ/G3E",
+   "aliases": [
+    "r9a09g047"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r9a09g047 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RZ/G3L",
+  "a": {
+   "name": "RZ/G3L",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RZ/V2N",
+  "a": {
+   "name": "RZ/V2N",
+   "aliases": [
+    "r9a09g056"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r9a09g056 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RZ/T2H",
+  "a": {
+   "name": "RZ/T2H",
+   "aliases": [
+    "r9a09g077"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r9a09g077 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

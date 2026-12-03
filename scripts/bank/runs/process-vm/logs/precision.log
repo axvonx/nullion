@@ -7,3 +7,9 @@ stderr: usage: 6663 in, 1087 out
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py process-vm score  [0s, exit 0]
 process-vm: precision 100% (20/20), tier ok 20/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py process-vm sample  [0s, exit 0]
+process-vm: sampled 20 of 79 unconfirmed answers -> scripts/bank/mined/process-vm/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py process-vm score  [0s, exit 0]
+process-vm: precision 100% (20/20), tier ok 20/20
+

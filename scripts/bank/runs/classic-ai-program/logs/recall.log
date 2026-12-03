@@ -72,3 +72,6 @@ classic-ai-program: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped
 --- haiku call, 2s, exit 0, prompt 4791 chars, stdout 196 chars
 [{"guess": "Mac Hack", "member": true, "name": "Mac Hack", "tier": "heisenbug", "why": "Richard Greenblatt's MIT chess program (Mac Hack VI, 1966-67), the first to compete in human tournaments."}]
 stderr: usage: 3245 in, 93 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py classic-ai-program  [1s, exit 0]
+classic-ai-program: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Dragon NaturallySpeaking (its names match 2 different answers)
+

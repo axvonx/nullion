@@ -45,3 +45,25 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 cad-software: filled 129 answers
 then: npm run bank:index && npm test
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py cad-software /Users/axvon/nullion/scripts/bank/mined/cad-software/final.json /Users/axvon/nullion/scripts/bank/mined/cad-software/agreed /Users/axvon/nullion/scripts/bank/mined/cad-software/resolved  [0s, exit 0]
+note: Tinkercad: batches disagree (leak vs npe); keeping the shallower
+note: Creo: batches disagree (npe vs leak); keeping the shallower
+note: NX: batches disagree (npe vs leak); keeping the shallower
+note: TurboCAD: batches disagree (race vs leak); keeping the shallower
+note: Cadwork: batches disagree (heisenbug vs race); keeping the shallower
+note: DesignSpark Mechanical: batches disagree (heisenbug vs race); keeping the shallower
+note: Digital Project: batches disagree (heisenbug vs race); keeping the shallower
+note: VisualARQ: batches disagree (heisenbug vs race); keeping the shallower
+note: SolidThinking: batches disagree (heisenbug vs race); keeping the shallower
+cad-software: 133 new candidates -> /Users/axvon/nullion/scripts/bank/mined/cad-software/final.json; 0 aliases added to bank/data-graphics-algorithms/cad-software.md
+
+--- haiku call, 1s, exit 0, prompt 441 chars, stdout 31 chars
+{"0": "same", "1": "different"}
+stderr: usage: 1463 in, 16 out
+--- haiku call, 9s, exit 0, prompt 9640 chars, stdout 1047 chars
+{"bitflip":{"name":"UNISURF","why":"Pierre Bézier's 1960s Renault surface-design system is real and well documented, but almost nobody would type it."},"womm":[],"womm_none":"No candidate passes all three tests: the famous names are sincere answers, and the deep cuts (Parasolid, gEDA, SolveSpace) are specialist knowledge without a nameable in-joke reputation.","contenders":{"bitflip":[{"name":"SCALD","why":"Stanford's Structured Computer Aided Logic Design system, later used at Valid Logic, is a real but nearly forgotten EDA ancestor."},{"name":"Romulus","why":"The 1970s Shape Data solid modeler was an ancestor of Parasolid, so it is verifiable but almost no one would think of it."},{"name":"DAC-1","why":"GM and IBM's 1960s Design Augmented by Computers is a landmark system, but it is more recalled by historians than typed."}],"womm":[{"name":"BRL-CAD","kind":"insider","why":"Mike Muuss's US Army solid modeler, from 1979 and among the oldest open-source projects, is a hacker-lore deep cut, but it is close to specialist trivia."}]}}
+stderr: usage: 5763 in, 1023 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/cad-software/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+cad-software: filled 132 answers
+then: npm run bank:index && npm test
+

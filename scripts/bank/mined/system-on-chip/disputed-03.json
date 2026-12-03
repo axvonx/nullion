@@ -1,0 +1,242 @@
+[
+ {
+  "name": "MT2625",
+  "a": null,
+  "b": {
+   "name": "MT2625",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MT2625 (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "MT2712",
+  "a": null,
+  "b": {
+   "name": "MT2712",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MT2712 (Autus I20) (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Kompanio 500",
+  "a": null,
+  "b": {
+   "name": "Kompanio 500",
+   "aliases": [
+    "MT8183"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kompanio 500 (MT8183V) (prev. Helio P60T) (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Filogic 880",
+  "a": null,
+  "b": {
+   "name": "Filogic 880",
+   "aliases": [
+    "MT7988A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MT7988A Filogic 880 (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Exynos 2200",
+  "a": null,
+  "b": {
+   "name": "Exynos 2200",
+   "aliases": [
+    "S5E9925"
+   ],
+   "judge": "leak",
+   "evidence": "Exynos 2200 (S5E9925) (Wikipedia page: Exynos (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Exynos 5422",
+  "a": null,
+  "b": {
+   "name": "Exynos 5422",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Exynos Auto V920",
+  "a": null,
+  "b": {
+   "name": "Exynos Auto V920",
+   "aliases": [
+    "S5AV920"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Exynos Auto V920 (S5AV920) (Wikipedia page: Exynos (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Apple M3",
+  "a": null,
+  "b": {
+   "name": "Apple M3",
+   "aliases": [
+    "M3"
+   ],
+   "judge": "npe",
+   "evidence": "Apple M3 (Wikipedia page: Apple silicon (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Apple S9",
+  "a": null,
+  "b": {
+   "name": "Apple S9",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apple S9 (Wikipedia page: Apple silicon (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Apple W1",
+  "a": null,
+  "b": {
+   "name": "Apple W1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple W1 (Wikipedia page: Apple silicon (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Rockchip PX30",
+  "a": null,
+  "b": {
+   "name": "Rockchip PX30",
+   "aliases": [
+    "PX30"
+   ],
+   "judge": "race",
+   "evidence": "RK3326 & PX30 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Rockchip RK2918",
+  "a": null,
+  "b": {
+   "name": "Rockchip RK2918",
+   "aliases": [
+    "RK2918"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RK2918 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Rockchip RK3036",
+  "a": null,
+  "b": {
+   "name": "Rockchip RK3036",
+   "aliases": [
+    "RK3036"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RK3036 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Tegra T239",
+  "a": {
+   "name": "Tegra T239",
+   "aliases": [
+    "T239",
+    "Drake"
+   ],
+   "judge": "heisenbug",
+   "evidence": "T239 \"Drake\" (Wikipedia page: Tegra (list entries))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "AMD Gorgon Point",
+  "a": {
+   "name": "AMD Gorgon Point",
+   "aliases": [
+    "Gorgon Point",
+    "Ryzen AI 400"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ryzen AI 400 Series (2026) (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Lantiq XRX200",
+  "a": {
+   "name": "Lantiq XRX200",
+   "aliases": [
+    "XRX200"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  xrx200 soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "i.MX",
+  "a": {
+   "name": "i.MX",
+   "aliases": [
+    "NXP i.MX",
+    "Freescale i.MX"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "AMD G-Series",
+  "a": null,
+  "b": {
+   "name": "AMD G-Series",
+   "aliases": [
+    "AMD Embedded G-Series"
+   ],
+   "judge": "race",
+   "evidence": "G-Series (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "AMD R-Series",
+  "a": null,
+  "b": {
+   "name": "AMD R-Series",
+   "aliases": [
+    "AMD Embedded R-Series"
+   ],
+   "judge": "race",
+   "evidence": "R-Series (Wikipedia page: List of AMD accelerated processing units (list entries))"
+  },
+  "batch": "batch-04.txt"
+ }
+]

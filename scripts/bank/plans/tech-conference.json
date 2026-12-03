@@ -25,6 +25,8 @@
  ],
  "covers": {
   "academic research conferences": [
+   "List of computer science conferences",
+   "refs/dblp-venues.tsv",
    "Category:Association for Computing Machinery conferences",
    "Category:Artificial intelligence conferences",
    "Category:Computer science conferences"
@@ -65,5 +67,15 @@
   "conference",
   "trade show",
   "computing"
+ ],
+ "wikilist": [
+  "List of computer science conferences"
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "dblp-venues.tsv",
+   "regex": "^([^\\t]+)\\t"
+  }
  ]
 }

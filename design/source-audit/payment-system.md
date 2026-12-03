@@ -8,7 +8,7 @@ Missing members are only those no bank name or alias matches; sources are checke
 Missing: JCB, Maestro, Carte Bancaire, Troy
 
 - ✓ wiki `Category:Payment systems`: 1090 entries, 310 already in the bank, 780 new, 28% of it already in the tiers. New: .brave, 123, 1mdc, 4690 Operating System, ATM, ATM Industry Association, ATM Link, ATM Network BH mreža, ATM SafetyPIN software, ATM burglaries using explosives
-- ✓ wiki `Category:Payment cards`: 267 entries, 32 already in the bank, 235 new, 10% of it already in the tiers; lists 2 of the missing (JCB, Maestro). New: AT HOP card, ATM card, Access, Acquiring bank, Andante ticket, Apple Card, Arc card, Armenian Card, Automatic Bank Services, Autopass Card
+- ✓ wiki `Category:Payment cards`: 267 entries, 33 already in the bank, 234 new, 10% of it already in the tiers; lists 2 of the missing (JCB, Maestro). New: AT HOP card, ATM card, Access, Acquiring bank, Andante ticket, Apple Card, Arc card, Armenian Card, Automatic Bank Services, Autopass Card
 
 ## real-time and instant payment schemes · ~10 in bank · 4 verified missing
 

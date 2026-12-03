@@ -1,6 +1,6 @@
 # Head-recall probe: cms (Name a CMS or website builder)
 
-Head (26 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 96% playable, bar 75%. All depths: 45 of 60 real probe answers are playable (75%); 15 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+Head (19 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 95% playable, bar 80%. All depths: 45 of 60 real probe answers are playable (75%); 15 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
 - blog engines and publishing services: Habari

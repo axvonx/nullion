@@ -1,202 +1,296 @@
 [
  {
-  "name": "Digital Game Xpo",
+  "name": "DreamHack",
   "a": {
-   "name": "Digital Game Xpo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Digital Game Xpo (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Game Developers Session",
-  "a": {
-   "name": "Game Developers Session",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Game Developers Session (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Ludicious",
-  "a": {
-   "name": "Ludicious",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Ludicious (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Nvision",
-  "a": {
-   "name": "Nvision",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Nvision (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "SAScon",
-  "a": {
-   "name": "SAScon",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "SAScon (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "EComXpo",
-  "a": {
-   "name": "EComXpo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "EComXpo (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Christian Game Developers Conference",
-  "a": {
-   "name": "Christian Game Developers Conference",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Christian Game Developers Conference (Wikipedia Category:Computer conferences (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "GameSoundCon",
-  "a": {
-   "name": "GameSoundCon",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "GameSoundCon (Wikipedia Category:Computer conferences (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Games, Learning & Society Conference",
-  "a": {
-   "name": "Games, Learning & Society Conference",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Games, Learning & Society Conference (Wikipedia Category:Computer conferences (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Maintainer Summit",
-  "a": {
-   "name": "Maintainer Summit",
-   "aliases": [
-    "Maintainers Summit"
-   ],
-   "judge": "heisenbug",
-   "evidence": "2  maintainer summit (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Open Source Summit",
-  "a": {
-   "name": "Open Source Summit",
+   "name": "DreamHack",
    "aliases": [],
    "judge": "race",
-   "evidence": "Open Source Summit (Wikipedia Category:Linux conferences (article titles))"
+   "evidence": "memory (no source)"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Storage World Conference",
+  "name": "Game Connect",
   "a": {
-   "name": "Storage World Conference",
+   "name": "Game Connect",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Storage World Conference (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "Game Connect (Wikipedia Category:Computer conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "AofA",
+  "name": "Expand North Star",
   "a": {
-   "name": "AofA",
+   "name": "Expand North Star",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "AofA—International Meeting on Combinatorial, Probabilistic, and Asymptotic Methods in the Analysis of Algorithms (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "Expand North Star (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "International Conference on Computational Intelligence Methods for Bioinformatics and Biostatistics",
+  "name": "Games Convention Asia",
   "a": {
-   "name": "International Conference on Computational Intelligence Methods for Bioinformatics and Biostatistics",
+   "name": "Games Convention Asia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Games Convention Asia (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Teknofest",
+  "a": {
+   "name": "Teknofest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Teknofest (Wikipedia Category:Hacker conventions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BARGE",
+  "a": {
+   "name": "BARGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BARGE (Wikipedia Category:Las Vegas Valley conventions and trade shows (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PyCon",
+  "a": {
+   "name": "PyCon",
    "aliases": [
-    "CIBB"
+    "Python Conference",
+    "PyCon US"
+   ],
+   "judge": "npe",
+   "evidence": "Python Conference (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Foundations of Genetic Algorithms",
+  "a": {
+   "name": "Foundations of Genetic Algorithms",
+   "aliases": [
+    "FOGA"
    ],
    "judge": "heisenbug",
-   "evidence": "International Conference on Computational Intelligence Methods for Bioinformatics and Biostatistics (Wikipedia Category:Artificial intelligence conferences (article titles))"
+   "evidence": "FOGA - Foundations of Genetic Algorithms (Wikipedia page: List of computer science conferences (list entries))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "FuturePlay",
+  "name": "International Conference on Software Reuse",
   "a": {
-   "name": "FuturePlay",
-   "aliases": [],
+   "name": "International Conference on Software Reuse",
+   "aliases": [
+    "ICSR"
+   ],
    "judge": "heisenbug",
-   "evidence": "FuturePlay (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "International Conference on Software Reuse (Wikipedia Category:Computer science conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "H2ptm",
+  "name": "International Conference on Communications",
   "a": {
-   "name": "H2ptm",
-   "aliases": [],
+   "name": "International Conference on Communications",
+   "aliases": [
+    "ICC"
+   ],
    "judge": "heisenbug",
-   "evidence": "H2ptm (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "International Conference on Communications (Wikipedia Category:Computer science conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "HackerNest",
+  "name": "International Conference on Computer Communications",
   "a": {
-   "name": "HackerNest",
-   "aliases": [],
+   "name": "International Conference on Computer Communications",
+   "aliases": [
+    "INFOCOM"
+   ],
    "judge": "heisenbug",
-   "evidence": "HackerNest (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "International Conference on Computer Communications (Wikipedia Category:Computer conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Kinnernet",
+  "name": "Extended Semantic Web Conference",
   "a": {
-   "name": "Kinnernet",
+   "name": "Extended Semantic Web Conference",
+   "aliases": [
+    "ESWC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Extended Semantic Web Conference (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Australasian Conference on Information Systems",
+  "a": {
+   "name": "Australasian Conference on Information Systems",
+   "aliases": [
+    "ACIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Australasian Conference on Information Systems (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "International Conference on Intelligent Text Processing and Computational Linguistics",
+  "a": {
+   "name": "International Conference on Intelligent Text Processing and Computational Linguistics",
+   "aliases": [
+    "CICLing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CICLing - International Conference on Intelligent Text Processing and Computational Linguistics (Wikipedia page: List of computer science conferences (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "International Committee on Computational Linguistics",
+  "a": {
+   "name": "International Committee on Computational Linguistics",
+   "aliases": [
+    "COLING"
+   ],
+   "judge": "heisenbug",
+   "evidence": "COLING - International Committee on Computational Linguistics (Wikipedia page: List of computer science conferences (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EuroVis",
+  "a": {
+   "name": "EuroVis",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Kinnernet (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "EuroVis (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XLDB",
+  "a": {
+   "name": "XLDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XLDB (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NATO Software Engineering Conferences",
+  "a": {
+   "name": "NATO Software Engineering Conferences",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NATO Software Engineering Conferences (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "First International Conference on the World-Wide Web",
+  "a": {
+   "name": "First International Conference on the World-Wide Web",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "First International Conference on the World-Wide Web (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Storage Decisions",
+  "a": {
+   "name": "Storage Decisions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Storage Decisions (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Superhighway Summit",
+  "a": {
+   "name": "Superhighway Summit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Superhighway Summit (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "World Internet Conference",
+  "a": {
+   "name": "World Internet Conference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "World Internet Conference (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PacINET",
+  "a": {
+   "name": "PacINET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PacINET (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VIEW Conference",
+  "a": {
+   "name": "VIEW Conference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VIEW Conference (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Institutional Web Management Workshop",
+  "a": {
+   "name": "Institutional Web Management Workshop",
+   "aliases": [
+    "IWMW"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Institutional Web Management Workshop (Wikipedia Category:Computer conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
@@ -215,79 +309,323 @@
   "batch": "batch-00.txt"
  },
  {
-  "name": "PacINET",
+  "name": "Webist",
   "a": {
-   "name": "PacINET",
+   "name": "Webist",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "PacINET (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "Webist (Wikipedia Category:Computer science conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Sweden Social Web Camp",
+  "name": "ICORES",
   "a": {
-   "name": "Sweden Social Web Camp",
+   "name": "ICORES",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Sweden Social Web Camp (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "ICORES (Wikipedia Category:Computer science conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "VIEW Conference",
+  "name": "ICPRAM",
   "a": {
-   "name": "VIEW Conference",
+   "name": "ICPRAM",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "VIEW Conference (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "ICPRAM (Wikipedia Category:Computer science conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "VRTO",
+  "name": "TOOLS conference series",
   "a": {
-   "name": "VRTO",
-   "aliases": [],
+   "name": "TOOLS conference series",
+   "aliases": [
+    "TOOLS"
+   ],
    "judge": "heisenbug",
-   "evidence": "VRTO (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "TOOLS conference series (Wikipedia Category:Computer science conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Games Convention Asia",
+  "name": "Amusement Expo",
   "a": null,
   "b": {
-   "name": "Games Convention Asia",
+   "name": "Amusement Expo",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Games Convention Asia (Wikipedia Category:Computer-related trade shows (article titles))"
+   "evidence": "Amusement Expo (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Wireless Battle of the Mesh",
+  "name": "Japan Amusement Expo",
   "a": null,
   "b": {
-   "name": "Wireless Battle of the Mesh",
+   "name": "Japan Amusement Expo",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Wireless Battle of the Mesh (Wikipedia Category:Hacker conventions (article titles))"
+   "evidence": "Japan Amusement Expo (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Linux Vacation / Eastern Europe",
+  "name": "SAScon",
   "a": null,
   "b": {
-   "name": "Linux Vacation / Eastern Europe",
+   "name": "SAScon",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Linux Vacation / Eastern Europe (Wikipedia Category:Linux conferences (article titles))"
+   "evidence": "SAScon (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ludicious",
+  "a": null,
+  "b": {
+   "name": "Ludicious",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ludicious (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gamers' Day",
+  "a": null,
+  "b": {
+   "name": "Gamers' Day",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gamers' Day (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Game Design Expo",
+  "a": null,
+  "b": {
+   "name": "Game Design Expo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Game Design Expo (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gamercom",
+  "a": null,
+  "b": {
+   "name": "Gamercom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gamercom (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Free and Open Source Software Conference India",
+  "a": null,
+  "b": {
+   "name": "Free and Open Source Software Conference India",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Free and Open Source Software Conference India (Wikipedia Category:Free-software conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ARITH Symposium on Computer Arithmetic",
+  "a": null,
+  "b": {
+   "name": "ARITH Symposium on Computer Arithmetic",
+   "aliases": [
+    "ARITH"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ARITH Symposium on Computer Arithmetic (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Computability in Europe",
+  "a": null,
+  "b": {
+   "name": "Computability in Europe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Computability in Europe (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Conference on Automated Deduction",
+  "a": null,
+  "b": {
+   "name": "Conference on Automated Deduction",
+   "aliases": [
+    "CADE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Conference on Automated Deduction (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Innovations in Theoretical Computer Science",
+  "a": null,
+  "b": {
+   "name": "Innovations in Theoretical Computer Science",
+   "aliases": [
+    "ITCS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Innovations in Theoretical Computer Science (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Software Product Line Conference",
+  "a": null,
+  "b": {
+   "name": "Software Product Line Conference",
+   "aliases": [
+    "SPLC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Software Product Line Conference (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "European Conference on Information Systems",
+  "a": null,
+  "b": {
+   "name": "European Conference on Information Systems",
+   "aliases": [
+    "ECIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ECIS - European Conference on Information Systems (Wikipedia page: List of computer science conferences (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "International Conference on Business Process Management",
+  "a": null,
+  "b": {
+   "name": "International Conference on Business Process Management",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "International Conference on Business Process Management (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "International Conference on Web Services",
+  "a": null,
+  "b": {
+   "name": "International Conference on Web Services",
+   "aliases": [
+    "ICWS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Conference on Web Services (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "International Conference on Document Analysis and Recognition",
+  "a": null,
+  "b": {
+   "name": "International Conference on Document Analysis and Recognition",
+   "aliases": [
+    "ICDAR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Conference on Document Analysis and Recognition (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "International Joint Conference on Automated Reasoning",
+  "a": null,
+  "b": {
+   "name": "International Joint Conference on Automated Reasoning",
+   "aliases": [
+    "IJCAR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Joint Conference on Automated Reasoning (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Logic for Programming, Artificial Intelligence and Reasoning",
+  "a": null,
+  "b": {
+   "name": "Logic for Programming, Artificial Intelligence and Reasoning",
+   "aliases": [
+    "LPAR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Logic for Programming, Artificial Intelligence and Reasoning (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "International Symposium on Fundamentals of Computation Theory",
+  "a": null,
+  "b": {
+   "name": "International Symposium on Fundamentals of Computation Theory",
+   "aliases": [
+    "FCT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International Symposium on Fundamentals of Computation Theory (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Symposium on Applied Computing",
+  "a": null,
+  "b": {
+   "name": "Symposium on Applied Computing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Symposium on Applied Computing (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SXSW V2V",
+  "a": null,
+  "b": {
+   "name": "SXSW V2V",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SXSW V2V (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XOXO",
+  "a": null,
+  "b": {
+   "name": "XOXO",
+   "aliases": [
+    "XOXO (festival)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XOXO (festival) (Wikipedia Category:Computer conferences (article titles))"
   },
   "batch": "batch-00.txt"
  },
@@ -305,64 +643,1136 @@
   "batch": "batch-00.txt"
  },
  {
-  "name": "Hackathon",
+  "name": "VidCon",
   "a": null,
   "b": {
-   "name": "Hackathon",
+   "name": "VidCon",
    "aliases": [],
-   "judge": "npe",
-   "evidence": "Hackathon (Wikipedia Category:Computer conferences (article titles))"
+   "judge": "leak",
+   "evidence": "VidCon (Wikipedia Category:Computer conferences (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Internet Identity Workshop",
+  "name": "BlogHer",
   "a": null,
   "b": {
-   "name": "Internet Identity Workshop",
+   "name": "BlogHer",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Internet Identity Workshop (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "BlogHer (Wikipedia Category:Computer conferences (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "WWDC",
+  "name": "CoRL",
+  "a": {
+   "name": "CoRL",
+   "aliases": [
+    "Conference on Robot Learning"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CoRL (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ICRA",
+  "a": {
+   "name": "ICRA",
+   "aliases": [
+    "International Conference on Robotics and Automation"
+   ],
+   "judge": "race",
+   "evidence": "ICRA (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IROS",
+  "a": {
+   "name": "IROS",
+   "aliases": [
+    "International Conference on Intelligent Robots and Systems"
+   ],
+   "judge": "race",
+   "evidence": "IROS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ISMIR",
+  "a": {
+   "name": "ISMIR",
+   "aliases": [
+    "International Society for Music Information Retrieval Conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISMIR (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NDSS",
+  "a": {
+   "name": "NDSS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CCS",
+  "a": {
+   "name": "CCS",
+   "aliases": [
+    "ACM Conference on Computer and Communications Security"
+   ],
+   "judge": "race",
+   "evidence": "AsiaCCS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Financial Cryptography",
+  "a": {
+   "name": "Financial Cryptography",
+   "aliases": [
+    "Financial Cryptography and Data Security"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Financial Cryptography (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CoNEXT",
+  "a": {
+   "name": "CoNEXT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CoNEXT (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ICSME",
+  "a": {
+   "name": "ICSME",
+   "aliases": [
+    "International Conference on Software Maintenance and Evolution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICSME (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "EDBT",
+  "a": {
+   "name": "EDBT",
+   "aliases": [
+    "Extending Database Technology"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EDBT (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MindTrek",
+  "a": {
+   "name": "MindTrek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MindTrek (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IWOCL",
+  "a": {
+   "name": "IWOCL",
+   "aliases": [
+    "International Workshop on OpenCL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IWOCL (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CASCON",
+  "a": {
+   "name": "CASCON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CASCON (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FAccT",
+  "a": {
+   "name": "FAccT",
+   "aliases": [
+    "Conference on Fairness, Accountability, and Transparency"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FAccT (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ICWSM",
+  "a": {
+   "name": "ICWSM",
+   "aliases": [
+    "International AAAI Conference on Web and Social Media"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICWSM (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ITiCSE",
+  "a": {
+   "name": "ITiCSE",
+   "aliases": [
+    "Innovation and Technology in Computer Science Education"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ITiCSE (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Graphics Interface",
+  "a": {
+   "name": "Graphics Interface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Graphics Interface (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "EACL",
+  "a": {
+   "name": "EACL",
+   "aliases": [
+    "European Chapter of the ACL conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EACL (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LREC",
+  "a": {
+   "name": "LREC",
+   "aliases": [
+    "Language Resources and Evaluation Conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LREC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IPSN",
+  "a": {
+   "name": "IPSN",
+   "aliases": [
+    "Information Processing in Sensor Networks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IPSN (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ICCAD",
+  "a": {
+   "name": "ICCAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ICCAD (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AAMAS",
   "a": null,
   "b": {
-   "name": "WWDC",
+   "name": "AAMAS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AAMAS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ACCV",
+  "a": null,
+  "b": {
+   "name": "ACCV",
    "aliases": [
-    "Worldwide Developers Conference"
+    "Asian Conference on Computer Vision"
+   ],
+   "judge": "race",
+   "evidence": "ACCV (1) (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CHI PLAY",
+  "a": null,
+  "b": {
+   "name": "CHI PLAY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CHI PLAY (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DEBS",
+  "a": null,
+  "b": {
+   "name": "DEBS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DEBS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ECIR",
+  "a": null,
+  "b": {
+   "name": "ECIR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ECIR (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "EuroS&P",
+  "a": null,
+  "b": {
+   "name": "EuroS&P",
+   "aliases": [
+    "European Symposium on Security and Privacy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HotMobile",
+  "a": null,
+  "b": {
+   "name": "HotMobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HotMobile (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ICDM",
+  "a": null,
+  "b": {
+   "name": "ICDM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ICDM (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ISMB",
+  "a": null,
+  "b": {
+   "name": "ISMB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISMB (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Middleware",
+  "a": null,
+  "b": {
+   "name": "Middleware",
+   "aliases": [
+    "ACM Middleware"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Middleware (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MobileHCI",
+  "a": {
+   "name": "MobileHCI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MobileHCI (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "NOMS",
+  "a": {
+   "name": "NOMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NOMS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "NordiCHI",
+  "a": {
+   "name": "NordiCHI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NordiCHI (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "OPODIS",
+  "a": {
+   "name": "OPODIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OPODIS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "OZCHI",
+  "a": {
+   "name": "OZCHI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OZCHI (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PACT",
+  "a": {
+   "name": "PACT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PACT (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PACIS",
+  "a": {
+   "name": "PACIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PACIS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PACLIC",
+  "a": {
+   "name": "PACLIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PACLIC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PAKDD",
+  "a": {
+   "name": "PAKDD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PAKDD (1) (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PAM",
+  "a": {
+   "name": "PAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PAM (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PASC",
+  "a": {
+   "name": "PASC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PASC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PODS",
+  "a": {
+   "name": "PODS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PODS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PPSN",
+  "a": {
+   "name": "PPSN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PPSN (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PRICAI",
+  "a": {
+   "name": "PRICAI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PRICAI (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PacificVis",
+  "a": {
+   "name": "PacificVis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PacificVis (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PETRA",
+  "a": {
+   "name": "PETRA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PETRA (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PIMRC",
+  "a": {
+   "name": "PIMRC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PIMRC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "QCE",
+  "a": {
+   "name": "QCE",
+   "aliases": [
+    "IEEE Quantum Week"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QCE (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RANLP",
+  "a": {
+   "name": "RANLP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RANLP (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "REFSQ",
+  "a": {
+   "name": "REFSQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REFSQ (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RTAS",
+  "a": {
+   "name": "RTAS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RTAS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SAC",
+  "a": {
+   "name": "SAC",
+   "aliases": [
+    "ACM Symposium on Applied Computing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SAC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SACMAT",
+  "a": {
+   "name": "SACMAT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SACMAT (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SAFECOMP",
+  "a": {
+   "name": "SAFECOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SAFECOMP (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SANER",
+  "a": {
+   "name": "SANER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SANER (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SBGames",
+  "a": {
+   "name": "SBGames",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SBGames (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SCAM",
+  "a": {
+   "name": "SCAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCAM (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SECON",
+  "a": {
+   "name": "SECON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SECON (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SIBGRAPI",
+  "a": {
+   "name": "SIBGRAPI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIBGRAPI (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SIGDOC",
+  "a": {
+   "name": "SIGDOC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGDOC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SIGGRAPH",
+  "a": {
+   "name": "SIGGRAPH",
+   "aliases": [
+    "SIGGRAPH (Conference Paper Track)"
    ],
    "judge": "off-by-one",
-   "evidence": "memory (no source)"
+   "evidence": "SIGGRAPH (Conference Paper Track) (refs/dblp-venues.tsv (registry lines))"
   },
-  "batch": "batch-00.txt"
+  "b": null,
+  "batch": "batch-02.txt"
  },
  {
-  "name": "Hot Chips",
-  "a": null,
-  "b": {
-   "name": "Hot Chips",
-   "aliases": [
-    "Hot Chips Symposium"
-   ],
-   "judge": "leak",
-   "evidence": "memory (no source)"
+  "name": "SIGITE",
+  "a": {
+   "name": "SIGITE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGITE (refs/dblp-venues.tsv (registry lines))"
   },
-  "batch": "batch-00.txt"
+  "b": null,
+  "batch": "batch-02.txt"
  },
  {
-  "name": "PyCon",
+  "name": "SIGSIM-PADS",
+  "a": {
+   "name": "SIGSIM-PADS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGSIM-PADS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SLE",
+  "a": {
+   "name": "SLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SLE (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SOFSEM",
+  "a": {
+   "name": "SOFSEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SOFSEM (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SRDS",
+  "a": {
+   "name": "SRDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SRDS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "STACS",
+  "a": {
+   "name": "STACS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STACS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SecureComm",
+  "a": {
+   "name": "SecureComm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SecureComm (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TENCON",
+  "a": {
+   "name": "TENCON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TENCON (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "VISSOFT",
+  "a": {
+   "name": "VISSOFT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VISSOFT (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "VL/HCC",
+  "a": {
+   "name": "VL/HCC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VL/HCC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "VRST",
+  "a": {
+   "name": "VRST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VRST (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WASPAA",
+  "a": {
+   "name": "WASPAA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WASPAA (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WCNC",
+  "a": {
+   "name": "WCNC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WCNC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WebSci",
+  "a": {
+   "name": "WebSci",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebSci (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Web3D",
+  "a": {
+   "name": "Web3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Web3D (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WISEC",
+  "a": {
+   "name": "WISEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WISEC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WoLLIC",
+  "a": {
+   "name": "WoLLIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WoLLIC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WSC",
+  "a": {
+   "name": "WSC",
+   "aliases": [
+    "Winter Simulation Conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WSC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WSCG",
+  "a": {
+   "name": "WSCG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WSCG (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "CIFSTCon",
+  "a": {
+   "name": "CIFSTCon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  CIFSTCon (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Euromicro Conference",
+  "a": {
+   "name": "Euromicro Conference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  euromicro conference (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SIGMIS-CPR",
+  "a": {
+   "name": "SIGMIS-CPR",
+   "aliases": [
+    "SIGCPR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SIGCPR (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "MobiQuitous",
+  "a": {
+   "name": "MobiQuitous",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MobiQuitous (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PERSUASIVE",
+  "a": {
+   "name": "PERSUASIVE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PERSUASIVE (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SYSTOR",
+  "a": {
+   "name": "SYSTOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SYSTOR (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "UMAP",
+  "a": {
+   "name": "UMAP",
+   "aliases": [
+    "UMAP (Adjunct Publication)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UMAP (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WMT",
+  "a": {
+   "name": "WMT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WMT (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SPLC",
+  "a": {
+   "name": "SPLC",
+   "aliases": [
+    "SPLC (A)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPLC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TCC",
+  "a": {
+   "name": "TCC",
+   "aliases": [
+    "TCC (1)",
+    "TCC (2)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TCC (1) (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "iPRES",
+  "a": {
+   "name": "iPRES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iPRES (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "NetSoft",
+  "a": {
+   "name": "NetSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetSoft (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SPIRE",
+  "a": {
+   "name": "SPIRE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SPIRE (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WiOpt",
+  "a": {
+   "name": "WiOpt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WiOpt (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Maintainer Summit",
   "a": null,
   "b": {
-   "name": "PyCon",
+   "name": "Maintainer Summit",
    "aliases": [
-    "PyCon US"
+    "Maintainers Summit"
    ],
-   "judge": "npe",
-   "evidence": "memory (no source)"
+   "judge": "heisenbug",
+   "evidence": "2  maintainer summit (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
   },
-  "batch": "batch-00.txt"
+  "batch": "batch-02.txt"
  }
 ]

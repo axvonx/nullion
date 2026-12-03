@@ -1,0 +1,718 @@
+{
+ "graphics-card": [
+  {
+   "name": "GeForce",
+   "aliases": [
+    "Nvidia GeForce"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Pre-GeForce (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce 256",
+   "aliases": [
+    "GeForce 256 SDR",
+    "GeForce 256 DDR"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce 256 series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce2",
+   "aliases": [
+    "GeForce 2"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce2 series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce2 MX",
+   "aliases": [
+    "GeForce2 MX 400",
+    "GeForce2 MX 200"
+   ],
+   "judge": "leak",
+   "evidence": "All GeForce2 MX models support OpenGL 1.2 & Digital Vibrance Control (DVC). (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce2 GTS",
+   "aliases": [
+    "GeForce2 Pro",
+    "GeForce2 Ultra",
+    "GeForce2 Ti"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce2 GTS (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce3",
+   "aliases": [
+    "GeForce 3",
+    "GeForce3 Ti500",
+    "GeForce3 Ti200"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce3 series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce4",
+   "aliases": [
+    "GeForce 4"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce4 series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce4 MX",
+   "aliases": [
+    "GeForce4 MX 440",
+    "GeForce4 MX 420",
+    "GeForce4 MX 4000"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce4 MX IGP + nForce2 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce4 Ti",
+   "aliases": [
+    "GeForce4 Ti 4200",
+    "GeForce4 Ti 4600"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce4 Ti 4200 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce FX",
+   "aliases": [
+    "GeForce FX 5200",
+    "GeForce FX 5800",
+    "GeForce FX 5900",
+    "GeForce FX 5950 Ultra",
+    "GeForce 5"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce FX (5xxx) series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce PCX",
+   "aliases": [
+    "GeForce PCX 5900"
+   ],
+   "judge": "race",
+   "evidence": "GeForce PCX 4300 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce 6800",
+   "aliases": [
+    "GeForce 6800 GT",
+    "GeForce 6800 Ultra",
+    "GeForce 6"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce 6 (6xxx) series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce 6600 GT",
+   "aliases": [
+    "GeForce 6600"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce 6600 VE (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce 7800 GTX",
+   "aliases": [
+    "GeForce 7"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce 7 (7xxx) series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce 7900 GTX",
+   "aliases": [
+    "GeForce 7950 GX2"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce 7900 GTX (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce 8800 GTX",
+   "aliases": [
+    "GeForce 8800 GT",
+    "GeForce 8800 Ultra",
+    "GeForce 8800 GTS",
+    "GeForce 8"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce 8 (8xxx) series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce 9800 GT",
+   "aliases": [
+    "GeForce 9800 GTX",
+    "GeForce 9800 GX2",
+    "GeForce 9"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce 9 (9xxx) series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 280",
+   "aliases": [
+    "GeForce GTX 285",
+    "GeForce GTX 295",
+    "GeForce GTX 260"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce GTX 260 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 480",
+   "aliases": [
+    "GeForce GTX 470",
+    "GeForce GTX 465"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce GTX 465 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 580",
+   "aliases": [
+    "GeForce GTX 570",
+    "GeForce GTX 590"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce GTX 570 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 680",
+   "aliases": [
+    "GeForce GTX 670",
+    "GeForce GTX 690"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce GTX 670 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 780 Ti",
+   "aliases": [
+    "GeForce GTX 780",
+    "GeForce GTX 770"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce GTX 770 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 970",
+   "aliases": [
+    "GeForce GTX 980",
+    "GeForce GTX 960"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce GTX 960 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 980 Ti",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeForce GTX 980 Ti (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 750 Ti",
+   "aliases": [
+    "GeForce GTX 750"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce GTX 750 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 1050 Ti",
+   "aliases": [
+    "GeForce GTX 1050"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce GTX 1050 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 1060",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeForce GTX 1060 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 1070",
+   "aliases": [
+    "GeForce GTX 1070 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce GTX 1070 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 1080",
+   "aliases": [
+    "GTX 1080"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce GTX 1080 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 1080 Ti",
+   "aliases": [
+    "GTX 1080 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce GTX 1080 Ti (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 1650",
+   "aliases": [
+    "GeForce GTX 1630",
+    "GeForce GTX 1650 Super"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce GTX 1630 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce GTX 1660 Ti",
+   "aliases": [
+    "GeForce GTX 1660",
+    "GeForce GTX 1660 Super"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce GTX 1660 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 2060",
+   "aliases": [
+    "GeForce RTX 2060 Super"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 2060 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 2070",
+   "aliases": [
+    "GeForce RTX 2070 Super"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 2070 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 2080 Ti",
+   "aliases": [
+    "GeForce RTX 2080",
+    "GeForce RTX 2080 Super"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 2080 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 3060",
+   "aliases": [
+    "GeForce RTX 3060 Ti",
+    "GeForce RTX 3050"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 3050 6 GB (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 3070",
+   "aliases": [
+    "GeForce RTX 3070 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 3070 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 3080",
+   "aliases": [
+    "GeForce RTX 3080 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 3080 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 3090",
+   "aliases": [
+    "GeForce RTX 3090 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 3090 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 4060",
+   "aliases": [
+    "GeForce RTX 4060 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 4060 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 4070",
+   "aliases": [
+    "GeForce RTX 4070 Super",
+    "GeForce RTX 4070 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 4070 GDDR6 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 4080",
+   "aliases": [
+    "GeForce RTX 4080 Super"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 4080 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 4090",
+   "aliases": [
+    "RTX 4090",
+    "GeForce RTX 4090 D"
+   ],
+   "judge": "off-by-one",
+   "evidence": "GeForce RTX 4090 D (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 5070",
+   "aliases": [
+    "GeForce RTX 5070 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 5070 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 5080",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeForce RTX 5080 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 5090",
+   "aliases": [
+    "RTX 5090"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 5090 D (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce RTX 5060",
+   "aliases": [
+    "GeForce RTX 5060 Ti",
+    "GeForce RTX 5050"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce RTX 5050 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce MX",
+   "aliases": [
+    "GeForce MX150",
+    "GeForce MX250",
+    "GeForce MX110"
+   ],
+   "judge": "race",
+   "evidence": "GeForce MX series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GeForce Go",
+   "aliases": [
+    "GeForce2 Go",
+    "GeForce4 Go",
+    "GeForce Go 7800 GTX"
+   ],
+   "judge": "race",
+   "evidence": "GeForce2 Go series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Riva TNT",
+   "aliases": [
+    "Riva TNT2",
+    "Riva TNT2 Ultra",
+    "RIVA TNT"
+   ],
+   "judge": "leak",
+   "evidence": "Riva TNT (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Riva 128",
+   "aliases": [
+    "Riva 128ZX"
+   ],
+   "judge": "leak",
+   "evidence": "Riva 128 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "NV1",
+   "aliases": [
+    "Nvidia NV1"
+   ],
+   "judge": "race",
+   "evidence": "NV1 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "STG-2000",
+   "aliases": [
+    "STG2000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "STG-2000 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Riva Vanta",
+   "aliases": [
+    "Riva Vanta LT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Riva Vanta LT (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Titan",
+   "aliases": [
+    "GeForce GTX Titan",
+    "GTX Titan Black",
+    "GTX Titan Z",
+    "Nvidia Titan"
+   ],
+   "judge": "npe",
+   "evidence": "GTX TITAN class cards use Double precision 1:3 instead of 1:24 or 1:32 found on other GTX 700 series cards. (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Titan X",
+   "aliases": [
+    "Titan X Pascal",
+    "Titan Xp",
+    "GTX Titan X"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce GTX TITAN X (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Titan V",
+   "aliases": [
+    "Nvidia Titan V"
+   ],
+   "judge": "leak",
+   "evidence": "Nvidia Titan V (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Titan RTX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Titan RTX (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Quadro",
+   "aliases": [
+    "Nvidia Quadro"
+   ],
+   "judge": "npe",
+   "evidence": "Quadro NVS (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Quadro FX",
+   "aliases": [
+    "Quadro FX 4500",
+    "Quadro FX 5800",
+    "Quadro FX 1800"
+   ],
+   "judge": "leak",
+   "evidence": "Quadro Go (GL) & Quadro FX Go series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Quadro NVS",
+   "aliases": [
+    "NVS 290",
+    "NVS 300",
+    "NVS 315"
+   ],
+   "judge": "race",
+   "evidence": "Quadro NVS (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Quadro Plex",
+   "aliases": [
+    "Quadro Plex 7000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quadro Plex 7000 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Quadro2",
+   "aliases": [
+    "Quadro2 Pro",
+    "Quadro2 MXR"
+   ],
+   "judge": "race",
+   "evidence": "Quadro2 MXR (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Quadro4 XGL",
+   "aliases": [
+    "Quadro4 980XGL",
+    "Quadro4 750XGL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quadro4 750XGL (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Quadro K",
+   "aliases": [
+    "Quadro K2000",
+    "Quadro K4000",
+    "Quadro K6000"
+   ],
+   "judge": "race",
+   "evidence": "Quadro K2000 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Quadro M",
+   "aliases": [
+    "Quadro M4000",
+    "Quadro M6000"
+   ],
+   "judge": "race",
+   "evidence": "Quadro M4000 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Quadro P",
+   "aliases": [
+    "Quadro P2000",
+    "Quadro P4000",
+    "Quadro P6000"
+   ],
+   "judge": "race",
+   "evidence": "Quadro P2000 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Quadro GP100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quadro GP100 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Quadro GV100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quadro GV100 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Quadro RTX",
+   "aliases": [
+    "Quadro RTX 8000",
+    "Quadro RTX 6000",
+    "Quadro RTX 4000"
+   ],
+   "judge": "leak",
+   "evidence": "Quadro RTX x000 / Tx00 / Tx000 series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Quadro VX 200",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quadro VX 200 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Quadro CX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quadro CX (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "RTX A6000",
+   "aliases": [
+    "RTX A5000",
+    "RTX A4000",
+    "RTX A2000"
+   ],
+   "judge": "leak",
+   "evidence": "RTX A2000 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "RTX Ada Generation",
+   "aliases": [
+    "RTX 6000 Ada Generation",
+    "RTX 5000 Ada Generation"
+   ],
+   "judge": "race",
+   "evidence": "RTX Ada Generation (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "RTX PRO Blackwell",
+   "aliases": [
+    "RTX PRO 6000 Blackwell",
+    "RTX PRO 6000"
+   ],
+   "judge": "race",
+   "evidence": "RTX PRO Blackwell series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "NVIDIA T1000",
+   "aliases": [
+    "NVIDIA T400",
+    "NVIDIA T600"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NVIDIA T400 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "GRID",
+   "aliases": [
+    "GRID K520",
+    "GRID K2",
+    "GRID K1",
+    "Nvidia GRID"
+   ],
+   "judge": "race",
+   "evidence": "GRID (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Tesla",
+   "aliases": [
+    "Nvidia Tesla"
+   ],
+   "judge": "npe",
+   "evidence": "2 To calculate the processing power see Tesla (microarchitecture)#Performance. (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "A10G",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "A10G GPU accelerator (PCIe card)-300W TDP, Ampere, 24GB GDDR6@600GB/s, 80 RT Cores (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "Tegra",
+   "aliases": [
+    "Nvidia Tegra"
+   ],
+   "judge": "leak",
+   "evidence": "Tegra GPU (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "RSX",
+   "aliases": [
+    "RSX Reality Synthesizer"
+   ],
+   "judge": "race",
+   "evidence": "RSX (PS3) (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  {
+   "name": "XGPU",
+   "aliases": [
+    "Xbox XGPU"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XGPU(Xbox) (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Riva TNT",
+  "NV1",
+  "GeForce FX"
+ ],
+ "bitflip_candidates": [
+  "STG-2000",
+  "Quadro Plex",
+  "RSX"
+ ]
+}

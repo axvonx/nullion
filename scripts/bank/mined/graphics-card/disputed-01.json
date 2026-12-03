@@ -1,0 +1,508 @@
+[
+ {
+  "name": "GeForce RTX 3080",
+  "a": {
+   "name": "GeForce RTX 3080",
+   "aliases": [
+    "GeForce RTX 3080 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 3080 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 3090",
+  "a": {
+   "name": "GeForce RTX 3090",
+   "aliases": [
+    "GeForce RTX 3090 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 3090 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 4070",
+  "a": {
+   "name": "GeForce RTX 4070",
+   "aliases": [
+    "GeForce RTX 4070 Super",
+    "GeForce RTX 4070 Ti"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 4070 GDDR6 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 4080",
+  "a": {
+   "name": "GeForce RTX 4080",
+   "aliases": [
+    "GeForce RTX 4080 Super"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 4080 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 4090",
+  "a": {
+   "name": "GeForce RTX 4090",
+   "aliases": [
+    "RTX 4090",
+    "GeForce RTX 4090 D"
+   ],
+   "judge": "off-by-one",
+   "evidence": "GeForce RTX 4090 D (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": {
+   "name": "GeForce RTX 4090 D",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce RTX 4090 D (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 5080",
+  "a": {
+   "name": "GeForce RTX 5080",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeForce RTX 5080 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 5090",
+  "a": {
+   "name": "GeForce RTX 5090",
+   "aliases": [
+    "RTX 5090"
+   ],
+   "judge": "npe",
+   "evidence": "GeForce RTX 5090 D (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 5060",
+  "a": {
+   "name": "GeForce RTX 5060",
+   "aliases": [
+    "GeForce RTX 5060 Ti",
+    "GeForce RTX 5050"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce RTX 5050 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "STG-2000",
+  "a": {
+   "name": "STG-2000",
+   "aliases": [
+    "STG2000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "STG-2000 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quadro GP100",
+  "a": {
+   "name": "Quadro GP100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quadro GP100 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tegra",
+  "a": {
+   "name": "Tegra",
+   "aliases": [
+    "Nvidia Tegra"
+   ],
+   "judge": "leak",
+   "evidence": "Tegra GPU (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Riva TNT2",
+  "a": null,
+  "b": {
+   "name": "Riva TNT2",
+   "aliases": [
+    "Riva TNT2 Pro",
+    "Riva TNT2 Ultra",
+    "Riva TNT2 M64"
+   ],
+   "judge": "leak",
+   "evidence": "Riva TNT2 M64 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce2 Ti",
+  "a": null,
+  "b": {
+   "name": "GeForce2 Ti",
+   "aliases": [
+    "GeForce2 Ti VX"
+   ],
+   "judge": "race",
+   "evidence": "GeForce2 Ti (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce2 Go",
+  "a": null,
+  "b": {
+   "name": "GeForce2 Go",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce2 Go series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce4 Go",
+  "a": null,
+  "b": {
+   "name": "GeForce4 Go",
+   "aliases": [
+    "GeForce4 Go 440"
+   ],
+   "judge": "race",
+   "evidence": "GeForce4 Go series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce FX Go",
+  "a": null,
+  "b": {
+   "name": "GeForce FX Go",
+   "aliases": [
+    "GeForce FX Go 5600"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GeForce FX Go 5 (Go 5xxx) series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce Go 6",
+  "a": null,
+  "b": {
+   "name": "GeForce Go 6",
+   "aliases": [
+    "GeForce Go 6800"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GeForce Go 6 (Go 6xxx) series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce 9800 GX2",
+  "a": null,
+  "b": {
+   "name": "GeForce 9800 GX2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce 9800 GX2 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce 100 series",
+  "a": null,
+  "b": {
+   "name": "GeForce 100 series",
+   "aliases": [
+    "GeForce GT 120",
+    "GeForce GT 130"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GeForce 100 series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 260",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX 260",
+   "aliases": [
+    "GeForce GTX 275"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce GTX 260 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 295",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX 295",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce GTX 295 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GT 240",
+  "a": null,
+  "b": {
+   "name": "GeForce GT 240",
+   "aliases": [
+    "GeForce GT 220"
+   ],
+   "judge": "race",
+   "evidence": "GeForce GT 220 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 590",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX 590",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce GTX 590 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 690",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX 690",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce GTX 690 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GT 1030",
+  "a": null,
+  "b": {
+   "name": "GeForce GT 1030",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce GT 1030 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX 1630",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX 1630",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce GTX 1630 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 5090 D",
+  "a": null,
+  "b": {
+   "name": "GeForce RTX 5090 D",
+   "aliases": [
+    "GeForce RTX 5090 D V2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GeForce RTX 5090 D (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX 2050",
+  "a": null,
+  "b": {
+   "name": "GeForce RTX 2050",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeForce RTX 2050 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce 8M",
+  "a": null,
+  "b": {
+   "name": "GeForce 8M",
+   "aliases": [
+    "GeForce 8800M GTX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GeForce 8M (8xxxM) series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce 9M",
+  "a": null,
+  "b": {
+   "name": "GeForce 9M",
+   "aliases": [
+    "GeForce 9800M GTX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GeForce 9M (9xxxM) series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX Max-Q",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX Max-Q",
+   "aliases": [
+    "GeForce GTX 1080 Max-Q"
+   ],
+   "judge": "race",
+   "evidence": "GeForce GTX 1080 Max-Q (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce RTX Mobile",
+  "a": null,
+  "b": {
+   "name": "GeForce RTX Mobile",
+   "aliases": [
+    "GeForce RTX 4090 Mobile",
+    "GeForce RTX 3080 Mobile"
+   ],
+   "judge": "race",
+   "evidence": "GeForce RTX 3080 Mobile/ Laptop (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX TITAN Z",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX TITAN Z",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeForce GTX TITAN Z (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GeForce GTX TITAN X",
+  "a": null,
+  "b": {
+   "name": "GeForce GTX TITAN X",
+   "aliases": [
+    "TITAN X Maxwell"
+   ],
+   "judge": "leak",
+   "evidence": "GeForce GTX TITAN X (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TITAN Xp",
+  "a": null,
+  "b": {
+   "name": "TITAN Xp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TITAN Xp (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Mobility Quadro NVS",
+  "a": null,
+  "b": {
+   "name": "Mobility Quadro NVS",
+   "aliases": [
+    "Quadro NVS 110M",
+    "Quadro NVS 140M"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mobility Quadro NVS series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quadro DDR",
+  "a": null,
+  "b": {
+   "name": "Quadro DDR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quadro DDR (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quadro DCC",
+  "a": null,
+  "b": {
+   "name": "Quadro DCC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quadro DCC (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quadro Go GL",
+  "a": null,
+  "b": {
+   "name": "Quadro Go GL",
+   "aliases": [
+    "Quadro4 500 Go GL",
+    "Quadro4 700 Go GL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quadro Go (GL) & Quadro FX Go series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quadro FX Go",
+  "a": null,
+  "b": {
+   "name": "Quadro FX Go",
+   "aliases": [
+    "Quadro FX Go 1000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quadro Go (GL) & Quadro FX Go series (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

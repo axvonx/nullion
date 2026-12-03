@@ -9,7 +9,7 @@ Missing: Maven, Rybka, Belle, Crafty, Mac Hack, MoGo
 
 - ✓ wiki `Category:Game artificial intelligence`: 181 entries, 11 already in the bank, 170 new, 8% of it already in the tiers. New: 0x88, 2024–2025 SAG AFTRA video game strike, A* search algorithm, Advanced chess, AlphaChip, AlphaEvolve, AlphaFold, AlphaGenome, AlphaGeometry, AlphaGo versus Fan Hui
 - ✓ wiki `Category:Chess engines`: 30 entries, 6 already in the bank, 24 new, 20% of it already in the tiers; lists 2 of the missing (Rybka, Crafty). New: AlphaZero, Chess Tiger, Chess engine, Critter, CuckooChess, Delfi, Fruit, HIARCS, Houdini, IPPOLIT
-- ✓ wiki `Category:Computer chess`: 115 entries, 9 already in the bank, 106 new, 8% of it already in the tiers; lists 2 of the missing (Belle, Mac Hack). New: 0x88, Advanced chess, Alan Kotok, Alan Turing, Aleksandr Kronrod, Alexander Brudno, Alexander Reinefeld, Andrey Leman, Anti computer tactics, Bitboard
+- ✓ wiki `Category:Computer chess`: 115 entries, 10 already in the bank, 105 new, 8% of it already in the tiers; lists 2 of the missing (Belle, Mac Hack). New: 0x88, Advanced chess, Alan Kotok, Alan Turing, Aleksandr Kronrod, Alexander Brudno, Alexander Reinefeld, Andrey Leman, Anti computer tactics, Bitboard
 
 ## planners and robot control · ~2 in bank · 6 verified missing
 

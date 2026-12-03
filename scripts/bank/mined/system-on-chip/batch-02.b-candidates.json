@@ -9,14 +9,6 @@
    "evidence": "Qualcomm Snapdragon (Wikipedia Category:System on a chip (article titles))"
   },
   {
-   "name": "Exynos",
-   "aliases": [
-    "Samsung Exynos"
-   ],
-   "judge": "off-by-one",
-   "evidence": "Exynos (Wikipedia Category:System on a chip (article titles))"
-  },
-  {
    "name": "Apple M1",
    "aliases": [],
    "judge": "off-by-one",
@@ -43,79 +35,14 @@
   {
    "name": "Apple M5",
    "aliases": [],
-   "judge": "npe",
+   "judge": "leak",
    "evidence": "Apple M5 (Wikipedia Category:ARM-based systems on chips (article titles))"
   },
   {
-   "name": "Apple M6",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Apple M6 (Wikipedia Category:ARM-based systems on chips (article titles))"
-  },
-  {
-   "name": "Tegra",
-   "aliases": [
-    "Nvidia Tegra"
-   ],
-   "judge": "npe",
-   "evidence": "Tegra (Wikipedia Category:System on a chip (article titles))"
-  },
-  {
-   "name": "OMAP",
-   "aliases": [
-    "TI OMAP"
-   ],
-   "judge": "npe",
-   "evidence": "OMAP (Wikipedia Category:System on a chip (article titles))"
-  },
-  {
-   "name": "Google Tensor",
-   "aliases": [
-    "Tensor"
-   ],
-   "judge": "npe",
-   "evidence": "Google Tensor (Wikipedia Category:System on a chip (article titles))"
-  },
-  {
-   "name": "AWS Graviton",
-   "aliases": [
-    "Graviton"
-   ],
-   "judge": "leak",
-   "evidence": "AWS Graviton (Wikipedia Category:System on a chip (article titles))"
-  },
-  {
-   "name": "RP2040",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "RP2040 (Wikipedia Category:ARM-based microcontrollers (article titles))"
-  },
-  {
-   "name": "RP2350",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "RP2350 (Wikipedia Category:ARM-based microcontrollers (article titles))"
-  },
-  {
-   "name": "STM32",
+   "name": "Apple silicon",
    "aliases": [],
    "judge": "npe",
-   "evidence": "STM32 (Wikipedia Category:ARM-based microcontrollers (article titles))"
-  },
-  {
-   "name": "EFM32",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "EFM32 (Wikipedia Category:ARM-based microcontrollers (article titles))"
-  },
-  {
-   "name": "i.MX",
-   "aliases": [
-    "NXP i.MX",
-    "imx"
-   ],
-   "judge": "leak",
-   "evidence": "I.MX (Wikipedia Category:ARM-based microcontrollers (article titles))"
+   "evidence": "Apple silicon (Wikipedia Category:System on a chip (article titles))"
   },
   {
    "name": "Apple A4",
@@ -215,25 +142,33 @@
   },
   {
    "name": "Apple A13",
-   "aliases": [],
+   "aliases": [
+    "Apple A13 Bionic"
+   ],
    "judge": "leak",
    "evidence": "Apple A13 (Wikipedia Category:ARM-based systems on chips (article titles))"
   },
   {
    "name": "Apple A14",
-   "aliases": [],
+   "aliases": [
+    "Apple A14 Bionic"
+   ],
    "judge": "leak",
    "evidence": "Apple A14 (Wikipedia Category:ARM-based systems on chips (article titles))"
   },
   {
    "name": "Apple A15",
-   "aliases": [],
+   "aliases": [
+    "Apple A15 Bionic"
+   ],
    "judge": "leak",
    "evidence": "Apple A15 (Wikipedia Category:ARM-based systems on chips (article titles))"
   },
   {
    "name": "Apple A16",
-   "aliases": [],
+   "aliases": [
+    "Apple A16 Bionic"
+   ],
    "judge": "leak",
    "evidence": "Apple A16 (Wikipedia Category:ARM-based systems on chips (article titles))"
   },
@@ -256,12 +191,6 @@
    "evidence": "Apple A19 (Wikipedia Category:ARM-based systems on chips (article titles))"
   },
   {
-   "name": "Apple A20 Pro",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Apple A20 Pro (Wikipedia Category:ARM-based systems on chips (article titles))"
-  },
-  {
    "name": "Apple S1",
    "aliases": [],
    "judge": "race",
@@ -276,61 +205,61 @@
   {
    "name": "Apple T2",
    "aliases": [],
-   "judge": "race",
+   "judge": "leak",
    "evidence": "Apple T2 (Wikipedia Category:ARM-based systems on chips (article titles))"
   },
   {
-   "name": "AMD APU",
+   "name": "Exynos",
    "aliases": [
-    "AMD Accelerated Processing Unit"
+    "Samsung Exynos"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Exynos (Wikipedia Category:System on a chip (article titles))"
+  },
+  {
+   "name": "Tegra",
+   "aliases": [
+    "Nvidia Tegra"
    ],
    "judge": "npe",
-   "evidence": "AMD APU (Wikipedia Category:System on a chip (article titles))"
+   "evidence": "Tegra (Wikipedia Category:System on a chip (article titles))"
   },
   {
-   "name": "AMD Élan",
+   "name": "OMAP",
    "aliases": [
-    "AMD Elan",
-    "Élan"
+    "TI OMAP"
    ],
-   "judge": "heisenbug",
-   "evidence": "AMD Élan (Wikipedia Category:System on a chip (article titles))"
+   "judge": "npe",
+   "evidence": "OMAP (Wikipedia Category:System on a chip (article titles))"
   },
   {
-   "name": "Geode",
+   "name": "Google Tensor",
    "aliases": [
-    "AMD Geode",
-    "Geode (processor)"
+    "Tensor"
    ],
-   "judge": "race",
-   "evidence": "Geode (processor) (Wikipedia Category:System on a chip (article titles))"
+   "judge": "leak",
+   "evidence": "Google Tensor (Wikipedia Category:System on a chip (article titles))"
   },
   {
-   "name": "Allwinner A1X",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Allwinner A1X (Wikipedia Category:System on a chip (article titles))"
-  },
-  {
-   "name": "Cypress PSoC",
+   "name": "AWS Graviton",
    "aliases": [
-    "PSoC"
+    "Graviton"
    ],
-   "judge": "race",
-   "evidence": "Cypress PSoC (Wikipedia Category:System on a chip (article titles))"
+   "judge": "leak",
+   "evidence": "AWS Graviton (Wikipedia Category:System on a chip (article titles))"
   },
   {
-   "name": "Freedom U540",
+   "name": "Qualcomm Centriq",
    "aliases": [
-    "SiFive Freedom U540"
+    "Centriq"
    ],
    "judge": "race",
-   "evidence": "Freedom U540 (Wikipedia Category:System on a chip (article titles))"
+   "evidence": "Qualcomm Centriq (Wikipedia Category:System on a chip (article titles))"
   },
   {
    "name": "Nomadik",
    "aliases": [
-    "ST-Ericsson Nomadik"
+    "STMicroelectronics Nomadik"
    ],
    "judge": "heisenbug",
    "evidence": "Nomadik (Wikipedia Category:System on a chip (article titles))"
@@ -346,60 +275,28 @@
   {
    "name": "Orion",
    "aliases": [
-    "Marvell Orion"
+    "ST-Ericsson Orion"
    ],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "Orion (system-on-a-chip) (Wikipedia Category:System on a chip (article titles))"
   },
   {
-   "name": "Qualcomm Centriq",
+   "name": "Sitara",
    "aliases": [
-    "Centriq"
+    "Sitara ARM processor",
+    "TI Sitara"
    ],
    "judge": "race",
-   "evidence": "Qualcomm Centriq (Wikipedia Category:System on a chip (article titles))"
+   "evidence": "Sitara ARM processor (Wikipedia Category:System on a chip (article titles))"
   },
   {
-   "name": "MSM7000",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "MSM7000 (Wikipedia Category:System on a chip (article titles))"
-  },
-  {
-   "name": "Motorola X8 Mobile Computing System",
+   "name": "Allwinner A1X",
    "aliases": [
-    "Motorola X8"
+    "A10",
+    "Allwinner A10"
    ],
-   "judge": "heisenbug",
-   "evidence": "Motorola X8 Mobile Computing System (Wikipedia Category:System on a chip (article titles))"
-  },
-  {
-   "name": "Sony Handheld Engine",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Sony Handheld Engine (Wikipedia Category:System on a chip (article titles))"
-  },
-  {
-   "name": "SigmaTel STMP3700",
-   "aliases": [
-    "STMP3700"
-   ],
-   "judge": "heisenbug",
-   "evidence": "SigmaTel STMP3700 (Wikipedia Category:System on a chip (article titles))"
-  },
-  {
-   "name": "Vortex86",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Vortex86 (Wikipedia Category:System on a chip (article titles))"
-  },
-  {
-   "name": "VEGA Microprocessors",
-   "aliases": [
-    "VEGA"
-   ],
-   "judge": "heisenbug",
-   "evidence": "VEGA Microprocessors (Wikipedia Category:System on a chip (article titles))"
+   "judge": "leak",
+   "evidence": "Allwinner A1X (Wikipedia Category:System on a chip (article titles))"
   },
   {
    "name": "Rockchip RK3288",
@@ -410,21 +307,67 @@
    "evidence": "Rockchip RK3288 (Wikipedia Category:System on a chip (article titles))"
   },
   {
-   "name": "Rockchip RK3399",
+   "name": "SigmaTel STMP3700",
    "aliases": [
-    "RK3399"
+    "STMP3700"
    ],
-   "judge": "leak",
-   "evidence": "2  rk3399 soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+   "judge": "heisenbug",
+   "evidence": "SigmaTel STMP3700 (Wikipedia Category:System on a chip (article titles))"
   },
   {
-   "name": "Sitara",
+   "name": "Sony Handheld Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony Handheld Engine (Wikipedia Category:System on a chip (article titles))"
+  },
+  {
+   "name": "Motorola X8 Mobile Computing System",
    "aliases": [
-    "Sitara ARM processor",
-    "TI Sitara"
+    "Motorola X8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Motorola X8 Mobile Computing System (Wikipedia Category:System on a chip (article titles))"
+  },
+  {
+   "name": "RP2040",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RP2040 (Wikipedia Category:ARM-based microcontrollers (article titles))"
+  },
+  {
+   "name": "RP2350",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RP2350 (Wikipedia Category:ARM-based microcontrollers (article titles))"
+  },
+  {
+   "name": "STM32",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "STM32 (Wikipedia Category:ARM-based microcontrollers (article titles))"
+  },
+  {
+   "name": "EFM32",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EFM32 (Wikipedia Category:ARM-based microcontrollers (article titles))"
+  },
+  {
+   "name": "i.MX",
+   "aliases": [
+    "NXP i.MX",
+    "iMX"
+   ],
+   "judge": "leak",
+   "evidence": "I.MX (Wikipedia Category:ARM-based microcontrollers (article titles))"
+  },
+  {
+   "name": "NXP LPC",
+   "aliases": [
+    "LPC"
    ],
    "judge": "race",
-   "evidence": "Sitara ARM processor (Wikipedia Category:System on a chip (article titles))"
+   "evidence": "NXP LPC (Wikipedia Category:ARM-based microcontrollers (article titles))"
   },
   {
    "name": "Microchip SmartFusion",
@@ -443,447 +386,241 @@
    "evidence": "Hercules (microcontroller) (Wikipedia Category:ARM-based microcontrollers (article titles))"
   },
   {
-   "name": "NXP LPC",
+   "name": "Cypress PSoC",
    "aliases": [
-    "LPC"
+    "PSoC"
+   ],
+   "judge": "leak",
+   "evidence": "Cypress PSoC (Wikipedia Category:System on a chip (article titles))"
+  },
+  {
+   "name": "AMD APU",
+   "aliases": [
+    "APU"
+   ],
+   "judge": "npe",
+   "evidence": "AMD APU (Wikipedia Category:System on a chip (article titles))"
+  },
+  {
+   "name": "AMD Élan",
+   "aliases": [
+    "AMD Elan",
+    "Élan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AMD Élan (Wikipedia Category:System on a chip (article titles))"
+  },
+  {
+   "name": "Geode",
+   "aliases": [
+    "AMD Geode",
+    "Geode processor"
    ],
    "judge": "race",
-   "evidence": "NXP LPC (Wikipedia Category:ARM-based microcontrollers (article titles))"
+   "evidence": "Geode (processor) (Wikipedia Category:System on a chip (article titles))"
   },
   {
-   "name": "LPC32xx",
+   "name": "Vortex86",
    "aliases": [
-    "NXP LPC32xx"
+    "DM&P Vortex86"
    ],
    "judge": "heisenbug",
-   "evidence": "3  nxp lpc32xx soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+   "evidence": "Vortex86 (Wikipedia Category:System on a chip (article titles))"
   },
   {
-   "name": "X-Gene",
+   "name": "Freedom U540",
    "aliases": [
-    "APM X-Gene"
+    "SiFive Freedom U540"
    ],
    "judge": "race",
-   "evidence": "2  apm x-gene soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+   "evidence": "Freedom U540 (Wikipedia Category:System on a chip (article titles))"
   },
   {
-   "name": "Pistachio",
+   "name": "VEGA Microprocessors",
    "aliases": [
-    "Imagination Pistachio"
+    "VEGA"
    ],
    "judge": "heisenbug",
-   "evidence": "4  pistachio soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+   "evidence": "VEGA Microprocessors (Wikipedia Category:System on a chip (article titles))"
   },
   {
-   "name": "SPEAr",
+   "name": "Microsoft SQ1",
    "aliases": [
-    "ST SPEAr"
+    "SQ1"
    ],
-   "judge": "heisenbug",
-   "evidence": "2  spear soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+   "judge": "leak",
+   "evidence": "Microsoft SQ1 (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
   },
   {
-   "name": "Lantiq XWAY",
+   "name": "Microsoft SQ2",
    "aliases": [
-    "XWAY",
-    "XRX200"
-   ],
-   "judge": "heisenbug",
-   "evidence": "2  xrx200 soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
-  },
-  {
-   "name": "Keystone",
-   "aliases": [
-    "TI Keystone"
-   ],
-   "judge": "heisenbug",
-   "evidence": "2  keystone soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
-  },
-  {
-   "name": "Octeon",
-   "aliases": [
-    "Marvell Octeon",
-    "Cavium Octeon",
-    "CN6XXX"
+    "SQ2"
    ],
    "judge": "race",
-   "evidence": "7  cn6xxx soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+   "evidence": "Microsoft SQ2 (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
   },
   {
-   "name": "Orion5x",
+   "name": "Microsoft SQ3",
    "aliases": [
-    "Marvell Orion5x"
-   ],
-   "judge": "heisenbug",
-   "evidence": "2  orion5x soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
-  },
-  {
-   "name": "Dove",
-   "aliases": [
-    "Marvell Dove"
-   ],
-   "judge": "heisenbug",
-   "evidence": "2  dove soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
-  },
-  {
-   "name": "AT91",
-   "aliases": [
-    "Atmel AT91"
+    "SQ3"
    ],
    "judge": "race",
-   "evidence": "2  at91 soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+   "evidence": "Microsoft SQ3 (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
   },
   {
-   "name": "BCM63xx",
+   "name": "Snapdragon X Elite",
    "aliases": [
-    "Broadcom BCM63xx"
+    "Snapdragon X",
+    "X1E-80-100"
    ],
-   "judge": "heisenbug",
-   "evidence": "2  bcm63xx soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+   "judge": "npe",
+   "evidence": "Snapdragon X series (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
   },
   {
-   "name": "Tegra241",
+   "name": "Snapdragon X Plus",
    "aliases": [
-    "NVIDIA Grace"
+    "X1P-64-100"
    ],
-   "judge": "race",
-   "evidence": "2  tegra241 soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
+   "judge": "leak",
+   "evidence": "SnapdragonXPlus (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
   },
   {
-   "name": "AM43xx",
+   "name": "Snapdragon 8cx",
    "aliases": [
-    "TI AM43xx"
-   ],
-   "judge": "heisenbug",
-   "evidence": "2  am43xx soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
-  },
-  {
-   "name": "R-Car",
-   "aliases": [
-    "Renesas R-Car"
+    "SC8180X"
    ],
    "judge": "race",
-   "evidence": "memory (no source)"
+   "evidence": "Snapdragon 8cx Compute Platforms (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
   },
   {
-   "name": "R-Car H3",
+   "name": "Snapdragon 845",
    "aliases": [
-    "r8a77951",
-    "r8a77950",
-    "r8a7795"
+    "SDM845"
+   ],
+   "judge": "leak",
+   "evidence": "SDM845 (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  {
+   "name": "Snapdragon 820",
+   "aliases": [
+    "MSM8996"
+   ],
+   "judge": "leak",
+   "evidence": "MSM8996 Lite (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  {
+   "name": "Snapdragon S4",
+   "aliases": [
+    "MSM8960"
+   ],
+   "judge": "race",
+   "evidence": "Snapdragon S4 (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  {
+   "name": "MSM7200",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSM7200 (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  {
+   "name": "QSD8250",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QSD8250 (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  {
+   "name": "Snapdragon Wear 4100+",
+   "aliases": [
+    "Wear 4100+"
+   ],
+   "judge": "race",
+   "evidence": "Wear 4100+ (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  {
+   "name": "Snapdragon XR2",
+   "aliases": [
+    "XR2"
+   ],
+   "judge": "race",
+   "evidence": "Snapdragon XR2 was announced in December 2019, and is a derivative of the Snapdragon 865. (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  {
+   "name": "Qualcomm QCC5100",
+   "aliases": [
+    "QCC5120"
    ],
    "judge": "heisenbug",
-   "evidence": "r8a77951 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+   "evidence": "QCC5120 (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
   },
   {
-   "name": "R-Car M3-W",
+   "name": "Renesas RZ/G2M",
    "aliases": [
-    "r8a77960",
-    "r8a7796"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r8a77960 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "R-Car M3-N",
-   "aliases": [
-    "r8a77965"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r8a77965 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "R-Car V3M",
-   "aliases": [
-    "r8a77970"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r8a77970 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "R-Car V3H",
-   "aliases": [
-    "r8a77980"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r8a77980 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "R-Car E3",
-   "aliases": [
-    "r8a77990"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r8a77990 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "R-Car D3",
-   "aliases": [
-    "r8a77995"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r8a77995 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "R-Car V3U",
-   "aliases": [
-    "r8a779a0"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r8a779a0 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "R-Car S4-8",
-   "aliases": [
-    "r8a779f0"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r8a779f0 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "R-Car V4H",
-   "aliases": [
-    "r8a779g0"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r8a779g0 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "R-Car V4M",
-   "aliases": [
-    "r8a779h0"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r8a779h0 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "RZ/G2M",
-   "aliases": [
-    "r8a774a1",
-    "RZG2M"
+    "r8a774a1"
    ],
    "judge": "heisenbug",
    "evidence": "r8a774a1 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
   },
   {
-   "name": "RZ/G2N",
+   "name": "Renesas RZ/G2L",
    "aliases": [
-    "r8a774b1",
-    "RZG2N"
+    "r9a07g044",
+    "rzg2l"
    ],
-   "judge": "heisenbug",
-   "evidence": "r8a774b1 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "RZ/G2E",
-   "aliases": [
-    "r8a774c0",
-    "RZG2E"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r8a774c0 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "RZ/G2H",
-   "aliases": [
-    "r8a774e1",
-    "RZG2H"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r8a774e1 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "RZ/G2L",
-   "aliases": [
-    "rzg2l",
-    "r9a07g044"
-   ],
-   "judge": "heisenbug",
+   "judge": "race",
    "evidence": "r9a07g044 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
   },
   {
-   "name": "RZ/G2LC",
+   "name": "Renesas RZ/V2H",
    "aliases": [
-    "rzg2lc",
-    "r9a07g044c2"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r9a07g044c2 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "RZ/G2UL",
-   "aliases": [
-    "rzg2ul",
-    "r9a07g043"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r9a07g043 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "RZ/V2L",
-   "aliases": [
-    "r9a07g054"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r9a07g054 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "RZ/G3S",
-   "aliases": [
-    "rzg3s",
-    "r9a08g045"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r9a08g045 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "RZ/V2H",
-   "aliases": [
-    "rzv2h",
     "r9a09g057"
    ],
    "judge": "heisenbug",
    "evidence": "r9a09g057 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
   },
   {
-   "name": "RZ/V2N",
-   "aliases": [
-    "rzv2n",
-    "r9a09g056"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r9a09g056 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "RZ/T2H",
-   "aliases": [
-    "rzt2h",
-    "r9a09g077"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r9a09g077 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
-   "name": "RZ/N2H",
-   "aliases": [
-    "rzn2h",
-    "r9a09g087"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r9a09g087 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  {
    "name": "TI AM62x",
    "aliases": [
-    "AM62",
-    "AM625",
-    "k3-am62"
+    "k3-am62",
+    "AM625"
    ],
    "judge": "race",
    "evidence": "k3-am62 (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
   },
   {
-   "name": "TI AM62A",
-   "aliases": [
-    "AM62A",
-    "AM62A7"
-   ],
-   "judge": "heisenbug",
-   "evidence": "k3-am62a (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
-  },
-  {
-   "name": "TI AM62P",
-   "aliases": [
-    "AM62P",
-    "AM62P5"
-   ],
-   "judge": "heisenbug",
-   "evidence": "k3-am62p (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
-  },
-  {
    "name": "TI AM64x",
    "aliases": [
-    "AM64",
+    "k3-am64",
     "AM642"
    ],
    "judge": "race",
    "evidence": "k3-am64 (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
   },
   {
-   "name": "TI AM65x",
+   "name": "TI AM654",
    "aliases": [
-    "AM65",
-    "AM654"
+    "k3-am65"
    ],
    "judge": "heisenbug",
    "evidence": "k3-am65 (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
   },
   {
-   "name": "TI AM68",
+   "name": "TI Jacinto J721E",
    "aliases": [
-    "AM68"
-   ],
-   "judge": "heisenbug",
-   "evidence": "k3-am68-phyboard-izar (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
-  },
-  {
-   "name": "TI AM69",
-   "aliases": [
-    "AM69"
-   ],
-   "judge": "heisenbug",
-   "evidence": "k3-am69-aquila (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
-  },
-  {
-   "name": "TI J721E",
-   "aliases": [
-    "J721E",
-    "TDA4VM"
+    "j721e",
+    "k3-j721e"
    ],
    "judge": "heisenbug",
    "evidence": "k3-j721e (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
-  },
-  {
-   "name": "TI J7200",
-   "aliases": [
-    "J7200"
-   ],
-   "judge": "heisenbug",
-   "evidence": "k3-j7200 (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
-  },
-  {
-   "name": "TI J721S2",
-   "aliases": [
-    "J721S2"
-   ],
-   "judge": "heisenbug",
-   "evidence": "k3-j721s2 (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
-  },
-  {
-   "name": "TI J722S",
-   "aliases": [
-    "J722S"
-   ],
-   "judge": "heisenbug",
-   "evidence": "k3-am62p-j722s-common-main (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
-  },
-  {
-   "name": "TI J784S4",
-   "aliases": [
-    "J784S4"
-   ],
-   "judge": "heisenbug",
-   "evidence": "k3-j784s4 (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
   }
  ],
  "womm_candidates": [
   "Tegra",
   "OMAP",
-  "Apple T2"
+  "AWS Graviton"
  ],
  "bitflip_candidates": [
-  "Sony Handheld Engine",
-  "Vortex86",
-  "NovaThor"
+  "Motorola X8 Mobile Computing System",
+  "SigmaTel STMP3700",
+  "Sony Handheld Engine"
  ]
 }

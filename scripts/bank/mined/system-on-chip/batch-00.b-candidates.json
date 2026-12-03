@@ -1,278 +1,271 @@
 {
  "system-on-chip": [
   {
-   "name": "MSM8916",
+   "name": "Snapdragon 410",
    "aliases": [
-    "Snapdragon 410"
+    "MSM8916",
+    "APQ8016"
    ],
    "judge": "race",
-   "evidence": "msm8916 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+   "evidence": "apq8016-sbc (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
   },
   {
-   "name": "MSM8996",
+   "name": "Snapdragon 820",
    "aliases": [
-    "Snapdragon 820"
+    "MSM8996"
    ],
    "judge": "race",
    "evidence": "msm8996 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
   },
   {
-   "name": "MSM8998",
+   "name": "Snapdragon 835",
    "aliases": [
-    "Snapdragon 835"
+    "MSM8998"
    ],
    "judge": "leak",
    "evidence": "msm8998 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
   },
   {
-   "name": "SDM845",
+   "name": "Snapdragon 845",
    "aliases": [
-    "Snapdragon 845"
+    "SDM845"
    ],
    "judge": "leak",
    "evidence": "sdm845 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
   },
   {
-   "name": "SDM660",
+   "name": "Snapdragon 855",
    "aliases": [
-    "Snapdragon 660"
-   ],
-   "judge": "race",
-   "evidence": "sdm660 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "SDM630",
-   "aliases": [
-    "Snapdragon 630"
-   ],
-   "judge": "race",
-   "evidence": "sdm630 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "SDM670",
-   "aliases": [
-    "Snapdragon 670"
-   ],
-   "judge": "race",
-   "evidence": "sdm670 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "SDM850",
-   "aliases": [
-    "Snapdragon 850"
-   ],
-   "judge": "race",
-   "evidence": "sdm850 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "SC7180",
-   "aliases": [
-    "Snapdragon 7c"
-   ],
-   "judge": "race",
-   "evidence": "sc7180 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "SC7280",
-   "aliases": [
-    "Snapdragon 7c Gen 2"
-   ],
-   "judge": "race",
-   "evidence": "sc7280-chrome-common (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "SC8180X",
-   "aliases": [
-    "Snapdragon 8cx"
-   ],
-   "judge": "race",
-   "evidence": "sc8180x (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "SC8280XP",
-   "aliases": [
-    "Snapdragon 8cx Gen 3"
-   ],
-   "judge": "race",
-   "evidence": "sc8280xp (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "X1E80100",
-   "aliases": [
-    "Snapdragon X Elite"
-   ],
-   "judge": "leak",
-   "evidence": "x1e80100-asus-vivobook-s15 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "X1P42100",
-   "aliases": [
-    "Snapdragon X Plus"
-   ],
-   "judge": "race",
-   "evidence": "x1p42100-asus-vivobook-s15 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "SM8150",
-   "aliases": [
-    "Snapdragon 855"
+    "SM8150"
    ],
    "judge": "leak",
    "evidence": "sm8150 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
   },
   {
-   "name": "SM8250",
+   "name": "Snapdragon 865",
    "aliases": [
-    "Snapdragon 865"
+    "SM8250"
    ],
    "judge": "leak",
    "evidence": "sm8250 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
   },
   {
-   "name": "SM8350",
+   "name": "Snapdragon 888",
    "aliases": [
-    "Snapdragon 888"
+    "SM8350"
    ],
    "judge": "leak",
    "evidence": "sm8350 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
   },
   {
-   "name": "SM8450",
+   "name": "Snapdragon 8 Gen 1",
    "aliases": [
-    "Snapdragon 8 Gen 1"
+    "SM8450"
    ],
    "judge": "leak",
    "evidence": "sm8450 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
   },
   {
-   "name": "SM8550",
+   "name": "Snapdragon 8 Gen 2",
    "aliases": [
-    "Snapdragon 8 Gen 2"
+    "SM8550"
    ],
    "judge": "leak",
    "evidence": "sm8550 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
   },
   {
-   "name": "SM8650",
+   "name": "Snapdragon 8 Gen 3",
    "aliases": [
-    "Snapdragon 8 Gen 3"
+    "SM8650"
    ],
    "judge": "leak",
    "evidence": "sm8650 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
   },
   {
-   "name": "SM8750",
+   "name": "Snapdragon 8 Elite",
    "aliases": [
-    "Snapdragon 8 Elite"
+    "SM8750"
    ],
    "judge": "leak",
    "evidence": "sm8750 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
   },
   {
-   "name": "QCS404",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "qcs404 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "QCS6490",
+   "name": "Snapdragon 808",
    "aliases": [
-    "QCM6490"
-   ],
-   "judge": "race",
-   "evidence": "qcm6490-fairphone-fp5 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "QCS8550",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "qcs8550 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "QRB5165",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "qrb5165-rb5 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "SA8155P",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "sa8155p (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "SA8295P",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "sa8295p-adp (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "IPQ8074",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ipq8074 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "IPQ6018",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ipq6018 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "IPQ9574",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ipq9574 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "APQ8096",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "apq8096-db820c (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "MSM8994",
-   "aliases": [
-    "Snapdragon 810"
-   ],
-   "judge": "race",
-   "evidence": "msm8994 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  {
-   "name": "MSM8992",
-   "aliases": [
-    "Snapdragon 808"
+    "MSM8992"
    ],
    "judge": "race",
    "evidence": "msm8992 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
   },
   {
-   "name": "MSM8953",
+   "name": "Snapdragon 810",
    "aliases": [
-    "Snapdragon 625"
+    "MSM8994"
+   ],
+   "judge": "leak",
+   "evidence": "msm8994 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Snapdragon 625",
+   "aliases": [
+    "MSM8953"
    ],
    "judge": "race",
    "evidence": "msm8953 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
   },
   {
+   "name": "Snapdragon 660",
+   "aliases": [
+    "SDM660"
+   ],
+   "judge": "race",
+   "evidence": "sdm660 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Snapdragon 630",
+   "aliases": [
+    "SDM630"
+   ],
+   "judge": "race",
+   "evidence": "sdm630 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Snapdragon 670",
+   "aliases": [
+    "SDM670"
+   ],
+   "judge": "race",
+   "evidence": "sdm670 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Snapdragon 7c",
+   "aliases": [
+    "SC7180"
+   ],
+   "judge": "race",
+   "evidence": "sc7180 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Snapdragon 7c Gen 2",
+   "aliases": [
+    "SC7280"
+   ],
+   "judge": "race",
+   "evidence": "sc7280-chrome-common (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Snapdragon 8cx",
+   "aliases": [
+    "SC8180X"
+   ],
+   "judge": "race",
+   "evidence": "sc8180x (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Snapdragon 8cx Gen 3",
+   "aliases": [
+    "SC8280XP"
+   ],
+   "judge": "race",
+   "evidence": "sc8280xp (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Snapdragon X Elite",
+   "aliases": [
+    "X1E80100"
+   ],
+   "judge": "leak",
+   "evidence": "x1e80100-asus-vivobook-s15 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Snapdragon X Plus",
+   "aliases": [
+    "X1P42100"
+   ],
+   "judge": "race",
+   "evidence": "x1p42100-asus-vivobook-s15 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Qualcomm QCS404",
+   "aliases": [
+    "QCS404"
+   ],
+   "judge": "heisenbug",
+   "evidence": "qcs404 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Qualcomm QCS6490",
+   "aliases": [
+    "QCS6490"
+   ],
+   "judge": "race",
+   "evidence": "qcs6490-audioreach (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Qualcomm QRB5165",
+   "aliases": [
+    "QRB5165"
+   ],
+   "judge": "heisenbug",
+   "evidence": "qrb5165-rb5 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Qualcomm SA8155P",
+   "aliases": [
+    "SA8155P"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sa8155p (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Qualcomm SA8295P",
+   "aliases": [
+    "SA8295P"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sa8295p-adp (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Qualcomm IPQ8074",
+   "aliases": [
+    "IPQ8074"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ipq8074 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Qualcomm IPQ9574",
+   "aliases": [
+    "IPQ9574"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ipq9574 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Qualcomm IPQ6018",
+   "aliases": [
+    "IPQ6018"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ipq6018 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
+   "name": "Qualcomm IPQ5018",
+   "aliases": [
+    "IPQ5018"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ipq5018 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  {
    "name": "Amlogic S905",
    "aliases": [
-    "GXBB"
+    "GXBB",
+    "S905X",
+    "S905D"
    ],
    "judge": "race",
    "evidence": "meson-gxbb (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
-  },
-  {
-   "name": "Amlogic S905X",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "Amlogic S905D",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "unverified: the filter says batch, no line names it"
   },
   {
    "name": "Amlogic S912",
@@ -297,136 +290,133 @@
    "evidence": "unverified: the filter says batch, no line names it"
   },
   {
-   "name": "Amlogic S905X3",
+   "name": "Amlogic S905D3",
    "aliases": [
     "SM1"
    ],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "meson-sm1 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
   },
   {
-   "name": "Amlogic S4",
-   "aliases": [],
+   "name": "Amlogic S905Y4",
+   "aliases": [
+    "S4"
+   ],
    "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
+   "evidence": "meson-s4 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
   },
   {
-   "name": "Amlogic A1",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "Amlogic T7",
-   "aliases": [],
+   "name": "Amlogic A311D2",
+   "aliases": [
+    "T7"
+   ],
    "judge": "heisenbug",
    "evidence": "amlogic-t7 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
   },
   {
-   "name": "Amlogic C3",
-   "aliases": [],
+   "name": "Rockchip PX30",
+   "aliases": [
+    "PX30"
+   ],
    "judge": "heisenbug",
-   "evidence": "amlogic-c3 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
-  },
-  {
-   "name": "Amlogic AXG",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "PX30",
-   "aliases": [],
-   "judge": "race",
    "evidence": "px30 (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
   },
   {
-   "name": "RK3308",
-   "aliases": [],
+   "name": "Rockchip RK3308",
+   "aliases": [
+    "RK3308"
+   ],
    "judge": "heisenbug",
    "evidence": "rk3308 (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
   },
   {
-   "name": "RK3326",
-   "aliases": [],
-   "judge": "race",
+   "name": "Rockchip RK3326",
+   "aliases": [
+    "RK3326"
+   ],
+   "judge": "heisenbug",
    "evidence": "rk3326 (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
   },
   {
-   "name": "RK3328",
-   "aliases": [],
+   "name": "Rockchip RK3328",
+   "aliases": [
+    "RK3328"
+   ],
    "judge": "race",
    "evidence": "rk3328 (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
   },
   {
-   "name": "RK3368",
-   "aliases": [],
-   "judge": "race",
+   "name": "Rockchip RK3368",
+   "aliases": [
+    "RK3368"
+   ],
+   "judge": "heisenbug",
    "evidence": "rk3368 (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
   },
   {
-   "name": "RK3399",
-   "aliases": [],
+   "name": "Rockchip RK3399",
+   "aliases": [
+    "RK3399"
+   ],
    "judge": "npe",
    "evidence": "rk3399 (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
   },
   {
-   "name": "RK3399Pro",
-   "aliases": [],
-   "judge": "race",
+   "name": "Rockchip RK3399Pro",
+   "aliases": [
+    "RK3399Pro"
+   ],
+   "judge": "heisenbug",
    "evidence": "rk3399pro-rock-pi-n10 (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
   },
   {
-   "name": "RK3528",
-   "aliases": [],
-   "judge": "race",
+   "name": "Rockchip RK3528",
+   "aliases": [
+    "RK3528"
+   ],
+   "judge": "heisenbug",
    "evidence": "rk3528 (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
   },
   {
-   "name": "RK3562",
-   "aliases": [],
+   "name": "Rockchip RK3562",
+   "aliases": [
+    "RK3562"
+   ],
    "judge": "heisenbug",
    "evidence": "rk3562 (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
   },
   {
-   "name": "RK3566",
-   "aliases": [],
-   "judge": "leak",
+   "name": "Rockchip RK3566",
+   "aliases": [
+    "RK3566"
+   ],
+   "judge": "race",
    "evidence": "rk3566 (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
   },
   {
-   "name": "RK3568",
-   "aliases": [],
-   "judge": "leak",
+   "name": "Rockchip RK3568",
+   "aliases": [
+    "RK3568"
+   ],
+   "judge": "race",
    "evidence": "rk3568 (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
   },
   {
-   "name": "RK3576",
-   "aliases": [],
+   "name": "Rockchip RK3576",
+   "aliases": [
+    "RK3576"
+   ],
    "judge": "race",
    "evidence": "rk3576 (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
   },
   {
-   "name": "RK3588",
+   "name": "Rockchip RK3588",
    "aliases": [
+    "RK3588",
     "RK3588S"
    ],
    "judge": "leak",
    "evidence": "rk3588 (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
-  },
-  {
-   "name": "Allwinner A100",
-   "aliases": [
-    "sun50i-a100"
-   ],
-   "judge": "race",
-   "evidence": "sun50i-a100 (torvalds/linux/arch/arm64/boot/dts/allwinner (file names))"
-  },
-  {
-   "name": "Allwinner A133",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
   },
   {
    "name": "Allwinner A64",
@@ -435,6 +425,18 @@
    ],
    "judge": "npe",
    "evidence": "sun50i-a64 (torvalds/linux/arch/arm64/boot/dts/allwinner (file names))"
+  },
+  {
+   "name": "Allwinner A100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Allwinner A133",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
   },
   {
    "name": "Allwinner H5",
@@ -457,12 +459,6 @@
    "evidence": "sun50i-h618-longan-module-3h (torvalds/linux/arch/arm64/boot/dts/allwinner (file names))"
   },
   {
-   "name": "Allwinner H313",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
    "name": "Allwinner H700",
    "aliases": [],
    "judge": "heisenbug",
@@ -479,13 +475,13 @@
   }
  ],
  "womm_candidates": [
-  "RK3588",
-  "RK3399",
+  "Snapdragon 835",
+  "Rockchip RK3399",
   "Amlogic S905"
  ],
  "bitflip_candidates": [
-  "QCS404",
-  "RK3308",
-  "Allwinner H700"
+  "Qualcomm IPQ8074",
+  "Rockchip RK3308",
+  "Snapdragon 808"
  ]
 }

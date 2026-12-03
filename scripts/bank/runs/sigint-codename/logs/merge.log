@@ -10,3 +10,19 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 sigint-codename: filled 48 answers
 then: npm run bank:index && npm test
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py sigint-codename /Users/axvon/nullion/scripts/bank/mined/sigint-codename/final.json /Users/axvon/nullion/scripts/bank/mined/sigint-codename/agreed /Users/axvon/nullion/scripts/bank/mined/sigint-codename/resolved  [0s, exit 0]
+note: PINWALE: batches disagree (race vs leak); keeping the shallower
+note: Sentry Eagle: batches disagree (heisenbug vs race); keeping the shallower
+note: Global Telecoms Exploitation: batches disagree (heisenbug vs race); keeping the shallower
+note: RAMPART-A: batches disagree (heisenbug vs race); keeping the shallower
+note: Operation Eikonal: batches disagree (race vs heisenbug); keeping the shallower
+note: Royal Concierge: batches disagree (heisenbug vs race); keeping the shallower
+sigint-codename: 96 new candidates -> /Users/axvon/nullion/scripts/bank/mined/sigint-codename/final.json; 0 aliases added to bank/hardware-security-history/sigint-codename.md
+
+--- haiku call, 9s, exit 0, prompt 8945 chars, stdout 1061 chars
+{"bitflip":{"name":"Royal Concierge","why":"A real GCHQ program from the Der Spiegel 2013 reporting that tracked hotel bookings to target diplomats, and almost nobody would type it."},"womm":[],"womm_none":"Every plausible pick is either a household name for Hacker News readers (PRISM, XKeyscore, Tempora, EternalBlue) or a catalog entry with no in-joke reputation of its own, so none of them passes all three tests.","contenders":{"bitflip":[{"name":"TAWDRYYARD","why":"An ANT-catalog radar retro-reflector beacon with an absurd name that is real and verifiable but almost never recalled."},{"name":"MONKEYCALENDAR","why":"A GCHQ implant that sends a phone's location back by SMS, known only to readers of the leaked document."},{"name":"MonsterMind","why":"The autonomous cyber-retaliation program Snowden described to Wired in 2014, memorable but known only to a few."}],"womm":[{"name":"COTTONMOUTH","kind":"insider","why":"Players who know the ANT catalog would type this USB-implant name to show depth, but it has no widely named in-joke reputation."}]}}
+stderr: usage: 5447 in, 977 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/sigint-codename/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+sigint-codename: filled 96 answers
+then: npm run bank:index && npm test
+

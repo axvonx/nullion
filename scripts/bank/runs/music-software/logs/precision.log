@@ -13,3 +13,9 @@ music-software: sampled 20 of 186 unconfirmed answers -> scripts/bank/mined/musi
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py music-software score  [0s, exit 0]
 music-software: precision 95% (19/20), tier ok 18/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py music-software sample  [0s, exit 0]
+music-software: sampled 20 of 186 unconfirmed answers -> scripts/bank/mined/music-software/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py music-software score  [0s, exit 0]
+music-software: precision 95% (19/20), tier ok 18/20
+

@@ -3,106 +3,106 @@
  "stages": {
   "plan": {
    "status": "done",
-   "started": "2026-12-02T23:12:55+00:00",
+   "started": "2026-12-03T00:38:46+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "ac9d3e8d+dirty",
-   "finished": "2026-12-02T23:12:55+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:38:46+00:00"
   },
   "harvest": {
    "status": "done",
-   "started": "2026-12-02T23:12:55+00:00",
+   "started": "2026-12-03T00:38:46+00:00",
    "seconds": 10,
    "pipeline": 1,
-   "commit": "7158d9ee",
-   "finished": "2026-12-02T23:13:05+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:38:56+00:00"
   },
   "filter": {
    "status": "done",
-   "started": "2026-12-02T23:13:05+00:00",
-   "seconds": 52,
+   "started": "2026-12-03T00:38:56+00:00",
+   "seconds": 49,
    "pipeline": 1,
-   "commit": "7158d9ee",
-   "finished": "2026-12-02T23:13:58+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:39:45+00:00"
   },
   "compare": {
    "status": "done",
-   "started": "2026-12-02T23:13:58+00:00",
+   "started": "2026-12-03T00:39:45+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "7158d9ee",
-   "finished": "2026-12-02T23:13:58+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:39:45+00:00"
   },
   "escalate": {
    "status": "done",
-   "started": "2026-12-02T23:13:58+00:00",
-   "seconds": 11,
+   "started": "2026-12-03T00:39:45+00:00",
+   "seconds": 12,
    "pipeline": 1,
-   "commit": "7158d9ee",
-   "finished": "2026-12-02T23:14:09+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:39:58+00:00"
   },
   "merge": {
    "status": "done",
-   "started": "2026-12-02T23:14:09+00:00",
-   "seconds": 17,
+   "started": "2026-12-03T00:39:58+00:00",
+   "seconds": 12,
    "pipeline": 1,
-   "commit": "7158d9ee",
-   "finished": "2026-12-02T23:14:26+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:40:10+00:00"
   },
   "aliases": {
    "status": "done",
-   "started": "2026-12-02T23:14:26+00:00",
-   "seconds": 33,
+   "started": "2026-12-03T00:40:10+00:00",
+   "seconds": 23,
    "pipeline": 1,
-   "commit": "7158d9ee",
-   "finished": "2026-12-02T23:14:59+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:40:33+00:00"
   },
   "recall": {
    "status": "done",
-   "started": "2026-12-02T23:43:51+00:00",
-   "seconds": 38,
+   "started": "2026-12-03T00:40:33+00:00",
+   "seconds": 72,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:44:29+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:41:46+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-12-02T23:44:29+00:00",
+   "started": "2026-12-03T00:41:46+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:44:29+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:41:46+00:00"
   },
   "precision": {
    "status": "done",
-   "started": "2026-12-02T23:44:29+00:00",
+   "started": "2026-12-03T00:41:46+00:00",
    "seconds": 8,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:44:37+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:41:54+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-12-02T23:44:37+00:00",
+   "started": "2026-12-03T00:41:54+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:44:38+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:41:54+00:00"
   },
   "report": {
    "status": "done",
-   "started": "2026-12-02T23:44:38+00:00",
+   "started": "2026-12-03T00:41:54+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:44:38+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:41:54+00:00"
   }
  },
  "gates": {
   "filter kept": {
    "stage": "filter",
    "level": "pass",
-   "detail": "pass A kept 149, pass B kept 150 of 1592 harvested lines"
+   "detail": "pass A kept 175, pass B kept 179 of 1663 harvested lines"
   },
   "obvious coverage": {
    "stage": "recall",
@@ -112,12 +112,12 @@
   "head recall": {
    "stage": "recall",
    "level": "pass",
-   "detail": "head 27/36 well-known probe answers playable (75%, bar 75% for claude-sonnet-5-5); all depths 50/78 (64%); 28 Inbox-only, 0 added to the Inbox; misses: DraftSight, progeCAD, CoCreate, CadQuery, build123d, CQ-editor, ImplicitCAD, OpenJSCAD, Allplan, BlenderBIM, Allegro, Cadence Virtuoso ... (design/recall/cad-software-probe.md)"
+   "detail": "head 13/16 well-known probe answers playable (81%, bar 80% for claude-sonnet-5-5); all depths 52/80 (65%); 21 Inbox-only, 7 added to the Inbox; misses: DraftSight, CadQuery, build123d, CQ-editor, ImplicitCAD, OpenJSCAD, BlenderBIM, Revit Structure, Allegro, CGAL, Manifold, truck ... (design/recall/cad-software-probe.md)"
   },
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "122/124 answers have an article (122 found now) (98%); score.py looks up the rest itself"
+   "detail": "113/129 answers have an article (113 found now) (88%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -128,48 +128,50 @@
  "warnings": [
   {
    "stage": "merge",
-   "text": "Bit Flip / Works on my machine are PRELIMINARY (UNISURF; BRL-CAD): the owner confirms or swaps them (reasons and contenders in the report)"
+   "text": "1 aliases claimed by two candidates were kept on one only: Russian Geometric Kernel (of C3D Toolkit, kept by Russian Geometric Kernel)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (UNISURF; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)"
   }
  ],
  "plan_origin": "existing",
  "harvest": {
   "batches": 2,
-  "lines": 1592,
-  "summary": "cad-software: 1580 mined lines from 15 sources -> 2 batches in scripts/bank/mined/cad-software"
+  "lines": 1663,
+  "summary": "cad-software: 1650 mined lines from 16 sources -> 2 batches in scripts/bank/mined/cad-software"
  },
  "filter": [
-  "batch-00.a: 123 kept",
+  "batch-00.a: 117 kept",
   "batch-00.b: 123 kept",
-  "batch-01.a: 26 kept",
-  "batch-01.b: 27 kept"
+  "batch-01.a: 58 kept",
+  "batch-01.b: 56 kept"
  ],
- "compare": "cad-software: 141 agreed, 17 disputed (11%) across 2 batches",
- "escalate": "17 disputes in 1 calls -> 15 kept (5 low-confidence -> Inbox), 2 dropped",
- "samename": "8 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "compare": "cad-software: 168 agreed, 18 disputed (10%) across 2 batches",
+ "escalate": "18 disputes in 1 calls -> 18 kept (4 low-confidence -> Inbox), 0 dropped",
+ "samename": "6 look-alike pairs asked; 0 lines took new aliases, 1 candidates joined",
  "pins": {
   "bitflip": "UNISURF",
-  "womm": [
-   "BRL-CAD"
-  ]
+  "womm": []
  },
- "merge": "124 tiered answers, 29 in the Inbox",
- "aliases": "1 categories: 20 entries got aliases, 1 proposals",
+ "merge": "129 tiered answers, 44 in the Inbox",
+ "aliases": "1 categories: 28 entries got aliases, 0 proposals",
  "obvious_origin": "existing",
- "obvious": "cad-software: 0 aliases, 0 new answers, 0 promoted from the Inbox",
- "sources": "29 listed answers the bank lacks; 16 proposed sources exist (design/source-audit/cad-software.md)",
+ "obvious": "cad-software: 6 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "28 listed answers the bank lacks; 19 proposed sources exist (design/source-audit/cad-software.md)",
  "recall": {
-  "head_share": 0.75,
-  "head_n": 36,
-  "bar": 0.75,
+  "head_share": 0.812,
+  "head_n": 16,
+  "bar": 0.8,
   "writer": "claude-sonnet-5-5",
-  "playable": 50,
-  "real": 78,
-  "inbox_only": 28,
-  "added": 0,
-  "not_members": 1,
+  "playable": 52,
+  "real": 80,
+  "inbox_only": 21,
+  "added": 7,
+  "not_members": 0,
   "report": "design/recall/cad-software-probe.md"
  },
- "links": "122/124 answers have an article (122 found now)",
- "search": "cad-software: 124 answers, 0 asked, 0 stale dropped",
+ "links": "113/129 answers have an article (113 found now)",
+ "search": "cad-software: 129 answers, 0 asked, 0 stale dropped",
  "report": "bank/reports/cad-software.md"
 }

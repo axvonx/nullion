@@ -69,3 +69,6 @@ music-software: 0 aliases, 0 new answers, 0 promoted from the Inbox
 --- haiku call, 4s, exit 0, prompt 5372 chars, stdout 942 chars
 [{"guess":"Notator","member":true,"name":"Notator","tier":"race","why":"Notator (and Notator Logic) was C-Lab's Atari ST sequencer/notation program, the predecessor of Logic."},{"guess":"Common Music","member":true,"name":"Common Music","tier":"heisenbug","why":"Common Music is a Lisp-based algorithmic composition language by Heinrich Taube, documented and still maintained."},{"guess":"Caustic","member":true,"name":"Caustic","tier":"heisenbug","why":"Caustic is a Android/desktop music production app by Single Cell Software with synths, drum machines and a sequencer."},{"guess":"MUSIC","member":true,"name":"MUSIC","tier":"heisenbug","why":"Max Mathews' MUSIC at Bell Labs is the original MUSIC-N sound synthesis program, named explicitly in the scope."},{"guess":"Music Mouse","member":true,"name":"Music Mouse","tier":"heisenbug","why":"Laurie Spiegel's Music Mouse is an intelligent instrument program for Mac, Amiga and Atari ST."}]
 stderr: usage: 3491 in, 402 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py music-software  [0s, exit 0]
+music-software: 0 aliases, 0 new answers, 0 promoted from the Inbox
+

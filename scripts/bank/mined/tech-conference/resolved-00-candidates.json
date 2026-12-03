@@ -1,123 +1,174 @@
 {
  "tech-conference": [
   {
-   "name": "Digital Game Xpo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named games trade show"
-  },
-  {
-   "name": "Game Developers Session",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Obscure; recurrence unclear"
-  },
-  {
-   "name": "Ludicious",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Game festival, tech link weak"
-  },
-  {
-   "name": "Nvision",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Vendor event, maybe one-off"
-  },
-  {
-   "name": "SAScon",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Digital marketing, computing-adjacent"
-  },
-  {
-   "name": "EComXpo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "E-commerce expo, weak computing"
-  },
-  {
-   "name": "Christian Game Developers Conference",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named game developer conference"
-  },
-  {
-   "name": "GameSoundCon",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named game audio conference"
-  },
-  {
-   "name": "Games, Learning & Society Conference",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Games research, education-focused"
-  },
-  {
-   "name": "Maintainer Summit",
-   "aliases": [
-    "Maintainers Summit"
-   ],
-   "judge": "heisenbug",
-   "why": "Linux kernel developer gathering"
-  },
-  {
-   "name": "Open Source Summit",
+   "name": "DreamHack",
    "aliases": [],
    "judge": "race",
-   "why": "Listed in scope sub-kinds"
+   "why": "Real digital festival and LAN party"
   },
   {
-   "name": "Storage World Conference",
+   "name": "Game Connect",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Named storage conference"
+   "why": "Game developer conference series"
   },
   {
-   "name": "AofA",
+   "name": "Expand North Star",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Algorithm analysis meeting series"
+   "why": "Recurring tech and startup expo"
   },
   {
-   "name": "International Conference on Computational Intelligence Methods for Bioinformatics and Biostatistics",
-   "aliases": [
-    "CIBB"
-   ],
-   "judge": "heisenbug",
-   "why": "Recurring academic conference"
-  },
-  {
-   "name": "FuturePlay",
+   "name": "Games Convention Asia",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Game tech conference"
+   "why": "Games trade show series"
   },
   {
-   "name": "H2ptm",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Hypertext academic conference"
-  },
-  {
-   "name": "HackerNest",
+   "name": "Teknofest",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "Event organizer more than event"
+   "why": "Mostly aerospace; tech festival"
   },
   {
-   "name": "Kinnernet",
+   "name": "BARGE",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Tech unconference series"
+   "confidence": "low",
+   "why": "Unsure of computing focus"
+  },
+  {
+   "name": "PyCon",
+   "aliases": [
+    "PyCon US",
+    "Python Conference"
+   ],
+   "judge": "npe",
+   "why": "Python developer conference series"
+  },
+  {
+   "name": "Foundations of Genetic Algorithms",
+   "aliases": [
+    "FOGA"
+   ],
+   "judge": "heisenbug",
+   "why": "Academic conference series"
+  },
+  {
+   "name": "International Conference on Software Reuse",
+   "aliases": [
+    "ICSR"
+   ],
+   "judge": "heisenbug",
+   "why": "Academic conference series"
+  },
+  {
+   "name": "International Conference on Communications",
+   "aliases": [
+    "ICC"
+   ],
+   "judge": "heisenbug",
+   "why": "IEEE networking conference series"
+  },
+  {
+   "name": "International Conference on Computer Communications",
+   "aliases": [
+    "INFOCOM"
+   ],
+   "judge": "heisenbug",
+   "why": "IEEE networking conference series"
+  },
+  {
+   "name": "Extended Semantic Web Conference",
+   "aliases": [
+    "ESWC"
+   ],
+   "judge": "heisenbug",
+   "why": "Academic conference series"
+  },
+  {
+   "name": "Australasian Conference on Information Systems",
+   "aliases": [
+    "ACIS"
+   ],
+   "judge": "heisenbug",
+   "why": "Academic conference series"
+  },
+  {
+   "name": "International Conference on Intelligent Text Processing and Computational Linguistics",
+   "aliases": [
+    "CICLing"
+   ],
+   "judge": "heisenbug",
+   "why": "Academic conference series"
+  },
+  {
+   "name": "COLING",
+   "aliases": [
+    "International Conference on Computational Linguistics",
+    "International Committee on Computational Linguistics"
+   ],
+   "judge": "heisenbug",
+   "why": "Computational linguistics conference series"
+  },
+  {
+   "name": "EuroVis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Visualization conference series"
+  },
+  {
+   "name": "XLDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Extremely large databases conference"
+  },
+  {
+   "name": "NATO Software Engineering Conferences",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Two historic events, not recurring"
+  },
+  {
+   "name": "Storage Decisions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Recurring storage industry conference"
+  },
+  {
+   "name": "Superhighway Summit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Possibly few editions"
+  },
+  {
+   "name": "World Internet Conference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Recurring Wuzhen internet conference"
+  },
+  {
+   "name": "PacINET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pacific internet conference series"
+  },
+  {
+   "name": "VIEW Conference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Recurring computer graphics conference"
+  },
+  {
+   "name": "Institutional Web Management Workshop",
+   "aliases": [
+    "IWMW"
+   ],
+   "judge": "heisenbug",
+   "why": "Branded recurring web event"
   },
   {
    "name": "OMR Festival",
@@ -126,89 +177,96 @@
    ],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "Online marketing, weak computing"
+   "why": "Digital marketing, weak computing"
   },
   {
-   "name": "PacINET",
+   "name": "Webist",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Pacific Internet conference series"
+   "why": "Web information systems conference"
   },
   {
-   "name": "Sweden Social Web Camp",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Web unconference series"
-  },
-  {
-   "name": "VIEW Conference",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Computer graphics conference"
-  },
-  {
-   "name": "VRTO",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "VR/AR conference series"
-  },
-  {
-   "name": "Games Convention Asia",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Games trade show"
-  },
-  {
-   "name": "Wireless Battle of the Mesh",
+   "name": "ICORES",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "Contest-like hacker event"
+   "why": "Operations research, borderline computing"
   },
   {
-   "name": "Linux Vacation / Eastern Europe",
+   "name": "ICPRAM",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Linux conference series"
+   "why": "Pattern recognition conference series"
   },
   {
-   "name": "Startup Weekend",
+   "name": "TOOLS conference series",
    "aliases": [
-    "Startup Weekend (organization)"
+    "TOOLS"
    ],
+   "judge": "heisenbug",
+   "why": "Object-oriented software conference series"
+  },
+  {
+   "name": "Japan Amusement Expo",
+   "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "Startup event brand, not computing"
+   "why": "Arcade industry show, borderline"
   },
   {
-   "name": "Internet Identity Workshop",
+   "name": "SAScon",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Recurring named identity conference"
+   "confidence": "low",
+   "why": "Digital marketing conference"
   },
   {
-   "name": "WWDC",
-   "aliases": [
-    "Worldwide Developers Conference"
-   ],
-   "judge": "off-by-one",
-   "why": "Apple developer conference"
+   "name": "Ludicious",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Game festival, uncertain tech"
   },
   {
-   "name": "Hot Chips",
-   "aliases": [
-    "Hot Chips Symposium"
-   ],
-   "judge": "leak",
-   "why": "Chip symposium; in scope"
+   "name": "Gamers' Day",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unclear recurring series"
   },
   {
-   "name": "PyCon",
+   "name": "Game Design Expo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unclear scale and series"
+  },
+  {
+   "name": "Gamercom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure games expo"
+  },
+  {
+   "name": "Free and Open Source Software Conference India",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Free-software conference series"
+  },
+  {
+   "name": "ARITH Symposium on Computer Arithmetic",
    "aliases": [
-    "PyCon US"
+    "ARITH"
    ],
-   "judge": "npe",
-   "why": "Python conference; in scope"
+   "judge": "heisenbug",
+   "why": "Academic symposium series"
+  },
+  {
+   "name": "Computability in Europe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Academic conference series"
   }
  ]
 }

@@ -7,3 +7,9 @@ stderr: usage: 6737 in, 1302 out
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py xr-headset score  [0s, exit 0]
 xr-headset: precision 100% (20/20), tier ok 19/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py xr-headset sample  [0s, exit 0]
+xr-headset: sampled 20 of 49 unconfirmed answers -> scripts/bank/mined/xr-headset/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py xr-headset score  [0s, exit 0]
+xr-headset: precision 100% (20/20), tier ok 19/20
+

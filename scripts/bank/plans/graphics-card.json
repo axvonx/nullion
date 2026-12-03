@@ -69,6 +69,7 @@
  ],
  "covers": {
   "NVIDIA GeForce and workstation": [
+   "List of Nvidia graphics processing units",
    "Category:Graphics cards",
    "Category:Nvidia graphics processors",
    "Category:GeForce series",
@@ -78,12 +79,14 @@
    "src/freebsd"
   ],
   "NVIDIA datacenter": [
+   "List of Nvidia graphics processing units",
    "Category:Graphics processing units",
    "kernel",
    "src/linux",
    "src/llvm"
   ],
   "AMD/ATI Radeon and pro": [
+   "List of AMD graphics processing units",
    "Category:Graphics cards",
    "Category:AMD graphics cards",
    "Category:Graphics processing units",
@@ -93,6 +96,7 @@
    "src/freebsd"
   ],
   "Intel": [
+   "List of Intel graphics processing units",
    "Category:Intel graphics",
    "Category:Graphics processing units",
    "torvalds/linux/drivers/gpu/drm",
@@ -116,6 +120,8 @@
    "src/freebsd"
   ],
   "integrated and mobile GPUs": [
+   "List of Intel graphics processing units",
+   "List of AMD graphics processing units",
    "Category:Graphics processing units",
    "torvalds/linux/drivers/gpu/drm",
    "src/linux",
@@ -123,6 +129,8 @@
    "src/xnu"
   ],
   "workstation and legacy": [
+   "List of Nvidia graphics processing units",
+   "List of AMD graphics processing units",
    "Category:Graphics cards",
    "Category:Graphics chips",
    "mamedev/mame/src/devices/video",
@@ -136,5 +144,10 @@
    "kernel",
    "src/freebsd"
   ]
- }
+ },
+ "wikilist": [
+  "List of Nvidia graphics processing units",
+  "List of AMD graphics processing units",
+  "List of Intel graphics processing units"
+ ]
 }

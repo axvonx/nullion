@@ -13,3 +13,9 @@ classic-ai-program: sampled 20 of 173 unconfirmed answers -> scripts/bank/mined/
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py classic-ai-program score  [0s, exit 0]
 classic-ai-program: precision 95% (19/20), tier ok 17/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py classic-ai-program sample  [0s, exit 0]
+classic-ai-program: sampled 20 of 173 unconfirmed answers -> scripts/bank/mined/classic-ai-program/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py classic-ai-program score  [0s, exit 0]
+classic-ai-program: precision 95% (19/20), tier ok 17/20
+

@@ -3,72 +3,106 @@
  "stages": {
   "plan": {
    "status": "done",
-   "started": "2026-12-02T23:49:26+00:00",
+   "started": "2026-12-03T00:13:54+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:49:26+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:13:54+00:00"
   },
   "harvest": {
    "status": "done",
-   "started": "2026-12-02T23:49:26+00:00",
+   "started": "2026-12-03T00:13:54+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:49:26+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:13:54+00:00"
   },
   "filter": {
    "status": "done",
-   "started": "2026-12-02T23:49:26+00:00",
-   "seconds": 19,
+   "started": "2026-12-03T00:13:54+00:00",
+   "seconds": 20,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:49:45+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:14:13+00:00"
   },
   "compare": {
    "status": "done",
-   "started": "2026-12-02T23:49:45+00:00",
+   "started": "2026-12-03T00:14:13+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:49:45+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:14:13+00:00"
   },
   "escalate": {
    "status": "done",
-   "started": "2026-12-02T23:49:45+00:00",
-   "seconds": 6,
+   "started": "2026-12-03T00:14:13+00:00",
+   "seconds": 5,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:49:50+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:14:18+00:00"
   },
   "merge": {
    "status": "done",
-   "started": "2026-12-02T23:49:50+00:00",
-   "seconds": 16,
+   "started": "2026-12-03T00:14:18+00:00",
+   "seconds": 18,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:50:06+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:14:36+00:00"
   },
   "aliases": {
    "status": "done",
-   "started": "2026-12-02T23:50:06+00:00",
+   "started": "2026-12-03T00:14:36+00:00",
    "seconds": 7,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:50:13+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:14:43+00:00"
   },
   "recall": {
-   "status": "failed",
-   "started": "2026-12-02T23:50:13+00:00",
-   "seconds": 101,
-   "error": "GATE FAILED: head recall: head 11/18 well-known probe answers playable (61%, bar 75% for claude-sonnet-5-5); all depths 29/95 (31%); 49 Inbox-only, 17 added to the Inbox; misses: EGOI, Bubble Cup, Challenge24, Deadline24, Kick Start, Imagine Cup, Yandex Algorithm, Russian Code Cup, Kattis, Timus, DMOJ, e-olymp ... (design/recall/programming-contest-probe.md): below 75%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+   "status": "done",
+   "started": "2026-12-03T00:36:46+00:00",
+   "seconds": 16,
+   "pipeline": 1,
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:37:02+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-03T00:37:02+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:37:02+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-12-03T00:37:02+00:00",
+   "seconds": 7,
+   "pipeline": 1,
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:37:10+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-03T00:37:10+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:37:11+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-12-03T00:37:11+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:37:11+00:00"
   }
  },
  "gates": {
   "filter kept": {
    "stage": "filter",
    "level": "pass",
-   "detail": "pass A kept 32, pass B kept 32 of 156 harvested lines"
+   "detail": "pass A kept 32, pass B kept 34 of 198 harvested lines"
   },
   "obvious coverage": {
    "stage": "recall",
@@ -77,50 +111,63 @@
   },
   "head recall": {
    "stage": "recall",
-   "level": "fail",
-   "detail": "head 11/18 well-known probe answers playable (61%, bar 75% for claude-sonnet-5-5); all depths 29/95 (31%); 49 Inbox-only, 17 added to the Inbox; misses: EGOI, Bubble Cup, Challenge24, Deadline24, Kick Start, Imagine Cup, Yandex Algorithm, Russian Code Cup, Kattis, Timus, DMOJ, e-olymp ... (design/recall/programming-contest-probe.md): below 75%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+   "level": "pass",
+   "detail": "head 10/11 well-known probe answers playable (91%, bar 80% for claude-sonnet-5-5); all depths 27/66 (41%); 38 Inbox-only, 1 added to the Inbox; misses: EGOI, ICPC World Finals, Universal Cup, Challenge24, IPSC, Bubble Cup, Kick Start, Microsoft Imagine Cup, Yandex Cup, CodeTON, Codeforces Global Round, Kattis ... (design/recall/programming-contest-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "31/33 answers have an article (31 found now) (94%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "19/20 sampled answers are members (95%), 18/20 with acceptable tier"
   }
  },
  "warnings": [
   {
    "stage": "merge",
-   "text": "Bit Flip / Works on my machine are PRELIMINARY (Multi-Agent Programming Contest; International Obfuscated C Code Contest): the owner confirms or swaps them (reasons and contenders in the report)"
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Multi-Agent Programming Contest; IOCCC): the owner confirms or swaps them (reasons and contenders in the report)"
   }
  ],
  "plan_origin": "existing",
  "harvest": {
   "batches": 1,
-  "lines": 156,
-  "summary": "programming-contest: 154 mined lines from 3 sources -> 1 batches in scripts/bank/mined/programming-contest"
+  "lines": 198,
+  "summary": "programming-contest: 195 mined lines from 4 sources -> 1 batches in scripts/bank/mined/programming-contest"
  },
  "filter": [
   "batch-00.a: 32 kept",
-  "batch-00.b: 32 kept"
+  "batch-00.b: 34 kept"
  ],
- "compare": "programming-contest: 31 agreed, 2 disputed (6%) across 1 batches",
- "escalate": "2 disputes in 1 calls -> 2 kept (1 low-confidence -> Inbox), 0 dropped",
+ "compare": "programming-contest: 32 agreed, 2 disputed (6%) across 1 batches",
+ "escalate": "2 disputes in 1 calls -> 2 kept (2 low-confidence -> Inbox), 0 dropped",
  "samename": "4 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
  "pins": {
   "bitflip": "Multi-Agent Programming Contest",
   "womm": [
-   "International Obfuscated C Code Contest"
+   "IOCCC"
   ]
  },
- "merge": "32 tiered answers, 77 in the Inbox",
- "aliases": "1 categories: 5 entries got aliases, 0 proposals",
+ "merge": "32 tiered answers, 94 in the Inbox",
+ "aliases": "1 categories: 3 entries got aliases, 0 proposals",
  "obvious_origin": "existing",
- "obvious": "programming-contest: 4 aliases, 1 new answers, 0 promoted from the Inbox",
- "sources": "68 listed answers the bank lacks; 19 proposed sources exist (design/source-audit/programming-contest.md)",
+ "obvious": "programming-contest: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "40 listed answers the bank lacks; 17 proposed sources exist (design/source-audit/programming-contest.md)",
  "recall": {
-  "head_share": 0.611,
-  "head_n": 18,
-  "bar": 0.75,
+  "head_share": 0.909,
+  "head_n": 11,
+  "bar": 0.8,
   "writer": "claude-sonnet-5-5",
-  "playable": 29,
-  "real": 95,
-  "inbox_only": 49,
-  "added": 17,
-  "not_members": 2,
+  "playable": 27,
+  "real": 66,
+  "inbox_only": 38,
+  "added": 1,
+  "not_members": 1,
   "report": "design/recall/programming-contest-probe.md"
- }
+ },
+ "links": "31/33 answers have an article (31 found now)",
+ "search": "programming-contest: 33 answers, 1 asked, 0 stale dropped",
+ "report": "bank/reports/programming-contest.md"
 }

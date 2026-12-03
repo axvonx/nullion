@@ -1,0 +1,516 @@
+[
+ {
+  "name": "RZ/N2H",
+  "a": {
+   "name": "RZ/N2H",
+   "aliases": [
+    "r9a09g087"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r9a09g087 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RZ/G2N",
+  "a": {
+   "name": "RZ/G2N",
+   "aliases": [
+    "r8a774b1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r8a774b1 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RZ/G2H",
+  "a": {
+   "name": "RZ/G2H",
+   "aliases": [
+    "r8a774e1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r8a774e1 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RZ/G2E",
+  "a": {
+   "name": "RZ/G2E",
+   "aliases": [
+    "r8a774c0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "r8a774c0 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TI AM62A",
+  "a": {
+   "name": "TI AM62A",
+   "aliases": [
+    "AM62A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "k3-am62a (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TI AM62P",
+  "a": {
+   "name": "TI AM62P",
+   "aliases": [
+    "AM62P"
+   ],
+   "judge": "heisenbug",
+   "evidence": "k3-am62p (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TI AM65x",
+  "a": {
+   "name": "TI AM65x",
+   "aliases": [
+    "AM65x",
+    "AM654"
+   ],
+   "judge": "heisenbug",
+   "evidence": "k3-am654 (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TI AM68",
+  "a": {
+   "name": "TI AM68",
+   "aliases": [
+    "AM68"
+   ],
+   "judge": "heisenbug",
+   "evidence": "k3-am68-phyboard-izar (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TI AM69",
+  "a": {
+   "name": "TI AM69",
+   "aliases": [
+    "AM69"
+   ],
+   "judge": "heisenbug",
+   "evidence": "k3-am69-aquila (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TI AM67A",
+  "a": {
+   "name": "TI AM67A",
+   "aliases": [
+    "AM67A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "k3-am67a-beagley-ai (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TI J7200",
+  "a": {
+   "name": "TI J7200",
+   "aliases": [
+    "J7200"
+   ],
+   "judge": "heisenbug",
+   "evidence": "k3-j7200 (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TI J721S2",
+  "a": {
+   "name": "TI J721S2",
+   "aliases": [
+    "J721S2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "k3-j721s2 (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TI J784S4",
+  "a": {
+   "name": "TI J784S4",
+   "aliases": [
+    "J784S4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "k3-j784s4 (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TI J722S",
+  "a": {
+   "name": "TI J722S",
+   "aliases": [
+    "J722S"
+   ],
+   "judge": "heisenbug",
+   "evidence": "k3-am62p-j722s-common-main (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Snapdragon Wear 4100+",
+  "a": null,
+  "b": {
+   "name": "Snapdragon Wear 4100+",
+   "aliases": [
+    "Wear 4100+"
+   ],
+   "judge": "race",
+   "evidence": "Wear 4100+ (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Qualcomm QCC5100",
+  "a": null,
+  "b": {
+   "name": "Qualcomm QCC5100",
+   "aliases": [
+    "QCC5120"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QCC5120 (Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TI AM654",
+  "a": null,
+  "b": {
+   "name": "TI AM654",
+   "aliases": [
+    "k3-am65"
+   ],
+   "judge": "heisenbug",
+   "evidence": "k3-am65 (torvalds/linux/arch/arm64/boot/dts/ti (file names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "MediaTek MT6595",
+  "a": {
+   "name": "MediaTek MT6595",
+   "aliases": [
+    "MT6595"
+   ],
+   "judge": "race",
+   "evidence": "MT6595M (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "MediaTek Helio X30",
+  "a": {
+   "name": "MediaTek Helio X30",
+   "aliases": [
+    "Helio X30",
+    "MT6799"
+   ],
+   "judge": "race",
+   "evidence": "Helio X30 MT6799 (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "MediaTek Dimensity 9000",
+  "a": {
+   "name": "MediaTek Dimensity 9000",
+   "aliases": [
+    "MT6983"
+   ],
+   "judge": "leak",
+   "evidence": "Dimensity 9000 (MT6983 MT6983Z/CZA MT8798 MT8798Z/CNZA) (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "MediaTek Dimensity 8100",
+  "a": {
+   "name": "MediaTek Dimensity 8100",
+   "aliases": [
+    "MT6895"
+   ],
+   "judge": "race",
+   "evidence": "Dimensity 8000 (MT6895 MT6895Z/CZA) (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "MediaTek MT2503",
+  "a": {
+   "name": "MediaTek MT2503",
+   "aliases": [
+    "MT2503"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MT2502 / MT2503 (now managed and sold to Airoha) (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "MediaTek MT6575",
+  "a": {
+   "name": "MediaTek MT6575",
+   "aliases": [
+    "MT6575"
+   ],
+   "judge": "race",
+   "evidence": "MT6575 (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Exynos 5420",
+  "a": {
+   "name": "Exynos 5420",
+   "aliases": [
+    "Exynos 5 Octa 5420"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 5 Octa 5420 (Wikipedia page: Exynos (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Exynos 2100",
+  "a": {
+   "name": "Exynos 2100",
+   "aliases": [
+    "S5E9840"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 2100 (S5E9840) (Wikipedia page: Exynos (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Exynos 2600",
+  "a": {
+   "name": "Exynos 2600",
+   "aliases": [
+    "S5E9965"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 2600 (S5E9965) (Wikipedia page: Exynos (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Exynos 9110",
+  "a": {
+   "name": "Exynos 9110",
+   "aliases": [
+    "SC59110XSC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Exynos 9110 (SC59110XSC) (Wikipedia page: Exynos (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Exynos 1280",
+  "a": {
+   "name": "Exynos 1280",
+   "aliases": [
+    "S5E8825"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 1280 (S5E8825) (Wikipedia page: Exynos (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Apple A10 Fusion",
+  "a": {
+   "name": "Apple A10 Fusion",
+   "aliases": [
+    "Apple A10"
+   ],
+   "judge": "leak",
+   "evidence": "Apple A10 Fusion (Wikipedia page: Apple silicon (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Apple A15 Bionic",
+  "a": {
+   "name": "Apple A15 Bionic",
+   "aliases": [
+    "Apple A15"
+   ],
+   "judge": "leak",
+   "evidence": "Apple A15 Bionic (Wikipedia page: Apple silicon (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Apple M3 Max",
+  "a": {
+   "name": "Apple M3 Max",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple M3 Max (Wikipedia page: Apple silicon (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Rockchip RK3530",
+  "a": {
+   "name": "Rockchip RK3530",
+   "aliases": [
+    "RK3530"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RK3530 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Rockchip x3-C3230RK",
+  "a": {
+   "name": "Rockchip x3-C3230RK",
+   "aliases": [
+    "x3-C3230RK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x3-C3230RK (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Allwinner A31",
+  "a": {
+   "name": "Allwinner A31",
+   "aliases": [
+    "A31"
+   ],
+   "judge": "race",
+   "evidence": "A31 by AllWinner (Wikipedia page: Apple silicon (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Allwinner A523",
+  "a": {
+   "name": "Allwinner A523",
+   "aliases": [
+    "A523"
+   ],
+   "judge": "race",
+   "evidence": "A523 (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Allwinner H5",
+  "a": {
+   "name": "Allwinner H5",
+   "aliases": [
+    "H5"
+   ],
+   "judge": "race",
+   "evidence": "H5 (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Allwinner F1C200s",
+  "a": {
+   "name": "Allwinner F1C200s",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F1C200s (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Allwinner R40",
+  "a": {
+   "name": "Allwinner R40",
+   "aliases": [
+    "R40"
+   ],
+   "judge": "race",
+   "evidence": "R40 (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "MT6572",
+  "a": null,
+  "b": {
+   "name": "MT6572",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MT6572 (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "MT6582",
+  "a": null,
+  "b": {
+   "name": "MT6582",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MT6582M (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  "batch": "batch-03.txt"
+ }
+]

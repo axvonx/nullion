@@ -16,3 +16,6 @@ language-designer: 0 aliases, 0 new answers, 0 promoted from the Inbox
 --- haiku call, 3s, exit 0, prompt 5588 chars, stdout 341 chars
 [{"guess": "Cleve Moler", "member": true, "name": "Cleve Moler", "tier": "race", "why": "Created MATLAB, whose Wikipedia infobox credits him as designer."}, {"guess": "IFIP Working Group 2.1", "member": true, "name": "IFIP Working Group 2.1", "tier": "heisenbug", "why": "Named design group that maintained ALGOL 60 and designed ALGOL 68."}]
 stderr: usage: 3576 in, 332 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py language-designer  [0s, exit 0]
+language-designer: 0 aliases, 0 new answers, 0 promoted from the Inbox
+

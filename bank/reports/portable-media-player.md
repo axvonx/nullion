@@ -100,17 +100,52 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## portable-media-player
+_Name a portable media player_
+
+Works on my machine:
+- [ ] Rockbox
+- [ ] Diamond Rio
+- [ ] Gigabeat
+- [ ] Astell&Kern
+- [ ] other: 
+
+Bit Flip:
+- [ ] Personal Jukebox
+- [ ] Rio Karma
+- [ ] Olympus m:robe
+- [ ] iPodLinux
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 0 |
+| harvest | done | 11 |
+| filter | done | 27 |
+| compare | done | 0 |
+| escalate | done | 9 |
+| merge | done | 15 |
+| aliases | done | 8 |
+| recall | done | 101 |
+| links | done | 0 |
+| precision | done | 8 |
+| search | done | 1 |
+| report | running |  |
+
 ## Precision sample
 
 18/20 sampled answers are members (90%); 17/20 also have an acceptable tier. Not members: iPod Nano (Duplicate of 'iPod nano' sub-line in spec differing only by case; no separate entry, but 'iPod nano' itself is valid so this is an inflection/case variant.), Yoto (Yoto is a children's audio-card player, a stationary-ish speaker box not a pocketable player in the main sense; weak fit, doubtful.).
 
 ## Pipeline report
 
-Generated 2026-12-02 23:51 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-03 00:36 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - Bit Flip / Works on my machine are PRELIMINARY (Personal Jukebox; Rockbox): the owner confirms or swaps them (reasons and contenders in the report)
-- scripts/bank/obvious-draft/portable-media-player.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
 
 ### Gates
 
@@ -118,8 +153,8 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 48, pass B kept 45 of 1124 harvested lines |
 | obvious coverage | PASS | 14/14 obvious answers accepted |
-| head recall | PASS | head 20/25 well-known probe answers playable (80%, bar 75% for claude-sonnet-5-5); all depths 42/61 (69%); 3 Inbox-only, 16 added to the Inbox; misses: Philips Expanium, Creative Zen Stone, iPod software, Aiwa CassetteBoy, Toshiba Walky, Panasonic Shockwave, Rio Volt, Sansa Clip, Sony VAIO Pocket, Neuros, Creative Zen X-Fi, iBasso ... (design/recall/portable-media-player-probe.md) |
-| link coverage | PASS | 42/47 answers have an article (42 found now) (89%); score.py looks up the rest itself |
+| head recall | PASS | head 17/20 well-known probe answers playable (85%, bar 80% for claude-sonnet-5-5); all depths 42/61 (69%); 19 Inbox-only, 0 added to the Inbox; misses: Aiwa CassetteBoy, Toshiba Walky, Panasonic Shockwave, Philips Expanium, Rio Volt, Sansa Clip, Creative Zen Stone, Sony VAIO Pocket, Neuros, Creative Zen X-Fi, iBasso, Cayin ... (design/recall/portable-media-player-probe.md) |
+| link coverage | PASS | 42/47 answers have an article (0 found now) (89%); score.py looks up the rest itself |
 | precision | PASS | 18/20 sampled answers are members (90%), 17/20 with acceptable tier |
 | answer count | PASS | 47 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
@@ -188,8 +223,8 @@ Bit Flip:
 | escalate | done | 9 |
 | merge | done | 15 |
 | aliases | done | 8 |
-| recall | done | 101 |
+| recall | done | 6 |
 | links | done | 0 |
-| precision | done | 8 |
-| search | done | 1 |
+| precision | done | 0 |
+| search | done | 0 |
 | report | running |  |

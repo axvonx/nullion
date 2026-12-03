@@ -43,3 +43,9 @@ copy-protection: 0 aliases, 0 new answers, 0 promoted from the Inbox
 {"guess": "Sentinel LDK", "member": true, "name": "Sentinel LDK", "tier": "race", "why": "Thales (SafeNet) software licensing and protection platform, successor to Sentinel HASP."},
 {"guess": "Nielsen Audio Watermarking", "member": false, "name": "Nielsen Audio Watermarking", "tier": "", "why": "Used for audience measurement, not to enforce or trace licensed copying."}]
 stderr: usage: 3309 in, 400 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py copy-protection  [0s, exit 0]
+copy-protection: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 4s, exit 0, prompt 4819 chars, stdout 399 chars
+[{"guess": "ATRAC DRM", "member": false, "name": "ATRAC DRM", "why": "ATRAC is Sony's audio codec; the DRM schemes around it are named OpenMG and MagicGate, so this is not a scheme name itself."}, {"guess": "Nielsen Audio Watermarking", "member": false, "name": "Nielsen Audio Watermarking", "why": "It is an audience-measurement watermark, not a system for enforcing or tracing licensed copying."}]
+stderr: usage: 3283 in, 374 out

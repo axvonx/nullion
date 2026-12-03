@@ -26,3 +26,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 programming-contest: {'cid': 'programming-contest', 'applied': 5, 'proposed': 0, 'dropped': 8}
 1 categories: 5 entries got aliases, 0 proposals
 
+--- haiku call, 6s, exit 0, prompt 6687 chars, stdout 2005 chars
+ming platform","Codeforces":"Codeforces competitive programming platform","SPOJ":"SPOJ Sphere Online Judge","Topcoder":"Topcoder competitive programming platform","Google Code Jam":"Google Code Jam programming competition","ICPC":"ICPC International Collegiate Programming Contest","Kaggle":"Kaggle data science competitions","CodinGame":"CodinGame programming games contests","HackerEarth":"HackerEarth coding contests platform","Project Euler":"Project Euler math programming problems","Topcoder Open":"Topcoder Open TCO programming tournament","UVa Online Judge":"UVa Online Judge programming problems","Meta Hacker Cup":"Meta Hacker Cup programming competition","Codewars":"Codewars coding kata platform","Halite AI Programming Competition":"Halite AI programming competition Two Sigma","Russian AI Cup":"Russian AI Cup programming competition","ICFP Programming Contest":"ICFP Programming Contest annual functional programming","IEEEXtreme":"IEEEXtreme 24-hour programming competition","Hash Code":"Google Hash Code programming competition","PC²":"PC^2 Programming Contest Control System","AI Challenge":"Google AI Challenge programming contest Ants","TechGig":"TechGig code gladiators programming contest","Underhanded C Contest":"Underhanded C Contest","Obfuscated Perl Contest":"Obfuscated Perl Contest","Zero Robotics":"Zero Robotics programming competition ISS","IEEEmadC":"IEEEmadC IEEE Madrid programming contest","Multi-Agent Programming Contest":"Multi-Agent Programming Contest MAPC"}}
+stderr: usage: 3999 in, 850 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py programming-contest --bare-only --with-search  [7s, exit 0]
+programming-contest: {'cid': 'programming-contest', 'applied': 3, 'proposed': 0, 'dropped': 3}
+1 categories: 3 entries got aliases, 0 proposals
+

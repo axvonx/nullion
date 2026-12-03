@@ -1,12 +1,12 @@
 # Head-recall probe: music-software (Name a music-making program)
 
-Head (39 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 79% playable, bar 75%. All depths: 69 of 99 real probe answers are playable (70%); 25 only in the Inbox; 5 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+Head (27 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 89% playable, bar 80%. All depths: 69 of 99 real probe answers are playable (70%); 30 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
 - Audio editors with music creation use: Wavosaur, GoldWave, Ocenaudio
-- Historical and research systems: GROOVE, MUSIC, Music Mouse
+- Historical and research systems: MUSIC, GROOVE, Music Mouse
 - Live-coding environments: TidalCycles, Strudel, Orca, FoxDot, Gibber, Overtone
-- Mobile and web music apps: Chrome Music Lab, Korg Gadget, BeepBox, Endlesss, Koala Sampler, Caustic
+- Mobile and web music apps: Chrome Music Lab, Korg Gadget, BeepBox, Endlesss, Caustic, Koala Sampler
 - Sequencers and MIDI editors: Dr.T's KCS, Notator
 - Software instruments and samplers: Serum, Vital, Omnisphere, Sylenth1, Surge XT, Arturia Minimoog V
 - Synthesis and sound languages: Common Music
@@ -17,6 +17,8 @@ Head (39 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - FamiTracker
 - DefleMask
 - Dr.T's KCS
+- Notator
+- Common Music
 - TidalCycles
 - Strudel
 - Orca
@@ -36,15 +38,13 @@ Head (39 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Korg Gadget
 - BeepBox
 - Endlesss
+- Caustic
 - Koala Sampler
+- MUSIC
 - GROOVE
+- Music Mouse
 
 ## Judged
-- Notator (×1): **to the Inbox** as Notator (race): Notator (and Notator Logic) was C-Lab's Atari ST sequencer/notation program, the predecessor of Logic.
-- Common Music (×1): **to the Inbox** as Common Music (heisenbug): Common Music is a Lisp-based algorithmic composition language by Heinrich Taube, documented and still maintained.
-- Caustic (×1): **to the Inbox** as Caustic (heisenbug): Caustic is a Android/desktop music production app by Single Cell Software with synths, drum machines and a sequencer.
-- MUSIC (×1): **to the Inbox** as MUSIC (heisenbug): Max Mathews' MUSIC at Bell Labs is the original MUSIC-N sound synthesis program, named explicitly in the scope.
-- Music Mouse (×1): **to the Inbox** as Music Mouse (heisenbug): Laurie Spiegel's Music Mouse is an intelligent instrument program for Mac, Amiga and Atari ST.
 
 ## Covered
 - Ableton Live

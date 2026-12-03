@@ -2,18 +2,18 @@
  "womm_candidates": [
   "Petersen graph",
   "de Bruijn graph",
-  "Cayley graph",
-  "Erdős–Rényi model",
-  "radix tree",
+  "Heawood graph",
   "Merkle tree",
-  "AVL tree"
+  "radix tree",
+  "maple tree",
+  "red-black tree"
  ],
  "bitflip_candidates": [
-  "Rado graph",
-  "Moser spindle",
   "Krackhardt kite graph",
-  "maple tree",
+  "Moser spindle",
+  "Rado graph",
   "oriented graph",
+  "maple tree",
   "interval tree"
  ]
 }

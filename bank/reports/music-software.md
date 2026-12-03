@@ -253,13 +253,52 @@ Bit Flip:
 | search | done | 2 |
 | report | running |  |
 
+## music-software
+_Name a music-making program_
+
+Works on my machine:
+- [ ] SuperCollider
+- [ ] Csound
+- [ ] Fairlight CMI
+- [ ] ChucK
+- [ ] Renoise
+- [ ] Pure Data
+- [ ] other: 
+
+Bit Flip:
+- [ ] Euterpea
+- [ ] SoundDroid
+- [ ] Hierarchical Music Specification Language
+- [ ] DIN Is Noise
+- [ ] Ultimate Soundtracker
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 1 |
+| harvest | done | 1 |
+| filter | done | 69 |
+| compare | done | 0 |
+| escalate | done | 23 |
+| merge | done | 7 |
+| aliases | done | 72 |
+| recall | done | 87 |
+| links | done | 0 |
+| precision | done | 0 |
+| search | done | 0 |
+| report | running |  |
+
 ## Precision sample
 
 19/20 sampled answers are members (95%); 18/20 also have an acceptable tier. Not members: csound-expression (A Haskell library binding for Csound, not a distinct program; alias of Csound-related tooling.).
 
 ## Pipeline report
 
-Generated 2026-12-02 23:46 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-03 00:36 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - Bit Flip / Works on my machine are PRELIMINARY (Hierarchical Music Specification Language; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)
@@ -270,7 +309,7 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 187, pass B kept 189 of 711 harvested lines |
 | obvious coverage | PASS | 9/9 obvious answers accepted |
-| head recall | PASS | head 31/39 well-known probe answers playable (79%, bar 75% for claude-sonnet-5-5); all depths 69/99 (70%); 25 Inbox-only, 5 added to the Inbox; misses: Furnace, FamiTracker, DefleMask, Dr.T's KCS, TidalCycles, Strudel, Orca, FoxDot, Gibber, Overtone, Serum, Vital ... (design/recall/music-software-probe.md) |
+| head recall | PASS | head 24/27 well-known probe answers playable (89%, bar 80% for claude-sonnet-5-5); all depths 69/99 (70%); 30 Inbox-only, 0 added to the Inbox; misses: Furnace, FamiTracker, DefleMask, Dr.T's KCS, Notator, Common Music, TidalCycles, Strudel, Orca, FoxDot, Gibber, Overtone ... (design/recall/music-software-probe.md) |
 | link coverage | PASS | 161/187 answers have an article (0 found now) (86%); score.py looks up the rest itself |
 | precision | PASS | 19/20 sampled answers are members (95%), 18/20 with acceptable tier |
 | answer count | PASS | 187 tiered answers (roadmap admission test: at least 40) |
@@ -342,7 +381,7 @@ Bit Flip:
 | escalate | done | 23 |
 | merge | done | 7 |
 | aliases | done | 72 |
-| recall | done | 87 |
+| recall | done | 6 |
 | links | done | 0 |
 | precision | done | 0 |
 | search | done | 0 |

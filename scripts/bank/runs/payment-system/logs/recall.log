@@ -23,3 +23,9 @@ payment-system: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: AC
 --- haiku call, 3s, exit 0, prompt 4746 chars, stdout 706 chars
 [{"guess": "Maestro", "member": true, "name": "Maestro", "tier": "leak", "why": "Mastercard's debit card network/brand, a real card scheme."}, {"guess": "e-CNY", "member": true, "name": "e-CNY", "tier": "race", "why": "China's central bank digital currency, explicitly listed as in scope as public payment infrastructure."}, {"guess": "2Checkout", "member": true, "name": "2Checkout", "tier": "heisenbug", "why": "Online payment processor and gateway (now Verifone), a named processor platform."}, {"guess": "OFX", "member": false, "name": "OFX", "tier": "", "why": "Open Financial Exchange is a financial data format, and OFX the company is a foreign exchange firm; neither is clearly a payment system."}]
 stderr: usage: 3225 in, 280 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py payment-system  [0s, exit 0]
+payment-system: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: ACH (its names match 2 different answers)
+
+--- haiku call, 3s, exit 0, prompt 4716 chars, stdout 227 chars
+[{"guess": "OFX", "member": false, "name": "OFX", "tier": "", "why": "Open Financial Exchange is mainly a data format for statements and account data, not a scheme that moves or settles money, so I'm not confident it counts."}]
+stderr: usage: 3204 in, 195 out

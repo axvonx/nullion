@@ -1,14 +1,14 @@
 {
  "bitflip": {
   "name": "Multi-Agent Programming Contest",
-  "why": "A real academic contest running since 2005 where agent teams compete in a shared simulated scenario, and almost nobody outside agent-systems research would type it."
+  "why": "A real, long-running academic contest (since 2005, Clausthal) where teams program cooperating agents, and almost no one would think to type it."
  },
  "womm": [
   {
-   "name": "International Obfuscated C Code Contest",
+   "name": "IOCCC",
    "kind": "joke",
-   "why": "Hackers bring up the IOCCC as the in-joke contest, famous for unreadable winning entries like flight simulators drawn in code shape, so typing it shows in-crowd humour rather than a sincere answer.",
-   "sceptic": "Strongest case against: it is a well-known programming contest, but an ordinary tech-literate player would not sincerely name it first over Codeforces, LeetCode or ICPC, so it is not a default answer; it holds up as the joke pick because the IOCCC is the field's famous in-joke contest, brought up for its unreadable, shape-drawing winning entries (flight simulator, etc.), so typing it signals hacker humour."
+   "why": "Players type it to flaunt the famous obfuscated-C in-joke, with its unreadable winners like the flight simulator and the Best Abuse of the Rules prize, rather than a standard judge like Codeforces.",
+   "sceptic": "Strongest case against: it is a niche contest an ordinary player might not know sincerely, but few tech-literate HN readers would type it as a plain 'programming contest' answer (they'd say Codeforces, LeetCode, ICPC), and its fame is precisely the in-joke: the International Obfuscated C Code Contest, famed for unreadable winners and a Best Abuse of the Rules prize, so it passes as the show-off joke pick."
   }
  ],
  "womm_none": "",
@@ -16,32 +16,22 @@
   "bitflip": [
    {
     "name": "Zero Robotics",
-    "why": "A real MIT-run contest where student code flies SPHERES satellites on the ISS, exotic but verifiable."
+    "why": "A real programming contest where teams code satellites on the ISS SPHERES platform, which almost nobody would name."
    },
    {
     "name": "Obfuscated Perl Contest",
-    "why": "A real contest run by The Perl Journal in the late 1990s and 2000s, now largely forgotten, so almost no one would type it."
+    "why": "A real contest run by The Perl Journal that is rarely recalled, even by people who know IOCCC."
    },
    {
-    "name": "IEEEmadC",
-    "why": "A real IEEE student programming contest, a very obscure sibling of IEEEXtreme."
+    "name": "ICFP Programming Contest",
+    "why": "A real annual 72-hour contest known mainly to functional-programming circles, so few would type it, though it is more recognised than the other options."
    }
   ],
   "womm": [
    {
-    "name": "Core War",
-    "kind": "insider",
-    "why": "Redcode programs battle in shared memory, a deep cut from A.K. Dewdney's Scientific American column that old-school hackers cite to show lineage, but it is borderline as a contest."
-   },
-   {
     "name": "Underhanded C Contest",
-    "kind": "joke",
-    "why": "The contest for writing innocent-looking malicious C is a beloved in-joke, but it is less universally known than the IOCCC."
-   },
-   {
-    "name": "ICFP Programming Contest",
     "kind": "insider",
-    "why": "The annual 72-hour contest is lore among functional programmers, and typing it signals insider status, but it is niche for a wider crowd."
+    "why": "Security-minded programmers cite it as the contest for hiding malicious bugs in innocent-looking C, but it is likely too niche for most players to bring up."
    }
   ]
  },

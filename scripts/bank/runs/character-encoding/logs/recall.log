@@ -36,3 +36,9 @@ character-encoding: 0 aliases, 0 new answers, 0 promoted from the Inbox
 --- haiku call, 5s, exit 0, prompt 4970 chars, stdout 464 chars
 [{"guess": "Baudot-Murray code", "member": true, "name": "Baudot-Murray code", "tier": "heisenbug", "why": "Baudot-Murray is the teleprinter code that led to ITA2, and the scope spec lists it under punched-card and telegraph codes."}, {"guess": "EBCDIC card code", "member": false, "name": "EBCDIC card code", "tier": "", "why": "It is not an established standalone encoding name, since it is either plain EBCDIC or the IBM 026/029 card codes under other names."}]
 stderr: usage: 3533 in, 525 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py character-encoding  [4s, exit 0]
+character-encoding: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 5s, exit 0, prompt 4949 chars, stdout 255 chars
+[{"guess": "EBCDIC card code", "member": false, "name": "EBCDIC card code", "tier": "", "why": "Not a distinct, standard named encoding; it is a descriptive phrase for the punched-card form of EBCDIC, whose named codes are EBCDIC, Hollerith or IBM 029."}]
+stderr: usage: 3522 in, 474 out

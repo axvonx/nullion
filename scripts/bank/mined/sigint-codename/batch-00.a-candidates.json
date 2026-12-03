@@ -1,9 +1,9 @@
 {
  "sigint-codename": [
   {
-   "name": "BLARNEY",
+   "name": "Blarney",
    "aliases": [
-    "Blarney (code name)"
+    "BLARNEY"
    ],
    "judge": "leak",
    "evidence": "Blarney (code name) (Wikipedia Category:National Security Agency (article titles))"
@@ -17,7 +17,7 @@
   {
    "name": "Bullrun",
    "aliases": [
-    "Bullrun (decryption program)"
+    "BULLRUN"
    ],
    "judge": "off-by-one",
    "evidence": "Bullrun (decryption program) (Wikipedia Category:National Security Agency (article titles))"
@@ -32,6 +32,14 @@
    "evidence": "CRISSCROSS/PROTON (Wikipedia Category:National Security Agency (article titles))"
   },
   {
+   "name": "DoublePulsar",
+   "aliases": [
+    "DOUBLEPULSAR"
+   ],
+   "judge": "race",
+   "evidence": "DoublePulsar (Wikipedia Category:National Security Agency (article titles))"
+  },
+  {
    "name": "DISHFIRE",
    "aliases": [
     "Dishfire"
@@ -40,35 +48,25 @@
    "evidence": "Dishfire (Wikipedia Category:National Security Agency (article titles))"
   },
   {
-   "name": "DoublePulsar",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "DoublePulsar (Wikipedia Category:National Security Agency (article titles))"
-  },
-  {
    "name": "DROPMIRE",
    "aliases": [
     "Dropmire"
    ],
-   "judge": "heisenbug",
+   "judge": "race",
    "evidence": "Dropmire (Wikipedia Category:National Security Agency (article titles))"
   },
   {
-   "name": "ECHELON",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "ECHELON (Wikipedia Category:National Security Agency (article titles))"
-  },
-  {
    "name": "EternalBlue",
-   "aliases": [],
+   "aliases": [
+    "ETERNALBLUE"
+   ],
    "judge": "npe",
    "evidence": "EternalBlue (Wikipedia Category:National Security Agency (article titles))"
   },
   {
    "name": "FAIRVIEW",
    "aliases": [
-    "Fairview (surveillance program)"
+    "Fairview"
    ],
    "judge": "leak",
    "evidence": "Fairview (surveillance program) (Wikipedia Category:National Security Agency (article titles))"
@@ -81,31 +79,41 @@
   },
   {
    "name": "MAINWAY",
-   "aliases": [],
+   "aliases": [
+    "Mainway"
+   ],
    "judge": "race",
    "evidence": "MAINWAY (Wikipedia Category:National Security Agency (article titles))"
   },
   {
    "name": "MARINA",
-   "aliases": [],
+   "aliases": [
+    "Marina"
+   ],
    "judge": "race",
    "evidence": "MARINA (Wikipedia Category:National Security Agency (article titles))"
   },
   {
    "name": "MUSCULAR",
-   "aliases": [],
+   "aliases": [
+    "Muscular"
+   ],
    "judge": "npe",
    "evidence": "MUSCULAR (Wikipedia Category:National Security Agency (article titles))"
   },
   {
    "name": "MYSTIC",
-   "aliases": [],
+   "aliases": [
+    "Mystic"
+   ],
    "judge": "leak",
    "evidence": "MYSTIC (Wikipedia Category:National Security Agency (article titles))"
   },
   {
    "name": "MonsterMind",
-   "aliases": [],
+   "aliases": [
+    "MONSTERMIND"
+   ],
    "judge": "race",
    "evidence": "MonsterMind (Wikipedia Category:National Security Agency (article titles))"
   },
@@ -120,28 +128,24 @@
    "aliases": [
     "Oakstar"
    ],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "OAKSTAR (Wikipedia Category:National Security Agency (article titles))"
   },
   {
    "name": "Operation Eikonal",
    "aliases": [
-    "Eikonal"
+    "Eikonal",
+    "EIKONAL"
    ],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "Operation Eikonal (Wikipedia Category:National Security Agency (article titles))"
   },
   {
-   "name": "Operation Olympic Games",
-   "aliases": [
-    "Olympic Games"
-   ],
-   "judge": "leak",
-   "evidence": "Operation Olympic Games (Wikipedia Category:National Security Agency (article titles))"
-  },
-  {
    "name": "Operation Anarchist",
-   "aliases": [],
+   "aliases": [
+    "Anarchist",
+    "ANARCHIST"
+   ],
    "judge": "heisenbug",
    "evidence": "Operation Anarchist (Wikipedia Category:National Security Agency (article titles))"
   },
@@ -160,9 +164,18 @@
    "evidence": "Pinwale (Wikipedia Category:National Security Agency (article titles))"
   },
   {
+   "name": "PRISM",
+   "aliases": [
+    "Prism"
+   ],
+   "judge": "off-by-one",
+   "evidence": "PRISM (Wikipedia Category:National Security Agency (article titles))"
+  },
+  {
    "name": "RAMPART-A",
    "aliases": [
-    "RAMPART"
+    "RAMPART",
+    "Rampart-A"
    ],
    "judge": "heisenbug",
    "evidence": "RAMPART-A (Wikipedia Category:National Security Agency (article titles))"
@@ -170,7 +183,7 @@
   {
    "name": "RAGTIME",
    "aliases": [
-    "Ragtime (code name)"
+    "Ragtime"
    ],
    "judge": "heisenbug",
    "evidence": "Ragtime (code name) (Wikipedia Category:National Security Agency (article titles))"
@@ -185,14 +198,16 @@
   },
   {
    "name": "Sentry Eagle",
-   "aliases": [],
+   "aliases": [
+    "SENTRY EAGLE"
+   ],
    "judge": "heisenbug",
    "evidence": "Sentry Eagle (Wikipedia Category:National Security Agency (article titles))"
   },
   {
    "name": "SKYNET",
    "aliases": [
-    "SKYNET (surveillance program)"
+    "Skynet"
    ],
    "judge": "race",
    "evidence": "SKYNET (surveillance program) (Wikipedia Category:National Security Agency (article titles))"
@@ -207,14 +222,16 @@
   },
   {
    "name": "Squeaky Dolphin",
-   "aliases": [],
+   "aliases": [
+    "SQUEAKY DOLPHIN"
+   ],
    "judge": "race",
    "evidence": "Squeaky Dolphin (Wikipedia Category:National Security Agency (article titles))"
   },
   {
-   "name": "STATEROOM",
+   "name": "Stateroom",
    "aliases": [
-    "Stateroom (surveillance program)"
+    "STATEROOM"
    ],
    "judge": "race",
    "evidence": "Stateroom (surveillance program) (Wikipedia Category:National Security Agency (article titles))"
@@ -229,14 +246,16 @@
   },
   {
    "name": "TRAFFICTHIEF",
-   "aliases": [],
+   "aliases": [
+    "Trafficthief"
+   ],
    "judge": "heisenbug",
    "evidence": "TRAFFICTHIEF (Wikipedia Category:National Security Agency (article titles))"
   },
   {
    "name": "TURBINE",
    "aliases": [
-    "TURBINE (US government project)"
+    "Turbine"
    ],
    "judge": "leak",
    "evidence": "TURBINE (US government project) (Wikipedia Category:National Security Agency (article titles))"
@@ -244,21 +263,63 @@
   {
    "name": "TURBULENCE",
    "aliases": [
-    "Turbulence (NSA)"
+    "Turbulence"
    ],
    "judge": "leak",
    "evidence": "Turbulence (NSA) (Wikipedia Category:National Security Agency (article titles))"
   },
   {
+   "name": "ThinThread",
+   "aliases": [
+    "THINTHREAD"
+   ],
+   "judge": "race",
+   "evidence": "ThinThread (Wikipedia Category:National Security Agency (article titles))"
+  },
+  {
+   "name": "Trailblazer",
+   "aliases": [
+    "TRAILBLAZER"
+   ],
+   "judge": "race",
+   "evidence": "Trailblazer Project (Wikipedia Category:National Security Agency (article titles))"
+  },
+  {
+   "name": "Unified Targeting Tool",
+   "aliases": [
+    "UTT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Unified Targeting Tool (Wikipedia Category:National Security Agency (article titles))"
+  },
+  {
+   "name": "WARRIOR PRIDE",
+   "aliases": [
+    "Warrior Pride"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WARRIOR PRIDE (Wikipedia Category:National Security Agency (article titles))"
+  },
+  {
+   "name": "XKeyscore",
+   "aliases": [
+    "XKEYSCORE"
+   ],
+   "judge": "off-by-one",
+   "evidence": "XKeyscore (Wikipedia Category:National Security Agency (article titles))"
+  },
+  {
    "name": "Tempora",
-   "aliases": [],
+   "aliases": [
+    "TEMPORA"
+   ],
    "judge": "off-by-one",
    "evidence": "Tempora (Wikipedia Category:GCHQ operations (article titles))"
   },
   {
    "name": "Karma Police",
    "aliases": [
-    "Karma Police (surveillance programme)"
+    "KARMA POLICE"
    ],
    "judge": "leak",
    "evidence": "Karma Police (surveillance programme) (Wikipedia Category:GCHQ operations (article titles))"
@@ -266,14 +327,16 @@
   {
    "name": "Optic Nerve",
    "aliases": [
-    "Optic Nerve (GCHQ)"
+    "OPTIC NERVE"
    ],
    "judge": "npe",
    "evidence": "Optic Nerve (GCHQ) (Wikipedia Category:GCHQ operations (article titles))"
   },
   {
    "name": "Operation Socialist",
-   "aliases": [],
+   "aliases": [
+    "Socialist"
+   ],
    "judge": "race",
    "evidence": "Operation Socialist (Wikipedia Category:GCHQ operations (article titles))"
   },
@@ -295,65 +358,21 @@
   },
   {
    "name": "Royal Concierge",
-   "aliases": [],
+   "aliases": [
+    "ROYAL CONCIERGE"
+   ],
    "judge": "heisenbug",
    "evidence": "Royal Concierge (Wikipedia Category:GCHQ operations (article titles))"
-  },
-  {
-   "name": "Upstream",
-   "aliases": [
-    "Upstream collection"
-   ],
-   "judge": "leak",
-   "evidence": "Upstream collection (Wikipedia Category:National Security Agency (article titles))"
-  },
-  {
-   "name": "WARRIOR PRIDE",
-   "aliases": [
-    "Warrior Pride"
-   ],
-   "judge": "heisenbug",
-   "evidence": "WARRIOR PRIDE (Wikipedia Category:National Security Agency (article titles))"
-  },
-  {
-   "name": "XKeyscore",
-   "aliases": [
-    "XKEYSCORE"
-   ],
-   "judge": "off-by-one",
-   "evidence": "XKeyscore (Wikipedia Category:National Security Agency (article titles))"
-  },
-  {
-   "name": "PRISM",
-   "aliases": [
-    "Prism"
-   ],
-   "judge": "off-by-one",
-   "evidence": "PRISM (Wikipedia Category:National Security Agency (article titles))"
-  },
-  {
-   "name": "Trailblazer",
-   "aliases": [
-    "Trailblazer Project"
-   ],
-   "judge": "race",
-   "evidence": "Trailblazer Project (Wikipedia Category:National Security Agency (article titles))"
-  },
-  {
-   "name": "ThinThread",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "ThinThread (Wikipedia Category:National Security Agency (article titles))"
   }
  ],
  "womm_candidates": [
-  "ECHELON",
-  "Boundless Informant",
-  "Optic Nerve"
+  "Tempora",
+  "Optic Nerve",
+  "EternalBlue"
  ],
  "bitflip_candidates": [
+  "TRAFFICTHIEF",
   "Royal Concierge",
-  "DROPMIRE",
-  "TRAFFICTHIEF"
+  "MonsterMind"
  ]
 }

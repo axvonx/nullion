@@ -59,43 +59,43 @@
   },
   "recall": {
    "status": "done",
-   "started": "2026-12-02T23:43:51+00:00",
-   "seconds": 41,
+   "started": "2026-12-03T00:36:13+00:00",
+   "seconds": 9,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:44:32+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:22+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-12-02T23:44:32+00:00",
+   "started": "2026-12-03T00:36:22+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:44:32+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:22+00:00"
   },
   "precision": {
    "status": "done",
-   "started": "2026-12-02T23:44:32+00:00",
-   "seconds": 7,
+   "started": "2026-12-03T00:36:22+00:00",
+   "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:44:39+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:23+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-12-02T23:44:39+00:00",
+   "started": "2026-12-03T00:36:23+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:44:39+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:23+00:00"
   },
   "report": {
    "status": "done",
-   "started": "2026-12-02T23:44:39+00:00",
+   "started": "2026-12-03T00:36:23+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:44:40+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:23+00:00"
   }
  },
  "gates": {
@@ -112,7 +112,7 @@
   "head recall": {
    "stage": "recall",
    "level": "pass",
-   "detail": "head 40/46 well-known probe answers playable (87%, bar 75% for claude-sonnet-5-5); all depths 57/69 (83%); 10 Inbox-only, 2 added to the Inbox; misses: Sophie Germain primes, Wieferich primes, Möbius function sequence, Liouville lambda sequence, Van Eck's sequence, Hofstadter G-sequence, Stern's diatomic sequence, Ruler function, Josephus numbers, Sprague-Grundy nim-sequence, Divisor sum sigma sequence, Hofstadter Figure-Figure sequences (design/recall/integer-sequence-probe.md)"
+   "detail": "head 40/46 well-known probe answers playable (87%, bar 80% for claude-sonnet-5-5); all depths 57/69 (83%); 12 Inbox-only, 0 added to the Inbox; misses: Sophie Germain primes, Wieferich primes, Möbius function sequence, Divisor sum sigma sequence, Liouville lambda sequence, Van Eck's sequence, Hofstadter G-sequence, Hofstadter Figure-Figure sequences, Stern's diatomic sequence, Ruler function, Josephus numbers, Sprague-Grundy nim-sequence (design/recall/integer-sequence-probe.md)"
   },
   "link coverage": {
    "stage": "links",
@@ -164,12 +164,12 @@
  "recall": {
   "head_share": 0.87,
   "head_n": 46,
-  "bar": 0.75,
+  "bar": 0.8,
   "writer": "claude-sonnet-5-5",
   "playable": 57,
   "real": 69,
-  "inbox_only": 10,
-  "added": 2,
+  "inbox_only": 12,
+  "added": 0,
   "not_members": 0,
   "report": "design/recall/integer-sequence-probe.md"
  },

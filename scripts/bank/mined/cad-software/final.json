@@ -20,14 +20,19 @@
    "judge": "leak"
   },
   {
-   "name": "Archicad",
+   "name": "ArchiCAD",
    "aliases": [],
    "judge": "leak"
   },
   {
+   "name": "Archimedes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
    "name": "ArtiosCAD",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "AutoCAD",
@@ -35,36 +40,41 @@
    "judge": "off-by-one"
   },
   {
-   "name": "AutoSketch",
+   "name": "AutoCAD Architecture",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Autodesk Inventor",
-   "aliases": [
-    "Inventor"
-   ],
-   "judge": "npe"
+   "name": "AutoSketch",
+   "aliases": [],
+   "judge": "heisenbug"
   },
   {
-   "name": "Autodesk Fusion",
+   "name": "Fusion 360",
    "aliases": [
-    "Fusion 360",
+    "Autodesk Fusion",
     "Fusion"
    ],
    "judge": "npe"
   },
   {
-   "name": "Autodesk Revit",
+   "name": "Inventor",
    "aliases": [
-    "Revit"
+    "Autodesk Inventor"
    ],
    "judge": "npe"
   },
   {
-   "name": "Autodesk Alias",
+   "name": "Revit",
    "aliases": [
-    "Alias"
+    "Autodesk Revit"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Alias",
+   "aliases": [
+    "Autodesk Alias"
    ],
    "judge": "race"
   },
@@ -74,19 +84,16 @@
    "judge": "heisenbug"
   },
   {
-   "name": "AVEVA PDMS",
+   "name": "PDMS",
    "aliases": [
-    "PDMS",
-    "Aveva",
-    "PDMS (software)"
+    "AVEVA PDMS"
    ],
    "judge": "race"
   },
   {
    "name": "BRL-CAD",
    "aliases": [],
-   "judge": "race",
-   "pin": "womm"
+   "judge": "race"
   },
   {
    "name": "BricsCAD",
@@ -94,11 +101,16 @@
    "judge": "leak"
   },
   {
+   "name": "LeoCAD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
    "name": "C3D Toolkit",
    "aliases": [
     "C3D",
-    "Russian Geometric Kernel",
-    "RGK"
+    "CAD Kernel",
+    "CAD Kernel (C3D)"
    ],
    "judge": "race"
   },
@@ -127,9 +139,14 @@
   {
    "name": "Caddie",
    "aliases": [
-    "Caddie (CAD system)"
+    "Caddie Professional"
    ],
    "judge": "heisenbug"
+  },
+  {
+   "name": "Chief Architect",
+   "aliases": [],
+   "judge": "race"
   },
   {
    "name": "Cimatron",
@@ -142,24 +159,14 @@
    "judge": "heisenbug"
   },
   {
-   "name": "CATIA",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "CircuitMaker",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
    "name": "CorelCAD",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Creo Parametric",
+   "name": "Creo",
    "aliases": [
-    "Creo",
+    "Creo Parametric",
     "PTC Creo",
     "Pro/ENGINEER",
     "Pro/E"
@@ -183,6 +190,13 @@
   },
   {
    "name": "DesignSpark PCB",
+   "aliases": [
+    "PCB"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Digital Project",
    "aliases": [],
    "judge": "race"
   },
@@ -192,40 +206,33 @@
    "judge": "race"
   },
   {
-   "name": "EAGLE",
-   "aliases": [
-    "EAGLE (program)"
-   ],
+   "name": "Eagle",
+   "aliases": [],
    "judge": "leak"
   },
   {
    "name": "EasyEDA",
    "aliases": [],
-   "judge": "race"
+   "judge": "leak"
   },
   {
    "name": "Electric",
    "aliases": [
     "Electric VLSI",
-    "Electric (software)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Euclid",
-   "aliases": [
-    "Euclid (computer program)"
+    "Electric VLSI Design System"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "FastCAD",
+   "name": "Euclid",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "Form-Z",
-   "aliases": [],
+   "aliases": [
+    "form•Z"
+   ],
    "judge": "race"
   },
   {
@@ -236,17 +243,29 @@
   {
    "name": "FreePCB",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "Fritzing",
    "aliases": [],
-   "judge": "race"
+   "judge": "leak"
   },
   {
    "name": "gEDA",
    "aliases": [],
    "judge": "race"
+  },
+  {
+   "name": "GenerativeComponents",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grasshopper 3D",
+   "aliases": [
+    "Grasshopper"
+   ],
+   "judge": "leak"
   },
   {
    "name": "GstarCAD",
@@ -256,16 +275,18 @@
   {
    "name": "HiCAD",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "I-DEAS",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "ICEM Surf",
-   "aliases": [],
+   "aliases": [
+    "ICEM"
+   ],
    "judge": "heisenbug"
   },
   {
@@ -281,17 +302,12 @@
   {
    "name": "KeyCreator",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "KiCad",
    "aliases": [],
    "judge": "off-by-one"
-  },
-  {
-   "name": "LeoCAD",
-   "aliases": [],
-   "judge": "race"
   },
   {
    "name": "LibreCAD",
@@ -300,30 +316,28 @@
   },
   {
    "name": "Magic",
-   "aliases": [
-    "Magic (software)"
-   ],
+   "aliases": [],
    "judge": "race"
   },
   {
    "name": "MacDraft",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "MEDUSA4",
+   "name": "Medusa",
    "aliases": [
-    "Medusa"
+    "MEDUSA4"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Mastercam",
+   "name": "MicroStation",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "MicroStation",
+   "name": "Mastercam",
    "aliases": [],
    "judge": "race"
   },
@@ -332,12 +346,28 @@
    "aliases": [
     "Ultiboard"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "NI Multisim",
+   "name": "MPDS4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OrCAD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Onshape",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OpenCASCADE",
    "aliases": [
-    "Multisim"
+    "Open Cascade Technology",
+    "OCCT"
    ],
    "judge": "race"
   },
@@ -347,42 +377,24 @@
    "judge": "npe"
   },
   {
-   "name": "Open Cascade Technology",
-   "aliases": [
-    "OpenCASCADE",
-    "OCCT"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Onshape",
+   "name": "OpenVSP",
    "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "OrCAD",
-   "aliases": [],
-   "judge": "leak"
+   "judge": "heisenbug"
   },
   {
    "name": "P-CAD",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "Parasolid",
+   "name": "pcb-rnd",
    "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Pcb-rnd",
-   "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "PowerCADD",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "Pro/DESKTOP",
@@ -404,19 +416,25 @@
   {
    "name": "QCAD",
    "aliases": [],
-   "judge": "race"
+   "judge": "leak"
   },
   {
-   "name": "Rhinoceros 3D",
+   "name": "Rhino",
    "aliases": [
-    "Rhino"
+    "Rhinoceros 3D",
+    "Rhinoceros"
    ],
    "judge": "leak"
   },
   {
    "name": "Romulus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Russian Geometric Kernel",
    "aliases": [
-    "Romulus (modelling kernel)"
+    "RGK"
    ],
    "judge": "heisenbug"
   },
@@ -431,8 +449,9 @@
    "judge": "leak"
   },
   {
-   "name": "Siemens NX",
+   "name": "NX",
    "aliases": [
+    "Siemens NX",
     "Unigraphics"
    ],
    "judge": "npe"
@@ -464,12 +483,10 @@
   },
   {
    "name": "SpaceClaim",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Specctra",
-   "aliases": [],
+   "aliases": [
+    "ANSYS SpaceClaim",
+    "SpaceClaim Engineer"
+   ],
    "judge": "race"
   },
   {
@@ -480,14 +497,18 @@
   {
    "name": "T-FLEX CAD",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "TARGET",
+   "name": "TARGET 3001",
    "aliases": [
-    "TARGET (CAD software)",
-    "TARGET 3001!"
+    "TARGET"
    ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tebis",
+   "aliases": [],
    "judge": "heisenbug"
   },
   {
@@ -505,7 +526,7 @@
   {
    "name": "TopoR",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "TurboCAD",
@@ -521,6 +542,11 @@
   {
    "name": "Upverter",
    "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VariCAD",
+   "aliases": [],
    "judge": "race"
   },
   {
@@ -529,24 +555,14 @@
    "judge": "leak"
   },
   {
-   "name": "VariCAD",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
    "name": "VisualARQ",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "WorkNC",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
    "name": "XCircuit",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "ZWCAD",
@@ -554,39 +570,40 @@
    "judge": "race"
   },
   {
-   "name": "Tebis",
+   "name": "CATIA",
    "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Digital Project",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "GenerativeComponents",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Chief Architect",
-   "aliases": [
-    "Chief Architect Software"
-   ],
-   "judge": "race"
+   "judge": "npe"
   },
   {
    "name": "Cobalt",
-   "aliases": [
-    "Cobalt (CAD program)"
-   ],
+   "aliases": [],
    "judge": "heisenbug"
   },
   {
    "name": "ICAD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FORAN",
    "aliases": [
-    "ICAD (software)"
+    "FORAN System"
    ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gable CAD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reflex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sonata",
+   "aliases": [],
    "judge": "heisenbug"
   },
   {
@@ -595,65 +612,43 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Sonata",
-   "aliases": [
-    "Sonata (building design software)"
-   ],
+   "name": "WorkNC",
+   "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Reflex",
-   "aliases": [
-    "Reflex (building design software)"
-   ],
-   "judge": "heisenbug"
+   "name": "CircuitMaker",
+   "aliases": [],
+   "judge": "race"
   },
   {
    "name": "Digital Geometric Kernel",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MPDS4",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CR-5000",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CR-8000",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FORAN System",
    "aliases": [
-    "FORAN"
+    "DGK"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "LTspice",
+   "name": "Allplan",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Advanced Design System",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Gable CAD",
+   "name": "FINE MEP",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "AutoCAD Architecture",
+   "name": "OrthoGraph",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Autodesk 123D",
+   "aliases": [
+    "123D"
+   ],
+   "judge": "heisenbug"
   },
   {
    "name": "RattleCAD",
@@ -661,47 +656,46 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Grasshopper 3D",
-   "aliases": [
-    "Grasshopper"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Autodesk 123D",
-   "aliases": [
-    "123D",
-    "123D Design"
-   ],
-   "judge": "race"
-  },
-  {
    "name": "ASD OptiPlant",
    "aliases": [
     "OptiPlant"
    ],
-   "judge": "heisenbug",
-   "confidence": "low"
+   "judge": "heisenbug"
   },
   {
-   "name": "OpenVSP",
+   "name": "Sketchpad",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Computervision",
+   "name": "FastCAD",
    "aliases": [],
-   "judge": "race",
-   "confidence": "low"
+   "judge": "race"
   },
   {
-   "name": "Applicon",
+   "name": "LTspice",
    "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low"
+   "judge": "leak"
+  },
+  {
+   "name": "NI Multisim",
+   "aliases": [
+    "Multisim"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Parasolid",
+   "aliases": [],
+   "judge": "race"
   },
   {
    "name": "SCALD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Specctra",
    "aliases": [],
    "judge": "heisenbug"
   },
@@ -711,25 +705,34 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Archimedes",
-   "aliases": [
-    "Archimedes (CAD)"
-   ],
+   "name": "CR-8000",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CR-5000",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Advanced Design System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Salome",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "TransMagic",
+   "aliases": [],
    "judge": "heisenbug",
    "confidence": "low"
   },
   {
-   "name": "Visioncivil",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ColorCAM",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Delcam",
+   "name": "ABViewer",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low"
@@ -737,15 +740,10 @@
  ],
  "_samename": {
   "folded": {},
-  "joined": [],
+  "joined": [
+   "DesignSpark PCB ← PCB"
+  ],
   "decisions": [
-   {
-    "a": "Archicad",
-    "b": "Archimedes",
-    "score": 0.82,
-    "vetted": null,
-    "same": false
-   },
    {
     "a": "AutoCAD",
     "b": "AutoCAD Architecture",
@@ -754,44 +752,37 @@
     "same": false
    },
    {
-    "a": "AVEVA PDMS",
-    "b": "ICAD",
-    "score": 0.42,
+    "a": "DesignSpark PCB",
+    "b": "PCB",
+    "score": 1.1,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "OpenCASCADE",
+    "b": "OpenSCAD",
+    "score": 0.81,
     "vetted": null,
     "same": false
    },
    {
-    "a": "C3D Toolkit",
+    "a": "PCB",
+    "b": "pcb-rnd",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Russian Geometric Kernel",
     "b": "Digital Geometric Kernel",
-    "score": 0.92,
+    "score": 0.79,
     "vetted": null,
     "same": false
    },
    {
-    "a": "Magic",
-    "b": "ICAD",
-    "score": 0.33,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "OpenSCAD",
-    "b": "Open Cascade Technology",
-    "score": 0.76,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "TARGET",
-    "b": "ICAD",
-    "score": 0.18,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Sonata",
-    "b": "Reflex",
-    "score": 0.78,
+    "a": "SketchUp",
+    "b": "Sketchpad",
+    "score": 0.75,
     "vetted": null,
     "same": false
    }

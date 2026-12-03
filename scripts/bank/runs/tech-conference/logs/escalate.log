@@ -15,3 +15,55 @@ conference series"},
 {"name":"PyCon","aliases":["PyCon US"],"judge":"npe","why":"Python conference; in scope"}
 ]},"scripts/bank/mined/tech-conference/resolved-00-aliases.json":{}}}
 stderr: usage: 9112 in, 2813 out
+--- gemini via claude:claude-sonnet-5-5 call, 25s, exit 0, prompt 5225 chars, stdout 4669 chars
+isenbug","why":"Web information systems conference"},
+{"name":"ICORES","aliases":[],"judge":"heisenbug","confidence":"low","why":"Operations research, borderline computing"},
+{"name":"ICPRAM","aliases":[],"judge":"heisenbug","why":"Pattern recognition conference series"},
+{"name":"TOOLS conference series","aliases":["TOOLS"],"judge":"heisenbug","why":"Object-oriented software conference series"},
+{"name":"Japan Amusement Expo","aliases":[],"judge":"heisenbug","confidence":"low","why":"Arcade industry show, borderline"},
+{"name":"SAScon","aliases":[],"judge":"heisenbug","confidence":"low","why":"Digital marketing conference"},
+{"name":"Ludicious","aliases":[],"judge":"heisenbug","confidence":"low","why":"Game festival, uncertain tech"},
+{"name":"Gamers' Day","aliases":[],"judge":"heisenbug","confidence":"low","why":"Unclear recurring series"},
+{"name":"Game Design Expo","aliases":[],"judge":"heisenbug","confidence":"low","why":"Unclear scale and series"},
+{"name":"Gamercom","aliases":[],"judge":"heisenbug","confidence":"low","why":"Obscure games expo"},
+{"name":"Free and Open Source Software Conference India","aliases":[],"judge":"heisenbug","why":"Free-software conference series"},
+{"name":"ARITH Symposium on Computer Arithmetic","aliases":["ARITH"],"judge":"heisenbug","why":"Academic symposium series"},
+{"name":"Computability in Europe","aliases":[],"judge":"heisenbug","why":"Academic conference series"}
+]}, "scripts/bank/mined/tech-conference/resolved-00-aliases.json": {}}}
+stderr: usage: 10282 in, 3982 out
+--- gemini via claude:claude-sonnet-5-5 call, 19s, exit 0, prompt 5225 chars, stdout 5080 chars
+":"standalone recurring named event"},
+{"name":"CASCON","aliases":[],"judge":"heisenbug","why":"recurring IBM-linked conference"},
+{"name":"FAccT","aliases":["Conference on Fairness, Accountability, and Transparency"],"judge":"heisenbug","why":"recurring ACM conference"},
+{"name":"ICWSM","aliases":["International AAAI Conference on Web and Social Media"],"judge":"heisenbug","why":"recurring academic conference"},
+{"name":"ITiCSE","aliases":["Innovation and Technology in Computer Science Education"],"judge":"heisenbug","why":"recurring education conference"},
+{"name":"Graphics Interface","aliases":[],"judge":"heisenbug","why":"long-running graphics conference"},
+{"name":"EACL","aliases":["European Chapter of the ACL conference"],"judge":"heisenbug","why":"recurring NLP conference"},
+{"name":"LREC","aliases":["Language Resources and Evaluation Conference"],"judge":"heisenbug","why":"recurring NLP conference"},
+{"name":"IPSN","aliases":["Information Processing in Sensor Networks"],"judge":"heisenbug","why":"recurring academic conference"},
+{"name":"ICCAD","aliases":[],"judge":"heisenbug","why":"recurring EDA conference"},
+{"name":"AAMAS","aliases":[],"judge":"race","why":"major multiagent conference"},
+{"name":"ACCV","aliases":["Asian Conference on Computer Vision"],"judge":"race","why":"recurring vision conference"},
+{"name":"CHI PLAY","aliases":[],"judge":"heisenbug","why":"recurring games HCI conference"}
+]}, "scripts/bank/mined/tech-conference/resolved-01-aliases.json": {}}}
+stderr: usage: 10381 in, 3354 out
+--- gemini via claude:claude-sonnet-5-5 call, 18s, exit 0, prompt 5225 chars, stdout 4026 chars
+why":"IEEE quantum computing conference"},{"name":"RANLP","aliases":[],"judge":"heisenbug","why":"NLP conference series"},{"name":"REFSQ","aliases":[],"judge":"heisenbug","why":"Requirements engineering conference"},{"name":"RTAS","aliases":[],"judge":"heisenbug","why":"Real-time applications symposium"},{"name":"SAC","aliases":["ACM Symposium on Applied Computing"],"judge":"heisenbug","why":"ACM applied computing symposium"},{"name":"SACMAT","aliases":[],"judge":"heisenbug","why":"Access control symposium"},{"name":"SAFECOMP","aliases":[],"judge":"heisenbug","why":"Computer safety conference"},{"name":"SANER","aliases":[],"judge":"heisenbug","why":"Software analysis conference"},{"name":"SBGames","aliases":[],"judge":"heisenbug","why":"Brazilian games symposium"},{"name":"SCAM","aliases":[],"judge":"heisenbug","why":"Source code analysis workshop-conference"},{"name":"SECON","aliases":[],"judge":"heisenbug","why":"Sensor and ad hoc networks conference"},{"name":"SIBGRAPI","aliases":[],"judge":"heisenbug","why":"Brazilian graphics conference"},{"name":"SIGDOC","aliases":[],"judge":"heisenbug","why":"ACM documentation design conference"},{"name":"SIGGRAPH","aliases":[],"judge":"off-by-one","why":"Premier computer graphics conference"},{"name":"SIGITE","aliases":[],"judge":"heisenbug","why":"IT education conference"},{"name":"SIGSIM-PADS","aliases":[],"judge":"heisenbug","why":"Parallel simulation conference"}]},"scripts/bank/mined/tech-conference/resolved-02-aliases.json":{}}}
+stderr: usage: 9703 in, 2985 out
+--- gemini via claude:claude-sonnet-5-5 call, 16s, exit 0, prompt 5225 chars, stdout 3472 chars
+ame":"Euromicro Conference","aliases":[],"judge":"heisenbug","why":"Long-running European computing conference"},
+{"name":"SIGMIS-CPR","aliases":["SIGCPR"],"judge":"heisenbug","why":"ACM computers and people research"},
+{"name":"MobiQuitous","aliases":[],"judge":"heisenbug","why":"Mobile and ubiquitous systems conference"},
+{"name":"PERSUASIVE","aliases":[],"judge":"heisenbug","why":"Persuasive Technology conference"},
+{"name":"SYSTOR","aliases":[],"judge":"heisenbug","why":"Systems and storage conference"},
+{"name":"UMAP","aliases":[],"judge":"heisenbug","why":"User modeling and personalization conference"},
+{"name":"WMT","aliases":[],"judge":"heisenbug","why":"Machine translation conference series"},
+{"name":"SPLC","aliases":[],"judge":"heisenbug","why":"Software Product Line Conference"},
+{"name":"TCC","aliases":[],"judge":"heisenbug","why":"Theory of Cryptography Conference"},
+{"name":"iPRES","aliases":[],"judge":"heisenbug","why":"Digital preservation conference series"},
+{"name":"NetSoft","aliases":[],"judge":"heisenbug","why":"Network softwarization conference"},
+{"name":"SPIRE","aliases":[],"judge":"heisenbug","why":"String processing, information retrieval symposium"},
+{"name":"WiOpt","aliases":[],"judge":"heisenbug","why":"Wireless network optimization symposium"},
+{"name":"Maintainer Summit","aliases":["Maintainers Summit"],"judge":"heisenbug","why":"Linux kernel maintainers' annual gathering"}
+]}, "scripts/bank/mined/tech-conference/resolved-03-aliases.json": {}}}
+stderr: usage: 8845 in, 2654 out

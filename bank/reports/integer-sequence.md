@@ -323,13 +323,60 @@ Bit Flip:
 | search | done | 2 |
 | report | running |  |
 
+## integer-sequence
+_Name an integer sequence_
+
+Works on my machine:
+- [ ] Recamán's sequence
+- [ ] Thue–Morse sequence
+- [ ] Kolakoski sequence
+- [ ] Look-and-say sequence
+- [ ] Fibonacci numbers
+- [ ] prime numbers
+- [ ] powers of two
+- [ ] odd numbers
+- [ ] even numbers
+- [ ] Weyl sequence
+- [ ] other: 
+
+Bit Flip:
+- [ ] Gijswijt's sequence
+- [ ] Euclid–Mullin sequence
+- [ ] Ban numbers
+- [ ] Wedderburn–Etherington numbers
+- [ ] powers of two
+- [ ] odd numbers
+- [ ] even numbers
+- [ ] natural numbers
+- [ ] Weyl sequence
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 10 |
+| harvest | done | 14 |
+| filter | done | 76 |
+| compare | done | 0 |
+| escalate | done | 17 |
+| merge | done | 19 |
+| aliases | done | 40 |
+| recall | done | 41 |
+| links | done | 0 |
+| precision | done | 7 |
+| search | done | 0 |
+| report | running |  |
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-12-02 23:44 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-03 00:36 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/integer-sequence.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -341,7 +388,7 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 250, pass B kept 255 of 2637 harvested lines |
 | obvious coverage | PASS | 30/30 obvious answers accepted; skipped: Lucas numbers (its names match 2 different answers) |
-| head recall | PASS | head 40/46 well-known probe answers playable (87%, bar 75% for claude-sonnet-5-5); all depths 57/69 (83%); 10 Inbox-only, 2 added to the Inbox; misses: Sophie Germain primes, Wieferich primes, Möbius function sequence, Liouville lambda sequence, Van Eck's sequence, Hofstadter G-sequence, Stern's diatomic sequence, Ruler function, Josephus numbers, Sprague-Grundy nim-sequence, Divisor sum sigma sequence, Hofstadter Figure-Figure sequences (design/recall/integer-sequence-probe.md) |
+| head recall | PASS | head 40/46 well-known probe answers playable (87%, bar 80% for claude-sonnet-5-5); all depths 57/69 (83%); 12 Inbox-only, 0 added to the Inbox; misses: Sophie Germain primes, Wieferich primes, Möbius function sequence, Divisor sum sigma sequence, Liouville lambda sequence, Van Eck's sequence, Hofstadter G-sequence, Hofstadter Figure-Figure sequences, Stern's diatomic sequence, Ruler function, Josephus numbers, Sprague-Grundy nim-sequence (design/recall/integer-sequence-probe.md) |
 | link coverage | PASS | 201/258 answers have an article (0 found now) (78%); score.py looks up the rest itself |
 | precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
 | answer count | PASS | 258 tiered answers (roadmap admission test: at least 40) |
@@ -423,8 +470,8 @@ Bit Flip:
 | escalate | done | 17 |
 | merge | done | 19 |
 | aliases | done | 40 |
-| recall | done | 41 |
+| recall | done | 9 |
 | links | done | 0 |
-| precision | done | 7 |
+| precision | done | 0 |
 | search | done | 0 |
 | report | running |  |

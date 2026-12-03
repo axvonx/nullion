@@ -40,6 +40,14 @@
    "evidence": "Directed acyclic graph (Wikipedia Category:Graph families (article titles))"
   },
   {
+   "name": "directed graph",
+   "aliases": [
+    "digraph"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Directed graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
    "name": "planar graph",
    "aliases": [],
    "judge": "npe",
@@ -65,8 +73,8 @@
   {
    "name": "grid graph",
    "aliases": [
-    "lattice graph",
-    "grid"
+    "grid",
+    "lattice graph"
    ],
    "judge": "npe",
    "evidence": "Hanan grid (Wikipedia Category:Graph families (article titles))"
@@ -78,26 +86,6 @@
    "evidence": "Generalized Petersen graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "directed graph",
-   "aliases": [
-    "digraph"
-   ],
-   "judge": "npe",
-   "evidence": "Directed graph (Wikipedia Category:Graphs (article titles))"
-  },
-  {
-   "name": "binary tree",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "Unrooted binary tree (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "spanning tree",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "3  spanning tree (src/llvm (head nouns: graph, graphs, tree, network, topology, digraph))"
-  },
-  {
    "name": "path graph",
    "aliases": [
     "Pn"
@@ -107,84 +95,143 @@
   },
   {
    "name": "wheel graph",
-   "aliases": [],
+   "aliases": [
+    "wheel"
+   ],
    "judge": "npe",
    "evidence": "Wheel graph (Wikipedia Category:Graph families (article titles))"
   },
   {
    "name": "complete bipartite graph",
-   "aliases": [],
+   "aliases": [
+    "biclique"
+   ],
    "judge": "npe",
-   "evidence": "Complete bipartite graph (Wikipedia Category:Graph families (article titles))"
+   "evidence": "Biclique-free graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "forest",
+   "name": "binary tree",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Unrooted binary tree (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "spanning tree",
    "aliases": [],
    "judge": "npe",
-   "evidence": "Agreement forest (Wikipedia Category:Graph families (article titles))"
+   "evidence": "3  spanning tree (src/llvm (head nouns: graph, graphs, tree, network, topology, digraph))"
   },
   {
    "name": "multigraph",
    "aliases": [],
-   "judge": "leak",
+   "judge": "npe",
    "evidence": "Shannon multigraph (Wikipedia Category:Graph families (article titles))"
   },
   {
    "name": "hypergraph",
    "aliases": [],
-   "judge": "leak",
+   "judge": "npe",
    "evidence": "Hedgehog (hypergraph) (Wikipedia Category:Graph families (article titles))"
   },
   {
    "name": "regular graph",
    "aliases": [],
-   "judge": "leak",
+   "judge": "npe",
    "evidence": "Distance-regular graph (Wikipedia Category:Graph families (article titles))"
   },
   {
    "name": "cubic graph",
-   "aliases": [],
+   "aliases": [
+    "trivalent graph"
+   ],
    "judge": "leak",
    "evidence": "Cubic graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "line graph",
+   "name": "quartic graph",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "Line graph (Wikipedia Category:Graph families (article titles))"
+   "judge": "race",
+   "evidence": "Quartic graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "Erdős–Rényi model",
+   "name": "null graph",
    "aliases": [
-    "Erdős–Rényi graph",
-    "random graph"
+    "empty graph"
    ],
    "judge": "leak",
-   "evidence": "Erdős–Rényi model (Wikipedia Category:Graphs (article titles))"
+   "evidence": "Null graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "de Bruijn graph",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "De Bruijn graph (Wikipedia Category:Graph families (article titles))"
+   "name": "call graph",
+   "aliases": [
+    "function call graph"
+   ],
+   "judge": "npe",
+   "evidence": "13  call graph (src/llvm (head nouns: graph, graphs, tree, network, topology, digraph))"
   },
   {
-   "name": "chordal graph",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Chordal graph (Wikipedia Category:Graph families (article titles))"
+   "name": "control-flow graph",
+   "aliases": [
+    "control flow graph",
+    "CFG",
+    "flow graph"
+   ],
+   "judge": "npe",
+   "evidence": "Control-flow graph (Wikipedia Category:Graphs (article titles))"
   },
   {
-   "name": "fat tree",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "memory (no source)"
+   "name": "dependency graph",
+   "aliases": [
+    "dependence graph"
+   ],
+   "judge": "npe",
+   "evidence": "Dependency graph (Wikipedia Category:Graphs (article titles))"
   },
   {
-   "name": "tournament",
+   "name": "program dependence graph",
+   "aliases": [
+    "data dependence graph"
+   ],
+   "judge": "race",
+   "evidence": "Program dependence graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "dominator tree",
    "aliases": [],
    "judge": "leak",
-   "evidence": "Tournament (graph theory) (Wikipedia Category:Directed graphs (article titles))"
+   "evidence": "6  dominator tree (src/llvm (head nouns: graph, graphs, tree, network, topology, digraph))"
+  },
+  {
+   "name": "wait-for graph",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wait-for graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "signal-flow graph",
+   "aliases": [
+    "flow graph (mathematics)"
+   ],
+   "judge": "race",
+   "evidence": "Flow graph (mathematics) (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "factor graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Factor graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Tanner graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tanner graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "implication graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Implication graph (Wikipedia Category:Graph families (article titles))"
   },
   {
    "name": "Hasse diagram",
@@ -193,73 +240,57 @@
    "evidence": "Hasse diagram (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "call graph",
+   "name": "tournament",
+   "aliases": [
+    "tournament graph"
+   ],
+   "judge": "leak",
+   "evidence": "Tournament (graph theory) (Wikipedia Category:Directed graphs (article titles))"
+  },
+  {
+   "name": "de Bruijn graph",
    "aliases": [],
    "judge": "leak",
-   "evidence": "13  call graph (src/llvm (head nouns: graph, graphs, tree, network, topology, digraph))"
+   "evidence": "De Bruijn graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "control flow graph",
+   "name": "Kautz graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kautz graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Erdős–Rényi graph",
    "aliases": [
-    "control-flow graph",
-    "flow graph"
+    "Erdős–Rényi model",
+    "random graph",
+    "G(n,p)"
    ],
    "judge": "leak",
-   "evidence": "Control-flow graph (Wikipedia Category:Graphs (article titles))"
+   "evidence": "Erdős–Rényi model (Wikipedia Category:Graphs (article titles))"
   },
   {
-   "name": "dependency graph",
-   "aliases": [
-    "dependence graph"
-   ],
-   "judge": "leak",
-   "evidence": "Dependency graph (Wikipedia Category:Graphs (article titles))"
-  },
-  {
-   "name": "small-world network",
-   "aliases": [
-    "Watts–Strogatz model"
-   ],
-   "judge": "leak",
-   "evidence": "Small-world network (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "scale-free network",
+   "name": "Barabási–Albert graph",
    "aliases": [
     "Barabási–Albert model"
    ],
    "judge": "leak",
-   "evidence": "Scale-free network (Wikipedia Category:Graph families (article titles))"
+   "evidence": "Barabási–Albert model (Wikipedia Category:Graphs (article titles))"
   },
   {
-   "name": "dominator tree",
-   "aliases": [],
+   "name": "Watts–Strogatz graph",
+   "aliases": [
+    "Watts–Strogatz model",
+    "small-world network"
+   ],
    "judge": "race",
-   "evidence": "6  dominator tree (src/llvm (head nouns: graph, graphs, tree, network, topology, digraph))"
+   "evidence": "Small-world network (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "syntax tree",
-   "aliases": [
-    "abstract syntax tree",
-    "parse tree"
-   ],
-   "judge": "leak",
-   "evidence": "7  abstract syntax tree (src/llvm (head nouns: graph, graphs, tree, network, topology, digraph))"
-  },
-  {
-   "name": "trie",
-   "aliases": [
-    "prefix tree",
-    "radix tree"
-   ],
-   "judge": "leak",
-   "evidence": "2  RadixTree (src/llvm (head nouns: graph, graphs, tree, network, topology, digraph))"
-  },
-  {
-   "name": "game tree",
+   "name": "scale-free network",
    "aliases": [],
    "judge": "leak",
-   "evidence": "Game tree (Wikipedia Category:Graph families (article titles))"
+   "evidence": "Scale-free network (Wikipedia Category:Graph families (article titles))"
   },
   {
    "name": "stochastic block model",
@@ -274,28 +305,110 @@
    "evidence": "Random geometric graph (Wikipedia Category:Graphs (article titles))"
   },
   {
+   "name": "random regular graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Random regular graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "random tree",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Random tree (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "random recursive tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Random recursive tree (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Bianconi–Barabási model",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bianconi–Barabási model (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Lancichinetti–Fortunato–Radicchi benchmark",
+   "aliases": [
+    "LFR benchmark"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lancichinetti–Fortunato–Radicchi benchmark (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "configuration model",
+   "aliases": [
+    "configuration graph"
+   ],
+   "judge": "race",
+   "evidence": "Configuration graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "cube-connected cycles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cube-connected cycles (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "shuffle-exchange network",
+   "aliases": [
+    "shuffle-exchange graph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shuffle-exchange network (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "butterfly graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Butterfly graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "fat tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Beneš network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Clos network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "torus graph",
+   "aliases": [
+    "torus"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Zachary's karate club",
+   "aliases": [
+    "karate club graph"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "line graph",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Line graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
    "name": "Cayley graph",
    "aliases": [],
    "judge": "race",
    "evidence": "Cayley graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Kneser graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Kneser graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Heawood graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Heawood graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Hamming graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Hamming graph (Wikipedia Category:Graph families (article titles))"
   },
   {
    "name": "Johnson graph",
@@ -304,22 +417,44 @@
    "evidence": "Johnson graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "Turán graph",
+   "name": "Hamming graph",
    "aliases": [],
    "judge": "race",
-   "evidence": "Turán graph (Wikipedia Category:Graph families (article titles))"
+   "evidence": "Hamming graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "circulant graph",
+   "name": "Kronecker graph",
    "aliases": [],
    "judge": "race",
-   "evidence": "Circulant graph (Wikipedia Category:Graph families (article titles))"
+   "evidence": "Kronecker graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "multipartite graph",
+   "name": "Mycielskian",
+   "aliases": [
+    "Mycielski graph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mycielski (networkx/networkx/networkx/generators (file names))"
+  },
+  {
+   "name": "complement graph",
+   "aliases": [
+    "complement"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "chordal graph",
    "aliases": [],
-   "judge": "race",
-   "evidence": "Multipartite graph (Wikipedia Category:Graph families (article titles))"
+   "judge": "leak",
+   "evidence": "Chordal graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "cograph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cograph (Wikipedia Category:Graph families (article titles))"
   },
   {
    "name": "interval graph",
@@ -334,6 +469,12 @@
    "evidence": "Comparability graph (Wikipedia Category:Graph families (article titles))"
   },
   {
+   "name": "permutation graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Permutation graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
    "name": "perfect graph",
    "aliases": [],
    "judge": "race",
@@ -346,401 +487,15 @@
    "evidence": "Split graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "permutation graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Permutation graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "cograph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Cograph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
    "name": "threshold graph",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "Threshold graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "Kautz graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Kautz graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Paley graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Paley graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Grötzsch graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Grötzsch graph (Wikipedia Category:Graphs (article titles))"
-  },
-  {
-   "name": "cube-connected cycles",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Cube-connected cycles (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "shuffle-exchange network",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Shuffle-exchange network (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "butterfly graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Butterfly graph (Wikipedia Category:Graphs (article titles))"
-  },
-  {
-   "name": "expander graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Expander graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Ramanujan graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Ramanujan graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "ladder graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Ladder graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Möbius ladder",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Möbius ladder (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "prism graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Prism graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Frucht graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Frucht graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Chvátal graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Chvátal graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Desargues graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Desargues graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Pappus graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Pappus graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Coxeter graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Coxeter graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Clebsch graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Clebsch graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Tutte graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Tutte graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Wagner graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Wagner graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "McGee graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "McGee graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Franklin graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Franklin graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Hoffman–Singleton graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Hoffman–Singleton graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Higman–Sims graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Higman–Sims graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Gray graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Gray graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Folkman graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Folkman graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Shrikhande graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Shrikhande graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Schläfli graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Schläfli graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Gosset graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Gosset graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Dyck graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Dyck graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Nauru graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Nauru graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Möbius–Kantor graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Möbius–Kantor graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Moser spindle",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Moser spindle (Wikipedia Category:Graphs (article titles))"
-  },
-  {
-   "name": "Herschel graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Herschel graph (Wikipedia Category:Graphs (article titles))"
-  },
-  {
-   "name": "Golomb graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Golomb graph (Wikipedia Category:Graphs (article titles))"
-  },
-  {
-   "name": "Bull graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Bull graph (Wikipedia Category:Graphs (article titles))"
-  },
-  {
-   "name": "Diamond graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Diamond graph (Wikipedia Category:Graphs (article titles))"
-  },
-  {
-   "name": "Krackhardt kite graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Krackhardt kite graph (Wikipedia Category:Graphs (article titles))"
-  },
-  {
-   "name": "Rado graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Rado graph (Wikipedia Category:Graphs (article titles))"
-  },
-  {
-   "name": "Apollonian network",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Apollonian network (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Halin graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Halin graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Laman graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Laman graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Hanoi graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Hanoi graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Sierpiński graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Sierpiński graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "pancake graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Pancake graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "rook's graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Rook's graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "queen's graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Queen's graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "king's graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "King's graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "knight's graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Knight's graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Sudoku graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Sudoku graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Fibonacci cube",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Fibonacci cube (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "friendship graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Friendship graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "windmill graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Windmill graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "lollipop graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Lollipop graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "tadpole graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Tadpole graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "book graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Book (graph theory) (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "fan graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Fan graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "crown graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Crown graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "caterpillar tree",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Caterpillar tree (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "snark",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Descartes snark (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "cage graph",
-   "aliases": [
-    "cage"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Balaban 10-cage (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Moore graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Moore graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "unit disk graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Unit disk graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
    "name": "circle graph",
    "aliases": [],
-   "judge": "race",
+   "judge": "heisenbug",
    "evidence": "Circle graph (Wikipedia Category:Graph families (article titles))"
   },
   {
@@ -786,16 +541,10 @@
    "evidence": "Series–parallel graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "Ptolemaic graph",
+   "name": "distance-hereditary graph",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Ptolemaic graph (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "trivially perfect graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Trivially perfect graph (Wikipedia Category:Graph families (article titles))"
+   "evidence": "Distance-hereditary graph (Wikipedia Category:Graph families (article titles))"
   },
   {
    "name": "distance-regular graph",
@@ -810,16 +559,96 @@
    "evidence": "Strongly regular graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "vertex-transitive graph",
+   "name": "Ptolemaic graph",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Vertex-transitive graph (Wikipedia Category:Graph families (article titles))"
+   "evidence": "Ptolemaic graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "edge-transitive graph",
+   "name": "trivially perfect graph",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Edge-transitive graph (Wikipedia Category:Graph families (article titles))"
+   "evidence": "Trivially perfect graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "unit disk graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Unit disk graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "tolerance graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tolerance graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "trapezoid graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trapezoid graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "string graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "String graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "intersection graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Intersection graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "median graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Median graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "modular graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Modular graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "partial cube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Partial cube (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Halin graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Halin graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Laman graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Laman graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "apex graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apex graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "asteroidal triple-free graph",
+   "aliases": [
+    "AT-free graph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Asteroidal triple-free graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "biconnected graph",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Biconnected graph (Wikipedia Category:Graph families (article titles))"
   },
   {
    "name": "hypohamiltonian graph",
@@ -834,53 +663,315 @@
    "evidence": "Pancyclic graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "polytree",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Polytree (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "arborescence",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Arborescence (graph theory) (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "multitree",
+   "name": "subhamiltonian graph",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Multitree (Wikipedia Category:Graph families (article titles))"
+   "evidence": "Subhamiltonian graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "pseudoforest",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Pseudoforest (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Trémaux tree",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Trémaux tree (Wikipedia Category:Graphs (article titles))"
-  },
-  {
-   "name": "k-tree",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "K-tree (Wikipedia Category:Graph families (article titles))"
-  },
-  {
-   "name": "Mycielskian",
+   "name": "snark",
    "aliases": [
-    "Mycielski graph"
+    "snark graph"
    ],
    "judge": "heisenbug",
-   "evidence": "mycielski (networkx/networkx/networkx/generators (file names))"
+   "evidence": "Descartes snark (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "expander graph",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Expander graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Ramanujan graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ramanujan graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "cop-win graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cop-win graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "well-covered graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Well-covered graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "geodetic graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Geodetic graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "vertex-transitive graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vertex-transitive graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "edge-transitive graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Edge-transitive graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "symmetric graph",
+   "aliases": [
+    "arc-transitive graph"
+   ],
+   "judge": "race",
+   "evidence": "Semi-symmetric graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "semi-symmetric graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Semi-symmetric graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "half-transitive graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Half-transitive graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "zero-symmetric graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zero-symmetric graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "walk-regular graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Walk-regular graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "distance-transitive graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Distance-transitive graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "homogeneous graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Homogeneous graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "self-complementary graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Self-complementary graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "triangle-free graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Triangle-free graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "even-hole-free graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Even-hole-free graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "critical graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Critical graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "factor-critical graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Factor-critical graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "asymmetric graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Asymmetric graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "strongly chordal graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Strongly chordal graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "dually chordal graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dually chordal graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "chordal bipartite graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chordal bipartite graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "convex bipartite graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Convex bipartite graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "quasi-bipartite graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quasi-bipartite graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "biregular graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Biregular graph (Wikipedia Category:Bipartite graphs (article titles))"
+  },
+  {
+   "name": "multipartite graph",
+   "aliases": [
+    "k-partite graph"
+   ],
+   "judge": "leak",
+   "evidence": "Multipartite graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "parity graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parity graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Meyniel graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Meyniel graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "perfectly orderable graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Perfectly orderable graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "strangulated graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Strangulated graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "pairwise compatibility graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pairwise compatibility graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "polygon-circle graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Polygon-circle graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "squaregraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Squaregraph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "toroidal graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Toroidal graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Eulerian graph",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Hamiltonian graph",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "overfull graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Overfull graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "highly irregular graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Highly irregular graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "integral graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Integral graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "dense graph",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dense graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "unigraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unigraph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "universal graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Universal graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "two-graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Two-graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "mixed graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mixed graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "bidirected graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bidirected graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "ordered graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ordered graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "rooted graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rooted graph (Wikipedia Category:Graphs (article titles))"
   },
   {
    "name": "signed graph",
    "aliases": [],
-   "judge": "heisenbug",
+   "judge": "race",
    "evidence": "Signed graph (Wikipedia Category:Graphs (article titles))"
   },
   {
@@ -890,34 +981,146 @@
    "evidence": "Gain graph (Wikipedia Category:Graphs (article titles))"
   },
   {
-   "name": "Tanner graph",
+   "name": "voltage graph",
    "aliases": [],
-   "judge": "race",
-   "evidence": "Tanner graph (Wikipedia Category:Graphs (article titles))"
+   "judge": "heisenbug",
+   "evidence": "Voltage graph (Wikipedia Category:Graphs (article titles))"
   },
   {
-   "name": "factor graph",
+   "name": "biased graph",
    "aliases": [],
-   "judge": "race",
-   "evidence": "Factor graph (Wikipedia Category:Graphs (article titles))"
+   "judge": "heisenbug",
+   "evidence": "Biased graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "wait-for graph",
+   "name": "skew-symmetric graph",
    "aliases": [],
-   "judge": "race",
-   "evidence": "Wait-for graph (Wikipedia Category:Graphs (article titles))"
+   "judge": "heisenbug",
+   "evidence": "Skew-symmetric graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "implication graph",
+   "name": "polytree",
    "aliases": [],
    "judge": "race",
-   "evidence": "Implication graph (Wikipedia Category:Graph families (article titles))"
+   "evidence": "Polytree (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "program dependence graph",
+   "name": "multitree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Multitree (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "arborescence",
+   "aliases": [
+    "rooted tree directed"
+   ],
+   "judge": "race",
+   "evidence": "Arborescence (graph theory) (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "caterpillar tree",
+   "aliases": [
+    "caterpillar"
+   ],
+   "judge": "race",
+   "evidence": "Caterpillar tree (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "lobster",
+   "aliases": [
+    "lobster tree"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lobster (Wikipedia page: Gallery of named graphs (list entries))"
+  },
+  {
+   "name": "k-tree",
    "aliases": [],
    "judge": "race",
-   "evidence": "Program dependence graph (Wikipedia Category:Graphs (article titles))"
+   "evidence": "K-tree (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "partial k-tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Partial k-tree (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "pseudoforest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pseudoforest (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "linear forest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Linear forest (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "starlike tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Starlike tree (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "hypertree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hypertree (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "m-ary tree",
+   "aliases": [
+    "k-ary tree"
+   ],
+   "judge": "leak",
+   "evidence": "M-ary tree (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "unrooted binary tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unrooted binary tree (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Steiner tree",
+   "aliases": [
+    "rectilinear Steiner tree"
+   ],
+   "judge": "race",
+   "evidence": "Rectilinear Steiner tree (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Trémaux tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trémaux tree (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "game tree",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Game tree (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Bethe lattice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bethe lattice (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Apollonian network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apollonian network (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Hanan grid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hanan grid (Wikipedia Category:Graph families (article titles))"
   },
   {
    "name": "Reeb graph",
@@ -926,10 +1129,28 @@
    "evidence": "Reeb graph (Wikipedia Category:Graph families (article titles))"
   },
   {
-   "name": "quantum graph",
-   "aliases": [],
+   "name": "Laves graph",
+   "aliases": [
+    "diamond cubic"
+   ],
    "judge": "heisenbug",
-   "evidence": "Quantum graph (Wikipedia Category:Graphs (article titles))"
+   "evidence": "Diamond cubic (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "citation graph",
+   "aliases": [
+    "citation network"
+   ],
+   "judge": "race",
+   "evidence": "Citation graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "collaboration graph",
+   "aliases": [
+    "co-stardom network"
+   ],
+   "judge": "race",
+   "evidence": "Co-stardom network (Wikipedia Category:Graphs (article titles))"
   },
   {
    "name": "molecular graph",
@@ -938,22 +1159,48 @@
    "evidence": "Molecular graph (Wikipedia Category:Graphs (article titles))"
   },
   {
-   "name": "citation graph",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Citation graph (Wikipedia Category:Graphs (article titles))"
-  },
-  {
-   "name": "knowledge graph",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Knowledge Graph (Google) (Wikipedia Category:Graphs (article titles))"
-  },
-  {
-   "name": "Bethe lattice",
+   "name": "bond graph",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Bethe lattice (Wikipedia Category:Graph families (article titles))"
+   "evidence": "Bond graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Bratteli diagram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bratteli diagram (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "trellis graph",
+   "aliases": [
+    "trellis"
+   ],
+   "judge": "race",
+   "evidence": "Trellis (graph) (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "and-inverter graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "And-inverter graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "code property graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code property graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "disjunctive graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disjunctive graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "transpose graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Transpose graph (Wikipedia Category:Directed graphs (article titles))"
   },
   {
    "name": "Schreier coset graph",
@@ -968,10 +1215,63 @@
    "evidence": "Zero-divisor graph (Wikipedia Category:Graphs (article titles))"
   },
   {
+   "name": "commuting graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Commuting graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
    "name": "supersingular isogeny graph",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "Supersingular isogeny graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Rado graph",
+   "aliases": [
+    "random graph countable",
+    "Erdős–Rényi infinite graph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rado graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Paley graph",
+   "aliases": [
+    "Paley graph of order 13"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Paley graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Sudoku graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sudoku graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "king's graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "King's graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "knight's graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Knight's graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "queen's graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Queen's graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "rook's graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rook's graph (Wikipedia Category:Graph families (article titles))"
   },
   {
    "name": "bishop's graph",
@@ -980,20 +1280,906 @@
    "evidence": "Bishop's graph (Wikipedia Category:Graphs (article titles))"
   },
   {
-   "name": "Kronecker graph",
+   "name": "Hanoi graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hanoi graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Sierpiński graph",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Kronecker graph (Wikipedia Category:Graph families (article titles))"
+   "evidence": "Sierpiński graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Fibonacci cube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fibonacci cube (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "folded cube graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Folded cube graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "halved cube graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Halved cube graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Möbius ladder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Möbius ladder (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "ladder graph",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ladder graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "prism graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Prism graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "antiprism graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Antiprism graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Archimedean graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Archimedean graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "crown graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crown graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "friendship graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Friendship graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "windmill graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windmill graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "fan graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fan graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "book graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Book (graph theory) (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "lollipop graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lollipop graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "tadpole graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tadpole graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "dipole graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dipole graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "bouquet graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bouquet graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "pancake graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pancake graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "arrangement graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arrangement graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Kneser graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kneser graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "odd graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odd graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Turán graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Turán graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Grassmann graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grassmann graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "generalized Petersen graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Generalized Petersen graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Andrásfai graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Andrásfai graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "circulant graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Circulant graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Moore graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moore graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "cage",
+   "aliases": [
+    "cage graph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Balaban 10-cage (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Henson graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Henson graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "half graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Half graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Frankl–Rödl graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Frankl–Rödl graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "McKay–Miller–Širáň graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "McKay–Miller–Širáň graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "conference graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Conference graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Lévy family of graphs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lévy family of graphs (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Petersen family",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Petersen family (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Heawood family",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Heawood family (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Heawood graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Heawood graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Frucht graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Frucht graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Tutte graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tutte graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Chvátal graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chvátal graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Grötzsch graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grötzsch graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Desargues graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Desargues graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Pappus graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pappus graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Coxeter graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Coxeter graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Clebsch graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clebsch graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Möbius–Kantor graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Möbius–Kantor graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Nauru graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nauru graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Tutte–Coxeter graph",
+   "aliases": [
+    "Levi graph",
+    "Tutte eight-cage"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tutte–Coxeter graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Dyck graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dyck graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Klein graph",
+   "aliases": [
+    "Klein graphs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Klein graphs (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Foster graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Foster graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Biggs–Smith graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Biggs–Smith graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Folkman graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Folkman graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Gray graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gray graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Ljubljana graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ljubljana graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Tutte 12-cage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tutte 12-cage (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Balaban 10-cage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Balaban 10-cage (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Balaban 11-cage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Balaban 11-cage (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Foster cage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Foster cage (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Harries graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Harries graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Harries–Wong graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Harries–Wong graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Hoffman–Singleton graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hoffman–Singleton graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Higman–Sims graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Higman–Sims graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Hall–Janko graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hall–Janko graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Shrikhande graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shrikhande graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Schläfli graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Schläfli graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Brouwer–Haemers graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brouwer–Haemers graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "McLaughlin graph",
+   "aliases": [
+    "Local McLaughlin graph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "McLaughlin graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Perkel graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Perkel graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Gewirtz graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gewirtz graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Cameron graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cameron graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Hoffman graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hoffman graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Gosset graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gosset graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Suzuki graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Suzuki graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Livingstone graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Livingstone graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Sylvester graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sylvester graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Berlekamp–Van Lint–Seidel graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Berlekamp–Van Lint–Seidel graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Chang graphs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chang graphs (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Bidiakis cube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bidiakis cube (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Brinkmann graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brinkmann graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "bull graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bull graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "diamond graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Diamond graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Dürer graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dürer graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Ellingham–Horton graph",
+   "aliases": [
+    "Ellingham–Horton 54-graph",
+    "Ellingham–Horton 78-graph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ellingham–Horton graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Errera graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Errera graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Franklin graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Franklin graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Goldner–Harary graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Goldner–Harary graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Golomb graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Golomb graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Herschel graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Herschel graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Holt graph",
+   "aliases": [
+    "Doyle graph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Holt graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Horton graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ellingham–Horton graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Kittell graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kittell graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Markström graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Markström graph (Wikipedia page: Gallery of named graphs (list entries))"
+  },
+  {
+   "name": "McGee graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "McGee graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Meredith graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Meredith graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Meringer graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Meringer graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Moser spindle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moser spindle (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Sousselier graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sousselier graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Poussin graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Poussin graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Robertson graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robertson graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Robertson–Wegner graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robertson–Wegner graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Wagner graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wagner graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Wells graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wells graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Wiener–Araya graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wiener–Araya graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Walther graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Walther graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Smith graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Biggs–Smith graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Krackhardt kite graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Krackhardt kite graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Barnette–Bosák–Lederberg graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Barnette–Bosák–Lederberg graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Iofinova–Ivanov graph",
+   "aliases": [
+    "110-vertex Iofinova–Ivanov graph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "110-vertex Iofinova–Ivanov graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Dejter graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dejter graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "F26A graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F26A graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Tietze's graph",
+   "aliases": [
+    "Tietze graph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tietze's graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Blanuša snarks",
+   "aliases": [
+    "Blanuša snark"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Blanuša snarks (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Descartes snark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Descartes snark (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Double-star snark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Double-star snark (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "flower snark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flower snark (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Loupekine snark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Loupekine snark (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Szekeres snark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Szekeres snark (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Watkins snark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Watkins snark (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "utility graph",
+   "aliases": [
+    "K3,3"
+   ],
+   "judge": "npe",
+   "evidence": "K_{3,3}, the utility graph (Wikipedia page: Gallery of named graphs (list entries))"
+  },
+  {
+   "name": "dodecahedral graph",
+   "aliases": [
+    "dodecahedron",
+    "20-fullerene"
+   ],
+   "judge": "race",
+   "evidence": "20-fullerene (dodecahedral graph) (Wikipedia page: Gallery of named graphs (list entries))"
+  },
+  {
+   "name": "icosahedral graph",
+   "aliases": [
+    "icosahedron"
+   ],
+   "judge": "race",
+   "evidence": "Icosahedron (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "octahedral graph",
+   "aliases": [
+    "regular octahedron"
+   ],
+   "judge": "race",
+   "evidence": "Regular octahedron (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "truncated icosahedral graph",
+   "aliases": [
+    "truncated icosahedron",
+    "60-fullerene"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Truncated icosahedron (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "fullerene graph",
+   "aliases": [
+    "26-fullerene graph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "26-fullerene graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "truncated tetrahedron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Truncated tetrahedron (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "truncated cube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Truncated cube (Wikipedia page: Gallery of named graphs (list entries))"
+  },
+  {
+   "name": "truncated octahedron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Truncated octahedron (Wikipedia page: Gallery of named graphs (list entries))"
+  },
+  {
+   "name": "truncated dodecahedron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Truncated dodecahedron (Wikipedia page: Gallery of named graphs (list entries))"
+  },
+  {
+   "name": "gear graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gear (Wikipedia page: Gallery of named graphs (list entries))"
+  },
+  {
+   "name": "helm graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Helm (Wikipedia page: Gallery of named graphs (list entries))"
+  },
+  {
+   "name": "web graph",
+   "aliases": [
+    "webgraph"
+   ],
+   "judge": "race",
+   "evidence": "Webgraph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Young–Fibonacci graph",
+   "aliases": [
+    "Young–Fibonacci lattice"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Young–Fibonacci lattice (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "triangle graph",
+   "aliases": [
+    "K3"
+   ],
+   "judge": "npe",
+   "evidence": "Triangle graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "nested triangles graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nested triangles graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Nut graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nut graph (graph theory) (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Harris graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Harris graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Wong graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Harries–Wong graph (Wikipedia Category:Graph families (article titles))"
+  },
+  {
+   "name": "Coates graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coates graph (Wikipedia Category:Graphs (article titles))"
+  },
+  {
+   "name": "Hofman graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hofman Graph H(12,4) (Wikipedia page: Gallery of named graphs (list entries))"
   }
  ],
  "womm_candidates": [
   "Petersen graph",
   "de Bruijn graph",
-  "Cayley graph"
+  "Heawood graph"
  ],
  "bitflip_candidates": [
-  "Rado graph",
+  "Krackhardt kite graph",
   "Moser spindle",
-  "Krackhardt kite graph"
+  "Rado graph"
  ]
 }

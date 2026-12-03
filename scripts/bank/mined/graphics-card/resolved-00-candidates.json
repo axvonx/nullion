@@ -1,267 +1,145 @@
 {
  "graphics-card": [
   {
-   "name": "GeForce 100 series",
+   "name": "GeForce 7600 GS",
    "aliases": [
-    "GeForce 100"
-   ],
-   "judge": "leak",
-   "why": "named NVIDIA product series"
-  },
-  {
-   "name": "GeForce 300 series",
-   "aliases": [
-    "GeForce 300"
-   ],
-   "judge": "leak",
-   "why": "named NVIDIA product series"
-  },
-  {
-   "name": "GeForce 500 series",
-   "aliases": [
-    "GeForce 500"
-   ],
-   "judge": "leak",
-   "why": "named NVIDIA product series"
-  },
-  {
-   "name": "GeForce 600 series",
-   "aliases": [
-    "GeForce 600"
-   ],
-   "judge": "leak",
-   "why": "named NVIDIA product series"
-  },
-  {
-   "name": "GeForce 700 series",
-   "aliases": [
-    "GeForce 700"
-   ],
-   "judge": "leak",
-   "why": "named NVIDIA product series"
-  },
-  {
-   "name": "GeForce 800M series",
-   "aliases": [
-    "GeForce 800M"
+    "gf7600gs"
    ],
    "judge": "race",
-   "why": "mobile NVIDIA product series"
+   "why": "Named NVIDIA model"
   },
   {
-   "name": "Radeon 200 series",
+   "name": "GeForce 300",
    "aliases": [
-    "Radeon 200"
-   ],
-   "judge": "leak",
-   "why": "named AMD product series"
-  },
-  {
-   "name": "Radeon 300 series",
-   "aliases": [
-    "Radeon 300"
-   ],
-   "judge": "leak",
-   "why": "named AMD product series"
-  },
-  {
-   "name": "Radeon 400 series",
-   "aliases": [
-    "Radeon 400"
-   ],
-   "judge": "leak",
-   "why": "named AMD product series"
-  },
-  {
-   "name": "Radeon 600 series",
-   "aliases": [
-    "Radeon 600"
-   ],
-   "judge": "leak",
-   "why": "named AMD product series"
-  },
-  {
-   "name": "Radeon 8000 series",
-   "aliases": [],
-   "judge": "race",
-   "why": "named ATI product series"
-  },
-  {
-   "name": "Radeon HD 2000 series",
-   "aliases": [
-    "Radeon HD 2000"
-   ],
-   "judge": "leak",
-   "why": "named AMD product series"
-  },
-  {
-   "name": "Radeon HD 3000 series",
-   "aliases": [
-    "Radeon HD 3000"
-   ],
-   "judge": "leak",
-   "why": "named AMD product series"
-  },
-  {
-   "name": "Radeon HD 6000 series",
-   "aliases": [
-    "Radeon HD 6000"
-   ],
-   "judge": "leak",
-   "why": "named AMD product series"
-  },
-  {
-   "name": "Radeon HD 8000 series",
-   "aliases": [
-    "Radeon HD 8000"
+    "GeForce 300 series"
    ],
    "judge": "race",
-   "why": "named AMD product series"
+   "why": "NVIDIA product series"
   },
   {
-   "name": "Radeon X300-X600 series",
-   "aliases": [
-    "Radeon X300"
-   ],
-   "judge": "race",
-   "why": "named ATI product series"
-  },
-  {
-   "name": "Radeon X700 series",
-   "aliases": [
-    "Radeon X700"
-   ],
-   "judge": "race",
-   "why": "named ATI product series"
-  },
-  {
-   "name": "Radeon R100 series",
-   "aliases": [
-    "Radeon R100"
-   ],
-   "judge": "race",
-   "confidence": "low",
-   "why": "generation name, near microarchitecture"
-  },
-  {
-   "name": "Radeon R200 series",
-   "aliases": [
-    "Radeon R200"
-   ],
-   "judge": "race",
-   "confidence": "low",
-   "why": "generation name, near microarchitecture"
-  },
-  {
-   "name": "Radeon R300 series",
-   "aliases": [
-    "Radeon R300"
-   ],
-   "judge": "race",
-   "confidence": "low",
-   "why": "generation name, near microarchitecture"
-  },
-  {
-   "name": "Radeon R400 series",
-   "aliases": [
-    "Radeon R400"
-   ],
-   "judge": "race",
-   "confidence": "low",
-   "why": "generation name, near microarchitecture"
-  },
-  {
-   "name": "Matrox Millennium",
-   "aliases": [],
-   "judge": "npe",
-   "why": "named in scope examples"
-  },
-  {
-   "name": "Chrome 500 series",
-   "aliases": [
-    "Chrome 500"
-   ],
-   "judge": "heisenbug",
-   "why": "S3 Graphics product series"
-  },
-  {
-   "name": "Chrome S20 series",
-   "aliases": [
-    "Chrome S20"
-   ],
-   "judge": "heisenbug",
-   "why": "S3 Graphics product series"
-  },
-  {
-   "name": "SiS 630/730",
-   "aliases": [
-    "SiS 630"
-   ],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "integrated chipset graphics, combined name"
-  },
-  {
-   "name": "Volari V5",
+   "name": "Radeon R430",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "XGI Volari graphics card"
+   "why": "Named Radeon OEM model"
   },
   {
-   "name": "Volari Duo",
-   "aliases": [],
+   "name": "ATI Mach32",
+   "aliases": [
+    "Mach32"
+   ],
    "judge": "heisenbug",
-   "why": "XGI Volari dual-GPU card"
+   "why": "Historical ATI 2D accelerator"
   },
   {
-   "name": "PC Weasel 2000",
+   "name": "ATI Mach8",
+   "aliases": [
+    "Mach8"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical ATI 2D accelerator"
+  },
+  {
+   "name": "Chrome 500",
+   "aliases": [
+    "Chrome 500 series"
+   ],
+   "judge": "heisenbug",
+   "why": "S3 Chrome GPU series"
+  },
+  {
+   "name": "Chrome S20",
+   "aliases": [
+    "Chrome S20 series"
+   ],
+   "judge": "heisenbug",
+   "why": "S3 Chrome GPU series"
+  },
+  {
+   "name": "Extended Video Graphics Array",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "VGA-emulating console card, not GPU"
+   "why": "Obscure adapter standard, unclear"
   },
   {
-   "name": "Elan Graphics",
+   "name": "RealMagic",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "SGI workstation graphics"
+   "confidence": "low",
+   "why": "MPEG decoder card, not clearly graphics"
+  },
+  {
+   "name": "ULTRAY2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure GPU, unsure of product"
+  },
+  {
+   "name": "AMD XGP",
+   "aliases": [
+    "XGP"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "External GPU interface, not card"
   },
   {
    "name": "PICA200",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "3DS mobile GPU"
+   "why": "Named 3DS GPU product"
   },
   {
-   "name": "Amiga Original Chip Set",
+   "name": "Hollywood",
    "aliases": [
-    "OCS"
+    "Hollywood (graphics chip)"
    ],
-   "judge": "race",
-   "why": "historical Amiga display chipset"
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Wii GPU codename, bare label"
   },
   {
-   "name": "Amiga Enhanced Chip Set",
+   "name": "SiS 630",
    "aliases": [
-    "ECS"
+    "SiS 630/730"
    ],
-   "judge": "race",
-   "why": "historical Amiga display chipset"
+   "judge": "heisenbug",
+   "why": "Integrated graphics chipset"
   },
   {
-   "name": "Amiga Advanced Graphics Architecture",
+   "name": "Apple 80-Column Text Card",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical text display adapter"
+  },
+  {
+   "name": "Inmos G364",
    "aliases": [
-    "AGA",
-    "Advanced Amiga Architecture chipset"
+    "Inmos G364 framebuffer"
    ],
-   "judge": "race",
-   "why": "historical Amiga display chipset"
+   "judge": "heisenbug",
+   "why": "Historical framebuffer adapter"
+  },
+  {
+   "name": "TMS34010",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Graphics processor chip"
+  },
+  {
+   "name": "TMS9918",
+   "aliases": [
+    "TMS9918A"
+   ],
+   "judge": "heisenbug",
+   "why": "Video display processor chip"
   },
   {
    "name": "ANTIC",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Atari display coprocessor chip"
+   "why": "Atari graphics coprocessor"
   },
   {
    "name": "MOS Technology VIC-II",
@@ -272,12 +150,36 @@
    "why": "C64 video chip"
   },
   {
-   "name": "TMS9918",
+   "name": "Amiga Original Chip Set",
    "aliases": [
-    "tms9928a"
+    "OCS"
+   ],
+   "judge": "race",
+   "why": "Amiga graphics chipset"
+  },
+  {
+   "name": "Amiga Enhanced Chip Set",
+   "aliases": [
+    "ECS"
+   ],
+   "judge": "race",
+   "why": "Amiga graphics chipset"
+  },
+  {
+   "name": "Amiga Advanced Graphics Architecture",
+   "aliases": [
+    "AGA"
+   ],
+   "judge": "race",
+   "why": "Amiga graphics chipset"
+  },
+  {
+   "name": "NEC μPD7220",
+   "aliases": [
+    "uPD7220"
    ],
    "judge": "heisenbug",
-   "why": "classic video display processor"
+   "why": "Early graphics display controller"
   },
   {
    "name": "Yamaha V9938",
@@ -288,27 +190,122 @@
    "why": "MSX2 video display processor"
   },
   {
-   "name": "Sup'R'Terminal",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "obscure; unsure of product"
-  },
-  {
-   "name": "TXGA",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "obscure; unsure of product"
-  },
-  {
-   "name": "Cirrus QEMU adapter",
+   "name": "Motorola 6845",
    "aliases": [
-    "cirrus-qemu"
+    "MC6845"
    ],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "virtual Cirrus adapter, descriptive name"
+   "why": "CRT controller, not full adapter"
+  },
+  {
+   "name": "PC Weasel 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "VGA-emulating serial console card"
+  },
+  {
+   "name": "GeForce",
+   "aliases": [
+    "Nvidia GeForce"
+   ],
+   "judge": "off-by-one",
+   "why": "Core NVIDIA graphics line"
+  },
+  {
+   "name": "GeForce4",
+   "aliases": [
+    "GeForce 4"
+   ],
+   "judge": "npe",
+   "why": "NVIDIA product series"
+  },
+  {
+   "name": "GeForce 6600 GT",
+   "aliases": [
+    "GeForce 6600"
+   ],
+   "judge": "leak",
+   "why": "Named NVIDIA model"
+  },
+  {
+   "name": "GeForce GTX 980 Ti",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Well-known NVIDIA model"
+  },
+  {
+   "name": "GeForce GTX 750 Ti",
+   "aliases": [
+    "GeForce GTX 750"
+   ],
+   "judge": "leak",
+   "why": "Named NVIDIA model"
+  },
+  {
+   "name": "GeForce GTX 1060",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Popular NVIDIA model"
+  },
+  {
+   "name": "GeForce GTX 1070",
+   "aliases": [
+    "GeForce GTX 1070 Ti"
+   ],
+   "judge": "npe",
+   "why": "Popular NVIDIA model"
+  },
+  {
+   "name": "GeForce GTX 1080",
+   "aliases": [
+    "GTX 1080"
+   ],
+   "judge": "npe",
+   "why": "Popular NVIDIA model"
+  },
+  {
+   "name": "GeForce GTX 1080 Ti",
+   "aliases": [
+    "GTX 1080 Ti"
+   ],
+   "judge": "npe",
+   "why": "Popular NVIDIA model"
+  },
+  {
+   "name": "GeForce GTX 1660 Ti",
+   "aliases": [
+    "GeForce GTX 1660",
+    "GeForce GTX 1660 Super"
+   ],
+   "judge": "npe",
+   "why": "Popular NVIDIA model"
+  },
+  {
+   "name": "GeForce RTX 2070",
+   "aliases": [
+    "GeForce RTX 2070 Super"
+   ],
+   "judge": "npe",
+   "why": "Popular NVIDIA model"
+  },
+  {
+   "name": "GeForce RTX 2080 Ti",
+   "aliases": [
+    "GeForce RTX 2080",
+    "GeForce RTX 2080 Super"
+   ],
+   "judge": "npe",
+   "why": "Popular NVIDIA model"
+  },
+  {
+   "name": "GeForce RTX 3070",
+   "aliases": [
+    "GeForce RTX 3070 Ti"
+   ],
+   "judge": "npe",
+   "why": "Popular NVIDIA model"
   }
  ]
 }

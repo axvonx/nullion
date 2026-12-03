@@ -3,28 +3,27 @@
   {
    "name": "tree",
    "aliases": [
-    "tree graph",
-    "tree topology"
+    "tree graph"
    ],
    "judge": "off-by-one"
   },
   {
    "name": "complete graph",
    "aliases": [
-    "clique graph"
+    "K_n"
    ],
    "judge": "off-by-one"
   },
   {
    "name": "cycle graph",
-   "aliases": [],
+   "aliases": [
+    "C_n"
+   ],
    "judge": "off-by-one"
   },
   {
    "name": "bipartite graph",
-   "aliases": [
-    "bigraph"
-   ],
+   "aliases": [],
    "judge": "off-by-one"
   },
   {
@@ -32,6 +31,13 @@
    "aliases": [
     "DAG",
     "acyclic graph"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "directed graph",
+   "aliases": [
+    "digraph"
    ],
    "judge": "off-by-one"
   },
@@ -50,39 +56,20 @@
   {
    "name": "star graph",
    "aliases": [
-    "star",
-    "star topology",
-    "star network"
+    "star"
    ],
    "judge": "npe"
   },
   {
    "name": "grid graph",
    "aliases": [
-    "lattice graph",
-    "grid"
+    "grid",
+    "lattice graph"
    ],
    "judge": "npe"
   },
   {
    "name": "Petersen graph",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "directed graph",
-   "aliases": [
-    "digraph"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "binary tree",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "spanning tree",
    "aliases": [],
    "judge": "npe"
   },
@@ -101,12 +88,21 @@
   {
    "name": "complete bipartite graph",
    "aliases": [
-    "biclique"
+    "biclique",
+    "utility graph",
+    "K3,3"
    ],
    "judge": "npe"
   },
   {
-   "name": "forest",
+   "name": "binary tree",
+   "aliases": [
+    "compact binary tree"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "spanning tree",
    "aliases": [],
    "judge": "npe"
   },
@@ -133,34 +129,75 @@
    "judge": "leak"
   },
   {
-   "name": "line graph",
+   "name": "quartic graph",
    "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "null graph",
+   "aliases": [
+    "empty graph"
+   ],
    "judge": "leak"
   },
   {
-   "name": "Erdős–Rényi model",
+   "name": "call graph",
    "aliases": [
-    "Erdős–Rényi graph",
-    "random graph",
-    "Erdos-Renyi graph",
-    "G(n,p)"
+    "function call graph"
    ],
    "judge": "npe"
   },
   {
-   "name": "de Bruijn graph",
+   "name": "control-flow graph",
+   "aliases": [
+    "CFG",
+    "flow graph"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "dependency graph",
+   "aliases": [
+    "dependence graph",
+    "program dependence graph",
+    "data dependence graph"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "dominator tree",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "chordal graph",
-   "aliases": [
-    "triangulated graph"
-   ],
+   "name": "wait-for graph",
+   "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "fat tree",
+   "name": "signal-flow graph",
+   "aliases": [
+    "flow graph (mathematics)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "factor graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tanner graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "implication graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hasse diagram",
    "aliases": [],
    "judge": "leak"
   },
@@ -172,87 +209,143 @@
    "judge": "leak"
   },
   {
-   "name": "Hasse diagram",
+   "name": "de Bruijn graph",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "call graph",
+   "name": "Kautz graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erdős–Rényi graph",
    "aliases": [
-    "function call graph"
+    "Erdős–Rényi model",
+    "random graph",
+    "G(n,p)",
+    "Erdos-Renyi"
    ],
    "judge": "npe"
   },
   {
-   "name": "control flow graph",
+   "name": "Barabási–Albert graph",
    "aliases": [
-    "flow graph"
+    "Barabási–Albert model"
    ],
-   "judge": "npe"
+   "judge": "leak"
   },
   {
-   "name": "dependency graph",
-   "aliases": [
-    "dependence graph"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "small-world network",
+   "name": "Watts–Strogatz graph",
    "aliases": [
     "Watts–Strogatz model",
-    "small world graph",
-    "Watts–Strogatz graph"
+    "small-world network",
+    "small-world graph"
    ],
-   "judge": "npe"
+   "judge": "leak"
   },
   {
    "name": "scale-free network",
    "aliases": [
-    "Barabási–Albert model",
-    "scale-free graph",
-    "Barabási–Albert graph",
-    "preferential attachment graph"
+    "scale-free graph"
    ],
-   "judge": "npe"
-  },
-  {
-   "name": "dominator tree",
-   "aliases": [
-    "post-dominator tree"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "syntax tree",
-   "aliases": [
-    "abstract syntax tree",
-    "parse tree",
-    "AST"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "trie",
-   "aliases": [
-    "prefix tree",
-    "radix tree",
-    "generic radix tree"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "game tree",
-   "aliases": [],
-   "judge": "npe"
+   "judge": "leak"
   },
   {
    "name": "stochastic block model",
    "aliases": [],
-   "judge": "leak"
+   "judge": "race"
   },
   {
    "name": "random geometric graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "random regular graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "random tree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "random recursive tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bianconi–Barabási model",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lancichinetti–Fortunato–Radicchi benchmark",
+   "aliases": [
+    "LFR benchmark"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "configuration model",
+   "aliases": [
+    "configuration graph"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "cube-connected cycles",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shuffle-exchange network",
+   "aliases": [
+    "shuffle-exchange graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "butterfly graph",
+   "aliases": [
+    "bowtie graph"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fat tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Beneš network",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Clos network",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "torus graph",
+   "aliases": [
+    "torus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Zachary's karate club",
+   "aliases": [
+    "karate club graph"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "line graph",
    "aliases": [],
    "judge": "leak"
   },
@@ -262,12 +355,7 @@
    "judge": "race"
   },
   {
-   "name": "Kneser graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Heawood graph",
+   "name": "Johnson graph",
    "aliases": [],
    "judge": "race"
   },
@@ -277,36 +365,46 @@
    "judge": "race"
   },
   {
-   "name": "Johnson graph",
+   "name": "Kronecker graph",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Turán graph",
+   "name": "Mycielskian",
    "aliases": [
-    "Turan graph"
+    "Mycielski graph"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "circulant graph",
+   "name": "complement graph",
+   "aliases": [
+    "complement"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "chordal graph",
    "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "multipartite graph",
-   "aliases": [
-    "k-partite graph"
-   ],
    "judge": "leak"
+  },
+  {
+   "name": "cograph",
+   "aliases": [],
+   "judge": "heisenbug"
   },
   {
    "name": "interval graph",
    "aliases": [],
-   "judge": "leak"
+   "judge": "race"
   },
   {
    "name": "comparability graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "permutation graph",
    "aliases": [],
    "judge": "race"
   },
@@ -321,377 +419,19 @@
    "judge": "race"
   },
   {
-   "name": "permutation graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "cograph",
-   "aliases": [
-    "complement-reducible graph"
-   ],
-   "judge": "race"
-  },
-  {
    "name": "threshold graph",
    "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Kautz graph",
-   "aliases": [],
    "judge": "heisenbug"
-  },
-  {
-   "name": "Paley graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Grötzsch graph",
-   "aliases": [
-    "Grotzsch graph"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "cube-connected cycles",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "shuffle-exchange network",
-   "aliases": [
-    "shuffle-exchange graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "butterfly graph",
-   "aliases": [
-    "bowtie graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "expander graph",
-   "aliases": [
-    "expander"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Ramanujan graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "ladder graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Möbius ladder",
-   "aliases": [
-    "Mobius ladder"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "prism graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Frucht graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Chvátal graph",
-   "aliases": [
-    "Chvatal graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Desargues graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Pappus graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Coxeter graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Clebsch graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Tutte graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Wagner graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "McGee graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Franklin graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Hoffman–Singleton graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Higman–Sims graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Gray graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Folkman graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Shrikhande graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Schläfli graph",
-   "aliases": [
-    "Schlafli graph"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Gosset graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Dyck graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Nauru graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Möbius–Kantor graph",
-   "aliases": [
-    "Mobius-Kantor graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Moser spindle",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Herschel graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Golomb graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Bull graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Diamond graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Krackhardt kite graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Rado graph",
-   "aliases": [
-    "random graph of Rado",
-    "Erdős–Rényi countable graph"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Apollonian network",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Halin graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Laman graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Hanoi graph",
-   "aliases": [
-    "Tower of Hanoi graph"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Sierpiński graph",
-   "aliases": [
-    "Sierpinski graph"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "pancake graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rook's graph",
-   "aliases": [
-    "rook graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "queen's graph",
-   "aliases": [
-    "queen graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "king's graph",
-   "aliases": [
-    "king graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "knight's graph",
-   "aliases": [
-    "knight graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Sudoku graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Fibonacci cube",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "friendship graph",
-   "aliases": [
-    "windmill graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "lollipop graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "tadpole graph",
-   "aliases": [
-    "barbell graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "book graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "fan graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "crown graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "caterpillar tree",
-   "aliases": [
-    "caterpillar"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "snark",
-   "aliases": [
-    "snark graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "cage graph",
-   "aliases": [
-    "cage"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Moore graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "unit disk graph",
-   "aliases": [],
-   "judge": "race"
   },
   {
    "name": "circle graph",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "circular-arc graph",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "claw-free graph",
@@ -706,13 +446,11 @@
   {
    "name": "block graph",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "cactus graph",
-   "aliases": [
-    "cactus"
-   ],
+   "aliases": [],
    "judge": "race"
   },
   {
@@ -722,18 +460,11 @@
   },
   {
    "name": "series–parallel graph",
-   "aliases": [
-    "series-parallel graph"
-   ],
+   "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Ptolemaic graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "trivially perfect graph",
+   "name": "distance-hereditary graph",
    "aliases": [],
    "judge": "heisenbug"
   },
@@ -748,14 +479,81 @@
    "judge": "race"
   },
   {
-   "name": "vertex-transitive graph",
+   "name": "Ptolemaic graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trivially perfect graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unit disk graph",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "edge-transitive graph",
+   "name": "tolerance graph",
    "aliases": [],
    "judge": "heisenbug"
+  },
+  {
+   "name": "trapezoid graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "string graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "intersection graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "median graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "modular graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "partial cube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Halin graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Laman graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "apex graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "asteroidal triple-free graph",
+   "aliases": [
+    "AT-free graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "biconnected graph",
+   "aliases": [],
+   "judge": "leak"
   },
   {
    "name": "hypohamiltonian graph",
@@ -768,233 +566,90 @@
    "judge": "heisenbug"
   },
   {
-   "name": "polytree",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "arborescence",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "multitree",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "pseudoforest",
+   "name": "subhamiltonian graph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Trémaux tree",
+   "name": "snark",
    "aliases": [
-    "Tremaux tree",
-    "DFS tree"
+    "snark graph"
    ],
-   "judge": "heisenbug"
+   "judge": "race"
   },
   {
-   "name": "k-tree",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Mycielskian",
+   "name": "expander graph",
    "aliases": [
-    "Mycielski graph"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "signed graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "gain graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Tanner graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "factor graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "wait-for graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "implication graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "program dependence graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Reeb graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "quantum graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "citation graph",
-   "aliases": [
-    "citation network"
+    "expander"
    ],
    "judge": "leak"
   },
   {
-   "name": "Bethe lattice",
-   "aliases": [
-    "Cayley tree"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Schreier coset graph",
+   "name": "Ramanujan graph",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "race"
   },
   {
-   "name": "zero-divisor graph",
+   "name": "cop-win graph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "supersingular isogeny graph",
+   "name": "well-covered graph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "bishop's graph",
-   "aliases": [
-    "bishop graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Kronecker graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "binary search tree",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "red-black tree",
-   "aliases": [
-    "rb tree"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "AVL tree",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "B-tree",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "B+ tree",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Merkle tree",
-   "aliases": [
-    "hash tree"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "interval tree",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "maple tree",
+   "name": "geodetic graph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "expression tree",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "oriented graph",
+   "name": "vertex-transitive graph",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "ring topology",
+   "name": "edge-transitive graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "symmetric graph",
    "aliases": [
-    "ring network"
+    "arc-transitive graph"
    ],
-   "judge": "npe"
-  },
-  {
-   "name": "mesh network",
-   "aliases": [
-    "mesh"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "bus topology",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "molecular graph",
-   "aliases": [],
    "judge": "race"
   },
   {
-   "name": "knowledge graph",
+   "name": "semi-symmetric graph",
    "aliases": [],
-   "judge": "leak"
+   "judge": "heisenbug"
   },
   {
-   "name": "complement graph",
+   "name": "half-transitive graph",
    "aliases": [],
-   "judge": "leak"
+   "judge": "heisenbug"
   },
   {
-   "name": "generalized Petersen graph",
+   "name": "zero-symmetric graph",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "antiprism graph",
+   "name": "walk-regular graph",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "intersection graph",
+   "name": "distance-transitive graph",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
+  },
+  {
+   "name": "self-complementary graph",
+   "aliases": [],
+   "judge": "heisenbug"
   },
   {
    "name": "triangle-free graph",
@@ -1002,474 +657,22 @@
    "judge": "race"
   },
   {
-   "name": "quartic graph",
+   "name": "even-hole-free graph",
    "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Hamiltonian graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Eulerian graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Steiner tree",
-   "aliases": [
-    "rectilinear Steiner tree"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "random recursive tree",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "random regular graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "random tree",
-   "aliases": [],
-   "judge": "race",
-   "confidence": "low"
-  },
-  {
-   "name": "data dependence graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "signal-flow graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "bond graph",
-   "aliases": [],
-   "judge": "race",
-   "confidence": "low"
-  },
-  {
-   "name": "and-inverter graph",
-   "aliases": [
-    "AIG"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "transpose graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "collaboration graph",
-   "aliases": [
-    "collaboration network"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "null graph",
-   "aliases": [
-    "empty graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Zachary's karate club",
-   "aliases": [
-    "karate club graph"
-   ],
-   "judge": "race",
-   "pin": "womm"
-  },
-  {
-   "name": "arrangement graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "folded cube graph",
-   "aliases": [
-    "folded hypercube"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "halved cube graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Clos network",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Goldner–Harary graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Henson graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Dürer graph",
-   "aliases": [
-    "Durer graph"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Errera graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Foster graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Gewirtz graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Hall–Janko graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "McLaughlin graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Suzuki graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Sylvester graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Livingstone graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Perkel graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Biggs–Smith graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Brinkmann graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Robertson graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Harries graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Harries–Wong graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Meredith graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Meringer graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Ljubljana graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Holt graph",
-   "aliases": [
-    "Doyle graph"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Walther graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Sousselier graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Poussin graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Wells graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Tietze's graph",
-   "aliases": [
-    "Tietze graph"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Bidiakis cube",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Cameron graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Dejter graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Ellingham–Horton graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Balaban 10-cage",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Balaban 11-cage",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Tutte 12-cage",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Tutte–Coxeter graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Foster cage",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Barnette–Bosák–Lederberg graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Berlekamp–Van Lint–Seidel graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Brouwer–Haemers graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Robertson–Wegner graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Wiener–Araya graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "pin": "bitflip"
-  },
-  {
-   "name": "Kittell graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "McKay–Miller–Širáň graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Frankl–Rödl graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low"
-  },
-  {
-   "name": "Andrásfai graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Grassmann graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "odd graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Chang graphs",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Klein graphs",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Blanuša snarks",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Descartes snark",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Szekeres snark",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Watkins snark",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Loupekine snark",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "flower snark",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "double-star snark",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "110-vertex Iofinova–Ivanov graph",
-   "aliases": [
-    "Iofinova–Ivanov graph"
-   ],
    "judge": "heisenbug"
   },
   {
-   "name": "F26A graph",
+   "name": "critical graph",
    "aliases": [],
    "judge": "heisenbug"
-  },
-  {
-   "name": "M22 graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "26-fullerene graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Laves graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "conference graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "two-graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low"
-  },
-  {
-   "name": "commuting graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Lévy family of graphs",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low"
-  },
-  {
-   "name": "medial graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "median graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "modular graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "partial cube",
-   "aliases": [],
-   "judge": "race"
   },
   {
-   "name": "squaregraph",
+   "name": "factor-critical graph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "simplex graph",
+   "name": "asymmetric graph",
    "aliases": [],
    "judge": "heisenbug"
   },
@@ -1494,123 +697,7 @@
    "judge": "heisenbug"
   },
   {
-   "name": "distance-hereditary graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "cop-win graph",
-   "aliases": [
-    "dismantlable graph"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "asteroidal triple-free graph",
-   "aliases": [
-    "AT-free graph"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "even-hole-free graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Meyniel graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "parity graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "well-covered graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "geodetic graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "subhamiltonian graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "distance-transitive graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "symmetric graph",
-   "aliases": [
-    "arc-transitive graph"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "semi-symmetric graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "half-transitive graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "zero-symmetric graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "walk-regular graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "self-complementary graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "asymmetric graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "apex graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "toroidal graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "partial k-tree",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "linear forest",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "hypertree",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "starlike tree",
+   "name": "quasi-bipartite graph",
    "aliases": [],
    "judge": "heisenbug"
   },
@@ -1620,17 +707,1112 @@
    "judge": "heisenbug"
   },
   {
-   "name": "voltage graph",
+   "name": "parity graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meyniel graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "perfectly orderable graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strangulated graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pairwise compatibility graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "polygon-circle graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "squaregraph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eulerian graph",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Hamiltonian graph",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "overfull graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "highly irregular graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "integral graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unigraph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "universal graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "two-graph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
    "name": "mixed graph",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "race"
   },
   {
    "name": "bidirected graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "signed graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gain graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "voltage graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "biased graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "polytree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "multitree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "arborescence",
+   "aliases": [
+    "rooted tree directed"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "caterpillar tree",
+   "aliases": [
+    "caterpillar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "lobster",
+   "aliases": [
+    "lobster tree"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "k-tree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "partial k-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pseudoforest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "linear forest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "starlike tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hypertree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "m-ary tree",
+   "aliases": [
+    "k-ary tree"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "unrooted binary tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Steiner tree",
+   "aliases": [
+    "rectilinear Steiner tree"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Trémaux tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "game tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bethe lattice",
+   "aliases": [
+    "Cayley tree"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apollonian network",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hanan grid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reeb graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "citation graph",
+   "aliases": [
+    "citation network"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "collaboration graph",
+   "aliases": [
+    "co-stardom network"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "molecular graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bratteli diagram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trellis graph",
+   "aliases": [
+    "trellis"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "and-inverter graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Schreier coset graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zero-divisor graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "commuting graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "supersingular isogeny graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rado graph",
+   "aliases": [
+    "random graph countable",
+    "Erdős–Rényi infinite graph",
+    "random graph of Rado"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paley graph",
+   "aliases": [
+    "Paley graph of order 13"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sudoku graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "king's graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "knight's graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "queen's graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rook's graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bishop's graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hanoi graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sierpiński graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fibonacci cube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "folded cube graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "halved cube graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Möbius ladder",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ladder graph",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "prism graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "antiprism graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crown graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "friendship graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "windmill graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fan graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "book graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lollipop graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tadpole graph",
+   "aliases": [
+    "barbell graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dipole graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bouquet graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pancake graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "arrangement graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kneser graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "odd graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turán graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Grassmann graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized Petersen graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Andrásfai graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "circulant graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Moore graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cage",
+   "aliases": [
+    "cage graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Henson graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "half graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Frankl–Rödl graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "conference graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lévy family of graphs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Heawood graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Frucht graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tutte graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chvátal graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Grötzsch graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Desargues graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pappus graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Coxeter graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Clebsch graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Möbius–Kantor graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nauru graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dyck graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Klein graph",
+   "aliases": [
+    "Klein graphs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Foster graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Biggs–Smith graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Folkman graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gray graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ljubljana graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tutte 12-cage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Balaban 10-cage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Balaban 11-cage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Foster cage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harries graph",
+   "aliases": [
+    "Harris graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harries–Wong graph",
+   "aliases": [
+    "Wong graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hoffman–Singleton graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Higman–Sims graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hall–Janko graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shrikhande graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Schläfli graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brouwer–Haemers graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "McLaughlin graph",
+   "aliases": [
+    "Local McLaughlin graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Perkel graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gewirtz graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cameron graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hoffman graph",
+   "aliases": [
+    "Hofman graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gosset graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Suzuki graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Livingstone graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sylvester graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Berlekamp–Van Lint–Seidel graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chang graphs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bidiakis cube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brinkmann graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bull graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "diamond graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dürer graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ellingham–Horton graph",
+   "aliases": [
+    "Ellingham–Horton 54-graph",
+    "Ellingham–Horton 78-graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Errera graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Franklin graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Goldner–Harary graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Golomb graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Herschel graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Holt graph",
+   "aliases": [
+    "Doyle graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Horton graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kittell graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Markström graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "McGee graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meredith graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meringer graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moser spindle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sousselier graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Poussin graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Robertson graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wagner graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wells graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wiener–Araya graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Walther graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Krackhardt kite graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Barnette–Bosák–Lederberg graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Iofinova–Ivanov graph",
+   "aliases": [
+    "110-vertex Iofinova–Ivanov graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dejter graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F26A graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tietze's graph",
+   "aliases": [
+    "Tietze graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blanuša snarks",
+   "aliases": [
+    "Blanuša snark"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Descartes snark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Double-star snark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "flower snark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Loupekine snark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Szekeres snark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Watkins snark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dodecahedral graph",
+   "aliases": [
+    "dodecahedron",
+    "20-fullerene"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "icosahedral graph",
+   "aliases": [
+    "icosahedron"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "octahedral graph",
+   "aliases": [
+    "regular octahedron"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "truncated icosahedral graph",
+   "aliases": [
+    "truncated icosahedron",
+    "60-fullerene",
+    "truncated icosahedron graph"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fullerene graph",
+   "aliases": [
+    "26-fullerene graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "web graph",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Young–Fibonacci graph",
+   "aliases": [
+    "Young–Fibonacci lattice"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nut graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "binary search tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "red-black tree",
+   "aliases": [
+    "rb tree"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AVL tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "B+ tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "B-tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "radix tree",
+   "aliases": [
+    "generic radix tree"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Merkle tree",
+   "aliases": [
+    "hash tree"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "interval tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "expression tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "maple tree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oriented graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "star topology",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ring topology",
+   "aliases": [
+    "ring network"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "mesh network",
+   "aliases": [
+    "mesh topology"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bus topology",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "homogeneous graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "multipartite graph",
+   "aliases": [
+    "k-partite graph"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "toroidal graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dense graph",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ordered graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rooted graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "skew-symmetric graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Laves graph",
+   "aliases": [
+    "diamond cubic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bond graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "code property graph",
    "aliases": [],
    "judge": "heisenbug"
   },
@@ -1640,10 +1822,101 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Bratteli diagram",
+   "name": "transpose graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Archimedean graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "McKay–Miller–Širáň graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Petersen family",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Heawood family",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tutte–Coxeter graph",
+   "aliases": [
+    "Tutte eight-cage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Robertson–Wegner graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "truncated tetrahedron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "truncated cube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "truncated octahedron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "truncated dodecahedron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gear graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "helm graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "triangle graph",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "nested triangles graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Coates graph",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low"
+  },
+  {
+   "name": "abstract syntax tree",
+   "aliases": [
+    "syntax tree"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "trie",
+   "aliases": [
+    "prefix tree"
+   ],
+   "judge": "leak"
   },
   {
    "name": "quiver",
@@ -1651,72 +1924,37 @@
    "judge": "race"
   },
   {
-   "name": "LFR benchmark graph",
-   "aliases": [
-    "Lancichinetti–Fortunato–Radicchi benchmark"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Bianconi–Barabási model",
-   "aliases": [
-    "fitness model"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "configuration model",
-   "aliases": [
-    "configuration graph"
-   ],
+   "name": "knowledge graph",
+   "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "maximum-entropy random graph model",
+   "name": "constraint graph",
    "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low"
-  },
-  {
-   "name": "Hanan grid",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "flip graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Young–Fibonacci lattice",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low"
-  },
-  {
-   "name": "hierarchical navigable small world",
-   "aliases": [
-    "HNSW graph"
-   ],
    "judge": "race"
   },
   {
-   "name": "Bivariegated graph",
+   "name": "forest",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bipartite double cover",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "nut graph",
+   "name": "Shannon multigraph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "overfull graph",
+   "name": "locally linear graph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "well-colored graph",
+   "name": "common graph",
    "aliases": [],
    "judge": "heisenbug"
   },
@@ -1724,11 +1962,110 @@
    "name": "word-representable graph",
    "aliases": [],
    "judge": "heisenbug"
+  },
+  {
+   "name": "bisplit graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "indifference graph",
+   "aliases": [
+    "unit interval graph"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "line perfect graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bivariegated graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "map graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "leaf power",
+   "aliases": [
+    "leaf power graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cartesian product of graphs",
+   "aliases": [
+    "Cartesian product",
+    "graph Cartesian product"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "medial graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dual graph",
+   "aliases": [
+    "planar dual"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "contact graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "forcing graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bound graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "flip graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ancestral graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "graph of a polytope",
+   "aliases": [
+    "polytope graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tree topology",
+   "aliases": [
+    "tree network"
+   ],
+   "judge": "leak"
   }
  ],
  "_samename": {
   "folded": {},
-  "joined": [],
+  "joined": [
+   "Harries graph ← Harris graph",
+   "Harries–Wong graph ← Wong graph",
+   "Hoffman graph ← Hofman graph"
+  ],
   "decisions": [
    {
     "a": "tree",
@@ -1753,6 +2090,27 @@
    },
    {
     "a": "tree",
+    "b": "dominator tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "random tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "random recursive tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
     "b": "fat tree",
     "score": 1.0,
     "vetted": "different",
@@ -1760,37 +2118,16 @@
    },
    {
     "a": "tree",
-    "b": "dominator tree",
-    "score": 1.0,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "tree",
-    "b": "syntax tree",
-    "score": 1.01,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "tree",
-    "b": "trie",
-    "score": 1.01,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "tree",
-    "b": "game tree",
-    "score": 1.01,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "tree",
-    "b": "Turán graph",
-    "score": 0.59,
+    "b": "asteroidal triple-free graph",
+    "score": 0.56,
     "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "arborescence",
+    "score": 1.03,
+    "vetted": "different",
     "same": false
    },
    {
@@ -1802,30 +2139,107 @@
    },
    {
     "a": "tree",
-    "b": "Trémaux tree",
-    "score": 1.04,
+    "b": "lobster",
+    "score": 1.0,
     "vetted": "different",
     "same": false
    },
    {
     "a": "tree",
     "b": "k-tree",
-    "score": 0.99,
+    "score": 0.98,
     "vetted": null,
     "same": false
    },
    {
     "a": "tree",
-    "b": "Reeb graph",
-    "score": 0.88,
+    "b": "partial k-tree",
+    "score": 0.96,
     "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "starlike tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "m-ary tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "unrooted binary tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Steiner tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Trémaux tree",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "game tree",
+    "score": 1.0,
+    "vetted": "different",
     "same": false
    },
    {
     "a": "tree",
     "b": "Bethe lattice",
-    "score": 1.09,
+    "score": 1.14,
     "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Reeb graph",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "trellis graph",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Turán graph",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Dürer graph",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Tietze's graph",
+    "score": 0.34,
+    "vetted": null,
     "same": false
    },
    {
@@ -1851,13 +2265,6 @@
    },
    {
     "a": "tree",
-    "b": "B-tree",
-    "score": 0.91,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "tree",
     "b": "B+ tree",
     "score": 0.99,
     "vetted": null,
@@ -1865,100 +2272,65 @@
    },
    {
     "a": "tree",
-    "b": "Merkle tree",
-    "score": 1.01,
-    "vetted": "different",
+    "b": "B-tree",
+    "score": 0.94,
+    "vetted": null,
     "same": false
    },
    {
     "a": "tree",
-    "b": "interval tree",
+    "b": "radix tree",
     "score": 0.98,
     "vetted": null,
     "same": false
    },
    {
     "a": "tree",
-    "b": "maple tree",
-    "score": 0.69,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "tree",
-    "b": "expression tree",
-    "score": 1.04,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "tree",
-    "b": "ring topology",
-    "score": 0.7,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "tree",
-    "b": "Steiner tree",
+    "b": "Merkle tree",
     "score": 1.02,
     "vetted": "different",
     "same": false
    },
    {
     "a": "tree",
-    "b": "random recursive tree",
-    "score": 1.0,
+    "b": "interval tree",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "expression tree",
+    "score": 1.02,
     "vetted": "different",
     "same": false
    },
    {
     "a": "tree",
-    "b": "random tree",
+    "b": "maple tree",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "abstract syntax tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "trie",
     "score": 1.01,
     "vetted": "different",
     "same": false
    },
    {
     "a": "tree",
-    "b": "Dürer graph",
-    "score": 0.52,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "tree",
-    "b": "Tietze's graph",
-    "score": 0.43,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "tree",
-    "b": "asteroidal triple-free graph",
-    "score": 0.34,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "tree",
-    "b": "partial k-tree",
-    "score": 0.95,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "tree",
-    "b": "starlike tree",
-    "score": 1.01,
+    "b": "tree topology",
+    "score": 1.85,
     "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "complete graph",
-    "b": "cycle graph",
-    "score": 0.84,
-    "vetted": null,
     "same": false
    },
    {
@@ -1970,85 +2342,71 @@
    },
    {
     "a": "complete graph",
-    "b": "line graph",
-    "score": 0.7,
+    "b": "complement graph",
+    "score": 0.87,
     "vetted": null,
     "same": false
    },
    {
     "a": "complete graph",
     "b": "Coxeter graph",
-    "score": 0.2,
+    "score": 0.18,
     "vetted": null,
     "same": false
    },
    {
     "a": "complete graph",
-    "b": "queen's graph",
-    "score": 0.36,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "complete graph",
-    "b": "cluster graph",
-    "score": 0.84,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "complete graph",
-    "b": "complement graph",
-    "score": 0.85,
+    "b": "Coates graph",
+    "score": 0.08,
     "vetted": null,
     "same": false
    },
    {
     "a": "cycle graph",
     "b": "directed acyclic graph",
-    "score": 0.66,
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cycle graph",
+    "b": "Clos network",
+    "score": 0.19,
     "vetted": null,
     "same": false
    },
    {
     "a": "cycle graph",
     "b": "Cayley graph",
-    "score": 0.74,
+    "score": 0.77,
     "vetted": null,
     "same": false
    },
    {
     "a": "cycle graph",
     "b": "circle graph",
-    "score": 0.81,
+    "score": 0.82,
     "vetted": null,
     "same": false
    },
    {
     "a": "cycle graph",
     "b": "pancyclic graph",
-    "score": 0.89,
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cycle graph",
+    "b": "citation graph",
+    "score": 0.23,
     "vetted": null,
     "same": false
    },
    {
     "a": "cycle graph",
     "b": "Holt graph",
-    "score": 0.15,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "bipartite graph",
-    "b": "grid graph",
-    "score": 0.9,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "bipartite graph",
-    "b": "directed graph",
-    "score": 0.83,
+    "score": 0.13,
     "vetted": null,
     "same": false
    },
@@ -2057,83 +2415,6 @@
     "b": "complete bipartite graph",
     "score": 1.0,
     "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "bipartite graph",
-    "b": "cubic graph",
-    "score": 0.76,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "bipartite graph",
-    "b": "line graph",
-    "score": 0.8,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "bipartite graph",
-    "b": "multipartite graph",
-    "score": 1.0,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "bipartite graph",
-    "b": "butterfly graph",
-    "score": 0.33,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "bipartite graph",
-    "b": "Bull graph",
-    "score": 0.47,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "bipartite graph",
-    "b": "king's graph",
-    "score": 0.37,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "bipartite graph",
-    "b": "book graph",
-    "score": 0.47,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "bipartite graph",
-    "b": "gain graph",
-    "score": 0.6,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "bipartite graph",
-    "b": "Reeb graph",
-    "score": 0.23,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "bipartite graph",
-    "b": "bishop's graph",
-    "score": 0.53,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "bipartite graph",
-    "b": "bond graph",
-    "score": 0.29,
-    "vetted": null,
     "same": false
    },
    {
@@ -2152,22 +2433,36 @@
    },
    {
     "a": "bipartite graph",
+    "b": "quasi-bipartite graph",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "bipartite graph",
     "b": "parity graph",
-    "score": 0.74,
+    "score": 0.69,
     "vetted": null,
     "same": false
    },
    {
     "a": "bipartite graph",
-    "b": "flip graph",
-    "score": 0.32,
-    "vetted": null,
+    "b": "multipartite graph",
+    "score": 1.0,
+    "vetted": "different",
     "same": false
    },
    {
     "a": "bipartite graph",
-    "b": "Bivariegated graph",
-    "score": 0.95,
+    "b": "bisplit graph",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "bipartite graph",
+    "b": "bivariegated graph",
+    "score": 0.88,
     "vetted": null,
     "same": false
    },
@@ -2181,42 +2476,140 @@
    {
     "a": "directed acyclic graph",
     "b": "pancyclic graph",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "directed graph",
+    "b": "grid graph",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "directed graph",
+    "b": "line graph",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "directed graph",
+    "b": "median graph",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "directed graph",
+    "b": "biconnected graph",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "directed graph",
+    "b": "bidirected graph",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "directed graph",
+    "b": "gain graph",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "directed graph",
+    "b": "Rado graph",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "directed graph",
+    "b": "dipole graph",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "directed graph",
+    "b": "odd graph",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "directed graph",
+    "b": "Dyck graph",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "directed graph",
+    "b": "Dürer graph",
     "score": 0.53,
     "vetted": null,
     "same": false
    },
    {
-    "a": "planar graph",
-    "b": "expander graph",
-    "score": 0.65,
+    "a": "directed graph",
+    "b": "Dejter graph",
+    "score": 0.34,
     "vetted": null,
     "same": false
    },
    {
-    "a": "planar graph",
-    "b": "Nauru graph",
-    "score": 0.78,
+    "a": "directed graph",
+    "b": "Tietze's graph",
+    "score": 0.47,
     "vetted": null,
     "same": false
    },
    {
-    "a": "planar graph",
-    "b": "Laman graph",
-    "score": 0.69,
+    "a": "directed graph",
+    "b": "oriented graph",
+    "score": 1.31,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "directed graph",
+    "b": "rooted graph",
+    "score": 0.89,
     "vetted": null,
     "same": false
    },
    {
-    "a": "planar graph",
-    "b": "pancake graph",
-    "score": 0.27,
+    "a": "directed graph",
+    "b": "bond graph",
+    "score": 0.61,
     "vetted": null,
     "same": false
    },
    {
-    "a": "planar graph",
-    "b": "snark",
-    "score": 0.7,
+    "a": "directed graph",
+    "b": "medial graph",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "directed graph",
+    "b": "dual graph",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "directed graph",
+    "b": "flip graph",
+    "score": 0.53,
     "vetted": null,
     "same": false
    },
@@ -2228,136 +2621,178 @@
     "same": false
    },
    {
-    "a": "hypercube graph",
-    "b": "hypergraph",
-    "score": 0.74,
+    "a": "planar graph",
+    "b": "Laman graph",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "planar graph",
+    "b": "snark",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "planar graph",
+    "b": "expander graph",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "planar graph",
+    "b": "pancake graph",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "planar graph",
+    "b": "Nauru graph",
+    "score": 0.76,
     "vetted": null,
     "same": false
    },
    {
     "a": "hypercube graph",
-    "b": "folded cube graph",
-    "score": 1.0,
-    "vetted": "different",
+    "b": "hypergraph",
+    "score": 0.71,
+    "vetted": null,
     "same": false
    },
    {
     "a": "hypercube graph",
     "b": "halved cube graph",
-    "score": 1.0,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "star graph",
-    "b": "Turán graph",
-    "score": 0.45,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "star graph",
-    "b": "snark",
-    "score": 0.25,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "star graph",
-    "b": "cluster graph",
-    "score": 0.55,
+    "score": 0.99,
     "vetted": null,
     "same": false
    },
    {
     "a": "star graph",
     "b": "Tanner graph",
-    "score": 0.28,
+    "score": 0.3,
     "vetted": null,
     "same": false
    },
    {
     "a": "star graph",
-    "b": "ring topology",
-    "score": 0.72,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "star graph",
-    "b": "bus topology",
-    "score": 0.78,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "star graph",
-    "b": "Foster graph",
-    "score": 0.15,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "star graph",
-    "b": "double-star snark",
+    "b": "cluster graph",
     "score": 0.73,
     "vetted": null,
     "same": false
    },
    {
     "a": "star graph",
+    "b": "string graph",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "star graph",
+    "b": "snark",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "star graph",
     "b": "starlike tree",
-    "score": 1.04,
+    "score": 1.02,
     "vetted": "different",
     "same": false
    },
    {
-    "a": "grid graph",
-    "b": "directed graph",
-    "score": 0.56,
+    "a": "star graph",
+    "b": "collaboration graph",
+    "score": 0.34,
     "vetted": null,
     "same": false
    },
    {
-    "a": "grid graph",
-    "b": "line graph",
-    "score": 0.65,
+    "a": "star graph",
+    "b": "Turán graph",
+    "score": 0.76,
     "vetted": null,
     "same": false
    },
    {
-    "a": "grid graph",
-    "b": "Gray graph",
-    "score": 0.09,
+    "a": "star graph",
+    "b": "Foster graph",
+    "score": 0.12,
     "vetted": null,
     "same": false
    },
    {
-    "a": "grid graph",
-    "b": "Rado graph",
-    "score": 0.26,
+    "a": "star graph",
+    "b": "Double-star snark",
+    "score": 0.64,
     "vetted": null,
     "same": false
    },
    {
-    "a": "grid graph",
-    "b": "gain graph",
-    "score": 0.26,
+    "a": "star graph",
+    "b": "star topology",
+    "score": 1.79,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "star graph",
+    "b": "gear graph",
+    "score": 0.82,
     "vetted": null,
     "same": false
    },
    {
     "a": "grid graph",
     "b": "quartic graph",
-    "score": 0.69,
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grid graph",
+    "b": "line graph",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grid graph",
+    "b": "gain graph",
+    "score": 0.17,
     "vetted": null,
     "same": false
    },
    {
     "a": "grid graph",
     "b": "Hanan grid",
-    "score": 1.0,
+    "score": 1.03,
     "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "grid graph",
+    "b": "Rado graph",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grid graph",
+    "b": "Gray graph",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grid graph",
+    "b": "gear graph",
+    "score": 0.38,
+    "vetted": null,
     "same": false
    },
    {
@@ -2370,120 +2805,15 @@
    {
     "a": "Petersen graph",
     "b": "Dejter graph",
-    "score": 1.17,
+    "score": 1.03,
     "vetted": "different",
     "same": false
    },
    {
-    "a": "directed graph",
-    "b": "line graph",
-    "score": 0.67,
+    "a": "path graph",
+    "b": "parity graph",
+    "score": 0.17,
     "vetted": null,
-    "same": false
-   },
-   {
-    "a": "directed graph",
-    "b": "Dyck graph",
-    "score": 0.46,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "directed graph",
-    "b": "Rado graph",
-    "score": 0.69,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "directed graph",
-    "b": "king's graph",
-    "score": 0.6,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "directed graph",
-    "b": "gain graph",
-    "score": 0.67,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "directed graph",
-    "b": "oriented graph",
-    "score": 1.3,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "directed graph",
-    "b": "bond graph",
-    "score": 0.62,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "directed graph",
-    "b": "Dürer graph",
-    "score": 0.52,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "directed graph",
-    "b": "Tietze's graph",
-    "score": 0.47,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "directed graph",
-    "b": "Dejter graph",
-    "score": 0.36,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "directed graph",
-    "b": "odd graph",
-    "score": 0.51,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "directed graph",
-    "b": "medial graph",
-    "score": 0.54,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "directed graph",
-    "b": "median graph",
-    "score": 0.64,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "directed graph",
-    "b": "bidirected graph",
-    "score": 0.97,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "directed graph",
-    "b": "flip graph",
-    "score": 0.5,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "binary tree",
-    "b": "binary search tree",
-    "score": 1.0,
-    "vetted": "different",
     "same": false
    },
    {
@@ -2494,30 +2824,58 @@
     "same": false
    },
    {
-    "a": "path graph",
-    "b": "parity graph",
-    "score": 0.15,
+    "a": "wheel graph",
+    "b": "Perkel graph",
+    "score": 0.12,
     "vetted": null,
     "same": false
    },
    {
     "a": "wheel graph",
     "b": "Herschel graph",
-    "score": 0.16,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "wheel graph",
-    "b": "Perkel graph",
-    "score": 0.14,
+    "score": 0.19,
     "vetted": null,
     "same": false
    },
    {
     "a": "wheel graph",
     "b": "Wells graph",
-    "score": 0.21,
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "wheel graph",
+    "b": "web graph",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "wheel graph",
+    "b": "helm graph",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "complete bipartite graph",
+    "b": "chordal bipartite graph",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "complete bipartite graph",
+    "b": "convex bipartite graph",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "complete bipartite graph",
+    "b": "quasi-bipartite graph",
+    "score": 0.94,
     "vetted": null,
     "same": false
    },
@@ -2530,21 +2888,42 @@
    },
    {
     "a": "complete bipartite graph",
-    "b": "chordal bipartite graph",
+    "b": "bisplit graph",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "m-ary tree",
     "score": 1.0,
     "vetted": "different",
     "same": false
    },
    {
-    "a": "complete bipartite graph",
-    "b": "convex bipartite graph",
+    "a": "binary tree",
+    "b": "unrooted binary tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "binary search tree",
     "score": 0.99,
     "vetted": null,
     "same": false
    },
    {
-    "a": "forest",
-    "b": "linear forest",
+    "a": "multigraph",
+    "b": "Shannon multigraph",
+    "score": 1.3,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "regular graph",
+    "b": "random regular graph",
     "score": 1.0,
     "vetted": "different",
     "same": false
@@ -2565,29 +2944,8 @@
    },
    {
     "a": "regular graph",
-    "b": "molecular graph",
-    "score": 0.75,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "regular graph",
-    "b": "random regular graph",
-    "score": 1.0,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "regular graph",
-    "b": "Dürer graph",
-    "score": 0.79,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "regular graph",
     "b": "modular graph",
-    "score": 0.64,
+    "score": 0.7,
     "vetted": null,
     "same": false
    },
@@ -2606,6 +2964,34 @@
     "same": false
    },
    {
+    "a": "regular graph",
+    "b": "highly irregular graph",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "regular graph",
+    "b": "molecular graph",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "regular graph",
+    "b": "Dürer graph",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "regular graph",
+    "b": "gear graph",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
     "a": "cubic graph",
     "b": "tournament",
     "score": 0.3,
@@ -2614,120 +3000,484 @@
    },
    {
     "a": "cubic graph",
-    "b": "Turán graph",
-    "score": 0.24,
+    "b": "circle graph",
+    "score": 0.35,
     "vetted": null,
     "same": false
    },
    {
     "a": "cubic graph",
-    "b": "circle graph",
-    "score": 0.38,
+    "b": "triangle graph",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "null graph",
+    "b": "call graph",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "null graph",
+    "b": "parity graph",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "null graph",
+    "b": "bull graph",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "null graph",
+    "b": "Nut graph",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "null graph",
+    "b": "map graph",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "null graph",
+    "b": "dual graph",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "call graph",
+    "b": "Cayley graph",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "call graph",
+    "b": "chordal graph",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "call graph",
+    "b": "tadpole graph",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "call graph",
+    "b": "cage",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "call graph",
+    "b": "half graph",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "call graph",
+    "b": "Chvátal graph",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "call graph",
+    "b": "Schläfli graph",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "call graph",
+    "b": "bull graph",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "call graph",
+    "b": "dual graph",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "control-flow graph",
+    "b": "signal-flow graph",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "control-flow graph",
+    "b": "claw-free graph",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "control-flow graph",
+    "b": "flip graph",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "wait-for graph",
+    "b": "factor graph",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "wait-for graph",
+    "b": "asteroidal triple-free graph",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "wait-for graph",
+    "b": "Walther graph",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "factor graph",
+    "b": "torus graph",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "factor graph",
+    "b": "factor-critical graph",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tanner graph",
+    "b": "expander graph",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tanner graph",
+    "b": "Wagner graph",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tanner graph",
+    "b": "triangle graph",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "implication graph",
+    "b": "citation graph",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tournament",
+    "b": "Turán graph",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kautz graph",
+    "b": "Nut graph",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Erdős–Rényi graph",
+    "b": "random geometric graph",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Erdős–Rényi graph",
+    "b": "random regular graph",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Erdős–Rényi graph",
+    "b": "Rado graph",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Erdős–Rényi graph",
+    "b": "Hanoi graph",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Barabási–Albert graph",
+    "b": "Bianconi–Barabási model",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "scale-free network",
+    "b": "claw-free graph",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "scale-free network",
+    "b": "asteroidal triple-free graph",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "scale-free network",
+    "b": "triangle-free graph",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "random geometric graph",
+    "b": "random regular graph",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "random geometric graph",
+    "b": "Rado graph",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "random regular graph",
+    "b": "distance-regular graph",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "random regular graph",
+    "b": "strongly regular graph",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "random regular graph",
+    "b": "walk-regular graph",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "random regular graph",
+    "b": "biregular graph",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "random regular graph",
+    "b": "Rado graph",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "random tree",
+    "b": "random recursive tree",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "configuration model",
+    "b": "citation graph",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "butterfly graph",
+    "b": "Tutte graph",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beneš network",
+    "b": "tree topology",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "torus graph",
+    "b": "cactus graph",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "torus graph",
+    "b": "two-graph",
+    "score": 0.12,
     "vetted": null,
     "same": false
    },
    {
     "a": "line graph",
     "b": "Halin graph",
-    "score": 0.48,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "line graph",
-    "b": "king's graph",
-    "score": 0.59,
+    "score": 0.52,
     "vetted": null,
     "same": false
    },
    {
     "a": "line graph",
     "b": "signed graph",
-    "score": 0.69,
+    "score": 0.67,
     "vetted": null,
     "same": false
    },
    {
     "a": "line graph",
     "b": "gain graph",
-    "score": 0.59,
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "line graph",
+    "b": "Klein graph",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "line graph",
+    "b": "line perfect graph",
+    "score": 0.96,
     "vetted": null,
     "same": false
    },
    {
     "a": "line graph",
     "b": "flip graph",
-    "score": 0.52,
+    "score": 0.48,
     "vetted": null,
     "same": false
    },
    {
-    "a": "Erdős–Rényi model",
-    "b": "random geometric graph",
-    "score": 0.9,
+    "a": "Cayley graph",
+    "b": "Paley graph",
+    "score": 0.63,
     "vetted": null,
     "same": false
    },
    {
-    "a": "Erdős–Rényi model",
-    "b": "Turán graph",
-    "score": 0.36,
+    "a": "Cayley graph",
+    "b": "cage",
+    "score": 0.81,
     "vetted": null,
     "same": false
    },
    {
-    "a": "Erdős–Rényi model",
-    "b": "Rado graph",
-    "score": 0.89,
+    "a": "Cayley graph",
+    "b": "Holt graph",
+    "score": 0.54,
     "vetted": null,
     "same": false
    },
    {
-    "a": "Erdős–Rényi model",
-    "b": "Hanoi graph",
-    "score": 0.05,
+    "a": "Johnson graph",
+    "b": "Henson graph",
+    "score": 0.23,
     "vetted": null,
     "same": false
    },
    {
-    "a": "Erdős–Rényi model",
-    "b": "random regular graph",
-    "score": 0.93,
+    "a": "Hamming graph",
+    "b": "Halin graph",
+    "score": 0.29,
     "vetted": null,
     "same": false
    },
    {
-    "a": "Erdős–Rényi model",
-    "b": "maximum-entropy random graph model",
-    "score": 1.55,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "chordal graph",
-    "b": "call graph",
-    "score": 0.17,
+    "a": "Hamming graph",
+    "b": "gain graph",
+    "score": 0.29,
     "vetted": null,
     "same": false
    },
    {
-    "a": "chordal graph",
-    "b": "Chvátal graph",
+    "a": "Hamming graph",
+    "b": "commuting graph",
     "score": 0.24,
     "vetted": null,
     "same": false
    },
    {
-    "a": "chordal graph",
-    "b": "triangle-free graph",
-    "score": 0.75,
+    "a": "Kronecker graph",
+    "b": "Kneser graph",
+    "score": 0.31,
     "vetted": null,
     "same": false
    },
    {
-    "a": "chordal graph",
-    "b": "Holt graph",
-    "score": 0.09,
+    "a": "Mycielskian",
+    "b": "Meyniel graph",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "complement graph",
+    "b": "self-complementary graph",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "complement graph",
+    "b": "common graph",
+    "score": 0.44,
     "vetted": null,
     "same": false
    },
@@ -2754,295 +3504,64 @@
    },
    {
     "a": "chordal graph",
-    "b": "toroidal graph",
-    "score": 0.45,
+    "b": "half graph",
+    "score": 0.56,
     "vetted": null,
     "same": false
    },
    {
-    "a": "tournament",
-    "b": "Turán graph",
-    "score": 0.48,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "call graph",
-    "b": "Cayley graph",
-    "score": 0.13,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "call graph",
-    "b": "cograph",
-    "score": 0.15,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "call graph",
+    "a": "chordal graph",
     "b": "Chvátal graph",
-    "score": 0.03,
+    "score": 0.39,
     "vetted": null,
     "same": false
    },
    {
-    "a": "call graph",
-    "b": "Schläfli graph",
-    "score": 0.03,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "call graph",
-    "b": "Bull graph",
-    "score": 0.07,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "call graph",
-    "b": "tadpole graph",
-    "score": 0.09,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "call graph",
-    "b": "cage graph",
-    "score": 0.13,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "call graph",
-    "b": "null graph",
-    "score": 0.11,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "control flow graph",
-    "b": "cograph",
-    "score": 0.18,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "control flow graph",
-    "b": "signal-flow graph",
-    "score": 0.94,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "control flow graph",
-    "b": "flip graph",
-    "score": 0.22,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "dependency graph",
-    "b": "program dependence graph",
-    "score": 1.23,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "dependency graph",
-    "b": "data dependence graph",
-    "score": 1.47,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "scale-free network",
-    "b": "claw-free graph",
-    "score": 0.37,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "scale-free network",
-    "b": "triangle-free graph",
-    "score": 0.42,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "scale-free network",
-    "b": "asteroidal triple-free graph",
-    "score": 0.05,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "scale-free network",
-    "b": "Bianconi–Barabási model",
-    "score": 0.98,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "random geometric graph",
-    "b": "Rado graph",
-    "score": 0.35,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "random geometric graph",
-    "b": "random regular graph",
-    "score": 0.9,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Cayley graph",
-    "b": "Paley graph",
-    "score": 0.76,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Cayley graph",
-    "b": "cage graph",
-    "score": 0.67,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Cayley graph",
+    "a": "chordal graph",
     "b": "Holt graph",
-    "score": 0.57,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Kneser graph",
-    "b": "king's graph",
-    "score": 0.24,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Kneser graph",
-    "b": "Kronecker graph",
-    "score": 0.26,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Hamming graph",
-    "b": "Halin graph",
-    "score": 0.28,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Hamming graph",
-    "b": "king's graph",
-    "score": 0.58,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Hamming graph",
-    "b": "gain graph",
-    "score": 0.35,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Hamming graph",
-    "b": "commuting graph",
-    "score": 0.17,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Johnson graph",
-    "b": "Henson graph",
-    "score": 0.22,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Johnson graph",
-    "b": "hierarchical navigable small world",
-    "score": 0.07,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Turán graph",
-    "b": "fan graph",
-    "score": 0.34,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Turán graph",
-    "b": "Tanner graph",
     "score": 0.13,
     "vetted": null,
     "same": false
    },
    {
-    "a": "Turán graph",
-    "b": "Eulerian graph",
-    "score": 0.26,
+    "a": "chordal graph",
+    "b": "toroidal graph",
+    "score": 0.39,
     "vetted": null,
     "same": false
    },
    {
-    "a": "Turán graph",
-    "b": "transpose graph",
-    "score": 0.24,
+    "a": "chordal graph",
+    "b": "dual graph",
+    "score": 0.51,
     "vetted": null,
     "same": false
    },
    {
-    "a": "circulant graph",
-    "b": "circle graph",
-    "score": 0.53,
+    "a": "interval graph",
+    "b": "integral graph",
+    "score": 0.31,
     "vetted": null,
     "same": false
    },
    {
-    "a": "circulant graph",
-    "b": "circular-arc graph",
-    "score": 0.63,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "multipartite graph",
-    "b": "Krackhardt kite graph",
-    "score": 0.55,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "multipartite graph",
-    "b": "Tietze's graph",
-    "score": 0.34,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "multipartite graph",
-    "b": "parity graph",
-    "score": 0.48,
-    "vetted": null,
+    "a": "interval graph",
+    "b": "indifference graph",
+    "score": 1.88,
+    "vetted": "different",
     "same": false
    },
    {
     "a": "comparability graph",
     "b": "parity graph",
     "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "permutation graph",
+    "b": "citation graph",
+    "score": 0.31,
     "vetted": null,
     "same": false
    },
@@ -3056,854 +3575,140 @@
    {
     "a": "perfect graph",
     "b": "Perkel graph",
-    "score": 0.24,
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "perfect graph",
+    "b": "line perfect graph",
+    "score": 0.98,
     "vetted": null,
     "same": false
    },
    {
     "a": "split graph",
     "b": "parity graph",
-    "score": 0.56,
+    "score": 0.62,
     "vetted": null,
     "same": false
    },
    {
-    "a": "permutation graph",
-    "b": "citation graph",
-    "score": 0.3,
-    "vetted": null,
+    "a": "split graph",
+    "b": "bisplit graph",
+    "score": 1.2,
+    "vetted": "different",
     "same": false
    },
    {
-    "a": "cograph",
-    "b": "Dyck graph",
-    "score": 0.15,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cograph",
-    "b": "Rado graph",
-    "score": 0.25,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cograph",
-    "b": "rook's graph",
+    "a": "circle graph",
+    "b": "critical graph",
     "score": 0.21,
     "vetted": null,
     "same": false
    },
    {
-    "a": "cograph",
-    "b": "book graph",
-    "score": 0.18,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cograph",
-    "b": "crown graph",
-    "score": 0.33,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cograph",
-    "b": "cage graph",
-    "score": 0.23,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cograph",
-    "b": "factor graph",
-    "score": 0.31,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cograph",
-    "b": "complement graph",
-    "score": 0.93,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cograph",
-    "b": "bond graph",
-    "score": 0.13,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cograph",
-    "b": "Holt graph",
-    "score": 0.1,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cograph",
-    "b": "odd graph",
-    "score": 0.26,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cograph",
-    "b": "two-graph",
-    "score": 0.63,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cograph",
-    "b": "cop-win graph",
-    "score": 0.6,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Kautz graph",
-    "b": "nut graph",
-    "score": 0.12,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Paley graph",
-    "b": "parity graph",
-    "score": 0.2,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Grötzsch graph",
-    "b": "Gewirtz graph",
-    "score": 0.2,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "butterfly graph",
-    "b": "Tutte graph",
-    "score": 0.11,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "expander graph",
-    "b": "ladder graph",
-    "score": 0.35,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "expander graph",
-    "b": "Wagner graph",
-    "score": 0.63,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "expander graph",
-    "b": "Tanner graph",
-    "score": 0.78,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Ramanujan graph",
-    "b": "Laman graph",
-    "score": 0.28,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Ramanujan graph",
-    "b": "Grassmann graph",
-    "score": 0.34,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "ladder graph",
-    "b": "Dürer graph",
-    "score": 0.45,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "ladder graph",
-    "b": "Laves graph",
-    "score": 0.13,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "prism graph",
-    "b": "antiprism graph",
-    "score": 0.99,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "prism graph",
-    "b": "parity graph",
-    "score": 0.14,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Chvátal graph",
-    "b": "Schläfli graph",
-    "score": 0.15,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Chvátal graph",
-    "b": "Halin graph",
-    "score": 0.19,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Coxeter graph",
-    "b": "cluster graph",
-    "score": 0.14,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Coxeter graph",
-    "b": "Foster graph",
-    "score": 0.69,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Coxeter graph",
-    "b": "Dejter graph",
-    "score": 1.31,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Coxeter graph",
-    "b": "Tutte–Coxeter graph",
-    "score": 1.91,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Tutte graph",
-    "b": "Tietze's graph",
-    "score": 1.31,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Tutte graph",
-    "b": "Tutte–Coxeter graph",
-    "score": 1.29,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Tutte graph",
-    "b": "nut graph",
-    "score": 0.59,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Wagner graph",
-    "b": "cage graph",
-    "score": 0.67,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Wagner graph",
-    "b": "Tanner graph",
-    "score": 0.23,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Wagner graph",
-    "b": "Walther graph",
-    "score": 0.84,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "McGee graph",
-    "b": "cage graph",
-    "score": 0.91,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Franklin graph",
-    "b": "Halin graph",
-    "score": 0.24,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Franklin graph",
-    "b": "fan graph",
-    "score": 0.28,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Franklin graph",
-    "b": "Frankl–Rödl graph",
-    "score": 0.45,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Gray graph",
-    "b": "Rado graph",
-    "score": 0.15,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Gray graph",
-    "b": "gain graph",
-    "score": 0.28,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Folkman graph",
-    "b": "Laman graph",
-    "score": 0.2,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Folkman graph",
-    "b": "fan graph",
-    "score": 0.31,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Schläfli graph",
-    "b": "Halin graph",
-    "score": 0.12,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Schläfli graph",
-    "b": "flip graph",
-    "score": 0.14,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Gosset graph",
-    "b": "geodetic graph",
-    "score": 0.21,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Nauru graph",
-    "b": "snark",
-    "score": 0.97,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Nauru graph",
-    "b": "nut graph",
-    "score": 0.43,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Herschel graph",
-    "b": "Perkel graph",
-    "score": 0.54,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Bull graph",
-    "b": "tadpole graph",
-    "score": 0.68,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Bull graph",
-    "b": "null graph",
-    "score": 0.12,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Diamond graph",
-    "b": "bond graph",
-    "score": 0.21,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Diamond graph",
-    "b": "Cameron graph",
-    "score": 0.12,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Diamond graph",
-    "b": "median graph",
-    "score": 0.72,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Rado graph",
-    "b": "rook's graph",
-    "score": 0.11,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Rado graph",
-    "b": "tadpole graph",
-    "score": 0.08,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Rado graph",
-    "b": "random regular graph",
-    "score": 0.75,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Halin graph",
-    "b": "Hanoi graph",
-    "score": 0.15,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Halin graph",
-    "b": "fan graph",
-    "score": 0.6,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Halin graph",
-    "b": "gain graph",
-    "score": 0.26,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Halin graph",
-    "b": "Hamiltonian graph",
-    "score": 0.38,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Halin graph",
-    "b": "Hall–Janko graph",
-    "score": 0.11,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Laman graph",
-    "b": "fan graph",
-    "score": 0.19,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Laman graph",
-    "b": "Grassmann graph",
-    "score": 0.09,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Laman graph",
-    "b": "median graph",
-    "score": 0.39,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Hanoi graph",
-    "b": "fan graph",
-    "score": 0.17,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Hanoi graph",
-    "b": "Henson graph",
-    "score": 0.04,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Hanoi graph",
-    "b": "Hall–Janko graph",
-    "score": 0.03,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "pancake graph",
-    "b": "cage graph",
-    "score": 0.15,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "rook's graph",
-    "b": "queen's graph",
-    "score": 0.98,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "rook's graph",
-    "b": "king's graph",
-    "score": 0.98,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "rook's graph",
-    "b": "knight's graph",
-    "score": 0.92,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "rook's graph",
-    "b": "book graph",
-    "score": 0.26,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "rook's graph",
-    "b": "bishop's graph",
-    "score": 0.96,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "rook's graph",
-    "b": "Tietze's graph",
-    "score": 0.04,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "queen's graph",
-    "b": "king's graph",
-    "score": 0.98,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "queen's graph",
-    "b": "knight's graph",
-    "score": 0.93,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "queen's graph",
-    "b": "bishop's graph",
-    "score": 0.96,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "queen's graph",
-    "b": "Tietze's graph",
-    "score": 0.05,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "king's graph",
-    "b": "knight's graph",
-    "score": 0.87,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "king's graph",
-    "b": "gain graph",
-    "score": 0.1,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "king's graph",
-    "b": "bishop's graph",
-    "score": 0.93,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "king's graph",
-    "b": "Tietze's graph",
-    "score": 0.04,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "king's graph",
-    "b": "Klein graphs",
-    "score": 0.11,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "knight's graph",
-    "b": "bishop's graph",
-    "score": 0.96,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "knight's graph",
-    "b": "Tietze's graph",
-    "score": 0.06,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "tadpole graph",
-    "b": "transpose graph",
-    "score": 0.18,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "tadpole graph",
-    "b": "Holt graph",
-    "score": 0.13,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "tadpole graph",
-    "b": "apex graph",
-    "score": 0.23,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "book graph",
-    "b": "block graph",
-    "score": 0.35,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "book graph",
-    "b": "bond graph",
-    "score": 0.22,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "fan graph",
-    "b": "gain graph",
-    "score": 0.28,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "fan graph",
-    "b": "F26A graph",
-    "score": 0.86,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "fan graph",
-    "b": "nut graph",
-    "score": 0.35,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "crown graph",
-    "b": "Cameron graph",
-    "score": 0.21,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "crown graph",
-    "b": "cop-win graph",
-    "score": 0.25,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "snark",
-    "b": "Descartes snark",
-    "score": 1.04,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "snark",
-    "b": "Szekeres snark",
-    "score": 1.03,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "snark",
-    "b": "Watkins snark",
-    "score": 1.02,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "snark",
-    "b": "Loupekine snark",
-    "score": 1.02,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "snark",
-    "b": "flower snark",
-    "score": 1.02,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "snark",
-    "b": "double-star snark",
-    "score": 1.01,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "cage graph",
-    "b": "Cameron graph",
-    "score": 0.3,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cage graph",
-    "b": "Balaban 10-cage",
-    "score": 0.99,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cage graph",
-    "b": "Balaban 11-cage",
+    "a": "circle graph",
+    "b": "polygon-circle graph",
     "score": 1.0,
     "vetted": "different",
     "same": false
    },
    {
-    "a": "cage graph",
-    "b": "Tutte 12-cage",
-    "score": 1.0,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "cage graph",
-    "b": "Foster cage",
-    "score": 1.03,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "cage graph",
-    "b": "Chang graphs",
-    "score": 0.26,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cage graph",
-    "b": "apex graph",
-    "score": 0.24,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "cage graph",
-    "b": "voltage graph",
-    "score": 0.35,
+    "a": "circle graph",
+    "b": "circulant graph",
+    "score": 0.46,
     "vetted": null,
     "same": false
    },
    {
     "a": "circular-arc graph",
     "b": "symmetric graph",
-    "score": 0.36,
+    "score": 0.35,
     "vetted": null,
     "same": false
    },
    {
-    "a": "claw-free graph",
-    "b": "triangle-free graph",
-    "score": 0.93,
+    "a": "circular-arc graph",
+    "b": "circulant graph",
+    "score": 0.48,
     "vetted": null,
     "same": false
    },
    {
     "a": "claw-free graph",
     "b": "asteroidal triple-free graph",
-    "score": 0.88,
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "claw-free graph",
+    "b": "triangle-free graph",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cluster graph",
+    "b": "Coxeter graph",
+    "score": 0.08,
     "vetted": null,
     "same": false
    },
    {
     "a": "cluster graph",
     "b": "Foster graph",
-    "score": 0.11,
+    "score": 0.14,
     "vetted": null,
     "same": false
    },
    {
     "a": "cluster graph",
     "b": "Sylvester graph",
-    "score": 0.18,
+    "score": 0.17,
     "vetted": null,
     "same": false
    },
    {
     "a": "cluster graph",
     "b": "Walther graph",
-    "score": 0.29,
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "block graph",
+    "b": "book graph",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cactus graph",
+    "b": "Coates graph",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cactus graph",
+    "b": "contact graph",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "distance-hereditary graph",
+    "b": "distance-regular graph",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "distance-hereditary graph",
+    "b": "distance-transitive graph",
+    "score": 0.83,
     "vetted": null,
     "same": false
    },
@@ -3916,15 +3721,8 @@
    },
    {
     "a": "distance-regular graph",
-    "b": "random regular graph",
-    "score": 0.84,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "distance-regular graph",
-    "b": "distance-hereditary graph",
-    "score": 0.92,
+    "b": "walk-regular graph",
+    "score": 0.99,
     "vetted": null,
     "same": false
    },
@@ -3937,22 +3735,15 @@
    },
    {
     "a": "distance-regular graph",
-    "b": "walk-regular graph",
-    "score": 0.99,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "distance-regular graph",
     "b": "biregular graph",
-    "score": 0.88,
+    "score": 0.9,
     "vetted": null,
     "same": false
    },
    {
     "a": "strongly regular graph",
-    "b": "random regular graph",
-    "score": 0.88,
+    "b": "walk-regular graph",
+    "score": 0.98,
     "vetted": null,
     "same": false
    },
@@ -3965,8 +3756,421 @@
    },
    {
     "a": "strongly regular graph",
-    "b": "walk-regular graph",
-    "score": 0.98,
+    "b": "highly irregular graph",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ptolemaic graph",
+    "b": "tolerance graph",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "trivially perfect graph",
+    "b": "line perfect graph",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "unit disk graph",
+    "b": "indifference graph",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tolerance graph",
+    "b": "conference graph",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "string graph",
+    "b": "king's graph",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "string graph",
+    "b": "Turán graph",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "string graph",
+    "b": "Meringer graph",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "string graph",
+    "b": "triangle graph",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "string graph",
+    "b": "constraint graph",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "string graph",
+    "b": "forcing graph",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "median graph",
+    "b": "Laman graph",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "median graph",
+    "b": "Eulerian graph",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "median graph",
+    "b": "mixed graph",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "median graph",
+    "b": "Klein graph",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "median graph",
+    "b": "diamond graph",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "median graph",
+    "b": "Meredith graph",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "median graph",
+    "b": "Meringer graph",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "median graph",
+    "b": "medial graph",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "modular graph",
+    "b": "molecular graph",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "modular graph",
+    "b": "dual graph",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Halin graph",
+    "b": "Hamiltonian graph",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Halin graph",
+    "b": "gain graph",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Halin graph",
+    "b": "Hanoi graph",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Halin graph",
+    "b": "fan graph",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Halin graph",
+    "b": "half graph",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Halin graph",
+    "b": "Chvátal graph",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Halin graph",
+    "b": "Klein graph",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Halin graph",
+    "b": "Hall–Janko graph",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Halin graph",
+    "b": "Franklin graph",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Halin graph",
+    "b": "Harris graph",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Halin graph",
+    "b": "Hofman graph",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Laman graph",
+    "b": "Ramanujan graph",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Laman graph",
+    "b": "fan graph",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Laman graph",
+    "b": "Grassmann graph",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Laman graph",
+    "b": "Folkman graph",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Laman graph",
+    "b": "Hofman graph",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Laman graph",
+    "b": "map graph",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "apex graph",
+    "b": "tadpole graph",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "apex graph",
+    "b": "cage",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "apex graph",
+    "b": "map graph",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "asteroidal triple-free graph",
+    "b": "triangle-free graph",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "asteroidal triple-free graph",
+    "b": "Reeb graph",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "biconnected graph",
+    "b": "bidirected graph",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hypohamiltonian graph",
+    "b": "subhamiltonian graph",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hypohamiltonian graph",
+    "b": "Hamiltonian graph",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "subhamiltonian graph",
+    "b": "Hamiltonian graph",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "snark",
+    "b": "Nauru graph",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "snark",
+    "b": "Blanuša snarks",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "snark",
+    "b": "Descartes snark",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "snark",
+    "b": "Double-star snark",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "snark",
+    "b": "flower snark",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "snark",
+    "b": "Loupekine snark",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "snark",
+    "b": "Szekeres snark",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "snark",
+    "b": "Watkins snark",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "expander graph",
+    "b": "ladder graph",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "expander graph",
+    "b": "Wagner graph",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ramanujan graph",
+    "b": "Grassmann graph",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cop-win graph",
+    "b": "crown graph",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "geodetic graph",
+    "b": "Gosset graph",
+    "score": 0.34,
     "vetted": null,
     "same": false
    },
@@ -3979,15 +4183,8 @@
    },
    {
     "a": "vertex-transitive graph",
-    "b": "distance-transitive graph",
-    "score": 1.0,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "vertex-transitive graph",
     "b": "symmetric graph",
-    "score": 1.0,
+    "score": 1.01,
     "vetted": "different",
     "same": false
    },
@@ -3999,10 +4196,10 @@
     "same": false
    },
    {
-    "a": "edge-transitive graph",
+    "a": "vertex-transitive graph",
     "b": "distance-transitive graph",
-    "score": 0.99,
-    "vetted": null,
+    "score": 1.0,
+    "vetted": "different",
     "same": false
    },
    {
@@ -4020,443 +4217,9 @@
     "same": false
    },
    {
-    "a": "hypohamiltonian graph",
-    "b": "Hamiltonian graph",
-    "score": 0.97,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "hypohamiltonian graph",
-    "b": "subhamiltonian graph",
-    "score": 0.9,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "k-tree",
-    "b": "red-black tree",
-    "score": 0.33,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "k-tree",
-    "b": "B-tree",
-    "score": 0.19,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "k-tree",
-    "b": "B+ tree",
-    "score": 0.3,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "k-tree",
-    "b": "partial k-tree",
-    "score": 1.0,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Mycielskian",
-    "b": "Meyniel graph",
-    "score": 0.35,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "signed graph",
-    "b": "oriented graph",
-    "score": 0.88,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "signed graph",
-    "b": "mixed graph",
-    "score": 0.95,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "wait-for graph",
-    "b": "Walther graph",
-    "score": 0.13,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "wait-for graph",
-    "b": "asteroidal triple-free graph",
-    "score": 0.09,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "implication graph",
-    "b": "citation graph",
-    "score": 0.58,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "program dependence graph",
-    "b": "data dependence graph",
-    "score": 1.0,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Reeb graph",
-    "b": "Dürer graph",
-    "score": 0.08,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Reeb graph",
-    "b": "asteroidal triple-free graph",
-    "score": 0.02,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "quantum graph",
-    "b": "quartic graph",
-    "score": 0.3,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "citation graph",
-    "b": "configuration model",
-    "score": 0.47,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "zero-divisor graph",
-    "b": "zero-symmetric graph",
-    "score": 0.54,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "bishop's graph",
-    "b": "Tietze's graph",
-    "score": 0.06,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "red-black tree",
-    "b": "B-tree",
-    "score": 0.85,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "red-black tree",
-    "b": "B+ tree",
-    "score": 0.69,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "AVL tree",
-    "b": "maple tree",
-    "score": 0.74,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "B-tree",
-    "b": "B+ tree",
-    "score": 1.0,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "oriented graph",
-    "b": "Tietze's graph",
-    "score": 0.19,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "molecular graph",
-    "b": "modular graph",
-    "score": 0.31,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "complement graph",
-    "b": "self-complementary graph",
-    "score": 0.98,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "triangle-free graph",
-    "b": "asteroidal triple-free graph",
-    "score": 0.67,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Hamiltonian graph",
-    "b": "subhamiltonian graph",
-    "score": 0.99,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Eulerian graph",
-    "b": "median graph",
-    "score": 0.48,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "random recursive tree",
-    "b": "random tree",
-    "score": 1.0,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "random regular graph",
-    "b": "walk-regular graph",
-    "score": 0.83,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "random regular graph",
-    "b": "biregular graph",
-    "score": 0.89,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "bond graph",
-    "b": "odd graph",
-    "score": 0.09,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "and-inverter graph",
-    "b": "Andrásfai graph",
-    "score": 0.06,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "null graph",
-    "b": "parity graph",
-    "score": 0.23,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "null graph",
-    "b": "nut graph",
-    "score": 0.24,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "folded cube graph",
-    "b": "halved cube graph",
-    "score": 0.94,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Henson graph",
-    "b": "hierarchical navigable small world",
-    "score": 0.09,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Dürer graph",
-    "b": "Errera graph",
-    "score": 0.93,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Dürer graph",
-    "b": "Dejter graph",
-    "score": 1.11,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Errera graph",
-    "b": "Meringer graph",
-    "score": 1.4,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Sylvester graph",
-    "b": "Laves graph",
-    "score": 0.7,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Robertson graph",
-    "b": "Robertson–Wegner graph",
-    "score": 1.58,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Harries graph",
-    "b": "Harries–Wong graph",
-    "score": 1.69,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Meredith graph",
-    "b": "medial graph",
-    "score": 0.38,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Meredith graph",
-    "b": "median graph",
-    "score": 0.2,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Meringer graph",
-    "b": "median graph",
-    "score": 0.23,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Holt graph",
-    "b": "voltage graph",
-    "score": 0.43,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "odd graph",
-    "b": "two-graph",
-    "score": 0.46,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "two-graph",
-    "b": "nut graph",
-    "score": 0.3,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "medial graph",
-    "b": "median graph",
-    "score": 0.61,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "medial graph",
-    "b": "Meyniel graph",
-    "score": 0.2,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "medial graph",
-    "b": "mixed graph",
-    "score": 0.62,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "median graph",
-    "b": "mixed graph",
-    "score": 0.59,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "simplex graph",
-    "b": "apex graph",
-    "score": 0.19,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "strongly chordal graph",
-    "b": "dually chordal graph",
-    "score": 1.28,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "strongly chordal graph",
-    "b": "chordal bipartite graph",
-    "score": 0.87,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "dually chordal graph",
-    "b": "chordal bipartite graph",
-    "score": 1.2,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "chordal bipartite graph",
-    "b": "convex bipartite graph",
-    "score": 0.99,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "distance-hereditary graph",
+    "a": "edge-transitive graph",
     "b": "distance-transitive graph",
-    "score": 0.83,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "well-covered graph",
-    "b": "well-colored graph",
-    "score": 0.49,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "distance-transitive graph",
-    "b": "symmetric graph",
-    "score": 0.98,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "distance-transitive graph",
-    "b": "half-transitive graph",
-    "score": 0.88,
+    "score": 0.99,
     "vetted": null,
     "same": false
    },
@@ -4470,56 +4233,1547 @@
    {
     "a": "symmetric graph",
     "b": "half-transitive graph",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "symmetric graph",
+    "b": "zero-symmetric graph",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "symmetric graph",
+    "b": "distance-transitive graph",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "symmetric graph",
+    "b": "asymmetric graph",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "symmetric graph",
+    "b": "skew-symmetric graph",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "semi-symmetric graph",
+    "b": "zero-symmetric graph",
     "score": 0.97,
     "vetted": null,
     "same": false
    },
    {
-    "a": "symmetric graph",
-    "b": "zero-symmetric graph",
-    "score": 1.0,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "symmetric graph",
+    "a": "semi-symmetric graph",
     "b": "asymmetric graph",
-    "score": 0.77,
+    "score": 0.84,
     "vetted": null,
     "same": false
    },
    {
     "a": "semi-symmetric graph",
-    "b": "zero-symmetric graph",
-    "score": 1.0,
-    "vetted": "different",
+    "b": "skew-symmetric graph",
+    "score": 0.55,
+    "vetted": null,
     "same": false
    },
    {
-    "a": "semi-symmetric graph",
-    "b": "asymmetric graph",
-    "score": 0.86,
+    "a": "half-transitive graph",
+    "b": "distance-transitive graph",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "half-transitive graph",
+    "b": "half graph",
+    "score": 0.56,
     "vetted": null,
     "same": false
    },
    {
     "a": "zero-symmetric graph",
     "b": "asymmetric graph",
-    "score": 0.54,
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "zero-symmetric graph",
+    "b": "zero-divisor graph",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "zero-symmetric graph",
+    "b": "skew-symmetric graph",
+    "score": 0.69,
     "vetted": null,
     "same": false
    },
    {
     "a": "walk-regular graph",
     "b": "biregular graph",
-    "score": 0.84,
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "triangle-free graph",
+    "b": "triangle graph",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "critical graph",
+    "b": "factor-critical graph",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "critical graph",
+    "b": "Chvátal graph",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "asymmetric graph",
+    "b": "skew-symmetric graph",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "strongly chordal graph",
+    "b": "dually chordal graph",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "strongly chordal graph",
+    "b": "chordal bipartite graph",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dually chordal graph",
+    "b": "chordal bipartite graph",
+    "score": 1.19,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "chordal bipartite graph",
+    "b": "convex bipartite graph",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "chordal bipartite graph",
+    "b": "quasi-bipartite graph",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "convex bipartite graph",
+    "b": "quasi-bipartite graph",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "quasi-bipartite graph",
+    "b": "multipartite graph",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "biregular graph",
+    "b": "highly irregular graph",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "parity graph",
+    "b": "Paley graph",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "parity graph",
+    "b": "prism graph",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "parity graph",
+    "b": "multipartite graph",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Meyniel graph",
+    "b": "medial graph",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "strangulated graph",
+    "b": "triangle graph",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eulerian graph",
+    "b": "Klein graph",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "integral graph",
+    "b": "indifference graph",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "universal graph",
+    "b": "indifference graph",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "two-graph",
+    "b": "odd graph",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "two-graph",
+    "b": "web graph",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "two-graph",
+    "b": "Nut graph",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "two-graph",
+    "b": "Wong graph",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mixed graph",
+    "b": "signed graph",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mixed graph",
+    "b": "biased graph",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mixed graph",
+    "b": "medial graph",
+    "score": 0.47,
     "vetted": null,
     "same": false
    },
    {
     "a": "bidirected graph",
-    "b": "Bivariegated graph",
-    "score": 0.45,
+    "b": "indifference graph",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bidirected graph",
+    "b": "bivariegated graph",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "signed graph",
+    "b": "oriented graph",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gain graph",
+    "b": "fan graph",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gain graph",
+    "b": "Gray graph",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gain graph",
+    "b": "gear graph",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "voltage graph",
+    "b": "cage",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "voltage graph",
+    "b": "Holt graph",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "k-tree",
+    "b": "partial k-tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "k-tree",
+    "b": "m-ary tree",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "k-tree",
+    "b": "red-black tree",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "k-tree",
+    "b": "B+ tree",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "k-tree",
+    "b": "B-tree",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "partial k-tree",
+    "b": "m-ary tree",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "linear forest",
+    "b": "forest",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "unrooted binary tree",
+    "b": "binary search tree",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Reeb graph",
+    "b": "Dürer graph",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Reeb graph",
+    "b": "web graph",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "trellis graph",
+    "b": "tadpole graph",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "trellis graph",
+    "b": "Kittell graph",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "trellis graph",
+    "b": "Wells graph",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "commuting graph",
+    "b": "common graph",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rado graph",
+    "b": "tadpole graph",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rado graph",
+    "b": "Gray graph",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paley graph",
+    "b": "dipole graph",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "king's graph",
+    "b": "knight's graph",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "king's graph",
+    "b": "queen's graph",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "king's graph",
+    "b": "rook's graph",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "king's graph",
+    "b": "bishop's graph",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "king's graph",
+    "b": "Kneser graph",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "king's graph",
+    "b": "Klein graph",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "king's graph",
+    "b": "Tietze's graph",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "knight's graph",
+    "b": "queen's graph",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "knight's graph",
+    "b": "rook's graph",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "knight's graph",
+    "b": "bishop's graph",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "knight's graph",
+    "b": "Tietze's graph",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "queen's graph",
+    "b": "rook's graph",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "queen's graph",
+    "b": "bishop's graph",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "queen's graph",
+    "b": "Tietze's graph",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "queen's graph",
+    "b": "dense graph",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rook's graph",
+    "b": "bishop's graph",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rook's graph",
+    "b": "book graph",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rook's graph",
+    "b": "Tietze's graph",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rook's graph",
+    "b": "rooted graph",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bishop's graph",
+    "b": "Tietze's graph",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bishop's graph",
+    "b": "bisplit graph",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hanoi graph",
+    "b": "fan graph",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hanoi graph",
+    "b": "Henson graph",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hanoi graph",
+    "b": "Hall–Janko graph",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hanoi graph",
+    "b": "Harris graph",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hanoi graph",
+    "b": "Hofman graph",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "folded cube graph",
+    "b": "halved cube graph",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ladder graph",
+    "b": "Dürer graph",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ladder graph",
+    "b": "Laves graph",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prism graph",
+    "b": "antiprism graph",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prism graph",
+    "b": "Harris graph",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crown graph",
+    "b": "Cameron graph",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crown graph",
+    "b": "Horton graph",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crown graph",
+    "b": "common graph",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fan graph",
+    "b": "Folkman graph",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fan graph",
+    "b": "Hoffman graph",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fan graph",
+    "b": "Franklin graph",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fan graph",
+    "b": "F26A graph",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fan graph",
+    "b": "Nut graph",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fan graph",
+    "b": "Hofman graph",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fan graph",
+    "b": "map graph",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "book graph",
+    "b": "bond graph",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tadpole graph",
+    "b": "dipole graph",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tadpole graph",
+    "b": "bull graph",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tadpole graph",
+    "b": "Holt graph",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tadpole graph",
+    "b": "transpose graph",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dipole graph",
+    "b": "Holt graph",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dipole graph",
+    "b": "graph of a polytope",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "pancake graph",
+    "b": "cage",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kneser graph",
+    "b": "dense graph",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "odd graph",
+    "b": "ordered graph",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "odd graph",
+    "b": "bond graph",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "odd graph",
+    "b": "bound graph",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Moore graph",
+    "b": "rooted graph",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cage",
+    "b": "Tutte 12-cage",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cage",
+    "b": "Balaban 10-cage",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cage",
+    "b": "Balaban 11-cage",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cage",
+    "b": "Foster cage",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cage",
+    "b": "Cameron graph",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cage",
+    "b": "Chang graphs",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cage",
+    "b": "McGee graph",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cage",
+    "b": "Wagner graph",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cage",
+    "b": "Tutte–Coxeter graph",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cage",
+    "b": "gear graph",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cage",
+    "b": "Coates graph",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Henson graph",
+    "b": "dense graph",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "half graph",
+    "b": "Chvátal graph",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "half graph",
+    "b": "Schläfli graph",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "half graph",
+    "b": "Holt graph",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "half graph",
+    "b": "helm graph",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "half graph",
+    "b": "dual graph",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frankl–Rödl graph",
+    "b": "Franklin graph",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "conference graph",
+    "b": "fullerene graph",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "conference graph",
+    "b": "indifference graph",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tutte graph",
+    "b": "Tietze's graph",
+    "score": 1.44,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tutte graph",
+    "b": "Nut graph",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tutte graph",
+    "b": "Tutte–Coxeter graph",
+    "score": 1.51,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Grötzsch graph",
+    "b": "Gewirtz graph",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Desargues graph",
+    "b": "dense graph",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Coxeter graph",
+    "b": "Foster graph",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Coxeter graph",
+    "b": "Dejter graph",
+    "score": 1.36,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Coxeter graph",
+    "b": "Tutte–Coxeter graph",
+    "score": 1.92,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Coxeter graph",
+    "b": "Coates graph",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nauru graph",
+    "b": "Nut graph",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Klein graph",
+    "b": "Franklin graph",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Folkman graph",
+    "b": "Hoffman graph",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Folkman graph",
+    "b": "Hofman graph",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gray graph",
+    "b": "gear graph",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tutte 12-cage",
+    "b": "Tutte–Coxeter graph",
+    "score": 1.35,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Harries graph",
+    "b": "Harries–Wong graph",
+    "score": 1.74,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Harries graph",
+    "b": "Harris graph",
+    "score": 1.54,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Harries–Wong graph",
+    "b": "Wong graph",
+    "score": 1.65,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Harries–Wong graph",
+    "b": "Harris graph",
+    "score": 1.42,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Hoffman–Singleton graph",
+    "b": "Hoffman graph",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Schläfli graph",
+    "b": "flip graph",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Perkel graph",
+    "b": "Herschel graph",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gewirtz graph",
+    "b": "gear graph",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cameron graph",
+    "b": "diamond graph",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cameron graph",
+    "b": "common graph",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hoffman graph",
+    "b": "Hofman graph",
+    "score": 1.97,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Sylvester graph",
+    "b": "Laves graph",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bull graph",
+    "b": "dual graph",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "diamond graph",
+    "b": "bond graph",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dürer graph",
+    "b": "Errera graph",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dürer graph",
+    "b": "Dejter graph",
+    "score": 1.28,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dürer graph",
+    "b": "ordered graph",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dürer graph",
+    "b": "gear graph",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ellingham–Horton graph",
+    "b": "Horton graph",
+    "score": 1.82,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Errera graph",
+    "b": "Meringer graph",
+    "score": 1.4,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Holt graph",
+    "b": "Horton graph",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Holt graph",
+    "b": "helm graph",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Horton graph",
+    "b": "Robertson graph",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Meredith graph",
+    "b": "medial graph",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Meringer graph",
+    "b": "triangle graph",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Robertson graph",
+    "b": "Robertson–Wegner graph",
+    "score": 1.49,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Wagner graph",
+    "b": "Walther graph",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wells graph",
+    "b": "web graph",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Krackhardt kite graph",
+    "b": "multipartite graph",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dejter graph",
+    "b": "dense graph",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tietze's graph",
+    "b": "oriented graph",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tietze's graph",
+    "b": "multipartite graph",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dodecahedral graph",
+    "b": "icosahedral graph",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dodecahedral graph",
+    "b": "octahedral graph",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dodecahedral graph",
+    "b": "truncated icosahedral graph",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dodecahedral graph",
+    "b": "truncated dodecahedron",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "icosahedral graph",
+    "b": "octahedral graph",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "icosahedral graph",
+    "b": "truncated icosahedral graph",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "truncated icosahedral graph",
+    "b": "truncated tetrahedron",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "truncated icosahedral graph",
+    "b": "truncated octahedron",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "truncated icosahedral graph",
+    "b": "truncated dodecahedron",
+    "score": 1.39,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Wong graph",
+    "b": "bond graph",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wong graph",
+    "b": "forcing graph",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "red-black tree",
+    "b": "B+ tree",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "red-black tree",
+    "b": "B-tree",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AVL tree",
+    "b": "maple tree",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B+ tree",
+    "b": "B-tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "oriented graph",
+    "b": "ordered graph",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "oriented graph",
+    "b": "rooted graph",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "star topology",
+    "b": "ring topology",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "star topology",
+    "b": "mesh network",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "star topology",
+    "b": "bus topology",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "star topology",
+    "b": "tree topology",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ring topology",
+    "b": "tree topology",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mesh network",
+    "b": "bus topology",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mesh network",
+    "b": "tree topology",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "toroidal graph",
+    "b": "triangle graph",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Laves graph",
+    "b": "Coates graph",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bond graph",
+    "b": "bound graph",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "truncated tetrahedron",
+    "b": "truncated octahedron",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "truncated tetrahedron",
+    "b": "truncated dodecahedron",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "truncated octahedron",
+    "b": "truncated dodecahedron",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "triangle graph",
+    "b": "nested triangles graph",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Coates graph",
+    "b": "contact graph",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "constraint graph",
+    "b": "contact graph",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "medial graph",
+    "b": "dual graph",
+    "score": 0.95,
     "vetted": null,
     "same": false
    }

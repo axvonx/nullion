@@ -1,0 +1,521 @@
+[
+ {
+  "name": "Quadro 6000",
+  "a": null,
+  "b": {
+   "name": "Quadro 6000",
+   "aliases": [
+    "Quadro 2000",
+    "Quadro 4000",
+    "Quadro 5000",
+    "Quadro 7000"
+   ],
+   "judge": "race",
+   "evidence": "Quadro 2000 (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quadro T Mobile",
+  "a": null,
+  "b": {
+   "name": "Quadro T Mobile",
+   "aliases": [
+    "Quadro T2000 Mobile",
+    "Quadro T1000 Mobile",
+    "Quadro T500 Mobile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quadro T500 Mobile (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RTX A Mobile",
+  "a": null,
+  "b": {
+   "name": "RTX A Mobile",
+   "aliases": [
+    "RTX A3000 Mobile",
+    "RTX A5000 Mobile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RTX A3000 Mobile (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RTX Mobile Ada Generation",
+  "a": null,
+  "b": {
+   "name": "RTX Mobile Ada Generation",
+   "aliases": [
+    "RTX 5000 Mobile Ada Generation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RTX 5000 Mobile Ada Generation (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RTX PRO Blackwell Mobile",
+  "a": null,
+  "b": {
+   "name": "RTX PRO Blackwell Mobile",
+   "aliases": [
+    "RTX PRO 5000 Blackwell Mobile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RTX PRO 5000 Blackwell Mobile (Wikipedia page: List of Nvidia graphics processing units (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Radeon HD 4670",
+  "a": {
+   "name": "Radeon HD 4670",
+   "aliases": [
+    "Radeon HD 4650"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon HD 4650 (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 6000 series",
+  "a": {
+   "name": "Radeon HD 6000 series",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Radeon HD 6000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 7000 series",
+  "a": {
+   "name": "Radeon HD 7000 series",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Radeon HD 7000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 8000 series",
+  "a": {
+   "name": "Radeon HD 8000 series",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Radeon HD 8000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 3200 Graphics",
+  "a": {
+   "name": "Radeon HD 3200 Graphics",
+   "aliases": [
+    "Radeon HD 3300 Graphics",
+    "Radeon 3000 Graphics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Radeon 3000 Graphics (760G Chipset) (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 4200 Graphics",
+  "a": {
+   "name": "Radeon HD 4200 Graphics",
+   "aliases": [
+    "Radeon HD 4250 Graphics",
+    "Radeon HD 4290 Graphics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Radeon HD 4200 Graphics (785G Chipset) (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 5000 series",
+  "a": {
+   "name": "Radeon RX 5000 series",
+   "aliases": [
+    "Radeon RX 5000M series"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 5000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 6000 series",
+  "a": {
+   "name": "Radeon RX 6000 series",
+   "aliases": [
+    "Radeon RX 6000M series"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 6000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 7000 series",
+  "a": {
+   "name": "Radeon RX 7000 series",
+   "aliases": [
+    "Radeon RX 7000M series"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 7000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 9000 series",
+  "a": {
+   "name": "Radeon RX 9000 series",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Radeon RX 9000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon Pro Vega",
+  "a": {
+   "name": "Radeon Pro Vega",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Radeon Pro Vega series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon Pro W6000 series",
+  "a": {
+   "name": "Radeon Pro W6000 series",
+   "aliases": [
+    "Radeon Pro W5000 series",
+    "Radeon Pro W7000 series"
+   ],
+   "judge": "race",
+   "evidence": "Radeon Pro W5000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon Pro V series",
+  "a": {
+   "name": "Radeon Pro V series",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Radeon Pro V series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon Embedded",
+  "a": {
+   "name": "Radeon Embedded",
+   "aliases": [
+    "Radeon E8860",
+    "Radeon E9560",
+    "Radeon E6760"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Radeon E6760 (Turks) (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "FirePro S9150",
+  "a": {
+   "name": "FirePro S9150",
+   "aliases": [
+    "FirePro S9170",
+    "FirePro S9300 x2",
+    "FirePro Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FirePro Server series (S000x/Sxx 000) (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "FirePro Remote",
+  "a": {
+   "name": "FirePro Remote",
+   "aliases": [
+    "FirePro RG220"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FirePro Remote series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Intel 810",
+  "a": {
+   "name": "Intel 810",
+   "aliases": [
+    "810E",
+    "810-DC100"
+   ],
+   "judge": "heisenbug",
+   "evidence": "810-DC100 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GMA 950",
+  "a": {
+   "name": "GMA 950",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GMA 950 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GMA 3100",
+  "a": {
+   "name": "GMA 3100",
+   "aliases": [
+    "GMA 3150"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GMA 3100 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GMA X3000",
+  "a": {
+   "name": "GMA X3000",
+   "aliases": [
+    "GMA X3100",
+    "GMA X3500"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GMA X3000 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GMA X4500",
+  "a": {
+   "name": "GMA X4500",
+   "aliases": [
+    "GMA X4500HD",
+    "GMA 4500",
+    "GMA 4500MHD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GMA 4500 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GMA 500",
+  "a": {
+   "name": "GMA 500",
+   "aliases": [
+    "GMA 600"
+   ],
+   "judge": "race",
+   "evidence": "GMA 500 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GMA 3600",
+  "a": {
+   "name": "GMA 3600",
+   "aliases": [
+    "GMA 3650"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GMA 3600 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Iris Pro Graphics",
+  "a": {
+   "name": "Iris Pro Graphics",
+   "aliases": [
+    "Iris Pro Graphics 5200",
+    "Iris Pro Graphics 6200",
+    "Iris Pro Graphics P6300"
+   ],
+   "judge": "race",
+   "evidence": "Iris Pro Graphics 5200 (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Larrabee",
+  "a": {
+   "name": "Larrabee",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Larrabee based (Wikipedia page: List of Intel graphics processing units (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon X600",
+  "a": null,
+  "b": {
+   "name": "Radeon X600",
+   "aliases": [
+    "Radeon X600 Pro"
+   ],
+   "judge": "race",
+   "evidence": "Radeon X600 SE (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon X700",
+  "a": null,
+  "b": {
+   "name": "Radeon X700",
+   "aliases": [
+    "Radeon X700 Pro"
+   ],
+   "judge": "race",
+   "evidence": "Radeon X700 (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon X1300",
+  "a": null,
+  "b": {
+   "name": "Radeon X1300",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Radeon X1300 (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon X1600",
+  "a": null,
+  "b": {
+   "name": "Radeon X1600",
+   "aliases": [
+    "Radeon X1600 Pro"
+   ],
+   "judge": "race",
+   "evidence": "Radeon X1600 PRO (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 6000",
+  "a": null,
+  "b": {
+   "name": "Radeon HD 6000",
+   "aliases": [
+    "Radeon HD 6970"
+   ],
+   "judge": "leak",
+   "evidence": "Radeon HD 6000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 7000",
+  "a": null,
+  "b": {
+   "name": "Radeon HD 7000",
+   "aliases": [
+    "Radeon HD 7970"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon HD 7000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon HD 8000",
+  "a": null,
+  "b": {
+   "name": "Radeon HD 8000",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Radeon HD 8000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 5000",
+  "a": null,
+  "b": {
+   "name": "Radeon RX 5000",
+   "aliases": [
+    "Radeon RX 5700 XT"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 5000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 6000",
+  "a": null,
+  "b": {
+   "name": "Radeon RX 6000",
+   "aliases": [
+    "Radeon RX 6800 XT"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 6000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radeon RX 7000",
+  "a": null,
+  "b": {
+   "name": "Radeon RX 7000",
+   "aliases": [
+    "Radeon RX 7900 XTX"
+   ],
+   "judge": "npe",
+   "evidence": "Radeon RX 7000 series (Wikipedia page: List of AMD graphics processing units (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

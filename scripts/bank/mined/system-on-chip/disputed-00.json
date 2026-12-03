@@ -1,34 +1,10 @@
 [
  {
-  "name": "APQ8016",
+  "name": "Snapdragon 430",
   "a": {
-   "name": "APQ8016",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "apq8016-sbc (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "MSM8917",
-  "a": {
-   "name": "MSM8917",
+   "name": "Snapdragon 430",
    "aliases": [
-    "Snapdragon 425"
-   ],
-   "judge": "race",
-   "evidence": "msm8917 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "MSM8937",
-  "a": {
-   "name": "MSM8937",
-   "aliases": [
-    "Snapdragon 430"
+    "msm8937"
    ],
    "judge": "race",
    "evidence": "msm8937 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
@@ -37,14 +13,279 @@
   "batch": "batch-00.txt"
  },
  {
-  "name": "MSM8939",
+  "name": "Snapdragon 425",
   "a": {
-   "name": "MSM8939",
+   "name": "Snapdragon 425",
    "aliases": [
-    "Snapdragon 615"
+    "msm8917"
+   ],
+   "judge": "race",
+   "evidence": "msm8917 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 615",
+  "a": {
+   "name": "Snapdragon 615",
+   "aliases": [
+    "msm8939"
    ],
    "judge": "race",
    "evidence": "msm8939 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 650",
+  "a": {
+   "name": "Snapdragon 650",
+   "aliases": [
+    "msm8956"
+   ],
+   "judge": "race",
+   "evidence": "msm8956 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 652",
+  "a": {
+   "name": "Snapdragon 652",
+   "aliases": [
+    "msm8976"
+   ],
+   "judge": "race",
+   "evidence": "msm8976 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 450",
+  "a": {
+   "name": "Snapdragon 450",
+   "aliases": [
+    "sdm450"
+   ],
+   "judge": "race",
+   "evidence": "sdm450 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 632",
+  "a": {
+   "name": "Snapdragon 632",
+   "aliases": [
+    "sdm632"
+   ],
+   "judge": "race",
+   "evidence": "sdm632 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 636",
+  "a": {
+   "name": "Snapdragon 636",
+   "aliases": [
+    "sdm636"
+   ],
+   "judge": "race",
+   "evidence": "sdm636 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 662",
+  "a": {
+   "name": "Snapdragon 662",
+   "aliases": [
+    "sm6115"
+   ],
+   "judge": "race",
+   "evidence": "sm6115 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 460",
+  "a": {
+   "name": "Snapdragon 460",
+   "aliases": [
+    "sm4250"
+   ],
+   "judge": "race",
+   "evidence": "sm4250 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 665",
+  "a": {
+   "name": "Snapdragon 665",
+   "aliases": [
+    "sm6125"
+   ],
+   "judge": "race",
+   "evidence": "sm6125 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 690",
+  "a": {
+   "name": "Snapdragon 690",
+   "aliases": [
+    "sm6350"
+   ],
+   "judge": "race",
+   "evidence": "sm6350 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 695",
+  "a": {
+   "name": "Snapdragon 695",
+   "aliases": [
+    "sm6375"
+   ],
+   "judge": "race",
+   "evidence": "sm6375 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 720G",
+  "a": {
+   "name": "Snapdragon 720G",
+   "aliases": [
+    "sm7125"
+   ],
+   "judge": "race",
+   "evidence": "sm7125 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 750G",
+  "a": {
+   "name": "Snapdragon 750G",
+   "aliases": [
+    "sm7225"
+   ],
+   "judge": "race",
+   "evidence": "sm7225 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 778G",
+  "a": {
+   "name": "Snapdragon 778G",
+   "aliases": [
+    "sm7325"
+   ],
+   "judge": "race",
+   "evidence": "sm7325 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 4 Gen 2",
+  "a": {
+   "name": "Snapdragon 4 Gen 2",
+   "aliases": [
+    "sm4450"
+   ],
+   "judge": "race",
+   "evidence": "sm4450 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon 850",
+  "a": {
+   "name": "Snapdragon 850",
+   "aliases": [
+    "sdm850"
+   ],
+   "judge": "race",
+   "evidence": "sdm850 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snapdragon X2 Elite",
+  "a": {
+   "name": "Snapdragon X2 Elite",
+   "aliases": [
+    "glymur"
+   ],
+   "judge": "race",
+   "evidence": "glymur (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "QCS8550",
+  "a": {
+   "name": "QCS8550",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "qcs8550 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SA8540P",
+  "a": {
+   "name": "SA8540P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sa8540p (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IPQ5332",
+  "a": {
+   "name": "IPQ5332",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ipq5332 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IPQ5424",
+  "a": {
+   "name": "IPQ5424",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ipq5424 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
@@ -61,11 +302,145 @@
   "batch": "batch-00.txt"
  },
  {
-  "name": "Amlogic A113",
+  "name": "Snapdragon X75",
   "a": {
-   "name": "Amlogic A113",
+   "name": "Snapdragon X75",
    "aliases": [
-    "Meson AXG"
+    "sdx75"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sdx75 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Qualcomm Lemans",
+  "a": {
+   "name": "Qualcomm Lemans",
+   "aliases": [
+    "lemans"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lemans (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rockchip RK3318",
+  "a": {
+   "name": "Rockchip RK3318",
+   "aliases": [
+    "rk3318"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rk3318-a95x-z2 (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rockchip RK3582",
+  "a": {
+   "name": "Rockchip RK3582",
+   "aliases": [
+    "rk3582"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rk3582-radxa-e52c (torvalds/linux/arch/arm64/boot/dts/rockchip (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amlogic S905X",
+  "a": {
+   "name": "Amlogic S905X",
+   "aliases": [
+    "s905x"
+   ],
+   "judge": "race",
+   "evidence": "meson-gxl-s905x (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amlogic S905D",
+  "a": {
+   "name": "Amlogic S905D",
+   "aliases": [
+    "s905d"
+   ],
+   "judge": "race",
+   "evidence": "meson-gxl-s905d (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amlogic S905W",
+  "a": {
+   "name": "Amlogic S905W",
+   "aliases": [
+    "s905w"
+   ],
+   "judge": "race",
+   "evidence": "meson-gxl-s905w-jethome-jethub-j80 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amlogic S805X",
+  "a": {
+   "name": "Amlogic S805X",
+   "aliases": [
+    "s805x",
+    "s805y"
+   ],
+   "judge": "heisenbug",
+   "evidence": "meson-gxl-s805x (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amlogic S4",
+  "a": {
+   "name": "Amlogic S4",
+   "aliases": [
+    "meson-s4",
+    "s905y4",
+    "s805x2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "meson-s4 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amlogic A1",
+  "a": {
+   "name": "Amlogic A1",
+   "aliases": [
+    "meson-a1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "meson-a1 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amlogic AXG",
+  "a": {
+   "name": "Amlogic AXG",
+   "aliases": [
+    "meson-axg",
+    "a113x"
    ],
    "judge": "heisenbug",
    "evidence": "meson-axg (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
@@ -74,12 +449,48 @@
   "batch": "batch-00.txt"
  },
  {
-  "name": "Amlogic S905X5",
+  "name": "Amlogic A4",
   "a": {
-   "name": "Amlogic S905X5",
+   "name": "Amlogic A4",
    "aliases": [
-    "S905X5",
-    "Amlogic S6"
+    "a113l2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "amlogic-a4 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amlogic A5",
+  "a": {
+   "name": "Amlogic A5",
+   "aliases": [
+    "a113x2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "amlogic-a5 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amlogic C3",
+  "a": {
+   "name": "Amlogic C3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "amlogic-c3 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amlogic S6",
+  "a": {
+   "name": "Amlogic S6",
+   "aliases": [
+    "s905x5"
    ],
    "judge": "heisenbug",
    "evidence": "amlogic-s6 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
@@ -88,427 +499,14 @@
   "batch": "batch-00.txt"
  },
  {
-  "name": "SDM670",
-  "a": null,
-  "b": {
-   "name": "SDM670",
-   "aliases": [
-    "Snapdragon 670"
-   ],
-   "judge": "race",
-   "evidence": "sdm670 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "SC8180X",
-  "a": null,
-  "b": {
-   "name": "SC8180X",
-   "aliases": [
-    "Snapdragon 8cx"
-   ],
-   "judge": "race",
-   "evidence": "sc8180x (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "QCS8550",
-  "a": null,
-  "b": {
-   "name": "QCS8550",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "qcs8550 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "SA8155P",
-  "a": null,
-  "b": {
-   "name": "SA8155P",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "sa8155p (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "SA8295P",
-  "a": null,
-  "b": {
-   "name": "SA8295P",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "sa8295p-adp (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "IPQ6018",
-  "a": null,
-  "b": {
-   "name": "IPQ6018",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ipq6018 (torvalds/linux/arch/arm64/boot/dts/qcom (file names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Amlogic S905D",
-  "a": null,
-  "b": {
-   "name": "Amlogic S905D",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Amlogic S4",
-  "a": null,
-  "b": {
-   "name": "Amlogic S4",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Amlogic AXG",
-  "a": null,
-  "b": {
-   "name": "Amlogic AXG",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "MediaTek Dimensity 1200",
+  "name": "Amlogic S7",
   "a": {
-   "name": "MediaTek Dimensity 1200",
-   "aliases": [
-    "MT6893"
-   ],
-   "judge": "race",
-   "evidence": "mt6893-pinfunc (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
+   "name": "Amlogic S7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "amlogic-s7 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
   },
   "b": null,
-  "batch": "batch-01.txt"
- },
- {
-  "name": "MediaTek Kompanio Ultra 910",
-  "a": {
-   "name": "MediaTek Kompanio Ultra 910",
-   "aliases": [
-    "MT8196"
-   ],
-   "judge": "heisenbug",
-   "evidence": "mt8196-gce (torvalds/linux/arch/arm64/boot/dts/mediatek (file names))"
-  },
-  "b": null,
-  "batch": "batch-01.txt"
- },
- {
-  "name": "NXP LS2081A",
-  "a": {
-   "name": "NXP LS2081A",
-   "aliases": [
-    "LS2081A"
-   ],
-   "judge": "heisenbug",
-   "evidence": "fsl-ls2081a-rdb (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
-  },
-  "b": null,
-  "batch": "batch-01.txt"
- },
- {
-  "name": "i.MX 8",
-  "a": {
-   "name": "i.MX 8",
-   "aliases": [
-    "imx8",
-    "i.MX8"
-   ],
-   "judge": "race",
-   "evidence": "imx8-apalis-eval (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
-  },
-  "b": null,
-  "batch": "batch-01.txt"
- },
- {
-  "name": "i.MX 8DualX",
-  "a": {
-   "name": "i.MX 8DualX",
-   "aliases": [
-    "imx8dx"
-   ],
-   "judge": "heisenbug",
-   "evidence": "imx8dx (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
-  },
-  "b": null,
-  "batch": "batch-01.txt"
- },
- {
-  "name": "i.MX 943",
-  "a": {
-   "name": "i.MX 943",
-   "aliases": [
-    "imx943"
-   ],
-   "judge": "heisenbug",
-   "evidence": "imx943 (torvalds/linux/arch/arm64/boot/dts/freescale (file names))"
-  },
-  "b": null,
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Exynos 7420",
-  "a": {
-   "name": "Exynos 7420",
-   "aliases": [
-    "exynos7"
-   ],
-   "judge": "race",
-   "evidence": "exynos7 (torvalds/linux/arch/arm64/boot/dts/exynos (file names))"
-  },
-  "b": null,
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Tegra K1 64-bit",
-  "a": {
-   "name": "Tegra K1 64-bit",
-   "aliases": [
-    "tegra132",
-    "Tegra132"
-   ],
-   "judge": "race",
-   "evidence": "tegra132 (torvalds/linux/arch/arm64/boot/dts/nvidia (file names))"
-  },
-  "b": {
-   "name": "Tegra K1",
-   "aliases": [
-    "tegra132"
-   ],
-   "judge": "npe",
-   "evidence": "tegra132 (torvalds/linux/arch/arm64/boot/dts/nvidia (file names))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Apple M3 Ultra",
-  "a": null,
-  "b": {
-   "name": "Apple M3 Ultra",
-   "aliases": [
-    "t6032"
-   ],
-   "judge": "leak",
-   "evidence": "t6032 (torvalds/linux/arch/arm64/boot/dts/apple (file names))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Apple silicon",
-  "a": {
-   "name": "Apple silicon",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "Apple silicon (Wikipedia Category:System on a chip (article titles))"
-  },
-  "b": null,
-  "batch": "batch-02.txt"
- },
- {
-  "name": "Atom SoC",
-  "a": {
-   "name": "Atom SoC",
-   "aliases": [
-    "Intel Atom SoC"
-   ],
-   "judge": "leak",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-02.txt"
- },
- {
-  "name": "Apple M6",
-  "a": null,
-  "b": {
-   "name": "Apple M6",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Apple M6 (Wikipedia Category:ARM-based systems on chips (article titles))"
-  },
-  "batch": "batch-02.txt"
- },
- {
-  "name": "Apple A20 Pro",
-  "a": null,
-  "b": {
-   "name": "Apple A20 Pro",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Apple A20 Pro (Wikipedia Category:ARM-based systems on chips (article titles))"
-  },
-  "batch": "batch-02.txt"
- },
- {
-  "name": "LPC32xx",
-  "a": null,
-  "b": {
-   "name": "LPC32xx",
-   "aliases": [
-    "NXP LPC32xx"
-   ],
-   "judge": "heisenbug",
-   "evidence": "3  nxp lpc32xx soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
-  },
-  "batch": "batch-02.txt"
- },
- {
-  "name": "Octeon",
-  "a": null,
-  "b": {
-   "name": "Octeon",
-   "aliases": [
-    "Marvell Octeon",
-    "Cavium Octeon",
-    "CN6XXX"
-   ],
-   "judge": "race",
-   "evidence": "7  cn6xxx soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
-  },
-  "batch": "batch-02.txt"
- },
- {
-  "name": "Orion5x",
-  "a": null,
-  "b": {
-   "name": "Orion5x",
-   "aliases": [
-    "Marvell Orion5x"
-   ],
-   "judge": "heisenbug",
-   "evidence": "2  orion5x soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
-  },
-  "batch": "batch-02.txt"
- },
- {
-  "name": "BCM63xx",
-  "a": null,
-  "b": {
-   "name": "BCM63xx",
-   "aliases": [
-    "Broadcom BCM63xx"
-   ],
-   "judge": "heisenbug",
-   "evidence": "2  bcm63xx soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
-  },
-  "batch": "batch-02.txt"
- },
- {
-  "name": "AM43xx",
-  "a": null,
-  "b": {
-   "name": "AM43xx",
-   "aliases": [
-    "TI AM43xx"
-   ],
-   "judge": "heisenbug",
-   "evidence": "2  am43xx soc (kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP))"
-  },
-  "batch": "batch-02.txt"
- },
- {
-  "name": "R-Car",
-  "a": null,
-  "b": {
-   "name": "R-Car",
-   "aliases": [
-    "Renesas R-Car"
-   ],
-   "judge": "race",
-   "evidence": "memory (no source)"
-  },
-  "batch": "batch-02.txt"
- },
- {
-  "name": "R-Car V4M",
-  "a": null,
-  "b": {
-   "name": "R-Car V4M",
-   "aliases": [
-    "r8a779h0"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r8a779h0 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  "batch": "batch-02.txt"
- },
- {
-  "name": "RZ/G2LC",
-  "a": null,
-  "b": {
-   "name": "RZ/G2LC",
-   "aliases": [
-    "rzg2lc",
-    "r9a07g044c2"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r9a07g044c2 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  "batch": "batch-02.txt"
- },
- {
-  "name": "RZ/G3S",
-  "a": null,
-  "b": {
-   "name": "RZ/G3S",
-   "aliases": [
-    "rzg3s",
-    "r9a08g045"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r9a08g045 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  "batch": "batch-02.txt"
- },
- {
-  "name": "RZ/V2N",
-  "a": null,
-  "b": {
-   "name": "RZ/V2N",
-   "aliases": [
-    "rzv2n",
-    "r9a09g056"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r9a09g056 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  "batch": "batch-02.txt"
- },
- {
-  "name": "RZ/N2H",
-  "a": null,
-  "b": {
-   "name": "RZ/N2H",
-   "aliases": [
-    "rzn2h",
-    "r9a09g087"
-   ],
-   "judge": "heisenbug",
-   "evidence": "r9a09g087 (torvalds/linux/arch/arm64/boot/dts/renesas (file names))"
-  },
-  "batch": "batch-02.txt"
+  "batch": "batch-00.txt"
  }
 ]

@@ -1,0 +1,254 @@
+{
+ "tech-conference": [
+  {
+   "name": "DEBS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ACM event-based systems conference"
+  },
+  {
+   "name": "ECIR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "European information retrieval conference"
+  },
+  {
+   "name": "EuroS&P",
+   "aliases": [
+    "European Symposium on Security and Privacy"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real IEEE venue; no batch line"
+  },
+  {
+   "name": "HotMobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile computing workshop-conference series"
+  },
+  {
+   "name": "ICDM",
+   "aliases": [],
+   "judge": "race",
+   "why": "IEEE data mining conference"
+  },
+  {
+   "name": "ISMB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Computational biology; computing-adjacent"
+  },
+  {
+   "name": "Middleware",
+   "aliases": [
+    "ACM Middleware"
+   ],
+   "judge": "heisenbug",
+   "why": "ACM/IFIP Middleware conference series"
+  },
+  {
+   "name": "MobileHCI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile HCI conference series"
+  },
+  {
+   "name": "NOMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Network operations management symposium"
+  },
+  {
+   "name": "NordiCHI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Nordic HCI conference"
+  },
+  {
+   "name": "OPODIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Distributed systems principles conference"
+  },
+  {
+   "name": "OZCHI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Australian HCI conference"
+  },
+  {
+   "name": "PACT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Parallel architectures conference"
+  },
+  {
+   "name": "PACIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pacific Asia information systems conference"
+  },
+  {
+   "name": "PACLIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pacific Asia computational linguistics conference"
+  },
+  {
+   "name": "PAKDD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pacific-Asia knowledge discovery conference"
+  },
+  {
+   "name": "PAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Passive and Active Measurement conference"
+  },
+  {
+   "name": "PASC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scientific computing conference series"
+  },
+  {
+   "name": "PODS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Database principles symposium"
+  },
+  {
+   "name": "PPSN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Parallel problem solving conference"
+  },
+  {
+   "name": "PRICAI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pacific Rim AI conference"
+  },
+  {
+   "name": "PacificVis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Visualization symposium series"
+  },
+  {
+   "name": "PETRA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Assistive technologies conference series"
+  },
+  {
+   "name": "PIMRC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IEEE mobile radio symposium"
+  },
+  {
+   "name": "QCE",
+   "aliases": [
+    "IEEE Quantum Week"
+   ],
+   "judge": "heisenbug",
+   "why": "IEEE quantum computing conference"
+  },
+  {
+   "name": "RANLP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "NLP conference series"
+  },
+  {
+   "name": "REFSQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Requirements engineering conference"
+  },
+  {
+   "name": "RTAS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real-time applications symposium"
+  },
+  {
+   "name": "SAC",
+   "aliases": [
+    "ACM Symposium on Applied Computing"
+   ],
+   "judge": "heisenbug",
+   "why": "ACM applied computing symposium"
+  },
+  {
+   "name": "SACMAT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Access control symposium"
+  },
+  {
+   "name": "SAFECOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Computer safety conference"
+  },
+  {
+   "name": "SANER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Software analysis conference"
+  },
+  {
+   "name": "SBGames",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Brazilian games symposium"
+  },
+  {
+   "name": "SCAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Source code analysis workshop-conference"
+  },
+  {
+   "name": "SECON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sensor and ad hoc networks conference"
+  },
+  {
+   "name": "SIBGRAPI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Brazilian graphics conference"
+  },
+  {
+   "name": "SIGDOC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ACM documentation design conference"
+  },
+  {
+   "name": "SIGGRAPH",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Premier computer graphics conference"
+  },
+  {
+   "name": "SIGITE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IT education conference"
+  },
+  {
+   "name": "SIGSIM-PADS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Parallel simulation conference"
+  }
+ ]
+}

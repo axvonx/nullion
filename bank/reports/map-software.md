@@ -533,13 +533,74 @@ Bit Flip:
 | search | done | 0 |
 | report | running |  |
 
+## map-software
+_Name a map app or GIS program_
+
+Works on my machine:
+- [ ] osm2pgsql
+- [ ] Osmosis
+- [ ] Osmium
+- [ ] Mapnik
+- [ ] GRASS GIS
+- [ ] MapQuest
+- [ ] OsmAnd
+- [ ] uDig
+- [ ] PostGIS
+- [ ] OpenLayers
+- [ ] MapInfo
+- [ ] tippecanoe
+- [ ] valhalla
+- [ ] what3words
+- [ ] Tippecanoe
+- [ ] other: 
+
+Bit Flip:
+- [ ] osm2pgrouting
+- [ ] OSMCoastline
+- [ ] osmctools
+- [ ] osmcoastline
+- [ ] Map Overlay and Statistical System
+- [ ] Flitsmeister
+- [ ] Xerox PARC Map Viewer
+- [ ] Mapopolis
+- [ ] Karttapullautin
+- [ ] MicroImages TNTgis
+- [ ] Smallworld
+- [ ] Tile38
+- [ ] A/B Street
+- [ ] t-rex
+- [ ] supercluster
+- [ ] uDig
+- [ ] Koop
+- [ ] spl.js
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 12 |
+| harvest | done | 1 |
+| filter | done | 66 |
+| compare | done | 0 |
+| escalate | done | 44 |
+| merge | done | 12 |
+| aliases | done | 60 |
+| recall | done | 61 |
+| links | done | 0 |
+| precision | done | 0 |
+| search | done | 0 |
+| report | running |  |
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 17/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-12-02 23:45 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-03 00:36 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/map-software.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -551,7 +612,7 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 381, pass B kept 326 of 2903 harvested lines |
 | obvious coverage | PASS | 33/33 obvious answers accepted; skipped: ArcMap (its names match 2 different answers); Mapbox (its names match 2 different answers) |
-| head recall | PASS | head 35/40 well-known probe answers playable (88%, bar 75% for claude-sonnet-5-5); all depths 107/126 (85%); 8 Inbox-only, 11 added to the Inbox; misses: SYMAP, Intergraph MGE, Maperitive, Tilemaker, Pelias, OpenTripPlanner, QField, Avenza Maps, Garmin, Sygic, CoPilot, Magic Earth ... (design/recall/map-software-probe.md) |
+| head recall | PASS | head 24/27 well-known probe answers playable (89%, bar 80% for claude-sonnet-5-5); all depths 107/126 (85%); 19 Inbox-only, 0 added to the Inbox; misses: Garmin, Sygic, CoPilot, Magic Earth, SYMAP, Intergraph MGE, TileServer GL, QGIS Server, Maperitive, Tilemaker, Mapsforge, ArcGlobe ... (design/recall/map-software-probe.md) |
 | link coverage | PASS | 150/317 answers have an article (0 found now) (47%); score.py looks up the rest itself |
 | precision | PASS | 20/20 sampled answers are members (100%), 17/20 with acceptable tier |
 | answer count | PASS | 317 tiered answers (roadmap admission test: at least 40) |
@@ -647,7 +708,7 @@ Bit Flip:
 | escalate | done | 44 |
 | merge | done | 12 |
 | aliases | done | 60 |
-| recall | done | 61 |
+| recall | done | 15 |
 | links | done | 0 |
 | precision | done | 0 |
 | search | done | 0 |

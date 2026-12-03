@@ -11,6 +11,16 @@
      "depth": "npe"
     },
     {
+     "name": "Königsberg bridge graph",
+     "aliases": [
+      "konigsberg",
+      "seven bridges of königsberg",
+      "konigsberg bridges",
+      "königsberg"
+     ],
+     "depth": "mid"
+    },
+    {
      "name": "Heawood graph",
      "aliases": [
       "heawood"
@@ -21,16 +31,8 @@
      "name": "Zachary's karate club",
      "aliases": [
       "karate club",
-      "zachary karate club"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Königsberg bridge graph",
-     "aliases": [
-      "konigsberg",
-      "seven bridges of königsberg",
-      "konigsberg bridges"
+      "zachary karate club",
+      "karate club graph"
      ],
      "depth": "mid"
     },
@@ -60,7 +62,8 @@
      "name": "Grötzsch graph",
      "aliases": [
       "grotzsch graph",
-      "grotzsch"
+      "grotzsch",
+      "grötzsch"
      ],
      "depth": "deep"
     },
@@ -68,13 +71,6 @@
      "name": "Desargues graph",
      "aliases": [
       "desargues"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Pappus graph",
-     "aliases": [
-      "pappus"
      ],
      "depth": "deep"
     },
@@ -99,47 +95,24 @@
       "paley graph of order 13"
      ],
      "depth": "deep"
-    },
-    {
-     "name": "Hoffman–Singleton graph",
-     "aliases": [
-      "hoffman-singleton graph",
-      "hoffman singleton"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Les Misérables co-appearance network",
-     "aliases": [
-      "les miserables network",
-      "les mis graph",
-      "les miserables graph"
-     ],
-     "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "github",
-     "ref": "networkx/networkx",
-     "path": "networkx/generators",
-     "why": "generators for named small graphs (small.py)"
+     "kind": "wiki",
+     "ref": "Category:Individual graphs",
+     "why": "individual named graphs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Gallery_of_named_graphs",
+     "why": "gallery of named graphs"
     },
     {
      "kind": "github",
      "ref": "sagemath/sage",
      "path": "src/sage/graphs/generators",
      "why": "Sage catalogue of named graphs"
-    },
-    {
-     "kind": "wiki",
-     "ref": "Category:Individual graphs",
-     "why": "individually named graphs"
-    },
-    {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/Gallery_of_named_graphs",
-     "why": "gallery of named graphs"
     }
    ]
   },
@@ -150,6 +123,7 @@
      "name": "complete graph",
      "aliases": [
       "Kn",
+      "K5",
       "clique graph",
       "complete graph Kn"
      ],
@@ -178,7 +152,7 @@
      "name": "star graph",
      "aliases": [
       "star",
-      "star Sn"
+      "star graph Sn"
      ],
      "depth": "npe"
     },
@@ -187,7 +161,7 @@
      "aliases": [
       "grid",
       "lattice graph",
-      "2D grid"
+      "2d grid"
      ],
      "depth": "npe"
     },
@@ -203,8 +177,8 @@
      "name": "complete bipartite graph",
      "aliases": [
       "Kmn",
-      "biclique",
-      "Km,n"
+      "Kn,m",
+      "biclique"
      ],
      "depth": "npe"
     },
@@ -217,13 +191,6 @@
      "depth": "mid"
     },
     {
-     "name": "Kneser graph",
-     "aliases": [
-      "kneser"
-     ],
-     "depth": "mid"
-    },
-    {
      "name": "ladder graph",
      "aliases": [
       "ladder"
@@ -231,24 +198,25 @@
      "depth": "mid"
     },
     {
+     "name": "Kneser graph",
+     "aliases": [
+      "kneser"
+     ],
+     "depth": "deep"
+    },
+    {
      "name": "Turán graph",
      "aliases": [
       "turan graph",
       "turan"
      ],
-     "depth": "mid"
-    },
-    {
-     "name": "barbell graph",
-     "aliases": [
-      "barbell"
-     ],
      "depth": "deep"
     },
     {
-     "name": "lollipop graph",
+     "name": "friendship graph",
      "aliases": [
-      "lollipop"
+      "windmill graph",
+      "friendship"
      ],
      "depth": "deep"
     },
@@ -258,56 +226,24 @@
       "circulant"
      ],
      "depth": "deep"
-    },
-    {
-     "name": "windmill graph",
-     "aliases": [
-      "windmill"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "crown graph",
-     "aliases": [
-      "crown"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Möbius ladder",
-     "aliases": [
-      "mobius ladder",
-      "moebius ladder"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "prism graph",
-     "aliases": [
-      "prism",
-      "circular ladder",
-      "circular ladder graph"
-     ],
-     "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "github",
-     "ref": "networkx/networkx",
-     "path": "networkx/generators",
-     "why": "classic.py has basic families"
-    },
-    {
-     "kind": "github",
-     "ref": "sagemath/sage",
-     "path": "src/sage/graphs/generators",
-     "why": "basic family constructors"
-    },
-    {
      "kind": "wiki",
      "ref": "Category:Parametric families of graphs",
      "why": "parametrised graph families"
+    },
+    {
+     "kind": "github",
+     "ref": "networkx/networkx",
+     "path": "networkx/generators",
+     "why": "NetworkX generators name classic families"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graph families",
+     "why": "graph families"
     }
    ]
   },
@@ -317,16 +253,17 @@
     {
      "name": "tree",
      "aliases": [
-      "tree graph",
-      "free tree"
+      "free tree",
+      "tree graph"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "binary tree",
      "aliases": [
+      "bst",
       "binary search tree",
-      "BST"
+      "binary trees"
      ],
      "depth": "npe"
     },
@@ -334,14 +271,15 @@
      "name": "spanning tree",
      "aliases": [
       "minimum spanning tree",
-      "MST"
+      "mst"
      ],
      "depth": "npe"
     },
     {
      "name": "forest",
      "aliases": [
-      "forest graph"
+      "forest graph",
+      "graph forest"
      ],
      "depth": "mid"
     },
@@ -354,21 +292,6 @@
      "depth": "mid"
     },
     {
-     "name": "Steiner tree",
-     "aliases": [
-      "steiner"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "complete binary tree",
-     "aliases": [
-      "perfect binary tree",
-      "full binary tree"
-     ],
-     "depth": "mid"
-    },
-    {
      "name": "caterpillar tree",
      "aliases": [
       "caterpillar",
@@ -377,41 +300,17 @@
      "depth": "deep"
     },
     {
+     "name": "Steiner tree",
+     "aliases": [
+      "steiner"
+     ],
+     "depth": "deep"
+    },
+    {
      "name": "arborescence",
      "aliases": [
-      "rooted tree",
       "directed rooted tree",
       "out-tree"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "lobster graph",
-     "aliases": [
-      "lobster tree"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Cayley tree",
-     "aliases": [
-      "Bethe lattice"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "balanced tree",
-     "aliases": [
-      "balanced r-ary tree",
-      "regular tree"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Prüfer tree",
-     "aliases": [
-      "labeled tree",
-      "prufer sequence tree"
      ],
      "depth": "deep"
     }
@@ -423,10 +322,9 @@
      "why": "tree kinds"
     },
     {
-     "kind": "github",
-     "ref": "networkx/networkx",
-     "path": "networkx/generators",
-     "why": "trees.py and classic.py tree generators"
+     "kind": "local",
+     "ref": "refs/dads-terms.tsv",
+     "why": "DADS lists many tree structures"
     }
    ]
   },
@@ -437,7 +335,7 @@
      "name": "DAG",
      "aliases": [
       "directed acyclic graph",
-      "acyclic digraph"
+      "dag graph"
      ],
      "depth": "off-by-one"
     },
@@ -459,8 +357,9 @@
     {
      "name": "de Bruijn graph",
      "aliases": [
+      "debruijn graph",
       "de bruijn",
-      "debruijn graph"
+      "debruijn"
      ],
      "depth": "mid"
     },
@@ -482,8 +381,17 @@
     {
      "name": "dependency graph",
      "aliases": [
-      "dependency DAG",
-      "package dependency graph"
+      "dependency dag",
+      "dependency tree"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "control-flow graph",
+     "aliases": [
+      "cfg",
+      "control flow graph",
+      "flow graph"
      ],
      "depth": "mid"
     },
@@ -500,36 +408,6 @@
       "directed line graph"
      ],
      "depth": "deep"
-    },
-    {
-     "name": "transitive closure graph",
-     "aliases": [
-      "transitive closure",
-      "transitive reduction graph"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "control-flow graph",
-     "aliases": [
-      "CFG",
-      "control flow graph"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "transitive tournament",
-     "aliases": [
-      "acyclic tournament"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Cayley digraph",
-     "aliases": [
-      "directed Cayley graph"
-     ],
-     "depth": "deep"
     }
    ],
    "sources": [
@@ -539,15 +417,9 @@
      "why": "directed graph kinds"
     },
     {
-     "kind": "wiki",
-     "ref": "Category:Directed acyclic graphs",
-     "why": "DAG kinds"
-    },
-    {
-     "kind": "github",
-     "ref": "networkx/networkx",
-     "path": "networkx/generators",
-     "why": "directed.py and classic generators"
+     "kind": "local",
+     "ref": "refs/dads-terms.tsv",
+     "why": "DADS terms include graph kinds"
     }
    ]
   },
@@ -557,8 +429,8 @@
     {
      "name": "bipartite graph",
      "aliases": [
-      "bigraph",
-      "bipartite"
+      "bipartite",
+      "bigraph"
      ],
      "depth": "off-by-one"
     },
@@ -585,32 +457,16 @@
      "depth": "mid"
     },
     {
-     "name": "Eulerian graph",
-     "aliases": [
-      "eulerian",
-      "euler graph"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "regular graph",
-     "aliases": [
-      "k-regular graph"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "perfect graph",
-     "aliases": [
-      "perfect"
-     ],
-     "depth": "mid"
-    },
-    {
      "name": "cograph",
      "aliases": [
-      "complement-reducible graph",
-      "P4-free graph"
+      "complement-reducible graph"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "strongly regular graph",
+     "aliases": [
+      "srg"
      ],
      "depth": "deep"
     },
@@ -620,78 +476,23 @@
       "interval"
      ],
      "depth": "deep"
-    },
-    {
-     "name": "split graph",
-     "aliases": [
-      "split"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "comparability graph",
-     "aliases": [
-      "comparability"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "permutation graph",
-     "aliases": [
-      "permutation"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "strongly regular graph",
-     "aliases": [
-      "SRG",
-      "strongly regular"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "threshold graph",
-     "aliases": [
-      "threshold"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "outerplanar graph",
-     "aliases": [
-      "outerplanar"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "series-parallel graph",
-     "aliases": [
-      "series parallel graph"
-     ],
-     "depth": "deep"
     }
    ],
    "sources": [
     {
+     "kind": "url",
+     "ref": "https://www.graphclasses.org/",
+     "why": "ISGCI database of graph classes"
+    },
+    {
      "kind": "wiki",
-     "ref": "Category:Graph families",
-     "why": "graph class families"
+     "ref": "Category:Intersection classes of graphs",
+     "why": "graph classes"
     },
     {
      "kind": "wiki",
      "ref": "Category:Perfect graphs",
-     "why": "perfect graph subclasses"
-    },
-    {
-     "kind": "wiki",
-     "ref": "Category:Planar graphs",
-     "why": "planar graph kinds"
-    },
-    {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/List_of_graph_theory_topics",
-     "why": "includes graph class names"
+     "why": "perfect graph classes"
     }
    ]
   },
@@ -701,37 +502,36 @@
     {
      "name": "Erdős–Rényi graph",
      "aliases": [
-      "erdos-renyi",
-      "erdos renyi graph",
+      "erdos renyi",
+      "erdős–rényi model",
       "G(n,p)",
-      "random graph",
-      "gnp graph"
+      "gnp",
+      "random graph"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Barabási–Albert model",
      "aliases": [
-      "barabasi-albert",
-      "barabasi albert graph",
-      "preferential attachment"
+      "barabasi albert",
+      "preferential attachment",
+      "ba model"
      ],
      "depth": "mid"
     },
     {
      "name": "Watts–Strogatz graph",
      "aliases": [
-      "watts-strogatz",
+      "watts strogatz",
       "small-world network",
-      "small world graph",
-      "watts strogatz"
+      "small world"
      ],
      "depth": "mid"
     },
     {
      "name": "scale-free network",
      "aliases": [
-      "scale free graph",
+      "scale free",
       "scale-free graph"
      ],
      "depth": "mid"
@@ -739,14 +539,15 @@
     {
      "name": "stochastic block model",
      "aliases": [
-      "SBM",
-      "planted partition graph"
+      "sbm",
+      "planted partition"
      ],
      "depth": "deep"
     },
     {
      "name": "random geometric graph",
      "aliases": [
+      "rgg",
       "geometric random graph"
      ],
      "depth": "deep"
@@ -757,55 +558,19 @@
       "configuration graph"
      ],
      "depth": "deep"
-    },
-    {
-     "name": "random regular graph",
-     "aliases": [
-      "random k-regular graph"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Kleinberg small-world graph",
-     "aliases": [
-      "navigable small world",
-      "kleinberg graph"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Chung–Lu model",
-     "aliases": [
-      "chung-lu graph",
-      "expected degree graph"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Holme–Kim graph",
-     "aliases": [
-      "powerlaw cluster graph",
-      "holme kim"
-     ],
-     "depth": "deep"
     }
    ],
    "sources": [
-    {
-     "kind": "github",
-     "ref": "networkx/networkx",
-     "path": "networkx/generators",
-     "why": "random_graphs.py and related model generators"
-    },
     {
      "kind": "wiki",
      "ref": "Category:Random graphs",
      "why": "random graph models"
     },
     {
-     "kind": "wiki",
-     "ref": "Category:Network theory",
-     "why": "network models"
+     "kind": "github",
+     "ref": "networkx/networkx",
+     "path": "networkx/generators",
+     "why": "random_graphs and community generators"
     }
    ]
   },
@@ -824,17 +589,15 @@
      "name": "torus",
      "aliases": [
       "torus network",
-      "toroidal mesh",
-      "torus graph"
+      "torus topology"
      ],
      "depth": "mid"
     },
     {
-     "name": "mesh network",
+     "name": "mesh",
      "aliases": [
-      "mesh topology",
-      "2D mesh",
-      "mesh"
+      "mesh network",
+      "mesh topology"
      ],
      "depth": "mid"
     },
@@ -847,47 +610,17 @@
      "depth": "mid"
     },
     {
-     "name": "Clos network",
-     "aliases": [
-      "clos",
-      "folded clos"
-     ],
-     "depth": "mid"
-    },
-    {
      "name": "Beneš network",
      "aliases": [
       "benes network",
       "benes"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "star topology",
-     "aliases": [
-      "star network"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "ring topology",
-     "aliases": [
-      "ring network"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "dragonfly topology",
-     "aliases": [
-      "dragonfly network",
-      "dragonfly"
      ],
      "depth": "deep"
     },
     {
      "name": "cube-connected cycles",
      "aliases": [
-      "CCC",
+      "ccc",
       "cube connected cycles"
      ],
      "depth": "deep"
@@ -901,40 +634,10 @@
      "depth": "deep"
     },
     {
-     "name": "omega network",
+     "name": "dragonfly topology",
      "aliases": [
-      "omega"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "crossbar switch",
-     "aliases": [
-      "crossbar network",
-      "crossbar"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Slim Fly",
-     "aliases": [
-      "slimfly",
-      "slim fly topology"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Jellyfish topology",
-     "aliases": [
-      "jellyfish network",
-      "jellyfish"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "BCube",
-     "aliases": [
-      "bcube topology"
+      "dragonfly",
+      "dragonfly network"
      ],
      "depth": "deep"
     }
@@ -943,12 +646,12 @@
     {
      "kind": "wiki",
      "ref": "Category:Network topology",
-     "why": "network topology articles"
+     "why": "network topologies"
     },
     {
-     "kind": "wiki",
-     "ref": "Category:Graph families",
-     "why": "includes interconnection graphs like butterfly and CCC"
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Network_topology",
+     "why": "topology overview"
     }
    ]
   },
@@ -959,7 +662,7 @@
      "name": "line graph",
      "aliases": [
       "edge graph",
-      "line graph L(G)"
+      "line graphs"
      ],
      "depth": "mid"
     },
@@ -973,16 +676,8 @@
     {
      "name": "complement graph",
      "aliases": [
-      "complement",
-      "graph complement"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Cartesian product of graphs",
-     "aliases": [
-      "cartesian product",
-      "graph cartesian product"
+      "graph complement",
+      "complementary graph"
      ],
      "depth": "mid"
     },
@@ -1007,62 +702,14 @@
       "mycielski"
      ],
      "depth": "deep"
-    },
-    {
-     "name": "dual graph",
-     "aliases": [
-      "planar dual",
-      "dual"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Kronecker product graph",
-     "aliases": [
-      "tensor product graph",
-      "direct product graph",
-      "kronecker product"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "strong product of graphs",
-     "aliases": [
-      "strong product"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "lexicographic product of graphs",
-     "aliases": [
-      "lexicographic product"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "subdivision graph",
-     "aliases": [
-      "subdivision"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "square of a graph",
-     "aliases": [
-      "graph power",
-      "power graph"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Sierpiński graph",
-     "aliases": [
-      "sierpinski graph"
-     ],
-     "depth": "deep"
     }
    ],
    "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graph operations",
+     "why": "derived graph constructions"
+    },
     {
      "kind": "wiki",
      "ref": "Category:Graph products",
@@ -1070,14 +717,8 @@
     },
     {
      "kind": "wiki",
-     "ref": "Category:Graph operations",
-     "why": "derived graph constructions"
-    },
-    {
-     "kind": "github",
-     "ref": "networkx/networkx",
-     "path": "networkx/algorithms/operators",
-     "why": "product and complement operator constructions"
+     "ref": "Category:Algebraic graph theory",
+     "why": "Cayley, Johnson, Hamming graphs"
     }
    ]
   }

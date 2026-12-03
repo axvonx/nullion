@@ -71,3 +71,39 @@ e":"quiver","aliases":[],"judge":"race","why":"directed multigraph, named kind"}
 {"name":"word-representable graph","aliases":[],"judge":"heisenbug","why":"named graph class"}
 ]},"scripts/bank/mined/named-graph/resolved-03-aliases.json":{}}}
 stderr: usage: 9557 in, 2612 out
+--- gemini via claude:claude-sonnet-5-5 call, 23s, exit 0, prompt 5740 chars, stdout 3843 chars
+liases":[],"judge":"heisenbug","why":"gallery named family"},
+{"name":"helm graph","aliases":[],"judge":"heisenbug","why":"gallery named family"},
+{"name":"triangle graph","aliases":[],"judge":"npe","why":"K3 named graph"},
+{"name":"nested triangles graph","aliases":[],"judge":"heisenbug","why":"named graph family"},
+{"name":"Harris graph","aliases":[],"judge":"heisenbug","confidence":"low","why":"unsure of standard usage"},
+{"name":"Coates graph","aliases":[],"judge":"heisenbug","confidence":"low","why":"signal-flow graph, unsure"},
+{"name":"Hofman graph","aliases":[],"judge":"heisenbug","why":"gallery named graph"},
+{"name":"abstract syntax tree","aliases":["syntax tree"],"judge":"npe","why":"tree kind, real codebase"},
+{"name":"trie","aliases":["prefix tree"],"judge":"leak","why":"named tree kind"},
+{"name":"small-world network","aliases":["small-world graph"],"judge":"leak","why":"named network model"},
+{"name":"random graph","aliases":[],"judge":"npe","why":"named network model"},
+{"name":"quiver","aliases":[],"judge":"race","why":"named directed multigraph"},
+{"name":"knowledge graph","aliases":[],"judge":"leak","why":"application graph"},
+{"name":"constraint graph","aliases":[],"judge":"race","why":"named application graph"},
+{"name":"rectilinear Steiner tree","aliases":[],"judge":"heisenbug","why":"named Steiner tree kind"},
+{"name":"forest","aliases":[],"judge":"npe","why":"named acyclic graph kind"}
+]}, "scripts/bank/mined/named-graph/resolved-00-aliases.json": {}}}
+stderr: usage: 9956 in, 3652 out
+--- gemini via claude:claude-sonnet-5-5 call, 12s, exit 0, prompt 5740 chars, stdout 2354 chars
+ "judge": "heisenbug", "why": "named graph class"},
+{"name": "bivariegated graph", "aliases": [], "judge": "heisenbug", "why": "named graph class"},
+{"name": "map graph", "aliases": [], "judge": "heisenbug", "why": "named graph class"},
+{"name": "leaf power", "aliases": ["leaf power graph"], "judge": "heisenbug", "why": "named graph class"},
+{"name": "Cartesian product of graphs", "aliases": ["Cartesian product", "graph Cartesian product"], "judge": "race", "why": "named product graph"},
+{"name": "medial graph", "aliases": [], "judge": "heisenbug", "why": "derived planar graph"},
+{"name": "dual graph", "aliases": ["planar dual"], "judge": "leak", "why": "named derived graph"},
+{"name": "contact graph", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "possibly generic term"},
+{"name": "forcing graph", "aliases": [], "judge": "heisenbug", "why": "named graph family"},
+{"name": "bound graph", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "obscure, possibly generic"},
+{"name": "flip graph", "aliases": [], "judge": "heisenbug", "why": "named graph of flips"},
+{"name": "ancestral graph", "aliases": [], "judge": "heisenbug", "why": "named graphical model class"},
+{"name": "graph of a polytope", "aliases": ["polytope graph"], "judge": "heisenbug", "why": "named graph family"},
+{"name": "tree topology", "aliases": ["tree network"], "judge": "leak", "why": "interconnection topology"}
+]}, "scripts/bank/mined/named-graph/resolved-01-aliases.json": {}}}
+stderr: usage: 7510 in, 1856 out

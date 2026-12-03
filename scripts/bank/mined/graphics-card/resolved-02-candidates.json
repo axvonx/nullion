@@ -1,0 +1,210 @@
+{
+ "graphics-card": [
+  {
+   "name": "Quadro 6000",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named NVIDIA workstation model"
+  },
+  {
+   "name": "Radeon HD 4670",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named Radeon HD model"
+  },
+  {
+   "name": "Radeon HD 6000 series",
+   "aliases": [
+    "Radeon HD 6000"
+   ],
+   "judge": "leak",
+   "why": "Named Radeon series"
+  },
+  {
+   "name": "Radeon HD 7000 series",
+   "aliases": [
+    "Radeon HD 7000"
+   ],
+   "judge": "leak",
+   "why": "Named Radeon series"
+  },
+  {
+   "name": "Radeon HD 8000 series",
+   "aliases": [
+    "Radeon HD 8000"
+   ],
+   "judge": "race",
+   "why": "Named Radeon series"
+  },
+  {
+   "name": "Radeon HD 3200 Graphics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Integrated Radeon graphics product"
+  },
+  {
+   "name": "Radeon HD 4200 Graphics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Integrated Radeon graphics product"
+  },
+  {
+   "name": "Radeon RX 5000 series",
+   "aliases": [
+    "Radeon RX 5000",
+    "Radeon RX 5000M series"
+   ],
+   "judge": "npe",
+   "why": "Named Radeon series"
+  },
+  {
+   "name": "Radeon RX 6000 series",
+   "aliases": [
+    "Radeon RX 6000",
+    "Radeon RX 6000M series"
+   ],
+   "judge": "npe",
+   "why": "Named Radeon series"
+  },
+  {
+   "name": "Radeon RX 7000 series",
+   "aliases": [
+    "Radeon RX 7000",
+    "Radeon RX 7000M series"
+   ],
+   "judge": "npe",
+   "why": "Named Radeon series"
+  },
+  {
+   "name": "Radeon RX 9000 series",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Named Radeon series"
+  },
+  {
+   "name": "Radeon Pro Vega",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named pro Vega line"
+  },
+  {
+   "name": "Radeon Pro W6000 series",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named pro workstation series"
+  },
+  {
+   "name": "Radeon Pro V series",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named AMD virtualization GPU line"
+  },
+  {
+   "name": "Radeon Embedded",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Umbrella label, unsure naming"
+  },
+  {
+   "name": "FirePro S9150",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named FirePro server card"
+  },
+  {
+   "name": "FirePro Remote",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure series label, unsure"
+  },
+  {
+   "name": "Intel 810",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Intel integrated graphics chipset"
+  },
+  {
+   "name": "GMA 950",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named Intel GMA product"
+  },
+  {
+   "name": "GMA 3100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Intel GMA product"
+  },
+  {
+   "name": "GMA X3000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Intel GMA product"
+  },
+  {
+   "name": "GMA X4500",
+   "aliases": [
+    "GMA 4500"
+   ],
+   "judge": "heisenbug",
+   "why": "Named Intel GMA product"
+  },
+  {
+   "name": "GMA 500",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named Intel GMA product"
+  },
+  {
+   "name": "GMA 3600",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Intel GMA product"
+  },
+  {
+   "name": "Iris Pro Graphics",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named Intel Iris line"
+  },
+  {
+   "name": "Larrabee",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Cancelled GPU project, not product"
+  },
+  {
+   "name": "Radeon X600",
+   "aliases": [
+    "Radeon X600 Pro"
+   ],
+   "judge": "race",
+   "why": "Named Radeon X model"
+  },
+  {
+   "name": "Radeon X700",
+   "aliases": [
+    "Radeon X700 Pro"
+   ],
+   "judge": "race",
+   "why": "Named Radeon X model"
+  },
+  {
+   "name": "Radeon X1300",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named Radeon X model"
+  },
+  {
+   "name": "Radeon X1600",
+   "aliases": [
+    "Radeon X1600 Pro"
+   ],
+   "judge": "race",
+   "why": "Named Radeon X model"
+  }
+ ]
+}

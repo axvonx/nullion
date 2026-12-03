@@ -1,102 +1,102 @@
 {
- "Robertson graph": {
+ "highly irregular graph": {
   "member": true,
   "tier_ok": true,
-  "why": "Named special graph; listed in Wikipedia graph-family and graph categories."
+  "why": "Wikipedia graph families article; named graph class, obscure so Heisenbug fits"
  },
- "pancyclic graph": {
+ "trapezoid graph": {
   "member": true,
   "tier_ok": true,
-  "why": "Graph class defined by a structural property; listed in Wikipedia graph-family and graph categories."
+  "why": "Named graph class in Wikipedia graph families; deep specialist"
  },
- "mesh network": {
+ "expression tree": {
   "member": true,
   "tier_ok": true,
-  "why": "Named interconnection topology (scope lists mesh). Source line 'mesh network' in the kernel-head list. Drop the alias 'mesh': it is a common English word, too generic."
+  "why": "Named tree kind in LLVM/kernel sources; compiler people know it, NPE plausible"
  },
- "Johnson graph": {
+ "Watts–Strogatz graph": {
   "member": true,
   "tier_ok": true,
-  "why": "Named parametrised derived family; listed in Wikipedia graph-family and parametric-family categories."
+  "why": "Named small-world model; scope lists it as race, leak is close enough"
  },
- "Bull graph": {
+ "Kronecker graph": {
   "member": true,
   "tier_ok": true,
-  "why": "Named special graph; listed in Wikipedia graphs category."
+  "why": "Wikipedia graph family, network model; specialist"
  },
- "Schläfli graph": {
+ "leaf power": {
   "member": true,
-  "tier_ok": true,
-  "why": "Named special graph; listed in Wikipedia graph-family and graph categories. 'Schlafli' is a spelling variant, correctly kept only as an alias."
+  "tier_ok": false,
+  "why": "Real graph class (Wikipedia), but very obscure; Heisenbug fits better than race"
  },
- "toroidal graph": {
+ "Higman–Sims graph": {
   "member": true,
   "tier_ok": true,
-  "why": "Graph class defined by an embedding property; listed in Wikipedia graph-family and graph categories."
+  "why": "Named special graph, deep specialist"
  },
- "Turán graph": {
+ "multipartite graph": {
   "member": true,
-  "tier_ok": true,
-  "why": "Named parametrised family (scope lists Turán); listed in Wikipedia graph-family and parametric-family categories. 'Turan' is a spelling variant."
+  "tier_ok": false,
+  "why": "Named graph class; well known generalization of bipartite, race more plausible than leak"
  },
- "Barnette–Bosák–Lederberg graph": {
+ "Rado graph": {
   "member": true,
   "tier_ok": true,
-  "why": "Named special graph; listed in Wikipedia graph-family and graph categories."
+  "why": "Named infinite graph in Gallery of named graphs; deep"
  },
- "asteroidal triple-free graph": {
+ "Biggs–Smith graph": {
   "member": true,
   "tier_ok": true,
-  "why": "Graph class defined by a structural property; listed in Wikipedia graph-family and graph categories. 'AT-free' is an abbreviation alias."
+  "why": "Named special graph, deep specialist"
  },
- "arborescence": {
+ "vertex-transitive graph": {
   "member": true,
-  "tier_ok": true,
-  "why": "Named tree kind in the scope list; listed in Wikipedia graph-family and directed-graph categories as 'Arborescence (graph theory)'."
- },
- "king's graph": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named graph family defined by a shared rule; listed in Wikipedia graph-family and parametric-family categories. 'king graph' differs only by punctuation, so it is a valid alias."
- },
- "hypertree": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Tree kind for hypergraphs; listed in Wikipedia graph-family category and has its own article."
- },
- "hypercube graph": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named interconnection topology and family; scope gives it as an NPE example. Wikipedia article 'Hypercube graph' exists. Drop alias 'Qn' (under 3 characters), and note the cited category lines are folded and halved cube graphs, not this entry."
+  "tier_ok": false,
+  "why": "Named graph class; specialist knowledge, race fits better than leak"
  },
  "Laman graph": {
   "member": true,
   "tier_ok": true,
-  "why": "Named graph class defined by a rigidity property; listed in Wikipedia graph-family and graph categories."
- },
- "forest": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Tree and forest kind named in the scope list; Wikipedia article 'Forest' exists. Cited category lines are other forest variants, so the evidence for the bare name is the article."
- },
- "Poussin graph": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named special graph; listed in Wikipedia graphs category."
+  "why": "Named graph class from rigidity theory; specialist"
  },
  "Chang graphs": {
   "member": true,
+  "tier_ok": false,
+  "why": "Named special graphs (three strongly regular graphs); deep, Heisenbug fits better"
+ },
+ "Petersen family": {
+  "member": true,
   "tier_ok": true,
-  "why": "Named special graph family; listed in Wikipedia graph-family and graph categories."
+  "why": "Named family of seven graphs (Wikipedia); deep specialist"
  },
- "cograph": {
+ "planar graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists planar graph as npe"
+ },
+ "trivially perfect graph": {
   "member": true,
   "tier_ok": false,
-  "why": "Named graph class and listed in Wikipedia categories. The scope spec's anchor tier for cograph is heisenbug, not memory leak, so the tier is too shallow."
+  "why": "Named graph class, very obscure; Heisenbug fits better"
  },
- "circular-arc graph": {
+ "regular graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named graph class; widely known, npe plausible"
+ },
+ "partial k-tree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named graph class equivalent to bounded treewidth; deep"
+ },
+ "Moore graph": {
   "member": true,
   "tier_ok": false,
-  "why": "Named graph class, listed in the Wikipedia graph-family category. It is a specialist intersection class, closer to race or heisenbug than memory leak."
+  "why": "Named graph family; specialist but Heisenbug-ish rather than race"
+ },
+ "Clos network": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Interconnection topology named in scope; Wikipedia article; leak/race fit"
  }
 }

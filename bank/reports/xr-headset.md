@@ -70,13 +70,51 @@ Your file tier and the scored tier differ by more than one (your file wins; wort
 In the bank file but not scored: none
 
 
+## xr-headset
+_Name a VR or AR headset_
+
+Works on my machine:
+- [ ] Virtual Boy
+- [ ] Google Glass
+- [ ] Ivan Sutherland's head-mounted 3D display
+- [ ] Sword of Damocles
+- [ ] other: 
+
+Bit Flip:
+- [ ] VFX1 Headgear
+- [ ] Sega VR
+- [ ] Golden-i
+- [ ] VPL EyePhone
+- [ ] Sensorama
+- [ ] Q-Warrior
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 1 |
+| harvest | done | 10 |
+| filter | done | 33 |
+| compare | done | 0 |
+| escalate | done | 8 |
+| merge | done | 17 |
+| aliases | done | 8 |
+| recall | done | 70 |
+| links | done | 0 |
+| precision | done | 9 |
+| search | done | 0 |
+| report | running |  |
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-12-02 23:46 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-03 00:36 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - Bit Flip / Works on my machine are PRELIMINARY (Q-Warrior; Virtual Boy): the owner confirms or swaps them (reasons and contenders in the report)
@@ -87,8 +125,8 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 46, pass B kept 50 of 1296 harvested lines |
 | obvious coverage | PASS | 11/11 obvious answers accepted |
-| head recall | PASS | head 27/30 well-known probe answers playable (90%, bar 75% for claude-sonnet-5-5); all depths 39/62 (63%); 10 Inbox-only, 13 added to the Inbox; misses: RealWear, Meta Orion, Lenovo ThinkReality, Even Realities, Zeiss VR One, Merge VR, Sony Glasstron, Half Dome, Trimble XR, EagleEye, Fove, StarVR ... (design/recall/xr-headset-probe.md) |
-| link coverage | PASS | 35/51 answers have an article (35 found now) (69%); score.py looks up the rest itself |
+| head recall | PASS | head 19/20 well-known probe answers playable (95%, bar 80% for claude-sonnet-5-5); all depths 39/62 (63%); 23 Inbox-only, 0 added to the Inbox; misses: Fove, StarVR, OSVR, Dell Visor, Atari Jaguar VR, Play For Dream, RealWear, Meta Orion, Atheer AiR, ODG R-7, Lenovo ThinkReality, Viture ... (design/recall/xr-headset-probe.md) |
+| link coverage | PASS | 35/51 answers have an article (0 found now) (69%); score.py looks up the rest itself |
 | precision | PASS | 20/20 sampled answers are members (100%), 19/20 with acceptable tier |
 | answer count | PASS | 51 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
@@ -159,8 +197,8 @@ Bit Flip:
 | escalate | done | 8 |
 | merge | done | 17 |
 | aliases | done | 8 |
-| recall | done | 70 |
+| recall | done | 8 |
 | links | done | 0 |
-| precision | done | 9 |
+| precision | done | 0 |
 | search | done | 0 |
 | report | running |  |

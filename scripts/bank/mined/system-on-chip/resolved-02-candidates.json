@@ -1,0 +1,300 @@
+{
+ "system-on-chip": [
+  {
+   "name": "RZ/N2H",
+   "aliases": [
+    "r9a09g087"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas industrial Ethernet SoC"
+  },
+  {
+   "name": "RZ/G2N",
+   "aliases": [
+    "r8a774b1"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ/G2 SoC"
+  },
+  {
+   "name": "RZ/G2H",
+   "aliases": [
+    "r8a774e1"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ/G2 SoC"
+  },
+  {
+   "name": "RZ/G2E",
+   "aliases": [
+    "r8a774c0"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ/G2 SoC"
+  },
+  {
+   "name": "TI AM62A",
+   "aliases": [
+    "AM62A"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Sitara vision SoC"
+  },
+  {
+   "name": "TI AM62P",
+   "aliases": [
+    "AM62P"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Sitara SoC"
+  },
+  {
+   "name": "TI AM65x",
+   "aliases": [
+    "AM65x",
+    "AM654"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Sitara AM65x family"
+  },
+  {
+   "name": "TI AM68",
+   "aliases": [
+    "AM68"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Jacinto SoC"
+  },
+  {
+   "name": "TI AM69",
+   "aliases": [
+    "AM69"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Jacinto SoC"
+  },
+  {
+   "name": "TI AM67A",
+   "aliases": [
+    "AM67A"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Sitara vision SoC"
+  },
+  {
+   "name": "TI J7200",
+   "aliases": [
+    "J7200"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Jacinto 7 automotive SoC"
+  },
+  {
+   "name": "TI J721S2",
+   "aliases": [
+    "J721S2"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Jacinto 7 SoC"
+  },
+  {
+   "name": "TI J784S4",
+   "aliases": [
+    "J784S4"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Jacinto 7 SoC"
+  },
+  {
+   "name": "TI J722S",
+   "aliases": [
+    "J722S"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Jacinto 7 SoC"
+  },
+  {
+   "name": "Snapdragon Wear 4100+",
+   "aliases": [
+    "Wear 4100+"
+   ],
+   "judge": "race",
+   "why": "Qualcomm wearable SoC"
+  },
+  {
+   "name": "Qualcomm QCC5100",
+   "aliases": [
+    "QCC5120"
+   ],
+   "judge": "heisenbug",
+   "why": "Qualcomm Bluetooth audio SoC"
+  },
+  {
+   "name": "MediaTek MT6595",
+   "aliases": [
+    "MT6595"
+   ],
+   "judge": "race",
+   "why": "MediaTek octa-core mobile SoC"
+  },
+  {
+   "name": "MediaTek Helio X30",
+   "aliases": [
+    "Helio X30",
+    "MT6799"
+   ],
+   "judge": "race",
+   "why": "MediaTek deca-core mobile SoC"
+  },
+  {
+   "name": "MediaTek Dimensity 9000",
+   "aliases": [
+    "MT6983"
+   ],
+   "judge": "leak",
+   "why": "MediaTek flagship 5G SoC"
+  },
+  {
+   "name": "MediaTek MT2503",
+   "aliases": [
+    "MT2503"
+   ],
+   "judge": "heisenbug",
+   "why": "MediaTek wearable SoC"
+  },
+  {
+   "name": "MediaTek MT6575",
+   "aliases": [
+    "MT6575"
+   ],
+   "judge": "race",
+   "why": "MediaTek single-core mobile SoC"
+  },
+  {
+   "name": "Exynos 5420",
+   "aliases": [
+    "Exynos 5 Octa 5420"
+   ],
+   "judge": "race",
+   "why": "Samsung Exynos SoC"
+  },
+  {
+   "name": "Exynos 2100",
+   "aliases": [
+    "S5E9840"
+   ],
+   "judge": "race",
+   "why": "Samsung Exynos SoC"
+  },
+  {
+   "name": "Exynos 2600",
+   "aliases": [
+    "S5E9965"
+   ],
+   "judge": "race",
+   "why": "Samsung Exynos SoC"
+  },
+  {
+   "name": "Exynos 9110",
+   "aliases": [
+    "SC59110XSC"
+   ],
+   "judge": "heisenbug",
+   "why": "Samsung wearable Exynos SoC"
+  },
+  {
+   "name": "Exynos 1280",
+   "aliases": [
+    "S5E8825"
+   ],
+   "judge": "race",
+   "why": "Samsung Exynos SoC"
+  },
+  {
+   "name": "Apple A10 Fusion",
+   "aliases": [
+    "Apple A10"
+   ],
+   "judge": "leak",
+   "why": "Apple A-series SoC"
+  },
+  {
+   "name": "Apple A15 Bionic",
+   "aliases": [
+    "Apple A15"
+   ],
+   "judge": "leak",
+   "why": "Apple A-series SoC"
+  },
+  {
+   "name": "Apple M3 Max",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Apple M3 family die"
+  },
+  {
+   "name": "Rockchip RK3530",
+   "aliases": [
+    "RK3530"
+   ],
+   "judge": "heisenbug",
+   "why": "Rockchip SoC"
+  },
+  {
+   "name": "Rockchip x3-C3230RK",
+   "aliases": [
+    "x3-C3230RK"
+   ],
+   "judge": "heisenbug",
+   "why": "Rockchip SoFIA Atom SoC"
+  },
+  {
+   "name": "Allwinner A31",
+   "aliases": [
+    "A31"
+   ],
+   "judge": "race",
+   "why": "Allwinner quad-core SoC"
+  },
+  {
+   "name": "Allwinner A523",
+   "aliases": [
+    "A523"
+   ],
+   "judge": "race",
+   "why": "Allwinner octa-core SoC"
+  },
+  {
+   "name": "Allwinner H5",
+   "aliases": [],
+   "judge": "race",
+   "why": "Allwinner quad-core SoC"
+  },
+  {
+   "name": "Allwinner F1C200s",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Allwinner ARM9 SoC"
+  },
+  {
+   "name": "Allwinner R40",
+   "aliases": [
+    "R40"
+   ],
+   "judge": "race",
+   "why": "Allwinner quad-core SoC"
+  },
+  {
+   "name": "MT6572",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MediaTek dual-core mobile SoC"
+  },
+  {
+   "name": "MT6582",
+   "aliases": [],
+   "judge": "race",
+   "why": "MediaTek quad-core mobile SoC"
+  }
+ ]
+}

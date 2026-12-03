@@ -1,22 +1,225 @@
 {
  "named-graph": [
   {
-   "name": "windmill graph",
+   "name": "homogeneous graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "multipartite graph",
+   "aliases": [
+    "k-partite graph"
+   ],
+   "judge": "leak",
+   "why": "named graph class"
+  },
+  {
+   "name": "toroidal graph",
+   "aliases": [],
+   "judge": "race",
+   "why": "named graph class"
+  },
+  {
+   "name": "dense graph",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named graph family"
+  },
+  {
+   "name": "ordered graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph variant"
+  },
+  {
+   "name": "rooted graph",
+   "aliases": [],
+   "judge": "race",
+   "why": "named graph variant"
+  },
+  {
+   "name": "skew-symmetric graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named directed graph kind"
+  },
+  {
+   "name": "Laves graph",
+   "aliases": [
+    "diamond cubic"
+   ],
+   "judge": "heisenbug",
+   "why": "single named graph"
+  },
+  {
+   "name": "bond graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "modelling diagram, maybe not graph"
+  },
+  {
+   "name": "code property graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "application graph"
+  },
+  {
+   "name": "disjunctive graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "scheduling graph kind"
+  },
+  {
+   "name": "transpose graph",
+   "aliases": [],
+   "judge": "race",
+   "why": "named directed graph"
+  },
+  {
+   "name": "Archimedean graph",
    "aliases": [],
    "judge": "heisenbug",
    "why": "named graph family"
   },
   {
-   "name": "molecular graph",
+   "name": "McKay–Miller–Širáň graph",
    "aliases": [],
-   "judge": "race",
-   "why": "well-known application graph"
+   "judge": "heisenbug",
+   "why": "named graph family"
   },
   {
-   "name": "knowledge graph",
+   "name": "Petersen family",
    "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph family"
+  },
+  {
+   "name": "Heawood family",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph family"
+  },
+  {
+   "name": "Tutte–Coxeter graph",
+   "aliases": [
+    "Tutte eight-cage"
+   ],
+   "judge": "heisenbug",
+   "why": "single named graph"
+  },
+  {
+   "name": "Robertson–Wegner graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "single named graph"
+  },
+  {
+   "name": "Biggs–Smith graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "evidence names Biggs–Smith"
+  },
+  {
+   "name": "utility graph",
+   "aliases": [
+    "K3,3"
+   ],
+   "judge": "npe",
+   "why": "K3,3 common name"
+  },
+  {
+   "name": "truncated tetrahedron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named polyhedral graph"
+  },
+  {
+   "name": "truncated cube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "gallery named graph"
+  },
+  {
+   "name": "truncated octahedron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "gallery named graph"
+  },
+  {
+   "name": "truncated dodecahedron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "gallery named graph"
+  },
+  {
+   "name": "gear graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "gallery named family"
+  },
+  {
+   "name": "helm graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "gallery named family"
+  },
+  {
+   "name": "triangle graph",
+   "aliases": [],
+   "judge": "npe",
+   "why": "K3 named graph"
+  },
+  {
+   "name": "nested triangles graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph family"
+  },
+  {
+   "name": "Harris graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "unsure of standard usage"
+  },
+  {
+   "name": "Coates graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "signal-flow graph, unsure"
+  },
+  {
+   "name": "Hofman graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "gallery named graph"
+  },
+  {
+   "name": "abstract syntax tree",
+   "aliases": [
+    "syntax tree"
+   ],
+   "judge": "npe",
+   "why": "tree kind, real codebase"
+  },
+  {
+   "name": "trie",
+   "aliases": [
+    "prefix tree"
+   ],
    "judge": "leak",
-   "why": "well-known application graph"
+   "why": "named tree kind"
+  },
+  {
+   "name": "small-world network",
+   "aliases": [
+    "small-world graph"
+   ],
+   "judge": "leak",
+   "why": "named network model"
   },
   {
    "name": "random graph",
@@ -25,245 +228,34 @@
    "why": "named network model"
   },
   {
-   "name": "binary search tree",
+   "name": "quiver",
    "aliases": [],
-   "judge": "npe",
-   "why": "named tree kind"
+   "judge": "race",
+   "why": "named directed multigraph"
   },
   {
-   "name": "red-black tree",
-   "aliases": [],
-   "judge": "npe",
-   "why": "named tree kind"
-  },
-  {
-   "name": "Barabási–Albert model",
-   "aliases": [
-    "Barabási–Albert graph",
-    "preferential attachment graph"
-   ],
-   "judge": "leak",
-   "why": "named network model"
-  },
-  {
-   "name": "Watts–Strogatz model",
-   "aliases": [
-    "Watts–Strogatz graph"
-   ],
-   "judge": "leak",
-   "why": "named network model"
-  },
-  {
-   "name": "complement graph",
+   "name": "knowledge graph",
    "aliases": [],
    "judge": "leak",
-   "why": "derived graph in scope"
+   "why": "application graph"
   },
   {
-   "name": "generalized Petersen graph",
+   "name": "constraint graph",
    "aliases": [],
    "judge": "race",
-   "why": "named graph family"
+   "why": "named application graph"
   },
   {
-   "name": "antiprism graph",
+   "name": "rectilinear Steiner tree",
    "aliases": [],
-   "judge": "race",
-   "why": "named graph family"
+   "judge": "heisenbug",
+   "why": "named Steiner tree kind"
   },
   {
-   "name": "intersection graph",
-   "aliases": [],
-   "judge": "race",
-   "why": "named graph class"
-  },
-  {
-   "name": "triangle-free graph",
-   "aliases": [],
-   "judge": "race",
-   "why": "named graph class"
-  },
-  {
-   "name": "quartic graph",
-   "aliases": [],
-   "judge": "race",
-   "why": "regular graph class"
-  },
-  {
-   "name": "Hamiltonian graph",
-   "aliases": [],
-   "judge": "race",
-   "why": "graph class listed in scope"
-  },
-  {
-   "name": "Eulerian graph",
-   "aliases": [],
-   "judge": "race",
-   "why": "graph class listed in scope"
-  },
-  {
-   "name": "Steiner tree",
-   "aliases": [
-    "rectilinear Steiner tree"
-   ],
-   "judge": "race",
-   "why": "tree kind listed in scope"
-  },
-  {
-   "name": "random recursive tree",
-   "aliases": [],
-   "judge": "race",
-   "why": "named random tree model"
-  },
-  {
-   "name": "random regular graph",
-   "aliases": [],
-   "judge": "race",
-   "why": "named random graph family"
-  },
-  {
-   "name": "random tree",
-   "aliases": [],
-   "judge": "race",
-   "confidence": "low",
-   "why": "possibly generic phrase"
-  },
-  {
-   "name": "Merkle tree",
-   "aliases": [
-    "hash tree"
-   ],
-   "judge": "npe",
-   "why": "named tree kind"
-  },
-  {
-   "name": "expression tree",
+   "name": "forest",
    "aliases": [],
    "judge": "npe",
-   "why": "named tree kind"
-  },
-  {
-   "name": "interval tree",
-   "aliases": [],
-   "judge": "leak",
-   "why": "named tree kind"
-  },
-  {
-   "name": "parse tree",
-   "aliases": [],
-   "judge": "npe",
-   "why": "named tree kind"
-  },
-  {
-   "name": "data dependence graph",
-   "aliases": [],
-   "judge": "race",
-   "why": "dependency graph kind"
-  },
-  {
-   "name": "signal-flow graph",
-   "aliases": [
-    "signal flow graph"
-   ],
-   "judge": "race",
-   "why": "named directed graph kind"
-  },
-  {
-   "name": "bond graph",
-   "aliases": [],
-   "judge": "race",
-   "confidence": "low",
-   "why": "modelling diagram, graph status unsure"
-  },
-  {
-   "name": "and-inverter graph",
-   "aliases": [
-    "AIG"
-   ],
-   "judge": "race",
-   "why": "named directed graph kind"
-  },
-  {
-   "name": "transpose graph",
-   "aliases": [],
-   "judge": "race",
-   "why": "named derived digraph"
-  },
-  {
-   "name": "collaboration graph",
-   "aliases": [
-    "collaboration network"
-   ],
-   "judge": "race",
-   "why": "well-known application graph"
-  },
-  {
-   "name": "null graph",
-   "aliases": [
-    "empty graph"
-   ],
-   "judge": "race",
-   "why": "named basic graph"
-  },
-  {
-   "name": "Zachary's karate club",
-   "aliases": [
-    "karate club graph"
-   ],
-   "judge": "race",
-   "why": "named dataset graph"
-  },
-  {
-   "name": "arrangement graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "named graph family"
-  },
-  {
-   "name": "folded cube graph",
-   "aliases": [
-    "folded hypercube"
-   ],
-   "judge": "heisenbug",
-   "why": "named graph family"
-  },
-  {
-   "name": "halved cube graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "named graph family"
-  },
-  {
-   "name": "Clos network",
-   "aliases": [],
-   "judge": "race",
-   "why": "interconnection topology in scope"
-  },
-  {
-   "name": "Goldner–Harary graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "named special graph"
-  },
-  {
-   "name": "Henson graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "named graph family"
-  },
-  {
-   "name": "Dürer graph",
-   "aliases": [
-    "Durer graph"
-   ],
-   "judge": "heisenbug",
-   "why": "named special graph"
-  },
-  {
-   "name": "Errera graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "named special graph"
+   "why": "named acyclic graph kind"
   }
  ]
 }

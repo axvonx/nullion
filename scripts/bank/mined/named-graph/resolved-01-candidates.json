@@ -1,230 +1,145 @@
 {
  "named-graph": [
   {
-   "name": "Foster graph",
+   "name": "bipartite double cover",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Named cubic symmetric graph"
+   "why": "derived graph, own name"
   },
   {
-   "name": "Gewirtz graph",
+   "name": "Shannon multigraph",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Named strongly regular graph"
+   "why": "named multigraph family"
   },
   {
-   "name": "Hall–Janko graph",
+   "name": "locally linear graph",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Named special graph"
+   "why": "named graph family"
   },
   {
-   "name": "McLaughlin graph",
+   "name": "common graph",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Named strongly regular graph"
+   "why": "named graph class"
   },
   {
-   "name": "Suzuki graph",
+   "name": "word-representable graph",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Named special graph"
+   "why": "named graph class"
   },
   {
-   "name": "Sylvester graph",
+   "name": "bisplit graph",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Named special graph"
+   "why": "named graph class"
   },
   {
-   "name": "Livingstone graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named special graph"
-  },
-  {
-   "name": "Perkel graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named special graph"
-  },
-  {
-   "name": "Biggs–Smith graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named distance-regular graph"
-  },
-  {
-   "name": "Brinkmann graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named special graph"
-  },
-  {
-   "name": "Robertson graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named (4,5)-cage"
-  },
-  {
-   "name": "Harries graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named cage graph"
-  },
-  {
-   "name": "Harries–Wong graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named cage graph"
-  },
-  {
-   "name": "Meredith graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named special graph"
-  },
-  {
-   "name": "Meringer graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named special graph"
-  },
-  {
-   "name": "Ljubljana graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named semisymmetric graph"
-  },
-  {
-   "name": "Holt graph",
+   "name": "indifference graph",
    "aliases": [
-    "Doyle graph"
+    "unit interval graph"
+   ],
+   "judge": "race",
+   "why": "named interval graph class"
+  },
+  {
+   "name": "line perfect graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "bivariegated graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "map graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph class"
+  },
+  {
+   "name": "leaf power",
+   "aliases": [
+    "leaf power graph"
    ],
    "judge": "heisenbug",
-   "why": "Named special graph"
+   "why": "named graph class"
   },
   {
-   "name": "Walther graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named planar graph"
-  },
-  {
-   "name": "Sousselier graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named hypohamiltonian graph"
-  },
-  {
-   "name": "Poussin graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named planar graph"
-  },
-  {
-   "name": "Wells graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named distance-regular graph"
-  },
-  {
-   "name": "Tietze's graph",
+   "name": "Cartesian product of graphs",
    "aliases": [
-    "Tietze graph"
+    "Cartesian product",
+    "graph Cartesian product"
+   ],
+   "judge": "race",
+   "why": "named product graph"
+  },
+  {
+   "name": "medial graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "derived planar graph"
+  },
+  {
+   "name": "dual graph",
+   "aliases": [
+    "planar dual"
+   ],
+   "judge": "leak",
+   "why": "named derived graph"
+  },
+  {
+   "name": "contact graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "possibly generic term"
+  },
+  {
+   "name": "forcing graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph family"
+  },
+  {
+   "name": "bound graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure, possibly generic"
+  },
+  {
+   "name": "flip graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graph of flips"
+  },
+  {
+   "name": "ancestral graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named graphical model class"
+  },
+  {
+   "name": "graph of a polytope",
+   "aliases": [
+    "polytope graph"
    ],
    "judge": "heisenbug",
-   "why": "Named special graph"
+   "why": "named graph family"
   },
   {
-   "name": "Bidiakis cube",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named cubic graph"
-  },
-  {
-   "name": "Cameron graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named strongly regular graph"
-  },
-  {
-   "name": "Dejter graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named special graph"
-  },
-  {
-   "name": "Ellingham–Horton graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named special graph"
-  },
-  {
-   "name": "Balaban 10-cage",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named cage graph"
-  },
-  {
-   "name": "Balaban 11-cage",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named cage graph"
-  },
-  {
-   "name": "Tutte 12-cage",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named cage graph"
-  },
-  {
-   "name": "Tutte–Coxeter graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named cage graph"
-  },
-  {
-   "name": "Foster cage",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named cage graphs"
-  },
-  {
-   "name": "Barnette–Bosák–Lederberg graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named nonhamiltonian polyhedral graph"
-  },
-  {
-   "name": "Berlekamp–Van Lint–Seidel graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named strongly regular graph"
-  },
-  {
-   "name": "Brouwer–Haemers graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named strongly regular graph"
-  },
-  {
-   "name": "Robertson–Wegner graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named cage graph"
-  },
-  {
-   "name": "Wiener–Araya graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named hypohamiltonian planar graph"
-  },
-  {
-   "name": "Kittell graph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named planar graph"
+   "name": "tree topology",
+   "aliases": [
+    "tree network"
+   ],
+   "judge": "leak",
+   "why": "interconnection topology"
   }
  ]
 }

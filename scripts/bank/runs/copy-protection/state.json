@@ -59,43 +59,43 @@
   },
   "recall": {
    "status": "done",
-   "started": "2026-12-02T23:44:40+00:00",
-   "seconds": 44,
+   "started": "2026-12-03T00:36:13+00:00",
+   "seconds": 11,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:24+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:24+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-12-02T23:45:24+00:00",
+   "started": "2026-12-03T00:36:24+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:24+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:24+00:00"
   },
   "precision": {
    "status": "done",
-   "started": "2026-12-02T23:45:24+00:00",
+   "started": "2026-12-03T00:36:24+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:24+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:24+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-12-02T23:45:24+00:00",
+   "started": "2026-12-03T00:36:24+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:24+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:25+00:00"
   },
   "report": {
    "status": "done",
-   "started": "2026-12-02T23:45:24+00:00",
+   "started": "2026-12-03T00:36:25+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:45:24+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:25+00:00"
   }
  },
  "gates": {
@@ -112,7 +112,7 @@
   "head recall": {
    "stage": "recall",
    "level": "pass",
-   "detail": "head 11/13 well-known probe answers playable (85%, bar 75% for claude-sonnet-5-5); all depths 52/71 (73%); 16 Inbox-only, 3 added to the Inbox; misses: CPPM, Irdeto, OMA DRM, Verimatrix, SDMI, Microsoft Reader DRM, Arxan, Armadillo, Rockey, Sentinel SuperPro, V-Max!, Vorpal ... (design/recall/copy-protection-probe.md)"
+   "detail": "head 10/10 well-known probe answers playable (100%, bar 80% for claude-sonnet-5-5); all depths 52/71 (73%); 19 Inbox-only, 0 added to the Inbox; misses: CPPM, ProtectDisc, Irdeto, OMA DRM, Verimatrix, SDMI, Microsoft Reader DRM, Arxan, Armadillo, ASProtect, Sentinel LDK, Rockey ... (design/recall/copy-protection-probe.md)"
   },
   "link coverage": {
    "stage": "links",
@@ -160,14 +160,14 @@
  "obvious": "copy-protection: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "sources": "21 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/copy-protection.md)",
  "recall": {
-  "head_share": 0.846,
-  "head_n": 13,
-  "bar": 0.75,
+  "head_share": 1.0,
+  "head_n": 10,
+  "bar": 0.8,
   "writer": "claude-sonnet-5-5",
   "playable": 52,
   "real": 71,
-  "inbox_only": 16,
-  "added": 3,
+  "inbox_only": 19,
+  "added": 0,
   "not_members": 2,
   "report": "design/recall/copy-protection-probe.md"
  },

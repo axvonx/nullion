@@ -1,155 +1,159 @@
 # Head-recall probe: tech-conference (Name a tech conference or trade show)
 
-Head (36 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 67% playable, bar 75%. All depths: 84 of 133 real probe answers are playable (63%); 45 only in the Inbox; 4 new ones added to the Inbox; 3 probe answers judged not members (out of scope or not real).
+Head (25 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 84% playable, bar 80%. All depths: 89 of 141 real probe answers are playable (63%); 51 only in the Inbox; 1 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
-- academic research conferences: SIGMOD, VLDB, EuroSys
-- community and unconference formats: BarCamp, DevOpsDays, PennApps, Hackaday Supercon, OpenStack Summit, WordCamp, TreeHacks, Major League Hacking, Global Game Jam
-- consumer and industry trade shows: PAX, Embedded World
-- hardware and chip events: OCP Global Summit, Flash Memory Summit, Arm TechCon, RISC-V Summit, Snapdragon Summit, VLSI Symposium, Storage Developer Conference
-- historical events: Hackers Conference, Emerging Technology Conference, AppleFest, DECUS Symposium
-- open-source and developer conferences: EuroPython, RustConf, GopherCon, JSConf, Strange Loop, QCon, DjangoCon, RubyConf, Akademy, BSDCan, EuroBSDCon, SciPy Conference, CppCon
-- security and hacker conferences: Hack in the Box, USENIX Security, ACM CCS, NDSS, CanSecWest, ToorCon, REcon, TROOPERS
-- vendor and platform events: Oracle OpenWorld, Red Hat Summit, Adobe MAX, Google Cloud Next, GitHub Universe, Snowflake Summit
+- community and unconference formats: BarCamp, DevOpsDays, MLH Hackathons, Global Game Jam, Hackaday Supercon, Open Hardware Summit, Ubuntu Summit, PennApps
+- consumer and industry trade shows: PAX, Embedded World, Electronica, Slush, Hannover Messe
+- hardware and chip events: Hot Chips, OCP Global Summit, Flash Memory Summit, RISC-V Summit, Embedded Systems Conference, Microprocessor Forum, Intel Innovation
+- historical events: Spring Joint Computer Conference, Hackers Conference, Internet World, Comdex Fall
+- open-source and developer conferences: EuroPython, GopherCon, RustConf, JSConf, Strange Loop, QCon, DjangoCon, Kernel Recipes, Akademy, React Conf, EuroRust, PyData, FOSSASIA Summit, NodeConf
+- security and hacker conferences: Hack in the Box, CanSecWest, ToorCon, TROOPERS
+- vendor and platform events: Oracle OpenWorld, Meta Connect, Red Hat Summit, Google Cloud Next, GitHub Universe, Adobe MAX, Samsung Developer Conference, Snowflake Summit, Atlassian Team, Unite, Autodesk University
 
 ## Inbox only (rejected in play until promoted)
-- SIGMOD
-- VLDB
-- EuroSys
 - Hack in the Box
-- USENIX Security
-- ACM CCS
-- NDSS
 - CanSecWest
 - ToorCon
-- REcon
 - TROOPERS
 - EuroPython
-- RustConf
 - GopherCon
+- RustConf
 - JSConf
 - Strange Loop
 - QCon
 - DjangoCon
-- RubyConf
+- Kernel Recipes
 - Akademy
-- BSDCan
-- EuroBSDCon
-- SciPy Conference
+- React Conf
+- EuroRust
+- PyData
+- FOSSASIA Summit
+- NodeConf
 - Oracle OpenWorld
+- Meta Connect
 - Red Hat Summit
-- Adobe MAX
 - Google Cloud Next
 - GitHub Universe
+- Adobe MAX
+- Samsung Developer Conference
 - Snowflake Summit
+- Atlassian Team
+- Unite
+- Autodesk University
 - PAX
 - Embedded World
+- Electronica
+- Slush
+- Hot Chips
 - OCP Global Summit
 - Flash Memory Summit
-- Arm TechCon
 - RISC-V Summit
-- Snapdragon Summit
-- VLSI Symposium
+- Embedded Systems Conference
+- Microprocessor Forum
+- Intel Innovation
 - BarCamp
 - DevOpsDays
-- PennApps
+- MLH Hackathons
+- Global Game Jam
 - Hackaday Supercon
-- OpenStack Summit
-- WordCamp
-- TreeHacks
+- Open Hardware Summit
+- Ubuntu Summit
+- PennApps
+- Spring Joint Computer Conference
 - Hackers Conference
+- Internet World
 
 ## Judged
-- CppCon (×1): **to the Inbox** as CppCon (leak): Annual flagship C++ developer conference held since 2014.
-- Storage Developer Conference (×1): **to the Inbox** as Storage Developer Conference (heisenbug): SNIA's annual SDC is a recurring named storage developer conference.
-- Major League Hacking (×1): not an answer: MLH is an organization that runs hackathons, not an event series itself.
-- Global Game Jam (×1): not an answer: It is a recurring game-development jam, a competition-style event rather than a conference or trade show.
-- Emerging Technology Conference (×1): not an answer: Name is generic and I can't confirm a specific recurring series by that name.
-- AppleFest (×1): **to the Inbox** as AppleFest (heisenbug): Defunct Mac/Apple II user expo series run by Mac Publishing in the 1980s-90s.
-- DECUS Symposium (×1): **to the Inbox** as DECUS Symposium (heisenbug): Recurring symposium of the Digital Equipment Computer Users Society, now defunct.
+- Hannover Messe (×1): **to the Inbox** as Hannover Messe (race): Annual industrial technology trade fair in Hannover with a large digital/IT program, and the parent event of CeBIT's lineage; computing-adjacent with substantial technology content.
+- Comdex Fall (×1): the model's name 'COMDEX' is already in the bank: Fall COMDEX was the Las Vegas edition of the defunct COMDEX computer trade show series; counts as the COMDEX series.
 
 ## Covered
 - SIGGRAPH
 - NeurIPS
 - ICML
 - CVPR
-- CHI
 - ICSE
-- PLDI
+- CHI
+- USENIX ATC
+- ICLR
 - SOSP
 - OSDI
+- PLDI
 - POPL
 - STOC
 - FOCS
+- SIGMOD
+- VLDB
 - NSDI
 - SIGCOMM
+- EuroSys
 - ISCA
-- ICLR
-- USENIX ATC
 - ASPLOS
-- OOPSLA
+- ACL
 - DEF CON
 - Black Hat
 - RSA Conference
 - Chaos Communication Congress
+- USENIX Security
 - BSides
 - ShmooCon
 - IEEE Symposium on Security and Privacy
-- DerbyCon
-- Hackers on Planet Earth
+- NDSS
+- ACM CCS
+- HOPE
+- SummerCon
+- Chaos Communication Camp
 - PyCon
 - FOSDEM
 - KubeCon
-- OSCON
 - linux.conf.au
+- OSCON
+- SciPy Conference
 - Linux Plumbers Conference
-- DebConf
 - GUADEC
 - WWDC
 - Google I/O
 - Microsoft Build
 - AWS re:Invent
-- Nvidia GTC
 - Dreamforce
 - Cisco Live
+- Nvidia GTC
 - Microsoft Ignite
-- Meta Connect
+- VMware Explore
 - JavaOne
-- VMworld
 - Microsoft PDC
 - CES
 - Computex
-- Mobile World Congress
 - E3
+- MWC
 - Gamescom
+- COMDEX
 - IFA
 - CeBIT
-- Game Developers Conference
+- GDC
 - Tokyo Game Show
 - Web Summit
-- GITEX
-- ChinaJoy
-- TechCrunch Disrupt
-- Hot Chips
+- SXSW
 - Intel Developer Forum
 - Supercomputing
 - ISSCC
 - ISC High Performance
 - IEDM
+- VLSI Symposium
 - Design Automation Conference
 - Maker Faire
 - Open Source Summit
+- DebConf
+- Wikimania
 - HackMIT
-- Chaos Communication Camp
-- EMF Camp
-- COMDEX
 - West Coast Computer Faire
 - Macworld Expo
 - Interop
 - Fall Joint Computer Conference
-- Spring Joint Computer Conference
 - National Computer Conference
-- LinuxWorld Expo
-- Web 2.0 Summit
-- DEMO Conference
-- MacHack
+- WinHEC
+- Lotusphere
+- Novell BrainShare
+- Seybold Seminars
+- Apple Expo

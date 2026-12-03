@@ -1,142 +1,151 @@
 [
  {
-  "name": "SiS 6326",
+  "name": "Intel Extreme Graphics",
+  "aliases": [
+   "Extreme Graphics",
+   "Extreme Graphics 2"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GeForce GT 1030",
   "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Yamaha V9938",
+  "aliases": [
+   "V9938"
+  ],
   "tier": "Heisenbug"
  },
  {
-  "name": "S3 Trio",
+  "name": "Radeon X1900 XTX",
   "aliases": [
-   "Trio64"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "All-in-Wonder",
-  "aliases": [
-   "ATI All-in-Wonder"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "RTX 3080",
-  "aliases": [
-   "GeForce RTX 3080",
-   "3080"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Matrox G400",
-  "aliases": [
-   "G400"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "Radeon X1000 series",
-  "aliases": [
-   "Radeon X1000",
+   "Radeon X1900 XT",
+   "Radeon X1900 GT",
    "Radeon X1900"
   ],
   "tier": "Memory leak"
  },
  {
-  "name": "Radeon HD 8000 series",
+  "name": "Radeon X850 XT",
   "aliases": [
-   "Radeon HD 8000"
+   "Radeon X850 Pro",
+   "Radeon X850 XT Platinum Edition",
+   "Radeon X850"
   ],
   "tier": "Race condition"
  },
  {
-  "name": "PowerVR",
-  "aliases": [
-   "powervr250"
-  ],
+  "name": "Titan RTX",
+  "aliases": [],
   "tier": "Memory leak"
- },
- {
-  "name": "Amiga Enhanced Chip Set",
-  "aliases": [
-   "ECS"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "Intel740",
-  "aliases": [
-   "i740",
-   "Intel i740"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "GeForce 7 series",
-  "aliases": [
-   "GeForce 7"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Nvidia Tesla",
-  "aliases": [
-   "Tesla",
-   "Tesla GPU"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "RIVA 128",
-  "aliases": [
-   "NV3",
-   "RIVA128ZX"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "Extended Graphics Array",
-  "aliases": [
-   "XGA"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "Radeon RX 5000 series",
-  "aliases": [
-   "RX 5000",
-   "RX 5700 XT"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Radeon HD 4000 series",
-  "aliases": [
-   "Radeon HD 4000",
-   "Radeon HD 4870"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "IBM 8514/A",
-  "aliases": [
-   "8514/A",
-   "ibm8514a"
-  ],
-  "tier": "Heisenbug"
  },
  {
   "name": "Elan Graphics",
+  "aliases": [
+   "Sun Elan"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Radeon 9800 Pro",
+  "aliases": [
+   "Radeon 9800",
+   "Radeon 9800 XT"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Radeon 9500 Pro",
+  "aliases": [
+   "Radeon 9500"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "RIVA TNT2",
+  "aliases": [
+   "TNT2"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Quadro DDR",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Visualize EG",
+  "name": "RealityEngine",
+  "aliases": [
+   "SGI RealityEngine"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TMS34010",
+  "aliases": [
+   "TMS34010 graphics system processor"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RSX Reality Synthesizer",
+  "aliases": [
+   "RSX"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GMA X3000",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Glaze3D",
-  "aliases": [],
+  "name": "Amiga Original Chip Set",
+  "aliases": [
+   "OCS"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Radeon X800",
+  "aliases": [
+   "Radeon X800 series",
+   "Radeon X800 XT",
+   "Radeon X800 Pro",
+   "Radeon X800 XL"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Radeon X700",
+  "aliases": [
+   "Radeon X700 series",
+   "Radeon X700 Pro"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Quadro FX",
+  "aliases": [
+   "Quadro FX 4500",
+   "Quadro FX 5800",
+   "Quadro FX 1800",
+   "Quadro FX 500",
+   "Quadro FX 1000",
+   "Quadro FX 3000",
+   "Quadro FX 4000",
+   "Quadro FX 5600"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "TMS9918",
+  "aliases": [
+   "TMS9918A"
+  ],
   "tier": "Heisenbug"
  }
 ]

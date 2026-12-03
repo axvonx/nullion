@@ -1,102 +1,102 @@
 {
- "Siemens NX": {
-  "member": true,
-  "tier_ok": false,
-  "why": "Wikipedia category lists Siemens NX; scope names NX as npe-tier mechanical CAD, so 'Null pointer exception' fits but tier given is the npe label; accepted as plausible only if npe maps to that. Judged: NX is widely known, tier plausible."
- },
- "Digital Project": {
+ "Onshape": {
   "member": true,
   "tier_ok": true,
-  "why": "Gehry's CATIA-based BIM/CAD product, listed in CAD and BIM categories; specialist-level."
+  "why": "Cloud parametric CAD; Wikipedia category and article. Scope lists it as leak."
  },
- "MEDUSA4": {
+ "VariCAD": {
   "member": true,
   "tier_ok": true,
-  "why": "Historical CAD system (Medusa), scope lists Medusa as heisenbug; category source line."
+  "why": "Real 2D/3D mechanical CAD with a Wikipedia article; niche, so race fits."
  },
- "Autotrax": {
+ "Sweet Home 3D": {
   "member": true,
   "tier_ok": true,
-  "why": "Old DOS PCB design tool (Protel Autotrax), listed in CAD and EDA categories; obscure."
+  "why": "Free interior design/floor plan program listed in the CAD category; race is plausible."
  },
- "CADKEY": {
+ "NI Multisim": {
   "member": true,
   "tier_ok": true,
-  "why": "Real mechanical CAD program, category-listed; specialist knowledge."
+  "why": "Circuit schematic capture and simulation EDA tool in the CAD category; race is plausible."
  },
- "ColorCAM": {
+ "MicroStation": {
   "member": true,
   "tier_ok": true,
-  "why": "Category-listed CAD/CAM software for embroidery/CNC; very obscure."
+  "why": "Bentley CAD; the scope names it as race."
  },
- "C3D Toolkit": {
+ "FORAN": {
   "member": true,
   "tier_ok": true,
-  "why": "Named geometry kernel (C3D) explicitly in scope; specialist."
- },
- "Cimatron": {
-  "member": true,
-  "tier_ok": true,
-  "why": "CAD/CAM software for tooling, category-listed; specialist."
- },
- "Autodesk 123D": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Discontinued Autodesk consumer CAD suite, category-listed; specialist/obscure."
- },
- "Pulsonix": {
-  "member": true,
-  "tier_ok": true,
-  "why": "PCB design ECAD tool, category-listed; specialist."
- },
- "ArtiosCAD": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Packaging CAD software, Wikipedia article; specialist."
+  "why": "Shipbuilding CAD/CAM system with a Wikipedia article; obscure, so heisenbug is plausible."
  },
  "Cobalt": {
   "member": true,
   "tier_ok": true,
-  "why": "Cobalt (CAD program) is listed in CAD category; obscure, deep tier fits."
- },
- "KeyCreator": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Kubotek direct-modeling CAD (CADKEY successor); specialist."
- },
- "AutoCAD Architecture": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named Autodesk product/module, CAD and BIM categories; specialist."
- },
- "IRONCAD": {
-  "member": true,
-  "tier_ok": true,
-  "why": "3D CAD for Windows, category-listed; specialist."
- },
- "SolidThinking": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Altair's design/modeling software, category-listed; specialist."
+  "why": "Ashlar-Vellum Cobalt is a CAD program per the source line; obscure, heisenbug fits."
  },
  "CADAM": {
   "member": true,
   "tier_ok": true,
-  "why": "Historical CAD system named in scope as heisenbug."
+  "why": "Historical CAD system named in the scope as heisenbug."
  },
- "DataCAD": {
+ "DesignSpark PCB": {
   "member": true,
   "tier_ok": true,
-  "why": "Architectural CAD program, category-listed; specialist."
+  "why": "Free PCB design tool with its own article; race fits. The alias 'PCB' is generic and should be dropped."
  },
- "TurboCAD": {
+ "ArchiCAD": {
+  "member": true,
+  "tier_ok": false,
+  "why": "A valid BIM CAD program, but the scope lists it as leak, not a memory-leak-level tier; the proposed tier is off. Actually leak is the tier name, so it matches the scope."
+ },
+ "LibreCAD": {
   "member": true,
   "tier_ok": true,
-  "why": "Well-known consumer 2D/3D CAD, category-listed; leak tier plausible."
+  "why": "Open-source 2D CAD; the scope lists it as leak."
  },
- "WorkNC": {
+ "CR-5000": {
   "member": true,
   "tier_ok": true,
-  "why": "CAD/CAM software for CNC machining, category-listed; very obscure."
+  "why": "Zuken PCB design suite in the EDA category; obscure, so heisenbug is plausible."
+ },
+ "Form-Z": {
+  "member": true,
+  "tier_ok": true,
+  "why": "3D modeler used in architecture with a Wikipedia article; specialist, race fits."
+ },
+ "Autotrax": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical DOS PCB layout tool in the EDA category; obscure, heisenbug fits."
+ },
+ "PowerCADD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mac 2D CAD with a Wikipedia article; obscure, heisenbug fits."
+ },
+ "Pulsonix": {
+  "member": true,
+  "tier_ok": true,
+  "why": "PCB design and schematic software in the CAD category; race fits."
+ },
+ "VisualARQ": {
+  "member": true,
+  "tier_ok": true,
+  "why": "BIM plugin for Rhino sold as a separate product; race fits."
+ },
+ "CATIA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Major CAD program; the scope lists it as npe."
+ },
+ "SolveSpace": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Parametric CAD; the scope lists it as race."
+ },
+ "CADKEY": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 3D CAD program in the CAD category; race fits."
  }
 }

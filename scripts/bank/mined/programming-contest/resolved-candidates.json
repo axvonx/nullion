@@ -1,21 +1,22 @@
 {
  "programming-contest": [
   {
-   "name": "Core War",
-   "aliases": [
-    "Corewar"
-   ],
-   "judge": "race",
-   "why": "Ranked programming tournaments, ICWS"
-  },
-  {
    "name": "Java 4K Game Programming Contest",
    "aliases": [
-    "Java4K"
+    "Java 4K"
    ],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "Vote-ranked contest, not auto-scored"
+   "why": "game-size contest, ranked by votes"
+  },
+  {
+   "name": "Js13kGames",
+   "aliases": [
+    "js13k"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "13kB game jam, borderline contest"
   }
  ]
 }

@@ -1,146 +1,163 @@
 # Head-recall probe: system-on-chip (Name a system on a chip)
 
-Head (55 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 51% playable, bar 75%. All depths: 51 of 122 real probe answers are playable (42%); 52 only in the Inbox; 19 new ones added to the Inbox; 2 probe answers judged not members (out of scope or not real).
+Head (39 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 69% playable, bar 80%. All depths: 62 of 142 real probe answers are playable (44%); 80 only in the Inbox; 0 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
-- FPGA and hybrid SoCs: Intel Cyclone V SoC, Microchip PolarFire SoC, Intel Arria 10 SoC, Intel Stratix 10 SoC, Intel Agilex SoC, Zynq UltraScale+ RFSoC, Xilinx Virtex-4 FX
-- console and gaming SoCs: Oberon, Scarlett, Aerith, Xbox 360 Xenon, Durango, Xbox One X Scorpio, Liverpool, Tegra T239, Neo
-- desktop and laptop SoCs: Intel Lunar Lake, Intel Meteor Lake, AMD Ryzen Z1, Microsoft SQ1, AMD Strix Point, AMD Phoenix, Intel Lakefield, AMD Kabini
-- microcontroller and IoT SoCs: Kendryte K210, STM32WB, Nordic nRF5340, TI CC2640, Silicon Labs EFR32, TI CC3200, ATmega328P, Atmel SAM D21, Microchip PIC32, Telink TLSR8258
-- mobile application processors: MediaTek Helio, Unisoc Tiger, Intel Atom Z2460, Apple S-series SiP, Samsung Hummingbird, Qualcomm MSM7200, Rockchip RK3188
-- network, automotive and embedded SoCs: Mobileye EyeQ5, NVIDIA BlueField-3, NVIDIA Drive Orin, Broadcom BCM5871X, Snapdragon Ride, Hailo-8, Google Edge TPU, StrongARM SA-1110, Intel Movidius Myriad X, Mediatek MT7621
-- open-source and research SoCs: OpenTitan, PULPino, LiteX, BOOM, OpenPiton, Chipyard, OpenSPARC T1, SiFive Freedom E310, BlackParrot, Cheshire
-- server and data-center SoCs: Ampere Altra, Fujitsu A64FX, Marvell ThunderX2, Intel Xeon D, Alibaba Yitian 710, Huawei Kunpeng 920, Google Axion, Sun UltraSPARC T2, AmpereOne, Microsoft Azure Cobalt 100
-- single-board computer SoCs: StarFive JH7110, TI Sitara AM335x, Allwinner D1, Samsung Exynos 5422
+- FPGA and hybrid SoCs: Intel Cyclone V SoC, Microchip PolarFire SoC, Intel Arria 10 SoC, Intel Stratix 10 SoC, Intel Agilex SoC, Microsemi SmartFusion2, Zynq UltraScale+ RFSoC, Altera Arria V SoC
+- console and gaming SoCs: Oberon, Scarlett, Aerith, Durango, Liverpool, Scorpio Engine, Lockhart, Ryzen Z1 Extreme, Sephiroth
+- desktop and laptop SoCs: Intel Lunar Lake, Intel Meteor Lake, AMD Ryzen Z1, AMD Ryzen AI 300, Intel Alder Lake-N
+- microcontroller and IoT SoCs: ESP32-S3, ESP32-C3, STM32WB, Nordic nRF5340, TI CC2640, Silicon Labs EFR32, TI CC3200, Realtek RTL8720DN, Beken BK7231, Telink TLSR8258, ESP32-C6, NXP Kinetis KW41Z
+- mobile application processors: Unisoc Tiger, Samsung S5L8900
+- network, automotive and embedded SoCs: Mobileye EyeQ5, NVIDIA Drive Orin, NVIDIA BlueField-3, Broadcom BCM5871X, Snapdragon Ride, TI TDA4VM, Hailo-8, Google Edge TPU, Intel Movidius Myriad X, Marvell Armada, StrongARM SA-1110, DragonBall MC68328, Cirrus Logic EP7312, Ambarella CV
+- open-source and research SoCs: PULPino, OpenTitan, LiteX, Kendryte K210, PULP, BOOM, OpenPiton, Chipyard, SiFive FU740, Freedom E310, Caravel, Cheshire, PULPissimo, OpenSPARC T1, SweRVolf, Occamy
+- server and data-center SoCs: Ampere Altra, Fujitsu A64FX, Intel Xeon D, Microsoft Cobalt 100, Google Axion, Marvell ThunderX2, Cavium ThunderX, AmpereOne, Alibaba Yitian 710, Huawei Kunpeng 920, Phytium FT-2000, UltraSPARC T2
+- single-board computer SoCs: NXP i.MX 8M, Allwinner D1, StarFive JH7110
 
 ## Inbox only (rejected in play until promoted)
-- MediaTek Helio
 - Unisoc Tiger
-- Intel Atom Z2460
+- Samsung S5L8900
 - Intel Lunar Lake
 - Intel Meteor Lake
 - AMD Ryzen Z1
-- Microsoft SQ1
-- AMD Strix Point
+- AMD Ryzen AI 300
+- Intel Alder Lake-N
 - Ampere Altra
 - Fujitsu A64FX
-- Marvell ThunderX2
 - Intel Xeon D
+- Microsoft Cobalt 100
+- Google Axion
+- Marvell ThunderX2
+- Cavium ThunderX
+- AmpereOne
 - Alibaba Yitian 710
 - Huawei Kunpeng 920
-- Google Axion
-- Sun UltraSPARC T2
+- Phytium FT-2000
+- UltraSPARC T2
+- NXP i.MX 8M
+- Allwinner D1
 - StarFive JH7110
-- Kendryte K210
+- ESP32-S3
+- ESP32-C3
 - STM32WB
 - Nordic nRF5340
 - TI CC2640
 - Silicon Labs EFR32
 - TI CC3200
+- Realtek RTL8720DN
+- Beken BK7231
+- Telink TLSR8258
+- ESP32-C6
+- NXP Kinetis KW41Z
 - Oberon
 - Scarlett
 - Aerith
-- Xbox 360 Xenon
 - Durango
-- Xbox One X Scorpio
+- Liverpool
+- Scorpio Engine
+- Lockhart
+- Ryzen Z1 Extreme
 - Intel Cyclone V SoC
 - Microchip PolarFire SoC
 - Intel Arria 10 SoC
 - Intel Stratix 10 SoC
 - Intel Agilex SoC
-- OpenTitan
+- Microsemi SmartFusion2
+- Zynq UltraScale+ RFSoC
+- Altera Arria V SoC
 - PULPino
+- OpenTitan
 - LiteX
+- Kendryte K210
+- PULP
 - BOOM
 - OpenPiton
 - Chipyard
-- OpenSPARC T1
-- SiFive Freedom E310
-- BlackParrot
+- SiFive FU740
+- Freedom E310
+- Caravel
 - Cheshire
+- PULPissimo
+- OpenSPARC T1
+- SweRVolf
+- Occamy
 - Mobileye EyeQ5
-- NVIDIA BlueField-3
 - NVIDIA Drive Orin
+- NVIDIA BlueField-3
 - Broadcom BCM5871X
 - Snapdragon Ride
+- TI TDA4VM
 - Hailo-8
 - Google Edge TPU
+- Intel Movidius Myriad X
+- Marvell Armada
 - StrongARM SA-1110
+- DragonBall MC68328
+- Cirrus Logic EP7312
+- Ambarella CV
 
 ## Judged
-- Apple S-series SiP (×1): the model's name 'Apple S-series' is **in the Inbox only: still rejected in play**: Apple Watch S1 to S9 are named system-in-package chips integrating CPU, memory and radios.
-- Samsung Hummingbird (×1): **to the Inbox** as Samsung Hummingbird (race): Hummingbird (S5PC110) was Samsung's Cortex-A8 mobile SoC, a forerunner of Exynos.
-- Qualcomm MSM7200 (×1): **to the Inbox** as Qualcomm MSM7200 (heisenbug): Mobile Station Modem SoC with ARM11 application core, used in 2007-era smartphones.
-- Rockchip RK3188 (×1): **to the Inbox** as Rockchip RK3188 (race): Quad-core Cortex-A9 tablet SoC from Rockchip.
-- AMD Phoenix (×1): **to the Inbox** as AMD Phoenix (race): Codename of the Ryzen 7040 APU, a CPU and GPU SoC.
-- Intel Lakefield (×1): **to the Inbox** as Intel Lakefield (race): Foveros-stacked hybrid-core SoC package, e.g. Core i5-L16G7.
-- AMD Kabini (×1): **to the Inbox** as AMD Kabini (race): Jaguar-based APU documented by AMD as an SoC with integrated controller hub.
-- AmpereOne (×1): **to the Inbox** as AmpereOne (leak): Ampere Computing's custom-core server SoC family.
-- Microsoft Azure Cobalt 100 (×1): **to the Inbox** as Microsoft Azure Cobalt 100 (race): Microsoft's Arm-based 128-core server SoC for Azure.
-- TI Sitara AM335x (×1): **to the Inbox** as TI Sitara AM335x (leak): Cortex-A8 SoC family used in the BeagleBone.
-- Allwinner D1 (×1): **to the Inbox** as Allwinner D1 (race): Single-core RISC-V application SoC with T-Head C906 core.
-- Samsung Exynos 5422 (×1): **to the Inbox** as Samsung Exynos 5422 (race): Octa-core big.LITTLE Exynos SoC used in the Galaxy S5.
-- ATmega328P (×1): **to the Inbox** as Atmel ATmega328P (leak): AVR microcontroller with on-chip flash, SRAM and peripherals, a whole computer on one chip.
-- Atmel SAM D21 (×1): **to the Inbox** as Atmel SAM D21 (race): Cortex-M0+ microcontroller family with integrated memory and peripherals.
-- Microchip PIC32 (×1): **to the Inbox** as Microchip PIC32 (race): MIPS-based microcontroller family with integrated memory and peripherals.
-- Telink TLSR8258 (×1): **to the Inbox** as Telink TLSR8258 (heisenbug): Bluetooth LE and 2.4GHz multi-protocol wireless SoC.
-- Liverpool (×1): **to the Inbox** as Liverpool (PS4 APU) (heisenbug): Codename of the AMD APU in the PlayStation 4.
-- Tegra T239 (×1): the model's name 'Nvidia Tegra T239' is **in the Inbox only: still rejected in play**: Custom Tegra SoC in the Nintendo Switch 2.
-- Neo (×1): not an answer: Ambiguous; mainly the PS4 Pro device codename, not a clearly documented chip.
-- Zynq UltraScale+ RFSoC (×1): **to the Inbox** as Zynq UltraScale+ RFSoC (race): Xilinx SoC pairing Arm cores and FPGA fabric with RF data converters.
-- Xilinx Virtex-4 FX (×1): not an answer: An FPGA family with embedded PowerPC cores, not typically documented as an SoC.
-- Intel Movidius Myriad X (×1): **to the Inbox** as Intel Movidius Myriad X (race): Vision processing SoC integrating cores, vision accelerators and I/O.
-- Mediatek MT7621 (×1): **to the Inbox** as MediaTek MT7621 (heisenbug): Dual-core MIPS router SoC with integrated switch and I/O.
+- Sephiroth (×1): not an answer: Final Fantasy villain; no known SoC by this name.
 
 ## Covered
 - Snapdragon
-- Apple A17 Pro
 - Exynos
 - Tegra
 - Kirin
 - MediaTek Dimensity
 - Google Tensor
 - OMAP
+- Apple A17 Pro
+- Apple A14
+- MediaTek Helio
+- Apple S-series
+- OMAP 3430
+- ST-Ericsson NovaThor
+- Qualcomm MSM8996
 - Apple M1
 - Apple M2
-- Apple M4
+- Apple M3
 - Snapdragon X Elite
+- Apple M4
 - Apple M1 Ultra
-- AMD Ryzen APU
-- Qualcomm Snapdragon 8cx
+- Apple T2
+- Microsoft SQ1
+- Snapdragon 8cx
+- AMD Phoenix
 - AWS Graviton
 - NVIDIA Grace
 - Applied Micro X-Gene
-- Qualcomm Centriq 2400
-- Broadcom BCM2835
 - Broadcom BCM2711
+- Broadcom BCM2835
 - Broadcom BCM2712
 - Rockchip RK3588
 - Rockchip RK3399
 - Amlogic S905
-- NXP i.MX 8M
 - NVIDIA Jetson Orin
+- TI Sitara AM335x
 - Allwinner H6
 - Allwinner A64
+- Allwinner H3
+- Rockchip RK3568
 - Rockchip RK3288
+- Amlogic S922X
 - ESP32
 - RP2040
 - ESP8266
-- STM32
 - nRF52840
 - RP2350
-- Cypress PSoC
-- Tegra X1
+- Cypress PSoC 6
 - Cell Broadband Engine
+- Tegra X1
+- Nvidia T239
 - Zynq-7000
 - Zynq UltraScale+ MPSoC
 - Versal
-- Microchip SmartFusion2
+- Microsemi SmartFusion
 - Rocket Chip
-- SiFive Freedom U540
+- SiFive FU540
 - Tesla FSD chip
+- Renesas R-Car
 - Marvell Octeon
 - NXP Layerscape
-- Renesas R-Car
-- NXP S32G
-- TI TDA4VM
+- NVIDIA Drive Xavier
+- Qualcomm IPQ

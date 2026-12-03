@@ -93,6 +93,10 @@
  ],
  "covers": {
   "mobile application processors": [
+   "List of Qualcomm Snapdragon systems on chips",
+   "List of MediaTek systems on chips",
+   "Exynos",
+   "Apple silicon",
    "torvalds/linux/arch/arm64/boot/dts/qcom",
    "torvalds/linux/arch/arm64/boot/dts/exynos",
    "torvalds/linux/arch/arm64/boot/dts/mediatek",
@@ -101,6 +105,9 @@
    "Category:System on a chip"
   ],
   "desktop and laptop SoCs": [
+   "Apple silicon",
+   "List of AMD accelerated processing units",
+   "List of Qualcomm Snapdragon systems on chips",
    "torvalds/linux/arch/arm64/boot/dts/apple",
    "torvalds/linux/arch/arm64/boot/dts/qcom",
    "Category:ARM-based systems on chips",
@@ -114,6 +121,8 @@
    "Category:System on a chip"
   ],
   "single-board computer SoCs": [
+   "List of Rockchip products",
+   "Allwinner Technology",
    "torvalds/linux/arch/arm64/boot/dts/rockchip",
    "torvalds/linux/arch/arm64/boot/dts/allwinner",
    "torvalds/linux/arch/arm64/boot/dts/amlogic",
@@ -128,6 +137,8 @@
    "Category:System on a chip"
   ],
   "console and gaming SoCs": [
+   "Tegra",
+   "List of AMD accelerated processing units",
    "torvalds/linux/arch/arm64/boot/dts/nvidia",
    "src/linux",
    "kernel",
@@ -153,5 +164,15 @@
    "src/linux",
    "kernel"
   ]
- }
+ },
+ "wikilist": [
+  "List of Qualcomm Snapdragon systems on chips",
+  "List of MediaTek systems on chips",
+  "Exynos",
+  "Apple silicon",
+  "List of Rockchip products",
+  "Allwinner Technology",
+  "List of AMD accelerated processing units",
+  "Tegra"
+ ]
 }

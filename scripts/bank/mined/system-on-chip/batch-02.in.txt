@@ -646,111 +646,536 @@ NXP LPC
 RP2040
 RP2350
 STM32
-## source: kernel (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP)
-23  ASoC
-7  ti omap
-7  family soc
-7  nvidia tegra
-7  supported soc
-7  marvell soc
-7  cn6xxx soc
-5  particular soc
-5  different soc
-5  based soc
-5  samsung soc
-5  following soc
-5  description about omap
-5  about omap
-4  mx soc
-4  are soc
-4  cpu soc
-4  instruments omap
-4  texas instruments omap
-4  series soc
-4  defined soc
-4  pistachio soc
-3  nxp lpc32xx soc
-3  lpc32xx soc
-3  typically soc
-3  where soc
-3  many soc
-3  rockchip soc
-3  texas instruments soc
-3  instruments soc
-3  within soc
-3  newer soc
-3  arm soc
-3  stmicroelectronics soc
-3  ti soc
-3  marvell orion soc
-3  orion soc
-3  consumer electronics soc
-3  electronics soc
-2  vendor soc
-2  bcm63xx soc
-2  PORT_TEGRA
-2  at91 soc
-2  set soc
-2  used soc
-2  at soc
-2  modern soc
-2  entire soc
-2  into soc
-2  hisilicon soc
-2  centriq soc
-2  technologies centriq soc
-2  apm x-gene soc
-2  x-gene soc
-2  remote soc
-2  tegra241 soc
-2  samsung exynos
-2  intel soc
-2  rk3399 soc
-2  through soc
-2  amd soc
-2  compliant amd soc
-2  source soc
-2  open source soc
-2  range soc
-2  dpaa2 soc
-2  st soc
-2  MPSoC
-2  freescale soc
-2  what soc
-2  future soc
-2  changes between soc
-2  between soc
-2  inside soc
-2  during soc
-2  older soc
-2  cortex-a7 based soc
-2  keystone soc
-2  contain soc
-2  generation soc
-2  armv8 soc
-2  alsa soc
-2  codec soc
-2  register soc
-2  orion5x soc
-2  spear soc
-2  properties omap
-2  am43xx soc
-2  interface soc
-2  dove soc
-2  xp soc
-2  xrx200 soc
-2  xway soc
-2  lantiq xway soc
-2  stb soc
-2  places soc
-2  subsistema soc
-2  para soc
-2  plataformas soc
-2  plataforma soc
-2  alias soc
-## source: src/linux (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP)
-3  ti omap
-2  PORT_TEGRA
-## source: src/freebsd (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP)
-## source: src/xnu (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP)
-## source: src/illumos-gate (head nouns: SoC, MPSoC, Tegra, Exynos, Snapdragon, OMAP)
+## source: Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)
+Acronyms
+QSC (Qualcomm Single Chip)
+MSM (Mobile Station Modem), denotes a chip with integrated cellular modem
+APQ (Application Processor Qualcomm), denotes a chip without modem
+Model number
+QSC1xxx
+QSC1100
+QSC1110
+QSC1105
+QSC1215
+QSC6xxx
+QSC6010
+QSC6020
+QSC6030
+QSC6055
+QSC6065
+QSC6075
+QSC6085
+QSC6155
+QSC6165
+QSC6175
+QSC6185
+QSC6195
+QSC6240 (ESC6240)
+QSC6245-1
+QSC6260-1
+QSC6270 (ESC6270)
+QSC6295 (ESC6295)
+QSC6695
+QSC7230
+MSMx
+MSM1
+MSM2
+MSM2xxx
+MSM2300
+MSM2310
+MSM3xxx
+MSM3000
+MSM3100
+MSM3300
+MSM5xxx
+MSM5000
+MSM5100
+MSM5105
+MSM5200
+MSM5500
+MSM6xxx
+MSM6000
+MSM6025
+MSM6050
+MSM6100
+MSM6125
+MSM6150
+MSM6175
+MSM6200
+MSM6225
+MSM6250
+MSM6250A
+MSM6245
+MSM6246
+MSM6255A
+MSM6260
+MSM6275
+MSM6280
+MSM6280A
+MSM6290
+MSM6300
+MSM6500
+MSM6550
+MSM6550A
+MSM6575
+MSM6800
+MSM6800A
+MSM7xxx
+MSM7200
+MSM7200A
+MSM7201
+MSM7201A
+MSM7500
+MSM7500A
+MSM7600
+MSM7600A
+MSM7850
+Snapdragon S series
+Snapdragon S1
+Features of the Snapdragon S1 series
+Snapdragon S1 notable features over its predecessor (MSM7xxx)
+CPU features
+1 core up to 1 GHz Scorpion or Cortex-A5 or ARM11
+Up to 256K L2 cache
+Up to 32K+32K L1 cache
+GPU features
+Adreno 200 (from Software rendered or Adreno 130)
+OpenGL ES 1.1
+OpenVG 1.0
+Direct3D Mobile
+Unified shader model 5-way VLIW
+DSP features
+Hexagon QDSP5 at 350 MHz or Hexagon QDSP6 600 MHz
+ISP features
+Up to 12 MP camera
+Modem and Wireless features
+External Bluetooth 4.0 or external Bluetooth 2.0/2.1 on some models
+45 or 65 nm manufacturing technology
+MSM7225
+MSM7625
+MSM7227
+MSM7627
+MSM7225A
+MSM7625A
+MSM7227A
+MSM7627A
+MSM7225AB
+QSD8250
+QSD8650
+Snapdragon S2
+Features of the Snapdragon S2 series
+Snapdragon S2 notable features over its predecessor (Snapdragon S1)
+CPU feature
+1 core up to 1.5 GHz Scorpion
+ARMv7 (from ARMv6 on some model)
+Up to 384K L2
+Adreno 205 (from Software rendered or Adreno 200)
+Up to 266 MHz
+Up to 2 times faster than Adreno 200
+up to ×2 relative performance on OpenGL ES 2.0 from Adreno 200
+Up to XGA
+OpenGL ES 2.0
+SVGT 1.2
+OpenVG 1.1
+Direct Draw
+GDI
+Concurrent CPU, DSP, graphics and MDP
+Memory features
+Up to LPDDR2 32-bit dual-channel 333 MHz (5.3 GB/s)
+Hexagon QDSP5 at 256 MHz
+45 nm manufacturing technology
+904 pins
+MSM7230
+CDMA2000 (1×Adv, 1×EV-DO Rel.0/Rev.A/Rev.B, 1×EV-DO MC Rev.A, SV-DO); UMTS, MBMS; GSM
+APQ8055
+1 core up to 1.0GHz Scorpion: 32K+32K L1, 384K L2
+MSM8655
+MSM8255T
+MSM8655T
+Snapdragon S3
+Features of the Snapdragon S3 series
+Snapdragon S3 notable features over its predecessor (Snapdragon S2)
+2 cores up to 1.7 GHz Scorpion
+512 KB L2
+Adreno 220
+Up to 4 times faster than Adreno 200
+up to ×5 relative performance on OpenGL ES 2.0 from Adreno 200
+EGL 1.3 (from 1.2)
+2× larger L2 cache (512 KB from 256 KB)
+Up to WXGA+
+Hexagon QDSP6 at 400 MHz (from Hexagon QDSP5 at 256 MHz)
+Up to 16 MP camera (from 12 MP)
+Modelnumber
+APQ8060
+MSM8260
+MSM8660
+Snapdragon S4
+Snapdragon S4 Play
+MSM8225
+MSM8625
+Snapdragon S4 Plus
+Features of the Snapdragon S4 Plus series
+Snapdragon S4 Plus notable features over its predecessor (Snapdragon S3)
+2x cores up to 1.7 GHz Krait 200
+4+4 KB L0, 16+16 KB L1, 1 MB L2
+Out of Order Execution (from Partial Out of Order Execution on Scorpion)
+Adreno 225
+Up to 1080p screen
+Up to 6 times faster than Adreno 200
+Up to 32 ALU
+Direct3D feature level 9.0 (from 9.0)
+up to ×7.5 relative performance on OpenGL ES 2.0 from Adreno 200
+Adreno 305
+Up to 1080p screen (on 400 MHz)
+Up to 720p screen (on 320 MHz)
+Up to 24 ALU (from 32 on S3)
+Unified shader model Scalar instruction set (from unified shader model 5-way VLIW)
+up to ×8 relative performance on OpenGL ES 2.0 from Adreno 200
+Up to 20 MP or 13.5 MP camera
+Hexagon QDSP6
+Integrated Bluetooth 4.0
+IZat Gen8A (from IZat Gen 7)
+28 nm manufacturing technology
+MSM8227
+MSM8627
+APQ8030
+MSM8230
+MSM8630
+MSM8930
+APQ8060A
+MSM8260A
+MSM8660A
+MSM8960
+Snapdragon S4 Pro and S4 Prime (2012)
+Features of the Snapdragon S4 Pro series
+Snapdragon S4 Pro notable features over its predecessor (Snapdragon S4 Play)
+up to 2 cores up to 1.7 GHz Krait 200 on to Snapdragon S4 Pro
+up to 4 cores up to 1.5 GHz Krait 200 on to Snapdragon S4 Prime
+Adreno 320
+Support OpenGL ES 3.0
+Up to 64 ALU (from 32 on S4 plus)
+up to ×23 relative performance on OpenGL ES 2.0 from Adreno 200
+Up to 20 MP camera
+LTE FDD/TDD Cat 3 or external on some models
+28 nm LP manufacturing technology
+Up to eMMC 4.4/4.41
+MSM8260A Pro
+MSM8960T
+MSM8960T Pro (MSM8960AB)
+MSM8960DT
+APQ8064
+Snapdragon 2 series
+Snapdragon 200 series (2013–2019)
+MSM8225Q
+MSM8625Q
+MSM8210
+MSM8610
+MSM8212
+MSM8612
+MSM8905
+MSM8208
+MSM8909
+MSM8909AA
+QM215
+Snapdragon 4 series
+Snapdragon 400 series (2013–2021)
+APQ8026
+MSM8226
+MSM8626
+MSM8926
+APQ8028
+MSM8228
+MSM8628
+MSM8928
+MSM8930AA
+APQ8030AB
+MSM8230AB
+MSM8630AB
+MSM8930AB
+APQ8016
+MSM8916
+MSM8916 v2
+MSM8929
+MSM8917
+MSM8920
+MSM8937
+MSM8940
+SDM429
+SDM439
+SDM450
+SM4250-AA
+SM4350
+SM4350-AC
+Snapdragon 4 (since 2022)
+SM4375
+SM4450
+Snapdragon 4 Gen 2 Accelerated Edition
+SM4635
+SM4450-AF
+SM4850
+Snapdragon 6 series
+Snapdragon 600 series (2013–2023)
+APQ8064-1AA (DEB/FLO)
+APQ8064M
+APQ8064T
+APQ8064AB
+MSM8936
+MSM8939
+MSM8952
+MSM8953
+SDM630
+SDM632
+SDM636
+MSM8956
+MSM8976
+SDM660
+SDA660
+SM6115
+SM6125
+SDM670
+SM6150
+SM6225
+SM6350
+SM6375
+Snapdragon 6s 4G (since 2024)
+Model
+SM6115-AC
+SM6225-AF
+Snapdragon 6 (since 2022)
+SM6450
+SM6475-AB
+SM6475Q
+SM6375-AC
+SM6650
+SM6435-AA
+SM6850
+Snapdragon 7 series
+Snapdragon 700 series (2018–2022)
+SDM710
+SDM712
+SM7125
+SM7150-AA
+SM7150-AB
+SM7150-AC
+SM7225
+SM7250-AA
+SM7250-AB
+SM7250-AC
+SM7325
+SM7325-AE
+SM7350-AB
+SM7325-AF
+Snapdragon 7 (since 2022)
+SM7450-AB
+SM7475-AB
+SM7435-AB
+SM7550-AB
+SM7675-AB
+SM7635
+SM7750-AB
+SM7635-AC
+Snapdragon 8 series
+Snapdragon 800 series (2013–2021)
+APQ8074AA
+MSM8274AA
+MSM8674AA
+MSM8974AA
+MSM8974AA v3
+APQ8074AB v3
+MSM8274AB
+MSM8674AB v3
+MSM8974AB v3
+MSM8274AC v3
+MSM8974AC v3
+APQ8084
+MSM8992
+MSM8994 v1
+MSM8994 v2
+MSM8994 v2.1
+MSM8996 Lite
+MSM8996
+MSM8996 Pro-AB
+MSM8996 Pro-AC
+MSM8998
+SDM845
+SM8150
+SM8150-AC
+Snapdragon 860
+SM8150P
+SM8250
+SM8250-AB
+SM8250-AC
+SM8350
+SM8350-AC
+Snapdragon 8 (since 2021)
+SM8450
+SM8475
+Kryo (1× 3.2 GHz Cortex-X2 + 3× 2.75 GHz Cortex-A710 + 4× 2.0 GHz Cortex-A510)
+SM8425
+SM8550-AB
+SM8550-AC
+SM8650-AB
+SM8650-AA
+SM8650-Q-AB
+SM8650-Q-AA
+SM8650-AC
+SM8635
+SM8750-AB
+SM8750-3-AB
+SM8750-AC
+SM8735
+SM8850-AC
+SM8850-5-AC
+SM8850-1-AD
+SM8850-1-AB
+SM8845
+SM8950
+SM8975
+Mobile Compute Platforms
+Snapdragon 835 and Snapdragon 850
+SDM850
+Snapdragon 7c/7c+ Compute Platforms
+SC7180
+SC7180P
+SC7280
+Snapdragon 8c Compute Platforms
+SC8180
+Snapdragon 8cx Compute Platforms
+SC8180X
+SC8180XP
+SC8280
+Microsoft SQ compute platforms
+Productname
+Microsoft SQ1
+Microsoft SQ2
+Microsoft SQ3
+Snapdragon X series
+Snapdragon X1 series
+SnapdragonX
+X1-26-101
+SnapdragonXPlus
+X1P-46-100
+X1P-64-100
+X1P-66-100
+SnapdragonXElite
+X1E-80-100
+X1E-84-100
+X1E-00-1DE
+Snapdragon X2 series
+SnapdragonX2Plus
+X2P-64-100
+SnapdragonX2Elite
+X2E-80-100
+X2E-84-100
+X2E-88-100
+X2E-90-100
+SnapdragonX2 EliteExtreme
+X2E-96-100
+Hardware codec supported
+Wearable platforms
+rowspan="2"
+Wear 1200
+MSM8909w
+Wear 2500
+Wear 3100
+SDM429w
+Wear 4100+
+SW5100
+W5+ Gen 1
+W5/W5+ Gen 2
+W5+ Gen 2
+SW6100 SW6100P
+Automotive platforms
+SA4150P
+SA4155P
+SA6145P
+SA6150P
+SA6155
+SA6155P •
+SA7255P
+SA8145P
+SA8150P
+SA8155
+SA8155P •
+SA8195P •
+SA8255P •
+SA8295P •
+SA8540P
+SA8620P
+SA8650P
+SA8770P
+SA8775P
+SA9000P • AI Accelerator
+Snapdragon Digital Chassis
+Qualcomm Oryon CPU
+Productname (Modelnumber)
+Snapdragon 602A (APQ8064-AU)
+Snapdragon 820AM (APQ8096AU/ MSM8996AU)
+SA6155P
+Snapdragon 855A (SA8155P)
+SA8195P
+SA8255P
+SA8295P
+Embedded platforms
+Snapdragon 410E (APQ8016E)
+Snapdragon 600E (APQ8064E)
+Snapdragon 800E (APQ8074)
+Snapdragon 810E (APQ8094)
+Snapdragon 820E (APQ8096)
+Vision Intelligence Platform
+QCS603
+QCS605
+Home Hub and Smart Audio platforms
+APQ8009 (SDA212)
+APQ8017
+APQ8053 (SDA624)
+QCS403
+QCS404
+QCS405
+QCS407
+Mixed Reality (MR) platforms
+Snapdragon XR series
+Snapdragon XR1 was announced in May 2018, is designed for Augmented reality, Virtual reality and mixed reality.
+Snapdragon XR2 was announced in December 2019, and is a derivative of the Snapdragon 865.
+Snapdragon XR2+ Gen 1 was announced on October 11, 2022, and is used in the Meta Quest Pro.
+Snapdragon XR2 Gen 2 is announced in September 2023. Qualcomm claims improved performance compared to its predecessor XR2 5G.
+Snapdragon XR2+ Gen 2 is an overclocked version of the XR2 Gen 2. It is integrated into Samsung Galaxy XR.
+XR1
+XR2
+XR2+ Gen 1
+XR2 Gen 2
+XR2+ Gen 2
+Reality Elite
+Snapdragon AR series
+Gaming platforms
+Snapdragon G series
+G1 Gen 1
+G1 Gen 2
+G2 Gen 1
+G2 Gen 2
+G3x Gen 1
+G3x Gen 2
+G3 Gen 3
+Bluetooth SoC platforms
+Qualcomm QCC300x Series Bluetooth audio SoCs
+QCC3001
+QCC3002
+QCC3003
+QCC3004
+QCC3005
+Qualcomm QCC30xx Series Bluetooth audio SoCs
+QCC3020
+QCC3021
+QCC3024
+QCC3026
+QCC3031
+QCC3034
+QCC3040
+QCC3046
+Qualcomm QCC510x Series Bluetooth audio SoCs
+QCC5120
+QCC5121
+QCC5124
+QCC5125
+QCC5141
+QCC5144

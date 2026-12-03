@@ -1,42 +1,48 @@
 {
  "sigint-codename": [
   {
+   "name": "PRISM",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "PRISM (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "XKeyscore",
+   "aliases": [
+    "X-Keyscore",
+    "XKEYSCORE"
+   ],
+   "judge": "off-by-one",
+   "evidence": "XKeyscore (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Tempora",
+   "aliases": [
+    "TEMPORA"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Tempora (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Stellar Wind",
+   "aliases": [
+    "Stellar Wind (code name)",
+    "STELLARWIND"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Stellar Wind (code name): The open secret code name for four surveillance programs. (Wikipedia page: List of government mass surveillance projects (list entries))"
+  },
+  {
    "name": "EternalBlue",
    "aliases": [],
    "judge": "npe",
    "evidence": "EternalBlue (Wikipedia Category:Computer security exploits (article titles))"
   },
   {
-   "name": "DoublePulsar",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "DoublePulsar (Wikipedia Category:Computer security exploits (article titles))"
-  },
-  {
    "name": "Boundless Informant",
    "aliases": [],
    "judge": "npe",
    "evidence": "Boundless Informant (Wikipedia Category:Privacy of telecommunications (article titles))"
-  },
-  {
-   "name": "FAIRVIEW",
-   "aliases": [
-    "Fairview"
-   ],
-   "judge": "leak",
-   "evidence": "Fairview (surveillance program) (Wikipedia Category:Privacy of telecommunications (article titles))"
-  },
-  {
-   "name": "Karma Police",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Karma Police (surveillance programme) (Wikipedia Category:Privacy of telecommunications (article titles))"
-  },
-  {
-   "name": "MAINWAY",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "MAINWAY (Wikipedia Category:Privacy of telecommunications (article titles))"
   },
   {
    "name": "MUSCULAR",
@@ -46,15 +52,25 @@
   },
   {
    "name": "Optic Nerve",
-   "aliases": [],
+   "aliases": [
+    "Optic Nerve (GCHQ)"
+   ],
    "judge": "npe",
    "evidence": "Optic Nerve (GCHQ) (Wikipedia Category:Privacy of telecommunications (article titles))"
   },
   {
-   "name": "PRISM",
+   "name": "MAINWAY",
    "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "PRISM (Wikipedia Category:Privacy of telecommunications (article titles))"
+   "judge": "leak",
+   "evidence": "MAINWAY (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "FAIRVIEW",
+   "aliases": [
+    "Fairview (surveillance program)"
+   ],
+   "judge": "leak",
+   "evidence": "Fairview (surveillance program) (Wikipedia Category:Privacy of telecommunications (article titles))"
   },
   {
    "name": "PINWALE",
@@ -65,30 +81,52 @@
    "evidence": "Pinwale (Wikipedia Category:Privacy of telecommunications (article titles))"
   },
   {
+   "name": "Karma Police",
+   "aliases": [
+    "Karma Police (surveillance programme)"
+   ],
+   "judge": "leak",
+   "evidence": "Karma Police (surveillance programme) (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "TURBINE",
+   "aliases": [
+    "TURBINE (US government project)"
+   ],
+   "judge": "leak",
+   "evidence": "TURBINE (US government project) (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "MYSTIC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MYSTIC is a voice interception program used by the National Security Agency. (Wikipedia page: List of government mass surveillance projects (list entries))"
+  },
+  {
+   "name": "QUANTUM",
+   "aliases": [
+    "QUANTUM attacks"
+   ],
+   "judge": "leak",
+   "evidence": "QUANTUM attacks (Wikipedia page: Tailored Access Operations (list entries))"
+  },
+  {
+   "name": "DoublePulsar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DoublePulsar (Wikipedia Category:Computer security exploits (article titles))"
+  },
+  {
    "name": "Squeaky Dolphin",
    "aliases": [],
    "judge": "race",
    "evidence": "Squeaky Dolphin (Wikipedia Category:Privacy of telecommunications (article titles))"
   },
   {
-   "name": "Tempora",
+   "name": "ICREACH",
    "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "Tempora (Wikipedia Category:Privacy of telecommunications (article titles))"
-  },
-  {
-   "name": "TURBINE",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "TURBINE (US government project) (Wikipedia Category:Privacy of telecommunications (article titles))"
-  },
-  {
-   "name": "XKeyscore",
-   "aliases": [
-    "XKEYSCORE"
-   ],
-   "judge": "off-by-one",
-   "evidence": "XKeyscore (Wikipedia Category:Privacy of telecommunications (article titles))"
+   "judge": "race",
+   "evidence": "ICREACH: Surveillance frontend GUI that is shared with 23 government agencies, including the CIA, DEA, and FBI, to search illegally collected personal records. (Wikipedia page: List of government mass surveillance projects (list entries))"
   },
   {
    "name": "Sentry Eagle",
@@ -97,34 +135,10 @@
    "evidence": "Sentry Eagle (Wikipedia Category:Privacy of telecommunications (article titles))"
   },
   {
-   "name": "Dropmire",
-   "aliases": [
-    "DROPMIRE"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Dropmire (Wikipedia Category:Privacy of telecommunications (article titles))"
-  },
-  {
-   "name": "RAMPART-A",
+   "name": "Global Telecoms Exploitation",
    "aliases": [],
    "judge": "race",
-   "evidence": "RAMPART-A (Wikipedia Category:Privacy of telecommunications (article titles))"
-  },
-  {
-   "name": "Operation Eikonal",
-   "aliases": [
-    "Eikonal"
-   ],
-   "judge": "race",
-   "evidence": "Operation Eikonal (Wikipedia Category:Privacy of telecommunications (article titles))"
-  },
-  {
-   "name": "ECHELON",
-   "aliases": [
-    "Echelon"
-   ],
-   "judge": "npe",
-   "evidence": "ECHELON (Wikipedia Category:Privacy of telecommunications (article titles))"
+   "evidence": "Global Telecoms Exploitation (Wikipedia Category:Privacy of telecommunications (article titles))"
   },
   {
    "name": "Mastering the Internet",
@@ -133,20 +147,342 @@
    "evidence": "Mastering the Internet (Wikipedia Category:Privacy of telecommunications (article titles))"
   },
   {
-   "name": "Global Telecoms Exploitation",
+   "name": "COTTONMOUTH",
+   "aliases": [
+    "COTTONMOUTH-I",
+    "COTTONMOUTH-II",
+    "COTTONMOUTH-III"
+   ],
+   "judge": "race",
+   "evidence": "COTTONMOUTH-I (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "DROPOUTJEEP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DROPOUTJEEP (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "Dropmire",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Global Telecoms Exploitation (Wikipedia Category:Privacy of telecommunications (article titles))"
+   "evidence": "Dropmire (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Titan",
+   "aliases": [
+    "Titan traffic database"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Titan traffic database (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "RAMPART-A",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RAMPART-A (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Operation Eikonal",
+   "aliases": [
+    "Eikonal"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Operation Eikonal (Wikipedia Category:Privacy of telecommunications (article titles))"
+  },
+  {
+   "name": "Royal Concierge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Royal Concierge: prototyped in 2010, sends daily alerts to GCHQ whenever a booking is made from a \".gov.\" second-level domain at select hotels worldwide. (Wikipedia page: List of government mass surveillance projects (list entries))"
+  },
+  {
+   "name": "CANDYGRAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CANDYGRAM (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "CROSSBEAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CROSSBEAM (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "CTX4000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CTX4000 (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "CYCLONE-HX9",
+   "aliases": [
+    "CYCLONE Hx9"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CYCLONE-HX9 (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "DEITYBOUNCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DEITYBOUNCE (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "EBSR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EBSR (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "ENTOURAGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ENTOURAGE (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "FEEDTROUGH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FEEDTROUGH (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "FIREWALK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FIREWALK (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "GENESIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GENESIS (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "GODSURGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GODSURGE (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "GINSU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GINSU (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "GOPHERSET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GOPHERSET (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "GOURMETTROUGH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GOURMETTROUGH (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "HALLUXWATER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HALLUXWATER (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "HEADWATER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HEADWATER (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "HOWLERMONKEY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HOWLERMONKEY (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "IRATEMONK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IRATEMONK (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "IRONCHEF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IRONCHEF (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "JUNIORMINT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JUNIORMINT (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "JETPLOW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JETPLOW (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "LOUDAUTO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LOUDAUTO (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "MAESTRO-II",
+   "aliases": [
+    "MAESTRO II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MAESTRO-II (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "MONKEYCALENDAR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MONKEYCALENDAR (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "NEBULA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NEBULA (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "NIGHTSTAND",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NIGHTSTAND (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "NIGHTWATCH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NIGHTWATCH (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "PICASSO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PICASSO (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "PHOTOANGLO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PHOTOANGLO (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "RAGEMASTER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RAGEMASTER (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "SCHOOLMONTANA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCHOOLMONTANA (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "SIERRAMONTANA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIERRAMONTANA (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "STUCCOMONTANA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STUCCOMONTANA (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "SOMBERKNAVE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SOMBERKNAVE (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "SOUFFLETROUGH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SOUFFLETROUGH (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "SPARROW II",
+   "aliases": [
+    "SPARROW 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPARROW II (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "SURLYSPAWN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SURLYSPAWN (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "SWAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SWAP (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "TAWDRYYARD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TAWDRYYARD (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "TOTECHASER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TOTECHASER (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "TOTEGHOSTLY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TOTEGHOSTLY (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "TRINITY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TRINITY (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "TYPHON HX",
+   "aliases": [
+    "TYPHON"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TYPHON HX (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "WATERWITCH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WATERWITCH (Wikipedia page: ANT catalog (list entries))"
+  },
+  {
+   "name": "WISTFULTOLL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WISTFULTOLL (Wikipedia page: ANT catalog (list entries))"
   }
  ],
  "womm_candidates": [
-  "ECHELON",
-  "XKeyscore",
-  "EternalBlue"
+  "Boundless Informant",
+  "COTTONMOUTH",
+  "DROPOUTJEEP"
  ],
  "bitflip_candidates": [
-  "Squeaky Dolphin",
-  "Dropmire",
-  "Sentry Eagle"
+  "MONKEYCALENDAR",
+  "TAWDRYYARD",
+  "Royal Concierge"
  ]
 }

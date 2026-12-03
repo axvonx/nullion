@@ -1,259 +1,522 @@
 {
  "system-on-chip": [
   {
-   "name": "APQ8016",
+   "name": "Snapdragon 430",
    "aliases": [
-    "Snapdragon 410"
+    "msm8937"
    ],
    "judge": "race",
-   "why": "Snapdragon 410 SoC"
+   "why": "Real Qualcomm mobile SoC"
   },
   {
-   "name": "MSM8917",
+   "name": "Snapdragon 425",
    "aliases": [
-    "Snapdragon 425"
+    "msm8917"
    ],
    "judge": "race",
-   "why": "Qualcomm mobile SoC"
+   "why": "Real Qualcomm mobile SoC"
   },
   {
-   "name": "MSM8937",
+   "name": "Snapdragon 615",
    "aliases": [
-    "Snapdragon 430"
+    "msm8939"
    ],
    "judge": "race",
-   "why": "Qualcomm mobile SoC"
+   "why": "Real Qualcomm mobile SoC"
   },
   {
-   "name": "MSM8939",
+   "name": "Snapdragon 650",
    "aliases": [
-    "Snapdragon 615"
+    "msm8956"
    ],
    "judge": "race",
-   "why": "Qualcomm mobile SoC"
+   "why": "Real Qualcomm mobile SoC"
+  },
+  {
+   "name": "Snapdragon 652",
+   "aliases": [
+    "msm8976"
+   ],
+   "judge": "race",
+   "why": "Real Qualcomm mobile SoC"
+  },
+  {
+   "name": "Snapdragon 450",
+   "aliases": [
+    "sdm450"
+   ],
+   "judge": "race",
+   "why": "Real Qualcomm mobile SoC"
+  },
+  {
+   "name": "Snapdragon 632",
+   "aliases": [
+    "sdm632"
+   ],
+   "judge": "race",
+   "why": "Real Qualcomm mobile SoC"
+  },
+  {
+   "name": "Snapdragon 636",
+   "aliases": [
+    "sdm636"
+   ],
+   "judge": "race",
+   "why": "Real Qualcomm mobile SoC"
+  },
+  {
+   "name": "Snapdragon 662",
+   "aliases": [
+    "sm6115"
+   ],
+   "judge": "race",
+   "why": "Real Qualcomm mobile SoC"
+  },
+  {
+   "name": "Snapdragon 460",
+   "aliases": [
+    "sm4250"
+   ],
+   "judge": "race",
+   "why": "Real Qualcomm mobile SoC"
+  },
+  {
+   "name": "Snapdragon 665",
+   "aliases": [
+    "sm6125"
+   ],
+   "judge": "race",
+   "why": "Real Qualcomm mobile SoC"
+  },
+  {
+   "name": "Snapdragon 690",
+   "aliases": [
+    "sm6350"
+   ],
+   "judge": "race",
+   "why": "Real Qualcomm mobile SoC"
+  },
+  {
+   "name": "Snapdragon 695",
+   "aliases": [
+    "sm6375"
+   ],
+   "judge": "race",
+   "why": "Real Qualcomm mobile SoC"
+  },
+  {
+   "name": "Snapdragon 720G",
+   "aliases": [
+    "sm7125"
+   ],
+   "judge": "race",
+   "why": "Real Qualcomm mobile SoC"
+  },
+  {
+   "name": "Snapdragon 750G",
+   "aliases": [
+    "sm7225"
+   ],
+   "judge": "race",
+   "why": "Real Qualcomm mobile SoC"
+  },
+  {
+   "name": "Snapdragon 778G",
+   "aliases": [
+    "sm7325"
+   ],
+   "judge": "race",
+   "why": "Real Qualcomm mobile SoC"
+  },
+  {
+   "name": "Snapdragon 4 Gen 2",
+   "aliases": [
+    "sm4450"
+   ],
+   "judge": "race",
+   "why": "Real Qualcomm mobile SoC"
+  },
+  {
+   "name": "Snapdragon 850",
+   "aliases": [
+    "sdm850"
+   ],
+   "judge": "race",
+   "why": "Real Qualcomm PC SoC"
+  },
+  {
+   "name": "Snapdragon X2 Elite",
+   "aliases": [
+    "glymur"
+   ],
+   "judge": "race",
+   "why": "Announced Qualcomm PC SoC"
+  },
+  {
+   "name": "QCS8550",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Qualcomm IoT SoC"
+  },
+  {
+   "name": "SA8540P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Qualcomm automotive SoC"
+  },
+  {
+   "name": "IPQ5332",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Qualcomm networking SoC"
+  },
+  {
+   "name": "IPQ5424",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Qualcomm networking SoC"
   },
   {
    "name": "QDU1000",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Qualcomm RAN SoC"
+   "why": "Qualcomm RAN accelerator SoC"
   },
   {
-   "name": "Amlogic A113",
+   "name": "Snapdragon X75",
    "aliases": [
-    "Meson AXG",
-    "Amlogic AXG"
+    "sdx75"
    ],
    "judge": "heisenbug",
-   "why": "Amlogic audio SoC family"
+   "confidence": "low",
+   "why": "Modem-RF platform, maybe not SoC"
   },
   {
-   "name": "Amlogic S905X5",
+   "name": "Qualcomm Lemans",
    "aliases": [
-    "S905X5",
-    "Amlogic S6"
+    "lemans"
    ],
    "judge": "heisenbug",
-   "why": "Amlogic SBC SoC"
+   "confidence": "low",
+   "why": "Platform codename, not product name"
   },
   {
-   "name": "SDM670",
+   "name": "Rockchip RK3318",
    "aliases": [
-    "Snapdragon 670"
+    "rk3318"
    ],
-   "judge": "race",
-   "why": "Qualcomm mobile SoC"
+   "judge": "heisenbug",
+   "why": "Real Rockchip TV-box SoC"
   },
   {
-   "name": "SC8180X",
+   "name": "Rockchip RK3582",
    "aliases": [
-    "Snapdragon 8cx"
+    "rk3582"
    ],
-   "judge": "race",
-   "why": "Qualcomm PC SoC"
-  },
-  {
-   "name": "QCS8550",
-   "aliases": [],
-   "judge": "race",
-   "why": "Qualcomm IoT SoC"
-  },
-  {
-   "name": "SA8155P",
-   "aliases": [],
    "judge": "heisenbug",
-   "why": "Qualcomm automotive SoC"
+   "why": "Real RK3588 variant SoC"
   },
   {
-   "name": "SA8295P",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Qualcomm automotive SoC"
-  },
-  {
-   "name": "IPQ6018",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Qualcomm networking SoC"
-  },
-  {
-   "name": "Amlogic S905D",
-   "aliases": [],
+   "name": "Amlogic S905X",
+   "aliases": [
+    "s905x"
+   ],
    "judge": "race",
    "why": "Real Amlogic SBC SoC"
   },
   {
+   "name": "Amlogic S905D",
+   "aliases": [
+    "s905d"
+   ],
+   "judge": "race",
+   "why": "Real Amlogic SBC SoC"
+  },
+  {
+   "name": "Amlogic S905W",
+   "aliases": [
+    "s905w"
+   ],
+   "judge": "race",
+   "why": "Real Amlogic SBC SoC"
+  },
+  {
+   "name": "Amlogic S805X",
+   "aliases": [
+    "s805x",
+    "s805y"
+   ],
+   "judge": "heisenbug",
+   "why": "Real Amlogic SoC"
+  },
+  {
    "name": "Amlogic S4",
-   "aliases": [],
+   "aliases": [
+    "meson-s4",
+    "s905y4",
+    "s805x2"
+   ],
    "judge": "heisenbug",
    "why": "Real Amlogic SoC family"
   },
   {
-   "name": "MediaTek Dimensity 1200",
+   "name": "Amlogic A1",
    "aliases": [
-    "MT6893"
-   ],
-   "judge": "race",
-   "why": "MediaTek mobile SoC"
-  },
-  {
-   "name": "MediaTek Kompanio Ultra 910",
-   "aliases": [
-    "MT8196"
+    "meson-a1"
    ],
    "judge": "heisenbug",
-   "why": "MediaTek Chromebook SoC"
+   "why": "Real Amlogic SoC family"
   },
   {
-   "name": "NXP LS2081A",
+   "name": "Amlogic AXG",
    "aliases": [
-    "LS2081A"
+    "meson-axg",
+    "a113x"
    ],
    "judge": "heisenbug",
-   "why": "NXP Layerscape SoC"
+   "why": "Real Amlogic SoC family"
   },
   {
-   "name": "i.MX 8",
+   "name": "Amlogic A4",
    "aliases": [
-    "imx8",
-    "i.MX8"
-   ],
-   "judge": "race",
-   "why": "NXP i.MX family"
-  },
-  {
-   "name": "i.MX 8DualX",
-   "aliases": [
-    "imx8dx"
+    "a113l2"
    ],
    "judge": "heisenbug",
-   "why": "i.MX 8 family model"
+   "why": "Real Amlogic SoC"
   },
   {
-   "name": "i.MX 943",
+   "name": "Amlogic A5",
    "aliases": [
-    "imx943"
+    "a113x2"
    ],
    "judge": "heisenbug",
-   "why": "NXP i.MX model"
+   "why": "Real Amlogic SoC"
   },
   {
-   "name": "Exynos 7420",
-   "aliases": [
-    "exynos7"
-   ],
-   "judge": "race",
-   "why": "Samsung mobile SoC"
-  },
-  {
-   "name": "Tegra K1",
-   "aliases": [
-    "Tegra K1 64-bit",
-    "tegra132",
-    "Tegra132"
-   ],
-   "judge": "npe",
-   "why": "NVIDIA Tegra SoC"
-  },
-  {
-   "name": "Apple M3 Ultra",
-   "aliases": [
-    "t6032"
-   ],
-   "judge": "leak",
-   "why": "Apple multi-die SoC"
-  },
-  {
-   "name": "Apple silicon",
+   "name": "Amlogic C3",
    "aliases": [],
-   "judge": "npe",
-   "why": "Apple SoC family name"
+   "judge": "heisenbug",
+   "why": "Real Amlogic SoC"
   },
   {
-   "name": "Atom SoC",
+   "name": "Amlogic S6",
    "aliases": [
-    "Intel Atom SoC"
+    "s905x5"
    ],
-   "judge": "leak",
-   "confidence": "low",
-   "why": "Generic family, unverified"
+   "judge": "heisenbug",
+   "why": "Real Amlogic SoC"
   },
   {
-   "name": "Apple A20 Pro",
+   "name": "Amlogic S7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Sparse public docs"
+  },
+  {
+   "name": "Amlogic A311D2",
+   "aliases": [
+    "Amlogic T7",
+    "T7"
+   ],
+   "judge": "heisenbug",
+   "why": "T7 and A311D2 are one chip"
+  },
+  {
+   "name": "Allwinner H313",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real chip, no batch line"
+  },
+  {
+   "name": "Allwinner H618",
    "aliases": [],
    "judge": "race",
    "confidence": "low",
-   "why": "Possibly unreleased, thin docs"
+   "why": "real chip, no batch line"
   },
   {
-   "name": "LPC32xx",
+   "name": "Allwinner A527",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real chip, no batch line"
+  },
+  {
+   "name": "Allwinner T527",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real chip, no batch line"
+  },
+  {
+   "name": "Amlogic S905Y4",
    "aliases": [
-    "NXP LPC32xx"
+    "Amlogic S4"
    ],
    "judge": "heisenbug",
-   "why": "NXP ARM9 SoC family"
+   "why": "S4 family SoC, dts evidence"
   },
   {
-   "name": "Octeon",
+   "name": "NXP QorIQ",
    "aliases": [
-    "Marvell Octeon",
-    "Cavium Octeon",
-    "CN6XXX"
+    "QorIQ",
+    "Layerscape"
    ],
    "judge": "race",
-   "why": "Marvell network SoC"
+   "why": "named NXP SoC family"
   },
   {
-   "name": "Orion5x",
+   "name": "Tegra",
+   "aliases": [],
+   "judge": "npe",
+   "why": "NVIDIA SoC family"
+  },
+  {
+   "name": "Apple A18",
    "aliases": [
-    "Marvell Orion5x"
+    "t8140"
+   ],
+   "judge": "leak",
+   "why": "Apple phone SoC, dts evidence"
+  },
+  {
+   "name": "NXP i.MX 8DXP",
+   "aliases": [
+    "i.MX8DXP",
+    "imx8dxp"
    ],
    "judge": "heisenbug",
-   "why": "Marvell SoC family"
+   "why": "i.MX 8 variant SoC"
   },
   {
-   "name": "BCM63xx",
-   "aliases": [
-    "Broadcom BCM63xx"
-   ],
+   "name": "MSM7000",
+   "aliases": [],
    "judge": "heisenbug",
-   "why": "Broadcom DSL SoC family"
+   "why": "Qualcomm MSM SoC, Wikipedia category"
   },
   {
-   "name": "AM43xx",
-   "aliases": [
-    "TI AM43xx"
-   ],
-   "judge": "heisenbug",
-   "why": "TI Sitara SoC family"
+   "name": "Snapdragon 7c",
+   "aliases": [],
+   "judge": "race",
+   "why": "Snapdragon compute SoC"
   },
   {
-   "name": "R-Car",
+   "name": "Snapdragon XR1",
    "aliases": [
-    "Renesas R-Car"
+    "XR1"
    ],
    "judge": "race",
-   "why": "Renesas automotive SoC family"
+   "why": "Snapdragon XR SoC"
+  },
+  {
+   "name": "MSM8974",
+   "aliases": [
+    "Snapdragon 800"
+   ],
+   "judge": "race",
+   "why": "Snapdragon 800 SoC"
+  },
+  {
+   "name": "QCS605",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Qualcomm IoT SoC, listed"
+  },
+  {
+   "name": "QCS404",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Qualcomm IoT SoC, listed"
+  },
+  {
+   "name": "Snapdragon Wear 3100",
+   "aliases": [
+    "Wear 3100"
+   ],
+   "judge": "race",
+   "why": "wearable SoC, listed"
+  },
+  {
+   "name": "R-Car H3",
+   "aliases": [
+    "r8a77951"
+   ],
+   "judge": "race",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car M3-W",
+   "aliases": [
+    "r8a77960"
+   ],
+   "judge": "race",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car M3-N",
+   "aliases": [
+    "r8a77965"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car V3M",
+   "aliases": [
+    "r8a77970"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car V3H",
+   "aliases": [
+    "r8a77980"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car E3",
+   "aliases": [
+    "r8a77990"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car D3",
+   "aliases": [
+    "r8a77995"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car V3U",
+   "aliases": [
+    "r8a779a0"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car S4",
+   "aliases": [
+    "r8a779f0"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "R-Car V4H",
+   "aliases": [
+    "r8a779g0"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
   },
   {
    "name": "R-Car V4M",
@@ -261,13 +524,28 @@
     "r8a779h0"
    ],
    "judge": "heisenbug",
-   "why": "Renesas R-Car model"
+   "why": "Renesas automotive SoC"
   },
   {
-   "name": "RZ/G2LC",
+   "name": "R-Car X5H",
    "aliases": [
-    "rzg2lc",
-    "r9a07g044c2"
+    "r8a78000"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas automotive SoC"
+  },
+  {
+   "name": "RZ/G2UL",
+   "aliases": [
+    "r9a07g043"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ microprocessor SoC"
+  },
+  {
+   "name": "RZ/V2L",
+   "aliases": [
+    "r9a07g054"
    ],
    "judge": "heisenbug",
    "why": "Renesas RZ SoC"
@@ -275,8 +553,30 @@
   {
    "name": "RZ/G3S",
    "aliases": [
-    "rzg3s",
     "r9a08g045"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ SoC"
+  },
+  {
+   "name": "RZ/G2LC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real chip, no batch line"
+  },
+  {
+   "name": "RZ/V2M",
+   "aliases": [
+    "r9a09g011"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ SoC"
+  },
+  {
+   "name": "RZ/G3E",
+   "aliases": [
+    "r9a09g047"
    ],
    "judge": "heisenbug",
    "why": "Renesas RZ SoC"
@@ -284,8 +584,15 @@
   {
    "name": "RZ/V2N",
    "aliases": [
-    "rzv2n",
     "r9a09g056"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ SoC"
+  },
+  {
+   "name": "RZ/T2H",
+   "aliases": [
+    "r9a09g077"
    ],
    "judge": "heisenbug",
    "why": "Renesas RZ SoC"
@@ -293,11 +600,446 @@
   {
    "name": "RZ/N2H",
    "aliases": [
-    "rzn2h",
     "r9a09g087"
    ],
    "judge": "heisenbug",
-   "why": "Renesas RZ SoC"
+   "why": "Renesas industrial Ethernet SoC"
+  },
+  {
+   "name": "RZ/G2N",
+   "aliases": [
+    "r8a774b1"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ/G2 SoC"
+  },
+  {
+   "name": "RZ/G2H",
+   "aliases": [
+    "r8a774e1"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ/G2 SoC"
+  },
+  {
+   "name": "RZ/G2E",
+   "aliases": [
+    "r8a774c0"
+   ],
+   "judge": "heisenbug",
+   "why": "Renesas RZ/G2 SoC"
+  },
+  {
+   "name": "TI AM62A",
+   "aliases": [
+    "AM62A"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Sitara vision SoC"
+  },
+  {
+   "name": "TI AM62P",
+   "aliases": [
+    "AM62P"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Sitara SoC"
+  },
+  {
+   "name": "TI AM65x",
+   "aliases": [
+    "AM65x",
+    "AM654"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Sitara AM65x family"
+  },
+  {
+   "name": "TI AM68",
+   "aliases": [
+    "AM68"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Jacinto SoC"
+  },
+  {
+   "name": "TI AM69",
+   "aliases": [
+    "AM69"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Jacinto SoC"
+  },
+  {
+   "name": "TI AM67A",
+   "aliases": [
+    "AM67A"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Sitara vision SoC"
+  },
+  {
+   "name": "TI J7200",
+   "aliases": [
+    "J7200"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Jacinto 7 automotive SoC"
+  },
+  {
+   "name": "TI J721S2",
+   "aliases": [
+    "J721S2"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Jacinto 7 SoC"
+  },
+  {
+   "name": "TI J784S4",
+   "aliases": [
+    "J784S4"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Jacinto 7 SoC"
+  },
+  {
+   "name": "TI J722S",
+   "aliases": [
+    "J722S"
+   ],
+   "judge": "heisenbug",
+   "why": "TI Jacinto 7 SoC"
+  },
+  {
+   "name": "Snapdragon Wear 4100+",
+   "aliases": [
+    "Wear 4100+"
+   ],
+   "judge": "race",
+   "why": "Qualcomm wearable SoC"
+  },
+  {
+   "name": "Qualcomm QCC5100",
+   "aliases": [
+    "QCC5120"
+   ],
+   "judge": "heisenbug",
+   "why": "Qualcomm Bluetooth audio SoC"
+  },
+  {
+   "name": "MediaTek MT6595",
+   "aliases": [
+    "MT6595"
+   ],
+   "judge": "race",
+   "why": "MediaTek octa-core mobile SoC"
+  },
+  {
+   "name": "MediaTek Helio X30",
+   "aliases": [
+    "Helio X30",
+    "MT6799"
+   ],
+   "judge": "race",
+   "why": "MediaTek deca-core mobile SoC"
+  },
+  {
+   "name": "MediaTek Dimensity 9000",
+   "aliases": [
+    "MT6983"
+   ],
+   "judge": "leak",
+   "why": "MediaTek flagship 5G SoC"
+  },
+  {
+   "name": "MediaTek MT2503",
+   "aliases": [
+    "MT2503"
+   ],
+   "judge": "heisenbug",
+   "why": "MediaTek wearable SoC"
+  },
+  {
+   "name": "MediaTek MT6575",
+   "aliases": [
+    "MT6575"
+   ],
+   "judge": "race",
+   "why": "MediaTek single-core mobile SoC"
+  },
+  {
+   "name": "Exynos 5420",
+   "aliases": [
+    "Exynos 5 Octa 5420"
+   ],
+   "judge": "race",
+   "why": "Samsung Exynos SoC"
+  },
+  {
+   "name": "Exynos 2100",
+   "aliases": [
+    "S5E9840"
+   ],
+   "judge": "race",
+   "why": "Samsung Exynos SoC"
+  },
+  {
+   "name": "Exynos 2600",
+   "aliases": [
+    "S5E9965"
+   ],
+   "judge": "race",
+   "why": "Samsung Exynos SoC"
+  },
+  {
+   "name": "Exynos 9110",
+   "aliases": [
+    "SC59110XSC"
+   ],
+   "judge": "heisenbug",
+   "why": "Samsung wearable Exynos SoC"
+  },
+  {
+   "name": "Exynos 1280",
+   "aliases": [
+    "S5E8825"
+   ],
+   "judge": "race",
+   "why": "Samsung Exynos SoC"
+  },
+  {
+   "name": "Apple A10 Fusion",
+   "aliases": [
+    "Apple A10"
+   ],
+   "judge": "leak",
+   "why": "Apple A-series SoC"
+  },
+  {
+   "name": "Apple A15 Bionic",
+   "aliases": [
+    "Apple A15"
+   ],
+   "judge": "leak",
+   "why": "Apple A-series SoC"
+  },
+  {
+   "name": "Apple M3 Max",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Apple M3 family die"
+  },
+  {
+   "name": "Rockchip RK3530",
+   "aliases": [
+    "RK3530"
+   ],
+   "judge": "heisenbug",
+   "why": "Rockchip SoC"
+  },
+  {
+   "name": "Rockchip x3-C3230RK",
+   "aliases": [
+    "x3-C3230RK"
+   ],
+   "judge": "heisenbug",
+   "why": "Rockchip SoFIA Atom SoC"
+  },
+  {
+   "name": "Allwinner A31",
+   "aliases": [
+    "A31"
+   ],
+   "judge": "race",
+   "why": "Allwinner quad-core SoC"
+  },
+  {
+   "name": "Allwinner A523",
+   "aliases": [
+    "A523"
+   ],
+   "judge": "race",
+   "why": "Allwinner octa-core SoC"
+  },
+  {
+   "name": "Allwinner H5",
+   "aliases": [],
+   "judge": "race",
+   "why": "Allwinner quad-core SoC"
+  },
+  {
+   "name": "Allwinner F1C200s",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Allwinner ARM9 SoC"
+  },
+  {
+   "name": "Allwinner R40",
+   "aliases": [
+    "R40"
+   ],
+   "judge": "race",
+   "why": "Allwinner quad-core SoC"
+  },
+  {
+   "name": "MT6572",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MediaTek dual-core mobile SoC"
+  },
+  {
+   "name": "MT6582",
+   "aliases": [],
+   "judge": "race",
+   "why": "MediaTek quad-core mobile SoC"
+  },
+  {
+   "name": "MT2625",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MediaTek NB-IoT SoC"
+  },
+  {
+   "name": "MT2712",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MediaTek automotive SoC"
+  },
+  {
+   "name": "Kompanio 500",
+   "aliases": [
+    "MT8183"
+   ],
+   "judge": "heisenbug",
+   "why": "MediaTek Chromebook SoC"
+  },
+  {
+   "name": "Filogic 880",
+   "aliases": [
+    "MT7988A"
+   ],
+   "judge": "heisenbug",
+   "why": "MediaTek networking SoC"
+  },
+  {
+   "name": "Exynos 2200",
+   "aliases": [
+    "S5E9925"
+   ],
+   "judge": "leak",
+   "why": "Samsung mobile SoC"
+  },
+  {
+   "name": "Exynos 5422",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Real SoC; no batch line"
+  },
+  {
+   "name": "Exynos Auto V920",
+   "aliases": [
+    "S5AV920"
+   ],
+   "judge": "heisenbug",
+   "why": "Samsung automotive SoC"
+  },
+  {
+   "name": "Apple M3",
+   "aliases": [
+    "M3"
+   ],
+   "judge": "npe",
+   "why": "Apple desktop SoC"
+  },
+  {
+   "name": "Apple S9",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple Watch SiP"
+  },
+  {
+   "name": "Apple W1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple wireless audio SoC"
+  },
+  {
+   "name": "Rockchip PX30",
+   "aliases": [
+    "PX30"
+   ],
+   "judge": "race",
+   "why": "Rockchip SoC"
+  },
+  {
+   "name": "Rockchip RK2918",
+   "aliases": [
+    "RK2918"
+   ],
+   "judge": "heisenbug",
+   "why": "Rockchip SoC"
+  },
+  {
+   "name": "Rockchip RK3036",
+   "aliases": [
+    "RK3036"
+   ],
+   "judge": "heisenbug",
+   "why": "Rockchip SoC"
+  },
+  {
+   "name": "Tegra T239",
+   "aliases": [
+    "T239",
+    "Drake"
+   ],
+   "judge": "heisenbug",
+   "why": "Nvidia Tegra, Switch 2"
+  },
+  {
+   "name": "AMD Gorgon Point",
+   "aliases": [
+    "Gorgon Point",
+    "Ryzen AI 400"
+   ],
+   "judge": "heisenbug",
+   "why": "AMD APU family"
+  },
+  {
+   "name": "Lantiq XRX200",
+   "aliases": [
+    "XRX200"
+   ],
+   "judge": "heisenbug",
+   "why": "Lantiq router SoC"
+  },
+  {
+   "name": "i.MX",
+   "aliases": [
+    "NXP i.MX",
+    "Freescale i.MX"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Real family; no batch line"
+  },
+  {
+   "name": "AMD G-Series",
+   "aliases": [
+    "AMD Embedded G-Series"
+   ],
+   "judge": "race",
+   "why": "AMD embedded SoC family"
+  },
+  {
+   "name": "AMD R-Series",
+   "aliases": [
+    "AMD Embedded R-Series"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Embedded APUs, SoC unclear"
   }
  ]
 }

@@ -3,72 +3,106 @@
  "stages": {
   "plan": {
    "status": "done",
-   "started": "2026-12-02T23:03:41+00:00",
-   "seconds": 12,
+   "started": "2026-12-03T00:38:47+00:00",
+   "seconds": 1,
    "pipeline": 1,
-   "commit": "a8340a7e",
-   "finished": "2026-12-02T23:03:53+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:38:47+00:00"
   },
   "harvest": {
    "status": "done",
-   "started": "2026-12-02T23:03:53+00:00",
+   "started": "2026-12-03T00:38:47+00:00",
    "seconds": 13,
    "pipeline": 1,
-   "commit": "a8340a7e",
-   "finished": "2026-12-02T23:04:06+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:39:01+00:00"
   },
   "filter": {
    "status": "done",
-   "started": "2026-12-02T23:04:06+00:00",
-   "seconds": 61,
+   "started": "2026-12-03T00:39:01+00:00",
+   "seconds": 94,
    "pipeline": 1,
-   "commit": "2f61dfc2",
-   "finished": "2026-12-02T23:05:07+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:40:34+00:00"
   },
   "compare": {
    "status": "done",
-   "started": "2026-12-02T23:05:07+00:00",
+   "started": "2026-12-03T00:40:34+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "2f61dfc2",
-   "finished": "2026-12-02T23:05:07+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:40:34+00:00"
   },
   "escalate": {
    "status": "done",
-   "started": "2026-12-02T23:05:07+00:00",
-   "seconds": 64,
+   "started": "2026-12-03T00:40:34+00:00",
+   "seconds": 35,
    "pipeline": 1,
-   "commit": "2f61dfc2",
-   "finished": "2026-12-02T23:06:11+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:41:10+00:00"
   },
   "merge": {
    "status": "done",
-   "started": "2026-12-02T23:06:11+00:00",
-   "seconds": 28,
+   "started": "2026-12-03T00:41:10+00:00",
+   "seconds": 26,
    "pipeline": 1,
-   "commit": "2f61dfc2",
-   "finished": "2026-12-02T23:06:39+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:41:36+00:00"
   },
   "aliases": {
    "status": "done",
-   "started": "2026-12-02T23:06:39+00:00",
+   "started": "2026-12-03T00:41:36+00:00",
    "seconds": 78,
    "pipeline": 1,
-   "commit": "2f61dfc2",
-   "finished": "2026-12-02T23:07:57+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:42:53+00:00"
   },
   "recall": {
-   "status": "failed",
-   "started": "2026-12-02T23:43:53+00:00",
-   "seconds": 62,
-   "error": "GATE FAILED: head recall: head 35/47 well-known probe answers playable (74%, bar 75% for claude-sonnet-5-5); all depths 89/114 (78%); 5 Inbox-only, 20 added to the Inbox; misses: line digraph, torus, Beneš network, Cartesian product of graphs, dual graph, Les Misérables co-appearance network, complete binary tree, lobster graph, balanced tree, transitive closure graph, transitive tournament, Cayley digraph ... (design/recall/named-graph-probe.md): below 75%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+   "status": "done",
+   "started": "2026-12-03T00:42:53+00:00",
+   "seconds": 56,
+   "pipeline": 1,
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:43:50+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-03T00:43:50+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:43:50+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-12-03T00:43:50+00:00",
+   "seconds": 7,
+   "pipeline": 1,
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:43:58+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-03T00:43:58+00:00",
+   "seconds": 2,
+   "pipeline": 1,
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:44:00+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-12-03T00:44:00+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:44:00+00:00"
   }
  },
  "gates": {
   "filter kept": {
    "stage": "filter",
    "level": "pass",
-   "detail": "pass A kept 180, pass B kept 330 of 1820 harvested lines"
+   "detail": "pass A kept 362, pass B kept 361 of 1947 harvested lines"
   },
   "obvious coverage": {
    "stage": "recall",
@@ -77,59 +111,65 @@
   },
   "head recall": {
    "stage": "recall",
-   "level": "fail",
-   "detail": "head 35/47 well-known probe answers playable (74%, bar 75% for claude-sonnet-5-5); all depths 89/114 (78%); 5 Inbox-only, 20 added to the Inbox; misses: line digraph, torus, Beneš network, Cartesian product of graphs, dual graph, Les Misérables co-appearance network, complete binary tree, lobster graph, balanced tree, transitive closure graph, transitive tournament, Cayley digraph ... (design/recall/named-graph-probe.md): below 75%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+   "level": "pass",
+   "detail": "head 27/28 well-known probe answers playable (96%, bar 80% for claude-sonnet-5-5); all depths 69/71 (97%); 2 Inbox-only, 0 added to the Inbox; misses: line digraph, dragonfly topology (design/recall/named-graph-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "167/377 answers have an article (167 found now) (44%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 14/20 with acceptable tier"
   }
  },
  "warnings": [
   {
-   "stage": "plan",
-   "text": "scripts/bank/plans/named-graph.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
-  },
-  {
    "stage": "merge",
-   "text": "Bit Flip / Works on my machine are PRELIMINARY (Wiener–Araya graph; Zachary's karate club): the owner confirms or swaps them (reasons and contenders in the report)"
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Krackhardt kite graph; Zachary's karate club): the owner confirms or swaps them (reasons and contenders in the report)"
   }
  ],
- "plan_origin": "llm-drafted",
+ "plan_origin": "existing",
  "harvest": {
   "batches": 2,
-  "lines": 1820,
-  "summary": "named-graph: 1806 mined lines from 15 sources -> 2 batches in scripts/bank/mined/named-graph"
+  "lines": 1947,
+  "summary": "named-graph: 1932 mined lines from 16 sources -> 2 batches in scripts/bank/mined/named-graph"
  },
  "filter": [
-  "batch-00.a: 157 kept",
-  "batch-00.b: 307 kept",
+  "batch-00.a: 339 kept",
+  "batch-00.b: 337 kept",
   "batch-01.a: 23 kept",
-  "batch-01.b: 23 kept"
+  "batch-01.b: 24 kept"
  ],
- "compare": "named-graph: 177 agreed, 156 disputed (47%) across 2 batches",
- "escalate": "156 disputes in 4 calls -> 153 kept (8 low-confidence -> Inbox), 3 dropped",
- "samename": "399 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "compare": "named-graph: 331 agreed, 61 disputed (16%) across 2 batches",
+ "escalate": "61 disputes in 2 calls -> 61 kept (5 low-confidence -> Inbox), 0 dropped",
+ "samename": "530 look-alike pairs asked; 0 lines took new aliases, 3 candidates joined",
  "pins": {
-  "bitflip": "Wiener–Araya graph",
+  "bitflip": "Krackhardt kite graph",
   "womm": [
    "Zachary's karate club"
   ]
  },
- "merge": "302 tiered answers, 8 in the Inbox",
- "aliases": "1 categories: 17 entries got aliases, 0 proposals",
+ "merge": "371 tiered answers, 27 in the Inbox",
+ "aliases": "1 categories: 35 entries got aliases, 0 proposals",
  "obvious_origin": "existing",
- "obvious": "named-graph: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Forest (its names match 2 different answers)",
- "sources": "27 listed answers the bank lacks; 24 proposed sources exist (design/source-audit/named-graph.md)",
+ "obvious": "named-graph: 45 aliases, 6 new answers, 0 promoted from the Inbox; skipped: Forest (its names match 2 different answers)",
+ "sources": "2 listed answers the bank lacks; 20 proposed sources exist (design/source-audit/named-graph.md)",
  "recall": {
-  "head_share": 0.745,
-  "head_n": 47,
-  "bar": 0.75,
+  "head_share": 0.964,
+  "head_n": 28,
+  "bar": 0.8,
   "writer": "claude-sonnet-5-5",
-  "playable": 89,
-  "real": 114,
-  "inbox_only": 5,
-  "added": 20,
-  "not_members": 2,
+  "playable": 69,
+  "real": 71,
+  "inbox_only": 2,
+  "added": 0,
+  "not_members": 0,
   "report": "design/recall/named-graph-probe.md"
  },
- "links": "138/309 answers have an article (138 found now)",
- "search": "named-graph: 309 answers, 7 asked, 0 stale dropped",
+ "links": "167/377 answers have an article (167 found now)",
+ "search": "named-graph: 377 answers, 6 asked, 0 stale dropped",
  "report": "bank/reports/named-graph.md"
 }

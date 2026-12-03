@@ -1,0 +1,452 @@
+[
+ {
+  "name": "DEBS",
+  "a": null,
+  "b": {
+   "name": "DEBS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DEBS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ECIR",
+  "a": null,
+  "b": {
+   "name": "ECIR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ECIR (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "EuroS&P",
+  "a": null,
+  "b": {
+   "name": "EuroS&P",
+   "aliases": [
+    "European Symposium on Security and Privacy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HotMobile",
+  "a": null,
+  "b": {
+   "name": "HotMobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HotMobile (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ICDM",
+  "a": null,
+  "b": {
+   "name": "ICDM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ICDM (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ISMB",
+  "a": null,
+  "b": {
+   "name": "ISMB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISMB (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Middleware",
+  "a": null,
+  "b": {
+   "name": "Middleware",
+   "aliases": [
+    "ACM Middleware"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Middleware (refs/dblp-venues.tsv (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MobileHCI",
+  "a": {
+   "name": "MobileHCI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MobileHCI (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "NOMS",
+  "a": {
+   "name": "NOMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NOMS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "NordiCHI",
+  "a": {
+   "name": "NordiCHI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NordiCHI (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "OPODIS",
+  "a": {
+   "name": "OPODIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OPODIS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "OZCHI",
+  "a": {
+   "name": "OZCHI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OZCHI (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PACT",
+  "a": {
+   "name": "PACT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PACT (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PACIS",
+  "a": {
+   "name": "PACIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PACIS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PACLIC",
+  "a": {
+   "name": "PACLIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PACLIC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PAKDD",
+  "a": {
+   "name": "PAKDD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PAKDD (1) (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PAM",
+  "a": {
+   "name": "PAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PAM (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PASC",
+  "a": {
+   "name": "PASC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PASC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PODS",
+  "a": {
+   "name": "PODS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PODS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PPSN",
+  "a": {
+   "name": "PPSN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PPSN (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PRICAI",
+  "a": {
+   "name": "PRICAI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PRICAI (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PacificVis",
+  "a": {
+   "name": "PacificVis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PacificVis (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PETRA",
+  "a": {
+   "name": "PETRA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PETRA (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PIMRC",
+  "a": {
+   "name": "PIMRC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PIMRC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "QCE",
+  "a": {
+   "name": "QCE",
+   "aliases": [
+    "IEEE Quantum Week"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QCE (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RANLP",
+  "a": {
+   "name": "RANLP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RANLP (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "REFSQ",
+  "a": {
+   "name": "REFSQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REFSQ (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "RTAS",
+  "a": {
+   "name": "RTAS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RTAS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SAC",
+  "a": {
+   "name": "SAC",
+   "aliases": [
+    "ACM Symposium on Applied Computing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SAC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SACMAT",
+  "a": {
+   "name": "SACMAT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SACMAT (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SAFECOMP",
+  "a": {
+   "name": "SAFECOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SAFECOMP (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SANER",
+  "a": {
+   "name": "SANER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SANER (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SBGames",
+  "a": {
+   "name": "SBGames",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SBGames (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SCAM",
+  "a": {
+   "name": "SCAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCAM (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SECON",
+  "a": {
+   "name": "SECON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SECON (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SIBGRAPI",
+  "a": {
+   "name": "SIBGRAPI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIBGRAPI (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SIGDOC",
+  "a": {
+   "name": "SIGDOC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGDOC (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SIGGRAPH",
+  "a": {
+   "name": "SIGGRAPH",
+   "aliases": [
+    "SIGGRAPH (Conference Paper Track)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "SIGGRAPH (Conference Paper Track) (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SIGITE",
+  "a": {
+   "name": "SIGITE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGITE (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SIGSIM-PADS",
+  "a": {
+   "name": "SIGSIM-PADS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGSIM-PADS (refs/dblp-venues.tsv (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

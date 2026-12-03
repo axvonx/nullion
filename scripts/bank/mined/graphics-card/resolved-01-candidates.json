@@ -1,0 +1,286 @@
+{
+ "graphics-card": [
+  {
+   "name": "GeForce RTX 3080",
+   "aliases": [
+    "GeForce RTX 3080 Ti"
+   ],
+   "judge": "npe",
+   "why": "named GeForce model"
+  },
+  {
+   "name": "GeForce RTX 3090",
+   "aliases": [
+    "GeForce RTX 3090 Ti"
+   ],
+   "judge": "npe",
+   "why": "named GeForce model"
+  },
+  {
+   "name": "GeForce RTX 4070",
+   "aliases": [
+    "GeForce RTX 4070 Super",
+    "GeForce RTX 4070 Ti"
+   ],
+   "judge": "npe",
+   "why": "named GeForce model"
+  },
+  {
+   "name": "GeForce RTX 4080",
+   "aliases": [
+    "GeForce RTX 4080 Super"
+   ],
+   "judge": "npe",
+   "why": "named GeForce model"
+  },
+  {
+   "name": "GeForce RTX 4090",
+   "aliases": [
+    "RTX 4090",
+    "GeForce RTX 4090 D"
+   ],
+   "judge": "off-by-one",
+   "why": "flagship; D variant merged"
+  },
+  {
+   "name": "GeForce RTX 5080",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named GeForce model"
+  },
+  {
+   "name": "GeForce RTX 5090",
+   "aliases": [
+    "RTX 5090",
+    "GeForce RTX 5090 D",
+    "GeForce RTX 5090 D V2"
+   ],
+   "judge": "npe",
+   "why": "flagship; D variants merged"
+  },
+  {
+   "name": "GeForce RTX 5060",
+   "aliases": [
+    "GeForce RTX 5060 Ti",
+    "GeForce RTX 5050"
+   ],
+   "judge": "npe",
+   "why": "named GeForce model"
+  },
+  {
+   "name": "STG-2000",
+   "aliases": [
+    "STG2000"
+   ],
+   "judge": "heisenbug",
+   "why": "NV1 card, real product"
+  },
+  {
+   "name": "Quadro GP100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named workstation card"
+  },
+  {
+   "name": "Tegra",
+   "aliases": [
+    "Nvidia Tegra"
+   ],
+   "judge": "leak",
+   "why": "mobile GPU family"
+  },
+  {
+   "name": "Riva TNT2",
+   "aliases": [
+    "Riva TNT2 Pro",
+    "Riva TNT2 Ultra",
+    "Riva TNT2 M64"
+   ],
+   "judge": "leak",
+   "why": "named 1990s family"
+  },
+  {
+   "name": "GeForce2 Ti",
+   "aliases": [
+    "GeForce2 Ti VX"
+   ],
+   "judge": "race",
+   "why": "named GeForce2 line"
+  },
+  {
+   "name": "GeForce2 Go",
+   "aliases": [],
+   "judge": "race",
+   "why": "named mobile line"
+  },
+  {
+   "name": "GeForce4 Go",
+   "aliases": [
+    "GeForce4 Go 440"
+   ],
+   "judge": "race",
+   "why": "named mobile line"
+  },
+  {
+   "name": "GeForce FX Go",
+   "aliases": [
+    "GeForce FX Go 5600"
+   ],
+   "judge": "heisenbug",
+   "why": "named mobile line"
+  },
+  {
+   "name": "GeForce Go 6",
+   "aliases": [
+    "GeForce Go 6800"
+   ],
+   "judge": "heisenbug",
+   "why": "named mobile line"
+  },
+  {
+   "name": "GeForce 9800 GX2",
+   "aliases": [],
+   "judge": "race",
+   "why": "named dual-GPU card"
+  },
+  {
+   "name": "GeForce 100 series",
+   "aliases": [
+    "GeForce GT 120",
+    "GeForce GT 130"
+   ],
+   "judge": "heisenbug",
+   "why": "named OEM series"
+  },
+  {
+   "name": "GeForce GTX 260",
+   "aliases": [
+    "GeForce GTX 275"
+   ],
+   "judge": "leak",
+   "why": "named GeForce model"
+  },
+  {
+   "name": "GeForce GTX 295",
+   "aliases": [],
+   "judge": "race",
+   "why": "named dual-GPU card"
+  },
+  {
+   "name": "GeForce GT 240",
+   "aliases": [
+    "GeForce GT 220"
+   ],
+   "judge": "race",
+   "why": "named GeForce model"
+  },
+  {
+   "name": "GeForce GTX 590",
+   "aliases": [],
+   "judge": "race",
+   "why": "named dual-GPU card"
+  },
+  {
+   "name": "GeForce GTX 690",
+   "aliases": [],
+   "judge": "race",
+   "why": "named dual-GPU card"
+  },
+  {
+   "name": "GeForce GT 1030",
+   "aliases": [],
+   "judge": "race",
+   "why": "named GeForce model"
+  },
+  {
+   "name": "GeForce GTX 1630",
+   "aliases": [],
+   "judge": "race",
+   "why": "named GeForce model"
+  },
+  {
+   "name": "GeForce RTX 2050",
+   "aliases": [],
+   "judge": "race",
+   "why": "named GeForce model"
+  },
+  {
+   "name": "GeForce 8M",
+   "aliases": [
+    "GeForce 8800M GTX"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "series heading, not product name"
+  },
+  {
+   "name": "GeForce 9M",
+   "aliases": [
+    "GeForce 9800M GTX"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "series heading, not product name"
+  },
+  {
+   "name": "GeForce GTX TITAN Z",
+   "aliases": [],
+   "judge": "race",
+   "why": "named TITAN card"
+  },
+  {
+   "name": "GeForce GTX TITAN X",
+   "aliases": [
+    "TITAN X Maxwell"
+   ],
+   "judge": "leak",
+   "why": "named TITAN card"
+  },
+  {
+   "name": "TITAN Xp",
+   "aliases": [],
+   "judge": "race",
+   "why": "named TITAN card"
+  },
+  {
+   "name": "Mobility Quadro NVS",
+   "aliases": [
+    "Quadro NVS 110M",
+    "Quadro NVS 140M"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "series heading, uncertain naming"
+  },
+  {
+   "name": "Quadro DDR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "early Quadro product"
+  },
+  {
+   "name": "Quadro DCC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "early Quadro product"
+  },
+  {
+   "name": "Quadro Go GL",
+   "aliases": [
+    "Quadro4 500 Go GL",
+    "Quadro4 700 Go GL"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "series heading, uncertain naming"
+  },
+  {
+   "name": "Quadro FX Go",
+   "aliases": [
+    "Quadro FX Go 1000"
+   ],
+   "judge": "heisenbug",
+   "why": "named mobile Quadro line"
+  }
+ ]
+}

@@ -1,15 +1,15 @@
 # Head-recall probe: wiki (Name a wiki)
 
-Head (43 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 86% playable, bar 75%. All depths: 58 of 98 real probe answers are playable (59%); 31 only in the Inbox; 9 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+Head (26 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 96% playable, bar 80%. All depths: 58 of 98 real probe answers are playable (59%); 40 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
 - PHP and flat-file engines: WikkaWiki, WackoWiki, YesWiki
 - classic wiki engines: JSPWiki, Oddmuse, ZWiki, Kwiki, SnipSnap
-- hosted team wikis and docs tools: Slite, Nuclino, Slab, Tettra, Document360, Coda, Guru
+- hosted team wikis and docs tools: Coda, Slite, Nuclino, Slab, Tettra, Guru, Document360
 - modern self-hosted engines: Outline, Gitit, Docmost, MojoMojo
-- named wiki sites: Wikiversity, Wikispecies, Wikifunctions, Infogalactic, ArchWiki, Rosetta Code
+- named wiki sites: Wikiversity, ArchWiki, Wikispecies, Wikifunctions, Rosetta Code, Infogalactic
 - outline and notebook wikis: GitLab Wiki, Gitea Wiki, Bitbucket Wiki, Azure DevOps Wiki
-- personal and local-first knowledge bases: Foam, Trilium Notes, WikidPad, Dendron, VoodooPad, Tomboy
+- personal and local-first knowledge bases: Foam, Dendron, Trilium Notes, WikidPad, VoodooPad, Tomboy
 - wiki farms and hosts: ShoutWiki, Wiki.gg, WikiTide, Referata, Orain
 
 ## Inbox only (rejected in play until promoted)
@@ -25,36 +25,36 @@ Head (43 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Gitit
 - Docmost
 - MojoMojo
+- Coda
 - Slite
 - Nuclino
 - Slab
 - Tettra
+- Guru
 - Document360
 - Foam
+- Dendron
 - Trilium Notes
 - WikidPad
+- VoodooPad
+- Tomboy
 - GitLab Wiki
 - Gitea Wiki
 - Bitbucket Wiki
+- Azure DevOps Wiki
 - ShoutWiki
 - Wiki.gg
 - WikiTide
 - Referata
+- Orain
 - Wikiversity
+- ArchWiki
 - Wikispecies
 - Wikifunctions
+- Rosetta Code
 - Infogalactic
 
 ## Judged
-- Coda (×1): **to the Inbox** as Coda (race): Coda is a collaborative doc tool with linked pages, comparable to Notion, though it is less commonly called a wiki.
-- Guru (×1): **to the Inbox** as Guru (heisenbug): Guru is a company knowledge-base and wiki-style tool for teams.
-- Dendron (×1): **to the Inbox** as Dendron (heisenbug): Dendron is an open-source hierarchical personal knowledge base for VS Code.
-- VoodooPad (×1): **to the Inbox** as VoodooPad (heisenbug): VoodooPad is a Mac personal wiki app with linked pages.
-- Tomboy (×1): **to the Inbox** as Tomboy (heisenbug): Tomboy is a desktop note app with wiki-style automatic links between notes.
-- Azure DevOps Wiki (×1): **to the Inbox** as Azure DevOps Wiki (heisenbug): Azure DevOps includes a built-in wiki, comparable to GitHub Wiki and GitLab Wiki.
-- Orain (×1): **to the Inbox** as Orain (heisenbug): Orain was a MediaWiki wiki farm, now defunct.
-- ArchWiki (×1): **to the Inbox** as ArchWiki (race): ArchWiki is the well-known Arch Linux documentation wiki, famous in its own right.
-- Rosetta Code (×1): **to the Inbox** as Rosetta Code (race): Rosetta Code is a well-known programming chrestomathy wiki site.
 
 ## Covered
 - WikiWikiWeb

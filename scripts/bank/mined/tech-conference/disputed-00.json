@@ -1,202 +1,296 @@
 [
  {
-  "name": "Digital Game Xpo",
+  "name": "DreamHack",
   "a": {
-   "name": "Digital Game Xpo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Digital Game Xpo (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Game Developers Session",
-  "a": {
-   "name": "Game Developers Session",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Game Developers Session (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Ludicious",
-  "a": {
-   "name": "Ludicious",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Ludicious (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Nvision",
-  "a": {
-   "name": "Nvision",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Nvision (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "SAScon",
-  "a": {
-   "name": "SAScon",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "SAScon (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "EComXpo",
-  "a": {
-   "name": "EComXpo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "EComXpo (Wikipedia Category:Computer-related trade shows (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Christian Game Developers Conference",
-  "a": {
-   "name": "Christian Game Developers Conference",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Christian Game Developers Conference (Wikipedia Category:Computer conferences (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "GameSoundCon",
-  "a": {
-   "name": "GameSoundCon",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "GameSoundCon (Wikipedia Category:Computer conferences (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Games, Learning & Society Conference",
-  "a": {
-   "name": "Games, Learning & Society Conference",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Games, Learning & Society Conference (Wikipedia Category:Computer conferences (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Maintainer Summit",
-  "a": {
-   "name": "Maintainer Summit",
-   "aliases": [
-    "Maintainers Summit"
-   ],
-   "judge": "heisenbug",
-   "evidence": "2  maintainer summit (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Open Source Summit",
-  "a": {
-   "name": "Open Source Summit",
+   "name": "DreamHack",
    "aliases": [],
    "judge": "race",
-   "evidence": "Open Source Summit (Wikipedia Category:Linux conferences (article titles))"
+   "evidence": "memory (no source)"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Storage World Conference",
+  "name": "Game Connect",
   "a": {
-   "name": "Storage World Conference",
+   "name": "Game Connect",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Storage World Conference (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "Game Connect (Wikipedia Category:Computer conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "AofA",
+  "name": "Expand North Star",
   "a": {
-   "name": "AofA",
+   "name": "Expand North Star",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "AofA—International Meeting on Combinatorial, Probabilistic, and Asymptotic Methods in the Analysis of Algorithms (Wikipedia Category:Computer science conferences (article titles))"
+   "evidence": "Expand North Star (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "International Conference on Computational Intelligence Methods for Bioinformatics and Biostatistics",
+  "name": "Games Convention Asia",
   "a": {
-   "name": "International Conference on Computational Intelligence Methods for Bioinformatics and Biostatistics",
+   "name": "Games Convention Asia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Games Convention Asia (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Teknofest",
+  "a": {
+   "name": "Teknofest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Teknofest (Wikipedia Category:Hacker conventions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BARGE",
+  "a": {
+   "name": "BARGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BARGE (Wikipedia Category:Las Vegas Valley conventions and trade shows (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PyCon",
+  "a": {
+   "name": "PyCon",
    "aliases": [
-    "CIBB"
+    "Python Conference",
+    "PyCon US"
+   ],
+   "judge": "npe",
+   "evidence": "Python Conference (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Foundations of Genetic Algorithms",
+  "a": {
+   "name": "Foundations of Genetic Algorithms",
+   "aliases": [
+    "FOGA"
    ],
    "judge": "heisenbug",
-   "evidence": "International Conference on Computational Intelligence Methods for Bioinformatics and Biostatistics (Wikipedia Category:Artificial intelligence conferences (article titles))"
+   "evidence": "FOGA - Foundations of Genetic Algorithms (Wikipedia page: List of computer science conferences (list entries))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "FuturePlay",
+  "name": "International Conference on Software Reuse",
   "a": {
-   "name": "FuturePlay",
-   "aliases": [],
+   "name": "International Conference on Software Reuse",
+   "aliases": [
+    "ICSR"
+   ],
    "judge": "heisenbug",
-   "evidence": "FuturePlay (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "International Conference on Software Reuse (Wikipedia Category:Computer science conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "H2ptm",
+  "name": "International Conference on Communications",
   "a": {
-   "name": "H2ptm",
-   "aliases": [],
+   "name": "International Conference on Communications",
+   "aliases": [
+    "ICC"
+   ],
    "judge": "heisenbug",
-   "evidence": "H2ptm (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "International Conference on Communications (Wikipedia Category:Computer science conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "HackerNest",
+  "name": "International Conference on Computer Communications",
   "a": {
-   "name": "HackerNest",
-   "aliases": [],
+   "name": "International Conference on Computer Communications",
+   "aliases": [
+    "INFOCOM"
+   ],
    "judge": "heisenbug",
-   "evidence": "HackerNest (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "International Conference on Computer Communications (Wikipedia Category:Computer conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Kinnernet",
+  "name": "Extended Semantic Web Conference",
   "a": {
-   "name": "Kinnernet",
+   "name": "Extended Semantic Web Conference",
+   "aliases": [
+    "ESWC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Extended Semantic Web Conference (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Australasian Conference on Information Systems",
+  "a": {
+   "name": "Australasian Conference on Information Systems",
+   "aliases": [
+    "ACIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Australasian Conference on Information Systems (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "International Conference on Intelligent Text Processing and Computational Linguistics",
+  "a": {
+   "name": "International Conference on Intelligent Text Processing and Computational Linguistics",
+   "aliases": [
+    "CICLing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CICLing - International Conference on Intelligent Text Processing and Computational Linguistics (Wikipedia page: List of computer science conferences (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "International Committee on Computational Linguistics",
+  "a": {
+   "name": "International Committee on Computational Linguistics",
+   "aliases": [
+    "COLING"
+   ],
+   "judge": "heisenbug",
+   "evidence": "COLING - International Committee on Computational Linguistics (Wikipedia page: List of computer science conferences (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EuroVis",
+  "a": {
+   "name": "EuroVis",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Kinnernet (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "EuroVis (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XLDB",
+  "a": {
+   "name": "XLDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XLDB (Wikipedia Category:Computer science conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NATO Software Engineering Conferences",
+  "a": {
+   "name": "NATO Software Engineering Conferences",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NATO Software Engineering Conferences (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "First International Conference on the World-Wide Web",
+  "a": {
+   "name": "First International Conference on the World-Wide Web",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "First International Conference on the World-Wide Web (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Storage Decisions",
+  "a": {
+   "name": "Storage Decisions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Storage Decisions (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Superhighway Summit",
+  "a": {
+   "name": "Superhighway Summit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Superhighway Summit (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "World Internet Conference",
+  "a": {
+   "name": "World Internet Conference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "World Internet Conference (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PacINET",
+  "a": {
+   "name": "PacINET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PacINET (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VIEW Conference",
+  "a": {
+   "name": "VIEW Conference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VIEW Conference (Wikipedia Category:Computer conferences (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Institutional Web Management Workshop",
+  "a": {
+   "name": "Institutional Web Management Workshop",
+   "aliases": [
+    "IWMW"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Institutional Web Management Workshop (Wikipedia Category:Computer conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
@@ -215,153 +309,160 @@
   "batch": "batch-00.txt"
  },
  {
-  "name": "PacINET",
+  "name": "Webist",
   "a": {
-   "name": "PacINET",
+   "name": "Webist",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "PacINET (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "Webist (Wikipedia Category:Computer science conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Sweden Social Web Camp",
+  "name": "ICORES",
   "a": {
-   "name": "Sweden Social Web Camp",
+   "name": "ICORES",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Sweden Social Web Camp (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "ICORES (Wikipedia Category:Computer science conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "VIEW Conference",
+  "name": "ICPRAM",
   "a": {
-   "name": "VIEW Conference",
+   "name": "ICPRAM",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "VIEW Conference (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "ICPRAM (Wikipedia Category:Computer science conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "VRTO",
+  "name": "TOOLS conference series",
   "a": {
-   "name": "VRTO",
-   "aliases": [],
+   "name": "TOOLS conference series",
+   "aliases": [
+    "TOOLS"
+   ],
    "judge": "heisenbug",
-   "evidence": "VRTO (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "TOOLS conference series (Wikipedia Category:Computer science conferences (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Games Convention Asia",
+  "name": "Amusement Expo",
   "a": null,
   "b": {
-   "name": "Games Convention Asia",
+   "name": "Amusement Expo",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Games Convention Asia (Wikipedia Category:Computer-related trade shows (article titles))"
+   "evidence": "Amusement Expo (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Wireless Battle of the Mesh",
+  "name": "Japan Amusement Expo",
   "a": null,
   "b": {
-   "name": "Wireless Battle of the Mesh",
+   "name": "Japan Amusement Expo",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Wireless Battle of the Mesh (Wikipedia Category:Hacker conventions (article titles))"
+   "evidence": "Japan Amusement Expo (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Linux Vacation / Eastern Europe",
+  "name": "SAScon",
   "a": null,
   "b": {
-   "name": "Linux Vacation / Eastern Europe",
+   "name": "SAScon",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Linux Vacation / Eastern Europe (Wikipedia Category:Linux conferences (article titles))"
+   "evidence": "SAScon (Wikipedia Category:Computer-related trade shows (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Startup Weekend",
+  "name": "Ludicious",
   "a": null,
   "b": {
-   "name": "Startup Weekend",
+   "name": "Ludicious",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ludicious (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gamers' Day",
+  "a": null,
+  "b": {
+   "name": "Gamers' Day",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gamers' Day (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Game Design Expo",
+  "a": null,
+  "b": {
+   "name": "Game Design Expo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Game Design Expo (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gamercom",
+  "a": null,
+  "b": {
+   "name": "Gamercom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gamercom (Wikipedia Category:Computer-related trade shows (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Free and Open Source Software Conference India",
+  "a": null,
+  "b": {
+   "name": "Free and Open Source Software Conference India",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Free and Open Source Software Conference India (Wikipedia Category:Free-software conferences (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ARITH Symposium on Computer Arithmetic",
+  "a": null,
+  "b": {
+   "name": "ARITH Symposium on Computer Arithmetic",
    "aliases": [
-    "Startup Weekend (organization)"
+    "ARITH"
    ],
    "judge": "heisenbug",
-   "evidence": "Startup Weekend (organization) (Wikipedia Category:Computer conferences (article titles))"
+   "evidence": "ARITH Symposium on Computer Arithmetic (Wikipedia Category:Computer science conferences (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Hackathon",
+  "name": "Computability in Europe",
   "a": null,
   "b": {
-   "name": "Hackathon",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "Hackathon (Wikipedia Category:Computer conferences (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Internet Identity Workshop",
-  "a": null,
-  "b": {
-   "name": "Internet Identity Workshop",
+   "name": "Computability in Europe",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Internet Identity Workshop (Wikipedia Category:Computer science conferences (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "WWDC",
-  "a": null,
-  "b": {
-   "name": "WWDC",
-   "aliases": [
-    "Worldwide Developers Conference"
-   ],
-   "judge": "off-by-one",
-   "evidence": "memory (no source)"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Hot Chips",
-  "a": null,
-  "b": {
-   "name": "Hot Chips",
-   "aliases": [
-    "Hot Chips Symposium"
-   ],
-   "judge": "leak",
-   "evidence": "memory (no source)"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "PyCon",
-  "a": null,
-  "b": {
-   "name": "PyCon",
-   "aliases": [
-    "PyCon US"
-   ],
-   "judge": "npe",
-   "evidence": "memory (no source)"
+   "evidence": "Computability in Europe (Wikipedia Category:Computer science conferences (article titles))"
   },
   "batch": "batch-00.txt"
  }

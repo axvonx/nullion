@@ -4,47 +4,47 @@ id: programming-contest · domain: languages-tools · status: draft
 
 ## Off-by-one
 - HackerRank (auto)
-- International Collegiate Programming Contest | ICPC | ACM ICPC | ACM International Collegiate Programming Contest (auto)
-- International Olympiad in Informatics | IOI (auto)
 - LeetCode (auto)
+- IOI | International Olympiad in Informatics (auto)
 
 ## Works on my machine
-- International Obfuscated C Code Contest | IOCCC
+- IOCCC | International Obfuscated C Code Contest
 
 ## Null pointer exception
 - Advent of Code | AoC (auto)
 - CodeChef (auto)
 - Codeforces | CF (auto)
-- Google Code Jam | Code Jam | GCJ (auto)
-- Kaggle | Kaggle competitions (auto)
 - SPOJ | Sphere Online Judge (auto)
 - Topcoder | Topcoder SRM | Single Round Match (auto)
+- Google Code Jam | GCJ | Code Jam (auto)
+- ICPC | International Collegiate Programming Contest | ACM ICPC | ACM International Collegiate Programming Contest (auto)
+- Kaggle | Kaggle competitions (auto)
 - AtCoder (auto)
 
 ## Memory leak
 - CodinGame (auto)
-- Hash Code | Google Hash Code (auto)
 - HackerEarth (auto)
-- Meta Hacker Cup | Facebook Hacker Cup | Hacker Cup (auto)
 - Project Euler | ProjectEuler.net (auto)
+- Topcoder Open | TCO (auto)
 - UVa Online Judge | UVa | Valladolid Online Judge (auto)
+- Meta Hacker Cup | Facebook Hacker Cup | Hacker Cup (auto)
 
 ## Race condition
 - Codewars (auto)
 - Halite AI Programming Competition | Halite (auto)
+- Russian AI Cup (auto)
 - ICFP Programming Contest | ICFP Contest (auto)
 - IEEEXtreme (auto)
+- Hash Code | Google Hash Code (auto)
 - PC² | PC^2 | PC2 (auto)
-- Topcoder Open | TCO (auto)
-- Core War (auto)
+- AI Challenge | Google AI Challenge (auto)
+- TechGig | TechGig.com (auto)
 
 ## Heisenbug
-- IEEEmadC | IEEE Madness Challenge (auto)
-- Obfuscated Perl Contest | OPC | TPC Obfuscated Perl Contest (auto)
-- Russian AI Cup | RAIC (auto)
-- TechGig | TechGig.com (auto)
 - Underhanded C Contest | UCC (auto)
+- Obfuscated Perl Contest | OPC (auto)
 - Zero Robotics (auto)
+- IEEEmadC | IEEE Madness Programming Contest (auto)
 
 ## Bit Flip
 - Multi-Agent Programming Contest | MAPC
@@ -117,7 +117,6 @@ id: programming-contest · domain: languages-tools · status: draft
 - beecrowd (suggested: race)
 - GeeksforGeeks (suggested: leak)
 - CheckiO (suggested: heisenbug)
-- Google AI Challenge (suggested: heisenbug)
 - code.golf (suggested: heisenbug)
 - Sphere Engine (suggested: heisenbug)
 - AIO (suggested: race)
@@ -126,7 +125,6 @@ id: programming-contest · domain: languages-tools · status: draft
 - HDU OJ (suggested: heisenbug)
 - LibreOJ (suggested: heisenbug)
 - Coderbyte (suggested: leak)
-- Java 4K Game Programming Contest | Java4K (suggested: heisenbug)
 - ICPC World Finals (suggested: npe)
 - Universal Cup (suggested: race)
 - Petrozavodsk Training Camp (suggested: race)
@@ -144,3 +142,9 @@ id: programming-contest · domain: languages-tools · status: draft
 - QDUOJ (suggested: heisenbug)
 - Judgels (suggested: heisenbug)
 - Hydro OJ (suggested: heisenbug)
+- Java 4K Game Programming Contest | Java 4K (suggested: heisenbug)
+- Js13kGames | js13k (suggested: heisenbug)
+- IPSC (Internet Problem Solving Contest) | IPSC (suggested: race)
+- Codeforces Global Round (suggested: leak)
+- Codeforces Gym (suggested: race)
+- Google APAC Test | Google APAC (suggested: race)

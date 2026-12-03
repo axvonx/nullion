@@ -1,0 +1,689 @@
+{
+ "system-on-chip": [
+  {
+   "name": "MediaTek Helio",
+   "aliases": [
+    "Helio"
+   ],
+   "judge": "leak",
+   "evidence": "Helio Series (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek Dimensity",
+   "aliases": [
+    "Dimensity"
+   ],
+   "judge": "leak",
+   "evidence": "Dimensity Series (2020–present) (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek Kompanio",
+   "aliases": [
+    "Kompanio"
+   ],
+   "judge": "race",
+   "evidence": "Kompanio Series (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek Genio",
+   "aliases": [
+    "Genio"
+   ],
+   "judge": "race",
+   "evidence": "Genio Series (IoT) (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek Pentonic",
+   "aliases": [
+    "Pentonic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pentonic Series (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek Filogic",
+   "aliases": [
+    "Filogic"
+   ],
+   "judge": "race",
+   "evidence": "Filogic Wi-Fi 7 chips (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek MT6589",
+   "aliases": [
+    "MT6589"
+   ],
+   "judge": "race",
+   "evidence": "MT6589M (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek MT6595",
+   "aliases": [
+    "MT6595"
+   ],
+   "judge": "race",
+   "evidence": "MT6595M (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek Helio X10",
+   "aliases": [
+    "Helio X10",
+    "MT6795"
+   ],
+   "judge": "race",
+   "evidence": "Helio X10 MT6795M/ 6795/6795T (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek Helio X30",
+   "aliases": [
+    "Helio X30",
+    "MT6799"
+   ],
+   "judge": "race",
+   "evidence": "Helio X30 MT6799 (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek Helio P60",
+   "aliases": [
+    "Helio P60",
+    "MT6771"
+   ],
+   "judge": "race",
+   "evidence": "Helio P60 MT6771 (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek Helio G99",
+   "aliases": [
+    "Helio G99",
+    "MT6789"
+   ],
+   "judge": "race",
+   "evidence": "Helio G99 MT6789 MT6789G MT6789U MT6789V/CD MT8781 MT8781V/CA MT8781V/NA (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek Dimensity 9000",
+   "aliases": [
+    "MT6983"
+   ],
+   "judge": "leak",
+   "evidence": "Dimensity 9000 (MT6983 MT6983Z/CZA MT8798 MT8798Z/CNZA) (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek Dimensity 9300",
+   "aliases": [
+    "MT6989"
+   ],
+   "judge": "leak",
+   "evidence": "Dimensity 9300 (MT6989 MT6989W/CZA MT8796W/CNZA) (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek Dimensity 1000",
+   "aliases": [
+    "MT6889"
+   ],
+   "judge": "race",
+   "evidence": "Dimensity 1000 (MT6889) (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek Dimensity 8100",
+   "aliases": [
+    "MT6895"
+   ],
+   "judge": "race",
+   "evidence": "Dimensity 8000 (MT6895 MT6895Z/CZA) (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek MT3620",
+   "aliases": [
+    "MT3620"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MT3620 (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek MT2503",
+   "aliases": [
+    "MT2503"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MT2502 / MT2503 (now managed and sold to Airoha) (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek MT8173",
+   "aliases": [
+    "MT8173"
+   ],
+   "judge": "race",
+   "evidence": "MT8173 (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek Kompanio 1200",
+   "aliases": [
+    "MT8195"
+   ],
+   "judge": "race",
+   "evidence": "Kompanio 1200 (MT8195GV) (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek MT6516",
+   "aliases": [
+    "MT6516"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MT6516 (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "MediaTek MT6575",
+   "aliases": [
+    "MT6575"
+   ],
+   "judge": "race",
+   "evidence": "MT6575 (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "Exynos",
+   "aliases": [
+    "Samsung Exynos"
+   ],
+   "judge": "npe",
+   "evidence": "Current Exynos SoCs (2020–present) (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Exynos 4210",
+   "aliases": [
+    "Exynos 4 Dual 4210"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 4 Dual 4210 (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Exynos 5250",
+   "aliases": [
+    "Exynos 5 Dual 5250"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 5 Dual 5250 (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Exynos 5420",
+   "aliases": [
+    "Exynos 5 Octa 5420"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 5 Octa 5420 (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Exynos 7420",
+   "aliases": [
+    "Exynos 7 Octa 7420"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 7 Octa 7420 (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Exynos 8890",
+   "aliases": [
+    "Exynos 8 Octa 8890"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 8 Octa 8890 (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Exynos 9810",
+   "aliases": [
+    "S5E9810"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 9810 (S5E9810) (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Exynos 990",
+   "aliases": [
+    "S5E9830"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 990 (S5E9830) (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Exynos 2100",
+   "aliases": [
+    "S5E9840"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 2100 (S5E9840) (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Exynos 2400",
+   "aliases": [
+    "S5E9945"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 2400/2400e (S5E9945) (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Exynos 2600",
+   "aliases": [
+    "S5E9965"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 2600 (S5E9965) (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Exynos Auto V9",
+   "aliases": [
+    "S5AHR80A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Exynos Auto V9 (S5AHR80A) (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Exynos W920",
+   "aliases": [
+    "SC55515XBD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Exynos W920 (SC55515XBD) (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Exynos 9110",
+   "aliases": [
+    "SC59110XSC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Exynos 9110 (SC59110XSC) (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Exynos 1280",
+   "aliases": [
+    "S5E8825"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 1280 (S5E8825) (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Samsung Hummingbird",
+   "aliases": [
+    "Hummingbird",
+    "S5PC110",
+    "Exynos 3110",
+    "Exynos 3 Single 3110"
+   ],
+   "judge": "race",
+   "evidence": "Exynos 3 Single 3110 (previously Hummingbird S5PC110) (Wikipedia page: Exynos (list entries))"
+  },
+  {
+   "name": "Apple A4",
+   "aliases": [
+    "APL0398"
+   ],
+   "judge": "leak",
+   "evidence": "Apple A4 (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple A7",
+   "aliases": [
+    "APL0698"
+   ],
+   "judge": "leak",
+   "evidence": "Apple A7 (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple A10 Fusion",
+   "aliases": [
+    "Apple A10"
+   ],
+   "judge": "leak",
+   "evidence": "Apple A10 Fusion (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple A12 Bionic",
+   "aliases": [
+    "Apple A12"
+   ],
+   "judge": "leak",
+   "evidence": "Apple A12 Bionic (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple A12Z Bionic",
+   "aliases": [
+    "Apple A12Z"
+   ],
+   "judge": "race",
+   "evidence": "Apple A12Z Bionic (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple A15 Bionic",
+   "aliases": [
+    "Apple A15"
+   ],
+   "judge": "leak",
+   "evidence": "Apple A15 Bionic (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple A17 Pro",
+   "aliases": [
+    "Apple A17"
+   ],
+   "judge": "leak",
+   "evidence": "Apple A17 Pro (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple M1",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Apple M1 (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple M1 Ultra",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apple M1 Ultra (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple M2",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apple M2 (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple M3 Max",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple M3 Max (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple M4",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apple M4 (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple M5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple M5 (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple S1",
+   "aliases": [
+    "Apple S-series"
+   ],
+   "judge": "race",
+   "evidence": "Apple S1 (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple T1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apple T1 (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple T2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple T2 (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple R1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apple R1 (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Apple H1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apple H1 (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Rockchip RK3399",
+   "aliases": [
+    "RK3399",
+    "OP1"
+   ],
+   "judge": "npe",
+   "evidence": "RK3399 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  {
+   "name": "Rockchip RK3288",
+   "aliases": [
+    "RK3288"
+   ],
+   "judge": "leak",
+   "evidence": "RK3288 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  {
+   "name": "Rockchip RK3588",
+   "aliases": [
+    "RK3588"
+   ],
+   "judge": "leak",
+   "evidence": "RK3588 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  {
+   "name": "Rockchip RK3326",
+   "aliases": [
+    "RK3326",
+    "PX30"
+   ],
+   "judge": "race",
+   "evidence": "RK3326 & PX30 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  {
+   "name": "Rockchip RK3308",
+   "aliases": [
+    "RK3308"
+   ],
+   "judge": "race",
+   "evidence": "RK3308 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  {
+   "name": "Rockchip RV1108",
+   "aliases": [
+    "RV1108"
+   ],
+   "judge": "race",
+   "evidence": "RV1108 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  {
+   "name": "Rockchip RK1808",
+   "aliases": [
+    "RK1808"
+   ],
+   "judge": "race",
+   "evidence": "RK1808 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  {
+   "name": "Rockchip RV1109",
+   "aliases": [
+    "RV1109"
+   ],
+   "judge": "race",
+   "evidence": "RV1109 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  {
+   "name": "Rockchip RK3368",
+   "aliases": [
+    "RK3368"
+   ],
+   "judge": "race",
+   "evidence": "RK3368 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  {
+   "name": "Rockchip RK3188",
+   "aliases": [
+    "RK3188"
+   ],
+   "judge": "race",
+   "evidence": "RK3188 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  {
+   "name": "Rockchip RK3066",
+   "aliases": [
+    "RK3066"
+   ],
+   "judge": "race",
+   "evidence": "RK3066 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  {
+   "name": "Rockchip RK3328",
+   "aliases": [
+    "RK3328"
+   ],
+   "judge": "race",
+   "evidence": "RK3328 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  {
+   "name": "Rockchip RK3530",
+   "aliases": [
+    "RK3530"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RK3530 (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  {
+   "name": "Rockchip x3-C3230RK",
+   "aliases": [
+    "x3-C3230RK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x3-C3230RK (Wikipedia page: List of Rockchip products (list entries))"
+  },
+  {
+   "name": "Allwinner A10",
+   "aliases": [
+    "A10"
+   ],
+   "judge": "leak",
+   "evidence": "Apple A10 Fusion (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Allwinner A13",
+   "aliases": [
+    "A13"
+   ],
+   "judge": "leak",
+   "evidence": "Apple A13 Bionic (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Allwinner A20",
+   "aliases": [
+    "A20"
+   ],
+   "judge": "leak",
+   "evidence": "Helio A20 MT6761V/WE (Wikipedia page: List of MediaTek systems on chips (list entries))"
+  },
+  {
+   "name": "Allwinner A31",
+   "aliases": [
+    "A31"
+   ],
+   "judge": "race",
+   "evidence": "A31 by AllWinner (Wikipedia page: Apple silicon (list entries))"
+  },
+  {
+   "name": "Allwinner A64",
+   "aliases": [
+    "A64"
+   ],
+   "judge": "npe",
+   "evidence": "A64 (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  {
+   "name": "Allwinner A80",
+   "aliases": [
+    "A80 Octa"
+   ],
+   "judge": "race",
+   "evidence": "A80 Octa (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  {
+   "name": "Allwinner A523",
+   "aliases": [
+    "A523"
+   ],
+   "judge": "race",
+   "evidence": "A523 (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  {
+   "name": "Allwinner H3",
+   "aliases": [
+    "H3"
+   ],
+   "judge": "leak",
+   "evidence": "H3 (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  {
+   "name": "Allwinner H5",
+   "aliases": [
+    "H5"
+   ],
+   "judge": "race",
+   "evidence": "H5 (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  {
+   "name": "Allwinner H6",
+   "aliases": [
+    "H6"
+   ],
+   "judge": "leak",
+   "evidence": "H6 (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  {
+   "name": "Allwinner H616",
+   "aliases": [
+    "H616"
+   ],
+   "judge": "race",
+   "evidence": "H616 (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  {
+   "name": "Allwinner F1C100s",
+   "aliases": [
+    "F1C100"
+   ],
+   "judge": "heisenbug",
+   "evidence": "F1C100 (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  {
+   "name": "Allwinner F1C200s",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F1C200s (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  {
+   "name": "Allwinner R8",
+   "aliases": [
+    "R8"
+   ],
+   "judge": "race",
+   "evidence": "R8 (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  {
+   "name": "Allwinner R40",
+   "aliases": [
+    "R40"
+   ],
+   "judge": "race",
+   "evidence": "R40 (Wikipedia page: Allwinner Technology (list entries))"
+  },
+  {
+   "name": "Allwinner T3",
+   "aliases": [
+    "T3"
+   ],
+   "judge": "race",
+   "evidence": "T3 (Wikipedia page: Allwinner Technology (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Rockchip RK3399",
+  "Allwinner H3",
+  "Exynos 7420"
+ ],
+ "bitflip_candidates": [
+  "MediaTek MT3620",
+  "Allwinner F1C200s",
+  "MediaTek Pentonic"
+ ]
+}

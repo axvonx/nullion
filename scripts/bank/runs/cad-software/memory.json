@@ -6,8 +6,8 @@
     {
      "name": "AutoCAD",
      "aliases": [
-      "Auto CAD",
-      "Autodesk AutoCAD"
+      "Autodesk AutoCAD",
+      "ACAD"
      ],
      "depth": "off-by-one"
     },
@@ -21,37 +21,33 @@
     {
      "name": "DraftSight",
      "aliases": [
-      "Draft Sight"
+      "Draftsight",
+      "Dassault DraftSight"
      ],
      "depth": "mid"
     },
     {
      "name": "QCAD",
      "aliases": [
-      "Q CAD"
+      "Q-CAD"
      ],
      "depth": "mid"
     },
     {
      "name": "BricsCAD",
      "aliases": [
-      "Brics CAD"
+      "Bricscad",
+      "Bricsys"
      ],
      "depth": "mid"
     },
     {
      "name": "Vectorworks",
      "aliases": [
-      "Vector Works"
+      "Vector Works",
+      "MiniCAD"
      ],
      "depth": "mid"
-    },
-    {
-     "name": "progeCAD",
-     "aliases": [
-      "proge CAD"
-     ],
-     "depth": "deep"
     },
     {
      "name": "TurboCAD",
@@ -59,18 +55,26 @@
       "Turbo CAD"
      ],
      "depth": "deep"
+    },
+    {
+     "name": "Cadkey",
+     "aliases": [
+      "CADKEY",
+      "Cad Key"
+     ],
+     "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "wiki",
-     "ref": "Category:Computer-aided design software",
-     "why": "main CAD category"
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_computer-aided_design_software",
+     "why": "comparison table lists 2D drafting programs"
     },
     {
      "kind": "wiki",
      "ref": "Category:Free computer-aided design software",
-     "why": "open-source CAD"
+     "why": "includes LibreCAD, QCAD"
     }
    ]
   },
@@ -81,7 +85,7 @@
      "name": "SolidWorks",
      "aliases": [
       "Solid Works",
-      "SW"
+      "SolidWorks 3D CAD"
      ],
      "depth": "off-by-one"
     },
@@ -111,8 +115,20 @@
     {
      "name": "CATIA",
      "aliases": [
-      "Catia V5",
+      "Catia",
+      "CATIA V5",
       "Dassault CATIA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Creo",
+     "aliases": [
+      "PTC Creo",
+      "Pro/ENGINEER",
+      "Pro/E",
+      "ProEngineer",
+      "Creo Parametric"
      ],
      "depth": "npe"
     },
@@ -121,22 +137,13 @@
      "aliases": [
       "On Shape"
      ],
-     "depth": "npe"
-    },
-    {
-     "name": "Creo",
-     "aliases": [
-      "Pro/ENGINEER",
-      "Pro/E",
-      "Creo Parametric",
-      "ProEngineer"
-     ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Solid Edge",
      "aliases": [
-      "SolidEdge"
+      "SolidEdge",
+      "Siemens Solid Edge"
      ],
      "depth": "mid"
     },
@@ -144,23 +151,24 @@
      "name": "NX",
      "aliases": [
       "Siemens NX",
+      "NX CAD",
       "Unigraphics NX"
      ],
      "depth": "mid"
     },
     {
-     "name": "Autodesk Alias",
+     "name": "Alibre Design",
      "aliases": [
-      "Alias Studio",
-      "AliasStudio"
+      "Alibre",
+      "Alibre Atom3D"
      ],
      "depth": "deep"
     },
     {
-     "name": "CoCreate",
+     "name": "KeyCreator",
      "aliases": [
-      "Creo Elements Direct",
-      "SolidDesigner"
+      "Key Creator",
+      "Kubotek KeyCreator"
      ],
      "depth": "deep"
     }
@@ -168,18 +176,18 @@
    "sources": [
     {
      "kind": "wiki",
-     "ref": "Category:Computer-aided design software for Windows",
-     "why": "Windows CAD programs"
+     "ref": "Category:Computer-aided design software",
+     "why": "main CAD category"
     },
     {
      "kind": "wiki",
-     "ref": "Category:MacOS computer-aided design software",
-     "why": "macOS CAD programs"
+     "ref": "Category:Free computer-aided design software",
+     "why": "open-source CAD members"
     },
     {
-     "kind": "wiki",
-     "ref": "Category:Computer-aided design software for Linux",
-     "why": "Linux CAD programs"
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_computer-aided_design_software",
+     "why": "comparison list"
     }
    ]
   },
@@ -189,7 +197,8 @@
     {
      "name": "OpenSCAD",
      "aliases": [
-      "Open SCAD"
+      "Open SCAD",
+      "Open-SCAD"
      ],
      "depth": "npe"
     },
@@ -197,20 +206,22 @@
      "name": "CadQuery",
      "aliases": [
       "Cad Query",
-      "CQ"
+      "cadquery"
      ],
      "depth": "mid"
     },
     {
      "name": "SolveSpace",
      "aliases": [
-      "Solve Space"
+      "Solve Space",
+      "Solvespace"
      ],
      "depth": "mid"
     },
     {
      "name": "build123d",
      "aliases": [
+      "Build123d",
       "build 123d"
      ],
      "depth": "deep"
@@ -219,7 +230,8 @@
      "name": "CQ-editor",
      "aliases": [
       "CQ editor",
-      "cq-editor"
+      "cq-editor",
+      "CQeditor"
      ],
      "depth": "deep"
     },
@@ -243,7 +255,12 @@
     {
      "kind": "wiki",
      "ref": "Category:Free computer-aided design software",
-     "why": "includes code CAD tools"
+     "why": "includes OpenSCAD, SolveSpace"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_computer-aided_design_software",
+     "why": "comparison list"
     }
    ]
   },
@@ -260,7 +277,7 @@
     {
      "name": "ArchiCAD",
      "aliases": [
-      "Archi CAD",
+      "Archicad",
       "Graphisoft ArchiCAD"
      ],
      "depth": "mid"
@@ -270,27 +287,27 @@
      "aliases": [
       "Nemetschek Allplan"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
      "name": "BlenderBIM",
      "aliases": [
       "Blender BIM",
-      "Bonsai"
+      "Bonsai BIM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Revit Structure",
+     "aliases": [
+      "Autodesk Revit Structure"
      ],
      "depth": "deep"
     },
     {
      "name": "Chief Architect",
      "aliases": [
-      "Chief Architect Home Designer"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Tekla Structures",
-     "aliases": [
-      "Tekla"
+      "Chief Architect Premier"
      ],
      "depth": "deep"
     }
@@ -304,7 +321,7 @@
     {
      "kind": "wiki",
      "ref": "Category:Building information modeling",
-     "why": "BIM topic members"
+     "why": "BIM-related software and topics"
     }
    ]
   },
@@ -314,10 +331,20 @@
     {
      "name": "KiCad",
      "aliases": [
-      "Ki CAD",
-      "KiCAD"
+      "Ki-Cad",
+      "KiCAD",
+      "Kicad"
      ],
      "depth": "off-by-one"
+    },
+    {
+     "name": "Eagle",
+     "aliases": [
+      "EAGLE",
+      "Autodesk Eagle",
+      "CadSoft Eagle"
+     ],
+     "depth": "npe"
     },
     {
      "name": "Altium Designer",
@@ -328,68 +355,49 @@
      "depth": "npe"
     },
     {
-     "name": "Eagle",
-     "aliases": [
-      "Autodesk Eagle",
-      "CadSoft Eagle"
-     ],
-     "depth": "mid"
-    },
-    {
      "name": "OrCAD",
      "aliases": [
-      "Or CAD",
+      "Orcad",
       "Cadence OrCAD"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Allegro",
-     "aliases": [
-      "Cadence Allegro"
      ],
      "depth": "mid"
     },
     {
      "name": "gEDA",
      "aliases": [
-      "g EDA",
+      "geda",
       "gschem"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Magic",
-     "aliases": [
-      "Magic VLSI"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "LTspice",
-     "aliases": [
-      "LT spice"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "EasyEDA",
-     "aliases": [
-      "Easy EDA"
      ],
      "depth": "mid"
     },
     {
      "name": "Fritzing",
      "aliases": [
-      "Fritz ing"
+      "Fritzing app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Allegro",
+     "aliases": [
+      "Cadence Allegro",
+      "Allegro PCB Designer"
      ],
      "depth": "deep"
     },
     {
-     "name": "Cadence Virtuoso",
+     "name": "Magic",
      "aliases": [
-      "Virtuoso"
+      "Magic VLSI",
+      "Magic layout editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LTspice",
+     "aliases": [
+      "LT Spice",
+      "LTSpice"
      ],
      "depth": "deep"
     }
@@ -408,7 +416,7 @@
     {
      "kind": "wiki",
      "ref": "Category:Electronic design automation software for Linux",
-     "why": "Linux EDA"
+     "why": "Linux EDA tools"
     }
    ]
   },
@@ -418,7 +426,6 @@
     {
      "name": "Parasolid",
      "aliases": [
-      "Para solid",
       "Siemens Parasolid"
      ],
      "depth": "mid"
@@ -451,7 +458,8 @@
     {
      "name": "Manifold",
      "aliases": [
-      "Manifold geometry library"
+      "Manifold geometry library",
+      "manifold3d"
      ],
      "depth": "deep"
     },
@@ -459,32 +467,40 @@
      "name": "truck",
      "aliases": [
       "truck CAD kernel",
-      "truck-modeling"
+      "truck Rust CAD"
      ],
      "depth": "deep"
     },
     {
      "name": "C3D",
      "aliases": [
-      "C3D Toolkit",
-      "C3D Modeler",
-      "CAD Kernel"
+      "C3D Kernel",
+      "CAD Kernel",
+      "C3D Toolkit"
      ],
      "depth": "deep"
     },
     {
-     "name": "ShapeManager",
+     "name": "libfive",
      "aliases": [
-      "Shape Manager"
+      "Libfive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CGM",
+     "aliases": [
+      "CATIA Geometric Modeler",
+      "Convergence Geometric Modeler"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "wiki",
-     "ref": "Category:Computer-aided design software",
-     "why": "some kernels listed"
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Solid_modeling",
+     "why": "discusses geometric modeling kernels"
     }
    ]
   },
@@ -494,14 +510,16 @@
     {
      "name": "Mastercam",
      "aliases": [
-      "Master CAM"
+      "Master Cam",
+      "MasterCAM"
      ],
      "depth": "mid"
     },
     {
      "name": "FeatureCAM",
      "aliases": [
-      "Feature CAM"
+      "Feature CAM",
+      "Delcam FeatureCAM"
      ],
      "depth": "deep"
     },
@@ -529,6 +547,13 @@
      "depth": "deep"
     },
     {
+     "name": "GibbsCAM",
+     "aliases": [
+      "Gibbs CAM"
+     ],
+     "depth": "deep"
+    },
+    {
      "name": "HSMWorks",
      "aliases": [
       "HSM Works"
@@ -541,6 +566,11 @@
      "kind": "wiki",
      "ref": "Category:Computer-aided engineering software",
      "why": "CAE programs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-aided manufacturing software",
+     "why": "CAM programs"
     }
    ]
   },
@@ -550,7 +580,7 @@
     {
      "name": "Civil 3D",
      "aliases": [
-      "Autodesk Civil 3D",
+      "AutoCAD Civil 3D",
       "Civil3D"
      ],
      "depth": "mid"
@@ -575,7 +605,8 @@
      "name": "SmartPlant 3D",
      "aliases": [
       "SmartPlant",
-      "Intergraph SmartPlant"
+      "Intergraph SmartPlant 3D",
+      "SP3D"
      ],
      "depth": "deep"
     },
@@ -587,10 +618,17 @@
      "depth": "deep"
     },
     {
-     "name": "OpenRoads",
+     "name": "OpenRoads Designer",
      "aliases": [
-      "Open Roads",
-      "OpenRoads Designer"
+      "Open Roads Designer",
+      "Bentley OpenRoads"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AutoCAD Plant 3D",
+     "aliases": [
+      "Plant 3D"
      ],
      "depth": "deep"
     }
@@ -598,8 +636,13 @@
    "sources": [
     {
      "kind": "wiki",
-     "ref": "Category:BIM software",
-     "why": "civil and plant tools overlap"
+     "ref": "Category:Geographic information systems software",
+     "why": "GIS software incl. CAD-adjacent"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-geospatial",
+     "why": "curated geospatial tool list"
     }
    ]
   },
@@ -611,7 +654,7 @@
      "aliases": [
       "Sketch Pad"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
      "name": "DAC-1",
@@ -624,14 +667,31 @@
     {
      "name": "CADAM",
      "aliases": [
-      "CAD AM"
+      "CADAM Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Unigraphics",
+     "aliases": [
+      "UG",
+      "Unigraphics Solutions"
      ],
      "depth": "deep"
     },
     {
      "name": "Medusa",
      "aliases": [
-      "Cadcentre Medusa"
+      "MEDUSA",
+      "Medusa CAD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ICEM",
+     "aliases": [
+      "ICEM Surf",
+      "ICEM CFD"
      ],
      "depth": "deep"
     },
@@ -644,34 +704,27 @@
      "depth": "deep"
     },
     {
-     "name": "ICEM",
+     "name": "I-DEAS",
      "aliases": [
-      "ICEM Surf",
-      "ICEM DDN"
+      "IDEAS",
+      "SDRC I-DEAS"
      ],
      "depth": "deep"
     },
     {
-     "name": "Unigraphics",
+     "name": "ANVIL",
      "aliases": [
-      "Unigraphics Solutions",
-      "UG"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "CATIA V1",
-     "aliases": [
-      "CATI"
+      "ANVIL-5000",
+      "Anvil 5000"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "wiki",
-     "ref": "Category:Computer-aided design software",
-     "why": "includes historical systems"
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Computer-aided_design",
+     "why": "history section names early systems"
     }
    ]
   },
@@ -699,6 +752,7 @@
     {
      "name": "Tinkercad",
      "aliases": [
+      "TinkerCAD",
       "Tinker CAD"
      ],
      "depth": "npe"
@@ -713,28 +767,25 @@
     {
      "name": "Moi3D",
      "aliases": [
+      "MoI3D",
       "Moment of Inspiration",
       "MoI"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Grasshopper",
-     "aliases": [
-      "Rhino Grasshopper"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Plasticity",
-     "aliases": [
-      "Plasticity 3D"
      ],
      "depth": "deep"
     },
     {
-     "name": "Fusion 360 Design",
-     "aliases": [],
+     "name": "form-Z",
+     "aliases": [
+      "formZ",
+      "form Z"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SelfCAD",
+     "aliases": [
+      "Self CAD"
+     ],
      "depth": "deep"
     }
    ],
@@ -742,7 +793,12 @@
     {
      "kind": "wiki",
      "ref": "Category:3D graphics software",
-     "why": "broad 3D modeling members, filter needed"
+     "why": "broad 3D modeling category incl. CAD-style tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_computer-aided_design_software",
+     "why": "comparison list"
     }
    ]
   }

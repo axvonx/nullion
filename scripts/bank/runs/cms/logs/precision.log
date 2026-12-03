@@ -7,3 +7,9 @@ stderr: usage: 6295 in, 1116 out
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py cms score  [0s, exit 0]
 cms: precision 100% (20/20), tier ok 18/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py cms sample  [0s, exit 0]
+cms: sampled 20 of 156 unconfirmed answers -> scripts/bank/mined/cms/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py cms score  [0s, exit 0]
+cms: precision 100% (20/20), tier ok 18/20
+

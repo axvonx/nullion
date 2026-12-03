@@ -1,0 +1,298 @@
+{
+ "tech-conference": [
+  {
+   "name": "Conference on Automated Deduction",
+   "aliases": [
+    "CADE"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring academic conference"
+  },
+  {
+   "name": "Innovations in Theoretical Computer Science",
+   "aliases": [
+    "ITCS"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring academic conference"
+  },
+  {
+   "name": "Software Product Line Conference",
+   "aliases": [
+    "SPLC"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring academic conference"
+  },
+  {
+   "name": "European Conference on Information Systems",
+   "aliases": [
+    "ECIS"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring academic conference"
+  },
+  {
+   "name": "International Conference on Business Process Management",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "recurring academic conference"
+  },
+  {
+   "name": "International Conference on Web Services",
+   "aliases": [
+    "ICWS"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring IEEE conference"
+  },
+  {
+   "name": "International Conference on Document Analysis and Recognition",
+   "aliases": [
+    "ICDAR"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring academic conference"
+  },
+  {
+   "name": "International Joint Conference on Automated Reasoning",
+   "aliases": [
+    "IJCAR"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring academic conference"
+  },
+  {
+   "name": "Logic for Programming, Artificial Intelligence and Reasoning",
+   "aliases": [
+    "LPAR"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring academic conference"
+  },
+  {
+   "name": "International Symposium on Fundamentals of Computation Theory",
+   "aliases": [
+    "FCT"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring academic symposium"
+  },
+  {
+   "name": "Symposium on Applied Computing",
+   "aliases": [
+    "SAC"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring ACM symposium"
+  },
+  {
+   "name": "SXSW V2V",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "startup event, computing-adjacent"
+  },
+  {
+   "name": "XOXO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "arts-tech festival, borderline"
+  },
+  {
+   "name": "Startup Weekend",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "hackathon-like series, borderline"
+  },
+  {
+   "name": "VidCon",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "online video convention, not computing"
+  },
+  {
+   "name": "CoRL",
+   "aliases": [
+    "Conference on Robot Learning"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring robotics conference"
+  },
+  {
+   "name": "ICRA",
+   "aliases": [
+    "International Conference on Robotics and Automation"
+   ],
+   "judge": "race",
+   "why": "major robotics conference"
+  },
+  {
+   "name": "IROS",
+   "aliases": [
+    "International Conference on Intelligent Robots and Systems"
+   ],
+   "judge": "race",
+   "why": "major robotics conference"
+  },
+  {
+   "name": "ISMIR",
+   "aliases": [
+    "International Society for Music Information Retrieval Conference"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring academic conference"
+  },
+  {
+   "name": "NDSS",
+   "aliases": [
+    "Network and Distributed System Security Symposium"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "real top venue; no batch line"
+  },
+  {
+   "name": "CCS",
+   "aliases": [
+    "ACM Conference on Computer and Communications Security"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "evidence line is AsiaCCS"
+  },
+  {
+   "name": "Financial Cryptography",
+   "aliases": [
+    "Financial Cryptography and Data Security"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring security conference"
+  },
+  {
+   "name": "CoNEXT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "recurring networking conference"
+  },
+  {
+   "name": "ICSME",
+   "aliases": [
+    "International Conference on Software Maintenance and Evolution"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring academic conference"
+  },
+  {
+   "name": "EDBT",
+   "aliases": [
+    "Extending Database Technology"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring database conference"
+  },
+  {
+   "name": "MindTrek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "recurring academic conference"
+  },
+  {
+   "name": "IWOCL",
+   "aliases": [
+    "International Workshop on OpenCL"
+   ],
+   "judge": "heisenbug",
+   "why": "standalone recurring named event"
+  },
+  {
+   "name": "CASCON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "recurring IBM-linked conference"
+  },
+  {
+   "name": "FAccT",
+   "aliases": [
+    "Conference on Fairness, Accountability, and Transparency"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring ACM conference"
+  },
+  {
+   "name": "ICWSM",
+   "aliases": [
+    "International AAAI Conference on Web and Social Media"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring academic conference"
+  },
+  {
+   "name": "ITiCSE",
+   "aliases": [
+    "Innovation and Technology in Computer Science Education"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring education conference"
+  },
+  {
+   "name": "Graphics Interface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "long-running graphics conference"
+  },
+  {
+   "name": "EACL",
+   "aliases": [
+    "European Chapter of the ACL conference"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring NLP conference"
+  },
+  {
+   "name": "LREC",
+   "aliases": [
+    "Language Resources and Evaluation Conference"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring NLP conference"
+  },
+  {
+   "name": "IPSN",
+   "aliases": [
+    "Information Processing in Sensor Networks"
+   ],
+   "judge": "heisenbug",
+   "why": "recurring academic conference"
+  },
+  {
+   "name": "ICCAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "recurring EDA conference"
+  },
+  {
+   "name": "AAMAS",
+   "aliases": [],
+   "judge": "race",
+   "why": "major multiagent conference"
+  },
+  {
+   "name": "ACCV",
+   "aliases": [
+    "Asian Conference on Computer Vision"
+   ],
+   "judge": "race",
+   "why": "recurring vision conference"
+  },
+  {
+   "name": "CHI PLAY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "recurring games HCI conference"
+  }
+ ]
+}

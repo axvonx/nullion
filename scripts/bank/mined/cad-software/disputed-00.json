@@ -1,22 +1,13 @@
 [
  {
-  "name": "AutoCAD Architecture",
+  "name": "Autodesk 123D",
   "a": {
-   "name": "AutoCAD Architecture",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "AutoCAD Architecture (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "PCB",
-  "a": {
-   "name": "PCB",
-   "aliases": [],
+   "name": "Autodesk 123D",
+   "aliases": [
+    "123D"
+   ],
    "judge": "heisenbug",
-   "evidence": "DesignSpark PCB (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "Autodesk 123D (Wikipedia Category:Computer-aided design software (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
@@ -28,45 +19,6 @@
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "RattleCAD (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Russian Geometric Kernel",
-  "a": {
-   "name": "Russian Geometric Kernel",
-   "aliases": [
-    "RGK"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Russian Geometric Kernel (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Grasshopper 3D",
-  "a": {
-   "name": "Grasshopper 3D",
-   "aliases": [
-    "Grasshopper"
-   ],
-   "judge": "race",
-   "evidence": "Grasshopper 3D (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Autodesk 123D",
-  "a": {
-   "name": "Autodesk 123D",
-   "aliases": [
-    "123D"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Autodesk 123D (Wikipedia Category:Computer-aided design software (article titles))"
   },
   "b": null,
   "batch": "batch-00.txt"
@@ -85,35 +37,59 @@
   "batch": "batch-00.txt"
  },
  {
-  "name": "OpenVSP",
+  "name": "Sketchpad",
   "a": {
-   "name": "OpenVSP",
+   "name": "Sketchpad",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "OpenVSP (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "memory (no source)"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Computervision",
+  "name": "FastCAD",
   "a": null,
   "b": {
-   "name": "Computervision",
+   "name": "FastCAD",
    "aliases": [],
    "judge": "race",
-   "evidence": "Computervision (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "FastCAD (Wikipedia Category:Computer-aided design software (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Applicon",
+  "name": "LTspice",
   "a": null,
   "b": {
-   "name": "Applicon",
+   "name": "LTspice",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Applicon (Wikipedia Category:Computer-aided design software (article titles))"
+   "judge": "race",
+   "evidence": "LTspice (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NI Multisim",
+  "a": null,
+  "b": {
+   "name": "NI Multisim",
+   "aliases": [
+    "Multisim"
+   ],
+   "judge": "race",
+   "evidence": "NI Multisim (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Parasolid",
+  "a": null,
+  "b": {
+   "name": "Parasolid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Parasolid (Wikipedia Category:Computer-aided design software (article titles))"
   },
   "batch": "batch-00.txt"
  },
@@ -129,6 +105,17 @@
   "batch": "batch-00.txt"
  },
  {
+  "name": "Specctra",
+  "a": null,
+  "b": {
+   "name": "Specctra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Specctra (Wikipedia Category:Computer-aided design software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
   "name": "Digigraphics",
   "a": null,
   "b": {
@@ -140,61 +127,79 @@
   "batch": "batch-00.txt"
  },
  {
-  "name": "Archimedes",
+  "name": "CR-8000",
   "a": null,
   "b": {
-   "name": "Archimedes",
-   "aliases": [
-    "Archimedes (CAD)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Archimedes (CAD) (Wikipedia Category:Computer-aided design software (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Visioncivil",
-  "a": null,
-  "b": {
-   "name": "Visioncivil",
+   "name": "CR-8000",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Visioncivil (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "CR-8000 (Wikipedia Category:Computer-aided design software (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "ColorCAM",
+  "name": "CR-5000",
   "a": null,
   "b": {
-   "name": "ColorCAM",
+   "name": "CR-5000",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "ColorCAM (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "CR-5000 (Wikipedia Category:Computer-aided design software (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Delcam",
+  "name": "Advanced Design System",
   "a": null,
   "b": {
-   "name": "Delcam",
+   "name": "Advanced Design System",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Delcam (Wikipedia Category:Computer-aided design software (article titles))"
+   "evidence": "Advanced Design System (Wikipedia Category:Computer-aided design software (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Autodesk 123D",
-  "a": null,
-  "b": {
-   "name": "Autodesk 123D",
-   "aliases": [
-    "123D Design"
-   ],
+  "name": "SolidThinking",
+  "a": {
+   "name": "SolidThinking",
+   "aliases": [],
    "judge": "race",
-   "evidence": "Autodesk 123D (Wikipedia Category:3D graphics software (article titles))"
+   "evidence": "SolidThinking (Wikipedia Category:3D graphics software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Salome",
+  "a": {
+   "name": "Salome",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Salome (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TransMagic",
+  "a": {
+   "name": "TransMagic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TransMagic (Wikipedia page: Comparison of computer-aided design software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ABViewer",
+  "a": null,
+  "b": {
+   "name": "ABViewer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ABViewer by CADSoftTools (Wikipedia page: Comparison of computer-aided design software (list entries))"
   },
   "batch": "batch-01.txt"
  }

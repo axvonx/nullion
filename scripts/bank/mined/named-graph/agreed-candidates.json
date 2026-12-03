@@ -10,20 +10,20 @@
   {
    "name": "complete graph",
    "aliases": [
-    "clique graph"
+    "K_n"
    ],
    "judge": "off-by-one"
   },
   {
    "name": "cycle graph",
-   "aliases": [],
+   "aliases": [
+    "C_n"
+   ],
    "judge": "off-by-one"
   },
   {
    "name": "bipartite graph",
-   "aliases": [
-    "bigraph"
-   ],
+   "aliases": [],
    "judge": "off-by-one"
   },
   {
@@ -31,6 +31,13 @@
    "aliases": [
     "DAG",
     "acyclic graph"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "directed graph",
+   "aliases": [
+    "digraph"
    ],
    "judge": "off-by-one"
   },
@@ -56,30 +63,13 @@
   {
    "name": "grid graph",
    "aliases": [
-    "lattice graph",
-    "grid"
+    "grid",
+    "lattice graph"
    ],
    "judge": "npe"
   },
   {
    "name": "Petersen graph",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "directed graph",
-   "aliases": [
-    "digraph"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "binary tree",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "spanning tree",
    "aliases": [],
    "judge": "npe"
   },
@@ -98,12 +88,18 @@
   {
    "name": "complete bipartite graph",
    "aliases": [
-    "biclique"
+    "biclique",
+    "utility graph"
    ],
    "judge": "npe"
   },
   {
-   "name": "forest",
+   "name": "binary tree",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "spanning tree",
    "aliases": [],
    "judge": "npe"
   },
@@ -130,47 +126,15 @@
    "judge": "leak"
   },
   {
-   "name": "line graph",
+   "name": "quartic graph",
    "aliases": [],
-   "judge": "leak"
+   "judge": "race"
   },
   {
-   "name": "Erdős–Rényi model",
+   "name": "null graph",
    "aliases": [
-    "Erdős–Rényi graph",
-    "random graph",
-    "Erdos-Renyi graph",
-    "G(n,p)"
+    "empty graph"
    ],
-   "judge": "leak"
-  },
-  {
-   "name": "de Bruijn graph",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "chordal graph",
-   "aliases": [
-    "triangulated graph"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "fat tree",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "tournament",
-   "aliases": [
-    "tournament graph"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Hasse diagram",
-   "aliases": [],
    "judge": "leak"
   },
   {
@@ -181,8 +145,9 @@
    "judge": "npe"
   },
   {
-   "name": "control flow graph",
+   "name": "control-flow graph",
    "aliases": [
+    "CFG",
     "flow graph"
    ],
    "judge": "npe"
@@ -195,57 +160,193 @@
    "judge": "npe"
   },
   {
-   "name": "small-world network",
+   "name": "program dependence graph",
    "aliases": [
-    "Watts–Strogatz model",
-    "small world graph"
+    "data dependence graph",
+    "dependence graph"
    ],
-   "judge": "npe"
-  },
-  {
-   "name": "scale-free network",
-   "aliases": [
-    "Barabási–Albert model",
-    "scale-free graph"
-   ],
-   "judge": "npe"
+   "judge": "leak"
   },
   {
    "name": "dominator tree",
-   "aliases": [
-    "post-dominator tree"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "syntax tree",
-   "aliases": [
-    "abstract syntax tree",
-    "parse tree",
-    "AST"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "trie",
-   "aliases": [
-    "prefix tree",
-    "radix tree"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "game tree",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "stochastic block model",
    "aliases": [],
    "judge": "leak"
   },
   {
+   "name": "wait-for graph",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "signal-flow graph",
+   "aliases": [
+    "flow graph (mathematics)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "factor graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tanner graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "implication graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hasse diagram",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tournament",
+   "aliases": [
+    "tournament graph"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "de Bruijn graph",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Kautz graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erdős–Rényi graph",
+   "aliases": [
+    "Erdős–Rényi model",
+    "random graph",
+    "G(n,p)",
+    "Erdos-Renyi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Barabási–Albert graph",
+   "aliases": [
+    "Barabási–Albert model"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Watts–Strogatz graph",
+   "aliases": [
+    "Watts–Strogatz model",
+    "small-world network"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "scale-free network",
+   "aliases": [
+    "scale-free graph"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "stochastic block model",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
    "name": "random geometric graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "random regular graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "random tree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "random recursive tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bianconi–Barabási model",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lancichinetti–Fortunato–Radicchi benchmark",
+   "aliases": [
+    "LFR benchmark"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "configuration model",
+   "aliases": [
+    "configuration graph"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "cube-connected cycles",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shuffle-exchange network",
+   "aliases": [
+    "shuffle-exchange graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "butterfly graph",
+   "aliases": [
+    "bowtie graph"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fat tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Beneš network",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Clos network",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "torus graph",
+   "aliases": [
+    "torus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Zachary's karate club",
+   "aliases": [
+    "karate club graph"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "line graph",
    "aliases": [],
    "judge": "leak"
   },
@@ -255,12 +356,7 @@
    "judge": "race"
   },
   {
-   "name": "Kneser graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Heawood graph",
+   "name": "Johnson graph",
    "aliases": [],
    "judge": "race"
   },
@@ -270,36 +366,46 @@
    "judge": "race"
   },
   {
-   "name": "Johnson graph",
+   "name": "Kronecker graph",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Turán graph",
+   "name": "Mycielskian",
    "aliases": [
-    "Turan graph"
+    "Mycielski graph"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "circulant graph",
+   "name": "complement graph",
+   "aliases": [
+    "complement"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "chordal graph",
    "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "multipartite graph",
-   "aliases": [
-    "k-partite graph"
-   ],
    "judge": "leak"
+  },
+  {
+   "name": "cograph",
+   "aliases": [],
+   "judge": "heisenbug"
   },
   {
    "name": "interval graph",
    "aliases": [],
-   "judge": "leak"
+   "judge": "race"
   },
   {
    "name": "comparability graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "permutation graph",
    "aliases": [],
    "judge": "race"
   },
@@ -314,55 +420,161 @@
    "judge": "race"
   },
   {
-   "name": "permutation graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "cograph",
-   "aliases": [
-    "complement-reducible graph"
-   ],
-   "judge": "race"
-  },
-  {
    "name": "threshold graph",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "Kautz graph",
+   "name": "circle graph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Paley graph",
+   "name": "circular-arc graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "claw-free graph",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Grötzsch graph",
+   "name": "cluster graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "block graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cactus graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "outerplanar graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "series–parallel graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "distance-hereditary graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "distance-regular graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "strongly regular graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ptolemaic graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trivially perfect graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unit disk graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tolerance graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trapezoid graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "string graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "intersection graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "median graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "modular graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "partial cube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Halin graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Laman graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "apex graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "asteroidal triple-free graph",
    "aliases": [
-    "Grotzsch graph"
+    "AT-free graph"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "cube-connected cycles",
+   "name": "biconnected graph",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hypohamiltonian graph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "shuffle-exchange network",
-   "aliases": [
-    "shuffle-exchange graph"
-   ],
-   "judge": "race"
+   "name": "pancyclic graph",
+   "aliases": [],
+   "judge": "heisenbug"
   },
   {
-   "name": "butterfly graph",
+   "name": "subhamiltonian graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "snark",
    "aliases": [
-    "bowtie graph"
+    "snark graph"
    ],
    "judge": "race"
   },
@@ -371,7 +583,7 @@
    "aliases": [
     "expander"
    ],
-   "judge": "race"
+   "judge": "leak"
   },
   {
    "name": "Ramanujan graph",
@@ -379,19 +591,617 @@
    "judge": "race"
   },
   {
-   "name": "ladder graph",
+   "name": "cop-win graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "well-covered graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "geodetic graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vertex-transitive graph",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Möbius ladder",
+   "name": "edge-transitive graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "symmetric graph",
    "aliases": [
-    "Mobius ladder"
+    "arc-transitive graph"
    ],
    "judge": "race"
   },
   {
+   "name": "semi-symmetric graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "half-transitive graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zero-symmetric graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "walk-regular graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "distance-transitive graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "self-complementary graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "triangle-free graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "even-hole-free graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "critical graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "factor-critical graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "asymmetric graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strongly chordal graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dually chordal graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "chordal bipartite graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "convex bipartite graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "quasi-bipartite graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "biregular graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "parity graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meyniel graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "perfectly orderable graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strangulated graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pairwise compatibility graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "polygon-circle graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "squaregraph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eulerian graph",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Hamiltonian graph",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "overfull graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "highly irregular graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "integral graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unigraph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "universal graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "two-graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mixed graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bidirected graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "signed graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gain graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "voltage graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "biased graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "polytree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "multitree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "arborescence",
+   "aliases": [
+    "rooted tree directed"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "caterpillar tree",
+   "aliases": [
+    "caterpillar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "lobster",
+   "aliases": [
+    "lobster tree"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "k-tree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "partial k-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pseudoforest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "linear forest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "starlike tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hypertree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "m-ary tree",
+   "aliases": [
+    "k-ary tree"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "unrooted binary tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Steiner tree",
+   "aliases": [
+    "rectilinear Steiner tree"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Trémaux tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "game tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bethe lattice",
+   "aliases": [
+    "Cayley tree"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apollonian network",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hanan grid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reeb graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "citation graph",
+   "aliases": [
+    "citation network"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "collaboration graph",
+   "aliases": [
+    "co-stardom network"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "molecular graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bratteli diagram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trellis graph",
+   "aliases": [
+    "trellis"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "and-inverter graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Schreier coset graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zero-divisor graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "commuting graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "supersingular isogeny graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rado graph",
+   "aliases": [
+    "random graph countable",
+    "Erdős–Rényi infinite graph",
+    "random graph of Rado"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paley graph",
+   "aliases": [
+    "Paley graph of order 13"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sudoku graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "king's graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "knight's graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "queen's graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rook's graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bishop's graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hanoi graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sierpiński graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fibonacci cube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "folded cube graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "halved cube graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Möbius ladder",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ladder graph",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
    "name": "prism graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "antiprism graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crown graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "friendship graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "windmill graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fan graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "book graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lollipop graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tadpole graph",
+   "aliases": [
+    "barbell graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dipole graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bouquet graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pancake graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "arrangement graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kneser graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "odd graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turán graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Grassmann graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized Petersen graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Andrásfai graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "circulant graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Moore graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cage",
+   "aliases": [
+    "cage graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Henson graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "half graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Frankl–Rödl graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "conference graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lévy family of graphs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Heawood graph",
    "aliases": [],
    "judge": "race"
   },
@@ -401,11 +1211,19 @@
    "judge": "race"
   },
   {
-   "name": "Chvátal graph",
-   "aliases": [
-    "Chvatal graph"
-   ],
+   "name": "Tutte graph",
+   "aliases": [],
    "judge": "race"
+  },
+  {
+   "name": "Chvátal graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Grötzsch graph",
+   "aliases": [],
+   "judge": "heisenbug"
   },
   {
    "name": "Desargues graph",
@@ -428,24 +1246,81 @@
    "judge": "race"
   },
   {
-   "name": "Tutte graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Wagner graph",
+   "name": "Möbius–Kantor graph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "McGee graph",
+   "name": "Nauru graph",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "Franklin graph",
+   "name": "Dyck graph",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Klein graph",
+   "aliases": [
+    "Klein graphs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Foster graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Biggs–Smith graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Folkman graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gray graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ljubljana graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tutte 12-cage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Balaban 10-cage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Balaban 11-cage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Foster cage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harries graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harries–Wong graph",
+   "aliases": [],
+   "judge": "heisenbug"
   },
   {
    "name": "Hoffman–Singleton graph",
@@ -458,12 +1333,7 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Gray graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Folkman graph",
+   "name": "Hall–Janko graph",
    "aliases": [],
    "judge": "heisenbug"
   },
@@ -474,9 +1344,39 @@
   },
   {
    "name": "Schläfli graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brouwer–Haemers graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "McLaughlin graph",
    "aliases": [
-    "Schlafli graph"
+    "Local McLaughlin graph"
    ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Perkel graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gewirtz graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cameron graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hoffman graph",
+   "aliases": [],
    "judge": "heisenbug"
   },
   {
@@ -485,29 +1385,75 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Dyck graph",
+   "name": "Suzuki graph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Nauru graph",
+   "name": "Livingstone graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sylvester graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Berlekamp–Van Lint–Seidel graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chang graphs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bidiakis cube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brinkmann graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bull graph",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Möbius–Kantor graph",
+   "name": "diamond graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dürer graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ellingham–Horton graph",
    "aliases": [
-    "Mobius-Kantor graph"
+    "Ellingham–Horton 54-graph",
+    "Ellingham–Horton 78-graph"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "Moser spindle",
+   "name": "Errera graph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Herschel graph",
+   "name": "Franklin graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Goldner–Harary graph",
    "aliases": [],
    "judge": "heisenbug"
   },
@@ -517,14 +1463,86 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Bull graph",
+   "name": "Herschel graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Holt graph",
+   "aliases": [
+    "Doyle graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Horton graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kittell graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Markström graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "McGee graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meredith graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meringer graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moser spindle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sousselier graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Poussin graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Robertson graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wagner graph",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Diamond graph",
+   "name": "Wells graph",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wiener–Araya graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Walther graph",
+   "aliases": [],
+   "judge": "heisenbug"
   },
   {
    "name": "Krackhardt kite graph",
@@ -532,370 +1550,141 @@
    "judge": "heisenbug"
   },
   {
-   "name": "Rado graph",
+   "name": "Barnette–Bosák–Lederberg graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Iofinova–Ivanov graph",
    "aliases": [
-    "random graph of Rado",
-    "Erdős–Rényi countable graph"
+    "110-vertex Iofinova–Ivanov graph"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Apollonian network",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Halin graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Laman graph",
+   "name": "Dejter graph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Hanoi graph",
+   "name": "F26A graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tietze's graph",
    "aliases": [
-    "Tower of Hanoi graph"
+    "Tietze graph"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Sierpiński graph",
+   "name": "Blanuša snarks",
    "aliases": [
-    "Sierpinski graph"
+    "Blanuša snark"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "pancake graph",
+   "name": "Descartes snark",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "rook's graph",
+   "name": "Double-star snark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "flower snark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Loupekine snark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Szekeres snark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Watkins snark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dodecahedral graph",
    "aliases": [
-    "rook graph"
+    "dodecahedron",
+    "20-fullerene"
    ],
    "judge": "race"
   },
   {
-   "name": "queen's graph",
+   "name": "icosahedral graph",
    "aliases": [
-    "queen graph"
+    "icosahedron"
    ],
    "judge": "race"
   },
   {
-   "name": "king's graph",
+   "name": "octahedral graph",
    "aliases": [
-    "king graph"
+    "regular octahedron"
    ],
    "judge": "race"
   },
   {
-   "name": "knight's graph",
+   "name": "truncated icosahedral graph",
    "aliases": [
-    "knight graph"
+    "truncated icosahedron",
+    "60-fullerene",
+    "truncated icosahedron graph"
    ],
    "judge": "race"
   },
   {
-   "name": "Sudoku graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Fibonacci cube",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "friendship graph",
+   "name": "fullerene graph",
    "aliases": [
-    "windmill graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "lollipop graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "tadpole graph",
-   "aliases": [
-    "barbell graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "book graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "fan graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "crown graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "caterpillar tree",
-   "aliases": [
-    "caterpillar"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "snark",
-   "aliases": [
-    "snark graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "cage graph",
-   "aliases": [
-    "cage"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Moore graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "unit disk graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "circle graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "circular-arc graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "claw-free graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "cluster graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "block graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "cactus graph",
-   "aliases": [
-    "cactus"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "outerplanar graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "series–parallel graph",
-   "aliases": [
-    "series-parallel graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Ptolemaic graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "trivially perfect graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "distance-regular graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "strongly regular graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "vertex-transitive graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "edge-transitive graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "hypohamiltonian graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "pancyclic graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "polytree",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "arborescence",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "multitree",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "pseudoforest",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Trémaux tree",
-   "aliases": [
-    "Tremaux tree",
-    "DFS tree"
+    "26-fullerene graph"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "k-tree",
+   "name": "web graph",
    "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Mycielskian",
-   "aliases": [
-    "Mycielski graph"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "signed graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "gain graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Tanner graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "factor graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "wait-for graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "implication graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "program dependence graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Reeb graph",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "quantum graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "citation graph",
-   "aliases": [
-    "citation network"
-   ],
    "judge": "leak"
   },
   {
-   "name": "Bethe lattice",
+   "name": "Young–Fibonacci graph",
    "aliases": [
-    "Cayley tree"
+    "Young–Fibonacci lattice"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Schreier coset graph",
+   "name": "Nut graph",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "zero-divisor graph",
+   "name": "Wong graph",
    "aliases": [],
    "judge": "heisenbug"
-  },
-  {
-   "name": "supersingular isogeny graph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "bishop's graph",
-   "aliases": [
-    "bishop graph"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Kronecker graph",
-   "aliases": [],
-   "judge": "race"
   },
   {
    "name": "tree",
-   "aliases": [
-    "tree topology"
-   ],
+   "aliases": [],
    "judge": "off-by-one"
   },
   {
    "name": "binary tree",
-   "aliases": [],
+   "aliases": [
+    "compact binary tree"
+   ],
    "judge": "off-by-one"
   },
   {
@@ -914,22 +1703,22 @@
     "rb tree",
     "rb_tree"
    ],
-   "judge": "leak"
+   "judge": "npe"
   },
   {
    "name": "AVL tree",
    "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "B-tree",
-   "aliases": [],
-   "judge": "leak"
+   "judge": "npe"
   },
   {
    "name": "B+ tree",
    "aliases": [],
-   "judge": "leak"
+   "judge": "npe"
+  },
+  {
+   "name": "B-tree",
+   "aliases": [],
+   "judge": "npe"
   },
   {
    "name": "radix tree",
@@ -948,17 +1737,32 @@
   {
    "name": "interval tree",
    "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "maple tree",
-   "aliases": [],
-   "judge": "heisenbug"
+   "judge": "leak"
   },
   {
    "name": "expression tree",
    "aliases": [],
-   "judge": "leak"
+   "judge": "npe"
+  },
+  {
+   "name": "maple tree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "directed graph",
+   "aliases": [
+    "digraph"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DAG",
+   "aliases": [
+    "acyclic graph",
+    "directed acyclic graph"
+   ],
+   "judge": "off-by-one"
   },
   {
    "name": "dependency graph",
@@ -978,31 +1782,13 @@
    "judge": "leak"
   },
   {
-   "name": "directed graph",
-   "aliases": [
-    "digraph"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "DAG",
-   "aliases": [
-    "acyclic graph",
-    "directed acyclic graph"
-   ],
-   "judge": "off-by-one"
-  },
-  {
    "name": "oriented graph",
    "aliases": [],
    "judge": "race"
   },
   {
    "name": "star topology",
-   "aliases": [
-    "star network",
-    "star graph"
-   ],
+   "aliases": [],
    "judge": "npe"
   },
   {
@@ -1010,14 +1796,14 @@
    "aliases": [
     "ring network"
    ],
-   "judge": "npe"
+   "judge": "leak"
   },
   {
    "name": "mesh network",
    "aliases": [
-    "mesh"
+    "mesh topology"
    ],
-   "judge": "npe"
+   "judge": "leak"
   },
   {
    "name": "bus topology",

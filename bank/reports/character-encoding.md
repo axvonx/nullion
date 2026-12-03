@@ -499,13 +499,61 @@ Bit Flip:
 | search | done | 0 |
 | report | running |  |
 
+## character-encoding
+_Name a character encoding_
+
+Works on my machine:
+- [ ] UTF-7
+- [ ] EBCDIC
+- [ ] KOI8-R
+- [ ] PETSCII
+- [ ] Baudot code
+- [ ] Punycode
+- [ ] Morse code
+- [ ] VISCII
+- [ ] UTF-EBCDIC
+- [ ] other: 
+
+Bit Flip:
+- [ ] VISCII
+- [ ] ArmSCII-8
+- [ ] HZ
+- [ ] ISO 11548-1
+- [ ] GSM 03.38
+- [ ] Varicode
+- [ ] MouseText
+- [ ] Stanford/ITS character set
+- [ ] DEC RADIX 50
+- [ ] ZX81 character set
+- [ ] Fieldata
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 22 |
+| harvest | done | 15 |
+| filter | done | 132 |
+| compare | done | 0 |
+| escalate | done | 56 |
+| merge | done | 50 |
+| aliases | done | 87 |
+| recall | done | 53 |
+| links | done | 0 |
+| precision | done | 8 |
+| search | done | 0 |
+| report | running |  |
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-12-02 23:45 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-03 00:36 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/character-encoding.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -518,7 +566,7 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 613, pass B kept 684 of 2850 harvested lines |
 | obvious coverage | PASS | 30/30 obvious answers accepted |
-| head recall | PASS | head 25/30 well-known probe answers playable (83%, bar 75% for claude-sonnet-5-5); all depths 75/80 (94%); 4 Inbox-only, 1 added to the Inbox; misses: UCS-4, Hollerith code, IBM 029 card code, IBM 026 card code, Baudot-Murray code (design/recall/character-encoding-probe.md) |
+| head recall | PASS | head 21/26 well-known probe answers playable (81%, bar 80% for claude-sonnet-5-5); all depths 75/80 (94%); 5 Inbox-only, 0 added to the Inbox; misses: UCS-4, Hollerith code, IBM 029 card code, IBM 026 card code, Baudot-Murray code (design/recall/character-encoding-probe.md) |
 | link coverage | WARN | 89/423 answers have an article (0 found now) (21%); score.py looks up the rest itself |
 | precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
 | answer count | PASS | 423 tiered answers (roadmap admission test: at least 40) |
@@ -601,8 +649,8 @@ Bit Flip:
 | escalate | done | 56 |
 | merge | done | 50 |
 | aliases | done | 87 |
-| recall | done | 53 |
+| recall | done | 21 |
 | links | done | 0 |
-| precision | done | 8 |
+| precision | done | 0 |
 | search | done | 0 |
 | report | running |  |

@@ -7,3 +7,12 @@ stderr: usage: 6758 in, 4352 out
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py graphics-card score  [0s, exit 0]
 graphics-card: precision 100% (20/20), tier ok 20/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py graphics-card sample  [0s, exit 0]
+graphics-card: sampled 20 of 237 unconfirmed answers -> scripts/bank/mined/graphics-card/sample.json
+
+--- haiku call, 7s, exit 0, prompt 13961 chars, stdout 2328 chars
+cle; Heisenbug fits."}, "Radeon 9800 Pro": {"member": true, "tier_ok": true, "why": "Famous Radeon model; npe plausible."}, "Radeon 9500 Pro": {"member": true, "tier_ok": true, "why": "Listed Radeon model; Memory leak fits."}, "RIVA TNT2": {"member": true, "tier_ok": true, "why": "Wikipedia article; Riva TNT is leak, TNT2 similar."}, "Quadro DDR": {"member": true, "tier_ok": true, "why": "Listed NVIDIA Quadro model in Wikipedia list; obscure."}, "RealityEngine": {"member": true, "tier_ok": true, "why": "SGI graphics system, Wikipedia article; Heisenbug like InfiniteReality."}, "TMS34010": {"member": true, "tier_ok": true, "why": "TI graphics processor with Wikipedia article; deep."}, "RSX Reality Synthesizer": {"member": true, "tier_ok": true, "why": "PS3 GPU with Wikipedia article; Race plausible."}, "GMA X3000": {"member": true, "tier_ok": true, "why": "Intel GMA model listed; deep-ish."}, "Amiga Original Chip Set": {"member": true, "tier_ok": true, "why": "Historical display chipset with Wikipedia article; Race fits."}, "Radeon X800": {"member": true, "tier_ok": true, "why": "Radeon X800 series article title in category; Memory leak fits."}, "Radeon X700": {"member": true, "tier_ok": true, "why": "Radeon X700 series in lists; Race plausible."}, "Quadro FX": {"member": true, "tier_ok": true, "why": "NVIDIA workstation line; Quadro is npe so FX leak fits."}, "TMS9918": {"member": true, "tier_ok": true, "why": "TI video display processor, Wikipedia article; Heisenbug fits."}}
+stderr: usage: 7032 in, 1089 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py graphics-card score  [0s, exit 0]
+graphics-card: precision 100% (20/20), tier ok 20/20
+

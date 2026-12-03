@@ -16,3 +16,9 @@ stderr: usage: 7197 in, 1355 out
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py language-designer score  [0s, exit 0]
 language-designer: precision 100% (20/20), tier ok 13/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py language-designer sample  [0s, exit 0]
+language-designer: sampled 20 of 138 unconfirmed answers -> scripts/bank/mined/language-designer/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py language-designer score  [0s, exit 0]
+language-designer: precision 100% (20/20), tier ok 13/20
+

@@ -212,13 +212,63 @@ Bit Flip:
 | search | done | 2 |
 | report | running |  |
 
+## language-designer
+_Name a programming language designer_
+
+Works on my machine:
+- [ ] Terry A. Davis
+- [ ] Why the lucky stiff
+- [ ] Kenneth E. Iverson
+- [ ] Charles H. Moore
+- [ ] Alan Kay
+- [ ] Niklaus Wirth
+- [ ] Brian Kernighan
+- [ ] Simon Peyton Jones
+- [ ] Guy L. Steele Jr.
+- [ ] Arthur Whitney
+- [ ] other: 
+
+Bit Flip:
+- [ ] Kateryna Yushchenko
+- [ ] Ken Knowlton
+- [ ] Carl Sassenrath
+- [ ] Kathleen Booth
+- [ ] Valentin Turchin
+- [ ] Hundred Rabbits
+- [ ] Bernard Galler
+- [ ] Roger Hui
+- [ ] Anthony C. Hearn
+- [ ] Andrey Yershov
+- [ ] Heinz Rutishauser
+- [ ] John Amsden Starkweather
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 14 |
+| harvest | done | 0 |
+| filter | done | 88 |
+| compare | done | 0 |
+| escalate | done | 18 |
+| merge | done | 11 |
+| aliases | done | 32 |
+| recall | done | 79 |
+| links | done | 0 |
+| precision | done | 9 |
+| search | done | 0 |
+| report | running |  |
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 13/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-12-02 23:48 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-03 00:36 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/language-designer.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -230,7 +280,7 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 256, pass B kept 251 of 2509 harvested lines |
 | obvious coverage | PASS | 30/30 obvious answers accepted |
-| head recall | PASS | head 30/35 well-known probe answers playable (86%, bar 75% for claude-sonnet-5-5); all depths 53/66 (80%); 11 Inbox-only, 2 added to the Inbox; misses: José Valim, Andrew Kelley, Raymond Boyce, Urban Müller, Chris Pressey, David Morgan-Mar, Ben Olmstead, Wouter van Oortmerssen, Don Woods, ALGOL 60 committee, Haskell Committee, Cleve Moler ... (design/recall/language-designer-probe.md) |
+| head recall | PASS | head 31/35 well-known probe answers playable (89%, bar 80% for claude-sonnet-5-5); all depths 53/66 (80%); 13 Inbox-only, 0 added to the Inbox; misses: José Valim, Andrew Kelley, Raymond Boyce, Cleve Moler, Urban Müller, Chris Pressey, David Morgan-Mar, Ben Olmstead, Wouter van Oortmerssen, Don Woods, ALGOL 60 committee, Haskell Committee ... (design/recall/language-designer-probe.md) |
 | link coverage | PASS | 133/139 answers have an article (0 found now) (96%); score.py looks up the rest itself |
 | precision | PASS | 20/20 sampled answers are members (100%), 13/20 with acceptable tier |
 | answer count | PASS | 139 tiered answers (roadmap admission test: at least 40) |
@@ -314,8 +364,8 @@ Bit Flip:
 | escalate | done | 18 |
 | merge | done | 11 |
 | aliases | done | 32 |
-| recall | done | 79 |
+| recall | done | 13 |
 | links | done | 0 |
-| precision | done | 9 |
+| precision | done | 0 |
 | search | done | 0 |
 | report | running |  |

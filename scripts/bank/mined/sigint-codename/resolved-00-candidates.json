@@ -1,13 +1,30 @@
 {
  "sigint-codename": [
   {
-   "name": "ECHELON",
+   "name": "Unified Targeting Tool",
    "aliases": [
-    "Echelon"
+    "UTT"
    ],
-   "judge": "npe",
+   "judge": "heisenbug",
    "confidence": "low",
-   "why": "Revealed by journalists, not documents"
+   "why": "Leaked tool; NSA role unclear"
+  },
+  {
+   "name": "Olympic Games",
+   "aliases": [
+    "Operation Olympic Games"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Press-leaked Stuxnet operation; NSA took part"
+  },
+  {
+   "name": "Upstream",
+   "aliases": [
+    "Upstream collection"
+   ],
+   "judge": "leak",
+   "why": "Snowden-leaked NSA collection program"
   },
   {
    "name": "Perfect Citizen",
@@ -15,17 +32,7 @@
     "PERFECT CITIZEN"
    ],
    "judge": "race",
-   "confidence": "low",
-   "why": "WSJ 2010, leaked contract documents"
-  },
-  {
-   "name": "Nitro Zeus",
-   "aliases": [
-    "NITRO ZEUS"
-   ],
-   "judge": "race",
-   "confidence": "low",
-   "why": "Source-leaked plan; NSA role unclear"
+   "why": "Leaked NSA infrastructure monitoring program"
   }
  ]
 }

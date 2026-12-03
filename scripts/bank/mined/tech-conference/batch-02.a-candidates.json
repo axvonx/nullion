@@ -1,0 +1,812 @@
+{
+ "tech-conference": [
+  {
+   "name": "MobiSys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MobiSys (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "MobiHoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MobiHoc (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "MobileHCI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MobileHCI (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "NDSS",
+   "aliases": [
+    "Network and Distributed System Security Symposium"
+   ],
+   "judge": "race",
+   "evidence": "NDSS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "NSDI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NSDI (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "NeurIPS",
+   "aliases": [
+    "NIPS"
+   ],
+   "judge": "leak",
+   "evidence": "NIPS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "NIME",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NIME (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "NOMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NOMS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "NOSSDAV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NOSSDAV (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "NordiCHI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NordiCHI (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "OFC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OFC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "OOPSLA",
+   "aliases": [
+    "OOPSLA Companion",
+    "OOPSLA Addendum"
+   ],
+   "judge": "race",
+   "evidence": "OOPSLA (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "OPODIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OPODIS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "OSDI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OSDI (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "OZCHI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OZCHI (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "Onward!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Onward! (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PACT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PACT (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PACIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PACIS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PACLIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PACLIC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PAKDD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PAKDD (1) (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PAM (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PASC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PASC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PerCom",
+   "aliases": [
+    "PerCom Workshops"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PerCom (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PLDI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PLDI (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PODC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PODC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PODS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PODS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "POPL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "POPL (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PPoPP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PPoPP (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PPSN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PPSN (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PRICAI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PRICAI (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "Pacific Symposium on Biocomputing",
+   "aliases": [
+    "PSB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PSB (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PacificVis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PacificVis (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PEARC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PEARC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PETRA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PETRA (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PIMRC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PIMRC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "QCE",
+   "aliases": [
+    "IEEE Quantum Week"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QCE (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "RAID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RAID (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "RANLP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RANLP (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "RECOMB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RECOMB (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "REFSQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REFSQ (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "RecSys",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RecSys (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "Robotics: Science and Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robotics: Science and Systems (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "RTAS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RTAS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "RTSS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RTSS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SAC",
+   "aliases": [
+    "ACM Symposium on Applied Computing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SAC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SACMAT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SACMAT (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SAFECOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SAFECOMP (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SANER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SANER (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SBGames",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SBGames (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SC",
+   "aliases": [
+    "Supercomputing"
+   ],
+   "judge": "leak",
+   "evidence": "SC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SCAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCAM (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SECON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SECON (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIBGRAPI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIBGRAPI (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIGCOMM",
+   "aliases": [
+    "SIGCOMM Posters and Demos"
+   ],
+   "judge": "race",
+   "evidence": "SIGCOMM (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIGCSE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SIGCSE (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIGDIAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGDIAL (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIGDOC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGDOC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIGGRAPH",
+   "aliases": [
+    "SIGGRAPH (Conference Paper Track)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "SIGGRAPH (Conference Paper Track) (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIGGRAPH Asia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SIGGRAPH Asia (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIGIR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SIGIR (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIGITE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGITE (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIGMETRICS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SIGMETRICS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIGMOD Conference",
+   "aliases": [
+    "SIGMOD"
+   ],
+   "judge": "race",
+   "evidence": "SIGMOD Conference (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIGSIM-PADS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGSIM-PADS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIGSOFT FSE",
+   "aliases": [
+    "ESEC/FSE"
+   ],
+   "judge": "race",
+   "evidence": "SIGSOFT FSE (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIGSPATIAL/GIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGSPATIAL/GIS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SIGUCCS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGUCCS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SLE (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SODA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SODA (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SOFSEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SOFSEM (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SOSP",
+   "aliases": [
+    "Symposium on Operating Systems Principles"
+   ],
+   "judge": "race",
+   "evidence": "SOSP (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SPAA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SPAA (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SRDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SRDS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "STACS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STACS (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "STOC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "STOC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SciPy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SciPy (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SecureComm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SecureComm (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SenSys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SenSys (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SoCC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SOCC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SoCG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SoCG (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "TEI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TEI (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "TENCON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TENCON (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "UAI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UAI (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "UIST",
+   "aliases": [
+    "UIST (Adjunct Volume)"
+   ],
+   "judge": "race",
+   "evidence": "UIST (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "UbiComp",
+   "aliases": [
+    "UbiComp/ISWC Adjunct"
+   ],
+   "judge": "race",
+   "evidence": "UbiComp (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "USENIX Security Symposium",
+   "aliases": [
+    "USENIX Security"
+   ],
+   "judge": "race",
+   "evidence": "USENIX Security Symposium (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "USENIX Summer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USENIX Summer (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "VEE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VEE (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "VISSOFT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VISSOFT (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "VL/HCC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VL/HCC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "VLDB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VLDB (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "VLSI Circuits",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VLSI Circuits (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "VRST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VRST (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "WACV",
+   "aliases": [
+    "WACV (Workshops)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WACV (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "WASPAA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WASPAA (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "WCNC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WCNC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "WSDM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WSDM (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "WWW",
+   "aliases": [
+    "WWW (Companion Volume)",
+    "The Web Conference"
+   ],
+   "judge": "leak",
+   "evidence": "WWW (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "WebSci",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebSci (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "Web3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Web3D (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "WISEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WISEC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "WoLLIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WoLLIC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "WSC",
+   "aliases": [
+    "Winter Simulation Conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WSC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "WSCG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WSCG (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "S&P",
+   "aliases": [
+    "IEEE Symposium on Security and Privacy",
+    "IEEE S&P",
+    "Oakland"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "LinuxCon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "5  LinuxCon (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
+  },
+  {
+   "name": "Kernel Summit",
+   "aliases": [
+    "Maintainer Summit",
+    "Maintainers Summit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3  kernel summit (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
+  },
+  {
+   "name": "Linux Plumbers Conference",
+   "aliases": [
+    "Plumbers Conference"
+   ],
+   "judge": "race",
+   "evidence": "2  linux plumbers conference (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
+  },
+  {
+   "name": "Ottawa Linux Symposium",
+   "aliases": [
+    "Linux Symposium"
+   ],
+   "judge": "race",
+   "evidence": "2  linux symposium (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
+  },
+  {
+   "name": "CIFSTCon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  CIFSTCon (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
+  },
+  {
+   "name": "Euromicro Conference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  euromicro conference (kernel (head nouns: Conference, Summit, Expo, Con, Symposium))"
+  },
+  {
+   "name": "SIGMIS-CPR",
+   "aliases": [
+    "SIGCPR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SIGCPR (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "MobiQuitous",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MobiQuitous (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "PERSUASIVE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PERSUASIVE (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SYSTOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SYSTOR (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "UMAP",
+   "aliases": [
+    "UMAP (Adjunct Publication)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UMAP (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "WMT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WMT (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SPLC",
+   "aliases": [
+    "SPLC (A)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPLC (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "TCC",
+   "aliases": [
+    "TCC (1)",
+    "TCC (2)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TCC (1) (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "iPRES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iPRES (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "NetSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetSoft (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "SPIRE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SPIRE (refs/dblp-venues.tsv (registry lines))"
+  },
+  {
+   "name": "WiOpt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WiOpt (refs/dblp-venues.tsv (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "Ottawa Linux Symposium",
+  "SIGGRAPH Asia",
+  "OOPSLA"
+ ],
+ "bitflip_candidates": [
+  "CIFSTCon",
+  "Pacific Symposium on Biocomputing",
+  "NIME"
+ ]
+}

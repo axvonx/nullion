@@ -1,0 +1,152 @@
+{
+ "system-on-chip": [
+  {
+   "name": "MT2625",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MediaTek NB-IoT SoC"
+  },
+  {
+   "name": "MT2712",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MediaTek automotive SoC"
+  },
+  {
+   "name": "Kompanio 500",
+   "aliases": [
+    "MT8183"
+   ],
+   "judge": "heisenbug",
+   "why": "MediaTek Chromebook SoC"
+  },
+  {
+   "name": "Filogic 880",
+   "aliases": [
+    "MT7988A"
+   ],
+   "judge": "heisenbug",
+   "why": "MediaTek networking SoC"
+  },
+  {
+   "name": "Exynos 2200",
+   "aliases": [
+    "S5E9925"
+   ],
+   "judge": "leak",
+   "why": "Samsung mobile SoC"
+  },
+  {
+   "name": "Exynos 5422",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Real SoC; no batch line"
+  },
+  {
+   "name": "Exynos Auto V920",
+   "aliases": [
+    "S5AV920"
+   ],
+   "judge": "heisenbug",
+   "why": "Samsung automotive SoC"
+  },
+  {
+   "name": "Apple M3",
+   "aliases": [
+    "M3"
+   ],
+   "judge": "npe",
+   "why": "Apple desktop SoC"
+  },
+  {
+   "name": "Apple S9",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple Watch SiP"
+  },
+  {
+   "name": "Apple W1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple wireless audio SoC"
+  },
+  {
+   "name": "Rockchip PX30",
+   "aliases": [
+    "PX30"
+   ],
+   "judge": "race",
+   "why": "Rockchip SoC"
+  },
+  {
+   "name": "Rockchip RK2918",
+   "aliases": [
+    "RK2918"
+   ],
+   "judge": "heisenbug",
+   "why": "Rockchip SoC"
+  },
+  {
+   "name": "Rockchip RK3036",
+   "aliases": [
+    "RK3036"
+   ],
+   "judge": "heisenbug",
+   "why": "Rockchip SoC"
+  },
+  {
+   "name": "Tegra T239",
+   "aliases": [
+    "T239",
+    "Drake"
+   ],
+   "judge": "heisenbug",
+   "why": "Nvidia Tegra, Switch 2"
+  },
+  {
+   "name": "AMD Gorgon Point",
+   "aliases": [
+    "Gorgon Point",
+    "Ryzen AI 400"
+   ],
+   "judge": "heisenbug",
+   "why": "AMD APU family"
+  },
+  {
+   "name": "Lantiq XRX200",
+   "aliases": [
+    "XRX200"
+   ],
+   "judge": "heisenbug",
+   "why": "Lantiq router SoC"
+  },
+  {
+   "name": "i.MX",
+   "aliases": [
+    "NXP i.MX",
+    "Freescale i.MX"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Real family; no batch line"
+  },
+  {
+   "name": "AMD G-Series",
+   "aliases": [
+    "AMD Embedded G-Series"
+   ],
+   "judge": "race",
+   "why": "AMD embedded SoC family"
+  },
+  {
+   "name": "AMD R-Series",
+   "aliases": [
+    "AMD Embedded R-Series"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Embedded APUs, SoC unclear"
+  }
+ ]
+}

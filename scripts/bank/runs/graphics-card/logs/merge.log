@@ -34,3 +34,73 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 graphics-card: filled 149 answers
 then: npm run bank:index && npm test
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py graphics-card /Users/axvon/nullion/scripts/bank/mined/graphics-card/final.json /Users/axvon/nullion/scripts/bank/mined/graphics-card/agreed /Users/axvon/nullion/scripts/bank/mined/graphics-card/resolved  [0s, exit 0]
+note: GeForce FX: batches disagree (leak vs npe); keeping the shallower
+note: GeForce 6: batches disagree (leak vs npe); keeping the shallower
+note: GeForce 900: batches disagree (leak vs npe); keeping the shallower
+note: GeForce 10: batches disagree (npe vs off-by-one); keeping the shallower
+note: GeForce RTX 30: batches disagree (npe vs off-by-one); keeping the shallower
+note: GeForce RTX 40: batches disagree (npe vs off-by-one); keeping the shallower
+note: Quadro Plex: batches disagree (race vs heisenbug); keeping the shallower
+note: Tesla: batches disagree (leak vs npe); keeping the shallower
+note: ATI Wonder: batches disagree (race vs heisenbug); keeping the shallower
+note: ATI Mach: batches disagree (race vs heisenbug); keeping the shallower
+note: ATI Mach: batches disagree (race vs heisenbug); keeping the shallower
+note: Radeon 9000: batches disagree (leak vs npe); keeping the shallower
+note: Radeon HD 4000: batches disagree (leak vs npe); keeping the shallower
+note: Radeon 500: batches disagree (leak vs npe); keeping the shallower
+note: ATI Mach: batches disagree (race vs heisenbug); keeping the shallower
+note: ATI Mach: batches disagree (race vs heisenbug); keeping the shallower
+note: S3 Chrome: batches disagree (race vs heisenbug); keeping the shallower
+note: S3 Chrome: batches disagree (race vs heisenbug); keeping the shallower
+note: GeForce 6: batches disagree (npe vs leak); keeping the shallower
+note: GeForce 10: batches disagree (off-by-one vs npe); keeping the shallower
+note: GeForce 10: batches disagree (off-by-one vs npe); keeping the shallower
+note: GeForce 10: batches disagree (off-by-one vs npe); keeping the shallower
+note: GeForce 10: batches disagree (off-by-one vs npe); keeping the shallower
+note: GeForce RTX 30: batches disagree (off-by-one vs npe); keeping the shallower
+note: GeForce RTX 30: batches disagree (off-by-one vs npe); keeping the shallower
+note: GeForce RTX 30: batches disagree (off-by-one vs npe); keeping the shallower
+note: GeForce RTX 40: batches disagree (off-by-one vs npe); keeping the shallower
+note: GeForce RTX 40: batches disagree (off-by-one vs npe); keeping the shallower
+note: NV1: batches disagree (race vs heisenbug); keeping the shallower
+note: Quadro P: batches disagree (race vs heisenbug); keeping the shallower
+note: GeForce2 GTS: batches disagree (leak vs race); keeping the shallower
+note: GeForce 9: batches disagree (leak vs race); keeping the shallower
+note: GeForce 100: batches disagree (race vs heisenbug); keeping the shallower
+note: GeForce GTX 280: batches disagree (leak vs race); keeping the shallower
+note: GeForce 500: batches disagree (leak vs race); keeping the shallower
+note: GeForce 600: batches disagree (leak vs race); keeping the shallower
+note: GeForce GTX 16: batches disagree (npe vs race); keeping the shallower
+note: Titan X: batches disagree (leak vs race); keeping the shallower
+note: Intel 810: batches disagree (race vs heisenbug); keeping the shallower
+note: Intel GMA: batches disagree (leak vs race); keeping the shallower
+note: Intel GMA: batches disagree (leak vs heisenbug); keeping the shallower
+note: Intel GMA: batches disagree (leak vs race); keeping the shallower
+note: Intel GMA: batches disagree (leak vs heisenbug); keeping the shallower
+note: Intel Iris Graphics: batches disagree (leak vs race); keeping the shallower
+note: Radeon RX 9000: batches disagree (npe vs leak); keeping the shallower
+graphics-card: 245 new candidates -> /Users/axvon/nullion/scripts/bank/mined/graphics-card/final.json; 0 aliases added to bank/hardware-security-history/graphics-card.md
+
+--- haiku call, 9s, exit 0, prompt 6512 chars, stdout 1001 chars
+{"0":"different","1":"different","2":"different","3":"different","4":"different","5":"different","6":"same","7":"different","8":"different","9":"different","10":"different","11":"different","12":"different","13":"different","14":"different","15":"different","16":"different","17":"different","18":"different","19":"different","20":"different","21":"different","22":"different","23":"different","24":"different","25":"different","26":"different","27":"different","28":"different","29":"different","30":"different","31":"different","32":"different","33":"different","34":"different","35":"same","36":"different","37":"different","38":"different","39":"different","40":"different","41":"different","42":"different","43":"different","44":"different","45":"different","46":"different","47":"different","48":"different","49":"different","50":"different","51":"different","52":"different","53":"different","54":"different","55":"different","56":"different","57":"different","58":"different","59":"different"}
+stderr: usage: 4628 in, 1159 out
+--- haiku call, 5s, exit 0, prompt 6672 chars, stdout 1011 chars
+{"0":"different","1":"different","2":"different","3":"different","4":"different","5":"different","6":"different","7":"different","8":"different","9":"different","10":"different","11":"different","12":"different","13":"different","14":"different","15":"different","16":"different","17":"different","18":"different","19":"different","20":"different","21":"different","22":"different","23":"different","24":"different","25":"different","26":"different","27":"different","28":"different","29":"different","30":"different","31":"different","32":"different","33":"different","34":"different","35":"different","36":"different","37":"different","38":"different","39":"different","40":"different","41":"different","42":"different","43":"different","44":"different","45":"different","46":"different","47":"different","48":"different","49":"different","50":"different","51":"different","52":"different","53":"different","54":"different","55":"different","56":"different","57":"different","58":"different","59":"different"}
+stderr: usage: 4820 in, 659 out
+--- haiku call, 4s, exit 0, prompt 6727 chars, stdout 1011 chars
+{"0":"different","1":"different","2":"different","3":"different","4":"different","5":"different","6":"different","7":"different","8":"different","9":"different","10":"different","11":"different","12":"different","13":"different","14":"different","15":"different","16":"different","17":"different","18":"different","19":"different","20":"different","21":"different","22":"different","23":"different","24":"different","25":"different","26":"different","27":"different","28":"different","29":"different","30":"different","31":"different","32":"different","33":"different","34":"different","35":"different","36":"different","37":"different","38":"different","39":"different","40":"different","41":"different","42":"different","43":"different","44":"different","45":"different","46":"different","47":"different","48":"different","49":"different","50":"different","51":"different","52":"different","53":"different","54":"different","55":"different","56":"different","57":"different","58":"different","59":"different"}
+stderr: usage: 4927 in, 559 out
+--- haiku call, 3s, exit 0, prompt 6969 chars, stdout 1011 chars
+{"0":"different","1":"different","2":"different","3":"different","4":"different","5":"different","6":"different","7":"different","8":"different","9":"different","10":"different","11":"different","12":"different","13":"different","14":"different","15":"different","16":"different","17":"different","18":"different","19":"different","20":"different","21":"different","22":"different","23":"different","24":"different","25":"different","26":"different","27":"different","28":"different","29":"different","30":"different","31":"different","32":"different","33":"different","34":"different","35":"different","36":"different","37":"different","38":"different","39":"different","40":"different","41":"different","42":"different","43":"different","44":"different","45":"different","46":"different","47":"different","48":"different","49":"different","50":"different","51":"different","52":"different","53":"different","54":"different","55":"different","56":"different","57":"different","58":"different","59":"different"}
+stderr: usage: 5059 in, 305 out
+--- haiku call, 1s, exit 0, prompt 1223 chars, stdout 113 chars
+{"0":"different","1":"different","2":"different","3":"different","4":"different","5":"different","6":"different"}
+stderr: usage: 1913 in, 40 out
+--- haiku call, 8s, exit 0, prompt 11598 chars, stdout 1051 chars
+{"bitflip": {"name": "PC Weasel 2000", "why": "A real ISA card that fakes a VGA adapter and redirects the text console to a serial port, so it is a 'graphics card' that draws nothing, and almost nobody would type it."}, "womm": [], "womm_none": "The proposed names (Voodoo2, RIVA TNT, NV1, GeForce 256, Radeon 9700 Pro and so on) are ones tech-literate players type sincerely as plain answers; none is known as an in-joke or a shibboleth, and the obscure ones like IBM 8514/A are only specialist facts.", "contenders": {"bitflip": [{"name": "Cromemco Dazzler", "why": "The 1976 S-100 color graphics card for the Altair-era hobbyist machines, a real and verifiable early-PC oddity that few would think of."}, {"name": "Inmos G364", "why": "An obscure transputer-maker framebuffer and RAMDAC chip used in MIPS workstations, real and documented in Linux and NetBSD but rarely named."}, {"name": "MicroAngelo", "why": "A 1980s Scion graphics board for the Apple II and similar machines, a real period product that almost nobody remembers."}], "womm": []}}
+stderr: usage: 7140 in, 909 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/graphics-card/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+graphics-card: filled 243 answers
+then: npm run bank:index && npm test
+

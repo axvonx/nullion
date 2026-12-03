@@ -59,43 +59,43 @@
   },
   "recall": {
    "status": "done",
-   "started": "2026-12-02T23:45:56+00:00",
-   "seconds": 72,
+   "started": "2026-12-03T00:36:29+00:00",
+   "seconds": 10,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:09+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:39+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-12-02T23:47:09+00:00",
+   "started": "2026-12-03T00:36:39+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:09+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:39+00:00"
   },
   "precision": {
    "status": "done",
-   "started": "2026-12-02T23:47:09+00:00",
+   "started": "2026-12-03T00:36:39+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:09+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:39+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-12-02T23:47:09+00:00",
+   "started": "2026-12-03T00:36:39+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:09+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:40+00:00"
   },
   "report": {
    "status": "done",
-   "started": "2026-12-02T23:47:09+00:00",
+   "started": "2026-12-03T00:36:40+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0bb2aa1e+dirty",
-   "finished": "2026-12-02T23:47:09+00:00"
+   "commit": "6f61acf9+dirty",
+   "finished": "2026-12-03T00:36:40+00:00"
   }
  },
  "gates": {
@@ -112,7 +112,7 @@
   "head recall": {
    "stage": "recall",
    "level": "pass",
-   "detail": "head 37/43 well-known probe answers playable (86%, bar 75% for claude-sonnet-5-5); all depths 58/98 (59%); 31 Inbox-only, 9 added to the Inbox; misses: JSPWiki, Oddmuse, ZWiki, Kwiki, SnipSnap, WikkaWiki, WackoWiki, YesWiki, Outline, Gitit, Docmost, MojoMojo ... (design/recall/wiki-probe.md)"
+   "detail": "head 25/26 well-known probe answers playable (96%, bar 80% for claude-sonnet-5-5); all depths 58/98 (59%); 40 Inbox-only, 0 added to the Inbox; misses: JSPWiki, Oddmuse, ZWiki, Kwiki, SnipSnap, WikkaWiki, WackoWiki, YesWiki, Outline, Gitit, Docmost, MojoMojo ... (design/recall/wiki-probe.md)"
   },
   "link coverage": {
    "stage": "links",
@@ -160,14 +160,14 @@
  "obvious": "wiki: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "sources": "40 listed answers the bank lacks; 18 proposed sources exist (design/source-audit/wiki.md)",
  "recall": {
-  "head_share": 0.86,
-  "head_n": 43,
-  "bar": 0.75,
+  "head_share": 0.962,
+  "head_n": 26,
+  "bar": 0.8,
   "writer": "claude-sonnet-5-5",
   "playable": 58,
   "real": 98,
-  "inbox_only": 31,
-  "added": 9,
+  "inbox_only": 40,
+  "added": 0,
   "not_members": 0,
   "report": "design/recall/wiki-probe.md"
  },

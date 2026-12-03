@@ -1,6 +1,6 @@
 # Head-recall probe: language-designer (Name a programming language designer)
 
-Head (35 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 86% playable, bar 75%. All depths: 53 of 66 real probe answers are playable (80%); 11 only in the Inbox; 2 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+Head (35 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 89% playable, bar 80%. All depths: 53 of 66 real probe answers are playable (80%); 13 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
 - Academic and functional language designers: José Valim
@@ -13,6 +13,7 @@ Head (35 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - José Valim
 - Andrew Kelley
 - Raymond Boyce
+- Cleve Moler
 - Urban Müller
 - Chris Pressey
 - David Morgan-Mar
@@ -21,10 +22,9 @@ Head (35 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Don Woods
 - ALGOL 60 committee
 - Haskell Committee
+- IFIP Working Group 2.1
 
 ## Judged
-- Cleve Moler (×1): **to the Inbox** as Cleve Moler (race): Created MATLAB, whose Wikipedia infobox credits him as designer.
-- IFIP Working Group 2.1 (×1): **to the Inbox** as IFIP Working Group 2.1 (heisenbug): Named design group that maintained ALGOL 60 and designed ALGOL 68.
 
 ## Covered
 - Guido van Rossum

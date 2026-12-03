@@ -1,30 +1,30 @@
 {
  "bitflip": {
   "name": "Royal Concierge",
-  "why": "A GCHQ program that monitored hotel-booking confirmations to flag diplomats' stays, revealed by Der Spiegel in 2013, so it is real and verifiable but almost nobody would type it."
+  "why": "A real GCHQ program from the Der Spiegel 2013 reporting that tracked hotel bookings to target diplomats, and almost nobody would type it."
  },
  "womm": [],
- "womm_none": "The famous names (ECHELON, XKeyscore, Tempora, EternalBlue, Optic Nerve, Boundless Informant) are what tech-literate players type sincerely, so they signal nothing, and no codename here is known as the in-joke or shibboleth answer.",
+ "womm_none": "Every plausible pick is either a household name for Hacker News readers (PRISM, XKeyscore, Tempora, EternalBlue) or a catalog entry with no in-joke reputation of its own, so none of them passes all three tests.",
  "contenders": {
   "bitflip": [
    {
-    "name": "DROPMIRE",
-    "why": "An NSA implant used against foreign embassies' fax and printer equipment, a real leaked name that very few players know."
+    "name": "TAWDRYYARD",
+    "why": "An ANT-catalog radar retro-reflector beacon with an absurd name that is real and verifiable but almost never recalled."
    },
    {
-    "name": "Sentry Eagle",
-    "why": "The umbrella name for NSA's cyber-operations programs, leaked in 2013-14 and rarely recalled."
+    "name": "MONKEYCALENDAR",
+    "why": "A GCHQ implant that sends a phone's location back by SMS, known only to readers of the leaked document."
    },
    {
-    "name": "TRAFFICTHIEF",
-    "why": "A GCHQ/NSA selector-tracking database named in Snowden documents, real but deep-cut."
+    "name": "MonsterMind",
+    "why": "The autonomous cyber-retaliation program Snowden described to Wired in 2014, memorable but known only to a few."
    }
   ],
   "womm": [
    {
-    "name": "Karma Police",
-    "kind": "joke",
-    "why": "GCHQ's web-browsing profiling program shares its name with the Radiohead song, and a player might type it for that in-joke, though few know it."
+    "name": "COTTONMOUTH",
+    "kind": "insider",
+    "why": "Players who know the ANT catalog would type this USB-implant name to show depth, but it has no widely named in-joke reputation."
    }
   ]
  },

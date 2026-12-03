@@ -2,8 +2,8 @@
  {
   "name": "GeForce",
   "aliases": [
-   "nvidia geforce",
-   "geforce series"
+   "NVIDIA GeForce",
+   "GeForce series"
   ],
   "sub_kind": "NVIDIA GeForce and workstation",
   "depth": "common"
@@ -11,8 +11,8 @@
  {
   "name": "RTX 4090",
   "aliases": [
-   "geforce rtx 4090",
-   "rtx4090",
+   "GeForce RTX 4090",
+   "RTX4090",
    "4090"
   ],
   "sub_kind": "NVIDIA GeForce and workstation",
@@ -21,8 +21,8 @@
  {
   "name": "GTX 1080",
   "aliases": [
-   "geforce gtx 1080",
-   "gtx1080"
+   "GeForce GTX 1080",
+   "GTX1080"
   ],
   "sub_kind": "NVIDIA GeForce and workstation",
   "depth": "common"
@@ -30,8 +30,8 @@
  {
   "name": "RTX 3080",
   "aliases": [
-   "geforce rtx 3080",
-   "rtx3080"
+   "GeForce RTX 3080",
+   "RTX3080"
   ],
   "sub_kind": "NVIDIA GeForce and workstation",
   "depth": "common"
@@ -39,7 +39,7 @@
  {
   "name": "Quadro",
   "aliases": [
-   "nvidia quadro"
+   "NVIDIA Quadro"
   ],
   "sub_kind": "NVIDIA GeForce and workstation",
   "depth": "common"
@@ -47,17 +47,8 @@
  {
   "name": "GTX 1080 Ti",
   "aliases": [
-   "geforce gtx 1080 ti",
-   "gtx1080ti"
-  ],
-  "sub_kind": "NVIDIA GeForce and workstation",
-  "depth": "common"
- },
- {
-  "name": "RTX 5090",
-  "aliases": [
-   "geforce rtx 5090",
-   "rtx5090"
+   "GeForce GTX 1080 Ti",
+   "GTX1080Ti"
   ],
   "sub_kind": "NVIDIA GeForce and workstation",
   "depth": "common"
@@ -65,8 +56,8 @@
  {
   "name": "GeForce 256",
   "aliases": [
-   "geforce256",
-   "nv10"
+   "NVIDIA GeForce 256",
+   "GeForce256"
   ],
   "sub_kind": "NVIDIA GeForce and workstation",
   "depth": "mid"
@@ -74,9 +65,8 @@
  {
   "name": "GeForce 8800 GTX",
   "aliases": [
-   "8800 gtx",
-   "8800gtx",
-   "geforce 8800"
+   "8800 GTX",
+   "8800GTX"
   ],
   "sub_kind": "NVIDIA GeForce and workstation",
   "depth": "mid"
@@ -84,9 +74,9 @@
  {
   "name": "Riva TNT",
   "aliases": [
-   "nvidia riva tnt",
-   "rivatnt",
-   "tnt2"
+   "NVIDIA Riva TNT",
+   "RIVA TNT2",
+   "TNT2"
   ],
   "sub_kind": "NVIDIA GeForce and workstation",
   "depth": "mid"
@@ -94,28 +84,9 @@
  {
   "name": "TITAN",
   "aliases": [
-   "nvidia titan",
-   "geforce gtx titan",
-   "titan x"
-  ],
-  "sub_kind": "NVIDIA GeForce and workstation",
-  "depth": "mid"
- },
- {
-  "name": "GTX 970",
-  "aliases": [
-   "geforce gtx 970",
-   "gtx970"
-  ],
-  "sub_kind": "NVIDIA GeForce and workstation",
-  "depth": "mid"
- },
- {
-  "name": "GeForce 4 Ti",
-  "aliases": [
-   "geforce4 ti",
-   "geforce 4",
-   "geforce4"
+   "NVIDIA Titan",
+   "GeForce Titan",
+   "Titan X"
   ],
   "sub_kind": "NVIDIA GeForce and workstation",
   "depth": "mid"
@@ -123,17 +94,17 @@
  {
   "name": "RTX A6000",
   "aliases": [
-   "nvidia rtx a6000",
-   "a6000"
+   "NVIDIA RTX A6000",
+   "A6000"
   ],
   "sub_kind": "NVIDIA GeForce and workstation",
   "depth": "deep"
  },
  {
-  "name": "NVIDIA NVS",
+  "name": "NV1",
   "aliases": [
-   "nvs series",
-   "quadro nvs"
+   "NVIDIA NV1",
+   "STG-2000"
   ],
   "sub_kind": "NVIDIA GeForce and workstation",
   "depth": "deep"
@@ -141,37 +112,27 @@
  {
   "name": "Riva 128",
   "aliases": [
-   "nvidia riva 128",
-   "nv3",
-   "riva128"
+   "NVIDIA Riva 128",
+   "RIVA128",
+   "NV3"
   ],
   "sub_kind": "NVIDIA GeForce and workstation",
   "depth": "deep"
  },
  {
-  "name": "GeForce FX 5800",
+  "name": "Tesla",
   "aliases": [
-   "geforce fx",
-   "fx 5800",
-   "geforce 5800"
+   "NVIDIA Tesla",
+   "Tesla GPU"
   ],
-  "sub_kind": "NVIDIA GeForce and workstation",
-  "depth": "deep"
- },
- {
-  "name": "GeForce GT 710",
-  "aliases": [
-   "gt 710",
-   "gt710"
-  ],
-  "sub_kind": "NVIDIA GeForce and workstation",
-  "depth": "deep"
+  "sub_kind": "NVIDIA datacenter",
+  "depth": "mid"
  },
  {
   "name": "A100",
   "aliases": [
-   "nvidia a100",
-   "tesla a100"
+   "NVIDIA A100",
+   "Ampere A100"
   ],
   "sub_kind": "NVIDIA datacenter",
   "depth": "common"
@@ -179,25 +140,17 @@
  {
   "name": "H100",
   "aliases": [
-   "nvidia h100",
-   "hopper h100"
+   "NVIDIA H100",
+   "Hopper H100"
   ],
   "sub_kind": "NVIDIA datacenter",
   "depth": "common"
  },
  {
-  "name": "Tesla",
+  "name": "Tesla V100",
   "aliases": [
-   "nvidia tesla"
-  ],
-  "sub_kind": "NVIDIA datacenter",
-  "depth": "mid"
- },
- {
-  "name": "V100",
-  "aliases": [
-   "tesla v100",
-   "nvidia v100"
+   "V100",
+   "NVIDIA V100"
   ],
   "sub_kind": "NVIDIA datacenter",
   "depth": "mid"
@@ -205,43 +158,17 @@
  {
   "name": "B200",
   "aliases": [
-   "blackwell b200",
-   "nvidia b200"
+   "NVIDIA B200",
+   "Blackwell B200"
   ],
   "sub_kind": "NVIDIA datacenter",
   "depth": "mid"
  },
  {
-  "name": "H200",
+  "name": "L40S",
   "aliases": [
-   "nvidia h200"
-  ],
-  "sub_kind": "NVIDIA datacenter",
-  "depth": "mid"
- },
- {
-  "name": "T4",
-  "aliases": [
-   "tesla t4",
-   "nvidia t4"
-  ],
-  "sub_kind": "NVIDIA datacenter",
-  "depth": "mid"
- },
- {
-  "name": "Tesla K80",
-  "aliases": [
-   "k80",
-   "nvidia k80"
-  ],
-  "sub_kind": "NVIDIA datacenter",
-  "depth": "deep"
- },
- {
-  "name": "Tesla P100",
-  "aliases": [
-   "p100",
-   "nvidia p100"
+   "NVIDIA L40S",
+   "L40"
   ],
   "sub_kind": "NVIDIA datacenter",
   "depth": "deep"
@@ -249,26 +176,8 @@
  {
   "name": "GH200",
   "aliases": [
-   "grace hopper",
-   "grace hopper superchip"
-  ],
-  "sub_kind": "NVIDIA datacenter",
-  "depth": "deep"
- },
- {
-  "name": "GB200",
-  "aliases": [
-   "grace blackwell",
-   "gb200 nvl72"
-  ],
-  "sub_kind": "NVIDIA datacenter",
-  "depth": "deep"
- },
- {
-  "name": "L40S",
-  "aliases": [
-   "nvidia l40s",
-   "l40"
+   "Grace Hopper",
+   "Grace Hopper Superchip"
   ],
   "sub_kind": "NVIDIA datacenter",
   "depth": "deep"
@@ -276,8 +185,8 @@
  {
   "name": "Radeon",
   "aliases": [
-   "amd radeon",
-   "ati radeon"
+   "AMD Radeon",
+   "ATI Radeon"
   ],
   "sub_kind": "AMD/ATI Radeon and pro",
   "depth": "common"
@@ -285,9 +194,9 @@
  {
   "name": "RX 7900 XTX",
   "aliases": [
-   "radeon rx 7900 xtx",
-   "7900 xtx",
-   "rx7900xtx"
+   "Radeon RX 7900 XTX",
+   "7900 XTX",
+   "7900XTX"
   ],
   "sub_kind": "AMD/ATI Radeon and pro",
   "depth": "common"
@@ -295,18 +204,8 @@
  {
   "name": "RX 580",
   "aliases": [
-   "radeon rx 580",
-   "rx580"
-  ],
-  "sub_kind": "AMD/ATI Radeon and pro",
-  "depth": "common"
- },
- {
-  "name": "Radeon HD 5870",
-  "aliases": [
-   "hd 5870",
-   "hd5870",
-   "radeon 5870"
+   "Radeon RX 580",
+   "RX580"
   ],
   "sub_kind": "AMD/ATI Radeon and pro",
   "depth": "common"
@@ -314,9 +213,18 @@
  {
   "name": "Radeon 9700 Pro",
   "aliases": [
-   "9700 pro",
-   "radeon 9700",
-   "r300"
+   "ATI Radeon 9700 Pro",
+   "9700 Pro",
+   "R300"
+  ],
+  "sub_kind": "AMD/ATI Radeon and pro",
+  "depth": "mid"
+ },
+ {
+  "name": "Radeon HD 5870",
+  "aliases": [
+   "HD 5870",
+   "HD5870"
   ],
   "sub_kind": "AMD/ATI Radeon and pro",
   "depth": "mid"
@@ -324,9 +232,9 @@
  {
   "name": "Vega",
   "aliases": [
-   "radeon vega",
-   "rx vega",
-   "vega 64"
+   "Radeon Vega",
+   "Vega 64",
+   "RX Vega 64"
   ],
   "sub_kind": "AMD/ATI Radeon and pro",
   "depth": "mid"
@@ -334,8 +242,8 @@
  {
   "name": "FirePro",
   "aliases": [
-   "amd firepro",
-   "ati firepro"
+   "AMD FirePro",
+   "ATI FirePro"
   ],
   "sub_kind": "AMD/ATI Radeon and pro",
   "depth": "mid"
@@ -343,8 +251,8 @@
  {
   "name": "Radeon Instinct",
   "aliases": [
-   "amd instinct",
-   "instinct"
+   "AMD Instinct",
+   "Instinct"
   ],
   "sub_kind": "AMD/ATI Radeon and pro",
   "depth": "mid"
@@ -352,8 +260,8 @@
  {
   "name": "MI300X",
   "aliases": [
-   "instinct mi300x",
-   "amd mi300x"
+   "AMD MI300X",
+   "Instinct MI300X"
   ],
   "sub_kind": "AMD/ATI Radeon and pro",
   "depth": "mid"
@@ -361,9 +269,9 @@
  {
   "name": "ATI Rage",
   "aliases": [
-   "rage pro",
-   "ati rage pro",
-   "rage 128"
+   "Rage",
+   "Rage Pro",
+   "Rage II"
   ],
   "sub_kind": "AMD/ATI Radeon and pro",
   "depth": "mid"
@@ -371,109 +279,26 @@
  {
   "name": "Radeon VII",
   "aliases": [
-   "radeon 7",
-   "radeon vii"
+   "Radeon 7",
+   "AMD Radeon VII"
   ],
   "sub_kind": "AMD/ATI Radeon and pro",
-  "depth": "mid"
- },
- {
-  "name": "Radeon R9 290X",
-  "aliases": [
-   "r9 290x",
-   "290x"
-  ],
-  "sub_kind": "AMD/ATI Radeon and pro",
-  "depth": "mid"
- },
- {
-  "name": "Radeon HD 7970",
-  "aliases": [
-   "hd 7970",
-   "hd7970"
-  ],
-  "sub_kind": "AMD/ATI Radeon and pro",
-  "depth": "mid"
- },
- {
-  "name": "RX 6800 XT",
-  "aliases": [
-   "radeon rx 6800 xt",
-   "6800 xt"
-  ],
-  "sub_kind": "AMD/ATI Radeon and pro",
-  "depth": "mid"
- },
- {
-  "name": "Radeon 9800 Pro",
-  "aliases": [
-   "9800 pro",
-   "radeon 9800"
-  ],
-  "sub_kind": "AMD/ATI Radeon and pro",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
   "name": "ATI Mach64",
   "aliases": [
-   "mach64",
-   "ati mach 64"
+   "Mach64",
+   "ATI Mach 64"
   ],
   "sub_kind": "AMD/ATI Radeon and pro",
   "depth": "deep"
  },
  {
-  "name": "ATI Mach32",
+  "name": "Rage 128",
   "aliases": [
-   "mach32",
-   "ati mach 32"
-  ],
-  "sub_kind": "AMD/ATI Radeon and pro",
-  "depth": "deep"
- },
- {
-  "name": "All-in-Wonder",
-  "aliases": [
-   "ati all-in-wonder",
-   "all in wonder",
-   "aiw"
-  ],
-  "sub_kind": "AMD/ATI Radeon and pro",
-  "depth": "deep"
- },
- {
-  "name": "Radeon Pro",
-  "aliases": [
-   "amd radeon pro",
-   "radeon pro w7900"
-  ],
-  "sub_kind": "AMD/ATI Radeon and pro",
-  "depth": "deep"
- },
- {
-  "name": "MI250X",
-  "aliases": [
-   "instinct mi250x",
-   "amd mi250x"
-  ],
-  "sub_kind": "AMD/ATI Radeon and pro",
-  "depth": "deep"
- },
- {
-  "name": "FirePro W9100",
-  "aliases": [
-   "w9100",
-   "amd w9100"
-  ],
-  "sub_kind": "AMD/ATI Radeon and pro",
-  "depth": "deep"
- },
- {
-  "name": "Radeon X1900 XTX",
-  "aliases": [
-   "x1900 xtx",
-   "x1900xtx",
-   "radeon x1900"
+   "ATI Rage 128",
+   "Rage128"
   ],
   "sub_kind": "AMD/ATI Radeon and pro",
   "depth": "deep"
@@ -481,8 +306,8 @@
  {
   "name": "Intel Arc",
   "aliases": [
-   "arc graphics",
-   "intel arc graphics"
+   "Arc",
+   "Intel Arc Graphics"
   ],
   "sub_kind": "Intel",
   "depth": "common"
@@ -490,17 +315,37 @@
  {
   "name": "Intel HD Graphics",
   "aliases": [
-   "hd graphics",
-   "intel hd"
+   "HD Graphics",
+   "Intel HD",
+   "Intel UHD Graphics",
+   "UHD Graphics"
   ],
   "sub_kind": "Intel",
   "depth": "common"
  },
  {
+  "name": "Arc A770",
+  "aliases": [
+   "Intel Arc A770",
+   "A770"
+  ],
+  "sub_kind": "Intel",
+  "depth": "mid"
+ },
+ {
   "name": "Iris Xe",
   "aliases": [
-   "intel iris xe",
-   "iris xe graphics"
+   "Intel Iris Xe",
+   "Iris Xe Graphics"
+  ],
+  "sub_kind": "Intel",
+  "depth": "mid"
+ },
+ {
+  "name": "GMA",
+  "aliases": [
+   "Intel GMA",
+   "Graphics Media Accelerator"
   ],
   "sub_kind": "Intel",
   "depth": "mid"
@@ -509,43 +354,7 @@
   "name": "Intel i740",
   "aliases": [
    "i740",
-   "intel740"
-  ],
-  "sub_kind": "Intel",
-  "depth": "mid"
- },
- {
-  "name": "GMA",
-  "aliases": [
-   "intel gma",
-   "graphics media accelerator"
-  ],
-  "sub_kind": "Intel",
-  "depth": "mid"
- },
- {
-  "name": "Arc A770",
-  "aliases": [
-   "intel arc a770",
-   "a770"
-  ],
-  "sub_kind": "Intel",
-  "depth": "mid"
- },
- {
-  "name": "Intel UHD Graphics",
-  "aliases": [
-   "uhd graphics",
-   "intel uhd"
-  ],
-  "sub_kind": "Intel",
-  "depth": "mid"
- },
- {
-  "name": "Arc B580",
-  "aliases": [
-   "intel arc b580",
-   "b580"
+   "Intel740"
   ],
   "sub_kind": "Intel",
   "depth": "mid"
@@ -553,17 +362,8 @@
  {
   "name": "Ponte Vecchio",
   "aliases": [
-   "intel ponte vecchio",
-   "data center gpu max 1550"
-  ],
-  "sub_kind": "Intel",
-  "depth": "deep"
- },
- {
-  "name": "Intel Iris Pro",
-  "aliases": [
-   "iris pro graphics",
-   "iris pro"
+   "Intel Ponte Vecchio",
+   "Data Center GPU Max"
   ],
   "sub_kind": "Intel",
   "depth": "deep"
@@ -571,34 +371,7 @@
  {
   "name": "Intel Extreme Graphics",
   "aliases": [
-   "extreme graphics",
-   "intel extreme"
-  ],
-  "sub_kind": "Intel",
-  "depth": "deep"
- },
- {
-  "name": "Larrabee",
-  "aliases": [
-   "intel larrabee"
-  ],
-  "sub_kind": "Intel",
-  "depth": "deep"
- },
- {
-  "name": "Intel GMA 950",
-  "aliases": [
-   "gma950",
-   "gma 950"
-  ],
-  "sub_kind": "Intel",
-  "depth": "deep"
- },
- {
-  "name": "Intel Data Center GPU Max",
-  "aliases": [
-   "gpu max series",
-   "intel max gpu"
+   "Extreme Graphics"
   ],
   "sub_kind": "Intel",
   "depth": "deep"
@@ -607,17 +380,18 @@
   "name": "Intel i810",
   "aliases": [
    "i810",
-   "intel 810"
+   "Intel 810"
   ],
   "sub_kind": "Intel",
   "depth": "deep"
  },
  {
-  "name": "3dfx Voodoo",
+  "name": "Voodoo",
   "aliases": [
-   "voodoo",
-   "voodoo graphics",
-   "voodoo1"
+   "3dfx Voodoo",
+   "3dfx",
+   "Voodoo Graphics",
+   "Voodoo1"
   ],
   "sub_kind": "3D accelerators (1990s)",
   "depth": "common"
@@ -625,44 +399,8 @@
  {
   "name": "Voodoo2",
   "aliases": [
-   "3dfx voodoo2",
-   "voodoo 2"
-  ],
-  "sub_kind": "3D accelerators (1990s)",
-  "depth": "mid"
- },
- {
-  "name": "Matrox Mystique",
-  "aliases": [
-   "mystique"
-  ],
-  "sub_kind": "3D accelerators (1990s)",
-  "depth": "mid"
- },
- {
-  "name": "S3 ViRGE",
-  "aliases": [
-   "virge",
-   "s3 virge"
-  ],
-  "sub_kind": "3D accelerators (1990s)",
-  "depth": "mid"
- },
- {
-  "name": "PowerVR",
-  "aliases": [
-   "powervr series",
-   "videologic powervr"
-  ],
-  "sub_kind": "3D accelerators (1990s)",
-  "depth": "mid"
- },
- {
-  "name": "Rendition Verite",
-  "aliases": [
-   "verite",
-   "rendition verite v1000",
-   "v1000"
+   "3dfx Voodoo2",
+   "Voodoo 2"
   ],
   "sub_kind": "3D accelerators (1990s)",
   "depth": "mid"
@@ -670,46 +408,53 @@
  {
   "name": "Voodoo Banshee",
   "aliases": [
-   "banshee",
-   "3dfx banshee"
+   "3dfx Banshee",
+   "Banshee"
   ],
   "sub_kind": "3D accelerators (1990s)",
   "depth": "mid"
  },
  {
-  "name": "Voodoo5",
+  "name": "Matrox Mystique",
   "aliases": [
-   "voodoo 5",
-   "voodoo5 5500",
-   "3dfx voodoo5"
+   "Mystique"
   ],
   "sub_kind": "3D accelerators (1990s)",
   "depth": "mid"
+ },
+ {
+  "name": "S3 ViRGE",
+  "aliases": [
+   "ViRGE",
+   "S3 Virge"
+  ],
+  "sub_kind": "3D accelerators (1990s)",
+  "depth": "mid"
+ },
+ {
+  "name": "PowerVR",
+  "aliases": [
+   "PowerVR PCX",
+   "Imagination PowerVR"
+  ],
+  "sub_kind": "3D accelerators (1990s)",
+  "depth": "mid"
+ },
+ {
+  "name": "Rendition Verite",
+  "aliases": [
+   "Verite",
+   "Vérité",
+   "Verite V1000"
+  ],
+  "sub_kind": "3D accelerators (1990s)",
+  "depth": "deep"
  },
  {
   "name": "Permedia",
   "aliases": [
-   "3dlabs permedia",
-   "permedia 2"
-  ],
-  "sub_kind": "3D accelerators (1990s)",
-  "depth": "deep"
- },
- {
-  "name": "NVIDIA NV1",
-  "aliases": [
-   "nv1",
-   "nvidia nv1"
-  ],
-  "sub_kind": "3D accelerators (1990s)",
-  "depth": "deep"
- },
- {
-  "name": "S3 Savage",
-  "aliases": [
-   "savage3d",
-   "savage4",
-   "s3 savage4"
+   "3Dlabs Permedia",
+   "Permedia 2"
   ],
   "sub_kind": "3D accelerators (1990s)",
   "depth": "deep"
@@ -717,45 +462,27 @@
  {
   "name": "PowerVR Kyro",
   "aliases": [
-   "kyro",
-   "kyro ii",
-   "st lab kyro"
+   "Kyro",
+   "Kyro II"
   ],
   "sub_kind": "3D accelerators (1990s)",
   "depth": "deep"
  },
  {
-  "name": "Voodoo Rush",
+  "name": "Matrox G200",
   "aliases": [
-   "3dfx voodoo rush",
-   "voodoo rush"
+   "G200",
+   "Matrox G400"
   ],
   "sub_kind": "3D accelerators (1990s)",
   "depth": "deep"
  },
  {
-  "name": "Number Nine Imagine 128",
+  "name": "S3 Savage",
   "aliases": [
-   "imagine 128",
-   "number nine"
-  ],
-  "sub_kind": "3D accelerators (1990s)",
-  "depth": "deep"
- },
- {
-  "name": "PowerVR PCX1",
-  "aliases": [
-   "pcx1",
-   "powervr pcx"
-  ],
-  "sub_kind": "3D accelerators (1990s)",
-  "depth": "deep"
- },
- {
-  "name": "Matrox Parhelia",
-  "aliases": [
-   "parhelia",
-   "parhelia-512"
+   "Savage3D",
+   "Savage4",
+   "S3 Savage4"
   ],
   "sub_kind": "3D accelerators (1990s)",
   "depth": "deep"
@@ -763,8 +490,8 @@
  {
   "name": "VGA",
   "aliases": [
-   "video graphics array",
-   "vga adapter"
+   "Video Graphics Array",
+   "IBM VGA"
   ],
   "sub_kind": "PC display adapters",
   "depth": "common"
@@ -772,8 +499,8 @@
  {
   "name": "CGA",
   "aliases": [
-   "color graphics adapter",
-   "colour graphics adapter"
+   "Color Graphics Adapter",
+   "IBM CGA"
   ],
   "sub_kind": "PC display adapters",
   "depth": "common"
@@ -781,7 +508,8 @@
  {
   "name": "EGA",
   "aliases": [
-   "enhanced graphics adapter"
+   "Enhanced Graphics Adapter",
+   "IBM EGA"
   ],
   "sub_kind": "PC display adapters",
   "depth": "common"
@@ -789,35 +517,17 @@
  {
   "name": "MDA",
   "aliases": [
-   "monochrome display adapter"
+   "Monochrome Display Adapter",
+   "IBM MDA"
   ],
   "sub_kind": "PC display adapters",
-  "depth": "mid"
+  "depth": "common"
  },
  {
   "name": "Hercules",
   "aliases": [
-   "hercules graphics card",
-   "hgc"
-  ],
-  "sub_kind": "PC display adapters",
-  "depth": "mid"
- },
- {
-  "name": "IBM 8514/A",
-  "aliases": [
-   "8514/a",
-   "ibm 8514",
-   "8514a"
-  ],
-  "sub_kind": "PC display adapters",
-  "depth": "deep"
- },
- {
-  "name": "XGA",
-  "aliases": [
-   "extended graphics array",
-   "ibm xga"
+   "Hercules Graphics Card",
+   "HGC"
   ],
   "sub_kind": "PC display adapters",
   "depth": "mid"
@@ -825,17 +535,29 @@
  {
   "name": "S3 Trio64",
   "aliases": [
-   "trio64",
-   "s3 trio 64"
+   "Trio64",
+   "S3 Trio",
+   "Trio32"
   ],
   "sub_kind": "PC display adapters",
   "depth": "mid"
  },
  {
+  "name": "IBM 8514/A",
+  "aliases": [
+   "8514/A",
+   "8514A",
+   "IBM 8514"
+  ],
+  "sub_kind": "PC display adapters",
+  "depth": "deep"
+ },
+ {
   "name": "Cirrus Logic GD5446",
   "aliases": [
-   "gd5446",
-   "cirrus gd5446"
+   "GD5446",
+   "Cirrus GD5446",
+   "Cirrus Logic"
   ],
   "sub_kind": "PC display adapters",
   "depth": "deep"
@@ -843,80 +565,17 @@
  {
   "name": "Tseng ET4000",
   "aliases": [
-   "et4000",
-   "tseng labs et4000"
+   "ET4000",
+   "Tseng Labs ET4000"
   ],
   "sub_kind": "PC display adapters",
   "depth": "deep"
  },
  {
-  "name": "MCGA",
+  "name": "IBM Professional Graphics Controller",
   "aliases": [
-   "multi-color graphics array",
-   "multicolor graphics array"
-  ],
-  "sub_kind": "PC display adapters",
-  "depth": "deep"
- },
- {
-  "name": "Professional Graphics Controller",
-  "aliases": [
-   "ibm pgc",
-   "pgc"
-  ],
-  "sub_kind": "PC display adapters",
-  "depth": "deep"
- },
- {
-  "name": "Plantronics Colorplus",
-  "aliases": [
-   "colorplus",
-   "plantronics colour plus"
-  ],
-  "sub_kind": "PC display adapters",
-  "depth": "deep"
- },
- {
-  "name": "Tandy Graphics Adapter",
-  "aliases": [
-   "tga tandy",
-   "tandy 1000 graphics"
-  ],
-  "sub_kind": "PC display adapters",
-  "depth": "deep"
- },
- {
-  "name": "Paradise PVGA1A",
-  "aliases": [
-   "pvga1a",
-   "western digital paradise"
-  ],
-  "sub_kind": "PC display adapters",
-  "depth": "deep"
- },
- {
-  "name": "Trident TVGA9000",
-  "aliases": [
-   "tvga9000",
-   "trident tvga"
-  ],
-  "sub_kind": "PC display adapters",
-  "depth": "deep"
- },
- {
-  "name": "S3 86C911",
-  "aliases": [
-   "86c911",
-   "s3 911"
-  ],
-  "sub_kind": "PC display adapters",
-  "depth": "deep"
- },
- {
-  "name": "Tseng ET4000/W32",
-  "aliases": [
-   "et4000w32",
-   "et4000/w32i"
+   "PGC",
+   "Professional Graphics Controller"
   ],
   "sub_kind": "PC display adapters",
   "depth": "deep"
@@ -924,384 +583,211 @@
  {
   "name": "Adreno",
   "aliases": [
-   "qualcomm adreno",
-   "adreno gpu"
+   "Qualcomm Adreno"
   ],
-  "sub_kind": "integrated and mobile GPUs",
+  "sub_kind": "Integrated and mobile GPUs",
   "depth": "common"
  },
  {
   "name": "Mali",
   "aliases": [
-   "arm mali",
-   "mali gpu"
+   "ARM Mali",
+   "Arm Mali"
   ],
-  "sub_kind": "integrated and mobile GPUs",
+  "sub_kind": "Integrated and mobile GPUs",
+  "depth": "common"
+ },
+ {
+  "name": "Apple M-series GPU",
+  "aliases": [
+   "Apple M1 GPU",
+   "M1 GPU",
+   "Apple Silicon GPU",
+   "M2 GPU"
+  ],
+  "sub_kind": "Integrated and mobile GPUs",
   "depth": "mid"
  },
  {
   "name": "VideoCore",
   "aliases": [
-   "broadcom videocore",
-   "videocore iv"
+   "Broadcom VideoCore",
+   "VideoCore IV"
   ],
-  "sub_kind": "integrated and mobile GPUs",
+  "sub_kind": "Integrated and mobile GPUs",
   "depth": "mid"
  },
  {
   "name": "Tegra",
   "aliases": [
-   "nvidia tegra",
-   "tegra x1"
+   "NVIDIA Tegra"
   ],
-  "sub_kind": "integrated and mobile GPUs",
+  "sub_kind": "Integrated and mobile GPUs",
   "depth": "mid"
  },
  {
   "name": "PowerVR SGX",
   "aliases": [
-   "sgx",
-   "powervr sgx540",
-   "sgx530"
+   "SGX",
+   "PowerVR SGX 543"
   ],
-  "sub_kind": "integrated and mobile GPUs",
-  "depth": "mid"
+  "sub_kind": "Integrated and mobile GPUs",
+  "depth": "deep"
  },
  {
-  "name": "Apple M1 GPU",
+  "name": "Apple AGX",
   "aliases": [
-   "apple m-series gpu",
-   "apple silicon gpu",
-   "apple gpu"
+   "AGX",
+   "Apple AGX GPU"
   ],
-  "sub_kind": "integrated and mobile GPUs",
-  "depth": "mid"
- },
- {
-  "name": "AMD APU graphics",
-  "aliases": [
-   "apu graphics",
-   "radeon graphics apu"
-  ],
-  "sub_kind": "integrated and mobile GPUs",
-  "depth": "mid"
+  "sub_kind": "Integrated and mobile GPUs",
+  "depth": "deep"
  },
  {
   "name": "Immortalis",
   "aliases": [
-   "arm immortalis",
-   "immortalis-g715"
+   "Arm Immortalis",
+   "Immortalis-G715"
   ],
-  "sub_kind": "integrated and mobile GPUs",
+  "sub_kind": "Integrated and mobile GPUs",
   "depth": "deep"
  },
  {
-  "name": "Vivante",
+  "name": "Vivante GC",
   "aliases": [
-   "vivante gc",
-   "vivante gpu",
-   "gc2000"
+   "Vivante",
+   "Vivante GC7000"
   ],
-  "sub_kind": "integrated and mobile GPUs",
-  "depth": "deep"
- },
- {
-  "name": "Samsung Xclipse",
-  "aliases": [
-   "xclipse",
-   "xclipse 920"
-  ],
-  "sub_kind": "integrated and mobile GPUs",
-  "depth": "deep"
- },
- {
-  "name": "Mali-400",
-  "aliases": [
-   "mali 400",
-   "mali-400 mp"
-  ],
-  "sub_kind": "integrated and mobile GPUs",
-  "depth": "deep"
- },
- {
-  "name": "Tegra K1",
-  "aliases": [
-   "tegra k1",
-   "nvidia k1"
-  ],
-  "sub_kind": "integrated and mobile GPUs",
-  "depth": "deep"
- },
- {
-  "name": "Radeon 780M",
-  "aliases": [
-   "780m",
-   "amd 780m"
-  ],
-  "sub_kind": "integrated and mobile GPUs",
-  "depth": "deep"
- },
- {
-  "name": "VideoCore VI",
-  "aliases": [
-   "videocore 6",
-   "videocore vi"
-  ],
-  "sub_kind": "integrated and mobile GPUs",
-  "depth": "deep"
- },
- {
-  "name": "Mali-G78",
-  "aliases": [
-   "mali g78",
-   "g78"
-  ],
-  "sub_kind": "integrated and mobile GPUs",
+  "sub_kind": "Integrated and mobile GPUs",
   "depth": "deep"
  },
  {
   "name": "Matrox Millennium",
   "aliases": [
-   "millennium",
-   "matrox millennium ii"
+   "Millennium",
+   "Matrox Millenium"
   ],
-  "sub_kind": "workstation and legacy",
+  "sub_kind": "Workstation and legacy",
   "depth": "common"
+ },
+ {
+  "name": "Matrox Parhelia",
+  "aliases": [
+   "Parhelia"
+  ],
+  "sub_kind": "Workstation and legacy",
+  "depth": "mid"
  },
  {
   "name": "SGI InfiniteReality",
   "aliases": [
-   "infinitereality",
-   "sgi infinite reality",
-   "infinitereality2"
+   "InfiniteReality",
+   "SGI IR"
   ],
-  "sub_kind": "workstation and legacy",
+  "sub_kind": "Workstation and legacy",
   "depth": "deep"
  },
  {
   "name": "Sun Creator3D",
   "aliases": [
-   "creator3d",
-   "sun creator 3d",
-   "ffb"
+   "Creator3D",
+   "Sun Creator 3D"
   ],
-  "sub_kind": "workstation and legacy",
+  "sub_kind": "Workstation and legacy",
   "depth": "deep"
  },
  {
   "name": "3Dlabs Wildcat",
   "aliases": [
-   "wildcat",
-   "3dlabs wildcat ii"
+   "Wildcat",
+   "Intense3D Wildcat"
   ],
-  "sub_kind": "workstation and legacy",
-  "depth": "mid"
- },
- {
-  "name": "Matrox G200",
-  "aliases": [
-   "g200",
-   "matrox g200"
-  ],
-  "sub_kind": "workstation and legacy",
-  "depth": "mid"
- },
- {
-  "name": "Matrox G400",
-  "aliases": [
-   "g400",
-   "matrox g400"
-  ],
-  "sub_kind": "workstation and legacy",
-  "depth": "mid"
+  "sub_kind": "Workstation and legacy",
+  "depth": "deep"
  },
  {
   "name": "SGI RealityEngine",
   "aliases": [
-   "realityengine",
-   "reality engine"
+   "RealityEngine",
+   "Reality Engine"
   ],
-  "sub_kind": "workstation and legacy",
-  "depth": "deep"
- },
- {
-  "name": "SGI IMPACT",
-  "aliases": [
-   "sgi impact graphics",
-   "maximum impact"
-  ],
-  "sub_kind": "workstation and legacy",
-  "depth": "deep"
- },
- {
-  "name": "SGI VPro",
-  "aliases": [
-   "vpro",
-   "sgi vpro graphics"
-  ],
-  "sub_kind": "workstation and legacy",
-  "depth": "deep"
- },
- {
-  "name": "Sun Elite3D",
-  "aliases": [
-   "elite3d",
-   "sun elite 3d"
-  ],
-  "sub_kind": "workstation and legacy",
-  "depth": "deep"
- },
- {
-  "name": "Sun XVR-1000",
-  "aliases": [
-   "xvr-1000",
-   "xvr1000"
-  ],
-  "sub_kind": "workstation and legacy",
-  "depth": "deep"
- },
- {
-  "name": "IBM GXT",
-  "aliases": [
-   "gxt4500",
-   "gxt6500",
-   "ibm gxt series"
-  ],
-  "sub_kind": "workstation and legacy",
+  "sub_kind": "Workstation and legacy",
   "depth": "deep"
  },
  {
   "name": "3Dlabs GLINT",
   "aliases": [
-   "glint",
-   "glint 300sx"
+   "GLINT",
+   "Glint"
   ],
-  "sub_kind": "workstation and legacy",
+  "sub_kind": "Workstation and legacy",
   "depth": "deep"
- },
- {
-  "name": "3Dlabs Oxygen",
-  "aliases": [
-   "oxygen gvx1",
-   "oxygen vx1"
-  ],
-  "sub_kind": "workstation and legacy",
-  "depth": "deep"
- },
- {
-  "name": "VMware SVGA II",
-  "aliases": [
-   "svga ii",
-   "vmware svga",
-   "vmwgfx svga"
-  ],
-  "sub_kind": "virtual GPUs",
-  "depth": "mid"
  },
  {
   "name": "virtio-gpu",
   "aliases": [
    "virtio gpu",
+   "VirtIO GPU",
    "virtio-vga"
   ],
-  "sub_kind": "virtual GPUs",
+  "sub_kind": "Virtual GPUs",
   "depth": "mid"
- },
- {
-  "name": "QXL",
-  "aliases": [
-   "qxl vga",
-   "spice qxl",
-   "qxl paravirtual"
-  ],
-  "sub_kind": "virtual GPUs",
-  "depth": "mid"
- },
- {
-  "name": "Bochs VBE adapter",
-  "aliases": [
-   "bochs vbe",
-   "bochs vga",
-   "bochs display"
-  ],
-  "sub_kind": "virtual GPUs",
-  "depth": "deep"
  },
  {
   "name": "NVIDIA vGPU",
   "aliases": [
-   "nvidia grid",
-   "grid vgpu",
-   "vgpu"
+   "vGPU",
+   "GRID vGPU"
   ],
-  "sub_kind": "virtual GPUs",
+  "sub_kind": "Virtual GPUs",
   "depth": "mid"
  },
  {
   "name": "Microsoft Basic Display Adapter",
   "aliases": [
-   "basic display adapter",
-   "microsoft basic display"
+   "Basic Display Adapter",
+   "Microsoft Basic Display Driver"
   ],
-  "sub_kind": "virtual GPUs",
+  "sub_kind": "Virtual GPUs",
   "depth": "mid"
  },
  {
-  "name": "Intel GVT-g",
+  "name": "VMware SVGA II",
   "aliases": [
-   "gvt-g",
-   "kvmgt"
+   "VMware SVGA",
+   "SVGA II",
+   "vmwgfx"
   ],
-  "sub_kind": "virtual GPUs",
+  "sub_kind": "Virtual GPUs",
   "depth": "deep"
  },
  {
-  "name": "AMD MxGPU",
+  "name": "QXL",
   "aliases": [
-   "mxgpu",
-   "amd mxgpu sriov"
+   "QXL GPU",
+   "qxl-vga",
+   "SPICE QXL"
   ],
-  "sub_kind": "virtual GPUs",
+  "sub_kind": "Virtual GPUs",
   "depth": "deep"
  },
  {
-  "name": "QEMU Cirrus VGA",
+  "name": "Bochs VBE adapter",
   "aliases": [
-   "cirrus vga",
-   "qemu cirrus",
-   "cirrus-vga"
+   "Bochs VBE",
+   "Bochs display adapter",
+   "bochs-vga"
   ],
-  "sub_kind": "virtual GPUs",
+  "sub_kind": "Virtual GPUs",
   "depth": "deep"
  },
  {
-  "name": "Hyper-V Synthetic Video",
+  "name": "VMSVGA",
   "aliases": [
-   "hyper-v video",
-   "hyperv synthetic video",
-   "hyperv_fb"
+   "VirtualBox VMSVGA",
+   "VBoxSVGA"
   ],
-  "sub_kind": "virtual GPUs",
-  "depth": "deep"
- },
- {
-  "name": "VirtualBox VBoxSVGA",
-  "aliases": [
-   "vboxsvga",
-   "vboxvga",
-   "virtualbox svga"
-  ],
-  "sub_kind": "virtual GPUs",
-  "depth": "deep"
- },
- {
-  "name": "QEMU stdvga",
-  "aliases": [
-   "std vga",
-   "qemu standard vga",
-   "stdvga"
-  ],
-  "sub_kind": "virtual GPUs",
+  "sub_kind": "Virtual GPUs",
   "depth": "deep"
  }
 ]

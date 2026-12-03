@@ -1,24 +1,84 @@
 [
  {
-  "name": "Siemens NX",
-  "aliases": [
-   "Unigraphics"
-  ],
-  "tier": "Null pointer exception"
+  "name": "Onshape",
+  "aliases": [],
+  "tier": "Memory leak"
  },
  {
-  "name": "Digital Project",
+  "name": "VariCAD",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Sweet Home 3D",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "NI Multisim",
   "aliases": [
-   "Gehry Technologies Digital Project"
+   "Multisim"
   ],
   "tier": "Race condition"
  },
  {
-  "name": "MEDUSA4",
+  "name": "MicroStation",
   "aliases": [
-   "Medusa"
+   "Bentley MicroStation"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "FORAN",
+  "aliases": [
+   "FORAN System"
   ],
   "tier": "Heisenbug"
+ },
+ {
+  "name": "Cobalt",
+  "aliases": [
+   "Ashlar-Vellum Cobalt"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CADAM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DesignSpark PCB",
+  "aliases": [
+   "PCB"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ArchiCAD",
+  "aliases": [
+   "Graphisoft ArchiCAD"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "LibreCAD",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CR-5000",
+  "aliases": [
+   "Zuken CR-5000"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Form-Z",
+  "aliases": [
+   "form•Z"
+  ],
+  "tier": "Race condition"
  },
  {
   "name": "Autotrax",
@@ -26,36 +86,9 @@
   "tier": "Heisenbug"
  },
  {
-  "name": "CADKEY",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "ColorCAM",
+  "name": "PowerCADD",
   "aliases": [],
   "tier": "Heisenbug"
- },
- {
-  "name": "C3D Toolkit",
-  "aliases": [
-   "C3D",
-   "Russian Geometric Kernel",
-   "RGK"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "Cimatron",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Autodesk 123D",
-  "aliases": [
-   "123D",
-   "123D Design"
-  ],
-  "tier": "Race condition"
  },
  {
   "name": "Pulsonix",
@@ -63,60 +96,26 @@
   "tier": "Race condition"
  },
  {
-  "name": "ArtiosCAD",
+  "name": "VisualARQ",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "Cobalt",
+  "name": "CATIA",
   "aliases": [
-   "Cobalt (CAD program)"
+   "Catia V5",
+   "Computer Aided Three-dimensional Interactive Application"
   ],
-  "tier": "Heisenbug"
+  "tier": "Null pointer exception"
  },
  {
-  "name": "KeyCreator",
+  "name": "SolveSpace",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "AutoCAD Architecture",
+  "name": "CADKEY",
   "aliases": [],
   "tier": "Race condition"
- },
- {
-  "name": "IRONCAD",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "SolidThinking",
-  "aliases": [
-   "Altair Inspire",
-   "Altair SolidThinking"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "CADAM",
-  "aliases": [
-   "Computer-graphics Augmented Design and Manufacturing"
-  ],
-  "tier": "Heisenbug"
- },
- {
-  "name": "DataCAD",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "TurboCAD",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "WorkNC",
-  "aliases": [],
-  "tier": "Heisenbug"
  }
 ]

@@ -7,3 +7,12 @@ stderr: usage: 6871 in, 1151 out
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py cad-software score  [0s, exit 0]
 cad-software: precision 100% (20/20), tier ok 19/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py cad-software sample  [0s, exit 0]
+cad-software: sampled 20 of 128 unconfirmed answers -> scripts/bank/mined/cad-software/sample.json
+
+--- haiku call, 8s, exit 0, prompt 14544 chars, stdout 2495 chars
+ug."},"DesignSpark PCB":{"member":true,"tier_ok":true,"why":"Free PCB design tool with its own article; race fits. The alias 'PCB' is generic and should be dropped."},"ArchiCAD":{"member":true,"tier_ok":false,"why":"A valid BIM CAD program, but the scope lists it as leak, not a memory-leak-level tier; the proposed tier is off. Actually leak is the tier name, so it matches the scope."},"LibreCAD":{"member":true,"tier_ok":true,"why":"Open-source 2D CAD; the scope lists it as leak."},"CR-5000":{"member":true,"tier_ok":true,"why":"Zuken PCB design suite in the EDA category; obscure, so heisenbug is plausible."},"Form-Z":{"member":true,"tier_ok":true,"why":"3D modeler used in architecture with a Wikipedia article; specialist, race fits."},"Autotrax":{"member":true,"tier_ok":true,"why":"Historical DOS PCB layout tool in the EDA category; obscure, heisenbug fits."},"PowerCADD":{"member":true,"tier_ok":true,"why":"Mac 2D CAD with a Wikipedia article; obscure, heisenbug fits."},"Pulsonix":{"member":true,"tier_ok":true,"why":"PCB design and schematic software in the CAD category; race fits."},"VisualARQ":{"member":true,"tier_ok":true,"why":"BIM plugin for Rhino sold as a separate product; race fits."},"CATIA":{"member":true,"tier_ok":true,"why":"Major CAD program; the scope lists it as npe."},"SolveSpace":{"member":true,"tier_ok":true,"why":"Parametric CAD; the scope lists it as race."},"CADKEY":{"member":true,"tier_ok":true,"why":"Real 3D CAD program in the CAD category; race fits."}}
+stderr: usage: 6976 in, 1129 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py cad-software score  [0s, exit 0]
+cad-software: precision 100% (20/20), tier ok 19/20
+
