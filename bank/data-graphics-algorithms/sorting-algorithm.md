@@ -83,3 +83,8 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - spaghetti sort
   note: Sorting in O(n) with a fistful of uncooked spaghetti and a table.
+
+## Inbox
+- natural merge sort (suggested: race)
+- postman sort (suggested: heisenbug)
+- bozosort (suggested: heisenbug)

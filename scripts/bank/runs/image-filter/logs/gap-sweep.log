@@ -1,0 +1,13 @@
+--- haiku call, 9s, exit 0, prompt 5002 chars, stdout 3635 chars
+er":"heisenbug","why":"Named colour-constancy white balance algorithm that transforms pixel colours."},
+{"guess":"CIELAB transform","member":true,"name":"CIELAB transform","tier":"heisenbug","why":"Named colour-space transform, in scope."},
+{"guess":"YCbCr transform","member":true,"name":"YCbCr transform","tier":"heisenbug","why":"Named colour-space transform, in scope."},
+{"guess":"Richardson-Lucy","member":true,"name":"Richardson-Lucy deconvolution","tier":"heisenbug","why":"Named deconvolution algorithm for image deblurring."},
+{"guess":"Kalman filter","member":false,"name":"Kalman filter","tier":"","why":"A state estimation filter, not an image filter."},
+{"guess":"Wavelet denoising","member":true,"name":"Wavelet denoising","tier":"race","why":"Named denoising method in image processing literature."},
+{"guess":"Despeckle","member":true,"name":"Despeckle","tier":"race","why":"Named noise-reduction filter in GIMP and ImageMagick."},
+{"guess":"Low-pass filter","member":true,"name":"Low-pass filter","tier":"npe","why":"Listed under frequency-domain filters in the spec."},
+{"guess":"Chromatic aberration","member":true,"name":"Chromatic aberration","tier":"leak","why":"Named photo effect in post-processing, channel-offset transform."},
+{"guess":"Cartoon","member":false,"name":"Cartoon","tier":"","why":"Generic look with no single named algorithm."},
+{"guess":"CRT scanlines","member":true,"name":"CRT scanlines","tier":"race","why":"Named shader effect simulating CRT displays."}]
+stderr: usage: 3359 in, 1519 out

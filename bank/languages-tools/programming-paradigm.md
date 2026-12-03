@@ -98,3 +98,8 @@ id: programming-paradigm · domain: languages-tools · status: approved
 
 ## Bit Flip
 - Choreographic programming
+
+## Inbox
+- concurrent programming (suggested: npe)
+- parallel programming (suggested: npe)
+- reflective programming (suggested: leak)

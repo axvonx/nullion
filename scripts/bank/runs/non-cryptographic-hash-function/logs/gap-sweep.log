@@ -1,0 +1,5 @@
+--- haiku call, 3s, exit 0, prompt 3508 chars, stdout 565 chars
+[{"guess": "Internet checksum", "member": true, "name": "Internet checksum", "tier": "heisenbug", "why": "RFC 1071 one's-complement checksum used in IP/TCP/UDP headers; a named checksum function with fixed 16-bit output."},
+{"guess": "CRC-24", "member": true, "name": "CRC-24", "tier": "race", "why": "Named CRC variant (OpenPGP, RTCM) producing a 24-bit checksum, covered by the CRC family."},
+{"guess": "CRC-32K", "member": true, "name": "CRC-32K", "tier": "heisenbug", "why": "Koopman's CRC-32K polynomial, a published CRC-32 variant listed in CRC catalogues."}]
+stderr: usage: 2730 in, 260 out

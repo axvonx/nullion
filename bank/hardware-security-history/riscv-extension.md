@@ -90,3 +90,6 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 ## Bit Flip
 - Zimop
   note: May-Be-Operations: reserves safe no-op encodings for forward-compatible hints like CFI.
+
+## Inbox
+- I (suggested: npe)

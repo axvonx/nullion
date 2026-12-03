@@ -604,3 +604,8 @@ id: network-protocol · domain: os-systems · status: approved
 - NCP | NCP NetWare Core Protocol (suggested: leak)
 - X.25 PAD | X.25 Packet Assembler/Disassembler Protocol (suggested: leak)
 - SSH File Transfer (suggested: leak)
+- MPTCP (suggested: race)
+- WebSocket (suggested: npe)
+- RTSP (suggested: leak)
+- Token Ring (suggested: leak)
+- RIPng (suggested: race)

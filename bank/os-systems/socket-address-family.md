@@ -76,3 +76,7 @@ id: socket-address-family · domain: os-systems · status: approved
 
 ## Bit Flip
 - AF_QIPCRTR | qrtr | PF_QIPCRTR
+
+## Inbox
+- AF_MPLS (suggested: heisenbug)
+- AF_IB (suggested: heisenbug)

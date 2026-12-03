@@ -74,3 +74,4 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 ## Inbox
 - Jordan–Chevalley decomposition (suggested: heisenbug)
 - Sparse NMF (suggested: heisenbug)
+- QZ decomposition (suggested: heisenbug)

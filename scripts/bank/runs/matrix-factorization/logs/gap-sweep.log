@@ -1,0 +1,3 @@
+--- haiku call, 2s, exit 0, prompt 4221 chars, stdout 250 chars
+[{"guess": "QZ decomposition", "member": true, "name": "QZ decomposition", "tier": "heisenbug", "why": "The generalized Schur decomposition of a matrix pair, a named factorization in Golub & Van Loan and LAPACK docs, but known to very few players."}]
+stderr: usage: 2885 in, 101 out

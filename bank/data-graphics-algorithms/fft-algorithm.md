@@ -70,3 +70,6 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - Cyclotomic fast Fourier transform
+
+## Inbox
+- Schönhage-Strassen (suggested: npe)

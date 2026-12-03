@@ -79,3 +79,8 @@ id: chatbot · domain: everyday-computing · status: approved
 - Julia (suggested: heisenbug)
 - Nina (suggested: heisenbug)
 - Einstein Bots (suggested: race)
+- My AI (suggested: race)
+- Bard (suggested: npe)
+- YouChat (suggested: heisenbug)
+- Sydney (suggested: leak)
+- Agentforce (suggested: heisenbug)

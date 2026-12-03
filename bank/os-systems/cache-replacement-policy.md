@@ -71,3 +71,6 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 
 ## Bit Flip
 - LeCaR
+
+## Inbox
+- LIFO (suggested: leak)

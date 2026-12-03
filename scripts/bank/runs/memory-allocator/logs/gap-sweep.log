@@ -1,0 +1,3 @@
+--- haiku call, 4s, exit 0, prompt 3710 chars, stdout 300 chars
+[{"guess": "PostgreSQL memory contexts", "member": true, "name": "PostgreSQL memory contexts", "tier": "race", "why": "PostgreSQL's MemoryContext system (AllocSet, Generation and Slab contexts, reached via palloc) is a documented region/arena-style allocator written in C, comparable to APR pools."}]
+stderr: usage: 2778 in, 361 out

@@ -78,3 +78,7 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 
 ## Inbox
 - Multiple sequence alignment (suggested: leak)
+- Longest palindromic substring (suggested: leak)
+- Binomial coefficient (suggested: race)
+- Shortest path in a DAG (suggested: race)
+- Seam carving (suggested: heisenbug)

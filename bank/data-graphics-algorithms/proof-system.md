@@ -96,3 +96,7 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - Cirquent calculus
+
+## Inbox
+- Paramodulation (suggested: race)
+- Homotopy type theory (suggested: leak)

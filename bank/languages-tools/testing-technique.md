@@ -126,3 +126,11 @@ id: testing-technique · domain: languages-tools · status: approved
 
 ## Bit Flip
 - X-machine testing | stream X-machine testing | Stream X-Machine
+
+## Inbox
+- Function coverage (suggested: leak)
+- Loop coverage (suggested: race)
+- Edge coverage (suggested: leak)
+- Alpha testing (suggested: npe)
+- Dogfooding (suggested: leak)
+- Static testing (suggested: npe)

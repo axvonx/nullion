@@ -83,3 +83,12 @@ id: design-principle · domain: languages-tools · status: approved
 
 ## Bit Flip
 - Uniform access principle
+
+## Inbox
+- Composition over inheritance (suggested: leak)
+- Unix philosophy (suggested: leak)
+- Inversion of control (suggested: leak)
+- Hyrum's law (suggested: race)
+- Rule of least surprise (suggested: leak)
+- Secure by design (suggested: race)
+- Principle of least authority (suggested: race)

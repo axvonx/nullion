@@ -1,0 +1,5 @@
+--- haiku call, 2s, exit 0, prompt 4066 chars, stdout 458 chars
+[{"guess": "function_graph tracer", "member": true, "name": "function_graph tracer", "tier": "race", "why": "ftrace's function_graph tracer is explicitly listed in the scope's tracing and instrumenting sub-kinds."},
+{"guess": "dotMemory", "member": true, "name": "dotMemory", "tier": "leak", "why": "JetBrains' .NET memory profiler."},
+{"guess": "dotTrace", "member": true, "name": "dotTrace", "tier": "leak", "why": "JetBrains' .NET performance profiler."}]
+stderr: usage: 2907 in, 199 out

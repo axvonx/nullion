@@ -76,3 +76,6 @@ id: hypervisor · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Denali
+
+## Inbox
+- KQEMU (suggested: heisenbug)

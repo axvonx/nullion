@@ -84,3 +84,14 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Elwro 800 Junior | elwro800
+
+## Inbox
+- Apple IIc (suggested: leak)
+- Atari 130XE (suggested: leak)
+- Amstrad PCW (suggested: leak)
+- NEC PC-9801 (suggested: race)
+- FM Towns (suggested: race)
+- Amiga 2000 (suggested: race)
+- Atari Mega ST (suggested: race)
+- Acorn Archimedes A3000 (suggested: race)
+- Amstrad PC1512 (suggested: race)

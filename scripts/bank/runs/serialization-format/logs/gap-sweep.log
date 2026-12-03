@@ -1,0 +1,12 @@
+--- haiku call, 8s, exit 0, prompt 4025 chars, stdout 3189 chars
+e":"JSON-RPC","tier":"","why":"A remote procedure call protocol that uses JSON, not a serialization format itself."},
+{"guess":"Atom","member":false,"name":"Atom","tier":"","why":"A syndication feed format, an XML application rather than a general serialization format."},
+{"guess":"RSS","member":false,"name":"RSS","tier":"","why":"A syndication feed format, an XML application rather than a general serialization format."},
+{"guess":"KML","member":false,"name":"KML","tier":"","why":"A domain-specific XML geospatial markup, not a general serialization format."},
+{"guess":"GPX","member":false,"name":"GPX","tier":"","why":"A domain-specific XML schema for GPS data, not a general serialization format."},
+{"guess":"Microdata","member":false,"name":"Microdata","tier":"","why":"An HTML annotation mechanism for embedding metadata, not a standalone serialization format."},
+{"guess":"EDI","member":true,"name":"EDI","tier":"race","why":"Electronic Data Interchange, a named standard family for encoding structured business documents for transport."},
+{"guess":"EDIFACT","member":true,"name":"EDIFACT","tier":"race","why":"UN/EDIFACT is a named international standard for encoding structured business data for interchange."},
+{"guess":"FIX","member":true,"name":"FIX","tier":"race","why":"Financial Information eXchange has a tag-value wire encoding for structured trading messages."},
+{"guess":"MQTT","member":false,"name":"MQTT","tier":"","why":"A messaging protocol, not a serialization format."}]
+stderr: usage: 2896 in, 1260 out

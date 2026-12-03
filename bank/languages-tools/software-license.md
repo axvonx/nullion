@@ -535,3 +535,4 @@ id: software-license · domain: languages-tools · status: approved
 - Creative Commons Attribution-ShareAlike 3.0 IGO (suggested: heisenbug)
 - Creative Commons Share Alike 1.0 Generic (suggested: heisenbug)
 - CERN Open Hardware Licence Version 2 (suggested: race)
+- Commons Clause (suggested: race)

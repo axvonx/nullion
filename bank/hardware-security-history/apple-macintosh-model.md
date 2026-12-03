@@ -84,3 +84,5 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 
 ## Inbox
 - Power Mac G4 (suggested: npe)
+- Power Macintosh 5200 (suggested: heisenbug)
+- Twentieth Anniversary Macintosh (suggested: race)

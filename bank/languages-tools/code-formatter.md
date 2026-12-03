@@ -169,3 +169,4 @@ id: code-formatter · domain: languages-tools · status: approved
 - terraform fmt (suggested: heisenbug)
 - phpcbf (suggested: heisenbug)
 - pug-beautify (suggested: heisenbug)
+- jq (suggested: race)

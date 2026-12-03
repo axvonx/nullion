@@ -76,3 +76,6 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 
 ## Bit Flip
 - additive quantization
+
+## Inbox
+- GNAT (suggested: heisenbug)

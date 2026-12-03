@@ -88,3 +88,11 @@ id: software-metric · domain: languages-tools · status: approved
 
 ## Bit Flip
 - DSQI | design structure quality index
+
+## Inbox
+- statement coverage (suggested: npe)
+- function coverage (suggested: leak)
+- error rate (suggested: npe)
+- requests per second (suggested: leak)
+- burndown (suggested: leak)
+- burnup chart (suggested: race)

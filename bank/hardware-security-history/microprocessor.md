@@ -107,3 +107,11 @@ id: microprocessor · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - LR35902
+
+## Inbox
+- Ricoh 2A03 (suggested: race)
+- iAPX 432 (suggested: leak)
+- Sandy Bridge (suggested: npe)
+- Bulldozer (suggested: npe)
+- Golden Cove (suggested: leak)
+- Firestorm (suggested: leak)

@@ -388,3 +388,4 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Remix (suggested: npe)
 - TanStack Start (suggested: leak)
 - Umi | umijs (suggested: leak)
+- Ikiwiki (suggested: heisenbug)

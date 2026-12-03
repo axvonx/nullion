@@ -59,3 +59,4 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Smooth Voronoi noise (suggested: race)
 - Wavelet turbulence (suggested: race)
 - Gradient noise (Gonzalez) (suggested: leak)
+- 1/f noise (suggested: race)

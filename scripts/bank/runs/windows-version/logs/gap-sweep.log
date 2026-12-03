@@ -1,0 +1,12 @@
+--- haiku call, 9s, exit 0, prompt 4136 chars, stdout 3098 chars
+eal named Windows Server-based NAS release line."},
+{"guess": "Windows IoT", "member": true, "name": "Windows IoT", "tier": "race", "why": "Real Microsoft embedded Windows brand (formerly Windows Embedded)."},
+{"guess": "Pocket PC", "member": true, "name": "Pocket PC", "tier": "race", "why": "Windows CE-based Pocket PC 2000/2002 platform software, the Windows Mobile predecessor."},
+{"guess": "Windows CE .NET", "member": true, "name": "Windows CE .NET", "tier": "heisenbug", "why": "Real name of Windows CE 4.x releases."},
+{"guess": "Windows 10 IoT Core", "member": true, "name": "Windows 10 IoT Core", "tier": "heisenbug", "why": "Real Windows 10 edition for small devices, named as a release."},
+{"guess": "Windows Embedded Industry", "member": true, "name": "Windows Embedded Industry", "tier": "heisenbug", "why": "Real embedded release, successor to Windows Embedded POSReady."},
+{"guess": "Windows Embedded Compact 2013", "member": true, "name": "Windows Embedded Compact 2013", "tier": "heisenbug", "why": "Real final Windows Embedded Compact release in 2013."},
+{"guess": "Windows Phone", "member": true, "name": "Windows Phone", "tier": "npe", "why": "Real Microsoft mobile OS line, listed in the scope."},
+{"guess": "Memphis", "member": true, "name": "Memphis", "tier": "heisenbug", "why": "Internal codename for Windows 98."},
+{"guess": "Vienna", "member": true, "name": "Vienna", "tier": "heisenbug", "why": "Codename for the project that became Windows 7, publicly named by press."}]
+stderr: usage: 3062 in, 1338 out

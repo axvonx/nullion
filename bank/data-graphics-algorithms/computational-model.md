@@ -199,3 +199,10 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - Wang B-machine
+
+## Inbox
+- Branching program (suggested: race)
+- Artificial neural network (suggested: npe)
+- Recurrent neural network (suggested: leak)
+- Fractran (suggested: race)
+- Mu-recursive functions (suggested: leak)

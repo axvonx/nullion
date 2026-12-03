@@ -88,3 +88,15 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 
 ## Bit Flip
 - PSE-36
+
+## Inbox
+- avx512_bf16 (suggested: race)
+- avx_vnni (suggested: race)
+- sse4a (suggested: leak)
+- fma4 (suggested: race)
+- gfni (suggested: race)
+- sha512 (suggested: heisenbug)
+- hypervisor (suggested: leak)
+- monitor (suggested: leak)
+- pcid (suggested: leak)
+- cx16 (suggested: leak)

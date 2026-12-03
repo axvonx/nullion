@@ -157,3 +157,6 @@ id: media-player · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - ocp | Open Cubic Player
+
+## Inbox
+- ffplay (suggested: race)

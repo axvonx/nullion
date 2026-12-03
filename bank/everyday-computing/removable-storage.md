@@ -105,3 +105,10 @@ id: removable-storage · domain: everyday-computing · status: approved
 ## Inbox
 - MD Data 2 (suggested: heisenbug)
 - Iomega Clik! (suggested: race)
+- DVD+R (suggested: leak)
+- BD-R (suggested: leak)
+- CD-ROM XA (suggested: heisenbug)
+- DIVX | DIVX disc (suggested: race)
+- Quick Disk (suggested: heisenbug)
+- Famicom Disk System disk (suggested: heisenbug)
+- Nintendo 64DD disk (suggested: heisenbug)

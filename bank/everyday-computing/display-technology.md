@@ -94,3 +94,8 @@ id: display-technology · domain: everyday-computing · status: approved
 - Blue phase LCD (suggested: heisenbug)
 - Liquid-crystal light valve (suggested: race)
 - Bistable LCD (suggested: heisenbug)
+- Mini-LED (suggested: npe)
+- Super AMOLED (suggested: npe)
+- LED-backlit LCD (suggested: leak)
+- Numitron (suggested: race)
+- Nipkow disk (suggested: heisenbug)

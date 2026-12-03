@@ -91,3 +91,6 @@ id: file-sharing · domain: everyday-computing · status: approved
 ## Inbox
 - Swarmcast (suggested: heisenbug)
 - Mainline DHT (suggested: race)
+- FlylinkDC++ (suggested: race)
+- FrostWire (suggested: leak)
+- Nicotine+ (suggested: race)

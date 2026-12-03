@@ -103,3 +103,6 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 
 ## Inbox
 - MAG (suggested: heisenbug)
+- GEA-1 (suggested: race)
+- GEA-2 (suggested: race)
+- DECT Standard Cipher (suggested: race)

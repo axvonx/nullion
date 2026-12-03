@@ -1,0 +1,3 @@
+--- haiku call, 6s, exit 0, prompt 4473 chars, stdout 530 chars
+[{"guess": "Square roots modulo a composite", "member": true, "name": "Square root modulo n problem (SQROOT)", "tier": "race", "why": "SQROOT is a named problem in the Handbook of Applied Cryptography, equivalent to factoring and the basis of Rabin encryption."}, {"guess": "Knapsack problem", "member": true, "name": "Knapsack problem", "tier": "race", "why": "The (subset-sum) knapsack problem is the hardness basis of knapsack cryptosystems such as Merkle-Hellman, and the scope's knapsack and subset-sum sub-kind covers it."}]
+stderr: usage: 3098 in, 779 out

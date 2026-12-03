@@ -87,3 +87,11 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 
 ## Bit Flip
 - Rankine
+
+## Inbox
+- Graphics Synthesizer (suggested: heisenbug)
+- Reality Coprocessor (suggested: heisenbug)
+- Cell Broadband Engine (suggested: heisenbug)
+- RDNA 3.5 (suggested: leak)
+- GCN 5 (suggested: heisenbug)
+- GCN 3 (suggested: heisenbug)

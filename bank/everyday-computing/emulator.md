@@ -105,3 +105,6 @@ id: emulator · domain: everyday-computing · status: approved
 ## Inbox
 - Cxbx-Reloaded (suggested: heisenbug)
 - Vita3K (suggested: heisenbug)
+- DOSBox-X (suggested: race)
+- Kronos (suggested: heisenbug)
+- FreeDO (suggested: heisenbug)

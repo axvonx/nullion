@@ -93,3 +93,6 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - PAC418
+
+## Inbox
+- Socket 615 (suggested: heisenbug)

@@ -69,3 +69,24 @@ id: windows-version · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Windows Embedded Automotive
+
+## Inbox
+- Windows 98 Second Edition (suggested: race)
+- Windows for Workgroups 3.11 (suggested: leak)
+- Windows/386 (suggested: heisenbug)
+- Windows/286 (suggested: heisenbug)
+- Windows 3.2 (suggested: heisenbug)
+- Windows for Workgroups 3.1 (suggested: race)
+- Windows RT (suggested: leak)
+- Windows Server 2003 R2 (suggested: race)
+- Windows NT Server (suggested: race)
+- Windows Storage Server (suggested: heisenbug)
+- Windows IoT (suggested: race)
+- Pocket PC (suggested: race)
+- Windows CE .NET (suggested: heisenbug)
+- Windows 10 IoT Core (suggested: heisenbug)
+- Windows Embedded Industry (suggested: heisenbug)
+- Windows Embedded Compact 2013 (suggested: heisenbug)
+- Windows Phone (suggested: npe)
+- Memphis (suggested: heisenbug)
+- Vienna (suggested: heisenbug)

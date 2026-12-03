@@ -1,0 +1,8 @@
+--- haiku call, 4s, exit 0, prompt 4596 chars, stdout 1276 chars
+[{"guess": "Two-tier architecture", "member": true, "name": "Two-tier architecture", "tier": "leak", "why": "A named layered/client-server variant (client plus database server) described in architecture literature."},
+{"guess": "Enterprise service bus", "member": true, "name": "Enterprise service bus", "tier": "leak", "why": "A well-known SOA integration architecture pattern from enterprise integration literature."},
+{"guess": "Data lakehouse", "member": true, "name": "Data lakehouse", "tier": "heisenbug", "why": "A named data architecture combining data lake and warehouse, described in the Lakehouse paper (CIDR 2021)."},
+{"guess": "Communicating sequential processes", "member": false, "name": "Communicating sequential processes", "tier": "", "why": "A formal process-calculus concurrency model, not an architectural pattern for system structure."},
+{"guess": "Primary-replica", "member": true, "name": "Primary-replica", "tier": "race", "why": "A named distributed-systems replication architecture (also master-slave, leader-follower) in the literature."},
+{"guess": "MapReduce", "member": false, "name": "MapReduce", "tier": "", "why": "A programming model and framework for batch processing, closer to a product/technique than a catalogued architectural style."}]
+stderr: usage: 2920 in, 451 out

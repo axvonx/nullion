@@ -97,3 +97,4 @@ id: image-file-format · domain: everyday-computing · status: approved
 
 ## Inbox
 - JBIG2 (suggested: race)
+- APNG (suggested: race)

@@ -77,3 +77,7 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Hangul 390 (suggested: heisenbug)
 - Bangla Phonetic (suggested: race)
 - SS 1452 (Swedish) | SI-1452 (suggested: heisenbug)
+- ABNT2 | Brazilian ABNT2 (suggested: race)
+- QZERTY (suggested: race)
+- Sebeolsik 390 (suggested: heisenbug)
+- Sebeolsik Final (suggested: heisenbug)

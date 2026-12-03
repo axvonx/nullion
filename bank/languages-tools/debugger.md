@@ -99,3 +99,6 @@ id: debugger · domain: languages-tools · status: approved
 
 ## Bit Flip
 - BugStalker
+
+## Inbox
+- Omniscient Debugger (suggested: heisenbug)

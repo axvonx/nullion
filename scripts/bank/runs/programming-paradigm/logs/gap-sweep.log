@@ -1,0 +1,6 @@
+--- haiku call, 4s, exit 0, prompt 4027 chars, stdout 1034 chars
+[{"guess": "concurrent programming", "member": true, "name": "concurrent programming", "tier": "npe", "why": "Concurrent programming is a widely named paradigm in textbooks (e.g. Van Roy and Haridi, Concepts, Techniques, and Models of Computer Programming), covering concurrent and message-passing models."},
+{"guess": "parallel programming", "member": true, "name": "parallel programming", "tier": "npe", "why": "Parallel programming is commonly listed as a programming paradigm in textbooks and reference works."},
+{"guess": "Petri net", "member": false, "name": "Petri net", "tier": "", "why": "A Petri net is a modelling formalism, not itself a named programming paradigm; the scope lists 'Petri-net-based' programming, so 'Petri net' as typed is the formalism rather than the style."},
+{"guess": "reflective programming", "member": true, "name": "reflective programming", "tier": "leak", "why": "Reflective programming is a named paradigm in the literature (Smith's 3-Lisp, Wikipedia's paradigm list), a metaprogramming style."}]
+stderr: usage: 2747 in, 384 out

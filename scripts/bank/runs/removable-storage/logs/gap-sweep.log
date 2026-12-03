@@ -1,0 +1,9 @@
+--- haiku call, 5s, exit 0, prompt 3133 chars, stdout 1241 chars
+[{"guess": "DVD+R", "member": true, "name": "DVD+R", "tier": "leak", "why": "A recordable DVD disc format from the DVD+RW Alliance, an optical disc format."},
+{"guess": "BD-R", "member": true, "name": "BD-R", "tier": "leak", "why": "Recordable Blu-ray Disc format, an optical disc."},
+{"guess": "CD-ROM XA", "member": true, "name": "CD-ROM XA", "tier": "heisenbug", "why": "CD-ROM eXtended Architecture is a CD disc format extension (Yellow Book), used by Photo CD and PlayStation."},
+{"guess": "DIVX disc", "member": true, "name": "DIVX", "tier": "race", "why": "Digital Video Express was a rental DVD-based optical disc format from Circuit City (1998)."},
+{"guess": "Quick Disk", "member": true, "name": "Quick Disk", "tier": "heisenbug", "why": "Mitsumi's 2.8-inch removable magnetic floppy-type disk format used in Famicom Disk System and some synths."},
+{"guess": "Famicom Disk System disk", "member": true, "name": "Famicom Disk System disk", "tier": "heisenbug", "why": "Nintendo's removable disk medium, based on Quick Disk, for the Famicom Disk System."},
+{"guess": "Nintendo 64DD disk", "member": true, "name": "Nintendo 64DD disk", "tier": "heisenbug", "why": "Removable magnetic disk medium for the Nintendo 64DD add-on drive."}]
+stderr: usage: 2669 in, 561 out

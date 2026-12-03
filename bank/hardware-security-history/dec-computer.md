@@ -67,3 +67,7 @@ id: dec-computer · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Jensen
+
+## Inbox
+- PDP-11/44 (suggested: race)
+- VAX-11/785 (suggested: race)

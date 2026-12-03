@@ -65,3 +65,5 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 
 ## Inbox
 - Bounding volume test tree (suggested: heisenbug)
+- R-tree (suggested: race)
+- PQP (Proximity Query Package) | PQP (suggested: heisenbug)

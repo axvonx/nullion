@@ -1,0 +1,3 @@
+--- haiku call, 3s, exit 0, prompt 3405 chars, stdout 665 chars
+[{"guess":"MAMEUI","member":false,"name":"MAMEUI","tier":"","why":"A Windows frontend/GUI for MAME, which is a frontend and out of scope."},{"guess":"DOSBox-X","member":true,"name":"DOSBox-X","tier":"race","why":"A DOSBox fork emulating IBM PC-compatible hardware, packaged by distributions and with a Wikipedia article."},{"guess":"Kronos","member":true,"name":"Kronos","tier":"heisenbug","why":"A Sega Saturn emulator (Yabause fork) packaged by some distributions and documented on Wikipedia's Yabause coverage."},{"guess":"FreeDO","member":true,"name":"FreeDO","tier":"heisenbug","why":"A 3DO Interactive Multiplayer console emulator with a Wikipedia article."}]
+stderr: usage: 2700 in, 304 out

@@ -86,3 +86,5 @@ id: template-engine · domain: languages-tools · status: approved
 
 ## Inbox
 - Tornado templates (suggested: race)
+- Emblem.js (suggested: heisenbug)
+- Stencil (suggested: race)

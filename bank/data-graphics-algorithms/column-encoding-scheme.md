@@ -62,3 +62,6 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 
 ## Bit Flip
 - pseudodecimal encoding
+
+## Inbox
+- Huffman coding (suggested: leak)

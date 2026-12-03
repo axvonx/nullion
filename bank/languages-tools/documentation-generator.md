@@ -87,3 +87,4 @@ id: documentation-generator · domain: languages-tools · status: approved
 
 ## Inbox
 - QuickBook (suggested: race)
+- Scalar (suggested: race)

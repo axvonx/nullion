@@ -93,3 +93,6 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 
 ## Bit Flip
 - net.ipv4.vs.sync_qlen_max | /proc/sys/net/ipv4/vs/sync_qlen_max
+
+## Inbox
+- kernel.ctrl-alt-del (suggested: race)

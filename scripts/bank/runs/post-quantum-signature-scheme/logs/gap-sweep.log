@@ -1,0 +1,3 @@
+--- haiku call, 6s, exit 0, prompt 2939 chars, stdout 403 chars
+[{"guess": "PRISM", "member": true, "name": "PRISM", "tier": "heisenbug", "why": "PRISM is a 2025 isogeny-based signature scheme using large prime degree isogenies, described in an IACR ePrint paper."}, {"guess": "Limbo", "member": true, "name": "Limbo", "tier": "heisenbug", "why": "Limbo is an MPC-in-the-head zero-knowledge proof system (CCS 2021) with a signature scheme, Limbo-Sign, built on it."}]
+stderr: usage: 2554 in, 494 out

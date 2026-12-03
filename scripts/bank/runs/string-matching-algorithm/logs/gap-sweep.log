@@ -1,0 +1,3 @@
+--- haiku call, 7s, exit 0, prompt 4019 chars, stdout 521 chars
+[{"guess": "Smith algorithm", "member": true, "name": "Smith algorithm", "tier": "heisenbug", "why": "Smith's string search combines the Boyer-Moore bad-character shift with the Quick Search shift, and it is listed in the Charras-Lecroq handbook of exact string matching."}, {"guess": "Simon's algorithm", "member": true, "name": "Simon algorithm", "tier": "heisenbug", "why": "Imre Simon's automaton-based exact string matching algorithm is in the Charras-Lecroq handbook, and it is not the quantum Simon's algorithm."}]
+stderr: usage: 2931 in, 809 out

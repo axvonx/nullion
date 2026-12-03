@@ -95,3 +95,4 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 
 ## Inbox
 - BLAKE2X (suggested: race)
+- SHA-512/224 (suggested: heisenbug)

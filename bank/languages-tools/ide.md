@@ -85,3 +85,6 @@ id: ide · domain: languages-tools · status: approved
 
 ## Bit Flip
 - juCi++ | jucipp
+
+## Inbox
+- Cursor (suggested: leak)

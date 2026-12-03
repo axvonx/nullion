@@ -83,3 +83,6 @@ id: parser-generator · domain: languages-tools · status: approved
 - Spirit Parser Framework | Boost Spirit (suggested: race)
 - TWS (suggested: heisenbug)
 - Eli (suggested: heisenbug)
+- Mouse (suggested: heisenbug)
+- Pegged (suggested: heisenbug)
+- SPARK (suggested: heisenbug)

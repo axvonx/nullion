@@ -56,3 +56,4 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Kaya Thomas (suggested: race)
 - Kelsey Hightower (suggested: leak)
 - Leilani Battle (suggested: race)
+- Christine Darden (suggested: leak)

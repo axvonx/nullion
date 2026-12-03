@@ -76,3 +76,5 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 
 ## Inbox
 - Cole-Gottlieb-Lewenstein (suggested: heisenbug)
+- Smith algorithm (suggested: heisenbug)
+- Simon algorithm | Simon's algorithm (suggested: heisenbug)

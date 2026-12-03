@@ -102,3 +102,8 @@ id: error-code · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Hagelbarger code
+
+## Inbox
+- CRC-16-CCITT (suggested: race)
+- CRC-12 (suggested: race)
+- CRC-32K (Koopman) | CRC-32K (suggested: heisenbug)

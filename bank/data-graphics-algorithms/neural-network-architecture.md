@@ -125,3 +125,5 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 
 ## Inbox
 - H3 (suggested: heisenbug)
+- Bidirectional RNN (suggested: leak)
+- Jordan network (suggested: heisenbug)

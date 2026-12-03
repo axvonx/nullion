@@ -100,3 +100,6 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 
 ## Bit Flip
 - Heterogeneous Element Processor | HEP
+
+## Inbox
+- IBM 7030 Stretch (suggested: leak)

@@ -102,3 +102,30 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - proof-number search | PNS
+
+## Inbox
+- breadth-first search (suggested: leak)
+- depth-first search (suggested: leak)
+- pushdown automaton (suggested: race)
+- expert system (suggested: leak)
+- fuzzy logic (suggested: leak)
+- Bayesian network (suggested: race)
+- hidden Markov model (suggested: race)
+- Markov decision process (suggested: race)
+- POMDP (partially observable Markov decision process) | POMDP (suggested: heisenbug)
+- wander behaviour (suggested: heisenbug)
+- neural network (suggested: npe)
+- genetic algorithm (suggested: npe)
+- AlphaZero (suggested: npe)
+- deep reinforcement learning (suggested: npe)
+- temporal difference learning (suggested: leak)
+- policy gradient (suggested: race)
+- actor-critic (suggested: race)
+- inverse reinforcement learning (suggested: race)
+- MuZero (suggested: race)
+- trust region policy optimization (suggested: heisenbug)
+- AlphaStar league training (suggested: heisenbug)
+- genetic programming (suggested: leak)
+- particle filter (suggested: heisenbug)
+- Kalman filter (suggested: heisenbug)
+- OpenAI Gym (suggested: heisenbug)

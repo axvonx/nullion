@@ -226,3 +226,4 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - DiffAC⁰ (suggested: heisenbug)
 - DisNP (suggested: race)
 - L/poly (suggested: race)
+- NQP (suggested: heisenbug)

@@ -103,3 +103,6 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 
 ## Inbox
 - MUM/mir (suggested: heisenbug)
+- Internet checksum (suggested: heisenbug)
+- CRC-24 (suggested: race)
+- CRC-32K (suggested: heisenbug)

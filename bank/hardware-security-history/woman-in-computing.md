@@ -92,3 +92,12 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 ## Inbox
 - Kathleen McNulty (suggested: heisenbug)
 - Frances Holberton (suggested: heisenbug)
+- Betty Holberton (suggested: leak)
+- Dorothy Vaughan (suggested: npe)
+- Klára Dán von Neumann (suggested: race)
+- Mary Kenneth Keller (suggested: race)
+- Lisa Su (suggested: leak)
+- Limor Fried (suggested: race)
+- Katie Bouman (suggested: leak)
+- Joanna Rutkowska (suggested: heisenbug)
+- Regina Barzilay (suggested: race)

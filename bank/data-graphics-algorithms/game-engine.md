@@ -191,3 +191,9 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 ## Inbox
 - Sim RPG Maker (suggested: race)
 - Future Pinball (suggested: race)
+- Spring (suggested: race)
+- Void Engine (suggested: race)
+- Disrupt Engine (suggested: race)
+- Zero Engine (suggested: heisenbug)
+- Z-machine (suggested: heisenbug)
+- Kirikiri (suggested: heisenbug)

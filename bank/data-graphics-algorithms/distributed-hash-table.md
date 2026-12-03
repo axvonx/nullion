@@ -77,3 +77,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 
 ## Inbox
 - Vivaldi (suggested: heisenbug)
+- Vivaldi-coordinate overlays (suggested: heisenbug)
+- ScyllaDB (suggested: race)
+- OpenStack Swift ring (suggested: heisenbug)
+- Distributed sloppy hash table (DSHT) | Distributed sloppy hash table (suggested: heisenbug)

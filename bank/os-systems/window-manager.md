@@ -96,3 +96,6 @@ id: window-manager · domain: os-systems · status: approved
 
 ## Bit Flip
 - Qvwm
+
+## Inbox
+- Beryl (suggested: heisenbug)

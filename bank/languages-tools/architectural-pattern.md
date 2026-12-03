@@ -83,3 +83,9 @@ id: architectural-pattern · domain: languages-tools · status: approved
 
 ## Bit Flip
 - Action–domain–responder
+
+## Inbox
+- Two-tier architecture (suggested: leak)
+- Enterprise service bus (suggested: leak)
+- Data lakehouse (suggested: heisenbug)
+- Primary-replica (suggested: race)

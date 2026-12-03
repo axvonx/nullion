@@ -1,0 +1,10 @@
+--- haiku call, 5s, exit 0, prompt 3274 chars, stdout 1497 chars
+[{"guess": "Component video", "member": false, "name": "Component video", "tier": "", "why": "It is a signal format (YPbPr) usually carried over three RCA plugs, not a connector named by itself."},
+{"guess": "Winchester connector", "member": true, "name": "Winchester connector", "tier": "heisenbug", "why": "Winchester Electronics makes the large 50-pin and 68-pin block connectors used for SCSI, and the scope lists Winchester as an example."},
+{"guess": "6.35 mm jack", "member": true, "name": "6.35 mm jack", "tier": "race", "why": "It is the 1/4-inch TRS/TS phone connector, used for audio and instruments."},
+{"guess": "TRRS", "member": true, "name": "TRRS", "tier": "race", "why": "The four-conductor tip-ring-ring-sleeve 3.5 mm audio/mic connector is used on headsets and phones."},
+{"guess": "SFF-8482", "member": true, "name": "SFF-8482", "tier": "heisenbug", "why": "It is the SAS/SATA drive connector defined by the SFF specification."},
+{"guess": "12VHPWR", "member": true, "name": "12VHPWR", "tier": "race", "why": "It is the 16-pin GPU power connector from the PCIe 5.0 / ATX 3.0 spec."},
+{"guess": "Apple 30-pin dock connector", "member": true, "name": "Apple 30-pin dock connector", "tier": "leak", "why": "It is Apple's proprietary iPod/iPhone/iPad connector, predecessor of Lightning."},
+{"guess": "Surface Connect", "member": true, "name": "Surface Connect", "tier": "heisenbug", "why": "It is Microsoft's proprietary magnetic charging and dock connector on Surface devices."}]
+stderr: usage: 2724 in, 639 out

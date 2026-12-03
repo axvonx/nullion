@@ -52,3 +52,6 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - GLL parser | GLL parsing
+
+## Inbox
+- predictive parsing (suggested: leak)

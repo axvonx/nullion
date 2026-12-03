@@ -140,3 +140,7 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Ramesh Govindan (suggested: heisenbug)
 - Ravi Sandhu (suggested: race)
 - Shih-Fu Chang (suggested: heisenbug)
+- Hock Tan (suggested: race)
+- Sehat Sutardja (suggested: race)
+- Weili Dai (suggested: race)
+- Eric Yuan (suggested: leak)

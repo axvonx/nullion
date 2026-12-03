@@ -1,0 +1,3 @@
+--- haiku call, 5s, exit 0, prompt 3952 chars, stdout 506 chars
+[{"guess": "SolarWinds", "member": true, "name": "SolarWinds", "tier": "leak", "why": "SolarWinds is the commonly cited name for its commercial network and infrastructure monitoring suite (Orion Platform, Network Performance Monitor), though strictly it is the vendor name."}, {"guess": "Bluepill", "member": true, "name": "Bluepill", "tier": "heisenbug", "why": "Bluepill is an open-source Ruby process and service monitoring tool, comparable to Monit and God, that checks health and restarts services."}]
+stderr: usage: 2879 in, 504 out

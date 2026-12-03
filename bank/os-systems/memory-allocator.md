@@ -67,3 +67,6 @@ id: memory-allocator · domain: os-systems · status: approved
 ## Bit Flip
 - Scudo | Scudo Hardened Allocator
   note: Google's hardened user-mode allocator built to mitigate heap exploitation in Android and Fuchsia.
+
+## Inbox
+- PostgreSQL memory contexts (suggested: race)

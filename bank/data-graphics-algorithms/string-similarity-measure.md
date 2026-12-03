@@ -72,3 +72,8 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 
 ## Bit Flip
 - Strike a Match
+
+## Inbox
+- Block distance (suggested: race)
+- TF-IDF cosine similarity (suggested: leak)
+- Trigram similarity (suggested: leak)

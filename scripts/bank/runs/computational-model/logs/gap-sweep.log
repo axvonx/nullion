@@ -1,0 +1,7 @@
+--- haiku call, 4s, exit 0, prompt 4017 chars, stdout 1109 chars
+[{"guess": "branching program", "member": true, "name": "Branching program", "tier": "race", "why": "Branching programs (binary decision programs) are a named nonuniform computational model in complexity theory."},
+{"guess": "artificial neural network", "member": true, "name": "Artificial neural network", "tier": "npe", "why": "Neural models such as the perceptron are in scope, and ANNs are a named formal model of computation (e.g., Siegelmann–Sontag)."},
+{"guess": "recurrent neural network", "member": true, "name": "Recurrent neural network", "tier": "leak", "why": "RNNs are a named neural model proven Turing-complete in theory literature, fitting the neural models sub-kind."},
+{"guess": "Fractran", "member": true, "name": "Fractran", "tier": "race", "why": "Conway's Fractran is a Turing-complete computational model based on fraction rewriting, akin to a register machine."},
+{"guess": "mu-recursive functions", "member": true, "name": "Mu-recursive functions", "tier": "leak", "why": "Gödel–Kleene μ-recursive functions are a classic formal model of computation equivalent to Turing machines."}]
+stderr: usage: 2704 in, 407 out

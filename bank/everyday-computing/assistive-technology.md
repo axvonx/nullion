@@ -115,3 +115,6 @@ id: assistive-technology · domain: everyday-computing · status: approved
 
 ## Inbox
 - IBM ViaVoice (suggested: heisenbug)
+- Grid 3 (suggested: heisenbug)
+- LAMP Words for Life (suggested: heisenbug)
+- Tobii Communicator (suggested: race)

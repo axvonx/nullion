@@ -80,3 +80,7 @@ id: penetration-testing-tool · domain: hardware-security-history · status: app
 
 ## Bit Flip
 - Garak
+
+## Inbox
+- Netcat (suggested: npe)
+- SearchSploit (suggested: race)

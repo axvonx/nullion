@@ -80,3 +80,9 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 
 ## Bit Flip
 - Larrabee
+
+## Inbox
+- i486 (suggested: leak)
+- P54C (suggested: heisenbug)
+- Meteor Lake (suggested: race)
+- Lunar Lake (suggested: race)

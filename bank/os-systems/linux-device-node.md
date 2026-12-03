@@ -132,3 +132,7 @@ id: linux-device-node · domain: os-systems · status: approved
 ## Bit Flip
 - /dev/scanners/cuecat
   note: devices.txt's misc minor 206, reserved for the CueCat, a free barcode wand from 2000.
+
+## Inbox
+- /dev/network_throughput (suggested: heisenbug)
+- /dev/network_latency (suggested: heisenbug)

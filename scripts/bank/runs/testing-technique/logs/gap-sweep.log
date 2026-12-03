@@ -1,0 +1,10 @@
+--- haiku call, 5s, exit 0, prompt 4240 chars, stdout 1983 chars
+overage", "tier": "leak", "why": "A named coverage criterion (control-flow graph edges), equivalent to branch coverage and used in fuzzers like AFL."},
+{"guess": "Alpha testing", "member": true, "name": "Alpha testing", "tier": "npe", "why": "A standard ISTQB-defined acceptance testing level done in-house before release."},
+{"guess": "Benchmarking", "member": false, "name": "Benchmarking", "tier": "", "why": "A performance measurement practice, not clearly a defect-finding testing technique; performance testing is the named technique."},
+{"guess": "Bug bash", "member": false, "name": "Bug bash", "tier": "", "why": "An informal team event for finding bugs, not a named technique in testing literature or standards."},
+{"guess": "Dogfooding", "member": true, "name": "Dogfooding", "tier": "leak", "why": "A named production-facing practice of using one's own product to find defects, discussed in real projects."},
+{"guess": "Static testing", "member": true, "name": "Static testing", "tier": "npe", "why": "An ISTQB-defined testing category examining code or documents without executing them."},
+{"guess": "Static code analysis", "member": false, "name": "Static code analysis", "tier": "", "why": "Analysis without exercising software; the scope requires finding defects by exercising software, so it is out."},
+{"guess": "Code review", "member": false, "name": "Code review", "tier": "", "why": "A manual inspection practice, not exercising software; out of scope for a testing technique."}]
+stderr: usage: 2779 in, 709 out

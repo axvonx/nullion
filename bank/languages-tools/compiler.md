@@ -251,3 +251,8 @@ id: compiler · domain: languages-tools · status: approved
 - Oracle Fortran (suggested: race)
 - PyPy (suggested: leak)
 - mruby (suggested: race)
+- g++ (suggested: npe)
+- DMD (suggested: leak)
+- Poly/ML (suggested: race)
+- ClojureScript (suggested: leak)
+- Pascal-P (suggested: heisenbug)

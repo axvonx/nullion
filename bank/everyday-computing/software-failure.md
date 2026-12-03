@@ -70,3 +70,12 @@ id: software-failure · domain: everyday-computing · status: approved
 
 ## Inbox
 - Year 2038 problem (suggested: leak)
+- 2018 Hawaii false missile alert | Hawaii false missile alert (suggested: leak)
+- Post Office Horizon scandal (suggested: npe)
+- Healthcare.gov launch failure (suggested: leak)
+- 2010 Flash Crash (suggested: leak)
+- Northeast blackout of 2003 (suggested: race)
+- Robodebt (suggested: race)
+- 1983 Soviet nuclear false alarm incident | Soviet nuclear false alarm incident (suggested: leak)
+- Debian OpenSSL weak key bug (suggested: race)
+- Knight Capital (suggested: npe)

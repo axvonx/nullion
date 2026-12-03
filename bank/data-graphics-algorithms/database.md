@@ -270,3 +270,4 @@ id: database · domain: data-graphics-algorithms · status: approved
 ## Inbox
 - DM/BASIS Plus (suggested: heisenbug)
 - Percona XtraDB Cluster (suggested: race)
+- Visual FoxPro (suggested: race)

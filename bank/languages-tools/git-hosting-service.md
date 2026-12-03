@@ -74,3 +74,5 @@ id: git-hosting-service · domain: languages-tools · status: approved
 
 ## Inbox
 - Upsource (suggested: heisenbug)
+- GitGud (suggested: race)
+- Stash (suggested: leak)

@@ -1,0 +1,3 @@
+--- haiku call, 4s, exit 0, prompt 3535 chars, stdout 294 chars
+[{"guess": "tracing garbage collection", "member": true, "name": "Tracing garbage collection", "tier": "leak", "why": "It is the standard GC-literature name for the tracing family (mark-sweep, copying), and the scope lists tracing collectors as a sub-kind, much as it accepts 'generational'."}]
+stderr: usage: 2653 in, 366 out

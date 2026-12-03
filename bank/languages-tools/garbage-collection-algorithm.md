@@ -61,3 +61,6 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 ## Bit Flip
 - Train algorithm | Mature Object Space
   note: Hudson and Moss's mature-object-space collector that evacuates cyclic garbage car by car.
+
+## Inbox
+- Tracing garbage collection (suggested: leak)

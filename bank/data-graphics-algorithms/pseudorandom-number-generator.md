@@ -89,3 +89,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 
 ## Bit Flip
 - Self-shrinking generator
+
+## Inbox
+- Multiplicative congruential generator (suggested: leak)
+- RC4 (suggested: leak)

@@ -1,0 +1,11 @@
+--- haiku call, 5s, exit 0, prompt 4488 chars, stdout 1466 chars
+[{"guess": "TeX", "member": true, "name": "TeX", "tier": "npe", "why": "Knuth's typesetting language, a documented markup/macro language for documents, parent of LaTeX."},
+{"guess": "Typst", "member": true, "name": "Typst", "tier": "race", "why": "Markup-based typesetting language with published documentation, a LaTeX alternative."},
+{"guess": "BBCode", "member": true, "name": "BBCode", "tier": "race", "why": "Documented lightweight markup language used on forums."},
+{"guess": "Gradle", "member": false, "name": "Gradle", "tier": "", "why": "Gradle is a build tool; the DSL counts as 'Gradle's Groovy DSL', but the bare tool name is not the language."},
+{"guess": "m4", "member": true, "name": "m4", "tier": "race", "why": "Documented macro processor language used for autoconf and text generation."},
+{"guess": "BNF", "member": true, "name": "BNF", "tier": "leak", "why": "Backus-Naur Form is a metalanguage notation for grammars, like ABNF and EBNF."},
+{"guess": "Cg", "member": true, "name": "Cg", "tier": "heisenbug", "why": "NVIDIA's C for Graphics shading language, documented and domain-specific to GPU shaders."},
+{"guess": "Glade XML", "member": true, "name": "Glade XML", "tier": "heisenbug", "why": "Listed in the scope's reactive and UI sub-kind as a UI description language."},
+{"guess": "Vimscript", "member": true, "name": "Vimscript", "tier": "race", "why": "Documented scripting language specific to configuring and extending the Vim editor."}]
+stderr: usage: 3151 in, 599 out

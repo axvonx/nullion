@@ -165,3 +165,6 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 
 ## Bit Flip
 - Auryn
+
+## Inbox
+- NestJS (suggested: race)

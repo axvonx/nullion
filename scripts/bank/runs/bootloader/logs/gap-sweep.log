@@ -1,0 +1,6 @@
+--- haiku call, 3s, exit 0, prompt 3522 chars, stdout 791 chars
+[{"guess": "Smart Boot Manager", "member": true, "name": "Smart Boot Manager", "tier": "heisenbug", "why": "SBM is a real, named PC boot manager that loads other OSes from floppy, CD or disk."},
+{"guess": "shim", "member": true, "name": "shim", "tier": "race", "why": "shim is a UEFI first-stage loader for Secure Boot that loads and verifies GRUB or a kernel."},
+{"guess": "winresume.exe", "member": false, "name": "winresume.exe", "tier": "", "why": "winresume.exe is the Windows resume-from-hibernation loader, not a boot loader of an OS at cold boot, so it is not a bootloader proper."},
+{"guess": "Little Kernel", "member": true, "name": "Little Kernel", "tier": "heisenbug", "why": "Little Kernel (LK) is an embedded kernel widely used as the Android bootloader on Qualcomm devices."}]
+stderr: usage: 2813 in, 336 out

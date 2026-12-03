@@ -126,3 +126,6 @@ id: block-cipher · domain: hardware-security-history · status: approved
 ## Bit Flip
 - Khufu
   note: Ralph Merkle's 1989 fast software block cipher with key-dependent S-boxes.
+
+## Inbox
+- LED (suggested: heisenbug)

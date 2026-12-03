@@ -109,3 +109,5 @@ id: arm-core · domain: hardware-security-history · status: approved
 
 ## Inbox
 - Mongoose (suggested: race)
+- Oryon (suggested: race)
+- Blizzard (suggested: heisenbug)

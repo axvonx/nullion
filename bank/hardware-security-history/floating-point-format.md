@@ -74,3 +74,6 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 
 ## Bit Flip
 - DLFloat
+
+## Inbox
+- FP8 (suggested: leak)

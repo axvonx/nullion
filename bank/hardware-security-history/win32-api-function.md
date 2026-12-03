@@ -132,3 +132,8 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - AddSIDToBoundaryDescriptor
+
+## Inbox
+- WriteProcessMemory (suggested: npe)
+- KeBugCheckEx (suggested: race)
+- closesocket (suggested: leak)

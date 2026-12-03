@@ -244,3 +244,8 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 
 ## Bit Flip
 - Anticipatory scheduling
+
+## Inbox
+- TCP BBR (suggested: race)
+- network namespaces (suggested: npe)
+- livepatch (suggested: leak)

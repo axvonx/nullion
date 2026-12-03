@@ -101,3 +101,6 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - Franz (suggested: race)
 - Ferdium (suggested: heisenbug)
 - IRCv3 (suggested: race)
+- Wickr (suggested: race)
+- Zulip (suggested: race)
+- Xfire (suggested: heisenbug)

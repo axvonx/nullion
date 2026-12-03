@@ -75,3 +75,7 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 
 ## Bit Flip
 - Sub-group hiding | subgroup decision assumption | subgroup hiding assumption
+
+## Inbox
+- Square root modulo n problem (SQROOT) | Square roots modulo a composite (suggested: race)
+- Knapsack problem (suggested: race)

@@ -154,3 +154,4 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - 4BSD scheduler (suggested: race)
 - Tokio scheduler (suggested: leak)
 - Best-fit bin packing (suggested: race)
+- Bin-packing scheduling (suggested: race)

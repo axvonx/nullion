@@ -97,3 +97,7 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Nearest neighbour algorithm (suggested: leak)
+- Warshall's algorithm (suggested: race)
+- Uniform-cost search (suggested: race)
+- Kuhn's algorithm (suggested: leak)
+- Leiden algorithm (suggested: race)

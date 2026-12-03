@@ -128,3 +128,4 @@ id: code-smell · domain: languages-tools · status: approved
 - Input Kluge (suggested: heisenbug)
 - Lazy Test (suggested: heisenbug)
 - Indirect Testing (suggested: heisenbug)
+- Input Kludge (suggested: heisenbug)

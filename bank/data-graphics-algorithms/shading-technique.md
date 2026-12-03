@@ -112,3 +112,8 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - Lommel-Seeliger
   note: A lunar-surface reflectance law from 1887 that games still borrow.
+
+## Inbox
+- Smooth shading (suggested: npe)
+- Bidirectional path tracing (suggested: race)
+- Horizon-based ambient occlusion (suggested: race)

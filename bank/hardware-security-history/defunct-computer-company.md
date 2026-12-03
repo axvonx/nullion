@@ -551,3 +551,7 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Timex Sinclair (suggested: race)
 - Eyetech (suggested: heisenbug)
 - UltraCade Technologies (suggested: heisenbug)
+- MIPS Computer Systems (suggested: race)
+- Cray Computer Corporation (suggested: leak)
+- Diamond Multimedia (suggested: race)
+- Hitachi Global Storage Technologies (suggested: race)

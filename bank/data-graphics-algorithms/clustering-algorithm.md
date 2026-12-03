@@ -86,3 +86,4 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 ## Inbox
 - Consensus clustering (suggested: leak)
 - Sequence clustering (suggested: race)
+- Possibilistic c-means (suggested: race)

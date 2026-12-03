@@ -181,3 +181,9 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - DOLLARFR
+
+## Inbox
+- MMULT (suggested: race)
+- UNICODE (suggested: heisenbug)
+- XOR (suggested: leak)
+- ERF (suggested: heisenbug)

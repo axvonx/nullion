@@ -118,3 +118,14 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 
 ## Bit Flip
 - Bar mitzvah attack
+
+## Inbox
+- Banburismus (suggested: heisenbug)
+- Hill climbing cryptanalysis (suggested: heisenbug)
+- Second-preimage attack (suggested: leak)
+- Baby-step giant-step (suggested: race)
+- Fermat's factorization attack (suggested: race)
+- ROBOT attack (suggested: race)
+- Triple handshake attack (suggested: heisenbug)
+- Dragonblood (suggested: heisenbug)
+- Plundervolt (suggested: heisenbug)

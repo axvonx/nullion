@@ -93,3 +93,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 
 ## Bit Flip
 - rider optimization algorithm
+
+## Inbox
+- random-restart hill climbing (suggested: leak)
+- quantum annealing (suggested: race)

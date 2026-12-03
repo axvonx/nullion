@@ -77,3 +77,4 @@ id: ci-service · domain: languages-tools · status: approved
 
 ## Inbox
 - Open Build Service (suggested: heisenbug)
+- Integrity (suggested: heisenbug)

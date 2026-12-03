@@ -134,3 +134,10 @@ id: bug · domain: languages-tools · status: approved
 ## Bit Flip
 - moth | the moth
   note: 1947: the Harvard Mark II logbook, "first actual case of bug being found".
+
+## Inbox
+- wild pointer (suggested: leak)
+- catastrophic cancellation (suggested: race)
+- silent data corruption (suggested: race)
+- phase-of-the-moon bug (suggested: heisenbug)
+- thundering herd (suggested: race)

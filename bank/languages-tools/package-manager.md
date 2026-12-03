@@ -82,3 +82,9 @@ id: package-manager · domain: languages-tools · status: approved
 
 ## Bit Flip
 - akku
+
+## Inbox
+- Quicklisp (suggested: race)
+- OneGet (suggested: heisenbug)
+- Npackd (suggested: heisenbug)
+- AppGet (suggested: heisenbug)

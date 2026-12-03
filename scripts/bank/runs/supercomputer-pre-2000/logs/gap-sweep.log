@@ -1,0 +1,4 @@
+--- haiku call, 2s, exit 0, prompt 3959 chars, stdout 418 chars
+[{"guess": "Cray-1S", "member": true, "name": "Cray-1", "tier": "off-by-one", "why": "The Cray-1S is a 1979 variant of the Cray-1, and per the scope spec model names and configurations count as that model."},
+{"guess": "IBM 7030 Stretch", "member": true, "name": "IBM 7030 Stretch", "tier": "leak", "why": "Delivered in 1961 and widely called a supercomputer, it was the world's fastest computer until the CDC 6600."}]
+stderr: usage: 3004 in, 181 out

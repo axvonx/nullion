@@ -88,3 +88,9 @@ id: simd-extension · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Extended MMX
+
+## Inbox
+- FMA3 (suggested: race)
+- FMA4 (suggested: heisenbug)
+- iWMMXt (suggested: heisenbug)
+- MIPS-3D (suggested: heisenbug)

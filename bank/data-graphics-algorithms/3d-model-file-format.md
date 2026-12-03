@@ -91,3 +91,5 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - BIP (suggested: race)
 - ACIS (suggested: leak)
 - OFF (Object File Format) | Geomview OFF (suggested: leak)
+- XSI (suggested: race)
+- GR2 (suggested: race)

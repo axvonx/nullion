@@ -76,3 +76,4 @@ id: bug-tracker · domain: languages-tools · status: approved
 
 ## Inbox
 - Targetprocess (suggested: heisenbug)
+- ChiliProject (suggested: heisenbug)

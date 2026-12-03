@@ -2758,3 +2758,4 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - City | City (typeface) (suggested: heisenbug)
 - Bell (suggested: heisenbug)
 - Px437 (suggested: heisenbug)
+- Wingdings 2 (suggested: race)

@@ -91,3 +91,16 @@ id: web-attack · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - ORM leak
+
+## Inbox
+- Code injection (suggested: leak)
+- Universal XSS (suggested: race)
+- Cookie poisoning (suggested: leak)
+- Cursorjacking (suggested: race)
+- Drive-by download (suggested: leak)
+- XML bomb (suggested: race)
+- Null byte injection (suggested: race)
+- POODLE (suggested: leak)
+- SSL stripping (suggested: leak)
+- Padding oracle attack (suggested: race)
+- Sweet32 (suggested: heisenbug)

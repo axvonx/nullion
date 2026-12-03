@@ -353,3 +353,8 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - PQ tree (suggested: heisenbug)
 - SPQR tree (suggested: heisenbug)
 - Enfilade (Xanadu) (suggested: heisenbug)
+- circular linked list (suggested: npe)
+- perfect hash table (suggested: leak)
+- file allocation table (suggested: leak)
+- inverted page table (suggested: race)
+- inode table (suggested: race)

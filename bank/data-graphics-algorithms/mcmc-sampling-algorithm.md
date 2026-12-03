@@ -77,3 +77,6 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 
 ## Bit Flip
 - preconditioned Crank–Nicolson algorithm | pCN
+
+## Inbox
+- Blocked Gibbs sampling (suggested: race)

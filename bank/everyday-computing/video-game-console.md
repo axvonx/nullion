@@ -239,3 +239,4 @@ id: video-game-console · domain: everyday-computing · status: approved
 - Control-Vision (suggested: heisenbug)
 - Computer Mah-jong Yakuman (suggested: heisenbug)
 - EVO Smart Console (suggested: race)
+- Apple Bandai Pippin (suggested: leak)

@@ -1,0 +1,12 @@
+--- haiku call, 5s, exit 0, prompt 3644 chars, stdout 1339 chars
+[{"guess": "avx512_bf16", "member": true, "name": "avx512_bf16", "tier": "race", "why": "Real Linux cpuinfo flag for AVX-512 BFloat16 instructions."},
+{"guess": "avx_vnni", "member": true, "name": "avx_vnni", "tier": "race", "why": "Real Linux cpuinfo flag for AVX (VEX-encoded) VNNI."},
+{"guess": "sse4a", "member": true, "name": "sse4a", "tier": "leak", "why": "AMD-specific SSE4a extension flag in cpuinfo."},
+{"guess": "fma4", "member": true, "name": "fma4", "tier": "race", "why": "AMD four-operand fused multiply-add flag in cpuinfo."},
+{"guess": "gfni", "member": true, "name": "gfni", "tier": "race", "why": "Galois Field New Instructions flag in cpuinfo."},
+{"guess": "sha512", "member": true, "name": "sha512", "tier": "heisenbug", "why": "SHA512 extension flag added to Linux cpuinfo for newer Intel CPUs."},
+{"guess": "hypervisor", "member": true, "name": "hypervisor", "tier": "leak", "why": "CPUID bit and cpuinfo flag indicating running under a hypervisor."},
+{"guess": "monitor", "member": true, "name": "monitor", "tier": "leak", "why": "MONITOR/MWAIT feature flag in cpuinfo."},
+{"guess": "pcid", "member": true, "name": "pcid", "tier": "leak", "why": "Process-context identifiers feature flag in cpuinfo."},
+{"guess": "cx16", "member": true, "name": "cx16", "tier": "leak", "why": "CMPXCHG16B feature flag in cpuinfo."}]
+stderr: usage: 2991 in, 642 out

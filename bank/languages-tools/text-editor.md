@@ -230,3 +230,4 @@ id: text-editor · domain: languages-tools · status: approved
 - TeXShop (suggested: leak)
 - E (PC DOS) (suggested: heisenbug)
 - EDT (Univac) (suggested: heisenbug)
+- SOS (suggested: heisenbug)

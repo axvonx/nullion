@@ -54,3 +54,7 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 ## Inbox
 - Alejandro López-Ortiz (suggested: heisenbug)
 - Rafael Reif (suggested: race)
+- Cecilia Aragon (suggested: race)
+- Federico Mena Quintero (suggested: race)
+- Juan Linietsky (suggested: race)
+- Fernando Pérez (suggested: heisenbug)

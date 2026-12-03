@@ -1,0 +1,3 @@
+--- haiku call, 3s, exit 0, prompt 4120 chars, stdout 220 chars
+[{"guess": "KQEMU", "member": true, "name": "KQEMU", "tier": "heisenbug", "why": "KQEMU was Fabrice Bellard's Linux/Windows kernel accelerator module for QEMU, effectively a type-2 hypervisor, later superseded by KVM."}]
+stderr: usage: 3056 in, 107 out

@@ -221,3 +221,7 @@ id: social-network · domain: everyday-computing · status: approved
 
 ## Inbox
 - Photobucket (suggested: heisenbug)
+- Google Buzz (suggested: race)
+- Snapchat (suggested: off-by-one)
+- SoundCloud (suggested: leak)
+- 500px (suggested: race)

@@ -146,3 +146,10 @@ id: web-browser · domain: everyday-computing · status: approved
 ## Inbox
 - LibreLynx Lite (suggested: heisenbug)
 - Edbrowse (suggested: race)
+- Spyglass Mosaic (suggested: race)
+- Phoenix (suggested: race)
+- Emacs/W3 (suggested: heisenbug)
+- Mobile Safari (suggested: leak)
+- Vanadium (suggested: race)
+- Opera GX (suggested: leak)
+- Gosub (suggested: race)

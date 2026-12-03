@@ -76,3 +76,5 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - WalnutDSA (suggested: heisenbug)
 - Xifrat1-Sign.I (suggested: heisenbug)
 - HFE (suggested: heisenbug)
+- PRISM (suggested: heisenbug)
+- Limbo (suggested: heisenbug)

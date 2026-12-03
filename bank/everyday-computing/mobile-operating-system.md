@@ -93,3 +93,8 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 
 ## Inbox
 - Fuchsia (suggested: leak)
+- Garnet OS (suggested: heisenbug)
+- Palm OS Cobalt (suggested: heisenbug)
+- Windows RT (suggested: race)
+- LiMo (suggested: heisenbug)
+- Maemo Leste (suggested: heisenbug)

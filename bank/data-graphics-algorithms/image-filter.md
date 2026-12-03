@@ -78,3 +78,23 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - StackBlur
+
+## Inbox
+- Savitzky-Golay filter (suggested: heisenbug)
+- 2xSaI (suggested: race)
+- Eagle (suggested: race)
+- Hermite (suggested: heisenbug)
+- Hann window (suggested: heisenbug)
+- Blue noise dithering (suggested: leak)
+- Interleaved gradient noise (suggested: heisenbug)
+- Black hat transform (suggested: race)
+- Reinhard tone mapping (suggested: race)
+- Gray world (suggested: heisenbug)
+- CIELAB transform (suggested: heisenbug)
+- YCbCr transform (suggested: heisenbug)
+- Richardson-Lucy deconvolution | Richardson-Lucy (suggested: heisenbug)
+- Wavelet denoising (suggested: race)
+- Despeckle (suggested: race)
+- Low-pass filter (suggested: npe)
+- Chromatic aberration (suggested: leak)
+- CRT scanlines (suggested: race)
