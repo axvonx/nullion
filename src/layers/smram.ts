@@ -3,7 +3,7 @@ import { tiled, vis } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef } from '../render/v4/kit';
 import { ringMinus2 } from './ring-2';
-import { PLATE, R, disc, frame, px, rect, ring } from './shared/draw-kit';
+import { PLATE, R, TAU, disc, frame, line, rect, ring } from './shared/draw-kit';
 import { E, K, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -100,10 +100,10 @@ export const smram: LayerArt = {
   family: 'ring-2',
   wiki: 'https://en.wikipedia.org/wiki/System_Management_Mode',
   blurb: text('layers.smram.blurb'),
-  palette: 'gray',
+  palette: 'sepia',
   form: 'smm',
   cursor: 'bit',
-  stackTheme: ringMinus2.stackTheme,
+  stackTheme: { ...ringMinus2.stackTheme, accent: '#b49c78', hi: '#f0e6d2', tint: 'rgba(180, 156, 120, 0.12)', border: 'rgba(180, 156, 120, 0.36)' },
   topicTags: ['security', 'hardware', 'os'],
   library: { own: PROPS, anchors: ANCHORS, borrow: { from: 'ring-2', prefix: 'sm', upTo: 20 }, density: 3.8, anchorCount: 2, far: 0.3 },
   fog: [0, 0, 0],
@@ -113,92 +113,64 @@ export const smram: LayerArt = {
     entities();
   },
   setpiece: {
-    base: ({ ctx, W, cx, top, bot, cy, H }) => {
-      // Full-bleed Colossal Armored Padlock Vault: giant U-shackle, riveted lock body with huge keyhole, deadbolt bars, & heavy pixel chains!
-      for (let x = 10; x < W - 10; x += 48) {
-        if (Math.abs(x - cx) < 62) continue;
-        rect(ctx, x, top, 14, H, '#404040');
-        rect(ctx, x, top, 2, H, '#808080');
-        rect(ctx, x + 12, top, 2, H, '#000000');
-      }
-      rect(ctx, 0, top + 6, W, 4, '#404040');
-      rect(ctx, 0, bot - 10, W, 4, '#404040');
-
-      // Heavy pixel chains bolting the colossal padlock to the flanking pillars
-      for (const chainY of [cy - 6, cy + 22]) {
-        for (let x = 8; x < cx - 44; x += 10) {
-          frame(ctx, x, chainY - 3, 12, 7, '#808080');
-          rect(ctx, x + 2, chainY - 1, 8, 3, '#000000');
-          rect(ctx, x + 6, chainY, 4, 1, '#c0c0c0');
-        }
-        for (let x = cx + 44; x < W - 16; x += 10) {
-          frame(ctx, x, chainY - 3, 12, 7, '#808080');
-          rect(ctx, x + 2, chainY - 1, 8, 3, '#000000');
-          rect(ctx, x + 2, chainY, 4, 1, '#c0c0c0');
+    base: ({ ctx, W, cx, top, bot, cy }) => {
+      // SMRAM as Ring −2's stopped time, locked away: a strongroom wall of safe-deposit boxes (the state every core
+      // saved when it was frozen) around a longcase clock stopped mid-swing, its case chained shut and padlocked.
+      // Still, like Ring −2: SMM never animates. Mid and dark tones only (S2): '#c0c0c0' is the brightest ink.
+      const clockHalf = 30;
+      const bw = 22;
+      const bh = 14;
+      for (let y = top + 8; y + bh <= bot - 8; y += bh + 2) {
+        for (let x = 8; x + bw <= W - 8; x += bw + 2) {
+          if (Math.abs(x + bw / 2 - cx) < clockHalf + 18) continue;
+          frame(ctx, x, y, bw, bh, '#404040');
+          rect(ctx, x + 3, y + 3, 8, 2, '#404040');
         }
       }
-
-      // Colossal U-shaped armored padlock shackle arching across the upper band
-      const shY = cy - 22;
-      const outerR = 36;
-      const innerR = 22;
-      for (let dy = -outerR; dy <= 10; dy++) {
-        const y = shY + dy;
-        const ox = dy <= 0 ? Math.floor(Math.sqrt(outerR * outerR - dy * dy)) : outerR;
-        const ix = dy <= 0 ? Math.floor(Math.sqrt(Math.max(0, innerR * innerR - dy * dy))) : innerR;
-        rect(ctx, cx - ox, y, ox - ix, 1, '#c0c0c0');
-        rect(ctx, cx + ix, y, ox - ix, 1, '#c0c0c0');
-        // Shackle rim highlight & inner bevel
-        rect(ctx, cx - ox, y, 2, 1, '#ffffff');
-        rect(ctx, cx + ox - 2, y, 2, 1, '#808080');
-        rect(ctx, cx - ix - 2, y, 2, 1, '#404040');
-        rect(ctx, cx + ix, y, 2, 1, '#404040');
+      // The longcase clock: hood with the face, trunk with the pendulum window, plinth.
+      const caseTop = Math.max(top + 8, cy - 84);
+      const caseBot = Math.min(bot - 8, cy + 84);
+      const faceY = caseTop + 24;
+      rect(ctx, cx - clockHalf, caseTop, clockHalf * 2, caseBot - caseTop, '#404040');
+      frame(ctx, cx - clockHalf, caseTop, clockHalf * 2, caseBot - caseTop, '#808080');
+      rect(ctx, cx - clockHalf - 4, caseTop, clockHalf * 2 + 8, 4, '#808080');
+      rect(ctx, cx - clockHalf - 4, caseBot - 8, clockHalf * 2 + 8, 8, '#808080');
+      disc(ctx, cx, faceY, 18, '#808080');
+      ring(ctx, cx, faceY, 18, '#c0c0c0');
+      for (let k = 0; k < 12; k++) {
+        const a = (k * TAU) / 12;
+        rect(ctx, cx + R(Math.cos(a) * 14), faceY + R(Math.sin(a) * 14), k % 3 === 0 ? 2 : 1, k % 3 === 0 ? 2 : 1, '#000000');
       }
-
-      // Massive riveted armored padlock body
-      const bx = cx - 46;
-      const by = cy - 16;
-      const bw = 92;
-      const bh = 74;
-      rect(ctx, bx, by, bw, bh, '#404040');
-      frame(ctx, bx, by, bw, bh, '#ffffff');
-      frame(ctx, bx + 2, by + 2, bw - 4, bh - 4, '#c0c0c0');
-      frame(ctx, bx + 6, by + 6, bw - 12, bh - 12, '#808080');
-      // Corner & mid-edge armor rivets
-      for (const [rx, ry] of [
-        [bx + 4, by + 4],
-        [bx + bw - 7, by + 4],
-        [bx + 4, by + bh - 7],
-        [bx + bw - 7, by + bh - 7],
-        [bx + 4, cy + 18],
-        [bx + bw - 7, cy + 18],
-      ] as const) {
-        rect(ctx, rx, ry, 3, 3, '#ffffff');
+      // The hands stopped where Ring −2's clock stopped them.
+      line(ctx, cx, faceY, cx + 8, faceY - 6, '#000000');
+      line(ctx, cx, faceY, cx - 5, faceY - 12, '#000000');
+      disc(ctx, cx, faceY, 2, '#000000');
+      const winTop = faceY + 26;
+      const winBot = Math.max(winTop + 30, caseBot - 16);
+      rect(ctx, cx - 14, winTop, 28, winBot - winTop, '#000000');
+      frame(ctx, cx - 14, winTop, 28, winBot - winTop, '#808080');
+      // Pendulum frozen at the end of its swing.
+      const bobX = cx + 8;
+      const bobY = winBot - 12;
+      line(ctx, cx, winTop + 2, bobX, bobY, '#808080');
+      disc(ctx, bobX, bobY, 5, '#c0c0c0');
+      // A chain across the case door in an X, padlocked where it crosses.
+      const midY = R((winTop + winBot) / 2);
+      for (const dir of [-1, 1] as const) {
+        for (let s = 0; s <= 10; s++) {
+          const q = s / 10;
+          const x = R(cx - clockHalf - 2 + q * (clockHalf * 2 + 4));
+          const y = R(midY + dir * (q - 0.5) * (winBot - winTop - 8));
+          frame(ctx, x - 3, y - 2, 6, 5, '#808080');
+        }
       }
-      // Horizontal deadbolt bars locked across the body
-      rect(ctx, bx - 6, by + 12, 8, 8, '#c0c0c0');
-      rect(ctx, bx + bw - 2, by + 12, 8, 8, '#c0c0c0');
-      rect(ctx, bx - 6, by + bh - 20, 8, 8, '#c0c0c0');
-      rect(ctx, bx + bw - 2, by + bh - 20, 8, 8, '#c0c0c0');
-      // Oversized stark keyhole in the center of the lock body
-      disc(ctx, cx, by + 28, 11, '#000000');
-      ring(ctx, cx, by + 28, 12, '#ffffff');
-      for (let ky = 0; ky < 22; ky++) {
-        const hw = 5 + Math.floor(ky * 0.25);
-        rect(ctx, cx - hw, by + 35 + ky, hw * 2 + 1, 1, '#000000');
-        px(ctx, cx - hw - 1, by + 35 + ky, '#c0c0c0');
-        px(ctx, cx + hw + 1, by + 35 + ky, '#c0c0c0');
-      }
-      rect(ctx, cx - 11, by + 57, 23, 2, '#c0c0c0');
-    },
-    detail: ({ ctx, t, W, cx, cy }) => {
-      for (let x = 17; x < W - 17; x += 44) {
-        if (Math.abs(x - cx) < 42) continue;
-        const s = 0.5 + 0.5 * Math.sin(t * 0.9 + x);
-        rect(ctx, x + 5, cy, 3, 3, s > 0.7 ? '#ffffff' : '#808080');
-      }
+      ring(ctx, cx, midY - 6, 4, '#c0c0c0');
+      rect(ctx, cx - 6, midY - 4, 12, 10, '#808080');
+      frame(ctx, cx - 6, midY - 4, 12, 10, '#c0c0c0');
+      rect(ctx, cx - 1, midY, 2, 3, '#000000');
     },
   },
+
   critters: {
     motions: [MotionType.Float],
     count: 2,

@@ -3,7 +3,7 @@ import { prows, vis } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef } from '../render/v4/kit';
 import { ringMinus1 } from './ring-1';
-import { R, fill, frame, line, rect } from './shared/draw-kit';
+import { R, disc, fill, frame, line, rect, ring } from './shared/draw-kit';
 import { grn, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -133,51 +133,54 @@ export const vmm: LayerArt = {
     entities();
   },
   setpiece: {
-    base: ({ ctx, t, W, cx, top, cy }) => {
-      // Full-bleed Giant Marionette Crossbar suspending recognizable miniature computer silhouettes (CRT + tower + floppy slot)!
-      rect(ctx, 0, top + 8, W, 5, '#555555');
-      rect(ctx, 0, top + 8, W, 1, '#aaaaaa');
-      // Giant central marionette control-cross
-      const sway = R(Math.sin(t * 0.8) * 5);
-      rect(ctx, cx - 54 + sway, top + 16, 108, 4, '#aaaaaa');
-      rect(ctx, cx - 2 + sway, top + 8, 4, 16, '#ffffff');
-      const drawMiniPC = (ox: number, oy: number, w: number, h: number, hi: string, mid: string) => {
-        // Angled marionette control strings from top crossbar
-        line(ctx, cx - 44 + sway, top + 20, ox + 5, oy, '#555555');
-        line(ctx, cx + 44 + sway, top + 20, ox + w - 5, oy, '#555555');
-        // CRT Monitor silhouette
-        const mw = R(w * 0.62);
-        const mh = R(h * 0.66);
-        rect(ctx, ox, oy, mw, mh, '#000000');
-        frame(ctx, ox, oy, mw, mh, hi);
-        frame(ctx, ox + 3, oy + 3, mw - 6, mh - 8, mid);
-        rect(ctx, ox + 6, oy + 6, Math.max(4, mw - 14), 2, hi);
-        rect(ctx, ox + 6, oy + 10, Math.max(4, mw - 18), 2, mid);
-        // Monitor neck & keyboard deck
-        rect(ctx, ox + R(mw * 0.35), oy + mh, R(mw * 0.3), 4, mid);
-        rect(ctx, ox + 2, oy + mh + 4, mw - 4, 5, hi);
-        rect(ctx, ox + 4, oy + mh + 6, mw - 8, 1, '#000000');
-        // Adjacent mini-tower chassis with floppy slot & power LED
-        const tx = ox + mw + 4;
-        const tw = Math.max(12, w - mw - 4);
-        rect(ctx, tx, oy + 2, tw, h - 2, '#000000');
-        frame(ctx, tx, oy + 2, tw, h - 2, hi);
-        rect(ctx, tx + 3, oy + 6, tw - 6, 2, hi); // floppy bay
-        rect(ctx, tx + 3, oy + 11, tw - 6, 2, mid); // CD bay
-        rect(ctx, tx + 3, oy + h - 8, 3, 3, Math.floor(t * 3 + ox) % 2 ? '#ffffff' : mid);
-      };
-      drawMiniPC(cx - 46 + sway, cy - 22, 92, 52, '#ffffff', '#aaaaaa');
-      drawMiniPC(16 - sway, cy - 12, 56, 36, '#aaaaaa', '#555555');
-      drawMiniPC(W - 72 - sway, cy - 12, 56, 36, '#aaaaaa', '#555555');
-    },
-    detail: ({ ctx, t, cx, cy, rise }) => {
-      // A flickering ghost copy of the central chassis, as if the VM were being duplicated.
-      if (Math.floor(t * 3) % 4 === 0) {
-        frame(ctx, cx - 53, cy - 34, 112, 74, '#555555');
+    base: ({ ctx, t, W, cx, top, bot, cy, H }) => {
+      // The hypervisor as puppeteer, inside Ring −1's hall of mirrors: three receding mirror frames, the hypervisor's
+      // eye set in the control bar at the top, and three guest machines (rack cabinets, Ring −1's guests) hanging
+      // from its strings. One motion (S3): the guests swinging slowly. Mid and dark tones only (S2).
+      for (let k = 0; k < 3; k++) {
+        const fw = Math.max(24, R((W - 16) * (1 - k * 0.12)));
+        const fh = Math.max(20, R((H - 16) * (1 - k * 0.12)));
+        frame(ctx, cx - R(fw / 2), cy - R(fh / 2), fw, fh, k === 1 ? '#aaaaaa' : '#555555');
       }
-      rise(6, 8, 41, '#aaaaaa', 2);
+      const barY = top + 16;
+      const barHalf = Math.min(R(W * 0.36), 130);
+      rect(ctx, cx - barHalf, barY, barHalf * 2, 4, '#555555');
+      rect(ctx, cx - barHalf, barY, barHalf * 2, 1, '#aaaaaa');
+      rect(ctx, cx - 2, top + 6, 4, 10, '#555555');
+      // The eye, fixed in the bar and looking down at its guests.
+      disc(ctx, cx, barY + 2, 8, '#000000');
+      ring(ctx, cx, barY + 2, 8, '#aaaaaa');
+      disc(ctx, cx, barY + 4, 3, '#555555');
+      const drawRack = (gx: number, gy: number, gw: number, gh: number) => {
+        rect(ctx, gx, gy, gw, gh, '#000000');
+        frame(ctx, gx, gy, gw, gh, '#aaaaaa');
+        rect(ctx, gx + 1, gy + 1, gw - 2, 3, '#555555');
+        for (let uy = gy + 6; uy + 5 <= gy + gh - 3; uy += 7) {
+          rect(ctx, gx + 3, uy, gw - 6, 5, '#555555');
+          rect(ctx, gx + 3, uy, gw - 6, 1, '#aaaaaa');
+          rect(ctx, gx + 5, uy + 2, Math.max(4, gw - 16), 1, '#000000');
+          rect(ctx, gx + gw - 7, uy + 2, 2, 2, '#aaaaaa');
+        }
+      };
+      const guests = [
+        { at: -0.62, w: 30, h: Math.min(58, R(H * 0.34)), y: cy - 4 },
+        { at: 0, w: 40, h: Math.min(76, R(H * 0.42)), y: cy - 14 },
+        { at: 0.62, w: 30, h: Math.min(58, R(H * 0.34)), y: cy - 4 },
+      ];
+      guests.forEach((g, k) => {
+        const sw = R(Math.sin(t * 0.4 + k * 2.1) * 3);
+        const gx = cx + R(barHalf * g.at) - R(g.w / 2) + sw;
+        const ax = cx + R(barHalf * g.at);
+        // Two strings from the bar to the rack's top corners (the middle guest's skirt the eye).
+        line(ctx, ax - (k === 1 ? 12 : 6), barY + 4, gx + 2, g.y, '#555555');
+        line(ctx, ax + (k === 1 ? 12 : 6), barY + 4, gx + g.w - 3, g.y, '#555555');
+        drawRack(gx, g.y, g.w, g.h);
+      });
+      // The hall's floor line the guests never quite touch.
+      rect(ctx, 8, bot - 10, W - 16, 1, '#555555');
     },
   },
+
   critters: {
     motions: [MotionType.Mirror, MotionType.Perch],
     count: 2,

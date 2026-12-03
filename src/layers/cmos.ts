@@ -95,7 +95,7 @@ const ANCHORS: EntityDef[] = [
 ];
 
 export const cmos: LayerArt = {
-  family: 'drivers',
+  family: 'ring-3',
   wiki: 'https://en.wikipedia.org/wiki/CMOS',
   blurb: text('layers.cmos.blurb'),
   palette: 'wafer',

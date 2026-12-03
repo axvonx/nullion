@@ -14,6 +14,7 @@ export type PaletteMode =
   | 'ice'
   | 'sodium'
   | 'teal'
+  | 'sepia'
   | 'blueprint'
   | 'wafer'
   | 'euv'
@@ -36,6 +37,8 @@ const ICE: RGB[] = [[2, 6, 16], [16, 44, 86], [60, 130, 200], [186, 230, 255]];
 /** Warm yellow phosphor for VMM, and teal phosphor for EPT: Endless reads green, sodium, ice, teal (S5). */
 const SODIUM: RGB[] = [[12, 9, 0], [84, 66, 6], [196, 160, 32], [255, 240, 150]];
 const TEAL: RGB[] = [[0, 12, 12], [6, 62, 60], [28, 156, 142], [160, 252, 236]];
+/** Sepia for SMRAM: a still photograph, Ring −2's grey warmed so the two don't match (S5). */
+const SEPIA: RGB[] = [[12, 10, 6], [72, 60, 46], [134, 114, 90], [194, 176, 150], [240, 230, 210]];
 /** Crisp cyan/white blueprint schematic for Microarchitecture & RTL. */
 const BLUEPRINT: RGB[] = [[4, 12, 24], [18, 56, 102], [58, 178, 230], [228, 248, 255]];
 /** 4-color semiconductor lithography wafer masks (substrate, teal diffusion, violet poly, copper metal, white via). */
@@ -158,6 +161,7 @@ const RAMP_MAP = {
   ice: makeRamp(ICE),
   sodium: makeRamp(SODIUM),
   teal: makeRamp(TEAL),
+  sepia: makeRamp(SEPIA),
   blueprint: makeRamp(BLUEPRINT),
   euv: makeRamp(EUV),
   abyss: makeRamp(ABYSS),

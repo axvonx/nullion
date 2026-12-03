@@ -180,6 +180,7 @@ const NAME_INK: Record<PaletteMode, [string, NamePattern]> = {
   ice: ['#3c82c8', 'dots'],
   sodium: ['#c4a020', 'dots'],
   teal: ['#1c9c8e', 'dots'],
+  sepia: ['#86725a', 'dots'],
   gray: ['#464646', 'checker'],
   onebit: ['#e8eeff', 'dots'],
   amber: ['#582c04', 'checker'],

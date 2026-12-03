@@ -7,6 +7,10 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Setpieces, Endless layers join their families:** VMM is the hypervisor as puppeteer in Ring −1's hall of
+  mirrors, its eye in the control bar and rack guests swinging on the strings; EPT is Ring −1's mirror laid flat, the
+  host page table the guest table's dim reflection; SMRAM is Ring −2's stopped time, a longcase clock chained shut in
+  a strongroom of deposit boxes, in a new sepia palette (it was the same grey as Ring −2).
 - **Setpieces, Endless leftovers:** VMM is a warm sodium-yellow phosphor and EPT a teal one, so Endless no longer
   runs four greens in a row; Internet's routing arcs are cables sagging between poles; Browser, Linker,
   Arch & interrupt, PCIe / DMA, EPT and CMOS each keep at most one slow motion and drop their brightest tones (CMOS's

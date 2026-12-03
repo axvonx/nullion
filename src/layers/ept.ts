@@ -110,35 +110,44 @@ export const ept: LayerArt = {
     entities();
   },
   setpiece: {
-    base: ({ ctx, W, cx, top, bot, cy }) => {
-      // Two stacks of page-table slabs (guest physical above, host physical below), joined by three translation shafts
-      // clamped with IOMMU padlocks. Still (S3); no brightest tone (S2).
-      const drawIsoSlab = (sy: number, hi: string, mid: string) => {
-        const rows = 5;
-        const cols = 8;
-        const slabW = Math.min(W - 44, 240);
-        const cellW = Math.max(12, Math.floor(slabW / cols));
-        const xStart = cx - R((cols * cellW) / 2);
+    base: ({ ctx, W, cx, top, bot, cy, H }) => {
+      // EPT as Ring −1's mirror laid flat: the guest-physical page table above a horizontal mirror and the
+      // host-physical table below as its dimmer reflection, inside Ring −1's receding frames. Three translation
+      // shafts join them, clamped by IOMMU padlocks where they cross the mirror. Still (S3); no brightest tone (S2).
+      for (let k = 0; k < 3; k++) {
+        const fw = Math.max(24, R((W - 16) * (1 - k * 0.1)));
+        const fh = Math.max(20, R((H - 16) * (1 - k * 0.1)));
+        frame(ctx, cx - R(fw / 2), cy - R(fh / 2), fw, fh, '#555555');
+      }
+      const rows = 5;
+      const cols = 8;
+      const cellW = Math.max(12, Math.floor(Math.min(W - 44, 240) / cols));
+      const xStart = cx - R((cols * cellW) / 2);
+      const drawSlab = (sy: number, reflected: boolean) => {
         for (let r = 0; r < rows; r++) {
-          const skew = (r - 2) * 5;
-          const ry = sy + r * 6;
+          const skew = ((reflected ? rows - 1 - r : r) - 2) * 5;
           for (let col = 0; col < cols; col++) {
             const x = xStart + col * cellW + skew;
             const light = (r + col) % 2 === 0;
-            rect(ctx, x, ry, cellW - 1, 5, light ? mid : '#000000');
-            frame(ctx, x, ry, cellW, 6, hi);
+            if (reflected) {
+              rect(ctx, x, sy + r * 6, cellW - 1, 5, light ? '#555555' : '#000000');
+            } else {
+              rect(ctx, x, sy + r * 6, cellW - 1, 5, light ? '#555555' : '#000000');
+              frame(ctx, x, sy + r * 6, cellW, 6, '#aaaaaa');
+            }
           }
         }
       };
       const topP = top + 16;
-      const botP = bot - 48;
-      drawIsoSlab(topP, '#aaaaaa', '#555555');
-      drawIsoSlab(botP, '#aaaaaa', '#555555');
-      // 3 bold address-translation beams passing through padlocked IOMMU quarantine rings
-      for (let k = 0; k < 3; k++) {
-        const lx = R(W * (0.22 + k * 0.28));
-        rect(ctx, lx - 1, topP + 26, 3, Math.max(12, botP - (topP + 26)), '#555555');
-        // Quarantine ring + mini padlock clamp mid-beam
+      const botP = bot - 46;
+      drawSlab(topP, false);
+      drawSlab(botP, true);
+      const shafts = [0, 1, 2].map((k) => R(W * (0.22 + k * 0.28)));
+      for (const lx of shafts) rect(ctx, lx - 1, topP + 30, 3, Math.max(12, botP - (topP + 30)), '#555555');
+      // The mirror: a silvered line with its dark backing.
+      rect(ctx, 8, cy + 3, W - 16, 1, '#aaaaaa');
+      rect(ctx, 8, cy + 4, W - 16, 1, '#555555');
+      for (const lx of shafts) {
         ring(ctx, lx, cy, 11, '#aaaaaa');
         ring(ctx, lx, cy, 9, '#555555');
         rect(ctx, lx - 5, cy - 2, 11, 8, '#000000');
@@ -148,8 +157,8 @@ export const ept: LayerArt = {
         rect(ctx, lx, cy + 1, 1, 3, '#aaaaaa');
       }
     },
-
   },
+
   critters: {
     motions: [MotionType.Grid, MotionType.Mirror],
     count: 2,

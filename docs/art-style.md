@@ -79,6 +79,13 @@ Uarch multiplexer shape) and almost nothing (Runtime). These rules apply to ever
   layers in a row (Firmware, VMM, Ring −1, EPT); on 2026-12-02 they became green, `sodium`, `ice` and `teal`.
 - **True Endless is exempt (owner, 2026-12-02).** The Slab Spa and the Kthread Kabin are the machine's dreams and
   don't follow the dive's design rules: not these setpiece rules, and not the props' view rule (rule 5).
+- **S6. An Endless layer lives in its family's setting, in its own colour (owner, 2026-12-03).** Each Endless-only
+  layer belongs to a Daily layer (`family` in its module) and takes that layer's setting and motifs: VMM and EPT are
+  rooms of Ring −1's hall of mirrors, SMRAM is Ring −2's stopped clock. Its colours are related to the family's but
+  not the same (S5): VMM `sodium` and EPT `teal` beside Ring −1's `ice`, SMRAM `sepia` beside Ring −2's grey.
+- **The deep silicon run is its own family in practice (owner, 2026-12-03).** Microarchitecture, RTL, CMOS,
+  Lithography and Bandgap are machines on the way down through the chip; they don't have to look like Ring −3's die
+  floorplan. Landauer is the finale's black hole and is left as it is.
 
 ### Audit, 2026-12-02
 
