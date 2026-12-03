@@ -1,0 +1,10 @@
+# Background commands nullion's own status lines already show: category builds. Their stages come from
+# scripts/bank/runs/<id>/state.json (.claude/statusline-project), whichever script drives the pipeline.
+# The status line's generic background-jobs line (~/.claude/bin/statusline.py) skips a background shell whose
+# command matches any line below, so a build never shows twice. Python regex, searched in the command, one a line.
+#
+# build.py runs the pipeline only for these subcommands (fetch, derive, score, check and status do not, and stay
+# on the generic line).
+(bank:build|scripts/bank/build\.py)\b[^|;&]*?\s(all|new|drafts|resource)\b
+scripts/bank/pipeline\.py\b
+scripts/bank/resource\.py\b

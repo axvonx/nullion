@@ -16,6 +16,10 @@ Line 2  what needs you: failed and paused counts, then each failed one with its 
         "thin" for too few candidates, else the error's type; a guard message such as a refused rerun is looked
         past, to the run's real failure), then paused ones with how long ago they stopped.
 Each line appears only when it has something; every item starts with its icon, so single spaces separate them.
+
+The status line also has a generic background-jobs line for the session's background shells. A build started as a
+background shell is already on the lines above, so `.claude/statusline-claims` lists the commands that start one
+and the generic line skips them: a new script that drives the pipeline gets a pattern there.
 """
 import json
 import os

@@ -9,4 +9,6 @@ Reply with exactly this legend (no other text, no tool calls):
 
 **Line 3: what needs you** (only when something does). ✗ failed and ⏸ paused counts, then each failed draft with its stage and why (a gate's value like `78%`, `thin` for too few candidates, else the error's type; a refused rerun is looked past to the real failure), then paused ones (the process died or was interrupted) with how long ago.
 
+**Last line: background jobs** (only while one runs). The count, then each of this session's background shells: spinner, its name, its stage if it reports one, and the time since it started. A job that knows its total (it writes `~/.claude/job-status/<pid>.json`) fills its name green from the left; one that does not shows name and clock only, never an estimate. A job whose process has died is dropped; `+N more` when they do not fit. Category builds are never here: `.claude/statusline-claims` leaves them to line 2.
+
 A failure stays on line 3 until it is fixed (a state, not a time window, the same in every session). Short names: hand-picked in `.claude/statusline-project` (SHORT), else generic words dropped and long ones turned to initials. Refresh every 2 s; every timer is computed from recorded start times.
