@@ -15,11 +15,15 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     "Endless" keeps its name and only "True Endless" is renamed. "The Full Stack" is held as a candidate name for the
     achievement of reaching the Landauer limit. It stays a separate stack from Endless, with fast travel once unlocked.
   - *Name: a Null-based name, with lore behind it (owner's direction; the name itself is open).* "The Null" alone says
-    too little and "The Null Page" is a layer's name, not the mode's. Candidates: Nullspace (in linear algebra the
-    null space of a map is everything it sends to zero, and its other name is the kernel), Null Island (the real joke
-    place at 0°N 0°E where broken coordinates land), Null and Void, Nullwhere, Nullaby, /dev/null, and Nullion itself
-    as a title drop. Reveal line candidate: "You have reached the end of Endless." then "Nothing lies beyond."
-  - *Lore threads (combine freely):* (a) Landauer's limit is the price of erasing a bit, erasing means resetting to
+    too little and "The Null Page" is a layer's name, not the mode's. The owner wants an abstract space or place name
+    that plays on the place called Nothing being the most crowded one; Nullspace was turned down (it drags in a matrix
+    concept with nothing to build on) and so was Nullion (means nothing). Candidates: Nulland (the owner's; it also
+    reads "Null and", so "Nulland Void"), the Nullitude (multitude), Nulltropolis, the Plenum (a space entirely full,
+    the opposite of a void, and the cable space under a data centre's floor), Nonesuch, Nulltopia (utopia already
+    means "no place"), the Nullarium, Nilheim, Much Nothing and Nothing-on-Sea (village and resort names), the
+    Nullarbor (a real plain named "no trees", here full of them), Null Island, Nullwhere, Nullaby. Its address can be
+    0.0.0.0, which means both no address and every address. Reveal line candidate: "You have reached the end of Endless." then "Nothing lies beyond."
+  - *Lore threads (owner, 2026-12-03: (a) is the lead story, the rest support it):* (a) Landauer's limit is the price of erasing a bit, erasing means resetting to
     zero, and the price is paid in heat, so every bit ever erased ended up here and the place is warm (the slab spa's
     hot water); (b) below the limit nothing can be erased, so nothing is lost: no hearts, and everything can be
     undone; (c) reversible computing only stays free if it goes slowly, which is why this is a stroll; (d) every null
