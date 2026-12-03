@@ -14,7 +14,12 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   - *Decided (owner):* it is **a stroll**: no watchdog, no hearts; you leave only by summoning the Landauer limit.
     "Endless" keeps its name and only "True Endless" is renamed. "The Full Stack" is held as a candidate name for the
     achievement of reaching the Landauer limit. It stays a separate stack from Endless, with fast travel once unlocked.
-  - *Name: a Null-based name, with lore behind it (owner's direction; the name itself is open).* "The Null" alone says
+  - *Working names (owner, 2026-12-03; nothing renamed in code):* the realm is **the Nulland Void** ("Null and
+    Void"), everyone in it calls it **Nothing**, and **Nulltopia** is its main settled region or civilisation. The
+    nickname carries the joke in copy; candidates: "Here goes Nothing" (enter), "Nothing lies beyond" (reveal),
+    "Nothing to lose" (no hearts), "Nothing was lost" or "Thanks for Nothing" (exit), and regions Next to Nothing,
+    Nothing to See Here, Sweet Nothings. How the name was reached:
+  - *Name: a Null-based name, with lore behind it (owner's direction).* "The Null" alone says
     too little and "The Null Page" is a layer's name, not the mode's. The owner wants an abstract space or place name
     that plays on the place called Nothing being the most crowded one; Nullspace was turned down (it drags in a matrix
     concept with nothing to build on) and so was Nullion (means nothing). Candidates: Nulland (the owner's; it also
