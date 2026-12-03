@@ -82,6 +82,7 @@ HN_PEOPLE = CORPORA / "derived" / "hn-people.json"
 # "y1" is no longer asked for: it is `now` minus `y2`. The cache still holds it from the pilot's runs.
 HN_WINDOWS = {"prev": (T_PREV, T0), "now": (T0, NOW), "y2": (T_MID, NOW), "y1": (T0, T_MID)}
 HN_SPACING = 0.4                               # seconds between requests, all threads: 9,000 an hour
+HN_TRIES, HN_RETRY_WAIT = 4, 60                # a request that fails for a passing reason: this often, this far apart
 
 HN_SOLO, SOLO_FACTOR = 50, 3                   # Hacker News alone: a bare-phrase query, this many (mentions, and people) and this multiple
 HN_BOTH, WIKI_MIN, BOTH_FACTOR = 20, 300, 2    # with Wikipedia agreeing: lower bars on each
@@ -297,13 +298,20 @@ class HackerNews:
             "numericFilters": f"created_at_i>={lo},created_at_i<{hi}",
             **({"attributesToRetrieve": "author,story_id,created_at_i", "attributesToHighlight": ""} if hits else {})})
         req = urllib.request.Request(url, headers={"User-Agent": "corpus-count/0.1"})
-        try:
-            d = json.load(urllib.request.urlopen(req, timeout=60))
-        except urllib.error.HTTPError as e:  # throttled or a server hiccup: wait once; a second failure propagates
-            if e.code not in (429, 500, 502, 503):
-                raise
-            time.sleep(60)
-            d = json.load(urllib.request.urlopen(req, timeout=60))
+        d: dict = {}
+        for attempt in range(HN_TRIES):
+            # Throttled, a server hiccup, or the network gone for a moment (the machine slept twice in a 9-hour
+            # run and each wake-up was a read timeout that ended it): wait and ask again; the last failure propagates.
+            try:
+                d = json.load(urllib.request.urlopen(req, timeout=60))
+                break
+            except urllib.error.HTTPError as e:
+                if e.code not in (429, 500, 502, 503) or attempt == HN_TRIES - 1:
+                    raise
+            except (TimeoutError, urllib.error.URLError, ConnectionError):
+                if attempt == HN_TRIES - 1:
+                    raise
+            time.sleep(HN_RETRY_WAIT)
         enforce(isinstance(d.get("nbHits"), int), f"Hacker News search returned no hit count for {q!r}")
         return d
 

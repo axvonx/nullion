@@ -1214,6 +1214,26 @@ class Recency(unittest.TestCase):
         self.assertEqual(qs, {"ALL(*) parsing": [("antlr4 adaptive ll", None)]})
         self.assertIn("removed 1 cached queries", out)
 
+    def test_a_passing_network_failure_is_asked_again(self):
+        # The machine slept during the whole-bank run; the read that was open at each wake-up timed out and ended it.
+        RC = load("recency_n", "scripts/bank/recency.py")
+        replies = [TimeoutError("The read operation timed out"), io.BytesIO(b'{"nbHits": 7, "hits": []}')]
+
+        def urlopen(req, timeout):
+            r = replies.pop(0)
+            if isinstance(r, Exception):
+                raise r
+            return r
+
+        with mock.patch.object(RC, "HN_CACHE", pathlib.Path("/nonexistent/c")), mock.patch.object(RC, "HN_PEOPLE", pathlib.Path("/nonexistent/p")), \
+                mock.patch.object(RC.urllib.request, "urlopen", urlopen), mock.patch.object(RC.time, "sleep") as sleep:
+            hn = RC.HackerNews()
+            self.assertEqual(hn.ask(("ghostty", None), 0, 10)["nbHits"], 7)
+            sleep.assert_called_with(RC.HN_RETRY_WAIT)
+            replies.extend([TimeoutError("still down")] * RC.HN_TRIES)
+            with self.assertRaises(TimeoutError):  # a failure that stays is not swallowed
+                hn.ask(("ghostty", None), 0, 10)
+
     def test_the_lift_never_reaches_off_by_one(self):
         import score as S  # pyright: ignore[reportMissingImports]
         self.assertEqual(S.RECENCY_LIFT, {"heisenbug": "race", "race": "leak", "leak": "npe"})
