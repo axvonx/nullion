@@ -8,6 +8,7 @@ import { R, TAU, disc, fill, frame, line, mod, px, rect, ring } from './shared/d
 import { amb, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const PROPS: EntityDef[] = [
   amb('mk-pneumatic', [20, 34], (p, k) => {
@@ -213,8 +214,9 @@ export const meMinixKern: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse12', filterHz: 3400, q: 2.6, gainScale: 0.78, reverbWet: 0.08, short: true },
+    root: 'C1',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('C1', 3),
     critterExit: { freq: 520, crush: false },
     critterCall: meMinixUser.sound.critterCall,
   },

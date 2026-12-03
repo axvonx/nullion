@@ -8,6 +8,7 @@ import { R, disc, fill, frame, mod, rect, ring } from './shared/draw-kit';
 import { aby, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const PROPS: EntityDef[] = [
   aby('bg-tunnel-wall', [20, 18], (p, k) => {
@@ -194,8 +195,9 @@ export const bandgap: LayerArt = {
   },
   sound: {
     timbre: { wave: 'sine', filterHz: 2600, q: 1.2, gainScale: 0.76, reverbWet: 0.38 },
+    root: 'C1',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('C1', 7),
     critterExit: { freq: 520, crush: false },
     critterCall: litho.sound.critterCall,
   },

@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { ALL_LAYER_IDS } from '../core/layers';
 import { TIER_IDS } from '../core/tiers';
 import { LAYER_ART } from '../layers';
-import { SoundEngine, encodeWav, normalizeVolume } from './sound';
+import { BED, SoundEngine, encodeWav, normalizeVolume } from './sound';
 
 function makeMockAudioContext() {
   let oscCount = 0;
@@ -10,9 +10,12 @@ function makeMockAudioContext() {
   let pannerCount = 0;
   let shaperCount = 0;
   let stopped = 0;
+  const targets: number[][] = [];
   const param = () => ({
     setValueAtTime() {},
-    setTargetAtTime() {},
+    setTargetAtTime(...args: number[]) {
+      targets.push(args);
+    },
     linearRampToValueAtTime() {},
     exponentialRampToValueAtTime() {},
     cancelScheduledValues() {},
@@ -91,7 +94,7 @@ function makeMockAudioContext() {
       };
     }
   }
-  return { MockAudioContext, counts: () => ({ oscCount, noiseCount, pannerCount, shaperCount, stopped }) };
+  return { MockAudioContext, targets, counts: () => ({ oscCount, noiseCount, pannerCount, shaperCount, stopped }) };
 }
 
 describe('sound engine', () => {
@@ -104,6 +107,26 @@ describe('sound engine', () => {
     expect(LAYER_ART.kernel.sound.timbre.wave).toBe('pulse12');
     expect(LAYER_ART['ring-3'].sound.timbre.short).toBe(true);
     expect(LAYER_ART.landauer.sound.timbre.wave).toBe('sine');
+  });
+
+  it('builds every bed as breathing voices (voice, twin, swell) that thin after a while on one layer', () => {
+    const { MockAudioContext, targets, counts } = makeMockAudioContext();
+    const prevWin = globalThis.window;
+    (globalThis as unknown as { window: { AudioContext: unknown } }).window = { AudioContext: MockAudioContext };
+    try {
+      const engine = new SoundEngine();
+      engine.unlock(); // starts on Application's bed
+      expect(counts().oscCount).toBe(3 * LAYER_ART.application.sound.drones.length);
+      expect(targets).toContainEqual([BED.thinLevel, BED.thinAfterSec, BED.thinTau]);
+      const before = counts().oscCount;
+      engine.setLayer('ring-3');
+      expect(counts().oscCount - before).toBe(3 * LAYER_ART['ring-3'].sound.drones.length);
+      const atRing3 = counts().oscCount;
+      engine.setLayer('ring-2'); // frozen: no bed at all
+      expect(counts().oscCount).toBe(atRing3);
+    } finally {
+      (globalThis as unknown as { window: unknown }).window = prevWin;
+    }
   });
 
   it('goes fully silent in the background (tab hidden or window unfocused) and comes back with the page', () => {

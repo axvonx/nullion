@@ -7,6 +7,7 @@ import { R, fill, line, mod, px, rect, ring } from './shared/draw-kit';
 import { net, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const PROPS: EntityDef[] = [
   ent('net-router', [[16, 11]], (p) => {
@@ -282,8 +283,9 @@ export const internet: LayerArt = {
   },
   sound: {
     timbre: { wave: 'triangle', filterHz: 5200, q: 0.8, gainScale: 1.0, reverbWet: 0.24 },
+    root: 'G4',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('G4', 5),
     critterExit: { freq: 520, crush: false },
     critterCall: application.sound.critterCall,
   },

@@ -404,6 +404,7 @@ export const ringMinus2: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse25', filterHz: 1300, q: 2.2, gainScale: 0.8, reverbWet: 0 },
+    root: 'Eb1',
     ambienceLevel: 0.0001,
     drones: [],
     critterExit: { freq: 520, crush: false },

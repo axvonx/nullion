@@ -6,6 +6,7 @@ import { kernel } from './kernel';
 import { fill, mod, rect } from './shared/draw-kit';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 // 1978 · The Kthread Kabin (cozy log cabin of off-duty kworkers, workqueue logs & softirq hearth)
 const PROPS: EntityDef[] = [
@@ -230,8 +231,9 @@ export const kthreadKabin: LayerArt = {
   },
   sound: {
     timbre: { wave: 'triangle', filterHz: 2000, q: 1.4, gainScale: 0.8, reverbWet: 0.28 },
+    root: 'G3',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('G3', 4),
     critterExit: { freq: 520, crush: false },
     critterCall: kernel.sound.critterCall,
   },

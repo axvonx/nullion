@@ -7,6 +7,7 @@ import { fill, mod, rect } from './shared/draw-kit';
 import { E, K, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const WK: K = { i: '#08060e', d: '#9448d4', m: '#24989c', l: '#e88438', h: '#f8f6f0', w: '#e88438', wl: '#f8f6f0', o: '#9448d4', ol: '#e88438', a: '#f8f6f0', b: '#24989c', g: '#24989c', c: '#f8f6f0', r: '#e88438' };
 
@@ -176,8 +177,9 @@ export const cmos: LayerArt = {
   },
   sound: {
     timbre: { wave: 'triangle', filterHz: 3200, q: 1.8, gainScale: 0.82, reverbWet: 0.18 },
+    root: 'C1',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('C1', 8),
     critterExit: { freq: 520, crush: false },
     critterCall: (snd, t, p) => {
       snd.fmVoice({ carrierHz: 660, modRatio: 3.1, modIndex: 120, at: t, dur: 0.09, gain: 0.18, pan: p });

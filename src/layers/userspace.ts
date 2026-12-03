@@ -523,8 +523,9 @@ export const userspace: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse12', filterHz: 2800, q: 2.0, gainScale: 0.86, reverbWet: 0.16 },
+    root: 'C3',
     ambienceLevel: 0.06,
-    drones: [{ freq: 82.41, wave: 'triangle', filterHz: 190, gain: 0.35 }],
+    drones: [{ interval: 0, wave: 'triangle', filterHz: 220, gain: 0.35 }],
     critterExit: { freq: 520, crush: false },
     critterCall: (snd, t, p) => {
       // Mischievous low crunchy daemon mutter / double chuckle

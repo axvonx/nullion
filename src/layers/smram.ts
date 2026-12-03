@@ -7,6 +7,7 @@ import { PLATE, R, disc, frame, px, rect, ring } from './shared/draw-kit';
 import { E, K, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const SK: K = { i: '#0c0c0c', d: '#464646', m: '#828282', l: '#bebebe', h: '#f0f0f0', w: '#828282', wl: '#bebebe', o: '#464646', ol: '#828282', a: '#f0f0f0', b: '#bebebe', g: '#828282', c: '#f0f0f0', r: '#f0f0f0' };
 
@@ -211,8 +212,9 @@ export const smram: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse25', filterHz: 1300, q: 2.2, gainScale: 0.8, reverbWet: 0 },
+    root: 'D1',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('D1', 5),
     critterExit: { freq: 520, crush: false },
   },
 };

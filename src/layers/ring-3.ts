@@ -474,8 +474,12 @@ export const ringMinus3: LayerArt = {
   },
   sound: {
     timbre: { wave: 'square', filterHz: 6000, q: 0.7, gainScale: 0.88, reverbWet: 0, short: true },
+    root: 'C1',
     ambienceLevel: 0.05,
-    drones: [{ freq: 55, wave: 'square', filterHz: 140, gain: 0.25 }],
+    drones: [
+      { interval: 0, wave: 'square', filterHz: 140, gain: 0.25 },
+      { interval: 24, wave: 'square', filterHz: 400, gain: 0.05 },
+    ],
     critterExit: { freq: 520, crush: true },
     critterCall: (snd, t, p) => {
       // Stark 1-bit piezo bit-mote snap

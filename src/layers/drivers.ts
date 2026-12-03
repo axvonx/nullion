@@ -543,8 +543,12 @@ export const drivers: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse12', filterHz: 2800, q: 2.0, gainScale: 0.86, reverbWet: 0.16 },
+    root: 'Eb2',
     ambienceLevel: 0.06,
-    drones: [{ freq: 82.41, wave: 'triangle', filterHz: 190, gain: 0.35 }],
+    drones: [
+      { interval: 0, wave: 'triangle', filterHz: 190, gain: 0.35 },
+      { interval: 12, wave: 'sine', filterHz: 400, gain: 0.1 },
+    ],
     critterExit: { freq: 520, crush: true },
     critterCall: (snd, t, p) => {
       // Fast bus-beetle click-clack skitter

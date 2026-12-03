@@ -6,6 +6,7 @@ import { libraries } from './libraries';
 import { R, fill, frame, line, mod, px, rect } from './shared/draw-kit';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const PROPS: EntityDef[] = [
   ent(
@@ -573,8 +574,9 @@ export const slabSpa: LayerArt = {
   },
   sound: {
     timbre: { wave: 'sine', filterHz: 1800, q: 1.0, gainScale: 0.78, reverbWet: 0.45 },
+    root: 'C4',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('C4', 4),
     critterExit: { freq: 520, crush: false },
     critterCall: libraries.sound.critterCall,
   },

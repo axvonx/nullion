@@ -565,8 +565,9 @@ export const kernel: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse12', filterHz: 2800, q: 2.0, gainScale: 0.86, reverbWet: 0.16 },
+    root: 'G2',
     ambienceLevel: 0.06,
-    drones: [{ freq: 82.41, wave: 'triangle', filterHz: 190, gain: 0.35 }],
+    drones: [{ interval: 0, wave: 'triangle', filterHz: 190, gain: 0.35 }],
     critterExit: { freq: 420, crush: true },
     critterCall: (snd, t, p) => {
       // Robotic thread-bot servo blip + crisp 2-pip IRQ chirp

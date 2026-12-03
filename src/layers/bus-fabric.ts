@@ -7,6 +7,7 @@ import { R, fill, line, mod, px, rect } from './shared/draw-kit';
 import { E, K, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const FK: K = { i: '#000000', d: '#ff55ff', m: '#55ffff', l: '#ffffff', h: '#ffffff', w: '#ff55ff', wl: '#ffffff', o: '#ff55ff', ol: '#55ffff', a: '#ffffff', b: '#ff55ff', g: '#55ffff', c: '#ffffff', r: '#ff55ff' };
 
@@ -201,8 +202,9 @@ export const busFabric: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse12', filterHz: 2800, q: 2.0, gainScale: 0.86, reverbWet: 0.16 },
+    root: 'D2',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('D2', 5),
     critterExit: { freq: 520, crush: false },
     critterCall: drivers.sound.critterCall,
   },

@@ -7,6 +7,7 @@ import { fill, frame, line, mod, rect } from './shared/draw-kit';
 import { byc, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const PROPS: EntityDef[] = [
   byc('bc-chopper', [22, 18], (p, k) => {
@@ -247,8 +248,9 @@ export const bytecode: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse25', filterHz: 3600, q: 1.4, gainScale: 0.92, reverbWet: 0.2 },
+    root: 'Bb3',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('Bb3', 5),
     critterExit: { freq: 520, crush: false },
     critterCall: runtime.sound.critterCall,
   },

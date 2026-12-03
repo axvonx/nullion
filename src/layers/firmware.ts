@@ -458,8 +458,12 @@ export const firmware: LayerArt = {
   },
   sound: {
     timbre: { wave: 'square', filterHz: 4200, q: 1.0, gainScale: 0.84, reverbWet: 0.1 },
+    root: 'C2',
     ambienceLevel: 0.06,
-    drones: [{ freq: 60, wave: 'triangle', filterHz: 160, gain: 0.4 }],
+    drones: [
+      { interval: 0, wave: 'triangle', filterHz: 160, gain: 0.4 },
+      { interval: 12, wave: 'sine', filterHz: 400, gain: 0.1 },
+    ],
     critterExit: { freq: 520, crush: false },
     critterCall: (snd, t, p) => {
       // Sentinel drone: distant miniature 1000 Hz POST ping + relay click

@@ -7,6 +7,7 @@ import { R, disc, fill, line, mod, rect, ring } from './shared/draw-kit';
 import { E, K, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const EK: K = { i: '#080412', d: '#3a1876', m: '#8e4ee8', l: '#f4ecff', h: '#f4ecff', w: '#8e4ee8', wl: '#f4ecff', o: '#3a1876', ol: '#8e4ee8', a: '#f4ecff', b: '#f4ecff', g: '#8e4ee8', c: '#f4ecff', r: '#f4ecff' };
 
@@ -172,8 +173,9 @@ export const litho: LayerArt = {
   },
   sound: {
     timbre: { wave: 'sine', filterHz: 2600, q: 1.2, gainScale: 0.76, reverbWet: 0.38 },
+    root: 'C1',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('C1', 2),
     critterExit: { freq: 520, crush: false },
     critterCall: (snd, t, p) => {
       const f = 880 + Math.random() * 320;

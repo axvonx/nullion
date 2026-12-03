@@ -590,8 +590,9 @@ export const application: LayerArt = {
   },
   sound: {
     timbre: { wave: 'triangle', filterHz: 5200, q: 0.8, gainScale: 1.0, reverbWet: 0.24 },
+    root: 'C4',
     ambienceLevel: 0.045,
-    drones: [{ freq: 261.63, wave: 'sine', filterHz: 420, gain: 0.22 }],
+    drones: [{ interval: 0, wave: 'sine', filterHz: 420, gain: 0.22 }],
     critterExit: { freq: 680, crush: false },
     critterCall: (snd, t, p) => {
       // Cheerful little 2–3 note pixel songbird chirp

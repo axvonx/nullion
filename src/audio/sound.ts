@@ -1,5 +1,6 @@
 import { playSingularityBloom, playSingularityScore, renderScoreBed, type ScoreBed, type ScoreCues } from './singularity-score';
-import type { LayerId } from '../core/layers';
+import { ALL_LAYER_IDS, type LayerId } from '../core/layers';
+import { hzOf, type NoteName } from './tonal';
 import { LAYER_ART } from '../layers';
 import type { TierId } from '../core/tiers';
 import { CASCADE, TEASE_AT, WOMM } from '../render/reaction-fx';
@@ -117,17 +118,40 @@ export interface SoundKit {
 /** One layer sound recipe: `t` is the audio clock now, `pan` the call's stereo position. */
 export type SoundRecipe = (k: SoundKit, t: number, pan: number) => void;
 
-/** One steady oscillator of a layer's room-tone bed. */
+/** One voice of a layer's room-tone bed, pitched off the layer's `root` (docs/sound.md, "Tonal map"). */
 export interface Drone {
-  freq: number;
+  /** Semitones above the layer's root; root plus interval must be a note of the layer's key. */
+  interval: number;
+  /** Fine detune in cents, for a deliberate beating pair (Ring −1's twin). */
+  cents?: number;
   wave: OscillatorType;
   filterHz: number;
   gain: number;
 }
 
+/**
+ * How every bed moves (docs/sound.md, "Background noise"): no voice is a steady tone. Each drone swells slowly
+ * (its own period, `breathMinSec` plus up to `breathSpreadSec`, down to `1 - breathDepth` of its gain and back),
+ * with a twin `twinCents` sharp at `twinGain` for a slow chorus; and the whole bed thins to `thinLevel` once you have
+ * been on one layer for `thinAfterSec` (time constant `thinTau`), so it is room tone you notice by its absence.
+ * A new layer starts a fresh bed at full level.
+ */
+export const BED = {
+  breathMinSec: 19,
+  breathSpreadSec: 10,
+  breathDepth: 0.4,
+  twinCents: 6,
+  twinGain: 0.45,
+  thinAfterSec: 75,
+  thinLevel: 0.3,
+  thinTau: 8,
+} as const;
+
 /** Everything the sound engine knows about a layer; the engine holds no per-layer tables of its own. */
 export interface SoundProfile {
   timbre: Timbre;
+  /** The layer's home note: Daily and Endless fall down C minor, True Endless sits in C major (src/audio/tonal.ts). */
+  root: NoteName;
   /** Level of the looping room-tone bed. */
   ambienceLevel: number;
   /** Oscillators of the bed (none: no bed). */
@@ -504,26 +528,53 @@ export class SoundEngine {
     bedGain.gain.setTargetAtTime(target, now, 0.25);
     bedGain.connect(this.master);
 
+    // Idle thinning: full for BED.thinAfterSec on this layer, then down to BED.thinLevel. Kept apart from bedGain,
+    // which ducking and freezing drive.
+    const thin = ctx.createGain();
+    thin.gain.setValueAtTime(1, now);
+    thin.gain.setTargetAtTime(BED.thinLevel, now + BED.thinAfterSec, BED.thinTau);
+    thin.connect(bedGain);
+
     const stops: (() => void)[] = [];
-    const addDrone = (freq: number, wave: OscillatorType, filterHz: number, gain: number) => {
-      const osc = ctx.createOscillator();
-      osc.type = wave;
-      osc.frequency.setValueAtTime(freq, now);
+    const { root, drones } = LAYER_ART[layer].sound;
+    const layerIx = ALL_LAYER_IDS.indexOf(layer);
+    drones.forEach((d, i) => {
+      const freq = hzOf(root, d.interval);
       const f = ctx.createBiquadFilter();
       f.type = 'lowpass';
-      f.frequency.setValueAtTime(filterHz, now);
+      f.frequency.setValueAtTime(d.filterHz, now);
+      // Breathing: the voice's gain sits at the middle of its range and a slow sine LFO swings it.
       const g = ctx.createGain();
-      g.gain.setValueAtTime(gain, now);
+      g.gain.setValueAtTime(d.gain * (1 - BED.breathDepth / 2), now);
+      const period = BED.breathMinSec + ((i * 7 + layerIx * 3) % (BED.breathSpreadSec + 1));
+      const lfo = ctx.createOscillator();
+      lfo.type = 'sine';
+      lfo.frequency.setValueAtTime(1 / period, now);
+      const lfoAmt = ctx.createGain();
+      lfoAmt.gain.setValueAtTime((d.gain * BED.breathDepth) / 2, now);
+      lfo.connect(lfoAmt);
+      lfoAmt.connect(g.gain);
+      // The voice and its slightly sharp twin (a slow chorus, never a dead-still sine).
+      const osc = ctx.createOscillator();
+      osc.type = d.wave;
+      osc.frequency.setValueAtTime(freq, now);
+      osc.detune.setValueAtTime(d.cents ?? 0, now);
+      const twin = ctx.createOscillator();
+      twin.type = d.wave;
+      twin.frequency.setValueAtTime(freq, now);
+      twin.detune.setValueAtTime((d.cents ?? 0) + BED.twinCents, now);
+      const twinG = ctx.createGain();
+      twinG.gain.setValueAtTime(BED.twinGain, now);
       osc.connect(f);
+      twin.connect(twinG);
+      twinG.connect(f);
       f.connect(g);
-      g.connect(bedGain);
-      osc.start(now);
-      stops.push(() => osc.stop());
-    };
-
-    // Pure seamless ultra-quiet oscillator room-tone (no looping noise buffer seam ticks, no untied timer blips;
-    // all audible ambient activity is driven directly by visible critters on screen).
-    for (const d of LAYER_ART[layer].sound.drones) addDrone(d.freq, d.wave, d.filterHz, d.gain);
+      g.connect(thin);
+      for (const o of [osc, twin, lfo]) {
+        o.start(now);
+        stops.push(() => o.stop());
+      }
+    });
 
     this.ambience = {
       layer,

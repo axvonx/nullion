@@ -7,6 +7,9 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Sound: the game is in C.** Every layer's room tone is retuned to a descending C minor (Application C4 down to
+  Ring −3 C1, Endless holding C1 down to the Landauer limit, True Endless in C major). Beds now breathe (a slow swell
+  and a chorus twin) and thin out after 75 s on one layer, and the Endless layers that were silent have one.
 - Field Manual: the recoloured copies of a prop that Endless layers borrow now count as sightings on the prop's page
   (102 new habitats across 40 pages), so they can be caught and show on the page's appearance strip.
 

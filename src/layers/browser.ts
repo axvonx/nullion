@@ -7,6 +7,7 @@ import { R, disc, fill, frame, mod, px, rect, ring } from './shared/draw-kit';
 import { net, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const PROPS: EntityDef[] = [
   ent('br-cookie', [[11, 11]], (p) => {
@@ -261,8 +262,9 @@ export const browser: LayerArt = {
   },
   sound: {
     timbre: { wave: 'triangle', filterHz: 5200, q: 0.8, gainScale: 1.0, reverbWet: 0.24 },
+    root: 'Eb4',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('Eb4', 4),
     critterExit: { freq: 520, crush: false },
     critterCall: application.sound.critterCall,
   },

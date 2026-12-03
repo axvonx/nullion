@@ -7,6 +7,7 @@ import { R, fill, frame, rect, ring } from './shared/draw-kit';
 import { grn, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const PROPS: EntityDef[] = [
   grn('ept-walker', [16, 14], (p, k) => {
@@ -176,8 +177,9 @@ export const ept: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse25', filterHz: 1500, q: 2.4, gainScale: 0.82, reverbWet: 0.32 },
+    root: 'F1',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('F1', 3),
     critterExit: { freq: 520, crush: false },
     critterCall: ringMinus1.sound.critterCall,
   },

@@ -7,6 +7,7 @@ import { KWALL, R, disc, frame, mod, rect } from './shared/draw-kit';
 import { cga, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const PROPS: EntityDef[] = [
   ent('ka-apic', [[16, 14]], (p) => {
@@ -197,8 +198,9 @@ export const kernelArch: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse12', filterHz: 2800, q: 2.0, gainScale: 0.86, reverbWet: 0.16 },
+    root: 'F2',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('F2', 3),
     critterExit: { freq: 520, crush: false },
     critterCall: kernel.sound.critterCall,
   },

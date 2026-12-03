@@ -7,6 +7,7 @@ import { fill, frame, line, mod, rect } from './shared/draw-kit';
 import { bpr, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const PROPS: EntityDef[] = [
   bpr('ua-rob', [22, 14], (p, k) => {
@@ -222,8 +223,9 @@ export const uarch: LayerArt = {
   },
   sound: {
     timbre: { wave: 'square', filterHz: 5400, q: 1.2, gainScale: 0.82, reverbWet: 0.06, short: true },
+    root: 'C1',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('C1', 10),
     critterExit: { freq: 520, crush: false },
     critterCall: (snd, t, p) => {
       snd.voice({ freq: 1320, at: t, dur: 0.022, wave: 'square', gain: 0.17, pan: p, reverb: 0.05 });

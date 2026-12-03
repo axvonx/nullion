@@ -7,6 +7,7 @@ import { R, fill, frame, line, rect } from './shared/draw-kit';
 import { grn, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const PROPS: EntityDef[] = [
   ent('vmm-ghostcard', [[22, 12]], (p) => {
@@ -197,8 +198,9 @@ export const vmm: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse25', filterHz: 1500, q: 2.4, gainScale: 0.82, reverbWet: 0.32 },
+    root: 'Bb1',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('Bb1', 5),
     critterExit: { freq: 520, crush: false },
     critterCall: ringMinus1.sound.critterCall,
   },

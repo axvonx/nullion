@@ -7,6 +7,7 @@ import { amb, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
 import { userspace } from './userspace';
+import { plainBed } from './shared/bed';
 
 const PROPS: EntityDef[] = [
   amb('mx-amt-intercom', [12, 12], (p, k) => {
@@ -197,8 +198,9 @@ export const meMinixUser: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse12', filterHz: 3400, q: 2.6, gainScale: 0.78, reverbWet: 0.08, short: true },
+    root: 'C1',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('C1', 7),
     critterExit: { freq: 520, crush: false },
     critterCall: (snd, t, p) => {
       snd.voice({ freq: 920 + Math.random() * 240, toFreq: 680, at: t, dur: 0.04, wave: 'pulse12', gain: 0.17, pan: p, crush: true });

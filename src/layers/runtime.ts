@@ -512,8 +512,9 @@ export const runtime: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse25', filterHz: 3600, q: 1.4, gainScale: 0.92, reverbWet: 0.2 },
+    root: 'G3',
     ambienceLevel: 0.06,
-    drones: [{ freq: 110, wave: 'triangle', filterHz: 220, gain: 0.35 }],
+    drones: [{ interval: 0, wave: 'triangle', filterHz: 320, gain: 0.35 }],
     critterExit: { freq: 520, crush: false },
     critterCall: (snd, t, p) => {
       // Bouncy helper-blob upward boing / bloop

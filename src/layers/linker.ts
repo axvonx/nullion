@@ -7,6 +7,7 @@ import { R, fill, frame, line, mod, px, rect } from './shared/draw-kit';
 import { E, K, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const LK: K = { i: '#000000', d: '#555555', m: '#aaaaaa', l: '#ffffff', h: '#ffffff', w: '#aa5500', wl: '#ffaa55', o: '#aa5500', ol: '#ffaa55', a: '#ffff55', b: '#55aaaa', g: '#55aa55', c: '#ffffaa', r: '#ff5555' };
 
@@ -238,8 +239,9 @@ export const linker: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse25', filterHz: 3600, q: 1.4, gainScale: 0.92, reverbWet: 0.2 },
+    root: 'D3',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('D3', 5),
     critterExit: { freq: 520, crush: false },
     critterCall: libraries.sound.critterCall,
   },

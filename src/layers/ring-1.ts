@@ -538,8 +538,14 @@ export const ringMinus1: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse25', filterHz: 1500, q: 2.4, gainScale: 0.82, reverbWet: 0.32 },
+    root: 'G1',
     ambienceLevel: 0.06,
-    drones: [{ freq: 82.4, wave: 'triangle', filterHz: 200, gain: 0.42 }, { freq: 83.9, wave: 'triangle', filterHz: 200, gain: 0.42 }],
+    drones: [
+      // The twin mirror-wisps: a pair beating against each other, 31 cents apart.
+      { interval: 0, wave: 'triangle', filterHz: 200, gain: 0.42 },
+      { interval: 0, cents: 31, wave: 'triangle', filterHz: 200, gain: 0.42 },
+      { interval: 24, wave: 'sine', filterHz: 500, gain: 0.08 },
+    ],
     critterExit: { freq: 520, crush: false },
     critterCall: (snd, t, p) => {
       // Twin mirror-wisps: stereo-crossing detuned FM shimmer (left ↔ right)

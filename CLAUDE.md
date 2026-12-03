@@ -81,7 +81,7 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 - `docs/answer-bank.md`: the bank format, matching, outside answers, what counts as an answer, harvesting (`scripts/bank/pipeline.py`), recall, misses, scope specs, source-first data, scoring.
 - `docs/modes.md`: stack modes (`src/core/modes.ts`) and Endless (hearts, frames, saved runs, end card). The original Endless design is archived in `docs/archive/endless-plan.md`.
 - `docs/persistence.md`: daily save, anti-cheese deadlines, Field Manual save.
-- `docs/sound.md`: procedural Web Audio, background silence, favicon.
+- `docs/sound.md`: the sound language (the game is in C, the three kinds of trigger, what background noise is acceptable), then the engine: procedural Web Audio, the finale score, background silence, favicon.
 - `docs/devices.md`: phones (visual viewport, keyboard) and big screens (pixel and UI scale).
 - `docs/writing.md`: the game's words in `writing/<surface>.md` and how code reads them.
 - `docs/events.md`: event days (draft spec): sky banners, event entities and screen effects keyed by `bank/themes.md`'s `event` column via `eventsOn` in `src/data/schedule.ts`; Cyber Monday is the pilot.

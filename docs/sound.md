@@ -1,6 +1,61 @@
-# Sound and favicon
+# Sound: the language, then the engine
 
-Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature reference lives here).
+The sound language was set on 2026-12-02 (owner). The singularity finale's score is the strongest sound in the game,
+so everything else points toward it. Read this before adding or changing any sound.
+
+## Tonal map: the game is in C
+
+- **Daily and Endless are in C minor, and going deeper means falling in pitch.** Each layer has a home note,
+  `sound.root` in its module.
+  - Daily is a descending C minor arpeggio: Application C4 · Runtime G3 · Libraries Eb3 · OS userspace C3 ·
+    Kernel G2 · Drivers Eb2 · Firmware C2 · Ring −1 G1 · Ring −2 (silent) · Ring −3 C1.
+  - Endless runs down the C minor scale through its extra layers and holds a C1 pedal from Ring −3 to the Landauer
+    limit. That C1 is the note the finale resolves to.
+  - The deep layers differ by their upper "colour" voice, not their root.
+- **True Endless (the machine's dreams) is in C major,** the key of the finale's pop-out bloom: Slab Spa C4,
+  Kthread Kabin G3.
+- Notes and scales live in `src/audio/tonal.ts`. A bed voice is `interval` semitones above its layer's root.
+- **New sounds:** pitch a sound that has a pitch to the current layer's root, or to a note of its key. Unpitched
+  sounds (clicks, noise bursts) are exempt.
+- **Not done yet:** the player-action sounds (typing, submit, reject, suggest) still use their own fixed pitches.
+  Retuning them to the root is the next step.
+
+## What makes a sound: three kinds of trigger
+
+1. **The player acts** (typing, submitting, rejecting, the suggestion prompt, UI clicks and switches): this always
+   makes a sound, short and dry. It is feedback, so it never waits and never swells.
+2. **The game answers** (a tier reveal, a dive, landing, crossing a layer boundary, the end of the day): these are
+   the music moments. Their weight scales with the tier, from a tick for Off-by-one up to an event for Bit Flip.
+3. **The world is alive** (critter calls and exits, ambient micro-foley): these come only from something visible
+   on screen, are rate-limited (`playAmbientEvent`, 1.8 s), and never come from a timer.
+- Anything else needs a reason written here. A sound with no visible cause reads as a bug, the same as a flicker.
+
+## Background noise: what is acceptable
+
+- **Every layer has a bed (room tone) except Ring −2,** which is frozen and silent. Each bed has at least one voice
+  at or above about G2 (`AUDIBLE_HZ`), because laptop and phone speakers play nothing lower. A root note can be
+  subsonic: the octave voice carries it.
+- **No steady tone.** Every bed voice breathes. The engine's `BED` constants in `src/audio/sound.ts` set how:
+  - each voice swells down to 60% and back on its own 19–29 s period;
+  - each voice has a twin 6 cents sharp, for a slow chorus.
+  - A layer can't opt out; to change how beds move, change the constants.
+- **It thins out.** After 75 s on one layer the bed falls to 30% (time constant 8 s), so it is room tone you notice
+  only when it stops. A new layer starts a fresh bed at full level.
+- **It ducks** to 45% under sound effects (`duckAmbience`), and it stops entirely in frozen states and while the
+  page is in the background.
+- **Level:** beds measure about −40 dBFS RMS at 75% volume (headless Chrome, 2026-12-02). Keep new beds near that.
+
+## Checked in code
+
+- `src/audio/tonal.test.ts` checks four things:
+  - every root and bed voice is a note of its stack's key;
+  - roots never rise going down any stack;
+  - the C endpoints: Application C4, Ring −3 C1, Landauer C1;
+  - every bed except a frozen layer's exists and is audible.
+- `src/audio/sound.test.ts` checks that every bed is built as breathing voices (voice, twin, swell) and that the
+  thinning is scheduled.
+
+## Engine reference
 
 ## Sound & favicon
 

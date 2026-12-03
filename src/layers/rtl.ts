@@ -7,6 +7,7 @@ import { bpr, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
 import { uarch } from './uarch';
+import { plainBed } from './shared/bed';
 
 const PROPS: EntityDef[] = [
   bpr('rtl-nand-press', [22, 22], (p, k) => {
@@ -238,8 +239,9 @@ export const rtl: LayerArt = {
   },
   sound: {
     timbre: { wave: 'square', filterHz: 5400, q: 1.2, gainScale: 0.82, reverbWet: 0.06, short: true },
+    root: 'C1',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('C1', 5),
     critterExit: { freq: 520, crush: false },
     critterCall: uarch.sound.critterCall,
   },

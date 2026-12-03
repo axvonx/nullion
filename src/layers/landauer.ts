@@ -9,6 +9,7 @@ import { R, TAU, disc, fill, frame, line, mod, rect, ring } from './shared/draw-
 import { aby, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const PROPS: EntityDef[] = [
   aby('la-thermometer', [8, 14], (p, k) => {
@@ -221,8 +222,9 @@ export const landauer: LayerArt = {
   },
   sound: {
     timbre: { wave: 'sine', filterHz: 2600, q: 1.2, gainScale: 0.76, reverbWet: 0.38 },
+    root: 'C1',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('C1', 0),
     critterExit: { freq: 520, crush: false },
     critterCall: (snd, t, p) => {
       const f = 110;

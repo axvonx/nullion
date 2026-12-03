@@ -7,6 +7,7 @@ import { R, TAU, disc, fill, frame, mod, rect, ring } from './shared/draw-kit';
 import { byc, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
+import { plainBed } from './shared/bed';
 
 const PROPS: EntityDef[] = [
   byc('jit-deopt', [16, 20], (p, k) => {
@@ -229,8 +230,9 @@ export const jit: LayerArt = {
   },
   sound: {
     timbre: { wave: 'pulse25', filterHz: 3600, q: 1.4, gainScale: 0.92, reverbWet: 0.2 },
+    root: 'Ab3',
     ambienceLevel: 0.06,
-    drones: [],
+    drones: plainBed('Ab3', 4),
     critterExit: { freq: 520, crush: false },
     critterCall: runtime.sound.critterCall,
   },
