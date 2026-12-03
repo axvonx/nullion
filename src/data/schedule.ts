@@ -20,23 +20,40 @@ export const SCHEDULE_DAYS_AHEAD = 60;
 /** At most this many prompts from one domain on one day. */
 export const MAX_PER_DOMAIN = 3;
 
+/** Domains every day draws from, with how many prompts a day (owner, 2026-12-03: everyday-computing is first-class).
+ * Each is its own lane with its own rotation; the other domains share the remaining prompts. */
+export const FIRST_CLASS: Readonly<Record<string, number>> = { 'everyday-computing': 1 };
+/** A category rests for this share of its lane's cycle (categories / prompts a day) before it can be drawn again.
+ * The draw among rested categories is random, so a day's companions differ from one cycle to the next: a strict
+ * oldest-first order replayed the same days in the same order every cycle (noticed 2026-12-03). */
+export const COOLDOWN_SHARE = 2 / 3;
+/** A category older than this share of its lane's cycle is due: it goes ahead of the draw. The average wait is the
+ * cycle whatever the rule, so waits spread between the two shares; forcing at the cycle itself (tried first) made
+ * most picks forced, oldest first, and whole days came back together. */
+export const DUE_SHARE = 4 / 3;
+
 /**
- * WIP (2026-11-29, NOT LIVE): curation for a broader audience. Both flags are off, and while they are off
- * extendSchedule ignores themes and entry levels, so the generated schedule is exactly what it was.
+ * Curation for a broader audience (scaffolded 2026-11-29, live since 2026-12-03; the tests switch rules off
+ * through CurationOptions.enabled).
  *  - themes: bank/themes.md pins categories onto days (New Year: timekeeping bugs; Ada Lovelace Day: women in
- *    computing) before the normal fill, and observance months boost theirs (MONTH_BOOST times as often). Its
- *    `theme` text is meant for later day-specific effects (fireworks) too.
+ *    computing) before the normal fill, and observance months boost theirs (MONTH_BOOST times as often). A category
+ *    pinned in the coming weeks is held back so its day is not a repeat, and the file's Reserved line keeps a
+ *    category for its pinned days only.
  *  - opener: bank/entry.md rates each category's ENTRY 1-5 (can a computer-literate player name 3 in 30 s?). Each
- *    day then gets at least one prompt at entry <= OPENER_MAX and runs broad to deep, which also matches the
- *    descent down the stack. The ratings are a lenient Haiku first pass: the owner vets them before this goes on.
+ *    day then gets at least one prompt at entry <= OPENER_MAX, at most MAX_HARD at entry >= HARD_MIN, and runs broad
+ *    to deep, which also matches the descent down the stack. The ratings are a lenient Haiku pass the owner has not
+ *    vetted yet (REVIEW.md).
  */
-export const SCHEDULE_WIP = { themes: false, opener: false } as const;
-/** WIP: the opener rule's "everyone can enter" bound. */
+export const CURATION = { themes: true, opener: true } as const;
+/** The opener rule's "everyone can enter" bound. */
 export const OPENER_MAX = 2;
+/** Entry levels from here up are specialist prompts; a day gets at most MAX_HARD of them. */
+export const HARD_MIN = 4;
+export const MAX_HARD = 2;
 
 export type Themes = ReadonlyMap<string, { event: string; theme: string; ids: readonly string[] }>;
 
-/** WIP: how many times more often a boosted (observance-month) category comes up. */
+/** How many times more often a boosted (observance-month) category comes up. */
 export const MONTH_BOOST = 3;
 
 const WHEN_RULES = [
@@ -47,7 +64,7 @@ const WHEN_RULES = [
   /^\d{2}-\d{2}\.\.\d{2}-\d{2}$/, // a date range, may wrap the year      (boosts)
 ];
 
-/** WIP. bank/themes.md: `| when | event | theme | prompts |`. `when` is one of WHEN_RULES; day rules pin their prompts
+/** bank/themes.md: `| when | event | theme | prompts |`. `when` is one of WHEN_RULES; day rules pin their prompts
  * onto the day, month and range rules boost them (MONTH_BOOST). `event` is a stable kebab-case key for the visual side
  * (sky banners, event entities, screen effects: eventsOn). Prompts may be `—` while a theme's categories are unbuilt. */
 export function parseThemes(text: string): Themes {
@@ -65,6 +82,19 @@ export function parseThemes(text: string): Themes {
     out.set(when, { event, theme, ids });
   }
   return out;
+}
+
+const RESERVED = 'Reserved for their pinned days: ';
+
+/** bank/themes.md's Reserved line: categories kept out of the general rotation, asked only on the days that pin them
+ * (timekeeping-bug: 15 answers, right for New Year and too thin for a monthly slot). `—` for none. */
+export function parseReserved(text: string): ReadonlySet<string> {
+  const lines = text.split('\n').filter((l) => l.startsWith(RESERVED));
+  enforce(lines.length === 1, `bank/themes.md: expected exactly one "${RESERVED}…" line, found ${lines.length}`);
+  const list = lines[0]!.slice(RESERVED.length).trim();
+  const ids = list === '—' ? [] : list.split(', ').map((s) => s.trim());
+  for (const id of ids) enforce(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id), `bank/themes.md: reserved ${id} is not a category id`);
+  return new Set(ids);
 }
 
 const DOW = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
@@ -96,8 +126,7 @@ function inPeriod(when: string, d: Date): boolean {
 }
 
 /** The events on a local date (day observances and the months or ranges covering it), for the visual side: sky
- * banners at Application, event entities further down, screen effects. Not behind SCHEDULE_WIP: showing an event
- * changes no saved state, so the render layer may use it as soon as it has art. */
+ * banners at Application, event entities further down, screen effects. */
 export function eventsOn(themes: Themes, d: Date): { event: string; theme: string; kind: 'day' | 'period' }[] {
   const out: { event: string; theme: string; kind: 'day' | 'period' }[] = [];
   for (const [when, { event, theme }] of themes) {
@@ -107,7 +136,7 @@ export function eventsOn(themes: Themes, d: Date): { event: string; theme: strin
   return out;
 }
 
-/** WIP: the categories a date pins and boosts under bank/themes.md. */
+/** The categories a date pins and boosts under bank/themes.md. */
 export function themesOn(themes: Themes, d: Date): { pins: string[]; boosts: string[] } {
   const pins: string[] = [];
   const boosts: string[] = [];
@@ -118,7 +147,7 @@ export function themesOn(themes: Themes, d: Date): { pins: string[]; boosts: str
   return { pins: pins.slice(0, PROMPTS_PER_DAY), boosts };
 }
 
-/** WIP. bank/entry.md: `| id | entry |`, entry 1 (anyone) to 5 (deep internals only). */
+/** bank/entry.md: `| id | entry |`, entry 1 (anyone) to 5 (deep internals only). */
 export function parseEntry(text: string): ReadonlyMap<string, number> {
   const out = new Map<string, number>();
   for (const [n, line] of text.split('\n').entries()) {
@@ -132,16 +161,39 @@ export function parseEntry(text: string): ReadonlyMap<string, number> {
   return out;
 }
 
-/** WIP options for extendSchedule; ignored unless the matching SCHEDULE_WIP flag is on. */
+/** Curation inputs for extendSchedule; a rule runs only when its CURATION flag is on and its input is given. */
 export interface CurationOptions {
   /** Themed categories for a puzzle (from bank/themes.md and the puzzle's date: themesOn). */
   pins?: (puzzle: number) => readonly string[];
   /** Categories an observance month boosts on a puzzle (themesOn): they come up MONTH_BOOST times as often. */
   boosts?: (puzzle: number) => readonly string[];
+  /** Categories asked only on the days that pin them (parseReserved). */
+  reserved?: ReadonlySet<string>;
   /** Entry level per category id (bank/entry.md); a category without one counts as 3. */
   entry?: ReadonlyMap<string, number>;
-  /** Override SCHEDULE_WIP (tests exercise the WIP paths with this; the live schedule never sets it). */
-  enabled?: Partial<Record<keyof typeof SCHEDULE_WIP, boolean>>;
+  /** Override CURATION (the tests switch rules off with this; the live schedule never sets it). */
+  enabled?: Partial<Record<keyof typeof CURATION, boolean>>;
+}
+
+/** The live schedule's curation: bank/themes.md and bank/entry.md against the approved pool. A theme row may name a
+ * category that is not approved yet (planned ahead, or retired since): it pins and boosts nothing until it is. */
+export function liveCuration(themesText: string, entryText: string, approved: ReadonlySet<string>, dateOf: (puzzle: number) => Date): CurationOptions {
+  const themes = parseThemes(themesText);
+  const live = (ids: readonly string[]) => ids.filter((id) => approved.has(id));
+  return {
+    pins: (p) => live(themesOn(themes, dateOf(p)).pins),
+    boosts: (p) => live(themesOn(themes, dateOf(p)).boosts),
+    reserved: parseReserved(themesText),
+    entry: parseEntry(entryText),
+  };
+}
+
+/** A lane's rotation: `cycle` days to ask all of its `size` categories at `perDay`, the `cooldown` a category rests
+ * before it can be drawn again, and the age past which it is `due`. No category waits two cycles (the tests pin
+ * that on the real pool's shape). */
+export function rotation(size: number, perDay: number): { cycle: number; cooldown: number; due: number } {
+  const cycle = Math.ceil(size / perDay);
+  return { cycle, cooldown: Math.floor(cycle * COOLDOWN_SHARE), due: Math.ceil(cycle * DUE_SHARE) };
 }
 
 export function parseSchedule(text: string): Schedule {
@@ -178,9 +230,12 @@ export function formatSchedule(s: Schedule, dateOf: (puzzle: number) => string):
 }
 
 /**
- * Keep rows up to and including `frozenThrough`, and generate the rest up to `through`.
- * Picks favour the categories asked longest ago, never repeat one within the cooldown (as long as the pool
- * allows it), and cap any domain at MAX_PER_DOMAIN per day. The result is deterministic.
+ * Keep rows up to and including `frozenThrough`, and generate the rest up to `through`. Deterministic.
+ *
+ * Each day: the themed pins, then each first-class domain's prompts (FIRST_CLASS), an opener if none is in yet, and
+ * the other domains for the rest. Within a lane, categories never asked or due (DUE_SHARE) go first, oldest first;
+ * the others are drawn at random from those past their cooldown. No domain gets more than
+ * MAX_PER_DOMAIN a day. A pool too small for these rules still fills its days (the last pass ignores them).
  */
 export function extendSchedule(
   current: Schedule,
@@ -189,62 +244,98 @@ export function extendSchedule(
   through: number,
   curation: CurationOptions = {},
 ): Map<number, readonly string[]> {
-  const on = { ...SCHEDULE_WIP, ...curation.enabled };
+  const on = { ...CURATION, ...curation.enabled };
   const pins = on.themes ? curation.pins : undefined;
+  const boosts = on.themes ? curation.boosts : undefined;
+  const reserved = (on.themes ? curation.reserved : undefined) ?? new Set<string>();
   const entry = on.opener ? curation.entry : undefined;
   const entryOf = (id: string) => entry?.get(id) ?? 3;
-  enforce(pool.length >= PROMPTS_PER_DAY, `schedule: need at least ${PROMPTS_PER_DAY} approved categories, have ${pool.length}`);
+  const hard = (id: string) => entry !== undefined && entryOf(id) >= HARD_MIN;
+  const domainOf = new Map(pool.map((c) => [c.id, c.domain]));
+  const drawn = pool.filter((c) => !reserved.has(c.id)); // the general rotation
+  enforce(drawn.length >= PROMPTS_PER_DAY, `schedule: need at least ${PROMPTS_PER_DAY} approved categories in rotation, have ${drawn.length}`);
+
+  // Lanes: one per first-class domain that has categories, and 'rest' for everything else.
+  const REST = 'rest';
+  const laneOf = (id: string) => (FIRST_CLASS[domainOf.get(id)!] !== undefined ? domainOf.get(id)! : REST);
+  const quota = new Map<string, number>();
+  for (const c of drawn) if (laneOf(c.id) !== REST) quota.set(laneOf(c.id), FIRST_CLASS[c.domain]!);
+  const firstClass = [...quota.keys()].sort();
+  quota.set(REST, PROMPTS_PER_DAY - [...quota.values()].reduce((a, b) => a + b, 0));
+  enforce(quota.get(REST)! >= 0, `schedule: FIRST_CLASS asks for more than ${PROMPTS_PER_DAY} prompts a day`);
+  const rot = new Map([...quota].map(([lane, q]) => [lane, rotation(drawn.filter((c) => laneOf(c.id) === lane).length, Math.max(q, 1))]));
+  const longestRest = Math.max(...[...rot.values()].map((r) => r.cooldown));
+
   const out = new Map<number, readonly string[]>();
   const lastAsked = new Map<string, number>();
-  const domainOf = new Map(pool.map((c) => [c.id, c.domain]));
   for (let p = 1; p <= Math.min(frozenThrough, through); p++) {
     const row = current.get(p);
     if (!row) break; // the frozen prefix is only what exists
     out.set(p, row);
     for (const id of row) lastAsked.set(id, p);
   }
-  const cooldown = Math.max(0, Math.floor(pool.length / PROMPTS_PER_DAY) - 1);
+
   for (let p = out.size + 1; p <= through; p++) {
     const r = rng(p * 7919 + 17);
-    // A boosted category looks older than it is and has a shorter cooldown, so it comes up MONTH_BOOST times as often.
-    const boosted = new Set(on.themes ? (curation.boosts?.(p) ?? []) : []);
-    const shift = (id: string) => (boosted.has(id) ? cooldown * (MONTH_BOOST - 1) / MONTH_BOOST : 0);
-    // Oldest-asked first; never-asked first of all; ties broken by a seeded shuffle.
-    const order = pool
-      .map((c) => ({ id: c.id, last: (lastAsked.get(c.id) ?? -Infinity) - shift(c.id), tie: r() }))
-      .sort((a, b) => a.last - b.last || a.tie - b.tie);
+    // A boosted category ages MONTH_BOOST times as fast, so it is rested and due that many times as soon.
+    const boosted = new Set(boosts?.(p) ?? []);
+    const order = drawn
+      .map((c) => {
+        const { cooldown, due } = rot.get(laneOf(c.id))!;
+        const last = lastAsked.get(c.id) ?? -Infinity;
+        const age = (p - last) * (boosted.has(c.id) ? MONTH_BOOST : 1);
+        return { id: c.id, lane: laneOf(c.id), last, rested: age > cooldown, due: age > due, tie: r() };
+      })
+      // Due (never asked, or past DUE_SHARE of the cycle) first, oldest first; the others in a seeded shuffle.
+      .sort((a, b) => Number(b.due) - Number(a.due) || (a.due && a.last !== b.last ? a.last - b.last : a.tie - b.tie));
+    const todays = pins?.(p) ?? [];
+    // Pinned within the longest cooldown from now: held back, so the themed day is not a repeat.
+    const soon = new Set<string>();
+    if (pins) for (let q = p + 1; q <= p + longestRest; q++) for (const id of pins(q)) soon.add(id);
+
     const day: string[] = [];
     const perDomain = new Map<string, number>();
-    const take = (strict: boolean) => {
+    const perLane = new Map<string, number>();
+    let hards = 0;
+    const add = (id: string) => {
+      day.push(id);
+      perDomain.set(domainOf.get(id)!, (perDomain.get(domainOf.get(id)!) ?? 0) + 1);
+      perLane.set(laneOf(id), (perLane.get(laneOf(id)) ?? 0) + 1);
+      if (hard(id)) hards++;
+    };
+    const fits = (c: (typeof order)[number], strict: boolean) =>
+      !day.includes(c.id) &&
+      (!strict || (c.rested && !soon.has(c.id) && (perDomain.get(domainOf.get(c.id)!) ?? 0) < MAX_PER_DOMAIN && !(hard(c.id) && hards >= MAX_HARD)));
+    /** Fill `lane` (or any lane) up to `until` prompts in the day, counting that lane's own picks against `cap`. */
+    const take = (lane: string | undefined, strict: boolean, until: number, cap = Infinity) => {
       for (const c of order) {
-        if (day.length === PROMPTS_PER_DAY) return;
-        if (day.includes(c.id)) continue;
-        if (strict && p - c.last <= cooldown) continue;
-        const d = domainOf.get(c.id)!;
-        if (strict && (perDomain.get(d) ?? 0) >= MAX_PER_DOMAIN) continue;
-        day.push(c.id);
-        perDomain.set(d, (perDomain.get(d) ?? 0) + 1);
+        if (day.length >= until || (lane !== undefined && (perLane.get(lane) ?? 0) >= cap)) return;
+        if ((lane === undefined || c.lane === lane) && fits(c, strict)) add(c.id);
       }
     };
-    for (const id of pins?.(p) ?? []) {
+
+    for (const id of todays) {
       enforce(domainOf.has(id), `schedule: puzzle ${p} is themed with ${id}, which is not in the approved pool`);
-      if (!day.includes(id)) {
-        day.push(id);
-        perDomain.set(domainOf.get(id)!, (perDomain.get(domainOf.get(id)!) ?? 0) + 1);
-      }
+      if (!day.includes(id)) add(id);
     }
-    if (entry && !day.some((id) => entryOf(id) <= OPENER_MAX)) {
-      const opener = order.find((c) => entryOf(c.id) <= OPENER_MAX && !day.includes(c.id));
+    for (const lane of firstClass) {
+      take(lane, true, PROMPTS_PER_DAY, quota.get(lane)!);
+      take(lane, false, PROMPTS_PER_DAY, quota.get(lane)!); // a small lane cannot always honour its cooldown
+    }
+    if (entry && !day.some((id) => entryOf(id) <= OPENER_MAX) && day.length < PROMPTS_PER_DAY) {
+      const easy = order.filter((c) => entryOf(c.id) <= OPENER_MAX);
+      const opener = easy.find((c) => c.lane === REST && fits(c, true)) ?? easy.find((c) => fits(c, true)) ?? easy.find((c) => fits(c, false));
       enforce(opener, `schedule: no category at entry <= ${OPENER_MAX} for puzzle ${p}'s opener`);
-      day.push(opener.id);
-      perDomain.set(domainOf.get(opener.id)!, (perDomain.get(domainOf.get(opener.id)!) ?? 0) + 1);
+      add(opener.id);
     }
-    take(true);
-    take(false); // a small pool can't honour the cooldown and domain cap every day; fill the rest anyway
-    enforce(day.length === PROMPTS_PER_DAY, `schedule: could not fill puzzle ${p}`);
-    if (entry) day.sort((a, b) => entryOf(a) - entryOf(b)); // broad to deep (stable: ties keep pick order)
-    out.set(p, day);
-    for (const id of day) lastAsked.set(id, p);
+    take(REST, true, PROMPTS_PER_DAY);
+    take(undefined, true, PROMPTS_PER_DAY); // rest ran short (a tiny pool): any lane, rules kept
+    take(undefined, false, PROMPTS_PER_DAY); // a small pool can't honour the rules every day; fill the rest anyway
+    enforce(day.length >= PROMPTS_PER_DAY, `schedule: could not fill puzzle ${p}`);
+    const picked = day.slice(0, PROMPTS_PER_DAY); // more pins than prompts never happens: parseThemes caps a row, themesOn the day
+    if (entry) picked.sort((a, b) => entryOf(a) - entryOf(b)); // broad to deep (stable: ties keep pick order)
+    out.set(p, picked);
+    for (const id of picked) lastAsked.set(id, p);
   }
   return out;
 }

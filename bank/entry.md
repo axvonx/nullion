@@ -1,44 +1,76 @@
-# Entry levels (WIP, not live)
+# Entry levels
 
 How enterable each prompt is: could a computer-literate player (gamer, student, hobbyist, any developer) name 3
 answers in 30 seconds? 1 anyone, 2 hobbyist or CS student, 3 working developer, 4 that specialty, 5 deep
-internals only. Read by the scheduler's WIP opener rule (`SCHEDULE_WIP` in src/data/schedule.ts), which is off.
+internals only. Read by the scheduler's opener rule (`CURATION.opener` in src/data/schedule.ts, live since
+2026-12-03): every day gets a prompt at 1-2, at most two at 4-5, and runs broad to deep. Regenerate with
+`npm run bank:schedule` after editing.
 
-First pass by Haiku 2026-11-29, LENIENT (it rated color-space and markup-language 1, complexity-class and
-quantum-algorithm 2): the owner vets these before the rule goes on. Edit freely; a missing id counts as 3.
+Haiku passes, not vetted by the owner yet (REVIEW.md): the first, 2026-11-29, was LENIENT (it rated color-space
+and markup-language 1, complexity-class and quantum-algorithm 2); 49 more categories were rated 2026-12-03.
+Edit freely; a missing id counts as 3.
 
 | id | entry |
 |---|---|
 | apple-macintosh-model | 1 |
+| chatbot | 1 |
 | color-space | 1 |
+| computer-port | 1 |
 | database | 1 |
+| display-technology | 1 |
+| file-sharing | 1 |
 | filesystem | 1 |
 | game-engine | 1 |
 | git-hosting-service | 1 |
+| graphics-card | 1 |
 | http-status-code | 1 |
 | ide | 1 |
+| image-file-format | 1 |
+| instant-messenger | 1 |
+| keyboard-layout | 1 |
 | logic-gate | 1 |
+| map-software | 1 |
 | markup-language | 1 |
+| media-player | 1 |
+| mobile-operating-system | 1 |
 | network-protocol | 1 |
 | operating-system | 1 |
+| payment-system | 1 |
+| portable-media-player | 1 |
 | programming-language | 1 |
+| removable-storage | 1 |
+| search-engine | 1 |
 | serialization-format | 1 |
+| social-network | 1 |
 | software-license | 1 |
 | text-editor | 1 |
+| top-level-domain | 1 |
+| typeface | 1 |
+| video-game-console | 1 |
 | video-game-console-1990s | 1 |
+| web-browser | 1 |
+| wiki | 1 |
+| windows-version | 1 |
+| woman-in-computing | 1 |
 | 3d-model-file-format | 2 |
 | architectural-pattern | 2 |
+| assistive-technology | 2 |
 | block-cipher | 2 |
 | bug | 2 |
 | bug-tracker | 2 |
 | build-tool | 2 |
 | bus-standard | 2 |
+| cad-software | 2 |
+| character-encoding | 2 |
 | ci-service | 2 |
+| classic-ai-program | 2 |
 | clustering-algorithm | 2 |
+| cms | 2 |
 | compiler | 2 |
 | complexity-class | 2 |
 | computational-model | 2 |
 | computing-benchmark | 2 |
+| copy-protection | 2 |
 | cryptographic-hash-function | 2 |
 | css-framework | 2 |
 | data-structure | 2 |
@@ -47,6 +79,7 @@ quantum-algorithm 2): the owner vets these before the rule goes on. Edit freely;
 | design-principle | 2 |
 | domain-specific-language | 2 |
 | dynamic-programming-problem | 2 |
+| emulator | 2 |
 | frontend-ui-library | 2 |
 | game-ai-technique | 2 |
 | graph-algorithm | 2 |
@@ -56,21 +89,30 @@ quantum-algorithm 2): the owner vets these before the rule goes on. Edit freely;
 | hypervisor | 2 |
 | image-filter | 2 |
 | instruction-set-architecture | 2 |
+| integer-sequence | 2 |
+| it-outage | 2 |
 | javascript-engine | 2 |
+| language-designer | 2 |
 | language-feature | 2 |
 | lock | 2 |
 | lossless-compression-algorithm | 2 |
 | malware-family | 2 |
 | memory-technology | 2 |
 | microprocessor | 2 |
+| music-software | 2 |
 | package-manager | 2 |
 | penetration-testing-tool | 2 |
 | physics-engine | 2 |
+| programming-contest | 2 |
 | programming-paradigm | 2 |
 | public-key-encryption-scheme | 2 |
 | quantum-algorithm | 2 |
 | scheduling-algorithm | 2 |
+| software-failure | 2 |
 | sorting-algorithm | 2 |
+| spreadsheet-function | 2 |
+| system-on-chip | 2 |
+| tech-conference | 2 |
 | terminal-emulator | 2 |
 | test-framework | 2 |
 | testing-technique | 2 |
@@ -81,8 +123,10 @@ quantum-algorithm 2): the owner vets these before the rule goes on. Edit freely;
 | web-attack | 2 |
 | web-framework | 2 |
 | web-server | 2 |
+| xr-headset | 2 |
 | arm-core | 3 |
 | benchmarking-tool | 3 |
+| black-computing-pioneer | 3 |
 | bluetooth-profile | 3 |
 | bootloader | 3 |
 | cache-replacement-policy | 3 |
@@ -112,6 +156,7 @@ quantum-algorithm 2): the owner vets these before the rule goes on. Edit freely;
 | intel-microarchitecture | 3 |
 | key-derivation-function | 3 |
 | kubernetes-resource-kind | 3 |
+| lgbtq-person-in-computing | 3 |
 | linux-device-node | 3 |
 | linux-system-call | 3 |
 | linux-tracing-tool | 3 |
@@ -121,6 +166,8 @@ quantum-algorithm 2): the owner vets these before the rule goes on. Edit freely;
 | memory-allocator | 3 |
 | monitoring-system | 3 |
 | multiplication-algorithm | 3 |
+| named-graph | 3 |
+| neural-network-architecture | 3 |
 | non-cryptographic-hash-function | 3 |
 | numerical-quadrature-rule | 3 |
 | numerical-root-finding-method | 3 |
@@ -129,6 +176,7 @@ quantum-algorithm 2): the owner vets these before the rule goes on. Edit freely;
 | parser-generator | 3 |
 | parsing-algorithm | 3 |
 | procedural-noise-function | 3 |
+| process-vm | 3 |
 | profiler | 3 |
 | pseudorandom-number-generator | 3 |
 | python-stdlib-module | 3 |
@@ -136,6 +184,7 @@ quantum-algorithm 2): the owner vets these before the rule goes on. Edit freely;
 | routing-protocol | 3 |
 | rust-crate | 3 |
 | shading-technique | 3 |
+| sigint-codename | 3 |
 | simd-extension | 3 |
 | software-metric | 3 |
 | state-management-library | 3 |
@@ -148,12 +197,14 @@ quantum-algorithm 2): the owner vets these before the rule goes on. Edit freely;
 | string-similarity-measure | 3 |
 | template-engine | 3 |
 | time-series-database | 3 |
+| timekeeping-bug | 3 |
 | turing-award-winner | 3 |
 | unix-daemon | 3 |
 | unix-signal | 3 |
 | win32-api-function | 3 |
 | window-manager | 3 |
 | x86-instruction | 3 |
+| aapi-computing-pioneer | 4 |
 | approximate-nearest-neighbor-index | 4 |
 | bgp-path-attribute | 4 |
 | column-encoding-scheme | 4 |
@@ -170,6 +221,7 @@ quantum-algorithm 2): the owner vets these before the rule goes on. Edit freely;
 | fft-algorithm | 4 |
 | fuzzer | 4 |
 | gpu-microarchitecture | 4 |
+| hispanic-latino-computing-pioneer | 4 |
 | join-algorithm | 4 |
 | linux-boot-parameter | 4 |
 | linux-capability | 4 |

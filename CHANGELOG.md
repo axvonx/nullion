@@ -7,6 +7,11 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Dailies draw on the whole bank, curated:** every day has one everyday-computing prompt, an easy opener and at
+  most two specialist prompts, and runs broad to deep; themed days ask their categories (women in computing on Grace
+  Hopper's birthday, timekeeping bugs at New Year); a category rests about three weeks and days no longer come back
+  as a set (the schedule had been cycling 46 of 202 approved categories every week).
+
 ## 0.6.0-alpha — 2026-12-03
 
 - **Setpieces, more Endless layers join their families:** Bytecode and JIT stand in Runtime's heap cavern (truss

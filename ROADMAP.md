@@ -63,7 +63,7 @@ The user's time is the scarce resource, so per category the only manual work sho
    - tier distribution within bounds;
    - the player-profile depth simulation still meets the layer intents in `CLAUDE.md`.
 5. **Schedule.**
-   - A build-time deterministic schedule maps day number to 7 categories, with a cooldown (no repeat within about 3 weeks) and a domain mix.
+   - Done 2026-12-03 (`src/data/schedule.ts`, `bank/schedule.md`): a deterministic schedule maps day number to 7 categories: one everyday-computing prompt a day, a random draw among categories rested about 3 weeks, a domain cap, an opener and a cap on specialist prompts (`bank/entry.md`), and themed days (`bank/themes.md`). A test fails when an approved category is missing from it.
    - Endless draws the whole bank, weighted deeper as the player descends. Each category's difficulty is derived from its tier distribution.
 6. **Playtest loop.**
    - Export the debug build's rejected-guess log, triage it into additions, and re-run. That's the same path GitHub "I should've got this" reports will feed later.
@@ -76,7 +76,7 @@ The user's time is the scarce resource, so per category the only manual work sho
   - (b) is the same key the launch judge needs anyway, and it matches "money goes to API credits". Recommendation: (b), once the stage-0 fixes and three hand-verified categories prove the prompts.
 - **Bank size at launch.** Decided 2026-12-03: the 150 bar is met; the count no longer gates launch.
 - **Spoilers.** Decided 2026-12-03: accepted. Obfuscating the lists is cheap and could be added later.
-- **Domain weighting.** Decided 2026-12-03: `everyday-computing` first-class, the other four regular; not wired into the schedule yet.
+- **Domain weighting.** Decided 2026-12-03: `everyday-computing` first-class, the other four regular; wired 2026-12-03 as one everyday-computing prompt in every daily (`FIRST_CLASS` in `src/data/schedule.ts`).
 
 ## Milestone 2: launch
 

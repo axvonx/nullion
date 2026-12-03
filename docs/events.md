@@ -20,7 +20,7 @@ banners there; deeper layers get the event's own entities; a few screen effects 
 
 `bank/themes.md` (one row per observance) gives each one a stable `event` key (`cyber-monday`, `ada-lovelace-day`,
 `pride-month`). `eventsOn(parseThemes(text), date)` in `src/data/schedule.ts` returns the events on a local date, each
-`kind: 'day' | 'period'`. It is not behind `SCHEDULE_WIP`: showing an event changes no saved state, so the render
+`kind: 'day' | 'period'`. It does not depend on the scheduler's `CURATION` flags: showing an event changes no saved state, so the render
 side can use it as soon as it has art. Endless runs can use the real date the same way.
 
 ## Pieces (per event, all optional)

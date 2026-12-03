@@ -29,6 +29,12 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
 
 ## 0. Open decisions from the bank work
 
+- **Entry levels now steer every daily (live 2026-12-03, unvetted):** `bank/entry.md` rates each category 1 (anyone)
+  to 5 (deep internals), and the schedule uses it: one prompt at 1-2 opens each day, at most two are at 4-5, and the
+  day runs broad to deep. All 241 ratings are Haiku's. The ones most likely wrong, since they decide who can enter a
+  day: rated too easy (color-space 1, markup-language 1, complexity-class 2, quantum-algorithm 2, woman-in-computing 1
+  while black-computing-pioneer is 3 and aapi-computing-pioneer 4) and too hard (timekeeping-bug 3, it-outage 2).
+  Edit the file directly (or tell Claude the changes), then `npm run bank:schedule`: only days after today move.
 - **Recency lift (dry-run, 2026-12-03):** `design/recency/summary.md` lists every `(auto)` tail line a confirmed
   two-year rise would lift one tier (`scripts/bank/recency.py`, rule in `docs/answer-bank.md`). On 44 categories
   (3,923 answers): 10 lifts (402 Payment Required, GPQA, Humanity's Last Exam, Richard Sutton, Comet, Waterfox, Kimi,

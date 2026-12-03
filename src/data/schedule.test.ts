@@ -3,12 +3,23 @@ import { describe, expect, it } from 'vitest';
 import { formatLocalDate, puzzleNumber, EPOCH } from '../core/day';
 import { parseIndex } from './bank-format';
 import {
-  MIN_DAYS_AHEAD, OPENER_MAX, SCHEDULE_DAYS_AHEAD, SCHEDULE_WIP, extendSchedule, formatSchedule, parseEntry, parseSchedule, parseThemes, themesOn, eventsOn,
+  CURATION, FIRST_CLASS, HARD_MIN, MAX_HARD, MAX_PER_DOMAIN, MIN_DAYS_AHEAD, OPENER_MAX, SCHEDULE_DAYS_AHEAD, extendSchedule, formatSchedule,
+  liveCuration, parseEntry, parseReserved, parseSchedule, parseThemes, rotation, themesOn, eventsOn,
 } from './schedule';
 
 const indexPath = new URL('../../bank/index.md', import.meta.url);
 const schedulePath = new URL('../../bank/schedule.md', import.meta.url);
-const dateOf = (p: number) => formatLocalDate(new Date(EPOCH.y, EPOCH.m - 1, EPOCH.d + p - 1));
+const bankDir = new URL('../../bank/', import.meta.url);
+const dayOf = (p: number) => new Date(EPOCH.y, EPOCH.m - 1, EPOCH.d + p - 1);
+const dateOf = (p: number) => formatLocalDate(dayOf(p));
+const themesText = () => readFileSync(new URL('themes.md', bankDir), 'utf8');
+const [FIRST] = Object.keys(FIRST_CLASS) as [string];
+
+/** A pool shaped like the real one (2026-12-03): 180 categories over four domains and 22 in the first-class one. */
+const realShaped = [
+  ...Array.from({ length: 180 }, (_, i) => ({ id: `c${i}`, domain: `d${i % 4}` })),
+  ...Array.from({ length: 22 }, (_, i) => ({ id: `e${i}`, domain: FIRST })),
+];
 
 describe('daily schedule', () => {
   it('bank/schedule.md is valid, scheduled far enough ahead, and only asks approved categories from today on', () => {
@@ -17,7 +28,8 @@ describe('daily schedule', () => {
     if (process.env.UPDATE_SCHEDULE === '1') {
       // Regenerate: today and earlier stay frozen, the future is rescheduled from the current approved pool.
       const current = parseSchedule(readFileSync(schedulePath, 'utf8'));
-      const next = extendSchedule(current, approved, today, today + SCHEDULE_DAYS_AHEAD);
+      const curation = liveCuration(themesText(), readFileSync(new URL('entry.md', bankDir), 'utf8'), new Set(approved.map((r) => r.id)), dayOf);
+      const next = extendSchedule(current, approved, today, today + SCHEDULE_DAYS_AHEAD, curation);
       writeFileSync(schedulePath, formatSchedule(next, dateOf));
     }
     const s = parseSchedule(readFileSync(schedulePath, 'utf8'));
@@ -28,6 +40,18 @@ describe('daily schedule', () => {
       if (p < today) continue;
       for (const id of ids) expect(ok.has(id), `puzzle #${p} asks ${id}, which is not approved`).toBe(true);
     }
+    // Stale check: the scheduler asks every category within two cycles, so one missing from the file's last two
+    // cycles was approved after the last regeneration (156 of 202 sat unscheduled until 2026-12-03).
+    const reserved = parseReserved(themesText());
+    const lanes = [approved.filter((r) => r.domain !== FIRST && !reserved.has(r.id)).length / (7 - FIRST_CLASS[FIRST]!),
+      approved.filter((r) => r.domain === FIRST && !reserved.has(r.id)).length / FIRST_CLASS[FIRST]!];
+    const window = 2 * Math.ceil(Math.max(...lanes));
+    const recent = new Set([...s].filter(([p]) => p > last - window).flatMap(([, ids]) => ids));
+    const missing = approved.filter((r) => !reserved.has(r.id) && !recent.has(r.id)).map((r) => r.id);
+    expect(missing, `approved but not in the schedule's last ${window} days; run npm run bank:schedule`).toEqual([]);
+    // A reserved category plays only on a day that pins it, so one that no day pins would never be asked.
+    const pinned = new Set([...parseThemes(themesText())].filter(([when]) => !/^\d{2}$/.test(when) && !when.includes('..')).flatMap(([, t]) => t.ids));
+    for (const id of reserved) expect(pinned.has(id), `bank/themes.md reserves ${id}, which no day pins`).toBe(true);
   });
 
   it('frozen rows survive regeneration; the future honours cooldown and the domain cap', () => {
@@ -39,7 +63,7 @@ describe('daily schedule', () => {
     const second = extendSchedule(first, bigger, 10, 40);
     for (let p = 1; p <= 10; p++) expect(second.get(p)).toEqual(first.get(p));
     expect(second.size).toBe(40);
-    const cooldown = Math.floor(28 / 7) - 1;
+    const { cooldown } = rotation(28, 7);
     const lastSeen = new Map<string, number>();
     for (let p = 1; p <= 30; p++) {
       const day = first.get(p)!;
@@ -51,8 +75,34 @@ describe('daily schedule', () => {
       }
       const perDomain = new Map<string, number>();
       for (const id of day) perDomain.set(pool.find((c) => c.id === id)!.domain, (perDomain.get(pool.find((c) => c.id === id)!.domain) ?? 0) + 1);
-      for (const n of perDomain.values()) expect(n).toBeLessThanOrEqual(3);
+      for (const n of perDomain.values()) expect(n).toBeLessThanOrEqual(MAX_PER_DOMAIN);
     }
+  });
+
+  it('on a pool shaped like the real one: one first-class prompt a day, rests honoured, nobody waits two cycles, no day replays', () => {
+    const days = 400;
+    const s = extendSchedule(new Map(), realShaped, 0, days);
+    const lane = (id: string) => (id.startsWith('e') ? rotation(22, FIRST_CLASS[FIRST]!) : rotation(180, 7 - FIRST_CLASS[FIRST]!));
+    const lastSeen = new Map<string, number>();
+    for (let p = 1; p <= days; p++) {
+      const day = s.get(p)!;
+      expect(day.filter((id) => id.startsWith('e')).length, `first-class prompts on day ${p}`).toBe(FIRST_CLASS[FIRST]);
+      for (const id of day) {
+        const prev = lastSeen.get(id);
+        if (prev !== undefined) {
+          expect(p - prev, `${id} came back on day ${p} before its rest was over`).toBeGreaterThan(lane(id).cooldown);
+          expect(p - prev, `${id} waited from day ${prev} to day ${p}`).toBeLessThanOrEqual(2 * lane(id).cycle);
+        }
+        lastSeen.set(id, p);
+      }
+    }
+    for (const c of realShaped) expect(days - lastSeen.get(c.id)!, `${c.id} is not coming back`).toBeLessThanOrEqual(2 * lane(c.id).cycle);
+    // The failure this replaced: oldest-first replayed whole days, in order, every cycle. After the first pass
+    // through the pool no two days share more than 4 of their 7 prompts (4 is the worst of ~57,000 pairs).
+    const sets = [...s].filter(([p]) => p > 60).map(([, d]) => new Set(d));
+    let worst = 0;
+    for (let i = 0; i < sets.length; i++) for (let j = i + 1; j < sets.length; j++) worst = Math.max(worst, [...sets[i]!].filter((id) => sets[j]!.has(id)).length);
+    expect(worst).toBeLessThanOrEqual(4);
   });
 
   it('rejects malformed schedules loudly', () => {
@@ -61,15 +111,14 @@ describe('daily schedule', () => {
     expect(() => parseSchedule('| 1 | d | a, a, c, d, e, f, g |\n')).toThrow(/repeats/);
   });
 
-  describe('WIP curation (themes, opener): off in the live schedule', () => {
-    const bankDir = new URL('../../bank/', import.meta.url);
-    it('is off, so regeneration is unchanged', () => {
-      expect(SCHEDULE_WIP).toEqual({ themes: false, opener: false });
+  describe('curation (themes, opener)', () => {
+    it('is live', () => {
+      expect(CURATION).toEqual({ themes: true, opener: true });
     });
 
     it('bank/themes.md and bank/entry.md parse, and name only categories that exist', () => {
       const ids = new Set(parseIndex(readFileSync(indexPath, 'utf8')).map((r) => r.id));
-      for (const { ids: themed } of parseThemes(readFileSync(new URL('themes.md', bankDir), 'utf8')).values())
+      for (const { ids: themed } of parseThemes(themesText()).values())
         for (const id of themed) expect(ids.has(id), `bank/themes.md names ${id}, which has no bank file`).toBe(true);
       for (const id of parseEntry(readFileSync(new URL('entry.md', bankDir), 'utf8')).keys())
         expect(ids.has(id), `bank/entry.md rates ${id}, which has no bank file`).toBe(true);
@@ -81,7 +130,6 @@ describe('daily schedule', () => {
       const s = extendSchedule(new Map(), pool, 0, 20, {
         pins: (p) => (p === 5 ? ['c27', 'c26'] : []),
         entry,
-        enabled: { themes: true, opener: true },
       });
       expect(s.get(5)).toEqual(expect.arrayContaining(['c27', 'c26']));
       for (const day of s.values()) {
@@ -89,8 +137,30 @@ describe('daily schedule', () => {
         const levels = day.map((id) => entry.get(id)!);
         expect(levels).toEqual([...levels].sort((a, b) => a - b));
       }
-      // Off (the default), the same call ignores both.
-      expect(extendSchedule(new Map(), pool, 0, 20, { pins: () => ['c27'], entry })).toEqual(extendSchedule(new Map(), pool, 0, 20));
+      // Switched off, the same call ignores both.
+      expect(extendSchedule(new Map(), pool, 0, 20, { pins: () => ['c27'], entry, enabled: { themes: false, opener: false } })).toEqual(extendSchedule(new Map(), pool, 0, 20));
+    });
+
+    it('caps specialist prompts per day', () => {
+      // A third of the rest lane is specialist: chance alone would put three or more on many days.
+      const entry = new Map(realShaped.map((c, i) => [c.id, c.domain === FIRST ? 1 : i % 3 === 0 ? 5 : 3] as const));
+      const capped = extendSchedule(new Map(), realShaped, 0, 120, { entry });
+      for (const [p, day] of capped) expect(day.filter((id) => entry.get(id)! >= HARD_MIN).length, `specialist prompts on day ${p}`).toBeLessThanOrEqual(MAX_HARD);
+      const free = extendSchedule(new Map(), realShaped, 0, 120);
+      expect([...free.values()].some((day) => day.filter((id) => entry.get(id)! >= HARD_MIN).length > MAX_HARD)).toBe(true);
+    });
+
+    it('holds a category back before its themed day, and asks a reserved one on its days only', () => {
+      const pinDay = 100;
+      const s = extendSchedule(new Map(), realShaped, 0, 200, { pins: (p) => (p === pinDay ? ['c7', 'e3'] : []), reserved: new Set(['e3']) });
+      const asked = (id: string) => [...s].filter(([, d]) => d.includes(id)).map(([p]) => p);
+      expect(asked('e3')).toEqual([pinDay]);
+      expect(asked('c7')).toContain(pinDay);
+      const before = Math.max(...asked('c7').filter((p) => p < pinDay));
+      expect(pinDay - before).toBeGreaterThan(rotation(180, 7 - FIRST_CLASS[FIRST]!).cooldown);
+      expect(parseReserved('Reserved for their pinned days: a-b, c\n')).toEqual(new Set(['a-b', 'c']));
+      expect(parseReserved('Reserved for their pinned days: —\n').size).toBe(0);
+      expect(() => parseReserved('| 01-01 | x | x | a |\n')).toThrow(/exactly one/);
     });
 
     it('resolves day rules to pins and month rules to boosts', () => {
@@ -117,7 +187,7 @@ describe('daily schedule', () => {
       const pool = Array.from({ length: 70 }, (_, i) => ({ id: `c${i}`, domain: `d${i % 5}` }));
       const count = (s: Map<number, readonly string[]>) => [...s.values()].filter((d) => d.includes('c0')).length;
       const base = extendSchedule(new Map(), pool, 0, 60);
-      const boosted = extendSchedule(new Map(), pool, 0, 60, { boosts: () => ['c0'], enabled: { themes: true } });
+      const boosted = extendSchedule(new Map(), pool, 0, 60, { boosts: () => ['c0'] });
       expect(count(boosted)).toBeGreaterThanOrEqual(2 * count(base));
     });
 
