@@ -1,80 +1,62 @@
 # Owner review queue
 
-Written 2026-11-27, updated at version 0.3.0-alpha. Things only the owner can decide, most important first. Tick or delete
-items as they're done; tell Claude which ones passed and it does the mechanical part (approving, moving files,
-re-running the pipeline).
+Updated 2026-12-02 (0.5.2-alpha). Things only the owner can decide, most important first. Tick or delete items as
+they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
+re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
+queue current").
 
 ## Review sheets, most important first
 
 Format: `docs/review-sheets.md` (WIP). Each sheet is ranked inside too: read from the top, stop anywhere.
 
-1. **`REVIEW-bitflips.md`: every Bit Flip re-judged as rare AND storied (2026-12-02).** 221 categories (approved
-   and passing drafts) judged by Opus: 56 tricky ones first (no clean candidate, or a close call), then 112 picks that
-   fail the new rule with a replacement ticked, then 53 that pass. Top contenders with their story and evidence; tick
-   one per category, then tell Claude to pin them. For the drafts it supersedes the Bit Flip lines in `REVIEW-picks.md`.
-1b. **`REVIEW-categories.md`: new categories, round 3, mined (2026-12-02).** 36 candidates mined from the ACM CCS and
-   Wikipedia (`scripts/bank/discover.py`) and judged by agents, 20 ticked, with a breadth grid. Round 2's 105 (50 ticked)
-   are archived at `design/discover/round-2-sheet-2026-12-02.md`. Tick, then tell Claude which round(s) to build.
-2. **`REVIEW-picks.md`: Bit Flip and Works on my machine for the round-3 drafts (2026-12-02).** The drafts that passed
-   the calibrated head-recall gate (failed ones join once re-sourced),
-   closest to approval first, each with an approve box; read them in full under `bank/drafts/`. Regenerate with
-   `python3 -I scripts/bank/picks-review.py`. (Round 2's picks sheet is archived at `design/womm/picks-round2-2026-11-30.md`.)
-3. **`REVIEW-tiers.md`: answers both probe models call common but banked as Heisenbug (2026-12-02).** 8 ranked
-   cases with view evidence (3DO, Neo Geo AES ticked), the ambiguous-name ones, and the expert-only ones that are
-   probably right. Tick, then tell Claude: it moves them as owner edits.
-4. `REVIEW-merges.md`: duplicate-answer merges in approved categories (small). Still links to `/tmp`.
+1. **`REVIEW-bitflips.md`: every Bit Flip re-judged as rare AND storied (2026-12-02).** 221 categories (approved and
+   passing drafts) judged by Opus: 56 tricky ones first (no clean candidate, or a close call), then 112 picks that fail
+   the new rule with a replacement ticked, then 53 that pass. Tick one per category, then tell Claude to pin them (it
+   rewrites each `note:` from the story). For the drafts it supersedes the Bit Flip lines in `REVIEW-picks.md`.
+2. **`REVIEW-picks.md`: Works on my machine, and approval, for the round-3 drafts (2026-12-02).** The 19 drafts that
+   passed the calibrated head-recall gate, closest to approval first, each with an approve box; read them in full under
+   `bank/drafts/`. Regenerate with `python3 -I scripts/bank/picks-review.py`.
+3. **`REVIEW-tiers.md`: answers both probe models call common but banked as Heisenbug (2026-12-02).** 8 ranked cases
+   with view evidence (3DO, Neo Geo AES ticked). Tick, then tell Claude: it moves them as owner edits.
 
-## 0. Content decisions to confirm (the 11 categories approved 2026-11-27)
+Archived (decided): round 3's category sheet at `design/discover/round-3-sheet-2026-12-02.md` (20 ticked, all built),
+round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `design/womm/picks-round2-2026-11-30.md`.
 
-Left from the approvals:
+## 0. Open decisions from the bank work
 
-- **Notes (drafted by Claude 2026-11-27, vet them):** every Bit Flip and Works on my machine pick in the 11 has a
-  `note:` whisper now (42; facts written from memory, so a skim for anything wrong is worth it). serialization-format
-  is settled: JSON is Off-by-one, Protocol Buffers is Works on my machine, Ion is the Bit Flip.
-- Settled 2026-11-27: M-209 dropped from historical-cipher's obvious list; the compiler edits kept; HTTPS is an alias
-  of HTTP.
-
-**Missed guesses and recall:**
-- `design/misses/2026-11-27-seed.triage.md` put 13 missing databases (ScyllaDB, Riak, RethinkDB, …) into `database`'s
-  Inbox with suggested tiers. Promote them into tiers (or tell Claude to). Inbox lines never play.
+- **system-on-chip scope (blocks the draft):** it fails head recall (69%) because the probe counts Intel laptop chips
+  (Lunar Lake, Meteor Lake) and server chips (Ampere Altra, A64FX) as SoCs, and the scope doesn't say. In or out?
+- **game-ai-technique scope:** the gap sweep's judge let general ML and search into its Inbox (Kalman filter, policy
+  gradient, breadth-first search) because the Out list doesn't exclude them. Add "general ML and search algorithms"
+  to Out before promoting?
+- **Inbox lines to promote: 468 from the gap sweep** (`design/recall/gaps-claude-sonnet-5-5.md`, banks with the most
+  real gaps first: game-ai-technique, windows-version, image-filter, serialization-format). Well-known answers the
+  approved banks lacked (WebSocket, Unix philosophy, Lisa Su). Inbox lines never play. Promote by hand, or ask Claude
+  for a ranked promotion sheet.
+- **Two leftover merge proposals** (Claude recommends no change to either): block-cipher keeps the alias **Magma** on
+  GOST 28147-89 (it is the cipher's official name); bug keeps **stack overflow** and **Stack-based buffer overflow**
+  apart (exhausting the stack is not overrunning a buffer on it).
+- **Notes to vet:** every Bit Flip and Works on my machine pick has a `note:` whisper, written from model memory; a
+  skim for anything wrong is worth it (the Bit Flip review rewrites the ones you change).
 - Keep copying Settings → Missed guesses into `design/misses/<date>.md` as you play; `scripts/bank/misses.py` triages it.
-- Recall (`scripts/bank/recall.py`) is built but has no judged result yet: the `database` run was stopped at wrap-up
-  (its Wikipedia reference categories are saved in `scripts/bank/plans/database.json`, LLM-proposed: veto or keep).
-  One category takes ~25 Haiku calls (about 15–25 minutes); all 45 approved, far more. Run `database` first to
-  calibrate `MIN_RECALL`, then decide on the rest; its results set the pipeline's recall gate.
 
-## 1. Triage: the bottom of the keep list
-
-`design/triage/ranked.md` is the harvesting order for the remaining drafts (Gemini hydrogen-low; lenient). Skim the
-lowest-ranked "keep" rows and cut what you wouldn't play, e.g. `acpi-table` (obvious score 1),
-`dependency-injection-framework`.
-
-**Next pipeline batch:** `python3 -I scripts/bank/pipeline.py --batch 10` runs the next ten (uses Gemini and the
-owner's Claude allowance for the Haiku passes). Batch 2 (2026-11-27): **9 drafts to review** (video-codec, web-framework, bus-standard, color-space,
-language-feature, memory-technology, x86-instruction: 1,496 answers, 1% linked, and its "duplicates" are mostly
-real S-suffixed instructions; graphics-api: Bit Flip now deko3d, GX2 moved to Heisenbug; design-pattern: Table
-Inheritance and Map-Reduce removed, Bridge and Naked Objects re-tiered, precision passes on a fresh sample).
-**design-principle** needs a hand-written plan (code trees never name design principles). Note: **turing-award-winner** failed at harvest (a list of people;
-the code/paper corpora can't supply it) and needs a hand-written source plan pointing at a list of winners.
-
-## 2. Naming desk: 221 new entities
+## 1. Naming desk: 221 new entities
 
 `npm run naming` → http://127.0.0.1:4870, status filter **"new in the art pass"**. Each has Gemini's
 proposed name as a write-in. Named entities get draft Field Manual pages from `python3 -I scripts/manual-from-desk.py`.
 
-## 3. Smaller decisions
+## 2. Smaller decisions
 
-- **Duplicate answers in approved categories:** `python3 -I scripts/bank-dupes.py` lists 41 (e.g. "Sinusoidal" vs
+- **Duplicate answers in approved categories:** `python3 -I scripts/bank-dupes.py` lists 60 (e.g. "Sinusoidal" vs
   "Sinusoidal projection"; RISC-V "M" vs "M extension"). Each should become one entry with the other as an alias.
   A few are false alarms (`logins` and `login` are different commands).
-- **Reference links left out:** `design/links/review.txt` lists 116 links on hosts outside the allowlist
+- **Reference links left out:** `design/links/review.txt` lists 2,498 links on 878 hosts outside the allowlist
   (mysql.com, redis.io, …). Say which hosts to trust and they get added.
 - **Outside answers (debug, Wikipedia check):** ship it or not, and at what tier (4 of 18 wrong guesses got through in
   the probe; it sends guesses to Wikipedia).
-- **Bank size before beta** (~100 categories is the stated bar; 45 now) and **domain weighting** (which are
-  first-class).
+- **Domain weighting:** which domains are first-class (202 approved categories now).
 
-## 4. Writing (whenever you want to start)
+## 3. Writing (whenever you want to start)
 
 - `writing/VOICE.md`: yours to write: what the game sounds like.
 - `writing/*.md`: 106 strings extracted verbatim, all `status: draft`. Rewrite any and mark it `status: owner`;
@@ -82,7 +64,7 @@ proposed name as a write-in. Named entities get draft Field Manual pages from `p
 - `writing/manual/`: 38 approved Field Manual pages (with recorded style debt) and 347 LLM drafts (debug builds
   only). Promote a draft by editing it and setting `status: approved`.
 
-## 5. Feel checks in the browser (can't be judged from screenshots)
+## 4. Feel checks in the browser (can't be judged from screenshots)
 
 - The reveal's background flicker (black region still, world refreshed at most every 250 ms). Enough, or calmer?
 - The end card on a phone: long prompts, the stack flying in, hide/show, tap targets.

@@ -21,6 +21,13 @@ decisions are applied). This format is a work in progress; change it when a roun
   the next round), so a later round doesn't propose them again.
 - **Don't keep sheets in `/tmp`.** A reboot wipes it, and the owner's notes with it. Earlier sheets were
   symlinks into `/tmp/nullion-review/`; new ones are real files.
+- **Keep the queue current (owner, 2026-12-02).** `REVIEW.md` is updated as part of the work, never as a separate
+  chore the owner has to ask for. In the same commit as any task that creates, resolves or changes an owner decision:
+  add the new sheet or item (ranked into place, with what to do), drop or archive what is decided or built (finished
+  sheets move to `design/<area>/`, named in the "Archived" line), and refresh numbers the task changed (counts, bars,
+  versions). At the end of a session, re-read `REVIEW.md` for anything the session made stale. Things to check:
+  a sheet whose items are all built; counts that moved (approved categories, duplicates, links); commands or tools
+  that were replaced; items blocked on the owner that the work raised (scope questions, failed gates).
 
 ## Category proposals: the phases
 
