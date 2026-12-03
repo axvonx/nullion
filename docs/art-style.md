@@ -121,4 +121,4 @@ code for Userspace only; check the other layers in motion before reworking them.
 
 Tally (before the reworks): 7 need nothing, plus Firmware (keeps its own art) and the two exempt True Endless
 layers; S1 10, S2 4, S3 1, S4 8, S5 4. A layer can break more than one rule. Reworks go in thematic batches,
-most significant first: 1 Daily tuning (done 2026-12-02), 2 Daily redraws, 3 Endless diagrams, 4 Endless leftovers.
+most significant first: 1 Daily tuning (done 2026-12-02), 2 Daily redraws (done 2026-12-02, except Application's furnishing), 3 Endless diagrams, 4 Endless leftovers.

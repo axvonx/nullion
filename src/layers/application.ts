@@ -3,7 +3,7 @@ import { FONT, SEAM_H, glow, hash, prows, vgrad } from '../render/art-common';
 import { BANNERS, activeEvents } from '../render/v4/events';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef, type Pen } from '../render/v4/kit';
-import { R, TAU, disc, fill, frame, line, mod, rect } from './shared/draw-kit';
+import { R, TAU, fill, frame, line, mod, rect } from './shared/draw-kit';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
 
@@ -494,7 +494,8 @@ export const application: LayerArt = {
   },
   setpiece: {
     base: ({ ctx, t, W, top, bot }) => {
-      // Full-bleed Sunlit OS-Wallpaper Vista: layered cumulus cloud banks, translucent sky-bridges, 3-tier snow-capped mountains, & alpine lake reflection!
+      // The desktop wallpaper: cloud banks, two window outlines, snow-capped mountains and a still lake. One motion (S3):
+      // the clouds drifting.
       for (let k = 0; k < 4; k++) {
         const cw = 48 + (k % 2) * 26;
         const cxCloud = mod(k * 96 + t * (2.5 + k * 0.6), W + cw) - cw;
@@ -530,19 +531,9 @@ export const application: LayerArt = {
       }
       rect(ctx, 0, base, W, 14, '#3a4f8f');
       for (let k = 0; k < 6; k++) {
-        const gx = mod(t * (8 + k * 2) + k * 64, W - 20) + 10;
-        rect(ctx, gx, base + 3 + (k % 3) * 3, 16, 1, k % 2 ? '#8fb4e4' : '#c8daf4');
+        const gx = R(hash(k * 41 + 7) * (W - 36)) + 10;
+        rect(ctx, gx, base + 3 + (k % 3) * 3, 16, 1, k % 2 ? '#8fb4e4' : '#6a8ac8');
       }
-    },
-    detail: ({ ctx, t, W, top }) => {
-      // A hot-air balloon drifting across the sunlit sky.
-      const bx = mod(t * 6 + W * 0.3, W + 40) - 20;
-      const by = top + 30 + R(Math.sin(t * 0.5) * 4);
-      disc(ctx, bx, by, 8, '#e0605e');
-      rect(ctx, bx - 8, by - 2, 16, 3, '#f2c14e');
-      rect(ctx, bx - 3, by + 10, 6, 4, '#8a5a2a');
-      line(ctx, bx - 5, by + 7, bx - 2, by + 10, '#55607a');
-      line(ctx, bx + 5, by + 7, bx + 2, by + 10, '#55607a');
     },
   },
   ambient: ({ ctx, W, H, t, col, s1, s2, s3 }) => {

@@ -456,67 +456,56 @@ export const ringMinus1: LayerArt = {
   },
   setpiece: {
     base: ({ ctx, t, W, cx, top, bot, cy, H }) => {
-      // Full-bleed Infinite Hall of Mirrors + two large mirrored guest-OS silhouettes + bold hypervisor visor/lens at vanishing point!
-      const shades = ['#aaaaaa', '#555555', '#aaaaaa', '#555555', '#aaaaaa', '#555555', '#ffffff'];
-      const pulseIdx = Math.floor(t * 2.5) % 7;
+      // Hall of mirrors: nested mirror frames receding to the hypervisor's eye, with two guest machines (server racks)
+      // standing mirrored either side of the axis. One motion: the eye's iris drifting from guest to guest (S3).
+      // Mid and dark tones only (S2): '#aaaaaa' is the brightest ink used.
+      const shades = ['#aaaaaa', '#555555', '#aaaaaa', '#555555', '#aaaaaa', '#555555', '#555555'];
       for (let k = 0; k < 7; k++) {
         const frac = 1 - k * 0.13;
         const fw = Math.max(24, R((W - 16) * frac));
         const fh = Math.max(20, R((H - 20) * frac));
-        frame(ctx, cx - R(fw / 2), cy - R(fh / 2), fw, fh, k === pulseIdx ? '#ffffff' : shades[k]!);
+        frame(ctx, cx - R(fw / 2), cy - R(fh / 2), fw, fh, shades[k]!);
       }
       line(ctx, 8, top + 10, cx - 14, cy - 10, '#555555');
       line(ctx, W - 8, top + 10, cx + 14, cy - 10, '#555555');
       line(ctx, 8, bot - 10, cx - 14, cy + 10, '#555555');
       line(ctx, W - 8, bot - 10, cx + 14, cy + 10, '#555555');
-      // Two large mirrored Guest-OS window/city silhouettes facing each other across the central mirror axis
-      const gw = Math.min(64, R(W * 0.19));
+      // Two guest machines: rack cabinets on feet, mirror images of each other across the axis.
+      const gw = Math.min(44, R(W * 0.13));
       const gh = Math.min(82, R(H * 0.44));
       for (const side of [-1, 1] as const) {
-        const gx = side < 0 ? cx - 24 - gw : cx + 24;
+        const gx = side < 0 ? cx - 26 - gw : cx + 26;
         const gy = cy - R(gh / 2);
         rect(ctx, gx, gy, gw, gh, '#000000');
         frame(ctx, gx, gy, gw, gh, '#aaaaaa');
-        rect(ctx, gx + 1, gy + 1, gw - 2, 7, '#555555');
-        // Mirrored titlebar buttons & miniature guest skyline inside each pane
-        for (let b0 = 0; b0 < 3; b0++) {
-          const bx = side < 0 ? gx + 4 + b0 * 5 : gx + gw - 7 - b0 * 5;
-          rect(ctx, bx, gy + 3, 3, 3, '#ffffff');
+        rect(ctx, gx + 1, gy + 1, gw - 2, 4, '#555555'); // top cap
+        // Rack units: a faceplate with a drive slot and a status lamp, the lamp on the side facing the axis.
+        for (let uy = gy + 7; uy + 6 <= gy + gh - 3; uy += 8) {
+          rect(ctx, gx + 3, uy, gw - 6, 6, '#555555');
+          rect(ctx, gx + 3, uy, gw - 6, 1, '#aaaaaa');
+          const slotX = side < 0 ? gx + 6 : gx + gw - 6 - 12;
+          rect(ctx, slotX, uy + 2, 12, 2, '#000000');
+          const lampX = side < 0 ? gx + gw - 8 : gx + 6;
+          rect(ctx, lampX, uy + 2, 2, 2, hash(uy * 7 + 3) > 0.35 ? '#aaaaaa' : '#000000');
         }
-        const cols = Math.max(4, Math.floor((gw - 8) / 8));
-        for (let c0 = 0; c0 < cols; c0++) {
-          const mc = side < 0 ? c0 : cols - 1 - c0;
-          const bh = 14 + Math.floor(hash(mc * 17 + 9) * (gh - 28));
-          const bx = gx + 4 + c0 * 8;
-          rect(ctx, bx, gy + gh - 3 - bh, 6, bh, '#555555');
-          rect(ctx, bx, gy + gh - 3 - bh, 6, 1, '#aaaaaa');
-          if (hash(mc * 23) > 0.4) rect(ctx, bx + 2, gy + gh - bh + 2, 2, 2, '#ffffff');
-        }
+        // Feet: the cabinets stand on the hall floor line.
+        rect(ctx, gx + 2, gy + gh, 4, 2, '#555555');
+        rect(ctx, gx + gw - 6, gy + gh, 4, 2, '#555555');
       }
-      // Bold Hypervisor Visor / Eye Lens at the vanishing point
+      // The hypervisor's eye at the vanishing point; its iris drifts between the two guests.
       disc(ctx, cx, cy, 14, '#000000');
-      ring(ctx, cx, cy, 14, '#ffffff');
-      ring(ctx, cx, cy, 11, '#aaaaaa');
-      const irisX = cx + R(Math.sin(t * 0.9) * 3);
-      disc(ctx, irisX, cy, 5, '#aaaaaa');
-      disc(ctx, irisX, cy, 2, '#ffffff');
-      // Center vertical mirror-axis seam
+      ring(ctx, cx, cy, 14, '#aaaaaa');
+      ring(ctx, cx, cy, 11, '#555555');
+      const irisX = cx + R(Math.sin(t * 0.5) * 4);
+      disc(ctx, irisX, cy, 5, '#555555');
+      disc(ctx, irisX, cy, 2, '#aaaaaa');
+      // Centre mirror-axis seam
       for (let y = top + 10; y < bot - 10; y += 6) {
-        if (Math.abs(y - cy) > 16) rect(ctx, cx, y, 1, 3, '#aaaaaa');
+        if (Math.abs(y - cy) > 16) rect(ctx, cx, y, 1, 3, '#555555');
       }
-    },
-    detail: ({ ctx, t, W, cy, H }) => {
-      // A reflection glint racing around the nested mirror frames.
-      const q = mod(t * 0.5, 1) * 4;
-      const fw = W - 24;
-      const fh = H - 28;
-      const side = Math.floor(q);
-      const f = q - side;
-      const gx = side === 0 ? 12 + f * fw : side === 1 ? 12 + fw : side === 2 ? 12 + fw - f * fw : 12;
-      const gy = side === 0 ? cy - fh / 2 : side === 1 ? cy - fh / 2 + f * fh : side === 2 ? cy + fh / 2 : cy + fh / 2 - f * fh;
-      rect(ctx, gx - 2, gy - 1, 5, 3, '#ffffff');
     },
   },
+
   // VM exit: a silvered plane.
   seam: (ctx, y, b) => {
     artPx(ctx, 0, y - 1, b.w, 1, '#aaaaaa');

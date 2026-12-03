@@ -427,7 +427,9 @@ export const runtime: LayerArt = {
   },
   setpiece: {
     base: ({ ctx, t, W, top, bot, H }) => {
-      // Full-bleed Colossal Steel Heap Cavern: upper & lower truss bridges, sweeping GC crane carrying a glowing block, & lower compactor bin!
+      // The heap cavern: truss columns and a crane rail overhead, a catwalk of allocated memory blocks stacked two high
+      // with gaps where blocks were freed, and the collector's compactor at the end. One motion (S3): the crane
+      // carrying a block slowly across. Mid and dark tones only (S2).
       for (const sx of [8, W - 22]) {
         rect(ctx, sx, top, 14, H, '#1e1a3a');
         rect(ctx, sx, top, 2, H, '#333366');
@@ -442,48 +444,44 @@ export const runtime: LayerArt = {
         line(ctx, x + 11, beamY + 20, x + 22, beamY + 6, '#333366');
       }
       rect(ctx, 0, beamY + 20, W, 3, '#333366');
-      // Lower deep-background heap catwalk & moving memory blocks
+      // The catwalk and the heap on it: blocks of a few sizes, two rows, some slots empty (freed, not yet compacted).
       const lowY = bot - 28;
       rect(ctx, 0, lowY, W, 4, '#333366');
       rect(ctx, 0, lowY, W, 1, '#666699');
-      for (let k = 0; k < 7; k++) {
-        const bx = mod(k * 58 + t * 8, W + 40) - 20;
-        rect(ctx, bx, lowY - 8, 12, 8, k % 2 ? '#333366' : '#336666');
-        rect(ctx, bx, lowY - 8, 12, 1, '#666699');
+      const binX = W - 76;
+      for (const [row, y] of [[0, lowY - 10], [1, lowY - 20]] as const) {
+        let x = 26;
+        let k = 0;
+        while (x < binX - 14) {
+          const w = 8 + Math.floor(hash(row * 97 + k * 13) * 3) * 4;
+          if (hash(row * 31 + k * 7 + 5) > 0.22) {
+            rect(ctx, x, y, w, 9, k % 3 === 0 ? '#336666' : '#333366');
+            rect(ctx, x, y, w, 1, '#666699');
+            rect(ctx, x + w - 1, y + 1, 1, 8, '#1e1a3a');
+          }
+          x += w + 1;
+          k++;
+        }
       }
-      // Recognizable GC compactor / incinerator hopper on the lower-right catwalk
-      const binX = W - 62;
-      rect(ctx, binX, lowY - 22, 30, 22, '#333366');
-      frame(ctx, binX, lowY - 22, 30, 22, '#666699');
-      rect(ctx, binX - 4, lowY - 25, 38, 4, '#666699');
-      // Hazard stripes + furnace glow slot inside compactor
-      for (let sx = binX + 3; sx < binX + 26; sx += 6) rect(ctx, sx, lowY - 19, 3, 3, '#ffcc33');
-      rect(ctx, binX + 5, lowY - 11, 20, 7, Math.floor(t * 5) % 2 ? '#ff9933' : '#cc3333');
-      // Slow-sweeping overhead GC electromagnet crane visibly carrying a glowing memory block!
-      const tx = R(W * 0.14 + (Math.sin(t * 0.28) * 0.5 + 0.5) * W * 0.72);
-      const drop = 34 + R(Math.sin(t * 0.7) * 14);
+      // The compactor: a hopper on legs with hazard stripes and a steady furnace slot.
+      rect(ctx, binX, lowY - 34, 44, 34, '#333366');
+      frame(ctx, binX, lowY - 34, 44, 34, '#666699');
+      rect(ctx, binX - 5, lowY - 38, 54, 5, '#666699');
+      for (let sx = binX + 4; sx < binX + 40; sx += 8) rect(ctx, sx, lowY - 30, 4, 4, '#996633');
+      rect(ctx, binX + 8, lowY - 18, 28, 10, '#1e1a3a');
+      rect(ctx, binX + 10, lowY - 16, 24, 6, '#993333');
+      // The crane, gliding along the rail with a block clamped under its electromagnet.
+      const tx = R(W * 0.14 + (Math.sin(t * 0.2) * 0.5 + 0.5) * W * 0.62);
+      const drop = 34;
       rect(ctx, tx - 10, beamY + 4, 20, 9, '#666699');
-      rect(ctx, tx - 6, beamY + 6, 12, 3, '#9999cc');
+      rect(ctx, tx - 6, beamY + 6, 12, 3, '#333366');
       rect(ctx, tx - 1, beamY + 13, 2, drop, '#666699');
-      rect(ctx, tx - 9, beamY + 13 + drop, 18, 6, '#9999cc');
-      rect(ctx, tx - 7, beamY + 19 + drop, 14, 2, Math.floor(t * 4) % 2 ? '#ffff99' : '#ffcc33');
-      // Glowing suspended heap block clamped under the electromagnet
-      rect(ctx, tx - 7, beamY + 21 + drop, 14, 10, '#336699');
-      frame(ctx, tx - 7, beamY + 21 + drop, 14, 10, '#66cccc');
-      rect(ctx, tx - 4, beamY + 24 + drop, 8, 2, '#ffff99');
-      rect(ctx, tx - 4, beamY + 27 + drop, 5, 2, '#99ffff');
-    },
-    detail: ({ ctx, t, W, top, H, rise }) => {
-      // Dead grey blocks tumbling toward the incinerator while freed bytes drift up.
-      for (let k = 0; k < 4; k++) {
-        const x = R(W * (0.2 + k * 0.2));
-        const y = top + 30 + mod(t * 16 + k * 40, Math.max(40, H - 50));
-        rect(ctx, x, y, 7, 5, '#555588');
-        rect(ctx, x, y, 7, 1, '#9999cc');
-      }
-      rise(6, 9, 21, '#9999cc', 2);
+      rect(ctx, tx - 9, beamY + 13 + drop, 18, 6, '#666699');
+      rect(ctx, tx - 7, beamY + 21 + drop, 14, 10, '#336666');
+      frame(ctx, tx - 7, beamY + 21 + drop, 14, 10, '#669999');
     },
   },
+
   ambient: ({ ctx, W, H, t, col, i, s1, s2, s3 }) => {
     const x = Math.round(s1 * W);
     const y = Math.round((((s2 * H - t * (10 + s3 * 14)) % H) + H) % H);
