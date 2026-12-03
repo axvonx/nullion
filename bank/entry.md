@@ -8,7 +8,7 @@ internals only. Read by the scheduler's opener rule (`CURATION.opener` in src/da
 
 Haiku passes, not vetted by the owner yet (REVIEW.md): the first, 2026-11-29, was LENIENT (it rated color-space
 and markup-language 1, complexity-class and quantum-algorithm 2); 49 more categories were rated 2026-12-03.
-Edit freely; a missing id counts as 3.
+Edit freely. Every approved category needs a line (`npm test` fails without one); an unrated draft counts as 3.
 
 | id | entry |
 |---|---|

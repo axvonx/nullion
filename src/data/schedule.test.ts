@@ -120,8 +120,11 @@ describe('daily schedule', () => {
       const ids = new Set(parseIndex(readFileSync(indexPath, 'utf8')).map((r) => r.id));
       for (const { ids: themed } of parseThemes(themesText()).values())
         for (const id of themed) expect(ids.has(id), `bank/themes.md names ${id}, which has no bank file`).toBe(true);
-      for (const id of parseEntry(readFileSync(new URL('entry.md', bankDir), 'utf8')).keys())
-        expect(ids.has(id), `bank/entry.md rates ${id}, which has no bank file`).toBe(true);
+      const entry = parseEntry(readFileSync(new URL('entry.md', bankDir), 'utf8'));
+      for (const id of entry.keys()) expect(ids.has(id), `bank/entry.md rates ${id}, which has no bank file`).toBe(true);
+      // An unrated category is scheduled as a 3: 29 approved ones, most of everyday-computing, were until 2026-12-03.
+      const unrated = parseIndex(readFileSync(indexPath, 'utf8')).filter((r) => r.status === 'approved' && !entry.has(r.id)).map((r) => r.id);
+      expect(unrated, 'approved without an entry level: add a line to bank/entry.md (1 anyone … 5 deep internals)').toEqual([]);
     });
 
     it('pins themed categories, guarantees an opener, and orders each day broad to deep', () => {

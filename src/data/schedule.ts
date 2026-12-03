@@ -169,7 +169,7 @@ export interface CurationOptions {
   boosts?: (puzzle: number) => readonly string[];
   /** Categories asked only on the days that pin them (parseReserved). */
   reserved?: ReadonlySet<string>;
-  /** Entry level per category id (bank/entry.md); a category without one counts as 3. */
+  /** Entry level per category id (bank/entry.md); a category without one counts as 3 (the tests allow that for drafts only). */
   entry?: ReadonlyMap<string, number>;
   /** Override CURATION (the tests switch rules off with this; the live schedule never sets it). */
   enabled?: Partial<Record<keyof typeof CURATION, boolean>>;
