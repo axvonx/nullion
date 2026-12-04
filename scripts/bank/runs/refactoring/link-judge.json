@@ -1,0 +1,12 @@
+{
+ "Strangler Fig": {
+  "title": "Strangler_fig_pattern",
+  "verdict": "own",
+  "about": "Incrementally replacing legacy system with new one"
+ },
+ "Replace Magic Literal": {
+  "title": "Magic_number_(programming)",
+  "verdict": "parent",
+  "about": "Magic numbers, the anti-pattern this refactoring fixes"
+ }
+}

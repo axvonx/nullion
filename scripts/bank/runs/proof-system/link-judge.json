@@ -1,0 +1,32 @@
+{
+ "Hoare logic": {
+  "title": "Hoare_logic",
+  "verdict": "own",
+  "about": "Hoare logic for reasoning about program correctness"
+ },
+ "Principia Mathematica": {
+  "title": "Principia_Mathematica",
+  "verdict": "own",
+  "about": "Whitehead and Russell's foundational mathematics treatise"
+ },
+ "Calculus of Constructions": {
+  "title": "Calculus_of_constructions",
+  "verdict": "own",
+  "about": "Type theory calculus of constructions, basis of Coq"
+ },
+ "Lean kernel": {
+  "title": "Lean_(proof_assistant)",
+  "verdict": "parent",
+  "about": "Lean proof assistant; kernel is one component"
+ },
+ "Agda": {
+  "title": "Agda_(programming_language)",
+  "verdict": "own",
+  "about": "Agda dependently typed language and proof assistant"
+ },
+ "zk-SNARK": {
+  "title": "Zero-knowledge_proof",
+  "verdict": "parent",
+  "about": "Zero-knowledge proofs generally; zk-SNARK is a variant"
+ }
+}

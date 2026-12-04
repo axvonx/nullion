@@ -1,0 +1,22 @@
+--- sonnet call, 4s, exit 0, prompt 3496 chars, stdout 1470 chars
+{"1": {"verdict": "own", "about": "testing individual software units in isolation"},
+"2": {"verdict": "own", "about": "re-testing software after changes to catch regressions"},
+"3": {"verdict": "own", "about": "testing combined software modules together"},
+"4": {"verdict": "own", "about": "testing whether a system meets acceptance criteria"},
+"5": {"verdict": "own", "about": "testing functionality without knowledge of internals"},
+"6": {"verdict": "own", "about": "testing with knowledge of internal structure"},
+"7": {"verdict": "parent", "about": "sanity checks, quick validity tests in general"},
+"8": {"verdict": "own", "about": "comparing two variants via randomized experiments"},
+"9": {"verdict": "own", "about": "writing tests before code in development"},
+"10": {"verdict": "own", "about": "authorized simulated attack to find vulnerabilities"},
+"11": {"verdict": "own", "about": "development practice using behavior specifications"},
+"12": {"verdict": "own", "about": "preliminary software tests checking basic functionality"},
+"13": {"verdict": "own", "about": "testing with random or malformed inputs"},
+"14": {"verdict": "own", "about": "moving testing earlier in development lifecycle"},
+"15": {"verdict": "own", "about": "experimenting on systems to build resilience to failure"},
+"16": {"verdict": "parent", "about": "requirements on system qualities, not behaviors"},
+"17": {"verdict": "own", "about": "top-down failure analysis using fault trees"}}
+stderr: usage: 2528 in, 543 out
+--- sonnet call, 2s, exit 0, prompt 1539 chars, stdout 190 chars
+{"1": {"verdict": "own", "about": "Sanity check: quick test of basic correctness"}, "2": {"verdict": "parent", "about": "Non-functional requirements, which non-functional testing verifies"}}
+stderr: usage: 1927 in, 76 out

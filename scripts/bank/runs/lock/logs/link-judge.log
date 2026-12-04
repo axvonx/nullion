@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1523 chars, stdout 299 chars
+{"1": {"verdict": "own", "about": "Optimistic concurrency control, a non-locking concurrency method"}, "2": {"verdict": "parent", "about": "Locks in computer science, general synchronization primitive"}, "3": {"verdict": "own", "about": "Global interpreter lock mutex in interpreters like CPython"}}
+stderr: usage: 1929 in, 118 out
+--- sonnet call, 1s, exit 0, prompt 1464 chars, stdout 108 chars
+{"1": {"verdict": "parent", "about": "Synchronization locks in concurrent programming, including variants"}}
+stderr: usage: 1910 in, 41 out

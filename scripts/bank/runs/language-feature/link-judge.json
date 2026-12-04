@@ -1,0 +1,112 @@
+{
+ "lambda": {
+  "title": "Anonymous_function",
+  "verdict": "own",
+  "about": "anonymous functions (lambda expressions)"
+ },
+ "closure": {
+  "title": "Closure_(computer_programming)",
+  "verdict": "own",
+  "about": "closures in programming languages"
+ },
+ "generics": {
+  "title": "Generic_programming",
+  "verdict": "own",
+  "about": "generic programming, parameterized types"
+ },
+ "garbage collection": {
+  "title": "Garbage_collection_(computer_science)",
+  "verdict": "own",
+  "about": "automatic memory reclamation in computing"
+ },
+ "inheritance": {
+  "title": "Inheritance_(object-oriented_programming)",
+  "verdict": "own",
+  "about": "inheritance in object-oriented programming"
+ },
+ "ternary operator": {
+  "title": "Ternary_conditional_operator",
+  "verdict": "own",
+  "about": "the ?: conditional operator"
+ },
+ "enum": {
+  "title": "Enumerated_type",
+  "verdict": "own",
+  "about": "enumerated data types"
+ },
+ "struct": {
+  "title": "Struct_(C_programming_language)",
+  "verdict": "own",
+  "about": "C struct composite data type"
+ },
+ "pointers": {
+  "title": "Pointer_(computer_programming)",
+  "verdict": "own",
+  "about": "pointers as programming objects holding addresses"
+ },
+ "namespace": {
+  "title": "Namespace",
+  "verdict": "own",
+  "about": "namespaces as naming scopes"
+ },
+ "type inference": {
+  "title": "Type_inference",
+  "verdict": "own",
+  "about": "automatic type deduction in languages"
+ },
+ "multiple inheritance": {
+  "title": "Multiple_inheritance",
+  "verdict": "own",
+  "about": "classes inheriting from multiple base classes"
+ },
+ "reflection": {
+  "title": "Reflective_programming",
+  "verdict": "own",
+  "about": "reflective programming, runtime self-inspection"
+ },
+ "lazy evaluation": {
+  "title": "Lazy_evaluation",
+  "verdict": "own",
+  "about": "deferring evaluation until value is needed"
+ },
+ "first-class functions": {
+  "title": "First-class_function",
+  "verdict": "own",
+  "about": "functions treated as first-class values"
+ },
+ "tuple": {
+  "title": "Tuple",
+  "verdict": "own",
+  "about": "tuples, ordered finite sequences of elements"
+ },
+ "dynamic dispatch": {
+  "title": "Dynamic_dispatch",
+  "verdict": "own",
+  "about": "runtime selection of method implementation"
+ },
+ "goto": {
+  "title": "Goto",
+  "verdict": "own",
+  "about": "the goto jump statement"
+ },
+ "modules": {
+  "title": "Modular_programming",
+  "verdict": "own",
+  "about": "modular programming, the module concept in languages"
+ },
+ "multithreading": {
+  "title": "Thread_(computing)",
+  "verdict": "own",
+  "about": "threads of execution in computing"
+ },
+ "preprocessor macro": {
+  "title": "Macro_(computer_science)",
+  "verdict": "parent",
+  "about": "macros in general, not specifically preprocessor macros"
+ },
+ "tail call optimization": {
+  "title": "Tail_call",
+  "verdict": "own",
+  "about": "tail calls and their optimization/elimination"
+ }
+}

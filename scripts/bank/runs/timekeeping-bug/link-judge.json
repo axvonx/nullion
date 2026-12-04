@@ -1,0 +1,22 @@
+{
+ "Year 2000 problem": {
+  "title": "Year_2000_problem",
+  "verdict": "own",
+  "about": "Y2K bug from two-digit year storage"
+ },
+ "Year 2038 problem": {
+  "title": "Year_2038_problem",
+  "verdict": "own",
+  "about": "Unix 32-bit time overflow in January 2038"
+ },
+ "GPS week number rollover": {
+  "title": "GPS_week_number_rollover",
+  "verdict": "own",
+  "about": "GPS week counter rollovers in 1999 and 2019"
+ },
+ "Year 10,000 problem": {
+  "title": "Time_formatting_and_storage_bugs",
+  "verdict": "parent",
+  "about": "Overview of time-related software bugs, including Y10K"
+ }
+}

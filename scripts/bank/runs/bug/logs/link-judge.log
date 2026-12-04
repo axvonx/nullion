@@ -1,0 +1,27 @@
+--- sonnet call, 5s, exit 0, prompt 4666 chars, stdout 1848 chars
+
+"6":{"verdict":"own","about":"SQL injection attack"},
+"7":{"verdict":"own","about":"Race condition in concurrent systems"},
+"8":{"verdict":"namesake","about":"Stack overflow from excessive call stack use"},
+"9":{"verdict":"own","about":"Prompt injection attacks on language models"},
+"10":{"verdict":"own","about":"Division by zero and its handling"},
+"11":{"verdict":"own","about":"Cross-site scripting web vulnerability"},
+"12":{"verdict":"parent","about":"Deadlock article, which covers livelock"},
+"13":{"verdict":"own","about":"Mojibake garbled text from wrong encoding"},
+"14":{"verdict":"own","about":"Stack buffer overflow vulnerability"},
+"15":{"verdict":"own","about":"Software rot, gradual software degradation"},
+"16":{"verdict":"own","about":"Year 2000 date bug"},
+"17":{"verdict":"own","about":"Integer overflow arithmetic error"},
+"18":{"verdict":"own","about":"Clickjacking UI redress attack"},
+"19":{"verdict":"own","about":"Scunthorpe problem in profanity filters"},
+"20":{"verdict":"own","about":"TOCTOU race condition vulnerability"},
+"21":{"verdict":"own","about":"Year 2038 Unix time overflow problem"},
+"22":{"verdict":"own","about":"Billion laughs XML entity expansion attack"},
+"23":{"verdict":"own","about":"Server-side request forgery attack"},
+"24":{"verdict":"parent","about":"File inclusion vulnerabilities, including remote inclusion"},
+"25":{"verdict":"own","about":"Confused deputy security problem"},
+"26":{"verdict":"own","about":"GPS week number rollover event"}}
+stderr: usage: 3068 in, 791 out
+--- sonnet call, 2s, exit 0, prompt 1800 chars, stdout 415 chars
+{"1": {"verdict": "parent", "about": "Pointers that reference no valid object; general null pointer concept"}, "2": {"verdict": "own", "about": "Stack overflow error from exceeding call stack capacity"}, "3": {"verdict": "parent", "about": "Deadlock, a related concurrency problem that includes livelock"}, "4": {"verdict": "own", "about": "File inclusion vulnerabilities, including remote file inclusion attacks"}}
+stderr: usage: 2030 in, 162 out

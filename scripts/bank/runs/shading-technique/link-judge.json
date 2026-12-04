@@ -1,0 +1,87 @@
+{
+ "Phong shading": {
+  "title": "Phong_shading",
+  "verdict": "own",
+  "about": "Phong shading interpolation technique in 3D graphics"
+ },
+ "Gouraud shading": {
+  "title": "Gouraud_shading",
+  "verdict": "own",
+  "about": "Gouraud shading, vertex color interpolation technique"
+ },
+ "cel shading": {
+  "title": "Cel_shading",
+  "verdict": "own",
+  "about": "Cel shading, cartoon-style non-photorealistic rendering"
+ },
+ "ray tracing": {
+  "title": "Ray_tracing_(graphics)",
+  "verdict": "own",
+  "about": "Ray tracing rendering technique in graphics"
+ },
+ "Blinn-Phong": {
+  "title": "Blinn–Phong_reflection_model",
+  "verdict": "own",
+  "about": "Blinn–Phong reflection model, Phong variant"
+ },
+ "normal mapping": {
+  "title": "Normal_mapping",
+  "verdict": "own",
+  "about": "Normal mapping texture technique for surface detail"
+ },
+ "ambient occlusion": {
+  "title": "Ambient_occlusion",
+  "verdict": "own",
+  "about": "Ambient occlusion shading and rendering technique"
+ },
+ "physically based rendering": {
+  "title": "Physically_based_rendering",
+  "verdict": "own",
+  "about": "Physically based rendering in computer graphics"
+ },
+ "Lambertian shading": {
+  "title": "Lambertian_reflectance",
+  "verdict": "own",
+  "about": "Lambertian reflectance, diffuse shading model"
+ },
+ "subsurface scattering": {
+  "title": "Subsurface_scattering",
+  "verdict": "own",
+  "about": "Subsurface scattering of light in rendering"
+ },
+ "Hatching": {
+  "title": "Hatching",
+  "verdict": "own",
+  "about": "Hatching and cross-hatching drawing technique for shading"
+ },
+ "Halftone shading": {
+  "title": "Halftone",
+  "verdict": "own",
+  "about": "Halftone dot technique for simulating tones"
+ },
+ "Stipple shading": {
+  "title": "Stippling",
+  "verdict": "own",
+  "about": "Stippling, shading with dots in art"
+ },
+ "Phong reflection model": {
+  "title": "Phong_reflection_model",
+  "verdict": "own",
+  "about": "Phong reflection model for surface illumination"
+ },
+ "Shadow volume": {
+  "title": "Shadow_volume",
+  "verdict": "own",
+  "about": "Shadow volume technique for rendering shadows"
+ },
+ "Thin-film interference": {
+  "title": "Thin-film_interference",
+  "verdict": "own",
+  "about": "Optical interference in thin films; the phenomenon itself"
+ },
+ "Path tracing": {
+  "title": "Path_tracing",
+  "verdict": "own",
+  "about": "Path tracing rendering algorithm itself"
+ }
+}

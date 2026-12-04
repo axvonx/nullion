@@ -1,0 +1,227 @@
+{
+ "ISO 9660": {
+  "title": "ISO_9660",
+  "verdict": "own",
+  "about": "ISO 9660 optical disc file system standard"
+ },
+ "cgroups": {
+  "title": "Cgroups",
+  "verdict": "own",
+  "about": "Linux kernel resource-limiting control groups feature"
+ },
+ "Linux namespaces": {
+  "title": "Linux_namespaces",
+  "verdict": "own",
+  "about": "Linux kernel namespaces isolation feature"
+ },
+ "KVM": {
+  "title": "Kernel-based_Virtual_Machine",
+  "verdict": "own",
+  "about": "Linux kernel hypervisor module KVM"
+ },
+ "IPv6": {
+  "title": "IPv6",
+  "verdict": "own",
+  "about": "IPv6 internet protocol"
+ },
+ "AppArmor": {
+  "title": "AppArmor",
+  "verdict": "own",
+  "about": "AppArmor Linux security module"
+ },
+ "WireGuard": {
+  "title": "WireGuard",
+  "verdict": "own",
+  "about": "WireGuard VPN protocol and software"
+ },
+ "Xen": {
+  "title": "Xen",
+  "verdict": "own",
+  "about": "Xen hypervisor"
+ },
+ "ext4": {
+  "title": "Ext4",
+  "verdict": "own",
+  "about": "ext4 Linux file system"
+ },
+ "FUSE": {
+  "title": "Filesystem_in_Userspace",
+  "verdict": "own",
+  "about": "FUSE userspace filesystem framework"
+ },
+ "IPv4": {
+  "title": "IPv4",
+  "verdict": "own",
+  "about": "IPv4 internet protocol"
+ },
+ "USB": {
+  "title": "USB",
+  "verdict": "own",
+  "about": "Universal Serial Bus standard"
+ },
+ "zram": {
+  "title": "Zram",
+  "verdict": "own",
+  "about": "zram compressed RAM block device"
+ },
+ "Btrfs": {
+  "title": "Btrfs",
+  "verdict": "own",
+  "about": "Btrfs file system"
+ },
+ "XFS": {
+  "title": "XFS",
+  "verdict": "own",
+  "about": "XFS file system"
+ },
+ "exFAT": {
+  "title": "ExFAT",
+  "verdict": "own",
+  "about": "exFAT file system"
+ },
+ "FAT": {
+  "title": "File_Allocation_Table",
+  "verdict": "own",
+  "about": "File Allocation Table file system family"
+ },
+ "SquashFS": {
+  "title": "SquashFS",
+  "verdict": "own",
+  "about": "SquashFS compressed read-only file system"
+ },
+ "Seccomp": {
+  "title": "Seccomp",
+  "verdict": "own",
+  "about": "Seccomp Linux sandboxing syscall filter"
+ },
+ "Direct Rendering Manager": {
+  "title": "Direct_Rendering_Manager",
+  "verdict": "own",
+  "about": "Linux kernel Direct Rendering Manager subsystem"
+ },
+ "Netfilter": {
+  "title": "Netfilter",
+  "verdict": "own",
+  "about": "Netfilter Linux packet filtering framework"
+ },
+ "Bluetooth": {
+  "title": "Bluetooth",
+  "verdict": "own",
+  "about": "Bluetooth wireless standard"
+ },
+ "TUN/TAP": {
+  "title": "TUN/TAP",
+  "verdict": "own",
+  "about": "TUN/TAP virtual network devices"
+ },
+ "bridge": {
+  "title": "Network_bridge",
+  "verdict": "own",
+  "about": "Network bridge connecting network segments"
+ },
+ "NTFS": {
+  "title": "NTFS",
+  "verdict": "own",
+  "about": "NTFS file system"
+ },
+ "io_uring": {
+  "title": "Io_uring",
+  "verdict": "own",
+  "about": "io_uring Linux asynchronous I/O interface"
+ },
+ "802.1Q VLAN": {
+  "title": "IEEE_802.1Q",
+  "verdict": "own",
+  "about": "IEEE 802.1Q VLAN tagging standard"
+ },
+ "TLS": {
+  "title": "Transport_Layer_Security",
+  "verdict": "own",
+  "about": "Transport Layer Security cryptographic protocol"
+ },
+ "ReiserFS": {
+  "title": "ReiserFS",
+  "verdict": "own",
+  "about": "ReiserFS file system"
+ },
+ "SCTP": {
+  "title": "Stream_Control_Transmission_Protocol",
+  "verdict": "own",
+  "about": "Stream Control Transmission Protocol"
+ },
+ "MPLS": {
+  "title": "Multiprotocol_Label_Switching",
+  "verdict": "own",
+  "about": "Multiprotocol Label Switching technique"
+ },
+ "HFS+": {
+  "title": "HFS_Plus",
+  "verdict": "own",
+  "about": "HFS Plus Apple file system"
+ },
+ "MPTCP": {
+  "title": "Multipath_TCP",
+  "verdict": "own",
+  "about": "Multipath TCP extension"
+ },
+ "NFC": {
+  "title": "Near-field_communication",
+  "verdict": "own",
+  "about": "Near-field communication wireless standard"
+ },
+ "Bcachefs": {
+  "title": "Bcachefs",
+  "verdict": "own",
+  "about": "Bcachefs file system"
+ },
+ "UDF": {
+  "title": "Universal_Disk_Format",
+  "verdict": "own",
+  "about": "Universal Disk Format file system"
+ },
+ "9P": {
+  "title": "9P_(protocol)",
+  "verdict": "own",
+  "about": "9P network filesystem protocol"
+ },
+ "IEEE 802.15.4": {
+  "title": "IEEE_802.15.4",
+  "verdict": "own",
+  "about": "IEEE 802.15.4 wireless standard"
+ },
+ "ATM": {
+  "title": "Asynchronous_Transfer_Mode",
+  "verdict": "own",
+  "about": "Asynchronous Transfer Mode networking protocol"
+ },
+ "BPF": {
+  "title": "Berkeley_Packet_Filter",
+  "verdict": "own",
+  "about": "Berkeley Packet Filter, which eBPF extends"
+ },
+ "KASLR": {
+  "title": "Address_space_layout_randomization",
+  "verdict": "own",
+  "about": "Address space layout randomization security technique"
+ },
+ "suspend": {
+  "title": "Sleep_mode",
+  "verdict": "own",
+  "about": "Sleep mode, power-saving suspend state"
+ },
+ "Ceph": {
+  "title": "Ceph_(software)",
+  "verdict": "own",
+  "about": "Ceph distributed storage software and its filesystem"
+ },
+ "livepatch": {
+  "title": "Linux_kernel",
+  "verdict": "parent",
+  "about": "Linux kernel, which contains livepatch feature"
+ },
+ "Journaling block device": {
+  "title": "Journaling_file_system",
+  "verdict": "parent",
+  "about": "Journaling file systems in general, JBD2 used by them"
+ }
+}

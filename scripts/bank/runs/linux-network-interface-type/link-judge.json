@@ -1,0 +1,52 @@
+{
+ "Ethernet": {
+  "title": "Ethernet",
+  "verdict": "own",
+  "about": "Ethernet wired LAN networking technology"
+ },
+ "bond": {
+  "title": "Link_aggregation",
+  "verdict": "own",
+  "about": "Combining network links; Linux bonding implements this"
+ },
+ "wireguard": {
+  "title": "WireGuard",
+  "verdict": "own",
+  "about": "WireGuard VPN protocol and software"
+ },
+ "wlan": {
+  "title": "Wireless_LAN",
+  "verdict": "own",
+  "about": "Wireless local area networks (Wi-Fi)"
+ },
+ "ppp": {
+  "title": "Point-to-Point_Protocol",
+  "verdict": "own",
+  "about": "Point-to-Point Protocol for direct links"
+ },
+ "bridge": {
+  "title": "Network_bridge",
+  "verdict": "own",
+  "about": "Network bridge connecting network segments"
+ },
+ "VLAN": {
+  "title": "VLAN",
+  "verdict": "own",
+  "about": "Virtual LAN, 802.1Q network partitioning"
+ },
+ "CAN": {
+  "title": "CAN_bus",
+  "verdict": "own",
+  "about": "CAN bus vehicle/industrial serial network standard"
+ },
+ "atm": {
+  "title": "Asynchronous_Transfer_Mode",
+  "verdict": "own",
+  "about": "Asynchronous Transfer Mode networking protocol"
+ },
+ "ieee802154": {
+  "title": "IEEE_802.15.4",
+  "verdict": "parent",
+  "about": "IEEE standard for low-rate wireless personal area networks"
+ }
+}

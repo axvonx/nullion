@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1458 chars, stdout 280 chars
+{"1": {"verdict": "parent", "about": "Memory-randomization security technique the sysctl controls"}, "2": {"verdict": "parent", "about": "Kernel fatal error concept; sysctl sets reboot timeout"}, "3": {"verdict": "parent", "about": "Linux io_uring interface; sysctl disables it"}}
+stderr: usage: 1937 in, 120 out
+--- sonnet call, 2s, exit 0, prompt 1696 chars, stdout 278 chars
+{"1": {"verdict": "parent", "about": "Security technique that the sysctl setting controls"}, "2": {"verdict": "parent", "about": "General concept of kernel panics; sysctl sets reboot timeout"}, "3": {"verdict": "parent", "about": "Linux io_uring interface; sysctl disables it"}}
+stderr: usage: 2015 in, 116 out

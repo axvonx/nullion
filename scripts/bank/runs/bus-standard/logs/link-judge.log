@@ -1,0 +1,28 @@
+--- sonnet call, 6s, exit 0, prompt 6382 chars, stdout 2106 chars
+hicle network standard"},
+"11":{"verdict":"parent","about":"PS/2 keyboard and mouse port"},
+"12":{"verdict":"own","about":"DisplayPort digital display interface"},
+"13":{"verdict":"own","about":"SCSI interface standard"},
+"14":{"verdict":"own","about":"Thunderbolt interface by Intel and Apple"},
+"15":{"verdict":"own","about":"RS-232 serial communication standard"},
+"16":{"verdict":"own","about":"SATA storage interface"},
+"17":{"verdict":"own","about":"Parallel ATA drive interface"},
+"18":{"verdict":"own","about":"NVM Express storage interface"},
+"19":{"verdict":"own","about":"InfiniBand high-speed interconnect"},
+"20":{"verdict":"own","about":"UART serial communication hardware"},
+"21":{"verdict":"own","about":"RS-485 serial communication standard"},
+"22":{"verdict":"own","about":"1-Wire serial bus by Dallas"},
+"23":{"verdict":"parent","about":"MultiMediaCard flash memory card standard"},
+"24":{"verdict":"own","about":"Universal Flash Storage standard"},
+"25":{"verdict":"own","about":"Sony Memory Stick card format"},
+"26":{"verdict":"own","about":"I3C serial bus"},
+"27":{"verdict":"own","about":"HDMI Consumer Electronics Control feature"},
+"28":{"verdict":"parent","about":"MIPI Camera Serial Interface family"},
+"29":{"verdict":"parent","about":"Parallel port interface generally"},
+"30":{"verdict":"own","about":"Compute Express Link interconnect"},
+"31":{"verdict":"own","about":"ARM AMBA AXI bus protocol"},
+"32":{"verdict":"own","about":"Ethernet Media Independent Interface"}}
+stderr: usage: 3823 in, 949 out
+--- sonnet call, 2s, exit 0, prompt 2052 chars, stdout 340 chars
+{"1": {"verdict": "own", "about": "PS/2 port connector for keyboards and mice"}, "2": {"verdict": "own", "about": "MultiMediaCard flash memory card standard"}, "3": {"verdict": "own", "about": "MIPI Camera Serial Interface standard for cameras"}, "4": {"verdict": "parent", "about": "Parallel port interface, including Centronics variant"}}
+stderr: usage: 2167 in, 145 out

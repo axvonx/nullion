@@ -1,0 +1,142 @@
+{
+ "GCC": {
+  "title": "GNU_Compiler_Collection",
+  "verdict": "own",
+  "about": "GNU Compiler Collection itself"
+ },
+ "Clang": {
+  "title": "Clang",
+  "verdict": "own",
+  "about": "Clang C/C++ compiler frontend"
+ },
+ "MSVC": {
+  "title": "Microsoft_Visual_C++",
+  "verdict": "own",
+  "about": "Microsoft's Visual C++ compiler and IDE"
+ },
+ "Turbo Pascal": {
+  "title": "Turbo_Pascal",
+  "verdict": "own",
+  "about": "Borland's Turbo Pascal compiler"
+ },
+ "LLVM": {
+  "title": "LLVM",
+  "verdict": "own",
+  "about": "LLVM compiler infrastructure project"
+ },
+ "FPC": {
+  "title": "Free_Pascal",
+  "verdict": "own",
+  "about": "Free Pascal compiler"
+ },
+ "GraalVM": {
+  "title": "GraalVM",
+  "verdict": "own",
+  "about": "Oracle's GraalVM and its Graal compiler"
+ },
+ "Cython": {
+  "title": "Cython",
+  "verdict": "own",
+  "about": "Cython source-to-source compiler for Python"
+ },
+ "Turbo C++": {
+  "title": "Turbo_C++",
+  "verdict": "own",
+  "about": "Borland's Turbo C++ compiler"
+ },
+ "Delphi": {
+  "title": "Delphi_(software)",
+  "verdict": "own",
+  "about": "Delphi Object Pascal compiler and IDE"
+ },
+ "Turbo C": {
+  "title": "Turbo_C",
+  "verdict": "own",
+  "about": "Borland's Turbo C compiler"
+ },
+ "TCC": {
+  "title": "Tiny_C_Compiler",
+  "verdict": "own",
+  "about": "Tiny C Compiler"
+ },
+ "CompCert": {
+  "title": "CompCert",
+  "verdict": "own",
+  "about": "CompCert formally verified C compiler"
+ },
+ "Go": {
+  "title": "Go_(programming_language)",
+  "verdict": "own",
+  "about": "Go programming language and its compiler"
+ },
+ "Rust": {
+  "title": "Rust_(programming_language)",
+  "verdict": "own",
+  "about": "Rust programming language and its compiler"
+ },
+ "Swift": {
+  "title": "Swift_(programming_language)",
+  "verdict": "own",
+  "about": "Swift programming language by Apple"
+ },
+ "tsc": {
+  "title": "TypeScript",
+  "verdict": "parent",
+  "about": "TypeScript language, which tsc compiles"
+ },
+ "Scala": {
+  "title": "Scala_(programming_language)",
+  "verdict": "own",
+  "about": "Scala programming language and its compilers"
+ },
+ "Julia": {
+  "title": "Julia_(programming_language)",
+  "verdict": "own",
+  "about": "Julia programming language"
+ },
+ "Haxe": {
+  "title": "Haxe",
+  "verdict": "own",
+  "about": "Haxe language and its toolkit/compiler"
+ },
+ "Vala": {
+  "title": "Vala_(programming_language)",
+  "verdict": "own",
+  "about": "Vala programming language and its compiler"
+ },
+ "Zig": {
+  "title": "Zig_(programming_language)",
+  "verdict": "own",
+  "about": "Zig programming language and its compiler"
+ },
+ "Dart": {
+  "title": "Dart_(programming_language)",
+  "verdict": "own",
+  "about": "Dart programming language by Google"
+ },
+ "Nim": {
+  "title": "Nim_(programming_language)",
+  "verdict": "own",
+  "about": "Nim programming language and its compiler"
+ },
+ "Idris 2": {
+  "title": "Idris_(programming_language)",
+  "verdict": "parent",
+  "about": "Idris language; Idris 2 is its successor version"
+ },
+ "ClojureScript": {
+  "title": "Clojure",
+  "verdict": "parent",
+  "about": "Clojure language; ClojureScript is its variant"
+ },
+ "Elm": {
+  "title": "Elm_(programming_language)",
+  "verdict": "own",
+  "about": "Elm programming language"
+ },
+ "mcs": {
+  "title": "Mono_(software)",
+  "verdict": "parent",
+  "about": "Mono framework, which includes the mcs compiler"
+ }
+}

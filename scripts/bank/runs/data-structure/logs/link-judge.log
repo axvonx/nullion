@@ -1,0 +1,25 @@
+--- sonnet call, 8s, exit 0, prompt 7838 chars, stdout 3593 chars
+"Octree spatial data structure"},
+"31": {"verdict": "own", "about": "R-tree spatial index data structure"},
+"32": {"verdict": "own", "about": "Disjoint-set (union-find) data structure"},
+"33": {"verdict": "own", "about": "Circular buffer data structure"},
+"34": {"verdict": "own", "about": "Log-structured merge-tree data structure"},
+"35": {"verdict": "own", "about": "HyperLogLog cardinality estimation algorithm"},
+"36": {"verdict": "own", "about": "Virtual method table for dynamic dispatch"},
+"37": {"verdict": "own", "about": "Binary space partitioning of space"},
+"38": {"verdict": "own", "about": "Routing table in network routers"},
+"39": {"verdict": "own", "about": "File Allocation Table file system"},
+"40": {"verdict": "own", "about": "Fenwick tree, binary indexed tree"},
+"41": {"verdict": "own", "about": "Rope string data structure"},
+"42": {"verdict": "own", "about": "Fibonacci heap data structure"},
+"43": {"verdict": "namesake", "about": "Fractals, self-similar geometric shapes"},
+"44": {"verdict": "parent", "about": "File descriptors in Unix/POSIX"},
+"45": {"verdict": "own", "about": "Hardware second-level address translation, including EPT"},
+"46": {"verdict": "own", "about": "Hypergraph generalization of graphs"},
+"47": {"verdict": "own", "about": "Bounding volume hierarchy tree structure"},
+"48": {"verdict": "own", "about": "Distributed hash table decentralized lookup system"},
+"49": {"verdict": "parent", "about": "ACPI power management and configuration standard"}}
+stderr: usage: 4308 in, 1499 out
+--- sonnet call, 2s, exit 0, prompt 1840 chars, stdout 327 chars
+{"1": {"verdict": "own", "about": "B+ tree data structure"}, "2": {"verdict": "namesake", "about": "Fractal geometric patterns in mathematics"}, "3": {"verdict": "parent", "about": "File descriptor abstract handle; table is related"}, "4": {"verdict": "parent", "about": "ACPI power management standard containing the tables"}}
+stderr: usage: 2052 in, 133 out

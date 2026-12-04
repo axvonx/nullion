@@ -1,0 +1,132 @@
+{
+ "off-by-one": {
+  "title": "Off-by-one_error",
+  "verdict": "own",
+  "about": "The off-by-one programming error"
+ },
+ "memory leak": {
+  "title": "Memory_leak",
+  "verdict": "own",
+  "about": "Memory leak software bug"
+ },
+ "infinite loop": {
+  "title": "Infinite_loop",
+  "verdict": "own",
+  "about": "Infinite loop programming bug"
+ },
+ "segfault": {
+  "title": "Segmentation_fault",
+  "verdict": "own",
+  "about": "Segmentation fault memory access error"
+ },
+ "SQL injection": {
+  "title": "SQL_injection",
+  "verdict": "own",
+  "about": "SQL injection attack"
+ },
+ "race condition": {
+  "title": "Race_condition",
+  "verdict": "own",
+  "about": "Race condition in concurrent systems"
+ },
+ "Prompt injection": {
+  "title": "Prompt_injection",
+  "verdict": "own",
+  "about": "Prompt injection attacks on language models"
+ },
+ "Divide by zero": {
+  "title": "Division_by_zero",
+  "verdict": "own",
+  "about": "Division by zero and its handling"
+ },
+ "Cross-site scripting": {
+  "title": "Cross-site_scripting",
+  "verdict": "own",
+  "about": "Cross-site scripting web vulnerability"
+ },
+ "Character encoding bug": {
+  "title": "Mojibake",
+  "verdict": "own",
+  "about": "Mojibake garbled text from wrong encoding"
+ },
+ "Stack-based buffer overflow": {
+  "title": "Stack_buffer_overflow",
+  "verdict": "own",
+  "about": "Stack buffer overflow vulnerability"
+ },
+ "Bit rot": {
+  "title": "Software_rot",
+  "verdict": "own",
+  "about": "Software rot, gradual software degradation"
+ },
+ "Y2K": {
+  "title": "Year_2000_problem",
+  "verdict": "own",
+  "about": "Year 2000 date bug"
+ },
+ "integer overflow": {
+  "title": "Integer_overflow",
+  "verdict": "own",
+  "about": "Integer overflow arithmetic error"
+ },
+ "Clickjacking": {
+  "title": "Clickjacking",
+  "verdict": "own",
+  "about": "Clickjacking UI redress attack"
+ },
+ "Scunthorpe problem": {
+  "title": "Scunthorpe_problem",
+  "verdict": "own",
+  "about": "Scunthorpe problem in profanity filters"
+ },
+ "TOCTOU": {
+  "title": "Time-of-check_to_time-of-use",
+  "verdict": "own",
+  "about": "TOCTOU race condition vulnerability"
+ },
+ "Y2038": {
+  "title": "Year_2038_problem",
+  "verdict": "own",
+  "about": "Year 2038 Unix time overflow problem"
+ },
+ "Billion laughs attack": {
+  "title": "Billion_laughs_attack",
+  "verdict": "own",
+  "about": "Billion laughs XML entity expansion attack"
+ },
+ "Server-side request forgery": {
+  "title": "Server-side_request_forgery",
+  "verdict": "own",
+  "about": "Server-side request forgery attack"
+ },
+ "Confused deputy": {
+  "title": "Confused_deputy_problem",
+  "verdict": "own",
+  "about": "Confused deputy security problem"
+ },
+ "GPS week number rollover": {
+  "title": "GPS_week_number_rollover",
+  "verdict": "own",
+  "about": "GPS week number rollover event"
+ },
+ "null pointer dereference": {
+  "title": "Null_pointer",
+  "verdict": "parent",
+  "about": "Pointers that reference no valid object; general null pointer concept"
+ },
+ "stack overflow": {
+  "title": "Stack_overflow",
+  "verdict": "own",
+  "about": "Stack overflow error from exceeding call stack capacity"
+ },
+ "Livelock": {
+  "title": "Deadlock_(computer_science)",
+  "verdict": "parent",
+  "about": "Deadlock, a related concurrency problem that includes livelock"
+ },
+ "Remote file inclusion": {
+  "title": "File_inclusion_vulnerability",
+  "verdict": "own",
+  "about": "File inclusion vulnerabilities, including remote file inclusion attacks"
+ }
+}

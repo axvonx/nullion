@@ -1,0 +1,52 @@
+{
+ "VirtualBox": {
+  "title": "VirtualBox",
+  "verdict": "own",
+  "about": "Oracle's VirtualBox hypervisor software"
+ },
+ "Parallels Desktop": {
+  "title": "Parallels_Desktop_for_Mac",
+  "verdict": "own",
+  "about": "Parallels Desktop macOS virtualization product"
+ },
+ "VMware Fusion": {
+  "title": "VMware_Fusion",
+  "verdict": "own",
+  "about": "VMware Fusion virtualization software for macOS"
+ },
+ "KVM": {
+  "title": "Kernel-based_Virtual_Machine",
+  "verdict": "own",
+  "about": "Linux kernel virtualization module KVM"
+ },
+ "Xen": {
+  "title": "Xen",
+  "verdict": "own",
+  "about": "Xen hypervisor project"
+ },
+ "Hyper-V": {
+  "title": "Hyper-V",
+  "verdict": "own",
+  "about": "Microsoft's Hyper-V hypervisor"
+ },
+ "QEMU": {
+  "title": "QEMU",
+  "verdict": "own",
+  "about": "QEMU emulator and virtualizer"
+ },
+ "VMware ESX Server": {
+  "title": "VMware_ESX",
+  "verdict": "own",
+  "about": "VMware ESX bare-metal hypervisor"
+ },
+ "QNX Hypervisor": {
+  "title": "QNX",
+  "verdict": "parent",
+  "about": "QNX operating system, of which hypervisor is a component"
+ },
+ "Nutanix AHV": {
+  "title": "Nutanix",
+  "verdict": "parent",
+  "about": "Nutanix company, maker of the AHV hypervisor"
+ }
+}

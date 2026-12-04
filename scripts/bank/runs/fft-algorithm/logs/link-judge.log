@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1521 chars, stdout 245 chars
+{"1": {"verdict": "own", "about": "Cooley–Tukey FFT algorithm itself"}, "2": {"verdict": "parent", "about": "Fast Fourier transform overview, general topic"}, "3": {"verdict": "own", "about": "Goertzel algorithm for computing single DFT terms"}}
+stderr: usage: 1995 in, 112 out
+--- sonnet call, 1s, exit 0, prompt 1462 chars, stdout 97 chars
+{"1": {"verdict": "parent", "about": "FFT algorithms in general, including split-radix variant"}}
+stderr: usage: 1922 in, 40 out

@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1682 chars, stdout 249 chars
+{"1": {"verdict": "own", "about": "SQLite embedded database engine library"}, "2": {"verdict": "own", "about": "LMDB embedded key-value database library"}, "3": {"verdict": "parent", "about": "MariaDB database server, ColumnStore's parent product"}}
+stderr: usage: 1995 in, 102 out
+--- sonnet call, 1s, exit 0, prompt 1515 chars, stdout 106 chars
+{"1": {"verdict": "parent", "about": "MariaDB database system, which ColumnStore is a storage engine of"}}
+stderr: usage: 1927 in, 45 out

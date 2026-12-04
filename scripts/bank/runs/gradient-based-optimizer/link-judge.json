@@ -1,0 +1,32 @@
+{
+ "L-BFGS": {
+  "title": "Limited-memory_BFGS",
+  "verdict": "own",
+  "about": "Limited-memory BFGS optimization algorithm"
+ },
+ "Newton's method": {
+  "title": "Newton's_method_in_optimization",
+  "verdict": "own",
+  "about": "Newton's method applied to optimization"
+ },
+ "Levenberg-Marquardt": {
+  "title": "Levenberg–Marquardt_algorithm",
+  "verdict": "own",
+  "about": "Levenberg–Marquardt nonlinear least squares algorithm"
+ },
+ "BFGS": {
+  "title": "Broyden–Fletcher–Goldfarb–Shanno_algorithm",
+  "verdict": "own",
+  "about": "BFGS quasi-Newton optimization algorithm"
+ },
+ "Gauss-Newton": {
+  "title": "Gauss–Newton_algorithm",
+  "verdict": "own",
+  "about": "Gauss–Newton nonlinear least squares algorithm"
+ },
+ "Conjugate gradient": {
+  "title": "Conjugate_gradient_method",
+  "verdict": "own",
+  "about": "Conjugate gradient method for linear systems"
+ }
+}

@@ -1,0 +1,20 @@
+--- sonnet call, 4s, exit 0, prompt 3550 chars, stdout 1308 chars
+{"1": {"verdict": "own", "about": "Caesar cipher, shift substitution cipher"},
+"2": {"verdict": "own", "about": "Enigma rotor cipher machine"},
+"3": {"verdict": "own", "about": "Substitution ciphers in general"},
+"4": {"verdict": "own", "about": "One-time pad encryption technique"},
+"5": {"verdict": "own", "about": "Playfair digraph substitution cipher"},
+"6": {"verdict": "own", "about": "Polybius square cipher grid"},
+"7": {"verdict": "own", "about": "Polyalphabetic substitution ciphers"},
+"8": {"verdict": "own", "about": "Atbash Hebrew reversed-alphabet cipher"},
+"9": {"verdict": "own", "about": "Rail fence transposition cipher"},
+"10": {"verdict": "own", "about": "Pigpen geometric substitution cipher"},
+"11": {"verdict": "own", "about": "Lorenz SZ40/42 German teleprinter cipher"},
+"12": {"verdict": "own", "about": "Bacon's steganographic cipher"},
+"13": {"verdict": "own", "about": "Scytale transposition cipher device"},
+"14": {"verdict": "own", "about": "Hill matrix-based cipher"},
+"15": {"verdict": "own", "about": "Japanese Type B cipher machine, Purple"},
+"16": {"verdict": "own", "about": "Book cipher using text as key"},
+"17": {"verdict": "own", "about": "Tap code prisoner communication cipher"},
+"18": {"verdict": "own", "about": "Copiale cipher encrypted 18th-century manuscript"}}
+stderr: usage: 2791 in, 589 out

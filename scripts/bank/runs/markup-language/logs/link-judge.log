@@ -1,0 +1,34 @@
+--- sonnet call, 4s, exit 0, prompt 4419 chars, stdout 1503 chars
+": {"verdict": "own", "about": "Hypertext Markup Language, the web page markup language"},
+"2": {"verdict": "own", "about": "Extensible Markup Language, a general markup language"},
+"3": {"verdict": "own", "about": "Markdown lightweight markup language"},
+"4": {"verdict": "own", "about": "LaTeX document preparation system and markup language"},
+"5": {"verdict": "own", "about": "TeX typesetting system by Donald Knuth"},
+"6": {"verdict": "own", "about": "reStructuredText lightweight markup language"},
+"7": {"verdict": "own", "about": "Typst typesetting system and markup language"},
+"8": {"verdict": "own", "about": "Rich Text Format document file format"},
+"9": {"verdict": "own", "about": "RSS web feed format"},
+"10": {"verdict": "own", "about": "Scalable Vector Graphics XML image format"},
+"11": {"verdict": "own", "about": "Org-mode Emacs mode and its markup"},
+"12": {"verdict": "parent", "about": "MediaWiki wiki software that uses wikitext"},
+"13": {"verdict": "own", "about": "Office Open XML document formats"},
+"14": {"verdict": "parent", "about": "DokuWiki wiki software using its own syntax"},
+"15": {"verdict": "parent", "about": "Wikis in general, not wikitext specifically"},
+"16": {"verdict": "own", "about": "OpenDocument office document format"},
+"17": {"verdict": "own", "about": "Atom web syndication format"},
+"18": {"verdict": "own", "about": "Keyhole Markup Language for geographic data"},
+"19": {"verdict": "namesake", "about": "Greek goddesses of the arts, the Muses"}}
+stderr: usage: 3000 in, 619 out
+--- sonnet call, 3s, exit 0, prompt 1895 chars, stdout 705 chars
+{"1": {"verdict": "parent", "about": "wiki software that uses wikitext markup"},
+"2": {"verdict": "parent", "about": "wiki software; not the markup language itself"},
+"3": {"verdict": "parent", "about": "wikis in general, website type"},
+"4": {"verdict": "namesake", "about": "Greek mythology goddesses of arts and knowledge"}}
+
+Wait—correction needed for formatting; final answer:
+
+{"1": {"verdict": "parent", "about": "wiki software that uses wikitext markup"},
+"2": {"verdict": "parent", "about": "wiki software, not a markup language"},
+"3": {"verdict": "parent", "about": "wikis in general, the website type"},
+"4": {"verdict": "namesake", "about": "Greek mythology goddesses of arts and knowledge"}}
+stderr: usage: 2083 in, 286 out

@@ -1,0 +1,237 @@
+{
+ "cat": {
+  "title": "Cat_(Unix)",
+  "verdict": "own",
+  "about": "Unix cat command"
+ },
+ "chmod": {
+  "title": "Chmod",
+  "verdict": "own",
+  "about": "chmod command for file permissions"
+ },
+ "head": {
+  "title": "Head_(Unix)",
+  "verdict": "own",
+  "about": "Unix head command"
+ },
+ "ls": {
+  "title": "Ls",
+  "verdict": "own",
+  "about": "ls directory listing command"
+ },
+ "pwd": {
+  "title": "Pwd",
+  "verdict": "own",
+  "about": "pwd print working directory command"
+ },
+ "sh": {
+  "title": "Bourne_shell",
+  "verdict": "own",
+  "about": "Bourne shell, the sh command"
+ },
+ "grep": {
+  "title": "Grep",
+  "verdict": "own",
+  "about": "grep text search command"
+ },
+ "gzip": {
+  "title": "Gzip",
+  "verdict": "own",
+  "about": "gzip compression program and format"
+ },
+ "cd": {
+  "title": "Cd_(command)",
+  "verdict": "own",
+  "about": "cd change directory command"
+ },
+ "curl": {
+  "title": "CURL",
+  "verdict": "own",
+  "about": "curl transfer tool and libcurl"
+ },
+ "chroot": {
+  "title": "Chroot",
+  "verdict": "own",
+  "about": "chroot command and system call"
+ },
+ "dd": {
+  "title": "Dd_(Unix)",
+  "verdict": "own",
+  "about": "dd Unix copy and convert command"
+ },
+ "md5sum": {
+  "title": "Md5sum",
+  "verdict": "own",
+  "about": "md5sum checksum command"
+ },
+ "tty": {
+  "title": "Tty_(Unix)",
+  "verdict": "own",
+  "about": "tty terminal name command"
+ },
+ "csh": {
+  "title": "C_shell",
+  "verdict": "own",
+  "about": "C shell, the csh command"
+ },
+ "nc": {
+  "title": "Netcat",
+  "verdict": "own",
+  "about": "Netcat networking utility"
+ },
+ "netstat": {
+  "title": "Netstat",
+  "verdict": "own",
+  "about": "netstat network statistics command"
+ },
+ "df": {
+  "title": "Df_(Unix)",
+  "verdict": "own",
+  "about": "df disk free space command"
+ },
+ "tee": {
+  "title": "Tee_(command)",
+  "verdict": "own",
+  "about": "tee command for splitting output"
+ },
+ "tr": {
+  "title": "Tr_(Unix)",
+  "verdict": "own",
+  "about": "tr translate characters command"
+ },
+ "awk": {
+  "title": "AWK",
+  "verdict": "own",
+  "about": "AWK text processing language and command"
+ },
+ "bzip2": {
+  "title": "Bzip2",
+  "verdict": "own",
+  "about": "bzip2 compression program"
+ },
+ "diff": {
+  "title": "Diff",
+  "verdict": "own",
+  "about": "diff file comparison utility"
+ },
+ "sed": {
+  "title": "Sed",
+  "verdict": "own",
+  "about": "sed stream editor"
+ },
+ "tar": {
+  "title": "Tar_(computing)",
+  "verdict": "own",
+  "about": "tar archiving utility"
+ },
+ "vi": {
+  "title": "Vi_(text_editor)",
+  "verdict": "own",
+  "about": "vi text editor"
+ },
+ "clang": {
+  "title": "Clang",
+  "verdict": "own",
+  "about": "Clang C-family compiler"
+ },
+ "yacc": {
+  "title": "Yacc",
+  "verdict": "own",
+  "about": "Yacc parser generator"
+ },
+ "make": {
+  "title": "Make_(software)",
+  "verdict": "own",
+  "about": "make build automation tool"
+ },
+ "wget": {
+  "title": "Wget",
+  "verdict": "own",
+  "about": "Wget download utility"
+ },
+ "traceroute": {
+  "title": "Traceroute",
+  "verdict": "own",
+  "about": "traceroute network path tool"
+ },
+ "coreutils": {
+  "title": "GNU_Core_Utilities",
+  "verdict": "own",
+  "about": "GNU Core Utilities package"
+ },
+ "zstd": {
+  "title": "Zstd",
+  "verdict": "own",
+  "about": "Zstandard compression tool and algorithm"
+ },
+ "nslookup": {
+  "title": "Nslookup",
+  "verdict": "own",
+  "about": "nslookup DNS query tool"
+ },
+ "printf": {
+  "title": "Printf",
+  "verdict": "own",
+  "about": "printf function/command for formatted output"
+ },
+ "man": {
+  "title": "Man_page",
+  "verdict": "own",
+  "about": "man pages and the man command"
+ },
+ "ssh": {
+  "title": "Secure_Shell",
+  "verdict": "parent",
+  "about": "Secure Shell protocol, which the ssh command implements"
+ },
+ "telnet": {
+  "title": "Telnet",
+  "verdict": "parent",
+  "about": "Telnet protocol, which the telnet command implements"
+ },
+ "whois": {
+  "title": "WHOIS",
+  "verdict": "parent",
+  "about": "WHOIS protocol, which the whois command queries"
+ },
+ "hostname": {
+  "title": "Hostname",
+  "verdict": "parent",
+  "about": "Hostnames in networking, which the command displays"
+ },
+ "ftp": {
+  "title": "File_Transfer_Protocol",
+  "verdict": "parent",
+  "about": "File Transfer Protocol, which the ftp command uses"
+ },
+ "unzip": {
+  "title": "ZIP_(file_format)",
+  "verdict": "parent",
+  "about": "ZIP file format that unzip extracts"
+ },
+ "xz": {
+  "title": "XZ_Utils",
+  "verdict": "own",
+  "about": "XZ Utils compression software including xz command"
+ },
+ "finger": {
+  "title": "Finger_(protocol)",
+  "verdict": "own",
+  "about": "Finger protocol and user information command"
+ },
+ "tftp": {
+  "title": "Trivial_File_Transfer_Protocol",
+  "verdict": "parent",
+  "about": "Trivial File Transfer Protocol, which tftp command uses"
+ },
+ "wg": {
+  "title": "WireGuard",
+  "verdict": "own",
+  "about": "WireGuard VPN software and its wg tool"
+ },
+ "line": {
+  "title": "Line_(software)",
+  "verdict": "namesake",
+  "about": "Line messaging app, unrelated to the Unix line command"
+ }
+}

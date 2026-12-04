@@ -1,0 +1,10 @@
+--- sonnet call, 2s, exit 0, prompt 2130 chars, stdout 462 chars
+{"1": {"verdict": "parent", "about": "Point-in-polygon problem; ray casting is one method"},
+"2": {"verdict": "parent", "about": "Winding number concept in topology; test is one use"},
+"3": {"verdict": "own", "about": "Polyline simplification algorithm by Ramer, Douglas, Peucker"},
+"4": {"verdict": "own", "about": "Ray-triangle intersection algorithm by Möller and Trumbore"},
+"5": {"verdict": "own", "about": "GJK algorithm for distance between convex sets"}}
+stderr: usage: 2241 in, 197 out
+--- sonnet call, 2s, exit 0, prompt 1609 chars, stdout 197 chars
+{"1": {"verdict": "parent", "about": "Problem of testing point inclusion in polygon, with algorithms"}, "2": {"verdict": "parent", "about": "Topological winding number concept, not the algorithm"}}
+stderr: usage: 1961 in, 79 out

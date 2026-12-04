@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1428 chars, stdout 263 chars
+{"1": {"verdict": "own", "about": "Trapezoidal rule for numerical integration"}, "2": {"verdict": "parent", "about": "Riemann sums, including midpoint as a variant"}, "3": {"verdict": "namesake", "about": "Low-discrepancy sequence, not a quadrature rule itself"}}
+stderr: usage: 1942 in, 116 out
+--- sonnet call, 2s, exit 0, prompt 1545 chars, stdout 186 chars
+{"1": {"verdict": "parent", "about": "Riemann sums, of which midpoint rule is a variant"}, "2": {"verdict": "own", "about": "Sobol low-discrepancy sequences, also called LPτ sequences"}}
+stderr: usage: 1964 in, 85 out

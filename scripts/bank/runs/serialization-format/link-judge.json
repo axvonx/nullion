@@ -1,0 +1,82 @@
+{
+ "CSV": {
+  "title": "Comma-separated_values",
+  "verdict": "own",
+  "about": "CSV delimiter-separated text file format"
+ },
+ "JSON": {
+  "title": "JSON",
+  "verdict": "own",
+  "about": "JSON data interchange format"
+ },
+ "XML": {
+  "title": "XML",
+  "verdict": "own",
+  "about": "XML markup language"
+ },
+ "TSV": {
+  "title": "Tab-separated_values",
+  "verdict": "own",
+  "about": "Tab-separated values text format"
+ },
+ "Avro": {
+  "title": "Apache_Avro",
+  "verdict": "own",
+  "about": "Apache Avro serialization framework"
+ },
+ "Parquet": {
+  "title": "Apache_Parquet",
+  "verdict": "own",
+  "about": "Apache Parquet columnar storage format"
+ },
+ "TOML": {
+  "title": "TOML",
+  "verdict": "own",
+  "about": "TOML configuration file format"
+ },
+ "INI": {
+  "title": "INI_file",
+  "verdict": "own",
+  "about": "INI configuration file format"
+ },
+ "YAML": {
+  "title": "YAML",
+  "verdict": "own",
+  "about": "YAML data serialization language"
+ },
+ "GeoJSON": {
+  "title": "GeoJSON",
+  "verdict": "own",
+  "about": "GeoJSON geographic data format"
+ },
+ "JSON-LD": {
+  "title": "JSON-LD",
+  "verdict": "own",
+  "about": "JSON-LD linked data serialization format"
+ },
+ "Protocol Buffers": {
+  "title": "Protocol_Buffers",
+  "verdict": "own",
+  "about": "Google's Protocol Buffers serialization format"
+ },
+ "CBOR": {
+  "title": "CBOR",
+  "verdict": "own",
+  "about": "CBOR binary serialization format"
+ },
+ "ASN.1": {
+  "title": "ASN.1",
+  "verdict": "own",
+  "about": "ASN.1 interface description and encoding notation"
+ },
+ "HDF5": {
+  "title": "Hierarchical_Data_Format",
+  "verdict": "own",
+  "about": "Hierarchical Data Format family including HDF5"
+ },
+ "Turtle": {
+  "title": "Turtle_(syntax)",
+  "verdict": "own",
+  "about": "Turtle RDF serialization syntax"
+ }
+}

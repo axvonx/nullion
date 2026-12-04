@@ -1,0 +1,77 @@
+{
+ "man-in-the-middle": {
+  "title": "Man-in-the-middle_attack",
+  "verdict": "own",
+  "about": "Man-in-the-middle attack on communications"
+ },
+ "brute force": {
+  "title": "Brute-force_attack",
+  "verdict": "own",
+  "about": "Brute-force attack by trying all possibilities"
+ },
+ "dictionary attack": {
+  "title": "Dictionary_attack",
+  "verdict": "own",
+  "about": "Dictionary attack guessing passwords from wordlists"
+ },
+ "known-plaintext attack": {
+  "title": "Known-plaintext_attack",
+  "verdict": "own",
+  "about": "Known-plaintext attack in cryptanalysis"
+ },
+ "padding oracle attack": {
+  "title": "Padding_oracle_attack",
+  "verdict": "own",
+  "about": "Padding oracle attack on encrypted data"
+ },
+ "cold boot attack": {
+  "title": "Cold_boot_attack",
+  "verdict": "own",
+  "about": "Cold boot attack recovering keys from memory"
+ },
+ "frequency analysis": {
+  "title": "Frequency_analysis",
+  "verdict": "own",
+  "about": "Frequency analysis of letters in ciphertext"
+ },
+ "birthday attack": {
+  "title": "Birthday_attack",
+  "verdict": "own",
+  "about": "Birthday attack exploiting hash collisions"
+ },
+ "rainbow table": {
+  "title": "Rainbow_table",
+  "verdict": "own",
+  "about": "Rainbow tables for reversing hashes"
+ },
+ "Timing attack": {
+  "title": "Timing_attack",
+  "verdict": "own",
+  "about": "Timing side-channel attack"
+ },
+ "Spectre": {
+  "title": "Spectre_(security_vulnerability)",
+  "verdict": "own",
+  "about": "Spectre CPU speculative execution vulnerability"
+ },
+ "Meltdown": {
+  "title": "Meltdown_(security_vulnerability)",
+  "verdict": "own",
+  "about": "Meltdown CPU vulnerability"
+ },
+ "Rowhammer": {
+  "title": "Row_hammer",
+  "verdict": "own",
+  "about": "Row hammer DRAM bit-flipping exploit"
+ },
+ "evil maid attack": {
+  "title": "Evil_maid_attack",
+  "verdict": "own",
+  "about": "Evil maid attack on unattended devices"
+ },
+ "Pollard's rho": {
+  "title": "Pollard's_rho_algorithm",
+  "verdict": "own",
+  "about": "Pollard's rho integer factorization algorithm"
+ }
+}

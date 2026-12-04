@@ -1,0 +1,28 @@
+--- sonnet call, 5s, exit 0, prompt 4241 chars, stdout 1720 chars
+ypes"},
+"4": {"verdict": "own", "about": "automatic memory reclamation in computing"},
+"5": {"verdict": "own", "about": "inheritance in object-oriented programming"},
+"6": {"verdict": "own", "about": "the ?: conditional operator"},
+"7": {"verdict": "own", "about": "enumerated data types"},
+"8": {"verdict": "own", "about": "C struct composite data type"},
+"9": {"verdict": "own", "about": "pointers as programming objects holding addresses"},
+"10": {"verdict": "parent", "about": "modular programming paradigm, broader than language modules"},
+"11": {"verdict": "parent", "about": "threads of execution; multithreading is a use"},
+"12": {"verdict": "own", "about": "namespaces as naming scopes"},
+"13": {"verdict": "own", "about": "automatic type deduction in languages"},
+"14": {"verdict": "parent", "about": "macros in general, not C preprocessor specifically"},
+"15": {"verdict": "own", "about": "classes inheriting from multiple base classes"},
+"16": {"verdict": "own", "about": "reflective programming, runtime self-inspection"},
+"17": {"verdict": "own", "about": "deferring evaluation until value is needed"},
+"18": {"verdict": "parent", "about": "tail calls; optimization is one aspect"},
+"19": {"verdict": "own", "about": "functions treated as first-class values"},
+"20": {"verdict": "own", "about": "tuples, ordered finite sequences of elements"},
+"21": {"verdict": "own", "about": "runtime selection of method implementation"},
+"22": {"verdict": "own", "about": "the goto jump statement"}}
+stderr: usage: 2777 in, 671 out
+--- sonnet call, 2s, exit 0, prompt 1913 chars, stdout 340 chars
+{"1": {"verdict": "own", "about": "modular programming, the module concept in languages"},
+"2": {"verdict": "own", "about": "threads of execution in computing"},
+"3": {"verdict": "parent", "about": "macros in general, not specifically preprocessor macros"},
+"4": {"verdict": "own", "about": "tail calls and their optimization/elimination"}}
+stderr: usage: 2043 in, 129 out

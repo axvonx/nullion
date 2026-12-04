@@ -1,0 +1,22 @@
+{
+ "Consistent hashing": {
+  "title": "Consistent_hashing",
+  "verdict": "own",
+  "about": "Hashing technique minimizing remapping when nodes change"
+ },
+ "BitTorrent Mainline DHT": {
+  "title": "Mainline_DHT",
+  "verdict": "own",
+  "about": "BitTorrent's Kademlia-based distributed hash table"
+ },
+ "Rendezvous hashing": {
+  "title": "Rendezvous_hashing",
+  "verdict": "own",
+  "about": "Hashing algorithm for distributed agreement on node selection"
+ },
+ "Cassandra token ring": {
+  "title": "Apache_Cassandra",
+  "verdict": "parent",
+  "about": "Cassandra database, which uses the token ring"
+ }
+}

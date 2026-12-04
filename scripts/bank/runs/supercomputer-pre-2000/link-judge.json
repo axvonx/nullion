@@ -1,0 +1,37 @@
+{
+ "Cray-1": {
+  "title": "Cray-1",
+  "verdict": "own",
+  "about": "Cray-1 vector supercomputer"
+ },
+ "CDC 6600": {
+  "title": "CDC_6600",
+  "verdict": "own",
+  "about": "CDC 6600 supercomputer"
+ },
+ "Cray X-MP": {
+  "title": "Cray_X-MP",
+  "verdict": "own",
+  "about": "Cray X-MP vector supercomputer"
+ },
+ "Cray-2": {
+  "title": "Cray-2",
+  "verdict": "own",
+  "about": "Cray-2 vector supercomputer"
+ },
+ "Beowulf": {
+  "title": "Beowulf_cluster",
+  "verdict": "parent",
+  "about": "Cluster computing architecture Beowulf is a type of"
+ },
+ "Connection Machine": {
+  "title": "Connection_Machine",
+  "verdict": "own",
+  "about": "Thinking Machines' Connection Machine supercomputer series"
+ },
+ "Berkeley NOW": {
+  "title": "Computer_cluster",
+  "verdict": "parent",
+  "about": "General computer clusters, of which Berkeley NOW is one"
+ }
+}

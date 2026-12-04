@@ -1,0 +1,22 @@
+{
+ "InfluxDB": {
+  "title": "InfluxDB",
+  "verdict": "own",
+  "about": "InfluxDB time series database software"
+ },
+ "Prometheus": {
+  "title": "Prometheus_(software)",
+  "verdict": "own",
+  "about": "Prometheus monitoring software with time-series database"
+ },
+ "ClickHouse": {
+  "title": "ClickHouse",
+  "verdict": "own",
+  "about": "ClickHouse column-oriented database management system"
+ },
+ "TimescaleDB": {
+  "title": "TimescaleDB",
+  "verdict": "own",
+  "about": "TimescaleDB time series database on PostgreSQL"
+ }
+}

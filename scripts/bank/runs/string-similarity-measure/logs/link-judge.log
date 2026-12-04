@@ -1,0 +1,9 @@
+--- sonnet call, 2s, exit 0, prompt 2285 chars, stdout 528 chars
+{"1": {"verdict": "own", "about": "Levenshtein edit distance between strings"},
+"2": {"verdict": "own", "about": "Hamming distance between equal-length strings"},
+"3": {"verdict": "own", "about": "Cosine similarity measure between vectors"},
+"4": {"verdict": "own", "about": "Jaccard index for set similarity"},
+"5": {"verdict": "own", "about": "Longest common subsequence problem"},
+"6": {"verdict": "own", "about": "Global sequence alignment algorithm"},
+"7": {"verdict": "own", "about": "Local sequence alignment algorithm"}}
+stderr: usage: 2249 in, 220 out

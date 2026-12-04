@@ -1,0 +1,22 @@
+{
+ "301 Moved Permanently": {
+  "title": "HTTP_301",
+  "verdict": "own",
+  "about": "HTTP 301 Moved Permanently redirect status code"
+ },
+ "403 Forbidden": {
+  "title": "HTTP_403",
+  "verdict": "own",
+  "about": "HTTP 403 Forbidden status code"
+ },
+ "404 Not Found": {
+  "title": "HTTP_404",
+  "verdict": "own",
+  "about": "HTTP 404 Not Found status code"
+ },
+ "451 Unavailable For Legal Reasons": {
+  "title": "HTTP_451",
+  "verdict": "own",
+  "about": "HTTP 451 Unavailable For Legal Reasons status code"
+ }
+}

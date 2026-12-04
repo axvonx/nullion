@@ -1,0 +1,12 @@
+{
+ "nfsd": {
+  "title": "Network_File_System",
+  "verdict": "parent",
+  "about": "NFS protocol that nfsd serves"
+ },
+ "oom_reaper": {
+  "title": "Out_of_memory",
+  "verdict": "parent",
+  "about": "Out-of-memory condition that the OOM reaper handles"
+ }
+}

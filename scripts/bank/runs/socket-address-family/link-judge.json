@@ -1,0 +1,27 @@
+{
+ "AF_UNIX": {
+  "title": "Unix_domain_socket",
+  "verdict": "own",
+  "about": "Unix domain socket, local inter-process communication endpoint"
+ },
+ "AF_INET": {
+  "title": "IPv4",
+  "verdict": "own",
+  "about": "IPv4, the Internet Protocol version 4"
+ },
+ "AF_INET6": {
+  "title": "IPv6",
+  "verdict": "own",
+  "about": "IPv6, the Internet Protocol version 6"
+ },
+ "AF_NETBIOS": {
+  "title": "NetBIOS",
+  "verdict": "parent",
+  "about": "NetBIOS API/protocol; AF_NETBIOS is its socket address family"
+ },
+ "AF_PPPOX": {
+  "title": "Point-to-Point_Protocol_over_Ethernet",
+  "verdict": "parent",
+  "about": "PPPoE protocol; PPPoX is the broader family"
+ }
+}

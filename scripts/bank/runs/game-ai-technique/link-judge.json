@@ -1,0 +1,72 @@
+{
+ "A*": {
+  "title": "A*_search_algorithm",
+  "verdict": "own",
+  "about": "A* pathfinding algorithm"
+ },
+ "finite state machine": {
+  "title": "Finite-state_machine",
+  "verdict": "own",
+  "about": "Finite-state machine computation model"
+ },
+ "decision tree": {
+  "title": "Decision_tree",
+  "verdict": "own",
+  "about": "Decision tree model for decisions and consequences"
+ },
+ "Dijkstra's algorithm": {
+  "title": "Dijkstra's_algorithm",
+  "verdict": "own",
+  "about": "Dijkstra's shortest path algorithm"
+ },
+ "behaviour tree": {
+  "title": "Behavior_tree_(artificial_intelligence,_robotics_and_control)",
+  "verdict": "own",
+  "about": "Behavior tree control structure"
+ },
+ "reinforcement learning": {
+  "title": "Reinforcement_learning",
+  "verdict": "own",
+  "about": "Reinforcement learning machine learning paradigm"
+ },
+ "Q-learning": {
+  "title": "Q-learning",
+  "verdict": "own",
+  "about": "Q-learning reinforcement learning algorithm"
+ },
+ "Floyd-Warshall algorithm": {
+  "title": "Floyd–Warshall_algorithm",
+  "verdict": "own",
+  "about": "Floyd–Warshall all-pairs shortest path algorithm"
+ },
+ "alpha-beta pruning": {
+  "title": "Alpha–beta_pruning",
+  "verdict": "own",
+  "about": "Alpha–beta pruning search optimization"
+ },
+ "endgame tablebase": {
+  "title": "Endgame_tablebase",
+  "verdict": "own",
+  "about": "Precomputed chess endgame position databases"
+ },
+ "Proximal Policy Optimization": {
+  "title": "Proximal_policy_optimization",
+  "verdict": "own",
+  "about": "Proximal policy optimization RL algorithm"
+ },
+ "CMA-ES": {
+  "title": "CMA-ES",
+  "verdict": "own",
+  "about": "CMA-ES evolution strategy optimization algorithm"
+ },
+ "AlphaZero-style training": {
+  "title": "AlphaZero",
+  "verdict": "parent",
+  "about": "AlphaZero, the specific DeepMind game-playing program"
+ },
+ "Nash equilibrium solver": {
+  "title": "Nash_equilibrium",
+  "verdict": "parent",
+  "about": "Nash equilibrium concept, not the solver algorithms"
+ }
+}

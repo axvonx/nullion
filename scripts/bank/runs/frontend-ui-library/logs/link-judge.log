@@ -1,0 +1,13 @@
+--- sonnet call, 3s, exit 0, prompt 2470 chars, stdout 578 chars
+{"1": {"verdict": "own", "about": "React JavaScript UI library"},
+"2": {"verdict": "own", "about": "Vue.js JavaScript front-end framework"},
+"3": {"verdict": "own", "about": "jQuery JavaScript library"},
+"4": {"verdict": "own", "about": "Tailwind CSS utility-first CSS framework"},
+"5": {"verdict": "own", "about": "Bootstrap front-end CSS/JS framework"},
+"6": {"verdict": "parent", "about": "AngularJS, the original 1.x Angular framework"},
+"7": {"verdict": "own", "about": "Next.js React-based web framework"},
+"8": {"verdict": "own", "about": "Blazor .NET web UI framework"}}
+stderr: usage: 2282 in, 263 out
+--- sonnet call, 1s, exit 0, prompt 1528 chars, stdout 82 chars
+{"1": {"verdict": "own", "about": "AngularJS, Google's JavaScript web framework"}}
+stderr: usage: 1948 in, 39 out

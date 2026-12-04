@@ -1,0 +1,247 @@
+{
+ "hash table": {
+  "title": "Hash_table",
+  "verdict": "own",
+  "about": "Hash table data structure"
+ },
+ "tree": {
+  "title": "Tree_(abstract_data_type)",
+  "verdict": "own",
+  "about": "Tree abstract data type"
+ },
+ "stack": {
+  "title": "Stack_(abstract_data_type)",
+  "verdict": "own",
+  "about": "Stack abstract data type"
+ },
+ "queue": {
+  "title": "Queue_(abstract_data_type)",
+  "verdict": "own",
+  "about": "Queue abstract data type"
+ },
+ "graph": {
+  "title": "Graph_(abstract_data_type)",
+  "verdict": "own",
+  "about": "Graph abstract data type"
+ },
+ "tuple": {
+  "title": "Tuple",
+  "verdict": "own",
+  "about": "Tuple, an ordered finite sequence of elements"
+ },
+ "linked list": {
+  "title": "Linked_list",
+  "verdict": "own",
+  "about": "Linked list data structure"
+ },
+ "binary tree": {
+  "title": "Binary_tree",
+  "verdict": "own",
+  "about": "Binary tree data structure"
+ },
+ "priority queue": {
+  "title": "Priority_queue",
+  "verdict": "own",
+  "about": "Priority queue abstract data type"
+ },
+ "trie": {
+  "title": "Trie",
+  "verdict": "own",
+  "about": "Trie, prefix tree data structure"
+ },
+ "B-tree": {
+  "title": "B-tree",
+  "verdict": "own",
+  "about": "B-tree data structure"
+ },
+ "Merkle tree": {
+  "title": "Merkle_tree",
+  "verdict": "own",
+  "about": "Merkle hash tree data structure"
+ },
+ "page table": {
+  "title": "Page_table",
+  "verdict": "own",
+  "about": "Page table mapping virtual to physical addresses"
+ },
+ "control flow graph": {
+  "title": "Control-flow_graph",
+  "verdict": "own",
+  "about": "Control-flow graph of program execution paths"
+ },
+ "abstract syntax tree": {
+  "title": "Abstract_syntax_tree",
+  "verdict": "own",
+  "about": "Abstract syntax tree of source code"
+ },
+ "directed acyclic graph": {
+  "title": "Directed_acyclic_graph",
+  "verdict": "own",
+  "about": "Directed acyclic graph"
+ },
+ "Parse tree": {
+  "title": "Parse_tree",
+  "verdict": "own",
+  "about": "Parse tree of syntactic structure"
+ },
+ "Self-balancing binary search tree": {
+  "title": "Self-balancing_binary_search_tree",
+  "verdict": "own",
+  "about": "Self-balancing binary search tree"
+ },
+ "bloom filter": {
+  "title": "Bloom_filter",
+  "verdict": "own",
+  "about": "Bloom filter probabilistic set membership structure"
+ },
+ "deque": {
+  "title": "Double-ended_queue",
+  "verdict": "own",
+  "about": "Double-ended queue data structure"
+ },
+ "binary search tree": {
+  "title": "Binary_search_tree",
+  "verdict": "own",
+  "about": "Binary search tree data structure"
+ },
+ "adjacency matrix": {
+  "title": "Adjacency_matrix",
+  "verdict": "own",
+  "about": "Adjacency matrix representation of graphs"
+ },
+ "AVL tree": {
+  "title": "AVL_tree",
+  "verdict": "own",
+  "about": "AVL self-balancing binary search tree"
+ },
+ "skip list": {
+  "title": "Skip_list",
+  "verdict": "own",
+  "about": "Skip list probabilistic data structure"
+ },
+ "segment tree": {
+  "title": "Segment_tree",
+  "verdict": "own",
+  "about": "Segment tree data structure"
+ },
+ "splay tree": {
+  "title": "Splay_tree",
+  "verdict": "own",
+  "about": "Splay tree data structure"
+ },
+ "k-d tree": {
+  "title": "K-d_tree",
+  "verdict": "own",
+  "about": "k-d tree space-partitioning data structure"
+ },
+ "quadtree": {
+  "title": "Quadtree",
+  "verdict": "own",
+  "about": "Quadtree spatial data structure"
+ },
+ "octree": {
+  "title": "Octree",
+  "verdict": "own",
+  "about": "Octree spatial data structure"
+ },
+ "R-tree": {
+  "title": "R-tree",
+  "verdict": "own",
+  "about": "R-tree spatial index data structure"
+ },
+ "disjoint-set": {
+  "title": "Disjoint-set_data_structure",
+  "verdict": "own",
+  "about": "Disjoint-set (union-find) data structure"
+ },
+ "ring buffer": {
+  "title": "Circular_buffer",
+  "verdict": "own",
+  "about": "Circular buffer data structure"
+ },
+ "LSM tree": {
+  "title": "Log-structured_merge-tree",
+  "verdict": "own",
+  "about": "Log-structured merge-tree data structure"
+ },
+ "HyperLogLog": {
+  "title": "HyperLogLog",
+  "verdict": "own",
+  "about": "HyperLogLog cardinality estimation algorithm"
+ },
+ "virtual table": {
+  "title": "Virtual_method_table",
+  "verdict": "own",
+  "about": "Virtual method table for dynamic dispatch"
+ },
+ "Binary space partitioning tree": {
+  "title": "Binary_space_partitioning",
+  "verdict": "own",
+  "about": "Binary space partitioning of space"
+ },
+ "Routing table": {
+  "title": "Routing_table",
+  "verdict": "own",
+  "about": "Routing table in network routers"
+ },
+ "file allocation table": {
+  "title": "File_Allocation_Table",
+  "verdict": "own",
+  "about": "File Allocation Table file system"
+ },
+ "Fenwick tree": {
+  "title": "Fenwick_tree",
+  "verdict": "own",
+  "about": "Fenwick tree, binary indexed tree"
+ },
+ "rope": {
+  "title": "Rope_(data_structure)",
+  "verdict": "own",
+  "about": "Rope string data structure"
+ },
+ "Fibonacci heap": {
+  "title": "Fibonacci_heap",
+  "verdict": "own",
+  "about": "Fibonacci heap data structure"
+ },
+ "extended page table": {
+  "title": "Second_Level_Address_Translation",
+  "verdict": "own",
+  "about": "Hardware second-level address translation, including EPT"
+ },
+ "Hypergraph": {
+  "title": "Hypergraph",
+  "verdict": "own",
+  "about": "Hypergraph generalization of graphs"
+ },
+ "Bounding volume hierarchy": {
+  "title": "Bounding_volume_hierarchy",
+  "verdict": "own",
+  "about": "Bounding volume hierarchy tree structure"
+ },
+ "Distributed hash table": {
+  "title": "Distributed_hash_table",
+  "verdict": "own",
+  "about": "Distributed hash table decentralized lookup system"
+ },
+ "B+ tree": {
+  "title": "B+_tree",
+  "verdict": "own",
+  "about": "B+ tree data structure"
+ },
+ "B-epsilon tree": {
+  "title": "Fractal",
+  "verdict": "namesake",
+  "about": "Fractal geometric patterns in mathematics"
+ },
+ "file descriptor table": {
+  "title": "File_descriptor",
+  "verdict": "parent",
+  "about": "File descriptor abstract handle; table is related"
+ },
+ "ACPI table": {
+  "title": "ACPI",
+  "verdict": "parent",
+  "about": "ACPI power management standard containing the tables"
+ }
+}

@@ -1,0 +1,492 @@
+{
+ "TCP": {
+  "title": "Transmission_Control_Protocol",
+  "verdict": "own",
+  "about": "Transmission Control Protocol"
+ },
+ "HTTP": {
+  "title": "HTTP",
+  "verdict": "own",
+  "about": "Hypertext Transfer Protocol"
+ },
+ "FTP": {
+  "title": "File_Transfer_Protocol",
+  "verdict": "own",
+  "about": "File Transfer Protocol"
+ },
+ "SSH": {
+  "title": "Secure_Shell",
+  "verdict": "own",
+  "about": "Secure Shell protocol"
+ },
+ "DNS": {
+  "title": "Domain_Name_System",
+  "verdict": "own",
+  "about": "Domain Name System"
+ },
+ "IEEE 802.11": {
+  "title": "IEEE_802.11",
+  "verdict": "own",
+  "about": "IEEE 802.11 wireless networking standard family"
+ },
+ "UDP": {
+  "title": "User_Datagram_Protocol",
+  "verdict": "own",
+  "about": "User Datagram Protocol"
+ },
+ "Ethernet": {
+  "title": "Ethernet",
+  "verdict": "own",
+  "about": "Ethernet networking technology"
+ },
+ "OAuth": {
+  "title": "OAuth",
+  "verdict": "own",
+  "about": "OAuth authorization standard"
+ },
+ "BGP": {
+  "title": "Border_Gateway_Protocol",
+  "verdict": "own",
+  "about": "Border Gateway Protocol"
+ },
+ "gRPC": {
+  "title": "GRPC",
+  "verdict": "own",
+  "about": "gRPC remote procedure call framework"
+ },
+ "IPv6": {
+  "title": "IPv6",
+  "verdict": "own",
+  "about": "IPv6 protocol"
+ },
+ "NFS": {
+  "title": "Network_File_System",
+  "verdict": "own",
+  "about": "Network File System protocol"
+ },
+ "HTTP/3": {
+  "title": "HTTP/3",
+  "verdict": "own",
+  "about": "HTTP/3 protocol version"
+ },
+ "SNMP": {
+  "title": "Simple_Network_Management_Protocol",
+  "verdict": "own",
+  "about": "Simple Network Management Protocol"
+ },
+ "NTP": {
+  "title": "Network_Time_Protocol",
+  "verdict": "own",
+  "about": "Network Time Protocol"
+ },
+ "RDP": {
+  "title": "Remote_Desktop_Protocol",
+  "verdict": "own",
+  "about": "Microsoft Remote Desktop Protocol"
+ },
+ "LDAP": {
+  "title": "Lightweight_Directory_Access_Protocol",
+  "verdict": "own",
+  "about": "Lightweight Directory Access Protocol"
+ },
+ "IRC": {
+  "title": "IRC",
+  "verdict": "own",
+  "about": "Internet Relay Chat protocol"
+ },
+ "SIP": {
+  "title": "Session_Initiation_Protocol",
+  "verdict": "own",
+  "about": "Session Initiation Protocol"
+ },
+ "MQTT": {
+  "title": "MQTT",
+  "verdict": "own",
+  "about": "MQTT messaging protocol"
+ },
+ "IPsec": {
+  "title": "IPsec",
+  "verdict": "own",
+  "about": "IPsec secure network protocol suite"
+ },
+ "OSPF": {
+  "title": "Open_Shortest_Path_First",
+  "verdict": "own",
+  "about": "Open Shortest Path First routing protocol"
+ },
+ "DHCP": {
+  "title": "Dynamic_Host_Configuration_Protocol",
+  "verdict": "own",
+  "about": "Dynamic Host Configuration Protocol"
+ },
+ "SMTP": {
+  "title": "Simple_Mail_Transfer_Protocol",
+  "verdict": "own",
+  "about": "Simple Mail Transfer Protocol"
+ },
+ "IMAP": {
+  "title": "Internet_Message_Access_Protocol",
+  "verdict": "own",
+  "about": "Internet Message Access Protocol"
+ },
+ "POP3": {
+  "title": "Post_Office_Protocol",
+  "verdict": "own",
+  "about": "Post Office Protocol for email retrieval"
+ },
+ "Telnet": {
+  "title": "Telnet",
+  "verdict": "own",
+  "about": "Telnet protocol"
+ },
+ "TLS": {
+  "title": "Transport_Layer_Security",
+  "verdict": "own",
+  "about": "Transport Layer Security protocol"
+ },
+ "ARP": {
+  "title": "Address_Resolution_Protocol",
+  "verdict": "own",
+  "about": "Address Resolution Protocol"
+ },
+ "ICMP": {
+  "title": "Internet_Control_Message_Protocol",
+  "verdict": "own",
+  "about": "Internet Control Message Protocol"
+ },
+ "SMB": {
+  "title": "Server_Message_Block",
+  "verdict": "own",
+  "about": "Server Message Block protocol"
+ },
+ "BitTorrent": {
+  "title": "BitTorrent",
+  "verdict": "own",
+  "about": "BitTorrent peer-to-peer protocol"
+ },
+ "HTTP/2": {
+  "title": "HTTP/2",
+  "verdict": "own",
+  "about": "HTTP/2 protocol version"
+ },
+ "XMPP": {
+  "title": "XMPP",
+  "verdict": "own",
+  "about": "XMPP messaging protocol"
+ },
+ "AMQP": {
+  "title": "Advanced_Message_Queuing_Protocol",
+  "verdict": "own",
+  "about": "Advanced Message Queuing Protocol"
+ },
+ "RTP": {
+  "title": "Real-time_Transport_Protocol",
+  "verdict": "own",
+  "about": "Real-time Transport Protocol"
+ },
+ "SOCKS": {
+  "title": "SOCKS",
+  "verdict": "own",
+  "about": "SOCKS proxy protocol"
+ },
+ "PPP": {
+  "title": "Point-to-Point_Protocol",
+  "verdict": "own",
+  "about": "Point-to-Point Protocol"
+ },
+ "WireGuard": {
+  "title": "WireGuard",
+  "verdict": "own",
+  "about": "WireGuard VPN protocol and software"
+ },
+ "Kerberos": {
+  "title": "Kerberos_(protocol)",
+  "verdict": "own",
+  "about": "Kerberos authentication protocol"
+ },
+ "RADIUS": {
+  "title": "RADIUS",
+  "verdict": "own",
+  "about": "RADIUS authentication protocol"
+ },
+ "PPPoE": {
+  "title": "Point-to-Point_Protocol_over_Ethernet",
+  "verdict": "own",
+  "about": "Point-to-Point Protocol over Ethernet"
+ },
+ "DNS over TLS": {
+  "title": "DNS_over_TLS",
+  "verdict": "own",
+  "about": "DNS over TLS protocol"
+ },
+ "HTTP Live Streaming": {
+  "title": "HTTP_Live_Streaming",
+  "verdict": "own",
+  "about": "Apple's HTTP Live Streaming protocol"
+ },
+ "Modbus": {
+  "title": "Modbus",
+  "verdict": "own",
+  "about": "Modbus industrial communication protocol"
+ },
+ "NTLM": {
+  "title": "NTLM",
+  "verdict": "own",
+  "about": "NTLM Microsoft authentication protocol"
+ },
+ "OpenID": {
+  "title": "OpenID",
+  "verdict": "own",
+  "about": "OpenID authentication standard"
+ },
+ "Trivial File Transfer Protocol": {
+  "title": "Trivial_File_Transfer_Protocol",
+  "verdict": "own",
+  "about": "Trivial File Transfer Protocol"
+ },
+ "WebDAV": {
+  "title": "WebDAV",
+  "verdict": "own",
+  "about": "WebDAV HTTP extension for collaborative file editing"
+ },
+ "DNS over HTTPS": {
+  "title": "DNS_over_HTTPS",
+  "verdict": "own",
+  "about": "DNS queries encrypted over HTTPS"
+ },
+ "Universal Plug and Play": {
+  "title": "Universal_Plug_and_Play",
+  "verdict": "own",
+  "about": "Universal Plug and Play network device protocols"
+ },
+ "WHOIS": {
+  "title": "WHOIS",
+  "verdict": "own",
+  "about": "WHOIS query protocol for domain registration data"
+ },
+ "Syslog": {
+  "title": "Syslog",
+  "verdict": "own",
+  "about": "Syslog message logging standard"
+ },
+ "SOAP": {
+  "title": "SOAP",
+  "verdict": "own",
+  "about": "SOAP XML web services messaging protocol"
+ },
+ "iSCSI": {
+  "title": "ISCSI",
+  "verdict": "own",
+  "about": "iSCSI storage protocol over IP"
+ },
+ "WebSocket": {
+  "title": "WebSocket",
+  "verdict": "own",
+  "about": "WebSocket full-duplex web communication protocol"
+ },
+ "CoAP": {
+  "title": "Constrained_Application_Protocol",
+  "verdict": "own",
+  "about": "Constrained Application Protocol for IoT"
+ },
+ "IGMP": {
+  "title": "Internet_Group_Management_Protocol",
+  "verdict": "own",
+  "about": "Internet Group Management Protocol for multicast"
+ },
+ "DTLS": {
+  "title": "Datagram_Transport_Layer_Security",
+  "verdict": "own",
+  "about": "Datagram Transport Layer Security protocol"
+ },
+ "FIX": {
+  "title": "Financial_Information_eXchange",
+  "verdict": "own",
+  "about": "FIX protocol for electronic trading messages"
+ },
+ "BACnet": {
+  "title": "BACnet",
+  "verdict": "own",
+  "about": "BACnet building automation protocol"
+ },
+ "CANopen": {
+  "title": "CANopen",
+  "verdict": "own",
+  "about": "CANopen CAN bus higher-layer protocol"
+ },
+ "PTP": {
+  "title": "Precision_Time_Protocol",
+  "verdict": "own",
+  "about": "Precision Time Protocol clock synchronization"
+ },
+ "L2TP": {
+  "title": "Layer_2_Tunneling_Protocol",
+  "verdict": "own",
+  "about": "Layer 2 Tunneling Protocol"
+ },
+ "NetBIOS": {
+  "title": "NetBIOS",
+  "verdict": "own",
+  "about": "NetBIOS network API and protocol"
+ },
+ "MPLS": {
+  "title": "Multiprotocol_Label_Switching",
+  "verdict": "own",
+  "about": "Multiprotocol Label Switching routing technique"
+ },
+ "Automatic Certificate Management Environment": {
+  "title": "Automatic_Certificate_Management_Environment",
+  "verdict": "own",
+  "about": "ACME protocol for automated certificate issuance"
+ },
+ "Z-Wave": {
+  "title": "Z-Wave",
+  "verdict": "own",
+  "about": "Z-Wave home automation wireless protocol"
+ },
+ "InterPlanetary File System": {
+  "title": "InterPlanetary_File_System",
+  "verdict": "own",
+  "about": "InterPlanetary File System peer-to-peer storage protocol"
+ },
+ "Dante": {
+  "title": "Dante_(networking)",
+  "verdict": "own",
+  "about": "Dante audio-over-IP networking technology"
+ },
+ "Online Certificate Status Protocol": {
+  "title": "Online_Certificate_Status_Protocol",
+  "verdict": "own",
+  "about": "Online Certificate Status Protocol"
+ },
+ "DMX512": {
+  "title": "DMX512",
+  "verdict": "own",
+  "about": "DMX512 lighting control standard"
+ },
+ "Gemini": {
+  "title": "Gemini_(protocol)",
+  "verdict": "own",
+  "about": "Gemini internet protocol and document format"
+ },
+ "SCTP": {
+  "title": "Stream_Control_Transmission_Protocol",
+  "verdict": "own",
+  "about": "Stream Control Transmission Protocol"
+ },
+ "RTSP": {
+  "title": "Real-Time_Streaming_Protocol",
+  "verdict": "own",
+  "about": "Real-Time Streaming Protocol"
+ },
+ "Token Ring": {
+  "title": "Token_Ring",
+  "verdict": "own",
+  "about": "Token Ring local area network technology"
+ },
+ "DOCSIS": {
+  "title": "DOCSIS",
+  "verdict": "own",
+  "about": "DOCSIS cable modem data standard"
+ },
+ "IEEE 802.15.4": {
+  "title": "IEEE_802.15.4",
+  "verdict": "own",
+  "about": "IEEE 802.15.4 low-rate wireless standard"
+ },
+ "Finger": {
+  "title": "Finger_(protocol)",
+  "verdict": "own",
+  "about": "Finger user information protocol"
+ },
+ "ATM": {
+  "title": "Asynchronous_Transfer_Mode",
+  "verdict": "own",
+  "about": "Asynchronous Transfer Mode networking technology"
+ },
+ "Gnutella": {
+  "title": "Gnutella",
+  "verdict": "own",
+  "about": "Gnutella peer-to-peer file sharing protocol"
+ },
+ "9P": {
+  "title": "9P_(protocol)",
+  "verdict": "own",
+  "about": "9P Plan 9 network filesystem protocol"
+ },
+ "ISDN": {
+  "title": "ISDN",
+  "verdict": "own",
+  "about": "ISDN digital telephone network standard"
+ },
+ "VXLAN": {
+  "title": "VXLAN",
+  "verdict": "own",
+  "about": "VXLAN network virtualization tunneling protocol"
+ },
+ "Wireless Application Protocol": {
+  "title": "Wireless_Application_Protocol",
+  "verdict": "own",
+  "about": "Wireless Application Protocol for mobile devices"
+ },
+ "DASH": {
+  "title": "Dynamic_Adaptive_Streaming_over_HTTP",
+  "verdict": "own",
+  "about": "Dynamic Adaptive Streaming over HTTP"
+ },
+ "EAP": {
+  "title": "Extensible_Authentication_Protocol",
+  "verdict": "own",
+  "about": "Extensible Authentication Protocol framework"
+ },
+ "Internet Printing Protocol": {
+  "title": "Internet_Printing_Protocol",
+  "verdict": "own",
+  "about": "Internet Printing Protocol"
+ },
+ "Signalling System No. 7": {
+  "title": "Signalling_System_No._7",
+  "verdict": "own",
+  "about": "Signalling System No. 7 telephony protocols"
+ },
+ "UUCP": {
+  "title": "UUCP",
+  "verdict": "own",
+  "about": "UUCP Unix-to-Unix copy protocol"
+ },
+ "AES67": {
+  "title": "AES67",
+  "verdict": "own",
+  "about": "AES67 audio-over-IP interoperability standard"
+ },
+ "LLDP": {
+  "title": "Link_Layer_Discovery_Protocol",
+  "verdict": "own",
+  "about": "Link Layer Discovery Protocol"
+ },
+ "HDLC": {
+  "title": "High-Level_Data_Link_Control",
+  "verdict": "own",
+  "about": "High-Level Data Link Control protocol"
+ },
+ "IP": {
+  "title": "Internet_Protocol",
+  "verdict": "own",
+  "about": "Internet Protocol, the network layer communications protocol"
+ },
+ "Bitcoin protocol": {
+  "title": "Bitcoin",
+  "verdict": "parent",
+  "about": "Bitcoin cryptocurrency and payment system, includes its protocol"
+ },
+ "EAPOL": {
+  "title": "IEEE_802.1X",
+  "verdict": "parent",
+  "about": "IEEE 802.1X port-based network access control standard"
+ },
+ "Fibre Channel Protocol": {
+  "title": "Fibre_Channel",
+  "verdict": "parent",
+  "about": "Fibre Channel high-speed storage networking technology"
+ }
+}

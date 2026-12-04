@@ -1,0 +1,27 @@
+{
+ "Gitea": {
+  "title": "Gitea",
+  "verdict": "own",
+  "about": "Gitea, self-hosted Git service software"
+ },
+ "SourceForge": {
+  "title": "SourceForge",
+  "verdict": "own",
+  "about": "SourceForge, open-source software hosting website"
+ },
+ "Phabricator": {
+  "title": "Phabricator",
+  "verdict": "own",
+  "about": "Phabricator, Facebook-origin development collaboration tool suite"
+ },
+ "Forgejo": {
+  "title": "Forgejo",
+  "verdict": "own",
+  "about": "Forgejo, free Git forge software, Gitea fork"
+ },
+ "Codeberg": {
+  "title": "Codeberg",
+  "verdict": "own",
+  "about": "Codeberg, non-profit Git hosting platform"
+ }
+}

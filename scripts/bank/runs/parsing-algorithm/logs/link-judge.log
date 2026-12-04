@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1435 chars, stdout 273 chars
+{"1": {"verdict": "own", "about": "Top-down parsing algorithm using mutually recursive procedures"}, "2": {"verdict": "parent", "about": "Grammar formalism that PEG parsers implement"}, "3": {"verdict": "own", "about": "Dijkstra's algorithm for parsing infix expressions"}}
+stderr: usage: 1925 in, 118 out
+--- sonnet call, 1s, exit 0, prompt 1423 chars, stdout 90 chars
+{"1": {"verdict": "own", "about": "Parsing expression grammar formalism and PEG parsing"}}
+stderr: usage: 1906 in, 41 out

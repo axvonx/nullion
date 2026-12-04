@@ -1,0 +1,18 @@
+--- sonnet call, 4s, exit 0, prompt 2979 chars, stdout 1042 chars
+{"1": {"verdict": "own", "about": "Wavefront OBJ 3D geometry file format"},
+"2": {"verdict": "own", "about": "STL stereolithography 3D file format"},
+"3": {"verdict": "own", "about": "AutoCAD's Drawing Exchange Format file format"},
+"4": {"verdict": "parent", "about": "Blender 3D software that uses .blend format"},
+"5": {"verdict": "parent", "about": "Autodesk 3ds Max 3D modeling software"},
+"6": {"verdict": "own", "about": "Khronos glTF 3D asset transmission format"},
+"7": {"verdict": "parent", "about": "Cinema 4D 3D modeling software"},
+"8": {"verdict": "parent", "about": "Binary space partitioning data structure and method"},
+"9": {"verdict": "parent", "about": "Rhinoceros 3D modeling software"},
+"10": {"verdict": "own", "about": "AutoCAD DWG drawing file format"},
+"11": {"verdict": "own", "about": "IFC building information modeling data standard"},
+"12": {"verdict": "parent", "about": "MikuMikuDance animation software that uses PMX"},
+"13": {"verdict": "namesake", "about": "China, the country; unrelated to PRC 3D format"}}
+stderr: usage: 2542 in, 454 out
+--- sonnet call, 3s, exit 0, prompt 2453 chars, stdout 624 chars
+{"1": {"verdict": "parent", "about": "Blender software that uses the .blend format"}, "2": {"verdict": "parent", "about": "3ds Max software that uses the .max format"}, "3": {"verdict": "parent", "about": "Cinema 4D software that uses the .c4d format"}, "4": {"verdict": "parent", "about": "Binary space partitioning, basis of Quake 3 BSP maps"}, "5": {"verdict": "parent", "about": "Rhinoceros 3D software that uses the .3dm format"}, "6": {"verdict": "parent", "about": "MikuMikuDance software that uses PMX/PMD model formats"}, "7": {"verdict": "namesake", "about": "People's Republic of China, unrelated to PRC format"}}
+stderr: usage: 2312 in, 268 out

@@ -1,0 +1,27 @@
+{
+ "Round robin": {
+  "title": "Round-robin_scheduling",
+  "verdict": "own",
+  "about": "Round-robin CPU/network scheduling algorithm"
+ },
+ "Token bucket": {
+  "title": "Token_bucket",
+  "verdict": "own",
+  "about": "Token bucket traffic shaping algorithm"
+ },
+ "Priority scheduling": {
+  "title": "Scheduling_(computing)",
+  "verdict": "parent",
+  "about": "scheduling in computing generally, including priority scheduling"
+ },
+ "O(1) scheduler": {
+  "title": "Big_O_notation",
+  "verdict": "namesake",
+  "about": "mathematical notation for asymptotic complexity, not the Linux scheduler"
+ },
+ "Kyber": {
+  "title": "ML-KEM",
+  "verdict": "namesake",
+  "about": "lattice-based key encapsulation cryptography standard, not the I/O scheduler"
+ }
+}

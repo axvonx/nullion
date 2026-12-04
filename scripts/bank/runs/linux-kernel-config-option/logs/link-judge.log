@@ -1,0 +1,26 @@
+--- sonnet call, 8s, exit 0, prompt 8464 chars, stdout 3243 chars
+ct": "own", "about": "Bluetooth wireless standard"},
+"26": {"verdict": "own", "about": "TUN/TAP virtual network devices"},
+"27": {"verdict": "own", "about": "Network bridge connecting network segments"},
+"28": {"verdict": "own", "about": "NTFS file system"},
+"29": {"verdict": "own", "about": "io_uring Linux asynchronous I/O interface"},
+"30": {"verdict": "own", "about": "IEEE 802.1Q VLAN tagging standard"},
+"31": {"verdict": "own", "about": "Transport Layer Security cryptographic protocol"},
+"32": {"verdict": "own", "about": "ReiserFS file system"},
+"33": {"verdict": "parent", "about": "Ceph distributed storage software, CephFS part"},
+"34": {"verdict": "own", "about": "Stream Control Transmission Protocol"},
+"35": {"verdict": "own", "about": "Multiprotocol Label Switching technique"},
+"36": {"verdict": "own", "about": "HFS Plus Apple file system"},
+"37": {"verdict": "own", "about": "Multipath TCP extension"},
+"38": {"verdict": "own", "about": "Near-field communication wireless standard"},
+"39": {"verdict": "parent", "about": "the Linux kernel overall"},
+"40": {"verdict": "own", "about": "Bcachefs file system"},
+"41": {"verdict": "own", "about": "Universal Disk Format file system"},
+"42": {"verdict": "own", "about": "9P network filesystem protocol"},
+"43": {"verdict": "parent", "about": "journaling file systems generally"},
+"44": {"verdict": "own", "about": "IEEE 802.15.4 wireless standard"},
+"45": {"verdict": "own", "about": "Asynchronous Transfer Mode networking protocol"}}
+stderr: usage: 4437 in, 1407 out
+--- sonnet call, 2s, exit 0, prompt 2259 chars, stdout 518 chars
+{"1": {"verdict": "own", "about": "Berkeley Packet Filter, which eBPF extends"}, "2": {"verdict": "own", "about": "Address space layout randomization security technique"}, "3": {"verdict": "own", "about": "Sleep mode, power-saving suspend state"}, "4": {"verdict": "own", "about": "Ceph distributed storage software and its filesystem"}, "5": {"verdict": "parent", "about": "Linux kernel, which contains livepatch feature"}, "6": {"verdict": "parent", "about": "Journaling file systems in general, JBD2 used by them"}}
+stderr: usage: 2172 in, 214 out

@@ -1,0 +1,27 @@
+{
+ "CNAME": {
+  "title": "CNAME_record",
+  "verdict": "own",
+  "about": "DNS CNAME canonical name alias record type"
+ },
+ "SOA": {
+  "title": "SOA_record",
+  "verdict": "own",
+  "about": "DNS start of authority record type"
+ },
+ "SRV": {
+  "title": "SRV_record",
+  "verdict": "own",
+  "about": "DNS service locator record type"
+ },
+ "SPF": {
+  "title": "Sender_Policy_Framework",
+  "verdict": "parent",
+  "about": "email authentication protocol that SPF records implement"
+ },
+ "TLSA": {
+  "title": "DNS-based_Authentication_of_Named_Entities",
+  "verdict": "parent",
+  "about": "DANE protocol, which uses TLSA records"
+ }
+}

@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1838 chars, stdout 330 chars
+{"1": {"verdict": "own", "about": "Y2K bug from two-digit year storage"}, "2": {"verdict": "own", "about": "Unix 32-bit time overflow in January 2038"}, "3": {"verdict": "own", "about": "GPS week counter rollovers in 1999 and 2019"}, "4": {"verdict": "parent", "about": "Overview of time format and storage bugs, including Y10K"}}
+stderr: usage: 2106 in, 148 out
+--- sonnet call, 2s, exit 0, prompt 1443 chars, stdout 95 chars
+{"1": {"verdict": "parent", "about": "Overview of time-related software bugs, including Y10K"}}
+stderr: usage: 1915 in, 40 out

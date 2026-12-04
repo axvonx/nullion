@@ -1,0 +1,17 @@
+{
+ "kernel.randomize_va_space": {
+  "title": "Address_space_layout_randomization",
+  "verdict": "parent",
+  "about": "Security technique that the sysctl setting controls"
+ },
+ "kernel.panic": {
+  "title": "Kernel_panic",
+  "verdict": "parent",
+  "about": "General concept of kernel panics; sysctl sets reboot timeout"
+ },
+ "kernel.io_uring_disabled": {
+  "title": "Io_uring",
+  "verdict": "parent",
+  "about": "Linux io_uring interface; sysctl disables it"
+ }
+}

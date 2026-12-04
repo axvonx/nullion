@@ -1,0 +1,11 @@
+--- sonnet call, 2s, exit 0, prompt 1834 chars, stdout 403 chars
+{"1": {"verdict": "own", "about": "QWERTY keyboard layout"},
+"2": {"verdict": "own", "about": "French AZERTY keyboard layout"},
+"3": {"verdict": "own", "about": "QWERTZ keyboard layout"},
+"4": {"verdict": "parent", "about": "Keyboard layouts in general"},
+"5": {"verdict": "own", "about": "JCUKEN Russian keyboard layout"},
+"6": {"verdict": "parent", "about": "List of QWERTY layout language variants"}}
+stderr: usage: 2159 in, 191 out
+--- sonnet call, 2s, exit 0, prompt 1550 chars, stdout 182 chars
+{"1": {"verdict": "parent", "about": "General overview of keyboard layouts, including variants"}, "2": {"verdict": "parent", "about": "List of QWERTY keyboard variants by language"}}
+stderr: usage: 1971 in, 73 out

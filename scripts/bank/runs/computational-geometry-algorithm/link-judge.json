@@ -1,0 +1,27 @@
+{
+ "Ramer–Douglas–Peucker algorithm": {
+  "title": "Ramer–Douglas–Peucker_algorithm",
+  "verdict": "own",
+  "about": "Polyline simplification algorithm by Ramer, Douglas, Peucker"
+ },
+ "Möller–Trumbore intersection algorithm": {
+  "title": "Möller–Trumbore_intersection_algorithm",
+  "verdict": "own",
+  "about": "Ray-triangle intersection algorithm by Möller and Trumbore"
+ },
+ "Gilbert–Johnson–Keerthi distance algorithm": {
+  "title": "Gilbert–Johnson–Keerthi_distance_algorithm",
+  "verdict": "own",
+  "about": "GJK algorithm for distance between convex sets"
+ },
+ "Crossing number test": {
+  "title": "Point_in_polygon",
+  "verdict": "parent",
+  "about": "Problem of testing point inclusion in polygon, with algorithms"
+ },
+ "Winding number test": {
+  "title": "Winding_number",
+  "verdict": "parent",
+  "about": "Topological winding number concept, not the algorithm"
+ }
+}

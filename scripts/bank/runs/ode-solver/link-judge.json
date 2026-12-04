@@ -1,0 +1,22 @@
+{
+ "Euler's method": {
+  "title": "Euler_method",
+  "verdict": "own",
+  "about": "Euler method for solving ODEs numerically"
+ },
+ "Implicit Euler": {
+  "title": "Backward_Euler_method",
+  "verdict": "own",
+  "about": "Backward (implicit) Euler method for ODEs"
+ },
+ "Störmer-Verlet": {
+  "title": "Verlet_integration",
+  "verdict": "own",
+  "about": "Verlet integration, including velocity Verlet and leapfrog variants"
+ },
+ "Runge-Kutta 4": {
+  "title": "Runge–Kutta_methods",
+  "verdict": "parent",
+  "about": "family of Runge–Kutta ODE solving methods"
+ }
+}

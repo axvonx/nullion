@@ -1,0 +1,27 @@
+--- sonnet call, 8s, exit 0, prompt 10683 chars, stdout 3149 chars
+":{"verdict":"own","about":"BPMN business process notation"},"28":{"verdict":"own","about":"SystemVerilog hardware description language"},"29":{"verdict":"own","about":"SPICE circuit simulator"},"30":{"verdict":"own","about":"Wolfram Language"},"31":{"verdict":"own","about":"LaTeX typesetting system"},"32":{"verdict":"own","about":"sed stream editor"},"33":{"verdict":"parent","about":"Stata statistical software package"},"34":{"verdict":"own","about":"PostScript page description language"},"35":{"verdict":"own","about":"TeX typesetting system"},"36":{"verdict":"own","about":"OpenSCAD 3D modelling language"},"37":{"verdict":"namesake","about":"Ninja, Japanese covert warriors"},"38":{"verdict":"own","about":"Datalog logic query language"},"39":{"verdict":"parent","about":"SAS software suite"},"40":{"verdict":"parent","about":"Godot game engine"},"41":{"verdict":"own","about":"SGML markup language standard"},"42":{"verdict":"own","about":"G-code CNC programming language"},"43":{"verdict":"own","about":"Tcl scripting language"},"44":{"verdict":"own","about":"TLA+ formal specification language"},"45":{"verdict":"own","about":"Z formal specification notation"},"46":{"verdict":"own","about":"Extended Backus–Naur form metasyntax notation"},"47":{"verdict":"parent","about":"Maple computer algebra software"},"48":{"verdict":"own","about":"QML Qt UI language"},"49":{"verdict":"namesake","about":"Meson subatomic particles"},"50":{"verdict":"own","about":"DOT graph description language"}}
+stderr: usage: 5097 in, 1325 out
+--- sonnet call, 2s, exit 0, prompt 1707 chars, stdout 446 chars
+{"1": {"verdict": "own", "about": "ABC notation, a text-based music notation language"},
+"2": {"verdict": "namesake", "about": "Baked egg-based French dessert dish"},
+"3": {"verdict": "own", "about": "Attempto Controlled English, a controlled natural language"},
+"4": {"verdict": "own", "about": "Typst, a markup-based typesetting system and language"},
+"5": {"verdict": "namesake", "about": "Nature, the natural environment and physical world"}}
+stderr: usage: 1987 in, 175 out
+--- sonnet call, 4s, exit 0, prompt 3986 chars, stdout 1239 chars
+{"1": {"verdict": "namesake", "about": "Mythical half-human half-fish creature"},
+"2": {"verdict": "parent", "about": "Cucumber testing tool that uses Gherkin syntax"},
+"3": {"verdict": "parent", "about": "Puppet configuration management software and company"},
+"4": {"verdict": "parent", "about": "Ansible automation software; playbooks are its language"},
+"5": {"verdict": "parent", "about": "Make build automation tool"},
+"6": {"verdict": "namesake", "about": "Wikis in general, the concept"},
+"7": {"verdict": "parent", "about": "Terraform infrastructure-as-code software; HCL is its language"},
+"8": {"verdict": "parent", "about": "Stata statistical software package"},
+"9": {"verdict": "namesake", "about": "Japanese covert warriors"},
+"10": {"verdict": "parent", "about": "SAS software suite, which includes the SAS language"},
+"11": {"verdict": "parent", "about": "Godot game engine, which uses GDScript"},
+"12": {"verdict": "parent", "about": "Maple computer algebra software and its language"},
+"13": {"verdict": "namesake", "about": "Subatomic hadron particles called mesons"},
+"14": {"verdict": "namesake", "about": "French baked egg dessert"},
+"15": {"verdict": "namesake", "about": "Nature, the natural environment concept"}}
+stderr: usage: 2771 in, 497 out

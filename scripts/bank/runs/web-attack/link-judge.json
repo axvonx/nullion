@@ -1,0 +1,32 @@
+{
+ "cross-site request forgery": {
+  "title": "Cross-site_request_forgery",
+  "verdict": "own",
+  "about": "CSRF web attack"
+ },
+ "server-side request forgery": {
+  "title": "Server-side_request_forgery",
+  "verdict": "own",
+  "about": "SSRF web attack"
+ },
+ "session hijacking": {
+  "title": "Session_hijacking",
+  "verdict": "own",
+  "about": "Session hijacking attack"
+ },
+ "credential stuffing": {
+  "title": "Credential_stuffing",
+  "verdict": "own",
+  "about": "Credential stuffing attack"
+ },
+ "DNS rebinding": {
+  "title": "DNS_rebinding",
+  "verdict": "own",
+  "about": "DNS rebinding web attack"
+ },
+ "XSS worm": {
+  "title": "Samy_(computer_worm)",
+  "verdict": "own",
+  "about": "Samy, the first major XSS worm, on MySpace"
+ }
+}

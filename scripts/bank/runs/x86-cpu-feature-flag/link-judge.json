@@ -1,0 +1,37 @@
+{
+ "Hyper-threading": {
+  "title": "Hyper-threading",
+  "verdict": "own",
+  "about": "Intel's simultaneous multithreading technology, Hyper-Threading"
+ },
+ "SSE": {
+  "title": "Streaming_SIMD_Extensions",
+  "verdict": "own",
+  "about": "Streaming SIMD Extensions, x86 SIMD instruction set"
+ },
+ "x87": {
+  "title": "X87",
+  "verdict": "own",
+  "about": "x87 floating-point coprocessor and instruction subset"
+ },
+ "AES-NI": {
+  "title": "AES_instruction_set",
+  "verdict": "own",
+  "about": "AES hardware instruction set extension for x86"
+ },
+ "SSE2": {
+  "title": "SSE2",
+  "verdict": "own",
+  "about": "SSE2 SIMD instruction set extension"
+ },
+ "cx16": {
+  "title": "X86-64",
+  "verdict": "parent",
+  "about": "64-bit x86 architecture that cx16 is a feature of"
+ },
+ "1 GB pages": {
+  "title": "Page_(computer_memory)",
+  "verdict": "parent",
+  "about": "memory pages in general; 1 GB pages are a size variant"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "802.3": {
+  "title": "IEEE_802.3",
+  "verdict": "own",
+  "about": "IEEE 802.3 Ethernet standard itself"
+ },
+ "802.11ax": {
+  "title": "Wi-Fi_6",
+  "verdict": "own",
+  "about": "Wi-Fi 6, the IEEE 802.11ax standard"
+ },
+ "802.11be": {
+  "title": "Wi-Fi_7",
+  "verdict": "own",
+  "about": "Wi-Fi 7, the IEEE 802.11be standard"
+ },
+ "802.1Q": {
+  "title": "IEEE_802.1Q",
+  "verdict": "own",
+  "about": "IEEE 802.1Q VLAN tagging standard"
+ },
+ "Bluetooth": {
+  "title": "Bluetooth",
+  "verdict": "own",
+  "about": "Bluetooth wireless standard, based on 802.15.1"
+ },
+ "Fast Ethernet": {
+  "title": "Fast_Ethernet",
+  "verdict": "own",
+  "about": "Fast Ethernet, the 802.3u 100 Mbit/s standard"
+ },
+ "10 Gigabit Ethernet": {
+  "title": "10_Gigabit_Ethernet",
+  "verdict": "own",
+  "about": "10 Gigabit Ethernet, the 802.3ae standard"
+ },
+ "802.1X": {
+  "title": "IEEE_802.1X",
+  "verdict": "own",
+  "about": "IEEE 802.1X port-based network access control"
+ },
+ "802.1AX": {
+  "title": "Link_aggregation",
+  "verdict": "own",
+  "about": "Link aggregation, including LACP and 802.1AX"
+ },
+ "100 Gigabit Ethernet": {
+  "title": "100_Gigabit_Ethernet",
+  "verdict": "own",
+  "about": "100 Gigabit Ethernet, the 802.3ba standard"
+ },
+ "Terabit Ethernet": {
+  "title": "Terabit_Ethernet",
+  "verdict": "own",
+  "about": "Terabit Ethernet, speeds above 100 Gbit/s"
+ },
+ "Gigabit Ethernet": {
+  "title": "Gigabit_Ethernet",
+  "verdict": "own",
+  "about": "Gigabit Ethernet standard itself"
+ },
+ "802.1AS": {
+  "title": "Precision_Time_Protocol",
+  "verdict": "parent",
+  "about": "PTP, IEEE 1588; 802.1AS is a profile of it"
+ }
+}

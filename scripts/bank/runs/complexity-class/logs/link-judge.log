@@ -1,0 +1,12 @@
+--- sonnet call, 2s, exit 0, prompt 1777 chars, stdout 659 chars
+{"1": {"verdict": "own", "about": "complexity class P, polynomial-time decidable problems"},
+"2": {"verdict": "own", "about": "complexity class NP, nondeterministic polynomial time"},
+"3": {"verdict": "own", "about": "complexity class PSPACE, polynomial space decision problems"},
+"4": {"verdict": "own", "about": "complexity class EXPTIME, exponential time decision problems"},
+"5": {"verdict": "own", "about": "complexity class RL, randomized logarithmic space"},
+"6": {"verdict": "parent", "about": "hierarchy of arithmetic formulas in computability theory"},
+"7": {"verdict": "own", "about": "complexity class BQP, bounded-error quantum polynomial time"}}
+stderr: usage: 2070 in, 266 out
+--- sonnet call, 2s, exit 0, prompt 1516 chars, stdout 100 chars
+{"1": {"verdict": "own", "about": "The arithmetical hierarchy of formulas in computability theory"}}
+stderr: usage: 1942 in, 42 out

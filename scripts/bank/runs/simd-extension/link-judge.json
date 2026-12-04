@@ -1,0 +1,12 @@
+{
+ "MMX": {
+  "title": "MMX_(instruction_set)",
+  "verdict": "own",
+  "about": "Intel's MMX SIMD instruction set extension"
+ },
+ "HVX": {
+  "title": "Qualcomm_Hexagon",
+  "verdict": "parent",
+  "about": "Qualcomm Hexagon DSP architecture, which includes HVX extension"
+ }
+}

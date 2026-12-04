@@ -1,0 +1,72 @@
+{
+ "vim": {
+  "title": "Vim_(text_editor)",
+  "verdict": "own",
+  "about": "Vim text editor"
+ },
+ "emacs": {
+  "title": "Emacs",
+  "verdict": "own",
+  "about": "Emacs family of text editors"
+ },
+ "VS Code": {
+  "title": "Visual_Studio_Code",
+  "verdict": "own",
+  "about": "Microsoft's Visual Studio Code editor"
+ },
+ "Sublime Text": {
+  "title": "Sublime_Text",
+  "verdict": "own",
+  "about": "Sublime Text editor"
+ },
+ "Notepad": {
+  "title": "Windows_Notepad",
+  "verdict": "own",
+  "about": "Windows Notepad text editor"
+ },
+ "Notepad++": {
+  "title": "Notepad++",
+  "verdict": "own",
+  "about": "Notepad++ text editor"
+ },
+ "vi": {
+  "title": "Vi_(text_editor)",
+  "verdict": "own",
+  "about": "vi Unix text editor"
+ },
+ "nano": {
+  "title": "GNU_nano",
+  "verdict": "own",
+  "about": "GNU nano text editor"
+ },
+ "Atom": {
+  "title": "Atom_(text_editor)",
+  "verdict": "own",
+  "about": "GitHub's Atom text editor"
+ },
+ "neovim": {
+  "title": "Neovim",
+  "verdict": "own",
+  "about": "Neovim, a Vim fork editor"
+ },
+ "TextEdit": {
+  "title": "TextEdit",
+  "verdict": "own",
+  "about": "Apple's macOS TextEdit editor"
+ },
+ "Zed": {
+  "title": "Zed_(text_editor)",
+  "verdict": "own",
+  "about": "Zed code editor"
+ },
+ "Eddie": {
+  "title": "BeOS",
+  "verdict": "parent",
+  "about": "BeOS operating system, which Eddie editor ran on"
+ },
+ "ConTEXT": {
+  "title": "List_of_text_editors",
+  "verdict": "parent",
+  "about": "list of text editors, including ConTEXT"
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "USB": {
+  "title": "USB",
+  "verdict": "own",
+  "about": "Universal Serial Bus standard"
+ },
+ "HDMI": {
+  "title": "HDMI",
+  "verdict": "own",
+  "about": "HDMI audio/video interface standard"
+ },
+ "Lightning": {
+  "title": "Lightning_(connector)",
+  "verdict": "own",
+  "about": "Apple's Lightning connector"
+ },
+ "VGA": {
+  "title": "Video_Graphics_Array",
+  "verdict": "own",
+  "about": "VGA display standard and connector"
+ },
+ "SPI": {
+  "title": "Serial_Peripheral_Interface",
+  "verdict": "own",
+  "about": "SPI synchronous serial bus"
+ },
+ "ISA": {
+  "title": "Industry_Standard_Architecture",
+  "verdict": "own",
+  "about": "ISA expansion bus"
+ },
+ "AGP": {
+  "title": "Accelerated_Graphics_Port",
+  "verdict": "own",
+  "about": "AGP graphics expansion bus"
+ },
+ "PCIe": {
+  "title": "PCI_Express",
+  "verdict": "own",
+  "about": "PCI Express expansion bus standard"
+ },
+ "SAS": {
+  "title": "Serial_Attached_SCSI",
+  "verdict": "own",
+  "about": "Serial Attached SCSI interface"
+ },
+ "CAN bus": {
+  "title": "CAN_bus",
+  "verdict": "own",
+  "about": "CAN bus vehicle network standard"
+ },
+ "DisplayPort": {
+  "title": "DisplayPort",
+  "verdict": "own",
+  "about": "DisplayPort digital display interface"
+ },
+ "SCSI": {
+  "title": "SCSI",
+  "verdict": "own",
+  "about": "SCSI interface standard"
+ },
+ "Thunderbolt": {
+  "title": "Thunderbolt_(interface)",
+  "verdict": "own",
+  "about": "Thunderbolt interface by Intel and Apple"
+ },
+ "RS-232": {
+  "title": "RS-232",
+  "verdict": "own",
+  "about": "RS-232 serial communication standard"
+ },
+ "SATA": {
+  "title": "SATA",
+  "verdict": "own",
+  "about": "SATA storage interface"
+ },
+ "ATA": {
+  "title": "Parallel_ATA",
+  "verdict": "own",
+  "about": "Parallel ATA drive interface"
+ },
+ "NVMe": {
+  "title": "NVM_Express",
+  "verdict": "own",
+  "about": "NVM Express storage interface"
+ },
+ "InfiniBand": {
+  "title": "InfiniBand",
+  "verdict": "own",
+  "about": "InfiniBand high-speed interconnect"
+ },
+ "UART": {
+  "title": "Universal_asynchronous_receiver-transmitter",
+  "verdict": "own",
+  "about": "UART serial communication hardware"
+ },
+ "RS-485": {
+  "title": "RS-485",
+  "verdict": "own",
+  "about": "RS-485 serial communication standard"
+ },
+ "1-Wire": {
+  "title": "1-Wire",
+  "verdict": "own",
+  "about": "1-Wire serial bus by Dallas"
+ },
+ "UFS": {
+  "title": "Universal_Flash_Storage",
+  "verdict": "own",
+  "about": "Universal Flash Storage standard"
+ },
+ "Memory Stick": {
+  "title": "Memory_Stick",
+  "verdict": "own",
+  "about": "Sony Memory Stick card format"
+ },
+ "I3C": {
+  "title": "I3C_(bus)",
+  "verdict": "own",
+  "about": "I3C serial bus"
+ },
+ "CEC": {
+  "title": "Consumer_Electronics_Control",
+  "verdict": "own",
+  "about": "HDMI Consumer Electronics Control feature"
+ },
+ "CXL": {
+  "title": "Compute_Express_Link",
+  "verdict": "own",
+  "about": "Compute Express Link interconnect"
+ },
+ "AXI": {
+  "title": "Advanced_eXtensible_Interface",
+  "verdict": "own",
+  "about": "ARM AMBA AXI bus protocol"
+ },
+ "MII": {
+  "title": "Media-independent_interface",
+  "verdict": "own",
+  "about": "Ethernet Media Independent Interface"
+ },
+ "PS/2": {
+  "title": "PS/2_port",
+  "verdict": "own",
+  "about": "PS/2 port connector for keyboards and mice"
+ },
+ "MMC": {
+  "title": "MultiMediaCard",
+  "verdict": "own",
+  "about": "MultiMediaCard flash memory card standard"
+ },
+ "MIPI CSI-2": {
+  "title": "Camera_Serial_Interface",
+  "verdict": "own",
+  "about": "MIPI Camera Serial Interface standard for cameras"
+ },
+ "Centronics": {
+  "title": "Parallel_port",
+  "verdict": "parent",
+  "about": "Parallel port interface, including Centronics variant"
+ }
+}

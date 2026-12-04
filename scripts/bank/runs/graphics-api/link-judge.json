@@ -1,0 +1,47 @@
+{
+ "Direct3D": {
+  "title": "Direct3D",
+  "verdict": "own",
+  "about": "Microsoft's 3D graphics API in DirectX"
+ },
+ "OpenGL": {
+  "title": "OpenGL",
+  "verdict": "own",
+  "about": "Cross-platform 2D/3D graphics API"
+ },
+ "OpenGL ES": {
+  "title": "OpenGL_ES",
+  "verdict": "own",
+  "about": "OpenGL subset for embedded systems"
+ },
+ "Metal": {
+  "title": "Metal_(API)",
+  "verdict": "own",
+  "about": "Apple's low-level graphics and compute API"
+ },
+ "CUDA": {
+  "title": "CUDA",
+  "verdict": "own",
+  "about": "Nvidia's GPU parallel computing platform and API"
+ },
+ "Vulkan": {
+  "title": "Vulkan",
+  "verdict": "own",
+  "about": "Khronos low-overhead cross-platform graphics API"
+ },
+ "WebGL": {
+  "title": "WebGL",
+  "verdict": "own",
+  "about": "JavaScript API for browser 3D graphics"
+ },
+ "OpenCL": {
+  "title": "OpenCL",
+  "verdict": "own",
+  "about": "Framework for heterogeneous parallel computing programs"
+ },
+ "WebGPU": {
+  "title": "WebGPU",
+  "verdict": "own",
+  "about": "Web API for GPU graphics and compute"
+ }
+}

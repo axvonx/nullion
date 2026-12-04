@@ -1,0 +1,87 @@
+{
+ "Functional programming": {
+  "title": "Functional_programming",
+  "verdict": "own",
+  "about": "Functional programming paradigm"
+ },
+ "Procedural programming": {
+  "title": "Procedural_programming",
+  "verdict": "own",
+  "about": "Procedural programming paradigm"
+ },
+ "Imperative programming": {
+  "title": "Imperative_programming",
+  "verdict": "own",
+  "about": "Imperative programming paradigm"
+ },
+ "Declarative programming": {
+  "title": "Declarative_programming",
+  "verdict": "own",
+  "about": "Declarative programming paradigm"
+ },
+ "Structured programming": {
+  "title": "Structured_programming",
+  "verdict": "own",
+  "about": "Structured programming paradigm"
+ },
+ "Aspect-oriented programming": {
+  "title": "Aspect-oriented_programming",
+  "verdict": "own",
+  "about": "Aspect-oriented programming paradigm"
+ },
+ "Actor model": {
+  "title": "Actor_model",
+  "verdict": "own",
+  "about": "Actor model of concurrent computation"
+ },
+ "Generic programming": {
+  "title": "Generic_programming",
+  "verdict": "own",
+  "about": "Generic programming style and paradigm"
+ },
+ "Event-driven programming": {
+  "title": "Event-driven_programming",
+  "verdict": "own",
+  "about": "Event-driven programming paradigm"
+ },
+ "Metaprogramming": {
+  "title": "Metaprogramming",
+  "verdict": "own",
+  "about": "Metaprogramming: programs treating programs as data"
+ },
+ "Modular programming": {
+  "title": "Modular_programming",
+  "verdict": "own",
+  "about": "Modular programming paradigm"
+ },
+ "Constraint programming": {
+  "title": "Constraint_programming",
+  "verdict": "own",
+  "about": "Constraint programming paradigm"
+ },
+ "lambda calculus": {
+  "title": "Lambda_calculus",
+  "verdict": "own",
+  "about": "Lambda calculus formal system"
+ },
+ "combinatory logic": {
+  "title": "Combinatory_logic",
+  "verdict": "own",
+  "about": "Combinatory logic notation and model"
+ },
+ "communicating sequential processes": {
+  "title": "Communicating_sequential_processes",
+  "verdict": "own",
+  "about": "CSP concurrency process calculus by Hoare"
+ },
+ "reversible programming": {
+  "title": "Reversible_computing",
+  "verdict": "own",
+  "about": "Reversible computing, including reversible programming"
+ },
+ "Stack-oriented programming": {
+  "title": "Stack_machine",
+  "verdict": "parent",
+  "about": "computer architecture using stack for operands; related to stack-oriented programming"
+ }
+}

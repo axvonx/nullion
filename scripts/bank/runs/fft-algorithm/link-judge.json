@@ -1,0 +1,17 @@
+{
+ "Cooley-Tukey": {
+  "title": "Cooley–Tukey_FFT_algorithm",
+  "verdict": "own",
+  "about": "Cooley–Tukey FFT algorithm itself"
+ },
+ "Goertzel algorithm": {
+  "title": "Goertzel_algorithm",
+  "verdict": "own",
+  "about": "Goertzel algorithm for computing single DFT terms"
+ },
+ "split-radix FFT": {
+  "title": "Fast_Fourier_transform",
+  "verdict": "parent",
+  "about": "FFT algorithms in general, including split-radix variant"
+ }
+}

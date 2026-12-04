@@ -1,0 +1,21 @@
+--- sonnet call, 4s, exit 0, prompt 3037 chars, stdout 1178 chars
+{"1": {"verdict": "own", "about": "Gaussian blur image filter"},
+"2": {"verdict": "own", "about": "Histogram equalization image contrast technique"},
+"3": {"verdict": "own", "about": "Vignetting, darkening of image edges"},
+"4": {"verdict": "own", "about": "Posterization image effect"},
+"5": {"verdict": "own", "about": "Gamma correction of luminance encoding"},
+"6": {"verdict": "own", "about": "Sobel edge-detection operator"},
+"7": {"verdict": "own", "about": "Bilinear interpolation method"},
+"8": {"verdict": "own", "about": "Bicubic interpolation method"},
+"9": {"verdict": "own", "about": "Canny edge detection algorithm"},
+"10": {"verdict": "own", "about": "Low-pass filter, signal processing"},
+"11": {"verdict": "own", "about": "Butterworth filter, maximally flat response"},
+"12": {"verdict": "own", "about": "Lanczos resampling method"},
+"13": {"verdict": "own", "about": "Floyd–Steinberg error-diffusion dithering algorithm"},
+"14": {"verdict": "parent", "about": "Ordered dithering, general technique including Bayer"},
+"15": {"verdict": "own", "about": "Wiener filter for signal estimation"},
+"16": {"verdict": "own", "about": "Savitzky–Golay smoothing filter"}}
+stderr: usage: 2537 in, 507 out
+--- sonnet call, 1s, exit 0, prompt 1434 chars, stdout 96 chars
+{"1": {"verdict": "own", "about": "Ordered dithering algorithm, including Bayer matrix method"}}
+stderr: usage: 1904 in, 43 out

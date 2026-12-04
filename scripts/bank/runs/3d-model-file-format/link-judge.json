@@ -1,0 +1,67 @@
+{
+ "OBJ": {
+  "title": "Wavefront_.obj_file",
+  "verdict": "own",
+  "about": "Wavefront OBJ 3D geometry file format"
+ },
+ "STL": {
+  "title": "STL_(file_format)",
+  "verdict": "own",
+  "about": "STL stereolithography 3D file format"
+ },
+ "DXF": {
+  "title": "AutoCAD_DXF",
+  "verdict": "own",
+  "about": "AutoCAD's Drawing Exchange Format file format"
+ },
+ "glTF": {
+  "title": "GlTF",
+  "verdict": "own",
+  "about": "Khronos glTF 3D asset transmission format"
+ },
+ "DWG": {
+  "title": ".dwg",
+  "verdict": "own",
+  "about": "AutoCAD DWG drawing file format"
+ },
+ "IFC": {
+  "title": "Industry_Foundation_Classes",
+  "verdict": "own",
+  "about": "IFC building information modeling data standard"
+ },
+ "BLEND": {
+  "title": "Blender_(software)",
+  "verdict": "parent",
+  "about": "Blender software that uses the .blend format"
+ },
+ "MAX": {
+  "title": "Autodesk_3ds_Max",
+  "verdict": "parent",
+  "about": "3ds Max software that uses the .max format"
+ },
+ "C4D": {
+  "title": "Cinema_4D",
+  "verdict": "parent",
+  "about": "Cinema 4D software that uses the .c4d format"
+ },
+ "Q3BSP": {
+  "title": "Binary_space_partitioning",
+  "verdict": "parent",
+  "about": "Binary space partitioning, basis of Quake 3 BSP maps"
+ },
+ "3DM": {
+  "title": "Rhinoceros_3D",
+  "verdict": "parent",
+  "about": "Rhinoceros 3D software that uses the .3dm format"
+ },
+ "PMX": {
+  "title": "MikuMikuDance",
+  "verdict": "parent",
+  "about": "MikuMikuDance software that uses PMX/PMD model formats"
+ },
+ "PRC": {
+  "title": "China",
+  "verdict": "namesake",
+  "about": "People's Republic of China, unrelated to PRC format"
+ }
+}

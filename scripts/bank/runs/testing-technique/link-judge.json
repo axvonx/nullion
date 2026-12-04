@@ -1,0 +1,87 @@
+{
+ "unit testing": {
+  "title": "Unit_testing",
+  "verdict": "own",
+  "about": "testing individual software units in isolation"
+ },
+ "regression testing": {
+  "title": "Regression_testing",
+  "verdict": "own",
+  "about": "re-testing software after changes to catch regressions"
+ },
+ "integration testing": {
+  "title": "Integration_testing",
+  "verdict": "own",
+  "about": "testing combined software modules together"
+ },
+ "acceptance testing": {
+  "title": "Acceptance_testing",
+  "verdict": "own",
+  "about": "testing whether a system meets acceptance criteria"
+ },
+ "black-box testing": {
+  "title": "Black-box_testing",
+  "verdict": "own",
+  "about": "testing functionality without knowledge of internals"
+ },
+ "white-box testing": {
+  "title": "White-box_testing",
+  "verdict": "own",
+  "about": "testing with knowledge of internal structure"
+ },
+ "A/B testing": {
+  "title": "A/B_testing",
+  "verdict": "own",
+  "about": "comparing two variants via randomized experiments"
+ },
+ "test-driven development": {
+  "title": "Test-driven_development",
+  "verdict": "own",
+  "about": "writing tests before code in development"
+ },
+ "penetration testing": {
+  "title": "Penetration_test",
+  "verdict": "own",
+  "about": "authorized simulated attack to find vulnerabilities"
+ },
+ "behaviour-driven development": {
+  "title": "Behavior-driven_development",
+  "verdict": "own",
+  "about": "development practice using behavior specifications"
+ },
+ "smoke testing": {
+  "title": "Smoke_testing_(software)",
+  "verdict": "own",
+  "about": "preliminary software tests checking basic functionality"
+ },
+ "fuzzing": {
+  "title": "Fuzzing",
+  "verdict": "own",
+  "about": "testing with random or malformed inputs"
+ },
+ "shift-left testing": {
+  "title": "Shift-left_testing",
+  "verdict": "own",
+  "about": "moving testing earlier in development lifecycle"
+ },
+ "chaos engineering": {
+  "title": "Chaos_engineering",
+  "verdict": "own",
+  "about": "experimenting on systems to build resilience to failure"
+ },
+ "Fault tree analysis": {
+  "title": "Fault_tree_analysis",
+  "verdict": "own",
+  "about": "top-down failure analysis using fault trees"
+ },
+ "sanity testing": {
+  "title": "Sanity_check",
+  "verdict": "own",
+  "about": "Sanity check: quick test of basic correctness"
+ },
+ "non-functional testing": {
+  "title": "Non-functional_requirement",
+  "verdict": "parent",
+  "about": "Non-functional requirements, which non-functional testing verifies"
+ }
+}

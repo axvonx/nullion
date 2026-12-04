@@ -1,0 +1,32 @@
+{
+ "make": {
+  "title": "Make_(software)",
+  "verdict": "own",
+  "about": "Make, the Unix build automation utility"
+ },
+ "Maven": {
+  "title": "Apache_Maven",
+  "verdict": "own",
+  "about": "Apache Maven, Java build automation tool"
+ },
+ "Bazel": {
+  "title": "Bazel_(software)",
+  "verdict": "own",
+  "about": "Bazel, Google's build automation tool"
+ },
+ "CMake": {
+  "title": "CMake",
+  "verdict": "own",
+  "about": "CMake, cross-platform build system generator"
+ },
+ "Gradle": {
+  "title": "Gradle",
+  "verdict": "own",
+  "about": "Gradle, JVM build automation tool"
+ },
+ "Rake": {
+  "title": "Rake_(tool)",
+  "verdict": "namesake",
+  "about": "Garden rake hand tool, unrelated to Ruby build tool"
+ }
+}

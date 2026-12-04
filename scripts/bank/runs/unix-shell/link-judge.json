@@ -1,0 +1,32 @@
+{
+ "bash": {
+  "title": "Bash_(Unix_shell)",
+  "verdict": "own",
+  "about": "Bash, the GNU Unix shell"
+ },
+ "sh": {
+  "title": "Bourne_shell",
+  "verdict": "own",
+  "about": "Bourne shell, the Unix command interpreter"
+ },
+ "zsh": {
+  "title": "Z_shell",
+  "verdict": "own",
+  "about": "Z shell, a Unix shell"
+ },
+ "fish": {
+  "title": "Fish_(Unix_shell)",
+  "verdict": "own",
+  "about": "Fish, a Unix shell"
+ },
+ "csh": {
+  "title": "C_shell",
+  "verdict": "own",
+  "about": "C shell, a Unix shell"
+ },
+ "PowerShell": {
+  "title": "PowerShell",
+  "verdict": "own",
+  "about": "PowerShell, Microsoft's shell and scripting language"
+ }
+}

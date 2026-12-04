@@ -1,0 +1,32 @@
+{
+ "PuTTY": {
+  "title": "PuTTY",
+  "verdict": "own",
+  "about": "PuTTY terminal emulator and SSH client"
+ },
+ "Windows Terminal": {
+  "title": "Windows_Terminal",
+  "verdict": "own",
+  "about": "Microsoft's Windows Terminal emulator application"
+ },
+ "Warp": {
+  "title": "Warp_(terminal)",
+  "verdict": "own",
+  "about": "Warp, Rust-based terminal emulator"
+ },
+ "kitty": {
+  "title": "Kitty_(terminal_emulator)",
+  "verdict": "own",
+  "about": "kitty GPU-based terminal emulator"
+ },
+ "Terminal.app": {
+  "title": "Terminal_(macOS)",
+  "verdict": "own",
+  "about": "macOS's built-in Terminal application"
+ },
+ "iTerm2": {
+  "title": "ITerm2",
+  "verdict": "own",
+  "about": "iTerm2 macOS terminal emulator"
+ }
+}

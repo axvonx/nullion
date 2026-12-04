@@ -1,0 +1,22 @@
+{
+ "INT n": {
+  "title": "INT_(x86_instruction)",
+  "verdict": "own",
+  "about": "x86 INT interrupt instruction"
+ },
+ "NOP": {
+  "title": "NOP_(code)",
+  "verdict": "own",
+  "about": "NOP no-operation instruction"
+ },
+ "SYSCALL": {
+  "title": "System_call",
+  "verdict": "namesake",
+  "about": "OS-level system calls, not the x86 SYSCALL instruction"
+ },
+ "VZEROUPPER": {
+  "title": "Advanced_Vector_Extensions",
+  "verdict": "parent",
+  "about": "AVX SIMD extension that includes VZEROUPPER instruction"
+ }
+}

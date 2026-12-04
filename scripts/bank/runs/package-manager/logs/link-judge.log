@@ -1,0 +1,14 @@
+--- sonnet call, 4s, exit 0, prompt 3843 chars, stdout 965 chars
+{"1": {"verdict": "own", "about": "pip, Python's package manager"},
+"2": {"verdict": "own", "about": "DNF, Fedora's RPM package manager"},
+"3": {"verdict": "own", "about": "Yum, RPM package manager for Linux"},
+"4": {"verdict": "own", "about": "Microsoft's Windows Package Manager (winget)"},
+"5": {"verdict": "own", "about": "Flatpak Linux application sandboxing and distribution framework"},
+"6": {"verdict": "own", "about": "Snap package system and snapd by Canonical"},
+"7": {"verdict": "own", "about": "APT, Debian's Advanced Package Tool"},
+"8": {"verdict": "own", "about": "Homebrew package manager for macOS and Linux"},
+"9": {"verdict": "own", "about": "Windows Installer, Microsoft's software installation component"},
+"10": {"verdict": "own", "about": "RPM Package Manager and its package format"},
+"11": {"verdict": "own", "about": "GNU Guix functional package manager"},
+"12": {"verdict": "own", "about": "Portage, Gentoo's package management system"}}
+stderr: usage: 2576 in, 406 out

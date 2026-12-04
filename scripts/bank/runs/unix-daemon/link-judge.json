@@ -1,0 +1,72 @@
+{
+ "cron": {
+  "title": "Cron",
+  "verdict": "own",
+  "about": "Cron job scheduler daemon"
+ },
+ "httpd": {
+  "title": "Apache_HTTP_Server",
+  "verdict": "own",
+  "about": "Apache HTTP Server, httpd"
+ },
+ "nginx": {
+  "title": "Nginx",
+  "verdict": "own",
+  "about": "Nginx web server software"
+ },
+ "cupsd": {
+  "title": "CUPS",
+  "verdict": "own",
+  "about": "CUPS printing system and its daemon"
+ },
+ "squid": {
+  "title": "Squid_(software)",
+  "verdict": "own",
+  "about": "Squid caching proxy server software"
+ },
+ "prometheus": {
+  "title": "Prometheus_(software)",
+  "verdict": "own",
+  "about": "Prometheus monitoring software"
+ },
+ "unbound": {
+  "title": "Unbound_(DNS_server)",
+  "verdict": "own",
+  "about": "Unbound DNS resolver software"
+ },
+ "sshd": {
+  "title": "OpenSSH",
+  "verdict": "own",
+  "about": "OpenSSH, the SSH suite whose daemon is sshd"
+ },
+ "smbd": {
+  "title": "Samba_(software)",
+  "verdict": "parent",
+  "about": "Samba software suite; smbd is one of its daemons"
+ },
+ "mysqld": {
+  "title": "MySQL",
+  "verdict": "parent",
+  "about": "MySQL database system; mysqld is its server daemon"
+ },
+ "postgres": {
+  "title": "PostgreSQL",
+  "verdict": "parent",
+  "about": "PostgreSQL database system; postgres is its server process"
+ },
+ "redis-server": {
+  "title": "Redis",
+  "verdict": "parent",
+  "about": "Redis database; redis-server is its server daemon"
+ },
+ "dockerd": {
+  "title": "Docker_(software)",
+  "verdict": "parent",
+  "about": "Docker containerization software; dockerd is its daemon"
+ },
+ "dbus-daemon": {
+  "title": "D-Bus",
+  "verdict": "parent",
+  "about": "D-Bus IPC system; dbus-daemon is its message bus daemon"
+ }
+}

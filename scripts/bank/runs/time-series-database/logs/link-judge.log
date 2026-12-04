@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1867 chars, stdout 345 chars
+{"1": {"verdict": "own", "about": "InfluxDB time series database software"},
+"2": {"verdict": "own", "about": "Prometheus monitoring software with time-series database"},
+"3": {"verdict": "own", "about": "ClickHouse column-oriented database management system"},
+"4": {"verdict": "own", "about": "TimescaleDB time series database on PostgreSQL"}}
+stderr: usage: 2026 in, 136 out

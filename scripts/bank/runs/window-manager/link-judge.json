@@ -1,0 +1,57 @@
+{
+ "i3": {
+  "title": "I3_(window_manager)",
+  "verdict": "own",
+  "about": "i3 tiling window manager for X"
+ },
+ "Compiz": {
+  "title": "Compiz",
+  "verdict": "own",
+  "about": "Compiz compositing window manager"
+ },
+ "Openbox": {
+  "title": "Openbox",
+  "verdict": "own",
+  "about": "Openbox window manager"
+ },
+ "KWin": {
+  "title": "KWin",
+  "verdict": "own",
+  "about": "KWin window manager and compositor of KDE"
+ },
+ "Sway": {
+  "title": "Sway_(window_manager)",
+  "verdict": "own",
+  "about": "Sway Wayland tiling compositor"
+ },
+ "Fluxbox": {
+  "title": "Fluxbox",
+  "verdict": "own",
+  "about": "Fluxbox window manager"
+ },
+ "dwm": {
+  "title": "Dwm",
+  "verdict": "own",
+  "about": "dwm dynamic tiling window manager"
+ },
+ "Project Looking Glass": {
+  "title": "Project_Looking_Glass",
+  "verdict": "own",
+  "about": "Sun's 3D Java-based desktop environment project"
+ },
+ "Xfwm4": {
+  "title": "Xfce",
+  "verdict": "parent",
+  "about": "Xfce desktop environment, which includes Xfwm4"
+ },
+ "Sawfish": {
+  "title": "Sawfish",
+  "verdict": "namesake",
+  "about": "Sawfish, the fish family"
+ },
+ "Motif Window Manager": {
+  "title": "Motif_(software)",
+  "verdict": "parent",
+  "about": "Motif widget toolkit, which includes Motif Window Manager"
+ }
+}

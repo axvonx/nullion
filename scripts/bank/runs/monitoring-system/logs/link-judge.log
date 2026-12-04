@@ -1,0 +1,13 @@
+--- sonnet call, 3s, exit 0, prompt 2816 chars, stdout 693 chars
+{"1": {"verdict": "own", "about": "Prometheus open-source monitoring software"},
+"2": {"verdict": "own", "about": "Grafana open-source visualization and monitoring software"},
+"3": {"verdict": "parent", "about": "Datadog company, maker of the monitoring platform"},
+"4": {"verdict": "parent", "about": "Dynatrace company, maker of the monitoring platform"},
+"5": {"verdict": "parent", "about": "New Relic company, maker of the monitoring platform"},
+"6": {"verdict": "namesake", "about": "NASA JPL asteroid impact monitoring system"},
+"7": {"verdict": "own", "about": "Zabbix open-source monitoring software"},
+"8": {"verdict": "parent", "about": "Splunk company, maker of the data platform"}}
+stderr: usage: 2348 in, 283 out
+--- sonnet call, 2s, exit 0, prompt 2403 chars, stdout 453 chars
+{"1": {"verdict": "own", "about": "Datadog, the monitoring company and its product"}, "2": {"verdict": "own", "about": "Dynatrace, the observability software company and product"}, "3": {"verdict": "own", "about": "New Relic, the observability company and its platform"}, "4": {"verdict": "namesake", "about": "JPL near-Earth object impact monitoring system"}, "5": {"verdict": "own", "about": "Splunk, the data analytics software company and product"}}
+stderr: usage: 2237 in, 171 out

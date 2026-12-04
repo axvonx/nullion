@@ -1,0 +1,72 @@
+{
+ "quicksort": {
+  "title": "Quicksort",
+  "verdict": "own",
+  "about": "Quicksort algorithm by Tony Hoare"
+ },
+ "merge sort": {
+  "title": "Merge_sort",
+  "verdict": "own",
+  "about": "Merge sort algorithm"
+ },
+ "bubble sort": {
+  "title": "Bubble_sort",
+  "verdict": "own",
+  "about": "Bubble sort algorithm"
+ },
+ "insertion sort": {
+  "title": "Insertion_sort",
+  "verdict": "own",
+  "about": "Insertion sort algorithm"
+ },
+ "selection sort": {
+  "title": "Selection_sort",
+  "verdict": "own",
+  "about": "Selection sort algorithm"
+ },
+ "heapsort": {
+  "title": "Heapsort",
+  "verdict": "own",
+  "about": "Heapsort algorithm"
+ },
+ "radix sort": {
+  "title": "Radix_sort",
+  "verdict": "own",
+  "about": "Radix sort algorithm"
+ },
+ "counting sort": {
+  "title": "Counting_sort",
+  "verdict": "own",
+  "about": "Counting sort algorithm"
+ },
+ "bucket sort": {
+  "title": "Bucket_sort",
+  "verdict": "own",
+  "about": "Bucket sort algorithm"
+ },
+ "shell sort": {
+  "title": "Shellsort",
+  "verdict": "own",
+  "about": "Shellsort algorithm"
+ },
+ "timsort": {
+  "title": "Timsort",
+  "verdict": "own",
+  "about": "Timsort hybrid sorting algorithm"
+ },
+ "Powersort": {
+  "title": "Powersort",
+  "verdict": "own",
+  "about": "Powersort merge-based sorting algorithm"
+ },
+ "pancake sorting": {
+  "title": "Pancake_sorting",
+  "verdict": "own",
+  "about": "Pancake sorting by prefix reversals"
+ },
+ "exchange sort": {
+  "title": "Sorting_algorithm",
+  "verdict": "parent",
+  "about": "General overview of sorting algorithms, including exchange sorts"
+ }
+}

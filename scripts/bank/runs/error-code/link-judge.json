@@ -1,0 +1,27 @@
+{
+ "Luhn algorithm": {
+  "title": "Luhn_algorithm",
+  "verdict": "own",
+  "about": "Luhn checksum algorithm for validating identification numbers"
+ },
+ "Low-density parity-check code": {
+  "title": "Low-density_parity-check_code",
+  "verdict": "own",
+  "about": "LDPC error-correcting codes"
+ },
+ "BCH code": {
+  "title": "BCH_code",
+  "verdict": "own",
+  "about": "BCH error-correcting codes over finite fields"
+ },
+ "Binary Golay code": {
+  "title": "Binary_Golay_code",
+  "verdict": "own",
+  "about": "binary Golay error-correcting code"
+ },
+ "Modulus 11": {
+  "title": "Check_digit",
+  "verdict": "parent",
+  "about": "Check digits generally, including modulus 11 schemes"
+ }
+}

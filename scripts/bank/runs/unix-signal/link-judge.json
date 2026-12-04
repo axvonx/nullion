@@ -1,0 +1,7 @@
+{
+ "SIGSEGV": {
+  "title": "Segmentation_fault",
+  "verdict": "own",
+  "about": "Segmentation fault error, raised via SIGSEGV signal"
+ }
+}

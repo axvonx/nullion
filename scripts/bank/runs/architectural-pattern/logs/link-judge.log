@@ -1,0 +1,21 @@
+--- sonnet call, 4s, exit 0, prompt 3888 chars, stdout 1299 chars
+{"1": {"verdict": "own", "about": "Model–view–controller software architectural pattern"},
+"2": {"verdict": "own", "about": "Client–server distributed application architecture model"},
+"3": {"verdict": "own", "about": "Multitier (n-tier) software architecture"},
+"4": {"verdict": "own", "about": "Microservices architectural style"},
+"5": {"verdict": "own", "about": "Service-oriented architecture software design style"},
+"6": {"verdict": "own", "about": "Event-driven software architecture pattern"},
+"7": {"verdict": "own", "about": "REST web architectural style"},
+"8": {"verdict": "own", "about": "Model–view–viewmodel software architectural pattern"},
+"9": {"verdict": "own", "about": "Publish–subscribe messaging pattern"},
+"10": {"verdict": "own", "about": "CQRS pattern separating reads and writes"},
+"11": {"verdict": "parent", "about": "Microkernel operating system kernel design"},
+"12": {"verdict": "own", "about": "Peer-to-peer distributed network architecture"},
+"13": {"verdict": "own", "about": "Serverless cloud execution model"},
+"14": {"verdict": "own", "about": "Entity component system architectural pattern"},
+"15": {"verdict": "own", "about": "Actor model of concurrent computation"},
+"16": {"verdict": "own", "about": "Hexagonal (ports and adapters) software architecture"}}
+stderr: usage: 2673 in, 509 out
+--- sonnet call, 3s, exit 0, prompt 1404 chars, stdout 99 chars
+{"1": {"verdict": "parent", "about": "operating system microkernel design, origin of the pattern"}}
+stderr: usage: 1896 in, 320 out

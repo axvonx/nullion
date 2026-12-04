@@ -1,0 +1,77 @@
+{
+ "Dijkstra's algorithm": {
+  "title": "Dijkstra's_algorithm",
+  "verdict": "own",
+  "about": "Dijkstra's shortest path algorithm"
+ },
+ "A* search": {
+  "title": "A*_search_algorithm",
+  "verdict": "own",
+  "about": "A* pathfinding and graph traversal algorithm"
+ },
+ "breadth-first search": {
+  "title": "Breadth-first_search",
+  "verdict": "own",
+  "about": "Breadth-first graph traversal algorithm"
+ },
+ "depth-first search": {
+  "title": "Depth-first_search",
+  "verdict": "own",
+  "about": "Depth-first graph traversal algorithm"
+ },
+ "PageRank": {
+  "title": "PageRank",
+  "verdict": "own",
+  "about": "Google's link-analysis page ranking algorithm"
+ },
+ "Prim's algorithm": {
+  "title": "Prim's_algorithm",
+  "verdict": "own",
+  "about": "Prim's minimum spanning tree algorithm"
+ },
+ "Ford-Fulkerson algorithm": {
+  "title": "Ford–Fulkerson_algorithm",
+  "verdict": "own",
+  "about": "Ford-Fulkerson maximum flow algorithm"
+ },
+ "Bellman-Ford algorithm": {
+  "title": "Bellman–Ford_algorithm",
+  "verdict": "own",
+  "about": "Bellman-Ford shortest path algorithm"
+ },
+ "Floyd-Warshall algorithm": {
+  "title": "Floyd–Warshall_algorithm",
+  "verdict": "own",
+  "about": "Floyd-Warshall all-pairs shortest paths algorithm"
+ },
+ "Kruskal's algorithm": {
+  "title": "Kruskal's_algorithm",
+  "verdict": "own",
+  "about": "Kruskal's minimum spanning tree algorithm"
+ },
+ "Tarjan's strongly connected components algorithm": {
+  "title": "Tarjan's_strongly_connected_components_algorithm",
+  "verdict": "own",
+  "about": "Tarjan's strongly connected components algorithm"
+ },
+ "Hungarian algorithm": {
+  "title": "Hungarian_algorithm",
+  "verdict": "own",
+  "about": "Hungarian assignment problem algorithm"
+ },
+ "Kosaraju's algorithm": {
+  "title": "Kosaraju's_algorithm",
+  "verdict": "own",
+  "about": "Kosaraju's strongly connected components algorithm"
+ },
+ "Louvain method": {
+  "title": "Louvain_method",
+  "verdict": "own",
+  "about": "Louvain community detection method"
+ },
+ "Leiden algorithm": {
+  "title": "Leiden_algorithm",
+  "verdict": "own",
+  "about": "Leiden community detection algorithm"
+ }
+}

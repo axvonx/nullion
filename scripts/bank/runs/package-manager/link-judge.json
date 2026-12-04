@@ -1,0 +1,62 @@
+{
+ "pip": {
+  "title": "Pip_(package_manager)",
+  "verdict": "own",
+  "about": "pip, Python's package manager"
+ },
+ "dnf": {
+  "title": "DNF_(software)",
+  "verdict": "own",
+  "about": "DNF, Fedora's RPM package manager"
+ },
+ "yum": {
+  "title": "Yum_(software)",
+  "verdict": "own",
+  "about": "Yum, RPM package manager for Linux"
+ },
+ "winget": {
+  "title": "Windows_Package_Manager",
+  "verdict": "own",
+  "about": "Microsoft's Windows Package Manager (winget)"
+ },
+ "Flatpak": {
+  "title": "Flatpak",
+  "verdict": "own",
+  "about": "Flatpak Linux application sandboxing and distribution framework"
+ },
+ "Snap": {
+  "title": "Snap_(software)",
+  "verdict": "own",
+  "about": "Snap package system and snapd by Canonical"
+ },
+ "apt": {
+  "title": "APT_(software)",
+  "verdict": "own",
+  "about": "APT, Debian's Advanced Package Tool"
+ },
+ "Homebrew": {
+  "title": "Homebrew_(package_manager)",
+  "verdict": "own",
+  "about": "Homebrew package manager for macOS and Linux"
+ },
+ "Windows Installer": {
+  "title": "Windows_Installer",
+  "verdict": "own",
+  "about": "Windows Installer, Microsoft's software installation component"
+ },
+ "rpm": {
+  "title": "RPM_Package_Manager",
+  "verdict": "own",
+  "about": "RPM Package Manager and its package format"
+ },
+ "Guix": {
+  "title": "GNU_Guix",
+  "verdict": "own",
+  "about": "GNU Guix functional package manager"
+ },
+ "Portage": {
+  "title": "Portage_(software)",
+  "verdict": "own",
+  "about": "Portage, Gentoo's package management system"
+ }
+}

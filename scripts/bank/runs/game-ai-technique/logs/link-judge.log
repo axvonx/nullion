@@ -1,0 +1,19 @@
+--- sonnet call, 4s, exit 0, prompt 3436 chars, stdout 1103 chars
+{"1": {"verdict": "own", "about": "A* pathfinding algorithm"},
+"2": {"verdict": "own", "about": "Finite-state machine computation model"},
+"3": {"verdict": "own", "about": "Decision tree model for decisions and consequences"},
+"4": {"verdict": "own", "about": "Dijkstra's shortest path algorithm"},
+"5": {"verdict": "parent", "about": "AlphaZero, the game-playing AI system"},
+"6": {"verdict": "own", "about": "Behavior tree control structure"},
+"7": {"verdict": "own", "about": "Reinforcement learning machine learning paradigm"},
+"8": {"verdict": "own", "about": "Q-learning reinforcement learning algorithm"},
+"9": {"verdict": "own", "about": "Floyd–Warshall all-pairs shortest path algorithm"},
+"10": {"verdict": "own", "about": "Alpha–beta pruning search optimization"},
+"11": {"verdict": "parent", "about": "Nash equilibrium game theory concept"},
+"12": {"verdict": "own", "about": "Precomputed chess endgame position databases"},
+"13": {"verdict": "own", "about": "Proximal policy optimization RL algorithm"},
+"14": {"verdict": "own", "about": "CMA-ES evolution strategy optimization algorithm"}}
+stderr: usage: 2710 in, 473 out
+--- sonnet call, 2s, exit 0, prompt 1614 chars, stdout 186 chars
+{"1": {"verdict": "parent", "about": "AlphaZero, the specific DeepMind game-playing program"}, "2": {"verdict": "parent", "about": "Nash equilibrium concept, not the solver algorithms"}}
+stderr: usage: 1986 in, 82 out

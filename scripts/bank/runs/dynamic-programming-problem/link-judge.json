@@ -1,0 +1,57 @@
+{
+ "longest common subsequence": {
+  "title": "Longest_common_subsequence",
+  "verdict": "own",
+  "about": "Longest common subsequence problem"
+ },
+ "edit distance": {
+  "title": "Edit_distance",
+  "verdict": "own",
+  "about": "Edit distance string metric, including Levenshtein"
+ },
+ "subset sum": {
+  "title": "Subset_sum_problem",
+  "verdict": "own",
+  "about": "Subset sum problem"
+ },
+ "traveling salesman problem": {
+  "title": "Travelling_salesman_problem",
+  "verdict": "own",
+  "about": "Travelling salesman problem"
+ },
+ "maximum subarray problem": {
+  "title": "Maximum_subarray_problem",
+  "verdict": "own",
+  "about": "Maximum subarray problem and Kadane's algorithm"
+ },
+ "Bellman–Ford": {
+  "title": "Bellman–Ford_algorithm",
+  "verdict": "own",
+  "about": "Bellman–Ford shortest path algorithm"
+ },
+ "Viterbi algorithm": {
+  "title": "Viterbi_algorithm",
+  "verdict": "own",
+  "about": "Viterbi algorithm for most likely state sequence"
+ },
+ "Dynamic time warping": {
+  "title": "Dynamic_time_warping",
+  "verdict": "own",
+  "about": "Dynamic time warping sequence alignment algorithm"
+ },
+ "Needleman–Wunsch": {
+  "title": "Needleman–Wunsch_algorithm",
+  "verdict": "own",
+  "about": "Needleman–Wunsch global sequence alignment algorithm"
+ },
+ "Smith–Waterman": {
+  "title": "Smith–Waterman_algorithm",
+  "verdict": "own",
+  "about": "Smith–Waterman local sequence alignment algorithm"
+ },
+ "Baum–Welch algorithm": {
+  "title": "Baum–Welch_algorithm",
+  "verdict": "own",
+  "about": "Baum–Welch algorithm for hidden Markov models"
+ }
+}

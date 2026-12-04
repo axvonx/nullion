@@ -1,0 +1,22 @@
+{
+ "AES": {
+  "title": "Advanced_Encryption_Standard",
+  "verdict": "own",
+  "about": "Rijndael-based AES block cipher standard"
+ },
+ "DES": {
+  "title": "Data_Encryption_Standard",
+  "verdict": "own",
+  "about": "DES block cipher algorithm and standard"
+ },
+ "Blowfish": {
+  "title": "Blowfish_(cipher)",
+  "verdict": "own",
+  "about": "Blowfish block cipher algorithm by Schneier"
+ },
+ "Triple DES": {
+  "title": "Triple_DES",
+  "verdict": "own",
+  "about": "Triple DES cipher applying DES three times"
+ }
+}

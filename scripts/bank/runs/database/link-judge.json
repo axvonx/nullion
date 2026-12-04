@@ -1,0 +1,177 @@
+{
+ "MongoDB": {
+  "title": "MongoDB",
+  "verdict": "own",
+  "about": "MongoDB document-oriented database"
+ },
+ "Microsoft SQL Server": {
+  "title": "Microsoft_SQL_Server",
+  "verdict": "own",
+  "about": "Microsoft's relational database management system"
+ },
+ "MySQL": {
+  "title": "MySQL",
+  "verdict": "own",
+  "about": "MySQL relational database management system"
+ },
+ "Oracle Database": {
+  "title": "Oracle_Database",
+  "verdict": "own",
+  "about": "Oracle's multi-model database management system"
+ },
+ "PostgreSQL": {
+  "title": "PostgreSQL",
+  "verdict": "own",
+  "about": "PostgreSQL relational database system"
+ },
+ "SQLite": {
+  "title": "SQLite",
+  "verdict": "own",
+  "about": "SQLite embedded database library"
+ },
+ "IBM Db2": {
+  "title": "IBM_Db2",
+  "verdict": "own",
+  "about": "IBM's Db2 database management product family"
+ },
+ "Amazon DynamoDB": {
+  "title": "Amazon_DynamoDB",
+  "verdict": "own",
+  "about": "Amazon's DynamoDB NoSQL database service"
+ },
+ "Elasticsearch": {
+  "title": "Elasticsearch",
+  "verdict": "own",
+  "about": "Elasticsearch search engine software"
+ },
+ "Apache Cassandra": {
+  "title": "Apache_Cassandra",
+  "verdict": "own",
+  "about": "Apache Cassandra distributed NoSQL database"
+ },
+ "Neo4j": {
+  "title": "Neo4j",
+  "verdict": "own",
+  "about": "Neo4j graph database"
+ },
+ "Cloud Spanner": {
+  "title": "Spanner_(database)",
+  "verdict": "own",
+  "about": "Google's Spanner distributed database"
+ },
+ "Microsoft Access": {
+  "title": "Microsoft_Access",
+  "verdict": "own",
+  "about": "Microsoft Access database application"
+ },
+ "InfluxDB": {
+  "title": "InfluxDB",
+  "verdict": "own",
+  "about": "InfluxDB time series database"
+ },
+ "Redis": {
+  "title": "Redis",
+  "verdict": "own",
+  "about": "Redis in-memory key-value database"
+ },
+ "Google BigQuery": {
+  "title": "BigQuery",
+  "verdict": "own",
+  "about": "Google BigQuery data warehouse service"
+ },
+ "SAP HANA": {
+  "title": "SAP_HANA",
+  "verdict": "own",
+  "about": "SAP HANA in-memory database"
+ },
+ "OpenSearch": {
+  "title": "OpenSearch_(software)",
+  "verdict": "own",
+  "about": "OpenSearch search and analytics software fork"
+ },
+ "MariaDB": {
+  "title": "MariaDB",
+  "verdict": "own",
+  "about": "MariaDB MySQL-fork database"
+ },
+ "ClickHouse": {
+  "title": "ClickHouse",
+  "verdict": "own",
+  "about": "ClickHouse column-oriented analytics database"
+ },
+ "dBase": {
+  "title": "DBase",
+  "verdict": "own",
+  "about": "dBase database management system"
+ },
+ "FoxPro": {
+  "title": "FoxPro",
+  "verdict": "own",
+  "about": "FoxPro database and programming language"
+ },
+ "TimescaleDB": {
+  "title": "TimescaleDB",
+  "verdict": "own",
+  "about": "TimescaleDB time series database"
+ },
+ "TiDB": {
+  "title": "TiDB",
+  "verdict": "own",
+  "about": "TiDB distributed SQL database"
+ },
+ "Valkey": {
+  "title": "Valkey",
+  "verdict": "own",
+  "about": "Valkey Redis-fork key-value database"
+ },
+ "DuckDB": {
+  "title": "DuckDB",
+  "verdict": "own",
+  "about": "DuckDB embedded analytical database"
+ },
+ "Ingres": {
+  "title": "Ingres_(database)",
+  "verdict": "own",
+  "about": "Ingres relational database"
+ },
+ "LMDB": {
+  "title": "Lightning_Memory-Mapped_Database",
+  "verdict": "own",
+  "about": "LMDB embedded key-value database"
+ },
+ "LibreOffice Base": {
+  "title": "LibreOffice_Base",
+  "verdict": "own",
+  "about": "LibreOffice Base database application"
+ },
+ "CockroachDB": {
+  "title": "CockroachDB",
+  "verdict": "own",
+  "about": "CockroachDB distributed SQL database"
+ },
+ "FileMaker Pro": {
+  "title": "FileMaker",
+  "verdict": "own",
+  "about": "FileMaker database platform"
+ },
+ "Microsoft Visual FoxPro": {
+  "title": "Visual_FoxPro",
+  "verdict": "own",
+  "about": "Visual FoxPro database development system"
+ },
+ "Prometheus": {
+  "title": "Prometheus_(software)",
+  "verdict": "parent",
+  "about": "Prometheus monitoring software, not a database itself"
+ },
+ "Snowflake": {
+  "title": "Snowflake_Inc.",
+  "verdict": "parent",
+  "about": "Company that makes the Snowflake data platform"
+ },
+ "Teradata": {
+  "title": "Teradata",
+  "verdict": "parent",
+  "about": "Company that makes the Teradata database"
+ }
+}

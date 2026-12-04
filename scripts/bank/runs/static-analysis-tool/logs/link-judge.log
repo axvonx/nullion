@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1786 chars, stdout 337 chars
+{"1": {"verdict": "own", "about": "Lint, the original Unix C static analysis tool"}, "2": {"verdict": "own", "about": "SonarQube static code analysis platform"}, "3": {"verdict": "parent", "about": "Python language, which mypy type-checks"}, "4": {"verdict": "parent", "about": "SPARK language, whose toolset includes static analyzers"}}
+stderr: usage: 1996 in, 139 out
+--- sonnet call, 2s, exit 0, prompt 1792 chars, stdout 173 chars
+{"1": {"verdict": "parent", "about": "Python language, which mypy type-checks"}, "2": {"verdict": "parent", "about": "SPARK language; the analysis toolset is a part of it"}}
+stderr: usage: 1997 in, 73 out

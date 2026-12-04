@@ -1,0 +1,20 @@
+--- sonnet call, 10s, exit 0, prompt 7054 chars, stdout 2152 chars
+ tsc compiles"},"10":{"verdict":"parent","about":"Scala programming language, which scalac implements"},"11":{"verdict":"parent","about":"Julia programming language, not a compiler as such"},"12":{"verdict":"own","about":"Free Pascal compiler"},"13":{"verdict":"parent","about":"Haxe language and toolkit including its compiler"},"14":{"verdict":"parent","about":"Vala programming language, which valac compiles"},"15":{"verdict":"parent","about":"Zig programming language, which the compiler implements"},"16":{"verdict":"own","about":"Oracle's GraalVM and its Graal compiler"},"17":{"verdict":"own","about":"Cython source-to-source compiler for Python"},"18":{"verdict":"own","about":"Borland's Turbo C++ compiler"},"19":{"verdict":"own","about":"Delphi Object Pascal compiler and IDE"},"20":{"verdict":"own","about":"Borland's Turbo C compiler"},"21":{"verdict":"parent","about":"Dart programming language, which its compilers implement"},"22":{"verdict":"parent","about":"Nim programming language, which its compiler implements"},"23":{"verdict":"parent","about":"Idris language; Idris 2 is a later version"},"24":{"verdict":"parent","about":"Clojure language; ClojureScript is a variant"},"25":{"verdict":"parent","about":"Elm programming language, which its compiler implements"},"26":{"verdict":"parent","about":"Mono .NET implementation, which includes the mcs compiler"},"27":{"verdict":"own","about":"Tiny C Compiler"},"28":{"verdict":"own","about":"CompCert formally verified C compiler"}}
+stderr: usage: 3719 in, 1509 out
+--- sonnet call, 4s, exit 0, prompt 4775 chars, stdout 1176 chars
+{"1": {"verdict": "own", "about": "Go programming language and its compiler"},
+"2": {"verdict": "own", "about": "Rust programming language and its compiler"},
+"3": {"verdict": "own", "about": "Swift programming language by Apple"},
+"4": {"verdict": "parent", "about": "TypeScript language, which tsc compiles"},
+"5": {"verdict": "own", "about": "Scala programming language and its compilers"},
+"6": {"verdict": "own", "about": "Julia programming language"},
+"7": {"verdict": "own", "about": "Haxe language and its toolkit/compiler"},
+"8": {"verdict": "own", "about": "Vala programming language and its compiler"},
+"9": {"verdict": "own", "about": "Zig programming language and its compiler"},
+"10": {"verdict": "own", "about": "Dart programming language by Google"},
+"11": {"verdict": "own", "about": "Nim programming language and its compiler"},
+"12": {"verdict": "parent", "about": "Idris language; Idris 2 is its successor version"},
+"13": {"verdict": "parent", "about": "Clojure language; ClojureScript is its variant"},
+"14": {"verdict": "own", "about": "Elm programming language"},
+"15": {"verdict": "parent", "about": "Mono framework, which includes the mcs compiler"}}
+stderr: usage: 2919 in, 465 out

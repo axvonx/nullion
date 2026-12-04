@@ -1,0 +1,32 @@
+{
+ "Jira": {
+  "title": "Jira_(software)",
+  "verdict": "own",
+  "about": "Atlassian's Jira issue tracking software"
+ },
+ "Trac": {
+  "title": "Trac",
+  "verdict": "own",
+  "about": "Trac, web-based issue tracker and wiki"
+ },
+ "Bitbucket Issues": {
+  "title": "Bitbucket",
+  "verdict": "parent",
+  "about": "Git/Mercurial hosting service containing the Issues tracker"
+ },
+ "SourceForge trackers": {
+  "title": "SourceForge",
+  "verdict": "parent",
+  "about": "Software hosting platform that includes trackers"
+ },
+ "Phabricator Maniphest": {
+  "title": "Phabricator",
+  "verdict": "parent",
+  "about": "Phabricator suite; Maniphest is its task tracker"
+ },
+ "Lighthouse": {
+  "title": "Lighthouse_(software)",
+  "verdict": "namesake",
+  "about": "Google's web page auditing tool, unrelated to bug tracker"
+ }
+}

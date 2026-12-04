@@ -1,0 +1,37 @@
+{
+ "git": {
+  "title": "Git",
+  "verdict": "own",
+  "about": "Git distributed version control system"
+ },
+ "CVS": {
+  "title": "Concurrent_Versions_System",
+  "verdict": "own",
+  "about": "CVS version control system"
+ },
+ "Subversion": {
+  "title": "Apache_Subversion",
+  "verdict": "own",
+  "about": "Apache Subversion version control system"
+ },
+ "Mercurial": {
+  "title": "Mercurial",
+  "verdict": "own",
+  "about": "Mercurial distributed version control system"
+ },
+ "BitKeeper": {
+  "title": "BitKeeper",
+  "verdict": "own",
+  "about": "BitKeeper distributed version control system"
+ },
+ "Perforce": {
+  "title": "Perforce",
+  "verdict": "parent",
+  "about": "Company that makes Perforce version control software"
+ },
+ "OpenCVS": {
+  "title": "OpenBSD",
+  "verdict": "parent",
+  "about": "Operating system project that developed OpenCVS"
+ }
+}

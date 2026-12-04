@@ -1,0 +1,6 @@
+--- sonnet call, 3s, exit 0, prompt 2251 chars, stdout 461 chars
+{"1": {"verdict": "own", "about": "Verilog hardware description language"}, "2": {"verdict": "own", "about": "VHDL hardware description language"}, "3": {"verdict": "own", "about": "SystemVerilog hardware description and verification language"}, "4": {"verdict": "namesake", "about": "Molten rock erupted from volcanoes"}, "5": {"verdict": "namesake", "about": "Garden digging tool"}, "6": {"verdict": "namesake", "about": "Amaranth plant genus and food crop"}}
+stderr: usage: 2237 in, 190 out
+--- sonnet call, 2s, exit 0, prompt 1655 chars, stdout 230 chars
+{"1": {"verdict": "namesake", "about": "molten rock from volcanic eruptions"}, "2": {"verdict": "namesake", "about": "a gardening digging tool"}, "3": {"verdict": "namesake", "about": "amaranth plant genus and its edible leaves"}}
+stderr: usage: 2001 in, 102 out

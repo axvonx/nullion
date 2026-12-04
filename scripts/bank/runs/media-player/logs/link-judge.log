@@ -1,0 +1,6 @@
+--- sonnet call, 3s, exit 0, prompt 3989 chars, stdout 968 chars
+{"1":{"verdict":"own","about":"VLC media player software"},"2":{"verdict":"own","about":"Apple's iTunes media player software"},"3":{"verdict":"own","about":"Microsoft's Windows Media Player software"},"4":{"verdict":"own","about":"mpv free media player"},"5":{"verdict":"own","about":"Winamp media player"},"6":{"verdict":"own","about":"foobar2000 audio player software"},"7":{"verdict":"parent","about":"QuickTime multimedia framework, includes the player"},"8":{"verdict":"own","about":"Kodi media center software, formerly XBMC"},"9":{"verdict":"own","about":"Media Player Classic software family"},"10":{"verdict":"own","about":"RealNetworks' RealPlayer media player"},"11":{"verdict":"own","about":"PotPlayer media player software"},"12":{"verdict":"own","about":"Microsoft's Windows Media Center application"},"13":{"verdict":"own","about":"Stremio media center application"},"14":{"verdict":"parent","about":"Phonograph, the device gramophones are a type of"}}
+stderr: usage: 2785 in, 398 out
+--- sonnet call, 1s, exit 0, prompt 1672 chars, stdout 185 chars
+{"1": {"verdict": "own", "about": "Apple's QuickTime multimedia framework and player"}, "2": {"verdict": "own", "about": "Phonograph, the sound playback device also called gramophone"}}
+stderr: usage: 1990 in, 76 out

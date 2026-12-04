@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1972 chars, stdout 468 chars
+{"1": {"verdict": "own", "about": "Make, the Unix build automation utility"}, "2": {"verdict": "own", "about": "Apache Maven, Java build automation tool"}, "3": {"verdict": "own", "about": "Bazel, Google's build automation tool"}, "4": {"verdict": "namesake", "about": "Garden rake, a long-handled gardening tool"}, "5": {"verdict": "own", "about": "CMake, cross-platform build system generator"}, "6": {"verdict": "own", "about": "Gradle, JVM build automation tool"}}
+stderr: usage: 2092 in, 200 out
+--- sonnet call, 1s, exit 0, prompt 1410 chars, stdout 94 chars
+{"1": {"verdict": "namesake", "about": "Garden rake hand tool, unrelated to Ruby build tool"}}
+stderr: usage: 1908 in, 46 out

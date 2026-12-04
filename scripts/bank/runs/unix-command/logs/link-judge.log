@@ -1,0 +1,18 @@
+--- sonnet call, 12s, exit 0, prompt 8167 chars, stdout 2925 chars
+df disk free space command"},"24":{"verdict":"parent","about":"Hostnames as network labels"},"25":{"verdict":"own","about":"tee command for splitting output"},"26":{"verdict":"own","about":"tr translate characters command"},"27":{"verdict":"own","about":"AWK text processing language and command"},"28":{"verdict":"own","about":"bzip2 compression program"},"29":{"verdict":"own","about":"diff file comparison utility"},"30":{"verdict":"parent","about":"File Transfer Protocol"},"31":{"verdict":"own","about":"sed stream editor"},"32":{"verdict":"own","about":"tar archiving utility"},"33":{"verdict":"parent","about":"ZIP archive file format"},"34":{"verdict":"own","about":"vi text editor"},"35":{"verdict":"parent","about":"XZ Utils compression suite"},"36":{"verdict":"own","about":"Clang C-family compiler"},"37":{"verdict":"parent","about":"Finger user information protocol"},"38":{"verdict":"own","about":"Yacc parser generator"},"39":{"verdict":"own","about":"make build automation tool"},"40":{"verdict":"own","about":"Wget download utility"},"41":{"verdict":"own","about":"traceroute network path tool"},"42":{"verdict":"own","about":"GNU Core Utilities package"},"43":{"verdict":"own","about":"Zstandard compression tool and algorithm"},"44":{"verdict":"parent","about":"Trivial File Transfer Protocol"},"45":{"verdict":"parent","about":"WireGuard VPN protocol and software"},"46":{"verdict":"namesake","about":"Line messaging app"},"47":{"verdict":"own","about":"nslookup DNS query tool"}}
+stderr: usage: 4212 in, 1904 out
+--- sonnet call, 4s, exit 0, prompt 3101 chars, stdout 1128 chars
+{"1": {"verdict": "own", "about": "printf function/command for formatted output"},
+"2": {"verdict": "own", "about": "man pages and the man command"},
+"3": {"verdict": "parent", "about": "Secure Shell protocol, which the ssh command implements"},
+"4": {"verdict": "parent", "about": "Telnet protocol, which the telnet command implements"},
+"5": {"verdict": "parent", "about": "WHOIS protocol, which the whois command queries"},
+"6": {"verdict": "parent", "about": "Hostnames in networking, which the command displays"},
+"7": {"verdict": "parent", "about": "File Transfer Protocol, which the ftp command uses"},
+"8": {"verdict": "parent", "about": "ZIP file format that unzip extracts"},
+"9": {"verdict": "own", "about": "XZ Utils compression software including xz command"},
+"10": {"verdict": "own", "about": "Finger protocol and user information command"},
+"11": {"verdict": "parent", "about": "Trivial File Transfer Protocol, which tftp command uses"},
+"12": {"verdict": "own", "about": "WireGuard VPN software and its wg tool"},
+"13": {"verdict": "namesake", "about": "Line messaging app, unrelated to the Unix line command"}}
+stderr: usage: 2440 in, 448 out

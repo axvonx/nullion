@@ -1,0 +1,22 @@
+{
+ "Linear congruential generator": {
+  "title": "Linear_congruential_generator",
+  "verdict": "own",
+  "about": "Linear congruential generator algorithm"
+ },
+ "Linear-feedback shift register": {
+  "title": "Linear-feedback_shift_register",
+  "verdict": "own",
+  "about": "Linear-feedback shift register shift-register design"
+ },
+ "Dual EC DRBG": {
+  "title": "Dual_EC_DRBG",
+  "verdict": "own",
+  "about": "Dual EC DRBG backdoored NIST random generator"
+ },
+ "RC4": {
+  "title": "RC4",
+  "verdict": "own",
+  "about": "RC4 stream cipher and its keystream generator"
+ }
+}

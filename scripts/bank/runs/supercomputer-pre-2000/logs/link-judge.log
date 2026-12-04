@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 2352 chars, stdout 502 chars
+{"1": {"verdict": "own", "about": "Cray-1 vector supercomputer"}, "2": {"verdict": "parent", "about": "Beowulf-style computer clusters generally"}, "3": {"verdict": "own", "about": "CDC 6600 supercomputer"}, "4": {"verdict": "parent", "about": "Connection Machine series of parallel supercomputers"}, "5": {"verdict": "own", "about": "Cray X-MP vector supercomputer"}, "6": {"verdict": "own", "about": "Cray-2 vector supercomputer"}, "7": {"verdict": "parent", "about": "Computer clusters in general"}}
+stderr: usage: 2269 in, 229 out
+--- sonnet call, 2s, exit 0, prompt 1932 chars, stdout 284 chars
+{"1": {"verdict": "parent", "about": "Cluster computing architecture Beowulf is a type of"}, "2": {"verdict": "own", "about": "Thinking Machines' Connection Machine supercomputer series"}, "3": {"verdict": "parent", "about": "General computer clusters, of which Berkeley NOW is one"}}
+stderr: usage: 2089 in, 119 out

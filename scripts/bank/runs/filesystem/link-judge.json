@@ -1,0 +1,87 @@
+{
+ "NTFS": {
+  "title": "NTFS",
+  "verdict": "own",
+  "about": "NTFS, Microsoft's Windows file system"
+ },
+ "Ceph": {
+  "title": "Ceph_(software)",
+  "verdict": "own",
+  "about": "Ceph distributed storage software"
+ },
+ "exFAT": {
+  "title": "ExFAT",
+  "verdict": "own",
+  "about": "exFAT file system by Microsoft"
+ },
+ "Btrfs": {
+  "title": "Btrfs",
+  "verdict": "own",
+  "about": "Btrfs copy-on-write Linux file system"
+ },
+ "XFS": {
+  "title": "XFS",
+  "verdict": "own",
+  "about": "XFS journaling file system from SGI"
+ },
+ "ISO 9660": {
+  "title": "ISO_9660",
+  "verdict": "own",
+  "about": "ISO 9660 optical disc file system standard"
+ },
+ "ZFS": {
+  "title": "ZFS",
+  "verdict": "own",
+  "about": "ZFS file system and volume manager"
+ },
+ "APFS": {
+  "title": "Apple_File_System",
+  "verdict": "own",
+  "about": "Apple File System, Apple's APFS"
+ },
+ "ext4": {
+  "title": "Ext4",
+  "verdict": "own",
+  "about": "ext4 Linux journaling file system"
+ },
+ "NFS": {
+  "title": "Network_File_System",
+  "verdict": "own",
+  "about": "NFS distributed file system protocol"
+ },
+ "HFS+": {
+  "title": "HFS_Plus",
+  "verdict": "own",
+  "about": "HFS Plus, Apple's file system"
+ },
+ "SquashFS": {
+  "title": "SquashFS",
+  "verdict": "own",
+  "about": "SquashFS compressed read-only Linux file system"
+ },
+ "ReFS": {
+  "title": "ReFS",
+  "verdict": "own",
+  "about": "ReFS, Microsoft's Resilient File System"
+ },
+ "9P": {
+  "title": "9P_(protocol)",
+  "verdict": "own",
+  "about": "9P network file system protocol"
+ },
+ "bcachefs": {
+  "title": "Bcachefs",
+  "verdict": "own",
+  "about": "bcachefs copy-on-write Linux file system"
+ },
+ "UDF": {
+  "title": "Universal_Disk_Format",
+  "verdict": "own",
+  "about": "Universal Disk Format optical file system"
+ },
+ "CIFS": {
+  "title": "Server_Message_Block",
+  "verdict": "own",
+  "about": "SMB/CIFS network file sharing protocol"
+ }
+}

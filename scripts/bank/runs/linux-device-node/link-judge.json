@@ -1,0 +1,32 @@
+{
+ "/dev/nvme0n1": {
+  "title": "NVM_Express",
+  "verdict": "parent",
+  "about": "NVMe storage interface standard; device is an NVMe namespace"
+ },
+ "/dev/kvm": {
+  "title": "Kernel-based_Virtual_Machine",
+  "verdict": "parent",
+  "about": "Linux KVM virtualization; /dev/kvm is its interface"
+ },
+ "/dev/fuse": {
+  "title": "Filesystem_in_Userspace",
+  "verdict": "parent",
+  "about": "FUSE userspace filesystem framework; /dev/fuse is its interface"
+ },
+ "/dev/ppp": {
+  "title": "Point-to-Point_Protocol",
+  "verdict": "parent",
+  "about": "PPP protocol; /dev/ppp is Linux's interface to it"
+ },
+ "/dev/tpm": {
+  "title": "Trusted_Platform_Module",
+  "verdict": "parent",
+  "about": "TPM security chip standard; device node accesses it"
+ },
+ "/dev/dri/card0": {
+  "title": "Direct_Rendering_Manager",
+  "verdict": "parent",
+  "about": "Linux kernel DRM subsystem; card0 is a device it exposes"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "MVC": {
+  "title": "Model–view–controller",
+  "verdict": "own",
+  "about": "Model–view–controller software architectural pattern"
+ },
+ "Client-server": {
+  "title": "Client–server_model",
+  "verdict": "own",
+  "about": "Client–server distributed application architecture model"
+ },
+ "Layered architecture": {
+  "title": "Multitier_architecture",
+  "verdict": "own",
+  "about": "Multitier (n-tier) software architecture"
+ },
+ "Microservices": {
+  "title": "Microservices",
+  "verdict": "own",
+  "about": "Microservices architectural style"
+ },
+ "Service-oriented architecture": {
+  "title": "Service-oriented_architecture",
+  "verdict": "own",
+  "about": "Service-oriented architecture software design style"
+ },
+ "Event-driven architecture": {
+  "title": "Event-driven_architecture",
+  "verdict": "own",
+  "about": "Event-driven software architecture pattern"
+ },
+ "REST": {
+  "title": "REST",
+  "verdict": "own",
+  "about": "REST web architectural style"
+ },
+ "Model–view–viewmodel": {
+  "title": "Model–view–viewmodel",
+  "verdict": "own",
+  "about": "Model–view–viewmodel software architectural pattern"
+ },
+ "Publish–subscribe": {
+  "title": "Publish–subscribe_pattern",
+  "verdict": "own",
+  "about": "Publish–subscribe messaging pattern"
+ },
+ "CQRS": {
+  "title": "Command_Query_Responsibility_Segregation",
+  "verdict": "own",
+  "about": "CQRS pattern separating reads and writes"
+ },
+ "Peer-to-peer": {
+  "title": "Peer-to-peer",
+  "verdict": "own",
+  "about": "Peer-to-peer distributed network architecture"
+ },
+ "Serverless computing": {
+  "title": "Serverless_computing",
+  "verdict": "own",
+  "about": "Serverless cloud execution model"
+ },
+ "Entity component system": {
+  "title": "Entity_component_system",
+  "verdict": "own",
+  "about": "Entity component system architectural pattern"
+ },
+ "Actor model": {
+  "title": "Actor_model",
+  "verdict": "own",
+  "about": "Actor model of concurrent computation"
+ },
+ "Hexagonal architecture": {
+  "title": "Hexagonal_architecture_(software)",
+  "verdict": "own",
+  "about": "Hexagonal (ports and adapters) software architecture"
+ },
+ "Microkernel architecture": {
+  "title": "Microkernel",
+  "verdict": "parent",
+  "about": "operating system microkernel design, origin of the pattern"
+ }
+}

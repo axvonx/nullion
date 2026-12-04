@@ -1,0 +1,27 @@
+{
+ "binary64": {
+  "title": "Double-precision_floating-point_format",
+  "verdict": "own",
+  "about": "IEEE 754 64-bit double-precision floating-point format"
+ },
+ "binary32": {
+  "title": "Single-precision_floating-point_format",
+  "verdict": "own",
+  "about": "IEEE 754 32-bit single-precision floating-point format"
+ },
+ "bfloat16": {
+  "title": "Bfloat16_floating-point_format",
+  "verdict": "own",
+  "about": "Google Brain's 16-bit floating-point format"
+ },
+ "binary128": {
+  "title": "Quadruple-precision_floating-point_format",
+  "verdict": "own",
+  "about": "IEEE 754 128-bit quadruple-precision floating-point format"
+ },
+ "FP8": {
+  "title": "Minifloat",
+  "verdict": "parent",
+  "about": "Minifloat: low-bit floating-point formats, including FP8"
+ }
+}

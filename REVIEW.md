@@ -49,14 +49,13 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
 - **GitHub stars alone hold 301 tail tiers** (of 25,530 `(auto)` tail lines): 208 sit in Race condition and 64 in
   Memory leak that would be Heisenbug without their stars, 29 in Memory leak that would be Race condition
   (code-formatter 22, programming-language 22, typeface 17). Keep stars as sufficient evidence for a tool?
-- **Borrowed Wikipedia articles: 75 fixed, the rest unmeasured (2026-12-04).** `scripts/bank/not-this-article.json`
-  now tells the links stage and `score.py` "not this article" (owner: a maker's or parent's article is not the
-  answer's renown). In it: 24 namesakes (Mozart the composer, WPG's Winnipeg, Zed the text editor, Cronus, Helium,
-  Mallard...) and 51 maker, parent-topic or plainly wrong articles (five game engines' studios, dtwm, AF_OSI, `/dev/psaux`...), all
-  from the recency reports' section 5; their links are removed. Not done: that section only shows answers nobody on
-  Hacker News ever mentioned, so other answers in the same categories still borrow a parent's readers
-  (socket-address-family, linux-device-node, simd-extension are mostly parent links). Decide: a judge pass over every
-  link ("is this article about the answer itself?"), or leave the rest?
+- **264 more borrowed articles to take away? (judge dry-run, 2026-12-04)** `design/links/not-own.md`: of the 2,640
+  articles whose readers can move a tier, a judge pass (`scripts/bank/link-judge.py`, every not-own verdict asked
+  twice) calls 129 a namesake's (the language Cat and the animal, 358,362 readers a month; the 3D format PRC and
+  China) and 135 a differently named parent's or maker's (HolyC and TempleOS, Glacier and IO Interactive). 195
+  answers would score a different tier, 57 of them two tiers or more. 57 parents that carry the answer's own name
+  (the compiler Go, Roblox) still count. `--apply` puts the 264 on `scripts/bank/not-this-article.json`, beside the
+  75 pairs already there from the recency reports. The re-score above waits for this.
 - **system-on-chip now passes its gates (2026-12-03), still a draft:** laptop chips are in the scope line, the Inbox
   triage promoted 125 of 146 lines, and head recall went from 69% to 100% (39 of 39). It needs your picks like the
   round-3 drafts: the Bit Flip is preliminary (Sony Handheld Engine) and there is no Works on my machine. It is not

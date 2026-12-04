@@ -1,0 +1,22 @@
+{
+ "Lint": {
+  "title": "Lint_(software)",
+  "verdict": "own",
+  "about": "Lint, the original Unix C static analysis tool"
+ },
+ "SonarQube": {
+  "title": "SonarQube",
+  "verdict": "own",
+  "about": "SonarQube static code analysis platform"
+ },
+ "mypy": {
+  "title": "Python_(programming_language)",
+  "verdict": "parent",
+  "about": "Python language, which mypy type-checks"
+ },
+ "SPARK": {
+  "title": "SPARK_(programming_language)",
+  "verdict": "parent",
+  "about": "SPARK language; the analysis toolset is a part of it"
+ }
+}

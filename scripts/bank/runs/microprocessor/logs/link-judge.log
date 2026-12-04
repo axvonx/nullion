@@ -1,0 +1,28 @@
+--- sonnet call, 6s, exit 0, prompt 5821 chars, stdout 2146 chars
+"verdict": "own", "about": "Intel/HP Itanium 64-bit processor architecture"},
+"11": {"verdict": "own", "about": "Intel Skylake microarchitecture"},
+"12": {"verdict": "own", "about": "Intel Haswell microarchitecture"},
+"13": {"verdict": "parent", "about": "ARM Cortex-M processor family"},
+"14": {"verdict": "own", "about": "MOS Technology 6502 8-bit microprocessor"},
+"15": {"verdict": "own", "about": "AMD Zen microarchitecture"},
+"16": {"verdict": "own", "about": "Intel 4004 4-bit microprocessor"},
+"17": {"verdict": "own", "about": "Motorola 68000 microprocessor"},
+"18": {"verdict": "own", "about": "Intel Sandy Bridge microarchitecture"},
+"19": {"verdict": "own", "about": "AMD Bulldozer microarchitecture"},
+"20": {"verdict": "parent", "about": "MIPS instruction set architecture family"},
+"21": {"verdict": "parent", "about": "Tensilica, company that made Xtensa"},
+"22": {"verdict": "own", "about": "Intel Golden Cove microarchitecture"},
+"23": {"verdict": "own", "about": "WDC 65C816 16-bit microprocessor"},
+"24": {"verdict": "own", "about": "Motorola 68040 microprocessor"},
+"25": {"verdict": "own", "about": "ARM Cortex-A53 processor core"},
+"26": {"verdict": "own", "about": "Motorola 6809 microprocessor"},
+"27": {"verdict": "own", "about": "Intel 8008 8-bit microprocessor"},
+"28": {"verdict": "own", "about": "Motorola 6800 8-bit microprocessor"},
+"29": {"verdict": "own", "about": "Motorola 68020 microprocessor"},
+"30": {"verdict": "own", "about": "Ricoh 2A03 NES processor chip"}}
+stderr: usage: 3791 in, 1033 out
+--- sonnet call, 2s, exit 0, prompt 1823 chars, stdout 242 chars
+{"1": {"verdict": "parent", "about": "ARM Cortex-M family of microcontroller cores"},
+"2": {"verdict": "parent", "about": "MIPS instruction set architecture family"},
+"3": {"verdict": "parent", "about": "Tensilica, company that made Xtensa"}}
+stderr: usage: 2056 in, 107 out

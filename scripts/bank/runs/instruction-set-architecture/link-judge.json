@@ -1,0 +1,117 @@
+{
+ "ARM": {
+  "title": "ARM_architecture_family",
+  "verdict": "own",
+  "about": "ARM instruction set architecture family"
+ },
+ "x86": {
+  "title": "X86",
+  "verdict": "own",
+  "about": "x86 instruction set architecture family"
+ },
+ "Motorola 68000": {
+  "title": "Motorola_68000_series",
+  "verdict": "own",
+  "about": "Motorola 68000 processor series"
+ },
+ "MIPS": {
+  "title": "MIPS_architecture",
+  "verdict": "own",
+  "about": "MIPS instruction set architecture"
+ },
+ "PowerPC": {
+  "title": "PowerPC",
+  "verdict": "own",
+  "about": "PowerPC instruction set architecture"
+ },
+ "Z80": {
+  "title": "Zilog_Z80",
+  "verdict": "own",
+  "about": "Zilog Z80 microprocessor"
+ },
+ "8086": {
+  "title": "Intel_8086",
+  "verdict": "own",
+  "about": "Intel 8086 microprocessor"
+ },
+ "WebAssembly": {
+  "title": "WebAssembly",
+  "verdict": "own",
+  "about": "WebAssembly bytecode format and virtual ISA"
+ },
+ "AArch64": {
+  "title": "AArch64",
+  "verdict": "own",
+  "about": "ARM 64-bit instruction set AArch64"
+ },
+ "RISC-V": {
+  "title": "RISC-V",
+  "verdict": "own",
+  "about": "RISC-V open instruction set architecture"
+ },
+ "6502": {
+  "title": "MOS_Technology_6502",
+  "verdict": "own",
+  "about": "MOS Technology 6502 microprocessor"
+ },
+ "AMD GCN": {
+  "title": "Graphics_Core_Next",
+  "verdict": "own",
+  "about": "AMD GPU microarchitecture and its ISA"
+ },
+ "SPARC": {
+  "title": "SPARC",
+  "verdict": "own",
+  "about": "SPARC instruction set architecture"
+ },
+ "AVR": {
+  "title": "AVR_microcontrollers",
+  "verdict": "own",
+  "about": "Atmel AVR microcontroller family"
+ },
+ "z/Architecture": {
+  "title": "Z/Architecture",
+  "verdict": "own",
+  "about": "IBM z/Architecture mainframe instruction set"
+ },
+ "SuperH": {
+  "title": "SuperH",
+  "verdict": "own",
+  "about": "SuperH instruction set architecture"
+ },
+ "DEC Alpha": {
+  "title": "DEC_Alpha",
+  "verdict": "own",
+  "about": "DEC Alpha processor architecture"
+ },
+ "PIC": {
+  "title": "PIC_microcontrollers",
+  "verdict": "own",
+  "about": "Microchip PIC microcontroller family"
+ },
+ "Qualcomm Hexagon": {
+  "title": "Qualcomm_Hexagon",
+  "verdict": "own",
+  "about": "Qualcomm Hexagon DSP architecture"
+ },
+ "VAX": {
+  "title": "VAX",
+  "verdict": "own",
+  "about": "VAX computer architecture and instruction set"
+ },
+ "eBPF": {
+  "title": "EBPF",
+  "verdict": "own",
+  "about": "eBPF technology and its instruction set/virtual machine"
+ },
+ "Xtensa": {
+  "title": "Tensilica",
+  "verdict": "parent",
+  "about": "Company that created the Xtensa architecture"
+ },
+ "Lanai": {
+  "title": "Lanai_(architecture)",
+  "verdict": "namesake",
+  "about": "Hawaiian porch/veranda room type, unrelated to Lanai ISA"
+ }
+}

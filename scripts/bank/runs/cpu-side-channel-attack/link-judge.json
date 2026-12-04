@@ -1,0 +1,22 @@
+{
+ "Meltdown": {
+  "title": "Meltdown_(security_vulnerability)",
+  "verdict": "own",
+  "about": "Meltdown CPU vulnerability"
+ },
+ "Rowhammer": {
+  "title": "Row_hammer",
+  "verdict": "own",
+  "about": "Row hammer DRAM disturbance attack"
+ },
+ "Timing attack": {
+  "title": "Timing_attack",
+  "verdict": "own",
+  "about": "Timing side-channel attacks on implementations"
+ },
+ "PortSmash": {
+  "title": "Side-channel_attack",
+  "verdict": "parent",
+  "about": "General class of attacks exploiting physical implementation leakage"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "SQLite": {
+  "title": "SQLite",
+  "verdict": "own",
+  "about": "SQLite embedded database engine library"
+ },
+ "LMDB": {
+  "title": "Lightning_Memory-Mapped_Database",
+  "verdict": "own",
+  "about": "LMDB embedded key-value database library"
+ },
+ "ColumnStore": {
+  "title": "MariaDB",
+  "verdict": "parent",
+  "about": "MariaDB database system, which ColumnStore is a storage engine of"
+ }
+}

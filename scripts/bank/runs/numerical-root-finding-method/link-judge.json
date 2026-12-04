@@ -1,0 +1,22 @@
+{
+ "Bisection method": {
+  "title": "Bisection_method",
+  "verdict": "own",
+  "about": "Bisection root-finding algorithm by interval halving"
+ },
+ "Secant method": {
+  "title": "Secant_method",
+  "verdict": "own",
+  "about": "Secant root-finding method using successive secant lines"
+ },
+ "Fixed-point iteration": {
+  "title": "Fixed-point_iteration",
+  "verdict": "own",
+  "about": "Iterative method finding fixed points of a function"
+ },
+ "Brent's method": {
+  "title": "Brent's_method",
+  "verdict": "own",
+  "about": "Brent's hybrid root-finding algorithm"
+ }
+}

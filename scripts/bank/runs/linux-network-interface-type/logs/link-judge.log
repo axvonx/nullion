@@ -1,0 +1,6 @@
+--- sonnet call, 3s, exit 0, prompt 2626 chars, stdout 821 chars
+{"1": {"verdict": "own", "about": "Ethernet wired LAN networking technology"}, "2": {"verdict": "own", "about": "Combining network links; Linux bonding implements this"}, "3": {"verdict": "own", "about": "WireGuard VPN protocol and software"}, "4": {"verdict": "own", "about": "Wireless local area networks (Wi-Fi)"}, "5": {"verdict": "own", "about": "Point-to-Point Protocol for direct links"}, "6": {"verdict": "own", "about": "Network bridge connecting network segments"}, "7": {"verdict": "own", "about": "Virtual LAN, 802.1Q network partitioning"}, "8": {"verdict": "own", "about": "CAN bus vehicle/industrial serial network standard"}, "9": {"verdict": "parent", "about": "IEEE 802.15.4 standard; Linux ieee802154 implements it"}, "10": {"verdict": "own", "about": "Asynchronous Transfer Mode networking protocol"}}
+stderr: usage: 2358 in, 360 out
+--- sonnet call, 2s, exit 0, prompt 1414 chars, stdout 99 chars
+{"1": {"verdict": "parent", "about": "IEEE standard for low-rate wireless personal area networks"}}
+stderr: usage: 1907 in, 42 out

@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1782 chars, stdout 374 chars
+{"1": {"verdict": "parent", "about": "Network file system protocol that nfsroot uses"}, "2": {"verdict": "parent", "about": "Linux security module; apparmor= is its boot parameter"}, "3": {"verdict": "parent", "about": "PCI Express bus standard; pcie_ports is its parameter"}, "4": {"verdict": "parent", "about": "Simultaneous multithreading technique that nosmt disables"}}
+stderr: usage: 2028 in, 156 out
+--- sonnet call, 2s, exit 0, prompt 2020 chars, stdout 333 chars
+{"1": {"verdict": "parent", "about": "NFS protocol that nfsroot uses for root filesystem"}, "2": {"verdict": "own", "about": "AppArmor Linux security module"}, "3": {"verdict": "parent", "about": "PCI Express standard; pcie_ports is a kernel option"}, "4": {"verdict": "parent", "about": "SMT technology that nosmt option disables"}}
+stderr: usage: 2106 in, 145 out

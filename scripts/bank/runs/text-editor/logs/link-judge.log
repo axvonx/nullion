@@ -1,0 +1,19 @@
+--- sonnet call, 3s, exit 0, prompt 3647 chars, stdout 864 chars
+{"1": {"verdict": "own", "about": "Vim text editor"},
+"2": {"verdict": "own", "about": "Emacs family of text editors"},
+"3": {"verdict": "own", "about": "Microsoft's Visual Studio Code editor"},
+"4": {"verdict": "own", "about": "Sublime Text editor"},
+"5": {"verdict": "own", "about": "Windows Notepad text editor"},
+"6": {"verdict": "own", "about": "Notepad++ text editor"},
+"7": {"verdict": "own", "about": "vi Unix text editor"},
+"8": {"verdict": "own", "about": "GNU nano text editor"},
+"9": {"verdict": "own", "about": "GitHub's Atom text editor"},
+"10": {"verdict": "own", "about": "Neovim, a Vim fork editor"},
+"11": {"verdict": "own", "about": "Apple's macOS TextEdit editor"},
+"12": {"verdict": "own", "about": "Zed code editor"},
+"13": {"verdict": "parent", "about": "BeOS operating system"},
+"14": {"verdict": "parent", "about": "List of text editors"}}
+stderr: usage: 2690 in, 401 out
+--- sonnet call, 1s, exit 0, prompt 1548 chars, stdout 169 chars
+{"1": {"verdict": "parent", "about": "BeOS operating system, which Eddie editor ran on"}, "2": {"verdict": "parent", "about": "list of text editors, including ConTEXT"}}
+stderr: usage: 1950 in, 74 out

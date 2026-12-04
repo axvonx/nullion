@@ -1,0 +1,152 @@
+{
+ "USB": {
+  "title": "USB",
+  "verdict": "own",
+  "about": "USB standard, including its connectors"
+ },
+ "serial port": {
+  "title": "Serial_port",
+  "verdict": "own",
+  "about": "Serial port interface"
+ },
+ "Lightning": {
+  "title": "Lightning_(connector)",
+  "verdict": "own",
+  "about": "Apple's Lightning connector"
+ },
+ "parallel port": {
+  "title": "Parallel_port",
+  "verdict": "own",
+  "about": "Parallel port interface"
+ },
+ "DVI": {
+  "title": "Digital_Visual_Interface",
+  "verdict": "own",
+  "about": "Digital Visual Interface connector and standard"
+ },
+ "Phone connector": {
+  "title": "Phone_connector_(audio)",
+  "verdict": "own",
+  "about": "Audio phone connector (headphone jack)"
+ },
+ "MagSafe": {
+  "title": "MagSafe",
+  "verdict": "own",
+  "about": "Apple's MagSafe power connector"
+ },
+ "PS/2": {
+  "title": "PS/2_port",
+  "verdict": "own",
+  "about": "PS/2 keyboard and mouse port"
+ },
+ "DisplayPort": {
+  "title": "DisplayPort",
+  "verdict": "own",
+  "about": "DisplayPort video connector and standard"
+ },
+ "RCA": {
+  "title": "RCA_connector",
+  "verdict": "own",
+  "about": "RCA connector"
+ },
+ "Mini DisplayPort": {
+  "title": "Mini_DisplayPort",
+  "verdict": "own",
+  "about": "Mini DisplayPort connector"
+ },
+ "S-Video": {
+  "title": "S-Video",
+  "verdict": "own",
+  "about": "S-Video analog video connector"
+ },
+ "FireWire": {
+  "title": "FireWire",
+  "verdict": "own",
+  "about": "FireWire (IEEE 1394) interface"
+ },
+ "Modular connector": {
+  "title": "Modular_connector",
+  "verdict": "own",
+  "about": "Modular connectors such as 8P8C and RJ45"
+ },
+ "Molex connector": {
+  "title": "Molex_connector",
+  "verdict": "own",
+  "about": "Molex power connector"
+ },
+ "Coaxial power connector": {
+  "title": "Coaxial_power_connector",
+  "verdict": "own",
+  "about": "Coaxial DC barrel power connector"
+ },
+ "BNC connector": {
+  "title": "BNC_connector",
+  "verdict": "own",
+  "about": "BNC RF connector"
+ },
+ "Schuko": {
+  "title": "Schuko",
+  "verdict": "own",
+  "about": "Schuko mains plug and socket"
+ },
+ "SCART": {
+  "title": "SCART",
+  "verdict": "own",
+  "about": "SCART audiovisual connector"
+ },
+ "XLR": {
+  "title": "XLR_connector",
+  "verdict": "own",
+  "about": "XLR audio connector"
+ },
+ "U.2": {
+  "title": "U.2",
+  "verdict": "own",
+  "about": "U.2 (SFF-8639) storage connector"
+ },
+ "N connector": {
+  "title": "N_connector",
+  "verdict": "own",
+  "about": "N-type RF connector"
+ },
+ "JST connector": {
+  "title": "JST_connector",
+  "verdict": "own",
+  "about": "JST electrical connectors"
+ },
+ "Banana connector": {
+  "title": "Banana_connector",
+  "verdict": "own",
+  "about": "Banana connector"
+ },
+ "F connector": {
+  "title": "F_connector",
+  "verdict": "own",
+  "about": "F-type coaxial RF connector"
+ },
+ "SMA connector": {
+  "title": "SMA_connector",
+  "verdict": "own",
+  "about": "SMA RF connector"
+ },
+ "Parallel ATA": {
+  "title": "Parallel_ATA",
+  "verdict": "own",
+  "about": "Parallel ATA drive interface"
+ },
+ "PL-259": {
+  "title": "UHF_connector",
+  "verdict": "own",
+  "about": "UHF connector, including PL-259 plug"
+ },
+ "VGA": {
+  "title": "Video_Graphics_Array",
+  "verdict": "parent",
+  "about": "VGA display standard, which the connector belongs to"
+ },
+ "Edison plug": {
+  "title": "NEMA_connector",
+  "verdict": "parent",
+  "about": "NEMA power connector standards family including NEMA 1-15"
+ }
+}

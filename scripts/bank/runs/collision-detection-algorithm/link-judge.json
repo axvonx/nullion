@@ -1,0 +1,27 @@
+{
+ "quadtree": {
+  "title": "Quadtree",
+  "verdict": "own",
+  "about": "Tree data structure subdividing space into four quadrants"
+ },
+ "Binary space partitioning": {
+  "title": "Binary_space_partitioning",
+  "verdict": "own",
+  "about": "Recursive space partitioning into convex sets by hyperplanes"
+ },
+ "k-d tree": {
+  "title": "K-d_tree",
+  "verdict": "own",
+  "about": "Space-partitioning tree for k-dimensional points"
+ },
+ "octree": {
+  "title": "Octree",
+  "verdict": "own",
+  "about": "Tree data structure subdividing 3D space into eight octants"
+ },
+ "GJK": {
+  "title": "Gilbert–Johnson–Keerthi_distance_algorithm",
+  "verdict": "own",
+  "about": "Algorithm for distance between convex sets, collision detection"
+ }
+}

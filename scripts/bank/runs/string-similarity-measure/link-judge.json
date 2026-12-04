@@ -1,0 +1,37 @@
+{
+ "Levenshtein distance": {
+  "title": "Levenshtein_distance",
+  "verdict": "own",
+  "about": "Levenshtein edit distance between strings"
+ },
+ "Hamming distance": {
+  "title": "Hamming_distance",
+  "verdict": "own",
+  "about": "Hamming distance between equal-length strings"
+ },
+ "Cosine similarity": {
+  "title": "Cosine_similarity",
+  "verdict": "own",
+  "about": "Cosine similarity measure between vectors"
+ },
+ "Jaccard index": {
+  "title": "Jaccard_index",
+  "verdict": "own",
+  "about": "Jaccard index for set similarity"
+ },
+ "LCSseq": {
+  "title": "Longest_common_subsequence",
+  "verdict": "own",
+  "about": "Longest common subsequence problem"
+ },
+ "Needleman-Wunsch": {
+  "title": "Needleman–Wunsch_algorithm",
+  "verdict": "own",
+  "about": "Global sequence alignment algorithm"
+ },
+ "Smith-Waterman": {
+  "title": "Smith–Waterman_algorithm",
+  "verdict": "own",
+  "about": "Local sequence alignment algorithm"
+ }
+}

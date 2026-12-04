@@ -1,0 +1,32 @@
+{
+ "MurmurHash": {
+  "title": "MurmurHash",
+  "verdict": "own",
+  "about": "MurmurHash non-cryptographic hash function family"
+ },
+ "SHA-1": {
+  "title": "SHA-1",
+  "verdict": "own",
+  "about": "SHA-1 cryptographic hash function"
+ },
+ "MD5": {
+  "title": "MD5",
+  "verdict": "own",
+  "about": "MD5 cryptographic hash function"
+ },
+ "SHA-3": {
+  "title": "SHA-3",
+  "verdict": "own",
+  "about": "SHA-3 cryptographic hash function standard"
+ },
+ "SipHash": {
+  "title": "SipHash",
+  "verdict": "own",
+  "about": "SipHash non-cryptographic keyed hash function"
+ },
+ "SHA-256": {
+  "title": "SHA-2",
+  "verdict": "parent",
+  "about": "SHA-2 family of hash functions including SHA-256"
+ }
+}

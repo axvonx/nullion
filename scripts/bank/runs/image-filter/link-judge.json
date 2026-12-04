@@ -1,0 +1,82 @@
+{
+ "Gaussian blur": {
+  "title": "Gaussian_blur",
+  "verdict": "own",
+  "about": "Gaussian blur image filter"
+ },
+ "Histogram equalization": {
+  "title": "Histogram_equalization",
+  "verdict": "own",
+  "about": "Histogram equalization image contrast technique"
+ },
+ "Vignette": {
+  "title": "Vignetting",
+  "verdict": "own",
+  "about": "Vignetting, darkening of image edges"
+ },
+ "Posterise": {
+  "title": "Posterization",
+  "verdict": "own",
+  "about": "Posterization image effect"
+ },
+ "Gamma correction": {
+  "title": "Gamma_correction",
+  "verdict": "own",
+  "about": "Gamma correction of luminance encoding"
+ },
+ "Sobel operator": {
+  "title": "Sobel_operator",
+  "verdict": "own",
+  "about": "Sobel edge-detection operator"
+ },
+ "Bilinear": {
+  "title": "Bilinear_interpolation",
+  "verdict": "own",
+  "about": "Bilinear interpolation method"
+ },
+ "Bicubic": {
+  "title": "Bicubic_interpolation",
+  "verdict": "own",
+  "about": "Bicubic interpolation method"
+ },
+ "Canny edge detector": {
+  "title": "Canny_edge_detector",
+  "verdict": "own",
+  "about": "Canny edge detection algorithm"
+ },
+ "Low-pass filter": {
+  "title": "Low-pass_filter",
+  "verdict": "own",
+  "about": "Low-pass filter, signal processing"
+ },
+ "Butterworth filter": {
+  "title": "Butterworth_filter",
+  "verdict": "own",
+  "about": "Butterworth filter, maximally flat response"
+ },
+ "Lanczos": {
+  "title": "Lanczos_resampling",
+  "verdict": "own",
+  "about": "Lanczos resampling method"
+ },
+ "Floyd-Steinberg": {
+  "title": "Floyd–Steinberg_dithering",
+  "verdict": "own",
+  "about": "Floyd–Steinberg error-diffusion dithering algorithm"
+ },
+ "Wiener filter": {
+  "title": "Wiener_filter",
+  "verdict": "own",
+  "about": "Wiener filter for signal estimation"
+ },
+ "Savitzky-Golay filter": {
+  "title": "Savitzky–Golay_filter",
+  "verdict": "own",
+  "about": "Savitzky–Golay smoothing filter"
+ },
+ "Bayer ordered dithering": {
+  "title": "Ordered_dithering",
+  "verdict": "own",
+  "about": "Ordered dithering algorithm, including Bayer matrix method"
+ }
+}

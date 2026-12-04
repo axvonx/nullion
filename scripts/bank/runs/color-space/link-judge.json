@@ -1,0 +1,62 @@
+{
+ "RGB": {
+  "title": "RGB_color_model",
+  "verdict": "own",
+  "about": "RGB additive color model and color space"
+ },
+ "sRGB": {
+  "title": "SRGB",
+  "verdict": "own",
+  "about": "sRGB standard RGB color space"
+ },
+ "YCbCr": {
+  "title": "YCbCr",
+  "verdict": "own",
+  "about": "YCbCr color space family"
+ },
+ "CMYK": {
+  "title": "CMYK_color_model",
+  "verdict": "own",
+  "about": "CMYK subtractive color model used in printing"
+ },
+ "Oklab": {
+  "title": "Oklab_color_space",
+  "verdict": "own",
+  "about": "Oklab perceptual color space"
+ },
+ "Rec. 2020": {
+  "title": "Rec._2020",
+  "verdict": "own",
+  "about": "ITU-R BT.2020 UHDTV color space"
+ },
+ "Rec. 709": {
+  "title": "Rec._709",
+  "verdict": "own",
+  "about": "ITU-R BT.709 HDTV standard and color space"
+ },
+ "YPbPr": {
+  "title": "YPbPr",
+  "verdict": "own",
+  "about": "YPbPr analog component video color space"
+ },
+ "CIELUV": {
+  "title": "CIELUV",
+  "verdict": "own",
+  "about": "CIELUV color space"
+ },
+ "Grayscale": {
+  "title": "Grayscale",
+  "verdict": "own",
+  "about": "Grayscale imagery with shades of gray"
+ },
+ "PAL/SECAM": {
+  "title": "PAL",
+  "verdict": "parent",
+  "about": "PAL analog color TV encoding system, one of two"
+ },
+ "NTSC": {
+  "title": "NTSC",
+  "verdict": "own",
+  "about": "NTSC analog color television standard"
+ }
+}

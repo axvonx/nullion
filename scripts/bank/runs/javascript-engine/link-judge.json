@@ -1,0 +1,17 @@
+{
+ "V8": {
+  "title": "V8_(JavaScript_engine)",
+  "verdict": "own",
+  "about": "Google's open-source JavaScript engine used in Chrome"
+ },
+ "SpiderMonkey": {
+  "title": "SpiderMonkey",
+  "verdict": "own",
+  "about": "Mozilla's JavaScript engine used in Firefox"
+ },
+ "Chakra": {
+  "title": "Microsoft_Edge",
+  "verdict": "parent",
+  "about": "Microsoft's web browser that used the Chakra engine"
+ }
+}

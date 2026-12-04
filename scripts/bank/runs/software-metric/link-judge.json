@@ -1,0 +1,32 @@
+{
+ "cyclomatic complexity": {
+  "title": "Cyclomatic_complexity",
+  "verdict": "own",
+  "about": "Software metric of code control-flow paths"
+ },
+ "mean time between failures": {
+  "title": "Mean_time_between_failures",
+  "verdict": "own",
+  "about": "Average time between system failures, reliability metric"
+ },
+ "availability": {
+  "title": "Availability",
+  "verdict": "own",
+  "about": "Proportion of time a system is operational"
+ },
+ "Apdex": {
+  "title": "Apdex",
+  "verdict": "own",
+  "about": "Open standard measuring application performance user satisfaction"
+ },
+ "Technical debt ratio": {
+  "title": "Technical_debt",
+  "verdict": "parent",
+  "about": "technical debt concept, which the ratio metric derives from"
+ },
+ "Mutation score": {
+  "title": "Mutation_testing",
+  "verdict": "parent",
+  "about": "mutation testing technique; mutation score is its metric"
+ }
+}

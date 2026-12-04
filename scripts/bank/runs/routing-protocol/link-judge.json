@@ -1,0 +1,17 @@
+{
+ "RIP": {
+  "title": "Routing_Information_Protocol",
+  "verdict": "own",
+  "about": "Routing Information Protocol, distance-vector routing protocol"
+ },
+ "OSPF": {
+  "title": "Open_Shortest_Path_First",
+  "verdict": "own",
+  "about": "Open Shortest Path First link-state routing protocol"
+ },
+ "BGP": {
+  "title": "Border_Gateway_Protocol",
+  "verdict": "own",
+  "about": "Border Gateway Protocol, internet inter-domain routing protocol"
+ }
+}

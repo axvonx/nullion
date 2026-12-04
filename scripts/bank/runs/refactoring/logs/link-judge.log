@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1454 chars, stdout 198 chars
+{"1": {"verdict": "parent", "about": "Unnamed numeric constants in code; anti-pattern the refactoring fixes"}, "2": {"verdict": "own", "about": "Incrementally replacing legacy system with new one"}}
+stderr: usage: 1916 in, 84 out
+--- sonnet call, 4s, exit 0, prompt 1556 chars, stdout 95 chars
+{"1": {"verdict": "parent", "about": "Magic numbers, the anti-pattern this refactoring fixes"}}
+stderr: usage: 1944 in, 287 out

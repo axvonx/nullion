@@ -1,0 +1,32 @@
+{
+ "chroot": {
+  "title": "Chroot",
+  "verdict": "own",
+  "about": "Chroot operation and system call in Unix"
+ },
+ "seccomp": {
+  "title": "Seccomp",
+  "verdict": "own",
+  "about": "Linux kernel seccomp syscall filtering feature"
+ },
+ "chmod": {
+  "title": "Chmod",
+  "verdict": "namesake",
+  "about": "chmod shell command for changing file permissions"
+ },
+ "pipe": {
+  "title": "Pipeline_(Unix)",
+  "verdict": "namesake",
+  "about": "Unix pipelines connecting process output to input"
+ },
+ "bpf": {
+  "title": "EBPF",
+  "verdict": "parent",
+  "about": "eBPF, kernel virtual machine; BPF is its predecessor"
+ },
+ "tee": {
+  "title": "Tee_(command)",
+  "verdict": "namesake",
+  "about": "tee shell command duplicating stdin to files"
+ }
+}

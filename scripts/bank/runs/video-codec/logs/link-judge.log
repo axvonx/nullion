@@ -1,0 +1,16 @@
+--- sonnet call, 3s, exit 0, prompt 2934 chars, stdout 807 chars
+{"1": {"verdict": "own", "about": "H.264 video compression standard"},
+"2": {"verdict": "own", "about": "AV1 open royalty-free video codec"},
+"3": {"verdict": "own", "about": "VP9 video coding format by Google"},
+"4": {"verdict": "own", "about": "Xvid MPEG-4 ASP video codec"},
+"5": {"verdict": "parent", "about": "DivX software/brand including codec, player, container"},
+"6": {"verdict": "own", "about": "MPEG-1 standard including its video codec"},
+"7": {"verdict": "own", "about": "HEVC/H.265 video compression standard"},
+"8": {"verdict": "own", "about": "VVC/H.266 video compression standard"},
+"9": {"verdict": "own", "about": "DV digital video format and codec"},
+"10": {"verdict": "own", "about": "Bink Video codec by RAD Game Tools"},
+"11": {"verdict": "own", "about": "Apple ProRes video codec"}}
+stderr: usage: 2587 in, 353 out
+--- sonnet call, 2s, exit 0, prompt 1458 chars, stdout 77 chars
+{"1": {"verdict": "own", "about": "DivX brand video codec and its software"}}
+stderr: usage: 1912 in, 33 out

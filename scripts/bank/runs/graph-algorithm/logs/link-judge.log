@@ -1,0 +1,17 @@
+--- sonnet call, 4s, exit 0, prompt 3051 chars, stdout 1182 chars
+{"1": {"verdict": "own", "about": "Dijkstra's shortest path algorithm"},
+"2": {"verdict": "own", "about": "A* pathfinding and graph traversal algorithm"},
+"3": {"verdict": "own", "about": "Breadth-first graph traversal algorithm"},
+"4": {"verdict": "own", "about": "Depth-first graph traversal algorithm"},
+"5": {"verdict": "own", "about": "Google's link-analysis page ranking algorithm"},
+"6": {"verdict": "own", "about": "Prim's minimum spanning tree algorithm"},
+"7": {"verdict": "own", "about": "Ford-Fulkerson maximum flow algorithm"},
+"8": {"verdict": "own", "about": "Bellman-Ford shortest path algorithm"},
+"9": {"verdict": "own", "about": "Floyd-Warshall all-pairs shortest paths algorithm"},
+"10": {"verdict": "own", "about": "Kruskal's minimum spanning tree algorithm"},
+"11": {"verdict": "own", "about": "Tarjan's strongly connected components algorithm"},
+"12": {"verdict": "own", "about": "Hungarian assignment problem algorithm"},
+"13": {"verdict": "own", "about": "Kosaraju's strongly connected components algorithm"},
+"14": {"verdict": "own", "about": "Louvain community detection method"},
+"15": {"verdict": "own", "about": "Leiden community detection algorithm"}}
+stderr: usage: 2623 in, 523 out

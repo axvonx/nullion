@@ -1,0 +1,27 @@
+{
+ "nginx": {
+  "title": "Nginx",
+  "verdict": "own",
+  "about": "Nginx web server and reverse proxy software"
+ },
+ "Apache httpd": {
+  "title": "Apache_HTTP_Server",
+  "verdict": "own",
+  "about": "Apache HTTP Server, open-source web server software"
+ },
+ "Caddy": {
+  "title": "Caddy_(web_server)",
+  "verdict": "own",
+  "about": "Caddy, open-source Go web server"
+ },
+ "IIS": {
+  "title": "Internet_Information_Services",
+  "verdict": "own",
+  "about": "Microsoft's Internet Information Services web server"
+ },
+ "Apache Tomcat": {
+  "title": "Apache_Tomcat",
+  "verdict": "own",
+  "about": "Apache Tomcat Java servlet container and web server"
+ }
+}

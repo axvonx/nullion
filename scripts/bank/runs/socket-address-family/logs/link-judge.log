@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1859 chars, stdout 405 chars
+{"1": {"verdict": "own", "about": "Unix domain socket, local inter-process communication endpoint"}, "2": {"verdict": "own", "about": "IPv4, the Internet Protocol version 4"}, "3": {"verdict": "own", "about": "IPv6, the Internet Protocol version 6"}, "4": {"verdict": "parent", "about": "NetBIOS network API and protocol"}, "5": {"verdict": "parent", "about": "PPPoE protocol, one of the PPPoX variants"}}
+stderr: usage: 2129 in, 182 out
+--- sonnet call, 2s, exit 0, prompt 1621 chars, stdout 186 chars
+{"1": {"verdict": "parent", "about": "NetBIOS API/protocol; AF_NETBIOS is its socket address family"}, "2": {"verdict": "parent", "about": "PPPoE protocol; PPPoX is the broader family"}}
+stderr: usage: 2000 in, 89 out

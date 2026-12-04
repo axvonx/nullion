@@ -1,0 +1,277 @@
+{
+ "HTML": {
+  "title": "HTML",
+  "verdict": "own",
+  "about": "HTML markup language"
+ },
+ "Markdown": {
+  "title": "Markdown",
+  "verdict": "own",
+  "about": "Markdown lightweight markup language"
+ },
+ "CSS": {
+  "title": "CSS",
+  "verdict": "own",
+  "about": "CSS stylesheet language"
+ },
+ "regular expressions": {
+  "title": "Regular_expression",
+  "verdict": "own",
+  "about": "Regular expressions pattern language"
+ },
+ "SQL": {
+  "title": "SQL",
+  "verdict": "own",
+  "about": "SQL query language"
+ },
+ "GraphQL": {
+  "title": "GraphQL",
+  "verdict": "own",
+  "about": "GraphQL query language"
+ },
+ "GLSL": {
+  "title": "OpenGL_Shading_Language",
+  "verdict": "own",
+  "about": "OpenGL Shading Language"
+ },
+ "AWK": {
+  "title": "AWK",
+  "verdict": "own",
+  "about": "AWK text-processing language"
+ },
+ "CMake": {
+  "title": "CMake",
+  "verdict": "own",
+  "about": "CMake build system tool"
+ },
+ "XPath": {
+  "title": "XPath",
+  "verdict": "own",
+  "about": "XPath XML query language"
+ },
+ "PlantUML": {
+  "title": "PlantUML",
+  "verdict": "own",
+  "about": "PlantUML diagramming tool"
+ },
+ "Verilog": {
+  "title": "Verilog",
+  "verdict": "own",
+  "about": "Verilog hardware description language"
+ },
+ "VHDL": {
+  "title": "VHDL",
+  "verdict": "own",
+  "about": "VHDL hardware description language"
+ },
+ "reStructuredText": {
+  "title": "ReStructuredText",
+  "verdict": "own",
+  "about": "reStructuredText markup language"
+ },
+ "Org mode": {
+  "title": "Org-mode",
+  "verdict": "own",
+  "about": "Org mode Emacs markup and tool"
+ },
+ "XSLT": {
+  "title": "XSLT",
+  "verdict": "own",
+  "about": "XSLT transformation language"
+ },
+ "AppleScript": {
+  "title": "AppleScript",
+  "verdict": "own",
+  "about": "AppleScript scripting language"
+ },
+ "Yacc": {
+  "title": "Yacc",
+  "verdict": "own",
+  "about": "Yacc parser generator"
+ },
+ "SPARQL": {
+  "title": "SPARQL",
+  "verdict": "own",
+  "about": "SPARQL RDF query language"
+ },
+ "Business Process Model and Notation": {
+  "title": "Business_Process_Model_and_Notation",
+  "verdict": "own",
+  "about": "BPMN business process notation"
+ },
+ "SystemVerilog": {
+  "title": "SystemVerilog",
+  "verdict": "own",
+  "about": "SystemVerilog hardware description language"
+ },
+ "SPICE": {
+  "title": "SPICE",
+  "verdict": "own",
+  "about": "SPICE circuit simulator"
+ },
+ "Wolfram Language": {
+  "title": "Wolfram_Language",
+  "verdict": "own",
+  "about": "Wolfram Language"
+ },
+ "LaTeX": {
+  "title": "LaTeX",
+  "verdict": "own",
+  "about": "LaTeX typesetting system"
+ },
+ "sed": {
+  "title": "Sed",
+  "verdict": "own",
+  "about": "sed stream editor"
+ },
+ "PostScript": {
+  "title": "PostScript",
+  "verdict": "own",
+  "about": "PostScript page description language"
+ },
+ "TeX": {
+  "title": "TeX",
+  "verdict": "own",
+  "about": "TeX typesetting system"
+ },
+ "OpenSCAD": {
+  "title": "OpenSCAD",
+  "verdict": "own",
+  "about": "OpenSCAD 3D modelling language"
+ },
+ "Datalog": {
+  "title": "Datalog",
+  "verdict": "own",
+  "about": "Datalog logic query language"
+ },
+ "Standard Generalized Markup Language": {
+  "title": "Standard_Generalized_Markup_Language",
+  "verdict": "own",
+  "about": "SGML markup language standard"
+ },
+ "G-code": {
+  "title": "G-code",
+  "verdict": "own",
+  "about": "G-code CNC programming language"
+ },
+ "Tcl": {
+  "title": "Tcl_(programming_language)",
+  "verdict": "own",
+  "about": "Tcl scripting language"
+ },
+ "TLA+": {
+  "title": "TLA+",
+  "verdict": "own",
+  "about": "TLA+ formal specification language"
+ },
+ "Z notation": {
+  "title": "Z_notation",
+  "verdict": "own",
+  "about": "Z formal specification notation"
+ },
+ "EBNF": {
+  "title": "Extended_Backus–Naur_form",
+  "verdict": "own",
+  "about": "Extended Backus–Naur form metasyntax notation"
+ },
+ "QML": {
+  "title": "QML",
+  "verdict": "own",
+  "about": "QML Qt UI language"
+ },
+ "DOT": {
+  "title": "DOT_(graph_description_language)",
+  "verdict": "own",
+  "about": "DOT graph description language"
+ },
+ "ABC notation": {
+  "title": "ABC_notation",
+  "verdict": "own",
+  "about": "ABC notation, a text-based music notation language"
+ },
+ "Attempto Controlled English": {
+  "title": "Attempto_Controlled_English",
+  "verdict": "own",
+  "about": "Attempto Controlled English, a controlled natural language"
+ },
+ "Typst": {
+  "title": "Typst",
+  "verdict": "own",
+  "about": "Typst, a markup-based typesetting system and language"
+ },
+ "Mermaid": {
+  "title": "Mermaid",
+  "verdict": "namesake",
+  "about": "Mythical half-human half-fish creature"
+ },
+ "Gherkin": {
+  "title": "Cucumber_(software)",
+  "verdict": "parent",
+  "about": "Cucumber testing tool that uses Gherkin syntax"
+ },
+ "Puppet": {
+  "title": "Puppet_(software)",
+  "verdict": "parent",
+  "about": "Puppet configuration management software and company"
+ },
+ "Ansible": {
+  "title": "Ansible_(software)",
+  "verdict": "parent",
+  "about": "Ansible automation software; playbooks are its language"
+ },
+ "Make": {
+  "title": "Make_(software)",
+  "verdict": "parent",
+  "about": "Make build automation tool"
+ },
+ "MediaWiki": {
+  "title": "Wiki",
+  "verdict": "namesake",
+  "about": "Wikis in general, the concept"
+ },
+ "HCL": {
+  "title": "Terraform_(software)",
+  "verdict": "parent",
+  "about": "Terraform infrastructure-as-code software; HCL is its language"
+ },
+ "Stata": {
+  "title": "Stata",
+  "verdict": "parent",
+  "about": "Stata statistical software package"
+ },
+ "Ninja": {
+  "title": "Ninja",
+  "verdict": "namesake",
+  "about": "Japanese covert warriors"
+ },
+ "SAS language": {
+  "title": "SAS_(software)",
+  "verdict": "parent",
+  "about": "SAS software suite, which includes the SAS language"
+ },
+ "GDScript": {
+  "title": "Godot_(game_engine)",
+  "verdict": "parent",
+  "about": "Godot game engine, which uses GDScript"
+ },
+ "Maple": {
+  "title": "Maple_(software)",
+  "verdict": "parent",
+  "about": "Maple computer algebra software and its language"
+ },
+ "Meson": {
+  "title": "Meson",
+  "verdict": "namesake",
+  "about": "Subatomic hadron particles called mesons"
+ },
+ "Soufflé": {
+  "title": "Soufflé",
+  "verdict": "namesake",
+  "about": "French baked egg dessert"
+ },
+ "Natural": {
+  "title": "Nature",
+  "verdict": "namesake",
+  "about": "Nature, the natural environment concept"
+ }
+}

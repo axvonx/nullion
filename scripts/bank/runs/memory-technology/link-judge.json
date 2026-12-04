@@ -1,0 +1,147 @@
+{
+ "DRAM": {
+  "title": "Dynamic_random-access_memory",
+  "verdict": "own",
+  "about": "Dynamic random-access memory technology"
+ },
+ "RAM": {
+  "title": "Random-access_memory",
+  "verdict": "own",
+  "about": "Random-access memory, general computer memory type"
+ },
+ "hard disk drive": {
+  "title": "Hard_disk_drive",
+  "verdict": "own",
+  "about": "Hard disk drive storage device"
+ },
+ "read-only memory": {
+  "title": "Read-only_memory",
+  "verdict": "own",
+  "about": "Read-only memory, non-volatile computer memory"
+ },
+ "DDR": {
+  "title": "DDR_SDRAM",
+  "verdict": "own",
+  "about": "DDR SDRAM, double data rate memory"
+ },
+ "DDR5": {
+  "title": "DDR5_SDRAM",
+  "verdict": "own",
+  "about": "DDR5 SDRAM memory generation"
+ },
+ "cache memory": {
+  "title": "CPU_cache",
+  "verdict": "own",
+  "about": "CPU cache, fast processor memory"
+ },
+ "SRAM": {
+  "title": "Static_random-access_memory",
+  "verdict": "own",
+  "about": "Static random-access memory"
+ },
+ "SDRAM": {
+  "title": "Synchronous_dynamic_random-access_memory",
+  "verdict": "own",
+  "about": "Synchronous dynamic random-access memory"
+ },
+ "GDDR": {
+  "title": "GDDR_SDRAM",
+  "verdict": "own",
+  "about": "GDDR SDRAM graphics memory"
+ },
+ "EPROM": {
+  "title": "EPROM",
+  "verdict": "own",
+  "about": "EPROM erasable programmable read-only memory"
+ },
+ "EEPROM": {
+  "title": "EEPROM",
+  "verdict": "own",
+  "about": "EEPROM electrically erasable programmable memory"
+ },
+ "solid-state drive": {
+  "title": "Solid-state_drive",
+  "verdict": "own",
+  "about": "Solid-state drive storage device"
+ },
+ "magnetic tape": {
+  "title": "Magnetic_tape",
+  "verdict": "own",
+  "about": "Magnetic tape storage medium"
+ },
+ "floppy disk": {
+  "title": "Floppy_disk",
+  "verdict": "own",
+  "about": "Floppy disk storage medium"
+ },
+ "CD-ROM": {
+  "title": "CD-ROM",
+  "verdict": "own",
+  "about": "CD-ROM optical storage medium"
+ },
+ "DVD": {
+  "title": "DVD",
+  "verdict": "own",
+  "about": "DVD optical disc format"
+ },
+ "SD card": {
+  "title": "SD_card",
+  "verdict": "own",
+  "about": "SD card flash memory format"
+ },
+ "USB flash drive": {
+  "title": "USB_flash_drive",
+  "verdict": "own",
+  "about": "USB flash drive storage device"
+ },
+ "DDR4": {
+  "title": "DDR4_SDRAM",
+  "verdict": "own",
+  "about": "DDR4 SDRAM memory generation"
+ },
+ "ECC memory": {
+  "title": "ECC_memory",
+  "verdict": "own",
+  "about": "ECC memory with error correction"
+ },
+ "LPDDR": {
+  "title": "LPDDR",
+  "verdict": "own",
+  "about": "LPDDR low-power DDR memory"
+ },
+ "High Bandwidth Memory": {
+  "title": "High_Bandwidth_Memory",
+  "verdict": "own",
+  "about": "High Bandwidth Memory stacked DRAM"
+ },
+ "CompactFlash": {
+  "title": "CompactFlash",
+  "verdict": "own",
+  "about": "CompactFlash memory card format"
+ },
+ "core memory": {
+  "title": "Magnetic-core_memory",
+  "verdict": "own",
+  "about": "Magnetic-core memory"
+ },
+ "3D XPoint": {
+  "title": "3D_XPoint",
+  "verdict": "own",
+  "about": "3D XPoint non-volatile memory, Intel Optane"
+ },
+ "MRAM": {
+  "title": "Magnetoresistive_RAM",
+  "verdict": "own",
+  "about": "Magnetoresistive RAM"
+ },
+ "FRAM": {
+  "title": "Ferroelectric_RAM",
+  "verdict": "own",
+  "about": "Ferroelectric RAM"
+ },
+ "ReRAM": {
+  "title": "Resistive_random-access_memory",
+  "verdict": "own",
+  "about": "Resistive random-access memory"
+ }
+}

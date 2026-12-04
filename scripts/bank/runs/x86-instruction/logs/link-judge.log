@@ -1,0 +1,9 @@
+--- sonnet call, 2s, exit 0, prompt 1538 chars, stdout 310 chars
+{"1": {"verdict": "own", "about": "x86 INT interrupt instruction"},
+"2": {"verdict": "own", "about": "NOP no-operation instruction"},
+"3": {"verdict": "parent", "about": "system calls in general, not the instruction"},
+"4": {"verdict": "parent", "about": "AVX instruction set extension containing VZEROUPPER"}}
+stderr: usage: 1973 in, 133 out
+--- sonnet call, 2s, exit 0, prompt 1566 chars, stdout 193 chars
+{"1": {"verdict": "namesake", "about": "OS-level system calls, not the x86 SYSCALL instruction"}, "2": {"verdict": "parent", "about": "AVX SIMD extension that includes VZEROUPPER instruction"}}
+stderr: usage: 1950 in, 89 out

@@ -1,0 +1,97 @@
+{
+ "HTML": {
+  "title": "HTML",
+  "verdict": "own",
+  "about": "Hypertext Markup Language, the web page markup language"
+ },
+ "XML": {
+  "title": "XML",
+  "verdict": "own",
+  "about": "Extensible Markup Language, a general markup language"
+ },
+ "Markdown": {
+  "title": "Markdown",
+  "verdict": "own",
+  "about": "Markdown lightweight markup language"
+ },
+ "LaTeX": {
+  "title": "LaTeX",
+  "verdict": "own",
+  "about": "LaTeX document preparation system and markup language"
+ },
+ "TeX": {
+  "title": "TeX",
+  "verdict": "own",
+  "about": "TeX typesetting system by Donald Knuth"
+ },
+ "reStructuredText": {
+  "title": "ReStructuredText",
+  "verdict": "own",
+  "about": "reStructuredText lightweight markup language"
+ },
+ "Typst": {
+  "title": "Typst",
+  "verdict": "own",
+  "about": "Typst typesetting system and markup language"
+ },
+ "RTF": {
+  "title": "Rich_Text_Format",
+  "verdict": "own",
+  "about": "Rich Text Format document file format"
+ },
+ "RSS": {
+  "title": "RSS",
+  "verdict": "own",
+  "about": "RSS web feed format"
+ },
+ "SVG": {
+  "title": "SVG",
+  "verdict": "own",
+  "about": "Scalable Vector Graphics XML image format"
+ },
+ "Org-mode": {
+  "title": "Org-mode",
+  "verdict": "own",
+  "about": "Org-mode Emacs mode and its markup"
+ },
+ "OOXML": {
+  "title": "Office_Open_XML",
+  "verdict": "own",
+  "about": "Office Open XML document formats"
+ },
+ "OpenDocument": {
+  "title": "OpenDocument",
+  "verdict": "own",
+  "about": "OpenDocument office document format"
+ },
+ "Atom": {
+  "title": "Atom_(web_standard)",
+  "verdict": "own",
+  "about": "Atom web syndication format"
+ },
+ "KML": {
+  "title": "Keyhole_Markup_Language",
+  "verdict": "own",
+  "about": "Keyhole Markup Language for geographic data"
+ },
+ "MediaWiki": {
+  "title": "MediaWiki",
+  "verdict": "parent",
+  "about": "wiki software that uses wikitext markup"
+ },
+ "DokuWiki": {
+  "title": "DokuWiki",
+  "verdict": "parent",
+  "about": "wiki software; not the markup language itself"
+ },
+ "wikitext": {
+  "title": "Wiki",
+  "verdict": "parent",
+  "about": "wikis in general, website type"
+ },
+ "Muse": {
+  "title": "Muses",
+  "verdict": "namesake",
+  "about": "Greek mythology goddesses of arts and knowledge"
+ }
+}

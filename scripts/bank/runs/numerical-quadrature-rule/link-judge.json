@@ -1,0 +1,17 @@
+{
+ "trapezoidal rule": {
+  "title": "Trapezoidal_rule",
+  "verdict": "own",
+  "about": "Trapezoidal rule for numerical integration"
+ },
+ "Midpoint rule": {
+  "title": "Riemann_sum",
+  "verdict": "parent",
+  "about": "Riemann sums, of which midpoint rule is a variant"
+ },
+ "Sobol' sequence": {
+  "title": "Sobol_sequence",
+  "verdict": "own",
+  "about": "Sobol low-discrepancy sequences, also called LPτ sequences"
+ }
+}

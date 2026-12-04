@@ -1,0 +1,17 @@
+{
+ "optimistic lock": {
+  "title": "Optimistic_concurrency_control",
+  "verdict": "own",
+  "about": "Optimistic concurrency control, a non-locking concurrency method"
+ },
+ "global interpreter lock": {
+  "title": "Global_interpreter_lock",
+  "verdict": "own",
+  "about": "Global interpreter lock mutex in interpreters like CPython"
+ },
+ "pessimistic lock": {
+  "title": "Lock_(computer_science)",
+  "verdict": "parent",
+  "about": "Synchronization locks in concurrent programming, including variants"
+ }
+}

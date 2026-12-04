@@ -1,0 +1,107 @@
+{
+ "KISS": {
+  "title": "KISS_principle",
+  "verdict": "own",
+  "about": "KISS design principle favoring simplicity"
+ },
+ "DRY": {
+  "title": "Don't_repeat_yourself",
+  "verdict": "own",
+  "about": "DRY principle: avoid duplicating knowledge in code"
+ },
+ "Separation of concerns": {
+  "title": "Separation_of_concerns",
+  "verdict": "own",
+  "about": "Separation of concerns design principle"
+ },
+ "SOLID": {
+  "title": "SOLID",
+  "verdict": "own",
+  "about": "SOLID five object-oriented design principles"
+ },
+ "Form follows function": {
+  "title": "Form_follows_function",
+  "verdict": "own",
+  "about": "Design maxim: form follows function"
+ },
+ "Occam's razor": {
+  "title": "Occam's_razor",
+  "verdict": "own",
+  "about": "Occam's razor, preferring simpler explanations"
+ },
+ "Law of Demeter": {
+  "title": "Law_of_Demeter",
+  "verdict": "own",
+  "about": "Law of Demeter, principle of least knowledge"
+ },
+ "Liskov substitution principle": {
+  "title": "Liskov_substitution_principle",
+  "verdict": "own",
+  "about": "Liskov substitution principle for subtypes"
+ },
+ "Principle of least privilege": {
+  "title": "Principle_of_least_privilege",
+  "verdict": "own",
+  "about": "Principle of least privilege in security"
+ },
+ "Single source of truth": {
+  "title": "Single_source_of_truth",
+  "verdict": "own",
+  "about": "Single source of truth in data management"
+ },
+ "Dependency inversion principle": {
+  "title": "Dependency_inversion_principle",
+  "verdict": "own",
+  "about": "Dependency inversion principle in software design"
+ },
+ "Postel's law": {
+  "title": "Robustness_principle",
+  "verdict": "own",
+  "about": "Robustness principle, Postel's law"
+ },
+ "YAGNI": {
+  "title": "You_aren't_gonna_need_it",
+  "verdict": "own",
+  "about": "YAGNI: don't build unneeded features"
+ },
+ "Defence in depth": {
+  "title": "Defense_in_depth_(computing)",
+  "verdict": "own",
+  "about": "Defense in depth layered security strategy"
+ },
+ "Principle of least astonishment": {
+  "title": "Principle_of_least_astonishment",
+  "verdict": "own",
+  "about": "Principle of least astonishment in design"
+ },
+ "End-to-end principle": {
+  "title": "End-to-end_principle",
+  "verdict": "own",
+  "about": "End-to-end principle in network design"
+ },
+ "Conway's law": {
+  "title": "Conway's_law",
+  "verdict": "own",
+  "about": "Conway's law: systems mirror organization structure"
+ },
+ "Amdahl's law": {
+  "title": "Amdahl's_law",
+  "verdict": "own",
+  "about": "Amdahl's law on parallel speedup limits"
+ },
+ "Kerckhoffs's principle": {
+  "title": "Kerckhoffs's_principle",
+  "verdict": "own",
+  "about": "Kerckhoffs's principle: security despite public system design"
+ },
+ "Brooks's law": {
+  "title": "Brooks's_law",
+  "verdict": "own",
+  "about": "Brooks's law: adding people delays late projects"
+ },
+ "Composition over inheritance": {
+  "title": "Composition_over_inheritance",
+  "verdict": "own",
+  "about": "Composition over inheritance design principle"
+ }
+}

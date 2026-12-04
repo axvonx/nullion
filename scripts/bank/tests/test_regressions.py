@@ -1102,6 +1102,57 @@ class NotThisArticle(unittest.TestCase):
             self.assertEqual(sorted(set(per) - names), [], f"{cid}: not-this-article.json names answers the bank does not have")
 
 
+class LinkJudge(unittest.TestCase):
+    """link-judge.py: which counted articles are not the answer's own, and putting them on not-this-article.json."""
+
+    def test_verdicts_are_keyed_by_number_cached_per_article_and_asked_again_when_it_changes(self):
+        LJ = load("link_judge_t", "scripts/bank/link-judge.py")
+        asked = []
+
+        def call(model, text, validate, log):
+            asked.append(text)
+            return validate({"1": {"verdict": "parent", "about": "the studio"}})
+
+        items = [{"name": "EGO", "aliases": [], "title": "Codemasters"}]
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(LJ, "HERE", pathlib.Path(t)), \
+                mock.patch.object(LJ.llm, "call", call), mock.patch.object(LJ, "categories_of", lambda title: ["video game companies"]), \
+                contextlib.redirect_stdout(io.StringIO()):
+            want = {"EGO": {"title": "Codemasters", "verdict": "parent", "about": "the studio"}}
+            self.assertEqual(LJ.judge("x", "Name a game engine", items), want)
+            self.assertEqual(LJ.judge("x", "Name a game engine", items), want)
+            self.assertEqual(len(asked), 1)  # the second time from the cache
+            self.assertIn("1 | EGO | - | Codemasters | video game companies", asked[0])
+            LJ.judge("x", "Name a game engine", [{"name": "EGO", "aliases": [], "title": "EGO_(game_engine)"}])
+            self.assertEqual(len(asked), 2)  # another article: asked again
+            with mock.patch.object(LJ.llm, "call", lambda model, text, validate, log: validate({"1": {"verdict": "maybe", "about": "x"}})):
+                with self.assertRaisesRegex(ValueError, "verdict"):
+                    LJ.judge("x", "Name a game engine", [{"name": "Jade", "aliases": [], "title": "Ubisoft_Montpellier"}])
+
+    def test_a_parent_with_the_answers_own_name_still_counts(self):
+        LJ = load("link_judge_s", "scripts/bank/link-judge.py")
+        self.assertTrue(LJ.same_name("Go", ["gc"], "Go_(programming_language)"))  # the compiler: people know "Go"
+        self.assertTrue(LJ.same_name("SAS Language", ["SAS"], "SAS_(software)"))
+        self.assertFalse(LJ.same_name("EGO", ["EGO engine"], "Codemasters"))
+        self.assertFalse(LJ.same_name("sshd", [], "OpenSSH"))
+
+    def test_block_lists_the_pair_and_removes_only_that_link(self):
+        LJ = load("link_judge_b", "scripts/bank/link-judge.py")
+        with tempfile.TemporaryDirectory() as t:
+            root = pathlib.Path(t)
+            (root / "bank" / "links").mkdir(parents=True)
+            links = root / "bank" / "links" / "x.json"
+            links.write_text(json.dumps({"prompt": None, "answers": {
+                "EGO": "https://en.wikipedia.org/wiki/Codemasters", "Jade": "https://en.wikipedia.org/wiki/Jade_(game_engine)"}}, indent=1) + "\n")
+            deny = root / "not-this-article.json"
+            deny.write_text("{}\n")
+            with mock.patch.object(LJ, "REPO", root), mock.patch.object(LJ.pipeline, "NOT_ARTICLES", deny), \
+                    mock.patch.object(LJ.bankedit, "RUNS", root / "runs"):
+                removed = LJ.block([("x", "EGO", "Codemasters"), ("x", "Jade", "Ubisoft_Montpellier"), ("x", "EGO", "Codemasters")])
+            self.assertEqual(removed, 1)
+            self.assertEqual(json.loads(links.read_text())["answers"], {"Jade": "https://en.wikipedia.org/wiki/Jade_(game_engine)"})
+            self.assertEqual(json.loads(deny.read_text()), {"x": {"EGO": ["Codemasters"], "Jade": ["Ubisoft_Montpellier"]}})
+
+
 class Recency(unittest.TestCase):
     """recency.py's rule (owner, 2026-12-03) and score.py's one-tier lift. The counts are real ones from the pilot."""
 

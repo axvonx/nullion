@@ -1,0 +1,37 @@
+{
+ "P": {
+  "title": "P_(complexity)",
+  "verdict": "own",
+  "about": "complexity class P, polynomial-time decidable problems"
+ },
+ "NP": {
+  "title": "NP_(complexity)",
+  "verdict": "own",
+  "about": "complexity class NP, nondeterministic polynomial time"
+ },
+ "PSPACE": {
+  "title": "PSPACE",
+  "verdict": "own",
+  "about": "complexity class PSPACE, polynomial space decision problems"
+ },
+ "EXP": {
+  "title": "EXPTIME",
+  "verdict": "own",
+  "about": "complexity class EXPTIME, exponential time decision problems"
+ },
+ "RL": {
+  "title": "RL_(complexity)",
+  "verdict": "own",
+  "about": "complexity class RL, randomized logarithmic space"
+ },
+ "BQP": {
+  "title": "BQP",
+  "verdict": "own",
+  "about": "complexity class BQP, bounded-error quantum polynomial time"
+ },
+ "AH": {
+  "title": "Arithmetical_hierarchy",
+  "verdict": "own",
+  "about": "The arithmetical hierarchy of formulas in computability theory"
+ }
+}

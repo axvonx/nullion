@@ -1,0 +1,12 @@
+{
+ "branch-misses": {
+  "title": "Branch_predictor",
+  "verdict": "parent",
+  "about": "Hardware branch prediction, whose misses the event counts"
+ },
+ "context-switches": {
+  "title": "Context_switch",
+  "verdict": "own",
+  "about": "Operating system process context switching"
+ }
+}

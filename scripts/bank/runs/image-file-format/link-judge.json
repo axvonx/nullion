@@ -1,0 +1,82 @@
+{
+ "PNG": {
+  "title": "PNG",
+  "verdict": "own",
+  "about": "PNG raster image format"
+ },
+ "JPEG": {
+  "title": "JPEG",
+  "verdict": "own",
+  "about": "JPEG lossy image compression standard and format"
+ },
+ "GIF": {
+  "title": "GIF",
+  "verdict": "own",
+  "about": "GIF image format"
+ },
+ "SVG": {
+  "title": "SVG",
+  "verdict": "own",
+  "about": "SVG vector image format"
+ },
+ "WebP": {
+  "title": "WebP",
+  "verdict": "own",
+  "about": "WebP image format by Google"
+ },
+ "HEIC": {
+  "title": "High_Efficiency_Image_File_Format",
+  "verdict": "own",
+  "about": "HEIF image container format, including HEIC"
+ },
+ "ICO": {
+  "title": "ICO_(file_format)",
+  "verdict": "own",
+  "about": "ICO icon file format"
+ },
+ "BMP": {
+  "title": "BMP_file_format",
+  "verdict": "own",
+  "about": "BMP bitmap image file format"
+ },
+ "TIFF": {
+  "title": "TIFF",
+  "verdict": "own",
+  "about": "TIFF image file format"
+ },
+ "EPS": {
+  "title": "Encapsulated_PostScript",
+  "verdict": "own",
+  "about": "Encapsulated PostScript graphics file format"
+ },
+ "TGA": {
+  "title": "Truevision_TGA",
+  "verdict": "own",
+  "about": "Truevision TGA raster image format"
+ },
+ "JPEG 2000": {
+  "title": "JPEG_2000",
+  "verdict": "own",
+  "about": "JPEG 2000 image compression standard"
+ },
+ "AVIF": {
+  "title": "AVIF",
+  "verdict": "own",
+  "about": "AVIF image format based on AV1"
+ },
+ "JPEG XL": {
+  "title": "JPEG_XL",
+  "verdict": "own",
+  "about": "JPEG XL image format"
+ },
+ "Sixel": {
+  "title": "Sixel",
+  "verdict": "own",
+  "about": "Sixel bitmap graphics format for terminals"
+ },
+ "APNG": {
+  "title": "APNG",
+  "verdict": "own",
+  "about": "APNG animated PNG extension format"
+ }
+}

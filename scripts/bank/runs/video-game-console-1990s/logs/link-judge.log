@@ -1,0 +1,26 @@
+--- sonnet call, 4s, exit 0, prompt 5240 chars, stdout 1391 chars
+{"1": {"verdict": "own", "about": "Nintendo 64 home video game console"},
+"2": {"verdict": "own", "about": "Super Nintendo Entertainment System console"},
+"3": {"verdict": "own", "about": "Sony PlayStation original console"},
+"4": {"verdict": "own", "about": "Sega Saturn home console"},
+"5": {"verdict": "own", "about": "Game Boy Color handheld console"},
+"6": {"verdict": "own", "about": "Sega Dreamcast home console"},
+"7": {"verdict": "own", "about": "Sega Game Gear handheld console"},
+"8": {"verdict": "own", "about": "Nintendo Virtual Boy console"},
+"9": {"verdict": "parent", "about": "TurboGrafx-16 console family, includes TurboDuo"},
+"10": {"verdict": "own", "about": "Apple Pippin, Bandai's multimedia game platform"},
+"11": {"verdict": "own", "about": "Bandai WonderSwan handheld console"},
+"12": {"verdict": "own", "about": "Atari Jaguar home console"},
+"13": {"verdict": "own", "about": "TurboExpress handheld TurboGrafx-16 console"},
+"14": {"verdict": "parent", "about": "FM Towns computer line; Marty was its console"},
+"15": {"verdict": "own", "about": "Tiger Game.com handheld console"},
+"16": {"verdict": "own", "about": "Sega Pico educational console"},
+"17": {"verdict": "parent", "about": "Neo Geo Pocket handheld; Color is its successor"},
+"18": {"verdict": "own", "about": "NEC PC-FX home console"},
+"19": {"verdict": "own", "about": "Commodore Amiga CD32 console"}}
+stderr: usage: 3445 in, 623 out
+--- sonnet call, 2s, exit 0, prompt 1965 chars, stdout 285 chars
+{"1": {"verdict": "parent", "about": "TurboGrafx-16 console, which TurboDuo is a variant of"},
+"2": {"verdict": "parent", "about": "FM Towns computer line; Marty was its console variant"},
+"3": {"verdict": "own", "about": "SNK's Neo Geo Pocket handheld console and its Color version"}}
+stderr: usage: 2134 in, 126 out

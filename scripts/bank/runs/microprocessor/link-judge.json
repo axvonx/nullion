@@ -1,0 +1,152 @@
+{
+ "8086": {
+  "title": "Intel_8086",
+  "verdict": "own",
+  "about": "Intel 8086 16-bit microprocessor"
+ },
+ "80386": {
+  "title": "I386",
+  "verdict": "own",
+  "about": "Intel 80386 32-bit microprocessor"
+ },
+ "Z80": {
+  "title": "Zilog_Z80",
+  "verdict": "own",
+  "about": "Zilog Z80 8-bit microprocessor"
+ },
+ "8085": {
+  "title": "Intel_8085",
+  "verdict": "own",
+  "about": "Intel 8085 8-bit microprocessor"
+ },
+ "ARM7": {
+  "title": "ARM7",
+  "verdict": "own",
+  "about": "ARM7 processor family, including ARM7TDMI"
+ },
+ "8080": {
+  "title": "Intel_8080",
+  "verdict": "own",
+  "about": "Intel 8080 8-bit microprocessor"
+ },
+ "8088": {
+  "title": "Intel_8088",
+  "verdict": "own",
+  "about": "Intel 8088 16-bit microprocessor"
+ },
+ "80286": {
+  "title": "Intel_80286",
+  "verdict": "own",
+  "about": "Intel 80286 16-bit microprocessor"
+ },
+ "80486": {
+  "title": "I486",
+  "verdict": "own",
+  "about": "Intel 80486 32-bit microprocessor"
+ },
+ "Itanium": {
+  "title": "Itanium",
+  "verdict": "own",
+  "about": "Intel/HP Itanium 64-bit processor architecture"
+ },
+ "Skylake": {
+  "title": "Skylake_(microarchitecture)",
+  "verdict": "own",
+  "about": "Intel Skylake microarchitecture"
+ },
+ "Haswell": {
+  "title": "Haswell_(microarchitecture)",
+  "verdict": "own",
+  "about": "Intel Haswell microarchitecture"
+ },
+ "6502": {
+  "title": "MOS_Technology_6502",
+  "verdict": "own",
+  "about": "MOS Technology 6502 8-bit microprocessor"
+ },
+ "Zen": {
+  "title": "Zen_(microarchitecture)",
+  "verdict": "own",
+  "about": "AMD Zen microarchitecture"
+ },
+ "4004": {
+  "title": "Intel_4004",
+  "verdict": "own",
+  "about": "Intel 4004 4-bit microprocessor"
+ },
+ "68000": {
+  "title": "Motorola_68000",
+  "verdict": "own",
+  "about": "Motorola 68000 microprocessor"
+ },
+ "Sandy Bridge": {
+  "title": "Sandy_Bridge",
+  "verdict": "own",
+  "about": "Intel Sandy Bridge microarchitecture"
+ },
+ "Bulldozer": {
+  "title": "Bulldozer_(microarchitecture)",
+  "verdict": "own",
+  "about": "AMD Bulldozer microarchitecture"
+ },
+ "Golden Cove": {
+  "title": "Golden_Cove",
+  "verdict": "own",
+  "about": "Intel Golden Cove microarchitecture"
+ },
+ "65816": {
+  "title": "WDC_65C816",
+  "verdict": "own",
+  "about": "WDC 65C816 16-bit microprocessor"
+ },
+ "68040": {
+  "title": "Motorola_68040",
+  "verdict": "own",
+  "about": "Motorola 68040 microprocessor"
+ },
+ "Cortex-A53": {
+  "title": "ARM_Cortex-A53",
+  "verdict": "own",
+  "about": "ARM Cortex-A53 processor core"
+ },
+ "6809": {
+  "title": "Motorola_6809",
+  "verdict": "own",
+  "about": "Motorola 6809 microprocessor"
+ },
+ "8008": {
+  "title": "Intel_8008",
+  "verdict": "own",
+  "about": "Intel 8008 8-bit microprocessor"
+ },
+ "6800": {
+  "title": "Motorola_6800",
+  "verdict": "own",
+  "about": "Motorola 6800 8-bit microprocessor"
+ },
+ "Motorola 68020": {
+  "title": "Motorola_68020",
+  "verdict": "own",
+  "about": "Motorola 68020 microprocessor"
+ },
+ "Ricoh 2A03": {
+  "title": "Ricoh_2A03",
+  "verdict": "own",
+  "about": "Ricoh 2A03 NES processor chip"
+ },
+ "Cortex-M3": {
+  "title": "ARM_Cortex-M",
+  "verdict": "parent",
+  "about": "ARM Cortex-M family of microcontroller cores"
+ },
+ "Stanford MIPS": {
+  "title": "MIPS_architecture",
+  "verdict": "parent",
+  "about": "MIPS instruction set architecture family"
+ },
+ "Xtensa": {
+  "title": "Tensilica",
+  "verdict": "parent",
+  "about": "Tensilica, company that made Xtensa"
+ }
+}
