@@ -59,6 +59,7 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - NDepend (auto)
 - ast-grep (auto)
 - GCC -fanalyzer (auto)
+- Snyk Code (auto)
 
 ## Race condition
 - checkmake (auto)
@@ -74,6 +75,7 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - Coccinelle (auto)
 - Splint (auto)
 - kondo | clj-kondo (auto)
+- pycodestyle (auto)
 
 ## Heisenbug
 - Astrée | Astree (auto)
@@ -123,11 +125,7 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - Chord (auto)
 - Sparse (auto)
 - Clippy (auto)
+- SPARK (auto)
 
 ## Bit Flip
 - Fluctuat
-
-## Inbox
-- pycodestyle (suggested: race)
-- Snyk Code (suggested: leak)
-- SPARK (suggested: heisenbug)

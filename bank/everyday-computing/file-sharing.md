@@ -32,6 +32,7 @@ id: file-sharing · domain: everyday-computing · status: approved
 - Vuze | Azureus (auto)
 - Soulseek | Soulseek client (auto)
 - ZeroNet (auto)
+- FrostWire (auto)
 
 ## Race condition
 - Perfect Dark | Perfect Dark (P2P) (auto)
@@ -39,6 +40,7 @@ id: file-sharing · domain: everyday-computing · status: approved
 - Warpinator (auto)
 - NitroShare (auto)
 - Mojo Nation (auto)
+- Nicotine+ (auto)
 
 ## Heisenbug
 - GnucDNA (auto)
@@ -60,7 +62,7 @@ id: file-sharing · domain: everyday-computing · status: approved
 - iMesh (auto)
 - Phex (auto)
 - Hotline | Hotline Communications | Hotline Connect | Hotline Server (auto)
-- Direct Connect | Direct Connect (protocol) (auto)
+- Direct Connect | Direct Connect (protocol) | FlylinkDC++ (auto)
 - FastTrack | FastTrack network (auto)
 - Morpheus | Morpheus client | Morpheus P2P (auto)
 - OpenNap (auto)
@@ -91,6 +93,3 @@ id: file-sharing · domain: everyday-computing · status: approved
 ## Inbox
 - Swarmcast (suggested: heisenbug)
 - Mainline DHT (suggested: race)
-- FlylinkDC++ (suggested: race)
-- FrostWire (suggested: leak)
-- Nicotine+ (suggested: race)

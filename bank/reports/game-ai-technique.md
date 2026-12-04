@@ -146,3 +146,14 @@ Bit Flip:
 | links | done | 24 |
 | precision | done | 30 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:10 UTC (Sonnet; precision check 3/4; flagged (stayed in the Inbox): OpenAI Gym (Gym is a toolkit product, and the scope excludes tools as products; only named features count, and the scope's 'Gym-style environments' is not this name. Also, no source line names it. If it were a member, heisenbug would be far too deep for a tool many RL practitioners know.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): wander behaviour, AlphaZero, MuZero.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/game-ai-technique.md: 0.
+- Left for you in the Inbox: 22 (21 unsure, 1 titles to name, 0 clash with a tiered name).

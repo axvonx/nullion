@@ -142,6 +142,7 @@ id: software-license · domain: languages-tools · status: approved
 - Deutsche Freie Software Lizenz (auto)
 - DEC 3-Clause License | DEC-3-Clause (auto)
 - SQLite Blessing (auto)
+- Commons Clause (auto)
 
 ## Heisenbug
 - CATOSL | CATOSL-1.1 | Computer Associates Trusted Open Source License (auto)
@@ -535,4 +536,3 @@ id: software-license · domain: languages-tools · status: approved
 - Creative Commons Attribution-ShareAlike 3.0 IGO (suggested: heisenbug)
 - Creative Commons Share Alike 1.0 Generic (suggested: heisenbug)
 - CERN Open Hardware Licence Version 2 (suggested: race)
-- Commons Clause (suggested: race)

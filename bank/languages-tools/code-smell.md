@@ -119,6 +119,7 @@ id: code-smell · domain: languages-tools · status: approved
 - Lasagna Code (auto)
 - Ravioli Code (auto)
 - Fragile Fixture (auto)
+- Input Kludge (auto)
 
 ## Bit Flip
 - Database-as-IPC
@@ -128,4 +129,3 @@ id: code-smell · domain: languages-tools · status: approved
 - Input Kluge (suggested: heisenbug)
 - Lazy Test (suggested: heisenbug)
 - Indirect Testing (suggested: heisenbug)
-- Input Kludge (suggested: heisenbug)

@@ -187,3 +187,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Socket 771 -> LGA 771.
 - Rejected to design/inbox-rejected/cpu-socket.md: 1.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:07 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): Socket 615 (No source line names it. The only evidence is a Wikipedia title match whose note says it may be a namesake, and I cannot confirm a real Socket 615 CPU socket. Unsure it exists, so false. Heisenbug tier fits an obscure socket if it were real.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cpu-socket.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -19,6 +19,9 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 ## Race condition
 - FISH (auto)
 - ORYX (auto)
+- GEA-1 (auto)
+- GEA-2 (auto)
+- DECT Standard Cipher (auto)
 
 ## Heisenbug
 - SNOW 2.0 (auto)
@@ -103,6 +106,3 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 
 ## Inbox
 - MAG (suggested: heisenbug)
-- GEA-1 (suggested: race)
-- GEA-2 (suggested: race)
-- DECT Standard Cipher (suggested: race)

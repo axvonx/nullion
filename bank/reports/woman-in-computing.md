@@ -138,6 +138,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/woman-in-computing.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-04 05:21 UTC (Sonnet; precision check 8/9; flagged (stayed in the Inbox): Lisa Su (Wikipedia leads with business executive; her electrical engineering is secondary. That classification falls outside the computing-role In rule. Her recognition is also broad, not specialist, so the race tier does not fit.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Betty Holberton, Dorothy Vaughan, Klára Dán von Neumann, Mary Kenneth Keller, Limor Fried, Katie Bouman, Joanna Rutkowska, Regina Barzilay.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/woman-in-computing.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## woman-in-computing
 _Name a woman in computing_
 

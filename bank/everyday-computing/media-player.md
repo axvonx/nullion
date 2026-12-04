@@ -66,6 +66,7 @@ id: media-player · domain: everyday-computing · status: approved
 - Showtime (auto)
 - Timidity++ (auto)
 - FreeAmp (auto)
+- ffplay (auto)
 
 ## Heisenbug
 - moc | Music on Console (auto)
@@ -157,6 +158,3 @@ id: media-player · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - ocp | Open Cubic Player
-
-## Inbox
-- ffplay (suggested: race)

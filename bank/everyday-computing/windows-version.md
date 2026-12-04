@@ -4,7 +4,7 @@ id: windows-version · domain: everyday-computing · status: approved
 
 ## Off-by-one
 - Windows 95 | Win95 (auto)
-- Windows 98 | Win98 (auto)
+- Windows 98 | Win98 | Windows 98 Second Edition (auto)
 - Windows 10 | Win10 (auto)
 - Windows 11 | Win11 (auto)
 - Windows XP | WinXP | Windows Experience (auto)
@@ -16,13 +16,13 @@ id: windows-version · domain: everyday-computing · status: approved
 
 ## Null pointer exception
 - Windows Mobile | WinMo | Windows Smartphone (auto)
-- Windows 3.1 | Win3.1 (auto)
+- Windows 3.1 | Win3.1 | Windows for Workgroups 3.11 | Windows for Workgroups 3.1 (auto)
 - Windows Me | Windows Millennium Edition | WinME (auto)
 - Windows NT 4.0 | NT4 | WinNT4 (auto)
 - Windows 2000 | Win2K | W2K | Win2000 | Windows NT 5.0 (auto)
 - Windows Vista (auto)
 - Windows 3.0 | Windows 3 | Win3 (auto)
-- Windows Server 2003 | Win2003 (auto)
+- Windows Server 2003 | Win2003 | Windows Server 2003 R2 (auto)
 - Windows Server 2008 | Win2008 (auto)
 - Windows Server 2016 | Win2016 (auto)
 - Windows 2.0 | Windows 2 (auto)
@@ -31,6 +31,7 @@ id: windows-version · domain: everyday-computing · status: approved
 - Windows Server 2012 R2 | Win2012 R2 (auto)
 - Windows Server 2022 | Win2022 (auto)
 - Windows Server 2019 | Win2019 (auto)
+- Windows Phone (auto)
 
 ## Memory leak
 - Windows 10 Mobile (auto)
@@ -49,6 +50,7 @@ id: windows-version · domain: everyday-computing · status: approved
 - Windows Mobile 6.1 | WM6.1 (auto)
 - Windows Server 2025 | Win2025 (auto)
 - Windows Home Server | WHS (auto)
+- Windows RT (auto)
 
 ## Race condition
 - Windows 10X (auto)
@@ -66,19 +68,17 @@ id: windows-version · domain: everyday-computing · status: approved
 - Windows Embedded Handheld | WEH (auto)
 - Windows Mobile 2003 | WM2003 (auto)
 - Windows Embedded for Point of Service (auto)
+- Windows Embedded Compact 2013 (auto)
+- Memphis (auto)
+- Vienna (auto)
 
 ## Bit Flip
 - Windows Embedded Automotive
 
 ## Inbox
-- Windows 98 Second Edition (suggested: race)
-- Windows for Workgroups 3.11 (suggested: leak)
 - Windows/386 (suggested: heisenbug)
 - Windows/286 (suggested: heisenbug)
 - Windows 3.2 (suggested: heisenbug)
-- Windows for Workgroups 3.1 (suggested: race)
-- Windows RT (suggested: leak)
-- Windows Server 2003 R2 (suggested: race)
 - Windows NT Server (suggested: race)
 - Windows Storage Server (suggested: heisenbug)
 - Windows IoT (suggested: race)
@@ -86,7 +86,3 @@ id: windows-version · domain: everyday-computing · status: approved
 - Windows CE .NET (suggested: heisenbug)
 - Windows 10 IoT Core (suggested: heisenbug)
 - Windows Embedded Industry (suggested: heisenbug)
-- Windows Embedded Compact 2013 (suggested: heisenbug)
-- Windows Phone (suggested: npe)
-- Memphis (suggested: heisenbug)
-- Vienna (suggested: heisenbug)

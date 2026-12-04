@@ -1,5 +1,6 @@
 {
  "greedy algorithm": "greedy algorithm combinatorial optimization heuristic",
+ "firefly algorithm": "firefly algorithm metaheuristic",
  "hill climbing": "hill climbing optimization algorithm",
  "simulated annealing": "simulated annealing optimization algorithm",
  "tabu search": "tabu search metaheuristic",
@@ -14,6 +15,7 @@
  "ant colony optimization": "ant colony optimization",
  "stochastic hill climbing": "stochastic hill climbing optimization",
  "ant system": "ant system ant colony optimization",
+ "random-restart hill climbing": "random-restart hill climbing optimization heuristic",
  "Kernighan–Lin algorithm": "Kernighan-Lin algorithm graph partitioning heuristic",
  "guided local search": "guided local search metaheuristic",
  "cross-entropy method": "cross-entropy method optimization",
@@ -35,7 +37,6 @@
  "reactive tabu search": "reactive tabu search metaheuristic",
  "scatter search": "scatter search metaheuristic",
  "artificial bee colony": "artificial bee colony optimization algorithm",
- "firefly algorithm": "firefly algorithm metaheuristic",
  "iterated greedy": "iterated greedy algorithm heuristic",
  "adaptive large neighbourhood search": "adaptive large neighbourhood search ALNS heuristic",
  "Fiduccia-Mattheyses": "Fiduccia-Mattheyses graph partitioning heuristic",

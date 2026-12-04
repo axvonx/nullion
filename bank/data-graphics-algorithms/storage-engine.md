@@ -36,6 +36,7 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 ## Race condition
 - ForestDB (auto)
 - Badger | BadgerDB (auto)
+- MMAPv1 (auto)
 
 ## Heisenbug
 - TempTable (auto)
@@ -76,11 +77,10 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - Falcon (auto)
 - FASTER | FASTER KV (auto)
 - Jet | Microsoft Jet (auto)
+- Gemini (auto)
 
 ## Bit Flip
 - OQGRAPH
 
 ## Inbox
 - ISAM (suggested: leak)
-- Gemini (suggested: heisenbug)
-- MMAPv1 (suggested: race)

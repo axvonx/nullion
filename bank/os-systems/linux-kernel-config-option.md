@@ -102,6 +102,7 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - CONFIG_PREEMPT_RT (auto)
 - CONFIG_TRANSPARENT_HUGEPAGE (auto)
 - ReiserFS (auto)
+- network namespaces (auto)
 
 ## Memory leak
 - Epoll (auto)
@@ -126,6 +127,7 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - SunRPC | ONC RPC (auto)
 - Open vSwitch | OVS (auto)
 - SocketCAN (auto)
+- livepatch (auto)
 
 ## Race condition
 - Bcachefs (auto)
@@ -139,6 +141,7 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - GFS2 | Global File System 2 (auto)
 - block tracer | blktrace (auto)
 - KCOV | kernel code coverage (auto)
+- TCP BBR (auto)
 
 ## Heisenbug
 - userfaultfd | UFFD (auto)
@@ -244,8 +247,3 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 
 ## Bit Flip
 - Anticipatory scheduling
-
-## Inbox
-- TCP BBR (suggested: race)
-- network namespaces (suggested: npe)
-- livepatch (suggested: leak)

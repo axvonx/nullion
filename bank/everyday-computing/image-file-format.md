@@ -55,6 +55,7 @@ id: image-file-format · domain: everyday-computing · status: approved
 - DEGAS (auto)
 - CDR (auto)
 - PGM (auto)
+- APNG (auto)
 
 ## Heisenbug
 - PICT | PICtor PIC | PICtor PIC image format (auto)
@@ -97,4 +98,3 @@ id: image-file-format · domain: everyday-computing · status: approved
 
 ## Inbox
 - JBIG2 (suggested: race)
-- APNG (suggested: race)

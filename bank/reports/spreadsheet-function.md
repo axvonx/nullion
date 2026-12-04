@@ -220,6 +220,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/spreadsheet-function.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-04 05:15 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): MMULT, UNICODE, XOR, ERF.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/spreadsheet-function.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## spreadsheet-function
 _Name a spreadsheet function_
 

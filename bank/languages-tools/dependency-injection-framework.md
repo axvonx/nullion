@@ -52,6 +52,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - MacWire (auto)
 - sword (auto)
 - Grace (auto)
+- NestJS (auto)
 
 ## Heisenbug
 - Uber dig | dig (auto)
@@ -165,6 +166,3 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 
 ## Bit Flip
 - Auryn
-
-## Inbox
-- NestJS (suggested: race)

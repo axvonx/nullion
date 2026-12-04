@@ -34,8 +34,12 @@
  "Rowhammer": "Rowhammer DRAM bit flip attack",
  "Logjam": "Logjam attack TLS Diffie-Hellman export",
  "power analysis": "power analysis side-channel attack",
+ "Second-preimage attack": "second preimage attack hash function",
  "evil maid attack": "evil maid attack disk encryption",
  "Pollard's rho": "Pollard's rho discrete logarithm attack",
+ "Baby-step giant-step": "Baby-step giant-step discrete logarithm algorithm",
+ "Fermat's factorization attack": "Fermat's factorization attack RSA",
+ "ROBOT attack": "ROBOT attack Return Of Bleichenbacher's Oracle Threat TLS",
  "3-subset meet-in-the-middle attack": "3-subset meet-in-the-middle attack cryptanalysis",
  "small subgroup confinement attack": "small subgroup confinement attack Diffie-Hellman",
  "related-key attack": "related-key attack block cipher",
@@ -101,5 +105,7 @@
  "Pohlig-Hellman attack": "Pohlig-Hellman attack discrete logarithm",
  "Hertzbleed": "Hertzbleed frequency side-channel attack",
  "Sandwich attack": "sandwich attack block cipher cryptanalysis",
+ "Banburismus": "Banburismus Bletchley Park Turing cryptanalysis",
+ "Triple handshake attack": "Triple handshake attack TLS",
  "Bar mitzvah attack": "Bar mitzvah attack RC4 TLS"
 }

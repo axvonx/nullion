@@ -190,3 +190,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/documentation-generator.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:09 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): Scalar (The only evidence is a Wikipedia disambiguation page that may refer to a namesake, not an API documentation tool, and no source line names Scalar as a documentation generator. Because existence here rests on memory and the evidence does not confirm it, membership cannot be established. If it were kept, its tier would not be race; an API-spec renderer of this kind is closer to npe or leak.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/documentation-generator.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

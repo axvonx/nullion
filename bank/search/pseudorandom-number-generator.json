@@ -1,7 +1,7 @@
 {
  "Mersenne Twister": "Mersenne Twister pseudorandom number generator",
  "Linear congruential generator": "linear congruential generator pseudorandom number",
- "Middle-square method": "middle-square method pseudorandom number generator von Neumann",
+ "RANDU": "RANDU random number generator IBM",
  "PCG": "PCG permuted congruential generator random number",
  "xoshiro256**": "xoshiro256** pseudorandom number generator",
  "Linear-feedback shift register": "linear-feedback shift register pseudorandom generator",
@@ -11,6 +11,7 @@
  "MT19937-64": "MT19937-64 Mersenne Twister 64-bit",
  "KISS": "KISS random number generator Marsaglia",
  "Dual EC DRBG": "Dual EC DRBG NIST random bit generator",
+ "RC4": "RC4 stream cipher keystream generator",
  "Tausworthe generator": "Tausworthe generator pseudorandom number",
  "Combined multiple recursive generator": "combined multiple recursive generator L'Ecuyer random number",
  "RANLUX": "RANLUX random number generator Luscher",
@@ -51,7 +52,6 @@
  "Yarrow": "Yarrow pseudorandom number generator Schneier Ferguson",
  "Wichmann-Hill": "Wichmann-Hill random number generator",
  "Threefry": "Threefry counter-based random number generator Random123",
- "RANDU": "RANDU random number generator IBM",
  "Knuth's subtractive generator": "Knuth subtractive random number generator",
  "Lehmer generator": "Lehmer random number generator multiplicative congruential",
  "xoroshiro128**": "xoroshiro128** pseudorandom number generator",
@@ -74,5 +74,6 @@
  "xorwow": "xorwow random number generator Marsaglia CURAND",
  "Salsa20": "Salsa20 stream cipher random number generator",
  "Blum Blum Shub": "Blum Blum Shub pseudorandom bit generator",
+ "Middle-square method": "middle-square method pseudorandom number generator von Neumann",
  "Self-shrinking generator": "self-shrinking generator Meier Staffelbach stream cipher"
 }

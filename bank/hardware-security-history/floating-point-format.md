@@ -14,6 +14,7 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 
 ## Memory leak
 - bfloat16 | Bfloat16 floating-point format | bf16 | brain float | brain floating point | brain float16 (auto)
+- FP8 (auto)
 
 ## Race condition
 - binary128 | Quadruple-precision floating-point format | quad precision | IEEE 754 binary128 (auto)
@@ -74,6 +75,3 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 
 ## Bit Flip
 - DLFloat
-
-## Inbox
-- FP8 (suggested: leak)

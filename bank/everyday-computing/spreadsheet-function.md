@@ -92,9 +92,11 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - DCOUNT (auto)
 - AREAS (auto)
 - GROUPBY (auto)
+- XOR (auto)
 
 ## Race condition
 - UNICHAR (auto)
+- MMULT (auto)
 
 ## Heisenbug
 - BESSELJ (auto)
@@ -178,12 +180,8 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - WORKDAY.INTL (auto)
 - ISFORMULA (auto)
 - RANDARRAY (auto)
+- UNICODE (auto)
+- ERF (auto)
 
 ## Bit Flip
 - DOLLARFR
-
-## Inbox
-- MMULT (suggested: race)
-- UNICODE (suggested: heisenbug)
-- XOR (suggested: leak)
-- ERF (suggested: heisenbug)

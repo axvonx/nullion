@@ -45,6 +45,12 @@ id: software-metric · domain: languages-tools · status: approved
 - Design complexity (auto)
 - Cohesion Among Methods of Class | CAMC (auto)
 - Maintainability Index | MI score (auto)
+- statement coverage (auto)
+- error rate (auto)
+
+## Memory leak
+- function coverage (auto)
+- burndown (auto)
 
 ## Race condition
 - Apdex | Application Performance Index (auto)
@@ -90,9 +96,5 @@ id: software-metric · domain: languages-tools · status: approved
 - DSQI | design structure quality index
 
 ## Inbox
-- statement coverage (suggested: npe)
-- function coverage (suggested: leak)
-- error rate (suggested: npe)
 - requests per second (suggested: leak)
-- burndown (suggested: leak)
 - burnup chart (suggested: race)

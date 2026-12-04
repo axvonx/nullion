@@ -132,6 +132,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/hispanic-latino-computing-pioneer.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-04 05:11 UTC (Sonnet; precision check 2/4; flagged (stayed in the Inbox): Fernando Pérez (The only evidence is a disambiguation page, which does not confirm the article is for the Jupyter developer or that Wikipedia classifies him as Hispanic or Latino. Deep-internals tier fits a scientific-Python niche figure.); Cecilia Aragon (The only evidence is a Wikipedia article whose title match may be a namesake, and nothing confirms Wikipedia classifies her as Hispanic or Latina. Specialist tier fits a data-science and HCI researcher.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Federico Mena Quintero, Juan Linietsky.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/hispanic-latino-computing-pioneer.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## hispanic-latino-computing-pioneer
 _Name a Hispanic or Latino computing pioneer_
 

@@ -173,3 +173,14 @@ Bit Flip:
 | links | done | 35 |
 | precision | done | 21 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:10 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Graphics Synthesizer.
+- Folded into an existing answer as an alias (2): GCN 5 -> Graphics Core Next, GCN 3 -> Graphics Core Next.
+- Rejected to design/inbox-rejected/gpu-microarchitecture.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

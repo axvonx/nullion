@@ -24,10 +24,10 @@ Format: `docs/review-sheets.md` (WIP). Each sheet is ranked inside too: read fro
    three other additions, and every compound name reduced to one noun phrase. Tick, then tell Claude: nothing is
    renamed or built until you do. The rules are pinned in `docs/decisions.md` ("Machines, zones and layer names").
 
-5. **`REVIEW-inbox.md`: the gap sweep's 468 Inbox lines, judged (2026-12-03).** 113 the Sonnet judge would not call
-   (43 ticked on Claude's own call, from memory), 4 that need a name from you, 304 it accepts, 35 aliases and 12
-   rejects. A tick promotes the line as an `(auto)` answer. Tick, then tell Claude. game-ai-technique's 25 lines
-   were judged under the new Out rule (4 accepted, 6 rejected, 15 unsure).
+5. **`REVIEW-inbox.md`: what is left of the gap sweep's 468 Inbox lines (2026-12-04).** 293 are promoted (262 new
+   `(auto)` answers and 31 aliases, on your yes). Left for you: 113 the Sonnet judge would not call (43 ticked on
+   Claude's own call, from memory), 4 that need a name, 46 the precision reviewer or a name clash held back, and 12
+   rejects. Tick, then tell Claude.
 
 Archived (decided): round 3's category sheet at `design/discover/round-3-sheet-2026-12-02.md` (20 ticked, all built),
 round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `design/womm/picks-round2-2026-11-30.md`.
@@ -46,17 +46,12 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
   14 of them in operating-system (new releases and distributions). Nothing is applied: `score.py --recency --apply`
   waits for your yes. Doubtful ones to look at first: Zed (software-license; its article is the text editor's),
   Knoppix (102 people, but in 35 threads), Visopsys and AnduinOS (just over both bars), Azure Linux.
-- **Wrong or borrowed Wikipedia links the recency run surfaced** (section 5 of each `design/recency/<id>.md`, 87
-  answers; they feed the scorer's tier today). A namesake's article: Mozart (malware-family) is linked to the
-  composer (163,072 readers a month), Cronus and Thoth and Pearl and Arachne and Smallfoot (operating-system) to the
-  myths, the gem and the film, Helium and Ampersand and Emoticon (programming-language), Mallard and Ox
-  (domain-specific-language), Dahlia (hardware-description-language), WPG (image-file-format) to Winnipeg, Sherlock
-  engine (game-engine) to Apple's Sherlock, Zed (software-license) to the text editor. A maker's or parent's article:
-  five game engines to their studios (EGO: Codemasters, Kinetica: Santa Monica Studio, Enforce: Bohemia Interactive,
-  Cobra: Frontier Developments, Jade: Ubisoft Montpellier), Gens to Sega Genesis, NWScript to Neverwinter Nights,
-  MCFG to PCI Express, AF_OSI to OSI model, dtwm to Common Desktop Environment. Unlink the namesakes? Does a maker's
-  or parent's article count as the answer's own renown?
-- **Luanti has no Minetest alias** (game-engine): the name it had until 2024-10 is not accepted. Add it?
+- **Borrowed Wikipedia articles still feed tiers** (each recency report's section 5). WPG's link to Winnipeg is
+  removed (2026-12-04), and Luanti has its Minetest alias. Not fixable by unlinking: the scorer finds these itself
+  and has no way to be told "not this article": game-engine's Sherlock engine (Apple's Sherlock), five engines read
+  as their studio (EGO: Codemasters, Kinetica: Santa Monica Studio, Enforce: Bohemia Interactive, Cobra: Frontier
+  Developments, Jade: Ubisoft Montpellier), window-manager's dtwm (Common Desktop Environment). Two decisions: add
+  a per-category "not this article" list to `score.py`? Does a maker's article count as the answer's own renown?
 - **system-on-chip now passes its gates (2026-12-03), still a draft:** laptop chips are in the scope line, the Inbox
   triage promoted 125 of 146 lines, and head recall went from 69% to 100% (39 of 39). It needs your picks like the
   round-3 drafts: the Bit Flip is preliminary (Sony Handheld Engine) and there is no Works on my machine. It is not

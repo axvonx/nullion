@@ -74,3 +74,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/complexity-class.md: 0.
 - Left for you in the Inbox: 12 (10 unsure, 0 titles to name, 2 clash with a tiered name).
+
+### 2026-12-04 04:42 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): NQP (No source line names it, and the only evidence is a Wikipedia article on the Raku language, which is a namesake (NQP is Raku's 'Not Quite Perl' compiler). That article does not show a complexity class exists, and I can't confirm one from memory. Heisenbug is a plausible tier for an obscure Zoo-level class.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/complexity-class.md: 0.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).

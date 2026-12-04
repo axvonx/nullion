@@ -28,6 +28,7 @@
  "Principle of locality": "principle of locality software design locality of reference",
  "Acyclic dependencies principle": "acyclic dependencies principle package design",
  "Package principles": "package principles REP CCP CRP software design",
+ "Natural mapping": "natural mapping interface design principle",
  "Twelve-Factor App methodology": "Twelve-Factor App methodology",
  "Fail-safe defaults": "fail-safe defaults secure design principle",
  "End-to-end principle": "end-to-end principle network design",
@@ -42,6 +43,9 @@
  "Amdahl's law": "Amdahl's law parallel computing speedup",
  "Kerckhoffs's principle": "Kerckhoffs's principle cryptography security",
  "Brooks's law": "Brooks's law software project adding people",
+ "Composition over inheritance": "Composition over inheritance object-oriented design principle",
+ "Unix philosophy": "Unix philosophy software design",
+ "Hyrum's law": "Hyrum's law software engineering",
  "Hollywood principle": "Hollywood principle don't call us inversion of control",
  "Gall's law": "Gall's law complex systems design",
  "Mechanical sympathy": "mechanical sympathy software hardware principle",
@@ -67,6 +71,5 @@
  "Tesler's law": "Tesler's law conservation of complexity",
  "Rule of separation": "rule of separation Unix philosophy",
  "Rule of composition": "rule of composition Unix philosophy",
- "Uniform access principle": "uniform access principle Meyer object-oriented",
- "Natural mapping": "natural mapping interface design principle"
+ "Uniform access principle": "uniform access principle Meyer object-oriented"
 }

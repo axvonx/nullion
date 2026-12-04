@@ -29,6 +29,10 @@ id: dec-computer · domain: hardware-security-history · status: approved
 - PDP-10 | DECsystem-10 (auto)
 - PDP-1 | Digital PDP-1 (auto)
 
+## Race condition
+- PDP-11/44 (auto)
+- VAX-11/785 (auto)
+
 ## Heisenbug
 - MicroVAX 3100 | uvax3100 (auto)
 - PDP-4 (auto)
@@ -67,7 +71,3 @@ id: dec-computer · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Jensen
-
-## Inbox
-- PDP-11/44 (suggested: race)
-- VAX-11/785 (suggested: race)

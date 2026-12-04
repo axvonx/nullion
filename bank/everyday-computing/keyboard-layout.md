@@ -22,6 +22,7 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - JCUKEN | ЙЦУКЕН | YCUKEN | Russian layout | ЙЦУКЕН layout (auto)
 - Georgian | Georgian keyboard (auto)
 - Halmak (auto)
+- ABNT2 | Brazilian ABNT2 (auto)
 
 ## Heisenbug
 - Blickensderfer | Blickensderfer typewriter (auto)
@@ -66,7 +67,7 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Latin International | Latin International keyboard layout (auto)
 - Engram (auto)
 - Bulgarian Phonetic (auto)
-- Sebeolsik (auto)
+- Sebeolsik | Sebeolsik 390 | Sebeolsik Final (auto)
 
 ## Bit Flip
 - Bit-paired keyboard
@@ -77,7 +78,4 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Hangul 390 (suggested: heisenbug)
 - Bangla Phonetic (suggested: race)
 - SS 1452 (Swedish) | SI-1452 (suggested: heisenbug)
-- ABNT2 | Brazilian ABNT2 (suggested: race)
 - QZERTY (suggested: race)
-- Sebeolsik 390 (suggested: heisenbug)
-- Sebeolsik Final (suggested: heisenbug)

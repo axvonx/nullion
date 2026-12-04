@@ -137,3 +137,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/video-game-console-1990s.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:20 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): TurboExpress, Tiger R-Zone, Commodore CDTV, Commodore 64 Games System.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/video-game-console-1990s.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

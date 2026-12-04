@@ -46,6 +46,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - bloom filter (auto)
   note: The probabilistic set everyone reaches for to sound clever — which is why everyone says it.
 - Bit field (auto)
+- circular linked list (auto)
 
 ## Memory leak
 - doubly linked list | double linked list | list_head | IntrusiveList | DLL
@@ -96,6 +97,8 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Bitboard (auto)
 - MinHash (auto)
 - Routing table (auto)
+- perfect hash table (auto)
+- file allocation table (auto)
 
 ## Race condition
 - Fenwick tree | binary indexed tree | BIT
@@ -153,6 +156,8 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - SimHash (auto)
 - Leftist tree (auto)
 - Distributed hash table (auto)
+- inverted page table (auto)
+- inode table (auto)
 
 ## Heisenbug
 - skew heap
@@ -353,8 +358,3 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - PQ tree (suggested: heisenbug)
 - SPQR tree (suggested: heisenbug)
 - Enfilade (Xanadu) (suggested: heisenbug)
-- circular linked list (suggested: npe)
-- perfect hash table (suggested: leak)
-- file allocation table (suggested: leak)
-- inverted page table (suggested: race)
-- inode table (suggested: race)

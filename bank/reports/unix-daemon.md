@@ -35,3 +35,14 @@ In the bank file but not scored: accounts-daemon, acpi_fakekeyd, acpid, adbd, af
 
 - **Memory leak** (1): X Font Server
 - **Heisenbug** (3): nilfs_cleanerd, buf_daemon, prometheus_sysctl_exporter
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:19 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): routed, udisksd, mongod.
+- Folded into an existing answer as an alias (1): cronie -> cron.
+- Rejected to design/inbox-rejected/unix-daemon.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

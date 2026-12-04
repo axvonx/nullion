@@ -64,6 +64,7 @@ id: markup-language · domain: languages-tools · status: approved
 - Microsoft Assistance Markup Language | MAML (auto)
 - Speech Application Language Tags | SALT (auto)
 - Lout (auto)
+- GPX (auto)
 
 ## Heisenbug
 - Vimwiki (auto)
@@ -207,4 +208,3 @@ id: markup-language · domain: languages-tools · status: approved
 
 ## Inbox
 - SCRIPT (suggested: leak)
-- GPX (suggested: race)

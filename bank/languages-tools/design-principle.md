@@ -20,7 +20,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Privacy by design | PbD (auto)
 - Law of Demeter | Principle of least knowledge (auto)
 - Liskov substitution principle | Liskov substitution | LSP (auto)
-- Principle of least privilege | least privilege | PoLP (auto)
+- Principle of least privilege | least privilege | PoLP | Principle of least authority (auto)
 - Data minimization | Data minimisation (auto)
 - Single source of truth | SSOT (auto)
 - Dependency inversion principle | Dependency inversion | DIP (auto)
@@ -32,7 +32,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Three-click rule (auto)
 - Defence in depth | Defense in depth (auto)
 - Separation of duties | segregation of duties (auto)
-- Principle of least astonishment | POLA | Principle of least surprise (auto)
+- Principle of least astonishment | POLA | Principle of least surprise | Rule of least surprise (auto)
 - Principle of locality | Locality of reference (auto)
 - Acyclic dependencies principle | ADP (auto)
 - Package principles (auto)
@@ -53,6 +53,11 @@ id: design-principle · domain: languages-tools · status: approved
 - Amdahl's law (auto)
 - Kerckhoffs's principle | Kerckhoffs's law (auto)
 - Brooks's law (auto)
+- Composition over inheritance (auto)
+- Unix philosophy (auto)
+
+## Race condition
+- Hyrum's law (auto)
 
 ## Heisenbug
 - Hollywood principle | Don't call us, we'll call you (auto)
@@ -85,10 +90,5 @@ id: design-principle · domain: languages-tools · status: approved
 - Uniform access principle
 
 ## Inbox
-- Composition over inheritance (suggested: leak)
-- Unix philosophy (suggested: leak)
 - Inversion of control (suggested: leak)
-- Hyrum's law (suggested: race)
-- Rule of least surprise (suggested: leak)
 - Secure by design (suggested: race)
-- Principle of least authority (suggested: race)

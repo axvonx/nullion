@@ -50,6 +50,8 @@ id: profiler · domain: languages-tools · status: approved
 - memray (auto)
 - AQtime (auto)
 - PAPI | Performance Application Programming Interface (auto)
+- dotMemory (auto)
+- dotTrace (auto)
 
 ## Race condition
 - bpftrace (auto)
@@ -96,5 +98,3 @@ id: profiler · domain: languages-tools · status: approved
 
 ## Inbox
 - function_graph tracer (suggested: race)
-- dotMemory (suggested: leak)
-- dotTrace (suggested: leak)

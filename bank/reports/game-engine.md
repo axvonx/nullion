@@ -141,3 +141,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/game-engine.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:10 UTC (Sonnet; precision check 2/4; flagged (stayed in the Inbox): Void Engine (Void Engine is the marketing name of id Tech 5, an engine version of id Tech. Engine versions are out of scope, and the bank already covers id Tech. Race is too deep for a name that gaming enthusiasts know, so the tier is also off.); Disrupt Engine (No source line names it and I cannot confirm it exists as a game engine, so I judge it unsure. Its tier cannot be validated.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Spring, Kirikiri.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/game-engine.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).

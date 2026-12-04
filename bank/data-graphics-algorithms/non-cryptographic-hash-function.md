@@ -33,6 +33,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - SimHash (auto)
 - Fletcher-4 (auto)
 - fasthash32 (auto)
+- CRC-24 (auto)
 
 ## Heisenbug
 - Chaskey (auto)
@@ -96,6 +97,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - SYSV checksum (auto)
 - Toeplitz Hash Algorithm (auto)
 - Rabin fingerprint (auto)
+- Internet checksum (auto)
 
 ## Bit Flip
 - MeowHash | meow_hash_x64_aesni
@@ -103,6 +105,4 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 
 ## Inbox
 - MUM/mir (suggested: heisenbug)
-- Internet checksum (suggested: heisenbug)
-- CRC-24 (suggested: race)
 - CRC-32K (suggested: heisenbug)

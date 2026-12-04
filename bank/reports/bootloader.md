@@ -172,3 +172,14 @@ Bit Flip:
 | links | done | 29 |
 | precision | done | 30 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 04:39 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): Little Kernel (Little Kernel is the name of a small kernel project, which the scope excludes. Its bootloader use goes by 'LK', and the only evidence cited is a namesake article (Fuchsia) that does not support it.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Smart Boot Manager.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/bootloader.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

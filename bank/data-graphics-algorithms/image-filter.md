@@ -27,17 +27,25 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - Solarise (auto)
 - Mean filter (auto)
 - Oil paint | Oil painting (auto)
+- Low-pass filter (auto)
 
 ## Memory leak
 - Butterworth filter | Butterworth (auto)
 - Gabor filter | Gabor | Gabor filters | Gabor wavelet (auto)
 - Lanczos | Lanczos resampling (auto)
+- Blue noise dithering (auto)
 
 ## Race condition
 - Laplacian of Gaussian (auto)
 - Floyd-Steinberg | Floyd-Steinberg dithering (auto)
 - Bayer ordered dithering | Bayer dithering (auto)
 - Wiener filter (auto)
+- 2xSaI (auto)
+- Eagle (auto)
+- Black hat transform (auto)
+- Reinhard tone mapping (auto)
+- Wavelet denoising (auto)
+- Despeckle (auto)
 
 ## Heisenbug
 - BlurPool (auto)
@@ -75,26 +83,18 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - Guided filter (auto)
 - Bilateral filter (auto)
 - Atkinson dithering | Atkinson (auto)
+- Savitzky-Golay filter (auto)
+- Hermite (auto)
+- Gray world (auto)
+- Richardson-Lucy deconvolution | Richardson-Lucy (auto)
 
 ## Bit Flip
 - StackBlur
 
 ## Inbox
-- Savitzky-Golay filter (suggested: heisenbug)
-- 2xSaI (suggested: race)
-- Eagle (suggested: race)
-- Hermite (suggested: heisenbug)
 - Hann window (suggested: heisenbug)
-- Blue noise dithering (suggested: leak)
 - Interleaved gradient noise (suggested: heisenbug)
-- Black hat transform (suggested: race)
-- Reinhard tone mapping (suggested: race)
-- Gray world (suggested: heisenbug)
 - CIELAB transform (suggested: heisenbug)
 - YCbCr transform (suggested: heisenbug)
-- Richardson-Lucy deconvolution | Richardson-Lucy (suggested: heisenbug)
-- Wavelet denoising (suggested: race)
-- Despeckle (suggested: race)
-- Low-pass filter (suggested: npe)
 - Chromatic aberration (suggested: leak)
 - CRT scanlines (suggested: race)

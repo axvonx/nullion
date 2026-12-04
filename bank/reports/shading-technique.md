@@ -32,3 +32,14 @@ In the bank file but not scored: ambient cube, ambient occlusion, ashikhmin-shir
 
 - **Memory leak** (2): Volumetric lighting, Color bleeding
 - **Heisenbug** (1): Irregular z-buffer
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:15 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Bidirectional path tracing, Horizon-based ambient occlusion.
+- Folded into an existing answer as an alias (1): Smooth shading -> Gouraud shading.
+- Rejected to design/inbox-rejected/shading-technique.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

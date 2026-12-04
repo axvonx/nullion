@@ -40,6 +40,8 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - U3D (auto)
 - Draco | DRC (auto)
 - E57 (auto)
+- XSI (auto)
+- GR2 (auto)
 
 ## Heisenbug
 - Assbin (auto)
@@ -91,5 +93,3 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - BIP (suggested: race)
 - ACIS (suggested: leak)
 - OFF (Object File Format) | Geomview OFF (suggested: leak)
-- XSI (suggested: race)
-- GR2 (suggested: race)

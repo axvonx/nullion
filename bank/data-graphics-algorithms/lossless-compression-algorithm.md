@@ -44,6 +44,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - WavPack (auto)
 - JBIG2 (auto)
 - Apple Lossless (auto)
+- CCITT Group 4 (auto)
 
 ## Heisenbug
 - LZRW (auto)
@@ -127,4 +128,3 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 ## Inbox
 - LZH | LZSS + Huffman LHA/LZH (suggested: heisenbug)
 - Freeman chain code | Chain code (suggested: heisenbug)
-- CCITT Group 4 (suggested: race)

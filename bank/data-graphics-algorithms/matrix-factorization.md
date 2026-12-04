@@ -67,6 +67,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - LQ decomposition (auto)
 - Incomplete LU factorization (ILU) | Incomplete LU factorization (auto)
 - Hessenberg-triangular reduction (auto)
+- QZ decomposition (auto)
 
 ## Bit Flip
 - CS decomposition | cosine-sine decomposition | CS factorization
@@ -74,4 +75,3 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 ## Inbox
 - Jordan–Chevalley decomposition (suggested: heisenbug)
 - Sparse NMF (suggested: heisenbug)
-- QZ decomposition (suggested: heisenbug)

@@ -4,7 +4,7 @@ id: display-technology · domain: everyday-computing · status: approved
 
 ## Off-by-one
 - Liquid-crystal display | LCD (auto)
-- OLED | AMOLED | Organic LED | organic light-emitting diode | OLED display | Active-matrix OLED | Light-emitting polymer display (auto)
+- OLED | AMOLED | Organic LED | organic light-emitting diode | OLED display | Active-matrix OLED | Light-emitting polymer display | Super AMOLED (auto)
 - Cathode ray tube | CRT | CRT display (auto)
 - LED display | Light-emitting diode display (auto)
 
@@ -22,6 +22,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - Quantum dot display | QD display (auto)
 - Dot-matrix display | Dot matrix (auto)
 - Neon segment display (auto)
+- Mini-LED (auto)
 
 ## Memory leak
 - VA | Vertical alignment (auto)
@@ -33,6 +34,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - MicroLED | µLED | uLED (auto)
 - Trinitron | Sony Trinitron (auto)
 - Electrophoretic display | EPD (auto)
+- Numitron (auto)
 
 ## Heisenbug
 - Electrowetting | EWD (auto)
@@ -94,8 +96,5 @@ id: display-technology · domain: everyday-computing · status: approved
 - Blue phase LCD (suggested: heisenbug)
 - Liquid-crystal light valve (suggested: race)
 - Bistable LCD (suggested: heisenbug)
-- Mini-LED (suggested: npe)
-- Super AMOLED (suggested: npe)
 - LED-backlit LCD (suggested: leak)
-- Numitron (suggested: race)
 - Nipkow disk (suggested: heisenbug)

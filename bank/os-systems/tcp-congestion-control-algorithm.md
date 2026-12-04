@@ -48,6 +48,7 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - GAIMD (auto)
 - TCP Jersey (auto)
 - TCP Prague | Prague (auto)
+- Agile-SD (auto)
 
 ## Bit Flip
 - CDG | tcp_cdg | cc_cdg | CAIA Delay-Gradient
@@ -59,4 +60,3 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - XCP (suggested: race)
 - VCP (suggested: heisenbug)
 - MaxNet (suggested: heisenbug)
-- Agile-SD (suggested: heisenbug)

@@ -38,6 +38,7 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 ## Memory leak
 - integer partition (auto)
 - Viterbi algorithm | Viterbi (auto)
+- Longest palindromic substring (auto)
 
 ## Race condition
 - Dynamic time warping | DTW (auto)
@@ -78,7 +79,6 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 
 ## Inbox
 - Multiple sequence alignment (suggested: leak)
-- Longest palindromic substring (suggested: leak)
 - Binomial coefficient (suggested: race)
 - Shortest path in a DAG (suggested: race)
 - Seam carving (suggested: heisenbug)

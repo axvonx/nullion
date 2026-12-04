@@ -55,6 +55,7 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Datacube Inc. | Datacube (auto)
 - Eckert–Mauchly Computer Corporation | EMCC (auto)
 - GoldStar (auto)
+- Cray Computer Corporation (auto)
 
 ## Race condition
 - Ferranti | Ferranti Limited (auto)
@@ -82,6 +83,9 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Silicon Valley Computer (auto)
 - Oric (auto)
 - IMSAI (auto)
+- MIPS Computer Systems (auto)
+- Diamond Multimedia (auto)
+- Hitachi Global Storage Technologies (auto)
 
 ## Heisenbug
 - Cortina Systems | Cortina (auto)
@@ -551,7 +555,3 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Timex Sinclair (suggested: race)
 - Eyetech (suggested: heisenbug)
 - UltraCade Technologies (suggested: heisenbug)
-- MIPS Computer Systems (suggested: race)
-- Cray Computer Corporation (suggested: leak)
-- Diamond Multimedia (suggested: race)
-- Hitachi Global Storage Technologies (suggested: race)

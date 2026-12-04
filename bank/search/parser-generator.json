@@ -1,7 +1,7 @@
 {
  "Bison": "GNU Bison parser generator",
  "yacc": "yacc Yet Another Compiler-Compiler parser generator",
- "META II": "META II compiler-compiler Schorre",
+ "Lemon": "Lemon LALR parser generator SQLite",
  "ANTLR": "ANTLR parser generator",
  "tree-sitter": "tree-sitter parser generator incremental parsing",
  "PEG.js": "PEG.js parser generator",
@@ -47,7 +47,6 @@
  "gocc": "gocc Go compiler compiler parser generator",
  "Ayacc": "Ayacc Ada yacc parser generator",
  "Eyapp": "Eyapp Perl parser generator",
- "Lemon": "Lemon LALR parser generator SQLite",
  "Happy": "Happy Haskell parser generator",
  "OMeta": "OMeta pattern matching parser generator",
  "TREE-META": "TREE-META compiler-compiler Schorre",
@@ -60,5 +59,7 @@
  "Yapps": "Yapps Python parser generator",
  "Pegen": "Pegen Python PEG parser generator CPython",
  "Rascal": "Rascal metaprogramming language grammar",
+ "META II": "META II compiler-compiler Schorre",
+ "Pegged": "Pegged D language PEG parser generator",
  "S/SL": "S/SL Syntax Semantic Language compiler-compiler"
 }

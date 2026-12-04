@@ -380,6 +380,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Hydrogen (auto)
 - Expose (auto)
 - Spike (auto)
+- Ikiwiki (auto)
 
 ## Bit Flip
 - Pollen
@@ -388,4 +389,3 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Remix (suggested: npe)
 - TanStack Start (suggested: leak)
 - Umi | umijs (suggested: leak)
-- Ikiwiki (suggested: heisenbug)

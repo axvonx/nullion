@@ -10,7 +10,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Microsoft Copilot | Sydney (Microsoft) | Copilot | Bing Chat (auto)
 - Google Assistant | Ok Google | Google Voice Assistant (auto)
 - Cortana | Microsoft Cortana (auto)
-- Google Gemini | Gemini (language model) | Gemini | Gemini AI (auto)
+- Google Gemini | Gemini (language model) | Gemini | Gemini AI | Bard (auto)
 
 ## Works on my machine
 - Tay | Tay (chatbot)
@@ -45,6 +45,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - GigaChat (auto)
 - Brave Leo | Leo AI (auto)
 - Artificial Linguistic Internet Computer Entity | A.L.I.C.E. (auto)
+- My AI (auto)
 
 ## Heisenbug
 - PARRY (auto)
@@ -71,6 +72,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Pi | Inflection Pi (auto)
 - Intercom Fin (auto)
 - Racter (auto)
+- YouChat (auto)
 
 ## Bit Flip
 - Robot Monk Xian'er
@@ -79,8 +81,5 @@ id: chatbot · domain: everyday-computing · status: approved
 - Julia (suggested: heisenbug)
 - Nina (suggested: heisenbug)
 - Einstein Bots (suggested: race)
-- My AI (suggested: race)
-- Bard (suggested: npe)
-- YouChat (suggested: heisenbug)
 - Sydney (suggested: leak)
 - Agentforce (suggested: heisenbug)

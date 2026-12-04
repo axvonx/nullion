@@ -183,3 +183,14 @@ Bit Flip:
 | links | done | 29 |
 | precision | done | 24 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:14 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): concurrent programming, reflective programming.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/programming-paradigm.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

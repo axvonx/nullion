@@ -59,7 +59,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Kademlia k-buckets (auto)
 - Pastry leaf sets (auto)
 - Jump consistent hashing | Jump hash (auto)
-- Coral | Coral DSHT (auto)
+- Coral | Coral DSHT | Distributed sloppy hash table (DSHT) | Distributed sloppy hash table (auto)
 - CoralCDN (auto)
 - SkipNet (auto)
 - Plaxton mesh | Plaxton (auto)
@@ -71,13 +71,12 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Overnet (auto)
 - Chord successor list (auto)
 - Koorde (auto)
+- Vivaldi-coordinate overlays (auto)
 
 ## Bit Flip
 - Kelips
 
 ## Inbox
 - Vivaldi (suggested: heisenbug)
-- Vivaldi-coordinate overlays (suggested: heisenbug)
 - ScyllaDB (suggested: race)
 - OpenStack Swift ring (suggested: heisenbug)
-- Distributed sloppy hash table (DSHT) | Distributed sloppy hash table (suggested: heisenbug)

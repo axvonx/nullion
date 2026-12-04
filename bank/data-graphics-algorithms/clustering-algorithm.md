@@ -22,6 +22,7 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Race condition
 - self-organizing map | SOM | Kohonen map | Kohonen network (auto)
+- Possibilistic c-means (auto)
 
 ## Heisenbug
 - Elkan's k-means | Elkan k-means (auto)
@@ -86,4 +87,3 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 ## Inbox
 - Consensus clustering (suggested: leak)
 - Sequence clustering (suggested: race)
-- Possibilistic c-means (suggested: race)

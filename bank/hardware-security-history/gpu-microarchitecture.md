@@ -19,7 +19,7 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Volta | NVIDIA Volta | Volta architecture (auto)
 - RDNA | RDNA 1 | AMD RDNA (auto)
 - Hopper | NVIDIA Hopper | Hopper architecture (auto)
-- Graphics Core Next | GCN | AMD GCN (auto)
+- Graphics Core Next | GCN | AMD GCN | GCN 5 | GCN 3 (auto)
 - Ada Lovelace | Lovelace | NVIDIA Ada Lovelace (auto)
 - Adreno | Qualcomm Adreno (auto)
 - Kepler | NVIDIA Kepler | Kepler architecture (auto)
@@ -84,14 +84,12 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Volcanic Islands (auto)
 - TeraScale (auto)
 - Kelvin (auto)
+- Graphics Synthesizer (auto)
 
 ## Bit Flip
 - Rankine
 
 ## Inbox
-- Graphics Synthesizer (suggested: heisenbug)
 - Reality Coprocessor (suggested: heisenbug)
 - Cell Broadband Engine (suggested: heisenbug)
 - RDNA 3.5 (suggested: leak)
-- GCN 5 (suggested: heisenbug)
-- GCN 3 (suggested: heisenbug)

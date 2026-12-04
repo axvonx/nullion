@@ -45,11 +45,20 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - ADX | Intel ADX | Multi-Precision Add-Carry Instruction Extensions (auto)
 - TXT | Trusted Execution Technology (auto)
 - XOP | XOP instruction set (auto)
+- sse4a (auto)
+- hypervisor (auto)
+- monitor (auto)
+- pcid (auto)
+- cx16 (auto)
 
 ## Race condition
 - EPT | Extended Page Tables | Intel EPT (auto)
 - 1 GB pages | pdpe1gb (auto)
 - RDCL_NO (auto)
+- avx512_bf16 (auto)
+- avx_vnni (auto)
+- fma4 (auto)
+- gfni (auto)
 
 ## Heisenbug
 - AMX | Advanced Matrix Extensions (auto)
@@ -85,18 +94,7 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - MOVDIR64B (auto)
 - PKU | Protection Keys (auto)
 - TME | Total Memory Encryption (auto)
+- sha512 (auto)
 
 ## Bit Flip
 - PSE-36
-
-## Inbox
-- avx512_bf16 (suggested: race)
-- avx_vnni (suggested: race)
-- sse4a (suggested: leak)
-- fma4 (suggested: race)
-- gfni (suggested: race)
-- sha512 (suggested: heisenbug)
-- hypervisor (suggested: leak)
-- monitor (suggested: leak)
-- pcid (suggested: leak)
-- cx16 (suggested: leak)

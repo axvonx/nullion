@@ -258,3 +258,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (7): Quotient singular value decomposition -> generalized singular value decomposition, Block Cholesky decomposition -> Cholesky decomposition, LUP decomposition -> LU decomposition, Householder QR decomposition -> QR decomposition, Complex Schur decomposition -> Schur decomposition, Real Schur decomposition -> Schur decomposition, Pivoted Cholesky decomposition -> Cholesky decomposition.
 - Rejected to design/inbox-rejected/matrix-factorization.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:13 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): QZ decomposition.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/matrix-factorization.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -128,6 +128,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/windows-version.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-04 05:21 UTC (Sonnet; precision check 5/6; flagged (stayed in the Inbox): Windows CE .NET (This is a version suffix on the Windows CE line, so it is a version variant of the Windows CE answer. Heisenbug is also too deep: specialists would name it at race level at most.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Windows RT, Windows Embedded Compact 2013, Windows Phone, Memphis, Vienna.
+- Folded into an existing answer as an alias (4): Windows 98 Second Edition -> Windows 98, Windows for Workgroups 3.11 -> Windows 3.1, Windows for Workgroups 3.1 -> Windows 3.1, Windows Server 2003 R2 -> Windows Server 2003.
+- Rejected to design/inbox-rejected/windows-version.md: 0.
+- Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## windows-version
 _Name a Windows version_
 

@@ -60,6 +60,7 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - Gremlin (auto)
 - ANTLR | ANTLR4 (auto)
 - PostScript | postscr (auto)
+- TeX (auto)
 
 ## Memory leak
 - LilyPond (auto)
@@ -136,6 +137,7 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - Dhall (auto)
 - XAML (auto)
 - EBNF (auto)
+- BNF (auto)
 
 ## Race condition
 - Kconfig (auto)
@@ -175,6 +177,7 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - CUE (auto)
 - PEG (auto)
 - Metal Shading Language (auto)
+- Typst (auto)
 
 ## Heisenbug
 - CUPL | Compiler for Universal Programmable Logic (auto)
@@ -360,6 +363,8 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - Extensible Forms Description Language | XFDL (auto)
 - nML (auto)
 - RenderMan Shading Language (auto)
+- Cg (auto)
+- Glade XML (auto)
 
 ## Bit Flip
 - GNU poke
@@ -368,11 +373,6 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - GYP (suggested: heisenbug)
 - Work Flow Language (suggested: heisenbug)
 - RTML (suggested: heisenbug)
-- TeX (suggested: npe)
-- Typst (suggested: race)
 - BBCode (suggested: race)
 - m4 (suggested: race)
-- BNF (suggested: leak)
-- Cg (suggested: heisenbug)
-- Glade XML (suggested: heisenbug)
 - Vimscript (suggested: race)

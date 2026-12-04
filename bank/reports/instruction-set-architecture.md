@@ -75,3 +75,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/instruction-set-architecture.md: 0.
 - Left for you in the Inbox: 36 (36 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:12 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): Intel i960, LC-3, 65816, Intel 8085, RCA CDP1802, TMS9900, PDP-10, CDC 6600, Burroughs B5000, Cray-1, TMS320C54x.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/instruction-set-architecture.md: 0.
+- Left for you in the Inbox: 36 (36 unsure, 0 titles to name, 0 clash with a tiered name).

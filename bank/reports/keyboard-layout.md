@@ -141,6 +141,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/keyboard-layout.md: 0.
 - Left for you in the Inbox: 5 (4 unsure, 1 titles to name, 0 clash with a tiered name).
 
+### 2026-12-04 05:12 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): QZERTY (No source line names it, and I cannot confirm it as a named layout. It looks like a spelling variant of QWERTY/AZERTY, and the Wikipedia 'Keyboard layout' match is only a namesake. Unsure it exists, so false.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): ABNT2.
+- Folded into an existing answer as an alias (2): Sebeolsik 390 -> Sebeolsik, Sebeolsik Final -> Sebeolsik.
+- Rejected to design/inbox-rejected/keyboard-layout.md: 0.
+- Left for you in the Inbox: 6 (5 unsure, 1 titles to name, 0 clash with a tiered name).
+
 ## keyboard-layout
 _Name a keyboard layout_
 

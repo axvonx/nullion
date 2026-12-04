@@ -1,6 +1,7 @@
 {
  "prompt": "https://en.wikipedia.org/wiki/Storage_engine",
  "answers": {
+  "Aria": "https://en.wikipedia.org/wiki/Aria_(storage_engine)",
   "Badger": "https://github.com/dgraph-io/badger",
   "Berkeley DB": "https://en.wikipedia.org/wiki/Berkeley_DB",
   "Berkeley DB Java Edition": "https://en.wikipedia.org/wiki/Berkeley_DB",
@@ -11,6 +12,7 @@
   "ColumnStore": "https://en.wikipedia.org/wiki/MariaDB",
   "ESENT": "https://en.wikipedia.org/wiki/Extensible_Storage_Engine",
   "FASTER": "https://github.com/microsoft/FASTER",
+  "Falcon": "https://en.wikipedia.org/wiki/Falcon_(storage_engine)",
   "Fjall": "https://github.com/fjall-rs/fjall",
   "ForestDB": "https://github.com/couchbase/forestdb",
   "GDBM": "https://en.wikipedia.org/wiki/GNU_dbm",
@@ -21,6 +23,7 @@
   "Kyoto Cabinet": "https://en.wikipedia.org/wiki/Kyoto_Cabinet",
   "LMDB": "https://en.wikipedia.org/wiki/Lightning_Memory-Mapped_Database",
   "LevelDB": "https://en.wikipedia.org/wiki/LevelDB",
+  "MEMORY": "https://en.wikipedia.org/wiki/Memory_(storage_engine)",
   "MyISAM": "https://en.wikipedia.org/wiki/MyISAM",
   "MyRocks": "https://en.wikipedia.org/wiki/MyRocks",
   "NDB Cluster": "https://en.wikipedia.org/wiki/NDB_Cluster",

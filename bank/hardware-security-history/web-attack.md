@@ -39,9 +39,15 @@ id: web-attack · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - mass assignment | autobinding (auto)
+- Cookie poisoning (auto)
+- POODLE (auto)
+- SSL stripping (auto)
 
 ## Race condition
 - DNS rebinding (auto)
+- Universal XSS (auto)
+- Cursorjacking (auto)
+- Null byte injection (auto)
 
 ## Heisenbug
 - XSLT injection (auto)
@@ -88,19 +94,13 @@ id: web-attack · domain: hardware-security-history · status: approved
 - JSON hijacking (auto)
 - Cross-site WebSocket hijacking | CSWSH (auto)
 - DOM clobbering (auto)
+- Sweet32 (auto)
 
 ## Bit Flip
 - ORM leak
 
 ## Inbox
 - Code injection (suggested: leak)
-- Universal XSS (suggested: race)
-- Cookie poisoning (suggested: leak)
-- Cursorjacking (suggested: race)
 - Drive-by download (suggested: leak)
 - XML bomb (suggested: race)
-- Null byte injection (suggested: race)
-- POODLE (suggested: leak)
-- SSL stripping (suggested: leak)
 - Padding oracle attack (suggested: race)
-- Sweet32 (suggested: heisenbug)

@@ -188,3 +188,14 @@ Bit Flip:
 | links | done | 80 |
 | precision | done | 39 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:13 UTC (Sonnet; precision check 5/6; flagged (stayed in the Inbox): iAPX 432 (Intel's iAPX 432 was a multi-chip processor set, not a single-chip CPU, so it falls outside the category's 'single-chip' requirement. The Wikipedia article is the only evidence.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Ricoh 2A03, Sandy Bridge, Bulldozer, Golden Cove, Firestorm.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/microprocessor.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

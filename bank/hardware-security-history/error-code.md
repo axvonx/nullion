@@ -29,6 +29,8 @@ id: error-code · domain: hardware-security-history · status: approved
 - Low-density parity-check code | LDPC | LDPC code | low-density parity-check (auto)
 - BCH code | BCH | Bose-Chaudhuri-Hocquenghem (auto)
 - Binary Golay code | Golay code | Golay (auto)
+- CRC-16-CCITT (auto)
+- CRC-12 (auto)
 
 ## Heisenbug
 - Alternant code (auto)
@@ -104,6 +106,4 @@ id: error-code · domain: hardware-security-history · status: approved
 - Hagelbarger code
 
 ## Inbox
-- CRC-16-CCITT (suggested: race)
-- CRC-12 (suggested: race)
 - CRC-32K (Koopman) | CRC-32K (suggested: heisenbug)

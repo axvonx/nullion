@@ -44,10 +44,14 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 
 ## Memory leak
 - power analysis | differential power analysis | simple power analysis | DPA (auto)
+- Second-preimage attack (auto)
 
 ## Race condition
 - evil maid attack | evil maid (auto)
 - Pollard's rho (auto)
+- Baby-step giant-step (auto)
+- Fermat's factorization attack (auto)
+- ROBOT attack (auto)
 
 ## Heisenbug
 - 3-subset meet-in-the-middle attack (auto)
@@ -115,17 +119,13 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Pohlig-Hellman attack (auto)
 - Hertzbleed (auto)
 - Sandwich attack (auto)
+- Banburismus (auto)
+- Triple handshake attack (auto)
 
 ## Bit Flip
 - Bar mitzvah attack
 
 ## Inbox
-- Banburismus (suggested: heisenbug)
 - Hill climbing cryptanalysis (suggested: heisenbug)
-- Second-preimage attack (suggested: leak)
-- Baby-step giant-step (suggested: race)
-- Fermat's factorization attack (suggested: race)
-- ROBOT attack (suggested: race)
-- Triple handshake attack (suggested: heisenbug)
 - Dragonblood (suggested: heisenbug)
 - Plundervolt (suggested: heisenbug)

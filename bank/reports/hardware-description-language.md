@@ -172,3 +172,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/hardware-description-language.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:11 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): Confluence (Confluence is Atlassian's wiki and collaboration product, not a hardware description language. The only evidence is a Wikipedia article of that title, which is a namesake, and no source line names it in this category. Its tier is also wrong: a widely known product would not be a heisenbug.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/hardware-description-language.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

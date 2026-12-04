@@ -69,9 +69,7 @@ id: version-control-system · domain: languages-tools · status: approved
 - MKS Source Integrity | Source Integrity (auto)
 - Monotone | Monotone (software) (auto)
 - Pijul (auto)
+- OpenCVS (auto)
 
 ## Bit Flip
 - Vesta | Vesta (software configuration management)
-
-## Inbox
-- OpenCVS (suggested: heisenbug)

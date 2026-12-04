@@ -96,9 +96,7 @@ id: debugger · domain: languages-tools · status: approved
 - GDBtk (auto)
 - dbx | Dbx (debugger) (auto)
 - Venkman (auto)
+- Omniscient Debugger (auto)
 
 ## Bit Flip
 - BugStalker
-
-## Inbox
-- Omniscient Debugger (suggested: heisenbug)

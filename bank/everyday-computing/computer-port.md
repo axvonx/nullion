@@ -49,6 +49,7 @@ id: computer-port · domain: everyday-computing · status: approved
 - LC connector (auto)
 - SC connector (auto)
 - ST connector (auto)
+- Apple 30-pin dock connector (auto)
 
 ## Race condition
 - DIN connector (auto)
@@ -61,6 +62,7 @@ id: computer-port · domain: everyday-computing · status: approved
 - SMA connector | SubMiniature version A (auto)
 - Parallel ATA | PATA (auto)
 - PL-259 | UHF connector (auto)
+- 12VHPWR (auto)
 
 ## Heisenbug
 - DB13W3 (auto)
@@ -120,6 +122,9 @@ id: computer-port · domain: everyday-computing · status: approved
 - DIN-5 | DIN 41524 | MIDI connector (auto)
 - Mini SAS (auto)
 - IEC C14 | IEC 60320 C14 (auto)
+- Winchester connector (auto)
+- SFF-8482 (auto)
+- Surface Connect (auto)
 
 ## Bit Flip
 - Concentric twinax connector
@@ -128,10 +133,5 @@ id: computer-port · domain: everyday-computing · status: approved
 - 2.5 mm TRS (suggested: race)
 - NEMA 5-15 (suggested: leak)
 - Dock connector (suggested: race)
-- Winchester connector (suggested: heisenbug)
 - 6.35 mm jack (suggested: race)
 - TRRS (suggested: race)
-- SFF-8482 (suggested: heisenbug)
-- 12VHPWR (suggested: race)
-- Apple 30-pin dock connector (suggested: leak)
-- Surface Connect (suggested: heisenbug)

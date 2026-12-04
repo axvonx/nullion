@@ -55,6 +55,8 @@
  "QuickBASIC": "Microsoft QuickBASIC compiler",
  "Turbo Ada": "Turbo Ada Borland Ada compiler",
  "CLISP": "CLISP Common Lisp compiler",
+ "DMD": "DMD D language compiler",
+ "ClojureScript": "ClojureScript Clojure to JavaScript compiler",
  "MLton": "MLton Standard ML compiler",
  "GCL": "GNU Common Lisp GCL compiler",
  "Vyper": "Vyper smart contract language compiler",
@@ -84,6 +86,7 @@
  "Koka": "Koka programming language",
  "8c": "Plan 9 8c C compiler",
  "Digital Mars DMC": "Digital Mars DMC compiler",
+ "Poly/ML": "Poly ML Standard ML compiler",
  "Gerbil": "Gerbil Scheme compiler",
  "MicroHs": "MicroHs Haskell compiler",
  "MKCL": "MKCL Common Lisp compiler",
@@ -207,5 +210,6 @@
  "ecj": "ecj Eclipse Java compiler",
  "fsc": "fsc Scala compiler",
  "Zortech C++": "Zortech C++ compiler Symantec",
+ "Pascal-P": "Pascal-P portable Pascal compiler",
  "mrustc": "mrustc Rust compiler"
 }

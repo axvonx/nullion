@@ -15,6 +15,9 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 ## Memory leak
 - Data augmentation | DA algorithm (auto)
 
+## Race condition
+- Blocked Gibbs sampling (auto)
+
 ## Heisenbug
 - Demon algorithm | Creutz demon (auto)
 - Barker proposal | barker (auto)
@@ -77,6 +80,3 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 
 ## Bit Flip
 - preconditioned Crank–Nicolson algorithm | pCN
-
-## Inbox
-- Blocked Gibbs sampling (suggested: race)

@@ -200,3 +200,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/data-structure.md: 2.
 - Left for you in the Inbox: 5 (1 unsure, 1 titles to name, 3 clash with a tiered name).
+
+### 2026-12-04 05:08 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): circular linked list, perfect hash table, file allocation table, inverted page table, inode table.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/data-structure.md: 0.
+- Left for you in the Inbox: 5 (4 unsure, 1 titles to name, 0 clash with a tiered name).

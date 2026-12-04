@@ -189,6 +189,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/timekeeping-bug.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-04 05:18 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): Year 2010 problem (No source line names it, and the only Wikipedia hit is the Year 2000 problem article, which is a namesake rather than evidence of a separate 2010 bug. I know of no named 2010 date bug, so existence is unconfirmed. Even if it existed, a date-field rollover would not be a race-condition tier.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/timekeeping-bug.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 11/12 sampled answers are members (92%); 9/12 also have an acceptable tier. Not members: NTP era rollover (Duplicate of the NTP era rollover 2036 entry. It names the same family with the year dropped, so it is a variant of an existing answer.).

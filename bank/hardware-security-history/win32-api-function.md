@@ -51,9 +51,14 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 - ShellExecuteEx (auto)
 - KeWaitForSingleObject (auto)
 - KeSetEvent (auto)
+- WriteProcessMemory (auto)
 
 ## Memory leak
 - getaddrinfo (auto)
+- closesocket (auto)
+
+## Race condition
+- KeBugCheckEx (auto)
 
 ## Heisenbug
 - CreateBoundaryDescriptor (auto)
@@ -132,8 +137,3 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - AddSIDToBoundaryDescriptor
-
-## Inbox
-- WriteProcessMemory (suggested: npe)
-- KeBugCheckEx (suggested: race)
-- closesocket (suggested: leak)

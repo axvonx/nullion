@@ -24,6 +24,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Event-driven programming | event driven (auto)
 - Metaprogramming (auto)
 - Modular programming (auto)
+- concurrent programming (auto)
 
 ## Memory leak
 - Dataflow programming | dataflow (auto)
@@ -34,6 +35,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - combinatory logic (auto)
 - answer set programming (auto)
 - Tacit programming (auto)
+- reflective programming (auto)
 
 ## Race condition
 - communicating sequential processes | CSP (auto)
@@ -100,6 +102,4 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Choreographic programming
 
 ## Inbox
-- concurrent programming (suggested: npe)
 - parallel programming (suggested: npe)
-- reflective programming (suggested: leak)

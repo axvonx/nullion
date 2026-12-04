@@ -26,6 +26,7 @@ id: unix-command · domain: os-systems · status: approved
 - cd (auto)
 - curl (auto)
 - ssh (auto)
+- sudo (auto)
 
 ## Works on my machine
 - yes
@@ -160,6 +161,11 @@ id: unix-command · domain: os-systems · status: approved
 - mailx (auto)
 - uncompress (auto)
 - zcat (auto)
+- free (auto)
+- wget (auto)
+- traceroute (auto)
+- scp (auto)
+- lsblk (auto)
 
 ## Memory leak
 - hardlink (auto)
@@ -210,6 +216,9 @@ id: unix-command · domain: os-systems · status: approved
 - uudecode (auto)
 - uuencode (auto)
 - xgettext (auto)
+- nslookup (auto)
+- visudo (auto)
+- mkswap (auto)
 
 ## Race condition
 - cpuset (auto)
@@ -480,14 +489,5 @@ id: unix-command · domain: os-systems · status: approved
 - getopts (suggested: race)
 - jobs (suggested: npe)
 - ulimit (suggested: leak)
-- free (suggested: npe)
 - gunzip (suggested: npe)
 - bunzip2 (suggested: leak)
-- wget (suggested: npe)
-- traceroute (suggested: npe)
-- scp (suggested: npe)
-- nslookup (suggested: leak)
-- sudo (suggested: off-by-one)
-- visudo (suggested: leak)
-- lsblk (suggested: npe)
-- mkswap (suggested: leak)

@@ -1,6 +1,5 @@
 {
  "GRUB": "GNU GRUB bootloader",
- "Clover": "Clover EFI bootloader",
  "systemd-boot": "systemd-boot UEFI boot manager",
  "NTLDR": "NTLDR Windows NT boot loader",
  "LILO": "LILO Linux Loader bootloader",
@@ -60,5 +59,7 @@
  "MCUboot": "MCUboot secure bootloader microcontroller",
  "iBoot": "iBoot Apple bootloader",
  "Petitboot": "Petitboot POWER bootloader",
+ "Clover": "Clover EFI bootloader",
+ "Smart Boot Manager": "Smart Boot Manager PC boot loader",
  "PALO": "PALO HP PA-RISC boot loader"
 }

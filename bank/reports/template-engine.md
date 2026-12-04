@@ -181,3 +181,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/template-engine.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:18 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): Stencil (No source line and no evidence of a template engine by this name. The Wikipedia hit is a namesake, and Stencil.js is a web-component compiler, which is out of scope as a build tool. Tier is moot.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Emblem.js.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/template-engine.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

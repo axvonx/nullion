@@ -60,6 +60,7 @@ id: bug · domain: languages-tools · status: approved
 - Double-checked locking (auto)
 - Mass assignment | AutoBinding (auto)
 - Scunthorpe problem (auto)
+- wild pointer (auto)
 
 ## Race condition
 - TOCTOU | time-of-check to time-of-use
@@ -75,6 +76,8 @@ id: bug · domain: languages-tools · status: approved
 - Log forging (auto)
 - Confused deputy (auto)
 - GPS week number rollover (auto)
+- catastrophic cancellation (auto)
+- silent data corruption (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -136,8 +139,5 @@ id: bug · domain: languages-tools · status: approved
   note: 1947: the Harvard Mark II logbook, "first actual case of bug being found".
 
 ## Inbox
-- wild pointer (suggested: leak)
-- catastrophic cancellation (suggested: race)
-- silent data corruption (suggested: race)
 - phase-of-the-moon bug (suggested: heisenbug)
 - thundering herd (suggested: race)

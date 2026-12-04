@@ -220,3 +220,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): CD-DA -> Compact disc.
 - Rejected to design/inbox-rejected/removable-storage.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:14 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): DVD+R, BD-R, DIVX, Quick Disk.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/removable-storage.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

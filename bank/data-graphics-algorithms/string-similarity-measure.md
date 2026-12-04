@@ -9,7 +9,7 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 
 ## Null pointer exception
 - Hamming distance | Hamming (auto)
-- Cosine similarity | cosine | cosine distance (auto)
+- Cosine similarity | cosine | cosine distance | TF-IDF cosine similarity (auto)
 - Jaro-Winkler | Jaro–Winkler distance | Jaro-Winkler distance (auto)
 - Jaccard index | Jaccard | Jaccard similarity | Jaccard coefficient | Tanimoto coefficient (auto)
 - Damerau-Levenshtein distance | Damerau–Levenshtein distance | DamerauLevenshtein (auto)
@@ -75,5 +75,4 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 
 ## Inbox
 - Block distance (suggested: race)
-- TF-IDF cosine similarity (suggested: leak)
 - Trigram similarity (suggested: leak)

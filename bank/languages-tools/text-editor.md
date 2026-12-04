@@ -217,6 +217,7 @@ id: text-editor · domain: languages-tools · status: approved
 - GoldED (auto)
 - Arachnophilia (auto)
 - TPU (auto)
+- SOS (auto)
 
 ## Bit Flip
 - SciTECO
@@ -230,4 +231,3 @@ id: text-editor · domain: languages-tools · status: approved
 - TeXShop (suggested: leak)
 - E (PC DOS) (suggested: heisenbug)
 - EDT (Univac) (suggested: heisenbug)
-- SOS (suggested: heisenbug)

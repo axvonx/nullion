@@ -51,6 +51,7 @@
  "NDepend": "NDepend .NET static analysis",
  "ast-grep": "ast-grep structural code search linter",
  "GCC -fanalyzer": "GCC fanalyzer static analyzer",
+ "Snyk Code": "Snyk Code static application security testing",
  "checkmake": "checkmake Makefile linter",
  "clazy": "clazy Qt static checker Clang",
  "rumdl": "rumdl Markdown linter",
@@ -64,6 +65,7 @@
  "Coccinelle": "Coccinelle semantic patching C static analysis",
  "Splint": "Splint Secure Programming Lint C static checker",
  "kondo": "kondo Ruby dead code finder",
+ "pycodestyle": "pycodestyle Python style checker",
  "Astrée": "Astrée abstract interpretation static analyser embedded C",
  "CPAchecker": "CPAchecker configurable program analysis software verification",
  "Polyspace": "Polyspace MathWorks static analysis code verification",
@@ -111,5 +113,6 @@
  "Chord": "Chord program analysis framework Java",
  "Sparse": "Sparse Linux kernel semantic checker",
  "Clippy": "Clippy Rust linter",
+ "SPARK": "SPARK Ada static verification toolset",
  "Fluctuat": "Fluctuat floating-point abstract interpreter"
 }

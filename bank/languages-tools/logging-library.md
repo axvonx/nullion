@@ -84,10 +84,10 @@ id: logging-library · domain: languages-tools · status: approved
 - klog (auto)
 - flexi_logger (auto)
 - log4rs (auto)
+- reload4j (auto)
 
 ## Bit Flip
 - console_bridge
 
 ## Inbox
 - python-json-logger (suggested: heisenbug)
-- reload4j (suggested: heisenbug)

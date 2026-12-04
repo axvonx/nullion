@@ -80,11 +80,11 @@ id: template-engine · domain: languages-tools · status: approved
 - Chameleon (auto)
 - Plates (auto)
 - Squirrelly (auto)
+- Emblem.js (auto)
 
 ## Bit Flip
 - WebMacro
 
 ## Inbox
 - Tornado templates (suggested: race)
-- Emblem.js (suggested: heisenbug)
 - Stencil (suggested: race)

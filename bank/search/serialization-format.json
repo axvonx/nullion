@@ -30,10 +30,15 @@
  "WDDX": "WDDX Web Distributed Data eXchange",
  "IDoc": "IDoc SAP Intermediate Document format",
  "Apache Arrow": "Apache Arrow columnar data format",
+ "JSON5": "JSON5 data format",
+ "HDF5": "HDF5 Hierarchical Data Format",
  "Fast Infoset": "Fast Infoset binary XML ITU-T",
  "Turtle": "Turtle RDF serialization format",
  "Recutils": "GNU recutils text database format",
  "D-Bus": "D-Bus message bus system",
+ "Hjson": "Hjson data format",
+ "NetCDF": "NetCDF Network Common Data Form",
+ "EDIFACT": "EDIFACT electronic data interchange format",
  "Bencode": "Bencode BitTorrent serialization format",
  "UBJSON": "UBJSON Universal Binary JSON format",
  "Gob": "Go gob encoding serialization",
@@ -60,5 +65,7 @@
  "DER": "Distinguished Encoding Rules ASN.1 DER",
  "XER": "XML Encoding Rules ASN.1 XER",
  "JER": "JSON Encoding Rules ASN.1 JER",
+ "CER": "CER Canonical Encoding Rules ASN.1",
+ "Simple Binary Encoding": "Simple Binary Encoding SBE FIX",
  "Ion": "Amazon Ion data serialization format"
 }

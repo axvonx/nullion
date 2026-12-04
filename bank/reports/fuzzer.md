@@ -237,3 +237,14 @@ Bit Flip:
 | links | done | 33 |
 | precision | done | 20 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:10 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): CATS (No source line names it, and the only evidence is a disambiguation page for the title, which does not show a fuzzer. I cannot confirm a fuzzer by this name exists, so it is not a member, and the Heisenbug tier is not supported.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/fuzzer.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

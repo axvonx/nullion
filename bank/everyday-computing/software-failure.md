@@ -39,6 +39,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - Windows Metafile vulnerability | WMF vulnerability (auto)
 - Zune 30GB leap year bug | Zune leap day bug (auto)
 - Therac-25 (auto)
+- Knight Capital (auto)
 
 ## Memory leak
 - Qantas Flight 72 | QF72 (auto)
@@ -78,4 +79,3 @@ id: software-failure · domain: everyday-computing · status: approved
 - Robodebt (suggested: race)
 - 1983 Soviet nuclear false alarm incident | Soviet nuclear false alarm incident (suggested: leak)
 - Debian OpenSSL weak key bug (suggested: race)
-- Knight Capital (suggested: npe)

@@ -170,3 +170,14 @@ Bit Flip:
 | links | done | 16 |
 | precision | done | 21 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:15 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): statement coverage, function coverage, error rate, burndown.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/software-metric.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -295,3 +295,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/apple-macintosh-model.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 04:37 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): Power Macintosh 5200 (The only evidence is a Wikipedia article titled 'Power Macintosh 5200 LC', which is a namesake for a different model name. Apple's model name is the LC-suffixed form, so the bare name is a truncated variant, not a separate Apple model. Heisenbug is plausible for an obscure 1995 budget machine.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Twentieth Anniversary Macintosh.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/apple-macintosh-model.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

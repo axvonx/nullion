@@ -4,13 +4,13 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Off-by-one
 - quicksort | quick sort
-- merge sort | mergesort | In-place merge sort
+- merge sort | mergesort | In-place merge sort | natural merge sort
 - bubble sort
 - insertion sort | Binary insertion sort
 - selection sort | straight selection sort
 
 ## Works on my machine
-- bogosort | bogo sort | stupid sort | permutation sort
+- bogosort | bogo sort | stupid sort | permutation sort | bozosort
   note: The joke shuffle-until-sorted algorithm everyone thinks they're being cheeky by naming.
 - sleep sort
 
@@ -20,7 +20,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - counting sort | count sort
 
 ## Memory leak
-- bucket sort | bin sort
+- bucket sort | bin sort | postman sort
 - shell sort | shellsort
 - timsort | tim sort
 - Sorting network (auto)
@@ -83,8 +83,3 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - spaghetti sort
   note: Sorting in O(n) with a fistful of uncooked spaghetti and a table.
-
-## Inbox
-- natural merge sort (suggested: race)
-- postman sort (suggested: heisenbug)
-- bozosort (suggested: heisenbug)

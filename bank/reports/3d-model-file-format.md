@@ -105,3 +105,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Rhino 3DM -> 3DM.
 - Rejected to design/inbox-rejected/3d-model-file-format.md: 1.
 - Left for you in the Inbox: 3 (2 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 04:37 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): XSI, GR2.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/3d-model-file-format.md: 0.
+- Left for you in the Inbox: 3 (2 unsure, 1 titles to name, 0 clash with a tiered name).

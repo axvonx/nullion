@@ -159,3 +159,14 @@ Bit Flip:
 | links | done | 25 |
 | precision | done | 23 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 04:40 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): LIFO (No source line names LIFO as a cache policy; the only evidence is a Wikipedia disambiguation page, which covers a namesake (the stack discipline), not a cache eviction rule. LIFO is a generic stack ordering, not a named eviction policy in the cache literature. Its tier would also be far too deep for such a common CS term (off-by-one at most).))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cache-replacement-policy.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -40,6 +40,7 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - Macintosh Color Classic | Color Classic | Mac Color Classic (auto)
 - Macintosh Classic II | Classic II (auto)
 - Macintosh Portable | macprtb | Mac Portable (auto)
+- Twentieth Anniversary Macintosh (auto)
 
 ## Heisenbug
 - Macintosh Color Classic II (auto)
@@ -85,4 +86,3 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 ## Inbox
 - Power Mac G4 (suggested: npe)
 - Power Macintosh 5200 (suggested: heisenbug)
-- Twentieth Anniversary Macintosh (suggested: race)

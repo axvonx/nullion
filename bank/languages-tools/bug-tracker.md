@@ -70,10 +70,10 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Gitee issues (auto)
 - Google Issue Tracker | Buganizer (auto)
 - Debbugs | Debian Bug Tracking System (auto)
+- ChiliProject (auto)
 
 ## Bit Flip
 - TicGit
 
 ## Inbox
 - Targetprocess (suggested: heisenbug)
-- ChiliProject (suggested: heisenbug)

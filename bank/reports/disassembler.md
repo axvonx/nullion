@@ -145,3 +145,14 @@ Bit Flip:
 | links | done | 23 |
 | precision | done | 15 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:09 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): Mocha (The only evidence is a Wikipedia disambiguation page for the title, which may list a namesake rather than a disassembler. No source line names it, and I know of no disassembler or decompiler called Mocha. Mocha is better known as a coffee drink and as a JavaScript test framework, so the answer is not a valid member and the heisenbug tier has no support.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/disassembler.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

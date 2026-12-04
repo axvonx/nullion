@@ -41,7 +41,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - RenderWare (auto)
 - RE Engine (auto)
 - jMonkeyEngine (auto)
-- Luanti (auto)
+- Luanti | Minetest (auto)
 - S&box (auto)
 - EGO (auto)
 - Wolfenstein 3D engine (auto)
@@ -90,6 +90,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
   note: Chris Klimas's open-source tool for branching hypertext fiction.
 - Moai (auto)
 - Horde3D (auto)
+- Spring (auto)
 
 ## Heisenbug
 - Groovie (auto)
@@ -183,6 +184,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Marmalade (auto)
 - AppGameKit (auto)
 - Platinum Arts Sandbox (auto)
+- Kirikiri (auto)
 
 ## Bit Flip
 - Tinsel
@@ -191,9 +193,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 ## Inbox
 - Sim RPG Maker (suggested: race)
 - Future Pinball (suggested: race)
-- Spring (suggested: race)
 - Void Engine (suggested: race)
 - Disrupt Engine (suggested: race)
 - Zero Engine (suggested: heisenbug)
 - Z-machine (suggested: heisenbug)
-- Kirikiri (suggested: heisenbug)

@@ -57,6 +57,8 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - Briar (auto)
 - Paltalk (auto)
 - Ricochet | Ricochet IM (auto)
+- Wickr (auto)
+- Zulip (auto)
 
 ## Heisenbug
 - Olvid (auto)
@@ -93,6 +95,7 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - OMA Instant Messaging and Presence Service | IMPS (auto)
 - QIP (auto)
 - OSCAR | Open System for Communication in Realtime (auto)
+- Xfire (auto)
 
 ## Bit Flip
 - BitlBee
@@ -101,6 +104,3 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - Franz (suggested: race)
 - Ferdium (suggested: heisenbug)
 - IRCv3 (suggested: race)
-- Wickr (suggested: race)
-- Zulip (suggested: race)
-- Xfire (suggested: heisenbug)

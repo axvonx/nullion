@@ -27,7 +27,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - MeeGo (auto)
 - GrapheneOS (auto)
 - Symbian | Symbian OS (auto)
-- Palm OS | Palm Pilot OS (auto)
+- Palm OS | Palm Pilot OS | Garnet OS | Palm OS Cobalt (auto)
 - webOS | Palm webOS | HP webOS (auto)
 - Sailfish OS | Sailfish (auto)
 - Windows 10 Mobile | W10M (auto)
@@ -44,6 +44,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - BlackBerry OS | BB OS (auto)
 - CalyxOS (auto)
 - Series 30 | Nokia Series 30 | Series 30+ (auto)
+- Windows RT (auto)
 
 ## Heisenbug
 - Mer | Mer (software distribution) (auto)
@@ -87,14 +88,11 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Plasma Mobile (auto)
 - PenPoint OS (auto)
 - OpenZaurus (auto)
+- Maemo Leste (auto)
 
 ## Bit Flip
 - Magic Cap
 
 ## Inbox
 - Fuchsia (suggested: leak)
-- Garnet OS (suggested: heisenbug)
-- Palm OS Cobalt (suggested: heisenbug)
-- Windows RT (suggested: race)
 - LiMo (suggested: heisenbug)
-- Maemo Leste (suggested: heisenbug)

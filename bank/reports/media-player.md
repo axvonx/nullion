@@ -237,6 +237,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/media-player.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-04 05:13 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): ffplay.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/media-player.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 19/20 sampled answers are members (95%); 18/20 also have an acceptable tier. Not members: xmms2 (A client-server music daemon like MPD, which the scope excludes as a playback server rather than the player application.).

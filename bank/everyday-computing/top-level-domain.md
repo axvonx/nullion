@@ -133,6 +133,10 @@ id: top-level-domain · domain: everyday-computing · status: approved
 - مصر (auto)
 - 台灣 | 台湾 (auto)
 - ישראל (auto)
+- .ninja (auto)
+- .mov (auto)
+- .horse (auto)
+- .pizza (auto)
 
 ## Heisenbug
 - an (auto)
@@ -392,9 +396,3 @@ id: top-level-domain · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - tp
-
-## Inbox
-- .ninja (suggested: race)
-- .mov (suggested: race)
-- .horse (suggested: race)
-- .pizza (suggested: race)

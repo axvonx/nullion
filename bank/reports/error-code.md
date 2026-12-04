@@ -211,3 +211,14 @@ Bit Flip:
 | links | done | 31 |
 | precision | done | 25 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:10 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): CRC-16-CCITT, CRC-12.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/error-code.md: 0.
+- Left for you in the Inbox: 1 (0 unsure, 1 titles to name, 0 clash with a tiered name).

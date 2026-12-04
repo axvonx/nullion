@@ -3,7 +3,7 @@ id: unix-daemon · domain: os-systems · status: approved
 > Any named background service program on a Unix-like system, as named in its man page or the system's standard service list.
 
 ## Off-by-one
-- cron | crond | vixie cron (auto)
+- cron | crond | vixie cron | cronie (auto)
 - sshd | openssh | ssh daemon (auto)
 - httpd | apache | apache httpd | apache2 | apache2-bin (auto)
 - nginx | nginx server (auto)
@@ -152,6 +152,8 @@ id: unix-daemon · domain: os-systems · status: approved
 - snmptrapd (auto)
 - systemd-timesyncd | timesyncd (auto)
 - swupdate (auto)
+- routed (auto)
+- mongod (auto)
 
 ## Race condition
 - sympa (auto)
@@ -234,6 +236,7 @@ id: unix-daemon · domain: os-systems · status: approved
 - prometheus-postgres-exporter (auto)
 - jabberd | jabberd2 (auto)
 - inspircd (auto)
+- udisksd (auto)
 
 ## Heisenbug
 - auditdistd (auto)
@@ -1188,9 +1191,3 @@ id: unix-daemon · domain: os-systems · status: approved
 ## Bit Flip
 - rpc.sprayd
   note: Answers the spray RPC, which floods a host with packets to measure network throughput.
-
-## Inbox
-- routed (suggested: leak)
-- cronie (suggested: race)
-- udisksd (suggested: race)
-- mongod (suggested: leak)

@@ -52,6 +52,7 @@
  "Gremlin": "Gremlin graph traversal language",
  "ANTLR": "ANTLR parser generator grammar language",
  "PostScript": "PostScript page description language",
+ "TeX": "TeX typesetting markup language",
  "LilyPond": "LilyPond music notation language",
  "troff": "troff roff typesetting markup language",
  "Texinfo": "Texinfo GNU documentation markup language",
@@ -126,6 +127,7 @@
  "Dhall": "Dhall configuration language",
  "XAML": "XAML Extensible Application Markup Language",
  "EBNF": "EBNF Extended Backus-Naur Form notation",
+ "BNF": "Backus-Naur Form grammar notation",
  "Kconfig": "Kconfig Linux kernel configuration language",
  "VCL": "Varnish Configuration Language VCL",
  "Common Expression Language": "Common Expression Language CEL Google",
@@ -163,6 +165,7 @@
  "CUE": "CUE configuration language",
  "PEG": "PEG Parsing Expression Grammar",
  "Metal Shading Language": "Metal Shading Language Apple GPU",
+ "Typst": "Typst typesetting markup language",
  "CUPL": "CUPL programmable logic compiler language",
  "Synopsys Design Constraints": "Synopsys Design Constraints SDC timing",
  "Murphi": "Murphi description language model checker",
@@ -346,5 +349,7 @@
  "Extensible Forms Description Language": "XFDL Extensible Forms Description Language",
  "nML": "nML processor description language",
  "RenderMan Shading Language": "RenderMan Shading Language Pixar RSL",
+ "Cg": "Cg NVIDIA shading language",
+ "Glade XML": "Glade XML GTK user interface description format",
  "GNU poke": "GNU poke binary data structure language"
 }

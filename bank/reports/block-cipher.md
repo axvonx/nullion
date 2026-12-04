@@ -86,3 +86,14 @@ In the bank file but not scored: 3-way, adiantum, aes, anubis, aria, blowfish, c
 
 - **Race condition** (7): QARMA, Akelarre, KeeLoq, MULTI2, ICE, IDEA NXT, Cellular Message Encryption Algorithm
 - **Heisenbug** (48): BATON, BEAR and LION, BaseKing, BassOmatic, CIKS-1, CIPHERUNICORN-A, CIPHERUNICORN-E, COCONUT98, CS-Cipher, Chiasmus, Cobra, Crab, Cryptomeria, DFC, EnRUPT, FEA-M, FROG, GDES, Grand Cru, KN-Cipher, LOKI, Ladder-DES, M6, M8, MESH, MMB, MacGuffin, Madryga, Mercy, MultiSwap, NUSH, New Data Seal, NewDES, Nimbus, PC1, Q, Red Pike, S-1, SAVILLE, SC2000, SHACAL, SHARK, SXAL/MBAL, Spectr-H64, Treyfer, UES, Zodiac, Hasty Pudding
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 04:39 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): LED.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/block-cipher.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

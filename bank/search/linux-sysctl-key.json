@@ -28,6 +28,7 @@
  "net.core.default_qdisc": "Linux sysctl net.core.default_qdisc queueing discipline",
  "fs.nr_open": "Linux sysctl fs.nr_open",
  "kernel.io_uring_disabled": "Linux sysctl kernel.io_uring_disabled io_uring",
+ "kernel.ctrl-alt-del": "Linux kernel sysctl ctrl-alt-del key",
  "kernel.hung_task_panic": "Linux sysctl kernel.hung_task_panic",
  "kernel.softlockup_panic": "Linux sysctl kernel.softlockup_panic soft lockup",
  "kernel.sched_util_clamp_max": "Linux sysctl kernel.sched_util_clamp_max scheduler utilization clamp",

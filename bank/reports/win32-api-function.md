@@ -192,3 +192,14 @@ Bit Flip:
 | links | done | 80 |
 | precision | done | 22 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:20 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): WriteProcessMemory, KeBugCheckEx, closesocket.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/win32-api-function.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

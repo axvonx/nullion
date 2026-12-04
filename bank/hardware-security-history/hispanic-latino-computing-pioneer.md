@@ -11,6 +11,10 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Matías Duarte | Matias Duarte (auto)
 - Héctor García-Molina | Hector Garcia-Molina | Garcia-Molina (auto)
 
+## Race condition
+- Federico Mena Quintero (auto)
+- Juan Linietsky (auto)
+
 ## Heisenbug
 - Manuel Blum | Blum (auto)
 - Ellen Ochoa | Ochoa | Ellen L. Ochoa (auto)
@@ -55,6 +59,4 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Alejandro López-Ortiz (suggested: heisenbug)
 - Rafael Reif (suggested: race)
 - Cecilia Aragon (suggested: race)
-- Federico Mena Quintero (suggested: race)
-- Juan Linietsky (suggested: race)
 - Fernando Pérez (suggested: heisenbug)

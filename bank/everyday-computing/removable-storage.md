@@ -33,6 +33,8 @@ id: removable-storage · domain: everyday-computing · status: approved
 - CD-i (auto)
 - LaserDisc (auto)
 - Super Audio CD | SACD (auto)
+- DVD+R (auto)
+- BD-R (auto)
 
 ## Race condition
 - Mini CD | 8cm CD (auto)
@@ -44,6 +46,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - GD-ROM | Giga Disc (auto)
 - Universal Media Disc | UMD | Universal Media Disk (auto)
 - VideoNow (auto)
+- DIVX | DIVX disc (auto)
 
 ## Heisenbug
 - MD Data (auto)
@@ -98,6 +101,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - Iomega REV (auto)
 - Castlewood Orb (auto)
 - SyQuest SyJet (auto)
+- Quick Disk (auto)
 
 ## Bit Flip
 - Stacked Volumetric Optical Disc
@@ -105,10 +109,6 @@ id: removable-storage · domain: everyday-computing · status: approved
 ## Inbox
 - MD Data 2 (suggested: heisenbug)
 - Iomega Clik! (suggested: race)
-- DVD+R (suggested: leak)
-- BD-R (suggested: leak)
 - CD-ROM XA (suggested: heisenbug)
-- DIVX | DIVX disc (suggested: race)
-- Quick Disk (suggested: heisenbug)
 - Famicom Disk System disk (suggested: heisenbug)
 - Nintendo 64DD disk (suggested: heisenbug)

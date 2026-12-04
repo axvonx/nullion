@@ -10,6 +10,9 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Timnit Gebru | Timnit Gebru AI (auto)
 - Dorothy Vaughan | Dorothy Johnson Vaughan | Dorothy Vaughn (auto)
 
+## Memory leak
+- Christine Darden (auto)
+
 ## Race condition
 - Philip Emeagwali | Phillip Emeagwali (auto)
 - James Mickens (auto)
@@ -56,4 +59,3 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Kaya Thomas (suggested: race)
 - Kelsey Hightower (suggested: leak)
 - Leilani Battle (suggested: race)
-- Christine Darden (suggested: leak)

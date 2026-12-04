@@ -39,6 +39,7 @@
  "LC connector": "LC fiber optic connector",
  "SC connector": "SC fiber optic connector",
  "ST connector": "ST fiber optic connector",
+ "Apple 30-pin dock connector": "Apple 30-pin dock connector",
  "DIN connector": "DIN connector audio MIDI",
  "U.2": "U.2 SFF-8639 drive connector",
  "N connector": "N connector RF coaxial",
@@ -49,6 +50,7 @@
  "SMA connector": "SMA connector RF coaxial",
  "Parallel ATA": "Parallel ATA IDE 40-pin connector",
  "PL-259": "PL-259 UHF connector",
+ "12VHPWR": "12VHPWR PCIe power connector GPU",
  "DB13W3": "DB13W3 connector",
  "SATA Express": "SATA Express connector",
  "Very-high-density cable interconnect": "Very-high-density cable interconnect VHDCI connector",
@@ -106,5 +108,8 @@
  "DIN-5": "DIN-5 MIDI connector",
  "Mini SAS": "Mini SAS storage connector",
  "IEC C14": "IEC 60320 C14 power inlet connector",
+ "Winchester connector": "Winchester connector hard disk interface",
+ "SFF-8482": "SFF-8482 SAS connector SATA power",
+ "Surface Connect": "Microsoft Surface Connect port",
  "Concentric twinax connector": "concentric twinax connector"
 }

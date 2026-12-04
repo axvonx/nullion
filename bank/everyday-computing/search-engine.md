@@ -41,6 +41,7 @@ id: search-engine · domain: everyday-computing · status: approved
 - Skyscanner (auto)
 - PubSub | PubSub (website) (auto)
 - Magellan (auto)
+- AOL Search (auto)
 
 ## Race condition
 - Searx (auto)
@@ -140,4 +141,3 @@ id: search-engine · domain: everyday-computing · status: approved
 
 ## Inbox
 - Galaxy (suggested: heisenbug)
-- AOL Search (suggested: leak)

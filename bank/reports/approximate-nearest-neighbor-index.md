@@ -155,3 +155,14 @@ Bit Flip:
 | links | done | 15 |
 | precision | done | 19 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 04:38 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): GNAT (The only evidence is a Wikipedia article for the Ada compiler, a namesake. The Geometric Near-neighbor Access Tree is an exact metric-space index, which the scope excludes, and no source line names it. Its tier is also off because the Ada compiler name is widely known.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/approximate-nearest-neighbor-index.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

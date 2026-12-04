@@ -55,6 +55,7 @@ id: emulator · domain: everyday-computing · status: approved
 - Dynamips (auto)
 - SheepShaver (auto)
 - Mesen (auto)
+- DOSBox-X (auto)
 
 ## Heisenbug
 - SoftPC | Insignia SoftPC (auto)
@@ -105,6 +106,5 @@ id: emulator · domain: everyday-computing · status: approved
 ## Inbox
 - Cxbx-Reloaded (suggested: heisenbug)
 - Vita3K (suggested: heisenbug)
-- DOSBox-X (suggested: race)
 - Kronos (suggested: heisenbug)
 - FreeDO (suggested: heisenbug)

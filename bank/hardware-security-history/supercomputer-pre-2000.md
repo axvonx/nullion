@@ -27,6 +27,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 
 ## Memory leak
 - Loki (auto)
+- IBM 7030 Stretch (auto)
 
 ## Heisenbug
 - Tera MTA | Cray MTA (auto)
@@ -100,6 +101,3 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 
 ## Bit Flip
 - Heterogeneous Element Processor | HEP
-
-## Inbox
-- IBM 7030 Stretch (suggested: leak)

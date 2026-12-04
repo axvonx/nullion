@@ -34,6 +34,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - dynamic difficulty adjustment | DDA (auto)
 - alpha-beta pruning | alpha-beta | Alpha–beta pruning | αβ pruning | AB pruning (auto)
 - Monte Carlo tree search | MCTS (auto)
+- AlphaZero (auto)
 
 ## Memory leak
 - negamax (auto)
@@ -48,6 +49,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Proximal Policy Optimization | proximal policy optimisation | PPO (auto)
 - CMA-ES | Covariance Matrix Adaptation Evolution Strategy (auto)
 - Deep Deterministic Policy Gradient | DDPG (auto)
+- MuZero (auto)
 
 ## Heisenbug
 - B* (auto)
@@ -99,6 +101,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - OpenAI Gym-style environments (auto)
 - behavior selection algorithm | behaviour selection algorithm (auto)
 - Radiant AI (auto)
+- wander behaviour (auto)
 
 ## Bit Flip
 - proof-number search | PNS
@@ -113,16 +116,13 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - hidden Markov model (suggested: race)
 - Markov decision process (suggested: race)
 - POMDP (partially observable Markov decision process) | POMDP (suggested: heisenbug)
-- wander behaviour (suggested: heisenbug)
 - neural network (suggested: npe)
 - genetic algorithm (suggested: npe)
-- AlphaZero (suggested: npe)
 - deep reinforcement learning (suggested: npe)
 - temporal difference learning (suggested: leak)
 - policy gradient (suggested: race)
 - actor-critic (suggested: race)
 - inverse reinforcement learning (suggested: race)
-- MuZero (suggested: race)
 - trust region policy optimization (suggested: heisenbug)
 - AlphaStar league training (suggested: heisenbug)
 - genetic programming (suggested: leak)

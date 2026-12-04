@@ -278,3 +278,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Weighted edit distance -> edit distance.
 - Rejected to design/inbox-rejected/dynamic-programming-problem.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:09 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): Seam carving (Seam carving is a named image-resizing technique (Avidan and Shamir). Its DP minimum-energy seam search is a subroutine, not the named problem itself, so it is closer to an application than a DP problem. If counted, a niche heisenbug tier is plausible.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Longest palindromic substring.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/dynamic-programming-problem.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

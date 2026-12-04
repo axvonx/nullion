@@ -5,7 +5,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 ## Off-by-one
 - flat shading | flat
 - Phong shading | phong
-- Gouraud shading | gouraud
+- Gouraud shading | gouraud | Smooth shading
 - cel shading | toon shading | cel
 - ray tracing | raytracing | Ray tracing (graphics) (auto)
   note: The photorealistic rendering buzzword everyone reaches for first.
@@ -39,6 +39,8 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Stipple shading (auto)
 - Phong reflection model (auto)
 - Shadow volume (auto)
+- Bidirectional path tracing (auto)
+- Horizon-based ambient occlusion (auto)
 
 ## Heisenbug
 - visibility buffer | vbuffer
@@ -112,8 +114,3 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - Lommel-Seeliger
   note: A lunar-surface reflectance law from 1887 that games still borrow.
-
-## Inbox
-- Smooth shading (suggested: npe)
-- Bidirectional path tracing (suggested: race)
-- Horizon-based ambient occlusion (suggested: race)

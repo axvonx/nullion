@@ -466,3 +466,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/unix-command.md: 0.
 - Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:19 UTC (Sonnet; precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): gunzip (Same program as gzip under another name (gzip -d via link); a variant of gzip, not a separate entry. Tier would fit if kept.); bunzip2 (Same program as bzip2 under another name (bzip2 -d via link); a variant of bzip2, not a separate entry. Tier would fit if kept.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): free, wget, traceroute, scp, nslookup, sudo, visudo, lsblk, mkswap.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/unix-command.md: 0.
+- Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).

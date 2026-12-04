@@ -15,6 +15,11 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Frances Allen | Fran Allen | Frances Elizabeth Allen (auto)
 - Anita Borg (auto)
 - Jeannette Wing (auto)
+- Dorothy Vaughan (auto)
+
+## Memory leak
+- Betty Holberton (auto)
+- Katie Bouman (auto)
 
 ## Race condition
 - Kathleen Booth | Kathleen Britten (auto)
@@ -22,6 +27,10 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Daphne Koller (auto)
 - Shafi Goldwasser | Shafrira Goldwasser | Shafi Goldwasser Turing (auto)
 - Lynn Conway (auto)
+- Klára Dán von Neumann (auto)
+- Mary Kenneth Keller (auto)
+- Limor Fried (auto)
+- Regina Barzilay (auto)
 
 ## Heisenbug
 - Jane Cleland-Huang (auto)
@@ -85,6 +94,7 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Joy Buolamwini (auto)
 - Mary Lou Jepsen (auto)
 - Lucy Suchman (auto)
+- Joanna Rutkowska (auto)
 
 ## Bit Flip
 - Tsong Yueh Chen
@@ -92,12 +102,4 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 ## Inbox
 - Kathleen McNulty (suggested: heisenbug)
 - Frances Holberton (suggested: heisenbug)
-- Betty Holberton (suggested: leak)
-- Dorothy Vaughan (suggested: npe)
-- Klára Dán von Neumann (suggested: race)
-- Mary Kenneth Keller (suggested: race)
 - Lisa Su (suggested: leak)
-- Limor Fried (suggested: race)
-- Katie Bouman (suggested: leak)
-- Joanna Rutkowska (suggested: heisenbug)
-- Regina Barzilay (suggested: race)

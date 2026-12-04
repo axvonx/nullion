@@ -72,11 +72,11 @@ id: bootloader · domain: hardware-security-history · status: approved
 - iBoot (auto)
 - Petitboot (auto)
 - Clover (auto)
+- Smart Boot Manager (auto)
 
 ## Bit Flip
 - PALO
 
 ## Inbox
-- Smart Boot Manager (suggested: heisenbug)
 - shim (suggested: race)
 - Little Kernel (suggested: heisenbug)

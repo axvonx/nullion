@@ -222,3 +222,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/compiler.md: 1.
 - Left for you in the Inbox: 20 (20 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 04:42 UTC (Sonnet; precision check 4/5; flagged (stayed in the Inbox): g++ (g++ is the C++ driver invocation of GCC, not a separate compiler project. Scope excludes invocations, and the only evidence is the GCC article.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): DMD, Poly/ML, ClojureScript, Pascal-P.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/compiler.md: 0.
+- Left for you in the Inbox: 21 (21 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -35,6 +35,14 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Ajay Bhatt (auto)
 - Fei-Fei Li | Li Fei-Fei (auto)
 
+## Memory leak
+- Eric Yuan (auto)
+
+## Race condition
+- Hock Tan (auto)
+- Sehat Sutardja (auto)
+- Weili Dai (auto)
+
 ## Heisenbug
 - Ravindra K. Ahuja (auto)
 - Ashok Agrawala (auto)
@@ -140,7 +148,3 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Ramesh Govindan (suggested: heisenbug)
 - Ravi Sandhu (suggested: race)
 - Shih-Fu Chang (suggested: heisenbug)
-- Hock Tan (suggested: race)
-- Sehat Sutardja (suggested: race)
-- Weili Dai (suggested: race)
-- Eric Yuan (suggested: leak)

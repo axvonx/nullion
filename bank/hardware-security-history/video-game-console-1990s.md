@@ -22,6 +22,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Bandai Pippin | Apple Pippin | Pippin (auto)
 - WonderSwan | Bandai WonderSwan (auto)
 - Atari Jaguar | Jaguar (auto)
+- TurboExpress (auto)
 
 ## Race condition
 - FM Towns Marty | Marty | FM Towns (auto)
@@ -32,6 +33,9 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Amiga CD32 | CD32 | Commodore CD32 (auto)
 - Watara Supervision (auto)
 - Mega Duck (auto)
+- Tiger R-Zone (auto)
+- Commodore CDTV (auto)
+- Commodore 64 Games System (auto)
 
 ## Heisenbug
 - Bandai Playdia | Playdia (auto)
@@ -46,9 +50,3 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 
 ## Bit Flip
 - Super A'Can | Funtech Super A'Can
-
-## Inbox
-- TurboExpress (suggested: leak)
-- Tiger R-Zone (suggested: race)
-- Commodore CDTV (suggested: race)
-- Commodore 64 Games System (suggested: race)

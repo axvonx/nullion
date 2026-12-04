@@ -154,3 +154,14 @@ Bit Flip:
 | links | done | 26 |
 | precision | done | 30 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:12 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (12): Savitzky-Golay filter, 2xSaI, Eagle, Hermite, Blue noise dithering, Black hat transform, Reinhard tone mapping, Gray world, Richardson-Lucy deconvolution, Wavelet denoising, Despeckle, Low-pass filter.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/image-filter.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).

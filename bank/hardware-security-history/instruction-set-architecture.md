@@ -45,6 +45,8 @@ id: instruction-set-architecture · domain: hardware-security-history · status:
 - MAXQ (auto)
 - ColdFire (auto)
 - OpenRISC 1000 (auto)
+- LC-3 (auto)
+- Intel 8085 | 8085 (auto)
 
 ## Race condition
 - Adapteva Epiphany | Epiphany (auto)
@@ -75,6 +77,11 @@ id: instruction-set-architecture · domain: hardware-security-history · status:
 - CR16 (auto)
 - 78K/I | 78K/1 Series (auto)
 - SH-5 | For SH-5 Series (auto)
+- Intel i960 (auto)
+- 65816 (auto)
+- RCA CDP1802 | RCA 1802 (auto)
+- TMS9900 (auto)
+- PDP-10 (auto)
 
 ## Heisenbug
 - C-SKY (auto)
@@ -131,6 +138,10 @@ id: instruction-set-architecture · domain: hardware-security-history · status:
 - 78K0R | 78K0R Series (auto)
 - 78K/0S | 78K/0S Series (auto)
 - DSP1600 (auto)
+- CDC 6600 (auto)
+- Burroughs B5000 (auto)
+- Cray-1 (auto)
+- TMS320C54x (auto)
 
 ## Bit Flip
 - MMIX
@@ -173,14 +184,3 @@ id: instruction-set-architecture · domain: hardware-security-history · status:
 - SX-4 (suggested: heisenbug)
 - SX-ACE (suggested: heisenbug)
 - CDP1802 (suggested: race)
-- Intel i960 (suggested: race)
-- LC-3 (suggested: leak)
-- 65816 (suggested: race)
-- Intel 8085 | 8085 (suggested: leak)
-- RCA CDP1802 | RCA 1802 (suggested: race)
-- TMS9900 (suggested: race)
-- PDP-10 (suggested: race)
-- CDC 6600 (suggested: heisenbug)
-- Burroughs B5000 (suggested: heisenbug)
-- Cray-1 (suggested: heisenbug)
-- TMS320C54x (suggested: heisenbug)

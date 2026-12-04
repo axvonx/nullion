@@ -194,6 +194,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/neural-network-architecture.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-04 05:13 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Bidirectional RNN, Jordan network.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/neural-network-architecture.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## neural-network-architecture
 _Name a neural network architecture_
 

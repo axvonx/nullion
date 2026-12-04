@@ -154,3 +154,14 @@ Bit Flip:
 | links | done | 15 |
 | precision | done | 20 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:07 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Square root modulo n problem (SQROOT).
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cryptographic-hardness-assumption.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

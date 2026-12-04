@@ -148,6 +148,7 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Firebird | Firebird (database server) (auto)
   note: The open-source relational database forked from Borland's InterBase in 2000.
 - EDB Postgres Advanced Server | EnterpriseDB (auto)
+- Visual FoxPro (auto)
 
 ## Heisenbug
 - Hologres (auto)
@@ -270,4 +271,3 @@ id: database · domain: data-graphics-algorithms · status: approved
 ## Inbox
 - DM/BASIS Plus (suggested: heisenbug)
 - Percona XtraDB Cluster (suggested: race)
-- Visual FoxPro (suggested: race)

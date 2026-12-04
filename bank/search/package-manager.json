@@ -48,6 +48,7 @@
  "PackageKit": "PackageKit software management framework Linux",
  "Portage": "Portage Gentoo package manager",
  "Cabal": "Cabal Haskell package manager",
+ "Quicklisp": "Quicklisp Common Lisp library manager",
  "eepm": "eepm Easy Environment Package Manager",
  "Emdebian Grip": "Emdebian Grip package manager",
  "installp": "installp AIX package installer",
@@ -67,5 +68,8 @@
  "Scoop": "Scoop Windows command-line package manager",
  "Fink": "Fink macOS Debian package manager",
  "Synaptic": "Synaptic package manager Debian GUI",
+ "OneGet": "OneGet PowerShell package manager",
+ "Npackd": "Npackd Windows package manager",
+ "AppGet": "AppGet Windows package manager",
  "akku": "Akku Scheme package manager"
 }

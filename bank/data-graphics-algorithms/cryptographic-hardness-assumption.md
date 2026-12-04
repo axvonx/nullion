@@ -18,6 +18,7 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 ## Race condition
 - Subset Sum Problem (auto)
 - quadratic residuosity problem | quadratic residuosity (auto)
+- Square root modulo n problem (SQROOT) | Square roots modulo a composite (auto)
 
 ## Heisenbug
 - decisional composite residuosity | Decisional composite residuosity assumption | DCR (auto)
@@ -77,5 +78,4 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 - Sub-group hiding | subgroup decision assumption | subgroup hiding assumption
 
 ## Inbox
-- Square root modulo n problem (SQROOT) | Square roots modulo a composite (suggested: race)
 - Knapsack problem (suggested: race)

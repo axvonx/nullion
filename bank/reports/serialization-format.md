@@ -79,3 +79,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/serialization-format.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:15 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): JSON5, Hjson, HDF5, NetCDF, CER, Simple Binary Encoding, EDIFACT.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/serialization-format.md: 0.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).

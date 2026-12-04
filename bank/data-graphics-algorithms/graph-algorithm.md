@@ -3,7 +3,7 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm whose input is a graph and whose purpose is to compute a graph property, path, tree, flow or matching.
 
 ## Off-by-one
-- Dijkstra's algorithm | Dijkstra (auto)
+- Dijkstra's algorithm | Dijkstra | Uniform-cost search (auto)
 - A* search | A star | A* | A* search algorithm (auto)
 - breadth-first search | BFS (auto)
 - depth-first search | DFS (auto)
@@ -15,14 +15,14 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - Iterative deepening DFS | IDDFS | iterative deepening depth-first search (auto)
 - Topological sort | toposort | topological sorting (auto)
 - Bellman-Ford algorithm | Bellman-Ford (auto)
-- Floyd-Warshall algorithm | Floyd-Warshall (auto)
+- Floyd-Warshall algorithm | Floyd-Warshall | Warshall's algorithm (auto)
 - Kruskal's algorithm | Kruskal (auto)
 - bidirectional search | bidirectional BFS (auto)
 - Tarjan's strongly connected components algorithm | Tarjan's algorithm | Tarjan's strongly connected components | Tarjan (auto)
   note: Everyone's favorite single-DFS strongly-connected-components flex.
 
 ## Memory leak
-- Hungarian algorithm | Kuhn-Munkres (auto)
+- Hungarian algorithm | Kuhn-Munkres | Kuhn's algorithm (auto)
 - Edmonds-Karp algorithm | Edmonds-Karp (auto)
 
 ## Race condition
@@ -32,6 +32,7 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - Karger's algorithm | Karger (auto)
 - D* (auto)
 - Beam stack search (auto)
+- Leiden algorithm (auto)
 
 ## Heisenbug
 - Christofides algorithm (auto)
@@ -97,7 +98,3 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Nearest neighbour algorithm (suggested: leak)
-- Warshall's algorithm (suggested: race)
-- Uniform-cost search (suggested: race)
-- Kuhn's algorithm (suggested: leak)
-- Leiden algorithm (suggested: race)

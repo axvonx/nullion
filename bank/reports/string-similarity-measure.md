@@ -179,3 +179,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Otsuka-Ochiai coefficient -> Ochiai coefficient, Tanimoto coefficient -> Jaccard index.
 - Rejected to design/inbox-rejected/string-similarity-measure.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:18 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): Block distance (No source line names it as a string measure. The only evidence is a Wikipedia article on Taxicab geometry, which is the L1 metric on numeric vectors, not a string measure. Block distance is not a bag distance or any other in-scope string measure. The race tier cannot be justified for a non-member.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): TF-IDF cosine similarity -> Cosine similarity.
+- Rejected to design/inbox-rejected/string-similarity-measure.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

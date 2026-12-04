@@ -156,3 +156,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/string-matching-algorithm.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:18 UTC (Sonnet; precision check 0/2; flagged (stayed in the Inbox): Simon algorithm (No source line names it. The Wikipedia evidence is Simon's problem, a quantum period-finding problem and namesake, not a pattern-search method. The listed alias Simon's algorithm is the same name, and the method is out of scope.); Smith algorithm (No source line names it. The only evidence is the Wikipedia article Smith–Waterman, a local sequence-alignment method that is out of scope. I know of no string-matching method by this name, so I cannot confirm it exists.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/string-matching-algorithm.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

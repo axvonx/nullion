@@ -267,3 +267,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/computing-benchmark.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:07 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Blender Benchmark, ImageNet Large Scale Visual Recognition Challenge, ARC-AGI.
+- Folded into an existing answer as an alias (1): MemTest86+ -> MemTest86.
+- Rejected to design/inbox-rejected/computing-benchmark.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

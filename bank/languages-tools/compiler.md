@@ -68,6 +68,8 @@ id: compiler · domain: languages-tools · status: approved
 - QuickBASIC (auto)
 - Turbo Ada (auto)
 - CLISP (auto)
+- DMD (auto)
+- ClojureScript (auto)
 
 ## Race condition
 - MLton (auto)
@@ -100,6 +102,7 @@ id: compiler · domain: languages-tools · status: approved
 - Koka (auto)
 - 8c | Plan 9's 8c (auto)
 - Digital Mars DMC (auto)
+- Poly/ML (auto)
 
 ## Heisenbug
 - Gerbil | Gerbil Scheme (auto)
@@ -225,6 +228,7 @@ id: compiler · domain: languages-tools · status: approved
 - ecj (auto)
 - fsc (auto)
 - Zortech C++ (auto)
+- Pascal-P (auto)
 
 ## Bit Flip
 - mrustc
@@ -252,7 +256,3 @@ id: compiler · domain: languages-tools · status: approved
 - PyPy (suggested: leak)
 - mruby (suggested: race)
 - g++ (suggested: npe)
-- DMD (suggested: leak)
-- Poly/ML (suggested: race)
-- ClojureScript (suggested: leak)
-- Pascal-P (suggested: heisenbug)

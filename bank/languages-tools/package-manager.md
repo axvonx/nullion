@@ -58,6 +58,7 @@ id: package-manager · domain: languages-tools · status: approved
 - PackageKit (auto)
 - Portage | Gentoo Portage (auto)
 - Cabal (auto)
+- Quicklisp (auto)
 
 ## Heisenbug
 - eepm | Easy Package Manager (auto)
@@ -79,12 +80,9 @@ id: package-manager · domain: languages-tools · status: approved
 - Scoop (auto)
 - Fink (auto)
 - Synaptic (auto)
+- OneGet (auto)
+- Npackd (auto)
+- AppGet (auto)
 
 ## Bit Flip
 - akku
-
-## Inbox
-- Quicklisp (suggested: race)
-- OneGet (suggested: heisenbug)
-- Npackd (suggested: heisenbug)
-- AppGet (suggested: heisenbug)

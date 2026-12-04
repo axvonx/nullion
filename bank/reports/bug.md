@@ -36,3 +36,13 @@ In the bank file but not scored: aba problem, algorithm downgrade, ansi injectio
 
 ### Added, by tier
 
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 04:39 UTC (Sonnet; precision check 3/4; flagged (stayed in the Inbox): phase-of-the-moon bug (No source line names it, and I cannot confirm it as an established named kind of defect. It reads as a joke or folklore phrase rather than a term experts use. Heisenbug is too deep a tier for an unverified, obscure name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): wild pointer, catastrophic cancellation, silent data corruption.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/bug.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

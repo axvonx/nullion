@@ -39,6 +39,7 @@ id: arm-core · domain: hardware-security-history · status: approved
 - Cortex-A32 (auto)
 - Cortex-R7 (auto)
 - Cyclone (auto)
+- Oryon (auto)
 
 ## Heisenbug
 - C1-Nano (auto)
@@ -109,5 +110,4 @@ id: arm-core · domain: hardware-security-history · status: approved
 
 ## Inbox
 - Mongoose (suggested: race)
-- Oryon (suggested: race)
 - Blizzard (suggested: heisenbug)

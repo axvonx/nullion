@@ -297,3 +297,14 @@ Bit Flip:
 | links | done | 78 |
 | precision | done | 27 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 04:42 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Branching program, Fractran, Mu-recursive functions.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/computational-model.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

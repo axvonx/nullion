@@ -48,7 +48,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - GFXBench (auto)
 - kdiskmark (auto)
 - IMB | Intel MPI Benchmarks (auto)
-- MemTest86 (auto)
+- MemTest86 | MemTest86+ (auto)
 - Unigine Valley (auto)
 - Octane (auto)
 - JetStream | JetStream 2 (auto)
@@ -88,6 +88,8 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - bombardier (auto)
 - SIPp (auto)
 - oha (auto)
+- Blender Benchmark (auto)
+- ARC-AGI (auto)
 
 ## Race condition
 - glmark2 (auto)
@@ -105,6 +107,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - asv | py-asv | airspeed velocity (auto)
 - ioping (auto)
 - plow (auto)
+- ImageNet Large Scale Visual Recognition Challenge (auto)
 
 ## Heisenbug
 - BIG-Bench Hard | BBH (auto)
@@ -250,7 +253,3 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 
 ## Inbox
 - ILSVRC (suggested: race)
-- MemTest86+ (suggested: leak)
-- Blender Benchmark (suggested: leak)
-- ImageNet Large Scale Visual Recognition Challenge (suggested: race)
-- ARC-AGI (suggested: leak)

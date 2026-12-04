@@ -190,3 +190,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/git-hosting-service.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:10 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): GitGud (No source line names it, and I can't confirm a git hosting service by this name from memory. Unsure it exists, so not a member. Tier 'race' is not plausible for an unverified name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/git-hosting-service.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

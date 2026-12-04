@@ -38,6 +38,7 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 
 ## Race condition
 - kernel.io_uring_disabled (auto)
+- kernel.ctrl-alt-del (auto)
 
 ## Heisenbug
 - kernel.hung_task_panic | /proc/sys/kernel/hung_task_panic (auto)
@@ -93,6 +94,3 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 
 ## Bit Flip
 - net.ipv4.vs.sync_qlen_max | /proc/sys/net/ipv4/vs/sync_qlen_max
-
-## Inbox
-- kernel.ctrl-alt-del (suggested: race)

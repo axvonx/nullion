@@ -3,11 +3,11 @@ id: web-browser · domain: everyday-computing · status: approved
 > Any web browser, current or historical, by its product name (Mosaic, Lynx, Ladybird); engines, extensions and forks' version numbers are not browsers.
 
 ## Off-by-one
-- Safari | Safari (web browser) | Apple Safari (auto)
+- Safari | Safari (web browser) | Apple Safari | Mobile Safari (auto)
 - Microsoft Edge | MS Edge | Project Spartan | Edge (auto)
 - Internet Explorer | MSIE | Windows Internet Explorer | Microsoft Internet Explorer (auto)
 - Google Chrome | Chrome (auto)
-- Firefox | MozillaFirefox (auto)
+- Firefox | MozillaFirefox | Phoenix (auto)
 
 ## Works on my machine
 - Lynx | Lynx (web browser) | Lynx browser
@@ -139,6 +139,7 @@ id: web-browser · domain: everyday-computing · status: approved
 - Cake Browser (auto)
 - Cyberdog (auto)
 - Iridium (auto)
+- Emacs/W3 (auto)
 
 ## Bit Flip
 - Erwise
@@ -147,9 +148,6 @@ id: web-browser · domain: everyday-computing · status: approved
 - LibreLynx Lite (suggested: heisenbug)
 - Edbrowse (suggested: race)
 - Spyglass Mosaic (suggested: race)
-- Phoenix (suggested: race)
-- Emacs/W3 (suggested: heisenbug)
-- Mobile Safari (suggested: leak)
 - Vanadium (suggested: race)
 - Opera GX (suggested: leak)
 - Gosub (suggested: race)

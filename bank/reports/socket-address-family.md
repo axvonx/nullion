@@ -160,3 +160,14 @@ Bit Flip:
 | links | done | 27 |
 | precision | done | 27 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:15 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): AF_MPLS (No source line names it, and I am not confident Linux or BSD socket headers define AF_MPLS as a socket domain, so it cannot be confirmed to exist. Heisenbug is plausible for an obscure family.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): AF_IB.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/socket-address-family.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

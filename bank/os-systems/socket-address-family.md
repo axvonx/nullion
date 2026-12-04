@@ -73,10 +73,10 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_HYPERV | Hyper-V sockets (auto)
 - AF_CCITT | CCITT (auto)
 - AF_ALG | PF_ALG (auto)
+- AF_IB (auto)
 
 ## Bit Flip
 - AF_QIPCRTR | qrtr | PF_QIPCRTR
 
 ## Inbox
 - AF_MPLS (suggested: heisenbug)
-- AF_IB (suggested: heisenbug)

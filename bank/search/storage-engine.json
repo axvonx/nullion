@@ -24,6 +24,7 @@
  "Tokyo Cabinet": "Tokyo Cabinet key-value database library",
  "ForestDB": "ForestDB key-value storage engine Couchbase",
  "Badger": "Badger key-value database Go Dgraph",
+ "MMAPv1": "MongoDB MMAPv1 storage engine",
  "TempTable": "TempTable storage engine MySQL MariaDB",
  "PostgreSQL heap": "PostgreSQL heap table access method storage",
  "Videx": "Videx storage engine MySQL",
@@ -62,5 +63,6 @@
  "Falcon": "Falcon storage engine MySQL",
  "FASTER": "FASTER key-value store Microsoft Research",
  "Jet": "Jet database engine Microsoft",
+ "Gemini": "Gemini MySQL storage engine",
  "OQGRAPH": "OQGRAPH storage engine MySQL graph"
 }

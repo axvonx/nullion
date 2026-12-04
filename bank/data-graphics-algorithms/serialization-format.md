@@ -41,12 +41,17 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - WDDX (auto)
 - IDoc (auto)
 - Apache Arrow (auto)
+- JSON5 (auto)
+- HDF5 (auto)
 
 ## Race condition
 - Fast Infoset (auto)
 - Turtle (auto)
 - Recutils (auto)
 - D-Bus | D-Bus Message Protocol (auto)
+- Hjson (auto)
+- NetCDF (auto)
+- EDIFACT (auto)
 
 ## Heisenbug
 - Bencode | BitTorrent bencode (auto)
@@ -75,6 +80,8 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - DER (auto)
 - XER (auto)
 - JER (auto)
+- CER (auto)
+- Simple Binary Encoding (auto)
 
 ## Bit Flip
 - Ion | Amazon Ion
@@ -84,14 +91,7 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - XML-RPC (suggested: leak)
 - HL7 | Health Level 7 (suggested: leak)
 - FHIR | Fast Healthcare Interoperability Resources (suggested: leak)
-- JSON5 (suggested: leak)
-- Hjson (suggested: race)
 - HOCON (suggested: race)
 - JSONC (suggested: race)
-- HDF5 (suggested: leak)
-- NetCDF (suggested: race)
-- CER (suggested: heisenbug)
-- Simple Binary Encoding (suggested: heisenbug)
 - EDI (suggested: race)
-- EDIFACT (suggested: race)
 - FIX (suggested: race)

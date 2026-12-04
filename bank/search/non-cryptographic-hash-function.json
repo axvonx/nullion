@@ -22,6 +22,7 @@
  "SimHash": "SimHash locality-sensitive hashing",
  "Fletcher-4": "Fletcher-4 checksum algorithm",
  "fasthash32": "fasthash32 non-cryptographic hash function",
+ "CRC-24": "CRC-24 cyclic redundancy check checksum",
  "Chaskey": "Chaskey lightweight MAC algorithm",
  "Edon-R": "Edon-R cryptographic hash function",
  "a5hash": "a5hash hash function",
@@ -83,5 +84,6 @@
  "SYSV checksum": "SysV Unix checksum algorithm",
  "Toeplitz Hash Algorithm": "Toeplitz hash algorithm",
  "Rabin fingerprint": "Rabin fingerprint rolling hash",
+ "Internet checksum": "Internet checksum RFC 1071",
  "MeowHash": "MeowHash hash function"
 }

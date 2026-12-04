@@ -227,3 +227,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/testing-technique.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:18 UTC (Sonnet; precision check 2/3; flagged (stayed in the Inbox): Static testing (A broad ISTQB category (static versus dynamic testing) that does not exercise software, so it falls outside the scope's 'finding defects by exercising software'. Its only evidence is the 'Static program analysis' article, which is a neighbouring tooling topic rather than this testing term. Tier is plausible for testers.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Function coverage, Alpha testing.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/testing-technique.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

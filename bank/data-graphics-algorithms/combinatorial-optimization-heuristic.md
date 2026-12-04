@@ -24,6 +24,9 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - stochastic hill climbing (auto)
 - ant system (auto)
 
+## Memory leak
+- random-restart hill climbing (auto)
+
 ## Heisenbug
 - Kernighan–Lin algorithm | Kernighan-Lin | Kernighan-Lin algorithm | KL heuristic (auto)
 - guided local search | GLS (auto)
@@ -95,5 +98,4 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - rider optimization algorithm
 
 ## Inbox
-- random-restart hill climbing (suggested: leak)
 - quantum annealing (suggested: race)

@@ -14,6 +14,7 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 - G | General-Purpose | IMAFD (auto)
 - V extension | V | Vector | RVV | Vector Extension (auto)
   note: The Vector extension — the headline RISC-V letter almost everyone names first.
+- I (auto)
 
 ## Memory leak
 - H | Hypervisor | H extension (auto)
@@ -90,6 +91,3 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 ## Bit Flip
 - Zimop
   note: May-Be-Operations: reserves safe no-op encodings for forward-compatible hints like CFI.
-
-## Inbox
-- I (suggested: npe)

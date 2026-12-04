@@ -192,3 +192,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/arm-core.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 04:39 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): Blizzard (Not an ARM core. The Wikipedia article is about the game company or a namesake, not a CPU core design. Heisenbug tier is also implausible for a non-answer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Oryon.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/arm-core.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

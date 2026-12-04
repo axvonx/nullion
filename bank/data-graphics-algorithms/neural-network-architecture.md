@@ -34,6 +34,9 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - MobileNetV2 (auto)
 - WaveNet (auto)
 
+## Memory leak
+- Bidirectional RNN (auto)
+
 ## Race condition
 - Cerebellar model articulation controller | CMAC (auto)
 - Efficiently updatable neural network | NNUE (auto)
@@ -119,11 +122,10 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Stacked autoencoder | SAE (auto)
 - Memory network | MemNN (auto)
 - Neocognitron (auto)
+- Jordan network (auto)
 
 ## Bit Flip
 - Compositional pattern-producing network | CPPN
 
 ## Inbox
 - H3 (suggested: heisenbug)
-- Bidirectional RNN (suggested: leak)
-- Jordan network (suggested: heisenbug)

@@ -85,6 +85,7 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - AVX10.2 (auto)
 - Enhanced 3DNow! | 3DNow+ (auto)
 - SPE | Signal Processing Engine | PowerPC SPE (auto)
+- iWMMXt (auto)
 
 ## Bit Flip
 - Extended MMX
@@ -92,5 +93,4 @@ id: simd-extension · domain: hardware-security-history · status: approved
 ## Inbox
 - FMA3 (suggested: race)
 - FMA4 (suggested: heisenbug)
-- iWMMXt (suggested: heisenbug)
 - MIPS-3D (suggested: heisenbug)

@@ -41,6 +41,7 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Liblouis (auto)
 - BRLTTY | Braille TTY (auto)
 - Switch Control | macOS Switch Control (auto)
+- Tobii Communicator (auto)
 
 ## Heisenbug
 - Window-Eyes (auto)
@@ -109,12 +110,11 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Emacspeak (auto)
 - Braille Edge (auto)
 - Tobii Pathfinder (auto)
+- Grid 3 (auto)
+- LAMP Words for Life (auto)
 
 ## Bit Flip
 - Gnopernicus
 
 ## Inbox
 - IBM ViaVoice (suggested: heisenbug)
-- Grid 3 (suggested: heisenbug)
-- LAMP Words for Life (suggested: heisenbug)
-- Tobii Communicator (suggested: race)

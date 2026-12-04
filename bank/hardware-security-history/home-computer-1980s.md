@@ -37,16 +37,19 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Apple I | apple1 (auto)
 - MSX | MSX2 | MSX computer (auto)
 - Altair 8800 (auto)
+- Amstrad PCW (auto)
 
 ## Race condition
 - Timex Sinclair 1000 | TS1000 (auto)
 - Coleco Adam (auto)
 - Dragon 32 | Dragon 32K | Dragon Data 32 (auto)
 - Kaypro II | Kaypro 2 (auto)
-- Acorn Archimedes | aa310 | A310 (auto)
+- Acorn Archimedes | aa310 | A310 | Acorn Archimedes A3000 (auto)
 - Sinclair QL (auto)
 - Sharp X68000 | x68k | X68000 (auto)
 - Osborne 1 | Osborne I (auto)
+- FM Towns (auto)
+- Amstrad PC1512 (auto)
 
 ## Heisenbug
 - Sharp MZ-700 | mz700 (auto)
@@ -88,10 +91,6 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 ## Inbox
 - Apple IIc (suggested: leak)
 - Atari 130XE (suggested: leak)
-- Amstrad PCW (suggested: leak)
 - NEC PC-9801 (suggested: race)
-- FM Towns (suggested: race)
 - Amiga 2000 (suggested: race)
 - Atari Mega ST (suggested: race)
-- Acorn Archimedes A3000 (suggested: race)
-- Amstrad PC1512 (suggested: race)

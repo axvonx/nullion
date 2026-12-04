@@ -74,6 +74,7 @@ id: parser-generator · domain: languages-tools · status: approved
 - Pegen (auto)
 - Rascal (auto)
 - META II (auto)
+- Pegged (auto)
 
 ## Bit Flip
 - S/SL | S/SL programming language
@@ -84,5 +85,4 @@ id: parser-generator · domain: languages-tools · status: approved
 - TWS (suggested: heisenbug)
 - Eli (suggested: heisenbug)
 - Mouse (suggested: heisenbug)
-- Pegged (suggested: heisenbug)
 - SPARK (suggested: heisenbug)

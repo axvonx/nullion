@@ -243,3 +243,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/cryptographic-attack.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:07 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): Hill climbing cryptanalysis (Descriptive phrase for applying the generic hill-climbing optimisation technique to ciphers, not a named attack of its own. No source line names it.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Banburismus, Second-preimage attack, Baby-step giant-step, Fermat's factorization attack, ROBOT attack, Triple handshake attack.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cryptographic-attack.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -21,6 +21,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 
 ## Memory leak
 - Dual EC DRBG | Dual EC | Dual Elliptic Curve Deterministic Random Bit Generator (auto)
+- RC4 (auto)
 
 ## Heisenbug
 - Tausworthe generator | taus | taus113 | taus88 | Tausworthe (auto)
@@ -64,7 +65,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - Wichmann-Hill (auto)
 - Threefry (auto)
 - Knuth's subtractive generator | ran3 (auto)
-- Lehmer generator | Lehmer random number generator | Lehmer RNG (auto)
+- Lehmer generator | Lehmer random number generator | Lehmer RNG | Multiplicative congruential generator (auto)
 - xoroshiro128** (auto)
 - xoshiro256++ (auto)
 - xoshiro128** (auto)
@@ -89,7 +90,3 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 
 ## Bit Flip
 - Self-shrinking generator
-
-## Inbox
-- Multiplicative congruential generator (suggested: leak)
-- RC4 (suggested: leak)

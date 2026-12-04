@@ -1,6 +1,5 @@
 {
  "k-means": "k-means clustering algorithm",
- "Mean Shift": "Mean Shift clustering algorithm",
  "agglomerative clustering": "agglomerative hierarchical clustering",
  "DBSCAN": "DBSCAN density-based clustering",
  "spectral clustering": "spectral clustering algorithm",
@@ -10,8 +9,9 @@
  "HDBSCAN": "HDBSCAN hierarchical density-based clustering",
  "fuzzy c-means": "fuzzy c-means clustering algorithm",
  "OPTICS": "OPTICS density-based clustering algorithm",
+ "Mean Shift": "Mean Shift clustering algorithm",
  "self-organizing map": "self-organizing map clustering neural network",
- "Latent class analysis": "Latent class analysis statistical clustering",
+ "Possibilistic c-means": "Possibilistic c-means clustering",
  "Elkan's k-means": "Elkan's k-means clustering algorithm",
  "CLARANS": "CLARANS clustering algorithm",
  "ROCK": "ROCK categorical clustering algorithm",
@@ -65,5 +65,6 @@
  "Neighbor joining": "Neighbor joining phylogenetics algorithm",
  "WPGMA": "WPGMA weighted pair group method with arithmetic mean clustering",
  "HCS clustering": "HCS clustering Highly Connected Subgraphs algorithm",
+ "Latent class analysis": "Latent class analysis statistical clustering",
  "BIRCH": "BIRCH hierarchical clustering algorithm"
 }

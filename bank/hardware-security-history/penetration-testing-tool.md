@@ -46,6 +46,7 @@ id: penetration-testing-tool · domain: hardware-security-history · status: app
 - Responder (auto)
 - Gophish (auto)
 - Impacket (auto)
+- Netcat (auto)
 
 ## Memory leak
 - American Fuzzy Lop | AFL (auto)
@@ -82,5 +83,4 @@ id: penetration-testing-tool · domain: hardware-security-history · status: app
 - Garak
 
 ## Inbox
-- Netcat (suggested: npe)
 - SearchSploit (suggested: race)

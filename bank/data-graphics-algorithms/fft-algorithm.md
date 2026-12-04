@@ -10,6 +10,7 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Null pointer exception
 - FFTW | Fastest Fourier Transform in the West (auto)
+- Schönhage-Strassen (auto)
 
 ## Memory leak
 - split-radix FFT | Split-radix FFT algorithm (auto)
@@ -70,6 +71,3 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - Cyclotomic fast Fourier transform
-
-## Inbox
-- Schönhage-Strassen (suggested: npe)

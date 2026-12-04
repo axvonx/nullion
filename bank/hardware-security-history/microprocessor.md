@@ -25,11 +25,15 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - Zen | AMD Zen (auto)
 - 4004 | Intel 4004 (auto)
 - 68000 | Motorola 68000 | MC68000 | 68k | m68k (auto)
+- Sandy Bridge (auto)
+- Bulldozer (auto)
 
 ## Memory leak
 - Stanford MIPS (auto)
 - Xtensa | Tensilica Xtensa (auto)
 - MicroBlaze | Xilinx MicroBlaze (auto)
+- Golden Cove (auto)
+- Firestorm (auto)
 
 ## Race condition
 - 65816 | 65C816 (auto)
@@ -41,6 +45,7 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - 6800 | Motorola 6800 | MC6800 (auto)
 - Motorola 68020 | 68020 | MC68020 (auto)
 - NEORV32 (auto)
+- Ricoh 2A03 (auto)
 
 ## Heisenbug
 - Fairchild F8 (auto)
@@ -109,9 +114,4 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - LR35902
 
 ## Inbox
-- Ricoh 2A03 (suggested: race)
 - iAPX 432 (suggested: leak)
-- Sandy Bridge (suggested: npe)
-- Bulldozer (suggested: npe)
-- Golden Cove (suggested: leak)
-- Firestorm (suggested: leak)

@@ -74,10 +74,12 @@ id: testing-technique · domain: languages-tools · status: approved
 - playtest (auto)
 - Use case testing (auto)
 - fault injection | error injection | fault injection testing (auto)
+- Alpha testing (auto)
 
 ## Memory leak
 - Symbolic execution | symbolic execution testing (auto)
 - Model checking (auto)
+- Function coverage (auto)
 
 ## Race condition
 - modified condition/decision coverage | MC/DC (auto)
@@ -128,9 +130,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - X-machine testing | stream X-machine testing | Stream X-Machine
 
 ## Inbox
-- Function coverage (suggested: leak)
 - Loop coverage (suggested: race)
 - Edge coverage (suggested: leak)
-- Alpha testing (suggested: npe)
 - Dogfooding (suggested: leak)
 - Static testing (suggested: npe)

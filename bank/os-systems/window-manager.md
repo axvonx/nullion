@@ -93,9 +93,7 @@ id: window-manager · domain: os-systems · status: approved
 - ion3 (auto)
 - 9wm (auto)
 - lwm (auto)
+- Beryl (auto)
 
 ## Bit Flip
 - Qvwm
-
-## Inbox
-- Beryl (suggested: heisenbug)

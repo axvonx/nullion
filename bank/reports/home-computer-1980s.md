@@ -301,3 +301,14 @@ Bit Flip:
 | links | done | 29 |
 | precision | done | 35 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:11 UTC (Sonnet; precision check 3/6; flagged (stayed in the Inbox): Atari 130XE (A revision within the Atari 8-bit XL/XE line, analogous to excluded per-variant revision names. Wikipedia article 'Atari 8-bit computers' is the only evidence; it covers the family, not a separate entry.); NEC PC-9801 (Primarily a business-oriented Japanese PC line, not one marketed for home use, so it fails the home-oriented qualifier. Wikipedia article 'PC-98' is evidence of existence. Race-tier specialist knowledge is plausible.); Apple IIc (Apple IIc is a variant of the Apple II line; the scope says Apple II variants count under Apple II, not separately. Wikipedia article 'Apple IIc' is evidence of existence, not of a separate entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Amstrad PCW, FM Towns, Amstrad PC1512.
+- Folded into an existing answer as an alias (1): Acorn Archimedes A3000 -> Acorn Archimedes.
+- Rejected to design/inbox-rejected/home-computer-1980s.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

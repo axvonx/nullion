@@ -4,7 +4,6 @@
  "breadth-first search": "breadth-first search graph algorithm",
  "depth-first search": "depth-first search graph algorithm",
  "PageRank": "PageRank graph algorithm",
- "Tarjan's strongly connected components algorithm": "Tarjan's strongly connected components algorithm",
  "Prim's algorithm": "Prim's minimum spanning tree algorithm",
  "Ford-Fulkerson algorithm": "Ford-Fulkerson maximum flow algorithm",
  "Iterative deepening DFS": "iterative deepening depth-first search",
@@ -13,6 +12,7 @@
  "Floyd-Warshall algorithm": "Floyd-Warshall all-pairs shortest path algorithm",
  "Kruskal's algorithm": "Kruskal's minimum spanning tree algorithm",
  "bidirectional search": "bidirectional search graph algorithm",
+ "Tarjan's strongly connected components algorithm": "Tarjan's strongly connected components algorithm",
  "Hungarian algorithm": "Hungarian algorithm assignment matching",
  "Edmonds-Karp algorithm": "Edmonds-Karp maximum flow algorithm",
  "Kosaraju's algorithm": "Kosaraju's strongly connected components algorithm",
@@ -20,7 +20,8 @@
  "Louvain method": "Louvain method community detection graph",
  "Karger's algorithm": "Karger's minimum cut algorithm",
  "D*": "D* Stentz dynamic path planning algorithm",
- "TrustRank": "TrustRank link analysis algorithm",
+ "Beam stack search": "beam stack search graph search algorithm",
+ "Leiden algorithm": "Leiden algorithm community detection",
  "Christofides algorithm": "Christofides algorithm traveling salesman approximation",
  "Brandes' algorithm": "Brandes algorithm betweenness centrality",
  "Yen's algorithm": "Yen's k shortest paths algorithm",
@@ -76,6 +77,6 @@
  "Suurballe's algorithm": "Suurballe's algorithm disjoint paths",
  "Tarjan's off-line lowest common ancestors algorithm": "Tarjan offline lowest common ancestors algorithm",
  "Fringe search": "fringe search pathfinding algorithm",
- "Beam stack search": "beam stack search graph search algorithm",
+ "TrustRank": "TrustRank link analysis algorithm",
  "Gomory-Hu tree": "Gomory-Hu tree minimum cut graph"
 }

@@ -173,6 +173,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/mobile-operating-system.md: 2.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-04 05:13 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Windows RT, Maemo Leste.
+- Folded into an existing answer as an alias (2): Garnet OS -> Palm OS, Palm OS Cobalt -> Palm OS.
+- Rejected to design/inbox-rejected/mobile-operating-system.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.

@@ -472,3 +472,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/domain-specific-language.md: 1.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:09 UTC (Sonnet; precision check 5/6; flagged (stayed in the Inbox): m4 (m4 is a general-purpose macro processor, not a language built for one domain, so it falls under the scope's general-purpose exclusion. The vim line only shows a syntax file exists. The tier is specialist-level in any case.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): TeX, Typst, BNF, Cg, Glade XML.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/domain-specific-language.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).

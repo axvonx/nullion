@@ -184,3 +184,14 @@ Bit Flip:
 | links | done | 33 |
 | precision | done | 30 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-04 05:14 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): RC4.
+- Folded into an existing answer as an alias (1): Multiplicative congruential generator -> Lehmer generator.
+- Rejected to design/inbox-rejected/pseudorandom-number-generator.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

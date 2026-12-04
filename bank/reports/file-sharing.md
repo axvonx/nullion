@@ -162,6 +162,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/file-sharing.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-04 05:10 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): FrostWire, Nicotine+.
+- Folded into an existing answer as an alias (1): FlylinkDC++ -> Direct Connect.
+- Rejected to design/inbox-rejected/file-sharing.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## file-sharing
 _Name a file-sharing network or program_
 

@@ -51,6 +51,8 @@ id: architectural-pattern · domain: languages-tools · status: approved
 ## Memory leak
 - Passive view | Passive View pattern (auto)
 - Hierarchical model-view-controller | HMVC (auto)
+- Two-tier architecture (auto)
+- Enterprise service bus (auto)
 
 ## Race condition
 - Model-View-Intent | MVI (auto)
@@ -85,7 +87,5 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Action–domain–responder
 
 ## Inbox
-- Two-tier architecture (suggested: leak)
-- Enterprise service bus (suggested: leak)
 - Data lakehouse (suggested: heisenbug)
 - Primary-replica (suggested: race)

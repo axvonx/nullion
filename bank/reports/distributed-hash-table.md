@@ -162,3 +162,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/distributed-hash-table.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-04 05:09 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Vivaldi-coordinate overlays.
+- Folded into an existing answer as an alias (1): Distributed sloppy hash table (DSHT) -> Coral.
+- Rejected to design/inbox-rejected/distributed-hash-table.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
