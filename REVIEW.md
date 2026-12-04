@@ -40,16 +40,19 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
   day: rated too easy (color-space 1, markup-language 1, complexity-class 2, quantum-algorithm 2, woman-in-computing 1
   while black-computing-pioneer is 3 and aapi-computing-pioneer 4) and too hard (timekeeping-bug 3, it-outage 2).
   Edit the file directly (or tell Claude the changes), then `npm run bank:schedule`: only days after today move.
-- **Recency lift (whole-bank dry-run, 2026-12-04):** `design/recency/summary.md` lists every `(auto)` tail line a
-  confirmed two-year rise would lift one tier (`scripts/bank/recency.py`, rule in `docs/answer-bank.md`): 41 lines
-  across the 202 approved categories (30,721 answers), each with its signals and the people behind its mentions;
-  14 of them in operating-system (new releases and distributions). Nothing is applied: `score.py --recency --apply`
-  waits for your yes. Doubtful ones to look at first: Zed (software-license; its article is the text editor's),
-  Knoppix (102 people, but in 35 threads), Visopsys and AnduinOS (just over both bars), Azure Linux.
-- **Borrowed Wikipedia articles: 73 fixed, the rest unmeasured (2026-12-04).** `scripts/bank/not-this-article.json`
+- **Apply the re-score? (dry-run, 2026-12-04):** `score.py --recency --apply` over the 202 approved categories would
+  move 711 of 30,581 `(auto)` lines: 42 recency lifts (`design/recency/summary.md`, each with its signals and the
+  people behind its mentions) and 669 by the plain re-score (502 toward rarer, 167 toward commoner; 61 are answers
+  whose borrowed article was removed, 175 are the gap sweep's new answers, 433 older lines; 119 in systemd-directive,
+  50 in software-license). Nothing is applied. Doubtful lifts to look at first: Knoppix (102 people, but in 35
+  threads), Visopsys and AnduinOS (just over both bars), Azure Linux (burst only).
+- **GitHub stars alone hold 301 tail tiers** (of 25,530 `(auto)` tail lines): 208 sit in Race condition and 64 in
+  Memory leak that would be Heisenbug without their stars, 29 in Memory leak that would be Race condition
+  (code-formatter 22, programming-language 22, typeface 17). Keep stars as sufficient evidence for a tool?
+- **Borrowed Wikipedia articles: 75 fixed, the rest unmeasured (2026-12-04).** `scripts/bank/not-this-article.json`
   now tells the links stage and `score.py` "not this article" (owner: a maker's or parent's article is not the
-  answer's renown). In it: 23 namesakes (Mozart the composer, WPG's Winnipeg, Zed the text editor, Cronus, Helium,
-  Mallard...) and 50 maker or parent-topic articles (five game engines' studios, dtwm, AF_OSI, `/dev/psaux`...), all
+  answer's renown). In it: 24 namesakes (Mozart the composer, WPG's Winnipeg, Zed the text editor, Cronus, Helium,
+  Mallard...) and 51 maker, parent-topic or plainly wrong articles (five game engines' studios, dtwm, AF_OSI, `/dev/psaux`...), all
   from the recency reports' section 5; their links are removed. Not done: that section only shows answers nobody on
   Hacker News ever mentioned, so other answers in the same categories still borrow a parent's readers
   (socket-address-family, linux-device-node, simd-extension are mostly parent links). Decide: a judge pass over every
