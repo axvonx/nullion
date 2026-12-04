@@ -259,21 +259,13 @@ status: draft
 Last {n} days
 
 ## player.achievements.count
-where: the Achievements tab, right of the hex counter
+where: the top of the Achievements tab
 when: the Achievements tab is shown
 max: 30
 vars: {earned}, {total}
 status: draft
 
 {earned} of {total} earned
-
-## player.achievements.new
-where: a tag beside an achievement's name
-when: it was earned since the player last opened the tab
-max: 6
-status: draft
-
-NEW
 
 ## player.achievements.hidden
 where: an achievement's name
@@ -282,6 +274,157 @@ max: 6
 status: draft
 
 ???
+
+## player.achievements.open-all
+where: a key at the top of the Achievements tab
+when: some earned achievements are still unopened
+max: 16
+vars: {n}
+status: draft
+
+Open all {n}
+
+## player.achievements.unread-label
+where: an unopened plate, read aloud
+when: an earned achievement is waiting to be opened
+max: 60
+vars: {name}
+status: draft
+
+{name}, new: open it
+
+## player.achievements.close
+where: the achievement pop-up's close key, read aloud
+when: the pop-up is open
+max: 10
+status: draft
+
+Close
+
+## player.achievements.estimate
+where: a mark beside the tier in an achievement's pop-up
+when: its tier is a designed estimate (until play data exists)
+max: 6
+status: draft
+
+est.
+
+## player.achievements.estimate-tip
+where: the tooltip on the est. mark
+when: hovering it
+max: 60
+status: draft
+
+Rarity is an estimate until enough people have played
+
+## player.achievements.hidden-desc
+where: a hidden achievement's pop-up, in place of its description
+when: it is hidden and not yet earned
+max: 60
+status: draft
+
+A secret. Its height is the only hint.
+
+## player.achievements.earned-day
+where: an earned achievement's pop-up
+when: it was earned in a daily
+max: 40
+vars: {n}, {date}
+status: draft
+
+Earned on #{n} · {date}
+
+## player.achievements.earned-at
+where: an earned achievement's pop-up
+when: it was earned in Endless
+max: 30
+vars: {date}
+status: draft
+
+Earned {date}
+
+## player.achievements.unlocks
+where: an achievement's pop-up
+when: earning it unlocks something
+max: 50
+vars: {what}
+status: draft
+
+Unlocks {what}
+
+## player.achievements.progress
+where: a locked achievement's pop-up
+when: it counts towards a goal
+max: 20
+vars: {n}, {goal}
+status: draft
+
+{n} of {goal}
+
+## player.achievements.locked
+where: a locked achievement's pop-up
+when: it has no count to show
+max: 10
+status: draft
+
+Locked
+
+## player.achievements.invalid
+where: the top of the Achievements tab
+when: a record it is computed from could not be read and was removed
+max: 160
+vars: {reason}
+status: draft
+
+Some of your history couldn't be read and was removed: {reason}
+
+## player.achievements.group.descent
+where: a shelf heading on the Achievements tab
+when: the tab is shown
+max: 16
+status: draft
+
+Descent
+
+## player.achievements.group.answers
+where: a shelf heading on the Achievements tab
+when: the tab is shown
+max: 16
+status: draft
+
+Answers
+
+## player.achievements.group.showing-up
+where: a shelf heading on the Achievements tab
+when: the tab is shown
+max: 16
+status: draft
+
+Showing up
+
+## player.achievements.group.endless
+where: a shelf heading on the Achievements tab
+when: the tab is shown
+max: 16
+status: draft
+
+Endless
+
+## player.achievements.group.field-manual
+where: a shelf heading on the Achievements tab
+when: the tab is shown
+max: 16
+status: draft
+
+Field Manual
+
+## player.achievements.group.secret
+where: a shelf heading on the Achievements tab
+when: the tab is shown
+max: 16
+status: draft
+
+Secret
 
 ## player.cursor.hat
 where: the Cursor tab's heading over the hat choices

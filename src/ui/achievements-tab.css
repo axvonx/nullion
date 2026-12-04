@@ -1,0 +1,65 @@
+/* The Achievements tab (src/ui/achievements-tab.ts): sentence case, body font, the menu's own rules and keys. */
+.pm-ach { position: relative; }
+.pm-ach-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 6px; }
+.pm-ach-count { font-size: 22px; }
+.pm-ach-all { font-size: 8px; padding: 4px 8px; margin-bottom: 0; }
+
+/* Rarity stack: every tier top to bottom, rarest last; a bar of its achievements, filled left to right. */
+.pm-tally { display: grid; margin: 0 0 6px; border: 1px solid var(--rule); }
+.pm-tally-row { display: grid; grid-template-columns: 16px minmax(0, 11em) minmax(0, 1fr) 3.5ch; gap: 8px; align-items: center; padding: 2px 6px; font-size: 17px; color: var(--dim); }
+.pm-tally-row:nth-child(odd) { background: rgba(255, 255, 255, 0.03); }
+.pm-tally-row:not(.has) .tier-icon { opacity: 0.35; }
+.pm-tally-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pm-tally-bar { display: flex; gap: 3px; min-width: 0; }
+.pm-tally-bar i { flex: 1 1 0; max-width: 70px; height: 10px; border: 1px solid #000; background: #0f0d14; }
+.pm-tally-n { text-align: right; }
+
+.pm-ach-group { display: flex; justify-content: space-between; margin: 12px 0 2px; font-size: 17px; color: var(--dim); }
+.pm-shelf { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 4px 6px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+.pm-slot {
+  display: grid; justify-items: center; align-content: end; width: 82px; padding: 4px 0 2px;
+  background: none; border: 0; color: inherit; font: inherit; cursor: pointer;
+}
+.pm-slot:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
+.pm-slot-name { margin-top: 3px; font-size: 15px; line-height: 1; text-align: center; color: var(--dim); max-width: 80px; min-height: 2em; }
+.pm-slot:has(.is-earned) .pm-slot-name { color: var(--ink); }
+
+/* The plate: a canvas of frames under a face; the icon and the lock sit over the face. */
+.pm-plate { position: relative; display: block; }
+.pm-plate-cv, .pm-lock { display: block; image-rendering: pixelated; }
+.pm-plate-icon { position: absolute; left: 4px; }
+.pm-plate.is-locked .pm-plate-icon { filter: brightness(0); opacity: 0.55; }
+.pm-plate.is-unread .pm-plate-icon { filter: brightness(0.4); }
+.pm-lock { position: absolute; left: 22px; width: 28px; height: 38px; transform-origin: 50% 20%; }
+.pm-plate.is-unread .pm-lock { animation: pm-rattle 2.6s infinite steps(1, end); }
+@keyframes pm-rattle {
+  0%, 78% { transform: none; }
+  80% { transform: rotate(-12deg); }
+  83% { transform: rotate(10deg) translateY(-1px); }
+  86% { transform: rotate(-8deg); }
+  89% { transform: rotate(6deg) translateY(-1px); }
+  92% { transform: rotate(-3deg); }
+  95% { transform: none; }
+}
+.still .pm-plate.is-unread .pm-lock { animation: none; }
+
+/* The pop-up: left-aligned, the name as its title, then the tier, the description and what's left to say. */
+.pm-pop-wrap { position: absolute; inset: -6px; z-index: 2; background: rgba(8, 7, 11, 0.72); }
+.pm-pop {
+  position: sticky; top: 24px; width: min(420px, calc(100% - 24px)); margin: 24px auto; text-align: left;
+  padding: 14px 16px 16px; background: var(--titlebar, #1d1a26); border: 2px solid #000; box-shadow: 0 0 0 1px var(--rule-hi) inset, 0 4px 0 #000;
+}
+.pm-pop-x { position: absolute; top: 4px; right: 8px; padding: 0 4px; background: none; border: 0; color: var(--dim); font: inherit; font-size: 22px; cursor: pointer; }
+.pm-pop-x:is(:hover, :focus-visible) { color: var(--ink); outline: none; }
+.pm-pop-name { padding-right: 24px; font-size: 30px; line-height: 1; }
+.pm-pop-name.is-dim, .pm-pop-desc.is-dim { color: var(--dim); }
+.pm-pop-tier { display: flex; align-items: center; gap: 6px; margin: 8px 0 10px; font-size: 19px; }
+.pm-pop-tier .tier-icon { width: 32px; height: 32px; }
+.pm-pop-tier .tier-icon.is-dark { filter: brightness(0.45); }
+.pm-est { font-size: 13px; color: var(--dim); border: 1px dashed var(--rule-hi); padding: 0 3px; }
+.pm-pop-desc { font-size: 20px; }
+.pm-pop-meta { margin-top: 8px; font-size: 17px; color: var(--dim); }
+.pm-pop-unlocks { margin-top: 4px; font-size: 17px; color: var(--ok); }
+.pm-pop-cells { display: flex; flex-wrap: wrap; gap: 2px; margin-top: 4px; }
+.pm-pop-cells i { width: 8px; height: 8px; border: 1px solid #000; background: #1a1722; }
+.pm-pop-cells i.on { background: var(--signal); }

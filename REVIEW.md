@@ -94,10 +94,12 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
 - `writing/manual/`: 38 approved Field Manual pages (with recorded style debt) and 347 LLM drafts (debug builds
   only). Promote a draft by editing it and setting `status: approved`.
 
-## Next design session: achievements (decided 2026-12-03)
+## Achievements (design settled 2026-12-03, building)
 
-A brainstorm like the layers one. Five pins wait on it: revives, past runs as tape cartridges, "The Full Stack", the
-fast-dive button, and machine unlocks.
+The look is built in the debug build: open the cursor icon (top left) → Achievements, on Real or Sample. Feel-check
+the gold lock's rattle and the unlock drop, the pop-up, and the shelves on a phone. The list is placeholders (lorem
+ipsum) until you write the real one; decisions are in `USER-PROFILE-PLAN.md`. Five pins still wait on the real list:
+revives, past runs as tape cartridges, "The Full Stack", the fast-dive button, and machine unlocks.
 
 ## 4. Feel checks in the browser (can't be judged from screenshots)
 

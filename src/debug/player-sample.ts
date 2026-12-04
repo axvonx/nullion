@@ -2,13 +2,16 @@ import { rng } from '../core/day';
 import { PROMPTS_PER_DAY } from '../core/layers';
 import { TIERS, type TierId } from '../core/tiers';
 import { computeStats, type DayResult } from '../game/stats';
-import type { Achievement, Consumable, CosmeticItem, PlayerProfile, Tape } from '../ui/player-menu';
+import type { Consumable, CosmeticItem, PlayerProfile, Tape } from '../ui/player-menu';
+import type { RunResult } from '../game/endless-save';
+import { placeholderViews } from './achievement-placeholders';
 import type { HatId } from '../ui/player-icon';
 import { DEFAULT_BRACKET } from '../ui/player-icon';
 
 /**
- * Made-up profile content for the debug player menu. Achievements, cosmetics, consumables and tapes have no real
- * system yet, so every source shows these; `sampleDaily` stands in for the stats record when the menu's switch is on
+ * Made-up profile content for the debug player menu. Cosmetics, consumables and tapes have no real system yet, so
+ * every source shows these; achievements are computed from the sample records here (and from the real ones on
+ * "real"); `sampleDaily` stands in for the stats record when the menu's switch is on
  * "sample". Deterministic per puzzle number, so screenshots are stable.
  */
 
@@ -42,18 +45,23 @@ export function sampleDays(today: number): Record<string, DayResult> {
   return days;
 }
 
-const ACHIEVEMENTS: Achievement[] = [
-  { id: 'syscall', name: 'Syscall', desc: 'Cross into the Kernel in a daily', progress: 1, goal: 1, ink: '#ff5f56' },
-  { id: 'hypervisor', name: 'Hypervisor', desc: 'Reach Ring −1 in a daily', progress: 1, goal: 1, ink: '#28c76f' },
-  { id: 'nullion', name: 'One in a Nullion', desc: 'Reach Ring −3: a perfect day', progress: 1, goal: 1, ink: '#e8eeff' },
-  { id: 'cosmic', name: 'Cosmic ray', desc: 'Score 10 Bit Flips', progress: 10, goal: 10, ink: '#ffe25a' },
-  { id: 'landauer', name: 'Landauer', desc: 'Reach 2,500 frames in Endless', progress: 1, goal: 1, fresh: true, unlocks: 'unlocks fast-dive', ink: '#7ee0a1' },
-  { id: 'fooled', name: 'Works on my machine', desc: 'Fall for the Bit Flip fake-out 25 times', progress: 17, goal: 25, ink: '#ff9f43' },
-  { id: 'uptime', name: 'Uptime', desc: 'Play 30 days in a row', progress: 12, goal: 30, ink: '#ffb000' },
-  { id: 'field', name: 'Field notes', desc: 'Log 25 Field Manual entries', progress: 19, goal: 25, ink: '#8fb7ff' },
-  { id: 'santa', name: 'Kept warm', desc: 'Find what makes the Santa hat stay', progress: 0, goal: 1, hidden: true, ink: '#e0303a' },
-  { id: 'dream', name: 'Lucid', desc: 'Wake the machine from True Endless', progress: 0, goal: 1, hidden: true, ink: '#c58bff' },
-];
+/** Sample achievements opened this session (sample data is never saved). */
+const sampleOpened = new Set<string>();
+export function openSampleAchievements(ids: string[]) {
+  for (const id of ids) sampleOpened.add(id);
+}
+
+/** Sample Endless runs, from the sample tapes. */
+function sampleRuns(today: number): RunResult[] {
+  return sampleTapes(today)
+    .slice()
+    .reverse()
+    .map((tp, i) => {
+      const t: RunResult['t'] = {};
+      for (const r of tp.rounds) if (r.tier) t[r.tier] = (t[r.tier] ?? 0) + 1;
+      return { at: Date.UTC(2026, 10, 15 + i * 4), s: tp.n, d: tp.depth, t, m: tp.rounds.filter((r) => !r.tier).length, h: tp.outcome === 'panic' ? 0 : 2 };
+    });
+}
 
 const HAT_ITEMS: CosmeticItem<HatId | null>[] = [
   { id: 'none', name: 'none', value: null, status: 'owned' },
@@ -99,9 +107,8 @@ function sampleTapes(today: number): Tape[] {
 }
 
 /** Everything but the daily record and Endless best, which the caller fills from storage or `sampleDays`. */
-export function sampleExtras(today: number): Pick<PlayerProfile, 'achievements' | 'hats' | 'brackets' | 'consumables' | 'tapes'> {
+export function sampleExtras(today: number): Pick<PlayerProfile, 'hats' | 'brackets' | 'consumables' | 'tapes'> {
   return {
-    achievements: ACHIEVEMENTS.map((a) => ({ ...a })),
     hats: HAT_ITEMS,
     brackets: BRACKET_ITEMS,
     consumables: CONSUMABLES,
@@ -109,12 +116,14 @@ export function sampleExtras(today: number): Pick<PlayerProfile, 'achievements' 
   };
 }
 
-export function sampleProfile(today: number): PlayerProfile {
+/** `opened`: which sample achievements count as opened (the session's own set by default). */
+export function sampleProfile(today: number, opened: ReadonlySet<string> = sampleOpened): PlayerProfile {
   const days = sampleDays(today);
   return {
     today,
     daily: { kind: 'ok', days, stats: computeStats(days, today) },
     endlessBest: { depth: 2500, rounds: 41, at: Date.UTC(2026, 10, 28) },
+    achievements: placeholderViews({ days, runs: sampleRuns(today), manualFound: 19 }, opened),
     ...sampleExtras(today),
   };
 }

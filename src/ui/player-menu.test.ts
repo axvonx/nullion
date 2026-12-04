@@ -3,7 +3,7 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import { sampleDays, sampleProfile } from '../debug/player-sample';
 import { computeStats } from '../game/stats';
 import { DEFAULT_BRACKET, type Cosmetics } from './player-icon';
-import { capabilityHex, PlayerMenu, rarestTier, type Achievement, type PlayerProfile } from './player-menu';
+import { PlayerMenu, rarestTier, type PlayerProfile } from './player-menu';
 
 beforeAll(() => {
   const ctx = new Proxy({}, { get: () => () => undefined, set: () => true });
@@ -13,11 +13,18 @@ beforeAll(() => {
 
 const TODAY = 1000;
 
-function setup(load: (src: 'real' | 'sample') => PlayerProfile = () => sampleProfile(TODAY)) {
+function setup(load?: (src: 'real' | 'sample') => PlayerProfile) {
   document.body.innerHTML = '<button id="t">you</button>';
   let cosmetics: Cosmetics = { bracket: DEFAULT_BRACKET };
   const badge: number[] = [];
-  const menu = new PlayerMenu(document.body, { load, cosmetics: () => cosmetics, equip: (c) => (cosmetics = c), onUnread: (n) => badge.push(n) });
+  const opened = new Set<string>();
+  const menu = new PlayerMenu(document.body, {
+    load: load ?? (() => sampleProfile(TODAY, opened)),
+    openAchievements: (ids) => ids.forEach((id) => opened.add(id)),
+    cosmetics: () => cosmetics,
+    equip: (c) => (cosmetics = c),
+    onUnread: (n) => badge.push(n),
+  });
   menu.toggle(document.getElementById('t'));
   const tab = (name: string) => [...document.querySelectorAll<HTMLButtonElement>('.pm-tab')].find((b) => b.textContent === name)!;
   const panel = () => document.querySelector('.pm-panel')!.textContent!;
@@ -35,18 +42,22 @@ describe('player menu', () => {
     }
   });
 
-  it('clears the unread badge once Achievements is opened', () => {
+  it('keeps the unread badge until the unopened achievements are opened', () => {
     const { tab, badge } = setup();
-    expect(badge.at(-1)).toBe(1);
+    const unread = badge.at(-1)!;
+    expect(unread).toBeGreaterThan(0);
     tab('Achievements').click();
+    expect(badge.at(-1)).toBe(unread);
+    document.querySelector<HTMLButtonElement>('.pm-ach-all')!.click();
     expect(badge.at(-1)).toBe(0);
+    expect(document.querySelector('.pm-slot.is-unread')).toBeNull();
   });
 
   it('shows hidden achievements as ??? and equips cosmetics', () => {
     const { tab, panel, cosmetics } = setup();
     tab('Achievements').click();
     expect(panel()).toMatch(/\?\?\?/);
-    expect(panel()).not.toMatch(/Santa hat stay/);
+    expect(panel()).not.toMatch(/Ad minim/);
     tab('Cursor').click();
     const santa = [...document.querySelectorAll<HTMLButtonElement>('.pm-item')].find((b) => b.textContent?.includes('Santa'))!;
     santa.click();
@@ -66,11 +77,5 @@ describe('player menu helpers', () => {
     const stats = computeStats(sampleDays(TODAY), TODAY);
     expect(rarestTier(stats.tiers)).toBe('bitflip');
     expect(rarestTier({ 'off-by-one': 2, womm: 0, npe: 1, leak: 0, race: 0, heisenbug: 0, bitflip: 0 })).toBe('npe');
-  });
-
-  it('sets one capability bit per earned achievement, in list order', () => {
-    const a = (progress: number): Achievement => ({ id: String(progress), name: '', desc: '', progress, goal: 1, ink: '#000' });
-    expect(capabilityHex([a(1), a(0), a(1)])).toBe('000005');
-    expect(() => capabilityHex(Array.from({ length: 25 }, () => a(1)))).toThrow();
   });
 });

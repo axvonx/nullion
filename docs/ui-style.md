@@ -735,7 +735,8 @@ Everything pinned in `docs/decisions.md` plugs cleanly into this architecture wi
 
 | Future Feature | Attachment Point | UI Pattern | Signature Animation |
 |---|---|---|---|
-| **Achievements & Revives** | Top-left dock slot 2 (`.ui-key--icon`, pixel trophy) | Windowed Modal (`.ui-modal`), tabbed grid + progress bars | Unread amber pip on trophy key; unlocked toast via `.notice` |
+| **Achievements** | The player menu's Achievements tab (`/proc/self`, opened from the player's cursor icon in the dock), no separate trophy key (owner, 2026-12-03) | Shelves of plates as tall as their rarity, faces the rarity icons, a rarity-stack tally and a detail pop-up (`src/ui/achievements-tab.ts`, `USER-PROFILE-PLAN.md`) | Unread count on the cursor icon and the tab; unopened plates rattle a gold padlock; earning one plays at the settled reveal or end card and flies into the cursor icon |
+| **Revives** | Consumables tab of the same menu | Plain-word counts | None yet |
 | **User Profile & Past Runs** | Top-left dock slot 3 (`.ui-key--icon`, pixel silhouette) | Windowed Modal (`.ui-modal`), lifetime stats + tape rack of past Endless end cards | Finished Endless run shrinks into a **pixel tape cartridge** and flies into the Profile icon (same trajectory pattern as Book prop-snaps!) |
 | **Account / JSON Export / Sync** | Bottom section of **Settings** modal + Profile badge | `.ui-key--secondary` buttons + `.ui-switch` sync toggle | Zero new chrome styles needed |
 | **True Endless Fast-Dive (Landauer)** | Start of Endless (for achievement holders) | **L4 Exaggerated Hero Key** with rainbow stacked frame slices (`--t-npe`, `--t-leak`, `--t-race`, `--t-heisenbug`, `--t-bitflip`) | Compresses flat & blasts straight to 2,500 frames |

@@ -7,11 +7,14 @@ import type { Hud } from '../ui/hud';
 import { settings } from '../settings';
 import { puzzleNumber } from '../core/day';
 import { browserStorage } from '../game/daily-save';
-import { loadBest } from '../game/endless-save';
+import { loadBest, loadRuns } from '../game/endless-save';
+import { loadOpened, saveOpened } from '../game/achievements';
+import { manualStore } from '../game/manual';
+import { placeholderViews } from './achievement-placeholders';
 import { readStats } from '../game/stats';
 import { DEFAULT_BRACKET, mountPlayerIcon, type Cosmetics } from '../ui/player-icon';
-import { PlayerMenu, type PlayerProfile } from '../ui/player-menu';
-import { sampleExtras, sampleProfile } from './player-sample';
+import { PlayerMenu, type DataSource, type PlayerProfile } from '../ui/player-menu';
+import { openSampleAchievements, sampleExtras, sampleProfile } from './player-sample';
 import { enforce } from '../core/enforce';
 import { makeDemos } from './demos';
 import { DEFAULT_PINS, debugEntries, playFinale, statusLine } from './entries';
@@ -97,16 +100,36 @@ function mountPlayerMenu(h: DebugHooks) {
   const realProfile = (today: number): PlayerProfile => {
     const storage = browserStorage();
     const best = loadBest(storage);
+    const daily = readStats(storage, today);
+    const runs = loadRuns(storage);
+    const opened = loadOpened(storage);
+    // An unreadable record was removed by its loader: the tab says so.
+    const unreadable = [runs, opened].flatMap((x) => (x.kind === 'invalid' ? [x.reason] : []));
     return {
+      ...(unreadable.length ? { achievementsInvalid: unreadable.join('; ') } : {}),
       today,
-      daily: readStats(storage, today),
+      daily,
+      achievements: placeholderViews(
+        { days: daily.kind === 'ok' ? daily.days : {}, runs: runs.kind === 'runs' ? runs.runs : [], manualFound: manualStore.foundCount() },
+        opened.kind === 'ok' ? opened.opened : new Set(),
+      ),
       endlessBest: best.kind === 'best' ? best.best : null,
       ...(best.kind === 'invalid' ? { endlessInvalid: best.reason } : {}),
       ...sampleExtras(today),
     };
   };
+  let source: DataSource = 'sample';
   const menu = new PlayerMenu(document.body, {
-    load: (src) => (src === 'sample' ? sampleProfile(puzzleNumber(new Date())) : realProfile(puzzleNumber(new Date()))),
+    load: (src) => {
+      source = src;
+      return src === 'sample' ? sampleProfile(puzzleNumber(new Date())) : realProfile(puzzleNumber(new Date()));
+    },
+    openAchievements: (ids) => {
+      if (source === 'sample') return openSampleAchievements(ids);
+      const storage = browserStorage();
+      const opened = loadOpened(storage);
+      saveOpened(storage, new Set([...(opened.kind === 'ok' ? opened.opened : []), ...ids]));
+    },
     cosmetics: () => cosmetics,
     equip: (c) => {
       cosmetics = c;

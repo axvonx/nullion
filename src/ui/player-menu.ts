@@ -9,30 +9,17 @@ import { createModal, type ModalHandle } from './modal';
 import { drawPlayerIcon, ICON_H, ICON_W, type Cosmetics, type HatId } from './player-icon';
 import { text } from '../text';
 import { tierIconSmall } from './tier-icons';
+import { AchievementsTab, type AchievementView } from './achievements-tab';
 import './player-menu.css';
 
 /**
  * The player menu (debug prototype): six tabs styled after /proc/self. The style is flavour only (a dim `$ cat`
- * path per tab and a hex achievement counter); every label is plain English and every control a real button.
+ * path per tab); every label is plain English and every control a real button. Achievements: achievements-tab.ts.
  * Decisions behind it: docs/decisions.md and the owner's 2026-11-29 review. Its words are in writing/player.md;
  * the Real/Sample switch and tooltips are debug UI and stay here.
  */
 
-export interface Achievement {
-  id: string;
-  name: string;
-  /** Empty for a hidden achievement that isn't earned (shown as ???). */
-  desc: string;
-  progress: number;
-  goal: number;
-  hidden?: boolean;
-  /** Earned and not yet seen in the menu. */
-  fresh?: boolean;
-  /** What earning it unlocks, if anything beyond the badge. */
-  unlocks?: string;
-  /** Colour of its stack-frame icon (a layer's or tier's ink). */
-  ink: string;
-}
+export type { AchievementView } from './achievements-tab';
 
 export type CosmeticStatus = 'owned' | 'limited' | 'kept' | 'locked';
 export interface CosmeticItem<T> {
@@ -73,7 +60,9 @@ export interface PlayerProfile {
   endlessBest: EndlessBest | null;
   /** Why the stored Endless best was unreadable (it was removed); shown on the You tab. */
   endlessInvalid?: string;
-  achievements: Achievement[];
+  achievements: AchievementView[];
+  /** Why a record achievements are computed from was unreadable (it was removed); shown on the Achievements tab. */
+  achievementsInvalid?: string;
   hats: CosmeticItem<HatId | null>[];
   brackets: CosmeticItem<string>[];
   consumables: Consumable[];
@@ -83,11 +72,13 @@ export interface PlayerProfile {
 export type DataSource = 'real' | 'sample';
 
 export interface PlayerMenuOptions {
-  /** The profile to show. `source` only affects the daily record (You, History); the rest has no real system yet. */
+  /** The profile to show. `source` affects the daily record (You, History) and achievements; the rest has no real system yet. */
   load(source: DataSource): PlayerProfile;
   cosmetics(): Cosmetics;
   equip(c: Cosmetics): void;
-  /** Achievements earned and not yet seen changed (for the icon's badge). */
+  /** The player opened these earned achievements (persist it; the next `load` reflects it). */
+  openAchievements(ids: string[]): void;
+  /** How many earned achievements are unopened changed (for the icon's badge). */
   onUnread(n: number): void;
 }
 
@@ -100,8 +91,6 @@ const TABS: { id: TabId; label: () => string; path: () => string }[] = [
   { id: 'consumables', label: () => text('player.tab.consumables'), path: () => text('player.path.consumables') },
   { id: 'tapes', label: () => text('player.tab.tapes'), path: () => text('player.path.tapes') },
 ];
-/** Achievement slots in the capability mask (its hex width). */
-const CAP_BITS = 24;
 const HISTORY_DAYS = 30;
 /** Rounds a tape shows before folding the rest behind "+N more". */
 const BACKTRACE_SHOWN = 12;
@@ -123,25 +112,6 @@ function iconCanvas(scale: number, state: Parameters<typeof drawPlayerIcon>[1], 
   const cx = c.getContext('2d');
   enforce(cx, 'player menu: no 2d context');
   drawPlayerIcon(cx, state, bracket);
-  return c;
-}
-
-/** A pushed stack frame, lit in `ink` when earned: the achievement badge. */
-function frameIcon(ink: string, lit: boolean): HTMLCanvasElement {
-  const c = el('canvas', 'pm-frame');
-  c.width = 12;
-  c.height = 12;
-  c.setAttribute('aria-hidden', 'true');
-  const x = c.getContext('2d');
-  enforce(x, 'player menu: no 2d context');
-  x.fillStyle = '#000';
-  x.fillRect(1, 2, 10, 9);
-  x.fillStyle = lit ? ink : '#2a2636';
-  x.fillRect(2, 3, 8, 3);
-  x.fillStyle = lit ? '#39334a' : '#221e2c';
-  x.fillRect(2, 7, 8, 1);
-  x.fillStyle = lit ? '#242030' : '#1a1722';
-  x.fillRect(2, 9, 8, 1);
   return c;
 }
 
@@ -185,16 +155,6 @@ export function rarestTier(tiers: Record<TierId, number>): TierId | undefined {
   return best;
 }
 
-/** Bits set for earned achievements, in list order, as a 6-digit hex string. */
-export function capabilityHex(list: readonly Achievement[]): string {
-  enforce(list.length <= CAP_BITS, `player menu: ${list.length} achievements overflow the ${CAP_BITS}-bit mask`);
-  let mask = 0;
-  list.forEach((a, i) => {
-    if (a.progress >= a.goal) mask |= 1 << i;
-  });
-  return mask.toString(16).padStart(CAP_BITS / 4, '0');
-}
-
 export class PlayerMenu {
   private readonly modal: ModalHandle;
   private tab: TabId = 'you';
@@ -204,7 +164,7 @@ export class PlayerMenu {
   private readonly path: HTMLElement;
   private readonly panel: HTMLElement;
   private readonly sourceRow: HTMLElement;
-  private readonly seen = new Set<string>();
+  private readonly achievements: AchievementsTab;
 
   constructor(
     parent: HTMLElement,
@@ -229,6 +189,12 @@ export class PlayerMenu {
     this.panel = el('div', 'pm-panel');
     this.panel.setAttribute('role', 'tabpanel');
     body.append(tabs, head, this.panel);
+    this.achievements = new AchievementsTab({
+      open: (ids) => {
+        this.opts.openAchievements(ids);
+        this.refresh();
+      },
+    });
     this.profile = opts.load(this.source);
     this.opts.onUnread(this.unread());
   }
@@ -238,11 +204,12 @@ export class PlayerMenu {
   }
 
   private unread(): number {
-    return this.profile.achievements.filter((a) => a.fresh && !this.seen.has(a.id)).length;
+    return this.profile.achievements.filter((a) => a.unread).length;
   }
 
   private refresh() {
     this.profile = this.opts.load(this.source);
+    this.opts.onUnread(this.unread());
     this.show(this.tab);
   }
 
@@ -257,14 +224,8 @@ export class PlayerMenu {
     const def = TABS.find((t) => t.id === tab);
     enforce(def, `player menu: unknown tab ${tab}`);
     this.path.textContent = def.path();
-    this.renderSource(tab === 'you' || tab === 'history');
+    this.renderSource(tab === 'you' || tab === 'history' || tab === 'achievements');
     this.panel.replaceChildren(this.render(tab));
-    if (tab === 'achievements') {
-      // Opening the tab reads them: the NEW tags stay for this visit, the badges clear.
-      for (const a of this.profile.achievements) if (a.fresh) this.seen.add(a.id);
-      this.opts.onUnread(this.unread());
-      this.tabBtns.get('achievements')!.dataset.count = '';
-    }
   }
 
   private renderSource(applies: boolean) {
@@ -397,39 +358,7 @@ export class PlayerMenu {
   }
 
   private renderAchievements(): HTMLElement {
-    const root = el('div', 'pm-ach');
-    const list = this.profile.achievements;
-    const earned = list.filter((a) => a.progress >= a.goal).length;
-    const head = el('div', 'pm-ach-head');
-    const hex = el('span', 'pm-hex');
-    hex.append('0x');
-    for (const ch of capabilityHex(list)) hex.append(el('span', ch === '0' ? 'is-off' : 'is-on', ch));
-    head.append(hex, el('span', 'pm-dim', text('player.achievements.count', { earned, total: list.length })));
-    root.append(head);
-    for (const a of list) {
-      const done = a.progress >= a.goal;
-      const secret = !done && a.hidden;
-      const row = el('div', `pm-ach-row${done ? '' : ' is-locked'}`);
-      row.append(frameIcon(a.ink, done));
-      const mid = el('div');
-      const name = el('div', 'pm-ach-name', secret ? text('player.achievements.hidden') : a.name);
-      if (done && a.fresh) name.append(el('span', 'pm-new', text('player.achievements.new')));
-      mid.append(name);
-      if (!secret) mid.append(el('div', 'pm-dim', a.desc));
-      if (!done && !secret && a.goal > 1) {
-        const bar = el('div', 'pm-bar');
-        const fill = el('i');
-        fill.style.width = `${(a.progress / a.goal) * 100}%`;
-        bar.append(fill);
-        mid.append(bar);
-      }
-      const right = el('div', 'pm-ach-right');
-      if (done && a.unlocks) right.append(el('b', '', a.unlocks));
-      else if (!done && !secret && a.goal > 1) right.append(`${fmt(a.progress)} / ${fmt(a.goal)}`);
-      row.append(mid, right);
-      root.append(row);
-    }
-    return root;
+    return this.achievements.render(this.profile.achievements, this.profile.achievementsInvalid);
   }
 
   private renderCursor(): HTMLElement {

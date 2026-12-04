@@ -26,7 +26,42 @@ The design review pages live in `.lavish/player-menu/` (gitignored).
 - **Achievement rewards:** cosmetics, the Landauer fast-dive unlock, "and more". Kept flexible.
 - **Words** go in `writing/`, the one place the owner indexes to keep prose consistent.
 
-## Achievement proposal (not yet decided)
+## Achievements: decided (owner, achievements design session, 2026-12-03)
+
+The review page was `.lavish/achievements/achievements.html` (gitignored).
+
+- **Rarity reuses the tier ladder**, a designed estimate now (marked `est.` in the pop-up) and measured later.
+- **Works on my machine** sits off the ladder, as it does for answers: it is the tier for joke and booby-prize
+  achievements.
+- **Plates:** a stack of memory frames as tall as the tier (1 slice for Off-by-one, 7 for Bit Flip) under a face.
+  **The face is the tier's rarity icon** (`src/ui/tier-icons.ts`), not a per-achievement object; the name under
+  the plate and the pop-up tell achievements apart. The icon acts out its bug on hover.
+- **Rarity icons everywhere:** the same R2 icons replaced the cursor-pose tier icons across the game, and the
+  reveal's tier name acts out its bug (shipped in `1c0b9df4`).
+- **Locked:** the dark silhouette under a dark padlock. **Earned, not yet opened:** lit behind a gold padlock that
+  rattles; clicking springs it open and drops it off (or "Open all n"). No "sealed" label, no NEW tag, no tape.
+- **Hidden:** a faceless plate at its tier's true height, so its rarity shows and its identity doesn't.
+- **Tally:** a rarity stack, every tier top to bottom, rarest last, each a bar filled left to right with `n/m`.
+- **Layout:** shelves per group, plates bottom-aligned; clicking a plate opens a left-aligned pop-up (name as the
+  title, then the tier's icon and name, the description, then when it was earned, what it unlocks, or progress).
+  No hex counter: just "n of m earned".
+- **Words:** sentence case in the body font, never all caps (achievements only for now).
+- **Earning one:** tier-scaled (E3): a toast for the common tiers, push and fly into the cursor icon from Memory
+  leak up. Queued during prompts; played when the reveal or end card settles, rarest last; more than three
+  collapse to "+n more".
+- **Where:** a tab in the player menu, not a separate trophy key (`docs/ui-style.md` §10 updated).
+- **The list:** none yet. Placeholders with lorem ipsum names test the system in the debug build
+  (`src/debug/achievement-placeholders.ts`); the real list and its words are the owner's, later.
+
+### Built (debug-only)
+
+- `src/game/achievements.ts`: definitions, `computeAchievements` over the records (daily days, the Endless run
+  log, the Field Manual count) with progress helpers that also say when a goal was first met, and the one piece
+  of saved state: which earned achievements have been opened (`nullion.achievements.opened`).
+- `src/ui/achievements-tab.ts` (+ `.css`): the tab. `src/ui/achievements-tab.test.ts` checks every plate's state
+  and tier from fixture records.
+
+## Achievement proposal (history: the 2026-11-29 draft)
 
 ### 1. Rarity: reuse the tier ladder
 
@@ -35,17 +70,9 @@ Each achievement gets one of the 7 tiers (Off-by-one → Bit Flip), which keeps 
 - **Now (a designed estimate):** set by hand, then checked against the player-profile simulation (`scripts/endless-sim.py`), which can roughly estimate rates like a perfect day or reaching the Landauer limit. Label these as estimates in the data.
 - **Later (measured):** "% of players who have it" once the planned backend exists (`docs/decisions.md`, hosting). Recalibrate the tiers from that, the way the Field Manual measures its rarity (`src/game/rarity.ts`).
 
-### 2. Badges: height shows rarity, a real object on the face
-
-The menu's badges are only colour swatches for now.
-
-- **Height = rarity.** The plate gets more stacked memory-frame slices the rarer it is (the UI's elevation system, `docs/ui-style.md` §3): 1 slice for Off-by-one, up to a tall, glowing stack for Bit Flip.
-- **The face is a thing, not a colour.** It shows a small physical object from the world (`docs/art-style.md`, "things, not symbols"). For example, Syscall could be a miniature of the Kernel gate setpiece. The tint can stay the layer's colour.
-- **Unearned:** a flat, unlit plate with a dark silhouette of the object. **Hidden:** just the plate.
-
 ### 3. Achievements are computed from records, never stored as events
 
-Like stats, which are recomputed from per-day records and never stored, achievements are pure functions over the records that already exist: stats days, the Endless best, and the Field Manual save.
+Like stats, which are recomputed from per-day records and never stored, achievements are pure functions over the records that already exist: stats days, the Endless run log, and the Field Manual save.
 
 - **Retroactive:** existing players get credit on day one, and the count can never drift from their history.
 - **Only easter eggs need new saved flags.**
@@ -70,14 +97,12 @@ Like stats, which are recomputed from per-day records and never stored, achievem
 
 ## Open questions for the owner
 
-1. **Rarity:** the tier ladder, with a designed estimate now and measured % later?
-2. **Badges:** stacked-slice plates with a world object on the face, or another direction? (A Lavish mock of all 7 tiers, earned and unearned, would settle it.)
-3. **The list:** does the owner write it, or does an agent draft about 20 in `writing/achievements.md` (`status: draft`) for the owner to rewrite?
-4. **Consumable metaphor:** checkpoints, eFuses, or plain words?
+1. **The list and its words:** to write later (owner, 2026-12-03: placeholders for now).
+2. **Consumable metaphor:** checkpoints, eFuses, or plain words?
 
 ## Known gaps in the prototype
 
 - Equipped cosmetics are in memory only (lost on reload), and the hat shows only on the dock icon, not on the scene cursor.
 - The hat pixel art is a placeholder.
-- The sample achievement names are in code (`src/debug/player-sample.ts`) until the real list exists.
+- The achievements are placeholders (`src/debug/achievement-placeholders.ts`) until the real list exists.
 - Tapes are sample data. A finished Endless run isn't recorded as a tape yet; today only the best depth is kept (`nullion.endless.best`).
