@@ -207,6 +207,11 @@ export class PlayerMenu {
     return this.profile.achievements.filter((a) => a.unread).length;
   }
 
+  /** Reload the profile (records changed: a day or run ended), redrawing the open tab and the unread badge. */
+  reload() {
+    this.refresh();
+  }
+
   private refresh() {
     this.profile = this.opts.load(this.source);
     this.opts.onUnread(this.unread());

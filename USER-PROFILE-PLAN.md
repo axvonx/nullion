@@ -58,6 +58,9 @@ The review page was `.lavish/achievements/achievements.html` (gitignored).
 - `src/game/achievements.ts`: definitions, `computeAchievements` over the records (daily days, the Endless run
   log, the Field Manual count) with progress helpers that also say when a goal was first met, and the one piece
   of saved state: which earned achievements have been opened (`nullion.achievements.opened`).
+- `src/ui/achievement-earned.ts` (+ `.css`): the earn animation, played by the debug build once the end card settles
+  (records only change when a day or run ends, so "queued during prompts" holds by construction); Events →
+  Achievement earned demos each tier and five at once.
 - `src/ui/achievements-tab.ts` (+ `.css`): the tab. `src/ui/achievements-tab.test.ts` checks every plate's state
   and tier from fixture records.
 

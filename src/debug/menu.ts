@@ -11,6 +11,7 @@ import { loadBest, loadRuns } from '../game/endless-save';
 import { loadOpened, saveOpened } from '../game/achievements';
 import { manualStore } from '../game/manual';
 import { placeholderViews } from './achievement-placeholders';
+import { playEarned } from '../ui/achievement-earned';
 import { readStats } from '../game/stats';
 import { DEFAULT_BRACKET, mountPlayerIcon, type Cosmetics } from '../ui/player-icon';
 import { PlayerMenu, type DataSource, type PlayerProfile } from '../ui/player-menu';
@@ -138,4 +139,15 @@ function mountPlayerMenu(h: DebugHooks) {
     onUnread: (n) => icon.setBadge(n),
   });
   icon.button.addEventListener('click', () => menu.toggle(icon.button));
+
+  // Achievements earned since the page loaded play once the end card has settled, the moment records change (a day
+  // or an Endless run ends), then the menu reloads so the badge counts them.
+  const earnedNow = () => realProfile(puzzleNumber(new Date())).achievements.filter((a) => a.earned);
+  const announced = new Set(earnedNow().map((a) => a.id));
+  h.hud.onEndCardSettled(() => {
+    const fresh = earnedNow().filter((a) => !announced.has(a.id));
+    if (!fresh.length) return;
+    fresh.forEach((a) => announced.add(a.id));
+    void playEarned(fresh, icon.button).then(() => menu.reload());
+  });
 }

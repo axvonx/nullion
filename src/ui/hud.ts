@@ -1393,9 +1393,21 @@ ${REVEAL_HTML}`;
       onShowCard: () => {
         this.card.show(rows, depth, puzzle, { bottom: true });
         if (onCardRendered) void this.cardEntranceDone().then(onCardRendered);
+        this.announceCardSettled();
       },
       cardRect: () => (this.card.isShown && !this.card.isStowed ? this.els.console!.getBoundingClientRect() : null),
     });
+  }
+
+  private readonly cardSettled: (() => void)[] = [];
+
+  /** Run `cb` whenever an end card has finished its entrance: where queued celebrations (achievements) play. */
+  onEndCardSettled(cb: () => void) {
+    this.cardSettled.push(cb);
+  }
+
+  private announceCardSettled() {
+    void this.cardEntranceDone().then(() => this.cardSettled.forEach((cb) => cb()));
   }
 
   /** Resolves when the end card's entrance animations (not its looping ones) have finished, from the next frame on. */
@@ -1423,6 +1435,7 @@ ${REVEAL_HTML}`;
     const depthFrom = this.layerStack.depthRect();
     this.card.show(rows, depth, puzzle);
     this.card.flyStackIn(from, reducedMotion(), depthFrom, label);
+    this.announceCardSettled();
   }
 
   // ---------------------------------------------------------------------------------------------

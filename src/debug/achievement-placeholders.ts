@@ -1,5 +1,8 @@
 import { TIERS } from '../core/tiers';
 import { anyDay, bestStreak, computeAchievements, countOverDays, countOverRuns, dayTier, type AchievementDef, type AchievementRecords } from '../game/achievements';
+import { enforce } from '../core/enforce';
+import type { TierId } from '../core/tiers';
+import { playEarned } from '../ui/achievement-earned';
 import type { AchievementView } from '../ui/achievements-tab';
 
 /**
@@ -69,4 +72,17 @@ export function placeholderViews(records: AchievementRecords, opened: ReadonlySe
       ...(d.unlocks ? { unlocks: d.unlocks } : {}),
     };
   });
+}
+
+/** The earn animation for one placeholder of `tier`, or five of different tiers, into the player's cursor icon. */
+export function playEarnedDemo(which: TierId | 'five'): Promise<void> {
+  const target = document.querySelector<HTMLElement>('.hud-player');
+  enforce(target, 'achievement demo: no player icon in the dock');
+  const all = placeholderViews({ days: {}, runs: [], manualFound: 0 }, new Set()).map((a) => ({ ...a, earned: true, unread: true }));
+  const pick =
+    which === 'five'
+      ? (['off-by-one', 'npe', 'leak', 'race', 'bitflip'] as const).map((t) => all.find((a) => a.tier === t)!)
+      : all.filter((a) => a.tier === which).slice(0, 1);
+  enforce(pick.length && pick.every(Boolean), `achievement demo: no placeholder of tier ${which}`);
+  return playEarned(pick, target);
 }

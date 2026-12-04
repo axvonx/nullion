@@ -145,13 +145,14 @@ function lockCanvas(pal: keyof typeof LOCK_PAL, open: boolean): HTMLCanvasElemen
   return c;
 }
 
-interface Plate {
+export interface Plate {
   root: HTMLElement;
   icon: HTMLImageElement | null;
   lock: HTMLCanvasElement | null;
 }
 
-function plate(a: AchievementView): Plate {
+/** A plate for `a`, drawn at 2× (exported for the earn animation). */
+export function plate(a: AchievementView): Plate {
   const state: PlateState = a.earned ? (a.unread ? 'unread' : 'earned') : a.hidden ? 'hidden' : 'locked';
   const root = el('span', `pm-plate is-${state}`);
   const { canvas, faceTop } = plateCanvas(a.tier, state);

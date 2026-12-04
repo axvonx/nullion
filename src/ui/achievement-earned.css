@@ -1,0 +1,19 @@
+/* Earning an achievement (src/ui/achievement-earned.ts): a toast under the dock, or a plate that flies to the cursor icon. */
+.ach-toast {
+  position: fixed; top: 64px; left: 16px; z-index: 60; display: flex; align-items: center; gap: 10px;
+  padding: 8px 14px 8px 10px; max-width: min(360px, calc(100vw - 32px));
+  font-family: var(--body); color: var(--ink); background: var(--titlebar, #1d1a26);
+  border: 2px solid #000; box-shadow: 0 0 0 1px var(--rule-hi) inset, 0 3px 0 #000; pointer-events: none;
+}
+.ach-toast .tier-icon { width: 32px; height: 32px; flex: none; }
+.ach-toast-head { font-size: 16px; line-height: 1; color: var(--dim); }
+.ach-toast-name { font-size: 22px; line-height: 1.05; }
+
+.ach-earn { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; pointer-events: none; }
+.ach-earn-card { display: grid; justify-items: center; gap: 8px; }
+.ach-earn-words {
+  opacity: 0; text-align: center; font-family: var(--body); padding: 6px 14px;
+  background: var(--titlebar, #1d1a26); border: 2px solid #000; box-shadow: 0 0 0 1px var(--rule-hi) inset, 0 3px 0 #000;
+}
+.ach-earn-name { font-size: 30px; line-height: 1; }
+.ach-earn-tier { font-size: 18px; color: var(--dim); }

@@ -426,6 +426,23 @@ status: draft
 
 Secret
 
+## player.achievements.earned
+where: above the name on the toast or the flying plate when one is earned
+when: the end card has settled after it was earned
+max: 24
+status: draft
+
+Achievement earned
+
+## player.achievements.more
+where: a toast shown before the rest when more than three are earned at once
+when: four or more earned at once
+max: 20
+vars: {n}
+status: draft
+
++{n} more
+
 ## player.cursor.hat
 where: the Cursor tab's heading over the hat choices
 when: the Cursor tab is shown

@@ -1,3 +1,4 @@
+import { playEarnedDemo } from './achievement-placeholders';
 import { LAYERS, MAX_DEPTH } from '../core/layers';
 import { layerAt } from '../core/modes';
 import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
@@ -209,6 +210,18 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
       keywords: 'tier reaction answer bitflip heisenbug race leak npe womm',
       args: [{ label: 'tier', options: tierOpts }],
       run: ([t]) => demos.tier(t as TierId),
+    },
+    {
+      id: 'events.achievement',
+      group: 'Events',
+      label: 'Achievement earned',
+      kind: 'action',
+      keywords: 'achievement unlock toast plate flight',
+      args: [{ label: 'which', options: { ...tierOpts, five: 'Five at once' } }],
+      run: ([which]) => {
+        ui.close();
+        void playEarnedDemo(which === 'five' ? 'five' : (which as TierId));
+      },
     },
     { id: 'events.timer', group: 'Events', label: 'Watchdog countdown (7 s)', kind: 'action', keywords: 'timer low time alarm', run: () => demos.timer() },
     { id: 'events.bark', group: 'Events', label: 'Watchdog bark (timeout)', kind: 'action', keywords: 'timer timeout', run: () => demos.bark() },
