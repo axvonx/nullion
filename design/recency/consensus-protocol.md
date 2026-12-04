@@ -16,9 +16,8 @@
 - **Algorand** (Null pointer exception today) — wiki Algorand: 6,844 -> 827 readers a month
 - **Zab** (Heisenbug today) — wiki Apache_ZooKeeper: 3,477 -> 677 readers a month
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **Oral Messages** — article Byzantine_fault, 6,194 readers a month; queries ['oral messages + byzantine']
 
 ## 6. Answers no query can find (0)
 

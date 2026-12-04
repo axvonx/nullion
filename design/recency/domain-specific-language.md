@@ -1,9 +1,10 @@
 # Recency: domain-specific-language (Name a domain-specific language)
 
-347 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+352 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
-## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
+## 1. Lifted one tier by a confirmed rise (1; 1 would move in the bank)
 
+- **Typst**: scored Memory leak -> Null pointer exception; `--apply` moves it from Race condition (the bank is already off the scorer's Memory leak) — hn "typst": 650 in the two years to 2024-12, 1,384 since (618 of them in the last 12 months), by 386 people before and 761 since in 346 threads; wiki Typst: no recorded readers in 2024-11 under this or a former title, 3,212 a month now
 
 ## 2. Risen, but already in the head: no lift (1)
 
@@ -23,7 +24,7 @@
 - **XBase** (Memory leak today) — hn "xbase": 12 in the two years to 2024-12, 41 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **XSLT** (Null pointer exception today) — hn "xslt": 588 in the two years to 2024-12, 1,827 since (274 of them in the last 12 months), by 377 people before and 850 since in 247 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (13)
+## 4. Fallen (report only, by the owner's rule) (14)
 
 - **Gnuplot** (Null pointer exception today) — hn "gnuplot": 184 -> 74
 - **Jsonnet** (Null pointer exception today) — hn "jsonnet": 247 -> 92
@@ -36,15 +37,12 @@
 - **IMacros** (Memory leak today) — wiki IMacros: 839 -> 211 readers a month
 - **XBase** (Memory leak today) — wiki XBase: 976 -> 285 readers a month
 - **Dhall** (Memory leak today) — hn "dhall": 184 -> 72
+- **BNF** (Memory leak today) — hn "bnf + grammar": 91 -> 34
 - **SCons** (Race condition today) — hn "scons": 77 -> 24
 - **Astronomical Data Query Language** (Heisenbug today) — hn "adql": 487 -> 0
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (4): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **WinBatch** — article List_of_programming_languages_by_type, 6,487 readers a month; queries ['winbatch']
-- **Mallard** — article Mallard, 22,933 readers a month; queries ['mallard + yelp']
-- **sisu** — article Sisu, 8,370 readers a month; queries ['sisu + markup']
-- **Ox** — article Ox, 19,182 readers a month; queries ['ox language', 'doornik ox', 'ox matrix']
 
 ## 6. Answers no query can find (0)
 

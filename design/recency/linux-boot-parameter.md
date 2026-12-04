@@ -15,10 +15,8 @@
 ## 4. Fallen (report only, by the owner's rule) (0)
 
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (2): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **nokaslr** — article Address_space_layout_randomization, 4,073 readers a month; queries ['nokaslr']
-- **cgroup_disable** — article Cgroups, 3,135 readers a month; queries ['cgroup_disable=memory', 'cgroup_disable']
 
 ## 6. Answers no query can find (8)
 

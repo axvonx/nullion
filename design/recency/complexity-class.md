@@ -18,9 +18,8 @@
 
 - **AC** (Heisenbug today) — wiki AC_(complexity): 335 -> 85 readers a month
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **SZK** — article Zero-knowledge_proof, 9,100 readers a month; queries ['szk + complexity']
 
 ## 6. Answers no query can find (26)
 

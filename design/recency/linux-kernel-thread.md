@@ -14,10 +14,8 @@
 ## 4. Fallen (report only, by the owner's rule) (0)
 
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (2): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **watchdog** — article Watchdog_timer, 2,883 readers a month; queries ['watchdog + softlockup', 'watchdog + kthread']
-- **ext4lazyinit** — article Ext4, 5,414 readers a month; queries ['ext4lazyinit']
 
 ## 6. Answers no query can find (0)
 

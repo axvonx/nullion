@@ -790,5 +790,23 @@
    "minimal standard",
    "random"
   ]
+ ],
+ "RC4": [
+  [
+   "rc4",
+   "cipher"
+  ],
+  [
+   "rc4",
+   "stream"
+  ],
+  [
+   "arcfour",
+   null
+  ],
+  [
+   "arc4",
+   "cipher"
+  ]
  ]
 }

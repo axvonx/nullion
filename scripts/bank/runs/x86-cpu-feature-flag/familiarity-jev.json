@@ -294,5 +294,45 @@
  "3DNow!": {
   "score": 2.06,
   "confidence": 0.6
+ },
+ "sse4a": {
+  "score": 1.56,
+  "confidence": 0.62
+ },
+ "hypervisor": {
+  "score": 2.29,
+  "confidence": 0.26
+ },
+ "monitor": {
+  "score": 1.7,
+  "confidence": 0.47
+ },
+ "pcid": {
+  "score": 1.76,
+  "confidence": 0.53
+ },
+ "cx16": {
+  "score": 2.05,
+  "confidence": 0.58
+ },
+ "avx512_bf16": {
+  "score": 0.87,
+  "confidence": 0.69
+ },
+ "avx_vnni": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ "fma4": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "gfni": {
+  "score": 1.01,
+  "confidence": 0.7
+ },
+ "sha512": {
+  "score": 1.97,
+  "confidence": 0.37
  }
 }

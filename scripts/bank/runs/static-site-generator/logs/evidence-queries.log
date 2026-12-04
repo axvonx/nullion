@@ -10,3 +10,6 @@ stderr: usage: 2754 in, 3916 out
 --- sonnet call, 6s, exit 0, prompt 2317 chars, stdout 335 chars
 {"_context":"static","Saga":["saga + static","saga + swift"],"Scroll":["scroll + static","scroll + breck"],"Slick":["slick + static"],"Tapestry":["tapestry + static"],"Harp":["harpjs","harp + static"],"Finch":["finch + static"],"Hydrogen":["hydrogen + static"],"Expose":["expose + static"],"Spike":["spike + static","spike + webpack"]}
 stderr: usage: 2148 in, 664 out
+--- sonnet call, 1s, exit 0, prompt 2269 chars, stdout 38 chars
+{"_context": "wiki", "1": ["ikiwiki"]}
+stderr: usage: 2116 in, 26 out

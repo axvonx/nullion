@@ -3060,5 +3060,71 @@
    "wdctl",
    null
   ]
+ ],
+ "free": [
+  [
+   "free",
+   "memory"
+  ],
+  [
+   "free command",
+   null
+  ],
+  [
+   "free -m",
+   null
+  ]
+ ],
+ "scp": [
+  [
+   "scp",
+   "unix"
+  ]
+ ],
+ "lsblk": [
+  [
+   "lsblk",
+   null
+  ]
+ ],
+ "sudo": [
+  [
+   "sudo",
+   null
+  ]
+ ],
+ "nslookup": [
+  [
+   "nslookup",
+   null
+  ]
+ ],
+ "visudo": [
+  [
+   "visudo",
+   null
+  ]
+ ],
+ "wget": [
+  [
+   "wget",
+   null
+  ]
+ ],
+ "traceroute": [
+  [
+   "traceroute",
+   null
+  ],
+  [
+   "tracert",
+   null
+  ]
+ ],
+ "mkswap": [
+  [
+   "mkswap",
+   null
+  ]
  ]
 }

@@ -466,5 +466,17 @@
  "ExAllocatePool2": {
   "score": 0.82,
   "confidence": 0.58
+ },
+ "WriteProcessMemory": {
+  "score": 2.68,
+  "confidence": 0.62
+ },
+ "closesocket": {
+  "score": 3.28,
+  "confidence": 0.55
+ },
+ "KeBugCheckEx": {
+  "score": 0.9,
+  "confidence": 0.55
  }
 }

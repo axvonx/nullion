@@ -1,6 +1,6 @@
 # Recency: markup-language (Name a markup language)
 
-190 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+191 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -18,8 +18,9 @@
 
 - **XForms** (Memory leak today) — wiki XForms: 965 -> 147 readers a month
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
 
+- **Mallard** — article Mallard, 22,933 readers a month; queries ['mallard + yelp']
 
 ## 6. Answers no query can find (0)
 

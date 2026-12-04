@@ -858,5 +858,129 @@
    "aes new instructions",
    null
   ]
+ ],
+ "sha512": [
+  [
+   "sha512",
+   "avx"
+  ],
+  [
+   "sha512",
+   "cpuid"
+  ],
+  [
+   "sha512",
+   "instructions"
+  ]
+ ],
+ "sse4a": [
+  [
+   "sse4a",
+   null
+  ],
+  [
+   "sse4a",
+   "amd"
+  ]
+ ],
+ "monitor": [
+  [
+   "monitor",
+   "mwait"
+  ],
+  [
+   "monitor",
+   "cpuid"
+  ]
+ ],
+ "hypervisor": [
+  [
+   "hypervisor",
+   "cpuid"
+  ],
+  [
+   "hypervisor",
+   "cpuinfo"
+  ],
+  [
+   "hypervisor flag",
+   "cpu"
+  ]
+ ],
+ "avx512_bf16": [
+  [
+   "avx512_bf16",
+   null
+  ],
+  [
+   "avx512bf16",
+   null
+  ],
+  [
+   "avx512 bf16",
+   null
+  ]
+ ],
+ "avx_vnni": [
+  [
+   "avx_vnni",
+   null
+  ],
+  [
+   "avxvnni",
+   null
+  ],
+  [
+   "avx vnni",
+   null
+  ]
+ ],
+ "gfni": [
+  [
+   "gfni",
+   null
+  ],
+  [
+   "gfni",
+   "avx"
+  ]
+ ],
+ "fma4": [
+  [
+   "fma4",
+   null
+  ],
+  [
+   "fma4",
+   "amd"
+  ]
+ ],
+ "pcid": [
+  [
+   "pcid",
+   null
+  ],
+  [
+   "pcid",
+   "tlb"
+  ],
+  [
+   "pcid",
+   "cpu"
+  ]
+ ],
+ "cx16": [
+  [
+   "cx16",
+   null
+  ],
+  [
+   "cmpxchg16b",
+   null
+  ],
+  [
+   "cx16",
+   "cpu"
+  ]
  ]
 }

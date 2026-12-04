@@ -15,14 +15,8 @@
 ## 4. Fallen (report only, by the owner's rule) (0)
 
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (6): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **/dev/xvda** — article Xen, 3,110 readers a month; queries ['/dev/xvda', '/dev/xvdb', 'xvda + xen']
-- **/dev/btrfs-control** — article Btrfs, 7,973 readers a month; queries ['/dev/btrfs-control', 'btrfs-control']
-- **/dev/infiniband/uverbs0** — article InfiniBand, 5,313 readers a month; queries ['/dev/infiniband/uverbs0', 'uverbs0', '/dev/infiniband/uverbs1']
-- **/dev/psaux** — article PS/2_port, 5,060 readers a month; queries ['/dev/psaux']
-- **/dev/3dfx** — article 3dfx, 7,571 readers a month; queries ['/dev/3dfx']
-- **/dev/agpgart** — article Accelerated_Graphics_Port, 3,050 readers a month; queries ['/dev/agpgart', 'agpgart + dev']
 
 ## 6. Answers no query can find (0)
 

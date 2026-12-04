@@ -97,15 +97,8 @@
 - **C/AL** (Heisenbug today) — wiki C/AL: 1,199 -> 325 readers a month
 - **Automatically Programmed Tool** (Heisenbug today) — wiki APT_(programming_language): 1,004 -> 200 readers a month
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (7): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **Ampersand** — article Ampersand, 33,176 readers a month; queries ['ampersand-lang']
-- **Helium** — article Helium, 33,331 readers a month; queries ['helium + haskell']
-- **Procyon** — article Procyon, 6,639 readers a month; queries ['procyon + language', 'procyon + programming']
-- **NWScript** — article Neverwinter_Nights_(2002_video_game), 16,986 readers a month; queries ['nwscript']
-- **ProSet** — article High-level_programming_language, 6,863 readers a month; queries ['proset + setl', 'prose + setl']
-- **Emoticon** — article Emoticon, 15,061 readers a month; queries ['emoticon + esoteric', 'emoticon + programming']
-- **Mavka** — article Mavka, 3,334 readers a month; queries ['mavka', 'mavka + language']
 
 ## 6. Answers no query can find (59)
 

@@ -736,5 +736,23 @@
    "posit<64,2>",
    null
   ]
+ ],
+ "FP8": [
+  [
+   "fp8",
+   "precision"
+  ],
+  [
+   "fp8",
+   "float"
+  ],
+  [
+   "8-bit floating point",
+   null
+  ],
+  [
+   "e4m3",
+   "fp8"
+  ]
  ]
 }

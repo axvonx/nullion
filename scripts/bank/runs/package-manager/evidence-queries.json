@@ -602,5 +602,37 @@
    "dpkg",
    null
   ]
+ ],
+ "OneGet": [
+  [
+   "oneget",
+   null
+  ],
+  [
+   "one-get",
+   "powershell"
+  ]
+ ],
+ "Quicklisp": [
+  [
+   "quicklisp",
+   null
+  ]
+ ],
+ "Npackd": [
+  [
+   "npackd",
+   null
+  ]
+ ],
+ "AppGet": [
+  [
+   "appget",
+   "windows"
+  ],
+  [
+   "app-get",
+   "windows"
+  ]
  ]
 }

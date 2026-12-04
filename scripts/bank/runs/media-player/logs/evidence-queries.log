@@ -4,3 +4,6 @@ stderr: usage: 3416 in, 4096 out
 --- sonnet call, 3s, exit 0, prompt 2580 chars, stdout 877 chars
 {"_context":"player","Muine":["muine"],"Nightingale":["nightingale + player","nightingale + music"],"Quintessential Player":["quintessential player","quinnware"],"SoundApp":["soundapp"],"Songbird":["songbird + player","songbird + music"],"Sonique":["sonique"],"Tomahawk":["tomahawk + music","tomahawk + player"],"XMPlay":["xmplay"],"Xine":["xine","xine-ui"],"Musicmatch Jukebox":["musicmatch jukebox","musicmatch"],"Decibels":["decibels + player","decibels + gnome"],"gmusicbrowser":["gmusicbrowser"],"lollypop":["lollypop"],"musique":["musique + player","musique + music"],"sayonara":["sayonara + player","sayonara + music"],"Silverjuke":["silverjuke"],"Yarock":["yarock"],"Audion":["audion + player","audion + mac"],"XBMC4Xbox":["xbmc4xbox"],"goodvibes":["goodvibes + radio","goodvibes + player"],"Noatun":["noatun"],"Bomi":["bomi + player","bomi + mpv"],"Freevo":["freevo"]}
 stderr: usage: 2295 in, 432 out
+--- sonnet call, 1s, exit 0, prompt 2244 chars, stdout 44 chars
+{"_context": "player", "ffplay": ["ffplay"]}
+stderr: usage: 2114 in, 25 out

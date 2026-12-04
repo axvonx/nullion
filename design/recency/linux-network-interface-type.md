@@ -17,10 +17,8 @@
 
 - **gtp** (Heisenbug today) — wiki GPRS_Tunnelling_Protocol: 2,451 -> 687 readers a month
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (2): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **xfrm** — article IPsec, 5,558 readers a month; queries ['xfrm interface', 'xfrm + ipsec']
-- **L2TP Ethernet** — article Layer_2_Tunneling_Protocol, 1,521 readers a month; queries ['l2tpeth', 'l2tp ethernet + linux']
 
 ## 6. Answers no query can find (0)
 

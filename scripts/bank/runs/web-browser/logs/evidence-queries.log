@@ -8,3 +8,6 @@ stderr: usage: 3564 in, 3847 out
 --- sonnet call, 2s, exit 0, prompt 2212 chars, stdout 272 chars
 {"_context":"browser","CM Browser":["cm browser","cheetah mobile + browser"],"SRWare Iron":["srware iron","srware"],"Cake Browser":["cake browser"],"Cyberdog":["cyberdog + browser","cyberdog + apple","cyberdog + opendoc"],"Iridium":["iridium + browser","iridium browser"]}
 stderr: usage: 2120 in, 130 out
+--- sonnet call, 1s, exit 0, prompt 2292 chars, stdout 70 chars
+{"_context":"browser","Emacs/W3":["emacs-w3","emacs/w3","w3 + emacs"]}
+stderr: usage: 2133 in, 44 out

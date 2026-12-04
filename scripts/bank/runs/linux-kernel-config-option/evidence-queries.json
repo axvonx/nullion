@@ -2052,5 +2052,47 @@
    "simplified mandatory access control kernel",
    null
   ]
+ ],
+ "TCP BBR": [
+  [
+   "tcp bbr",
+   null
+  ],
+  [
+   "bbr",
+   "tcp"
+  ],
+  [
+   "bbr congestion control",
+   null
+  ]
+ ],
+ "network namespaces": [
+  [
+   "network namespaces",
+   null
+  ],
+  [
+   "network namespace",
+   null
+  ],
+  [
+   "netns",
+   null
+  ]
+ ],
+ "livepatch": [
+  [
+   "livepatch",
+   null
+  ],
+  [
+   "kernel livepatch",
+   null
+  ],
+  [
+   "live patching",
+   "kernel"
+  ]
  ]
 }

@@ -774,5 +774,39 @@
    "bauhaus",
    "analysis"
   ]
+ ],
+ "pycodestyle": [
+  [
+   "pycodestyle",
+   null
+  ],
+  [
+   "pep8",
+   "python"
+  ]
+ ],
+ "SPARK": [
+  [
+   "spark",
+   "ada"
+  ],
+  [
+   "spark ada",
+   null
+  ],
+  [
+   "spark",
+   "verification"
+  ]
+ ],
+ "Snyk Code": [
+  [
+   "snyk code",
+   null
+  ],
+  [
+   "deepcode",
+   "snyk"
+  ]
  ]
 }

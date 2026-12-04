@@ -702,5 +702,173 @@
    "mosaic",
    "pixelate"
   ]
+ ],
+ "Hermite": [
+  [
+   "hermite",
+   "resampling"
+  ],
+  [
+   "hermite",
+   "interpolation"
+  ],
+  [
+   "hermite filter",
+   "image"
+  ]
+ ],
+ "Wavelet denoising": [
+  [
+   "wavelet denoising",
+   null
+  ],
+  [
+   "wavelet de-noising",
+   null
+  ],
+  [
+   "wavelet denoise",
+   null
+  ]
+ ],
+ "Black hat transform": [
+  [
+   "black hat transform",
+   null
+  ],
+  [
+   "black-hat transform",
+   null
+  ],
+  [
+   "blackhat",
+   "morphology"
+  ]
+ ],
+ "Despeckle": [
+  [
+   "despeckle",
+   null
+  ],
+  [
+   "despeckling",
+   null
+  ],
+  [
+   "despeckle",
+   "filter"
+  ]
+ ],
+ "Low-pass filter": [
+  [
+   "low-pass filter",
+   "image"
+  ],
+  [
+   "lowpass filter",
+   "image"
+  ],
+  [
+   "low pass filter",
+   "image"
+  ]
+ ],
+ "2xSaI": [
+  [
+   "2xsai",
+   null
+  ],
+  [
+   "super 2xsai",
+   null
+  ],
+  [
+   "super eagle",
+   "2xsai"
+  ]
+ ],
+ "Blue noise dithering": [
+  [
+   "blue noise dithering",
+   null
+  ],
+  [
+   "blue-noise dithering",
+   null
+  ],
+  [
+   "blue noise dither",
+   null
+  ]
+ ],
+ "Savitzky-Golay filter": [
+  [
+   "savitzky-golay filter",
+   null
+  ],
+  [
+   "savitzky-golay",
+   null
+  ],
+  [
+   "savgol filter",
+   null
+  ]
+ ],
+ "Reinhard tone mapping": [
+  [
+   "reinhard tone mapping",
+   null
+  ],
+  [
+   "reinhard tonemapping",
+   null
+  ],
+  [
+   "reinhard",
+   "tonemap"
+  ]
+ ],
+ "Gray world": [
+  [
+   "gray world",
+   "white"
+  ],
+  [
+   "grey world",
+   "white"
+  ],
+  [
+   "gray world assumption",
+   null
+  ]
+ ],
+ "Richardson-Lucy deconvolution": [
+  [
+   "richardson-lucy deconvolution",
+   null
+  ],
+  [
+   "richardson-lucy",
+   null
+  ],
+  [
+   "richardson lucy",
+   null
+  ]
+ ],
+ "Eagle": [
+  [
+   "eagle",
+   "pixel"
+  ],
+  [
+   "eagle",
+   "upscaling"
+  ],
+  [
+   "eagle2x",
+   "scale"
+  ]
  ]
 }

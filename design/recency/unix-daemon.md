@@ -1,6 +1,6 @@
 # Recency: unix-daemon (Name a Unix daemon)
 
-1170 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+1173 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -22,9 +22,8 @@
 - **snapd** (Null pointer exception today) — hn "snapd": 146 -> 48
 - **cups-browsed** (Race condition today) — hn "cups-browsed": 56 -> 1
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **parsec** — article Parsec_(software), 1,673 readers a month; queries ['parsec-service', 'parsecd', 'parsec + tpm']
 
 ## 6. Answers no query can find (4)
 

@@ -1,151 +1,151 @@
 # Recency: summary
 
-202 categories, 30721 answers, each compared with itself two years ago (2024-12 against now). Nothing here edits the bank. The rule is in `scripts/bank/recency.py`'s docstring.
+202 categories, 30968 answers, each compared with itself two years ago (2024-12 against now). Nothing here edits the bank. The rule is in `scripts/bank/recency.py`'s docstring.
 
-- Confirmed rises that lift a scored tail tier by one: 41 (41 are `(auto)` lines `score.py --recency --apply` would move), out of 25376 `(auto)` tail lines.
-- Risen but already in the head: 38. One signal only (not acted on): 584. Fallen (report only): 510.
+- Confirmed rises that lift a scored tail tier by one: 42 (42 are `(auto)` lines `score.py --recency --apply` would move), out of 25595 `(auto)` tail lines.
+- Risen but already in the head: 38. One signal only (not acted on): 591. Fallen (report only): 510.
 - Tides, 2024-12 to now (median over answers each source saw then): Wikipedia x0.59, Hacker News x0.85.
-- Articles to check: 87. Answers no query finds: 261.
+- Articles to check: 20. Answers no query finds: 261.
 
 | category | answers | `(auto)` tail lines | lifted | would move in the bank | risen in the head | one signal only | fallen | article? | no query |
 |---|---|---|---|---|---|---|---|---|---|
-| 3d-model-file-format | 72 | 63 | 0 | 0 | 0 | 2 | 1 | 1 | 1 |
+| 3d-model-file-format | 72 | 63 | 0 | 0 | 0 | 2 | 1 | 0 | 1 |
 | approximate-nearest-neighbor-index | 59 | 50 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
-| clustering-algorithm | 66 | 58 | 0 | 0 | 0 | 0 | 13 | 0 | 0 |
+| clustering-algorithm | 67 | 59 | 0 | 0 | 0 | 0 | 13 | 0 | 0 |
 | collision-detection-algorithm | 46 | 35 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | color-space | 73 | 62 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
 | column-encoding-scheme | 50 | 44 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
-| combinatorial-optimization-heuristic | 80 | 65 | 0 | 0 | 1 | 0 | 1 | 0 | 0 |
-| complexity-class | 191 | 186 | 0 | 0 | 0 | 3 | 1 | 1 | 26 |
-| computational-geometry-algorithm | 77 | 70 | 0 | 0 | 0 | 0 | 2 | 3 | 0 |
-| computational-model | 182 | 161 | 0 | 0 | 0 | 1 | 4 | 0 | 0 |
+| combinatorial-optimization-heuristic | 81 | 66 | 0 | 0 | 1 | 0 | 1 | 0 | 0 |
+| complexity-class | 191 | 186 | 0 | 0 | 0 | 3 | 1 | 0 | 26 |
+| computational-geometry-algorithm | 77 | 70 | 0 | 0 | 0 | 0 | 2 | 1 | 0 |
+| computational-model | 185 | 164 | 0 | 0 | 0 | 2 | 4 | 0 | 0 |
 | concurrency-control-protocol | 61 | 45 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | conflict-free-replicated-data-type | 31 | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| consensus-protocol | 67 | 58 | 0 | 0 | 0 | 0 | 2 | 1 | 0 |
-| cryptographic-hardness-assumption | 61 | 54 | 0 | 0 | 1 | 2 | 0 | 2 | 0 |
-| data-structure | 328 | 141 | 0 | 0 | 0 | 6 | 9 | 0 | 4 |
-| database | 244 | 198 | 0 | 0 | 0 | 8 | 22 | 0 | 1 |
-| distributed-hash-table | 58 | 50 | 0 | 0 | 0 | 2 | 2 | 0 | 1 |
-| dynamic-programming-problem | 58 | 32 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
-| fft-algorithm | 54 | 51 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| game-ai-technique | 85 | 59 | 0 | 0 | 1 | 6 | 0 | 0 | 6 |
-| game-engine | 166 | 152 | 0 | 0 | 0 | 6 | 5 | 9 | 0 |
+| consensus-protocol | 67 | 58 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
+| cryptographic-hardness-assumption | 62 | 55 | 0 | 0 | 1 | 2 | 0 | 0 | 0 |
+| data-structure | 333 | 145 | 0 | 0 | 0 | 6 | 9 | 0 | 4 |
+| database | 245 | 199 | 0 | 0 | 0 | 8 | 21 | 0 | 1 |
+| distributed-hash-table | 59 | 51 | 0 | 0 | 0 | 2 | 1 | 0 | 1 |
+| dynamic-programming-problem | 59 | 33 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
+| fft-algorithm | 55 | 51 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| game-ai-technique | 88 | 61 | 0 | 0 | 1 | 6 | 1 | 0 | 6 |
+| game-engine | 168 | 154 | 0 | 0 | 0 | 5 | 5 | 2 | 0 |
 | gradient-based-optimizer | 68 | 59 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
-| graph-algorithm | 78 | 64 | 0 | 0 | 0 | 0 | 5 | 1 | 4 |
+| graph-algorithm | 79 | 65 | 0 | 0 | 0 | 0 | 5 | 0 | 4 |
 | graphics-api | 30 | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| image-filter | 64 | 42 | 0 | 0 | 0 | 1 | 2 | 0 | 0 |
+| image-filter | 76 | 53 | 0 | 0 | 0 | 1 | 2 | 0 | 0 |
 | join-algorithm | 52 | 39 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| lossless-compression-algorithm | 104 | 87 | 0 | 0 | 0 | 3 | 0 | 0 | 1 |
-| matrix-factorization | 54 | 47 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
-| mcmc-sampling-algorithm | 65 | 59 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
-| multiplication-algorithm | 59 | 54 | 0 | 0 | 0 | 1 | 0 | 3 | 0 |
-| neural-network-architecture | 110 | 82 | 0 | 0 | 0 | 3 | 11 | 0 | 0 |
-| non-cryptographic-hash-function | 84 | 70 | 0 | 0 | 0 | 3 | 3 | 0 | 1 |
+| lossless-compression-algorithm | 105 | 88 | 0 | 0 | 0 | 3 | 0 | 0 | 1 |
+| matrix-factorization | 55 | 48 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
+| mcmc-sampling-algorithm | 66 | 60 | 0 | 0 | 0 | 0 | 1 | 1 | 0 |
+| multiplication-algorithm | 59 | 54 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| neural-network-architecture | 112 | 84 | 0 | 0 | 0 | 3 | 11 | 0 | 0 |
+| non-cryptographic-hash-function | 86 | 72 | 0 | 0 | 0 | 3 | 3 | 0 | 1 |
 | numerical-quadrature-rule | 62 | 56 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
-| numerical-root-finding-method | 56 | 52 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
+| numerical-root-finding-method | 56 | 52 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ode-solver | 72 | 58 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | parsing-algorithm | 37 | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | physics-engine | 61 | 53 | 1 | 1 | 0 | 4 | 0 | 0 | 0 |
 | procedural-noise-function | 36 | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| proof-system | 82 | 76 | 0 | 0 | 1 | 4 | 1 | 1 | 0 |
-| pseudorandom-number-generator | 74 | 64 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
+| proof-system | 82 | 76 | 0 | 0 | 1 | 4 | 1 | 0 | 0 |
+| pseudorandom-number-generator | 75 | 65 | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
 | quantum-algorithm | 59 | 56 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| serialization-format | 60 | 38 | 0 | 0 | 1 | 5 | 1 | 0 | 0 |
-| shading-technique | 96 | 71 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
+| serialization-format | 67 | 45 | 0 | 0 | 1 | 5 | 1 | 0 | 0 |
+| shading-technique | 98 | 73 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
 | sorting-algorithm | 63 | 45 | 0 | 0 | 0 | 1 | 2 | 0 | 0 |
-| storage-engine | 62 | 50 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
+| storage-engine | 64 | 52 | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
 | stream-processing-system | 62 | 50 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
-| string-matching-algorithm | 57 | 53 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
+| string-matching-algorithm | 57 | 53 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | string-similarity-measure | 58 | 48 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | texture-compression-format | 36 | 29 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| time-series-database | 56 | 44 | 0 | 0 | 0 | 1 | 4 | 0 | 0 |
+| time-series-database | 56 | 44 | 0 | 0 | 0 | 1 | 3 | 0 | 0 |
 | typeface | 2736 | 2606 | 0 | 0 | 2 | 19 | 5 | 1 | 0 |
 | video-codec | 109 | 97 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | assistive-technology | 101 | 73 | 0 | 0 | 0 | 3 | 1 | 0 | 0 |
-| chatbot | 57 | 31 | 1 | 1 | 4 | 7 | 4 | 0 | 0 |
-| computer-port | 106 | 77 | 0 | 0 | 0 | 3 | 1 | 0 | 1 |
-| display-technology | 72 | 58 | 0 | 0 | 0 | 2 | 2 | 0 | 0 |
-| emulator | 87 | 62 | 0 | 0 | 0 | 2 | 4 | 1 | 0 |
-| file-sharing | 70 | 51 | 0 | 0 | 0 | 1 | 4 | 0 | 0 |
-| image-file-format | 77 | 65 | 0 | 0 | 0 | 4 | 1 | 0 | 0 |
-| instant-messenger | 82 | 52 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
+| chatbot | 59 | 33 | 1 | 1 | 4 | 7 | 4 | 0 | 0 |
+| computer-port | 111 | 82 | 0 | 0 | 0 | 4 | 1 | 0 | 1 |
+| display-technology | 74 | 59 | 0 | 0 | 0 | 2 | 2 | 0 | 0 |
+| emulator | 88 | 63 | 0 | 0 | 0 | 2 | 4 | 0 | 0 |
+| file-sharing | 72 | 53 | 0 | 0 | 0 | 1 | 4 | 0 | 0 |
+| image-file-format | 78 | 66 | 0 | 0 | 0 | 4 | 1 | 0 | 0 |
+| instant-messenger | 85 | 55 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
 | it-outage | 76 | 29 | 0 | 0 | 0 | 2 | 1 | 0 | 0 |
-| keyboard-layout | 56 | 50 | 0 | 0 | 0 | 4 | 1 | 0 | 0 |
-| media-player | 143 | 121 | 0 | 0 | 0 | 2 | 5 | 0 | 0 |
-| mobile-operating-system | 73 | 63 | 1 | 1 | 0 | 8 | 1 | 0 | 1 |
-| removable-storage | 84 | 69 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
-| search-engine | 120 | 105 | 0 | 0 | 0 | 7 | 8 | 0 | 0 |
-| social-network | 201 | 159 | 2 | 2 | 2 | 4 | 20 | 0 | 1 |
-| software-failure | 50 | 19 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
-| spreadsheet-function | 164 | 93 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| keyboard-layout | 57 | 51 | 0 | 0 | 0 | 4 | 1 | 0 | 0 |
+| media-player | 144 | 122 | 0 | 0 | 0 | 2 | 5 | 0 | 0 |
+| mobile-operating-system | 75 | 65 | 1 | 1 | 0 | 8 | 1 | 0 | 1 |
+| removable-storage | 88 | 73 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
+| search-engine | 121 | 106 | 0 | 0 | 0 | 7 | 8 | 0 | 0 |
+| social-network | 204 | 161 | 2 | 2 | 2 | 4 | 20 | 0 | 1 |
+| software-failure | 51 | 19 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
+| spreadsheet-function | 168 | 97 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | timekeeping-bug | 14 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| top-level-domain | 375 | 322 | 0 | 0 | 0 | 1 | 2 | 0 | 0 |
+| top-level-domain | 379 | 326 | 0 | 0 | 0 | 1 | 2 | 0 | 0 |
 | video-game-console | 200 | 166 | 0 | 0 | 1 | 9 | 0 | 3 | 4 |
-| web-browser | 125 | 110 | 2 | 2 | 1 | 3 | 1 | 0 | 0 |
-| windows-version | 52 | 29 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| web-browser | 126 | 111 | 2 | 2 | 1 | 3 | 1 | 0 | 0 |
+| windows-version | 57 | 33 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | aapi-computing-pioneer | 118 | 89 | 0 | 0 | 2 | 1 | 0 | 0 | 0 |
-| acpi-table | 60 | 54 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
+| acpi-table | 60 | 54 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | apple-macintosh-model | 65 | 44 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | arm-core | 93 | 69 | 0 | 0 | 0 | 4 | 1 | 0 | 0 |
 | black-computing-pioneer | 40 | 36 | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
 | block-cipher | 111 | 106 | 0 | 0 | 0 | 1 | 3 | 0 | 0 |
 | bluetooth-profile | 55 | 45 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| bootloader | 61 | 51 | 1 | 1 | 0 | 1 | 1 | 0 | 0 |
+| bootloader | 62 | 52 | 1 | 1 | 0 | 1 | 1 | 0 | 0 |
 | bus-standard | 82 | 57 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
-| computing-benchmark | 230 | 161 | 2 | 2 | 0 | 8 | 10 | 0 | 1 |
+| computing-benchmark | 233 | 164 | 3 | 3 | 0 | 8 | 10 | 0 | 1 |
 | cpu-side-channel-attack | 68 | 58 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | cpu-socket | 77 | 59 | 0 | 0 | 0 | 1 | 3 | 1 | 0 |
-| cryptographic-attack | 101 | 68 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
-| cryptographic-hash-function | 76 | 66 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
-| dec-computer | 57 | 34 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| defunct-computer-company | 528 | 503 | 0 | 0 | 0 | 14 | 6 | 2 | 0 |
-| disassembler | 59 | 41 | 0 | 0 | 0 | 2 | 1 | 1 | 0 |
+| cryptographic-attack | 107 | 74 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| cryptographic-hash-function | 77 | 67 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
+| dec-computer | 59 | 36 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| defunct-computer-company | 532 | 507 | 0 | 0 | 0 | 14 | 6 | 2 | 0 |
+| disassembler | 59 | 41 | 0 | 0 | 0 | 2 | 1 | 0 | 0 |
 | elliptic-curve | 67 | 59 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| error-code | 86 | 72 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| error-code | 88 | 74 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | exploit-mitigation | 60 | 40 | 0 | 0 | 0 | 6 | 0 | 0 | 1 |
-| floating-point-format | 57 | 54 | 2 | 2 | 0 | 3 | 0 | 0 | 0 |
+| floating-point-format | 58 | 55 | 2 | 2 | 0 | 3 | 0 | 0 | 0 |
 | fuzzer | 76 | 61 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| gpu-microarchitecture | 70 | 49 | 1 | 1 | 0 | 3 | 2 | 0 | 0 |
-| hardware-description-language | 59 | 56 | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
-| hispanic-latino-computing-pioneer | 40 | 35 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| historical-cipher | 79 | 64 | 0 | 0 | 0 | 1 | 3 | 4 | 0 |
-| home-computer-1980s | 67 | 43 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
+| gpu-microarchitecture | 71 | 50 | 1 | 1 | 0 | 3 | 2 | 0 | 0 |
+| hardware-description-language | 59 | 56 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| hispanic-latino-computing-pioneer | 42 | 37 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| historical-cipher | 83 | 67 | 0 | 0 | 0 | 1 | 3 | 5 | 0 |
+| home-computer-1980s | 70 | 46 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
 | hypervisor | 59 | 45 | 0 | 0 | 0 | 2 | 2 | 0 | 0 |
-| instruction-set-architecture | 116 | 102 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| instruction-set-architecture | 127 | 113 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | intel-microarchitecture | 63 | 39 | 1 | 1 | 0 | 2 | 3 | 0 | 2 |
 | lgbtq-person-in-computing | 17 | 13 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
-| malware-family | 725 | 653 | 0 | 0 | 0 | 10 | 5 | 2 | 0 |
+| malware-family | 725 | 653 | 0 | 0 | 0 | 10 | 5 | 1 | 0 |
 | memory-technology | 44 | 15 | 0 | 0 | 3 | 1 | 1 | 0 | 0 |
-| microprocessor | 90 | 73 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
-| penetration-testing-tool | 64 | 25 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
+| microprocessor | 95 | 76 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
+| penetration-testing-tool | 65 | 25 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | post-quantum-signature-scheme | 56 | 51 | 0 | 0 | 1 | 1 | 0 | 0 | 0 |
-| riscv-extension | 76 | 68 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
-| simd-extension | 71 | 59 | 0 | 0 | 0 | 1 | 0 | 3 | 0 |
-| stream-cipher | 81 | 78 | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
-| supercomputer-pre-2000 | 85 | 69 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| riscv-extension | 77 | 68 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| simd-extension | 72 | 60 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| stream-cipher | 84 | 81 | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
+| supercomputer-pre-2000 | 86 | 70 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | turing-award-winner | 80 | 33 | 1 | 1 | 0 | 4 | 0 | 0 | 0 |
-| video-game-console-1990s | 29 | 22 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| web-attack | 74 | 46 | 0 | 0 | 1 | 4 | 0 | 0 | 0 |
-| win32-api-function | 117 | 74 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| woman-in-computing | 76 | 66 | 0 | 0 | 1 | 2 | 1 | 0 | 0 |
-| x86-cpu-feature-flag | 74 | 39 | 0 | 0 | 0 | 4 | 1 | 1 | 0 |
+| video-game-console-1990s | 33 | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| web-attack | 81 | 53 | 0 | 0 | 1 | 4 | 0 | 0 | 0 |
+| win32-api-function | 120 | 76 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| woman-in-computing | 84 | 73 | 0 | 0 | 1 | 2 | 1 | 0 | 0 |
+| x86-cpu-feature-flag | 84 | 49 | 0 | 0 | 0 | 4 | 1 | 0 | 0 |
 | x86-instruction | 1043 | 1003 | 0 | 0 | 0 | 7 | 2 | 0 | 1 |
 | architectural-pattern | 68 | 29 | 0 | 0 | 0 | 1 | 5 | 0 | 0 |
-| bug-tracker | 59 | 42 | 0 | 0 | 0 | 5 | 0 | 0 | 0 |
-| bug | 115 | 61 | 1 | 1 | 1 | 6 | 2 | 1 | 0 |
+| bug-tracker | 60 | 43 | 0 | 0 | 0 | 5 | 0 | 0 | 0 |
+| bug | 118 | 64 | 1 | 1 | 1 | 7 | 2 | 0 | 0 |
 | build-tool | 78 | 57 | 0 | 0 | 0 | 2 | 3 | 0 | 2 |
 | ci-service | 60 | 40 | 1 | 1 | 0 | 2 | 1 | 0 | 0 |
-| code-formatter | 148 | 128 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
-| code-smell | 110 | 66 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
-| compiler-optimization | 107 | 78 | 0 | 0 | 0 | 2 | 2 | 0 | 0 |
-| compiler | 207 | 181 | 0 | 0 | 0 | 5 | 7 | 0 | 0 |
+| code-formatter | 149 | 129 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| code-smell | 111 | 67 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
+| compiler-optimization | 107 | 78 | 0 | 0 | 0 | 2 | 1 | 0 | 0 |
+| compiler | 211 | 185 | 0 | 0 | 0 | 5 | 7 | 0 | 0 |
 | css-framework | 67 | 60 | 0 | 0 | 0 | 2 | 4 | 0 | 0 |
-| debugger | 82 | 68 | 0 | 0 | 0 | 1 | 1 | 0 | 1 |
-| dependency-injection-framework | 149 | 139 | 0 | 0 | 0 | 1 | 1 | 0 | 1 |
-| design-pattern | 142 | 70 | 0 | 0 | 0 | 4 | 21 | 0 | 0 |
-| design-principle | 68 | 28 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
+| debugger | 83 | 69 | 0 | 0 | 0 | 1 | 2 | 0 | 1 |
+| dependency-injection-framework | 150 | 140 | 0 | 0 | 0 | 1 | 1 | 0 | 1 |
+| design-pattern | 142 | 70 | 0 | 0 | 0 | 4 | 20 | 0 | 0 |
+| design-principle | 71 | 31 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
 | documentation-generator | 68 | 50 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| domain-specific-language | 347 | 294 | 0 | 0 | 1 | 11 | 13 | 4 | 0 |
+| domain-specific-language | 352 | 298 | 1 | 1 | 1 | 11 | 14 | 0 | 0 |
 | frontend-ui-library | 76 | 56 | 0 | 0 | 0 | 2 | 10 | 0 | 0 |
 | garbage-collection-algorithm | 42 | 29 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | git-hosting-service | 57 | 48 | 2 | 2 | 0 | 2 | 2 | 0 | 0 |
@@ -153,28 +153,28 @@
 | ide | 69 | 51 | 0 | 0 | 0 | 1 | 9 | 0 | 0 |
 | javascript-engine | 43 | 40 | 0 | 0 | 0 | 4 | 0 | 0 | 0 |
 | language-feature | 57 | 8 | 0 | 0 | 0 | 2 | 1 | 0 | 0 |
-| logging-library | 71 | 47 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| markup-language | 190 | 177 | 0 | 0 | 1 | 2 | 1 | 0 | 0 |
+| logging-library | 72 | 48 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| markup-language | 191 | 178 | 0 | 0 | 1 | 2 | 1 | 1 | 0 |
 | orm | 62 | 44 | 0 | 0 | 0 | 2 | 5 | 0 | 0 |
-| package-manager | 68 | 35 | 0 | 0 | 1 | 2 | 3 | 0 | 0 |
-| parser-generator | 60 | 51 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
-| profiler | 77 | 45 | 0 | 0 | 0 | 2 | 2 | 0 | 0 |
-| programming-language | 1866 | 1741 | 1 | 1 | 1 | 48 | 33 | 7 | 59 |
-| programming-paradigm | 81 | 65 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
+| package-manager | 72 | 39 | 0 | 0 | 1 | 2 | 4 | 0 | 0 |
+| parser-generator | 61 | 52 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| profiler | 79 | 47 | 0 | 0 | 0 | 2 | 2 | 0 | 0 |
+| programming-language | 1866 | 1741 | 1 | 1 | 1 | 48 | 33 | 0 | 59 |
+| programming-paradigm | 83 | 66 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | python-stdlib-module | 319 | 207 | 0 | 0 | 0 | 5 | 2 | 0 | 10 |
 | refactoring | 75 | 28 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | rust-crate | 878 | 671 | 1 | 1 | 0 | 27 | 2 | 0 | 3 |
-| software-license | 499 | 473 | 1 | 1 | 0 | 6 | 3 | 0 | 2 |
-| software-metric | 73 | 36 | 0 | 0 | 0 | 4 | 1 | 0 | 0 |
+| software-license | 500 | 474 | 0 | 0 | 0 | 7 | 3 | 0 | 2 |
+| software-metric | 77 | 38 | 0 | 0 | 0 | 4 | 0 | 0 | 0 |
 | state-management-library | 59 | 46 | 0 | 0 | 0 | 2 | 2 | 0 | 0 |
-| static-analysis-tool | 112 | 76 | 0 | 0 | 0 | 8 | 6 | 0 | 0 |
-| static-site-generator | 369 | 354 | 0 | 0 | 0 | 1 | 3 | 0 | 4 |
-| template-engine | 67 | 47 | 0 | 0 | 0 | 0 | 2 | 0 | 1 |
+| static-analysis-tool | 115 | 79 | 0 | 0 | 0 | 9 | 6 | 0 | 0 |
+| static-site-generator | 370 | 355 | 0 | 0 | 0 | 1 | 3 | 0 | 4 |
+| template-engine | 68 | 48 | 0 | 0 | 0 | 0 | 3 | 0 | 1 |
 | terminal-emulator | 75 | 46 | 0 | 0 | 2 | 5 | 0 | 0 | 0 |
 | test-framework | 77 | 51 | 0 | 0 | 0 | 3 | 3 | 0 | 0 |
-| testing-technique | 109 | 43 | 0 | 0 | 2 | 7 | 14 | 0 | 0 |
-| text-editor | 201 | 174 | 0 | 0 | 1 | 3 | 7 | 0 | 6 |
-| version-control-system | 55 | 51 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
+| testing-technique | 111 | 44 | 0 | 0 | 2 | 7 | 14 | 0 | 0 |
+| text-editor | 202 | 175 | 0 | 0 | 1 | 3 | 7 | 0 | 6 |
+| version-control-system | 56 | 52 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
 | web-framework | 129 | 100 | 0 | 0 | 0 | 2 | 10 | 0 | 0 |
 | web-server | 89 | 78 | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
 | cache-replacement-policy | 59 | 50 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
@@ -184,33 +184,33 @@
 | http-status-code | 60 | 37 | 1 | 1 | 0 | 4 | 1 | 0 | 0 |
 | ieee-802-standard | 104 | 81 | 0 | 0 | 0 | 3 | 1 | 0 | 1 |
 | kubernetes-resource-kind | 69 | 47 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| linux-boot-parameter | 149 | 115 | 0 | 0 | 0 | 1 | 0 | 2 | 8 |
+| linux-boot-parameter | 149 | 115 | 0 | 0 | 0 | 1 | 0 | 0 | 8 |
 | linux-capability | 40 | 28 | 0 | 0 | 0 | 1 | 0 | 0 | 12 |
-| linux-device-node | 110 | 82 | 0 | 0 | 0 | 1 | 0 | 6 | 0 |
+| linux-device-node | 110 | 82 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | linux-errno | 150 | 103 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
-| linux-kernel-config-option | 227 | 133 | 0 | 0 | 2 | 5 | 6 | 1 | 0 |
-| linux-kernel-thread | 59 | 49 | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
-| linux-network-interface-type | 67 | 53 | 0 | 0 | 0 | 2 | 1 | 2 | 0 |
+| linux-kernel-config-option | 230 | 135 | 0 | 0 | 2 | 5 | 6 | 0 | 0 |
+| linux-kernel-thread | 59 | 49 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| linux-network-interface-type | 67 | 53 | 0 | 0 | 0 | 2 | 1 | 0 | 0 |
 | linux-perf-event | 61 | 43 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| linux-sysctl-key | 78 | 51 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
+| linux-sysctl-key | 79 | 52 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
 | linux-system-call | 497 | 404 | 0 | 0 | 0 | 3 | 2 | 0 | 34 |
 | linux-tracing-tool | 205 | 171 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | lock | 117 | 12 | 0 | 0 | 0 | 1 | 3 | 0 | 0 |
 | memory-allocator | 53 | 33 | 0 | 0 | 0 | 4 | 0 | 0 | 0 |
 | memory-consistency-model | 59 | 44 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | monitoring-system | 66 | 31 | 0 | 0 | 0 | 2 | 4 | 0 | 0 |
-| network-protocol | 570 | 500 | 1 | 1 | 0 | 9 | 20 | 0 | 0 |
-| operating-system | 2178 | 2046 | 14 | 14 | 3 | 62 | 37 | 7 | 12 |
+| network-protocol | 573 | 502 | 1 | 1 | 0 | 9 | 20 | 0 | 0 |
+| operating-system | 2178 | 2046 | 14 | 14 | 3 | 62 | 37 | 0 | 12 |
 | routing-protocol | 74 | 68 | 0 | 0 | 0 | 1 | 6 | 0 | 1 |
 | scheduling-algorithm | 128 | 102 | 0 | 0 | 0 | 0 | 5 | 0 | 0 |
-| socket-address-family | 60 | 56 | 2 | 2 | 0 | 0 | 0 | 5 | 0 |
+| socket-address-family | 61 | 57 | 2 | 2 | 0 | 0 | 0 | 0 | 0 |
 | systemd-directive | 504 | 449 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| tcp-congestion-control-algorithm | 40 | 34 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| unix-command | 450 | 299 | 0 | 0 | 0 | 6 | 5 | 0 | 14 |
-| unix-daemon | 1170 | 1090 | 0 | 0 | 0 | 4 | 4 | 1 | 4 |
+| tcp-congestion-control-algorithm | 41 | 35 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| unix-command | 459 | 302 | 0 | 0 | 0 | 6 | 5 | 0 | 14 |
+| unix-daemon | 1173 | 1093 | 0 | 0 | 0 | 4 | 4 | 0 | 4 |
 | unix-shell | 47 | 36 | 0 | 0 | 0 | 2 | 1 | 0 | 0 |
 | unix-signal | 54 | 34 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
-| window-manager | 79 | 60 | 0 | 0 | 0 | 6 | 1 | 1 | 0 |
+| window-manager | 80 | 61 | 0 | 0 | 0 | 6 | 1 | 0 | 0 |
 
 ## Every lift
 
@@ -242,6 +242,7 @@
 
 ### computing-benchmark
 
+- **ARC-AGI**: scored Heisenbug -> Race condition; `--apply` moves it from Memory leak (the bank is already off the scorer's Heisenbug) — hn "arc-agi": 75 in the two years to 2024-12, 1,059 since (622 of them in the last 12 months), by 57 people before and 631 since in 427 threads
 - **GPQA**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "gpqa": 21 in the two years to 2024-12, 129 since (71 of them in the last 12 months), by 17 people before and 102 since in 103 threads
 - **Humanity's Last Exam**: scored Memory leak -> Null pointer exception; `--apply` moves it from Heisenbug (the bank is already off the scorer's Memory leak) — hn "humanity's last exam": 4 in the two years to 2024-12, 124 since (56 of them in the last 12 months), by 3 people before and 118 since in 91 threads; wiki Humanity's_Last_Exam: no recorded readers in 2024-11 under this or a former title, 7,709 a month now
 
@@ -270,6 +271,10 @@
 
 - **Forgejo Actions**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "forgejo actions": 7 in the two years to 2024-12, 60 since (41 of them in the last 12 months), by 6 people before and 51 since in 47 threads
 
+### domain-specific-language
+
+- **Typst**: scored Memory leak -> Null pointer exception; `--apply` moves it from Race condition (the bank is already off the scorer's Memory leak) — hn "typst": 650 in the two years to 2024-12, 1,384 since (618 of them in the last 12 months), by 386 people before and 761 since in 346 threads; wiki Typst: no recorded readers in 2024-11 under this or a former title, 3,212 a month now
+
 ### git-hosting-service
 
 - **Codeberg**: scored Race condition -> Memory leak; `--apply` moves it from Race condition — hn "codeberg": 912 in the two years to 2024-12, 3,558 since (2,703 of them in the last 12 months), by 546 people before and 1,896 since in 1,604 threads; wiki Codeberg: 1,549 readers a month in 2024-11, 3,237 now
@@ -286,10 +291,6 @@
 ### rust-crate
 
 - **ratatui**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "ratatui": 97 in the two years to 2024-12, 320 since (224 of them in the last 12 months), by 57 people before and 224 since in 206 threads
-
-### software-license
-
-- **Zed**: scored Race condition -> Memory leak; `--apply` moves it from Race condition — hn "zed + license": 22 in the two years to 2024-12, 74 since (36 of them in the last 12 months), by 21 people before and 66 since in 40 threads; wiki Zed_(text_editor): no recorded readers in 2024-11 under this or a former title, 4,112 a month now
 
 ### http-status-code
 

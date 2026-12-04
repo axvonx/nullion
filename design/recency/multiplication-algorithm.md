@@ -15,11 +15,8 @@
 ## 4. Fallen (report only, by the owner's rule) (0)
 
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (3): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **Chinese-remainder-theorem multiplication** — article Chinese_remainder_theorem, 10,865 readers a month; queries ['crt multiplication']
-- **Systolic array multiplier** — article Systolic_array, 2,739 readers a month; queries ['systolic multiplier', 'systolic array multiplier']
-- **CORDIC-based multiplication** — article CORDIC, 4,432 readers a month; queries ['cordic multiplication', 'cordic multiplier']
 
 ## 6. Answers no query can find (0)
 

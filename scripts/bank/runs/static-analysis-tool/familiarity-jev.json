@@ -446,5 +446,17 @@
  "GCC -fanalyzer": {
   "score": 1.32,
   "confidence": 0.7
+ },
+ "Snyk Code": {
+  "score": 2.2,
+  "confidence": 0.7
+ },
+ "pycodestyle": {
+  "score": 2.64,
+  "confidence": 0.57
+ },
+ "SPARK": {
+  "score": 1.31,
+  "confidence": 0.66
  }
 }

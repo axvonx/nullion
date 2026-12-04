@@ -15,9 +15,8 @@
 - **Page Object** (Null pointer exception today) — hn "page object": 7 in the two years to 2024-12, 34 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Registry** (Null pointer exception today) — hn "registry + pattern": 43 in the two years to 2024-12, 110 since (78 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (21)
+## 4. Fallen (report only, by the owner's rule) (20)
 
-- **Dependency Injection** (Off-by-one today) — wiki Dependency_injection: 19,685 -> 5,765 readers a month
 - **Factory Method** (Off-by-one today) — wiki Factory_method_pattern: 10,787 -> 2,724 readers a month
 - **Iterator** (Off-by-one today) — wiki Iterator_pattern: 1,500 -> 392 readers a month
 - **Adapter** (Off-by-one today) — wiki Adapter_pattern: 7,134 -> 1,637 readers a month

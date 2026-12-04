@@ -762,5 +762,19 @@
    "kexec_load_limit_panic",
    null
   ]
+ ],
+ "kernel.ctrl-alt-del": [
+  [
+   "kernel.ctrl-alt-del",
+   null
+  ],
+  [
+   "ctrl-alt-del",
+   "sysctl"
+  ],
+  [
+   "/proc/sys/kernel/ctrl-alt-del",
+   null
+  ]
  ]
 }

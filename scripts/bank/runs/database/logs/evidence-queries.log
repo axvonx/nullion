@@ -15,3 +15,6 @@ stderr: usage: 3288 in, 5146 out
 --- sonnet call, 2s, exit 0, prompt 2300 chars, stdout 237 chars
 {"_context":"database","IBM PRTV":["prtv + ibm","ibm prtv"],"DataEase":["dataease"],"Aster Data nCluster":["aster data ncluster","ncluster + aster","aster data"],"Progress OpenEdge":["openedge","progress openedge","openedge + progress"]}
 stderr: usage: 2127 in, 111 out
+--- sonnet call, 1s, exit 0, prompt 2361 chars, stdout 86 chars
+{"_context": "database", "Visual FoxPro": ["visual foxpro", "vfp + foxpro", "foxpro"]}
+stderr: usage: 2132 in, 47 out

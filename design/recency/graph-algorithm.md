@@ -1,6 +1,6 @@
 # Recency: graph-algorithm (Name a graph algorithm)
 
-78 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+79 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -19,9 +19,8 @@
 - **Girvan-Newman algorithm** (Heisenbug today) — wiki Girvan–Newman_algorithm: 1,348 -> 312 readers a month
 - **Clique percolation method** (Heisenbug today) — wiki Clique_percolation_method: 349 -> 81 readers a month
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **Beam stack search** — article Beam_search, 2,978 readers a month; queries ['beam stack search']
 
 ## 6. Answers no query can find (4)
 

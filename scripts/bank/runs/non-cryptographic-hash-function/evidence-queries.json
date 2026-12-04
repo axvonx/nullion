@@ -689,5 +689,33 @@
    "sha256",
    null
   ]
+ ],
+ "CRC-24": [
+  [
+   "crc-24",
+   null
+  ],
+  [
+   "crc24",
+   null
+  ],
+  [
+   "crc-24",
+   "checksum"
+  ]
+ ],
+ "Internet checksum": [
+  [
+   "internet checksum",
+   null
+  ],
+  [
+   "rfc 1071",
+   "checksum"
+  ],
+  [
+   "ones' complement checksum",
+   "ip"
+  ]
  ]
 }

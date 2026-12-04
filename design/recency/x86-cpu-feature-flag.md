@@ -1,6 +1,6 @@
 # Recency: x86-cpu-feature-flag (Name an x86 CPU feature flag)
 
-74 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+84 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -19,9 +19,8 @@
 
 - **PCLMULQDQ** (Heisenbug today) — hn "pclmulqdq": 2,645 -> 1,052
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **RDCL_NO** — article Meltdown_(security_vulnerability), 4,326 readers a month; queries ['rdcl_no']
 
 ## 6. Answers no query can find (0)
 

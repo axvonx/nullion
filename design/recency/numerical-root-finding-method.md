@@ -14,9 +14,8 @@
 ## 4. Fallen (report only, by the owner's rule) (0)
 
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **Pegasus method** — article Regula_falsi, 1,528 readers a month; queries ['pegasus method + root', 'pegasus algorithm + root']
 
 ## 6. Answers no query can find (0)
 

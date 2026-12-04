@@ -14,10 +14,8 @@
 ## 4. Fallen (report only, by the owner's rule) (0)
 
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (2): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **Tangram** — article Tangram, 4,683 readers a month; queries ['tangram + asynchronous']
-- **Dahlia** — article Dahlia, 17,817 readers a month; queries ['dahlia + accelerator']
 
 ## 6. Answers no query can find (0)
 

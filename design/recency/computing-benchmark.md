@@ -1,9 +1,10 @@
 # Recency: computing-benchmark (Name a computing benchmark)
 
-230 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+233 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
-## 1. Lifted one tier by a confirmed rise (2; 2 would move in the bank)
+## 1. Lifted one tier by a confirmed rise (3; 3 would move in the bank)
 
+- **ARC-AGI**: scored Heisenbug -> Race condition; `--apply` moves it from Memory leak (the bank is already off the scorer's Heisenbug) — hn "arc-agi": 75 in the two years to 2024-12, 1,059 since (622 of them in the last 12 months), by 57 people before and 631 since in 427 threads
 - **GPQA**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "gpqa": 21 in the two years to 2024-12, 129 since (71 of them in the last 12 months), by 17 people before and 102 since in 103 threads
 - **Humanity's Last Exam**: scored Memory leak -> Null pointer exception; `--apply` moves it from Heisenbug (the bank is already off the scorer's Memory leak) — hn "humanity's last exam": 4 in the two years to 2024-12, 124 since (56 of them in the last 12 months), by 3 people before and 118 since in 91 threads; wiki Humanity's_Last_Exam: no recorded readers in 2024-11 under this or a former title, 7,709 a month now
 

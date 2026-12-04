@@ -942,5 +942,53 @@
    "extended density format",
    null
   ]
+ ],
+ "DVD+R": [
+  [
+   "dvd+r",
+   null
+  ],
+  [
+   "dvd+r",
+   "disc"
+  ]
+ ],
+ "DIVX": [
+  [
+   "divx",
+   "disc"
+  ],
+  [
+   "divx",
+   "rental"
+  ],
+  [
+   "divx",
+   "dvd"
+  ]
+ ],
+ "Quick Disk": [
+  [
+   "quick disk",
+   null
+  ],
+  [
+   "quickdisk",
+   null
+  ],
+  [
+   "quick disk",
+   "famicom"
+  ]
+ ],
+ "BD-R": [
+  [
+   "bd-r",
+   null
+  ],
+  [
+   "bd-r",
+   "blu-ray"
+  ]
  ]
 }

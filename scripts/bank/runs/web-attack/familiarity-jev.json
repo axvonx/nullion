@@ -298,5 +298,33 @@
  "DOM clobbering": {
   "score": 0.86,
   "confidence": 0.8
+ },
+ "Cookie poisoning": {
+  "score": 1.88,
+  "confidence": 0.54
+ },
+ "POODLE": {
+  "score": 2.09,
+  "confidence": 0.57
+ },
+ "SSL stripping": {
+  "score": 2.18,
+  "confidence": 0.66
+ },
+ "Universal XSS": {
+  "score": 1.84,
+  "confidence": 0.38
+ },
+ "Cursorjacking": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Null byte injection": {
+  "score": 1.47,
+  "confidence": 0.69
+ },
+ "Sweet32": {
+  "score": 0.7,
+  "confidence": 0.66
  }
 }

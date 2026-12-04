@@ -1,6 +1,6 @@
 # Recency: cryptographic-hardness-assumption (Name a cryptographic hardness assumption)
 
-61 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+62 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -17,10 +17,8 @@
 ## 4. Fallen (report only, by the owner's rule) (0)
 
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (2): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **Elliptic Curve Diffie-Hellman Problem** — article Elliptic-curve_Diffie–Hellman, 3,488 readers a month; queries ['ecdhp', 'ecdh problem', 'elliptic curve diffie-hellman problem']
-- **quadratic residuosity problem** — article Quadratic_residue, 2,008 readers a month; queries ['quadratic residuosity', 'quadratic residuosity problem']
 
 ## 6. Answers no query can find (0)
 

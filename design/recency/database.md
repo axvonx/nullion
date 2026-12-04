@@ -1,6 +1,6 @@
 # Recency: database (Name a database)
 
-244 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+245 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -19,7 +19,7 @@
 - **TiDB** (Null pointer exception today) — wiki TiDB: 1,294 readers a month in 2024-11, 3,596 now (Hacker News does not agree)
 - **Valkey** (Null pointer exception today) — hn "valkey": 240 in the two years to 2024-12, 618 since (250 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (22)
+## 4. Fallen (report only, by the owner's rule) (21)
 
 - **Microsoft SQL Server** (Off-by-one today) — wiki Microsoft_SQL_Server: 18,014 -> 5,208 readers a month
 - **Amazon Aurora** (Null pointer exception today) — wiki Amazon_Aurora: 1,608 -> 430 readers a month
@@ -30,7 +30,6 @@
 - **OrientDB** (Null pointer exception today) — wiki OrientDB: 749 -> 173 readers a month
 - **Couchbase** (Memory leak today) — hn "couchbase": 95 -> 34
 - **Apache Druid** (Memory leak today) — wiki Apache_Druid: 1,089 -> 233 readers a month
-- **Riak** (Memory leak today) — wiki Riak: 1,586 -> 465 readers a month
 - **SingleStore** (Memory leak today) — hn "singlestore": 85 -> 32
 - **Apache Ignite** (Memory leak today) — wiki Apache_Ignite: 1,236 -> 335 readers a month
 - **ScyllaDB** (Memory leak today) — wiki ScyllaDB: 6,775 -> 1,238 readers a month

@@ -728,5 +728,53 @@
    "failure intensity",
    null
   ]
+ ],
+ "function coverage": [
+  [
+   "function coverage",
+   "test"
+  ],
+  [
+   "function coverage",
+   "code"
+  ]
+ ],
+ "statement coverage": [
+  [
+   "statement coverage",
+   null
+  ],
+  [
+   "line coverage",
+   "test"
+  ]
+ ],
+ "burndown": [
+  [
+   "burndown",
+   "sprint"
+  ],
+  [
+   "burn down",
+   "sprint"
+  ],
+  [
+   "burndown chart",
+   null
+  ]
+ ],
+ "error rate": [
+  [
+   "error rate",
+   "requests"
+  ],
+  [
+   "error rate",
+   "latency"
+  ],
+  [
+   "error rate",
+   "monitoring"
+  ]
  ]
 }

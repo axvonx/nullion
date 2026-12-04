@@ -1,3 +1,10 @@
 --- sonnet call, 13s, exit 0, prompt 4768 chars, stdout 5620 chars
 uasi-cyclic LDPC code":["quasi-cyclic ldpc","qc-ldpc","quasi cyclic ldpc"],"Berger code":["berger code","berger codes","berger check"],"BSD checksum":["bsd checksum","bsd sum + checksum"],"Fletcher's checksum":["fletcher checksum","fletcher's checksum","fletcher-16","fletcher-32"],"Reed–Muller code":["reed-muller","reed muller code","rm code + reed"],"Two-dimensional parity":["two-dimensional parity","2d parity","two dimensional parity"],"Convolutional code":["convolutional code","convolutional codes","convolutional coding"],"Constant-weight code":["constant-weight code","constant weight code","constant-weight codes"],"Folded Reed–Solomon code":["folded reed-solomon","folded reed solomon"],"Hadamard code":["hadamard code","hadamard codes"],"Locally decodable code":["locally decodable code","locally decodable codes","ldc + decodable"],"Locally recoverable code":["locally recoverable code","locally recoverable codes"],"Longitudinal redundancy check":["longitudinal redundancy check","lrc + redundancy"],"Raptor code":["raptor code","raptor codes","raptorq"],"m-of-n code":["m-of-n code","m out of n code","k-out-of-n code"],"LT code":["lt code","lt codes + fountain","luby transform"],"CRC-5":["crc-5","crc5"],"CRC-10":["crc-10","crc10"],"CRC-24":["crc-24","crc24"],"Tanner code":["tanner code","tanner codes"],"Damm algorithm":["damm algorithm","damm + check"],"Fountain code":["fountain code","fountain codes"],"Verhoeff algorithm":["verhoeff algorithm","verhoeff","verhoeff checksum"]}
 stderr: usage: 3293 in, 2417 out
+--- sonnet call, 2s, exit 0, prompt 2451 chars, stdout 148 chars
+{"_context":"checksum","CRC-16-CCITT":["crc-16-ccitt","crc16-ccitt","crc-ccitt","crc16 ccitt","ccitt crc"],"CRC-12":["crc-12","crc12 + polynomial"]}
+stderr: usage: 2183 in, 93 out
+!!! attempt 1 rejected: ValueError: 'CRC-16-CCITT': give a list of at most 4 queries
+--- sonnet call, 4s, exit 0, prompt 2602 chars, stdout 136 chars
+{"_context":"checksum","CRC-16-CCITT":["crc-16-ccitt","crc16-ccitt","crc-ccitt","crc16 ccitt"],"CRC-12":["crc-12","crc12","12-bit crc"]}
+stderr: usage: 2255 in, 423 out

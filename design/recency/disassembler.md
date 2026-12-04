@@ -17,9 +17,8 @@
 
 - **Reflector** (Null pointer exception today) — wiki .NET_Reflector: 1,313 -> 271 readers a month
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **LLVM MC** — article LLVM, 13,503 readers a month; queries ['llvm mc + disassembler', 'llvm disassembler']
 
 ## 6. Answers no query can find (0)
 

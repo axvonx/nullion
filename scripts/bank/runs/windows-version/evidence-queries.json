@@ -586,5 +586,67 @@
    "server 2016",
    "windows"
   ]
+ ],
+ "Windows Phone": [
+  [
+   "windows phone",
+   null
+  ],
+  [
+   "wp8",
+   "windows"
+  ],
+  [
+   "wp7",
+   "windows"
+  ]
+ ],
+ "Windows Embedded Compact 2013": [
+  [
+   "windows embedded compact 2013",
+   null
+  ],
+  [
+   "wec2013",
+   null
+  ],
+  [
+   "embedded compact 2013",
+   "windows"
+  ]
+ ],
+ "Windows RT": [
+  [
+   "windows rt",
+   null
+  ],
+  [
+   "win rt",
+   "surface"
+  ],
+  [
+   "winrt",
+   "arm"
+  ]
+ ],
+ "Vienna": [
+  [
+   "vienna",
+   "windows"
+  ],
+  [
+   "windows vienna",
+   null
+  ]
+ ],
+ "Memphis": [
+  [
+   "memphis",
+   "windows"
+  ],
+  [
+   "windows memphis",
+   null
+  ]
  ]
 }

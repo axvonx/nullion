@@ -17,9 +17,8 @@
 
 - **USD** (Memory leak today) — hn "openusd": 57 -> 13
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **Ogre XML** — article OGRE, 1,721 readers a month; queries ['ogre xml', 'ogre mesh']
 
 ## 6. Answers no query can find (1)
 

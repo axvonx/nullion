@@ -20,9 +20,8 @@
 
 - **SLD resolution** (Heisenbug today) — wiki SLD_resolution: 1,239 -> 255 readers a month
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **Nullstellensatz certificates** — article Hilbert's_Nullstellensatz, 2,823 readers a month; queries ['nullstellensatz certificate', 'nullstellensatz proof', 'nullstellensatz refutation']
 
 ## 6. Answers no query can find (0)
 

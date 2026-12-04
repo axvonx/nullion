@@ -790,5 +790,83 @@
    "latex injection",
    null
   ]
+ ],
+ "Cookie poisoning": [
+  [
+   "cookie poisoning",
+   null
+  ],
+  [
+   "poisoning",
+   "cookie"
+  ]
+ ],
+ "Null byte injection": [
+  [
+   "null byte injection",
+   null
+  ],
+  [
+   "poison null byte",
+   null
+  ],
+  [
+   "null byte attack",
+   "php"
+  ]
+ ],
+ "POODLE": [
+  [
+   "poodle",
+   "ssl"
+  ],
+  [
+   "poodle",
+   "attack"
+  ],
+  [
+   "poodle",
+   "tls"
+  ]
+ ],
+ "SSL stripping": [
+  [
+   "ssl stripping",
+   null
+  ],
+  [
+   "sslstrip",
+   null
+  ],
+  [
+   "tls stripping",
+   null
+  ]
+ ],
+ "Cursorjacking": [
+  [
+   "cursorjacking",
+   null
+  ],
+  [
+   "cursor hijacking",
+   "browser"
+  ]
+ ],
+ "Universal XSS": [
+  [
+   "universal xss",
+   null
+  ],
+  [
+   "uxss",
+   null
+  ]
+ ],
+ "Sweet32": [
+  [
+   "sweet32",
+   null
+  ]
  ]
 }

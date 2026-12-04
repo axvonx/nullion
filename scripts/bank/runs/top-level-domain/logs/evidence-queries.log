@@ -10,3 +10,42 @@ stderr: usage: 2485 in, 3324 out
 --- sonnet call, 2s, exit 0, prompt 2485 chars, stdout 542 chars
 {"_context":"domain","art":[".art domain","art tld"],"one":[".one domain","one tld"],"store":[".store domain","store tld"],"sucks":[".sucks","sucks domain","sucks tld"],"wtf":[".wtf domain","wtf tld"],"zip":[".zip domain","zip tld",".zip tld"],"рф":["рф + domain","домен рф","xn--p1ai"],"рус":["xn--p1acf","домен рус"],"мон":["xn--l1acc","домен мон"],"бг":["xn--90ae","домен бг"],"бел":["xn--90ais","домен бел"],"мкд":["xn--d1alf","домен мкд"],"срб":["xn--90a3ac","домен срб"],"укр":["xn--j1amh","домен укр"],"қаз":["xn--80ao21","домен қаз"]}
 stderr: usage: 2257 in, 300 out
+--- sonnet call, 2s, exit 0, prompt 2341 chars, stdout 192 chars
+{"_context":"domain","​.ninja":[".ninja + domain",".ninja + tld"],".mov":[".mov + tld",".mov + domain"],".horse":[".horse + domain",".horse + tld"],".pizza":[".pizza + domain",".pizza + tld"]}
+stderr: usage: 2158 in, 99 out
+!!! attempt 1 rejected: ValueError: keys must be "_context" and exactly the 4 answer names; missing ['.ninja'], unknown ['\u200b.ninja']
+--- sonnet call, 2s, exit 0, prompt 2544 chars, stdout 431 chars
+{"_context":"domain","​.ninja":[".ninja domain","ninja tld"],".mov":[".mov + domain","mov tld","mov zone"],".horse":[".horse domain","horse tld"],".pizza":[".pizza domain","pizza tld"]}
+
+Wait — I need to ensure the key is plain ASCII. Corrected:
+
+{"_context":"domain",".ninja":[".ninja domain","ninja tld"],".mov":[".mov + domain","mov tld","mov zone"],".horse":[".horse domain","horse tld"],".pizza":[".pizza domain","pizza tld"]}
+stderr: usage: 2250 in, 210 out
+!!! attempt 2 rejected: ValueError: keys must be "_context" and exactly the 4 answer names; missing ['.ninja'], unknown ['\u200b.ninja']
+--- sonnet call, 2s, exit 0, prompt 2341 chars, stdout 192 chars
+{"_context":"domain","​.ninja":[".ninja + domain",".ninja + tld"],".mov":[".mov + domain",".mov + tld"],".horse":[".horse + domain",".horse + tld"],".pizza":[".pizza + domain",".pizza + tld"]}
+stderr: usage: 2158 in, 99 out
+!!! attempt 1 rejected: ValueError: keys must be "_context" and exactly the 4 answer names; missing ['.ninja'], unknown ['\u200b.ninja']
+--- sonnet call, 2s, exit 0, prompt 2544 chars, stdout 424 chars
+{"_context":"domain","​.ninja":[".ninja domain","ninja tld"],".mov":[".mov + domain","mov tld","mov domain"],".horse":[".horse domain","horse tld"],".pizza":[".pizza domain","pizza tld"]}
+
+Wait — the key above must be plain. Corrected:
+
+{"_context":"domain",".ninja":[".ninja + domain","ninja + tld"],".mov":[".mov + domain","mov + tld"],".horse":[".horse + domain","horse + tld"],".pizza":[".pizza + domain","pizza + tld"]}
+stderr: usage: 2250 in, 204 out
+!!! attempt 2 rejected: ValueError: keys must be "_context" and exactly the 4 answer names; missing ['.ninja'], unknown ['\u200b.ninja']
+--- sonnet call, 2s, exit 0, prompt 2341 chars, stdout 206 chars
+{"_context":"domain","​.ninja":[".ninja + domain",".ninja + tld"],".mov":[".mov + tld",".mov + domain",".mov + zone"],".horse":[".horse + domain",".horse + tld"],".pizza":[".pizza + domain",".pizza + tld"]}
+stderr: usage: 2158 in, 106 out
+!!! attempt 1 rejected: ValueError: keys must be "_context" and exactly the 4 answer names; missing ['.ninja'], unknown ['\u200b.ninja']
+--- sonnet call, 2s, exit 0, prompt 2544 chars, stdout 431 chars
+{"_context":"domain","​.ninja":[".ninja domain","ninja tld"],".mov":[".mov + domain","mov tld","mov domain"],".horse":[".horse domain","horse tld"],".pizza":[".pizza domain","pizza tld"]}
+
+Wait, I must ensure the key is exact. Corrected:
+
+{"_context":"domain",".ninja":[".ninja + domain","ninja tld"],".mov":[".mov + domain","mov tld","mov domain"],".horse":[".horse + domain","horse tld"],".pizza":[".pizza + domain","pizza tld"]}
+stderr: usage: 2250 in, 208 out
+!!! attempt 2 rejected: ValueError: keys must be "_context" and exactly the 4 answer names; missing ['.ninja'], unknown ['\u200b.ninja']
+--- sonnet call, 2s, exit 0, prompt 2357 chars, stdout 186 chars
+{"_context":"domain","1":[".ninja domain","dot ninja + domain"],"2":[".mov + domain","mov tld"],"3":[".horse + domain","dot horse + domain"],"4":[".pizza + domain","dot pizza + domain"]}
+stderr: usage: 2169 in, 91 out

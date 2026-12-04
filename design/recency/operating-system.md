@@ -130,15 +130,8 @@
 - **Zeroshell** (Heisenbug today) — wiki Zeroshell: 612 -> 132 readers a month
 - **Apache Mynewt** (Heisenbug today) — wiki Apache_Mynewt: 471 -> 113 readers a month
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (7): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **Thoth** — article Thoth, 31,244 readers a month; queries ['thoth + kernel']
-- **Cronus** — article Cronus, 65,257 readers a month; queries ['cronus + distributed', 'bbn cronus']
-- **Arachne** — article Arachne, 12,356 readers a month; queries ['arachne + threads']
-- **Pearl** — article Pearl, 16,200 readers a month; queries ['pearl operating system']
-- **Smallfoot** — article Smallfoot, 9,531 readers a month; queries ['smallfoot + kernel', 'smallfoot + os']
-- **Auditor** — article Auditor, 2,456 readers a month; queries ['auditor security collection', 'auditor + knoppix']
-- **Inquisitor** — article Inquisitor, 2,953 readers a month; queries ['inquisitor + hardware']
 
 ## 6. Answers no query can find (12)
 

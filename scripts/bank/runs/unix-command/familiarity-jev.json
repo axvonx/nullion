@@ -1798,5 +1798,41 @@
  "admin": {
   "score": 0.83,
   "confidence": 0.58
+ },
+ "sudo": {
+  "score": 4.74,
+  "confidence": 0.56
+ },
+ "free": {
+  "score": 3.74,
+  "confidence": 0.45
+ },
+ "wget": {
+  "score": 4.2,
+  "confidence": 0.49
+ },
+ "traceroute": {
+  "score": 3.81,
+  "confidence": 0.48
+ },
+ "scp": {
+  "score": 3.53,
+  "confidence": 0.52
+ },
+ "lsblk": {
+  "score": 2.32,
+  "confidence": 0.6
+ },
+ "nslookup": {
+  "score": 3.28,
+  "confidence": 0.65
+ },
+ "visudo": {
+  "score": 2.43,
+  "confidence": 0.63
+ },
+ "mkswap": {
+  "score": 1.48,
+  "confidence": 0.6
  }
 }
