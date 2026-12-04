@@ -29,6 +29,11 @@ Format: `docs/review-sheets.md` (WIP). Each sheet is ranked inside too: read fro
    Claude's own call, from memory), 4 that need a name, 46 the precision reviewer or a name clash held back, and 12
    rejects. Tick, then tell Claude.
 
+6. **`REVIEW-casing.md`: the casing rule tried on five categories (2026-12-04, dry run).** 175 case-only renames
+   proposed in data-structure, computational-model, cryptographic-attack, software-metric and computer-port; 12 where
+   a capital is arguable are unticked at the top. Nothing is renamed. Scan, then tell Claude: it applies the ticks
+   and runs the rest of the bank the same way.
+
 Archived (decided): round 3's category sheet at `design/discover/round-3-sheet-2026-12-02.md` (20 ticked, all built),
 round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `design/womm/picks-round2-2026-11-30.md`.
 
@@ -60,8 +65,6 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
   triage promoted 125 of 146 lines, and head recall went from 69% to 100% (39 of 39). It needs your picks like the
   round-3 drafts: the Bit Flip is preliminary (Sony Handheld Engine) and there is no Works on my machine. It is not
   on `REVIEW-picks.md` yet (that sheet has your uncommitted ticks; Claude regenerates it when you say).
-- **Answer-key casing (decided 2026-12-03):** lowercase except proper nouns and acronyms, applied to `(auto)` lines;
-  confirmed lines come to you as a sheet. Not started: it needs a model pass over the whole bank.
 - **Notes to vet:** every Bit Flip and Works on my machine pick has a `note:` whisper, written from model memory; a
   skim for anything wrong is worth it (the Bit Flip review rewrites the ones you change).
 - Keep copying Settings → Missed guesses into `design/misses/<date>.md` as you play; `scripts/bank/misses.py` triages it.
