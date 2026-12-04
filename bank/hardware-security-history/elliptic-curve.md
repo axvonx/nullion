@@ -14,9 +14,6 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - P-384 | secp384r1 | NIST P384 (auto)
 - Curve41417 (auto)
 
-## Memory leak
-- Vesta (auto)
-
 ## Heisenbug
 - BLS24-315 (auto)
 - BLS24-317 (auto)
@@ -76,6 +73,7 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - FourQ (auto)
 - Stark curve (auto)
 - Grumpkin (auto)
+- Vesta (auto)
 
 ## Bit Flip
 - BW6-633

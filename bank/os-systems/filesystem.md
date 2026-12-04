@@ -41,14 +41,12 @@ id: filesystem · domain: os-systems · status: approved
 - ReFS | Resilient File System (auto)
 - Minix FS | minix | MINIX file system (auto)
 - GlusterFS | Gluster (auto)
-- ADFS | filecorefs | Advanced Disc Filing System (auto)
 - eCryptfs (auto)
 - unionfs | union (auto)
 - OCFS2 (auto)
 - Lustre (auto)
 - UBIFS (auto)
 - CephFS (auto)
-- debugfs (auto)
 - JFFS2 (auto)
 - VMFS | VMFS2 | VMFS3 | VMware VMFS (auto)
 
@@ -178,6 +176,8 @@ id: filesystem · domain: os-systems · status: approved
 - LTFS (auto)
 - NSS (auto)
 - High Sierra File System (HSF) | HSF (auto)
+- ADFS | filecorefs | Advanced Disc Filing System (auto)
+- debugfs (auto)
 
 ## Bit Flip
 - spufs

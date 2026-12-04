@@ -24,7 +24,6 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Enigma I (auto)
 
 ## Memory leak
-- Autokey cipher | autokey (auto)
 - Pigpen cipher | pigpen | Freemason cipher (auto)
 - Lorenz cipher | Lorenz machine | Lorenz SZ40 | Tunny (auto)
 
@@ -97,6 +96,7 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Homophonic substitution cipher (auto)
 - Double transposition cipher (auto)
 - Null cipher | Null (auto)
+- Autokey cipher | autokey (auto)
 
 ## Bit Flip
 - M-209 | Hagelin M-209 | Hagelin cipher machine

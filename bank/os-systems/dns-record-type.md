@@ -24,20 +24,10 @@ id: dns-record-type · domain: os-systems · status: approved
 - HTTPS | HTTPS binding | HTTPS RR | HTTPS record (auto)
 - EUI48 | MAC address (auto)
 - TLSA | TLS association | DANE | DNS-based Authentication of Named Entities (auto)
-- CDS | child DS | child delegation signer (auto)
 - URI | uniform resource identifier | URI record (auto)
-- APL (auto)
-- RT (auto)
-- LP (auto)
-- CAA | certification authority authorization | CA authorization | CAA record | DNS Certification Authority Authorization (auto)
-- MD (auto)
-- NXT (auto)
-- UID (auto)
 
 ## Race condition
-- CERT | certificate | CERT record (auto)
-- DLV (auto)
-- EID (auto)
+- CAA | certification authority authorization | CA authorization | CAA record | DNS Certification Authority Authorization (auto)
 
 ## Heisenbug
 - AMTRELAY (auto)
@@ -106,6 +96,16 @@ id: dns-record-type · domain: os-systems · status: approved
 - A6 (auto)
 - UNSPEC (auto)
 - NB (auto)
+- CDS | child DS | child delegation signer (auto)
+- APL (auto)
+- RT (auto)
+- LP (auto)
+- MD (auto)
+- NXT (auto)
+- UID (auto)
+- CERT | certificate | CERT record (auto)
+- DLV (auto)
+- EID (auto)
 
 ## Bit Flip
 - X25

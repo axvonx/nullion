@@ -16,14 +16,11 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Nesterov accelerated gradient | NAG | Nesterov momentum (auto)
 
 ## Memory leak
-- Lookahead (auto)
-- Apollo (auto)
 - Levenberg-Marquardt | LM | damped least-squares (auto)
 
 ## Race condition
 - BFGS | Broyden-Fletcher-Goldfarb-Shanno (auto)
 - Gauss-Newton | Gauss-Newton algorithm (auto)
-- LARS | Layer-wise Adaptive Rate Scaling (auto)
 - Ranger (auto)
 - Conjugate gradient | CG (auto)
 
@@ -80,6 +77,9 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Lion | Evolved Sign Momentum (auto)
   note: Google's EvoLved Sign Momentum optimizer — everyone's favorite recent drop-in after AdamW.
 - Signum | optax.signum (auto)
+- Lookahead (auto)
+- Apollo (auto)
+- LARS | Layer-wise Adaptive Rate Scaling (auto)
 
 ## Bit Flip
 - Shampoo

@@ -67,16 +67,12 @@ id: web-framework · domain: languages-tools · status: approved
 - Axum | Axum Rust (auto)
 - Struts | Apache Struts (auto)
 - Grails | Grails Groovy | Apache Grails (auto)
-- Emmett | emmett55 (auto)
-- Ninja | ninja-standalone (auto)
 - CanJS | canjs_require (auto)
 - Ractive.js | ractive (auto)
 - Enyo | enyo_backbone (auto)
 - Riot.js | riotjs (auto)
 - Javalin (auto)
 - Ratpack (auto)
-- Proteus (auto)
-- Gemini (auto)
 - Armeria (auto)
 - Light-4j | light-java (auto)
 - Litestar (auto)
@@ -92,6 +88,7 @@ id: web-framework · domain: languages-tools · status: approved
 - Koa | Koa.js (auto)
 - ActFramework | act (auto)
 - Jooby (auto)
+- Ninja | ninja-standalone (auto)
 
 ## Heisenbug
 - mrhttp (auto)
@@ -142,6 +139,9 @@ id: web-framework · domain: languages-tools · status: approved
 - Klein (auto)
 - Pippo (auto)
 - Seaside (auto)
+- Emmett | emmett55 (auto)
+- Proteus (auto)
+- Gemini (auto)
 
 ## Bit Flip
 - Binding.scala | binding-scala

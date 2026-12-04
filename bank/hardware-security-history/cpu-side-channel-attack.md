@@ -16,10 +16,6 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Spectre v1 (auto)
 - Spectre v2 (auto)
 
-## Memory leak
-- PACMAN (auto)
-- Special Register Buffer Data Sampling | SRBDS | CrossTalk (auto)
-
 ## Race condition
 - Speculative Return Stack Overflow | SRSO | Inception (auto)
 
@@ -80,6 +76,8 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - TikTag (auto)
 - Meltdown-NM (auto)
 - PortSmash (auto)
+- PACMAN (auto)
+- Special Register Buffer Data Sampling | SRBDS | CrossTalk (auto)
 
 ## Bit Flip
 - Collide+Power

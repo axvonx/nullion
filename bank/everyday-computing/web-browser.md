@@ -39,7 +39,6 @@ id: web-browser · domain: everyday-computing · status: approved
 - Browsh (auto)
 - Floorp (auto)
 - Nyxt (auto)
-- Kylo | Kylo (web browser) | Origyn Web Browser (auto)
 - Comet (auto)
 - Iceweasel (auto)
 
@@ -140,6 +139,7 @@ id: web-browser · domain: everyday-computing · status: approved
 - Emacs/W3 (auto)
 - DuckDuckGo Browser (auto)
 - Skyfire (auto)
+- Kylo | Kylo (web browser) | Origyn Web Browser (auto)
 
 ## Bit Flip
 - Erwise

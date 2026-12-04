@@ -24,20 +24,15 @@ id: image-file-format · domain: everyday-computing · status: approved
 - TGA | Targa | Truevision TGA (auto)
 - WMF | Windows Metafile (auto)
 - JPEG 2000 | JP2 (auto)
-- DDS | DirectDraw Surface (auto)
 - DNG | Digital Negative (auto)
 - AVIF | AV1 Image File Format (auto)
 - PPM | Portable Pixmap (auto)
 - QOI | Quite OK Image (auto)
 - JPEG XL | JXL (auto)
 - OpenEXR | EXR (auto)
-- PGF | Progressive Graphics File (auto)
 - FITS | Flexible Image Transport System (auto)
-- EMF | Enhanced Metafile (auto)
-- GEM IMG | IMG (auto)
 - SGI RGB | Silicon Graphics Image | SGI (auto)
 - VML | Vector Markup Language (auto)
-- CDR (auto)
 - PGM (auto)
 - APNG (auto)
 
@@ -51,7 +46,9 @@ id: image-file-format · domain: everyday-computing · status: approved
 - Sixel (auto)
 - BPG | Better Portable Graphics (auto)
 - XCF | XCF (file format) (auto)
-- AVS (auto)
+- PGF | Progressive Graphics File (auto)
+- EMF | Enhanced Metafile (auto)
+- GEM IMG | IMG (auto)
 
 ## Heisenbug
 - PICT | PICtor PIC | PICtor PIC image format (auto)
@@ -92,6 +89,9 @@ id: image-file-format · domain: everyday-computing · status: approved
 - AI (auto)
 - MacPaint (auto)
 - DEGAS (auto)
+- DDS | DirectDraw Surface (auto)
+- CDR (auto)
+- AVS (auto)
 
 ## Bit Flip
 - Farbfeld

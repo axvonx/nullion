@@ -69,9 +69,6 @@ id: systemd-directive · domain: os-systems · status: approved
 - UMask (auto)
 
 ## Memory leak
-- Options (auto)
-- KeepAlive (auto)
-- Tags (auto)
 - Timestamping (auto)
 
 ## Race condition
@@ -517,6 +514,9 @@ id: systemd-directive · domain: os-systems · status: approved
 - RemoveIPC (auto)
 - RootDirectory (auto)
 - SupplementaryGroups (auto)
+- Options (auto)
+- KeepAlive (auto)
+- Tags (auto)
 
 ## Bit Flip
 - SmackLabelIPOut

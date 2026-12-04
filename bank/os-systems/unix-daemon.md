@@ -97,10 +97,8 @@ id: unix-daemon · domain: os-systems · status: approved
 - mosquitto (auto)
 - freeradius (auto)
 - ejabberd (auto)
-- preload (auto)
 - xrdp (auto)
 - gpg-agent (auto)
-- slim | slimframework (auto)
 - sddm (auto)
 - corosync (auto)
 - keepalived (auto)
@@ -119,7 +117,6 @@ id: unix-daemon · domain: os-systems · status: approved
 - pppd | ppp (auto)
 - collectd | collectd-core (auto)
 - slapd (auto)
-- libvirtd | libvirt-daemon (auto)
 - rspamd (auto)
 - redis-sentinel (auto)
 - icinga2 | icinga2-bin (auto)
@@ -1187,6 +1184,9 @@ id: unix-daemon · domain: os-systems · status: approved
   note: Brokers the split-screen talk chat between logged-in users.
 - parsec | parsec-service | parsecd (auto)
 - udisksd (auto)
+- preload (auto)
+- slim | slimframework (auto)
+- libvirtd | libvirt-daemon (auto)
 
 ## Bit Flip
 - rpc.sprayd

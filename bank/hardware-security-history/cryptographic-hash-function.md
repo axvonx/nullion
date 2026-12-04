@@ -18,7 +18,6 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 
 ## Memory leak
 - BLAKE3 (auto)
-- SIMD (auto)
 
 ## Race condition
 - RIPEMD-160 | RIPEMD | rmd160 (auto)
@@ -89,6 +88,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - ECOH (auto)
 - FSB (auto)
 - SHA-512/224 (auto)
+- SIMD (auto)
 
 ## Bit Flip
 - RadioGatun

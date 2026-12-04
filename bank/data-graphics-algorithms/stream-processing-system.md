@@ -26,13 +26,11 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Apache Apex (auto)
 - Project Reactor (auto)
 - Drools Fusion (auto)
-- System S | IBM System S (auto)
 - Hazelcast Jet (auto)
 - PipelineDB (auto)
 
 ## Race condition
 - Boyer–Moore majority vote algorithm | Boyer-Moore voting algorithm (auto)
-- Medusa (auto)
 - Faust (auto)
 - IBM InfoSphere Streams | InfoSphere Streams | IBM Streams (auto)
 
@@ -75,6 +73,8 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Trill (auto)
 - Timely Dataflow (auto)
 - Naiad (auto)
+- System S | IBM System S (auto)
+- Medusa (auto)
 
 ## Bit Flip
 - Gigascope

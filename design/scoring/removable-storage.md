@@ -4,13 +4,13 @@
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 9 (10%) | 8 | 0 |
-| npe | 8 (9%) | 7 | 0 |
-| leak | 9 (10%) | 10 | 0 |
-| race | 9 (10%) | 10 | 0 |
+| off-by-one | 9 (10%) | 9 | 0 |
+| npe | 8 (9%) | 8 | 0 |
+| leak | 8 (9%) | 9 | 0 |
+| race | 10 (11%) | 9 | 0 |
 | heisenbug | 53 (60%) | 53 | 0 |
 
-Same tier as today: 85/88 (97%).
+Same tier as today: 87/88 (99%).
 
 ## Off-by-one (9)
 
@@ -20,13 +20,13 @@ Floppy disk 7.0* [27043c 140q 3f 0s], DVD 6.0 [25768c 0q 1f 0s], Compact disc 6.
 
 DVD-R 4.4 [0c 0q 0f 0s], CD-RW 4.0* [2251c 10q 0f 0s], DVD-RW 4.0* [0c 0q 0f 0s], 5.25-inch floppy disk 3.0* [0c 0q 0f 0s], Zip 3.0 [0c 0q 0f 0s], DVD+RW 2.9 [0c 0q 0f 0s], BD-R 2.6 [0c 0q 0f 0s], DVD-R DL 2.0 [397c 0q 0f 0s]
 
-## Memory leak (9)
+## Memory leak (8)
 
-MiniDisc 1.9 [8004c 0q 0f 0s], Ultra HD Blu-ray 1.9 [12358c 0q 0f 0s], HD DVD 1.9 [5808c 0q 0f 0s], Video CD 1.9 [5024c 0q 0f 0s], LaserDisc 1.5 [15996c 0q 0f 0s], M-DISC 1.2 [6608c 0q 0f 0s], DIVX 1.0 [2824c 38q 1f 0s], CD-i 0.9 [8221c 0q 0f 0s], Super Audio CD 0.8 [5456c 0q 3f 0s]
+MiniDisc 1.9 [8004c 0q 0f 0s], Ultra HD Blu-ray 1.9 [12358c 0q 0f 0s], HD DVD 1.9 [5808c 0q 0f 0s], Video CD 1.9 [5024c 0q 0f 0s], LaserDisc 1.5 [15996c 0q 0f 0s], M-DISC 1.2 [6608c 0q 0f 0s], CD-i 0.9 [8221c 0q 0f 0s], Super Audio CD 0.8 [5456c 0q 3f 0s]
 
-## Race condition (9)
+## Race condition (10)
 
-DVD-RAM 1.7 [1602c 0q 0f 0s], Mini CD 1.7 [1938c 0q 0f 0s], SuperDisk 1.2 [1537c 0q 0f 0s], Universal Media Disc 1.2 [4712c 0q 0f 0s], DVD-Audio 1.0 [1723c 0q 0f 0s], CD+G 0.9 [1756c 0q 0f 0s], VideoNow 0.9 [1790c 0q 0f 0s], Archival Disc 0.8 [1699c 0q 0f 0s], GD-ROM 0.7 [2711c 0q 0f 0s]
+DVD-RAM 1.7 [1602c 0q 0f 0s], Mini CD 1.7 [1938c 0q 0f 0s], SuperDisk 1.2 [1537c 0q 0f 0s], Universal Media Disc 1.2 [4712c 0q 0f 0s], DIVX 1.0 [2824c 0q 1f 0s], DVD-Audio 1.0 [1723c 0q 0f 0s], CD+G 0.9 [1756c 0q 0f 0s], VideoNow 0.9 [1790c 0q 0f 0s], Archival Disc 0.8 [1699c 0q 0f 0s], GD-ROM 0.7 [2711c 0q 0f 0s]
 
 ## Heisenbug (53)
 

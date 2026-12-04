@@ -40,11 +40,9 @@ id: instruction-set-architecture · domain: hardware-security-history · status:
 - Cray-1 (auto)
 
 ## Race condition
-- Adapteva Epiphany | Epiphany (auto)
 - z/Architecture | SystemZ | s390x | s390 | System/390 | IBM System/390 (auto)
 - SuperH | sh4 | SH | SH-2 | SH2-DSP | SH-2A | SH-3 | SH-3E | SH3-DSP | SH-4A (auto)
 - DEC Alpha | Alpha | Alpha AXP (auto)
-- XMOS XCore | XCore (auto)
 - Renesas RL78 | RL78 (auto)
 - Renesas RX | RX | RX microcontroller family (auto)
 - Qualcomm Hexagon | Hexagon | QDSP6 (auto)
@@ -142,6 +140,8 @@ id: instruction-set-architecture · domain: hardware-security-history · status:
 - 65816 (auto)
 - RCA CDP1802 | RCA 1802 (auto)
 - TMS9900 (auto)
+- Adapteva Epiphany | Epiphany (auto)
+- XMOS XCore | XCore (auto)
 
 ## Bit Flip
 - MMIX

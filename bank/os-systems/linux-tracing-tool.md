@@ -33,13 +33,10 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 
 ## Memory leak
 - OProfile (auto)
-- javathreads (auto)
-- wakeup (auto)
 - function
 - function_graph | funcgraph
 
 ## Race condition
-- javaflow (auto)
 - Tracee (auto)
 - ply (auto)
 - pwru | Packet, where are you? (auto)
@@ -217,6 +214,9 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - preemptirqsoff
 - branch | branch tracer
 - CTF | CTF (Common Trace Format) | Common Trace Format (auto)
+- javathreads (auto)
+- wakeup (auto)
+- javaflow (auto)
 
 ## Bit Flip
 - criticalstat

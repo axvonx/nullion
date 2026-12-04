@@ -29,10 +29,8 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Rational Team Concert | RTC (auto)
 - CodePlex (auto)
 - VersionOne (auto)
-- Shortcut (auto)
 - IBM ClearQuest | ClearQuest (auto)
 - Unfuddle (auto)
-- Codebase | Codebase HQ (auto)
 - git-bug (auto)
 - Tuleap (auto)
 - Polarion | Siemens Polarion (auto)
@@ -71,6 +69,8 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Google Issue Tracker | Buganizer (auto)
 - Debbugs | Debian Bug Tracking System (auto)
 - Lighthouse (auto)
+- Shortcut (auto)
+- Codebase | Codebase HQ (auto)
 
 ## Bit Flip
 - TicGit

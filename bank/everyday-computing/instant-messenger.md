@@ -41,7 +41,6 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - Adium (auto)
 - Matrix | Matrix (protocol) (auto)
 - IBM Sametime | Sametime (auto)
-- Xfire (auto)
 
 ## Race condition
 - Gajim (auto)
@@ -96,6 +95,7 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - QIP (auto)
 - OSCAR | Open System for Communication in Realtime (auto)
 - Wickr (auto)
+- Xfire (auto)
 
 ## Bit Flip
 - BitlBee

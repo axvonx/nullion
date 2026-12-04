@@ -52,17 +52,11 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 ## Memory leak
 - RDTSC | read time stamp counter (auto)
 - PREFETCH (auto)
-- ADOX (auto)
 - CRC32 (auto)
 - RDRAND (auto)
-- SETcc | SETO | SETNO | SETB | SETC | SETNAE | SETAE | SETNB | SETNC | SETE | SETZ | SETNE | SETNZ | SETBE | SETNA | SETA | SETNBE | SETS | SETNS | SETP | SETPE | SETNP | SETPO | SETL | SETNGE | SETGE | SETNL | SETLE | SETNG | SETG | SETNLE (auto)
-- CAPABILITIES | GETSEC[CAPABILITIES] (auto)
-- PARAMETERS | GETSEC[PARAMETERS] (auto)
-- WAKEUP | GETSEC[WAKEUP] (auto)
 
 ## Race condition
 - CLFLUSH (auto)
-- POPCNT | popcount | population count (auto)
 - SYSENTER (auto)
 
 ## Heisenbug
@@ -1057,6 +1051,12 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - Jcc | JO | JNO | JB | JC | JNAE | JAE | JNB | JNC | JE | JZ | JNE | JNZ | JBE | JNA | JA | JNBE | JS | JNS | JP | JPE | JNP | JPO | JL | JNGE | JGE | JNL | JLE | JNG | JG | JNLE | JCXZ | JECXZ | JRCXZ | jump if equal | jump if zero | jump if not equal | jump if not zero (auto)
 - LEAVE (auto)
 - VZEROUPPER (auto)
+- ADOX (auto)
+- SETcc | SETO | SETNO | SETB | SETC | SETNAE | SETAE | SETNB | SETNC | SETE | SETZ | SETNE | SETNZ | SETBE | SETNA | SETA | SETNBE | SETS | SETNS | SETP | SETPE | SETNP | SETPO | SETL | SETNGE | SETGE | SETNL | SETLE | SETNG | SETG | SETNLE (auto)
+- CAPABILITIES | GETSEC[CAPABILITIES] (auto)
+- PARAMETERS | GETSEC[PARAMETERS] (auto)
+- WAKEUP | GETSEC[WAKEUP] (auto)
+- POPCNT | popcount | population count (auto)
 
 ## Bit Flip
 - XSUSLDTRK

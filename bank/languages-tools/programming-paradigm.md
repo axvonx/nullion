@@ -27,7 +27,6 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - concurrent programming (auto)
 
 ## Memory leak
-- Dataflow programming | dataflow (auto)
 - Constraint programming | constraint (auto)
 - Stream processing | stream programming (auto)
 - lambda calculus | λ-calculus (auto)
@@ -97,6 +96,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Membrane computing (auto)
 - Array programming | Array-oriented | array language (auto)
 - Stack-oriented programming (auto)
+- Dataflow programming | dataflow (auto)
 
 ## Bit Flip
 - Choreographic programming

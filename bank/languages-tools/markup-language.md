@@ -47,10 +47,8 @@ id: markup-language · domain: languages-tools · status: approved
 - SMIL | Synchronized Multimedia Integration Language (auto)
 - SBML | Systems Biology Markup Language (auto)
 - Collaborative Application Markup Language | CAML (auto)
-- DARPA Agent Markup Language | DAML (auto)
 - DGML | Directed Graph Markup Language (auto)
 - FXML (auto)
-- International Development Markup Language | IDML (auto)
 - Predictive Model Markup Language | PMML (auto)
 - SyncML | Synchronization Markup Language (auto)
 - XSL Formatting Objects | XSL-FO (auto)
@@ -202,6 +200,8 @@ id: markup-language · domain: languages-tools · status: approved
 - PukiWiki markup | PukiWiki (auto)
 - UBBCode (auto)
 - GPX (auto)
+- DARPA Agent Markup Language | DAML (auto)
+- International Development Markup Language | IDML (auto)
 
 ## Bit Flip
 - Information Presentation Facility

@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
 | npe | 8 (11%) | 8 | 0 |
-| leak | 18 (24%) | 17 | 0 |
-| race | 6 (8%) | 6 | 0 |
-| heisenbug | 41 (55%) | 42 | 0 |
+| leak | 17 (23%) | 18 | 0 |
+| race | 7 (9%) | 6 | 0 |
+| heisenbug | 41 (55%) | 41 | 0 |
 
-Same tier as today: 73/75 (97%).
+Same tier as today: 74/75 (99%).
 
 ## Off-by-one (2)
 
@@ -20,13 +20,13 @@ Android 6.3 [146132c 0q 3f 0s], iOS 5.6 [58809c 687679q 0f 0s]
 
 iPadOS 3.0 [8257c 295q 0f 0s], Windows Phone 2.8 [10488c 19705q 0f 0s], LineageOS 2.6 [14411c 294q 0f 0s], HarmonyOS 2.3 [16009c 136q 0f 0s], Windows Mobile 2.1 [4451c 3354q 0f 0s], BlackBerry 10 1.7 [4435c 1384q 0f 0s]^, Tizen 1.6 [6879c 1409q 0f 0s]^, Windows CE 1.4 [7176c 2755q 0f 0s]^
 
-## Memory leak (18)
+## Memory leak (17)
 
-Symbian 1.9 [7491c 908q 0f 0s], Fire OS 1.8 [7776c 29q 0f 0s], GrapheneOS 1.8 [23673c 0q 0f 0s], Palm OS 1.8 [2791c 38q 0f 0s], Windows 10 Mobile 1.8 [5050c 851q 0f 0s], webOS 1.5 [5954c 383q 0f 0s], Ubuntu Touch 1.5 [3536c 34q 0f 0s], KaiOS 1.5 [5918c 45q 0f 0s], Firefox OS 1.4 [2762c 584q 0f 0s], MeeGo 1.2 [2345c 93q 0f 0s], Sailfish OS 1.1 [5832c 37q 2f 0s], Windows RT 1.1 [1971c 320q 0f 0s], Bada 1.0 [1474c 152q 0f 0s], Maemo 0.9 [1578c 70q 0f 0s], Series 40 0.8 [1821c 36q 0f 0s], Nokia X platform 0.6 [473c 57q 0f 0s], GEOS 0.4 [1484c 239q 42f 0s], Nura 0.3 [8591c 0q 0f 0s]
+Symbian 1.9 [7491c 908q 0f 0s], Fire OS 1.8 [7776c 29q 0f 0s], GrapheneOS 1.8 [23673c 0q 0f 0s], Palm OS 1.8 [2791c 38q 0f 0s], Windows 10 Mobile 1.8 [5050c 851q 0f 0s], webOS 1.5 [5954c 383q 0f 0s], Ubuntu Touch 1.5 [3536c 34q 0f 0s], KaiOS 1.5 [5918c 45q 0f 0s], Firefox OS 1.4 [2762c 584q 0f 0s], MeeGo 1.2 [2345c 93q 0f 0s], Sailfish OS 1.1 [5832c 37q 2f 0s], Windows RT 1.1 [1971c 320q 0f 0s], Bada 1.0 [1474c 152q 0f 0s], Maemo 0.9 [1578c 70q 0f 0s], Series 40 0.8 [1821c 36q 0f 0s], Nokia X platform 0.6 [473c 57q 0f 0s], Nura 0.3 [8591c 0q 0f 0s]
 
-## Race condition (6)
+## Race condition (7)
 
-BlackBerry OS 2.0 [2531c 0q 0f 0s], OpenHarmony 1.4 [3904c 0q 0f 0s], S60 1.1 [2231c 0q 0f 0s], CalyxOS 1.0 [2694c 0q 0f 0s], /e/ 0.9 [924c 0q 0f 0s], Series 30 0.5 [2902c 0q 0f 0s]
+BlackBerry OS 2.0 [2531c 0q 0f 0s], OpenHarmony 1.4 [3904c 0q 0f 0s], S60 1.1 [2231c 0q 0f 0s], CalyxOS 1.0 [2694c 0q 0f 0s], /e/ 0.9 [924c 0q 0f 0s], Series 30 0.5 [2902c 0q 0f 0s], GEOS 0.4 [1484c 0q 42f 0s]
 
 ## Heisenbug (41)
 

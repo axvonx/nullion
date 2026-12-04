@@ -42,9 +42,6 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Rowhammer (auto)
 - Logjam (auto)
 
-## Memory leak
-- power analysis | differential power analysis | simple power analysis | DPA (auto)
-
 ## Race condition
 - evil maid attack | evil maid (auto)
 - Pollard's rho (auto)
@@ -121,6 +118,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Baby-step giant-step (auto)
 - Fermat's factorization attack (auto)
 - ROBOT attack (auto)
+- power analysis | differential power analysis | simple power analysis | DPA (auto)
 
 ## Bit Flip
 - Bar mitzvah attack

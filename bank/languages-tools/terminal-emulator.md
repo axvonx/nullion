@@ -40,7 +40,6 @@ id: terminal-emulator · domain: languages-tools · status: approved
 
 ## Memory leak
 - Console2 (auto)
-- Blackbox Terminal | Blackbox (auto)
 
 ## Race condition
 - Yakuake | Yakuake terminal (auto)
@@ -89,6 +88,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - Pantheon Terminal | elementary Terminal (auto)
 - ROXTerm (auto)
 - VTE | vte3 | VteTerminal (auto)
+- Blackbox Terminal | Blackbox (auto)
 
 ## Bit Flip
 - x3270

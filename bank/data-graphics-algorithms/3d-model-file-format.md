@@ -20,26 +20,18 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - COLLADA | DAE (auto)
 - USD | Universal Scene Description | USDZ | USDA | USDC (auto)
 - IrrMesh | Irr | Irrlicht (auto)
-- Q3BSP | BSP (auto)
 - 3DM | Rhino 3D | OpenNURBS | Rhino 3DM | Rhino 2~8 3D Models (auto)
-- Alembic | ABC (auto)
 - DWG (auto)
 - IFC | Industry Foundation Classes (auto)
-- PMX | PMD | MikuMikuDance (auto)
 - X3D (auto)
-- STEP | ISO 10303 | STP (auto)
-- AMF | Additive Manufacturing File Format (auto)
-- MD5 | MD5mesh | id Tech 4 model (auto)
-- MDC (auto)
 - VRML | Virtual Reality Modeling Language | WRL (auto)
   note: The 1990s web-VR text format everyone reaches for when trying to sound retro.
-- Draco | DRC (auto)
-- XSI (auto)
-- RVM (auto)
 
 ## Race condition
 - SMD | Studiomdl Data (auto)
 - U3D (auto)
+- Alembic | ABC (auto)
+- PMX | PMD | MikuMikuDance (auto)
 
 ## Heisenbug
 - Assbin (auto)
@@ -84,6 +76,14 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - Ogre XML (auto)
 - E57 (auto)
 - GR2 (auto)
+- Q3BSP | BSP (auto)
+- STEP | ISO 10303 | STP (auto)
+- AMF | Additive Manufacturing File Format (auto)
+- MD5 | MD5mesh | id Tech 4 model (auto)
+- MDC (auto)
+- Draco | DRC (auto)
+- XSI (auto)
+- RVM (auto)
 
 ## Bit Flip
 - NDO | Nendo

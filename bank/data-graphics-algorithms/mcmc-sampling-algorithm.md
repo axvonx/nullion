@@ -12,9 +12,6 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - No-U-Turn Sampler | NUTS | No-U-Turn (auto)
 - random-walk Metropolis | RWM (auto)
 
-## Memory leak
-- Data augmentation | DA algorithm (auto)
-
 ## Heisenbug
 - Demon algorithm | Creutz demon (auto)
 - Barker proposal | barker (auto)
@@ -75,6 +72,7 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - Wang-Landau algorithm | Wang and Landau algorithm | Wang-Landau (auto)
 - Coupling from the past | CFTP (auto)
 - Blocked Gibbs sampling (auto)
+- Data augmentation | DA algorithm (auto)
 
 ## Bit Flip
 - preconditioned Crank–Nicolson algorithm | pCN

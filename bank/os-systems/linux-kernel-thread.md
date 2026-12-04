@@ -18,9 +18,6 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - pdflush | pdflush daemon (auto)
 - watchdog (auto)
 
-## Memory leak
-- events (auto)
-
 ## Heisenbug
 - kdamond (auto)
 - bdflush | buffer dirty flush (auto)
@@ -70,6 +67,7 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - ext4lazyinit (auto)
 - oom_reaper (auto)
 - rcu_bh (auto)
+- events (auto)
 
 ## Bit Flip
 - kpsmoused

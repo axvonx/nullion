@@ -43,7 +43,6 @@ id: windows-version · domain: everyday-computing · status: approved
 - Windows Mobile 6.5 | WM6.5 (auto)
 - Windows Phone 8 | WP8 (auto)
 - Windows Phone 8.1 | WP8.1 (auto)
-- Cairo (auto)
 - Windows Phone 7.5 | Windows Phone Mango (auto)
 - Windows Embedded Compact | WEC (auto)
 - Windows Mobile 5.0 | WM5 (auto)
@@ -57,7 +56,6 @@ id: windows-version · domain: everyday-computing · status: approved
 - Windows NT 3.5 (auto)
 - Windows NT 3.51 (auto)
 - Windows Embedded Standard (auto)
-- Neptune (auto)
 
 ## Heisenbug
 - Windows Mobile 6.0 | WM6 (auto)
@@ -71,6 +69,8 @@ id: windows-version · domain: everyday-computing · status: approved
 - Windows Embedded Compact 2013 (auto)
 - Memphis (auto)
 - Vienna (auto)
+- Cairo (auto)
+- Neptune (auto)
 
 ## Bit Flip
 - Windows Embedded Automotive

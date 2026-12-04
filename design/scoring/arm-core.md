@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (2%) | 2 | 0 |
 | npe | 22 (24%) | 22 | 0 |
-| leak | 1 (1%) | 2 | 0 |
-| race | 2 (2%) | 5 | 0 |
-| heisenbug | 66 (71%) | 62 | 0 |
+| leak | 0 (0%) | 1 | 0 |
+| race | 3 (3%) | 2 | 0 |
+| heisenbug | 66 (71%) | 66 | 0 |
 
-Same tier as today: 89/93 (96%).
+Same tier as today: 92/93 (99%).
 
 ## Off-by-one (2)
 
@@ -20,13 +20,13 @@ Cortex-M3 3.0 [0c 0q 0f 0s], Cortex-M4 3.0 [0c 0q 0f 0s]
 
 Cortex-A72 2.9 [1349c 0q 0f 0s], Cortex-A53 2.8 [2797c 0q 0f 0s], Cortex-M7 2.8 [0c 0q 0f 0s], Cortex-M33 2.8 [0c 0q 0f 0s], Cortex-A8 2.7 [666c 109q 0f 0s], Cortex-A15 2.7 [330c 0q 0f 0s], Cortex-A9 2.6 [1641c 0q 0f 0s], Cortex-M0 2.6 [0c 0q 0f 0s], ARM7TDMI 2.6 [0c 93q 0f 0s], Cortex-A7 2.6 [1202c 0q 0f 0s], Cortex-A77 2.6 [0c 0q 0f 0s], Cortex-A78 2.6 [2854c 0q 0f 0s], Cortex-A73 2.6 [0c 0q 0f 0s], Cortex-A76 2.5 [1994c 0q 0f 0s], Cortex-X1 2.5 [561c 0q 0f 0s], Cortex-M0+ 2.3 [0c 0q 0f 0s], Cortex-A55 2.3 [2292c 0q 0f 0s], Cortex-A75 2.3 [0c 0q 0f 0s], ARM9TDMI 2.3 [0c 35q 0f 0s], Cortex-X2 2.2 [0c 0q 0f 0s], Cortex-A57 2.2 [1024c 0q 0f 0s], Cortex-A35 2.0 [0c 0q 0f 0s]
 
-## Memory leak (1)
+## Memory leak (0)
 
-Kryo 1.7 [1573c 433q 5f 0s]
 
-## Race condition (2)
 
-XScale 1.7 [871c 25q 0f 0s], Oryon 0.6 [1544c 0q 0f 0s]
+## Race condition (3)
+
+Kryo 1.7 [1573c 0q 5f 0s], XScale 1.7 [871c 25q 0f 0s], Oryon 0.6 [1544c 0q 0f 0s]
 
 ## Heisenbug (66)
 

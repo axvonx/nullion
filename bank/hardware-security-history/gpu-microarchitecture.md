@@ -37,7 +37,6 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 
 ## Race condition
 - Knights Landing | KNL (auto)
-- Latte (auto)
 - ATI Rage | Rage (auto)
 
 ## Heisenbug
@@ -85,6 +84,7 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Graphics Synthesizer (auto)
 - R100 | Radeon R100 (auto)
 - Graphcore IPU (auto)
+- Latte (auto)
 
 ## Bit Flip
 - Rankine

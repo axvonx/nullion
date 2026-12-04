@@ -34,13 +34,11 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Dragon Dictate (auto)
 - Dwell Click (auto)
 
-## Memory leak
-- Orca | Orca (assistive technology) | GNOME Orca | Orca screen reader (auto)
-
 ## Race condition
 - Liblouis (auto)
 - BRLTTY | Braille TTY (auto)
 - Switch Control | macOS Switch Control (auto)
+- Orca | Orca (assistive technology) | GNOME Orca | Orca screen reader (auto)
 
 ## Heisenbug
 - Window-Eyes (auto)

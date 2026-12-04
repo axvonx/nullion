@@ -20,10 +20,8 @@ id: video-codec · domain: data-graphics-algorithms · status: approved
 
 ## Memory leak
 - VVC | H.266 | Versatile Video Coding | h266 | libvvenc | MPEG-I Part 3 | ITU-T H.266 | vvdec | VVenC (auto)
-- DFA (auto)
 - AGM | AmuseGraphics Movie (auto)
 - Theora | libtheoraenc | Ogg Theora (auto)
-- Lagarith | LAGS (auto)
 
 ## Race condition
 - DV | Digital Video | DV25 (auto)
@@ -31,7 +29,6 @@ id: video-codec · domain: data-graphics-algorithms · status: approved
 - ProRes | Apple ProRes (auto)
 - Fraps (auto)
 - AVS | Audio Video Standard | cavs | Chinese AVS | AVS1 (auto)
-- EVC | Essential Video Coding | MPEG-5 Part 1 | MPEG-5 EVC | MPEG-5 | ISO/IEC 23094-1 (auto)
 
 ## Heisenbug
 - 4X Movie | 4XM (auto)
@@ -120,6 +117,9 @@ id: video-codec · domain: data-graphics-algorithms · status: approved
 - Argo (auto)
 - Dirac | Dirac Pro (auto)
 - Cinepak | CVID (auto)
+- DFA (auto)
+- Lagarith | LAGS (auto)
+- EVC | Essential Video Coding | MPEG-5 Part 1 | MPEG-5 EVC | MPEG-5 | ISO/IEC 23094-1 (auto)
 
 ## Bit Flip
 - Escape 130

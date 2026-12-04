@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 3 (4%) | 3 | 0 |
-| npe | 27 (33%) | 25 | 0 |
-| leak | 1 (1%) | 4 | 0 |
-| race | 1 (1%) | 4 | 0 |
-| heisenbug | 49 (60%) | 45 | 0 |
+| npe | 27 (33%) | 27 | 0 |
+| leak | 1 (1%) | 1 | 0 |
+| race | 1 (1%) | 1 | 0 |
+| heisenbug | 49 (60%) | 49 | 0 |
 
-Same tier as today: 75/81 (93%).
+Same tier as today: 81/81 (100%).
 
 ## Off-by-one (3)
 
@@ -30,6 +30,6 @@ DNS rebinding 1.5 [4730c 0q 0f 0s]
 
 ## Heisenbug (49)
 
-Time-based blind SQL injection 1.9 [0c 0q 0f 0s], Cookie poisoning 1.9 [0c 0q 0f 0s], Host header injection 1.9 [0c 0q 0f 0s], subdomain takeover 1.8 [0c 0q 0f 0s], Second-order SQL injection 1.7 [0c 0q 0f 0s], Blind SSRF 1.7 [0c 0q 0f 0s], prototype pollution 1.7 [0c 0q 0f 0s], BREACH 1.6 [0c 0q 0f 0s], CRLF injection 1.6 [0c 0q 0f 0s], XPath injection 1.5 [0c 0q 0f 0s], PHP object injection 1.5 [0c 0q 0f 0s], tabnabbing 1.5 [199c 0q 0f 0s], Null byte injection 1.5 [0c 0q 0f 0s], LDAP injection 1.4 [80c 0q 0f 0s], HTTP request smuggling 1.4 [0c 0q 0f 0s], XS-Leaks 1.4 [140c 0q 0f 0s], Zip slip 1.4 [0c 0q 0f 0s], CSV injection 1.3 [0c 4q 0f 0s], GraphQL injection 1.3 [0c 0q 0f 0s], HTTP parameter pollution 1.2 [0c 0q 0f 0s], Likejacking 1.2 [0c 0q 0f 0s], XS-Search 1.2 [0c 0q 1f 6s], server-side include injection 1.2 [0c 0q 0f 0s], CSS injection 1.1 [0c 0q 0f 0s], web cache deception 1.1 [0c 0q 0f 0s], JSON hijacking 1.1 [0c 0q 0f 0s], Web cache poisoning denial of service 1.1 [0c 0q 0f 0s], BEAST 1.0 [0c 0q 5f 0s], Universal XSS 1.0* [0c 0q 0f 0s], UNION-based SQL injection 1.0* [0c 0q 0f 0s], Cross-site script inclusion 1.0 [0c 0q 0f 0s], HTTP response splitting 0.9 [0c 0q 0f 0s], Drag-and-drop clickjacking 0.9 [0c 0q 0f 0s], DOM clobbering 0.9 [108c 0q 0f 0s], Cookie tossing 0.8 [0c 0q 0f 0s], Server-side JavaScript injection 0.8 [0c 0q 0f 0s], HTTP/2 request smuggling 0.7 [0c 0q 0f 0s], XSLT injection 0.7 [0c 0q 0f 0s], Mutation XSS 0.7 [0c 0q 0f 0s], dangling markup injection 0.7 [0c 0q 0f 0s], Sweet32 0.7 [0c 0q 0f 0s], Cross-site WebSocket hijacking 0.7 [0c 0q 0f 0s], client-side path traversal 0.5 [0c 0q 0f 0s], Client-side desync 0.5 [0c 0q 0f 0s], Session puzzling 0.5 [0c 0q 0f 0s], Cursorjacking 0.5 [0c 0q 0f 0s], Response queue poisoning 0.4 [0c 0q 0f 0s], LaTeX injection 0.3 [0c 0q 0f 0s], CRIME 0.0* [0c 0q 0f 0s]
+Time-based blind SQL injection 1.9 [0c 0q 0f 0s], Cookie poisoning 1.9 [0c 0q 0f 0s], Host header injection 1.9 [0c 0q 0f 0s], subdomain takeover 1.8 [0c 0q 0f 0s], Second-order SQL injection 1.7 [0c 0q 0f 0s], Blind SSRF 1.7 [0c 0q 0f 0s], prototype pollution 1.7 [0c 0q 0f 0s], BREACH 1.6 [0c 0q 0f 0s], CRLF injection 1.6 [0c 0q 0f 0s], XPath injection 1.5 [0c 0q 0f 0s], PHP object injection 1.5 [0c 0q 0f 0s], tabnabbing 1.5 [199c 0q 0f 0s], Null byte injection 1.5 [0c 0q 0f 0s], LDAP injection 1.4 [80c 0q 0f 0s], HTTP request smuggling 1.4 [0c 0q 0f 0s], XS-Leaks 1.4 [140c 0q 0f 0s], Zip slip 1.4 [0c 0q 0f 0s], CSV injection 1.3 [0c 4q 0f 0s], GraphQL injection 1.3 [0c 0q 0f 0s], HTTP parameter pollution 1.2 [0c 0q 0f 0s], Likejacking 1.2 [0c 0q 0f 0s], XS-Search 1.2 [0c 0q 1f 6s], server-side include injection 1.2 [0c 0q 0f 0s], CSS injection 1.1 [0c 0q 0f 0s], web cache deception 1.1 [0c 0q 0f 0s], JSON hijacking 1.1 [0c 0q 0f 0s], Web cache poisoning denial of service 1.1 [0c 0q 0f 0s], BEAST 1.0 [0c 0q 5f 0s], UNION-based SQL injection 1.0* [0c 0q 0f 0s], Universal XSS 1.0* [0c 0q 0f 0s], Cross-site script inclusion 1.0 [0c 0q 0f 0s], HTTP response splitting 0.9 [0c 0q 0f 0s], Drag-and-drop clickjacking 0.9 [0c 0q 0f 0s], DOM clobbering 0.9 [108c 0q 0f 0s], Cookie tossing 0.8 [0c 0q 0f 0s], Server-side JavaScript injection 0.8 [0c 0q 0f 0s], HTTP/2 request smuggling 0.7 [0c 0q 0f 0s], XSLT injection 0.7 [0c 0q 0f 0s], Mutation XSS 0.7 [0c 0q 0f 0s], dangling markup injection 0.7 [0c 0q 0f 0s], Sweet32 0.7 [0c 0q 0f 0s], Cross-site WebSocket hijacking 0.7 [0c 0q 0f 0s], client-side path traversal 0.5 [0c 0q 0f 0s], Client-side desync 0.5 [0c 0q 0f 0s], Session puzzling 0.5 [0c 0q 0f 0s], Cursorjacking 0.5 [0c 0q 0f 0s], Response queue poisoning 0.4 [0c 0q 0f 0s], LaTeX injection 0.3 [0c 0q 0f 0s], CRIME 0.0* [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

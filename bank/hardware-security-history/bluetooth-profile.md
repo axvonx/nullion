@@ -19,14 +19,7 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 - DUN | Dial-up Networking | Dial-up Networking Profile (auto)
 
 ## Memory leak
-- HDP | Health Device Profile | Health Device (auto)
-- TMAP | Telephony and Media Audio Profile (auto)
-- CTP | Cordless Telephony Profile | Cordless Telephony (auto)
 - FAX | Fax Profile (auto)
-- WSP (auto)
-
-## Race condition
-- BPP | Basic Printing Profile | Basic Printing (auto)
 
 ## Heisenbug
 - HCRP | Hardcopy Cable Replacement Profile | Hardcopy Cable Replacement (auto)
@@ -68,6 +61,11 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 - GMAP (auto)
 - MCP (auto)
 - MICP (auto)
+- HDP | Health Device Profile | Health Device (auto)
+- TMAP | Telephony and Media Audio Profile (auto)
+- CTP | Cordless Telephony Profile | Cordless Telephony (auto)
+- WSP (auto)
+- BPP | Basic Printing Profile | Basic Printing (auto)
 
 ## Bit Flip
 - CSIP

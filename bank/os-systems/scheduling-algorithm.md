@@ -36,7 +36,6 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - SCHED_RR (auto)
 
 ## Memory leak
-- Tetris | Tetris scheduler (auto)
 - Cilk | Cilk scheduler (auto)
 
 ## Race condition
@@ -142,6 +141,7 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - FINO (auto)
 - Kyber | kyber-iosched | Kyber scheduler (auto)
 - BEAM scheduler (auto)
+- Tetris | Tetris scheduler (auto)
 
 ## Bit Flip
 - Interleaved polling with adaptive cycle time | IPACT

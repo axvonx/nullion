@@ -34,16 +34,12 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Swinject (auto)
 - PHP-DI (auto)
 - Simple Injector (auto)
-- Disco (auto)
 - Pico Container (auto)
 - Koin (auto)
 - JBoss Seam (auto)
 - Scaldi (auto)
-- katana (auto)
-- metro (auto)
 - Ninject | Ninject DI (auto)
 - Google Wire | wire (auto)
-- Castle MicroKernel | MicroKernel (auto)
 - laminas-servicemanager | Zend ServiceManager (auto)
 
 ## Race condition
@@ -163,6 +159,10 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - injector (auto)
 - VContainer (auto)
 - Pimple (auto)
+- Disco (auto)
+- katana (auto)
+- metro (auto)
+- Castle MicroKernel | MicroKernel (auto)
 
 ## Bit Flip
 - Auryn

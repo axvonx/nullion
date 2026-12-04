@@ -83,16 +83,12 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 
 ## Memory leak
 - COLUMNS (auto)
-- ROWS (auto)
 - POISSON | POISSON.DIST (auto)
-- IMPORTRANGE (auto)
 - GOOGLEFINANCE (auto)
 - MAXIFS (auto)
 - XIRR (auto)
 - DELTA | Kronecker delta (auto)
 - DCOUNT (auto)
-- AREAS (auto)
-- GROUPBY (auto)
 - UNICODE (auto)
 
 ## Race condition
@@ -182,6 +178,10 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - RANDARRAY (auto)
 - ERF (auto)
 - MMULT (auto)
+- ROWS (auto)
+- IMPORTRANGE (auto)
+- AREAS (auto)
+- GROUPBY (auto)
 
 ## Bit Flip
 - DOLLARFR

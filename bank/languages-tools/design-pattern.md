@@ -85,7 +85,6 @@ id: design-pattern · domain: languages-tools · status: approved
 - Double-Checked Locking | DCL (auto)
 - Front Controller (auto)
 - Hexagonal Architecture | Ports and Adapters (auto)
-- View Helper (auto)
 - Double Dispatch (auto)
 - Presentation Model (auto)
 - Multiton (auto)
@@ -156,6 +155,7 @@ id: design-pattern · domain: languages-tools · status: approved
 - Servant (auto)
 - Ambassador (auto)
 - Anti-Corruption Layer | ACL (auto)
+- View Helper (auto)
 
 ## Bit Flip
 - Twin

@@ -28,9 +28,6 @@ id: window-manager · domain: os-systems · status: approved
 - Gala (auto)
 - dwm | dwm wm | dynamic window manager (auto)
 
-## Memory leak
-- Blackbox (auto)
-
 ## Race condition
 - FVWM | fvwm3 | Feeble Virtual Window Manager (auto)
 - PekWM (auto)
@@ -94,6 +91,7 @@ id: window-manager · domain: os-systems · status: approved
 - Sawfish | Sawfish (window manager) (auto)
 - Motif Window Manager | mwm (auto)
 - dtwm | CDE Window Manager (auto)
+- Blackbox (auto)
 
 ## Bit Flip
 - Qvwm

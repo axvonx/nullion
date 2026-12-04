@@ -58,12 +58,10 @@ id: social-network · domain: everyday-computing · status: approved
 - Loopt (auto)
 - ConnectU (auto)
 - Odnoklassniki | OK.ru (auto)
-- Spaces | Spaces (social network) (auto)
 - Gab | Gab (social network) (auto)
 - Triller (auto)
 - Amino | Amino (app) (auto)
 - Habbo | Habbo Hotel (auto)
-- Xfire (auto)
 
 ## Race condition
 - Plaxo (auto)
@@ -218,6 +216,8 @@ id: social-network · domain: everyday-computing · status: approved
 - BlackPlanet (auto)
 - Gaydar | Gaydar (website) (auto)
 - 500px (auto)
+- Spaces | Spaces (social network) (auto)
+- Xfire (auto)
 
 ## Bit Flip
 - Plazes

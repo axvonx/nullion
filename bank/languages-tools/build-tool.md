@@ -43,7 +43,6 @@ id: build-tool · domain: languages-tools · status: approved
 - qmake (auto)
 - Stack | Haskell Stack (auto)
 - Buildr (auto)
-- Cons (auto)
 
 ## Race condition
 - Premake | premake4 | premake5 (auto)
@@ -89,6 +88,7 @@ id: build-tool · domain: languages-tools · status: approved
 - Mix (auto)
 - Nx (auto)
 - redo | goredo (auto)
+- Cons (auto)
 
 ## Bit Flip
 - icmake

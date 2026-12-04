@@ -12,13 +12,8 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - ChaCha20 | ChaCha | chacha20poly1305 | ChaCha6 | ChaCha7 | ChaCha10 (auto)
 - One-time pad | OTP | Vernam cipher (auto)
 
-## Memory leak
-- Turing | Turing (cipher) (auto)
-- Pypy (auto)
-
 ## Race condition
 - FISH (auto)
-- ORYX (auto)
 
 ## Heisenbug
 - SNOW 2.0 (auto)
@@ -99,6 +94,9 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - GEA-1 (auto)
 - GEA-2 (auto)
 - DECT Standard Cipher (auto)
+- Turing | Turing (cipher) (auto)
+- Pypy (auto)
+- ORYX (auto)
 
 ## Bit Flip
 - Lorenz cipher | SZ40 | SZ42

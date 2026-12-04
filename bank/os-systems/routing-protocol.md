@@ -15,11 +15,6 @@ id: routing-protocol · domain: os-systems · status: approved
 - EIGRP | Enhanced Interior Gateway Routing Protocol | Enhanced IGRP (auto)
 - OSPFv3 (auto)
 
-## Memory leak
-- DYMO (auto)
-- Babel | Babel (protocol) | Babel protocol | Babel routing protocol (auto)
-- RTMP | Routing Table Maintenance Protocol (auto)
-
 ## Heisenbug
 - HSLS | Hazy Sighted Link State Routing Protocol (auto)
 - BGMP | Border Gateway Multicast Protocol (auto)
@@ -86,6 +81,9 @@ id: routing-protocol · domain: os-systems · status: approved
 - SRv6 | Segment Routing over IPv6 (auto)
 - SR-MPLS | Segment Routing over MPLS (auto)
 - OLSRv2 (auto)
+- DYMO (auto)
+- Babel | Babel (protocol) | Babel protocol | Babel routing protocol (auto)
+- RTMP | Routing Table Maintenance Protocol (auto)
 
 ## Bit Flip
 - Collection Tree Protocol

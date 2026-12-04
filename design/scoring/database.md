@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 6 (2%) | 6 | 0 |
 | npe | 40 (16%) | 40 | 0 |
-| leak | 68 (28%) | 66 | 0 |
-| race | 19 (8%) | 21 | 0 |
-| heisenbug | 112 (46%) | 112 | 0 |
+| leak | 68 (28%) | 68 | 0 |
+| race | 18 (7%) | 19 | 0 |
+| heisenbug | 113 (46%) | 112 | 0 |
 
-Same tier as today: 243/245 (99%).
+Same tier as today: 244/245 (100%).
 
 ## Off-by-one (6)
 
@@ -24,11 +24,11 @@ Redis 4.3 [10805c 26013q 43f 77668s], Microsoft Access 4.0* [9732c 58518q 0f 0s]
 
 CockroachDB 2.0 [3149c 453q 3f 0s], MySQL Cluster 1.9 [164c 318q 1f 0s], Google Cloud Datastore 1.9 [154c 7313q 0f 0s], Couchbase 1.9 [727c 4066q 0f 0s], Berkeley DB 1.8 [956c 507q 2f 0s], Sybase 1.8 [473c 3384q 0f 0s], Realm 1.7 [276c 35q 4f 0s], Riak 1.6 [465c 791q 1f 0s], Aerospike 1.6 [723c 828q 0f 0s], Apache Druid 1.5 [233c 3q 3f 14098s], FoundationDB 1.4 [758c 38q 4f 0s], Informix 1.4 [508c 2259q 0f 0s], Vertica 1.4 [769c 1429q 0f 0s], Greenplum 1.4 [605c 806q 0f 0s], ScyllaDB 1.4 [1238c 366q 0f 0s], Ingres 1.4 [1633c 154q 0f 0s], Visual FoxPro 1.4 [0c 1254q 0f 0s], Amazon Neptune 1.3 [256c 986q 0f 0s], Tarantool 1.3 [150c 219q 8f 3689s], Azure Data Explorer 1.3 [0c 1971q 0f 0s], Apache Derby 1.2 [260c 2650q 7f 0s], RavenDB 1.2 [194c 2534q 2f 4024s], LibreOffice Base 1.2 [2198c 220q 0f 0s], Btrieve 1.2 [253c 43q 0f 0s], CrateDB 1.1 [241c 139q 2f 0s], Apache Kylin 1.1 [42c 160q 1f 0s], YugabyteDB 1.1 [927c 345q 0f 0s], HSQLDB 1.1 [374c 2535q 15f 96s], Apache Ignite 1.1 [335c 3058q 2f 0s], LMDB 1.1 [2113c 261q 51f 0s], IBM Netezza 1.1 [223c 1362q 0f 0s], Amazon SimpleDB 1.1 [89c 387q 0f 0s], SQL Server Compact 1.1 [255c 3680q 0f 0s], Milvus 1.1 [281c 70q 0f 0s], Apache Phoenix 1.1 [86c 704q 1f 1055s], SingleStore 1.0 [688c 401q 0f 0s], Exasol 1.0 [288c 93q 0f 0s], Datomic 1.0 [410c 434q 1f 0s], SQL Anywhere 1.0 [346c 597q 0f 0s], MarkLogic Server 1.0 [51c 3865q 0f 0s], InterBase 1.0 [437c 371q 0f 0s], Essbase 1.0 [321c 117q 0f 0s], NuoDB 1.0 [61c 42q 0f 0s], EDB Postgres Advanced Server 1.0 [0c 109q 0f 0s], VoltDB 0.9 [348c 155q 1f 0s], Apache Pinot 0.9 [238c 26q 1f 6175s], Hypertable 0.9 [36c 82q 0f 0s], Voldemort 0.9 [269c 37q 1f 0s], MonetDB 0.9 [162c 444q 8f 489s], BaseX 0.9 [154c 492q 6f 768s], SQLBase 0.9 [0c 63q 0f 0s], Google Fusion Tables 0.9 [0c 1343q 0f 0s], SAP IQ 0.8 [164c 293q 0f 0s], InterSystems Caché 0.7 [404c 397q 0f 0s], Extensible Storage Engine 0.7 [238c 33q 0f 0s], TimesTen 0.7 [133c 75q 0f 0s], ObjectDB 0.7 [67c 105q 0f 0s], UniData 0.7 [0c 128q 0f 0s], Db4o 0.7 [155c 379q 1f 0s], Zope Object Database 0.7 [63c 193q 1f 0s] ...
 
-## Race condition (19)
+## Race condition (18)
 
-H2 2.0 [589c 0q 0f 4646s], Access Database Engine 1.6 [681c 12q 0f 0s], FileMaker Pro 1.3 [2430c 0q 1f 0s], Firebird 1.3 [1149c 0q 21f 1487s], StarRocks 1.3 [0c 11q 0f 0s], Microsoft Visual FoxPro 1.3 [2210c 0q 0f 0s], Bento 1.0 [234c 15q 3f 0s], MaxDB 0.9 [477c 18q 0f 0s], DataFlex 0.8 [0c 20q 0f 0s], Rocket U2 0.8 [0c 18q 0f 0s], Vectorwise 0.7 [0c 23q 0f 0s], Xeround 0.7 [0c 28q 0f 0s], CUBRID 0.7 [80c 13q 2f 291s], Sedna 0.5 [0c 19q 0f 0s], SESAM 0.5 [0c 28q 0f 0s], TerminusDB 0.5 [262c 2q 2f 3499s], Clusterpoint 0.4 [26c 18q 0f 0s], Starcounter 0.4 [18c 17q 0f 0s], Oracle Rdb 0.4 [146c 15q 0f 0s]
+H2 2.0 [589c 0q 0f 4646s], Access Database Engine 1.6 [681c 12q 0f 0s], FileMaker Pro 1.3 [2430c 0q 1f 0s], Firebird 1.3 [1149c 0q 21f 1487s], StarRocks 1.3 [0c 11q 0f 0s], Microsoft Visual FoxPro 1.3 [2210c 0q 0f 0s], Bento 1.0 [234c 15q 3f 0s], MaxDB 0.9 [477c 18q 0f 0s], DataFlex 0.8 [0c 20q 0f 0s], Rocket U2 0.8 [0c 18q 0f 0s], Vectorwise 0.7 [0c 23q 0f 0s], Xeround 0.7 [0c 28q 0f 0s], CUBRID 0.7 [80c 13q 2f 291s], Sedna 0.5 [0c 19q 0f 0s], TerminusDB 0.5 [262c 2q 2f 3499s], Clusterpoint 0.4 [26c 18q 0f 0s], Starcounter 0.4 [18c 17q 0f 0s], Oracle Rdb 0.4 [146c 15q 0f 0s]
 
-## Heisenbug (112)
+## Heisenbug (113)
 
 Percona Server for MySQL 1.8 [171c 0q 8f 0s], Paradox 1.6 [673c 0q 0f 0s], mSQL 1.6 [259c 0q 0f 0s], IMS 1.5 [483c 0q 0f 0s], Firebolt 1.5 [0c 0q 0f 0s], Panorama 1.4 [0c 0q 0f 0s], GaussDB 1.4 [142c 0q 0f 0s], Keyspace 1.3 [52c 0q 0f 0s], OceanBase 1.3 [0c 0q 0f 0s], Amazon DocumentDB 1.3 [187c 0q 0f 0s], REAL Server 1.2 [22c 0q 0f 0s], EXist 1.2 [76c 0q 0f 0s], Linter SQL RDBMS 1.2 [0c 0q 0f 0s], Oracle NoSQL Database 1.2 [120c 0q 0f 0s], MUMPS 1.1 [173c 0q 0f 0s], MaxCompute 1.1 [0c 0q 0f 0s], Apache Doris 1.1 [0c 6q 1f 0s], DataEase 1.1 [119c 0q 0f 0s], Superbase 1.1 [966c 0q 0f 0s], UniVerse 1.1 [0c 0q 1f 0s], Borland Database Engine 1.0 [268c 0q 0f 0s], CA Datacom/DB 1.0 [154c 0q 0f 0s], C-Store 1.0 [140c 0q 0f 0s], IMAGE 1.0 [59c 0q 2f 0s], 4th Dimension 1.0 [441c 0q 0f 0s], Progress OpenEdge 1.0 [0c 0q 0f 0s], ADABAS 0.9 [435c 7q 0f 0s], R:Base 0.9 [103c 0q 0f 0s], Cloudflare D1 0.9 [0c 0q 0f 0s], IDMS 0.9 [429c 0q 0f 0s], Apache Accumulo 0.9 [184c 0q 0f 0s], Databend 0.9 [0c 0q 1f 0s], RisingWave 0.9 [0c 0q 0f 0s], Windows Internal Database 0.9 [121c 0q 0f 0s], Basis Database 0.8 [0c 0q 0f 0s], ArcSDE 0.8 [79c 0q 0f 0s], IBM System R 0.8 [592c 0q 0f 0s], Borland Reflex 0.8 [36c 0q 0f 0s], MICRO Relational Database Management System 0.8 [45c 0q 0f 0s], StarBase 0.8 [0c 0q 0f 0s], Drizzle 0.8 [179c 0q 2f 0s], Objectivity/DB 0.8 [58c 0q 0f 0s], Apache OpenOffice Base 0.8 [0c 0q 0f 0s], ObjectStore 0.8 [177c 0q 0f 0s], eXtremeDB 0.8 [98c 0q 0f 0s], Odaba 0.8 [0c 0q 0f 0s], QuickDex 0.8 [21c 0q 0f 0s], NoSQLz 0.8 [0c 0q 0f 0s], Postgres Plus Advanced Server 0.7 [1143c 0q 0f 0s], YDB 0.7 [167c 0q 0f 0s], DBOMP 0.7 [0c 0q 0f 0s], Hologres 0.7 [0c 0q 0f 0s], Comdb2 0.7 [104c 0q 0f 0s], Palo 0.7 [0c 0q 4f 0s], IBM Lotus Approach 0.7 [118c 0q 0f 0s], Cdb 0.7 [199c 0q 0f 0s], Umbra 0.7 [0c 0q 0f 0s], Fluidinfo 0.7 [0c 0q 0f 0s], IBM IS1 0.7 [0c 0q 0f 0s], Altibase 0.6 [46c 0q 0f 0s] ...
 

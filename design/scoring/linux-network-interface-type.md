@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
 | npe | 12 (18%) | 12 | 0 |
-| leak | 2 (3%) | 3 | 0 |
-| race | 3 (4%) | 4 | 0 |
-| heisenbug | 48 (72%) | 46 | 0 |
+| leak | 2 (3%) | 2 | 0 |
+| race | 3 (4%) | 3 | 0 |
+| heisenbug | 48 (72%) | 48 | 0 |
 
-Same tier as today: 65/67 (97%).
+Same tier as today: 67/67 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ atm 1.1 [1936c 0q 0f 0s], 6lowpan 0.6 [0c 10q 0f 0s], ieee802154 0.4 [4035c 0q 0
 
 ## Heisenbug (48)
 
-dummy 1.7 [0c 0q 0f 0s], macvtap 1.7 [0c 0q 0f 0s], team 1.7 [0c 0q 2f 0s], gre 1.6 [0c 0q 0f 0s], ipip 1.4 [0c 0q 2f 0s], vrf 1.2 [0c 0q 0f 0s], L2TP Ethernet 1.1 [0c 0q 0f 0s], geneve 1.1 [501c 0q 0f 0s], ipvlan 1.1 [0c 0q 0f 0s], slip 1.1 [924c 0q 1f 24s], ifb 1.0 [0c 0q 0f 0s], gretap 1.0 [0c 0q 0f 0s], fddi 0.9 [682c 0q 0f 0s], Token Ring 0.9 [0c 0q 0f 0s], sit 0.9 [0c 0q 1f 0s], Frame relay 0.8 [660c 0q 0f 0s], vti 0.8 [0c 0q 0f 0s], ipvtap 0.8 [0c 0q 0f 0s], netkit 0.8 [0c 0q 0f 0s], vxcan 0.8 [0c 0q 0f 0s], vcan 0.7 [0c 0q 0f 0s], gtp 0.7 [687c 0q 0f 0s], rmnet 0.7 [0c 0q 3f 0s], netdevsim 0.7 [0c 0q 0f 0s], virt_wifi 0.7 [0c 0q 0f 0s], nlmon 0.7 [0c 0q 0f 0s], macsec 0.7 [0c 9q 0f 0s], ip6tnl 0.6 [0c 0q 0f 0s], ip6gre 0.6 [0c 0q 0f 0s], vti6 0.6 [0c 0q 0f 0s], x25 0.5 [1454c 0q 0f 0s], ERSPAN 0.5 [468c 0q 0f 0s], plip 0.5 [179c 0q 2f 735s], xfrm 0.4 [0c 0q 1f 0s], lowpan 0.4 [0c 0q 0f 0s], amt 0.4 [0c 0q 0f 0s], arcnet 0.4 [0c 0q 0f 0s], AX.25 0.4 [870c 0q 0f 0s], hsr 0.4 [460c 0q 0f 0s], mctp 0.4 [0c 0q 0f 0s], bareudp 0.4 [0c 0q 0f 0s], IP6GRETAP 0.3 [0c 0q 0f 0s], batadv 0.3 [867c 0q 3f 0s], vsockmon 0.2 [0c 0q 0f 0s], phonet 0.2 [0c 0q 0f 0s], IP6ERSPAN 0.2 [0c 0q 0f 0s], PIMREG 0.2 [0c 0q 0f 0s], pfcp 0.2 [0c 0q 0f 0s]
+dummy 1.7 [0c 0q 0f 0s], macvtap 1.7 [0c 0q 0f 0s], team 1.7 [0c 0q 2f 0s], gre 1.6 [0c 0q 0f 0s], ipip 1.4 [0c 0q 2f 0s], vrf 1.2 [0c 0q 0f 0s], L2TP Ethernet 1.1 [0c 0q 0f 0s], geneve 1.1 [501c 0q 0f 0s], ipvlan 1.1 [0c 0q 0f 0s], slip 1.1 [924c 0q 1f 24s], ifb 1.0 [0c 0q 0f 0s], gretap 1.0 [0c 0q 0f 0s], fddi 0.9 [682c 0q 0f 0s], Token Ring 0.9 [0c 0q 0f 0s], sit 0.9 [0c 0q 1f 0s], Frame relay 0.8 [660c 0q 0f 0s], vti 0.8 [0c 0q 0f 0s], ipvtap 0.8 [0c 0q 0f 0s], netkit 0.8 [0c 0q 0f 0s], vxcan 0.8 [0c 0q 0f 0s], vcan 0.7 [0c 0q 0f 0s], gtp 0.7 [687c 0q 0f 0s], rmnet 0.7 [0c 0q 3f 0s], netdevsim 0.7 [0c 0q 0f 0s], virt_wifi 0.7 [0c 0q 0f 0s], nlmon 0.7 [0c 0q 0f 0s], macsec 0.7 [0c 9q 0f 0s], ip6tnl 0.6 [0c 0q 0f 0s], ip6gre 0.6 [0c 0q 0f 0s], vti6 0.6 [0c 0q 0f 0s], x25 0.5 [1454c 0q 0f 0s], ERSPAN 0.5 [468c 0q 0f 0s], plip 0.5 [179c 0q 2f 735s], lowpan 0.4 [0c 0q 0f 0s], xfrm 0.4 [0c 0q 1f 0s], amt 0.4 [0c 0q 0f 0s], arcnet 0.4 [0c 0q 0f 0s], AX.25 0.4 [870c 0q 0f 0s], hsr 0.4 [460c 0q 0f 0s], mctp 0.4 [0c 0q 0f 0s], bareudp 0.4 [0c 0q 0f 0s], IP6GRETAP 0.3 [0c 0q 0f 0s], batadv 0.3 [867c 0q 3f 0s], vsockmon 0.2 [0c 0q 0f 0s], phonet 0.2 [0c 0q 0f 0s], IP6ERSPAN 0.2 [0c 0q 0f 0s], PIMREG 0.2 [0c 0q 0f 0s], pfcp 0.2 [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

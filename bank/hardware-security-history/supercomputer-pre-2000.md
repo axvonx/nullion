@@ -25,9 +25,6 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Cray T90 (auto)
 - Cray SV1 (auto)
 
-## Memory leak
-- Loki (auto)
-
 ## Heisenbug
 - Tera MTA | Cray MTA (auto)
 - ETA-10 | ETA Systems ETA-10 (auto)
@@ -98,6 +95,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - NEC SX-2 | SX-2 (auto)
 - KSR1 | Kendall Square Research KSR1 (auto)
 - IBM 7030 Stretch (auto)
+- Loki (auto)
 
 ## Bit Flip
 - Heterogeneous Element Processor | HEP

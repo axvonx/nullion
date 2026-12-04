@@ -13,7 +13,6 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Boyer-Moore-Horspool | Boyer–Moore–Horspool algorithm | Horspool | Horspool algorithm | BMH (auto)
 
 ## Memory leak
-- Quick Search | Sunday algorithm (auto)
 - Aho-Corasick | Aho–Corasick algorithm | Aho-Corasick algorithm (auto)
 
 ## Heisenbug
@@ -68,6 +67,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Two-way string-matching | Two-way string-matching algorithm | Two-Way algorithm | Crochemore-Perrin (auto)
 - Bitap | Bitap algorithm | Baeza-Yates-Gonnet (auto)
 - Burrows-Wheeler search (auto)
+- Quick Search | Sunday algorithm (auto)
 
 ## Bit Flip
 - Zhu-Takaoka | Zhu–Takaoka string matching algorithm | Zhu-Takaoka string matching algorithm

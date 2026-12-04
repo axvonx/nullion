@@ -143,7 +143,6 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Bento | Bento (database) (auto)
 - Rocket U2 (auto)
 - Sedna | Sedna (database) (auto)
-- SESAM | SESAM (database) (auto)
 - Starcounter (auto)
 - TerminusDB (auto)
 - Xeround (auto)
@@ -263,6 +262,7 @@ id: database · domain: data-graphics-algorithms · status: approved
 - DataEase (auto)
 - Aster Data nCluster | Aster Data Systems (auto)
 - Progress OpenEdge (auto)
+- SESAM | SESAM (database) (auto)
 
 ## Bit Flip
 - Ocient

@@ -22,7 +22,6 @@ id: web-server · domain: languages-tools · status: approved
 ## Memory leak
 - OpenResty (auto)
 - Traefik | Traefik Proxy (auto)
-- Zeus Web Server | Zeus (auto)
 - lighttpd | Lighty | Lightppd (auto)
 - uWSGI | uWSGI Server (auto)
 - WEBrick | WEBrick Server (auto)
@@ -34,11 +33,9 @@ id: web-server · domain: languages-tools · status: approved
 - NanoHTTPD (auto)
 - Daphne (auto)
 - miniserve (auto)
-- Jigsaw | W3C Jigsaw (auto)
 - HTTP.sys (auto)
 - Mongoose | Cesanta Mongoose | Mongoose Web Server (auto)
 - Cherokee | Cherokee Web Server (auto)
-- O'Reilly WebSite | WebSite (auto)
 
 ## Race condition
 - CivetWeb (auto)
@@ -102,6 +99,9 @@ id: web-server · domain: languages-tools · status: approved
 - NaviServer (auto)
 - Resin | Caucho Resin (auto)
 - Monkey HTTP Server | Monkey HTTPd (auto)
+- Zeus Web Server | Zeus (auto)
+- Jigsaw | W3C Jigsaw (auto)
+- O'Reilly WebSite | WebSite (auto)
 
 ## Bit Flip
 - bozohttpd

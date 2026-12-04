@@ -39,8 +39,6 @@ id: search-engine · domain: everyday-computing · status: approved
 - Ahmia (auto)
 - Semantic Scholar (auto)
 - Skyscanner (auto)
-- PubSub | PubSub (website) (auto)
-- Magellan (auto)
 
 ## Race condition
 - Searx (auto)
@@ -135,6 +133,8 @@ id: search-engine · domain: everyday-computing · status: approved
 - Google Patents (auto)
 - W3Catalog (auto)
 - AOL Search (auto)
+- PubSub | PubSub (website) (auto)
+- Magellan (auto)
 
 ## Bit Flip
 - Veronica

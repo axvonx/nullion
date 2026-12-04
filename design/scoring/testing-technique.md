@@ -4,13 +4,13 @@
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 13 (12%) | 12 | 0 |
+| off-by-one | 13 (12%) | 13 | 0 |
 | npe | 55 (50%) | 55 | 0 |
-| leak | 2 (2%) | 3 | 0 |
-| race | 4 (4%) | 5 | 0 |
-| heisenbug | 37 (33%) | 36 | 0 |
+| leak | 2 (2%) | 2 | 0 |
+| race | 4 (4%) | 4 | 0 |
+| heisenbug | 37 (33%) | 37 | 0 |
 
-Same tier as today: 108/111 (97%).
+Same tier as today: 111/111 (100%).
 
 ## Off-by-one (13)
 
@@ -30,6 +30,6 @@ model-based testing 1.6 [419c 24q 0f 0s], modified condition/decision coverage 1
 
 ## Heisenbug (37)
 
-soak testing 2.0 [732c 0q 0f 0s], Change impact analysis 2.0 [163c 0q 0f 0s], Contract testing 2.0 [0c 0q 0f 0s], Spike testing 2.0 [0c 0q 0f 0s], recovery testing 1.9 [37c 1q 0f 0s], Canary testing 1.9 [0c 0q 0f 0s], conformance testing 1.9 [413c 0q 0f 0s], basis path testing 1.8 [86c 0q 0f 0s], combinatorial testing 1.8 [0c 0q 0f 0s], continuous test-driven development 1.7 [12c 0q 0f 0s], differential testing 1.7 [600c 0q 0f 0s], hierarchical integration testing 1.6 [0c 0q 0f 0s], Data-flow testing 1.6 [0c 0q 0f 0s], loopback testing 1.5 [0c 0q 0f 0s], bebugging 1.4 [115c 0q 0f 0s], Approval testing 1.4 [0c 0q 0f 0s], operational acceptance testing 1.4 [270c 0q 0f 0s], specification by example 1.4 [532c 0q 0f 0s], Cause-effect graphing 1.4 [0c 0q 0f 0s], torture testing 1.4 [220c 0q 0f 0s], characterization test 1.3 [1442c 0q 0f 0s], documentation testing 1.2 [65c 0q 0f 0s], modularity-driven testing 1.2 [0c 0q 0f 0s], Orthogonal array testing 1.1 [493c 0q 0f 0s], concolic testing 1.1 [455c 0q 0f 0s], session-based testing 1.1 [107c 0q 0f 0s], decision-to-decision path testing 1.0 [0c 0q 0f 0s], self-testing code 1.0* [0c 0q 0f 0s], metamorphic testing 1.0 [594c 0q 0f 0s], lazy systematic unit testing 0.9 [0c 0q 0f 0s], Shadow testing 0.8 [0c 0q 0f 0s], Adaptive random testing 0.8 [0c 0q 0f 0s], classification tree method 0.8 [0c 0q 0f 0s], elementary comparison testing 0.7 [63c 0q 0f 0s], think aloud protocol 0.6 [0c 0q 0f 0s], augmented reality-based testing 0.3 [0c 0q 0f 0s], ioco testing 0.3 [0c 0q 0f 0s]
+soak testing 2.0 [732c 0q 0f 0s], Change impact analysis 2.0 [163c 0q 0f 0s], Contract testing 2.0 [0c 0q 0f 0s], Spike testing 2.0 [0c 0q 0f 0s], recovery testing 1.9 [37c 1q 0f 0s], Canary testing 1.9 [0c 0q 0f 0s], conformance testing 1.9 [413c 0q 0f 0s], basis path testing 1.8 [86c 0q 0f 0s], combinatorial testing 1.8 [0c 0q 0f 0s], continuous test-driven development 1.7 [12c 0q 0f 0s], differential testing 1.7 [600c 0q 0f 0s], hierarchical integration testing 1.6 [0c 0q 0f 0s], Data-flow testing 1.6 [0c 0q 0f 0s], loopback testing 1.5 [0c 0q 0f 0s], bebugging 1.4 [115c 0q 0f 0s], Approval testing 1.4 [0c 0q 0f 0s], operational acceptance testing 1.4 [270c 0q 0f 0s], specification by example 1.4 [532c 0q 0f 0s], Cause-effect graphing 1.4 [0c 0q 0f 0s], torture testing 1.4 [220c 0q 0f 0s], characterization test 1.3 [1442c 0q 0f 0s], documentation testing 1.2 [65c 0q 0f 0s], modularity-driven testing 1.2 [0c 0q 0f 0s], Orthogonal array testing 1.1 [493c 0q 0f 0s], concolic testing 1.1 [455c 0q 0f 0s], session-based testing 1.1 [107c 0q 0f 0s], decision-to-decision path testing 1.0 [0c 0q 0f 0s], self-testing code 1.0* [0c 0q 0f 0s], metamorphic testing 1.0 [594c 0q 0f 0s], lazy systematic unit testing 0.9 [0c 0q 0f 0s], Adaptive random testing 0.8 [0c 0q 0f 0s], Shadow testing 0.8 [0c 0q 0f 0s], classification tree method 0.8 [0c 0q 0f 0s], elementary comparison testing 0.7 [63c 0q 0f 0s], think aloud protocol 0.6 [0c 0q 0f 0s], augmented reality-based testing 0.3 [0c 0q 0f 0s], ioco testing 0.3 [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

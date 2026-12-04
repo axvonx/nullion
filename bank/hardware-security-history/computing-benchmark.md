@@ -80,8 +80,6 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - YCSB | Yahoo Cloud Serving Benchmark | ycsb benchmark (auto)
 - Tsung (auto)
 - httperf (auto)
-- C-Ray (auto)
-- HPC Challenge Benchmark | HPC Challenge | HPCC (auto)
 - bombardier (auto)
 - SIPp (auto)
 - oha (auto)
@@ -247,6 +245,8 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - Kraken (auto)
 - Blender Benchmark (auto)
 - Vellamo (auto)
+- C-Ray (auto)
+- HPC Challenge Benchmark | HPC Challenge | HPCC (auto)
 
 ## Bit Flip
 - HINT | Hierarchical INTegration

@@ -12,8 +12,6 @@ id: hardware-description-language · domain: hardware-security-history · status
 - SystemVerilog | SystemVerilog-2017 | SystemVerilog-2005 | SystemVerilog-2009 | SystemVerilog-2012 (auto)
 
 ## Memory leak
-- HILO | HILO HDL (auto)
-- Hydra (auto)
 - SystemC (auto)
 - MyHDL (auto)
 
@@ -72,6 +70,8 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Handel-C (auto)
 - Silage (auto)
 - CONLAN (auto)
+- HILO | HILO HDL (auto)
+- Hydra (auto)
 
 ## Bit Flip
 - ELLA

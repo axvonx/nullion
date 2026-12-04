@@ -126,17 +126,12 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - profiling (auto)
 
 ## Memory leak
-- numbers (auto)
-- __main__ (auto)
 - _thread (auto)
 - fcntl | fcntlmodule (auto)
-- fileinput (auto)
 - ftplib (auto)
-- html.parser (auto)
 - imaplib (auto)
 - msvcrt (auto)
 - posix (auto)
-- selectors (auto)
 - termios (auto)
 - winreg (auto)
 - xml.dom (auto)
@@ -153,7 +148,6 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - asyncore (auto)
 - html.entities (auto)
 - smtpd (auto)
-- pipes (auto)
 - winsound (auto)
 - fnmatch (auto)
 - shlex (auto)
@@ -334,6 +328,12 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - wsgiref.util (auto)
 - xml.sax.saxutils (auto)
 - sitecustomize (auto)
+- numbers (auto)
+- __main__ (auto)
+- fileinput (auto)
+- html.parser (auto)
+- selectors (auto)
+- pipes (auto)
 
 ## Bit Flip
 - tabnanny

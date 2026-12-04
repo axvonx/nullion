@@ -7,10 +7,10 @@
 | off-by-one | 1 (2%) | 1 | 0 |
 | npe | 39 (60%) | 39 | 0 |
 | leak | 6 (9%) | 6 | 0 |
-| race | 2 (3%) | 2 | 0 |
-| heisenbug | 17 (26%) | 17 | 0 |
+| race | 1 (2%) | 2 | 0 |
+| heisenbug | 18 (28%) | 17 | 0 |
 
-Same tier as today: 65/65 (100%).
+Same tier as today: 64/65 (98%).
 
 ## Off-by-one (1)
 
@@ -24,12 +24,12 @@ Wireshark 4.1 [7060c 4586q 49f 0s], Metasploit 4.0 [0c 310q 13f 0s], Burp Suite 
 
 Recon-ng 1.8 [0c 0q 6f 6074s], Sliver 1.7 [0c 0q 2f 12450s], American Fuzzy Lop 1.6 [1117c 41q 0f 6914s], Subfinder 1.5 [0c 0q 12f 14895s], commix 1.2 [0c 0q 4f 5916s], Syzkaller 1.0 [0c 0q 2f 6425s]
 
-## Race condition (2)
+## Race condition (1)
 
-Reaver 1.9 [0c 0q 20f 0s], Medusa 1.8 [0c 13q 0f 0s]
+Reaver 1.9 [0c 0q 20f 0s]
 
-## Heisenbug (17)
+## Heisenbug (18)
 
-ZMap 2.0 [228c 0q 0f 0s], Core Impact 2.0 [0c 0q 0f 0s], Kismet 1.9 [619c 0q 19f 0s], w3af 1.8 [0c 0q 5f 0s], Canvas 1.8 [0c 0q 0f 0s], Netsparker 1.8 [0c 0q 0f 0s], wfuzz 1.8 [0c 0q 15f 0s], PowerSploit 1.7 [0c 0q 3f 0s], Skipfish 1.7 [0c 5q 7f 0s], Amass 1.6 [0c 0q 12f 0s], Arachni 1.6 [0c 0q 1f 0s], Ophcrack 1.6 [235c 0q 12f 0s], Wapiti 1.5 [0c 0q 8f 0s], Immunity Debugger 1.5 [0c 0q 0f 0s], Rubeus 1.5 [0c 0q 1f 0s], Covenant 1.3 [0c 0q 0f 0s], OneFuzz 1.0 [0c 0q 0f 0s]
+ZMap 2.0 [228c 0q 0f 0s], Core Impact 2.0 [0c 0q 0f 0s], Kismet 1.9 [619c 0q 19f 0s], w3af 1.8 [0c 0q 5f 0s], Medusa 1.8 [0c 0q 0f 0s], Canvas 1.8 [0c 0q 0f 0s], Netsparker 1.8 [0c 0q 0f 0s], wfuzz 1.8 [0c 0q 15f 0s], PowerSploit 1.7 [0c 0q 3f 0s], Skipfish 1.7 [0c 5q 7f 0s], Amass 1.6 [0c 0q 12f 0s], Arachni 1.6 [0c 0q 1f 0s], Ophcrack 1.6 [235c 0q 12f 0s], Wapiti 1.5 [0c 0q 8f 0s], Immunity Debugger 1.5 [0c 0q 0f 0s], Rubeus 1.5 [0c 0q 1f 0s], Covenant 1.3 [0c 0q 0f 0s], OneFuzz 1.0 [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

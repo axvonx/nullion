@@ -44,7 +44,6 @@ id: chatbot · domain: everyday-computing · status: approved
 - SmarterChild | SmarterChild bot (auto)
 - GigaChat (auto)
 - Brave Leo | Leo AI (auto)
-- Artificial Linguistic Internet Computer Entity | A.L.I.C.E. (auto)
 
 ## Heisenbug
 - PARRY (auto)
@@ -73,6 +72,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Racter (auto)
 - YouChat (auto)
 - My AI (auto)
+- Artificial Linguistic Internet Computer Entity | A.L.I.C.E. (auto)
 
 ## Bit Flip
 - Robot Monk Xian'er

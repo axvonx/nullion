@@ -50,16 +50,10 @@ id: git-subcommand · domain: languages-tools · status: approved
 - gui | git-gui (auto)
 - sparse-checkout | git-sparse-checkout (auto)
 - svn | git-svn (auto)
-- version | git-version (auto)
 - fsck | git-fsck | fsck-objects | git-fsck-objects (auto)
 - mv | git-mv (auto)
 - mergetool | git-mergetool (auto)
 - p4 | git-p4 (auto)
-- refs | git-refs (auto)
-- http-backend | git-http-backend (auto)
-- last-modified | git-last-modified (auto)
-- repo | git-repo (auto)
-- url-parse | git-url-parse (auto)
 - shell | git-shell (auto)
 - archive | git-archive (auto)
 - reflog | git-reflog (auto)
@@ -79,12 +73,12 @@ id: git-subcommand · domain: languages-tools · status: approved
 - send-email | git-send-email (auto)
 - cherry | git-cherry (auto)
 - diff-tree | git-diff-tree (auto)
-- fast-export | git-fast-export (auto)
 - cvsimport | git-cvsimport (auto)
 - ls-remote | git-ls-remote (auto)
 - ls-tree | git-ls-tree (auto)
 - rev-parse | git-rev-parse (auto)
 - merge-file | git-merge-file (auto)
+- http-backend | git-http-backend (auto)
 
 ## Heisenbug
 - archimport | git-archimport (auto)
@@ -172,6 +166,12 @@ id: git-subcommand · domain: languages-tools · status: approved
 - verify-tag | git-verify-tag (auto)
 - write-tree | git-write-tree (auto)
 - var | git-var (auto)
+- version | git-version (auto)
+- refs | git-refs (auto)
+- last-modified | git-last-modified (auto)
+- repo | git-repo (auto)
+- url-parse | git-url-parse (auto)
+- fast-export | git-fast-export (auto)
 
 ## Bit Flip
 - stripspace | git-stripspace

@@ -18,7 +18,6 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_NETBIOS | NetBIOS (auto)
 
 ## Race condition
-- AF_NETGRAPH | PF_NETGRAPH | Netgraph (auto)
 - AF_VSOCK | vm_sockets | PF_VSOCK | vsock (auto)
 - AF_ALG | PF_ALG (auto)
 
@@ -74,6 +73,7 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_IRDA | IrDA | PF_IRDA (auto)
 - AF_PPPOX | PF_PPPOX | PPPoX (auto)
 - AF_ATM | PF_ATM (auto)
+- AF_NETGRAPH | PF_NETGRAPH | Netgraph (auto)
 
 ## Bit Flip
 - AF_QIPCRTR | qrtr | PF_QIPCRTR

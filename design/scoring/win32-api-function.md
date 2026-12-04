@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (2%) | 2 | 0 |
-| npe | 43 (36%) | 42 | 0 |
-| leak | 1 (1%) | 2 | 0 |
-| race | 0 (0%) | 1 | 0 |
-| heisenbug | 74 (62%) | 73 | 0 |
+| npe | 43 (36%) | 43 | 0 |
+| leak | 1 (1%) | 1 | 0 |
+| race | 0 (0%) | 0 | 0 |
+| heisenbug | 74 (62%) | 74 | 0 |
 
-Same tier as today: 118/120 (98%).
+Same tier as today: 120/120 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ getaddrinfo 0.9 [0c 262q 0f 0s]
 
 ## Heisenbug (74)
 
-DuplicateHandle 2.0 [0c 0q 0f 0s], CryptProtectData 1.9 [0c 7q 0f 0s], VirtualAllocEx 1.9 [0c 0q 0f 0s], CreateToolhelp32Snapshot 1.9 [0c 0q 0f 0s], CoTaskMemFree 1.8 [0c 0q 0f 0s], CoInitializeEx 1.8 [0c 0q 0f 0s], RtlCopyMemory 1.8 [0c 0q 0f 0s], ObDereferenceObject 1.8 [0c 0q 0f 0s], WSASocket 1.7 [0c 0q 0f 0s], SHGetKnownFolderPath 1.7 [0c 0q 0f 0s], AccessCheck 1.7 [0c 0q 0f 0s], GlobalLock 1.6 [0c 0q 0f 0s], CryptAcquireContext 1.6 [0c 0q 0f 0s], IoCreateDevice 1.5 [0c 0q 0f 0s], PsGetCurrentProcess 1.5 [0c 0q 0f 0s], KeClearEvent 1.5 [0c 0q 0f 0s], KeInitializeEvent 1.4 [0c 0q 0f 0s], KeWaitForMutexObject 1.4 [0c 0q 0f 0s], OpenEvent 1.3 [0c 0q 0f 0s], ExAllocatePool 1.3 [0c 0q 0f 0s], InterlockedCompareExchange 1.3 [0c 0q 0f 0s], GetOverlappedResult 1.3 [0c 5q 0f 0s], QueueUserAPC 1.3 [0c 0q 0f 0s], WSAIoctl 1.2 [0c 0q 0f 0s], NtQueryInformationProcess 1.2 [0c 0q 0f 0s], ZwCreateFile 1.2 [0c 0q 0f 0s], RegisterWaitForSingleObject 1.2 [0c 0q 0f 0s], AddDevice 1.1 [0c 0q 0f 0s], IoIs32bitProcess 1.1 [0c 0q 0f 0s], ObReferenceObject 1.1 [0c 0q 0f 0s], SignalObjectAndWait 1.1 [0c 0q 0f 0s], IoAttachDevice 1.1 [0c 0q 0f 0s], ExFreePool 1.1 [0c 0q 0f 0s], KeDelayExecutionThread 1.1 [0c 0q 0f 0s], IoDeleteDevice 1.0 [0c 0q 0f 0s], WSAWaitForMultipleEvents 1.0 [0c 0q 0f 0s], ZwClose 1.0 [0c 0q 0f 0s], ZwOpenKey 1.0 [0c 0q 0f 0s], IoCreateSynchronizationEvent 0.9 [0c 0q 0f 0s], KeBugCheckEx 0.9 [0c 0q 0f 0s], IoDetachDevice 0.9 [0c 0q 0f 0s], ObReferenceObjectByHandle 0.9 [0c 0q 0f 0s], PsCreateSystemThread 0.9 [0c 0q 0f 0s], ZwCreateKey 0.9 [0c 0q 0f 0s], ExAllocatePool2 0.8 [0c 0q 0f 0s], WaitOnAddress 0.7 [0c 0q 0f 0s], IoOpenDeviceRegistryKey 0.7 [0c 0q 0f 0s], ZwDeleteKey 0.7 [0c 0q 0f 0s], IoReportDetectedDevice 0.7 [0c 0q 0f 0s], IoCreateNotificationEvent 0.6 [0c 0q 0f 0s], ZwQueryValueKey 0.6 [0c 0q 0f 0s], ZwNotifyChangeKey 0.6 [0c 0q 0f 0s], ZwQueryKey 0.6 [0c 0q 0f 0s], ZwSetValueKey 0.5 [0c 0q 0f 0s], GetLargePageMinimum 0.5 [0c 0q 0f 0s], RegDisablePredefinedCache 0.5 [0c 0q 0f 0s], ZwDeleteValueKey 0.5 [0c 0q 0f 0s], ZwCreateDirectoryObject 0.4 [0c 0q 0f 0s], WmiFireEvent 0.4 [0c 0q 0f 0s], ZwOpenSymbolicLinkObject 0.4 [0c 0q 0f 0s] ...
+DuplicateHandle 2.0 [0c 0q 0f 0s], CryptProtectData 1.9 [0c 7q 0f 0s], VirtualAllocEx 1.9 [0c 0q 0f 0s], CreateToolhelp32Snapshot 1.9 [0c 0q 0f 0s], CoTaskMemFree 1.8 [0c 0q 0f 0s], CoInitializeEx 1.8 [0c 0q 0f 0s], RtlCopyMemory 1.8 [0c 0q 0f 0s], ObDereferenceObject 1.8 [0c 0q 0f 0s], WSASocket 1.7 [0c 0q 0f 0s], SHGetKnownFolderPath 1.7 [0c 0q 0f 0s], AccessCheck 1.7 [0c 0q 0f 0s], GlobalLock 1.6 [0c 0q 0f 0s], CryptAcquireContext 1.6 [0c 0q 0f 0s], IoCreateDevice 1.5 [0c 0q 0f 0s], PsGetCurrentProcess 1.5 [0c 0q 0f 0s], KeClearEvent 1.5 [0c 0q 0f 0s], KeInitializeEvent 1.4 [0c 0q 0f 0s], KeWaitForMutexObject 1.4 [0c 0q 0f 0s], OpenEvent 1.3 [0c 0q 0f 0s], ExAllocatePool 1.3 [0c 0q 0f 0s], InterlockedCompareExchange 1.3 [0c 0q 0f 0s], GetOverlappedResult 1.3 [0c 5q 0f 0s], QueueUserAPC 1.3 [0c 0q 0f 0s], WSAIoctl 1.2 [0c 0q 0f 0s], NtQueryInformationProcess 1.2 [0c 0q 0f 0s], ZwCreateFile 1.2 [0c 0q 0f 0s], RegisterWaitForSingleObject 1.2 [0c 0q 0f 0s], AddDevice 1.1 [0c 0q 0f 0s], IoIs32bitProcess 1.1 [0c 0q 0f 0s], ObReferenceObject 1.1 [0c 0q 0f 0s], SignalObjectAndWait 1.1 [0c 0q 0f 0s], IoAttachDevice 1.1 [0c 0q 0f 0s], ExFreePool 1.1 [0c 0q 0f 0s], KeDelayExecutionThread 1.1 [0c 0q 0f 0s], IoDeleteDevice 1.0 [0c 0q 0f 0s], WSAWaitForMultipleEvents 1.0 [0c 0q 0f 0s], ZwClose 1.0 [0c 0q 0f 0s], ZwOpenKey 1.0 [0c 0q 0f 0s], IoCreateSynchronizationEvent 0.9 [0c 0q 0f 0s], IoDetachDevice 0.9 [0c 0q 0f 0s], ObReferenceObjectByHandle 0.9 [0c 0q 0f 0s], KeBugCheckEx 0.9 [0c 0q 0f 0s], PsCreateSystemThread 0.9 [0c 0q 0f 0s], ZwCreateKey 0.9 [0c 0q 0f 0s], ExAllocatePool2 0.8 [0c 0q 0f 0s], WaitOnAddress 0.7 [0c 0q 0f 0s], IoOpenDeviceRegistryKey 0.7 [0c 0q 0f 0s], ZwDeleteKey 0.7 [0c 0q 0f 0s], IoReportDetectedDevice 0.7 [0c 0q 0f 0s], IoCreateNotificationEvent 0.6 [0c 0q 0f 0s], ZwQueryValueKey 0.6 [0c 0q 0f 0s], ZwNotifyChangeKey 0.6 [0c 0q 0f 0s], ZwQueryKey 0.6 [0c 0q 0f 0s], ZwSetValueKey 0.5 [0c 0q 0f 0s], GetLargePageMinimum 0.5 [0c 0q 0f 0s], RegDisablePredefinedCache 0.5 [0c 0q 0f 0s], ZwDeleteValueKey 0.5 [0c 0q 0f 0s], ZwCreateDirectoryObject 0.4 [0c 0q 0f 0s], WmiFireEvent 0.4 [0c 0q 0f 0s], ZwOpenSymbolicLinkObject 0.4 [0c 0q 0f 0s] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

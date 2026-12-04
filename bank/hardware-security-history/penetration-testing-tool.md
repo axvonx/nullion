@@ -57,7 +57,6 @@ id: penetration-testing-tool · domain: hardware-security-history · status: app
 - Sliver (auto)
 
 ## Race condition
-- Medusa | THC Medusa (auto)
 - Reaver (auto)
 
 ## Heisenbug
@@ -78,6 +77,7 @@ id: penetration-testing-tool · domain: hardware-security-history · status: app
 - Netsparker | Invicti (auto)
 - w3af | Web Application Attack and Audit Framework (auto)
 - ZMap (auto)
+- Medusa | THC Medusa (auto)
 
 ## Bit Flip
 - Garak

@@ -35,7 +35,6 @@ id: removable-storage · domain: everyday-computing · status: approved
 - CD-i (auto)
 - LaserDisc (auto)
 - Super Audio CD | SACD (auto)
-- DIVX | DIVX disc (auto)
 
 ## Race condition
 - Mini CD | 8cm CD (auto)
@@ -47,6 +46,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - GD-ROM | Giga Disc (auto)
 - Universal Media Disc | UMD | Universal Media Disk (auto)
 - VideoNow (auto)
+- DIVX | DIVX disc (auto)
 
 ## Heisenbug
 - MD Data (auto)

@@ -30,12 +30,10 @@ id: arm-core · domain: hardware-security-history · status: approved
 - Cortex-X1 | X1 (auto)
 - Cortex-X2 (auto)
 
-## Memory leak
-- Kryo | Qualcomm Kryo (auto)
-
 ## Race condition
 - XScale | XSC3 | Intel XScale (auto)
 - Oryon (auto)
+- Kryo | Qualcomm Kryo (auto)
 
 ## Heisenbug
 - C1-Nano (auto)

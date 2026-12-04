@@ -34,7 +34,6 @@ id: microprocessor · domain: hardware-security-history · status: approved
 
 ## Race condition
 - 65816 | 65C816 (auto)
-- LEON (auto)
 - 68040 | Motorola 68040 | MC68040 (auto)
 - Cortex-A53 | ARM Cortex-A53 (auto)
 - 6809 | Motorola 6809 | MC6809 (auto)
@@ -109,6 +108,7 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - Signetics 2650 | 2650 (auto)
 - Stanford MIPS (auto)
 - Firestorm (auto)
+- LEON (auto)
 
 ## Bit Flip
 - LR35902

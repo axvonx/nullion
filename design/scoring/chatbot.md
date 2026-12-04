@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 8 (14%) | 8 | 0 |
-| npe | 19 (32%) | 18 | 0 |
-| leak | 2 (3%) | 3 | 0 |
-| race | 4 (7%) | 5 | 0 |
-| heisenbug | 26 (44%) | 25 | 0 |
+| npe | 19 (32%) | 19 | 0 |
+| leak | 2 (3%) | 2 | 0 |
+| race | 3 (5%) | 4 | 0 |
+| heisenbug | 27 (46%) | 26 | 0 |
 
-Same tier as today: 57/59 (97%).
+Same tier as today: 58/59 (98%).
 
 ## Off-by-one (8)
 
@@ -24,13 +24,13 @@ DeepSeek 4.0* [16051c 0q 0f 0s], Perplexity AI 3.5 [66809c 0q 0f 0s], Grok 3.0* 
 
 Neuro-sama 1.2 [8149c 0q 0f 0s], Chai AI 1.1 [5161c 0q 0f 0s]
 
-## Race condition (4)
+## Race condition (3)
 
-Artificial Linguistic Internet Computer Entity 1.8 [1238c 26q 0f 0s], SmarterChild 1.3 [2112c 0q 0f 0s], GigaChat 1.2 [1875c 0q 0f 0s], Brave Leo 0.8 [1689c 0q 0f 0s]
+SmarterChild 1.3 [2112c 0q 0f 0s], GigaChat 1.2 [1875c 0q 0f 0s], Brave Leo 0.8 [1689c 0q 0f 0s]
 
-## Heisenbug (26)
+## Heisenbug (27)
 
-Pi 2.0 [0c 0q 0f 0s], Kuki AI 1.8 [572c 0q 0f 0s], Ernie Bot 1.8 [1237c 0q 0f 0s], Intercom Fin 1.8 [0c 0q 0f 0s], PARRY 1.7 [769c 0q 0f 0s], Woebot 1.7 [0c 0q 0f 0s], Eugene Goostman 1.7 [1498c 0q 0f 0s], YouChat 1.6 [0c 0q 0f 0s], Jabberwacky 1.6 [1465c 0q 0f 0s], Meena 1.5 [0c 0q 0f 0s], Mycroft 1.5 [869c 0q 1f 0s], Xiaoice 1.4 [615c 0q 0f 0s], Amelia 1.4 [0c 0q 0f 0s], Hound 1.4 [0c 0q 2f 0s], S Voice 1.3 [379c 0q 0f 0s], Clova 1.3 [289c 0q 0f 0s], SimSimi 1.3 [934c 0q 0f 0s], MegaHAL 1.1 [209c 0q 0f 0s], Viv 1.0* [147c 0q 0f 0s], My AI 1.0* [0c 0q 0f 0s], Almond 0.9 [0c 0q 2f 0s], Ultra Hal 0.8 [54c 0q 0f 0s], Genial Understander System 0.8 [19c 0q 0f 0s], Sparrow 0.7 [142c 0q 0f 0s], Racter 0.7 [446c 0q 0f 0s], Zo 0.7 [1227c 0q 0f 0s]
+Pi 2.0 [0c 0q 0f 0s], Artificial Linguistic Internet Computer Entity 1.8 [1238c 0q 0f 0s], Kuki AI 1.8 [572c 0q 0f 0s], Ernie Bot 1.8 [1237c 0q 0f 0s], Intercom Fin 1.8 [0c 0q 0f 0s], PARRY 1.7 [769c 0q 0f 0s], Woebot 1.7 [0c 0q 0f 0s], Eugene Goostman 1.7 [1498c 0q 0f 0s], YouChat 1.6 [0c 0q 0f 0s], Jabberwacky 1.6 [1465c 0q 0f 0s], Meena 1.5 [0c 0q 0f 0s], Mycroft 1.5 [869c 0q 1f 0s], Xiaoice 1.4 [615c 0q 0f 0s], Amelia 1.4 [0c 0q 0f 0s], Hound 1.4 [0c 0q 2f 0s], S Voice 1.3 [379c 0q 0f 0s], Clova 1.3 [289c 0q 0f 0s], SimSimi 1.3 [934c 0q 0f 0s], MegaHAL 1.1 [209c 0q 0f 0s], Viv 1.0* [147c 0q 0f 0s], My AI 1.0* [0c 0q 0f 0s], Almond 0.9 [0c 0q 2f 0s], Ultra Hal 0.8 [54c 0q 0f 0s], Genial Understander System 0.8 [19c 0q 0f 0s], Sparrow 0.7 [142c 0q 0f 0s], Racter 0.7 [446c 0q 0f 0s], Zo 0.7 [1227c 0q 0f 0s]
 
 ## Recency: lifted one tier by a rise in the last two years
 

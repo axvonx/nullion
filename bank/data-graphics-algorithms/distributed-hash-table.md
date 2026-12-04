@@ -22,7 +22,6 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 ## Race condition
 - OpenDHT (auto)
 - Hyperswarm (auto)
-- Maglev hashing | Maglev (auto)
 - Rendezvous hashing (auto)
 
 ## Heisenbug
@@ -72,6 +71,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Koorde (auto)
 - Vivaldi-coordinate overlays (auto)
 - Cassandra token ring (auto)
+- Maglev hashing | Maglev (auto)
 
 ## Bit Flip
 - Kelips

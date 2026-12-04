@@ -41,21 +41,13 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Adaptec (auto)
 - Altera | Altera Corporation (auto)
 - Mellanox Technologies | Mellanox (auto)
-- Zeos | Zeos International (auto)
-- Apollo Computer | Apollo | Apollo Computer Inc (auto)
 - Fairchild Semiconductor | Fairchild | Fairchild Camera (auto)
 - Atmel (auto)
-- Computervision (auto)
-- Datapoint (auto)
 - Netezza (auto)
-- VLSI Technology | VLSI (auto)
 - Drobo | Data Robotics (auto)
 - Leap Motion | Ultraleap (auto)
 - RCA Corporation | RCA (auto)
-- Microdata Corporation | Microdata (auto)
 - Slim Devices | Squeezebox (auto)
-- Datacube Inc. | Datacube (auto)
-- Eckert–Mauchly Computer Corporation | EMCC (auto)
 
 ## Race condition
 - Ferranti | Ferranti Limited (auto)
@@ -546,6 +538,14 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Oric (auto)
 - IMSAI (auto)
 - MIPS Computer Systems (auto)
+- Zeos | Zeos International (auto)
+- Apollo Computer | Apollo | Apollo Computer Inc (auto)
+- Computervision (auto)
+- Datapoint (auto)
+- VLSI Technology | VLSI (auto)
+- Microdata Corporation | Microdata (auto)
+- Datacube Inc. | Datacube (auto)
+- Eckert–Mauchly Computer Corporation | EMCC (auto)
 
 ## Bit Flip
 - Foonly

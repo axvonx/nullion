@@ -24,9 +24,6 @@ id: display-technology · domain: everyday-computing · status: approved
 - Neon segment display (auto)
 - Mini-LED (auto)
 
-## Memory leak
-- VA | Vertical alignment (auto)
-
 ## Race condition
 - Split-flap display | Solari board | split-flap (auto)
 - Digital light processing | DLP (auto)
@@ -88,6 +85,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - D-ILA | Direct-drive image light amplifier (auto)
 - Electrophoretic display | EPD (auto)
 - Numitron (auto)
+- VA | Vertical alignment (auto)
 
 ## Bit Flip
 - Charactron

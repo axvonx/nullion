@@ -1,1 +1,1571 @@
-{}
+{
+ "3d-model-file-format": {
+  "AMF": [
+   "amf"
+  ],
+  "Alembic": [
+   "abc"
+  ],
+  "Draco": [
+   "drc"
+  ],
+  "IrrMesh": [
+   "irr"
+  ],
+  "MD5": [
+   "md5"
+  ],
+  "MDC": [
+   "mdc"
+  ],
+  "PMX": [
+   "pmd"
+  ],
+  "Q3BSP": [
+   "bsp"
+  ],
+  "RVM": [
+   "rvm"
+  ],
+  "STEP": [
+   "stp"
+  ],
+  "VRML": [
+   "wrl"
+  ],
+  "XSI": [
+   "xsi"
+  ]
+ },
+ "acpi-table": {
+  "BERT": [
+   "bert-language-model"
+  ]
+ },
+ "arm-core": {
+  "Kryo": [
+   "kryo"
+  ]
+ },
+ "assistive-technology": {
+  "Orca": [
+   "orca"
+  ]
+ },
+ "block-cipher": {
+  "LOKI": [
+   "grafana-loki",
+   "loki"
+  ],
+  "MARS": [
+   "sql-server-mars"
+  ],
+  "RC2": [
+   "arc2"
+  ],
+  "REDOC": [
+   "redoc"
+  ]
+ },
+ "bluetooth-profile": {
+  "BPP": [
+   "bpp"
+  ],
+  "CTP": [
+   "ctp"
+  ],
+  "HDP": [
+   "hdp"
+  ],
+  "TMAP": [
+   "tmap"
+  ],
+  "WSP": [
+   "wsp"
+  ]
+ },
+ "bootloader": {
+  "OpenCore": [
+   "opencore"
+  ]
+ },
+ "bug-tracker": {
+  "Codebase": [
+   "codebase"
+  ],
+  "Shortcut": [
+   "shortcut",
+   "shortcuts"
+  ]
+ },
+ "build-tool": {
+  "Cons": [
+   "cons"
+  ]
+ },
+ "bus-standard": {
+  "ADB": [
+   "adb"
+  ],
+  "DIO": [
+   "dio"
+  ],
+  "LPC": [
+   "lpc"
+  ],
+  "MMC": [
+   "mmc"
+  ],
+  "UFS": [
+   "ufs"
+  ]
+ },
+ "chatbot": {
+  "Artificial Linguistic Internet Computer Entity": [
+   "alice"
+  ]
+ },
+ "ci-service": {
+  "Hydra": [
+   "hydra"
+  ]
+ },
+ "complexity-class": {
+  "AP": [
+   "access-point"
+  ],
+  "ATIME": [
+   "atime"
+  ],
+  "BPL": [
+   "bpl"
+  ],
+  "C=L": [
+   "cl"
+  ],
+  "C=P": [
+   "cp"
+  ],
+  "CC": [
+   "cc"
+  ],
+  "CH": [
+   "ch"
+  ],
+  "DSPACE": [
+   "dspace"
+  ],
+  "EXP": [
+   "exp"
+  ],
+  "IP": [
+   "ip"
+  ],
+  "IPP": [
+   "intel-ipp",
+   "ipp"
+  ],
+  "NC": [
+   "nc",
+   "netcat"
+  ],
+  "NL": [
+   "nl"
+  ],
+  "PP": [
+   "perl-packager"
+  ],
+  "P^PP": [
+   "point-to-point-protocol",
+   "ppp"
+  ],
+  "SC": [
+   "sc"
+  ],
+  "SPP": [
+   "spp"
+  ],
+  "TC": [
+   "tc"
+  ]
+ },
+ "computing-benchmark": {
+  "C-Ray": [
+   "cray"
+  ],
+  "HPC Challenge Benchmark": [
+   "hpcc"
+  ]
+ },
+ "cpu-side-channel-attack": {
+  "PACMAN": [
+   "pacman"
+  ],
+  "Special Register Buffer Data Sampling": [
+   "crosstalk"
+  ]
+ },
+ "cryptographic-attack": {
+  "power analysis": [
+   "power-analysis"
+  ]
+ },
+ "cryptographic-hash-function": {
+  "SIMD": [
+   "simd"
+  ]
+ },
+ "css-framework": {
+  "Metro UI CSS": [
+   "microsoft-metro",
+   "modern-ui"
+  ],
+  "Phonon": [
+   "phonon"
+  ],
+  "Spectre.css": [
+   "spectre"
+  ],
+  "UIkit": [
+   "uikit"
+  ]
+ },
+ "data-structure": {
+  "plist": [
+   "plist"
+  ]
+ },
+ "database": {
+  "SESAM": [
+   "sesam"
+  ]
+ },
+ "defunct-computer-company": {
+  "Apollo Computer": [
+   "apollo"
+  ],
+  "Computervision": [
+   "computer-vision"
+  ],
+  "Datacube Inc.": [
+   "data-cube"
+  ],
+  "Datapoint": [
+   "datapoint"
+  ],
+  "Eckert–Mauchly Computer Corporation": [
+   "emcc"
+  ],
+  "Microdata Corporation": [
+   "microdata"
+  ],
+  "VLSI Technology": [
+   "vlsi"
+  ],
+  "Zeos": [
+   "zeos"
+  ]
+ },
+ "dependency-injection-framework": {
+  "Castle MicroKernel": [
+   "microkernel"
+  ],
+  "Disco": [
+   "disco"
+  ],
+  "katana": [
+   "katana"
+  ],
+  "metro": [
+   "microsoft-metro",
+   "modern-ui"
+  ]
+ },
+ "design-pattern": {
+  "View Helper": [
+   "view-helpers"
+  ]
+ },
+ "display-technology": {
+  "VA": [
+   "vertical-alignment"
+  ]
+ },
+ "distributed-hash-table": {
+  "Maglev hashing": [
+   "maglev"
+  ]
+ },
+ "dns-record-type": {
+  "APL": [
+   "apl"
+  ],
+  "CAA": [
+   "caa"
+  ],
+  "CDS": [
+   "cds"
+  ],
+  "CERT": [
+   "cert"
+  ],
+  "DLV": [
+   "dlv"
+  ],
+  "EID": [
+   "eid"
+  ],
+  "LP": [
+   "lp"
+  ],
+  "MD": [
+   "md"
+  ],
+  "NXT": [
+   "nxt"
+  ],
+  "RT": [
+   "request-tracker",
+   "rt"
+  ],
+  "UID": [
+   "uid"
+  ]
+ },
+ "domain-specific-language": {
+  "Advanced Continuous Simulation Language": [
+   "acsl"
+  ],
+  "Common Algebraic Specification Language": [
+   "casl"
+  ],
+  "Jsonnet": [
+   "json.net"
+  ],
+  "Kusto Query Language": [
+   "azure-data-explorer"
+  ],
+  "Kyma": [
+   "kyma"
+  ],
+  "Lustre": [
+   "lustre"
+  ],
+  "Net.Data": [
+   "netdata"
+  ],
+  "TOSCA": [
+   "tosca"
+  ],
+  "WinBatch": [
+   "batch-file"
+  ],
+  "Wolfram Language": [
+   "wolfram-mathematica"
+  ]
+ },
+ "elf-section": {
+  "__param": [
+   "parameters"
+  ]
+ },
+ "elliptic-curve": {
+  "Vesta": [
+   "vesta"
+  ]
+ },
+ "filesystem": {
+  "ADFS": [
+   "adfs"
+  ],
+  "debugfs": [
+   "debugfs"
+  ]
+ },
+ "game-engine": {
+  "HUGO": [
+   "hugo"
+  ],
+  "Jedi Engine": [
+   "jedi"
+  ],
+  "Kinetica": [
+   "kinetica"
+  ]
+ },
+ "git-hosting-service": {
+  "Codebase": [
+   "codebase"
+  ]
+ },
+ "git-subcommand": {
+  "fast-export": [
+   "fastexport"
+  ],
+  "fsck": [
+   "fsck"
+  ],
+  "http-backend": [
+   "httpbackend"
+  ],
+  "last-modified": [
+   "last-modified"
+  ],
+  "notes": [
+   "notes"
+  ],
+  "refs": [
+   "refs"
+  ],
+  "repo": [
+   "git-repo",
+   "repo"
+  ],
+  "url-parse": [
+   "urlparse"
+  ],
+  "version": [
+   "gitversion"
+  ]
+ },
+ "gpu-microarchitecture": {
+  "Latte": [
+   "latte"
+  ]
+ },
+ "gradient-based-optimizer": {
+  "Apollo": [
+   "apollo"
+  ],
+  "LARS": [
+   "lars"
+  ],
+  "Lookahead": [
+   "regex-lookarounds"
+  ]
+ },
+ "hardware-description-language": {
+  "HILO": [
+   "hilo"
+  ],
+  "Hydra": [
+   "hydra"
+  ]
+ },
+ "historical-cipher": {
+  "Autokey cipher": [
+   "autokey"
+  ]
+ },
+ "image-file-format": {
+  "AVS": [
+   "avs"
+  ],
+  "CDR": [
+   "cd-r",
+   "cdr"
+  ],
+  "DDS": [
+   "data-distribution-service"
+  ],
+  "EMF": [
+   "eclipse-emf"
+  ],
+  "EPS": [
+   "ept"
+  ],
+  "GEM IMG": [
+   "image"
+  ],
+  "PGF": [
+   "pgf"
+  ]
+ },
+ "instant-messenger": {
+  "Xfire": [
+   "xfire"
+  ]
+ },
+ "instruction-set-architecture": {
+  "Adapteva Epiphany": [
+   "epiphany"
+  ],
+  "XMOS XCore": [
+   "xcore"
+  ]
+ },
+ "javascript-engine": {
+  "JScript": [
+   "wsh"
+  ]
+ },
+ "kubernetes-resource-kind": {
+  "Endpoints": [
+   "endpoint"
+  ],
+  "LimitRange": [
+   "limit",
+   "limits"
+  ]
+ },
+ "linux-kernel-config-option": {
+  "ADFS": [
+   "adfs"
+  ],
+  "KCOV": [
+   "kcov"
+  ],
+  "Lockdown": [
+   "lockdown"
+  ]
+ },
+ "linux-kernel-thread": {
+  "events": [
+   "events"
+  ]
+ },
+ "linux-system-call": {
+  "breakpoint": [
+   "breakpoints"
+  ],
+  "syslog": [
+   "syslog"
+  ]
+ },
+ "linux-tracing-tool": {
+  "javaflow": [
+   "java-flow"
+  ],
+  "javathreads": [
+   "java-threads"
+  ],
+  "wakeup": [
+   "wake-up",
+   "wakeup"
+  ]
+ },
+ "lossless-compression-algorithm": {
+  "Levenshtein coding": [
+   "levenshtein-distance"
+  ],
+  "Re-Pair": [
+   "repair"
+  ]
+ },
+ "malware-family": {
+  "Cuba": [
+   "cuba"
+  ],
+  "Devnull": [
+   "dev-null"
+  ],
+  "Hybris": [
+   "sap-commerce-cloud"
+  ],
+  "Lockfile": [
+   "lockfile"
+  ],
+  "Lokibot": [
+   "grafana-loki",
+   "loki"
+  ],
+  "Maui": [
+   "maui"
+  ],
+  "Medusa": [
+   "medusa"
+  ],
+  "Mozart": [
+   "mozart"
+  ],
+  "Netwire": [
+   "netwire"
+  ],
+  "Phobos": [
+   "phobos"
+  ],
+  "Pipedream": [
+   "pipedream"
+  ],
+  "Quasar RAT": [
+   "quasar"
+  ],
+  "Thanos": [
+   "thanos"
+  ]
+ },
+ "markup-language": {
+  "DARPA Agent Markup Language": [
+   "daml"
+  ],
+  "International Development Markup Language": [
+   "idml"
+  ]
+ },
+ "mcmc-sampling-algorithm": {
+  "Data augmentation": [
+   "data-augmentation"
+  ]
+ },
+ "microprocessor": {
+  "LEON": [
+   "leon"
+  ]
+ },
+ "mobile-operating-system": {
+  "GEOS": [
+   "geos"
+  ]
+ },
+ "network-protocol": {
+  "BEEP": [
+   "beep"
+  ],
+  "Babel": [
+   "babeljs"
+  ],
+  "DICT": [
+   "dictionary"
+  ],
+  "DYMO": [
+   "dymo"
+  ],
+  "Dante": [
+   "dante"
+  ],
+  "Gemini": [
+   "gemini"
+  ],
+  "IBM Advanced Program-to-Program Communication": [
+   "appcelerator"
+  ],
+  "IS-IS": [
+   "isis"
+  ],
+  "Ident protocol": [
+   "ident"
+  ],
+  "Next Steps in Signaling": [
+   "nsis"
+  ],
+  "SDLC": [
+   "sdlc"
+  ]
+ },
+ "neural-network-architecture": {
+  "Cerebellar model articulation controller": [
+   "cmac"
+  ]
+ },
+ "operating-system": {
+  "AlphaMicro Operating System": [
+   "amos"
+  ],
+  "BareMetal": [
+   "bare-metal"
+  ],
+  "Cairo": [
+   "cairo"
+  ],
+  "Cisco Security Monitoring, Analysis, and Response System": [
+   "sql-server-mars"
+  ],
+  "EXEC": [
+   "exec"
+  ],
+  "EasyPeasy": [
+   "easy-peasy"
+  ],
+  "FreeDOS": [
+   "dos"
+  ],
+  "GEOS": [
+   "geos"
+  ],
+  "GNO/ME": [
+   "gnome"
+  ],
+  "Galileo": [
+   "galileo"
+  ],
+  "HeliOS": [
+   "eclipse-3.6",
+   "helios"
+  ],
+  "Hydra": [
+   "hydra"
+  ],
+  "ISIS": [
+   "isis"
+  ],
+  "Idris": [
+   "idris"
+  ],
+  "Kylin": [
+   "kylin"
+  ],
+  "Möbius": [
+   "mobius"
+  ],
+  "Neptune": [
+   "neptune"
+  ],
+  "NetWare": [
+   "novell"
+  ],
+  "PC/IX": [
+   "pci-x"
+  ],
+  "SunOS": [
+   "solaris"
+  ],
+  "System 2": [
+   "system2"
+  ],
+  "THE multiprogramming system": [
+   "theos"
+  ],
+  "Trix": [
+   "trix"
+  ],
+  "VSTa": [
+   "vsta"
+  ],
+  "Visi On": [
+   "vision"
+  ],
+  "rPath": [
+   "rpath"
+  ]
+ },
+ "orm": {
+  "DataMapper": [
+   "datamapper"
+  ]
+ },
+ "penetration-testing-tool": {
+  "Medusa": [
+   "medusa"
+  ]
+ },
+ "physics-engine": {
+  "Dojo": [
+   "dojo"
+  ],
+  "Project Chrono": [
+   "c++-chrono"
+  ]
+ },
+ "programming-language": {
+  "@Formula": [
+   "formula"
+  ],
+  "AMOS": [
+   "amos"
+  ],
+  "ASIC": [
+   "asic"
+  ],
+  "Action!": [
+   "action"
+  ],
+  "Active Server Pages": [
+   "asp.net"
+  ],
+  "Actor-Based Concurrent Language": [
+   "abcl"
+  ],
+  "Alice": [
+   "alice"
+  ],
+  "Artemis": [
+   "artemis"
+  ],
+  "AtScript": [
+   "typescript"
+  ],
+  "Axum": [
+   "rust-axum"
+  ],
+  "CFScript": [
+   "cfml"
+  ],
+  "Caml": [
+   "caml"
+  ],
+  "Darwin": [
+   "darwin"
+  ],
+  "Easy Programming Language": [
+   "kobo"
+  ],
+  "Hugo": [
+   "hugo"
+  ],
+  "Hybris": [
+   "sap-commerce-cloud"
+  ],
+  "InterSystems Caché": [
+   "cache",
+   "caching"
+  ],
+  "Janus": [
+   "janus"
+  ],
+  "Kyma": [
+   "kyma"
+  ],
+  "LEGO": [
+   "lego-mindstorms"
+  ],
+  "LOOPS": [
+   "loops"
+  ],
+  "Leda": [
+   "leda"
+  ],
+  "Lustre": [
+   "lustre"
+  ],
+  "MLAB": [
+   "mlab"
+  ],
+  "Mondrian": [
+   "mondrian"
+  ],
+  "Net.Data": [
+   "netdata"
+  ],
+  "Object Pascal": [
+   "delphi"
+  ],
+  "Orca": [
+   "orca"
+  ],
+  "Pig Latin": [
+   "apache-pig"
+  ],
+  "Pixilang": [
+   "pixi.js"
+  ],
+  "Pro*C": [
+   "proc"
+  ],
+  "Proteus": [
+   "proteus"
+  ],
+  "PyUnit": [
+   "unit-testing"
+  ],
+  "SASL": [
+   "sasl"
+  ],
+  "Short Code": [
+   "shortcode"
+  ],
+  "SmallBASIC": [
+   "smallbasic"
+  ],
+  "Snap!": [
+   "snap"
+  ],
+  "Storyboard": [
+   "storyboard"
+  ],
+  "TRAC": [
+   "trac"
+  ],
+  "Topology and Orchestration Specification for Cloud Applications": [
+   "tosca"
+  ],
+  "Turing": [
+   "turing-machines"
+  ],
+  "Vimscript": [
+   "vim"
+  ],
+  "Whitespace": [
+   "whitespace"
+  ],
+  "autocode": [
+   "autocode"
+  ]
+ },
+ "programming-paradigm": {
+  "Dataflow programming": [
+   "google-cloud-dataflow"
+  ]
+ },
+ "proof-system": {
+  "Spartan": [
+   "spartan"
+  ]
+ },
+ "python-stdlib-module": {
+  "__main__": [
+   "program-entry-point"
+  ],
+  "_thread": [
+   "multithreading",
+   "threads"
+  ],
+  "fileinput": [
+   "file-io"
+  ],
+  "html.parser": [
+   "html-parsing"
+  ],
+  "numbers": [
+   "numbers"
+  ],
+  "pipes": [
+   "pipe"
+  ],
+  "selectors": [
+   "css-selectors"
+  ]
+ },
+ "removable-storage": {
+  "DIVX": [
+   "divx"
+  ]
+ },
+ "riscv-extension": {
+  "Zk": [
+   "zk"
+  ]
+ },
+ "routing-protocol": {
+  "Babel": [
+   "babeljs"
+  ],
+  "DYMO": [
+   "dymo"
+  ],
+  "RTMP": [
+   "rtmp"
+  ]
+ },
+ "rust-crate": {
+  "argparse": [
+   "argparse"
+  ],
+  "async-task": [
+   "android-asynctask"
+  ],
+  "bstr": [
+   "bstr"
+  ],
+  "enumset": [
+   "enumset"
+  ],
+  "event-listener": [
+   "event-listener"
+  ],
+  "handlebars": [
+   "handlebars.js"
+  ],
+  "linked-hash-map": [
+   "linkedhashmap"
+  ],
+  "matchit": [
+   "matchit"
+  ],
+  "replace-with": [
+   "replacewith"
+  ],
+  "selectors": [
+   "css-selectors"
+  ],
+  "simba": [
+   "simba"
+  ],
+  "sprintf": [
+   "printf"
+  ],
+  "timeago": [
+   "timeago"
+  ],
+  "typeid": [
+   "typeid"
+  ],
+  "urlencoding": [
+   "urlencode"
+  ],
+  "versions": [
+   "version"
+  ],
+  "vhost": [
+   "vhost",
+   "virtualhost"
+  ],
+  "vsprintf": [
+   "printf"
+  ],
+  "webbrowser": [
+   "browser"
+  ],
+  "xmlparser": [
+   "xml-parsing"
+  ],
+  "xmlwriter": [
+   "xmlwriter"
+  ],
+  "xshell": [
+   "xshell"
+  ]
+ },
+ "scheduling-algorithm": {
+  "Tetris": [
+   "tetris"
+  ]
+ },
+ "search-engine": {
+  "Magellan": [
+   "magellan"
+  ],
+  "PubSub": [
+   "publish-subscribe"
+  ]
+ },
+ "social-network": {
+  "Spaces": [
+   "space"
+  ],
+  "Xfire": [
+   "xfire"
+  ]
+ },
+ "socket-address-family": {
+  "AF_NETGRAPH": [
+   "netgraph"
+  ]
+ },
+ "software-license": {
+  "Amazon Digital Services License": [
+   "adsl"
+  ],
+  "MIPS": [
+   "mips"
+  ],
+  "PDDL-1.0": [
+   "pddl"
+  ],
+  "mpich2": [
+   "mpich"
+  ],
+  "snprintf": [
+   "printf"
+  ]
+ },
+ "spreadsheet-function": {
+  "AREAS": [
+   "area"
+  ],
+  "GROUPBY": [
+   "group-by"
+  ],
+  "IMPORTRANGE": [
+   "google-sheets-formula"
+  ],
+  "ROWS": [
+   "row"
+  ]
+ },
+ "static-analysis-tool": {
+  "ThreadSafe": [
+   "thread-safety"
+  ]
+ },
+ "static-site-generator": {
+  "Analog": [
+   "analog"
+  ],
+  "Blackhole": [
+   "blackhole"
+  ],
+  "Cactus": [
+   "cactus"
+  ],
+  "Jigsaw": [
+   "java-platform-module-system"
+  ],
+  "Lego": [
+   "lego-mindstorms"
+  ],
+  "Tags": [
+   "tags"
+  ],
+  "bookdown": [
+   "bookdown"
+  ]
+ },
+ "storage-engine": {
+  "Gemini": [
+   "gemini"
+  ]
+ },
+ "stream-cipher": {
+  "ORYX": [
+   "oryx"
+  ],
+  "Pypy": [
+   "pypy"
+  ],
+  "Turing": [
+   "turing-machines"
+  ]
+ },
+ "stream-processing-system": {
+  "Medusa": [
+   "medusa"
+  ],
+  "System S": [
+   "system"
+  ]
+ },
+ "string-matching-algorithm": {
+  "Quick Search": [
+   "quick-search"
+  ]
+ },
+ "supercomputer-pre-2000": {
+  "Loki": [
+   "grafana-loki",
+   "loki"
+  ]
+ },
+ "systemd-directive": {
+  "KeepAlive": [
+   "keep-alive"
+  ],
+  "Options": [
+   "options"
+  ],
+  "Tags": [
+   "tags"
+  ]
+ },
+ "terminal-emulator": {
+  "Blackbox Terminal": [
+   "black-box"
+  ]
+ },
+ "text-editor": {
+  "Pulsar": [
+   "pulsar"
+  ],
+  "VimR": [
+   "vim-r"
+  ]
+ },
+ "top-level-domain": {
+  ".mov": [
+   "mov",
+   "quicktime"
+  ],
+  ".ninja": [
+   "ninja"
+  ],
+  "ag": [
+   "ag"
+  ],
+  "az": [
+   "azure"
+  ],
+  "blog": [
+   "blogging",
+   "blogs"
+  ],
+  "bq": [
+   "google-bigquery"
+  ],
+  "cd": [
+   "cd"
+  ],
+  "cf": [
+   "cfml"
+  ],
+  "cg": [
+   "cg"
+  ],
+  "ci": [
+   "ci",
+   "continuous-integration"
+  ],
+  "cl": [
+   "cl"
+  ],
+  "cm": [
+   "cm"
+  ],
+  "cs": [
+   "computer-science"
+  ],
+  "cv": [
+   "computer-vision"
+  ],
+  "dm": [
+   "dm"
+  ],
+  "eco": [
+   "eco"
+  ],
+  "gd": [
+   "gd"
+  ],
+  "gf": [
+   "gf"
+  ],
+  "gm": [
+   "gm"
+  ],
+  "gn": [
+   "gn"
+  ],
+  "gr": [
+   "gr"
+  ],
+  "gs": [
+   "google-sheets"
+  ],
+  "gt": [
+   "gt"
+  ],
+  "il": [
+   "cil"
+  ],
+  "int": [
+   "integer"
+  ],
+  "ir": [
+   "ir"
+  ],
+  "istanbul": [
+   "istanbul"
+  ],
+  "jobs": [
+   "jobs"
+  ],
+  "ls": [
+   "ls"
+  ],
+  "mc": [
+   "mc",
+   "midnight-commander"
+  ],
+  "md": [
+   "md"
+  ],
+  "ml": [
+   "ml"
+  ],
+  "mq": [
+   "mq"
+  ],
+  "mt": [
+   "mt"
+  ],
+  "mv": [
+   "mv"
+  ],
+  "mx": [
+   "mx",
+   "mx-record"
+  ],
+  "nc": [
+   "nc",
+   "netcat"
+  ],
+  "ng": [
+   "angular-cli"
+  ],
+  "np": [
+   "np"
+  ],
+  "pe": [
+   "portable-executable"
+  ],
+  "pf": [
+   "pf"
+  ],
+  "pg": [
+   "pg"
+  ],
+  "ps": [
+   "postscript",
+   "ps"
+  ],
+  "py": [
+   "python"
+  ],
+  "rs": [
+   "rs"
+  ],
+  "sc": [
+   "sc"
+  ],
+  "sd": [
+   "sd-card"
+  ],
+  "sn": [
+   "sn"
+  ],
+  "ss": [
+   "ss"
+  ],
+  "sx": [
+   "sx"
+  ],
+  "tc": [
+   "tc"
+  ],
+  "td": [
+   "html-table"
+  ],
+  "tel": [
+   "tel"
+  ],
+  "tk": [
+   "tk-toolkit"
+  ],
+  "tm": [
+   "tm"
+  ],
+  "vc": [
+   "visual-c++"
+  ],
+  "vi": [
+   "vi"
+  ],
+  "wf": [
+   "workflow-foundation"
+  ],
+  "ws": [
+   "ws"
+  ],
+  "yt": [
+   "yt"
+  ]
+ },
+ "typeface": {
+  "Alice": [
+   "alice"
+  ],
+  "Amiga": [
+   "amiga"
+  ],
+  "Arima": [
+   "arima"
+  ],
+  "Asar": [
+   "asar"
+  ],
+  "Bitcount": [
+   "bitcount"
+  ],
+  "Cairo": [
+   "cairo"
+  ],
+  "Cookie": [
+   "cookie",
+   "cookies"
+  ],
+  "Dante": [
+   "dante"
+  ],
+  "Datatype": [
+   "types"
+  ],
+  "Dongle": [
+   "dongle"
+  ],
+  "Edwin": [
+   "edwin"
+  ],
+  "Geom": [
+   "geom"
+  ],
+  "Jersey 10": [
+   "jersey-1.0",
+   "jersey-2.0"
+  ],
+  "Klee One": [
+   "klee"
+  ],
+  "League Spartan": [
+   "spartan"
+  ],
+  "Metro": [
+   "microsoft-metro",
+   "modern-ui"
+  ],
+  "MonteCarlo": [
+   "montecarlo"
+  ],
+  "Monticello": [
+   "monticello"
+  ],
+  "SUSE": [
+   "sles"
+  ],
+  "Scada": [
+   "scada"
+  ],
+  "Skia": [
+   "skia"
+  ],
+  "Solus": [
+   "solus"
+  ],
+  "Sudo": [
+   "sudo"
+  ],
+  "Tauri": [
+   "tauri"
+  ],
+  "Windsor": [
+   "castle-windsor"
+  ]
+ },
+ "unix-command": {
+  "bits": [
+   "bit",
+   "bits"
+  ],
+  "chattr": [
+   "xattr"
+  ],
+  "kdump": [
+   "kdump"
+  ],
+  "limits": [
+   "limit"
+  ],
+  "pagesize": [
+   "page-size"
+  ],
+  "primes": [
+   "primes"
+  ],
+  "runat": [
+   "runat"
+  ],
+  "sccs": [
+   "version-control"
+  ],
+  "tabs": [
+   "tabs"
+  ],
+  "units": [
+   "units-of-measurement"
+  ]
+ },
+ "unix-daemon": {
+  "auditd": [
+   "linux-audit"
+  ],
+  "libvirtd": [
+   "libvirt"
+  ],
+  "powerline-daemon": [
+   "powerline-networking"
+  ],
+  "preload": [
+   "preload"
+  ],
+  "slim": [
+   "slim"
+  ]
+ },
+ "version-control-system": {
+  "Distributed Concurrent Versions System": [
+   "dvcs"
+  ],
+  "SCCS": [
+   "version-control"
+  ]
+ },
+ "video-codec": {
+  "DFA": [
+   "dfa"
+  ],
+  "EVC": [
+   "evc"
+  ],
+  "Lagarith": [
+   "lag"
+  ]
+ },
+ "web-browser": {
+  "Kylo": [
+   "kylo"
+  ]
+ },
+ "web-framework": {
+  "Emmett": [
+   "emmet"
+  ],
+  "Gemini": [
+   "gemini"
+  ],
+  "Hapi": [
+   "hapi"
+  ],
+  "Ninja": [
+   "ninja"
+  ],
+  "Proteus": [
+   "proteus"
+  ]
+ },
+ "web-server": {
+  "Jigsaw": [
+   "java-platform-module-system"
+  ],
+  "O'Reilly WebSite": [
+   "web",
+   "website"
+  ],
+  "Zeus Web Server": [
+   "zeus"
+  ]
+ },
+ "window-manager": {
+  "Blackbox": [
+   "black-box"
+  ]
+ },
+ "windows-version": {
+  "Cairo": [
+   "cairo"
+  ],
+  "Neptune": [
+   "neptune"
+  ],
+  "Windows Phone 7": [
+   "windows-phone"
+  ]
+ },
+ "x86-instruction": {
+  "ADOX": [
+   "adox"
+  ],
+  "CAPABILITIES": [
+   "capabilities"
+  ],
+  "PARAMETERS": [
+   "parameters"
+  ],
+  "POPCNT": [
+   "population-count"
+  ],
+  "SETcc": [
+   "set"
+  ],
+  "WAKEUP": [
+   "wake-up",
+   "wakeup"
+  ]
+ }
+}

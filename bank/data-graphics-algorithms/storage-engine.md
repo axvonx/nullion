@@ -32,7 +32,6 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - ESENT | Extensible Storage Engine (auto)
 - BoltDB | bbolt (auto)
 - Tokyo Cabinet (auto)
-- Gemini (auto)
 
 ## Race condition
 - ForestDB (auto)
@@ -78,6 +77,7 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - FASTER | FASTER KV (auto)
 - Jet | Microsoft Jet (auto)
 - MMAPv1 (auto)
+- Gemini (auto)
 
 ## Bit Flip
 - OQGRAPH

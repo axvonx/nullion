@@ -17,7 +17,6 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Calculus of Inductive Constructions | CIC | Coq | Coq's CIC | Coq calculus (auto)
 - Isabelle/HOL | Isabelle | HOL (auto)
 - Cubical type theory (auto)
-- Spartan (auto)
 - Principia Mathematica (auto)
 
 ## Race condition
@@ -93,6 +92,7 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Separation logic | Reynolds separation logic | Concurrent separation logic (auto)
 - Automath (auto)
 - Nullstellensatz certificates | Nullstellensatz proof system (auto)
+- Spartan (auto)
 
 ## Bit Flip
 - Cirquent calculus

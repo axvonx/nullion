@@ -1,6 +1,6 @@
 # Stack Exchange tags that are not the answer's own
 
-2374 answers hold a tier on Stack Exchange questions, on 2549 tags in 155 categories (`scripts/bank/link-judge.py --tags`): 1788 tags are the answer's own, 321 a parent's, 440 a namesake's. 280 of the parents carry the answer's own name and still count. Without the 481 below, 431 answers score a different tier. Nothing is changed: `--apply` puts them on `scripts/bank/not-this-tag.json`.
+2374 answers hold a tier on Stack Exchange questions, on 2549 tags in 155 categories (`scripts/bank/link-judge.py --tags`): 1788 tags are the answer's own, 321 a parent's, 440 a namesake's. 280 of the parents carry the answer's own name and still count. Without the 481 below, 431 answers score a different tier. They are on the list now (`scripts/bank/not-this-tag.json`).
 
 ## 3d-model-file-format (Name a 3D model file format)
 

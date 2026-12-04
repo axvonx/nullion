@@ -19,15 +19,12 @@ id: css-framework · domain: languages-tools · status: approved
 ## Memory leak
 - Semantic UI | Semantic (auto)
 - Pure | Pure CSS (auto)
-- UIkit | UIkit 3 | UIkit CSS (auto)
 - Material Design Lite | MDL (auto)
 - Carbon | Carbon Design System | IBM Carbon (auto)
 - 960 Grid System | 960gs (auto)
 - Fomantic UI | Fomantic (auto)
 - Metro UI CSS | Metro UI (auto)
 - Flexboxgrid (auto)
-- Phonon | PhononJs (auto)
-- Spectre.css | Spectre (auto)
 - Susy (auto)
 - Gumby Framework (auto)
 - Blueprint CSS (auto)
@@ -36,6 +33,7 @@ id: css-framework · domain: languages-tools · status: approved
 - PatternFly (auto)
 - Windi CSS (auto)
 - Sakura | Sakura CSS (auto)
+- Phonon | PhononJs (auto)
 
 ## Heisenbug
 - Bootcards (auto)
@@ -81,6 +79,8 @@ id: css-framework · domain: languages-tools · status: approved
 - Pico CSS (auto)
 - Siimple (auto)
 - Golden Grid System (auto)
+- UIkit | UIkit 3 | UIkit CSS (auto)
+- Spectre.css | Spectre (auto)
 
 ## Bit Flip
 - Yet Another Multicolumn Layout | YAML

@@ -24,7 +24,6 @@ id: bootloader · domain: hardware-security-history · status: approved
 ## Race condition
 - ZFSBootMenu (auto)
 - GRUB4DOS (auto)
-- OpenCore (auto)
 - m1n1 (auto)
 - barebox (auto)
 
@@ -73,6 +72,7 @@ id: bootloader · domain: hardware-security-history · status: approved
 - Petitboot (auto)
 - Clover (auto)
 - Smart Boot Manager (auto)
+- OpenCore (auto)
 
 ## Bit Flip
 - PALO

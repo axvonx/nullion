@@ -23,9 +23,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - Box3D (auto)
 - LiquidFun (auto)
 - Ammo.js (auto)
-- Dojo (auto)
 - PhysicsJS (auto)
-- Project Chrono | Chrono (auto)
 
 ## Race condition
 - Euphoria | NaturalMotion Euphoria (auto)
@@ -74,6 +72,8 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - Box2D Lite (auto)
 - Newton Game Dynamics (auto)
 - Open Dynamics Engine | ODE (auto)
+- Dojo (auto)
+- Project Chrono | Chrono (auto)
 
 ## Bit Flip
 - Digital Molecular Matter

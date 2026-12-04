@@ -38,11 +38,6 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - Virtio (auto)
 - SMBus | System Management Bus (auto)
 - 1-Wire | one-wire | Dallas 1-Wire (auto)
-- MMC | MultiMediaCard | eMMC | MMC bus (auto)
-- UFS | Universal Flash Storage (auto)
-- ADB | Apple Desktop Bus | Apple ADB (auto)
-- LPC | Low Pin Count (auto)
-- DIO (auto)
 - I2S | Inter-IC Sound (auto)
 
 ## Race condition
@@ -55,6 +50,8 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - AXI | AMBA AXI | Advanced eXtensible Interface (auto)
 - MII | Media Independent Interface (auto)
 - Micro Channel | MCA | Micro Channel Architecture | IBM Micro Channel (auto)
+- MMC | MultiMediaCard | eMMC | MMC bus (auto)
+- UFS | Universal Flash Storage (auto)
 
 ## Heisenbug
 - IndustryPack | ipack (auto)
@@ -93,6 +90,9 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - NuBus | Apple NuBus (auto)
 - Zorro (auto)
 - Centronics | IEEE 1284 | Centronics parallel (auto)
+- ADB | Apple Desktop Bus | Apple ADB (auto)
+- LPC | Low Pin Count (auto)
+- DIO (auto)
 
 ## Bit Flip
 - IPMB

@@ -23,8 +23,6 @@ id: version-control-system · domain: languages-tools · status: approved
 - Unity Version Control | Plastic SCM (auto)
 - SourceGear Vault (auto)
 - AccuRev | AccuRev SCM (auto)
-- SCCS | Source Code Control System (auto)
-- Distributed Concurrent Versions System | DCVS (auto)
 - Sapling | Sapling SCM (auto)
 
 ## Race condition
@@ -70,6 +68,8 @@ id: version-control-system · domain: languages-tools · status: approved
 - Monotone | Monotone (software) (auto)
 - Pijul (auto)
 - OpenCVS (auto)
+- SCCS | Source Code Control System (auto)
+- Distributed Concurrent Versions System | DCVS (auto)
 
 ## Bit Flip
 - Vesta | Vesta (software configuration management)

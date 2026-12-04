@@ -36,7 +36,6 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Nokia X platform | Nokia X (auto)
 - Nura | Nura (operating system) (auto)
 - Series 40 | S40 (auto)
-- GEOS | GEOS (16-bit operating system) (auto)
 - Windows RT (auto)
 
 ## Race condition
@@ -46,6 +45,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - CalyxOS (auto)
 - Series 30 | Nokia Series 30 | Series 30+ (auto)
 - /e/ | /e/ (operating system) (auto)
+- GEOS | GEOS (16-bit operating system) (auto)
 
 ## Heisenbug
 - Mer | Mer (software distribution) (auto)

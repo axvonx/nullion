@@ -35,7 +35,6 @@ id: ci-service · domain: languages-tools · status: approved
 - Argo Workflows (auto)
 - GoCD | Go Continuous Delivery (auto)
 - Visual Studio App Center | App Center (auto)
-- Hydra (auto)
 - Wercker (auto)
 - CruiseControl (auto)
 
@@ -71,6 +70,7 @@ id: ci-service · domain: languages-tools · status: approved
 - Dagger (auto)
 - Appcircle (auto)
 - Tinderbox (auto)
+- Hydra (auto)
 
 ## Bit Flip
 - AnthillPro

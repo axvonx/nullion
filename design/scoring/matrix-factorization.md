@@ -10,7 +10,7 @@
 | race | 2 (4%) | 2 | 0 |
 | heisenbug | 45 (82%) | 45 | 0 |
 
-Same tier as today: 53/55 (96%).
+Same tier as today: 55/55 (100%).
 
 ## Off-by-one (2)
 

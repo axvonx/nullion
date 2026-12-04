@@ -29,8 +29,6 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - Role | role-v1 (auto)
 
 ## Memory leak
-- Endpoints | endpoints-v1 | ep (auto)
-- LimitRange | limit-range-v1 | limits (auto)
 - IPAddress | ip-address-v1 (auto)
 
 ## Race condition
@@ -81,6 +79,8 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
   note: The availability guardrail everyone names to show they've run production clusters.
 - Binding (auto)
 - StorageVersion (auto)
+- Endpoints | endpoints-v1 | ep (auto)
+- LimitRange | limit-range-v1 | limits (auto)
 
 ## Bit Flip
 - FlowSchema | flow-schema-v1

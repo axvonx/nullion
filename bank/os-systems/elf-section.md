@@ -27,9 +27,6 @@ id: elf-section · domain: os-systems · status: approved
 - .debug_info | debug_info (auto)
 - .rodata | rodata | read-only data (auto)
 
-## Memory leak
-- __param (auto)
-
 ## Heisenbug
 - .gnu.hash (auto)
 - .note.stapsdt (auto)
@@ -82,6 +79,7 @@ id: elf-section · domain: os-systems · status: approved
 - .note.ABI-tag (auto)
 - .gnu_debuglink (auto)
 - .BTF | btf (auto)
+- __param (auto)
 
 ## Bit Flip
 - .deplibs

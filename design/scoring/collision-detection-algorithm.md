@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (4%) | 2 | 0 |
 | npe | 9 (20%) | 9 | 0 |
-| leak | 2 (4%) | 3 | 0 |
+| leak | 2 (4%) | 2 | 0 |
 | race | 1 (2%) | 1 | 0 |
-| heisenbug | 32 (70%) | 31 | 0 |
+| heisenbug | 32 (70%) | 32 | 0 |
 
-Same tier as today: 45/46 (98%).
+Same tier as today: 46/46 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ GJK 1.8 [1506c 0q 0f 0s]
 
 ## Heisenbug (32)
 
-Sphere tree 1.8 [0c 0q 0f 0s], Verlet list 1.7 [0c 0q 0f 0s], Loose quadtree 1.7 [0c 0q 0f 0s], Linear BVH 1.5 [0c 0q 0f 0s], Loose octree 1.4 [0c 0q 0f 0s], RAPID 1.4 [0c 0q 1f 0s], Linear quadtree 1.2 [0c 0q 0f 0s], Bounding interval hierarchy 1.2 [83c 0q 0f 0s], Bentley–Ottmann 1.2 [457c 0q 0f 0s], DEEP 1.1 [0c 0q 0f 0s], CULLIDE 1.1 [0c 0q 0f 0s], Möller triangle–triangle intersection test 1.1 [0c 0q 0f 0s], Linear octree 1.1 [50c 0q 0f 0s], Kinetic AABB tree 1.1 [0c 0q 0f 0s], SWIFT 1.1 [0c 0q 0f 0s], Lin–Canny 1.0 [0c 0q 0f 0s], V-COLLIDE 1.0 [0c 0q 0f 0s], k-DOP tree 1.0 [0c 0q 0f 0s], V-Clip 1.0 [0c 0q 1f 0s], expanding polytope algorithm 0.9 [0c 0q 0f 0s], I-COLLIDE 0.9 [0c 0q 0f 0s], Chipmunk BBTree 0.9 [0c 0q 0f 0s], conservative advancement 0.8 [0c 0q 0f 0s], MX-CIF quadtree 0.8 [0c 0q 0f 0s], Minkowski portal refinement 0.8 [0c 0q 0f 0s], Chung–Wang 0.8 [0c 0q 0f 0s], XenoCollide 0.7 [104c 0q 0f 0s], Johnson's distance subalgorithm 0.7 [0c 0q 0f 0s], Shamos–Hoey 0.6 [0c 0q 0f 0s], Tight-Inclusion CCD 0.5 [0c 0q 0f 0s], Guigue–Devillers triangle test 0.5 [0c 0q 0f 0s], Chazelle–Dobkin 0.4 [0c 0q 0f 0s]
+Sphere tree 1.8 [0c 0q 0f 0s], Loose quadtree 1.7 [0c 0q 0f 0s], Verlet list 1.7 [0c 0q 0f 0s], Linear BVH 1.5 [0c 0q 0f 0s], Loose octree 1.4 [0c 0q 0f 0s], RAPID 1.4 [0c 0q 1f 0s], Linear quadtree 1.2 [0c 0q 0f 0s], Bounding interval hierarchy 1.2 [83c 0q 0f 0s], Bentley–Ottmann 1.2 [457c 0q 0f 0s], DEEP 1.1 [0c 0q 0f 0s], CULLIDE 1.1 [0c 0q 0f 0s], Möller triangle–triangle intersection test 1.1 [0c 0q 0f 0s], Linear octree 1.1 [50c 0q 0f 0s], Kinetic AABB tree 1.1 [0c 0q 0f 0s], SWIFT 1.1 [0c 0q 0f 0s], Lin–Canny 1.0 [0c 0q 0f 0s], V-COLLIDE 1.0 [0c 0q 0f 0s], k-DOP tree 1.0 [0c 0q 0f 0s], V-Clip 1.0 [0c 0q 1f 0s], expanding polytope algorithm 0.9 [0c 0q 0f 0s], I-COLLIDE 0.9 [0c 0q 0f 0s], Chipmunk BBTree 0.9 [0c 0q 0f 0s], conservative advancement 0.8 [0c 0q 0f 0s], MX-CIF quadtree 0.8 [0c 0q 0f 0s], Minkowski portal refinement 0.8 [0c 0q 0f 0s], Chung–Wang 0.8 [0c 0q 0f 0s], XenoCollide 0.7 [104c 0q 0f 0s], Johnson's distance subalgorithm 0.7 [0c 0q 0f 0s], Shamos–Hoey 0.6 [0c 0q 0f 0s], Tight-Inclusion CCD 0.5 [0c 0q 0f 0s], Guigue–Devillers triangle test 0.5 [0c 0q 0f 0s], Chazelle–Dobkin 0.4 [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

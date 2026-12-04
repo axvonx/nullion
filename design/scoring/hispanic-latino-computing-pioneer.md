@@ -7,10 +7,10 @@
 | off-by-one | 2 (5%) | 2 | 0 |
 | npe | 3 (7%) | 3 | 0 |
 | leak | 0 (0%) | 0 | 0 |
-| race | 0 (0%) | 2 | 0 |
-| heisenbug | 37 (88%) | 35 | 0 |
+| race | 0 (0%) | 0 | 0 |
+| heisenbug | 37 (88%) | 37 | 0 |
 
-Same tier as today: 40/42 (95%).
+Same tier as today: 42/42 (100%).
 
 ## Off-by-one (2)
 

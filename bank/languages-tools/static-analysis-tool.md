@@ -53,7 +53,6 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - Gosec | Golang Security Checker (auto)
 - Slither (auto)
 - PVS-Studio (auto)
-- ThreadSafe (auto)
 - Checker Framework (auto)
 - Frama-C (auto)
 - Liquid Haskell (auto)
@@ -126,6 +125,7 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - Clippy (auto)
 - SPARK (auto)
 - GCC -fanalyzer (auto)
+- ThreadSafe (auto)
 
 ## Bit Flip
 - Fluctuat

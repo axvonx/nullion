@@ -35,7 +35,6 @@ id: orm · domain: languages-tools · status: approved
 - Cayenne | Apache Cayenne (auto)
 - LLBLGen Pro | LLBLGen (auto)
 - Propel | Propel ORM (auto)
-- DataMapper (auto)
 - Room | Room Persistence Library | Android Room (auto)
 - MikroORM (auto)
 - Ebean | Ebean ORM (auto)
@@ -75,6 +74,7 @@ id: orm · domain: languages-tools · status: approved
 - Beego ORM (auto)
 - Odoo ORM (auto)
 - Peewee (auto)
+- DataMapper (auto)
 
 ## Bit Flip
 - minidb

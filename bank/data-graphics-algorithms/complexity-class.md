@@ -15,32 +15,13 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - PSPACE | polynomial space (auto)
 - ESPACE (auto)
 
-## Memory leak
-- EXP | EXPTIME | exponential time | EE (auto)
-- AP | alternating polynomial time (auto)
-- IP | interactive proof | interactive proofs (auto)
-- NC | Nick's class (auto)
-- SPP | stoic PP (auto)
-- IPP | unbounded interactive proof (auto)
-- P^PP | P with PP oracle (auto)
-- PP | probabilistic polynomial time (auto)
-- BPL (auto)
-- DSPACE (auto)
-- TC (auto)
-- CC (auto)
-- ATIME (auto)
-- C=L (auto)
-- C=P (auto)
-
 ## Race condition
 - RL | randomized logspace (auto)
 - AH | arithmetic hierarchy | Arithmetical hierarchy (auto)
 - BPP | bounded-error probabilistic polynomial time (auto)
-- CH | counting hierarchy (auto)
-- NL | NLOGSPACE | nondeterministic log space (auto)
-- SC (auto)
 - BQP | bounded-error quantum polynomial time (auto)
   note: Bounded-error quantum polynomial time, where Shor's factoring algorithm lives.
+- EXP | EXPTIME | exponential time | EE (auto)
 
 ## Heisenbug
 - QCMA | quantum classical MA (auto)
@@ -208,6 +189,23 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - EEE (auto)
 - SZK | statistical zero knowledge (auto)
 - DTISP (auto)
+- AP | alternating polynomial time (auto)
+- IP | interactive proof | interactive proofs (auto)
+- NC | Nick's class (auto)
+- SPP | stoic PP (auto)
+- IPP | unbounded interactive proof (auto)
+- P^PP | P with PP oracle (auto)
+- PP | probabilistic polynomial time (auto)
+- BPL (auto)
+- DSPACE (auto)
+- TC (auto)
+- CC (auto)
+- ATIME (auto)
+- C=L (auto)
+- C=P (auto)
+- CH | counting hierarchy (auto)
+- NL | NLOGSPACE | nondeterministic log space (auto)
+- SC (auto)
 
 ## Bit Flip
 - A_0PP

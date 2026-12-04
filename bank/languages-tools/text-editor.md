@@ -48,7 +48,6 @@ id: text-editor · domain: languages-tools · status: approved
 - Aquamacs | Aquamacs Emacs (auto)
 - XEmacs | Lucid Emacs (auto)
 - deepin-editor | deepin (auto)
-- Pulsar (auto)
 - MS-DOS Editor | microsoft-edit | DOS Editor | MS-DOS EDIT | EDIT (MS-DOS) (auto)
 - Lite XL | lite (auto)
 - ghostwriter (auto)
@@ -76,7 +75,6 @@ id: text-editor · domain: languages-tools · status: approved
 - ox (auto)
 - PSPad | PSPad editor (auto)
 - CudaText (auto)
-- VimR (auto)
 - Yi (auto)
 - retext (auto)
 - kibi (auto)
@@ -218,6 +216,8 @@ id: text-editor · domain: languages-tools · status: approved
 - Eddie | Eddie (text editor) (auto)
 - CodeWright (auto)
 - ConTEXT (auto)
+- Pulsar (auto)
+- VimR (auto)
 
 ## Bit Flip
 - SciTECO

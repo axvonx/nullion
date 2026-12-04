@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
-| npe | 20 (28%) | 19 | 0 |
-| leak | 2 (3%) | 3 | 0 |
-| race | 3 (4%) | 5 | 0 |
-| heisenbug | 44 (62%) | 42 | 0 |
+| npe | 20 (28%) | 20 | 0 |
+| leak | 2 (3%) | 2 | 0 |
+| race | 2 (3%) | 3 | 0 |
+| heisenbug | 45 (63%) | 44 | 0 |
 
-Same tier as today: 68/71 (96%).
+Same tier as today: 70/71 (99%).
 
 ## Off-by-one (2)
 
@@ -24,13 +24,13 @@ Pascal 3.7 [3549c 2620q 0f 0s], Maxwell 3.3 [2683c 0q 2f 0s], Kepler 3.3 [1756c 
 
 PowerVR SGX 1.5 [0c 38q 0f 0s], Feynman 0.6 [5250c 0q 0f 0s]
 
-## Race condition (3)
+## Race condition (2)
 
-Knights Landing 0.9 [0c 10q 0f 0s], ATI Rage 0.9 [2578c 0q 1f 0s], Latte 0.8 [0c 18q 3f 0s]
+Knights Landing 0.9 [0c 10q 0f 0s], ATI Rage 0.9 [2578c 0q 1f 0s]
 
-## Heisenbug (44)
+## Heisenbug (45)
 
-Volcanic Islands 1.9 [0c 0q 0f 0s], Northern Islands 1.9 [0c 0q 0f 0s], Intel Xe 1.8 [0c 0q 0f 0s], Xe-LP 1.8 [0c 0q 0f 0s], TeraScale 1.8 [0c 0q 0f 0s], R500 1.7 [0c 0q 0f 0s], Gen9 1.7 [0c 0q 0f 0s], RDNA 4 1.7 [0c 0q 0f 0s], Gen11 1.6 [0c 0q 0f 0s], R100 1.6 [0c 0q 0f 0s], Gen7 1.6 [0c 0q 0f 0s], Xe-HPG 1.5 [0c 0q 0f 0s], R300 1.5 [0c 0q 0f 0s], R200 1.4 [0c 0q 0f 0s], Xe2 1.4 [0c 0q 0f 0s], R600 1.3 [0c 0q 0f 0s], Southern Islands 1.3 [0c 0q 0f 0s], Xe-HPC 1.3 [0c 0q 0f 0s], R520 1.2 [0c 0q 0f 0s], Xenos 1.2 [0c 0q 0f 0s], Midgard 1.2 [0c 0q 0f 0s], Evergreen 1.1 [0c 0q 0f 0s], R420 1.1 [0c 0q 0f 0s], Voodoo 1.1 [0c 0q 1f 0s], G13 1.1 [0c 0q 0f 0s], Knights Corner 1.1 [0c 0q 0f 0s], Sea Islands 1.1 [0c 0q 0f 0s], RSX 1.0 [1433c 0q 0f 0s], PowerVR Series5 1.0 [0c 0q 0f 0s], PowerVR Rogue 1.0 [0c 0q 12f 0s], Curie 1.0* [379c 0q 1f 0s], Kelvin 1.0* [286c 0q 0f 0s], Gen12 1.0* [0c 0q 0f 0s], PowerVR Series6 0.9 [0c 0q 0f 0s], G14 0.9 [0c 0q 0f 0s], PowerVR Series8 0.8 [0c 0q 0f 0s], Graphcore IPU 0.6 [0c 0q 0f 0s], Knights Ferry 0.6 [0c 0q 0f 0s], Immortalis 0.5 [0c 0q 0f 0s], Apple G16 0.5 [0c 0q 0f 0s], Graphics Synthesizer 0.5 [0c 0q 0f 0s], Valhall 0.5 [0c 0q 0f 0s], Apple G15 0.4 [0c 0q 0f 0s], Celsius 0.3 [298c 0q 0f 0s]
+Volcanic Islands 1.9 [0c 0q 0f 0s], Northern Islands 1.9 [0c 0q 0f 0s], Intel Xe 1.8 [0c 0q 0f 0s], Xe-LP 1.8 [0c 0q 0f 0s], TeraScale 1.8 [0c 0q 0f 0s], R500 1.7 [0c 0q 0f 0s], Gen9 1.7 [0c 0q 0f 0s], RDNA 4 1.7 [0c 0q 0f 0s], Gen11 1.6 [0c 0q 0f 0s], R100 1.6 [0c 0q 0f 0s], Gen7 1.6 [0c 0q 0f 0s], Xe-HPG 1.5 [0c 0q 0f 0s], R300 1.5 [0c 0q 0f 0s], R200 1.4 [0c 0q 0f 0s], Xe2 1.4 [0c 0q 0f 0s], R600 1.3 [0c 0q 0f 0s], Southern Islands 1.3 [0c 0q 0f 0s], Xe-HPC 1.3 [0c 0q 0f 0s], R520 1.2 [0c 0q 0f 0s], Xenos 1.2 [0c 0q 0f 0s], Midgard 1.2 [0c 0q 0f 0s], Evergreen 1.1 [0c 0q 0f 0s], R420 1.1 [0c 0q 0f 0s], Voodoo 1.1 [0c 0q 1f 0s], G13 1.1 [0c 0q 0f 0s], Knights Corner 1.1 [0c 0q 0f 0s], Sea Islands 1.1 [0c 0q 0f 0s], RSX 1.0 [1433c 0q 0f 0s], PowerVR Series5 1.0 [0c 0q 0f 0s], PowerVR Rogue 1.0 [0c 0q 12f 0s], Curie 1.0* [379c 0q 1f 0s], Kelvin 1.0* [286c 0q 0f 0s], Gen12 1.0* [0c 0q 0f 0s], PowerVR Series6 0.9 [0c 0q 0f 0s], G14 0.9 [0c 0q 0f 0s], PowerVR Series8 0.8 [0c 0q 0f 0s], Latte 0.8 [0c 0q 3f 0s], Graphcore IPU 0.6 [0c 0q 0f 0s], Knights Ferry 0.6 [0c 0q 0f 0s], Immortalis 0.5 [0c 0q 0f 0s], Apple G16 0.5 [0c 0q 0f 0s], Graphics Synthesizer 0.5 [0c 0q 0f 0s], Valhall 0.5 [0c 0q 0f 0s], Apple G15 0.4 [0c 0q 0f 0s], Celsius 0.3 [298c 0q 0f 0s]
 
 ## Recency: lifted one tier by a rise in the last two years
 

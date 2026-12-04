@@ -12,13 +12,7 @@ id: block-cipher · domain: hardware-security-history · status: approved
 - Twofish | twofish_common | twofish_generic (auto)
   note: Bruce Schneier's AES finalist — the classic 'I know more than AES' pick.
 
-## Memory leak
-- REDOC (auto)
-- MARS (auto)
-- LOKI (auto)
-
 ## Race condition
-- RC2 | ARC2 (auto)
 - XTEA | eXtended TEA (auto)
 - XXTEA | Corrected Block TEA (auto)
 
@@ -123,6 +117,10 @@ id: block-cipher · domain: hardware-security-history · status: approved
 - IDEA NXT | FOX (auto)
 - Cellular Message Encryption Algorithm | CMEA (auto)
 - LED (auto)
+- REDOC (auto)
+- MARS (auto)
+- LOKI (auto)
+- RC2 | ARC2 (auto)
 
 ## Bit Flip
 - Khufu

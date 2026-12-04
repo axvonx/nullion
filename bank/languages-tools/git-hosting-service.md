@@ -36,7 +36,6 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - Gitosis (auto)
 - RhodeCode (auto)
 - SCM-Manager (auto)
-- Codebase | Codebase HQ (auto)
 - Gitorious (auto)
 - Codeberg (auto)
 
@@ -68,6 +67,7 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - Alioth | alioth.debian.org (auto)
 - Coding.net (auto)
 - repo.or.cz (auto)
+- Codebase | Codebase HQ (auto)
 
 ## Bit Flip
 - GForge

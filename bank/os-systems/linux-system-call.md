@@ -105,7 +105,6 @@ id: linux-system-call · domain: os-systems · status: approved
 
 ## Memory leak
 - seccomp (auto)
-- syslog (auto)
 - umask (auto)
 - _sysctl (auto)
 - sysfs (auto)
@@ -115,7 +114,6 @@ id: linux-system-call · domain: os-systems · status: approved
 - vfork (auto)
 - getrusage (auto)
 - msgrcv (auto)
-- breakpoint (auto)
 
 ## Race condition
 - socketpair (auto)
@@ -512,6 +510,8 @@ id: linux-system-call · domain: os-systems · status: approved
 - futex_waitv (auto)
 - listmount (auto)
 - statmount (auto)
+- syslog (auto)
+- breakpoint (auto)
 
 ## Bit Flip
 - subpage_prot

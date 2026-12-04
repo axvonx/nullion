@@ -29,7 +29,6 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - LÖVE | Love2D (auto)
 - Panda3D (auto)
 - RAGE | Rockstar Advanced Game Engine | RAGE Engine (auto)
-- HUGO (auto)
 - Ren'Py | Renpy (auto)
 - Creation Engine | Bethesda Creation Engine | Creation Engine 2 (auto)
 - Decima | Decima Engine | Guerrilla Decima | Decima (game engine) (auto)
@@ -43,7 +42,6 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - jMonkeyEngine (auto)
 - Luanti | Minetest (auto)
 - S&box (auto)
-- Jedi Engine | Jedi (auto)
 - Babylon.js (auto)
 
 ## Race condition
@@ -79,7 +77,6 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Moai (auto)
 - Horde3D (auto)
 - Spring (auto)
-- Kinetica | Kinetica (game engine) (auto)
 
 ## Heisenbug
 - Groovie (auto)
@@ -185,6 +182,9 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Jade (auto)
 - Plasma | Plasma (game engine) (auto)
 - Sherlock engine | Sherlock (auto)
+- HUGO (auto)
+- Jedi Engine | Jedi (auto)
+- Kinetica | Kinetica (game engine) (auto)
 
 ## Bit Flip
 - Tinsel

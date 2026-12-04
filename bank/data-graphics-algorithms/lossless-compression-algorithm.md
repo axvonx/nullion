@@ -31,8 +31,6 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - Byte-pair encoding (auto)
 - QOI (auto)
 - Fibonacci coding | Fibonacci (auto)
-- Levenshtein coding | Levenshtein (auto)
-- Re-Pair | Grammar Re-Pair (auto)
 
 ## Race condition
 - LZFSE (auto)
@@ -120,6 +118,8 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - WMA Lossless | Windows Media Audio 9 Lossless (auto)
 - JPEG-LS (auto)
 - CCITT Group 4 (auto)
+- Levenshtein coding | Levenshtein (auto)
+- Re-Pair | Grammar Re-Pair (auto)
 
 ## Bit Flip
 - Tunstall coding

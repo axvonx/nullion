@@ -36,7 +36,6 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Bidirectional RNN (auto)
 
 ## Race condition
-- Cerebellar model articulation controller | CMAC (auto)
 - Efficiently updatable neural network | NNUE (auto)
 - GraphSAGE (auto)
 - Spiking neural network | SNN (auto)
@@ -121,6 +120,7 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Memory network | MemNN (auto)
 - Neocognitron (auto)
 - Jordan network (auto)
+- Cerebellar model articulation controller | CMAC (auto)
 
 ## Bit Flip
 - Compositional pattern-producing network | CPPN

@@ -113,14 +113,12 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - JFFS2 | Journalling Flash File System (auto)
 - Futex | fast userspace mutex (auto)
 - Bcache (auto)
-- Lockdown | kernel lockdown (auto)
 - HFS+ | hfsplus | Mac OS Extended (auto)
 - OCFS2 | Oracle Cluster File System (auto)
 - UBIFS | Unsorted Block Image File System (auto)
 - KGDB (auto)
 - memtest (auto)
 - eCryptfs | Enterprise Cryptographic Filesystem (auto)
-- ADFS | Acorn Disc Filing System | Advanced Disc Filing System (auto)
 - OProfile (auto)
 - MPTCP | Multipath TCP (auto)
 - NFC | Near Field Communication (auto)
@@ -138,7 +136,6 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - 6LoWPAN (auto)
 - GFS2 | Global File System 2 (auto)
 - block tracer | blktrace (auto)
-- KCOV | kernel code coverage (auto)
 
 ## Heisenbug
 - userfaultfd | UFFD (auto)
@@ -244,6 +241,9 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - vboxsf | VirtualBox shared folders (auto)
 - livepatch (auto)
 - Journaling block device | JBD2 (auto)
+- Lockdown | kernel lockdown (auto)
+- ADFS | Acorn Disc Filing System | Advanced Disc Filing System (auto)
+- KCOV | kernel code coverage (auto)
 
 ## Bit Flip
 - Anticipatory scheduling
