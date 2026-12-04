@@ -1,6 +1,6 @@
 # Owner review queue
 
-Updated 2026-12-03 (0.7.0-alpha). Things only the owner can decide, most important first. Tick or delete items as
+Updated 2026-12-04 (0.8.0-alpha). Things only the owner can decide, most important first. Tick or delete items as
 they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").

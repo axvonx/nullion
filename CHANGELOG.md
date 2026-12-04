@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.8.0-alpha — 2026-12-04
+
 - **Rare long stall fixed:** a frame could freeze for 300 ms or more now and then, mostly on submitting, crossing a
   layer or the reveal opening; the world's sprites are now kept in ordinary memory so reading the frame never waits
   on the graphics process.
