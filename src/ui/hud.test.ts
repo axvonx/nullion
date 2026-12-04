@@ -75,7 +75,7 @@ class FakeScene {
     if (!on) this.unstickCalls.push(unstickZLayers);
   }
   markCss() {
-    return { top: 250, bottom: 320 };
+    return { top: 250, bottom: 320, left: 490, right: 534 };
   }
   landauerCenterCss() {
     return { x: 512, y: 384 };

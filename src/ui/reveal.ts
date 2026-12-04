@@ -272,6 +272,13 @@ export class Reveal {
         scene.uiReserveRightCss > 0,
       );
       const st = el.style;
+      // The cursor's bracket is cut out of the reveal, so the name's effects (Memory leak's drops, Null pointer's
+      // falling letters, thrown chips) pass behind the cursor instead of over it.
+      const m = scene.markCss();
+      st.setProperty('--mark-x', `${Math.round(m.left)}px`);
+      st.setProperty('--mark-y', `${Math.round(m.top)}px`);
+      st.setProperty('--mark-w', `${Math.round(m.right - m.left)}px`);
+      st.setProperty('--mark-h', `${Math.round(m.bottom - m.top)}px`);
       st.setProperty('--name-bottom', `${Math.round(toCss(window.innerHeight) - lay.name.bottom)}px`);
       st.setProperty('--body-top', `${Math.round(lay.body.top)}px`);
       st.setProperty('--name-px', `${lay.namePx}px`);

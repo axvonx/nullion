@@ -19,7 +19,7 @@ import { drawNullionBanner } from './nullion-banner';
 import { ReactionPaint } from './reaction-paint';
 import { BAYER16, get2d, type Surface } from './surface';
 import { TitleGlitches } from './title-glitches';
-import { CURSOR_FRAC, MARK_RX, MARK_RY, cursorNudge, markCenter, markExtentY, pixelScale, type CursorForm } from './cursor-geom';
+import { CURSOR_FRAC, MARK_RX, MARK_RY, cursorNudge, markCenter, markExtentX, markExtentY, pixelScale, type CursorForm } from './cursor-geom';
 import { holeDrawnAt, type OrbitWarp } from './black-hole';
 import type { TitleGlitchEvent } from '../ui/title-logo';
 import { sound } from '../audio/sound';
@@ -781,10 +781,13 @@ export class Scene {
   }
 
   /** The cursor's bracket mark at rest, in CSS pixels of the (zoomed) page: the HUD frames it with the reveal's text. */
-  markCss(): { top: number; bottom: number } {
+  markCss(): { top: number; bottom: number; left: number; right: number } {
     const scale = pixelScale(window.innerWidth, window.innerHeight);
-    const m = markExtentY(this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id), this.cursorY);
-    return { top: toCss(m.top * scale), bottom: toCss(m.bottom * scale) };
+    const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
+    const m = markExtentY(form, this.cursorY);
+    const x = markExtentX(form, Math.round(this.W / 2));
+    const left = this.canvas.getBoundingClientRect().left;
+    return { top: toCss(m.top * scale), bottom: toCss(m.bottom * scale), left: toCss(left + x.left * scale), right: toCss(left + x.right * scale) };
   }
 
   /**

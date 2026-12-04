@@ -58,6 +58,21 @@ export function markExtentY(form: CursorForm, row: number): { top: number; botto
   return { top, bottom };
 }
 
+/**
+ * The mark's left and right edges (scene px) for a cursor drawn at column `col`, black edge and breathing included,
+ * widened by how far the cursor can lean toward the mouse (NUDGE_MAX_X), so whatever passes behind it stays hidden.
+ */
+export function markExtentX(form: CursorForm, col: number): { left: number; right: number } {
+  let left = Infinity;
+  let right = -Infinity;
+  for (const s of formSprites(form)) {
+    const { cx } = markCenter(s, col, 0);
+    left = Math.min(left, cx - MARK_RX - MARK_EDGE - NUDGE_MAX_X);
+    right = Math.max(right, cx + MARK_RX + MARK_EDGE + NUDGE_MAX_X);
+  }
+  return { left, right };
+}
+
 /** How far (scene px) the cursor leans toward the player's real mouse at most: a tactile hint, not a follow. */
 export const NUDGE_MAX_X = 3;
 export const NUDGE_MAX_Y = 2;

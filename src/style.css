@@ -1200,6 +1200,14 @@ html.kb-open .still .console.low { animation: none; }
   text-shadow: 2px 2px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
 }
 .reveal[hidden] { display: none; }
+/* The cursor's bracket (--mark-*, set by reveal.ts) is a hole in the reveal: effects pass behind the cursor. */
+.reveal[style*='--mark-w'] {
+  mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  mask-size: 100% 100%, var(--mark-w) var(--mark-h);
+  mask-position: 0 0, var(--mark-x) var(--mark-y);
+  mask-repeat: no-repeat;
+  mask-composite: exclude;
+}
 .rv-name, .rv-body { position: absolute; left: 16px; right: 16px; margin: 0 auto; max-width: 640px; }
 .rv-name {
   bottom: var(--name-bottom);

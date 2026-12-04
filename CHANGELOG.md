@@ -7,6 +7,9 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Reveal effects pass behind the cursor:** the cursor's bracket is cut out of the tier reveal, so Memory leak's
+  drops and puddle, Null pointer's falling letters and thrown chips go behind the cursor instead of across it.
+
 ## 0.8.0-alpha — 2026-12-04
 
 - **Rare long stall fixed:** a frame could freeze for 300 ms or more now and then, mostly on submitting, crossing a

@@ -19,7 +19,7 @@ class FakeScene {
   vignette: boolean[] = [];
   holds: { on: boolean; unstick?: boolean | undefined }[] = [];
   markCss() {
-    return { top: 250, bottom: 320 };
+    return { top: 250, bottom: 320, left: 490, right: 534 };
   }
   setVignette(on: boolean) {
     this.vignette.push(on);
@@ -67,6 +67,14 @@ describe('Reveal', () => {
     expect(t.root.classList.contains('unwinding')).toBe(true);
     expect(t.scene.vignette.at(-1)).toBe(true);
     expect(t.scene.holds.at(-1)?.on).toBe(true);
+  });
+
+  it("cuts the cursor's bracket out of the reveal, so the name's effects pass behind the cursor", () => {
+    const t = setup();
+    t.reveal.showTier('leak', 'Mercator', 3);
+    const st = t.q('.reveal').style;
+    expect([st.getPropertyValue('--mark-x'), st.getPropertyValue('--mark-y')]).toEqual(['490px', '250px']);
+    expect([st.getPropertyValue('--mark-w'), st.getPropertyValue('--mark-h')]).toEqual(['44px', '70px']);
   });
 
   it('lights one pip, in the odd colour, for Works on my machine, and rotates its quips', () => {
