@@ -3,7 +3,7 @@ import { LAYERS } from '../core/layers';
 import { TIERS, TIER_IDS } from '../core/tiers';
 import { LAYER_ART } from '../layers';
 import { cursorRow, markExtentY, pixelScale } from '../render/cursor-geom';
-import { CHIPS_BOTTOM, overlaps, revealLayout } from './reveal-layout';
+import { CHIPS_BOTTOM, NAME_LINE, ONE_LINE_FLOOR, overlaps, revealLayout } from './reveal-layout';
 
 // Mirror the HUD's copy without importing it (it builds DOM): the longest lines it can show.
 const LONG_ANSWER = 'Mellor-Crummey Scott lock · +13 stack frames';
@@ -46,4 +46,17 @@ describe('reveal layout', () => {
         }
         expect(bad).toEqual([]);
       });
+
+  it('on a desktop every tier name shrinks a little to stay on one line; on a phone, where that would take too much, it wraps at full size', () => {
+    const mark = { top: 270, bottom: 330 };
+    for (const id of TIER_IDS) {
+      const t = { name: TIERS[id].name, answer: LONG_ANSWER, line: LONG_LINE };
+      const L = revealLayout(1280, 800, mark, t);
+      expect(L.name.bottom - L.name.top, `${t.name} at 1280×800`).toBeCloseTo(L.namePx * NAME_LINE);
+      expect(L.namePx).toBeGreaterThanOrEqual(52 * ONE_LINE_FLOOR);
+    }
+    const phone = revealLayout(390, 844, { top: 300, bottom: 360 }, { name: TIERS.npe.name, answer: LONG_ANSWER, line: LONG_LINE });
+    expect(phone.name.bottom - phone.name.top).toBeGreaterThan(phone.namePx * NAME_LINE * 1.5);
+    expect(phone.namePx).toBeCloseTo(Math.max(26, 390 * 0.07));
+  });
 });

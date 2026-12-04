@@ -1228,7 +1228,7 @@ html.kb-open .still .console.low { animation: none; }
 .rv-pips[hidden] { display: none; }
 /* The rarity icon hangs left of the ladder, out of flow, so the reveal layout (reveal-layout.ts) is unchanged. */
 .rv-pips { position: relative; }
-.rv-icon { position: absolute; right: calc(50% + 34px); top: 50%; translate: 0 -50%; width: 32px; height: 32px; }
+.rv-icon { position: absolute; right: calc(50% + 37px); top: 50%; translate: 0 -50%; width: 16px; height: 16px; }
 .rv-pip {
   display: block;
   width: 6px;

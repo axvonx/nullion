@@ -18,6 +18,11 @@ export const BODY_ADVANCE = 0.46;
 export const NAME_LINE = 1.05;
 export const BODY_LINE = 1.15;
 
+/** How small (a share of its full size) the tier name may shrink to stay on one line before it wraps instead. */
+export const ONE_LINE_FLOOR = 0.7;
+/** Viewport width (CSS px) from which the reveal counts as a desktop (the console's own breakpoint). */
+export const DESKTOP_MIN = 760;
+
 /** Gaps, in CSS px. */
 export const MARK_GAP = 8;
 export const BAND_GAP = 6;
@@ -29,7 +34,7 @@ export const RAIL_RESERVE = 48;
 
 /** Height the console card can take while a reveal is up (prompt line replaced by the button), by viewport width. */
 export function consoleBetweenHeight(vw: number): number {
-  return vw < 760 ? 190 : 175;
+  return vw < DESKTOP_MIN ? 190 : 175;
 }
 
 const clamp = (lo: number, v: number, hi: number) => Math.max(lo, Math.min(hi, v));
@@ -91,8 +96,15 @@ export function revealLayout(vw: number, vh: number, mark: Box, t: RevealText, r
   // The name grows upward from just above the mark; step it down until it clears the header chips.
   const nameMax = t.lowKey ? clamp(20, vw * 0.05, 30) : clamp(26, vw * 0.07, 52);
   const nameBottom = mark.top - MARK_GAP;
-  let namePx = nameMax;
   const nameHeight = (px: number) => lineCount(t.name, px, DISPLAY_ADVANCE, w) * px * NAME_LINE;
+  // On a desktop, a name that would wrap first shrinks, down to ONE_LINE_FLOOR of its size, to stay on one line; past
+  // that it wraps. Phones keep their (already small) size and wrap.
+  let namePx = nameMax;
+  if (vw >= DESKTOP_MIN) {
+    const floor = Math.max(16, nameMax * ONE_LINE_FLOOR);
+    while (namePx - 2 >= floor && lineCount(t.name, namePx, DISPLAY_ADVANCE, w) > 1) namePx -= 2;
+    if (lineCount(t.name, namePx, DISPLAY_ADVANCE, w) > 1) namePx = nameMax;
+  }
   while (namePx > 16 && nameBottom - nameHeight(namePx) < CHIPS_BOTTOM + BAND_GAP) namePx -= 2;
   const name = { top: nameBottom - nameHeight(namePx), bottom: nameBottom };
 

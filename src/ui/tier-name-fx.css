@@ -15,7 +15,7 @@
 .nf-l.is-tipped { rotate: 14deg; translate: 0 2px; transform-origin: 20% 100%; }
 
 /* Works on my machine: a narrow sheen over solid text (the text stays readable under it). */
-.nf-womm { position: relative; --nf-sheen: 140%; }
+.nf-womm { --nf-sheen: 140%; }
 .nf-womm.is-still { --nf-sheen: 50%; }
 .nf-womm::after {
   content: attr(data-text); position: absolute; inset: 0; pointer-events: none; color: transparent; text-shadow: none;

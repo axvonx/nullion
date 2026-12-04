@@ -829,12 +829,18 @@ export class Scene {
    * palette), and is dimmed by ordered dither (black pixels at a density that deepens toward the middle) instead of
    * flat bands. The cursor, tier name and answer are drawn after and stay crisp. Reduced motion jumps to the end state.
    */
-  private drawRevealBuffer(now: number, reduced: boolean, camY: number, stack: readonly Layer[]) {
-    this.revealQuantizedThisFrame = false;
+  /** How far the reveal's vignette is in: 0 off, 1 fully up (it eases over VIGNETTE_MS both ways). */
+  private vignetteLevel(now: number, reduced: boolean): number {
     const v = this.vignette;
     const k = reduced ? 1 : Math.max(0, Math.min(1, (now - v.at) / VIGNETTE_MS));
-    const a = v.on ? k : 1 - k;
+    return v.on ? k : 1 - k;
+  }
+
+  private drawRevealBuffer(now: number, reduced: boolean, camY: number, stack: readonly Layer[]) {
+    this.revealQuantizedThisFrame = false;
+    const a = this.vignetteLevel(now, reduced);
     if (a <= 0) return;
+    const v = this.vignette;
     const { W, H } = this;
     const ctx = this.ctx;
     const cfg = this.vignetteCfg;
@@ -1729,11 +1735,15 @@ export class Scene {
         visible = true;
         break;
       case 'leak':
-        // Leaves copies of itself behind, the frozen-app cursor smear.
-        for (let k = 0; k < 8; k++) {
-          const p = this.trail[Math.max(0, this.trail.length - 1 - k * 4)]!;
-          // The smear trails off to the side (not upward, where the reveal puts the tier's name).
-          drawSprite(ctx, spr, p.x - (k + 1) * 6, p.y + (k % 2), fill, outline, alpha * (0.8 - k * 0.08));
+        // Leaves copies of itself behind, the frozen-app cursor smear. It fades out as the reveal comes up (the
+        // reveal's own drips tell the leak there; the copies would clutter the dark core between name and details).
+        {
+          const smear = 1 - this.vignetteLevel(now, reduced);
+          for (let k = 0; k < 8 && smear > 0; k++) {
+            const p = this.trail[Math.max(0, this.trail.length - 1 - k * 4)]!;
+            // The smear trails off to the side (not upward, where the reveal puts the tier's name).
+            drawSprite(ctx, spr, p.x - (k + 1) * 6, p.y + (k % 2), fill, outline, alpha * smear * (0.8 - k * 0.08));
+          }
         }
         visible = true;
         break;

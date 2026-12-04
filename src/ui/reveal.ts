@@ -12,7 +12,7 @@ import type { Scene } from '../render/scene';
 import { $, framesLabel, renderGlitchLine, replay, setText, sqSep } from './dom';
 import { LayerStack, createLayerBadge } from './layer-stack';
 import { revealLayout } from './reveal-layout';
-import { playTierIcon, tierIcon } from './tier-icons';
+import { tierIconSmall } from './tier-icons';
 import { playTierName } from './tier-name-fx';
 import { toCss, uiZoom } from './ui-scale';
 
@@ -397,11 +397,10 @@ export class Reveal {
     }
     const lit = PIPS_LIT[kind];
     wrap.hidden = false;
-    // The tier's rarity icon sits left of the ladder and acts out its bug once as the reveal opens.
-    const icon = tierIcon(kind);
+    // The tier's rarity icon sits left of the ladder: the hand-drawn 16 px cut, in scale with the pips (it doesn't animate).
+    const icon = tierIconSmall(kind);
     icon.classList.add('rv-icon');
     wrap.append(icon);
-    playTierIcon(icon);
     wrap.classList.toggle('is-womm', kind === 'womm');
     for (let i = 0; i < 7; i++) {
       const pip = document.createElement('i');

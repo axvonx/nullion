@@ -7,6 +7,10 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Works on my machine's name shows again** on its reveal: it had been placed off the top of the screen.
+- **Reveal polish:** on a desktop a long tier name shrinks a little to stay on one line (phones still wrap); Memory
+  leak's cursor smear fades out as the reveal comes up, keeping the middle clear; the rarity icon beside the pips
+  is the 16 px cut (it no longer animates there).
 - **End card on reload:** reloading a finished day (or run) shows its end card in place, without the fly-in,
   settle or end-of-day sound; those play only when you reach the end.
 
