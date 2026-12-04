@@ -107,55 +107,55 @@
   "about": "Java hash table and linked list Map implementation",
   "answer": "LinkedHashMap"
  },
- "Multimap\tmultimap": {
+ "multimap\tmultimap": {
   "title": "multimap",
   "verdict": "own",
   "about": "map container allowing duplicate keys",
-  "answer": "Multimap"
+  "answer": "multimap"
  },
- "Multiset\tmultiset": {
+ "multiset\tmultiset": {
   "title": "multiset",
   "verdict": "own",
   "about": "set generalization allowing repeated elements",
-  "answer": "Multiset"
+  "answer": "multiset"
  },
- "Variable-length array\tvariable-length-array": {
+ "variable-length array\tvariable-length-array": {
   "title": "variable-length-array",
   "verdict": "own",
   "about": "C99 array with non-constant size",
   "answer": "variable-length array"
  },
- "Ternary search tree\tternary-search-tree": {
+ "ternary search tree\tternary-search-tree": {
   "title": "ternary-search-tree",
   "verdict": "own",
   "about": "tree for storing strings by prefix",
   "answer": "ternary search tree"
  },
- "Ternary tree\tternary-tree": {
+ "ternary tree\tternary-tree": {
   "title": "ternary-tree",
   "verdict": "own",
   "about": "tree with at most three children per node",
   "answer": "ternary tree"
  },
- "Scene graph\tscenegraph": {
+ "scene graph\tscenegraph": {
   "title": "scenegraph",
   "verdict": "own",
   "about": "graph structure arranging a graphical scene",
   "answer": "scene graph"
  },
- "Binary decision diagram\tbinary-decision-diagram": {
+ "binary decision diagram\tbinary-decision-diagram": {
   "title": "binary-decision-diagram",
   "verdict": "own",
   "about": "data structure representing Boolean functions",
   "answer": "binary decision diagram"
  },
- "Sparse matrix\tsparse-matrix": {
+ "sparse matrix\tsparse-matrix": {
   "title": "sparse-matrix",
   "verdict": "own",
   "about": "matrix not storing every entry explicitly",
   "answer": "sparse matrix"
  },
- "Bitboard\tbitboard": {
+ "bitboard\tbitboard": {
   "title": "bitboard",
   "verdict": "own",
   "about": "bit-based board game state data structure",
@@ -167,7 +167,7 @@
   "about": "probabilistic hashing estimating set similarity",
   "answer": "MinHash"
  },
- "Routing table\trouting-table": {
+ "routing table\trouting-table": {
   "title": "routing-table",
   "verdict": "own",
   "about": "network routing table data",
@@ -257,7 +257,7 @@
   "about": "Java copy-on-write List implementation",
   "answer": "CopyOnWriteArrayList"
  },
- "Range tree\trange-tree": {
+ "range tree\trange-tree": {
   "title": "range-tree",
   "verdict": "own",
   "about": "tree for fast range queries",
@@ -269,7 +269,7 @@
   "about": "hash algorithm for detecting similarity",
   "answer": "SimHash"
  },
- "Leftist tree\tleftist-tree": {
+ "leftist tree\tleftist-tree": {
   "title": "leftist-tree",
   "verdict": "own",
   "about": "leftist heap-ordered tree data structure",

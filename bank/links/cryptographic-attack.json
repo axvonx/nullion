@@ -5,8 +5,6 @@
   "BREACH": "https://en.wikipedia.org/wiki/BREACH_(security_exploit)",
   "Banburismus": "https://en.wikipedia.org/wiki/Banburismus",
   "CRIME": "https://en.wikipedia.org/wiki/CRIME",
-  "Cache attack": "https://en.wikipedia.org/wiki/Side-channel_attack",
-  "Chosen-prefix collision attack": "https://en.wikipedia.org/wiki/Collision_attack",
   "Coppersmith's attack": "https://en.wikipedia.org/wiki/Coppersmith%27s_attack",
   "DROWN attack": "https://en.wikipedia.org/wiki/DROWN_attack",
   "Davies attack": "https://en.wikipedia.org/wiki/Davies_attack",
@@ -14,7 +12,6 @@
   "Fluhrer, Mantin and Shamir attack": "https://en.wikipedia.org/wiki/Fluhrer,_Mantin_and_Shamir_attack",
   "Hellman time-memory tradeoff": "https://en.wikipedia.org/wiki/Time/memory/data_tradeoff_attack",
   "Hertzbleed": "https://en.wikipedia.org/wiki/Hertzbleed",
-  "Index calculus": "https://en.wikipedia.org/wiki/Index_calculus_algorithm",
   "Kasiski examination": "https://en.wikipedia.org/wiki/Kasiski_examination",
   "Lucky Thirteen attack": "https://en.wikipedia.org/wiki/Lucky_Thirteen_attack",
   "Meltdown": "https://en.wikipedia.org/wiki/Meltdown_(security_vulnerability)",
@@ -23,11 +20,7 @@
   "Pollard's rho": "https://en.wikipedia.org/wiki/Pollard%27s_rho_algorithm",
   "Rowhammer": "https://en.wikipedia.org/wiki/Row_hammer",
   "Spectre": "https://en.wikipedia.org/wiki/Spectre_(security_vulnerability)",
-  "Time/memory/data tradeoff attack": "https://en.wikipedia.org/wiki/Time/memory/data_tradeoff_attack",
-  "Timing attack": "https://en.wikipedia.org/wiki/Timing_attack",
-  "Truncated differential cryptanalysis": "https://en.wikipedia.org/wiki/Truncated_differential_cryptanalysis",
   "Turingery": "https://en.wikipedia.org/wiki/Turingery",
-  "Unknown key-share attack": "https://en.wikipedia.org/wiki/Unknown_key-share_attack",
   "Wiener's attack": "https://en.wikipedia.org/wiki/Wiener%27s_attack",
   "XSL attack": "https://en.wikipedia.org/wiki/XSL_attack",
   "acoustic cryptanalysis": "https://en.wikipedia.org/wiki/Acoustic_cryptanalysis",
@@ -78,6 +71,13 @@
   "rubber-hose cryptanalysis": "https://en.wikipedia.org/wiki/Rubber-hose_cryptanalysis",
   "side-channel attack": "https://en.wikipedia.org/wiki/Side-channel_attack",
   "slide attack": "https://en.wikipedia.org/wiki/Slide_attack",
-  "small subgroup confinement attack": "https://en.wikipedia.org/wiki/Small_subgroup_confinement_attack"
+  "small subgroup confinement attack": "https://en.wikipedia.org/wiki/Small_subgroup_confinement_attack",
+  "timing attack": "https://en.wikipedia.org/wiki/Timing_attack",
+  "time/memory/data tradeoff attack": "https://en.wikipedia.org/wiki/Time/memory/data_tradeoff_attack",
+  "unknown key-share attack": "https://en.wikipedia.org/wiki/Unknown_key-share_attack",
+  "chosen-prefix collision attack": "https://en.wikipedia.org/wiki/Collision_attack",
+  "truncated differential cryptanalysis": "https://en.wikipedia.org/wiki/Truncated_differential_cryptanalysis",
+  "cache attack": "https://en.wikipedia.org/wiki/Side-channel_attack",
+  "index calculus": "https://en.wikipedia.org/wiki/Index_calculus_algorithm"
  }
 }

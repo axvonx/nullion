@@ -15,7 +15,7 @@
   "score": 2.6,
   "confidence": 0.6
  },
- "Timing attack": {
+ "timing attack": {
   "score": 3.26,
   "confidence": 0.6
  },
@@ -191,7 +191,7 @@
   "score": 1.29,
   "confidence": 0.72
  },
- "Truncated differential cryptanalysis": {
+ "truncated differential cryptanalysis": {
   "score": 0.56,
   "confidence": 0.73
  },
@@ -199,7 +199,7 @@
   "score": 1.14,
   "confidence": 0.73
  },
- "Cache attack": {
+ "cache attack": {
   "score": 1.71,
   "confidence": 0.61
  },
@@ -227,7 +227,7 @@
   "score": 1.41,
   "confidence": 0.69
  },
- "Index calculus": {
+ "index calculus": {
   "score": 1.1,
   "confidence": 0.75
  },
@@ -243,7 +243,7 @@
   "score": 0.82,
   "confidence": 0.72
  },
- "Electromagnetic analysis": {
+ "electromagnetic analysis": {
   "score": 1.21,
   "confidence": 0.76
  },
@@ -299,11 +299,11 @@
   "score": 0.73,
   "confidence": 0.74
  },
- "Time/memory/data tradeoff attack": {
+ "time/memory/data tradeoff attack": {
   "score": 1.3,
   "confidence": 0.69
  },
- "Unknown key-share attack": {
+ "unknown key-share attack": {
   "score": 0.63,
   "confidence": 0.7
  },
@@ -347,11 +347,11 @@
   "score": 0.89,
   "confidence": 0.56
  },
- "Chosen-prefix collision attack": {
+ "chosen-prefix collision attack": {
   "score": 1.1,
   "confidence": 0.73
  },
- "Invalid curve attack": {
+ "invalid curve attack": {
   "score": 1.02,
   "confidence": 0.76
  },
@@ -375,7 +375,7 @@
   "score": 0.84,
   "confidence": 0.74
  },
- "Common modulus attack": {
+ "common modulus attack": {
   "score": 1.28,
   "confidence": 0.74
  },
@@ -391,7 +391,7 @@
   "score": 0.5,
   "confidence": 0.76
  },
- "Yoyo attack": {
+ "yoyo attack": {
   "score": 0.41,
   "confidence": 0.82
  },
@@ -403,15 +403,15 @@
   "score": 0.37,
   "confidence": 0.81
  },
- "Sandwich attack": {
+ "sandwich attack": {
   "score": 1.41,
   "confidence": 0.63
  },
- "Second-preimage attack": {
+ "second-preimage attack": {
   "score": 1.71,
   "confidence": 0.58
  },
- "Baby-step giant-step": {
+ "baby-step giant-step": {
   "score": 1.45,
   "confidence": 0.66
  },
@@ -427,7 +427,7 @@
   "score": 0.28,
   "confidence": 0.86
  },
- "Triple handshake attack": {
+ "triple handshake attack": {
   "score": 1.31,
   "confidence": 0.52
  }

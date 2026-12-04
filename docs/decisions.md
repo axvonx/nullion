@@ -198,7 +198,8 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   - *Domain weighting:* `everyday-computing` is first-class (every day); the other four domains are regular. Wired
     the same day (`FIRST_CLASS` in `src/data/schedule.ts`).
   - *Answer-key casing:* lowercase except proper nouns and acronyms, for `(auto)` lines; confirmed lines go to the
-    owner as a sheet. Supersedes "consider" in the casing pin above.
+    owner as a sheet. Supersedes "consider" in the casing pin above. Tool: `scripts/bank/casing.py` (2026-12-04;
+    `docs/answer-bank.md`, "Casing"); five categories done, the rest of the bank not yet.
   - *Duplicates:* the 60 pairs `scripts/bank-dupes.py` flagged that day are distinct answers
     (`scripts/bank-dupes-known.txt`).
   - *Merges closed with no change:* Magma stays an alias on GOST 28147-89; stack overflow stays apart from

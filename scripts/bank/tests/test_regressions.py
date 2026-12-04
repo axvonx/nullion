@@ -34,6 +34,7 @@ HV = load("harvest", "scripts/harvest.py")
 PI = load("promote_inbox", "scripts/bank/promote-inbox.py")
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 TR = load("inbox_triage", "scripts/bank/inbox-triage.py")
+CS = load("casing", "scripts/bank/casing.py")
 RS = load("resource", "scripts/bank/resource.py")
 
 BANK = """# Name a test thing
@@ -676,6 +677,60 @@ class BankEdit(unittest.TestCase):
             self.assertEqual(json.loads(links.read_text())["answers"], {"Alpha": "a", "Echo": "e"})
             self.assertEqual(json.loads(search.read_text()), {"Alpha": "qa", "Echo": "qe"})
             self.assertEqual(need, ["Zeta"])  # new to the tiers: the caller runs the names stages
+
+    def test_a_rename_carries_everything_stored_under_the_old_name(self):
+        # 2026-12-04: only bank/links and bank/search followed a rename. The not-this-article and not-this-tag lists
+        # and the run's measurements are keyed by the exact name too: a recased answer got its namesake's article
+        # back, lost its recency lift and had every measurement paid for again, with nothing said.
+        with Sandbox() as sb, tempfile.TemporaryDirectory() as t:
+            arts, tags = pathlib.Path(t) / "not-this-article.json", pathlib.Path(t) / "not-this-tag.json"
+            arts.write_text(json.dumps({"other": {"Echo-ish": ["Kept"]}, "thing": {"Echo-ish": ["Echo_(nymph)"], "Swift": ["Swift_(bird)"]}}, indent=1, sort_keys=True) + "\n")
+            tags.write_text(json.dumps({"thing": {"Echo-ish": ["echo"], "echo-ish": ["echoes"]}}, indent=1, sort_keys=True) + "\n")
+            run = sb.root / "runs" / "thing"
+            run.mkdir()
+            (run / "recency.json").write_text(json.dumps({"measured": "2026-12-04", "rises": {"Echo-ish": {"how": "burst"}}}))
+            (run / "evidence-queries.json").write_text(json.dumps({"Alpha": [["alpha", None]], "Echo-ish": [["echo", None]]}, indent=1))
+            (run / "familiarity-jev.json").write_text(json.dumps({"echo-ish": {"score": 1.0}, "Echo-ish": {"score": 5.0}}))
+            (run / "tag-judge.json").write_text(json.dumps({"Echo-ish\techo": {"verdict": "namesake", "answer": "Echo-ish"}, "Swift\tswift": {"verdict": "own", "answer": "Swift"}}))
+            with mock.patch.object(BE, "DENY_LISTS", (arts, tags)):
+                BE.edit("thing", lambda b: b.rename("Echo-ish", "echo-ish"))
+            self.assertIn("- echo-ish (auto)", sb.bank.read_text())
+            self.assertEqual(json.loads(arts.read_text()), {"other": {"Echo-ish": ["Kept"]},  # another category's: untouched
+                                                            "thing": {"echo-ish": ["Echo_(nymph)"], "Swift": ["Swift_(bird)"]}})
+            self.assertEqual(json.loads(tags.read_text()), {"thing": {"echo-ish": ["echo", "echoes"]}})  # denials merge
+            self.assertEqual(json.loads((run / "recency.json").read_text())["rises"], {"echo-ish": {"how": "burst"}})
+            self.assertEqual(json.loads((run / "evidence-queries.json").read_text()), {"Alpha": [["alpha", None]], "echo-ish": [["echo", None]]})
+            self.assertTrue((run / "evidence-queries.json").read_text().startswith('{\n "Alpha"'))  # written as it was
+            self.assertEqual(json.loads((run / "familiarity-jev.json").read_text()), {"echo-ish": {"score": 5.0}})  # this answer's
+            self.assertEqual(json.loads((run / "tag-judge.json").read_text()),
+                             {"echo-ish\techo": {"verdict": "namesake", "answer": "echo-ish"}, "Swift\tswift": {"verdict": "own", "answer": "Swift"}})
+
+    def test_a_confirmed_line_changes_case_only_when_the_owner_ticked_it(self):
+        # 2026-12-04, the casing pass: a confirmed line had no way through the gate at all, so the one the owner
+        # ticked would have been a hand edit that left its link and query under the old name.
+        t, p = BANK.format(cid="thing"), pathlib.Path("thing.md")
+        recase = t.replace("- Alpha | alpha-alias", "- alpha | alpha-alias")
+        with self.assertRaisesRegex(BE.BankEditError, "confirmed line 'Alpha'"):
+            BE.check(t, recase, p)
+        BE.check(t, recase, p, recased={"Alpha": "alpha"})
+        BE.check(t, t.replace("- Flip", "- flip"), p, recased={"Flip": "flip"})  # a pick, ticked: same rule
+        for after, rec in ((t.replace("- Alpha | alpha-alias", "- Alfa | alpha-alias"), {"Alpha": "Alfa"}),  # not case alone
+                           (t.replace("- Alpha | alpha-alias", "- alpha"), {"Alpha": "alpha"}),  # lost its alias
+                           (recase.replace("- alpha | alpha-alias\n", "").replace("## Heisenbug", "## Heisenbug\n- alpha | alpha-alias"),
+                            {"Alpha": "alpha"}),  # moved tier
+                           (t.replace("- Swift (auto)", "- swift (auto)"), {"Swift": "swift"})):  # not a confirmed line
+            with self.assertRaises(BE.BankEditError, msg=str(rec)):
+                BE.check(t, after, p, recased=rec)
+        b = BE.Bank(p, t)
+        for old, new in (("Alpha", "Alfa"), ("Swift", "swift"), ("Alpha", "Alpha")):
+            with self.assertRaises(BE.BankEditError, msg=old):
+                b.rename(old, new, owner_recase=True)
+        with Sandbox() as sb:
+            links = sb.root / "bank/links/thing.json"
+            links.write_text(json.dumps({"prompt": "u", "answers": {"Alpha": "a"}}))
+            BE.edit("thing", lambda b: b.rename("Alpha", "alpha", owner_recase=True))
+            self.assertIn("- alpha | alpha-alias\n", sb.bank.read_text())
+            self.assertEqual(json.loads(links.read_text())["answers"], {"alpha": "a"})
 
     def test_lock_passes_to_child_processes_and_refuses_nesting(self):  # stages run bank writers under the lock
         import subprocess
@@ -1451,3 +1506,59 @@ class Recency(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main()
 
+
+class Casing(unittest.TestCase):
+    """casing.py (2026-12-04): Sonnet proposes case-only renames; a rename goes ahead unseen only when the answer's
+    Wikipedia title and Opus have nothing against it. The trial's proposer lowered named designs made of ordinary
+    words (Warren Abstract Machine, Attachment Unit Interface)."""
+
+    def test_a_capital_the_article_keeps_is_flagged_and_the_first_letter_proves_nothing(self):
+        titles = {"Warren Abstract Machine": "Warren Abstract Machine", "Warren abstract machine": "Warren Abstract Machine",
+                  "Skip List": "Skip list", "Skip list": "Skip list", "Mozart": "Wolfgang Amadeus Mozart",
+                  "Phone Connector": "Phone connector (audio)", "Sorted array": "Sorted array"}
+        w = lambda old, new: CS.wikipedia_title(old, new, titles.get)  # noqa: E731
+        self.assertEqual(w("Warren Abstract Machine", "Warren abstract machine"), "Warren Abstract Machine")
+        self.assertIsNone(w("Skip List", "skip list"))  # the redirect lands on the same name, in sentence case
+        self.assertIsNone(w("Phone Connector", "phone connector"))  # a disambiguator is not part of the name
+        self.assertIsNone(w("Sorted array", "sorted array"))  # only the first letter: every title has that capital
+        self.assertIsNone(w("Mozart Machine", "Mozart machine"))  # no article
+        self.assertIsNone(CS.wikipedia_title("Mozart X", "mozart x", lambda t: "Wolfgang Amadeus Mozart"))  # another topic
+        row = {"old": "Maintainability Index", "new": "maintainability index", "wikipedia": None, "opus": "Maintainability Index"}
+        self.assertEqual(CS.flags(row), ["Opus keeps it as it is"])
+        self.assertEqual(CS.flags({**row, "opus": "maintainability index"}), [])
+        self.assertEqual(CS.flags({**row, "opus": "maintainability index", "held": "a named metric"}), ["a named metric"])
+
+    def test_a_reply_that_changes_more_than_letter_case_is_refused(self):
+        names = ["Skip List", "Bloom filter"]
+        self.assertEqual(CS.changes(names, {"names": [{"n": 0, "to": "skip list"}]}, False), {"Skip List": "skip list"})
+        for bad in ({"names": [{"n": 0, "to": "skiplist"}]}, {"names": [{"n": 0, "to": "skip lists"}]},
+                    {"names": [{"n": 2, "to": "x"}]}, {"changes": []}):
+            with self.assertRaises(ValueError, msg=str(bad)):
+                CS.changes(names, bad, False)
+        with self.assertRaisesRegex(ValueError, "missing"):  # the second reader must answer for every name
+            CS.changes(names, {"names": [{"n": 0, "to": "skip list"}]}, True)
+
+    def test_apply_renames_only_what_nobody_objected_to_or_the_owner_ticked(self):
+        with Sandbox() as sb:
+            row = lambda old, new, auto, **kw: {"old": old, "new": new, "auto": auto, "flags": [], **kw}  # noqa: E731
+            props = {"thing": {"prompt": "Name a test thing", "read": 5, "rows": [
+                row("Swift", "swift", True), row("Plain", "plain", True, flags=["Opus keeps it as it is"]),
+                row("Echo-ish", "echo-ish", True, flags=["a reader objected"]), row("Alpha", "alpha", False),
+                row("Flip", "flip", False), row("Gone", "gone", True)]}}
+            sheet = ("- [x] `thing` · Echo-ish → **echo-ish**\n  - why not: a reader objected\n"
+                     "- [ ] `thing` · Plain → **plain**\n- [x] `thing` · Alpha → **alpha** · confirmed line\n"
+                     "- [ ] `thing` · Flip → **flip** · confirmed line\n")
+            with mock.patch.object(CS, "REPO", sb.root):
+                done, stale = CS.apply(props, CS.ticks(sheet, props))
+            text = sb.bank.read_text()
+            for line in ("- swift (auto)", "- echo-ish (auto)", "- alpha | alpha-alias\n",  # unflagged; ticked; ticked confirmed
+                         "- Plain (auto)", "- Flip\n"):  # flagged and unticked; a pick, unticked
+                self.assertIn(line, text)
+            self.assertIn("  note: a note line stays with its entry", text)
+            self.assertEqual(sorted(r["old"] for r in done["thing"]), ["Alpha", "Echo-ish", "Swift"])
+            self.assertEqual(stale, ["thing: Gone is no longer a tiered answer"])  # said, and the exit code is 1
+            self.assertEqual(sorted(r["old"] for r in props["thing"]["rows"]), ["Flip", "Gone", "Plain"])  # still open
+        with self.assertRaisesRegex(SystemExit, "not an open proposal"):  # a tick is never dropped or misread
+            CS.ticks("- [x] `thing` · Nope → **nope**\n", props)
+        with self.assertRaisesRegex(SystemExit, "cannot read"):
+            CS.ticks("- [x] Nope → **nope**\n", props)

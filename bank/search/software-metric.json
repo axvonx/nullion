@@ -7,7 +7,6 @@
  "defect density": "defect density software quality metric",
  "story points": "story points agile estimation metric",
  "DORA metrics": "DORA metrics DevOps software delivery performance",
- "Velocity": "velocity agile software development metric",
  "Branch coverage": "branch coverage software testing metric",
  "MTTR": "MTTR mean time to repair software metric",
  "Deployment frequency": "deployment frequency DORA metric",
@@ -16,7 +15,6 @@
  "code churn": "code churn software metric",
  "mean time between failures": "mean time between failures MTBF reliability metric",
  "availability": "availability software reliability metric uptime",
- "Throughput": "throughput software performance metric",
  "NOM": "NOM number of methods software metric",
  "Fan-in": "fan-in software design metric",
  "CBO": "CBO coupling between objects software metric",
@@ -77,5 +75,7 @@
  "Feature Points": "Feature Points software size metric",
  "Henry-Kafura information flow": "Henry-Kafura information flow complexity metric",
  "Halstead volume": "Halstead volume software metric",
- "DSQI": "DSQI design structure quality index software metric"
+ "DSQI": "DSQI design structure quality index software metric",
+ "velocity": "velocity agile software development metric",
+ "throughput": "throughput software performance metric"
 }

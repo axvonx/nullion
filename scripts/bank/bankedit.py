@@ -11,8 +11,9 @@ Every script that rewrites a bank file goes through `write()`, which, under the 
      - no name or alias appears twice in the category (case-insensitive, tiers and Inbox: the game's loader rule);
      - only tier sections and the Inbox, in tier order;
   3. writes the file, then keeps the per-answer files in step: a tiered answer that is gone leaves bank/links and
-     bank/search, a renamed one keeps its link and query under its new name (`renames`), and the answers that are new
-     to the tiers are returned: the caller must run the names stages for them (pipeline NAME_STAGES, or
+     bank/search, a renamed one keeps its link and query under its new name (`renames`) and everything else stored
+     under its old one (`carry_renames`: the not-this-article and not-this-tag lists, the run's measurements), and
+     the answers that are new to the tiers are returned: the caller must run the names stages for them (pipeline NAME_STAGES, or
      inbox-triage.py --names-only), because a query or link cannot be invented here.
 
 `Bank` parses a file into sections of entries and offers the edits the pipeline makes (move to the Inbox, promote,
@@ -34,6 +35,10 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 RUNS = HERE / "runs"  # the lock file pipeline.global_lock("bank") uses: one lock for every bank writer
 _held = threading.local()
+# What else is stored under an answer's exact name (2026-12-04: a rename used to orphan all of it, silently: a
+# namesake's article or tag counted again, a recency lift was lost, and every measurement was paid for again).
+DENY_LISTS = (HERE / "not-this-article.json", HERE / "not-this-tag.json")  # category -> answer -> titles or tags
+RUN_BY_NAME = ("evidence-queries.json", "familiarity-jev.json", "familiarity-haiku.json", "link-judge.json")  # answer -> ...
 
 TIERS = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak", "Race condition", "Heisenbug",
          "Bit Flip"]
@@ -81,6 +86,7 @@ class Bank:
         self.head: list[str] = []  # title, id line, accepts: everything before the first section
         self.sections: dict[str, list[Entry]] = {}
         self.renames: dict[str, str] = {}  # old tiered name -> new, for write()
+        self.recased: dict[str, str] = {}  # confirmed lines the owner ticked for a change of letter case, for write()
         self.placeholders: set[str] = set()  # sections that were empty as read (a draft's ## Works on my machine): kept
         self.leads: dict[str, list[str]] = {}  # comment lines between a section heading and its first entry
         sec, prev = None, ""
@@ -170,10 +176,16 @@ class Bank:
         self.sections[s].remove(e)
         return e
 
-    def rename(self, old: str, new: str, keep_old_as_alias: bool = True) -> None:
-        """A new first name for an (auto) or Inbox line; the old one stays as an alias by default."""
+    def rename(self, old: str, new: str, keep_old_as_alias: bool = True, owner_recase: bool = False) -> None:
+        """A new first name for an (auto) or Inbox line; the old one stays as an alias by default. `owner_recase`: the
+        owner ticked this confirmed line or pick for a change of letter case and nothing else (casing.py's sheet)."""
         s, e = self.find(old)
-        if s != "Inbox" and (not e.auto or s in OWNER):
+        if owner_recase:
+            if s == "Inbox" or e.auto or norm(old) != norm(new) or old == new:
+                raise BankEditError(f"{self.path.name}: owner_recase is for a confirmed line whose letter case alone "
+                                    f"changes, not {old!r} -> {new!r} ({s}{', auto' if e.auto else ''})")
+            self.recased[old] = new
+        elif s != "Inbox" and (not e.auto or s in OWNER):
             raise BankEditError(f"{self.path.name}: {old!r} is a confirmed or owner line; scripts never rename those")
         rest = [n for n in e.names[1:] if norm(n) != norm(new)]
         e.names = [new, *([old] if keep_old_as_alias and norm(old) != norm(new) else []), *rest]
@@ -256,7 +268,7 @@ def split(body: str) -> list[str]:
 
 
 def check(before: str, after: str, path: pathlib.Path, owner: bool = False, approved: frozenset[str] = frozenset(),
-          released: frozenset[str] = frozenset()) -> None:
+          released: frozenset[str] = frozenset(), recased: dict[str, str] | None = None) -> None:
     """The invariants write() enforces (raises BankEditError). Exposed for tests and dry runs.
 
     Every confirmed line (tier line without " (auto)"; the owner's picks are confirmed lines) keeps its names, in
@@ -266,8 +278,15 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
     nothing more: a confirmed line elsewhere is still held to the rule. `approved`: confirmed answers (by name, never
     a pick) the owner ticked for exactly this edit (a merge sheet): those may be merged away or lose an alias.
     `released`: the pipeline's own preliminary picks of a draft being restarted (pipeline --restart), which may be
-    deleted; only with owner=True and only lines in the Bit Flip or Works on my machine sections."""
+    deleted; only with owner=True and only lines in the Bit Flip or Works on my machine sections.
+    `recased`: confirmed lines or picks (old first name -> new) the owner ticked for a change of letter case: the
+    first name may change in case and in nothing else; every other rule still holds for the line."""
     b, a = Bank(path, before), Bank(path, after)
+    recased = recased or {}
+    known = {e.name for _, e in b.tiered() if not e.auto}
+    bad = sorted(o for o, n in recased.items() if o not in known or o == n or norm(o) != norm(n))
+    if bad:
+        raise BankEditError(f"{path.name}: recased names {bad} are not confirmed lines changing in letter case only")
     if [l for l in b.head if l.strip()] != [l for l in a.head if l.strip()]:
         raise BankEditError(f"{path.name}: the title, id line or accepts changed")
     order = list(a.sections)
@@ -300,11 +319,12 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
             continue
         if e.auto:
             continue
-        got = after_by_name.get(e.name)
+        was = [recased.get(e.name, e.name), *e.names[1:]]
+        got = after_by_name.get(was[0])
         if got is None:
             raise BankEditError(f"{path.name}: confirmed line {e.name!r} ({s}) is gone: scripts never move or delete one")
         s2, e2 = got
-        if e2.names[:len(e.names)] != e.names or e2.notes != e.notes:
+        if e2.names[:len(was)] != was or e2.notes != e.notes:
             raise BankEditError(f"{path.name}: confirmed line {e.name!r} changed beyond appended aliases "
                                 f"({e.names} -> {e2.names}; notes {e.notes} -> {e2.notes})")
         if (s2 != s or e2.auto) and not (owner and (s in OWNER or s2 in OWNER)):
@@ -312,7 +332,7 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
                                 f"only an owner-asked edit moves a line into or out of the picks")
     if not owner:
         for s in OWNER:
-            if [e.name for e in b.sections.get(s, [])] != [e.name for e in a.sections.get(s, [])]:
+            if [recased.get(e.name, e.name) for e in b.sections.get(s, [])] != [e.name for e in a.sections.get(s, [])]:
                 raise BankEditError(f"{path.name}: the owner's {s} picks changed (an owner-asked edit passes owner=True)")
     for s in OWNER:
         if any(e.auto for e in a.sections.get(s, [])):
@@ -338,6 +358,77 @@ def bank_file(cid: str) -> pathlib.Path:
 def _dump(path: pathlib.Path, obj, like: str) -> None:
     """Write JSON in the style the file already has (bank/links escapes non-ASCII, bank/search does not)."""
     path.write_text(json.dumps(obj, indent=1, ensure_ascii="\\u" in like) + "\n")
+
+
+def _style(raw: str) -> dict:
+    """json.dumps arguments that write a file the way it already is (indent, escaping)."""
+    m = re.match(r"[{\[]\n( *)\S", raw)
+    return {"indent": len(m.group(1)) if m else None, "ensure_ascii": "\\u" in raw}
+
+
+def carry_renames(cid: str, renames: dict[str, str]) -> dict[pathlib.Path, str]:
+    """The new text of every file, besides bank/links and bank/search, that stores something under a renamed answer's
+    old name: the not-this-article and not-this-tag lists (a rename must not let a namesake's article or tag count
+    again), and the run's per-answer measurements (recency rises, evidence queries, familiarity, the link and tag
+    judges' verdicts). The old name's entry moves to the new name; where the new name already has one, a list of
+    denials is merged and a measurement is replaced (the old name's was made for this answer). Writes nothing."""
+    out: dict[pathlib.Path, str] = {}
+    if not renames:
+        return out
+
+    def moved(tbl: dict, key, merge: bool = False) -> dict:
+        new: dict = {}
+        for k, v in tbl.items():
+            k2 = key(k)
+            if k2 != k and merge and k2 in tbl:
+                v = sorted({*tbl[k2], *v})
+            if k2 == k and k in new:  # the renamed entry came first and took this name
+                continue
+            new[k2] = v
+        return new
+
+    def put(f: pathlib.Path, raw: str, d, **kw) -> None:
+        text = json.dumps(d, **{**_style(raw), **kw}) + "\n"
+        if text != raw:
+            out[f] = text
+
+    for f in DENY_LISTS:
+        if f.exists():
+            raw = f.read_text()
+            d = json.loads(raw)
+            if any(o in d.get(cid, {}) for o in renames):
+                d[cid] = moved(d[cid], lambda k: renames.get(k, k), merge=True)
+                put(f, raw, d, sort_keys=True)  # link-judge.py writes both sorted
+    run = RUNS / cid
+    for name in RUN_BY_NAME:
+        f = run / name
+        if f.exists():
+            raw = f.read_text()
+            d = json.loads(raw)
+            if any(o in d for o in renames):
+                put(f, raw, moved(d, lambda k: renames.get(k, k)))
+    f = run / "recency.json"
+    if f.exists():
+        raw = f.read_text()
+        d = json.loads(raw)
+        if any(o in d.get("rises", {}) for o in renames):
+            d["rises"] = moved(d["rises"], lambda k: renames.get(k, k))
+            put(f, raw, d)
+    f = run / "tag-judge.json"  # "<answer>\t<tag>" -> verdict, which repeats the answer
+    if f.exists():
+        raw = f.read_text()
+        d = json.loads(raw)
+
+        def key(k: str) -> str:
+            n, tab, tag = k.partition("\t")
+            return renames.get(n, n) + tab + tag
+        if any(key(k) != k for k in d):
+            d = moved(d, key)
+            for v in d.values():
+                if isinstance(v, dict) and v.get("answer") in renames:
+                    v["answer"] = renames[v["answer"]]
+            put(f, raw, d)
+    return out
 
 
 def reindex() -> None:
@@ -395,7 +486,7 @@ def bank_lock():
 
 def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str] | None = None,
           owner: bool = False, index: bool = True, held: bool = False, approved: frozenset[str] = frozenset(),
-          released: frozenset[str] = frozenset()) -> list[str]:
+          released: frozenset[str] = frozenset(), recased: dict[str, str] | None = None) -> list[str]:
     """Check and write one bank file edit, then keep bank/links and bank/search keyed to its tiers. `before` is the
     text the edit was made from (a different file on disk is a stale edit). Returns the tiered answers new to the
     file: they need the names stages. `held`: the caller already holds the bank lock in this thread (checked)."""
@@ -405,14 +496,17 @@ def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str
     with (contextlib.nullcontext() if held else bank_lock()):
         if path.read_text() != before:
             raise BankEditError(f"{path.name}: the file changed since it was read: redo the edit on the new file")
-        check(before, after, path, owner, approved, released)
+        check(before, after, path, owner, approved, released, recased)
         old = {e.name for _, e in Bank(path, before).tiered()}
         new = {e.name for _, e in Bank(path, after).tiered()}
         for o, n in renames.items():
             if o not in old or n not in new:
                 raise BankEditError(f"{path.name}: rename {o!r} -> {n!r} does not match the edit")
-        path.write_text(after)
         cid = path.stem
+        carried = carry_renames(cid, renames)  # read and worked out before anything is written
+        path.write_text(after)
+        for f, text in carried.items():
+            f.write_text(text)
         for sub in ("links", "search"):
             f = REPO / "bank" / sub / f"{cid}.json"
             if not f.exists():
@@ -439,4 +533,4 @@ def edit(cid: str, fn, *, owner: bool = False, index: bool = True) -> tuple[obje
     after = bank.render()
     if after == bank.text:
         return result, []
-    return result, write(path, bank.text, after, renames=bank.renames, owner=owner, index=index)
+    return result, write(path, bank.text, after, renames=bank.renames, owner=owner, index=index, recased=bank.recased)

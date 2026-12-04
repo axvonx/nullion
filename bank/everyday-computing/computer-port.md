@@ -18,7 +18,7 @@ id: computer-port · domain: everyday-computing · status: approved
 
 ## Null pointer exception
 - DVI | Digital Visual Interface | dvi connector | DVI-D | DVI-I (auto)
-- Phone connector | Phone connector (audio) | headphone jack | audio jack | 3.5 mm jack | TRS jack (auto)
+- phone connector | Phone connector (audio) | headphone jack | audio jack | 3.5 mm jack | TRS jack (auto)
 - eSATA | External SATA | eSATA port | ext SATA (auto)
 - RJ-11 | 6P4C (auto)
 - Mini-USB (auto)
@@ -30,12 +30,12 @@ id: computer-port · domain: everyday-computing · status: approved
 - S-Video | Super-Video (auto)
 - SATA | Serial ATA | SATA port | SATA connector (auto)
 - FireWire | firewire port | IEEE 1394 | FireWire 400 | i.LINK (auto)
-- Modular connector | 8P8C | RJ-45 | 8P8C modular (auto)
+- modular connector | 8P8C | RJ-45 | 8P8C modular (auto)
 - Micro HDMI (auto)
 - USB Type-B | USB-B (auto)
 - Mini-DIN connector | Mini-DIN (auto)
 - Molex connector | Molex | Molex 4-pin | Molex power (auto)
-- Coaxial power connector | barrel connector | Barrel jack | DC barrel jack | power jack (auto)
+- coaxial power connector | barrel connector | Barrel jack | DC barrel jack | power jack (auto)
 - DB-25 | 25-pin D-sub (auto)
 
 ## Memory leak
@@ -43,7 +43,7 @@ id: computer-port · domain: everyday-computing · status: approved
 - Schuko | CEE 7/4 (auto)
 - SCART | Peritel | EuroAV | EUROCONNECTOR | SCART plug (auto)
 - D-subminiature | D-subminiature military | D-subminiature (professional audio) (auto)
-- Registered jack (auto)
+- registered jack (auto)
 - XLR | XLR connector | XLR3 | Cannon connector | XLR plug (auto)
 - 12VHPWR (auto)
 
@@ -52,7 +52,7 @@ id: computer-port · domain: everyday-computing · status: approved
 - U.2 | SFF-8639 (auto)
 - N connector | Type N connector (auto)
 - JST connector | JST | Japan Solderless Terminal (auto)
-- Banana connector | Banana plug (auto)
+- banana connector | Banana plug (auto)
 - TOSLINK | Toshiba Link | optical audio | S/PDIF optical (auto)
 - F connector | F-type connector (auto)
 - SMA connector | SubMiniature version A (auto)
@@ -62,7 +62,7 @@ id: computer-port · domain: everyday-computing · status: approved
 ## Heisenbug
 - DB13W3 (auto)
 - SATA Express | SATAe (auto)
-- Very-high-density cable interconnect | VHDCI (auto)
+- very-high-density cable interconnect | VHDCI (auto)
 - MCX connector | MCX (auto)
 - MMCX connector | Micro-Miniature Coaxial (auto)
 - SHV connector | Safe High Voltage (auto)
@@ -99,7 +99,7 @@ id: computer-port · domain: everyday-computing · status: approved
 - Attachment Unit Interface | Apple Attachment Unit Interface (auto)
 - IEC C13 | IEC 60320 C13 | C13 socket | kettle lead socket (auto)
 - SCSI connector (auto)
-- Data link connector | DLC | OBD-II port (auto)
+- data link connector | DLC | OBD-II port (auto)
 - Mini-TOSLINK (auto)
 - RJ-12 | 6P6C (auto)
 - Centronics (auto)
@@ -111,9 +111,9 @@ id: computer-port · domain: everyday-computing · status: approved
 - TNC connector | Threaded Neill-Concelman (auto)
 - SMB connector | SubMiniature B (auto)
 - Speakon connector | Speakon (auto)
-- Micro ribbon connector (auto)
+- micro ribbon connector (auto)
 - Mobile High-Definition Link | MHL (auto)
-- Edge connector | Card edge connector (auto)
+- edge connector | Card edge connector (auto)
 - DIN-5 | DIN 41524 | MIDI connector (auto)
 - Mini SAS (auto)
 - IEC C14 | IEC 60320 C14 (auto)
@@ -127,7 +127,7 @@ id: computer-port · domain: everyday-computing · status: approved
 - Apple 30-pin dock connector (auto)
 
 ## Bit Flip
-- Concentric twinax connector
+- concentric twinax connector
 
 ## Inbox
 - 2.5 mm TRS (suggested: race)

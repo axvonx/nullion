@@ -107,7 +107,7 @@
   "score": 2.34,
   "confidence": 0.59
  },
- "Matrix": {
+ "matrix": {
   "score": 3.27,
   "confidence": 0.29
  },
@@ -715,31 +715,31 @@
   "score": 0.62,
   "confidence": 0.7
  },
- "Search tree": {
+ "search tree": {
   "score": 3.87,
   "confidence": 0.3
  },
- "Sorted array": {
+ "sorted array": {
   "score": 2.55,
   "confidence": 0.5
  },
- "Sparse matrix": {
+ "sparse matrix": {
   "score": 1.81,
   "confidence": 0.58
  },
- "K-ary tree": {
+ "k-ary tree": {
   "score": 1.73,
   "confidence": 0.6
  },
- "Parse tree": {
+ "parse tree": {
   "score": 2.1,
   "confidence": 0.65
  },
- "Expression tree": {
+ "expression tree": {
   "score": 1.79,
   "confidence": 0.66
  },
- "Self-balancing binary search tree": {
+ "self-balancing binary search tree": {
   "score": 2.54,
   "confidence": 0.5
  },
@@ -747,35 +747,35 @@
   "score": 0.51,
   "confidence": 0.76
  },
- "Left-leaning red–black tree": {
+ "left-leaning red–black tree": {
   "score": 0.85,
   "confidence": 0.76
  },
- "Linked data structure": {
+ "linked data structure": {
   "score": 2.58,
   "confidence": 0.4
  },
- "Multimap": {
+ "multimap": {
   "score": 1.64,
   "confidence": 0.63
  },
- "Multiset": {
+ "multiset": {
   "score": 1.91,
   "confidence": 0.68
  },
- "Parallel array": {
+ "parallel array": {
   "score": 1.35,
   "confidence": 0.74
  },
- "Variable-length array": {
+ "variable-length array": {
   "score": 1.4,
   "confidence": 0.64
  },
- "Association list": {
+ "association list": {
   "score": 1.47,
   "confidence": 0.71
  },
- "Difference list": {
+ "difference list": {
   "score": 0.46,
   "confidence": 0.78
  },
@@ -783,19 +783,19 @@
   "score": 1.53,
   "confidence": 0.63
  },
- "Generalized suffix tree": {
+ "generalized suffix tree": {
   "score": 0.58,
   "confidence": 0.72
  },
- "Ternary search tree": {
+ "ternary search tree": {
   "score": 0.89,
   "confidence": 0.8
  },
- "Ternary tree": {
+ "ternary tree": {
   "score": 1.4,
   "confidence": 0.72
  },
- "Range tree": {
+ "range tree": {
   "score": 0.88,
   "confidence": 0.78
  },
@@ -803,23 +803,23 @@
   "score": 0.8,
   "confidence": 0.74
  },
- "Bounding volume hierarchy": {
+ "bounding volume hierarchy": {
   "score": 0.93,
   "confidence": 0.78
  },
- "Binary space partitioning tree": {
+ "binary space partitioning tree": {
   "score": 1.12,
   "confidence": 0.78
  },
- "Game tree": {
+ "game tree": {
   "score": 1.58,
   "confidence": 0.66
  },
- "Scene graph": {
+ "scene graph": {
   "score": 1.52,
   "confidence": 0.65
  },
- "Binary decision diagram": {
+ "binary decision diagram": {
   "score": 0.63,
   "confidence": 0.74
  },
@@ -827,39 +827,39 @@
   "score": 1.97,
   "confidence": 0.48
  },
- "Hopscotch hashing": {
+ "hopscotch hashing": {
   "score": 0.42,
   "confidence": 0.8
  },
- "Linear hashing": {
+ "linear hashing": {
   "score": 1.29,
   "confidence": 0.68
  },
- "Double-ended priority queue": {
+ "double-ended priority queue": {
   "score": 0.87,
   "confidence": 0.76
  },
- "Finger search tree": {
+ "finger search tree": {
   "score": 0.43,
   "confidence": 0.8
  },
- "Edge list": {
+ "edge list": {
   "score": 2.06,
   "confidence": 0.68
  },
- "Incidence matrix": {
+ "incidence matrix": {
   "score": 1.16,
   "confidence": 0.72
  },
- "Extendible hashing": {
+ "extendible hashing": {
   "score": 1.13,
   "confidence": 0.7
  },
- "Addressable heap": {
+ "addressable heap": {
   "score": 1.41,
   "confidence": 0.53
  },
- "Mergeable heap": {
+ "mergeable heap": {
   "score": 0.9,
   "confidence": 0.76
  },
@@ -867,7 +867,7 @@
   "score": 0.99,
   "confidence": 0.75
  },
- "Doubly connected edge list": {
+ "doubly connected edge list": {
   "score": 0.27,
   "confidence": 0.87
  },
@@ -875,27 +875,27 @@
   "score": 0.97,
   "confidence": 0.72
  },
- "Randomized binary search tree": {
+ "randomized binary search tree": {
   "score": 0.92,
   "confidence": 0.8
  },
- "Threaded binary tree": {
+ "threaded binary tree": {
   "score": 0.73,
   "confidence": 0.77
  },
- "Weight-balanced tree": {
+ "weight-balanced tree": {
   "score": 1.14,
   "confidence": 0.74
  },
- "Weak heap": {
+ "weak heap": {
   "score": 0.35,
   "confidence": 0.83
  },
- "Ternary heap": {
+ "ternary heap": {
   "score": 0.65,
   "confidence": 0.74
  },
- "Compressed suffix array": {
+ "compressed suffix array": {
   "score": 0.4,
   "confidence": 0.8
  },
@@ -907,11 +907,11 @@
   "score": 0.31,
   "confidence": 0.86
  },
- "Spaghetti stack": {
+ "spaghetti stack": {
   "score": 0.59,
   "confidence": 0.71
  },
- "Rose tree": {
+ "rose tree": {
   "score": 0.7,
   "confidence": 0.76
  },
@@ -927,19 +927,19 @@
   "score": 0.74,
   "confidence": 0.66
  },
- "Metric tree": {
+ "metric tree": {
   "score": 0.6,
   "confidence": 0.71
  },
- "Bounding interval hierarchy": {
+ "bounding interval hierarchy": {
   "score": 0.52,
   "confidence": 0.76
  },
- "Multigraph": {
+ "multigraph": {
   "score": 1.24,
   "confidence": 0.68
  },
- "Hypergraph": {
+ "hypergraph": {
   "score": 0.57,
   "confidence": 0.71
  },
@@ -947,11 +947,11 @@
   "score": 0.85,
   "confidence": 0.69
  },
- "Ball tree": {
+ "ball tree": {
   "score": 0.87,
   "confidence": 0.76
  },
- "Priority search tree": {
+ "priority search tree": {
   "score": 0.52,
   "confidence": 0.74
  },
@@ -959,11 +959,11 @@
   "score": 0.35,
   "confidence": 0.83
  },
- "Algebraic decision diagram": {
+ "algebraic decision diagram": {
   "score": 0.23,
   "confidence": 0.9
  },
- "Pagoda": {
+ "pagoda": {
   "score": 0.32,
   "confidence": 0.85
  },
@@ -971,15 +971,15 @@
   "score": 0.86,
   "confidence": 0.55
  },
- "Bitboard": {
+ "bitboard": {
   "score": 0.74,
   "confidence": 0.78
  },
- "Dope vector": {
+ "dope vector": {
   "score": 0.57,
   "confidence": 0.74
  },
- "Hashed array tree": {
+ "hashed array tree": {
   "score": 0.55,
   "confidence": 0.74
  },
@@ -987,7 +987,7 @@
   "score": 0.27,
   "confidence": 0.87
  },
- "Self-organizing list": {
+ "self-organizing list": {
   "score": 1.12,
   "confidence": 0.76
  },
@@ -1007,11 +1007,11 @@
   "score": 0.43,
   "confidence": 0.8
  },
- "Zip tree": {
+ "zip tree": {
   "score": 0.43,
   "confidence": 0.8
  },
- "Dancing tree": {
+ "dancing tree": {
   "score": 0.88,
   "confidence": 0.55
  },
@@ -1031,23 +1031,23 @@
   "score": 0.15,
   "confidence": 0.94
  },
- "Exponential search tree": {
+ "exponential search tree": {
   "score": 0.45,
   "confidence": 0.78
  },
- "Implicit k-d tree": {
+ "implicit k-d tree": {
   "score": 0.4,
   "confidence": 0.82
  },
- "Relaxed k-d tree": {
+ "relaxed k-d tree": {
   "score": 0.23,
   "confidence": 0.9
  },
- "Adaptive k-d tree": {
+ "adaptive k-d tree": {
   "score": 0.48,
   "confidence": 0.76
  },
- "Linear octree": {
+ "linear octree": {
   "score": 0.61,
   "confidence": 0.7
  },
@@ -1055,7 +1055,7 @@
   "score": 0.39,
   "confidence": 0.82
  },
- "Cover tree": {
+ "cover tree": {
   "score": 0.41,
   "confidence": 0.8
  },
@@ -1071,11 +1071,11 @@
   "score": 0.25,
   "confidence": 0.88
  },
- "Hash trie": {
+ "hash trie": {
   "score": 0.8,
   "confidence": 0.74
  },
- "Prefix hash tree": {
+ "prefix hash tree": {
   "score": 0.73,
   "confidence": 0.64
  },
@@ -1083,15 +1083,15 @@
   "score": 0.44,
   "confidence": 0.78
  },
- "Graph-structured stack": {
+ "graph-structured stack": {
   "score": 0.39,
   "confidence": 0.84
  },
- "Zero-suppressed decision diagram": {
+ "zero-suppressed decision diagram": {
   "score": 0.2,
   "confidence": 0.91
  },
- "And-inverter graph": {
+ "and-inverter graph": {
   "score": 0.21,
   "confidence": 0.9
  },
@@ -1099,15 +1099,15 @@
   "score": 0.49,
   "confidence": 0.77
  },
- "Winged edge": {
+ "winged edge": {
   "score": 0.56,
   "confidence": 0.74
  },
- "Quad-edge": {
+ "quad-edge": {
   "score": 0.38,
   "confidence": 0.82
  },
- "E-graph": {
+ "e-graph": {
   "score": 0.52,
   "confidence": 0.74
  },
@@ -1115,15 +1115,15 @@
   "score": 1.33,
   "confidence": 0.62
  },
- "Dancing links": {
+ "dancing links": {
   "score": 0.48,
   "confidence": 0.78
  },
- "Count sketch": {
+ "count sketch": {
   "score": 0.7,
   "confidence": 0.73
  },
- "Counting Bloom filter": {
+ "counting Bloom filter": {
   "score": 0.87,
   "confidence": 0.77
  },
@@ -1135,15 +1135,15 @@
   "score": 0.55,
   "confidence": 0.74
  },
- "Beap": {
+ "beap": {
   "score": 0.27,
   "confidence": 0.88
  },
- "Cardinal tree": {
+ "cardinal tree": {
   "score": 0.7,
   "confidence": 0.66
  },
- "Compressed cover tree": {
+ "compressed cover tree": {
   "score": 0.14,
   "confidence": 0.94
  },
@@ -1159,19 +1159,19 @@
   "score": 0.43,
   "confidence": 0.8
  },
- "Kinetic heap": {
+ "kinetic heap": {
   "score": 0.39,
   "confidence": 0.82
  },
- "Leftist tree": {
+ "leftist tree": {
   "score": 0.59,
   "confidence": 0.7
  },
- "Min/max kd-tree": {
+ "min/max kd-tree": {
   "score": 0.74,
   "confidence": 0.72
  },
- "Ordinal tree": {
+ "ordinal tree": {
   "score": 0.7,
   "confidence": 0.65
  },
@@ -1179,39 +1179,39 @@
   "score": 0.29,
   "confidence": 0.86
  },
- "Palindrome tree": {
+ "palindrome tree": {
   "score": 0.24,
   "confidence": 0.88
  },
- "Parent pointer tree": {
+ "parent pointer tree": {
   "score": 1.39,
   "confidence": 0.66
  },
- "Priority R-tree": {
+ "priority R-tree": {
   "score": 0.43,
   "confidence": 0.79
  },
- "Simplex tree": {
+ "simplex tree": {
   "score": 0.08,
   "confidence": 0.96
  },
- "Skew binomial heap": {
+ "skew binomial heap": {
   "score": 0.18,
   "confidence": 0.91
  },
- "Strict Fibonacci heap": {
+ "strict Fibonacci heap": {
   "score": 0.18,
   "confidence": 0.92
  },
- "Binary moment diagram": {
+ "binary moment diagram": {
   "score": 0.57,
   "confidence": 0.73
  },
- "Sentential decision diagram": {
+ "sentential decision diagram": {
   "score": 0.19,
   "confidence": 0.92
  },
- "Deterministic acyclic finite state automaton": {
+ "deterministic acyclic finite state automaton": {
   "score": 0.94,
   "confidence": 0.68
  },
@@ -1219,27 +1219,27 @@
   "score": 0.21,
   "confidence": 0.9
  },
- "Skip graph": {
+ "skip graph": {
   "score": 0.79,
   "confidence": 0.74
  },
- "Term graph": {
+ "term graph": {
   "score": 0.47,
   "confidence": 0.77
  },
- "Approximate membership query filter": {
+ "approximate membership query filter": {
   "score": 2.01,
   "confidence": 0.46
  },
- "Bx-tree Moving Object Index": {
+ "Bx-tree moving object index": {
   "score": 0.21,
   "confidence": 0.92
  },
- "Coalesced hashing": {
+ "coalesced hashing": {
   "score": 0.83,
   "confidence": 0.71
  },
- "Dynamic perfect hashing": {
+ "dynamic perfect hashing": {
   "score": 0.5,
   "confidence": 0.76
  },
@@ -1255,19 +1255,19 @@
   "score": 0.84,
   "confidence": 0.73
  },
- "Kinetic hanger": {
+ "kinetic hanger": {
   "score": 0.2,
   "confidence": 0.9
  },
- "Kinetic heater": {
+ "kinetic heater": {
   "score": 0.2,
   "confidence": 0.92
  },
- "Hash calendar": {
+ "hash calendar": {
   "score": 0.68,
   "confidence": 0.68
  },
- "Spiral hashing": {
+ "spiral hashing": {
   "score": 0.3,
   "confidence": 0.86
  },
@@ -1275,19 +1275,19 @@
   "score": 2.71,
   "confidence": 0.0
  },
- "Doubly logarithmic tree": {
+ "doubly logarithmic tree": {
   "score": 0.29,
   "confidence": 0.88
  },
- "Program structure tree": {
+ "program structure tree": {
   "score": 1.52,
   "confidence": 0.52
  },
- "Shadow heap": {
+ "shadow heap": {
   "score": 0.2,
   "confidence": 0.92
  },
- "Combinatorial map": {
+ "combinatorial map": {
   "score": 0.28,
   "confidence": 0.87
  },
@@ -1295,15 +1295,15 @@
   "score": 1.19,
   "confidence": 0.65
  },
- "Lookup table": {
+ "lookup table": {
   "score": 2.61,
   "confidence": 0.51
  },
- "Decision tree": {
+ "decision tree": {
   "score": 2.15,
   "confidence": 0.39
  },
- "Record": {
+ "record": {
   "score": 2.96,
   "confidence": 0.4
  },
@@ -1311,11 +1311,11 @@
   "score": 2.06,
   "confidence": 0.69
  },
- "Bit field": {
+ "bit field": {
   "score": 2.01,
   "confidence": 0.47
  },
- "Distributed hash table": {
+ "distributed hash table": {
   "score": 1.88,
   "confidence": 0.54
  },
@@ -1323,11 +1323,11 @@
   "score": 0.69,
   "confidence": 0.72
  },
- "Alternating decision tree": {
+ "alternating decision tree": {
   "score": 0.22,
   "confidence": 0.9
  },
- "Routing table": {
+ "routing table": {
   "score": 1.98,
   "confidence": 0.49
  },
@@ -1343,11 +1343,11 @@
   "score": 0.23,
   "confidence": 0.9
  },
- "Enfilade": {
+ "enfilade": {
   "score": 0.27,
   "confidence": 0.89
  },
- "Dynamic perfect hash table": {
+ "dynamic perfect hash table": {
   "score": 0.5,
   "confidence": 0.74
  },
