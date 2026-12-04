@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.8.2-alpha — 2026-12-04
+
 - **Works on my machine's name shows again** on its reveal: it had been placed off the top of the screen.
 - **Reveal polish:** on a desktop a long tier name shrinks a little to stay on one line (phones still wrap); Memory
   leak's cursor smear fades out as the reveal comes up, keeping the middle clear; the rarity icon beside the pips
