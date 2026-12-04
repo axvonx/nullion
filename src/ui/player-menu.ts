@@ -158,7 +158,7 @@ export function rarestTier(tiers: Record<TierId, number>): TierId | undefined {
 export class PlayerMenu {
   private readonly modal: ModalHandle;
   private tab: TabId = 'you';
-  private source: DataSource = 'sample';
+  private source: DataSource = 'real';
   private profile: PlayerProfile;
   private readonly tabBtns = new Map<TabId, HTMLButtonElement>();
   private readonly path: HTMLElement;

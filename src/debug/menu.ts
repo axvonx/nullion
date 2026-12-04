@@ -119,7 +119,7 @@ function mountPlayerMenu(h: DebugHooks) {
       ...sampleExtras(today),
     };
   };
-  let source: DataSource = 'sample';
+  let source: DataSource = 'real';
   const menu = new PlayerMenu(document.body, {
     load: (src) => {
       source = src;
