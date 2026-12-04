@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.8.1-alpha — 2026-12-04
+
 - **Reveal effects pass behind the cursor:** the cursor's bracket is cut out of the tier reveal, so Memory leak's
   drops and puddle, Null pointer's falling letters and thrown chips go behind the cursor instead of across it.
 - **Reveal fixes:** a long tier name wraps only between words (Null pointer's "EXCEP / TION"); the dark core
