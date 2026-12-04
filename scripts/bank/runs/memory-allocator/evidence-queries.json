@@ -1,0 +1,556 @@
+{
+ "Streamflow": [
+  [
+   "streamflow",
+   "allocator"
+  ],
+  [
+   "streamflow",
+   "malloc"
+  ],
+  [
+   "streamflow",
+   "memory"
+  ]
+ ],
+ "bootmem": [
+  [
+   "bootmem",
+   null
+  ]
+ ],
+ "half-fit": [
+  [
+   "half-fit",
+   null
+  ],
+  [
+   "half fit",
+   "allocator"
+  ],
+  [
+   "half fit",
+   "tlsf"
+  ]
+ ],
+ "mallocng": [
+  [
+   "mallocng",
+   null
+  ],
+  [
+   "musl mallocng",
+   null
+  ]
+ ],
+ "vmalloc": [
+  [
+   "vmalloc",
+   null
+  ]
+ ],
+ "Low Fragmentation Heap": [
+  [
+   "low fragmentation heap",
+   null
+  ],
+  [
+   "lfh",
+   "heap"
+  ],
+  [
+   "lfh",
+   "windows"
+  ]
+ ],
+ "SuperMalloc": [
+  [
+   "supermalloc",
+   null
+  ]
+ ],
+ "dlmalloc": [
+  [
+   "dlmalloc",
+   null
+  ],
+  [
+   "doug lea's malloc",
+   null
+  ],
+  [
+   "doug lea malloc",
+   null
+  ]
+ ],
+ "tcmalloc": [
+  [
+   "tcmalloc",
+   null
+  ],
+  [
+   "thread-caching malloc",
+   null
+  ]
+ ],
+ "Pool allocator": [
+  [
+   "pool allocator",
+   null
+  ],
+  [
+   "memory pool",
+   null
+  ],
+  [
+   "fixed-size block allocator",
+   null
+  ]
+ ],
+ "mimalloc": [
+  [
+   "mimalloc",
+   null
+  ]
+ ],
+ "genalloc": [
+  [
+   "genalloc",
+   null
+  ]
+ ],
+ "hardened_malloc": [
+  [
+   "hardened_malloc",
+   null
+  ],
+  [
+   "hardened malloc",
+   null
+  ]
+ ],
+ "rpmalloc": [
+  [
+   "rpmalloc",
+   null
+  ]
+ ],
+ "kmalloc": [
+  [
+   "kmalloc",
+   null
+  ]
+ ],
+ "memblock": [
+  [
+   "memblock",
+   null
+  ]
+ ],
+ "DieHarder": [
+  [
+   "dieharder",
+   "allocator"
+  ],
+  [
+   "dieharder",
+   "malloc"
+  ],
+  [
+   "dieharder",
+   "heap"
+  ]
+ ],
+ "TLSF": [
+  [
+   "tlsf",
+   null
+  ],
+  [
+   "two-level segregated fit",
+   null
+  ]
+ ],
+ "talloc": [
+  [
+   "talloc",
+   null
+  ],
+  [
+   "samba talloc",
+   null
+  ]
+ ],
+ "zsmalloc": [
+  [
+   "zsmalloc",
+   null
+  ]
+ ],
+ "nedmalloc": [
+  [
+   "nedmalloc",
+   null
+  ]
+ ],
+ "PartitionAlloc": [
+  [
+   "partitionalloc",
+   null
+  ],
+  [
+   "partition alloc",
+   null
+  ]
+ ],
+ "slab allocator": [
+  [
+   "slab allocator",
+   null
+  ],
+  [
+   "slab allocation",
+   null
+  ],
+  [
+   "slab",
+   "kernel"
+  ]
+ ],
+ "libumem": [
+  [
+   "libumem",
+   null
+  ],
+  [
+   "umem",
+   "solaris"
+  ]
+ ],
+ "jemalloc": [
+  [
+   "jemalloc",
+   null
+  ]
+ ],
+ "Scalloc": [
+  [
+   "scalloc",
+   null
+  ]
+ ],
+ "Mesh": [
+  [
+   "mesh",
+   "allocator"
+  ],
+  [
+   "mesh",
+   "malloc"
+  ],
+  [
+   "mesh",
+   "fragmentation"
+  ]
+ ],
+ "omalloc": [
+  [
+   "omalloc",
+   null
+  ],
+  [
+   "openbsd malloc",
+   null
+  ]
+ ],
+ "SLUB allocator": [
+  [
+   "slub allocator",
+   null
+  ],
+  [
+   "slub",
+   "kernel"
+  ]
+ ],
+ "LFMalloc": [
+  [
+   "lfmalloc",
+   null
+  ]
+ ],
+ "buddy allocator": [
+  [
+   "buddy allocator",
+   null
+  ],
+  [
+   "buddy system",
+   "memory"
+  ],
+  [
+   "buddy memory allocation",
+   null
+  ]
+ ],
+ "ptmalloc": [
+  [
+   "ptmalloc",
+   null
+  ],
+  [
+   "ptmalloc2",
+   null
+  ],
+  [
+   "glibc malloc",
+   null
+  ]
+ ],
+ "segregated free list allocator": [
+  [
+   "segregated free list",
+   null
+  ],
+  [
+   "segregated fit",
+   null
+  ],
+  [
+   "segregated free lists",
+   null
+  ]
+ ],
+ "malloc": [
+  [
+   "malloc",
+   "heap"
+  ],
+  [
+   "malloc",
+   "free"
+  ],
+  [
+   "malloc",
+   "memory"
+  ]
+ ],
+ "DieHard": [
+  [
+   "diehard",
+   "allocator"
+  ],
+  [
+   "diehard",
+   "memory"
+  ],
+  [
+   "diehard",
+   "heap"
+  ]
+ ],
+ "next-fit allocator": [
+  [
+   "next-fit",
+   null
+  ],
+  [
+   "next fit",
+   "allocator"
+  ],
+  [
+   "next fit",
+   "memory"
+  ]
+ ],
+ "first-fit allocator": [
+  [
+   "first-fit",
+   null
+  ],
+  [
+   "first fit",
+   "allocator"
+  ],
+  [
+   "first fit",
+   "memory"
+  ]
+ ],
+ "vmem": [
+  [
+   "vmem",
+   "allocator"
+  ],
+  [
+   "vmem",
+   "solaris"
+  ],
+  [
+   "vmem",
+   "slab"
+  ]
+ ],
+ "Segment Heap": [
+  [
+   "segment heap",
+   "windows"
+  ],
+  [
+   "segment heap",
+   "allocator"
+  ]
+ ],
+ "SLOB allocator": [
+  [
+   "slob allocator",
+   null
+  ],
+  [
+   "slob",
+   "kernel"
+  ],
+  [
+   "slob",
+   "slab"
+  ]
+ ],
+ "snmalloc": [
+  [
+   "snmalloc",
+   null
+  ]
+ ],
+ "Contiguous Memory Allocator": [
+  [
+   "contiguous memory allocator",
+   null
+  ],
+  [
+   "cma",
+   "kernel"
+  ],
+  [
+   "cma",
+   "allocator"
+  ]
+ ],
+ "Hoard": [
+  [
+   "hoard",
+   "allocator"
+  ],
+  [
+   "hoard",
+   "malloc"
+  ],
+  [
+   "hoard",
+   "memory"
+  ]
+ ],
+ "best-fit allocator": [
+  [
+   "best-fit",
+   null
+  ],
+  [
+   "best fit",
+   "allocator"
+  ],
+  [
+   "best fit",
+   "memory"
+  ]
+ ],
+ "Zend MM": [
+  [
+   "zend mm",
+   null
+  ],
+  [
+   "zend memory manager",
+   null
+  ]
+ ],
+ "Electric Fence": [
+  [
+   "electric fence",
+   "malloc"
+  ],
+  [
+   "electric fence",
+   "memory"
+  ],
+  [
+   "electric fence",
+   "debugging"
+  ]
+ ],
+ "BumpPtrAllocator": [
+  [
+   "bump allocator",
+   null
+  ],
+  [
+   "bump pointer allocator",
+   null
+  ],
+  [
+   "bumpptrallocator",
+   null
+  ]
+ ],
+ "stack allocator": [
+  [
+   "stack allocator",
+   null
+  ]
+ ],
+ "pymalloc": [
+  [
+   "pymalloc",
+   null
+  ]
+ ],
+ "Free list allocator": [
+  [
+   "free list allocator",
+   null
+  ],
+  [
+   "free-list allocator",
+   null
+  ],
+  [
+   "freelist",
+   "allocator"
+  ]
+ ],
+ "bitmap allocator": [
+  [
+   "bitmap allocator",
+   null
+  ]
+ ],
+ "phkmalloc": [
+  [
+   "phkmalloc",
+   null
+  ]
+ ],
+ "Arena allocator": [
+  [
+   "arena allocator",
+   null
+  ],
+  [
+   "region allocator",
+   null
+  ],
+  [
+   "zone allocator",
+   "memory"
+  ]
+ ]
+}

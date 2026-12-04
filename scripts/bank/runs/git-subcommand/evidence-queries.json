@@ -1,0 +1,1816 @@
+{
+ "push": [
+  [
+   "git push",
+   null
+  ],
+  [
+   "git-push",
+   null
+  ]
+ ],
+ "history": [
+  [
+   "git history",
+   null
+  ],
+  [
+   "git-history",
+   null
+  ]
+ ],
+ "unpack-file": [
+  [
+   "git unpack-file",
+   null
+  ],
+  [
+   "unpack-file",
+   "git"
+  ],
+  [
+   "git-unpack-file",
+   null
+  ]
+ ],
+ "pack-redundant": [
+  [
+   "git pack-redundant",
+   null
+  ],
+  [
+   "pack-redundant",
+   null
+  ],
+  [
+   "git-pack-redundant",
+   null
+  ]
+ ],
+ "ls-files": [
+  [
+   "git ls-files",
+   null
+  ],
+  [
+   "ls-files",
+   null
+  ],
+  [
+   "git-ls-files",
+   null
+  ]
+ ],
+ "send-pack": [
+  [
+   "git send-pack",
+   null
+  ],
+  [
+   "send-pack",
+   "git"
+  ],
+  [
+   "git-send-pack",
+   null
+  ]
+ ],
+ "stage": [
+  [
+   "git stage",
+   null
+  ],
+  [
+   "git-stage",
+   null
+  ]
+ ],
+ "backfill": [
+  [
+   "git backfill",
+   null
+  ],
+  [
+   "git-backfill",
+   null
+  ]
+ ],
+ "send-email": [
+  [
+   "git send-email",
+   null
+  ],
+  [
+   "send-email",
+   "git"
+  ],
+  [
+   "git-send-email",
+   null
+  ]
+ ],
+ "replace": [
+  [
+   "git replace",
+   null
+  ],
+  [
+   "git-replace",
+   null
+  ]
+ ],
+ "column": [
+  [
+   "git column",
+   null
+  ],
+  [
+   "git-column",
+   null
+  ]
+ ],
+ "fsck": [
+  [
+   "git fsck",
+   null
+  ],
+  [
+   "git-fsck",
+   null
+  ],
+  [
+   "fsck-objects",
+   null
+  ]
+ ],
+ "mv": [
+  [
+   "git mv",
+   null
+  ],
+  [
+   "git-mv",
+   null
+  ]
+ ],
+ "describe": [
+  [
+   "git describe",
+   null
+  ],
+  [
+   "git-describe",
+   null
+  ]
+ ],
+ "remote-fd": [
+  [
+   "git remote-fd",
+   null
+  ],
+  [
+   "remote-fd",
+   "git"
+  ],
+  [
+   "git-remote-fd",
+   null
+  ]
+ ],
+ "branch": [
+  [
+   "git branch",
+   null
+  ],
+  [
+   "git-branch",
+   null
+  ]
+ ],
+ "difftool": [
+  [
+   "git difftool",
+   null
+  ],
+  [
+   "difftool",
+   "git"
+  ],
+  [
+   "git-difftool",
+   null
+  ]
+ ],
+ "mergetool": [
+  [
+   "git mergetool",
+   null
+  ],
+  [
+   "mergetool",
+   "git"
+  ],
+  [
+   "git-mergetool",
+   null
+  ]
+ ],
+ "unpack-objects": [
+  [
+   "git unpack-objects",
+   null
+  ],
+  [
+   "unpack-objects",
+   null
+  ],
+  [
+   "git-unpack-objects",
+   null
+  ]
+ ],
+ "verify-pack": [
+  [
+   "git verify-pack",
+   null
+  ],
+  [
+   "verify-pack",
+   null
+  ],
+  [
+   "git-verify-pack",
+   null
+  ]
+ ],
+ "shell": [
+  [
+   "git shell",
+   null
+  ],
+  [
+   "git-shell",
+   null
+  ]
+ ],
+ "clone": [
+  [
+   "git clone",
+   null
+  ],
+  [
+   "git-clone",
+   null
+  ]
+ ],
+ "merge-file": [
+  [
+   "git merge-file",
+   null
+  ],
+  [
+   "merge-file",
+   "git"
+  ],
+  [
+   "git-merge-file",
+   null
+  ]
+ ],
+ "add": [
+  [
+   "git add",
+   null
+  ],
+  [
+   "git-add",
+   null
+  ]
+ ],
+ "reset": [
+  [
+   "git reset",
+   null
+  ],
+  [
+   "git-reset",
+   null
+  ]
+ ],
+ "commit": [
+  [
+   "git commit",
+   null
+  ],
+  [
+   "git-commit",
+   null
+  ]
+ ],
+ "imap-send": [
+  [
+   "git imap-send",
+   null
+  ],
+  [
+   "imap-send",
+   null
+  ],
+  [
+   "git-imap-send",
+   null
+  ]
+ ],
+ "last-modified": [
+  [
+   "git last-modified",
+   null
+  ],
+  [
+   "git-last-modified",
+   null
+  ]
+ ],
+ "stash": [
+  [
+   "git stash",
+   null
+  ],
+  [
+   "git-stash",
+   null
+  ]
+ ],
+ "merge-one-file": [
+  [
+   "git merge-one-file",
+   null
+  ],
+  [
+   "merge-one-file",
+   null
+  ],
+  [
+   "git-merge-one-file",
+   null
+  ]
+ ],
+ "grep": [
+  [
+   "git grep",
+   null
+  ],
+  [
+   "git-grep",
+   null
+  ]
+ ],
+ "version": [
+  [
+   "git version",
+   null
+  ],
+  [
+   "git-version",
+   null
+  ]
+ ],
+ "log": [
+  [
+   "git log",
+   null
+  ],
+  [
+   "git-log",
+   null
+  ]
+ ],
+ "switch": [
+  [
+   "git switch",
+   null
+  ],
+  [
+   "git-switch",
+   null
+  ]
+ ],
+ "diff-tree": [
+  [
+   "git diff-tree",
+   null
+  ],
+  [
+   "diff-tree",
+   null
+  ],
+  [
+   "git-diff-tree",
+   null
+  ]
+ ],
+ "ls-remote": [
+  [
+   "git ls-remote",
+   null
+  ],
+  [
+   "ls-remote",
+   null
+  ],
+  [
+   "git-ls-remote",
+   null
+  ]
+ ],
+ "hash-object": [
+  [
+   "git hash-object",
+   null
+  ],
+  [
+   "hash-object",
+   null
+  ],
+  [
+   "git-hash-object",
+   null
+  ]
+ ],
+ "multi-pack-index": [
+  [
+   "git multi-pack-index",
+   null
+  ],
+  [
+   "multi-pack-index",
+   null
+  ],
+  [
+   "git-multi-pack-index",
+   null
+  ]
+ ],
+ "patch-id": [
+  [
+   "git patch-id",
+   null
+  ],
+  [
+   "patch-id",
+   "git"
+  ],
+  [
+   "git-patch-id",
+   null
+  ]
+ ],
+ "rev-parse": [
+  [
+   "git rev-parse",
+   null
+  ],
+  [
+   "rev-parse",
+   null
+  ],
+  [
+   "git-rev-parse",
+   null
+  ]
+ ],
+ "get-tar-commit-id": [
+  [
+   "git get-tar-commit-id",
+   null
+  ],
+  [
+   "get-tar-commit-id",
+   null
+  ],
+  [
+   "git-get-tar-commit-id",
+   null
+  ]
+ ],
+ "diff-pairs": [
+  [
+   "git diff-pairs",
+   null
+  ],
+  [
+   "git-diff-pairs",
+   null
+  ]
+ ],
+ "tag": [
+  [
+   "git tag",
+   null
+  ],
+  [
+   "git-tag",
+   null
+  ]
+ ],
+ "quiltimport": [
+  [
+   "git quiltimport",
+   null
+  ],
+  [
+   "quiltimport",
+   null
+  ],
+  [
+   "git-quiltimport",
+   null
+  ]
+ ],
+ "blame": [
+  [
+   "git blame",
+   null
+  ],
+  [
+   "git-blame",
+   null
+  ]
+ ],
+ "range-diff": [
+  [
+   "git range-diff",
+   null
+  ],
+  [
+   "range-diff",
+   null
+  ],
+  [
+   "git-range-diff",
+   null
+  ]
+ ],
+ "am": [
+  [
+   "git am",
+   null
+  ],
+  [
+   "git-am",
+   null
+  ]
+ ],
+ "fsmonitor--daemon": [
+  [
+   "git fsmonitor--daemon",
+   null
+  ],
+  [
+   "fsmonitor--daemon",
+   null
+  ],
+  [
+   "git-fsmonitor--daemon",
+   null
+  ]
+ ],
+ "help": [
+  [
+   "git help",
+   null
+  ],
+  [
+   "git-help",
+   null
+  ]
+ ],
+ "archimport": [
+  [
+   "git archimport",
+   null
+  ],
+  [
+   "archimport",
+   null
+  ],
+  [
+   "git-archimport",
+   null
+  ]
+ ],
+ "p4": [
+  [
+   "git p4",
+   null
+  ],
+  [
+   "git-p4",
+   null
+  ]
+ ],
+ "index-pack": [
+  [
+   "git index-pack",
+   null
+  ],
+  [
+   "index-pack",
+   null
+  ],
+  [
+   "git-index-pack",
+   null
+  ]
+ ],
+ "rebase": [
+  [
+   "git rebase",
+   null
+  ],
+  [
+   "git-rebase",
+   null
+  ]
+ ],
+ "prune-packed": [
+  [
+   "git prune-packed",
+   null
+  ],
+  [
+   "prune-packed",
+   null
+  ],
+  [
+   "git-prune-packed",
+   null
+  ]
+ ],
+ "config": [
+  [
+   "git config",
+   null
+  ],
+  [
+   "git-config",
+   null
+  ]
+ ],
+ "checkout": [
+  [
+   "git checkout",
+   null
+  ],
+  [
+   "git-checkout",
+   null
+  ]
+ ],
+ "mktag": [
+  [
+   "git mktag",
+   null
+  ],
+  [
+   "mktag",
+   "git"
+  ],
+  [
+   "git-mktag",
+   null
+  ]
+ ],
+ "notes": [
+  [
+   "git notes",
+   null
+  ],
+  [
+   "git-notes",
+   null
+  ]
+ ],
+ "remote": [
+  [
+   "git remote",
+   null
+  ],
+  [
+   "git-remote",
+   null
+  ]
+ ],
+ "fast-import": [
+  [
+   "git fast-import",
+   null
+  ],
+  [
+   "fast-import",
+   null
+  ],
+  [
+   "git-fast-import",
+   null
+  ]
+ ],
+ "check-mailmap": [
+  [
+   "git check-mailmap",
+   null
+  ],
+  [
+   "check-mailmap",
+   null
+  ],
+  [
+   "git-check-mailmap",
+   null
+  ]
+ ],
+ "url-parse": [
+  [
+   "git url-parse",
+   null
+  ],
+  [
+   "git-url-parse",
+   null
+  ]
+ ],
+ "gui": [
+  [
+   "git gui",
+   null
+  ],
+  [
+   "git-gui",
+   null
+  ]
+ ],
+ "http-push": [
+  [
+   "git http-push",
+   null
+  ],
+  [
+   "http-push",
+   "git"
+  ],
+  [
+   "git-http-push",
+   null
+  ]
+ ],
+ "cat-file": [
+  [
+   "git cat-file",
+   null
+  ],
+  [
+   "cat-file",
+   null
+  ],
+  [
+   "git-cat-file",
+   null
+  ]
+ ],
+ "cvsimport": [
+  [
+   "git cvsimport",
+   null
+  ],
+  [
+   "cvsimport",
+   null
+  ],
+  [
+   "git-cvsimport",
+   null
+  ]
+ ],
+ "mailsplit": [
+  [
+   "git mailsplit",
+   null
+  ],
+  [
+   "mailsplit",
+   "git"
+  ],
+  [
+   "git-mailsplit",
+   null
+  ]
+ ],
+ "restore": [
+  [
+   "git restore",
+   null
+  ],
+  [
+   "git-restore",
+   null
+  ]
+ ],
+ "http-backend": [
+  [
+   "git http-backend",
+   null
+  ],
+  [
+   "http-backend",
+   "git"
+  ],
+  [
+   "git-http-backend",
+   null
+  ]
+ ],
+ "init": [
+  [
+   "git init",
+   null
+  ],
+  [
+   "git-init",
+   null
+  ],
+  [
+   "git init-db",
+   null
+  ]
+ ],
+ "rm": [
+  [
+   "git rm",
+   null
+  ],
+  [
+   "git-rm",
+   null
+  ]
+ ],
+ "rev-list": [
+  [
+   "git rev-list",
+   null
+  ],
+  [
+   "rev-list",
+   null
+  ],
+  [
+   "git-rev-list",
+   null
+  ]
+ ],
+ "fmt-merge-msg": [
+  [
+   "git fmt-merge-msg",
+   null
+  ],
+  [
+   "fmt-merge-msg",
+   null
+  ],
+  [
+   "git-fmt-merge-msg",
+   null
+  ]
+ ],
+ "mktree": [
+  [
+   "git mktree",
+   null
+  ],
+  [
+   "mktree",
+   "git"
+  ],
+  [
+   "git-mktree",
+   null
+  ]
+ ],
+ "format-rev": [
+  [
+   "git format-rev",
+   null
+  ],
+  [
+   "git-format-rev",
+   null
+  ]
+ ],
+ "format-patch": [
+  [
+   "git format-patch",
+   null
+  ],
+  [
+   "format-patch",
+   null
+  ],
+  [
+   "git-format-patch",
+   null
+  ]
+ ],
+ "cherry": [
+  [
+   "git cherry",
+   null
+  ],
+  [
+   "git-cherry",
+   null
+  ]
+ ],
+ "filter-branch": [
+  [
+   "git filter-branch",
+   null
+  ],
+  [
+   "filter-branch",
+   null
+  ],
+  [
+   "git-filter-branch",
+   null
+  ]
+ ],
+ "bundle": [
+  [
+   "git bundle",
+   null
+  ],
+  [
+   "git-bundle",
+   null
+  ]
+ ],
+ "reflog": [
+  [
+   "git reflog",
+   null
+  ],
+  [
+   "reflog",
+   "git"
+  ],
+  [
+   "git-reflog",
+   null
+  ]
+ ],
+ "submodule": [
+  [
+   "git submodule",
+   null
+  ],
+  [
+   "git-submodule",
+   null
+  ]
+ ],
+ "update-server-info": [
+  [
+   "git update-server-info",
+   null
+  ],
+  [
+   "update-server-info",
+   null
+  ],
+  [
+   "git-update-server-info",
+   null
+  ]
+ ],
+ "check-ignore": [
+  [
+   "git check-ignore",
+   null
+  ],
+  [
+   "check-ignore",
+   null
+  ],
+  [
+   "git-check-ignore",
+   null
+  ]
+ ],
+ "fast-export": [
+  [
+   "git fast-export",
+   null
+  ],
+  [
+   "fast-export",
+   null
+  ],
+  [
+   "git-fast-export",
+   null
+  ]
+ ],
+ "for-each-repo": [
+  [
+   "git for-each-repo",
+   null
+  ],
+  [
+   "for-each-repo",
+   null
+  ],
+  [
+   "git-for-each-repo",
+   null
+  ]
+ ],
+ "archive": [
+  [
+   "git archive",
+   null
+  ],
+  [
+   "git-archive",
+   null
+  ]
+ ],
+ "cvsexportcommit": [
+  [
+   "git cvsexportcommit",
+   null
+  ],
+  [
+   "cvsexportcommit",
+   null
+  ],
+  [
+   "git-cvsexportcommit",
+   null
+  ]
+ ],
+ "mailinfo": [
+  [
+   "git mailinfo",
+   null
+  ],
+  [
+   "mailinfo",
+   "git"
+  ],
+  [
+   "git-mailinfo",
+   null
+  ]
+ ],
+ "merge-index": [
+  [
+   "git merge-index",
+   null
+  ],
+  [
+   "merge-index",
+   "git"
+  ],
+  [
+   "git-merge-index",
+   null
+  ]
+ ],
+ "pull": [
+  [
+   "git pull",
+   null
+  ],
+  [
+   "git-pull",
+   null
+  ]
+ ],
+ "worktree": [
+  [
+   "git worktree",
+   null
+  ],
+  [
+   "git-worktree",
+   null
+  ]
+ ],
+ "for-each-ref": [
+  [
+   "git for-each-ref",
+   null
+  ],
+  [
+   "for-each-ref",
+   null
+  ],
+  [
+   "git-for-each-ref",
+   null
+  ]
+ ],
+ "gc": [
+  [
+   "git gc",
+   null
+  ],
+  [
+   "git-gc",
+   null
+  ]
+ ],
+ "cherry-pick": [
+  [
+   "git cherry-pick",
+   null
+  ],
+  [
+   "cherry-pick",
+   "commit"
+  ],
+  [
+   "git-cherry-pick",
+   null
+  ]
+ ],
+ "cvsserver": [
+  [
+   "git cvsserver",
+   null
+  ],
+  [
+   "cvsserver",
+   "git"
+  ],
+  [
+   "git-cvsserver",
+   null
+  ]
+ ],
+ "repo": [
+  [
+   "git repo",
+   null
+  ]
+ ],
+ "sparse-checkout": [
+  [
+   "git sparse-checkout",
+   null
+  ],
+  [
+   "sparse-checkout",
+   null
+  ],
+  [
+   "git-sparse-checkout",
+   null
+  ]
+ ],
+ "fetch-pack": [
+  [
+   "git fetch-pack",
+   null
+  ],
+  [
+   "fetch-pack",
+   null
+  ],
+  [
+   "git-fetch-pack",
+   null
+  ]
+ ],
+ "hook": [
+  [
+   "git hook",
+   null
+  ],
+  [
+   "git-hook",
+   null
+  ]
+ ],
+ "svn": [
+  [
+   "git svn",
+   null
+  ],
+  [
+   "git-svn",
+   null
+  ]
+ ],
+ "ls-tree": [
+  [
+   "git ls-tree",
+   null
+  ],
+  [
+   "ls-tree",
+   null
+  ],
+  [
+   "git-ls-tree",
+   null
+  ]
+ ],
+ "upload-archive": [
+  [
+   "git upload-archive",
+   null
+  ],
+  [
+   "upload-archive",
+   "git"
+  ],
+  [
+   "git-upload-archive",
+   null
+  ]
+ ],
+ "request-pull": [
+  [
+   "git request-pull",
+   null
+  ],
+  [
+   "request-pull",
+   "git"
+  ],
+  [
+   "git-request-pull",
+   null
+  ]
+ ],
+ "remote-ext": [
+  [
+   "git remote-ext",
+   null
+  ],
+  [
+   "remote-ext",
+   "git"
+  ],
+  [
+   "git-remote-ext",
+   null
+  ]
+ ],
+ "annotate": [
+  [
+   "git annotate",
+   null
+  ],
+  [
+   "git-annotate",
+   null
+  ]
+ ],
+ "diff": [
+  [
+   "git diff",
+   null
+  ],
+  [
+   "git-diff",
+   null
+  ]
+ ],
+ "apply": [
+  [
+   "git apply",
+   null
+  ],
+  [
+   "git-apply",
+   null
+  ]
+ ],
+ "show-index": [
+  [
+   "git show-index",
+   null
+  ],
+  [
+   "show-index",
+   "git"
+  ],
+  [
+   "git-show-index",
+   null
+  ]
+ ],
+ "bisect": [
+  [
+   "git bisect",
+   null
+  ],
+  [
+   "git-bisect",
+   null
+  ]
+ ],
+ "refs": [
+  [
+   "git refs",
+   null
+  ],
+  [
+   "git-refs",
+   null
+  ]
+ ],
+ "revert": [
+  [
+   "git revert",
+   null
+  ],
+  [
+   "git-revert",
+   null
+  ]
+ ],
+ "daemon": [
+  [
+   "git daemon",
+   null
+  ],
+  [
+   "git-daemon",
+   null
+  ]
+ ],
+ "fetch": [
+  [
+   "git fetch",
+   null
+  ],
+  [
+   "git-fetch",
+   null
+  ]
+ ],
+ "interpret-trailers": [
+  [
+   "git interpret-trailers",
+   null
+  ],
+  [
+   "interpret-trailers",
+   null
+  ],
+  [
+   "git-interpret-trailers",
+   null
+  ]
+ ],
+ "merge": [
+  [
+   "git merge",
+   null
+  ],
+  [
+   "git-merge",
+   null
+  ]
+ ],
+ "http-fetch": [
+  [
+   "git http-fetch",
+   null
+  ],
+  [
+   "http-fetch",
+   "git"
+  ],
+  [
+   "git-http-fetch",
+   null
+  ]
+ ],
+ "status": [
+  [
+   "git status",
+   null
+  ],
+  [
+   "git-status",
+   null
+  ]
+ ],
+ "merge-base": [
+  [
+   "git merge-base",
+   null
+  ],
+  [
+   "merge-base",
+   "git"
+  ],
+  [
+   "git-merge-base",
+   null
+  ]
+ ],
+ "show": [
+  [
+   "git show",
+   null
+  ],
+  [
+   "git-show",
+   null
+  ]
+ ],
+ "clean": [
+  [
+   "git clean",
+   null
+  ],
+  [
+   "git-clean",
+   null
+  ]
+ ],
+ "update-index": [
+  [
+   "git update-index",
+   null
+  ],
+  [
+   "update-index",
+   null
+  ]
+ ],
+ "instaweb": [
+  [
+   "git instaweb",
+   null
+  ],
+  [
+   "instaweb",
+   null
+  ]
+ ],
+ "write-tree": [
+  [
+   "git write-tree",
+   null
+  ],
+  [
+   "write-tree",
+   null
+  ]
+ ],
+ "var": [
+  [
+   "git var",
+   null
+  ],
+  [
+   "var",
+   "git"
+  ]
+ ],
+ "bugreport": [
+  [
+   "git bugreport",
+   null
+  ],
+  [
+   "bugreport",
+   "git"
+  ]
+ ],
+ "commit-graph": [
+  [
+   "git commit-graph",
+   null
+  ],
+  [
+   "commit-graph",
+   "git"
+  ]
+ ],
+ "diff-files": [
+  [
+   "git diff-files",
+   null
+  ],
+  [
+   "diff-files",
+   null
+  ]
+ ],
+ "pack-objects": [
+  [
+   "git pack-objects",
+   null
+  ],
+  [
+   "pack-objects",
+   null
+  ]
+ ],
+ "upload-pack": [
+  [
+   "git upload-pack",
+   null
+  ],
+  [
+   "upload-pack",
+   null
+  ]
+ ],
+ "update-ref": [
+  [
+   "git update-ref",
+   null
+  ],
+  [
+   "update-ref",
+   null
+  ]
+ ],
+ "read-tree": [
+  [
+   "git read-tree",
+   null
+  ],
+  [
+   "read-tree",
+   null
+  ]
+ ],
+ "maintenance": [
+  [
+   "git maintenance",
+   null
+  ],
+  [
+   "maintenance",
+   "git"
+  ]
+ ],
+ "replay": [
+  [
+   "git replay",
+   null
+  ],
+  [
+   "replay",
+   "git"
+  ]
+ ],
+ "citool": [
+  [
+   "git citool",
+   null
+  ],
+  [
+   "git-citool",
+   null
+  ]
+ ],
+ "pack-refs": [
+  [
+   "git pack-refs",
+   null
+  ],
+  [
+   "pack-refs",
+   null
+  ]
+ ],
+ "credential-store": [
+  [
+   "git credential-store",
+   null
+  ],
+  [
+   "credential-store",
+   null
+  ]
+ ],
+ "merge-tree": [
+  [
+   "git merge-tree",
+   null
+  ],
+  [
+   "merge-tree",
+   null
+  ]
+ ],
+ "diff-index": [
+  [
+   "git diff-index",
+   null
+  ],
+  [
+   "diff-index",
+   null
+  ]
+ ],
+ "diagnose": [
+  [
+   "git diagnose",
+   null
+  ],
+  [
+   "diagnose",
+   "git"
+  ]
+ ],
+ "show-ref": [
+  [
+   "git show-ref",
+   null
+  ],
+  [
+   "show-ref",
+   null
+  ]
+ ],
+ "commit-tree": [
+  [
+   "git commit-tree",
+   null
+  ],
+  [
+   "commit-tree",
+   null
+  ]
+ ],
+ "name-rev": [
+  [
+   "git name-rev",
+   null
+  ],
+  [
+   "name-rev",
+   null
+  ]
+ ],
+ "verify-commit": [
+  [
+   "git verify-commit",
+   null
+  ],
+  [
+   "verify-commit",
+   null
+  ]
+ ],
+ "checkout-index": [
+  [
+   "git checkout-index",
+   null
+  ],
+  [
+   "checkout-index",
+   null
+  ]
+ ],
+ "receive-pack": [
+  [
+   "git receive-pack",
+   null
+  ],
+  [
+   "receive-pack",
+   null
+  ]
+ ],
+ "whatchanged": [
+  [
+   "git whatchanged",
+   null
+  ],
+  [
+   "whatchanged",
+   "git"
+  ]
+ ],
+ "verify-tag": [
+  [
+   "git verify-tag",
+   null
+  ],
+  [
+   "verify-tag",
+   null
+  ]
+ ],
+ "show-branch": [
+  [
+   "git show-branch",
+   null
+  ],
+  [
+   "show-branch",
+   null
+  ]
+ ],
+ "shortlog": [
+  [
+   "git shortlog",
+   null
+  ],
+  [
+   "shortlog",
+   "git"
+  ]
+ ],
+ "check-ref-format": [
+  [
+   "git check-ref-format",
+   null
+  ],
+  [
+   "check-ref-format",
+   null
+  ]
+ ],
+ "count-objects": [
+  [
+   "git count-objects",
+   null
+  ],
+  [
+   "count-objects",
+   null
+  ]
+ ],
+ "prune": [
+  [
+   "git prune",
+   null
+  ],
+  [
+   "prune",
+   "git"
+  ]
+ ],
+ "repack": [
+  [
+   "git repack",
+   null
+  ],
+  [
+   "repack",
+   "git"
+  ]
+ ],
+ "credential": [
+  [
+   "git credential",
+   null
+  ],
+  [
+   "credential",
+   "git"
+  ]
+ ],
+ "check-attr": [
+  [
+   "git check-attr",
+   null
+  ],
+  [
+   "check-attr",
+   null
+  ]
+ ],
+ "symbolic-ref": [
+  [
+   "git symbolic-ref",
+   null
+  ],
+  [
+   "symbolic-ref",
+   null
+  ]
+ ],
+ "credential-cache": [
+  [
+   "git credential-cache",
+   null
+  ],
+  [
+   "credential-cache",
+   null
+  ]
+ ]
+}

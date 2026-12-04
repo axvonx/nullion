@@ -1,0 +1,682 @@
+{
+ "ret2spec": [
+  [
+   "ret2spec",
+   null
+  ]
+ ],
+ "PACMAN": [
+  [
+   "pacman",
+   "pointer"
+  ],
+  [
+   "pacman",
+   "apple"
+  ]
+ ],
+ "Spectre v2": [
+  [
+   "spectre v2",
+   null
+  ],
+  [
+   "spectre-v2",
+   null
+  ]
+ ],
+ "TikTag": [
+  [
+   "tiktag",
+   null
+  ]
+ ],
+ "SGAxe": [
+  [
+   "sgaxe",
+   null
+  ]
+ ],
+ "Spectre v4": [
+  [
+   "spectre v4",
+   null
+  ],
+  [
+   "spectre-v4",
+   null
+  ],
+  [
+   "speculative store bypass",
+   null
+  ],
+  [
+   "ssb",
+   "speculative"
+  ]
+ ],
+ "Flush+Flush": [
+  [
+   "flush+flush",
+   null
+  ],
+  [
+   "flush and flush",
+   null
+  ]
+ ],
+ "Power analysis": [
+  [
+   "power analysis",
+   "side-channel"
+  ],
+  [
+   "differential power analysis",
+   null
+  ],
+  [
+   "dpa",
+   "power"
+  ],
+  [
+   "spa",
+   "power"
+  ]
+ ],
+ "Meltdown-NM": [
+  [
+   "meltdown-nm",
+   null
+  ]
+ ],
+ "MeltdownPrime": [
+  [
+   "meltdownprime",
+   null
+  ]
+ ],
+ "Gather Data Sampling": [
+  [
+   "gather data sampling",
+   null
+  ],
+  [
+   "downfall",
+   "gather"
+  ],
+  [
+   "gds",
+   "gather"
+  ]
+ ],
+ "Retbleed": [
+  [
+   "retbleed",
+   null
+  ]
+ ],
+ "Prime+Probe": [
+  [
+   "prime+probe",
+   null
+  ],
+  [
+   "prime and probe",
+   null
+  ]
+ ],
+ "Augury": [
+  [
+   "augury",
+   "apple"
+  ],
+  [
+   "augury",
+   "prefetcher"
+  ]
+ ],
+ "PortSmash": [
+  [
+   "portsmash",
+   null
+  ]
+ ],
+ "BranchScope": [
+  [
+   "branchscope",
+   null
+  ]
+ ],
+ "Indirect Target Selection": [
+  [
+   "indirect target selection",
+   null
+  ],
+  [
+   "its",
+   "indirect"
+  ]
+ ],
+ "ZombieLoad": [
+  [
+   "zombieload",
+   null
+  ]
+ ],
+ "Spectre-PHT": [
+  [
+   "spectre-pht",
+   null
+  ]
+ ],
+ "SWAPGS attack": [
+  [
+   "swapgs attack",
+   null
+  ],
+  [
+   "swapgs",
+   "spectre"
+  ],
+  [
+   "swapgs",
+   "speculative"
+  ]
+ ],
+ "Spectre v1": [
+  [
+   "spectre v1",
+   null
+  ],
+  [
+   "spectre-v1",
+   null
+  ]
+ ],
+ "Branch target injection": [
+  [
+   "branch target injection",
+   null
+  ],
+  [
+   "bti",
+   "spectre"
+  ]
+ ],
+ "SQUIP": [
+  [
+   "squip",
+   null
+  ]
+ ],
+ "Prime+Abort": [
+  [
+   "prime+abort",
+   null
+  ],
+  [
+   "prime and abort",
+   null
+  ]
+ ],
+ "SpectreRSB": [
+  [
+   "spectrersb",
+   null
+  ]
+ ],
+ "Evict+Reload": [
+  [
+   "evict+reload",
+   null
+  ],
+  [
+   "evict and reload",
+   null
+  ]
+ ],
+ "Bounds check bypass": [
+  [
+   "bounds check bypass",
+   null
+  ],
+  [
+   "bcb",
+   "spectre"
+  ]
+ ],
+ "Hertzbleed": [
+  [
+   "hertzbleed",
+   null
+  ]
+ ],
+ "Spoiler": [
+  [
+   "spoiler",
+   "speculative"
+  ],
+  [
+   "spoiler",
+   "cache"
+  ],
+  [
+   "spoiler",
+   "intel"
+  ]
+ ],
+ "Microarchitectural Data Sampling": [
+  [
+   "microarchitectural data sampling",
+   null
+  ],
+  [
+   "mds",
+   "intel"
+  ],
+  [
+   "mds",
+   "speculative"
+  ]
+ ],
+ "SMoTherSpectre": [
+  [
+   "smotherspectre",
+   null
+  ]
+ ],
+ "Branch History Injection": [
+  [
+   "branch history injection",
+   null
+  ],
+  [
+   "bhi",
+   "spectre"
+  ]
+ ],
+ "Branch Privilege Injection": [
+  [
+   "branch privilege injection",
+   null
+  ]
+ ],
+ "Register File Data Sampling": [
+  [
+   "register file data sampling",
+   null
+  ],
+  [
+   "rfds",
+   "intel"
+  ],
+  [
+   "reg-file-data-sampling",
+   null
+  ]
+ ],
+ "TSX Async Abort": [
+  [
+   "tsx async abort",
+   null
+  ],
+  [
+   "tsx asynchronous abort",
+   null
+  ],
+  [
+   "taa",
+   "tsx"
+  ]
+ ],
+ "Fallout": [
+  [
+   "fallout",
+   "store"
+  ],
+  [
+   "microarchitectural store buffer data sampling",
+   null
+  ],
+  [
+   "msbds",
+   null
+  ]
+ ],
+ "cross-thread-rsb": [
+  [
+   "cross-thread-rsb",
+   null
+  ],
+  [
+   "cross-thread return address predictions",
+   null
+  ]
+ ],
+ "L1 Terminal Fault": [
+  [
+   "l1 terminal fault",
+   null
+  ],
+  [
+   "l1tf",
+   null
+  ],
+  [
+   "foreshadow",
+   "sgx"
+  ]
+ ],
+ "Meltdown": [
+  [
+   "meltdown",
+   "cpu"
+  ],
+  [
+   "rogue data cache load",
+   null
+  ],
+  [
+   "meltdown",
+   "speculative"
+  ]
+ ],
+ "Training Solo": [
+  [
+   "training solo",
+   null
+  ]
+ ],
+ "Processor MMIO Stale Data": [
+  [
+   "processor mmio stale data",
+   null
+  ],
+  [
+   "mmio stale data",
+   null
+  ]
+ ],
+ "Phantom": [
+  [
+   "phantom",
+   "speculation"
+  ],
+  [
+   "phantom",
+   "amd"
+  ],
+  [
+   "phantom",
+   "speculative"
+  ]
+ ],
+ "VMSCAPE": [
+  [
+   "vmscape",
+   null
+  ]
+ ],
+ "Lazy FP": [
+  [
+   "lazy fp",
+   null
+  ],
+  [
+   "lazy fp state restore",
+   null
+  ],
+  [
+   "lazyfp",
+   null
+  ]
+ ],
+ "Special Register Buffer Data Sampling": [
+  [
+   "srbds",
+   null
+  ],
+  [
+   "special register buffer data sampling",
+   null
+  ],
+  [
+   "crosstalk",
+   "srbds"
+  ]
+ ],
+ "Meltdown-GP": [
+  [
+   "meltdown-gp",
+   null
+  ]
+ ],
+ "Rowhammer": [
+  [
+   "rowhammer",
+   null
+  ],
+  [
+   "row hammer",
+   "dram"
+  ]
+ ],
+ "NetSpectre": [
+  [
+   "netspectre",
+   null
+  ]
+ ],
+ "Load Value Injection": [
+  [
+   "load value injection",
+   null
+  ],
+  [
+   "lvi",
+   "intel"
+  ],
+  [
+   "lvi",
+   "sgx"
+  ]
+ ],
+ "TLBleed": [
+  [
+   "tlbleed",
+   null
+  ]
+ ],
+ "Zenbleed": [
+  [
+   "zenbleed",
+   null
+  ]
+ ],
+ "Spectre-BHI": [
+  [
+   "spectre-bhi",
+   null
+  ]
+ ],
+ "Acoustic cryptanalysis": [
+  [
+   "acoustic cryptanalysis",
+   null
+  ],
+  [
+   "acoustic side-channel",
+   null
+  ],
+  [
+   "acoustic side channel",
+   null
+  ]
+ ],
+ "GhostRace": [
+  [
+   "ghostrace",
+   null
+  ]
+ ],
+ "GoFetch": [
+  [
+   "gofetch",
+   null
+  ]
+ ],
+ "Timing attack": [
+  [
+   "timing attack",
+   null
+  ],
+  [
+   "cache timing attack",
+   null
+  ],
+  [
+   "timing attacks",
+   null
+  ]
+ ],
+ "PLATYPUS": [
+  [
+   "platypus",
+   "rapl"
+  ],
+  [
+   "platypus",
+   "power"
+  ],
+  [
+   "platypus",
+   "intel"
+  ]
+ ],
+ "Speculative Return Stack Overflow": [
+  [
+   "speculative return stack overflow",
+   null
+  ],
+  [
+   "srso",
+   "amd"
+  ],
+  [
+   "inception",
+   "amd"
+  ]
+ ],
+ "CacheOut": [
+  [
+   "cacheout",
+   "intel"
+  ],
+  [
+   "cacheout",
+   "leak"
+  ]
+ ],
+ "SpectrePrime": [
+  [
+   "spectreprime",
+   null
+  ]
+ ],
+ "Electromagnetic attack": [
+  [
+   "electromagnetic side-channel",
+   null
+  ],
+  [
+   "em side-channel",
+   null
+  ],
+  [
+   "tempest",
+   "emanations"
+  ],
+  [
+   "electromagnetic attack",
+   "side-channel"
+  ]
+ ],
+ "Flush+Reload": [
+  [
+   "flush+reload",
+   null
+  ],
+  [
+   "flush and reload",
+   null
+  ],
+  [
+   "flush reload",
+   "cache"
+  ]
+ ],
+ "Transient Scheduler Attacks": [
+  [
+   "transient scheduler attacks",
+   null
+  ],
+  [
+   "transient scheduler attack",
+   null
+  ]
+ ],
+ "Indirector": [
+  [
+   "indirector",
+   "intel"
+  ],
+  [
+   "indirector",
+   "branch"
+  ],
+  [
+   "indirector",
+   "predictor"
+  ]
+ ],
+ "Plundervolt": [
+  [
+   "plundervolt",
+   null
+  ]
+ ],
+ "Evict+Time": [
+  [
+   "evict+time",
+   null
+  ],
+  [
+   "evict and time",
+   null
+  ]
+ ],
+ "RIDL": [
+  [
+   "ridl",
+   "mds"
+  ],
+  [
+   "rogue in-flight data load",
+   null
+  ],
+  [
+   "ridl",
+   "speculative"
+  ]
+ ],
+ "Spectre": [
+  [
+   "spectre",
+   "cpu"
+  ],
+  [
+   "spectre",
+   "speculative"
+  ]
+ ]
+}

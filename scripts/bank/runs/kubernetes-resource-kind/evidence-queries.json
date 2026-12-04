@@ -1,0 +1,776 @@
+{
+ "ValidatingWebhookConfiguration": [
+  [
+   "validatingwebhookconfiguration",
+   null
+  ],
+  [
+   "validating webhook configuration",
+   null
+  ]
+ ],
+ "PersistentVolumeClaim": [
+  [
+   "persistentvolumeclaim",
+   null
+  ],
+  [
+   "persistent volume claim",
+   null
+  ],
+  [
+   "pvc",
+   "kubernetes"
+  ]
+ ],
+ "Service": [
+  [
+   "service",
+   "kubernetes"
+  ],
+  [
+   "services",
+   "kubectl"
+  ]
+ ],
+ "PersistentVolume": [
+  [
+   "persistentvolume",
+   null
+  ],
+  [
+   "persistent volume",
+   "kubernetes"
+  ]
+ ],
+ "Job": [
+  [
+   "job",
+   "kubernetes"
+  ],
+  [
+   "jobs",
+   "kubectl"
+  ]
+ ],
+ "Role": [
+  [
+   "role",
+   "rbac"
+  ],
+  [
+   "roles",
+   "kubernetes"
+  ]
+ ],
+ "MutatingWebhookConfiguration": [
+  [
+   "mutatingwebhookconfiguration",
+   null
+  ],
+  [
+   "mutating webhook configuration",
+   null
+  ]
+ ],
+ "PodTemplate": [
+  [
+   "podtemplate",
+   null
+  ],
+  [
+   "pod template",
+   "kubernetes"
+  ]
+ ],
+ "VolumeAttachment": [
+  [
+   "volumeattachment",
+   null
+  ],
+  [
+   "volume attachment",
+   "kubernetes"
+  ]
+ ],
+ "Pod": [
+  [
+   "pod",
+   "kubernetes"
+  ],
+  [
+   "pods",
+   "kubectl"
+  ]
+ ],
+ "CustomResourceDefinition": [
+  [
+   "customresourcedefinition",
+   null
+  ],
+  [
+   "custom resource definition",
+   null
+  ],
+  [
+   "crd",
+   "kubernetes"
+  ]
+ ],
+ "ReplicaSet": [
+  [
+   "replicaset",
+   null
+  ],
+  [
+   "replica set",
+   "kubernetes"
+  ],
+  [
+   "replicasets",
+   null
+  ]
+ ],
+ "PodCertificateRequest": [
+  [
+   "podcertificaterequest",
+   null
+  ],
+  [
+   "pod certificate request",
+   null
+  ]
+ ],
+ "ServiceCIDR": [
+  [
+   "servicecidr",
+   null
+  ],
+  [
+   "service cidr",
+   "kubernetes"
+  ]
+ ],
+ "Lease": [
+  [
+   "lease",
+   "kubernetes"
+  ],
+  [
+   "leases",
+   "kubectl"
+  ]
+ ],
+ "CSIDriver": [
+  [
+   "csidriver",
+   null
+  ],
+  [
+   "csi driver",
+   "kubernetes"
+  ],
+  [
+   "csidrivers",
+   null
+  ]
+ ],
+ "Deployment": [
+  [
+   "deployment",
+   "kubernetes"
+  ],
+  [
+   "deployments",
+   "kubectl"
+  ]
+ ],
+ "ControllerRevision": [
+  [
+   "controllerrevision",
+   null
+  ],
+  [
+   "controller revision",
+   "kubernetes"
+  ]
+ ],
+ "ReplicationController": [
+  [
+   "replicationcontroller",
+   null
+  ],
+  [
+   "replication controller",
+   "kubernetes"
+  ],
+  [
+   "replicationcontrollers",
+   null
+  ]
+ ],
+ "ValidatingAdmissionPolicy": [
+  [
+   "validatingadmissionpolicy",
+   null
+  ],
+  [
+   "validating admission policy",
+   null
+  ]
+ ],
+ "DaemonSet": [
+  [
+   "daemonset",
+   null
+  ],
+  [
+   "daemon set",
+   "kubernetes"
+  ],
+  [
+   "daemonsets",
+   null
+  ]
+ ],
+ "CronJob": [
+  [
+   "cronjob",
+   null
+  ],
+  [
+   "cron job",
+   "kubernetes"
+  ],
+  [
+   "cronjobs",
+   null
+  ]
+ ],
+ "CSINode": [
+  [
+   "csinode",
+   null
+  ],
+  [
+   "csi node",
+   "kubernetes"
+  ]
+ ],
+ "LeaseCandidate": [
+  [
+   "leasecandidate",
+   null
+  ],
+  [
+   "lease candidate",
+   "kubernetes"
+  ]
+ ],
+ "PriorityLevelConfiguration": [
+  [
+   "prioritylevelconfiguration",
+   null
+  ],
+  [
+   "priority level configuration",
+   null
+  ]
+ ],
+ "ClusterRole": [
+  [
+   "clusterrole",
+   null
+  ],
+  [
+   "cluster role",
+   "kubernetes"
+  ],
+  [
+   "clusterroles",
+   null
+  ]
+ ],
+ "IPAddress": [
+  [
+   "ipaddress",
+   "kubernetes"
+  ],
+  [
+   "ip address",
+   "kubernetes"
+  ]
+ ],
+ "RuntimeClass": [
+  [
+   "runtimeclass",
+   null
+  ],
+  [
+   "runtime class",
+   "kubernetes"
+  ]
+ ],
+ "PriorityClass": [
+  [
+   "priorityclass",
+   null
+  ],
+  [
+   "priority class",
+   "kubernetes"
+  ]
+ ],
+ "ResourceQuota": [
+  [
+   "resourcequota",
+   null
+  ],
+  [
+   "resource quota",
+   "kubernetes"
+  ],
+  [
+   "resourcequotas",
+   null
+  ]
+ ],
+ "ResourceClaim": [
+  [
+   "resourceclaim",
+   null
+  ],
+  [
+   "resource claim",
+   "kubernetes"
+  ]
+ ],
+ "Endpoints": [
+  [
+   "endpoints",
+   "kubernetes"
+  ],
+  [
+   "endpoints",
+   "kubectl"
+  ]
+ ],
+ "ConfigMap": [
+  [
+   "configmap",
+   null
+  ],
+  [
+   "config map",
+   "kubernetes"
+  ],
+  [
+   "configmaps",
+   null
+  ]
+ ],
+ "PodDisruptionBudget": [
+  [
+   "poddisruptionbudget",
+   null
+  ],
+  [
+   "pod disruption budget",
+   null
+  ],
+  [
+   "pdb",
+   "kubernetes"
+  ]
+ ],
+ "ResourceSlice": [
+  [
+   "resourceslice",
+   null
+  ],
+  [
+   "resource slice",
+   "kubernetes"
+  ]
+ ],
+ "ComponentStatus": [
+  [
+   "componentstatus",
+   null
+  ],
+  [
+   "component status",
+   "kubernetes"
+  ]
+ ],
+ "CompositePodGroup": [
+  [
+   "compositepodgroup",
+   null
+  ],
+  [
+   "composite pod group",
+   null
+  ]
+ ],
+ "Event": [
+  [
+   "event",
+   "kubernetes"
+  ],
+  [
+   "events",
+   "kubectl"
+  ]
+ ],
+ "NetworkPolicy": [
+  [
+   "networkpolicy",
+   null
+  ],
+  [
+   "network policy",
+   "kubernetes"
+  ],
+  [
+   "networkpolicies",
+   null
+  ]
+ ],
+ "ResourcePoolStatusRequest": [
+  [
+   "resourcepoolstatusrequest",
+   null
+  ],
+  [
+   "resource pool status request",
+   null
+  ]
+ ],
+ "CSIStorageCapacity": [
+  [
+   "csistoragecapacity",
+   null
+  ],
+  [
+   "csi storage capacity",
+   null
+  ]
+ ],
+ "VolumeAttributesClass": [
+  [
+   "volumeattributesclass",
+   null
+  ],
+  [
+   "volume attributes class",
+   null
+  ]
+ ],
+ "Ingress": [
+  [
+   "ingress",
+   "kubernetes"
+  ],
+  [
+   "ingress",
+   "kubectl"
+  ]
+ ],
+ "Namespace": [
+  [
+   "namespace",
+   "kubernetes"
+  ],
+  [
+   "namespaces",
+   "kubectl"
+  ]
+ ],
+ "StorageVersion": [
+  [
+   "storageversion",
+   null
+  ],
+  [
+   "storage version",
+   "kubernetes"
+  ]
+ ],
+ "Secret": [
+  [
+   "secret",
+   "kubernetes"
+  ],
+  [
+   "secrets",
+   "kubectl"
+  ]
+ ],
+ "ClusterTrustBundle": [
+  [
+   "clustertrustbundle",
+   null
+  ],
+  [
+   "cluster trust bundle",
+   null
+  ]
+ ],
+ "DeviceTaintRule": [
+  [
+   "devicetaintrule",
+   null
+  ],
+  [
+   "device taint rule",
+   null
+  ]
+ ],
+ "APIService": [
+  [
+   "apiservice",
+   "kubernetes"
+  ],
+  [
+   "api service",
+   "kubernetes"
+  ]
+ ],
+ "LimitRange": [
+  [
+   "limitrange",
+   null
+  ],
+  [
+   "limit range",
+   "kubernetes"
+  ],
+  [
+   "limitranges",
+   null
+  ]
+ ],
+ "MutatingAdmissionPolicy": [
+  [
+   "mutatingadmissionpolicy",
+   null
+  ],
+  [
+   "mutating admission policy",
+   null
+  ]
+ ],
+ "RoleBinding": [
+  [
+   "rolebinding",
+   null
+  ],
+  [
+   "role binding",
+   "kubernetes"
+  ],
+  [
+   "rolebindings",
+   null
+  ]
+ ],
+ "PodGroup": [
+  [
+   "podgroup",
+   "kubernetes"
+  ],
+  [
+   "pod group",
+   "kubernetes"
+  ]
+ ],
+ "IngressClass": [
+  [
+   "ingressclass",
+   null
+  ],
+  [
+   "ingress class",
+   "kubernetes"
+  ]
+ ],
+ "DeviceClass": [
+  [
+   "deviceclass",
+   "kubernetes"
+  ],
+  [
+   "device class",
+   "dra"
+  ]
+ ],
+ "ValidatingAdmissionPolicyBinding": [
+  [
+   "validatingadmissionpolicybinding",
+   null
+  ],
+  [
+   "validating admission policy binding",
+   null
+  ]
+ ],
+ "StatefulSet": [
+  [
+   "statefulset",
+   null
+  ],
+  [
+   "stateful set",
+   "kubernetes"
+  ],
+  [
+   "statefulsets",
+   null
+  ]
+ ],
+ "HorizontalPodAutoscaler": [
+  [
+   "horizontal pod autoscaler",
+   null
+  ],
+  [
+   "hpa",
+   "kubernetes"
+  ],
+  [
+   "horizontalpodautoscaler",
+   null
+  ]
+ ],
+ "EndpointSlice": [
+  [
+   "endpointslice",
+   null
+  ],
+  [
+   "endpoint slice",
+   "kubernetes"
+  ],
+  [
+   "endpointslices",
+   null
+  ]
+ ],
+ "Workload": [
+  [
+   "workload",
+   "kubernetes"
+  ],
+  [
+   "workloads",
+   "kubectl"
+  ]
+ ],
+ "ClusterRoleBinding": [
+  [
+   "clusterrolebinding",
+   null
+  ],
+  [
+   "cluster role binding",
+   null
+  ],
+  [
+   "clusterrolebindings",
+   null
+  ]
+ ],
+ "StorageVersionMigration": [
+  [
+   "storageversionmigration",
+   null
+  ],
+  [
+   "storage version migration",
+   null
+  ]
+ ],
+ "Binding": [
+  [
+   "binding",
+   "kubernetes"
+  ],
+  [
+   "bindings",
+   "kubectl"
+  ]
+ ],
+ "ServiceAccount": [
+  [
+   "serviceaccount",
+   null
+  ],
+  [
+   "service account",
+   "kubernetes"
+  ],
+  [
+   "serviceaccounts",
+   null
+  ]
+ ],
+ "ResourceClaimTemplate": [
+  [
+   "resourceclaimtemplate",
+   null
+  ],
+  [
+   "resource claim template",
+   null
+  ]
+ ],
+ "MutatingAdmissionPolicyBinding": [
+  [
+   "mutatingadmissionpolicybinding",
+   null
+  ],
+  [
+   "mutating admission policy binding",
+   null
+  ]
+ ],
+ "CertificateSigningRequest": [
+  [
+   "certificatesigningrequest",
+   null
+  ],
+  [
+   "certificate signing request",
+   "kubernetes"
+  ],
+  [
+   "csr",
+   "kubernetes"
+  ]
+ ],
+ "StorageClass": [
+  [
+   "storageclass",
+   null
+  ],
+  [
+   "storage class",
+   "kubernetes"
+  ],
+  [
+   "storageclasses",
+   null
+  ]
+ ],
+ "Node": [
+  [
+   "node",
+   "kubernetes"
+  ],
+  [
+   "nodes",
+   "kubectl"
+  ]
+ ]
+}

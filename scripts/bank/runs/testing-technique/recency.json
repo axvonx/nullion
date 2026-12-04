@@ -1,0 +1,18 @@
+{
+ "measured": "2026-12-01",
+ "since": "2024-12-01",
+ "tide": {
+  "wiki": 0.587,
+  "hn": 0.85
+ },
+ "rises": {
+  "regression testing": {
+   "how": "solo",
+   "signals": "hn \"regression test\": 79 in the two years to 2024-12, 150 since (115 of them in the last 12 months), by 70 people before and 140 since in 126 threads"
+  },
+  "smoke testing": {
+   "how": "solo",
+   "signals": "hn \"smoke tests\": 49 in the two years to 2024-12, 128 since (100 of them in the last 12 months), by 46 people before and 120 since in 118 threads"
+  }
+ }
+}

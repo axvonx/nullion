@@ -1,0 +1,594 @@
+{
+ "IBM InfoSphere Streams": [
+  [
+   "infosphere streams",
+   null
+  ],
+  [
+   "ibm streams",
+   null
+  ],
+  [
+   "ibm infosphere streams",
+   null
+  ]
+ ],
+ "Differential Dataflow": [
+  [
+   "differential dataflow",
+   null
+  ]
+ ],
+ "Hazelcast Jet": [
+  [
+   "hazelcast jet",
+   null
+  ]
+ ],
+ "Faust": [
+  [
+   "faust",
+   "kafka"
+  ],
+  [
+   "faust",
+   "streaming"
+  ]
+ ],
+ "Lambda architecture": [
+  [
+   "lambda architecture",
+   null
+  ]
+ ],
+ "Siddhi": [
+  [
+   "siddhi",
+   null
+  ]
+ ],
+ "Asynchronous barrier snapshotting": [
+  [
+   "asynchronous barrier snapshotting",
+   null
+  ],
+  [
+   "abs",
+   "snapshotting"
+  ]
+ ],
+ "Spark Structured Streaming": [
+  [
+   "structured streaming",
+   "spark"
+  ],
+  [
+   "spark streaming",
+   null
+  ],
+  [
+   "spark structured streaming",
+   null
+  ]
+ ],
+ "Pulsar Functions": [
+  [
+   "pulsar functions",
+   null
+  ]
+ ],
+ "Boyer–Moore majority vote algorithm": [
+  [
+   "boyer-moore majority vote",
+   null
+  ],
+  [
+   "boyer-moore voting algorithm",
+   null
+  ],
+  [
+   "majority vote algorithm",
+   "boyer"
+  ]
+ ],
+ "SQLstream": [
+  [
+   "sqlstream",
+   null
+  ]
+ ],
+ "Esper": [
+  [
+   "esper",
+   "cep"
+  ],
+  [
+   "espertech",
+   null
+  ]
+ ],
+ "MillWheel": [
+  [
+   "millwheel",
+   null
+  ],
+  [
+   "google millwheel",
+   null
+  ]
+ ],
+ "Kafka Streams": [
+  [
+   "kafka streams",
+   null
+  ],
+  [
+   "kstreams",
+   null
+  ]
+ ],
+ "Cayuga": [
+  [
+   "cayuga",
+   "event"
+  ],
+  [
+   "cayuga",
+   "stream"
+  ]
+ ],
+ "Pathway": [
+  [
+   "pathway",
+   "streaming"
+  ],
+  [
+   "pathway",
+   "python"
+  ]
+ ],
+ "Apache Samza": [
+  [
+   "apache samza",
+   null
+  ],
+  [
+   "samza",
+   null
+  ]
+ ],
+ "Akka Streams": [
+  [
+   "akka streams",
+   null
+  ]
+ ],
+ "Apache Flink": [
+  [
+   "apache flink",
+   null
+  ],
+  [
+   "flink",
+   null
+  ]
+ ],
+ "Apache Flink Stateful Functions": [
+  [
+   "flink stateful functions",
+   null
+  ],
+  [
+   "statefun",
+   null
+  ],
+  [
+   "stateful functions",
+   "flink"
+  ]
+ ],
+ "Mantis": [
+  [
+   "netflix mantis",
+   null
+  ],
+  [
+   "mantis",
+   "netflix"
+  ],
+  [
+   "mantis",
+   "streaming"
+  ]
+ ],
+ "Bytewax": [
+  [
+   "bytewax",
+   null
+  ]
+ ],
+ "Arroyo": [
+  [
+   "arroyo",
+   "streaming"
+  ],
+  [
+   "arroyo",
+   "sql"
+  ]
+ ],
+ "The Dataflow model": [
+  [
+   "dataflow model",
+   "streaming"
+  ],
+  [
+   "dataflow model",
+   "unbounded"
+  ]
+ ],
+ "Flink CEP": [
+  [
+   "flink cep",
+   null
+  ]
+ ],
+ "S-Store": [
+  [
+   "s-store",
+   null
+  ]
+ ],
+ "Apache Beam": [
+  [
+   "apache beam",
+   null
+  ],
+  [
+   "beam",
+   "dataflow"
+  ],
+  [
+   "beam",
+   "pipeline"
+  ]
+ ],
+ "Apache Heron": [
+  [
+   "apache heron",
+   null
+  ],
+  [
+   "heron",
+   "twitter"
+  ]
+ ],
+ "ksqlDB": [
+  [
+   "ksqldb",
+   null
+  ],
+  [
+   "ksql",
+   null
+  ]
+ ],
+ "Watermarks": [
+  [
+   "watermarks",
+   "streaming"
+  ],
+  [
+   "watermark",
+   "event-time"
+  ],
+  [
+   "watermarks",
+   "flink"
+  ]
+ ],
+ "TelegraphCQ": [
+  [
+   "telegraphcq",
+   null
+  ]
+ ],
+ "Aurora": [
+  [
+   "aurora",
+   "stream"
+  ],
+  [
+   "aurora",
+   "borealis"
+  ]
+ ],
+ "Apache Storm": [
+  [
+   "apache storm",
+   null
+  ],
+  [
+   "storm",
+   "topology"
+  ],
+  [
+   "storm",
+   "streaming"
+  ]
+ ],
+ "Timely Dataflow": [
+  [
+   "timely dataflow",
+   null
+  ]
+ ],
+ "NiagaraCQ": [
+  [
+   "niagaracq",
+   null
+  ]
+ ],
+ "Punctuations": [
+  [
+   "punctuations",
+   "stream"
+  ],
+  [
+   "punctuation",
+   "streams"
+  ]
+ ],
+ "Trill": [
+  [
+   "trill",
+   "microsoft"
+  ],
+  [
+   "trill",
+   "streaming"
+  ]
+ ],
+ "Materialize": [
+  [
+   "materialize",
+   "streaming"
+  ],
+  [
+   "materialize",
+   "sql"
+  ],
+  [
+   "materialize",
+   "dbt"
+  ]
+ ],
+ "Amazon Managed Service for Apache Flink": [
+  [
+   "managed service for apache flink",
+   null
+  ],
+  [
+   "kinesis data analytics",
+   null
+  ],
+  [
+   "amazon kinesis data analytics",
+   null
+  ],
+  [
+   "kda",
+   "flink"
+  ]
+ ],
+ "Naiad": [
+  [
+   "naiad",
+   "dataflow"
+  ],
+  [
+   "naiad",
+   "timely"
+  ]
+ ],
+ "S4": [
+  [
+   "simple scalable streaming system",
+   null
+  ]
+ ],
+ "RisingWave": [
+  [
+   "risingwave",
+   null
+  ]
+ ],
+ "Project Reactor": [
+  [
+   "project reactor",
+   null
+  ],
+  [
+   "reactor",
+   "flux"
+  ]
+ ],
+ "System S": [
+  [
+   "ibm system s",
+   null
+  ],
+  [
+   "system s",
+   "streams"
+  ]
+ ],
+ "Google Cloud Dataflow": [
+  [
+   "google cloud dataflow",
+   null
+  ],
+  [
+   "cloud dataflow",
+   null
+  ],
+  [
+   "gcp dataflow",
+   null
+  ]
+ ],
+ "Lossy Count Algorithm": [
+  [
+   "lossy counting",
+   null
+  ],
+  [
+   "lossy count algorithm",
+   null
+  ]
+ ],
+ "Apache Gearpump": [
+  [
+   "gearpump",
+   null
+  ],
+  [
+   "apache gearpump",
+   null
+  ]
+ ],
+ "PipelineDB": [
+  [
+   "pipelinedb",
+   null
+  ]
+ ],
+ "Azure Stream Analytics": [
+  [
+   "azure stream analytics",
+   null
+  ]
+ ],
+ "STREAM": [
+  [
+   "stream",
+   "cql"
+  ],
+  [
+   "stream",
+   "stanford"
+  ]
+ ],
+ "Muppet": [
+  [
+   "muppet",
+   "mapupdate"
+  ],
+  [
+   "muppet",
+   "streaming"
+  ]
+ ],
+ "SASE": [
+  [
+   "sase",
+   "event"
+  ],
+  [
+   "sase",
+   "cep"
+  ]
+ ],
+ "Wallaroo": [
+  [
+   "wallaroo",
+   "streaming"
+  ],
+  [
+   "wallaroo",
+   "data"
+  ]
+ ],
+ "Medusa": [
+  [
+   "medusa",
+   "stream"
+  ]
+ ],
+ "Borealis": [
+  [
+   "borealis",
+   "stream"
+  ],
+  [
+   "borealis",
+   "aurora"
+  ]
+ ],
+ "Kappa architecture": [
+  [
+   "kappa architecture",
+   null
+  ]
+ ],
+ "Misra–Gries heavy hitters algorithm": [
+  [
+   "misra-gries",
+   null
+  ],
+  [
+   "misra-gries summary",
+   null
+  ],
+  [
+   "misra-gries",
+   "heavy"
+  ]
+ ],
+ "Striim": [
+  [
+   "striim",
+   null
+  ]
+ ],
+ "Discretized Streams": [
+  [
+   "discretized streams",
+   null
+  ],
+  [
+   "d-streams",
+   null
+  ],
+  [
+   "dstreams",
+   "spark"
+  ]
+ ],
+ "Apache Apex": [
+  [
+   "apache apex",
+   null
+  ],
+  [
+   "apex",
+   "streaming"
+  ]
+ ],
+ "Drools Fusion": [
+  [
+   "drools fusion",
+   null
+  ]
+ ],
+ "Google Photon": [
+  [
+   "photon",
+   "joining"
+  ],
+  [
+   "photon",
+   "google"
+  ]
+ ]
+}

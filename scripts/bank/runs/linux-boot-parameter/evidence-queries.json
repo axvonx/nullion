@@ -1,0 +1,1256 @@
+{
+ "rootwait": [
+  [
+   "rootwait",
+   null
+  ]
+ ],
+ "nohz_full": [
+  [
+   "nohz_full",
+   null
+  ],
+  [
+   "nohz_full=",
+   null
+  ]
+ ],
+ "kvm.nx_huge_pages": [
+  [
+   "kvm.nx_huge_pages",
+   null
+  ],
+  [
+   "nx_huge_pages",
+   null
+  ]
+ ],
+ "kgdbwait": [
+  [
+   "kgdbwait",
+   null
+  ]
+ ],
+ "psi": [
+  [
+   "psi",
+   "cgroup"
+  ]
+ ],
+ "spectre_bhi": [
+  [
+   "spectre_bhi",
+   null
+  ],
+  [
+   "spectre_bhi=off",
+   null
+  ]
+ ],
+ "spectre_v2": [
+  [
+   "spectre_v2=off",
+   null
+  ],
+  [
+   "spectre_v2",
+   null
+  ]
+ ],
+ "ipv6.disable": [
+  [
+   "ipv6.disable=1",
+   null
+  ],
+  [
+   "ipv6.disable",
+   null
+  ]
+ ],
+ "hugepages": [
+  [
+   "hugepages=",
+   null
+  ],
+  [
+   "hugepages",
+   "cmdline"
+  ]
+ ],
+ "apparmor": [
+  [
+   "apparmor=0",
+   null
+  ],
+  [
+   "apparmor=1",
+   null
+  ],
+  [
+   "apparmor",
+   "cmdline"
+  ]
+ ],
+ "nosmap": [
+  [
+   "nosmap",
+   null
+  ]
+ ],
+ "workqueue.watchdog_thresh": [
+  [
+   "workqueue.watchdog_thresh",
+   null
+  ]
+ ],
+ "panic": [
+  [
+   "panic=10",
+   null
+  ],
+  [
+   "panic",
+   "cmdline"
+  ]
+ ],
+ "earlyprintk": [
+  [
+   "earlyprintk",
+   null
+  ]
+ ],
+ "noxsaves": [
+  [
+   "noxsaves",
+   null
+  ]
+ ],
+ "nomodeset": [
+  [
+   "nomodeset",
+   null
+  ]
+ ],
+ "isolcpus": [
+  [
+   "isolcpus",
+   null
+  ]
+ ],
+ "nvme.quirks": [
+  [
+   "nvme.quirks",
+   null
+  ]
+ ],
+ "pcie_ports": [
+  [
+   "pcie_ports=native",
+   null
+  ],
+  [
+   "pcie_ports",
+   null
+  ]
+ ],
+ "kgdboc": [
+  [
+   "kgdboc",
+   null
+  ]
+ ],
+ "noresume": [
+  [
+   "noresume",
+   null
+  ]
+ ],
+ "rcu_nocb_poll": [
+  [
+   "rcu_nocb_poll",
+   null
+  ]
+ ],
+ "slab_nomerge": [
+  [
+   "slab_nomerge",
+   null
+  ]
+ ],
+ "security": [
+  [
+   "security=selinux",
+   null
+  ],
+  [
+   "security=apparmor",
+   null
+  ],
+  [
+   "security",
+   "cmdline"
+  ]
+ ],
+ "noxsave": [
+  [
+   "noxsave",
+   null
+  ]
+ ],
+ "hung_task_panic": [],
+ "debug_pagealloc": [
+  [
+   "debug_pagealloc",
+   null
+  ]
+ ],
+ "percpu_alloc": [
+  [
+   "percpu_alloc",
+   null
+  ]
+ ],
+ "libata.force": [
+  [
+   "libata.force",
+   null
+  ]
+ ],
+ "nospectre_v2": [
+  [
+   "nospectre_v2",
+   null
+  ]
+ ],
+ "numa": [
+  [
+   "numa=off",
+   null
+  ],
+  [
+   "numa",
+   "cmdline"
+  ]
+ ],
+ "ramdisk_size": [
+  [
+   "ramdisk_size",
+   null
+  ]
+ ],
+ "hardlockup_all_cpu_backtrace": [
+  [
+   "hardlockup_all_cpu_backtrace",
+   null
+  ]
+ ],
+ "noirqdebug": [
+  [
+   "noirqdebug",
+   null
+  ]
+ ],
+ "nohibernate": [
+  [
+   "nohibernate",
+   null
+  ]
+ ],
+ "intel_iommu": [
+  [
+   "intel_iommu=on",
+   null
+  ],
+  [
+   "intel_iommu",
+   null
+  ]
+ ],
+ "slab_merge": [],
+ "tp_printk": [
+  [
+   "tp_printk",
+   null
+  ]
+ ],
+ "gather_data_sampling": [],
+ "rw": [
+  [
+   "rw init=",
+   null
+  ],
+  [
+   "root=/dev/sda1 rw",
+   null
+  ],
+  [
+   "rw single",
+   null
+  ],
+  [
+   "init=/bin/bash rw",
+   null
+  ]
+ ],
+ "slub_debug": [
+  [
+   "slub_debug",
+   null
+  ]
+ ],
+ "noapic": [
+  [
+   "noapic",
+   null
+  ]
+ ],
+ "idle": [
+  [
+   "idle=nomwait",
+   null
+  ],
+  [
+   "idle",
+   "cmdline"
+  ]
+ ],
+ "bootconfig": [
+  [
+   "bootconfig",
+   null
+  ]
+ ],
+ "swiotlb": [
+  [
+   "swiotlb=",
+   null
+  ],
+  [
+   "swiotlb=force",
+   null
+  ],
+  [
+   "swiotlb",
+   "cmdline"
+  ]
+ ],
+ "rdinit": [
+  [
+   "rdinit",
+   null
+  ]
+ ],
+ "iommu": [
+  [
+   "iommu=pt",
+   null
+  ],
+  [
+   "iommu=soft",
+   null
+  ],
+  [
+   "iommu",
+   "cmdline"
+  ]
+ ],
+ "srbds": [
+  [
+   "srbds=off",
+   null
+  ],
+  [
+   "srbds",
+   "kernel"
+  ]
+ ],
+ "keep_bootcon": [
+  [
+   "keep_bootcon",
+   null
+  ]
+ ],
+ "noefi": [
+  [
+   "noefi",
+   null
+  ]
+ ],
+ "disable_ipv6": [
+  [
+   "ipv6.disable_ipv6",
+   null
+  ],
+  [
+   "disable_ipv6=1",
+   null
+  ],
+  [
+   "disable_ipv6",
+   "kernel"
+  ]
+ ],
+ "ftrace": [
+  [
+   "ftrace=function",
+   null
+  ],
+  [
+   "ftrace=",
+   null
+  ],
+  [
+   "ftrace",
+   "cmdline"
+  ]
+ ],
+ "randomize_kstack_offset": [
+  [
+   "randomize_kstack_offset",
+   null
+  ]
+ ],
+ "retbleed": [
+  [
+   "retbleed=off",
+   null
+  ],
+  [
+   "retbleed=",
+   null
+  ]
+ ],
+ "mmio_stale_data": [
+  [
+   "mmio_stale_data",
+   null
+  ]
+ ],
+ "hugepagesz": [
+  [
+   "hugepagesz",
+   null
+  ]
+ ],
+ "pci": [
+  [
+   "pci=nomsi",
+   null
+  ],
+  [
+   "pci=noaer",
+   null
+  ],
+  [
+   "pci=realloc",
+   null
+  ]
+ ],
+ "mem": [
+  [
+   "mem=4g",
+   null
+  ],
+  [
+   "mem=512m",
+   null
+  ],
+  [
+   "mem",
+   "cmdline"
+  ]
+ ],
+ "hibernate": [
+  [
+   "hibernate=noresume",
+   null
+  ],
+  [
+   "hibernate",
+   "cmdline"
+  ]
+ ],
+ "memmap": [
+  [
+   "memmap=",
+   null
+  ],
+  [
+   "memmap",
+   "kernel"
+  ]
+ ],
+ "softlockup_panic": [
+  [
+   "softlockup_panic",
+   null
+  ]
+ ],
+ "ignore_loglevel": [
+  [
+   "ignore_loglevel",
+   null
+  ]
+ ],
+ "lapic": [
+  [
+   "lapic=",
+   null
+  ],
+  [
+   "lapic",
+   "kernel"
+  ]
+ ],
+ "evm": [
+  [
+   "evm=fix",
+   null
+  ],
+  [
+   "evm",
+   "cmdline"
+  ]
+ ],
+ "cpuidle.off": [
+  [
+   "cpuidle.off=1",
+   null
+  ],
+  [
+   "cpuidle.off",
+   null
+  ]
+ ],
+ "page_alloc.shuffle": [
+  [
+   "page_alloc.shuffle",
+   null
+  ]
+ ],
+ "dma_debug": [
+  [
+   "dma_debug",
+   null
+  ]
+ ],
+ "hpet": [
+  [
+   "hpet=disable",
+   null
+  ],
+  [
+   "hpet",
+   "cmdline"
+  ]
+ ],
+ "cgroup_no_v1": [
+  [
+   "cgroup_no_v1",
+   null
+  ]
+ ],
+ "selinux": [
+  [
+   "selinux=0",
+   null
+  ],
+  [
+   "selinux=1",
+   null
+  ],
+  [
+   "selinux",
+   "cmdline"
+  ]
+ ],
+ "amd_iommu": [
+  [
+   "amd_iommu=",
+   null
+  ],
+  [
+   "amd_iommu=off",
+   null
+  ],
+  [
+   "amd_iommu",
+   null
+  ]
+ ],
+ "irqpoll": [
+  [
+   "irqpoll",
+   null
+  ]
+ ],
+ "nokaslr": [
+  [
+   "nokaslr",
+   null
+  ]
+ ],
+ "printk.time": [
+  [
+   "printk.time=1",
+   null
+  ],
+  [
+   "printk.time",
+   null
+  ]
+ ],
+ "init": [
+  [
+   "init=/bin/bash",
+   null
+  ],
+  [
+   "init=/bin/sh",
+   null
+  ],
+  [
+   "init=/sbin/init",
+   null
+  ]
+ ],
+ "nopv": [
+  [
+   "nopv",
+   "paravirt"
+  ],
+  [
+   "nopv",
+   "kernel"
+  ]
+ ],
+ "reserve_mem": [],
+ "nfsrootdebug": [
+  [
+   "nfsrootdebug",
+   null
+  ]
+ ],
+ "resume": [
+  [
+   "resume=/dev/sda2",
+   null
+  ],
+  [
+   "resume=uuid",
+   null
+  ],
+  [
+   "resume",
+   "swap"
+  ]
+ ],
+ "kernelcore": [
+  [
+   "kernelcore=",
+   null
+  ],
+  [
+   "kernelcore",
+   null
+  ]
+ ],
+ "processor.max_cstate": [
+  [
+   "processor.max_cstate",
+   null
+  ]
+ ],
+ "tsc": [
+  [
+   "tsc=reliable",
+   null
+  ],
+  [
+   "tsc=nowatchdog",
+   null
+  ],
+  [
+   "tsc",
+   "cmdline"
+  ]
+ ],
+ "memblock": [
+  [
+   "memblock=debug",
+   null
+  ],
+  [
+   "memblock",
+   "cmdline"
+  ]
+ ],
+ "nosmt": [
+  [
+   "nosmt",
+   null
+  ],
+  [
+   "nosmt=force",
+   null
+  ]
+ ],
+ "nohlt": [
+  [
+   "nohlt",
+   null
+  ]
+ ],
+ "page_poison": [],
+ "acpi": [
+  [
+   "acpi=off",
+   null
+  ],
+  [
+   "acpi",
+   "cmdline"
+  ]
+ ],
+ "noexec32": [
+  [
+   "noexec32",
+   null
+  ]
+ ],
+ "kfence.sample_interval": [
+  [
+   "kfence.sample_interval",
+   null
+  ]
+ ],
+ "mce": [
+  [
+   "mce=off",
+   null
+  ],
+  [
+   "mce",
+   "kernel"
+  ]
+ ],
+ "tsx_async_abort": [
+  [
+   "tsx_async_abort",
+   null
+  ],
+  [
+   "tsx_async_abort=off",
+   null
+  ]
+ ],
+ "vmalloc": [
+  [
+   "vmalloc=256m",
+   null
+  ],
+  [
+   "vmalloc",
+   "cmdline"
+  ]
+ ],
+ "intel_idle.max_cstate": [
+  [
+   "intel_idle.max_cstate",
+   null
+  ]
+ ],
+ "efi": [
+  [
+   "efi=noruntime",
+   null
+  ],
+  [
+   "efi=debug",
+   null
+  ],
+  [
+   "efi",
+   "cmdline"
+  ]
+ ],
+ "rcu_nocbs": [
+  [
+   "rcu_nocbs",
+   null
+  ]
+ ],
+ "earlycon": [
+  [
+   "earlycon",
+   null
+  ]
+ ],
+ "maxcpus": [
+  [
+   "maxcpus=",
+   null
+  ],
+  [
+   "maxcpus",
+   null
+  ]
+ ],
+ "ima_appraise": [
+  [
+   "ima_appraise=",
+   null
+  ],
+  [
+   "ima_appraise",
+   null
+  ]
+ ],
+ "ro": [
+  [
+   "ro quiet",
+   null
+  ],
+  [
+   "ro root",
+   null
+  ],
+  [
+   "ro single",
+   null
+  ]
+ ],
+ "integrity_audit": [],
+ "nfsroot": [
+  [
+   "nfsroot=",
+   null
+  ],
+  [
+   "nfsroot",
+   null
+  ]
+ ],
+ "audit": [
+  [
+   "audit",
+   "cmdline"
+  ]
+ ],
+ "loglevel": [
+  [
+   "loglevel=3",
+   null
+  ],
+  [
+   "loglevel",
+   "kernel"
+  ]
+ ],
+ "reg_file_data_sampling": [],
+ "quiet": [
+  [
+   "quiet splash",
+   null
+  ],
+  [
+   "quiet",
+   "grub"
+  ]
+ ],
+ "transparent_hugepage": [
+  [
+   "transparent_hugepage=",
+   null
+  ],
+  [
+   "transparent_hugepage",
+   null
+  ]
+ ],
+ "nox2apic": [
+  [
+   "nox2apic",
+   null
+  ]
+ ],
+ "vmscape": [
+  [
+   "vmscape=off",
+   null
+  ],
+  [
+   "vmscape",
+   null
+  ]
+ ],
+ "mitigations": [
+  [
+   "mitigations=off",
+   null
+  ],
+  [
+   "mitigations",
+   "kernel"
+  ]
+ ],
+ "debug": [
+  [
+   "debug",
+   "cmdline"
+  ],
+  [
+   "debug",
+   "grub"
+  ]
+ ],
+ "spec_store_bypass_disable": [
+  [
+   "ssbd",
+   "cmdline"
+  ]
+ ],
+ "rootfstype": [
+  [
+   "rootfstype",
+   null
+  ]
+ ],
+ "lockdown": [
+  [
+   "lockdown=integrity",
+   null
+  ],
+  [
+   "lockdown=confidentiality",
+   null
+  ],
+  [
+   "lockdown",
+   "cmdline"
+  ]
+ ],
+ "root": [
+  [
+   "root=/dev/sda1",
+   null
+  ],
+  [
+   "root=uuid",
+   null
+  ]
+ ],
+ "memtest": [
+  [
+   "memtest=4",
+   null
+  ],
+  [
+   "memtest",
+   "cmdline"
+  ]
+ ],
+ "console": [
+  [
+   "console=ttys0",
+   null
+  ],
+  [
+   "console=tty0",
+   null
+  ],
+  [
+   "console",
+   "cmdline"
+  ]
+ ],
+ "initrd": [
+  [
+   "initrd=",
+   null
+  ],
+  [
+   "initrd",
+   "cmdline"
+  ]
+ ],
+ "nopcid": [
+  [
+   "nopcid",
+   null
+  ]
+ ],
+ "cgroup_disable": [
+  [
+   "cgroup_disable=memory",
+   null
+  ],
+  [
+   "cgroup_disable",
+   null
+  ]
+ ],
+ "oops": [
+  [
+   "oops=panic",
+   null
+  ],
+  [
+   "oops",
+   "kernel"
+  ]
+ ],
+ "pti": [
+  [
+   "pti=off",
+   null
+  ],
+  [
+   "nopti",
+   null
+  ],
+  [
+   "kpti",
+   null
+  ],
+  [
+   "page table isolation",
+   null
+  ]
+ ],
+ "noexec": [
+  [
+   "noexec",
+   "kernel"
+  ],
+  [
+   "noexec",
+   "boot"
+  ]
+ ],
+ "init_on_free": [
+  [
+   "init_on_free",
+   null
+  ]
+ ],
+ "rcupdate.rcu_expedited": [
+  [
+   "rcupdate.rcu_expedited",
+   null
+  ],
+  [
+   "rcu_expedited",
+   null
+  ]
+ ],
+ "movable_node": [],
+ "init_on_alloc": [
+  [
+   "init_on_alloc",
+   null
+  ]
+ ],
+ "nohz": [
+  [
+   "nohz",
+   null
+  ],
+  [
+   "nohz_full",
+   null
+  ]
+ ],
+ "crashkernel": [
+  [
+   "crashkernel",
+   null
+  ]
+ ],
+ "numa_balancing": [
+  [
+   "numa_balancing",
+   null
+  ],
+  [
+   "autonuma",
+   null
+  ]
+ ],
+ "nowatchdog": [
+  [
+   "nowatchdog",
+   null
+  ]
+ ],
+ "scsi_mod.scan": [
+  [
+   "scsi_mod.scan",
+   null
+  ]
+ ],
+ "vsyscall": [
+  [
+   "vsyscall=none",
+   null
+  ],
+  [
+   "vsyscall=emulate",
+   null
+  ],
+  [
+   "vsyscall",
+   "kernel"
+  ]
+ ],
+ "enforcing": [
+  [
+   "enforcing=0",
+   null
+  ],
+  [
+   "enforcing",
+   "selinux"
+  ]
+ ],
+ "threadirqs": [
+  [
+   "threadirqs",
+   null
+  ]
+ ],
+ "pcie_aspm": [
+  [
+   "pcie_aspm",
+   null
+  ],
+  [
+   "pcie_aspm=off",
+   null
+  ],
+  [
+   "aspm",
+   "kernel"
+  ]
+ ],
+ "usbcore.autosuspend": [
+  [
+   "usbcore.autosuspend",
+   null
+  ]
+ ],
+ "modprobe.blacklist": [
+  [
+   "modprobe.blacklist",
+   null
+  ]
+ ],
+ "kmemleak": [
+  [
+   "kmemleak",
+   null
+  ]
+ ],
+ "elevator": [
+  [
+   "elevator",
+   "kernel"
+  ],
+  [
+   "elevator",
+   "iosched"
+  ]
+ ],
+ "mds": [
+  [
+   "mds=off",
+   null
+  ],
+  [
+   "microarchitectural data sampling",
+   null
+  ],
+  [
+   "mds",
+   "mitigation"
+  ]
+ ],
+ "rootdelay": [
+  [
+   "rootdelay",
+   null
+  ]
+ ],
+ "movablecore": [
+  [
+   "movablecore",
+   null
+  ]
+ ],
+ "ima_policy": [
+  [
+   "ima_policy",
+   null
+  ]
+ ],
+ "rootflags": [
+  [
+   "rootflags",
+   null
+  ]
+ ],
+ "l1tf": [
+  [
+   "l1tf",
+   null
+  ],
+  [
+   "l1 terminal fault",
+   null
+  ]
+ ],
+ "clocksource": [
+  [
+   "clocksource",
+   "kernel"
+  ],
+  [
+   "clocksource",
+   "tsc"
+  ],
+  [
+   "clocksource",
+   "boot"
+  ]
+ ],
+ "ima": [
+  [
+   "ima_appraise",
+   null
+  ],
+  [
+   "integrity measurement architecture",
+   null
+  ],
+  [
+   "ima",
+   "kernel"
+  ]
+ ],
+ "lsm": [
+  [
+   "lsm",
+   "apparmor"
+  ],
+  [
+   "lsm",
+   "boot"
+  ]
+ ],
+ "nmi_watchdog": [
+  [
+   "nmi_watchdog",
+   null
+  ]
+ ]
+}

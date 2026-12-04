@@ -294,5 +294,21 @@
  "Halstead volume": {
   "score": 1.46,
   "confidence": 0.68
+ },
+ "statement coverage": {
+  "score": 3.17,
+  "confidence": 0.52
+ },
+ "error rate": {
+  "score": 3.66,
+  "confidence": 0.24
+ },
+ "function coverage": {
+  "score": 3.25,
+  "confidence": 0.31
+ },
+ "burndown": {
+  "score": 2.56,
+  "confidence": 0.42
  }
 }

@@ -1,0 +1,1412 @@
+{
+ "UNIQUE": [
+  [
+   "unique",
+   "excel"
+  ],
+  [
+   "unique",
+   "formula"
+  ]
+ ],
+ "DGET": [
+  [
+   "dget",
+   null
+  ]
+ ],
+ "NOW": [
+  [
+   "now",
+   "excel"
+  ],
+  [
+   "now",
+   "formula"
+  ]
+ ],
+ "AND": [
+  [
+   "and",
+   "excel"
+  ],
+  [
+   "and",
+   "formula"
+  ]
+ ],
+ "WEEKDAY": [
+  [
+   "weekday",
+   "excel"
+  ],
+  [
+   "weekday",
+   "formula"
+  ]
+ ],
+ "DSTDEV": [
+  [
+   "dstdev",
+   null
+  ]
+ ],
+ "IF": [
+  [
+   "if function",
+   null
+  ],
+  [
+   "if formula",
+   null
+  ],
+  [
+   "nested if",
+   null
+  ],
+  [
+   "if statement excel",
+   null
+  ]
+ ],
+ "PROPER": [
+  [
+   "proper",
+   "excel"
+  ],
+  [
+   "proper",
+   "formula"
+  ]
+ ],
+ "GROUPBY": [
+  [
+   "groupby",
+   "excel"
+  ],
+  [
+   "groupby",
+   "formula"
+  ]
+ ],
+ "TODAY": [
+  [
+   "today",
+   "excel"
+  ],
+  [
+   "today",
+   "formula"
+  ]
+ ],
+ "PERCENTRANK": [
+  [
+   "percentrank",
+   null
+  ],
+  [
+   "percentrank.inc",
+   null
+  ]
+ ],
+ "SUMPRODUCT": [
+  [
+   "sumproduct",
+   null
+  ]
+ ],
+ "DSTDEVP": [
+  [
+   "dstdevp",
+   null
+  ]
+ ],
+ "SORT": [
+  [
+   "sort",
+   "excel"
+  ],
+  [
+   "sort",
+   "formula"
+  ]
+ ],
+ "LOG": [
+  [
+   "log",
+   "excel"
+  ],
+  [
+   "log",
+   "formula"
+  ]
+ ],
+ "MATCH": [
+  [
+   "match",
+   "excel"
+  ],
+  [
+   "match",
+   "formula"
+  ]
+ ],
+ "CEILING.PRECISE": [
+  [
+   "ceiling.precise",
+   null
+  ],
+  [
+   "ceilingprecise",
+   null
+  ]
+ ],
+ "HYPERLINK": [
+  [
+   "hyperlink",
+   "excel"
+  ],
+  [
+   "hyperlink",
+   "formula"
+  ]
+ ],
+ "SUMIF": [
+  [
+   "sumif",
+   null
+  ]
+ ],
+ "DATEVALUE": [
+  [
+   "datevalue",
+   null
+  ]
+ ],
+ "DVAR": [
+  [
+   "dvar",
+   null
+  ]
+ ],
+ "FLOOR.PRECISE": [
+  [
+   "floor.precise",
+   null
+  ],
+  [
+   "floorprecise",
+   null
+  ]
+ ],
+ "SQRTPI": [
+  [
+   "sqrtpi",
+   null
+  ]
+ ],
+ "REGEXEXTRACT": [
+  [
+   "regexextract",
+   null
+  ]
+ ],
+ "ROWS": [
+  [
+   "rows",
+   "excel"
+  ],
+  [
+   "rows",
+   "formula"
+  ]
+ ],
+ "GOOGLEFINANCE": [
+  [
+   "googlefinance",
+   null
+  ]
+ ],
+ "CHOOSE": [
+  [
+   "choose",
+   "excel"
+  ],
+  [
+   "choose",
+   "formula"
+  ]
+ ],
+ "GCD": [
+  [
+   "gcd",
+   "excel"
+  ],
+  [
+   "greatest common divisor",
+   "excel"
+  ]
+ ],
+ "DSUM": [
+  [
+   "dsum",
+   null
+  ]
+ ],
+ "UNICHAR": [
+  [
+   "unichar",
+   null
+  ]
+ ],
+ "ISOWEEKNUM": [
+  [
+   "isoweeknum",
+   null
+  ],
+  [
+   "iso week number",
+   "excel"
+  ]
+ ],
+ "T.DIST.2T": [
+  [
+   "t.dist.2t",
+   null
+  ],
+  [
+   "tdist2t",
+   null
+  ]
+ ],
+ "T.DIST.RT": [
+  [
+   "t.dist.rt",
+   null
+  ],
+  [
+   "tdistrt",
+   null
+  ]
+ ],
+ "MAX": [
+  [
+   "max",
+   "excel"
+  ],
+  [
+   "max",
+   "formula"
+  ]
+ ],
+ "FACTDOUBLE": [
+  [
+   "factdouble",
+   null
+  ],
+  [
+   "double factorial",
+   "excel"
+  ]
+ ],
+ "VLOOKUP": [
+  [
+   "vlookup",
+   null
+  ]
+ ],
+ "REGEXREPLACE": [
+  [
+   "regexreplace",
+   null
+  ]
+ ],
+ "POISSON": [
+  [
+   "poisson.dist",
+   null
+  ],
+  [
+   "poisson",
+   "excel"
+  ]
+ ],
+ "EOMONTH": [
+  [
+   "eomonth",
+   null
+  ]
+ ],
+ "SUBTOTAL": [
+  [
+   "subtotal",
+   "excel"
+  ],
+  [
+   "subtotal",
+   "formula"
+  ]
+ ],
+ "DELTA": [
+  [
+   "delta",
+   "excel"
+  ],
+  [
+   "kronecker delta",
+   "excel"
+  ]
+ ],
+ "FILTER": [
+  [
+   "filter",
+   "excel"
+  ],
+  [
+   "filter",
+   "formula"
+  ]
+ ],
+ "INDEX": [
+  [
+   "index",
+   "excel"
+  ],
+  [
+   "index",
+   "formula"
+  ]
+ ],
+ "DPRODUCT": [
+  [
+   "dproduct",
+   null
+  ]
+ ],
+ "COUNTIFS": [
+  [
+   "countifs",
+   null
+  ]
+ ],
+ "BIN2DEC": [
+  [
+   "bin2dec",
+   null
+  ]
+ ],
+ "COUNTIF": [
+  [
+   "countif",
+   null
+  ]
+ ],
+ "OFFSET": [
+  [
+   "offset",
+   "excel"
+  ],
+  [
+   "offset",
+   "formula"
+  ]
+ ],
+ "SUMIFS": [
+  [
+   "sumifs",
+   null
+  ]
+ ],
+ "MAP": [
+  [
+   "map",
+   "lambda"
+  ],
+  [
+   "map",
+   "excel"
+  ]
+ ],
+ "DMIN": [
+  [
+   "dmin",
+   "excel"
+  ],
+  [
+   "dmin",
+   "formula"
+  ]
+ ],
+ "EDATE": [
+  [
+   "edate",
+   null
+  ]
+ ],
+ "HEX2DEC": [
+  [
+   "hex2dec",
+   null
+  ]
+ ],
+ "SUM": [
+  [
+   "sum",
+   "excel"
+  ],
+  [
+   "sum",
+   "formula"
+  ]
+ ],
+ "TIME": [
+  [
+   "time",
+   "excel"
+  ],
+  [
+   "time",
+   "formula"
+  ]
+ ],
+ "PERCENTILE.INC": [
+  [
+   "percentile.inc",
+   null
+  ]
+ ],
+ "VALUE": [
+  [
+   "value",
+   "excel"
+  ],
+  [
+   "value",
+   "formula"
+  ]
+ ],
+ "LOOKUP": [
+  [
+   "lookup",
+   "excel"
+  ],
+  [
+   "lookup",
+   "formula"
+  ]
+ ],
+ "CEILING.MATH": [
+  [
+   "ceiling.math",
+   null
+  ],
+  [
+   "ceilingmath",
+   null
+  ]
+ ],
+ "COLUMN": [
+  [
+   "column",
+   "excel"
+  ],
+  [
+   "column",
+   "formula"
+  ]
+ ],
+ "SUMX2MY2": [
+  [
+   "sumx2my2",
+   null
+  ]
+ ],
+ "SHEET": [
+  [
+   "sheet",
+   "formula"
+  ],
+  [
+   "sheet",
+   "excel"
+  ]
+ ],
+ "FORECAST": [
+  [
+   "forecast",
+   "excel"
+  ],
+  [
+   "forecast",
+   "formula"
+  ]
+ ],
+ "AVERAGEIFS": [
+  [
+   "averageifs",
+   null
+  ]
+ ],
+ "SUMXMY2": [
+  [
+   "sumxmy2",
+   null
+  ]
+ ],
+ "DATE": [
+  [
+   "date",
+   "excel"
+  ],
+  [
+   "date",
+   "formula"
+  ]
+ ],
+ "WEEKNUM": [
+  [
+   "weeknum",
+   null
+  ]
+ ],
+ "HLOOKUP": [
+  [
+   "hlookup",
+   null
+  ]
+ ],
+ "TEXTJOIN": [
+  [
+   "textjoin",
+   null
+  ]
+ ],
+ "MAXIFS": [
+  [
+   "maxifs",
+   null
+  ]
+ ],
+ "DCOUNTA": [
+  [
+   "dcounta",
+   null
+  ]
+ ],
+ "DOLLARDE": [
+  [
+   "dollarde",
+   null
+  ]
+ ],
+ "DCOUNT": [
+  [
+   "dcount",
+   null
+  ]
+ ],
+ "STANDARDIZE": [
+  [
+   "standardize",
+   "excel"
+  ],
+  [
+   "standardize",
+   "formula"
+  ]
+ ],
+ "COMPLEX": [
+  [
+   "complex",
+   "excel"
+  ],
+  [
+   "complex",
+   "formula"
+  ]
+ ],
+ "ISNUMBER": [
+  [
+   "isnumber",
+   null
+  ]
+ ],
+ "XIRR": [
+  [
+   "xirr",
+   null
+  ]
+ ],
+ "LEFT": [
+  [
+   "left",
+   "excel"
+  ],
+  [
+   "left",
+   "formula"
+  ]
+ ],
+ "COUNTA": [
+  [
+   "counta",
+   null
+  ]
+ ],
+ "PMT": [
+  [
+   "pmt",
+   "excel"
+  ],
+  [
+   "pmt",
+   "formula"
+  ]
+ ],
+ "CONCAT": [
+  [
+   "concat",
+   "excel"
+  ],
+  [
+   "concat",
+   "formula"
+  ]
+ ],
+ "ISBLANK": [
+  [
+   "isblank",
+   null
+  ]
+ ],
+ "SUBSTITUTE": [
+  [
+   "substitute",
+   "excel"
+  ],
+  [
+   "substitute",
+   "formula"
+  ]
+ ],
+ "IMAGINARY": [
+  [
+   "imaginary",
+   "excel"
+  ],
+  [
+   "imaginary",
+   "formula"
+  ]
+ ],
+ "SUMX2PY2": [
+  [
+   "sumx2py2",
+   null
+  ]
+ ],
+ "LET": [
+  [
+   "let",
+   "lambda"
+  ],
+  [
+   "let",
+   "excel"
+  ]
+ ],
+ "DVARP": [
+  [
+   "dvarp",
+   null
+  ]
+ ],
+ "RANK": [
+  [
+   "rank.eq",
+   null
+  ],
+  [
+   "rank",
+   "excel"
+  ]
+ ],
+ "NPV": [
+  [
+   "npv",
+   "excel"
+  ],
+  [
+   "npv",
+   "spreadsheet"
+  ]
+ ],
+ "MODE": [
+  [
+   "mode.sngl",
+   null
+  ],
+  [
+   "mode",
+   "excel"
+  ]
+ ],
+ "AREAS": [
+  [
+   "areas",
+   "excel"
+  ],
+  [
+   "areas",
+   "formula"
+  ]
+ ],
+ "CORREL": [
+  [
+   "correl",
+   null
+  ]
+ ],
+ "COLUMNS": [
+  [
+   "columns",
+   "excel"
+  ],
+  [
+   "columns",
+   "formula"
+  ]
+ ],
+ "AVERAGE": [
+  [
+   "average",
+   "excel"
+  ],
+  [
+   "average",
+   "formula"
+  ]
+ ],
+ "AVERAGEIF": [
+  [
+   "averageif",
+   null
+  ]
+ ],
+ "DAYS": [
+  [
+   "days",
+   "excel"
+  ],
+  [
+   "days",
+   "formula"
+  ]
+ ],
+ "DEC2BIN": [
+  [
+   "dec2bin",
+   null
+  ]
+ ],
+ "OR": [
+  [
+   "or function",
+   null
+  ],
+  [
+   "or formula",
+   null
+  ],
+  [
+   "or excel",
+   null
+  ]
+ ],
+ "OCT2DEC": [
+  [
+   "oct2dec",
+   null
+  ]
+ ],
+ "NETWORKDAYS": [
+  [
+   "networkdays",
+   null
+  ]
+ ],
+ "SLOPE": [
+  [
+   "slope",
+   "excel"
+  ],
+  [
+   "slope",
+   "formula"
+  ]
+ ],
+ "TRIM": [
+  [
+   "trim",
+   "excel"
+  ],
+  [
+   "trim",
+   "formula"
+  ]
+ ],
+ "BESSELJ": [
+  [
+   "besselj",
+   "excel"
+  ],
+  [
+   "besselj",
+   "spreadsheet"
+  ]
+ ],
+ "IFERROR": [
+  [
+   "iferror",
+   null
+  ]
+ ],
+ "REPLACE": [
+  [
+   "replace",
+   "excel"
+  ],
+  [
+   "replace",
+   "formula"
+  ]
+ ],
+ "DEC2HEX": [
+  [
+   "dec2hex",
+   null
+  ]
+ ],
+ "STDEV.S": [
+  [
+   "stdev.s",
+   null
+  ]
+ ],
+ "DAVERAGE": [
+  [
+   "daverage",
+   null
+  ]
+ ],
+ "CONCATENATE": [
+  [
+   "concatenate",
+   "excel"
+  ],
+  [
+   "concatenate",
+   "formula"
+  ]
+ ],
+ "COUNT": [
+  [
+   "count",
+   "excel"
+  ],
+  [
+   "count",
+   "formula"
+  ]
+ ],
+ "ROUND": [
+  [
+   "round",
+   "excel"
+  ],
+  [
+   "round",
+   "formula"
+  ]
+ ],
+ "FLOOR.MATH": [
+  [
+   "floor.math",
+   null
+  ],
+  [
+   "floormath",
+   null
+  ]
+ ],
+ "IMREAL": [
+  [
+   "imreal",
+   null
+  ]
+ ],
+ "DMAX": [
+  [
+   "dmax",
+   "excel"
+  ],
+  [
+   "dmax",
+   "formula"
+  ]
+ ],
+ "MEDIAN": [
+  [
+   "median",
+   "excel"
+  ],
+  [
+   "median",
+   "formula"
+  ]
+ ],
+ "INDIRECT": [
+  [
+   "indirect",
+   "excel"
+  ],
+  [
+   "indirect",
+   "formula"
+  ]
+ ],
+ "T.DIST": [
+  [
+   "t.dist",
+   null
+  ],
+  [
+   "tdist",
+   "excel"
+  ]
+ ],
+ "XLOOKUP": [
+  [
+   "xlookup",
+   null
+  ]
+ ],
+ "IMPORTRANGE": [
+  [
+   "importrange",
+   null
+  ]
+ ],
+ "LCM": [
+  [
+   "lcm",
+   "excel"
+  ],
+  [
+   "least common multiple",
+   "excel"
+  ]
+ ],
+ "XMATCH": [
+  [
+   "xmatch",
+   null
+  ]
+ ],
+ "NORMINV": [
+  [
+   "norm.inv",
+   null
+  ],
+  [
+   "norminv",
+   null
+  ]
+ ],
+ "NORMDIST": [
+  [
+   "norm.dist",
+   null
+  ],
+  [
+   "normdist",
+   null
+  ]
+ ],
+ "REDUCE": [
+  [
+   "reduce",
+   "lambda"
+  ],
+  [
+   "reduce",
+   "excel"
+  ],
+  [
+   "reduce",
+   "array"
+  ]
+ ],
+ "ROMAN": [
+  [
+   "roman",
+   "excel"
+  ],
+  [
+   "roman",
+   "arabic"
+  ],
+  [
+   "roman",
+   "numeral"
+  ]
+ ],
+ "INTERCEPT": [
+  [
+   "intercept",
+   "excel"
+  ],
+  [
+   "intercept",
+   "slope"
+  ],
+  [
+   "intercept",
+   "regression"
+  ]
+ ],
+ "XNPV": [
+  [
+   "xnpv",
+   null
+  ]
+ ],
+ "MINIFS": [
+  [
+   "minifs",
+   null
+  ]
+ ],
+ "CHOOSECOLS": [
+  [
+   "choosecols",
+   null
+  ]
+ ],
+ "NORMSINV": [
+  [
+   "norm.s.inv",
+   null
+  ],
+  [
+   "normsinv",
+   null
+  ]
+ ],
+ "QUOTIENT": [
+  [
+   "quotient",
+   "excel"
+  ],
+  [
+   "quotient",
+   "mod"
+  ],
+  [
+   "quotient",
+   "division"
+  ]
+ ],
+ "WORKDAY.INTL": [
+  [
+   "workday.intl",
+   null
+  ]
+ ],
+ "ISREF": [
+  [
+   "isref",
+   null
+  ]
+ ],
+ "ERROR.TYPE": [
+  [
+   "error.type",
+   null
+  ],
+  [
+   "errortype",
+   "excel"
+  ]
+ ],
+ "SEQUENCE": [
+  [
+   "sequence",
+   "excel"
+  ],
+  [
+   "sequence",
+   "array"
+  ],
+  [
+   "sequence",
+   "spill"
+  ]
+ ],
+ "ADDRESS": [
+  [
+   "address",
+   "excel"
+  ],
+  [
+   "address",
+   "indirect"
+  ],
+  [
+   "address",
+   "cell"
+  ]
+ ],
+ "FREQUENCY": [
+  [
+   "frequency",
+   "excel"
+  ],
+  [
+   "frequency",
+   "array"
+  ],
+  [
+   "frequency",
+   "bins"
+  ]
+ ],
+ "RATE": [
+  [
+   "rate",
+   "excel"
+  ],
+  [
+   "rate",
+   "nper"
+  ],
+  [
+   "rate",
+   "pmt"
+  ]
+ ],
+ "IPMT": [
+  [
+   "ipmt",
+   null
+  ]
+ ],
+ "ISFORMULA": [
+  [
+   "isformula",
+   null
+  ]
+ ],
+ "REPT": [
+  [
+   "rept",
+   "excel"
+  ],
+  [
+   "rept",
+   "string"
+  ],
+  [
+   "rept",
+   "repeat"
+  ]
+ ],
+ "DAYS360": [
+  [
+   "days360",
+   null
+  ]
+ ],
+ "NORMSDIST": [
+  [
+   "norm.s.dist",
+   null
+  ],
+  [
+   "normsdist",
+   null
+  ]
+ ],
+ "IRR": [
+  [
+   "irr",
+   "excel"
+  ],
+  [
+   "irr",
+   "npv"
+  ],
+  [
+   "irr",
+   "cash"
+  ]
+ ],
+ "SCAN": [
+  [
+   "scan",
+   "lambda"
+  ],
+  [
+   "scan",
+   "excel"
+  ],
+  [
+   "scan",
+   "array"
+  ]
+ ],
+ "COVAR": [
+  [
+   "covariance.p",
+   null
+  ],
+  [
+   "covar",
+   "excel"
+  ],
+  [
+   "covar",
+   "covariance"
+  ]
+ ],
+ "LINEST": [
+  [
+   "linest",
+   null
+  ]
+ ],
+ "TREND": [
+  [
+   "trend",
+   "excel"
+  ],
+  [
+   "trend",
+   "forecast"
+  ],
+  [
+   "trend",
+   "linest"
+  ]
+ ],
+ "IMPRODUCT": [
+  [
+   "improduct",
+   null
+  ]
+ ],
+ "CODE": [
+  [
+   "code",
+   "excel"
+  ],
+  [
+   "code",
+   "char"
+  ],
+  [
+   "code",
+   "unicode"
+  ]
+ ],
+ "MIRR": [
+  [
+   "mirr",
+   null
+  ]
+ ],
+ "EXACT": [
+  [
+   "exact",
+   "excel"
+  ],
+  [
+   "exact",
+   "text"
+  ],
+  [
+   "exact",
+   "compare"
+  ]
+ ],
+ "IFNA": [
+  [
+   "ifna",
+   null
+  ]
+ ],
+ "COUNTBLANK": [
+  [
+   "countblank",
+   null
+  ]
+ ],
+ "ENCODEURL": [
+  [
+   "encodeurl",
+   null
+  ]
+ ],
+ "TIMEVALUE": [
+  [
+   "timevalue",
+   null
+  ]
+ ],
+ "MDETERM": [
+  [
+   "mdeterm",
+   null
+  ]
+ ],
+ "PPMT": [
+  [
+   "ppmt",
+   null
+  ]
+ ],
+ "YEARFRAC": [
+  [
+   "yearfrac",
+   null
+  ]
+ ],
+ "RANDARRAY": [
+  [
+   "randarray",
+   null
+  ]
+ ],
+ "NUMBERVALUE": [
+  [
+   "numbervalue",
+   null
+  ]
+ ],
+ "LAMBDA": [
+  [
+   "lambda",
+   "excel"
+  ],
+  [
+   "lambda",
+   "spreadsheet"
+  ],
+  [
+   "lambda",
+   "let"
+  ]
+ ],
+ "T": [],
+ "NA": []
+}

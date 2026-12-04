@@ -1,0 +1,551 @@
+{
+ "A2DP": [
+  [
+   "a2dp",
+   null
+  ],
+  [
+   "advanced audio distribution profile",
+   null
+  ]
+ ],
+ "SPP": [
+  [
+   "spp",
+   "bluetooth"
+  ],
+  [
+   "serial port profile",
+   null
+  ]
+ ],
+ "FTP": [
+  [
+   "file transfer profile",
+   null
+  ],
+  [
+   "ftp",
+   "bluetooth"
+  ]
+ ],
+ "TIP": [
+  [
+   "time profile",
+   "bluetooth"
+  ],
+  [
+   "tip",
+   "bluetooth"
+  ]
+ ],
+ "GAP": [
+  [
+   "gap",
+   "bluetooth"
+  ],
+  [
+   "generic access profile",
+   null
+  ]
+ ],
+ "HAP": [
+  [
+   "hearing access profile",
+   null
+  ],
+  [
+   "hap",
+   "bluetooth"
+  ]
+ ],
+ "CCP": [
+  [
+   "call control profile",
+   "bluetooth"
+  ],
+  [
+   "ccp",
+   "bluetooth"
+  ]
+ ],
+ "RSCP": [
+  [
+   "running speed and cadence profile",
+   null
+  ],
+  [
+   "rscp",
+   "bluetooth"
+  ]
+ ],
+ "PBP": [
+  [
+   "public broadcast profile",
+   null
+  ],
+  [
+   "pbp",
+   "bluetooth"
+  ]
+ ],
+ "MICP": [
+  [
+   "micp",
+   null
+  ],
+  [
+   "microphone control profile",
+   null
+  ]
+ ],
+ "ScPP": [
+  [
+   "scan parameters profile",
+   null
+  ],
+  [
+   "scpp",
+   null
+  ]
+ ],
+ "PXP": [
+  [
+   "proximity profile",
+   "bluetooth"
+  ],
+  [
+   "pxp",
+   "bluetooth"
+  ]
+ ],
+ "BIP": [
+  [
+   "basic imaging profile",
+   null
+  ],
+  [
+   "bip",
+   "bluetooth"
+  ]
+ ],
+ "PASP": [
+  [
+   "phone alert status profile",
+   null
+  ],
+  [
+   "pasp",
+   "bluetooth"
+  ]
+ ],
+ "WSP": [],
+ "DI": [
+  [
+   "device id profile",
+   "bluetooth"
+  ],
+  [
+   "device id profile",
+   null
+  ]
+ ],
+ "TMAP": [
+  [
+   "tmap",
+   "bluetooth"
+  ],
+  [
+   "telephony and media audio profile",
+   null
+  ]
+ ],
+ "HSP": [
+  [
+   "hsp",
+   "bluetooth"
+  ],
+  [
+   "headset profile",
+   null
+  ]
+ ],
+ "PBAP": [
+  [
+   "pbap",
+   null
+  ],
+  [
+   "phonebook access profile",
+   null
+  ]
+ ],
+ "GMAP": [
+  [
+   "gmap",
+   "bluetooth"
+  ],
+  [
+   "gaming audio profile",
+   null
+  ]
+ ],
+ "ICP": [
+  [
+   "intercom profile",
+   "bluetooth"
+  ],
+  [
+   "icp",
+   "bluetooth"
+  ]
+ ],
+ "CSCP": [
+  [
+   "cycling speed and cadence profile",
+   null
+  ],
+  [
+   "cscp",
+   null
+  ]
+ ],
+ "HRP": [
+  [
+   "heart rate profile",
+   null
+  ],
+  [
+   "hrp",
+   "bluetooth"
+  ]
+ ],
+ "HID": [
+  [
+   "hid",
+   "bluetooth"
+  ],
+  [
+   "human interface device",
+   "bluetooth"
+  ],
+  [
+   "hid profile",
+   null
+  ]
+ ],
+ "DUN": [
+  [
+   "dun",
+   "bluetooth"
+  ],
+  [
+   "dial-up networking profile",
+   null
+  ],
+  [
+   "dial-up networking",
+   "bluetooth"
+  ]
+ ],
+ "ESP": [
+  [
+   "environmental sensing profile",
+   null
+  ],
+  [
+   "esp",
+   "bluetooth"
+  ]
+ ],
+ "GAVDP": [
+  [
+   "gavdp",
+   null
+  ],
+  [
+   "generic audio/video distribution profile",
+   null
+  ]
+ ],
+ "OPP": [
+  [
+   "object push profile",
+   null
+  ],
+  [
+   "opp",
+   "bluetooth"
+  ]
+ ],
+ "LAP": [
+  [
+   "lan access profile",
+   null
+  ],
+  [
+   "lap",
+   "bluetooth"
+  ]
+ ],
+ "MCP": [
+  [
+   "mcp",
+   "bluetooth"
+  ],
+  [
+   "media control profile",
+   null
+  ]
+ ],
+ "HOGP": [
+  [
+   "hogp",
+   null
+  ],
+  [
+   "hid over gatt",
+   null
+  ]
+ ],
+ "BAP": [
+  [
+   "basic audio profile",
+   null
+  ],
+  [
+   "bap",
+   "bluetooth"
+  ]
+ ],
+ "SAP": [
+  [
+   "sim access profile",
+   null
+  ],
+  [
+   "sap",
+   "bluetooth"
+  ]
+ ],
+ "BLP": [
+  [
+   "blood pressure profile",
+   null
+  ],
+  [
+   "blp",
+   "bluetooth"
+  ]
+ ],
+ "HFP": [
+  [
+   "hfp",
+   "bluetooth"
+  ],
+  [
+   "hands-free profile",
+   null
+  ],
+  [
+   "hfp-hf",
+   null
+  ]
+ ],
+ "PLXP": [
+  [
+   "pulse oximeter profile",
+   null
+  ],
+  [
+   "plxp",
+   null
+  ]
+ ],
+ "ANP": [
+  [
+   "alert notification profile",
+   null
+  ],
+  [
+   "anp",
+   "bluetooth"
+  ]
+ ],
+ "GLP": [
+  [
+   "glucose profile",
+   "bluetooth"
+  ],
+  [
+   "glp",
+   "bluetooth"
+  ]
+ ],
+ "CGMP": [
+  [
+   "continuous glucose monitoring profile",
+   null
+  ],
+  [
+   "cgmp",
+   "bluetooth"
+  ]
+ ],
+ "SYNC": [
+  [
+   "synchronization profile",
+   "bluetooth"
+  ],
+  [
+   "sync profile",
+   "bluetooth"
+  ]
+ ],
+ "AVRCP": [
+  [
+   "avrcp",
+   null
+  ]
+ ],
+ "PAN": [
+  [
+   "pan",
+   "bluetooth"
+  ],
+  [
+   "personal area networking profile",
+   null
+  ],
+  [
+   "bluetooth pan",
+   null
+  ]
+ ],
+ "CTP": [
+  [
+   "cordless telephony profile",
+   null
+  ],
+  [
+   "ctp",
+   "bluetooth"
+  ]
+ ],
+ "VDP": [
+  [
+   "video distribution profile",
+   null
+  ],
+  [
+   "vdp",
+   "bluetooth"
+  ]
+ ],
+ "FAX": [
+  [
+   "fax profile",
+   "bluetooth"
+  ]
+ ],
+ "FMP": [
+  [
+   "find me profile",
+   null
+  ],
+  [
+   "fmp",
+   "bluetooth"
+  ]
+ ],
+ "CAP": [
+  [
+   "common audio profile",
+   null
+  ],
+  [
+   "cap",
+   "bluetooth"
+  ]
+ ],
+ "LNP": [
+  [
+   "location and navigation profile",
+   null
+  ],
+  [
+   "lnp",
+   "bluetooth"
+  ]
+ ],
+ "HDP": [
+  [
+   "hdp",
+   "bluetooth"
+  ],
+  [
+   "health device profile",
+   null
+  ]
+ ],
+ "GOEP": [
+  [
+   "goep",
+   null
+  ],
+  [
+   "generic object exchange profile",
+   null
+  ]
+ ],
+ "VCP": [
+  [
+   "volume control profile",
+   "bluetooth"
+  ],
+  [
+   "vcp",
+   "bluetooth"
+  ]
+ ],
+ "HTP": [
+  [
+   "health thermometer profile",
+   null
+  ],
+  [
+   "htp",
+   "bluetooth"
+  ]
+ ],
+ "BPP": [
+  [
+   "basic printing profile",
+   null
+  ],
+  [
+   "bpp",
+   "bluetooth"
+  ]
+ ],
+ "MAP": [
+  [
+   "message access profile",
+   null
+  ],
+  [
+   "map",
+   "bluetooth"
+  ]
+ ],
+ "HCRP": [
+  [
+   "hcrp",
+   null
+  ],
+  [
+   "hardcopy cable replacement profile",
+   null
+  ]
+ ]
+}

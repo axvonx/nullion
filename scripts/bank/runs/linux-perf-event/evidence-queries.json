@@ -1,0 +1,464 @@
+{
+ "stalled-cycles-frontend": [
+  [
+   "stalled-cycles-frontend",
+   null
+  ],
+  [
+   "idle-cycles-frontend",
+   null
+  ]
+ ],
+ "kmem:kmalloc": [
+  [
+   "kmem:kmalloc",
+   null
+  ]
+ ],
+ "topdown-be-bound": [
+  [
+   "topdown-be-bound",
+   null
+  ]
+ ],
+ "power/energy-cores/": [
+  [
+   "power/energy-cores/",
+   null
+  ],
+  [
+   "energy-cores",
+   null
+  ]
+ ],
+ "iTLB-load-misses": [
+  [
+   "itlb-load-misses",
+   null
+  ],
+  [
+   "instruction tlb load misses",
+   null
+  ]
+ ],
+ "branch-instructions": [
+  [
+   "branch-instructions",
+   null
+  ],
+  [
+   "branches",
+   "perf"
+  ]
+ ],
+ "minor-faults": [
+  [
+   "minor-faults",
+   null
+  ]
+ ],
+ "alignment-faults": [
+  [
+   "alignment-faults",
+   null
+  ]
+ ],
+ "instructions": [
+  [
+   "instructions",
+   "perf"
+  ]
+ ],
+ "context-switches": [
+  [
+   "context-switches",
+   null
+  ]
+ ],
+ "armv8_pmuv3/inst_retired/": [
+  [
+   "armv8_pmuv3/inst_retired/",
+   null
+  ],
+  [
+   "inst_retired",
+   "armv8"
+  ]
+ ],
+ "node-loads": [
+  [
+   "node-loads",
+   null
+  ]
+ ],
+ "emulation-faults": [
+  [
+   "emulation-faults",
+   null
+  ]
+ ],
+ "LLC-store-misses": [
+  [
+   "llc-store-misses",
+   null
+  ],
+  [
+   "last level cache store misses",
+   null
+  ]
+ ],
+ "L1-dcache-load-misses": [
+  [
+   "l1-dcache-load-misses",
+   null
+  ]
+ ],
+ "node-load-misses": [
+  [
+   "node-load-misses",
+   null
+  ]
+ ],
+ "sched:sched_migrate_task": [
+  [
+   "sched:sched_migrate_task",
+   null
+  ],
+  [
+   "sched_migrate_task",
+   null
+  ]
+ ],
+ "branch-misses": [
+  [
+   "branch-misses",
+   null
+  ]
+ ],
+ "MEM_INST_RETIRED.ALL_LOADS": [
+  [
+   "mem_inst_retired.all_loads",
+   null
+  ]
+ ],
+ "node-store-misses": [
+  [
+   "node-store-misses",
+   null
+  ]
+ ],
+ "ex_ret_instr": [
+  [
+   "ex_ret_instr",
+   null
+  ]
+ ],
+ "armv8_pmuv3/l1d_cache_refill/": [
+  [
+   "armv8_pmuv3/l1d_cache_refill/",
+   null
+  ],
+  [
+   "l1d_cache_refill",
+   null
+  ]
+ ],
+ "stalled-cycles-backend": [
+  [
+   "stalled-cycles-backend",
+   null
+  ]
+ ],
+ "cache-misses": [
+  [
+   "cache-misses",
+   "perf"
+  ]
+ ],
+ "cache-references": [
+  [
+   "cache-references",
+   null
+  ],
+  [
+   "cache refs",
+   "perf"
+  ]
+ ],
+ "irq:irq_handler_entry": [
+  [
+   "irq:irq_handler_entry",
+   null
+  ],
+  [
+   "irq_handler_entry",
+   null
+  ]
+ ],
+ "dTLB-load-misses": [
+  [
+   "dtlb-load-misses",
+   null
+  ],
+  [
+   "data tlb load misses",
+   null
+  ]
+ ],
+ "LLC-loads": [
+  [
+   "llc-loads",
+   null
+  ],
+  [
+   "last level cache loads",
+   null
+  ]
+ ],
+ "IPC": [
+  [
+   "ipc",
+   "perf"
+  ]
+ ],
+ "LONGEST_LAT_CACHE.MISS": [
+  [
+   "longest_lat_cache.miss",
+   null
+  ]
+ ],
+ "L1-dcache-loads": [
+  [
+   "l1-dcache-loads",
+   null
+  ]
+ ],
+ "sched:sched_wakeup": [
+  [
+   "sched:sched_wakeup",
+   null
+  ],
+  [
+   "sched_wakeup",
+   null
+  ]
+ ],
+ "block:block_rq_issue": [
+  [
+   "block:block_rq_issue",
+   null
+  ],
+  [
+   "block_rq_issue",
+   null
+  ]
+ ],
+ "syscalls:sys_enter_openat": [
+  [
+   "syscalls:sys_enter_openat",
+   null
+  ],
+  [
+   "sys_enter_openat",
+   null
+  ]
+ ],
+ "ex_ret_brn_misp": [
+  [
+   "ex_ret_brn_misp",
+   null
+  ]
+ ],
+ "cycles": [
+  [
+   "cpu-cycles",
+   null
+  ],
+  [
+   "perf stat",
+   "cycles"
+  ]
+ ],
+ "cpu-migrations": [
+  [
+   "cpu-migrations",
+   null
+  ]
+ ],
+ "cpu-clock": [
+  [
+   "cpu-clock",
+   null
+  ]
+ ],
+ "tlb:tlb_flush": [
+  [
+   "tlb:tlb_flush",
+   null
+  ]
+ ],
+ "mem-loads": [
+  [
+   "mem-loads",
+   null
+  ]
+ ],
+ "LLC-stores": [
+  [
+   "llc-stores",
+   null
+  ],
+  [
+   "last level cache stores",
+   null
+  ]
+ ],
+ "topdown-bad-spec": [
+  [
+   "topdown-bad-spec",
+   null
+  ]
+ ],
+ "dummy": [
+  [
+   "dummy",
+   "perf"
+  ]
+ ],
+ "sched:sched_waking": [
+  [
+   "sched:sched_waking",
+   null
+  ],
+  [
+   "sched_waking",
+   null
+  ]
+ ],
+ "uncore_imc/cas_count_write/": [
+  [
+   "uncore_imc/cas_count_write/",
+   null
+  ],
+  [
+   "cas_count_write",
+   null
+  ]
+ ],
+ "ref-cycles": [
+  [
+   "ref-cycles",
+   null
+  ]
+ ],
+ "page-faults": [
+  [
+   "page-faults",
+   null
+  ]
+ ],
+ "bpf-output": [
+  [
+   "bpf-output",
+   null
+  ]
+ ],
+ "LLC-load-misses": [
+  [
+   "llc-load-misses",
+   null
+  ],
+  [
+   "last level cache load misses",
+   null
+  ]
+ ],
+ "bus-cycles": [
+  [
+   "bus-cycles",
+   null
+  ]
+ ],
+ "topdown-retiring": [
+  [
+   "topdown-retiring",
+   null
+  ]
+ ],
+ "topdown-fe-bound": [
+  [
+   "topdown-fe-bound",
+   null
+  ]
+ ],
+ "major-faults": [
+  [
+   "major-faults",
+   null
+  ]
+ ],
+ "MEM_LOAD_RETIRED.L3_MISS": [
+  [
+   "mem_load_retired.l3_miss",
+   null
+  ]
+ ],
+ "dTLB-store-misses": [
+  [
+   "dtlb-store-misses",
+   null
+  ],
+  [
+   "data tlb store misses",
+   null
+  ]
+ ],
+ "cgroup-switches": [
+  [
+   "cgroup-switches",
+   null
+  ]
+ ],
+ "sched:sched_switch": [
+  [
+   "sched:sched_switch",
+   null
+  ],
+  [
+   "sched_switch",
+   null
+  ]
+ ],
+ "power/energy-ram/": [
+  [
+   "power/energy-ram/",
+   null
+  ],
+  [
+   "energy-ram",
+   null
+  ]
+ ],
+ "L1-icache-load-misses": [
+  [
+   "l1-icache-load-misses",
+   null
+  ]
+ ],
+ "power/energy-pkg/": [
+  [
+   "power/energy-pkg/",
+   null
+  ],
+  [
+   "energy-pkg",
+   null
+  ]
+ ],
+ "task-clock": [
+  [
+   "task-clock",
+   null
+  ]
+ ]
+}

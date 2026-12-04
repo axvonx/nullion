@@ -1,0 +1,981 @@
+{
+ "Re-Pair": [
+  [
+   "re-pair",
+   "grammar"
+  ],
+  [
+   "repair",
+   "grammar"
+  ],
+  [
+   "re-pair",
+   "compression"
+  ]
+ ],
+ "Brotli": [
+  [
+   "brotli",
+   null
+  ]
+ ],
+ "LZX": [
+  [
+   "lzx",
+   "compression"
+  ],
+  [
+   "lzx",
+   "cab"
+  ]
+ ],
+ "move-to-front transform": [
+  [
+   "move-to-front",
+   null
+  ],
+  [
+   "move to front",
+   "compression"
+  ],
+  [
+   "mtf",
+   "bwt"
+  ]
+ ],
+ "Finite State Entropy": [
+  [
+   "finite state entropy",
+   null
+  ],
+  [
+   "fse",
+   "zstd"
+  ]
+ ],
+ "LZP": [
+  [
+   "lzp",
+   "compression"
+  ]
+ ],
+ "Context mixing": [
+  [
+   "context mixing",
+   null
+  ]
+ ],
+ "Elias omega coding": [
+  [
+   "elias omega",
+   null
+  ],
+  [
+   "elias omega coding",
+   null
+  ]
+ ],
+ "Burrows-Wheeler transform": [
+  [
+   "burrows-wheeler transform",
+   null
+  ],
+  [
+   "burrows wheeler transform",
+   null
+  ],
+  [
+   "bwt",
+   "compression"
+  ]
+ ],
+ "Huffman coding": [
+  [
+   "huffman coding",
+   null
+  ],
+  [
+   "huffman code",
+   null
+  ],
+  [
+   "huffman",
+   "compression"
+  ]
+ ],
+ "FFV1": [
+  [
+   "ffv1",
+   null
+  ]
+ ],
+ "dynamic Markov compression": [
+  [
+   "dynamic markov compression",
+   null
+  ],
+  [
+   "dmc",
+   "compression"
+  ]
+ ],
+ "QOI": [
+  [
+   "qoi",
+   "image"
+  ],
+  [
+   "quite ok image format",
+   null
+  ],
+  [
+   "qoi",
+   "compression"
+  ]
+ ],
+ "MSU Lossless Video Codec": [
+  [
+   "msu lossless video codec",
+   null
+  ]
+ ],
+ "LZO": [
+  [
+   "lzo",
+   "compression"
+  ],
+  [
+   "lempel-ziv-oberhumer",
+   null
+  ]
+ ],
+ "Microsoft Point-to-Point Compression": [
+  [
+   "mppc",
+   "compression"
+  ],
+  [
+   "microsoft point-to-point compression",
+   null
+  ]
+ ],
+ "Lagarith": [
+  [
+   "lagarith",
+   null
+  ]
+ ],
+ "FLAC": [
+  [
+   "flac",
+   null
+  ],
+  [
+   "free lossless audio codec",
+   null
+  ]
+ ],
+ "Shannon–Fano–Elias coding": [
+  [
+   "shannon-fano-elias",
+   null
+  ],
+  [
+   "shannon fano elias",
+   null
+  ]
+ ],
+ "FastLZ": [
+  [
+   "fastlz",
+   null
+  ]
+ ],
+ "Monkey's Audio": [
+  [
+   "monkey's audio",
+   null
+  ],
+  [
+   "monkeys audio",
+   null
+  ]
+ ],
+ "Apple Lossless Audio Codec": [
+  [
+   "apple lossless audio codec",
+   null
+  ],
+  [
+   "alac",
+   "audio"
+  ]
+ ],
+ "Binary Ordered Compression for Unicode": [
+  [
+   "bocu-1",
+   null
+  ],
+  [
+   "bocu",
+   null
+  ],
+  [
+   "binary ordered compression for unicode",
+   null
+  ]
+ ],
+ "JPEG-LS": [
+  [
+   "jpeg-ls",
+   null
+  ],
+  [
+   "jpeg ls",
+   null
+  ],
+  [
+   "charls",
+   null
+  ]
+ ],
+ "LZ4HC": [
+  [
+   "lz4hc",
+   null
+  ],
+  [
+   "lz4",
+   "hc"
+  ]
+ ],
+ "Grammar-based code": [
+  [
+   "grammar-based code",
+   null
+  ],
+  [
+   "grammar-based compression",
+   null
+  ],
+  [
+   "grammar compression",
+   null
+  ]
+ ],
+ "Zopfli": [
+  [
+   "zopfli",
+   null
+  ]
+ ],
+ "LZHAM": [
+  [
+   "lzham",
+   null
+  ]
+ ],
+ "LZWL": [
+  [
+   "lzwl",
+   null
+  ]
+ ],
+ "cmix": [
+  [
+   "cmix",
+   null
+  ]
+ ],
+ "LZMA2": [
+  [
+   "lzma2",
+   null
+  ]
+ ],
+ "LZJB": [
+  [
+   "lzjb",
+   null
+  ]
+ ],
+ "LZ77": [
+  [
+   "lz77",
+   null
+  ],
+  [
+   "lempel-ziv 77",
+   null
+  ]
+ ],
+ "Lempel–Ziv 842": [
+  [
+   "lempel-ziv 842",
+   null
+  ]
+ ],
+ "WavPack": [
+  [
+   "wavpack",
+   null
+  ]
+ ],
+ "Lizard": [
+  [
+   "lizard",
+   "compression"
+  ],
+  [
+   "lizard",
+   "lz4"
+  ]
+ ],
+ "Unary coding": [
+  [
+   "unary coding",
+   null
+  ],
+  [
+   "unary code",
+   null
+  ]
+ ],
+ "JBIG": [
+  [
+   "jbig",
+   "compression"
+  ],
+  [
+   "jbig",
+   "bilevel"
+  ]
+ ],
+ "Elias gamma coding": [
+  [
+   "elias gamma",
+   null
+  ],
+  [
+   "elias gamma coding",
+   null
+  ]
+ ],
+ "LZRW": [
+  [
+   "lzrw",
+   null
+  ]
+ ],
+ "QuickLZ": [
+  [
+   "quicklz",
+   null
+  ]
+ ],
+ "Dolby TrueHD": [
+  [
+   "dolby truehd",
+   null
+  ],
+  [
+   "truehd",
+   null
+  ]
+ ],
+ "ZPAQ": [
+  [
+   "zpaq",
+   null
+  ]
+ ],
+ "DTS-HD Master Audio": [
+  [
+   "dts-hd master audio",
+   null
+  ],
+  [
+   "dts-hd ma",
+   null
+  ]
+ ],
+ "Elias delta coding": [
+  [
+   "elias delta",
+   null
+  ],
+  [
+   "elias delta coding",
+   null
+  ]
+ ],
+ "Lossless Transform Audio Compression": [
+  [
+   "lossless transform audio compression",
+   null
+  ],
+  [
+   "lta",
+   "audio"
+  ]
+ ],
+ "Lossless JPEG": [
+  [
+   "lossless jpeg",
+   null
+  ]
+ ],
+ "LZ78": [
+  [
+   "lz78",
+   null
+  ],
+  [
+   "lempel-ziv 78",
+   null
+  ]
+ ],
+ "LZSS": [
+  [
+   "lzss",
+   null
+  ],
+  [
+   "lempel-ziv-storer-szymanski",
+   null
+  ]
+ ],
+ "YULS": [
+  [
+   "yuls",
+   null
+  ]
+ ],
+ "TTA": [
+  [
+   "tta",
+   "lossless"
+  ],
+  [
+   "true audio",
+   "lossless"
+  ]
+ ],
+ "Package-merge algorithm": [
+  [
+   "package-merge",
+   null
+  ],
+  [
+   "package merge",
+   "huffman"
+  ]
+ ],
+ "Shannon-Fano coding": [
+  [
+   "shannon-fano",
+   null
+  ],
+  [
+   "shannon fano",
+   null
+  ]
+ ],
+ "Shannon coding": [
+  [
+   "shannon coding",
+   "code"
+  ]
+ ],
+ "run-length encoding": [
+  [
+   "run-length encoding",
+   null
+  ],
+  [
+   "run length encoding",
+   null
+  ],
+  [
+   "rle",
+   "compression"
+  ]
+ ],
+ "LZF": [
+  [
+   "lzf",
+   "compression"
+  ],
+  [
+   "liblzf",
+   null
+  ]
+ ],
+ "Exponential-Golomb coding": [
+  [
+   "exponential-golomb",
+   null
+  ],
+  [
+   "exp-golomb",
+   null
+  ],
+  [
+   "exp golomb",
+   null
+  ]
+ ],
+ "Negafibonacci coding": [
+  [
+   "negafibonacci coding",
+   null
+  ],
+  [
+   "negafibonacci",
+   null
+  ]
+ ],
+ "PPMd": [
+  [
+   "ppmd",
+   null
+  ]
+ ],
+ "Levenshtein coding": [
+  [
+   "levenshtein coding",
+   null
+  ],
+  [
+   "levenshtein code",
+   "integers"
+  ]
+ ],
+ "Byte-pair encoding": [
+  [
+   "byte-pair encoding",
+   null
+  ],
+  [
+   "byte pair encoding",
+   null
+  ],
+  [
+   "bpe",
+   "tokenizer"
+  ]
+ ],
+ "842": [],
+ "JBIG2": [
+  [
+   "jbig2",
+   null
+  ]
+ ],
+ "bzip2": [
+  [
+   "bzip2",
+   null
+  ]
+ ],
+ "AZ64": [
+  [
+   "az64",
+   null
+  ]
+ ],
+ "LZS": [
+  [
+   "lzs",
+   "compression"
+  ],
+  [
+   "lempel-ziv-stac",
+   null
+  ],
+  [
+   "lzs",
+   "stac"
+  ]
+ ],
+ "Canonical Huffman coding": [
+  [
+   "canonical huffman",
+   null
+  ],
+  [
+   "canonical huffman code",
+   null
+  ]
+ ],
+ "Ut Video Codec Suite": [
+  [
+   "ut video",
+   null
+  ],
+  [
+   "ut video codec suite",
+   null
+  ]
+ ],
+ "Meridian Lossless Packing": [
+  [
+   "meridian lossless packing",
+   null
+  ],
+  [
+   "mlp",
+   "lossless"
+  ]
+ ],
+ "CABAC": [
+  [
+   "cabac",
+   null
+  ],
+  [
+   "context-adaptive binary arithmetic coding",
+   null
+  ]
+ ],
+ "Rice coding": [
+  [
+   "rice coding",
+   null
+  ],
+  [
+   "rice code",
+   "golomb"
+  ]
+ ],
+ "Golomb coding": [
+  [
+   "golomb coding",
+   null
+  ],
+  [
+   "golomb-rice",
+   null
+  ],
+  [
+   "golomb code",
+   null
+  ]
+ ],
+ "Shorten": [
+  [
+   "shorten",
+   "audio"
+  ],
+  [
+   "shorten",
+   "lossless"
+  ]
+ ],
+ "adaptive Huffman coding": [
+  [
+   "adaptive huffman coding",
+   null
+  ],
+  [
+   "adaptive huffman",
+   null
+  ],
+  [
+   "dynamic huffman coding",
+   null
+  ]
+ ],
+ "Dictionary coder": [
+  [
+   "dictionary coder",
+   null
+  ],
+  [
+   "dictionary coding",
+   null
+  ],
+  [
+   "dictionary compression",
+   null
+  ]
+ ],
+ "Algorithm BSTW": [
+  [
+   "bstw",
+   null
+  ]
+ ],
+ "Modified Huffman coding": [
+  [
+   "modified huffman",
+   null
+  ],
+  [
+   "modified huffman coding",
+   null
+  ]
+ ],
+ "OptimFROG": [
+  [
+   "optimfrog",
+   null
+  ]
+ ],
+ "DEFLATE": [
+  [
+   "deflate",
+   "compression"
+  ],
+  [
+   "deflate",
+   "zlib"
+  ],
+  [
+   "deflate",
+   "gzip"
+  ]
+ ],
+ "Lempel-Ziv": [
+  [
+   "lempel-ziv",
+   null
+  ],
+  [
+   "lempel ziv",
+   null
+  ]
+ ],
+ "Modulo-N code": [
+  [
+   "modulo-n code",
+   null
+  ]
+ ],
+ "Zstandard": [
+  [
+   "zstandard",
+   null
+  ],
+  [
+   "zstd",
+   null
+  ]
+ ],
+ "LZ4": [
+  [
+   "lz4",
+   "compression"
+  ]
+ ],
+ "LZFSE": [
+  [
+   "lzfse",
+   null
+  ]
+ ],
+ "PPM": [
+  [
+   "prediction by partial matching",
+   null
+  ],
+  [
+   "ppm",
+   "compression"
+  ]
+ ],
+ "range coding": [
+  [
+   "range coding",
+   null
+  ],
+  [
+   "range coder",
+   null
+  ],
+  [
+   "range encoding",
+   null
+  ]
+ ],
+ "Even–Rodeh coding": [
+  [
+   "even-rodeh",
+   null
+  ],
+  [
+   "even rodeh coding",
+   null
+  ]
+ ],
+ "Audio Lossless Coding": [
+  [
+   "mpeg-4 als",
+   null
+  ],
+  [
+   "audio lossless coding",
+   null
+  ]
+ ],
+ "arithmetic coding": [
+  [
+   "arithmetic coding",
+   null
+  ],
+  [
+   "arithmetic compression",
+   null
+  ],
+  [
+   "arithmetic coder",
+   null
+  ]
+ ],
+ "LZW": [
+  [
+   "lzw",
+   "compression"
+  ],
+  [
+   "lempel-ziv-welch",
+   null
+  ]
+ ],
+ "Context Tree Weighting (CTW)": [
+  [
+   "context tree weighting",
+   null
+  ],
+  [
+   "ctw",
+   "compression"
+  ]
+ ],
+ "WMA Lossless": [
+  [
+   "wma lossless",
+   null
+  ],
+  [
+   "windows media audio 9 lossless",
+   null
+  ]
+ ],
+ "FELICS": [
+  [
+   "felics",
+   null
+  ]
+ ],
+ "Apple Lossless": [
+  [
+   "apple lossless",
+   null
+  ]
+ ],
+ "asymmetric numeral systems": [
+  [
+   "asymmetric numeral systems",
+   null
+  ],
+  [
+   "rans",
+   "entropy"
+  ],
+  [
+   "tans",
+   "entropy"
+  ],
+  [
+   "ans",
+   "entropy"
+  ]
+ ],
+ "FLIF": [
+  [
+   "flif",
+   "image"
+  ],
+  [
+   "free lossless image format",
+   null
+  ]
+ ],
+ "Sequitur algorithm": [
+  [
+   "sequitur",
+   "grammar"
+  ],
+  [
+   "sequitur",
+   "compression"
+  ]
+ ],
+ "Snappy": [
+  [
+   "snappy",
+   "compression"
+  ],
+  [
+   "snappy",
+   "google"
+  ],
+  [
+   "zippy",
+   "compression"
+  ]
+ ],
+ "PackBits": [
+  [
+   "packbits",
+   null
+  ]
+ ],
+ "LZMA": [
+  [
+   "lzma",
+   null
+  ],
+  [
+   "lempel-ziv-markov chain algorithm",
+   null
+  ]
+ ],
+ "Fibonacci coding": [
+  [
+   "fibonacci coding",
+   null
+  ],
+  [
+   "fibonacci code",
+   "encoding"
+  ]
+ ],
+ "Huffyuv": [
+  [
+   "huffyuv",
+   null
+  ]
+ ],
+ "Direct Stream Transfer": [
+  [
+   "direct stream transfer",
+   null
+  ],
+  [
+   "dst",
+   "dsd"
+  ]
+ ],
+ "Delta encoding": [
+  [
+   "delta encoding",
+   null
+  ],
+  [
+   "delta compression",
+   null
+  ]
+ ]
+}

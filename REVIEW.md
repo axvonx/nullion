@@ -40,17 +40,22 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
   day: rated too easy (color-space 1, markup-language 1, complexity-class 2, quantum-algorithm 2, woman-in-computing 1
   while black-computing-pioneer is 3 and aapi-computing-pioneer 4) and too hard (timekeeping-bug 3, it-outage 2).
   Edit the file directly (or tell Claude the changes), then `npm run bank:schedule`: only days after today move.
-- **Recency lift (dry-run, 2026-12-03):** `design/recency/summary.md` lists every `(auto)` tail line a confirmed
-  two-year rise would lift one tier (`scripts/bank/recency.py`, rule in `docs/answer-bank.md`). On 44 categories
-  (3,923 answers): 10 lifts (402 Payment Required, GPQA, Humanity's Last Exam, Richard Sutton, Comet, Waterfox, Kimi,
-  Forgejo Actions, MXFP4, NVFP4), each with the people behind its mentions; none in 14 of the 15 static control
-  categories (floating-point-format's two are new formats). Nothing is applied: `score.py --recency --apply` waits
-  for your yes, after the whole-bank dry-run.
-- **Wrong or borrowed Wikipedia links the recency run surfaced** (each report's section 5; they feed the scorer's
-  tier today): image-file-format's WPG is linked to Winnipeg (48,603 readers a month); game-engine's Sherlock engine
-  to Apple's Sherlock; five game engines to their studio's article (EGO: Codemasters, Kinetica: Santa Monica Studio,
-  Enforce: Bohemia Interactive, Cobra: Frontier Developments, Jade: Ubisoft Montpellier); window-manager's dtwm to
-  Common Desktop Environment. Unlink the wrong two? Does a maker's article count as the answer's own renown?
+- **Recency lift (whole-bank dry-run, 2026-12-04):** `design/recency/summary.md` lists every `(auto)` tail line a
+  confirmed two-year rise would lift one tier (`scripts/bank/recency.py`, rule in `docs/answer-bank.md`): 41 lines
+  across the 202 approved categories (30,721 answers), each with its signals and the people behind its mentions;
+  14 of them in operating-system (new releases and distributions). Nothing is applied: `score.py --recency --apply`
+  waits for your yes. Doubtful ones to look at first: Zed (software-license; its article is the text editor's),
+  Knoppix (102 people, but in 35 threads), Visopsys and AnduinOS (just over both bars), Azure Linux.
+- **Wrong or borrowed Wikipedia links the recency run surfaced** (section 5 of each `design/recency/<id>.md`, 87
+  answers; they feed the scorer's tier today). A namesake's article: Mozart (malware-family) is linked to the
+  composer (163,072 readers a month), Cronus and Thoth and Pearl and Arachne and Smallfoot (operating-system) to the
+  myths, the gem and the film, Helium and Ampersand and Emoticon (programming-language), Mallard and Ox
+  (domain-specific-language), Dahlia (hardware-description-language), WPG (image-file-format) to Winnipeg, Sherlock
+  engine (game-engine) to Apple's Sherlock, Zed (software-license) to the text editor. A maker's or parent's article:
+  five game engines to their studios (EGO: Codemasters, Kinetica: Santa Monica Studio, Enforce: Bohemia Interactive,
+  Cobra: Frontier Developments, Jade: Ubisoft Montpellier), Gens to Sega Genesis, NWScript to Neverwinter Nights,
+  MCFG to PCI Express, AF_OSI to OSI model, dtwm to Common Desktop Environment. Unlink the namesakes? Does a maker's
+  or parent's article count as the answer's own renown?
 - **Luanti has no Minetest alias** (game-engine): the name it had until 2024-10 is not accepted. Add it?
 - **system-on-chip now passes its gates (2026-12-03), still a draft:** laptop chips are in the scope line, the Inbox
   triage promoted 125 of 146 lines, and head recall went from 69% to 100% (39 of 39). It needs your picks like the

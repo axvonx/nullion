@@ -1,0 +1,704 @@
+{
+ "vti6": [
+  [
+   "vti6",
+   null
+  ]
+ ],
+ "arcnet": [
+  [
+   "arcnet",
+   null
+  ]
+ ],
+ "pfcp": [
+  [
+   "pfcp",
+   "linux"
+  ],
+  [
+   "pfcp",
+   "gtp"
+  ]
+ ],
+ "gre": [
+  [
+   "gre tunnel",
+   null
+  ],
+  [
+   "gre",
+   "linux"
+  ],
+  [
+   "generic routing encapsulation",
+   null
+  ]
+ ],
+ "lowpan": [
+  [
+   "lowpan interface",
+   null
+  ],
+  [
+   "lowpan",
+   "linux"
+  ]
+ ],
+ "bond": [
+  [
+   "bonding",
+   "linux"
+  ],
+  [
+   "bonding interface",
+   null
+  ],
+  [
+   "bond0",
+   null
+  ],
+  [
+   "link aggregation",
+   "linux"
+  ]
+ ],
+ "ifb": [
+  [
+   "ifb",
+   "tc"
+  ],
+  [
+   "intermediate functional block",
+   null
+  ],
+  [
+   "ifb0",
+   null
+  ]
+ ],
+ "phonet": [
+  [
+   "phonet",
+   null
+  ]
+ ],
+ "loopback": [
+  [
+   "loopback interface",
+   null
+  ],
+  [
+   "loopback",
+   "linux"
+  ],
+  [
+   "loopback device",
+   null
+  ]
+ ],
+ "fddi": [
+  [
+   "fddi",
+   "linux"
+  ],
+  [
+   "fiber distributed data interface",
+   null
+  ]
+ ],
+ "vxcan": [
+  [
+   "vxcan",
+   null
+  ]
+ ],
+ "bridge": [
+  [
+   "linux bridge",
+   null
+  ],
+  [
+   "ethernet bridge",
+   "linux"
+  ],
+  [
+   "bridge interface",
+   "linux"
+  ],
+  [
+   "software bridge",
+   "linux"
+  ]
+ ],
+ "tun": [
+  [
+   "tun device",
+   null
+  ],
+  [
+   "tun interface",
+   null
+  ],
+  [
+   "tun",
+   "tap"
+  ]
+ ],
+ "x25": [
+  [
+   "x25",
+   "linux"
+  ],
+  [
+   "x.25",
+   "linux"
+  ],
+  [
+   "lapb",
+   "x25"
+  ]
+ ],
+ "geneve": [
+  [
+   "geneve",
+   null
+  ],
+  [
+   "generic network virtualization encapsulation",
+   null
+  ]
+ ],
+ "gretap": [
+  [
+   "gretap",
+   null
+  ]
+ ],
+ "bareudp": [
+  [
+   "bareudp",
+   null
+  ]
+ ],
+ "Token Ring": [
+  [
+   "token ring",
+   "linux"
+  ],
+  [
+   "token ring",
+   null
+  ]
+ ],
+ "VLAN": [
+  [
+   "vlan interface",
+   null
+  ],
+  [
+   "8021q",
+   null
+  ],
+  [
+   "vlan",
+   "linux"
+  ]
+ ],
+ "atm": [
+  [
+   "atm",
+   "linux"
+  ],
+  [
+   "asynchronous transfer mode",
+   "linux"
+  ],
+  [
+   "atm interface",
+   "linux"
+  ]
+ ],
+ "netkit": [
+  [
+   "netkit",
+   "bpf"
+  ],
+  [
+   "netkit device",
+   null
+  ]
+ ],
+ "xfrm": [
+  [
+   "xfrm interface",
+   null
+  ],
+  [
+   "xfrm",
+   "ipsec"
+  ]
+ ],
+ "rmnet": [
+  [
+   "rmnet",
+   null
+  ]
+ ],
+ "CAN": [
+  [
+   "socketcan",
+   null
+  ],
+  [
+   "can bus",
+   "linux"
+  ],
+  [
+   "controller area network",
+   "linux"
+  ]
+ ],
+ "team": [
+  [
+   "team driver",
+   "linux"
+  ],
+  [
+   "teaming",
+   "linux"
+  ],
+  [
+   "team interface",
+   "linux"
+  ],
+  [
+   "libteam",
+   null
+  ]
+ ],
+ "mctp": [
+  [
+   "mctp",
+   "linux"
+  ],
+  [
+   "management component transport protocol",
+   null
+  ]
+ ],
+ "virt_wifi": [
+  [
+   "virt_wifi",
+   null
+  ]
+ ],
+ "ipvlan": [
+  [
+   "ipvlan",
+   null
+  ]
+ ],
+ "macsec": [
+  [
+   "macsec",
+   null
+  ],
+  [
+   "802.1ae",
+   null
+  ]
+ ],
+ "plip": [
+  [
+   "plip",
+   "parallel"
+  ],
+  [
+   "parallel line ip",
+   null
+  ]
+ ],
+ "tap": [
+  [
+   "tap device",
+   null
+  ],
+  [
+   "tap interface",
+   null
+  ],
+  [
+   "tap",
+   "tun"
+  ]
+ ],
+ "ipvtap": [
+  [
+   "ipvtap",
+   null
+  ]
+ ],
+ "vsockmon": [
+  [
+   "vsockmon",
+   null
+  ]
+ ],
+ "hsr": [
+  [
+   "hsr",
+   "linux"
+  ],
+  [
+   "high-availability seamless redundancy",
+   null
+  ]
+ ],
+ "dummy": [
+  [
+   "dummy interface",
+   null
+  ],
+  [
+   "dummy device",
+   "linux"
+  ],
+  [
+   "dummy0",
+   null
+  ]
+ ],
+ "Frame relay": [
+  [
+   "frame relay",
+   "linux"
+  ],
+  [
+   "frame relay",
+   null
+  ]
+ ],
+ "macvlan": [
+  [
+   "macvlan",
+   null
+  ]
+ ],
+ "L2TP Ethernet": [
+  [
+   "l2tpeth",
+   null
+  ],
+  [
+   "l2tp ethernet",
+   "linux"
+  ]
+ ],
+ "slip": [
+  [
+   "slip",
+   "serial"
+  ],
+  [
+   "serial line ip",
+   null
+  ]
+ ],
+ "IP6GRETAP": [
+  [
+   "ip6gretap",
+   null
+  ]
+ ],
+ "ERSPAN": [
+  [
+   "erspan",
+   null
+  ],
+  [
+   "encapsulated remote switched port analyzer",
+   null
+  ]
+ ],
+ "vti": [
+  [
+   "vti",
+   "ipsec"
+  ],
+  [
+   "vti interface",
+   null
+  ]
+ ],
+ "IP6ERSPAN": [
+  [
+   "ip6erspan",
+   null
+  ]
+ ],
+ "ip6gre": [
+  [
+   "ip6gre",
+   null
+  ]
+ ],
+ "wireguard": [
+  [
+   "wireguard",
+   null
+  ],
+  [
+   "wireguard interface",
+   null
+  ],
+  [
+   "wireguard tunnel",
+   null
+  ]
+ ],
+ "ip6tnl": [
+  [
+   "ip6tnl",
+   null
+  ],
+  [
+   "ip6_tunnel",
+   null
+  ]
+ ],
+ "nlmon": [
+  [
+   "nlmon",
+   null
+  ],
+  [
+   "netlink monitor",
+   "linux"
+  ]
+ ],
+ "vcan": [
+  [
+   "vcan",
+   null
+  ]
+ ],
+ "vxlan": [
+  [
+   "vxlan",
+   null
+  ],
+  [
+   "vxlan tunnel",
+   null
+  ],
+  [
+   "virtual extensible lan",
+   null
+  ]
+ ],
+ "AX.25": [
+  [
+   "ax.25",
+   null
+  ],
+  [
+   "ax25",
+   null
+  ]
+ ],
+ "netdevsim": [
+  [
+   "netdevsim",
+   null
+  ]
+ ],
+ "wlan": [
+  [
+   "wlan0",
+   null
+  ],
+  [
+   "wifi interface",
+   null
+  ],
+  [
+   "wlan",
+   "linux"
+  ]
+ ],
+ "Ethernet": [
+  [
+   "ethernet",
+   "linux"
+  ],
+  [
+   "ethernet interface",
+   null
+  ],
+  [
+   "eth0",
+   null
+  ]
+ ],
+ "ovpn": [
+  [
+   "ovpn",
+   "openvpn"
+  ],
+  [
+   "openvpn dco",
+   null
+  ]
+ ],
+ "batadv": [
+  [
+   "batman-adv",
+   null
+  ],
+  [
+   "batadv",
+   null
+  ],
+  [
+   "batman adv",
+   null
+  ]
+ ],
+ "veth": [
+  [
+   "veth",
+   null
+  ],
+  [
+   "veth pair",
+   null
+  ],
+  [
+   "virtual ethernet",
+   "linux"
+  ]
+ ],
+ "ppp": [
+  [
+   "ppp0",
+   null
+  ],
+  [
+   "ppp interface",
+   null
+  ],
+  [
+   "point to point protocol",
+   "linux"
+  ]
+ ],
+ "vrf": [
+  [
+   "vrf",
+   "linux"
+  ],
+  [
+   "vrf interface",
+   null
+  ],
+  [
+   "virtual routing and forwarding",
+   "linux"
+  ]
+ ],
+ "sit": [
+  [
+   "sit tunnel",
+   null
+  ],
+  [
+   "6in4",
+   "linux"
+  ],
+  [
+   "sit0",
+   null
+  ]
+ ],
+ "gtp": [
+  [
+   "gtp",
+   "linux"
+  ],
+  [
+   "gprs tunnelling protocol",
+   null
+  ],
+  [
+   "gtp tunnel",
+   null
+  ]
+ ],
+ "PIMREG": [
+  [
+   "pimreg",
+   null
+  ]
+ ],
+ "macvtap": [
+  [
+   "macvtap",
+   null
+  ]
+ ],
+ "ieee802154": [
+  [
+   "ieee802154",
+   null
+  ],
+  [
+   "ieee 802.15.4",
+   "linux"
+  ],
+  [
+   "mac802154",
+   null
+  ]
+ ],
+ "amt": [
+  [
+   "amt",
+   "multicast"
+  ],
+  [
+   "automatic multicast tunneling",
+   null
+  ]
+ ],
+ "IPoIB": [
+  [
+   "ipoib",
+   null
+  ],
+  [
+   "ip over infiniband",
+   null
+  ]
+ ],
+ "ipip": [
+  [
+   "ipip",
+   null
+  ],
+  [
+   "ipip tunnel",
+   null
+  ],
+  [
+   "ip-in-ip",
+   "linux"
+  ]
+ ],
+ "6lowpan": [
+  [
+   "6lowpan",
+   null
+  ]
+ ]
+}

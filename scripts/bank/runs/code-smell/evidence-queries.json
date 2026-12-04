@@ -1,0 +1,846 @@
+{
+ "Magic Number": [
+  [
+   "magic number",
+   null
+  ],
+  [
+   "magic numbers",
+   null
+  ],
+  [
+   "hardcoded number",
+   null
+  ]
+ ],
+ "Combinatorial Explosion": [
+  [
+   "combinatorial explosion",
+   "code"
+  ]
+ ],
+ "Required Setup or Teardown Code": [
+  [
+   "required setup or teardown code",
+   null
+  ]
+ ],
+ "Reinvent the Wheel": [
+  [
+   "reinventing the wheel",
+   null
+  ],
+  [
+   "reinvent the wheel",
+   null
+  ]
+ ],
+ "Magic String": [
+  [
+   "magic string",
+   null
+  ],
+  [
+   "magic strings",
+   null
+  ]
+ ],
+ "Refused Bequest": [
+  [
+   "refused bequest",
+   null
+  ]
+ ],
+ "Binary Operator in Name": [
+  [
+   "binary operator in name",
+   null
+  ]
+ ],
+ "Eager Test": [
+  [
+   "eager test",
+   null
+  ]
+ ],
+ "Conditional Test Logic": [
+  [
+   "conditional test logic",
+   null
+  ]
+ ],
+ "Erratic Test": [
+  [
+   "flaky test",
+   null
+  ],
+  [
+   "flaky tests",
+   null
+  ],
+  [
+   "erratic test",
+   null
+  ]
+ ],
+ "Fragile Fixture": [
+  [
+   "fragile fixture",
+   null
+  ]
+ ],
+ "Shotgun Surgery": [
+  [
+   "shotgun surgery",
+   null
+  ]
+ ],
+ "Mock Trainwreck": [
+  [
+   "mock trainwreck",
+   null
+  ]
+ ],
+ "Stovepipe System": [
+  [
+   "stovepipe system",
+   null
+  ],
+  [
+   "stovepipe",
+   "antipattern"
+  ]
+ ],
+ "Comments as Deodorant": [
+  [
+   "comments as deodorant",
+   null
+  ],
+  [
+   "comment deodorant",
+   null
+  ]
+ ],
+ "Inconsistent Names": [
+  [
+   "inconsistent names",
+   null
+  ],
+  [
+   "inconsistent naming",
+   "code"
+  ]
+ ],
+ "Hard Code": [
+  [
+   "hardcoding",
+   null
+  ],
+  [
+   "hard coding",
+   null
+  ],
+  [
+   "hard-coding",
+   null
+  ]
+ ],
+ "Conditional Complexity": [
+  [
+   "conditional complexity",
+   null
+  ]
+ ],
+ "Uncommunicative Name": [
+  [
+   "uncommunicative name",
+   null
+  ],
+  [
+   "uncommunicative names",
+   null
+  ]
+ ],
+ "Mystery Guest": [
+  [
+   "mystery guest",
+   "test"
+  ]
+ ],
+ "Implicit Columns": [
+  [
+   "implicit columns",
+   "sql"
+  ]
+ ],
+ "Slow Tests": [
+  [
+   "slow tests",
+   null
+  ]
+ ],
+ "Complicated Regex Expression": [
+  [
+   "complicated regex expression",
+   null
+  ]
+ ],
+ "Boat Anchor": [
+  [
+   "boat anchor",
+   "code"
+  ]
+ ],
+ "Inner-platform Effect": [
+  [
+   "inner-platform effect",
+   null
+  ],
+  [
+   "inner platform effect",
+   null
+  ]
+ ],
+ "High Test Maintenance Cost": [
+  [
+   "high test maintenance cost",
+   null
+  ]
+ ],
+ "Callback Hell": [
+  [
+   "callback hell",
+   null
+  ],
+  [
+   "pyramid of doom",
+   null
+  ]
+ ],
+ "Metadata Tribbles": [
+  [
+   "metadata tribbles",
+   null
+  ]
+ ],
+ "Vertical Separation": [
+  [
+   "vertical separation",
+   "code"
+  ]
+ ],
+ "Inappropriate Static": [
+  [
+   "inappropriate static",
+   null
+  ]
+ ],
+ "Test Code Duplication": [
+  [
+   "test code duplication",
+   null
+  ]
+ ],
+ "Obscure Test": [
+  [
+   "obscure test",
+   null
+  ]
+ ],
+ "Yo-yo Problem": [
+  [
+   "yo-yo problem",
+   null
+  ],
+  [
+   "yo-yo",
+   "inheritance"
+  ]
+ ],
+ "Flag Argument": [
+  [
+   "flag argument",
+   null
+  ],
+  [
+   "flag arguments",
+   null
+  ]
+ ],
+ "Fallacious Comment": [
+  [
+   "fallacious comment",
+   null
+  ]
+ ],
+ "Interface Bloat": [
+  [
+   "interface bloat",
+   null
+  ],
+  [
+   "fat interface",
+   null
+  ]
+ ],
+ "Middle Man": [
+  [
+   "middle man",
+   "smell"
+  ]
+ ],
+ "Dead Code": [
+  [
+   "dead code",
+   null
+  ],
+  [
+   "unreachable code",
+   null
+  ],
+  [
+   "unused code",
+   null
+  ]
+ ],
+ "Lasagna Code": [
+  [
+   "lasagna code",
+   null
+  ]
+ ],
+ "Constant Interface": [
+  [
+   "constant interface",
+   null
+  ]
+ ],
+ "Sensitive Equality": [
+  [
+   "sensitive equality",
+   null
+  ]
+ ],
+ "Status Variable": [
+  [
+   "status variable",
+   "smell"
+  ]
+ ],
+ "Hard-to-Test Code": [
+  [
+   "hard-to-test code",
+   null
+  ],
+  [
+   "untestable code",
+   null
+  ],
+  [
+   "hard to test code",
+   null
+  ]
+ ],
+ "Divergent Change": [
+  [
+   "divergent change",
+   null
+  ]
+ ],
+ "Object Orgy": [
+  [
+   "object orgy",
+   null
+  ]
+ ],
+ "Dubious Abstraction": [
+  [
+   "dubious abstraction",
+   null
+  ]
+ ],
+ "Sequential Coupling": [
+  [
+   "sequential coupling",
+   null
+  ],
+  [
+   "temporal coupling",
+   null
+  ]
+ ],
+ "What Comment": [
+  [
+   "what comment",
+   "smell"
+  ],
+  [
+   "what comments",
+   "smell"
+  ]
+ ],
+ "Speculative Generality": [
+  [
+   "speculative generality",
+   null
+  ]
+ ],
+ "Spaghetti Code": [
+  [
+   "spaghetti code",
+   null
+  ]
+ ],
+ "Analysis Paralysis": [
+  [
+   "analysis paralysis",
+   null
+  ],
+  [
+   "paralysis by analysis",
+   null
+  ]
+ ],
+ "Boolean Blindness": [
+  [
+   "boolean blindness",
+   null
+  ]
+ ],
+ "Action at a Distance": [
+  [
+   "action at a distance",
+   "antipattern"
+  ],
+  [
+   "action at a distance",
+   "code"
+  ]
+ ],
+ "Complicated Boolean Expression": [
+  [
+   "complicated boolean expression",
+   null
+  ]
+ ],
+ "Data Clumps": [
+  [
+   "data clumps",
+   null
+  ],
+  [
+   "data clump",
+   null
+  ]
+ ],
+ "Magic Pushbutton": [
+  [
+   "magic pushbutton",
+   null
+  ]
+ ],
+ "Jaywalking": [
+  [
+   "jaywalking",
+   "sql"
+  ]
+ ],
+ "Fate over Action": [
+  [
+   "fate over action",
+   null
+  ]
+ ],
+ "Anemic Domain Model": [
+  [
+   "anemic domain model",
+   null
+  ],
+  [
+   "anemic model",
+   null
+  ]
+ ],
+ "Indecent Exposure": [
+  [
+   "indecent exposure",
+   "code"
+  ]
+ ],
+ "Feature Envy": [
+  [
+   "feature envy",
+   null
+  ]
+ ],
+ "Global Data": [
+  [
+   "global data",
+   "smell"
+  ]
+ ],
+ "General Fixture": [
+  [
+   "general fixture",
+   null
+  ]
+ ],
+ "Golden Hammer": [
+  [
+   "golden hammer",
+   null
+  ],
+  [
+   "law of the instrument",
+   null
+  ]
+ ],
+ "Temporary Field": [
+  [
+   "temporary field",
+   "smell"
+  ]
+ ],
+ "Copy-Paste Programming": [
+  [
+   "copy-paste programming",
+   null
+  ],
+  [
+   "copy and paste programming",
+   null
+  ],
+  [
+   "copy-paste",
+   "code"
+  ]
+ ],
+ "Mutable Data": [
+  [
+   "mutable data",
+   "smell"
+  ]
+ ],
+ "Test Logic in Production": [
+  [
+   "test logic in production",
+   null
+  ]
+ ],
+ "Inappropriate Intimacy": [
+  [
+   "inappropriate intimacy",
+   null
+  ]
+ ],
+ "Naive Trees": [
+  [
+   "naive trees",
+   "sql"
+  ]
+ ],
+ "Incomplete Library Class": [
+  [
+   "incomplete library class",
+   null
+  ]
+ ],
+ "Tramp Data": [
+  [
+   "tramp data",
+   null
+  ]
+ ],
+ "Switch Statements": [
+  [
+   "switch statements",
+   "smell"
+  ],
+  [
+   "switch statement",
+   "smell"
+  ]
+ ],
+ "Lava Flow": [
+  [
+   "lava flow",
+   "code"
+  ]
+ ],
+ "Abstraction Inversion": [
+  [
+   "abstraction inversion",
+   null
+  ]
+ ],
+ "Lazy Class": [
+  [
+   "lazy class",
+   null
+  ],
+  [
+   "lazy element",
+   "smell"
+  ]
+ ],
+ "Large Class": [
+  [
+   "god class",
+   null
+  ],
+  [
+   "god object",
+   null
+  ],
+  [
+   "large class",
+   "smell"
+  ],
+  [
+   "blob",
+   "smell"
+  ]
+ ],
+ "Developers Not Writing Tests": [
+  [
+   "developers not writing tests",
+   null
+  ]
+ ],
+ "Swiss Army Knife": [
+  [
+   "swiss army knife",
+   "antipattern"
+  ]
+ ],
+ "Ravioli Code": [
+  [
+   "ravioli code",
+   null
+  ]
+ ],
+ "Error Hiding": [
+  [
+   "error hiding",
+   null
+  ]
+ ],
+ "Cargo Cult Programming": [
+  [
+   "cargo cult programming",
+   null
+  ],
+  [
+   "cargo cult code",
+   null
+  ],
+  [
+   "cargo cult",
+   "code"
+  ]
+ ],
+ "Fallacious Method Name": [
+  [
+   "fallacious method name",
+   null
+  ]
+ ],
+ "Manual Intervention": [
+  [
+   "manual intervention",
+   "test"
+  ]
+ ],
+ "Data Class": [
+  [
+   "data class",
+   "smell"
+  ]
+ ],
+ "Long Parameter List": [
+  [
+   "long parameter list",
+   null
+  ]
+ ],
+ "Imperative Loops": [
+  [
+   "imperative loops",
+   null
+  ]
+ ],
+ "Continuous Obsolescence": [
+  [
+   "continuous obsolescence",
+   null
+  ]
+ ],
+ "Type Embedded in Name": [
+  [
+   "type embedded in name",
+   null
+  ]
+ ],
+ "Insider Trading": [
+  [
+   "insider trading",
+   "class"
+  ]
+ ],
+ "Duplicated Code": [
+  [
+   "duplicated code",
+   null
+  ],
+  [
+   "duplicate code",
+   null
+  ],
+  [
+   "code duplication",
+   null
+  ]
+ ],
+ "Call Super": [
+  [
+   "call super",
+   "antipattern"
+  ]
+ ],
+ "Frequent Debugging": [
+  [
+   "frequent debugging",
+   null
+  ]
+ ],
+ "Long Method": [
+  [
+   "long method",
+   null
+  ],
+  [
+   "long function",
+   null
+  ],
+  [
+   "giant method",
+   null
+  ]
+ ],
+ "Primitive Obsession": [
+  [
+   "primitive obsession",
+   null
+  ]
+ ],
+ "Index Shotgun": [
+  [
+   "index shotgun",
+   null
+  ]
+ ],
+ "Poltergeist": [
+  [
+   "poltergeist",
+   "antipattern"
+  ],
+  [
+   "poltergeists",
+   "class"
+  ]
+ ],
+ "Fragile Test": [
+  [
+   "fragile test",
+   null
+  ],
+  [
+   "brittle test",
+   null
+  ],
+  [
+   "fragile tests",
+   null
+  ]
+ ],
+ "Base Class Depends on Subclass": [
+  [
+   "base class depends on subclass",
+   null
+  ]
+ ],
+ "Big Ball of Mud": [
+  [
+   "big ball of mud",
+   null
+  ]
+ ],
+ "Buggy Tests": [
+  [
+   "buggy tests",
+   null
+  ]
+ ],
+ "Assertion Roulette": [
+  [
+   "assertion roulette",
+   null
+  ]
+ ],
+ "Parallel Inheritance Hierarchies": [
+  [
+   "parallel inheritance hierarchies",
+   null
+  ],
+  [
+   "parallel inheritance hierarchy",
+   null
+  ]
+ ],
+ "Ambiguous Groups": [
+  [
+   "ambiguous groups",
+   "sql"
+  ]
+ ],
+ "Hidden Dependencies": [
+  [
+   "hidden dependencies",
+   "code"
+  ]
+ ],
+ "Oddball Solution": [
+  [
+   "oddball solution",
+   null
+  ]
+ ],
+ "Spaghetti Query": [
+  [
+   "spaghetti query",
+   null
+  ]
+ ],
+ "Alternative Classes with Different Interfaces": [
+  [
+   "alternative classes with different interfaces",
+   null
+  ]
+ ],
+ "Obscured Intent": [
+  [
+   "obscured intent",
+   null
+  ]
+ ],
+ "Message Chains": [
+  [
+   "message chains",
+   null
+  ],
+  [
+   "message chain",
+   "smell"
+  ]
+ ]
+}

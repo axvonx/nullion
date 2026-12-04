@@ -1,0 +1,568 @@
+{
+ "z/VM": [
+  [
+   "z/vm",
+   null
+  ],
+  [
+   "ibm z/vm",
+   null
+  ]
+ ],
+ "OKL4": [
+  [
+   "okl4",
+   null
+  ],
+  [
+   "okl4 microvisor",
+   null
+  ]
+ ],
+ "ACRN": [
+  [
+   "acrn",
+   "hypervisor"
+  ],
+  [
+   "project acrn",
+   null
+  ]
+ ],
+ "XCP-ng": [
+  [
+   "xcp-ng",
+   null
+  ],
+  [
+   "xcpng",
+   null
+  ]
+ ],
+ "crosvm": [
+  [
+   "crosvm",
+   null
+  ]
+ ],
+ "Virtual Iron": [
+  [
+   "virtual iron",
+   null
+  ]
+ ],
+ "NOVA microhypervisor": [
+  [
+   "nova microhypervisor",
+   null
+  ],
+  [
+   "nova",
+   "microhypervisor"
+  ]
+ ],
+ "VMware Workstation": [
+  [
+   "vmware workstation",
+   null
+  ],
+  [
+   "workstation pro",
+   "vmware"
+  ]
+ ],
+ "QEMU": [
+  [
+   "qemu",
+   null
+  ],
+  [
+   "quick emulator",
+   null
+  ]
+ ],
+ "VMware ESX Server": [
+  [
+   "esx server",
+   null
+  ],
+  [
+   "vmware esx server",
+   null
+  ]
+ ],
+ "KVM": [
+  [
+   "kvm",
+   "virtual"
+  ],
+  [
+   "kernel-based virtual machine",
+   null
+  ],
+  [
+   "kernel virtual machine",
+   null
+  ]
+ ],
+ "QNX Hypervisor": [
+  [
+   "qnx hypervisor",
+   null
+  ]
+ ],
+ "Parallels Desktop": [
+  [
+   "parallels desktop",
+   null
+  ],
+  [
+   "parallels",
+   "vm"
+  ]
+ ],
+ "Gunyah": [
+  [
+   "gunyah",
+   "hypervisor"
+  ]
+ ],
+ "Nutanix AHV": [
+  [
+   "ahv",
+   "nutanix"
+  ],
+  [
+   "acropolis hypervisor",
+   null
+  ],
+  [
+   "nutanix ahv",
+   null
+  ]
+ ],
+ "AWS Nitro hypervisor": [
+  [
+   "nitro hypervisor",
+   null
+  ],
+  [
+   "aws nitro",
+   null
+  ],
+  [
+   "nitro",
+   "hypervisor"
+  ]
+ ],
+ "CP-67": [
+  [
+   "cp-67",
+   null
+  ],
+  [
+   "cp/67",
+   null
+  ]
+ ],
+ "vmm(4)": [
+  [
+   "vmm(4)",
+   null
+  ],
+  [
+   "openbsd vmm",
+   null
+  ],
+  [
+   "vmm",
+   "openbsd"
+  ]
+ ],
+ "xhyve": [
+  [
+   "xhyve",
+   null
+  ]
+ ],
+ "Parallels Workstation": [
+  [
+   "parallels workstation",
+   null
+  ]
+ ],
+ "Firecracker": [
+  [
+   "firecracker",
+   "microvm"
+  ],
+  [
+   "firecracker",
+   "vmm"
+  ],
+  [
+   "aws firecracker",
+   null
+  ]
+ ],
+ "Citrix XenServer": [
+  [
+   "xenserver",
+   null
+  ],
+  [
+   "citrix hypervisor",
+   null
+  ]
+ ],
+ "LynxSecure": [
+  [
+   "lynxsecure",
+   null
+  ]
+ ],
+ "Hyper-V": [
+  [
+   "hyper-v",
+   null
+  ],
+  [
+   "hyperv",
+   null
+  ]
+ ],
+ "Hafnium": [
+  [
+   "hafnium",
+   "hypervisor"
+  ],
+  [
+   "hafnium",
+   "arm"
+  ]
+ ],
+ "Oracle VM Server": [
+  [
+   "oracle vm server",
+   null
+  ],
+  [
+   "oracle vm",
+   null
+  ],
+  [
+   "ovm",
+   "oracle"
+  ]
+ ],
+ "Microsoft Virtual Server": [
+  [
+   "microsoft virtual server",
+   null
+  ],
+  [
+   "virtual server",
+   "microsoft"
+  ]
+ ],
+ "VMware ESXi": [
+  [
+   "esxi",
+   null
+  ],
+  [
+   "vmware esx",
+   null
+  ],
+  [
+   "esx",
+   "vmware"
+  ]
+ ],
+ "HP Integrity VM": [
+  [
+   "hp integrity vm",
+   null
+  ],
+  [
+   "integrity vm",
+   null
+  ],
+  [
+   "hpvm",
+   null
+  ]
+ ],
+ "Xvisor": [
+  [
+   "xvisor",
+   null
+  ]
+ ],
+ "VM/370": [
+  [
+   "vm/370",
+   null
+  ],
+  [
+   "vm370",
+   null
+  ]
+ ],
+ "PowerVM": [
+  [
+   "powervm",
+   null
+  ],
+  [
+   "advanced power virtualization",
+   null
+  ]
+ ],
+ "Xen": [
+  [
+   "xen",
+   "hypervisor"
+  ],
+  [
+   "xen project",
+   null
+  ]
+ ],
+ "VM/ESA": [
+  [
+   "vm/esa",
+   null
+  ],
+  [
+   "ibm vm/esa",
+   null
+  ]
+ ],
+ "Windows Virtual PC": [
+  [
+   "windows virtual pc",
+   null
+  ],
+  [
+   "virtual pc",
+   "microsoft"
+  ],
+  [
+   "microsoft virtual pc",
+   null
+  ]
+ ],
+ "lguest": [
+  [
+   "lguest",
+   null
+  ]
+ ],
+ "VirtualBox": [
+  [
+   "virtualbox",
+   null
+  ],
+  [
+   "vbox",
+   null
+  ]
+ ],
+ "HAXM": [
+  [
+   "haxm",
+   null
+  ],
+  [
+   "hardware accelerated execution manager",
+   null
+  ]
+ ],
+ "IBM PowerKVM": [
+  [
+   "powerkvm",
+   null
+  ]
+ ],
+ "Muen": [
+  [
+   "muen",
+   "separation"
+  ],
+  [
+   "muen",
+   "kernel"
+  ]
+ ],
+ "CP-40": [
+  [
+   "cp-40",
+   null
+  ],
+  [
+   "cp/40",
+   null
+  ]
+ ],
+ "pKVM": [
+  [
+   "pkvm",
+   null
+  ],
+  [
+   "protected kvm",
+   null
+  ]
+ ],
+ "Jailhouse": [
+  [
+   "jailhouse",
+   "hypervisor"
+  ],
+  [
+   "jailhouse",
+   "partitioning"
+  ]
+ ],
+ "PikeOS": [
+  [
+   "pikeos",
+   null
+  ]
+ ],
+ "NOVA": [
+  [
+   "nova",
+   "microhypervisor"
+  ],
+  [
+   "nova os virtualization architecture",
+   null
+  ]
+ ],
+ "Sun xVM Server": [
+  [
+   "xvm server",
+   null
+  ],
+  [
+   "sun xvm",
+   null
+  ]
+ ],
+ "VMware GSX Server": [
+  [
+   "gsx server",
+   null
+  ],
+  [
+   "vmware gsx",
+   null
+  ]
+ ],
+ "INTEGRITY Multivisor": [
+  [
+   "integrity multivisor",
+   null
+  ],
+  [
+   "multivisor",
+   "integrity"
+  ]
+ ],
+ "NVMM": [
+  [
+   "nvmm",
+   "netbsd"
+  ],
+  [
+   "netbsd virtual machine monitor",
+   null
+  ]
+ ],
+ "VMware Fusion": [
+  [
+   "vmware fusion",
+   null
+  ],
+  [
+   "fusion",
+   "vmware"
+  ]
+ ],
+ "XenExpress": [
+  [
+   "xenexpress",
+   null
+  ]
+ ],
+ "Wind River Helix": [
+  [
+   "helix virtualization platform",
+   null
+  ],
+  [
+   "wind river helix",
+   null
+  ]
+ ],
+ "Logical Domains": [
+  [
+   "logical domains",
+   null
+  ],
+  [
+   "ldoms",
+   null
+  ]
+ ],
+ "Bareflank": [
+  [
+   "bareflank",
+   null
+  ]
+ ],
+ "XtratuM": [
+  [
+   "xtratum",
+   null
+  ]
+ ],
+ "Cloud Hypervisor": [
+  [
+   "cloud hypervisor",
+   null
+  ],
+  [
+   "cloud-hypervisor",
+   null
+  ]
+ ],
+ "VMware Player": [
+  [
+   "vmware player",
+   null
+  ],
+  [
+   "workstation player",
+   null
+  ]
+ ],
+ "VMware Server": [
+  [
+   "vmware server",
+   null
+  ]
+ ],
+ "Xen Cloud Platform": [
+  [
+   "xen cloud platform",
+   null
+  ],
+  [
+   "xcp",
+   "xen"
+  ]
+ ]
+}

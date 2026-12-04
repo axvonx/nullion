@@ -1,0 +1,624 @@
+{
+ "Transition-matrix Monte Carlo": [
+  [
+   "transition-matrix monte carlo",
+   null
+  ],
+  [
+   "tmmc",
+   null
+  ]
+ ],
+ "Birth-death MCMC": [
+  [
+   "birth-death mcmc",
+   null
+  ],
+  [
+   "bdmcmc",
+   null
+  ]
+ ],
+ "Jump-diffusion MCMC": [
+  [
+   "jump-diffusion mcmc",
+   null
+  ],
+  [
+   "jump diffusion",
+   "mcmc"
+  ]
+ ],
+ "Overrelaxation": [
+  [
+   "overrelaxation",
+   "monte"
+  ],
+  [
+   "over-relaxation",
+   "gibbs"
+  ]
+ ],
+ "Worm algorithm": [
+  [
+   "worm algorithm",
+   "monte"
+  ]
+ ],
+ "Stochastic gradient Langevin dynamics": [
+  [
+   "stochastic gradient langevin dynamics",
+   null
+  ],
+  [
+   "sgld",
+   null
+  ]
+ ],
+ "Multicanonical sampling": [
+  [
+   "multicanonical sampling",
+   null
+  ],
+  [
+   "multicanonical algorithm",
+   null
+  ]
+ ],
+ "MCLMC": [
+  [
+   "mclmc",
+   null
+  ],
+  [
+   "microcanonical langevin monte carlo",
+   null
+  ],
+  [
+   "adjusted mclmc",
+   null
+  ]
+ ],
+ "Stepping-out slice sampling": [
+  [
+   "stepping-out slice sampling",
+   null
+  ],
+  [
+   "stepping out",
+   "slice"
+  ]
+ ],
+ "Swendsen-Wang": [
+  [
+   "swendsen-wang",
+   null
+  ],
+  [
+   "swendsen wang",
+   null
+  ]
+ ],
+ "reversible-jump MCMC": [
+  [
+   "reversible-jump mcmc",
+   null
+  ],
+  [
+   "rjmcmc",
+   null
+  ],
+  [
+   "reversible jump markov chain monte carlo",
+   null
+  ]
+ ],
+ "Differential evolution MCMC": [
+  [
+   "differential evolution mcmc",
+   null
+  ],
+  [
+   "demc",
+   null
+  ]
+ ],
+ "Random-scan Gibbs": [
+  [
+   "random-scan gibbs",
+   null
+  ],
+  [
+   "random scan gibbs",
+   null
+  ]
+ ],
+ "Collapsed Gibbs": [
+  [
+   "collapsed gibbs",
+   null
+  ]
+ ],
+ "Stochastic gradient Nose-Hoover thermostat": [
+  [
+   "stochastic gradient nose-hoover thermostat",
+   null
+  ],
+  [
+   "sgnht",
+   null
+  ]
+ ],
+ "Barker proposal": [
+  [
+   "barker proposal",
+   null
+  ],
+  [
+   "barker",
+   "mcmc"
+  ]
+ ],
+ "Simulated tempering": [
+  [
+   "simulated tempering",
+   null
+  ]
+ ],
+ "Stochastic gradient Hamiltonian Monte Carlo": [
+  [
+   "stochastic gradient hamiltonian monte carlo",
+   null
+  ],
+  [
+   "sghmc",
+   null
+  ]
+ ],
+ "Heat-bath": [
+  [
+   "heat-bath algorithm",
+   null
+  ],
+  [
+   "heat bath",
+   "gibbs"
+  ]
+ ],
+ "Wang-Landau algorithm": [
+  [
+   "wang-landau",
+   null
+  ],
+  [
+   "wang landau",
+   null
+  ]
+ ],
+ "multiple-try Metropolis": [
+  [
+   "multiple-try metropolis",
+   null
+  ],
+  [
+   "multiple try metropolis",
+   null
+  ]
+ ],
+ "slice sampling": [
+  [
+   "slice sampling",
+   null
+  ],
+  [
+   "slice sampler",
+   null
+  ]
+ ],
+ "Zig-zag sampler": [
+  [
+   "zig-zag sampler",
+   null
+  ],
+  [
+   "zigzag sampler",
+   null
+  ]
+ ],
+ "Stochastic approximation Monte Carlo": [
+  [
+   "stochastic approximation monte carlo",
+   null
+  ],
+  [
+   "samc",
+   null
+  ]
+ ],
+ "Blocked Gibbs sampler": [
+  [
+   "blocked gibbs sampler",
+   null
+  ],
+  [
+   "blocked gibbs",
+   null
+  ]
+ ],
+ "GIST": [
+  [
+   "gist",
+   "hamiltonian"
+  ]
+ ],
+ "periodic orbital MCMC": [
+  [
+   "periodic orbital mcmc",
+   null
+  ]
+ ],
+ "random-walk Metropolis": [
+  [
+   "random-walk metropolis",
+   null
+  ],
+  [
+   "random walk metropolis",
+   null
+  ],
+  [
+   "rwm",
+   "mcmc"
+  ]
+ ],
+ "Pseudo-marginal Metropolis-Hastings": [
+  [
+   "pseudo-marginal metropolis-hastings",
+   null
+  ],
+  [
+   "pmmh",
+   null
+  ]
+ ],
+ "Particle Gibbs": [
+  [
+   "particle gibbs",
+   null
+  ]
+ ],
+ "Adaptive direction sampling": [
+  [
+   "adaptive direction sampling",
+   null
+  ]
+ ],
+ "Adaptive Hamiltonian Monte Carlo": [
+  [
+   "adaptive hamiltonian monte carlo",
+   null
+  ]
+ ],
+ "dynamic HMC": [
+  [
+   "dynamic hmc",
+   null
+  ]
+ ],
+ "Metropolis-adjusted Langevin algorithm": [
+  [
+   "metropolis-adjusted langevin",
+   null
+  ],
+  [
+   "mala",
+   "langevin"
+  ]
+ ],
+ "Metropolis-Hastings": [
+  [
+   "metropolis-hastings",
+   null
+  ],
+  [
+   "metropolis hastings",
+   null
+  ],
+  [
+   "mh sampler",
+   null
+  ]
+ ],
+ "Robust adaptive Metropolis": [
+  [
+   "robust adaptive metropolis",
+   null
+  ]
+ ],
+ "Independence sampler": [
+  [
+   "independence sampler",
+   null
+  ],
+  [
+   "independence metropolis-hastings",
+   null
+  ]
+ ],
+ "Chromatic Gibbs sampler": [
+  [
+   "chromatic gibbs",
+   null
+  ]
+ ],
+ "No-U-Turn Sampler": [
+  [
+   "no-u-turn sampler",
+   null
+  ],
+  [
+   "nuts",
+   "hmc"
+  ],
+  [
+   "no-u-turn",
+   null
+  ]
+ ],
+ "Metropolis-within-Gibbs": [
+  [
+   "metropolis-within-gibbs",
+   null
+  ],
+  [
+   "metropolis within gibbs",
+   null
+  ]
+ ],
+ "DRAM": [
+  [
+   "dram",
+   "mcmc"
+  ],
+  [
+   "delayed rejection adaptive metropolis",
+   null
+  ]
+ ],
+ "Stretch move": [
+  [
+   "affine-invariant ensemble sampler",
+   null
+  ],
+  [
+   "stretch move",
+   "emcee"
+  ]
+ ],
+ "1/t Wang-Landau": [
+  [
+   "1/t wang-landau",
+   null
+  ],
+  [
+   "1/t wang landau",
+   null
+  ]
+ ],
+ "Demon algorithm": [
+  [
+   "demon algorithm",
+   null
+  ],
+  [
+   "creutz demon",
+   null
+  ]
+ ],
+ "Gibbs sampling": [
+  [
+   "gibbs sampling",
+   null
+  ],
+  [
+   "gibbs sampler",
+   null
+  ],
+  [
+   "gibbs",
+   "mcmc"
+  ]
+ ],
+ "Metropolis": [
+  [
+   "metropolis algorithm",
+   null
+  ],
+  [
+   "metropolis sampler",
+   null
+  ],
+  [
+   "metropolis",
+   "mcmc"
+  ]
+ ],
+ "Hamiltonian Monte Carlo": [
+  [
+   "hamiltonian monte carlo",
+   null
+  ],
+  [
+   "hmc",
+   "sampler"
+  ],
+  [
+   "hybrid monte carlo",
+   null
+  ]
+ ],
+ "Coupling from the past": [
+  [
+   "coupling from the past",
+   null
+  ],
+  [
+   "cftp",
+   null
+  ]
+ ],
+ "elliptical slice sampling": [
+  [
+   "elliptical slice sampling",
+   null
+  ]
+ ],
+ "parallel tempering": [
+  [
+   "parallel tempering",
+   null
+  ],
+  [
+   "replica exchange",
+   "mcmc"
+  ],
+  [
+   "replica exchange monte carlo",
+   null
+  ]
+ ],
+ "Riemannian HMC": [
+  [
+   "riemannian hmc",
+   null
+  ],
+  [
+   "rmhmc",
+   null
+  ],
+  [
+   "riemann manifold hamiltonian monte carlo",
+   null
+  ]
+ ],
+ "Delayed-rejection Metropolis-Hastings": [
+  [
+   "delayed-rejection metropolis-hastings",
+   null
+  ],
+  [
+   "drmh",
+   null
+  ]
+ ],
+ "Metropolis-coupled MCMC": [
+  [
+   "metropolis-coupled mcmc",
+   null
+  ],
+  [
+   "metropolis coupled mcmc",
+   null
+  ],
+  [
+   "mc3",
+   "mcmc"
+  ]
+ ],
+ "Tempered transitions": [
+  [
+   "tempered transitions",
+   null
+  ]
+ ],
+ "Exchange algorithm": [
+  [
+   "exchange algorithm",
+   "intractable"
+  ]
+ ],
+ "Adaptive Metropolis": [
+  [
+   "adaptive metropolis",
+   null
+  ]
+ ],
+ "Equi-energy sampler": [
+  [
+   "equi-energy sampler",
+   null
+  ],
+  [
+   "equi energy sampler",
+   null
+  ]
+ ],
+ "Houdayer cluster move": [
+  [
+   "houdayer cluster move",
+   null
+  ],
+  [
+   "houdayer move",
+   null
+  ]
+ ],
+ "Unadjusted Langevin algorithm": [
+  [
+   "unadjusted langevin algorithm",
+   null
+  ],
+  [
+   "ula",
+   "langevin"
+  ]
+ ],
+ "GHMC": [
+  [
+   "ghmc",
+   null
+  ]
+ ],
+ "Bouncy particle sampler": [
+  [
+   "bouncy particle sampler",
+   null
+  ],
+  [
+   "bps",
+   "bouncy"
+  ]
+ ],
+ "coupled HMC": [
+  [
+   "coupled hmc",
+   null
+  ]
+ ],
+ "Ensemble slice sampling": [
+  [
+   "ensemble slice sampling",
+   null
+  ]
+ ],
+ "Data augmentation": [
+  [
+   "data augmentation",
+   "gibbs"
+  ],
+  [
+   "da algorithm",
+   "mcmc"
+  ]
+ ],
+ "Wolff cluster algorithm": [
+  [
+   "wolff algorithm",
+   null
+  ],
+  [
+   "wolff cluster algorithm",
+   null
+  ]
+ ]
+}

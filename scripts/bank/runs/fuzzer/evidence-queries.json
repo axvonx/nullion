@@ -1,0 +1,586 @@
+{
+ "Superion": [
+  [
+   "superion",
+   "fuzzing"
+  ],
+  [
+   "superion",
+   "grammar"
+  ]
+ ],
+ "go-fuzz": [
+  [
+   "go-fuzz",
+   null
+  ]
+ ],
+ "Nautilus": [
+  [
+   "nautilus",
+   "fuzzer"
+  ],
+  [
+   "nautilus",
+   "grammar"
+  ]
+ ],
+ "Dharma": [
+  [
+   "dharma",
+   "fuzzer"
+  ],
+  [
+   "dharma",
+   "grammar"
+  ]
+ ],
+ "kAFL": [
+  [
+   "kafl",
+   null
+  ]
+ ],
+ "P2IM": [
+  [
+   "p2im",
+   null
+  ]
+ ],
+ "LangFuzz": [
+  [
+   "langfuzz",
+   null
+  ]
+ ],
+ "EcoFuzz": [
+  [
+   "ecofuzz",
+   null
+  ]
+ ],
+ "Fuzzilli": [
+  [
+   "fuzzilli",
+   null
+  ]
+ ],
+ "AFL": [
+  [
+   "afl",
+   "fuzzer"
+  ],
+  [
+   "afl-fuzz",
+   null
+  ],
+  [
+   "american fuzzy lop",
+   null
+  ]
+ ],
+ "zzuf": [
+  [
+   "zzuf",
+   null
+  ]
+ ],
+ "LearnPerfFuzz": [
+  [
+   "learnperffuzz",
+   null
+  ]
+ ],
+ "Centipede": [
+  [
+   "centipede",
+   "fuzzing"
+  ],
+  [
+   "centipede",
+   "fuzzer"
+  ]
+ ],
+ "MOpt": [
+  [
+   "mopt-afl",
+   null
+  ],
+  [
+   "mopt",
+   "fuzzing"
+  ]
+ ],
+ "AFLGo": [
+  [
+   "aflgo",
+   null
+  ]
+ ],
+ "AFL++": [
+  [
+   "aflplusplus",
+   null
+  ],
+  [
+   "afl++",
+   null
+  ]
+ ],
+ "Sulley": [
+  [
+   "sulley",
+   "fuzzing"
+  ],
+  [
+   "sulley",
+   "fuzzer"
+  ]
+ ],
+ "FAFuzz": [
+  [
+   "fafuzz",
+   null
+  ]
+ ],
+ "Tlspuffin": [
+  [
+   "tlspuffin",
+   null
+  ]
+ ],
+ "honggfuzz": [
+  [
+   "honggfuzz",
+   null
+  ],
+  [
+   "hongfuzz",
+   null
+  ]
+ ],
+ "Grimoire": [
+  [
+   "grimoire",
+   "fuzzing"
+  ],
+  [
+   "grimoire",
+   "fuzzer"
+  ]
+ ],
+ "AFLFast": [
+  [
+   "aflfast",
+   null
+  ]
+ ],
+ "wfuzz": [
+  [
+   "wfuzz",
+   null
+  ]
+ ],
+ "TriforceAFL": [
+  [
+   "triforceafl",
+   null
+  ]
+ ],
+ "Gramatron": [
+  [
+   "gramatron",
+   null
+  ]
+ ],
+ "YARPGen": [
+  [
+   "yarpgen",
+   null
+  ]
+ ],
+ "Atheris": [
+  [
+   "atheris",
+   "fuzzing"
+  ],
+  [
+   "atheris",
+   "python"
+  ]
+ ],
+ "Fuzzware": [
+  [
+   "fuzzware",
+   null
+  ]
+ ],
+ "Kitty": [
+  [
+   "kitty",
+   "fuzzing"
+  ],
+  [
+   "kitty",
+   "fuzzer"
+  ]
+ ],
+ "Ankou": [
+  [
+   "ankou",
+   "fuzzing"
+  ],
+  [
+   "ankou",
+   "fuzzer"
+  ]
+ ],
+ "PAStis": [
+  [
+   "pastis",
+   "fuzzing"
+  ],
+  [
+   "pastis",
+   "fuzzer"
+  ]
+ ],
+ "FairFuzz": [
+  [
+   "fairfuzz",
+   null
+  ]
+ ],
+ "Manul": [
+  [
+   "manul",
+   "fuzzer"
+  ],
+  [
+   "manul",
+   "fuzzing"
+  ]
+ ],
+ "NEUZZ": [
+  [
+   "neuzz",
+   null
+  ]
+ ],
+ "PerfFuzz": [
+  [
+   "perffuzz",
+   null
+  ]
+ ],
+ "bed": [
+  [
+   "bed",
+   "fuzzer"
+  ],
+  [
+   "bed",
+   "fuzzing"
+  ]
+ ],
+ "SQLsmith": [
+  [
+   "sqlsmith",
+   null
+  ]
+ ],
+ "VUzzer": [
+  [
+   "vuzzer",
+   null
+  ]
+ ],
+ "Go native fuzzing": [
+  [
+   "go native fuzzing",
+   null
+  ],
+  [
+   "go fuzzing",
+   "testing"
+  ]
+ ],
+ "ffuf": [
+  [
+   "ffuf",
+   null
+  ]
+ ],
+ "Peach": [
+  [
+   "peach",
+   "fuzzer"
+  ],
+  [
+   "peach fuzzer",
+   null
+  ]
+ ],
+ "Redqueen": [
+  [
+   "redqueen",
+   "fuzzing"
+  ],
+  [
+   "redqueen",
+   "fuzzer"
+  ]
+ ],
+ "syzkaller": [
+  [
+   "syzkaller",
+   null
+  ]
+ ],
+ "Angora": [
+  [
+   "angora",
+   "fuzzing"
+  ],
+  [
+   "angora",
+   "fuzzer"
+  ]
+ ],
+ "DotDotPwn": [
+  [
+   "dotdotpwn",
+   null
+  ]
+ ],
+ "Weizz": [
+  [
+   "weizz",
+   null
+  ]
+ ],
+ "SPIKE": [
+  [
+   "spike",
+   "fuzzer"
+  ],
+  [
+   "spike",
+   "fuzzing"
+  ]
+ ],
+ "Csmith": [
+  [
+   "csmith",
+   null
+  ]
+ ],
+ "Grammarinator": [
+  [
+   "grammarinator",
+   null
+  ]
+ ],
+ "Mutiny Fuzzing Framework": [
+  [
+   "mutiny",
+   "fuzzing"
+  ],
+  [
+   "mutiny fuzzing framework",
+   null
+  ]
+ ],
+ "AFLNet": [
+  [
+   "aflnet",
+   null
+  ]
+ ],
+ "Steelix": [
+  [
+   "steelix",
+   "fuzzing"
+  ],
+  [
+   "steelix",
+   "fuzzer"
+  ]
+ ],
+ "WinAFL": [
+  [
+   "winafl",
+   null
+  ]
+ ],
+ "Defensics": [
+  [
+   "defensics",
+   null
+  ],
+  [
+   "codenomicon defensics",
+   null
+  ]
+ ],
+ "Ruzzy": [
+  [
+   "ruzzy",
+   null
+  ]
+ ],
+ "Pythia": [
+  [
+   "pythia",
+   "fuzzing"
+  ],
+  [
+   "pythia",
+   "fuzzer"
+  ]
+ ],
+ "JQF": [
+  [
+   "jqf",
+   "fuzzing"
+  ],
+  [
+   "jqf",
+   "java"
+  ]
+ ],
+ "Radamsa": [
+  [
+   "radamsa",
+   null
+  ]
+ ],
+ "FirmAFL": [
+  [
+   "firmafl",
+   null
+  ]
+ ],
+ "boofuzz": [
+  [
+   "boofuzz",
+   null
+  ]
+ ],
+ "WingFuzz": [
+  [
+   "wingfuzz",
+   null
+  ]
+ ],
+ "jsfunfuzz": [
+  [
+   "jsfunfuzz",
+   null
+  ]
+ ],
+ "SQUIRREL": [
+  [
+   "squirrel",
+   "fuzzing"
+  ],
+  [
+   "squirrel",
+   "dbms"
+  ]
+ ],
+ "snmp-fuzzer": [
+  [
+   "snmp-fuzzer",
+   null
+  ]
+ ],
+ "cargo-fuzz": [
+  [
+   "cargo-fuzz",
+   null
+  ],
+  [
+   "cargo fuzz",
+   null
+  ]
+ ],
+ "AFLSmart": [
+  [
+   "aflsmart",
+   null
+  ]
+ ],
+ "Zest": [
+  [
+   "zest",
+   "fuzzing"
+  ],
+  [
+   "zest",
+   "jqf"
+  ]
+ ],
+ "Eclipser": [
+  [
+   "eclipser",
+   "fuzzing"
+  ],
+  [
+   "eclipser",
+   "fuzzer"
+  ]
+ ],
+ "Jazzer": [
+  [
+   "jazzer",
+   "fuzzing"
+  ]
+ ],
+ "Domato": [
+  [
+   "domato",
+   null
+  ]
+ ],
+ "smtp-fuzz": [
+  [
+   "smtp-fuzz",
+   null
+  ]
+ ],
+ "Trinity": [
+  [
+   "trinity",
+   "fuzzer"
+  ],
+  [
+   "trinity",
+   "syscall"
+  ]
+ ],
+ "LibAFL": [
+  [
+   "libafl",
+   null
+  ]
+ ],
+ "HasteFuzz": [
+  [
+   "hastefuzz",
+   null
+  ]
+ ],
+ "libFuzzer": [
+  [
+   "libfuzzer",
+   null
+  ]
+ ],
+ "Nyx-Net": [
+  [
+   "nyx-net",
+   null
+  ]
+ ]
+}

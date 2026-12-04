@@ -1,0 +1,932 @@
+{
+ "Nimbus": [
+  [
+   "nimbus",
+   "cipher"
+  ]
+ ],
+ "Twofish": [
+  [
+   "twofish",
+   null
+  ]
+ ],
+ "NOEKEON": [
+  [
+   "noekeon",
+   null
+  ]
+ ],
+ "Speck": [
+  [
+   "speck",
+   "cipher"
+  ],
+  [
+   "speck",
+   "simon"
+  ]
+ ],
+ "Chiasmus": [
+  [
+   "chiasmus",
+   "encryption"
+  ],
+  [
+   "chiasmus",
+   "cipher"
+  ]
+ ],
+ "Cobra": [
+  [
+   "cobra",
+   "cipher"
+  ]
+ ],
+ "Q": [
+  [
+   "q cipher",
+   null
+  ],
+  [
+   "q block cipher",
+   null
+  ]
+ ],
+ "3-Way": [
+  [
+   "3-way cipher",
+   null
+  ],
+  [
+   "3-way block cipher",
+   null
+  ]
+ ],
+ "GIFT": [
+  [
+   "gift",
+   "cipher"
+  ],
+  [
+   "gift",
+   "lightweight"
+  ]
+ ],
+ "PC1": [
+  [
+   "pc1 cipher",
+   null
+  ],
+  [
+   "pc1 encryption",
+   null
+  ]
+ ],
+ "RC6": [
+  [
+   "rc6",
+   "cipher"
+  ],
+  [
+   "rc6",
+   "encryption"
+  ]
+ ],
+ "Deoxys": [
+  [
+   "deoxys",
+   "tweakable"
+  ],
+  [
+   "deoxys",
+   "cipher"
+  ]
+ ],
+ "Zodiac": [
+  [
+   "zodiac",
+   "cipher"
+  ]
+ ],
+ "M8": [
+  [
+   "m8 cipher",
+   null
+  ],
+  [
+   "m8 block cipher",
+   null
+  ]
+ ],
+ "KeeLoq": [
+  [
+   "keeloq",
+   null
+  ]
+ ],
+ "CIKS-1": [
+  [
+   "ciks-1",
+   null
+  ]
+ ],
+ "BATON": [
+  [
+   "baton",
+   "cipher"
+  ]
+ ],
+ "BEAR and LION": [
+  [
+   "bear and lion",
+   null
+  ],
+  [
+   "bear",
+   "cipher"
+  ]
+ ],
+ "FROG": [
+  [
+   "frog",
+   "cipher"
+  ]
+ ],
+ "Serpent": [
+  [
+   "serpent",
+   "cipher"
+  ],
+  [
+   "serpent",
+   "encryption"
+  ]
+ ],
+ "Cellular Message Encryption Algorithm": [
+  [
+   "cmea",
+   null
+  ],
+  [
+   "cellular message encryption algorithm",
+   null
+  ]
+ ],
+ "Triple DES": [
+  [
+   "triple des",
+   null
+  ],
+  [
+   "3des",
+   null
+  ],
+  [
+   "tdea",
+   null
+  ]
+ ],
+ "Khafre": [
+  [
+   "khafre",
+   null
+  ]
+ ],
+ "Anubis": [
+  [
+   "anubis",
+   "cipher"
+  ]
+ ],
+ "XTEA": [
+  [
+   "xtea",
+   null
+  ],
+  [
+   "extended tea",
+   null
+  ]
+ ],
+ "DFC": [
+  [
+   "dfc",
+   "cipher"
+  ]
+ ],
+ "ICE": [
+  [
+   "ice",
+   "cipher"
+  ],
+  [
+   "ice",
+   "encryption"
+  ]
+ ],
+ "Simon": [
+  [
+   "simon",
+   "cipher"
+  ],
+  [
+   "simon",
+   "speck"
+  ]
+ ],
+ "Ladder-DES": [
+  [
+   "ladder-des",
+   null
+  ]
+ ],
+ "Red Pike": [
+  [
+   "red pike",
+   null
+  ]
+ ],
+ "DES": [
+  [
+   "des",
+   "encryption"
+  ],
+  [
+   "data encryption standard",
+   null
+  ],
+  [
+   "des",
+   "cipher"
+  ]
+ ],
+ "SHACAL": [
+  [
+   "shacal",
+   null
+  ]
+ ],
+ "CLEFIA": [
+  [
+   "clefia",
+   null
+  ]
+ ],
+ "QARMA": [
+  [
+   "qarma",
+   null
+  ]
+ ],
+ "MMB": [
+  [
+   "mmb",
+   "cipher"
+  ]
+ ],
+ "DES-X": [
+  [
+   "des-x",
+   null
+  ],
+  [
+   "desx",
+   "cipher"
+  ]
+ ],
+ "SM4": [
+  [
+   "sm4",
+   "cipher"
+  ],
+  [
+   "sms4",
+   null
+  ]
+ ],
+ "Magenta": [
+  [
+   "magenta",
+   "cipher"
+  ]
+ ],
+ "SAFER": [
+  [
+   "safer",
+   "cipher"
+  ],
+  [
+   "safer",
+   "encryption"
+  ]
+ ],
+ "KASUMI": [
+  [
+   "kasumi",
+   null
+  ],
+  [
+   "a5/3",
+   null
+  ]
+ ],
+ "REDOC": [
+  [
+   "redoc",
+   "cipher"
+  ],
+  [
+   "redoc",
+   "encryption"
+  ]
+ ],
+ "MISTY1": [
+  [
+   "misty1",
+   null
+  ]
+ ],
+ "Lucifer": [
+  [
+   "lucifer",
+   "cipher"
+  ],
+  [
+   "lucifer",
+   "encryption"
+  ]
+ ],
+ "Blowfish": [
+  [
+   "blowfish",
+   "cipher"
+  ],
+  [
+   "blowfish",
+   "encryption"
+  ]
+ ],
+ "PRINCE": [
+  [
+   "prince",
+   "cipher"
+  ]
+ ],
+ "Crab": [
+  [
+   "crab",
+   "cipher"
+  ]
+ ],
+ "SXAL/MBAL": [
+  [
+   "sxal",
+   null
+  ],
+  [
+   "mbal",
+   "cipher"
+  ]
+ ],
+ "DEAL": [
+  [
+   "deal",
+   "cipher"
+  ]
+ ],
+ "CIPHERUNICORN-A": [
+  [
+   "cipherunicorn-a",
+   null
+  ]
+ ],
+ "SC2000": [
+  [
+   "sc2000",
+   null
+  ]
+ ],
+ "Akelarre": [
+  [
+   "akelarre",
+   null
+  ]
+ ],
+ "MultiSwap": [
+  [
+   "multiswap",
+   null
+  ]
+ ],
+ "MacGuffin": [
+  [
+   "macguffin",
+   "cipher"
+  ]
+ ],
+ "CS-Cipher": [
+  [
+   "cs-cipher",
+   null
+  ],
+  [
+   "cs cipher",
+   null
+  ]
+ ],
+ "Adiantum": [
+  [
+   "adiantum",
+   null
+  ]
+ ],
+ "Crypton": [
+  [
+   "crypton",
+   "cipher"
+  ]
+ ],
+ "AES": [
+  [
+   "aes",
+   "encryption"
+  ],
+  [
+   "rijndael",
+   null
+  ],
+  [
+   "advanced encryption standard",
+   null
+  ]
+ ],
+ "S-1": [
+  [
+   "s-1 cipher",
+   null
+  ],
+  [
+   "s-1 block cipher",
+   null
+  ]
+ ],
+ "Camellia": [
+  [
+   "camellia",
+   "cipher"
+  ],
+  [
+   "camellia",
+   "encryption"
+  ]
+ ],
+ "M6": [
+  [
+   "m6 cipher",
+   null
+  ],
+  [
+   "m6 block cipher",
+   null
+  ]
+ ],
+ "NUSH": [
+  [
+   "nush",
+   "cipher"
+  ]
+ ],
+ "SEED": [
+  [
+   "seed",
+   "cipher"
+  ],
+  [
+   "seed",
+   "korean"
+  ]
+ ],
+ "E2": [
+  [
+   "e2 cipher",
+   null
+  ],
+  [
+   "e2 block cipher",
+   null
+  ],
+  [
+   "e2 encryption",
+   null
+  ]
+ ],
+ "Hasty Pudding": [
+  [
+   "hasty pudding cipher",
+   null
+  ],
+  [
+   "hasty pudding",
+   null
+  ]
+ ],
+ "Madryga": [
+  [
+   "madryga",
+   null
+  ]
+ ],
+ "CAST-256": [
+  [
+   "cast-256",
+   null
+  ],
+  [
+   "cast6",
+   null
+  ],
+  [
+   "cast256",
+   null
+  ]
+ ],
+ "LOKI": [
+  [
+   "loki",
+   "cipher"
+  ],
+  [
+   "loki91",
+   null
+  ],
+  [
+   "loki89",
+   null
+  ]
+ ],
+ "Cryptomeria": [
+  [
+   "cryptomeria",
+   null
+  ]
+ ],
+ "LEA": [
+  [
+   "lea",
+   "cipher"
+  ],
+  [
+   "lea",
+   "encryption"
+  ]
+ ],
+ "Threefish": [
+  [
+   "threefish",
+   null
+  ]
+ ],
+ "FEA-M": [
+  [
+   "fea-m",
+   null
+  ]
+ ],
+ "Treyfer": [
+  [
+   "treyfer",
+   null
+  ]
+ ],
+ "SKINNY": [
+  [
+   "skinny",
+   "tweakable"
+  ],
+  [
+   "skinny",
+   "cipher"
+  ]
+ ],
+ "Skipjack": [
+  [
+   "skipjack",
+   "cipher"
+  ],
+  [
+   "skipjack",
+   "encryption"
+  ]
+ ],
+ "IDEA": [
+  [
+   "idea",
+   "cipher"
+  ],
+  [
+   "international data encryption algorithm",
+   null
+  ]
+ ],
+ "IDEA NXT": [
+  [
+   "idea nxt",
+   null
+  ],
+  [
+   "fox",
+   "cipher"
+  ]
+ ],
+ "New Data Seal": [
+  [
+   "new data seal",
+   null
+  ]
+ ],
+ "Kuznyechik": [
+  [
+   "kuznyechik",
+   null
+  ],
+  [
+   "kuznechik",
+   null
+  ]
+ ],
+ "BassOmatic": [
+  [
+   "bassomatic",
+   null
+  ]
+ ],
+ "SHARK": [
+  [
+   "shark",
+   "cipher"
+  ]
+ ],
+ "MESH": [
+  [
+   "mesh",
+   "cipher"
+  ]
+ ],
+ "CIPHERUNICORN-E": [
+  [
+   "cipherunicorn-e",
+   null
+  ]
+ ],
+ "MARS": [
+  [
+   "mars",
+   "cipher"
+  ],
+  [
+   "mars",
+   "aes"
+  ]
+ ],
+ "Grand Cru": [
+  [
+   "grand cru",
+   "cipher"
+  ],
+  [
+   "grand cru",
+   "rijndael"
+  ]
+ ],
+ "GDES": [
+  [
+   "gdes",
+   null
+  ]
+ ],
+ "KN-Cipher": [
+  [
+   "kn-cipher",
+   null
+  ],
+  [
+   "kn cipher",
+   null
+  ]
+ ],
+ "Spectr-H64": [
+  [
+   "spectr-h64",
+   null
+  ]
+ ],
+ "RC5": [
+  [
+   "rc5",
+   "encryption"
+  ],
+  [
+   "rc5",
+   "cipher"
+  ]
+ ],
+ "Mercy": [
+  [
+   "mercy",
+   "cipher"
+  ]
+ ],
+ "KHAZAD": [
+  [
+   "khazad",
+   null
+  ]
+ ],
+ "Hierocrypt": [
+  [
+   "hierocrypt",
+   null
+  ]
+ ],
+ "UES": [
+  [
+   "ues",
+   "cipher"
+  ]
+ ],
+ "GOST 28147-89": [
+  [
+   "gost 28147-89",
+   null
+  ],
+  [
+   "gost 28147",
+   null
+  ],
+  [
+   "magma",
+   "cipher"
+  ],
+  [
+   "gost",
+   "cipher"
+  ]
+ ],
+ "COCONUT98": [
+  [
+   "coconut98",
+   null
+  ]
+ ],
+ "NewDES": [
+  [
+   "newdes",
+   null
+  ]
+ ],
+ "ARIA": [
+  [
+   "aria",
+   "cipher"
+  ],
+  [
+   "aria",
+   "encryption"
+  ]
+ ],
+ "LOKI97": [
+  [
+   "loki97",
+   null
+  ]
+ ],
+ "MULTI2": [
+  [
+   "multi2",
+   null
+  ]
+ ],
+ "Square": [
+  [
+   "square",
+   "cipher"
+  ],
+  [
+   "square",
+   "rijndael"
+  ]
+ ],
+ "EnRUPT": [
+  [
+   "enrupt",
+   null
+  ]
+ ],
+ "BaseKing": [
+  [
+   "baseking",
+   null
+  ]
+ ],
+ "XXTEA": [
+  [
+   "xxtea",
+   null
+  ],
+  [
+   "corrected block tea",
+   null
+  ]
+ ],
+ "Kalyna": [
+  [
+   "kalyna",
+   null
+  ]
+ ],
+ "TEA": [
+  [
+   "tiny encryption algorithm",
+   null
+  ],
+  [
+   "tea",
+   "encryption"
+  ]
+ ],
+ "CAST-128": [
+  [
+   "cast-128",
+   null
+  ],
+  [
+   "cast5",
+   null
+  ],
+  [
+   "cast128",
+   null
+  ]
+ ],
+ "RC2": [
+  [
+   "rc2",
+   "encryption"
+  ],
+  [
+   "arc2",
+   null
+  ]
+ ],
+ "SAVILLE": [
+  [
+   "saville",
+   "cipher"
+  ]
+ ],
+ "FEAL": [
+  [
+   "feal",
+   "cipher"
+  ],
+  [
+   "feal",
+   "cryptanalysis"
+  ]
+ ],
+ "PRESENT": [
+  [
+   "present",
+   "lightweight"
+  ],
+  [
+   "present",
+   "cipher"
+  ]
+ ],
+ "HIGHT": [
+  [
+   "hight",
+   "cipher"
+  ],
+  [
+   "hight",
+   "lightweight"
+  ]
+ ],
+ "LED": [
+  [
+   "led",
+   "cipher"
+  ],
+  [
+   "light encryption device",
+   null
+  ],
+  [
+   "led",
+   "lightweight"
+  ]
+ ]
+}

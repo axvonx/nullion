@@ -12,13 +12,15 @@
 
 - **Squeak** (Heisenbug today) — wiki Squeak_(programming_language): no recorded readers in 2024-11 under this or a former title, 870 a month now (Hacker News does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (7)
+## 4. Fallen (report only, by the owner's rule) (9)
 
+- **Qt Creator** (Memory leak today) — hn "qt creator": 98 -> 41
 - **Dev-C++** (Memory leak today) — wiki Dev-C++: 6,435 -> 1,828 readers a month
 - **Cloud9** (Memory leak today) — wiki Cloud9_IDE: 983 -> 272 readers a month
 - **MonoDevelop** (Memory leak today) — hn "monodevelop": 50 -> 7
 - **Geany** (Memory leak today) — hn "geany": 126 -> 36
 - **QBasic** (Memory leak today) — hn "qbasic": 1,159 -> 374
+- **MPLAB X** (Memory leak today) — wiki MPLAB: 817 -> 233 readers a month
 - **Gitpod** (Memory leak today) — hn "gitpod": 198 -> 34
 - **Symbolics Genera** (Heisenbug today) — hn "genera + symbolics": 78 -> 28
 

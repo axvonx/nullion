@@ -1,0 +1,586 @@
+{
+ "DDASSL": [
+  [
+   "ddassl",
+   null
+  ]
+ ],
+ "Symplectic RKN SB3A": [
+  [
+   "rkn sb3a",
+   null
+  ],
+  [
+   "sb3a",
+   "symplectic"
+  ]
+ ],
+ "Adams-Bashforth-Moulton": [
+  [
+   "adams-bashforth-moulton",
+   null
+  ],
+  [
+   "abm",
+   "predictor"
+  ]
+ ],
+ "odeint": [
+  [
+   "odeint",
+   null
+  ]
+ ],
+ "GSL odeiv2": [
+  [
+   "odeiv2",
+   null
+  ],
+  [
+   "gsl_odeiv2",
+   null
+  ]
+ ],
+ "Adams-Bashforth": [
+  [
+   "adams-bashforth",
+   null
+  ],
+  [
+   "adams bashforth",
+   null
+  ]
+ ],
+ "Boost.Odeint": [
+  [
+   "boost.odeint",
+   null
+  ],
+  [
+   "boost odeint",
+   null
+  ]
+ ],
+ "Bulirsch-Stoer": [
+  [
+   "bulirsch-stoer",
+   null
+  ]
+ ],
+ "Maple dsolve": [
+  [
+   "dsolve",
+   "maple"
+  ]
+ ],
+ "DASSL": [
+  [
+   "dassl",
+   null
+  ]
+ ],
+ "Adams-Moulton": [
+  [
+   "adams-moulton",
+   null
+  ]
+ ],
+ "CVODE": [
+  [
+   "cvode",
+   null
+  ]
+ ],
+ "Shooting method": [
+  [
+   "shooting method",
+   "boundary"
+  ]
+ ],
+ "VODE": [
+  [
+   "vode",
+   "ode"
+  ],
+  [
+   "dvode",
+   null
+  ]
+ ],
+ "Rosenbrock-W": [
+  [
+   "rosenbrock-w",
+   null
+  ],
+  [
+   "rosw",
+   "petsc"
+  ]
+ ],
+ "DIFSUB": [
+  [
+   "difsub",
+   null
+  ]
+ ],
+ "Symplectic Euler": [
+  [
+   "symplectic euler",
+   null
+  ],
+  [
+   "euler-cromer",
+   null
+  ]
+ ],
+ "Runge-Kutta-Fehlberg 7(8)": [
+  [
+   "rkf78",
+   null
+  ],
+  [
+   "runge-kutta-fehlberg 7(8)",
+   null
+  ]
+ ],
+ "DASPK": [
+  [
+   "daspk",
+   null
+  ]
+ ],
+ "Gill's method": [
+  [
+   "runge-kutta-gill",
+   null
+  ],
+  [
+   "gill's method",
+   "runge"
+  ]
+ ],
+ "COLNEW": [
+  [
+   "colnew",
+   null
+  ]
+ ],
+ "Lobatto IIIA": [
+  [
+   "lobatto iiia",
+   null
+  ]
+ ],
+ "Rosenbrock method": [
+  [
+   "rosenbrock method",
+   "stiff"
+  ],
+  [
+   "rosenbrock methods",
+   "stiff"
+  ],
+  [
+   "rosenbrock4",
+   null
+  ]
+ ],
+ "Symplectic Runge-Kutta-Nyström": [
+  [
+   "runge-kutta-nyström",
+   "symplectic"
+  ],
+  [
+   "srkn",
+   "symplectic"
+  ]
+ ],
+ "Runge-Kutta 4": [
+  [
+   "runge-kutta",
+   null
+  ],
+  [
+   "rk4",
+   "ode"
+  ],
+  [
+   "classical runge-kutta",
+   null
+  ]
+ ],
+ "bvp4c": [
+  [
+   "bvp4c",
+   null
+  ]
+ ],
+ "scipy.integrate.solve_bvp": [
+  [
+   "solve_bvp",
+   null
+  ]
+ ],
+ "Radau IIA": [
+  [
+   "radau iia",
+   null
+  ]
+ ],
+ "IDA": [
+  [
+   "sundials ida",
+   null
+  ],
+  [
+   "ida",
+   "sundials"
+  ]
+ ],
+ "solve_ivp": [
+  [
+   "solve_ivp",
+   null
+  ]
+ ],
+ "Implicit Euler": [
+  [
+   "implicit euler",
+   null
+  ],
+  [
+   "backward euler",
+   null
+  ]
+ ],
+ "Heun's method": [
+  [
+   "heun's method",
+   null
+  ],
+  [
+   "improved euler method",
+   null
+  ],
+  [
+   "heun",
+   "euler"
+  ]
+ ],
+ "DSolve": [
+  [
+   "dsolve",
+   "mathematica"
+  ],
+  [
+   "dsolve",
+   "wolfram"
+  ]
+ ],
+ "GLEE": [
+  [
+   "glee",
+   "ode"
+  ]
+ ],
+ "SEULEX": [
+  [
+   "seulex",
+   null
+  ]
+ ],
+ "BDF": [
+  [
+   "backward differentiation formula",
+   null
+  ],
+  [
+   "bdf",
+   "stiff"
+  ],
+  [
+   "bdf",
+   "implicit"
+  ]
+ ],
+ "ode45": [
+  [
+   "ode45",
+   null
+  ]
+ ],
+ "Gragg-Bulirsch-Stoer": [
+  [
+   "gragg-bulirsch-stoer",
+   null
+  ],
+  [
+   "gbs",
+   "extrapolation"
+  ]
+ ],
+ "DifferentialEquations.jl": [
+  [
+   "differentialequations.jl",
+   null
+  ],
+  [
+   "diffeq.jl",
+   null
+  ]
+ ],
+ "Forest-Ruth": [
+  [
+   "forest-ruth",
+   null
+  ]
+ ],
+ "Maxima ode2": [
+  [
+   "ode2",
+   "maxima"
+  ]
+ ],
+ "ode15s": [
+  [
+   "ode15s",
+   null
+  ]
+ ],
+ "Störmer-Verlet": [
+  [
+   "velocity verlet",
+   null
+  ],
+  [
+   "störmer-verlet",
+   null
+  ],
+  [
+   "leapfrog",
+   "symplectic"
+  ]
+ ],
+ "MIMEX": [
+  [
+   "mimex",
+   "imex"
+  ]
+ ],
+ "RKF45": [
+  [
+   "rkf45",
+   null
+  ],
+  [
+   "runge-kutta-fehlberg",
+   null
+  ],
+  [
+   "fehlberg",
+   "runge"
+  ]
+ ],
+ "Modified midpoint method": [
+  [
+   "modified midpoint method",
+   null
+  ],
+  [
+   "modified midpoint",
+   "extrapolation"
+  ]
+ ],
+ "Yoshida method": [
+  [
+   "yoshida",
+   "symplectic"
+  ]
+ ],
+ "ODEPACK": [
+  [
+   "odepack",
+   null
+  ]
+ ],
+ "ode23": [
+  [
+   "ode23",
+   null
+  ]
+ ],
+ "EPISODE": [
+  [
+   "episode",
+   "stiff"
+  ]
+ ],
+ "ode15i": [
+  [
+   "ode15i",
+   null
+  ]
+ ],
+ "Dormand-Prince": [
+  [
+   "dormand-prince",
+   null
+  ],
+  [
+   "dopri5",
+   null
+  ],
+  [
+   "dopri",
+   null
+  ]
+ ],
+ "OrdinaryDiffEq.jl": [
+  [
+   "ordinarydiffeq.jl",
+   null
+  ],
+  [
+   "ordinarydiffeq",
+   null
+  ]
+ ],
+ "RODAS": [
+  [
+   "rodas",
+   "rosenbrock"
+  ]
+ ],
+ "RADAR5": [
+  [
+   "radar5",
+   null
+  ]
+ ],
+ "Gear": [
+  [
+   "gear's method",
+   null
+  ],
+  [
+   "gear",
+   "stiff"
+  ]
+ ],
+ "Bogacki-Shampine": [
+  [
+   "bogacki-shampine",
+   null
+  ],
+  [
+   "bs23",
+   "ode"
+  ]
+ ],
+ "DOP853": [
+  [
+   "dop853",
+   null
+  ]
+ ],
+ "SUNDIALS ARKODE": [
+  [
+   "arkode",
+   null
+  ]
+ ],
+ "ZVODE": [
+  [
+   "zvode",
+   null
+  ]
+ ],
+ "Midpoint method": [
+  [
+   "midpoint method",
+   "ode"
+  ],
+  [
+   "explicit midpoint method",
+   null
+  ]
+ ],
+ "ARKIMEX": [
+  [
+   "arkimex",
+   null
+  ]
+ ],
+ "NDSolve": [
+  [
+   "ndsolve",
+   null
+  ]
+ ],
+ "ode23s": [
+  [
+   "ode23s",
+   null
+  ]
+ ],
+ "LSODE": [
+  [
+   "lsode",
+   null
+  ]
+ ],
+ "RADAU": [
+  [
+   "radau5",
+   null
+  ],
+  [
+   "radau",
+   "stiff"
+  ]
+ ],
+ "Cash-Karp": [
+  [
+   "cash-karp",
+   null
+  ]
+ ],
+ "LSODA": [
+  [
+   "lsoda",
+   null
+  ]
+ ],
+ "Milne's method": [
+  [
+   "milne's method",
+   "ode"
+  ]
+ ],
+ "dde23": [
+  [
+   "dde23",
+   null
+  ]
+ ],
+ "SymPy dsolve": [
+  [
+   "dsolve",
+   "sympy"
+  ]
+ ],
+ "Euler's method": [
+  [
+   "euler's method",
+   null
+  ],
+  [
+   "forward euler",
+   null
+  ],
+  [
+   "explicit euler",
+   null
+  ]
+ ]
+}

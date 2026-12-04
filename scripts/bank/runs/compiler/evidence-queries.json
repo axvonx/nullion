@@ -1,0 +1,1756 @@
+{
+ "MLton": [
+  [
+   "mlton",
+   null
+  ]
+ ],
+ "Acorn C/C++": [
+  [
+   "acorn c/c++",
+   null
+  ]
+ ],
+ "Roslyn": [
+  [
+   "roslyn",
+   null
+  ]
+ ],
+ "FASM": [
+  [
+   "fasm",
+   null
+  ],
+  [
+   "flat assembler",
+   null
+  ]
+ ],
+ "OCaml": [
+  [
+   "ocaml",
+   null
+  ]
+ ],
+ "Codon": [
+  [
+   "codon",
+   "python"
+  ]
+ ],
+ "Flang": [
+  [
+   "flang",
+   "fortran"
+  ],
+  [
+   "flang",
+   "llvm"
+  ]
+ ],
+ "Nim": [
+  [
+   "nim",
+   "compiler"
+  ],
+  [
+   "nim",
+   "language"
+  ]
+ ],
+ "Turbo Ada": [
+  [
+   "turbo ada",
+   null
+  ]
+ ],
+ "javac": [
+  [
+   "javac",
+   null
+  ],
+  [
+   "openjdk",
+   "javac"
+  ]
+ ],
+ "cc65": [
+  [
+   "cc65",
+   null
+  ]
+ ],
+ "RML": [
+  [
+   "rml",
+   "modelica"
+  ]
+ ],
+ "PGCC": [
+  [
+   "pgcc",
+   null
+  ]
+ ],
+ "Bigloo": [
+  [
+   "bigloo",
+   null
+  ]
+ ],
+ "QuickBASIC": [
+  [
+   "quickbasic",
+   null
+  ],
+  [
+   "quick basic",
+   null
+  ]
+ ],
+ "LLVM": [
+  [
+   "llvm",
+   null
+  ]
+ ],
+ "ECL": [
+  [
+   "embeddable common lisp",
+   null
+  ],
+  [
+   "ecl",
+   "lisp"
+  ]
+ ],
+ "Haxe": [
+  [
+   "haxe",
+   null
+  ]
+ ],
+ "Koka": [
+  [
+   "koka",
+   "language"
+  ],
+  [
+   "koka",
+   "effect"
+  ]
+ ],
+ "Crystal": [
+  [
+   "crystal",
+   "ruby"
+  ],
+  [
+   "crystal",
+   "compiler"
+  ]
+ ],
+ "PureScript": [
+  [
+   "purescript",
+   null
+  ]
+ ],
+ "Vyper": [
+  [
+   "vyper",
+   null
+  ]
+ ],
+ "Clang": [
+  [
+   "clang",
+   "compiler"
+  ]
+ ],
+ "gccrs": [
+  [
+   "gccrs",
+   null
+  ],
+  [
+   "gcc rust",
+   null
+  ]
+ ],
+ "Vector Pascal": [
+  [
+   "vector pascal",
+   null
+  ]
+ ],
+ "QB64": [
+  [
+   "qb64",
+   null
+  ]
+ ],
+ "Babel": [
+  [
+   "babel",
+   "javascript"
+  ],
+  [
+   "babeljs",
+   null
+  ],
+  [
+   "babel",
+   "transpiler"
+  ]
+ ],
+ "Yosys": [
+  [
+   "yosys",
+   null
+  ]
+ ],
+ "DirectXShaderCompiler": [
+  [
+   "directxshadercompiler",
+   null
+  ],
+  [
+   "dxc",
+   "shader"
+  ]
+ ],
+ "Turbo C": [
+  [
+   "turbo c",
+   "borland"
+  ]
+ ],
+ "ICC": [
+  [
+   "icc",
+   "intel"
+  ],
+  [
+   "intel c++ compiler",
+   null
+  ],
+  [
+   "icpc",
+   null
+  ]
+ ],
+ "GHC": [
+  [
+   "ghc",
+   "haskell"
+  ],
+  [
+   "glasgow haskell compiler",
+   null
+  ]
+ ],
+ "GNAT": [
+  [
+   "gnat",
+   "ada"
+  ]
+ ],
+ "MTASC": [
+  [
+   "mtasc",
+   null
+  ]
+ ],
+ "CrossBridge": [
+  [
+   "crossbridge",
+   "flash"
+  ],
+  [
+   "crossbridge",
+   "adobe"
+  ]
+ ],
+ "Open64": [
+  [
+   "open64",
+   null
+  ]
+ ],
+ "Visual C#": [
+  [
+   "visual c#",
+   null
+  ]
+ ],
+ "arocc": [
+  [
+   "arocc",
+   null
+  ]
+ ],
+ "Factor": [
+  [
+   "factor",
+   "stack"
+  ],
+  [
+   "factor",
+   "concatenative"
+  ]
+ ],
+ "8c": [
+  [
+   "plan 9 8c",
+   null
+  ],
+  [
+   "8c compiler",
+   null
+  ],
+  [
+   "8c and 8l",
+   null
+  ]
+ ],
+ "GnuCOBOL": [
+  [
+   "gnucobol",
+   null
+  ],
+  [
+   "gnu cobol",
+   null
+  ]
+ ],
+ "Cython": [
+  [
+   "cython",
+   null
+  ]
+ ],
+ "chibicc": [
+  [
+   "chibicc",
+   null
+  ]
+ ],
+ "SBCL": [
+  [
+   "sbcl",
+   null
+  ],
+  [
+   "steel bank common lisp",
+   null
+  ]
+ ],
+ "Gerbil": [
+  [
+   "gerbil scheme",
+   null
+  ]
+ ],
+ "XL C": [
+  [
+   "ibm xl c",
+   null
+  ],
+  [
+   "xlc",
+   "ibm"
+  ]
+ ],
+ "Kawa": [
+  [
+   "kawa",
+   "scheme"
+  ]
+ ],
+ "Corman Common Lisp": [
+  [
+   "corman lisp",
+   null
+  ],
+  [
+   "corman common lisp",
+   null
+  ]
+ ],
+ "CoffeeScript": [
+  [
+   "coffeescript",
+   null
+  ]
+ ],
+ "Jikes": [
+  [
+   "jikes",
+   null
+  ]
+ ],
+ "Nuitka": [
+  [
+   "nuitka",
+   null
+  ]
+ ],
+ "Go": [
+  [
+   "golang",
+   null
+  ],
+  [
+   "go compiler",
+   null
+  ]
+ ],
+ "CMUCL": [
+  [
+   "cmucl",
+   null
+  ],
+  [
+   "cmu common lisp",
+   null
+  ]
+ ],
+ "CHICKEN": [
+  [
+   "chicken scheme",
+   null
+  ],
+  [
+   "chicken",
+   "scheme"
+  ]
+ ],
+ "gfortran": [
+  [
+   "gfortran",
+   null
+  ],
+  [
+   "gnu fortran",
+   null
+  ]
+ ],
+ "Pic Micro Pascal": [
+  [
+   "pic micro pascal",
+   null
+  ]
+ ],
+ "DJGPP": [
+  [
+   "djgpp",
+   null
+  ]
+ ],
+ "Dart": [
+  [
+   "dart2js",
+   null
+  ],
+  [
+   "dart",
+   "compiler"
+  ]
+ ],
+ "ABCL": [
+  [
+   "abcl",
+   null
+  ],
+  [
+   "armed bear common lisp",
+   null
+  ]
+ ],
+ "Vala": [
+  [
+   "valac",
+   null
+  ],
+  [
+   "vala",
+   "gnome"
+  ]
+ ],
+ "CLISP": [
+  [
+   "clisp",
+   null
+  ]
+ ],
+ "Elm": [
+  [
+   "elm",
+   "compiler"
+  ],
+  [
+   "elm",
+   "haskell"
+  ]
+ ],
+ "Emscripten": [
+  [
+   "emscripten",
+   null
+  ],
+  [
+   "emcc",
+   null
+  ]
+ ],
+ "Delphi": [
+  [
+   "delphi",
+   "pascal"
+  ],
+  [
+   "delphi",
+   null
+  ]
+ ],
+ "Arden2ByteCode": [
+  [
+   "arden2bytecode",
+   null
+  ]
+ ],
+ "Portable.NET": [
+  [
+   "portable.net",
+   null
+  ],
+  [
+   "portable net",
+   "dotgnu"
+  ]
+ ],
+ "p4c": [
+  [
+   "p4c",
+   "compiler"
+  ]
+ ],
+ "tsc": [
+  [
+   "tsc",
+   "typescript"
+  ],
+  [
+   "typescript compiler",
+   null
+  ]
+ ],
+ "LDC": [
+  [
+   "ldc",
+   "compiler"
+  ],
+  [
+   "ldc",
+   "dlang"
+  ]
+ ],
+ "lcc": [
+  [
+   "lcc",
+   "compiler"
+  ]
+ ],
+ "FPC": [
+  [
+   "free pascal",
+   null
+  ],
+  [
+   "fpc",
+   "pascal"
+  ]
+ ],
+ "Comeau C/C++": [
+  [
+   "comeau c++",
+   null
+  ],
+  [
+   "comeau",
+   null
+  ]
+ ],
+ "IL2CPP": [
+  [
+   "il2cpp",
+   null
+  ]
+ ],
+ "Oxygene": [
+  [
+   "oxygene",
+   "pascal"
+  ],
+  [
+   "oxygene",
+   "delphi"
+  ]
+ ],
+ "CompCert": [
+  [
+   "compcert",
+   null
+  ]
+ ],
+ "Zig": [
+  [
+   "zig",
+   "compiler"
+  ],
+  [
+   "zig cc",
+   null
+  ]
+ ],
+ "Gambit": [
+  [
+   "gambit scheme",
+   null
+  ],
+  [
+   "gambit",
+   "scheme"
+  ]
+ ],
+ "Ikarus": [
+  [
+   "ikarus",
+   "scheme"
+  ]
+ ],
+ "Turbo C++": [
+  [
+   "turbo c++",
+   null
+  ]
+ ],
+ "Julia": [
+  [
+   "julia",
+   "compiler"
+  ],
+  [
+   "julia",
+   "jit"
+  ]
+ ],
+ "Rust": [
+  [
+   "rustc",
+   null
+  ],
+  [
+   "rust",
+   "compiler"
+  ]
+ ],
+ "VBCC": [
+  [
+   "vbcc",
+   null
+  ]
+ ],
+ "Jython": [
+  [
+   "jython",
+   null
+  ]
+ ],
+ "PeachPie": [
+  [
+   "peachpie",
+   null
+  ]
+ ],
+ "PAKCS": [
+  [
+   "pakcs",
+   null
+  ]
+ ],
+ "cproc": [
+  [
+   "cproc",
+   "compiler"
+  ]
+ ],
+ "mypyc": [
+  [
+   "mypyc",
+   null
+  ]
+ ],
+ "CCL": [
+  [
+   "clozure cl",
+   null
+  ],
+  [
+   "ccl",
+   "lisp"
+  ]
+ ],
+ "Interactive ALGOL 68": [
+  [
+   "interactive algol 68",
+   null
+  ]
+ ],
+ "ocamlc": [
+  [
+   "ocamlc",
+   null
+  ],
+  [
+   "ocamlopt",
+   null
+  ]
+ ],
+ "TenDRA": [
+  [
+   "tendra",
+   null
+  ]
+ ],
+ "Chez Scheme": [
+  [
+   "chez scheme",
+   null
+  ]
+ ],
+ "FreeBASIC": [
+  [
+   "freebasic",
+   null
+  ]
+ ],
+ "IL2CPU": [
+  [
+   "il2cpu",
+   null
+  ]
+ ],
+ "GCC": [
+  [
+   "gcc",
+   "compiler"
+  ],
+  [
+   "gnu compiler collection",
+   null
+  ]
+ ],
+ "kotlinc": [
+  [
+   "kotlinc",
+   null
+  ],
+  [
+   "kotlin compiler",
+   null
+  ]
+ ],
+ "MKCL": [
+  [
+   "mkcl",
+   null
+  ],
+  [
+   "mankai common lisp",
+   null
+  ]
+ ],
+ "BDS C": [
+  [
+   "bds c",
+   null
+  ]
+ ],
+ "GCL": [
+  [
+   "gnu common lisp",
+   null
+  ],
+  [
+   "gcl",
+   "lisp"
+  ]
+ ],
+ "Open Watcom": [
+  [
+   "open watcom",
+   null
+  ],
+  [
+   "watcom",
+   null
+  ]
+ ],
+ "MicroHs": [
+  [
+   "microhs",
+   null
+  ]
+ ],
+ "Shed Skin": [
+  [
+   "shed skin",
+   "python"
+  ],
+  [
+   "shedskin",
+   null
+  ]
+ ],
+ "LFortran": [
+  [
+   "lfortran",
+   null
+  ]
+ ],
+ "GraalVM": [
+  [
+   "graalvm",
+   null
+  ],
+  [
+   "graal",
+   "compiler"
+  ]
+ ],
+ "Binaryen": [
+  [
+   "binaryen",
+   null
+  ]
+ ],
+ "WATBOL": [
+  [
+   "watbol",
+   null
+  ]
+ ],
+ "Turbo Pascal for Windows": [
+  [
+   "turbo pascal for windows",
+   null
+  ]
+ ],
+ "Clasp": [
+  [
+   "clasp",
+   "lisp"
+  ]
+ ],
+ "Digital Mars DMC": [
+  [
+   "digital mars",
+   null
+  ],
+  [
+   "digital mars c++",
+   null
+  ]
+ ],
+ "Virtual Pascal": [
+  [
+   "virtual pascal",
+   null
+  ]
+ ],
+ "TCC": [
+  [
+   "tiny c compiler",
+   null
+  ],
+  [
+   "tinycc",
+   null
+  ],
+  [
+   "tcc",
+   "compiler"
+  ]
+ ],
+ "Swift": [
+  [
+   "swiftc",
+   null
+  ],
+  [
+   "swift",
+   "compiler"
+  ]
+ ],
+ "Scala": [
+  [
+   "scalac",
+   null
+  ],
+  [
+   "scala",
+   "compiler"
+  ]
+ ],
+ "Idris 2": [
+  [
+   "idris 2",
+   null
+  ],
+  [
+   "idris2",
+   null
+  ]
+ ],
+ "mcs": [
+  [
+   "mono compiler",
+   null
+  ],
+  [
+   "mcs",
+   "mono"
+  ]
+ ],
+ "MSVC": [
+  [
+   "msvc",
+   null
+  ],
+  [
+   "cl.exe",
+   null
+  ],
+  [
+   "visual c++",
+   null
+  ]
+ ],
+ "Turbo Pascal": [
+  [
+   "turbo pascal",
+   null
+  ]
+ ],
+ "Numba": [
+  [
+   "numba",
+   null
+  ]
+ ],
+ "CoreRT": [
+  [
+   "corert",
+   null
+  ]
+ ],
+ "Mezzo": [
+  [
+   "mezzo",
+   "ocaml"
+  ]
+ ],
+ "XL Fortran": [
+  [
+   "xl fortran",
+   null
+  ],
+  [
+   "xlf",
+   "ibm"
+  ]
+ ],
+ "Intel Fortran Compiler": [
+  [
+   "ifort",
+   null
+  ],
+  [
+   "ifx",
+   "intel"
+  ],
+  [
+   "intel fortran compiler",
+   null
+  ]
+ ],
+ "AMD Optimizing C/C++ Compiler": [
+  [
+   "aocc",
+   null
+  ],
+  [
+   "amd optimizing c/c++ compiler",
+   null
+  ]
+ ],
+ "SwiftForth": [
+  [
+   "swiftforth",
+   null
+  ]
+ ],
+ "BlitzMax": [
+  [
+   "blitzmax",
+   null
+  ]
+ ],
+ "Absoft Fortran Compilers": [
+  [
+   "absoft fortran",
+   null
+  ],
+  [
+   "absoft",
+   "compiler"
+  ]
+ ],
+ "GNU Pascal": [
+  [
+   "gnu pascal",
+   null
+  ],
+  [
+   "gpc",
+   "pascal"
+  ]
+ ],
+ "Otterkit": [
+  [
+   "otterkit",
+   null
+  ]
+ ],
+ "Macintosh Common Lisp": [
+  [
+   "macintosh common lisp",
+   null
+  ],
+  [
+   "mcl",
+   "lisp"
+  ]
+ ],
+ "Arm Compiler": [
+  [
+   "arm compiler",
+   null
+  ],
+  [
+   "armcc",
+   null
+  ],
+  [
+   "armclang",
+   null
+  ]
+ ],
+ "IAR C/C++ Compiler": [
+  [
+   "iar c/c++ compiler",
+   null
+  ],
+  [
+   "iar compiler",
+   null
+  ],
+  [
+   "iar",
+   "embedded"
+  ]
+ ],
+ "Kylix": [
+  [
+   "kylix",
+   "compiler"
+  ]
+ ],
+ "G95": [
+  [
+   "g95",
+   "compiler"
+  ]
+ ],
+ "Digital Research C": [
+  [
+   "digital research c",
+   null
+  ],
+  [
+   "dri c compiler",
+   null
+  ]
+ ],
+ "ecj": [
+  [
+   "ecj",
+   "eclipse"
+  ],
+  [
+   "ecj",
+   "java"
+  ]
+ ],
+ "Salford C++ Compiler": [
+  [
+   "salford c++",
+   null
+  ],
+  [
+   "salford",
+   "fortran"
+  ]
+ ],
+ "ALGOL 68S": [
+  [
+   "algol 68s",
+   null
+  ]
+ ],
+ "bcc": [
+  [
+   "bcc",
+   "compiler"
+  ],
+  [
+   "bcc",
+   "borland"
+  ],
+  [
+   "bcc",
+   "8086"
+  ]
+ ],
+ "Absoft Pro Fortran": [
+  [
+   "absoft pro fortran",
+   null
+  ]
+ ],
+ "Cfront": [
+  [
+   "cfront",
+   null
+  ]
+ ],
+ "ALGOL 68C": [
+  [
+   "algol 68c",
+   null
+  ]
+ ],
+ "Lattice C": [
+  [
+   "lattice c",
+   null
+  ]
+ ],
+ "Portable C Compiler": [
+  [
+   "portable c compiler",
+   null
+  ],
+  [
+   "pcc",
+   "compiler"
+  ]
+ ],
+ "Tandem Fortran": [
+  [
+   "tandem fortran",
+   null
+  ]
+ ],
+ "Small Device C Compiler": [
+  [
+   "sdcc",
+   null
+  ],
+  [
+   "small device c compiler",
+   null
+  ]
+ ],
+ "Gwydion Dylan": [
+  [
+   "gwydion dylan",
+   null
+  ],
+  [
+   "d2c",
+   "dylan"
+  ]
+ ],
+ "Pyrex": [
+  [
+   "pyrex",
+   "cython"
+  ],
+  [
+   "pyrex",
+   "python"
+  ]
+ ],
+ "SmartEiffel": [
+  [
+   "smarteiffel",
+   null
+  ],
+  [
+   "smart eiffel",
+   null
+  ]
+ ],
+ "EDG C/C++": [
+  [
+   "edg c++",
+   null
+  ],
+  [
+   "edison design group",
+   null
+  ],
+  [
+   "edg",
+   "frontend"
+  ]
+ ],
+ "Diab Compiler": [
+  [
+   "diab compiler",
+   null
+  ],
+  [
+   "wind river diab",
+   null
+  ],
+  [
+   "diab",
+   "compiler"
+  ]
+ ],
+ "Microtec C/C++": [
+  [
+   "microtec c",
+   null
+  ],
+  [
+   "microtec",
+   "compiler"
+  ]
+ ],
+ "LibertyEiffel": [
+  [
+   "libertyeiffel",
+   null
+  ],
+  [
+   "liberty eiffel",
+   null
+  ]
+ ],
+ "mocl": [
+  [
+   "mocl",
+   "lisp"
+  ]
+ ],
+ "Ark Compiler": [
+  [
+   "ark compiler",
+   null
+  ],
+  [
+   "arkcompiler",
+   null
+  ]
+ ],
+ "Phalanger": [
+  [
+   "phalanger",
+   "php"
+  ]
+ ],
+ "Classic Flang": [
+  [
+   "classic flang",
+   null
+  ],
+  [
+   "flang",
+   "classic"
+  ]
+ ],
+ "VSI BASIC for OpenVMS": [
+  [
+   "vsi basic",
+   null
+  ],
+  [
+   "basic",
+   "openvms"
+  ]
+ ],
+ "erlc": [
+  [
+   "erlc",
+   null
+  ]
+ ],
+ "MesCC": [
+  [
+   "mescc",
+   null
+  ]
+ ],
+ "Easy-ISLisp": [
+  [
+   "easy-islisp",
+   null
+  ],
+  [
+   "easy islisp",
+   null
+  ],
+  [
+   "eisl",
+   "lisp"
+  ]
+ ],
+ "IBM XL C++": [
+  [
+   "ibm xl c++",
+   null
+  ],
+  [
+   "xlc",
+   "ibm"
+  ],
+  [
+   "xl c/c++",
+   null
+  ]
+ ],
+ "DarkBASIC": [
+  [
+   "darkbasic",
+   null
+  ],
+  [
+   "dark basic",
+   "compiler"
+  ]
+ ],
+ "PowerBASIC": [
+  [
+   "powerbasic",
+   null
+  ]
+ ],
+ "Tandem Pascal": [
+  [
+   "tandem pascal",
+   null
+  ]
+ ],
+ "HP aC++": [
+  [
+   "hp ac++",
+   null
+  ]
+ ],
+ "Standard ML of New Jersey": [
+  [
+   "standard ml of new jersey",
+   null
+  ],
+  [
+   "smlnj",
+   null
+  ],
+  [
+   "sml/nj",
+   null
+  ]
+ ],
+ "Aztec C": [
+  [
+   "aztec c",
+   null
+  ],
+  [
+   "manx aztec c",
+   null
+  ]
+ ],
+ "SPITBOL": [
+  [
+   "spitbol",
+   null
+  ]
+ ],
+ "Bartok": [
+  [
+   "bartok",
+   "compiler"
+  ],
+  [
+   "bartok",
+   "microsoft"
+  ]
+ ],
+ "Janus/Ada": [
+  [
+   "janus/ada",
+   null
+  ],
+  [
+   "janus ada",
+   null
+  ]
+ ],
+ "ALGOL 68RS": [
+  [
+   "algol 68rs",
+   null
+  ]
+ ],
+ "Nvidia CUDA Compiler": [
+  [
+   "nvcc",
+   null
+  ],
+  [
+   "nvidia cuda compiler",
+   null
+  ]
+ ],
+ "PGC++": [
+  [
+   "pgc++",
+   null
+  ],
+  [
+   "pgcc",
+   "pgi"
+  ]
+ ],
+ "RemObjects C#": [
+  [
+   "remobjects c#",
+   null
+  ],
+  [
+   "remobjects",
+   "compiler"
+  ]
+ ],
+ "ALGOL 68-R": [
+  [
+   "algol 68-r",
+   null
+  ]
+ ],
+ "Green Hills Ada": [
+  [
+   "green hills ada",
+   null
+  ],
+  [
+   "greenhills",
+   "ada"
+  ]
+ ],
+ "EKOPath": [
+  [
+   "ekopath",
+   null
+  ]
+ ],
+ "Silverfrost FTN95": [
+  [
+   "silverfrost ftn95",
+   null
+  ],
+  [
+   "silverfrost",
+   null
+  ]
+ ],
+ "Acorn Fortran 77": [
+  [
+   "acorn fortran",
+   null
+  ]
+ ],
+ "KRoC": [
+  [
+   "kroc",
+   "occam"
+  ],
+  [
+   "kent retargetable occam compiler",
+   null
+  ]
+ ],
+ "GNU Compiler for Java": [
+  [
+   "gcj",
+   "compiler"
+  ],
+  [
+   "gnu compiler for java",
+   null
+  ]
+ ],
+ "YHC": [
+  [
+   "yhc",
+   "haskell"
+  ],
+  [
+   "york haskell compiler",
+   null
+  ]
+ ],
+ "Whitesmiths": [
+  [
+   "whitesmiths",
+   "compiler"
+  ]
+ ],
+ "F2c": [
+  [
+   "f2c",
+   "compiler"
+  ]
+ ],
+ "MILEPOST GCC": [
+  [
+   "milepost gcc",
+   null
+  ],
+  [
+   "milepost",
+   "gcc"
+  ]
+ ],
+ "MPW C": [
+  [
+   "mpw c",
+   null
+  ],
+  [
+   "mpw",
+   "apple"
+  ]
+ ],
+ "QuickC": [
+  [
+   "quickc",
+   null
+  ],
+  [
+   "quick c",
+   "microsoft"
+  ]
+ ],
+ "Amsterdam Compiler Kit": [
+  [
+   "amsterdam compiler kit",
+   null
+  ],
+  [
+   "ack",
+   "amsterdam"
+  ]
+ ],
+ "True BASIC": [
+  [
+   "true basic",
+   null
+  ]
+ ],
+ "IBM COBOL": [
+  [
+   "ibm cobol",
+   null
+  ],
+  [
+   "enterprise cobol",
+   "ibm"
+  ]
+ ],
+ "LLVM Flang": [
+  [
+   "llvm flang",
+   null
+  ],
+  [
+   "flang",
+   "llvm"
+  ],
+  [
+   "flang-new",
+   null
+  ]
+ ],
+ "IBM XL Fortran": [
+  [
+   "ibm xl fortran",
+   null
+  ],
+  [
+   "xlf",
+   "ibm"
+  ]
+ ],
+ "KAI C++": [
+  [
+   "kai c++",
+   null
+  ],
+  [
+   "kcc",
+   "kai"
+  ]
+ ],
+ "FTN95": [
+  [
+   "ftn95",
+   null
+  ]
+ ],
+ "Apple Dylan": [
+  [
+   "apple dylan",
+   null
+  ]
+ ],
+ "VSI Pascal": [
+  [
+   "vsi pascal",
+   null
+  ]
+ ],
+ "Allegro Common Lisp": [
+  [
+   "allegro common lisp",
+   null
+  ],
+  [
+   "acl",
+   "allegro"
+  ]
+ ],
+ "Whitesmiths C compiler": [
+  [
+   "whitesmiths c compiler",
+   null
+  ],
+  [
+   "whitesmiths c",
+   null
+  ]
+ ],
+ "PureBasic": [
+  [
+   "purebasic",
+   null
+  ]
+ ],
+ "Small-C": [
+  [
+   "small-c",
+   null
+  ],
+  [
+   "small c",
+   "compiler"
+  ]
+ ],
+ "THINK C": [
+  [
+   "think c",
+   null
+  ],
+  [
+   "lightspeed c",
+   null
+  ]
+ ],
+ "Microsoft Pascal": [
+  [
+   "microsoft pascal",
+   null
+  ]
+ ],
+ "fsc": [
+  [
+   "fsc",
+   "scala"
+  ],
+  [
+   "fsc",
+   "compiler"
+  ]
+ ],
+ "Zortech C++": [
+  [
+   "zortech c++",
+   null
+  ],
+  [
+   "zortech",
+   null
+  ]
+ ],
+ "Pascal P-compiler": [
+  [
+   "pascal-p",
+   null
+  ],
+  [
+   "pascal p compiler",
+   null
+  ]
+ ],
+ "HipHop for PHP": [
+  [
+   "hiphop for php",
+   null
+  ],
+  [
+   "hphpc",
+   null
+  ],
+  [
+   "hiphop",
+   "php"
+  ]
+ ],
+ "NAG Fortran Compiler": [
+  [
+   "nag fortran",
+   null
+  ],
+  [
+   "nagfor",
+   null
+  ]
+ ]
+}

@@ -14,9 +14,11 @@
 - **pnpm** (Null pointer exception today) — hn "pnpm": 319 in the two years to 2024-12, 798 since (449 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **SwiftPM** (Memory leak today) — hn "swiftpm": 11 in the two years to 2024-12, 45 since (15 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (1)
+## 4. Fallen (report only, by the owner's rule) (3)
 
 - **Composer** (Null pointer exception today) — wiki Composer_(software): 1,851 -> 421 readers a month
+- **Yarn** (Null pointer exception today) — wiki Yarn_(package_manager): 1,991 -> 581 readers a month
+- **Zypper** (Memory leak today) — hn "zypper": 80 -> 34
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

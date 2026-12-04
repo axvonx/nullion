@@ -1,0 +1,736 @@
+{
+ "NaviServer": [
+  [
+   "naviserver",
+   null
+  ]
+ ],
+ "CivetWeb": [
+  [
+   "civetweb",
+   null
+  ]
+ ],
+ "Apache httpd": [
+  [
+   "apache httpd",
+   null
+  ],
+  [
+   "httpd",
+   "apache"
+  ],
+  [
+   "apache http server",
+   null
+  ]
+ ],
+ "Oracle iPlanet Web Server": [
+  [
+   "iplanet web server",
+   null
+  ],
+  [
+   "iplanet",
+   "http"
+  ]
+ ],
+ "NetPresenz": [
+  [
+   "netpresenz",
+   null
+  ]
+ ],
+ "ShimmerCat": [
+  [
+   "shimmercat",
+   null
+  ]
+ ],
+ "Cowboy": [
+  [
+   "cowboy",
+   "erlang"
+  ]
+ ],
+ "Kestrel": [
+  [
+   "kestrel",
+   "asp.net"
+  ],
+  [
+   "kestrel server",
+   null
+  ]
+ ],
+ "WebFS": [
+  [
+   "webfs",
+   "http"
+  ]
+ ],
+ "Google Web Server": [
+  [
+   "google web server",
+   null
+  ],
+  [
+   "gws",
+   "google"
+  ]
+ ],
+ "Puma": [
+  [
+   "puma",
+   "ruby"
+  ],
+  [
+   "puma web server",
+   null
+  ],
+  [
+   "puma server",
+   null
+  ]
+ ],
+ "Traefik": [
+  [
+   "traefik",
+   null
+  ]
+ ],
+ "nostromo": [
+  [
+   "nostromo",
+   "httpd"
+  ],
+  [
+   "nhttpd",
+   null
+  ]
+ ],
+ "Uvicorn": [
+  [
+   "uvicorn",
+   null
+  ]
+ ],
+ "Meinheld": [
+  [
+   "meinheld",
+   null
+  ]
+ ],
+ "NGINX Unit": [
+  [
+   "nginx unit",
+   null
+  ],
+  [
+   "freeunit",
+   null
+  ]
+ ],
+ "Waitress": [
+  [
+   "waitress",
+   "wsgi"
+  ]
+ ],
+ "Monkey HTTP Server": [
+  [
+   "monkey http server",
+   null
+  ],
+  [
+   "monkey httpd",
+   null
+  ]
+ ],
+ "Stronghold": [
+  [
+   "stronghold",
+   "apache"
+  ]
+ ],
+ "Mongrel": [
+  [
+   "mongrel",
+   "rails"
+  ]
+ ],
+ "Phusion Passenger": [
+  [
+   "phusion passenger",
+   null
+  ],
+  [
+   "passenger",
+   "nginx"
+  ]
+ ],
+ "h2o": [
+  [
+   "h2o",
+   "http"
+  ]
+ ],
+ "Daphne": [
+  [
+   "daphne",
+   "django"
+  ]
+ ],
+ "Oracle HTTP Server": [
+  [
+   "oracle http server",
+   null
+  ],
+  [
+   "ohs",
+   "oracle"
+  ]
+ ],
+ "Mongrel2": [
+  [
+   "mongrel2",
+   null
+  ]
+ ],
+ "HTTP.sys": [
+  [
+   "http.sys",
+   null
+  ]
+ ],
+ "Roxen": [
+  [
+   "roxen",
+   null
+  ]
+ ],
+ "miniserve": [
+  [
+   "miniserve",
+   null
+  ]
+ ],
+ "Boa": [
+  [
+   "boa",
+   "webserver"
+  ],
+  [
+   "boa web server",
+   null
+  ]
+ ],
+ "mini_httpd": [
+  [
+   "mini_httpd",
+   null
+  ],
+  [
+   "mini httpd",
+   null
+  ]
+ ],
+ "XSP": [
+  [
+   "xsp",
+   "mono"
+  ]
+ ],
+ "Angie": [
+  [
+   "angie",
+   "nginx"
+  ]
+ ],
+ "Zeus Web Server": [
+  [
+   "zeus web server",
+   null
+  ],
+  [
+   "zeus",
+   "http"
+  ]
+ ],
+ "Sambar Server": [
+  [
+   "sambar server",
+   null
+  ],
+  [
+   "sambar",
+   "web"
+  ]
+ ],
+ "Starman": [
+  [
+   "starman",
+   "perl"
+  ]
+ ],
+ "Thin": [
+  [
+   "thin",
+   "rack"
+  ],
+  [
+   "thin web server",
+   null
+  ]
+ ],
+ "Lwan": [
+  [
+   "lwan",
+   "http"
+  ]
+ ],
+ "Warp": [
+  [
+   "warp",
+   "haskell"
+  ]
+ ],
+ "Resin": [
+  [
+   "caucho resin",
+   null
+  ],
+  [
+   "resin",
+   "servlet"
+  ]
+ ],
+ "Cheroot": [
+  [
+   "cheroot",
+   "http"
+  ]
+ ],
+ "OpenLiteSpeed": [
+  [
+   "openlitespeed",
+   null
+  ],
+  [
+   "ols",
+   "litespeed"
+  ]
+ ],
+ "Yaws": [
+  [
+   "yaws",
+   "erlang"
+  ]
+ ],
+ "Caddy": [
+  [
+   "caddy server",
+   null
+  ],
+  [
+   "caddy",
+   "proxy"
+  ],
+  [
+   "caddyfile",
+   null
+  ]
+ ],
+ "Unicorn": [
+  [
+   "unicorn",
+   "rack"
+  ]
+ ],
+ "Microsoft Personal Web Server": [
+  [
+   "personal web server",
+   null
+  ],
+  [
+   "pws",
+   "microsoft"
+  ]
+ ],
+ "uWSGI": [
+  [
+   "uwsgi",
+   null
+  ]
+ ],
+ "micro_httpd": [
+  [
+   "micro_httpd",
+   null
+  ],
+  [
+   "micro httpd",
+   null
+  ]
+ ],
+ "Jigsaw": [
+  [
+   "w3c jigsaw",
+   null
+  ],
+  [
+   "jigsaw",
+   "http"
+  ]
+ ],
+ "IIS": [
+  [
+   "iis",
+   "windows"
+  ],
+  [
+   "internet information services",
+   null
+  ],
+  [
+   "internet information server",
+   null
+  ]
+ ],
+ "MacHTTP": [
+  [
+   "machttp",
+   null
+  ]
+ ],
+ "GoAhead WebServer": [
+  [
+   "goahead",
+   "webserver"
+  ],
+  [
+   "goahead web server",
+   null
+  ]
+ ],
+ "NCSA HTTPd": [
+  [
+   "ncsa httpd",
+   null
+  ],
+  [
+   "ncsa http server",
+   null
+  ]
+ ],
+ "AOLserver": [
+  [
+   "aolserver",
+   null
+  ]
+ ],
+ "Undertow": [
+  [
+   "undertow",
+   "java"
+  ]
+ ],
+ "CERN httpd": [
+  [
+   "cern httpd",
+   null
+  ],
+  [
+   "cern http server",
+   null
+  ]
+ ],
+ "Tornado": [
+  [
+   "tornado",
+   "python"
+  ],
+  [
+   "tornado web server",
+   null
+  ]
+ ],
+ "LiteSpeed Web Server": [
+  [
+   "litespeed",
+   null
+  ],
+  [
+   "lsws",
+   null
+  ],
+  [
+   "litespeed web server",
+   null
+  ]
+ ],
+ "Apache Tomcat": [
+  [
+   "apache tomcat",
+   null
+  ],
+  [
+   "tomcat",
+   "servlet"
+  ],
+  [
+   "tomcat server",
+   null
+  ]
+ ],
+ "khttpd": [
+  [
+   "khttpd",
+   null
+  ]
+ ],
+ "Netscape Enterprise Server": [
+  [
+   "netscape enterprise server",
+   null
+  ]
+ ],
+ "O'Reilly WebSite": [
+  [
+   "o'reilly website",
+   null
+  ],
+  [
+   "oreilly website",
+   null
+  ]
+ ],
+ "Appweb": [
+  [
+   "appweb",
+   null
+  ]
+ ],
+ "ZServer": [
+  [
+   "zserver",
+   null
+  ]
+ ],
+ "WebSTAR": [
+  [
+   "webstar",
+   "http"
+  ]
+ ],
+ "nginx": [
+  [
+   "nginx",
+   null
+  ],
+  [
+   "engine x",
+   "server"
+  ]
+ ],
+ "Starlet": [
+  [
+   "starlet",
+   "psgi"
+  ]
+ ],
+ "CL-HTTP": [
+  [
+   "cl-http",
+   null
+  ]
+ ],
+ "Savant": [
+  [
+   "savant web server",
+   null
+  ],
+  [
+   "savant",
+   "http"
+  ]
+ ],
+ "TUX web server": [
+  [
+   "tux web server",
+   null
+  ],
+  [
+   "red hat content accelerator",
+   null
+  ],
+  [
+   "tux",
+   "kernel"
+  ]
+ ],
+ "lighttpd": [
+  [
+   "lighttpd",
+   null
+  ],
+  [
+   "lighty",
+   "http"
+  ]
+ ],
+ "freenginx": [
+  [
+   "freenginx",
+   null
+  ]
+ ],
+ "Mathopd": [
+  [
+   "mathopd",
+   null
+  ]
+ ],
+ "WEBrick": [
+  [
+   "webrick",
+   null
+  ]
+ ],
+ "Hypercorn": [
+  [
+   "hypercorn",
+   null
+  ]
+ ],
+ "Feersum": [
+  [
+   "feersum",
+   null
+  ]
+ ],
+ "Twiggy": [
+  [
+   "twiggy",
+   "psgi"
+  ]
+ ],
+ "darkhttpd": [
+  [
+   "darkhttpd",
+   null
+  ]
+ ],
+ "NanoHTTPD": [
+  [
+   "nanohttpd",
+   null
+  ]
+ ],
+ "thttpd": [
+  [
+   "thttpd",
+   null
+  ],
+  [
+   "tiny httpd",
+   null
+  ]
+ ],
+ "Abyss": [
+  [
+   "abyss web server",
+   null
+  ],
+  [
+   "abyss",
+   "http"
+  ]
+ ],
+ "Xitami": [
+  [
+   "xitami",
+   null
+  ]
+ ],
+ "OpenResty": [
+  [
+   "openresty",
+   null
+  ]
+ ],
+ "Cherokee": [
+  [
+   "cherokee",
+   "http"
+  ],
+  [
+   "cherokee web server",
+   null
+  ]
+ ],
+ "IBM HTTP Server": [
+  [
+   "ibm http server",
+   null
+  ],
+  [
+   "ihs",
+   "websphere"
+  ]
+ ],
+ "Oracle Web Listener": [
+  [
+   "oracle web listener",
+   null
+  ]
+ ],
+ "Hiawatha": [
+  [
+   "hiawatha",
+   "web"
+  ],
+  [
+   "hiawatha web server",
+   null
+  ]
+ ],
+ "Jetty": [
+  [
+   "jetty",
+   "servlet"
+  ],
+  [
+   "eclipse jetty",
+   null
+  ],
+  [
+   "jetty server",
+   null
+  ]
+ ],
+ "Mongoose": [
+  [
+   "mongoose",
+   "embedded"
+  ],
+  [
+   "cesanta mongoose",
+   null
+  ],
+  [
+   "mongoose web server",
+   null
+  ]
+ ],
+ "Gunicorn": [
+  [
+   "gunicorn",
+   null
+  ],
+  [
+   "green unicorn",
+   "python"
+  ]
+ ]
+}

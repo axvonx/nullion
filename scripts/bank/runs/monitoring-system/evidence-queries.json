@@ -1,0 +1,690 @@
+{
+ "Dynatrace": [
+  [
+   "dynatrace",
+   null
+  ],
+  [
+   "ruxit",
+   null
+  ]
+ ],
+ "Gatus": [
+  [
+   "gatus",
+   null
+  ]
+ ],
+ "Munin": [
+  [
+   "munin",
+   null
+  ],
+  [
+   "munin monitoring",
+   null
+  ]
+ ],
+ "Splunk": [
+  [
+   "splunk",
+   null
+  ],
+  [
+   "splunk enterprise",
+   null
+  ]
+ ],
+ "LibreNMS": [
+  [
+   "librenms",
+   null
+  ]
+ ],
+ "Graphite": [
+  [
+   "graphite",
+   "metrics"
+  ],
+  [
+   "graphite",
+   "carbon"
+  ],
+  [
+   "graphite",
+   "grafana"
+  ]
+ ],
+ "Instana": [
+  [
+   "instana",
+   null
+  ]
+ ],
+ "Grafana Loki": [
+  [
+   "grafana loki",
+   null
+  ],
+  [
+   "loki",
+   "grafana"
+  ],
+  [
+   "loki",
+   "logs"
+  ]
+ ],
+ "Big Brother": [
+  [
+   "big brother",
+   "monitoring"
+  ],
+  [
+   "big brother",
+   "bb4"
+  ],
+  [
+   "big brother",
+   "xymon"
+  ]
+ ],
+ "HP OpenView": [
+  [
+   "hp openview",
+   null
+  ],
+  [
+   "openview",
+   "hp"
+  ],
+  [
+   "hpov",
+   null
+  ]
+ ],
+ "Pingdom": [
+  [
+   "pingdom",
+   null
+  ]
+ ],
+ "Cacti": [
+  [
+   "cacti",
+   "rrdtool"
+  ],
+  [
+   "cacti",
+   "snmp"
+  ],
+  [
+   "cacti",
+   "monitoring"
+  ]
+ ],
+ "Nimsoft": [
+  [
+   "nimsoft",
+   null
+  ],
+  [
+   "ca uim",
+   null
+  ],
+  [
+   "uim",
+   "nimsoft"
+  ]
+ ],
+ "New Relic": [
+  [
+   "new relic",
+   null
+  ],
+  [
+   "newrelic",
+   null
+  ],
+  [
+   "new relic apm",
+   null
+  ]
+ ],
+ "Hawkular": [
+  [
+   "hawkular",
+   null
+  ]
+ ],
+ "Xymon": [
+  [
+   "xymon",
+   null
+  ],
+  [
+   "hobbit",
+   "xymon"
+  ],
+  [
+   "hobbit",
+   "monitoring"
+  ]
+ ],
+ "Shinken": [
+  [
+   "shinken",
+   null
+  ]
+ ],
+ "Alerta": [
+  [
+   "alerta",
+   "monitoring"
+  ],
+  [
+   "alerta",
+   "alerts"
+  ],
+  [
+   "alerta",
+   "alerting"
+  ]
+ ],
+ "Observium": [
+  [
+   "observium",
+   null
+  ]
+ ],
+ "Monitorix": [
+  [
+   "monitorix",
+   null
+  ]
+ ],
+ "Nagios": [
+  [
+   "nagios",
+   null
+  ],
+  [
+   "nagios core",
+   null
+  ],
+  [
+   "nagios xi",
+   null
+  ],
+  [
+   "netsaint",
+   null
+  ]
+ ],
+ "Healthchecks.io": [
+  [
+   "healthchecks.io",
+   null
+  ],
+  [
+   "healthchecks",
+   "cron"
+  ]
+ ],
+ "Sentry": [
+  [
+   "sentry",
+   "errors"
+  ],
+  [
+   "sentry",
+   "monitoring"
+  ],
+  [
+   "sentry",
+   "exceptions"
+  ]
+ ],
+ "Prometheus": [
+  [
+   "prometheus",
+   "monitoring"
+  ],
+  [
+   "prometheus",
+   "metrics"
+  ],
+  [
+   "prometheus",
+   "alertmanager"
+  ]
+ ],
+ "Octopussy": [
+  [
+   "octopussy",
+   "logs"
+  ],
+  [
+   "octopussy",
+   "syslog"
+  ],
+  [
+   "octopussy",
+   "log"
+  ]
+ ],
+ "Checkmk": [
+  [
+   "checkmk",
+   null
+  ],
+  [
+   "check_mk",
+   null
+  ],
+  [
+   "checkmk raw",
+   null
+  ]
+ ],
+ "Monit": [
+  [
+   "monit",
+   "daemon"
+  ],
+  [
+   "monit",
+   "monitoring"
+  ],
+  [
+   "m/monit",
+   null
+  ]
+ ],
+ "Glances": [
+  [
+   "glances",
+   "monitoring"
+  ],
+  [
+   "glances",
+   "psutil"
+  ]
+ ],
+ "Honeycomb": [
+  [
+   "honeycomb",
+   "observability"
+  ],
+  [
+   "honeycomb",
+   "tracing"
+  ],
+  [
+   "honeycomb",
+   "events"
+  ]
+ ],
+ "Kibana": [
+  [
+   "kibana",
+   null
+  ]
+ ],
+ "Ganglia": [
+  [
+   "ganglia",
+   "monitoring"
+  ],
+  [
+   "ganglia monitoring",
+   null
+  ]
+ ],
+ "AppDynamics": [
+  [
+   "appdynamics",
+   null
+  ],
+  [
+   "appd",
+   "monitoring"
+  ]
+ ],
+ "Stackdriver": [
+  [
+   "stackdriver",
+   null
+  ],
+  [
+   "google cloud monitoring",
+   null
+  ]
+ ],
+ "GKrellM": [
+  [
+   "gkrellm",
+   null
+  ]
+ ],
+ "Lightstep": [
+  [
+   "lightstep",
+   null
+  ]
+ ],
+ "Scout APM": [
+  [
+   "scout apm",
+   null
+  ],
+  [
+   "scoutapm",
+   null
+  ]
+ ],
+ "SmokePing": [
+  [
+   "smokeping",
+   null
+  ]
+ ],
+ "Jaeger": [
+  [
+   "jaeger",
+   "tracing"
+  ],
+  [
+   "jaeger",
+   "opentelemetry"
+  ],
+  [
+   "jaeger",
+   "traces"
+  ]
+ ],
+ "Pandora FMS": [
+  [
+   "pandora fms",
+   null
+  ],
+  [
+   "pandorafms",
+   null
+  ]
+ ],
+ "Zipkin": [
+  [
+   "zipkin",
+   null
+  ]
+ ],
+ "Opsview": [
+  [
+   "opsview",
+   null
+  ],
+  [
+   "opsview monitor",
+   null
+  ]
+ ],
+ "Grafana": [
+  [
+   "grafana",
+   null
+  ]
+ ],
+ "Icinga": [
+  [
+   "icinga",
+   null
+  ],
+  [
+   "icinga2",
+   null
+  ],
+  [
+   "icinga web 2",
+   null
+  ]
+ ],
+ "Hyperic": [
+  [
+   "hyperic",
+   null
+  ],
+  [
+   "hyperic hq",
+   null
+  ]
+ ],
+ "Riemann": [
+  [
+   "riemann",
+   "monitoring"
+  ],
+  [
+   "riemann",
+   "clojure"
+  ],
+  [
+   "riemann",
+   "events"
+  ]
+ ],
+ "Cabot": [
+  [
+   "cabot",
+   "monitoring"
+  ],
+  [
+   "cabot",
+   "alerts"
+  ],
+  [
+   "cabot",
+   "checks"
+  ]
+ ],
+ "ELK stack": [
+  [
+   "elk stack",
+   null
+  ],
+  [
+   "elastic stack",
+   null
+  ],
+  [
+   "elk",
+   "elasticsearch"
+  ]
+ ],
+ "collectd": [
+  [
+   "collectd",
+   null
+  ]
+ ],
+ "CloudWatch": [
+  [
+   "cloudwatch",
+   null
+  ],
+  [
+   "amazon cloudwatch",
+   null
+  ],
+  [
+   "aws cloudwatch",
+   null
+  ]
+ ],
+ "Netdata": [
+  [
+   "netdata",
+   null
+  ],
+  [
+   "netdata agent",
+   null
+  ]
+ ],
+ "Wavefront": [
+  [
+   "wavefront",
+   "vmware"
+  ],
+  [
+   "wavefront",
+   "metrics"
+  ],
+  [
+   "wavefront",
+   "monitoring"
+  ]
+ ],
+ "Zabbix": [
+  [
+   "zabbix",
+   null
+  ],
+  [
+   "zabbix server",
+   null
+  ]
+ ],
+ "Datadog": [
+  [
+   "datadog",
+   null
+  ],
+  [
+   "datadog apm",
+   null
+  ]
+ ],
+ "MRTG": [
+  [
+   "mrtg",
+   null
+  ],
+  [
+   "multi router traffic grapher",
+   null
+  ]
+ ],
+ "Zenoss": [
+  [
+   "zenoss",
+   null
+  ]
+ ],
+ "Big Sister": [
+  [
+   "big sister",
+   "monitoring"
+  ],
+  [
+   "big sister",
+   "bigsister"
+  ],
+  [
+   "big sister",
+   "network"
+  ]
+ ],
+ "NagVis": [
+  [
+   "nagvis",
+   null
+  ]
+ ],
+ "Pinpoint": [
+  [
+   "pinpoint",
+   "apm"
+  ],
+  [
+   "pinpoint",
+   "tracing"
+  ],
+  [
+   "pinpoint",
+   "naver"
+  ]
+ ],
+ "Graylog": [
+  [
+   "graylog",
+   null
+  ]
+ ],
+ "OpenNMS": [
+  [
+   "opennms",
+   null
+  ]
+ ],
+ "SkyWalking": [
+  [
+   "skywalking",
+   null
+  ],
+  [
+   "apache skywalking",
+   null
+  ]
+ ],
+ "Sensu": [
+  [
+   "sensu",
+   null
+  ],
+  [
+   "sensu go",
+   null
+  ]
+ ],
+ "IBM Tivoli Monitoring": [
+  [
+   "ibm tivoli monitoring",
+   null
+  ],
+  [
+   "tivoli monitoring",
+   null
+  ],
+  [
+   "itm",
+   "tivoli"
+  ]
+ ],
+ "Naemon": [
+  [
+   "naemon",
+   null
+  ]
+ ],
+ "Uptime Kuma": [
+  [
+   "uptime kuma",
+   null
+  ]
+ ],
+ "Scrutiny": [
+  [
+   "scrutiny",
+   "smart"
+  ],
+  [
+   "scrutiny",
+   "smartctl"
+  ],
+  [
+   "scrutiny",
+   "hdd"
+  ]
+ ]
+}

@@ -1,0 +1,566 @@
+{
+ "Zcmp": [
+  [
+   "zcmp",
+   null
+  ]
+ ],
+ "Svnapot": [
+  [
+   "svnapot",
+   null
+  ]
+ ],
+ "Zksed": [
+  [
+   "zksed",
+   null
+  ]
+ ],
+ "Zvkg": [
+  [
+   "zvkg",
+   null
+  ]
+ ],
+ "Zicfilp": [
+  [
+   "zicfilp",
+   null
+  ]
+ ],
+ "Zvbc": [
+  [
+   "zvbc",
+   null
+  ]
+ ],
+ "Zvkned": [
+  [
+   "zvkned",
+   null
+  ]
+ ],
+ "Zk": [
+  [
+   "risc-v",
+   "scalar"
+  ]
+ ],
+ "Zkt": [
+  [
+   "zkt",
+   "risc-v"
+  ]
+ ],
+ "Zfhmin": [
+  [
+   "zfhmin",
+   null
+  ]
+ ],
+ "Zvknha": [
+  [
+   "zvknha",
+   null
+  ]
+ ],
+ "P extension": [
+  [
+   "p extension",
+   "risc-v"
+  ],
+  [
+   "risc-v",
+   "packed"
+  ]
+ ],
+ "Zvksh": [
+  [
+   "zvksh",
+   null
+  ]
+ ],
+ "Ztso": [
+  [
+   "ztso",
+   null
+  ]
+ ],
+ "Zicond": [
+  [
+   "zicond",
+   null
+  ]
+ ],
+ "G": [
+  [
+   "imafd",
+   null
+  ],
+  [
+   "rv64gc",
+   null
+  ],
+  [
+   "rv32gc",
+   null
+  ]
+ ],
+ "Zkr": [
+  [
+   "zkr",
+   "risc-v"
+  ]
+ ],
+ "Zca": [
+  [
+   "zca",
+   "risc-v"
+  ]
+ ],
+ "H": [
+  [
+   "h extension",
+   "risc-v"
+  ],
+  [
+   "risc-v",
+   "hypervisor"
+  ],
+  [
+   "hypervisor extension",
+   "risc-v"
+  ]
+ ],
+ "Zicfiss": [
+  [
+   "zicfiss",
+   null
+  ]
+ ],
+ "Zve32x": [
+  [
+   "zve32x",
+   null
+  ]
+ ],
+ "Zcmt": [
+  [
+   "zcmt",
+   null
+  ]
+ ],
+ "Zcb": [
+  [
+   "zcb",
+   "risc-v"
+  ]
+ ],
+ "Zknh": [
+  [
+   "zknh",
+   null
+  ]
+ ],
+ "Zfinx": [
+  [
+   "zfinx",
+   null
+  ]
+ ],
+ "Zifencei": [
+  [
+   "zifencei",
+   null
+  ]
+ ],
+ "V extension": [
+  [
+   "rvv",
+   "risc-v"
+  ],
+  [
+   "risc-v",
+   "vector"
+  ],
+  [
+   "v extension",
+   "risc-v"
+  ]
+ ],
+ "Zfh": [
+  [
+   "zfh",
+   "risc-v"
+  ]
+ ],
+ "Zmmul": [
+  [
+   "zmmul",
+   null
+  ]
+ ],
+ "Q": [
+  [
+   "risc-v",
+   "quad-precision"
+  ],
+  [
+   "rv64q",
+   null
+  ],
+  [
+   "rv32q",
+   null
+  ]
+ ],
+ "Zcf": [
+  [
+   "zcf",
+   "risc-v"
+  ]
+ ],
+ "Zbkx": [
+  [
+   "zbkx",
+   null
+  ]
+ ],
+ "Zihpm": [
+  [
+   "zihpm",
+   null
+  ]
+ ],
+ "B": [
+  [
+   "bitmanip",
+   "risc-v"
+  ],
+  [
+   "b extension",
+   "risc-v"
+  ],
+  [
+   "risc-v",
+   "bit-manipulation"
+  ]
+ ],
+ "Ssaia": [
+  [
+   "ssaia",
+   null
+  ]
+ ],
+ "Zabha": [
+  [
+   "zabha",
+   null
+  ]
+ ],
+ "Zihintntl": [
+  [
+   "zihintntl",
+   null
+  ]
+ ],
+ "D": [
+  [
+   "rv32d",
+   null
+  ],
+  [
+   "rv64d",
+   null
+  ],
+  [
+   "risc-v",
+   "double-precision"
+  ]
+ ],
+ "Sdtrig": [
+  [
+   "sdtrig",
+   null
+  ]
+ ],
+ "Zihintpause": [
+  [
+   "zihintpause",
+   null
+  ]
+ ],
+ "Zicbom": [
+  [
+   "zicbom",
+   null
+  ]
+ ],
+ "Zbs": [
+  [
+   "zbs",
+   "risc-v"
+  ],
+  [
+   "zbs",
+   "bit"
+  ]
+ ],
+ "Zvbb": [
+  [
+   "zvbb",
+   null
+  ]
+ ],
+ "Zicboz": [
+  [
+   "zicboz",
+   null
+  ]
+ ],
+ "Zvksed": [
+  [
+   "zvksed",
+   null
+  ]
+ ],
+ "Zacas": [
+  [
+   "zacas",
+   null
+  ]
+ ],
+ "Zksh": [
+  [
+   "zksh",
+   null
+  ]
+ ],
+ "Zhinx": [
+  [
+   "zhinx",
+   null
+  ]
+ ],
+ "Smepmp": [
+  [
+   "smepmp",
+   null
+  ]
+ ],
+ "Zkn": [
+  [
+   "zkn",
+   "risc-v"
+  ],
+  [
+   "zkn",
+   "crypto"
+  ]
+ ],
+ "Zbc": [
+  [
+   "zbc",
+   "risc-v"
+  ],
+  [
+   "zbc",
+   "carry-less"
+  ]
+ ],
+ "Zks": [
+  [
+   "zks",
+   "risc-v"
+  ],
+  [
+   "zks",
+   "crypto"
+  ]
+ ],
+ "Sstc": [
+  [
+   "sstc",
+   null
+  ]
+ ],
+ "C": [
+  [
+   "rvc",
+   "risc-v"
+  ],
+  [
+   "risc-v",
+   "compressed"
+  ],
+  [
+   "c extension",
+   "risc-v"
+  ]
+ ],
+ "Zkne": [
+  [
+   "zkne",
+   null
+  ]
+ ],
+ "Zawrs": [
+  [
+   "zawrs",
+   null
+  ],
+  [
+   "wait-on-reservation-set",
+   null
+  ]
+ ],
+ "Sscofpmf": [
+  [
+   "sscofpmf",
+   null
+  ]
+ ],
+ "M": [
+  [
+   "rv32m",
+   null
+  ],
+  [
+   "rv64m",
+   null
+  ],
+  [
+   "risc-v",
+   "multiplication"
+  ]
+ ],
+ "F": [
+  [
+   "rv32f",
+   null
+  ],
+  [
+   "rv64f",
+   null
+  ],
+  [
+   "risc-v",
+   "single-precision"
+  ]
+ ],
+ "Zfa": [
+  [
+   "zfa",
+   "risc-v"
+  ],
+  [
+   "zfa",
+   "floating-point"
+  ]
+ ],
+ "Zicsr": [
+  [
+   "zicsr",
+   null
+  ]
+ ],
+ "Zba": [
+  [
+   "zba",
+   "risc-v"
+  ]
+ ],
+ "Zvfh": [
+  [
+   "zvfh",
+   null
+  ]
+ ],
+ "A": [
+  [
+   "rv32a",
+   null
+  ],
+  [
+   "rv64a",
+   null
+  ],
+  [
+   "risc-v",
+   "atomic"
+  ]
+ ],
+ "Zdinx": [
+  [
+   "zdinx",
+   null
+  ]
+ ],
+ "Smstateen": [
+  [
+   "smstateen",
+   null
+  ]
+ ],
+ "Zvl128b": [
+  [
+   "zvl128b",
+   null
+  ]
+ ],
+ "Zbb": [
+  [
+   "zbb",
+   "risc-v"
+  ]
+ ],
+ "Zcd": [
+  [
+   "zcd",
+   "risc-v"
+  ]
+ ],
+ "Zknd": [
+  [
+   "zknd",
+   null
+  ]
+ ],
+ "Zicntr": [
+  [
+   "zicntr",
+   null
+  ]
+ ],
+ "Zbkc": [
+  [
+   "zbkc",
+   null
+  ]
+ ],
+ "Zicbop": [
+  [
+   "zicbop",
+   null
+  ]
+ ],
+ "Zbkb": [
+  [
+   "zbkb",
+   null
+  ]
+ ],
+ "Svpbmt": [
+  [
+   "svpbmt",
+   null
+  ]
+ ],
+ "Svinval": [
+  [
+   "svinval",
+   null
+  ]
+ ]
+}

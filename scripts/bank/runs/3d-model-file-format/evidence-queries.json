@@ -1,0 +1,673 @@
+{
+ "OpenGEX": [
+  [
+   "opengex",
+   null
+  ],
+  [
+   "ogex",
+   null
+  ]
+ ],
+ "glTF": [
+  [
+   "gltf",
+   null
+  ],
+  [
+   "glb",
+   "gltf"
+  ],
+  [
+   "gl transmission format",
+   null
+  ]
+ ],
+ "Assbin": [
+  [
+   "assbin",
+   null
+  ]
+ ],
+ "LWS": [
+  [
+   "lws",
+   "lightwave"
+  ],
+  [
+   "lightwave scene",
+   null
+  ]
+ ],
+ "IPT": [
+  [
+   "ipt",
+   "inventor"
+  ]
+ ],
+ "DXF": [
+  [
+   "dxf",
+   "mesh"
+  ],
+  [
+   "drawing exchange format",
+   null
+  ]
+ ],
+ "Unreal 3D": [
+  [
+   "unreal 3d",
+   "mesh"
+  ]
+ ],
+ "BVH": [
+  [
+   "biovision hierarchy",
+   null
+  ],
+  [
+   "bvh",
+   "mocap"
+  ],
+  [
+   "bvh",
+   "animation"
+  ]
+ ],
+ "U3D": [
+  [
+   "u3d",
+   "mesh"
+  ]
+ ],
+ "RAW": [],
+ "IGES": [
+  [
+   "iges",
+   null
+  ],
+  [
+   "igs",
+   "cad"
+  ]
+ ],
+ "C4D": [
+  [
+   "c4d",
+   "mesh"
+  ],
+  [
+   "cinema 4d",
+   null
+  ]
+ ],
+ "IQM": [
+  [
+   "inter-quake model",
+   null
+  ],
+  [
+   "iqm",
+   "animation"
+  ]
+ ],
+ "STEP": [
+  [
+   "step",
+   "cad"
+  ],
+  [
+   "iso 10303",
+   null
+  ],
+  [
+   "stp",
+   "cad"
+  ]
+ ],
+ "3MF": [
+  [
+   "3mf",
+   "mesh"
+  ],
+  [
+   "3d manufacturing format",
+   null
+  ]
+ ],
+ "FBX": [
+  [
+   "fbx",
+   "mesh"
+  ],
+  [
+   "filmbox",
+   null
+  ]
+ ],
+ "DWG": [
+  [
+   "dwg",
+   "mesh"
+  ]
+ ],
+ "MDC": [
+  [
+   "mdc",
+   "quake"
+  ]
+ ],
+ "Assxml": [
+  [
+   "assxml",
+   null
+  ]
+ ],
+ "E57": [
+  [
+   "e57 file",
+   null
+  ],
+  [
+   "e57 format",
+   null
+  ]
+ ],
+ "SIB": [
+  [
+   "sib",
+   "silo"
+  ]
+ ],
+ "NFF": [
+  [
+   "neutral file format",
+   null
+  ],
+  [
+   "nff",
+   "povray"
+  ]
+ ],
+ "B3D": [
+  [
+   "b3d",
+   "blitz"
+  ]
+ ],
+ "MD3": [
+  [
+   "md3",
+   "quake"
+  ],
+  [
+   "md3",
+   "model"
+  ]
+ ],
+ "MA": [
+  [
+   "maya ascii",
+   null
+  ]
+ ],
+ "AC3D": [
+  [
+   "ac3d",
+   null
+  ]
+ ],
+ "OBJ": [
+  [
+   "obj",
+   "mesh"
+  ],
+  [
+   "wavefront obj",
+   null
+  ],
+  [
+   "obj",
+   "vertices"
+  ]
+ ],
+ "MD2": [
+  [
+   "md2",
+   "quake"
+  ],
+  [
+   "md2",
+   "model"
+  ]
+ ],
+ "DWF": [
+  [
+   "dwf",
+   "mesh"
+  ],
+  [
+   "autodesk design web format",
+   null
+  ]
+ ],
+ "MAX": [
+  [
+   "max",
+   "3ds"
+  ]
+ ],
+ "CSM": [
+  [
+   "character studio marker",
+   null
+  ],
+  [
+   "csm",
+   "mocap"
+  ]
+ ],
+ "TER": [
+  [
+   "ter",
+   "terragen"
+  ]
+ ],
+ "SMD": [
+  [
+   "studiomdl data",
+   null
+  ],
+  [
+   "smd",
+   "source"
+  ]
+ ],
+ "OFF": [
+  [
+   "off",
+   "mesh"
+  ],
+  [
+   "object file format",
+   null
+  ]
+ ],
+ "PMX": [
+  [
+   "pmx",
+   "mmd"
+  ],
+  [
+   "pmd",
+   "mmd"
+  ],
+  [
+   "mikumikudance",
+   null
+  ]
+ ],
+ "VDA-FS": [
+  [
+   "vda-fs",
+   null
+  ],
+  [
+   "vdafs",
+   null
+  ]
+ ],
+ "COB": [
+  [
+   "caligari truespace",
+   null
+  ],
+  [
+   "cob",
+   "caligari"
+  ]
+ ],
+ "IrrMesh": [
+  [
+   "irrmesh",
+   null
+  ]
+ ],
+ "GTS": [
+  [
+   "gnu triangulated surface",
+   null
+  ],
+  [
+   "gts",
+   "triangulated"
+  ]
+ ],
+ "LWO": [
+  [
+   "lwo",
+   "mesh"
+  ],
+  [
+   "lightwave object",
+   null
+  ]
+ ],
+ "Rhinoceros 3DM": [
+  [
+   "rhino 3dm",
+   null
+  ],
+  [
+   "rhinoceros 3dm",
+   null
+  ]
+ ],
+ "3DM": [
+  [
+   "3dm",
+   "rhino"
+  ],
+  [
+   "opennurbs",
+   null
+  ],
+  [
+   "rhino 3dm",
+   null
+  ]
+ ],
+ "Ogre XML": [
+  [
+   "ogre xml",
+   null
+  ],
+  [
+   "ogre mesh",
+   null
+  ]
+ ],
+ "ASE": [
+  [
+   "ascii scene exporter",
+   null
+  ],
+  [
+   "ase",
+   "3ds"
+  ]
+ ],
+ "IFC": [
+  [
+   "industry foundation classes",
+   null
+  ],
+  [
+   "ifc",
+   "bim"
+  ]
+ ],
+ "MD5": [
+  [
+   "md5mesh",
+   null
+  ]
+ ],
+ "Draco": [
+  [
+   "draco",
+   "compression"
+  ],
+  [
+   "draco",
+   "mesh"
+  ]
+ ],
+ "M3D": [
+  [
+   "m3d",
+   "mesh"
+  ]
+ ],
+ "MDL": [
+  [
+   "mdl",
+   "model"
+  ],
+  [
+   "mdl",
+   "studiomdl"
+  ]
+ ],
+ "COLLADA": [
+  [
+   "collada",
+   null
+  ],
+  [
+   "dae file",
+   null
+  ]
+ ],
+ "Alembic": [
+  [
+   "alembic",
+   "cache"
+  ],
+  [
+   "alembic",
+   "animation"
+  ]
+ ],
+ "XGL": [
+  [
+   "xgl",
+   "mesh"
+  ]
+ ],
+ "Q3D": [
+  [
+   "quick3d",
+   null
+  ],
+  [
+   "q3d",
+   "model"
+  ]
+ ],
+ "PRC": [
+  [
+   "prc",
+   "pdf"
+  ]
+ ],
+ "STL": [
+  [
+   "stl",
+   "printing"
+  ],
+  [
+   "stereolithography",
+   null
+  ],
+  [
+   "stl",
+   "mesh"
+  ]
+ ],
+ "BLEND": [
+  [
+   "blend",
+   "blender"
+  ],
+  [
+   "blend file",
+   null
+  ]
+ ],
+ "USD": [
+  [
+   "universal scene description",
+   null
+  ],
+  [
+   "usdz",
+   null
+  ],
+  [
+   "openusd",
+   null
+  ]
+ ],
+ "HMP": [
+  [
+   "hmp",
+   "quake"
+  ]
+ ],
+ "AMF": [
+  [
+   "additive manufacturing file format",
+   null
+  ],
+  [
+   "amf",
+   "printing"
+  ]
+ ],
+ "Q3BSP": [
+  [
+   "q3bsp",
+   null
+  ],
+  [
+   "bsp",
+   "quake"
+  ]
+ ],
+ "Assjson": [
+  [
+   "assjson",
+   null
+  ]
+ ],
+ "MB": [
+  [
+   "maya binary",
+   null
+  ]
+ ],
+ "DirectX X": [
+  [
+   "directx x",
+   null
+  ],
+  [
+   "x file",
+   "directx"
+  ]
+ ],
+ "3DS": [
+  [
+   "3ds file",
+   null
+  ],
+  [
+   "3ds format",
+   null
+  ],
+  [
+   "3d studio",
+   null
+  ]
+ ],
+ "MS3D": [
+  [
+   "ms3d",
+   null
+  ],
+  [
+   "milkshape 3d",
+   null
+  ]
+ ],
+ "VRML": [
+  [
+   "vrml",
+   null
+  ],
+  [
+   "virtual reality modeling language",
+   null
+  ],
+  [
+   "wrl",
+   "vrml"
+  ]
+ ],
+ "PLY": [
+  [
+   "ply",
+   "mesh"
+  ],
+  [
+   "polygon file format",
+   null
+  ],
+  [
+   "ply file",
+   null
+  ]
+ ],
+ "RVM": [
+  [
+   "rvm",
+   "aveva"
+  ]
+ ],
+ "JT": [
+  [
+   "jt file",
+   null
+  ],
+  [
+   "jt format",
+   null
+  ]
+ ],
+ "X3D": [
+  [
+   "x3d",
+   "mesh"
+  ]
+ ],
+ "GR2": [
+  [
+   "granny",
+   "gr2"
+  ],
+  [
+   "gr2",
+   "rad"
+  ],
+  [
+   ".gr2",
+   "animation"
+  ]
+ ],
+ "XSI": [
+  [
+   "xsi",
+   "softimage"
+  ],
+  [
+   "dotxsi",
+   "softimage"
+  ],
+  [
+   ".xsi",
+   "model"
+  ]
+ ]
+}

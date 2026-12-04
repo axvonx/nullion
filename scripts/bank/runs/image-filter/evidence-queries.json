@@ -1,0 +1,706 @@
+{
+ "Bilateral filter": [
+  [
+   "bilateral filter",
+   null
+  ],
+  [
+   "bilateral filtering",
+   null
+  ]
+ ],
+ "CLAHE": [
+  [
+   "clahe",
+   null
+  ]
+ ],
+ "feColorMatrix": [
+  [
+   "fecolormatrix",
+   null
+  ]
+ ],
+ "Gamma correction": [
+  [
+   "gamma correction",
+   null
+  ]
+ ],
+ "Dilation": [
+  [
+   "morphological dilation",
+   null
+  ],
+  [
+   "dilation",
+   "morphological"
+  ]
+ ],
+ "Wiener filter": [
+  [
+   "wiener filter",
+   null
+  ],
+  [
+   "wiener filtering",
+   null
+  ]
+ ],
+ "Multi-scale Retinex": [
+  [
+   "multi-scale retinex",
+   null
+  ],
+  [
+   "multiscale retinex",
+   null
+  ],
+  [
+   "msr",
+   "retinex"
+  ]
+ ],
+ "Mean filter": [
+  [
+   "mean filter",
+   null
+  ],
+  [
+   "mean filtering",
+   "image"
+  ]
+ ],
+ "Emboss": [
+  [
+   "emboss filter",
+   null
+  ],
+  [
+   "embossing filter",
+   null
+  ],
+  [
+   "emboss",
+   "image"
+  ]
+ ],
+ "Stucki": [
+  [
+   "stucki dithering",
+   null
+  ],
+  [
+   "stucki",
+   "dither"
+  ]
+ ],
+ "Roberts cross": [
+  [
+   "roberts cross",
+   null
+  ],
+  [
+   "roberts operator",
+   "edge"
+  ]
+ ],
+ "Posterise": [
+  [
+   "posterize",
+   "image"
+  ],
+  [
+   "posterise",
+   null
+  ],
+  [
+   "posterization",
+   null
+  ]
+ ],
+ "Laplacian operator": [
+  [
+   "laplacian filter",
+   null
+  ],
+  [
+   "laplacian operator",
+   "edge"
+  ]
+ ],
+ "Erosion": [
+  [
+   "morphological erosion",
+   null
+  ],
+  [
+   "erosion",
+   "morphological"
+  ]
+ ],
+ "Gaussian blur": [
+  [
+   "gaussian blur",
+   null
+  ],
+  [
+   "gaussian filter",
+   null
+  ],
+  [
+   "gaussian smoothing",
+   null
+  ]
+ ],
+ "Bicubic": [
+  [
+   "bicubic interpolation",
+   null
+  ],
+  [
+   "bicubic",
+   "resize"
+  ],
+  [
+   "bicubic resampling",
+   null
+  ]
+ ],
+ "Laplacian of Gaussian": [
+  [
+   "laplacian of gaussian",
+   null
+  ],
+  [
+   "laplacian-of-gaussian",
+   null
+  ]
+ ],
+ "Bayer ordered dithering": [
+  [
+   "bayer dithering",
+   null
+  ],
+  [
+   "bayer ordered dithering",
+   null
+  ],
+  [
+   "bayer",
+   "dither"
+  ]
+ ],
+ "non-local means": [
+  [
+   "non-local means",
+   null
+  ],
+  [
+   "nl-means",
+   null
+  ],
+  [
+   "nonlocal means",
+   null
+  ]
+ ],
+ "Difference of Gaussians": [
+  [
+   "difference of gaussians",
+   null
+  ],
+  [
+   "difference-of-gaussians",
+   null
+  ],
+  [
+   "difference of gaussian",
+   null
+  ]
+ ],
+ "feGaussianBlur": [
+  [
+   "fegaussianblur",
+   null
+  ]
+ ],
+ "Pixelate": [
+  [
+   "pixelate filter",
+   null
+  ],
+  [
+   "pixelate",
+   "image"
+  ]
+ ],
+ "Mitchell-Netravali": [
+  [
+   "mitchell-netravali",
+   null
+  ],
+  [
+   "mitchell netravali",
+   null
+  ],
+  [
+   "mitchell filter",
+   "resampling"
+  ]
+ ],
+ "Riemersma dithering": [
+  [
+   "riemersma dithering",
+   null
+  ],
+  [
+   "riemersma dither",
+   null
+  ]
+ ],
+ "Oil paint": [
+  [
+   "oil paint filter",
+   null
+  ],
+  [
+   "oil painting effect",
+   null
+  ],
+  [
+   "oil paint",
+   "effect"
+  ]
+ ],
+ "Lanczos": [
+  [
+   "lanczos resampling",
+   null
+  ],
+  [
+   "lanczos",
+   "resize"
+  ],
+  [
+   "lanczos filter",
+   null
+  ]
+ ],
+ "hq2x": [
+  [
+   "hq2x",
+   null
+  ]
+ ],
+ "domain transform filter": [
+  [
+   "domain transform filter",
+   null
+  ],
+  [
+   "domain transform",
+   "edge"
+  ]
+ ],
+ "Nearest-neighbour": [
+  [
+   "nearest neighbor interpolation",
+   null
+  ],
+  [
+   "nearest neighbour interpolation",
+   null
+  ],
+  [
+   "nearest neighbor",
+   "resize"
+  ]
+ ],
+ "Butterworth filter": [
+  [
+   "butterworth filter",
+   null
+  ]
+ ],
+ "EPX": [
+  [
+   "epx",
+   "pixel"
+  ],
+  [
+   "epx",
+   "upscaling"
+  ]
+ ],
+ "Morphological opening": [
+  [
+   "morphological opening",
+   null
+  ]
+ ],
+ "Box blur": [
+  [
+   "box blur",
+   null
+  ],
+  [
+   "box filter",
+   null
+  ]
+ ],
+ "Scale2x": [
+  [
+   "scale2x",
+   null
+  ],
+  [
+   "advmame2x",
+   null
+  ]
+ ],
+ "Atkinson dithering": [
+  [
+   "atkinson dithering",
+   null
+  ],
+  [
+   "atkinson",
+   "dither"
+  ]
+ ],
+ "Marr-Hildreth": [
+  [
+   "marr-hildreth",
+   null
+  ],
+  [
+   "marr hildreth",
+   null
+  ]
+ ],
+ "anisotropic diffusion": [
+  [
+   "anisotropic diffusion",
+   null
+  ],
+  [
+   "perona-malik",
+   null
+  ],
+  [
+   "perona malik",
+   null
+  ]
+ ],
+ "Morphological closing": [
+  [
+   "morphological closing",
+   null
+  ],
+  [
+   "morphological close",
+   null
+  ]
+ ],
+ "Histogram equalization": [
+  [
+   "histogram equalization",
+   null
+  ],
+  [
+   "histogram equalisation",
+   null
+  ],
+  [
+   "equalizehist",
+   null
+  ]
+ ],
+ "Motion blur": [
+  [
+   "motion blur",
+   null
+  ]
+ ],
+ "Top-hat transform": [
+  [
+   "top-hat transform",
+   null
+  ],
+  [
+   "top hat transform",
+   null
+  ],
+  [
+   "tophat transform",
+   null
+  ]
+ ],
+ "Vignette": [
+  [
+   "vignette effect",
+   null
+  ],
+  [
+   "vignette",
+   "filter"
+  ]
+ ],
+ "Gabor filter": [
+  [
+   "gabor filter",
+   null
+  ],
+  [
+   "gabor filters",
+   null
+  ],
+  [
+   "gabor wavelet",
+   null
+  ]
+ ],
+ "DexiNed": [
+  [
+   "dexined",
+   null
+  ]
+ ],
+ "Catmull-Rom": [
+  [
+   "catmull-rom",
+   null
+  ],
+  [
+   "catmull rom",
+   null
+  ],
+  [
+   "catmullrom",
+   null
+  ]
+ ],
+ "Floyd-Steinberg": [
+  [
+   "floyd-steinberg",
+   null
+  ],
+  [
+   "floyd steinberg",
+   null
+  ]
+ ],
+ "Median filter": [
+  [
+   "median filter",
+   null
+  ],
+  [
+   "median blur",
+   null
+  ],
+  [
+   "median filtering",
+   null
+  ]
+ ],
+ "Sepia": [
+  [
+   "sepia filter",
+   null
+  ],
+  [
+   "sepia tone",
+   null
+  ],
+  [
+   "sepia",
+   "image"
+  ]
+ ],
+ "Solarise": [
+  [
+   "solarize",
+   "image"
+  ],
+  [
+   "solarise",
+   null
+  ],
+  [
+   "solarization",
+   "image"
+  ]
+ ],
+ "Kirsch operator": [
+  [
+   "kirsch operator",
+   null
+  ],
+  [
+   "kirsch",
+   "edge"
+  ]
+ ],
+ "xBR": [
+  [
+   "xbr",
+   "pixel"
+  ],
+  [
+   "xbr",
+   "upscaling"
+  ]
+ ],
+ "Prewitt": [
+  [
+   "prewitt operator",
+   null
+  ],
+  [
+   "prewitt filter",
+   null
+  ],
+  [
+   "prewitt",
+   "edge"
+  ]
+ ],
+ "Kuwahara filter": [
+  [
+   "kuwahara filter",
+   null
+  ],
+  [
+   "kuwahara",
+   "image"
+  ]
+ ],
+ "Morphological gradient": [
+  [
+   "morphological gradient",
+   null
+  ]
+ ],
+ "Scharr operator": [
+  [
+   "scharr operator",
+   null
+  ],
+  [
+   "scharr filter",
+   null
+  ],
+  [
+   "scharr",
+   "opencv"
+  ]
+ ],
+ "Unsharp mask": [
+  [
+   "unsharp mask",
+   null
+  ],
+  [
+   "unsharp masking",
+   null
+  ],
+  [
+   "unsharp",
+   "filter"
+  ]
+ ],
+ "Sobel operator": [
+  [
+   "sobel operator",
+   null
+  ],
+  [
+   "sobel filter",
+   null
+  ],
+  [
+   "sobel edge detection",
+   null
+  ]
+ ],
+ "Jarvis-Judice-Ninke": [
+  [
+   "jarvis-judice-ninke",
+   null
+  ],
+  [
+   "jarvis judice ninke",
+   null
+  ],
+  [
+   "jjn",
+   "dithering"
+  ]
+ ],
+ "Burkes dithering": [
+  [
+   "burkes dithering",
+   null
+  ],
+  [
+   "burkes",
+   "dither"
+  ]
+ ],
+ "Canny edge detector": [
+  [
+   "canny edge detector",
+   null
+  ],
+  [
+   "canny edge detection",
+   null
+  ],
+  [
+   "canny",
+   "opencv"
+  ]
+ ],
+ "BlurPool": [
+  [
+   "blurpool",
+   null
+  ]
+ ],
+ "Bilinear": [
+  [
+   "bilinear interpolation",
+   null
+  ],
+  [
+   "bilinear",
+   "resize"
+  ],
+  [
+   "bilinear filtering",
+   null
+  ]
+ ],
+ "Guided filter": [
+  [
+   "guided filter",
+   null
+  ],
+  [
+   "guided filtering",
+   null
+  ]
+ ],
+ "Mosaic": [
+  [
+   "mosaic filter",
+   null
+  ],
+  [
+   "mosaic",
+   "pixelate"
+  ]
+ ]
+}

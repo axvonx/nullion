@@ -406,5 +406,29 @@
  "Sandwich attack": {
   "score": 1.41,
   "confidence": 0.63
+ },
+ "Second-preimage attack": {
+  "score": 1.71,
+  "confidence": 0.58
+ },
+ "Baby-step giant-step": {
+  "score": 1.45,
+  "confidence": 0.66
+ },
+ "Fermat's factorization attack": {
+  "score": 1.07,
+  "confidence": 0.76
+ },
+ "ROBOT attack": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "Banburismus": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "Triple handshake attack": {
+  "score": 1.31,
+  "confidence": 0.52
  }
 }

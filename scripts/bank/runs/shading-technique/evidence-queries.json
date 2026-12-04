@@ -1,0 +1,1014 @@
+{
+ "Procedural shading": [
+  [
+   "procedural shading",
+   null
+  ],
+  [
+   "procedural shader",
+   null
+  ]
+ ],
+ "Volumetric lighting": [
+  [
+   "volumetric lighting",
+   null
+  ],
+  [
+   "volumetric light",
+   null
+  ]
+ ],
+ "Image-based lighting": [
+  [
+   "image-based lighting",
+   null
+  ],
+  [
+   "image based lighting",
+   null
+  ],
+  [
+   "ibl",
+   "lighting"
+  ]
+ ],
+ "ray tracing": [
+  [
+   "ray tracing",
+   null
+  ],
+  [
+   "raytracing",
+   null
+  ],
+  [
+   "ray tracer",
+   null
+  ]
+ ],
+ "Decoupled deferred shading": [
+  [
+   "decoupled deferred shading",
+   null
+  ],
+  [
+   "decoupled sampling",
+   "shading"
+  ]
+ ],
+ "Volumetric path tracing": [
+  [
+   "volumetric path tracing",
+   null
+  ]
+ ],
+ "Color bleeding": [
+  [
+   "color bleeding",
+   null
+  ],
+  [
+   "colour bleeding",
+   null
+  ]
+ ],
+ "Halftone shading": [
+  [
+   "halftone shading",
+   null
+  ],
+  [
+   "halftoning",
+   "rendering"
+  ],
+  [
+   "ben-day",
+   "shading"
+  ]
+ ],
+ "Screen space directional occlusion": [
+  [
+   "screen space directional occlusion",
+   null
+  ],
+  [
+   "screen-space directional occlusion",
+   null
+  ],
+  [
+   "ssdo",
+   null
+  ]
+ ],
+ "Beam tracing": [
+  [
+   "beam tracing",
+   null
+  ]
+ ],
+ "Irregular z-buffer": [
+  [
+   "irregular z-buffer",
+   null
+  ],
+  [
+   "irregular z buffer",
+   null
+  ]
+ ],
+ "parallax mapping": [
+  [
+   "parallax mapping",
+   null
+  ]
+ ],
+ "Kajiya-Kay": [
+  [
+   "kajiya-kay",
+   null
+  ],
+  [
+   "kajiya kay",
+   null
+  ]
+ ],
+ "subsurface scattering": [
+  [
+   "subsurface scattering",
+   null
+  ],
+  [
+   "sss",
+   "skin"
+  ]
+ ],
+ "Reyes shading": [
+  [
+   "reyes",
+   "rendering"
+  ],
+  [
+   "micropolygon",
+   null
+  ],
+  [
+   "reyes",
+   "renderman"
+  ]
+ ],
+ "Ashikhmin-Shirley": [
+  [
+   "ashikhmin-shirley",
+   null
+  ],
+  [
+   "ashikhmin shirley",
+   null
+  ]
+ ],
+ "Photon mapping": [
+  [
+   "photon mapping",
+   null
+  ]
+ ],
+ "physically based rendering": [
+  [
+   "physically based rendering",
+   null
+  ],
+  [
+   "physically-based rendering",
+   null
+  ],
+  [
+   "pbr",
+   "shading"
+  ]
+ ],
+ "Screen-space reflections": [
+  [
+   "screen-space reflections",
+   null
+  ],
+  [
+   "screen space reflections",
+   null
+  ],
+  [
+   "ssr",
+   "reflections"
+  ]
+ ],
+ "Disney BRDF": [
+  [
+   "disney brdf",
+   null
+  ],
+  [
+   "principled brdf",
+   null
+  ],
+  [
+   "principled bsdf",
+   null
+  ]
+ ],
+ "ambient occlusion": [
+  [
+   "ambient occlusion",
+   null
+  ],
+  [
+   "ssao",
+   null
+  ]
+ ],
+ "Metropolis light transport": [
+  [
+   "metropolis light transport",
+   null
+  ]
+ ],
+ "Screen-space global illumination": [
+  [
+   "screen-space global illumination",
+   null
+  ],
+  [
+   "screen space global illumination",
+   null
+  ],
+  [
+   "ssgi",
+   null
+  ]
+ ],
+ "Light propagation volumes": [
+  [
+   "light propagation volumes",
+   null
+  ],
+  [
+   "lpv",
+   "lighting"
+  ]
+ ],
+ "deferred shading": [
+  [
+   "deferred shading",
+   null
+  ],
+  [
+   "deferred rendering",
+   null
+  ]
+ ],
+ "Displacement mapping": [
+  [
+   "displacement mapping",
+   null
+  ],
+  [
+   "displacement map",
+   null
+  ]
+ ],
+ "Hemisphere lighting": [
+  [
+   "hemisphere lighting",
+   null
+  ],
+  [
+   "hemispherical lighting",
+   null
+  ]
+ ],
+ "Marschner": [
+  [
+   "marschner",
+   "hair"
+  ],
+  [
+   "marschner model",
+   null
+  ]
+ ],
+ "Object-space shading": [
+  [
+   "object-space shading",
+   null
+  ],
+  [
+   "object space shading",
+   null
+  ]
+ ],
+ "Path tracing": [
+  [
+   "path tracing",
+   null
+  ],
+  [
+   "path tracer",
+   null
+  ]
+ ],
+ "Voxel cone tracing": [
+  [
+   "voxel cone tracing",
+   null
+  ],
+  [
+   "vxgi",
+   null
+  ]
+ ],
+ "Phong reflection model": [
+  [
+   "phong reflection model",
+   null
+  ],
+  [
+   "phong lighting",
+   null
+  ],
+  [
+   "phong model",
+   null
+  ]
+ ],
+ "Shadow volume": [
+  [
+   "shadow volume",
+   null
+  ],
+  [
+   "shadow volumes",
+   null
+  ]
+ ],
+ "shadow mapping": [
+  [
+   "shadow mapping",
+   null
+  ],
+  [
+   "shadow map",
+   null
+  ]
+ ],
+ "ReSTIR": [
+  [
+   "restir",
+   "shading"
+  ],
+  [
+   "reservoir resampling",
+   null
+  ]
+ ],
+ "Strauss shading": [
+  [
+   "strauss",
+   "shading"
+  ],
+  [
+   "strauss",
+   "reflectance"
+  ]
+ ],
+ "Per-pixel lighting": [
+  [
+   "per-pixel lighting",
+   null
+  ],
+  [
+   "per pixel lighting",
+   null
+  ]
+ ],
+ "spherical harmonic lighting": [
+  [
+   "spherical harmonic lighting",
+   null
+  ],
+  [
+   "spherical harmonics",
+   "lighting"
+  ],
+  [
+   "sh lighting",
+   null
+  ]
+ ],
+ "Blinn-Phong": [
+  [
+   "blinn-phong",
+   null
+  ],
+  [
+   "blinn phong",
+   null
+  ]
+ ],
+ "Schlick BRDF": [
+  [
+   "schlick approximation",
+   null
+  ],
+  [
+   "schlick fresnel",
+   null
+  ],
+  [
+   "schlick",
+   "fresnel"
+  ]
+ ],
+ "Ward BRDF": [
+  [
+   "ward brdf",
+   null
+  ],
+  [
+   "ward",
+   "anisotropic"
+  ]
+ ],
+ "Wrap lighting": [
+  [
+   "wrap lighting",
+   null
+  ],
+  [
+   "wrapped diffuse",
+   null
+  ],
+  [
+   "wrap shading",
+   null
+  ]
+ ],
+ "Gouraud shading": [
+  [
+   "gouraud shading",
+   null
+  ],
+  [
+   "gouraud",
+   null
+  ]
+ ],
+ "Phong shading": [
+  [
+   "phong shading",
+   null
+  ]
+ ],
+ "Thin-film interference": [
+  [
+   "thin-film interference",
+   null
+  ],
+  [
+   "thin film interference",
+   null
+  ],
+  [
+   "thin-film",
+   "rendering"
+  ]
+ ],
+ "Horizon mapping": [
+  [
+   "horizon mapping",
+   null
+  ],
+  [
+   "horizon map",
+   null
+  ]
+ ],
+ "Hatching": [
+  [
+   "cross-hatching",
+   "shading"
+  ],
+  [
+   "hatching",
+   "rendering"
+  ],
+  [
+   "tonal art maps",
+   null
+  ]
+ ],
+ "Minnaert shading": [
+  [
+   "minnaert",
+   "shading"
+  ],
+  [
+   "minnaert",
+   "reflectance"
+  ]
+ ],
+ "Cook-Torrance": [
+  [
+   "cook-torrance",
+   null
+  ],
+  [
+   "cook torrance",
+   null
+  ]
+ ],
+ "Burley diffuse": [
+  [
+   "burley diffuse",
+   null
+  ],
+  [
+   "disney diffuse",
+   null
+  ]
+ ],
+ "Beckmann": [
+  [
+   "beckmann",
+   "microfacet"
+  ],
+  [
+   "beckmann distribution",
+   null
+  ]
+ ],
+ "Lightmapping": [
+  [
+   "lightmap",
+   null
+  ],
+  [
+   "lightmapping",
+   null
+  ],
+  [
+   "baked lighting",
+   null
+  ]
+ ],
+ "Precomputed radiance transfer": [
+  [
+   "precomputed radiance transfer",
+   null
+  ],
+  [
+   "prt",
+   "radiance"
+  ]
+ ],
+ "Gooch shading": [
+  [
+   "gooch shading",
+   null
+  ],
+  [
+   "gooch",
+   "shading"
+  ]
+ ],
+ "Stipple shading": [
+  [
+   "stipple shading",
+   null
+  ],
+  [
+   "stippling",
+   "rendering"
+  ]
+ ],
+ "visibility buffer": [
+  [
+   "visibility buffer",
+   null
+  ],
+  [
+   "vbuffer",
+   "rendering"
+  ]
+ ],
+ "Variable rate shading": [
+  [
+   "variable rate shading",
+   null
+  ],
+  [
+   "coarse pixel shading",
+   null
+  ],
+  [
+   "vrs",
+   "shading"
+  ]
+ ],
+ "Forward shading": [
+  [
+   "forward rendering",
+   null
+  ],
+  [
+   "forward shading",
+   null
+  ]
+ ],
+ "Texture-space shading": [
+  [
+   "texture-space shading",
+   null
+  ],
+  [
+   "texture space shading",
+   null
+  ]
+ ],
+ "normal mapping": [
+  [
+   "normal mapping",
+   null
+  ],
+  [
+   "normal map",
+   null
+  ]
+ ],
+ "Parallax occlusion mapping": [
+  [
+   "parallax occlusion mapping",
+   null
+  ],
+  [
+   "pom",
+   "parallax"
+  ]
+ ],
+ "Banks shading": [
+  [
+   "banks",
+   "anisotropic"
+  ]
+ ],
+ "Rim lighting": [
+  [
+   "rim lighting",
+   null
+  ],
+  [
+   "rim light",
+   null
+  ],
+  [
+   "rim shading",
+   null
+  ]
+ ],
+ "Relief shading": [
+  [
+   "hillshading",
+   null
+  ],
+  [
+   "relief shading",
+   null
+  ],
+  [
+   "hillshade",
+   null
+  ]
+ ],
+ "MatCap": [
+  [
+   "matcap",
+   null
+  ],
+  [
+   "lit sphere",
+   "shading"
+  ]
+ ],
+ "Global illumination": [
+  [
+   "global illumination",
+   null
+  ]
+ ],
+ "Lambertian shading": [
+  [
+   "lambertian",
+   null
+  ],
+  [
+   "lambert",
+   "shading"
+  ],
+  [
+   "lambertian reflectance",
+   null
+  ]
+ ],
+ "flat shading": [
+  [
+   "flat shading",
+   null
+  ]
+ ],
+ "Oren-Nayar": [
+  [
+   "oren-nayar",
+   null
+  ],
+  [
+   "oren nayar",
+   null
+  ]
+ ],
+ "Polynomial texture mapping": [
+  [
+   "polynomial texture mapping",
+   null
+  ],
+  [
+   "polynomial texture maps",
+   null
+  ]
+ ],
+ "Neural shading": [
+  [
+   "neural shading",
+   null
+  ],
+  [
+   "neural deferred shading",
+   null
+  ]
+ ],
+ "GGX": [
+  [
+   "ggx",
+   "shading"
+  ],
+  [
+   "trowbridge-reitz",
+   null
+  ]
+ ],
+ "Hapke": [
+  [
+   "hapke",
+   "reflectance"
+  ],
+  [
+   "hapke",
+   "brdf"
+  ]
+ ],
+ "Spherical Gaussian lighting": [
+  [
+   "spherical gaussian lighting",
+   null
+  ],
+  [
+   "spherical gaussians",
+   "lighting"
+  ]
+ ],
+ "Environment mapping": [
+  [
+   "environment mapping",
+   null
+  ],
+  [
+   "reflection mapping",
+   null
+  ],
+  [
+   "environment map",
+   null
+  ]
+ ],
+ "Reflective shadow maps": [
+  [
+   "reflective shadow maps",
+   null
+  ],
+  [
+   "reflective shadow map",
+   null
+  ]
+ ],
+ "Ambient cube": [
+  [
+   "ambient cube",
+   null
+  ],
+  [
+   "ambient dice",
+   null
+  ]
+ ],
+ "Tiled deferred shading": [
+  [
+   "tiled deferred shading",
+   null
+  ],
+  [
+   "tile-based deferred shading",
+   null
+  ],
+  [
+   "tiled deferred",
+   null
+  ]
+ ],
+ "Radiosity": [
+  [
+   "radiosity",
+   null
+  ]
+ ],
+ "Cone tracing": [
+  [
+   "cone tracing",
+   null
+  ]
+ ],
+ "Linearly transformed cosines": [
+  [
+   "linearly transformed cosines",
+   null
+  ],
+  [
+   "ltc",
+   "shading"
+  ]
+ ],
+ "Kulla-Conty": [
+  [
+   "kulla-conty",
+   null
+  ],
+  [
+   "kulla conty",
+   null
+  ]
+ ],
+ "Torrance-Sparrow": [
+  [
+   "torrance-sparrow",
+   null
+  ],
+  [
+   "torrance sparrow",
+   null
+  ]
+ ],
+ "Charlie sheen": [
+  [
+   "charlie",
+   "sheen"
+  ],
+  [
+   "charlie brdf",
+   null
+  ]
+ ],
+ "Virtual point lights": [
+  [
+   "virtual point lights",
+   null
+  ],
+  [
+   "virtual point light",
+   null
+  ],
+  [
+   "instant radiosity",
+   null
+  ]
+ ],
+ "Forward+": [
+  [
+   "forward+",
+   "rendering"
+  ],
+  [
+   "tiled forward",
+   null
+  ]
+ ],
+ "Distributed ray tracing": [
+  [
+   "distributed ray tracing",
+   null
+  ],
+  [
+   "distribution ray tracing",
+   null
+  ]
+ ],
+ "Ray-traced ambient occlusion": [
+  [
+   "ray-traced ambient occlusion",
+   null
+  ],
+  [
+   "raytraced ambient occlusion",
+   null
+  ],
+  [
+   "rtao",
+   null
+  ]
+ ],
+ "Deferred lighting": [
+  [
+   "deferred lighting",
+   null
+  ],
+  [
+   "light pre-pass",
+   null
+  ]
+ ],
+ "Relief mapping": [
+  [
+   "relief mapping",
+   null
+  ]
+ ],
+ "clustered shading": [
+  [
+   "clustered shading",
+   null
+  ],
+  [
+   "clustered forward",
+   null
+  ]
+ ],
+ "Lafortune": [
+  [
+   "lafortune",
+   "brdf"
+  ],
+  [
+   "lafortune model",
+   null
+  ]
+ ],
+ "cel shading": [
+  [
+   "cel shading",
+   null
+  ],
+  [
+   "toon shading",
+   null
+  ],
+  [
+   "cel-shaded",
+   null
+  ]
+ ],
+ "Bump mapping": [
+  [
+   "bump mapping",
+   null
+  ],
+  [
+   "bump map",
+   null
+  ]
+ ],
+ "Half-Lambert": [
+  [
+   "half-lambert",
+   null
+  ],
+  [
+   "half lambert",
+   null
+  ]
+ ],
+ "He-Torrance-Sillion-Greenberg": [
+  [
+   "he-torrance-sillion-greenberg",
+   null
+  ],
+  [
+   "htsg",
+   "brdf"
+  ]
+ ]
+}

@@ -1,0 +1,646 @@
+{
+ "plog": [
+  [
+   "plog",
+   "logging"
+  ],
+  [
+   "plog",
+   "c++"
+  ]
+ ],
+ "Avalon LogKit": [
+  [
+   "logkit",
+   "avalon"
+  ],
+  [
+   "logkit",
+   "logging"
+  ]
+ ],
+ "go-kit/log": [
+  [
+   "go-kit/log",
+   null
+  ],
+  [
+   "go kit",
+   "logging"
+  ]
+ ],
+ "log": [
+  [
+   "log crate",
+   null
+  ],
+  [
+   "log",
+   "rust"
+  ]
+ ],
+ "log4js": [
+  [
+   "log4js",
+   null
+  ]
+ ],
+ "tinylog": [
+  [
+   "tinylog",
+   null
+  ]
+ ],
+ "log4cpp": [
+  [
+   "log4cpp",
+   null
+  ]
+ ],
+ "Bunyan": [
+  [
+   "bunyan",
+   "logging"
+  ],
+  [
+   "bunyan",
+   "node"
+  ],
+  [
+   "node-bunyan",
+   null
+  ]
+ ],
+ "tslog": [
+  [
+   "tslog",
+   "logging"
+  ],
+  [
+   "tslog",
+   "typescript"
+  ]
+ ],
+ "Semantic Logger": [
+  [
+   "semantic logger",
+   null
+  ]
+ ],
+ "Eliot": [
+  [
+   "eliot",
+   "logging"
+  ],
+  [
+   "eliot",
+   "python"
+  ]
+ ],
+ "klog": [
+  [
+   "klog",
+   "logging"
+  ],
+  [
+   "klog",
+   "kubernetes"
+  ],
+  [
+   "k8s.io/klog",
+   null
+  ]
+ ],
+ "logrus": [
+  [
+   "logrus",
+   null
+  ],
+  [
+   "sirupsen/logrus",
+   null
+  ]
+ ],
+ "zlog": [
+  [
+   "zlog",
+   "logging"
+  ],
+  [
+   "zlog",
+   "c"
+  ]
+ ],
+ "fern": [
+  [
+   "fern",
+   "logging"
+  ],
+  [
+   "fern",
+   "rust"
+  ]
+ ],
+ "glog": [
+  [
+   "glog",
+   null
+  ],
+  [
+   "google-glog",
+   null
+  ]
+ ],
+ "env_logger": [
+  [
+   "env_logger",
+   null
+  ]
+ ],
+ "quill": [
+  [
+   "quill",
+   "logging"
+  ],
+  [
+   "quill",
+   "logger"
+  ],
+  [
+   "quill",
+   "c++"
+  ]
+ ],
+ "slog": [
+  [
+   "slog",
+   "logging"
+  ],
+  [
+   "log/slog",
+   null
+  ],
+  [
+   "slog",
+   "go"
+  ]
+ ],
+ "Logbook": [
+  [
+   "logbook",
+   "logging"
+  ],
+  [
+   "logbook",
+   "java"
+  ],
+  [
+   "logbook",
+   "python"
+  ]
+ ],
+ "rlog": [
+  [
+   "rlog",
+   "logging"
+  ],
+  [
+   "rlog",
+   "c++"
+  ]
+ ],
+ "Log::Any": [],
+ "tracing": [
+  [
+   "tracing crate",
+   null
+  ],
+  [
+   "tracing",
+   "rust"
+  ],
+  [
+   "tracing",
+   "logging"
+  ]
+ ],
+ "logr": [
+  [
+   "go-logr",
+   null
+  ],
+  [
+   "logr",
+   "logging"
+  ],
+  [
+   "logr",
+   "go"
+  ]
+ ],
+ "lager": [
+  [
+   "lager",
+   "erlang"
+  ],
+  [
+   "lager",
+   "logging"
+  ]
+ ],
+ "loguru": [
+  [
+   "loguru",
+   null
+  ]
+ ],
+ "Flogger": [
+  [
+   "flogger",
+   "logging"
+  ],
+  [
+   "flogger",
+   "google"
+  ],
+  [
+   "flogger",
+   "java"
+  ]
+ ],
+ "vanessa_logger": [
+  [
+   "vanessa_logger",
+   null
+  ],
+  [
+   "vanessa logger",
+   null
+  ]
+ ],
+ "osgi-service-log": [
+  [
+   "osgi-service-log",
+   null
+  ]
+ ],
+ "SLF4J": [
+  [
+   "slf4j",
+   null
+  ],
+  [
+   "simple logging facade for java",
+   null
+  ]
+ ],
+ "Twiggy": [
+  [
+   "twiggy",
+   "logging"
+  ],
+  [
+   "twiggy",
+   "perl"
+  ]
+ ],
+ "Easylogging++": [
+  [
+   "easylogging++",
+   null
+  ],
+  [
+   "easylogging",
+   null
+  ]
+ ],
+ "log4j": [
+  [
+   "log4j",
+   null
+  ],
+  [
+   "log4j 2",
+   "logging"
+  ],
+  [
+   "apache log4j",
+   null
+  ]
+ ],
+ "PEAR Log": [
+  [
+   "pear log",
+   null
+  ],
+  [
+   "pear",
+   "logging"
+  ]
+ ],
+ "loglevel": [
+  [
+   "loglevel",
+   "logging"
+  ],
+  [
+   "loglevel",
+   "javascript"
+  ]
+ ],
+ "log4cxx": [
+  [
+   "log4cxx",
+   null
+  ]
+ ],
+ "pino": [
+  [
+   "pino",
+   "logger"
+  ],
+  [
+   "pino",
+   "logging"
+  ],
+  [
+   "pino",
+   "node"
+  ]
+ ],
+ "Monolog": [
+  [
+   "monolog",
+   null
+  ]
+ ],
+ "log4net": [
+  [
+   "log4net",
+   null
+  ]
+ ],
+ "Logback": [
+  [
+   "logback",
+   null
+  ]
+ ],
+ "g3log": [
+  [
+   "g3log",
+   null
+  ]
+ ],
+ "winston": [
+  [
+   "winston",
+   "logging"
+  ],
+  [
+   "winston",
+   "logger"
+  ],
+  [
+   "winston.js",
+   null
+  ]
+ ],
+ "log4shib": [
+  [
+   "log4shib",
+   null
+  ]
+ ],
+ "liblogging": [
+  [
+   "liblogging",
+   null
+  ]
+ ],
+ "seelog": [
+  [
+   "seelog",
+   null
+  ]
+ ],
+ "NLog": [
+  [
+   "nlog",
+   null
+  ]
+ ],
+ "flexi_logger": [
+  [
+   "flexi_logger",
+   null
+  ]
+ ],
+ "Boost.Log": [
+  [
+   "boost.log",
+   null
+  ],
+  [
+   "boost log",
+   "logging"
+  ]
+ ],
+ "Log::Log4perl": [
+  [
+   "log4perl",
+   null
+  ],
+  [
+   "log::log4perl",
+   null
+  ]
+ ],
+ "LuaLogging": [
+  [
+   "lualogging",
+   null
+  ],
+  [
+   "lua",
+   "logging"
+  ]
+ ],
+ "java.util.logging": [
+  [
+   "java.util.logging",
+   null
+  ],
+  [
+   "jul",
+   "logging"
+  ]
+ ],
+ "zap": [
+  [
+   "uber zap",
+   null
+  ],
+  [
+   "zap",
+   "logger"
+  ],
+  [
+   "go.uber.org/zap",
+   null
+  ]
+ ],
+ "JBoss LogManager": [
+  [
+   "jboss logmanager",
+   null
+  ],
+  [
+   "jboss logging",
+   "logmanager"
+  ]
+ ],
+ "Log::Dispatch": [],
+ "Python logging module": [
+  [
+   "python logging",
+   null
+  ],
+  [
+   "logging module",
+   "python"
+  ],
+  [
+   "logging.getlogger",
+   null
+  ]
+ ],
+ "zerolog": [
+  [
+   "zerolog",
+   null
+  ],
+  [
+   "rs/zerolog",
+   null
+  ]
+ ],
+ "Log4r": [
+  [
+   "log4r",
+   null
+  ]
+ ],
+ "Serilog": [
+  [
+   "serilog",
+   null
+  ]
+ ],
+ "Horde_Log": [
+  [
+   "horde log",
+   null
+  ]
+ ],
+ "Microsoft.Extensions.Logging": [
+  [
+   "microsoft.extensions.logging",
+   null
+  ],
+  [
+   "ilogger",
+   "logging"
+  ]
+ ],
+ "NanoLog": [
+  [
+   "nanolog",
+   null
+  ]
+ ],
+ "spdlog": [
+  [
+   "spdlog",
+   null
+  ]
+ ],
+ "consola": [
+  [
+   "consola",
+   "logger"
+  ],
+  [
+   "consola",
+   "logging"
+  ]
+ ],
+ "scala-logging": [
+  [
+   "scala-logging",
+   null
+  ],
+  [
+   "scalalogging",
+   null
+  ]
+ ],
+ "log4c": [
+  [
+   "log4c",
+   null
+  ]
+ ],
+ "log4rs": [
+  [
+   "log4rs",
+   null
+  ]
+ ],
+ "Log::LogLite": [
+  [
+   "log::loglite",
+   null
+  ],
+  [
+   "loglite",
+   "perl"
+  ]
+ ],
+ "log4cplus": [
+  [
+   "log4cplus",
+   null
+  ]
+ ],
+ "structlog": [
+  [
+   "structlog",
+   null
+  ]
+ ],
+ "hclog": [
+  [
+   "hclog",
+   null
+  ],
+  [
+   "go-hclog",
+   null
+  ]
+ ],
+ "Apache Commons Logging": [
+  [
+   "commons-logging",
+   null
+  ],
+  [
+   "apache commons logging",
+   null
+  ],
+  [
+   "jcl",
+   "logging"
+  ]
+ ]
+}

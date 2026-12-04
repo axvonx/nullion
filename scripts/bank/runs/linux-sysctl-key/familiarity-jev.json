@@ -310,5 +310,9 @@
  "kernel.unknown_nmi_panic": {
   "score": 0.58,
   "confidence": 0.72
+ },
+ "kernel.ctrl-alt-del": {
+  "score": 2.39,
+  "confidence": 0.55
  }
 }

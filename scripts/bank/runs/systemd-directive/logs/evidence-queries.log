@@ -1,0 +1,50 @@
+--- sonnet call, 16s, exit 0, prompt 3885 chars, stdout 4153 chars
+":["apparmorprofile"],"AllowedCPUs":["allowedcpus"],"BindReadOnlyPaths":["bindreadonlypaths"],"CPUSchedulingPolicy":["cpuschedulingpolicy"],"CPUSchedulingPriority":["cpuschedulingpriority"],"CPUSchedulingResetOnFork":["cpuschedulingresetonfork"],"CacheDirectory":["cachedirectory + systemd"],"ConfigurationDirectory":["configurationdirectory"],"ExecPaths":["execpaths"],"FinalKillSignal":["finalkillsignal"],"IODeviceWeight":["iodeviceweight"],"IOSchedulingClass":["ioschedulingclass"],"IOSchedulingPriority":["ioschedulingpriority"],"IPAccounting":["ipaccounting"],"IPAddressAllow":["ipaddressallow"],"IgnoreSIGPIPE":["ignoresigpipe"],"LimitAS":["limitas + systemd"],"LimitCORE":["limitcore"],"LimitCPU":["limitcpu"],"LimitDATA":["limitdata"],"LimitFSIZE":["limitfsize"],"LimitLOCKS":["limitlocks"],"LimitMEMLOCK":["limitmemlock"],"LimitMSGQUEUE":["limitmsgqueue"],"LimitNICE":["limitnice"],"LimitNPROC":["limitnproc"],"LimitRSS":["limitrss"],"LimitRTPRIO":["limitrtprio"],"LimitRTTIME":["limitrttime"],"LimitSIGPENDING":["limitsigpending"],"LimitSTACK":["limitstack"],"LoadCredential":["loadcredential"],"LogExtraFields":["logextrafields"],"LogFilterPatterns":["logfilterpatterns"],"LogNamespace":["lognamespace"],"LogRateLimitBurst":["lograteLimitburst"],"LogRateLimitIntervalSec":["lograteLimitintervalsec"],"LogsDirectory":["logsdirectory"],"MemoryAccounting":["memoryaccounting"],"MemoryHigh":["memoryhigh"],"MemoryKSM":["memoryksm"],"MemorySwapMax":["memoryswapmax"],"MemoryTHP":["memorythp"]}
+stderr: usage: 3074 in, 2978 out
+--- sonnet call, 13s, exit 0, prompt 4360 chars, stdout 5002 chars
+Firmware":["conditionfirmware"],"ConditionFraction":["conditionfraction"],"ConditionHost":["conditionhost"],"ConditionIOPressure":["conditioniopressure"],"ConditionMachineTag":["conditionmachinetag"],"ConditionMemoryPressure":["conditionmemorypressure"],"ConditionNeedsUpdate":["conditionneedsupdate"],"ConditionOSRelease":["conditionosrelease"],"ConditionPathIsEncrypted":["conditionpathisencrypted"],"ConditionPathIsReadWrite":["conditionpathisreadwrite"],"ConditionPathIsSocket":["conditionpathissocket"],"ConditionPathIsSymbolicLink":["conditionpathissymboliclink"],"ConditionSecurity":["conditionsecurity"],"ConditionVersion":["conditionversion"],"DeferReactivation":["deferreactivation"],"DeferTriggerMaxSec":["defertriggermaxsec"],"DirectoryNotEmpty":["directorynotempty"],"ExtraOptions":["extraoptions + systemd"],"FailureActionExitStatus":["failureactionexitstatus"],"FileDescriptorStorePreserve":["filedescriptorstorepreserve"],"FlushPending":["flushpending + systemd"],"IPTOS":["iptos + systemd"],"IPTTL":["ipttl + systemd"],"IgnoreOnSnapshot":["ignoreonsnapshot"],"JobTimeoutRebootArgument":["jobtimeoutrebootargument"],"JoinsNamespaceOf":["joinsnamespaceof"],"KeepAliveIntervalSec":["keepaliveintervalsec"],"KeepAliveProbes":["keepaliveprobes + systemd"],"KeepAliveTimeSec":["keepalivetimesec"],"LUOSession":["luosession"],"ListenMessageQueue":["listenmessagequeue"],"ListenNetlink":["listennetlink"],"ListenSequentialPacket":["listensequentialpacket"],"ListenSpecial":["listenspecial"]}
+stderr: usage: 3266 in, 2514 out
+--- sonnet call, 19s, exit 0, prompt 4438 chars, stdout 5044 chars
+emd"],"CPUQuota":["cpuquota"],"TasksMax":["tasksmax"],"CPUWeight":["cpuweight","cpushares"],"SyslogIdentifier":["syslogidentifier"],"ReadWritePaths":["readwritepaths"],"OOMPolicy":["oompolicy"],"SuccessExitStatus":["successexitstatus"],"AccuracySec":["accuracysec"],"AllowIsolate":["allowisolate"],"AssertArchitecture":["assertarchitecture"],"AssertDirectoryNotEmpty":["assertdirectorynotempty"],"AssertEnvironment":["assertenvironment"],"AssertFileIsExecutable":["assertfileisexecutable"],"AssertFileNotEmpty":["assertfilenotempty"],"AssertKernelCommandLine":["assertkernelcommandline"],"AssertKernelModuleLoaded":["assertkernelmoduleloaded"],"AssertKernelVersion":["assertkernelversion"],"AssertPathExists":["assertpathexists"],"AssertPathIsDirectory":["assertpathisdirectory"],"AssertVirtualization":["assertvirtualization"],"Backlog":["backlog + systemd"],"ConditionArchitecture":["conditionarchitecture"],"ConditionDirectoryNotEmpty":["conditiondirectorynotempty"],"ConditionEnvironment":["conditionenvironment"],"ConditionFileIsExecutable":["conditionfileisexecutable"],"ConditionFileNotEmpty":["conditionfilenotempty"],"ConditionKernelCommandLine":["conditionkernelcommandline"],"ConditionKernelModuleLoaded":["conditionkernelmoduleloaded"],"ConditionKernelVersion":["conditionkernelversion"],"ConditionPathIsDirectory":["conditionpathisdirectory"],"ConditionVirtualization":["conditionvirtualization"],"DefaultDependencies":["defaultdependencies"],"FileDescriptorName":["filedescriptorname"]}
+stderr: usage: 3313 in, 3476 out
+--- sonnet call, 20s, exit 0, prompt 4348 chars, stdout 5207 chars
+oredumpreceive"],
+"DelegateNamespaces":["delegatenamespaces"],
+"DelegateSubgroup":["delegatesubgroup"],
+"DisableControllers":["disablecontrollers + systemd"],
+"ExecSearchPath":["execsearchpath"],
+"ExtensionDirectories":["extensiondirectories + systemd"],
+"ExtensionImagePolicy":["extensionimagepolicy"],
+"ExtensionImages":["extensionimages"],
+"IOPressureThresholdSec":["iopressurethresholdsec"],
+"IOPressureWatch":["iopressurewatch"],
+"IOUringFilter":["iouringfilter"],
+"IPEgressFilterPath":["ipegressfilterpath"],
+"IPIngressFilterPath":["ipingressfilterpath"],
+"LoadCredentialEncrypted":["loadcredentialencrypted"],
+"LogsDirectoryAccounting":["logsdirectoryaccounting"],
+"LogsDirectoryMode":["logsdirectorymode"],
+"LogsDirectoryQuota":["logsdirectoryquota"],
+"ManagedOOMMemoryPressure":["managedoommemorypressure"],
+"ManagedOOMMemoryPressureDurationSec":["managedoommemorypressuredurationsec"],
+"ManagedOOMMemoryPressureLimit":["managedoommemorypressurelimit"],
+"MemoryPressureThresholdSec":["memorypressurethresholdsec"],
+"MemoryPressureWatch":["memorypressurewatch"],
+"MemoryZSwapMax":["memoryzswapmax"],
+"MemoryZSwapWriteback":["memoryzswapwriteback"],
+"MountAPIVFS | MountAPIVPS":["mountapivfs","mountapivps"],
+"MountImagePolicy":["mountimagepolicy"],
+"MountImages":["mountimages + systemd"],
+"NFTSet":["nftset + systemd"],
+"RestrictNetworkInterfaces":["restrictnetworkinterfaces"],
+"RootEphemeral":["rootephemeral"],
+"RootHash":["roothash + systemd"],
+"RootHashSignature":["roothashsignature"]}
+stderr: usage: 3300 in, 3748 out
+!!! attempt 1 rejected: ValueError: keys must be "_context" and exactly the 120 answer names; missing ['MountAPIVFS'], unknown ['MountAPIVFS | MountAPIVPS']
+--- sonnet call, 18s, exit 0, prompt 4571 chars, stdout 5238 chars
+gurationDirectoryMode":["configurationdirectorymode"],"CoredumpReceive":["coredumpreceive"],"DelegateNamespaces":["delegatenamespaces"],"DelegateSubgroup":["delegatesubgroup"],"DisableControllers":["disablecontrollers"],"ExecSearchPath":["execsearchpath"],"ExtensionDirectories":["extensiondirectories"],"ExtensionImagePolicy":["extensionimagepolicy"],"ExtensionImages":["extensionimages"],"IOPressureThresholdSec":["iopressurethresholdsec"],"IOPressureWatch":["iopressurewatch"],"IOUringFilter":["iouringfilter"],"IPEgressFilterPath":["ipegressfilterpath"],"IPIngressFilterPath":["ipingressfilterpath"],"LoadCredentialEncrypted":["loadcredentialencrypted"],"LogsDirectoryAccounting":["logsdirectoryaccounting"],"LogsDirectoryMode":["logsdirectorymode"],"LogsDirectoryQuota":["logsdirectoryquota"],"ManagedOOMMemoryPressure":["managedoommemorypressure"],"ManagedOOMMemoryPressureDurationSec":["managedoommemorypressuredurationsec"],"ManagedOOMMemoryPressureLimit":["managedoommemorypressurelimit"],"MemoryPressureThresholdSec":["memorypressurethresholdsec"],"MemoryPressureWatch":["memorypressurewatch"],"MemoryZSwapMax":["memoryzswapmax"],"MemoryZSwapWriteback":["memoryzswapwriteback"],"MountAPIVFS":["mountapivfs","mountapivps"],"MountImagePolicy":["mountimagepolicy"],"MountImages":["mountimages + systemd"],"NFTSet":["nftset"],"RestrictNetworkInterfaces":["restrictnetworkinterfaces"],"RootEphemeral":["rootephemeral"],"RootHash":["roothash + systemd"],"RootHashSignature":["roothashsignature"]}
+stderr: usage: 3405 in, 3259 out
+--- sonnet call, 4s, exit 0, prompt 2790 chars, stdout 1056 chars
+{"_context":"systemd","RootImageOptions":["rootimageoptions"],"RootImagePolicy":["rootimagepolicy"],"RootMStack":["rootmstack"],"RootVerity":["rootverity"],"RuntimeDirectoryMode":["runtimedirectorymode"],"RuntimeDirectoryPreserve":["runtimedirectorypreserve"],"SetCredential":["setcredential + systemd"],"SetCredentialEncrypted":["setcredentialencrypted"],"StartupAllowedCPUs":["startupallowedcpus"],"StartupAllowedMemoryNodes":["startupallowedmemorynodes"],"StartupCPUWeight":["startupcpuweight"],"StartupIOWeight":["startupioweight"],"StartupMemoryHigh":["startupmemoryhigh"],"StartupMemoryLow":["startupmemorylow"],"StartupMemoryMax":["startupmemorymax"],"StartupMemorySwapMax":["startupmemoryswapmax"],"StartupMemoryZSwapMax":["startupmemoryzswapmax"],"StateDirectoryAccounting":["statedirectoryaccounting"],"StateDirectoryMode":["statedirectorymode"],"StateDirectoryQuota":["statedirectoryquota"],"SocketBindAllow":["socketbindallow"],"SocketBindDeny":["socketbinddeny"],"CPUQuotaPeriodSec":["cpuquotaperiodsec"],"TimeoutCleanSec":["timeoutcleansec"]}
+stderr: usage: 2406 in, 555 out

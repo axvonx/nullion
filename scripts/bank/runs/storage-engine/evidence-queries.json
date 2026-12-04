@@ -1,0 +1,534 @@
+{
+ "GDBM": [
+  [
+   "gdbm",
+   null
+  ],
+  [
+   "gnu dbm",
+   null
+  ]
+ ],
+ "Kyoto Cabinet": [
+  [
+   "kyoto cabinet",
+   null
+  ]
+ ],
+ "ESENT": [
+  [
+   "esent",
+   null
+  ],
+  [
+   "extensible storage engine",
+   null
+  ]
+ ],
+ "XtraDB": [
+  [
+   "xtradb",
+   null
+  ]
+ ],
+ "Spider": [
+  [
+   "spider",
+   "mariadb"
+  ],
+  [
+   "spider",
+   "sharding"
+  ]
+ ],
+ "ColumnStore": [
+  [
+   "mariadb columnstore",
+   null
+  ],
+  [
+   "columnstore",
+   "mariadb"
+  ]
+ ],
+ "Sophia": [
+  [
+   "sophia",
+   "storage"
+  ],
+  [
+   "sophia",
+   "database"
+  ]
+ ],
+ "MyRocks": [
+  [
+   "myrocks",
+   null
+  ]
+ ],
+ "NuDB": [
+  [
+   "nudb",
+   null
+  ]
+ ],
+ "SQLite": [
+  [
+   "sqlite",
+   null
+  ],
+  [
+   "sqlite3",
+   null
+  ]
+ ],
+ "Mroonga": [
+  [
+   "mroonga",
+   null
+  ]
+ ],
+ "Titan": [
+  [
+   "titan",
+   "rocksdb"
+  ]
+ ],
+ "InnoDB": [
+  [
+   "innodb",
+   null
+  ],
+  [
+   "innobase",
+   null
+  ]
+ ],
+ "Badger": [
+  [
+   "badgerdb",
+   null
+  ],
+  [
+   "badger",
+   "dgraph"
+  ],
+  [
+   "badger",
+   "lsm"
+  ]
+ ],
+ "NDB Cluster": [
+  [
+   "ndb cluster",
+   null
+  ],
+  [
+   "ndbcluster",
+   null
+  ],
+  [
+   "ndb",
+   "mysql"
+  ]
+ ],
+ "TSM": [
+  [
+   "tsm",
+   "influxdb"
+  ],
+  [
+   "tsm engine",
+   "influxdb"
+  ]
+ ],
+ "Bitcask": [
+  [
+   "bitcask",
+   null
+  ]
+ ],
+ "Neo4j native store": [
+  [
+   "neo4j native store",
+   null
+  ],
+  [
+   "native store",
+   "neo4j"
+  ]
+ ],
+ "Citus columnar": [
+  [
+   "citus columnar",
+   null
+  ],
+  [
+   "columnar",
+   "citus"
+  ]
+ ],
+ "Gorilla": [
+  [
+   "gorilla",
+   "compression"
+  ],
+  [
+   "gorilla",
+   "timeseries"
+  ]
+ ],
+ "Pebble": [
+  [
+   "pebble",
+   "cockroachdb"
+  ],
+  [
+   "pebble",
+   "lsm"
+  ]
+ ],
+ "TempTable": [
+  [
+   "temptable",
+   "storage"
+  ]
+ ],
+ "SkimpyStash": [
+  [
+   "skimpystash",
+   null
+  ]
+ ],
+ "QDBM": [
+  [
+   "qdbm",
+   null
+  ],
+  [
+   "quick database manager",
+   null
+  ]
+ ],
+ "zheap": [
+  [
+   "zheap",
+   null
+  ]
+ ],
+ "Archive": [
+  [
+   "archive",
+   "mysql"
+  ],
+  [
+   "archive engine",
+   "mysql"
+  ]
+ ],
+ "TokuFT": [
+  [
+   "tokuft",
+   null
+  ]
+ ],
+ "FederatedX": [
+  [
+   "federatedx",
+   null
+  ]
+ ],
+ "Berkeley DB": [
+  [
+   "berkeley db",
+   null
+  ],
+  [
+   "bdb",
+   "berkeley"
+  ],
+  [
+   "sleepycat",
+   null
+  ]
+ ],
+ "Sanakirja": [
+  [
+   "sanakirja",
+   null
+  ]
+ ],
+ "Berkeley DB Java Edition": [
+  [
+   "berkeley db java edition",
+   null
+  ],
+  [
+   "bdb je",
+   null
+  ]
+ ],
+ "ForestDB": [
+  [
+   "forestdb",
+   null
+  ]
+ ],
+ "CONNECT": [
+  [
+   "connect",
+   "mariadb"
+  ],
+  [
+   "connect engine",
+   "mariadb"
+  ]
+ ],
+ "CSV": [
+  [
+   "csv",
+   "mysql"
+  ],
+  [
+   "csv engine",
+   "mysql"
+  ]
+ ],
+ "LMDB": [
+  [
+   "lmdb",
+   null
+  ],
+  [
+   "lightning memory-mapped database",
+   null
+  ]
+ ],
+ "Fjall": [
+  [
+   "fjall",
+   null
+  ]
+ ],
+ "Vinyl": [
+  [
+   "vinyl",
+   "tarantool"
+  ]
+ ],
+ "LevelDB": [
+  [
+   "leveldb",
+   null
+  ]
+ ],
+ "Stasis": [
+  [
+   "stasis",
+   "transactional"
+  ],
+  [
+   "stasis",
+   "storage"
+  ]
+ ],
+ "MergeTree": [
+  [
+   "mergetree",
+   null
+  ],
+  [
+   "merge tree",
+   "clickhouse"
+  ]
+ ],
+ "BoltDB": [
+  [
+   "boltdb",
+   null
+  ],
+  [
+   "bbolt",
+   null
+  ]
+ ],
+ "HaloDB": [
+  [
+   "halodb",
+   null
+  ]
+ ],
+ "RocksDB": [
+  [
+   "rocksdb",
+   null
+  ]
+ ],
+ "TokuDB": [
+  [
+   "tokudb",
+   null
+  ]
+ ],
+ "memtx": [
+  [
+   "memtx",
+   null
+  ]
+ ],
+ "MyISAM": [
+  [
+   "myisam",
+   null
+  ]
+ ],
+ "Btrieve": [
+  [
+   "btrieve",
+   null
+  ]
+ ],
+ "DocDB": [
+  [
+   "docdb",
+   "yugabytedb"
+  ],
+  [
+   "docdb",
+   "rocksdb"
+  ]
+ ],
+ "PostgreSQL heap": [
+  [
+   "postgresql heap",
+   null
+  ],
+  [
+   "postgres heap",
+   null
+  ],
+  [
+   "heap",
+   "postgresql"
+  ]
+ ],
+ "FASTER": [
+  [
+   "faster",
+   "kv"
+  ],
+  [
+   "faster",
+   "hybridlog"
+  ]
+ ],
+ "Jet": [
+  [
+   "microsoft jet",
+   null
+  ],
+  [
+   "jet",
+   "database"
+  ],
+  [
+   "jet",
+   "access"
+  ]
+ ],
+ "WiredTiger": [
+  [
+   "wiredtiger",
+   null
+  ],
+  [
+   "wt engine",
+   "mongodb"
+  ]
+ ],
+ "Tkrzw": [
+  [
+   "tkrzw",
+   null
+  ]
+ ],
+ "Videx": [
+  [
+   "videx",
+   "mysql"
+  ],
+  [
+   "videx",
+   "engine"
+  ]
+ ],
+ "Aria": [
+  [
+   "aria",
+   "mariadb"
+  ],
+  [
+   "maria",
+   "storage"
+  ]
+ ],
+ "sled": [
+  [
+   "sled",
+   "rust"
+  ],
+  [
+   "sled",
+   "embedded"
+  ]
+ ],
+ "Falcon": [
+  [
+   "falcon",
+   "mysql"
+  ],
+  [
+   "falcon",
+   "storage"
+  ]
+ ],
+ "MEMORY": [
+  [
+   "memory",
+   "mysql"
+  ],
+  [
+   "memory engine",
+   "mysql"
+  ]
+ ],
+ "hamsterdb": [
+  [
+   "hamsterdb",
+   null
+  ]
+ ],
+ "PBXT": [
+  [
+   "pbxt",
+   null
+  ],
+  [
+   "primebase xt",
+   null
+  ]
+ ],
+ "HyperLevelDB": [
+  [
+   "hyperleveldb",
+   null
+  ]
+ ],
+ "Tokyo Cabinet": [
+  [
+   "tokyo cabinet",
+   null
+  ]
+ ]
+}

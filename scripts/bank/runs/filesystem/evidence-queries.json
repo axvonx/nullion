@@ -1,0 +1,1442 @@
+{
+ "Ceph": [
+  [
+   "ceph",
+   null
+  ]
+ ],
+ "sysfs": [
+  [
+   "sysfs",
+   null
+  ]
+ ],
+ "Episode filesystem": [
+  [
+   "episode",
+   "dce"
+  ],
+  [
+   "episode file system",
+   null
+  ]
+ ],
+ "Disc Filing System": [
+  [
+   "disc filing system",
+   null
+  ],
+  [
+   "dfs",
+   "acorn"
+  ]
+ ],
+ "debugfs": [
+  [
+   "debugfs",
+   null
+  ]
+ ],
+ "AXFS": [
+  [
+   "axfs",
+   null
+  ]
+ ],
+ "vboxsf": [
+  [
+   "vboxsf",
+   null
+  ]
+ ],
+ "Btrfs": [
+  [
+   "btrfs",
+   null
+  ]
+ ],
+ "hugetlbfs": [
+  [
+   "hugetlbfs",
+   null
+  ]
+ ],
+ "JFS": [
+  [
+   "jfs",
+   "filesystem"
+  ],
+  [
+   "journaled file system",
+   null
+  ]
+ ],
+ "ISO 9660": [
+  [
+   "iso9660",
+   null
+  ],
+  [
+   "iso 9660",
+   null
+  ],
+  [
+   "cd9660",
+   null
+  ]
+ ],
+ "configfs": [
+  [
+   "configfs",
+   null
+  ]
+ ],
+ "HAMMER": [
+  [
+   "hammer",
+   "dragonfly"
+  ]
+ ],
+ "NFS": [
+  [
+   "nfs",
+   "mount"
+  ],
+  [
+   "nfs4",
+   null
+  ],
+  [
+   "network file system",
+   null
+  ]
+ ],
+ "V7FS": [
+  [
+   "v7fs",
+   null
+  ]
+ ],
+ "OCFS2": [
+  [
+   "ocfs2",
+   null
+  ]
+ ],
+ "SysV BFS": [
+  [
+   "sysvbfs",
+   null
+  ]
+ ],
+ "devfs": [
+  [
+   "devfs",
+   null
+  ]
+ ],
+ "ROMFS": [
+  [
+   "romfs",
+   null
+  ]
+ ],
+ "unionfs": [
+  [
+   "unionfs",
+   null
+  ]
+ ],
+ "UBIFS": [
+  [
+   "ubifs",
+   null
+  ]
+ ],
+ "bcachefs": [
+  [
+   "bcachefs",
+   null
+  ]
+ ],
+ "UDF": [
+  [
+   "udf",
+   "dvd"
+  ],
+  [
+   "universal disk format",
+   null
+  ]
+ ],
+ "AFS": [
+  [
+   "andrew file system",
+   null
+  ],
+  [
+   "afs",
+   "kerberos"
+  ],
+  [
+   "openafs",
+   null
+  ]
+ ],
+ "cramfs": [
+  [
+   "cramfs",
+   null
+  ]
+ ],
+ "tarfs": [
+  [
+   "tarfs",
+   null
+  ]
+ ],
+ "BeFS": [
+  [
+   "befs",
+   null
+  ],
+  [
+   "be file system",
+   null
+  ]
+ ],
+ "EROFS": [
+  [
+   "erofs",
+   null
+  ]
+ ],
+ "9P": [
+  [
+   "9p protocol",
+   null
+  ],
+  [
+   "9p filesystem",
+   null
+  ],
+  [
+   "v9fs",
+   null
+  ],
+  [
+   "virtio 9p",
+   null
+  ]
+ ],
+ "namefs": [
+  [
+   "namefs",
+   null
+  ]
+ ],
+ "QNX6": [
+  [
+   "qnx6",
+   null
+  ]
+ ],
+ "ntfs3": [
+  [
+   "ntfs3",
+   null
+  ]
+ ],
+ "ADFS": [
+  [
+   "adfs",
+   "acorn"
+  ],
+  [
+   "advanced disc filing system",
+   null
+  ]
+ ],
+ "virtiofs": [
+  [
+   "virtiofs",
+   null
+  ],
+  [
+   "virtio-fs",
+   null
+  ]
+ ],
+ "HAMMER2": [
+  [
+   "hammer2",
+   null
+  ]
+ ],
+ "EFS": [
+  [
+   "efs",
+   "irix"
+  ],
+  [
+   "extent file system",
+   null
+  ]
+ ],
+ "OpenPROM FS": [
+  [
+   "openpromfs",
+   null
+  ]
+ ],
+ "exFAT": [
+  [
+   "exfat",
+   null
+  ]
+ ],
+ "nullfs": [
+  [
+   "nullfs",
+   null
+  ]
+ ],
+ "UFS": [
+  [
+   "ufs",
+   "bsd"
+  ],
+  [
+   "ufs2",
+   null
+  ],
+  [
+   "unix file system",
+   null
+  ]
+ ],
+ "Lustre": [
+  [
+   "lustre",
+   "filesystem"
+  ],
+  [
+   "lustre",
+   "hpc"
+  ]
+ ],
+ "fdescfs": [
+  [
+   "fdescfs",
+   null
+  ]
+ ],
+ "procfs": [
+  [
+   "procfs",
+   null
+  ],
+  [
+   "proc",
+   "filesystem"
+  ]
+ ],
+ "lofs": [
+  [
+   "lofs",
+   null
+  ]
+ ],
+ "CDDA": [
+  [
+   "cdda",
+   "filesystem"
+  ]
+ ],
+ "Amiga Old File System": [
+  [
+   "amiga old file system",
+   null
+  ],
+  [
+   "ofs",
+   "amiga"
+  ]
+ ],
+ "ext": [
+  [
+   "extended file system",
+   null
+  ],
+  [
+   "ext",
+   "filesystem"
+  ]
+ ],
+ "Hierarchical File System": [
+  [
+   "hierarchical file system",
+   null
+  ],
+  [
+   "hfs",
+   "mvs"
+  ]
+ ],
+ "efivarfs": [
+  [
+   "efivarfs",
+   null
+  ]
+ ],
+ "F2FS": [
+  [
+   "f2fs",
+   null
+  ],
+  [
+   "flash-friendly file system",
+   null
+  ]
+ ],
+ "GPFS": [
+  [
+   "gpfs",
+   null
+  ],
+  [
+   "spectrum scale",
+   null
+  ],
+  [
+   "general parallel file system",
+   null
+  ]
+ ],
+ "Boot File System": [
+  [
+   "boot file system",
+   null
+  ],
+  [
+   "bfs",
+   "unixware"
+  ]
+ ],
+ "OverlayFS": [
+  [
+   "overlayfs",
+   null
+  ],
+  [
+   "overlay",
+   "mount"
+  ]
+ ],
+ "GlusterFS": [
+  [
+   "glusterfs",
+   null
+  ],
+  [
+   "gluster",
+   null
+  ]
+ ],
+ "VMFS": [
+  [
+   "vmfs",
+   null
+  ]
+ ],
+ "sockfs": [
+  [
+   "sockfs",
+   null
+  ]
+ ],
+ "WAFL": [
+  [
+   "wafl",
+   null
+  ],
+  [
+   "write anywhere file layout",
+   null
+  ]
+ ],
+ "Coda": [
+  [
+   "coda",
+   "filesystem"
+  ]
+ ],
+ "ramfs": [
+  [
+   "ramfs",
+   null
+  ]
+ ],
+ "NTFS": [
+  [
+   "ntfs",
+   null
+  ],
+  [
+   "new technology file system",
+   null
+  ]
+ ],
+ "kernfs": [
+  [
+   "kernfs",
+   null
+  ]
+ ],
+ "CMS file system": [
+  [
+   "cms file system",
+   null
+  ],
+  [
+   "cms shared file system",
+   null
+  ]
+ ],
+ "SquashFS": [
+  [
+   "squashfs",
+   null
+  ]
+ ],
+ "websearchfs": [
+  [
+   "websearchfs",
+   null
+  ]
+ ],
+ "TFAT": [
+  [
+   "tfat",
+   null
+  ],
+  [
+   "transaction-safe fat",
+   null
+  ]
+ ],
+ "OMFS": [
+  [
+   "optimized mpeg file system",
+   null
+  ],
+  [
+   "omfs",
+   "linux"
+  ]
+ ],
+ "Amiga OFS": [
+  [
+   "ofs",
+   "amiga"
+  ],
+  [
+   "amiga old file system",
+   null
+  ]
+ ],
+ "ext3": [
+  [
+   "ext3",
+   null
+  ]
+ ],
+ "MFS": [
+  [
+   "mfs",
+   "macintosh"
+  ],
+  [
+   "macintosh file system",
+   null
+  ]
+ ],
+ "ext2": [
+  [
+   "ext2",
+   null
+  ],
+  [
+   "ext2fs",
+   null
+  ]
+ ],
+ "ReFS": [
+  [
+   "refs",
+   "windows"
+  ],
+  [
+   "resilient file system",
+   null
+  ]
+ ],
+ "LTFS": [
+  [
+   "ltfs",
+   null
+  ]
+ ],
+ "ctfs": [
+  [
+   "ctfs",
+   "solaris"
+  ]
+ ],
+ "bindfs": [
+  [
+   "bindfs",
+   null
+  ]
+ ],
+ "packagefs": [
+  [
+   "packagefs",
+   null
+  ]
+ ],
+ "dcfs": [
+  [
+   "dcfs",
+   "solaris"
+  ]
+ ],
+ "portfs": [
+  [
+   "portfs",
+   null
+  ]
+ ],
+ "mntfs": [
+  [
+   "mntfs",
+   null
+  ]
+ ],
+ "CephFS": [
+  [
+   "cephfs",
+   null
+  ]
+ ],
+ "Xiafs": [
+  [
+   "xiafs",
+   null
+  ]
+ ],
+ "objfs": [
+  [
+   "objfs",
+   null
+  ]
+ ],
+ "ptyfs": [
+  [
+   "ptyfs",
+   null
+  ]
+ ],
+ "tracefs": [
+  [
+   "tracefs",
+   null
+  ]
+ ],
+ "AFFS": [
+  [
+   "affs",
+   "amiga"
+  ],
+  [
+   "adosfs",
+   null
+  ],
+  [
+   "amiga fast file system",
+   null
+  ]
+ ],
+ "Chiron FS": [
+  [
+   "chironfs",
+   null
+  ]
+ ],
+ "QNX4": [
+  [
+   "qnx4",
+   null
+  ]
+ ],
+ "High Sierra File System (HSF)": [
+  [
+   "high sierra file system",
+   null
+  ],
+  [
+   "high sierra format",
+   null
+  ]
+ ],
+ "APFS": [
+  [
+   "apfs",
+   null
+  ],
+  [
+   "apple file system",
+   null
+  ]
+ ],
+ "OrangeFS": [
+  [
+   "orangefs",
+   null
+  ]
+ ],
+ "CIFS": [
+  [
+   "cifs",
+   null
+  ],
+  [
+   "smbfs",
+   null
+  ],
+  [
+   "smb",
+   "mount"
+  ]
+ ],
+ "eCryptfs": [
+  [
+   "ecryptfs",
+   null
+  ]
+ ],
+ "autofs": [
+  [
+   "autofs",
+   null
+  ]
+ ],
+ "ZFS": [
+  [
+   "zfs",
+   "filesystem"
+  ],
+  [
+   "openzfs",
+   null
+  ]
+ ],
+ "Fossil": [
+  [
+   "fossil",
+   "venti"
+  ],
+  [
+   "fossil",
+   "plan9"
+  ]
+ ],
+ "pstore": [
+  [
+   "pstore",
+   null
+  ]
+ ],
+ "GFS2": [
+  [
+   "gfs2",
+   null
+  ],
+  [
+   "global file system",
+   null
+  ]
+ ],
+ "FAT32": [
+  [
+   "fat32",
+   null
+  ],
+  [
+   "vfat",
+   null
+  ],
+  [
+   "fat",
+   "filesystem"
+  ]
+ ],
+ "Next3": [
+  [
+   "next3",
+   "ext3"
+  ]
+ ],
+ "OS-9 RBF": [
+  [
+   "rbf",
+   "os-9"
+  ]
+ ],
+ "zonefs": [
+  [
+   "zonefs",
+   null
+  ]
+ ],
+ "NSS": [
+  [
+   "nss",
+   "novell"
+  ],
+  [
+   "novell storage services",
+   null
+  ]
+ ],
+ "tmpfs": [
+  [
+   "tmpfs",
+   null
+  ]
+ ],
+ "resctrl": [
+  [
+   "resctrl",
+   null
+  ]
+ ],
+ "HFS+": [
+  [
+   "hfs+",
+   null
+  ],
+  [
+   "hfsplus",
+   null
+  ],
+  [
+   "hfs plus",
+   null
+  ]
+ ],
+ "FAT16": [
+  [
+   "fat16",
+   null
+  ]
+ ],
+ "ext4": [
+  [
+   "ext4",
+   null
+  ]
+ ],
+ "devpts": [
+  [
+   "devpts",
+   null
+  ]
+ ],
+ "XFS": [
+  [
+   "xfs",
+   "filesystem"
+  ],
+  [
+   "xfs",
+   "ext4"
+  ]
+ ],
+ "hostfs": [
+  [
+   "hostfs",
+   null
+  ]
+ ],
+ "SFS": [
+  [
+   "self-certifying file system",
+   null
+  ],
+  [
+   "sfs",
+   "filesystem"
+  ]
+ ],
+ "JFFS2": [
+  [
+   "jffs2",
+   null
+  ]
+ ],
+ "Fusion-io NVMFS": [
+  [
+   "nvmfs",
+   null
+  ]
+ ],
+ "sharefs": [
+  [
+   "sharefs",
+   null
+  ]
+ ],
+ "NILFS2": [
+  [
+   "nilfs2",
+   null
+  ],
+  [
+   "nilfs",
+   null
+  ]
+ ],
+ "HPFS": [
+  [
+   "hpfs",
+   null
+  ]
+ ],
+ "tapefs": [
+  [
+   "tapefs",
+   null
+  ]
+ ],
+ "doorfs": [
+  [
+   "doorfs",
+   null
+  ]
+ ],
+ "Minix FS": [
+  [
+   "minix",
+   "filesystem"
+  ],
+  [
+   "minix file system",
+   null
+  ]
+ ],
+ "dlmfs": [
+  [
+   "dlmfs",
+   null
+  ]
+ ],
+ "HFS": [
+  [
+   "hfs",
+   "apple"
+  ],
+  [
+   "hierarchical file system",
+   null
+  ]
+ ],
+ "JFFS": [
+  [
+   "jffs",
+   null
+  ],
+  [
+   "jffs2",
+   null
+  ]
+ ],
+ "Reliance": [
+  [
+   "reliance",
+   "datalight"
+  ],
+  [
+   "reliance edge",
+   null
+  ],
+  [
+   "reliance",
+   "filesystem"
+  ]
+ ],
+ "Rubberhose": [
+  [
+   "rubberhose",
+   null
+  ],
+  [
+   "rubberhose",
+   "deniable"
+  ],
+  [
+   "rubberhose",
+   "filesystem"
+  ]
+ ],
+ "MultiVersion File System": [
+  [
+   "multiversion file system",
+   null
+  ],
+  [
+   "mvfs",
+   "clearcase"
+  ],
+  [
+   "rational multiversion file system",
+   null
+  ]
+ ],
+ "CHFS": [
+  [
+   "chfs",
+   "flash"
+  ],
+  [
+   "chfs",
+   "filesystem"
+  ]
+ ],
+ "Tux3": [
+  [
+   "tux3",
+   null
+  ],
+  [
+   "tux3",
+   "filesystem"
+  ]
+ ],
+ "FATX": [
+  [
+   "fatx",
+   null
+  ],
+  [
+   "fatx",
+   "xbox"
+  ]
+ ],
+ "Live File System": [
+  [
+   "live file system",
+   null
+  ],
+  [
+   "lfs",
+   "udf"
+  ]
+ ],
+ "CP/M file system": [
+  [
+   "cp/m file system",
+   null
+  ],
+  [
+   "cp/m filesystem",
+   null
+  ],
+  [
+   "cp/m",
+   "filesystem"
+  ]
+ ],
+ "YAFFS": [
+  [
+   "yaffs",
+   null
+  ],
+  [
+   "yaffs2",
+   null
+  ]
+ ],
+ "TiVo Media File System": [
+  [
+   "tivo media file system",
+   null
+  ],
+  [
+   "mfs",
+   "tivo"
+  ]
+ ],
+ "PFS": [
+  [
+   "pfs",
+   "amiga"
+  ],
+  [
+   "pfs",
+   "filesystem"
+  ],
+  [
+   "professional file system",
+   null
+  ]
+ ],
+ "AtheOS File System": [
+  [
+   "atheos file system",
+   null
+  ],
+  [
+   "athefs",
+   null
+  ],
+  [
+   "afs",
+   "atheos"
+  ]
+ ],
+ "UMSDOS": [
+  [
+   "umsdos",
+   null
+  ],
+  [
+   "umsdos",
+   "linux"
+  ]
+ ],
+ "OCFS": [
+  [
+   "ocfs",
+   null
+  ],
+  [
+   "ocfs2",
+   null
+  ],
+  [
+   "ocfs",
+   "oracle"
+  ]
+ ],
+ "EXOFS": [
+  [
+   "exofs",
+   null
+  ],
+  [
+   "exofs",
+   "osd"
+  ]
+ ],
+ "WinFS": [
+  [
+   "winfs",
+   null
+  ],
+  [
+   "winfs",
+   "microsoft"
+  ]
+ ],
+ "SkyFS": [
+  [
+   "skyfs",
+   null
+  ],
+  [
+   "skyfs",
+   "skyline"
+  ]
+ ],
+ "FLEX file system": [
+  [
+   "flex file system",
+   null
+  ],
+  [
+   "flex machine file system",
+   null
+  ]
+ ],
+ "Soup": [],
+ "Logic File System": [
+  [
+   "logic file system",
+   null
+  ],
+  [
+   "lisfs",
+   null
+  ]
+ ],
+ "Non-Volatile File System": [
+  [
+   "nvfs",
+   "flash"
+  ],
+  [
+   "non-volatile file system",
+   null
+  ],
+  [
+   "nvfs",
+   "filesystem"
+  ]
+ ],
+ "JFS2": [
+  [
+   "jfs2",
+   null
+  ],
+  [
+   "jfs2",
+   "aix"
+  ],
+  [
+   "journaled file system 2",
+   null
+  ]
+ ],
+ "StegFS": [
+  [
+   "stegfs",
+   null
+  ],
+  [
+   "steganographic file system",
+   null
+  ]
+ ],
+ "VxFS": [
+  [
+   "vxfs",
+   null
+  ],
+  [
+   "veritas file system",
+   null
+  ],
+  [
+   "vxfs",
+   "veritas"
+  ]
+ ],
+ "AdvFS": [
+  [
+   "advfs",
+   null
+  ],
+  [
+   "advanced file system",
+   "tru64"
+  ]
+ ],
+ "TrueFFS": [
+  [
+   "trueffs",
+   null
+  ],
+  [
+   "trueffs",
+   "flash"
+  ]
+ ],
+ "Reiser4": [
+  [
+   "reiser4",
+   null
+  ],
+  [
+   "reiser4",
+   "filesystem"
+  ]
+ ],
+ "Nasan": [],
+ "UVFAT": [
+  [
+   "uvfat",
+   null
+  ],
+  [
+   "uvfat",
+   "linux"
+  ]
+ ],
+ "Smart File System": [
+  [
+   "smart file system",
+   null
+  ],
+  [
+   "sfs",
+   "amiga"
+  ],
+  [
+   "smartfilesystem",
+   null
+  ]
+ ],
+ "Files-11": [
+  [
+   "files-11",
+   null
+  ],
+  [
+   "files-11",
+   "vms"
+  ],
+  [
+   "ods-5",
+   "vms"
+  ]
+ ],
+ "Log-structured File System (BSD)": [
+  [
+   "lfs",
+   "bsd"
+  ],
+  [
+   "lfs",
+   "netbsd"
+  ],
+  [
+   "log-structured file system",
+   "bsd"
+  ]
+ ],
+ "LogFS": [
+  [
+   "logfs",
+   null
+  ],
+  [
+   "logfs",
+   "flash"
+  ]
+ ],
+ "NOVA": [
+  [
+   "nova",
+   "nvm"
+  ],
+  [
+   "nova",
+   "filesystem"
+  ],
+  [
+   "nova",
+   "nvmm"
+  ]
+ ],
+ "NetWare File System": [
+  [
+   "netware file system",
+   null
+  ],
+  [
+   "nss",
+   "netware"
+  ],
+  [
+   "nwfs",
+   "netware"
+  ]
+ ],
+ "ext3cow": [
+  [
+   "ext3cow",
+   null
+  ],
+  [
+   "ext3cow",
+   "snapshot"
+  ]
+ ],
+ "QFS": [
+  [
+   "qfs",
+   "sun"
+  ],
+  [
+   "qfs",
+   "solaris"
+  ],
+  [
+   "qfs",
+   "samfs"
+  ]
+ ],
+ "Reliance Nitro": [
+  [
+   "reliance nitro",
+   null
+  ],
+  [
+   "reliance nitro",
+   "datalight"
+  ]
+ ],
+ "Veritas Cluster File System": [
+  [
+   "veritas cluster file system",
+   null
+  ],
+  [
+   "cfs",
+   "veritas"
+  ],
+  [
+   "cfs",
+   "vxfs"
+  ]
+ ],
+ "Oracle ACFS": [
+  [
+   "acfs",
+   "oracle"
+  ],
+  [
+   "oracle acfs",
+   null
+  ],
+  [
+   "asm cluster file system",
+   null
+  ]
+ ],
+ "Xsan": [
+  [
+   "xsan",
+   null
+  ],
+  [
+   "xsan",
+   "apple"
+  ]
+ ],
+ "High Throughput File System": [
+  [
+   "high throughput file system",
+   null
+  ],
+  [
+   "htfs",
+   null
+  ],
+  [
+   "htfs",
+   "sco"
+  ]
+ ]
+}

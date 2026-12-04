@@ -1,0 +1,646 @@
+{
+ "MongoEngine": [
+  [
+   "mongoengine",
+   null
+  ]
+ ],
+ "LINQ to SQL": [
+  [
+   "linq to sql",
+   null
+  ],
+  [
+   "linq2sql",
+   null
+  ]
+ ],
+ "OpenJPA": [
+  [
+   "openjpa",
+   null
+  ],
+  [
+   "apache openjpa",
+   null
+  ]
+ ],
+ "GORM": [
+  [
+   "gorm",
+   null
+  ]
+ ],
+ "Hibernate": [
+  [
+   "hibernate",
+   "orm"
+  ],
+  [
+   "hibernate",
+   "jpa"
+  ],
+  [
+   "hibernate",
+   "java"
+  ]
+ ],
+ "Dapper": [
+  [
+   "dapper",
+   "orm"
+  ],
+  [
+   "dapper",
+   "sql"
+  ],
+  [
+   "dapper.net",
+   null
+  ]
+ ],
+ "DataMapper": [
+  [
+   "datamapper",
+   "ruby"
+  ],
+  [
+   "datamapper",
+   "orm"
+  ]
+ ],
+ "GreenDAO": [
+  [
+   "greendao",
+   null
+  ]
+ ],
+ "Room": [
+  [
+   "room",
+   "android"
+  ],
+  [
+   "room",
+   "sqlite"
+  ],
+  [
+   "room persistence library",
+   null
+  ]
+ ],
+ "SQLObject": [
+  [
+   "sqlobject",
+   null
+  ]
+ ],
+ "OrmLite": [
+  [
+   "ormlite",
+   null
+  ],
+  [
+   "servicestack ormlite",
+   null
+  ]
+ ],
+ "rbatis": [
+  [
+   "rbatis",
+   null
+  ]
+ ],
+ "Propel": [
+  [
+   "propel",
+   "orm"
+  ],
+  [
+   "propel",
+   "php"
+  ]
+ ],
+ "Eloquent": [
+  [
+   "eloquent",
+   "laravel"
+  ],
+  [
+   "laravel eloquent",
+   null
+  ],
+  [
+   "eloquent orm",
+   null
+  ]
+ ],
+ "Bun": [
+  [
+   "uptrace bun",
+   null
+  ],
+  [
+   "bun",
+   "orm"
+  ],
+  [
+   "bun",
+   "golang"
+  ]
+ ],
+ "Morphia": [
+  [
+   "morphia",
+   "mongodb"
+  ],
+  [
+   "morphia",
+   "java"
+  ],
+  [
+   "morphia",
+   "orm"
+  ]
+ ],
+ "Java Data Objects": [
+  [
+   "java data objects",
+   null
+  ],
+  [
+   "jdo",
+   "java"
+  ],
+  [
+   "jdo",
+   "persistence"
+  ]
+ ],
+ "Tortoise ORM": [
+  [
+   "tortoise orm",
+   null
+  ],
+  [
+   "tortoise-orm",
+   null
+  ]
+ ],
+ "Waterline": [
+  [
+   "waterline",
+   "sails"
+  ],
+  [
+   "sails waterline",
+   null
+  ],
+  [
+   "waterline",
+   "orm"
+  ]
+ ],
+ "Peewee": [
+  [
+   "peewee",
+   "orm"
+  ]
+ ],
+ "Ormar": [
+  [
+   "ormar",
+   "python"
+  ],
+  [
+   "ormar",
+   "fastapi"
+  ]
+ ],
+ "Django ORM": [
+  [
+   "django orm",
+   null
+  ],
+  [
+   "django",
+   "orm"
+  ]
+ ],
+ "SQLAlchemy": [
+  [
+   "sqlalchemy",
+   null
+  ]
+ ],
+ "EclipseLink": [
+  [
+   "eclipselink",
+   null
+  ]
+ ],
+ "Doctrine": [
+  [
+   "doctrine",
+   "orm"
+  ],
+  [
+   "doctrine",
+   "php"
+  ],
+  [
+   "doctrine",
+   "symfony"
+  ]
+ ],
+ "Ebean": [
+  [
+   "ebean",
+   "orm"
+  ],
+  [
+   "ebean",
+   "java"
+  ],
+  [
+   "ebean",
+   null
+  ]
+ ],
+ "Ecto": [
+  [
+   "ecto",
+   "elixir"
+  ],
+  [
+   "ecto",
+   "phoenix"
+  ],
+  [
+   "ecto",
+   "changeset"
+  ]
+ ],
+ "Ming": [
+  [
+   "ming",
+   "mongodb"
+  ],
+  [
+   "ming",
+   "orm"
+  ]
+ ],
+ "Core Data": [
+  [
+   "core data",
+   "ios"
+  ],
+  [
+   "core data",
+   "apple"
+  ],
+  [
+   "core data",
+   "swift"
+  ]
+ ],
+ "Realm": [
+  [
+   "realm",
+   "database"
+  ],
+  [
+   "realm",
+   "mobile"
+  ],
+  [
+   "realm",
+   "swift"
+  ]
+ ],
+ "Diesel": [
+  [
+   "diesel",
+   "rust"
+  ],
+  [
+   "diesel",
+   "orm"
+  ]
+ ],
+ "LLBLGen Pro": [
+  [
+   "llblgen pro",
+   null
+  ],
+  [
+   "llblgen",
+   null
+  ]
+ ],
+ "DataNucleus": [
+  [
+   "datanucleus",
+   null
+  ]
+ ],
+ "TopLink": [
+  [
+   "toplink",
+   null
+  ],
+  [
+   "oracle toplink",
+   null
+  ]
+ ],
+ "SeaORM": [
+  [
+   "sea-orm",
+   null
+  ],
+  [
+   "seaorm",
+   null
+  ]
+ ],
+ "Lucid": [
+  [
+   "adonisjs lucid",
+   null
+  ],
+  [
+   "lucid",
+   "adonisjs"
+  ],
+  [
+   "lucid",
+   "orm"
+  ]
+ ],
+ "Mongoid": [
+  [
+   "mongoid",
+   null
+  ]
+ ],
+ "NHibernate": [
+  [
+   "nhibernate",
+   null
+  ]
+ ],
+ "Persistent": [
+  [
+   "persistent",
+   "yesod"
+  ],
+  [
+   "persistent",
+   "haskell"
+  ],
+  [
+   "persistent",
+   "esqueleto"
+  ]
+ ],
+ "ObjectBox": [
+  [
+   "objectbox",
+   null
+  ]
+ ],
+ "MikroORM": [
+  [
+   "mikro-orm",
+   null
+  ],
+  [
+   "mikroorm",
+   null
+  ]
+ ],
+ "PynamoDB": [
+  [
+   "pynamodb",
+   null
+  ]
+ ],
+ "Sequelize": [
+  [
+   "sequelize",
+   null
+  ]
+ ],
+ "Squeal": [
+  [
+   "squeal",
+   "sql"
+  ],
+  [
+   "squeal",
+   "postgres"
+  ],
+  [
+   "squeal",
+   "typescript"
+  ]
+ ],
+ "Cayenne": [
+  [
+   "apache cayenne",
+   null
+  ],
+  [
+   "cayenne",
+   "orm"
+  ],
+  [
+   "cayenne",
+   "java"
+  ]
+ ],
+ "Castle ActiveRecord": [
+  [
+   "castle activerecord",
+   null
+  ],
+  [
+   "castle active record",
+   null
+  ]
+ ],
+ "ActiveRecord": [
+  [
+   "activerecord",
+   null
+  ],
+  [
+   "active record",
+   "rails"
+  ],
+  [
+   "active record",
+   "orm"
+  ]
+ ],
+ "Pony ORM": [
+  [
+   "pony orm",
+   null
+  ],
+  [
+   "ponyorm",
+   null
+  ]
+ ],
+ "Ent": [
+  [
+   "entgo",
+   null
+  ],
+  [
+   "ent",
+   "golang"
+  ],
+  [
+   "ent",
+   "orm"
+  ]
+ ],
+ "Objectify": [
+  [
+   "objectify",
+   "datastore"
+  ],
+  [
+   "objectify",
+   "appengine"
+  ],
+  [
+   "objectify",
+   "gae"
+  ]
+ ],
+ "Beego ORM": [
+  [
+   "beego orm",
+   null
+  ],
+  [
+   "beego",
+   "orm"
+  ]
+ ],
+ "Prisma": [
+  [
+   "prisma",
+   "orm"
+  ],
+  [
+   "prisma client",
+   null
+  ],
+  [
+   "prisma",
+   "typescript"
+  ]
+ ],
+ "Mongoose": [
+  [
+   "mongoose",
+   "mongodb"
+  ],
+  [
+   "mongoose",
+   "schema"
+  ],
+  [
+   "mongoose odm",
+   null
+  ]
+ ],
+ "Entity Framework": [
+  [
+   "entity framework",
+   null
+  ],
+  [
+   "ef core",
+   null
+  ],
+  [
+   "entity framework core",
+   null
+  ]
+ ],
+ "Storm": [
+  [
+   "storm",
+   "orm"
+  ],
+  [
+   "storm",
+   "python"
+  ]
+ ],
+ "TypeORM": [
+  [
+   "typeorm",
+   null
+  ]
+ ],
+ "Bookshelf.js": [
+  [
+   "bookshelf.js",
+   null
+  ],
+  [
+   "bookshelf",
+   "knex"
+  ]
+ ],
+ "go-pg": [
+  [
+   "go-pg",
+   null
+  ]
+ ],
+ "XORM": [
+  [
+   "xorm",
+   null
+  ]
+ ],
+ "Odoo ORM": [
+  [
+   "odoo orm",
+   null
+  ],
+  [
+   "odoo",
+   "orm"
+  ]
+ ],
+ "Objection.js": [
+  [
+   "objection.js",
+   null
+  ],
+  [
+   "objectionjs",
+   null
+  ]
+ ],
+ "Yii ActiveRecord": [
+  [
+   "yii activerecord",
+   null
+  ],
+  [
+   "yii active record",
+   null
+  ]
+ ]
+}

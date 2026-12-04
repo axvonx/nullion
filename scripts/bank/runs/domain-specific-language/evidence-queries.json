@@ -1,0 +1,2960 @@
+{
+ "HTML": [
+  [
+   "html",
+   null
+  ],
+  [
+   "html5",
+   null
+  ],
+  [
+   "xhtml",
+   null
+  ]
+ ],
+ "HCL": [
+  [
+   "terraform",
+   null
+  ],
+  [
+   "hcl",
+   "hashicorp"
+  ],
+  [
+   "hashicorp configuration language",
+   null
+  ]
+ ],
+ "Augmented Backus-Naur Form": [
+  [
+   "abnf",
+   null
+  ],
+  [
+   "augmented backus-naur form",
+   null
+  ]
+ ],
+ "Nix": [
+  [
+   "nix",
+   "nixos"
+  ],
+  [
+   "nix language",
+   null
+  ],
+  [
+   "nix expression language",
+   null
+  ]
+ ],
+ "XProc": [
+  [
+   "xproc",
+   null
+  ]
+ ],
+ "Common Algebraic Specification Language": [
+  [
+   "casl",
+   "algebraic"
+  ],
+  [
+   "common algebraic specification language",
+   null
+  ]
+ ],
+ "jq": [
+  [
+   "jq filter",
+   null
+  ],
+  [
+   "jq command",
+   null
+  ],
+  [
+   "jq expression",
+   null
+  ],
+  [
+   "using jq",
+   null
+  ]
+ ],
+ "XSLT": [
+  [
+   "xslt",
+   null
+  ],
+  [
+   "xsl transformations",
+   null
+  ]
+ ],
+ "CSS": [
+  [
+   "css",
+   "dsl"
+  ],
+  [
+   "css3",
+   null
+  ],
+  [
+   "cascading style sheets",
+   null
+  ]
+ ],
+ "Standard Generalized Markup Language": [
+  [
+   "sgml",
+   null
+  ],
+  [
+   "standard generalized markup language",
+   null
+  ]
+ ],
+ "DocBook": [
+  [
+   "docbook",
+   null
+  ]
+ ],
+ "Lex": [
+  [
+   "lex",
+   "yacc"
+  ],
+  [
+   "lex",
+   "lexer"
+  ]
+ ],
+ "Rego": [
+  [
+   "rego",
+   "opa"
+  ],
+  [
+   "rego",
+   "policy"
+  ]
+ ],
+ "GLSL": [
+  [
+   "glsl",
+   null
+  ],
+  [
+   "opengl shading language",
+   null
+  ]
+ ],
+ "Datalog": [
+  [
+   "datalog",
+   null
+  ]
+ ],
+ "WinBatch": [
+  [
+   "winbatch",
+   null
+  ]
+ ],
+ "Linden Scripting Language": [
+  [
+   "linden scripting language",
+   null
+  ],
+  [
+   "lsl",
+   "second"
+  ]
+ ],
+ "MediaWiki": [
+  [
+   "mediawiki",
+   null
+  ],
+  [
+   "wikitext",
+   null
+  ],
+  [
+   "mediawiki markup",
+   null
+  ]
+ ],
+ "Graph Query Language": [
+  [
+   "graph query language",
+   null
+  ],
+  [
+   "gql",
+   "graph"
+  ]
+ ],
+ "SystemC": [
+  [
+   "systemc",
+   null
+  ]
+ ],
+ "Stata": [
+  [
+   "stata",
+   null
+  ]
+ ],
+ "Stan": [
+  [
+   "stan",
+   "bayesian"
+  ],
+  [
+   "stan",
+   "mcmc"
+  ]
+ ],
+ "XQuery": [
+  [
+   "xquery",
+   null
+  ]
+ ],
+ "Halide": [
+  [
+   "halide",
+   "image"
+  ],
+  [
+   "halide",
+   "schedule"
+  ]
+ ],
+ "GDScript": [
+  [
+   "gdscript",
+   null
+  ]
+ ],
+ "SystemVerilog": [
+  [
+   "systemverilog",
+   null
+  ]
+ ],
+ "JSONPath": [
+  [
+   "jsonpath",
+   null
+  ]
+ ],
+ "YARA": [
+  [
+   "yara",
+   "malware"
+  ],
+  [
+   "yara rules",
+   null
+  ]
+ ],
+ "Robot Framework": [
+  [
+   "robot framework",
+   null
+  ]
+ ],
+ "CMake": [
+  [
+   "cmake",
+   null
+  ]
+ ],
+ "GraphQL": [
+  [
+   "graphql",
+   null
+  ]
+ ],
+ "Vyper": [
+  [
+   "vyper",
+   "ethereum"
+  ],
+  [
+   "vyper",
+   "smart"
+  ]
+ ],
+ "Ansible": [
+  [
+   "ansible",
+   null
+  ],
+  [
+   "ansible playbook",
+   null
+  ]
+ ],
+ "MVEL": [
+  [
+   "mvel",
+   null
+  ]
+ ],
+ "G-code": [
+  [
+   "g-code",
+   null
+  ],
+  [
+   "gcode",
+   null
+  ],
+  [
+   "rs-274",
+   null
+  ]
+ ],
+ "Kusto Query Language": [
+  [
+   "kusto query language",
+   null
+  ],
+  [
+   "kusto",
+   null
+  ],
+  [
+   "kql",
+   "kusto"
+  ]
+ ],
+ "PARI/GP": [
+  [
+   "pari/gp",
+   null
+  ],
+  [
+   "gp/pari",
+   null
+  ]
+ ],
+ "Query by Example": [
+  [
+   "query by example",
+   null
+  ],
+  [
+   "qbe",
+   "query"
+  ]
+ ],
+ "Chisel": [
+  [
+   "chisel",
+   "hdl"
+  ],
+  [
+   "chisel",
+   "scala"
+  ]
+ ],
+ "LilyPond": [
+  [
+   "lilypond",
+   null
+  ]
+ ],
+ "Org mode": [
+  [
+   "org-mode",
+   null
+  ],
+  [
+   "org mode",
+   "emacs"
+  ]
+ ],
+ "Lustre": [
+  [
+   "lustre",
+   "synchronous"
+  ],
+  [
+   "lustre",
+   "dataflow"
+  ]
+ ],
+ "Gremlin": [
+  [
+   "gremlin",
+   "graph"
+  ],
+  [
+   "gremlin",
+   "tinkerpop"
+  ]
+ ],
+ "Advanced Continuous Simulation Language": [
+  [
+   "acsl",
+   "simulation"
+  ],
+  [
+   "advanced continuous simulation language",
+   null
+  ]
+ ],
+ "AWK": [
+  [
+   "awk",
+   "dsl"
+  ],
+  [
+   "gawk",
+   "dsl"
+  ]
+ ],
+ "EViews": [
+  [
+   "eviews",
+   null
+  ]
+ ],
+ "TOSCA": [
+  [
+   "tosca",
+   "cloud"
+  ],
+  [
+   "topology and orchestration specification for cloud applications",
+   null
+  ]
+ ],
+ "Jsonnet": [
+  [
+   "jsonnet",
+   null
+  ]
+ ],
+ "IMacros": [
+  [
+   "imacros",
+   null
+  ]
+ ],
+ "SQL": [
+  [
+   "sql",
+   "dsl"
+  ],
+  [
+   "mysql",
+   null
+  ],
+  [
+   "postgresql",
+   null
+  ]
+ ],
+ "LINQ": [
+  [
+   "linq",
+   null
+  ],
+  [
+   "language integrated query",
+   null
+  ]
+ ],
+ "NSIS": [
+  [
+   "nsis",
+   null
+  ]
+ ],
+ "PDDL": [
+  [
+   "pddl",
+   null
+  ],
+  [
+   "planning domain definition language",
+   null
+  ]
+ ],
+ "SAS language": [
+  [
+   "sas",
+   "proc"
+  ],
+  [
+   "sas language",
+   null
+  ]
+ ],
+ "Nyquist": [
+  [
+   "nyquist",
+   "audacity"
+  ],
+  [
+   "nyquist",
+   "xlisp"
+  ]
+ ],
+ "Modelica": [
+  [
+   "modelica",
+   null
+  ]
+ ],
+ "Cypher": [
+  [
+   "cypher",
+   "neo4j"
+  ],
+  [
+   "cypher",
+   "graph"
+  ]
+ ],
+ "VHDL": [
+  [
+   "vhdl",
+   null
+  ],
+  [
+   "vhdl-ams",
+   null
+  ]
+ ],
+ "AppleScript": [
+  [
+   "applescript",
+   null
+  ]
+ ],
+ "Pig Latin": [
+  [
+   "pig latin",
+   "hadoop"
+  ],
+  [
+   "apache pig",
+   null
+  ]
+ ],
+ "ColdFusion Markup Language": [
+  [
+   "cfml",
+   null
+  ],
+  [
+   "coldfusion markup language",
+   null
+  ],
+  [
+   "cfscript",
+   null
+  ]
+ ],
+ "Markdown": [
+  [
+   "markdown",
+   "dsl"
+  ],
+  [
+   "commonmark",
+   null
+  ],
+  [
+   "github flavored markdown",
+   null
+  ]
+ ],
+ "AMPL": [
+  [
+   "ampl",
+   "optimization"
+  ],
+  [
+   "ampl",
+   "solver"
+  ],
+  [
+   "a mathematical programming language",
+   null
+  ]
+ ],
+ "LaTeX": [
+  [
+   "latex",
+   "dsl"
+  ]
+ ],
+ "OpenSCAD": [
+  [
+   "openscad",
+   null
+  ]
+ ],
+ "SPICE": [
+  [
+   "spice",
+   "circuit"
+  ],
+  [
+   "spice",
+   "simulation"
+  ],
+  [
+   "simulation program with integrated circuit emphasis",
+   null
+  ]
+ ],
+ "NetLogo": [
+  [
+   "netlogo",
+   null
+  ]
+ ],
+ "HLSL": [
+  [
+   "hlsl",
+   null
+  ],
+  [
+   "high level shading language",
+   null
+  ]
+ ],
+ "TLA+": [
+  [
+   "tla+",
+   null
+  ],
+  [
+   "tla",
+   "tlc"
+  ]
+ ],
+ "Z notation": [
+  [
+   "z notation",
+   null
+  ]
+ ],
+ "Pkl": [
+  [
+   "pkl",
+   "apple"
+  ],
+  [
+   "pkl",
+   "configuration"
+  ]
+ ],
+ "OGNL": [
+  [
+   "ognl",
+   null
+  ],
+  [
+   "object-graph navigation language",
+   null
+  ]
+ ],
+ "Texinfo": [
+  [
+   "texinfo",
+   null
+  ]
+ ],
+ "DTrace": [
+  [
+   "dtrace",
+   null
+  ]
+ ],
+ "WGSL": [
+  [
+   "wgsl",
+   null
+  ]
+ ],
+ "Jakarta Persistence Query Language": [
+  [
+   "jpql",
+   null
+  ],
+  [
+   "ejb ql",
+   null
+  ],
+  [
+   "jakarta persistence query language",
+   null
+  ]
+ ],
+ "SPARQL": [
+  [
+   "sparql",
+   null
+  ],
+  [
+   "geosparql",
+   null
+  ]
+ ],
+ "MuPAD": [
+  [
+   "mupad",
+   null
+  ]
+ ],
+ "Karel": [
+  [
+   "karel",
+   "robot"
+  ],
+  [
+   "karel",
+   "programming"
+  ]
+ ],
+ "CodeQL": [
+  [
+   "codeql",
+   null
+  ]
+ ],
+ "Solidity": [
+  [
+   "solidity",
+   "contract"
+  ],
+  [
+   "solidity",
+   "ethereum"
+  ]
+ ],
+ "sed": [
+  [
+   "sed script",
+   null
+  ],
+  [
+   "sed",
+   "awk"
+  ]
+ ],
+ "Tcl": [
+  [
+   "tcl",
+   "dsl"
+  ],
+  [
+   "tool command language",
+   null
+  ]
+ ],
+ "Device Tree Source": [
+  [
+   "devicetree",
+   null
+  ],
+  [
+   "device tree",
+   "dts"
+  ],
+  [
+   "device tree source",
+   null
+  ]
+ ],
+ "PostScript": [
+  [
+   "postscript",
+   "dsl"
+  ]
+ ],
+ "PlantUML": [
+  [
+   "plantuml",
+   null
+  ]
+ ],
+ "Mermaid": [
+  [
+   "mermaid",
+   "diagram"
+  ],
+  [
+   "mermaid diagrams",
+   null
+  ]
+ ],
+ "Business Process Model and Notation": [
+  [
+   "bpmn",
+   null
+  ],
+  [
+   "business process model and notation",
+   null
+  ]
+ ],
+ "Praat": [
+  [
+   "praat",
+   null
+  ]
+ ],
+ "Csound": [
+  [
+   "csound",
+   null
+  ]
+ ],
+ "Ragel": [
+  [
+   "ragel",
+   null
+  ]
+ ],
+ "Gherkin": [
+  [
+   "gherkin",
+   "cucumber"
+  ],
+  [
+   "gherkin",
+   "scenario"
+  ]
+ ],
+ "Promela": [
+  [
+   "promela",
+   null
+  ]
+ ],
+ "Lua": [
+  [
+   "lua",
+   "dsl"
+  ]
+ ],
+ "AsciiDoc": [
+  [
+   "asciidoc",
+   null
+  ]
+ ],
+ "ANTLR": [
+  [
+   "antlr",
+   null
+  ],
+  [
+   "antlr4",
+   null
+  ]
+ ],
+ "Abaqus": [
+  [
+   "abaqus",
+   null
+  ]
+ ],
+ "XPath": [
+  [
+   "xpath",
+   null
+  ],
+  [
+   "xpath 2.0",
+   null
+  ],
+  [
+   "xml path language",
+   null
+  ]
+ ],
+ "MiniZinc": [
+  [
+   "minizinc",
+   null
+  ]
+ ],
+ "Verilog": [
+  [
+   "verilog",
+   null
+  ],
+  [
+   "verilog-a",
+   null
+  ],
+  [
+   "verilog-ams",
+   null
+  ]
+ ],
+ "Yacc": [
+  [
+   "yacc",
+   null
+  ]
+ ],
+ "Wolfram Language": [
+  [
+   "wolfram language",
+   null
+  ],
+  [
+   "mathematica",
+   null
+  ]
+ ],
+ "PromQL": [
+  [
+   "promql",
+   null
+  ]
+ ],
+ "Ninja": [
+  [
+   "ninja",
+   "build"
+  ],
+  [
+   "ninja",
+   "cmake"
+  ]
+ ],
+ "regular expressions": [
+  [
+   "regex",
+   null
+  ],
+  [
+   "regular expression",
+   null
+  ],
+  [
+   "regexp",
+   null
+  ]
+ ],
+ "Make": [
+  [
+   "makefile",
+   null
+  ],
+  [
+   "gnu make",
+   null
+  ],
+  [
+   "makefiles",
+   null
+  ]
+ ],
+ "Gnuplot": [
+  [
+   "gnuplot",
+   null
+  ]
+ ],
+ "PRQL": [
+  [
+   "prql",
+   null
+  ]
+ ],
+ "Blueprint": [
+  [
+   "blueprint",
+   "gtk"
+  ],
+  [
+   "blueprint-compiler",
+   null
+  ]
+ ],
+ "Expect": [
+  [
+   "expect",
+   "tcl"
+  ]
+ ],
+ "reStructuredText": [
+  [
+   "restructuredtext",
+   null
+  ],
+  [
+   "rst",
+   "sphinx"
+  ]
+ ],
+ "POV-Ray": [
+  [
+   "pov-ray",
+   null
+  ],
+  [
+   "povray",
+   null
+  ]
+ ],
+ "JSX": [
+  [
+   "jsx",
+   "dsl"
+  ]
+ ],
+ "Puppet": [
+  [
+   "puppet",
+   "manifest"
+  ],
+  [
+   "puppet manifests",
+   null
+  ],
+  [
+   "puppet dsl",
+   null
+  ]
+ ],
+ "Stateflow": [
+  [
+   "stateflow",
+   null
+  ]
+ ],
+ "NGINX configuration": [
+  [
+   "nginx config",
+   null
+  ],
+  [
+   "nginx configuration",
+   null
+  ],
+  [
+   "nginx.conf",
+   null
+  ]
+ ],
+ "BitBake": [
+  [
+   "bitbake",
+   null
+  ]
+ ],
+ "troff": [
+  [
+   "troff",
+   null
+  ],
+  [
+   "groff",
+   "dsl"
+  ],
+  [
+   "nroff",
+   null
+  ]
+ ],
+ "JMESPath": [
+  [
+   "jmespath",
+   null
+  ]
+ ],
+ "bpftrace": [
+  [
+   "bpftrace",
+   null
+  ]
+ ],
+ "sisu": [
+  [
+   "sisu",
+   "markup"
+  ]
+ ],
+ "ConTeXt": [
+  [
+   "context",
+   "tex"
+  ]
+ ],
+ "QML": [
+  [
+   "qml",
+   "language"
+  ],
+  [
+   "qt modeling language",
+   null
+  ]
+ ],
+ "RenderMan Interface Bytestream": [
+  [
+   "renderman interface bytestream",
+   null
+  ],
+  [
+   "rib",
+   "renderman"
+  ]
+ ],
+ "Inform": [
+  [
+   "inform 7",
+   null
+  ],
+  [
+   "inform",
+   "adventure"
+  ]
+ ],
+ "HTSQL": [
+  [
+   "htsql",
+   null
+  ]
+ ],
+ "DATR": [
+  [
+   "datr",
+   null
+  ]
+ ],
+ "CUE": [
+  [
+   "cue",
+   "configuration"
+  ]
+ ],
+ "ABC notation": [
+  [
+   "abc notation",
+   null
+  ]
+ ],
+ "Perfect Developer": [
+  [
+   "perfect developer",
+   null
+  ]
+ ],
+ "SMV": [
+  [
+   "symbolic model verifier",
+   null
+  ],
+  [
+   "smv",
+   "model"
+  ]
+ ],
+ "Common Expression Language": [
+  [
+   "common expression language",
+   null
+  ],
+  [
+   "cel",
+   "expression"
+  ]
+ ],
+ "Net.Data": [
+  [
+   "net.data",
+   "ibm"
+  ]
+ ],
+ "MetaPost": [
+  [
+   "metapost",
+   null
+  ]
+ ],
+ "Alloy": [
+  [
+   "alloy",
+   "specification"
+  ],
+  [
+   "alloy analyzer",
+   null
+  ]
+ ],
+ "TableGen": [
+  [
+   "tablegen",
+   null
+  ]
+ ],
+ "Enterprise Control Language": [
+  [
+   "enterprise control language",
+   null
+  ],
+  [
+   "ecl",
+   "hpcc"
+  ]
+ ],
+ "PlusCal": [
+  [
+   "pluscal",
+   null
+  ]
+ ],
+ "Sawzall": [
+  [
+   "sawzall",
+   null
+  ]
+ ],
+ "Kyma": [
+  [
+   "kyma",
+   "sound"
+  ]
+ ],
+ "Natural": [
+  [
+   "natural",
+   "adabas"
+  ]
+ ],
+ "Macaulay2": [
+  [
+   "macaulay2",
+   null
+  ]
+ ],
+ "Boundary Scan Description Language": [
+  [
+   "bsdl",
+   null
+  ],
+  [
+   "boundary scan description language",
+   null
+  ]
+ ],
+ "XBase": [
+  [
+   "xbase",
+   null
+  ]
+ ],
+ "Interpress": [
+  [
+   "interpress",
+   null
+  ]
+ ],
+ "Translational Backus-Naur form": [
+  [
+   "translational backus-naur form",
+   null
+  ],
+  [
+   "tbnf",
+   null
+  ]
+ ],
+ "SpecC": [
+  [
+   "specc",
+   null
+  ]
+ ],
+ "SCons": [
+  [
+   "scons",
+   null
+  ]
+ ],
+ "ELLA": [
+  [
+   "ella",
+   "hdl"
+  ]
+ ],
+ "DOT": [
+  [
+   "graphviz dot",
+   null
+  ],
+  [
+   "dot language",
+   null
+  ],
+  [
+   "dot",
+   "graphviz"
+  ]
+ ],
+ "SIGNAL": [
+  [
+   "signal",
+   "synchronous"
+  ]
+ ],
+ "Daplex": [
+  [
+   "daplex",
+   null
+  ]
+ ],
+ "DataFlex": [
+  [
+   "dataflex",
+   null
+  ]
+ ],
+ "TRASYS": [
+  [
+   "trasys",
+   null
+  ]
+ ],
+ "Metal Shading Language": [
+  [
+   "metal shading language",
+   null
+  ],
+  [
+   "msl",
+   "metal"
+  ]
+ ],
+ "Boa": [
+  [
+   "boa",
+   "repositories"
+  ]
+ ],
+ "GDMO": [
+  [
+   "gdmo",
+   null
+  ],
+  [
+   "guidelines for the definition of managed objects",
+   null
+  ]
+ ],
+ "Data Mining Extensions": [
+  [
+   "data mining extensions",
+   null
+  ],
+  [
+   "dmx",
+   "mining"
+  ]
+ ],
+ "Hierarchical Music Specification Language": [
+  [
+   "hmsl",
+   null
+  ],
+  [
+   "hierarchical music specification language",
+   null
+  ]
+ ],
+ "Game Oriented Assembly Lisp": [
+  [
+   "game oriented assembly lisp",
+   null
+  ],
+  [
+   "goal",
+   "lisp"
+  ]
+ ],
+ "scdoc": [
+  [
+   "scdoc",
+   null
+  ]
+ ],
+ "AHPL": [
+  [
+   "ahpl",
+   null
+  ],
+  [
+   "a hardware programming language",
+   null
+  ]
+ ],
+ "TADS": [
+  [
+   "tads",
+   null
+  ],
+  [
+   "text adventure development system",
+   null
+  ]
+ ],
+ "KUKA Robot Language": [
+  [
+   "kuka robot language",
+   null
+  ],
+  [
+   "krl",
+   "kuka"
+  ]
+ ],
+ "Yahoo Query Language": [
+  [
+   "yahoo query language",
+   null
+  ],
+  [
+   "yql",
+   "language"
+  ]
+ ],
+ "Mallard": [
+  [
+   "mallard",
+   "yelp"
+  ]
+ ],
+ "Soong": [
+  [
+   "soong",
+   "android"
+  ]
+ ],
+ "HP-GL": [
+  [
+   "hp-gl",
+   null
+  ],
+  [
+   "hpgl",
+   null
+  ],
+  [
+   "hewlett-packard graphics language",
+   null
+  ]
+ ],
+ "Meson": [
+  [
+   "meson",
+   "build"
+  ]
+ ],
+ "Not Quite C": [
+  [
+   "not quite c",
+   null
+  ],
+  [
+   "nqc",
+   "language"
+  ]
+ ],
+ "Object Query Language": [
+  [
+   "object query language",
+   null
+  ],
+  [
+   "oql",
+   "odmg"
+  ]
+ ],
+ "Gretl": [
+  [
+   "gretl",
+   null
+  ]
+ ],
+ "ISBL": [
+  [
+   "isbl",
+   null
+  ],
+  [
+   "information systems base language",
+   null
+  ]
+ ],
+ "Attempto Controlled English": [
+  [
+   "attempto controlled english",
+   null
+  ]
+ ],
+ "SINDA": [
+  [
+   "sinda",
+   null
+  ]
+ ],
+ "Asymptote": [
+  [
+   "asymptote",
+   "vector"
+  ],
+  [
+   "asy",
+   "asymptote"
+  ]
+ ],
+ "XAML": [
+  [
+   "xaml",
+   null
+  ]
+ ],
+ "CUPL": [
+  [
+   "cupl",
+   null
+  ],
+  [
+   "compiler for universal programmable logic",
+   null
+  ]
+ ],
+ "Jakarta Expression Language": [
+  [
+   "jakarta expression language",
+   null
+  ],
+  [
+   "unified expression language",
+   null
+  ],
+  [
+   "jakarta el",
+   null
+  ]
+ ],
+ "XSL Formatting Objects": [
+  [
+   "xsl formatting objects",
+   null
+  ],
+  [
+   "xsl-fo",
+   null
+  ],
+  [
+   "xslfo",
+   null
+  ]
+ ],
+ "Bluespec": [
+  [
+   "bluespec",
+   null
+  ]
+ ],
+ "ChordPro": [
+  [
+   "chordpro",
+   null
+  ]
+ ],
+ "Motif UIL": [
+  [
+   "motif uil",
+   null
+  ],
+  [
+   "uil",
+   "motif"
+  ]
+ ],
+ "Structured Audio Orchestra Language": [
+  [
+   "saol",
+   null
+  ],
+  [
+   "structured audio orchestra language",
+   null
+  ]
+ ],
+ "Edge Side Includes": [
+  [
+   "edge side includes",
+   null
+  ],
+  [
+   "esi",
+   "edge"
+  ]
+ ],
+ "Starlark": [
+  [
+   "starlark",
+   null
+  ],
+  [
+   "bzl",
+   "bazel"
+  ]
+ ],
+ "Chess Query Language": [
+  [
+   "chess query language",
+   null
+  ]
+ ],
+ "EBNF": [
+  [
+   "ebnf",
+   null
+  ]
+ ],
+ "POD": [
+  [
+   "plain old documentation",
+   null
+  ],
+  [
+   "pod",
+   "perl"
+  ]
+ ],
+ "Chatito": [
+  [
+   "chatito",
+   null
+  ]
+ ],
+ "RAMIS": [
+  [
+   "ramis",
+   "database"
+  ]
+ ],
+ "TimeML": [
+  [
+   "timeml",
+   null
+  ],
+  [
+   "iso-timeml",
+   null
+  ]
+ ],
+ "NCAR Command Language": [
+  [
+   "ncar command language",
+   null
+  ],
+  [
+   "ncl",
+   "ncar"
+  ]
+ ],
+ "GSQL": [
+  [
+   "gsql",
+   null
+  ]
+ ],
+ "ShEx": [
+  [
+   "shex",
+   null
+  ],
+  [
+   "shape expressions",
+   null
+  ]
+ ],
+ "LOTOS": [
+  [
+   "lotos",
+   null
+  ]
+ ],
+ "FAUST": [
+  [
+   "faust",
+   "audio"
+  ],
+  [
+   "functional audio stream",
+   null
+  ]
+ ],
+ "Murphi": [
+  [
+   "murphi",
+   null
+  ]
+ ],
+ "Personal Printer Data Stream": [
+  [
+   "personal printer data stream",
+   null
+  ],
+  [
+   "ppds",
+   "printer"
+  ]
+ ],
+ "E verification language": [
+  [
+   "specman e",
+   null
+  ],
+  [
+   "e verification language",
+   null
+  ]
+ ],
+ "VCL": [
+  [
+   "varnish configuration language",
+   null
+  ],
+  [
+   "vcl",
+   "varnish"
+  ]
+ ],
+ "Coco/R": [
+  [
+   "coco/r",
+   null
+  ]
+ ],
+ "PEG": [
+  [
+   "peg",
+   "parsing"
+  ],
+  [
+   "parsing expression grammar",
+   null
+  ]
+ ],
+ "Astronomical Data Query Language": [
+  [
+   "adql",
+   null
+  ],
+  [
+   "astronomical data query language",
+   null
+  ]
+ ],
+ "Cryptol": [
+  [
+   "cryptol",
+   null
+  ]
+ ],
+ "Godot shading language": [
+  [
+   "godot shading language",
+   null
+  ],
+  [
+   "gdshader",
+   null
+  ]
+ ],
+ "JSLT": [
+  [
+   "jslt",
+   null
+  ]
+ ],
+ "AutoIt": [
+  [
+   "autoit",
+   null
+  ]
+ ],
+ "Contextual Query Language": [
+  [
+   "contextual query language",
+   null
+  ],
+  [
+   "cql",
+   "sru"
+  ]
+ ],
+ "RAPID": [
+  [
+   "rapid",
+   "abb"
+  ]
+ ],
+ "Kconfig": [
+  [
+   "kconfig",
+   null
+  ]
+ ],
+ "Printer Job Language": [
+  [
+   "printer job language",
+   null
+  ],
+  [
+   "pjl",
+   "language"
+  ]
+ ],
+ "GAMS": [
+  [
+   "gams",
+   "optimization"
+  ],
+  [
+   "general algebraic modeling system",
+   null
+  ]
+ ],
+ "NASTRAN": [
+  [
+   "nastran",
+   null
+  ]
+ ],
+ "Structurizr DSL": [
+  [
+   "structurizr",
+   null
+  ]
+ ],
+ "Object-Z": [
+  [
+   "object-z",
+   null
+  ]
+ ],
+ "HILO HDL": [
+  [
+   "hilo hdl",
+   null
+  ]
+ ],
+ "Maple": [
+  [
+   "maple",
+   "algebra"
+  ]
+ ],
+ "Soufflé": [
+  [
+   "souffle",
+   "datalog"
+  ],
+  [
+   "soufflé",
+   null
+  ]
+ ],
+ "Printer Command Language": [
+  [
+   "printer command language",
+   null
+  ],
+  [
+   "pcl",
+   "printer"
+  ]
+ ],
+ "ChucK": [
+  [
+   "chuck",
+   "audio"
+  ]
+ ],
+ "Register transfer notation": [
+  [
+   "register transfer notation",
+   null
+  ]
+ ],
+ "ChatScript": [
+  [
+   "chatscript",
+   null
+  ]
+ ],
+ "Slang shading language": [
+  [
+   "slang",
+   "shader"
+  ],
+  [
+   "shader slang",
+   null
+  ]
+ ],
+ "OmniMark": [
+  [
+   "omnimark",
+   null
+  ]
+ ],
+ "Verifpal": [
+  [
+   "verifpal",
+   null
+  ]
+ ],
+ "TrafficScript": [
+  [
+   "trafficscript",
+   null
+  ]
+ ],
+ "Synopsys Design Constraints": [
+  [
+   "synopsys design constraints",
+   null
+  ],
+  [
+   "sdc",
+   "timing"
+  ]
+ ],
+ "Treetop": [
+  [
+   "treetop",
+   "parsing"
+  ]
+ ],
+ "XPointer": [
+  [
+   "xpointer",
+   null
+  ]
+ ],
+ "Enterprise Mashup Markup Language": [
+  [
+   "enterprise mashup markup language",
+   null
+  ],
+  [
+   "emml",
+   null
+  ]
+ ],
+ "OpenEdge ABL": [
+  [
+   "openedge abl",
+   null
+  ],
+  [
+   "advanced business language",
+   null
+  ]
+ ],
+ "Lout": [
+  [
+   "lout",
+   "typesetting"
+  ]
+ ],
+ "Hewlett-Packard Raster Transfer Language": [
+  [
+   "raster transfer language",
+   null
+  ]
+ ],
+ "Dhall": [
+  [
+   "dhall",
+   null
+  ]
+ ],
+ "Averest": [
+  [
+   "averest",
+   null
+  ]
+ ],
+ "ESC/P": [
+  [
+   "esc/p",
+   null
+  ],
+  [
+   "epson standard code for printers",
+   null
+  ]
+ ],
+ "Web IDL": [
+  [
+   "web idl",
+   null
+  ],
+  [
+   "webidl",
+   null
+  ]
+ ],
+ "Maxima": [
+  [
+   "maxima",
+   "algebra"
+  ]
+ ],
+ "Data Format Description Language": [
+  [
+   "data format description language",
+   null
+  ],
+  [
+   "dfdl",
+   null
+  ]
+ ],
+ "Maya Embedded Language": [
+  [
+   "maya embedded language",
+   null
+  ],
+  [
+   "mel",
+   "maya"
+  ]
+ ],
+ "Franca IDL": [
+  [
+   "franca idl",
+   null
+  ],
+  [
+   "franca",
+   "interface"
+  ]
+ ],
+ "Spacecraft command language": [
+  [
+   "spacecraft command language",
+   null
+  ]
+ ],
+ "WML": [
+  [
+   "wml",
+   "wap"
+  ],
+  [
+   "wireless markup language",
+   null
+  ]
+ ],
+ "GASP": [
+  [
+   "gasp",
+   "simulation"
+  ],
+  [
+   "general activity simulation program",
+   null
+  ]
+ ],
+ "ABEL": [
+  [
+   "abel",
+   "pld"
+  ],
+  [
+   "advanced boolean expression language",
+   null
+  ]
+ ],
+ "Syntax Definition Formalism": [
+  [
+   "syntax definition formalism",
+   null
+  ],
+  [
+   "sdf",
+   "grammar"
+  ]
+ ],
+ "Refined Printing Command Stream": [
+  [
+   "rpcs",
+   "ricoh"
+  ],
+  [
+   "refined printing command stream",
+   null
+  ]
+ ],
+ "CycL": [
+  [
+   "cycl",
+   null
+  ]
+ ],
+ "StarLogo": [
+  [
+   "starlogo",
+   null
+  ]
+ ],
+ "Citation Style Language": [
+  [
+   "citation style language",
+   null
+  ],
+  [
+   "csl",
+   "zotero"
+  ]
+ ],
+ "CSMP III": [
+  [
+   "csmp iii",
+   null
+  ],
+  [
+   "csmp",
+   "simulation"
+  ]
+ ],
+ "Sieve": [
+  [
+   "sieve",
+   "mail"
+  ]
+ ],
+ "Java Modeling Language": [
+  [
+   "java modeling language",
+   null
+  ],
+  [
+   "jml",
+   "specification"
+  ]
+ ],
+ "CO-OPN": [
+  [
+   "co-opn",
+   null
+  ]
+ ],
+ "pic": [
+  [
+   "pic",
+   "troff"
+  ],
+  [
+   "pic",
+   "groff"
+  ]
+ ],
+ "IBM Intelligent Printer Data Stream": [
+  [
+   "ipds",
+   "printer"
+  ],
+  [
+   "intelligent printer data stream",
+   null
+  ]
+ ],
+ "Larch": [
+  [
+   "larch",
+   "specification"
+  ]
+ ],
+ "Extensible Forms Description Language": [
+  [
+   "xfdl",
+   null
+  ],
+  [
+   "extensible forms description language",
+   null
+  ]
+ ],
+ "Interaction Flow Modeling Language": [
+  [
+   "ifml",
+   null
+  ],
+  [
+   "interaction flow modeling language",
+   null
+  ]
+ ],
+ "mIRC scripting language": [
+  [
+   "mirc scripting language",
+   null
+  ],
+  [
+   "mirc script",
+   null
+  ]
+ ],
+ "BEFLIX": [
+  [
+   "beflix",
+   null
+  ]
+ ],
+ "Compiler Description Language": [
+  [
+   "compiler description language",
+   null
+  ],
+  [
+   "cdl",
+   "compiler"
+  ]
+ ],
+ "Cerner CCL": [
+  [
+   "cerner ccl",
+   null
+  ],
+  [
+   "ccl",
+   "cerner"
+  ]
+ ],
+ "Generative Modelling Language": [
+  [
+   "generative modelling language",
+   null
+  ],
+  [
+   "generative modeling language",
+   null
+  ]
+ ],
+ "METAFONT": [
+  [
+   "metafont",
+   null
+  ]
+ ],
+ "ATLAS Transformation Language": [
+  [
+   "atlas transformation language",
+   null
+  ],
+  [
+   "atl",
+   "transformation"
+  ]
+ ],
+ "Meta-IV": [
+  [
+   "meta-iv",
+   null
+  ],
+  [
+   "meta iv",
+   "vdm"
+  ]
+ ],
+ "XUL": [
+  [
+   "xul",
+   "dsl"
+  ],
+  [
+   "xml user interface language",
+   null
+  ]
+ ],
+ "TMG": [
+  [
+   "tmg",
+   "compiler"
+  ]
+ ],
+ "SheerPower4GL": [
+  [
+   "sheerpower4gl",
+   null
+  ],
+  [
+   "sheerpower",
+   null
+  ]
+ ],
+ "MultiDimensional eXpressions": [
+  [
+   "mdx",
+   "olap"
+  ],
+  [
+   "multidimensional expressions",
+   null
+  ]
+ ],
+ "Handel-C": [
+  [
+   "handel-c",
+   null
+  ]
+ ],
+ "GPSS": [
+  [
+   "gpss",
+   null
+  ],
+  [
+   "general purpose simulation system",
+   null
+  ]
+ ],
+ "CLIPS": [
+  [
+   "clips",
+   "expert"
+  ],
+  [
+   "c language integrated production system",
+   null
+  ]
+ ],
+ "DOORS Extension Language": [
+  [
+   "doors extension language",
+   null
+  ],
+  [
+   "dxl",
+   "doors"
+  ]
+ ],
+ "RenderMan Shading Language": [
+  [
+   "renderman shading language",
+   null
+  ],
+  [
+   "rsl",
+   "renderman"
+  ]
+ ],
+ "Informix-4GL": [
+  [
+   "informix-4gl",
+   null
+  ],
+  [
+   "informix 4gl",
+   null
+  ],
+  [
+   "i4gl",
+   null
+  ]
+ ],
+ "TreeDL": [
+  [
+   "treedl",
+   null
+  ]
+ ],
+ "Industrial Variability Modeling Language": [
+  [
+   "ivml",
+   null
+  ],
+  [
+   "industrial variability modeling language",
+   null
+  ]
+ ],
+ "Kermeta": [
+  [
+   "kermeta",
+   null
+  ]
+ ],
+ "QuakeC": [
+  [
+   "quakec",
+   null
+  ]
+ ],
+ "Facebook Query Language": [
+  [
+   "facebook query language",
+   null
+  ],
+  [
+   "fql",
+   "facebook"
+  ]
+ ],
+ "MIVA Script": [
+  [
+   "miva script",
+   null
+  ],
+  [
+   "mivascript",
+   null
+  ]
+ ],
+ "DAX": [
+  [
+   "dax",
+   "powerpivot"
+  ],
+  [
+   "data analysis expressions",
+   null
+  ]
+ ],
+ "SystemRDL": [
+  [
+   "systemrdl",
+   null
+  ]
+ ],
+ "Fuzzy Control Language": [
+  [
+   "fuzzy control language",
+   null
+  ],
+  [
+   "fcl",
+   "fuzzy"
+  ]
+ ],
+ "SDL": [
+  [
+   "specification and description language",
+   null
+  ],
+  [
+   "sdl",
+   "itu"
+  ]
+ ],
+ "Design By Numbers": [
+  [
+   "design by numbers",
+   null
+  ],
+  [
+   "dbn",
+   "maeda"
+  ]
+ ],
+ "KM3": [
+  [
+   "km3",
+   "metamodel"
+  ]
+ ],
+ "OBJ": [
+  [
+   "obj",
+   "algebraic"
+  ],
+  [
+   "obj",
+   "specification"
+  ]
+ ],
+ "Abbreviated Test Language for All Systems": [
+  [
+   "abbreviated test language for all systems",
+   null
+  ],
+  [
+   "atlas",
+   "avionics"
+  ]
+ ],
+ "SIMSCRIPT": [
+  [
+   "simscript",
+   null
+  ]
+ ],
+ "Ox": [
+  [
+   "ox language",
+   null
+  ],
+  [
+   "doornik ox",
+   null
+  ],
+  [
+   "ox matrix",
+   null
+  ]
+ ],
+ "Cadence SKILL": [
+  [
+   "cadence skill",
+   null
+  ],
+  [
+   "skill",
+   "virtuoso"
+  ]
+ ],
+ "PROSE modeling language": [
+  [
+   "prose modeling language",
+   null
+  ]
+ ],
+ "EXPRESS": [
+  [
+   "express",
+   "step"
+  ]
+ ],
+ "QVT": [
+  [
+   "qvt",
+   "dsl"
+  ],
+  [
+   "query/view/transformation",
+   null
+  ]
+ ],
+ "Nessus Attack Scripting Language": [
+  [
+   "nasl",
+   "nessus"
+  ],
+  [
+   "nessus attack scripting language",
+   null
+  ]
+ ],
+ "Game Description Language": [
+  [
+   "game description language",
+   null
+  ],
+  [
+   "gdl",
+   "game"
+  ]
+ ],
+ "Metamath": [
+  [
+   "metamath",
+   null
+  ]
+ ],
+ "Tefkat": [
+  [
+   "tefkat",
+   null
+  ]
+ ],
+ "SVG path syntax": [
+  [
+   "svg path",
+   null
+  ],
+  [
+   "svg path data",
+   null
+  ]
+ ],
+ "EAST-ADL": [
+  [
+   "east-adl",
+   null
+  ],
+  [
+   "east adl",
+   null
+  ]
+ ],
+ "COFFEE": [
+  [
+   "coffee",
+   "cinema"
+  ]
+ ],
+ "Jaql": [
+  [
+   "jaql",
+   null
+  ]
+ ],
+ "DYNAMO": [
+  [
+   "dynamo",
+   "simulation"
+  ]
+ ],
+ "PLEXIL": [
+  [
+   "plexil",
+   null
+  ],
+  [
+   "plan execution interchange language",
+   null
+  ]
+ ],
+ "IDL": [
+  [
+   "interactive data language",
+   null
+  ],
+  [
+   "idl",
+   "astronomy"
+  ]
+ ],
+ "OMeta": [
+  [
+   "ometa",
+   null
+  ]
+ ],
+ "IBM Business System 12": [
+  [
+   "business system 12",
+   null
+  ],
+  [
+   "bs12",
+   null
+  ]
+ ],
+ "WQL": [
+  [
+   "wql",
+   "wmi"
+  ],
+  [
+   "wmi query language",
+   null
+  ]
+ ],
+ "VIATRA": [
+  [
+   "viatra",
+   null
+  ]
+ ],
+ "Object Constraint Language": [
+  [
+   "ocl",
+   "uml"
+  ],
+  [
+   "object constraint language",
+   null
+  ]
+ ],
+ "Music Macro Language": [
+  [
+   "music macro language",
+   null
+  ],
+  [
+   "mml",
+   "music"
+  ]
+ ],
+ "Binary Format Description language": [
+  [
+   "binary format description language",
+   null
+  ]
+ ],
+ "Vera": [
+  [
+   "openvera",
+   null
+  ],
+  [
+   "vera",
+   "verification"
+  ]
+ ],
+ "nML": [
+  [
+   "nml",
+   "processor"
+  ],
+  [
+   "nml",
+   "instruction"
+  ]
+ ],
+ "Umple": [
+  [
+   "umple",
+   null
+  ]
+ ],
+ "Job Control Language": [
+  [
+   "jcl",
+   "mainframe"
+  ],
+  [
+   "job control language",
+   null
+  ]
+ ],
+ "META II": [
+  [
+   "meta ii",
+   "compiler"
+  ],
+  [
+   "meta-ii",
+   null
+  ]
+ ],
+ "TREE-META": [
+  [
+   "tree-meta",
+   null
+  ],
+  [
+   "tree meta",
+   "compiler"
+  ]
+ ],
+ "Prova": [
+  [
+   "prova",
+   "rule"
+  ]
+ ],
+ "PILOT": [
+  [
+   "pilot programming language",
+   null
+  ],
+  [
+   "pilot",
+   "authoring"
+  ]
+ ],
+ "HyperFun": [
+  [
+   "hyperfun",
+   null
+  ]
+ ],
+ "Forté 4GL": [
+  [
+   "forte 4gl",
+   null
+  ],
+  [
+   "forté 4gl",
+   null
+  ]
+ ],
+ "QUEL": [
+  [
+   "quel",
+   "ingres"
+  ]
+ ],
+ "SIMCOS": [
+  [
+   "simcos",
+   null
+  ]
+ ],
+ "Variable Data Intelligent Postscript Printware": [
+  [
+   "vipp",
+   "xerox"
+  ],
+  [
+   "variable data intelligent postscript printware",
+   null
+  ]
+ ],
+ "Mark IV": [
+  [
+   "mark iv",
+   "report"
+  ]
+ ],
+ "Extended ML": [
+  [
+   "extended ml",
+   "specification"
+  ]
+ ],
+ "Prototype Verification System": [
+  [
+   "prototype verification system",
+   null
+  ],
+  [
+   "pvs",
+   "theorem"
+  ]
+ ],
+ "PEPA": [
+  [
+   "pepa",
+   "process"
+  ],
+  [
+   "performance evaluation process algebra",
+   null
+  ]
+ ],
+ "AHDL": [
+  [
+   "ahdl",
+   null
+  ],
+  [
+   "altera hardware description language",
+   null
+  ]
+ ],
+ "Architecture Analysis & Design Language": [
+  [
+   "aadl",
+   null
+  ]
+ ],
+ "PALASM": [
+  [
+   "palasm",
+   null
+  ]
+ ],
+ "LINC 4GL": [
+  [
+   "linc",
+   "unisys"
+  ]
+ ],
+ "F-logic": [
+  [
+   "f-logic",
+   null
+  ],
+  [
+   "frame logic",
+   null
+  ],
+  [
+   "flogic",
+   null
+  ]
+ ],
+ "Geometric Description Language": [
+  [
+   "geometric description language",
+   null
+  ]
+ ],
+ "HyperTalk": [
+  [
+   "hypertalk",
+   null
+  ]
+ ],
+ "MUSIC-N": [
+  [
+   "music-n",
+   null
+  ],
+  [
+   "music n",
+   "csound"
+  ]
+ ],
+ "mCRL2": [
+  [
+   "mcrl2",
+   null
+  ]
+ ],
+ "HAL/S": [
+  [
+   "hal/s",
+   null
+  ]
+ ],
+ "Property Specification Language": [
+  [
+   "property specification language",
+   null
+  ],
+  [
+   "psl",
+   "assertions"
+  ]
+ ],
+ "Rigorous Approach to Industrial Software Engineering": [
+  [
+   "rigorous approach to industrial software engineering",
+   null
+  ],
+  [
+   "raise",
+   "specification"
+  ]
+ ],
+ "Petriscript": [
+  [
+   "petriscript",
+   null
+  ]
+ ],
+ "Esterel": [
+  [
+   "esterel",
+   null
+  ]
+ ]
+}

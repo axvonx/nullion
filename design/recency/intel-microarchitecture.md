@@ -1,0 +1,29 @@
+# Recency: intel-microarchitecture (Name an Intel microarchitecture)
+
+63 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+
+## 1. Lifted one tier by a confirmed rise (1; 1 would move in the bank)
+
+- **Panther Lake**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "panther lake": 20 in the two years to 2024-12, 274 since (216 of them in the last 12 months), by 8 people before and 128 since in 171 threads
+
+## 2. Risen, but already in the head: no lift (0)
+
+
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
+
+- **Lion Cove** (Heisenbug today) — wiki Lion_Cove: no recorded readers in 2024-11 under this or a former title, 1,377 a month now (Hacker News does not agree)
+- **Nova Lake** (Heisenbug today) — hn "nova lake": 4 in the two years to 2024-12, 57 since (36 of them in the last 12 months), by 3 people before and 33 since in 44 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+
+## 4. Fallen (report only, by the owner's rule) (3)
+
+- **Haswell** (Off-by-one today) — hn "haswell": 1,655 -> 553
+- **Raptor Lake** (Null pointer exception today) — hn "raptor lake": 204 -> 57
+- **Tiger Lake** (Null pointer exception today) — hn "tiger lake": 65 -> 27
+
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
+
+
+## 6. Answers no query can find (2)
+
+P6, P5
+

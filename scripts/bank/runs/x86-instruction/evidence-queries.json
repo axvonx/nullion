@@ -1,0 +1,8803 @@
+{
+ "CMPXCHG": [
+  [
+   "cmpxchg",
+   null
+  ],
+  [
+   "lock cmpxchg",
+   null
+  ]
+ ],
+ "IMUL": [
+  [
+   "imul",
+   null
+  ]
+ ],
+ "BTC": [
+  [
+   "btc",
+   "assembly"
+  ],
+  [
+   "btc",
+   "x86"
+  ]
+ ],
+ "PUSHF": [
+  [
+   "pushf",
+   null
+  ],
+  [
+   "pushfd",
+   null
+  ],
+  [
+   "pushfq",
+   null
+  ]
+ ],
+ "AESIMC": [
+  [
+   "aesimc",
+   null
+  ],
+  [
+   "vaesimc",
+   null
+  ]
+ ],
+ "BNDMOV": [
+  [
+   "bndmov",
+   null
+  ]
+ ],
+ "AND": [
+  [
+   "and instruction",
+   null
+  ]
+ ],
+ "ANDNPD": [
+  [
+   "andnpd",
+   null
+  ],
+  [
+   "vandnpd",
+   null
+  ]
+ ],
+ "CLAC": [
+  [
+   "clac",
+   "smap"
+  ],
+  [
+   "clac",
+   "x86"
+  ]
+ ],
+ "RDTSC": [
+  [
+   "rdtsc",
+   null
+  ]
+ ],
+ "CLFLUSH": [
+  [
+   "clflush",
+   null
+  ]
+ ],
+ "NOP": [
+  [
+   "nop",
+   "assembly"
+  ],
+  [
+   "nop",
+   "x86"
+  ]
+ ],
+ "CLI": [
+  [
+   "cli",
+   "interrupt"
+  ],
+  [
+   "cli",
+   "x86"
+  ]
+ ],
+ "ADOX": [
+  [
+   "adox",
+   null
+  ]
+ ],
+ "AESDECLAST": [
+  [
+   "aesdeclast",
+   null
+  ],
+  [
+   "vaesdeclast",
+   null
+  ]
+ ],
+ "BLENDPS": [
+  [
+   "blendps",
+   null
+  ],
+  [
+   "vblendps",
+   null
+  ]
+ ],
+ "AESENC": [
+  [
+   "aesenc",
+   null
+  ],
+  [
+   "vaesenc",
+   null
+  ]
+ ],
+ "INC": [
+  [
+   "inc",
+   "assembly"
+  ],
+  [
+   "inc",
+   "x86"
+  ]
+ ],
+ "AESENCLAST": [
+  [
+   "aesenclast",
+   null
+  ],
+  [
+   "vaesenclast",
+   null
+  ]
+ ],
+ "BLSMSK": [
+  [
+   "blsmsk",
+   null
+  ]
+ ],
+ "MOVD": [
+  [
+   "movd",
+   null
+  ],
+  [
+   "movq",
+   "assembly"
+  ],
+  [
+   "vmovq",
+   null
+  ]
+ ],
+ "CLD": [
+  [
+   "cld",
+   "direction"
+  ],
+  [
+   "cld",
+   "x86"
+  ]
+ ],
+ "SYSCALL": [
+  [
+   "syscall",
+   "x86"
+  ],
+  [
+   "syscall instruction",
+   null
+  ]
+ ],
+ "MOV": [
+  [
+   "mov",
+   "x86"
+  ],
+  [
+   "mov",
+   "assembly"
+  ]
+ ],
+ "NOT": [
+  [
+   "not",
+   "x86"
+  ],
+  [
+   "not",
+   "assembly"
+  ]
+ ],
+ "DEC": [
+  [
+   "dec",
+   "assembly"
+  ],
+  [
+   "dec",
+   "x86"
+  ]
+ ],
+ "PUSHA": [
+  [
+   "pusha",
+   null
+  ],
+  [
+   "pushad",
+   null
+  ]
+ ],
+ "AAM": [
+  [
+   "aam",
+   "x86"
+  ],
+  [
+   "aam",
+   "bcd"
+  ]
+ ],
+ "CBW": [
+  [
+   "cbw",
+   "x86"
+  ],
+  [
+   "cdqe",
+   null
+  ],
+  [
+   "cwde",
+   null
+  ]
+ ],
+ "INT03": [
+  [
+   "int03",
+   null
+  ]
+ ],
+ "TEST": [
+  [
+   "test",
+   "x86"
+  ],
+  [
+   "test",
+   "assembly"
+  ]
+ ],
+ "CMC": [
+  [
+   "cmc",
+   "carry"
+  ],
+  [
+   "cmc",
+   "x86"
+  ]
+ ],
+ "SAL": [
+  [
+   "shl",
+   "instruction"
+  ],
+  [
+   "shr",
+   "instruction"
+  ],
+  [
+   "sar",
+   "x86"
+  ]
+ ],
+ "ANDNPS": [
+  [
+   "andnps",
+   null
+  ],
+  [
+   "vandnps",
+   null
+  ]
+ ],
+ "BEXTR": [
+  [
+   "bextr",
+   null
+  ]
+ ],
+ "POP": [
+  [
+   "pop",
+   "x86"
+  ],
+  [
+   "pop",
+   "assembly"
+  ]
+ ],
+ "SETcc": [
+  [
+   "setcc",
+   null
+  ],
+  [
+   "setne",
+   null
+  ],
+  [
+   "setz",
+   null
+  ]
+ ],
+ "CWD": [
+  [
+   "cqo",
+   "instruction"
+  ],
+  [
+   "cdq",
+   "x86"
+  ],
+  [
+   "cwd",
+   "x86"
+  ]
+ ],
+ "ARPL": [
+  [
+   "arpl",
+   null
+  ]
+ ],
+ "ANDN": [
+  [
+   "andn",
+   "bmi"
+  ],
+  [
+   "andn",
+   "x86"
+  ]
+ ],
+ "CMP": [
+  [
+   "cmp",
+   "assembly"
+  ],
+  [
+   "cmp",
+   "x86"
+  ]
+ ],
+ "CRC32": [
+  [
+   "crc32",
+   "sse"
+  ],
+  [
+   "crc32",
+   "x86"
+  ]
+ ],
+ "PUSH": [
+  [
+   "push",
+   "x86"
+  ],
+  [
+   "push",
+   "assembly"
+  ]
+ ],
+ "AAS": [
+  [
+   "aas",
+   "x86"
+  ],
+  [
+   "aas",
+   "bcd"
+  ]
+ ],
+ "BLENDPD": [
+  [
+   "blendpd",
+   null
+  ],
+  [
+   "vblendpd",
+   null
+  ]
+ ],
+ "BLENDVPD": [
+  [
+   "blendvpd",
+   null
+  ],
+  [
+   "vblendvpd",
+   null
+  ]
+ ],
+ "BNDCU": [
+  [
+   "bndcu",
+   null
+  ],
+  [
+   "bndcn",
+   null
+  ]
+ ],
+ "BNDMK": [
+  [
+   "bndmk",
+   null
+  ]
+ ],
+ "BNDLDX": [
+  [
+   "bndldx",
+   null
+  ]
+ ],
+ "RET": [
+  [
+   "ret",
+   "x86"
+  ],
+  [
+   "ret",
+   "assembly"
+  ]
+ ],
+ "ADDSD": [
+  [
+   "addsd",
+   null
+  ],
+  [
+   "vaddsd",
+   null
+  ]
+ ],
+ "CLDEMOTE": [
+  [
+   "cldemote",
+   null
+  ]
+ ],
+ "SUB": [
+  [
+   "sub",
+   "x86"
+  ],
+  [
+   "sub",
+   "assembly"
+  ]
+ ],
+ "VZEROUPPER": [
+  [
+   "vzeroupper",
+   null
+  ]
+ ],
+ "BSR": [
+  [
+   "bsr",
+   "x86"
+  ],
+  [
+   "bsr",
+   "assembly"
+  ]
+ ],
+ "AESDECWIDE256KL": [
+  [
+   "aesdecwide256kl",
+   null
+  ]
+ ],
+ "CLC": [
+  [
+   "clc",
+   "carry"
+  ],
+  [
+   "clc",
+   "x86"
+  ]
+ ],
+ "CLUI": [
+  [
+   "clui",
+   null
+  ]
+ ],
+ "ADC": [
+  [
+   "adc",
+   "x86"
+  ],
+  [
+   "adc",
+   "assembly"
+  ]
+ ],
+ "MOVS": [
+  [
+   "movsb",
+   null
+  ],
+  [
+   "movsq",
+   null
+  ],
+  [
+   "movs",
+   "x86"
+  ]
+ ],
+ "CPUID": [
+  [
+   "cpuid",
+   null
+  ]
+ ],
+ "AESDECWIDE128KL": [
+  [
+   "aesdecwide128kl",
+   null
+  ]
+ ],
+ "AAA": [
+  [
+   "aaa",
+   "x86"
+  ],
+  [
+   "aaa",
+   "bcd"
+  ]
+ ],
+ "CALL": [
+  [
+   "call",
+   "x86"
+  ],
+  [
+   "callq",
+   null
+  ]
+ ],
+ "ADDPS": [
+  [
+   "addps",
+   null
+  ],
+  [
+   "vaddps",
+   null
+  ]
+ ],
+ "AESKEYGENASSIST": [
+  [
+   "aeskeygenassist",
+   null
+  ],
+  [
+   "vaeskeygenassist",
+   null
+  ]
+ ],
+ "ANDPS": [
+  [
+   "andps",
+   null
+  ],
+  [
+   "vandps",
+   null
+  ]
+ ],
+ "AESENC256KL": [
+  [
+   "aesenc256kl",
+   null
+  ]
+ ],
+ "ADDPD": [
+  [
+   "addpd",
+   null
+  ],
+  [
+   "vaddpd",
+   null
+  ]
+ ],
+ "BTS": [
+  [
+   "bts",
+   "assembly"
+  ],
+  [
+   "bts",
+   "x86"
+  ]
+ ],
+ "CLRSSBSY": [
+  [
+   "clrssbsy",
+   null
+  ]
+ ],
+ "BLSR": [
+  [
+   "blsr",
+   "bmi"
+  ],
+  [
+   "blsr",
+   "x86"
+  ]
+ ],
+ "BSWAP": [
+  [
+   "bswap",
+   null
+  ]
+ ],
+ "CMOVcc": [
+  [
+   "cmovcc",
+   null
+  ],
+  [
+   "cmov",
+   null
+  ],
+  [
+   "cmovne",
+   null
+  ]
+ ],
+ "NEG": [
+  [
+   "neg",
+   "x86"
+  ],
+  [
+   "neg",
+   "assembly"
+  ]
+ ],
+ "AESDEC128KL": [
+  [
+   "aesdec128kl",
+   null
+  ]
+ ],
+ "MUL": [
+  [
+   "mul",
+   "x86"
+  ],
+  [
+   "mul",
+   "assembly"
+  ]
+ ],
+ "AESDEC256KL": [
+  [
+   "aesdec256kl",
+   null
+  ]
+ ],
+ "BT": [
+  [
+   "bt instruction",
+   null
+  ]
+ ],
+ "CAPABILITIES": [
+  [
+   "getsec[capabilities]",
+   null
+  ],
+  [
+   "getsec capabilities",
+   null
+  ]
+ ],
+ "WAKEUP": [
+  [
+   "getsec[wakeup]",
+   null
+  ],
+  [
+   "getsec wakeup",
+   null
+  ]
+ ],
+ "ADDSUBPS": [
+  [
+   "addsubps",
+   null
+  ],
+  [
+   "vaddsubps",
+   null
+  ]
+ ],
+ "SYSENTER": [
+  [
+   "sysenter",
+   null
+  ]
+ ],
+ "LEA": [
+  [
+   "lea",
+   "x86"
+  ],
+  [
+   "lea",
+   "assembly"
+  ],
+  [
+   "load effective address",
+   null
+  ]
+ ],
+ "MOVZX": [
+  [
+   "movzx",
+   null
+  ],
+  [
+   "movzbl",
+   null
+  ]
+ ],
+ "BLENDVPS": [
+  [
+   "blendvps",
+   null
+  ],
+  [
+   "vblendvps",
+   null
+  ]
+ ],
+ "ADCX": [
+  [
+   "adcx",
+   null
+  ]
+ ],
+ "CLFLUSHOPT": [
+  [
+   "clflushopt",
+   null
+  ]
+ ],
+ "CLTS": [
+  [
+   "clts",
+   null
+  ]
+ ],
+ "AESENCWIDE256KL": [
+  [
+   "aesencwide256kl",
+   null
+  ]
+ ],
+ "RDRAND": [
+  [
+   "rdrand",
+   null
+  ]
+ ],
+ "BOUND": [
+  [
+   "bound",
+   "x86"
+  ],
+  [
+   "bound",
+   "assembly"
+  ]
+ ],
+ "AESDEC": [
+  [
+   "aesdec",
+   null
+  ],
+  [
+   "vaesdec",
+   null
+  ]
+ ],
+ "BNDSTX": [
+  [
+   "bndstx",
+   null
+  ]
+ ],
+ "ADDSUBPD": [
+  [
+   "addsubpd",
+   null
+  ],
+  [
+   "vaddsubpd",
+   null
+  ]
+ ],
+ "AESENCWIDE128KL": [
+  [
+   "aesencwide128kl",
+   null
+  ]
+ ],
+ "XOR": [
+  [
+   "xor",
+   "assembly"
+  ],
+  [
+   "xor",
+   "x86"
+  ]
+ ],
+ "DIV": [
+  [
+   "div",
+   "x86"
+  ],
+  [
+   "div",
+   "assembly"
+  ]
+ ],
+ "JMP": [
+  [
+   "jmp",
+   "instruction"
+  ]
+ ],
+ "ADD": [
+  [
+   "add",
+   "x86"
+  ],
+  [
+   "add",
+   "assembly"
+  ]
+ ],
+ "AAD": [
+  [
+   "aad",
+   "x86"
+  ],
+  [
+   "aad",
+   "bcd"
+  ]
+ ],
+ "OR": [
+  [
+   "or instruction",
+   null
+  ]
+ ],
+ "BTR": [
+  [
+   "btr",
+   "assembly"
+  ],
+  [
+   "btr",
+   "x86"
+  ]
+ ],
+ "PREFETCH": [
+  [
+   "prefetch",
+   "x86"
+  ],
+  [
+   "prefetcht0",
+   null
+  ],
+  [
+   "prefetchnta",
+   null
+  ]
+ ],
+ "BLSI": [
+  [
+   "blsi",
+   "bmi"
+  ],
+  [
+   "blsi",
+   "x86"
+  ]
+ ],
+ "POPCNT": [
+  [
+   "popcnt",
+   null
+  ],
+  [
+   "popcount",
+   null
+  ],
+  [
+   "population count",
+   null
+  ]
+ ],
+ "LOOP": [
+  [
+   "loop",
+   "x86"
+  ],
+  [
+   "loopne",
+   null
+  ],
+  [
+   "loopnz",
+   null
+  ]
+ ],
+ "INT n": [
+  [
+   "int 0x80",
+   null
+  ],
+  [
+   "int3",
+   null
+  ],
+  [
+   "icebp",
+   null
+  ]
+ ],
+ "ANDPD": [
+  [
+   "andpd",
+   null
+  ],
+  [
+   "vandpd",
+   null
+  ]
+ ],
+ "BZHI": [
+  [
+   "bzhi",
+   null
+  ]
+ ],
+ "PARAMETERS": [
+  [
+   "getsec[parameters]",
+   null
+  ],
+  [
+   "getsec parameters",
+   null
+  ]
+ ],
+ "BNDCL": [
+  [
+   "bndcl",
+   null
+  ]
+ ],
+ "ADDSS": [
+  [
+   "addss",
+   null
+  ],
+  [
+   "vaddss",
+   null
+  ]
+ ],
+ "POPP": [
+  [
+   "popp",
+   "apx"
+  ]
+ ],
+ "BSF": [
+  [
+   "bsf",
+   "x86"
+  ],
+  [
+   "bsf",
+   "assembly"
+  ]
+ ],
+ "CLWB": [
+  [
+   "clwb",
+   null
+  ]
+ ],
+ "XCHG": [
+  [
+   "xchg",
+   null
+  ]
+ ],
+ "REP": [
+  [
+   "rep movsb",
+   null
+  ],
+  [
+   "rep",
+   "x86"
+  ],
+  [
+   "repne",
+   null
+  ]
+ ],
+ "AESENC128KL": [
+  [
+   "aesenc128kl",
+   null
+  ]
+ ],
+ "IRET": [
+  [
+   "iret",
+   null
+  ],
+  [
+   "iretq",
+   null
+  ],
+  [
+   "iretd",
+   null
+  ]
+ ],
+ "FSTSW": [
+  [
+   "fstsw",
+   null
+  ],
+  [
+   "fnstsw",
+   null
+  ]
+ ],
+ "F2XM1": [
+  [
+   "f2xm1",
+   null
+  ]
+ ],
+ "FSCALE": [
+  [
+   "fscale",
+   "x87"
+  ]
+ ],
+ "FRSTOR": [
+  [
+   "frstor",
+   null
+  ]
+ ],
+ "CMPS": [
+  [
+   "cmpsb",
+   null
+  ],
+  [
+   "cmpsw",
+   null
+  ],
+  [
+   "cmps",
+   "assembly"
+  ]
+ ],
+ "HADDPS": [
+  [
+   "haddps",
+   null
+  ],
+  [
+   "vhaddps",
+   null
+  ]
+ ],
+ "CVTPD2DQ": [
+  [
+   "cvtpd2dq",
+   null
+  ],
+  [
+   "vcvtpd2dq",
+   null
+  ]
+ ],
+ "FST": [
+  [
+   "fstp",
+   null
+  ],
+  [
+   "fst",
+   "x87"
+  ]
+ ],
+ "DIVSS": [
+  [
+   "divss",
+   null
+  ],
+  [
+   "vdivss",
+   null
+  ]
+ ],
+ "FYL2XP1": [
+  [
+   "fyl2xp1",
+   null
+  ]
+ ],
+ "CVTPI2PS": [
+  [
+   "cvtpi2ps",
+   null
+  ]
+ ],
+ "FIST": [
+  [
+   "fistp",
+   null
+  ],
+  [
+   "fist",
+   "x87"
+  ]
+ ],
+ "INVLPG": [
+  [
+   "invlpg",
+   null
+  ]
+ ],
+ "KMOVW": [
+  [
+   "kmovw",
+   null
+  ],
+  [
+   "kmovb",
+   null
+  ],
+  [
+   "kmovq",
+   null
+  ]
+ ],
+ "EXTRACTPS": [
+  [
+   "extractps",
+   null
+  ],
+  [
+   "vextractps",
+   null
+  ]
+ ],
+ "GF2P8AFFINEINVQB": [
+  [
+   "gf2p8affineinvqb",
+   null
+  ],
+  [
+   "vgf2p8affineinvqb",
+   null
+  ]
+ ],
+ "KADDW": [
+  [
+   "kaddw",
+   null
+  ],
+  [
+   "kaddb",
+   null
+  ],
+  [
+   "kaddq",
+   null
+  ]
+ ],
+ "HSUBPS": [
+  [
+   "hsubps",
+   null
+  ],
+  [
+   "vhsubps",
+   null
+  ]
+ ],
+ "CVTTPS2PI": [
+  [
+   "cvttps2pi",
+   null
+  ]
+ ],
+ "INVPCID": [
+  [
+   "invpcid",
+   null
+  ]
+ ],
+ "FCOS": [
+  [
+   "fcos",
+   null
+  ]
+ ],
+ "FSUB": [
+  [
+   "fsub",
+   null
+  ],
+  [
+   "fsubp",
+   null
+  ],
+  [
+   "fisub",
+   null
+  ]
+ ],
+ "FILD": [
+  [
+   "fild",
+   null
+  ]
+ ],
+ "FSUBR": [
+  [
+   "fsubr",
+   null
+  ],
+  [
+   "fsubrp",
+   null
+  ],
+  [
+   "fisubr",
+   null
+  ]
+ ],
+ "FDECSTP": [
+  [
+   "fdecstp",
+   null
+  ]
+ ],
+ "INVD": [
+  [
+   "invd",
+   null
+  ]
+ ],
+ "FADD": [
+  [
+   "fadd",
+   null
+  ],
+  [
+   "faddp",
+   null
+  ],
+  [
+   "fiadd",
+   null
+  ]
+ ],
+ "CMPXCHG8B": [
+  [
+   "cmpxchg8b",
+   null
+  ],
+  [
+   "cmpxchg16b",
+   null
+  ]
+ ],
+ "CVTSS2SI": [
+  [
+   "cvtss2si",
+   null
+  ],
+  [
+   "vcvtss2si",
+   null
+  ]
+ ],
+ "CVTDQ2PS": [
+  [
+   "cvtdq2ps",
+   null
+  ],
+  [
+   "vcvtdq2ps",
+   null
+  ]
+ ],
+ "EMMS": [
+  [
+   "emms",
+   null
+  ]
+ ],
+ "FPREM1": [
+  [
+   "fprem1",
+   null
+  ]
+ ],
+ "FSIN": [
+  [
+   "fsin",
+   null
+  ]
+ ],
+ "FXRSTOR": [
+  [
+   "fxrstor",
+   null
+  ],
+  [
+   "fxrstor64",
+   null
+  ]
+ ],
+ "HSUBPD": [
+  [
+   "hsubpd",
+   null
+  ],
+  [
+   "vhsubpd",
+   null
+  ]
+ ],
+ "FLD": [
+  [
+   "fld",
+   "x87"
+  ],
+  [
+   "fld",
+   "assembly"
+  ]
+ ],
+ "DIVPS": [
+  [
+   "divps",
+   null
+  ],
+  [
+   "vdivps",
+   null
+  ]
+ ],
+ "COMISD": [
+  [
+   "comisd",
+   null
+  ],
+  [
+   "vcomisd",
+   null
+  ]
+ ],
+ "FISTTP": [
+  [
+   "fisttp",
+   null
+  ]
+ ],
+ "DPPS": [
+  [
+   "dpps",
+   null
+  ],
+  [
+   "vdpps",
+   null
+  ]
+ ],
+ "INCSSPD": [
+  [
+   "incsspd",
+   null
+  ],
+  [
+   "incsspq",
+   null
+  ]
+ ],
+ "CVTPS2DQ": [
+  [
+   "cvtps2dq",
+   null
+  ],
+  [
+   "vcvtps2dq",
+   null
+  ]
+ ],
+ "ENDBR32": [
+  [
+   "endbr32",
+   null
+  ]
+ ],
+ "CMPSS": [
+  [
+   "cmpss",
+   null
+  ],
+  [
+   "vcmpss",
+   null
+  ]
+ ],
+ "FABS": [
+  [
+   "fabs",
+   "x87"
+  ],
+  [
+   "fabs",
+   "assembly"
+  ]
+ ],
+ "FXTRACT": [
+  [
+   "fxtract",
+   null
+  ]
+ ],
+ "DPPD": [
+  [
+   "dppd",
+   null
+  ],
+  [
+   "vdppd",
+   null
+  ]
+ ],
+ "FCHS": [
+  [
+   "fchs",
+   null
+  ]
+ ],
+ "CMPPD": [
+  [
+   "cmppd",
+   null
+  ],
+  [
+   "vcmppd",
+   null
+  ]
+ ],
+ "CVTSD2SI": [
+  [
+   "cvtsd2si",
+   null
+  ],
+  [
+   "vcvtsd2si",
+   null
+  ]
+ ],
+ "COMISS": [
+  [
+   "comiss",
+   null
+  ],
+  [
+   "vcomiss",
+   null
+  ]
+ ],
+ "FINCSTP": [
+  [
+   "fincstp",
+   null
+  ]
+ ],
+ "FCMOVcc": [
+  [
+   "fcmovcc",
+   null
+  ],
+  [
+   "fcmove",
+   null
+  ],
+  [
+   "fcmovb",
+   null
+  ]
+ ],
+ "CVTSS2SD": [
+  [
+   "cvtss2sd",
+   null
+  ],
+  [
+   "vcvtss2sd",
+   null
+  ]
+ ],
+ "FXCH": [
+  [
+   "fxch",
+   null
+  ]
+ ],
+ "CMPPS": [
+  [
+   "cmpps",
+   null
+  ],
+  [
+   "vcmpps",
+   null
+  ]
+ ],
+ "DAA": [
+  [
+   "daa",
+   "instruction"
+  ],
+  [
+   "daa",
+   "bcd"
+  ]
+ ],
+ "ENTER": [
+  [
+   "enter",
+   "instruction"
+  ],
+  [
+   "enter",
+   "leave"
+  ]
+ ],
+ "FPATAN": [
+  [
+   "fpatan",
+   null
+  ]
+ ],
+ "ENDBR64": [
+  [
+   "endbr64",
+   null
+  ]
+ ],
+ "ENQCMD": [
+  [
+   "enqcmd",
+   null
+  ]
+ ],
+ "KANDNW": [
+  [
+   "kandnw",
+   null
+  ],
+  [
+   "kandnb",
+   null
+  ],
+  [
+   "kandnq",
+   null
+  ]
+ ],
+ "FINIT": [
+  [
+   "finit",
+   null
+  ],
+  [
+   "fninit",
+   null
+  ]
+ ],
+ "CVTTSS2SI": [
+  [
+   "cvttss2si",
+   null
+  ],
+  [
+   "vcvttss2si",
+   null
+  ]
+ ],
+ "GF2P8AFFINEQB": [
+  [
+   "gf2p8affineqb",
+   null
+  ],
+  [
+   "vgf2p8affineqb",
+   null
+  ]
+ ],
+ "FLDENV": [
+  [
+   "fldenv",
+   null
+  ]
+ ],
+ "FPREM": [
+  [
+   "fprem",
+   null
+  ]
+ ],
+ "CVTPS2PD": [
+  [
+   "cvtps2pd",
+   null
+  ],
+  [
+   "vcvtps2pd",
+   null
+  ]
+ ],
+ "IN": [],
+ "FICOM": [
+  [
+   "ficom",
+   null
+  ],
+  [
+   "ficomp",
+   null
+  ]
+ ],
+ "FDIVR": [
+  [
+   "fdivr",
+   null
+  ],
+  [
+   "fdivrp",
+   null
+  ],
+  [
+   "fidivr",
+   null
+  ]
+ ],
+ "CVTTPS2DQ": [
+  [
+   "cvttps2dq",
+   null
+  ],
+  [
+   "vcvttps2dq",
+   null
+  ]
+ ],
+ "DIVSD": [
+  [
+   "divsd",
+   null
+  ],
+  [
+   "vdivsd",
+   null
+  ]
+ ],
+ "CVTTSD2SI": [
+  [
+   "cvttsd2si",
+   null
+  ],
+  [
+   "vcvttsd2si",
+   null
+  ]
+ ],
+ "FTST": [
+  [
+   "ftst",
+   null
+  ]
+ ],
+ "FDIV": [
+  [
+   "fdiv",
+   null
+  ],
+  [
+   "fdivp",
+   null
+  ],
+  [
+   "fidiv",
+   null
+  ]
+ ],
+ "FBLD": [
+  [
+   "fbld",
+   null
+  ]
+ ],
+ "FUCOM": [
+  [
+   "fucom",
+   null
+  ],
+  [
+   "fucomp",
+   null
+  ],
+  [
+   "fucompp",
+   null
+  ]
+ ],
+ "FPTAN": [
+  [
+   "fptan",
+   null
+  ]
+ ],
+ "FSTENV": [
+  [
+   "fstenv",
+   null
+  ],
+  [
+   "fnstenv",
+   null
+  ]
+ ],
+ "CVTSI2SD": [
+  [
+   "cvtsi2sd",
+   null
+  ],
+  [
+   "vcvtsi2sd",
+   null
+  ]
+ ],
+ "FCOM": [
+  [
+   "fcom",
+   null
+  ],
+  [
+   "fcomp",
+   null
+  ],
+  [
+   "fcompp",
+   null
+  ]
+ ],
+ "INSERTPS": [
+  [
+   "insertps",
+   null
+  ],
+  [
+   "vinsertps",
+   null
+  ]
+ ],
+ "CVTPS2PI": [
+  [
+   "cvtps2pi",
+   null
+  ]
+ ],
+ "CVTTPD2DQ": [
+  [
+   "cvttpd2dq",
+   null
+  ],
+  [
+   "vcvttpd2dq",
+   null
+  ]
+ ],
+ "FRNDINT": [
+  [
+   "frndint",
+   null
+  ]
+ ],
+ "FCLEX": [
+  [
+   "fclex",
+   null
+  ],
+  [
+   "fnclex",
+   null
+  ]
+ ],
+ "DIVPD": [
+  [
+   "divpd",
+   null
+  ],
+  [
+   "vdivpd",
+   null
+  ]
+ ],
+ "FSAVE": [
+  [
+   "fsave",
+   "x87"
+  ],
+  [
+   "fnsave",
+   null
+  ]
+ ],
+ "GF2P8MULB": [
+  [
+   "gf2p8mulb",
+   null
+  ],
+  [
+   "vgf2p8mulb",
+   null
+  ]
+ ],
+ "FSQRT": [
+  [
+   "fsqrt",
+   null
+  ]
+ ],
+ "FSINCOS": [
+  [
+   "fsincos",
+   null
+  ]
+ ],
+ "FMUL": [
+  [
+   "fmul",
+   null
+  ],
+  [
+   "fmulp",
+   null
+  ],
+  [
+   "fimul",
+   null
+  ]
+ ],
+ "INS": [
+  [
+   "insb",
+   null
+  ],
+  [
+   "insw",
+   null
+  ]
+ ],
+ "FFREE": [
+  [
+   "ffree",
+   null
+  ]
+ ],
+ "FXSAVE": [
+  [
+   "fxsave",
+   null
+  ],
+  [
+   "fxsave64",
+   null
+  ]
+ ],
+ "FYL2X": [
+  [
+   "fyl2x",
+   null
+  ]
+ ],
+ "ENQCMDS": [
+  [
+   "enqcmds",
+   null
+  ]
+ ],
+ "CVTPD2PS": [
+  [
+   "cvtpd2ps",
+   null
+  ],
+  [
+   "vcvtpd2ps",
+   null
+  ]
+ ],
+ "FBSTP": [
+  [
+   "fbstp",
+   null
+  ]
+ ],
+ "FCOMI": [
+  [
+   "fcomi",
+   null
+  ],
+  [
+   "fcomip",
+   null
+  ],
+  [
+   "fucomi",
+   null
+  ]
+ ],
+ "FLD1": [
+  [
+   "fld1",
+   null
+  ],
+  [
+   "fldpi",
+   null
+  ],
+  [
+   "fldz",
+   null
+  ]
+ ],
+ "CVTSD2SS": [
+  [
+   "cvtsd2ss",
+   null
+  ],
+  [
+   "vcvtsd2ss",
+   null
+  ]
+ ],
+ "ENCODEKEY128": [
+  [
+   "encodekey128",
+   null
+  ]
+ ],
+ "CVTDQ2PD": [
+  [
+   "cvtdq2pd",
+   null
+  ],
+  [
+   "vcvtdq2pd",
+   null
+  ]
+ ],
+ "HADDPD": [
+  [
+   "haddpd",
+   null
+  ],
+  [
+   "vhaddpd",
+   null
+  ]
+ ],
+ "FSTCW": [
+  [
+   "fstcw",
+   null
+  ],
+  [
+   "fnstcw",
+   null
+  ]
+ ],
+ "FXAM": [
+  [
+   "fxam",
+   null
+  ]
+ ],
+ "CVTPI2PD": [
+  [
+   "cvtpi2pd",
+   null
+  ]
+ ],
+ "IDIV": [
+  [
+   "idiv",
+   null
+  ],
+  [
+   "signed divide",
+   null
+  ]
+ ],
+ "WAIT": [
+  [
+   "fwait",
+   null
+  ],
+  [
+   "wait",
+   "x86"
+  ]
+ ],
+ "KANDW": [
+  [
+   "kandw",
+   null
+  ],
+  [
+   "kandb",
+   null
+  ],
+  [
+   "kandq",
+   null
+  ]
+ ],
+ "FLDCW": [
+  [
+   "fldcw",
+   null
+  ]
+ ],
+ "FNOP": [
+  [
+   "fnop",
+   null
+  ]
+ ],
+ "DAS": [
+  [
+   "das",
+   "instruction"
+  ],
+  [
+   "das",
+   "bcd"
+  ]
+ ],
+ "CVTTPD2PI": [
+  [
+   "cvttpd2pi",
+   null
+  ]
+ ],
+ "HRESET": [
+  [
+   "hreset",
+   null
+  ]
+ ],
+ "ENCODEKEY256": [
+  [
+   "encodekey256",
+   null
+  ]
+ ],
+ "CVTSI2SS": [
+  [
+   "cvtsi2ss",
+   null
+  ],
+  [
+   "vcvtsi2ss",
+   null
+  ]
+ ],
+ "CVTPD2PI": [
+  [
+   "cvtpd2pi",
+   null
+  ]
+ ],
+ "PHADDSW": [
+  [
+   "phaddsw",
+   null
+  ],
+  [
+   "vphaddsw",
+   null
+  ]
+ ],
+ "LTR": [
+  [
+   "ltr",
+   "tss"
+  ],
+  [
+   "ltr",
+   "gdt"
+  ]
+ ],
+ "MOVHPD": [
+  [
+   "movhpd",
+   null
+  ],
+  [
+   "vmovhpd",
+   null
+  ]
+ ],
+ "MOVLHPS": [
+  [
+   "movlhps",
+   null
+  ],
+  [
+   "vmovlhps",
+   null
+  ]
+ ],
+ "PMADDUBSW": [
+  [
+   "pmaddubsw",
+   null
+  ],
+  [
+   "vpmaddubsw",
+   null
+  ]
+ ],
+ "KORTESTW": [
+  [
+   "kortestw",
+   null
+  ],
+  [
+   "kortestb",
+   null
+  ],
+  [
+   "kortestd",
+   null
+  ]
+ ],
+ "PHMINPOSUW": [
+  [
+   "phminposuw",
+   null
+  ],
+  [
+   "vphminposuw",
+   null
+  ]
+ ],
+ "PBLENDVB": [
+  [
+   "pblendvb",
+   null
+  ],
+  [
+   "vpblendvb",
+   null
+  ]
+ ],
+ "MOVSHDUP": [
+  [
+   "movshdup",
+   null
+  ],
+  [
+   "vmovshdup",
+   null
+  ]
+ ],
+ "PCONFIG": [
+  [
+   "pconfig",
+   null
+  ]
+ ],
+ "PADDUSB": [
+  [
+   "paddusb",
+   null
+  ],
+  [
+   "paddusw",
+   null
+  ],
+  [
+   "vpaddusb",
+   null
+  ]
+ ],
+ "KNOTW": [
+  [
+   "knotw",
+   null
+  ],
+  [
+   "knotb",
+   null
+  ],
+  [
+   "knotd",
+   null
+  ]
+ ],
+ "MAXPS": [
+  [
+   "maxps",
+   null
+  ],
+  [
+   "vmaxps",
+   null
+  ]
+ ],
+ "KSHIFTLW": [
+  [
+   "kshiftlw",
+   null
+  ],
+  [
+   "kshiftlb",
+   null
+  ],
+  [
+   "kshiftld",
+   null
+  ]
+ ],
+ "OUT": [
+  [
+   "out",
+   "port"
+  ],
+  [
+   "out",
+   "dx"
+  ]
+ ],
+ "PACKUSWB": [
+  [
+   "packuswb",
+   null
+  ],
+  [
+   "vpackuswb",
+   null
+  ]
+ ],
+ "PHADDW": [
+  [
+   "phaddw",
+   null
+  ],
+  [
+   "phaddd",
+   null
+  ],
+  [
+   "vphaddw",
+   null
+  ]
+ ],
+ "MOVBE": [
+  [
+   "movbe",
+   null
+  ]
+ ],
+ "PMAXSB": [
+  [
+   "pmaxsb",
+   null
+  ],
+  [
+   "pmaxsd",
+   null
+  ],
+  [
+   "pmaxsw",
+   null
+  ]
+ ],
+ "MOVDIR64B": [
+  [
+   "movdir64b",
+   null
+  ]
+ ],
+ "MOVNTDQ": [
+  [
+   "movntdq",
+   null
+  ],
+  [
+   "vmovntdq",
+   null
+  ]
+ ],
+ "LODS": [
+  [
+   "lodsb",
+   null
+  ],
+  [
+   "lodsw",
+   null
+  ],
+  [
+   "lodsd",
+   null
+  ]
+ ],
+ "PCMPEQB": [
+  [
+   "pcmpeqb",
+   null
+  ],
+  [
+   "pcmpeqw",
+   null
+  ],
+  [
+   "pcmpeqd",
+   null
+  ]
+ ],
+ "MOVMSKPD": [
+  [
+   "movmskpd",
+   null
+  ],
+  [
+   "vmovmskpd",
+   null
+  ]
+ ],
+ "MOVSS": [
+  [
+   "movss",
+   null
+  ],
+  [
+   "vmovss",
+   null
+  ]
+ ],
+ "PAND": [
+  [
+   "pand",
+   "simd"
+  ],
+  [
+   "vpand",
+   null
+  ],
+  [
+   "vpandd",
+   null
+  ]
+ ],
+ "PADDSB": [
+  [
+   "paddsb",
+   null
+  ],
+  [
+   "paddsw",
+   null
+  ],
+  [
+   "vpaddsb",
+   null
+  ]
+ ],
+ "PCLMULQDQ": [
+  [
+   "pclmulqdq",
+   null
+  ],
+  [
+   "vpclmulqdq",
+   null
+  ]
+ ],
+ "PACKUSDW": [
+  [
+   "packusdw",
+   null
+  ],
+  [
+   "vpackusdw",
+   null
+  ]
+ ],
+ "PEXT": [
+  [
+   "pext",
+   "bmi2"
+  ],
+  [
+   "pext",
+   "pdep"
+  ]
+ ],
+ "LFENCE": [
+  [
+   "lfence",
+   null
+  ],
+  [
+   "load fence",
+   null
+  ]
+ ],
+ "PMINSB": [
+  [
+   "pminsb",
+   null
+  ],
+  [
+   "pminsw",
+   null
+  ],
+  [
+   "vpminsb",
+   null
+  ]
+ ],
+ "LZCNT": [
+  [
+   "lzcnt",
+   null
+  ]
+ ],
+ "PMADDWD": [
+  [
+   "pmaddwd",
+   null
+  ],
+  [
+   "vpmaddwd",
+   null
+  ]
+ ],
+ "MOVDQ2Q": [
+  [
+   "movdq2q",
+   null
+  ]
+ ],
+ "MOVDIRI": [
+  [
+   "movdiri",
+   null
+  ]
+ ],
+ "MINSS": [
+  [
+   "minss",
+   null
+  ],
+  [
+   "vminss",
+   null
+  ]
+ ],
+ "LOCK": [
+  [
+   "lock prefix",
+   null
+  ],
+  [
+   "lock",
+   "cmpxchg"
+  ],
+  [
+   "lock",
+   "xadd"
+  ]
+ ],
+ "MOVQ2DQ": [
+  [
+   "movq2dq",
+   null
+  ]
+ ],
+ "MOVNTQ": [
+  [
+   "movntq",
+   null
+  ]
+ ],
+ "MULX": [
+  [
+   "mulx",
+   "bmi2"
+  ],
+  [
+   "mulx",
+   "x86"
+  ]
+ ],
+ "MULPS": [
+  [
+   "mulps",
+   null
+  ],
+  [
+   "vmulps",
+   null
+  ]
+ ],
+ "LLDT": [
+  [
+   "lldt",
+   null
+  ]
+ ],
+ "MAXPD": [
+  [
+   "maxpd",
+   null
+  ],
+  [
+   "vmaxpd",
+   null
+  ]
+ ],
+ "MOVNTDQA": [
+  [
+   "movntdqa",
+   null
+  ],
+  [
+   "vmovntdqa",
+   null
+  ]
+ ],
+ "PMINSD": [
+  [
+   "pminsd",
+   null
+  ],
+  [
+   "pminsq",
+   null
+  ],
+  [
+   "vpminsd",
+   null
+  ]
+ ],
+ "PHSUBW": [
+  [
+   "phsubw",
+   null
+  ],
+  [
+   "phsubd",
+   null
+  ],
+  [
+   "vphsubw",
+   null
+  ]
+ ],
+ "MAXSS": [
+  [
+   "maxss",
+   null
+  ],
+  [
+   "vmaxss",
+   null
+  ]
+ ],
+ "KORW": [
+  [
+   "korw",
+   null
+  ],
+  [
+   "korb",
+   null
+  ],
+  [
+   "korq",
+   null
+  ]
+ ],
+ "MOVHLPS": [
+  [
+   "movhlps",
+   null
+  ],
+  [
+   "vmovhlps",
+   null
+  ]
+ ],
+ "OUTS": [
+  [
+   "outsb",
+   null
+  ],
+  [
+   "outsw",
+   null
+  ],
+  [
+   "outsd",
+   null
+  ]
+ ],
+ "PALIGNR": [
+  [
+   "palignr",
+   null
+  ],
+  [
+   "vpalignr",
+   null
+  ]
+ ],
+ "MOVSX": [
+  [
+   "movsx",
+   null
+  ],
+  [
+   "movsxd",
+   null
+  ]
+ ],
+ "MINPD": [
+  [
+   "minpd",
+   null
+  ],
+  [
+   "vminpd",
+   null
+  ]
+ ],
+ "MPSADBW": [
+  [
+   "mpsadbw",
+   null
+  ],
+  [
+   "vmpsadbw",
+   null
+  ]
+ ],
+ "MOVAPD": [
+  [
+   "movapd",
+   null
+  ],
+  [
+   "vmovapd",
+   null
+  ]
+ ],
+ "PCMPISTRM": [
+  [
+   "pcmpistrm",
+   null
+  ],
+  [
+   "vpcmpistrm",
+   null
+  ]
+ ],
+ "MWAIT": [
+  [
+   "mwait",
+   null
+  ]
+ ],
+ "MOVUPD": [
+  [
+   "movupd",
+   null
+  ],
+  [
+   "vmovupd",
+   null
+  ]
+ ],
+ "PCMPESTRI": [
+  [
+   "pcmpestri",
+   null
+  ],
+  [
+   "vpcmpestri",
+   null
+  ]
+ ],
+ "MAXSD": [
+  [
+   "maxsd",
+   null
+  ],
+  [
+   "vmaxsd",
+   null
+  ]
+ ],
+ "MOVAPS": [
+  [
+   "movaps",
+   null
+  ],
+  [
+   "vmovaps",
+   null
+  ]
+ ],
+ "MASKMOVQ": [
+  [
+   "maskmovq",
+   null
+  ]
+ ],
+ "ORPD": [
+  [
+   "orpd",
+   null
+  ],
+  [
+   "vorpd",
+   null
+  ]
+ ],
+ "MOVMSKPS": [
+  [
+   "movmskps",
+   null
+  ],
+  [
+   "vmovmskps",
+   null
+  ]
+ ],
+ "LAR": [
+  [
+   "lar",
+   "descriptor"
+  ],
+  [
+   "lar",
+   "segment"
+  ]
+ ],
+ "MOVLPD": [
+  [
+   "movlpd",
+   null
+  ],
+  [
+   "vmovlpd",
+   null
+  ]
+ ],
+ "MOVUPS": [
+  [
+   "movups",
+   null
+  ],
+  [
+   "vmovups",
+   null
+  ]
+ ],
+ "PCMPGTQ": [
+  [
+   "pcmpgtq",
+   null
+  ],
+  [
+   "vpcmpgtq",
+   null
+  ]
+ ],
+ "PEXTRB": [
+  [
+   "pextrb",
+   null
+  ],
+  [
+   "pextrd",
+   null
+  ],
+  [
+   "pextrq",
+   null
+  ]
+ ],
+ "MOVLPS": [
+  [
+   "movlps",
+   null
+  ],
+  [
+   "vmovlps",
+   null
+  ]
+ ],
+ "MOVNTPD": [
+  [
+   "movntpd",
+   null
+  ],
+  [
+   "vmovntpd",
+   null
+  ]
+ ],
+ "PCMPISTRI": [
+  [
+   "pcmpistri",
+   null
+  ],
+  [
+   "vpcmpistri",
+   null
+  ]
+ ],
+ "MULSD": [
+  [
+   "mulsd",
+   null
+  ],
+  [
+   "vmulsd",
+   null
+  ]
+ ],
+ "LDS": [
+  [
+   "lds",
+   "segment"
+  ],
+  [
+   "les",
+   "segment"
+  ],
+  [
+   "lss",
+   "segment"
+  ]
+ ],
+ "PDEP": [
+  [
+   "pdep",
+   "bmi2"
+  ],
+  [
+   "pdep",
+   "pext"
+  ]
+ ],
+ "MONITOR": [
+  [
+   "monitor",
+   "mwait"
+  ]
+ ],
+ "MULPD": [
+  [
+   "mulpd",
+   null
+  ],
+  [
+   "vmulpd",
+   null
+  ]
+ ],
+ "MOVSLDUP": [
+  [
+   "movsldup",
+   null
+  ],
+  [
+   "vmovsldup",
+   null
+  ]
+ ],
+ "PAVGB": [
+  [
+   "pavgb",
+   null
+  ],
+  [
+   "pavgw",
+   null
+  ],
+  [
+   "vpavgb",
+   null
+  ]
+ ],
+ "KTESTW": [
+  [
+   "ktestw",
+   null
+  ],
+  [
+   "ktestb",
+   null
+  ],
+  [
+   "ktestd",
+   null
+  ]
+ ],
+ "MOVDQA": [
+  [
+   "movdqa",
+   null
+  ],
+  [
+   "vmovdqa",
+   null
+  ],
+  [
+   "vmovdqa32",
+   null
+  ]
+ ],
+ "LMSW": [
+  [
+   "lmsw",
+   null
+  ]
+ ],
+ "MULSS": [
+  [
+   "mulss",
+   null
+  ],
+  [
+   "vmulss",
+   null
+  ]
+ ],
+ "PBLENDW": [
+  [
+   "pblendw",
+   null
+  ],
+  [
+   "vpblendw",
+   null
+  ]
+ ],
+ "ORPS": [
+  [
+   "orps",
+   null
+  ],
+  [
+   "vorps",
+   null
+  ]
+ ],
+ "PINSRB": [
+  [
+   "pinsrb",
+   null
+  ],
+  [
+   "pinsrd",
+   null
+  ],
+  [
+   "pinsrq",
+   null
+  ]
+ ],
+ "KXORW": [
+  [
+   "kxorw",
+   null
+  ],
+  [
+   "kxorb",
+   null
+  ],
+  [
+   "kxord",
+   null
+  ]
+ ],
+ "MOVNTPS": [
+  [
+   "movntps",
+   null
+  ],
+  [
+   "vmovntps",
+   null
+  ]
+ ],
+ "PABSB": [
+  [
+   "pabsb",
+   null
+  ],
+  [
+   "pabsw",
+   null
+  ],
+  [
+   "pabsd",
+   null
+  ]
+ ],
+ "LDMXCSR": [
+  [
+   "ldmxcsr",
+   null
+  ],
+  [
+   "vldmxcsr",
+   null
+  ]
+ ],
+ "MASKMOVDQU": [
+  [
+   "maskmovdqu",
+   null
+  ],
+  [
+   "vmaskmovdqu",
+   null
+  ]
+ ],
+ "MFENCE": [
+  [
+   "mfence",
+   null
+  ]
+ ],
+ "KSHIFTRW": [
+  [
+   "kshiftrw",
+   null
+  ],
+  [
+   "kshiftrb",
+   null
+  ],
+  [
+   "kshiftrd",
+   null
+  ]
+ ],
+ "KUNPCKBW": [
+  [
+   "kunpckbw",
+   null
+  ],
+  [
+   "kunpckdq",
+   null
+  ],
+  [
+   "kunpckwd",
+   null
+  ]
+ ],
+ "LGDT": [
+  [
+   "lgdt",
+   null
+  ],
+  [
+   "lidt",
+   null
+  ]
+ ],
+ "KXNORW": [
+  [
+   "kxnorw",
+   null
+  ],
+  [
+   "kxnorb",
+   null
+  ],
+  [
+   "kxnord",
+   null
+  ]
+ ],
+ "MINSD": [
+  [
+   "minsd",
+   null
+  ],
+  [
+   "vminsd",
+   null
+  ]
+ ],
+ "PMAXUD": [
+  [
+   "pmaxud",
+   null
+  ],
+  [
+   "pmaxuq",
+   null
+  ],
+  [
+   "vpmaxud",
+   null
+  ]
+ ],
+ "PCMPGTB": [
+  [
+   "pcmpgtb",
+   null
+  ],
+  [
+   "pcmpgtw",
+   null
+  ],
+  [
+   "pcmpgtd",
+   null
+  ]
+ ],
+ "PCMPESTRM": [
+  [
+   "pcmpestrm",
+   null
+  ],
+  [
+   "vpcmpestrm",
+   null
+  ]
+ ],
+ "PHSUBSW": [
+  [
+   "phsubsw",
+   null
+  ],
+  [
+   "vphsubsw",
+   null
+  ]
+ ],
+ "MINPS": [
+  [
+   "minps",
+   null
+  ],
+  [
+   "vminps",
+   null
+  ]
+ ],
+ "PMAXUB": [
+  [
+   "pmaxub",
+   null
+  ],
+  [
+   "pmaxuw",
+   null
+  ],
+  [
+   "vpmaxub",
+   null
+  ]
+ ],
+ "PEXTRW": [
+  [
+   "pextrw",
+   null
+  ],
+  [
+   "vpextrw",
+   null
+  ]
+ ],
+ "LDDQU": [
+  [
+   "lddqu",
+   null
+  ],
+  [
+   "vlddqu",
+   null
+  ]
+ ],
+ "LAHF": [
+  [
+   "lahf",
+   null
+  ]
+ ],
+ "PCMPEQQ": [
+  [
+   "pcmpeqq",
+   null
+  ],
+  [
+   "vpcmpeqq",
+   null
+  ]
+ ],
+ "MOVHPS": [
+  [
+   "movhps",
+   null
+  ],
+  [
+   "vmovhps",
+   null
+  ]
+ ],
+ "PANDN": [
+  [
+   "pandn",
+   null
+  ],
+  [
+   "vpandn",
+   null
+  ],
+  [
+   "vpandnd",
+   null
+  ]
+ ],
+ "MOVNTI": [
+  [
+   "movnti",
+   null
+  ]
+ ],
+ "PACKSSWB": [
+  [
+   "packsswb",
+   null
+  ],
+  [
+   "packssdw",
+   null
+  ],
+  [
+   "vpacksswb",
+   null
+  ]
+ ],
+ "LSL": [
+  [
+   "lsl",
+   "descriptor"
+  ],
+  [
+   "lsl",
+   "segment"
+  ]
+ ],
+ "LOADIWKEY": [
+  [
+   "loadiwkey",
+   null
+  ]
+ ],
+ "LDTILECFG": [
+  [
+   "ldtilecfg",
+   null
+  ]
+ ],
+ "PADDB": [
+  [
+   "paddb",
+   null
+  ],
+  [
+   "paddw",
+   null
+  ],
+  [
+   "paddd",
+   null
+  ]
+ ],
+ "MOVDQU": [
+  [
+   "movdqu",
+   null
+  ],
+  [
+   "vmovdqu",
+   null
+  ],
+  [
+   "vmovdqu8",
+   null
+  ]
+ ],
+ "PAUSE": [
+  [
+   "pause instruction",
+   null
+  ],
+  [
+   "pause",
+   "spin"
+  ]
+ ],
+ "PINSRW": [
+  [
+   "pinsrw",
+   null
+  ],
+  [
+   "vpinsrw",
+   null
+  ]
+ ],
+ "MOVDDUP": [
+  [
+   "movddup",
+   null
+  ],
+  [
+   "vmovddup",
+   null
+  ]
+ ],
+ "ROUNDSD": [
+  [
+   "roundsd",
+   null
+  ],
+  [
+   "vroundsd",
+   null
+  ]
+ ],
+ "PTWRITE": [
+  [
+   "ptwrite",
+   null
+  ]
+ ],
+ "SERIALIZE": [
+  [
+   "serialize",
+   "x86"
+  ],
+  [
+   "serialize",
+   "cpuid"
+  ]
+ ],
+ "UNPCKLPD": [
+  [
+   "unpcklpd",
+   null
+  ],
+  [
+   "vunpcklpd",
+   null
+  ]
+ ],
+ "SUBPD": [
+  [
+   "subpd",
+   null
+  ],
+  [
+   "vsubpd",
+   null
+  ]
+ ],
+ "RSTORSSP": [
+  [
+   "rstorssp",
+   null
+  ]
+ ],
+ "TILERELEASE": [
+  [
+   "tilerelease",
+   null
+  ]
+ ],
+ "POR": [
+  [
+   "por",
+   "xmm"
+  ],
+  [
+   "vpor",
+   null
+  ]
+ ],
+ "SGDT": [
+  [
+   "sgdt",
+   null
+  ]
+ ],
+ "STUI": [
+  [
+   "stui",
+   null
+  ]
+ ],
+ "RDFSBASE": [
+  [
+   "rdfsbase",
+   null
+  ],
+  [
+   "rdgsbase",
+   null
+  ]
+ ],
+ "SHA256MSG2": [
+  [
+   "sha256msg2",
+   null
+  ]
+ ],
+ "PSHUFD": [
+  [
+   "pshufd",
+   null
+  ],
+  [
+   "vpshufd",
+   null
+  ]
+ ],
+ "STOS": [
+  [
+   "stosb",
+   null
+  ],
+  [
+   "stosd",
+   null
+  ],
+  [
+   "stosq",
+   null
+  ]
+ ],
+ "PREFETCHh": [
+  [
+   "prefetcht0",
+   null
+  ],
+  [
+   "prefetchnta",
+   null
+  ],
+  [
+   "prefetcht1",
+   null
+  ]
+ ],
+ "PSHUFW": [
+  [
+   "pshufw",
+   null
+  ]
+ ],
+ "SUBSS": [
+  [
+   "subss",
+   null
+  ],
+  [
+   "vsubss",
+   null
+  ]
+ ],
+ "SLDT": [
+  [
+   "sldt",
+   null
+  ]
+ ],
+ "UCOMISS": [
+  [
+   "ucomiss",
+   null
+  ],
+  [
+   "vucomiss",
+   null
+  ]
+ ],
+ "PSADBW": [
+  [
+   "psadbw",
+   null
+  ],
+  [
+   "vpsadbw",
+   null
+  ]
+ ],
+ "PUNPCKLBW": [
+  [
+   "punpcklbw",
+   null
+  ],
+  [
+   "punpcklwd",
+   null
+  ],
+  [
+   "punpckldq",
+   null
+  ]
+ ],
+ "RDSEED": [
+  [
+   "rdseed",
+   null
+  ]
+ ],
+ "UMONITOR": [
+  [
+   "umonitor",
+   null
+  ]
+ ],
+ "STI": [
+  [
+   "sti",
+   "interrupt"
+  ]
+ ],
+ "PMULDQ": [
+  [
+   "pmuldq",
+   null
+  ],
+  [
+   "vpmuldq",
+   null
+  ]
+ ],
+ "PSRLW": [
+  [
+   "psrlw",
+   null
+  ],
+  [
+   "psrld",
+   null
+  ],
+  [
+   "psrlq",
+   null
+  ]
+ ],
+ "SAVEPREVSSP": [
+  [
+   "saveprevssp",
+   null
+  ]
+ ],
+ "SHUFPD": [
+  [
+   "shufpd",
+   null
+  ],
+  [
+   "vshufpd",
+   null
+  ]
+ ],
+ "PMOVZX": [
+  [
+   "pmovzx",
+   null
+  ],
+  [
+   "pmovzxbw",
+   null
+  ],
+  [
+   "pmovzxwd",
+   null
+  ]
+ ],
+ "SAHF": [
+  [
+   "sahf",
+   null
+  ]
+ ],
+ "SIDT": [
+  [
+   "sidt",
+   null
+  ]
+ ],
+ "TILELOADD": [
+  [
+   "tileloadd",
+   null
+  ],
+  [
+   "tileloaddt1",
+   null
+  ]
+ ],
+ "SHA1NEXTE": [
+  [
+   "sha1nexte",
+   null
+  ]
+ ],
+ "SHA256MSG1": [
+  [
+   "sha256msg1",
+   null
+  ]
+ ],
+ "PSIGNB": [
+  [
+   "psignb",
+   null
+  ],
+  [
+   "psignw",
+   null
+  ],
+  [
+   "psignd",
+   null
+  ]
+ ],
+ "SUBSD": [
+  [
+   "subsd",
+   null
+  ],
+  [
+   "vsubsd",
+   null
+  ]
+ ],
+ "SETSSBSY": [
+  [
+   "setssbsy",
+   null
+  ]
+ ],
+ "UD": [
+  [
+   "ud2",
+   "instruction"
+  ]
+ ],
+ "SQRTSS": [
+  [
+   "sqrtss",
+   null
+  ],
+  [
+   "vsqrtss",
+   null
+  ]
+ ],
+ "STMXCSR": [
+  [
+   "stmxcsr",
+   null
+  ],
+  [
+   "vstmxcsr",
+   null
+  ]
+ ],
+ "TILESTORED": [
+  [
+   "tilestored",
+   null
+  ]
+ ],
+ "SYSRET": [
+  [
+   "sysret",
+   null
+  ]
+ ],
+ "PXOR": [
+  [
+   "pxor",
+   null
+  ],
+  [
+   "vpxor",
+   null
+  ]
+ ],
+ "ROUNDSS": [
+  [
+   "roundss",
+   null
+  ],
+  [
+   "vroundss",
+   null
+  ]
+ ],
+ "UCOMISD": [
+  [
+   "ucomisd",
+   null
+  ],
+  [
+   "vucomisd",
+   null
+  ]
+ ],
+ "RDMSR": [
+  [
+   "rdmsr",
+   null
+  ]
+ ],
+ "SYSEXIT": [
+  [
+   "sysexit",
+   null
+  ]
+ ],
+ "TZCNT": [
+  [
+   "tzcnt",
+   null
+  ]
+ ],
+ "RSQRTPS": [
+  [
+   "rsqrtps",
+   null
+  ],
+  [
+   "vrsqrtps",
+   null
+  ]
+ ],
+ "TPAUSE": [
+  [
+   "tpause",
+   null
+  ]
+ ],
+ "PMULUDQ": [
+  [
+   "pmuludq",
+   null
+  ],
+  [
+   "vpmuludq",
+   null
+  ]
+ ],
+ "TILEZERO": [
+  [
+   "tilezero",
+   null
+  ]
+ ],
+ "STD": [
+  [
+   "std",
+   "direction"
+  ]
+ ],
+ "SENDUIPI": [
+  [
+   "senduipi",
+   null
+  ]
+ ],
+ "PSLLDQ": [
+  [
+   "pslldq",
+   null
+  ],
+  [
+   "vpslldq",
+   null
+  ]
+ ],
+ "SARX": [
+  [
+   "sarx",
+   null
+  ],
+  [
+   "shlx",
+   null
+  ],
+  [
+   "shrx",
+   null
+  ]
+ ],
+ "SUBPS": [
+  [
+   "subps",
+   null
+  ],
+  [
+   "vsubps",
+   null
+  ]
+ ],
+ "PSHUFHW": [
+  [
+   "pshufhw",
+   null
+  ],
+  [
+   "vpshufhw",
+   null
+  ]
+ ],
+ "SHA1MSG2": [
+  [
+   "sha1msg2",
+   null
+  ]
+ ],
+ "STAC": [
+  [
+   "stac",
+   "smap"
+  ]
+ ],
+ "RCL": [
+  [
+   "rol",
+   "x86"
+  ],
+  [
+   "ror",
+   "x86"
+  ],
+  [
+   "rcl",
+   "x86"
+  ]
+ ],
+ "RCPSS": [
+  [
+   "rcpss",
+   null
+  ],
+  [
+   "vrcpss",
+   null
+  ]
+ ],
+ "PMOVMSKB": [
+  [
+   "pmovmskb",
+   null
+  ],
+  [
+   "vpmovmskb",
+   null
+  ]
+ ],
+ "UIRET": [
+  [
+   "uiret",
+   null
+  ]
+ ],
+ "UMWAIT": [
+  [
+   "umwait",
+   null
+  ]
+ ],
+ "POPA": [
+  [
+   "popad",
+   null
+  ],
+  [
+   "popa",
+   "x86"
+  ]
+ ],
+ "ROUNDPD": [
+  [
+   "roundpd",
+   null
+  ],
+  [
+   "vroundpd",
+   null
+  ]
+ ],
+ "PUNPCKHBW": [
+  [
+   "punpckhbw",
+   null
+  ],
+  [
+   "punpckhwd",
+   null
+  ],
+  [
+   "punpckhdq",
+   null
+  ]
+ ],
+ "UNPCKHPS": [
+  [
+   "unpckhps",
+   null
+  ],
+  [
+   "vunpckhps",
+   null
+  ]
+ ],
+ "PMULHW": [
+  [
+   "pmulhw",
+   null
+  ],
+  [
+   "vpmulhw",
+   null
+  ]
+ ],
+ "PSLLW": [
+  [
+   "psllw",
+   null
+  ],
+  [
+   "pslld",
+   null
+  ],
+  [
+   "psllq",
+   null
+  ]
+ ],
+ "PSHUFB": [
+  [
+   "pshufb",
+   null
+  ],
+  [
+   "vpshufb",
+   null
+  ]
+ ],
+ "PTEST": [
+  [
+   "ptest",
+   "sse4"
+  ],
+  [
+   "vptest",
+   null
+  ]
+ ],
+ "SQRTSD": [
+  [
+   "sqrtsd",
+   null
+  ],
+  [
+   "vsqrtsd",
+   null
+  ]
+ ],
+ "PMINUD": [
+  [
+   "pminud",
+   null
+  ],
+  [
+   "vpminud",
+   null
+  ],
+  [
+   "pminuq",
+   null
+  ]
+ ],
+ "STC": [
+  [
+   "stc",
+   "carry"
+  ]
+ ],
+ "PSHUFLW": [
+  [
+   "pshuflw",
+   null
+  ],
+  [
+   "vpshuflw",
+   null
+  ]
+ ],
+ "SQRTPS": [
+  [
+   "sqrtps",
+   null
+  ],
+  [
+   "vsqrtps",
+   null
+  ]
+ ],
+ "PREFETCHW": [
+  [
+   "prefetchw",
+   null
+  ]
+ ],
+ "UNPCKHPD": [
+  [
+   "unpckhpd",
+   null
+  ],
+  [
+   "vunpckhpd",
+   null
+  ]
+ ],
+ "ROUNDPS": [
+  [
+   "roundps",
+   null
+  ],
+  [
+   "vroundps",
+   null
+  ]
+ ],
+ "SCAS": [
+  [
+   "scasb",
+   null
+  ],
+  [
+   "scasd",
+   null
+  ],
+  [
+   "scas",
+   "x86"
+  ]
+ ],
+ "TDPBF16PS": [
+  [
+   "tdpbf16ps",
+   null
+  ]
+ ],
+ "RSM": [
+  [
+   "rsm",
+   "smm"
+  ]
+ ],
+ "SBB": [
+  [
+   "sbb",
+   "carry"
+  ],
+  [
+   "sbb",
+   "x86"
+  ]
+ ],
+ "SHA256RNDS2": [
+  [
+   "sha256rnds2",
+   null
+  ]
+ ],
+ "STR": [
+  [
+   "str",
+   "ltr"
+  ]
+ ],
+ "SHLD": [
+  [
+   "shld",
+   "x86"
+  ],
+  [
+   "shld",
+   "assembly"
+  ]
+ ],
+ "RORX": [
+  [
+   "rorx",
+   null
+  ]
+ ],
+ "SHA1MSG1": [
+  [
+   "sha1msg1",
+   null
+  ]
+ ],
+ "PMINUB": [
+  [
+   "pminub",
+   null
+  ],
+  [
+   "vpminub",
+   null
+  ],
+  [
+   "pminuw",
+   null
+  ]
+ ],
+ "RDSSPD": [
+  [
+   "rdsspd",
+   null
+  ],
+  [
+   "rdsspq",
+   null
+  ]
+ ],
+ "SMSW": [
+  [
+   "smsw",
+   null
+  ]
+ ],
+ "RDPKRU": [
+  [
+   "rdpkru",
+   null
+  ]
+ ],
+ "SQRTPD": [
+  [
+   "sqrtpd",
+   null
+  ],
+  [
+   "vsqrtpd",
+   null
+  ]
+ ],
+ "SHRD": [
+  [
+   "shrd",
+   "x86"
+  ],
+  [
+   "shrd",
+   "assembly"
+  ]
+ ],
+ "PSRLDQ": [
+  [
+   "psrldq",
+   null
+  ],
+  [
+   "vpsrldq",
+   null
+  ]
+ ],
+ "PMULLD": [
+  [
+   "pmulld",
+   null
+  ],
+  [
+   "vpmulld",
+   null
+  ],
+  [
+   "pmullq",
+   null
+  ]
+ ],
+ "RDTSCP": [
+  [
+   "rdtscp",
+   null
+  ]
+ ],
+ "PSRAW": [
+  [
+   "psraw",
+   null
+  ],
+  [
+   "psrad",
+   null
+  ],
+  [
+   "psraq",
+   null
+  ]
+ ],
+ "RSQRTSS": [
+  [
+   "rsqrtss",
+   null
+  ],
+  [
+   "vrsqrtss",
+   null
+  ]
+ ],
+ "RDPID": [
+  [
+   "rdpid",
+   null
+  ]
+ ],
+ "POPF": [
+  [
+   "popf",
+   null
+  ],
+  [
+   "popfd",
+   null
+  ],
+  [
+   "popfq",
+   null
+  ]
+ ],
+ "TESTUI": [
+  [
+   "testui",
+   null
+  ]
+ ],
+ "PSUBSB": [
+  [
+   "psubsb",
+   null
+  ],
+  [
+   "psubsw",
+   null
+  ]
+ ],
+ "PSUBUSB": [
+  [
+   "psubusb",
+   null
+  ],
+  [
+   "psubusw",
+   null
+  ]
+ ],
+ "TDPBSSD": [
+  [
+   "tdpbssd",
+   null
+  ],
+  [
+   "tdpbusd",
+   null
+  ],
+  [
+   "tdpbuud",
+   null
+  ]
+ ],
+ "PSUBB": [
+  [
+   "psubb",
+   null
+  ],
+  [
+   "psubw",
+   null
+  ],
+  [
+   "psubd",
+   null
+  ]
+ ],
+ "RCPPS": [
+  [
+   "rcpps",
+   null
+  ],
+  [
+   "vrcpps",
+   null
+  ]
+ ],
+ "PMULHRSW": [
+  [
+   "pmulhrsw",
+   null
+  ],
+  [
+   "vpmulhrsw",
+   null
+  ]
+ ],
+ "PMULLW": [
+  [
+   "pmullw",
+   null
+  ],
+  [
+   "vpmullw",
+   null
+  ]
+ ],
+ "PMOVSX": [
+  [
+   "pmovsx",
+   null
+  ],
+  [
+   "pmovsxbw",
+   null
+  ],
+  [
+   "pmovsxwd",
+   null
+  ]
+ ],
+ "PSUBQ": [
+  [
+   "psubq",
+   null
+  ],
+  [
+   "vpsubq",
+   null
+  ]
+ ],
+ "RDPMC": [
+  [
+   "rdpmc",
+   null
+  ]
+ ],
+ "SHUFPS": [
+  [
+   "shufps",
+   null
+  ],
+  [
+   "vshufps",
+   null
+  ]
+ ],
+ "STTILECFG": [
+  [
+   "sttilecfg",
+   null
+  ]
+ ],
+ "SWAPGS": [
+  [
+   "swapgs",
+   null
+  ]
+ ],
+ "PMULHUW": [
+  [
+   "pmulhuw",
+   null
+  ],
+  [
+   "vpmulhuw",
+   null
+  ]
+ ],
+ "SFENCE": [
+  [
+   "sfence",
+   null
+  ]
+ ],
+ "SHA1RNDS4": [
+  [
+   "sha1rnds4",
+   null
+  ]
+ ],
+ "VCVTTPS2UQQ": [
+  [
+   "vcvttps2uqq",
+   null
+  ]
+ ],
+ "VCVTUSI2SD": [
+  [
+   "vcvtusi2sd",
+   null
+  ]
+ ],
+ "VFIXUPIMMSD": [
+  [
+   "vfixupimmsd",
+   null
+  ]
+ ],
+ "VFNMSUB132SS": [
+  [
+   "vfnmsub132ss",
+   null
+  ],
+  [
+   "vfnmsub213ss",
+   null
+  ],
+  [
+   "vfnmsub231ss",
+   null
+  ]
+ ],
+ "VFMSUB132PH": [
+  [
+   "vfmsub132ph",
+   null
+  ],
+  [
+   "vfmsub213ph",
+   null
+  ],
+  [
+   "vfmsub231ph",
+   null
+  ]
+ ],
+ "VCVTTPS2UDQ": [
+  [
+   "vcvttps2udq",
+   null
+  ]
+ ],
+ "VCVTNEPS2BF16": [
+  [
+   "vcvtneps2bf16",
+   null
+  ]
+ ],
+ "VCVTPH2QQ": [
+  [
+   "vcvtph2qq",
+   null
+  ]
+ ],
+ "VCVTPH2UQQ": [
+  [
+   "vcvtph2uqq",
+   null
+  ]
+ ],
+ "VFPCLASSSD": [
+  [
+   "vfpclasssd",
+   null
+  ]
+ ],
+ "VCVTTPH2UDQ": [
+  [
+   "vcvttph2udq",
+   null
+  ]
+ ],
+ "VCVTPH2W": [
+  [
+   "vcvtph2w",
+   null
+  ]
+ ],
+ "VFCMADDCSH": [
+  [
+   "vfcmaddcsh",
+   null
+  ],
+  [
+   "vfmaddcsh",
+   null
+  ]
+ ],
+ "VFMADD132PD": [
+  [
+   "vfmadd132pd",
+   null
+  ],
+  [
+   "vfmadd213pd",
+   null
+  ],
+  [
+   "vfmadd231pd",
+   null
+  ]
+ ],
+ "VFMSUBADD132PS": [
+  [
+   "vfmsubadd132ps",
+   null
+  ],
+  [
+   "vfmsubadd213ps",
+   null
+  ],
+  [
+   "vfmsubadd231ps",
+   null
+  ]
+ ],
+ "VCVTSH2USI": [
+  [
+   "vcvtsh2usi",
+   null
+  ]
+ ],
+ "VFPCLASSPS": [
+  [
+   "vfpclassps",
+   null
+  ]
+ ],
+ "VCVTUSI2SH": [
+  [
+   "vcvtusi2sh",
+   null
+  ]
+ ],
+ "VCVTUDQ2PH": [
+  [
+   "vcvtudq2ph",
+   null
+  ]
+ ],
+ "VERR": [
+  [
+   "verr",
+   null
+  ],
+  [
+   "verw",
+   null
+  ]
+ ],
+ "VCVTPH2PS": [
+  [
+   "vcvtph2ps",
+   null
+  ],
+  [
+   "vcvtph2psx",
+   null
+  ]
+ ],
+ "VPCOMPRESSB": [
+  [
+   "vpcompressb",
+   null
+  ],
+  [
+   "vpcompressw",
+   null
+  ],
+  [
+   "vcompressw",
+   null
+  ]
+ ],
+ "VFMADDSUB132PS": [
+  [
+   "vfmaddsub132ps",
+   null
+  ],
+  [
+   "vfmaddsub213ps",
+   null
+  ],
+  [
+   "vfmaddsub231ps",
+   null
+  ]
+ ],
+ "VCVTPH2UW": [
+  [
+   "vcvtph2uw",
+   null
+  ]
+ ],
+ "VCVTUDQ2PD": [
+  [
+   "vcvtudq2pd",
+   null
+  ]
+ ],
+ "VFNMADD132SD": [
+  [
+   "vfnmadd132sd",
+   null
+  ],
+  [
+   "vfnmadd213sd",
+   null
+  ],
+  [
+   "vfnmadd231sd",
+   null
+  ]
+ ],
+ "VADDPH": [
+  [
+   "vaddph",
+   null
+  ]
+ ],
+ "VCVTTPD2UDQ": [
+  [
+   "vcvttpd2udq",
+   null
+  ]
+ ],
+ "VFNMADD132PD": [
+  [
+   "vfnmadd132pd",
+   null
+  ],
+  [
+   "vfnmadd213pd",
+   null
+  ],
+  [
+   "vfnmadd231pd",
+   null
+  ]
+ ],
+ "VCVTSI2SH": [
+  [
+   "vcvtsi2sh",
+   null
+  ]
+ ],
+ "VFMADD132SS": [
+  [
+   "vfmadd132ss",
+   null
+  ],
+  [
+   "vfmadd213ss",
+   null
+  ],
+  [
+   "vfmadd231ss",
+   null
+  ]
+ ],
+ "VCMPPH": [
+  [
+   "vcmpph",
+   null
+  ]
+ ],
+ "VCOMPRESSPD": [
+  [
+   "vcompresspd",
+   null
+  ]
+ ],
+ "VEXPANDPD": [
+  [
+   "vexpandpd",
+   null
+  ]
+ ],
+ "VFMADD132PS": [
+  [
+   "vfmadd132ps",
+   null
+  ],
+  [
+   "vfmadd213ps",
+   null
+  ],
+  [
+   "vfmadd231ps",
+   null
+  ]
+ ],
+ "VFIXUPIMMSS": [
+  [
+   "vfixupimmss",
+   null
+  ]
+ ],
+ "VCVTPS2PH": [
+  [
+   "vcvtps2ph",
+   null
+  ]
+ ],
+ "VCVTNE2PS2BF16": [
+  [
+   "vcvtne2ps2bf16",
+   null
+  ]
+ ],
+ "VCVTSH2SI": [
+  [
+   "vcvtsh2si",
+   null
+  ]
+ ],
+ "VCVTUQQ2PS": [
+  [
+   "vcvtuqq2ps",
+   null
+  ]
+ ],
+ "VCVTTPD2QQ": [
+  [
+   "vcvttpd2qq",
+   null
+  ]
+ ],
+ "VCVTPH2UDQ": [
+  [
+   "vcvtph2udq",
+   null
+  ]
+ ],
+ "VCOMPRESSPS": [
+  [
+   "vcompressps",
+   null
+  ]
+ ],
+ "VCVTPD2QQ": [
+  [
+   "vcvtpd2qq",
+   null
+  ]
+ ],
+ "VCVTPH2DQ": [
+  [
+   "vcvtph2dq",
+   null
+  ]
+ ],
+ "VALIGND": [
+  [
+   "valignd",
+   null
+  ],
+  [
+   "valignq",
+   null
+  ]
+ ],
+ "VCVTSS2USI": [
+  [
+   "vcvtss2usi",
+   null
+  ]
+ ],
+ "VCVTTSH2USI": [
+  [
+   "vcvttsh2usi",
+   null
+  ]
+ ],
+ "VFNMSUB132PS": [
+  [
+   "vfnmsub132ps",
+   null
+  ],
+  [
+   "vfnmsub213ps",
+   null
+  ],
+  [
+   "vfnmsub231ps",
+   null
+  ]
+ ],
+ "VCVTSD2USI": [
+  [
+   "vcvtsd2usi",
+   null
+  ]
+ ],
+ "VCVTTPD2UQQ": [
+  [
+   "vcvttpd2uqq",
+   null
+  ]
+ ],
+ "VCVTUW2PH": [
+  [
+   "vcvtuw2ph",
+   null
+  ]
+ ],
+ "VCVTPS2UQQ": [
+  [
+   "vcvtps2uqq",
+   null
+  ]
+ ],
+ "VCVTUDQ2PS": [
+  [
+   "vcvtudq2ps",
+   null
+  ]
+ ],
+ "VCVTQQ2PH": [
+  [
+   "vcvtqq2ph",
+   null
+  ]
+ ],
+ "VFMADD132SH": [
+  [
+   "vfmadd132sh",
+   null
+  ],
+  [
+   "vfmadd213sh",
+   null
+  ],
+  [
+   "vfmadd231sh",
+   null
+  ]
+ ],
+ "VFMSUBADD132PD": [
+  [
+   "vfmsubadd132pd",
+   null
+  ],
+  [
+   "vfmsubadd213pd",
+   null
+  ],
+  [
+   "vfmsubadd231pd",
+   null
+  ]
+ ],
+ "VCVTUQQ2PD": [
+  [
+   "vcvtuqq2pd",
+   null
+  ]
+ ],
+ "VCVTTPH2QQ": [
+  [
+   "vcvttph2qq",
+   null
+  ]
+ ],
+ "VFNMADD132SS": [
+  [
+   "vfnmadd132ss",
+   null
+  ],
+  [
+   "vfnmadd213ss",
+   null
+  ],
+  [
+   "vfnmadd231ss",
+   null
+  ]
+ ],
+ "VFMADDRND231PD": [
+  [
+   "vfmaddrnd231pd",
+   null
+  ]
+ ],
+ "VEXTRACTF128": [
+  [
+   "vextractf128",
+   null
+  ],
+  [
+   "vextractf32x4",
+   null
+  ],
+  [
+   "vextractf64x4",
+   null
+  ]
+ ],
+ "VCMPSH": [
+  [
+   "vcmpsh",
+   null
+  ]
+ ],
+ "VCVTSH2SS": [
+  [
+   "vcvtsh2ss",
+   null
+  ]
+ ],
+ "VFMSUB132SS": [
+  [
+   "vfmsub132ss",
+   null
+  ],
+  [
+   "vfmsub213ss",
+   null
+  ],
+  [
+   "vfmsub231ss",
+   null
+  ]
+ ],
+ "VEXPANDPS": [
+  [
+   "vexpandps",
+   null
+  ]
+ ],
+ "VFMSUB132PS": [
+  [
+   "vfmsub132ps",
+   null
+  ],
+  [
+   "vfmsub213ps",
+   null
+  ],
+  [
+   "vfmsub231ps",
+   null
+  ]
+ ],
+ "VFMADDSUB132PH": [
+  [
+   "vfmaddsub132ph",
+   null
+  ],
+  [
+   "vfmaddsub213ph",
+   null
+  ],
+  [
+   "vfmaddsub231ph",
+   null
+  ]
+ ],
+ "VCVTPD2UQQ": [
+  [
+   "vcvtpd2uqq",
+   null
+  ]
+ ],
+ "VFIXUPIMMPD": [
+  [
+   "vfixupimmpd",
+   null
+  ]
+ ],
+ "VFPCLASSPH": [
+  [
+   "vfpclassph",
+   null
+  ]
+ ],
+ "VADDSH": [
+  [
+   "vaddsh",
+   null
+  ]
+ ],
+ "VCVTTSH2SI": [
+  [
+   "vcvttsh2si",
+   null
+  ]
+ ],
+ "VFCMULCPH": [
+  [
+   "vfcmulcph",
+   null
+  ],
+  [
+   "vfmulcph",
+   null
+  ]
+ ],
+ "VCVTPS2PHX": [
+  [
+   "vcvtps2phx",
+   null
+  ]
+ ],
+ "VFNMSUB132SD": [
+  [
+   "vfnmsub132sd",
+   null
+  ],
+  [
+   "vfnmsub213sd",
+   null
+  ],
+  [
+   "vfnmsub231sd",
+   null
+  ]
+ ],
+ "VFMSUB132SH": [
+  [
+   "vfmsub132sh",
+   null
+  ],
+  [
+   "vfmsub213sh",
+   null
+  ],
+  [
+   "vfmsub231sh",
+   null
+  ]
+ ],
+ "VCVTPD2PH": [
+  [
+   "vcvtpd2ph",
+   null
+  ]
+ ],
+ "VCVTPS2QQ": [
+  [
+   "vcvtps2qq",
+   null
+  ]
+ ],
+ "UNPCKLPS": [
+  [
+   "unpcklps",
+   null
+  ],
+  [
+   "vunpcklps",
+   null
+  ]
+ ],
+ "VCVTTPH2DQ": [
+  [
+   "vcvttph2dq",
+   null
+  ]
+ ],
+ "VFMADDSUB132PD": [
+  [
+   "vfmaddsub132pd",
+   null
+  ],
+  [
+   "vfmaddsub213pd",
+   null
+  ],
+  [
+   "vfmaddsub231pd",
+   null
+  ]
+ ],
+ "VFCMULCSH": [
+  [
+   "vfcmulcsh",
+   null
+  ],
+  [
+   "vfmulcsh",
+   null
+  ]
+ ],
+ "VDIVPH": [
+  [
+   "vdivph",
+   null
+  ]
+ ],
+ "VCVTTPH2UQQ": [
+  [
+   "vcvttph2uqq",
+   null
+  ]
+ ],
+ "VFPCLASSSH": [
+  [
+   "vfpclasssh",
+   null
+  ]
+ ],
+ "VDBPSADBW": [
+  [
+   "vdbpsadbw",
+   null
+  ]
+ ],
+ "VCVTW2PH": [
+  [
+   "vcvtw2ph",
+   null
+  ]
+ ],
+ "VCVTUQQ2PH": [
+  [
+   "vcvtuqq2ph",
+   null
+  ]
+ ],
+ "VCVTPD2UDQ": [
+  [
+   "vcvtpd2udq",
+   null
+  ]
+ ],
+ "VBROADCAST": [
+  [
+   "vbroadcast",
+   null
+  ],
+  [
+   "vbroadcastss",
+   null
+  ],
+  [
+   "vbroadcastsd",
+   null
+  ]
+ ],
+ "VEXTRACTI128": [
+  [
+   "vextracti128",
+   null
+  ],
+  [
+   "vextracti32x4",
+   null
+  ],
+  [
+   "vextracti64x4",
+   null
+  ]
+ ],
+ "VCVTSH2SD": [
+  [
+   "vcvtsh2sd",
+   null
+  ]
+ ],
+ "VFMSUBADD132PH": [
+  [
+   "vfmsubadd132ph",
+   null
+  ],
+  [
+   "vfmsubadd213ph",
+   null
+  ],
+  [
+   "vfmsubadd231ph",
+   null
+  ]
+ ],
+ "VCVTPS2UDQ": [
+  [
+   "vcvtps2udq",
+   null
+  ]
+ ],
+ "VFNMSUB132PD": [
+  [
+   "vfnmsub132pd",
+   null
+  ],
+  [
+   "vfnmsub213pd",
+   null
+  ],
+  [
+   "vfnmsub231pd",
+   null
+  ]
+ ],
+ "VCVTSD2SH": [
+  [
+   "vcvtsd2sh",
+   null
+  ]
+ ],
+ "VCVTQQ2PD": [
+  [
+   "vcvtqq2pd",
+   null
+  ]
+ ],
+ "VCVTUSI2SS": [
+  [
+   "vcvtusi2ss",
+   null
+  ]
+ ],
+ "VFCMADDCPH": [
+  [
+   "vfcmaddcph",
+   null
+  ],
+  [
+   "vfmaddcph",
+   null
+  ]
+ ],
+ "VCOMISH": [
+  [
+   "vcomish",
+   null
+  ]
+ ],
+ "VFMSUB132SD": [
+  [
+   "vfmsub132sd",
+   null
+  ],
+  [
+   "vfmsub213sd",
+   null
+  ],
+  [
+   "vfmsub231sd",
+   null
+  ]
+ ],
+ "VCVTPH2PD": [
+  [
+   "vcvtph2pd",
+   null
+  ]
+ ],
+ "VCVTTSS2USI": [
+  [
+   "vcvttss2usi",
+   null
+  ]
+ ],
+ "VCVTTPH2W": [
+  [
+   "vcvttph2w",
+   null
+  ]
+ ],
+ "VCVTTPH2UW": [
+  [
+   "vcvttph2uw",
+   null
+  ]
+ ],
+ "VCVTQQ2PS": [
+  [
+   "vcvtqq2ps",
+   null
+  ]
+ ],
+ "VFMADD132PH": [
+  [
+   "vfmadd132ph",
+   null
+  ],
+  [
+   "vfmadd213ph",
+   null
+  ],
+  [
+   "vfmadd231ph",
+   null
+  ]
+ ],
+ "VCVTTPS2QQ": [
+  [
+   "vcvttps2qq",
+   null
+  ]
+ ],
+ "VCVTTSD2USI": [
+  [
+   "vcvttsd2usi",
+   null
+  ]
+ ],
+ "VCVTDQ2PH": [
+  [
+   "vcvtdq2ph",
+   null
+  ]
+ ],
+ "VFIXUPIMMPS": [
+  [
+   "vfixupimmps",
+   null
+  ]
+ ],
+ "VDPBF16PS": [
+  [
+   "vdpbf16ps",
+   null
+  ]
+ ],
+ "VFMADD132SD": [
+  [
+   "vfmadd132sd",
+   null
+  ],
+  [
+   "vfmadd213sd",
+   null
+  ],
+  [
+   "vfmadd231sd",
+   null
+  ]
+ ],
+ "VFNMADD132PS": [
+  [
+   "vfnmadd132ps",
+   null
+  ],
+  [
+   "vfnmadd213ps",
+   null
+  ],
+  [
+   "vfnmadd231ps",
+   null
+  ]
+ ],
+ "VFMSUB132PD": [
+  [
+   "vfmsub132pd",
+   null
+  ],
+  [
+   "vfmsub213pd",
+   null
+  ],
+  [
+   "vfmsub231pd",
+   null
+  ]
+ ],
+ "VFPCLASSPD": [
+  [
+   "vfpclasspd",
+   null
+  ]
+ ],
+ "VDIVSH": [
+  [
+   "vdivsh",
+   null
+  ]
+ ],
+ "VBLENDMPD": [
+  [
+   "vblendmpd",
+   null
+  ],
+  [
+   "vblendmps",
+   null
+  ]
+ ],
+ "VCVTSS2SH": [
+  [
+   "vcvtss2sh",
+   null
+  ]
+ ],
+ "VRCP14PS": [
+  [
+   "vrcp14ps",
+   null
+  ]
+ ],
+ "VRNDSCALEPS": [
+  [
+   "vrndscaleps",
+   null
+  ]
+ ],
+ "VPERM2F128": [
+  [
+   "vperm2f128",
+   null
+  ]
+ ],
+ "VINSERTI128": [
+  [
+   "vinserti128",
+   null
+  ],
+  [
+   "vinserti32x4",
+   null
+  ],
+  [
+   "vinserti64x4",
+   null
+  ]
+ ],
+ "VPEXPANDB": [
+  [
+   "vpexpandb",
+   null
+  ],
+  [
+   "vpexpandw",
+   null
+  ]
+ ],
+ "VGETEXPSS": [
+  [
+   "vgetexpss",
+   null
+  ]
+ ],
+ "VSCALEFPD": [
+  [
+   "vscalefpd",
+   null
+  ]
+ ],
+ "VMAXPH": [
+  [
+   "vmaxph",
+   null
+  ]
+ ],
+ "VPMOVWB": [
+  [
+   "vpmovwb",
+   null
+  ],
+  [
+   "vpmovswb",
+   null
+  ],
+  [
+   "vpmovuswb",
+   null
+  ]
+ ],
+ "VPMASKMOV": [
+  [
+   "vpmaskmovd",
+   null
+  ],
+  [
+   "vpmaskmovq",
+   null
+  ],
+  [
+   "vpmaskmov",
+   null
+  ]
+ ],
+ "VPERMB": [
+  [
+   "vpermb",
+   null
+  ]
+ ],
+ "VPCMPW": [
+  [
+   "vpcmpw",
+   null
+  ],
+  [
+   "vpcmpuw",
+   null
+  ]
+ ],
+ "VINSERTF128": [
+  [
+   "vinsertf128",
+   null
+  ],
+  [
+   "vinsertf32x4",
+   null
+  ],
+  [
+   "vinsertf64x4",
+   null
+  ]
+ ],
+ "VREDUCESH": [
+  [
+   "vreducesh",
+   null
+  ]
+ ],
+ "VRNDSCALESD": [
+  [
+   "vrndscalesd",
+   null
+  ]
+ ],
+ "VRCPSH": [
+  [
+   "vrcpsh",
+   null
+  ]
+ ],
+ "VMOVW": [
+  [
+   "vmovw",
+   null
+  ]
+ ],
+ "VPOPCNT": [
+  [
+   "vpopcntd",
+   null
+  ],
+  [
+   "vpopcntq",
+   null
+  ],
+  [
+   "vpopcnt",
+   null
+  ]
+ ],
+ "VPBLENDMB": [
+  [
+   "vpblendmb",
+   null
+  ],
+  [
+   "vpblendmw",
+   null
+  ]
+ ],
+ "VGETMANTSS": [
+  [
+   "vgetmantss",
+   null
+  ]
+ ],
+ "VPERMI2W": [
+  [
+   "vpermi2d",
+   null
+  ],
+  [
+   "vpermi2q",
+   null
+  ],
+  [
+   "vpermi2w",
+   null
+  ]
+ ],
+ "VPERMI2B": [
+  [
+   "vpermi2b",
+   null
+  ]
+ ],
+ "VPDPWSSD": [
+  [
+   "vpdpwssd",
+   null
+  ]
+ ],
+ "VPEXPANDD": [
+  [
+   "vpexpandd",
+   null
+  ]
+ ],
+ "VPTERNLOGD": [
+  [
+   "vpternlogd",
+   null
+  ],
+  [
+   "vpternlogq",
+   null
+  ]
+ ],
+ "VPROLD": [
+  [
+   "vprold",
+   null
+  ],
+  [
+   "vprolq",
+   null
+  ],
+  [
+   "vprolvd",
+   null
+  ]
+ ],
+ "VPERMPS": [
+  [
+   "vpermps",
+   null
+  ]
+ ],
+ "VRSQRT14SS": [
+  [
+   "vrsqrt14ss",
+   null
+  ]
+ ],
+ "VGETEXPPD": [
+  [
+   "vgetexppd",
+   null
+  ]
+ ],
+ "VPCONFLICTD": [
+  [
+   "vpconflictd",
+   null
+  ],
+  [
+   "vpconflictq",
+   null
+  ]
+ ],
+ "VGETMANTSD": [
+  [
+   "vgetmantsd",
+   null
+  ]
+ ],
+ "VPDPBUSDS": [
+  [
+   "vpdpbusds",
+   null
+  ]
+ ],
+ "VPERM2I128": [
+  [
+   "vperm2i128",
+   null
+  ]
+ ],
+ "VRSQRT14PS": [
+  [
+   "vrsqrt14ps",
+   null
+  ]
+ ],
+ "VPLZCNTD": [
+  [
+   "vplzcntd",
+   null
+  ],
+  [
+   "vplzcntq",
+   null
+  ]
+ ],
+ "VPCOMPRESSQ": [
+  [
+   "vpcompressq",
+   null
+  ]
+ ],
+ "VRCP14SD": [
+  [
+   "vrcp14sd",
+   null
+  ]
+ ],
+ "VPCMPD": [
+  [
+   "vpcmpd",
+   null
+  ],
+  [
+   "vpcmpud",
+   null
+  ]
+ ],
+ "VREDUCEPS": [
+  [
+   "vreduceps",
+   null
+  ]
+ ],
+ "VGETMANTPD": [
+  [
+   "vgetmantpd",
+   null
+  ]
+ ],
+ "VPSRLVW": [
+  [
+   "vpsrlvd",
+   null
+  ],
+  [
+   "vpsrlvq",
+   null
+  ],
+  [
+   "vpsrlvw",
+   null
+  ]
+ ],
+ "VPBROADCASTM": [
+  [
+   "vpbroadcastmb2q",
+   null
+  ],
+  [
+   "vpbroadcastmw2d",
+   null
+  ],
+  [
+   "vpbroadcastm",
+   null
+  ]
+ ],
+ "VPBLENDMD": [
+  [
+   "vpblendmd",
+   null
+  ],
+  [
+   "vpblendmq",
+   null
+  ]
+ ],
+ "VRNDSCALEPD": [
+  [
+   "vrndscalepd",
+   null
+  ]
+ ],
+ "VREDUCEPD": [
+  [
+   "vreducepd",
+   null
+  ]
+ ],
+ "VRSQRTPH": [
+  [
+   "vrsqrtph",
+   null
+  ]
+ ],
+ "VGETMANTPH": [
+  [
+   "vgetmantph",
+   null
+  ]
+ ],
+ "VPERMQ": [
+  [
+   "vpermq",
+   null
+  ]
+ ],
+ "VPDPWSSDS": [
+  [
+   "vpdpwssds",
+   null
+  ]
+ ],
+ "VPSRAVW": [
+  [
+   "vpsravd",
+   null
+  ],
+  [
+   "vpsravq",
+   null
+  ],
+  [
+   "vpsravw",
+   null
+  ]
+ ],
+ "VRCPPH": [
+  [
+   "vrcpph",
+   null
+  ]
+ ],
+ "VPMADD52HUQ": [
+  [
+   "vpmadd52huq",
+   null
+  ]
+ ],
+ "VGETMANTSH": [
+  [
+   "vgetmantsh",
+   null
+  ]
+ ],
+ "VRANGESD": [
+  [
+   "vrangesd",
+   null
+  ]
+ ],
+ "VMULSH": [
+  [
+   "vmulsh",
+   null
+  ]
+ ],
+ "VREDUCESS": [
+  [
+   "vreducess",
+   null
+  ]
+ ],
+ "VMULPH": [
+  [
+   "vmulph",
+   null
+  ]
+ ],
+ "VREDUCEPH": [
+  [
+   "vreduceph",
+   null
+  ]
+ ],
+ "VRANGESS": [
+  [
+   "vrangess",
+   null
+  ]
+ ],
+ "VPMOVQW": [
+  [
+   "vpmovqw",
+   null
+  ],
+  [
+   "vpmovsqw",
+   null
+  ],
+  [
+   "vpmovusqw",
+   null
+  ]
+ ],
+ "VFPCLASSSS": [
+  [
+   "vfpclassss",
+   null
+  ]
+ ],
+ "VPMADD52LUQ": [
+  [
+   "vpmadd52luq",
+   null
+  ]
+ ],
+ "VP2INTERSECTD": [
+  [
+   "vp2intersectd",
+   null
+  ],
+  [
+   "vp2intersectq",
+   null
+  ]
+ ],
+ "VRANGEPS": [
+  [
+   "vrangeps",
+   null
+  ]
+ ],
+ "VPMOVM2B": [
+  [
+   "vpmovm2b",
+   null
+  ],
+  [
+   "vpmovm2d",
+   null
+  ],
+  [
+   "vpmovm2q",
+   null
+  ]
+ ],
+ "VPERMPD": [
+  [
+   "vpermpd",
+   null
+  ]
+ ],
+ "VRSQRTSH": [
+  [
+   "vrsqrtsh",
+   null
+  ]
+ ],
+ "VPGATHERDD": [
+  [
+   "vpgatherdd",
+   null
+  ],
+  [
+   "vpgatherqd",
+   null
+  ]
+ ],
+ "VGETEXPSD": [
+  [
+   "vgetexpsd",
+   null
+  ]
+ ],
+ "VPSLLVW": [
+  [
+   "vpsllvd",
+   null
+  ],
+  [
+   "vpsllvq",
+   null
+  ],
+  [
+   "vpsllvw",
+   null
+  ]
+ ],
+ "VPSHRDV": [
+  [
+   "vpshrdv",
+   null
+  ],
+  [
+   "vpshrdvd",
+   null
+  ],
+  [
+   "vpshrdvq",
+   null
+  ]
+ ],
+ "VPERMT2B": [
+  [
+   "vpermt2b",
+   null
+  ]
+ ],
+ "VPSHRD": [
+  [
+   "vpshrd",
+   null
+  ],
+  [
+   "vpshrdd",
+   null
+  ],
+  [
+   "vpshrdq",
+   null
+  ]
+ ],
+ "VPMOVB2M": [
+  [
+   "vpmovb2m",
+   null
+  ],
+  [
+   "vpmovd2m",
+   null
+  ],
+  [
+   "vpmovq2m",
+   null
+  ]
+ ],
+ "VPCOMPRESSD": [
+  [
+   "vpcompressd",
+   null
+  ]
+ ],
+ "VGETEXPPH": [
+  [
+   "vgetexpph",
+   null
+  ]
+ ],
+ "VRANGEPD": [
+  [
+   "vrangepd",
+   null
+  ]
+ ],
+ "VGATHERDPS": [
+  [
+   "vgatherdps",
+   null
+  ],
+  [
+   "vgatherqps",
+   null
+  ]
+ ],
+ "VPBLENDD": [
+  [
+   "vpblendd",
+   null
+  ]
+ ],
+ "VGATHERDPD": [
+  [
+   "vgatherdpd",
+   null
+  ],
+  [
+   "vgatherqpd",
+   null
+  ]
+ ],
+ "VMOVSH": [
+  [
+   "vmovsh",
+   null
+  ]
+ ],
+ "VPEXPANDQ": [
+  [
+   "vpexpandq",
+   null
+  ]
+ ],
+ "VRCP14PD": [
+  [
+   "vrcp14pd",
+   null
+  ]
+ ],
+ "VRSQRT14SD": [
+  [
+   "vrsqrt14sd",
+   null
+  ]
+ ],
+ "VRCP14SS": [
+  [
+   "vrcp14ss",
+   null
+  ]
+ ],
+ "VGETEXPSH": [
+  [
+   "vgetexpsh",
+   null
+  ]
+ ],
+ "VPMOVDB": [
+  [
+   "vpmovdb",
+   null
+  ],
+  [
+   "vpmovsdb",
+   null
+  ],
+  [
+   "vpmovusdb",
+   null
+  ]
+ ],
+ "VPSCATTERDD": [
+  [
+   "vpscatterdd",
+   null
+  ],
+  [
+   "vpscatterdq",
+   null
+  ],
+  [
+   "vpscatterqd",
+   null
+  ]
+ ],
+ "VPDPBUSD": [
+  [
+   "vpdpbusd",
+   null
+  ]
+ ],
+ "VRSQRT14PD": [
+  [
+   "vrsqrt14pd",
+   null
+  ]
+ ],
+ "VPBROADCASTB": [
+  [
+   "vpbroadcastb",
+   null
+  ],
+  [
+   "vpbroadcastd",
+   null
+  ],
+  [
+   "vpbroadcastq",
+   null
+  ]
+ ],
+ "VPMOVQB": [
+  [
+   "vpmovqb",
+   null
+  ],
+  [
+   "vpmovsqb",
+   null
+  ],
+  [
+   "vpmovusqb",
+   null
+  ]
+ ],
+ "VGETEXPPS": [
+  [
+   "vgetexpps",
+   null
+  ]
+ ],
+ "VPBROADCAST": [
+  [
+   "vpbroadcast",
+   null
+  ]
+ ],
+ "VMINSH": [
+  [
+   "vminsh",
+   null
+  ]
+ ],
+ "VPTESTMB": [
+  [
+   "vptestmb",
+   null
+  ],
+  [
+   "vptestmd",
+   null
+  ],
+  [
+   "vptestmq",
+   null
+  ]
+ ],
+ "VPCMPB": [
+  [
+   "vpcmpb",
+   null
+  ],
+  [
+   "vpcmpub",
+   null
+  ]
+ ],
+ "VPSHUFBITQMB": [
+  [
+   "vpshufbitqmb",
+   null
+  ]
+ ],
+ "VMAXSH": [
+  [
+   "vmaxsh",
+   null
+  ]
+ ],
+ "VPRORD": [
+  [
+   "vprord",
+   null
+  ],
+  [
+   "vprorq",
+   null
+  ],
+  [
+   "vprorvd",
+   null
+  ]
+ ],
+ "VRNDSCALESH": [
+  [
+   "vrndscalesh",
+   null
+  ]
+ ],
+ "VPCMPQ": [
+  [
+   "vpcmpq",
+   null
+  ],
+  [
+   "vpcmpuq",
+   null
+  ]
+ ],
+ "VPMOVDW": [
+  [
+   "vpmovdw",
+   null
+  ],
+  [
+   "vpmovsdw",
+   null
+  ],
+  [
+   "vpmovusdw",
+   null
+  ]
+ ],
+ "VPERMILPS": [
+  [
+   "vpermilps",
+   null
+  ]
+ ],
+ "VPERMILPD": [
+  [
+   "vpermilpd",
+   null
+  ]
+ ],
+ "VRNDSCALESS": [
+  [
+   "vrndscaless",
+   null
+  ]
+ ],
+ "VPSHLDV": [
+  [
+   "vpshldv",
+   null
+  ],
+  [
+   "vpshldvd",
+   null
+  ],
+  [
+   "vpshldvq",
+   null
+  ]
+ ],
+ "VMASKMOV": [
+  [
+   "vmaskmovps",
+   null
+  ],
+  [
+   "vmaskmovpd",
+   null
+  ],
+  [
+   "vmaskmov",
+   null
+  ]
+ ],
+ "VRNDSCALEPH": [
+  [
+   "vrndscaleph",
+   null
+  ]
+ ],
+ "VMINPH": [
+  [
+   "vminph",
+   null
+  ]
+ ],
+ "VREDUCESD": [
+  [
+   "vreducesd",
+   null
+  ]
+ ],
+ "VPTESTNMB": [
+  [
+   "vptestnmb",
+   null
+  ],
+  [
+   "vptestnmd",
+   null
+  ],
+  [
+   "vptestnmq",
+   null
+  ]
+ ],
+ "VPSHLD": [
+  [
+   "vpshld",
+   null
+  ],
+  [
+   "vpshldd",
+   null
+  ],
+  [
+   "vpshldq",
+   null
+  ]
+ ],
+ "VPERMT2W": [
+  [
+   "vpermt2d",
+   null
+  ],
+  [
+   "vpermt2q",
+   null
+  ],
+  [
+   "vpermt2w",
+   null
+  ]
+ ],
+ "VPERMD": [
+  [
+   "vpermd",
+   null
+  ],
+  [
+   "vpermw",
+   null
+  ]
+ ],
+ "VPGATHERQQ": [
+  [
+   "vpgatherqq",
+   null
+  ]
+ ],
+ "VPMOVQD": [
+  [
+   "vpmovqd",
+   null
+  ],
+  [
+   "vpmovsqd",
+   null
+  ],
+  [
+   "vpmovusqd",
+   null
+  ]
+ ],
+ "VGETMANTPS": [
+  [
+   "vgetmantps",
+   null
+  ]
+ ],
+ "VPMULTISHIFTQB": [
+  [
+   "vpmultishiftqb",
+   null
+  ]
+ ],
+ "VPGATHERDQ": [
+  [
+   "vpgatherdq",
+   null
+  ]
+ ],
+ "FNENI": [
+  [
+   "fneni",
+   null
+  ],
+  [
+   "feni",
+   "8087"
+  ]
+ ],
+ "XGETBV": [
+  [
+   "xgetbv",
+   null
+  ]
+ ],
+ "XACQUIRE": [
+  [
+   "xacquire",
+   null
+  ],
+  [
+   "xrelease",
+   null
+  ]
+ ],
+ "VMLAUNCH": [
+  [
+   "vmlaunch",
+   null
+  ],
+  [
+   "vmresume",
+   null
+  ]
+ ],
+ "XRSTORS": [
+  [
+   "xrstors",
+   null
+  ],
+  [
+   "xrstors64",
+   null
+  ]
+ ],
+ "WRPKRU": [
+  [
+   "wrpkru",
+   null
+  ]
+ ],
+ "VMCLEAR": [
+  [
+   "vmclear",
+   null
+  ]
+ ],
+ "EMODPR": [
+  [
+   "emodpr",
+   null
+  ],
+  [
+   "encls[emodpr]",
+   null
+  ]
+ ],
+ "EINIT": [
+  [
+   "einit",
+   "sgx"
+  ],
+  [
+   "encls[einit]",
+   null
+  ]
+ ],
+ "EINCVIRTCHILD": [
+  [
+   "eincvirtchild",
+   null
+  ],
+  [
+   "enclv[eincvirtchild]",
+   null
+  ]
+ ],
+ "VRCP28PS": [
+  [
+   "vrcp28ps",
+   null
+  ]
+ ],
+ "EDECVIRTCHILD": [
+  [
+   "edecvirtchild",
+   null
+  ],
+  [
+   "enclv[edecvirtchild]",
+   null
+  ]
+ ],
+ "EXITAC": [
+  [
+   "exitac",
+   null
+  ],
+  [
+   "getsec[exitac]",
+   null
+  ]
+ ],
+ "VZEROALL": [
+  [
+   "vzeroall",
+   null
+  ]
+ ],
+ "WRSSD": [
+  [
+   "wrssd",
+   null
+  ],
+  [
+   "wrssq",
+   null
+  ]
+ ],
+ "EMODT": [
+  [
+   "emodt",
+   null
+  ],
+  [
+   "encls[emodt]",
+   null
+  ]
+ ],
+ "VRCP28SD": [
+  [
+   "vrcp28sd",
+   null
+  ]
+ ],
+ "ECREATE": [
+  [
+   "ecreate",
+   "sgx"
+  ],
+  [
+   "encls[ecreate]",
+   null
+  ]
+ ],
+ "XBEGIN": [
+  [
+   "xbegin",
+   null
+  ]
+ ],
+ "EBLOCK": [
+  [
+   "eblock",
+   "sgx"
+  ],
+  [
+   "encls[eblock]",
+   null
+  ]
+ ],
+ "VSUBPH": [
+  [
+   "vsubph",
+   null
+  ]
+ ],
+ "ENCLS": [
+  [
+   "encls",
+   null
+  ]
+ ],
+ "EACCEPT": [
+  [
+   "eaccept",
+   "sgx"
+  ],
+  [
+   "enclu[eaccept]",
+   null
+  ]
+ ],
+ "VSCALEFSD": [
+  [
+   "vscalefsd",
+   null
+  ]
+ ],
+ "ERESUME": [
+  [
+   "eresume",
+   "sgx"
+  ],
+  [
+   "enclu[eresume]",
+   null
+  ]
+ ],
+ "VMXON": [
+  [
+   "vmxon",
+   null
+  ]
+ ],
+ "EDBGWR": [
+  [
+   "edbgwr",
+   null
+  ],
+  [
+   "encls[edbgwr]",
+   null
+  ]
+ ],
+ "EEXTEND": [
+  [
+   "eextend",
+   "sgx"
+  ],
+  [
+   "encls[eextend]",
+   null
+  ]
+ ],
+ "PREFETCHIT1": [
+  [
+   "prefetchit1",
+   null
+  ]
+ ],
+ "VMXOFF": [
+  [
+   "vmxoff",
+   null
+  ]
+ ],
+ "ENCLV": [
+  [
+   "enclv",
+   null
+  ]
+ ],
+ "VMPTRLD": [
+  [
+   "vmptrld",
+   null
+  ]
+ ],
+ "VSCATTERDPS": [
+  [
+   "vscatterdps",
+   null
+  ],
+  [
+   "vscatterdpd",
+   null
+  ],
+  [
+   "vscatterqpd",
+   null
+  ]
+ ],
+ "XABORT": [
+  [
+   "xabort",
+   null
+  ]
+ ],
+ "VRCP28SS": [
+  [
+   "vrcp28ss",
+   null
+  ]
+ ],
+ "ETRACKC": [
+  [
+   "etrackc",
+   null
+  ],
+  [
+   "encls[etrackc]",
+   null
+  ]
+ ],
+ "EAUG": [
+  [
+   "eaug",
+   "sgx"
+  ],
+  [
+   "encls[eaug]",
+   null
+  ]
+ ],
+ "PCOMMIT": [
+  [
+   "pcommit",
+   null
+  ]
+ ],
+ "VSHUFF32x4": [
+  [
+   "vshuff32x4",
+   null
+  ],
+  [
+   "vshuff64x2",
+   null
+  ],
+  [
+   "vshufi32x4",
+   null
+  ]
+ ],
+ "VRSQRT28PD": [
+  [
+   "vrsqrt28pd",
+   null
+  ]
+ ],
+ "XLAT": [
+  [
+   "xlatb",
+   null
+  ],
+  [
+   "xlat",
+   "assembly"
+  ]
+ ],
+ "POP2": [
+  [
+   "pop2",
+   "apx"
+  ]
+ ],
+ "SENTER": [
+  [
+   "senter",
+   "getsec"
+  ],
+  [
+   "getsec[senter]",
+   null
+  ]
+ ],
+ "VMCALL": [
+  [
+   "vmcall",
+   null
+  ]
+ ],
+ "ERETU": [
+  [
+   "eretu",
+   null
+  ]
+ ],
+ "VRCP28PD": [
+  [
+   "vrcp28pd",
+   null
+  ]
+ ],
+ "VSCALEFPH": [
+  [
+   "vscalefph",
+   null
+  ]
+ ],
+ "VSQRTSH": [
+  [
+   "vsqrtsh",
+   null
+  ]
+ ],
+ "V4FMADDPS": [
+  [
+   "v4fmaddps",
+   null
+  ],
+  [
+   "v4fnmaddps",
+   null
+  ]
+ ],
+ "XSAVES": [
+  [
+   "xsaves",
+   null
+  ],
+  [
+   "xsaves64",
+   null
+  ]
+ ],
+ "EPA": [
+  [
+   "epa",
+   "sgx"
+  ],
+  [
+   "encls[epa]",
+   null
+  ]
+ ],
+ "VSCATTERPF0DPS": [
+  [
+   "vscatterpf0dps",
+   null
+  ],
+  [
+   "vscatterpf0dpd",
+   null
+  ],
+  [
+   "vscatterpf0qpd",
+   null
+  ]
+ ],
+ "VSCATTERPF1DPS": [
+  [
+   "vscatterpf1dps",
+   null
+  ],
+  [
+   "vscatterpf1dpd",
+   null
+  ],
+  [
+   "vscatterpf1qpd",
+   null
+  ]
+ ],
+ "VTESTPD": [
+  [
+   "vtestpd",
+   null
+  ],
+  [
+   "vtestps",
+   null
+  ]
+ ],
+ "MOVSD": [
+  [
+   "movsd",
+   "xmm"
+  ],
+  [
+   "vmovsd",
+   null
+  ],
+  [
+   "movsd",
+   "sse2"
+  ]
+ ],
+ "WRFSBASE": [
+  [
+   "wrfsbase",
+   null
+  ],
+  [
+   "wrgsbase",
+   null
+  ]
+ ],
+ "VRSQRT28SD": [
+  [
+   "vrsqrt28sd",
+   null
+  ]
+ ],
+ "SEXIT": [
+  [
+   "sexit",
+   "getsec"
+  ],
+  [
+   "getsec[sexit]",
+   null
+  ]
+ ],
+ "VEXP2PD": [
+  [
+   "vexp2pd",
+   null
+  ]
+ ],
+ "VP4DPWSSDS": [
+  [
+   "vp4dpwssds",
+   null
+  ]
+ ],
+ "WBNOINVD": [
+  [
+   "wbnoinvd",
+   null
+  ]
+ ],
+ "VMWRITE": [
+  [
+   "vmwrite",
+   null
+  ]
+ ],
+ "WRMSR": [
+  [
+   "wrmsr",
+   null
+  ]
+ ],
+ "VRSQRT28SS": [
+  [
+   "vrsqrt28ss",
+   null
+  ]
+ ],
+ "INVVPID": [
+  [
+   "invvpid",
+   null
+  ]
+ ],
+ "VGATHERPF1DPS": [
+  [
+   "vgatherpf1dps",
+   null
+  ],
+  [
+   "vgatherpf1dpd",
+   null
+  ],
+  [
+   "vgatherpf1qpd",
+   null
+  ]
+ ],
+ "EMODPE": [
+  [
+   "emodpe",
+   null
+  ],
+  [
+   "enclu[emodpe]",
+   null
+  ]
+ ],
+ "PREFETCHWT1": [
+  [
+   "prefetchwt1",
+   null
+  ]
+ ],
+ "CMPSD": [
+  [
+   "cmpsd",
+   "xmm"
+  ],
+  [
+   "vcmpsd",
+   null
+  ],
+  [
+   "cmpltsd",
+   null
+  ]
+ ],
+ "VSCALEFPS": [
+  [
+   "vscalefps",
+   null
+  ]
+ ],
+ "ENTERACCS": [
+  [
+   "enteraccs",
+   null
+  ],
+  [
+   "getsec[enteraccs]",
+   null
+  ]
+ ],
+ "VMFUNC": [
+  [
+   "vmfunc",
+   null
+  ]
+ ],
+ "VSUBSH": [
+  [
+   "vsubsh",
+   null
+  ]
+ ],
+ "XORPS": [
+  [
+   "xorps",
+   null
+  ],
+  [
+   "vxorps",
+   null
+  ]
+ ],
+ "VUCOMISH": [
+  [
+   "vucomish",
+   null
+  ]
+ ],
+ "ERETS": [
+  [
+   "erets",
+   null
+  ]
+ ],
+ "WBINVD": [
+  [
+   "wbinvd",
+   null
+  ]
+ ],
+ "EACCEPTCOPY": [
+  [
+   "eacceptcopy",
+   null
+  ],
+  [
+   "enclu[eacceptcopy]",
+   null
+  ]
+ ],
+ "PREFETCHIT0": [
+  [
+   "prefetchit0",
+   null
+  ]
+ ],
+ "SMCTRL": [
+  [
+   "smctrl",
+   null
+  ],
+  [
+   "getsec[smctrl]",
+   null
+  ]
+ ],
+ "XADD": [
+  [
+   "xadd",
+   null
+  ]
+ ],
+ "VSCALEFSH": [
+  [
+   "vscalefsh",
+   null
+  ]
+ ],
+ "XSAVEOPT": [
+  [
+   "xsaveopt",
+   null
+  ],
+  [
+   "xsaveopt64",
+   null
+  ]
+ ],
+ "VRSQRT28PS": [
+  [
+   "vrsqrt28ps",
+   null
+  ]
+ ],
+ "EDECCSSA": [
+  [
+   "edeccssa",
+   null
+  ],
+  [
+   "enclu[edeccssa]",
+   null
+  ]
+ ],
+ "ELDBC": [
+  [
+   "eldbc",
+   null
+  ],
+  [
+   "eldu",
+   "sgx"
+  ],
+  [
+   "eldb",
+   "sgx"
+  ]
+ ],
+ "XSAVEC": [
+  [
+   "xsavec",
+   null
+  ],
+  [
+   "xsavec64",
+   null
+  ]
+ ],
+ "EADD": [
+  [
+   "eadd",
+   "sgx"
+  ],
+  [
+   "encls[eadd]",
+   null
+  ]
+ ],
+ "EREPORT": [
+  [
+   "ereport",
+   "sgx"
+  ],
+  [
+   "enclu[ereport]",
+   null
+  ]
+ ],
+ "EWB": [
+  [
+   "ewb",
+   "sgx"
+  ],
+  [
+   "encls[ewb]",
+   null
+  ]
+ ],
+ "VMPTRST": [
+  [
+   "vmptrst",
+   null
+  ]
+ ],
+ "WRUSSD": [
+  [
+   "wrussd",
+   null
+  ],
+  [
+   "wrussq",
+   null
+  ]
+ ],
+ "VSCALEFSS": [
+  [
+   "vscalefss",
+   null
+  ]
+ ],
+ "EENTER": [
+  [
+   "eenter",
+   "sgx"
+  ],
+  [
+   "enclu[eenter]",
+   null
+  ]
+ ],
+ "V4FMADDSS": [
+  [
+   "v4fmaddss",
+   null
+  ],
+  [
+   "v4fnmaddss",
+   null
+  ]
+ ],
+ "FENI": [
+  [
+   "feni",
+   "8087"
+  ],
+  [
+   "fneni",
+   null
+  ]
+ ],
+ "XSETBV": [
+  [
+   "xsetbv",
+   null
+  ]
+ ],
+ "XTEST": [
+  [
+   "xtest",
+   "xbegin"
+  ]
+ ],
+ "FDISI": [
+  [
+   "fdisi",
+   null
+  ],
+  [
+   "fndisi",
+   null
+  ]
+ ],
+ "EEXIT": [
+  [
+   "eexit",
+   "sgx"
+  ],
+  [
+   "enclu[eexit]",
+   null
+  ]
+ ],
+ "INVEPT": [
+  [
+   "invept",
+   null
+  ]
+ ],
+ "ERDINFO": [
+  [
+   "erdinfo",
+   null
+  ],
+  [
+   "encls[erdinfo]",
+   null
+  ]
+ ],
+ "FSETPM": [
+  [
+   "fsetpm",
+   null
+  ]
+ ],
+ "XEND": [
+  [
+   "xend",
+   "xbegin"
+  ]
+ ],
+ "EREMOVE": [
+  [
+   "eremove",
+   "sgx"
+  ],
+  [
+   "encls[eremove]",
+   null
+  ]
+ ],
+ "VGATHERPF0DPS": [
+  [
+   "vgatherpf0dps",
+   null
+  ],
+  [
+   "vgatherpf0dpd",
+   null
+  ],
+  [
+   "vgatherpf0qpd",
+   null
+  ]
+ ],
+ "XSAVE": [
+  [
+   "xsave",
+   null
+  ],
+  [
+   "xsave64",
+   null
+  ]
+ ],
+ "ETRACK": [
+  [
+   "etrack",
+   "sgx"
+  ],
+  [
+   "encls[etrack]",
+   null
+  ]
+ ],
+ "XRSTOR": [
+  [
+   "xrstor",
+   null
+  ],
+  [
+   "xrstor64",
+   null
+  ]
+ ],
+ "ENCLU": [
+  [
+   "enclu",
+   null
+  ]
+ ],
+ "ESETCONTEXT": [
+  [
+   "esetcontext",
+   null
+  ],
+  [
+   "enclv[esetcontext]",
+   null
+  ]
+ ],
+ "EDBGRD": [
+  [
+   "edbgrd",
+   null
+  ],
+  [
+   "encls[edbgrd]",
+   null
+  ]
+ ],
+ "XRESLDTRK": [
+  [
+   "xresldtrk",
+   null
+  ]
+ ],
+ "FNDISI": [
+  [
+   "fndisi",
+   null
+  ],
+  [
+   "fdisi",
+   null
+  ]
+ ],
+ "VEXP2PS": [
+  [
+   "vexp2ps",
+   null
+  ]
+ ],
+ "XORPD": [
+  [
+   "xorpd",
+   null
+  ],
+  [
+   "vxorpd",
+   null
+  ]
+ ],
+ "EGETKEY": [
+  [
+   "egetkey",
+   null
+  ],
+  [
+   "enclu[egetkey]",
+   null
+  ]
+ ],
+ "VSQRTPH": [
+  [
+   "vsqrtph",
+   null
+  ]
+ ],
+ "VMREAD": [
+  [
+   "vmread",
+   null
+  ]
+ ],
+ "VP4DPWSSD": [
+  [
+   "vp4dpwssd",
+   null
+  ]
+ ],
+ "TTMMULTF32PS": [
+  [
+   "ttmmultf32ps",
+   null
+  ]
+ ],
+ "VCVTBF162IBS": [
+  [
+   "vcvtbf162ibs",
+   null
+  ]
+ ],
+ "VBCSTNEBF16PS": [
+  [
+   "vbcstnebf16ps",
+   null
+  ]
+ ],
+ "VCVTNEOBF162PS": [
+  [
+   "vcvtneobf162ps",
+   null
+  ]
+ ],
+ "T2RPNTLVWZ1RST1": [
+  [
+   "t2rpntlvwz1rst1",
+   null
+  ]
+ ],
+ "VCVTTPH2IUBS": [
+  [
+   "vcvttph2iubs",
+   null
+  ]
+ ],
+ "VCVTTPS2UQQS": [
+  [
+   "vcvttps2uqqs",
+   null
+  ]
+ ],
+ "VCVTTPD2UQQS": [
+  [
+   "vcvttpd2uqqs",
+   null
+  ]
+ ],
+ "T2RPNTLVWZ0RS": [
+  [
+   "t2rpntlvwz0rs",
+   null
+  ]
+ ],
+ "VCVT2PH2BF8S": [
+  [
+   "vcvt2ph2bf8s",
+   null
+  ]
+ ],
+ "VPDPBSUD": [
+  [
+   "vpdpbsud",
+   null
+  ]
+ ],
+ "VCMPBF16": [
+  [
+   "vcmpbf16",
+   null
+  ]
+ ],
+ "VCVTBF162IUBS": [
+  [
+   "vcvtbf162iubs",
+   null
+  ]
+ ],
+ "VMINMAXPD": [
+  [
+   "vminmaxpd",
+   null
+  ]
+ ],
+ "TTDPFP16PS": [
+  [
+   "ttdpfp16ps",
+   null
+  ]
+ ],
+ "VMAXBF16": [
+  [
+   "vmaxbf16",
+   null
+  ]
+ ],
+ "T2RPNTLVWZ0T1": [
+  [
+   "t2rpntlvwz0t1",
+   null
+  ]
+ ],
+ "VFMSUB213BF16": [
+  [
+   "vfmsub213bf16",
+   null
+  ]
+ ],
+ "VMINMAXSS": [
+  [
+   "vminmaxss",
+   null
+  ]
+ ],
+ "VCVTTBF162IUBS": [
+  [
+   "vcvttbf162iubs",
+   null
+  ]
+ ],
+ "TDPHF8PS": [
+  [
+   "tdphf8ps",
+   null
+  ]
+ ],
+ "T2RPNTLVWZ0": [
+  [
+   "t2rpntlvwz0",
+   null
+  ]
+ ],
+ "VPDPBSSDS": [
+  [
+   "vpdpbssds",
+   null
+  ]
+ ],
+ "TTCMMRLFP16PS": [
+  [
+   "ttcmmrlfp16ps",
+   null
+  ]
+ ],
+ "VCVTTPD2QQS": [
+  [
+   "vcvttpd2qqs",
+   null
+  ]
+ ],
+ "VCVTPS2IBS": [
+  [
+   "vcvtps2ibs",
+   null
+  ]
+ ],
+ "T2RPNTLVWZ1RS": [
+  [
+   "t2rpntlvwz1rs",
+   null
+  ]
+ ],
+ "VCVT2PH2BF8": [
+  [
+   "vcvt2ph2bf8",
+   null
+  ]
+ ],
+ "VCVTTBF162IBS": [
+  [
+   "vcvttbf162ibs",
+   null
+  ]
+ ],
+ "VDPPHPS": [
+  [
+   "vdpphps",
+   null
+  ]
+ ],
+ "VCVTTPS2QQS": [
+  [
+   "vcvttps2qqs",
+   null
+  ]
+ ],
+ "VCVTTPD2DQS": [
+  [
+   "vcvttpd2dqs",
+   null
+  ]
+ ],
+ "VCOMISBF16": [
+  [
+   "vcomisbf16",
+   null
+  ]
+ ],
+ "VBCSTNESH2PS": [
+  [
+   "vbcstnesh2ps",
+   null
+  ]
+ ],
+ "VMINMAXSH": [
+  [
+   "vminmaxsh",
+   null
+  ]
+ ],
+ "TDPFP16PS": [
+  [
+   "tdpfp16ps",
+   null
+  ]
+ ],
+ "VCVTBIASPH2HF8S": [
+  [
+   "vcvtbiasph2hf8s",
+   null
+  ]
+ ],
+ "VFMADD213BF16": [
+  [
+   "vfmadd213bf16",
+   null
+  ]
+ ],
+ "TILEMOVROW": [
+  [
+   "tilemovrow",
+   null
+  ]
+ ],
+ "VFMSUB132BF16": [
+  [
+   "vfmsub132bf16",
+   null
+  ]
+ ],
+ "VCOMXSH": [
+  [
+   "vcomxsh",
+   null
+  ]
+ ],
+ "VFPCLASSBF16": [
+  [
+   "vfpclassbf16",
+   null
+  ]
+ ],
+ "PUSH2": [
+  [
+   "push2",
+   "avx10"
+  ],
+  [
+   "push2",
+   "apx"
+  ]
+ ],
+ "VENDSCALESH": [
+  [
+   "vendscalesh",
+   null
+  ]
+ ],
+ "VMINMAXPH": [
+  [
+   "vminmaxph",
+   null
+  ]
+ ],
+ "TCMMIMFP16PS": [
+  [
+   "tcmmimfp16ps",
+   null
+  ]
+ ],
+ "VCVT2PH2HF8": [
+  [
+   "vcvt2ph2hf8",
+   null
+  ]
+ ],
+ "T2RPNTLVWZ1": [
+  [
+   "t2rpntlvwz1",
+   null
+  ]
+ ],
+ "VCVT2PS2PHX": [
+  [
+   "vcvt2ps2phx",
+   null
+  ]
+ ],
+ "VPDPBSSD": [
+  [
+   "vpdpbssd",
+   null
+  ]
+ ],
+ "VFNMADD231BF16": [
+  [
+   "vfnmadd231bf16",
+   null
+  ]
+ ],
+ "VCVTPH2BF8S": [
+  [
+   "vcvtph2bf8s",
+   null
+  ]
+ ],
+ "VGETEXPBF16": [
+  [
+   "vgetexpbf16",
+   null
+  ]
+ ],
+ "VADDBF16": [
+  [
+   "vaddbf16",
+   null
+  ]
+ ],
+ "TCMMRLFP16PS": [
+  [
+   "tcmmrlfp16ps",
+   null
+  ]
+ ],
+ "VCVTTPS2DQS": [
+  [
+   "vcvttps2dqs",
+   null
+  ]
+ ],
+ "VFNMADD132BF16": [
+  [
+   "vfnmadd132bf16",
+   null
+  ]
+ ],
+ "VMINMAXBF16": [
+  [
+   "vminmaxbf16",
+   null
+  ]
+ ],
+ "TCVTROWD2PS": [
+  [
+   "tcvtrowd2ps",
+   null
+  ]
+ ],
+ "VCVTTPS2IBS": [
+  [
+   "vcvttps2ibs",
+   null
+  ]
+ ],
+ "VMINMAXSD": [
+  [
+   "vminmaxsd",
+   null
+  ]
+ ],
+ "VCVTTPD2UDQS": [
+  [
+   "vcvttpd2udqs",
+   null
+  ]
+ ],
+ "UWRMSR": [
+  [
+   "uwrmsr",
+   null
+  ]
+ ],
+ "VCVTNEEPH2PS": [
+  [
+   "vcvtneeph2ps",
+   null
+  ]
+ ],
+ "VCOMXSD": [
+  [
+   "vcomxsd",
+   null
+  ]
+ ],
+ "TTRANSPOSED": [
+  [
+   "ttransposed",
+   null
+  ]
+ ],
+ "VMINMAXPS": [
+  [
+   "vminmaxps",
+   null
+  ]
+ ],
+ "TMMULTF32PS": [
+  [
+   "tmmultf32ps",
+   null
+  ]
+ ],
+ "VCVTTPH2IBS": [
+  [
+   "vcvttph2ibs",
+   null
+  ]
+ ],
+ "VFMADD132BF16": [
+  [
+   "vfmadd132bf16",
+   null
+  ]
+ ],
+ "VCVTNEEBF162PS": [
+  [
+   "vcvtneebf162ps",
+   null
+  ]
+ ],
+ "TDPHBF8PS": [
+  [
+   "tdphbf8ps",
+   null
+  ]
+ ],
+ "VBMACOR16X16X16": [
+  [
+   "vbmacor16x16x16",
+   null
+  ]
+ ],
+ "VGETMANTBF16": [
+  [
+   "vgetmantbf16",
+   null
+  ]
+ ],
+ "VBMACXOR16X16X16": [
+  [
+   "vbmacxor16x16x16",
+   null
+  ]
+ ],
+ "TCVTROWPS2PHL": [
+  [
+   "tcvtrowps2phl",
+   null
+  ]
+ ],
+ "VCVTPH2HF8": [
+  [
+   "vcvtph2hf8",
+   null
+  ]
+ ],
+ "VCVTHF82PH": [
+  [
+   "vcvthf82ph",
+   null
+  ]
+ ],
+ "VFMADD231BF16": [
+  [
+   "vfmadd231bf16",
+   null
+  ]
+ ],
+ "VBCSTNEBF162PS": [
+  [
+   "vbcstnebf162ps",
+   null
+  ]
+ ],
+ "VFNMADD213BF16": [
+  [
+   "vfnmadd213bf16",
+   null
+  ]
+ ],
+ "VCVTBIASPH2BF8S": [
+  [
+   "vcvtbiasph2bf8s",
+   null
+  ]
+ ],
+ "VCVTNEOPH2PS": [
+  [
+   "vcvtneoph2ps",
+   null
+  ]
+ ],
+ "TTCMMIMFP16PS": [
+  [
+   "ttcmmimfp16ps",
+   null
+  ]
+ ],
+ "TILELOADDRST1": [
+  [
+   "tileloaddrst1",
+   null
+  ]
+ ],
+ "VCVTPS2IUBS": [
+  [
+   "vcvtps2iubs",
+   null
+  ]
+ ],
+ "VFMSUB231BF16": [
+  [
+   "vfmsub231bf16",
+   null
+  ]
+ ],
+ "RDMSRLIST": [
+  [
+   "rdmsrlist",
+   null
+  ]
+ ],
+ "URDMSR": [
+  [
+   "urdmsr",
+   null
+  ]
+ ],
+ "VFNMSUB231BF16": [
+  [
+   "vfnmsub231bf16",
+   null
+  ]
+ ],
+ "VCVTPH2BF8": [
+  [
+   "vcvtph2bf8",
+   null
+  ]
+ ],
+ "VCVT2PH2HF8S": [
+  [
+   "vcvt2ph2hf8s",
+   null
+  ]
+ ],
+ "VMINBF16": [
+  [
+   "vminbf16",
+   null
+  ]
+ ],
+ "PREFETCHRST2": [
+  [
+   "prefetchrst2",
+   null
+  ]
+ ],
+ "T2RPNTLVWZ1T1": [
+  [
+   "t2rpntlvwz1t1",
+   null
+  ]
+ ],
+ "T2RPNTLVWZ0RST1": [
+  [
+   "t2rpntlvwz0rst1",
+   null
+  ]
+ ],
+ "TILELOADDRS": [
+  [
+   "tileloaddrs",
+   null
+  ]
+ ],
+ "TDPBHF8PS": [
+  [
+   "tdpbhf8ps",
+   null
+  ]
+ ],
+ "TCVTROWPS2BF16H": [
+  [
+   "tcvtrowps2bf16h",
+   null
+  ]
+ ],
+ "VMULBF16": [
+  [
+   "vmulbf16",
+   null
+  ]
+ ],
+ "VCVTPH2HF8S": [
+  [
+   "vcvtph2hf8s",
+   null
+  ]
+ ],
+ "VCVTBIASPH2HF8": [
+  [
+   "vcvtbiasph2hf8",
+   null
+  ]
+ ],
+ "TCVTROWPS2PHH": [
+  [
+   "tcvtrowps2phh",
+   null
+  ]
+ ],
+ "TDPBF8PS": [
+  [
+   "tdpbf8ps",
+   null
+  ]
+ ],
+ "VCVTPH2IBS": [
+  [
+   "vcvtph2ibs",
+   null
+  ]
+ ],
+ "VBITREV": [
+  [
+   "vbitrev",
+   null
+  ]
+ ],
+ "VCVTTPS2IUBS": [
+  [
+   "vcvttps2iubs",
+   null
+  ]
+ ],
+ "TCONJTCMMIMFP16PS": [
+  [
+   "tconjtcmmimfp16ps",
+   null
+  ]
+ ],
+ "VDIVBF16": [
+  [
+   "vdivbf16",
+   null
+  ]
+ ],
+ "VCVTBIASPH2BF8": [
+  [
+   "vcvtbiasph2bf8",
+   null
+  ]
+ ],
+ "VCVTPH2IUBS": [
+  [
+   "vcvtph2iubs",
+   null
+  ]
+ ],
+ "TCONJTFP16": [
+  [
+   "tconjtfp16",
+   null
+  ]
+ ],
+ "VFNMSUB132BF16": [
+  [
+   "vfnmsub132bf16",
+   null
+  ]
+ ],
+ "VCOMXSS": [
+  [
+   "vcomxss",
+   null
+  ]
+ ],
+ "VPCOMPRESSW": [
+  [
+   "vpcompressw",
+   null
+  ]
+ ],
+ "TCVTROWPS2BF16L": [
+  [
+   "tcvtrowps2bf16l",
+   null
+  ]
+ ],
+ "VENDSCALEPH": [
+  [
+   "vendscaleph",
+   null
+  ]
+ ],
+ "VFNMSUB213BF16": [
+  [
+   "vfnmsub213bf16",
+   null
+  ]
+ ],
+ "VCVTTPS2UDQS": [
+  [
+   "vcvttps2udqs",
+   null
+  ]
+ ],
+ "TTDPBF16PS": [
+  [
+   "ttdpbf16ps",
+   null
+  ]
+ ],
+ "VPMACSSWD": [
+  [
+   "vpmacsswd",
+   null
+  ]
+ ],
+ "HLT": [
+  [
+   "hlt",
+   "instruction"
+  ],
+  [
+   "hlt",
+   "cpu"
+  ]
+ ],
+ "VPDPWUUDS": [
+  [
+   "vpdpwuuds",
+   null
+  ]
+ ],
+ "VPHADDUWQ": [
+  [
+   "vphadduwq",
+   null
+  ]
+ ],
+ "XSHA256": [
+  [
+   "xsha256",
+   null
+  ]
+ ],
+ "VPSHAW": [
+  [
+   "vpshaw",
+   null
+  ]
+ ],
+ "VRCPBF16": [
+  [
+   "vrcpbf16",
+   null
+  ]
+ ],
+ "VPMACSDD": [
+  [
+   "vpmacsdd",
+   null
+  ]
+ ],
+ "VPMACSSDQH": [
+  [
+   "vpmacssdqh",
+   null
+  ]
+ ],
+ "VPMADCSWD": [
+  [
+   "vpmadcswd",
+   null
+  ]
+ ],
+ "VSM3RNDS2": [
+  [
+   "vsm3rnds2",
+   null
+  ]
+ ],
+ "VPMACSSDD": [
+  [
+   "vpmacssdd",
+   null
+  ]
+ ],
+ "VSM4KEY4": [
+  [
+   "vsm4key4",
+   null
+  ]
+ ],
+ "VPHADDUWD": [
+  [
+   "vphadduwd",
+   null
+  ]
+ ],
+ "LEAVE": [
+  [
+   "leave",
+   "x86"
+  ],
+  [
+   "leave",
+   "rbp"
+  ]
+ ],
+ "VSM3MSG1": [
+  [
+   "vsm3msg1",
+   null
+  ]
+ ],
+ "VPDPBUUD": [
+  [
+   "vpdpbuud",
+   null
+  ]
+ ],
+ "VPSHLB": [
+  [
+   "vpshlb",
+   null
+  ]
+ ],
+ "VPMACSDQL": [
+  [
+   "vpmacsdql",
+   null
+  ]
+ ],
+ "VPROTD": [
+  [
+   "vprotd",
+   null
+  ]
+ ],
+ "VPSHAQ": [
+  [
+   "vpshaq",
+   null
+  ]
+ ],
+ "VSHA512RNDS2": [
+  [
+   "vsha512rnds2",
+   null
+  ]
+ ],
+ "VSQRTBF16": [
+  [
+   "vsqrtbf16",
+   null
+  ]
+ ],
+ "VPDPWSUD": [
+  [
+   "vpdpwsud",
+   null
+  ]
+ ],
+ "VPMACSSDQL": [
+  [
+   "vpmacssdql",
+   null
+  ]
+ ],
+ "VPDPWUSDS": [
+  [
+   "vpdpwusds",
+   null
+  ]
+ ],
+ "VPROTQ": [
+  [
+   "vprotq",
+   null
+  ]
+ ],
+ "VPHADDUBW": [
+  [
+   "vphaddubw",
+   null
+  ]
+ ],
+ "VPHADDUBQ": [
+  [
+   "vphaddubq",
+   null
+  ]
+ ],
+ "VPHSUBBW": [
+  [
+   "vphsubbw",
+   null
+  ]
+ ],
+ "VPDPWSUDS": [
+  [
+   "vpdpwsuds",
+   null
+  ]
+ ],
+ "VPHADDUBD": [
+  [
+   "vphaddubd",
+   null
+  ]
+ ],
+ "VRNDSCALEBF16": [
+  [
+   "vrndscalebf16",
+   null
+  ]
+ ],
+ "VPSHLW": [
+  [
+   "vpshlw",
+   null
+  ]
+ ],
+ "VUCOMXSD": [
+  [
+   "vucomxsd",
+   null
+  ]
+ ],
+ "XCRYPTECB": [
+  [
+   "xcryptecb",
+   null
+  ],
+  [
+   "xcrypt-ecb",
+   null
+  ]
+ ],
+ "SALC": [
+  [
+   "salc",
+   "x86"
+  ],
+  [
+   "salc",
+   "undocumented"
+  ]
+ ],
+ "VPSHLQ": [
+  [
+   "vpshlq",
+   null
+  ]
+ ],
+ "VPSHAB": [
+  [
+   "vpshab",
+   null
+  ]
+ ],
+ "VPHADDUDQ": [
+  [
+   "vphaddudq",
+   null
+  ]
+ ],
+ "VSCALEFBF16": [
+  [
+   "vscalefbf16",
+   null
+  ]
+ ],
+ "VPDPWUSD": [
+  [
+   "vpdpwusd",
+   null
+  ]
+ ],
+ "Jcc": [
+  [
+   "jcc",
+   "instruction"
+  ],
+  [
+   "jne",
+   "assembly"
+  ],
+  [
+   "jnz",
+   "assembly"
+  ]
+ ],
+ "PBNDKB": [
+  [
+   "pbndkb",
+   null
+  ]
+ ],
+ "VPSHAD": [
+  [
+   "vpshad",
+   null
+  ]
+ ],
+ "VSHA512MSG2": [
+  [
+   "vsha512msg2",
+   null
+  ]
+ ],
+ "VSM4RNDS4": [
+  [
+   "vsm4rnds4",
+   null
+  ]
+ ],
+ "WRSHR": [
+  [
+   "wrshr",
+   null
+  ]
+ ],
+ "WRMSRNS": [
+  [
+   "wrmsrns",
+   null
+  ]
+ ],
+ "VPMADCSSWD": [
+  [
+   "vpmadcsswd",
+   null
+  ]
+ ],
+ "FFREEP": [
+  [
+   "ffreep",
+   null
+  ]
+ ],
+ "VPPERM": [
+  [
+   "vpperm",
+   null
+  ]
+ ],
+ "POP2P": [
+  [
+   "pop2p",
+   null
+  ]
+ ],
+ "VPMACSDQH": [
+  [
+   "vpmacsdqh",
+   null
+  ]
+ ],
+ "VREDUCEBF16": [
+  [
+   "vreducebf16",
+   null
+  ]
+ ],
+ "XCRYPTCBC": [
+  [
+   "xcryptcbc",
+   null
+  ],
+  [
+   "xcrypt-cbc",
+   null
+  ]
+ ],
+ "VPDPBSUDS": [
+  [
+   "vpdpbsuds",
+   null
+  ]
+ ],
+ "XCRYPTCTR": [
+  [
+   "xcryptctr",
+   null
+  ],
+  [
+   "xcrypt-ctr",
+   null
+  ]
+ ],
+ "XSHA1": [
+  [
+   "xsha1",
+   null
+  ]
+ ],
+ "VPMACSWW": [
+  [
+   "vpmacsww",
+   null
+  ]
+ ],
+ "VPDPWUUD": [
+  [
+   "vpdpwuud",
+   null
+  ]
+ ],
+ "VPMACSWD": [
+  [
+   "vpmacswd",
+   null
+  ]
+ ],
+ "VUCOMXSS": [
+  [
+   "vucomxss",
+   null
+  ]
+ ],
+ "XCRYPTOFB": [
+  [
+   "xcryptofb",
+   null
+  ],
+  [
+   "xcrypt-ofb",
+   null
+  ]
+ ],
+ "VPROTW": [
+  [
+   "vprotw",
+   null
+  ]
+ ],
+ "VPHADDBQ": [
+  [
+   "vphaddbq",
+   null
+  ]
+ ],
+ "VSUBBF16": [
+  [
+   "vsubbf16",
+   null
+  ]
+ ],
+ "GETSEC": [
+  [
+   "getsec",
+   null
+  ]
+ ],
+ "VPDPBUUDS": [
+  [
+   "vpdpbuuds",
+   null
+  ]
+ ],
+ "WRMSRLIST": [
+  [
+   "wrmsrlist",
+   null
+  ]
+ ],
+ "XCRYPTCFB": [
+  [
+   "xcryptcfb",
+   null
+  ],
+  [
+   "xcrypt-cfb",
+   null
+  ]
+ ],
+ "VPHADDBW": [
+  [
+   "vphaddbw",
+   null
+  ]
+ ],
+ "VPMACSSWW": [
+  [
+   "vpmacssww",
+   null
+  ]
+ ],
+ "VRSQRTBF16": [
+  [
+   "vrsqrtbf16",
+   null
+  ]
+ ],
+ "XSTORE": [
+  [
+   "xstore",
+   "padlock"
+  ],
+  [
+   "xstore",
+   "via"
+  ]
+ ],
+ "LOADALL286": [
+  [
+   "loadall286",
+   null
+  ],
+  [
+   "loadall",
+   "286"
+  ]
+ ],
+ "VSHA512MSG1": [
+  [
+   "vsha512msg1",
+   null
+  ]
+ ],
+ "VPHADDBD": [
+  [
+   "vphaddbd",
+   null
+  ]
+ ],
+ "PUSHP": [
+  [
+   "pushp",
+   "apx"
+  ]
+ ],
+ "VPROTB": [
+  [
+   "vprotb",
+   null
+  ]
+ ],
+ "VUCOMXSH": [
+  [
+   "vucomxsh",
+   null
+  ]
+ ],
+ "VSM3MSG2": [
+  [
+   "vsm3msg2",
+   null
+  ]
+ ],
+ "PUSH2P": [
+  [
+   "push2p",
+   null
+  ]
+ ]
+}

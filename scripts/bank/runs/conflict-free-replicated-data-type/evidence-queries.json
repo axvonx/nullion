@@ -1,0 +1,382 @@
+{
+ "Treedoc": [
+  [
+   "treedoc",
+   null
+  ]
+ ],
+ "G-Set": [
+  [
+   "g-set",
+   null
+  ],
+  [
+   "grow-only set",
+   null
+  ],
+  [
+   "gset",
+   "crdt"
+  ]
+ ],
+ "Logoot-Undo": [
+  [
+   "logoot-undo",
+   null
+  ],
+  [
+   "logootundo",
+   null
+  ],
+  [
+   "logoot undo",
+   null
+  ]
+ ],
+ "set": [],
+ "LWW-Element-Set": [
+  [
+   "lww-element-set",
+   null
+  ],
+  [
+   "lww element set",
+   null
+  ],
+  [
+   "last-writer-wins element set",
+   null
+  ]
+ ],
+ "Chronofold": [
+  [
+   "chronofold",
+   null
+  ]
+ ],
+ "2P-Set": [
+  [
+   "2p-set",
+   null
+  ],
+  [
+   "two-phase set",
+   null
+  ],
+  [
+   "2-phase set",
+   null
+  ]
+ ],
+ "Bounded counter": [
+  [
+   "bounded counter",
+   "crdt"
+  ],
+  [
+   "bounded counter",
+   "replicas"
+  ]
+ ],
+ "RW-Set": [
+  [
+   "rw-set",
+   null
+  ],
+  [
+   "remove-wins set",
+   null
+  ],
+  [
+   "rwset",
+   "crdt"
+  ]
+ ],
+ "MV-Register": [
+  [
+   "mv-register",
+   null
+  ],
+  [
+   "mv register",
+   null
+  ],
+  [
+   "multi-value register",
+   null
+  ],
+  [
+   "multi-value register",
+   "crdt"
+  ]
+ ],
+ "PN-Set": [
+  [
+   "pn-set",
+   null
+  ],
+  [
+   "pn set",
+   "crdt"
+  ]
+ ],
+ "Riak DT map": [
+  [
+   "riak dt map",
+   null
+  ],
+  [
+   "riak data type map",
+   null
+  ],
+  [
+   "riak_dt_map",
+   null
+  ]
+ ],
+ "PN-Counter": [
+  [
+   "pn-counter",
+   null
+  ],
+  [
+   "pncounter",
+   null
+  ],
+  [
+   "positive-negative counter",
+   null
+  ]
+ ],
+ "Logoot": [
+  [
+   "logoot",
+   null
+  ],
+  [
+   "logoot",
+   "crdt"
+  ]
+ ],
+ "OR-Set": [
+  [
+   "or-set",
+   null
+  ],
+  [
+   "observed-remove set",
+   null
+  ],
+  [
+   "observed remove set",
+   null
+  ]
+ ],
+ "counter": [],
+ "CmRDT": [
+  [
+   "cmrdt",
+   null
+  ],
+  [
+   "cmrdts",
+   null
+  ],
+  [
+   "op-based crdt",
+   null
+  ],
+  [
+   "operation-based crdt",
+   null
+  ]
+ ],
+ "LWW-Register": [
+  [
+   "lww-register",
+   null
+  ],
+  [
+   "lww register",
+   null
+  ],
+  [
+   "last-writer-wins register",
+   null
+  ],
+  [
+   "last writer wins register",
+   null
+  ]
+ ],
+ "2P2P-Graph": [
+  [
+   "2p2p-graph",
+   null
+  ],
+  [
+   "2p2p graph",
+   null
+  ]
+ ],
+ "WOOT": [
+  [
+   "woot",
+   "crdt"
+  ],
+  [
+   "woot",
+   "collaborative"
+  ],
+  [
+   "without operational transformation",
+   null
+  ]
+ ],
+ "Peritext": [
+  [
+   "peritext",
+   null
+  ]
+ ],
+ "CvRDT": [
+  [
+   "cvrdt",
+   null
+  ],
+  [
+   "cvrdts",
+   null
+  ],
+  [
+   "state-based crdt",
+   null
+  ],
+  [
+   "convergent replicated data type",
+   null
+  ]
+ ],
+ "YATA": [
+  [
+   "yata",
+   "crdt"
+  ],
+  [
+   "yata",
+   "yjs"
+  ],
+  [
+   "yet another transformation approach",
+   null
+  ]
+ ],
+ "Causal Tree": [
+  [
+   "causal tree",
+   "crdt"
+  ],
+  [
+   "causal trees",
+   "crdt"
+  ],
+  [
+   "causal tree",
+   "replicated"
+  ]
+ ],
+ "Fugue": [
+  [
+   "fugue",
+   "crdt"
+  ],
+  [
+   "fugue",
+   "collaborative"
+  ],
+  [
+   "fugue",
+   "text"
+  ]
+ ],
+ "LogootSplit": [
+  [
+   "logootsplit",
+   null
+  ],
+  [
+   "logoot-split",
+   null
+  ],
+  [
+   "logoot split",
+   null
+  ]
+ ],
+ "JSON CRDT": [
+  [
+   "json crdt",
+   null
+  ],
+  [
+   "json crdts",
+   null
+  ],
+  [
+   "crdt",
+   "json"
+  ]
+ ],
+ "ORSWOT": [
+  [
+   "orswot",
+   null
+  ],
+  [
+   "or-swot",
+   null
+  ]
+ ],
+ "RGA": [
+  [
+   "rga",
+   "crdt"
+  ],
+  [
+   "replicated growable array",
+   null
+  ],
+  [
+   "rga",
+   "replicated"
+  ]
+ ],
+ "G-Counter": [
+  [
+   "g-counter",
+   null
+  ],
+  [
+   "grow-only counter",
+   null
+  ],
+  [
+   "gcounter",
+   "crdt"
+  ]
+ ],
+ "LSEQ": [
+  [
+   "lseq",
+   "crdt"
+  ],
+  [
+   "lseq",
+   "sequence"
+  ],
+  [
+   "lseq",
+   "collaborative"
+  ]
+ ]
+}

@@ -1,0 +1,700 @@
+{
+ "CACHEUS": [
+  [
+   "cacheus",
+   null
+  ]
+ ],
+ "LRB": [
+  [
+   "lrb",
+   "cache"
+  ],
+  [
+   "learning relaxed belady",
+   null
+  ],
+  [
+   "relaxed belady",
+   null
+  ]
+ ],
+ "LRU-K": [
+  [
+   "lru-k",
+   null
+  ],
+  [
+   "lru-2",
+   "cache"
+  ]
+ ],
+ "2Q": [
+  [
+   "two-queue",
+   "cache"
+  ],
+  [
+   "2-queue",
+   "cache"
+  ]
+ ],
+ "LFU": [
+  [
+   "lfu",
+   "cache"
+  ],
+  [
+   "least frequently used",
+   null
+  ],
+  [
+   "least-frequently-used",
+   null
+  ]
+ ],
+ "GClock": [
+  [
+   "gclock",
+   null
+  ],
+  [
+   "generalized clock",
+   "cache"
+  ]
+ ],
+ "SHiP": [
+  [
+   "ship",
+   "cache"
+  ],
+  [
+   "signature-based hit predictor",
+   null
+  ],
+  [
+   "signature based hit predictor",
+   null
+  ]
+ ],
+ "LRU": [
+  [
+   "lru",
+   "cache"
+  ],
+  [
+   "least recently used",
+   null
+  ],
+  [
+   "lru_cache",
+   null
+  ]
+ ],
+ "NRU": [
+  [
+   "nru",
+   "page"
+  ],
+  [
+   "not recently used",
+   null
+  ],
+  [
+   "nru",
+   "eviction"
+  ]
+ ],
+ "LIP": [
+  [
+   "lip",
+   "insertion"
+  ],
+  [
+   "lru insertion policy",
+   null
+  ],
+  [
+   "lru-insertion policy",
+   null
+  ]
+ ],
+ "LRU-MIN": [
+  [
+   "lru-min",
+   null
+  ]
+ ],
+ "BIP": [
+  [
+   "bip",
+   "insertion"
+  ],
+  [
+   "bimodal insertion policy",
+   null
+  ],
+  [
+   "bimodal insertion",
+   null
+  ]
+ ],
+ "GDSF": [
+  [
+   "gdsf",
+   null
+  ],
+  [
+   "greedydual-size-frequency",
+   null
+  ],
+  [
+   "gd-size-frequency",
+   null
+  ]
+ ],
+ "DRRIP": [
+  [
+   "drrip",
+   null
+  ],
+  [
+   "dynamic rrip",
+   null
+  ]
+ ],
+ "GD*": [
+  [
+   "greedydual*",
+   "caching"
+  ]
+ ],
+ "Tree-PLRU": [
+  [
+   "tree-plru",
+   null
+  ],
+  [
+   "plru",
+   null
+  ],
+  [
+   "pseudo-lru",
+   null
+  ],
+  [
+   "tree pseudo-lru",
+   null
+  ]
+ ],
+ "Glider": [
+  [
+   "glider",
+   "cache"
+  ],
+  [
+   "glider",
+   "replacement"
+  ]
+ ],
+ "LFRU": [
+  [
+   "lfru",
+   null
+  ],
+  [
+   "least frequently recently used",
+   null
+  ]
+ ],
+ "GreedyDual": [
+  [
+   "greedydual",
+   null
+  ],
+  [
+   "greedy-dual",
+   null
+  ],
+  [
+   "greedy dual",
+   "caching"
+  ]
+ ],
+ "LRFU": [
+  [
+   "lrfu",
+   null
+  ]
+ ],
+ "LHD": [
+  [
+   "lhd",
+   "cache"
+  ],
+  [
+   "least hit density",
+   null
+  ],
+  [
+   "hit density",
+   "eviction"
+  ]
+ ],
+ "LIRS": [
+  [
+   "lirs",
+   null
+  ],
+  [
+   "low inter-reference recency set",
+   null
+  ],
+  [
+   "lirs",
+   "cache"
+  ]
+ ],
+ "MRU": [
+  [
+   "mru",
+   "cache"
+  ],
+  [
+   "most recently used",
+   null
+  ]
+ ],
+ "BRRIP": [
+  [
+   "brrip",
+   null
+  ],
+  [
+   "bimodal rrip",
+   null
+  ]
+ ],
+ "EELRU": [
+  [
+   "eelru",
+   null
+  ],
+  [
+   "early eviction lru",
+   null
+  ]
+ ],
+ "PDP": [
+  [
+   "pdp",
+   "cache"
+  ],
+  [
+   "protecting distance based policy",
+   null
+  ],
+  [
+   "protecting distance",
+   null
+  ]
+ ],
+ "SIZE": [
+  [
+   "size",
+   "eviction"
+  ],
+  [
+   "size policy",
+   "cache"
+  ],
+  [
+   "size-based",
+   "eviction"
+  ]
+ ],
+ "CLOCK": [
+  [
+   "clock algorithm",
+   null
+  ],
+  [
+   "clock replacement",
+   null
+  ],
+  [
+   "clock",
+   "eviction"
+  ]
+ ],
+ "Mockingjay": [
+  [
+   "mockingjay",
+   "cache"
+  ],
+  [
+   "mockingjay",
+   "replacement"
+  ]
+ ],
+ "MPPPB": [
+  [
+   "mpppb",
+   null
+  ],
+  [
+   "multiperspective placement promotion and bypass",
+   null
+  ],
+  [
+   "multiperspective reuse prediction",
+   null
+  ]
+ ],
+ "ACME": [
+  [
+   "acme",
+   "caching"
+  ],
+  [
+   "adaptive caching using multiple experts",
+   null
+  ]
+ ],
+ "DIP": [
+  [
+   "dip",
+   "insertion"
+  ],
+  [
+   "dynamic insertion policy",
+   null
+  ],
+  [
+   "dip",
+   "cache"
+  ]
+ ],
+ "SRRIP": [
+  [
+   "srrip",
+   null
+  ],
+  [
+   "static rrip",
+   null
+  ]
+ ],
+ "GD-Wheel": [
+  [
+   "gd-wheel",
+   null
+  ],
+  [
+   "gd wheel",
+   "cache"
+  ]
+ ],
+ "ARC": [
+  [
+   "arc",
+   "cache"
+  ],
+  [
+   "adaptive replacement cache",
+   null
+  ],
+  [
+   "adaptive replacement",
+   null
+  ]
+ ],
+ "TinyLFU": [
+  [
+   "tinylfu",
+   null
+  ],
+  [
+   "tiny-lfu",
+   null
+  ],
+  [
+   "tiny lfu",
+   null
+  ]
+ ],
+ "FIFO": [
+  [
+   "fifo",
+   "cache"
+  ],
+  [
+   "first in first out",
+   "cache"
+  ],
+  [
+   "first-in first-out",
+   "eviction"
+  ]
+ ],
+ "SDBP": [
+  [
+   "sdbp",
+   null
+  ],
+  [
+   "sampling dead block prediction",
+   null
+  ],
+  [
+   "sampling dead block predictor",
+   null
+  ]
+ ],
+ "SHiP++": [
+  [
+   "ship++",
+   null
+  ]
+ ],
+ "Second chance": [
+  [
+   "second chance",
+   "page"
+  ],
+  [
+   "second-chance",
+   "eviction"
+  ],
+  [
+   "second chance algorithm",
+   null
+  ]
+ ],
+ "Bit-PLRU": [
+  [
+   "bit-plru",
+   null
+  ],
+  [
+   "bit plru",
+   null
+  ],
+  [
+   "mru-bit",
+   "plru"
+  ]
+ ],
+ "SLRU": [
+  [
+   "slru",
+   null
+  ],
+  [
+   "segmented lru",
+   null
+  ],
+  [
+   "segmented least recently used",
+   null
+  ]
+ ],
+ "RRIP": [
+  [
+   "rrip",
+   null
+  ],
+  [
+   "re-reference interval prediction",
+   null
+  ],
+  [
+   "rereference interval prediction",
+   null
+  ]
+ ],
+ "Hyperbolic caching": [
+  [
+   "hyperbolic caching",
+   null
+  ],
+  [
+   "hyperbolic",
+   "eviction"
+  ]
+ ],
+ "CAR": [
+  [
+   "car",
+   "clock"
+  ],
+  [
+   "clock with adaptive replacement",
+   null
+  ],
+  [
+   "car",
+   "arc"
+  ]
+ ],
+ "CLOCK-Pro": [
+  [
+   "clock-pro",
+   null
+  ],
+  [
+   "clockpro",
+   null
+  ]
+ ],
+ "MQ": [
+  [
+   "multi-queue",
+   "cache"
+  ],
+  [
+   "multi-queue",
+   "replacement"
+  ]
+ ],
+ "MGLRU": [
+  [
+   "mglru",
+   null
+  ],
+  [
+   "multi-gen lru",
+   null
+  ],
+  [
+   "multigenerational lru",
+   null
+  ]
+ ],
+ "Random replacement": [
+  [
+   "random replacement",
+   null
+  ],
+  [
+   "random eviction",
+   null
+  ],
+  [
+   "random",
+   "eviction"
+  ]
+ ],
+ "LFU-DA": [
+  [
+   "lfu-da",
+   null
+  ],
+  [
+   "lfu with dynamic aging",
+   null
+  ],
+  [
+   "lfuda",
+   null
+  ]
+ ],
+ "SIEVE": [
+  [
+   "sieve",
+   "eviction"
+  ],
+  [
+   "sieve",
+   "cache"
+  ]
+ ],
+ "FBR": [
+  [
+   "fbr",
+   "cache"
+  ],
+  [
+   "frequency-based replacement",
+   null
+  ],
+  [
+   "frequency based replacement",
+   null
+  ]
+ ],
+ "Pseudo-LIFO": [
+  [
+   "pseudo-lifo",
+   null
+  ],
+  [
+   "pseudolifo",
+   null
+  ]
+ ],
+ "AdaptSize": [
+  [
+   "adaptsize",
+   null
+  ]
+ ],
+ "Hawkeye": [
+  [
+   "hawkeye",
+   "cache"
+  ],
+  [
+   "hawkeye",
+   "replacement"
+  ]
+ ],
+ "GreedyDual-Size": [
+  [
+   "greedydual-size",
+   null
+  ],
+  [
+   "greedy-dual-size",
+   null
+  ],
+  [
+   "gds",
+   "caching"
+  ]
+ ],
+ "S3-FIFO": [
+  [
+   "s3-fifo",
+   null
+  ],
+  [
+   "s3fifo",
+   null
+  ]
+ ],
+ "Segmented FIFO": [
+  [
+   "segmented fifo",
+   null
+  ],
+  [
+   "segmented-fifo",
+   null
+  ]
+ ],
+ "W-TinyLFU": [
+  [
+   "w-tinylfu",
+   null
+  ],
+  [
+   "window tinylfu",
+   null
+  ],
+  [
+   "wtinylfu",
+   null
+  ]
+ ]
+}

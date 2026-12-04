@@ -1,0 +1,704 @@
+{
+ "Replace Constructor with Factory Function": [
+  [
+   "replace constructor with factory function",
+   null
+  ],
+  [
+   "replace constructor with factory method",
+   null
+  ]
+ ],
+ "Decompose Conditional": [
+  [
+   "decompose conditional",
+   null
+  ],
+  [
+   "extract conditional",
+   "refactoring"
+  ],
+  [
+   "decompose condition",
+   "refactoring"
+  ]
+ ],
+ "Split Loop": [
+  [
+   "split loop",
+   "refactoring"
+  ]
+ ],
+ "Rename Field": [
+  [
+   "rename field",
+   "refactoring"
+  ]
+ ],
+ "Replace Nested Conditional with Guard Clauses": [
+  [
+   "replace nested conditional with guard clauses",
+   null
+  ],
+  [
+   "guard clauses",
+   "refactoring"
+  ],
+  [
+   "guard clause",
+   "refactoring"
+  ]
+ ],
+ "Replace Inheritance with Delegation": [
+  [
+   "replace inheritance with delegation",
+   null
+  ],
+  [
+   "replace superclass with delegate",
+   null
+  ]
+ ],
+ "Replace Exception with Precheck": [
+  [
+   "replace exception with precheck",
+   null
+  ],
+  [
+   "replace exception with test",
+   null
+  ]
+ ],
+ "Replace Error Code with Exception": [
+  [
+   "replace error code with exception",
+   null
+  ]
+ ],
+ "Extract Variable": [
+  [
+   "extract variable",
+   null
+  ],
+  [
+   "introduce explaining variable",
+   null
+  ],
+  [
+   "extract var",
+   "refactoring"
+  ]
+ ],
+ "Extract Class": [
+  [
+   "extract class",
+   null
+  ],
+  [
+   "extract object",
+   "refactoring"
+  ],
+  [
+   "split class",
+   "refactoring"
+  ]
+ ],
+ "Pull Up Method": [
+  [
+   "pull up method",
+   null
+  ],
+  [
+   "pull up",
+   "refactoring"
+  ]
+ ],
+ "Extract Method": [
+  [
+   "extract method",
+   null
+  ],
+  [
+   "extract function",
+   "refactoring"
+  ]
+ ],
+ "Inline Variable": [
+  [
+   "inline variable",
+   null
+  ],
+  [
+   "inline temp",
+   null
+  ],
+  [
+   "inline var",
+   "refactoring"
+  ]
+ ],
+ "Replace Primitive with Object": [
+  [
+   "replace primitive with object",
+   null
+  ],
+  [
+   "replace data value with object",
+   null
+  ],
+  [
+   "replace type code with class",
+   null
+  ]
+ ],
+ "Hide Delegate": [
+  [
+   "hide delegate",
+   null
+  ]
+ ],
+ "Remove Middle Man": [
+  [
+   "remove middle man",
+   null
+  ]
+ ],
+ "Push Down Field": [
+  [
+   "push down field",
+   null
+  ]
+ ],
+ "Remove Flag Argument": [
+  [
+   "remove flag argument",
+   null
+  ],
+  [
+   "replace parameter with explicit methods",
+   null
+  ]
+ ],
+ "Split Phase": [
+  [
+   "split phase",
+   "refactoring"
+  ]
+ ],
+ "Introduce Surrogate Key": [
+  [
+   "introduce surrogate key",
+   null
+  ]
+ ],
+ "Push Down Method": [
+  [
+   "push down method",
+   null
+  ],
+  [
+   "push down",
+   "refactoring"
+  ]
+ ],
+ "Inline Class": [
+  [
+   "inline class",
+   "refactoring"
+  ]
+ ],
+ "Replace Column with Table": [
+  [
+   "replace column with table",
+   null
+  ]
+ ],
+ "Replace Query with Parameter": [
+  [
+   "replace query with parameter",
+   null
+  ]
+ ],
+ "Move Statements to Callers": [
+  [
+   "move statements to callers",
+   null
+  ]
+ ],
+ "Slide Statements": [
+  [
+   "slide statements",
+   null
+  ],
+  [
+   "consolidate duplicate conditional fragments",
+   null
+  ]
+ ],
+ "Split Table": [
+  [
+   "split table",
+   "refactoring"
+  ],
+  [
+   "split table",
+   "database"
+  ]
+ ],
+ "Combine Functions into Transform": [
+  [
+   "combine functions into transform",
+   null
+  ]
+ ],
+ "Consolidate Conditional Expression": [
+  [
+   "consolidate conditional expression",
+   null
+  ]
+ ],
+ "Move Field": [
+  [
+   "move field",
+   "refactoring"
+  ]
+ ],
+ "Introduce Parameter Object": [
+  [
+   "introduce parameter object",
+   null
+  ],
+  [
+   "parameter object",
+   "refactoring"
+  ],
+  [
+   "param object",
+   "refactoring"
+  ]
+ ],
+ "Rename Column": [
+  [
+   "rename column",
+   "refactoring"
+  ],
+  [
+   "rename column",
+   "database"
+  ]
+ ],
+ "Remove Dead Code": [
+  [
+   "remove dead code",
+   null
+  ],
+  [
+   "dead code removal",
+   null
+  ],
+  [
+   "delete dead code",
+   null
+  ]
+ ],
+ "Remove Subclass": [
+  [
+   "remove subclass",
+   null
+  ],
+  [
+   "replace subclass with fields",
+   null
+  ]
+ ],
+ "Inline Method": [
+  [
+   "inline method",
+   null
+  ],
+  [
+   "inline function",
+   "refactoring"
+  ],
+  [
+   "inline fn",
+   "refactoring"
+  ]
+ ],
+ "Change Reference to Value": [
+  [
+   "change reference to value",
+   null
+  ]
+ ],
+ "Parameterize Function": [
+  [
+   "parameterize function",
+   null
+  ],
+  [
+   "parameterize method",
+   null
+  ]
+ ],
+ "Encapsulate Collection": [
+  [
+   "encapsulate collection",
+   null
+  ]
+ ],
+ "Move Statements into Function": [
+  [
+   "move statements into function",
+   null
+  ]
+ ],
+ "Replace Conditional with Polymorphism": [
+  [
+   "replace conditional with polymorphism",
+   null
+  ]
+ ],
+ "Replace Loop with Pipeline": [
+  [
+   "replace loop with pipeline",
+   null
+  ]
+ ],
+ "Return Modified Value": [
+  [
+   "return modified value",
+   null
+  ]
+ ],
+ "Replace Magic Literal": [
+  [
+   "replace magic number",
+   null
+  ],
+  [
+   "replace magic literal",
+   null
+  ],
+  [
+   "replace magic number with symbolic constant",
+   null
+  ]
+ ],
+ "Branch by Abstraction": [
+  [
+   "branch by abstraction",
+   null
+  ],
+  [
+   "branch by abstraction pattern",
+   null
+  ],
+  [
+   "bba",
+   "abstraction"
+  ]
+ ],
+ "Split Variable": [
+  [
+   "split variable",
+   null
+  ],
+  [
+   "remove assignments to parameters",
+   null
+  ],
+  [
+   "split temp",
+   "refactoring"
+  ]
+ ],
+ "Encapsulate Field": [
+  [
+   "encapsulate field",
+   null
+  ],
+  [
+   "encapsulate variable",
+   null
+  ],
+  [
+   "self-encapsulate field",
+   null
+  ],
+  [
+   "self encapsulation",
+   "field"
+  ]
+ ],
+ "Replace Control Flag with Break": [
+  [
+   "replace control flag with break",
+   null
+  ],
+  [
+   "remove control flag",
+   null
+  ]
+ ],
+ "Rename Variable": [
+  [
+   "rename variable",
+   null
+  ],
+  [
+   "rename a variable",
+   null
+  ],
+  [
+   "rename var",
+   "refactoring"
+  ]
+ ],
+ "Collapse Hierarchy": [
+  [
+   "collapse hierarchy",
+   null
+  ]
+ ],
+ "Replace Type Code with Subclasses": [
+  [
+   "replace type code with subclasses",
+   null
+  ],
+  [
+   "extract subclass",
+   "refactoring"
+  ],
+  [
+   "replace type code with state/strategy",
+   null
+  ]
+ ],
+ "Replace Parameter with Query": [
+  [
+   "replace parameter with query",
+   null
+  ]
+ ],
+ "Move Method": [
+  [
+   "move method",
+   null
+  ],
+  [
+   "move function",
+   "refactoring"
+  ],
+  [
+   "move fn",
+   "refactoring"
+  ]
+ ],
+ "Extract Superclass": [
+  [
+   "extract superclass",
+   null
+  ],
+  [
+   "extract base class",
+   null
+  ],
+  [
+   "extract parent class",
+   null
+  ]
+ ],
+ "Replace Command with Function": [
+  [
+   "replace command with function",
+   null
+  ]
+ ],
+ "Drop Column": [
+  [
+   "drop column",
+   "refactoring"
+  ],
+  [
+   "drop column",
+   "database"
+  ]
+ ],
+ "Pull Up Field": [
+  [
+   "pull up field",
+   null
+  ]
+ ],
+ "Strangler Fig": [
+  [
+   "strangler fig",
+   null
+  ],
+  [
+   "strangler fig pattern",
+   null
+  ],
+  [
+   "strangler pattern",
+   null
+  ]
+ ],
+ "Replace Derived Variable with Query": [
+  [
+   "replace derived variable with query",
+   null
+  ]
+ ],
+ "Introduce Null Object": [
+  [
+   "introduce null object",
+   null
+  ],
+  [
+   "null object pattern",
+   null
+  ],
+  [
+   "introduce special case",
+   null
+  ]
+ ],
+ "Substitute Algorithm": [
+  [
+   "substitute algorithm",
+   null
+  ]
+ ],
+ "Replace Function with Command": [
+  [
+   "replace function with command",
+   null
+  ],
+  [
+   "replace method with method object",
+   null
+  ]
+ ],
+ "Replace Inline Code with Function Call": [
+  [
+   "replace inline code with function call",
+   null
+  ]
+ ],
+ "Replace Subclass with Delegate": [
+  [
+   "replace subclass with delegate",
+   null
+  ]
+ ],
+ "Change Value to Reference": [
+  [
+   "change value to reference",
+   null
+  ]
+ ],
+ "Rename Method": [
+  [
+   "rename method",
+   null
+  ],
+  [
+   "rename function",
+   "refactoring"
+  ],
+  [
+   "change function declaration",
+   null
+  ]
+ ],
+ "Encapsulate Record": [
+  [
+   "encapsulate record",
+   null
+  ],
+  [
+   "replace record with data class",
+   null
+  ]
+ ],
+ "Form Template Method": [
+  [
+   "form template method",
+   null
+  ]
+ ],
+ "Pull Up Constructor Body": [
+  [
+   "pull up constructor body",
+   null
+  ]
+ ],
+ "Extract Interface": [
+  [
+   "extract interface",
+   null
+  ],
+  [
+   "extract iface",
+   "refactoring"
+  ],
+  [
+   "extract interface refactoring",
+   null
+  ]
+ ],
+ "Introduce Assertion": [
+  [
+   "introduce assertion",
+   null
+  ]
+ ],
+ "Replace Temp with Query": [
+  [
+   "replace temp with query",
+   null
+  ],
+  [
+   "temp to query",
+   "refactoring"
+  ]
+ ],
+ "Separate Query from Modifier": [
+  [
+   "separate query from modifier",
+   null
+  ]
+ ],
+ "Parallel Change": [
+  [
+   "parallel change",
+   "refactoring"
+  ],
+  [
+   "expand and contract",
+   "migration"
+  ],
+  [
+   "expand contract",
+   "migration"
+  ]
+ ],
+ "Combine Functions into Class": [
+  [
+   "combine functions into class",
+   null
+  ]
+ ],
+ "Remove Setting Method": [
+  [
+   "remove setting method",
+   null
+  ],
+  [
+   "remove setter",
+   "refactoring"
+  ]
+ ]
+}

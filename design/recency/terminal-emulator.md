@@ -15,7 +15,7 @@
 - **Guake** (Null pointer exception today) — hn "guake": 10 in the two years to 2024-12, 31 since (14 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Ptyxis** (Race condition today) — hn "ptyxis + terminal": 2 in the two years to 2024-12, 25 since (18 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Tabby** (Null pointer exception today) — hn "terminus + terminal": 11 in the two years to 2024-12, 43 since (30 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **Terminal.app** (Null pointer exception today) — hn "macos terminal": 51 in the two years to 2024-12, 117 since (69 of them in the last 12 months) (a new name for a known thing: "terminal.app" had 138 before and 174 since)
+- **Terminal.app** (Null pointer exception today) — hn "macos terminal": 51 in the two years to 2024-12, 117 since (69 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Yakuake** (Race condition today) — hn "yakuake": 21 in the two years to 2024-12, 43 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)

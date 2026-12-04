@@ -1,0 +1,376 @@
+{
+ "gfs2_logd": [
+  [
+   "gfs2_logd",
+   null
+  ]
+ ],
+ "jfsIO": [
+  [
+   "jfsio",
+   null
+  ]
+ ],
+ "kthrotld": [
+  [
+   "kthrotld",
+   null
+  ]
+ ],
+ "events": [
+  [
+   "events",
+   "kworker"
+  ],
+  [
+   "events/0",
+   null
+  ]
+ ],
+ "rcu_sched": [
+  [
+   "rcu_sched",
+   null
+  ]
+ ],
+ "rcu_tasks_kthread": [
+  [
+   "rcu_tasks_kthread",
+   null
+  ]
+ ],
+ "jbd2": [
+  [
+   "jbd2",
+   null
+  ]
+ ],
+ "aio": [
+  [
+   "aio",
+   "workqueue"
+  ],
+  [
+   "aio/0",
+   null
+  ]
+ ],
+ "idle_inject": [
+  [
+   "idle inject",
+   "powercap"
+  ]
+ ],
+ "oom_reaper": [
+  [
+   "oom_reaper",
+   null
+  ],
+  [
+   "oom reaper",
+   null
+  ]
+ ],
+ "nfsd": [
+  [
+   "nfsd",
+   null
+  ]
+ ],
+ "btrfs-transaction": [
+  [
+   "btrfs-transaction",
+   null
+  ]
+ ],
+ "btrfs-cleaner": [
+  [
+   "btrfs-cleaner",
+   null
+  ]
+ ],
+ "dlm_scand": [
+  [
+   "dlm_scand",
+   null
+  ]
+ ],
+ "xfsdatad": [
+  [
+   "xfsdatad",
+   null
+  ]
+ ],
+ "kcompactd": [
+  [
+   "kcompactd",
+   null
+  ]
+ ],
+ "xfslogd": [
+  [
+   "xfslogd",
+   null
+  ]
+ ],
+ "kmpath_rdacd": [
+  [
+   "kmpath_rdacd",
+   null
+  ]
+ ],
+ "kblockd": [
+  [
+   "kblockd",
+   null
+  ]
+ ],
+ "khugepaged": [
+  [
+   "khugepaged",
+   null
+  ]
+ ],
+ "pdflush": [
+  [
+   "pdflush",
+   null
+  ]
+ ],
+ "rcu_bh": [
+  [
+   "rcu_bh",
+   null
+  ]
+ ],
+ "migration": [
+  [
+   "migration",
+   "kthread"
+  ],
+  [
+   "migration/0",
+   null
+  ]
+ ],
+ "rcuop": [
+  [
+   "rcuop",
+   null
+  ]
+ ],
+ "watchdog": [
+  [
+   "watchdog",
+   "softlockup"
+  ],
+  [
+   "watchdog",
+   "kthread"
+  ]
+ ],
+ "ext4lazyinit": [
+  [
+   "ext4lazyinit",
+   null
+  ]
+ ],
+ "kmirrord": [
+  [
+   "kmirrord",
+   null
+  ]
+ ],
+ "kmemleak": [
+  [
+   "kmemleak",
+   null
+  ]
+ ],
+ "gfs2_quotad": [
+  [
+   "gfs2_quotad",
+   null
+  ]
+ ],
+ "kjournald": [
+  [
+   "kjournald",
+   null
+  ]
+ ],
+ "xfsconvertd": [
+  [
+   "xfsconvertd",
+   null
+  ]
+ ],
+ "kdamond": [
+  [
+   "kdamond",
+   null
+  ]
+ ],
+ "khungtaskd": [
+  [
+   "khungtaskd",
+   null
+  ]
+ ],
+ "rcu_preempt": [
+  [
+   "rcu_preempt",
+   null
+  ]
+ ],
+ "jfsCommit": [
+  [
+   "jfscommit",
+   null
+  ]
+ ],
+ "kworker": [
+  [
+   "kworker",
+   null
+  ]
+ ],
+ "kdevtmpfs": [
+  [
+   "kdevtmpfs",
+   null
+  ]
+ ],
+ "xfsaild": [
+  [
+   "xfsaild",
+   null
+  ]
+ ],
+ "kupdated": [
+  [
+   "kupdated",
+   null
+  ]
+ ],
+ "rcu_tasks_trace_kthread": [
+  [
+   "rcu_tasks_trace_kthread",
+   null
+  ]
+ ],
+ "dlm_recoverd": [
+  [
+   "dlm_recoverd",
+   null
+  ]
+ ],
+ "rcuog": [
+  [
+   "rcuog",
+   null
+  ]
+ ],
+ "kcryptd": [
+  [
+   "kcryptd",
+   null
+  ]
+ ],
+ "khelper": [
+  [
+   "khelper",
+   null
+  ]
+ ],
+ "kauditd": [
+  [
+   "kauditd",
+   null
+  ]
+ ],
+ "lockd": [
+  [
+   "lockd",
+   null
+  ]
+ ],
+ "kcopyd": [
+  [
+   "kcopyd",
+   null
+  ]
+ ],
+ "khubd": [
+  [
+   "khubd",
+   null
+  ]
+ ],
+ "bdflush": [
+  [
+   "bdflush",
+   null
+  ]
+ ],
+ "kintegrityd": [
+  [
+   "kintegrityd",
+   null
+  ]
+ ],
+ "cpuhp": [
+  [
+   "cpuhp",
+   null
+  ]
+ ],
+ "kthreadd": [
+  [
+   "kthreadd",
+   null
+  ]
+ ],
+ "kswapd": [
+  [
+   "kswapd",
+   null
+  ]
+ ],
+ "ksmd": [
+  [
+   "ksmd",
+   null
+  ]
+ ],
+ "kmpathd": [
+  [
+   "kmpathd",
+   null
+  ]
+ ],
+ "ksoftirqd": [
+  [
+   "ksoftirqd",
+   null
+  ]
+ ],
+ "rcu_tasks_rude_kthread": [
+  [
+   "rcu_tasks_rude_kthread",
+   null
+  ]
+ ],
+ "kacpid": [
+  [
+   "kacpid",
+   null
+  ]
+ ],
+ "ecryptfs-kthread": [
+  [
+   "ecryptfs-kthread",
+   null
+  ]
+ ]
+}

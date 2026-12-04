@@ -1,0 +1,1020 @@
+{
+ "load-store vectorization": [
+  [
+   "load-store vectorizer",
+   null
+  ],
+  [
+   "loadstorevectorizer",
+   null
+  ],
+  [
+   "load store vectorization",
+   null
+  ]
+ ],
+ "unroll-and-jam": [
+  [
+   "unroll-and-jam",
+   null
+  ],
+  [
+   "unroll and jam",
+   null
+  ]
+ ],
+ "guard widening": [
+  [
+   "guard widening",
+   null
+  ]
+ ],
+ "loop unrolling": [
+  [
+   "loop unrolling",
+   null
+  ],
+  [
+   "loop unroll",
+   null
+  ],
+  [
+   "loop unwinding",
+   null
+  ]
+ ],
+ "instruction combining": [
+  [
+   "instcombine",
+   null
+  ],
+  [
+   "instruction combining",
+   null
+  ]
+ ],
+ "expression reassociation": [
+  [
+   "expression reassociation",
+   null
+  ],
+  [
+   "reassociate",
+   "llvm"
+  ],
+  [
+   "reassociation",
+   "compiler"
+  ]
+ ],
+ "dead store elimination": [
+  [
+   "dead store elimination",
+   null
+  ],
+  [
+   "dse",
+   "compiler"
+  ],
+  [
+   "dead store",
+   "compiler"
+  ]
+ ],
+ "rematerialization": [
+  [
+   "rematerialization",
+   null
+  ]
+ ],
+ "loop load elimination": [
+  [
+   "loop load elimination",
+   null
+  ]
+ ],
+ "value numbering": [
+  [
+   "value numbering",
+   null
+  ]
+ ],
+ "library call simplification": [
+  [
+   "library call simplification",
+   null
+  ],
+  [
+   "simplifylibcalls",
+   null
+  ]
+ ],
+ "instruction simplification": [
+  [
+   "instruction simplification",
+   null
+  ],
+  [
+   "instsimplify",
+   null
+  ]
+ ],
+ "induction variable simplification": [
+  [
+   "indvarsimplify",
+   null
+  ],
+  [
+   "induction variable simplification",
+   null
+  ]
+ ],
+ "vector combining": [
+  [
+   "vectorcombine",
+   null
+  ],
+  [
+   "vector combine",
+   "llvm"
+  ]
+ ],
+ "function merging": [
+  [
+   "function merging",
+   null
+  ],
+  [
+   "mergefunctions",
+   null
+  ]
+ ],
+ "loop distribution": [
+  [
+   "loop distribution",
+   null
+  ],
+  [
+   "loop fission",
+   null
+  ],
+  [
+   "loopdistribute",
+   null
+  ]
+ ],
+ "If-conversion": [
+  [
+   "if-conversion",
+   null
+  ],
+  [
+   "if conversion",
+   null
+  ],
+  [
+   "predication",
+   "compiler"
+  ]
+ ],
+ "Tree shaking": [
+  [
+   "tree shaking",
+   null
+  ],
+  [
+   "tree-shaking",
+   null
+  ]
+ ],
+ "inductive range check elimination": [
+  [
+   "inductive range check elimination",
+   null
+  ],
+  [
+   "irce",
+   "range"
+  ]
+ ],
+ "loop-invariant code motion": [
+  [
+   "loop-invariant code motion",
+   null
+  ],
+  [
+   "licm",
+   null
+  ],
+  [
+   "loop invariant code motion",
+   null
+  ]
+ ],
+ "flattening transformation": [
+  [
+   "flattencfg",
+   null
+  ]
+ ],
+ "link-time optimization": [
+  [
+   "link-time optimization",
+   null
+  ],
+  [
+   "lto",
+   "linker"
+  ],
+  [
+   "link time optimization",
+   null
+  ]
+ ],
+ "loop bound splitting": [
+  [
+   "loop bound splitting",
+   null
+  ]
+ ],
+ "profile-guided optimization": [
+  [
+   "profile-guided optimization",
+   null
+  ],
+  [
+   "pgo",
+   "compiler"
+  ],
+  [
+   "profile guided optimization",
+   null
+  ]
+ ],
+ "constraint elimination": [
+  [
+   "constraint elimination",
+   "llvm"
+  ]
+ ],
+ "strength reduction": [
+  [
+   "strength reduction",
+   null
+  ],
+  [
+   "loop strength reduction",
+   null
+  ]
+ ],
+ "loop peeling": [
+  [
+   "loop peeling",
+   null
+  ]
+ ],
+ "deforestation": [
+  [
+   "deforestation",
+   "fusion"
+  ],
+  [
+   "deforestation",
+   "haskell"
+  ]
+ ],
+ "Loop tiling": [
+  [
+   "loop tiling",
+   null
+  ],
+  [
+   "loop blocking",
+   null
+  ]
+ ],
+ "argument promotion": [
+  [
+   "argument promotion",
+   null
+  ]
+ ],
+ "function specialization": [
+  [
+   "function specialization",
+   "compiler"
+  ]
+ ],
+ "trace scheduling": [
+  [
+   "trace scheduling",
+   null
+  ]
+ ],
+ "scalarization": [
+  [
+   "scalarizer",
+   "llvm"
+  ],
+  [
+   "scalarization",
+   "vector"
+  ]
+ ],
+ "common subexpression elimination": [
+  [
+   "common subexpression elimination",
+   null
+  ],
+  [
+   "cse",
+   "compiler"
+  ],
+  [
+   "common subexpression",
+   null
+  ]
+ ],
+ "Constant folding": [
+  [
+   "constant folding",
+   null
+  ]
+ ],
+ "superword-level parallelism": [
+  [
+   "slp vectorization",
+   null
+  ],
+  [
+   "superword level parallelism",
+   null
+  ],
+  [
+   "slp vectorizer",
+   null
+  ]
+ ],
+ "loop sinking": [
+  [
+   "loop sinking",
+   null
+  ],
+  [
+   "loopsink",
+   null
+  ]
+ ],
+ "sparse conditional constant propagation": [
+  [
+   "sparse conditional constant propagation",
+   null
+  ],
+  [
+   "sccp",
+   null
+  ],
+  [
+   "conditional constant propagation",
+   null
+  ]
+ ],
+ "jump threading": [
+  [
+   "jump threading",
+   null
+  ]
+ ],
+ "code sinking": [
+  [
+   "code sinking",
+   null
+  ]
+ ],
+ "Local value numbering": [
+  [
+   "local value numbering",
+   null
+  ]
+ ],
+ "straight-line strength reduction": [
+  [
+   "straight-line strength reduction",
+   null
+  ],
+  [
+   "straightlinestrengthreduce",
+   null
+  ]
+ ],
+ "CFG simplification": [
+  [
+   "simplifycfg",
+   null
+  ],
+  [
+   "cfg simplification",
+   null
+  ],
+  [
+   "control flow graph simplification",
+   null
+  ]
+ ],
+ "Superoptimization": [
+  [
+   "superoptimization",
+   null
+  ],
+  [
+   "superoptimizer",
+   null
+  ]
+ ],
+ "loop-closed SSA": [
+  [
+   "loop-closed ssa",
+   null
+  ],
+  [
+   "lcssa",
+   null
+  ]
+ ],
+ "loop interchange": [
+  [
+   "loop interchange",
+   null
+  ],
+  [
+   "loop permutation",
+   null
+  ]
+ ],
+ "constant hoisting": [
+  [
+   "constant hoisting",
+   null
+  ]
+ ],
+ "copy elision": [
+  [
+   "copy elision",
+   null
+  ]
+ ],
+ "loop idiom recognition": [
+  [
+   "loop idiom recognition",
+   null
+  ],
+  [
+   "loopidiomrecognize",
+   null
+  ]
+ ],
+ "constant merging": [
+  [
+   "constant merging",
+   null
+  ],
+  [
+   "constantmerge",
+   null
+  ]
+ ],
+ "correlated value propagation": [
+  [
+   "correlated value propagation",
+   null
+  ],
+  [
+   "cvp",
+   "llvm"
+  ]
+ ],
+ "tail call optimization": [
+  [
+   "tail call optimization",
+   null
+  ],
+  [
+   "tail call elimination",
+   null
+  ],
+  [
+   "tco",
+   "tail"
+  ]
+ ],
+ "shrink wrapping": [
+  [
+   "shrink wrapping",
+   null
+  ],
+  [
+   "shrink-wrapping",
+   null
+  ]
+ ],
+ "Partial evaluation": [
+  [
+   "partial evaluation",
+   null
+  ]
+ ],
+ "scalar replacement of aggregates": [
+  [
+   "scalar replacement of aggregates",
+   null
+  ],
+  [
+   "sroa",
+   null
+  ],
+  [
+   "scalar replacement",
+   null
+  ]
+ ],
+ "Tail duplication": [
+  [
+   "tail duplication",
+   null
+  ]
+ ],
+ "whole-program devirtualization": [
+  [
+   "devirtualization",
+   null
+  ],
+  [
+   "whole-program devirtualization",
+   null
+  ],
+  [
+   "wholeprogramdevirt",
+   null
+  ]
+ ],
+ "epilogue vectorization": [
+  [
+   "epilogue vectorization",
+   null
+  ]
+ ],
+ "CFG flattening": [
+  [
+   "cfg flattening",
+   null
+  ],
+  [
+   "flattencfg",
+   null
+  ]
+ ],
+ "hot/cold splitting": [
+  [
+   "hot cold splitting",
+   null
+  ],
+  [
+   "hot-cold splitting",
+   null
+  ]
+ ],
+ "Instruction scheduling": [
+  [
+   "instruction scheduling",
+   null
+  ]
+ ],
+ "critical edge splitting": [
+  [
+   "critical edge splitting",
+   null
+  ],
+  [
+   "breakcriticaledges",
+   null
+  ]
+ ],
+ "inlining": [
+  [
+   "inlining",
+   null
+  ],
+  [
+   "inline expansion",
+   null
+  ],
+  [
+   "function inlining",
+   null
+  ]
+ ],
+ "Register allocation": [
+  [
+   "register allocation",
+   null
+  ],
+  [
+   "register allocator",
+   null
+  ]
+ ],
+ "loop fusion": [
+  [
+   "loop fusion",
+   null
+  ],
+  [
+   "loop jamming",
+   null
+  ]
+ ],
+ "dead code elimination": [
+  [
+   "dead code elimination",
+   null
+  ],
+  [
+   "dce",
+   "compiler"
+  ],
+  [
+   "unreachable code elimination",
+   null
+  ]
+ ],
+ "code motion": [
+  [
+   "code motion",
+   null
+  ]
+ ],
+ "n-ary reassociation": [
+  [
+   "n-ary reassociation",
+   null
+  ],
+  [
+   "nary reassociation",
+   null
+  ]
+ ],
+ "global variable optimization": [
+  [
+   "globalopt",
+   null
+  ],
+  [
+   "global variable optimization",
+   null
+  ]
+ ],
+ "Automatic parallelization": [
+  [
+   "automatic parallelization",
+   null
+  ],
+  [
+   "auto-parallelization",
+   null
+  ]
+ ],
+ "GVN sinking": [
+  [
+   "gvn sinking",
+   null
+  ],
+  [
+   "gvnsink",
+   null
+  ]
+ ],
+ "call-site splitting": [
+  [
+   "call-site splitting",
+   null
+  ],
+  [
+   "callsite splitting",
+   null
+  ]
+ ],
+ "loop versioning": [
+  [
+   "loop versioning",
+   null
+  ]
+ ],
+ "partial unrolling": [
+  [
+   "partial unrolling",
+   null
+  ],
+  [
+   "partial loop unrolling",
+   null
+  ]
+ ],
+ "global value numbering": [
+  [
+   "global value numbering",
+   null
+  ],
+  [
+   "gvn",
+   "llvm"
+  ],
+  [
+   "newgvn",
+   null
+  ]
+ ],
+ "global dead code elimination": [
+  [
+   "globaldce",
+   null
+  ],
+  [
+   "global dead code elimination",
+   null
+  ]
+ ],
+ "interprocedural optimization": [
+  [
+   "interprocedural optimization",
+   null
+  ],
+  [
+   "ipo",
+   "compiler"
+  ]
+ ],
+ "loop vectorization": [
+  [
+   "auto-vectorization",
+   null
+  ],
+  [
+   "loop vectorization",
+   null
+  ],
+  [
+   "automatic vectorization",
+   null
+  ]
+ ],
+ "loop flattening": [
+  [
+   "loop flattening",
+   null
+  ],
+  [
+   "loopflatten",
+   null
+  ]
+ ],
+ "GVN hoisting": [
+  [
+   "gvn hoisting",
+   null
+  ],
+  [
+   "gvnhoist",
+   null
+  ]
+ ],
+ "loop rotation": [
+  [
+   "loop rotation",
+   null
+  ],
+  [
+   "loop inversion",
+   null
+  ]
+ ],
+ "Induction variable elimination": [
+  [
+   "induction variable elimination",
+   null
+  ],
+  [
+   "induction variable",
+   "loop"
+  ]
+ ],
+ "Escape analysis": [
+  [
+   "escape analysis",
+   null
+  ]
+ ],
+ "merged load-store motion": [
+  [
+   "merged load-store motion",
+   null
+  ],
+  [
+   "merged load store motion",
+   null
+  ]
+ ],
+ "Partial redundancy elimination": [
+  [
+   "partial redundancy elimination",
+   null
+  ]
+ ],
+ "loop data prefetching": [
+  [
+   "loop data prefetching",
+   null
+  ],
+  [
+   "loopdataprefetch",
+   null
+  ]
+ ],
+ "constant propagation": [
+  [
+   "constant propagation",
+   null
+  ]
+ ],
+ "Bounds check elimination": [
+  [
+   "bounds check elimination",
+   null
+  ],
+  [
+   "bce",
+   "bounds"
+  ],
+  [
+   "bounds-checking elimination",
+   null
+  ]
+ ],
+ "Software pipelining": [
+  [
+   "software pipelining",
+   null
+  ],
+  [
+   "modulo scheduling",
+   null
+  ]
+ ],
+ "copy propagation": [
+  [
+   "copy propagation",
+   null
+  ]
+ ],
+ "loop predication": [
+  [
+   "loop predication",
+   null
+  ]
+ ],
+ "loop unswitching": [
+  [
+   "loop unswitching",
+   null
+  ],
+  [
+   "simpleloopunswitch",
+   null
+  ]
+ ],
+ "dead argument elimination": [
+  [
+   "dead argument elimination",
+   null
+  ]
+ ],
+ "loop deletion": [
+  [
+   "loop deletion",
+   null
+  ]
+ ],
+ "aggressive dead code elimination": [
+  [
+   "aggressive dead code elimination",
+   null
+  ],
+  [
+   "adce",
+   "llvm"
+  ]
+ ],
+ "lazy code motion": [
+  [
+   "lazy code motion",
+   null
+  ]
+ ],
+ "Loop nest optimization": [
+  [
+   "loop nest optimization",
+   null
+  ]
+ ],
+ "mem2reg": [
+  [
+   "mem2reg",
+   null
+  ],
+  [
+   "promotememorytoregister",
+   null
+  ]
+ ],
+ "memcpy optimization": [
+  [
+   "memcpyopt",
+   null
+  ],
+  [
+   "memcpy optimization",
+   null
+  ]
+ ],
+ "speculative execution": [
+  [
+   "speculative execution",
+   "compiler"
+  ]
+ ],
+ "code layout": [
+  [
+   "code layout",
+   "compiler"
+  ],
+  [
+   "block layout",
+   "compiler"
+  ]
+ ],
+ "full unrolling": [
+  [
+   "full unrolling",
+   null
+  ],
+  [
+   "full loop unrolling",
+   null
+  ]
+ ],
+ "bit-tracking dead code elimination": [
+  [
+   "bit-tracking dead code elimination",
+   null
+  ],
+  [
+   "bdce",
+   "llvm"
+  ]
+ ],
+ "Compile-time function execution": [
+  [
+   "compile-time function execution",
+   null
+  ],
+  [
+   "ctfe",
+   null
+  ]
+ ],
+ "partial inlining": [
+  [
+   "partial inlining",
+   null
+  ]
+ ],
+ "peephole optimization": [
+  [
+   "peephole optimization",
+   null
+  ],
+  [
+   "peephole optimizer",
+   null
+  ],
+  [
+   "peephole optimisation",
+   null
+  ]
+ ],
+ "bypass slow division": [
+  [
+   "bypass slow division",
+   null
+  ]
+ ]
+}

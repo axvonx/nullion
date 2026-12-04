@@ -1,0 +1,778 @@
+{
+ "CodeScene": [
+  [
+   "codescene",
+   null
+  ]
+ ],
+ "CodePeer": [
+  [
+   "codepeer",
+   null
+  ]
+ ],
+ "Bandit": [
+  [
+   "bandit",
+   "python"
+  ]
+ ],
+ "Pysa": [
+  [
+   "pysa",
+   null
+  ]
+ ],
+ "Locksmith": [
+  [
+   "locksmith",
+   "race"
+  ]
+ ],
+ "JSLint": [
+  [
+   "jslint",
+   null
+  ]
+ ],
+ "CppDepend": [
+  [
+   "cppdepend",
+   null
+  ]
+ ],
+ "ryl": [
+  [
+   "ryl",
+   "yaml"
+  ]
+ ],
+ "checkmake": [
+  [
+   "checkmake",
+   null
+  ]
+ ],
+ "MALPAS": [
+  [
+   "malpas",
+   null
+  ]
+ ],
+ "flake8": [
+  [
+   "flake8",
+   null
+  ]
+ ],
+ "Slither": [
+  [
+   "slither",
+   "solidity"
+  ]
+ ],
+ "Lint": [
+  [
+   "lint",
+   "unix"
+  ],
+  [
+   "lint",
+   "checker"
+  ]
+ ],
+ "ESC/Java": [
+  [
+   "esc/java",
+   null
+  ],
+  [
+   "esc/java2",
+   null
+  ],
+  [
+   "extended static checker",
+   null
+  ]
+ ],
+ "Clang-Tidy": [
+  [
+   "clang-tidy",
+   null
+  ],
+  [
+   "clang tidy",
+   null
+  ]
+ ],
+ "Pixy": [
+  [
+   "pixy",
+   "php"
+  ]
+ ],
+ "NullAway": [
+  [
+   "nullaway",
+   null
+  ]
+ ],
+ "Ikos": [
+  [
+   "ikos",
+   "abstract"
+  ]
+ ],
+ "ConQAT": [
+  [
+   "conqat",
+   null
+  ]
+ ],
+ "Qodana": [
+  [
+   "qodana",
+   null
+  ]
+ ],
+ "Sparse": [
+  [
+   "sparse",
+   "kernel"
+  ]
+ ],
+ "Checkmarx": [
+  [
+   "checkmarx",
+   null
+  ],
+  [
+   "cxsast",
+   null
+  ]
+ ],
+ "RATS": [
+  [
+   "rats",
+   "security"
+  ]
+ ],
+ "JSHint": [
+  [
+   "jshint",
+   null
+  ]
+ ],
+ "Splint": [
+  [
+   "splint",
+   "c"
+  ]
+ ],
+ "Smatch": [
+  [
+   "smatch",
+   null
+  ]
+ ],
+ "Klocwork": [
+  [
+   "klocwork",
+   null
+  ]
+ ],
+ "ECLAIR": [
+  [
+   "eclair",
+   "misra"
+  ]
+ ],
+ "Clousot": [
+  [
+   "clousot",
+   null
+  ]
+ ],
+ "SofCheck Inspector": [
+  [
+   "sofcheck",
+   null
+  ]
+ ],
+ "Prusti": [
+  [
+   "prusti",
+   null
+  ]
+ ],
+ "arduino-lint": [
+  [
+   "arduino-lint",
+   null
+  ]
+ ],
+ "Clang Static Analyzer": [
+  [
+   "clang static analyzer",
+   null
+  ],
+  [
+   "clang analyzer",
+   null
+  ],
+  [
+   "scan-build",
+   null
+  ]
+ ],
+ "Coverity": [
+  [
+   "coverity",
+   null
+  ]
+ ],
+ "Cpplint": [
+  [
+   "cpplint",
+   null
+  ]
+ ],
+ "Pytype": [
+  [
+   "pytype",
+   null
+  ]
+ ],
+ "EmmyLua Analyzer": [
+  [
+   "emmylua",
+   null
+  ]
+ ],
+ "CPAchecker": [
+  [
+   "cpachecker",
+   null
+  ]
+ ],
+ "govulncheck": [
+  [
+   "govulncheck",
+   null
+  ]
+ ],
+ "Chord": [
+  [
+   "chord",
+   "datarace"
+  ]
+ ],
+ "SonarQube": [
+  [
+   "sonarqube",
+   null
+  ]
+ ],
+ "hadolint": [
+  [
+   "hadolint",
+   null
+  ]
+ ],
+ "Astrée": [
+  [
+   "astrée",
+   null
+  ],
+  [
+   "astree",
+   "analyzer"
+  ]
+ ],
+ "rumdl": [
+  [
+   "rumdl",
+   null
+  ]
+ ],
+ "staticcheck": [
+  [
+   "staticcheck",
+   null
+  ]
+ ],
+ "Jtest": [
+  [
+   "jtest",
+   null
+  ]
+ ],
+ "RIPS": [
+  [
+   "rips",
+   "php"
+  ]
+ ],
+ "C Bounded Model Checker": [
+  [
+   "cbmc",
+   null
+  ],
+  [
+   "c bounded model checker",
+   null
+  ]
+ ],
+ "Parasoft C/C++test": [
+  [
+   "c++test",
+   null
+  ],
+  [
+   "parasoft c/c++test",
+   null
+  ]
+ ],
+ "vala-lint": [
+  [
+   "vala-lint",
+   null
+  ]
+ ],
+ "Polyspace": [
+  [
+   "polyspace",
+   null
+  ]
+ ],
+ "Perl::Critic": [
+  [
+   "perl::critic",
+   null
+  ],
+  [
+   "perlcritic",
+   null
+  ]
+ ],
+ "Checkstyle": [
+  [
+   "checkstyle",
+   null
+  ]
+ ],
+ "FindBugs": [
+  [
+   "findbugs",
+   null
+  ],
+  [
+   "spotbugs",
+   null
+  ]
+ ],
+ "ThreadSafe": [
+  [
+   "threadsafe",
+   "static"
+  ]
+ ],
+ "kondo": [
+  [
+   "clj-kondo",
+   null
+  ],
+  [
+   "kondo",
+   "clojure"
+  ]
+ ],
+ "shellcheck": [
+  [
+   "shellcheck",
+   null
+  ]
+ ],
+ "Clang Thread Safety Analysis": [
+  [
+   "thread safety analysis",
+   "clang"
+  ]
+ ],
+ "Joern": [
+  [
+   "joern",
+   null
+  ]
+ ],
+ "Cflow": [
+  [
+   "cflow",
+   "call"
+  ]
+ ],
+ "PC-Lint": [
+  [
+   "pc-lint",
+   null
+  ],
+  [
+   "pclint",
+   null
+  ],
+  [
+   "flexelint",
+   null
+  ]
+ ],
+ "Soot": [
+  [
+   "soot",
+   "java"
+  ]
+ ],
+ "Saturn": [
+  [
+   "saturn",
+   "analysis"
+  ]
+ ],
+ "StyleCop": [
+  [
+   "stylecop",
+   null
+  ]
+ ],
+ "Gosec": [
+  [
+   "gosec",
+   null
+  ]
+ ],
+ "Coccinelle": [
+  [
+   "coccinelle",
+   null
+  ]
+ ],
+ "golangci-lint": [
+  [
+   "golangci-lint",
+   null
+  ],
+  [
+   "golangci",
+   null
+  ]
+ ],
+ "Fortify": [
+  [
+   "fortify",
+   "static"
+  ],
+  [
+   "fortify sca",
+   null
+  ]
+ ],
+ "CodeQL": [
+  [
+   "codeql",
+   null
+  ]
+ ],
+ "Yasca": [
+  [
+   "yasca",
+   null
+  ]
+ ],
+ "deptry": [
+  [
+   "deptry",
+   null
+  ]
+ ],
+ "Infer": [
+  [
+   "facebook infer",
+   null
+  ],
+  [
+   "infer",
+   "static"
+  ]
+ ],
+ "mypy": [
+  [
+   "mypy",
+   null
+  ]
+ ],
+ "Liquid Haskell": [
+  [
+   "liquid haskell",
+   null
+  ],
+  [
+   "liquidhaskell",
+   null
+  ]
+ ],
+ "RuboCop": [
+  [
+   "rubocop",
+   null
+  ]
+ ],
+ "zizmor": [
+  [
+   "zizmor",
+   null
+  ]
+ ],
+ "Biome": [
+  [
+   "biome",
+   "linter"
+  ]
+ ],
+ "BLAST": [
+  [
+   "blast model checker",
+   null
+  ],
+  [
+   "blast",
+   "verification"
+  ]
+ ],
+ "KeY": [
+  [
+   "key",
+   "jml"
+  ]
+ ],
+ "Pyright": [
+  [
+   "pyright",
+   null
+  ]
+ ],
+ "Kani": [
+  [
+   "kani",
+   "rust"
+  ]
+ ],
+ "Detekt": [
+  [
+   "detekt",
+   null
+  ]
+ ],
+ "RacerD": [
+  [
+   "racerd",
+   null
+  ]
+ ],
+ "VeriFlux": [
+  [
+   "veriflux",
+   null
+  ]
+ ],
+ "NDepend": [
+  [
+   "ndepend",
+   null
+  ]
+ ],
+ "Helix QAC": [
+  [
+   "helix qac",
+   null
+  ],
+  [
+   "qac",
+   "misra"
+  ]
+ ],
+ "guarddog": [
+  [
+   "guarddog",
+   null
+  ]
+ ],
+ "Clippy": [
+  [
+   "clippy",
+   "rust"
+  ]
+ ],
+ "FxCop": [
+  [
+   "fxcop",
+   null
+  ]
+ ],
+ "Semgrep": [
+  [
+   "semgrep",
+   null
+  ]
+ ],
+ "PMD": [
+  [
+   "pmd",
+   "java"
+  ],
+  [
+   "pmd",
+   "static"
+  ]
+ ],
+ "Pylint": [
+  [
+   "pylint",
+   null
+  ]
+ ],
+ "ESLint": [
+  [
+   "eslint",
+   null
+  ]
+ ],
+ "Cppcheck": [
+  [
+   "cppcheck",
+   null
+  ]
+ ],
+ "Flow": [
+  [
+   "flow",
+   "javascript"
+  ],
+  [
+   "flow",
+   "facebook"
+  ]
+ ],
+ "clazy": [
+  [
+   "clazy",
+   null
+  ]
+ ],
+ "PVS-Studio": [
+  [
+   "pvs-studio",
+   null
+  ],
+  [
+   "pvs studio",
+   null
+  ]
+ ],
+ "JArchitect": [
+  [
+   "jarchitect",
+   null
+  ]
+ ],
+ "Veracode": [
+  [
+   "veracode",
+   null
+  ]
+ ],
+ "Brakeman": [
+  [
+   "brakeman",
+   "rails"
+  ]
+ ],
+ "Frama-C": [
+  [
+   "frama-c",
+   null
+  ],
+  [
+   "frama c",
+   null
+  ]
+ ],
+ "PREfast": [
+  [
+   "prefast",
+   null
+  ]
+ ],
+ "ast-grep": [
+  [
+   "ast-grep",
+   null
+  ]
+ ],
+ "coala": [
+  [
+   "coala",
+   "analysis"
+  ]
+ ],
+ "Roslyn analyzers": [
+  [
+   "roslyn analyzers",
+   null
+  ],
+  [
+   "roslyn analyzer",
+   null
+  ]
+ ],
+ "flawfinder": [
+  [
+   "flawfinder",
+   null
+  ]
+ ],
+ "Checker Framework": [
+  [
+   "checker framework",
+   null
+  ]
+ ],
+ "Dialyzer": [
+  [
+   "dialyzer",
+   "analysis"
+  ]
+ ],
+ "Zoncolan": [
+  [
+   "zoncolan",
+   null
+  ]
+ ],
+ "CodeSonar": [
+  [
+   "codesonar",
+   null
+  ]
+ ],
+ "GCC -fanalyzer": [
+  [
+   "-fanalyzer",
+   null
+  ]
+ ],
+ "Bauhaus Project": [
+  [
+   "bauhaus",
+   "analysis"
+  ]
+ ]
+}

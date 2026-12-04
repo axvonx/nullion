@@ -1,0 +1,1500 @@
+{
+ "javaflow": [
+  [
+   "javaflow",
+   null
+  ]
+ ],
+ "tclobjnew": [
+  [
+   "tclobjnew",
+   null
+  ]
+ ],
+ "writeback": [
+  [
+   "writeback",
+   "bcc"
+  ],
+  [
+   "writeback",
+   "bpf"
+  ]
+ ],
+ "undump": [
+  [
+   "undump",
+   "bcc"
+  ],
+  [
+   "undump",
+   "bpf"
+  ]
+ ],
+ "syscount": [
+  [
+   "syscount",
+   null
+  ]
+ ],
+ "cpuwalk": [
+  [
+   "cpuwalk",
+   null
+  ]
+ ],
+ "virtiostat": [
+  [
+   "virtiostat",
+   null
+  ]
+ ],
+ "nodestat": [
+  [
+   "nodestat",
+   null
+  ]
+ ],
+ "auditd": [
+  [
+   "auditd",
+   null
+  ],
+  [
+   "linux audit",
+   null
+  ]
+ ],
+ "javaobjnew": [
+  [
+   "javaobjnew",
+   null
+  ]
+ ],
+ "tcpcong": [
+  [
+   "tcpcong",
+   null
+  ]
+ ],
+ "Perfetto": [
+  [
+   "perfetto",
+   null
+  ]
+ ],
+ "function": [
+  [
+   "function",
+   "ftrace"
+  ],
+  [
+   "function tracer",
+   null
+  ]
+ ],
+ "drsnoop": [
+  [
+   "drsnoop",
+   null
+  ]
+ ],
+ "filegone": [
+  [
+   "filegone",
+   null
+  ]
+ ],
+ "functrace": [
+  [
+   "functrace",
+   null
+  ]
+ ],
+ "slabratetop": [
+  [
+   "slabratetop",
+   null
+  ]
+ ],
+ "javagc": [
+  [
+   "javagc",
+   null
+  ]
+ ],
+ "pwru": [
+  [
+   "pwru",
+   null
+  ],
+  [
+   "packet, where are you",
+   null
+  ]
+ ],
+ "DTrace": [
+  [
+   "dtrace",
+   null
+  ],
+  [
+   "dtrace4linux",
+   null
+  ],
+  [
+   "dtrace for linux",
+   null
+  ]
+ ],
+ "SystemTap": [
+  [
+   "systemtap",
+   null
+  ],
+  [
+   "stap",
+   "systemtap"
+  ]
+ ],
+ "funccount": [
+  [
+   "funccount",
+   null
+  ]
+ ],
+ "mysqld_qslower": [
+  [
+   "mysqld_qslower",
+   null
+  ]
+ ],
+ "tclflow": [
+  [
+   "tclflow",
+   null
+  ]
+ ],
+ "tclcalls": [
+  [
+   "tclcalls",
+   null
+  ]
+ ],
+ "naptime": [
+  [
+   "naptime",
+   null
+  ]
+ ],
+ "kprobes": [
+  [
+   "kprobes",
+   null
+  ],
+  [
+   "kprobe",
+   null
+  ],
+  [
+   "kprobetrace",
+   null
+  ]
+ ],
+ "javathreads": [
+  [
+   "javathreads",
+   null
+  ]
+ ],
+ "netqtop": [
+  [
+   "netqtop",
+   null
+  ]
+ ],
+ "rubyobjnew": [
+  [
+   "rubyobjnew",
+   null
+  ]
+ ],
+ "iolatency": [
+  [
+   "iolatency",
+   "latency"
+  ],
+  [
+   "biolatency",
+   "iolatency"
+  ]
+ ],
+ "apitrace": [
+  [
+   "apitrace",
+   null
+  ]
+ ],
+ "rdmaucma": [
+  [
+   "rdmaucma",
+   null
+  ]
+ ],
+ "Valgrind": [
+  [
+   "valgrind",
+   null
+  ],
+  [
+   "callgrind",
+   null
+  ]
+ ],
+ "OProfile": [
+  [
+   "oprofile",
+   null
+  ]
+ ],
+ "readahead": [
+  [
+   "readahead",
+   "bcc"
+  ],
+  [
+   "readahead",
+   "bpf"
+  ]
+ ],
+ "numasched": [
+  [
+   "numasched",
+   null
+  ]
+ ],
+ "osnoise": [
+  [
+   "osnoise",
+   null
+  ],
+  [
+   "osnoise-tracer",
+   null
+  ],
+  [
+   "osnoise tracer",
+   null
+  ]
+ ],
+ "cachestat": [
+  [
+   "cachestat",
+   null
+  ]
+ ],
+ "biolatpcts": [
+  [
+   "biolatpcts",
+   null
+  ]
+ ],
+ "eprobes": [
+  [
+   "eprobes",
+   null
+  ],
+  [
+   "eprobe",
+   null
+  ],
+  [
+   "eprobetrace",
+   null
+  ]
+ ],
+ "perf-stat-hist": [
+  [
+   "perf-stat-hist",
+   null
+  ]
+ ],
+ "tracepoints": [
+  [
+   "tracepoints",
+   "kernel"
+  ],
+  [
+   "kernel tracepoints",
+   null
+  ],
+  [
+   "tracepoint",
+   "linux"
+  ]
+ ],
+ "funcinterval": [
+  [
+   "funcinterval",
+   null
+  ]
+ ],
+ "kvmexit": [
+  [
+   "kvmexit",
+   null
+  ]
+ ],
+ "trace events": [
+  [
+   "trace events",
+   "kernel"
+  ],
+  [
+   "trace events",
+   "ftrace"
+  ],
+  [
+   "trace event",
+   "linux"
+  ]
+ ],
+ "opensnoop": [
+  [
+   "opensnoop",
+   null
+  ]
+ ],
+ "eBPF": [
+  [
+   "ebpf",
+   null
+  ],
+  [
+   "bpf",
+   "linux"
+  ]
+ ],
+ "sysdig": [
+  [
+   "sysdig",
+   null
+  ]
+ ],
+ "cpuunclaimed": [
+  [
+   "cpuunclaimed",
+   null
+  ]
+ ],
+ "phpflow": [
+  [
+   "phpflow",
+   null
+  ]
+ ],
+ "timerlat": [
+  [
+   "timerlat",
+   null
+  ],
+  [
+   "timerlat-tracer",
+   null
+  ],
+  [
+   "timerlat tracer",
+   null
+  ]
+ ],
+ "shmsnoop": [
+  [
+   "shmsnoop",
+   null
+  ]
+ ],
+ "sofdsnoop": [
+  [
+   "sofdsnoop",
+   null
+  ]
+ ],
+ "softirqs": [
+  [
+   "softirqs",
+   "bcc"
+  ],
+  [
+   "softirqs",
+   "bpf"
+  ]
+ ],
+ "uftrace": [
+  [
+   "uftrace",
+   null
+  ]
+ ],
+ "mdflush": [
+  [
+   "mdflush",
+   null
+  ]
+ ],
+ "f2fsslower": [
+  [
+   "f2fsslower",
+   null
+  ]
+ ],
+ "biotop": [
+  [
+   "biotop",
+   null
+  ]
+ ],
+ "perlstat": [
+  [
+   "perlstat",
+   null
+  ]
+ ],
+ "rubystat": [
+  [
+   "rubystat",
+   null
+  ]
+ ],
+ "ltrace": [
+  [
+   "ltrace",
+   null
+  ]
+ ],
+ "phpcalls": [
+  [
+   "phpcalls",
+   null
+  ]
+ ],
+ "trace-cmd": [
+  [
+   "trace-cmd",
+   null
+  ]
+ ],
+ "cobjnew": [
+  [
+   "cobjnew",
+   null
+  ]
+ ],
+ "bashreadline": [
+  [
+   "bashreadline",
+   null
+  ]
+ ],
+ "uprobes": [
+  [
+   "uprobes",
+   null
+  ],
+  [
+   "uprobe",
+   null
+  ],
+  [
+   "uprobetracer",
+   null
+  ]
+ ],
+ "ply": [
+  [
+   "ply",
+   "ebpf"
+  ],
+  [
+   "ply",
+   "dynamic"
+  ],
+  [
+   "ply",
+   "tracer"
+  ]
+ ],
+ "softirqslower": [
+  [
+   "softirqslower",
+   null
+  ]
+ ],
+ "tcpdump": [
+  [
+   "tcpdump",
+   null
+  ]
+ ],
+ "perf": [
+  [
+   "perf",
+   "linux"
+  ],
+  [
+   "perf_events",
+   null
+  ],
+  [
+   "perf",
+   "profiling"
+  ]
+ ],
+ "rubycalls": [
+  [
+   "rubycalls",
+   null
+  ]
+ ],
+ "javastat": [
+  [
+   "javastat",
+   null
+  ]
+ ],
+ "setuids": [
+  [
+   "setuids",
+   "bcc"
+  ],
+  [
+   "setuids",
+   "bpf"
+  ]
+ ],
+ "offcputime": [
+  [
+   "offcputime",
+   null
+  ]
+ ],
+ "gprof": [
+  [
+   "gprof",
+   null
+  ]
+ ],
+ "stackcount": [
+  [
+   "stackcount",
+   null
+  ]
+ ],
+ "killsnoop": [
+  [
+   "killsnoop",
+   null
+  ]
+ ],
+ "nodegc": [
+  [
+   "nodegc",
+   null
+  ]
+ ],
+ "perlcalls": [
+  [
+   "perlcalls",
+   null
+  ]
+ ],
+ "tcpsynbl": [
+  [
+   "tcpsynbl",
+   null
+  ]
+ ],
+ "biopattern": [
+  [
+   "biopattern",
+   null
+  ]
+ ],
+ "trace": [
+  [
+   "trace",
+   "ebpf"
+  ],
+  [
+   "bcc trace",
+   null
+  ],
+  [
+   "trace",
+   "bcc"
+  ]
+ ],
+ "hwlat": [
+  [
+   "hwlat",
+   null
+  ],
+  [
+   "hwlat_detector",
+   null
+  ],
+  [
+   "hwlat tracer",
+   null
+  ]
+ ],
+ "LTTng-UST": [
+  [
+   "lttng-ust",
+   null
+  ],
+  [
+   "lttng ust",
+   null
+  ]
+ ],
+ "perf-tools": [
+  [
+   "perf-tools",
+   null
+  ],
+  [
+   "perf tools",
+   "brendan"
+  ]
+ ],
+ "perlflow": [
+  [
+   "perlflow",
+   null
+  ]
+ ],
+ "iosnoop": [
+  [
+   "iosnoop",
+   null
+  ]
+ ],
+ "ppchcalls": [
+  [
+   "ppchcalls",
+   null
+  ]
+ ],
+ "wakeup": [
+  [
+   "wakeup",
+   "ftrace"
+  ],
+  [
+   "wakeup",
+   "tracer"
+  ],
+  [
+   "wakeup_rt",
+   "tracer"
+  ]
+ ],
+ "funclatency": [
+  [
+   "funclatency",
+   null
+  ]
+ ],
+ "ktap": [
+  [
+   "ktap",
+   null
+  ]
+ ],
+ "tclstat": [
+  [
+   "tclstat",
+   null
+  ]
+ ],
+ "LTTng": [
+  [
+   "lttng",
+   null
+  ],
+  [
+   "linux trace toolkit next generation",
+   null
+  ]
+ ],
+ "solisten": [
+  [
+   "solisten",
+   null
+  ]
+ ],
+ "ftrace": [
+  [
+   "ftrace",
+   null
+  ]
+ ],
+ "biolatency": [
+  [
+   "biolatency",
+   null
+  ],
+  [
+   "biolatency-kp",
+   null
+  ]
+ ],
+ "runqlat": [
+  [
+   "runqlat",
+   null
+  ]
+ ],
+ "BCC": [
+  [
+   "bcc",
+   "bpf"
+  ],
+  [
+   "bpf compiler collection",
+   null
+  ]
+ ],
+ "hardirqs": [
+  [
+   "hardirqs",
+   null
+  ]
+ ],
+ "wqlat": [
+  [
+   "wqlat",
+   null
+  ]
+ ],
+ "phpstat": [
+  [
+   "phpstat",
+   null
+  ]
+ ],
+ "blktrace": [
+  [
+   "blktrace",
+   null
+  ]
+ ],
+ "strace": [
+  [
+   "strace",
+   null
+  ]
+ ],
+ "oomkill": [
+  [
+   "oomkill",
+   "bcc"
+  ],
+  [
+   "oomkill",
+   "bpf"
+  ]
+ ],
+ "execsnoop": [
+  [
+   "execsnoop",
+   null
+  ]
+ ],
+ "rubyflow": [
+  [
+   "rubyflow",
+   null
+  ]
+ ],
+ "bpftrace": [
+  [
+   "bpftrace",
+   null
+  ]
+ ],
+ "javacalls": [
+  [
+   "javacalls",
+   null
+  ]
+ ],
+ "memleak": [
+  [
+   "memleak",
+   "bcc"
+  ],
+  [
+   "memleak",
+   "bpf"
+  ]
+ ],
+ "compactsnoop": [
+  [
+   "compactsnoop",
+   null
+  ]
+ ],
+ "rubygc": [
+  [
+   "rubygc",
+   null
+  ]
+ ],
+ "mmiotrace": [
+  [
+   "mmiotrace",
+   null
+  ]
+ ],
+ "retsnoop": [
+  [
+   "retsnoop",
+   null
+  ]
+ ],
+ "biosnoop": [
+  [
+   "biosnoop",
+   null
+  ]
+ ],
+ "Tracee": [
+  [
+   "tracee",
+   "aqua"
+  ],
+  [
+   "tracee",
+   "ebpf"
+  ]
+ ],
+ "tcpsubnet": [
+  [
+   "tcpsubnet",
+   null
+  ]
+ ],
+ "sslsniff": [
+  [
+   "sslsniff",
+   null
+  ]
+ ],
+ "function_graph": [
+  [
+   "funcgraph",
+   null
+  ],
+  [
+   "function graph",
+   "tracer"
+  ]
+ ],
+ "irqsoff": [
+  [
+   "irqsoff",
+   null
+  ]
+ ],
+ "dcsnoop": [
+  [
+   "dcsnoop",
+   null
+  ]
+ ],
+ "tpoint": [
+  [
+   "tpoint",
+   "perf-tools"
+  ],
+  [
+   "tpoint",
+   "ftrace"
+  ]
+ ],
+ "user_events": [
+  [
+   "user_events",
+   null
+  ]
+ ],
+ "pythongc": [
+  [
+   "pythongc",
+   null
+  ]
+ ],
+ "pidpersec": [
+  [
+   "pidpersec",
+   null
+  ]
+ ],
+ "KernelShark": [
+  [
+   "kernelshark",
+   null
+  ]
+ ],
+ "dbstat": [
+  [
+   "dbstat",
+   null
+  ]
+ ],
+ "statsnoop": [
+  [
+   "statsnoop",
+   null
+  ]
+ ],
+ "bitesize": [
+  [
+   "bitesize",
+   null
+  ]
+ ],
+ "threadsnoop": [
+  [
+   "threadsnoop",
+   null
+  ]
+ ],
+ "btrfsslower": [
+  [
+   "btrfsslower",
+   null
+  ]
+ ],
+ "tcprtt": [
+  [
+   "tcprtt",
+   null
+  ]
+ ],
+ "dcstat": [
+  [
+   "dcstat",
+   null
+  ]
+ ],
+ "bindsnoop": [
+  [
+   "bindsnoop",
+   null
+  ]
+ ],
+ "preemptirqsoff": [
+  [
+   "preemptirqsoff",
+   null
+  ]
+ ],
+ "tcpconnlat": [
+  [
+   "tcpconnlat",
+   null
+  ]
+ ],
+ "dbslower": [
+  [
+   "dbslower",
+   null
+  ]
+ ],
+ "tcpretrans": [
+  [
+   "tcpretrans",
+   null
+  ]
+ ],
+ "gethostlatency": [
+  [
+   "gethostlatency",
+   null
+  ]
+ ],
+ "boot-time tracing": [
+  [
+   "boot-time tracing",
+   null
+  ],
+  [
+   "boot time tracing",
+   null
+  ],
+  [
+   "boottime-trace",
+   null
+  ]
+ ],
+ "branch": [
+  [
+   "branch tracer",
+   null
+  ],
+  [
+   "branch",
+   "ftrace"
+  ]
+ ],
+ "rr": [
+  [
+   "rr debugger",
+   null
+  ],
+  [
+   "mozilla rr",
+   null
+  ],
+  [
+   "rr replay",
+   null
+  ],
+  [
+   "rr record",
+   null
+  ]
+ ],
+ "filelife": [
+  [
+   "filelife",
+   null
+  ]
+ ],
+ "blk": [
+  [
+   "blk",
+   "ftrace"
+  ],
+  [
+   "blk tracer",
+   null
+  ]
+ ],
+ "ttysnoop": [
+  [
+   "ttysnoop",
+   null
+  ]
+ ],
+ "tplist": [
+  [
+   "tplist",
+   null
+  ]
+ ],
+ "pythoncalls": [
+  [
+   "pythoncalls",
+   null
+  ]
+ ],
+ "nfsdist": [
+  [
+   "nfsdist",
+   null
+  ]
+ ],
+ "tcptracer": [
+  [
+   "tcptracer",
+   null
+  ]
+ ],
+ "argdist": [
+  [
+   "argdist",
+   null
+  ]
+ ],
+ "rtla": [
+  [
+   "rtla",
+   null
+  ]
+ ],
+ "ext4dist": [
+  [
+   "ext4dist",
+   null
+  ]
+ ],
+ "zfsslower": [
+  [
+   "zfsslower",
+   null
+  ]
+ ],
+ "wakeuptime": [
+  [
+   "wakeuptime",
+   null
+  ]
+ ],
+ "pythonstat": [
+  [
+   "pythonstat",
+   null
+  ]
+ ],
+ "CTF": [
+  [
+   "common trace format",
+   null
+  ],
+  [
+   "ctf",
+   "trace"
+  ],
+  [
+   "ctf",
+   "lttng"
+  ]
+ ],
+ "ssllatency": [
+  [
+   "ssllatency",
+   null
+  ]
+ ],
+ "deadlock": [
+  [
+   "deadlock",
+   "bcc"
+  ],
+  [
+   "deadlock",
+   "bpf"
+  ]
+ ],
+ "runqlen": [
+  [
+   "runqlen",
+   null
+  ]
+ ],
+ "runqslower": [
+  [
+   "runqslower",
+   null
+  ]
+ ],
+ "btrfsdist": [
+  [
+   "btrfsdist",
+   null
+  ]
+ ],
+ "preemptoff": [
+  [
+   "preemptoff",
+   null
+  ]
+ ],
+ "reset-trace": [
+  [
+   "reset-ftrace",
+   null
+  ],
+  [
+   "reset-trace",
+   "ftrace"
+  ]
+ ],
+ "profile": [
+  [
+   "profile",
+   "bcc"
+  ],
+  [
+   "profile",
+   "bpftrace"
+  ]
+ ],
+ "bpflist": [
+  [
+   "bpflist",
+   null
+  ]
+ ],
+ "cachetop": [
+  [
+   "cachetop",
+   null
+  ]
+ ],
+ "vfsstat": [
+  [
+   "vfsstat",
+   null
+  ]
+ ],
+ "dirtop": [
+  [
+   "dirtop",
+   null
+  ]
+ ],
+ "CoreSight": [
+  [
+   "coresight",
+   null
+  ]
+ ],
+ "Intel Trace Hub": [
+  [
+   "intel trace hub",
+   null
+  ],
+  [
+   "intel_th",
+   null
+  ]
+ ],
+ "tcpaccept": [
+  [
+   "tcpaccept",
+   null
+  ]
+ ],
+ "tcpdrop": [
+  [
+   "tcpdrop",
+   null
+  ]
+ ],
+ "mountsnoop": [
+  [
+   "mountsnoop",
+   null
+  ]
+ ],
+ "Trace Compass": [
+  [
+   "trace compass",
+   null
+  ]
+ ],
+ "pythonflow": [
+  [
+   "pythonflow",
+   null
+  ]
+ ],
+ "zfsdist": [
+  [
+   "zfsdist",
+   null
+  ]
+ ],
+ "filetop": [
+  [
+   "filetop",
+   null
+  ]
+ ],
+ "klockstat": [
+  [
+   "klockstat",
+   null
+  ]
+ ],
+ "capable": [
+  [
+   "capable",
+   "bcc"
+  ],
+  [
+   "capable",
+   "bpftrace"
+  ]
+ ],
+ "ext4slower": [
+  [
+   "ext4slower",
+   null
+  ]
+ ],
+ "stacksnoop": [
+  [
+   "stacksnoop",
+   null
+  ]
+ ],
+ "wakeup_rt": [
+  [
+   "wakeup_rt",
+   null
+  ]
+ ],
+ "swapin": [
+  [
+   "swapin",
+   "bcc"
+  ],
+  [
+   "swapin",
+   "bpftrace"
+  ]
+ ],
+ "Intel PT": [
+  [
+   "intel pt",
+   null
+  ],
+  [
+   "intel processor trace",
+   null
+  ]
+ ],
+ "fileslower": [
+  [
+   "fileslower",
+   null
+  ]
+ ],
+ "xfsslower": [
+  [
+   "xfsslower",
+   null
+  ]
+ ],
+ "wakeup_dl": [
+  [
+   "wakeup_dl",
+   null
+  ]
+ ],
+ "nfsslower": [
+  [
+   "nfsslower",
+   null
+  ]
+ ],
+ "offwaketime": [
+  [
+   "offwaketime",
+   null
+  ]
+ ],
+ "syncsnoop": [
+  [
+   "syncsnoop",
+   null
+  ]
+ ],
+ "tcplife": [
+  [
+   "tcplife",
+   null
+  ]
+ ],
+ "exitsnoop": [
+  [
+   "exitsnoop",
+   null
+  ]
+ ],
+ "funcslower": [
+  [
+   "funcslower",
+   null
+  ]
+ ],
+ "llcstat": [
+  [
+   "llcstat",
+   null
+  ]
+ ],
+ "kretprobes": [
+  [
+   "kretprobes",
+   null
+  ],
+  [
+   "kretprobe",
+   null
+  ]
+ ],
+ "loads": [
+  [
+   "loads.bt",
+   null
+  ],
+  [
+   "loads",
+   "bpftrace"
+  ]
+ ],
+ "tcptop": [
+  [
+   "tcptop",
+   null
+  ]
+ ],
+ "vfscount": [
+  [
+   "vfscount",
+   null
+  ]
+ ],
+ "tcpstates": [
+  [
+   "tcpstates",
+   null
+  ]
+ ],
+ "biostacks": [
+  [
+   "biostacks",
+   null
+  ]
+ ],
+ "fprobe": [
+  [
+   "fprobe",
+   null
+  ],
+  [
+   "fprobe",
+   "ftrace"
+  ]
+ ],
+ "sslsnoop": [
+  [
+   "sslsnoop",
+   null
+  ]
+ ],
+ "xfsdist": [
+  [
+   "xfsdist",
+   null
+  ]
+ ],
+ "cpudist": [
+  [
+   "cpudist",
+   null
+  ]
+ ],
+ "tcpconnect": [
+  [
+   "tcpconnect",
+   null
+  ]
+ ]
+}

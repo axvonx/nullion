@@ -1,0 +1,628 @@
+{
+ "McRT-STM": [
+  [
+   "mcrt-stm",
+   null
+  ],
+  [
+   "mcrt stm",
+   null
+  ]
+ ],
+ "BOHM": [
+  [
+   "bohm",
+   "multiversion"
+  ],
+  [
+   "bohm",
+   "transactions"
+  ]
+ ],
+ "strong snapshot isolation": [
+  [
+   "strong snapshot isolation",
+   null
+  ]
+ ],
+ "transactional boosting": [
+  [
+   "transactional boosting",
+   null
+  ]
+ ],
+ "RingSTM": [
+  [
+   "ringstm",
+   null
+  ]
+ ],
+ "Bartok-STM": [
+  [
+   "bartok-stm",
+   null
+  ],
+  [
+   "bartok stm",
+   null
+  ]
+ ],
+ "optimistic concurrency control": [
+  [
+   "optimistic concurrency control",
+   null
+  ],
+  [
+   "optimistic concurrency",
+   null
+  ],
+  [
+   "occ",
+   "concurrency"
+  ]
+ ],
+ "two-phase locking": [
+  [
+   "two-phase locking",
+   null
+  ],
+  [
+   "two phase locking",
+   null
+  ],
+  [
+   "2pl",
+   "locking"
+  ]
+ ],
+ "ERMIA": [
+  [
+   "ermia",
+   null
+  ]
+ ],
+ "Serial Safety Net": [
+  [
+   "serial safety net",
+   null
+  ],
+  [
+   "ssn",
+   "serializability"
+  ]
+ ],
+ "SwissTM": [
+  [
+   "swisstm",
+   null
+  ]
+ ],
+ "Silo": [
+  [
+   "silo",
+   "occ"
+  ],
+  [
+   "silo",
+   "transactions"
+  ]
+ ],
+ "Basic timestamp ordering": [
+  [
+   "basic timestamp ordering",
+   null
+  ],
+  [
+   "bto",
+   "timestamp"
+  ]
+ ],
+ "Hekaton": [
+  [
+   "hekaton",
+   "transactions"
+  ],
+  [
+   "hekaton",
+   "mvcc"
+  ],
+  [
+   "hekaton",
+   "in-memory"
+  ]
+ ],
+ "Next-key locking": [
+  [
+   "next-key locking",
+   null
+  ],
+  [
+   "next-key lock",
+   null
+  ],
+  [
+   "next key locking",
+   null
+  ]
+ ],
+ "key-range locking": [
+  [
+   "key-range locking",
+   null
+  ],
+  [
+   "key range locking",
+   null
+  ]
+ ],
+ "locks with ordered sharing": [
+  [
+   "ordered sharing",
+   "locks"
+  ],
+  [
+   "locks with ordered sharing",
+   null
+  ]
+ ],
+ "serializable snapshot isolation": [
+  [
+   "serializable snapshot isolation",
+   null
+  ],
+  [
+   "ssi",
+   "snapshot"
+  ]
+ ],
+ "Conservative two-phase locking": [
+  [
+   "conservative two-phase locking",
+   null
+  ],
+  [
+   "conservative two phase locking",
+   null
+  ],
+  [
+   "conservative 2pl",
+   null
+  ],
+  [
+   "c2pl",
+   "locking"
+  ]
+ ],
+ "strict timestamp ordering": [
+  [
+   "strict timestamp ordering",
+   null
+  ]
+ ],
+ "transactional mutex lock": [
+  [
+   "transactional mutex lock",
+   null
+  ],
+  [
+   "tml",
+   "stm"
+  ]
+ ],
+ "TicToc": [
+  [
+   "tictoc",
+   "concurrency"
+  ],
+  [
+   "tictoc",
+   "timestamp"
+  ]
+ ],
+ "Sundial": [
+  [
+   "sundial",
+   "transactions"
+  ],
+  [
+   "sundial",
+   "concurrency"
+  ]
+ ],
+ "generalized snapshot isolation": [
+  [
+   "generalized snapshot isolation",
+   null
+  ],
+  [
+   "gsi",
+   "snapshot"
+  ]
+ ],
+ "Multiversion timestamp ordering": [
+  [
+   "multiversion timestamp ordering",
+   null
+  ],
+  [
+   "multi-version timestamp ordering",
+   null
+  ],
+  [
+   "mvto",
+   "timestamp"
+  ]
+ ],
+ "TL2": [
+  [
+   "tl2",
+   "stm"
+  ],
+  [
+   "transactional locking ii",
+   null
+  ]
+ ],
+ "Hybrid NOrec": [
+  [
+   "hybrid norec",
+   null
+  ]
+ ],
+ "strict two-phase locking": [
+  [
+   "strict two-phase locking",
+   null
+  ],
+  [
+   "strict two phase locking",
+   null
+  ],
+  [
+   "strict 2pl",
+   null
+  ]
+ ],
+ "Silberschatz-Kedem tree locking": [
+  [
+   "silberschatz kedem",
+   "locking"
+  ],
+  [
+   "tree protocol",
+   "silberschatz"
+  ]
+ ],
+ "Write snapshot isolation": [
+  [
+   "write snapshot isolation",
+   null
+  ],
+  [
+   "wsi",
+   "isolation"
+  ]
+ ],
+ "NOrec": [
+  [
+   "norec",
+   null
+  ],
+  [
+   "no ownership records",
+   null
+  ]
+ ],
+ "multiple granularity locking": [
+  [
+   "multiple granularity locking",
+   null
+  ],
+  [
+   "multigranularity locking",
+   null
+  ],
+  [
+   "multi-granularity locking",
+   null
+  ]
+ ],
+ "conservative timestamp ordering": [
+  [
+   "conservative timestamp ordering",
+   null
+  ]
+ ],
+ "Lock coupling": [
+  [
+   "lock coupling",
+   null
+  ],
+  [
+   "latch coupling",
+   null
+  ],
+  [
+   "hand-over-hand locking",
+   null
+  ]
+ ],
+ "Rigorous two-phase locking": [
+  [
+   "rigorous two-phase locking",
+   null
+  ],
+  [
+   "rigorous two phase locking",
+   null
+  ],
+  [
+   "rigorous 2pl",
+   null
+  ]
+ ],
+ "Kung–Robinson optimistic concurrency control": [
+  [
+   "kung robinson",
+   "optimistic"
+  ],
+  [
+   "kung-robinson",
+   "optimistic"
+  ]
+ ],
+ "Calvin": [
+  [
+   "calvin",
+   "deterministic"
+  ],
+  [
+   "calvin",
+   "transactions"
+  ]
+ ],
+ "parallel snapshot isolation": [
+  [
+   "parallel snapshot isolation",
+   null
+  ]
+ ],
+ "timestamp ordering": [
+  [
+   "timestamp ordering",
+   null
+  ],
+  [
+   "timestamp-based concurrency control",
+   null
+  ],
+  [
+   "timestamp based concurrency control",
+   null
+  ]
+ ],
+ "Mostly-optimistic concurrency control": [
+  [
+   "mostly-optimistic concurrency control",
+   null
+  ],
+  [
+   "mostly optimistic concurrency control",
+   null
+  ],
+  [
+   "mocc",
+   "concurrency"
+  ]
+ ],
+ "Multiversion two-phase locking": [
+  [
+   "multiversion two-phase locking",
+   null
+  ],
+  [
+   "multi-version two-phase locking",
+   null
+  ],
+  [
+   "mv2pl",
+   null
+  ]
+ ],
+ "Lehman-Yao B-link protocol": [
+  [
+   "lehman-yao",
+   null
+  ],
+  [
+   "b-link tree",
+   null
+  ],
+  [
+   "blink tree",
+   null
+  ]
+ ],
+ "DSTM": [
+  [
+   "dstm",
+   "transactional"
+  ],
+  [
+   "dynamic software transactional memory",
+   null
+  ]
+ ],
+ "QueCC": [
+  [
+   "quecc",
+   null
+  ]
+ ],
+ "Cicada": [
+  [
+   "cicada",
+   "transactions"
+  ],
+  [
+   "cicada",
+   "multicore"
+  ]
+ ],
+ "LogTM": [
+  [
+   "logtm",
+   null
+  ]
+ ],
+ "Two-version two-phase locking": [
+  [
+   "two-version two-phase locking",
+   null
+  ],
+  [
+   "two version two phase locking",
+   null
+  ],
+  [
+   "2v2pl",
+   null
+  ]
+ ],
+ "TCC": [
+  [
+   "transactional coherence and consistency",
+   null
+  ],
+  [
+   "tcc",
+   "transactional"
+  ]
+ ],
+ "Strong strict two-phase locking": [
+  [
+   "strong strict two-phase locking",
+   null
+  ],
+  [
+   "strong strict two phase locking",
+   null
+  ],
+  [
+   "ss2pl",
+   null
+  ]
+ ],
+ "Thomas write rule": [
+  [
+   "thomas write rule",
+   null
+  ],
+  [
+   "thomas's write rule",
+   null
+  ]
+ ],
+ "TinySTM": [
+  [
+   "tinystm",
+   null
+  ]
+ ],
+ "ARIES/KVL": [
+  [
+   "aries/kvl",
+   null
+  ],
+  [
+   "aries kvl",
+   null
+  ]
+ ],
+ "multiversion concurrency control": [
+  [
+   "multiversion concurrency control",
+   null
+  ],
+  [
+   "multi-version concurrency control",
+   null
+  ],
+  [
+   "mvcc",
+   null
+  ]
+ ],
+ "Bayer-Schkolnick B-tree locking": [
+  [
+   "bayer schkolnick",
+   "b-tree"
+  ],
+  [
+   "bayer-schkolnick",
+   "latching"
+  ]
+ ],
+ "Wound-wait": [
+  [
+   "wound-wait",
+   null
+  ],
+  [
+   "wound wait",
+   "deadlock"
+  ]
+ ],
+ "TLRW": [
+  [
+   "tlrw",
+   null
+  ]
+ ],
+ "Aria": [
+  [
+   "aria",
+   "deterministic"
+  ],
+  [
+   "aria",
+   "transactions"
+  ]
+ ],
+ "Wait-die": [
+  [
+   "wait-die",
+   "deadlock"
+  ],
+  [
+   "wait die",
+   "deadlock"
+  ]
+ ],
+ "predicate locking": [
+  [
+   "predicate locking",
+   null
+  ],
+  [
+   "predicate locks",
+   null
+  ]
+ ],
+ "Optimistic lock coupling": [
+  [
+   "optimistic lock coupling",
+   null
+  ],
+  [
+   "olc",
+   "b-tree"
+  ]
+ ],
+ "snapshot isolation": [
+  [
+   "snapshot isolation",
+   null
+  ]
+ ]
+}

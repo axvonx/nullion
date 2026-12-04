@@ -1,0 +1,602 @@
+{
+ "Ghost glibc vulnerability": [
+  [
+   "ghost",
+   "glibc"
+  ],
+  [
+   "cve-2015-0235",
+   null
+  ],
+  [
+   "gethostbyname",
+   "ghost"
+  ]
+ ],
+ "Foreshadow": [
+  [
+   "foreshadow",
+   "sgx"
+  ],
+  [
+   "foreshadow",
+   "l1tf"
+  ],
+  [
+   "l1tf",
+   null
+  ],
+  [
+   "l1 terminal fault",
+   null
+  ]
+ ],
+ "Heartbleed": [
+  [
+   "heartbleed",
+   null
+  ],
+  [
+   "cve-2014-0160",
+   null
+  ]
+ ],
+ "Downfall": [
+  [
+   "downfall",
+   "gather"
+  ],
+  [
+   "gather data sampling",
+   null
+  ],
+  [
+   "gds",
+   "intel"
+  ]
+ ],
+ "Windows Metafile vulnerability": [
+  [
+   "windows metafile vulnerability",
+   null
+  ],
+  [
+   "wmf vulnerability",
+   null
+  ],
+  [
+   "setabortproc",
+   "wmf"
+  ]
+ ],
+ "Ariane 5 Flight 501": [
+  [
+   "ariane 501",
+   null
+  ],
+  [
+   "ariane 5",
+   "failure"
+  ],
+  [
+   "flight 501",
+   "ariane"
+  ],
+  [
+   "ariane v",
+   "rocket"
+  ]
+ ],
+ "Stagefright": [
+  [
+   "stagefright",
+   "android"
+  ]
+ ],
+ "Zerologon": [
+  [
+   "zerologon",
+   null
+  ],
+  [
+   "cve-2020-1472",
+   null
+  ]
+ ],
+ "Excel gene name bug": [
+  [
+   "excel",
+   "gene"
+  ]
+ ],
+ "Boeing 737 MAX MCAS": [
+  [
+   "mcas",
+   "boeing"
+  ],
+  [
+   "maneuvering characteristics augmentation system",
+   null
+  ],
+  [
+   "737 max",
+   "mcas"
+  ]
+ ],
+ "Retbleed": [
+  [
+   "retbleed",
+   null
+  ]
+ ],
+ "Pentium FDIV bug": [
+  [
+   "fdiv bug",
+   null
+  ],
+  [
+   "pentium fdiv",
+   null
+  ],
+  [
+   "fdiv",
+   "pentium"
+  ]
+ ],
+ "DROWN attack": [
+  [
+   "drown attack",
+   null
+  ],
+  [
+   "drown",
+   "sslv2"
+  ],
+  [
+   "drown",
+   "ssl"
+  ]
+ ],
+ "London Ambulance Service CAD failure": [
+  [
+   "london ambulance service",
+   "cad"
+  ],
+  [
+   "london ambulance",
+   "computer"
+  ],
+  [
+   "las cad",
+   "failure"
+  ]
+ ],
+ "LazyFP": [
+  [
+   "lazyfp",
+   null
+  ],
+  [
+   "lazy fp",
+   "fpu"
+  ]
+ ],
+ "Hertzbleed": [
+  [
+   "hertzbleed",
+   null
+  ]
+ ],
+ "Intel 386 multiply bug": [
+  [
+   "386 multiply bug",
+   null
+  ],
+  [
+   "intel 386",
+   "multiply"
+  ]
+ ],
+ "Denver International Airport baggage system": [
+  [
+   "denver airport",
+   "baggage"
+  ],
+  [
+   "denver international airport",
+   "baggage"
+  ],
+  [
+   "dia",
+   "baggage"
+  ]
+ ],
+ "Zombieload": [
+  [
+   "zombieload",
+   null
+  ],
+  [
+   "zombie load",
+   "mds"
+  ]
+ ],
+ "KRACK": [
+  [
+   "krack",
+   "wpa2"
+  ],
+  [
+   "key reinstallation attack",
+   null
+  ],
+  [
+   "krack attack",
+   null
+  ]
+ ],
+ "Mars Climate Orbiter": [
+  [
+   "mars climate orbiter",
+   null
+  ],
+  [
+   "climate orbiter",
+   null
+  ]
+ ],
+ "Cyrix coma bug": [
+  [
+   "cyrix coma bug",
+   null
+  ],
+  [
+   "cyrix coma",
+   null
+  ],
+  [
+   "coma bug",
+   "cyrix"
+  ]
+ ],
+ "Ping of death": [
+  [
+   "ping of death",
+   null
+  ]
+ ],
+ "GPS week number rollover": [
+  [
+   "gps week number rollover",
+   null
+  ],
+  [
+   "gps week rollover",
+   null
+  ],
+  [
+   "gps rollover",
+   null
+  ]
+ ],
+ "Meltdown": [
+  [
+   "meltdown",
+   "spectre"
+  ],
+  [
+   "meltdown",
+   "cpu"
+  ],
+  [
+   "meltdown",
+   "kernel"
+  ]
+ ],
+ "Therac-25": [
+  [
+   "therac-25",
+   null
+  ],
+  [
+   "therac 25",
+   null
+  ]
+ ],
+ "Zune 30GB leap year bug": [
+  [
+   "zune",
+   "leap"
+  ],
+  [
+   "zune 30gb",
+   "leap"
+  ],
+  [
+   "zune",
+   "2008"
+  ]
+ ],
+ "Phobos 1": [
+  [
+   "phobos 1",
+   "soviet"
+  ],
+  [
+   "phobos 1",
+   "probe"
+  ],
+  [
+   "phobos 1",
+   "mars"
+  ]
+ ],
+ "Mariner 1": [
+  [
+   "mariner 1",
+   "rocket"
+  ],
+  [
+   "mariner 1",
+   "fortran"
+  ],
+  [
+   "mariner 1",
+   "venus"
+  ]
+ ],
+ "Mars Polar Lander": [
+  [
+   "mars polar lander",
+   null
+  ]
+ ],
+ "Horizon Post Office scandal": [
+  [
+   "post office",
+   "horizon"
+  ],
+  [
+   "horizon it scandal",
+   null
+  ],
+  [
+   "post office horizon scandal",
+   null
+  ]
+ ],
+ "Rowhammer": [
+  [
+   "rowhammer",
+   null
+  ],
+  [
+   "row hammer",
+   "dram"
+  ]
+ ],
+ "Clementine": [
+  [
+   "clementine",
+   "spacecraft"
+  ],
+  [
+   "clementine",
+   "lunar"
+  ],
+  [
+   "clementine",
+   "1994"
+  ]
+ ],
+ "Y2K bug": [
+  [
+   "y2k bug",
+   null
+  ],
+  [
+   "millennium bug",
+   null
+  ],
+  [
+   "year 2000 problem",
+   null
+  ],
+  [
+   "y2k",
+   "bug"
+  ]
+ ],
+ "PrintNightmare": [
+  [
+   "printnightmare",
+   null
+  ],
+  [
+   "cve-2021-34527",
+   null
+  ]
+ ],
+ "Knight Capital 2012 trading loss": [
+  [
+   "knight capital",
+   "trading"
+  ],
+  [
+   "knight capital",
+   "2012"
+  ],
+  [
+   "knightmare",
+   "trading"
+  ]
+ ],
+ "Apollo 1202 alarm": [
+  [
+   "1202 alarm",
+   null
+  ],
+  [
+   "1202 program alarm",
+   null
+  ],
+  [
+   "apollo 11",
+   "1202"
+  ]
+ ],
+ "POODLE": [
+  [
+   "poodle",
+   "ssl"
+  ],
+  [
+   "poodle",
+   "tls"
+  ],
+  [
+   "padding oracle on downgraded legacy encryption",
+   null
+  ]
+ ],
+ "goto fail bug": [
+  [
+   "goto fail",
+   null
+  ],
+  [
+   "gotofail",
+   null
+  ]
+ ],
+ "Cloudbleed": [
+  [
+   "cloudbleed",
+   null
+  ]
+ ],
+ "Dirty COW": [
+  [
+   "dirty cow",
+   null
+  ],
+  [
+   "dirtycow",
+   null
+  ],
+  [
+   "cve-2016-5195",
+   null
+  ]
+ ],
+ "Patriot missile Dhahran failure": [
+  [
+   "patriot missile",
+   "dhahran"
+  ],
+  [
+   "dhahran",
+   "patriot"
+  ],
+  [
+   "patriot missile",
+   "rounding"
+  ]
+ ],
+ "Dirty Pipe": [
+  [
+   "dirty pipe",
+   null
+  ],
+  [
+   "cve-2022-0847",
+   null
+  ]
+ ],
+ "Shellshock": [
+  [
+   "shellshock",
+   "bash"
+  ],
+  [
+   "cve-2014-6271",
+   null
+  ]
+ ],
+ "BlueKeep": [
+  [
+   "bluekeep",
+   null
+  ],
+  [
+   "cve-2019-0708",
+   null
+  ]
+ ],
+ "Qantas Flight 72": [
+  [
+   "qantas flight 72",
+   null
+  ],
+  [
+   "qf72",
+   null
+  ],
+  [
+   "qantas 72",
+   "airbus"
+  ]
+ ],
+ "Log4Shell": [
+  [
+   "log4shell",
+   null
+  ],
+  [
+   "cve-2021-44228",
+   null
+  ]
+ ],
+ "Bitcoin value overflow incident": [
+  [
+   "value overflow incident",
+   null
+  ],
+  [
+   "bitcoin",
+   "overflow"
+  ],
+  [
+   "cve-2010-5139",
+   null
+  ]
+ ],
+ "Pentium F00F bug": [
+  [
+   "f00f bug",
+   null
+  ],
+  [
+   "f00f",
+   "pentium"
+  ],
+  [
+   "f00f",
+   null
+  ]
+ ],
+ "Spectre": [
+  [
+   "spectre",
+   "meltdown"
+  ],
+  [
+   "spectre",
+   "speculative"
+  ],
+  [
+   "spectre",
+   "cpu"
+  ]
+ ]
+}

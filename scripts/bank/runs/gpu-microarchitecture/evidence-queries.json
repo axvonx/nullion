@@ -1,0 +1,918 @@
+{
+ "Midgard": [
+  [
+   "midgard",
+   "mali"
+  ],
+  [
+   "midgard",
+   "arm"
+  ],
+  [
+   "arm midgard",
+   null
+  ]
+ ],
+ "Intel Xe": [
+  [
+   "intel xe",
+   null
+  ],
+  [
+   "xe architecture",
+   null
+  ]
+ ],
+ "Ada Lovelace": [
+  [
+   "ada lovelace",
+   null
+  ],
+  [
+   "nvidia ada lovelace",
+   null
+  ],
+  [
+   "lovelace",
+   "nvidia"
+  ]
+ ],
+ "Sea Islands": [
+  [
+   "sea islands",
+   "amd"
+  ],
+  [
+   "sea islands",
+   "gcn"
+  ],
+  [
+   "sea islands",
+   "radeon"
+  ]
+ ],
+ "R520": [
+  [
+   "r520",
+   "radeon"
+  ],
+  [
+   "r520",
+   "ati"
+  ],
+  [
+   "radeon r520",
+   null
+  ]
+ ],
+ "R500": [
+  [
+   "radeon r500",
+   null
+  ],
+  [
+   "r500",
+   "radeon"
+  ],
+  [
+   "r500",
+   "ati"
+  ]
+ ],
+ "Immortalis": [
+  [
+   "immortalis",
+   null
+  ],
+  [
+   "arm immortalis",
+   null
+  ],
+  [
+   "immortalis-g715",
+   null
+  ]
+ ],
+ "Gen12": [
+  [
+   "gen12",
+   "intel"
+  ],
+  [
+   "gen12",
+   "gpu"
+  ],
+  [
+   "intel gen12",
+   null
+  ]
+ ],
+ "TeraScale": [
+  [
+   "terascale",
+   null
+  ],
+  [
+   "terascale",
+   "amd"
+  ],
+  [
+   "terascale",
+   "radeon"
+  ]
+ ],
+ "Latte": [
+  [
+   "latte",
+   "wii"
+  ],
+  [
+   "latte",
+   "gpu"
+  ],
+  [
+   "latte",
+   "amd"
+  ]
+ ],
+ "Ampere": [
+  [
+   "ampere",
+   "nvidia"
+  ],
+  [
+   "nvidia ampere",
+   null
+  ],
+  [
+   "ampere architecture",
+   null
+  ]
+ ],
+ "R100": [
+  [
+   "radeon r100",
+   null
+  ],
+  [
+   "r100",
+   "radeon"
+  ],
+  [
+   "r100",
+   "ati"
+  ]
+ ],
+ "Knights Corner": [
+  [
+   "knights corner",
+   null
+  ],
+  [
+   "knc",
+   "xeon"
+  ]
+ ],
+ "Gen7": [
+  [
+   "gen7",
+   "intel"
+  ],
+  [
+   "gen7",
+   "gpu"
+  ],
+  [
+   "intel gen7",
+   null
+  ]
+ ],
+ "RDNA 2": [
+  [
+   "rdna 2",
+   null
+  ],
+  [
+   "rdna2",
+   null
+  ]
+ ],
+ "Xe-HPG": [
+  [
+   "xe-hpg",
+   null
+  ],
+  [
+   "xe hpg",
+   null
+  ],
+  [
+   "xe-hpg",
+   "intel"
+  ]
+ ],
+ "Apple G16": [
+  [
+   "apple g16",
+   null
+  ],
+  [
+   "g16",
+   "apple"
+  ],
+  [
+   "g16",
+   "agx"
+  ]
+ ],
+ "Knights Landing": [
+  [
+   "knights landing",
+   null
+  ],
+  [
+   "knl",
+   "xeon"
+  ]
+ ],
+ "RSX": [
+  [
+   "rsx",
+   "ps3"
+  ],
+  [
+   "rsx",
+   "playstation"
+  ],
+  [
+   "reality synthesizer",
+   null
+  ]
+ ],
+ "Polaris": [
+  [
+   "polaris",
+   "amd"
+  ],
+  [
+   "amd polaris",
+   null
+  ],
+  [
+   "polaris",
+   "radeon"
+  ]
+ ],
+ "Blackwell": [
+  [
+   "blackwell",
+   "nvidia"
+  ],
+  [
+   "nvidia blackwell",
+   null
+  ],
+  [
+   "blackwell architecture",
+   null
+  ]
+ ],
+ "R300": [
+  [
+   "radeon r300",
+   null
+  ],
+  [
+   "r300",
+   "radeon"
+  ],
+  [
+   "r300",
+   "ati"
+  ]
+ ],
+ "Valhall": [
+  [
+   "valhall",
+   "arm"
+  ],
+  [
+   "arm valhall",
+   null
+  ],
+  [
+   "valhall",
+   "mali"
+  ]
+ ],
+ "Vega": [
+  [
+   "vega",
+   "amd"
+  ],
+  [
+   "amd vega",
+   null
+  ],
+  [
+   "vega architecture",
+   null
+  ]
+ ],
+ "Rubin": [
+  [
+   "rubin",
+   "nvidia"
+  ],
+  [
+   "nvidia rubin",
+   null
+  ],
+  [
+   "rubin",
+   "gpu"
+  ]
+ ],
+ "RDNA 3": [
+  [
+   "rdna 3",
+   null
+  ],
+  [
+   "rdna3",
+   null
+  ]
+ ],
+ "G14": [
+  [
+   "g14",
+   "apple"
+  ],
+  [
+   "g14",
+   "agx"
+  ],
+  [
+   "apple g14",
+   null
+  ]
+ ],
+ "Gen9": [
+  [
+   "gen9",
+   "intel"
+  ],
+  [
+   "gen9",
+   "gpu"
+  ],
+  [
+   "intel gen9",
+   null
+  ]
+ ],
+ "Knights Ferry": [
+  [
+   "knights ferry",
+   null
+  ],
+  [
+   "knf",
+   "intel"
+  ]
+ ],
+ "Xenos": [
+  [
+   "xenos",
+   "xbox"
+  ],
+  [
+   "xenos",
+   "gpu"
+  ],
+  [
+   "xenos",
+   "ati"
+  ]
+ ],
+ "Adreno": [
+  [
+   "adreno",
+   null
+  ],
+  [
+   "qualcomm adreno",
+   null
+  ]
+ ],
+ "Fermi": [
+  [
+   "fermi",
+   "nvidia"
+  ],
+  [
+   "nvidia fermi",
+   null
+  ],
+  [
+   "fermi architecture",
+   null
+  ]
+ ],
+ "Graphcore IPU": [
+  [
+   "graphcore ipu",
+   null
+  ],
+  [
+   "ipu",
+   "graphcore"
+  ],
+  [
+   "colossus",
+   "graphcore"
+  ]
+ ],
+ "Xe-HPC": [
+  [
+   "xe-hpc",
+   null
+  ],
+  [
+   "xe hpc",
+   null
+  ],
+  [
+   "xe-hpc",
+   "intel"
+  ]
+ ],
+ "Voodoo": [
+  [
+   "voodoo",
+   "3dfx"
+  ],
+  [
+   "3dfx voodoo",
+   null
+  ],
+  [
+   "voodoo",
+   "glide"
+  ]
+ ],
+ "CDNA": [
+  [
+   "cdna",
+   null
+  ],
+  [
+   "amd cdna",
+   null
+  ],
+  [
+   "cdna 3",
+   null
+  ]
+ ],
+ "Xe2": [
+  [
+   "xe2",
+   "intel"
+  ],
+  [
+   "intel xe2",
+   null
+  ],
+  [
+   "xe2",
+   "gpu"
+  ]
+ ],
+ "PowerVR Rogue": [
+  [
+   "powervr rogue",
+   null
+  ],
+  [
+   "rogue",
+   "powervr"
+  ],
+  [
+   "rogue",
+   "imagination"
+  ]
+ ],
+ "Hopper": [
+  [
+   "hopper",
+   "nvidia"
+  ],
+  [
+   "nvidia hopper",
+   null
+  ],
+  [
+   "hopper architecture",
+   null
+  ]
+ ],
+ "RDNA": [
+  [
+   "rdna",
+   null
+  ],
+  [
+   "amd rdna",
+   null
+  ],
+  [
+   "rdna 1",
+   null
+  ]
+ ],
+ "Graphics Core Next": [
+  [
+   "graphics core next",
+   null
+  ],
+  [
+   "amd gcn",
+   null
+  ],
+  [
+   "gcn",
+   "amd"
+  ]
+ ],
+ "Celsius": [
+  [
+   "celsius",
+   "nvidia"
+  ],
+  [
+   "nvidia celsius",
+   null
+  ],
+  [
+   "celsius",
+   "geforce"
+  ]
+ ],
+ "PowerVR Series8": [
+  [
+   "powervr series8",
+   null
+  ],
+  [
+   "powervr series 8",
+   null
+  ]
+ ],
+ "Northern Islands": [
+  [
+   "northern islands",
+   null
+  ]
+ ],
+ "G13": [
+  [
+   "g13",
+   "apple"
+  ],
+  [
+   "g13",
+   "agx"
+  ],
+  [
+   "apple g13",
+   null
+  ]
+ ],
+ "Volta": [
+  [
+   "volta",
+   "nvidia"
+  ],
+  [
+   "nvidia volta",
+   null
+  ],
+  [
+   "volta architecture",
+   null
+  ]
+ ],
+ "Evergreen": [
+  [
+   "evergreen",
+   "radeon"
+  ],
+  [
+   "evergreen",
+   "amd"
+  ],
+  [
+   "evergreen",
+   "terascale"
+  ]
+ ],
+ "PowerVR Series6": [
+  [
+   "powervr series6",
+   null
+  ],
+  [
+   "powervr series 6",
+   null
+  ]
+ ],
+ "Kepler": [
+  [
+   "kepler",
+   "nvidia"
+  ],
+  [
+   "nvidia kepler",
+   null
+  ],
+  [
+   "kepler architecture",
+   null
+  ]
+ ],
+ "Apple G15": [
+  [
+   "apple g15",
+   null
+  ],
+  [
+   "g15",
+   "apple"
+  ],
+  [
+   "g15",
+   "agx"
+  ]
+ ],
+ "Volcanic Islands": [
+  [
+   "volcanic islands",
+   null
+  ]
+ ],
+ "R420": [
+  [
+   "r420",
+   "radeon"
+  ],
+  [
+   "r420",
+   "ati"
+  ],
+  [
+   "radeon r420",
+   null
+  ]
+ ],
+ "Navi": [
+  [
+   "navi",
+   "amd"
+  ],
+  [
+   "amd navi",
+   null
+  ],
+  [
+   "navi",
+   "radeon"
+  ]
+ ],
+ "ATI Rage": [
+  [
+   "ati rage",
+   null
+  ],
+  [
+   "rage",
+   "ati"
+  ],
+  [
+   "rage 128",
+   null
+  ]
+ ],
+ "RDNA 4": [
+  [
+   "rdna 4",
+   null
+  ],
+  [
+   "rdna4",
+   null
+  ]
+ ],
+ "Pascal": [
+  [
+   "pascal",
+   "nvidia"
+  ],
+  [
+   "nvidia pascal",
+   null
+  ],
+  [
+   "pascal architecture",
+   null
+  ]
+ ],
+ "Gen11": [
+  [
+   "gen11",
+   "intel"
+  ],
+  [
+   "gen11",
+   "gpu"
+  ],
+  [
+   "intel gen11",
+   null
+  ]
+ ],
+ "R600": [
+  [
+   "radeon r600",
+   null
+  ],
+  [
+   "r600",
+   "radeon"
+  ],
+  [
+   "r600",
+   "ati"
+  ]
+ ],
+ "Maxwell": [
+  [
+   "maxwell",
+   "nvidia"
+  ],
+  [
+   "nvidia maxwell",
+   null
+  ],
+  [
+   "maxwell architecture",
+   null
+  ]
+ ],
+ "Southern Islands": [
+  [
+   "southern islands",
+   "amd"
+  ],
+  [
+   "southern islands",
+   "gcn"
+  ],
+  [
+   "southern islands",
+   "radeon"
+  ]
+ ],
+ "PowerVR Series5": [
+  [
+   "powervr series5",
+   null
+  ],
+  [
+   "powervr series 5",
+   null
+  ],
+  [
+   "sgx",
+   "powervr"
+  ]
+ ],
+ "R200": [
+  [
+   "radeon r200",
+   null
+  ],
+  [
+   "r200",
+   "radeon"
+  ],
+  [
+   "r200",
+   "ati"
+  ]
+ ],
+ "Tesla": [
+  [
+   "tesla",
+   "nvidia"
+  ],
+  [
+   "nvidia tesla architecture",
+   null
+  ],
+  [
+   "tesla microarchitecture",
+   null
+  ]
+ ],
+ "Turing": [
+  [
+   "turing",
+   "nvidia"
+  ],
+  [
+   "nvidia turing",
+   null
+  ],
+  [
+   "turing architecture",
+   null
+  ]
+ ],
+ "Curie": [
+  [
+   "curie",
+   "nvidia"
+  ],
+  [
+   "nvidia curie",
+   null
+  ],
+  [
+   "curie",
+   "geforce"
+  ]
+ ],
+ "PowerVR SGX": [
+  [
+   "powervr sgx",
+   null
+  ],
+  [
+   "sgx",
+   "powervr"
+  ]
+ ],
+ "Kelvin": [
+  [
+   "kelvin",
+   "nvidia"
+  ],
+  [
+   "kelvin",
+   "geforce"
+  ],
+  [
+   "nvidia kelvin",
+   null
+  ]
+ ],
+ "Bifrost": [
+  [
+   "bifrost",
+   "arm"
+  ],
+  [
+   "arm bifrost",
+   null
+  ],
+  [
+   "bifrost",
+   "mali"
+  ]
+ ],
+ "Feynman": [
+  [
+   "feynman",
+   "nvidia"
+  ],
+  [
+   "nvidia feynman",
+   null
+  ]
+ ],
+ "Xe-LP": [
+  [
+   "xe-lp",
+   null
+  ],
+  [
+   "xe lp",
+   null
+  ],
+  [
+   "xe-lp",
+   "intel"
+  ]
+ ]
+}

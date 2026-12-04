@@ -1,0 +1,1102 @@
+{
+ "Nios II": [
+  [
+   "nios ii",
+   null
+  ],
+  [
+   "nios2",
+   null
+  ]
+ ],
+ "XAP": [
+  [
+   "xap",
+   "csr"
+  ]
+ ],
+ "C166": [
+  [
+   "c166",
+   null
+  ]
+ ],
+ "NEC Vector Engine": [
+  [
+   "sx-aurora",
+   null
+  ],
+  [
+   "nec vector engine",
+   null
+  ]
+ ],
+ "Lanai": [
+  [
+   "lanai",
+   "llvm"
+  ]
+ ],
+ "AArch64": [
+  [
+   "aarch64",
+   null
+  ],
+  [
+   "arm64",
+   null
+  ],
+  [
+   "armv8",
+   null
+  ]
+ ],
+ "8086": [
+  [
+   "intel 8086",
+   null
+  ],
+  [
+   "8086 cpu",
+   null
+  ],
+  [
+   "8086 assembly",
+   null
+  ],
+  [
+   "8086 processor",
+   null
+  ]
+ ],
+ "Transputer": [
+  [
+   "transputer",
+   null
+  ]
+ ],
+ "CDC 6000 series": [
+  [
+   "cdc 6000",
+   null
+  ],
+  [
+   "cdc 6600",
+   null
+  ]
+ ],
+ "MIX": [
+  [
+   "mix",
+   "knuth"
+  ],
+  [
+   "mixal",
+   null
+  ]
+ ],
+ "System/360": [
+  [
+   "system/360",
+   null
+  ],
+  [
+   "s/360",
+   null
+  ]
+ ],
+ "WE 32000": [
+  [
+   "we32000",
+   null
+  ],
+  [
+   "we32k",
+   null
+  ],
+  [
+   "we 32000",
+   null
+  ]
+ ],
+ "6809": [
+  [
+   "motorola 6809",
+   null
+  ],
+  [
+   "6809 assembly",
+   null
+  ],
+  [
+   "6809 cpu",
+   null
+  ]
+ ],
+ "Motorola 6805": [
+  [
+   "motorola 6805",
+   null
+  ],
+  [
+   "68hc05",
+   null
+  ]
+ ],
+ "PDP-8": [
+  [
+   "pdp-8",
+   null
+  ],
+  [
+   "pdp8",
+   null
+  ]
+ ],
+ "NS320xx": [
+  [
+   "ns32000",
+   null
+  ],
+  [
+   "ns32k",
+   null
+  ],
+  [
+   "ns320xx",
+   null
+  ]
+ ],
+ "8080": [
+  [
+   "intel 8080",
+   null
+  ],
+  [
+   "8080 cpu",
+   null
+  ],
+  [
+   "8080 assembly",
+   null
+  ],
+  [
+   "8080 processor",
+   null
+  ]
+ ],
+ "Qualcomm Hexagon": [
+  [
+   "hexagon",
+   "qualcomm"
+  ],
+  [
+   "qdsp6",
+   null
+  ],
+  [
+   "hexagon dsp",
+   null
+  ]
+ ],
+ "Elbrus 2000": [
+  [
+   "elbrus 2000",
+   null
+  ],
+  [
+   "e2k",
+   "instruction"
+  ]
+ ],
+ "ARM": [
+  [
+   "arm",
+   "assembly"
+  ],
+  [
+   "armv7",
+   null
+  ],
+  [
+   "arm32",
+   null
+  ]
+ ],
+ "Sanyo Xstormy16": [
+  [
+   "xstormy16",
+   null
+  ],
+  [
+   "stormy16",
+   null
+  ]
+ ],
+ "Motorola 88000": [
+  [
+   "m88k",
+   null
+  ],
+  [
+   "motorola 88000",
+   null
+  ]
+ ],
+ "S+core": [
+  [
+   "s+core",
+   null
+  ]
+ ],
+ "ARCompact": [
+  [
+   "arcompact",
+   null
+  ]
+ ],
+ "6502": [
+  [
+   "mos 6502",
+   null
+  ],
+  [
+   "6502 assembly",
+   null
+  ],
+  [
+   "6502 cpu",
+   null
+  ]
+ ],
+ "8051": [
+  [
+   "8051 microcontroller",
+   null
+  ],
+  [
+   "mcs-51",
+   null
+  ],
+  [
+   "intel 8051",
+   null
+  ],
+  [
+   "8051 assembly",
+   null
+  ]
+ ],
+ "MIPS": [
+  [
+   "mips",
+   "risc"
+  ],
+  [
+   "mips32",
+   null
+  ],
+  [
+   "mips64",
+   null
+  ]
+ ],
+ "DEC Alpha": [
+  [
+   "dec alpha",
+   null
+  ],
+  [
+   "alpha axp",
+   null
+  ],
+  [
+   "alpha",
+   "dec"
+  ]
+ ],
+ "DLX": [
+  [
+   "dlx",
+   "risc"
+  ]
+ ],
+ "NEC V850": [
+  [
+   "v850",
+   null
+  ]
+ ],
+ "PDP-1": [
+  [
+   "pdp-1",
+   null
+  ],
+  [
+   "pdp 1",
+   null
+  ]
+ ],
+ "ColdFire": [
+  [
+   "coldfire",
+   null
+  ]
+ ],
+ "Intel iAPX 432": [
+  [
+   "iapx 432",
+   null
+  ],
+  [
+   "iapx432",
+   null
+  ]
+ ],
+ "PowerPC": [
+  [
+   "powerpc",
+   null
+  ],
+  [
+   "ppc64",
+   null
+  ],
+  [
+   "power isa",
+   null
+  ]
+ ],
+ "Z80": [
+  [
+   "z80",
+   "instruction"
+  ],
+  [
+   "zilog z80",
+   null
+  ]
+ ],
+ "eBPF": [
+  [
+   "ebpf",
+   null
+  ],
+  [
+   "bpf",
+   "kernel"
+  ]
+ ],
+ "Mitsubishi M32R": [
+  [
+   "m32r",
+   null
+  ]
+ ],
+ "PTX": [
+  [
+   "ptx",
+   "cuda"
+  ],
+  [
+   "nvptx",
+   null
+  ]
+ ],
+ "RISC-V": [
+  [
+   "risc-v",
+   null
+  ],
+  [
+   "riscv",
+   null
+  ],
+  [
+   "rv64",
+   null
+  ]
+ ],
+ "LatticeMico32": [
+  [
+   "latticemico32",
+   null
+  ],
+  [
+   "lm32",
+   null
+  ]
+ ],
+ "TI PRU": [
+  [
+   "pru",
+   "beaglebone"
+  ],
+  [
+   "ti pru",
+   null
+  ]
+ ],
+ "C-SKY": [
+  [
+   "c-sky",
+   null
+  ],
+  [
+   "csky",
+   null
+  ]
+ ],
+ "78K0R": [
+  [
+   "78k0r",
+   null
+  ]
+ ],
+ "JVM bytecode": [
+  [
+   "jvm bytecode",
+   null
+  ],
+  [
+   "java bytecode",
+   null
+  ]
+ ],
+ "Motorola 68000": [
+  [
+   "m68k",
+   null
+  ],
+  [
+   "motorola 68000",
+   null
+  ],
+  [
+   "68k",
+   "amiga"
+  ]
+ ],
+ "OpenRISC 1000": [
+  [
+   "openrisc 1000",
+   null
+  ],
+  [
+   "or1k",
+   null
+  ]
+ ],
+ "78K/I": [
+  [
+   "78k",
+   "nec"
+  ]
+ ],
+ "MAXQ": [
+  [
+   "maxq",
+   null
+  ]
+ ],
+ "Fujitsu FR-V": [
+  [
+   "fr-v",
+   "fujitsu"
+  ],
+  [
+   "frv",
+   "fujitsu"
+  ]
+ ],
+ "FT32": [
+  [
+   "ft32",
+   null
+  ]
+ ],
+ "CRIS": [
+  [
+   "etrax cris",
+   null
+  ],
+  [
+   "cris",
+   "axis"
+  ]
+ ],
+ "Infineon TriCore": [
+  [
+   "tricore",
+   null
+  ]
+ ],
+ "6800": [
+  [
+   "motorola 6800",
+   null
+  ],
+  [
+   "6800 cpu",
+   null
+  ],
+  [
+   "6800 microprocessor",
+   null
+  ]
+ ],
+ "SH-5": [
+  [
+   "sh-5",
+   null
+  ],
+  [
+   "superh sh-5",
+   null
+  ]
+ ],
+ "DSP1600": [
+  [
+   "dsp1600",
+   null
+  ]
+ ],
+ "IBM Series/1": [
+  [
+   "ibm series/1",
+   null
+  ],
+  [
+   "series/1",
+   "ibm"
+  ]
+ ],
+ "Hitachi H8": [
+  [
+   "h8/300",
+   null
+  ],
+  [
+   "hitachi h8",
+   null
+  ],
+  [
+   "h8300",
+   null
+  ]
+ ],
+ "System/370": [
+  [
+   "system/370",
+   null
+  ],
+  [
+   "s/370",
+   null
+  ],
+  [
+   "ibm 370",
+   null
+  ]
+ ],
+ "TRIPS architecture": [
+  [
+   "trips architecture",
+   null
+  ],
+  [
+   "trips",
+   "processor"
+  ]
+ ],
+ "Xtensa": [
+  [
+   "xtensa",
+   null
+  ]
+ ],
+ "IBM System/7": [
+  [
+   "ibm system/7",
+   null
+  ]
+ ],
+ "Blackfin": [
+  [
+   "blackfin",
+   "instruction"
+  ],
+  [
+   "bfin",
+   null
+  ]
+ ],
+ "78K/0S": [
+  [
+   "78k0s",
+   null
+  ],
+  [
+   "78k/0s",
+   null
+  ]
+ ],
+ "Unisys 2200 Series": [
+  [
+   "unisys 2200",
+   null
+  ]
+ ],
+ "OpenRISC": [
+  [
+   "openrisc",
+   null
+  ],
+  [
+   "or1k",
+   null
+  ]
+ ],
+ "AMD GCN": [
+  [
+   "gcn",
+   "amd"
+  ],
+  [
+   "amdgpu",
+   null
+  ]
+ ],
+ "TMS320": [
+  [
+   "tms320",
+   null
+  ]
+ ],
+ "MSP430": [
+  [
+   "msp430",
+   null
+  ]
+ ],
+ "AVR": [
+  [
+   "atmega",
+   null
+  ],
+  [
+   "avr",
+   "assembly"
+  ],
+  [
+   "atmel avr",
+   null
+  ]
+ ],
+ "x86": [
+  [
+   "x86",
+   "instruction"
+  ],
+  [
+   "x86-64",
+   null
+  ],
+  [
+   "amd64",
+   null
+  ]
+ ],
+ "Moxie": [
+  [
+   "moxie",
+   "cpu"
+  ]
+ ],
+ "DEC PRISM": [
+  [
+   "prism",
+   "dec"
+  ]
+ ],
+ "Freescale HC11": [
+  [
+   "hc11",
+   null
+  ],
+  [
+   "68hc11",
+   null
+  ],
+  [
+   "m68hc11",
+   null
+  ]
+ ],
+ "Vitesse IQ2000": [
+  [
+   "iq2000",
+   null
+  ]
+ ],
+ "LoongArch": [
+  [
+   "loongarch",
+   null
+  ]
+ ],
+ "eSi-RISC": [
+  [
+   "esi-risc",
+   null
+  ]
+ ],
+ "PA-RISC": [
+  [
+   "pa-risc",
+   null
+  ],
+  [
+   "hppa",
+   null
+  ],
+  [
+   "parisc",
+   null
+  ]
+ ],
+ "COP8": [
+  [
+   "cop8",
+   null
+  ]
+ ],
+ "SHARC": [
+  [
+   "sharc",
+   "dsp"
+  ],
+  [
+   "analog devices sharc",
+   null
+  ]
+ ],
+ "Motorola M·CORE": [
+  [
+   "mcore",
+   "motorola"
+  ]
+ ],
+ "XMOS XCore": [
+  [
+   "xcore",
+   null
+  ],
+  [
+   "xmos xcore",
+   null
+  ]
+ ],
+ "Matsushita MN10300": [
+  [
+   "mn10300",
+   null
+  ]
+ ],
+ "MCS-48": [
+  [
+   "mcs-48",
+   null
+  ],
+  [
+   "intel 8048",
+   null
+  ]
+ ],
+ "CR16": [
+  [
+   "cr16",
+   null
+  ]
+ ],
+ "SuperH": [
+  [
+   "superh",
+   null
+  ],
+  [
+   "sh-4",
+   null
+  ],
+  [
+   "sh-2",
+   null
+  ]
+ ],
+ "PDP-11": [
+  [
+   "pdp-11",
+   null
+  ],
+  [
+   "pdp11",
+   null
+  ]
+ ],
+ "Visium": [
+  [
+   "visium",
+   "gcc"
+  ]
+ ],
+ "Clipper": [
+  [
+   "clipper",
+   "intergraph"
+  ],
+  [
+   "fairchild clipper",
+   null
+  ]
+ ],
+ "MicroBlaze": [
+  [
+   "microblaze",
+   null
+  ]
+ ],
+ "EISC": [
+  [
+   "eisc",
+   "andes"
+  ]
+ ],
+ "ROMP": [
+  [
+   "romp",
+   "ibm"
+  ],
+  [
+   "ibm romp",
+   null
+  ]
+ ],
+ "z/Architecture": [
+  [
+   "z/architecture",
+   null
+  ],
+  [
+   "s390x",
+   null
+  ],
+  [
+   "s390",
+   null
+  ]
+ ],
+ "PDP-5": [
+  [
+   "pdp-5",
+   null
+  ],
+  [
+   "pdp5",
+   null
+  ]
+ ],
+ "VAX": [
+  [
+   "vax",
+   "instruction"
+  ]
+ ],
+ "SPARC": [
+  [
+   "sparc",
+   null
+  ],
+  [
+   "sparc64",
+   null
+  ]
+ ],
+ "Burroughs B6x00-7x00": [
+  [
+   "burroughs b6700",
+   null
+  ],
+  [
+   "b6700",
+   "burroughs"
+  ]
+ ],
+ "PIC": [
+  [
+   "pic18",
+   null
+  ],
+  [
+   "pic microcontroller",
+   null
+  ],
+  [
+   "pic",
+   "microchip"
+  ]
+ ],
+ "CDC 3000 series": [
+  [
+   "cdc 3600",
+   null
+  ],
+  [
+   "cdc 3000",
+   null
+  ]
+ ],
+ "CP1600": [
+  [
+   "cp1600",
+   null
+  ]
+ ],
+ "Nova": [
+  [
+   "data general nova",
+   null
+  ],
+  [
+   "nova",
+   "minicomputer"
+  ]
+ ],
+ "Renesas RL78": [
+  [
+   "rl78",
+   null
+  ]
+ ],
+ "ARC": [
+  [
+   "arc",
+   "synopsys"
+  ]
+ ],
+ "CDC 160 series": [
+  [
+   "cdc 160",
+   null
+  ]
+ ],
+ "TI C6000": [
+  [
+   "tms320c6x",
+   null
+  ],
+  [
+   "c6000",
+   "dsp"
+  ],
+  [
+   "c6x",
+   "dsp"
+  ]
+ ],
+ "Unicore": [
+  [
+   "unicore32",
+   null
+  ],
+  [
+   "unicore",
+   "cpu"
+  ]
+ ],
+ "WebAssembly": [
+  [
+   "webassembly",
+   null
+  ],
+  [
+   "wasm",
+   null
+  ]
+ ],
+ "AM29000": [
+  [
+   "am29000",
+   null
+  ],
+  [
+   "am29k",
+   null
+  ]
+ ],
+ "i860": [
+  [
+   "i860",
+   null
+  ],
+  [
+   "intel i860",
+   null
+  ]
+ ],
+ "Adapteva Epiphany": [
+  [
+   "adapteva epiphany",
+   null
+  ],
+  [
+   "epiphany",
+   "adapteva"
+  ]
+ ],
+ "Andes NDS32": [
+  [
+   "nds32",
+   null
+  ]
+ ],
+ "Fujitsu FR30": [
+  [
+   "fr30",
+   null
+  ]
+ ],
+ "M8C": [
+  [
+   "m8c",
+   "cypress"
+  ]
+ ],
+ "Fujitsu FR": [
+  [
+   "fujitsu fr",
+   null
+  ]
+ ],
+ "Renesas RX": [
+  [
+   "renesas rx",
+   null
+  ],
+  [
+   "rx microcontroller",
+   null
+  ]
+ ],
+ "AVR32": [
+  [
+   "avr32",
+   null
+  ]
+ ],
+ "MIPS-X": [
+  [
+   "mips-x",
+   null
+  ]
+ ]
+}

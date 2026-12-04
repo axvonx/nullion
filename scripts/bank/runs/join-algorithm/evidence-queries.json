@@ -1,0 +1,546 @@
+{
+ "Massively parallel sort-merge join": [
+  [
+   "massively parallel sort-merge join",
+   null
+  ],
+  [
+   "mpsm",
+   "join"
+  ]
+ ],
+ "map-side join": [
+  [
+   "map-side join",
+   null
+  ],
+  [
+   "map side join",
+   null
+  ],
+  [
+   "map join",
+   null
+  ]
+ ],
+ "Sort-merge-bucket join": [
+  [
+   "sort-merge-bucket join",
+   null
+  ],
+  [
+   "sort merge bucket join",
+   null
+  ],
+  [
+   "smb join",
+   null
+  ]
+ ],
+ "double pipelined hash join": [
+  [
+   "double pipelined hash join",
+   null
+  ],
+  [
+   "double-pipelined hash join",
+   null
+  ]
+ ],
+ "piecewise merge join": [
+  [
+   "piecewise merge join",
+   null
+  ]
+ ],
+ "Groupjoin": [
+  [
+   "groupjoin",
+   null
+  ],
+  [
+   "group join",
+   "aggregation"
+  ]
+ ],
+ "1-Bucket-Theta join": [
+  [
+   "1-bucket-theta",
+   null
+  ],
+  [
+   "1-bucket theta join",
+   null
+  ]
+ ],
+ "M-Bucket-I join": [
+  [
+   "m-bucket-i",
+   null
+  ],
+  [
+   "m-bucket",
+   "theta"
+  ]
+ ],
+ "skew join": [
+  [
+   "skew join",
+   null
+  ],
+  [
+   "skewed join",
+   null
+  ]
+ ],
+ "hybrid hash join": [
+  [
+   "hybrid hash join",
+   null
+  ],
+  [
+   "hhj",
+   "join"
+  ]
+ ],
+ "XJoin": [
+  [
+   "xjoin",
+   "join"
+  ]
+ ],
+ "hash-merge join": [
+  [
+   "hash-merge join",
+   null
+  ],
+  [
+   "hash merge join",
+   null
+  ]
+ ],
+ "No-partitioning join": [
+  [
+   "no-partitioning join",
+   null
+  ],
+  [
+   "no partitioning join",
+   null
+  ],
+  [
+   "npo",
+   "join"
+  ]
+ ],
+ "radix hash join": [
+  [
+   "radix hash join",
+   null
+  ],
+  [
+   "radix join",
+   null
+  ],
+  [
+   "radix-join",
+   null
+  ]
+ ],
+ "band join": [
+  [
+   "band join",
+   null
+  ],
+  [
+   "band joins",
+   null
+  ]
+ ],
+ "reduce-side join": [
+  [
+   "reduce-side join",
+   null
+  ],
+  [
+   "reduce side join",
+   null
+  ],
+  [
+   "repartition join",
+   null
+  ]
+ ],
+ "Bloom join": [
+  [
+   "bloom join",
+   null
+  ],
+  [
+   "bloom filter join",
+   null
+  ],
+  [
+   "bloomjoin",
+   null
+  ]
+ ],
+ "symmetric hash join": [
+  [
+   "symmetric hash join",
+   null
+  ],
+  [
+   "shj",
+   "join"
+  ]
+ ],
+ "Spatial hash join": [
+  [
+   "spatial hash join",
+   null
+  ]
+ ],
+ "MJoin": [
+  [
+   "mjoin",
+   "join"
+  ]
+ ],
+ "Bucket map join": [
+  [
+   "bucket map join",
+   null
+  ]
+ ],
+ "Yannakakis algorithm": [
+  [
+   "yannakakis algorithm",
+   null
+  ],
+  [
+   "yannakakis",
+   "join"
+  ]
+ ],
+ "HyperCube join": [
+  [
+   "hypercube join",
+   null
+  ],
+  [
+   "hypercube",
+   "shuffle"
+  ]
+ ],
+ "fragment-replicate join": [
+  [
+   "fragment-replicate join",
+   null
+  ],
+  [
+   "fragment replicate join",
+   null
+  ],
+  [
+   "fragment-and-replicate",
+   null
+  ]
+ ],
+ "hash join": [
+  [
+   "hash join",
+   null
+  ],
+  [
+   "hash joins",
+   null
+  ]
+ ],
+ "nested-loop join": [
+  [
+   "nested loop join",
+   null
+  ],
+  [
+   "nested-loop join",
+   null
+  ],
+  [
+   "nlj",
+   "join"
+  ]
+ ],
+ "Product join": [
+  [
+   "product join",
+   "teradata"
+  ]
+ ],
+ "Triton join": [
+  [
+   "triton join",
+   null
+  ]
+ ],
+ "Bucket shuffle join": [
+  [
+   "bucket shuffle join",
+   null
+  ]
+ ],
+ "R-tree spatial join": [
+  [
+   "r-tree spatial join",
+   null
+  ],
+  [
+   "rtree join",
+   null
+  ],
+  [
+   "r-tree join",
+   null
+  ]
+ ],
+ "shuffled hash join": [
+  [
+   "shuffled hash join",
+   null
+  ],
+  [
+   "shuffle hash join",
+   null
+  ]
+ ],
+ "broadcast nested-loop join": [
+  [
+   "broadcast nested loop join",
+   null
+  ],
+  [
+   "broadcast nested-loop join",
+   null
+  ]
+ ],
+ "sort-merge join": [
+  [
+   "sort-merge join",
+   null
+  ],
+  [
+   "sort merge join",
+   null
+  ],
+  [
+   "merge join",
+   null
+  ]
+ ],
+ "Adaptive join": [
+  [
+   "adaptive join",
+   "query"
+  ],
+  [
+   "adaptive join",
+   "sql"
+  ]
+ ],
+ "progressive merge join": [
+  [
+   "progressive merge join",
+   null
+  ],
+  [
+   "pmj",
+   "join"
+  ]
+ ],
+ "Track join": [
+  [
+   "track join",
+   "distributed"
+  ]
+ ],
+ "zig-zag join": [
+  [
+   "zig-zag join",
+   null
+  ],
+  [
+   "zigzag join",
+   null
+  ],
+  [
+   "zig zag join",
+   null
+  ]
+ ],
+ "interval join": [
+  [
+   "interval join",
+   null
+  ],
+  [
+   "interval joins",
+   null
+  ]
+ ],
+ "block nested-loop join": [
+  [
+   "block nested loop join",
+   null
+  ],
+  [
+   "block nested-loop join",
+   null
+  ],
+  [
+   "bnlj",
+   null
+  ],
+  [
+   "bnl",
+   "join"
+  ]
+ ],
+ "Symmetric fragment-and-replicate join": [
+  [
+   "symmetric fragment-and-replicate join",
+   null
+  ],
+  [
+   "symmetric fragment and replicate",
+   null
+  ]
+ ],
+ "generic join": [
+  [
+   "generic join",
+   "worst-case"
+  ]
+ ],
+ "ripple join": [
+  [
+   "ripple join",
+   null
+  ],
+  [
+   "ripple joins",
+   null
+  ]
+ ],
+ "Grace hash join": [
+  [
+   "grace hash join",
+   null
+  ],
+  [
+   "grace join",
+   null
+  ],
+  [
+   "ghj",
+   "join"
+  ]
+ ],
+ "broadcast hash join": [
+  [
+   "broadcast hash join",
+   null
+  ],
+  [
+   "bhj",
+   "join"
+  ]
+ ],
+ "index nested-loop join": [
+  [
+   "index nested loop join",
+   null
+  ],
+  [
+   "index nested-loop join",
+   null
+  ],
+  [
+   "inlj",
+   null
+  ]
+ ],
+ "Simple hash join": [
+  [
+   "simple hash join",
+   null
+  ]
+ ],
+ "Shuffle replicate nested loop join": [
+  [
+   "shuffle replicate nested loop",
+   null
+  ],
+  [
+   "shuffle-and-replicate nested loop",
+   null
+  ]
+ ],
+ "Batched key access join": [
+  [
+   "batched key access",
+   null
+  ],
+  [
+   "bka",
+   "join"
+  ],
+  [
+   "bka",
+   "mysql"
+  ]
+ ],
+ "NPRR": [
+  [
+   "nprr",
+   "join"
+  ],
+  [
+   "nprr algorithm",
+   null
+  ]
+ ],
+ "Partition-based spatial-merge join": [
+  [
+   "partition-based spatial-merge join",
+   null
+  ],
+  [
+   "partition based spatial merge",
+   null
+  ],
+  [
+   "pbsm",
+   "join"
+  ]
+ ],
+ "leapfrog triejoin": [
+  [
+   "leapfrog triejoin",
+   null
+  ],
+  [
+   "leapfrog trie join",
+   null
+  ],
+  [
+   "lftj",
+   "join"
+  ]
+ ],
+ "free join": [
+  [
+   "free join",
+   "worst-case"
+  ]
+ ]
+}

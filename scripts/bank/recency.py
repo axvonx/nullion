@@ -32,9 +32,12 @@ A rise is confirmed (a series is ONE query's counts; counts of different queries
         then counts, but only here: an article written about an old thing is not new renown by itself).
 "What it had before" is scaled up by the source's tide when the source as a whole grew (the median now/then ratio
 over answers it saw then); a shrinking source never makes flat counts a rise.
-A new name for a known thing is not a rise: no rise is confirmed on one name while another bare-phrase query of the
-same answer had at least as many mentions before as the rising one has now and has not itself grown ("luanti" 15 ->
-127 while "minetest" went 138 -> 75). The counts behind every confirmed rise are fetched a second time.
+A new name for a known thing is not a rise: no rise is confirmed on one query while another query of the same
+answer fell (by more than the source did) from at least half of what the rising one has now ("luanti" 15 -> 127
+while "minetest" went 138 -> 75; "rocq" 16 -> 318 while "coq + proof" went 263 -> 175). A new thing that took an
+old thing's name is not caught by any rule here: its query is corrected by hand ("thinking machines" became the
+2025 lab's name; the 1983 company keeps "thinking machines corporation" and "thinking machines + hillis").
+The counts behind every confirmed rise are fetched a second time.
 
 A confirmed rise goes to scripts/bank/runs/<id>/recency.json, where `score.py --recency` lifts the answer's scored
 tier by one, tail only (RECENCY_LIFT there). Falls and unconfirmed rises are listed in the report and change nothing
@@ -493,9 +496,10 @@ def rise(r: dict, tide: dict[str, float]) -> None:
         return out
 
     def older(s: dict) -> dict | None:
-        """Another name of this answer that was written at least as often before as `s` is now and has not grown."""
-        return next((o for o in r["series"] if o is not s and o["bare"] and o["prev"] >= s["now"]
-                     and not grew(o["prev"], o["now"], BOTH_FACTOR, tide["hn"])), None)
+        """Another query of this answer that fell, by more than the source did, from at least half of what `s` has
+        now: the name people used before."""
+        return next((o for o in r["series"] if o is not s and o["prev"] * 2 >= s["now"]
+                     and o["now"] < o["prev"] * min(1.0, tide["hn"])), None)
 
     loud = [s for s in r["series"] if s["bare"] and s["now"] >= HN_SOLO and (grew(s["prev"], s["now"], SOLO_FACTOR, tide["hn"]) or burst(s))]
     weak = [s for s in r["series"] if s["now"] >= HN_BOTH and grew(s["prev"], s["now"], BOTH_FACTOR, tide["hn"])]

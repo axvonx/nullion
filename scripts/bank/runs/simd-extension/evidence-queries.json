@@ -1,0 +1,684 @@
+{
+ "SVE": [
+  [
+   "sve",
+   "arm"
+  ],
+  [
+   "scalable vector extension",
+   null
+  ],
+  [
+   "arm sve",
+   null
+  ]
+ ],
+ "IMCI": [
+  [
+   "imci",
+   "xeon"
+  ],
+  [
+   "initial many core instructions",
+   null
+  ]
+ ],
+ "RVV": [
+  [
+   "rvv",
+   "simd"
+  ],
+  [
+   "risc-v vector extension",
+   null
+  ],
+  [
+   "v extension",
+   "riscv"
+  ]
+ ],
+ "Zvkned": [
+  [
+   "zvkned",
+   null
+  ]
+ ],
+ "SSE5": [
+  [
+   "sse5",
+   null
+  ]
+ ],
+ "AVX512BITALG": [
+  [
+   "avx512bitalg",
+   null
+  ],
+  [
+   "avx-512 bitalg",
+   null
+  ]
+ ],
+ "XTheadVector": [
+  [
+   "xtheadvector",
+   null
+  ]
+ ],
+ "Zvknha": [
+  [
+   "zvknha",
+   null
+  ]
+ ],
+ "Zve64d": [
+  [
+   "zve64d",
+   null
+  ]
+ ],
+ "Zvbc": [
+  [
+   "zvbc",
+   null
+  ]
+ ],
+ "Zvksh": [
+  [
+   "zvksh",
+   null
+  ]
+ ],
+ "SSE3": [
+  [
+   "sse3",
+   null
+  ],
+  [
+   "prescott new instructions",
+   null
+  ]
+ ],
+ "AltiVec": [
+  [
+   "altivec",
+   null
+  ],
+  [
+   "velocity engine",
+   null
+  ],
+  [
+   "vmx",
+   "powerpc"
+  ]
+ ],
+ "VSX": [
+  [
+   "vsx",
+   "powerpc"
+  ],
+  [
+   "vector scalar extension",
+   null
+  ]
+ ],
+ "Zvkb": [
+  [
+   "zvkb",
+   null
+  ]
+ ],
+ "XOP": [
+  [
+   "xop",
+   "amd"
+  ],
+  [
+   "xop instruction set",
+   null
+  ]
+ ],
+ "F16C": [
+  [
+   "f16c",
+   null
+  ]
+ ],
+ "AVX512BW": [
+  [
+   "avx512bw",
+   null
+  ],
+  [
+   "avx-512bw",
+   null
+  ]
+ ],
+ "VXE": [
+  [
+   "vxe",
+   "s390x"
+  ]
+ ],
+ "AVX512DQ": [
+  [
+   "avx512dq",
+   null
+  ],
+  [
+   "avx-512dq",
+   null
+  ]
+ ],
+ "AVX-VNNI-INT16": [
+  [
+   "avx-vnni-int16",
+   null
+  ],
+  [
+   "avxvnniint16",
+   null
+  ]
+ ],
+ "SSE4.1": [
+  [
+   "sse4.1",
+   null
+  ],
+  [
+   "sse 4.1",
+   null
+  ],
+  [
+   "streaming simd extensions 4.1",
+   null
+  ]
+ ],
+ "Zve32x": [
+  [
+   "zve32x",
+   null
+  ]
+ ],
+ "AVX512BF16": [
+  [
+   "avx512bf16",
+   null
+  ],
+  [
+   "avx-512 bf16",
+   null
+  ]
+ ],
+ "HVX": [
+  [
+   "hvx",
+   "hexagon"
+  ],
+  [
+   "hexagon hvx",
+   null
+  ]
+ ],
+ "AVX2": [
+  [
+   "avx2",
+   null
+  ],
+  [
+   "advanced vector extensions 2",
+   null
+  ]
+ ],
+ "AVX10.2": [
+  [
+   "avx10.2",
+   null
+  ]
+ ],
+ "AVX512VBMI2": [
+  [
+   "avx512vbmi2",
+   null
+  ],
+  [
+   "avx-512 vbmi2",
+   null
+  ]
+ ],
+ "AVX512VNNI": [
+  [
+   "avx512vnni",
+   null
+  ],
+  [
+   "avx-512 vnni",
+   null
+  ]
+ ],
+ "AVX-IFMA": [
+  [
+   "avx-ifma",
+   null
+  ],
+  [
+   "avxifma",
+   null
+  ]
+ ],
+ "AVX10": [
+  [
+   "avx10",
+   null
+  ],
+  [
+   "avx10.1",
+   null
+  ]
+ ],
+ "AVX512VL": [
+  [
+   "avx512vl",
+   null
+  ],
+  [
+   "avx-512vl",
+   null
+  ]
+ ],
+ "AVX512VBMI": [
+  [
+   "avx512vbmi",
+   null
+  ],
+  [
+   "avx-512 vbmi",
+   null
+  ]
+ ],
+ "MDMX": [
+  [
+   "mdmx",
+   null
+  ]
+ ],
+ "NEON": [
+  [
+   "neon",
+   "arm"
+  ],
+  [
+   "advanced simd",
+   null
+  ],
+  [
+   "advsimd",
+   null
+  ]
+ ],
+ "SSE4.2": [
+  [
+   "sse4.2",
+   null
+  ],
+  [
+   "sse 4.2",
+   null
+  ]
+ ],
+ "AVX-VNNI": [
+  [
+   "avx-vnni",
+   null
+  ],
+  [
+   "avxvnni",
+   null
+  ]
+ ],
+ "AVX512VPOPCNTDQ": [
+  [
+   "avx512vpopcntdq",
+   null
+  ],
+  [
+   "avx512 vpopcntdq",
+   null
+  ]
+ ],
+ "SSSE3": [
+  [
+   "ssse3",
+   null
+  ],
+  [
+   "supplemental streaming simd extensions 3",
+   null
+  ]
+ ],
+ "AVX512IFMA": [
+  [
+   "avx512ifma",
+   null
+  ],
+  [
+   "avx-512 ifma",
+   null
+  ]
+ ],
+ "SSE": [
+  [
+   "sse",
+   "simd"
+  ],
+  [
+   "streaming simd extensions",
+   null
+  ],
+  [
+   "sse1",
+   null
+  ]
+ ],
+ "AVX512-4VNNIW": [
+  [
+   "avx512-4vnniw",
+   null
+  ],
+  [
+   "avx512_4vnniw",
+   null
+  ]
+ ],
+ "Zvbb": [
+  [
+   "zvbb",
+   null
+  ]
+ ],
+ "VIS 2.0": [
+  [
+   "vis 2.0",
+   "sparc"
+  ],
+  [
+   "vis2",
+   "sparc"
+  ]
+ ],
+ "AVX-512": [
+  [
+   "avx-512",
+   null
+  ],
+  [
+   "avx512",
+   null
+  ],
+  [
+   "advanced vector extensions 512",
+   null
+  ]
+ ],
+ "MMI": [
+  [
+   "mmi",
+   "loongson"
+  ],
+  [
+   "loongson mmi",
+   null
+  ]
+ ],
+ "AVX512ER": [
+  [
+   "avx512er",
+   null
+  ],
+  [
+   "avx-512er",
+   null
+  ]
+ ],
+ "VIS 3.0": [
+  [
+   "vis 3.0",
+   "sparc"
+  ],
+  [
+   "vis3",
+   "sparc"
+  ]
+ ],
+ "AVX-VNNI-INT8": [
+  [
+   "avx-vnni-int8",
+   null
+  ],
+  [
+   "avxvnniint8",
+   null
+  ]
+ ],
+ "AVX512PF": [
+  [
+   "avx512pf",
+   null
+  ],
+  [
+   "avx-512pf",
+   null
+  ]
+ ],
+ "AVX512F": [
+  [
+   "avx512f",
+   null
+  ],
+  [
+   "avx-512f",
+   null
+  ]
+ ],
+ "AVX512-4FMAPS": [
+  [
+   "avx512-4fmaps",
+   null
+  ],
+  [
+   "avx512_4fmaps",
+   null
+  ]
+ ],
+ "AVX-NE-CONVERT": [
+  [
+   "avx-ne-convert",
+   null
+  ],
+  [
+   "avxneconvert",
+   null
+  ]
+ ],
+ "MSA": [
+  [
+   "mips msa",
+   null
+  ],
+  [
+   "msa",
+   "mips"
+  ],
+  [
+   "mips simd architecture",
+   null
+  ]
+ ],
+ "MMX": [
+  [
+   "mmx",
+   "simd"
+  ],
+  [
+   "mmx technology",
+   null
+  ],
+  [
+   "multimedia extension",
+   null
+  ]
+ ],
+ "I8MM": [
+  [
+   "i8mm",
+   null
+  ]
+ ],
+ "LSX": [
+  [
+   "lsx",
+   "loongarch"
+  ],
+  [
+   "loongson simd extension",
+   null
+  ]
+ ],
+ "LASX": [
+  [
+   "lasx",
+   null
+  ]
+ ],
+ "SSE4A": [
+  [
+   "sse4a",
+   null
+  ],
+  [
+   "sse4.a",
+   null
+  ]
+ ],
+ "AVX512-BMM": [
+  [
+   "avx512-bmm",
+   null
+  ],
+  [
+   "avx512bmm",
+   null
+  ]
+ ],
+ "Helium": [
+  [
+   "mve",
+   "arm"
+  ],
+  [
+   "m-profile vector extension",
+   null
+  ],
+  [
+   "helium",
+   "cortex"
+  ]
+ ],
+ "SPE": [
+  [
+   "spe",
+   "powerpc"
+  ],
+  [
+   "signal processing engine",
+   null
+  ],
+  [
+   "powerpc spe",
+   null
+  ]
+ ],
+ "Zvfh": [
+  [
+   "zvfh",
+   null
+  ]
+ ],
+ "AVX512FP16": [
+  [
+   "avx512fp16",
+   null
+  ],
+  [
+   "avx-512 fp16",
+   null
+  ]
+ ],
+ "SVE2": [
+  [
+   "sve2",
+   null
+  ]
+ ],
+ "AVX": [
+  [
+   "avx",
+   "simd"
+  ],
+  [
+   "advanced vector extensions",
+   null
+  ]
+ ],
+ "Enhanced 3DNow!": [
+  [
+   "enhanced 3dnow",
+   null
+  ],
+  [
+   "3dnow+",
+   null
+  ]
+ ],
+ "SSE2": [
+  [
+   "sse2",
+   null
+  ],
+  [
+   "streaming simd extensions 2",
+   null
+  ]
+ ],
+ "AVX512VP2INTERSECT": [
+  [
+   "avx512vp2intersect",
+   null
+  ],
+  [
+   "avx512 vp2intersect",
+   null
+  ]
+ ],
+ "AVX512CD": [
+  [
+   "avx512cd",
+   null
+  ],
+  [
+   "avx-512cd",
+   null
+  ]
+ ],
+ "VIS": [
+  [
+   "vis",
+   "sparc"
+  ],
+  [
+   "visual instruction set",
+   null
+  ]
+ ]
+}

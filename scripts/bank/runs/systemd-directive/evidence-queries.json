@@ -1,0 +1,3096 @@
+{
+ "LimitNPROC": [
+  [
+   "limitnproc",
+   null
+  ]
+ ],
+ "LogFilterPatterns": [
+  [
+   "logfilterpatterns",
+   null
+  ]
+ ],
+ "CPUSchedulingPriority": [
+  [
+   "cpuschedulingpriority",
+   null
+  ]
+ ],
+ "ExecStartPost": [
+  [
+   "execstartpost",
+   null
+  ]
+ ],
+ "BindReadOnlyPaths": [
+  [
+   "bindreadonlypaths",
+   null
+  ]
+ ],
+ "PrivateDevices": [
+  [
+   "privatedevices",
+   null
+  ]
+ ],
+ "RemainAfterExit": [
+  [
+   "remainafterexit",
+   null
+  ]
+ ],
+ "IgnoreSIGPIPE": [
+  [
+   "ignoresigpipe",
+   null
+  ]
+ ],
+ "ConfigurationDirectory": [
+  [
+   "configurationdirectory",
+   null
+  ]
+ ],
+ "IOSchedulingClass": [
+  [
+   "ioschedulingclass",
+   null
+  ]
+ ],
+ "Timestamping": [
+  [
+   "timestamping",
+   "systemd"
+  ]
+ ],
+ "IPAccounting": [
+  [
+   "ipaccounting",
+   null
+  ]
+ ],
+ "PIDFile": [
+  [
+   "pidfile",
+   "systemd"
+  ]
+ ],
+ "PrivateIPC": [
+  [
+   "privateipc",
+   null
+  ]
+ ],
+ "LimitMSGQUEUE": [
+  [
+   "limitmsgqueue",
+   null
+  ]
+ ],
+ "DynamicUser": [
+  [
+   "dynamicuser",
+   null
+  ]
+ ],
+ "IODeviceWeight": [
+  [
+   "iodeviceweight",
+   null
+  ]
+ ],
+ "LogRateLimitIntervalSec": [],
+ "TimeoutStartSec": [
+  [
+   "timeoutstartsec",
+   null
+  ]
+ ],
+ "LimitDATA": [
+  [
+   "limitdata",
+   null
+  ]
+ ],
+ "MemoryMax": [
+  [
+   "memorymax",
+   null
+  ],
+  [
+   "memorylimit",
+   "systemd"
+  ]
+ ],
+ "MemoryLow": [
+  [
+   "memorylow",
+   null
+  ]
+ ],
+ "LogExtraFields": [
+  [
+   "logextrafields",
+   null
+  ]
+ ],
+ "ListenStream": [
+  [
+   "listenstream",
+   null
+  ]
+ ],
+ "InaccessiblePaths": [
+  [
+   "inaccessiblepaths",
+   null
+  ]
+ ],
+ "ImportCredential": [
+  [
+   "importcredential",
+   null
+  ]
+ ],
+ "After": [
+  [
+   "after",
+   "systemd"
+  ]
+ ],
+ "Conflicts": [
+  [
+   "conflicts",
+   "systemd"
+  ]
+ ],
+ "LimitRTTIME": [
+  [
+   "limitrttime",
+   null
+  ]
+ ],
+ "LogNamespace": [
+  [
+   "lognamespace",
+   null
+  ]
+ ],
+ "FailureAction": [
+  [
+   "failureaction",
+   "systemd"
+  ]
+ ],
+ "LogsDirectory": [
+  [
+   "logsdirectory",
+   null
+  ]
+ ],
+ "LimitCPU": [
+  [
+   "limitcpu",
+   null
+  ]
+ ],
+ "WantedBy": [
+  [
+   "wantedby",
+   null
+  ]
+ ],
+ "Slice": [
+  [
+   "slice",
+   "systemd"
+  ]
+ ],
+ "Options": [
+  [
+   "options",
+   "systemd"
+  ]
+ ],
+ "Tags": [
+  [
+   "tags",
+   "systemd"
+  ]
+ ],
+ "NetworkNamespacePath": [
+  [
+   "networknamespacepath",
+   null
+  ]
+ ],
+ "LimitSTACK": [
+  [
+   "limitstack",
+   null
+  ]
+ ],
+ "LoadCredential": [
+  [
+   "loadcredential",
+   null
+  ]
+ ],
+ "Wants": [
+  [
+   "wants",
+   "systemd"
+  ]
+ ],
+ "Environment": [
+  [
+   "environment",
+   "systemd"
+  ]
+ ],
+ "WorkingDirectory": [
+  [
+   "workingdirectory",
+   "systemd"
+  ]
+ ],
+ "User": [
+  [
+   "user",
+   "systemd"
+  ]
+ ],
+ "OnCalendar": [
+  [
+   "oncalendar",
+   null
+  ]
+ ],
+ "Service": [
+  [
+   "service",
+   "systemd"
+  ]
+ ],
+ "PrivateNetwork": [
+  [
+   "privatenetwork",
+   null
+  ]
+ ],
+ "ProtectSystem": [
+  [
+   "protectsystem",
+   null
+  ]
+ ],
+ "Symlinks": [
+  [
+   "symlinks",
+   "systemd"
+  ]
+ ],
+ "ProtectHome": [
+  [
+   "protecthome",
+   null
+  ]
+ ],
+ "MemoryTHP": [
+  [
+   "memorythp",
+   null
+  ]
+ ],
+ "CoredumpFilter": [
+  [
+   "coredumpfilter",
+   null
+  ]
+ ],
+ "ExecStartPre": [
+  [
+   "execstartpre",
+   null
+  ]
+ ],
+ "StandardOutput": [
+  [
+   "standardoutput",
+   "systemd"
+  ]
+ ],
+ "MemoryAccounting": [
+  [
+   "memoryaccounting",
+   null
+  ]
+ ],
+ "CPUAccounting": [
+  [
+   "cpuaccounting",
+   null
+  ]
+ ],
+ "Personality": [
+  [
+   "personality",
+   "systemd"
+  ]
+ ],
+ "MemoryHigh": [
+  [
+   "memoryhigh",
+   null
+  ]
+ ],
+ "LimitNICE": [
+  [
+   "limitnice",
+   null
+  ]
+ ],
+ "CPUSchedulingPolicy": [
+  [
+   "cpuschedulingpolicy",
+   null
+  ]
+ ],
+ "TemporaryFileSystem": [
+  [
+   "temporaryfilesystem",
+   null
+  ]
+ ],
+ "Accept": [
+  [
+   "accept",
+   "systemd"
+  ]
+ ],
+ "ReadOnlyPaths": [
+  [
+   "readonlypaths",
+   null
+  ]
+ ],
+ "Unit": [
+  [
+   "unit",
+   "systemd"
+  ]
+ ],
+ "DeviceAllow": [
+  [
+   "deviceallow",
+   null
+  ]
+ ],
+ "PrivateTmp": [
+  [
+   "privatetmp",
+   null
+  ]
+ ],
+ "Sockets": [
+  [
+   "sockets",
+   "systemd"
+  ]
+ ],
+ "AppArmorProfile": [
+  [
+   "apparmorprofile",
+   null
+  ]
+ ],
+ "Restart": [
+  [
+   "restart",
+   "systemd"
+  ]
+ ],
+ "Nice": [
+  [
+   "nice",
+   "systemd"
+  ]
+ ],
+ "LimitRTPRIO": [
+  [
+   "limitrtprio",
+   null
+  ]
+ ],
+ "LogRateLimitBurst": [],
+ "Group": [
+  [
+   "group",
+   "systemd"
+  ]
+ ],
+ "ConditionPathExists": [
+  [
+   "conditionpathexists",
+   null
+  ]
+ ],
+ "RuntimeDirectory": [
+  [
+   "runtimedirectory",
+   null
+  ]
+ ],
+ "EnvironmentFile": [
+  [
+   "environmentfile",
+   null
+  ]
+ ],
+ "IPCNamespacePath": [
+  [
+   "ipcnamespacepath",
+   null
+  ]
+ ],
+ "TimeoutStopSec": [
+  [
+   "timeoutstopsec",
+   null
+  ]
+ ],
+ "OnBootSec": [
+  [
+   "onbootsec",
+   null
+  ]
+ ],
+ "Type": [
+  [
+   "type",
+   "systemd"
+  ]
+ ],
+ "FinalKillSignal": [
+  [
+   "finalkillsignal",
+   null
+  ]
+ ],
+ "Requires": [
+  [
+   "requires",
+   "systemd"
+  ]
+ ],
+ "LimitCORE": [
+  [
+   "limitcore",
+   null
+  ]
+ ],
+ "CPUAffinity": [
+  [
+   "cpuaffinity",
+   "systemd"
+  ]
+ ],
+ "DevicePolicy": [
+  [
+   "devicepolicy",
+   null
+  ]
+ ],
+ "RestartSec": [
+  [
+   "restartsec",
+   null
+  ]
+ ],
+ "Alias": [
+  [
+   "alias",
+   "systemd"
+  ]
+ ],
+ "Documentation": [
+  [
+   "documentation",
+   "systemd"
+  ]
+ ],
+ "RequiredBy": [
+  [
+   "requiredby",
+   null
+  ]
+ ],
+ "LimitRSS": [
+  [
+   "limitrss",
+   null
+  ]
+ ],
+ "ExecReload": [
+  [
+   "execreload",
+   null
+  ]
+ ],
+ "CPUSchedulingResetOnFork": [
+  [
+   "cpuschedulingresetonfork",
+   null
+  ]
+ ],
+ "BlockIOAccounting": [
+  [
+   "blockioaccounting",
+   null
+  ],
+  [
+   "ioaccounting",
+   null
+  ]
+ ],
+ "AllowedCPUs": [
+  [
+   "allowedcpus",
+   null
+  ]
+ ],
+ "PathExists": [
+  [
+   "pathexists",
+   "systemd"
+  ]
+ ],
+ "KillSignal": [
+  [
+   "killsignal",
+   "systemd"
+  ]
+ ],
+ "MemoryMin": [
+  [
+   "memorymin",
+   null
+  ]
+ ],
+ "KeepAlive": [
+  [
+   "keepalive",
+   "systemd"
+  ]
+ ],
+ "ExecStart": [
+  [
+   "execstart",
+   null
+  ]
+ ],
+ "LimitMEMLOCK": [
+  [
+   "limitmemlock",
+   null
+  ]
+ ],
+ "NoNewPrivileges": [
+  [
+   "nonewprivileges",
+   null
+  ]
+ ],
+ "CacheDirectory": [
+  [
+   "cachedirectory",
+   "systemd"
+  ]
+ ],
+ "TimeoutSec": [
+  [
+   "timeoutsec",
+   null
+  ]
+ ],
+ "OnSuccess": [
+  [
+   "onsuccess",
+   "systemd"
+  ]
+ ],
+ "LimitNOFILE": [
+  [
+   "limitnofile",
+   null
+  ]
+ ],
+ "IOSchedulingPriority": [
+  [
+   "ioschedulingpriority",
+   null
+  ]
+ ],
+ "IPAddressAllow": [
+  [
+   "ipaddressallow",
+   null
+  ]
+ ],
+ "BindsTo": [
+  [
+   "bindsto",
+   null
+  ]
+ ],
+ "MemoryKSM": [
+  [
+   "memoryksm",
+   null
+  ]
+ ],
+ "Before": [
+  [
+   "before",
+   "systemd"
+  ]
+ ],
+ "LimitSIGPENDING": [
+  [
+   "limitsigpending",
+   null
+  ]
+ ],
+ "KillMode": [
+  [
+   "killmode",
+   null
+  ]
+ ],
+ "Description": [
+  [
+   "description",
+   "systemd"
+  ]
+ ],
+ "LimitFSIZE": [
+  [
+   "limitfsize",
+   null
+  ]
+ ],
+ "LimitLOCKS": [
+  [
+   "limitlocks",
+   null
+  ]
+ ],
+ "ExecStop": [
+  [
+   "execstop",
+   null
+  ]
+ ],
+ "LimitAS": [
+  [
+   "limitas",
+   "systemd"
+  ]
+ ],
+ "ExecPaths": [
+  [
+   "execpaths",
+   null
+  ]
+ ],
+ "OnFailure": [
+  [
+   "onfailure",
+   "systemd"
+  ]
+ ],
+ "MemorySwapMax": [
+  [
+   "memoryswapmax",
+   null
+  ]
+ ],
+ "AssertIOPressure": [
+  [
+   "assertiopressure",
+   null
+  ]
+ ],
+ "SystemCallArchitectures": [
+  [
+   "systemcallarchitectures",
+   null
+  ]
+ ],
+ "ConditionFirmware": [
+  [
+   "conditionfirmware",
+   null
+  ]
+ ],
+ "JobTimeoutRebootArgument": [
+  [
+   "jobtimeoutrebootargument",
+   null
+  ]
+ ],
+ "ProtectKernelLogs": [
+  [
+   "protectkernellogs",
+   null
+  ]
+ ],
+ "TTYPath": [
+  [
+   "ttypath",
+   "systemd"
+  ]
+ ],
+ "AssertFraction": [
+  [
+   "assertfraction",
+   null
+  ]
+ ],
+ "ListenNetlink": [
+  [
+   "listennetlink",
+   null
+  ]
+ ],
+ "RestrictSUIDSGID": [
+  [
+   "restrictsuidsgid",
+   null
+  ]
+ ],
+ "SystemCallLog": [
+  [
+   "systemcalllog",
+   null
+  ]
+ ],
+ "TTYColumns": [
+  [
+   "ttycolumns",
+   null
+  ]
+ ],
+ "AssertMemoryPressure": [
+  [
+   "assertmemorypressure",
+   null
+  ]
+ ],
+ "KeepAliveIntervalSec": [
+  [
+   "keepaliveintervalsec",
+   null
+  ]
+ ],
+ "SystemCallErrorNumber": [
+  [
+   "systemcallerrornumber",
+   null
+  ]
+ ],
+ "ProtectKernelModules": [
+  [
+   "protectkernelmodules",
+   null
+  ]
+ ],
+ "AssertOSRelease": [
+  [
+   "assertosrelease",
+   null
+  ]
+ ],
+ "DeferReactivation": [
+  [
+   "deferreactivation",
+   null
+  ]
+ ],
+ "ConditionMemoryPressure": [
+  [
+   "conditionmemorypressure",
+   null
+  ]
+ ],
+ "AssertPathIsReadWrite": [
+  [
+   "assertpathisreadwrite",
+   null
+  ]
+ ],
+ "PrivateBPF": [
+  [
+   "privatebpf",
+   null
+  ]
+ ],
+ "ProtectClock": [
+  [
+   "protectclock",
+   null
+  ]
+ ],
+ "AssertPathIsEncrypted": [
+  [
+   "assertpathisencrypted",
+   null
+  ]
+ ],
+ "TTYReset": [
+  [
+   "ttyreset",
+   null
+  ]
+ ],
+ "AssertSecurity": [
+  [
+   "assertsecurity",
+   "systemd"
+  ]
+ ],
+ "DeferTriggerMaxSec": [
+  [
+   "defertriggermaxsec",
+   null
+  ]
+ ],
+ "AssertVersion": [
+  [
+   "assertversion",
+   "systemd"
+  ]
+ ],
+ "ListenSequentialPacket": [
+  [
+   "listensequentialpacket",
+   null
+  ]
+ ],
+ "ConditionFraction": [
+  [
+   "conditionfraction",
+   null
+  ]
+ ],
+ "WatchdogSignal": [
+  [
+   "watchdogsignal",
+   null
+  ]
+ ],
+ "ConditionPathIsSocket": [
+  [
+   "conditionpathissocket",
+   null
+  ]
+ ],
+ "ProcSubset": [
+  [
+   "procsubset",
+   null
+  ]
+ ],
+ "ActivatingConcurrencyMax": [
+  [
+   "activatingconcurrencymax",
+   null
+  ]
+ ],
+ "ConditionMachineTag": [
+  [
+   "conditionmachinetag",
+   null
+  ]
+ ],
+ "SupplementaryGroups": [
+  [
+   "supplementarygroups",
+   "systemd"
+  ]
+ ],
+ "TimerSlackNSec": [
+  [
+   "timerslacknsec",
+   null
+  ]
+ ],
+ "ConditionPathIsEncrypted": [
+  [
+   "conditionpathisencrypted",
+   null
+  ]
+ ],
+ "SELinuxContext": [
+  [
+   "selinuxcontext",
+   null
+  ]
+ ],
+ "AssertCredential": [
+  [
+   "assertcredential",
+   null
+  ]
+ ],
+ "TTYRows": [
+  [
+   "ttyrows",
+   null
+  ]
+ ],
+ "SetLoginEnvironment": [
+  [
+   "setloginenvironment",
+   null
+  ]
+ ],
+ "ConcurrencyHardMax": [
+  [
+   "concurrencyhardmax",
+   null
+  ]
+ ],
+ "PrivatePIDs": [
+  [
+   "privatepids",
+   null
+  ]
+ ],
+ "AssertPathIsSocket": [
+  [
+   "assertpathissocket",
+   null
+  ]
+ ],
+ "AssertACPower": [
+  [
+   "assertacpower",
+   null
+  ]
+ ],
+ "ConditionSecurity": [
+  [
+   "conditionsecurity",
+   null
+  ]
+ ],
+ "AssertControlGroupController": [
+  [
+   "assertcontrolgroupcontroller",
+   null
+  ]
+ ],
+ "ExtraOptions": [
+  [
+   "extraoptions",
+   "systemd"
+  ]
+ ],
+ "AssertCPUFeature": [
+  [
+   "assertcpufeature",
+   null
+  ]
+ ],
+ "SmackProcessLabel": [
+  [
+   "smackprocesslabel",
+   null
+  ]
+ ],
+ "UtmpMode": [
+  [
+   "utmpmode",
+   null
+  ]
+ ],
+ "FileDescriptorStorePreserve": [
+  [
+   "filedescriptorstorepreserve",
+   null
+  ]
+ ],
+ "IgnoreOnSnapshot": [
+  [
+   "ignoreonsnapshot",
+   null
+  ]
+ ],
+ "JoinsNamespaceOf": [
+  [
+   "joinsnamespaceof",
+   null
+  ]
+ ],
+ "AssertNeedsUpdate": [
+  [
+   "assertneedsupdate",
+   null
+  ]
+ ],
+ "PassEnvironment": [
+  [
+   "passenvironment",
+   "systemd"
+  ]
+ ],
+ "TasksAccounting": [
+  [
+   "tasksaccounting",
+   null
+  ]
+ ],
+ "SecureBits": [
+  [
+   "securebits",
+   "systemd"
+  ]
+ ],
+ "NUMAMask": [
+  [
+   "numamask",
+   "systemd"
+  ]
+ ],
+ "SendSIGKILL": [
+  [
+   "sendsigkill",
+   null
+  ]
+ ],
+ "ConditionVersion": [
+  [
+   "conditionversion",
+   null
+  ]
+ ],
+ "AssertCPUPressure": [
+  [
+   "assertcpupressure",
+   null
+  ]
+ ],
+ "StandardInputText": [
+  [
+   "standardinputtext",
+   null
+  ]
+ ],
+ "ConditionIOPressure": [
+  [
+   "conditioniopressure",
+   null
+  ]
+ ],
+ "RemoveIPC": [
+  [
+   "removeipc",
+   null
+  ]
+ ],
+ "AssertPathIsSymbolicLink": [
+  [
+   "assertpathissymboliclink",
+   null
+  ]
+ ],
+ "AssertMachineTag": [
+  [
+   "assertmachinetag",
+   null
+  ]
+ ],
+ "ProtectControlGroups": [
+  [
+   "protectcontrolgroups",
+   null
+  ]
+ ],
+ "ConditionCPUFeature": [
+  [
+   "conditioncpufeature",
+   null
+  ]
+ ],
+ "AssertCapability": [
+  [
+   "assertcapability",
+   null
+  ]
+ ],
+ "PrivateMounts": [
+  [
+   "privatemounts",
+   null
+  ]
+ ],
+ "SendSIGHUP": [
+  [
+   "sendsighup",
+   null
+  ]
+ ],
+ "ConditionCPUPressure": [
+  [
+   "conditioncpupressure",
+   null
+  ]
+ ],
+ "ConditionNeedsUpdate": [
+  [
+   "conditionneedsupdate",
+   null
+  ]
+ ],
+ "PrivateUsers": [
+  [
+   "privateusers",
+   null
+  ]
+ ],
+ "RestartKillSignal": [
+  [
+   "restartkillsignal",
+   null
+  ]
+ ],
+ "SyslogLevelPrefix": [
+  [
+   "sysloglevelprefix",
+   null
+  ]
+ ],
+ "BusPolicy": [
+  [
+   "buspolicy",
+   "systemd"
+  ]
+ ],
+ "StandardError": [
+  [
+   "standarderror",
+   "systemd"
+  ]
+ ],
+ "UnsetEnvironment": [
+  [
+   "unsetenvironment",
+   null
+  ]
+ ],
+ "ConditionCredential": [
+  [
+   "conditioncredential",
+   null
+  ]
+ ],
+ "ListenSpecial": [
+  [
+   "listenspecial",
+   null
+  ]
+ ],
+ "ConditionPathIsReadWrite": [
+  [
+   "conditionpathisreadwrite",
+   null
+  ]
+ ],
+ "MountFlags": [
+  [
+   "mountflags",
+   "systemd"
+  ]
+ ],
+ "UMask": [
+  [
+   "umask",
+   "systemd"
+  ]
+ ],
+ "ConditionControlGroupController": [
+  [
+   "conditioncontrolgroupcontroller",
+   null
+  ]
+ ],
+ "ConditionOSRelease": [
+  [
+   "conditionosrelease",
+   null
+  ]
+ ],
+ "KeepAliveProbes": [
+  [
+   "keepaliveprobes",
+   "systemd"
+  ]
+ ],
+ "AcceptFileDescriptors": [
+  [
+   "acceptfiledescriptors",
+   null
+  ]
+ ],
+ "RestrictFileSystems": [
+  [
+   "restrictfilesystems",
+   null
+  ]
+ ],
+ "LUOSession": [
+  [
+   "luosession",
+   null
+  ]
+ ],
+ "RestrictRealtime": [
+  [
+   "restrictrealtime",
+   null
+  ]
+ ],
+ "ConditionPathIsSymbolicLink": [
+  [
+   "conditionpathissymboliclink",
+   null
+  ]
+ ],
+ "SyslogFacility": [
+  [
+   "syslogfacility",
+   "systemd"
+  ]
+ ],
+ "IPTTL": [
+  [
+   "ipttl",
+   "systemd"
+  ]
+ ],
+ "RootDirectory": [
+  [
+   "rootdirectory",
+   "systemd"
+  ]
+ ],
+ "AssertHost": [
+  [
+   "asserthost",
+   "systemd"
+  ]
+ ],
+ "ConditionACPower": [
+  [
+   "conditionacpower",
+   null
+  ]
+ ],
+ "IPTOS": [
+  [
+   "iptos",
+   "systemd"
+  ]
+ ],
+ "ConditionCapability": [
+  [
+   "conditioncapability",
+   null
+  ]
+ ],
+ "FailureActionExitStatus": [
+  [
+   "failureactionexitstatus",
+   null
+  ]
+ ],
+ "ConcurrencySoftMax": [
+  [
+   "concurrencysoftmax",
+   null
+  ]
+ ],
+ "SyslogLevel": [
+  [
+   "sysloglevel",
+   "systemd"
+  ]
+ ],
+ "StandardInput": [
+  [
+   "standardinput",
+   "systemd"
+  ]
+ ],
+ "RootImage": [
+  [
+   "rootimage",
+   "systemd"
+  ]
+ ],
+ "StateDirectory": [
+  [
+   "statedirectory",
+   null
+  ]
+ ],
+ "ProtectHostname": [
+  [
+   "protecthostname",
+   null
+  ]
+ ],
+ "StandardInputData": [
+  [
+   "standardinputdata",
+   null
+  ]
+ ],
+ "DirectoryNotEmpty": [
+  [
+   "directorynotempty",
+   null
+  ]
+ ],
+ "TTYVHangup": [
+  [
+   "ttyvhangup",
+   null
+  ]
+ ],
+ "FlushPending": [
+  [
+   "flushpending",
+   "systemd"
+  ]
+ ],
+ "KeepAliveTimeSec": [
+  [
+   "keepalivetimesec",
+   null
+  ]
+ ],
+ "UtmpIdentifier": [
+  [
+   "utmpidentifier",
+   null
+  ]
+ ],
+ "TTYVTDisallocate": [
+  [
+   "ttyvtdisallocate",
+   null
+  ]
+ ],
+ "UserNamespacePath": [
+  [
+   "usernamespacepath",
+   null
+  ]
+ ],
+ "ConditionHost": [
+  [
+   "conditionhost",
+   null
+  ]
+ ],
+ "RestrictAddressFamilies": [
+  [
+   "restrictaddressfamilies",
+   null
+  ]
+ ],
+ "NoExecPaths": [
+  [
+   "noexecpaths",
+   null
+  ]
+ ],
+ "NUMAPolicy": [
+  [
+   "numapolicy",
+   "systemd"
+  ]
+ ],
+ "PAMName": [
+  [
+   "pamname",
+   "systemd"
+  ]
+ ],
+ "ListenMessageQueue": [
+  [
+   "listenmessagequeue",
+   null
+  ]
+ ],
+ "KeyringMode": [
+  [
+   "keyringmode",
+   null
+  ]
+ ],
+ "SmackLabel": [
+  [
+   "smacklabel",
+   null
+  ]
+ ],
+ "LogLevelMax": [
+  [
+   "loglevelmax",
+   null
+  ]
+ ],
+ "TriggerLimitBurst": [
+  [
+   "triggerlimitburst",
+   null
+  ]
+ ],
+ "ConditionPathExistsGlob": [
+  [
+   "conditionpathexistsglob",
+   null
+  ]
+ ],
+ "RemainAfterElapse": [
+  [
+   "remainafterelapse",
+   null
+  ]
+ ],
+ "OnClockChange": [
+  [
+   "onclockchange",
+   null
+  ]
+ ],
+ "ConditionDirectoryNotEmpty": [
+  [
+   "conditiondirectorynotempty",
+   null
+  ]
+ ],
+ "RestartRandomizedDelaySec": [
+  [
+   "restartrandomizeddelaysec",
+   null
+  ]
+ ],
+ "TCPCongestion": [
+  [
+   "tcpcongestion",
+   "systemd"
+  ]
+ ],
+ "RestrictNamespaces": [
+  [
+   "restrictnamespaces",
+   null
+  ]
+ ],
+ "TriggerLimitIntervalSec": [
+  [
+   "triggerlimitintervalsec",
+   null
+  ]
+ ],
+ "XAttrAccept": [
+  [
+   "xattraccept",
+   null
+  ]
+ ],
+ "OnSuccessJobMode": [
+  [
+   "onsuccessjobmode",
+   null
+  ]
+ ],
+ "SourcePath": [
+  [
+   "sourcepath",
+   "systemd"
+  ]
+ ],
+ "SELinuxContextFromNet": [
+  [
+   "selinuxcontextfromnet",
+   null
+  ]
+ ],
+ "PropagatesReloadTo": [
+  [
+   "propagatesreloadto",
+   null
+  ],
+  [
+   "propagatereloadto",
+   null
+  ]
+ ],
+ "RebootArgument": [
+  [
+   "rebootargument",
+   null
+  ]
+ ],
+ "AssertCPUs": [
+  [
+   "assertcpus",
+   null
+  ]
+ ],
+ "AssertGroup": [
+  [
+   "assertgroup",
+   null
+  ]
+ ],
+ "BindPaths": [
+  [
+   "bindpaths",
+   null
+  ]
+ ],
+ "RefreshOnReload": [
+  [
+   "refreshonreload",
+   null
+  ]
+ ],
+ "ListenUSBFunction": [
+  [
+   "listenusbfunction",
+   null
+  ]
+ ],
+ "ConditionKernelVersion": [
+  [
+   "conditionkernelversion",
+   null
+  ]
+ ],
+ "SyslogIdentifier": [
+  [
+   "syslogidentifier",
+   null
+  ]
+ ],
+ "ConditionKernelModuleLoaded": [
+  [
+   "conditionkernelmoduleloaded",
+   null
+  ]
+ ],
+ "ReloadPropagatedFrom": [
+  [
+   "reloadpropagatedfrom",
+   null
+  ],
+  [
+   "propagatereloadfrom",
+   null
+  ]
+ ],
+ "RestartForceExitStatus": [
+  [
+   "restartforceexitstatus",
+   null
+  ]
+ ],
+ "PollLimitBurst": [
+  [
+   "polllimitburst",
+   null
+  ]
+ ],
+ "PropagatesStopTo": [
+  [
+   "propagatesstopto",
+   null
+  ]
+ ],
+ "ConditionFirstBoot": [
+  [
+   "conditionfirstboot",
+   null
+  ]
+ ],
+ "ConditionMemory": [
+  [
+   "conditionmemory",
+   null
+  ]
+ ],
+ "SysVStartPriority": [
+  [
+   "sysvstartpriority",
+   null
+  ]
+ ],
+ "MessageQueueMaxMessages": [
+  [
+   "messagequeuemaxmessages",
+   null
+  ]
+ ],
+ "Delegate": [
+  [
+   "delegate",
+   "systemd"
+  ]
+ ],
+ "ConditionFileIsExecutable": [
+  [
+   "conditionfileisexecutable",
+   null
+  ]
+ ],
+ "SmackLabelIPIn": [
+  [
+   "smacklabelipin",
+   null
+  ]
+ ],
+ "MemoryDenyWriteExecute": [
+  [
+   "memorydenywriteexecute",
+   null
+  ]
+ ],
+ "Transparent": [
+  [
+   "transparent",
+   "systemd"
+  ]
+ ],
+ "CPUQuota": [
+  [
+   "cpuquota",
+   null
+  ]
+ ],
+ "NonBlocking": [
+  [
+   "nonblocking",
+   "systemd"
+  ]
+ ],
+ "AssertFileIsExecutable": [
+  [
+   "assertfileisexecutable",
+   null
+  ]
+ ],
+ "AssertPathIsMountPoint": [
+  [
+   "assertpathismountpoint",
+   null
+  ]
+ ],
+ "ExecStopPost": [
+  [
+   "execstoppost",
+   null
+  ]
+ ],
+ "OnFailureIsolate": [
+  [
+   "onfailureisolate",
+   null
+  ]
+ ],
+ "PollLimitIntervalSec": [
+  [
+   "polllimitintervalsec",
+   null
+  ]
+ ],
+ "PipeSize": [
+  [
+   "pipesize",
+   "systemd"
+  ]
+ ],
+ "OnFailureJobMode": [
+  [
+   "onfailurejobmode",
+   null
+  ]
+ ],
+ "OnTimezoneChange": [
+  [
+   "ontimezonechange",
+   null
+  ]
+ ],
+ "AssertFirstBoot": [
+  [
+   "assertfirstboot",
+   null
+  ]
+ ],
+ "SocketProtocol": [
+  [
+   "socketprotocol",
+   null
+  ]
+ ],
+ "AssertKernelModuleLoaded": [
+  [
+   "assertkernelmoduleloaded",
+   null
+  ]
+ ],
+ "ConditionVirtualization": [
+  [
+   "conditionvirtualization",
+   null
+  ]
+ ],
+ "CPUWeight": [
+  [
+   "cpuweight",
+   null
+  ],
+  [
+   "cpushares",
+   null
+  ]
+ ],
+ "ConditionKernelCommandLine": [
+  [
+   "conditionkernelcommandline",
+   null
+  ]
+ ],
+ "TasksMax": [
+  [
+   "tasksmax",
+   null
+  ]
+ ],
+ "AccuracySec": [
+  [
+   "accuracysec",
+   null
+  ]
+ ],
+ "PassFileDescriptorsToExec": [
+  [
+   "passfiledescriptorstoexec",
+   null
+  ]
+ ],
+ "RestartPreventExitStatus": [
+  [
+   "restartpreventexitstatus",
+   null
+  ]
+ ],
+ "ListenDatagram": [
+  [
+   "listendatagram",
+   null
+  ]
+ ],
+ "ReadWriteOnly": [
+  [
+   "readwriteonly",
+   null
+  ]
+ ],
+ "SuccessActionExitStatus": [
+  [
+   "successactionexitstatus",
+   null
+  ]
+ ],
+ "ConditionPathIsMountPoint": [
+  [
+   "conditionpathismountpoint",
+   null
+  ]
+ ],
+ "ReadWritePaths": [
+  [
+   "readwritepaths",
+   null
+  ]
+ ],
+ "RequiresOverridable": [
+  [
+   "requiresoverridable",
+   null
+  ]
+ ],
+ "OpenFile": [
+  [
+   "openfile",
+   "systemd"
+  ]
+ ],
+ "Backlog": [
+  [
+   "backlog",
+   "systemd"
+  ]
+ ],
+ "BindTo": [
+  [
+   "bindsto",
+   "systemd"
+  ],
+  [
+   "bindto",
+   "systemd"
+  ]
+ ],
+ "AssertMemory": [
+  [
+   "assertmemory",
+   null
+  ]
+ ],
+ "AssertKernelCommandLine": [
+  [
+   "assertkernelcommandline",
+   null
+  ]
+ ],
+ "WatchdogSec": [
+  [
+   "watchdogsec",
+   null
+  ]
+ ],
+ "XAttrEntryPoint": [
+  [
+   "xattrentrypoint",
+   null
+  ]
+ ],
+ "ExecStopPre": [
+  [
+   "execstoppre",
+   null
+  ]
+ ],
+ "ConditionPathIsDirectory": [
+  [
+   "conditionpathisdirectory",
+   null
+  ]
+ ],
+ "ProtectProc": [
+  [
+   "protectproc",
+   null
+  ]
+ ],
+ "RuntimeRandomizedExtraSec": [
+  [
+   "runtimerandomizedextrasec",
+   null
+  ]
+ ],
+ "ConditionFileNotEmpty": [
+  [
+   "conditionfilenotempty",
+   null
+  ]
+ ],
+ "FileDescriptorName": [
+  [
+   "filedescriptorname",
+   null
+  ]
+ ],
+ "IPAddressDeny": [
+  [
+   "ipaddressdeny",
+   null
+  ]
+ ],
+ "PassPIDFD": [
+  [
+   "passpidfd",
+   null
+  ]
+ ],
+ "AssertVirtualization": [
+  [
+   "assertvirtualization",
+   null
+  ]
+ ],
+ "USBFunctionDescriptors": [
+  [
+   "usbfunctiondescriptors",
+   null
+  ]
+ ],
+ "AssertPathExistsGlob": [
+  [
+   "assertpathexistsglob",
+   null
+  ]
+ ],
+ "AssertKernelVersion": [
+  [
+   "assertkernelversion",
+   null
+  ]
+ ],
+ "RequisiteOverridable": [
+  [
+   "requisiteoverridable",
+   null
+  ]
+ ],
+ "ConditionUser": [
+  [
+   "conditionuser",
+   null
+  ]
+ ],
+ "OOMPolicy": [
+  [
+   "oompolicy",
+   null
+  ]
+ ],
+ "XAttrListen": [
+  [
+   "xattrlisten",
+   null
+  ]
+ ],
+ "SuccessExitStatus": [
+  [
+   "successexitstatus",
+   null
+  ]
+ ],
+ "Where": [
+  [
+   "where",
+   "systemd"
+  ]
+ ],
+ "ConditionGroup": [
+  [
+   "conditiongroup",
+   null
+  ]
+ ],
+ "AssertFileNotEmpty": [
+  [
+   "assertfilenotempty",
+   null
+  ]
+ ],
+ "AssertUser": [
+  [
+   "assertuser",
+   null
+  ]
+ ],
+ "DefaultInstance": [
+  [
+   "defaultinstance",
+   "systemd"
+  ]
+ ],
+ "ConditionArchitecture": [
+  [
+   "conditionarchitecture",
+   null
+  ]
+ ],
+ "MessageQueueMessageSize": [
+  [
+   "messagequeuemessagesize",
+   null
+  ]
+ ],
+ "Also": [
+  [
+   "also",
+   "systemd"
+  ]
+ ],
+ "ListenFIFO": [
+  [
+   "listenfifo",
+   null
+  ]
+ ],
+ "LockPersonality": [
+  [
+   "lockpersonality",
+   null
+  ]
+ ],
+ "DefaultDependencies": [
+  [
+   "defaultdependencies",
+   null
+  ]
+ ],
+ "PassSecurity": [
+  [
+   "passsecurity",
+   null
+  ]
+ ],
+ "TimeoutStartFailureMode": [
+  [
+   "timeoutstartfailuremode",
+   null
+  ]
+ ],
+ "SurviveFinalKillSignal": [
+  [
+   "survivefinalkillsignal",
+   null
+  ]
+ ],
+ "AssertEnvironment": [
+  [
+   "assertenvironment",
+   null
+  ]
+ ],
+ "PartOf": [
+  [
+   "partof",
+   "systemd"
+  ]
+ ],
+ "RemoveOnStop": [
+  [
+   "removeonstop",
+   null
+  ]
+ ],
+ "Persistent": [
+  [
+   "persistent",
+   "systemd"
+  ]
+ ],
+ "AssertArchitecture": [
+  [
+   "assertarchitecture",
+   null
+  ]
+ ],
+ "SloppyOptions": [
+  [
+   "sloppyoptions",
+   null
+  ]
+ ],
+ "AssertDirectoryNotEmpty": [
+  [
+   "assertdirectorynotempty",
+   null
+  ]
+ ],
+ "Writable": [
+  [
+   "writable",
+   "systemd"
+  ]
+ ],
+ "AssertPathExists": [
+  [
+   "assertpathexists",
+   null
+  ]
+ ],
+ "StopPropagatedFrom": [
+  [
+   "stoppropagatedfrom",
+   null
+  ]
+ ],
+ "ConditionEnvironment": [
+  [
+   "conditionenvironment",
+   null
+  ]
+ ],
+ "What": [
+  [
+   "what",
+   "systemd"
+  ]
+ ],
+ "AllowIsolate": [
+  [
+   "allowisolate",
+   null
+  ]
+ ],
+ "ConditionCPUs": [
+  [
+   "conditioncpus",
+   null
+  ]
+ ],
+ "AssertPathIsDirectory": [
+  [
+   "assertpathisdirectory",
+   null
+  ]
+ ],
+ "USBFunctionStrings": [
+  [
+   "usbfunctionstrings",
+   null
+  ]
+ ],
+ "TimeoutStopFailureMode": [
+  [
+   "timeoutstopfailuremode",
+   null
+  ]
+ ],
+ "OnActiveSec": [
+  [
+   "onactivesec",
+   null
+  ]
+ ],
+ "CoredumpReceive": [
+  [
+   "coredumpreceive",
+   null
+  ]
+ ],
+ "RootDirectoryStartOnly": [
+  [
+   "rootdirectorystartonly",
+   null
+  ]
+ ],
+ "IOPressureWatch": [
+  [
+   "iopressurewatch",
+   null
+  ]
+ ],
+ "DirectoryMode": [
+  [
+   "directorymode",
+   "systemd"
+  ]
+ ],
+ "ExtensionDirectories": [
+  [
+   "extensiondirectories",
+   null
+  ]
+ ],
+ "CacheDirectoryMode": [
+  [
+   "cachedirectorymode",
+   null
+  ]
+ ],
+ "IgnoreOnIsolate": [
+  [
+   "ignoreonisolate",
+   null
+  ]
+ ],
+ "FileDescriptorStoreMax": [
+  [
+   "filedescriptorstoremax",
+   null
+  ]
+ ],
+ "Requisite": [
+  [
+   "requisite",
+   "systemd"
+  ]
+ ],
+ "ReusePort": [
+  [
+   "reuseport",
+   "systemd"
+  ],
+  [
+   "reuseport",
+   "socket"
+  ]
+ ],
+ "SendBuffer": [
+  [
+   "sendbuffer",
+   "systemd"
+  ],
+  [
+   "sendbuffer",
+   "socket"
+  ]
+ ],
+ "RefuseManualStart": [
+  [
+   "refusemanualstart",
+   null
+  ]
+ ],
+ "TimeoutAbortSec": [
+  [
+   "timeoutabortsec",
+   null
+  ]
+ ],
+ "ReloadSignal": [
+  [
+   "reloadsignal",
+   null
+  ]
+ ],
+ "OnUnitActiveSec": [
+  [
+   "onunitactivesec",
+   null
+  ]
+ ],
+ "Mark": [
+  [
+   "mark",
+   "systemd"
+  ]
+ ],
+ "UpheldBy": [
+  [
+   "upheldby",
+   null
+  ]
+ ],
+ "CacheDirectoryQuota": [
+  [
+   "cachedirectoryquota",
+   null
+  ]
+ ],
+ "BindNetworkInterface": [
+  [
+   "bindnetworkinterface",
+   null
+  ]
+ ],
+ "MountAPIVFS": [
+  [
+   "mountapivfs",
+   null
+  ],
+  [
+   "mountapivps",
+   null
+  ]
+ ],
+ "IOPressureThresholdSec": [
+  [
+   "iopressurethresholdsec",
+   null
+  ]
+ ],
+ "Priority": [
+  [
+   "priority",
+   "systemd"
+  ],
+  [
+   "priority",
+   "socket"
+  ]
+ ],
+ "LazyUnmount": [
+  [
+   "lazyunmount",
+   "systemd"
+  ]
+ ],
+ "DeferAcceptSec": [
+  [
+   "deferacceptsec",
+   null
+  ]
+ ],
+ "FreeBind": [
+  [
+   "freebind",
+   "systemd"
+  ],
+  [
+   "freebind",
+   "socket"
+  ]
+ ],
+ "RootHashSignature": [
+  [
+   "roothashsignature",
+   null
+  ]
+ ],
+ "SystemCallFilter": [
+  [
+   "systemcallfilter",
+   null
+  ]
+ ],
+ "MaxConnectionsPerSource": [
+  [
+   "maxconnectionspersource",
+   null
+  ]
+ ],
+ "ExtensionImagePolicy": [
+  [
+   "extensionimagepolicy",
+   null
+  ]
+ ],
+ "ExecSearchPath": [
+  [
+   "execsearchpath",
+   null
+  ]
+ ],
+ "BindToDevice": [
+  [
+   "bindtodevice",
+   "systemd"
+  ],
+  [
+   "bindtodevice",
+   "socket"
+  ]
+ ],
+ "RandomizedOffsetSec": [
+  [
+   "randomizedoffsetsec",
+   null
+  ]
+ ],
+ "ExtensionImages": [
+  [
+   "extensionimages",
+   null
+  ]
+ ],
+ "BindIPv6Only": [
+  [
+   "bindipv6only",
+   null
+  ]
+ ],
+ "SocketMode": [
+  [
+   "socketmode",
+   "systemd"
+  ],
+  [
+   "socketmode",
+   "socket"
+  ]
+ ],
+ "IOWeight": [
+  [
+   "ioweight",
+   null
+  ]
+ ],
+ "BPFDelegateMaps": [
+  [
+   "bpfdelegatemaps",
+   null
+  ]
+ ],
+ "NFTSet": [
+  [
+   "nftset",
+   null
+  ]
+ ],
+ "LoadCredentialEncrypted": [
+  [
+   "loadcredentialencrypted",
+   null
+  ]
+ ],
+ "LogsDirectoryAccounting": [
+  [
+   "logsdirectoryaccounting",
+   null
+  ]
+ ],
+ "StartLimitBurst": [
+  [
+   "startlimitburst",
+   null
+  ]
+ ],
+ "ManagedOOMMemoryPressureDurationSec": [
+  [
+   "managedoommemorypressuredurationsec",
+   null
+  ]
+ ],
+ "AmbientCapabilities": [
+  [
+   "ambientcapabilities",
+   null
+  ]
+ ],
+ "JobTimeoutSec": [
+  [
+   "jobtimeoutsec",
+   null
+  ]
+ ],
+ "IOUringFilter": [
+  [
+   "iouringfilter",
+   null
+  ]
+ ],
+ "MemoryPressureWatch": [
+  [
+   "memorypressurewatch",
+   null
+  ]
+ ],
+ "OOMScoreAdjust": [
+  [
+   "oomscoreadjust",
+   null
+  ]
+ ],
+ "AllowedMemoryNodes": [
+  [
+   "allowedmemorynodes",
+   null
+  ]
+ ],
+ "CacheDirectoryAccounting": [
+  [
+   "cachedirectoryaccounting",
+   null
+  ]
+ ],
+ "NotifyAccess": [
+  [
+   "notifyaccess",
+   null
+  ]
+ ],
+ "IPIngressFilterPath": [
+  [
+   "ipingressfilterpath",
+   null
+  ]
+ ],
+ "ExitType": [
+  [
+   "exittype",
+   "systemd"
+  ]
+ ],
+ "TimeoutIdleSec": [
+  [
+   "timeoutidlesec",
+   null
+  ]
+ ],
+ "StartLimitAction": [
+  [
+   "startlimitaction",
+   null
+  ]
+ ],
+ "CPUPressureThresholdSec": [
+  [
+   "cpupressurethresholdsec",
+   null
+  ]
+ ],
+ "MountImages": [
+  [
+   "mountimages",
+   "systemd"
+  ]
+ ],
+ "WakeSystem": [
+  [
+   "wakesystem",
+   null
+  ]
+ ],
+ "CPUSetPartition": [
+  [
+   "cpusetpartition",
+   null
+  ]
+ ],
+ "JobRunningTimeoutSec": [
+  [
+   "jobrunningtimeoutsec",
+   null
+  ]
+ ],
+ "IPEgressFilterPath": [
+  [
+   "ipegressfilterpath",
+   null
+  ]
+ ],
+ "WantsMountsFor": [
+  [
+   "wantsmountsfor",
+   null
+  ]
+ ],
+ "OnUnitInactiveSec": [
+  [
+   "onunitinactivesec",
+   null
+  ]
+ ],
+ "LogsDirectoryMode": [
+  [
+   "logsdirectorymode",
+   null
+  ]
+ ],
+ "BindLogSockets": [
+  [
+   "bindlogsockets",
+   null
+  ]
+ ],
+ "RootEphemeral": [
+  [
+   "rootephemeral",
+   null
+  ]
+ ],
+ "SuccessAction": [
+  [
+   "successaction",
+   "systemd"
+  ]
+ ],
+ "PathExistsGlob": [
+  [
+   "pathexistsglob",
+   null
+  ]
+ ],
+ "DelegateNamespaces": [
+  [
+   "delegatenamespaces",
+   null
+  ]
+ ],
+ "ConfigurationDirectoryMode": [
+  [
+   "configurationdirectorymode",
+   null
+  ]
+ ],
+ "RestartMode": [
+  [
+   "restartmode",
+   "systemd"
+  ]
+ ],
+ "MemoryPressureThresholdSec": [
+  [
+   "memorypressurethresholdsec",
+   null
+  ]
+ ],
+ "CPUPressureWatch": [
+  [
+   "cpupressurewatch",
+   null
+  ]
+ ],
+ "ManagedOOMMemoryPressure": [
+  [
+   "managedoommemorypressure",
+   null
+  ]
+ ],
+ "LogsDirectoryQuota": [
+  [
+   "logsdirectoryquota",
+   null
+  ]
+ ],
+ "GuessMainPID": [
+  [
+   "guessmainpid",
+   null
+  ]
+ ],
+ "BPFDelegateAttachments": [
+  [
+   "bpfdelegateattachments",
+   null
+  ]
+ ],
+ "SocketUser": [
+  [
+   "socketuser",
+   "systemd"
+  ],
+  [
+   "socketuser",
+   "socket"
+  ]
+ ],
+ "MaxConnections": [
+  [
+   "maxconnections",
+   "systemd"
+  ],
+  [
+   "maxconnections",
+   "socket"
+  ]
+ ],
+ "BPFProgram": [
+  [
+   "bpfprogram",
+   "systemd"
+  ]
+ ],
+ "BPFDelegateCommands": [
+  [
+   "bpfdelegatecommands",
+   null
+  ]
+ ],
+ "PassPacketInfo": [
+  [
+   "passpacketinfo",
+   null
+  ]
+ ],
+ "OnStartupSec": [
+  [
+   "onstartupsec",
+   null
+  ]
+ ],
+ "Broadcast": [
+  [
+   "broadcast",
+   "systemd"
+  ],
+  [
+   "broadcast",
+   "socket"
+  ]
+ ],
+ "ForceUnmount": [
+  [
+   "forceunmount",
+   "systemd"
+  ]
+ ],
+ "BusName": [
+  [
+   "busname",
+   "systemd"
+  ]
+ ],
+ "PathChanged": [
+  [
+   "pathchanged",
+   null
+  ]
+ ],
+ "RequiresMountsFor": [
+  [
+   "requiresmountsfor",
+   null
+  ]
+ ],
+ "StopWhenUnneeded": [
+  [
+   "stopwhenunneeded",
+   null
+  ]
+ ],
+ "RandomizedDelaySec": [
+  [
+   "randomizeddelaysec",
+   null
+  ]
+ ],
+ "RefuseManualStop": [
+  [
+   "refusemanualstop",
+   null
+  ]
+ ],
+ "ReceiveBuffer": [
+  [
+   "receivebuffer",
+   "systemd"
+  ],
+  [
+   "receivebuffer",
+   "socket"
+  ]
+ ],
+ "MemoryZSwapMax": [
+  [
+   "memoryzswapmax",
+   null
+  ]
+ ],
+ "ExecReloadPost": [
+  [
+   "execreloadpost",
+   null
+  ]
+ ],
+ "FixedRandomDelay": [
+  [
+   "fixedrandomdelay",
+   null
+  ]
+ ],
+ "ExecCondition": [
+  [
+   "execcondition",
+   null
+  ]
+ ],
+ "RootHash": [
+  [
+   "roothash",
+   "systemd"
+  ]
+ ],
+ "DeferTrigger": [
+  [
+   "defertrigger",
+   "systemd"
+  ]
+ ],
+ "NoDelay": [
+  [
+   "nodelay",
+   "systemd"
+  ],
+  [
+   "nodelay",
+   "socket"
+  ]
+ ],
+ "RestartSteps": [
+  [
+   "restartsteps",
+   null
+  ]
+ ],
+ "BPFDelegatePrograms": [
+  [
+   "bpfdelegateprograms",
+   null
+  ]
+ ],
+ "DisableControllers": [
+  [
+   "disablecontrollers",
+   null
+  ]
+ ],
+ "PermissionsStartOnly": [
+  [
+   "permissionsstartonly",
+   null
+  ]
+ ],
+ "CapabilityBoundingSet": [
+  [
+   "capabilityboundingset",
+   null
+  ]
+ ],
+ "ProtectKernelTunables": [
+  [
+   "protectkerneltunables",
+   null
+  ]
+ ],
+ "RestrictNetworkInterfaces": [
+  [
+   "restrictnetworkinterfaces",
+   null
+  ]
+ ],
+ "CollectMode": [
+  [
+   "collectmode",
+   null
+  ]
+ ],
+ "PathModified": [
+  [
+   "pathmodified",
+   null
+  ]
+ ],
+ "MakeDirectory": [
+  [
+   "makedirectory",
+   "systemd"
+  ]
+ ],
+ "RestartMaxDelaySec": [
+  [
+   "restartmaxdelaysec",
+   null
+  ]
+ ],
+ "Upholds": [
+  [
+   "upholds",
+   "systemd"
+  ]
+ ],
+ "PassCredentials": [
+  [
+   "passcredentials",
+   null
+  ]
+ ],
+ "JobTimeoutAction": [
+  [
+   "jobtimeoutaction",
+   null
+  ]
+ ],
+ "RuntimeMaxSec": [
+  [
+   "runtimemaxsec",
+   null
+  ]
+ ],
+ "MemoryZSwapWriteback": [
+  [
+   "memoryzswapwriteback",
+   null
+  ]
+ ],
+ "MountImagePolicy": [
+  [
+   "mountimagepolicy",
+   null
+  ]
+ ],
+ "ManagedOOMMemoryPressureLimit": [
+  [
+   "managedoommemorypressurelimit",
+   null
+  ]
+ ],
+ "DelegateSubgroup": [
+  [
+   "delegatesubgroup",
+   null
+  ]
+ ],
+ "StartLimitIntervalSec": [
+  [
+   "startlimitintervalsec",
+   null
+  ],
+  [
+   "startlimitinterval",
+   null
+  ]
+ ],
+ "SocketGroup": [
+  [
+   "socketgroup",
+   "systemd"
+  ],
+  [
+   "socketgroup",
+   "socket"
+  ]
+ ],
+ "StartupAllowedCPUs": [
+  [
+   "startupallowedcpus",
+   null
+  ]
+ ],
+ "RootMStack": [
+  [
+   "rootmstack",
+   null
+  ]
+ ],
+ "StartupIOWeight": [
+  [
+   "startupioweight",
+   null
+  ]
+ ],
+ "SocketBindAllow": [
+  [
+   "socketbindallow",
+   null
+  ]
+ ],
+ "StartupAllowedMemoryNodes": [
+  [
+   "startupallowedmemorynodes",
+   null
+  ]
+ ],
+ "RuntimeDirectoryPreserve": [
+  [
+   "runtimedirectorypreserve",
+   null
+  ]
+ ],
+ "StateDirectoryQuota": [
+  [
+   "statedirectoryquota",
+   null
+  ]
+ ],
+ "RootVerity": [
+  [
+   "rootverity",
+   null
+  ]
+ ],
+ "RuntimeDirectoryMode": [
+  [
+   "runtimedirectorymode",
+   null
+  ]
+ ],
+ "StateDirectoryMode": [
+  [
+   "statedirectorymode",
+   null
+  ]
+ ],
+ "CPUQuotaPeriodSec": [
+  [
+   "cpuquotaperiodsec",
+   null
+  ]
+ ],
+ "RootImageOptions": [
+  [
+   "rootimageoptions",
+   null
+  ]
+ ],
+ "SocketBindDeny": [
+  [
+   "socketbinddeny",
+   null
+  ]
+ ],
+ "StartupCPUWeight": [
+  [
+   "startupcpuweight",
+   null
+  ]
+ ],
+ "RootImagePolicy": [
+  [
+   "rootimagepolicy",
+   null
+  ]
+ ],
+ "TimeoutCleanSec": [
+  [
+   "timeoutcleansec",
+   null
+  ]
+ ],
+ "SetCredential": [
+  [
+   "setcredential",
+   "systemd"
+  ]
+ ],
+ "StartupMemoryMax": [
+  [
+   "startupmemorymax",
+   null
+  ]
+ ],
+ "SetCredentialEncrypted": [
+  [
+   "setcredentialencrypted",
+   null
+  ]
+ ],
+ "StateDirectoryAccounting": [
+  [
+   "statedirectoryaccounting",
+   null
+  ]
+ ],
+ "StartupMemoryZSwapMax": [
+  [
+   "startupmemoryzswapmax",
+   null
+  ]
+ ],
+ "StartupMemoryHigh": [
+  [
+   "startupmemoryhigh",
+   null
+  ]
+ ],
+ "StartupMemorySwapMax": [
+  [
+   "startupmemoryswapmax",
+   null
+  ]
+ ],
+ "StartupMemoryLow": [
+  [
+   "startupmemorylow",
+   null
+  ]
+ ]
+}

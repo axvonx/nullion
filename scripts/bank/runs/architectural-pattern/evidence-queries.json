@@ -1,0 +1,646 @@
+{
+ "Half-Sync/Half-Async": [
+  [
+   "half-sync/half-async",
+   null
+  ],
+  [
+   "half-sync half-async",
+   null
+  ]
+ ],
+ "Event-driven architecture": [
+  [
+   "event-driven architecture",
+   null
+  ],
+  [
+   "event driven architecture",
+   null
+  ],
+  [
+   "eda",
+   "event"
+  ]
+ ],
+ "Onion architecture": [
+  [
+   "onion architecture",
+   null
+  ]
+ ],
+ "Model-view-update": [
+  [
+   "model-view-update",
+   null
+  ],
+  [
+   "mvu",
+   "elm"
+  ]
+ ],
+ "Passive view": [
+  [
+   "passive view",
+   null
+  ]
+ ],
+ "Pipe and filter": [
+  [
+   "pipe and filter",
+   null
+  ],
+  [
+   "pipes and filters",
+   null
+  ]
+ ],
+ "Tuple space": [
+  [
+   "tuple space",
+   null
+  ],
+  [
+   "tuple spaces",
+   null
+  ]
+ ],
+ "Presentation-abstraction-control": [
+  [
+   "presentation-abstraction-control",
+   null
+  ]
+ ],
+ "Lambda architecture": [
+  [
+   "lambda architecture",
+   null
+  ]
+ ],
+ "Sidecar pattern": [
+  [
+   "sidecar pattern",
+   null
+  ],
+  [
+   "sidecar",
+   "container"
+  ]
+ ],
+ "Presentation-Domain-Data Layering": [
+  [
+   "presentation domain data layering",
+   null
+  ]
+ ],
+ "Hierarchical model-view-controller": [
+  [
+   "hierarchical model-view-controller",
+   null
+  ],
+  [
+   "hmvc",
+   "controller"
+  ]
+ ],
+ "Broker topology": [
+  [
+   "broker topology",
+   null
+  ]
+ ],
+ "Vertical slice architecture": [
+  [
+   "vertical slice architecture",
+   null
+  ]
+ ],
+ "Shared-nothing architecture": [
+  [
+   "shared-nothing architecture",
+   null
+  ],
+  [
+   "shared nothing",
+   "architecture"
+  ]
+ ],
+ "Model-View-Intent": [
+  [
+   "model-view-intent",
+   null
+  ],
+  [
+   "mvi",
+   "intent"
+  ]
+ ],
+ "Cell-based architecture": [
+  [
+   "cell-based architecture",
+   null
+  ]
+ ],
+ "Model–view–presenter": [
+  [
+   "model-view-presenter",
+   null
+  ],
+  [
+   "mvp",
+   "presenter"
+  ]
+ ],
+ "Anti-corruption layer": [
+  [
+   "anti-corruption layer",
+   null
+  ],
+  [
+   "anticorruption layer",
+   null
+  ]
+ ],
+ "Peer-to-peer": [
+  [
+   "peer-to-peer",
+   null
+  ],
+  [
+   "p2p",
+   "network"
+  ]
+ ],
+ "Model–view–viewmodel": [
+  [
+   "model-view-viewmodel",
+   null
+  ],
+  [
+   "mvvm",
+   null
+  ]
+ ],
+ "Batch sequential": [
+  [
+   "batch sequential",
+   null
+  ]
+ ],
+ "Self-contained system": [
+  [
+   "self-contained system",
+   null
+  ],
+  [
+   "self-contained systems",
+   null
+  ]
+ ],
+ "Modular monolith": [
+  [
+   "modular monolith",
+   null
+  ]
+ ],
+ "CQRS": [
+  [
+   "cqrs",
+   null
+  ],
+  [
+   "command query responsibility segregation",
+   null
+  ]
+ ],
+ "Entity component system": [
+  [
+   "entity component system",
+   null
+  ],
+  [
+   "entity-component-system",
+   null
+  ],
+  [
+   "ecs",
+   "entity"
+  ]
+ ],
+ "Event sourcing": [
+  [
+   "event sourcing",
+   null
+  ]
+ ],
+ "Master-worker": [
+  [
+   "master-worker",
+   null
+  ],
+  [
+   "master-slave",
+   null
+  ],
+  [
+   "master worker",
+   "tasks"
+  ]
+ ],
+ "Flux": [
+  [
+   "flux architecture",
+   null
+  ],
+  [
+   "flux",
+   "redux"
+  ],
+  [
+   "flux",
+   "react"
+  ]
+ ],
+ "Staged event-driven architecture": [
+  [
+   "staged event-driven architecture",
+   null
+  ],
+  [
+   "seda",
+   "stage"
+  ]
+ ],
+ "Publish–subscribe": [
+  [
+   "publish-subscribe",
+   null
+  ],
+  [
+   "pub/sub",
+   null
+  ],
+  [
+   "pubsub",
+   null
+  ]
+ ],
+ "Microservices": [
+  [
+   "microservices",
+   null
+  ],
+  [
+   "microservice architecture",
+   null
+  ],
+  [
+   "microservices architecture",
+   null
+  ]
+ ],
+ "Clean architecture": [
+  [
+   "clean architecture",
+   null
+  ]
+ ],
+ "Forwarder-receiver": [
+  [
+   "forwarder-receiver",
+   null
+  ]
+ ],
+ "Proactor": [
+  [
+   "proactor pattern",
+   null
+  ],
+  [
+   "proactor",
+   "asynchronous"
+  ]
+ ],
+ "REST": [
+  [
+   "rest",
+   "api"
+  ],
+  [
+   "representational state transfer",
+   null
+  ],
+  [
+   "restful",
+   "architecture"
+  ]
+ ],
+ "Leader-follower": [
+  [
+   "leader-follower",
+   null
+  ],
+  [
+   "leader follower",
+   "replication"
+  ]
+ ],
+ "Micro frontend": [
+  [
+   "micro frontend",
+   null
+  ],
+  [
+   "micro frontends",
+   null
+  ],
+  [
+   "micro-frontends",
+   null
+  ]
+ ],
+ "Monolith": [
+  [
+   "monolithic architecture",
+   null
+  ],
+  [
+   "monolith",
+   "microservices"
+  ],
+  [
+   "monolithic",
+   "microservices"
+  ]
+ ],
+ "Model–view–adapter": [
+  [
+   "model-view-adapter",
+   null
+  ]
+ ],
+ "Layered architecture": [
+  [
+   "layered architecture",
+   null
+  ],
+  [
+   "n-tier architecture",
+   null
+  ],
+  [
+   "three-tier architecture",
+   null
+  ]
+ ],
+ "Serverless computing": [
+  [
+   "serverless computing",
+   null
+  ],
+  [
+   "serverless architecture",
+   null
+  ],
+  [
+   "serverless",
+   "lambda"
+  ]
+ ],
+ "Client-dispatcher-server": [
+  [
+   "client-dispatcher-server",
+   null
+  ]
+ ],
+ "Reactor pattern": [
+  [
+   "reactor pattern",
+   null
+  ]
+ ],
+ "Service-based architecture": [
+  [
+   "service-based architecture",
+   null
+  ]
+ ],
+ "Supervisor tree": [
+  [
+   "supervisor tree",
+   null
+  ],
+  [
+   "supervision tree",
+   null
+  ]
+ ],
+ "Event-carried state transfer": [
+  [
+   "event-carried state transfer",
+   null
+  ]
+ ],
+ "Blackboard": [
+  [
+   "blackboard architecture",
+   null
+  ],
+  [
+   "blackboard system",
+   null
+  ],
+  [
+   "blackboard pattern",
+   null
+  ]
+ ],
+ "Shared-disk architecture": [
+  [
+   "shared-disk architecture",
+   null
+  ],
+  [
+   "shared disk",
+   "database"
+  ]
+ ],
+ "Service-oriented architecture": [
+  [
+   "service-oriented architecture",
+   null
+  ],
+  [
+   "soa",
+   "service"
+  ]
+ ],
+ "Microkernel architecture": [
+  [
+   "microkernel architecture",
+   null
+  ],
+  [
+   "plug-in architecture",
+   null
+  ],
+  [
+   "plugin architecture",
+   null
+  ]
+ ],
+ "Client-server": [
+  [
+   "client-server",
+   null
+  ],
+  [
+   "client server architecture",
+   null
+  ]
+ ],
+ "Hexagonal architecture": [
+  [
+   "hexagonal architecture",
+   null
+  ],
+  [
+   "ports and adapters",
+   null
+  ],
+  [
+   "ports & adapters",
+   null
+  ]
+ ],
+ "LCHH architecture": [
+  [
+   "lchh architecture",
+   null
+  ],
+  [
+   "lchh",
+   "lakehouse"
+  ]
+ ],
+ "Entity–control–boundary": [
+  [
+   "entity-control-boundary",
+   null
+  ],
+  [
+   "ecb",
+   "boundary"
+  ]
+ ],
+ "Actor model": [
+  [
+   "actor model",
+   null
+  ]
+ ],
+ "Message bus": [
+  [
+   "message bus",
+   null
+  ],
+  [
+   "service bus",
+   "message"
+  ]
+ ],
+ "Space-based architecture": [
+  [
+   "space-based architecture",
+   null
+  ]
+ ],
+ "Kappa architecture": [
+  [
+   "kappa architecture",
+   null
+  ]
+ ],
+ "MVC": [
+  [
+   "mvc",
+   "controller"
+  ],
+  [
+   "model-view-controller",
+   null
+  ],
+  [
+   "model view controller",
+   null
+  ]
+ ],
+ "Erlang process model": [
+  [
+   "erlang process model",
+   null
+  ]
+ ],
+ "Document-view architecture": [
+  [
+   "document-view architecture",
+   null
+  ],
+  [
+   "document/view architecture",
+   null
+  ]
+ ],
+ "Reflection architecture": [
+  [
+   "reflection architecture",
+   null
+  ]
+ ],
+ "Implicit invocation": [
+  [
+   "implicit invocation",
+   null
+  ]
+ ],
+ "Scatter-gather": [
+  [
+   "scatter-gather",
+   null
+  ],
+  [
+   "scatter gather",
+   "requests"
+  ]
+ ],
+ "Data mesh": [
+  [
+   "data mesh",
+   null
+  ]
+ ],
+ "Two-tier architecture": [
+  [
+   "two-tier architecture",
+   null
+  ],
+  [
+   "two tier architecture",
+   null
+  ],
+  [
+   "2-tier architecture",
+   null
+  ]
+ ],
+ "Enterprise service bus": [
+  [
+   "enterprise service bus",
+   null
+  ],
+  [
+   "esb",
+   "integration"
+  ]
+ ]
+}

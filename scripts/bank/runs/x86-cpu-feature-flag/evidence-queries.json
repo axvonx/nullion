@@ -1,0 +1,862 @@
+{
+ "SMEP": [
+  [
+   "smep",
+   null
+  ],
+  [
+   "supervisor mode execution prevention",
+   null
+  ]
+ ],
+ "SERIALIZE": [
+  [
+   "serialize",
+   "cpuid"
+  ],
+  [
+   "serialize",
+   "x86"
+  ],
+  [
+   "serialize instruction",
+   null
+  ]
+ ],
+ "BMI1": [
+  [
+   "bmi1",
+   null
+  ]
+ ],
+ "PKU": [
+  [
+   "pku",
+   "protection"
+  ],
+  [
+   "protection keys",
+   "memory"
+  ],
+  [
+   "pku",
+   "intel"
+  ]
+ ],
+ "SSE3": [
+  [
+   "sse3",
+   null
+  ],
+  [
+   "prescott new instructions",
+   null
+  ]
+ ],
+ "Extended MMX": [
+  [
+   "extended mmx",
+   null
+  ],
+  [
+   "emmx",
+   null
+  ],
+  [
+   "mmxext",
+   null
+  ]
+ ],
+ "EPT": [
+  [
+   "ept",
+   "intel"
+  ],
+  [
+   "extended page tables",
+   null
+  ],
+  [
+   "intel ept",
+   null
+  ]
+ ],
+ "TSX": [
+  [
+   "tsx",
+   "intel"
+  ],
+  [
+   "intel tsx",
+   null
+  ],
+  [
+   "transactional synchronization extensions",
+   null
+  ],
+  [
+   "rtm",
+   "tsx"
+  ]
+ ],
+ "XOP": [
+  [
+   "xop",
+   "amd"
+  ],
+  [
+   "xop instruction set",
+   null
+  ]
+ ],
+ "F16C": [
+  [
+   "f16c",
+   null
+  ]
+ ],
+ "UINTR": [
+  [
+   "uintr",
+   null
+  ],
+  [
+   "user interrupts",
+   "x86"
+  ]
+ ],
+ "ENQCMD": [
+  [
+   "enqcmd",
+   null
+  ]
+ ],
+ "Hyper-threading": [
+  [
+   "hyper-threading",
+   null
+  ],
+  [
+   "hyperthreading",
+   null
+  ],
+  [
+   "smt",
+   "cpu"
+  ],
+  [
+   "simultaneous multithreading",
+   null
+  ]
+ ],
+ "TXT": [
+  [
+   "txt",
+   "intel"
+  ],
+  [
+   "intel txt",
+   null
+  ],
+  [
+   "trusted execution technology",
+   null
+  ]
+ ],
+ "TSC-deadline timer": [
+  [
+   "tsc-deadline",
+   null
+  ],
+  [
+   "tsc deadline timer",
+   null
+  ],
+  [
+   "tsc_deadline_timer",
+   null
+  ]
+ ],
+ "BMI2": [
+  [
+   "bmi2",
+   null
+  ]
+ ],
+ "SSE4.1": [
+  [
+   "sse4.1",
+   null
+  ],
+  [
+   "sse4_1",
+   null
+  ]
+ ],
+ "MOVDIRI": [
+  [
+   "movdiri",
+   null
+  ]
+ ],
+ "AVX2": [
+  [
+   "avx2",
+   null
+  ]
+ ],
+ "HLE": [
+  [
+   "hle",
+   "tsx"
+  ],
+  [
+   "hardware lock elision",
+   null
+  ],
+  [
+   "hle",
+   "intel"
+  ]
+ ],
+ "AVX512VNNI": [
+  [
+   "avx512_vnni",
+   null
+  ],
+  [
+   "avx512vnni",
+   null
+  ],
+  [
+   "avx-512 vnni",
+   null
+  ],
+  [
+   "vnni",
+   "avx"
+  ]
+ ],
+ "SGX": [
+  [
+   "sgx",
+   "intel"
+  ],
+  [
+   "intel sgx",
+   null
+  ],
+  [
+   "software guard extensions",
+   null
+  ]
+ ],
+ "PSE": [
+  [
+   "pse",
+   "page"
+  ],
+  [
+   "page size extension",
+   null
+  ],
+  [
+   "pse",
+   "cpuid"
+  ]
+ ],
+ "constant_tsc": [
+  [
+   "constant_tsc",
+   null
+  ],
+  [
+   "constant tsc",
+   null
+  ]
+ ],
+ "AVX512VL": [
+  [
+   "avx512vl",
+   null
+  ],
+  [
+   "avx-512vl",
+   null
+  ]
+ ],
+ "STIBP": [
+  [
+   "stibp",
+   null
+  ],
+  [
+   "single thread indirect branch predictors",
+   null
+  ]
+ ],
+ "ADX": [
+  [
+   "adx",
+   "intel"
+  ],
+  [
+   "intel adx",
+   null
+  ],
+  [
+   "adcx",
+   null
+  ],
+  [
+   "multi-precision add-carry instruction extensions",
+   null
+  ]
+ ],
+ "RDPID": [
+  [
+   "rdpid",
+   null
+  ]
+ ],
+ "WAITPKG": [
+  [
+   "waitpkg",
+   null
+  ],
+  [
+   "umwait",
+   null
+  ],
+  [
+   "tpause",
+   null
+  ]
+ ],
+ "SSE4.2": [
+  [
+   "sse4.2",
+   null
+  ],
+  [
+   "sse4_2",
+   null
+  ]
+ ],
+ "POPCNT": [
+  [
+   "popcnt",
+   null
+  ],
+  [
+   "population count",
+   "instruction"
+  ],
+  [
+   "popcount",
+   "instruction"
+  ]
+ ],
+ "3DNow!": [
+  [
+   "3dnow!",
+   null
+  ],
+  [
+   "3dnow",
+   null
+  ],
+  [
+   "3dnow",
+   "amd"
+  ]
+ ],
+ "SSSE3": [
+  [
+   "ssse3",
+   null
+  ]
+ ],
+ "SSE": [
+  [
+   "sse",
+   "simd"
+  ],
+  [
+   "streaming simd extensions",
+   null
+  ],
+  [
+   "sse",
+   "cpu"
+  ]
+ ],
+ "IBRS": [
+  [
+   "ibrs",
+   null
+  ],
+  [
+   "indirect branch restricted speculation",
+   null
+  ]
+ ],
+ "AVX-512": [
+  [
+   "avx-512",
+   null
+  ],
+  [
+   "avx512",
+   null
+  ],
+  [
+   "avx 512",
+   null
+  ]
+ ],
+ "SSE4": [
+  [
+   "sse4",
+   null
+  ]
+ ],
+ "BMI": [
+  [
+   "bmi",
+   "instruction"
+  ],
+  [
+   "bit manipulation instruction set",
+   null
+  ],
+  [
+   "bmi",
+   "cpu"
+  ]
+ ],
+ "RDCL_NO": [
+  [
+   "rdcl_no",
+   null
+  ]
+ ],
+ "WRMSRNS": [
+  [
+   "wrmsrns",
+   null
+  ]
+ ],
+ "AVX512F": [
+  [
+   "avx512f",
+   null
+  ],
+  [
+   "avx-512f",
+   null
+  ]
+ ],
+ "VMX": [
+  [
+   "vmx",
+   "cpu"
+  ],
+  [
+   "vt-x",
+   null
+  ],
+  [
+   "intel vt-x",
+   null
+  ],
+  [
+   "virtual machine extensions",
+   null
+  ]
+ ],
+ "PAT": [
+  [
+   "pat",
+   "page"
+  ],
+  [
+   "page attribute table",
+   null
+  ],
+  [
+   "pat",
+   "mtrr"
+  ]
+ ],
+ "SHA extensions": [
+  [
+   "sha-ni",
+   null
+  ],
+  [
+   "sha extensions",
+   "x86"
+  ],
+  [
+   "sha instruction set",
+   null
+  ]
+ ],
+ "IBPB": [
+  [
+   "ibpb",
+   null
+  ],
+  [
+   "indirect branch prediction barrier",
+   null
+  ]
+ ],
+ "MOVDIR64B": [
+  [
+   "movdir64b",
+   null
+  ]
+ ],
+ "RDSEED": [
+  [
+   "rdseed",
+   null
+  ]
+ ],
+ "PAE": [
+  [
+   "pae",
+   "memory"
+  ],
+  [
+   "physical address extension",
+   null
+  ],
+  [
+   "pae",
+   "kernel"
+  ]
+ ],
+ "FMA": [
+  [
+   "fma",
+   "avx2"
+  ],
+  [
+   "fma3",
+   null
+  ],
+  [
+   "fma",
+   "instruction"
+  ]
+ ],
+ "invariant TSC": [
+  [
+   "invariant tsc",
+   null
+  ],
+  [
+   "tsc_invariant",
+   null
+  ],
+  [
+   "nonstop_tsc",
+   null
+  ]
+ ],
+ "AMX": [
+  [
+   "amx",
+   "intel"
+  ],
+  [
+   "advanced matrix extensions",
+   null
+  ],
+  [
+   "intel amx",
+   null
+  ]
+ ],
+ "SMAP": [
+  [
+   "smap",
+   "smep"
+  ],
+  [
+   "supervisor mode access prevention",
+   null
+  ],
+  [
+   "smap",
+   "kernel"
+  ]
+ ],
+ "MMX": [
+  [
+   "mmx",
+   "instruction"
+  ],
+  [
+   "mmx",
+   "simd"
+  ],
+  [
+   "multimedia extensions",
+   null
+  ]
+ ],
+ "SVM": [
+  [
+   "svm",
+   "amd"
+  ],
+  [
+   "amd-v",
+   null
+  ],
+  [
+   "secure virtual machine",
+   null
+  ]
+ ],
+ "CLDEMOTE": [
+  [
+   "cldemote",
+   null
+  ]
+ ],
+ "x2APIC": [
+  [
+   "x2apic",
+   null
+  ]
+ ],
+ "CLFLUSHOPT": [
+  [
+   "clflushopt",
+   null
+  ]
+ ],
+ "TME": [
+  [
+   "tme",
+   "intel"
+  ],
+  [
+   "total memory encryption",
+   null
+  ],
+  [
+   "intel tme",
+   null
+  ]
+ ],
+ "1 GB pages": [
+  [
+   "pdpe1gb",
+   null
+  ],
+  [
+   "1gb pages",
+   null
+  ],
+  [
+   "1 gb pages",
+   null
+  ],
+  [
+   "gigabyte pages",
+   "x86"
+  ]
+ ],
+ "PCLMULQDQ": [
+  [
+   "pclmulqdq",
+   null
+  ],
+  [
+   "pclmul",
+   null
+  ],
+  [
+   "clmul",
+   null
+  ]
+ ],
+ "XSAVEOPT": [
+  [
+   "xsaveopt",
+   null
+  ]
+ ],
+ "CLWB": [
+  [
+   "clwb",
+   null
+  ]
+ ],
+ "SSBD": [
+  [
+   "ssbd",
+   null
+  ],
+  [
+   "speculative store bypass disable",
+   null
+  ]
+ ],
+ "RDRAND": [
+  [
+   "rdrand",
+   null
+  ],
+  [
+   "drng",
+   "intel"
+  ],
+  [
+   "digital random number generator",
+   null
+  ]
+ ],
+ "TDX": [
+  [
+   "tdx",
+   "intel"
+  ],
+  [
+   "intel tdx",
+   null
+  ],
+  [
+   "trust domain extensions",
+   null
+  ]
+ ],
+ "AVX": [
+  [
+   "avx",
+   "simd"
+  ],
+  [
+   "advanced vector extensions",
+   null
+  ],
+  [
+   "avx",
+   "cpu"
+  ]
+ ],
+ "PadLock": [
+  [
+   "padlock",
+   "via"
+  ],
+  [
+   "via padlock",
+   null
+  ],
+  [
+   "padlock",
+   "cpu"
+  ]
+ ],
+ "NPT": [
+  [
+   "npt",
+   "amd"
+  ],
+  [
+   "nested page tables",
+   null
+  ],
+  [
+   "amd npt",
+   null
+  ]
+ ],
+ "NX bit": [
+  [
+   "nx bit",
+   null
+  ],
+  [
+   "no-execute",
+   "memory"
+  ],
+  [
+   "execute disable bit",
+   null
+  ],
+  [
+   "xd bit",
+   null
+  ]
+ ],
+ "x87": [
+  [
+   "x87",
+   "cpu"
+  ],
+  [
+   "x87",
+   "fpu"
+  ]
+ ],
+ "LA57": [
+  [
+   "la57",
+   null
+  ],
+  [
+   "5-level paging",
+   null
+  ],
+  [
+   "intel 5-level paging",
+   null
+  ]
+ ],
+ "SSE2": [
+  [
+   "sse2",
+   null
+  ]
+ ],
+ "MPX": [
+  [
+   "mpx",
+   "intel"
+  ],
+  [
+   "intel mpx",
+   null
+  ],
+  [
+   "memory protection extensions",
+   "intel"
+  ]
+ ],
+ "AES-NI": [
+  [
+   "aes-ni",
+   null
+  ],
+  [
+   "aesni",
+   null
+  ],
+  [
+   "aes instructions",
+   null
+  ],
+  [
+   "aes new instructions",
+   null
+  ]
+ ]
+}

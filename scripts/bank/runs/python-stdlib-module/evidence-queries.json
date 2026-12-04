@@ -1,0 +1,2322 @@
+{
+ "urllib.parse": [
+  [
+   "urllib.parse",
+   null
+  ]
+ ],
+ "email.mime.text": [
+  [
+   "email.mime.text",
+   null
+  ],
+  [
+   "mimetext",
+   null
+  ]
+ ],
+ "hmac": [
+  [
+   "import hmac",
+   null
+  ],
+  [
+   "hmac",
+   "python"
+  ]
+ ],
+ "enum": [
+  [
+   "import enum",
+   null
+  ],
+  [
+   "enum module",
+   "python"
+  ]
+ ],
+ "getpass": [
+  [
+   "getpass",
+   null
+  ]
+ ],
+ "functools": [
+  [
+   "functools",
+   null
+  ]
+ ],
+ "tokenize": [
+  [
+   "import tokenize",
+   null
+  ],
+  [
+   "tokenize module",
+   "python"
+  ]
+ ],
+ "html": [
+  [
+   "import html",
+   null
+  ],
+  [
+   "html module",
+   "python"
+  ]
+ ],
+ "syslog": [
+  [
+   "import syslog",
+   null
+  ],
+  [
+   "syslog",
+   "python"
+  ]
+ ],
+ "gettext": [
+  [
+   "import gettext",
+   null
+  ],
+  [
+   "gettext",
+   "python"
+  ]
+ ],
+ "ctypes": [
+  [
+   "ctypes",
+   null
+  ]
+ ],
+ "threading": [
+  [
+   "import threading",
+   null
+  ],
+  [
+   "threading module",
+   "python"
+  ]
+ ],
+ "datetime": [
+  [
+   "datetime",
+   "python"
+  ],
+  [
+   "import datetime",
+   null
+  ],
+  [
+   "from datetime import",
+   null
+  ]
+ ],
+ "http.client": [
+  [
+   "http.client",
+   null
+  ],
+  [
+   "httplib",
+   null
+  ]
+ ],
+ "mimetypes": [
+  [
+   "mimetypes",
+   null
+  ]
+ ],
+ "itertools": [
+  [
+   "itertools",
+   null
+  ]
+ ],
+ "webbrowser": [
+  [
+   "webbrowser",
+   null
+  ]
+ ],
+ "xml.etree.ElementTree": [
+  [
+   "xml.etree.elementtree",
+   null
+  ],
+  [
+   "elementtree",
+   null
+  ],
+  [
+   "celementtree",
+   null
+  ]
+ ],
+ "dataclasses": [
+  [
+   "dataclasses",
+   null
+  ]
+ ],
+ "zipfile": [
+  [
+   "zipfile",
+   null
+  ]
+ ],
+ "warnings": [
+  [
+   "import warnings",
+   null
+  ],
+  [
+   "warnings module",
+   "python"
+  ]
+ ],
+ "sqlite3": [
+  [
+   "sqlite3",
+   null
+  ]
+ ],
+ "html.parser": [
+  [
+   "html.parser",
+   null
+  ],
+  [
+   "htmlparser",
+   null
+  ]
+ ],
+ "argparse": [
+  [
+   "argparse",
+   null
+  ]
+ ],
+ "concurrent": [
+  [
+   "import concurrent",
+   null
+  ],
+  [
+   "from concurrent import",
+   null
+  ]
+ ],
+ "socket": [
+  [
+   "import socket",
+   null
+  ],
+  [
+   "socket module",
+   "python"
+  ]
+ ],
+ "unittest.mock": [
+  [
+   "unittest.mock",
+   null
+  ]
+ ],
+ "ast": [
+  [
+   "import ast",
+   null
+  ],
+  [
+   "ast module",
+   "python"
+  ]
+ ],
+ "math": [
+  [
+   "import math",
+   null
+  ],
+  [
+   "math module",
+   "python"
+  ]
+ ],
+ "uuid": [
+  [
+   "import uuid",
+   null
+  ],
+  [
+   "uuid",
+   "python"
+  ]
+ ],
+ "calendar": [
+  [
+   "import calendar",
+   null
+  ],
+  [
+   "calendar module",
+   "python"
+  ]
+ ],
+ "errno": [
+  [
+   "import errno",
+   null
+  ],
+  [
+   "errno",
+   "python"
+  ]
+ ],
+ "pydoc": [
+  [
+   "pydoc",
+   null
+  ]
+ ],
+ "string": [
+  [
+   "import string",
+   null
+  ],
+  [
+   "string module",
+   "python"
+  ]
+ ],
+ "statistics": [
+  [
+   "import statistics",
+   null
+  ],
+  [
+   "statistics module",
+   "python"
+  ]
+ ],
+ "heapq": [
+  [
+   "heapq",
+   null
+  ]
+ ],
+ "random": [
+  [
+   "import random",
+   null
+  ],
+  [
+   "random module",
+   "python"
+  ]
+ ],
+ "concurrent.futures": [
+  [
+   "concurrent.futures",
+   null
+  ]
+ ],
+ "re": [
+  [
+   "import re",
+   null
+  ],
+  [
+   "re module",
+   "python"
+  ]
+ ],
+ "tarfile": [
+  [
+   "tarfile",
+   null
+  ]
+ ],
+ "cmd": [
+  [
+   "import cmd",
+   null
+  ],
+  [
+   "cmd module",
+   "python"
+  ]
+ ],
+ "unicodedata": [
+  [
+   "unicodedata",
+   null
+  ]
+ ],
+ "http.server": [
+  [
+   "http.server",
+   null
+  ],
+  [
+   "simplehttpserver",
+   null
+  ],
+  [
+   "basehttpserver",
+   null
+  ]
+ ],
+ "shutil": [
+  [
+   "shutil",
+   null
+  ]
+ ],
+ "asyncio": [
+  [
+   "asyncio",
+   null
+  ]
+ ],
+ "imaplib": [
+  [
+   "imaplib",
+   null
+  ]
+ ],
+ "collections": [
+  [
+   "import collections",
+   null
+  ],
+  [
+   "from collections import",
+   null
+  ],
+  [
+   "collections module",
+   "python"
+  ]
+ ],
+ "inspect": [
+  [
+   "import inspect",
+   null
+  ],
+  [
+   "inspect module",
+   "python"
+  ]
+ ],
+ "builtins": [
+  [
+   "import builtins",
+   null
+  ],
+  [
+   "builtins module",
+   "python"
+  ],
+  [
+   "builtins",
+   "python"
+  ]
+ ],
+ "gzip": [
+  [
+   "import gzip",
+   null
+  ],
+  [
+   "gzip module",
+   "python"
+  ]
+ ],
+ "socketserver": [
+  [
+   "socketserver",
+   null
+  ]
+ ],
+ "locale": [
+  [
+   "import locale",
+   null
+  ],
+  [
+   "locale module",
+   "python"
+  ]
+ ],
+ "csv": [
+  [
+   "import csv",
+   null
+  ],
+  [
+   "csv module",
+   "python"
+  ]
+ ],
+ "pickle": [
+  [
+   "import pickle",
+   null
+  ],
+  [
+   "pickle",
+   "python"
+  ]
+ ],
+ "urllib": [
+  [
+   "urllib",
+   null
+  ],
+  [
+   "urllib2",
+   null
+  ]
+ ],
+ "types": [
+  [
+   "import types",
+   null
+  ],
+  [
+   "types module",
+   "python"
+  ]
+ ],
+ "mailbox": [
+  [
+   "import mailbox",
+   null
+  ],
+  [
+   "mailbox module",
+   "python"
+  ]
+ ],
+ "profile": [
+  [
+   "import profile",
+   null
+  ],
+  [
+   "profile module",
+   "python"
+  ]
+ ],
+ "array": [
+  [
+   "import array",
+   null
+  ],
+  [
+   "array module",
+   "python"
+  ]
+ ],
+ "turtle": [
+  [
+   "import turtle",
+   null
+  ],
+  [
+   "turtle module",
+   "python"
+  ],
+  [
+   "turtle",
+   "python"
+  ]
+ ],
+ "select": [
+  [
+   "import select",
+   null
+  ],
+  [
+   "select module",
+   "python"
+  ]
+ ],
+ "logging.handlers": [
+  [
+   "logging.handlers",
+   null
+  ]
+ ],
+ "bz2": [
+  [
+   "bz2",
+   "python"
+  ],
+  [
+   "import bz2",
+   null
+  ]
+ ],
+ "io": [
+  [
+   "import io",
+   null
+  ],
+  [
+   "io module",
+   "python"
+  ]
+ ],
+ "readline": [
+  [
+   "import readline",
+   null
+  ],
+  [
+   "readline",
+   "python"
+  ]
+ ],
+ "traceback": [
+  [
+   "import traceback",
+   null
+  ],
+  [
+   "traceback module",
+   "python"
+  ]
+ ],
+ "pprint": [
+  [
+   "pprint",
+   null
+  ]
+ ],
+ "operator": [
+  [
+   "import operator",
+   null
+  ],
+  [
+   "operator module",
+   "python"
+  ]
+ ],
+ "smtplib": [
+  [
+   "smtplib",
+   null
+  ]
+ ],
+ "signal": [
+  [
+   "import signal",
+   null
+  ],
+  [
+   "signal module",
+   "python"
+  ]
+ ],
+ "cmath": [
+  [
+   "cmath",
+   null
+  ]
+ ],
+ "__future__": [],
+ "_thread": [],
+ "platform": [
+  [
+   "import platform",
+   null
+  ],
+  [
+   "platform module",
+   "python"
+  ]
+ ],
+ "hashlib": [
+  [
+   "hashlib",
+   null
+  ]
+ ],
+ "pathlib": [
+  [
+   "pathlib",
+   null
+  ]
+ ],
+ "base64": [
+  [
+   "import base64",
+   null
+  ],
+  [
+   "base64",
+   "python"
+  ]
+ ],
+ "xml": [
+  [
+   "import xml",
+   null
+  ],
+  [
+   "xml module",
+   "python"
+  ]
+ ],
+ "secrets": [
+  [
+   "import secrets",
+   null
+  ],
+  [
+   "secrets module",
+   "python"
+  ]
+ ],
+ "fileinput": [
+  [
+   "fileinput",
+   null
+  ]
+ ],
+ "struct": [
+  [
+   "import struct",
+   null
+  ],
+  [
+   "struct module",
+   "python"
+  ]
+ ],
+ "email": [
+  [
+   "import email",
+   null
+  ],
+  [
+   "email module",
+   "python"
+  ]
+ ],
+ "configparser": [
+  [
+   "configparser",
+   null
+  ]
+ ],
+ "json": [
+  [
+   "import json",
+   null
+  ],
+  [
+   "json module",
+   "python"
+  ],
+  [
+   "json",
+   "python"
+  ]
+ ],
+ "logging": [
+  [
+   "import logging",
+   null
+  ],
+  [
+   "logging module",
+   "python"
+  ],
+  [
+   "logging",
+   "python"
+  ]
+ ],
+ "glob": [
+  [
+   "import glob",
+   null
+  ],
+  [
+   "glob module",
+   "python"
+  ]
+ ],
+ "unittest": [
+  [
+   "unittest",
+   null
+  ]
+ ],
+ "fractions": [
+  [
+   "import fractions",
+   null
+  ],
+  [
+   "fractions module",
+   "python"
+  ]
+ ],
+ "decimal": [
+  [
+   "import decimal",
+   null
+  ],
+  [
+   "decimal module",
+   "python"
+  ]
+ ],
+ "contextlib": [
+  [
+   "contextlib",
+   null
+  ]
+ ],
+ "distutils": [
+  [
+   "distutils",
+   null
+  ]
+ ],
+ "codecs": [
+  [
+   "import codecs",
+   null
+  ],
+  [
+   "codecs",
+   "python"
+  ]
+ ],
+ "venv": [
+  [
+   "python -m venv",
+   null
+  ],
+  [
+   "venv",
+   "python"
+  ]
+ ],
+ "__main__": [],
+ "typing": [
+  [
+   "import typing",
+   null
+  ],
+  [
+   "from typing import",
+   null
+  ],
+  [
+   "typing module",
+   "python"
+  ]
+ ],
+ "fcntl": [
+  [
+   "fcntl",
+   null
+  ]
+ ],
+ "queue": [
+  [
+   "import queue",
+   null
+  ],
+  [
+   "queue module",
+   "python"
+  ]
+ ],
+ "ssl": [
+  [
+   "import ssl",
+   null
+  ],
+  [
+   "ssl module",
+   "python"
+  ]
+ ],
+ "importlib": [
+  [
+   "importlib",
+   null
+  ]
+ ],
+ "getopt": [
+  [
+   "getopt",
+   null
+  ]
+ ],
+ "http": [
+  [
+   "import http",
+   null
+  ],
+  [
+   "http module",
+   "python"
+  ]
+ ],
+ "stat": [
+  [
+   "import stat",
+   null
+  ],
+  [
+   "stat module",
+   "python"
+  ]
+ ],
+ "zlib": [
+  [
+   "import zlib",
+   null
+  ],
+  [
+   "zlib module",
+   "python"
+  ]
+ ],
+ "sys": [
+  [
+   "import sys",
+   null
+  ],
+  [
+   "sys module",
+   "python"
+  ]
+ ],
+ "numbers": [
+  [
+   "import numbers",
+   null
+  ],
+  [
+   "numbers module",
+   "python"
+  ]
+ ],
+ "tempfile": [
+  [
+   "tempfile",
+   null
+  ]
+ ],
+ "urllib.request": [
+  [
+   "urllib.request",
+   null
+  ]
+ ],
+ "cProfile": [
+  [
+   "cprofile",
+   null
+  ]
+ ],
+ "subprocess": [
+  [
+   "import subprocess",
+   null
+  ],
+  [
+   "subprocess",
+   "python"
+  ]
+ ],
+ "os.path": [
+  [
+   "os.path",
+   null
+  ]
+ ],
+ "time": [
+  [
+   "import time",
+   null
+  ],
+  [
+   "time module",
+   "python"
+  ]
+ ],
+ "ipaddress": [
+  [
+   "ipaddress",
+   null
+  ]
+ ],
+ "ftplib": [
+  [
+   "ftplib",
+   null
+  ]
+ ],
+ "os": [
+  [
+   "import os",
+   null
+  ],
+  [
+   "os module",
+   "python"
+  ]
+ ],
+ "tkinter": [
+  [
+   "tkinter",
+   null
+  ]
+ ],
+ "multiprocessing": [
+  [
+   "import multiprocessing",
+   null
+  ],
+  [
+   "multiprocessing",
+   "python"
+  ]
+ ],
+ "pdb": [
+  [
+   "import pdb",
+   null
+  ],
+  [
+   "pdb",
+   "debugger"
+  ]
+ ],
+ "tkinter.messagebox": [
+  [
+   "tkinter.messagebox",
+   null
+  ],
+  [
+   "tkmessagebox",
+   null
+  ]
+ ],
+ "timeit": [
+  [
+   "timeit",
+   null
+  ]
+ ],
+ "copy": [
+  [
+   "import copy",
+   null
+  ],
+  [
+   "copy module",
+   "python"
+  ]
+ ],
+ "zoneinfo": [
+  [
+   "zoneinfo",
+   null
+  ]
+ ],
+ "email.contentmanager": [
+  [
+   "email.contentmanager",
+   null
+  ]
+ ],
+ "email.mime.application": [
+  [
+   "email.mime.application",
+   null
+  ]
+ ],
+ "profiling.tracing": [
+  [
+   "profiling.tracing",
+   null
+  ]
+ ],
+ "multiprocessing.dummy": [
+  [
+   "multiprocessing.dummy",
+   null
+  ]
+ ],
+ "importlib.machinery": [
+  [
+   "importlib.machinery",
+   null
+  ]
+ ],
+ "poplib": [
+  [
+   "poplib",
+   null
+  ]
+ ],
+ "multiprocessing.pool": [
+  [
+   "multiprocessing.pool",
+   null
+  ]
+ ],
+ "shlex": [
+  [
+   "shlex",
+   null
+  ]
+ ],
+ "xmlrpc.server": [
+  [
+   "xmlrpc.server",
+   null
+  ]
+ ],
+ "html.entities": [
+  [
+   "html.entities",
+   null
+  ]
+ ],
+ "compression": [],
+ "xml.sax.saxutils": [
+  [
+   "xml.sax.saxutils",
+   null
+  ],
+  [
+   "saxutils",
+   null
+  ]
+ ],
+ "tkinter.filedialog": [
+  [
+   "tkinter.filedialog",
+   null
+  ]
+ ],
+ "json.tool": [
+  [
+   "json.tool",
+   null
+  ]
+ ],
+ "mmap": [
+  [
+   "mmap",
+   "python"
+  ]
+ ],
+ "code": [],
+ "keyword": [
+  [
+   "keyword",
+   "python"
+  ]
+ ],
+ "contextvars": [
+  [
+   "contextvars",
+   null
+  ]
+ ],
+ "doctest": [
+  [
+   "doctest",
+   null
+  ]
+ ],
+ "py_compile": [
+  [
+   "py_compile",
+   null
+  ]
+ ],
+ "multiprocessing.managers": [
+  [
+   "multiprocessing.managers",
+   null
+  ]
+ ],
+ "curses.textpad": [
+  [
+   "curses.textpad",
+   null
+  ]
+ ],
+ "selectors": [
+  [
+   "selectors",
+   "python"
+  ]
+ ],
+ "tkinter.scrolledtext": [
+  [
+   "tkinter.scrolledtext",
+   null
+  ]
+ ],
+ "imghdr": [
+  [
+   "imghdr",
+   null
+  ]
+ ],
+ "tkinter.systray": [
+  [
+   "tkinter.systray",
+   null
+  ]
+ ],
+ "sysconfig": [
+  [
+   "sysconfig",
+   null
+  ]
+ ],
+ "importlib.metadata": [
+  [
+   "importlib.metadata",
+   null
+  ]
+ ],
+ "concurrent.interpreters": [
+  [
+   "concurrent.interpreters",
+   null
+  ],
+  [
+   "_interpreters",
+   null
+  ]
+ ],
+ "importlib.resources": [
+  [
+   "importlib.resources",
+   null
+  ]
+ ],
+ "email.mime.image": [
+  [
+   "email.mime.image",
+   null
+  ]
+ ],
+ "graphlib": [
+  [
+   "graphlib",
+   null
+  ]
+ ],
+ "string.templatelib": [
+  [
+   "string.templatelib",
+   null
+  ]
+ ],
+ "test": [],
+ "xml.dom.minidom": [
+  [
+   "xml.dom.minidom",
+   null
+  ],
+  [
+   "minidom",
+   null
+  ]
+ ],
+ "winreg": [
+  [
+   "winreg",
+   null
+  ],
+  [
+   "_winreg",
+   null
+  ]
+ ],
+ "ensurepip": [
+  [
+   "ensurepip",
+   null
+  ]
+ ],
+ "pkgutil": [
+  [
+   "pkgutil",
+   null
+  ]
+ ],
+ "tomllib": [
+  [
+   "tomllib",
+   null
+  ]
+ ],
+ "curses": [
+  [
+   "curses",
+   "python"
+  ],
+  [
+   "curses.panel",
+   null
+  ]
+ ],
+ "telnetlib": [
+  [
+   "telnetlib",
+   null
+  ]
+ ],
+ "mailcap": [
+  [
+   "mailcap",
+   null
+  ]
+ ],
+ "marshal": [
+  [
+   "marshal",
+   "python"
+  ]
+ ],
+ "resource": [
+  [
+   "resource",
+   "python"
+  ]
+ ],
+ "xmlrpc": [
+  [
+   "xmlrpc",
+   null
+  ]
+ ],
+ "compression.zstd": [
+  [
+   "compression.zstd",
+   null
+  ]
+ ],
+ "wsgiref.util": [
+  [
+   "wsgiref.util",
+   null
+  ]
+ ],
+ "netrc": [
+  [
+   "netrc",
+   null
+  ]
+ ],
+ "wsgiref": [
+  [
+   "wsgiref",
+   null
+  ]
+ ],
+ "lzma": [
+  [
+   "lzma",
+   null
+  ]
+ ],
+ "pipes": [
+  [
+   "pipes",
+   "python"
+  ]
+ ],
+ "tkinter.dnd": [
+  [
+   "tkinter.dnd",
+   null
+  ]
+ ],
+ "optparse": [
+  [
+   "optparse",
+   null
+  ]
+ ],
+ "sched": [
+  [
+   "sched",
+   "python"
+  ]
+ ],
+ "winsound": [
+  [
+   "winsound",
+   null
+  ]
+ ],
+ "importlib.resources.abc": [
+  [
+   "importlib.resources.abc",
+   null
+  ]
+ ],
+ "urllib.error": [
+  [
+   "urllib.error",
+   null
+  ]
+ ],
+ "smtpd": [
+  [
+   "smtpd",
+   null
+  ]
+ ],
+ "email.mime.multipart": [
+  [
+   "email.mime.multipart",
+   null
+  ]
+ ],
+ "weakref": [
+  [
+   "weakref",
+   null
+  ]
+ ],
+ "atexit": [
+  [
+   "atexit",
+   null
+  ]
+ ],
+ "token": [
+  [
+   "token",
+   "tokenize"
+  ]
+ ],
+ "reprlib": [
+  [
+   "reprlib",
+   null
+  ]
+ ],
+ "posix": [
+  [
+   "posix",
+   "python"
+  ]
+ ],
+ "email.mime.message": [
+  [
+   "email.mime.message",
+   null
+  ]
+ ],
+ "faulthandler": [
+  [
+   "faulthandler",
+   null
+  ]
+ ],
+ "wave": [
+  [
+   "wave",
+   "python"
+  ]
+ ],
+ "wsgiref.handlers": [
+  [
+   "wsgiref.handlers",
+   null
+  ]
+ ],
+ "xml.dom": [
+  [
+   "xml.dom",
+   null
+  ]
+ ],
+ "tkinter.fontchooser": [
+  [
+   "tkinter.fontchooser",
+   null
+  ]
+ ],
+ "xml.sax": [
+  [
+   "xml.sax",
+   null
+  ]
+ ],
+ "compileall": [
+  [
+   "compileall",
+   null
+  ]
+ ],
+ "site": [
+  [
+   "site",
+   "pth"
+  ]
+ ],
+ "termios": [
+  [
+   "termios",
+   null
+  ]
+ ],
+ "colorsys": [
+  [
+   "colorsys",
+   null
+  ]
+ ],
+ "logging.config": [
+  [
+   "logging.config",
+   null
+  ]
+ ],
+ "difflib": [
+  [
+   "difflib",
+   null
+  ]
+ ],
+ "quopri": [
+  [
+   "quopri",
+   null
+  ]
+ ],
+ "email.mime.base": [
+  [
+   "email.mime.base",
+   null
+  ]
+ ],
+ "annotationlib": [
+  [
+   "annotationlib",
+   null
+  ]
+ ],
+ "linecache": [
+  [
+   "linecache",
+   null
+  ]
+ ],
+ "grp": [
+  [
+   "grp",
+   "python"
+  ]
+ ],
+ "wsgiref.simple_server": [
+  [
+   "wsgiref.simple_server",
+   null
+  ]
+ ],
+ "urllib.robotparser": [
+  [
+   "urllib.robotparser",
+   null
+  ],
+  [
+   "robotparser",
+   null
+  ]
+ ],
+ "asyncore": [
+  [
+   "asyncore",
+   null
+  ]
+ ],
+ "trace": [
+  [
+   "trace",
+   "python"
+  ]
+ ],
+ "xml.parsers.expat": [
+  [
+   "xml.parsers.expat",
+   null
+  ]
+ ],
+ "math.integer": [
+  [
+   "math.integer",
+   null
+  ]
+ ],
+ "tkinter.ttk": [
+  [
+   "tkinter.ttk",
+   null
+  ],
+  [
+   "ttk",
+   "tkinter"
+  ]
+ ],
+ "multiprocessing.connection": [
+  [
+   "multiprocessing.connection",
+   null
+  ]
+ ],
+ "importlib.abc": [
+  [
+   "importlib.abc",
+   null
+  ]
+ ],
+ "zipapp": [
+  [
+   "zipapp",
+   null
+  ]
+ ],
+ "filecmp": [
+  [
+   "filecmp",
+   null
+  ]
+ ],
+ "dbm.dumb": [
+  [
+   "dbm.dumb",
+   null
+  ]
+ ],
+ "pstats": [
+  [
+   "pstats",
+   null
+  ]
+ ],
+ "opcode": [
+  [
+   "opcode",
+   "python"
+  ]
+ ],
+ "tkinter.simpledialog": [
+  [
+   "tkinter.simpledialog",
+   null
+  ]
+ ],
+ "sitecustomize": [
+  [
+   "sitecustomize",
+   null
+  ]
+ ],
+ "email.mime.audio": [
+  [
+   "email.mime.audio",
+   null
+  ]
+ ],
+ "binascii": [
+  [
+   "binascii",
+   null
+  ]
+ ],
+ "http.cookiejar": [
+  [
+   "http.cookiejar",
+   null
+  ],
+  [
+   "cookiejar",
+   null
+  ]
+ ],
+ "textwrap": [
+  [
+   "textwrap",
+   null
+  ]
+ ],
+ "dis": [
+  [
+   "dis",
+   "bytecode"
+  ]
+ ],
+ "plistlib": [
+  [
+   "plistlib",
+   null
+  ]
+ ],
+ "bisect": [
+  [
+   "bisect",
+   "python"
+  ]
+ ],
+ "importlib.util": [
+  [
+   "importlib.util",
+   null
+  ]
+ ],
+ "runpy": [
+  [
+   "runpy",
+   null
+  ]
+ ],
+ "tracemalloc": [
+  [
+   "tracemalloc",
+   null
+  ]
+ ],
+ "test.support": [
+  [
+   "test.support",
+   null
+  ]
+ ],
+ "multiprocessing.shared_memory": [
+  [
+   "multiprocessing.shared_memory",
+   null
+  ]
+ ],
+ "msvcrt": [
+  [
+   "msvcrt",
+   "python"
+  ]
+ ],
+ "profiling.sampling": [
+  [
+   "profiling.sampling",
+   null
+  ]
+ ],
+ "multiprocessing.sharedctypes": [
+  [
+   "multiprocessing.sharedctypes",
+   null
+  ]
+ ],
+ "http.cookies": [
+  [
+   "http.cookies",
+   null
+  ]
+ ],
+ "zipimport": [
+  [
+   "zipimport",
+   null
+  ]
+ ],
+ "fnmatch": [
+  [
+   "fnmatch",
+   null
+  ]
+ ],
+ "xmlrpc.client": [
+  [
+   "xmlrpc.client",
+   null
+  ]
+ ],
+ "shelve": [
+  [
+   "shelve",
+   "python"
+  ]
+ ],
+ "collections.abc": [
+  [
+   "collections.abc",
+   null
+  ]
+ ],
+ "dbm": [
+  [
+   "dbm",
+   "python"
+  ],
+  [
+   "dbm module",
+   "python"
+  ],
+  [
+   "_dbmmodule",
+   null
+  ]
+ ],
+ "test.support.os_helper": [],
+ "xml.sax.reader": [
+  [
+   "xml.sax.reader",
+   null
+  ],
+  [
+   "xml.sax.xmlreader",
+   null
+  ]
+ ],
+ "audioop": [
+  [
+   "audioop",
+   null
+  ]
+ ],
+ "email.policy": [
+  [
+   "email.policy",
+   null
+  ]
+ ],
+ "posixpath": [
+  [
+   "posixpath",
+   null
+  ]
+ ],
+ "pyexpat": [
+  [
+   "pyexpat",
+   null
+  ]
+ ],
+ "xdrlib": [
+  [
+   "xdrlib",
+   null
+  ]
+ ],
+ "email.charset": [
+  [
+   "email.charset",
+   null
+  ]
+ ],
+ "dbm.ndbm": [
+  [
+   "dbm.ndbm",
+   null
+  ]
+ ],
+ "wsgiref.headers": [
+  [
+   "wsgiref.headers",
+   null
+  ]
+ ],
+ "tkinter.font": [
+  [
+   "tkinter.font",
+   null
+  ],
+  [
+   "tkinter font",
+   null
+  ]
+ ],
+ "modulefinder": [
+  [
+   "modulefinder",
+   null
+  ]
+ ],
+ "profiling": [
+  [
+   "profiling",
+   "python"
+  ]
+ ],
+ "codeop": [
+  [
+   "codeop",
+   null
+  ]
+ ],
+ "sunau": [
+  [
+   "sunau",
+   null
+  ]
+ ],
+ "sys.monitoring": [
+  [
+   "sys.monitoring",
+   null
+  ]
+ ],
+ "aifc": [
+  [
+   "aifc",
+   "python"
+  ]
+ ],
+ "spwd": [
+  [
+   "spwd",
+   null
+  ]
+ ],
+ "pyclbr": [
+  [
+   "pyclbr",
+   null
+  ]
+ ],
+ "uu": [
+  [
+   "uu module",
+   null
+  ],
+  [
+   "import uu",
+   null
+  ]
+ ],
+ "email.parser": [
+  [
+   "email.parser",
+   null
+  ]
+ ],
+ "tkinter.commondialog": [
+  [
+   "tkinter.commondialog",
+   null
+  ]
+ ],
+ "email.errors": [
+  [
+   "email.errors",
+   null
+  ]
+ ],
+ "xml.sax.utils": [
+  [
+   "xml.sax.utils",
+   null
+  ],
+  [
+   "xml.sax.saxutils",
+   null
+  ]
+ ],
+ "ossaudiodev": [
+  [
+   "ossaudiodev",
+   null
+  ]
+ ],
+ "wsgiref.validate": [
+  [
+   "wsgiref.validate",
+   null
+  ]
+ ],
+ "rlcompleter": [
+  [
+   "rlcompleter",
+   null
+  ]
+ ],
+ "msilib": [
+  [
+   "msilib",
+   null
+  ]
+ ],
+ "copyreg": [
+  [
+   "copyreg",
+   null
+  ]
+ ],
+ "tty": [
+  [
+   "tty",
+   "python"
+  ],
+  [
+   "tty module",
+   "python"
+  ]
+ ],
+ "nis": [
+  [
+   "nis module",
+   "python"
+  ],
+  [
+   "nis",
+   "python"
+  ]
+ ],
+ "email.encoders": [
+  [
+   "email.encoders",
+   null
+  ]
+ ],
+ "pickletools": [
+  [
+   "pickletools",
+   null
+  ]
+ ],
+ "abc": [
+  [
+   "abc module",
+   "python"
+  ],
+  [
+   "import abc",
+   null
+  ]
+ ],
+ "pty": [
+  [
+   "pty",
+   "python"
+  ],
+  [
+   "pty module",
+   null
+  ]
+ ],
+ "wsgiref.types": [
+  [
+   "wsgiref.types",
+   null
+  ]
+ ],
+ "pathlib.types": [
+  [
+   "pathlib.types",
+   null
+  ]
+ ],
+ "email.iterators": [
+  [
+   "email.iterators",
+   null
+  ]
+ ],
+ "test.support.threading_helper": [
+  [
+   "test.support.threading_helper",
+   null
+  ]
+ ],
+ "email.headerregistry": [
+  [
+   "email.headerregistry",
+   null
+  ]
+ ],
+ "xml.sax.xmlreader": [
+  [
+   "xml.sax.xmlreader",
+   null
+  ]
+ ],
+ "stringprep": [
+  [
+   "stringprep",
+   null
+  ]
+ ],
+ "curses.ascii": [
+  [
+   "curses.ascii",
+   null
+  ]
+ ],
+ "encodings.utf_8_sig": [
+  [
+   "encodings.utf_8_sig",
+   null
+  ],
+  [
+   "utf-8-sig",
+   "python"
+  ]
+ ],
+ "xml.dom.pulldom": [
+  [
+   "xml.dom.pulldom",
+   null
+  ],
+  [
+   "pulldom",
+   null
+  ]
+ ],
+ "email.generator": [
+  [
+   "email.generator",
+   null
+  ]
+ ],
+ "dbm.gnu": [
+  [
+   "dbm.gnu",
+   null
+  ]
+ ],
+ "imp": [
+  [
+   "imp module",
+   "python"
+  ],
+  [
+   "import imp",
+   null
+  ]
+ ],
+ "cgi": [
+  [
+   "cgi",
+   "python"
+  ],
+  [
+   "cgi module",
+   "python"
+  ]
+ ],
+ "nntplib": [
+  [
+   "nntplib",
+   null
+  ]
+ ],
+ "encodings.mbcs": [
+  [
+   "encodings.mbcs",
+   null
+  ]
+ ],
+ "email.mime": [
+  [
+   "email.mime",
+   null
+  ]
+ ],
+ "email.utils": [
+  [
+   "email.utils",
+   null
+  ]
+ ],
+ "test.support.import_helper": [],
+ "asynchat": [
+  [
+   "asynchat",
+   null
+  ]
+ ],
+ "email.header": [
+  [
+   "email.header",
+   null
+  ]
+ ],
+ "sndhdr": [
+  [
+   "sndhdr",
+   null
+  ]
+ ],
+ "xml.parsers.expat.model": [
+  [
+   "xml.parsers.expat.model",
+   null
+  ]
+ ],
+ "gc": [
+  [
+   "gc module",
+   null
+  ],
+  [
+   "gcmodule",
+   null
+  ],
+  [
+   "import gc",
+   null
+  ],
+  [
+   "gc.collect",
+   null
+  ]
+ ],
+ "pwd": [
+  [
+   "pwd module",
+   null
+  ],
+  [
+   "pwdmodule",
+   null
+  ],
+  [
+   "import pwd",
+   null
+  ]
+ ],
+ "chunk": [
+  [
+   "chunk module",
+   "python"
+  ]
+ ],
+ "dbm.sqlite3": [
+  [
+   "dbm.sqlite3",
+   null
+  ]
+ ],
+ "crypt": [
+  [
+   "crypt",
+   "python"
+  ],
+  [
+   "crypt module",
+   "python"
+  ]
+ ],
+ "email.message": [
+  [
+   "email.message",
+   null
+  ]
+ ],
+ "tkinter.colorchooser": [
+  [
+   "tkinter.colorchooser",
+   null
+  ],
+  [
+   "tkinter colorchooser",
+   null
+  ]
+ ],
+ "ntpath": [
+  [
+   "ntpath",
+   null
+  ]
+ ],
+ "email.mime.nonmultipart": [
+  [
+   "email.mime.nonmultipart",
+   null
+  ]
+ ],
+ "turtledemo": [
+  [
+   "turtledemo",
+   null
+  ]
+ ],
+ "test.support.bytecode_helper": [
+  [
+   "test.support.bytecode_helper",
+   null
+  ]
+ ],
+ "test.support.warnings_helper": [
+  [
+   "test.support.warnings_helper",
+   null
+  ]
+ ],
+ "xml.sax.handler": [
+  [
+   "xml.sax.handler",
+   null
+  ]
+ ],
+ "cgitb": [
+  [
+   "cgitb",
+   null
+  ]
+ ],
+ "bdb": [
+  [
+   "bdb",
+   "debugger"
+  ],
+  [
+   "bdb",
+   "python"
+  ]
+ ],
+ "encodings.idna": [
+  [
+   "encodings.idna",
+   null
+  ]
+ ],
+ "test.support.socket_helper": [],
+ "xml.parsers.expat.errors": [
+  [
+   "xml.parsers.expat.errors",
+   null
+  ]
+ ],
+ "symtable": [
+  [
+   "symtable",
+   "python"
+  ],
+  [
+   "symtablemodule",
+   null
+  ]
+ ],
+ "test.support.script_helper": []
+}

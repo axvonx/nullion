@@ -1,0 +1,607 @@
+{
+ "EJS": [
+  [
+   "ejs",
+   "template"
+  ],
+  [
+   "embedded javascript",
+   null
+  ]
+ ],
+ "Thymeleaf": [
+  [
+   "thymeleaf",
+   null
+  ]
+ ],
+ "HTML::Template": [
+  [
+   "html::template",
+   null
+  ]
+ ],
+ "ERuby": [
+  [
+   "erb",
+   "ruby"
+  ],
+  [
+   "embedded ruby",
+   null
+  ],
+  [
+   "eruby",
+   null
+  ]
+ ],
+ "etlua": [
+  [
+   "etlua",
+   null
+  ]
+ ],
+ "Dust": [
+  [
+   "dustjs",
+   null
+  ],
+  [
+   "dust",
+   "template"
+  ]
+ ],
+ "Erubis": [
+  [
+   "erubis",
+   null
+  ]
+ ],
+ "doT": [
+  [
+   "dot.js",
+   null
+  ],
+  [
+   "dot",
+   "template"
+  ]
+ ],
+ "Askama": [
+  [
+   "askama",
+   null
+  ]
+ ],
+ "Template Attribute Language": [
+  [
+   "template attribute language",
+   null
+  ],
+  [
+   "tal",
+   "zope"
+  ]
+ ],
+ "Pystache": [
+  [
+   "pystache",
+   null
+  ]
+ ],
+ "Plush": [
+  [
+   "plush",
+   "buffalo"
+  ],
+  [
+   "plush",
+   "template"
+  ]
+ ],
+ "FreeMarker": [
+  [
+   "freemarker",
+   null
+  ],
+  [
+   "ftl",
+   "freemarker"
+  ]
+ ],
+ "Haml": [
+  [
+   "haml",
+   null
+  ]
+ ],
+ "Lustache": [
+  [
+   "lustache",
+   null
+  ]
+ ],
+ "Open Power Template": [
+  [
+   "open power template",
+   null
+  ]
+ ],
+ "Twirl": [
+  [
+   "twirl",
+   "play"
+  ],
+  [
+   "twirl",
+   "template"
+  ]
+ ],
+ "Latte": [
+  [
+   "latte",
+   "template"
+  ],
+  [
+   "latte",
+   "nette"
+  ]
+ ],
+ "eco": [
+  [
+   "embedded coffeescript",
+   null
+  ],
+  [
+   "eco",
+   "coffeescript"
+  ]
+ ],
+ "Inja": [
+  [
+   "inja",
+   "template"
+  ],
+  [
+   "inja",
+   "c++"
+  ]
+ ],
+ "marko": [
+  [
+   "marko",
+   "template"
+  ],
+  [
+   "marko",
+   "javascript"
+  ]
+ ],
+ "Liquid": [
+  [
+   "liquid",
+   "template"
+  ],
+  [
+   "shopify liquid",
+   null
+  ],
+  [
+   "liquid templates",
+   null
+  ]
+ ],
+ "Handlebars": [
+  [
+   "handlebars",
+   null
+  ],
+  [
+   "handlebars.js",
+   null
+  ],
+  [
+   "hbs",
+   "template"
+  ]
+ ],
+ "Velocity": [
+  [
+   "apache velocity",
+   null
+  ],
+  [
+   "velocity",
+   "template"
+  ]
+ ],
+ "Jakarta Server Pages": [
+  [
+   "jakarta server pages",
+   null
+  ],
+  [
+   "javaserver pages",
+   null
+  ],
+  [
+   "jsp",
+   "servlet"
+  ]
+ ],
+ "Twig": [
+  [
+   "twig",
+   "template"
+  ],
+  [
+   "twig",
+   "php"
+  ]
+ ],
+ "hmpl": [
+  [
+   "hmpl",
+   "template"
+  ],
+  [
+   "hmpl",
+   "html"
+  ]
+ ],
+ "StringTemplate": [
+  [
+   "stringtemplate",
+   null
+  ]
+ ],
+ "Pebble": [
+  [
+   "pebble",
+   "template"
+  ],
+  [
+   "pebble",
+   "java"
+  ]
+ ],
+ "Mako": [
+  [
+   "mako",
+   "template"
+  ],
+  [
+   "mako",
+   "python"
+  ]
+ ],
+ "swig": [
+  [
+   "swig",
+   "template"
+  ],
+  [
+   "swig",
+   "node"
+  ]
+ ],
+ "Erubi": [
+  [
+   "erubi",
+   null
+  ]
+ ],
+ "Smarty": [
+  [
+   "smarty",
+   "template"
+  ],
+  [
+   "smarty",
+   "php"
+  ]
+ ],
+ "Nunjucks": [
+  [
+   "nunjucks",
+   null
+  ]
+ ],
+ "Django templates": [
+  [
+   "django templates",
+   null
+  ],
+  [
+   "django template language",
+   null
+  ],
+  [
+   "dtl",
+   "django"
+  ]
+ ],
+ "Blade": [
+  [
+   "blade",
+   "laravel"
+  ],
+  [
+   "blade",
+   "template"
+  ]
+ ],
+ "Selmer": [
+  [
+   "selmer",
+   "clojure"
+  ],
+  [
+   "selmer",
+   "template"
+  ]
+ ],
+ "Grantlee": [
+  [
+   "grantlee",
+   null
+  ]
+ ],
+ "Chameleon": [
+  [
+   "chameleon",
+   "template"
+  ],
+  [
+   "chameleon",
+   "zope"
+  ]
+ ],
+ "xtemplate": [
+  [
+   "xtemplate",
+   null
+  ]
+ ],
+ "Jinja": [
+  [
+   "jinja",
+   "template"
+  ],
+  [
+   "jinja2",
+   null
+  ]
+ ],
+ "Tenjin": [
+  [
+   "tenjin",
+   "template"
+  ],
+  [
+   "tenjin",
+   "python"
+  ]
+ ],
+ "Groovy templates": [
+  [
+   "groovy templates",
+   null
+  ],
+  [
+   "groovy",
+   "template"
+  ]
+ ],
+ "Hogan": [
+  [
+   "hogan.js",
+   null
+  ],
+  [
+   "hogan",
+   "mustache"
+  ]
+ ],
+ "Closure Templates": [
+  [
+   "closure templates",
+   null
+  ],
+  [
+   "google closure templates",
+   null
+  ]
+ ],
+ "ctemplate": [
+  [
+   "ctemplate",
+   null
+  ],
+  [
+   "google ctemplate",
+   null
+  ]
+ ],
+ "Embperl": [
+  [
+   "embperl",
+   null
+  ]
+ ],
+ "MiniJinja": [
+  [
+   "minijinja",
+   null
+  ]
+ ],
+ "Quicktemplate": [
+  [
+   "quicktemplate",
+   null
+  ]
+ ],
+ "Pongo2": [
+  [
+   "pongo2",
+   null
+  ]
+ ],
+ "Go templates": [
+  [
+   "go templates",
+   null
+  ],
+  [
+   "go template",
+   null
+  ],
+  [
+   "golang templates",
+   null
+  ]
+ ],
+ "EEx": [
+  [
+   "eex",
+   "elixir"
+  ],
+  [
+   "embedded elixir",
+   null
+  ]
+ ],
+ "Eta": [
+  [
+   "eta",
+   "template"
+  ],
+  [
+   "eta",
+   "javascript"
+  ]
+ ],
+ "Slim": [
+  [
+   "slim",
+   "template"
+  ],
+  [
+   "slim",
+   "ruby"
+  ]
+ ],
+ "Template Toolkit": [
+  [
+   "template toolkit",
+   null
+  ],
+  [
+   "text template transformation toolkit",
+   null
+  ]
+ ],
+ "Genshi": [
+  [
+   "genshi",
+   null
+  ]
+ ],
+ "Tera": [
+  [
+   "tera",
+   "template"
+  ],
+  [
+   "tera",
+   "rust"
+  ]
+ ],
+ "Razor": [
+  [
+   "razor",
+   "asp.net"
+  ],
+  [
+   "razor",
+   "template"
+  ],
+  [
+   "razor syntax",
+   null
+  ]
+ ],
+ "Jet": [
+  [
+   "jet",
+   "template"
+  ],
+  [
+   "jet",
+   "golang"
+  ]
+ ],
+ "Jinjava": [
+  [
+   "jinjava",
+   null
+  ]
+ ],
+ "Squirrelly": [
+  [
+   "squirrelly",
+   null
+  ]
+ ],
+ "Text::Template": [],
+ "Cheetah": [
+  [
+   "cheetahtemplate",
+   null
+  ],
+  [
+   "cheetah",
+   "template"
+  ]
+ ],
+ "JTE": [
+  [
+   "jte",
+   "template"
+  ],
+  [
+   "java template engine",
+   null
+  ]
+ ],
+ "Pug": [
+  [
+   "pug",
+   "template"
+  ],
+  [
+   "pug",
+   "jade"
+  ]
+ ],
+ "Plates": [
+  [
+   "plates",
+   "php"
+  ],
+  [
+   "plates",
+   "template"
+  ]
+ ],
+ "Mustache": [
+  [
+   "mustache",
+   "template"
+  ],
+  [
+   "mustache.js",
+   null
+  ]
+ ]
+}

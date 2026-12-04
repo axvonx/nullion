@@ -1,0 +1,794 @@
+{
+ "xoshiro512**": [
+  [
+   "xoshiro512**",
+   null
+  ],
+  [
+   "xoshiro512",
+   null
+  ]
+ ],
+ "Middle-square method": [
+  [
+   "middle-square method",
+   null
+  ],
+  [
+   "middle square method",
+   null
+  ],
+  [
+   "von neumann",
+   "middle-square"
+  ]
+ ],
+ "xoshiro256++": [
+  [
+   "xoshiro256++",
+   null
+  ]
+ ],
+ "SplitMix": [
+  [
+   "splitmix",
+   null
+  ],
+  [
+   "splitmix64",
+   null
+  ],
+  [
+   "splittablerandom",
+   null
+  ]
+ ],
+ "Xorgens": [
+  [
+   "xorgens",
+   null
+  ]
+ ],
+ "Salsa20": [
+  [
+   "salsa20",
+   "random"
+  ],
+  [
+   "salsa20",
+   "prng"
+  ],
+  [
+   "salsa20",
+   "stream"
+  ]
+ ],
+ "xoshiro128**": [
+  [
+   "xoshiro128**",
+   null
+  ]
+ ],
+ "sfc64": [
+  [
+   "sfc64",
+   null
+  ]
+ ],
+ "Linear congruential generator": [
+  [
+   "linear congruential generator",
+   null
+  ],
+  [
+   "linear congruential",
+   null
+  ],
+  [
+   "lcg",
+   "random"
+  ]
+ ],
+ "Shrinking generator": [
+  [
+   "shrinking generator",
+   null
+  ]
+ ],
+ "ChaCha20": [
+  [
+   "chacha20",
+   null
+  ],
+  [
+   "chacha",
+   "cipher"
+  ],
+  [
+   "chacha20 csprng",
+   null
+  ]
+ ],
+ "MT19937-64": [
+  [
+   "mt19937-64",
+   null
+  ],
+  [
+   "mersennetwister64",
+   null
+  ],
+  [
+   "mt19937",
+   "64"
+  ]
+ ],
+ "Middle-square Weyl sequence": [
+  [
+   "middle-square weyl sequence",
+   null
+  ],
+  [
+   "middle square weyl",
+   null
+  ]
+ ],
+ "Coveyou generator": [
+  [
+   "coveyou",
+   "random"
+  ],
+  [
+   "coveyou generator",
+   null
+  ]
+ ],
+ "Borosh-Niederreiter generator": [
+  [
+   "borosh-niederreiter",
+   null
+  ],
+  [
+   "borosh13",
+   null
+  ]
+ ],
+ "Combined linear congruential generator": [
+  [
+   "combined linear congruential generator",
+   null
+  ],
+  [
+   "clcg",
+   "random"
+  ]
+ ],
+ "Lagged Fibonacci generator": [
+  [
+   "lagged fibonacci",
+   null
+  ],
+  [
+   "lagged fibonacci generator",
+   null
+  ],
+  [
+   "lfg",
+   "random"
+  ]
+ ],
+ "PCG-XSH-RR": [
+  [
+   "pcg-xsh-rr",
+   null
+  ],
+  [
+   "pcgxshrr32",
+   null
+  ],
+  [
+   "xsh-rr",
+   null
+  ]
+ ],
+ "Feedback with Carry Shift Registers": [
+  [
+   "feedback with carry shift registers",
+   null
+  ],
+  [
+   "fcsr",
+   "register"
+  ]
+ ],
+ "Jenkins small fast generator": [
+  [
+   "jenkins small fast",
+   null
+  ],
+  [
+   "jsf",
+   "random"
+  ],
+  [
+   "jenkinssmallfast32",
+   null
+  ]
+ ],
+ "xoshiro256**": [
+  [
+   "xoshiro256**",
+   null
+  ],
+  [
+   "xoshiro256",
+   null
+  ],
+  [
+   "xoshiro",
+   null
+  ]
+ ],
+ "xorshift": [
+  [
+   "xorshift",
+   null
+  ],
+  [
+   "xorshift32",
+   null
+  ],
+  [
+   "xorshift128",
+   null
+  ]
+ ],
+ "Multiply-with-carry": [
+  [
+   "multiply-with-carry",
+   null
+  ],
+  [
+   "multiply with carry",
+   null
+  ],
+  [
+   "mwc",
+   "random"
+  ]
+ ],
+ "KISS": [
+  [
+   "kiss",
+   "random"
+  ],
+  [
+   "keep it simple stupid",
+   "random"
+  ],
+  [
+   "kiss",
+   "marsaglia"
+  ]
+ ],
+ "xoshiro256+": [
+  [
+   "xoshiro256+",
+   null
+  ]
+ ],
+ "ChaCha12": [
+  [
+   "chacha12",
+   null
+  ]
+ ],
+ "R250": [
+  [
+   "r250",
+   "random"
+  ],
+  [
+   "r250",
+   "shift"
+  ]
+ ],
+ "xoroshiro128**": [
+  [
+   "xoroshiro128**",
+   null
+  ]
+ ],
+ "Blum Blum Shub": [
+  [
+   "blum blum shub",
+   null
+  ],
+  [
+   "bbs",
+   "random"
+  ]
+ ],
+ "Doty-Humphrey small fast counting generator": [
+  [
+   "doty-humphrey",
+   null
+  ],
+  [
+   "small fast counting generator",
+   null
+  ]
+ ],
+ "ACORN": [
+  [
+   "acorn",
+   "random"
+  ],
+  [
+   "additive congruential random number generator",
+   null
+  ]
+ ],
+ "Fortuna": [
+  [
+   "fortuna",
+   "random"
+  ],
+  [
+   "fortuna",
+   "prng"
+  ],
+  [
+   "fortuna",
+   "entropy"
+  ]
+ ],
+ "Philox": [
+  [
+   "philox",
+   null
+  ],
+  [
+   "philox4x32",
+   null
+  ],
+  [
+   "philox4x64",
+   null
+  ]
+ ],
+ "Linear-feedback shift register": [
+  [
+   "linear-feedback shift register",
+   null
+  ],
+  [
+   "linear feedback shift register",
+   null
+  ],
+  [
+   "lfsr",
+   null
+  ]
+ ],
+ "HMAC_DRBG": [
+  [
+   "hmac_drbg",
+   null
+  ],
+  [
+   "hmac-drbg",
+   null
+  ]
+ ],
+ "RANLUX": [
+  [
+   "ranlux",
+   null
+  ],
+  [
+   "ranlxd",
+   null
+  ],
+  [
+   "ranlxs",
+   null
+  ]
+ ],
+ "CTR_DRBG": [
+  [
+   "ctr_drbg",
+   null
+  ],
+  [
+   "ctr-drbg",
+   null
+  ]
+ ],
+ "Xorshift1024*": [
+  [
+   "xorshift1024*",
+   null
+  ],
+  [
+   "xorshift1024",
+   null
+  ]
+ ],
+ "Inversive congruential generator": [
+  [
+   "inversive congruential generator",
+   null
+  ],
+  [
+   "inversive congruential",
+   null
+  ],
+  [
+   "icg",
+   "random"
+  ]
+ ],
+ "Micali-Schnorr generator": [
+  [
+   "micali-schnorr",
+   null
+  ],
+  [
+   "micali schnorr",
+   null
+  ]
+ ],
+ "xoroshiro128++": [
+  [
+   "xoroshiro128++",
+   null
+  ]
+ ],
+ "TinyMT": [
+  [
+   "tinymt",
+   null
+  ]
+ ],
+ "Squares": [
+  [
+   "squares",
+   "counter-based"
+  ],
+  [
+   "squares rng",
+   null
+  ]
+ ],
+ "Mersenne Twister": [
+  [
+   "mersenne twister",
+   null
+  ],
+  [
+   "mt19937",
+   null
+  ]
+ ],
+ "Knuth's subtractive generator": [
+  [
+   "knuth subtractive",
+   "random"
+  ],
+  [
+   "ran3",
+   "knuth"
+  ]
+ ],
+ "MIXMAX": [
+  [
+   "mixmax",
+   null
+  ]
+ ],
+ "MRG32k3a": [
+  [
+   "mrg32k3a",
+   null
+  ]
+ ],
+ "PCG-XSL-RR": [
+  [
+   "pcg-xsl-rr",
+   null
+  ],
+  [
+   "xsl-rr",
+   "pcg"
+  ]
+ ],
+ "Tausworthe generator": [
+  [
+   "tausworthe",
+   null
+  ],
+  [
+   "taus113",
+   null
+  ],
+  [
+   "taus88",
+   null
+  ]
+ ],
+ "xorshift128+": [
+  [
+   "xorshift128+",
+   null
+  ],
+  [
+   "xorshift128plus",
+   null
+  ]
+ ],
+ "Threefry": [
+  [
+   "threefry",
+   null
+  ]
+ ],
+ "Blum-Micali": [
+  [
+   "blum-micali",
+   null
+  ],
+  [
+   "blum micali",
+   null
+  ]
+ ],
+ "ARS": [
+  [
+   "ars",
+   "philox"
+  ],
+  [
+   "ars",
+   "counter-based"
+  ]
+ ],
+ "WELL": [
+  [
+   "well",
+   "random"
+  ],
+  [
+   "well19937a",
+   null
+  ],
+  [
+   "well512a",
+   null
+  ],
+  [
+   "well equidistributed long-period linear",
+   null
+  ]
+ ],
+ "SFMT": [
+  [
+   "sfmt",
+   null
+  ],
+  [
+   "simd-oriented fast mersenne twister",
+   null
+  ]
+ ],
+ "xorwow": [
+  [
+   "xorwow",
+   null
+  ]
+ ],
+ "GFSR": [
+  [
+   "gfsr",
+   null
+  ],
+  [
+   "generalized feedback shift register",
+   null
+  ]
+ ],
+ "xoroshiro": [
+  [
+   "xoroshiro",
+   null
+  ],
+  [
+   "xoroshiro128+",
+   null
+  ],
+  [
+   "xoroshiro128",
+   null
+  ]
+ ],
+ "Romu": [
+  [
+   "romu",
+   "random"
+  ],
+  [
+   "romutrio",
+   null
+  ],
+  [
+   "romuduojr",
+   null
+  ]
+ ],
+ "ISAAC": [
+  [
+   "isaac",
+   "random"
+  ],
+  [
+   "isaac64",
+   null
+  ],
+  [
+   "isaac",
+   "cipher"
+  ]
+ ],
+ "RANMAR": [
+  [
+   "ranmar",
+   null
+  ]
+ ],
+ "Wichmann-Hill": [
+  [
+   "wichmann-hill",
+   null
+  ],
+  [
+   "wichmann hill",
+   null
+  ]
+ ],
+ "Subtract with carry": [
+  [
+   "subtract with carry",
+   null
+  ],
+  [
+   "subtract-with-carry",
+   null
+  ],
+  [
+   "subtract with borrow",
+   null
+  ]
+ ],
+ "Hash_DRBG": [
+  [
+   "hash_drbg",
+   null
+  ],
+  [
+   "hash-drbg",
+   null
+  ]
+ ],
+ "Combined multiple recursive generator": [
+  [
+   "combined multiple recursive generator",
+   null
+  ],
+  [
+   "cmrg",
+   "random"
+  ]
+ ],
+ "LXM": [
+  [
+   "lxm",
+   "random"
+  ],
+  [
+   "l64x128mix",
+   null
+  ]
+ ],
+ "Xorshift*": [
+  [
+   "xorshift*",
+   null
+  ],
+  [
+   "xorshift64*",
+   null
+  ]
+ ],
+ "Multiple recursive generator": [
+  [
+   "multiple recursive generator",
+   null
+  ],
+  [
+   "mrg",
+   "random"
+  ]
+ ],
+ "PCG": [
+  [
+   "pcg",
+   "random"
+  ],
+  [
+   "permuted congruential generator",
+   null
+  ],
+  [
+   "pcg64",
+   null
+  ]
+ ],
+ "Dual EC DRBG": [
+  [
+   "dual ec drbg",
+   null
+  ],
+  [
+   "dual_ec_drbg",
+   null
+  ],
+  [
+   "dual ec",
+   null
+  ]
+ ],
+ "dSFMT": [
+  [
+   "dsfmt",
+   null
+  ]
+ ],
+ "Yarrow": [
+  [
+   "yarrow",
+   "random"
+  ],
+  [
+   "yarrow",
+   "entropy"
+  ]
+ ],
+ "Lehmer generator": [
+  [
+   "lehmer generator",
+   null
+  ],
+  [
+   "lehmer random number generator",
+   null
+  ],
+  [
+   "lehmer rng",
+   null
+  ]
+ ],
+ "Park-Miller minimal standard": [
+  [
+   "park-miller",
+   null
+  ],
+  [
+   "minstd",
+   null
+  ],
+  [
+   "minimal standard",
+   "random"
+  ]
+ ]
+}

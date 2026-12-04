@@ -1,0 +1,766 @@
+{
+ "vm.lowmem_reserve_ratio": [
+  [
+   "vm.lowmem_reserve_ratio",
+   null
+  ],
+  [
+   "lowmem_reserve_ratio",
+   null
+  ]
+ ],
+ "net.ipv4.tcp_fastopen": [
+  [
+   "net.ipv4.tcp_fastopen",
+   null
+  ],
+  [
+   "tcp_fastopen",
+   "sysctl"
+  ],
+  [
+   "/proc/sys/net/ipv4/tcp_fastopen",
+   null
+  ]
+ ],
+ "net.core.optmem_max": [
+  [
+   "net.core.optmem_max",
+   null
+  ],
+  [
+   "optmem_max",
+   null
+  ]
+ ],
+ "net.netfilter.nf_conntrack_expect_max": [
+  [
+   "net.netfilter.nf_conntrack_expect_max",
+   null
+  ],
+  [
+   "nf_conntrack_expect_max",
+   null
+  ]
+ ],
+ "net.ipv4.ip_forward": [
+  [
+   "net.ipv4.ip_forward",
+   null
+  ],
+  [
+   "ip_forward",
+   null
+  ],
+  [
+   "/proc/sys/net/ipv4/ip_forward",
+   null
+  ]
+ ],
+ "vm.min_unmapped_ratio": [
+  [
+   "vm.min_unmapped_ratio",
+   null
+  ]
+ ],
+ "net.ipv4.tcp_syncookies": [
+  [
+   "net.ipv4.tcp_syncookies",
+   null
+  ],
+  [
+   "tcp_syncookies",
+   null
+  ],
+  [
+   "syncookies",
+   "tcp"
+  ]
+ ],
+ "kernel.modules_disabled": [
+  [
+   "kernel.modules_disabled",
+   null
+  ],
+  [
+   "modules_disabled",
+   null
+  ]
+ ],
+ "net.ipv4.tcp_challenge_ack_limit": [
+  [
+   "net.ipv4.tcp_challenge_ack_limit",
+   null
+  ],
+  [
+   "tcp_challenge_ack_limit",
+   null
+  ]
+ ],
+ "kernel.core_pipe_limit": [],
+ "kernel.hardlockup_panic": [
+  [
+   "kernel.hardlockup_panic",
+   null
+  ],
+  [
+   "hardlockup_panic",
+   null
+  ]
+ ],
+ "fs.pipe-max-size": [
+  [
+   "fs.pipe-max-size",
+   null
+  ],
+  [
+   "pipe-max-size",
+   null
+  ]
+ ],
+ "vm.mmap_min_addr": [
+  [
+   "vm.mmap_min_addr",
+   null
+  ],
+  [
+   "mmap_min_addr",
+   null
+  ]
+ ],
+ "kernel.nmi_watchdog": [
+  [
+   "kernel.nmi_watchdog",
+   null
+  ],
+  [
+   "nmi_watchdog",
+   null
+  ]
+ ],
+ "vm.nr_hugepages": [
+  [
+   "vm.nr_hugepages",
+   null
+  ],
+  [
+   "nr_hugepages",
+   null
+  ]
+ ],
+ "dev.tty.ldisc_autoload": [
+  [
+   "dev.tty.ldisc_autoload",
+   null
+  ],
+  [
+   "ldisc_autoload",
+   null
+  ]
+ ],
+ "kernel.sched_util_clamp_max": [
+  [
+   "kernel.sched_util_clamp_max",
+   null
+  ],
+  [
+   "sched_util_clamp_max",
+   null
+  ]
+ ],
+ "net.core.netdev_max_backlog": [
+  [
+   "net.core.netdev_max_backlog",
+   null
+  ],
+  [
+   "netdev_max_backlog",
+   null
+  ]
+ ],
+ "net.core.rmem_max": [
+  [
+   "net.core.rmem_max",
+   null
+  ],
+  [
+   "rmem_max",
+   null
+  ],
+  [
+   "/proc/sys/net/core/rmem_max",
+   null
+  ]
+ ],
+ "user.max_user_namespaces": [
+  [
+   "user.max_user_namespaces",
+   null
+  ],
+  [
+   "max_user_namespaces",
+   null
+  ]
+ ],
+ "kernel.core_file_note_size_limit": [],
+ "kernel.perf_event_paranoid": [
+  [
+   "kernel.perf_event_paranoid",
+   null
+  ],
+  [
+   "perf_event_paranoid",
+   null
+  ]
+ ],
+ "kernel.yama.ptrace_scope": [
+  [
+   "kernel.yama.ptrace_scope",
+   null
+  ],
+  [
+   "ptrace_scope",
+   null
+  ]
+ ],
+ "net.netfilter.nf_conntrack_max": [
+  [
+   "net.netfilter.nf_conntrack_max",
+   null
+  ],
+  [
+   "nf_conntrack_max",
+   null
+  ],
+  [
+   "ip_conntrack_max",
+   null
+  ]
+ ],
+ "kernel.panic": [
+  [
+   "kernel.panic",
+   "sysctl"
+  ],
+  [
+   "/proc/sys/kernel/panic",
+   null
+  ]
+ ],
+ "vm.page-cluster": [
+  [
+   "vm.page-cluster",
+   null
+  ],
+  [
+   "page-cluster",
+   "swap"
+  ]
+ ],
+ "kernel.kptr_restrict": [
+  [
+   "kernel.kptr_restrict",
+   null
+  ],
+  [
+   "kptr_restrict",
+   null
+  ]
+ ],
+ "kernel.io_uring_disabled": [
+  [
+   "kernel.io_uring_disabled",
+   null
+  ],
+  [
+   "io_uring_disabled",
+   null
+  ]
+ ],
+ "user.max_ipc_namespaces": [
+  [
+   "user.max_ipc_namespaces",
+   null
+  ],
+  [
+   "max_ipc_namespaces",
+   null
+  ]
+ ],
+ "kernel.oops_limit": [
+  [
+   "kernel.oops_limit",
+   null
+  ],
+  [
+   "oops_limit",
+   null
+  ]
+ ],
+ "net.ipv4.tcp_tw_reuse": [
+  [
+   "net.ipv4.tcp_tw_reuse",
+   null
+  ],
+  [
+   "tcp_tw_reuse",
+   null
+  ],
+  [
+   "tw_reuse",
+   "tcp"
+  ]
+ ],
+ "fs.inotify.max_user_watches": [
+  [
+   "fs.inotify.max_user_watches",
+   null
+  ],
+  [
+   "max_user_watches",
+   null
+  ],
+  [
+   "/proc/sys/fs/inotify/max_user_watches",
+   null
+  ]
+ ],
+ "kernel.printk": [
+  [
+   "kernel.printk",
+   null
+  ],
+  [
+   "/proc/sys/kernel/printk",
+   null
+  ]
+ ],
+ "debug.exception-trace": [
+  [
+   "debug.exception-trace",
+   null
+  ],
+  [
+   "exception-trace",
+   null
+  ]
+ ],
+ "vm.zone_reclaim_mode": [
+  [
+   "vm.zone_reclaim_mode",
+   null
+  ]
+ ],
+ "net.core.somaxconn": [
+  [
+   "somaxconn",
+   null
+  ],
+  [
+   "net.core.somaxconn",
+   null
+  ]
+ ],
+ "fs.file-max": [
+  [
+   "fs.file-max",
+   null
+  ],
+  [
+   "file-max",
+   null
+  ],
+  [
+   "/proc/sys/fs/file-max",
+   null
+  ]
+ ],
+ "vm.min_free_kbytes": [
+  [
+   "vm.min_free_kbytes",
+   null
+  ],
+  [
+   "min_free_kbytes",
+   null
+  ]
+ ],
+ "net.core.bpf_jit_enable": [
+  [
+   "net.core.bpf_jit_enable",
+   null
+  ],
+  [
+   "bpf_jit_enable",
+   null
+  ]
+ ],
+ "kernel.hung_task_panic": [],
+ "fs.aio-max-nr": [
+  [
+   "fs.aio-max-nr",
+   null
+  ],
+  [
+   "aio-max-nr",
+   null
+  ]
+ ],
+ "vm.watermark_scale_factor": [
+  [
+   "vm.watermark_scale_factor",
+   null
+  ]
+ ],
+ "vm.overcommit_ratio": [
+  [
+   "vm.overcommit_ratio",
+   null
+  ],
+  [
+   "overcommit_ratio",
+   null
+  ]
+ ],
+ "vm.swappiness": [
+  [
+   "vm.swappiness",
+   null
+  ],
+  [
+   "swappiness",
+   null
+  ],
+  [
+   "vm_swappiness",
+   null
+  ]
+ ],
+ "abi.vsyscall32": [
+  [
+   "abi.vsyscall32",
+   null
+  ],
+  [
+   "vsyscall32",
+   null
+  ]
+ ],
+ "net.ipv4.tcp_timestamps": [
+  [
+   "net.ipv4.tcp_timestamps",
+   null
+  ],
+  [
+   "tcp_timestamps",
+   null
+  ]
+ ],
+ "kernel.unprivileged_bpf_disabled": [
+  [
+   "kernel.unprivileged_bpf_disabled",
+   null
+  ],
+  [
+   "unprivileged_bpf_disabled",
+   null
+  ]
+ ],
+ "net.ipv4.tcp_rfc1337": [
+  [
+   "net.ipv4.tcp_rfc1337",
+   null
+  ],
+  [
+   "tcp_rfc1337",
+   null
+  ]
+ ],
+ "vm.overcommit_memory": [
+  [
+   "overcommit_memory",
+   null
+  ],
+  [
+   "vm.overcommit_memory",
+   null
+  ]
+ ],
+ "net.ipv4.tcp_keepalive_time": [
+  [
+   "net.ipv4.tcp_keepalive_time",
+   null
+  ],
+  [
+   "tcp_keepalive_time",
+   null
+  ]
+ ],
+ "vm.oom_kill_allocating_task": [
+  [
+   "vm.oom_kill_allocating_task",
+   null
+  ],
+  [
+   "oom_kill_allocating_task",
+   null
+  ]
+ ],
+ "net.ipv4.tcp_pacing_ss_ratio": [
+  [
+   "net.ipv4.tcp_pacing_ss_ratio",
+   null
+  ],
+  [
+   "tcp_pacing_ss_ratio",
+   null
+  ]
+ ],
+ "net.core.default_qdisc": [
+  [
+   "net.core.default_qdisc",
+   null
+  ],
+  [
+   "default_qdisc",
+   null
+  ]
+ ],
+ "kernel.dmesg_restrict": [
+  [
+   "kernel.dmesg_restrict",
+   null
+  ],
+  [
+   "dmesg_restrict",
+   null
+  ]
+ ],
+ "net.ipv4.tcp_mtu_probing": [
+  [
+   "net.ipv4.tcp_mtu_probing",
+   null
+  ],
+  [
+   "tcp_mtu_probing",
+   null
+  ]
+ ],
+ "vm.max_map_count": [
+  [
+   "max_map_count",
+   null
+  ],
+  [
+   "vm.max_map_count",
+   null
+  ]
+ ],
+ "net.ipv4.tcp_pacing_ca_ratio": [
+  [
+   "net.ipv4.tcp_pacing_ca_ratio",
+   null
+  ],
+  [
+   "tcp_pacing_ca_ratio",
+   null
+  ]
+ ],
+ "net.ipv4.ip_local_port_range": [
+  [
+   "net.ipv4.ip_local_port_range",
+   null
+  ],
+  [
+   "ip_local_port_range",
+   null
+  ]
+ ],
+ "fs.protected_symlinks": [
+  [
+   "fs.protected_symlinks",
+   null
+  ],
+  [
+   "protected_symlinks",
+   null
+  ]
+ ],
+ "kernel.hung_task_timeout_secs": [
+  [
+   "kernel.hung_task_timeout_secs",
+   null
+  ],
+  [
+   "hung_task_timeout_secs",
+   null
+  ]
+ ],
+ "vm.dirty_background_ratio": [
+  [
+   "vm.dirty_background_ratio",
+   null
+  ]
+ ],
+ "kernel.softlockup_panic": [
+  [
+   "kernel.softlockup_panic",
+   null
+  ],
+  [
+   "softlockup_panic",
+   null
+  ]
+ ],
+ "vm.vfs_cache_pressure": [
+  [
+   "vm.vfs_cache_pressure",
+   null
+  ],
+  [
+   "vfs_cache_pressure",
+   null
+  ]
+ ],
+ "kernel.core_pattern": [],
+ "fs.suid_dumpable": [
+  [
+   "fs.suid_dumpable",
+   null
+  ],
+  [
+   "suid_dumpable",
+   null
+  ]
+ ],
+ "net.core.skb_defer_max": [
+  [
+   "net.core.skb_defer_max",
+   null
+  ],
+  [
+   "skb_defer_max",
+   null
+  ]
+ ],
+ "net.core.wmem_max": [
+  [
+   "net.core.wmem_max",
+   null
+  ],
+  [
+   "wmem_max",
+   null
+  ],
+  [
+   "/proc/sys/net/core/wmem_max",
+   null
+  ]
+ ],
+ "net.ipv4.icmp_echo_ignore_all": [
+  [
+   "net.ipv4.icmp_echo_ignore_all",
+   null
+  ],
+  [
+   "icmp_echo_ignore_all",
+   null
+  ]
+ ],
+ "dev.cdrom.lock": [
+  [
+   "dev.cdrom.lock",
+   null
+  ],
+  [
+   "/proc/sys/dev/cdrom/lock",
+   null
+  ]
+ ],
+ "kernel.unknown_nmi_panic": [
+  [
+   "kernel.unknown_nmi_panic",
+   null
+  ],
+  [
+   "unknown_nmi_panic",
+   null
+  ]
+ ],
+ "vm.panic_on_oom": [
+  [
+   "vm.panic_on_oom",
+   null
+  ],
+  [
+   "panic_on_oom",
+   null
+  ]
+ ],
+ "kernel.pid_max": [
+  [
+   "kernel.pid_max",
+   null
+  ],
+  [
+   "pid_max",
+   null
+  ],
+  [
+   "/proc/sys/kernel/pid_max",
+   null
+  ]
+ ],
+ "kernel.randomize_va_space": [
+  [
+   "randomize_va_space",
+   null
+  ],
+  [
+   "kernel.randomize_va_space",
+   null
+  ]
+ ],
+ "vm.min_slab_ratio": [
+  [
+   "vm.min_slab_ratio",
+   null
+  ]
+ ],
+ "vm.dirty_ratio": [
+  [
+   "vm.dirty_ratio",
+   null
+  ]
+ ],
+ "fs.nr_open": [
+  [
+   "fs.nr_open",
+   null
+  ],
+  [
+   "nr_open",
+   "sysctl"
+  ]
+ ],
+ "kernel.ftrace_dump_on_oops": [
+  [
+   "kernel.ftrace_dump_on_oops",
+   null
+  ],
+  [
+   "ftrace_dump_on_oops",
+   null
+  ]
+ ],
+ "kernel.kexec_load_limit_panic": [
+  [
+   "kernel.kexec_load_limit_panic",
+   null
+  ],
+  [
+   "kexec_load_limit_panic",
+   null
+  ]
+ ]
+}

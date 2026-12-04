@@ -1,0 +1,660 @@
+{
+ "HP Caliper": [
+  [
+   "hp caliper",
+   null
+  ],
+  [
+   "caliper",
+   "itanium"
+  ]
+ ],
+ "HPCToolkit": [
+  [
+   "hpctoolkit",
+   null
+  ]
+ ],
+ "SystemTap": [
+  [
+   "systemtap",
+   null
+  ],
+  [
+   "stap",
+   "systemtap"
+  ]
+ ],
+ "klockstat": [
+  [
+   "klockstat",
+   null
+  ]
+ ],
+ "prof": [
+  [
+   "prof",
+   "unix"
+  ],
+  [
+   "prof",
+   "profiling"
+  ]
+ ],
+ "tprof": [
+  [
+   "tprof",
+   null
+  ]
+ ],
+ "Flame graph": [
+  [
+   "flame graph",
+   null
+  ],
+  [
+   "flamegraph",
+   null
+  ],
+  [
+   "flame graphs",
+   null
+  ]
+ ],
+ "perf": [
+  [
+   "perf",
+   "profiling"
+  ],
+  [
+   "linux perf",
+   null
+  ],
+  [
+   "perf record",
+   null
+  ],
+  [
+   "perf stat",
+   null
+  ]
+ ],
+ "Pin": [
+  [
+   "intel pin",
+   null
+  ],
+  [
+   "pin",
+   "instrumentation"
+  ],
+  [
+   "pin",
+   "intel"
+  ]
+ ],
+ "Blackfire Profiler": [
+  [
+   "blackfire",
+   "profiler"
+  ]
+ ],
+ "llcstat": [
+  [
+   "llcstat",
+   null
+  ]
+ ],
+ "Instruments": [
+  [
+   "instruments",
+   "xcode"
+  ],
+  [
+   "xcode instruments",
+   null
+  ]
+ ],
+ "Gprof": [
+  [
+   "gprof",
+   null
+  ]
+ ],
+ "OProfile": [
+  [
+   "oprofile",
+   null
+  ]
+ ],
+ "likwid": [
+  [
+   "likwid",
+   null
+  ]
+ ],
+ "cargo-flamegraph": [
+  [
+   "cargo-flamegraph",
+   null
+  ],
+  [
+   "cargo flamegraph",
+   null
+  ]
+ ],
+ "LatencyTOP": [
+  [
+   "latencytop",
+   null
+  ]
+ ],
+ "Mudflap": [
+  [
+   "mudflap",
+   null
+  ]
+ ],
+ "Shark": [
+  [
+   "shark",
+   "profiler"
+  ],
+  [
+   "shark",
+   "apple"
+  ]
+ ],
+ "Score-P": [
+  [
+   "score-p",
+   null
+  ],
+  [
+   "scorep",
+   null
+  ]
+ ],
+ "PAPI": [
+  [
+   "papi",
+   "counters"
+  ],
+  [
+   "papi",
+   "performance"
+  ]
+ ],
+ "Insure++": [
+  [
+   "insure++",
+   null
+  ]
+ ],
+ "DHAT": [
+  [
+   "dhat",
+   "valgrind"
+  ],
+  [
+   "dhat",
+   "heap"
+  ],
+  [
+   "dynamic heap analysis tool",
+   null
+  ]
+ ],
+ "Time Profiler": [
+  [
+   "time profiler",
+   null
+  ]
+ ],
+ "Quantify": [
+  [
+   "rational quantify",
+   null
+  ],
+  [
+   "quantify",
+   "purify"
+  ]
+ ],
+ "pprof": [
+  [
+   "pprof",
+   null
+  ]
+ ],
+ "ftrace": [
+  [
+   "ftrace",
+   null
+  ]
+ ],
+ "TAU": [
+  [
+   "tau",
+   "profiling"
+  ],
+  [
+   "tau",
+   "tuning"
+  ],
+  [
+   "tau performance system",
+   null
+  ]
+ ],
+ "gprof2dot": [
+  [
+   "gprof2dot",
+   null
+  ]
+ ],
+ "VSTS Profiler": [
+  [
+   "visual studio profiler",
+   null
+  ],
+  [
+   "vsts profiler",
+   null
+  ]
+ ],
+ "Paraver": [
+  [
+   "paraver",
+   null
+  ]
+ ],
+ "Sysprof": [
+  [
+   "sysprof",
+   null
+  ]
+ ],
+ "Callgrind": [
+  [
+   "callgrind",
+   null
+  ]
+ ],
+ "Electric Fence": [
+  [
+   "electric fence",
+   null
+  ],
+  [
+   "efence",
+   null
+  ]
+ ],
+ "mtrace": [
+  [
+   "mtrace",
+   "malloc"
+  ],
+  [
+   "mtrace",
+   "glibc"
+  ]
+ ],
+ "Pixie": [
+  [
+   "pixie",
+   "profiler"
+  ],
+  [
+   "pixie",
+   "mips"
+  ]
+ ],
+ "offcputime": [
+  [
+   "offcputime",
+   null
+  ]
+ ],
+ "AQtime": [
+  [
+   "aqtime",
+   null
+  ]
+ ],
+ "Arm MAP": [
+  [
+   "arm map",
+   "profiler"
+  ],
+  [
+   "allinea map",
+   null
+  ]
+ ],
+ "Memcheck": [
+  [
+   "memcheck",
+   null
+  ]
+ ],
+ "memray": [
+  [
+   "memray",
+   null
+  ]
+ ],
+ "Vampir": [
+  [
+   "vampir",
+   "trace"
+  ],
+  [
+   "vampir",
+   null
+  ]
+ ],
+ "Sun Studio Performance Analyzer": [
+  [
+   "sun studio performance analyzer",
+   null
+  ],
+  [
+   "performance analyzer",
+   "solaris"
+  ]
+ ],
+ "Extrae": [
+  [
+   "extrae",
+   "paraver"
+  ],
+  [
+   "extrae",
+   null
+  ]
+ ],
+ "speedscope": [
+  [
+   "speedscope",
+   null
+  ]
+ ],
+ "dmalloc": [
+  [
+   "dmalloc",
+   null
+  ]
+ ],
+ "AddressSanitizer": [
+  [
+   "addresssanitizer",
+   null
+  ],
+  [
+   "asan",
+   "sanitizer"
+  ]
+ ],
+ "memleak": [
+  [
+   "memleak",
+   "bcc"
+  ],
+  [
+   "memleak",
+   "ebpf"
+  ]
+ ],
+ "Intel PCM": [
+  [
+   "intel pcm",
+   null
+  ],
+  [
+   "pcm",
+   "intel"
+  ],
+  [
+   "performance counter monitor",
+   null
+  ]
+ ],
+ "DTrace": [
+  [
+   "dtrace",
+   null
+  ]
+ ],
+ "gperftools": [
+  [
+   "gperftools",
+   null
+  ],
+  [
+   "google perftools",
+   null
+  ]
+ ],
+ "async-profiler": [
+  [
+   "async-profiler",
+   null
+  ],
+  [
+   "async profiler",
+   "java"
+  ]
+ ],
+ "VisualVM": [
+  [
+   "visualvm",
+   null
+  ],
+  [
+   "jvisualvm",
+   null
+  ]
+ ],
+ "py-spy": [
+  [
+   "py-spy",
+   null
+  ],
+  [
+   "pyspy",
+   null
+  ]
+ ],
+ "Massif": [
+  [
+   "massif",
+   "valgrind"
+  ],
+  [
+   "massif",
+   "profiler"
+  ]
+ ],
+ "Bootchart": [
+  [
+   "bootchart",
+   null
+  ]
+ ],
+ "Java Flight Recorder": [
+  [
+   "java flight recorder",
+   null
+  ],
+  [
+   "jdk flight recorder",
+   null
+  ],
+  [
+   "jfr",
+   "java"
+  ]
+ ],
+ "Cachegrind": [
+  [
+   "cachegrind",
+   null
+  ]
+ ],
+ "Firefox Profiler": [
+  [
+   "firefox profiler",
+   null
+  ],
+  [
+   "gecko profiler",
+   null
+  ]
+ ],
+ "VTune": [
+  [
+   "vtune",
+   null
+  ]
+ ],
+ "Chrome DevTools profiler": [
+  [
+   "chrome devtools",
+   "profiler"
+  ],
+  [
+   "devtools profiler",
+   null
+  ]
+ ],
+ "LeakSanitizer": [
+  [
+   "leaksanitizer",
+   null
+  ],
+  [
+   "lsan",
+   "leak"
+  ]
+ ],
+ "tcmalloc heap profiler": [
+  [
+   "tcmalloc",
+   "heap"
+  ],
+  [
+   "heap profiler",
+   "tcmalloc"
+  ]
+ ],
+ "jemalloc": [
+  [
+   "jemalloc",
+   "profiling"
+  ],
+  [
+   "jemalloc",
+   "heap"
+  ]
+ ],
+ "DynamoRIO": [
+  [
+   "dynamorio",
+   null
+  ]
+ ],
+ "AMD uProf": [
+  [
+   "amd uprof",
+   null
+  ],
+  [
+   "uprof",
+   null
+  ]
+ ],
+ "Purify": [
+  [
+   "purify",
+   "memory"
+  ],
+  [
+   "rational purify",
+   null
+  ]
+ ],
+ "JProfiler": [
+  [
+   "jprofiler",
+   null
+  ]
+ ],
+ "Hotspot": [
+  [
+   "hotspot",
+   "profiler"
+  ],
+  [
+   "hotspot",
+   "perf"
+  ]
+ ],
+ "line_profiler": [
+  [
+   "line profiler",
+   "python"
+  ]
+ ],
+ "cProfile": [
+  [
+   "cprofile",
+   null
+  ]
+ ],
+ "heaptrack": [
+  [
+   "heaptrack",
+   null
+  ]
+ ],
+ "Tracy": [
+  [
+   "tracy",
+   "profiler"
+  ],
+  [
+   "tracy",
+   "frame"
+  ]
+ ],
+ "KCachegrind": [
+  [
+   "kcachegrind",
+   null
+  ],
+  [
+   "qcachegrind",
+   null
+  ]
+ ],
+ "Scalasca": [
+  [
+   "scalasca",
+   null
+  ]
+ ],
+ "Valgrind": [
+  [
+   "valgrind",
+   null
+  ]
+ ],
+ "bpftrace": [
+  [
+   "bpftrace",
+   null
+  ]
+ ]
+}

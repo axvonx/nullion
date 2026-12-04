@@ -1,0 +1,608 @@
+{
+ "Simplex": [
+  [
+   "simplex",
+   "consensus"
+  ],
+  [
+   "simplex",
+   "blockchain"
+  ]
+ ],
+ "Viewstamped Replication": [
+  [
+   "viewstamped replication",
+   null
+  ]
+ ],
+ "Ben-Or": [
+  [
+   "ben-or",
+   "consensus"
+  ],
+  [
+   "ben-or",
+   "randomized"
+  ]
+ ],
+ "Mir-BFT": [
+  [
+   "mir-bft",
+   null
+  ],
+  [
+   "mirbft",
+   null
+  ]
+ ],
+ "Tendermint": [
+  [
+   "tendermint",
+   null
+  ]
+ ],
+ "Paxos": [
+  [
+   "paxos",
+   null
+  ],
+  [
+   "part-time parliament",
+   null
+  ]
+ ],
+ "Jolteon": [
+  [
+   "jolteon",
+   "consensus"
+  ],
+  [
+   "jolteon",
+   "hotstuff"
+  ]
+ ],
+ "Ouroboros": [
+  [
+   "ouroboros",
+   "cardano"
+  ],
+  [
+   "ouroboros praos",
+   null
+  ],
+  [
+   "ouroboros",
+   "proof-of-stake"
+  ]
+ ],
+ "Gasper": [
+  [
+   "gasper",
+   "ethereum"
+  ],
+  [
+   "gasper",
+   "casper"
+  ]
+ ],
+ "dBFT": [
+  [
+   "dbft",
+   "neo"
+  ],
+  [
+   "dbft",
+   "consensus"
+  ],
+  [
+   "delegated byzantine fault tolerance",
+   null
+  ]
+ ],
+ "Snowball": [
+  [
+   "snowball",
+   "avalanche"
+  ],
+  [
+   "snowball",
+   "consensus"
+  ]
+ ],
+ "Bullshark": [
+  [
+   "bullshark",
+   "dag"
+  ],
+  [
+   "bullshark",
+   "consensus"
+  ]
+ ],
+ "AlephBFT": [
+  [
+   "alephbft",
+   null
+  ],
+  [
+   "aleph bft",
+   null
+  ]
+ ],
+ "Slush": [
+  [
+   "slush",
+   "avalanche"
+  ],
+  [
+   "slush",
+   "snowball"
+  ]
+ ],
+ "Hashgraph": [
+  [
+   "hashgraph",
+   null
+  ],
+  [
+   "swirlds hashgraph",
+   null
+  ]
+ ],
+ "Zyzzyva": [
+  [
+   "zyzzyva",
+   null
+  ]
+ ],
+ "SBFT": [
+  [
+   "sbft",
+   "byzantine"
+  ],
+  [
+   "sbft",
+   "bft"
+  ]
+ ],
+ "Snowflake": [
+  [
+   "snowflake",
+   "avalanche"
+  ],
+  [
+   "snowflake",
+   "consensus"
+  ]
+ ],
+ "DiemBFT": [
+  [
+   "diembft",
+   null
+  ],
+  [
+   "librabft",
+   null
+  ]
+ ],
+ "Caesar": [
+  [
+   "caesar",
+   "consensus"
+  ],
+  [
+   "caesar",
+   "paxos"
+  ]
+ ],
+ "ParallelRaft": [
+  [
+   "parallelraft",
+   null
+  ],
+  [
+   "parallel raft",
+   "polarfs"
+  ]
+ ],
+ "DumBo": [
+  [
+   "dumbo",
+   "bft"
+  ],
+  [
+   "dumbo",
+   "asynchronous"
+  ]
+ ],
+ "Synod": [
+  [
+   "synod",
+   "paxos"
+  ],
+  [
+   "synod",
+   "lamport"
+  ]
+ ],
+ "Multi-Paxos": [
+  [
+   "multi-paxos",
+   null
+  ],
+  [
+   "multipaxos",
+   null
+  ]
+ ],
+ "M2Paxos": [
+  [
+   "m2paxos",
+   null
+  ]
+ ],
+ "Stellar Consensus Protocol": [
+  [
+   "stellar consensus protocol",
+   null
+  ],
+  [
+   "scp",
+   "stellar"
+  ],
+  [
+   "federated byzantine agreement",
+   null
+  ]
+ ],
+ "Ouroboros Genesis": [
+  [
+   "ouroboros genesis",
+   null
+  ]
+ ],
+ "Fast Paxos": [
+  [
+   "fast paxos",
+   null
+  ]
+ ],
+ "Byzantine Paxos": [
+  [
+   "byzantine paxos",
+   null
+  ],
+  [
+   "byzpaxos",
+   null
+  ]
+ ],
+ "Streamlet": [
+  [
+   "streamlet",
+   "consensus"
+  ],
+  [
+   "streamlet",
+   "blockchain"
+  ]
+ ],
+ "Phase Queen": [
+  [
+   "phase queen",
+   null
+  ]
+ ],
+ "Ripple Protocol Consensus Algorithm": [
+  [
+   "ripple protocol consensus algorithm",
+   null
+  ],
+  [
+   "rpca",
+   "ripple"
+  ],
+  [
+   "ripple consensus",
+   null
+  ]
+ ],
+ "Tangaroa": [
+  [
+   "tangaroa",
+   "raft"
+  ],
+  [
+   "tangaroa",
+   "byzantine"
+  ]
+ ],
+ "Disk Paxos": [
+  [
+   "disk paxos",
+   null
+  ]
+ ],
+ "ABA": [
+  [
+   "asynchronous binary agreement",
+   null
+  ],
+  [
+   "aba",
+   "consensus"
+  ],
+  [
+   "aba",
+   "byzantine"
+  ]
+ ],
+ "Kauri": [
+  [
+   "kauri",
+   "bft"
+  ],
+  [
+   "kauri",
+   "consensus"
+  ]
+ ],
+ "Mencius": [
+  [
+   "mencius",
+   "paxos"
+  ],
+  [
+   "mencius",
+   "replication"
+  ]
+ ],
+ "Bitcoin-NG": [
+  [
+   "bitcoin-ng",
+   null
+  ]
+ ],
+ "CASPaxos": [
+  [
+   "caspaxos",
+   null
+  ]
+ ],
+ "HotStuff": [
+  [
+   "hotstuff",
+   null
+  ],
+  [
+   "hotstuff",
+   "bft"
+  ]
+ ],
+ "Avalanche": [
+  [
+   "avalanche",
+   "consensus"
+  ],
+  [
+   "avalanche",
+   "snowball"
+  ]
+ ],
+ "Algorand": [
+  [
+   "algorand",
+   null
+  ]
+ ],
+ "Tenderbake": [
+  [
+   "tenderbake",
+   null
+  ]
+ ],
+ "Mysticeti": [
+  [
+   "mysticeti",
+   null
+  ]
+ ],
+ "Ouroboros Crypsinous": [
+  [
+   "ouroboros crypsinous",
+   null
+  ],
+  [
+   "crypsinous",
+   null
+  ]
+ ],
+ "XFT": [
+  [
+   "xft",
+   "byzantine"
+  ],
+  [
+   "xpaxos",
+   null
+  ]
+ ],
+ "Tusk": [
+  [
+   "tusk",
+   "narwhal"
+  ],
+  [
+   "tusk",
+   "dag"
+  ]
+ ],
+ "Cordial Miners": [
+  [
+   "cordial miners",
+   null
+  ]
+ ],
+ "Phase King": [
+  [
+   "phase king",
+   null
+  ]
+ ],
+ "Sync HotStuff": [
+  [
+   "sync hotstuff",
+   null
+  ]
+ ],
+ "EPaxos": [
+  [
+   "epaxos",
+   null
+  ],
+  [
+   "egalitarian paxos",
+   null
+  ]
+ ],
+ "Flexible Paxos": [
+  [
+   "flexible paxos",
+   null
+  ],
+  [
+   "fpaxos",
+   null
+  ]
+ ],
+ "Oral Messages": [
+  [
+   "oral messages",
+   "byzantine"
+  ]
+ ],
+ "Casper FFG": [
+  [
+   "casper ffg",
+   null
+  ],
+  [
+   "casper the friendly finality gadget",
+   null
+  ],
+  [
+   "casper",
+   "ethereum"
+  ]
+ ],
+ "Cheap Paxos": [
+  [
+   "cheap paxos",
+   null
+  ]
+ ],
+ "Chandra-Toueg": [
+  [
+   "chandra-toueg",
+   null
+  ]
+ ],
+ "Nakamoto consensus": [
+  [
+   "nakamoto consensus",
+   null
+  ]
+ ],
+ "Istanbul BFT": [
+  [
+   "istanbul bft",
+   null
+  ],
+  [
+   "ibft",
+   "consensus"
+  ],
+  [
+   "istanbul byzantine fault tolerance",
+   null
+  ]
+ ],
+ "Zab": [
+  [
+   "zab",
+   "zookeeper"
+  ],
+  [
+   "zookeeper atomic broadcast",
+   null
+  ]
+ ],
+ "Raft": [
+  [
+   "raft",
+   "consensus"
+  ],
+  [
+   "raft",
+   "leader"
+  ]
+ ],
+ "Dolev-Strong": [
+  [
+   "dolev-strong",
+   null
+  ]
+ ],
+ "Snowman": [
+  [
+   "snowman",
+   "avalanche"
+  ],
+  [
+   "snowman",
+   "consensus"
+  ]
+ ],
+ "HoneyBadgerBFT": [
+  [
+   "honeybadgerbft",
+   null
+  ],
+  [
+   "honey badger bft",
+   null
+  ]
+ ],
+ "Generalized Paxos": [
+  [
+   "generalized paxos",
+   null
+  ]
+ ],
+ "Aardvark": [
+  [
+   "aardvark",
+   "byzantine"
+  ],
+  [
+   "aardvark",
+   "bft"
+  ]
+ ],
+ "Vertical Paxos": [
+  [
+   "vertical paxos",
+   null
+  ]
+ ],
+ "PBFT": [
+  [
+   "pbft",
+   null
+  ],
+  [
+   "practical byzantine fault tolerance",
+   null
+  ]
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "measured": "2026-12-01",
+ "since": "2024-12-01",
+ "tide": {
+  "wiki": 0.587,
+  "hn": 0.85
+ },
+ "rises": {
+  "Prompt injection": {
+   "how": "both",
+   "signals": "hn \"prompt injection\": 1,202 in the two years to 2024-12, 2,938 since (2,148 of them in the last 12 months), by 681 people before and 2,010 since in 1,705 threads; wiki Prompt_injection: 2,097 readers a month in 2024-11, 6,716 now"
+  },
+  "Server-side request forgery": {
+   "how": "solo",
+   "signals": "hn \"ssrf\": 50 in the two years to 2024-12, 154 since (123 of them in the last 12 months), by 40 people before and 135 since in 132 threads; wiki Server-side_request_forgery: 1,048 readers a month in 2024-11, 4,735 now"
+  }
+ }
+}

@@ -1,0 +1,708 @@
+{
+ "const": [
+  [
+   "const",
+   "variable"
+  ],
+  [
+   "const",
+   "immutable"
+  ],
+  [
+   "final",
+   "keyword"
+  ]
+ ],
+ "async await": [
+  [
+   "async await",
+   null
+  ],
+  [
+   "async/await",
+   null
+  ]
+ ],
+ "list comprehension": [
+  [
+   "list comprehension",
+   null
+  ],
+  [
+   "list comprehensions",
+   null
+  ]
+ ],
+ "destructor": [
+  [
+   "destructor",
+   "programming"
+  ],
+  [
+   "destructors",
+   null
+  ],
+  [
+   "finalizer",
+   "object"
+  ]
+ ],
+ "destructuring": [
+  [
+   "destructuring",
+   null
+  ],
+  [
+   "destructuring assignment",
+   null
+  ],
+  [
+   "unpacking",
+   "tuple"
+  ]
+ ],
+ "multiple inheritance": [
+  [
+   "multiple inheritance",
+   null
+  ]
+ ],
+ "enum": [
+  [
+   "enum",
+   "type"
+  ],
+  [
+   "enumerated type",
+   null
+  ],
+  [
+   "enumeration",
+   "type"
+  ]
+ ],
+ "dynamic dispatch": [
+  [
+   "dynamic dispatch",
+   null
+  ]
+ ],
+ "switch statement": [
+  [
+   "switch statement",
+   null
+  ],
+  [
+   "case statement",
+   null
+  ],
+  [
+   "switch",
+   "case"
+  ]
+ ],
+ "multiple dispatch": [
+  [
+   "multiple dispatch",
+   null
+  ],
+  [
+   "multimethods",
+   null
+  ]
+ ],
+ "type inference": [
+  [
+   "type inference",
+   null
+  ],
+  [
+   "type deduction",
+   null
+  ],
+  [
+   "inferred types",
+   null
+  ]
+ ],
+ "macro hygiene": [
+  [
+   "macro hygiene",
+   null
+  ],
+  [
+   "hygienic macros",
+   null
+  ]
+ ],
+ "garbage collection": [
+  [
+   "garbage collection",
+   null
+  ],
+  [
+   "garbage collector",
+   null
+  ],
+  [
+   "garbage collected",
+   null
+  ]
+ ],
+ "multithreading": [
+  [
+   "multithreading",
+   null
+  ],
+  [
+   "threads",
+   "mutex"
+  ]
+ ],
+ "algebraic effects": [
+  [
+   "algebraic effects",
+   null
+  ],
+  [
+   "algebraic effect",
+   null
+  ]
+ ],
+ "variadic functions": [
+  [
+   "variadic function",
+   null
+  ],
+  [
+   "varargs",
+   null
+  ],
+  [
+   "variadic functions",
+   null
+  ]
+ ],
+ "function-like macro": [
+  [
+   "function-like macro",
+   null
+  ],
+  [
+   "function-like macros",
+   null
+  ]
+ ],
+ "modules": [
+  [
+   "module system",
+   null
+  ],
+  [
+   "modules",
+   "import"
+  ],
+  [
+   "import system",
+   null
+  ]
+ ],
+ "static polymorphism": [
+  [
+   "static polymorphism",
+   null
+  ],
+  [
+   "compile-time polymorphism",
+   null
+  ]
+ ],
+ "coroutine": [
+  [
+   "coroutine",
+   null
+  ],
+  [
+   "coroutines",
+   null
+  ]
+ ],
+ "concept-based polymorphism": [
+  [
+   "concept-based polymorphism",
+   null
+  ]
+ ],
+ "reflection": [
+  [
+   "reflection",
+   "runtime"
+  ],
+  [
+   "introspection",
+   "type"
+  ],
+  [
+   "runtime reflection",
+   null
+  ]
+ ],
+ "ternary operator": [
+  [
+   "ternary operator",
+   null
+  ],
+  [
+   "conditional operator",
+   null
+  ],
+  [
+   "conditional expression",
+   null
+  ]
+ ],
+ "static typing": [
+  [
+   "static typing",
+   null
+  ],
+  [
+   "statically typed",
+   null
+  ],
+  [
+   "static type checking",
+   null
+  ]
+ ],
+ "generator": [
+  [
+   "generator",
+   "yield"
+  ],
+  [
+   "generators",
+   "python"
+  ],
+  [
+   "generator function",
+   null
+  ]
+ ],
+ "polymorphism": [
+  [
+   "polymorphism",
+   "programming"
+  ],
+  [
+   "polymorphic",
+   "type"
+  ],
+  [
+   "subtype polymorphism",
+   null
+  ]
+ ],
+ "set comprehension": [
+  [
+   "set comprehension",
+   null
+  ],
+  [
+   "set comprehensions",
+   null
+  ]
+ ],
+ "function overloading": [
+  [
+   "function overloading",
+   null
+  ],
+  [
+   "method overloading",
+   null
+  ],
+  [
+   "overloading",
+   "resolution"
+  ]
+ ],
+ "first-class functions": [
+  [
+   "first-class functions",
+   null
+  ],
+  [
+   "higher-order functions",
+   null
+  ],
+  [
+   "first class functions",
+   null
+  ]
+ ],
+ "interface": [
+  [
+   "interface",
+   "implements"
+  ],
+  [
+   "interfaces",
+   "implement"
+  ]
+ ],
+ "exception handling": [
+  [
+   "exception handling",
+   null
+  ],
+  [
+   "try catch",
+   null
+  ],
+  [
+   "exceptions",
+   "throw"
+  ]
+ ],
+ "closure": [
+  [
+   "closures",
+   "function"
+  ],
+  [
+   "closure",
+   "function"
+  ],
+  [
+   "lexical closure",
+   null
+  ]
+ ],
+ "implicit coercion": [
+  [
+   "implicit conversion",
+   null
+  ],
+  [
+   "type coercion",
+   null
+  ],
+  [
+   "implicit coercion",
+   null
+  ]
+ ],
+ "struct": [
+  [
+   "struct",
+   "field"
+  ],
+  [
+   "structs",
+   "field"
+  ]
+ ],
+ "abstract class": [
+  [
+   "abstract class",
+   null
+  ],
+  [
+   "abstract classes",
+   null
+  ],
+  [
+   "abstract base class",
+   null
+  ]
+ ],
+ "pattern matching": [
+  [
+   "pattern matching",
+   null
+  ],
+  [
+   "match statement",
+   null
+  ],
+  [
+   "match expression",
+   null
+  ]
+ ],
+ "dictionary comprehension": [
+  [
+   "dict comprehension",
+   null
+  ],
+  [
+   "dictionary comprehension",
+   null
+  ],
+  [
+   "dict comprehensions",
+   null
+  ]
+ ],
+ "derive macro": [
+  [
+   "derive macro",
+   null
+  ],
+  [
+   "derive macros",
+   null
+  ],
+  [
+   "custom derive",
+   null
+  ]
+ ],
+ "assertion": [
+  [
+   "assert",
+   "test"
+  ],
+  [
+   "assertions",
+   "condition"
+  ],
+  [
+   "assertion",
+   "failed"
+  ]
+ ],
+ "preprocessor macro": [
+  [
+   "preprocessor macro",
+   null
+  ],
+  [
+   "c macros",
+   null
+  ],
+  [
+   "macros",
+   "preprocessor"
+  ]
+ ],
+ "goto": [
+  [
+   "goto",
+   "statement"
+  ],
+  [
+   "goto",
+   "considered"
+  ],
+  [
+   "goto statement",
+   null
+  ]
+ ],
+ "pointers": [
+  [
+   "pointers",
+   "memory"
+  ],
+  [
+   "raw pointers",
+   null
+  ],
+  [
+   "pointer",
+   "null"
+  ]
+ ],
+ "default arguments": [
+  [
+   "default arguments",
+   null
+  ],
+  [
+   "default parameters",
+   null
+  ],
+  [
+   "default args",
+   null
+  ]
+ ],
+ "dynamic typing": [
+  [
+   "dynamic typing",
+   null
+  ],
+  [
+   "dynamically typed",
+   null
+  ],
+  [
+   "dynamic types",
+   null
+  ]
+ ],
+ "string interpolation": [
+  [
+   "string interpolation",
+   null
+  ],
+  [
+   "f-strings",
+   null
+  ],
+  [
+   "template literals",
+   null
+  ]
+ ],
+ "operator overloading": [
+  [
+   "operator overloading",
+   null
+  ],
+  [
+   "operator overload",
+   null
+  ],
+  [
+   "overloaded operators",
+   null
+  ]
+ ],
+ "generics": [
+  [
+   "generics",
+   "type"
+  ],
+  [
+   "generic programming",
+   null
+  ],
+  [
+   "generic types",
+   null
+  ]
+ ],
+ "iterator": [
+  [
+   "iterator",
+   "next"
+  ],
+  [
+   "iterators",
+   "loop"
+  ]
+ ],
+ "tuple": [
+  [
+   "tuple",
+   "python"
+  ],
+  [
+   "tuples",
+   "immutable"
+  ]
+ ],
+ "inheritance": [
+  [
+   "inheritance",
+   "class"
+  ],
+  [
+   "subclassing",
+   null
+  ],
+  [
+   "class inheritance",
+   null
+  ]
+ ],
+ "lazy evaluation": [
+  [
+   "lazy evaluation",
+   null
+  ],
+  [
+   "call by need",
+   null
+  ],
+  [
+   "laziness",
+   "haskell"
+  ]
+ ],
+ "attribute macro": [
+  [
+   "attribute macro",
+   null
+  ],
+  [
+   "attribute macros",
+   null
+  ]
+ ],
+ "delimited continuations": [
+  [
+   "delimited continuations",
+   null
+  ],
+  [
+   "delimited continuation",
+   null
+  ]
+ ],
+ "lambda": [
+  [
+   "lambda expression",
+   null
+  ],
+  [
+   "anonymous function",
+   null
+  ],
+  [
+   "lambda",
+   "function"
+  ]
+ ],
+ "namespace": [
+  [
+   "namespace",
+   "using"
+  ],
+  [
+   "namespaces",
+   "c++"
+  ]
+ ],
+ "tail call optimization": [
+  [
+   "tail call optimization",
+   null
+  ],
+  [
+   "tail recursion",
+   null
+  ],
+  [
+   "tco",
+   "recursion"
+  ]
+ ],
+ "decorators": [
+  [
+   "decorator",
+   "python"
+  ],
+  [
+   "decorators",
+   "function"
+  ],
+  [
+   "function decorators",
+   null
+  ]
+ ]
+}

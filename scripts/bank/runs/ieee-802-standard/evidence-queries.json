@@ -1,0 +1,981 @@
+{
+ "802.11af": [
+  [
+   "802.11af",
+   null
+  ],
+  [
+   "white-fi",
+   null
+  ]
+ ],
+ "802.3ab": [
+  [
+   "802.3ab",
+   null
+  ],
+  [
+   "1000base-t",
+   null
+  ]
+ ],
+ "802.11r": [
+  [
+   "802.11r",
+   null
+  ]
+ ],
+ "BroadR-Reach": [
+  [
+   "broadr-reach",
+   null
+  ],
+  [
+   "broadrreach",
+   null
+  ]
+ ],
+ "802.3at": [
+  [
+   "802.3at",
+   null
+  ],
+  [
+   "poe+",
+   null
+  ]
+ ],
+ "10BASE2": [
+  [
+   "10base2",
+   null
+  ],
+  [
+   "thinnet",
+   null
+  ],
+  [
+   "cheapernet",
+   null
+  ]
+ ],
+ "Multiple Spanning Tree Protocol": [
+  [
+   "multiple spanning tree protocol",
+   null
+  ],
+  [
+   "802.1s",
+   null
+  ],
+  [
+   "mstp",
+   "spanning"
+  ]
+ ],
+ "802.11be": [
+  [
+   "802.11be",
+   null
+  ],
+  [
+   "wi-fi 7",
+   null
+  ],
+  [
+   "ieee 802.11be",
+   null
+  ]
+ ],
+ "802.1AX": [
+  [
+   "802.1ax",
+   null
+  ],
+  [
+   "lacp",
+   null
+  ],
+  [
+   "link aggregation",
+   null
+  ],
+  [
+   "802.3ad",
+   null
+  ]
+ ],
+ "Power over Ethernet": [
+  [
+   "power over ethernet",
+   null
+  ],
+  [
+   "poe",
+   "ethernet"
+  ]
+ ],
+ "802.10": [
+  [
+   "ieee 802.10",
+   null
+  ],
+  [
+   "802.10 security",
+   null
+  ]
+ ],
+ "10G-EPON": [
+  [
+   "10g-epon",
+   null
+  ],
+  [
+   "802.3av",
+   null
+  ]
+ ],
+ "802.11s": [
+  [
+   "802.11s",
+   null
+  ]
+ ],
+ "802.3": [
+  [
+   "ieee 802.3",
+   null
+  ],
+  [
+   "ethernet",
+   null
+  ]
+ ],
+ "Time-Sensitive Networking": [
+  [
+   "time-sensitive networking",
+   null
+  ],
+  [
+   "time sensitive networking",
+   null
+  ],
+  [
+   "tsn",
+   "ethernet"
+  ]
+ ],
+ "802.11n": [
+  [
+   "802.11n",
+   null
+  ]
+ ],
+ "802.11h": [
+  [
+   "802.11h",
+   null
+  ]
+ ],
+ "802.11ai": [
+  [
+   "802.11ai",
+   null
+  ]
+ ],
+ "802.11ac": [
+  [
+   "802.11ac",
+   null
+  ]
+ ],
+ "802.16": [
+  [
+   "wimax",
+   null
+  ]
+ ],
+ "802.1AB": [
+  [
+   "802.1ab",
+   null
+  ],
+  [
+   "lldp",
+   null
+  ]
+ ],
+ "10BROAD36": [
+  [
+   "10broad36",
+   null
+  ]
+ ],
+ "802.15.4a": [
+  [
+   "802.15.4a",
+   null
+  ]
+ ],
+ "802.1AR": [
+  [
+   "802.1ar",
+   null
+  ]
+ ],
+ "802.11ay": [
+  [
+   "802.11ay",
+   null
+  ]
+ ],
+ "802.1w": [
+  [
+   "802.1w",
+   null
+  ],
+  [
+   "rstp",
+   null
+  ],
+  [
+   "rapid spanning tree",
+   null
+  ]
+ ],
+ "802.11v": [
+  [
+   "802.11v",
+   null
+  ]
+ ],
+ "802.2": [
+  [
+   "ieee 802.2",
+   null
+  ],
+  [
+   "802.2 llc",
+   null
+  ],
+  [
+   "logical link control",
+   null
+  ]
+ ],
+ "Energy-Efficient Ethernet": [
+  [
+   "energy-efficient ethernet",
+   null
+  ],
+  [
+   "energy efficient ethernet",
+   null
+  ],
+  [
+   "802.3az",
+   null
+  ]
+ ],
+ "802.11e": [
+  [
+   "802.11e",
+   null
+  ]
+ ],
+ "EPON Protocol over Coax": [
+  [
+   "epon protocol over coax",
+   null
+  ],
+  [
+   "epoc",
+   "coax"
+  ],
+  [
+   "802.3bn",
+   null
+  ]
+ ],
+ "802.1Qbb": [
+  [
+   "802.1qbb",
+   null
+  ]
+ ],
+ "802.1Qci": [
+  [
+   "802.1qci",
+   null
+  ]
+ ],
+ "Terabit Ethernet": [
+  [
+   "terabit ethernet",
+   null
+  ],
+  [
+   "tbe",
+   "ethernet"
+  ]
+ ],
+ "802.11c": [
+  [
+   "802.11c",
+   null
+  ]
+ ],
+ "802.1Qbu": [
+  [
+   "802.1qbu",
+   null
+  ]
+ ],
+ "802.3bz": [
+  [
+   "802.3bz",
+   null
+  ],
+  [
+   "2.5gbase-t",
+   null
+  ]
+ ],
+ "802.11ah": [
+  [
+   "802.11ah",
+   null
+  ]
+ ],
+ "Data center bridging": [
+  [
+   "data center bridging",
+   null
+  ],
+  [
+   "dcb",
+   "ethernet"
+  ]
+ ],
+ "802.22": [
+  [
+   "white-space tv",
+   null
+  ]
+ ],
+ "Fast Ethernet": [
+  [
+   "fast ethernet",
+   null
+  ],
+  [
+   "802.3u",
+   null
+  ]
+ ],
+ "Bluetooth": [
+  [
+   "bluetooth",
+   null
+  ]
+ ],
+ "802.1ad": [
+  [
+   "802.1ad",
+   null
+  ],
+  [
+   "q-in-q",
+   null
+  ],
+  [
+   "qinq",
+   null
+  ]
+ ],
+ "802.16e": [
+  [
+   "802.16e",
+   null
+  ]
+ ],
+ "802.3bt": [
+  [
+   "802.3bt",
+   null
+  ],
+  [
+   "poe++",
+   null
+  ]
+ ],
+ "802.11j": [
+  [
+   "802.11j",
+   null
+  ]
+ ],
+ "802.3an": [
+  [
+   "802.3an",
+   null
+  ],
+  [
+   "10gbase-t",
+   null
+  ]
+ ],
+ "Token Ring": [
+  [
+   "token ring",
+   null
+  ]
+ ],
+ "802.11u": [
+  [
+   "802.11u",
+   null
+  ]
+ ],
+ "802.21": [
+  [
+   "ieee 802.21",
+   null
+  ],
+  [
+   "802.21 handover",
+   null
+  ],
+  [
+   "mih",
+   "handover"
+  ]
+ ],
+ "Audio Video Bridging": [
+  [
+   "audio video bridging",
+   null
+  ],
+  [
+   "802.1ba",
+   null
+  ],
+  [
+   "avb",
+   "ethernet"
+  ]
+ ],
+ "Link Layer Discovery Protocol": [
+  [
+   "link layer discovery protocol",
+   null
+  ],
+  [
+   "lldp",
+   null
+  ]
+ ],
+ "802.16m": [
+  [
+   "802.16m",
+   null
+  ]
+ ],
+ "802.1D": [
+  [
+   "802.1d",
+   null
+  ],
+  [
+   "spanning tree protocol",
+   null
+  ],
+  [
+   "ieee 802.1d",
+   null
+  ]
+ ],
+ "Resilient Packet Ring": [
+  [
+   "resilient packet ring",
+   null
+  ],
+  [
+   "rpr",
+   "ring"
+  ]
+ ],
+ "802.1Qbv": [
+  [
+   "802.1qbv",
+   null
+  ]
+ ],
+ "802.1Qaz": [
+  [
+   "802.1qaz",
+   null
+  ]
+ ],
+ "Ethernet in the first mile": [
+  [
+   "ethernet in the first mile",
+   null
+  ],
+  [
+   "802.3ah",
+   null
+  ],
+  [
+   "efm",
+   "ethernet"
+  ]
+ ],
+ "802.1ah": [
+  [
+   "802.1ah",
+   null
+  ],
+  [
+   "mac-in-mac",
+   null
+  ],
+  [
+   "pbb",
+   "backbone"
+  ]
+ ],
+ "Token bus network": [
+  [
+   "token bus network",
+   null
+  ],
+  [
+   "token bus",
+   null
+  ]
+ ],
+ "802.1aq": [
+  [
+   "802.1aq",
+   null
+  ],
+  [
+   "shortest path bridging",
+   null
+  ],
+  [
+   "spb",
+   "bridging"
+  ]
+ ],
+ "802.15": [
+  [
+   "ieee 802.15",
+   null
+  ]
+ ],
+ "802.11ax": [
+  [
+   "802.11ax",
+   null
+  ],
+  [
+   "wi-fi 6",
+   null
+  ],
+  [
+   "ieee 802.11ax",
+   null
+  ]
+ ],
+ "802.1CB": [
+  [
+   "802.1cb",
+   null
+  ],
+  [
+   "frer",
+   "replication"
+  ]
+ ],
+ "Provider Backbone Bridge Traffic Engineering": [
+  [
+   "pbb-te",
+   null
+  ],
+  [
+   "802.1qay",
+   null
+  ],
+  [
+   "provider backbone bridge traffic engineering",
+   null
+  ]
+ ],
+ "802.11d": [
+  [
+   "802.11d",
+   null
+  ]
+ ],
+ "802.11p": [
+  [
+   "802.11p",
+   null
+  ]
+ ],
+ "100 Gigabit Ethernet": [
+  [
+   "100 gigabit ethernet",
+   null
+  ],
+  [
+   "100gbe",
+   null
+  ],
+  [
+   "802.3ba",
+   null
+  ]
+ ],
+ "802.11": [
+  [
+   "ieee 802.11",
+   null
+  ],
+  [
+   "wi-fi",
+   null
+  ]
+ ],
+ "802.15.3": [],
+ "802.3af": [
+  [
+   "802.3af",
+   null
+  ]
+ ],
+ "802.1": [
+  [
+   "ieee 802.1",
+   null
+  ],
+  [
+   "802.1 working group",
+   null
+  ],
+  [
+   "802.1 standard",
+   null
+  ]
+ ],
+ "802.1X": [
+  [
+   "802.1x",
+   null
+  ],
+  [
+   "dot1x",
+   null
+  ]
+ ],
+ "10BASE5": [
+  [
+   "10base5",
+   null
+  ],
+  [
+   "thicknet",
+   null
+  ]
+ ],
+ "802.1ag": [
+  [
+   "802.1ag",
+   null
+  ],
+  [
+   "connectivity fault management",
+   null
+  ],
+  [
+   "cfm",
+   "ethernet"
+  ]
+ ],
+ "802.12": [
+  [
+   "ieee 802.12",
+   null
+  ],
+  [
+   "802.12 demand",
+   null
+  ]
+ ],
+ "802.11b": [
+  [
+   "802.11b",
+   null
+  ]
+ ],
+ "Gigabit Ethernet": [
+  [
+   "gigabit ethernet",
+   null
+  ],
+  [
+   "gige",
+   "ethernet"
+  ],
+  [
+   "gbe",
+   "ethernet"
+  ]
+ ],
+ "802.1AS": [
+  [
+   "802.1as",
+   null
+  ],
+  [
+   "gptp",
+   null
+  ]
+ ],
+ "802.11y": [
+  [
+   "802.11y",
+   null
+  ]
+ ],
+ "Stream Reservation Protocol": [
+  [
+   "stream reservation protocol",
+   null
+  ],
+  [
+   "802.1qat",
+   null
+  ],
+  [
+   "srp",
+   "avb"
+  ]
+ ],
+ "802.3cg": [
+  [
+   "802.3cg",
+   null
+  ]
+ ],
+ "802.20": [
+  [
+   "mobile-fi",
+   null
+  ],
+  [
+   "mbwa",
+   "wireless"
+  ]
+ ],
+ "802.15.6": [
+  [
+   "ieee 802.15.6",
+   null
+  ]
+ ],
+ "25 Gigabit Ethernet": [
+  [
+   "25 gigabit ethernet",
+   null
+  ],
+  [
+   "25gbe",
+   null
+  ],
+  [
+   "802.3by",
+   null
+  ]
+ ],
+ "Inter-Access Point Protocol": [
+  [
+   "inter-access point protocol",
+   null
+  ],
+  [
+   "iapp",
+   "wireless"
+  ],
+  [
+   "802.11f",
+   null
+  ]
+ ],
+ "802.6": [
+  [
+   "dqdb",
+   null
+  ],
+  [
+   "ieee 802.6",
+   null
+  ]
+ ],
+ "802.11bb": [
+  [
+   "802.11bb",
+   null
+  ]
+ ],
+ "802.11a": [
+  [
+   "802.11a",
+   null
+  ]
+ ],
+ "10 Gigabit Ethernet": [
+  [
+   "10 gigabit ethernet",
+   null
+  ],
+  [
+   "10gbe",
+   null
+  ],
+  [
+   "802.3ae",
+   null
+  ]
+ ],
+ "2.5GBASE-T and 5GBASE-T": [
+  [
+   "2.5gbase-t",
+   null
+  ],
+  [
+   "5gbase-t",
+   null
+  ]
+ ],
+ "802.1p": [
+  [
+   "802.1p",
+   null
+  ],
+  [
+   "ieee p802.1p",
+   null
+  ]
+ ],
+ "802.11k": [
+  [
+   "802.11k",
+   null
+  ]
+ ],
+ "802.11i": [
+  [
+   "802.11i",
+   null
+  ],
+  [
+   "wpa2",
+   null
+  ]
+ ],
+ "802.11w": [
+  [
+   "802.11w",
+   null
+  ]
+ ],
+ "802.1Q": [
+  [
+   "802.1q",
+   null
+  ],
+  [
+   "dot1q",
+   null
+  ],
+  [
+   "vlan tagging",
+   null
+  ]
+ ],
+ "802.15.4": [
+  [
+   "zigbee",
+   null
+  ]
+ ],
+ "100BaseVG": [
+  [
+   "100base-vg",
+   null
+  ],
+  [
+   "100basevg",
+   null
+  ],
+  [
+   "100vg-anylan",
+   null
+  ]
+ ],
+ "802.4": [
+  [
+   "ieee 802.4",
+   null
+  ],
+  [
+   "802.4 token",
+   null
+  ]
+ ],
+ "802.11mc": [
+  [
+   "802.11mc",
+   null
+  ]
+ ],
+ "802.11g": [
+  [
+   "802.11g",
+   null
+  ]
+ ],
+ "802.19": [
+  [
+   "ieee 802.19",
+   null
+  ],
+  [
+   "802.19 coexistence",
+   null
+  ]
+ ],
+ "802.11ad": [
+  [
+   "802.11ad",
+   null
+  ],
+  [
+   "wigig",
+   null
+  ]
+ ],
+ "802.1AE": [
+  [
+   "802.1ae",
+   null
+  ],
+  [
+   "macsec",
+   null
+  ]
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "Perforce": [
+  [
+   "perforce",
+   "repository"
+  ],
+  [
+   "helix core",
+   null
+  ],
+  [
+   "perforce helix",
+   null
+  ]
+ ],
+ "Sun WorkShop TeamWare": [
+  [
+   "teamware",
+   "sun"
+  ],
+  [
+   "sun workshop teamware",
+   null
+  ]
+ ],
+ "BitKeeper": [
+  [
+   "bitkeeper",
+   null
+  ]
+ ],
+ "SCCS": [
+  [
+   "sccs",
+   null
+  ],
+  [
+   "source code control system",
+   null
+  ]
+ ],
+ "Gitless": [
+  [
+   "gitless",
+   null
+  ]
+ ],
+ "Distributed Concurrent Versions System": [
+  [
+   "dcvs",
+   "cvs"
+  ],
+  [
+   "distributed concurrent versions system",
+   null
+  ]
+ ],
+ "Fossil": [
+  [
+   "fossil",
+   "sqlite"
+  ],
+  [
+   "fossil scm",
+   null
+  ],
+  [
+   "fossil",
+   "repository"
+  ]
+ ],
+ "Visual SourceSafe": [
+  [
+   "visual sourcesafe",
+   null
+  ],
+  [
+   "sourcesafe",
+   null
+  ],
+  [
+   "vss",
+   "sourcesafe"
+  ]
+ ],
+ "Panvalet": [
+  [
+   "panvalet",
+   null
+  ]
+ ],
+ "SVK": [
+  [
+   "svk",
+   "subversion"
+  ],
+  [
+   "svk",
+   "perl"
+  ]
+ ],
+ "AccuRev": [
+  [
+   "accurev",
+   null
+  ]
+ ],
+ "CVS": [
+  [
+   "cvs",
+   "repository"
+  ],
+  [
+   "cvs",
+   "commit"
+  ],
+  [
+   "concurrent versions system",
+   null
+  ]
+ ],
+ "Microsoft Delta": [
+  [
+   "microsoft delta",
+   "version"
+  ]
+ ],
+ "Unity Version Control": [
+  [
+   "plastic scm",
+   null
+  ],
+  [
+   "unity version control",
+   null
+  ],
+  [
+   "plasticscm",
+   null
+  ]
+ ],
+ "Team Foundation Version Control": [
+  [
+   "tfvc",
+   null
+  ],
+  [
+   "team foundation version control",
+   null
+  ]
+ ],
+ "Veracity": [
+  [
+   "veracity",
+   "sourcegear"
+  ],
+  [
+   "veracity",
+   "dvcs"
+  ]
+ ],
+ "DesignSync": [
+  [
+   "designsync",
+   null
+  ]
+ ],
+ "Continuus": [
+  [
+   "continuus",
+   "cm"
+  ],
+  [
+   "continuus",
+   "version"
+  ]
+ ],
+ "Code Co-op": [
+  [
+   "code co-op",
+   null
+  ]
+ ],
+ "MKS Source Integrity": [
+  [
+   "mks source integrity",
+   null
+  ],
+  [
+   "source integrity",
+   "mks"
+  ]
+ ],
+ "ClearCase": [
+  [
+   "clearcase",
+   null
+  ],
+  [
+   "rational clearcase",
+   null
+  ],
+  [
+   "ibm clearcase",
+   null
+  ]
+ ],
+ "Dimensions CM": [
+  [
+   "dimensions cm",
+   null
+  ],
+  [
+   "serena dimensions",
+   null
+  ]
+ ],
+ "IC Manage": [
+  [
+   "ic manage",
+   null
+  ]
+ ],
+ "PVCS": [
+  [
+   "pvcs",
+   null
+  ],
+  [
+   "polytron version control system",
+   null
+  ]
+ ],
+ "StarTeam": [
+  [
+   "starteam",
+   null
+  ]
+ ],
+ "IBM CMVC": [
+  [
+   "cmvc",
+   null
+  ],
+  [
+   "ibm cmvc",
+   null
+  ]
+ ],
+ "Bazaar": [
+  [
+   "bzr",
+   "repository"
+  ],
+  [
+   "bazaar",
+   "bzr"
+  ],
+  [
+   "breezy",
+   "bzr"
+  ]
+ ],
+ "Sapling": [
+  [
+   "sapling",
+   "scm"
+  ],
+  [
+   "sapling",
+   "meta"
+  ],
+  [
+   "sapling",
+   "mercurial"
+  ]
+ ],
+ "RCS": [
+  [
+   "rcs",
+   "revision"
+  ],
+  [
+   "revision control system",
+   null
+  ],
+  [
+   "gnu rcs",
+   null
+  ]
+ ],
+ "Surround SCM": [
+  [
+   "surround scm",
+   null
+  ]
+ ],
+ "Subversion": [
+  [
+   "subversion",
+   "repository"
+  ],
+  [
+   "svn",
+   "repository"
+  ],
+  [
+   "apache subversion",
+   null
+  ]
+ ],
+ "GNU arch": [
+  [
+   "gnu arch",
+   null
+  ],
+  [
+   "tla",
+   "arch"
+  ]
+ ],
+ "GNU CSSC": [
+  [
+   "cssc",
+   "sccs"
+  ],
+  [
+   "gnu cssc",
+   null
+  ]
+ ],
+ "git": [
+  [
+   "git",
+   "commit"
+  ],
+  [
+   "git",
+   "repository"
+  ],
+  [
+   "git",
+   "branch"
+  ]
+ ],
+ "DEC CMS": [
+  [
+   "dec cms",
+   "code"
+  ],
+  [
+   "code management system",
+   "dec"
+  ]
+ ],
+ "Mercurial": [
+  [
+   "mercurial",
+   "repository"
+  ],
+  [
+   "mercurial",
+   "hg"
+  ],
+  [
+   "mercurial",
+   "git"
+  ]
+ ],
+ "QVCS": [
+  [
+   "qvcs",
+   null
+  ]
+ ],
+ "Codeville": [
+  [
+   "codeville",
+   null
+  ]
+ ],
+ "CA Librarian": [
+  [
+   "ca librarian",
+   null
+  ]
+ ],
+ "CVSNT": [
+  [
+   "cvsnt",
+   null
+  ]
+ ],
+ "CA Harvest Software Change Manager": [
+  [
+   "ca harvest",
+   null
+  ],
+  [
+   "harvest",
+   "endevor"
+  ],
+  [
+   "ca harvest software change manager",
+   null
+  ]
+ ],
+ "Rational Synergy": [
+  [
+   "rational synergy",
+   null
+  ],
+  [
+   "ibm rational synergy",
+   null
+  ],
+  [
+   "telelogic synergy",
+   null
+  ]
+ ],
+ "SourceGear Vault": [
+  [
+   "sourcegear vault",
+   null
+  ],
+  [
+   "vault",
+   "sourcegear"
+  ]
+ ],
+ "ChangeMan": [
+  [
+   "changeman",
+   null
+  ],
+  [
+   "changeman zmf",
+   null
+  ]
+ ],
+ "The Librarian": [
+  [
+   "the librarian",
+   "mainframe"
+  ],
+  [
+   "librarian",
+   "cobol"
+  ]
+ ],
+ "Jujutsu": [
+  [
+   "jujutsu",
+   "git"
+  ],
+  [
+   "jujutsu",
+   "vcs"
+  ]
+ ],
+ "Piper": [
+  [
+   "piper",
+   "google"
+  ],
+  [
+   "piper",
+   "monorepo"
+  ],
+  [
+   "piper",
+   "perforce"
+  ]
+ ],
+ "Apollo DSEE": [
+  [
+   "dsee",
+   "apollo"
+  ],
+  [
+   "domain software engineering environment",
+   null
+  ]
+ ],
+ "Pijul": [
+  [
+   "pijul",
+   null
+  ]
+ ],
+ "Monotone": [
+  [
+   "monotone",
+   "vcs"
+  ],
+  [
+   "monotone",
+   "revision"
+  ],
+  [
+   "monotone",
+   "version"
+  ]
+ ],
+ "PTC Integrity": [
+  [
+   "ptc integrity",
+   null
+  ],
+  [
+   "mks integrity",
+   null
+  ]
+ ],
+ "Source Depot": [
+  [
+   "source depot",
+   null
+  ]
+ ],
+ "CA Endevor": [
+  [
+   "endevor",
+   null
+  ],
+  [
+   "ca endevor",
+   null
+  ]
+ ],
+ "PRCS": [
+  [
+   "prcs",
+   "version"
+  ],
+  [
+   "prcs",
+   "revision"
+  ]
+ ],
+ "Aegis": [
+  [
+   "aegis",
+   "cm"
+  ],
+  [
+   "aegis",
+   "version"
+  ]
+ ]
+}

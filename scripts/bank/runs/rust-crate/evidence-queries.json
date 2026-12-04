@@ -1,0 +1,7031 @@
+{
+ "clap": [
+  [
+   "clap",
+   "rust"
+  ],
+  [
+   "clap",
+   "derive"
+  ]
+ ],
+ "rustls": [
+  [
+   "rustls",
+   null
+  ],
+  [
+   "rust tls",
+   null
+  ]
+ ],
+ "directories": [
+  [
+   "directories",
+   "rust"
+  ],
+  [
+   "directories",
+   "crate"
+  ]
+ ],
+ "native-tls": [
+  [
+   "native-tls",
+   null
+  ],
+  [
+   "native_tls",
+   null
+  ]
+ ],
+ "clap_derive": [
+  [
+   "clap-derive",
+   null
+  ]
+ ],
+ "docopt": [
+  [
+   "docopt",
+   "rust"
+  ],
+  [
+   "docopt",
+   "crate"
+  ]
+ ],
+ "serde": [
+  [
+   "serde",
+   null
+  ]
+ ],
+ "aho-corasick": [
+  [
+   "aho-corasick",
+   null
+  ],
+  [
+   "aho corasick",
+   "rust"
+  ]
+ ],
+ "semver": [
+  [
+   "semver",
+   "rust"
+  ],
+  [
+   "semver",
+   "crate"
+  ]
+ ],
+ "libc": [
+  [
+   "libc",
+   "rust"
+  ],
+  [
+   "libc",
+   "crate"
+  ]
+ ],
+ "warp": [
+  [
+   "warp",
+   "rust"
+  ],
+  [
+   "warp",
+   "hyper"
+  ]
+ ],
+ "criterion": [
+  [
+   "criterion",
+   "rust"
+  ],
+  [
+   "criterion",
+   "benchmark"
+  ]
+ ],
+ "wasmtime": [
+  [
+   "wasmtime",
+   null
+  ]
+ ],
+ "actix": [
+  [
+   "actix",
+   "rust"
+  ],
+  [
+   "actix",
+   "actor"
+  ]
+ ],
+ "rayon": [
+  [
+   "rayon",
+   "rust"
+  ],
+  [
+   "rayon",
+   "parallel"
+  ]
+ ],
+ "digest": [
+  [
+   "digest",
+   "crate"
+  ],
+  [
+   "digest",
+   "rustcrypto"
+  ]
+ ],
+ "crossterm": [
+  [
+   "crossterm",
+   null
+  ]
+ ],
+ "rocket": [
+  [
+   "rocket",
+   "rust"
+  ],
+  [
+   "rocket.rs",
+   null
+  ],
+  [
+   "rocket crate",
+   null
+  ]
+ ],
+ "bytes": [
+  [
+   "bytes",
+   "crate"
+  ],
+  [
+   "bytes",
+   "tokio"
+  ]
+ ],
+ "itertools": [
+  [
+   "itertools",
+   "rust"
+  ],
+  [
+   "itertools",
+   "crate"
+  ]
+ ],
+ "socket2": [
+  [
+   "socket2",
+   null
+  ]
+ ],
+ "syn": [
+  [
+   "syn crate",
+   null
+  ],
+  [
+   "syn",
+   "quote"
+  ]
+ ],
+ "which": [
+  [
+   "which",
+   "crate"
+  ],
+  [
+   "which",
+   "rust"
+  ]
+ ],
+ "rocksdb": [
+  [
+   "rocksdb",
+   "rust"
+  ],
+  [
+   "rust-rocksdb",
+   null
+  ]
+ ],
+ "dashmap": [
+  [
+   "dashmap",
+   null
+  ]
+ ],
+ "axum": [
+  [
+   "axum",
+   null
+  ]
+ ],
+ "static_assertions": [
+  [
+   "static_assertions",
+   null
+  ],
+  [
+   "static-assertions",
+   null
+  ]
+ ],
+ "zstd": [
+  [
+   "zstd",
+   "rust"
+  ],
+  [
+   "zstd",
+   "crate"
+  ]
+ ],
+ "h2": [
+  [
+   "h2 crate",
+   null
+  ],
+  [
+   "hyper h2",
+   null
+  ],
+  [
+   "rust h2",
+   null
+  ]
+ ],
+ "sqlx": [
+  [
+   "sqlx",
+   null
+  ]
+ ],
+ "uuid": [
+  [
+   "uuid",
+   "crate"
+  ],
+  [
+   "uuid",
+   "rust"
+  ]
+ ],
+ "reqwest": [
+  [
+   "reqwest",
+   null
+  ]
+ ],
+ "tracing-subscriber": [
+  [
+   "tracing-subscriber",
+   null
+  ]
+ ],
+ "log": [
+  [
+   "log",
+   "crate"
+  ],
+  [
+   "log",
+   "rust"
+  ]
+ ],
+ "prost": [
+  [
+   "prost",
+   null
+  ],
+  [
+   "prost crate",
+   null
+  ]
+ ],
+ "redis": [
+  [
+   "redis",
+   "rust"
+  ],
+  [
+   "redis",
+   "crate"
+  ]
+ ],
+ "serde_json": [
+  [
+   "serde_json",
+   null
+  ],
+  [
+   "serde-json",
+   null
+  ]
+ ],
+ "rand": [
+  [
+   "rand",
+   "crate"
+  ],
+  [
+   "rand",
+   "rust"
+  ]
+ ],
+ "oauth2": [
+  [
+   "oauth2",
+   "rust"
+  ],
+  [
+   "oauth2",
+   "crate"
+  ]
+ ],
+ "rusqlite": [
+  [
+   "rusqlite",
+   null
+  ],
+  [
+   "rust sqlite",
+   null
+  ]
+ ],
+ "sha2": [
+  [
+   "sha2",
+   "crate"
+  ],
+  [
+   "sha2",
+   "rust"
+  ]
+ ],
+ "image": [
+  [
+   "image",
+   "crate"
+  ],
+  [
+   "image",
+   "rust"
+  ]
+ ],
+ "blake3": [
+  [
+   "blake3",
+   null
+  ]
+ ],
+ "anyhow": [
+  [
+   "anyhow",
+   "rust"
+  ],
+  [
+   "anyhow crate",
+   null
+  ]
+ ],
+ "openssl": [
+  [
+   "openssl",
+   "rust"
+  ],
+  [
+   "openssl crate",
+   null
+  ]
+ ],
+ "scopeguard": [
+  [
+   "scopeguard",
+   null
+  ]
+ ],
+ "hashbrown": [
+  [
+   "hashbrown",
+   null
+  ]
+ ],
+ "bincode": [
+  [
+   "bincode",
+   null
+  ]
+ ],
+ "indicatif": [
+  [
+   "indicatif",
+   null
+  ]
+ ],
+ "futures": [
+  [
+   "futures",
+   "rust"
+  ],
+  [
+   "futures crate",
+   null
+  ]
+ ],
+ "csv": [
+  [
+   "csv",
+   "rust"
+  ],
+  [
+   "csv crate",
+   null
+  ]
+ ],
+ "tree-sitter": [
+  [
+   "tree-sitter",
+   null
+  ],
+  [
+   "tree sitter",
+   null
+  ]
+ ],
+ "hyper": [
+  [
+   "hyper",
+   "rust"
+  ],
+  [
+   "hyper crate",
+   null
+  ]
+ ],
+ "error-chain": [
+  [
+   "error-chain",
+   null
+  ]
+ ],
+ "serde_derive": [
+  [
+   "serde_derive",
+   null
+  ],
+  [
+   "serde-derive",
+   null
+  ]
+ ],
+ "metrics": [
+  [
+   "metrics",
+   "crate"
+  ],
+  [
+   "metrics",
+   "rust"
+  ]
+ ],
+ "actix-rt": [
+  [
+   "actix-rt",
+   null
+  ],
+  [
+   "actix_rt",
+   null
+  ]
+ ],
+ "getrandom": [
+  [
+   "getrandom",
+   null
+  ]
+ ],
+ "ahash": [
+  [
+   "ahash",
+   null
+  ]
+ ],
+ "env-logger": [
+  [
+   "env_logger",
+   null
+  ],
+  [
+   "env-logger",
+   null
+  ]
+ ],
+ "actix-web": [
+  [
+   "actix-web",
+   null
+  ],
+  [
+   "actix web",
+   null
+  ]
+ ],
+ "indexmap": [
+  [
+   "indexmap",
+   null
+  ],
+  [
+   "index map",
+   "rust"
+  ]
+ ],
+ "tokio-util": [
+  [
+   "tokio-util",
+   null
+  ],
+  [
+   "tokio_util",
+   null
+  ]
+ ],
+ "tracing": [
+  [
+   "tracing",
+   "rust"
+  ],
+  [
+   "tracing crate",
+   null
+  ]
+ ],
+ "tar": [
+  [
+   "tar",
+   "crate"
+  ],
+  [
+   "tar",
+   "rust"
+  ]
+ ],
+ "curl": [
+  [
+   "curl",
+   "crate"
+  ],
+  [
+   "curl",
+   "rust"
+  ]
+ ],
+ "tokio-stream": [
+  [
+   "tokio-stream",
+   null
+  ],
+  [
+   "tokio_stream",
+   null
+  ]
+ ],
+ "tokio-macros": [
+  [
+   "tokio-macros",
+   null
+  ],
+  [
+   "tokio_macros",
+   null
+  ]
+ ],
+ "async-io": [
+  [
+   "async-io",
+   null
+  ],
+  [
+   "async_io",
+   null
+  ]
+ ],
+ "comrak": [
+  [
+   "comrak",
+   null
+  ]
+ ],
+ "sha1": [
+  [
+   "sha1",
+   "crate"
+  ],
+  [
+   "sha1",
+   "rust"
+  ]
+ ],
+ "base64": [
+  [
+   "base64",
+   "crate"
+  ],
+  [
+   "base64",
+   "rust"
+  ]
+ ],
+ "diesel": [
+  [
+   "diesel",
+   "rust"
+  ],
+  [
+   "diesel orm",
+   null
+  ]
+ ],
+ "rustix": [
+  [
+   "rustix",
+   null
+  ]
+ ],
+ "glob": [
+  [
+   "glob",
+   "crate"
+  ],
+  [
+   "glob",
+   "rust"
+  ]
+ ],
+ "chrono": [
+  [
+   "chrono",
+   "rust"
+  ],
+  [
+   "chrono",
+   "crate"
+  ]
+ ],
+ "winit": [
+  [
+   "winit",
+   null
+  ]
+ ],
+ "url": [
+  [
+   "url",
+   "crate"
+  ],
+  [
+   "url",
+   "rust"
+  ]
+ ],
+ "lazy-static": [
+  [
+   "lazy-static",
+   null
+  ],
+  [
+   "lazy static",
+   "rust"
+  ]
+ ],
+ "eyre": [
+  [
+   "eyre",
+   "crate"
+  ]
+ ],
+ "addr2line": [
+  [
+   "addr2line",
+   "rust"
+  ],
+  [
+   "addr2line",
+   "gimli"
+  ]
+ ],
+ "lru": [
+  [
+   "lru",
+   "crate"
+  ],
+  [
+   "lru",
+   "rust"
+  ]
+ ],
+ "bitflags": [
+  [
+   "bitflags",
+   null
+  ]
+ ],
+ "quote": [
+  [
+   "quote",
+   "syn"
+  ],
+  [
+   "quote",
+   "proc"
+  ]
+ ],
+ "ndarray": [
+  [
+   "ndarray",
+   "rust"
+  ],
+  [
+   "ndarray",
+   "crate"
+  ]
+ ],
+ "actix-http": [
+  [
+   "actix-http",
+   null
+  ],
+  [
+   "actix_http",
+   null
+  ]
+ ],
+ "nix": [
+  [
+   "nix",
+   "crate"
+  ],
+  [
+   "nix",
+   "rust"
+  ]
+ ],
+ "ryu": [
+  [
+   "ryu",
+   "rust"
+  ],
+  [
+   "ryu",
+   "float"
+  ]
+ ],
+ "wasm-bindgen": [
+  [
+   "wasm-bindgen",
+   null
+  ],
+  [
+   "wasm bindgen",
+   null
+  ]
+ ],
+ "hex": [
+  [
+   "hex",
+   "crate"
+  ],
+  [
+   "hex",
+   "rust"
+  ]
+ ],
+ "backtrace": [
+  [
+   "backtrace",
+   "rust"
+  ],
+  [
+   "backtrace",
+   "crate"
+  ]
+ ],
+ "async-trait": [
+  [
+   "async-trait",
+   null
+  ],
+  [
+   "async_trait",
+   null
+  ]
+ ],
+ "thiserror": [
+  [
+   "thiserror",
+   null
+  ]
+ ],
+ "serde-yaml": [
+  [
+   "serde_yaml",
+   null
+  ],
+  [
+   "serde-yaml",
+   null
+  ]
+ ],
+ "http": [
+  [
+   "http",
+   "crate"
+  ],
+  [
+   "http",
+   "rust"
+  ]
+ ],
+ "dirs": [
+  [
+   "dirs",
+   "crate"
+  ],
+  [
+   "dirs",
+   "rust"
+  ]
+ ],
+ "nalgebra": [
+  [
+   "nalgebra",
+   null
+  ]
+ ],
+ "regex": [
+  [
+   "regex",
+   "rust"
+  ],
+  [
+   "regex",
+   "crate"
+  ]
+ ],
+ "once_cell": [
+  [
+   "once-cell",
+   null
+  ],
+  [
+   "oncecell",
+   null
+  ]
+ ],
+ "bindgen": [
+  [
+   "bindgen",
+   null
+  ],
+  [
+   "rust-bindgen",
+   null
+  ]
+ ],
+ "flate2": [
+  [
+   "flate2",
+   null
+  ]
+ ],
+ "crossbeam-channel": [
+  [
+   "crossbeam-channel",
+   null
+  ]
+ ],
+ "colored": [
+  [
+   "colored",
+   "rust"
+  ],
+  [
+   "colored",
+   "crate"
+  ]
+ ],
+ "tempfile": [
+  [
+   "tempfile",
+   "rust"
+  ],
+  [
+   "tempfile",
+   "crate"
+  ]
+ ],
+ "aes-gcm": [
+  [
+   "aes-gcm",
+   "rust"
+  ],
+  [
+   "aes-gcm",
+   "crate"
+  ]
+ ],
+ "bevy": [
+  [
+   "bevy",
+   "crate"
+  ],
+  [
+   "bevy engine",
+   null
+  ]
+ ],
+ "color-eyre": [
+  [
+   "color-eyre",
+   null
+  ]
+ ],
+ "zip": [
+  [
+   "zip",
+   "crate"
+  ],
+  [
+   "zip",
+   "rust"
+  ]
+ ],
+ "byteorder": [
+  [
+   "byteorder",
+   "rust"
+  ],
+  [
+   "byteorder",
+   "crate"
+  ]
+ ],
+ "blake2": [
+  [
+   "blake2",
+   "rust"
+  ],
+  [
+   "blake2",
+   "crate"
+  ]
+ ],
+ "time": [
+  [
+   "time",
+   "crate"
+  ],
+  [
+   "time",
+   "rust"
+  ]
+ ],
+ "winapi": [
+  [
+   "winapi",
+   null
+  ]
+ ],
+ "openssl-sys": [
+  [
+   "openssl-sys",
+   null
+  ],
+  [
+   "openssl_sys",
+   null
+  ]
+ ],
+ "x11": [
+  [
+   "x11",
+   "crate"
+  ],
+  [
+   "x11",
+   "rust"
+  ]
+ ],
+ "toml": [
+  [
+   "toml",
+   "rust"
+  ],
+  [
+   "toml crate",
+   null
+  ]
+ ],
+ "tokio": [
+  [
+   "tokio",
+   null
+  ]
+ ],
+ "walkdir": [
+  [
+   "walkdir",
+   null
+  ]
+ ],
+ "data-encoding": [
+  [
+   "data-encoding",
+   null
+  ],
+  [
+   "data_encoding",
+   null
+  ]
+ ],
+ "crossbeam": [
+  [
+   "crossbeam",
+   "crate"
+  ]
+ ],
+ "cfg-if": [
+  [
+   "cfg-if",
+   null
+  ],
+  [
+   "cfg_if",
+   null
+  ]
+ ],
+ "insta": [
+  [
+   "cargo-insta",
+   null
+  ],
+  [
+   "insta",
+   "snapshot"
+  ]
+ ],
+ "aes": [
+  [
+   "aes",
+   "rust"
+  ]
+ ],
+ "hmac": [
+  [
+   "hmac",
+   "rust"
+  ]
+ ],
+ "dbus": [
+  [
+   "dbus",
+   "rust"
+  ]
+ ],
+ "inotify": [
+  [
+   "inotify",
+   "rust"
+  ]
+ ],
+ "paste": [
+  [
+   "paste",
+   "macro"
+  ],
+  [
+   "paste",
+   "rust"
+  ]
+ ],
+ "prometheus": [
+  [
+   "prometheus",
+   "rust"
+  ]
+ ],
+ "elliptic-curve": [
+  [
+   "elliptic-curve",
+   null
+  ]
+ ],
+ "lz4": [
+  [
+   "lz4",
+   "rust"
+  ]
+ ],
+ "juniper": [
+  [
+   "juniper",
+   "graphql"
+  ]
+ ],
+ "shlex": [
+  [
+   "shlex",
+   "rust"
+  ]
+ ],
+ "syslog": [
+  [
+   "syslog",
+   "rust"
+  ]
+ ],
+ "freetype": [
+  [
+   "freetype",
+   "rust"
+  ]
+ ],
+ "proptest": [
+  [
+   "proptest",
+   null
+  ]
+ ],
+ "quick-xml": [
+  [
+   "quick-xml",
+   null
+  ],
+  [
+   "quick_xml",
+   null
+  ]
+ ],
+ "memchr": [
+  [
+   "memchr",
+   "rust"
+  ]
+ ],
+ "Inflector": [
+  [
+   "inflector",
+   "rust"
+  ]
+ ],
+ "nom": [
+  [
+   "nom parser",
+   null
+  ],
+  [
+   "nom",
+   "rust"
+  ]
+ ],
+ "ssh-key": [
+  [
+   "ssh-key",
+   "rust"
+  ],
+  [
+   "ssh_key",
+   "rust"
+  ]
+ ],
+ "selectors": [
+  [
+   "selectors",
+   "servo"
+  ]
+ ],
+ "whoami": [
+  [
+   "whoami",
+   "rust"
+  ]
+ ],
+ "vhost": [
+  [
+   "vhost",
+   "rust"
+  ]
+ ],
+ "webbrowser": [
+  [
+   "webbrowser",
+   "rust"
+  ]
+ ],
+ "parking_lot": [
+  [
+   "parking lot",
+   "mutex"
+  ]
+ ],
+ "jsonschema": [
+  [
+   "jsonschema",
+   "rust"
+  ]
+ ],
+ "zmq": [
+  [
+   "rust-zmq",
+   null
+  ],
+  [
+   "zmq",
+   "rust"
+  ]
+ ],
+ "sysinfo": [
+  [
+   "sysinfo",
+   "rust"
+  ]
+ ],
+ "arrayvec": [
+  [
+   "arrayvec",
+   null
+  ]
+ ],
+ "alsa": [
+  [
+   "alsa",
+   "rust"
+  ]
+ ],
+ "secp256k1": [
+  [
+   "rust-secp256k1",
+   null
+  ],
+  [
+   "secp256k1",
+   "rust"
+  ]
+ ],
+ "mio": [
+  [
+   "mio crate",
+   null
+  ],
+  [
+   "mio",
+   "tokio"
+  ]
+ ],
+ "gstreamer": [
+  [
+   "gstreamer",
+   "rust"
+  ]
+ ],
+ "yaml": [
+  [
+   "yaml",
+   "crate"
+  ]
+ ],
+ "errno": [
+  [
+   "errno",
+   "rust"
+  ]
+ ],
+ "winreg": [
+  [
+   "winreg",
+   null
+  ]
+ ],
+ "zerocopy": [
+  [
+   "zerocopy",
+   "rust"
+  ]
+ ],
+ "fs2": [
+  [
+   "fs2",
+   "rust"
+  ]
+ ],
+ "slog": [
+  [
+   "slog",
+   "rust"
+  ]
+ ],
+ "unicode-normalization": [
+  [
+   "unicode-normalization",
+   null
+  ],
+  [
+   "unicode_normalization",
+   null
+  ]
+ ],
+ "mime": [
+  [
+   "mime",
+   "rust"
+  ]
+ ],
+ "smallvec": [
+  [
+   "smallvec",
+   null
+  ]
+ ],
+ "gtk4": [
+  [
+   "gtk4-rs",
+   null
+  ],
+  [
+   "gtk4",
+   "rust"
+  ]
+ ],
+ "pin-project": [
+  [
+   "pin-project",
+   null
+  ]
+ ],
+ "libm": [
+  [
+   "libm",
+   "rust"
+  ]
+ ],
+ "procfs": [
+  [
+   "procfs",
+   "rust"
+  ]
+ ],
+ "xattr": [
+  [
+   "xattr",
+   "rust"
+  ]
+ ],
+ "mockito": [
+  [
+   "mockito",
+   "rust"
+  ]
+ ],
+ "scrypt": [
+  [
+   "scrypt",
+   "rust"
+  ]
+ ],
+ "linked-hash-map": [
+  [
+   "linked-hash-map",
+   null
+  ]
+ ],
+ "threadpool": [
+  [
+   "threadpool",
+   "rust"
+  ]
+ ],
+ "ed25519-dalek": [
+  [
+   "ed25519-dalek",
+   null
+  ],
+  [
+   "ed25519_dalek",
+   null
+  ]
+ ],
+ "console-subscriber": [
+  [
+   "console-subscriber",
+   null
+  ]
+ ],
+ "vt100": [
+  [
+   "vt100",
+   "rust"
+  ]
+ ],
+ "rsa": [
+  [
+   "rsa",
+   "rust"
+  ]
+ ],
+ "num-bigint": [
+  [
+   "num-bigint",
+   null
+  ],
+  [
+   "num_bigint",
+   null
+  ]
+ ],
+ "alloca": [
+  [
+   "alloca",
+   "rust"
+  ]
+ ],
+ "tokio-postgres": [
+  [
+   "tokio-postgres",
+   null
+  ],
+  [
+   "tokio_postgres",
+   null
+  ]
+ ],
+ "jiff": [
+  [
+   "jiff",
+   "rust"
+  ],
+  [
+   "jiff",
+   "datetime"
+  ]
+ ],
+ "test-case": [
+  [
+   "test-case",
+   "rust"
+  ]
+ ],
+ "itoa": [
+  [
+   "itoa",
+   "rust"
+  ]
+ ],
+ "simplelog": [
+  [
+   "simplelog",
+   null
+  ]
+ ],
+ "futures-util": [
+  [
+   "futures-util",
+   null
+  ],
+  [
+   "futures_util",
+   null
+  ]
+ ],
+ "mimalloc": [
+  [
+   "mimalloc",
+   "rust"
+  ]
+ ],
+ "ring": [
+  [
+   "ring",
+   "rust"
+  ],
+  [
+   "ring",
+   "crate"
+  ]
+ ],
+ "curve25519-dalek": [
+  [
+   "curve25519-dalek",
+   null
+  ],
+  [
+   "curve25519_dalek",
+   null
+  ]
+ ],
+ "cipher": [
+  [
+   "cipher",
+   "rustcrypto"
+  ]
+ ],
+ "xml-rs": [
+  [
+   "xml-rs",
+   null
+  ],
+  [
+   "xml_rs",
+   null
+  ]
+ ],
+ "widestring": [
+  [
+   "widestring",
+   null
+  ]
+ ],
+ "git2": [
+  [
+   "git2-rs",
+   null
+  ],
+  [
+   "git2",
+   "rust"
+  ]
+ ],
+ "async-std": [
+  [
+   "async-std",
+   null
+  ],
+  [
+   "async_std",
+   null
+  ]
+ ],
+ "tower-http": [
+  [
+   "tower-http",
+   null
+  ],
+  [
+   "tower_http",
+   null
+  ]
+ ],
+ "gpgme": [
+  [
+   "gpgme",
+   "rust"
+  ]
+ ],
+ "rand_chacha": [
+  [
+   "rand_chacha",
+   null
+  ]
+ ],
+ "pest": [
+  [
+   "pest parser",
+   null
+  ],
+  [
+   "pest",
+   "rust"
+  ],
+  [
+   "pest.rs",
+   null
+  ]
+ ],
+ "thread-local": [
+  [
+   "thread-local",
+   null
+  ]
+ ],
+ "levenshtein": [
+  [
+   "levenshtein",
+   "rust"
+  ]
+ ],
+ "xz2": [
+  [
+   "xz2",
+   "rust"
+  ]
+ ],
+ "winnow": [
+  [
+   "winnow",
+   "parser"
+  ],
+  [
+   "winnow",
+   "rust"
+  ]
+ ],
+ "slab": [
+  [
+   "slab crate",
+   null
+  ],
+  [
+   "slab",
+   "rust"
+  ]
+ ],
+ "xml": [
+  [
+   "xml",
+   "rust"
+  ]
+ ],
+ "md-5": [
+  [
+   "md-5",
+   "rust"
+  ]
+ ],
+ "heapless": [
+  [
+   "heapless",
+   "rust"
+  ]
+ ],
+ "sha3": [
+  [
+   "sha3",
+   "crate"
+  ]
+ ],
+ "uzers": [
+  [
+   "uzers",
+   null
+  ]
+ ],
+ "term": [
+  [
+   "term",
+   "crate"
+  ]
+ ],
+ "hdrhistogram": [
+  [
+   "hdrhistogram",
+   "rust"
+  ]
+ ],
+ "yazi": [
+  [
+   "yazi",
+   "crate"
+  ]
+ ],
+ "tonic": [
+  [
+   "tonic grpc",
+   null
+  ],
+  [
+   "tonic crate",
+   null
+  ],
+  [
+   "tonic",
+   "rust"
+  ]
+ ],
+ "miette": [
+  [
+   "miette",
+   null
+  ]
+ ],
+ "spin": [
+  [
+   "spin",
+   "crate"
+  ],
+  [
+   "spin",
+   "rust"
+  ]
+ ],
+ "xz": [],
+ "urlencoding": [
+  [
+   "urlencoding",
+   null
+  ]
+ ],
+ "io-uring": [
+  [
+   "io-uring",
+   null
+  ],
+  [
+   "io_uring",
+   "rust"
+  ]
+ ],
+ "num-traits": [
+  [
+   "num-traits",
+   null
+  ],
+  [
+   "num_traits",
+   null
+  ]
+ ],
+ "vcpkg": [
+  [
+   "vcpkg",
+   "rust"
+  ]
+ ],
+ "ecdsa": [
+  [
+   "ecdsa",
+   "rust"
+  ]
+ ],
+ "structopt": [
+  [
+   "structopt",
+   null
+  ]
+ ],
+ "versions": [
+  [
+   "versions",
+   "rust"
+  ]
+ ],
+ "termcolor": [
+  [
+   "termcolor",
+   null
+  ]
+ ],
+ "getopts": [
+  [
+   "getopts",
+   "rust"
+  ]
+ ],
+ "tower": [
+  [
+   "tower",
+   "tokio"
+  ],
+  [
+   "tower",
+   "rust"
+  ]
+ ],
+ "numpy": [
+  [
+   "rust-numpy",
+   null
+  ],
+  [
+   "numpy",
+   "pyo3"
+  ]
+ ],
+ "mdbook": [
+  [
+   "mdbook",
+   null
+  ]
+ ],
+ "num": [
+  [
+   "num",
+   "rust"
+  ]
+ ],
+ "event-listener": [
+  [
+   "event-listener",
+   null
+  ]
+ ],
+ "ed25519": [
+  [
+   "ed25519",
+   "rust"
+  ]
+ ],
+ "udev": [
+  [
+   "udev",
+   "rust"
+  ]
+ ],
+ "async-task": [
+  [
+   "async-task",
+   null
+  ],
+  [
+   "async_task",
+   null
+  ]
+ ],
+ "glutin": [
+  [
+   "glutin",
+   "rust"
+  ]
+ ],
+ "validator": [
+  [
+   "validator",
+   "rust"
+  ]
+ ],
+ "vsprintf": [
+  [
+   "vsprintf",
+   "rust"
+  ]
+ ],
+ "num-cpus": [
+  [
+   "num_cpus",
+   null
+  ],
+  [
+   "num-cpus",
+   null
+  ]
+ ],
+ "handlebars": [
+  [
+   "handlebars",
+   "rust"
+  ]
+ ],
+ "snafu": [
+  [
+   "snafu",
+   "rust"
+  ]
+ ],
+ "subtle": [
+  [
+   "subtle",
+   "crypto"
+  ]
+ ],
+ "filetime": [
+  [
+   "filetime",
+   "rust"
+  ]
+ ],
+ "phf": [
+  [
+   "phf",
+   "rust"
+  ]
+ ],
+ "webp": [
+  [
+   "webp",
+   "rust"
+  ]
+ ],
+ "cached": [
+  [
+   "cached",
+   "rust"
+  ]
+ ],
+ "gif": [
+  [
+   "gif",
+   "crate"
+  ]
+ ],
+ "intrusive-collections": [
+  [
+   "intrusive-collections",
+   null
+  ]
+ ],
+ "hkdf": [
+  [
+   "hkdf",
+   "rust"
+  ]
+ ],
+ "tree-sitter-go": [
+  [
+   "tree-sitter-go",
+   null
+  ]
+ ],
+ "typeid": [
+  [
+   "typeid",
+   "rust"
+  ]
+ ],
+ "wadl": [
+  [
+   "wadl",
+   "rust"
+  ]
+ ],
+ "wit-dylib": [
+  [
+   "wit-dylib",
+   null
+  ]
+ ],
+ "xcursor": [
+  [
+   "xcursor",
+   "rust"
+  ]
+ ],
+ "lol-html": [
+  [
+   "lol-html",
+   null
+  ],
+  [
+   "lol_html",
+   null
+  ]
+ ],
+ "logos": [
+  [
+   "logos",
+   "lexer"
+  ]
+ ],
+ "jpegxl-rs": [
+  [
+   "jpegxl-rs",
+   null
+  ]
+ ],
+ "educe": [
+  [
+   "educe",
+   "rust"
+  ]
+ ],
+ "fst": [
+  [
+   "fst",
+   "rust"
+  ]
+ ],
+ "minijinja": [
+  [
+   "minijinja",
+   null
+  ]
+ ],
+ "replace-with": [
+  [
+   "replace-with",
+   "crate"
+  ]
+ ],
+ "tree-sitter-c": [
+  [
+   "tree-sitter-c",
+   null
+  ]
+ ],
+ "atomic-polyfill": [
+  [
+   "atomic-polyfill",
+   null
+  ]
+ ],
+ "wayland-protocols": [
+  [
+   "wayland-protocols",
+   null
+  ]
+ ],
+ "tree-sitter-bash": [
+  [
+   "tree-sitter-bash",
+   null
+  ]
+ ],
+ "web-sys": [
+  [
+   "web-sys",
+   null
+  ]
+ ],
+ "wasm-smith": [
+  [
+   "wasm-smith",
+   null
+  ]
+ ],
+ "file-id": [
+  [
+   "file-id",
+   "notify"
+  ]
+ ],
+ "wasm-compose": [
+  [
+   "wasm-compose",
+   null
+  ]
+ ],
+ "input-linux": [
+  [
+   "input-linux",
+   null
+  ]
+ ],
+ "enum-dispatch": [
+  [
+   "enum-dispatch",
+   null
+  ]
+ ],
+ "wasm-metadata": [
+  [
+   "wasm-metadata",
+   null
+  ]
+ ],
+ "simba": [
+  [
+   "simba",
+   "nalgebra"
+  ]
+ ],
+ "bytecount": [
+  [
+   "bytecount",
+   "rust"
+  ]
+ ],
+ "bstr": [
+  [
+   "bstr",
+   null
+  ]
+ ],
+ "argparse": [
+  [
+   "argparse",
+   "rust"
+  ]
+ ],
+ "xmlwriter": [
+  [
+   "xmlwriter",
+   "rust"
+  ]
+ ],
+ "mac_address": [],
+ "arraydeque": [
+  [
+   "arraydeque",
+   null
+  ]
+ ],
+ "atomic-refcell": [
+  [
+   "atomic-refcell",
+   null
+  ]
+ ],
+ "gix": [
+  [
+   "gitoxide",
+   null
+  ],
+  [
+   "gix",
+   "git"
+  ]
+ ],
+ "fd-lock": [
+  [
+   "fd-lock",
+   null
+  ]
+ ],
+ "chacha20poly1305": [
+  [
+   "chacha20poly1305",
+   "rust"
+  ]
+ ],
+ "wit-encoder": [
+  [
+   "wit-encoder",
+   null
+  ]
+ ],
+ "goldenfile": [
+  [
+   "goldenfile",
+   null
+  ]
+ ],
+ "ssh2": [
+  [
+   "ssh2",
+   "rust"
+  ],
+  [
+   "ssh2-rs",
+   null
+  ]
+ ],
+ "html2text": [
+  [
+   "html2text",
+   null
+  ]
+ ],
+ "pbkdf2": [
+  [
+   "pbkdf2",
+   "crate"
+  ]
+ ],
+ "caps": [
+  [
+   "caps",
+   "capabilities"
+  ]
+ ],
+ "capstone": [
+  [
+   "capstone",
+   "rust"
+  ]
+ ],
+ "xmlparser": [
+  [
+   "xmlparser",
+   null
+  ]
+ ],
+ "enumset": [
+  [
+   "enumset",
+   null
+  ]
+ ],
+ "cbindgen": [
+  [
+   "cbindgen",
+   null
+  ]
+ ],
+ "fuzzy-matcher": [
+  [
+   "fuzzy-matcher",
+   null
+  ]
+ ],
+ "twofish": [
+  [
+   "twofish",
+   "rustcrypto"
+  ]
+ ],
+ "libadwaita": [
+  [
+   "libadwaita",
+   "crate"
+  ]
+ ],
+ "futures-intrusive": [
+  [
+   "futures-intrusive",
+   null
+  ]
+ ],
+ "drm-fourcc": [
+  [
+   "drm-fourcc",
+   null
+  ]
+ ],
+ "harfbuzz-rs": [
+  [
+   "harfbuzz-rs",
+   null
+  ]
+ ],
+ "httparse": [
+  [
+   "httparse",
+   null
+  ]
+ ],
+ "edit-distance": [
+  [
+   "edit-distance",
+   "crate"
+  ]
+ ],
+ "glow": [
+  [
+   "glow",
+   "opengl"
+  ]
+ ],
+ "bumpalo": [
+  [
+   "bumpalo",
+   null
+  ]
+ ],
+ "enumflags2": [
+  [
+   "enumflags2",
+   null
+  ]
+ ],
+ "hickory-resolver": [
+  [
+   "hickory-resolver",
+   null
+  ],
+  [
+   "trust-dns-resolver",
+   null
+  ],
+  [
+   "trust-dns",
+   "resolver"
+  ]
+ ],
+ "kvm-ioctls": [
+  [
+   "kvm-ioctls",
+   null
+  ]
+ ],
+ "oxipng": [
+  [
+   "oxipng",
+   null
+  ]
+ ],
+ "sqlparser": [
+  [
+   "sqlparser",
+   null
+  ],
+  [
+   "sqlparser-rs",
+   null
+  ]
+ ],
+ "jwalk": [
+  [
+   "jwalk",
+   null
+  ]
+ ],
+ "xshell": [
+  [
+   "xshell",
+   null
+  ]
+ ],
+ "c2-chacha": [
+  [
+   "c2-chacha",
+   null
+  ]
+ ],
+ "arc-swap": [
+  [
+   "arc-swap",
+   null
+  ],
+  [
+   "arcswap",
+   null
+  ]
+ ],
+ "tiff": [
+  [
+   "tiff",
+   "rust"
+  ]
+ ],
+ "evdev-rs": [
+  [
+   "evdev-rs",
+   null
+  ]
+ ],
+ "k256": [
+  [
+   "k256",
+   "rust"
+  ]
+ ],
+ "fancy-regex": [
+  [
+   "fancy-regex",
+   null
+  ]
+ ],
+ "json5": [
+  [
+   "json5",
+   "rust"
+  ]
+ ],
+ "lalrpop": [
+  [
+   "lalrpop",
+   null
+  ]
+ ],
+ "memmap2": [
+  [
+   "memmap2",
+   null
+  ],
+  [
+   "memmap",
+   "rust"
+  ]
+ ],
+ "r2d2": [
+  [
+   "r2d2",
+   "pool"
+  ]
+ ],
+ "wasm-mutate": [
+  [
+   "wasm-mutate",
+   null
+  ]
+ ],
+ "dtoa": [
+  [
+   "dtoa",
+   "rust"
+  ]
+ ],
+ "aya": [
+  [
+   "aya",
+   "ebpf"
+  ]
+ ],
+ "crossbeam-epoch": [
+  [
+   "crossbeam-epoch",
+   null
+  ],
+  [
+   "crossbeam epoch",
+   null
+  ]
+ ],
+ "resvg": [
+  [
+   "resvg",
+   null
+  ]
+ ],
+ "async-tungstenite": [
+  [
+   "async-tungstenite",
+   null
+  ]
+ ],
+ "hashlink": [
+  [
+   "hashlink",
+   "rust"
+  ]
+ ],
+ "ammonia": [
+  [
+   "ammonia",
+   "sanitizer"
+  ]
+ ],
+ "freedesktop-icons": [
+  [
+   "freedesktop-icons",
+   null
+  ]
+ ],
+ "libseccomp": [
+  [
+   "libseccomp",
+   "rust"
+  ]
+ ],
+ "cexpr": [
+  [
+   "cexpr",
+   null
+  ]
+ ],
+ "petgraph": [
+  [
+   "petgraph",
+   null
+  ]
+ ],
+ "ashpd": [
+  [
+   "ashpd",
+   null
+  ]
+ ],
+ "bk-tree": [
+  [
+   "bk-tree",
+   null
+  ],
+  [
+   "bk tree",
+   "rust"
+  ]
+ ],
+ "tree-sitter-lua": [
+  [
+   "tree-sitter-lua",
+   null
+  ]
+ ],
+ "gumdrop": [
+  [
+   "gumdrop",
+   "crate"
+  ]
+ ],
+ "socketpair": [
+  [
+   "socketpair",
+   "rust"
+  ]
+ ],
+ "libgit2-sys": [
+  [
+   "libgit2-sys",
+   null
+  ]
+ ],
+ "la-arena": [
+  [
+   "la-arena",
+   null
+  ]
+ ],
+ "matchit": [
+  [
+   "matchit",
+   null
+  ]
+ ],
+ "simd-json": [
+  [
+   "simd-json",
+   null
+  ],
+  [
+   "simd json",
+   "rust"
+  ]
+ ],
+ "font-kit": [
+  [
+   "font-kit",
+   null
+  ]
+ ],
+ "sprintf": [
+  [
+   "sprintf",
+   "rust"
+  ]
+ ],
+ "wasm-wave": [
+  [
+   "wasm-wave",
+   null
+  ]
+ ],
+ "zopfli": [
+  [
+   "zopfli",
+   null
+  ]
+ ],
+ "httpdate": [
+  [
+   "httpdate",
+   null
+  ]
+ ],
+ "ego-tree": [
+  [
+   "ego-tree",
+   null
+  ]
+ ],
+ "wasmi": [
+  [
+   "wasmi",
+   null
+  ]
+ ],
+ "imagesize": [
+  [
+   "imagesize",
+   "rust"
+  ]
+ ],
+ "yubico": [
+  [
+   "yubico",
+   "rust"
+  ]
+ ],
+ "timeago": [
+  [
+   "timeago",
+   "rust"
+  ]
+ ],
+ "thread-priority": [
+  [
+   "thread-priority",
+   null
+  ]
+ ],
+ "iai": [
+  [
+   "iai",
+   "benchmark"
+  ]
+ ],
+ "framehop": [
+  [
+   "framehop",
+   null
+  ]
+ ],
+ "capnp": [
+  [
+   "capnp",
+   "rust"
+  ]
+ ],
+ "if-addrs": [
+  [
+   "if-addrs",
+   null
+  ]
+ ],
+ "hexdump": [
+  [
+   "hexdump",
+   "rust"
+  ]
+ ],
+ "fontdb": [
+  [
+   "fontdb",
+   null
+  ]
+ ],
+ "findshlibs": [
+  [
+   "findshlibs",
+   null
+  ]
+ ],
+ "exacl": [
+  [
+   "exacl",
+   null
+  ]
+ ],
+ "rrule": [
+  [
+   "rrule",
+   "rust"
+  ]
+ ],
+ "glib": [
+  [
+   "glib",
+   "rust"
+  ]
+ ],
+ "fsevent-sys": [
+  [
+   "fsevent-sys",
+   null
+  ]
+ ],
+ "concurrent-queue": [
+  [
+   "concurrent-queue",
+   null
+  ]
+ ],
+ "khronos-egl": [
+  [
+   "khronos-egl",
+   null
+  ]
+ ],
+ "varint": [
+  [
+   "varint",
+   "rust"
+  ]
+ ],
+ "integer-sqrt": [
+  [
+   "integer-sqrt",
+   null
+  ]
+ ],
+ "tree-sitter-vimdoc": [
+  [
+   "tree-sitter-vimdoc",
+   null
+  ],
+  [
+   "tree_sitter_vimdoc",
+   null
+  ]
+ ],
+ "rusticata-macros": [
+  [
+   "rusticata-macros",
+   null
+  ],
+  [
+   "rusticata_macros",
+   null
+  ]
+ ],
+ "wasm-bindgen-macro-support": [
+  [
+   "wasm-bindgen-macro-support",
+   null
+  ],
+  [
+   "wasm_bindgen_macro_support",
+   null
+  ]
+ ],
+ "version-sync": [
+  [
+   "version-sync",
+   null
+  ]
+ ],
+ "write16": [
+  [
+   "write16",
+   null
+  ]
+ ],
+ "waker-fn": [
+  [
+   "waker-fn",
+   null
+  ],
+  [
+   "waker_fn",
+   null
+  ]
+ ],
+ "wezterm-dynamic": [
+  [
+   "wezterm-dynamic",
+   null
+  ],
+  [
+   "wezterm_dynamic",
+   null
+  ]
+ ],
+ "scale-info": [
+  [
+   "scale-info",
+   "substrate"
+  ],
+  [
+   "scale_info",
+   "substrate"
+  ]
+ ],
+ "wmidi": [
+  [
+   "wmidi",
+   null
+  ]
+ ],
+ "rand_xoshiro": [
+  [
+   "rand_xoshiro",
+   null
+  ],
+  [
+   "rand-xoshiro",
+   null
+  ]
+ ],
+ "wezterm-input-types": [
+  [
+   "wezterm-input-types",
+   null
+  ],
+  [
+   "wezterm_input_types",
+   null
+  ]
+ ],
+ "xkeysym": [
+  [
+   "xkeysym",
+   null
+  ]
+ ],
+ "yasna": [
+  [
+   "yasna",
+   null
+  ]
+ ],
+ "wildmatch": [
+  [
+   "wildmatch",
+   null
+  ]
+ ],
+ "rand_pcg": [
+  [
+   "rand_pcg",
+   null
+  ],
+  [
+   "rand-pcg",
+   null
+  ]
+ ],
+ "scan_fmt": [
+  [
+   "scan_fmt",
+   null
+  ],
+  [
+   "scan-fmt",
+   null
+  ]
+ ],
+ "wasm-bindgen-test-macro": [
+  [
+   "wasm-bindgen-test-macro",
+   null
+  ],
+  [
+   "wasm_bindgen_test_macro",
+   null
+  ]
+ ],
+ "rustls-platform-verifier": [
+  [
+   "rustls-platform-verifier",
+   null
+  ],
+  [
+   "rustls_platform_verifier",
+   null
+  ]
+ ],
+ "x11rb-protocol": [
+  [
+   "x11rb-protocol",
+   null
+  ],
+  [
+   "x11rb_protocol",
+   null
+  ]
+ ],
+ "tree-sitter-sdml": [
+  [
+   "tree-sitter-sdml",
+   null
+  ],
+  [
+   "tree_sitter_sdml",
+   null
+  ]
+ ],
+ "wezterm-color-types": [
+  [
+   "wezterm-color-types",
+   null
+  ],
+  [
+   "wezterm_color_types",
+   null
+  ]
+ ],
+ "y4m": [
+  [
+   "y4m",
+   "video"
+  ],
+  [
+   "y4m",
+   "crate"
+  ]
+ ],
+ "pcg-mwc": [
+  [
+   "pcg-mwc",
+   null
+  ],
+  [
+   "pcg_mwc",
+   null
+  ]
+ ],
+ "openssl-probe": [
+  [
+   "openssl-probe",
+   null
+  ],
+  [
+   "openssl_probe",
+   null
+  ]
+ ],
+ "libheif-rs": [
+  [
+   "libheif-rs",
+   null
+  ],
+  [
+   "libheif_rs",
+   null
+  ]
+ ],
+ "wincolor": [
+  [
+   "wincolor",
+   null
+  ]
+ ],
+ "z-base-32": [
+  [
+   "z-base-32",
+   null
+  ],
+  [
+   "z_base_32",
+   null
+  ]
+ ],
+ "yaxpeax-arm": [
+  [
+   "yaxpeax-arm",
+   null
+  ],
+  [
+   "yaxpeax_arm",
+   null
+  ]
+ ],
+ "wayland-sys": [
+  [
+   "wayland-sys",
+   null
+  ],
+  [
+   "wayland_sys",
+   null
+  ]
+ ],
+ "wasm-bindgen-backend": [
+  [
+   "wasm-bindgen-backend",
+   null
+  ],
+  [
+   "wasm_bindgen_backend",
+   null
+  ]
+ ],
+ "smol-str": [
+  [
+   "smol_str",
+   null
+  ],
+  [
+   "smol-str",
+   null
+  ]
+ ],
+ "zerofrom": [
+  [
+   "zerofrom",
+   null
+  ]
+ ],
+ "libudev-sys": [
+  [
+   "libudev-sys",
+   null
+  ],
+  [
+   "libudev_sys",
+   null
+  ]
+ ],
+ "varbincode": [
+  [
+   "varbincode",
+   null
+  ]
+ ],
+ "wasm-bindgen-macro": [
+  [
+   "wasm-bindgen-macro",
+   null
+  ],
+  [
+   "wasm_bindgen_macro",
+   null
+  ]
+ ],
+ "version-ranges": [
+  [
+   "version-ranges",
+   null
+  ],
+  [
+   "version_ranges",
+   null
+  ]
+ ],
+ "scroll": [
+  [
+   "scroll",
+   "crate"
+  ]
+ ],
+ "wezterm-bidi": [
+  [
+   "wezterm-bidi",
+   null
+  ],
+  [
+   "wezterm_bidi",
+   null
+  ]
+ ],
+ "winutil": [
+  [
+   "winutil",
+   "crate"
+  ]
+ ],
+ "xterm-query": [
+  [
+   "xterm-query",
+   null
+  ],
+  [
+   "xterm_query",
+   null
+  ]
+ ],
+ "pest_derive": [
+  [
+   "pest-derive",
+   null
+  ]
+ ],
+ "voca-rs": [
+  [
+   "voca-rs",
+   null
+  ],
+  [
+   "voca_rs",
+   null
+  ]
+ ],
+ "xkb": [
+  [
+   "xkb",
+   "crate"
+  ]
+ ],
+ "tree-sitter-vim": [
+  [
+   "tree-sitter-vim",
+   null
+  ]
+ ],
+ "zoneinfo-compiled": [
+  [
+   "zoneinfo-compiled",
+   null
+  ],
+  [
+   "zoneinfo_compiled",
+   null
+  ]
+ ],
+ "tree-sitter-markdown": [
+  [
+   "tree-sitter-markdown",
+   null
+  ]
+ ],
+ "tokio-uring": [
+  [
+   "tokio-uring",
+   null
+  ],
+  [
+   "tokio_uring",
+   null
+  ]
+ ],
+ "wayland-commons": [
+  [
+   "wayland-commons",
+   null
+  ],
+  [
+   "wayland_commons",
+   null
+  ]
+ ],
+ "wl-clipboard-rs": [
+  [
+   "wl-clipboard-rs",
+   null
+  ],
+  [
+   "wl_clipboard_rs",
+   null
+  ]
+ ],
+ "wayland-protocols-plasma": [
+  [
+   "wayland-protocols-plasma",
+   null
+  ],
+  [
+   "wayland_protocols_plasma",
+   null
+  ]
+ ],
+ "vec-collections": [
+  [
+   "vec-collections",
+   null
+  ],
+  [
+   "vec_collections",
+   null
+  ]
+ ],
+ "xdg-home": [
+  [
+   "xdg-home",
+   null
+  ],
+  [
+   "xdg_home",
+   null
+  ]
+ ],
+ "value-bag-serde1": [
+  [
+   "value-bag-serde1",
+   null
+  ]
+ ],
+ "z85": [
+  [
+   "z85",
+   "encoding"
+  ],
+  [
+   "z85",
+   "crate"
+  ]
+ ],
+ "ruzstd": [
+  [
+   "ruzstd",
+   null
+  ]
+ ],
+ "scoped_threadpool": [
+  [
+   "scoped_threadpool",
+   null
+  ],
+  [
+   "scoped-threadpool",
+   null
+  ]
+ ],
+ "sec1": [
+  [
+   "sec1",
+   "elliptic"
+  ]
+ ],
+ "regex-automata": [
+  [
+   "regex-automata",
+   null
+  ],
+  [
+   "regex_automata",
+   null
+  ]
+ ],
+ "weezl": [
+  [
+   "weezl",
+   null
+  ]
+ ],
+ "yaxpeax-x86": [
+  [
+   "yaxpeax-x86",
+   null
+  ],
+  [
+   "yaxpeax_x86",
+   null
+  ]
+ ],
+ "zeroize-derive": [
+  [
+   "zeroize-derive",
+   null
+  ]
+ ],
+ "wrapcenum-derive": [
+  [
+   "wrapcenum-derive",
+   null
+  ],
+  [
+   "wrapcenum_derive",
+   null
+  ]
+ ],
+ "zerocopy-derive": [
+  [
+   "zerocopy-derive",
+   null
+  ],
+  [
+   "zerocopy_derive",
+   null
+  ]
+ ],
+ "wio": [
+  [
+   "wio",
+   "windows"
+  ]
+ ],
+ "wyz": [
+  [
+   "wyz",
+   "crate"
+  ]
+ ],
+ "xkbcommon-dl": [
+  [
+   "xkbcommon-dl",
+   null
+  ],
+  [
+   "xkbcommon_dl",
+   null
+  ]
+ ],
+ "wayland-protocols-misc": [
+  [
+   "wayland-protocols-misc",
+   null
+  ],
+  [
+   "wayland_protocols_misc",
+   null
+  ]
+ ],
+ "zvariant-derive": [
+  [
+   "zvariant-derive",
+   null
+  ],
+  [
+   "zvariant_derive",
+   null
+  ]
+ ],
+ "zune-core": [
+  [
+   "zune-core",
+   null
+  ],
+  [
+   "zune_core",
+   null
+  ]
+ ],
+ "xmltree": [
+  [
+   "xmltree",
+   null
+  ]
+ ],
+ "versionize-derive": [
+  [
+   "versionize-derive",
+   null
+  ]
+ ],
+ "vec-strings": [
+  [
+   "vec-strings",
+   null
+  ],
+  [
+   "vec_strings",
+   null
+  ]
+ ],
+ "clap_lex": [
+  [
+   "clap_lex",
+   null
+  ],
+  [
+   "clap-lex",
+   null
+  ]
+ ],
+ "xor-name": [
+  [
+   "xor-name",
+   null
+  ],
+  [
+   "xor_name",
+   null
+  ]
+ ],
+ "lzma-rs": [
+  [
+   "lzma-rs",
+   null
+  ],
+  [
+   "lzma_rs",
+   null
+  ]
+ ],
+ "zmq-sys": [
+  [
+   "zmq-sys",
+   null
+  ],
+  [
+   "zmq_sys",
+   null
+  ]
+ ],
+ "writeable": [
+  [
+   "writeable",
+   "crate"
+  ],
+  [
+   "writeable",
+   "icu4x"
+  ]
+ ],
+ "wayland-csd-frame": [
+  [
+   "wayland-csd-frame",
+   null
+  ],
+  [
+   "wayland_csd_frame",
+   null
+  ]
+ ],
+ "wasm-bindgen-shared": [
+  [
+   "wasm-bindgen-shared",
+   null
+  ],
+  [
+   "wasm_bindgen_shared",
+   null
+  ]
+ ],
+ "zbus-macros": [
+  [
+   "zbus-macros",
+   null
+  ],
+  [
+   "zbus_macros",
+   null
+  ]
+ ],
+ "roaring": [
+  [
+   "roaring",
+   "bitmap"
+  ],
+  [
+   "roaring",
+   "crate"
+  ]
+ ],
+ "lz4-flex": [
+  [
+   "lz4_flex",
+   null
+  ],
+  [
+   "lz4-flex",
+   null
+  ]
+ ],
+ "xshell-macros": [
+  [
+   "xshell-macros",
+   null
+  ],
+  [
+   "xshell_macros",
+   null
+  ]
+ ],
+ "value-bag-sval2": [
+  [
+   "value-bag-sval2",
+   null
+  ]
+ ],
+ "vsort": [
+  [
+   "vsort",
+   "crate"
+  ]
+ ],
+ "wezterm-dynamic-derive": [
+  [
+   "wezterm-dynamic-derive",
+   null
+  ],
+  [
+   "wezterm_dynamic_derive",
+   null
+  ]
+ ],
+ "smartstring": [
+  [
+   "smartstring",
+   null
+  ]
+ ],
+ "zbar-rust": [
+  [
+   "zbar-rust",
+   null
+  ],
+  [
+   "zbar_rust",
+   null
+  ]
+ ],
+ "wild": [
+  [
+   "wild",
+   "linker"
+  ]
+ ],
+ "safe-transmute": [
+  [
+   "safe-transmute",
+   null
+  ]
+ ],
+ "wezterm-blob-leases": [
+  [
+   "wezterm-blob-leases",
+   null
+  ],
+  [
+   "wezterm_blob_leases",
+   null
+  ]
+ ],
+ "xkbcommon-sys": [
+  [
+   "xkbcommon-sys",
+   null
+  ],
+  [
+   "xkbcommon_sys",
+   null
+  ]
+ ],
+ "winapi-build": [
+  [
+   "winapi-build",
+   null
+  ],
+  [
+   "winapi_build",
+   null
+  ]
+ ],
+ "yaxpeax-arch": [
+  [
+   "yaxpeax-arch",
+   null
+  ],
+  [
+   "yaxpeax_arch",
+   null
+  ]
+ ],
+ "xi-unicode": [
+  [
+   "xi-unicode",
+   null
+  ],
+  [
+   "xi_unicode",
+   null
+  ]
+ ],
+ "scheduled-thread-pool": [
+  [
+   "scheduled-thread-pool",
+   null
+  ],
+  [
+   "scheduled_thread_pool",
+   null
+  ]
+ ],
+ "serde-big-array": [
+  [
+   "serde-big-array",
+   null
+  ],
+  [
+   "serde_big_array",
+   null
+  ]
+ ],
+ "zerovec-derive": [
+  [
+   "zerovec-derive",
+   null
+  ],
+  [
+   "zerovec_derive",
+   null
+  ]
+ ],
+ "tree-sitter-query": [
+  [
+   "tree-sitter-query",
+   null
+  ]
+ ],
+ "vtparse": [
+  [
+   "vtparse",
+   null
+  ]
+ ],
+ "zerofrom-derive": [
+  [
+   "zerofrom-derive",
+   null
+  ],
+  [
+   "zerofrom_derive",
+   null
+  ]
+ ],
+ "zbus-names": [
+  [
+   "zbus-names",
+   null
+  ],
+  [
+   "zbus_names",
+   null
+  ]
+ ],
+ "yeslogic-fontconfig-sys": [
+  [
+   "yeslogic-fontconfig-sys",
+   null
+  ],
+  [
+   "yeslogic_fontconfig_sys",
+   null
+  ]
+ ],
+ "write-json": [
+  [
+   "write-json",
+   null
+  ],
+  [
+   "write_json",
+   null
+  ]
+ ],
+ "zune-inflate": [
+  [
+   "zune-inflate",
+   null
+  ],
+  [
+   "zune_inflate",
+   null
+  ]
+ ],
+ "vid-dup-finder-lib": [
+  [
+   "vid-dup-finder-lib",
+   null
+  ],
+  [
+   "vid_dup_finder_lib",
+   null
+  ]
+ ],
+ "scc": [
+  [
+   "scc",
+   "concurrent"
+  ]
+ ],
+ "wu-diff": [
+  [
+   "wu-diff",
+   null
+  ],
+  [
+   "wu_diff",
+   null
+  ]
+ ],
+ "zvariant-utils": [
+  [
+   "zvariant-utils",
+   null
+  ],
+  [
+   "zvariant_utils",
+   null
+  ]
+ ],
+ "oorandom": [
+  [
+   "oorandom",
+   null
+  ]
+ ],
+ "rustfix": [
+  [
+   "rustfix",
+   null
+  ]
+ ],
+ "seahash": [
+  [
+   "seahash",
+   null
+  ]
+ ],
+ "zune-jpeg": [
+  [
+   "zune-jpeg",
+   null
+  ],
+  [
+   "zune_jpeg",
+   null
+  ]
+ ],
+ "safe_arch": [
+  [
+   "safe-arch",
+   null
+  ]
+ ],
+ "wayland-protocols-wlr": [
+  [
+   "wayland-protocols-wlr",
+   null
+  ],
+  [
+   "wayland_protocols_wlr",
+   null
+  ]
+ ],
+ "salsa20": [
+  [
+   "salsa20",
+   "rust"
+  ],
+  [
+   "salsa20",
+   "crate"
+  ]
+ ],
+ "winapi-util": [
+  [
+   "winapi-util",
+   null
+  ],
+  [
+   "winapi_util",
+   null
+  ]
+ ],
+ "vm-superio": [
+  [
+   "vm-superio",
+   null
+  ],
+  [
+   "vm_superio",
+   null
+  ]
+ ],
+ "serde-json-core": [
+  [
+   "serde-json-core",
+   null
+  ],
+  [
+   "serde_json_core",
+   null
+  ]
+ ],
+ "xxhash-c-sys": [
+  [
+   "xxhash-c-sys",
+   null
+  ],
+  [
+   "xxhash_c_sys",
+   null
+  ]
+ ],
+ "v_frame": [
+  [
+   "v-frame",
+   "rust"
+  ]
+ ],
+ "tower-layer": [
+  [
+   "tower-layer",
+   null
+  ]
+ ],
+ "junit-report": [
+  [
+   "junit-report",
+   null
+  ],
+  [
+   "junit_report",
+   null
+  ]
+ ],
+ "tagptr": [
+  [
+   "tagptr",
+   null
+  ]
+ ],
+ "serde_stacker": [
+  [
+   "serde_stacker",
+   null
+  ],
+  [
+   "serde-stacker",
+   null
+  ]
+ ],
+ "tokio-openssl": [
+  [
+   "tokio-openssl",
+   null
+  ],
+  [
+   "tokio_openssl",
+   null
+  ]
+ ],
+ "tinystr": [
+  [
+   "tinystr",
+   null
+  ]
+ ],
+ "unsafe-libyaml": [
+  [
+   "unsafe-libyaml",
+   null
+  ],
+  [
+   "unsafe_libyaml",
+   null
+  ]
+ ],
+ "pom": [
+  [
+   "pom",
+   "parser"
+  ]
+ ],
+ "tracing-serde": [
+  [
+   "tracing-serde",
+   null
+  ],
+  [
+   "tracing_serde",
+   null
+  ]
+ ],
+ "signal-hook-registry": [
+  [
+   "signal-hook-registry",
+   null
+  ]
+ ],
+ "lasso": [
+  [
+   "lasso",
+   "rust"
+  ]
+ ],
+ "tokio-socks": [
+  [
+   "tokio-socks",
+   null
+  ],
+  [
+   "tokio_socks",
+   null
+  ]
+ ],
+ "strobe-rs": [
+  [
+   "strobe-rs",
+   null
+  ],
+  [
+   "strobe_rs",
+   null
+  ]
+ ],
+ "jaq-core": [
+  [
+   "jaq-core",
+   null
+  ],
+  [
+   "jaq_core",
+   null
+  ]
+ ],
+ "mp4parse": [
+  [
+   "mp4parse",
+   null
+  ]
+ ],
+ "sptr": [
+  [
+   "sptr",
+   "rust"
+  ]
+ ],
+ "sha1_smol": [
+  [
+   "sha1_smol",
+   null
+  ],
+  [
+   "sha1-smol",
+   null
+  ]
+ ],
+ "governor": [
+  [
+   "governor",
+   "rust"
+  ]
+ ],
+ "tui-react": [
+  [
+   "tui-react",
+   null
+  ]
+ ],
+ "supports-hyperlinks": [
+  [
+   "supports-hyperlinks",
+   null
+  ],
+  [
+   "supports_hyperlinks",
+   null
+  ]
+ ],
+ "supports-unicode": [
+  [
+   "supports-unicode",
+   null
+  ],
+  [
+   "supports_unicode",
+   null
+  ]
+ ],
+ "unit-prefix": [
+  [
+   "unit-prefix",
+   null
+  ]
+ ],
+ "tracing-chrome": [
+  [
+   "tracing-chrome",
+   null
+  ]
+ ],
+ "unicode-xid": [
+  [
+   "unicode-xid",
+   null
+  ],
+  [
+   "unicode_xid",
+   null
+  ]
+ ],
+ "uluru": [
+  [
+   "uluru",
+   null
+  ]
+ ],
+ "sha1collisiondetection": [
+  [
+   "sha1collisiondetection",
+   null
+  ]
+ ],
+ "serde_bare": [
+  [
+   "serde_bare",
+   null
+  ],
+  [
+   "serde-bare",
+   null
+  ]
+ ],
+ "untrusted": [
+  [
+   "untrusted",
+   "rust"
+  ]
+ ],
+ "fixed": [
+  [
+   "fixed",
+   "crate"
+  ]
+ ],
+ "uncased": [
+  [
+   "uncased",
+   "rust"
+  ]
+ ],
+ "block-buffer": [
+  [
+   "block-buffer",
+   "rust"
+  ]
+ ],
+ "universal-hash": [
+  [
+   "universal-hash",
+   null
+  ]
+ ],
+ "serde-untagged": [
+  [
+   "serde-untagged",
+   null
+  ],
+  [
+   "serde_untagged",
+   null
+  ]
+ ],
+ "temp-env": [
+  [
+   "temp-env",
+   null
+  ],
+  [
+   "temp_env",
+   null
+  ]
+ ],
+ "v_htmlescape": [
+  [
+   "v_htmlescape",
+   null
+  ],
+  [
+   "v-htmlescape",
+   null
+  ]
+ ],
+ "test-log": [
+  [
+   "test-log",
+   "rust"
+  ]
+ ],
+ "utf8_iter": [
+  [
+   "utf8_iter",
+   null
+  ],
+  [
+   "utf8-iter",
+   null
+  ]
+ ],
+ "yoke": [
+  [
+   "yoke",
+   "rust"
+  ]
+ ],
+ "utf16_iter": [
+  [
+   "utf16_iter",
+   null
+  ],
+  [
+   "utf16-iter",
+   null
+  ]
+ ],
+ "trycmd": [
+  [
+   "trycmd",
+   null
+  ]
+ ],
+ "stats_alloc": [
+  [
+   "stats_alloc",
+   null
+  ],
+  [
+   "stats-alloc",
+   null
+  ]
+ ],
+ "egg": [
+  [
+   "egg",
+   "rust"
+  ]
+ ],
+ "spki": [
+  [
+   "spki",
+   "rust"
+  ],
+  [
+   "spki",
+   "crate"
+  ]
+ ],
+ "daft": [
+  [
+   "daft",
+   "rust"
+  ]
+ ],
+ "mail-parser": [
+  [
+   "mail-parser",
+   "rust"
+  ]
+ ],
+ "serde_derive_internals": [
+  [
+   "serde_derive_internals",
+   null
+  ],
+  [
+   "serde-derive-internals",
+   null
+  ]
+ ],
+ "neli": [
+  [
+   "neli",
+   "netlink"
+  ]
+ ],
+ "nonzero-ext": [
+  [
+   "nonzero-ext",
+   null
+  ],
+  [
+   "nonzero_ext",
+   null
+  ]
+ ],
+ "argh-complete": [
+  [
+   "argh-complete",
+   null
+  ],
+  [
+   "argh_complete",
+   null
+  ]
+ ],
+ "fastbloom": [
+  [
+   "fastbloom",
+   null
+  ]
+ ],
+ "strict-num": [
+  [
+   "strict-num",
+   null
+  ],
+  [
+   "strict_num",
+   null
+  ]
+ ],
+ "toml_writer": [
+  [
+   "toml_writer",
+   null
+  ],
+  [
+   "toml-writer",
+   null
+  ]
+ ],
+ "unicode-properties": [
+  [
+   "unicode-properties",
+   null
+  ],
+  [
+   "unicode_properties",
+   null
+  ]
+ ],
+ "strength_reduce": [
+  [
+   "strength-reduce",
+   "rust"
+  ]
+ ],
+ "tracing-error": [
+  [
+   "tracing-error",
+   null
+  ]
+ ],
+ "strip-ansi-escapes": [
+  [
+   "strip-ansi-escapes",
+   null
+  ],
+  [
+   "strip_ansi_escapes",
+   null
+  ]
+ ],
+ "kanal": [
+  [
+   "kanal",
+   "rust"
+  ]
+ ],
+ "treebitmap": [
+  [
+   "treebitmap",
+   null
+  ]
+ ],
+ "term_size": [
+  [
+   "term-size",
+   null
+  ]
+ ],
+ "triomphe": [
+  [
+   "triomphe",
+   null
+  ]
+ ],
+ "utf8parse": [
+  [
+   "utf8parse",
+   null
+  ]
+ ],
+ "dtor": [
+  [
+   "dtor",
+   "rust"
+  ]
+ ],
+ "aws-lc-sys": [
+  [
+   "aws-lc-sys",
+   null
+  ],
+  [
+   "aws_lc_sys",
+   null
+  ]
+ ],
+ "utf8-width": [
+  [
+   "utf8-width",
+   null
+  ],
+  [
+   "utf8_width",
+   null
+  ]
+ ],
+ "unicode-bom": [
+  [
+   "unicode-bom",
+   null
+  ],
+  [
+   "unicode_bom",
+   null
+  ]
+ ],
+ "serde_yaml_ng": [
+  [
+   "serde_yaml_ng",
+   null
+  ],
+  [
+   "serde-yaml-ng",
+   null
+  ]
+ ],
+ "snapbox": [
+  [
+   "snapbox",
+   null
+  ]
+ ],
+ "bip39": [
+  [
+   "bip39",
+   "rust"
+  ]
+ ],
+ "cdb": [
+  [
+   "cdb",
+   "rust"
+  ]
+ ],
+ "linkme": [
+  [
+   "linkme",
+   null
+  ]
+ ],
+ "serde_spanned": [
+  [
+   "serde_spanned",
+   null
+  ],
+  [
+   "serde-spanned",
+   null
+  ]
+ ],
+ "spin_on": [
+  [
+   "spin-on",
+   "rust"
+  ]
+ ],
+ "unarray": [
+  [
+   "unarray",
+   "rust"
+  ]
+ ],
+ "lru-slab": [
+  [
+   "lru-slab",
+   null
+  ],
+  [
+   "lru_slab",
+   null
+  ]
+ ],
+ "nutype": [
+  [
+   "nutype",
+   null
+  ]
+ ],
+ "bpaf": [
+  [
+   "bpaf",
+   null
+  ]
+ ],
+ "ufmt-write": [
+  [
+   "ufmt-write",
+   null
+  ],
+  [
+   "ufmt_write",
+   null
+  ]
+ ],
+ "hickory-net": [
+  [
+   "hickory-net",
+   null
+  ]
+ ],
+ "userfaultfd": [
+  [
+   "userfaultfd",
+   "rust"
+  ]
+ ],
+ "arraystring": [
+  [
+   "arraystring",
+   "rust"
+  ]
+ ],
+ "stringprep": [
+  [
+   "stringprep",
+   "crate"
+  ],
+  [
+   "stringprep",
+   "rust"
+  ]
+ ],
+ "blowfish": [
+  [
+   "blowfish",
+   "rust"
+  ]
+ ],
+ "garde": [
+  [
+   "garde",
+   "rust"
+  ]
+ ],
+ "simdutf8": [
+  [
+   "simdutf8",
+   null
+  ]
+ ],
+ "tinytemplate": [
+  [
+   "tinytemplate",
+   null
+  ]
+ ],
+ "imago": [
+  [
+   "imago",
+   "qcow2"
+  ]
+ ],
+ "serde_ignored": [
+  [
+   "serde_ignored",
+   null
+  ],
+  [
+   "serde-ignored",
+   null
+  ]
+ ],
+ "smawk": [
+  [
+   "smawk",
+   null
+  ]
+ ],
+ "tracing-appender": [
+  [
+   "tracing-appender",
+   null
+  ],
+  [
+   "tracing_appender",
+   null
+  ]
+ ],
+ "tracing-core": [
+  [
+   "tracing-core",
+   null
+  ]
+ ],
+ "atomicwrites": [
+  [
+   "atomicwrites",
+   "rust"
+  ]
+ ],
+ "testing_logger": [
+  [
+   "testing-logger",
+   null
+  ]
+ ],
+ "userfaultfd-sys": [
+  [
+   "userfaultfd-sys",
+   null
+  ],
+  [
+   "userfaultfd_sys",
+   null
+  ]
+ ],
+ "try-lock": [
+  [
+   "try-lock",
+   "rust"
+  ]
+ ],
+ "tracing-log": [
+  [
+   "tracing-log",
+   null
+  ]
+ ],
+ "system-deps": [
+  [
+   "system-deps",
+   null
+  ],
+  [
+   "system_deps",
+   null
+  ]
+ ],
+ "ethnum": [
+  [
+   "ethnum",
+   null
+  ]
+ ],
+ "toml_datetime": [
+  [
+   "toml_datetime",
+   null
+  ],
+  [
+   "toml-datetime",
+   null
+  ]
+ ],
+ "tower-test": [
+  [
+   "tower-test",
+   null
+  ]
+ ],
+ "typewit": [
+  [
+   "typewit",
+   null
+  ]
+ ],
+ "termtree": [
+  [
+   "termtree",
+   null
+  ]
+ ],
+ "target-triple": [
+  [
+   "target-triple",
+   "crate"
+  ]
+ ],
+ "expectorate": [
+  [
+   "expectorate",
+   "rust"
+  ]
+ ],
+ "unscanny": [
+  [
+   "unscanny",
+   null
+  ]
+ ],
+ "speedate": [
+  [
+   "speedate",
+   null
+  ]
+ ],
+ "target-lexicon": [
+  [
+   "target-lexicon",
+   null
+  ]
+ ],
+ "askalono": [
+  [
+   "askalono",
+   null
+  ]
+ ],
+ "murmur3": [
+  [
+   "murmur3",
+   "rust"
+  ]
+ ],
+ "ksni": [
+  [
+   "ksni",
+   null
+  ]
+ ],
+ "tabwriter": [
+  [
+   "tabwriter",
+   "rust"
+  ]
+ ],
+ "servo_arc": [
+  [
+   "servo-arc",
+   null
+  ]
+ ],
+ "tendril": [
+  [
+   "tendril",
+   "rust"
+  ],
+  [
+   "tendril",
+   "servo"
+  ]
+ ],
+ "synstructure": [
+  [
+   "synstructure",
+   null
+  ]
+ ],
+ "zlib-rs": [
+  [
+   "zlib-rs",
+   null
+  ],
+  [
+   "zlib_rs",
+   null
+  ]
+ ],
+ "stacker": [
+  [
+   "stacker",
+   "rust"
+  ],
+  [
+   "stacker",
+   "crate"
+  ]
+ ],
+ "mmap-io": [
+  [
+   "mmap-io",
+   null
+  ],
+  [
+   "mmap_io",
+   null
+  ]
+ ],
+ "serde_core": [
+  [
+   "serde_core",
+   null
+  ],
+  [
+   "serde-core",
+   null
+  ]
+ ],
+ "sized-chunks": [
+  [
+   "sized-chunks",
+   null
+  ],
+  [
+   "sized_chunks",
+   null
+  ]
+ ],
+ "unicode-truncate": [
+  [
+   "unicode-truncate",
+   null
+  ],
+  [
+   "unicode_truncate",
+   null
+  ]
+ ],
+ "async-executor": [
+  [
+   "async-executor",
+   null
+  ],
+  [
+   "async_executor",
+   null
+  ]
+ ],
+ "vte-generate-state-changes": [
+  [
+   "vte-generate-state-changes",
+   null
+  ]
+ ],
+ "hyper-rustls": [
+  [
+   "hyper-rustls",
+   null
+  ],
+  [
+   "hyper_rustls",
+   null
+  ]
+ ],
+ "similar": [
+  [
+   "similar",
+   "diff"
+  ]
+ ],
+ "wasmprinter": [
+  [
+   "wasmprinter",
+   null
+  ]
+ ],
+ "zeroize": [
+  [
+   "zeroize",
+   "crate"
+  ]
+ ],
+ "markup5ever": [
+  [
+   "markup5ever",
+   null
+  ]
+ ],
+ "clap_complete": [
+  [
+   "clap-complete",
+   null
+  ]
+ ],
+ "histogram": [
+  [
+   "histogram",
+   "rust"
+  ]
+ ],
+ "chumsky": [
+  [
+   "chumsky",
+   null
+  ]
+ ],
+ "crossbeam-utils": [
+  [
+   "crossbeam-utils",
+   null
+  ],
+  [
+   "crossbeam_utils",
+   null
+  ]
+ ],
+ "wiggle": [
+  [
+   "wiggle",
+   "wasmtime"
+  ]
+ ],
+ "getset": [
+  [
+   "getset",
+   "rust"
+  ]
+ ],
+ "libloading": [
+  [
+   "libloading",
+   null
+  ]
+ ],
+ "puffin": [
+  [
+   "puffin",
+   "profiler"
+  ]
+ ],
+ "tinyjson": [
+  [
+   "tinyjson",
+   null
+  ]
+ ],
+ "tls-codec": [
+  [
+   "tls-codec",
+   null
+  ],
+  [
+   "tls_codec",
+   null
+  ]
+ ],
+ "wit-parser": [
+  [
+   "wit-parser",
+   null
+  ]
+ ],
+ "async-global-executor": [
+  [
+   "async-global-executor",
+   null
+  ],
+  [
+   "async_global_executor",
+   null
+  ]
+ ],
+ "maxminddb": [
+  [
+   "maxminddb",
+   null
+  ]
+ ],
+ "lexical-core": [
+  [
+   "lexical-core",
+   null
+  ]
+ ],
+ "wit-smith": [
+  [
+   "wit-smith",
+   null
+  ]
+ ],
+ "isahc": [
+  [
+   "isahc",
+   null
+  ]
+ ],
+ "goblin": [
+  [
+   "goblin",
+   "elf"
+  ]
+ ],
+ "maplit": [
+  [
+   "maplit",
+   null
+  ]
+ ],
+ "yansi": [
+  [
+   "yansi",
+   null
+  ]
+ ],
+ "ringbuf": [
+  [
+   "ringbuf",
+   "rust"
+  ]
+ ],
+ "ratatui": [
+  [
+   "ratatui",
+   null
+  ],
+  [
+   "tui-rs",
+   null
+  ],
+  [
+   "tui rs",
+   "rust"
+  ]
+ ],
+ "wat": [
+  [
+   "wat",
+   "wasm"
+  ]
+ ],
+ "proc-macro2": [
+  [
+   "proc-macro2",
+   null
+  ],
+  [
+   "proc_macro2",
+   null
+  ]
+ ],
+ "custom-error": [
+  [
+   "custom-error",
+   null
+  ]
+ ],
+ "serde-cbor": [
+  [
+   "serde-cbor",
+   null
+  ],
+  [
+   "serde_cbor",
+   null
+  ]
+ ],
+ "better-panic": [
+  [
+   "better-panic",
+   null
+  ]
+ ],
+ "crypto-bigint": [
+  [
+   "crypto-bigint",
+   null
+  ],
+  [
+   "crypto_bigint",
+   null
+  ]
+ ],
+ "string-interner": [
+  [
+   "string-interner",
+   null
+  ],
+  [
+   "string interner",
+   "rust"
+  ]
+ ],
+ "wit-component": [
+  [
+   "wit-component",
+   null
+  ]
+ ],
+ "to-shmem": [
+  [
+   "to-shmem",
+   null
+  ],
+  [
+   "to_shmem",
+   null
+  ]
+ ],
+ "valgrind-requests": [
+  [
+   "valgrind-requests",
+   null
+  ],
+  [
+   "valgrind_requests",
+   null
+  ]
+ ],
+ "fs-err": [
+  [
+   "fs-err",
+   null
+  ],
+  [
+   "fs_err",
+   null
+  ]
+ ],
+ "serde-json-path": [
+  [
+   "serde-json-path",
+   null
+  ],
+  [
+   "serde_json_path",
+   null
+  ]
+ ],
+ "value-bag": [
+  [
+   "value-bag",
+   null
+  ]
+ ],
+ "quanta": [
+  [
+   "quanta",
+   "crate"
+  ]
+ ],
+ "wide": [
+  [
+   "wide",
+   "simd"
+  ]
+ ],
+ "cpal": [
+  [
+   "cpal",
+   null
+  ],
+  [
+   "cross-platform audio library",
+   null
+  ]
+ ],
+ "cxx": [
+  [
+   "cxx",
+   "rust"
+  ]
+ ],
+ "hyper-util": [
+  [
+   "hyper-util",
+   null
+  ],
+  [
+   "hyper_util",
+   null
+  ]
+ ],
+ "taffy": [
+  [
+   "taffy",
+   "layout"
+  ]
+ ],
+ "crossbeam-queue": [
+  [
+   "crossbeam-queue",
+   null
+  ]
+ ],
+ "fern": [
+  [
+   "fern",
+   "logging"
+  ]
+ ],
+ "unicode-ident": [
+  [
+   "unicode-ident",
+   null
+  ],
+  [
+   "unicode_ident",
+   null
+  ]
+ ],
+ "rfd": [
+  [
+   "rfd",
+   "dialog"
+  ],
+  [
+   "rusty file dialogs",
+   null
+  ]
+ ],
+ "lifeguard": [
+  [
+   "lifeguard",
+   "pool"
+  ]
+ ],
+ "zbus": [
+  [
+   "zbus",
+   null
+  ]
+ ],
+ "euclid": [
+  [
+   "euclid",
+   "rust"
+  ]
+ ],
+ "prefix-trie": [
+  [
+   "prefix-trie",
+   null
+  ]
+ ],
+ "oxigraph": [
+  [
+   "oxigraph",
+   null
+  ]
+ ],
+ "vodozemac": [
+  [
+   "vodozemac",
+   null
+  ]
+ ],
+ "tower-lsp-server": [
+  [
+   "tower-lsp-server",
+   null
+  ],
+  [
+   "tower lsp server",
+   null
+  ]
+ ],
+ "zerotrie": [
+  [
+   "zerotrie",
+   null
+  ]
+ ],
+ "async-lock": [
+  [
+   "async-lock",
+   null
+  ],
+  [
+   "async_lock",
+   null
+  ]
+ ],
+ "ipnet": [
+  [
+   "ipnet",
+   null
+  ]
+ ],
+ "vm-fdt": [
+  [
+   "vm-fdt",
+   null
+  ],
+  [
+   "vm_fdt",
+   null
+  ]
+ ],
+ "serde-ini": [
+  [
+   "serde-ini",
+   null
+  ],
+  [
+   "serde_ini",
+   null
+  ]
+ ],
+ "displaydoc": [
+  [
+   "displaydoc",
+   null
+  ]
+ ],
+ "lofty": [
+  [
+   "lofty",
+   "audio"
+  ]
+ ],
+ "unicode-display-width": [
+  [
+   "unicode-display-width",
+   null
+  ],
+  [
+   "unicode_display_width",
+   null
+  ]
+ ],
+ "rsass": [
+  [
+   "rsass",
+   null
+  ]
+ ],
+ "geo-types": [
+  [
+   "geo-types",
+   null
+  ],
+  [
+   "geo_types",
+   null
+  ]
+ ],
+ "derive-more": [
+  [
+   "derive-more",
+   null
+  ]
+ ],
+ "humantime": [
+  [
+   "humantime",
+   null
+  ]
+ ],
+ "combine": [
+  [
+   "combine",
+   "parser"
+  ]
+ ],
+ "html5ever": [
+  [
+   "html5ever",
+   null
+  ]
+ ],
+ "serde-pickle": [
+  [
+   "serde-pickle",
+   null
+  ],
+  [
+   "serde_pickle",
+   null
+  ]
+ ],
+ "globset": [
+  [
+   "globset",
+   null
+  ]
+ ],
+ "futures-lite": [
+  [
+   "futures-lite",
+   null
+  ],
+  [
+   "futures_lite",
+   null
+  ]
+ ],
+ "rstar": [
+  [
+   "rstar",
+   "rust"
+  ]
+ ],
+ "derivative": [
+  [
+   "derivative",
+   "rust"
+  ]
+ ],
+ "uuid-simd": [
+  [
+   "uuid-simd",
+   null
+  ],
+  [
+   "uuid_simd",
+   null
+  ]
+ ],
+ "hyper-tls": [
+  [
+   "hyper-tls",
+   null
+  ],
+  [
+   "hyper_tls",
+   null
+  ]
+ ],
+ "id-arena": [
+  [
+   "id-arena",
+   null
+  ]
+ ],
+ "thin-vec": [
+  [
+   "thin-vec",
+   null
+  ],
+  [
+   "thin_vec",
+   null
+  ],
+  [
+   "thinvec",
+   null
+  ]
+ ],
+ "cssparser": [
+  [
+   "cssparser",
+   null
+  ]
+ ],
+ "libbpf-rs": [
+  [
+   "libbpf-rs",
+   null
+  ],
+  [
+   "libbpf_rs",
+   null
+  ]
+ ],
+ "clang-sys": [
+  [
+   "clang-sys",
+   null
+  ],
+  [
+   "clang_sys",
+   null
+  ]
+ ],
+ "matrixmultiply": [
+  [
+   "matrixmultiply",
+   null
+  ]
+ ],
+ "virtio-vsock": [
+  [
+   "virtio-vsock",
+   null
+  ],
+  [
+   "virtio_vsock",
+   null
+  ]
+ ],
+ "lockfree-object-pool": [
+  [
+   "lockfree-object-pool",
+   null
+  ],
+  [
+   "lockfree_object_pool",
+   null
+  ]
+ ],
+ "fastrand": [
+  [
+   "fastrand",
+   null
+  ]
+ ],
+ "serde-inline-default": [
+  [
+   "serde-inline-default",
+   null
+  ],
+  [
+   "serde_inline_default",
+   null
+  ]
+ ],
+ "bytemuck": [
+  [
+   "bytemuck",
+   null
+  ]
+ ],
+ "x509-cert": [
+  [
+   "x509-cert",
+   null
+  ],
+  [
+   "x509_cert",
+   null
+  ]
+ ],
+ "wasmparser": [
+  [
+   "wasmparser",
+   null
+  ]
+ ],
+ "version_check": [
+  [
+   "version-check",
+   "rust"
+  ]
+ ],
+ "dialoguer": [
+  [
+   "dialoguer",
+   "crate"
+  ]
+ ],
+ "askama": [
+  [
+   "askama",
+   null
+  ]
+ ],
+ "cairo-rs": [
+  [
+   "cairo-rs",
+   null
+  ],
+  [
+   "cairo_rs",
+   null
+  ]
+ ],
+ "rouille": [
+  [
+   "rouille",
+   "rust"
+  ]
+ ],
+ "ciborium": [
+  [
+   "ciborium",
+   "crate"
+  ]
+ ],
+ "crossbeam-deque": [
+  [
+   "crossbeam-deque",
+   null
+  ],
+  [
+   "crossbeam_deque",
+   null
+  ]
+ ],
+ "textdistance": [
+  [
+   "textdistance",
+   "rust"
+  ]
+ ],
+ "void": [
+  [
+   "void",
+   "crate"
+  ]
+ ],
+ "yaml-serde": [
+  [
+   "yaml-serde",
+   null
+  ],
+  [
+   "yaml_serde",
+   null
+  ]
+ ],
+ "simd-adler32": [
+  [
+   "simd-adler32",
+   null
+  ],
+  [
+   "simd_adler32",
+   null
+  ]
+ ],
+ "lexopt": [
+  [
+   "lexopt",
+   null
+  ]
+ ],
+ "cgmath": [
+  [
+   "cgmath",
+   null
+  ]
+ ],
+ "chrono-tz": [
+  [
+   "chrono-tz",
+   null
+  ],
+  [
+   "chrono_tz",
+   null
+  ]
+ ],
+ "owo-colors": [
+  [
+   "owo-colors",
+   null
+  ],
+  [
+   "owo_colors",
+   null
+  ]
+ ],
+ "kurbo": [
+  [
+   "kurbo",
+   null
+  ]
+ ],
+ "moka": [
+  [
+   "moka",
+   "cache"
+  ]
+ ],
+ "flexi-logger": [
+  [
+   "flexi-logger",
+   null
+  ],
+  [
+   "flexi_logger",
+   null
+  ]
+ ],
+ "wast": [
+  [
+   "wast",
+   "wasm"
+  ]
+ ],
+ "serde-bytes": [
+  [
+   "serde-bytes",
+   null
+  ],
+  [
+   "serde_bytes",
+   null
+  ]
+ ],
+ "gimli": [
+  [
+   "gimli",
+   "dwarf"
+  ]
+ ],
+ "flume": [
+  [
+   "flume",
+   "channel"
+  ]
+ ],
+ "human-panic": [
+  [
+   "human-panic",
+   null
+  ]
+ ],
+ "expect-test": [
+  [
+   "expect-test",
+   null
+  ]
+ ],
+ "rust-i18n": [
+  [
+   "rust-i18n",
+   null
+  ],
+  [
+   "rust i18n",
+   null
+  ]
+ ],
+ "argh": [
+  [
+   "argh",
+   "rust"
+  ],
+  [
+   "argh",
+   "crate"
+  ]
+ ],
+ "wasm-encoder": [
+  [
+   "wasm-encoder",
+   null
+  ],
+  [
+   "wasm_encoder",
+   null
+  ]
+ ],
+ "bit-vec": [
+  [
+   "bit-vec",
+   null
+  ],
+  [
+   "bit_vec",
+   null
+  ]
+ ],
+ "sanitize-filename": [
+  [
+   "sanitize-filename",
+   null
+  ],
+  [
+   "sanitize_filename",
+   null
+  ]
+ ],
+ "tiny-keccak": [
+  [
+   "tiny-keccak",
+   null
+  ],
+  [
+   "tiny_keccak",
+   null
+  ]
+ ],
+ "twox-hash": [
+  [
+   "twox-hash",
+   null
+  ],
+  [
+   "twox_hash",
+   null
+  ]
+ ],
+ "signal-hook": [
+  [
+   "signal-hook",
+   null
+  ]
+ ],
+ "ttf-parser": [
+  [
+   "ttf-parser",
+   null
+  ],
+  [
+   "ttf_parser",
+   null
+  ]
+ ],
+ "tokio-tungstenite": [
+  [
+   "tokio-tungstenite",
+   null
+  ]
+ ],
+ "slotmap": [
+  [
+   "slotmap",
+   null
+  ],
+  [
+   "slot map",
+   "rust"
+  ]
+ ],
+ "tokio-rustls": [
+  [
+   "tokio-rustls",
+   null
+  ]
+ ],
+ "notify": [
+  [
+   "notify",
+   "rust"
+  ],
+  [
+   "notify crate",
+   null
+  ],
+  [
+   "notify",
+   "watcher"
+  ]
+ ],
+ "toml_edit": [
+  [
+   "toml_edit",
+   null
+  ],
+  [
+   "toml-edit",
+   null
+  ]
+ ],
+ "yansi-term": [
+  [
+   "yansi-term",
+   null
+  ],
+  [
+   "yansi_term",
+   null
+  ]
+ ],
+ "web-time": [
+  [
+   "web-time",
+   null
+  ]
+ ],
+ "tower-service": [
+  [
+   "tower-service",
+   null
+  ]
+ ],
+ "x25519-dalek": [
+  [
+   "x25519-dalek",
+   null
+  ],
+  [
+   "x25519_dalek",
+   null
+  ]
+ ],
+ "smol": [
+  [
+   "smol",
+   "rust"
+  ],
+  [
+   "smol crate",
+   null
+  ],
+  [
+   "smol",
+   "async"
+  ]
+ ],
+ "send_wrapper": [
+  [
+   "send-wrapper",
+   "rust"
+  ]
+ ],
+ "actix-files": [
+  [
+   "actix-files",
+   null
+  ],
+  [
+   "actix_files",
+   null
+  ]
+ ],
+ "serde_urlencoded": [
+  [
+   "serde_urlencoded",
+   null
+  ],
+  [
+   "serde-urlencoded",
+   null
+  ]
+ ],
+ "yamux": [
+  [
+   "yamux",
+   null
+  ]
+ ],
+ "string_cache": [
+  [
+   "string-cache",
+   "servo"
+  ]
+ ],
+ "vm-memory": [
+  [
+   "vm-memory",
+   null
+  ],
+  [
+   "vm_memory",
+   null
+  ]
+ ],
+ "shellexpand": [
+  [
+   "shellexpand",
+   null
+  ]
+ ],
+ "tracing-test": [
+  [
+   "tracing-test",
+   null
+  ]
+ ],
+ "x11-clipboard": [
+  [
+   "x11-clipboard",
+   null
+  ],
+  [
+   "x11_clipboard",
+   null
+  ]
+ ],
+ "scoped-tls": [
+  [
+   "scoped-tls",
+   null
+  ],
+  [
+   "scoped_tls",
+   null
+  ]
+ ],
+ "signature": [
+  [
+   "signature",
+   "rustcrypto"
+  ],
+  [
+   "signature",
+   "crate"
+  ],
+  [
+   "signature",
+   "traits"
+  ]
+ ],
+ "shell-words": [
+  [
+   "shell-words",
+   null
+  ],
+  [
+   "shell_words",
+   null
+  ]
+ ],
+ "stable_deref_trait": [
+  [
+   "stable_deref_trait",
+   null
+  ],
+  [
+   "stable-deref-trait",
+   null
+  ]
+ ],
+ "sequoia-openpgp": [
+  [
+   "sequoia-openpgp",
+   null
+  ],
+  [
+   "sequoia_openpgp",
+   null
+  ]
+ ],
+ "vergen": [
+  [
+   "vergen",
+   null
+  ]
+ ],
+ "version-compare": [
+  [
+   "version-compare",
+   null
+  ]
+ ],
+ "rustls-webpki": [
+  [
+   "rustls-webpki",
+   null
+  ],
+  [
+   "rustls_webpki",
+   null
+  ]
+ ],
+ "want": [
+  [
+   "want",
+   "tokio"
+  ],
+  [
+   "want crate",
+   null
+  ],
+  [
+   "want",
+   "hyper"
+  ]
+ ],
+ "xdg": [
+  [
+   "xdg",
+   "rust"
+  ],
+  [
+   "xdg",
+   "crate"
+  ],
+  [
+   "xdg",
+   "directories"
+  ]
+ ],
+ "volatile": [
+  [
+   "volatile",
+   "rust"
+  ],
+  [
+   "volatile crate",
+   null
+  ],
+  [
+   "volatile",
+   "crate"
+  ]
+ ],
+ "zstd-safe": [
+  [
+   "zstd-safe",
+   null
+  ],
+  [
+   "zstd_safe",
+   null
+  ]
+ ],
+ "tinyvec": [
+  [
+   "tinyvec",
+   null
+  ]
+ ],
+ "rustversion": [
+  [
+   "rustversion",
+   null
+  ]
+ ],
+ "virtio-queue": [
+  [
+   "virtio-queue",
+   null
+  ],
+  [
+   "virtio_queue",
+   null
+  ]
+ ],
+ "typed-arena": [
+  [
+   "typed-arena",
+   null
+  ],
+  [
+   "typed_arena",
+   null
+  ]
+ ],
+ "vte": [
+  [
+   "vte",
+   "rust"
+  ],
+  [
+   "vte",
+   "parser"
+  ],
+  [
+   "vte",
+   "alacritty"
+  ]
+ ],
+ "webpki": [
+  [
+   "webpki",
+   "rustls"
+  ],
+  [
+   "webpki",
+   "rust"
+  ],
+  [
+   "webpki",
+   "crate"
+  ]
+ ],
+ "strum": [
+  [
+   "strum",
+   "rust"
+  ],
+  [
+   "strum crate",
+   null
+  ],
+  [
+   "strum",
+   "enum"
+  ]
+ ],
+ "x11-dl": [
+  [
+   "x11-dl",
+   null
+  ],
+  [
+   "x11_dl",
+   null
+  ]
+ ],
+ "xkbcommon": [
+  [
+   "xkbcommon",
+   "rust"
+  ],
+  [
+   "xkbcommon",
+   "crate"
+  ],
+  [
+   "xkbcommon",
+   "xkb"
+  ]
+ ],
+ "rustls-pemfile": [
+  [
+   "rustls-pemfile",
+   null
+  ],
+  [
+   "rustls_pemfile",
+   null
+  ]
+ ],
+ "xml5ever": [
+  [
+   "xml5ever",
+   null
+  ]
+ ],
+ "parking-lot-core": [
+  [
+   "parking-lot-core",
+   null
+  ]
+ ],
+ "vhost-user-backend": [
+  [
+   "vhost-user-backend",
+   null
+  ],
+  [
+   "vhost_user_backend",
+   null
+  ]
+ ],
+ "zxcvbn": [
+  [
+   "zxcvbn",
+   "rust"
+  ],
+  [
+   "zxcvbn",
+   "crate"
+  ],
+  [
+   "zxcvbn",
+   "password"
+  ]
+ ],
+ "schemars": [
+  [
+   "schemars",
+   null
+  ]
+ ],
+ "serde-with": [
+  [
+   "serde_with",
+   null
+  ],
+  [
+   "serde-with",
+   "serde"
+  ]
+ ],
+ "yaml-rust": [
+  [
+   "yaml-rust",
+   null
+  ],
+  [
+   "yaml_rust",
+   null
+  ]
+ ],
+ "webpki-roots": [
+  [
+   "webpki-roots",
+   null
+  ],
+  [
+   "webpki_roots",
+   null
+  ]
+ ],
+ "wayland-egl": [
+  [
+   "wayland-egl",
+   null
+  ],
+  [
+   "wayland_egl",
+   null
+  ]
+ ],
+ "ulid": [
+  [
+   "ulid",
+   "rust"
+  ],
+  [
+   "ulid crate",
+   null
+  ],
+  [
+   "ulid",
+   "uuid"
+  ]
+ ],
+ "vmm-sys-util": [
+  [
+   "vmm-sys-util",
+   null
+  ],
+  [
+   "vmm_sys_util",
+   null
+  ]
+ ],
+ "unicode-segmentation": [
+  [
+   "unicode-segmentation",
+   null
+  ],
+  [
+   "unicode_segmentation",
+   null
+  ]
+ ],
+ "typetag": [
+  [
+   "typetag",
+   null
+  ]
+ ],
+ "termion": [
+  [
+   "termion",
+   null
+  ]
+ ],
+ "rand_core": [],
+ "strsim": [
+  [
+   "strsim",
+   null
+  ]
+ ],
+ "trybuild": [
+  [
+   "trybuild",
+   null
+  ]
+ ],
+ "libz-sys": [
+  [
+   "libz-sys",
+   null
+  ],
+  [
+   "libz_sys",
+   null
+  ]
+ ],
+ "rustc-hash": [
+  [
+   "rustc-hash",
+   null
+  ],
+  [
+   "rustc_hash",
+   null
+  ],
+  [
+   "fxhash",
+   "rust"
+  ]
+ ],
+ "tiny-http": [
+  [
+   "tiny-http",
+   null
+  ],
+  [
+   "tiny_http",
+   null
+  ]
+ ],
+ "unicode-linebreak": [
+  [
+   "unicode-linebreak",
+   null
+  ],
+  [
+   "unicode_linebreak",
+   null
+  ]
+ ],
+ "wayland-server": [
+  [
+   "wayland-server",
+   null
+  ],
+  [
+   "wayland_server",
+   null
+  ]
+ ],
+ "xxhash-rust": [
+  [
+   "xxhash-rust",
+   null
+  ],
+  [
+   "xxhash_rust",
+   null
+  ]
+ ],
+ "async-channel": [
+  [
+   "async-channel",
+   null
+  ],
+  [
+   "async_channel",
+   null
+  ]
+ ],
+ "rayon-core": [
+  [
+   "rayon-core",
+   null
+  ]
+ ],
+ "unicase": [
+  [
+   "unicase",
+   null
+  ]
+ ],
+ "pin-project-lite": [
+  [
+   "pin-project-lite",
+   null
+  ]
+ ],
+ "rustfft": [
+  [
+   "rustfft",
+   null
+  ]
+ ],
+ "serde_repr": [
+  [
+   "serde_repr",
+   null
+  ],
+  [
+   "serde-repr",
+   null
+  ]
+ ],
+ "serde_path_to_error": [
+  [
+   "serde_path_to_error",
+   null
+  ],
+  [
+   "serde-path-to-error",
+   null
+  ]
+ ],
+ "tokio-test": [
+  [
+   "tokio-test",
+   null
+  ],
+  [
+   "tokio_test",
+   null
+  ]
+ ],
+ "serde-xml-rs": [
+  [
+   "serde-xml-rs",
+   null
+  ],
+  [
+   "serde_xml_rs",
+   null
+  ]
+ ],
+ "unicode-bidi": [
+  [
+   "unicode-bidi",
+   null
+  ],
+  [
+   "unicode_bidi",
+   null
+  ]
+ ],
+ "sharded-slab": [
+  [
+   "sharded-slab",
+   null
+  ]
+ ],
+ "typenum": [
+  [
+   "typenum",
+   null
+  ]
+ ],
+ "wayland-backend": [
+  [
+   "wayland-backend",
+   null
+  ],
+  [
+   "wayland_backend",
+   null
+  ]
+ ],
+ "serde-value": [
+  [
+   "serde-value",
+   null
+  ],
+  [
+   "serde_value",
+   null
+  ]
+ ],
+ "wayland-client": [
+  [
+   "wayland-client",
+   null
+  ],
+  [
+   "wayland_client",
+   null
+  ]
+ ],
+ "yaml-rust2": [
+  [
+   "yaml-rust2",
+   null
+  ],
+  [
+   "yaml_rust2",
+   null
+  ]
+ ],
+ "unicode-width": [
+  [
+   "unicode-width",
+   null
+  ],
+  [
+   "unicode_width",
+   null
+  ]
+ ],
+ "wycheproof": [
+  [
+   "wycheproof",
+   null
+  ]
+ ],
+ "unwinding": [
+  [
+   "unwinding",
+   "rust"
+  ],
+  [
+   "unwinding",
+   "crate"
+  ]
+ ],
+ "x509-parser": [
+  [
+   "x509-parser",
+   null
+  ],
+  [
+   "x509_parser",
+   null
+  ]
+ ],
+ "wasm-bindgen-test": [
+  [
+   "wasm-bindgen-test",
+   null
+  ],
+  [
+   "wasm_bindgen_test",
+   null
+  ]
+ ],
+ "tokio-native-tls": [
+  [
+   "tokio-native-tls",
+   null
+  ],
+  [
+   "tokio_native_tls",
+   null
+  ]
+ ],
+ "wasm-bindgen-futures": [
+  [
+   "wasm-bindgen-futures",
+   null
+  ],
+  [
+   "wasm_bindgen_futures",
+   null
+  ]
+ ],
+ "rustls-pki-types": [
+  [
+   "rustls-pki-types",
+   null
+  ],
+  [
+   "rustls_pki_types",
+   null
+  ]
+ ],
+ "similar-asserts": [
+  [
+   "similar-asserts",
+   null
+  ],
+  [
+   "similar_asserts",
+   null
+  ]
+ ],
+ "nanorand": [
+  [
+   "nanorand",
+   null
+  ]
+ ],
+ "vsock": [
+  [
+   "vsock",
+   "rust"
+  ],
+  [
+   "vsock",
+   "crate"
+  ]
+ ],
+ "rand_distr": [
+  [
+   "rand_distr",
+   null
+  ],
+  [
+   "rand-distr",
+   null
+  ]
+ ],
+ "x11rb": [
+  [
+   "x11rb",
+   null
+  ]
+ ],
+ "wayland-cursor": [
+  [
+   "wayland-cursor",
+   null
+  ],
+  [
+   "wayland_cursor",
+   null
+  ]
+ ],
+ "vec-map": [
+  [
+   "vec-map",
+   null
+  ],
+  [
+   "vec_map",
+   null
+  ]
+ ],
+ "same-file": [
+  [
+   "same-file",
+   null
+  ]
+ ],
+ "tungstenite": [
+  [
+   "tungstenite",
+   "rust"
+  ]
+ ],
+ "rustls-native-certs": [
+  [
+   "rustls-native-certs",
+   null
+  ],
+  [
+   "rustls_native_certs",
+   null
+  ]
+ ],
+ "zvariant": [
+  [
+   "zvariant",
+   null
+  ]
+ ],
+ "siphasher": [
+  [
+   "siphasher",
+   null
+  ]
+ ],
+ "textwrap": [
+  [
+   "textwrap",
+   null
+  ]
+ ],
+ "pretty-env-logger": [
+  [
+   "pretty-env-logger",
+   null
+  ],
+  [
+   "pretty_env_logger",
+   null
+  ]
+ ],
+ "virtio-bindings": [
+  [
+   "virtio-bindings",
+   null
+  ],
+  [
+   "virtio_bindings",
+   null
+  ]
+ ],
+ "mockall": [
+  [
+   "mockall",
+   null
+  ]
+ ],
+ "ordered-float": [
+  [
+   "ordered-float",
+   null
+  ]
+ ],
+ "terminal_size": [
+  [
+   "terminal-size",
+   "rust"
+  ]
+ ],
+ "zstd-sys": [
+  [
+   "zstd-sys",
+   null
+  ],
+  [
+   "zstd_sys",
+   null
+  ]
+ ],
+ "wayland-scanner": [
+  [
+   "wayland-scanner",
+   null
+  ],
+  [
+   "wayland_scanner",
+   null
+  ]
+ ],
+ "supports-color": [
+  [
+   "supports-color",
+   "rust"
+  ],
+  [
+   "supports_color",
+   null
+  ]
+ ],
+ "wait-timeout": [
+  [
+   "wait-timeout",
+   null
+  ],
+  [
+   "wait_timeout",
+   null
+  ]
+ ],
+ "log4rs": [
+  [
+   "log4rs",
+   null
+  ]
+ ],
+ "self_cell": [
+  [
+   "self-cell",
+   "rust"
+  ]
+ ],
+ "sync_wrapper": [
+  [
+   "sync-wrapper",
+   null
+  ]
+ ],
+ "xcb": [
+  [
+   "xcb",
+   "rust"
+  ],
+  [
+   "xcb",
+   "crate"
+  ],
+  [
+   "xcb",
+   "x11"
+  ]
+ ],
+ "futures-timer": [
+  [
+   "futures-timer",
+   null
+  ],
+  [
+   "futures_timer",
+   null
+  ]
+ ],
+ "tokio-retry": [
+  [
+   "tokio-retry",
+   null
+  ],
+  [
+   "tokio retry",
+   null
+  ]
+ ],
+ "lsp-types": [
+  [
+   "lsp-types",
+   null
+  ],
+  [
+   "lsp types",
+   "rust"
+  ]
+ ],
+ "generic-array": [
+  [
+   "generic-array",
+   null
+  ],
+  [
+   "generic array",
+   "rust"
+  ]
+ ],
+ "glam": [
+  [
+   "glam",
+   "rust"
+  ],
+  [
+   "glam",
+   "vec3"
+  ]
+ ],
+ "ariadne": [
+  [
+   "ariadne",
+   "rust"
+  ]
+ ],
+ "tui-textarea": [
+  [
+   "tui-textarea",
+   null
+  ],
+  [
+   "tui textarea",
+   null
+  ]
+ ],
+ "proc-macro-error": [
+  [
+   "proc-macro-error",
+   null
+  ],
+  [
+   "proc macro error",
+   null
+  ]
+ ],
+ "pollster": [
+  [
+   "pollster",
+   "rust"
+  ]
+ ],
+ "utoipa": [
+  [
+   "utoipa",
+   null
+  ]
+ ],
+ "serde-wasm-bindgen": [
+  [
+   "serde-wasm-bindgen",
+   null
+  ],
+  [
+   "serde wasm bindgen",
+   null
+  ]
+ ],
+ "russh": [
+  [
+   "russh",
+   null
+  ],
+  [
+   "thrussh",
+   null
+  ]
+ ],
+ "tokio-serial": [
+  [
+   "tokio-serial",
+   null
+  ],
+  [
+   "tokio serial",
+   null
+  ]
+ ],
+ "tree-sitter-yaml": [
+  [
+   "tree-sitter-yaml",
+   null
+  ],
+  [
+   "tree sitter yaml",
+   null
+  ]
+ ],
+ "assert2": [
+  [
+   "assert2",
+   "rust"
+  ]
+ ],
+ "http-body": [
+  [
+   "http-body",
+   null
+  ],
+  [
+   "http body",
+   "hyper"
+  ]
+ ],
+ "loom": [
+  [
+   "loom",
+   "rust"
+  ],
+  [
+   "loom",
+   "tokio"
+  ],
+  [
+   "loom",
+   "concurrency"
+  ]
+ ],
+ "tree-sitter-java": [
+  [
+   "tree-sitter-java",
+   null
+  ],
+  [
+   "tree sitter java",
+   null
+  ]
+ ],
+ "tracing-flame": [
+  [
+   "tracing-flame",
+   null
+  ],
+  [
+   "tracing flame",
+   null
+  ]
+ ],
+ "p256": [
+  [
+   "p256",
+   "rust"
+  ],
+  [
+   "p256",
+   "crate"
+  ],
+  [
+   "p256",
+   "ecdsa"
+  ]
+ ],
+ "lock_api": [
+  [
+   "lock_api",
+   null
+  ],
+  [
+   "lock api",
+   "rust"
+  ]
+ ],
+ "chacha20": [
+  [
+   "chacha20",
+   "rust"
+  ],
+  [
+   "chacha20",
+   "crate"
+  ]
+ ],
+ "polling": [
+  [
+   "polling",
+   "rust"
+  ],
+  [
+   "polling",
+   "epoll"
+  ]
+ ],
+ "aws-lc-rs": [
+  [
+   "aws-lc-rs",
+   null
+  ],
+  [
+   "aws lc rs",
+   null
+  ]
+ ],
+ "clap-cargo": [
+  [
+   "clap-cargo",
+   null
+  ],
+  [
+   "clap cargo",
+   null
+  ]
+ ],
+ "bb8": [
+  [
+   "bb8",
+   "rust"
+  ],
+  [
+   "bb8",
+   "pool"
+  ]
+ ],
+ "calamine": [
+  [
+   "calamine",
+   "rust"
+  ],
+  [
+   "calamine",
+   "excel"
+  ]
+ ],
+ "portable-pty": [
+  [
+   "portable-pty",
+   null
+  ],
+  [
+   "portable pty",
+   "rust"
+  ]
+ ],
+ "actix-multipart": [
+  [
+   "actix-multipart",
+   null
+  ],
+  [
+   "actix multipart",
+   "rust"
+  ]
+ ],
+ "ratatui-widgets": [
+  [
+   "ratatui-widgets",
+   null
+  ],
+  [
+   "ratatui widgets",
+   null
+  ]
+ ],
+ "tree-sitter-cpp": [
+  [
+   "tree-sitter-cpp",
+   null
+  ],
+  [
+   "tree sitter cpp",
+   null
+  ]
+ ],
+ "grass": [
+  [
+   "grass",
+   "sass"
+  ],
+  [
+   "grass",
+   "rust"
+  ]
+ ],
+ "valuable": [
+  [
+   "valuable",
+   "tracing"
+  ],
+  [
+   "valuable",
+   "rust"
+  ]
+ ],
+ "lexical": [
+  [
+   "lexical",
+   "rust"
+  ],
+  [
+   "lexical",
+   "crate"
+  ]
+ ],
+ "maud": [
+  [
+   "maud",
+   "rust"
+  ],
+  [
+   "maud",
+   "html"
+  ]
+ ],
+ "tree-sitter-json": [
+  [
+   "tree-sitter-json",
+   null
+  ],
+  [
+   "tree sitter json",
+   null
+  ]
+ ],
+ "object-store": [
+  [
+   "object-store",
+   "rust"
+  ]
+ ],
+ "postcard": [
+  [
+   "postcard",
+   "serde"
+  ],
+  [
+   "postcard",
+   "rust"
+  ],
+  [
+   "postcard",
+   "serialization"
+  ]
+ ],
+ "icu": [
+  [
+   "icu4x",
+   null
+  ],
+  [
+   "icu",
+   "rust"
+  ],
+  [
+   "icu",
+   "crate"
+  ]
+ ]
+}

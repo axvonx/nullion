@@ -1,0 +1,1152 @@
+{
+ "Out-of-bounds array index": [
+  [
+   "index out of bounds",
+   null
+  ],
+  [
+   "out of bounds access",
+   null
+  ],
+  [
+   "array out of bounds",
+   null
+  ]
+ ],
+ "Use of uninitialized variable": [
+  [
+   "uninitialized variable",
+   null
+  ],
+  [
+   "uninitialized memory",
+   null
+  ],
+  [
+   "use of uninitialized",
+   null
+  ]
+ ],
+ "HTTP request smuggling": [
+  [
+   "http request smuggling",
+   null
+  ],
+  [
+   "http smuggling",
+   null
+  ],
+  [
+   "http response smuggling",
+   null
+  ]
+ ],
+ "Scunthorpe problem": [
+  [
+   "scunthorpe problem",
+   null
+  ],
+  [
+   "scunthorpe",
+   null
+  ]
+ ],
+ "infinite loop": [
+  [
+   "infinite loop",
+   null
+  ],
+  [
+   "endless loop",
+   null
+  ]
+ ],
+ "Log forging": [
+  [
+   "log forging",
+   null
+  ],
+  [
+   "log injection",
+   null
+  ]
+ ],
+ "Cross-site scripting": [
+  [
+   "cross-site scripting",
+   null
+  ],
+  [
+   "xss",
+   "injection"
+  ],
+  [
+   "html injection",
+   null
+  ]
+ ],
+ "Prototype pollution": [
+  [
+   "prototype pollution",
+   null
+  ]
+ ],
+ "SQL injection": [
+  [
+   "sql injection",
+   null
+  ],
+  [
+   "sqli",
+   null
+  ]
+ ],
+ "Buffer over-read": [
+  [
+   "buffer over-read",
+   null
+  ],
+  [
+   "buffer overread",
+   null
+  ],
+  [
+   "buffer over read",
+   null
+  ]
+ ],
+ "Write-what-where condition": [
+  [
+   "write-what-where",
+   null
+  ],
+  [
+   "arbitrary write primitive",
+   null
+  ]
+ ],
+ "Unchecked return value": [
+  [
+   "unchecked return value",
+   null
+  ],
+  [
+   "unchecked return",
+   null
+  ]
+ ],
+ "Out-of-bounds write": [
+  [
+   "out-of-bounds write",
+   null
+  ],
+  [
+   "memory corruption",
+   null
+  ]
+ ],
+ "Out-of-bounds read": [
+  [
+   "out-of-bounds read",
+   null
+  ],
+  [
+   "oob read",
+   null
+  ]
+ ],
+ "Stack-based buffer overflow": [
+  [
+   "stack buffer overflow",
+   null
+  ],
+  [
+   "stack-based buffer overflow",
+   null
+  ]
+ ],
+ "use-after-free": [
+  [
+   "use-after-free",
+   null
+  ],
+  [
+   "use after free",
+   null
+  ],
+  [
+   "uaf",
+   "kernel"
+  ]
+ ],
+ "Bit rot": [
+  [
+   "bit rot",
+   null
+  ],
+  [
+   "software rot",
+   null
+  ]
+ ],
+ "Confused deputy": [
+  [
+   "confused deputy",
+   null
+  ]
+ ],
+ "NoSQL injection": [
+  [
+   "nosql injection",
+   null
+  ],
+  [
+   "nosqli",
+   null
+  ]
+ ],
+ "HQL injection": [
+  [
+   "hql injection",
+   null
+  ]
+ ],
+ "Dangling pointer": [
+  [
+   "dangling pointer",
+   null
+  ],
+  [
+   "expired pointer",
+   null
+  ]
+ ],
+ "Path traversal": [
+  [
+   "path traversal",
+   null
+  ],
+  [
+   "directory traversal",
+   null
+  ]
+ ],
+ "Floating-point precision error": [
+  [
+   "floating point error",
+   null
+  ],
+  [
+   "rounding error",
+   null
+  ],
+  [
+   "floating-point precision",
+   null
+  ]
+ ],
+ "Tabnabbing": [
+  [
+   "tabnabbing",
+   null
+  ],
+  [
+   "reverse tabnabbing",
+   null
+  ]
+ ],
+ "Insecure direct object reference": [
+  [
+   "insecure direct object reference",
+   null
+  ],
+  [
+   "idor",
+   null
+  ]
+ ],
+ "Reflection injection": [
+  [
+   "reflection injection",
+   null
+  ],
+  [
+   "unsafe reflection",
+   null
+  ]
+ ],
+ "Parser differential": [
+  [
+   "parser differential",
+   null
+  ],
+  [
+   "insufficiently controlled parser differential",
+   null
+  ]
+ ],
+ "memory leak": [
+  [
+   "memory leak",
+   null
+  ]
+ ],
+ "priority inversion": [
+  [
+   "priority inversion",
+   null
+  ]
+ ],
+ "Mismatched memory management routines": [
+  [
+   "mismatched memory management",
+   null
+  ],
+  [
+   "mismatched memory management routines",
+   null
+  ]
+ ],
+ "Type confusion": [
+  [
+   "type confusion",
+   null
+  ],
+  [
+   "object type confusion",
+   null
+  ]
+ ],
+ "Syntax error": [
+  [
+   "syntax error",
+   null
+  ]
+ ],
+ "XPath injection": [
+  [
+   "xpath injection",
+   null
+  ]
+ ],
+ "Fragile binary interface problem": [
+  [
+   "fragile binary interface problem",
+   null
+  ],
+  [
+   "fragile binary interface",
+   null
+  ]
+ ],
+ "Resource exhaustion": [
+  [
+   "resource exhaustion",
+   null
+  ],
+  [
+   "uncontrolled resource consumption",
+   null
+  ]
+ ],
+ "Command injection": [
+  [
+   "command injection",
+   null
+  ],
+  [
+   "os command injection",
+   null
+  ],
+  [
+   "shell injection",
+   null
+  ]
+ ],
+ "Loch Ness monster bug": [
+  [
+   "loch ness monster bug",
+   null
+  ],
+  [
+   "loch ness monster",
+   "bug"
+  ]
+ ],
+ "Divide by zero": [
+  [
+   "divide by zero",
+   null
+  ],
+  [
+   "division by zero",
+   null
+  ]
+ ],
+ "Timezone bug": [
+  [
+   "timezone bug",
+   null
+  ],
+  [
+   "dst bug",
+   null
+  ],
+  [
+   "daylight saving bug",
+   null
+  ]
+ ],
+ "Format string bug": [
+  [
+   "format string vulnerability",
+   null
+  ],
+  [
+   "format string bug",
+   null
+  ]
+ ],
+ "off-by-one": [
+  [
+   "off-by-one",
+   null
+  ],
+  [
+   "off by one error",
+   null
+  ],
+  [
+   "fencepost error",
+   null
+  ]
+ ],
+ "torn write": [
+  [
+   "torn write",
+   null
+  ],
+  [
+   "torn read",
+   null
+  ]
+ ],
+ "Resource leak": [
+  [
+   "resource leak",
+   null
+  ]
+ ],
+ "Y2K": [
+  [
+   "y2k",
+   "bug"
+  ],
+  [
+   "millennium bug",
+   null
+  ],
+  [
+   "year 2000 problem",
+   null
+  ]
+ ],
+ "Hindenbug": [
+  [
+   "hindenbug",
+   null
+  ]
+ ],
+ "Heap-based buffer overflow": [
+  [
+   "heap buffer overflow",
+   null
+  ],
+  [
+   "heap overflow",
+   null
+  ],
+  [
+   "heap-based buffer overflow",
+   null
+  ]
+ ],
+ "Uncaught exception": [
+  [
+   "uncaught exception",
+   null
+  ]
+ ],
+ "null pointer dereference": [
+  [
+   "null pointer dereference",
+   null
+  ],
+  [
+   "null pointer exception",
+   null
+  ],
+  [
+   "npe",
+   "java"
+  ]
+ ],
+ "Open redirect": [
+  [
+   "open redirect",
+   null
+  ],
+  [
+   "unvalidated redirect",
+   null
+  ],
+  [
+   "cross-site redirect",
+   null
+  ]
+ ],
+ "Higgs-bugson": [
+  [
+   "higgs-bugson",
+   null
+  ],
+  [
+   "higgs bugson",
+   null
+  ]
+ ],
+ "Buffer underwrite": [
+  [
+   "buffer underwrite",
+   null
+  ],
+  [
+   "buffer underflow",
+   null
+  ],
+  [
+   "buffer underrun",
+   null
+  ]
+ ],
+ "race condition": [
+  [
+   "race condition",
+   null
+  ],
+  [
+   "data race",
+   null
+  ]
+ ],
+ "HTTP request splitting": [
+  [
+   "http request splitting",
+   null
+  ],
+  [
+   "http response splitting",
+   null
+  ]
+ ],
+ "Code injection": [
+  [
+   "code injection",
+   null
+  ]
+ ],
+ "Stale pointer bug": [
+  [
+   "stale pointer",
+   null
+  ]
+ ],
+ "Logic error": [
+  [
+   "logic error",
+   null
+  ],
+  [
+   "logic bug",
+   null
+  ]
+ ],
+ "Information disclosure": [
+  [
+   "information disclosure",
+   null
+  ],
+  [
+   "information leak",
+   null
+  ]
+ ],
+ "TOCTOU": [
+  [
+   "toctou",
+   null
+  ],
+  [
+   "time-of-check to time-of-use",
+   null
+  ],
+  [
+   "time of check time of use",
+   null
+  ]
+ ],
+ "Leap year problem": [
+  [
+   "leap year bug",
+   null
+  ],
+  [
+   "leap year problem",
+   null
+  ],
+  [
+   "year 1900 problem",
+   null
+  ]
+ ],
+ "Stale file descriptor": [
+  [
+   "stale file descriptor",
+   null
+  ]
+ ],
+ "Argument injection": [
+  [
+   "argument injection",
+   null
+  ]
+ ],
+ "integer overflow": [
+  [
+   "integer overflow",
+   null
+  ],
+  [
+   "arithmetic overflow",
+   null
+  ]
+ ],
+ "Zip Slip": [
+  [
+   "zip slip",
+   null
+  ]
+ ],
+ "Algorithm downgrade": [
+  [
+   "algorithm downgrade",
+   null
+  ],
+  [
+   "downgrade attack",
+   null
+  ]
+ ],
+ "Signal handler race condition": [
+  [
+   "signal handler race condition",
+   null
+  ],
+  [
+   "signal handler race",
+   null
+  ]
+ ],
+ "ANSI injection": [
+  [
+   "ansi injection",
+   null
+  ],
+  [
+   "ansi escape injection",
+   null
+  ]
+ ],
+ "Sorcerer's Apprentice syndrome": [
+  [
+   "sorcerer's apprentice syndrome",
+   null
+  ],
+  [
+   "sorcerers apprentice syndrome",
+   null
+  ]
+ ],
+ "Handle leak": [
+  [
+   "handle leak",
+   null
+  ]
+ ],
+ "Dependency confusion": [
+  [
+   "dependency confusion",
+   null
+  ]
+ ],
+ "Assertion failure": [
+  [
+   "assertion failure",
+   null
+  ],
+  [
+   "assertion failed",
+   null
+  ]
+ ],
+ "Livelock": [
+  [
+   "livelock",
+   null
+  ]
+ ],
+ "stack overflow": [
+  [
+   "stack overflow",
+   "recursion"
+  ],
+  [
+   "stack overflow",
+   "segfault"
+  ]
+ ],
+ "Schrödinbug": [
+  [
+   "schrödinbug",
+   null
+  ],
+  [
+   "schrodinbug",
+   null
+  ]
+ ],
+ "Uncontrolled recursion": [
+  [
+   "uncontrolled recursion",
+   null
+  ]
+ ],
+ "Numeric truncation error": [
+  [
+   "numeric truncation error",
+   null
+  ],
+  [
+   "integer truncation",
+   null
+  ],
+  [
+   "numeric truncation",
+   null
+  ]
+ ],
+ "Character encoding bug": [
+  [
+   "mojibake",
+   null
+  ],
+  [
+   "encoding error",
+   null
+  ],
+  [
+   "character encoding bug",
+   null
+  ]
+ ],
+ "Japanese calendar era bug": [
+  [
+   "japanese calendar era",
+   null
+  ],
+  [
+   "reiwa",
+   "bug"
+  ],
+  [
+   "japanese era bug",
+   null
+  ]
+ ],
+ "Mass assignment": [
+  [
+   "mass assignment",
+   null
+  ],
+  [
+   "autobinding",
+   null
+  ]
+ ],
+ "CRLF injection": [
+  [
+   "crlf injection",
+   null
+  ]
+ ],
+ "Server-side request forgery": [
+  [
+   "server-side request forgery",
+   null
+  ],
+  [
+   "ssrf",
+   null
+  ],
+  [
+   "xspa",
+   null
+  ]
+ ],
+ "GPS week number rollover": [
+  [
+   "gps week number rollover",
+   null
+  ],
+  [
+   "gps rollover",
+   null
+  ]
+ ],
+ "LDAP injection": [
+  [
+   "ldap injection",
+   null
+  ]
+ ],
+ "ReDoS": [
+  [
+   "redos",
+   null
+  ],
+  [
+   "catastrophic backtracking",
+   null
+  ],
+  [
+   "inefficient regular expression complexity",
+   null
+  ]
+ ],
+ "Bohrbug": [
+  [
+   "bohrbug",
+   null
+  ]
+ ],
+ "Unexpected sign extension": [
+  [
+   "unexpected sign extension",
+   null
+  ],
+  [
+   "sign extension bug",
+   null
+  ]
+ ],
+ "XQuery injection": [
+  [
+   "xquery injection",
+   null
+  ]
+ ],
+ "Integer underflow": [
+  [
+   "integer underflow",
+   null
+  ]
+ ],
+ "Y2038": [
+  [
+   "y2038",
+   null
+  ],
+  [
+   "year 2038 problem",
+   null
+  ],
+  [
+   "y2k38",
+   null
+  ]
+ ],
+ "Improper null termination": [
+  [
+   "improper null termination",
+   null
+  ],
+  [
+   "missing null terminator",
+   null
+  ],
+  [
+   "non-null-terminated",
+   null
+  ]
+ ],
+ "double free": [
+  [
+   "double free",
+   null
+  ],
+  [
+   "double-free",
+   null
+  ]
+ ],
+ "Remote file inclusion": [
+  [
+   "remote file inclusion",
+   null
+  ],
+  [
+   "remote file include",
+   null
+  ],
+  [
+   "rfi",
+   "php"
+  ]
+ ],
+ "deadlock": [
+  [
+   "deadlock",
+   "bug"
+  ]
+ ],
+ "EL injection": [
+  [
+   "expression language injection",
+   null
+  ],
+  [
+   "el injection",
+   "java"
+  ]
+ ],
+ "Mandelbug": [
+  [
+   "mandelbug",
+   null
+  ]
+ ],
+ "Cross-site WebSocket hijacking": [
+  [
+   "cross-site websocket hijacking",
+   null
+  ],
+  [
+   "cswsh",
+   null
+  ]
+ ],
+ "segfault": [
+  [
+   "segfault",
+   null
+  ],
+  [
+   "segmentation fault",
+   null
+  ]
+ ],
+ "false sharing": [
+  [
+   "false sharing",
+   null
+  ]
+ ],
+ "Deserialization of untrusted data": [
+  [
+   "deserialization of untrusted data",
+   null
+  ],
+  [
+   "php object injection",
+   null
+  ],
+  [
+   "insecure deserialization",
+   null
+  ]
+ ],
+ "XXE": [
+  [
+   "xxe",
+   "bug"
+  ],
+  [
+   "xml external entity",
+   null
+  ]
+ ],
+ "Double-checked locking": [
+  [
+   "double-checked locking",
+   null
+  ],
+  [
+   "double checked locking",
+   null
+  ]
+ ],
+ "DLL preloading": [
+  [
+   "dll preloading",
+   null
+  ],
+  [
+   "binary planting",
+   null
+  ],
+  [
+   "dll hijacking",
+   null
+  ]
+ ],
+ "buffer overflow": [
+  [
+   "buffer overflow",
+   null
+  ],
+  [
+   "buffer overrun",
+   null
+  ]
+ ],
+ "bit flip": [
+  [
+   "bit flip",
+   null
+  ],
+  [
+   "cosmic ray bit flip",
+   null
+  ],
+  [
+   "cosmic ray",
+   "memory"
+  ]
+ ],
+ "CSV injection": [
+  [
+   "csv injection",
+   null
+  ],
+  [
+   "formula injection",
+   null
+  ],
+  [
+   "excel macro injection",
+   null
+  ]
+ ],
+ "Type error": [
+  [
+   "type error",
+   null
+  ],
+  [
+   "type mismatch",
+   null
+  ]
+ ],
+ "Intent spoofing": [
+  [
+   "intent spoofing",
+   null
+  ]
+ ],
+ "Billion laughs attack": [
+  [
+   "billion laughs",
+   null
+  ],
+  [
+   "xml bomb",
+   null
+  ],
+  [
+   "xee",
+   "xml"
+  ]
+ ],
+ "Buffer under-read": [
+  [
+   "buffer under-read",
+   null
+  ],
+  [
+   "buffer underread",
+   null
+  ]
+ ],
+ "Eval injection": [
+  [
+   "eval injection",
+   null
+  ]
+ ],
+ "ABA problem": [
+  [
+   "aba problem",
+   null
+  ],
+  [
+   "aba",
+   "atomic"
+  ]
+ ],
+ "Clickjacking": [
+  [
+   "clickjacking",
+   null
+  ],
+  [
+   "tapjacking",
+   null
+  ],
+  [
+   "ui redress",
+   null
+  ]
+ ],
+ "Lapsed listener problem": [
+  [
+   "lapsed listener problem",
+   null
+  ],
+  [
+   "lapsed listener",
+   null
+  ]
+ ],
+ "XML injection": [
+  [
+   "xml injection",
+   null
+  ]
+ ],
+ "File descriptor leak": [
+  [
+   "file descriptor leak",
+   null
+  ],
+  [
+   "fd leak",
+   null
+  ]
+ ],
+ "Prompt injection": [
+  [
+   "prompt injection",
+   null
+  ]
+ ]
+}

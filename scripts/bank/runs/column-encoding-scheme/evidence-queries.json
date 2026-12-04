@@ -1,0 +1,542 @@
+{
+ "run-length encoding": [
+  [
+   "run-length encoding",
+   null
+  ],
+  [
+   "run length encoding",
+   null
+  ],
+  [
+   "rle",
+   "encoding"
+  ]
+ ],
+ "BitWeaving": [
+  [
+   "bitweaving",
+   null
+  ]
+ ],
+ "Simple16": [
+  [
+   "simple16",
+   null
+  ],
+  [
+   "simple-16",
+   null
+  ]
+ ],
+ "Simple-9": [
+  [
+   "simple-9",
+   null
+  ],
+  [
+   "simple9",
+   null
+  ]
+ ],
+ "Variable-byte encoding": [
+  [
+   "variable-byte encoding",
+   null
+  ],
+  [
+   "variable byte encoding",
+   null
+  ],
+  [
+   "vbyte",
+   "encoding"
+  ]
+ ],
+ "SIMD-BP128": [
+  [
+   "simd-bp128",
+   null
+  ],
+  [
+   "bp128",
+   null
+  ],
+  [
+   "simdbp128",
+   null
+  ]
+ ],
+ "NewPFD": [
+  [
+   "newpfd",
+   null
+  ]
+ ],
+ "Stream VByte": [
+  [
+   "stream vbyte",
+   null
+  ],
+  [
+   "streamvbyte",
+   null
+  ]
+ ],
+ "Run-end encoding": [
+  [
+   "run-end encoding",
+   null
+  ],
+  [
+   "run end encoding",
+   null
+  ],
+  [
+   "run-end encoded",
+   null
+  ]
+ ],
+ "FFOR": [
+  [
+   "ffor",
+   "fastlanes"
+  ],
+  [
+   "fused frame of reference",
+   null
+  ],
+  [
+   "ffor",
+   "bitpacking"
+  ]
+ ],
+ "Patas": [
+  [
+   "patas",
+   "duckdb"
+  ],
+  [
+   "patas",
+   "floating"
+  ]
+ ],
+ "Delta-length byte array": [
+  [
+   "delta-length byte array",
+   null
+  ],
+  [
+   "delta_length_byte_array",
+   null
+  ]
+ ],
+ "FSST": [
+  [
+   "fsst",
+   null
+  ],
+  [
+   "fast static symbol table",
+   null
+  ]
+ ],
+ "Chimp128": [
+  [
+   "chimp128",
+   null
+  ]
+ ],
+ "ALP": [
+  [
+   "alp",
+   "floating"
+  ],
+  [
+   "alp",
+   "compression"
+  ],
+  [
+   "adaptive lossless floating-point",
+   null
+  ]
+ ],
+ "Chimp": [
+  [
+   "chimp",
+   "compression"
+  ],
+  [
+   "chimp",
+   "floating"
+  ]
+ ],
+ "Simple-8b": [
+  [
+   "simple-8b",
+   null
+  ],
+  [
+   "simple8b",
+   null
+  ]
+ ],
+ "Gorilla": [
+  [
+   "gorilla",
+   "compression"
+  ],
+  [
+   "gorilla",
+   "timeseries"
+  ],
+  [
+   "gorilla",
+   "float"
+  ]
+ ],
+ "Byte stream split": [
+  [
+   "byte stream split",
+   null
+  ],
+  [
+   "byte_stream_split",
+   null
+  ]
+ ],
+ "bit packing": [
+  [
+   "bit packing",
+   null
+  ],
+  [
+   "bit-packing",
+   null
+  ],
+  [
+   "bit packed",
+   null
+  ]
+ ],
+ "Delta-of-delta encoding": [
+  [
+   "delta-of-delta",
+   null
+  ],
+  [
+   "delta of delta",
+   "encoding"
+  ],
+  [
+   "delta-of-delta encoding",
+   null
+  ]
+ ],
+ "Group varint": [
+  [
+   "group varint",
+   null
+  ],
+  [
+   "group-varint",
+   null
+  ]
+ ],
+ "Delta binary packed": [
+  [
+   "delta binary packed",
+   null
+  ],
+  [
+   "delta_binary_packed",
+   null
+  ],
+  [
+   "dbp",
+   "parquet"
+  ]
+ ],
+ "Elf": [
+  [
+   "elf",
+   "erasing"
+  ],
+  [
+   "elf",
+   "floating"
+  ]
+ ],
+ "ORC RLE v2": [
+  [
+   "orc rle v2",
+   null
+  ],
+  [
+   "rle v2",
+   "orc"
+  ],
+  [
+   "rlev2",
+   "orc"
+  ]
+ ],
+ "ORC RLE v1": [
+  [
+   "orc rle v1",
+   null
+  ],
+  [
+   "rle v1",
+   "orc"
+  ]
+ ],
+ "dictionary encoding": [
+  [
+   "dictionary encoding",
+   null
+  ],
+  [
+   "dictionary compression",
+   "column"
+  ],
+  [
+   "dict encoding",
+   null
+  ]
+ ],
+ "FPC": [
+  [
+   "fpc",
+   "floating"
+  ],
+  [
+   "fpc",
+   "compression"
+  ]
+ ],
+ "Varint-SU": [
+  [
+   "varint-su",
+   null
+  ]
+ ],
+ "FastLanes": [
+  [
+   "fastlanes",
+   null
+  ]
+ ],
+ "TSXor": [
+  [
+   "tsxor",
+   null
+  ]
+ ],
+ "patched frame of reference": [
+  [
+   "patched frame of reference",
+   null
+  ],
+  [
+   "pfor",
+   "compression"
+  ],
+  [
+   "pfor",
+   "frame"
+  ]
+ ],
+ "delta encoding": [
+  [
+   "delta encoding",
+   null
+  ],
+  [
+   "delta coding",
+   null
+  ],
+  [
+   "delta compression",
+   null
+  ]
+ ],
+ "T64": [
+  [
+   "t64",
+   "codec"
+  ],
+  [
+   "t64",
+   "clickhouse"
+  ]
+ ],
+ "Rice coding": [
+  [
+   "rice coding",
+   null
+  ],
+  [
+   "golomb-rice",
+   null
+  ],
+  [
+   "golomb rice",
+   null
+  ]
+ ],
+ "OptPFD": [
+  [
+   "optpfd",
+   null
+  ]
+ ],
+ "RLE/bit-packing hybrid": [
+  [
+   "rle/bit-packing hybrid",
+   null
+  ],
+  [
+   "rle bit-packing hybrid",
+   null
+  ],
+  [
+   "rle_dictionary",
+   "parquet"
+  ]
+ ],
+ "Bitshuffle": [
+  [
+   "bitshuffle",
+   null
+  ]
+ ],
+ "ALP-RD": [
+  [
+   "alp-rd",
+   null
+  ],
+  [
+   "alprd",
+   null
+  ]
+ ],
+ "PForDelta": [
+  [
+   "pfordelta",
+   null
+  ],
+  [
+   "pfor-delta",
+   null
+  ],
+  [
+   "pfd",
+   "pfordelta"
+  ]
+ ],
+ "Pco": [
+  [
+   "pcodec",
+   null
+  ],
+  [
+   "pco",
+   "compression"
+  ],
+  [
+   "pco",
+   "numerical"
+  ]
+ ],
+ "Varint-G8IU": [
+  [
+   "varint-g8iu",
+   null
+  ],
+  [
+   "g8iu",
+   null
+  ]
+ ],
+ "Elias-Fano": [
+  [
+   "elias-fano",
+   null
+  ],
+  [
+   "elias fano",
+   null
+  ]
+ ],
+ "Front coding": [
+  [
+   "front coding",
+   null
+  ],
+  [
+   "incremental encoding",
+   null
+  ],
+  [
+   "front-coded",
+   null
+  ]
+ ],
+ "double delta encoding": [
+  [
+   "double delta encoding",
+   null
+  ],
+  [
+   "doubledelta",
+   "clickhouse"
+  ],
+  [
+   "double-delta",
+   null
+  ]
+ ],
+ "Masked VByte": [
+  [
+   "masked vbyte",
+   null
+  ]
+ ],
+ "frame of reference": [
+  [
+   "frame of reference",
+   null
+  ],
+  [
+   "frame-of-reference",
+   null
+  ],
+  [
+   "for",
+   "encoding"
+  ]
+ ],
+ "Sprintz": [
+  [
+   "sprintz",
+   null
+  ]
+ ],
+ "FastPFOR": [
+  [
+   "fastpfor",
+   null
+  ]
+ ],
+ "Delta byte array": [
+  [
+   "delta byte array",
+   null
+  ],
+  [
+   "delta_byte_array",
+   null
+  ]
+ ]
+}

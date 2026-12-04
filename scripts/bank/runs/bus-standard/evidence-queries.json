@@ -1,0 +1,869 @@
+{
+ "PCMCIA": [
+  [
+   "pcmcia",
+   null
+  ],
+  [
+   "pc card",
+   "laptop"
+  ]
+ ],
+ "ATA": [
+  [
+   "ata",
+   "ide"
+  ],
+  [
+   "parallel ata",
+   null
+  ],
+  [
+   "integrated drive electronics",
+   null
+  ]
+ ],
+ "MII": [
+  [
+   "media independent interface",
+   null
+  ],
+  [
+   "mii",
+   "ethernet"
+  ],
+  [
+   "mii",
+   "phy"
+  ]
+ ],
+ "DisplayPort": [
+  [
+   "displayport",
+   null
+  ],
+  [
+   "display port",
+   null
+  ]
+ ],
+ "Multibus": [
+  [
+   "multibus",
+   null
+  ]
+ ],
+ "CompactPCI": [
+  [
+   "compactpci",
+   null
+  ],
+  [
+   "cpci",
+   null
+  ]
+ ],
+ "SAS": [
+  [
+   "serial attached scsi",
+   null
+  ],
+  [
+   "sas",
+   "scsi"
+  ],
+  [
+   "sas",
+   "drive"
+  ]
+ ],
+ "SPI": [
+  [
+   "spi",
+   "bus"
+  ],
+  [
+   "serial peripheral interface",
+   null
+  ],
+  [
+   "spi bus",
+   null
+  ]
+ ],
+ "PECI": [
+  [
+   "peci",
+   null
+  ],
+  [
+   "platform environment control interface",
+   null
+  ]
+ ],
+ "SSB": [
+  [
+   "sonics silicon backplane",
+   null
+  ],
+  [
+   "ssb",
+   "broadcom"
+  ]
+ ],
+ "STBus": [
+  [
+   "stbus",
+   null
+  ]
+ ],
+ "HSI": [
+  [
+   "hsi",
+   "serial"
+  ],
+  [
+   "hsi",
+   "mipi"
+  ]
+ ],
+ "MDIO": [
+  [
+   "mdio",
+   null
+  ],
+  [
+   "management data input/output",
+   null
+  ]
+ ],
+ "GPIB": [
+  [
+   "gpib",
+   null
+  ],
+  [
+   "ieee 488",
+   null
+  ],
+  [
+   "hp-ib",
+   null
+  ]
+ ],
+ "PS/2": [
+  [
+   "ps/2",
+   "keyboard"
+  ],
+  [
+   "ps/2 port",
+   null
+  ],
+  [
+   "ps/2",
+   "mouse"
+  ]
+ ],
+ "SBus": [
+  [
+   "sbus",
+   "sparc"
+  ],
+  [
+   "sbus",
+   "sun"
+  ]
+ ],
+ "DIO": [],
+ "I2C": [
+  [
+   "i2c",
+   "bus"
+  ],
+  [
+   "i²c",
+   "bus"
+  ],
+  [
+   "inter-integrated circuit",
+   null
+  ]
+ ],
+ "VGA": [
+  [
+   "vga",
+   "bus"
+  ],
+  [
+   "video graphics array",
+   null
+  ],
+  [
+   "d-sub 15",
+   null
+  ]
+ ],
+ "SDIO": [
+  [
+   "sdio",
+   null
+  ]
+ ],
+ "SCSI": [
+  [
+   "scsi",
+   null
+  ],
+  [
+   "small computer system interface",
+   null
+  ]
+ ],
+ "PMBus": [
+  [
+   "pmbus",
+   null
+  ],
+  [
+   "power management bus",
+   null
+  ]
+ ],
+ "RS-485": [
+  [
+   "rs-485",
+   null
+  ],
+  [
+   "rs485",
+   null
+  ],
+  [
+   "eia-485",
+   null
+  ]
+ ],
+ "VMEbus": [
+  [
+   "vmebus",
+   null
+  ],
+  [
+   "vme bus",
+   null
+  ],
+  [
+   "vme",
+   "backplane"
+  ]
+ ],
+ "UFS": [
+  [
+   "universal flash storage",
+   null
+  ],
+  [
+   "ufs",
+   "flash"
+  ]
+ ],
+ "ADB": [
+  [
+   "apple desktop bus",
+   null
+  ],
+  [
+   "adb",
+   "apple"
+  ]
+ ],
+ "SPMI": [
+  [
+   "spmi",
+   null
+  ],
+  [
+   "system power management interface",
+   null
+  ]
+ ],
+ "AHB": [
+  [
+   "amba ahb",
+   null
+  ],
+  [
+   "ahb",
+   "amba"
+  ],
+  [
+   "advanced high-performance bus",
+   null
+  ]
+ ],
+ "VMBus": [
+  [
+   "vmbus",
+   null
+  ]
+ ],
+ "Virtio": [
+  [
+   "virtio",
+   null
+  ]
+ ],
+ "PCIe": [
+  [
+   "pcie",
+   null
+  ],
+  [
+   "pci express",
+   null
+  ],
+  [
+   "pci-e",
+   null
+  ]
+ ],
+ "Lightning": [
+  [
+   "lightning connector",
+   null
+  ],
+  [
+   "lightning",
+   "iphone"
+  ],
+  [
+   "lightning",
+   "apple"
+  ]
+ ],
+ "SMBus": [
+  [
+   "smbus",
+   null
+  ],
+  [
+   "system management bus",
+   null
+  ]
+ ],
+ "HyperTransport": [
+  [
+   "hypertransport",
+   null
+  ],
+  [
+   "hyper-transport",
+   null
+  ]
+ ],
+ "MMC": [
+  [
+   "emmc",
+   null
+  ],
+  [
+   "multimediacard",
+   null
+  ],
+  [
+   "mmc",
+   "card"
+  ]
+ ],
+ "I2S": [
+  [
+   "i2s",
+   "bus"
+  ],
+  [
+   "inter-ic sound",
+   null
+  ]
+ ],
+ "EISA": [
+  [
+   "eisa",
+   null
+  ],
+  [
+   "extended industry standard architecture",
+   null
+  ]
+ ],
+ "VESA Local Bus": [
+  [
+   "vesa local bus",
+   null
+  ],
+  [
+   "vl-bus",
+   null
+  ],
+  [
+   "vlb",
+   "vesa"
+  ]
+ ],
+ "CardBus": [
+  [
+   "cardbus",
+   null
+  ]
+ ],
+ "I3C": [
+  [
+   "i3c",
+   "bus"
+  ]
+ ],
+ "LPC": [
+  [
+   "low pin count",
+   null
+  ],
+  [
+   "lpc",
+   "bus"
+  ]
+ ],
+ "AMBA": [
+  [
+   "amba",
+   "arm"
+  ],
+  [
+   "advanced microcontroller bus architecture",
+   null
+  ]
+ ],
+ "HD Audio": [
+  [
+   "hd audio",
+   "intel"
+  ],
+  [
+   "high definition audio",
+   null
+  ],
+  [
+   "hda",
+   "audio"
+  ]
+ ],
+ "QuickPath Interconnect": [
+  [
+   "quickpath interconnect",
+   null
+  ],
+  [
+   "qpi",
+   "intel"
+  ],
+  [
+   "quick path interconnect",
+   null
+  ]
+ ],
+ "SLIMbus": [
+  [
+   "slimbus",
+   null
+  ]
+ ],
+ "BCMA": [
+  [
+   "bcma",
+   null
+  ]
+ ],
+ "RS-232": [
+  [
+   "rs-232",
+   null
+  ],
+  [
+   "rs232",
+   null
+  ],
+  [
+   "eia-232",
+   null
+  ]
+ ],
+ "IndustryPack": [
+  [
+   "industrypack",
+   null
+  ],
+  [
+   "ipack",
+   "carrier"
+  ]
+ ],
+ "CDX": [
+  [
+   "cdx",
+   "bus"
+  ]
+ ],
+ "InfiniBand": [
+  [
+   "infiniband",
+   null
+  ]
+ ],
+ "NuBus": [
+  [
+   "nubus",
+   null
+  ]
+ ],
+ "1-Wire": [
+  [
+   "1-wire",
+   null
+  ],
+  [
+   "1-wire bus",
+   null
+  ],
+  [
+   "dallas 1-wire",
+   null
+  ],
+  [
+   "one-wire bus",
+   null
+  ]
+ ],
+ "Centronics": [
+  [
+   "centronics",
+   null
+  ],
+  [
+   "ieee 1284",
+   null
+  ]
+ ],
+ "Thunderbolt": [
+  [
+   "thunderbolt",
+   "usb"
+  ],
+  [
+   "thunderbolt 3",
+   null
+  ],
+  [
+   "thunderbolt 4",
+   null
+  ]
+ ],
+ "Memory Stick": [
+  [
+   "memory stick",
+   null
+  ],
+  [
+   "memstick",
+   null
+  ]
+ ],
+ "UART": [
+  [
+   "uart",
+   null
+  ],
+  [
+   "universal asynchronous receiver/transmitter",
+   null
+  ]
+ ],
+ "MIPI CSI-2": [
+  [
+   "csi-2",
+   null
+  ],
+  [
+   "mipi csi-2",
+   null
+  ],
+  [
+   "camera serial interface 2",
+   null
+  ]
+ ],
+ "SIOX": [
+  [
+   "siox",
+   null
+  ]
+ ],
+ "RapidIO": [
+  [
+   "rapidio",
+   null
+  ]
+ ],
+ "SATA": [
+  [
+   "sata",
+   null
+  ],
+  [
+   "serial ata",
+   null
+  ],
+  [
+   "sata iii",
+   null
+  ]
+ ],
+ "MOST": [
+  [
+   "media oriented systems transport",
+   null
+  ],
+  [
+   "most",
+   "infotainment"
+  ]
+ ],
+ "AVSBus": [
+  [
+   "avsbus",
+   null
+  ]
+ ],
+ "SoundWire": [
+  [
+   "soundwire",
+   null
+  ]
+ ],
+ "AGP": [
+  [
+   "agp",
+   "graphics"
+  ],
+  [
+   "accelerated graphics port",
+   null
+  ]
+ ],
+ "AXI": [
+  [
+   "amba axi",
+   null
+  ],
+  [
+   "axi",
+   "amba"
+  ],
+  [
+   "advanced extensible interface",
+   null
+  ]
+ ],
+ "CEC": [
+  [
+   "hdmi-cec",
+   null
+  ],
+  [
+   "consumer electronics control",
+   null
+  ],
+  [
+   "cec",
+   "hdmi"
+  ]
+ ],
+ "CXL": [
+  [
+   "cxl",
+   "pcie"
+  ],
+  [
+   "compute express link",
+   null
+  ]
+ ],
+ "HDMI": [
+  [
+   "hdmi",
+   null
+  ]
+ ],
+ "FireWire": [
+  [
+   "firewire",
+   null
+  ],
+  [
+   "ieee 1394",
+   null
+  ],
+  [
+   "i.link",
+   null
+  ]
+ ],
+ "NVMe": [
+  [
+   "nvme",
+   null
+  ],
+  [
+   "non-volatile memory express",
+   null
+  ]
+ ],
+ "Zorro": [
+  [
+   "zorro",
+   "amiga"
+  ]
+ ],
+ "Greybus": [
+  [
+   "greybus",
+   null
+  ]
+ ],
+ "MIPI": [
+  [
+   "mipi",
+   null
+  ],
+  [
+   "mobile industry processor interface",
+   null
+  ],
+  [
+   "mipi dsi",
+   null
+  ]
+ ],
+ "MCB": [
+  [
+   "men chameleon bus",
+   null
+  ],
+  [
+   "mcb",
+   "chameleon"
+  ]
+ ],
+ "PCI": [
+  [
+   "pci",
+   "bus"
+  ],
+  [
+   "pci local bus",
+   null
+  ],
+  [
+   "peripheral component interconnect",
+   null
+  ]
+ ],
+ "USB": [
+  [
+   "usb",
+   "bus"
+  ],
+  [
+   "universal serial bus",
+   null
+  ],
+  [
+   "usb-c",
+   null
+  ]
+ ],
+ "Micro Channel": [
+  [
+   "micro channel",
+   null
+  ],
+  [
+   "microchannel",
+   null
+  ],
+  [
+   "mca",
+   "ibm"
+  ]
+ ],
+ "CAN bus": [
+  [
+   "can bus",
+   null
+  ],
+  [
+   "controller area network",
+   null
+  ],
+  [
+   "canbus",
+   null
+  ]
+ ],
+ "APB": [
+  [
+   "amba apb",
+   null
+  ],
+  [
+   "apb",
+   "amba"
+  ],
+  [
+   "advanced peripheral bus",
+   null
+  ]
+ ],
+ "AHCI": [
+  [
+   "ahci",
+   null
+  ],
+  [
+   "advanced host controller interface",
+   null
+  ]
+ ],
+ "ISA": [
+  [
+   "isa",
+   "bus"
+  ],
+  [
+   "industry standard architecture",
+   null
+  ],
+  [
+   "isa bus",
+   null
+  ]
+ ],
+ "Unibus": [
+  [
+   "unibus",
+   null
+  ],
+  [
+   "q-bus",
+   null
+  ]
+ ]
+}

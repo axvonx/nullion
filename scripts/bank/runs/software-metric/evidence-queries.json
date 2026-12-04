@@ -1,0 +1,732 @@
+{
+ "efferent coupling": [
+  [
+   "efferent coupling",
+   null
+  ],
+  [
+   "fan-out",
+   "coupling"
+  ]
+ ],
+ "Lead time": [
+  [
+   "lead time for changes",
+   null
+  ],
+  [
+   "lead time",
+   "deployment"
+  ]
+ ],
+ "Escaped defects": [
+  [
+   "escaped defects",
+   null
+  ],
+  [
+   "defect escape rate",
+   null
+  ]
+ ],
+ "domain-to-range ratio": [
+  [
+   "domain-to-range ratio",
+   null
+  ],
+  [
+   "domain to range ratio",
+   null
+  ]
+ ],
+ "NOC": [
+  [
+   "number of children",
+   null
+  ],
+  [
+   "noc",
+   "inheritance"
+  ]
+ ],
+ "NPM": [
+  [
+   "number of public methods",
+   null
+  ],
+  [
+   "npm",
+   "methods"
+  ]
+ ],
+ "Halstead program length": [
+  [
+   "halstead program length",
+   null
+  ],
+  [
+   "halstead length",
+   null
+  ]
+ ],
+ "Mean time to failure": [
+  [
+   "mean time to failure",
+   null
+  ],
+  [
+   "mttf",
+   null
+  ]
+ ],
+ "Mutation score": [
+  [
+   "mutation score",
+   null
+  ]
+ ],
+ "use case points": [
+  [
+   "use case points",
+   null
+  ],
+  [
+   "ucp",
+   "estimation"
+  ]
+ ],
+ "NPA": [
+  [
+   "number of public attributes",
+   null
+  ],
+  [
+   "npa",
+   "attributes"
+  ]
+ ],
+ "Simple Function Point": [
+  [
+   "simple function point",
+   null
+  ],
+  [
+   "sifp",
+   null
+  ]
+ ],
+ "Martin's instability": [
+  [
+   "martin's instability",
+   null
+  ],
+  [
+   "instability metric",
+   null
+  ],
+  [
+   "instability",
+   "coupling"
+  ]
+ ],
+ "essential complexity": [
+  [
+   "essential complexity",
+   null
+  ],
+  [
+   "ev(g)",
+   null
+  ]
+ ],
+ "NOM": [
+  [
+   "number of methods",
+   null
+  ],
+  [
+   "nom",
+   "methods"
+  ]
+ ],
+ "SNAP points": [
+  [
+   "snap points",
+   null
+  ],
+  [
+   "software non-functional assessment process",
+   null
+  ]
+ ],
+ "Cohesion Among Methods of Class": [
+  [
+   "cohesion among methods of class",
+   null
+  ],
+  [
+   "camc",
+   "cohesion"
+  ]
+ ],
+ "p99 latency": [
+  [
+   "p99 latency",
+   null
+  ],
+  [
+   "99th percentile latency",
+   null
+  ],
+  [
+   "p99",
+   "latency"
+  ]
+ ],
+ "Fan-in": [
+  [
+   "fan-in",
+   "fan-out"
+  ],
+  [
+   "fan-in",
+   "coupling"
+  ]
+ ],
+ "Mean time to detect": [
+  [
+   "mean time to detect",
+   null
+  ],
+  [
+   "mttd",
+   null
+  ]
+ ],
+ "LCSAJ": [
+  [
+   "lcsaj",
+   null
+  ],
+  [
+   "linear code sequence and jump",
+   null
+  ]
+ ],
+ "Polymorphism Factor": [
+  [
+   "polymorphism factor",
+   null
+  ]
+ ],
+ "Attribute Hiding Factor": [
+  [
+   "attribute hiding factor",
+   null
+  ],
+  [
+   "ahf",
+   "mood"
+  ]
+ ],
+ "MC/DC coverage": [
+  [
+   "mc/dc",
+   null
+  ],
+  [
+   "modified condition/decision coverage",
+   null
+  ],
+  [
+   "mcdc",
+   "coverage"
+  ]
+ ],
+ "Halstead volume": [
+  [
+   "halstead volume",
+   null
+  ]
+ ],
+ "Relational cohesion": [
+  [
+   "relational cohesion",
+   null
+  ]
+ ],
+ "Velocity": [
+  [
+   "team velocity",
+   null
+  ],
+  [
+   "velocity",
+   "sprint"
+  ]
+ ],
+ "Path coverage": [
+  [
+   "path coverage",
+   null
+  ]
+ ],
+ "Defect removal efficiency": [
+  [
+   "defect removal efficiency",
+   null
+  ],
+  [
+   "dre",
+   "defect"
+  ]
+ ],
+ "Weighted Micro Function Points": [
+  [
+   "weighted micro function points",
+   null
+  ],
+  [
+   "wmfp",
+   null
+  ]
+ ],
+ "Deployment frequency": [
+  [
+   "deployment frequency",
+   null
+  ]
+ ],
+ "DIT": [
+  [
+   "depth of inheritance tree",
+   null
+  ],
+  [
+   "dit",
+   "inheritance"
+  ]
+ ],
+ "Specialization Index": [
+  [
+   "specialization index",
+   null
+  ]
+ ],
+ "weighted methods per class": [
+  [
+   "weighted methods per class",
+   null
+  ],
+  [
+   "wmc",
+   "class"
+  ]
+ ],
+ "lines of code": [
+  [
+   "lines of code",
+   null
+  ],
+  [
+   "sloc",
+   null
+  ],
+  [
+   "loc",
+   "code"
+  ]
+ ],
+ "Design complexity": [
+  [
+   "design complexity",
+   null
+  ]
+ ],
+ "number of arguments": [
+  [
+   "number of arguments",
+   "metric"
+  ],
+  [
+   "nargs",
+   "arguments"
+  ]
+ ],
+ "code churn": [
+  [
+   "code churn",
+   null
+  ],
+  [
+   "churn rate",
+   "code"
+  ],
+  [
+   "churn",
+   "commits"
+  ]
+ ],
+ "availability": [
+  [
+   "system availability",
+   null
+  ],
+  [
+   "uptime",
+   "availability"
+  ],
+  [
+   "nines",
+   "availability"
+  ]
+ ],
+ "Feature Points": [
+  [
+   "feature points",
+   "function"
+  ],
+  [
+   "feature point analysis",
+   null
+  ]
+ ],
+ "Duplication percentage": [
+  [
+   "duplication percentage",
+   null
+  ],
+  [
+   "code duplication percentage",
+   null
+  ],
+  [
+   "duplicated lines",
+   "density"
+  ]
+ ],
+ "ABC software metric": [
+  [
+   "abc software metric",
+   null
+  ],
+  [
+   "abc metric",
+   null
+  ],
+  [
+   "abc",
+   "assignments"
+  ]
+ ],
+ "MTTR": [
+  [
+   "mttr",
+   null
+  ],
+  [
+   "mean time to recovery",
+   null
+  ],
+  [
+   "mean time to repair",
+   null
+  ],
+  [
+   "mean time to restore",
+   null
+  ]
+ ],
+ "Henry-Kafura information flow": [
+  [
+   "henry-kafura",
+   null
+  ],
+  [
+   "henry and kafura",
+   null
+  ]
+ ],
+ "CBO": [
+  [
+   "coupling between objects",
+   null
+  ],
+  [
+   "cbo",
+   "coupling"
+  ]
+ ],
+ "RFC": [
+  [
+   "response for a class",
+   null
+  ],
+  [
+   "rfc",
+   "class"
+  ]
+ ],
+ "Maintainability Index": [
+  [
+   "maintainability index",
+   null
+  ]
+ ],
+ "cyclomatic complexity": [
+  [
+   "cyclomatic complexity",
+   null
+  ],
+  [
+   "mccabe complexity",
+   null
+  ],
+  [
+   "cyclomatic number",
+   null
+  ]
+ ],
+ "Data abstraction coupling": [
+  [
+   "data abstraction coupling",
+   null
+  ],
+  [
+   "dac",
+   "coupling"
+  ]
+ ],
+ "mean time between failures": [
+  [
+   "mean time between failures",
+   null
+  ],
+  [
+   "mtbf",
+   null
+  ],
+  [
+   "mean time between failure",
+   null
+  ]
+ ],
+ "function points": [
+  [
+   "function points",
+   null
+  ],
+  [
+   "function point",
+   "size"
+  ]
+ ],
+ "Halstead effort": [
+  [
+   "halstead effort",
+   null
+  ]
+ ],
+ "defect density": [
+  [
+   "defect density",
+   null
+  ],
+  [
+   "defects per kloc",
+   null
+  ],
+  [
+   "defect rate",
+   null
+  ]
+ ],
+ "Halstead complexity measures": [
+  [
+   "halstead complexity measures",
+   null
+  ],
+  [
+   "halstead metrics",
+   null
+  ],
+  [
+   "halstead",
+   "complexity"
+  ]
+ ],
+ "Halstead difficulty": [
+  [
+   "halstead difficulty",
+   null
+  ]
+ ],
+ "DORA metrics": [
+  [
+   "dora metrics",
+   null
+  ],
+  [
+   "dora",
+   "deployment"
+  ],
+  [
+   "dora metric",
+   null
+  ]
+ ],
+ "Message passing coupling": [
+  [
+   "message passing coupling",
+   null
+  ],
+  [
+   "mpc",
+   "coupling"
+  ]
+ ],
+ "COSMIC functional size measurement": [
+  [
+   "cosmic functional size measurement",
+   null
+  ],
+  [
+   "cosmic ffp",
+   null
+  ],
+  [
+   "cosmic",
+   "function"
+  ]
+ ],
+ "story points": [
+  [
+   "story points",
+   null
+  ],
+  [
+   "story point",
+   null
+  ]
+ ],
+ "cognitive complexity": [
+  [
+   "cognitive complexity",
+   null
+  ]
+ ],
+ "Technical debt ratio": [
+  [
+   "technical debt ratio",
+   null
+  ],
+  [
+   "debt ratio",
+   "technical"
+  ]
+ ],
+ "Throughput": [
+  [
+   "throughput",
+   "latency"
+  ],
+  [
+   "throughput",
+   "requests"
+  ]
+ ],
+ "Apdex": [
+  [
+   "apdex",
+   null
+  ],
+  [
+   "application performance index",
+   null
+  ]
+ ],
+ "Mark II function points": [
+  [
+   "mark ii function points",
+   null
+  ],
+  [
+   "mk ii function points",
+   null
+  ]
+ ],
+ "LCOM": [
+  [
+   "lcom",
+   null
+  ],
+  [
+   "lack of cohesion of methods",
+   null
+  ]
+ ],
+ "Method Hiding Factor": [
+  [
+   "method hiding factor",
+   null
+  ],
+  [
+   "mhf",
+   "mood"
+  ]
+ ],
+ "Branch coverage": [
+  [
+   "branch coverage",
+   null
+  ],
+  [
+   "decision coverage",
+   null
+  ]
+ ],
+ "Condition coverage": [
+  [
+   "condition coverage",
+   null
+  ]
+ ],
+ "Coupling Factor": [
+  [
+   "coupling factor",
+   null
+  ]
+ ],
+ "Information flow complexity": [
+  [
+   "information flow complexity",
+   null
+  ]
+ ],
+ "code coverage": [
+  [
+   "code coverage",
+   null
+  ],
+  [
+   "test coverage",
+   null
+  ]
+ ],
+ "MK II FPA": [
+  [
+   "mk ii fpa",
+   null
+  ],
+  [
+   "mark ii function point analysis",
+   null
+  ]
+ ],
+ "Failure intensity": [
+  [
+   "failure intensity",
+   null
+  ]
+ ]
+}

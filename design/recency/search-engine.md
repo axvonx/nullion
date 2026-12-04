@@ -11,7 +11,7 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (7)
 
 - **Ask Jeeves** (Null pointer exception today) — hn "ask.com": 16 in the two years to 2024-12, 46 since (42 of them in the last 12 months) (a new name for a known thing: "ask jeeves" had 92 before and 75 since)
-- **Baidu** (Null pointer exception today) — hn "baidu.com": 20 in the two years to 2024-12, 49 since (24 of them in the last 12 months) (a new name for a known thing: "baidu" had 399 before and 407 since)
+- **Baidu** (Null pointer exception today) — hn "baidu.com": 20 in the two years to 2024-12, 49 since (24 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Google** (Off-by-one today) — wiki Google_Search: 146,707 readers a month in 2024-11, 406,659 now (Hacker News does not agree)
 - **Marginalia** (Heisenbug today) — wiki Marginalia_(search_engine): no recorded readers in 2024-11 under this or a former title, 1,317 a month now (Hacker News does not agree)
 - **Presearch** (Heisenbug today) — wiki Presearch_(search_engine): no recorded readers in 2024-11 under this or a former title, 1,417 a month now (Hacker News does not agree)

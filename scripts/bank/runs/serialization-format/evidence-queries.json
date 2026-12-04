@@ -1,0 +1,738 @@
+{
+ "Netstrings": [
+  [
+   "netstrings",
+   null
+  ],
+  [
+   "netstring",
+   null
+  ]
+ ],
+ "WDDX": [
+  [
+   "wddx",
+   null
+  ]
+ ],
+ "Java properties": [
+  [
+   "java properties",
+   null
+  ],
+  [
+   "properties file",
+   "java"
+  ],
+  [
+   ".properties",
+   "java"
+  ]
+ ],
+ "JER": [
+  [
+   "jer",
+   "asn.1"
+  ],
+  [
+   "json encoding rules",
+   null
+  ],
+  [
+   "asn.1 jer",
+   null
+  ]
+ ],
+ "Avro": [
+  [
+   "avro",
+   null
+  ],
+  [
+   "apache avro",
+   null
+  ]
+ ],
+ "Thrift": [
+  [
+   "thrift",
+   "serialization"
+  ],
+  [
+   "apache thrift",
+   null
+  ]
+ ],
+ "Fast Infoset": [
+  [
+   "fast infoset",
+   null
+  ],
+  [
+   "fastinfoset",
+   null
+  ]
+ ],
+ "UBJSON": [
+  [
+   "ubjson",
+   null
+  ],
+  [
+   "universal binary json",
+   null
+  ]
+ ],
+ "EDN": [
+  [
+   "edn",
+   "clojure"
+  ],
+  [
+   "extensible data notation",
+   null
+  ],
+  [
+   "edn",
+   "format"
+  ]
+ ],
+ "IDoc": [
+  [
+   "idoc",
+   null
+  ],
+  [
+   "idocs",
+   "sap"
+  ]
+ ],
+ "JSON Lines": [
+  [
+   "jsonl",
+   null
+  ],
+  [
+   "ndjson",
+   null
+  ],
+  [
+   "json lines",
+   null
+  ],
+  [
+   "newline-delimited json",
+   null
+  ]
+ ],
+ "CBOR": [
+  [
+   "cbor",
+   null
+  ],
+  [
+   "concise binary object representation",
+   null
+  ]
+ ],
+ "SDXF": [
+  [
+   "sdxf",
+   null
+  ],
+  [
+   "structured data exchange formats",
+   null
+  ]
+ ],
+ "Bencode": [
+  [
+   "bencode",
+   null
+  ],
+  [
+   "bencoding",
+   null
+  ],
+  [
+   "bencoded",
+   null
+  ]
+ ],
+ "HDT": [
+  [
+   "hdt",
+   "rdf"
+  ],
+  [
+   "hdt",
+   "triples"
+  ],
+  [
+   "header dictionary triples",
+   null
+  ]
+ ],
+ "PHP serialize": [
+  [
+   "php serialize",
+   null
+  ],
+  [
+   "php serialization",
+   null
+  ],
+  [
+   "serialize",
+   "unserialize"
+  ]
+ ],
+ "Gob": [
+  [
+   "encoding/gob",
+   null
+  ],
+  [
+   "gob",
+   "golang"
+  ],
+  [
+   "gob",
+   "encoding"
+  ]
+ ],
+ "Delimiter-separated values": [
+  [
+   "delimiter-separated values",
+   null
+  ],
+  [
+   "dsv",
+   "delimiter"
+  ]
+ ],
+ "JsonML": [
+  [
+   "jsonml",
+   null
+  ]
+ ],
+ "FlatBuffers": [
+  [
+   "flatbuffers",
+   null
+  ],
+  [
+   "flatbuffer",
+   null
+  ]
+ ],
+ "DER": [
+  [
+   "der",
+   "asn.1"
+  ],
+  [
+   "distinguished encoding rules",
+   null
+  ],
+  [
+   "asn.1 der",
+   null
+  ],
+  [
+   "der",
+   "certificate"
+  ]
+ ],
+ "PER": [
+  [
+   "asn.1 per",
+   null
+  ],
+  [
+   "per",
+   "asn.1"
+  ],
+  [
+   "packed encoding rules",
+   null
+  ]
+ ],
+ "Protocol Buffers": [
+  [
+   "protobuf",
+   null
+  ],
+  [
+   "protocol buffers",
+   null
+  ],
+  [
+   "protocol buffer",
+   null
+  ]
+ ],
+ "Recutils": [
+  [
+   "recutils",
+   null
+  ],
+  [
+   "recfile",
+   null
+  ],
+  [
+   "gnu recutils",
+   null
+  ]
+ ],
+ "XER": [
+  [
+   "xer",
+   "asn.1"
+  ],
+  [
+   "xml encoding rules",
+   null
+  ],
+  [
+   "asn.1 xer",
+   null
+  ]
+ ],
+ "BSON": [
+  [
+   "bson",
+   null
+  ],
+  [
+   "binary json",
+   null
+  ]
+ ],
+ "XDR": [
+  [
+   "xdr",
+   "rpc"
+  ],
+  [
+   "external data representation",
+   null
+  ],
+  [
+   "xdr",
+   "serialization"
+  ]
+ ],
+ "JSON-LD": [
+  [
+   "json-ld",
+   null
+  ],
+  [
+   "jsonld",
+   null
+  ]
+ ],
+ "Common Data Representation": [
+  [
+   "common data representation",
+   null
+  ],
+  [
+   "cdr",
+   "corba"
+  ],
+  [
+   "cdr",
+   "omg"
+  ]
+ ],
+ "OER": [
+  [
+   "oer",
+   "asn.1"
+  ],
+  [
+   "octet encoding rules",
+   null
+  ],
+  [
+   "asn.1 oer",
+   null
+  ]
+ ],
+ "CSV": [
+  [
+   "csv",
+   "serialization"
+  ],
+  [
+   "comma-separated values",
+   null
+  ],
+  [
+   "comma separated values",
+   null
+  ]
+ ],
+ "Hessian": [
+  [
+   "hessian",
+   "serialization"
+  ],
+  [
+   "hessian",
+   "protocol"
+  ],
+  [
+   "hessian",
+   "rpc"
+  ]
+ ],
+ "Java serialization": [
+  [
+   "java serialization",
+   null
+  ],
+  [
+   "java object serialization",
+   null
+  ],
+  [
+   "java serialisation",
+   null
+  ]
+ ],
+ "INI": [
+  [
+   "ini",
+   "file"
+  ],
+  [
+   "ini",
+   "config"
+  ],
+  [
+   "ini file",
+   null
+  ]
+ ],
+ "TOML": [
+  [
+   "toml",
+   null
+  ],
+  [
+   "tom's obvious minimal language",
+   null
+  ]
+ ],
+ "SGML": [
+  [
+   "sgml",
+   null
+  ],
+  [
+   "standard generalized markup language",
+   null
+  ]
+ ],
+ "Efficient XML Interchange": [
+  [
+   "efficient xml interchange",
+   null
+  ],
+  [
+   "exi",
+   "xml"
+  ],
+  [
+   "exi",
+   "efficient"
+  ]
+ ],
+ "XML": [
+  [
+   "xml",
+   "serialization"
+  ],
+  [
+   "extensible markup language",
+   null
+  ]
+ ],
+ "Cap'n Proto": [
+  [
+   "cap'n proto",
+   null
+  ],
+  [
+   "capnp",
+   null
+  ],
+  [
+   "capn proto",
+   null
+  ]
+ ],
+ "OpenDDL": [
+  [
+   "openddl",
+   null
+  ],
+  [
+   "open data description language",
+   null
+  ]
+ ],
+ "Action Message Format": [
+  [
+   "action message format",
+   null
+  ],
+  [
+   "amf",
+   "flash"
+  ],
+  [
+   "amf3",
+   null
+  ],
+  [
+   "amf0",
+   null
+  ]
+ ],
+ "TSV": [
+  [
+   "tsv",
+   "serialization"
+  ],
+  [
+   "tab-separated values",
+   null
+  ],
+  [
+   "tab separated values",
+   null
+  ]
+ ],
+ "JSON": [
+  [
+   "json",
+   null
+  ],
+  [
+   "javascript object notation",
+   null
+  ]
+ ],
+ "BER": [
+  [
+   "ber",
+   "asn.1"
+  ],
+  [
+   "basic encoding rules",
+   null
+  ],
+  [
+   "asn.1 ber",
+   null
+  ]
+ ],
+ "Apache Arrow": [
+  [
+   "apache arrow",
+   null
+  ],
+  [
+   "arrow",
+   "columnar"
+  ],
+  [
+   "arrow",
+   "ipc"
+  ]
+ ],
+ "Smile": [
+  [
+   "smile",
+   "jackson"
+  ],
+  [
+   "smile",
+   "binary"
+  ],
+  [
+   "smile format",
+   "json"
+  ]
+ ],
+ "GeoJSON": [
+  [
+   "geojson",
+   null
+  ]
+ ],
+ "Pickle": [
+  [
+   "pickle",
+   "python"
+  ],
+  [
+   "pickle",
+   "serialization"
+  ],
+  [
+   "python pickle",
+   null
+  ]
+ ],
+ "MessagePack": [
+  [
+   "messagepack",
+   null
+  ],
+  [
+   "msgpack",
+   null
+  ]
+ ],
+ "JData": [
+  [
+   "jdata",
+   "json"
+  ],
+  [
+   "jdata",
+   "specification"
+  ],
+  [
+   "jdata",
+   "neuroimaging"
+  ]
+ ],
+ "GSER": [
+  [
+   "gser",
+   null
+  ],
+  [
+   "generic string encoding rules",
+   null
+  ]
+ ],
+ "YAML": [
+  [
+   "yaml",
+   null
+  ],
+  [
+   "yaml ain't markup language",
+   null
+  ],
+  [
+   "yml",
+   "serialization"
+  ]
+ ],
+ "Data Interchange Format": [
+  [
+   "data interchange format",
+   "dif"
+  ],
+  [
+   "dif",
+   "spreadsheet"
+  ],
+  [
+   "dif",
+   "visicalc"
+  ]
+ ],
+ "Plist": [
+  [
+   "plist",
+   null
+  ],
+  [
+   "property list",
+   null
+  ],
+  [
+   "apple property list",
+   null
+  ]
+ ],
+ "Turtle": [
+  [
+   "turtle",
+   "rdf"
+  ],
+  [
+   "turtle",
+   "ontology"
+  ],
+  [
+   "turtle",
+   "triples"
+  ]
+ ],
+ "OGDL": [
+  [
+   "ogdl",
+   null
+  ]
+ ],
+ "OPC UA Binary": [
+  [
+   "opc ua binary",
+   null
+  ],
+  [
+   "uabinary",
+   null
+  ],
+  [
+   "opc-ua binary",
+   null
+  ]
+ ],
+ "Parquet": [
+  [
+   "parquet",
+   "serialization"
+  ],
+  [
+   "apache parquet",
+   null
+  ]
+ ],
+ "D-Bus": [
+  [
+   "d-bus",
+   null
+  ],
+  [
+   "dbus",
+   null
+  ]
+ ],
+ "ASN.1": [
+  [
+   "asn.1",
+   null
+  ],
+  [
+   "asn1",
+   null
+  ],
+  [
+   "abstract syntax notation one",
+   null
+  ]
+ ]
+}

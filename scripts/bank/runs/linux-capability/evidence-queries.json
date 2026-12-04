@@ -1,0 +1,194 @@
+{
+ "CAP_NET_RAW": [],
+ "CAP_IPC_OWNER": [
+  [
+   "cap_ipc_owner",
+   null
+  ]
+ ],
+ "CAP_BLOCK_SUSPEND": [],
+ "CAP_SYS_BOOT": [
+  [
+   "cap_sys_boot",
+   null
+  ]
+ ],
+ "CAP_NET_BROADCAST": [],
+ "CAP_SETUID": [
+  [
+   "cap_setuid",
+   null
+  ]
+ ],
+ "CAP_KILL": [],
+ "CAP_SYS_NICE": [
+  [
+   "cap_sys_nice",
+   null
+  ]
+ ],
+ "CAP_SYS_CHROOT": [
+  [
+   "cap_sys_chroot",
+   null
+  ]
+ ],
+ "CAP_CHECKPOINT_RESTORE": [
+  [
+   "cap_checkpoint_restore",
+   null
+  ],
+  [
+   "checkpoint_restore",
+   "capability"
+  ]
+ ],
+ "CAP_SYS_TIME": [
+  [
+   "cap_sys_time",
+   null
+  ]
+ ],
+ "CAP_FOWNER": [
+  [
+   "cap_fowner",
+   null
+  ]
+ ],
+ "CAP_IPC_LOCK": [
+  [
+   "cap_ipc_lock",
+   null
+  ]
+ ],
+ "CAP_SETFCAP": [
+  [
+   "cap_setfcap",
+   null
+  ]
+ ],
+ "CAP_DAC_OVERRIDE": [
+  [
+   "cap_dac_override",
+   null
+  ],
+  [
+   "dac_override",
+   "capability"
+  ]
+ ],
+ "CAP_BPF": [
+  [
+   "cap_bpf",
+   null
+  ]
+ ],
+ "CAP_SYSLOG": [
+  [
+   "cap_syslog",
+   null
+  ]
+ ],
+ "CAP_NET_ADMIN": [],
+ "CAP_DAC_READ_SEARCH": [
+  [
+   "cap_dac_read_search",
+   null
+  ],
+  [
+   "dac_read_search",
+   "capability"
+  ]
+ ],
+ "CAP_SETPCAP": [
+  [
+   "cap_setpcap",
+   null
+  ]
+ ],
+ "CAP_SYS_ADMIN": [
+  [
+   "cap_sys_admin",
+   null
+  ]
+ ],
+ "CAP_WAKE_ALARM": [],
+ "CAP_AUDIT_WRITE": [],
+ "CAP_FSETID": [
+  [
+   "cap_fsetid",
+   null
+  ]
+ ],
+ "CAP_SYS_PACCT": [
+  [
+   "cap_sys_pacct",
+   null
+  ]
+ ],
+ "CAP_PERFMON": [
+  [
+   "cap_perfmon",
+   null
+  ]
+ ],
+ "CAP_LEASE": [],
+ "CAP_CHOWN": [
+  [
+   "cap_chown",
+   null
+  ]
+ ],
+ "CAP_NET_BIND_SERVICE": [],
+ "CAP_MAC_ADMIN": [],
+ "CAP_SETGID": [
+  [
+   "cap_setgid",
+   null
+  ]
+ ],
+ "CAP_LINUX_IMMUTABLE": [
+  [
+   "cap_linux_immutable",
+   null
+  ]
+ ],
+ "CAP_SYS_PTRACE": [
+  [
+   "cap_sys_ptrace",
+   null
+  ]
+ ],
+ "CAP_SYS_RAWIO": [
+  [
+   "cap_sys_rawio",
+   null
+  ]
+ ],
+ "CAP_SYS_MODULE": [
+  [
+   "cap_sys_module",
+   null
+  ]
+ ],
+ "CAP_MKNOD": [
+  [
+   "cap_mknod",
+   null
+  ]
+ ],
+ "CAP_SYS_TTY_CONFIG": [
+  [
+   "cap_sys_tty_config",
+   null
+  ]
+ ],
+ "CAP_MAC_OVERRIDE": [],
+ "CAP_AUDIT_CONTROL": [],
+ "CAP_SYS_RESOURCE": [
+  [
+   "cap_sys_resource",
+   null
+  ]
+ ]
+}

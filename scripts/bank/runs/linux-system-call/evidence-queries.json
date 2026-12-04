@@ -1,0 +1,2958 @@
+{
+ "sethostname": [
+  [
+   "sethostname",
+   null
+  ]
+ ],
+ "syslog": [
+  [
+   "syslog",
+   "syscall"
+  ],
+  [
+   "syslog()",
+   "kernel"
+  ]
+ ],
+ "recvfrom": [
+  [
+   "recvfrom",
+   null
+  ]
+ ],
+ "fsync": [
+  [
+   "fsync",
+   null
+  ]
+ ],
+ "gettimeofday": [
+  [
+   "gettimeofday",
+   null
+  ]
+ ],
+ "ptrace": [
+  [
+   "ptrace",
+   null
+  ]
+ ],
+ "getsockopt": [
+  [
+   "getsockopt",
+   null
+  ]
+ ],
+ "recv": [
+  [
+   "recv",
+   "socket"
+  ],
+  [
+   "recv()",
+   "socket"
+  ]
+ ],
+ "accept": [
+  [
+   "accept",
+   "syscall"
+  ]
+ ],
+ "recvmsg": [
+  [
+   "recvmsg",
+   null
+  ]
+ ],
+ "read": [
+  [
+   "read",
+   "syscall"
+  ]
+ ],
+ "flock": [
+  [
+   "flock",
+   "syscall"
+  ]
+ ],
+ "clone": [
+  [
+   "clone",
+   "syscall"
+  ]
+ ],
+ "pipe": [
+  [
+   "pipe",
+   "syscall"
+  ]
+ ],
+ "epoll_ctl": [
+  [
+   "epoll_ctl",
+   null
+  ]
+ ],
+ "ioctl": [
+  [
+   "ioctl",
+   null
+  ]
+ ],
+ "getcwd": [
+  [
+   "getcwd",
+   null
+  ]
+ ],
+ "io_pgetevents": [
+  [
+   "io_pgetevents",
+   null
+  ]
+ ],
+ "landlock_add_rule": [],
+ "fchmod": [
+  [
+   "fchmod",
+   null
+  ]
+ ],
+ "umask": [
+  [
+   "umask",
+   null
+  ]
+ ],
+ "nanosleep": [
+  [
+   "nanosleep",
+   null
+  ]
+ ],
+ "gethostname": [
+  [
+   "gethostname",
+   null
+  ]
+ ],
+ "seteuid": [
+  [
+   "seteuid",
+   null
+  ]
+ ],
+ "getpid": [
+  [
+   "getpid",
+   null
+  ]
+ ],
+ "msgrcv": [
+  [
+   "msgrcv",
+   null
+  ]
+ ],
+ "send": [
+  [
+   "send",
+   "syscall"
+  ]
+ ],
+ "readlink": [
+  [
+   "readlink",
+   null
+  ]
+ ],
+ "pread": [
+  [
+   "pread",
+   null
+  ],
+  [
+   "pread64",
+   null
+  ]
+ ],
+ "uname": [
+  [
+   "uname",
+   null
+  ]
+ ],
+ "listen": [
+  [
+   "listen",
+   "syscall"
+  ]
+ ],
+ "setpriority": [
+  [
+   "setpriority",
+   null
+  ]
+ ],
+ "getrandom": [
+  [
+   "getrandom",
+   null
+  ]
+ ],
+ "clock_gettime": [
+  [
+   "clock_gettime",
+   null
+  ]
+ ],
+ "openat": [
+  [
+   "openat",
+   null
+  ]
+ ],
+ "setsockopt": [
+  [
+   "setsockopt",
+   null
+  ]
+ ],
+ "chroot": [
+  [
+   "chroot",
+   null
+  ]
+ ],
+ "umount": [
+  [
+   "umount",
+   null
+  ]
+ ],
+ "dup": [
+  [
+   "dup",
+   "syscall"
+  ]
+ ],
+ "rmdir": [
+  [
+   "rmdir",
+   null
+  ]
+ ],
+ "open": [
+  [
+   "open",
+   "syscall"
+  ]
+ ],
+ "sendfile": [
+  [
+   "sendfile",
+   null
+  ]
+ ],
+ "unlink": [
+  [
+   "unlink",
+   "syscall"
+  ]
+ ],
+ "epoll_wait": [
+  [
+   "epoll_wait",
+   null
+  ],
+  [
+   "epoll",
+   null
+  ]
+ ],
+ "fallocate": [
+  [
+   "fallocate",
+   null
+  ]
+ ],
+ "kill": [
+  [
+   "kill",
+   "syscall"
+  ]
+ ],
+ "seccomp": [
+  [
+   "seccomp",
+   null
+  ]
+ ],
+ "sendto": [
+  [
+   "sendto",
+   null
+  ]
+ ],
+ "write": [
+  [
+   "write",
+   "syscall"
+  ]
+ ],
+ "munmap": [
+  [
+   "munmap",
+   null
+  ]
+ ],
+ "chdir": [
+  [
+   "chdir",
+   null
+  ]
+ ],
+ "fork": [
+  [
+   "fork",
+   "syscall"
+  ]
+ ],
+ "mprotect": [
+  [
+   "mprotect",
+   null
+  ]
+ ],
+ "alarm": [
+  [
+   "alarm",
+   "syscall"
+  ],
+  [
+   "alarm",
+   "sigalrm"
+  ]
+ ],
+ "time": [
+  [
+   "time",
+   "syscall"
+  ]
+ ],
+ "chmod": [
+  [
+   "chmod",
+   "syscall"
+  ],
+  [
+   "chmod",
+   null
+  ]
+ ],
+ "getuid": [
+  [
+   "getuid",
+   null
+  ]
+ ],
+ "truncate": [
+  [
+   "truncate",
+   "syscall"
+  ]
+ ],
+ "mount": [
+  [
+   "mount",
+   "syscall"
+  ]
+ ],
+ "getdtablesize": [
+  [
+   "getdtablesize",
+   null
+  ]
+ ],
+ "vfork": [
+  [
+   "vfork",
+   null
+  ]
+ ],
+ "sysinfo": [
+  [
+   "sysinfo",
+   null
+  ]
+ ],
+ "select": [
+  [
+   "select",
+   "syscall"
+  ]
+ ],
+ "lseek": [
+  [
+   "lseek",
+   null
+  ]
+ ],
+ "mmap": [
+  [
+   "mmap",
+   null
+  ]
+ ],
+ "socket": [
+  [
+   "socket",
+   "syscall"
+  ]
+ ],
+ "nice": [
+  [
+   "nice",
+   "syscall"
+  ]
+ ],
+ "signal": [
+  [
+   "signal",
+   "syscall"
+  ]
+ ],
+ "bpf": [
+  [
+   "bpf",
+   "syscall"
+  ]
+ ],
+ "rename": [
+  [
+   "rename",
+   "syscall"
+  ]
+ ],
+ "_exit": [],
+ "waitpid": [
+  [
+   "waitpid",
+   null
+  ],
+  [
+   "wait4",
+   null
+  ],
+  [
+   "wait",
+   "syscall"
+  ]
+ ],
+ "tee": [
+  [
+   "tee",
+   "syscall"
+  ]
+ ],
+ "fcntl": [
+  [
+   "fcntl",
+   null
+  ]
+ ],
+ "_sysctl": [
+  [
+   "_sysctl",
+   null
+  ],
+  [
+   "sysctl",
+   "syscall"
+  ]
+ ],
+ "setgid": [
+  [
+   "setgid",
+   null
+  ]
+ ],
+ "creat": [
+  [
+   "creat",
+   "syscall"
+  ]
+ ],
+ "getegid": [
+  [
+   "getegid",
+   null
+  ]
+ ],
+ "rseq": [
+  [
+   "rseq",
+   null
+  ]
+ ],
+ "link": [
+  [
+   "link",
+   "syscall"
+  ]
+ ],
+ "execve": [
+  [
+   "execve",
+   null
+  ],
+  [
+   "exec",
+   "syscall"
+  ]
+ ],
+ "dup2": [
+  [
+   "dup2",
+   null
+  ]
+ ],
+ "sched_yield": [
+  [
+   "sched_yield",
+   null
+  ]
+ ],
+ "io_uring_enter": [
+  [
+   "io_uring_enter",
+   null
+  ]
+ ],
+ "poll": [
+  [
+   "poll",
+   "syscall"
+  ]
+ ],
+ "chown": [
+  [
+   "chown",
+   "syscall"
+  ],
+  [
+   "chown",
+   null
+  ]
+ ],
+ "connect": [
+  [
+   "connect",
+   "syscall"
+  ]
+ ],
+ "lstat": [
+  [
+   "lstat",
+   null
+  ]
+ ],
+ "access": [
+  [
+   "access",
+   "syscall"
+  ]
+ ],
+ "socketpair": [
+  [
+   "socketpair",
+   null
+  ]
+ ],
+ "getppid": [
+  [
+   "getppid",
+   null
+  ]
+ ],
+ "sigaction": [
+  [
+   "sigaction",
+   null
+  ],
+  [
+   "rt_sigaction",
+   null
+  ]
+ ],
+ "setuid": [
+  [
+   "setuid",
+   null
+  ]
+ ],
+ "settimeofday": [
+  [
+   "settimeofday",
+   null
+  ]
+ ],
+ "setitimer": [
+  [
+   "setitimer",
+   null
+  ]
+ ],
+ "bind": [
+  [
+   "bind",
+   "syscall"
+  ]
+ ],
+ "io_uring_register": [
+  [
+   "io_uring_register",
+   null
+  ]
+ ],
+ "stat": [
+  [
+   "stat",
+   "syscall"
+  ],
+  [
+   "stat()",
+   "syscall"
+  ]
+ ],
+ "epoll_create": [
+  [
+   "epoll_create",
+   null
+  ]
+ ],
+ "io_uring_setup": [
+  [
+   "io_uring_setup",
+   null
+  ]
+ ],
+ "reboot": [
+  [
+   "reboot",
+   "syscall"
+  ]
+ ],
+ "sendmsg": [
+  [
+   "sendmsg",
+   null
+  ]
+ ],
+ "stty": [
+  [
+   "stty",
+   "syscall"
+  ]
+ ],
+ "sync": [
+  [
+   "sync",
+   "syscall"
+  ]
+ ],
+ "setsid": [
+  [
+   "setsid",
+   null
+  ]
+ ],
+ "fsconfig": [
+  [
+   "fsconfig",
+   null
+  ]
+ ],
+ "mknod": [
+  [
+   "mknod",
+   null
+  ]
+ ],
+ "close": [
+  [
+   "close",
+   "syscall"
+  ]
+ ],
+ "sigprocmask": [
+  [
+   "sigprocmask",
+   null
+  ],
+  [
+   "rt_sigprocmask",
+   null
+  ]
+ ],
+ "getrusage": [
+  [
+   "getrusage",
+   null
+  ]
+ ],
+ "unshare": [
+  [
+   "unshare",
+   null
+  ]
+ ],
+ "getgid": [
+  [
+   "getgid",
+   null
+  ]
+ ],
+ "readdir": [
+  [
+   "readdir",
+   null
+  ]
+ ],
+ "fstat": [
+  [
+   "fstat",
+   null
+  ]
+ ],
+ "mkdir": [
+  [
+   "mkdir",
+   "syscall"
+  ],
+  [
+   "mkdir",
+   null
+  ]
+ ],
+ "pwrite": [
+  [
+   "pwrite",
+   null
+  ],
+  [
+   "pwrite64",
+   null
+  ]
+ ],
+ "geteuid": [
+  [
+   "geteuid",
+   null
+  ]
+ ],
+ "setrlimit": [
+  [
+   "setrlimit",
+   null
+  ]
+ ],
+ "symlink": [
+  [
+   "symlink",
+   "syscall"
+  ],
+  [
+   "symlink",
+   null
+  ]
+ ],
+ "sysfs": [
+  [
+   "sysfs",
+   "syscall"
+  ]
+ ],
+ "pciconfig_write": [
+  [
+   "pciconfig_write",
+   null
+  ]
+ ],
+ "getgid32": [
+  [
+   "getgid32",
+   null
+  ]
+ ],
+ "landlock_restrict_self": [],
+ "get_robust_list": [],
+ "get_thread_area": [],
+ "fadvise64_64": [
+  [
+   "fadvise64_64",
+   null
+  ]
+ ],
+ "s390_pci_mmio_write": [
+  [
+   "s390_pci_mmio_write",
+   null
+  ]
+ ],
+ "membarrier": [
+  [
+   "membarrier",
+   null
+  ]
+ ],
+ "landlock_create_ruleset": [
+  [
+   "landlock_create_ruleset",
+   null
+  ]
+ ],
+ "oldlstat": [
+  [
+   "oldlstat",
+   null
+  ]
+ ],
+ "rt_sigpending": [
+  [
+   "rt_sigpending",
+   null
+  ],
+  [
+   "sigpending",
+   null
+  ]
+ ],
+ "setfsgid32": [
+  [
+   "setfsgid32",
+   null
+  ]
+ ],
+ "setuid32": [
+  [
+   "setuid32",
+   null
+  ]
+ ],
+ "getunwind": [
+  [
+   "getunwind",
+   null
+  ]
+ ],
+ "setfsuid32": [
+  [
+   "setfsuid32",
+   null
+  ]
+ ],
+ "spu_run": [
+  [
+   "spu_run",
+   null
+  ]
+ ],
+ "oldolduname": [
+  [
+   "oldolduname",
+   null
+  ]
+ ],
+ "lchown32": [
+  [
+   "lchown32",
+   null
+  ]
+ ],
+ "remap_file_pages": [
+  [
+   "remap_file_pages",
+   null
+  ]
+ ],
+ "ftruncate64": [
+  [
+   "ftruncate64",
+   null
+  ]
+ ],
+ "chown32": [
+  [
+   "chown32",
+   null
+  ]
+ ],
+ "getegid32": [
+  [
+   "getegid32",
+   null
+  ]
+ ],
+ "fstatfs64": [
+  [
+   "fstatfs64",
+   null
+  ]
+ ],
+ "geteuid32": [
+  [
+   "geteuid32",
+   null
+  ]
+ ],
+ "perfmonctl": [
+  [
+   "perfmonctl",
+   null
+  ]
+ ],
+ "getgroups32": [
+  [
+   "getgroups32",
+   null
+  ]
+ ],
+ "query_module": [],
+ "pkey_mprotect": [
+  [
+   "pkey_mprotect",
+   null
+  ]
+ ],
+ "putpmsg": [
+  [
+   "putpmsg",
+   null
+  ]
+ ],
+ "pciconfig_iobase": [
+  [
+   "pciconfig_iobase",
+   null
+  ]
+ ],
+ "mlock2": [
+  [
+   "mlock2",
+   null
+  ]
+ ],
+ "fcntl64": [
+  [
+   "fcntl64",
+   null
+  ]
+ ],
+ "rt_sigtimedwait": [
+  [
+   "rt_sigtimedwait",
+   null
+  ],
+  [
+   "sigtimedwait",
+   null
+  ]
+ ],
+ "bdflush": [
+  [
+   "bdflush",
+   null
+  ]
+ ],
+ "tuxcall": [
+  [
+   "tuxcall",
+   null
+  ]
+ ],
+ "vm86": [
+  [
+   "vm86",
+   "linux"
+  ]
+ ],
+ "pkey_alloc": [
+  [
+   "pkey_alloc",
+   null
+  ]
+ ],
+ "alloc_hugepages": [
+  [
+   "alloc_hugepages",
+   null
+  ]
+ ],
+ "uselib": [
+  [
+   "uselib",
+   null
+  ]
+ ],
+ "listmount": [
+  [
+   "listmount",
+   null
+  ]
+ ],
+ "mount_setattr": [
+  [
+   "mount_setattr",
+   null
+  ]
+ ],
+ "oldfstat": [
+  [
+   "oldfstat",
+   null
+  ]
+ ],
+ "madvise1": [
+  [
+   "madvise1",
+   null
+  ],
+  [
+   "madvise",
+   null
+  ]
+ ],
+ "vserver": [
+  [
+   "vserver",
+   "syscall"
+  ],
+  [
+   "vserver",
+   "linux"
+  ]
+ ],
+ "setresuid32": [
+  [
+   "setresuid32",
+   null
+  ]
+ ],
+ "s390_guarded_storage": [
+  [
+   "s390_guarded_storage",
+   null
+  ]
+ ],
+ "phys": [],
+ "set_thread_area": [],
+ "getmsg": [
+  [
+   "getmsg",
+   "streams"
+  ]
+ ],
+ "rt_tgsigqueueinfo": [
+  [
+   "rt_tgsigqueueinfo",
+   null
+  ]
+ ],
+ "oldstat": [
+  [
+   "oldstat",
+   null
+  ]
+ ],
+ "fchown32": [
+  [
+   "fchown32",
+   null
+  ]
+ ],
+ "free_hugepages": [
+  [
+   "free_hugepages",
+   null
+  ]
+ ],
+ "mpx": [],
+ "statmount": [
+  [
+   "statmount",
+   null
+  ]
+ ],
+ "vm86old": [
+  [
+   "vm86old",
+   null
+  ]
+ ],
+ "break": [],
+ "rt_sigqueueinfo": [
+  [
+   "rt_sigqueueinfo",
+   null
+  ]
+ ],
+ "lookup_dcookie": [
+  [
+   "lookup_dcookie",
+   null
+  ]
+ ],
+ "ssetmask": [
+  [
+   "ssetmask",
+   null
+  ]
+ ],
+ "statfs64": [
+  [
+   "statfs64",
+   null
+  ]
+ ],
+ "breakpoint": [],
+ "clone2": [
+  [
+   "clone2",
+   "ia64"
+  ],
+  [
+   "clone2",
+   "linux"
+  ]
+ ],
+ "nfsservctl": [
+  [
+   "nfsservctl",
+   null
+  ]
+ ],
+ "open_by_handle_at": [],
+ "socketcall": [
+  [
+   "socketcall",
+   null
+  ]
+ ],
+ "s390_pci_mmio_read": [
+  [
+   "s390_pci_mmio_read",
+   null
+  ]
+ ],
+ "s390_runtime_instr": [
+  [
+   "s390_runtime_instr",
+   null
+  ]
+ ],
+ "set_robust_list": [],
+ "putmsg": [
+  [
+   "putmsg",
+   "streams"
+  ]
+ ],
+ "setresgid32": [
+  [
+   "setresgid32",
+   null
+  ]
+ ],
+ "fdetach": [
+  [
+   "fdetach",
+   null
+  ]
+ ],
+ "spu_create": [
+  [
+   "spu_create",
+   null
+  ]
+ ],
+ "lstat64": [
+  [
+   "lstat64",
+   null
+  ]
+ ],
+ "futimesat": [
+  [
+   "futimesat",
+   null
+  ]
+ ],
+ "create_module": [],
+ "fstat64": [
+  [
+   "fstat64",
+   null
+  ]
+ ],
+ "setreuid32": [
+  [
+   "setreuid32",
+   null
+  ]
+ ],
+ "futex_time64": [
+  [
+   "futex_time64",
+   null
+  ]
+ ],
+ "arm_sync_file_range": [],
+ "getresuid32": [
+  [
+   "getresuid32",
+   null
+  ]
+ ],
+ "truncate64": [
+  [
+   "truncate64",
+   null
+  ]
+ ],
+ "ustat": [
+  [
+   "ustat",
+   "syscall"
+  ]
+ ],
+ "gtty": [
+  [
+   "gtty",
+   "stty"
+  ]
+ ],
+ "arm_fadvise64_64": [
+  [
+   "arm_fadvise64_64",
+   null
+  ],
+  [
+   "arm_fadvise",
+   null
+  ]
+ ],
+ "setgid32": [
+  [
+   "setgid32",
+   null
+  ]
+ ],
+ "open_tree": [],
+ "setgroups32": [
+  [
+   "setgroups32",
+   null
+  ]
+ ],
+ "process_madvise": [
+  [
+   "process_madvise",
+   null
+  ]
+ ],
+ "pidfd_getfd": [
+  [
+   "pidfd_getfd",
+   null
+  ]
+ ],
+ "restart_syscall": [
+  [
+   "restart_syscall",
+   null
+  ]
+ ],
+ "sendfile64": [
+  [
+   "sendfile64",
+   null
+  ]
+ ],
+ "name_to_handle_at": [],
+ "fattach": [
+  [
+   "fattach",
+   null
+  ]
+ ],
+ "get_kernel_syms": [
+  [
+   "get_kernel_syms",
+   null
+  ]
+ ],
+ "epoll_pwait2": [
+  [
+   "epoll_pwait2",
+   null
+  ]
+ ],
+ "sgetmask": [
+  [
+   "sgetmask",
+   null
+  ]
+ ],
+ "move_mount": [],
+ "s390_sthyi": [
+  [
+   "s390_sthyi",
+   null
+  ]
+ ],
+ "ftruncate": [
+  [
+   "ftruncate",
+   null
+  ]
+ ],
+ "stat64": [
+  [
+   "stat64",
+   null
+  ]
+ ],
+ "cacheflush": [
+  [
+   "cacheflush",
+   null
+  ]
+ ],
+ "kcmp": [
+  [
+   "kcmp",
+   null
+  ]
+ ],
+ "setregid32": [
+  [
+   "setregid32",
+   null
+  ]
+ ],
+ "rt_sigsuspend": [
+  [
+   "rt_sigsuspend",
+   null
+  ],
+  [
+   "sigsuspend",
+   null
+  ]
+ ],
+ "futex_waitv": [
+  [
+   "futex_waitv",
+   null
+  ]
+ ],
+ "modify_ldt": [
+  [
+   "modify_ldt",
+   null
+  ]
+ ],
+ "faccessat2": [
+  [
+   "faccessat2",
+   null
+  ]
+ ],
+ "memfd_secret": [
+  [
+   "memfd_secret",
+   null
+  ]
+ ],
+ "getuid32": [
+  [
+   "getuid32",
+   null
+  ]
+ ],
+ "pciconfig_read": [
+  [
+   "pciconfig_read",
+   null
+  ]
+ ],
+ "getpmsg": [
+  [
+   "getpmsg",
+   null
+  ]
+ ],
+ "userfaultfd": [
+  [
+   "userfaultfd",
+   null
+  ]
+ ],
+ "olduname": [
+  [
+   "olduname",
+   null
+  ]
+ ],
+ "getresgid32": [
+  [
+   "getresgid32",
+   null
+  ]
+ ],
+ "afs_syscall": [
+  [
+   "afs_syscall",
+   null
+  ]
+ ],
+ "prof": [],
+ "fstatat64": [
+  [
+   "fstatat64",
+   null
+  ]
+ ],
+ "pkey_free": [
+  [
+   "pkey_free",
+   null
+  ]
+ ],
+ "security": [],
+ "getsid": [
+  [
+   "getsid",
+   null
+  ]
+ ],
+ "sched_setscheduler": [
+  [
+   "sched_setscheduler",
+   null
+  ]
+ ],
+ "getpgrp": [
+  [
+   "getpgrp",
+   null
+  ]
+ ],
+ "timer_gettime": [
+  [
+   "timer_gettime",
+   null
+  ]
+ ],
+ "fanotify_mark": [
+  [
+   "fanotify_mark",
+   null
+  ]
+ ],
+ "munlock": [
+  [
+   "munlock",
+   null
+  ]
+ ],
+ "shmget": [
+  [
+   "shmget",
+   null
+  ]
+ ],
+ "sched_getaffinity": [
+  [
+   "sched_getaffinity",
+   null
+  ]
+ ],
+ "fchmodat": [
+  [
+   "fchmodat",
+   null
+  ]
+ ],
+ "inotify_add_watch": [
+  [
+   "inotify_add_watch",
+   null
+  ]
+ ],
+ "inotify_rm_watch": [
+  [
+   "inotify_rm_watch",
+   null
+  ]
+ ],
+ "fanotify_init": [
+  [
+   "fanotify_init",
+   null
+  ]
+ ],
+ "lchown": [
+  [
+   "lchown",
+   null
+  ]
+ ],
+ "gettid": [
+  [
+   "gettid",
+   null
+  ]
+ ],
+ "fchdir": [
+  [
+   "fchdir",
+   null
+  ]
+ ],
+ "setregid": [
+  [
+   "setregid",
+   null
+  ]
+ ],
+ "faccessat": [
+  [
+   "faccessat",
+   null
+  ]
+ ],
+ "utime": [
+  [
+   "utime",
+   "file"
+  ],
+  [
+   "utime(2)",
+   null
+  ]
+ ],
+ "capget": [
+  [
+   "capget",
+   null
+  ]
+ ],
+ "symlinkat": [
+  [
+   "symlinkat",
+   null
+  ]
+ ],
+ "personality": [
+  [
+   "personality",
+   "syscall"
+  ]
+ ],
+ "msync": [
+  [
+   "msync",
+   null
+  ]
+ ],
+ "mq_unlink": [
+  [
+   "mq_unlink",
+   null
+  ]
+ ],
+ "epoll_create1": [
+  [
+   "epoll_create1",
+   null
+  ]
+ ],
+ "fdatasync": [
+  [
+   "fdatasync",
+   null
+  ]
+ ],
+ "timer_delete": [],
+ "arch_prctl": [
+  [
+   "arch_prctl",
+   null
+  ]
+ ],
+ "exit_group": [],
+ "semctl": [
+  [
+   "semctl",
+   null
+  ]
+ ],
+ "semop": [
+  [
+   "semop",
+   null
+  ]
+ ],
+ "readlinkat": [
+  [
+   "readlinkat",
+   null
+  ]
+ ],
+ "mkdirat": [
+  [
+   "mkdirat",
+   null
+  ]
+ ],
+ "prctl": [
+  [
+   "prctl",
+   null
+  ]
+ ],
+ "setgroups": [
+  [
+   "setgroups",
+   null
+  ]
+ ],
+ "getrlimit": [
+  [
+   "getrlimit",
+   null
+  ],
+  [
+   "ugetrlimit",
+   null
+  ]
+ ],
+ "pause": [
+  [
+   "pause",
+   "syscall"
+  ]
+ ],
+ "eventfd": [
+  [
+   "eventfd",
+   null
+  ]
+ ],
+ "mremap": [
+  [
+   "mremap",
+   null
+  ]
+ ],
+ "signalfd": [
+  [
+   "signalfd",
+   null
+  ]
+ ],
+ "shutdown": [
+  [
+   "shutdown",
+   "socket"
+  ]
+ ],
+ "utimensat": [
+  [
+   "utimensat",
+   null
+  ]
+ ],
+ "umount2": [
+  [
+   "umount2",
+   null
+  ]
+ ],
+ "sched_getscheduler": [
+  [
+   "sched_getscheduler",
+   null
+  ]
+ ],
+ "semget": [
+  [
+   "semget",
+   null
+  ]
+ ],
+ "accept4": [
+  [
+   "accept4",
+   null
+  ]
+ ],
+ "eventfd2": [
+  [
+   "eventfd2",
+   null
+  ]
+ ],
+ "sched_setparam": [
+  [
+   "sched_setparam",
+   null
+  ]
+ ],
+ "execveat": [
+  [
+   "execveat",
+   null
+  ]
+ ],
+ "delete_module": [],
+ "inotify_init": [
+  [
+   "inotify_init",
+   null
+  ]
+ ],
+ "pipe2": [
+  [
+   "pipe2",
+   null
+  ]
+ ],
+ "getsockname": [
+  [
+   "getsockname",
+   null
+  ]
+ ],
+ "fchownat": [
+  [
+   "fchownat",
+   null
+  ]
+ ],
+ "getpeername": [
+  [
+   "getpeername",
+   null
+  ]
+ ],
+ "timerfd_create": [
+  [
+   "timerfd_create",
+   null
+  ]
+ ],
+ "finit_module": [
+  [
+   "finit_module",
+   null
+  ]
+ ],
+ "shmdt": [
+  [
+   "shmdt",
+   null
+  ]
+ ],
+ "mq_open": [
+  [
+   "mq_open",
+   null
+  ]
+ ],
+ "unlinkat": [
+  [
+   "unlinkat",
+   null
+  ]
+ ],
+ "getgroups": [
+  [
+   "getgroups",
+   null
+  ]
+ ],
+ "mlockall": [
+  [
+   "mlockall",
+   null
+  ]
+ ],
+ "sched_get_priority_min": [
+  [
+   "sched_get_priority_min",
+   null
+  ]
+ ],
+ "fstatfs": [
+  [
+   "fstatfs",
+   null
+  ]
+ ],
+ "setegid": [
+  [
+   "setegid",
+   null
+  ]
+ ],
+ "waitid": [
+  [
+   "waitid",
+   null
+  ]
+ ],
+ "getpgid": [
+  [
+   "getpgid",
+   null
+  ]
+ ],
+ "times": [
+  [
+   "times",
+   "syscall"
+  ]
+ ],
+ "timerfd_settime": [
+  [
+   "timerfd_settime",
+   null
+  ]
+ ],
+ "sched_setaffinity": [
+  [
+   "sched_setaffinity",
+   null
+  ]
+ ],
+ "preadv": [
+  [
+   "preadv",
+   null
+  ]
+ ],
+ "renameat": [
+  [
+   "renameat",
+   null
+  ]
+ ],
+ "pwritev": [
+  [
+   "pwritev",
+   null
+  ]
+ ],
+ "statfs": [
+  [
+   "statfs",
+   null
+  ]
+ ],
+ "splice": [
+  [
+   "splice",
+   "syscall"
+  ]
+ ],
+ "shmat": [
+  [
+   "shmat",
+   null
+  ]
+ ],
+ "setpgid": [
+  [
+   "setpgid",
+   null
+  ]
+ ],
+ "clone3": [
+  [
+   "clone3",
+   null
+  ]
+ ],
+ "setns": [
+  [
+   "setns",
+   null
+  ]
+ ],
+ "capset": [
+  [
+   "capset",
+   null
+  ]
+ ],
+ "clock_adjtime": [
+  [
+   "clock_adjtime",
+   null
+  ]
+ ],
+ "fgetxattr": [
+  [
+   "fgetxattr",
+   null
+  ]
+ ],
+ "utimes": [
+  [
+   "utimes",
+   null
+  ]
+ ],
+ "linkat": [
+  [
+   "linkat",
+   null
+  ]
+ ],
+ "shmctl": [
+  [
+   "shmctl",
+   null
+  ]
+ ],
+ "sched_getparam": [
+  [
+   "sched_getparam",
+   null
+  ]
+ ],
+ "ppoll": [
+  [
+   "ppoll",
+   null
+  ]
+ ],
+ "timer_settime": [
+  [
+   "timer_settime",
+   null
+  ]
+ ],
+ "writev": [
+  [
+   "writev",
+   null
+  ]
+ ],
+ "clock_settime": [
+  [
+   "clock_settime",
+   null
+  ]
+ ],
+ "msgget": [
+  [
+   "msgget",
+   null
+  ]
+ ],
+ "dup3": [
+  [
+   "dup3",
+   null
+  ]
+ ],
+ "fchown": [
+  [
+   "fchown",
+   null
+  ]
+ ],
+ "close_range": [],
+ "readv": [
+  [
+   "readv",
+   null
+  ]
+ ],
+ "msgctl": [
+  [
+   "msgctl",
+   null
+  ]
+ ],
+ "getdents": [
+  [
+   "getdents",
+   null
+  ],
+  [
+   "getdents64",
+   null
+  ]
+ ],
+ "fstatat": [
+  [
+   "newfstatat",
+   null
+  ],
+  [
+   "fstatat",
+   null
+  ]
+ ],
+ "clock_getres": [
+  [
+   "clock_getres",
+   null
+  ]
+ ],
+ "setpgrp": [
+  [
+   "setpgrp",
+   null
+  ]
+ ],
+ "copy_file_range": [],
+ "clock_nanosleep": [
+  [
+   "clock_nanosleep",
+   null
+  ]
+ ],
+ "swapon": [
+  [
+   "swapon",
+   null
+  ]
+ ],
+ "getitimer": [
+  [
+   "getitimer",
+   null
+  ]
+ ],
+ "msgsnd": [
+  [
+   "msgsnd",
+   null
+  ]
+ ],
+ "swapoff": [
+  [
+   "swapoff",
+   null
+  ]
+ ],
+ "timer_create": [],
+ "getpagesize": [
+  [
+   "getpagesize",
+   null
+  ]
+ ],
+ "_newselect": [
+  [
+   "_newselect",
+   null
+  ]
+ ],
+ "add_key": [],
+ "munlockall": [
+  [
+   "munlockall",
+   null
+  ]
+ ],
+ "epoll_pwait": [
+  [
+   "epoll_pwait",
+   null
+  ]
+ ],
+ "getpriority": [
+  [
+   "getpriority",
+   null
+  ]
+ ],
+ "setdomainname": [
+  [
+   "setdomainname",
+   null
+  ]
+ ],
+ "setreuid": [
+  [
+   "setreuid",
+   null
+  ]
+ ],
+ "fadvise64": [
+  [
+   "posix_fadvise",
+   null
+  ],
+  [
+   "fadvise64",
+   null
+  ]
+ ],
+ "pselect6": [
+  [
+   "pselect6",
+   null
+  ],
+  [
+   "pselect",
+   null
+  ]
+ ],
+ "_llseek": [
+  [
+   "_llseek",
+   null
+  ],
+  [
+   "llseek",
+   null
+  ]
+ ],
+ "mlock": [
+  [
+   "mlock",
+   null
+  ]
+ ],
+ "getdomainname": [
+  [
+   "getdomainname",
+   null
+  ]
+ ],
+ "sched_get_priority_max": [
+  [
+   "sched_get_priority_max",
+   null
+  ]
+ ],
+ "adjtimex": [
+  [
+   "adjtimex",
+   null
+  ]
+ ],
+ "clock_settime64": [
+  [
+   "clock_settime64",
+   null
+  ]
+ ],
+ "io_pgetevents_time64": [
+  [
+   "io_pgetevents_time64",
+   null
+  ]
+ ],
+ "fsopen": [
+  [
+   "fsopen",
+   null
+  ]
+ ],
+ "fremovexattr": [
+  [
+   "fremovexattr",
+   null
+  ]
+ ],
+ "timerfd_gettime": [
+  [
+   "timerfd_gettime",
+   null
+  ]
+ ],
+ "debug_setcontext": [
+  [
+   "debug_setcontext",
+   null
+  ],
+  [
+   "sys_debug_setcontext",
+   null
+  ]
+ ],
+ "recvmmsg": [
+  [
+   "recvmmsg",
+   null
+  ]
+ ],
+ "tkill": [
+  [
+   "tkill",
+   null
+  ]
+ ],
+ "set_mempolicy": [
+  [
+   "set_mempolicy",
+   null
+  ]
+ ],
+ "signalfd4": [
+  [
+   "signalfd4",
+   null
+  ]
+ ],
+ "tgkill": [
+  [
+   "tgkill",
+   null
+  ]
+ ],
+ "preadv2": [
+  [
+   "preadv2",
+   null
+  ]
+ ],
+ "io_cancel": [],
+ "getxattr": [
+  [
+   "getxattr",
+   null
+  ]
+ ],
+ "io_getevents": [
+  [
+   "io_getevents",
+   null
+  ]
+ ],
+ "prlimit64": [
+  [
+   "prlimit64",
+   null
+  ],
+  [
+   "prlimit",
+   "rlimit"
+  ]
+ ],
+ "iopl": [
+  [
+   "iopl",
+   null
+  ]
+ ],
+ "idle": [
+  [
+   "idle",
+   "syscall"
+  ]
+ ],
+ "rtas": [
+  [
+   "rtas",
+   "powerpc"
+  ]
+ ],
+ "switch_endian": [
+  [
+   "switch_endian",
+   null
+  ]
+ ],
+ "io_submit": [],
+ "usr32": [
+  [
+   "usr32",
+   "arm"
+  ]
+ ],
+ "mbind": [
+  [
+   "mbind",
+   null
+  ]
+ ],
+ "clock_adjtime64": [
+  [
+   "clock_adjtime64",
+   null
+  ]
+ ],
+ "get_tls": [
+  [
+   "get_tls",
+   "arm"
+  ]
+ ],
+ "vmsplice": [
+  [
+   "vmsplice",
+   null
+  ]
+ ],
+ "utrap_install": [
+  [
+   "utrap_install",
+   null
+  ]
+ ],
+ "flistxattr": [
+  [
+   "flistxattr",
+   null
+  ]
+ ],
+ "or1k_atomic": [
+  [
+   "or1k_atomic",
+   null
+  ]
+ ],
+ "rt_sigreturn": [
+  [
+   "rt_sigreturn",
+   null
+  ]
+ ],
+ "setxattr": [
+  [
+   "setxattr",
+   null
+  ]
+ ],
+ "memfd_create": [
+  [
+   "memfd_create",
+   null
+  ]
+ ],
+ "readahead": [
+  [
+   "readahead",
+   "syscall"
+  ]
+ ],
+ "move_pages": [
+  [
+   "move_pages",
+   null
+  ]
+ ],
+ "ipc": [
+  [
+   "ipc",
+   "syscall"
+  ]
+ ],
+ "getxgid": [
+  [
+   "getxgid",
+   null
+  ]
+ ],
+ "quotactl": [
+  [
+   "quotactl",
+   null
+  ]
+ ],
+ "getcpu": [
+  [
+   "getcpu",
+   null
+  ]
+ ],
+ "clock_getres_time64": [
+  [
+   "clock_getres_time64",
+   null
+  ]
+ ],
+ "inotify_init1": [
+  [
+   "inotify_init1",
+   null
+  ]
+ ],
+ "mincore": [
+  [
+   "mincore",
+   null
+  ]
+ ],
+ "renameat2": [
+  [
+   "renameat2",
+   null
+  ]
+ ],
+ "fsmount": [
+  [
+   "fsmount",
+   null
+  ]
+ ],
+ "pidfd_send_signal": [
+  [
+   "pidfd_send_signal",
+   null
+  ]
+ ],
+ "arc_usr_cmpxchg": [
+  [
+   "arc_usr_cmpxchg",
+   null
+  ]
+ ],
+ "io_destroy": [],
+ "sigaltstack": [
+  [
+   "sigaltstack",
+   null
+  ]
+ ],
+ "getxpid": [
+  [
+   "getxpid",
+   null
+  ]
+ ],
+ "process_vm_readv": [
+  [
+   "process_vm_readv",
+   null
+  ]
+ ],
+ "stime": [
+  [
+   "stime",
+   "syscall"
+  ]
+ ],
+ "atomic_cmpxchg_32": [
+  [
+   "atomic_cmpxchg_32",
+   null
+  ]
+ ],
+ "mq_notify": [
+  [
+   "mq_notify",
+   null
+  ]
+ ],
+ "fsetxattr": [
+  [
+   "fsetxattr",
+   null
+  ]
+ ],
+ "migrate_pages": [
+  [
+   "migrate_pages",
+   null
+  ]
+ ],
+ "lgetxattr": [
+  [
+   "lgetxattr",
+   null
+  ]
+ ],
+ "pwritev2": [
+  [
+   "pwritev2",
+   null
+  ]
+ ],
+ "kexec_file_load": [
+  [
+   "kexec_file_load",
+   null
+  ]
+ ],
+ "syncfs": [
+  [
+   "syncfs",
+   null
+  ]
+ ],
+ "mknodat": [
+  [
+   "mknodat",
+   null
+  ]
+ ],
+ "set_tid_address": [],
+ "mmap2": [
+  [
+   "mmap2",
+   null
+  ]
+ ],
+ "osf_getdomainname": [
+  [
+   "osf_getdomainname",
+   null
+  ]
+ ],
+ "llistxattr": [
+  [
+   "llistxattr",
+   null
+  ]
+ ],
+ "setfsuid": [
+  [
+   "setfsuid",
+   null
+  ]
+ ],
+ "io_setup": [],
+ "quotactl_fd": [
+  [
+   "quotactl_fd",
+   null
+  ]
+ ],
+ "keyctl": [
+  [
+   "keyctl",
+   null
+  ]
+ ],
+ "fspick": [
+  [
+   "fspick",
+   null
+  ]
+ ],
+ "mq_timedreceive": [
+  [
+   "mq_timedreceive",
+   null
+  ]
+ ],
+ "lremovexattr": [
+  [
+   "lremovexattr",
+   null
+  ]
+ ],
+ "pivot_root": [],
+ "sendmmsg": [
+  [
+   "sendmmsg",
+   null
+  ]
+ ],
+ "setresgid": [
+  [
+   "setresgid",
+   null
+  ]
+ ],
+ "init_module": [
+  [
+   "init_module",
+   null
+  ]
+ ],
+ "sync_file_range": [
+  [
+   "sync_file_range2",
+   null
+  ]
+ ],
+ "semtimedop": [
+  [
+   "semtimedop",
+   null
+  ]
+ ],
+ "brk": [
+  [
+   "brk",
+   "syscall"
+  ],
+  [
+   "brk",
+   "heap"
+  ]
+ ],
+ "get_mempolicy": [
+  [
+   "get_mempolicy",
+   null
+  ]
+ ],
+ "vhangup": [
+  [
+   "vhangup",
+   null
+  ]
+ ],
+ "pidfd_open": [
+  [
+   "pidfd_open",
+   null
+  ]
+ ],
+ "arc_gettls": [
+  [
+   "arc_gettls",
+   null
+  ]
+ ],
+ "acct": [
+  [
+   "acct",
+   "syscall"
+  ]
+ ],
+ "sysmips": [
+  [
+   "sysmips",
+   null
+  ]
+ ],
+ "ioprio_set": [
+  [
+   "ioprio_set",
+   null
+  ]
+ ],
+ "epoll_wait_old": [
+  [
+   "epoll_wait_old",
+   null
+  ]
+ ],
+ "listxattr": [
+  [
+   "listxattr",
+   null
+  ]
+ ],
+ "getxuid": [
+  [
+   "getxuid",
+   null
+  ]
+ ],
+ "perf_event_open": [
+  [
+   "perf_event_open",
+   null
+  ]
+ ],
+ "ioprio_get": [
+  [
+   "ioprio_get",
+   null
+  ]
+ ],
+ "getresgid": [
+  [
+   "getresgid",
+   null
+  ]
+ ],
+ "getdents64": [
+  [
+   "getdents64",
+   null
+  ]
+ ],
+ "usr26": [
+  [
+   "usr26",
+   "arm"
+  ]
+ ],
+ "mq_timedsend": [
+  [
+   "mq_timedsend",
+   null
+  ]
+ ],
+ "sigreturn": [
+  [
+   "sigreturn",
+   null
+  ]
+ ],
+ "process_vm_writev": [
+  [
+   "process_vm_writev",
+   null
+  ]
+ ],
+ "timer_getoverrun": [
+  [
+   "timer_getoverrun",
+   null
+  ]
+ ],
+ "sched_rr_get_interval": [
+  [
+   "sched_rr_get_interval",
+   null
+  ]
+ ],
+ "removexattr": [
+  [
+   "removexattr",
+   null
+  ]
+ ],
+ "kexec_load": [
+  [
+   "kexec_load",
+   null
+  ]
+ ],
+ "mq_getsetattr": [
+  [
+   "mq_getsetattr",
+   null
+  ]
+ ],
+ "ioperm": [
+  [
+   "ioperm",
+   null
+  ]
+ ],
+ "lsetxattr": [
+  [
+   "lsetxattr",
+   null
+  ]
+ ],
+ "openat2": [
+  [
+   "openat2",
+   null
+  ]
+ ],
+ "setup": [
+  [
+   "setup",
+   "syscall"
+  ]
+ ],
+ "sched_setattr": [
+  [
+   "sched_setattr",
+   null
+  ]
+ ],
+ "arc_settls": [
+  [
+   "arc_settls",
+   null
+  ]
+ ],
+ "clock_gettime64": [
+  [
+   "clock_gettime64",
+   null
+  ]
+ ],
+ "sethae": [
+  [
+   "sethae",
+   null
+  ]
+ ],
+ "clock_nanosleep_time64": [
+  [
+   "clock_nanosleep_time64",
+   null
+  ]
+ ],
+ "setresuid": [
+  [
+   "setresuid",
+   null
+  ]
+ ],
+ "perfctr": [
+  [
+   "perfctr",
+   "syscall"
+  ]
+ ],
+ "getresuid": [
+  [
+   "getresuid",
+   null
+  ]
+ ],
+ "riscv_flush_icache": [
+  [
+   "riscv_flush_icache",
+   null
+  ]
+ ],
+ "request_key": [],
+ "setfsgid": [
+  [
+   "setfsgid",
+   null
+  ]
+ ],
+ "sigwaitinfo": [
+  [
+   "sigwaitinfo",
+   null
+  ]
+ ],
+ "epoll_ctl_old": [
+  [
+   "epoll_ctl_old",
+   null
+  ]
+ ],
+ "statx": [
+  [
+   "statx",
+   null
+  ]
+ ],
+ "sched_getattr": [
+  [
+   "sched_getattr",
+   null
+  ]
+ ],
+ "recvmmsg_time64": [
+  [
+   "recvmmsg_time64",
+   null
+  ]
+ ],
+ "ppoll_time64": [
+  [
+   "ppoll_time64",
+   null
+  ]
+ ],
+ "mq_timedreceive_time64": [
+  [
+   "mq_timedreceive_time64",
+   null
+  ]
+ ],
+ "file_setattr": [
+  [
+   "file_setattr",
+   null
+  ]
+ ],
+ "file_getattr": [
+  [
+   "file_getattr",
+   null
+  ]
+ ],
+ "timerfd_gettime64": [
+  [
+   "timerfd_gettime64",
+   null
+  ]
+ ],
+ "timerfd_settime64": [
+  [
+   "timerfd_settime64",
+   null
+  ]
+ ],
+ "cachestat": [
+  [
+   "cachestat",
+   null
+  ],
+  [
+   "cachestat syscall",
+   null
+  ]
+ ],
+ "rt_sigtimedwait_time64": [
+  [
+   "rt_sigtimedwait_time64",
+   null
+  ]
+ ],
+ "pselect6_time64": [
+  [
+   "pselect6_time64",
+   null
+  ]
+ ],
+ "semtimedop_time64": [
+  [
+   "semtimedop_time64",
+   null
+  ]
+ ],
+ "mq_timedsend_time64": [
+  [
+   "mq_timedsend_time64",
+   null
+  ]
+ ],
+ "timer_gettime64": [
+  [
+   "timer_gettime64",
+   null
+  ]
+ ],
+ "uretprobe": [
+  [
+   "uretprobe",
+   null
+  ],
+  [
+   "uretprobes",
+   null
+  ]
+ ],
+ "open_tree_attr": [
+  [
+   "open_tree_attr",
+   null
+  ]
+ ],
+ "utimensat_time64": [
+  [
+   "utimensat_time64",
+   null
+  ]
+ ],
+ "timer_settime64": [
+  [
+   "timer_settime64",
+   null
+  ]
+ ]
+}

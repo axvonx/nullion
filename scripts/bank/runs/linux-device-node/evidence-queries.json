@@ -1,0 +1,1002 @@
+{
+ "/dev/rfcomm0": [
+  [
+   "/dev/rfcomm0",
+   null
+  ],
+  [
+   "/dev/rfcomm1",
+   null
+  ]
+ ],
+ "/dev/ram0": [
+  [
+   "/dev/ram0",
+   null
+  ],
+  [
+   "/dev/ram1",
+   null
+  ]
+ ],
+ "/dev/cciss/c0d0": [
+  [
+   "/dev/cciss/c0d0",
+   null
+  ],
+  [
+   "cciss/c0d0",
+   null
+  ]
+ ],
+ "/dev/mem": [
+  [
+   "/dev/mem",
+   null
+  ]
+ ],
+ "/dev/drbd0": [
+  [
+   "/dev/drbd0",
+   null
+  ],
+  [
+   "/dev/drbd1",
+   null
+  ]
+ ],
+ "/dev/rtc0": [
+  [
+   "/dev/rtc0",
+   null
+  ],
+  [
+   "/dev/rtc",
+   null
+  ],
+  [
+   "rtc0",
+   "clock"
+  ]
+ ],
+ "/dev/zkshim": [
+  [
+   "/dev/zkshim",
+   null
+  ]
+ ],
+ "/dev/agpgart": [
+  [
+   "/dev/agpgart",
+   null
+  ],
+  [
+   "agpgart",
+   "dev"
+  ]
+ ],
+ "/dev/cpu/0/cpuid": [
+  [
+   "/dev/cpu/0/cpuid",
+   null
+  ],
+  [
+   "/dev/cpu/1/cpuid",
+   null
+  ]
+ ],
+ "/dev/perfctr": [
+  [
+   "/dev/perfctr",
+   null
+  ]
+ ],
+ "/dev/vda": [
+  [
+   "/dev/vda",
+   null
+  ],
+  [
+   "vda",
+   "virtio"
+  ]
+ ],
+ "/dev/tty": [
+  [
+   "/dev/tty",
+   null
+  ]
+ ],
+ "/dev/mergemem": [
+  [
+   "/dev/mergemem",
+   null
+  ]
+ ],
+ "/dev/md0": [
+  [
+   "/dev/md0",
+   null
+  ],
+  [
+   "/dev/md1",
+   null
+  ]
+ ],
+ "/dev/userio": [
+  [
+   "/dev/userio",
+   null
+  ]
+ ],
+ "/dev/input/mouse0": [
+  [
+   "/dev/input/mouse0",
+   null
+  ],
+  [
+   "/dev/input/mouse1",
+   null
+  ]
+ ],
+ "/dev/input/event0": [
+  [
+   "/dev/input/event0",
+   null
+  ],
+  [
+   "/dev/input/event1",
+   null
+  ]
+ ],
+ "/dev/dasda": [
+  [
+   "/dev/dasda",
+   null
+  ],
+  [
+   "/dev/dasdb",
+   null
+  ]
+ ],
+ "/dev/dri/card0": [
+  [
+   "/dev/dri/card0",
+   null
+  ],
+  [
+   "dri/card0",
+   null
+  ],
+  [
+   "card0",
+   "drm"
+  ]
+ ],
+ "/dev/sexec": [
+  [
+   "/dev/sexec",
+   null
+  ]
+ ],
+ "/dev/uinput": [
+  [
+   "/dev/uinput",
+   null
+  ],
+  [
+   "uinput",
+   null
+  ],
+  [
+   "/dev/input/uinput",
+   null
+  ]
+ ],
+ "/dev/watchdog": [
+  [
+   "/dev/watchdog",
+   null
+  ]
+ ],
+ "/dev/usb/legousbtower0": [
+  [
+   "/dev/usb/legousbtower0",
+   null
+  ],
+  [
+   "legousbtower0",
+   null
+  ]
+ ],
+ "/dev/parport0": [
+  [
+   "/dev/parport0",
+   null
+  ],
+  [
+   "/dev/parport1",
+   null
+  ]
+ ],
+ "/dev/mtd0": [
+  [
+   "/dev/mtd0",
+   null
+  ],
+  [
+   "/dev/mtd15",
+   null
+  ]
+ ],
+ "/dev/vcs": [
+  [
+   "/dev/vcs",
+   null
+  ],
+  [
+   "/dev/vcs1",
+   null
+  ]
+ ],
+ "/dev/infiniband/uverbs0": [
+  [
+   "/dev/infiniband/uverbs0",
+   null
+  ],
+  [
+   "uverbs0",
+   null
+  ],
+  [
+   "/dev/infiniband/uverbs1",
+   null
+  ]
+ ],
+ "/dev/userfaultfd": [
+  [
+   "/dev/userfaultfd",
+   null
+  ]
+ ],
+ "/dev/nvram": [
+  [
+   "/dev/nvram",
+   null
+  ]
+ ],
+ "/dev/sg0": [
+  [
+   "/dev/sg0",
+   null
+  ],
+  [
+   "/dev/sg1",
+   null
+  ]
+ ],
+ "/dev/cuse": [
+  [
+   "/dev/cuse",
+   null
+  ]
+ ],
+ "/dev/dsp": [
+  [
+   "/dev/dsp",
+   null
+  ],
+  [
+   "/dev/dsp1",
+   null
+  ]
+ ],
+ "/dev/ttyACM0": [
+  [
+   "/dev/ttyacm0",
+   null
+  ],
+  [
+   "ttyacm0",
+   null
+  ],
+  [
+   "/dev/ttyacm1",
+   null
+  ]
+ ],
+ "/dev/vmmon": [
+  [
+   "/dev/vmmon",
+   null
+  ],
+  [
+   "vmmon",
+   "vmware"
+  ]
+ ],
+ "/dev/sda": [
+  [
+   "/dev/sda",
+   null
+  ],
+  [
+   "/dev/sdb",
+   null
+  ],
+  [
+   "sda",
+   "disk"
+  ]
+ ],
+ "/dev/pts/0": [
+  [
+   "/dev/pts/0",
+   null
+  ],
+  [
+   "pts/0",
+   null
+  ],
+  [
+   "/dev/pts/1",
+   null
+  ]
+ ],
+ "/dev/input/mice": [
+  [
+   "/dev/input/mice",
+   null
+  ],
+  [
+   "input/mice",
+   null
+  ]
+ ],
+ "/dev/can0": [
+  [
+   "/dev/can0",
+   null
+  ],
+  [
+   "/dev/can1",
+   null
+  ]
+ ],
+ "/dev/fd0": [
+  [
+   "/dev/fd0",
+   null
+  ],
+  [
+   "fd0",
+   "floppy"
+  ],
+  [
+   "/dev/fd1",
+   null
+  ]
+ ],
+ "/dev/hda": [
+  [
+   "/dev/hda",
+   null
+  ],
+  [
+   "/dev/hdb",
+   null
+  ],
+  [
+   "hda",
+   "ide"
+  ]
+ ],
+ "/dev/net/tun": [
+  [
+   "/dev/net/tun",
+   null
+  ],
+  [
+   "net/tun",
+   null
+  ]
+ ],
+ "/dev/cpu/microcode": [
+  [
+   "/dev/cpu/microcode",
+   null
+  ]
+ ],
+ "/dev/autofs": [
+  [
+   "/dev/autofs",
+   null
+  ]
+ ],
+ "/dev/i2c-0": [
+  [
+   "/dev/i2c-0",
+   null
+  ],
+  [
+   "/dev/i2c-1",
+   null
+  ]
+ ],
+ "/dev/fuse": [
+  [
+   "/dev/fuse",
+   null
+  ]
+ ],
+ "/dev/ptmx": [
+  [
+   "/dev/ptmx",
+   null
+  ],
+  [
+   "ptmx",
+   null
+  ]
+ ],
+ "/dev/video0": [
+  [
+   "/dev/video0",
+   null
+  ],
+  [
+   "video0",
+   "v4l2"
+  ],
+  [
+   "/dev/video63",
+   null
+  ]
+ ],
+ "/dev/nnpfs0": [
+  [
+   "/dev/nnpfs0",
+   null
+  ]
+ ],
+ "/dev/intermezzo0": [
+  [
+   "/dev/intermezzo0",
+   null
+  ]
+ ],
+ "/dev/ipath_diag": [
+  [
+   "/dev/ipath_diag",
+   null
+  ]
+ ],
+ "/dev/loop-control": [
+  [
+   "/dev/loop-control",
+   null
+  ],
+  [
+   "loop-control",
+   null
+  ]
+ ],
+ "/dev/kvm": [
+  [
+   "/dev/kvm",
+   null
+  ]
+ ],
+ "/dev/ppp": [
+  [
+   "/dev/ppp",
+   null
+  ]
+ ],
+ "/dev/crash": [
+  [
+   "/dev/crash",
+   null
+  ]
+ ],
+ "/dev/sr0": [
+  [
+   "/dev/sr0",
+   null
+  ],
+  [
+   "sr0",
+   "cdrom"
+  ],
+  [
+   "/dev/sr1",
+   null
+  ]
+ ],
+ "/dev/nb0": [
+  [
+   "/dev/nb0",
+   null
+  ],
+  [
+   "/dev/nb1",
+   null
+  ]
+ ],
+ "/dev/mcelog": [
+  [
+   "/dev/mcelog",
+   null
+  ]
+ ],
+ "/dev/nvme0n1": [
+  [
+   "/dev/nvme0n1",
+   null
+  ],
+  [
+   "nvme0n1",
+   null
+  ]
+ ],
+ "/dev/bus/vme/ctl": [
+  [
+   "/dev/bus/vme/ctl",
+   null
+  ]
+ ],
+ "/dev/psaux": [
+  [
+   "/dev/psaux",
+   null
+  ]
+ ],
+ "/dev/dvb/adapter0/frontend0": [
+  [
+   "/dev/dvb/adapter0/frontend0",
+   null
+  ],
+  [
+   "adapter0/frontend0",
+   null
+  ]
+ ],
+ "/dev/urandom": [
+  [
+   "/dev/urandom",
+   null
+  ],
+  [
+   "urandom",
+   null
+  ]
+ ],
+ "/dev/kmem": [
+  [
+   "/dev/kmem",
+   null
+  ]
+ ],
+ "/dev/ttyUSB0": [
+  [
+   "/dev/ttyusb0",
+   null
+  ],
+  [
+   "ttyusb0",
+   null
+  ],
+  [
+   "/dev/ttyusb1",
+   null
+  ]
+ ],
+ "/dev/lp0": [
+  [
+   "/dev/lp0",
+   null
+  ],
+  [
+   "/dev/lp1",
+   null
+  ]
+ ],
+ "/dev/vcsa": [
+  [
+   "/dev/vcsa",
+   null
+  ],
+  [
+   "/dev/vcsa1",
+   null
+  ]
+ ],
+ "/dev/mapper/control": [
+  [
+   "/dev/mapper/control",
+   null
+  ]
+ ],
+ "/dev/kmview": [
+  [
+   "/dev/kmview",
+   null
+  ]
+ ],
+ "/dev/hwrng": [
+  [
+   "/dev/hwrng",
+   null
+  ],
+  [
+   "hwrng",
+   null
+  ]
+ ],
+ "/dev/ttyS0": [
+  [
+   "/dev/ttys0",
+   null
+  ],
+  [
+   "ttys0",
+   null
+  ]
+ ],
+ "/dev/fb0": [
+  [
+   "/dev/fb0",
+   null
+  ],
+  [
+   "fb0",
+   "framebuffer"
+  ],
+  [
+   "/dev/fb1",
+   null
+  ]
+ ],
+ "/dev/nvidiactl": [
+  [
+   "/dev/nvidiactl",
+   null
+  ],
+  [
+   "nvidiactl",
+   null
+  ]
+ ],
+ "/dev/nvidia0": [
+  [
+   "/dev/nvidia0",
+   null
+  ],
+  [
+   "/dev/nvidia1",
+   null
+  ]
+ ],
+ "/dev/ttyprintk": [
+  [
+   "/dev/ttyprintk",
+   null
+  ],
+  [
+   "ttyprintk",
+   null
+  ]
+ ],
+ "/dev/spi0": [
+  [
+   "/dev/spi0",
+   null
+  ],
+  [
+   "/dev/spi1",
+   null
+  ]
+ ],
+ "/dev/cpu/0/msr": [
+  [
+   "/dev/cpu/0/msr",
+   null
+  ],
+  [
+   "/dev/cpu/1/msr",
+   null
+  ]
+ ],
+ "/dev/ussp_ctl": [
+  [
+   "/dev/ussp_ctl",
+   null
+  ]
+ ],
+ "/dev/snapshot": [
+  [
+   "/dev/snapshot",
+   null
+  ]
+ ],
+ "/dev/3dfx": [
+  [
+   "/dev/3dfx",
+   null
+  ]
+ ],
+ "/dev/kmsg": [
+  [
+   "/dev/kmsg",
+   null
+  ]
+ ],
+ "/dev/console": [
+  [
+   "/dev/console",
+   null
+  ]
+ ],
+ "/dev/tty0": [
+  [
+   "/dev/tty0",
+   null
+  ],
+  [
+   "/dev/tty1",
+   null
+  ],
+  [
+   "tty1",
+   "linux"
+  ]
+ ],
+ "/dev/uhid": [
+  [
+   "/dev/uhid",
+   null
+  ]
+ ],
+ "/dev/apm_bios": [
+  [
+   "/dev/apm_bios",
+   null
+  ],
+  [
+   "apm_bios",
+   null
+  ]
+ ],
+ "/dev/rfkill": [
+  [
+   "/dev/rfkill",
+   null
+  ]
+ ],
+ "/dev/tpm": [
+  [
+   "/dev/tpm",
+   null
+  ],
+  [
+   "/dev/tpm0",
+   null
+  ]
+ ],
+ "/dev/loop0": [
+  [
+   "/dev/loop0",
+   null
+  ],
+  [
+   "loop0",
+   null
+  ],
+  [
+   "/dev/loop1",
+   null
+  ]
+ ],
+ "/dev/tap0": [
+  [
+   "/dev/tap0",
+   null
+  ],
+  [
+   "/dev/tap15",
+   null
+  ]
+ ],
+ "/dev/nst0": [
+  [
+   "/dev/nst0",
+   null
+  ],
+  [
+   "/dev/nst1",
+   null
+  ]
+ ],
+ "/dev/systrace": [
+  [
+   "/dev/systrace",
+   null
+  ]
+ ],
+ "/dev/vfio/vfio": [
+  [
+   "/dev/vfio/vfio",
+   null
+  ]
+ ],
+ "/dev/kchuid": [
+  [
+   "/dev/kchuid",
+   null
+  ]
+ ],
+ "/dev/audio": [
+  [
+   "/dev/audio",
+   null
+  ],
+  [
+   "/dev/audio1",
+   null
+  ]
+ ],
+ "/dev/userdma": [
+  [
+   "/dev/userdma",
+   null
+  ]
+ ],
+ "/dev/mixer": [
+  [
+   "/dev/mixer",
+   null
+  ],
+  [
+   "/dev/mixer1",
+   null
+  ]
+ ],
+ "/dev/hvc0": [
+  [
+   "/dev/hvc0",
+   null
+  ],
+  [
+   "/dev/hvc1",
+   null
+  ]
+ ],
+ "/dev/st0": [
+  [
+   "/dev/st0",
+   null
+  ],
+  [
+   "/dev/st1",
+   null
+  ]
+ ],
+ "/dev/null": [
+  [
+   "/dev/null",
+   null
+  ],
+  [
+   "dev/null",
+   null
+  ]
+ ],
+ "/dev/random": [
+  [
+   "/dev/random",
+   null
+  ]
+ ],
+ "/dev/port": [
+  [
+   "/dev/port",
+   null
+  ]
+ ],
+ "/dev/mmcblk0": [
+  [
+   "/dev/mmcblk0",
+   null
+  ],
+  [
+   "mmcblk0",
+   null
+  ],
+  [
+   "/dev/mmcblk0p1",
+   null
+  ]
+ ],
+ "/dev/xvda": [
+  [
+   "/dev/xvda",
+   null
+  ],
+  [
+   "/dev/xvdb",
+   null
+  ],
+  [
+   "xvda",
+   "xen"
+  ]
+ ],
+ "/dev/oldmem": [
+  [
+   "/dev/oldmem",
+   null
+  ]
+ ],
+ "/dev/vhost-net": [
+  [
+   "/dev/vhost-net",
+   null
+  ],
+  [
+   "vhost-net",
+   null
+  ]
+ ],
+ "/dev/btrfs-control": [
+  [
+   "/dev/btrfs-control",
+   null
+  ],
+  [
+   "btrfs-control",
+   null
+  ]
+ ],
+ "/dev/shmiq": [
+  [
+   "/dev/shmiq",
+   null
+  ]
+ ],
+ "/dev/zero": [
+  [
+   "/dev/zero",
+   null
+  ],
+  [
+   "dev/zero",
+   null
+  ]
+ ],
+ "/dev/hpet": [
+  [
+   "/dev/hpet",
+   null
+  ]
+ ],
+ "/dev/input/js0": [
+  [
+   "/dev/input/js0",
+   null
+  ],
+  [
+   "/dev/input/js1",
+   null
+  ]
+ ],
+ "/dev/vhost-vsock": [
+  [
+   "/dev/vhost-vsock",
+   null
+  ],
+  [
+   "vhost-vsock",
+   null
+  ]
+ ]
+}

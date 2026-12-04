@@ -13,13 +13,14 @@
 - **Fastify** (Memory leak today) — wiki Fastify: 59 readers a month in 2024-11, 368 now (Hacker News does not agree)
 - **Gemini** (Memory leak today) — hn "gemini + java": 73 in the two years to 2024-12, 406 since (235 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (9)
+## 4. Fallen (report only, by the owner's rule) (10)
 
 - **Gatsby** (Null pointer exception today) — hn "gatsby + react": 155 -> 32; wiki Gatsby_(software): 1,098 -> 309 readers a month
 - **Angular** (Null pointer exception today) — wiki Angular_(web_framework): 22,035 -> 5,578 readers a month
 - **Express** (Null pointer exception today) — wiki Express.js: 4,756 -> 1,295 readers a month
 - **Nuxt** (Null pointer exception today) — wiki Nuxt: 3,499 -> 856 readers a month
 - **Meteor** (Null pointer exception today) — hn "meteorjs": 51 -> 13
+- **CodeIgniter** (Null pointer exception today) — wiki CodeIgniter: 1,684 -> 485 readers a month
 - **web2py** (Memory leak today) — wiki Web2py: 543 -> 135 readers a month
 - **Remix** (Memory leak today) — wiki React_Router: 1,645 -> 441 readers a month
 - **AdonisJS** (Memory leak today) — hn "adonisjs": 82 -> 31

@@ -1107,7 +1107,13 @@ class Recency(unittest.TestCase):
         self.assertEqual(r["ask"], [])
         self.assertIn('"minetest" had 138 before and 75 since', r["near"])
         self.assertEqual(self.row([("luanti", 15, 127, 65)], who=who)["rise"], "solo")  # what it was without the old name
-        # A smaller older form does not take a rise back: "402 payment required" (40) is under "http 402" now (93).
+        # Coq became Rocq in 2025; "coq" is too short to search alone, so the old name is a context query.
+        r = self.row([("rocq", 16, 318, 227), ("coq + proof", 263, 175, 80)], who={"rocq": (16, 60, 150, 210)})
+        self.assertIsNone(r["rise"])
+        self.assertIn('"coq + proof" had 263 before', r["near"])
+        # Another form that did not fall takes nothing back: "rich sutton" stayed at 41 -> 43 while "richard sutton" rose.
+        r = self.row([("richard sutton", 10, 75, 39), ("rich sutton", 41, 43, 20)], who={"richard sutton": (10, 35, 35, 67)})
+        self.assertEqual(r["rise"], "solo")
 
     def test_symbols_the_search_drops_cannot_carry_a_query(self):
         # "all(*)" was searched as "all": 82,828 -> 151,883 "mentions" lifted ALL(*) parsing a tier.

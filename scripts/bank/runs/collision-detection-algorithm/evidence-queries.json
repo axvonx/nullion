@@ -1,0 +1,546 @@
+{
+ "Shamos–Hoey": [
+  [
+   "shamos-hoey",
+   null
+  ],
+  [
+   "shamos hoey",
+   null
+  ]
+ ],
+ "spatial hash": [
+  [
+   "spatial hashing",
+   null
+  ],
+  [
+   "spatial hash",
+   null
+  ],
+  [
+   "spatial hash grid",
+   null
+  ]
+ ],
+ "RAPID": [
+  [
+   "rapid",
+   "collision"
+  ],
+  [
+   "rapid",
+   "obb"
+  ]
+ ],
+ "V-COLLIDE": [
+  [
+   "v-collide",
+   null
+  ],
+  [
+   "vcollide",
+   null
+  ]
+ ],
+ "k-d tree": [
+  [
+   "k-d tree",
+   null
+  ],
+  [
+   "kd-tree",
+   null
+  ],
+  [
+   "kd tree",
+   null
+  ]
+ ],
+ "Loose quadtree": [
+  [
+   "loose quadtree",
+   null
+  ],
+  [
+   "loose quadtrees",
+   null
+  ]
+ ],
+ "Chipmunk BBTree": [
+  [
+   "chipmunk bbtree",
+   null
+  ],
+  [
+   "bbtree",
+   "chipmunk"
+  ]
+ ],
+ "Linear quadtree": [
+  [
+   "linear quadtree",
+   null
+  ],
+  [
+   "linear quadtrees",
+   null
+  ]
+ ],
+ "Tight-Inclusion CCD": [
+  [
+   "tight-inclusion",
+   null
+  ],
+  [
+   "tight inclusion",
+   "ccd"
+  ]
+ ],
+ "OBB tree": [
+  [
+   "obb tree",
+   null
+  ],
+  [
+   "obbtree",
+   null
+  ],
+  [
+   "oriented bounding box tree",
+   null
+  ]
+ ],
+ "AABB tree": [
+  [
+   "aabb tree",
+   null
+  ],
+  [
+   "dynamic aabb tree",
+   null
+  ],
+  [
+   "bounding volume hierarchy",
+   null
+  ],
+  [
+   "bvh",
+   "collision"
+  ]
+ ],
+ "Johnson's distance subalgorithm": [
+  [
+   "johnson's distance subalgorithm",
+   null
+  ],
+  [
+   "johnson's distance algorithm",
+   null
+  ],
+  [
+   "distance subalgorithm",
+   "gjk"
+  ]
+ ],
+ "Guigue–Devillers triangle test": [
+  [
+   "guigue-devillers",
+   null
+  ],
+  [
+   "guigue devillers",
+   null
+  ]
+ ],
+ "interval tree": [
+  [
+   "interval tree",
+   "collision"
+  ],
+  [
+   "interval trees",
+   "overlap"
+  ]
+ ],
+ "V-Clip": [
+  [
+   "v-clip",
+   null
+  ],
+  [
+   "vclip",
+   "collision"
+  ]
+ ],
+ "Möller triangle–triangle intersection test": [
+  [
+   "moller triangle-triangle",
+   null
+  ],
+  [
+   "möller triangle-triangle",
+   null
+  ],
+  [
+   "moller triangle triangle",
+   null
+  ]
+ ],
+ "Bounding interval hierarchy": [
+  [
+   "bounding interval hierarchy",
+   null
+  ],
+  [
+   "bih",
+   "ray"
+  ]
+ ],
+ "octree": [
+  [
+   "octree",
+   null
+  ],
+  [
+   "oct tree",
+   null
+  ],
+  [
+   "octrees",
+   null
+  ]
+ ],
+ "MX-CIF quadtree": [
+  [
+   "mx-cif quadtree",
+   null
+  ],
+  [
+   "mx-cif",
+   null
+  ],
+  [
+   "mxcif",
+   null
+  ]
+ ],
+ "XenoCollide": [
+  [
+   "xenocollide",
+   null
+  ],
+  [
+   "xeno collide",
+   null
+  ]
+ ],
+ "sweep and prune": [
+  [
+   "sweep and prune",
+   null
+  ],
+  [
+   "sort and sweep",
+   null
+  ],
+  [
+   "sweep",
+   "prune"
+  ]
+ ],
+ "Lin–Canny": [
+  [
+   "lin-canny",
+   null
+  ],
+  [
+   "lin canny",
+   null
+  ],
+  [
+   "lin-canny closest features",
+   null
+  ]
+ ],
+ "swept AABB": [
+  [
+   "swept aabb",
+   null
+  ],
+  [
+   "swept aabb test",
+   null
+  ]
+ ],
+ "Kinetic AABB tree": [
+  [
+   "kinetic aabb tree",
+   null
+  ],
+  [
+   "kinetic aabb",
+   null
+  ]
+ ],
+ "Chung–Wang": [
+  [
+   "chung-wang",
+   "collision"
+  ],
+  [
+   "chung wang",
+   "collision"
+  ]
+ ],
+ "SWIFT": [
+  [
+   "swift",
+   "collision"
+  ],
+  [
+   "swift++",
+   null
+  ]
+ ],
+ "GJK": [
+  [
+   "gjk",
+   "collision"
+  ],
+  [
+   "gilbert-johnson-keerthi",
+   null
+  ],
+  [
+   "gilbert johnson keerthi",
+   null
+  ]
+ ],
+ "Cell list": [
+  [
+   "cell list",
+   "particles"
+  ],
+  [
+   "linked cell method",
+   null
+  ],
+  [
+   "cell lists",
+   "simulation"
+  ]
+ ],
+ "uniform grid": [
+  [
+   "uniform grid",
+   "collision"
+  ],
+  [
+   "spatial grid",
+   "collision"
+  ],
+  [
+   "uniform spatial grid",
+   null
+  ]
+ ],
+ "Minkowski portal refinement": [
+  [
+   "minkowski portal refinement",
+   null
+  ],
+  [
+   "mpr",
+   "collision"
+  ]
+ ],
+ "separating axis theorem": [
+  [
+   "separating axis theorem",
+   null
+  ],
+  [
+   "separating axis test",
+   null
+  ],
+  [
+   "sat",
+   "collision"
+  ]
+ ],
+ "CULLIDE": [
+  [
+   "cullide",
+   null
+  ]
+ ],
+ "Loose octree": [
+  [
+   "loose octree",
+   null
+  ],
+  [
+   "loose octrees",
+   null
+  ]
+ ],
+ "Bentley–Ottmann": [
+  [
+   "bentley-ottmann",
+   null
+  ],
+  [
+   "bentley ottmann",
+   null
+  ]
+ ],
+ "Chazelle–Dobkin": [
+  [
+   "chazelle-dobkin",
+   null
+  ],
+  [
+   "chazelle dobkin",
+   null
+  ]
+ ],
+ "I-COLLIDE": [
+  [
+   "i-collide",
+   null
+  ],
+  [
+   "icollide",
+   null
+  ]
+ ],
+ "Verlet list": [
+  [
+   "verlet list",
+   null
+  ],
+  [
+   "verlet lists",
+   null
+  ],
+  [
+   "neighbor list",
+   "verlet"
+  ]
+ ],
+ "k-DOP tree": [
+  [
+   "k-dop tree",
+   null
+  ],
+  [
+   "k-dop",
+   null
+  ],
+  [
+   "dop tree",
+   "collision"
+  ]
+ ],
+ "Linear BVH": [
+  [
+   "lbvh",
+   null
+  ],
+  [
+   "linear bvh",
+   null
+  ],
+  [
+   "linear bounding volume hierarchy",
+   null
+  ]
+ ],
+ "Binary space partitioning": [
+  [
+   "binary space partitioning",
+   null
+  ],
+  [
+   "bsp tree",
+   null
+  ],
+  [
+   "bsp",
+   "collision"
+  ]
+ ],
+ "quadtree": [
+  [
+   "quadtree",
+   null
+  ],
+  [
+   "quad tree",
+   null
+  ],
+  [
+   "quadtrees",
+   null
+  ]
+ ],
+ "DEEP": [
+  [
+   "deep",
+   "penetration"
+  ]
+ ],
+ "conservative advancement": [
+  [
+   "conservative advancement",
+   null
+  ],
+  [
+   "time of impact",
+   "collision"
+  ],
+  [
+   "toi",
+   "collision"
+  ]
+ ],
+ "expanding polytope algorithm": [
+  [
+   "expanding polytope algorithm",
+   null
+  ],
+  [
+   "expanding polytope",
+   null
+  ],
+  [
+   "epa",
+   "gjk"
+  ]
+ ],
+ "Sphere tree": [
+  [
+   "sphere tree",
+   "collision"
+  ],
+  [
+   "sphere trees",
+   "collision"
+  ],
+  [
+   "sphere-tree",
+   null
+  ]
+ ],
+ "Linear octree": [
+  [
+   "linear octree",
+   null
+  ],
+  [
+   "linear octrees",
+   null
+  ]
+ ]
+}

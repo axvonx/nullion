@@ -1,0 +1,524 @@
+{
+ "HRF": [
+  [
+   "heterogeneous-race-free",
+   null
+  ],
+  [
+   "hrf",
+   "gpu"
+  ]
+ ],
+ "Release-acquire model": [
+  [
+   "release-acquire",
+   null
+  ],
+  [
+   "acquire-release",
+   "memory"
+  ]
+ ],
+ "Scope consistency": [
+  [
+   "scope consistency",
+   null
+  ]
+ ],
+ "RCsc": [
+  [
+   "rcsc",
+   null
+  ]
+ ],
+ "OpenCL memory model": [
+  [
+   "opencl memory model",
+   null
+  ]
+ ],
+ "Linux kernel memory model": [
+  [
+   "linux kernel memory model",
+   null
+  ],
+  [
+   "lkmm",
+   null
+  ],
+  [
+   "linux memory model",
+   null
+  ]
+ ],
+ "Location consistency": [
+  [
+   "location consistency",
+   "memory"
+  ]
+ ],
+ "Lazy release consistency": [
+  [
+   "lazy release consistency",
+   null
+  ],
+  [
+   "lrc",
+   "consistency"
+  ]
+ ],
+ "Mixed consistency": [
+  [
+   "mixed consistency",
+   "memory"
+  ]
+ ],
+ "DRF-1": [
+  [
+   "drf-1",
+   null
+  ],
+  [
+   "drf1",
+   "consistency"
+  ]
+ ],
+ "IBM POWER memory model": [
+  [
+   "power memory model",
+   null
+  ],
+  [
+   "powerpc memory model",
+   null
+  ],
+  [
+   "power",
+   "memory"
+  ]
+ ],
+ "Linearizability": [
+  [
+   "linearizability",
+   null
+  ],
+  [
+   "linearisability",
+   null
+  ]
+ ],
+ "Automatic update release consistency": [
+  [
+   "automatic update release consistency",
+   null
+  ],
+  [
+   "aurc",
+   "consistency"
+  ]
+ ],
+ "SPARC TSO": [
+  [
+   "sparc tso",
+   null
+  ],
+  [
+   "tso",
+   "sparc"
+  ]
+ ],
+ "Causal memory": [
+  [
+   "causal memory",
+   null
+  ],
+  [
+   "causal consistency",
+   "memory"
+  ]
+ ],
+ "Itanium memory model": [
+  [
+   "itanium memory model",
+   null
+  ],
+  [
+   "ia-64 memory model",
+   null
+  ]
+ ],
+ "Sequential consistency": [
+  [
+   "sequential consistency",
+   null
+  ]
+ ],
+ "AMDGPU memory model": [
+  [
+   "amdgpu memory model",
+   null
+  ]
+ ],
+ "HSA memory model": [
+  [
+   "hsa memory model",
+   null
+  ]
+ ],
+ "Eager release consistency": [
+  [
+   "eager release consistency",
+   null
+  ]
+ ],
+ "SC-DRF": [
+  [
+   "sc-drf",
+   null
+  ],
+  [
+   "sc for drf",
+   null
+  ]
+ ],
+ "RISC-V RVWMO": [
+  [
+   "rvwmo",
+   null
+  ],
+  [
+   "risc-v memory model",
+   null
+  ],
+  [
+   "risc-v weak memory ordering",
+   null
+  ]
+ ],
+ "SPIR-V memory model": [
+  [
+   "spir-v memory model",
+   null
+  ],
+  [
+   "spirv memory model",
+   null
+  ]
+ ],
+ "WebAssembly memory model": [
+  [
+   "webassembly memory model",
+   null
+  ],
+  [
+   "wasm memory model",
+   null
+  ]
+ ],
+ "PRAM consistency": [
+  [
+   "pram consistency",
+   null
+  ],
+  [
+   "pipelined ram",
+   null
+  ],
+  [
+   "pram",
+   "consistency"
+  ]
+ ],
+ "DRF-0": [
+  [
+   "drf-0",
+   null
+  ],
+  [
+   "drf0",
+   "consistency"
+  ]
+ ],
+ "Promising semantics": [
+  [
+   "promising semantics",
+   null
+  ]
+ ],
+ "IMM": [
+  [
+   "intermediate memory model",
+   null
+  ],
+  [
+   "imm",
+   "memory"
+  ]
+ ],
+ "PTX memory model": [
+  [
+   "ptx memory model",
+   null
+  ],
+  [
+   "cuda memory model",
+   null
+  ]
+ ],
+ "Release consistency": [
+  [
+   "release consistency",
+   null
+  ]
+ ],
+ "ARMv8": [
+  [
+   "armv8 memory model",
+   null
+  ],
+  [
+   "arm memory model",
+   null
+  ],
+  [
+   "aarch64 memory model",
+   null
+  ]
+ ],
+ "LLVM memory model": [
+  [
+   "llvm memory model",
+   null
+  ],
+  [
+   "llvm atomics",
+   "memory"
+  ]
+ ],
+ "Go memory model": [
+  [
+   "go memory model",
+   null
+  ],
+  [
+   "golang memory model",
+   null
+  ]
+ ],
+ "HRF-indirect": [
+  [
+   "hrf-indirect",
+   null
+  ]
+ ],
+ "SPARC-V9 memory model": [
+  [
+   "sparc-v9 memory model",
+   null
+  ],
+  [
+   "sparc v9 memory model",
+   null
+  ]
+ ],
+ "Hybrid consistency": [
+  [
+   "hybrid consistency",
+   "memory"
+  ]
+ ],
+ "RC11": [
+  [
+   "rc11",
+   null
+  ],
+  [
+   "repaired c11",
+   null
+  ]
+ ],
+ "Slow memory": [
+  [
+   "slow memory",
+   "consistency"
+  ]
+ ],
+ "OCaml memory model": [
+  [
+   "ocaml memory model",
+   null
+  ]
+ ],
+ "Weak ordering": [
+  [
+   "weak ordering",
+   "memory"
+  ]
+ ],
+ "Home-based lazy release consistency": [
+  [
+   "home-based lazy release consistency",
+   null
+  ],
+  [
+   "hlrc",
+   null
+  ]
+ ],
+ "ARMv9 memory model": [
+  [
+   "armv9 memory model",
+   null
+  ]
+ ],
+ "RCpc": [
+  [
+   "rcpc",
+   null
+  ]
+ ],
+ "SPARC RMO": [
+  [
+   "relaxed memory order",
+   null
+  ],
+  [
+   "rmo",
+   "sparc"
+  ]
+ ],
+ "C# memory model": [
+  [
+   "c# memory model",
+   null
+  ],
+  [
+   "csharp memory model",
+   null
+  ]
+ ],
+ "RISC-V RVTSO": [
+  [
+   "rvtso",
+   null
+  ]
+ ],
+ "Strict consistency": [
+  [
+   "strict consistency",
+   "memory"
+  ]
+ ],
+ "LoongArch memory model": [
+  [
+   "loongarch memory model",
+   null
+  ]
+ ],
+ "Java memory model": [
+  [
+   "java memory model",
+   null
+  ],
+  [
+   "jsr-133",
+   null
+  ],
+  [
+   "jmm",
+   "java"
+  ]
+ ],
+ "Processor consistency": [
+  [
+   "processor consistency",
+   null
+  ]
+ ],
+ "C++11 memory model": [
+  [
+   "c++11 memory model",
+   null
+  ],
+  [
+   "c++ memory model",
+   null
+  ],
+  [
+   "c11 memory model",
+   null
+  ]
+ ],
+ "HRF-direct": [
+  [
+   "hrf-direct",
+   null
+  ]
+ ],
+ "ARMv7 memory model": [
+  [
+   "armv7 memory model",
+   null
+  ],
+  [
+   "arm v7 memory model",
+   null
+  ]
+ ],
+ "SPARC PSO": [
+  [
+   "partial store order",
+   null
+  ],
+  [
+   "pso",
+   "sparc"
+  ],
+  [
+   "partial store ordering",
+   null
+  ]
+ ],
+ "Original Java memory model": [
+  [
+   "original java memory model",
+   null
+  ]
+ ],
+ "x86-TSO": [
+  [
+   "x86-tso",
+   null
+  ],
+  [
+   "total store order",
+   null
+  ],
+  [
+   "total store ordering",
+   null
+  ]
+ ],
+ "Lazy caching": [
+  [
+   "lazy caching",
+   "consistency"
+  ]
+ ],
+ "JavaScript memory model": [
+  [
+   "javascript memory model",
+   null
+  ],
+  [
+   "ecmascript memory model",
+   null
+  ]
+ ],
+ "Vulkan memory model": [
+  [
+   "vulkan memory model",
+   null
+  ]
+ ]
+}

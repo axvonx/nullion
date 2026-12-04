@@ -1,0 +1,420 @@
+{
+ "VHDL-AMS": [
+  [
+   "vhdl-ams",
+   null
+  ]
+ ],
+ "Spade": [
+  [
+   "spade",
+   "fpga"
+  ]
+ ],
+ "ForSyDe": [
+  [
+   "forsyde",
+   null
+  ]
+ ],
+ "Verilog-AMS": [
+  [
+   "verilog-ams",
+   null
+  ],
+  [
+   "vams",
+   "verilog"
+  ]
+ ],
+ "Verilog-A": [
+  [
+   "verilog-a",
+   null
+  ]
+ ],
+ "Bluespec": [
+  [
+   "bluespec",
+   null
+  ],
+  [
+   "bsv",
+   "bluespec"
+  ]
+ ],
+ "Dahlia": [
+  [
+   "dahlia",
+   "accelerator"
+  ]
+ ],
+ "Silice": [
+  [
+   "silice",
+   "fpga"
+  ]
+ ],
+ "SystemRDL": [
+  [
+   "systemrdl",
+   null
+  ]
+ ],
+ "ISPS": [
+  [
+   "isps",
+   "instruction"
+  ],
+  [
+   "instruction set processor specifications",
+   null
+  ]
+ ],
+ "ABEL": [
+  [
+   "abel",
+   "pld"
+  ],
+  [
+   "advanced boolean expression language",
+   null
+  ]
+ ],
+ "Balsa": [
+  [
+   "balsa",
+   "asynchronous"
+  ]
+ ],
+ "Tangram": [
+  [
+   "tangram",
+   "asynchronous"
+  ]
+ ],
+ "Chisel": [
+  [
+   "chisel",
+   "hardware"
+  ],
+  [
+   "chisel3",
+   null
+  ],
+  [
+   "chisel",
+   "scala"
+  ]
+ ],
+ "Pyrope": [
+  [
+   "pyrope",
+   "hardware"
+  ]
+ ],
+ "Hardcaml": [
+  [
+   "hardcaml",
+   null
+  ]
+ ],
+ "Silage": [
+  [
+   "silage",
+   "dsp"
+  ]
+ ],
+ "Ruby HDL": [
+  [
+   "ruby",
+   "hdl"
+  ]
+ ],
+ "CHP": [
+  [
+   "communicating hardware processes",
+   null
+  ],
+  [
+   "chp",
+   "asynchronous"
+  ]
+ ],
+ "Hydra": [
+  [
+   "hydra",
+   "hdl"
+  ]
+ ],
+ "HDL-A": [
+  [
+   "hdl-a",
+   null
+  ]
+ ],
+ "Magma": [
+  [
+   "magma",
+   "hardware"
+  ]
+ ],
+ "Lava": [
+  [
+   "lava",
+   "fpga"
+  ]
+ ],
+ "SystemC": [
+  [
+   "systemc",
+   null
+  ]
+ ],
+ "AHDL": [
+  [
+   "ahdl",
+   null
+  ],
+  [
+   "altera hardware description language",
+   null
+  ]
+ ],
+ "AHPL": [
+  [
+   "ahpl",
+   null
+  ],
+  [
+   "a hardware programming language",
+   null
+  ]
+ ],
+ "PALASM": [
+  [
+   "palasm",
+   null
+  ]
+ ],
+ "MIMOLA": [
+  [
+   "mimola",
+   null
+  ]
+ ],
+ "Lola": [
+  [
+   "lola",
+   "hdl"
+  ]
+ ],
+ "Network Definition Language": [
+  [
+   "network definition language",
+   "hardware"
+  ]
+ ],
+ "SystemC AMS": [
+  [
+   "systemc ams",
+   null
+  ]
+ ],
+ "RustHDL": [
+  [
+   "rusthdl",
+   null
+  ]
+ ],
+ "MAST": [
+  [
+   "mast",
+   "saber"
+  ]
+ ],
+ "VHDL": [
+  [
+   "vhdl",
+   null
+  ],
+  [
+   "vhsic hardware description language",
+   null
+  ]
+ ],
+ "SystemVerilog": [
+  [
+   "systemverilog",
+   null
+  ],
+  [
+   "system verilog",
+   null
+  ]
+ ],
+ "CONLAN": [
+  [
+   "conlan",
+   null
+  ]
+ ],
+ "TL-Verilog": [
+  [
+   "tl-verilog",
+   null
+  ],
+  [
+   "transaction-level verilog",
+   null
+  ],
+  [
+   "tlv",
+   "verilog"
+  ]
+ ],
+ "VerilogCSP": [
+  [
+   "verilogcsp",
+   null
+  ]
+ ],
+ "Gezel": [
+  [
+   "gezel",
+   null
+  ]
+ ],
+ "SpinalHDL": [
+  [
+   "spinalhdl",
+   null
+  ]
+ ],
+ "Kami": [
+  [
+   "kami",
+   "coq"
+  ]
+ ],
+ "Clash": [
+  [
+   "clash",
+   "haskell"
+  ]
+ ],
+ "MyHDL": [
+  [
+   "myhdl",
+   null
+  ]
+ ],
+ "Filament": [
+  [
+   "filament",
+   "hardware"
+  ]
+ ],
+ "PyMTL": [
+  [
+   "pymtl",
+   null
+  ]
+ ],
+ "UDL/I": [
+  [
+   "udl/i",
+   null
+  ]
+ ],
+ "SpecC": [
+  [
+   "specc",
+   null
+  ]
+ ],
+ "Amaranth": [
+  [
+   "amaranth",
+   "hdl"
+  ],
+  [
+   "nmigen",
+   null
+  ]
+ ],
+ "Verilog": [
+  [
+   "verilog",
+   null
+  ]
+ ],
+ "SpecCharts": [
+  [
+   "speccharts",
+   null
+  ]
+ ],
+ "HILO": [
+  [
+   "hilo",
+   "hdl"
+  ]
+ ],
+ "PyRTL": [
+  [
+   "pyrtl",
+   null
+  ]
+ ],
+ "CUPL": [
+  [
+   "cupl",
+   null
+  ],
+  [
+   "common universal programming language",
+   null
+  ]
+ ],
+ "Superlog": [
+  [
+   "superlog",
+   null
+  ]
+ ],
+ "Handel-C": [
+  [
+   "handel-c",
+   null
+  ]
+ ],
+ "JHDL": [
+  [
+   "jhdl",
+   null
+  ]
+ ],
+ "Kôika": [
+  [
+   "koika",
+   null
+  ],
+  [
+   "kôika",
+   null
+  ]
+ ],
+ "HardwareC": [
+  [
+   "hardwarec",
+   null
+  ]
+ ],
+ "Migen": [
+  [
+   "migen",
+   null
+  ]
+ ]
+}

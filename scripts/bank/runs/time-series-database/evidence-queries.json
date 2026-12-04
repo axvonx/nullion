@@ -1,0 +1,506 @@
+{
+ "pg_timeseries": [
+  [
+   "pg_timeseries",
+   null
+  ]
+ ],
+ "Canary Historian": [
+  [
+   "canary historian",
+   null
+  ],
+  [
+   "canary labs",
+   "historian"
+  ]
+ ],
+ "Druid": [
+  [
+   "apache druid",
+   null
+  ],
+  [
+   "druid",
+   "olap"
+  ],
+  [
+   "druid",
+   "segments"
+  ]
+ ],
+ "InfluxDB IOx": [
+  [
+   "influxdb iox",
+   null
+  ],
+  [
+   "iox",
+   "influxdb"
+  ],
+  [
+   "iox",
+   "datafusion"
+  ]
+ ],
+ "Riak TS": [
+  [
+   "riak ts",
+   null
+  ],
+  [
+   "riak timeseries",
+   null
+  ]
+ ],
+ "VictoriaMetrics": [
+  [
+   "victoriametrics",
+   null
+  ],
+  [
+   "victoria metrics",
+   null
+  ]
+ ],
+ "Proficy Historian": [
+  [
+   "proficy historian",
+   null
+  ]
+ ],
+ "DalmatinerDB": [
+  [
+   "dalmatinerdb",
+   null
+  ]
+ ],
+ "Hawkular Metrics": [
+  [
+   "hawkular metrics",
+   null
+  ]
+ ],
+ "Wonderware Historian": [
+  [
+   "wonderware historian",
+   null
+  ],
+  [
+   "aveva historian",
+   null
+  ]
+ ],
+ "QuestDB": [
+  [
+   "questdb",
+   null
+  ]
+ ],
+ "ClickHouse": [
+  [
+   "clickhouse",
+   null
+  ]
+ ],
+ "Gnocchi": [
+  [
+   "gnocchi",
+   "openstack"
+  ],
+  [
+   "gnocchi",
+   "timeseries"
+  ]
+ ],
+ "M3DB": [
+  [
+   "m3db",
+   null
+  ]
+ ],
+ "Cyanite": [
+  [
+   "cyanite",
+   "graphite"
+  ],
+  [
+   "cyanite",
+   "cassandra"
+  ]
+ ],
+ "TSM": [
+  [
+   "tsm",
+   "influxdb"
+  ],
+  [
+   "tsm",
+   "engine"
+  ]
+ ],
+ "SiriDB": [
+  [
+   "siridb",
+   null
+  ]
+ ],
+ "PHD Historian": [
+  [
+   "phd historian",
+   null
+  ],
+  [
+   "honeywell phd",
+   null
+  ],
+  [
+   "process history database",
+   null
+  ]
+ ],
+ "IRONdb": [
+  [
+   "irondb",
+   null
+  ],
+  [
+   "circonus irondb",
+   null
+  ]
+ ],
+ "Timestream for InfluxDB": [
+  [
+   "timestream for influxdb",
+   null
+  ]
+ ],
+ "Prometheus": [
+  [
+   "prometheus",
+   "metrics"
+  ],
+  [
+   "prometheus tsdb",
+   null
+  ],
+  [
+   "prometheus",
+   "monitoring"
+  ]
+ ],
+ "TDengine": [
+  [
+   "tdengine",
+   null
+  ],
+  [
+   "taos",
+   "timeseries"
+  ]
+ ],
+ "Blueflood": [
+  [
+   "blueflood",
+   null
+  ]
+ ],
+ "TsFile": [
+  [
+   "tsfile",
+   null
+  ]
+ ],
+ "Gorilla": [
+  [
+   "gorilla",
+   "facebook"
+  ],
+  [
+   "gorilla",
+   "timeseries"
+  ],
+  [
+   "gorilla",
+   "compression"
+  ]
+ ],
+ "Arctic": [
+  [
+   "arctic",
+   "mongodb"
+  ],
+  [
+   "arctic",
+   "timeseries"
+  ]
+ ],
+ "Amazon Timestream": [
+  [
+   "amazon timestream",
+   null
+  ],
+  [
+   "aws timestream",
+   null
+  ],
+  [
+   "timestream",
+   null
+  ]
+ ],
+ "InfluxDB": [
+  [
+   "influxdb",
+   null
+  ],
+  [
+   "influx",
+   "timeseries"
+  ]
+ ],
+ "Warp 10": [
+  [
+   "warp 10",
+   "timeseries"
+  ],
+  [
+   "warp10",
+   "timeseries"
+  ]
+ ],
+ "KairosDB": [
+  [
+   "kairosdb",
+   null
+  ]
+ ],
+ "Monarch": [
+  [
+   "monarch",
+   "google"
+  ],
+  [
+   "monarch",
+   "timeseries"
+  ]
+ ],
+ "Ceres": [
+  [
+   "ceres",
+   "graphite"
+  ],
+  [
+   "ceres",
+   "timeseries"
+  ]
+ ],
+ "PI System": [
+  [
+   "pi system",
+   "osisoft"
+  ],
+  [
+   "osisoft pi",
+   null
+  ],
+  [
+   "aveva pi",
+   null
+  ]
+ ],
+ "Beringei": [
+  [
+   "beringei",
+   null
+  ]
+ ],
+ "Timely": [
+  [
+   "timely",
+   "accumulo"
+  ],
+  [
+   "timely",
+   "nsa"
+  ]
+ ],
+ "openGemini": [
+  [
+   "opengemini",
+   null
+  ]
+ ],
+ "FiloDB": [
+  [
+   "filodb",
+   null
+  ]
+ ],
+ "Akumuli": [
+  [
+   "akumuli",
+   null
+  ]
+ ],
+ "ModelarDB": [
+  [
+   "modelardb",
+   null
+  ]
+ ],
+ "GridDB": [
+  [
+   "griddb",
+   null
+  ]
+ ],
+ "TimescaleDB": [
+  [
+   "timescaledb",
+   null
+  ],
+  [
+   "timescale",
+   "postgres"
+  ]
+ ],
+ "Grafana Mimir": [
+  [
+   "grafana mimir",
+   null
+  ],
+  [
+   "mimir",
+   "prometheus"
+  ]
+ ],
+ "CeresDB": [
+  [
+   "ceresdb",
+   null
+  ]
+ ],
+ "Graphite": [
+  [
+   "graphite",
+   "metrics"
+  ],
+  [
+   "graphite",
+   "whisper"
+  ],
+  [
+   "graphite",
+   "carbon"
+  ]
+ ],
+ "Azure Data Explorer": [
+  [
+   "azure data explorer",
+   null
+  ],
+  [
+   "kusto",
+   "azure"
+  ],
+  [
+   "adx",
+   "kusto"
+  ]
+ ],
+ "OpenTSDB": [
+  [
+   "opentsdb",
+   null
+  ]
+ ],
+ "BTrDB": [
+  [
+   "btrdb",
+   null
+  ]
+ ],
+ "Whisper": [
+  [
+   "whisper",
+   "graphite"
+  ],
+  [
+   "whisper",
+   "carbon"
+  ]
+ ],
+ "DolphinDB": [
+  [
+   "dolphindb",
+   null
+  ]
+ ],
+ "Cortex": [
+  [
+   "cortex",
+   "prometheus"
+  ],
+  [
+   "cortex",
+   "metrics"
+  ]
+ ],
+ "Apache IoTDB": [
+  [
+   "apache iotdb",
+   null
+  ],
+  [
+   "iotdb",
+   null
+  ]
+ ],
+ "GreptimeDB": [
+  [
+   "greptimedb",
+   null
+  ]
+ ],
+ "Atlas": [
+  [
+   "netflix atlas",
+   null
+  ],
+  [
+   "atlas",
+   "netflix"
+  ]
+ ],
+ "Chronix": [
+  [
+   "chronix",
+   "timeseries"
+  ],
+  [
+   "chronix",
+   "solr"
+  ]
+ ],
+ "RRDtool": [
+  [
+   "rrdtool",
+   null
+  ],
+  [
+   "round robin database",
+   null
+  ],
+  [
+   "rrd",
+   "graphs"
+  ]
+ ],
+ "QuasarDB": [
+  [
+   "quasardb",
+   null
+  ]
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "Petitboot": [
+  [
+   "petitboot",
+   null
+  ]
+ ],
+ "efilinux": [
+  [
+   "efilinux",
+   null
+  ]
+ ],
+ "boot0": [
+  [
+   "boot0",
+   "boot"
+  ],
+  [
+   "boot0",
+   "freebsd"
+  ]
+ ],
+ "Clover": [
+  [
+   "clover",
+   "bootloader"
+  ],
+  [
+   "clover",
+   "hackintosh"
+  ],
+  [
+   "clover",
+   "efi"
+  ]
+ ],
+ "rEFIt": [
+  [
+   "refit",
+   "efi"
+  ],
+  [
+   "refit",
+   "boot"
+  ]
+ ],
+ "MCUboot": [
+  [
+   "mcuboot",
+   null
+  ]
+ ],
+ "SYSLINUX": [
+  [
+   "syslinux",
+   null
+  ],
+  [
+   "isolinux",
+   null
+  ],
+  [
+   "extlinux",
+   null
+  ]
+ ],
+ "Limine": [
+  [
+   "limine",
+   "boot"
+  ],
+  [
+   "limine bootloader",
+   null
+  ]
+ ],
+ "aboot": [
+  [
+   "aboot",
+   "alpha"
+  ],
+  [
+   "aboot",
+   "boot"
+  ]
+ ],
+ "boot.efi": [
+  [
+   "boot.efi",
+   null
+  ]
+ ],
+ "Etherboot": [
+  [
+   "etherboot",
+   null
+  ]
+ ],
+ "Windows Boot Manager": [
+  [
+   "windows boot manager",
+   null
+  ],
+  [
+   "bootmgr",
+   null
+  ]
+ ],
+ "boot1": [
+  [
+   "boot1",
+   "freebsd"
+  ],
+  [
+   "boot1",
+   "boot"
+  ]
+ ],
+ "Gujin": [
+  [
+   "gujin",
+   null
+  ]
+ ],
+ "PXELINUX": [
+  [
+   "pxelinux",
+   null
+  ]
+ ],
+ "winload": [
+  [
+   "winload.exe",
+   null
+  ],
+  [
+   "winload",
+   "windows"
+  ],
+  [
+   "winload.efi",
+   null
+  ]
+ ],
+ "BootMagic": [
+  [
+   "bootmagic",
+   "partition"
+  ],
+  [
+   "bootmagic",
+   "boot"
+  ]
+ ],
+ "iPXE": [
+  [
+   "ipxe",
+   null
+  ],
+  [
+   "gpxe",
+   null
+  ]
+ ],
+ "Depthcharge": [
+  [
+   "depthcharge",
+   "chromebook"
+  ],
+  [
+   "depthcharge",
+   "coreboot"
+  ],
+  [
+   "depthcharge",
+   "bootloader"
+  ]
+ ],
+ "BOOTX": [
+  [
+   "bootx",
+   "openfirmware"
+  ],
+  [
+   "bootx",
+   "powerpc"
+  ]
+ ],
+ "barebox": [
+  [
+   "barebox",
+   null
+  ]
+ ],
+ "RouterBOOT": [
+  [
+   "routerboot",
+   null
+  ]
+ ],
+ "SILO": [
+  [
+   "silo",
+   "sparc"
+  ],
+  [
+   "sparc improved boot loader",
+   null
+  ]
+ ],
+ "MILO": [
+  [
+   "milo",
+   "alpha"
+  ],
+  [
+   "milo",
+   "bootloader"
+  ]
+ ],
+ "systemd-boot": [
+  [
+   "systemd-boot",
+   null
+  ],
+  [
+   "gummiboot",
+   null
+  ],
+  [
+   "sd-boot",
+   "boot"
+  ]
+ ],
+ "GRUB": [
+  [
+   "grub",
+   "bootloader"
+  ],
+  [
+   "grub2",
+   null
+  ],
+  [
+   "gnu grub",
+   null
+  ]
+ ],
+ "arcboot": [
+  [
+   "arcboot",
+   null
+  ]
+ ],
+ "Chameleon": [
+  [
+   "chameleon",
+   "bootloader"
+  ],
+  [
+   "chameleon",
+   "hackintosh"
+  ],
+  [
+   "chameleon",
+   "boot"
+  ]
+ ],
+ "arcload": [
+  [
+   "arcload",
+   null
+  ]
+ ],
+ "m1n1": [
+  [
+   "m1n1",
+   null
+  ]
+ ],
+ "LOADLIN": [
+  [
+   "loadlin",
+   null
+  ]
+ ],
+ "GRUB stage 1": [
+  [
+   "grub stage 1",
+   null
+  ],
+  [
+   "grub stage1",
+   null
+  ]
+ ],
+ "Cromwell": [
+  [
+   "cromwell",
+   "xbox"
+  ],
+  [
+   "cromwell",
+   "bootloader"
+  ]
+ ],
+ "OpenCore": [
+  [
+   "opencore",
+   "boot"
+  ],
+  [
+   "opencore",
+   "hackintosh"
+  ],
+  [
+   "opencore",
+   "macos"
+  ]
+ ],
+ "rEFInd": [
+  [
+   "refind",
+   "bootloader"
+  ]
+ ],
+ "LILO": [
+  [
+   "lilo",
+   "boot"
+  ],
+  [
+   "linux loader",
+   null
+  ]
+ ],
+ "GRUB Legacy": [
+  [
+   "grub legacy",
+   null
+  ]
+ ],
+ "pxegrub": [
+  [
+   "pxegrub",
+   null
+  ]
+ ],
+ "GRUB stage 1.5": [
+  [
+   "grub stage 1.5",
+   null
+  ],
+  [
+   "grub stage1.5",
+   null
+  ]
+ ],
+ "pxeboot": [
+  [
+   "pxeboot",
+   null
+  ]
+ ],
+ "BeOS Boot Manager": [
+  [
+   "beos boot manager",
+   null
+  ]
+ ],
+ "U-Boot SPL": [
+  [
+   "u-boot spl",
+   null
+  ],
+  [
+   "uboot spl",
+   null
+  ],
+  [
+   "secondary program loader",
+   null
+  ]
+ ],
+ "Plop Boot Manager": [
+  [
+   "plop boot manager",
+   null
+  ],
+  [
+   "plpbt",
+   null
+  ]
+ ],
+ "OS/2 Boot Manager": [
+  [
+   "os/2 boot manager",
+   null
+  ]
+ ],
+ "Yaboot": [
+  [
+   "yaboot",
+   null
+  ]
+ ],
+ "RedBoot": [
+  [
+   "redboot",
+   null
+  ]
+ ],
+ "ZFSBootMenu": [
+  [
+   "zfsbootmenu",
+   null
+  ]
+ ],
+ "gptboot": [
+  [
+   "gptboot",
+   null
+  ]
+ ],
+ "Quik": [
+  [
+   "quik",
+   "powerpc"
+  ],
+  [
+   "quik",
+   "boot"
+  ]
+ ],
+ "pygrub": [
+  [
+   "pygrub",
+   null
+  ]
+ ],
+ "XOSL": [
+  [
+   "xosl",
+   null
+  ],
+  [
+   "extended operating system loader",
+   null
+  ]
+ ],
+ "boot2": [
+  [
+   "boot2",
+   "freebsd"
+  ],
+  [
+   "boot2",
+   "boot"
+  ]
+ ],
+ "FreeLoader": [
+  [
+   "freeldr",
+   null
+  ],
+  [
+   "freeloader",
+   "reactos"
+  ]
+ ],
+ "GRUB4DOS": [
+  [
+   "grub4dos",
+   null
+  ]
+ ],
+ "NTLDR": [
+  [
+   "ntldr",
+   null
+  ],
+  [
+   "nt loader",
+   null
+  ],
+  [
+   "nt os loader",
+   null
+  ]
+ ],
+ "iBoot": [
+  [
+   "iboot",
+   "apple"
+  ],
+  [
+   "iboot",
+   "boot"
+  ],
+  [
+   "iboot",
+   "ios"
+  ]
+ ],
+ "bootblk": [
+  [
+   "bootblk",
+   null
+  ]
+ ],
+ "U-Boot": [
+  [
+   "u-boot",
+   null
+  ],
+  [
+   "uboot",
+   null
+  ],
+  [
+   "das u-boot",
+   null
+  ]
+ ],
+ "HP-UX ISL": [
+  [
+   "initial system loader",
+   null
+  ],
+  [
+   "isl",
+   "hp-ux"
+  ]
+ ],
+ "ELILO": [
+  [
+   "elilo",
+   null
+  ]
+ ],
+ "TrustedGRUB2": [
+  [
+   "trustedgrub2",
+   null
+  ],
+  [
+   "trusted grub2",
+   null
+  ]
+ ]
+}

@@ -1,0 +1,706 @@
+{
+ "AF_WANPIPE": [
+  [
+   "af_wanpipe",
+   null
+  ],
+  [
+   "pf_wanpipe",
+   null
+  ]
+ ],
+ "AF_NETBEUI": [
+  [
+   "af_netbeui",
+   null
+  ],
+  [
+   "netbeui",
+   "socket"
+  ]
+ ],
+ "AF_BLUETOOTH": [
+  [
+   "af_bluetooth",
+   null
+  ],
+  [
+   "pf_bluetooth",
+   null
+  ]
+ ],
+ "AF_UNIX": [
+  [
+   "af_unix",
+   null
+  ],
+  [
+   "unix domain socket",
+   null
+  ],
+  [
+   "af_local",
+   null
+  ]
+ ],
+ "AF_ATM": [
+  [
+   "af_atm",
+   null
+  ],
+  [
+   "pf_atm",
+   null
+  ]
+ ],
+ "AF_ROSE": [
+  [
+   "af_rose",
+   null
+  ],
+  [
+   "pf_rose",
+   null
+  ]
+ ],
+ "AF_ECMA": [
+  [
+   "af_ecma",
+   null
+  ]
+ ],
+ "AF_DECnet": [
+  [
+   "af_decnet",
+   null
+  ],
+  [
+   "pf_decnet",
+   null
+  ],
+  [
+   "decnet",
+   "socket"
+  ]
+ ],
+ "AF_ATMPVC": [
+  [
+   "af_atmpvc",
+   null
+  ],
+  [
+   "pf_atmpvc",
+   null
+  ]
+ ],
+ "AF_SNA": [
+  [
+   "af_sna",
+   null
+  ],
+  [
+   "pf_sna",
+   null
+  ],
+  [
+   "sna",
+   "socket"
+  ]
+ ],
+ "AF_PHONET": [
+  [
+   "af_phonet",
+   null
+  ],
+  [
+   "pf_phonet",
+   null
+  ],
+  [
+   "phonet",
+   "socket"
+  ]
+ ],
+ "AF_NETLINK": [
+  [
+   "af_netlink",
+   null
+  ],
+  [
+   "netlink socket",
+   null
+  ],
+  [
+   "pf_netlink",
+   null
+  ]
+ ],
+ "AF_IRDA": [
+  [
+   "af_irda",
+   null
+  ],
+  [
+   "pf_irda",
+   null
+  ],
+  [
+   "irda",
+   "socket"
+  ]
+ ],
+ "AF_ISDN": [
+  [
+   "af_isdn",
+   null
+  ],
+  [
+   "pf_isdn",
+   null
+  ]
+ ],
+ "AF_MCTP": [
+  [
+   "af_mctp",
+   null
+  ],
+  [
+   "pf_mctp",
+   null
+  ],
+  [
+   "mctp",
+   "socket"
+  ]
+ ],
+ "AF_ECONET": [
+  [
+   "af_econet",
+   null
+  ],
+  [
+   "pf_econet",
+   null
+  ],
+  [
+   "econet",
+   "socket"
+  ]
+ ],
+ "AF_CAN": [
+  [
+   "af_can",
+   null
+  ],
+  [
+   "socketcan",
+   null
+  ],
+  [
+   "pf_can",
+   null
+  ]
+ ],
+ "AF_NETGRAPH": [
+  [
+   "af_netgraph",
+   null
+  ],
+  [
+   "pf_netgraph",
+   null
+  ],
+  [
+   "netgraph",
+   "socket"
+  ]
+ ],
+ "AF_AX25": [
+  [
+   "af_ax25",
+   null
+  ],
+  [
+   "pf_ax25",
+   null
+  ],
+  [
+   "ax25",
+   "socket"
+  ]
+ ],
+ "AF_HYLINK": [
+  [
+   "af_hylink",
+   null
+  ],
+  [
+   "pf_hylink",
+   null
+  ]
+ ],
+ "AF_APPLETALK": [
+  [
+   "af_appletalk",
+   null
+  ],
+  [
+   "pf_appletalk",
+   null
+  ],
+  [
+   "atalk",
+   "socket"
+  ]
+ ],
+ "AF_IPX": [
+  [
+   "af_ipx",
+   null
+  ],
+  [
+   "pf_ipx",
+   null
+  ],
+  [
+   "ipx",
+   "socket"
+  ]
+ ],
+ "AF_SMC": [
+  [
+   "af_smc",
+   null
+  ],
+  [
+   "pf_smc",
+   null
+  ],
+  [
+   "smc",
+   "socket"
+  ]
+ ],
+ "AF_CCITT": [
+  [
+   "af_ccitt",
+   null
+  ],
+  [
+   "ccitt",
+   "socket"
+  ]
+ ],
+ "AF_X25": [
+  [
+   "af_x25",
+   null
+  ],
+  [
+   "pf_x25",
+   null
+  ],
+  [
+   "x25",
+   "socket"
+  ]
+ ],
+ "AF_RDS": [
+  [
+   "af_rds",
+   null
+  ],
+  [
+   "pf_rds",
+   null
+  ],
+  [
+   "reliable datagram sockets",
+   null
+  ]
+ ],
+ "AF_NETROM": [
+  [
+   "af_netrom",
+   null
+  ],
+  [
+   "pf_netrom",
+   null
+  ],
+  [
+   "net/rom",
+   "socket"
+  ]
+ ],
+ "AF_BTH": [
+  [
+   "af_bth",
+   null
+  ]
+ ],
+ "AF_LLC": [
+  [
+   "af_llc",
+   null
+  ],
+  [
+   "pf_llc",
+   null
+  ]
+ ],
+ "AF_NETBIOS": [
+  [
+   "af_netbios",
+   null
+  ],
+  [
+   "netbios",
+   "socket"
+  ]
+ ],
+ "AF_ASH": [
+  [
+   "af_ash",
+   null
+  ]
+ ],
+ "AF_INET6": [
+  [
+   "af_inet6",
+   null
+  ],
+  [
+   "pf_inet6",
+   null
+  ]
+ ],
+ "AF_CHAOS": [
+  [
+   "af_chaos",
+   null
+  ],
+  [
+   "pf_chaos",
+   null
+  ],
+  [
+   "chaosnet",
+   "socket"
+  ]
+ ],
+ "AF_CAIF": [
+  [
+   "af_caif",
+   null
+  ],
+  [
+   "pf_caif",
+   null
+  ]
+ ],
+ "AF_SYSTEM": [
+  [
+   "af_system",
+   null
+  ],
+  [
+   "pf_system",
+   null
+  ]
+ ],
+ "AF_PPPOX": [
+  [
+   "af_pppox",
+   null
+  ],
+  [
+   "pf_pppox",
+   null
+  ],
+  [
+   "pppox",
+   null
+  ]
+ ],
+ "AF_IUCV": [
+  [
+   "af_iucv",
+   null
+  ],
+  [
+   "pf_iucv",
+   null
+  ],
+  [
+   "iucv",
+   "socket"
+  ]
+ ],
+ "AF_IEEE802154": [
+  [
+   "af_ieee802154",
+   null
+  ],
+  [
+   "pf_ieee802154",
+   null
+  ]
+ ],
+ "AF_HYPERV": [
+  [
+   "af_hyperv",
+   null
+  ],
+  [
+   "hyper-v sockets",
+   null
+  ]
+ ],
+ "AF_ALG": [
+  [
+   "af_alg",
+   null
+  ],
+  [
+   "pf_alg",
+   null
+  ]
+ ],
+ "AF_ROUTE": [
+  [
+   "af_route",
+   null
+  ],
+  [
+   "pf_route",
+   null
+  ],
+  [
+   "routing socket",
+   null
+  ]
+ ],
+ "AF_DLI": [
+  [
+   "af_dli",
+   null
+  ],
+  [
+   "pf_dli",
+   null
+  ]
+ ],
+ "AF_LAT": [
+  [
+   "af_lat",
+   null
+  ],
+  [
+   "pf_lat",
+   null
+  ],
+  [
+   "local area transport",
+   null
+  ]
+ ],
+ "AF_INET": [
+  [
+   "af_inet",
+   null
+  ],
+  [
+   "pf_inet",
+   null
+  ]
+ ],
+ "AF_RXRPC": [
+  [
+   "af_rxrpc",
+   null
+  ],
+  [
+   "pf_rxrpc",
+   null
+  ],
+  [
+   "rxrpc",
+   "socket"
+  ]
+ ],
+ "AF_NDRV": [
+  [
+   "af_ndrv",
+   null
+  ],
+  [
+   "pf_ndrv",
+   null
+  ]
+ ],
+ "AF_PACKET": [
+  [
+   "af_packet",
+   null
+  ],
+  [
+   "pf_packet",
+   null
+  ]
+ ],
+ "AF_LINK": [
+  [
+   "af_link",
+   null
+  ],
+  [
+   "pf_link",
+   null
+  ]
+ ],
+ "AF_KCM": [
+  [
+   "af_kcm",
+   null
+  ],
+  [
+   "pf_kcm",
+   null
+  ],
+  [
+   "kernel connection multiplexor",
+   null
+  ]
+ ],
+ "AF_NS": [
+  [
+   "af_ns",
+   null
+  ],
+  [
+   "pf_ns",
+   null
+  ],
+  [
+   "xns",
+   "socket"
+  ]
+ ],
+ "AF_PUP": [
+  [
+   "af_pup",
+   null
+  ],
+  [
+   "pf_pup",
+   null
+  ]
+ ],
+ "AF_ATMSVC": [
+  [
+   "af_atmsvc",
+   null
+  ],
+  [
+   "pf_atmsvc",
+   null
+  ]
+ ],
+ "AF_NFC": [
+  [
+   "af_nfc",
+   null
+  ],
+  [
+   "pf_nfc",
+   null
+  ]
+ ],
+ "AF_NATM": [
+  [
+   "af_natm",
+   null
+  ],
+  [
+   "pf_natm",
+   null
+  ]
+ ],
+ "AF_VSOCK": [
+  [
+   "af_vsock",
+   null
+  ],
+  [
+   "vsock",
+   null
+  ],
+  [
+   "pf_vsock",
+   null
+  ]
+ ],
+ "AF_XDP": [
+  [
+   "af_xdp",
+   null
+  ],
+  [
+   "pf_xdp",
+   null
+  ],
+  [
+   "xdp",
+   "socket"
+  ]
+ ],
+ "AF_IMPLINK": [
+  [
+   "af_implink",
+   null
+  ],
+  [
+   "pf_implink",
+   null
+  ]
+ ],
+ "AF_KEY": [
+  [
+   "af_key",
+   null
+  ],
+  [
+   "pf_key",
+   null
+  ],
+  [
+   "pfkeyv2",
+   null
+  ]
+ ],
+ "AF_OSI": [
+  [
+   "af_osi",
+   null
+  ],
+  [
+   "pf_osi",
+   null
+  ]
+ ],
+ "AF_TIPC": [
+  [
+   "af_tipc",
+   null
+  ],
+  [
+   "pf_tipc",
+   null
+  ],
+  [
+   "tipc",
+   "socket"
+  ]
+ ]
+}

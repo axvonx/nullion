@@ -1,0 +1,586 @@
+{
+ "SDEV": [
+  [
+   "sdev",
+   "acpi"
+  ],
+  [
+   "secure devices table",
+   null
+  ]
+ ],
+ "MPAM": [
+  [
+   "mpam",
+   "acpi"
+  ],
+  [
+   "memory partitioning and monitoring table",
+   null
+  ]
+ ],
+ "RGRT": [
+  [
+   "rgrt",
+   null
+  ],
+  [
+   "regulatory graphics resource table",
+   null
+  ]
+ ],
+ "DBG2": [
+  [
+   "dbg2",
+   null
+  ],
+  [
+   "debug port table 2",
+   null
+  ]
+ ],
+ "TPM2": [
+  [
+   "tpm2",
+   "acpi"
+  ],
+  [
+   "tpm2 table",
+   null
+  ]
+ ],
+ "PPTT": [
+  [
+   "pptt",
+   null
+  ],
+  [
+   "processor properties topology table",
+   null
+  ]
+ ],
+ "CEDT": [
+  [
+   "cedt",
+   null
+  ],
+  [
+   "cxl early discovery table",
+   null
+  ]
+ ],
+ "IVRS": [
+  [
+   "ivrs",
+   null
+  ],
+  [
+   "i/o virtualization reporting structure",
+   null
+  ]
+ ],
+ "SRAT": [
+  [
+   "srat",
+   "acpi"
+  ],
+  [
+   "system resource affinity table",
+   null
+  ]
+ ],
+ "ERST": [
+  [
+   "erst",
+   "acpi"
+  ],
+  [
+   "error record serialization table",
+   null
+  ]
+ ],
+ "PDTT": [
+  [
+   "pdtt",
+   null
+  ],
+  [
+   "platform debug trigger table",
+   null
+  ]
+ ],
+ "MADT": [
+  [
+   "madt",
+   null
+  ],
+  [
+   "multiple apic description table",
+   null
+  ]
+ ],
+ "BOOT": [
+  [
+   "boot",
+   "acpi"
+  ],
+  [
+   "simple boot flag table",
+   null
+  ]
+ ],
+ "DMAR": [
+  [
+   "dmar",
+   "acpi"
+  ],
+  [
+   "dma remapping table",
+   null
+  ]
+ ],
+ "ECDT": [
+  [
+   "ecdt",
+   null
+  ],
+  [
+   "embedded controller boot resources table",
+   null
+  ]
+ ],
+ "SPCR": [
+  [
+   "spcr",
+   null
+  ],
+  [
+   "serial port console redirection table",
+   null
+  ]
+ ],
+ "WSMT": [
+  [
+   "wsmt",
+   null
+  ],
+  [
+   "windows smm security mitigations table",
+   null
+  ]
+ ],
+ "IORT": [
+  [
+   "iort",
+   null
+  ],
+  [
+   "i/o remapping table",
+   "acpi"
+  ]
+ ],
+ "PHAT": [
+  [
+   "phat",
+   "acpi"
+  ],
+  [
+   "platform health assessment table",
+   null
+  ]
+ ],
+ "XSDT": [
+  [
+   "xsdt",
+   null
+  ],
+  [
+   "extended system description table",
+   null
+  ]
+ ],
+ "PCCT": [
+  [
+   "pcct",
+   null
+  ],
+  [
+   "platform communications channel table",
+   null
+  ]
+ ],
+ "FACS": [
+  [
+   "facs",
+   "acpi"
+  ],
+  [
+   "firmware acpi control structure",
+   null
+  ]
+ ],
+ "BGRT": [
+  [
+   "bgrt",
+   null
+  ],
+  [
+   "boot graphics resource table",
+   null
+  ]
+ ],
+ "EINJ": [
+  [
+   "einj",
+   null
+  ],
+  [
+   "error injection table",
+   "acpi"
+  ]
+ ],
+ "SLIC": [
+  [
+   "slic",
+   "acpi"
+  ],
+  [
+   "software licensing description table",
+   null
+  ]
+ ],
+ "HEST": [
+  [
+   "hest",
+   "acpi"
+  ],
+  [
+   "hardware error source table",
+   null
+  ]
+ ],
+ "SPMI": [
+  [
+   "spmi",
+   "acpi"
+  ]
+ ],
+ "WAET": [
+  [
+   "waet",
+   null
+  ],
+  [
+   "windows acpi emulated devices table",
+   null
+  ]
+ ],
+ "SSDT": [
+  [
+   "ssdt",
+   null
+  ],
+  [
+   "secondary system description table",
+   null
+  ]
+ ],
+ "RSDP": [
+  [
+   "rsdp",
+   "acpi"
+  ],
+  [
+   "root system description pointer",
+   null
+  ]
+ ],
+ "HMAT": [
+  [
+   "hmat",
+   null
+  ],
+  [
+   "heterogeneous memory attribute table",
+   null
+  ]
+ ],
+ "HPET": [
+  [
+   "hpet",
+   "acpi"
+  ],
+  [
+   "high precision event timer table",
+   null
+  ]
+ ],
+ "SLIT": [
+  [
+   "slit",
+   "acpi"
+  ],
+  [
+   "system locality information table",
+   null
+  ]
+ ],
+ "NFIT": [
+  [
+   "nfit",
+   null
+  ],
+  [
+   "nvdimm firmware interface table",
+   null
+  ]
+ ],
+ "BERT": [
+  [
+   "bert",
+   "acpi"
+  ],
+  [
+   "boot error record table",
+   null
+  ]
+ ],
+ "MSDM": [
+  [
+   "msdm",
+   null
+  ],
+  [
+   "microsoft data management table",
+   null
+  ]
+ ],
+ "MSCT": [
+  [
+   "msct",
+   null
+  ],
+  [
+   "maximum system characteristics table",
+   null
+  ]
+ ],
+ "RSDT": [
+  [
+   "rsdt",
+   null
+  ],
+  [
+   "root system description table",
+   null
+  ]
+ ],
+ "MPST": [
+  [
+   "mpst",
+   null
+  ],
+  [
+   "memory power state table",
+   null
+  ]
+ ],
+ "PBT": [
+  [
+   "pbt",
+   "acpi"
+  ],
+  [
+   "platform binary table",
+   null
+  ]
+ ],
+ "RAS2": [
+  [
+   "ras2",
+   "acpi"
+  ],
+  [
+   "ras2 feature table",
+   null
+  ]
+ ],
+ "WPBT": [
+  [
+   "wpbt",
+   null
+  ],
+  [
+   "windows platform binary table",
+   null
+  ]
+ ],
+ "FPDT": [
+  [
+   "fpdt",
+   null
+  ],
+  [
+   "firmware performance data table",
+   null
+  ]
+ ],
+ "APMT": [
+  [
+   "apmt",
+   null
+  ],
+  [
+   "arm performance monitoring unit table",
+   null
+  ]
+ ],
+ "CPEP": [
+  [
+   "cpep",
+   null
+  ],
+  [
+   "corrected platform error polling table",
+   null
+  ]
+ ],
+ "VFCT": [
+  [
+   "vfct",
+   null
+  ]
+ ],
+ "AEST": [
+  [
+   "aest",
+   null
+  ]
+ ],
+ "AGDI": [
+  [
+   "agdi",
+   null
+  ]
+ ],
+ "GTDT": [
+  [
+   "gtdt",
+   null
+  ],
+  [
+   "generic timer description table",
+   null
+  ]
+ ],
+ "LPIT": [
+  [
+   "lpit",
+   null
+  ],
+  [
+   "low power idle table",
+   null
+  ]
+ ],
+ "WDAT": [
+  [
+   "wdat",
+   null
+  ],
+  [
+   "watchdog action table",
+   null
+  ]
+ ],
+ "UEFI": [
+  [
+   "uefi",
+   "acpi"
+  ]
+ ],
+ "PSDT": [
+  [
+   "psdt",
+   null
+  ],
+  [
+   "persistent system description table",
+   null
+  ]
+ ],
+ "VIOT": [
+  [
+   "viot",
+   null
+  ],
+  [
+   "virtual i/o translation table",
+   null
+  ]
+ ],
+ "FADT": [
+  [
+   "fadt",
+   null
+  ],
+  [
+   "facp",
+   "acpi"
+  ],
+  [
+   "fixed acpi description table",
+   null
+  ]
+ ],
+ "DSDT": [
+  [
+   "dsdt",
+   null
+  ],
+  [
+   "differentiated system description table",
+   null
+  ]
+ ],
+ "CSRT": [
+  [
+   "csrt",
+   null
+  ],
+  [
+   "core system resource table",
+   null
+  ]
+ ],
+ "RASF": [
+  [
+   "rasf",
+   null
+  ],
+  [
+   "ras feature table",
+   "acpi"
+  ]
+ ],
+ "MAT": [
+  [
+   "mat",
+   "acpi"
+  ],
+  [
+   "memory attributes table",
+   null
+  ]
+ ],
+ "MCFG": [
+  [
+   "mcfg",
+   null
+  ],
+  [
+   "mcfg",
+   "acpi"
+  ]
+ ]
+}

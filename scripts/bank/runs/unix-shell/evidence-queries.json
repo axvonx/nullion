@@ -1,0 +1,460 @@
+{
+ "hush": [
+  [
+   "hush",
+   "busybox"
+  ],
+  [
+   "busybox hush",
+   null
+  ],
+  [
+   "hush shell",
+   null
+  ]
+ ],
+ "bash": [
+  [
+   "bash",
+   "shell"
+  ],
+  [
+   "gnu bash",
+   null
+  ],
+  [
+   "bourne again shell",
+   null
+  ]
+ ],
+ "pdksh": [
+  [
+   "pdksh",
+   null
+  ],
+  [
+   "public domain korn shell",
+   null
+  ],
+  [
+   "public domain ksh",
+   null
+  ]
+ ],
+ "xonsh": [
+  [
+   "xonsh",
+   null
+  ]
+ ],
+ "scsh": [
+  [
+   "scsh",
+   null
+  ],
+  [
+   "scheme shell",
+   null
+  ]
+ ],
+ "zsh": [
+  [
+   "zsh",
+   "shell"
+  ],
+  [
+   "z shell",
+   null
+  ]
+ ],
+ "Mashey shell": [
+  [
+   "mashey shell",
+   null
+  ]
+ ],
+ "ion": [
+  [
+   "ion shell",
+   null
+  ],
+  [
+   "ion",
+   "shell"
+  ]
+ ],
+ "ysh": [
+  [
+   "ysh",
+   "shell"
+  ],
+  [
+   "yorick shell",
+   null
+  ]
+ ],
+ "posh": [
+  [
+   "posh",
+   "debian"
+  ],
+  [
+   "policy-compliant ordinary shell",
+   null
+  ]
+ ],
+ "hotwire": [
+  [
+   "hotwire shell",
+   null
+  ],
+  [
+   "hotwire",
+   "shell"
+  ]
+ ],
+ "ksh88": [
+  [
+   "ksh88",
+   null
+  ]
+ ],
+ "nushell": [
+  [
+   "nushell",
+   null
+  ],
+  [
+   "nu shell",
+   null
+  ]
+ ],
+ "v7sh": [
+  [
+   "v7sh",
+   null
+  ]
+ ],
+ "dash": [
+  [
+   "dash",
+   "shell"
+  ],
+  [
+   "debian almquist shell",
+   null
+  ]
+ ],
+ "ksh93": [
+  [
+   "ksh93",
+   null
+  ],
+  [
+   "ast-ksh",
+   null
+  ],
+  [
+   "korn shell 93",
+   null
+  ]
+ ],
+ "murex": [
+  [
+   "murex",
+   "shell"
+  ]
+ ],
+ "oksh": [
+  [
+   "oksh",
+   null
+  ],
+  [
+   "openbsd ksh",
+   null
+  ],
+  [
+   "openbsd korn shell",
+   null
+  ]
+ ],
+ "es": [
+  [
+   "es shell",
+   null
+  ],
+  [
+   "extensible shell",
+   null
+  ]
+ ],
+ "yash": [
+  [
+   "yash",
+   "shell"
+  ],
+  [
+   "yet another shell",
+   null
+  ]
+ ],
+ "ash": [
+  [
+   "ash",
+   "shell"
+  ],
+  [
+   "almquist shell",
+   null
+  ],
+  [
+   "busybox ash",
+   null
+  ]
+ ],
+ "sash": [
+  [
+   "sash",
+   "shell"
+  ],
+  [
+   "stand-alone shell",
+   null
+  ]
+ ],
+ "rush": [
+  [
+   "rush",
+   "shell"
+  ]
+ ],
+ "lksh": [
+  [
+   "lksh",
+   null
+  ],
+  [
+   "legacy korn shell",
+   null
+  ]
+ ],
+ "etsh": [
+  [
+   "etsh",
+   null
+  ]
+ ],
+ "Hilbish": [
+  [
+   "hilbish",
+   null
+  ]
+ ],
+ "mpibash": [
+  [
+   "mpibash",
+   null
+  ]
+ ],
+ "bosh": [
+  [
+   "bosh",
+   "shell"
+  ]
+ ],
+ "tcsh": [
+  [
+   "tcsh",
+   null
+  ],
+  [
+   "tenex c shell",
+   null
+  ]
+ ],
+ "lshell": [
+  [
+   "lshell",
+   null
+  ]
+ ],
+ "ksh": [
+  [
+   "ksh",
+   "shell"
+  ],
+  [
+   "korn shell",
+   null
+  ]
+ ],
+ "mksh": [
+  [
+   "mksh",
+   null
+  ],
+  [
+   "mirbsd korn shell",
+   null
+  ],
+  [
+   "miros korn shell",
+   null
+  ]
+ ],
+ "Oils": [
+  [
+   "oils for unix",
+   null
+  ],
+  [
+   "oil shell",
+   null
+  ],
+  [
+   "oilshell",
+   null
+  ],
+  [
+   "osh",
+   "shell"
+  ]
+ ],
+ "brush": [
+  [
+   "brush",
+   "shell"
+  ]
+ ],
+ "loksh": [
+  [
+   "loksh",
+   null
+  ]
+ ],
+ "PowerShell": [
+  [
+   "powershell",
+   null
+  ],
+  [
+   "pwsh",
+   null
+  ],
+  [
+   "powershell core",
+   null
+  ]
+ ],
+ "nsh": [
+  [
+   "nsh",
+   "nuttx"
+  ],
+  [
+   "nuttx shell",
+   null
+  ]
+ ],
+ "mrsh": [
+  [
+   "mrsh",
+   null
+  ]
+ ],
+ "Thompson shell": [
+  [
+   "thompson shell",
+   null
+  ]
+ ],
+ "sh": [
+  [
+   "bourne shell",
+   null
+  ],
+  [
+   "/bin/sh",
+   null
+  ],
+  [
+   "posix sh",
+   null
+  ],
+  [
+   "sh script",
+   null
+  ]
+ ],
+ "psh": [
+  [
+   "psh",
+   "shell"
+  ]
+ ],
+ "csh": [
+  [
+   "csh",
+   "shell"
+  ],
+  [
+   "c shell",
+   "unix"
+  ]
+ ],
+ "heirloom-sh": [
+  [
+   "heirloom-sh",
+   null
+  ],
+  [
+   "heirloom",
+   "shell"
+  ]
+ ],
+ "rc": [
+  [
+   "plan 9 rc",
+   null
+  ],
+  [
+   "rc shell",
+   null
+  ],
+  [
+   "plan 9 shell",
+   null
+  ]
+ ],
+ "fish": [
+  [
+   "fish shell",
+   null
+  ],
+  [
+   "fish",
+   "shell"
+  ],
+  [
+   "friendly interactive shell",
+   null
+  ]
+ ],
+ "elvish": [
+  [
+   "elvish shell",
+   null
+  ],
+  [
+   "elvish",
+   "shell"
+  ]
+ ],
+ "fizsh": [
+  [
+   "fizsh",
+   null
+  ]
+ ]
+}

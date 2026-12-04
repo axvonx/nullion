@@ -1,0 +1,29 @@
+# Recency: architectural-pattern (Name an architectural pattern)
+
+68 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+
+## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
+
+
+## 2. Risen, but already in the head: no lift (0)
+
+
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
+
+- **Model–view–viewmodel** (Null pointer exception today) — hn "model-view-viewmodel": 4 in the two years to 2024-12, 23 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+
+## 4. Fallen (report only, by the owner's rule) (5)
+
+- **Microservices** (Off-by-one today) — wiki Microservices: 13,028 -> 3,798 readers a month
+- **Micro frontend** (Null pointer exception today) — wiki Micro_frontend: 1,783 -> 487 readers a month
+- **Serverless computing** (Null pointer exception today) — wiki Serverless_computing: 7,984 -> 2,072 readers a month
+- **Shared-nothing architecture** (Null pointer exception today) — wiki Shared-nothing_architecture: 2,639 -> 620 readers a month
+- **Hierarchical model-view-controller** (Memory leak today) — wiki Hierarchical_model–view–controller: 511 -> 135 readers a month
+
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
+
+
+## 6. Answers no query can find (0)
+
+(none)
+

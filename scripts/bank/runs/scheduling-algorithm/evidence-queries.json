@@ -1,0 +1,1382 @@
+{
+ "scx_layered": [
+  [
+   "scx_layered",
+   null
+  ]
+ ],
+ "Heavy-Hitter Filter": [
+  [
+   "heavy-hitter filter",
+   null
+  ],
+  [
+   "hhf",
+   "qdisc"
+  ]
+ ],
+ "Completely fair queueing": [
+  [
+   "cfq",
+   "scheduler"
+  ],
+  [
+   "completely fair queueing",
+   null
+  ],
+  [
+   "completely fair queuing",
+   null
+  ]
+ ],
+ "scx_userland": [
+  [
+   "scx_userland",
+   null
+  ]
+ ],
+ "Round robin": [
+  [
+   "round robin",
+   "scheduling"
+  ],
+  [
+   "round-robin scheduling",
+   null
+  ],
+  [
+   "rr scheduling",
+   null
+  ]
+ ],
+ "Generalized foreground-background": [
+  [
+   "generalized foreground-background",
+   null
+  ]
+ ],
+ "Hierarchical token bucket": [
+  [
+   "hierarchical token bucket",
+   null
+  ],
+  [
+   "htb",
+   "qdisc"
+  ],
+  [
+   "sch_htb",
+   null
+  ]
+ ],
+ "Deficit Weighted Round Robin": [
+  [
+   "deficit weighted round robin",
+   null
+  ],
+  [
+   "dwrr",
+   null
+  ]
+ ],
+ "BFQ": [
+  [
+   "bfq",
+   "scheduler"
+  ],
+  [
+   "budget fair queueing",
+   null
+  ],
+  [
+   "bfq-iosched",
+   null
+  ]
+ ],
+ "CHOKe": [
+  [
+   "choke",
+   "queue"
+  ],
+  [
+   "choke",
+   "aqm"
+  ]
+ ],
+ "Least connection scheduling": [
+  [
+   "least connection scheduling",
+   null
+  ],
+  [
+   "least connections",
+   "balancing"
+  ]
+ ],
+ "scx_p2dq": [
+  [
+   "scx_p2dq",
+   null
+  ]
+ ],
+ "C-SCAN": [
+  [
+   "c-scan",
+   "disk"
+  ],
+  [
+   "circular scan",
+   null
+  ]
+ ],
+ "Multifit algorithm": [
+  [
+   "multifit",
+   null
+  ]
+ ],
+ "Credit-based fair queuing": [
+  [
+   "credit-based fair queuing",
+   null
+  ],
+  [
+   "credit-based fair queueing",
+   null
+  ]
+ ],
+ "scx_pandemonium": [
+  [
+   "scx_pandemonium",
+   null
+  ]
+ ],
+ "PIE": [
+  [
+   "sch_pie",
+   null
+  ],
+  [
+   "proportional integral controller enhanced",
+   null
+  ],
+  [
+   "pie",
+   "aqm"
+  ]
+ ],
+ "Core scheduling": [
+  [
+   "core scheduling",
+   null
+  ],
+  [
+   "core scheduler",
+   "linux"
+  ]
+ ],
+ "MuQSS": [
+  [
+   "muqss",
+   null
+  ],
+  [
+   "multiple queue skiplist scheduler",
+   null
+  ]
+ ],
+ "skbprio": [
+  [
+   "skbprio",
+   null
+  ],
+  [
+   "sch_skbprio",
+   null
+  ]
+ ],
+ "scx_cpu0": [
+  [
+   "scx_cpu0",
+   null
+  ]
+ ],
+ "Shortest job first": [
+  [
+   "shortest job first",
+   null
+  ],
+  [
+   "sjf",
+   "scheduler"
+  ],
+  [
+   "shortest job next",
+   null
+  ]
+ ],
+ "Gang scheduling": [
+  [
+   "gang scheduling",
+   null
+  ],
+  [
+   "coscheduling",
+   null
+  ]
+ ],
+ "Class-based queueing": [
+  [
+   "class-based queueing",
+   null
+  ],
+  [
+   "class based queueing",
+   null
+  ],
+  [
+   "cbq",
+   "qdisc"
+  ]
+ ],
+ "Kyber": [
+  [
+   "kyber-iosched",
+   null
+  ],
+  [
+   "kyber scheduler",
+   null
+  ],
+  [
+   "kyber",
+   "io"
+  ]
+ ],
+ "Self-Clocked Fair Queueing": [
+  [
+   "self-clocked fair queueing",
+   null
+  ],
+  [
+   "scfq",
+   null
+  ]
+ ],
+ "scx_flatcg": [
+  [
+   "scx_flatcg",
+   null
+  ]
+ ],
+ "Noop scheduler": [
+  [
+   "noop scheduler",
+   null
+  ],
+  [
+   "no-op scheduler",
+   null
+  ],
+  [
+   "noop",
+   "iosched"
+  ]
+ ],
+ "Rotating Staircase Deadline": [
+  [
+   "rotating staircase deadline",
+   null
+  ],
+  [
+   "rsdl",
+   null
+  ]
+ ],
+ "SCHED_RR": [
+  [
+   "sched_rr",
+   null
+  ]
+ ],
+ "Least Attained Service": [
+  [
+   "least attained service",
+   null
+  ],
+  [
+   "las",
+   "scheduling"
+  ]
+ ],
+ "Completely Fair Scheduler": [
+  [
+   "completely fair scheduler",
+   null
+  ],
+  [
+   "cfs",
+   "linux"
+  ],
+  [
+   "cfs scheduler",
+   null
+  ]
+ ],
+ "Virtual Clock": [
+  [
+   "virtual clock",
+   "scheduling"
+  ]
+ ],
+ "N-Step-SCAN": [
+  [
+   "n-step-scan",
+   null
+  ],
+  [
+   "n-step scan",
+   null
+  ]
+ ],
+ "Multilevel queue": [
+  [
+   "multilevel queue",
+   null
+  ],
+  [
+   "multi-level queue",
+   null
+  ],
+  [
+   "mlq",
+   "scheduling"
+  ]
+ ],
+ "scx_bpfland": [
+  [
+   "scx_bpfland",
+   null
+  ]
+ ],
+ "Token bucket": [
+  [
+   "token bucket",
+   null
+  ],
+  [
+   "token bucket filter",
+   null
+  ],
+  [
+   "tbf",
+   "qdisc"
+  ]
+ ],
+ "SCHED_FIFO": [
+  [
+   "sched_fifo",
+   null
+  ]
+ ],
+ "ALTQ": [
+  [
+   "altq",
+   null
+  ],
+  [
+   "alternate queueing",
+   null
+  ]
+ ],
+ "Priority scheduling": [
+  [
+   "priority scheduling",
+   null
+  ],
+  [
+   "priority-based scheduling",
+   null
+  ],
+  [
+   "priority scheduler",
+   null
+  ]
+ ],
+ "CoDel": [
+  [
+   "codel",
+   null
+  ],
+  [
+   "sch_codel",
+   null
+  ],
+  [
+   "controlled delay",
+   "aqm"
+  ]
+ ],
+ "multiq": [
+  [
+   "multiq",
+   "qdisc"
+  ],
+  [
+   "sch_multiq",
+   null
+  ]
+ ],
+ "scx_central": [
+  [
+   "scx_central",
+   null
+  ]
+ ],
+ "Tetris": [
+  [
+   "tetris",
+   "scheduler"
+  ],
+  [
+   "tetris",
+   "cluster"
+  ]
+ ],
+ "Rate-monotonic scheduling": [
+  [
+   "rate monotonic",
+   null
+  ],
+  [
+   "rate-monotonic scheduling",
+   null
+  ],
+  [
+   "rms",
+   "scheduling"
+  ]
+ ],
+ "TAPRIO": [
+  [
+   "taprio",
+   null
+  ],
+  [
+   "sch_taprio",
+   null
+  ]
+ ],
+ "Cilk": [
+  [
+   "cilk",
+   null
+  ],
+  [
+   "cilk scheduler",
+   null
+  ]
+ ],
+ "Stochastic Fair Blue": [
+  [
+   "stochastic fair blue",
+   null
+  ],
+  [
+   "sfb",
+   "qdisc"
+  ]
+ ],
+ "Coffman–Graham algorithm": [
+  [
+   "coffman-graham algorithm",
+   null
+  ],
+  [
+   "coffman-graham",
+   null
+  ],
+  [
+   "coffman–graham",
+   null
+  ]
+ ],
+ "Foreground-background": [
+  [
+   "foreground-background scheduling",
+   null
+  ],
+  [
+   "foreground background",
+   "scheduling"
+  ]
+ ],
+ "Dominant resource fairness": [
+  [
+   "dominant resource fairness",
+   null
+  ],
+  [
+   "drf",
+   "scheduling"
+  ]
+ ],
+ "Delay scheduling": [
+  [
+   "delay scheduling",
+   null
+  ]
+ ],
+ "Shortest seek first": [
+  [
+   "sstf",
+   null
+  ],
+  [
+   "shortest seek time first",
+   null
+  ],
+  [
+   "shortest seek first",
+   null
+  ]
+ ],
+ "Pinwheel scheduling": [
+  [
+   "pinwheel scheduling",
+   null
+  ],
+  [
+   "pinwheel problem",
+   null
+  ]
+ ],
+ "YDS algorithm": [
+  [
+   "yds algorithm",
+   null
+  ],
+  [
+   "yds",
+   "energy"
+  ]
+ ],
+ "Priority queueing": [
+  [
+   "sch_prio",
+   null
+  ],
+  [
+   "priority queueing",
+   "qdisc"
+  ],
+  [
+   "prio",
+   "qdisc"
+  ]
+ ],
+ "Hierarchical fair-service curve": [
+  [
+   "hfsc",
+   null
+  ],
+  [
+   "hierarchical fair service curve",
+   null
+  ]
+ ],
+ "Proportional share scheduling": [
+  [
+   "proportional share scheduling",
+   null
+  ],
+  [
+   "fair-share scheduling",
+   null
+  ],
+  [
+   "fair share",
+   "scheduler"
+  ]
+ ],
+ "scx_cake": [
+  [
+   "scx_cake",
+   null
+  ]
+ ],
+ "Credit-based shaper": [
+  [
+   "credit-based shaper",
+   null
+  ],
+  [
+   "credit based shaper",
+   null
+  ],
+  [
+   "sch_cbs",
+   null
+  ]
+ ],
+ "SCHED_DEADLINE": [
+  [
+   "sched_deadline",
+   null
+  ]
+ ],
+ "Weighted round robin": [
+  [
+   "weighted round robin",
+   null
+  ],
+  [
+   "wrr",
+   "scheduler"
+  ]
+ ],
+ "scx_qmap": [
+  [
+   "scx_qmap",
+   null
+  ]
+ ],
+ "Deadline-monotonic scheduling": [
+  [
+   "deadline monotonic",
+   null
+  ],
+  [
+   "deadline-monotonic scheduling",
+   null
+  ],
+  [
+   "dms",
+   "scheduling"
+  ]
+ ],
+ "Deficit round robin": [
+  [
+   "deficit round robin",
+   null
+  ],
+  [
+   "deficit round-robin",
+   null
+  ],
+  [
+   "drr",
+   "scheduler"
+  ]
+ ],
+ "Heterogeneous earliest finish time": [
+  [
+   "heterogeneous earliest finish time",
+   null
+  ],
+  [
+   "heft",
+   "scheduling"
+  ]
+ ],
+ "FSCAN": [
+  [
+   "fscan",
+   null
+  ]
+ ],
+ "Adaptive partition scheduler": [
+  [
+   "adaptive partition scheduling",
+   null
+  ],
+  [
+   "adaptive partitioning scheduler",
+   null
+  ]
+ ],
+ "Longest job first": [
+  [
+   "longest job first",
+   null
+  ],
+  [
+   "longest job next",
+   null
+  ],
+  [
+   "lpt",
+   "scheduling"
+  ]
+ ],
+ "Highest response ratio next": [
+  [
+   "hrrn",
+   null
+  ],
+  [
+   "highest response ratio next",
+   null
+  ],
+  [
+   "highest response ratio",
+   null
+  ]
+ ],
+ "scx_cosmos": [
+  [
+   "scx_cosmos",
+   null
+  ]
+ ],
+ "Earliest deadline first": [
+  [
+   "earliest deadline first",
+   null
+  ],
+  [
+   "edf",
+   "scheduling"
+  ],
+  [
+   "earliest deadline",
+   null
+  ]
+ ],
+ "Credit Scheduler": [
+  [
+   "xen credit scheduler",
+   null
+  ],
+  [
+   "credit scheduler",
+   "xen"
+  ]
+ ],
+ "Random early detection": [
+  [
+   "random early detection",
+   null
+  ],
+  [
+   "sch_red",
+   null
+  ],
+  [
+   "red",
+   "aqm"
+  ]
+ ],
+ "Shortest remaining time first": [
+  [
+   "srtf",
+   null
+  ],
+  [
+   "shortest remaining time first",
+   null
+  ],
+  [
+   "preemptive sjf",
+   null
+  ]
+ ],
+ "Expected delay scheduling": [
+  [
+   "expected delay scheduling",
+   null
+  ]
+ ],
+ "Fair queuing": [
+  [
+   "fair queuing",
+   null
+  ],
+  [
+   "fair queueing",
+   null
+  ],
+  [
+   "sch_fq",
+   null
+  ]
+ ],
+ "BEAM scheduler": [
+  [
+   "beam scheduler",
+   null
+  ],
+  [
+   "erlang scheduler",
+   null
+  ]
+ ],
+ "scx_lavd": [
+  [
+   "scx_lavd",
+   null
+  ],
+  [
+   "lavd",
+   null
+  ]
+ ],
+ "Generalized RED": [
+  [
+   "generalized red",
+   null
+  ],
+  [
+   "gred",
+   "qdisc"
+  ]
+ ],
+ "CAKE": [
+  [
+   "sch_cake",
+   null
+  ],
+  [
+   "common applications kept enhanced",
+   null
+  ],
+  [
+   "cake",
+   "qdisc"
+  ]
+ ],
+ "Multilevel feedback queue": [
+  [
+   "mlfq",
+   null
+  ],
+  [
+   "multilevel feedback queue",
+   null
+  ],
+  [
+   "multi-level feedback queue",
+   null
+  ]
+ ],
+ "O(1) scheduler": [
+  [
+   "o(1) scheduler",
+   null
+  ]
+ ],
+ "FQ-PIE": [
+  [
+   "fq-pie",
+   null
+  ],
+  [
+   "sch_fq_pie",
+   null
+  ]
+ ],
+ "scx_simple": [
+  [
+   "scx_simple",
+   null
+  ]
+ ],
+ "Earliest TxTime First": [
+  [
+   "earliest txtime first",
+   null
+  ],
+  [
+   "sch_etf",
+   null
+  ],
+  [
+   "etf",
+   "qdisc"
+  ]
+ ],
+ "FQ-CoDel": [
+  [
+   "fq_codel",
+   null
+  ],
+  [
+   "fq-codel",
+   null
+  ],
+  [
+   "sch_fq_codel",
+   null
+  ]
+ ],
+ "Weighted fair queueing": [
+  [
+   "weighted fair queueing",
+   null
+  ],
+  [
+   "weighted fair queuing",
+   null
+  ],
+  [
+   "wfq",
+   "scheduler"
+  ]
+ ],
+ "Elevator algorithm": [
+  [
+   "elevator algorithm",
+   null
+  ],
+  [
+   "scan",
+   "disk"
+  ],
+  [
+   "elevator",
+   "disk"
+  ]
+ ],
+ "EEVDF": [
+  [
+   "eevdf",
+   null
+  ],
+  [
+   "earliest eligible virtual deadline first",
+   null
+  ]
+ ],
+ "Anticipatory scheduler": [
+  [
+   "anticipatory scheduler",
+   null
+  ],
+  [
+   "anticipatory i/o scheduler",
+   null
+  ],
+  [
+   "anticipatory io scheduler",
+   null
+  ]
+ ],
+ "Borrowed virtual time": [
+  [
+   "borrowed virtual time",
+   null
+  ],
+  [
+   "bvt",
+   "scheduler"
+  ]
+ ],
+ "GMP scheduler": [
+  [
+   "go scheduler",
+   null
+  ],
+  [
+   "gmp scheduler",
+   null
+  ],
+  [
+   "gmp",
+   "goroutine"
+  ]
+ ],
+ "Anticipatory scheduling": [
+  [
+   "anticipatory scheduling",
+   null
+  ],
+  [
+   "anticipatory scheduler",
+   null
+  ],
+  [
+   "anticipatory io scheduler",
+   null
+  ]
+ ],
+ "scx_rusty": [
+  [
+   "scx_rusty",
+   null
+  ]
+ ],
+ "Pfair scheduling": [
+  [
+   "pfair",
+   null
+  ],
+  [
+   "proportionate fair scheduling",
+   null
+  ],
+  [
+   "pfair scheduling",
+   null
+  ]
+ ],
+ "Work stealing": [
+  [
+   "work stealing",
+   null
+  ],
+  [
+   "work-stealing scheduler",
+   null
+  ]
+ ],
+ "Stride scheduling": [
+  [
+   "stride scheduling",
+   null
+  ],
+  [
+   "stride scheduler",
+   null
+  ]
+ ],
+ "Deadline scheduler": [
+  [
+   "mq-deadline",
+   null
+  ],
+  [
+   "deadline-iosched",
+   null
+  ],
+  [
+   "deadline scheduler",
+   "linux"
+  ]
+ ],
+ "Max-min fairness": [
+  [
+   "max-min fairness",
+   null
+  ],
+  [
+   "max-min fair",
+   null
+  ],
+  [
+   "max min fairness",
+   null
+  ]
+ ],
+ "DualPI2": [
+  [
+   "dualpi2",
+   null
+  ],
+  [
+   "sch_dualpi2",
+   null
+  ]
+ ],
+ "Windows NT processor scheduling": [
+  [
+   "windows nt scheduler",
+   null
+  ],
+  [
+   "windows thread scheduling",
+   null
+  ]
+ ],
+ "First come first served": [
+  [
+   "fcfs",
+   null
+  ],
+  [
+   "first come first served",
+   null
+  ],
+  [
+   "fifo",
+   "scheduling"
+  ]
+ ],
+ "LOOK": [
+  [
+   "look algorithm",
+   null
+  ],
+  [
+   "look scheduling",
+   null
+  ],
+  [
+   "look",
+   "disk"
+  ]
+ ],
+ "scx_pair": [
+  [
+   "scx_pair",
+   null
+  ]
+ ],
+ "C-LOOK": [
+  [
+   "c-look",
+   null
+  ]
+ ],
+ "Quick Fair Queueing": [
+  [
+   "quick fair queueing",
+   null
+  ],
+  [
+   "qfq",
+   "scheduler"
+  ],
+  [
+   "sch_qfq",
+   null
+  ]
+ ],
+ "Generalized processor sharing": [
+  [
+   "generalized processor sharing",
+   null
+  ],
+  [
+   "gps",
+   "queueing"
+  ]
+ ],
+ "mqprio": [
+  [
+   "mqprio",
+   null
+  ],
+  [
+   "sch_mqprio",
+   null
+  ]
+ ],
+ "scx_chaos": [
+  [
+   "scx_chaos",
+   null
+  ]
+ ],
+ "ULE": [
+  [
+   "ule scheduler",
+   null
+  ],
+  [
+   "ule",
+   "freebsd"
+  ]
+ ],
+ "Proportional-fair scheduling": [
+  [
+   "proportional fair scheduling",
+   null
+  ],
+  [
+   "proportional-fair scheduling",
+   null
+  ],
+  [
+   "proportional fair",
+   "scheduler"
+  ]
+ ],
+ "scx_sdt": [
+  [
+   "scx_sdt",
+   null
+  ]
+ ],
+ "scx_mitosis": [
+  [
+   "scx_mitosis",
+   null
+  ]
+ ],
+ "Stack resource policy": [
+  [
+   "stack resource policy",
+   null
+  ],
+  [
+   "srp",
+   "deadline"
+  ]
+ ],
+ "Enhanced Transmission Selection": [
+  [
+   "enhanced transmission selection",
+   null
+  ],
+  [
+   "sch_ets",
+   null
+  ],
+  [
+   "ets",
+   "qdisc"
+  ]
+ ],
+ "Backfilling": [
+  [
+   "backfilling",
+   "scheduling"
+  ],
+  [
+   "backfill scheduling",
+   null
+  ]
+ ],
+ "Least slack time scheduling": [
+  [
+   "least laxity first",
+   null
+  ],
+  [
+   "least slack time",
+   null
+  ],
+  [
+   "llf",
+   "scheduling"
+  ]
+ ],
+ "Stochastic Fair Queueing": [
+  [
+   "stochastic fairness queueing",
+   null
+  ],
+  [
+   "stochastic fair queueing",
+   null
+  ],
+  [
+   "sfq",
+   "qdisc"
+  ]
+ ],
+ "Energy aware scheduling": [
+  [
+   "energy aware scheduling",
+   null
+  ],
+  [
+   "energy-aware scheduling",
+   null
+  ],
+  [
+   "eas",
+   "scheduler"
+  ]
+ ],
+ "Cyclic executive": [
+  [
+   "cyclic executive",
+   null
+  ],
+  [
+   "cyclic executives",
+   null
+  ],
+  [
+   "cyclic scheduling",
+   null
+  ]
+ ],
+ "Fixed-priority pre-emptive scheduling": [
+  [
+   "fixed-priority preemptive scheduling",
+   null
+  ],
+  [
+   "fixed priority pre-emptive scheduling",
+   null
+  ],
+  [
+   "fpps",
+   null
+  ],
+  [
+   "fixed-priority preemptive",
+   null
+  ]
+ ],
+ "Lottery scheduling": [
+  [
+   "lottery scheduling",
+   null
+  ],
+  [
+   "lottery scheduler",
+   null
+  ],
+  [
+   "ticket scheduling",
+   null
+  ]
+ ],
+ "FINO": [
+  [
+   "fino",
+   "scheduling"
+  ],
+  [
+   "fino",
+   "queue"
+  ],
+  [
+   "fino",
+   "job"
+  ]
+ ],
+ "Global EDF": [
+  [
+   "global edf",
+   null
+  ],
+  [
+   "g-edf",
+   null
+  ],
+  [
+   "global earliest deadline first",
+   null
+  ]
+ ],
+ "SCHED_NORMAL": [
+  [
+   "sched_normal",
+   null
+  ],
+  [
+   "sched_other",
+   null
+  ]
+ ],
+ "O(n) scheduler": [
+  [
+   "o(n) scheduler",
+   null
+  ],
+  [
+   "linux 2.4 scheduler",
+   null
+  ]
+ ],
+ "SCHED_IDLE": [
+  [
+   "sched_idle",
+   null
+  ]
+ ]
+}

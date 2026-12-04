@@ -1,0 +1,494 @@
+{
+ "BBR": [
+  [
+   "bbr",
+   "tcp"
+  ],
+  [
+   "bottleneck bandwidth and round-trip propagation time",
+   null
+  ],
+  [
+   "tcp bbr",
+   null
+  ]
+ ],
+ "Swift": [
+  [
+   "swift",
+   "congestion"
+  ],
+  [
+   "swift",
+   "datacenter"
+  ]
+ ],
+ "DCTCP": [
+  [
+   "dctcp",
+   null
+  ],
+  [
+   "data center tcp",
+   null
+  ],
+  [
+   "tcp_dctcp",
+   null
+  ]
+ ],
+ "TIMELY": [
+  [
+   "timely",
+   "congestion"
+  ],
+  [
+   "timely",
+   "rtt"
+  ],
+  [
+   "timely",
+   "datacenter"
+  ]
+ ],
+ "FAST TCP": [
+  [
+   "fast tcp",
+   null
+  ],
+  [
+   "fast",
+   "congestion"
+  ]
+ ],
+ "TCP Westwood+": [
+  [
+   "tcp westwood+",
+   null
+  ],
+  [
+   "westwood+",
+   null
+  ]
+ ],
+ "Sprout": [
+  [
+   "sprout",
+   "congestion"
+  ],
+  [
+   "sprout",
+   "wireless"
+  ]
+ ],
+ "Reno": [
+  [
+   "tcp reno",
+   null
+  ],
+  [
+   "reno",
+   "congestion"
+  ]
+ ],
+ "TCP-LP": [
+  [
+   "tcp-lp",
+   null
+  ],
+  [
+   "tcp lp",
+   null
+  ],
+  [
+   "low priority tcp",
+   null
+  ]
+ ],
+ "CHD": [
+  [
+   "cc_chd",
+   null
+  ],
+  [
+   "chd",
+   "tcp"
+  ],
+  [
+   "chd",
+   "congestion"
+  ]
+ ],
+ "PCC": [
+  [
+   "pcc",
+   "congestion"
+  ],
+  [
+   "performance-oriented congestion control",
+   null
+  ],
+  [
+   "pcc vivace",
+   null
+  ]
+ ],
+ "Agile-TCP": [
+  [
+   "agile-tcp",
+   null
+  ],
+  [
+   "agile tcp",
+   null
+  ]
+ ],
+ "HighSpeed TCP": [
+  [
+   "highspeed tcp",
+   null
+  ],
+  [
+   "hstcp",
+   null
+  ],
+  [
+   "tcp_highspeed",
+   null
+  ]
+ ],
+ "NewReno": [
+  [
+   "newreno",
+   null
+  ],
+  [
+   "tcp newreno",
+   null
+  ],
+  [
+   "new reno",
+   "tcp"
+  ]
+ ],
+ "TCP Tahoe": [
+  [
+   "tcp tahoe",
+   null
+  ],
+  [
+   "tahoe",
+   "congestion"
+  ]
+ ],
+ "Zeta-TCP": [
+  [
+   "zeta-tcp",
+   null
+  ],
+  [
+   "zeta tcp",
+   null
+  ]
+ ],
+ "Veno": [
+  [
+   "tcp veno",
+   null
+  ],
+  [
+   "veno",
+   "tcp"
+  ]
+ ],
+ "Compound TCP": [
+  [
+   "compound tcp",
+   null
+  ],
+  [
+   "ctcp",
+   "tcp"
+  ],
+  [
+   "ctcp",
+   "congestion"
+  ]
+ ],
+ "TCP BIC": [
+  [
+   "tcp bic",
+   null
+  ],
+  [
+   "bic-tcp",
+   null
+  ],
+  [
+   "binary increase congestion control",
+   null
+  ],
+  [
+   "bic",
+   "tcp"
+  ]
+ ],
+ "H-TCP": [
+  [
+   "h-tcp",
+   null
+  ],
+  [
+   "htcp",
+   "tcp"
+  ],
+  [
+   "hamilton tcp",
+   null
+  ],
+  [
+   "tcp_htcp",
+   null
+  ]
+ ],
+ "TCP Prague": [
+  [
+   "tcp prague",
+   null
+  ],
+  [
+   "prague",
+   "congestion"
+  ],
+  [
+   "prague",
+   "l4s"
+  ]
+ ],
+ "TCP Nice": [
+  [
+   "tcp nice",
+   null
+  ],
+  [
+   "nice",
+   "tcp"
+  ]
+ ],
+ "Scalable TCP": [
+  [
+   "scalable tcp",
+   null
+  ],
+  [
+   "tcp_scalable",
+   null
+  ],
+  [
+   "stcp",
+   "tcp"
+  ]
+ ],
+ "TCP Westwood": [
+  [
+   "tcp westwood",
+   null
+  ],
+  [
+   "westwood",
+   "tcp"
+  ]
+ ],
+ "Illinois": [
+  [
+   "tcp-illinois",
+   null
+  ],
+  [
+   "tcp illinois",
+   null
+  ],
+  [
+   "illinois",
+   "congestion"
+  ]
+ ],
+ "Elastic-TCP": [
+  [
+   "elastic-tcp",
+   null
+  ],
+  [
+   "elastic tcp",
+   null
+  ]
+ ],
+ "Copa": [
+  [
+   "copa",
+   "congestion"
+  ],
+  [
+   "copa",
+   "delay"
+  ]
+ ],
+ "TCP-Real": [
+  [
+   "tcp-real",
+   null
+  ],
+  [
+   "tcp real",
+   "congestion"
+  ]
+ ],
+ "Binomial congestion control": [
+  [
+   "binomial congestion control",
+   null
+  ],
+  [
+   "binomial mechanisms",
+   null
+  ],
+  [
+   "binomial",
+   "congestion"
+  ]
+ ],
+ "TCP-NV": [
+  [
+   "tcp-nv",
+   null
+  ],
+  [
+   "tcp nv",
+   null
+  ],
+  [
+   "new vegas",
+   "tcp"
+  ]
+ ],
+ "YeAH": [
+  [
+   "yeah-tcp",
+   null
+  ],
+  [
+   "tcp_yeah",
+   null
+  ],
+  [
+   "yeah",
+   "tcp"
+  ]
+ ],
+ "Hybla": [
+  [
+   "tcp hybla",
+   null
+  ],
+  [
+   "hybla",
+   "tcp"
+  ]
+ ],
+ "TCP Vegas": [
+  [
+   "tcp vegas",
+   null
+  ],
+  [
+   "vegas",
+   "tcp"
+  ],
+  [
+   "cc_vegas",
+   null
+  ]
+ ],
+ "Additive increase/multiplicative decrease": [
+  [
+   "aimd",
+   null
+  ],
+  [
+   "additive increase multiplicative decrease",
+   null
+  ],
+  [
+   "additive increase/multiplicative decrease",
+   null
+  ]
+ ],
+ "GAIMD": [
+  [
+   "gaimd",
+   null
+  ]
+ ],
+ "BBRv3": [
+  [
+   "bbrv3",
+   null
+  ],
+  [
+   "bbr3",
+   "tcp"
+  ],
+  [
+   "bbr v3",
+   null
+  ]
+ ],
+ "CUBIC": [
+  [
+   "tcp cubic",
+   null
+  ],
+  [
+   "cubic",
+   "tcp"
+  ],
+  [
+   "cubic tcp",
+   null
+  ]
+ ],
+ "TCP Jersey": [
+  [
+   "tcp jersey",
+   null
+  ],
+  [
+   "jersey",
+   "tcp"
+  ]
+ ],
+ "LEDBAT": [
+  [
+   "ledbat",
+   null
+  ],
+  [
+   "low extra delay background transport",
+   null
+  ]
+ ],
+ "BBRv2": [
+  [
+   "bbrv2",
+   null
+  ],
+  [
+   "bbr2",
+   "tcp"
+  ],
+  [
+   "bbr v2",
+   null
+  ]
+ ]
+}

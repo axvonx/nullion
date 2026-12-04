@@ -910,5 +910,17 @@
  "ReiserFS": {
   "score": 2.31,
   "confidence": 0.43
+ },
+ "network namespaces": {
+  "score": 2.65,
+  "confidence": 0.62
+ },
+ "livepatch": {
+  "score": 1.95,
+  "confidence": 0.63
+ },
+ "TCP BBR": {
+  "score": 2.18,
+  "confidence": 0.52
  }
 }

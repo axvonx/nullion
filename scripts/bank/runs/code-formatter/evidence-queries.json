@@ -1,0 +1,1013 @@
+{
+ "autopep8": [
+  [
+   "autopep8",
+   null
+  ]
+ ],
+ "perltidy": [
+  [
+   "perltidy",
+   null
+  ]
+ ],
+ "Prettier": [
+  [
+   "prettier",
+   "formatter"
+  ],
+  [
+   "prettier",
+   "code"
+  ],
+  [
+   "prettierd",
+   null
+  ]
+ ],
+ "cabal-fmt": [
+  [
+   "cabal-fmt",
+   null
+  ]
+ ],
+ "syntax_tree": [],
+ "htmlbeautifier": [
+  [
+   "htmlbeautifier",
+   null
+  ]
+ ],
+ "prettypst": [
+  [
+   "prettypst",
+   null
+  ]
+ ],
+ "nph": [
+  [
+   "nph",
+   "nim"
+  ]
+ ],
+ "hledger-fmt": [
+  [
+   "hledger-fmt",
+   null
+  ]
+ ],
+ "racketfmt": [
+  [
+   "racketfmt",
+   null
+  ]
+ ],
+ "nixfmt": [
+  [
+   "nixfmt",
+   null
+  ]
+ ],
+ "gdformat": [
+  [
+   "gdformat",
+   null
+  ]
+ ],
+ "standard-clj": [
+  [
+   "standard-clj",
+   null
+  ]
+ ],
+ "Black": [
+  [
+   "black",
+   "python"
+  ],
+  [
+   "black",
+   "formatter"
+  ]
+ ],
+ "gofmt": [
+  [
+   "gofmt",
+   null
+  ],
+  [
+   "go fmt",
+   "gofmt"
+  ]
+ ],
+ "xmlformatter": [
+  [
+   "xmlformatter",
+   null
+  ]
+ ],
+ "hurlfmt": [
+  [
+   "hurlfmt",
+   null
+  ]
+ ],
+ "fantomas": [
+  [
+   "fantomas",
+   null
+  ]
+ ],
+ "rstfmt": [
+  [
+   "rstfmt",
+   null
+  ]
+ ],
+ "yew-fmt": [
+  [
+   "yew-fmt",
+   null
+  ]
+ ],
+ "GNU indent": [
+  [
+   "gnu indent",
+   null
+  ],
+  [
+   "indent",
+   "gnu"
+  ]
+ ],
+ "mdformat": [
+  [
+   "mdformat",
+   null
+  ]
+ ],
+ "oxfmt": [
+  [
+   "oxfmt",
+   null
+  ]
+ ],
+ "php-cs-fixer": [
+  [
+   "php-cs-fixer",
+   null
+  ],
+  [
+   "php cs fixer",
+   null
+  ]
+ ],
+ "smlfmt": [
+  [
+   "smlfmt",
+   null
+  ]
+ ],
+ "pretty-php": [
+  [
+   "pretty-php",
+   null
+  ]
+ ],
+ "erb-format": [
+  [
+   "erb-format",
+   null
+  ]
+ ],
+ "asmfmt": [
+  [
+   "asmfmt",
+   null
+  ]
+ ],
+ "efmt": [
+  [
+   "efmt",
+   "erlang"
+  ]
+ ],
+ "purs-tidy": [
+  [
+   "purs-tidy",
+   null
+  ]
+ ],
+ "odinfmt": [
+  [
+   "odinfmt",
+   null
+  ]
+ ],
+ "typstfmt": [
+  [
+   "typstfmt",
+   null
+  ]
+ ],
+ "goimports": [
+  [
+   "goimports",
+   null
+  ]
+ ],
+ "ghokin": [
+  [
+   "ghokin",
+   null
+  ]
+ ],
+ "gofumpt": [
+  [
+   "gofumpt",
+   null
+  ]
+ ],
+ "djangofmt": [
+  [
+   "djangofmt",
+   null
+  ]
+ ],
+ "cljstyle": [
+  [
+   "cljstyle",
+   null
+  ]
+ ],
+ "panache": [
+  [
+   "panache",
+   "formatter"
+  ]
+ ],
+ "erlfmt": [
+  [
+   "erlfmt",
+   null
+  ]
+ ],
+ "verible": [
+  [
+   "verible",
+   null
+  ]
+ ],
+ "stylish-haskell": [
+  [
+   "stylish-haskell",
+   null
+  ]
+ ],
+ "dockerfmt": [
+  [
+   "dockerfmt",
+   null
+  ]
+ ],
+ "ktlint": [
+  [
+   "ktlint",
+   null
+  ]
+ ],
+ "sqlfmt": [
+  [
+   "sqlfmt",
+   null
+  ]
+ ],
+ "cljfmt": [
+  [
+   "cljfmt",
+   null
+  ]
+ ],
+ "tombi": [
+  [
+   "tombi",
+   "toml"
+  ]
+ ],
+ "ormolu": [
+  [
+   "ormolu",
+   "formatter"
+  ]
+ ],
+ "styler": [
+  [
+   "styler",
+   "r"
+  ]
+ ],
+ "typstyle": [
+  [
+   "typstyle",
+   null
+  ]
+ ],
+ "rubyfmt": [
+  [
+   "rubyfmt",
+   null
+  ]
+ ],
+ "lua-format": [
+  [
+   "lua-format",
+   null
+  ],
+  [
+   "luaformatter",
+   null
+  ]
+ ],
+ "docstrfmt": [
+  [
+   "docstrfmt",
+   null
+  ]
+ ],
+ "fnlfmt": [
+  [
+   "fnlfmt",
+   null
+  ]
+ ],
+ "snakefmt": [
+  [
+   "snakefmt",
+   null
+  ]
+ ],
+ "golines": [
+  [
+   "golines",
+   null
+  ]
+ ],
+ "Brittany": [
+  [
+   "brittany",
+   "haskell"
+  ]
+ ],
+ "jsonnetfmt": [
+  [
+   "jsonnetfmt",
+   null
+  ]
+ ],
+ "pg_format": [
+  [
+   "pg_format",
+   null
+  ],
+  [
+   "pgformatter",
+   null
+  ]
+ ],
+ "scalafmt": [
+  [
+   "scalafmt",
+   null
+  ]
+ ],
+ "clang-format": [
+  [
+   "clang-format",
+   null
+  ],
+  [
+   "clang format",
+   null
+  ]
+ ],
+ "ufmt": [
+  [
+   "ufmt",
+   "python"
+  ]
+ ],
+ "pyink": [
+  [
+   "pyink",
+   null
+  ]
+ ],
+ "csharpier": [
+  [
+   "csharpier",
+   null
+  ]
+ ],
+ "alejandra": [
+  [
+   "alejandra",
+   "nix"
+  ]
+ ],
+ "nginxfmt": [
+  [
+   "nginxfmt",
+   null
+  ]
+ ],
+ "treefmt": [
+  [
+   "treefmt",
+   null
+  ]
+ ],
+ "tex-fmt": [
+  [
+   "tex-fmt",
+   null
+  ]
+ ],
+ "sql-formatter": [
+  [
+   "sql-formatter",
+   null
+  ],
+  [
+   "sql formatter",
+   null
+  ]
+ ],
+ "reformat-gherkin": [
+  [
+   "reformat-gherkin",
+   null
+  ]
+ ],
+ "JuliaFormatter": [
+  [
+   "juliaformatter",
+   null
+  ]
+ ],
+ "hindent": [
+  [
+   "hindent",
+   null
+  ]
+ ],
+ "yapf": [
+  [
+   "yapf",
+   null
+  ],
+  [
+   "yet another python formatter",
+   null
+  ]
+ ],
+ "astyle": [
+  [
+   "astyle",
+   null
+  ],
+  [
+   "artistic style",
+   null
+  ]
+ ],
+ "taplo": [
+  [
+   "taplo",
+   null
+  ]
+ ],
+ "pasfmt": [
+  [
+   "pasfmt",
+   null
+  ]
+ ],
+ "cbfmt": [
+  [
+   "cbfmt",
+   null
+  ]
+ ],
+ "kdlfmt": [
+  [
+   "kdlfmt",
+   null
+  ]
+ ],
+ "stylua": [
+  [
+   "stylua",
+   null
+  ]
+ ],
+ "dprint": [
+  [
+   "dprint",
+   null
+  ]
+ ],
+ "cmake-format": [
+  [
+   "cmake-format",
+   null
+  ],
+  [
+   "cmake format",
+   null
+  ]
+ ],
+ "ktfmt": [
+  [
+   "ktfmt",
+   null
+  ]
+ ],
+ "Biome": [
+  [
+   "biome",
+   "formatter"
+  ],
+  [
+   "biome",
+   "linter"
+  ]
+ ],
+ "bean-format": [
+  [
+   "bean-format",
+   null
+  ]
+ ],
+ "fourmolu": [
+  [
+   "fourmolu",
+   null
+  ]
+ ],
+ "liquidsoap-prettier": [
+  [
+   "liquidsoap-prettier",
+   null
+  ]
+ ],
+ "openapi-format": [
+  [
+   "openapi-format",
+   null
+  ]
+ ],
+ "beautysh": [
+  [
+   "beautysh",
+   null
+  ]
+ ],
+ "bibtex-tidy": [
+  [
+   "bibtex-tidy",
+   null
+  ]
+ ],
+ "gluon_fmt": [
+  [
+   "gluon_fmt",
+   null
+  ]
+ ],
+ "blade-formatter": [
+  [
+   "blade-formatter",
+   null
+  ]
+ ],
+ "js-beautify": [
+  [
+   "js-beautify",
+   null
+  ],
+  [
+   "html_beautify",
+   null
+  ],
+  [
+   "css_beautify",
+   null
+  ]
+ ],
+ "runic": [
+  [
+   "runic",
+   "julia"
+  ]
+ ],
+ "gersemi": [
+  [
+   "gersemi",
+   null
+  ]
+ ],
+ "nufmt": [
+  [
+   "nufmt",
+   null
+  ]
+ ],
+ "bpfmt": [
+  [
+   "bpfmt",
+   null
+  ]
+ ],
+ "leptosfmt": [
+  [
+   "leptosfmt",
+   null
+  ]
+ ],
+ "mdslw": [
+  [
+   "mdslw",
+   null
+  ]
+ ],
+ "elm-format": [
+  [
+   "elm-format",
+   null
+  ]
+ ],
+ "uncrustify": [
+  [
+   "uncrustify",
+   null
+  ]
+ ],
+ "tclfmt": [
+  [
+   "tclfmt",
+   null
+  ]
+ ],
+ "fixjson": [
+  [
+   "fixjson",
+   null
+  ]
+ ],
+ "Eclipse code formatter": [
+  [
+   "eclipse",
+   "formatter"
+  ]
+ ],
+ "markdownfmt": [
+  [
+   "markdownfmt",
+   null
+  ]
+ ],
+ "shfmt": [
+  [
+   "shfmt",
+   null
+  ]
+ ],
+ "sleek": [
+  [
+   "sleek",
+   "sql"
+  ]
+ ],
+ "easy-coding-standard": [
+  [
+   "easy-coding-standard",
+   null
+  ],
+  [
+   "ecs",
+   "php"
+  ]
+ ],
+ "google-java-format": [
+  [
+   "google-java-format",
+   null
+  ],
+  [
+   "google java format",
+   null
+  ]
+ ],
+ "dfmt": [
+  [
+   "dfmt",
+   null
+  ]
+ ],
+ "pyproject-fmt": [
+  [
+   "pyproject-fmt",
+   null
+  ]
+ ],
+ "yamlfix": [
+  [
+   "yamlfix",
+   null
+  ]
+ ],
+ "swift-format": [
+  [
+   "swift-format",
+   null
+  ],
+  [
+   "swiftformat",
+   null
+  ]
+ ],
+ "ocp-indent": [
+  [
+   "ocp-indent",
+   null
+  ]
+ ],
+ "kulala-fmt": [
+  [
+   "kulala-fmt",
+   null
+  ]
+ ],
+ "rufo": [
+  [
+   "rufo",
+   "ruby"
+  ]
+ ],
+ "sqlfluff": [
+  [
+   "sqlfluff",
+   null
+  ]
+ ],
+ "yamlfmt": [
+  [
+   "yamlfmt",
+   null
+  ]
+ ],
+ "janet-format": [
+  [
+   "janet-format",
+   null
+  ]
+ ],
+ "mdsf": [
+  [
+   "mdsf",
+   null
+  ]
+ ],
+ "findent": [
+  [
+   "findent",
+   null
+  ]
+ ],
+ "rustfmt": [
+  [
+   "rustfmt",
+   null
+  ]
+ ],
+ "ocamlformat": [
+  [
+   "ocamlformat",
+   null
+  ]
+ ],
+ "sqruff": [
+  [
+   "sqruff",
+   null
+  ]
+ ],
+ "latexindent": [
+  [
+   "latexindent",
+   null
+  ],
+  [
+   "latexindent.pl",
+   null
+  ]
+ ],
+ "fish_indent": [
+  [
+   "fish indent",
+   null
+  ]
+ ],
+ "air": [
+  [
+   "air",
+   "formatter"
+  ],
+  [
+   "air",
+   "r"
+  ]
+ ],
+ "xmlformat": [
+  [
+   "xmlformat",
+   null
+  ],
+  [
+   "xmlformat",
+   "xml"
+  ]
+ ],
+ "twig-cs-fixer": [
+  [
+   "twig-cs-fixer",
+   null
+  ],
+  [
+   "twig cs fixer",
+   null
+  ]
+ ],
+ "palantir-java-format": [
+  [
+   "palantir-java-format",
+   null
+  ],
+  [
+   "palantir java format",
+   null
+  ]
+ ],
+ "fprettify": [
+  [
+   "fprettify",
+   null
+  ]
+ ],
+ "gdscript-formatter": [
+  [
+   "gdscript-formatter",
+   null
+  ],
+  [
+   "gdscript formatter",
+   null
+  ]
+ ],
+ "bsfmt": [
+  [
+   "bsfmt",
+   null
+  ]
+ ],
+ "crlfmt": [
+  [
+   "crlfmt",
+   null
+  ]
+ ],
+ "imba_fmt": [
+  [
+   "imba_fmt",
+   null
+  ],
+  [
+   "imba fmt",
+   null
+  ]
+ ],
+ "zprint": [
+  [
+   "zprint",
+   null
+  ]
+ ],
+ "Laravel Pint": [
+  [
+   "laravel pint",
+   null
+  ],
+  [
+   "pint",
+   "laravel"
+  ]
+ ],
+ "Scalariform": [
+  [
+   "scalariform",
+   "formatter"
+  ]
+ ],
+ "darker": [
+  [
+   "darker",
+   "black"
+  ],
+  [
+   "darker",
+   "formatter"
+  ]
+ ],
+ "caramel_fmt": [
+  [
+   "caramel_fmt",
+   null
+  ],
+  [
+   "caramel fmt",
+   null
+  ]
+ ],
+ "gnatpp": [
+  [
+   "gnatpp",
+   null
+  ]
+ ],
+ "Spotless": [
+  [
+   "spotless",
+   "gradle"
+  ],
+  [
+   "spotless",
+   "maven"
+  ],
+  [
+   "spotless",
+   "formatter"
+  ]
+ ],
+ "buildifier": [
+  [
+   "buildifier",
+   null
+  ]
+ ],
+ "qmlformat": [
+  [
+   "qmlformat",
+   null
+  ]
+ ],
+ "nimpretty": [
+  [
+   "nimpretty",
+   null
+  ]
+ ],
+ "djlint": [
+  [
+   "djlint",
+   null
+  ]
+ ],
+ "docformatter": [
+  [
+   "docformatter",
+   null
+  ]
+ ],
+ "nixpkgs-fmt": [
+  [
+   "nixpkgs-fmt",
+   null
+  ],
+  [
+   "nixpkgs fmt",
+   null
+  ]
+ ],
+ "luafmt": [
+  [
+   "luafmt",
+   null
+  ]
+ ],
+ "hackfmt": [
+  [
+   "hackfmt",
+   null
+  ]
+ ]
+}

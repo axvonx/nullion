@@ -1,0 +1,269 @@
+{
+ "SDL_Renderer": [
+  [
+   "sdl_renderer",
+   null
+  ]
+ ],
+ "OpenGL ES": [
+  [
+   "opengl es",
+   null
+  ],
+  [
+   "gles2",
+   null
+  ],
+  [
+   "gles",
+   "opengl"
+  ]
+ ],
+ "Direct3D": [
+  [
+   "direct3d",
+   null
+  ],
+  [
+   "d3d11",
+   "gpu"
+  ],
+  [
+   "d3d12",
+   null
+  ],
+  [
+   "d3d9",
+   "directx"
+  ]
+ ],
+ "Mantle": [
+  [
+   "mantle",
+   "amd"
+  ],
+  [
+   "mantle",
+   "vulkan"
+  ]
+ ],
+ "SYCL": [
+  [
+   "sycl",
+   null
+  ]
+ ],
+ "GXM": [
+  [
+   "libgxm",
+   null
+  ],
+  [
+   "gxm",
+   "vita"
+  ]
+ ],
+ "GX": [],
+ "OpenGL": [
+  [
+   "opengl",
+   null
+  ],
+  [
+   "ogl",
+   "opengl"
+  ]
+ ],
+ "Stage3D": [
+  [
+   "stage3d",
+   null
+  ]
+ ],
+ "NVN": [
+  [
+   "nvn",
+   "nintendo"
+  ],
+  [
+   "nvn",
+   "switch"
+  ]
+ ],
+ "SDL_gpu": [
+  [
+   "sdl_gpu",
+   null
+  ],
+  [
+   "sdl3 gpu",
+   null
+  ]
+ ],
+ "DirectCompute": [
+  [
+   "directcompute",
+   null
+  ]
+ ],
+ "WebGPU": [
+  [
+   "webgpu",
+   null
+  ],
+  [
+   "wgpu",
+   null
+  ]
+ ],
+ "LibGCM": [
+  [
+   "libgcm",
+   null
+  ],
+  [
+   "gcm",
+   "playstation"
+  ]
+ ],
+ "Metal": [
+  [
+   "metal",
+   "gpu"
+  ],
+  [
+   "apple metal",
+   null
+  ],
+  [
+   "metal api",
+   null
+  ]
+ ],
+ "DispmanX": [
+  [
+   "dispmanx",
+   null
+  ]
+ ],
+ "HIP": [
+  [
+   "hip",
+   "rocm"
+  ],
+  [
+   "hip",
+   "amd"
+  ]
+ ],
+ "OpenVG": [
+  [
+   "openvg",
+   null
+  ]
+ ],
+ "GX2": [
+  [
+   "gx2",
+   "wii"
+  ],
+  [
+   "gx2",
+   "nintendo"
+  ]
+ ],
+ "DirectDraw": [
+  [
+   "directdraw",
+   null
+  ],
+  [
+   "ddraw",
+   null
+  ]
+ ],
+ "CUDA": [
+  [
+   "cuda",
+   null
+  ],
+  [
+   "compute unified device architecture",
+   null
+  ]
+ ],
+ "DirectX Raytracing": [
+  [
+   "directx raytracing",
+   null
+  ],
+  [
+   "dxr",
+   "raytracing"
+  ]
+ ],
+ "WebGL": [
+  [
+   "webgl",
+   null
+  ]
+ ],
+ "Direct2D": [
+  [
+   "direct2d",
+   null
+  ],
+  [
+   "d2d",
+   "direct2d"
+  ]
+ ],
+ "GNM": [
+  [
+   "gnm",
+   "playstation"
+  ],
+  [
+   "libgnm",
+   null
+  ]
+ ],
+ "RenderScript": [
+  [
+   "renderscript",
+   null
+  ]
+ ],
+ "GDI": [
+  [
+   "gdi",
+   "windows"
+  ],
+  [
+   "gdi+",
+   null
+  ]
+ ],
+ "OptiX": [
+  [
+   "optix",
+   null
+  ]
+ ],
+ "OpenCL": [
+  [
+   "opencl",
+   null
+  ],
+  [
+   "open computing language",
+   null
+  ]
+ ],
+ "Vulkan": [
+  [
+   "vulkan",
+   null
+  ]
+ ]
+}

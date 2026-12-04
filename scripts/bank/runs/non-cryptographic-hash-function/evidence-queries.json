@@ -1,0 +1,693 @@
+{
+ "sdbm": [
+  [
+   "sdbm",
+   "hash"
+  ]
+ ],
+ "FarmHash": [
+  [
+   "farmhash",
+   null
+  ]
+ ],
+ "Discohash": [
+  [
+   "discohash",
+   null
+  ]
+ ],
+ "CRC64": [
+  [
+   "crc64",
+   null
+  ],
+  [
+   "crc-64",
+   null
+  ]
+ ],
+ "jodyhash": [
+  [
+   "jodyhash",
+   null
+  ],
+  [
+   "jody_hash",
+   null
+  ]
+ ],
+ "pengyhash": [
+  [
+   "pengyhash",
+   null
+  ]
+ ],
+ "falkhash": [
+  [
+   "falkhash",
+   null
+  ]
+ ],
+ "lookup3": [
+  [
+   "lookup3",
+   null
+  ],
+  [
+   "jenkins hash",
+   null
+  ],
+  [
+   "one-at-a-time",
+   null
+  ]
+ ],
+ "PMP_Multilinear": [
+  [
+   "pmp_multilinear",
+   null
+  ]
+ ],
+ "HighwayHash": [
+  [
+   "highwayhash",
+   null
+  ]
+ ],
+ "SHA-1": [
+  [
+   "sha1",
+   null
+  ],
+  [
+   "sha-1",
+   null
+  ]
+ ],
+ "polymur-hash": [
+  [
+   "polymur-hash",
+   null
+  ],
+  [
+   "polymurhash",
+   null
+  ]
+ ],
+ "SuperFastHash": [
+  [
+   "superfasthash",
+   null
+  ]
+ ],
+ "k-hashv": [
+  [
+   "k-hashv",
+   null
+  ],
+  [
+   "khash",
+   "hash"
+  ]
+ ],
+ "Zobrist hashing": [
+  [
+   "zobrist hashing",
+   null
+  ],
+  [
+   "zobrist hash",
+   null
+  ]
+ ],
+ "Pearson hashing": [
+  [
+   "pearson hashing",
+   null
+  ],
+  [
+   "pearson hash",
+   null
+  ]
+ ],
+ "SHA-3": [
+  [
+   "sha-3",
+   null
+  ],
+  [
+   "sha3",
+   null
+  ]
+ ],
+ "xxHash": [
+  [
+   "xxhash",
+   null
+  ],
+  [
+   "xxh3",
+   null
+  ],
+  [
+   "xxh64",
+   null
+  ]
+ ],
+ "FARSH": [
+  [
+   "farsh",
+   "hash"
+  ]
+ ],
+ "FNV-1": [
+  [
+   "fnv-1",
+   "hash"
+  ],
+  [
+   "fnv1",
+   "hash"
+  ]
+ ],
+ "SYSV checksum": [
+  [
+   "sysv checksum",
+   null
+  ],
+  [
+   "system v checksum",
+   null
+  ]
+ ],
+ "wyhash": [
+  [
+   "wyhash",
+   null
+  ]
+ ],
+ "komihash": [
+  [
+   "komihash",
+   null
+  ]
+ ],
+ "t1ha": [
+  [
+   "t1ha",
+   null
+  ],
+  [
+   "fast positive hash",
+   null
+  ]
+ ],
+ "VMAC": [
+  [
+   "vmac",
+   "hash"
+  ]
+ ],
+ "tifuhash": [
+  [
+   "tifuhash",
+   null
+  ]
+ ],
+ "CRC32": [
+  [
+   "crc32",
+   null
+  ],
+  [
+   "crc32c",
+   null
+  ],
+  [
+   "cyclic redundancy check",
+   null
+  ]
+ ],
+ "rapidhash": [
+  [
+   "rapidhash",
+   null
+  ]
+ ],
+ "CityHash": [
+  [
+   "cityhash",
+   null
+  ],
+  [
+   "citycrc",
+   null
+  ]
+ ],
+ "Fletcher-4": [
+  [
+   "fletcher-4",
+   null
+  ],
+  [
+   "fletcher4",
+   null
+  ]
+ ],
+ "CRC-16": [
+  [
+   "crc-16",
+   null
+  ],
+  [
+   "crc16",
+   null
+  ]
+ ],
+ "Chaskey": [
+  [
+   "chaskey",
+   null
+  ]
+ ],
+ "RIPEMD": [
+  [
+   "ripemd",
+   null
+  ],
+  [
+   "ripemd-160",
+   null
+  ],
+  [
+   "rmd160",
+   null
+  ]
+ ],
+ "mir-hash": [
+  [
+   "mir-hash",
+   null
+  ]
+ ],
+ "hasshe2": [
+  [
+   "hasshe2",
+   null
+  ],
+  [
+   "hassh64",
+   null
+  ]
+ ],
+ "Rainstorm": [
+  [
+   "rainstorm",
+   "hash"
+  ]
+ ],
+ "prvhash": [
+  [
+   "prvhash",
+   null
+  ]
+ ],
+ "aHash": [
+  [
+   "ahash",
+   "rust"
+  ]
+ ],
+ "fasthash32": [
+  [
+   "fasthash32",
+   null
+  ]
+ ],
+ "floppsyhash": [
+  [
+   "floppsyhash",
+   null
+  ]
+ ],
+ "Fletcher's checksum": [
+  [
+   "fletcher's checksum",
+   null
+  ],
+  [
+   "fletcher-16",
+   null
+  ],
+  [
+   "fletcher-32",
+   null
+  ]
+ ],
+ "SpookyHash": [
+  [
+   "spookyhash",
+   null
+  ],
+  [
+   "spooky",
+   "hash"
+  ]
+ ],
+ "BSD checksum": [
+  [
+   "bsd checksum",
+   null
+  ]
+ ],
+ "PJW hash": [
+  [
+   "pjw hash",
+   null
+  ],
+  [
+   "elf hash",
+   null
+  ]
+ ],
+ "GxHash": [
+  [
+   "gxhash",
+   null
+  ]
+ ],
+ "Rainbow": [
+  [
+   "rainbow",
+   "smhasher"
+  ]
+ ],
+ "Adler-32": [
+  [
+   "adler-32",
+   null
+  ],
+  [
+   "adler32",
+   null
+  ]
+ ],
+ "BLAKE2": [
+  [
+   "blake2",
+   null
+  ],
+  [
+   "blake2b",
+   null
+  ],
+  [
+   "blake2s",
+   null
+  ]
+ ],
+ "SimHash": [
+  [
+   "simhash",
+   null
+  ]
+ ],
+ "MurmurHash": [
+  [
+   "murmurhash",
+   null
+  ],
+  [
+   "murmur3",
+   null
+  ],
+  [
+   "murmur2",
+   null
+  ]
+ ],
+ "MD5": [
+  [
+   "md5",
+   "hash"
+  ]
+ ],
+ "Buzhash": [
+  [
+   "buzhash",
+   null
+  ]
+ ],
+ "Rabin fingerprint": [
+  [
+   "rabin fingerprint",
+   null
+  ],
+  [
+   "rabin fingerprinting",
+   null
+  ]
+ ],
+ "SipHash": [
+  [
+   "siphash",
+   null
+  ],
+  [
+   "halfsiphash",
+   null
+  ]
+ ],
+ "o1hash": [
+  [
+   "o1hash",
+   null
+  ]
+ ],
+ "UMASH": [
+  [
+   "umash",
+   null
+  ]
+ ],
+ "aesni-hash": [
+  [
+   "aesnihash",
+   null
+  ],
+  [
+   "aesni-hash",
+   null
+  ]
+ ],
+ "w1hash": [
+  [
+   "w1hash",
+   null
+  ]
+ ],
+ "tabulation hashing": [
+  [
+   "tabulation hashing",
+   null
+  ],
+  [
+   "tabulation hash",
+   null
+  ]
+ ],
+ "FxHash": [
+  [
+   "fxhash",
+   null
+  ]
+ ],
+ "silicium_hash": [],
+ "fasthash": [
+  [
+   "fasthash",
+   null
+  ]
+ ],
+ "Longitudinal redundancy check": [
+  [
+   "longitudinal redundancy check",
+   null
+  ],
+  [
+   "lrc",
+   "checksum"
+  ]
+ ],
+ "HalftimeHash": [
+  [
+   "halftimehash",
+   null
+  ]
+ ],
+ "SeaHash": [
+  [
+   "seahash",
+   null
+  ]
+ ],
+ "Toeplitz Hash Algorithm": [
+  [
+   "toeplitz hash",
+   null
+  ],
+  [
+   "toeplitz",
+   "rss"
+  ]
+ ],
+ "CRC-8": [
+  [
+   "crc-8",
+   null
+  ],
+  [
+   "crc8",
+   null
+  ]
+ ],
+ "Edon-R": [
+  [
+   "edon-r",
+   null
+  ]
+ ],
+ "mx3": [
+  [
+   "mx3",
+   "hash"
+  ]
+ ],
+ "tsip": [
+  [
+   "tsip",
+   "hash"
+  ]
+ ],
+ "beamsplitter": [
+  [
+   "beamsplitter",
+   "hash"
+  ]
+ ],
+ "djb2": [
+  [
+   "djb2",
+   null
+  ],
+  [
+   "bernstein hash",
+   null
+  ]
+ ],
+ "MUM": [
+  [
+   "mum-hash",
+   null
+  ],
+  [
+   "mum_v3",
+   null
+  ],
+  [
+   "mum",
+   "hash"
+  ]
+ ],
+ "CLHash": [
+  [
+   "clhash",
+   null
+  ]
+ ],
+ "Rabin-Karp rolling hash": [
+  [
+   "rolling hash",
+   null
+  ],
+  [
+   "polynomial rolling hash",
+   null
+  ],
+  [
+   "rabin-karp",
+   null
+  ]
+ ],
+ "cksum": [
+  [
+   "cksum",
+   null
+  ]
+ ],
+ "xmsx": [
+  [
+   "xmsx",
+   null
+  ]
+ ],
+ "a5hash": [
+  [
+   "a5hash",
+   null
+  ]
+ ],
+ "Pippip": [
+  [
+   "pippip",
+   "hash"
+  ]
+ ],
+ "MetroHash": [
+  [
+   "metrohash",
+   null
+  ],
+  [
+   "cmetrohash",
+   null
+  ]
+ ],
+ "fhtw": [
+  [
+   "fhtw",
+   null
+  ]
+ ],
+ "LaneHash": [
+  [
+   "lanehash",
+   null
+  ]
+ ],
+ "FNV-1a": [
+  [
+   "fnv-1a",
+   null
+  ],
+  [
+   "fnv1a",
+   null
+  ],
+  [
+   "fnv",
+   "hash"
+  ]
+ ],
+ "SHA-256": [
+  [
+   "sha-256",
+   null
+  ],
+  [
+   "sha256",
+   null
+  ]
+ ]
+}

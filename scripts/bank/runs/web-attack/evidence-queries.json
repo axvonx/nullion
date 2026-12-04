@@ -1,0 +1,794 @@
+{
+ "Cross-site WebSocket hijacking": [
+  [
+   "cross-site websocket hijacking",
+   null
+  ],
+  [
+   "cswsh",
+   null
+  ]
+ ],
+ "Session puzzling": [
+  [
+   "session puzzling",
+   null
+  ],
+  [
+   "session variable overloading",
+   null
+  ]
+ ],
+ "Mutation XSS": [
+  [
+   "mutation xss",
+   null
+  ],
+  [
+   "mxss",
+   null
+  ]
+ ],
+ "HTTP request smuggling": [
+  [
+   "http request smuggling",
+   null
+  ],
+  [
+   "request smuggling",
+   null
+  ],
+  [
+   "http smuggling",
+   null
+  ]
+ ],
+ "DOM clobbering": [
+  [
+   "dom clobbering",
+   null
+  ]
+ ],
+ "Second-order SQL injection": [
+  [
+   "second-order sql injection",
+   null
+  ],
+  [
+   "second order sql injection",
+   null
+  ]
+ ],
+ "CRIME": [
+  [
+   "crime",
+   "tls"
+  ],
+  [
+   "crime",
+   "compression"
+  ]
+ ],
+ "BREACH": [
+  [
+   "breach",
+   "compression"
+  ],
+  [
+   "breach",
+   "tls"
+  ]
+ ],
+ "Error-based SQL injection": [
+  [
+   "error-based sql injection",
+   null
+  ],
+  [
+   "error based sql injection",
+   null
+  ]
+ ],
+ "mass assignment": [
+  [
+   "mass assignment",
+   "vulnerability"
+  ],
+  [
+   "autobinding",
+   "vulnerability"
+  ],
+  [
+   "mass assignment",
+   "injection"
+  ]
+ ],
+ "UNION-based SQL injection": [
+  [
+   "union-based sql injection",
+   null
+  ],
+  [
+   "union based sql injection",
+   null
+  ],
+  [
+   "union sql injection",
+   null
+  ]
+ ],
+ "HTTP/2 request smuggling": [
+  [
+   "http/2 request smuggling",
+   null
+  ],
+  [
+   "h2 request smuggling",
+   null
+  ],
+  [
+   "http/2 smuggling",
+   null
+  ]
+ ],
+ "SQL injection": [
+  [
+   "sql injection",
+   null
+  ],
+  [
+   "sql injections",
+   null
+  ],
+  [
+   "sqli",
+   null
+  ]
+ ],
+ "HTTP parameter pollution": [
+  [
+   "http parameter pollution",
+   null
+  ],
+  [
+   "parameter pollution",
+   null
+  ],
+  [
+   "hpp",
+   "http"
+  ]
+ ],
+ "JSON hijacking": [
+  [
+   "json hijacking",
+   null
+  ]
+ ],
+ "Stored XSS": [
+  [
+   "stored xss",
+   null
+  ],
+  [
+   "persistent xss",
+   null
+  ],
+  [
+   "stored cross-site scripting",
+   null
+  ]
+ ],
+ "cross-site request forgery": [
+  [
+   "cross-site request forgery",
+   null
+  ],
+  [
+   "cross site request forgery",
+   null
+  ],
+  [
+   "session riding",
+   null
+  ]
+ ],
+ "Web cache poisoning denial of service": [
+  [
+   "cpdos",
+   null
+  ],
+  [
+   "cache poisoned denial of service",
+   null
+  ],
+  [
+   "web cache poisoning denial of service",
+   null
+  ]
+ ],
+ "open redirect": [
+  [
+   "open redirect",
+   null
+  ],
+  [
+   "unvalidated redirect",
+   null
+  ],
+  [
+   "open redirection",
+   null
+  ]
+ ],
+ "insecure deserialization": [
+  [
+   "insecure deserialization",
+   null
+  ],
+  [
+   "deserialization of untrusted data",
+   null
+  ],
+  [
+   "unsafe deserialization",
+   null
+  ]
+ ],
+ "Blind XSS": [
+  [
+   "blind xss",
+   null
+  ]
+ ],
+ "server-side request forgery": [
+  [
+   "server-side request forgery",
+   null
+  ],
+  [
+   "server side request forgery",
+   null
+  ],
+  [
+   "ssrf",
+   null
+  ]
+ ],
+ "PHP object injection": [
+  [
+   "php object injection",
+   null
+  ],
+  [
+   "php deserialization",
+   null
+  ]
+ ],
+ "CRLF injection": [
+  [
+   "crlf injection",
+   null
+  ],
+  [
+   "carriage return line feed injection",
+   null
+  ]
+ ],
+ "HTTP response splitting": [
+  [
+   "http response splitting",
+   null
+  ],
+  [
+   "response splitting",
+   null
+  ]
+ ],
+ "XS-Search": [
+  [
+   "xs-search",
+   null
+  ],
+  [
+   "xs search",
+   "leaks"
+  ]
+ ],
+ "DNS rebinding": [
+  [
+   "dns rebinding",
+   null
+  ],
+  [
+   "dns rebind",
+   null
+  ]
+ ],
+ "Client-side desync": [
+  [
+   "client-side desync",
+   null
+  ],
+  [
+   "client side desync",
+   null
+  ],
+  [
+   "csd",
+   "desync"
+  ]
+ ],
+ "Likejacking": [
+  [
+   "likejacking",
+   null
+  ],
+  [
+   "like-jacking",
+   null
+  ]
+ ],
+ "Time-based blind SQL injection": [
+  [
+   "time-based blind sql injection",
+   null
+  ],
+  [
+   "time based blind sql injection",
+   null
+  ],
+  [
+   "time-based sql injection",
+   null
+  ]
+ ],
+ "XSLT injection": [
+  [
+   "xslt injection",
+   null
+  ]
+ ],
+ "tabnabbing": [
+  [
+   "tabnabbing",
+   null
+  ],
+  [
+   "reverse tabnabbing",
+   null
+  ]
+ ],
+ "NoSQL injection": [
+  [
+   "nosql injection",
+   null
+  ],
+  [
+   "nosqli",
+   null
+  ]
+ ],
+ "session fixation": [
+  [
+   "session fixation",
+   null
+  ]
+ ],
+ "LDAP injection": [
+  [
+   "ldap injection",
+   null
+  ]
+ ],
+ "Password spraying": [
+  [
+   "password spraying",
+   null
+  ],
+  [
+   "password spray",
+   null
+  ]
+ ],
+ "Zip slip": [
+  [
+   "zip slip",
+   null
+  ],
+  [
+   "zipslip",
+   null
+  ]
+ ],
+ "insecure direct object reference": [
+  [
+   "insecure direct object reference",
+   null
+  ],
+  [
+   "insecure direct object references",
+   null
+  ],
+  [
+   "idor",
+   null
+  ]
+ ],
+ "Server-side JavaScript injection": [
+  [
+   "server-side javascript injection",
+   null
+  ],
+  [
+   "ssji",
+   "javascript"
+  ]
+ ],
+ "DOM-based XSS": [
+  [
+   "dom-based xss",
+   null
+  ],
+  [
+   "dom xss",
+   null
+  ],
+  [
+   "dom-based cross-site scripting",
+   null
+  ]
+ ],
+ "Host header injection": [
+  [
+   "host header injection",
+   null
+  ],
+  [
+   "host header poisoning",
+   null
+  ],
+  [
+   "host header attack",
+   null
+  ]
+ ],
+ "GraphQL injection": [
+  [
+   "graphql injection",
+   null
+  ]
+ ],
+ "CSV injection": [
+  [
+   "csv injection",
+   null
+  ],
+  [
+   "formula injection",
+   null
+  ]
+ ],
+ "subdomain takeover": [
+  [
+   "subdomain takeover",
+   null
+  ],
+  [
+   "subdomain takeovers",
+   null
+  ]
+ ],
+ "credential stuffing": [
+  [
+   "credential stuffing",
+   null
+  ],
+  [
+   "cred stuffing",
+   null
+  ]
+ ],
+ "Remote file inclusion": [
+  [
+   "remote file inclusion",
+   null
+  ],
+  [
+   "rfi",
+   "php"
+  ]
+ ],
+ "CSS injection": [
+  [
+   "css injection",
+   null
+  ]
+ ],
+ "Blind SSRF": [
+  [
+   "blind ssrf",
+   null
+  ]
+ ],
+ "Response queue poisoning": [
+  [
+   "response queue poisoning",
+   null
+  ]
+ ],
+ "prototype pollution": [
+  [
+   "prototype pollution",
+   null
+  ],
+  [
+   "proto pollution",
+   null
+  ]
+ ],
+ "Cookie tossing": [
+  [
+   "cookie tossing",
+   null
+  ]
+ ],
+ "cross-site scripting": [
+  [
+   "cross-site scripting",
+   null
+  ],
+  [
+   "cross site scripting",
+   null
+  ]
+ ],
+ "clickjacking": [
+  [
+   "clickjacking",
+   null
+  ],
+  [
+   "ui redressing",
+   null
+  ],
+  [
+   "click-jacking",
+   null
+  ]
+ ],
+ "Cross-site script inclusion": [
+  [
+   "cross-site script inclusion",
+   null
+  ],
+  [
+   "xssi",
+   "script"
+  ]
+ ],
+ "Drag-and-drop clickjacking": [
+  [
+   "drag-and-drop clickjacking",
+   null
+  ],
+  [
+   "drag and drop clickjacking",
+   null
+  ]
+ ],
+ "server-side template injection": [
+  [
+   "server-side template injection",
+   null
+  ],
+  [
+   "server side template injection",
+   null
+  ],
+  [
+   "ssti",
+   null
+  ]
+ ],
+ "server-side include injection": [
+  [
+   "server-side include injection",
+   null
+  ],
+  [
+   "ssi injection",
+   null
+  ]
+ ],
+ "command injection": [
+  [
+   "command injection",
+   null
+  ],
+  [
+   "os command injection",
+   null
+  ],
+  [
+   "shell injection",
+   null
+  ]
+ ],
+ "Reflected XSS": [
+  [
+   "reflected xss",
+   null
+  ],
+  [
+   "reflected cross-site scripting",
+   null
+  ]
+ ],
+ "XSS worm": [
+  [
+   "xss worm",
+   null
+  ],
+  [
+   "xss worms",
+   null
+  ],
+  [
+   "samy worm",
+   null
+  ]
+ ],
+ "XML external entity injection": [
+  [
+   "xxe",
+   "vulnerability"
+  ],
+  [
+   "xml external entity",
+   null
+  ],
+  [
+   "xml external entity injection",
+   null
+  ]
+ ],
+ "XS-Leaks": [
+  [
+   "xs-leaks",
+   null
+  ],
+  [
+   "xs-leak",
+   null
+  ],
+  [
+   "cross-site leaks",
+   null
+  ]
+ ],
+ "client-side path traversal": [
+  [
+   "client-side path traversal",
+   null
+  ],
+  [
+   "cspt",
+   "traversal"
+  ]
+ ],
+ "Login CSRF": [
+  [
+   "login csrf",
+   null
+  ],
+  [
+   "login cross-site request forgery",
+   null
+  ]
+ ],
+ "BEAST": [
+  [
+   "beast",
+   "tls"
+  ],
+  [
+   "beast",
+   "cbc"
+  ]
+ ],
+ "Web cache poisoning": [
+  [
+   "web cache poisoning",
+   null
+  ],
+  [
+   "cache poisoning",
+   "http"
+  ]
+ ],
+ "session hijacking": [
+  [
+   "session hijacking",
+   null
+  ],
+  [
+   "session hijack",
+   null
+  ],
+  [
+   "cookie hijacking",
+   null
+  ]
+ ],
+ "local file inclusion": [
+  [
+   "local file inclusion",
+   null
+  ],
+  [
+   "file inclusion",
+   "vulnerability"
+  ],
+  [
+   "lfi",
+   "php"
+  ]
+ ],
+ "web cache deception": [
+  [
+   "web cache deception",
+   null
+  ],
+  [
+   "cache deception",
+   null
+  ]
+ ],
+ "path traversal": [
+  [
+   "path traversal",
+   null
+  ],
+  [
+   "directory traversal",
+   null
+  ],
+  [
+   "dot-dot-slash",
+   null
+  ]
+ ],
+ "dangling markup injection": [
+  [
+   "dangling markup injection",
+   null
+  ],
+  [
+   "dangling markup",
+   null
+  ]
+ ],
+ "XPath injection": [
+  [
+   "xpath injection",
+   null
+  ]
+ ],
+ "Blind SQL injection": [
+  [
+   "blind sql injection",
+   null
+  ],
+  [
+   "blind sqli",
+   null
+  ]
+ ],
+ "LaTeX injection": [
+  [
+   "latex injection",
+   null
+  ]
+ ]
+}

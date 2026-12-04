@@ -1,0 +1,622 @@
+{
+ "Katmai": [
+  [
+   "katmai",
+   "pentium"
+  ],
+  [
+   "katmai",
+   "intel"
+  ]
+ ],
+ "Nehalem": [
+  [
+   "nehalem",
+   null
+  ]
+ ],
+ "Madison": [
+  [
+   "madison",
+   "itanium"
+  ],
+  [
+   "madison",
+   "intel"
+  ]
+ ],
+ "Lion Cove": [
+  [
+   "lion cove",
+   null
+  ],
+  [
+   "lioncove",
+   null
+  ]
+ ],
+ "Banias": [
+  [
+   "banias",
+   "pentium"
+  ],
+  [
+   "banias",
+   "intel"
+  ]
+ ],
+ "Rocket Lake": [
+  [
+   "rocket lake",
+   null
+  ],
+  [
+   "rocketlake",
+   null
+  ],
+  [
+   "rkl",
+   "intel"
+  ]
+ ],
+ "Prescott": [
+  [
+   "prescott",
+   "pentium"
+  ],
+  [
+   "prescott",
+   "intel"
+  ]
+ ],
+ "NetBurst": [
+  [
+   "netburst",
+   null
+  ],
+  [
+   "net burst",
+   "intel"
+  ]
+ ],
+ "Golden Cove": [
+  [
+   "golden cove",
+   null
+  ],
+  [
+   "goldencove",
+   null
+  ]
+ ],
+ "Merom": [
+  [
+   "merom",
+   "intel"
+  ],
+  [
+   "merom",
+   "core"
+  ]
+ ],
+ "Goldmont Plus": [
+  [
+   "goldmont plus",
+   null
+  ],
+  [
+   "goldmont+",
+   null
+  ]
+ ],
+ "Cascade Lake": [
+  [
+   "cascade lake",
+   null
+  ],
+  [
+   "cascadelake",
+   null
+  ],
+  [
+   "csl",
+   "xeon"
+  ]
+ ],
+ "Knights Corner": [
+  [
+   "knights corner",
+   null
+  ],
+  [
+   "knc",
+   "xeon"
+  ]
+ ],
+ "McKinley": [
+  [
+   "mckinley",
+   "itanium"
+  ],
+  [
+   "mckinley",
+   "intel"
+  ]
+ ],
+ "Comet Lake": [
+  [
+   "comet lake",
+   null
+  ],
+  [
+   "cometlake",
+   null
+  ],
+  [
+   "cml",
+   "intel"
+  ]
+ ],
+ "Knights Landing": [
+  [
+   "knights landing",
+   null
+  ],
+  [
+   "knl",
+   "xeon"
+  ]
+ ],
+ "Deschutes": [
+  [
+   "deschutes",
+   "pentium"
+  ],
+  [
+   "deschutes",
+   "intel"
+  ]
+ ],
+ "Montecito": [
+  [
+   "montecito",
+   "itanium"
+  ],
+  [
+   "montecito",
+   "intel"
+  ]
+ ],
+ "Coffee Lake": [
+  [
+   "coffee lake",
+   null
+  ],
+  [
+   "coffeelake",
+   null
+  ],
+  [
+   "cfl",
+   "intel"
+  ]
+ ],
+ "Merced": [
+  [
+   "merced",
+   "itanium"
+  ],
+  [
+   "merced",
+   "intel"
+  ]
+ ],
+ "Westmere": [
+  [
+   "westmere",
+   null
+  ],
+  [
+   "wsm",
+   "intel"
+  ]
+ ],
+ "P6": [],
+ "Yonah": [
+  [
+   "yonah",
+   null
+  ]
+ ],
+ "Skylake": [
+  [
+   "skylake",
+   null
+  ],
+  [
+   "skylake",
+   "intel"
+  ]
+ ],
+ "Sandy Bridge": [
+  [
+   "sandy bridge",
+   null
+  ],
+  [
+   "sandybridge",
+   null
+  ],
+  [
+   "snb",
+   "intel"
+  ]
+ ],
+ "Knights Ferry": [
+  [
+   "knights ferry",
+   null
+  ],
+  [
+   "knf",
+   "intel"
+  ]
+ ],
+ "Tiger Lake": [
+  [
+   "tiger lake",
+   null
+  ],
+  [
+   "tigerlake",
+   null
+  ],
+  [
+   "tgl",
+   "intel"
+  ]
+ ],
+ "Klamath": [
+  [
+   "klamath",
+   "pentium"
+  ],
+  [
+   "klamath",
+   "intel"
+  ]
+ ],
+ "Goldmont": [
+  [
+   "goldmont",
+   null
+  ]
+ ],
+ "Whiskey Lake": [
+  [
+   "whiskey lake",
+   null
+  ],
+  [
+   "whiskeylake",
+   null
+  ],
+  [
+   "whl",
+   "intel"
+  ]
+ ],
+ "Panther Lake": [
+  [
+   "panther lake",
+   null
+  ],
+  [
+   "pantherlake",
+   null
+  ]
+ ],
+ "Tejas": [
+  [
+   "tejas",
+   "intel"
+  ],
+  [
+   "tejas",
+   "pentium"
+  ]
+ ],
+ "Dothan": [
+  [
+   "dothan",
+   "pentium"
+  ],
+  [
+   "dothan",
+   "intel"
+  ]
+ ],
+ "Conroe": [
+  [
+   "conroe",
+   "intel"
+  ],
+  [
+   "conroe",
+   "core"
+  ]
+ ],
+ "Cypress Cove": [
+  [
+   "cypress cove",
+   null
+  ],
+  [
+   "cypresscove",
+   null
+  ]
+ ],
+ "Coppermine": [
+  [
+   "coppermine",
+   "pentium"
+  ],
+  [
+   "coppermine",
+   "intel"
+  ]
+ ],
+ "Northwood": [
+  [
+   "northwood",
+   "pentium"
+  ],
+  [
+   "northwood",
+   "intel"
+  ]
+ ],
+ "Skymont": [
+  [
+   "skymont",
+   null
+  ]
+ ],
+ "Poulson": [
+  [
+   "poulson",
+   "itanium"
+  ],
+  [
+   "poulson",
+   "intel"
+  ]
+ ],
+ "Knights Mill": [
+  [
+   "knights mill",
+   null
+  ],
+  [
+   "knm",
+   "xeon"
+  ]
+ ],
+ "Bonnell": [
+  [
+   "bonnell",
+   "atom"
+  ],
+  [
+   "bonnell",
+   "intel"
+  ]
+ ],
+ "Airmont": [
+  [
+   "airmont",
+   null
+  ]
+ ],
+ "Ivy Bridge": [
+  [
+   "ivy bridge",
+   null
+  ],
+  [
+   "ivybridge",
+   null
+  ],
+  [
+   "ivb",
+   "intel"
+  ]
+ ],
+ "Pentium Pro": [
+  [
+   "pentium pro",
+   null
+  ],
+  [
+   "ppro",
+   "intel"
+  ]
+ ],
+ "Ice Lake": [
+  [
+   "ice lake",
+   null
+  ],
+  [
+   "icelake",
+   null
+  ],
+  [
+   "icl",
+   "intel"
+  ]
+ ],
+ "Redwood Cove": [
+  [
+   "redwood cove",
+   null
+  ],
+  [
+   "redwoodcove",
+   null
+  ]
+ ],
+ "Cooper Lake": [
+  [
+   "cooper lake",
+   null
+  ],
+  [
+   "cooperlake",
+   null
+  ],
+  [
+   "cpx",
+   "xeon"
+  ]
+ ],
+ "Kaby Lake": [
+  [
+   "kaby lake",
+   null
+  ],
+  [
+   "kabylake",
+   null
+  ],
+  [
+   "kbl",
+   "intel"
+  ]
+ ],
+ "Tualatin": [
+  [
+   "tualatin",
+   null
+  ]
+ ],
+ "Crestmont": [
+  [
+   "crestmont",
+   null
+  ]
+ ],
+ "Gracemont": [
+  [
+   "gracemont",
+   null
+  ]
+ ],
+ "Willow Cove": [
+  [
+   "willow cove",
+   null
+  ],
+  [
+   "willowcove",
+   null
+  ]
+ ],
+ "Raptor Lake": [
+  [
+   "raptor lake",
+   null
+  ],
+  [
+   "raptorlake",
+   null
+  ],
+  [
+   "rpl",
+   "intel"
+  ]
+ ],
+ "Alder Lake": [
+  [
+   "alder lake",
+   null
+  ],
+  [
+   "alderlake",
+   null
+  ],
+  [
+   "adl",
+   "intel"
+  ]
+ ],
+ "Tremont": [
+  [
+   "tremont",
+   null
+  ]
+ ],
+ "Nova Lake": [
+  [
+   "nova lake",
+   null
+  ],
+  [
+   "novalake",
+   null
+  ]
+ ],
+ "Haswell": [
+  [
+   "haswell",
+   null
+  ],
+  [
+   "haswell",
+   "intel"
+  ]
+ ],
+ "Willamette": [
+  [
+   "willamette",
+   null
+  ]
+ ],
+ "Sunny Cove": [
+  [
+   "sunny cove",
+   null
+  ],
+  [
+   "sunnycove",
+   null
+  ]
+ ],
+ "P5": [],
+ "Broadwell": [
+  [
+   "broadwell",
+   null
+  ],
+  [
+   "bdw",
+   "intel"
+  ]
+ ],
+ "Penryn": [
+  [
+   "penryn",
+   null
+  ]
+ ],
+ "Silvermont": [
+  [
+   "silvermont",
+   null
+  ],
+  [
+   "slm",
+   "atom"
+  ]
+ ]
+}

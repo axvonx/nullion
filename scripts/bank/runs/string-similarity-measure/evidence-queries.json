@@ -1,0 +1,578 @@
+{
+ "Monge-Elkan": [
+  [
+   "monge-elkan",
+   null
+  ],
+  [
+   "monge elkan",
+   null
+  ]
+ ],
+ "Kulczynski coefficient": [
+  [
+   "kulczynski",
+   null
+  ]
+ ],
+ "Spectrum kernel": [
+  [
+   "spectrum kernel",
+   null
+  ]
+ ],
+ "Kondrak n-gram similarity": [
+  [
+   "kondrak",
+   "n-gram"
+  ],
+  [
+   "ngram",
+   "kondrak"
+  ]
+ ],
+ "Compression-based dissimilarity measure": [
+  [
+   "compression-based dissimilarity measure",
+   null
+  ],
+  [
+   "cdm",
+   "compression"
+  ]
+ ],
+ "Chapman mean length": [
+  [
+   "chapman mean length",
+   null
+  ]
+ ],
+ "Cosine similarity": [
+  [
+   "cosine similarity",
+   null
+  ],
+  [
+   "cosine distance",
+   null
+  ],
+  [
+   "cosine",
+   "vector"
+  ]
+ ],
+ "Mongeau-Sankoff distance": [
+  [
+   "mongeau-sankoff",
+   null
+  ]
+ ],
+ "Soft cosine measure": [
+  [
+   "soft cosine",
+   null
+  ],
+  [
+   "soft cosine measure",
+   null
+  ]
+ ],
+ "String subsequence kernel": [
+  [
+   "string subsequence kernel",
+   null
+  ],
+  [
+   "subsequence kernel",
+   null
+  ]
+ ],
+ "strcmp95": [
+  [
+   "strcmp95",
+   null
+  ]
+ ],
+ "Editex": [
+  [
+   "editex",
+   null
+  ]
+ ],
+ "Russell-Rao coefficient": [
+  [
+   "russell-rao",
+   null
+  ],
+  [
+   "russell rao",
+   null
+  ],
+  [
+   "russellrao",
+   null
+  ]
+ ],
+ "Normalized compression distance": [
+  [
+   "normalized compression distance",
+   null
+  ],
+  [
+   "normalised compression distance",
+   null
+  ],
+  [
+   "ncd",
+   "compression"
+  ]
+ ],
+ "Simple matching coefficient": [
+  [
+   "simple matching coefficient",
+   null
+  ],
+  [
+   "simple matching",
+   "similarity"
+  ]
+ ],
+ "Chapman length deviation": [
+  [
+   "chapman length deviation",
+   null
+  ]
+ ],
+ "Braun-Blanquet coefficient": [
+  [
+   "braun-blanquet",
+   null
+  ]
+ ],
+ "Longest common substring": [
+  [
+   "longest common substring",
+   null
+  ]
+ ],
+ "Shapira-Storer edit distance with moves": [
+  [
+   "shapira-storer",
+   null
+  ],
+  [
+   "edit distance with moves",
+   null
+  ]
+ ],
+ "Bag distance": [
+  [
+   "bag distance",
+   null
+  ]
+ ],
+ "Local alignment kernel": [
+  [
+   "local alignment kernel",
+   null
+  ]
+ ],
+ "Greedy string tiling": [
+  [
+   "greedy string tiling",
+   null
+  ],
+  [
+   "running karp-rabin greedy string tiling",
+   null
+  ]
+ ],
+ "Damerau-Levenshtein distance": [
+  [
+   "damerau-levenshtein",
+   null
+  ],
+  [
+   "damerau levenshtein",
+   null
+  ],
+  [
+   "damerau–levenshtein",
+   null
+  ]
+ ],
+ "Waterman-Eggert": [
+  [
+   "waterman-eggert",
+   null
+  ]
+ ],
+ "Levenshtein distance": [
+  [
+   "levenshtein distance",
+   null
+  ],
+  [
+   "levenshtein",
+   null
+  ],
+  [
+   "levenshtein edit distance",
+   null
+  ]
+ ],
+ "Optimal string alignment distance": [
+  [
+   "optimal string alignment",
+   null
+  ],
+  [
+   "osa distance",
+   null
+  ],
+  [
+   "osa",
+   "levenshtein"
+  ]
+ ],
+ "Smith-Waterman": [
+  [
+   "smith-waterman",
+   null
+  ],
+  [
+   "smith waterman",
+   null
+  ]
+ ],
+ "Needleman-Wunsch": [
+  [
+   "needleman-wunsch",
+   null
+  ],
+  [
+   "needleman wunsch",
+   null
+  ]
+ ],
+ "Ochiai coefficient": [
+  [
+   "ochiai coefficient",
+   null
+  ],
+  [
+   "otsuka-ochiai",
+   null
+  ],
+  [
+   "ochiai",
+   "similarity"
+  ]
+ ],
+ "Bray-Curtis dissimilarity": [
+  [
+   "bray-curtis",
+   null
+  ],
+  [
+   "bray curtis",
+   null
+  ],
+  [
+   "braycurtis",
+   null
+  ]
+ ],
+ "Sorensen-Dice coefficient": [
+  [
+   "dice coefficient",
+   null
+  ],
+  [
+   "sorensen-dice",
+   null
+  ],
+  [
+   "sørensen-dice",
+   null
+  ],
+  [
+   "dice-sørensen coefficient",
+   null
+  ]
+ ],
+ "Jaro-Winkler": [
+  [
+   "jaro-winkler",
+   null
+  ],
+  [
+   "jaro winkler",
+   null
+  ],
+  [
+   "jaro–winkler",
+   null
+  ]
+ ],
+ "Waterman-Smith-Beyer": [
+  [
+   "waterman-smith-beyer",
+   null
+  ]
+ ],
+ "Gotoh's algorithm": [
+  [
+   "gotoh algorithm",
+   null
+  ],
+  [
+   "gotoh",
+   "alignment"
+  ]
+ ],
+ "Ratcliff/Obershelp": [
+  [
+   "ratcliff/obershelp",
+   null
+  ],
+  [
+   "ratcliff-obershelp",
+   null
+  ],
+  [
+   "gestalt pattern matching",
+   null
+  ]
+ ],
+ "Lee distance": [
+  [
+   "lee distance",
+   null
+  ]
+ ],
+ "Sokal-Michener coefficient": [
+  [
+   "sokal-michener",
+   null
+  ],
+  [
+   "sokal michener",
+   null
+  ]
+ ],
+ "q-gram distance": [
+  [
+   "q-gram distance",
+   null
+  ],
+  [
+   "qgram distance",
+   null
+  ]
+ ],
+ "Gotoh's affine-gap alignment": [
+  [
+   "affine gap",
+   "alignment"
+  ],
+  [
+   "gotoh",
+   "alignment"
+  ]
+ ],
+ "Forbes coefficient": [
+  [
+   "forbes coefficient",
+   null
+  ],
+  [
+   "forbes",
+   "similarity"
+  ]
+ ],
+ "Indel distance": [
+  [
+   "indel distance",
+   null
+  ],
+  [
+   "indel",
+   "levenshtein"
+  ]
+ ],
+ "Mismatch kernel": [
+  [
+   "mismatch kernel",
+   null
+  ]
+ ],
+ "Sift4": [
+  [
+   "sift4",
+   null
+  ]
+ ],
+ "Soft TF-IDF": [
+  [
+   "soft tf-idf",
+   null
+  ],
+  [
+   "soft tfidf",
+   null
+  ]
+ ],
+ "Overlap coefficient": [
+  [
+   "overlap coefficient",
+   null
+  ],
+  [
+   "szymkiewicz-simpson",
+   null
+  ],
+  [
+   "simpson coefficient",
+   null
+  ]
+ ],
+ "Hamming distance": [
+  [
+   "hamming distance",
+   null
+  ],
+  [
+   "hamming",
+   "string"
+  ]
+ ],
+ "Jaro": [
+  [
+   "jaro distance",
+   null
+  ],
+  [
+   "jaro similarity",
+   null
+  ],
+  [
+   "jaro",
+   "string"
+  ]
+ ],
+ "LCSseq": [
+  [
+   "longest common subsequence",
+   null
+  ],
+  [
+   "lcsseq",
+   null
+  ],
+  [
+   "lcs",
+   "string"
+  ]
+ ],
+ "Normalized information distance": [
+  [
+   "normalized information distance",
+   null
+  ],
+  [
+   "normalised information distance",
+   null
+  ]
+ ],
+ "Sokal-Sneath coefficient": [
+  [
+   "sokal-sneath",
+   null
+  ],
+  [
+   "sokal sneath",
+   null
+  ]
+ ],
+ "Lempel-Ziv Jaccard distance": [
+  [
+   "lempel-ziv jaccard distance",
+   null
+  ],
+  [
+   "lzjd",
+   null
+  ]
+ ],
+ "Profile kernel": [
+  [
+   "profile kernel",
+   "protein"
+  ]
+ ],
+ "Weighted degree kernel": [
+  [
+   "weighted degree kernel",
+   null
+  ]
+ ],
+ "Tversky index": [
+  [
+   "tversky index",
+   null
+  ],
+  [
+   "tversky similarity",
+   null
+  ]
+ ],
+ "Lowrance-Wagner distance": [
+  [
+   "lowrance-wagner",
+   null
+  ],
+  [
+   "wagner-fischer",
+   "edit"
+  ]
+ ],
+ "Jaccard index": [
+  [
+   "jaccard index",
+   null
+  ],
+  [
+   "jaccard similarity",
+   null
+  ],
+  [
+   "jaccard coefficient",
+   null
+  ],
+  [
+   "tanimoto coefficient",
+   null
+  ]
+ ],
+ "Hamann coefficient": [
+  [
+   "hamann coefficient",
+   null
+  ],
+  [
+   "hamann",
+   "similarity"
+  ]
+ ],
+ "Ruzicka similarity": [
+  [
+   "ruzicka similarity",
+   null
+  ],
+  [
+   "ruzicka",
+   "similarity"
+  ]
+ ]
+}

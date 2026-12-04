@@ -14,9 +14,10 @@
 - **Kolmogorov–Arnold network** (Race condition today) — wiki Kolmogorov–Arnold_Networks: no recorded readers in 2024-11 under this or a former title, 1,691 a month now (Hacker News does not agree)
 - **VGGNet** (Null pointer exception today) — wiki VGGNet: 185 readers a month in 2024-11, 929 now (Hacker News does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (10)
+## 4. Fallen (report only, by the owner's rule) (11)
 
 - **Long short-term memory** (Null pointer exception today) — wiki Long_short-term_memory: 28,543 -> 7,789 readers a month
+- **Variational autoencoder** (Null pointer exception today) — wiki Variational_autoencoder: 17,280 -> 5,009 readers a month
 - **Bidirectional recurrent neural network** (Null pointer exception today) — wiki Bidirectional_recurrent_neural_networks: 827 -> 229 readers a month
 - **Siamese neural network** (Null pointer exception today) — wiki Siamese_neural_network: 3,876 -> 942 readers a month
 - **Wasserstein GAN** (Heisenbug today) — wiki Wasserstein_GAN: 1,600 -> 378 readers a month

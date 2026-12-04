@@ -1,0 +1,644 @@
+{
+ "XSalsa20": [
+  [
+   "xsalsa20",
+   null
+  ]
+ ],
+ "Fubuki": [
+  [
+   "fubuki",
+   "cipher"
+  ]
+ ],
+ "Hitag2": [
+  [
+   "hitag2",
+   null
+  ],
+  [
+   "hitag 2",
+   null
+  ]
+ ],
+ "Panama": [
+  [
+   "panama",
+   "cipher"
+  ]
+ ],
+ "Spritz": [
+  [
+   "spritz",
+   "cipher"
+  ]
+ ],
+ "Py": [
+  [
+   "py cipher",
+   null
+  ],
+  [
+   "py stream cipher",
+   null
+  ]
+ ],
+ "Grain": [
+  [
+   "grain stream cipher",
+   null
+  ],
+  [
+   "grain",
+   "nlfsr"
+  ]
+ ],
+ "RC4": [
+  [
+   "rc4",
+   "cipher"
+  ],
+  [
+   "arcfour",
+   null
+  ],
+  [
+   "arc4",
+   "cipher"
+  ]
+ ],
+ "Pike": [
+  [
+   "pike",
+   "cipher"
+  ]
+ ],
+ "Py6": [
+  [
+   "py6",
+   "cipher"
+  ]
+ ],
+ "CryptMT": [
+  [
+   "cryptmt",
+   null
+  ]
+ ],
+ "Achterbahn": [
+  [
+   "achterbahn",
+   null
+  ],
+  [
+   "achterbahn-128",
+   null
+  ]
+ ],
+ "NLS": [
+  [
+   "nls",
+   "cipher"
+  ]
+ ],
+ "A5/2": [
+  [
+   "a5/2",
+   null
+  ]
+ ],
+ "Frogbit": [
+  [
+   "frogbit",
+   "cipher"
+  ]
+ ],
+ "SEAL": [
+  [
+   "seal",
+   "cipher"
+  ]
+ ],
+ "Content Scramble System": [
+  [
+   "content scramble system",
+   null
+  ],
+  [
+   "css",
+   "dvd"
+  ]
+ ],
+ "MOSQUITO": [
+  [
+   "mosquito",
+   "cipher"
+  ]
+ ],
+ "Sprout": [
+  [
+   "sprout",
+   "cipher"
+  ]
+ ],
+ "ZUC": [
+  [
+   "zuc-128",
+   null
+  ],
+  [
+   "zuc-256",
+   null
+  ],
+  [
+   "zuc",
+   "cipher"
+  ]
+ ],
+ "LILI-128": [
+  [
+   "lili-128",
+   null
+  ]
+ ],
+ "Helix": [
+  [
+   "helix",
+   "cipher"
+  ]
+ ],
+ "Shrinking generator": [
+  [
+   "shrinking generator",
+   null
+  ]
+ ],
+ "ChaCha20": [
+  [
+   "chacha20",
+   null
+  ],
+  [
+   "chacha20poly1305",
+   null
+  ],
+  [
+   "chacha",
+   "cipher"
+  ]
+ ],
+ "Grain-128": [
+  [
+   "grain-128",
+   null
+  ],
+  [
+   "grain128",
+   null
+  ]
+ ],
+ "Lizard": [
+  [
+   "lizard",
+   "cipher"
+  ]
+ ],
+ "ORYX": [
+  [
+   "oryx",
+   "cipher"
+  ]
+ ],
+ "RC4A": [
+  [
+   "rc4a",
+   null
+  ]
+ ],
+ "Moustique": [
+  [
+   "moustique",
+   null
+  ]
+ ],
+ "Pomaranch": [
+  [
+   "pomaranch",
+   null
+  ]
+ ],
+ "Phelix": [
+  [
+   "phelix",
+   null
+  ]
+ ],
+ "Schlüsselgerät 41": [
+  [
+   "schlüsselgerät 41",
+   null
+  ],
+  [
+   "schluesselgeraet 41",
+   null
+  ]
+ ],
+ "Dragon": [
+  [
+   "dragon",
+   "cipher"
+  ]
+ ],
+ "LEVIATHAN": [
+  [
+   "leviathan",
+   "cipher"
+  ]
+ ],
+ "TSC-3": [
+  [
+   "tsc-3",
+   null
+  ]
+ ],
+ "MULTI-S01": [
+  [
+   "multi-s01",
+   null
+  ]
+ ],
+ "ABC": [
+  [
+   "abc",
+   "keystream"
+  ]
+ ],
+ "XChaCha20": [
+  [
+   "xchacha20",
+   null
+  ]
+ ],
+ "ISAAC": [
+  [
+   "isaac",
+   "cipher"
+  ],
+  [
+   "isaac",
+   "prng"
+  ]
+ ],
+ "Fruit": [
+  [
+   "fruit",
+   "cipher"
+  ]
+ ],
+ "Turing": [
+  [
+   "turing",
+   "stream"
+  ],
+  [
+   "turing",
+   "keystream"
+  ]
+ ],
+ "Pypy": [
+  [
+   "pypy",
+   "cipher"
+  ]
+ ],
+ "Salsa20": [
+  [
+   "salsa20",
+   null
+  ],
+  [
+   "salsa20/8",
+   null
+  ],
+  [
+   "salsa",
+   "cipher"
+  ]
+ ],
+ "SSS": [
+  [
+   "sss",
+   "cipher"
+  ]
+ ],
+ "SOBER-128": [
+  [
+   "sober-128",
+   null
+  ],
+  [
+   "sober",
+   "cipher"
+  ]
+ ],
+ "ChaCha8": [
+  [
+   "chacha8",
+   null
+  ]
+ ],
+ "Scream": [
+  [
+   "scream",
+   "cipher"
+  ]
+ ],
+ "Crypto1": [
+  [
+   "crypto1",
+   null
+  ],
+  [
+   "crypto-1",
+   "mifare"
+  ]
+ ],
+ "KCipher-2": [
+  [
+   "kcipher-2",
+   null
+  ],
+  [
+   "kcipher2",
+   null
+  ]
+ ],
+ "F-FCSR": [
+  [
+   "f-fcsr",
+   null
+  ],
+  [
+   "ffcsr",
+   null
+  ]
+ ],
+ "SNOW 2.0": [
+  [
+   "snow 2.0",
+   "cipher"
+  ],
+  [
+   "snow2.0",
+   null
+  ]
+ ],
+ "LEX": [
+  [
+   "lex",
+   "cipher"
+  ]
+ ],
+ "ChaCha12": [
+  [
+   "chacha12",
+   null
+  ]
+ ],
+ "Edon80": [
+  [
+   "edon80",
+   null
+  ]
+ ],
+ "FISH": [
+  [
+   "fish",
+   "cipher"
+  ]
+ ],
+ "SOSEMANUK": [
+  [
+   "sosemanuk",
+   null
+  ]
+ ],
+ "Polar Bear": [
+  [
+   "polar bear",
+   "cipher"
+  ]
+ ],
+ "SNOW-V": [
+  [
+   "snow-v",
+   null
+  ]
+ ],
+ "E0": [
+  [
+   "e0 cipher",
+   null
+  ],
+  [
+   "e0 stream cipher",
+   null
+  ],
+  [
+   "bluetooth e0",
+   null
+  ]
+ ],
+ "VMPC": [
+  [
+   "vmpc",
+   null
+  ],
+  [
+   "variably modified permutation composition",
+   null
+  ]
+ ],
+ "TRBDK3 YAEA": [
+  [
+   "trbdk3 yaea",
+   null
+  ],
+  [
+   "trbdk3",
+   null
+  ]
+ ],
+ "Hermes8": [
+  [
+   "hermes8",
+   null
+  ]
+ ],
+ "Trivium": [
+  [
+   "trivium",
+   "cipher"
+  ]
+ ],
+ "VEST": [
+  [
+   "vest",
+   "cipher"
+  ]
+ ],
+ "HC-128": [
+  [
+   "hc-128",
+   null
+  ],
+  [
+   "hc128",
+   null
+  ]
+ ],
+ "Mir-1": [
+  [
+   "mir-1",
+   "cipher"
+  ]
+ ],
+ "SFINKS": [
+  [
+   "sfinks",
+   null
+  ]
+ ],
+ "Rabbit": [
+  [
+   "rabbit",
+   "cipher"
+  ]
+ ],
+ "One-time pad": [
+  [
+   "one-time pad",
+   null
+  ],
+  [
+   "one time pad",
+   null
+  ],
+  [
+   "vernam cipher",
+   null
+  ]
+ ],
+ "Alternating step generator": [
+  [
+   "alternating step generator",
+   null
+  ],
+  [
+   "asg",
+   "lfsr"
+  ]
+ ],
+ "MICKEY": [
+  [
+   "mickey",
+   "lfsr"
+  ],
+  [
+   "mickey-128",
+   null
+  ],
+  [
+   "mickey",
+   "cipher"
+  ]
+ ],
+ "SNOW 3G": [
+  [
+   "snow 3g",
+   null
+  ],
+  [
+   "snow",
+   "cipher"
+  ]
+ ],
+ "WAKE": [
+  [
+   "word auto key encryption",
+   null
+  ],
+  [
+   "wake",
+   "cipher"
+  ]
+ ],
+ "MUGI": [
+  [
+   "mugi",
+   "cipher"
+  ]
+ ],
+ "HC-256": [
+  [
+   "hc-256",
+   null
+  ],
+  [
+   "hc256",
+   null
+  ]
+ ],
+ "DECIM": [
+  [
+   "decim",
+   "cipher"
+  ],
+  [
+   "decim-128",
+   null
+  ]
+ ],
+ "Grain 128a": [
+  [
+   "grain-128a",
+   null
+  ],
+  [
+   "grain 128a",
+   null
+  ]
+ ],
+ "Plantlet": [
+  [
+   "plantlet",
+   "cipher"
+  ]
+ ],
+ "WG": [
+  [
+   "wg stream cipher",
+   null
+  ],
+  [
+   "wg cipher",
+   null
+  ],
+  [
+   "welch-gong",
+   null
+  ]
+ ],
+ "A5/1": [
+  [
+   "a5/1",
+   null
+  ]
+ ],
+ "QUAD": [
+  [
+   "quad",
+   "cipher"
+  ]
+ ]
+}

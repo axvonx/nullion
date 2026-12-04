@@ -1,0 +1,601 @@
+{
+ "mdb": [
+  [
+   "mdb",
+   "solaris"
+  ],
+  [
+   "mdb",
+   "illumos"
+  ],
+  [
+   "mdb",
+   "debugger"
+  ]
+ ],
+ "xxgdb": [
+  [
+   "xxgdb",
+   null
+  ]
+ ],
+ "gdb-dashboard": [
+  [
+   "gdb-dashboard",
+   null
+  ],
+  [
+   "gdb dashboard",
+   null
+  ]
+ ],
+ "gdlv": [
+  [
+   "gdlv",
+   null
+  ]
+ ],
+ "KD": [
+  [
+   "kd.exe",
+   null
+  ],
+  [
+   "kernel debugger",
+   "kd"
+  ]
+ ],
+ "xmon": [
+  [
+   "xmon",
+   null
+  ]
+ ],
+ "sdb": [
+  [
+   "sdb",
+   "debugger"
+  ]
+ ],
+ "gf": [
+  [
+   "gf2",
+   "gdb"
+  ]
+ ],
+ "Opera Dragonfly": [
+  [
+   "opera dragonfly",
+   null
+  ],
+  [
+   "dragonfly",
+   "opera"
+  ]
+ ],
+ "ugdb": [
+  [
+   "ugdb",
+   null
+  ]
+ ],
+ "OllyDbg": [
+  [
+   "ollydbg",
+   null
+  ],
+  [
+   "olly",
+   "debugger"
+  ]
+ ],
+ "SADE": [
+  [
+   "sade",
+   "debugger"
+  ]
+ ],
+ "FusionDebug": [
+  [
+   "fusiondebug",
+   null
+  ]
+ ],
+ "GDBtk": [
+  [
+   "gdbtk",
+   null
+  ]
+ ],
+ "PuDB": [
+  [
+   "pudb",
+   null
+  ]
+ ],
+ "Xdebug": [
+  [
+   "xdebug",
+   null
+  ]
+ ],
+ "Sourcer": [
+  [
+   "sourcer",
+   "disassembler"
+  ]
+ ],
+ "Insight": [
+  [
+   "insight",
+   "gdb"
+  ]
+ ],
+ "gdb": [
+  [
+   "gdb",
+   "debugger"
+  ],
+  [
+   "gdb-multiarch",
+   null
+  ]
+ ],
+ "EDB": [
+  [
+   "edb",
+   "debugger"
+  ],
+  [
+   "edb-debugger",
+   null
+  ]
+ ],
+ "GUD": [
+  [
+   "gud",
+   "emacs"
+  ],
+  [
+   "grand unified debugger",
+   null
+  ]
+ ],
+ "Immunity Debugger": [
+  [
+   "immunity debugger",
+   null
+  ],
+  [
+   "immunity",
+   "debugger"
+  ]
+ ],
+ "pyclewn": [
+  [
+   "pyclewn",
+   null
+  ]
+ ],
+ "Jasik Debugger": [
+  [
+   "jasik debugger",
+   null
+  ],
+  [
+   "jasik",
+   null
+  ]
+ ],
+ "UndoDB": [
+  [
+   "undodb",
+   null
+  ],
+  [
+   "undo",
+   "undodb"
+  ]
+ ],
+ "ADB": [
+  [
+   "adb",
+   "android"
+  ]
+ ],
+ "HyperDbg": [
+  [
+   "hyperdbg",
+   null
+  ]
+ ],
+ "WinDbg": [
+  [
+   "windbg",
+   null
+  ]
+ ],
+ "Seer": [
+  [
+   "seer",
+   "gdb"
+  ]
+ ],
+ "Edebug": [
+  [
+   "edebug",
+   null
+  ]
+ ],
+ "Arm DDT": [
+  [
+   "arm ddt",
+   null
+  ],
+  [
+   "allinea ddt",
+   null
+  ],
+  [
+   "ddt",
+   "debugger"
+  ]
+ ],
+ "ipdb": [
+  [
+   "ipdb",
+   null
+  ]
+ ],
+ "DDB": [
+  [
+   "ddb",
+   "kernel"
+  ],
+  [
+   "ddb",
+   "openbsd"
+  ]
+ ],
+ "RenderDoc": [
+  [
+   "renderdoc",
+   null
+  ]
+ ],
+ "Pernosco": [
+  [
+   "pernosco",
+   null
+  ]
+ ],
+ "bashdb": [
+  [
+   "bashdb",
+   null
+  ],
+  [
+   "bash debugger",
+   null
+  ]
+ ],
+ "Delve": [
+  [
+   "delve",
+   "golang"
+  ],
+  [
+   "dlv",
+   "debugger"
+  ]
+ ],
+ "Jinx Debugger": [
+  [
+   "jinx",
+   "debugger"
+  ]
+ ],
+ "Venkman": [
+  [
+   "venkman",
+   null
+  ]
+ ],
+ "KDbg": [
+  [
+   "kdbg",
+   null
+  ]
+ ],
+ "crash": [
+  [
+   "crash",
+   "kdump"
+  ],
+  [
+   "crash",
+   "vmcore"
+  ]
+ ],
+ "DDD": [
+  [
+   "ddd",
+   "debugger"
+  ],
+  [
+   "ddd",
+   "gdb"
+  ]
+ ],
+ "TotalView": [
+  [
+   "totalview",
+   null
+  ]
+ ],
+ "Microsoft Script Debugger": [
+  [
+   "microsoft script debugger",
+   null
+  ],
+  [
+   "script debugger",
+   "microsoft"
+  ]
+ ],
+ "SYMDEB": [
+  [
+   "symdeb",
+   null
+  ]
+ ],
+ "PEDA": [
+  [
+   "peda",
+   "gdb"
+  ]
+ ],
+ "Nemiver": [
+  [
+   "nemiver",
+   null
+  ]
+ ],
+ "DEBUG": [
+  [
+   "debug.exe",
+   null
+  ],
+  [
+   "debug",
+   "dos"
+  ]
+ ],
+ "gdbserver": [
+  [
+   "gdbserver",
+   null
+  ]
+ ],
+ "cgdb": [
+  [
+   "cgdb",
+   null
+  ]
+ ],
+ "VOGL": [
+  [
+   "vogl",
+   null
+  ]
+ ],
+ "Intel Debugger": [
+  [
+   "idb",
+   "intel"
+  ],
+  [
+   "intel debugger",
+   null
+  ]
+ ],
+ "dbx": [
+  [
+   "dbx",
+   "debugger"
+  ]
+ ],
+ "acid": [
+  [
+   "acid",
+   "plan9"
+  ],
+  [
+   "acid",
+   "debugger"
+  ]
+ ],
+ "UPS": [
+  [
+   "ups",
+   "debugger"
+  ]
+ ],
+ "OpenOCD": [
+  [
+   "openocd",
+   null
+  ],
+  [
+   "open on-chip debugger",
+   null
+  ]
+ ],
+ "gede": [
+  [
+   "gede",
+   "gdb"
+  ]
+ ],
+ "kdb": [
+  [
+   "kdb",
+   "kernel"
+  ],
+  [
+   "kdb",
+   "debugger"
+  ]
+ ],
+ "drgn": [
+  [
+   "drgn",
+   null
+  ]
+ ],
+ "Ladebug": [
+  [
+   "ladebug",
+   null
+  ]
+ ],
+ "SIMMON": [
+  [
+   "simmon",
+   "debugger"
+  ]
+ ],
+ "kadb": [
+  [
+   "kadb",
+   null
+  ]
+ ],
+ "Ozone": [
+  [
+   "ozone",
+   "segger"
+  ],
+  [
+   "ozone",
+   "debugger"
+  ]
+ ],
+ "x64dbg": [
+  [
+   "x64dbg",
+   null
+  ]
+ ],
+ "MacsBug": [
+  [
+   "macsbug",
+   null
+  ]
+ ],
+ "KGDB": [
+  [
+   "kgdb",
+   null
+  ]
+ ],
+ "gdbgui": [
+  [
+   "gdbgui",
+   null
+  ]
+ ],
+ "GEF": [
+  [
+   "gef",
+   "gdb"
+  ]
+ ],
+ "Xpediter": [
+  [
+   "xpediter",
+   null
+  ]
+ ],
+ "CodeView": [
+  [
+   "codeview",
+   null
+  ]
+ ],
+ "cuda-gdb": [
+  [
+   "cuda-gdb",
+   null
+  ]
+ ],
+ "rr": [],
+ "Turbo Debugger": [
+  [
+   "turbo debugger",
+   null
+  ],
+  [
+   "borland",
+   "debugger"
+  ]
+ ],
+ "pwndbg": [
+  [
+   "pwndbg",
+   null
+  ]
+ ],
+ "jdb": [
+  [
+   "jdb",
+   "debugger"
+  ]
+ ],
+ "pdb": [
+  [
+   "pdb",
+   "python"
+  ]
+ ],
+ "byebug": [
+  [
+   "byebug",
+   null
+  ]
+ ],
+ "Firebug": [
+  [
+   "firebug",
+   "debugger"
+  ]
+ ],
+ "Lauterbach TRACE32": [
+  [
+   "trace32",
+   null
+  ],
+  [
+   "lauterbach",
+   null
+  ]
+ ],
+ "Remedy Debugger": [
+  [
+   "remedy debugger",
+   null
+  ]
+ ],
+ "ROCgdb": [
+  [
+   "rocgdb",
+   null
+  ]
+ ],
+ "lldb": [
+  [
+   "lldb",
+   null
+  ]
+ ]
+}

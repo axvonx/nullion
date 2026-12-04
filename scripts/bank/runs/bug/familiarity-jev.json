@@ -462,5 +462,17 @@
  "Y2K": {
   "score": 4.45,
   "confidence": 0.38
+ },
+ "wild pointer": {
+  "score": 2.64,
+  "confidence": 0.44
+ },
+ "catastrophic cancellation": {
+  "score": 0.91,
+  "confidence": 0.56
+ },
+ "silent data corruption": {
+  "score": 1.76,
+  "confidence": 0.43
  }
 }

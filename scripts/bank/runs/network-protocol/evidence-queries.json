@@ -1,0 +1,5666 @@
+{
+ "SIP": [
+  [
+   "sip",
+   "voip"
+  ],
+  [
+   "session initiation protocol",
+   null
+  ]
+ ],
+ "DHCP": [
+  [
+   "dhcp",
+   null
+  ],
+  [
+   "dynamic host configuration protocol",
+   null
+  ]
+ ],
+ "Modbus": [
+  [
+   "modbus",
+   null
+  ]
+ ],
+ "CANopen": [
+  [
+   "canopen",
+   null
+  ]
+ ],
+ "POP3": [
+  [
+   "pop3",
+   null
+  ],
+  [
+   "post office protocol",
+   null
+  ]
+ ],
+ "CoAP": [
+  [
+   "coap",
+   null
+  ]
+ ],
+ "PPPoE": [
+  [
+   "pppoe",
+   null
+  ]
+ ],
+ "PTP": [
+  [
+   "precision time protocol",
+   null
+  ],
+  [
+   "ieee 1588",
+   null
+  ],
+  [
+   "ptp",
+   "clock"
+  ]
+ ],
+ "H.323": [
+  [
+   "h.323",
+   null
+  ],
+  [
+   "h323",
+   null
+  ]
+ ],
+ "FTP": [
+  [
+   "ftp",
+   "protocol"
+  ],
+  [
+   "file transfer protocol",
+   null
+  ]
+ ],
+ "Netlink": [
+  [
+   "netlink",
+   null
+  ]
+ ],
+ "NTLM": [
+  [
+   "ntlm",
+   null
+  ],
+  [
+   "ntlmssp",
+   null
+  ]
+ ],
+ "NETCONF": [
+  [
+   "netconf",
+   null
+  ]
+ ],
+ "QUIC": [
+  [
+   "quic",
+   null
+  ],
+  [
+   "quick udp internet connections",
+   null
+  ]
+ ],
+ "EAPOL": [
+  [
+   "eapol",
+   null
+  ]
+ ],
+ "HTTP/3": [
+  [
+   "http/3",
+   null
+  ],
+  [
+   "http3",
+   null
+  ],
+  [
+   "http version 3",
+   null
+  ]
+ ],
+ "DYMO": [
+  [
+   "dymo",
+   "routing"
+  ]
+ ],
+ "STP": [
+  [
+   "spanning tree protocol",
+   null
+  ],
+  [
+   "stp",
+   "vlan"
+  ]
+ ],
+ "Diameter": [
+  [
+   "diameter",
+   "radius"
+  ]
+ ],
+ "SOCKS": [
+  [
+   "socks5",
+   null
+  ],
+  [
+   "socks",
+   "proxy"
+  ],
+  [
+   "socks4",
+   null
+  ]
+ ],
+ "IEEE 802.11": [
+  [
+   "wi-fi",
+   null
+  ],
+  [
+   "wifi",
+   null
+  ]
+ ],
+ "Online Certificate Status Protocol": [
+  [
+   "ocsp",
+   null
+  ],
+  [
+   "online certificate status protocol",
+   null
+  ]
+ ],
+ "Real-Time Messaging Protocol": [
+  [
+   "rtmp",
+   null
+  ]
+ ],
+ "XMPP": [
+  [
+   "xmpp",
+   null
+  ],
+  [
+   "extensible messaging and presence protocol",
+   null
+  ],
+  [
+   "jabber",
+   "xmpp"
+  ]
+ ],
+ "I2C": [
+  [
+   "i2c",
+   "protocol"
+  ]
+ ],
+ "NTP": [
+  [
+   "ntp",
+   "time"
+  ],
+  [
+   "network time protocol",
+   null
+  ]
+ ],
+ "DTLS": [
+  [
+   "dtls",
+   null
+  ]
+ ],
+ "SMBus": [
+  [
+   "smbus",
+   null
+  ]
+ ],
+ "OSPF": [
+  [
+   "ospf",
+   null
+  ],
+  [
+   "open shortest path first",
+   null
+  ]
+ ],
+ "TCP": [
+  [
+   "tcp",
+   "protocol"
+  ],
+  [
+   "transmission control protocol",
+   null
+  ]
+ ],
+ "DNS over TLS": [
+  [
+   "dns over tls",
+   null
+  ],
+  [
+   "dot",
+   "dns"
+  ]
+ ],
+ "DMX512": [
+  [
+   "dmx512",
+   null
+  ]
+ ],
+ "RTP": [
+  [
+   "real-time transport protocol",
+   null
+  ],
+  [
+   "rtp",
+   "stream"
+  ]
+ ],
+ "Z-Wave": [
+  [
+   "z-wave",
+   null
+  ],
+  [
+   "zwave",
+   null
+  ]
+ ],
+ "NetFlow": [
+  [
+   "netflow",
+   null
+  ]
+ ],
+ "HTTP": [
+  [
+   "http",
+   null
+  ],
+  [
+   "https",
+   null
+  ],
+  [
+   "hypertext transfer protocol",
+   null
+  ]
+ ],
+ "BEEP": [
+  [
+   "blocks extensible exchange protocol",
+   null
+  ],
+  [
+   "beep",
+   "rfc"
+  ]
+ ],
+ "Gemini": [
+  [
+   "gemini protocol",
+   null
+  ],
+  [
+   "gemini",
+   "gopher"
+  ]
+ ],
+ "SMTP": [
+  [
+   "smtp",
+   null
+  ],
+  [
+   "simple mail transfer protocol",
+   null
+  ]
+ ],
+ "Next Steps in Signaling": [
+  [
+   "next steps in signaling",
+   null
+  ],
+  [
+   "nsis",
+   "signaling"
+  ]
+ ],
+ "InterPlanetary File System": [
+  [
+   "ipfs",
+   null
+  ]
+ ],
+ "HTTP Live Streaming": [
+  [
+   "http live streaming",
+   null
+  ],
+  [
+   "hls",
+   "streaming"
+  ]
+ ],
+ "IEEE 802.1X": [
+  [
+   "802.1x",
+   null
+  ]
+ ],
+ "SPNEGO": [
+  [
+   "spnego",
+   null
+  ]
+ ],
+ "RPC": [
+  [
+   "remote procedure call",
+   null
+  ],
+  [
+   "rpc",
+   "protocol"
+  ]
+ ],
+ "Automatic Certificate Management Environment": [
+  [
+   "automatic certificate management environment",
+   null
+  ],
+  [
+   "acme",
+   "certificate"
+  ]
+ ],
+ "Echo": [
+  [
+   "echo protocol",
+   null
+  ],
+  [
+   "echo",
+   "port"
+  ]
+ ],
+ "QOTD": [
+  [
+   "qotd",
+   null
+  ],
+  [
+   "quote of the day",
+   "protocol"
+  ]
+ ],
+ "BGP": [
+  [
+   "bgp",
+   "protocol"
+  ],
+  [
+   "border gateway protocol",
+   null
+  ]
+ ],
+ "AMQP": [
+  [
+   "amqp",
+   null
+  ]
+ ],
+ "Babel": [
+  [
+   "babel",
+   "routing"
+  ]
+ ],
+ "L2TP": [
+  [
+   "l2tp",
+   null
+  ]
+ ],
+ "SNMP": [
+  [
+   "snmp",
+   null
+  ],
+  [
+   "simple network management protocol",
+   null
+  ]
+ ],
+ "BACnet": [
+  [
+   "bacnet",
+   null
+  ]
+ ],
+ "Protected Extensible Authentication Protocol": [
+  [
+   "peap",
+   null
+  ],
+  [
+   "protected extensible authentication protocol",
+   null
+  ]
+ ],
+ "IPsec": [
+  [
+   "ipsec",
+   null
+  ]
+ ],
+ "BitTorrent": [
+  [
+   "bittorrent",
+   null
+  ]
+ ],
+ "ICMPv6": [
+  [
+   "icmpv6",
+   null
+  ]
+ ],
+ "DNSCrypt": [
+  [
+   "dnscrypt",
+   null
+  ]
+ ],
+ "Bootstrap Protocol": [
+  [
+   "bootp",
+   null
+  ]
+ ],
+ "IPv6": [
+  [
+   "ipv6",
+   null
+  ],
+  [
+   "ip version 6",
+   null
+  ],
+  [
+   "internet protocol version 6",
+   null
+  ]
+ ],
+ "WHOIS": [
+  [
+   "whois",
+   null
+  ]
+ ],
+ "TLS": [
+  [
+   "transport layer security",
+   null
+  ],
+  [
+   "tls",
+   "ssl"
+  ],
+  [
+   "tls 1.3",
+   null
+  ]
+ ],
+ "HTTP/2": [
+  [
+   "http/2",
+   null
+  ],
+  [
+   "http2",
+   null
+  ],
+  [
+   "http 2",
+   null
+  ]
+ ],
+ "SSH": [
+  [
+   "ssh",
+   "protocol"
+  ],
+  [
+   "secure shell",
+   null
+  ]
+ ],
+ "DNS over HTTPS": [
+  [
+   "dns over https",
+   null
+  ],
+  [
+   "doh",
+   "dns"
+  ]
+ ],
+ "OpenID": [
+  [
+   "openid",
+   null
+  ]
+ ],
+ "FIX": [
+  [
+   "fix protocol",
+   null
+  ],
+  [
+   "financial information exchange",
+   null
+  ],
+  [
+   "fix",
+   "trading"
+  ]
+ ],
+ "IS-IS": [
+  [
+   "is-is",
+   "ospf"
+  ],
+  [
+   "intermediate system to intermediate system",
+   null
+  ]
+ ],
+ "MPLS": [
+  [
+   "mpls",
+   null
+  ]
+ ],
+ "IP": [
+  [
+   "ip address",
+   null
+  ],
+  [
+   "ip protocol",
+   null
+  ],
+  [
+   "ipv4",
+   null
+  ],
+  [
+   "internet protocol",
+   null
+  ]
+ ],
+ "IRC": [
+  [
+   "irc",
+   "protocol"
+  ],
+  [
+   "internet relay chat",
+   null
+  ]
+ ],
+ "RDP": [
+  [
+   "remote desktop protocol",
+   null
+  ],
+  [
+   "rdp",
+   "desktop"
+  ],
+  [
+   "reliable data protocol",
+   null
+  ]
+ ],
+ "X11": [
+  [
+   "x11",
+   "protocol"
+  ]
+ ],
+ "Dante": [
+  [
+   "dante",
+   "socks"
+  ]
+ ],
+ "gRPC": [
+  [
+   "grpc",
+   null
+  ]
+ ],
+ "Ethernet": [
+  [
+   "ethernet",
+   null
+  ]
+ ],
+ "Fibre Channel": [
+  [
+   "fibre channel",
+   null
+  ],
+  [
+   "fiber channel",
+   null
+  ]
+ ],
+ "VRRP": [
+  [
+   "vrrp",
+   null
+  ]
+ ],
+ "FastCGI": [
+  [
+   "fastcgi",
+   null
+  ],
+  [
+   "fcgi",
+   null
+  ]
+ ],
+ "OpenFlow": [
+  [
+   "openflow",
+   null
+  ]
+ ],
+ "IBM Advanced Program-to-Program Communication": [
+  [
+   "appc",
+   "ibm"
+  ],
+  [
+   "advanced program-to-program communication",
+   null
+  ]
+ ],
+ "OAuth": [
+  [
+   "oauth",
+   null
+  ],
+  [
+   "oauth2",
+   null
+  ],
+  [
+   "oauth 2.0",
+   null
+  ]
+ ],
+ "DCOM": [
+  [
+   "dcom",
+   null
+  ]
+ ],
+ "SMB": [
+  [
+   "smb",
+   "windows"
+  ],
+  [
+   "cifs",
+   null
+  ],
+  [
+   "server message block",
+   null
+  ]
+ ],
+ "XML-RPC": [
+  [
+   "xml-rpc",
+   null
+  ],
+  [
+   "xmlrpc",
+   null
+  ]
+ ],
+ "RTCP": [
+  [
+   "rtcp",
+   null
+  ]
+ ],
+ "LDAP": [
+  [
+   "ldap",
+   null
+  ],
+  [
+   "lightweight directory access protocol",
+   null
+  ]
+ ],
+ "MQTT": [
+  [
+   "mqtt",
+   null
+  ]
+ ],
+ "Kerberos": [
+  [
+   "kerberos",
+   null
+  ]
+ ],
+ "IMAP": [
+  [
+   "imap",
+   null
+  ],
+  [
+   "internet message access protocol",
+   null
+  ]
+ ],
+ "DNS": [
+  [
+   "dns",
+   "protocol"
+  ],
+  [
+   "domain name system",
+   null
+  ]
+ ],
+ "JXTA": [
+  [
+   "jxta",
+   null
+  ]
+ ],
+ "ICMP": [
+  [
+   "icmp",
+   null
+  ],
+  [
+   "internet control message protocol",
+   null
+  ]
+ ],
+ "GELF": [
+  [
+   "gelf",
+   null
+  ]
+ ],
+ "NFS": [
+  [
+   "nfs",
+   "protocol"
+  ],
+  [
+   "nfsv4",
+   null
+  ],
+  [
+   "network file system",
+   null
+  ]
+ ],
+ "WireGuard": [
+  [
+   "wireguard",
+   null
+  ]
+ ],
+ "Bluetooth": [
+  [
+   "bluetooth",
+   null
+  ]
+ ],
+ "Bitcoin protocol": [
+  [
+   "bitcoin protocol",
+   null
+  ]
+ ],
+ "Syslog": [
+  [
+   "syslog",
+   null
+  ]
+ ],
+ "RADIUS": [
+  [
+   "radius",
+   "authentication"
+  ],
+  [
+   "radius server",
+   null
+  ]
+ ],
+ "PPP": [
+  [
+   "point-to-point protocol",
+   null
+  ],
+  [
+   "ppp",
+   "modem"
+  ]
+ ],
+ "Trivial File Transfer Protocol": [
+  [
+   "tftp",
+   null
+  ],
+  [
+   "trivial file transfer protocol",
+   null
+  ]
+ ],
+ "SOAP": [
+  [
+   "soap",
+   "xml"
+  ],
+  [
+   "soap",
+   "wsdl"
+  ]
+ ],
+ "Telnet": [
+  [
+   "telnet",
+   null
+  ]
+ ],
+ "RIP": [
+  [
+   "routing information protocol",
+   null
+  ],
+  [
+   "rip",
+   "routing"
+  ]
+ ],
+ "Ident protocol": [
+  [
+   "ident protocol",
+   null
+  ],
+  [
+   "ident",
+   "identd"
+  ]
+ ],
+ "WebDAV": [
+  [
+   "webdav",
+   null
+  ]
+ ],
+ "iSCSI": [
+  [
+   "iscsi",
+   null
+  ]
+ ],
+ "UDP": [
+  [
+   "udp",
+   "protocol"
+  ],
+  [
+   "user datagram protocol",
+   null
+  ]
+ ],
+ "ARP": [
+  [
+   "address resolution protocol",
+   null
+  ],
+  [
+   "arp",
+   "mac"
+  ]
+ ],
+ "Universal Plug and Play": [
+  [
+   "upnp",
+   null
+  ],
+  [
+   "universal plug and play",
+   null
+  ]
+ ],
+ "SSL": [
+  [
+   "ssl",
+   "protocol"
+  ],
+  [
+   "secure sockets layer",
+   null
+  ]
+ ],
+ "L2CAP": [
+  [
+   "l2cap",
+   null
+  ]
+ ],
+ "IGMP": [
+  [
+   "igmp",
+   null
+  ]
+ ],
+ "NetBIOS": [
+  [
+   "netbios",
+   null
+  ]
+ ],
+ "SMPP": [
+  [
+   "smpp",
+   null
+  ]
+ ],
+ "SPDY": [
+  [
+   "spdy",
+   null
+  ]
+ ],
+ "DHCPv6": [
+  [
+   "dhcpv6",
+   null
+  ]
+ ],
+ "PPTP": [
+  [
+   "pptp",
+   null
+  ]
+ ],
+ "TUP": [
+  [
+   "telephone user part",
+   null
+  ],
+  [
+   "tup",
+   "ss7"
+  ]
+ ],
+ "Witness protocol": [
+  [
+   "witness protocol",
+   "smb"
+  ],
+  [
+   "ms-swn",
+   null
+  ]
+ ],
+ "Wireless Application Protocol": [
+  [
+   "wireless application protocol",
+   null
+  ],
+  [
+   "wap",
+   "wireless"
+  ]
+ ],
+ "High-availability Seamless Redundancy": [
+  [
+   "high-availability seamless redundancy",
+   null
+  ],
+  [
+   "hsr",
+   "redundancy"
+  ]
+ ],
+ "AES67": [
+  [
+   "aes67",
+   null
+  ]
+ ],
+ "HDLC": [
+  [
+   "hdlc",
+   null
+  ]
+ ],
+ "FCoE": [
+  [
+   "fcoe",
+   null
+  ],
+  [
+   "fibre channel over ethernet",
+   null
+  ]
+ ],
+ "Daytime": [
+  [
+   "daytime protocol",
+   null
+  ],
+  [
+   "daytime",
+   "rfc"
+  ]
+ ],
+ "6LoWPAN": [
+  [
+   "6lowpan",
+   null
+  ]
+ ],
+ "CLNP": [
+  [
+   "clnp",
+   null
+  ],
+  [
+   "connectionless network protocol",
+   null
+  ]
+ ],
+ "XTP": [
+  [
+   "xpress transport protocol",
+   null
+  ],
+  [
+   "xtp",
+   "transport"
+  ]
+ ],
+ "DOCSIS": [
+  [
+   "docsis",
+   null
+  ]
+ ],
+ "SAP": [
+  [
+   "service advertising protocol",
+   null
+  ],
+  [
+   "sap",
+   "ipx"
+  ]
+ ],
+ "EtherNet/IP": [
+  [
+   "ethernet/ip",
+   null
+  ],
+  [
+   "enip",
+   "industrial"
+  ]
+ ],
+ "SDLC": [
+  [
+   "sdlc",
+   "ibm"
+  ],
+  [
+   "synchronous data link control",
+   null
+  ]
+ ],
+ "LACP": [
+  [
+   "lacp",
+   null
+  ],
+  [
+   "link aggregation control protocol",
+   null
+  ]
+ ],
+ "USB/IP": [
+  [
+   "usb/ip",
+   null
+  ],
+  [
+   "usbip",
+   null
+  ]
+ ],
+ "GOOSE": [
+  [
+   "goose",
+   "iec"
+  ],
+  [
+   "goose",
+   "61850"
+  ]
+ ],
+ "MRP": [
+  [
+   "media redundancy protocol",
+   null
+  ],
+  [
+   "metro ring protocol",
+   null
+  ]
+ ],
+ "BJNP": [
+  [
+   "bjnp",
+   null
+  ]
+ ],
+ "FUSE protocol": [
+  [
+   "fuse protocol",
+   null
+  ]
+ ],
+ "HART-IP": [
+  [
+   "hart-ip",
+   null
+  ]
+ ],
+ "Internet Cache Protocol": [
+  [
+   "internet cache protocol",
+   null
+  ],
+  [
+   "icp",
+   "squid"
+  ]
+ ],
+ "Inter-Access Point Protocol": [
+  [
+   "inter-access point protocol",
+   null
+  ],
+  [
+   "iapp",
+   "access"
+  ]
+ ],
+ "High-Speed SECS Message Service": [
+  [
+   "hsms",
+   "secs"
+  ],
+  [
+   "high-speed secs message service",
+   null
+  ]
+ ],
+ "hpfeeds": [
+  [
+   "hpfeeds",
+   null
+  ]
+ ],
+ "HyperSCSI": [
+  [
+   "hyperscsi",
+   null
+  ]
+ ],
+ "DoIP": [
+  [
+   "doip",
+   null
+  ],
+  [
+   "diagnostics over ip",
+   null
+  ]
+ ],
+ "Art-Net": [
+  [
+   "art-net",
+   null
+  ],
+  [
+   "artnet",
+   "dmx"
+  ]
+ ],
+ "RFCOMM": [
+  [
+   "rfcomm",
+   null
+  ]
+ ],
+ "ATM": [
+  [
+   "asynchronous transfer mode",
+   null
+  ],
+  [
+   "atm",
+   "ethernet"
+  ]
+ ],
+ "AppleTalk": [
+  [
+   "appletalk",
+   null
+  ]
+ ],
+ "UUCP": [
+  [
+   "uucp",
+   null
+  ]
+ ],
+ "ASP": [
+  [
+   "appletalk session protocol",
+   null
+  ],
+  [
+   "asp",
+   "appletalk"
+  ]
+ ],
+ "FLIP": [
+  [
+   "fast local internet protocol",
+   null
+  ],
+  [
+   "flip",
+   "amoeba"
+  ]
+ ],
+ "CMIP": [
+  [
+   "cmip",
+   null
+  ],
+  [
+   "common management information protocol",
+   null
+  ]
+ ],
+ "eCPRI": [
+  [
+   "ecpri",
+   null
+  ]
+ ],
+ "ASTERIX": [
+  [
+   "asterix",
+   "eurocontrol"
+  ],
+  [
+   "asterix",
+   "radar"
+  ]
+ ],
+ "LLC": [
+  [
+   "logical link control",
+   null
+  ],
+  [
+   "llc",
+   "802.2"
+  ]
+ ],
+ "CCSDS File Delivery Protocol": [
+  [
+   "cfdp",
+   null
+  ],
+  [
+   "ccsds file delivery protocol",
+   null
+  ]
+ ],
+ "ZMODEM": [
+  [
+   "zmodem",
+   null
+  ]
+ ],
+ "Simple Certificate Enrollment Protocol": [
+  [
+   "scep",
+   "certificate"
+  ],
+  [
+   "simple certificate enrollment protocol",
+   null
+  ]
+ ],
+ "NC-SI": [
+  [
+   "nc-si",
+   null
+  ]
+ ],
+ "iFCP": [
+  [
+   "ifcp",
+   null
+  ],
+  [
+   "internet fibre channel protocol",
+   null
+  ]
+ ],
+ "SASL": [
+  [
+   "sasl",
+   null
+  ],
+  [
+   "simple authentication and security layer",
+   null
+  ]
+ ],
+ "COPS": [
+  [
+   "common open policy service",
+   null
+  ],
+  [
+   "cops",
+   "policy"
+  ]
+ ],
+ "ISOBUS": [
+  [
+   "isobus",
+   null
+  ]
+ ],
+ "Fibre Channel Protocol": [
+  [
+   "fibre channel protocol",
+   null
+  ],
+  [
+   "fcp",
+   "scsi"
+  ]
+ ],
+ "Common Industrial Protocol": [
+  [
+   "common industrial protocol",
+   null
+  ],
+  [
+   "cip",
+   "odva"
+  ],
+  [
+   "common indexing protocol",
+   null
+  ]
+ ],
+ "SAE J1939": [
+  [
+   "j1939",
+   null
+  ],
+  [
+   "sae j1939",
+   null
+  ]
+ ],
+ "IEEE 802.15.4": [
+  [
+   "ieee 802.15.4",
+   null
+  ]
+ ],
+ "DCCP": [
+  [
+   "dccp",
+   null
+  ],
+  [
+   "datagram congestion control protocol",
+   null
+  ]
+ ],
+ "ARCNET": [
+  [
+   "arcnet",
+   null
+  ]
+ ],
+ "CredSSP": [
+  [
+   "credssp",
+   null
+  ]
+ ],
+ "DICT": [
+  [
+   "dict",
+   "protocol"
+  ],
+  [
+   "dict protocol",
+   null
+  ]
+ ],
+ "CHARGEN": [
+  [
+   "chargen",
+   null
+  ],
+  [
+   "character generator protocol",
+   null
+  ]
+ ],
+ "Inter-Domain Routing Protocol": [
+  [
+   "idrp",
+   null
+  ],
+  [
+   "inter-domain routing protocol",
+   null
+  ]
+ ],
+ "DVMRP": [
+  [
+   "dvmrp",
+   null
+  ],
+  [
+   "distance vector multicast routing protocol",
+   null
+  ]
+ ],
+ "DASH": [
+  [
+   "mpeg-dash",
+   null
+  ],
+  [
+   "dash",
+   "mpeg"
+  ],
+  [
+   "dynamic adaptive streaming over http",
+   null
+  ]
+ ],
+ "IEC 60870-5-104": [
+  [
+   "iec 60870-5-104",
+   null
+  ],
+  [
+   "iec 104",
+   null
+  ],
+  [
+   "iec-104",
+   null
+  ]
+ ],
+ "Signalling System No. 7": [
+  [
+   "ss7",
+   "protocol"
+  ],
+  [
+   "signalling system no. 7",
+   null
+  ],
+  [
+   "signaling system 7",
+   null
+  ]
+ ],
+ "GTP": [
+  [
+   "gprs tunnelling protocol",
+   null
+  ],
+  [
+   "gprs tunneling protocol",
+   null
+  ],
+  [
+   "gtp",
+   "gprs"
+  ]
+ ],
+ "VXLAN": [
+  [
+   "vxlan",
+   null
+  ]
+ ],
+ "HIP": [
+  [
+   "host identity protocol",
+   null
+  ],
+  [
+   "hip",
+   "identity"
+  ]
+ ],
+ "BIER": [
+  [
+   "bier",
+   "multicast"
+  ],
+  [
+   "bit index explicit replication",
+   null
+  ]
+ ],
+ "Portmap": [
+  [
+   "portmap",
+   "rpc"
+  ],
+  [
+   "portmapper",
+   null
+  ]
+ ],
+ "BPSec": [
+  [
+   "bpsec",
+   null
+  ]
+ ],
+ "Totem Single Ring Protocol": [
+  [
+   "totem single ring protocol",
+   null
+  ],
+  [
+   "totem",
+   "corosync"
+  ]
+ ],
+ "Dynamic Trunking Protocol": [
+  [
+   "dynamic trunking protocol",
+   null
+  ],
+  [
+   "dtp",
+   "trunking"
+  ]
+ ],
+ "Reliable User Datagram Protocol": [
+  [
+   "rudp",
+   null
+  ],
+  [
+   "reliable udp",
+   null
+  ],
+  [
+   "reliable user datagram protocol",
+   null
+  ]
+ ],
+ "GARP VLAN Registration Protocol": [
+  [
+   "gvrp",
+   null
+  ]
+ ],
+ "ES-IS": [
+  [
+   "es-is",
+   "osi"
+  ],
+  [
+   "end system to intermediate system",
+   null
+  ]
+ ],
+ "Data Center Bridging Exchange": [
+  [
+   "dcbx",
+   null
+  ],
+  [
+   "data center bridging exchange",
+   null
+  ]
+ ],
+ "ISDN": [
+  [
+   "isdn",
+   null
+  ]
+ ],
+ "tinc": [
+  [
+   "tinc",
+   "vpn"
+  ]
+ ],
+ "AgentX": [
+  [
+   "agentx",
+   "snmp"
+  ]
+ ],
+ "Secure Socket Tunneling Protocol": [
+  [
+   "sstp",
+   "vpn"
+  ],
+  [
+   "secure socket tunneling protocol",
+   null
+  ]
+ ],
+ "eDonkey": [
+  [
+   "edonkey",
+   null
+  ],
+  [
+   "edonkey2000",
+   null
+  ]
+ ],
+ "AODV": [
+  [
+   "aodv",
+   null
+  ]
+ ],
+ "AX.25": [
+  [
+   "ax.25",
+   null
+  ],
+  [
+   "ax25",
+   "packet"
+  ]
+ ],
+ "CAPWAP": [
+  [
+   "capwap",
+   null
+  ]
+ ],
+ "Internet Printing Protocol": [
+  [
+   "internet printing protocol",
+   null
+  ],
+  [
+   "ipp",
+   "printing"
+  ]
+ ],
+ "IAX2": [
+  [
+   "iax2",
+   null
+  ],
+  [
+   "inter-asterisk exchange",
+   null
+  ]
+ ],
+ "GARP Multicast Registration Protocol": [
+  [
+   "gmrp",
+   null
+  ]
+ ],
+ "ZIP": [
+  [
+   "zone information protocol",
+   null
+  ],
+  [
+   "zip",
+   "appletalk"
+  ]
+ ],
+ "Digital Audio Access Protocol": [
+  [
+   "daap",
+   null
+  ],
+  [
+   "digital audio access protocol",
+   null
+  ]
+ ],
+ "RFB": [
+  [
+   "remote framebuffer protocol",
+   null
+  ],
+  [
+   "rfb",
+   "vnc"
+  ]
+ ],
+ "Discard": [
+  [
+   "discard protocol",
+   null
+  ]
+ ],
+ "Bundle Protocol version 7": [
+  [
+   "bundle protocol",
+   null
+  ],
+  [
+   "bpv7",
+   null
+  ],
+  [
+   "bpv6",
+   null
+  ]
+ ],
+ "GIOP": [
+  [
+   "giop",
+   null
+  ],
+  [
+   "general inter-orb protocol",
+   null
+  ]
+ ],
+ "FCIP": [
+  [
+   "fcip",
+   null
+  ],
+  [
+   "fibre channel over ip",
+   null
+  ]
+ ],
+ "RxRPC": [
+  [
+   "rxrpc",
+   null
+  ]
+ ],
+ "PRP": [
+  [
+   "parallel redundancy protocol",
+   null
+  ],
+  [
+   "prp",
+   "redundancy"
+  ]
+ ],
+ "Open Archives Initiative Protocol for Metadata Harvesting": [
+  [
+   "oai-pmh",
+   null
+  ],
+  [
+   "open archives initiative protocol for metadata harvesting",
+   null
+  ]
+ ],
+ "SCCP": [
+  [
+   "sccp",
+   "ss7"
+  ],
+  [
+   "signalling connection control part",
+   null
+  ]
+ ],
+ "Peer Name Resolution Protocol": [
+  [
+   "pnrp",
+   null
+  ],
+  [
+   "peer name resolution protocol",
+   null
+  ]
+ ],
+ "SCTP": [
+  [
+   "sctp",
+   null
+  ]
+ ],
+ "EIGRP": [
+  [
+   "eigrp",
+   null
+  ],
+  [
+   "enhanced interior gateway routing protocol",
+   null
+  ]
+ ],
+ "Gnutella": [
+  [
+   "gnutella",
+   null
+  ]
+ ],
+ "B.A.T.M.A.N.": [
+  [
+   "b.a.t.m.a.n.",
+   null
+  ],
+  [
+   "batman",
+   "mesh"
+  ],
+  [
+   "better approach to mobile ad-hoc networking",
+   null
+  ]
+ ],
+ "Geneve": [
+  [
+   "geneve",
+   "tunnel"
+  ],
+  [
+   "generic network virtualization encapsulation",
+   null
+  ]
+ ],
+ "EAP": [
+  [
+   "extensible authentication protocol",
+   null
+  ],
+  [
+   "eap",
+   "authentication"
+  ]
+ ],
+ "Finger": [
+  [
+   "finger protocol",
+   null
+  ],
+  [
+   "finger",
+   "rfc"
+  ]
+ ],
+ "HiSLIP": [
+  [
+   "hislip",
+   null
+  ]
+ ],
+ "FTAM": [
+  [
+   "ftam",
+   null
+  ],
+  [
+   "file transfer, access and management",
+   null
+  ]
+ ],
+ "LLDP": [
+  [
+   "lldp",
+   null
+  ],
+  [
+   "link layer discovery protocol",
+   null
+  ]
+ ],
+ "Motorola FLEX": [
+  [
+   "motorola flex",
+   null
+  ],
+  [
+   "flex",
+   "pager"
+  ]
+ ],
+ "AYIYA": [
+  [
+   "ayiya",
+   null
+  ],
+  [
+   "anything in anything",
+   null
+  ]
+ ],
+ "DNP3": [
+  [
+   "dnp3",
+   null
+  ],
+  [
+   "dnp",
+   "scada"
+  ]
+ ],
+ "ICAP": [
+  [
+   "icap",
+   "proxy"
+  ],
+  [
+   "internet content adaptation protocol",
+   null
+  ]
+ ],
+ "FMTP": [
+  [
+   "flight message transfer protocol",
+   null
+  ],
+  [
+   "fmtp",
+   "flight"
+  ]
+ ],
+ "HSRP": [
+  [
+   "hsrp",
+   null
+  ],
+  [
+   "hot standby router protocol",
+   null
+  ]
+ ],
+ "ATA over Ethernet": [
+  [
+   "ata over ethernet",
+   null
+  ],
+  [
+   "aoe",
+   "ata"
+  ]
+ ],
+ "FlexRay": [
+  [
+   "flexray",
+   null
+  ]
+ ],
+ "9P": [
+  [
+   "9p protocol",
+   null
+  ],
+  [
+   "9p2000",
+   null
+  ],
+  [
+   "virtio 9p",
+   null
+  ],
+  [
+   "9p filesystem",
+   null
+  ]
+ ],
+ "FDDI": [
+  [
+   "fddi",
+   null
+  ]
+ ],
+ "gQUIC": [
+  [
+   "gquic",
+   null
+  ],
+  [
+   "google quic",
+   null
+  ]
+ ],
+ "Generic Framing Procedure": [
+  [
+   "generic framing procedure",
+   null
+  ],
+  [
+   "gfp",
+   "otn"
+  ]
+ ],
+ "GLBP": [
+  [
+   "glbp",
+   null
+  ],
+  [
+   "gateway load balancing protocol",
+   null
+  ]
+ ],
+ "CARP": [
+  [
+   "common address redundancy protocol",
+   null
+  ],
+  [
+   "carp",
+   "openbsd"
+  ]
+ ],
+ "Internet Open Trading Protocol": [
+  [
+   "internet open trading protocol",
+   null
+  ],
+  [
+   "iotp",
+   "trading"
+  ]
+ ],
+ "LAPB": [
+  [
+   "lapb",
+   null
+  ]
+ ],
+ "Devices Profile for Web Services": [
+  [
+   "devices profile for web services",
+   null
+  ],
+  [
+   "dpws",
+   null
+  ],
+  [
+   "web services for devices",
+   null
+  ]
+ ],
+ "Central Authentication Service": [
+  [
+   "central authentication service",
+   null
+  ],
+  [
+   "cas",
+   "sso"
+  ],
+  [
+   "cas",
+   "authentication"
+  ]
+ ],
+ "NetWare Core Protocol": [
+  [
+   "netware core protocol",
+   null
+  ],
+  [
+   "ncp",
+   "netware"
+  ]
+ ],
+ "Factory Interface Network Service": [
+  [
+   "factory interface network service",
+   null
+  ],
+  [
+   "fins",
+   "omron"
+  ]
+ ],
+ "Handle System": [
+  [
+   "handle system",
+   null
+  ],
+  [
+   "handle.net",
+   null
+  ]
+ ],
+ "Bolt": [
+  [
+   "bolt",
+   "neo4j"
+  ],
+  [
+   "bolt protocol",
+   null
+  ]
+ ],
+ "IndieAuth": [
+  [
+   "indieauth",
+   null
+  ]
+ ],
+ "IPX": [
+  [
+   "ipx",
+   "novell"
+  ],
+  [
+   "ipx",
+   "spx"
+  ],
+  [
+   "ipx",
+   "netware"
+  ]
+ ],
+ "PAgP": [
+  [
+   "pagp",
+   null
+  ],
+  [
+   "port aggregation protocol",
+   null
+  ]
+ ],
+ "Fast and Secure Protocol": [
+  [
+   "fasp",
+   "aspera"
+  ],
+  [
+   "fasp",
+   "transfer"
+  ],
+  [
+   "fast and secure protocol",
+   null
+  ]
+ ],
+ "Digital Private Network Signalling System": [
+  [
+   "dpnss",
+   null
+  ],
+  [
+   "digital private network signalling system",
+   null
+  ]
+ ],
+ "MacIP": [
+  [
+   "macip",
+   null
+  ]
+ ],
+ "Directory Access Protocol": [
+  [
+   "directory access protocol",
+   null
+  ],
+  [
+   "dap",
+   "x.500"
+  ]
+ ],
+ "Multiple Spanning Tree Protocol": [
+  [
+   "multiple spanning tree protocol",
+   null
+  ],
+  [
+   "mstp",
+   "spanning"
+  ],
+  [
+   "mstp",
+   "vlan"
+  ]
+ ],
+ "DECnet": [
+  [
+   "decnet",
+   null
+  ],
+  [
+   "dec net",
+   "phase"
+  ]
+ ],
+ "DSRFLOW": [
+  [
+   "dsrflow",
+   null
+  ]
+ ],
+ "HNAP": [
+  [
+   "hnap",
+   null
+  ],
+  [
+   "home network administration protocol",
+   null
+  ]
+ ],
+ "IGAP": [
+  [
+   "igap",
+   "igmp"
+  ],
+  [
+   "igap",
+   "authentication"
+  ]
+ ],
+ "BatiBUS": [
+  [
+   "batibus",
+   null
+  ]
+ ],
+ "Point-to-Point Protocol over ATM": [
+  [
+   "pppoa",
+   null
+  ],
+  [
+   "point-to-point protocol over atm",
+   null
+  ]
+ ],
+ "Dynamic synchronous transfer mode": [
+  [
+   "dynamic synchronous transfer mode",
+   null
+  ],
+  [
+   "dtm",
+   "synchronous"
+  ]
+ ],
+ "ATM Adaptation Layer 2": [
+  [
+   "aal2",
+   null
+  ],
+  [
+   "atm adaptation layer 2",
+   null
+  ]
+ ],
+ "UDLD": [
+  [
+   "udld",
+   null
+  ],
+  [
+   "unidirectional link detection",
+   null
+  ]
+ ],
+ "European Home Systems Protocol": [
+  [
+   "european home systems",
+   null
+  ],
+  [
+   "ehs",
+   "home"
+  ]
+ ],
+ "Microcom Networking Protocol": [
+  [
+   "microcom networking protocol",
+   null
+  ],
+  [
+   "mnp",
+   "modem"
+  ],
+  [
+   "mnp5",
+   "modem"
+  ]
+ ],
+ "Bearer-Independent Call Control": [
+  [
+   "bicc",
+   "call"
+  ],
+  [
+   "bearer-independent call control",
+   null
+  ],
+  [
+   "bearer independent call control",
+   null
+  ]
+ ],
+ "Host Monitoring Protocol": [
+  [
+   "host monitoring protocol",
+   null
+  ],
+  [
+   "hmp",
+   "rfc"
+  ]
+ ],
+ "ZRP": [
+  [
+   "zrp",
+   "routing"
+  ],
+  [
+   "zone routing protocol",
+   null
+  ]
+ ],
+ "IEEE 1722": [
+  [
+   "ieee 1722",
+   null
+  ],
+  [
+   "avtp",
+   null
+  ],
+  [
+   "audio video transport protocol",
+   null
+  ]
+ ],
+ "IPX/SPX": [
+  [
+   "ipx/spx",
+   null
+  ],
+  [
+   "ipx spx",
+   null
+  ]
+ ],
+ "DREAM": [
+  [
+   "dream",
+   "manet"
+  ],
+  [
+   "dream",
+   "routing"
+  ]
+ ],
+ "Dynamic Packet Transport": [
+  [
+   "dynamic packet transport",
+   null
+  ],
+  [
+   "dpt",
+   "cisco"
+  ],
+  [
+   "dpt",
+   "srp"
+  ]
+ ],
+ "Narada": [
+  [
+   "narada",
+   "multicast"
+  ],
+  [
+   "narada",
+   "overlay"
+  ]
+ ],
+ "AES50": [
+  [
+   "aes50",
+   null
+  ]
+ ],
+ "Photuris": [
+  [
+   "photuris",
+   null
+  ]
+ ],
+ "M3UA": [
+  [
+   "m3ua",
+   null
+  ]
+ ],
+ "SRP": [
+  [
+   "spatial reuse protocol",
+   null
+  ],
+  [
+   "srp",
+   "ring"
+  ],
+  [
+   "srp",
+   "cisco"
+  ]
+ ],
+ "X.25": [
+  [
+   "x.25",
+   null
+  ],
+  [
+   "x25",
+   "packet"
+  ]
+ ],
+ "NDMP": [
+  [
+   "ndmp",
+   null
+  ],
+  [
+   "network data management protocol",
+   null
+  ]
+ ],
+ "Port Control Protocol": [
+  [
+   "port control protocol",
+   null
+  ],
+  [
+   "pcp",
+   "nat"
+  ],
+  [
+   "pcp",
+   "port"
+  ]
+ ],
+ "Packet Layer Protocol": [
+  [
+   "packet layer protocol",
+   null
+  ],
+  [
+   "plp",
+   "x.25"
+  ]
+ ],
+ "MS-CHAP": [
+  [
+   "ms-chap",
+   null
+  ],
+  [
+   "mschap",
+   null
+  ],
+  [
+   "mschapv2",
+   null
+  ]
+ ],
+ "CIMD": [
+  [
+   "cimd",
+   "sms"
+  ],
+  [
+   "cimd",
+   "nokia"
+  ],
+  [
+   "computer interface to message distribution",
+   null
+  ]
+ ],
+ "Generalized Multi-Protocol Label Switching": [
+  [
+   "gmpls",
+   null
+  ],
+  [
+   "generalized multi-protocol label switching",
+   null
+  ],
+  [
+   "generalized mpls",
+   null
+  ]
+ ],
+ "TransferJet": [
+  [
+   "transferjet",
+   null
+  ]
+ ],
+ "Discovery and Launch": [
+  [
+   "dial",
+   "netflix"
+  ],
+  [
+   "dial",
+   "youtube"
+  ],
+  [
+   "discovery and launch",
+   null
+  ]
+ ],
+ "ICMP Router Discovery Protocol": [
+  [
+   "irdp",
+   null
+  ],
+  [
+   "icmp router discovery",
+   null
+  ]
+ ],
+ "Network Voice Protocol": [
+  [
+   "network voice protocol",
+   null
+  ],
+  [
+   "nvp",
+   "voice"
+  ],
+  [
+   "nvp-ii",
+   "arpanet"
+  ]
+ ],
+ "MPLS-TP": [
+  [
+   "mpls-tp",
+   null
+  ],
+  [
+   "mpls tp",
+   null
+  ]
+ ],
+ "ONP": [
+  [
+   "order one network protocol",
+   null
+  ],
+  [
+   "onp",
+   "routing"
+  ]
+ ],
+ "Gearman": [
+  [
+   "gearman",
+   "protocol"
+  ]
+ ],
+ "Internet Protocol Control Protocol": [
+  [
+   "ipcp",
+   "ppp"
+  ],
+  [
+   "internet protocol control protocol",
+   null
+  ]
+ ],
+ "L2TPv3": [
+  [
+   "l2tpv3",
+   null
+  ],
+  [
+   "l2tp version 3",
+   null
+  ]
+ ],
+ "Lightweight Access Point Protocol": [
+  [
+   "lwapp",
+   null
+  ],
+  [
+   "lightweight access point protocol",
+   null
+  ]
+ ],
+ "Gadu-Gadu": [
+  [
+   "gadu-gadu",
+   null
+  ],
+  [
+   "gadu gadu",
+   null
+  ]
+ ],
+ "CobraNet": [
+  [
+   "cobranet",
+   null
+  ]
+ ],
+ "Hybrid Wireless Mesh Protocol": [
+  [
+   "hwmp",
+   null
+  ],
+  [
+   "hybrid wireless mesh protocol",
+   null
+  ]
+ ],
+ "Otway–Rees protocol": [
+  [
+   "otway-rees",
+   null
+  ],
+  [
+   "otway–rees",
+   null
+  ],
+  [
+   "otway rees",
+   null
+  ]
+ ],
+ "TBRPF": [
+  [
+   "tbrpf",
+   null
+  ],
+  [
+   "topology dissemination based on reverse-path forwarding",
+   null
+  ]
+ ],
+ "Certificate Management over CMS": [
+  [
+   "certificate management over cms",
+   null
+  ],
+  [
+   "cmc",
+   "certificate"
+  ],
+  [
+   "cmc",
+   "rfc"
+  ]
+ ],
+ "Nortel Discovery Protocol": [
+  [
+   "nortel discovery protocol",
+   null
+  ],
+  [
+   "ndp",
+   "nortel"
+  ]
+ ],
+ "NetWare Link Services Protocol": [
+  [
+   "nlsp",
+   "netware"
+  ],
+  [
+   "netware link services protocol",
+   null
+  ]
+ ],
+ "Internet Protocol Device Control": [
+  [
+   "internet protocol device control",
+   null
+  ],
+  [
+   "ipdc",
+   "protocol"
+  ]
+ ],
+ "Independent Computing Architecture": [
+  [
+   "independent computing architecture",
+   null
+  ],
+  [
+   "ica",
+   "citrix"
+  ]
+ ],
+ "RANAP": [
+  [
+   "ranap",
+   null
+  ]
+ ],
+ "Local Area Transport": [
+  [
+   "local area transport",
+   null
+  ],
+  [
+   "lat",
+   "dec"
+  ],
+  [
+   "lat",
+   "decnet"
+  ]
+ ],
+ "Ethernet VPN": [
+  [
+   "evpn",
+   null
+  ],
+  [
+   "ethernet vpn",
+   null
+  ]
+ ],
+ "LocalTalk": [
+  [
+   "localtalk",
+   null
+  ],
+  [
+   "local talk",
+   "appletalk"
+  ]
+ ],
+ "IPOP": [
+  [
+   "ipop",
+   "p2p"
+  ],
+  [
+   "ipop",
+   "vpn"
+  ],
+  [
+   "ipop",
+   "overlay"
+  ]
+ ],
+ "E2AP": [
+  [
+   "e2ap",
+   null
+  ],
+  [
+   "e2 application protocol",
+   null
+  ]
+ ],
+ "Datakit": [
+  [
+   "datakit",
+   null
+  ]
+ ],
+ "Xerox Network Systems (XNS)": [
+  [
+   "xerox network systems",
+   null
+  ],
+  [
+   "xns",
+   "xerox"
+  ],
+  [
+   "xns",
+   "protocol"
+  ]
+ ],
+ "NHRP": [
+  [
+   "nhrp",
+   null
+  ],
+  [
+   "next hop resolution protocol",
+   null
+  ]
+ ],
+ "Banana": [
+  [
+   "banana",
+   "vines"
+  ],
+  [
+   "banyan vines",
+   null
+  ]
+ ],
+ "E1AP": [
+  [
+   "e1ap",
+   null
+  ],
+  [
+   "e1 application protocol",
+   null
+  ]
+ ],
+ "TIPC": [
+  [
+   "tipc",
+   null
+  ],
+  [
+   "transparent inter-process communication",
+   null
+  ]
+ ],
+ "CTP": [
+  [
+   "collection tree protocol",
+   null
+  ],
+  [
+   "ctp",
+   "tinyos"
+  ],
+  [
+   "ctp",
+   "wsn"
+  ]
+ ],
+ "NISO Circulation Interchange Protocol": [
+  [
+   "ncip",
+   "library"
+  ],
+  [
+   "ncip",
+   "circulation"
+  ],
+  [
+   "niso circulation interchange protocol",
+   null
+  ]
+ ],
+ "Network Virtualization using Generic Routing Encapsulation": [
+  [
+   "nvgre",
+   null
+  ],
+  [
+   "network virtualization using generic routing encapsulation",
+   null
+  ]
+ ],
+ "Internet Imaging Protocol": [
+  [
+   "internet imaging protocol",
+   null
+  ],
+  [
+   "iip",
+   "image"
+  ]
+ ],
+ "BGMP": [
+  [
+   "bgmp",
+   null
+  ],
+  [
+   "border gateway multicast protocol",
+   null
+  ]
+ ],
+ "OpenWire": [
+  [
+   "openwire",
+   "activemq"
+  ],
+  [
+   "openwire",
+   "jms"
+  ]
+ ],
+ "Certificate Management Protocol": [
+  [
+   "certificate management protocol",
+   null
+  ],
+  [
+   "cmp",
+   "certificate"
+  ],
+  [
+   "cmp",
+   "rfc"
+  ]
+ ],
+ "Microsoft RPC": [
+  [
+   "msrpc",
+   null
+  ],
+  [
+   "microsoft rpc",
+   null
+  ],
+  [
+   "ms-rpc",
+   null
+  ]
+ ],
+ "Constraint-based Routing Label Distribution Protocol": [
+  [
+   "cr-ldp",
+   null
+  ],
+  [
+   "crldp",
+   null
+  ],
+  [
+   "constraint-based routing label distribution protocol",
+   null
+  ]
+ ],
+ "F1AP": [
+  [
+   "f1ap",
+   null
+  ],
+  [
+   "f1 application protocol",
+   null
+  ]
+ ],
+ "Proximity-1 Space Link Protocol": [
+  [
+   "proximity-1",
+   null
+  ],
+  [
+   "proximity-1 space link protocol",
+   null
+  ],
+  [
+   "prox-1",
+   "ccsds"
+  ]
+ ],
+ "Etch": [
+  [
+   "etch",
+   "protocol"
+  ],
+  [
+   "etch",
+   "rpc"
+  ]
+ ],
+ "ELMI": [
+  [
+   "elmi",
+   "ethernet"
+  ],
+  [
+   "e-lmi",
+   "ethernet"
+  ],
+  [
+   "ethernet local management interface",
+   null
+  ]
+ ],
+ "PLIP": [
+  [
+   "plip",
+   "parallel"
+  ],
+  [
+   "plip",
+   "linux"
+  ]
+ ],
+ "Media Resource Control Protocol": [
+  [
+   "media resource control protocol",
+   null
+  ],
+  [
+   "mrcp",
+   null
+  ]
+ ],
+ "IBM LU6.2": [
+  [
+   "lu6.2",
+   null
+  ],
+  [
+   "lu 6.2",
+   null
+  ],
+  [
+   "appc",
+   "lu6.2"
+  ]
+ ],
+ "OFTP": [
+  [
+   "oftp",
+   null
+  ],
+  [
+   "oftp2",
+   null
+  ],
+  [
+   "odette file transfer protocol",
+   null
+  ]
+ ],
+ "Digital Data Communications Message Protocol": [
+  [
+   "ddcmp",
+   null
+  ],
+  [
+   "digital data communications message protocol",
+   null
+  ]
+ ],
+ "CcTalk": [
+  [
+   "cctalk",
+   null
+  ]
+ ],
+ "Internet Gateway Device Protocol": [
+  [
+   "internet gateway device",
+   null
+  ],
+  [
+   "igd",
+   "upnp"
+  ]
+ ],
+ "VMPS": [
+  [
+   "vmps",
+   null
+  ],
+  [
+   "vlan management policy server",
+   null
+  ]
+ ],
+ "LonTalk": [
+  [
+   "lontalk",
+   null
+  ]
+ ],
+ "VTP": [
+  [
+   "vtp",
+   "vlan"
+  ],
+  [
+   "vtp",
+   "cisco"
+  ],
+  [
+   "vlan trunking protocol",
+   null
+  ]
+ ],
+ "CHAP": [
+  [
+   "chap",
+   "ppp"
+  ],
+  [
+   "chap",
+   "authentication"
+  ],
+  [
+   "challenge-handshake authentication protocol",
+   null
+  ],
+  [
+   "challenge handshake authentication protocol",
+   null
+  ]
+ ],
+ "FSR": [
+  [
+   "fisheye state routing",
+   null
+  ],
+  [
+   "fsr",
+   "manet"
+  ],
+  [
+   "fsr",
+   "routing"
+  ]
+ ],
+ "L2F": [
+  [
+   "l2f",
+   "tunneling"
+  ],
+  [
+   "l2f",
+   "vpn"
+  ],
+  [
+   "layer 2 forwarding protocol",
+   null
+  ]
+ ],
+ "Internet Stream Protocol": [
+  [
+   "internet stream protocol",
+   null
+  ],
+  [
+   "st2",
+   "stream"
+  ],
+  [
+   "st-ii",
+   "stream"
+  ]
+ ],
+ "GPSR": [
+  [
+   "gpsr",
+   null
+  ],
+  [
+   "greedy perimeter stateless routing",
+   null
+  ]
+ ],
+ "EtherSound": [
+  [
+   "ethersound",
+   null
+  ]
+ ],
+ "DLEP": [
+  [
+   "dlep",
+   null
+  ],
+  [
+   "dynamic link exchange protocol",
+   null
+  ]
+ ],
+ "CBRP": [
+  [
+   "cbrp",
+   null
+  ],
+  [
+   "cluster based routing protocol",
+   null
+  ]
+ ],
+ "IP Flow Information Export": [
+  [
+   "ipfix",
+   null
+  ],
+  [
+   "ip flow information export",
+   null
+  ]
+ ],
+ "VSRP": [
+  [
+   "vsrp",
+   null
+  ],
+  [
+   "virtual switch redundancy protocol",
+   null
+  ]
+ ],
+ "AMX192": [
+  [
+   "amx192",
+   null
+  ]
+ ],
+ "IWARP": [
+  [
+   "iwarp",
+   null
+  ]
+ ],
+ "Coloured Book protocols": [
+  [
+   "coloured book",
+   null
+  ],
+  [
+   "coloured book protocols",
+   null
+  ]
+ ],
+ "TCAP": [
+  [
+   "tcap",
+   null
+  ],
+  [
+   "transaction capabilities application part",
+   null
+  ]
+ ],
+ "Needham–Schroeder protocol": [
+  [
+   "needham-schroeder",
+   null
+  ],
+  [
+   "needham–schroeder",
+   null
+  ],
+  [
+   "needham schroeder",
+   null
+  ]
+ ],
+ "PFCP": [
+  [
+   "pfcp",
+   null
+  ],
+  [
+   "packet forwarding control protocol",
+   null
+  ]
+ ],
+ "BSSGP": [
+  [
+   "bssgp",
+   null
+  ],
+  [
+   "base station subsystem gprs protocol",
+   null
+  ]
+ ],
+ "Cyphal": [
+  [
+   "cyphal",
+   null
+  ],
+  [
+   "uavcan",
+   null
+  ]
+ ],
+ "HSLS": [
+  [
+   "hsls",
+   null
+  ],
+  [
+   "hazy sighted link state",
+   null
+  ]
+ ],
+ "WebFinger": [
+  [
+   "webfinger",
+   null
+  ]
+ ],
+ "Identifier-Locator Network Protocol": [
+  [
+   "identifier-locator network protocol",
+   null
+  ],
+  [
+   "ilnp",
+   "locator"
+  ]
+ ],
+ "Overlay transport virtualization": [
+  [
+   "overlay transport virtualization",
+   null
+  ],
+  [
+   "otv",
+   "cisco"
+  ],
+  [
+   "otv",
+   "datacenter"
+  ]
+ ],
+ "Provider Backbone Bridge Traffic Engineering": [
+  [
+   "pbb-te",
+   null
+  ],
+  [
+   "provider backbone bridge traffic engineering",
+   null
+  ]
+ ],
+ "HNBAP": [
+  [
+   "hnbap",
+   null
+  ]
+ ],
+ "FUDI": [
+  [
+   "fudi",
+   "pure"
+  ],
+  [
+   "fudi",
+   "pd"
+  ]
+ ],
+ "Xcast": [
+  [
+   "xcast",
+   "multicast"
+  ],
+  [
+   "explicit multicast",
+   "xcast"
+  ]
+ ],
+ "Virtual Interface Adapter": [
+  [
+   "virtual interface architecture",
+   null
+  ],
+  [
+   "via",
+   "infiniband"
+  ],
+  [
+   "virtual interface adapter",
+   null
+  ]
+ ],
+ "G.hn": [
+  [
+   "g.hn",
+   null
+  ],
+  [
+   "g.hn",
+   "powerline"
+  ]
+ ],
+ "SPI": [
+  [
+   "spi",
+   "ipsec"
+  ]
+ ],
+ "ASAP": [
+  [
+   "aggregate server access protocol",
+   null
+  ],
+  [
+   "asap",
+   "rserpool"
+  ]
+ ],
+ "Static Context Header Compression": [
+  [
+   "static context header compression",
+   null
+  ],
+  [
+   "schc",
+   "lpwan"
+  ],
+  [
+   "schc",
+   "header"
+  ]
+ ],
+ "X.PC": [
+  [
+   "x.pc",
+   "protocol"
+  ],
+  [
+   "x.pc",
+   "dial-up"
+  ],
+  [
+   "x.pc",
+   "packet"
+  ]
+ ],
+ "UniPro": [
+  [
+   "unipro",
+   null
+  ],
+  [
+   "unipro",
+   "mipi"
+  ]
+ ],
+ "Remote Database Access": [
+  [
+   "remote database access",
+   "rda"
+  ],
+  [
+   "rda",
+   "iso"
+  ]
+ ],
+ "Remote Audio Output Protocol": [
+  [
+   "raop",
+   null
+  ],
+  [
+   "remote audio output protocol",
+   null
+  ]
+ ],
+ "CGMP": [
+  [
+   "cgmp",
+   "multicast"
+  ],
+  [
+   "cisco group management protocol",
+   null
+  ]
+ ],
+ "SCVP": [
+  [
+   "scvp",
+   null
+  ],
+  [
+   "server-based certificate validation protocol",
+   null
+  ]
+ ],
+ "WebNFS": [
+  [
+   "webnfs",
+   null
+  ]
+ ],
+ "AMT": [
+  [
+   "automatic multicast tunneling",
+   null
+  ],
+  [
+   "amt",
+   "multicast"
+  ]
+ ],
+ "PARC Universal Packet": [
+  [
+   "parc universal packet",
+   null
+  ],
+  [
+   "pup",
+   "xerox"
+  ],
+  [
+   "pup",
+   "parc"
+  ]
+ ],
+ "Peer Distributed Transfer Protocol": [
+  [
+   "peer distributed transfer protocol",
+   null
+  ],
+  [
+   "pdtp",
+   "peer"
+  ]
+ ],
+ "Systat": [
+  [
+   "systat",
+   "port"
+  ],
+  [
+   "systat",
+   "netstat"
+  ]
+ ],
+ "NLM": [
+  [
+   "nlm",
+   "nfs"
+  ],
+  [
+   "network lock manager",
+   null
+  ]
+ ],
+ "High Efficiency Streaming Protocol": [
+  [
+   "high efficiency streaming protocol",
+   null
+  ],
+  [
+   "hesp",
+   "streaming"
+  ]
+ ],
+ "TZSP": [
+  [
+   "tzsp",
+   null
+  ],
+  [
+   "tzsp",
+   "mikrotik"
+  ]
+ ],
+ "HSFZ": [
+  [
+   "hsfz",
+   null
+  ],
+  [
+   "hsfz",
+   "bmw"
+  ]
+ ],
+ "RNSAP": [
+  [
+   "rnsap",
+   null
+  ]
+ ],
+ "DIXIE": [
+  [
+   "dixie",
+   "directory"
+  ],
+  [
+   "dixie",
+   "x.500"
+  ]
+ ],
+ "Reliable Internet Stream Transport": [
+  [
+   "rist",
+   "streaming"
+  ],
+  [
+   "reliable internet stream transport",
+   null
+  ]
+ ],
+ "Clearinghouse for Networked Information Discovery and Retrieval": [
+  [
+   "cnidr",
+   null
+  ],
+  [
+   "clearinghouse for networked information discovery and retrieval",
+   null
+  ]
+ ],
+ "IP-HTTPS": [
+  [
+   "ip-https",
+   null
+  ],
+  [
+   "iphttps",
+   "directaccess"
+  ]
+ ],
+ "Sockets Direct Protocol": [
+  [
+   "sockets direct protocol",
+   null
+  ],
+  [
+   "sdp",
+   "infiniband"
+  ]
+ ],
+ "VRR": [
+  [
+   "vehicular reactive routing",
+   null
+  ],
+  [
+   "vrr",
+   "vanet"
+  ]
+ ],
+ "X.400": [
+  [
+   "x.400",
+   null
+  ],
+  [
+   "x400",
+   "mail"
+  ]
+ ],
+ "T.38": [
+  [
+   "t.38",
+   "fax"
+  ],
+  [
+   "t.38",
+   "voip"
+  ],
+  [
+   "t38",
+   "fax"
+  ]
+ ],
+ "Verse protocol": [
+  [
+   "verse protocol",
+   null
+  ],
+  [
+   "verse",
+   "blender"
+  ],
+  [
+   "verse",
+   "3d"
+  ]
+ ],
+ "VLACP": [
+  [
+   "vlacp",
+   null
+  ],
+  [
+   "virtual link aggregation control protocol",
+   null
+  ]
+ ],
+ "GRE": [
+  [
+   "gre",
+   "tunnel"
+  ],
+  [
+   "generic routing encapsulation",
+   null
+  ],
+  [
+   "gre",
+   "encapsulation"
+  ]
+ ],
+ "T-MPLS": [
+  [
+   "t-mpls",
+   null
+  ],
+  [
+   "transport mpls",
+   null
+  ]
+ ],
+ "Tymnet": [
+  [
+   "tymnet",
+   null
+  ]
+ ],
+ "ZHLS": [
+  [
+   "zhls",
+   null
+  ],
+  [
+   "zone-based hierarchical link state",
+   null
+  ]
+ ],
+ "NetBIOS over TCP/IP": [
+  [
+   "netbt",
+   null
+  ],
+  [
+   "netbios over tcp/ip",
+   null
+  ],
+  [
+   "nbt",
+   "netbios"
+  ]
+ ],
+ "D54": [
+  [
+   "d54",
+   "protocol"
+  ],
+  [
+   "d54",
+   "cadillac"
+  ]
+ ],
+ "Telehash": [
+  [
+   "telehash",
+   null
+  ]
+ ],
+ "ABR": [
+  [
+   "associativity-based routing",
+   null
+  ],
+  [
+   "abr",
+   "manet"
+  ],
+  [
+   "abr",
+   "routing"
+  ]
+ ],
+ "Distributed Universal Number Discovery": [
+  [
+   "dundi",
+   null
+  ],
+  [
+   "distributed universal number discovery",
+   null
+  ]
+ ],
+ "Simple Sensor Interface protocol": [
+  [
+   "simple sensor interface",
+   null
+  ],
+  [
+   "ssi",
+   "sensor"
+  ]
+ ],
+ "DTCP-IP": [
+  [
+   "dtcp-ip",
+   null
+  ],
+  [
+   "dtcp",
+   "dlna"
+  ]
+ ],
+ "6in4": [
+  [
+   "6in4",
+   null
+  ]
+ ],
+ "CMPP": [
+  [
+   "cmpp",
+   "sms"
+  ],
+  [
+   "cmpp",
+   "china"
+  ]
+ ],
+ "ATR": [
+  [
+   "augmented tree-based routing",
+   null
+  ],
+  [
+   "atr",
+   "routing"
+  ]
+ ],
+ "GDB remote serial protocol": [
+  [
+   "gdb remote serial protocol",
+   null
+  ],
+  [
+   "gdb remote protocol",
+   null
+  ],
+  [
+   "rsp",
+   "gdb"
+  ]
+ ],
+ "HiQnet": [
+  [
+   "hiqnet",
+   null
+  ],
+  [
+   "hiqnet",
+   "harman"
+  ]
+ ],
+ "RadSec": [
+  [
+   "radsec",
+   null
+  ],
+  [
+   "radius over tls",
+   null
+  ]
+ ],
+ "Sensor Media Access Control": [
+  [
+   "s-mac",
+   "sensor"
+  ],
+  [
+   "sensor-mac",
+   null
+  ],
+  [
+   "smac",
+   "wireless"
+  ]
+ ],
+ "ICQ": [
+  [
+   "icq",
+   "protocol"
+  ],
+  [
+   "icq",
+   "oscar"
+  ]
+ ],
+ "Phonet": [
+  [
+   "phonet",
+   "nokia"
+  ],
+  [
+   "phonet",
+   "linux"
+  ],
+  [
+   "phonet",
+   "protocol"
+  ]
+ ],
+ "Space Communications Protocol Specifications": [
+  [
+   "scps",
+   "space"
+  ],
+  [
+   "space communications protocol specifications",
+   null
+  ]
+ ],
+ "Wide Mouth Frog protocol": [
+  [
+   "wide mouth frog",
+   null
+  ],
+  [
+   "wide-mouth frog",
+   null
+  ]
+ ],
+ "IEC 60870-5": [
+  [
+   "iec 60870-5",
+   null
+  ],
+  [
+   "iec 60870",
+   null
+  ],
+  [
+   "iec 104",
+   "scada"
+  ]
+ ],
+ "Remote Job Entry": [
+  [
+   "remote job entry",
+   null
+  ],
+  [
+   "rje",
+   "ibm"
+  ],
+  [
+   "rje",
+   "mainframe"
+  ]
+ ],
+ "Reliable Datagram Sockets": [
+  [
+   "reliable datagram sockets",
+   null
+  ],
+  [
+   "rds",
+   "infiniband"
+  ],
+  [
+   "rds",
+   "sockets"
+  ]
+ ],
+ "X.75": [
+  [
+   "x.75",
+   "x.25"
+  ],
+  [
+   "x.75",
+   "protocol"
+  ],
+  [
+   "x.75",
+   "itu"
+  ]
+ ],
+ "SNDCP": [
+  [
+   "sndcp",
+   null
+  ]
+ ],
+ "Registration Data Access Protocol": [
+  [
+   "rdap",
+   null
+  ],
+  [
+   "registration data access protocol",
+   null
+  ]
+ ],
+ "JetDirect": [
+  [
+   "jetdirect",
+   null
+  ],
+  [
+   "jet direct",
+   "hp"
+  ]
+ ],
+ "Structured Stream Transport": [
+  [
+   "structured stream transport",
+   null
+  ],
+  [
+   "sst",
+   "stream"
+  ]
+ ],
+ "Resilient Ethernet Protocol": [
+  [
+   "resilient ethernet protocol",
+   null
+  ],
+  [
+   "rep",
+   "cisco"
+  ]
+ ],
+ "Simple Gateway Monitoring Protocol": [
+  [
+   "simple gateway monitoring protocol",
+   null
+  ],
+  [
+   "sgmp",
+   "snmp"
+  ]
+ ],
+ "PIM": [
+  [
+   "pim",
+   "multicast"
+  ],
+  [
+   "protocol-independent multicast",
+   null
+  ],
+  [
+   "pim-sm",
+   null
+  ]
+ ],
+ "UDP-based Data Transfer Protocol": [
+  [
+   "udt",
+   "udp"
+  ],
+  [
+   "udp-based data transfer protocol",
+   null
+  ]
+ ],
+ "ACSE": [
+  [
+   "acse",
+   "osi"
+  ],
+  [
+   "association control service element",
+   null
+  ]
+ ],
+ "H.248": [
+  [
+   "h.248",
+   null
+  ],
+  [
+   "h248",
+   null
+  ],
+  [
+   "megaco",
+   null
+  ]
+ ],
+ "Simple Network Paging Protocol": [
+  [
+   "simple network paging protocol",
+   null
+  ],
+  [
+   "snpp",
+   "paging"
+  ]
+ ],
+ "Endpoint Handlespace Redundancy Protocol": [
+  [
+   "endpoint handlespace redundancy protocol",
+   null
+  ],
+  [
+   "ehrp",
+   "rserpool"
+  ]
+ ],
+ "CAIF": [
+  [
+   "caif",
+   null
+  ],
+  [
+   "caif",
+   "modem"
+  ]
+ ],
+ "X.32": [
+  [
+   "x.32",
+   "x.25"
+  ],
+  [
+   "x.32",
+   "protocol"
+  ],
+  [
+   "x.32",
+   "itu"
+  ]
+ ],
+ "Binkp": [
+  [
+   "binkp",
+   null
+  ],
+  [
+   "binkd",
+   "fidonet"
+  ]
+ ],
+ "NAT Port Mapping Protocol": [
+  [
+   "nat-pmp",
+   null
+  ],
+  [
+   "nat port mapping protocol",
+   null
+  ],
+  [
+   "natpmp",
+   null
+  ]
+ ],
+ "Content Vectoring Protocol": [
+  [
+   "content vectoring protocol",
+   null
+  ],
+  [
+   "cvp",
+   "firewall"
+  ]
+ ],
+ "ACAP": [
+  [
+   "acap",
+   "imap"
+  ],
+  [
+   "application configuration access protocol",
+   null
+  ]
+ ],
+ "KIP": [
+  [
+   "kinetics internet protocol",
+   null
+  ],
+  [
+   "kip",
+   "kinetics"
+  ],
+  [
+   "kip",
+   "lighting"
+  ]
+ ],
+ "Realm-Specific IP": [
+  [
+   "realm-specific ip",
+   null
+  ],
+  [
+   "rsip",
+   "nat"
+  ]
+ ],
+ "DRDA": [
+  [
+   "drda",
+   null
+  ],
+  [
+   "distributed relational database architecture",
+   null
+  ]
+ ],
+ "Universal 2nd Factor": [
+  [
+   "u2f",
+   "protocol"
+  ],
+  [
+   "universal 2nd factor",
+   null
+  ]
+ ],
+ "IF-MAP": [
+  [
+   "if-map",
+   null
+  ],
+  [
+   "ifmap",
+   "tnc"
+  ]
+ ],
+ "Telocator Alphanumeric Protocol": [
+  [
+   "telocator alphanumeric protocol",
+   null
+  ],
+  [
+   "tap",
+   "paging"
+  ],
+  [
+   "tap",
+   "pager"
+  ]
+ ],
+ "TCP Port Service Multiplexer": [
+  [
+   "tcpmux",
+   null
+  ],
+  [
+   "tcp port service multiplexer",
+   null
+  ]
+ ],
+ "ANCP": [
+  [
+   "ancp",
+   null
+  ],
+  [
+   "access node control protocol",
+   null
+  ]
+ ],
+ "Distributed Overlay Virtual Ethernet": [
+  [
+   "distributed overlay virtual ethernet",
+   null
+  ],
+  [
+   "dove",
+   "overlay"
+  ]
+ ],
+ "SILC": [
+  [
+   "silc",
+   "chat"
+  ],
+  [
+   "silc",
+   "protocol"
+  ]
+ ],
+ "SSR": [
+  [
+   "scalable source routing",
+   null
+  ],
+  [
+   "ssr",
+   "routing"
+  ]
+ ],
+ "UNIStim": [
+  [
+   "unistim",
+   null
+  ],
+  [
+   "unistim",
+   "nortel"
+  ]
+ ],
+ "AIM": [
+  [
+   "aim",
+   "aol"
+  ],
+  [
+   "aol instant messenger",
+   null
+  ],
+  [
+   "aim",
+   "oscar"
+  ]
+ ],
+ "IDP": [
+  [
+   "idp",
+   "xns"
+  ],
+  [
+   "internet datagram protocol",
+   null
+  ]
+ ],
+ "Message Send Protocol": [
+  [
+   "message send protocol",
+   null
+  ],
+  [
+   "msp",
+   "rfc"
+  ]
+ ],
+ "RDM": [
+  [
+   "rdm",
+   "dmx"
+  ],
+  [
+   "remote device management",
+   "dmx"
+  ]
+ ],
+ "Proxy Mobile IPv6": [
+  [
+   "proxy mobile ipv6",
+   null
+  ],
+  [
+   "pmipv6",
+   null
+  ],
+  [
+   "pmip",
+   "ipv6"
+  ]
+ ],
+ "MOR": [
+  [
+   "multipath on-demand routing",
+   null
+  ],
+  [
+   "mor",
+   "routing"
+  ]
+ ],
+ "LCAS": [
+  [
+   "lcas",
+   "sdh"
+  ],
+  [
+   "link capacity adjustment scheme",
+   null
+  ]
+ ],
+ "Service Location Protocol": [
+  [
+   "service location protocol",
+   null
+  ],
+  [
+   "slp",
+   "srvloc"
+  ],
+  [
+   "slp",
+   "discovery"
+  ]
+ ],
+ "C-Bus": [
+  [
+   "c-bus",
+   "clipsal"
+  ],
+  [
+   "c-bus",
+   "lighting"
+  ]
+ ],
+ "EMI": [
+  [
+   "emi",
+   "smsc"
+  ],
+  [
+   "emi",
+   "ucp"
+  ],
+  [
+   "emi",
+   "sms"
+  ]
+ ],
+ "AppleMIDI": [
+  [
+   "applemidi",
+   null
+  ],
+  [
+   "rtp-midi",
+   "apple"
+  ]
+ ],
+ "Simple Loop Prevention Protocol": [
+  [
+   "simple loop prevention protocol",
+   null
+  ],
+  [
+   "slpp",
+   "avaya"
+  ],
+  [
+   "slpp",
+   "loop"
+  ]
+ ],
+ "Tunnel Setup Protocol": [
+  [
+   "tunnel setup protocol",
+   null
+  ],
+  [
+   "tsp",
+   "tunnel"
+  ],
+  [
+   "tsp",
+   "ipv6"
+  ]
+ ],
+ "CIGI": [
+  [
+   "cigi",
+   "simulation"
+  ],
+  [
+   "common image generator interface",
+   null
+  ]
+ ],
+ "XOT": [
+  [
+   "xot",
+   "x.25"
+  ],
+  [
+   "x.25 over tcp",
+   null
+  ]
+ ],
+ "FIP": [
+  [
+   "fip",
+   "fcoe"
+  ],
+  [
+   "fcoe initialization protocol",
+   null
+  ]
+ ],
+ "Mapping of Airline Traffic over Internet Protocol": [
+  [
+   "matip",
+   null
+  ],
+  [
+   "mapping of airline traffic over internet protocol",
+   null
+  ]
+ ],
+ "EGD": [
+  [
+   "egd",
+   "ethernet"
+  ],
+  [
+   "ethernet global data",
+   null
+  ]
+ ],
+ "HICP": [
+  [
+   "hicp",
+   "hms"
+  ],
+  [
+   "hicp",
+   "anybus"
+  ],
+  [
+   "hicp",
+   "ethernet"
+  ]
+ ],
+ "Yahalom": [
+  [
+   "yahalom",
+   "protocol"
+  ],
+  [
+   "yahalom",
+   "authentication"
+  ],
+  [
+   "yahalom",
+   "key"
+  ]
+ ],
+ "Auto-RP": [
+  [
+   "auto-rp",
+   null
+  ],
+  [
+   "autorp",
+   "multicast"
+  ]
+ ],
+ "CITP": [
+  [
+   "citp",
+   "lighting"
+  ],
+  [
+   "citp",
+   "capture"
+  ]
+ ],
+ "IEC 61883": [
+  [
+   "iec 61883",
+   null
+  ],
+  [
+   "iec 61883",
+   "firewire"
+  ]
+ ],
+ "Tsunami UDP Protocol": [
+  [
+   "tsunami udp",
+   null
+  ],
+  [
+   "tsunami",
+   "udp"
+  ]
+ ],
+ "Reliable Event Logging Protocol": [
+  [
+   "relp",
+   "rsyslog"
+  ],
+  [
+   "reliable event logging protocol",
+   null
+  ]
+ ],
+ "Wireless Session Protocol": [
+  [
+   "wireless session protocol",
+   null
+  ],
+  [
+   "wsp",
+   "wap"
+  ]
+ ],
+ "Frame Relay": [
+  [
+   "frame relay",
+   null
+  ]
+ ],
+ "Systems Network Architecture": [
+  [
+   "systems network architecture",
+   null
+  ],
+  [
+   "sna",
+   "ibm"
+  ]
+ ],
+ "AAL5": [
+  [
+   "aal5",
+   null
+  ],
+  [
+   "atm adaptation layer 5",
+   null
+  ],
+  [
+   "aal-5",
+   null
+  ]
+ ],
+ "SINEC H1": [
+  [
+   "sinec h1",
+   null
+  ]
+ ],
+ "OLSR": [
+  [
+   "olsr",
+   null
+  ],
+  [
+   "optimized link state routing",
+   null
+  ]
+ ],
+ "Econet": [
+  [
+   "econet",
+   "acorn"
+  ],
+  [
+   "econet",
+   "bbc"
+  ]
+ ],
+ "MTP": [
+  [
+   "mtp",
+   "ss7"
+  ],
+  [
+   "message transfer part",
+   null
+  ],
+  [
+   "mtp3",
+   "ss7"
+  ]
+ ],
+ "Line Printer Daemon protocol": [
+  [
+   "lpd",
+   "printer"
+  ],
+  [
+   "line printer daemon",
+   null
+  ]
+ ],
+ "ControlNet": [
+  [
+   "controlnet",
+   null
+  ]
+ ],
+ "RPR": [
+  [
+   "rpr",
+   "802.17"
+  ],
+  [
+   "resilient packet ring",
+   null
+  ],
+  [
+   "ieee 802.17",
+   null
+  ]
+ ],
+ "LPP": [
+  [
+   "lightweight presentation protocol",
+   null
+  ],
+  [
+   "lpp",
+   "osi"
+  ]
+ ],
+ "WHOIS++": [
+  [
+   "whois++",
+   null
+  ]
+ ],
+ "Highway Addressable Remote Transducer Protocol": [
+  [
+   "hart",
+   "protocol"
+  ],
+  [
+   "highway addressable remote transducer",
+   null
+  ],
+  [
+   "hart",
+   "fieldbus"
+  ]
+ ],
+ "Chaosnet": [
+  [
+   "chaosnet",
+   null
+  ],
+  [
+   "chaos net",
+   null
+  ]
+ ],
+ "iSNS": [
+  [
+   "isns",
+   null
+  ],
+  [
+   "internet storage name service",
+   null
+  ]
+ ],
+ "Reverse Address Resolution Protocol": [
+  [
+   "rarp",
+   null
+  ],
+  [
+   "reverse address resolution protocol",
+   null
+  ]
+ ],
+ "AH": [
+  [
+   "authentication header",
+   "ipsec"
+  ]
+ ],
+ "Streaming Text Oriented Messaging Protocol": [
+  [
+   "stomp",
+   "messaging"
+  ],
+  [
+   "stomp",
+   "broker"
+  ],
+  [
+   "streaming text oriented messaging protocol",
+   null
+  ]
+ ],
+ "ARINC 818": [
+  [
+   "arinc 818",
+   null
+  ],
+  [
+   "arinc818",
+   null
+  ]
+ ],
+ "AVB": [
+  [
+   "avb",
+   "ethernet"
+  ],
+  [
+   "audio video bridging",
+   null
+  ],
+  [
+   "avb",
+   "tsn"
+  ]
+ ],
+ "ALC": [
+  [
+   "alc",
+   "multicast"
+  ],
+  [
+   "asynchronous layered coding",
+   null
+  ],
+  [
+   "alc",
+   "flute"
+  ]
+ ],
+ "ADSP": [
+  [
+   "adsp",
+   "appletalk"
+  ],
+  [
+   "appletalk data stream protocol",
+   null
+  ]
+ ],
+ "SPB": [
+  [
+   "spb",
+   "bridging"
+  ],
+  [
+   "shortest path bridging",
+   null
+  ],
+  [
+   "802.1aq",
+   null
+  ]
+ ],
+ "BFD": [
+  [
+   "bfd",
+   "bgp"
+  ],
+  [
+   "bidirectional forwarding detection",
+   null
+  ]
+ ],
+ "RPL": [
+  [
+   "rpl",
+   "routing"
+  ],
+  [
+   "rpl",
+   "iot"
+  ],
+  [
+   "rpl",
+   "6lowpan"
+  ]
+ ],
+ "NBF": [
+  [
+   "nbf",
+   "netbios"
+  ],
+  [
+   "netbios frames",
+   null
+  ]
+ ],
+ "MSDP": [
+  [
+   "msdp",
+   null
+  ],
+  [
+   "multicast source discovery protocol",
+   null
+  ]
+ ],
+ "AJP": [
+  [
+   "ajp",
+   "tomcat"
+  ],
+  [
+   "apache jserv protocol",
+   null
+  ],
+  [
+   "ajp13",
+   null
+  ]
+ ],
+ "BMP": [
+  [
+   "bmp",
+   "bgp"
+  ],
+  [
+   "bgp monitoring protocol",
+   null
+  ]
+ ],
+ "WRP": [
+  [
+   "wrp",
+   "routing"
+  ],
+  [
+   "wireless routing protocol",
+   null
+  ]
+ ],
+ "PNNI": [
+  [
+   "pnni",
+   null
+  ],
+  [
+   "private network-to-network interface",
+   null
+  ]
+ ],
+ "WCCP": [
+  [
+   "wccp",
+   null
+  ],
+  [
+   "web cache communication protocol",
+   null
+  ]
+ ],
+ "AARP": [
+  [
+   "aarp",
+   "appletalk"
+  ],
+  [
+   "appletalk address resolution protocol",
+   null
+  ]
+ ],
+ "Etherloop": [
+  [
+   "etherloop",
+   null
+  ]
+ ],
+ "IEEE 1905.1": [
+  [
+   "ieee 1905.1",
+   null
+  ],
+  [
+   "ieee 1905",
+   null
+  ]
+ ],
+ "IBM Advanced Peer-to-Peer Networking": [
+  [
+   "appn",
+   "ibm"
+  ],
+  [
+   "advanced peer-to-peer networking",
+   null
+  ],
+  [
+   "appn",
+   "sna"
+  ]
+ ],
+ "Ethernet POWERLINK": [
+  [
+   "ethernet powerlink",
+   null
+  ],
+  [
+   "powerlink",
+   "ethernet"
+  ],
+  [
+   "epl",
+   "powerlink"
+  ]
+ ],
+ "G.hn (G.9960)": [
+  [
+   "g.hn",
+   null
+  ],
+  [
+   "g.9960",
+   null
+  ],
+  [
+   "ghn",
+   "powerline"
+  ]
+ ],
+ "Teredo tunneling": [
+  [
+   "teredo",
+   "protocol"
+  ]
+ ],
+ "H.245": [
+  [
+   "h.245",
+   null
+  ],
+  [
+   "h245",
+   null
+  ]
+ ],
+ "HL7": [
+  [
+   "hl7",
+   "protocol"
+  ]
+ ],
+ "WAIS": [
+  [
+   "wais",
+   "gopher"
+  ],
+  [
+   "wide area information server",
+   null
+  ],
+  [
+   "wide area information servers",
+   null
+  ]
+ ],
+ "CDP": [
+  [
+   "cdp",
+   "cisco"
+  ],
+  [
+   "cisco discovery protocol",
+   null
+  ]
+ ],
+ "DCAP": [
+  [
+   "dcap",
+   "dlsw"
+  ],
+  [
+   "data link switching client access protocol",
+   null
+  ]
+ ],
+ "Alternating bit protocol": [
+  [
+   "alternating bit protocol",
+   null
+  ],
+  [
+   "alternating-bit protocol",
+   null
+  ]
+ ],
+ "TRILL": [
+  [
+   "trill",
+   "bridging"
+  ],
+  [
+   "trill",
+   "rbridge"
+  ],
+  [
+   "transparent interconnection of lots of links",
+   null
+  ]
+ ],
+ "Split Multi-Link Trunking (SMLT)": [
+  [
+   "split multi-link trunking",
+   null
+  ],
+  [
+   "smlt",
+   "trunking"
+  ],
+  [
+   "smlt",
+   "nortel"
+  ]
+ ],
+ "X.225": [
+  [
+   "x.225",
+   null
+  ],
+  [
+   "x225",
+   null
+  ]
+ ],
+ "VPLS": [
+  [
+   "vpls",
+   null
+  ],
+  [
+   "virtual private lan service",
+   null
+  ]
+ ],
+ "EDHOC": [
+  [
+   "edhoc",
+   null
+  ]
+ ],
+ "Label Distribution Protocol": [
+  [
+   "label distribution protocol",
+   null
+  ],
+  [
+   "ldp",
+   "mpls"
+  ]
+ ],
+ "AFS": [
+  [
+   "afs",
+   "andrew"
+  ],
+  [
+   "andrew file system",
+   null
+  ],
+  [
+   "afs",
+   "kerberos"
+  ]
+ ],
+ "NDP": [
+  [
+   "ndp",
+   "ipv6"
+  ],
+  [
+   "neighbor discovery protocol",
+   null
+  ],
+  [
+   "ndp",
+   "neighbor"
+  ]
+ ],
+ "IL": [
+  [
+   "il protocol",
+   "plan9"
+  ]
+ ],
+ "Cisco Inter-Switch Link": [
+  [
+   "inter-switch link",
+   null
+  ],
+  [
+   "isl",
+   "trunking"
+  ],
+  [
+   "isl",
+   "cisco"
+  ]
+ ],
+ "PAP": [
+  [
+   "pap",
+   "chap"
+  ],
+  [
+   "password authentication protocol",
+   null
+  ],
+  [
+   "pap",
+   "ppp"
+  ]
+ ],
+ "uTP": [
+  [
+   "utp",
+   "bittorrent"
+  ],
+  [
+   "micro transport protocol",
+   null
+  ],
+  [
+   "utp",
+   "torrent"
+  ]
+ ],
+ "DCE/RPC": [
+  [
+   "dce/rpc",
+   null
+  ],
+  [
+   "dcerpc",
+   null
+  ],
+  [
+   "dce rpc",
+   null
+  ]
+ ],
+ "IGRP": [
+  [
+   "igrp",
+   null
+  ],
+  [
+   "interior gateway routing protocol",
+   null
+  ]
+ ],
+ "ODMRP": [
+  [
+   "odmrp",
+   null
+  ]
+ ],
+ "NBP": [
+  [
+   "nbp",
+   "appletalk"
+  ],
+  [
+   "name binding protocol",
+   null
+  ]
+ ],
+ "WAMP": [
+  [
+   "wamp",
+   "websocket"
+  ],
+  [
+   "web application messaging protocol",
+   null
+  ],
+  [
+   "wamp",
+   "router"
+  ]
+ ],
+ "BAP": [
+  [
+   "bap",
+   "iab"
+  ],
+  [
+   "backhaul adaptation protocol",
+   null
+  ]
+ ],
+ "ExOR": [
+  [
+   "exor",
+   "routing"
+  ],
+  [
+   "exor",
+   "opportunistic"
+  ]
+ ],
+ "Q.922 LAPF": [
+  [
+   "lapf",
+   null
+  ],
+  [
+   "q.922",
+   null
+  ]
+ ],
+ "CSLIP": [
+  [
+   "cslip",
+   null
+  ],
+  [
+   "compressed slip",
+   null
+  ]
+ ],
+ "DSR": [
+  [
+   "dsr",
+   "routing"
+  ],
+  [
+   "dynamic source routing",
+   null
+  ]
+ ],
+ "DLSw": [
+  [
+   "dlsw",
+   null
+  ],
+  [
+   "data link switching",
+   null
+  ]
+ ],
+ "LEAP": [
+  [
+   "leap",
+   "cisco"
+  ],
+  [
+   "lightweight extensible authentication protocol",
+   null
+  ],
+  [
+   "leap",
+   "eap"
+  ]
+ ],
+ "X.25 LAPB": [
+  [
+   "lapb",
+   null
+  ],
+  [
+   "x.25 lapb",
+   null
+  ]
+ ],
+ "NetBEUI": [
+  [
+   "netbeui",
+   null
+  ]
+ ],
+ "SPX": [
+  [
+   "spx",
+   "ipx"
+  ],
+  [
+   "spx",
+   "novell"
+  ]
+ ],
+ "Banyan VINES": [
+  [
+   "banyan vines",
+   null
+  ],
+  [
+   "vines",
+   "banyan"
+  ]
+ ],
+ "H.225": [
+  [
+   "h.225",
+   null
+  ],
+  [
+   "h225",
+   null
+  ]
+ ],
+ "Resource Reservation Protocol": [
+  [
+   "rsvp",
+   "reservation"
+  ],
+  [
+   "rsvp-te",
+   null
+  ],
+  [
+   "resource reservation protocol",
+   null
+  ]
+ ],
+ "Link-Local Multicast Name Resolution": [
+  [
+   "llmnr",
+   null
+  ],
+  [
+   "link-local multicast name resolution",
+   null
+  ]
+ ],
+ "X.25 PLP": [
+  [
+   "x.25 plp",
+   null
+  ],
+  [
+   "packet layer protocol",
+   "x.25"
+  ]
+ ],
+ "SLIP": [
+  [
+   "slip",
+   "serial"
+  ],
+  [
+   "slip",
+   "ppp"
+  ],
+  [
+   "serial line internet protocol",
+   null
+  ]
+ ],
+ "Multicast Listener Discovery": [
+  [
+   "multicast listener discovery",
+   null
+  ],
+  [
+   "mld",
+   "multicast"
+  ],
+  [
+   "mld",
+   "ipv6"
+  ]
+ ],
+ "DSDV": [
+  [
+   "dsdv",
+   null
+  ],
+  [
+   "destination-sequenced distance vector",
+   null
+  ]
+ ],
+ "AFP": [
+  [
+   "afp",
+   "apple"
+  ],
+  [
+   "apple filing protocol",
+   null
+  ]
+ ],
+ "AWDL": [
+  [
+   "awdl",
+   null
+  ],
+  [
+   "apple wireless direct link",
+   null
+  ]
+ ],
+ "AEP": [
+  [
+   "aep",
+   "appletalk"
+  ],
+  [
+   "appletalk echo protocol",
+   null
+  ]
+ ],
+ "TORA": [
+  [
+   "tora",
+   "routing"
+  ],
+  [
+   "temporally ordered routing algorithm",
+   null
+  ],
+  [
+   "tora",
+   "manet"
+  ]
+ ],
+ "Secure Neighbor Discovery": [
+  [
+   "secure neighbor discovery",
+   null
+  ],
+  [
+   "send",
+   "ndp"
+  ],
+  [
+   "send",
+   "cga"
+  ]
+ ],
+ "EGP": [
+  [
+   "egp",
+   "bgp"
+  ],
+  [
+   "exterior gateway protocol",
+   null
+  ]
+ ],
+ "APRS": [
+  [
+   "aprs",
+   null
+  ]
+ ],
+ "TACACS": [
+  [
+   "tacacs",
+   null
+  ],
+  [
+   "tacacs+",
+   null
+  ]
+ ],
+ "LattisNet": [
+  [
+   "lattisnet",
+   null
+  ]
+ ],
+ "Cisco HDLC": [
+  [
+   "cisco hdlc",
+   null
+  ],
+  [
+   "chdlc",
+   null
+  ],
+  [
+   "cisco-hdlc",
+   null
+  ]
+ ]
+}

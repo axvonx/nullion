@@ -1,0 +1,754 @@
+{
+ "VEST": [
+  [
+   "vest",
+   "cipher"
+  ],
+  [
+   "vest",
+   "hash"
+  ]
+ ],
+ "Kupyna": [
+  [
+   "kupyna",
+   null
+  ]
+ ],
+ "Skein": [
+  [
+   "skein",
+   "hash"
+  ],
+  [
+   "skein",
+   "threefish"
+  ],
+  [
+   "skein-512",
+   null
+  ]
+ ],
+ "MD6": [
+  [
+   "md6",
+   "hash"
+  ],
+  [
+   "md6",
+   "nist"
+  ],
+  [
+   "md6",
+   "rivest"
+  ]
+ ],
+ "MD4": [
+  [
+   "md4",
+   "hash"
+  ]
+ ],
+ "RIPEMD-128": [
+  [
+   "ripemd-128",
+   null
+  ],
+  [
+   "ripemd128",
+   null
+  ]
+ ],
+ "Whirlpool": [
+  [
+   "whirlpool",
+   "hash"
+  ],
+  [
+   "whirlpool",
+   "sha"
+  ],
+  [
+   "wp512",
+   null
+  ],
+  [
+   "whrlpool",
+   null
+  ]
+ ],
+ "SHA3-384": [
+  [
+   "sha3-384",
+   null
+  ],
+  [
+   "sha3_384",
+   null
+  ]
+ ],
+ "SHA-384": [
+  [
+   "sha-384",
+   null
+  ],
+  [
+   "sha384",
+   null
+  ]
+ ],
+ "Gimli": [
+  [
+   "gimli",
+   "permutation"
+  ],
+  [
+   "gimli",
+   "hash"
+  ]
+ ],
+ "RIPEMD-160": [
+  [
+   "ripemd-160",
+   null
+  ],
+  [
+   "ripemd160",
+   null
+  ],
+  [
+   "ripemd",
+   null
+  ],
+  [
+   "rmd160",
+   null
+  ]
+ ],
+ "Fast syndrome-based hash": [
+  [
+   "fast syndrome-based hash",
+   null
+  ],
+  [
+   "fast syndrome based hash",
+   null
+  ]
+ ],
+ "MDC-2": [
+  [
+   "mdc-2",
+   null
+  ],
+  [
+   "mdc2",
+   null
+  ]
+ ],
+ "SHA3-512": [
+  [
+   "sha3-512",
+   null
+  ],
+  [
+   "sha3_512",
+   null
+  ]
+ ],
+ "SHAvite-3": [
+  [
+   "shavite-3",
+   null
+  ],
+  [
+   "shavite3",
+   null
+  ],
+  [
+   "shavite",
+   null
+  ]
+ ],
+ "FORK-256": [
+  [
+   "fork-256",
+   null
+  ],
+  [
+   "fork256",
+   null
+  ]
+ ],
+ "SWIFFT": [
+  [
+   "swifft",
+   null
+  ]
+ ],
+ "Groestl": [
+  [
+   "groestl",
+   null
+  ],
+  [
+   "grøstl",
+   null
+  ]
+ ],
+ "SHAKE128": [
+  [
+   "shake128",
+   null
+  ],
+  [
+   "shake-128",
+   null
+  ]
+ ],
+ "BLAKE": [
+  [
+   "blake",
+   "hash"
+  ],
+  [
+   "blake-256",
+   null
+  ],
+  [
+   "blake-512",
+   null
+  ]
+ ],
+ "FSB": [
+  [
+   "fsb",
+   "hash"
+  ],
+  [
+   "fsb",
+   "syndrome"
+  ],
+  [
+   "fsb",
+   "sha-3"
+  ]
+ ],
+ "Panama": [
+  [
+   "panama",
+   "hash"
+  ]
+ ],
+ "MD2": [
+  [
+   "md2",
+   "hash"
+  ],
+  [
+   "md2",
+   "digest"
+  ],
+  [
+   "md2",
+   "rfc"
+  ]
+ ],
+ "SIMD": [
+  [
+   "simd",
+   "hash"
+  ],
+  [
+   "simd",
+   "sha"
+  ]
+ ],
+ "SHA-512": [
+  [
+   "sha-512",
+   null
+  ],
+  [
+   "sha512",
+   null
+  ]
+ ],
+ "SHAKE256": [
+  [
+   "shake256",
+   null
+  ],
+  [
+   "shake-256",
+   null
+  ]
+ ],
+ "HAS-V": [
+  [
+   "has-v",
+   null
+  ]
+ ],
+ "HAS-160": [
+  [
+   "has-160",
+   null
+  ],
+  [
+   "has160",
+   null
+  ]
+ ],
+ "MASH-2": [
+  [
+   "mash-2",
+   null
+  ]
+ ],
+ "Quark": [
+  [
+   "quark",
+   "hash"
+  ],
+  [
+   "quark",
+   "lightweight"
+  ]
+ ],
+ "Very smooth hash": [
+  [
+   "very smooth hash",
+   null
+  ]
+ ],
+ "BLAKE2b": [
+  [
+   "blake2b",
+   null
+  ],
+  [
+   "blake2",
+   null
+  ]
+ ],
+ "Shabal": [
+  [
+   "shabal",
+   null
+  ]
+ ],
+ "BLAKE3": [
+  [
+   "blake3",
+   null
+  ]
+ ],
+ "RIPEMD-320": [
+  [
+   "ripemd-320",
+   null
+  ],
+  [
+   "ripemd320",
+   null
+  ]
+ ],
+ "SHA-2": [
+  [
+   "sha-2",
+   null
+  ],
+  [
+   "sha2",
+   null
+  ]
+ ],
+ "Hamsi": [
+  [
+   "hamsi",
+   null
+  ]
+ ],
+ "JH": [
+  [
+   "jh-256",
+   null
+  ]
+ ],
+ "Secure Hash Algorithms": [
+  [
+   "secure hash algorithm",
+   null
+  ],
+  [
+   "secure hash standard",
+   null
+  ],
+  [
+   "sha",
+   "hash"
+  ]
+ ],
+ "SHA-1": [
+  [
+   "sha-1",
+   null
+  ],
+  [
+   "sha1",
+   null
+  ],
+  [
+   "sha1dgst",
+   null
+  ]
+ ],
+ "MD5": [
+  [
+   "md5",
+   "hash"
+  ]
+ ],
+ "N-Hash": [
+  [
+   "n-hash",
+   "cipher"
+  ],
+  [
+   "nhash",
+   "cipher"
+  ]
+ ],
+ "KangarooTwelve": [
+  [
+   "kangarootwelve",
+   null
+  ],
+  [
+   "k12",
+   "keccak"
+  ],
+  [
+   "kangaroo twelve",
+   null
+  ]
+ ],
+ "Ascon-Hash": [
+  [
+   "ascon-hash",
+   null
+  ],
+  [
+   "ascon hash",
+   null
+  ],
+  [
+   "ascon",
+   "hash"
+  ]
+ ],
+ "NaSHA": [
+  [
+   "nasha",
+   null
+  ]
+ ],
+ "SHA-224": [
+  [
+   "sha-224",
+   null
+  ],
+  [
+   "sha224",
+   null
+  ]
+ ],
+ "GOST R 34.11-94": [
+  [
+   "gost r 34.11-94",
+   null
+  ],
+  [
+   "gost",
+   "hash"
+  ],
+  [
+   "gost94",
+   null
+  ],
+  [
+   "gost 34.11-94",
+   null
+  ]
+ ],
+ "SHA-512/256": [
+  [
+   "sha-512/256",
+   null
+  ],
+  [
+   "sha512/256",
+   null
+  ],
+  [
+   "sha512-256",
+   null
+  ]
+ ],
+ "BLAKE2s": [
+  [
+   "blake2s",
+   null
+  ]
+ ],
+ "Tiger": [
+  [
+   "tiger",
+   "hash"
+  ],
+  [
+   "tiger-192",
+   null
+  ],
+  [
+   "tiger",
+   "tth"
+  ]
+ ],
+ "LSH": [
+  [
+   "lsh",
+   "hash"
+  ],
+  [
+   "lsh-256",
+   null
+  ],
+  [
+   "lsh",
+   "korean"
+  ]
+ ],
+ "SANDstorm hash": [
+  [
+   "sandstorm",
+   "hash"
+  ],
+  [
+   "sandstorm",
+   "sha-3"
+  ]
+ ],
+ "LANE": [
+  [
+   "lane",
+   "hash"
+  ],
+  [
+   "lane",
+   "sha-3"
+  ]
+ ],
+ "VSH": [
+  [
+   "vsh",
+   "hash"
+  ],
+  [
+   "vsh",
+   "smooth"
+  ]
+ ],
+ "Spectral Hash": [
+  [
+   "spectral hash",
+   null
+  ]
+ ],
+ "SM3": [
+  [
+   "sm3",
+   "hash"
+  ],
+  [
+   "sm3",
+   "sm4"
+  ],
+  [
+   "sm3",
+   "digest"
+  ]
+ ],
+ "SMASH": [
+  [
+   "smash",
+   "hash"
+  ]
+ ],
+ "Fugue": [
+  [
+   "fugue",
+   "hash"
+  ],
+  [
+   "fugue-256",
+   null
+  ]
+ ],
+ "SHA-3": [
+  [
+   "sha-3",
+   null
+  ],
+  [
+   "sha3",
+   null
+  ],
+  [
+   "keccak",
+   null
+  ]
+ ],
+ "Blue Midnight Wish": [
+  [
+   "blue midnight wish",
+   null
+  ]
+ ],
+ "Elliptic curve only hash": [
+  [
+   "elliptic curve only hash",
+   null
+  ],
+  [
+   "ecoh",
+   "hash"
+  ]
+ ],
+ "SHA3-224": [
+  [
+   "sha3-224",
+   null
+  ],
+  [
+   "sha3_224",
+   null
+  ]
+ ],
+ "ECOH": [
+  [
+   "ecoh",
+   "hash"
+  ]
+ ],
+ "MASH-1": [
+  [
+   "mash-1",
+   null
+  ]
+ ],
+ "RIPEMD-256": [
+  [
+   "ripemd-256",
+   null
+  ],
+  [
+   "ripemd256",
+   null
+  ]
+ ],
+ "HAVAL": [
+  [
+   "haval",
+   null
+  ],
+  [
+   "haval-3-128",
+   null
+  ],
+  [
+   "haval-5-256",
+   null
+  ]
+ ],
+ "CubeHash": [
+  [
+   "cubehash",
+   null
+  ]
+ ],
+ "SHA-256": [
+  [
+   "sha-256",
+   null
+  ],
+  [
+   "sha256",
+   null
+  ]
+ ],
+ "Streebog": [
+  [
+   "streebog",
+   null
+  ],
+  [
+   "gost r 34.11-2012",
+   null
+  ],
+  [
+   "streebog_generic",
+   null
+  ]
+ ],
+ "SHA-0": [
+  [
+   "sha-0",
+   null
+  ]
+ ],
+ "Snefru": [
+  [
+   "snefru",
+   null
+  ]
+ ],
+ "ECHO": [
+  [
+   "echo",
+   "sha-3"
+  ],
+  [
+   "echo",
+   "hash"
+  ]
+ ],
+ "Luffa": [
+  [
+   "luffa",
+   null
+  ]
+ ],
+ "SHA3-256": [
+  [
+   "sha3-256",
+   null
+  ],
+  [
+   "sha3_256",
+   null
+  ]
+ ],
+ "Xoodyak": [
+  [
+   "xoodyak",
+   null
+  ]
+ ],
+ "UUHash": [
+  [
+   "uuhash",
+   null
+  ]
+ ]
+}

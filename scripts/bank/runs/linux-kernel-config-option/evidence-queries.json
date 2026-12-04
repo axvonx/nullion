@@ -1,0 +1,2056 @@
+{
+ "sysfs": [
+  [
+   "sysfs",
+   null
+  ]
+ ],
+ "Ceph": [
+  [
+   "cephfs",
+   null
+  ],
+  [
+   "ceph",
+   "kernel"
+  ]
+ ],
+ "MPLS": [
+  [
+   "mpls",
+   null
+  ]
+ ],
+ "WireGuard": [
+  [
+   "wireguard",
+   null
+  ]
+ ],
+ "debugfs": [
+  [
+   "debugfs",
+   null
+  ]
+ ],
+ "BPF": [
+  [
+   "ebpf",
+   null
+  ],
+  [
+   "bpf",
+   "kernel"
+  ]
+ ],
+ "vboxsf": [
+  [
+   "vboxsf",
+   null
+  ]
+ ],
+ "CONFIG_MODULES": [
+  [
+   "config_modules",
+   null
+  ]
+ ],
+ "Btrfs": [
+  [
+   "btrfs",
+   null
+  ]
+ ],
+ "SunRPC": [
+  [
+   "sunrpc",
+   null
+  ]
+ ],
+ "CONFIG_SMP": [
+  [
+   "config_smp",
+   null
+  ],
+  [
+   "smp",
+   "linux"
+  ],
+  [
+   "symmetric multiprocessing",
+   null
+  ]
+ ],
+ "JFS": [
+  [
+   "jfs",
+   "filesystem"
+  ],
+  [
+   "journaled file system",
+   null
+  ]
+ ],
+ "ISO 9660": [
+  [
+   "iso 9660",
+   null
+  ],
+  [
+   "iso9660",
+   null
+  ],
+  [
+   "isofs",
+   null
+  ]
+ ],
+ "Video4Linux": [
+  [
+   "video4linux",
+   null
+  ],
+  [
+   "v4l2",
+   null
+  ]
+ ],
+ "Initial ramdisk": [
+  [
+   "initramfs",
+   null
+  ],
+  [
+   "initrd",
+   null
+  ],
+  [
+   "initial ramdisk",
+   null
+  ]
+ ],
+ "NFS": [
+  [
+   "nfs",
+   "mount"
+  ],
+  [
+   "network file system",
+   null
+  ]
+ ],
+ "io_uring": [
+  [
+   "io_uring",
+   null
+  ],
+  [
+   "io uring",
+   null
+  ]
+ ],
+ "cgroups": [
+  [
+   "cgroups",
+   null
+  ],
+  [
+   "cgroup",
+   null
+  ],
+  [
+   "control groups",
+   "linux"
+  ]
+ ],
+ "Linux Security Modules": [
+  [
+   "linux security modules",
+   null
+  ],
+  [
+   "lsm",
+   "linux"
+  ]
+ ],
+ "OCFS2": [
+  [
+   "ocfs2",
+   null
+  ]
+ ],
+ "Loadable kernel module": [
+  [
+   "loadable kernel module",
+   null
+  ],
+  [
+   "kernel modules",
+   null
+  ],
+  [
+   "loadable modules",
+   null
+  ]
+ ],
+ "Completely fair queueing": [
+  [
+   "cfq",
+   "kernel"
+  ],
+  [
+   "completely fair queueing",
+   null
+  ],
+  [
+   "completely fair queuing",
+   null
+  ]
+ ],
+ "AppArmor": [
+  [
+   "apparmor",
+   null
+  ]
+ ],
+ "suspend": [
+  [
+   "suspend to ram",
+   null
+  ],
+  [
+   "suspend",
+   "linux"
+  ]
+ ],
+ "cpufreq": [
+  [
+   "cpufreq",
+   null
+  ],
+  [
+   "cpu frequency scaling",
+   null
+  ]
+ ],
+ "Kernel page-table isolation": [
+  [
+   "kpti",
+   null
+  ],
+  [
+   "page table isolation",
+   null
+  ],
+  [
+   "kernel page-table isolation",
+   null
+  ]
+ ],
+ "UBIFS": [
+  [
+   "ubifs",
+   null
+  ]
+ ],
+ "ACPI": [
+  [
+   "acpi",
+   null
+  ]
+ ],
+ "UDF": [
+  [
+   "udf",
+   "filesystem"
+  ],
+  [
+   "universal disk format",
+   null
+  ]
+ ],
+ "nftables": [
+  [
+   "nftables",
+   null
+  ]
+ ],
+ "user namespaces": [
+  [
+   "user namespaces",
+   null
+  ],
+  [
+   "user namespace",
+   null
+  ],
+  [
+   "userns",
+   null
+  ]
+ ],
+ "Open vSwitch": [
+  [
+   "open vswitch",
+   null
+  ]
+ ],
+ "PREEMPT RT": [
+  [
+   "preempt_rt",
+   null
+  ],
+  [
+   "preempt-rt",
+   null
+  ],
+  [
+   "real-time kernel",
+   null
+  ]
+ ],
+ "NLS": [
+  [
+   "nls",
+   "codepage"
+  ],
+  [
+   "nls",
+   "kernel"
+  ]
+ ],
+ "Linux kernel crypto API": [
+  [
+   "linux kernel crypto api",
+   null
+  ],
+  [
+   "kernel crypto api",
+   null
+  ],
+  [
+   "crypto api",
+   "linux"
+  ]
+ ],
+ "Hibernation": [
+  [
+   "suspend to disk",
+   null
+  ],
+  [
+   "hibernation",
+   "linux"
+  ],
+  [
+   "hibernate",
+   "linux"
+  ]
+ ],
+ "9P": [
+  [
+   "9p protocol",
+   null
+  ],
+  [
+   "9p filesystem",
+   null
+  ],
+  [
+   "9pfs",
+   null
+  ],
+  [
+   "virtio-9p",
+   null
+  ]
+ ],
+ "FAT": [
+  [
+   "vfat",
+   null
+  ],
+  [
+   "fat",
+   "filesystem"
+  ],
+  [
+   "file allocation table",
+   null
+  ]
+ ],
+ "IPv4": [
+  [
+   "ipv4",
+   null
+  ]
+ ],
+ "Evdev": [
+  [
+   "evdev",
+   null
+  ]
+ ],
+ "ReiserFS": [
+  [
+   "reiserfs",
+   null
+  ]
+ ],
+ "ADFS": [
+  [
+   "adfs",
+   "linux"
+  ],
+  [
+   "acorn disc filing system",
+   null
+  ]
+ ],
+ "MPTCP": [
+  [
+   "mptcp",
+   null
+  ],
+  [
+   "multipath tcp",
+   null
+  ]
+ ],
+ "OProfile": [
+  [
+   "oprofile",
+   null
+  ]
+ ],
+ "ALSA": [
+  [
+   "alsa",
+   "sound"
+  ],
+  [
+   "advanced linux sound architecture",
+   null
+  ]
+ ],
+ "Netlink": [
+  [
+   "netlink",
+   null
+  ]
+ ],
+ "Netfilter": [
+  [
+   "netfilter",
+   null
+  ]
+ ],
+ "KVM": [
+  [
+   "kvm",
+   "virtualization"
+  ],
+  [
+   "kernel-based virtual machine",
+   null
+  ]
+ ],
+ "exFAT": [
+  [
+   "exfat",
+   null
+  ]
+ ],
+ "Dm-crypt": [
+  [
+   "dm-crypt",
+   null
+  ],
+  [
+   "dmcrypt",
+   null
+  ]
+ ],
+ "Linux framebuffer": [
+  [
+   "fbdev",
+   null
+  ],
+  [
+   "linux framebuffer",
+   null
+  ]
+ ],
+ "procfs": [
+  [
+   "procfs",
+   null
+  ],
+  [
+   "proc filesystem",
+   null
+  ]
+ ],
+ "KASLR": [
+  [
+   "kaslr",
+   null
+  ],
+  [
+   "address space layout randomization",
+   null
+  ]
+ ],
+ "High memory": [
+  [
+   "highmem",
+   null
+  ],
+  [
+   "high memory",
+   "kernel"
+  ]
+ ],
+ "User-mode Linux": [
+  [
+   "user-mode linux",
+   null
+  ],
+  [
+   "user mode linux",
+   null
+  ]
+ ],
+ "Ftrace": [
+  [
+   "ftrace",
+   null
+  ]
+ ],
+ "802.1Q VLAN": [
+  [
+   "802.1q vlan",
+   null
+  ],
+  [
+   "8021q",
+   null
+  ],
+  [
+   "vlan",
+   "linux"
+  ]
+ ],
+ "Lockdown": [
+  [
+   "kernel lockdown",
+   null
+  ],
+  [
+   "lockdown",
+   "kernel"
+  ]
+ ],
+ "Bluetooth": [
+  [
+   "bluetooth",
+   "linux"
+  ]
+ ],
+ "F2FS": [
+  [
+   "f2fs",
+   null
+  ],
+  [
+   "flash-friendly file system",
+   null
+  ]
+ ],
+ "Seccomp": [
+  [
+   "seccomp",
+   null
+  ],
+  [
+   "seccomp-bpf",
+   null
+  ]
+ ],
+ "OverlayFS": [
+  [
+   "overlayfs",
+   null
+  ],
+  [
+   "overlay filesystem",
+   null
+  ]
+ ],
+ "UBSAN": [
+  [
+   "ubsan",
+   null
+  ],
+  [
+   "undefined behavior sanitizer",
+   null
+  ]
+ ],
+ "Device mapper": [
+  [
+   "device mapper",
+   null
+  ],
+  [
+   "device-mapper",
+   null
+  ]
+ ],
+ "Loop device": [
+  [
+   "loop device",
+   null
+  ]
+ ],
+ "NUMA": [
+  [
+   "numa",
+   null
+  ],
+  [
+   "non-uniform memory access",
+   null
+  ]
+ ],
+ "Bcachefs": [
+  [
+   "bcachefs",
+   null
+  ]
+ ],
+ "SocketCAN": [
+  [
+   "socketcan",
+   null
+  ]
+ ],
+ "ramfs": [
+  [
+   "ramfs",
+   null
+  ]
+ ],
+ "NTFS": [
+  [
+   "ntfs",
+   null
+  ],
+  [
+   "ntfs3",
+   null
+  ]
+ ],
+ "zswap": [
+  [
+   "zswap",
+   null
+  ]
+ ],
+ "SquashFS": [
+  [
+   "squashfs",
+   null
+  ]
+ ],
+ "Kexec": [
+  [
+   "kexec",
+   null
+  ]
+ ],
+ "TUN/TAP": [
+  [
+   "tun/tap",
+   null
+  ],
+  [
+   "tuntap",
+   null
+  ]
+ ],
+ "zram": [
+  [
+   "zram",
+   null
+  ]
+ ],
+ "SELinux": [
+  [
+   "selinux",
+   null
+  ]
+ ],
+ "Bcache": [
+  [
+   "bcache",
+   null
+  ]
+ ],
+ "MINIX": [
+  [
+   "minix",
+   "filesystem"
+  ],
+  [
+   "minix",
+   "linux"
+  ]
+ ],
+ "quota": [
+  [
+   "disk quota",
+   null
+  ],
+  [
+   "quota",
+   "filesystem"
+  ]
+ ],
+ "Direct Rendering Manager": [
+  [
+   "direct rendering manager",
+   null
+  ],
+  [
+   "drm",
+   "linux"
+  ]
+ ],
+ "bridge": [
+  [
+   "ethernet bridge",
+   null
+  ],
+  [
+   "linux bridge",
+   null
+  ],
+  [
+   "bridge",
+   "brctl"
+  ]
+ ],
+ "ext3": [
+  [
+   "ext3",
+   null
+  ]
+ ],
+ "ext2": [
+  [
+   "ext2",
+   null
+  ],
+  [
+   "ext2fs",
+   null
+  ]
+ ],
+ "Xen": [
+  [
+   "xen",
+   "hypervisor"
+  ]
+ ],
+ "SLUB": [
+  [
+   "slub",
+   "allocator"
+  ],
+  [
+   "slub",
+   "kernel"
+  ]
+ ],
+ "IPv6": [
+  [
+   "ipv6",
+   null
+  ],
+  [
+   "ipv6 support",
+   null
+  ]
+ ],
+ "Transparent huge pages": [
+  [
+   "transparent huge pages",
+   null
+  ],
+  [
+   "transparent hugepages",
+   null
+  ],
+  [
+   "transparent huge page",
+   null
+  ]
+ ],
+ "SCTP": [
+  [
+   "sctp",
+   null
+  ]
+ ],
+ "perf events": [
+  [
+   "perf_events",
+   null
+  ],
+  [
+   "perf events",
+   null
+  ],
+  [
+   "perf_event",
+   null
+  ]
+ ],
+ "Linux namespaces": [
+  [
+   "linux namespaces",
+   null
+  ],
+  [
+   "kernel namespaces",
+   null
+  ],
+  [
+   "namespaces",
+   "linux"
+  ]
+ ],
+ "CONFIG_TRANSPARENT_HUGEPAGE": [
+  [
+   "config_transparent_hugepage",
+   null
+  ]
+ ],
+ "CIFS": [
+  [
+   "cifs",
+   null
+  ],
+  [
+   "common internet file system",
+   null
+  ]
+ ],
+ "NFC": [
+  [
+   "nfc",
+   "kernel"
+  ],
+  [
+   "near field communication",
+   null
+  ]
+ ],
+ "eCryptfs": [
+  [
+   "ecryptfs",
+   null
+  ]
+ ],
+ "Inotify": [
+  [
+   "inotify",
+   null
+  ]
+ ],
+ "CONFIG_PREEMPT_RT": [
+  [
+   "config_preempt_rt",
+   null
+  ]
+ ],
+ "autofs": [
+  [
+   "autofs",
+   null
+  ]
+ ],
+ "Epoll": [
+  [
+   "epoll",
+   null
+  ]
+ ],
+ "PID namespaces": [
+  [
+   "pid namespaces",
+   null
+  ],
+  [
+   "pid namespace",
+   null
+  ]
+ ],
+ "VirtIO": [
+  [
+   "virtio",
+   null
+  ]
+ ],
+ "swap": [
+  [
+   "swap space",
+   null
+  ],
+  [
+   "swap partition",
+   null
+  ],
+  [
+   "swap",
+   "linux"
+  ]
+ ],
+ "KGDB": [
+  [
+   "kgdb",
+   null
+  ]
+ ],
+ "CONFIG_PRINTK": [
+  [
+   "config_printk",
+   null
+  ],
+  [
+   "printk",
+   null
+  ]
+ ],
+ "TLS": [
+  [
+   "ktls",
+   null
+  ],
+  [
+   "tls",
+   "kernel"
+  ]
+ ],
+ "tmpfs": [
+  [
+   "tmpfs",
+   null
+  ]
+ ],
+ "HFS+": [
+  [
+   "hfsplus",
+   null
+  ],
+  [
+   "hfs+",
+   "linux"
+  ]
+ ],
+ "ext4": [
+  [
+   "ext4",
+   null
+  ]
+ ],
+ "devpts": [
+  [
+   "devpts",
+   null
+  ]
+ ],
+ "audit": [
+  [
+   "linux audit",
+   null
+  ],
+  [
+   "audit",
+   "auditd"
+  ]
+ ],
+ "USB": [
+  [
+   "usb",
+   "kernel"
+  ],
+  [
+   "universal serial bus",
+   null
+  ]
+ ],
+ "XFS": [
+  [
+   "xfs",
+   "filesystem"
+  ],
+  [
+   "xfs",
+   "linux"
+  ]
+ ],
+ "KASAN": [
+  [
+   "kasan",
+   null
+  ],
+  [
+   "kernel address sanitizer",
+   null
+  ]
+ ],
+ "cpuset": [
+  [
+   "cpuset",
+   null
+  ],
+  [
+   "cpusets",
+   null
+  ]
+ ],
+ "JFFS2": [
+  [
+   "jffs2",
+   null
+  ]
+ ],
+ "RAM drive": [
+  [
+   "ram disk",
+   null
+  ],
+  [
+   "ramdisk",
+   null
+  ],
+  [
+   "ram drive",
+   null
+  ]
+ ],
+ "Futex": [
+  [
+   "futex",
+   null
+  ]
+ ],
+ "Kdump": [
+  [
+   "kdump",
+   null
+  ]
+ ],
+ "NFSD": [
+  [
+   "nfsd",
+   null
+  ]
+ ],
+ "memtest": [
+  [
+   "memtest",
+   "kernel"
+  ]
+ ],
+ "FUSE": [
+  [
+   "fuse",
+   "filesystem"
+  ],
+  [
+   "filesystem in userspace",
+   null
+  ]
+ ],
+ "hugetlbfs": [
+  [
+   "hugetlbfs",
+   null
+  ]
+ ],
+ "configfs": [
+  [
+   "configfs",
+   null
+  ]
+ ],
+ "LoadPin": [
+  [
+   "loadpin",
+   null
+  ]
+ ],
+ "kmemleak": [
+  [
+   "kmemleak",
+   null
+  ]
+ ],
+ "DSA": [
+  [
+   "distributed switch architecture",
+   null
+  ],
+  [
+   "dsa",
+   "switch"
+  ]
+ ],
+ "MCTP": [
+  [
+   "mctp",
+   null
+  ],
+  [
+   "management component transport protocol",
+   null
+  ]
+ ],
+ "function graph tracer": [
+  [
+   "function graph tracer",
+   null
+  ]
+ ],
+ "Lguest": [
+  [
+   "lguest",
+   null
+  ]
+ ],
+ "wakeup tracer": [
+  [
+   "wakeup tracer",
+   null
+  ],
+  [
+   "wakeup_rt",
+   null
+  ]
+ ],
+ "KCOV": [
+  [
+   "kcov",
+   null
+  ]
+ ],
+ "CONFIG_KASAN": [
+  [
+   "kasan",
+   null
+  ],
+  [
+   "kernel address sanitizer",
+   null
+  ]
+ ],
+ "AFS": [
+  [
+   "afs",
+   "kernel"
+  ],
+  [
+   "andrew file system",
+   null
+  ]
+ ],
+ "Raw device": [
+  [
+   "raw device",
+   "linux"
+  ],
+  [
+   "raw device",
+   "block"
+  ]
+ ],
+ "CMA": [
+  [
+   "cma",
+   "contiguous"
+  ],
+  [
+   "contiguous memory allocator",
+   null
+  ]
+ ],
+ "Memory Technology Device": [
+  [
+   "memory technology device",
+   null
+  ],
+  [
+   "mtd",
+   "flash"
+  ]
+ ],
+ "cramfs": [
+  [
+   "cramfs",
+   null
+  ]
+ ],
+ "NetLabel": [
+  [
+   "netlabel",
+   null
+  ]
+ ],
+ "XFRM": [
+  [
+   "xfrm",
+   null
+  ]
+ ],
+ "Kernel marker": [
+  [
+   "kernel markers",
+   null
+  ],
+  [
+   "kernel marker",
+   "tracing"
+  ]
+ ],
+ "timerlat tracer": [
+  [
+   "timerlat tracer",
+   null
+  ],
+  [
+   "timerlat",
+   null
+  ]
+ ],
+ "TIPC": [
+  [
+   "tipc",
+   null
+  ],
+  [
+   "transparent inter-process communication",
+   null
+  ]
+ ],
+ "EROFS": [
+  [
+   "erofs",
+   null
+  ]
+ ],
+ "KCSAN": [
+  [
+   "kcsan",
+   null
+  ]
+ ],
+ "QNX6": [
+  [
+   "qnx6",
+   null
+  ]
+ ],
+ "checkpoint/restore": [
+  [
+   "checkpoint/restore",
+   null
+  ],
+  [
+   "criu",
+   null
+  ],
+  [
+   "checkpoint restore",
+   "criu"
+  ]
+ ],
+ "ATM": [
+  [
+   "asynchronous transfer mode",
+   null
+  ],
+  [
+   "atm",
+   "linux"
+  ]
+ ],
+ "Network scheduler": [
+  [
+   "network scheduler",
+   "qdisc"
+  ],
+  [
+   "packet scheduler",
+   "linux"
+  ]
+ ],
+ "NUMA balancing": [
+  [
+   "numa balancing",
+   null
+  ],
+  [
+   "autonuma",
+   null
+  ]
+ ],
+ "Yama": [
+  [
+   "yama",
+   "ptrace"
+  ],
+  [
+   "yama",
+   "lsm"
+  ]
+ ],
+ "UFS": [
+  [
+   "ufs",
+   "linux"
+  ],
+  [
+   "unix file system",
+   "bsd"
+  ]
+ ],
+ "rfkill": [
+  [
+   "rfkill",
+   null
+  ]
+ ],
+ "RxRPC": [
+  [
+   "rxrpc",
+   null
+  ]
+ ],
+ "Dnotify": [
+  [
+   "dnotify",
+   null
+  ]
+ ],
+ "OpenPROMFS": [
+  [
+   "openpromfs",
+   null
+  ]
+ ],
+ "SMC": [
+  [
+   "smc-r",
+   null
+  ],
+  [
+   "shared memory communications",
+   null
+  ],
+  [
+   "smc",
+   "rdma"
+  ]
+ ],
+ "SLOB": [
+  [
+   "slob",
+   "slab"
+  ],
+  [
+   "simple list of blocks",
+   null
+  ]
+ ],
+ "mac80211": [
+  [
+   "mac80211",
+   null
+  ]
+ ],
+ "CONFIG_LOCKDEP": [
+  [
+   "lockdep",
+   null
+  ],
+  [
+   "lock dependency validator",
+   null
+  ]
+ ],
+ "KCM": [
+  [
+   "kernel connection multiplexor",
+   null
+  ],
+  [
+   "kcm",
+   "socket"
+  ]
+ ],
+ "efivarfs": [
+  [
+   "efivarfs",
+   null
+  ]
+ ],
+ "zsmalloc": [
+  [
+   "zsmalloc",
+   null
+  ]
+ ],
+ "lockdep": [
+  [
+   "lockdep",
+   null
+  ],
+  [
+   "lock dependency validator",
+   null
+  ]
+ ],
+ "Binfmt misc": [
+  [
+   "binfmt_misc",
+   null
+  ],
+  [
+   "binfmt misc",
+   null
+  ]
+ ],
+ "energy-aware scheduling": [
+  [
+   "energy-aware scheduling",
+   null
+  ],
+  [
+   "energy aware scheduling",
+   null
+  ],
+  [
+   "eas",
+   "scheduler"
+  ]
+ ],
+ "Landlock": [
+  [
+   "landlock",
+   "kernel"
+  ]
+ ],
+ "core scheduling": [
+  [
+   "core scheduling",
+   "linux"
+  ],
+  [
+   "core scheduling",
+   "smt"
+  ]
+ ],
+ "Coda": [
+  [
+   "coda",
+   "filesystem"
+  ],
+  [
+   "coda",
+   "venus"
+  ]
+ ],
+ "SafeSetID": [
+  [
+   "safesetid",
+   null
+  ]
+ ],
+ "Journaling block device": [
+  [
+   "jbd2",
+   null
+  ],
+  [
+   "journaling block device",
+   null
+  ]
+ ],
+ "KSM": [
+  [
+   "ksm",
+   "memory"
+  ],
+  [
+   "kernel same-page merging",
+   null
+  ],
+  [
+   "kernel samepage merging",
+   null
+  ]
+ ],
+ "Dm-cache": [
+  [
+   "dm-cache",
+   null
+  ],
+  [
+   "dm cache",
+   null
+  ]
+ ],
+ "freezer": [
+  [
+   "freezer",
+   "suspend"
+  ],
+  [
+   "cgroup freezer",
+   null
+  ]
+ ],
+ "Linux DM Multipath": [
+  [
+   "dm-multipath",
+   null
+  ],
+  [
+   "dm multipath",
+   null
+  ],
+  [
+   "multipathd",
+   null
+  ]
+ ],
+ "OMFS": [
+  [
+   "omfs",
+   "linux"
+  ],
+  [
+   "optimized mpeg file system",
+   null
+  ]
+ ],
+ "dynamic debug": [
+  [
+   "dynamic debug",
+   "kernel"
+  ],
+  [
+   "dyndbg",
+   null
+  ]
+ ],
+ "Open Sound System": [
+  [
+   "open sound system",
+   null
+  ],
+  [
+   "oss",
+   "alsa"
+  ]
+ ],
+ "XDP": [
+  [
+   "xdp",
+   "ebpf"
+  ],
+  [
+   "express data path",
+   null
+  ],
+  [
+   "xdp",
+   "packet"
+  ]
+ ],
+ "osnoise tracer": [
+  [
+   "osnoise tracer",
+   null
+  ],
+  [
+   "osnoise",
+   null
+  ]
+ ],
+ "DAMON": [
+  [
+   "damon",
+   "kernel"
+  ],
+  [
+   "data access monitor",
+   null
+  ]
+ ],
+ "block tracer": [
+  [
+   "blktrace",
+   null
+  ]
+ ],
+ "Swsusp": [
+  [
+   "swsusp",
+   null
+  ],
+  [
+   "software suspend",
+   "linux"
+  ]
+ ],
+ "userfaultfd": [
+  [
+   "userfaultfd",
+   null
+  ],
+  [
+   "uffd",
+   "userfaultfd"
+  ]
+ ],
+ "Xiafs": [
+  [
+   "xiafs",
+   null
+  ],
+  [
+   "xia filesystem",
+   null
+  ]
+ ],
+ "memory compaction": [
+  [
+   "memory compaction",
+   null
+  ]
+ ],
+ "romfs": [
+  [
+   "romfs",
+   null
+  ]
+ ],
+ "tracefs": [
+  [
+   "tracefs",
+   null
+  ]
+ ],
+ "IIO Framework": [
+  [
+   "industrial i/o",
+   "linux"
+  ],
+  [
+   "iio",
+   "subsystem"
+  ],
+  [
+   "industrial input/output",
+   null
+  ]
+ ],
+ "LAPB": [
+  [
+   "lapb",
+   null
+  ],
+  [
+   "link access procedure balanced",
+   null
+  ]
+ ],
+ "QNX4": [
+  [
+   "qnx4",
+   null
+  ]
+ ],
+ "libATA": [
+  [
+   "libata",
+   null
+  ]
+ ],
+ "IMA": [
+  [
+   "integrity measurement architecture",
+   null
+  ],
+  [
+   "ima",
+   "tpm"
+  ],
+  [
+   "ima",
+   "appraisal"
+  ]
+ ],
+ "OrangeFS": [
+  [
+   "orangefs",
+   null
+  ],
+  [
+   "pvfs2",
+   null
+  ]
+ ],
+ "hwlat tracer": [
+  [
+   "hwlat tracer",
+   null
+  ],
+  [
+   "hwlat",
+   null
+  ],
+  [
+   "hardware latency detector",
+   null
+  ]
+ ],
+ "KFENCE": [
+  [
+   "kfence",
+   null
+  ],
+  [
+   "kernel electric-fence",
+   null
+  ]
+ ],
+ "secretmem": [
+  [
+   "secretmem",
+   null
+  ],
+  [
+   "memfd_secret",
+   null
+  ]
+ ],
+ "TUX web server": [
+  [
+   "tux web server",
+   null
+  ],
+  [
+   "tux",
+   "khttpd"
+  ]
+ ],
+ "cachefiles": [
+  [
+   "cachefiles",
+   null
+  ]
+ ],
+ "pstore": [
+  [
+   "pstore",
+   null
+  ],
+  [
+   "persistent store",
+   "pstore"
+  ]
+ ],
+ "GFS2": [
+  [
+   "gfs2",
+   null
+  ],
+  [
+   "global file system 2",
+   null
+  ]
+ ],
+ "6LoWPAN": [
+  [
+   "6lowpan",
+   null
+  ]
+ ],
+ "IPE": [
+  [
+   "integrity policy enforcement",
+   null
+  ],
+  [
+   "ipe",
+   "lsm"
+  ]
+ ],
+ "fs-verity": [
+  [
+   "fs-verity",
+   null
+  ],
+  [
+   "fsverity",
+   null
+  ]
+ ],
+ "batman-adv": [
+  [
+   "batman-adv",
+   null
+  ],
+  [
+   "b.a.t.m.a.n. advanced",
+   null
+  ],
+  [
+   "batman adv",
+   null
+  ]
+ ],
+ "kprobes": [
+  [
+   "kprobes",
+   null
+  ],
+  [
+   "kprobe",
+   null
+  ]
+ ],
+ "zonefs": [
+  [
+   "zonefs",
+   null
+  ]
+ ],
+ "RDS": [
+  [
+   "rds",
+   "sockets"
+  ],
+  [
+   "reliable datagram sockets",
+   null
+  ]
+ ],
+ "Phonet": [
+  [
+   "phonet",
+   null
+  ]
+ ],
+ "resctrl": [
+  [
+   "resctrl",
+   null
+  ]
+ ],
+ "stack tracer": [
+  [
+   "stack tracer",
+   "ftrace"
+  ],
+  [
+   "stack tracer",
+   "kernel"
+  ]
+ ],
+ "X.25": [
+  [
+   "x.25",
+   "linux"
+  ],
+  [
+   "x.25",
+   "lapb"
+  ]
+ ],
+ "TOMOYO": [
+  [
+   "tomoyo",
+   null
+  ],
+  [
+   "tomoyo linux",
+   null
+  ]
+ ],
+ "befs": [
+  [
+   "befs",
+   "linux"
+  ],
+  [
+   "beos file system",
+   null
+  ]
+ ],
+ "Network block device": [
+  [
+   "network block device",
+   null
+  ],
+  [
+   "nbd",
+   "kernel"
+  ],
+  [
+   "nbd-client",
+   null
+  ]
+ ],
+ "KSMBD": [
+  [
+   "ksmbd",
+   null
+  ]
+ ],
+ "NILFS2": [
+  [
+   "nilfs2",
+   null
+  ],
+  [
+   "nilfs",
+   null
+  ]
+ ],
+ "memory hotplug": [
+  [
+   "memory hotplug",
+   null
+  ],
+  [
+   "memory hot-plug",
+   null
+  ]
+ ],
+ "autogroups": [
+  [
+   "autogroup",
+   null
+  ],
+  [
+   "autogroups",
+   "scheduler"
+  ]
+ ],
+ "HPFS": [
+  [
+   "hpfs",
+   "linux"
+  ]
+ ],
+ "Transcendent memory": [
+  [
+   "transcendent memory",
+   null
+  ],
+  [
+   "tmem",
+   "frontswap"
+  ]
+ ],
+ "NOVA": [
+  [
+   "nova",
+   "nvmm"
+  ],
+  [
+   "nova",
+   "filesystem"
+  ]
+ ],
+ "switchdev": [
+  [
+   "switchdev",
+   null
+  ]
+ ],
+ "function tracer": [
+  [
+   "function tracer",
+   null
+  ],
+  [
+   "ftrace",
+   null
+  ]
+ ],
+ "irqsoff tracer": [
+  [
+   "irqsoff tracer",
+   null
+  ],
+  [
+   "irqsoff",
+   null
+  ]
+ ],
+ "IEEE 802.15.4": [
+  [
+   "ieee 802.15.4",
+   null
+  ],
+  [
+   "ieee802154",
+   null
+  ]
+ ],
+ "HFS": [
+  [
+   "hfs",
+   "linux"
+  ],
+  [
+   "hierarchical file system",
+   "apple"
+  ],
+  [
+   "hfs",
+   "hfsplus"
+  ]
+ ],
+ "Amiga Fast File System": [
+  [
+   "amiga fast file system",
+   null
+  ],
+  [
+   "affs",
+   "amiga"
+  ]
+ ],
+ "Smack": [
+  [
+   "smack",
+   "lsm"
+  ],
+  [
+   "smack",
+   "kernel"
+  ],
+  [
+   "simplified mandatory access control kernel",
+   null
+  ]
+ ]
+}

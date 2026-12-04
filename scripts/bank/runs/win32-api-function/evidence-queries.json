@@ -1,0 +1,888 @@
+{
+ "CreateEvent": [
+  [
+   "createevent",
+   "windows"
+  ],
+  [
+   "createeventw",
+   null
+  ],
+  [
+   "createeventa",
+   null
+  ]
+ ],
+ "ZwDeleteKey": [
+  [
+   "zwdeletekey",
+   null
+  ]
+ ],
+ "ZwClose": [
+  [
+   "zwclose",
+   null
+  ]
+ ],
+ "getaddrinfo": [
+  [
+   "getaddrinfo",
+   null
+  ]
+ ],
+ "WSAWaitForMultipleEvents": [
+  [
+   "wsawaitformultipleevents",
+   null
+  ]
+ ],
+ "DeleteBoundaryDescriptor": [
+  [
+   "deleteboundarydescriptor",
+   null
+  ]
+ ],
+ "IoCreateDevice": [
+  [
+   "iocreatedevice",
+   null
+  ]
+ ],
+ "ResetEvent": [
+  [
+   "resetevent",
+   null
+  ]
+ ],
+ "CloseHandle": [
+  [
+   "closehandle",
+   null
+  ]
+ ],
+ "CreateBoundaryDescriptor": [
+  [
+   "createboundarydescriptor",
+   null
+  ]
+ ],
+ "ZwEnumerateTransactionObject": [
+  [
+   "zwenumeratetransactionobject",
+   null
+  ]
+ ],
+ "CreateFile": [
+  [
+   "createfile",
+   null
+  ],
+  [
+   "createfilew",
+   null
+  ],
+  [
+   "createfilea",
+   null
+  ]
+ ],
+ "connect": [
+  [
+   "connect",
+   "winsock"
+  ]
+ ],
+ "ZwMakeTemporaryObject": [
+  [
+   "zwmaketemporaryobject",
+   null
+  ]
+ ],
+ "ReadFile": [
+  [
+   "readfile",
+   "windows"
+  ],
+  [
+   "readfile",
+   "handle"
+  ]
+ ],
+ "ObReferenceObject": [
+  [
+   "obreferenceobject",
+   null
+  ]
+ ],
+ "CoInitializeEx": [
+  [
+   "coinitializeex",
+   null
+  ]
+ ],
+ "IoCreateSynchronizationEvent": [
+  [
+   "iocreatesynchronizationevent",
+   null
+  ]
+ ],
+ "WaitOnAddress": [
+  [
+   "waitonaddress",
+   null
+  ]
+ ],
+ "CryptProtectData": [
+  [
+   "cryptprotectdata",
+   null
+  ]
+ ],
+ "KeWaitForMutexObject": [
+  [
+   "kewaitformutexobject",
+   null
+  ]
+ ],
+ "VirtualAlloc": [
+  [
+   "virtualalloc",
+   null
+  ]
+ ],
+ "IoIs32bitProcess": [
+  [
+   "iois32bitprocess",
+   null
+  ]
+ ],
+ "ZwEnumerateKey": [
+  [
+   "zwenumeratekey",
+   null
+  ]
+ ],
+ "IoSetHardErrorOrVerifyDevice": [
+  [
+   "iosethardororverifydevice",
+   null
+  ],
+  [
+   "iosethardorrorverifydevice",
+   null
+  ]
+ ],
+ "SendMessage": [
+  [
+   "sendmessage",
+   "windows"
+  ],
+  [
+   "sendmessagew",
+   null
+  ],
+  [
+   "sendmessagea",
+   null
+  ]
+ ],
+ "MapViewOfFile": [
+  [
+   "mapviewoffile",
+   null
+  ]
+ ],
+ "ZwCreateDirectoryObject": [
+  [
+   "zwcreatedirectoryobject",
+   null
+  ]
+ ],
+ "VirtualAllocEx": [
+  [
+   "virtualallocex",
+   null
+  ]
+ ],
+ "ZwCreateKey": [
+  [
+   "zwcreatekey",
+   null
+  ]
+ ],
+ "LogonUser": [
+  [
+   "logonuser",
+   null
+  ],
+  [
+   "logonuserw",
+   null
+  ],
+  [
+   "logonusera",
+   null
+  ]
+ ],
+ "ZwSetValueKey": [
+  [
+   "zwsetvaluekey",
+   null
+  ]
+ ],
+ "OpenProcess": [
+  [
+   "openprocess",
+   null
+  ]
+ ],
+ "ZwQueryKey": [
+  [
+   "zwquerykey",
+   null
+  ]
+ ],
+ "ObDereferenceObject": [
+  [
+   "obdereferenceobject",
+   null
+  ]
+ ],
+ "InterlockedCompareExchange": [
+  [
+   "interlockedcompareexchange",
+   null
+  ]
+ ],
+ "RegisterWaitForSingleObject": [
+  [
+   "registerwaitforsingleobject",
+   null
+  ]
+ ],
+ "WSAStartup": [
+  [
+   "wsastartup",
+   null
+  ]
+ ],
+ "IoWMIWriteEvent": [
+  [
+   "iowmiwriteevent",
+   null
+  ]
+ ],
+ "ExFreePool": [
+  [
+   "exfreepool",
+   null
+  ]
+ ],
+ "DeviceIoControl": [
+  [
+   "deviceiocontrol",
+   null
+  ]
+ ],
+ "HeapCreate": [
+  [
+   "heapcreate",
+   null
+  ]
+ ],
+ "AccessCheck": [
+  [
+   "accesscheck",
+   "security"
+  ]
+ ],
+ "ZwOpenKey": [
+  [
+   "zwopenkey",
+   null
+  ]
+ ],
+ "WaitForSingleObject": [
+  [
+   "waitforsingleobject",
+   null
+  ]
+ ],
+ "RegDisablePredefinedCache": [
+  [
+   "regdisablepredefinedcache",
+   null
+  ]
+ ],
+ "IoDetachDevice": [
+  [
+   "iodetachdevice",
+   null
+  ]
+ ],
+ "SetThreadStackGuarantee": [
+  [
+   "setthreadstackguarantee",
+   null
+  ]
+ ],
+ "RtlCopyMemory": [
+  [
+   "rtlcopymemory",
+   null
+  ]
+ ],
+ "OpenEvent": [
+  [
+   "openevent",
+   "windows"
+  ],
+  [
+   "openeventw",
+   null
+  ],
+  [
+   "openeventa",
+   null
+  ]
+ ],
+ "IoCreateNotificationEvent": [
+  [
+   "iocreatenotificationevent",
+   null
+  ]
+ ],
+ "KeClearEvent": [
+  [
+   "keclearevent",
+   null
+  ]
+ ],
+ "GetMessage": [
+  [
+   "getmessage",
+   "windows"
+  ],
+  [
+   "getmessagew",
+   null
+  ],
+  [
+   "getmessagea",
+   null
+  ]
+ ],
+ "QueueUserAPC": [
+  [
+   "queueuserapc",
+   null
+  ]
+ ],
+ "CryptAcquireContext": [
+  [
+   "cryptacquirecontext",
+   null
+  ],
+  [
+   "cryptacquirecontextw",
+   null
+  ],
+  [
+   "cryptacquirecontexta",
+   null
+  ]
+ ],
+ "CreateRemoteThread": [
+  [
+   "createremotethread",
+   null
+  ]
+ ],
+ "RtlCheckRegistryKey": [
+  [
+   "rtlcheckregistrykey",
+   null
+  ]
+ ],
+ "WriteFile": [
+  [
+   "writefile",
+   "windows"
+  ],
+  [
+   "writefile",
+   "handle"
+  ]
+ ],
+ "ZwQueryValueKey": [
+  [
+   "zwqueryvaluekey",
+   null
+  ]
+ ],
+ "SetWindowsHookEx": [
+  [
+   "setwindowshookex",
+   null
+  ],
+  [
+   "setwindowshookexw",
+   null
+  ],
+  [
+   "setwindowshookexa",
+   null
+  ]
+ ],
+ "NtQueryInformationProcess": [
+  [
+   "ntqueryinformationprocess",
+   null
+  ]
+ ],
+ "RegisterClassEx": [
+  [
+   "registerclassex",
+   null
+  ],
+  [
+   "registerclassexw",
+   null
+  ],
+  [
+   "registerclassexa",
+   null
+  ]
+ ],
+ "ZwCreateFile": [
+  [
+   "zwcreatefile",
+   null
+  ]
+ ],
+ "CreateWindowEx": [
+  [
+   "createwindowex",
+   null
+  ],
+  [
+   "createwindowexw",
+   null
+  ],
+  [
+   "createwindowexa",
+   null
+  ]
+ ],
+ "KeDelayExecutionThread": [
+  [
+   "kedelayexecutionthread",
+   null
+  ]
+ ],
+ "KeWaitForSingleObject": [
+  [
+   "kewaitforsingleobject",
+   null
+  ]
+ ],
+ "CoCreateInstance": [
+  [
+   "cocreateinstance",
+   null
+  ]
+ ],
+ "WmiFireEvent": [
+  [
+   "wmifireevent",
+   null
+  ]
+ ],
+ "IoDeleteDevice": [
+  [
+   "iodeletedevice",
+   null
+  ]
+ ],
+ "PsCreateSystemThread": [
+  [
+   "pscreatesystemthread",
+   null
+  ]
+ ],
+ "BitBlt": [
+  [
+   "bitblt",
+   null
+  ]
+ ],
+ "WSASocket": [
+  [
+   "wsasocket",
+   null
+  ],
+  [
+   "wsasocketw",
+   null
+  ],
+  [
+   "wsasocketa",
+   null
+  ]
+ ],
+ "ReadProcessMemory": [
+  [
+   "readprocessmemory",
+   null
+  ],
+  [
+   "rpm",
+   "windows"
+  ]
+ ],
+ "KeInitializeEvent": [
+  [
+   "keinitializeevent",
+   null
+  ]
+ ],
+ "CreateToolhelp32Snapshot": [
+  [
+   "createtoolhelp32snapshot",
+   null
+  ]
+ ],
+ "GetLastError": [
+  [
+   "getlasterror",
+   null
+  ]
+ ],
+ "RegOpenKeyEx": [
+  [
+   "regopenkeyex",
+   null
+  ],
+  [
+   "regopenkeyexw",
+   null
+  ],
+  [
+   "regopenkeyexa",
+   null
+  ]
+ ],
+ "TextOut": [
+  [
+   "textout",
+   "gdi"
+  ],
+  [
+   "textoutw",
+   null
+  ],
+  [
+   "textouta",
+   null
+  ]
+ ],
+ "WSAIoctl": [
+  [
+   "wsaioctl",
+   null
+  ]
+ ],
+ "HeapAlloc": [
+  [
+   "heapalloc",
+   null
+  ]
+ ],
+ "ObReferenceObjectByHandle": [
+  [
+   "obreferenceobjectbyhandle",
+   null
+  ]
+ ],
+ "ExAllocatePool2": [
+  [
+   "exallocatepool2",
+   null
+  ]
+ ],
+ "EnterCriticalSection": [
+  [
+   "entercriticalsection",
+   null
+  ]
+ ],
+ "IoOpenDeviceInterfaceRegistryKey": [
+  [
+   "ioopendeviceinterfaceregistrykey",
+   null
+  ]
+ ],
+ "CoTaskMemFree": [
+  [
+   "cotaskmemfree",
+   null
+  ]
+ ],
+ "FindFirstFile": [
+  [
+   "findfirstfile",
+   null
+  ],
+  [
+   "findfirstfilew",
+   null
+  ],
+  [
+   "findfirstfilea",
+   null
+  ]
+ ],
+ "SetEvent": [
+  [
+   "setevent",
+   null
+  ]
+ ],
+ "ZwNotifyChangeKey": [
+  [
+   "zwnotifychangekey",
+   null
+  ]
+ ],
+ "GetLargePageMinimum": [
+  [
+   "getlargepageminimum",
+   null
+  ]
+ ],
+ "Sleep": [
+  [
+   "sleep",
+   "winapi"
+  ],
+  [
+   "sleep",
+   "kernel32"
+  ]
+ ],
+ "SignalObjectAndWait": [
+  [
+   "signalobjectandwait",
+   null
+  ]
+ ],
+ "ExAllocatePool": [
+  [
+   "exallocatepool",
+   null
+  ]
+ ],
+ "ZwDeleteValueKey": [
+  [
+   "zwdeletevaluekey",
+   null
+  ]
+ ],
+ "PsGetCurrentProcess": [
+  [
+   "psgetcurrentprocess",
+   null
+  ]
+ ],
+ "OpenProcessToken": [
+  [
+   "openprocesstoken",
+   null
+  ]
+ ],
+ "ShellExecute": [
+  [
+   "shellexecute",
+   null
+  ],
+  [
+   "shellexecutew",
+   null
+  ],
+  [
+   "shellexecutea",
+   null
+  ]
+ ],
+ "ZwOpenSymbolicLinkObject": [
+  [
+   "zwopensymboliclinkobject",
+   null
+  ]
+ ],
+ "RegSetValueEx": [
+  [
+   "regsetvalueex",
+   null
+  ],
+  [
+   "regsetvalueexw",
+   null
+  ],
+  [
+   "regsetvalueexa",
+   null
+  ]
+ ],
+ "IoOpenDeviceRegistryKey": [
+  [
+   "ioopendeviceregistrykey",
+   null
+  ]
+ ],
+ "LoadLibrary": [
+  [
+   "loadlibrary",
+   null
+  ],
+  [
+   "loadlibraryw",
+   null
+  ],
+  [
+   "loadlibrarya",
+   null
+  ]
+ ],
+ "MmBuildMdlForNonPagedPool": [
+  [
+   "mmbuildmdlfornonpagedpool",
+   null
+  ]
+ ],
+ "CreateThread": [
+  [
+   "createthread",
+   null
+  ]
+ ],
+ "AddDevice": [
+  [
+   "adddevice",
+   "driver"
+  ]
+ ],
+ "IoAttachDevice": [
+  [
+   "ioattachdevice",
+   null
+  ]
+ ],
+ "GlobalLock": [
+  [
+   "globallock",
+   "globalunlock"
+  ],
+  [
+   "globallock",
+   "memory"
+  ]
+ ],
+ "ZwEnumerateValueKey": [
+  [
+   "zwenumeratevaluekey",
+   null
+  ]
+ ],
+ "KeSetEvent": [
+  [
+   "kesetevent",
+   null
+  ]
+ ],
+ "MessageBox": [
+  [
+   "messagebox",
+   "windows"
+  ],
+  [
+   "messageboxw",
+   null
+  ],
+  [
+   "messageboxa",
+   null
+  ]
+ ],
+ "ZwFlushKey": [
+  [
+   "zwflushkey",
+   null
+  ]
+ ],
+ "SHGetKnownFolderPath": [
+  [
+   "shgetknownfolderpath",
+   null
+  ]
+ ],
+ "ShellExecuteEx": [
+  [
+   "shellexecuteex",
+   null
+  ],
+  [
+   "shellexecuteexw",
+   null
+  ],
+  [
+   "shellexecuteexa",
+   null
+  ]
+ ],
+ "GetProcAddress": [
+  [
+   "getprocaddress",
+   null
+  ]
+ ],
+ "GetOverlappedResult": [
+  [
+   "getoverlappedresult",
+   null
+  ]
+ ],
+ "CreateProcess": [
+  [
+   "createprocess",
+   null
+  ],
+  [
+   "createprocessw",
+   null
+  ],
+  [
+   "createprocessa",
+   null
+  ]
+ ],
+ "IoReportDetectedDevice": [
+  [
+   "ioreportdetecteddevice",
+   null
+  ]
+ ],
+ "DuplicateHandle": [
+  [
+   "duplicatehandle",
+   null
+  ]
+ ],
+ "PoFxRegisterDevice": [
+  [
+   "pofxregisterdevice",
+   null
+  ]
+ ]
+}

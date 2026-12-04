@@ -1,0 +1,832 @@
+{
+ "Crossing number test": [
+  [
+   "crossing number",
+   "polygon"
+  ],
+  [
+   "ray casting",
+   "polygon"
+  ],
+  [
+   "even-odd",
+   "polygon"
+  ]
+ ],
+ "Melkman's algorithm": [
+  [
+   "melkman's algorithm",
+   null
+  ],
+  [
+   "melkman",
+   "hull"
+  ]
+ ],
+ "Seidel's linear programming": [
+  [
+   "seidel's algorithm",
+   "linear"
+  ]
+ ],
+ "Ruppert's refinement": [
+  [
+   "ruppert's algorithm",
+   null
+  ],
+  [
+   "ruppert's refinement",
+   null
+  ],
+  [
+   "ruppert",
+   "delaunay"
+  ]
+ ],
+ "Seidel's trapezoidal decomposition": [
+  [
+   "seidel's algorithm",
+   "triangulation"
+  ],
+  [
+   "seidel",
+   "trapezoidal"
+  ]
+ ],
+ "Shamos-Hoey": [
+  [
+   "shamos-hoey",
+   null
+  ],
+  [
+   "shamos hoey",
+   "intersection"
+  ]
+ ],
+ "Even–odd rule": [
+  [
+   "even-odd rule",
+   null
+  ],
+  [
+   "even-odd fill rule",
+   null
+  ],
+  [
+   "odd-even rule",
+   null
+  ]
+ ],
+ "Lin–Canny": [
+  [
+   "lin-canny",
+   "collision"
+  ],
+  [
+   "lin canny",
+   "closest"
+  ]
+ ],
+ "Laplacian smoothing": [
+  [
+   "laplacian smoothing",
+   "mesh"
+  ]
+ ],
+ "Kirkpatrick–Seidel algorithm": [
+  [
+   "kirkpatrick-seidel",
+   null
+  ],
+  [
+   "kirkpatrick seidel",
+   "hull"
+  ]
+ ],
+ "Rotating calipers": [
+  [
+   "rotating calipers",
+   null
+  ],
+  [
+   "rotating calipers",
+   "convex"
+  ]
+ ],
+ "Akl–Toussaint heuristic": [
+  [
+   "akl-toussaint",
+   null
+  ],
+  [
+   "akl toussaint",
+   "hull"
+  ]
+ ],
+ "Imai–Iri": [
+  [
+   "imai-iri",
+   null
+  ],
+  [
+   "imai iri",
+   "simplification"
+  ]
+ ],
+ "Hertel–Mehlhorn": [
+  [
+   "hertel-mehlhorn",
+   null
+  ],
+  [
+   "hertel mehlhorn",
+   "convex"
+  ]
+ ],
+ "Fan triangulation": [
+  [
+   "fan triangulation",
+   null
+  ],
+  [
+   "triangle fan",
+   "polygon"
+  ]
+ ],
+ "Andrew's monotone chain": [
+  [
+   "monotone chain",
+   null
+  ],
+  [
+   "andrew's monotone chain",
+   null
+  ],
+  [
+   "andrew's algorithm",
+   "hull"
+  ]
+ ],
+ "Greedy geometric spanner": [
+  [
+   "greedy spanner",
+   null
+  ],
+  [
+   "greedy geometric spanner",
+   null
+  ]
+ ],
+ "Liang–Barsky algorithm": [
+  [
+   "liang-barsky",
+   null
+  ],
+  [
+   "liang barsky",
+   "clipping"
+  ]
+ ],
+ "Incremental Delaunay insertion": [
+  [
+   "incremental delaunay",
+   null
+  ],
+  [
+   "incremental insertion",
+   "delaunay"
+  ]
+ ],
+ "Reumann–Witkam": [
+  [
+   "reumann-witkam",
+   null
+  ],
+  [
+   "reumann witkam",
+   "simplification"
+  ]
+ ],
+ "Lloyd's algorithm": [
+  [
+   "lloyd's algorithm",
+   "voronoi"
+  ],
+  [
+   "lloyd's relaxation",
+   null
+  ],
+  [
+   "lloyd relaxation",
+   "voronoi"
+  ]
+ ],
+ "Delaunay tessellation field estimator": [
+  [
+   "delaunay tessellation field estimator",
+   null
+  ],
+  [
+   "dtfe",
+   "density"
+  ]
+ ],
+ "Winding number test": [
+  [
+   "winding number",
+   "polygon"
+  ],
+  [
+   "winding number algorithm",
+   "point"
+  ]
+ ],
+ "Sutherland–Hodgman algorithm": [
+  [
+   "sutherland-hodgman",
+   null
+  ],
+  [
+   "sutherland hodgman",
+   "clipping"
+  ]
+ ],
+ "Guibas–Stolfi": [
+  [
+   "guibas-stolfi",
+   null
+  ],
+  [
+   "guibas stolfi",
+   "delaunay"
+  ]
+ ],
+ "Cox–de Boor algorithm": [
+  [
+   "cox-de boor",
+   null
+  ],
+  [
+   "cox de boor",
+   "spline"
+  ]
+ ],
+ "Gilbert–Johnson–Keerthi distance algorithm": [
+  [
+   "gilbert-johnson-keerthi",
+   null
+  ],
+  [
+   "gjk",
+   "collision"
+  ],
+  [
+   "gjk algorithm",
+   null
+  ]
+ ],
+ "Nonzero-rule": [
+  [
+   "nonzero rule",
+   "fill"
+  ],
+  [
+   "nonzero winding rule",
+   null
+  ],
+  [
+   "non-zero winding rule",
+   null
+  ],
+  [
+   "nonzero fill rule",
+   null
+  ]
+ ],
+ "Lawson flip": [
+  [
+   "lawson flip",
+   null
+  ],
+  [
+   "lawson flips",
+   "delaunay"
+  ]
+ ],
+ "Chan's algorithm": [
+  [
+   "chan's algorithm",
+   "hull"
+  ],
+  [
+   "chan's output-sensitive convex hull",
+   null
+  ]
+ ],
+ "Farthest-first traversal": [
+  [
+   "farthest-first traversal",
+   null
+  ],
+  [
+   "farthest first traversal",
+   null
+  ],
+  [
+   "farthest point sampling",
+   null
+  ]
+ ],
+ "Dwyer's algorithm": [
+  [
+   "dwyer's algorithm",
+   "delaunay"
+  ],
+  [
+   "dwyer",
+   "delaunay"
+  ]
+ ],
+ "Bowyer–Watson algorithm": [
+  [
+   "bowyer-watson",
+   null
+  ],
+  [
+   "bowyer watson",
+   "delaunay"
+  ]
+ ],
+ "Cone algorithm": [
+  [
+   "cone algorithm",
+   "jet"
+  ],
+  [
+   "cone algorithm",
+   "clustering"
+  ]
+ ],
+ "Nievergelt–Preparata sweep": [
+  [
+   "nievergelt-preparata",
+   null
+  ],
+  [
+   "nievergelt preparata",
+   "sweep"
+  ]
+ ],
+ "Quickhull": [
+  [
+   "quickhull",
+   null
+  ],
+  [
+   "quick hull",
+   "convex"
+  ]
+ ],
+ "Minkowski sum collision test": [
+  [
+   "minkowski sum",
+   "collision"
+  ],
+  [
+   "minkowski difference",
+   "collision"
+  ]
+ ],
+ "Vatti clipping": [
+  [
+   "vatti clipping",
+   null
+  ],
+  [
+   "vatti algorithm",
+   null
+  ],
+  [
+   "vatti",
+   "polygon"
+  ]
+ ],
+ "Kirkpatrick's hierarchy": [
+  [
+   "kirkpatrick's hierarchy",
+   null
+  ]
+ ],
+ "Chazelle's triangulation": [
+  [
+   "chazelle",
+   "triangulation"
+  ],
+  [
+   "chazelle's algorithm",
+   "polygon"
+  ]
+ ],
+ "De Casteljau's algorithm": [
+  [
+   "de casteljau's algorithm",
+   null
+  ],
+  [
+   "de casteljau algorithm",
+   null
+  ],
+  [
+   "casteljau",
+   null
+  ]
+ ],
+ "Paden–Kahan subproblems": [
+  [
+   "paden-kahan",
+   null
+  ],
+  [
+   "paden kahan",
+   "inverse"
+  ]
+ ],
+ "Slab method": [
+  [
+   "slab method",
+   "ray"
+  ],
+  [
+   "slab test",
+   "ray"
+  ],
+  [
+   "slab method",
+   "box"
+  ]
+ ],
+ "Martinez–Rueda": [
+  [
+   "martinez-rueda",
+   null
+  ],
+  [
+   "martinez rueda",
+   "polygon"
+  ]
+ ],
+ "Welzl's algorithm": [
+  [
+   "welzl's algorithm",
+   null
+  ],
+  [
+   "welzl algorithm",
+   null
+  ],
+  [
+   "welzl",
+   "enclosing"
+  ]
+ ],
+ "Greiner–Hormann": [
+  [
+   "greiner-hormann",
+   null
+  ],
+  [
+   "greiner hormann",
+   "clipping"
+  ]
+ ],
+ "Bentley–Ottmann algorithm": [
+  [
+   "bentley-ottmann",
+   null
+  ],
+  [
+   "bentley ottmann",
+   "intersection"
+  ]
+ ],
+ "Eddy's algorithm": [
+  [
+   "eddy's algorithm",
+   "hull"
+  ]
+ ],
+ "De Boor's algorithm": [
+  [
+   "de boor's algorithm",
+   null
+  ],
+  [
+   "de boor algorithm",
+   null
+  ],
+  [
+   "de boor",
+   "spline"
+  ]
+ ],
+ "Ramer–Douglas–Peucker algorithm": [
+  [
+   "douglas-peucker",
+   null
+  ],
+  [
+   "ramer-douglas-peucker",
+   null
+  ],
+  [
+   "rdp",
+   "simplification"
+  ]
+ ],
+ "Graham scan": [
+  [
+   "graham scan",
+   null
+  ],
+  [
+   "graham's scan",
+   null
+  ]
+ ],
+ "Sweep line algorithm": [
+  [
+   "sweep line",
+   "intersection"
+  ],
+  [
+   "plane sweep",
+   null
+  ],
+  [
+   "sweepline",
+   "segments"
+  ]
+ ],
+ "Expanding polytope algorithm": [
+  [
+   "expanding polytope algorithm",
+   null
+  ],
+  [
+   "expanding polytope",
+   "gjk"
+  ],
+  [
+   "epa",
+   "gjk"
+  ]
+ ],
+ "Balaban's segment intersection": [
+  [
+   "balaban's algorithm",
+   null
+  ],
+  [
+   "balaban",
+   "intersection"
+  ]
+ ],
+ "Badouel intersection algorithm": [
+  [
+   "badouel",
+   "triangle"
+  ],
+  [
+   "badouel",
+   "ray"
+  ]
+ ],
+ "V-Clip": [
+  [
+   "v-clip",
+   "collision"
+  ],
+  [
+   "vclip",
+   "collision"
+  ]
+ ],
+ "Minkowski Portal Refinement": [
+  [
+   "minkowski portal refinement",
+   null
+  ],
+  [
+   "mpr",
+   "collision"
+  ]
+ ],
+ "Visvalingam–Whyatt algorithm": [
+  [
+   "visvalingam-whyatt",
+   null
+  ],
+  [
+   "visvalingam whyatt",
+   null
+  ],
+  [
+   "visvalingam",
+   "simplification"
+  ]
+ ],
+ "Chew's first algorithm": [
+  [
+   "chew's first algorithm",
+   null
+  ],
+  [
+   "chew",
+   "voronoi"
+  ]
+ ],
+ "Prune and search": [
+  [
+   "prune and search",
+   "algorithm"
+  ],
+  [
+   "prune-and-search",
+   null
+  ]
+ ],
+ "Fortune's algorithm": [
+  [
+   "fortune's algorithm",
+   null
+  ],
+  [
+   "fortune's sweepline",
+   null
+  ],
+  [
+   "fortune's sweep line algorithm",
+   null
+  ]
+ ],
+ "Cyrus–Beck": [
+  [
+   "cyrus-beck",
+   null
+  ],
+  [
+   "cyrus beck",
+   "clipping"
+  ]
+ ],
+ "Marching triangles": [
+  [
+   "marching triangles",
+   null
+  ]
+ ],
+ "Lee–Schachter": [
+  [
+   "lee-schachter",
+   null
+  ],
+  [
+   "lee schachter",
+   "delaunay"
+  ]
+ ],
+ "Garey–Johnson–Preparata–Tarjan triangulation": [
+  [
+   "garey-johnson-preparata-tarjan",
+   null
+  ],
+  [
+   "garey johnson preparata tarjan",
+   null
+  ]
+ ],
+ "Ear clipping": [
+  [
+   "ear clipping",
+   null
+  ],
+  [
+   "ear cutting",
+   "polygon"
+  ],
+  [
+   "earcut",
+   null
+  ]
+ ],
+ "Overmars–van Leeuwen": [
+  [
+   "overmars-van leeuwen",
+   null
+  ],
+  [
+   "overmars van leeuwen",
+   "hull"
+  ]
+ ],
+ "Cohen–Sutherland algorithm": [
+  [
+   "cohen-sutherland",
+   null
+  ],
+  [
+   "cohen sutherland",
+   null
+  ]
+ ],
+ "Möller–Trumbore intersection algorithm": [
+  [
+   "moller-trumbore",
+   null
+  ],
+  [
+   "möller-trumbore",
+   null
+  ],
+  [
+   "moller trumbore",
+   "triangle"
+  ]
+ ],
+ "Gift wrapping algorithm": [
+  [
+   "gift wrapping",
+   "hull"
+  ],
+  [
+   "jarvis march",
+   null
+  ]
+ ],
+ "Preparata–Hong": [
+  [
+   "preparata-hong",
+   null
+  ],
+  [
+   "preparata hong",
+   "hull"
+  ]
+ ],
+ "Chew's second algorithm": [
+  [
+   "chew's second algorithm",
+   null
+  ],
+  [
+   "chew's algorithm",
+   "delaunay"
+  ]
+ ],
+ "Progressive-iterative approximation method": [
+  [
+   "progressive-iterative approximation",
+   null
+  ],
+  [
+   "progressive iterative approximation",
+   null
+  ]
+ ],
+ "Geometric hashing": [
+  [
+   "geometric hashing",
+   null
+  ]
+ ],
+ "Weiler–Atherton": [
+  [
+   "weiler-atherton",
+   null
+  ],
+  [
+   "weiler atherton",
+   "clipping"
+  ]
+ ],
+ "Dobkin–Kirkpatrick hierarchy": [
+  [
+   "dobkin-kirkpatrick",
+   null
+  ],
+  [
+   "dobkin kirkpatrick",
+   "hierarchy"
+  ]
+ ],
+ "Megiddo's prune and search": [
+  [
+   "megiddo",
+   "prune"
+  ],
+  [
+   "megiddo's algorithm",
+   "linear"
+  ]
+ ]
+}
