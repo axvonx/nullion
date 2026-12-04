@@ -46,13 +46,14 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
   14 of them in operating-system (new releases and distributions). Nothing is applied: `score.py --recency --apply`
   waits for your yes. Doubtful ones to look at first: Zed (software-license; its article is the text editor's),
   Knoppix (102 people, but in 35 threads), Visopsys and AnduinOS (just over both bars), Azure Linux.
-- **Borrowed Wikipedia articles still feed tiers** (each recency report's section 5). Luanti has its
-  Minetest alias (2026-12-04). The wrong articles are not fixable by unlinking: Claude removed WPG's link to
-  Winnipeg and the pipeline's links stage put it straight back, and the scorer finds the others itself; neither
-  can be told "not this article": image-file-format's WPG (Winnipeg), game-engine's Sherlock engine (Apple's Sherlock), five engines read
-  as their studio (EGO: Codemasters, Kinetica: Santa Monica Studio, Enforce: Bohemia Interactive, Cobra: Frontier
-  Developments, Jade: Ubisoft Montpellier), window-manager's dtwm (Common Desktop Environment). Two decisions: add
-  a per-category "not this article" list that the links stage and `score.py` both obey? Does a maker's article count as the answer's own renown?
+- **Borrowed Wikipedia articles: 73 fixed, the rest unmeasured (2026-12-04).** `scripts/bank/not-this-article.json`
+  now tells the links stage and `score.py` "not this article" (owner: a maker's or parent's article is not the
+  answer's renown). In it: 23 namesakes (Mozart the composer, WPG's Winnipeg, Zed the text editor, Cronus, Helium,
+  Mallard...) and 50 maker or parent-topic articles (five game engines' studios, dtwm, AF_OSI, `/dev/psaux`...), all
+  from the recency reports' section 5; their links are removed. Not done: that section only shows answers nobody on
+  Hacker News ever mentioned, so other answers in the same categories still borrow a parent's readers
+  (socket-address-family, linux-device-node, simd-extension are mostly parent links). Decide: a judge pass over every
+  link ("is this article about the answer itself?"), or leave the rest?
 - **system-on-chip now passes its gates (2026-12-03), still a draft:** laptop chips are in the scope line, the Inbox
   triage promoted 125 of 146 lines, and head recall went from 69% to 100% (39 of 39). It needs your picks like the
   round-3 drafts: the Bit Flip is preliminary (Sony Handheld Engine) and there is no Works on my machine. It is not

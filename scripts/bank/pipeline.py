@@ -1670,6 +1670,16 @@ def stage_recall(run: Run) -> None:
 
 # ---------------------------------------------------------------- stage: links
 
+NOT_ARTICLES = HERE / "not-this-article.json"
+
+
+def not_articles() -> dict[str, dict[str, set[str]]]:
+    """Category -> answer -> Wikipedia titles that are a namesake's, never this answer's (the malware Mozart is not
+    the composer; the Zed licence is not the text editor). Kept by hand in not-this-article.json: the link stage and
+    score.py's own lookup both skip them, so a removed link cannot come back and lend an answer its namesake's readers."""
+    return {cid: {n: set(ts) for n, ts in per.items()} for cid, per in json.loads(NOT_ARTICLES.read_text()).items()}
+
+
 def wiki_categories_of(title: str) -> list[str]:
     t = title.replace(" ", "_")
     rows = wikilocal.db().execute("SELECT lt.title FROM page p JOIN cl ON cl.page = p.id JOIN lt ON lt.id = cl.cat "
@@ -1694,15 +1704,17 @@ def find_articles(cid: str, b: dict) -> tuple[dict[str, str], str | None]:
             for c in (json.loads(plan_f.read_text()).get("wiki", []) if plan_f.exists() else []) if isinstance(c, str)}
     out: dict[str, str] = {}
     taken: set[str] = set()
+    denied = not_articles().get(cid, {})
     for t_name in TIER_HEADINGS:
         for a in b["tiers"].get(t_name, []):
             names = [n for n in [a["name"], *a["aliases"]] if len(n.strip()) >= 2]
+            no = {t.replace("_", " ") for t in denied.get(a["name"], ())}
             got = next((t for n in names[:1] for q in quals if (t := wikilocal.resolve(f"{n} ({q})"))
-                        and not wikilocal.is_disambiguation(t)), None)
+                        and not wikilocal.is_disambiguation(t) and t.replace("_", " ") not in no), None)
             if not got:
                 for n in names:
                     t = wikilocal.resolve(n)
-                    if t and not wikilocal.is_disambiguation(t):
+                    if t and not wikilocal.is_disambiguation(t) and t.replace("_", " ") not in no:
                         cs = wiki_categories_of(t)
                         if any(c in wiki for c in cs) or any(head in c for c in cs):
                             got = t

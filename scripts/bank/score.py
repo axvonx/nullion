@@ -152,9 +152,10 @@ class Evidence:
         self.families = repology_families()
         self.links: dict[str, dict[str, str]] = {}
         self.prompt_link: dict[str, str] = {}
+        self.denied = pipeline.not_articles()
         for p in (REPO / "bank" / "links").glob("*.json"):
             d = json.loads(p.read_text())
-            self.links[p.stem] = d.get("answers", {})
+            self.links[p.stem] = self.undenied(d.get("answers", {}), self.denied.get(p.stem, {}))
             self.prompt_link[p.stem] = d.get("prompt") or ""
         banks = {cid: pipeline.parse_bank(pipeline.bank_path(cid)) for cid in ids}
         self.short_names = {}
@@ -196,9 +197,12 @@ class Evidence:
                     if url and self.title(url):
                         continue
                     names = [a["name"], *a["aliases"]]
-                    strong.setdefault(cid, {})[a["name"]] = [wiki_title(f"{n} ({q})") for n in names for q in sorted(quals)]
+                    no = self.denied.get(cid, {}).get(a["name"], set())  # a namesake's article (not-this-article.json)
+                    strong.setdefault(cid, {})[a["name"]] = [t for n in names for q in sorted(quals)
+                                                             if (t := wiki_title(f"{n} ({q})")) not in no]
                     # Bare titles from the answer's own name only: an alias is often its maker ("Nokia").
-                    weak.setdefault(cid, {})[a["name"]] = [wiki_title(a["name"]), wiki_title(f"{a['name']} (software)")]
+                    weak.setdefault(cid, {})[a["name"]] = [t for t in (wiki_title(a["name"]), wiki_title(f"{a['name']} (software)"))
+                                                           if t not in no]
             allc |= linked | {t for v in strong.get(cid, {}).values() for t in v} | {t for v in weak.get(cid, {}).values() for t in v}
         exists = clickstream_totals(allc)
         refs = clickstream_referrers({t for t in allc if t in exists})
@@ -224,6 +228,11 @@ class Evidence:
                     taken.add(m[name][0])
             out[cid] = m
         return out
+
+    @staticmethod
+    def undenied(answers: dict[str, str], denied: dict[str, set[str]]) -> dict[str, str]:
+        """A category's links without those to an article listed as a namesake's: they count as no link."""
+        return {n: u for n, u in answers.items() if Evidence.title(u) not in denied.get(n, ())}
 
     @staticmethod
     def title(url: str) -> str | None:

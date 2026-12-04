@@ -1,12 +1,9 @@
 {
  "prompt": "https://en.wikipedia.org/wiki/Device_file",
  "answers": {
-  "/dev/3dfx": "https://en.wikipedia.org/wiki/3dfx",
-  "/dev/agpgart": "https://en.wikipedia.org/wiki/Accelerated_Graphics_Port",
   "/dev/apm_bios": "https://en.wikipedia.org/wiki/Advanced_Power_Management",
   "/dev/audio": "https://en.wikipedia.org/wiki/Open_Sound_System",
   "/dev/autofs": "https://docs.kernel.org/filesystems/autofs.html",
-  "/dev/btrfs-control": "https://en.wikipedia.org/wiki/Btrfs",
   "/dev/bus/vme/ctl": "https://en.wikipedia.org/wiki/VMEbus",
   "/dev/can0": "https://en.wikipedia.org/wiki/SocketCAN",
   "/dev/cciss/c0d0": "https://man7.org/linux/man-pages/man4/cciss.4.html",
@@ -26,7 +23,6 @@
   "/dev/hpet": "https://en.wikipedia.org/wiki/High_Precision_Event_Timer",
   "/dev/hwrng": "https://docs.kernel.org/admin-guide/hw_random.html",
   "/dev/i2c-0": "https://docs.kernel.org/i2c/dev-interface.html",
-  "/dev/infiniband/uverbs0": "https://en.wikipedia.org/wiki/InfiniBand",
   "/dev/input/event0": "https://docs.kernel.org/input/input.html",
   "/dev/input/js0": "https://docs.kernel.org/input/joydev/joystick-api.html",
   "/dev/input/mice": "https://docs.kernel.org/input/input.html",
@@ -52,7 +48,6 @@
   "/dev/parport0": "https://docs.kernel.org/admin-guide/parport.html",
   "/dev/port": "https://man7.org/linux/man-pages/man4/mem.4.html",
   "/dev/ppp": "https://en.wikipedia.org/wiki/Point-to-Point_Protocol",
-  "/dev/psaux": "https://en.wikipedia.org/wiki/PS/2_port",
   "/dev/ptmx": "https://en.wikipedia.org/wiki/Pseudoterminal",
   "/dev/pts/0": "https://man7.org/linux/man-pages/man4/pts.4.html",
   "/dev/ram0": "https://man7.org/linux/man-pages/man4/ram.4.html",
@@ -82,7 +77,6 @@
   "/dev/vfio/vfio": "https://docs.kernel.org/driver-api/vfio.html",
   "/dev/video0": "https://en.wikipedia.org/wiki/Video4Linux",
   "/dev/watchdog": "https://docs.kernel.org/watchdog/watchdog-api.html",
-  "/dev/xvda": "https://en.wikipedia.org/wiki/Xen",
   "/dev/zero": "https://en.wikipedia.org/wiki//dev/zero"
  }
 }

@@ -121,9 +121,9 @@ Rules:
 
 Also give "_context": the one lowercase word that best marks a text as being about this category.
 
-Reply with JSON only: {{"_context": "word", "<answer name exactly as given>": ["query", ...], ...}}, one key per answer.
+Reply with JSON only: {{"_context": "word", "<the answer's number>": ["query", ...], ...}}, one key per answer.
 
-Answers (name | aliases):
+Answers (number | name | aliases):
 {answers}
 """
 
@@ -189,17 +189,21 @@ def queries_for(cid: str, b: dict, answers: list[dict], words: set[str]) -> dict
             scope = paras[1].strip()
     for i in range(0, len(todo), 120):
         part = todo[i:i + 120]
-        names = {a["name"] for a in part}
-        enforce("_context" not in names, f"{cid}: an answer is named _context")
+        # Answers are numbered, and the reply is keyed by number: the writer does not copy every name faithfully
+        # (".QL" came back as "QL" and ".ninja" with a zero-width space before it, on every retry).
+        numbered = {str(k): a["name"] for k, a in enumerate(part, 1)}
+        names = set(numbered.values())
+        enforce(len(names) == len(part), f"{cid}: two answers share a name")
 
         dropped: list[str] = []
 
-        def validate(obj, names=names, dropped=dropped):
+        def validate(obj, names=names, dropped=dropped, numbered=numbered):
             dropped.clear()
-            if not isinstance(obj, dict) or set(obj) != names | {"_context"}:
+            if not isinstance(obj, dict) or set(obj) != set(numbered) | {"_context"}:
                 got = set(obj) if isinstance(obj, dict) else set()
-                raise ValueError(f"keys must be \"_context\" and exactly the {len(names)} answer names; missing "
-                                 f"{sorted(names - got)[:5]}, unknown {sorted(got - names - {'_context'})[:5]}")
+                raise ValueError(f"keys must be \"_context\" and exactly the numbers 1 to {len(numbered)}; missing "
+                                 f"{sorted(set(numbered) - got)[:5]}, unknown {sorted(got - set(numbered) - {'_context'})[:5]}")
+            obj = {"_context": obj["_context"], **{numbered[k]: v for k, v in obj.items() if k != "_context"}}
             ctx = obj["_context"]
             if not isinstance(ctx, str) or not re.fullmatch(r"[a-z][a-z0-9-]{2,}", ctx):
                 raise ValueError(f"\"_context\" must be one lowercase word, got {ctx!r}")
@@ -232,7 +236,7 @@ def queries_for(cid: str, b: dict, answers: list[dict], words: set[str]) -> dict
             return out
 
         text = PROMPT.format(prompt=b["prompt"], scope=scope or "(none)", answers="\n".join(
-            " | ".join([a["name"], *a["aliases"]]) for a in part))
+            " | ".join([k, a["name"], *a["aliases"]]) for k, a in zip(numbered, part)))
         print(f"  {cid}: asking Sonnet for evidence queries of {len(part)} answers...", flush=True)
         have.update(llm.call("sonnet", text, validate, log=HERE / "runs" / cid / "logs" / "evidence-queries.log"))
         if dropped:

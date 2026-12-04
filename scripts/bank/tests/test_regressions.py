@@ -1063,6 +1063,45 @@ class PicksReviewComplete(unittest.TestCase):
                 self.assertTrue(PR.complete("x"))
 
 
+class NotThisArticle(unittest.TestCase):
+    """scripts/bank/not-this-article.json (owner, 2026-12-04): a namesake's Wikipedia article is never an answer's.
+    The malware Mozart was linked to the composer (163,072 readers a month), the Zed licence was found the text
+    editor's article by the scorer itself, and WPG's link to Winnipeg came straight back from the links stage."""
+
+    def test_the_scorer_neither_keeps_nor_finds_a_denied_article(self):
+        import score as S  # pyright: ignore[reportMissingImports]
+        denied = {"x": {"Zed": {"Zed_(text_editor)"}, "Mozart": {"Wolfgang_Amadeus_Mozart"}}}
+        links = {"Mozart": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart", "Atom": "https://en.wikipedia.org/wiki/Atom_(text_editor)"}
+        self.assertEqual(S.Evidence.undenied(links, denied["x"]), {"Atom": links["Atom"]})
+        ev = object.__new__(S.Evidence)
+        ev.links, ev.prompt_link, ev.denied = {"x": {"Atom": links["Atom"]}}, {}, denied
+        banks = {"x": {"prompt": "Name a software license", "tiers": {"Heisenbug": [
+            {"name": "Zed", "aliases": []}, {"name": "Atom", "aliases": []}]}}}
+        with mock.patch.object(S, "clickstream_totals", lambda titles: {t: 100 for t in titles if "text_editor" in t}), \
+                mock.patch.object(S, "clickstream_referrers", lambda titles: {}):
+            self.assertEqual(ev.resolve_titles(banks)["x"], {})
+            ev.denied = {}
+            self.assertEqual(ev.resolve_titles(banks)["x"], {"Zed": ("Zed_(text_editor)", False)})  # what it found before
+
+    def test_the_links_stage_does_not_put_a_denied_article_back(self):
+        P = load("pipeline_na", "scripts/bank/pipeline.py")
+        bank = {"prompt": "Name an image file format", "tiers": {"Heisenbug": [{"name": "WPG", "aliases": []}]}}
+        with mock.patch.object(P.wikilocal, "resolve", lambda n: "Winnipeg" if n == "WPG" else None), \
+                mock.patch.object(P.wikilocal, "is_disambiguation", lambda t: False), \
+                mock.patch.object(P, "wiki_categories_of", lambda t: ["graphics file formats"]):
+            with mock.patch.object(P, "not_articles", lambda: {}):
+                self.assertEqual(P.find_articles("image-file-format", bank)[0], {"WPG": "Winnipeg"})
+            with mock.patch.object(P, "not_articles", lambda: {"image-file-format": {"WPG": {"Winnipeg"}}}):
+                self.assertEqual(P.find_articles("image-file-format", bank)[0], {})
+
+    def test_every_denied_answer_is_in_its_bank(self):
+        P = load("pipeline_nb", "scripts/bank/pipeline.py")
+        for cid, per in P.not_articles().items():
+            b = P.parse_bank(P.bank_path(cid))
+            names = {a["name"] for lst in b["tiers"].values() for a in lst}
+            self.assertEqual(sorted(set(per) - names), [], f"{cid}: not-this-article.json names answers the bank does not have")
+
+
 class Recency(unittest.TestCase):
     """recency.py's rule (owner, 2026-12-03) and score.py's one-tier lift. The counts are real ones from the pilot."""
 
@@ -1187,7 +1226,7 @@ class Recency(unittest.TestCase):
     def test_one_unusable_query_does_not_fail_the_batch(self):
         # Sonnet wrote "mk + plan9" for a two-character name twice running, and the whole 44-category run stopped.
         RC = load("recency_q", "scripts/bank/recency.py")
-        reply = {"_context": "build", "mk": ["mk + plan9", "MK FILE"], "GNU Make": ["gnu make"]}
+        reply = {"_context": "build", "1": ["mk + plan9", "MK FILE"], "2": ["gnu make"]}
         answers = [{"name": "mk", "aliases": []}, {"name": "GNU Make", "aliases": ["gmake"]}]
         with tempfile.TemporaryDirectory() as t, mock.patch.object(RC, "HERE", pathlib.Path(t)), \
                 mock.patch.object(RC.llm, "call", lambda model, text, validate, log: validate(reply)), \
@@ -1209,11 +1248,16 @@ class Recency(unittest.TestCase):
 
     def test_quoted_queries_are_read_and_a_reply_that_loses_most_answers_is_asked_again(self):
         # Sonnet quoted all 118 queries of string-matching-algorithm; each was dropped and 57 of 57 answers went unmeasured.
-        qs, _ = self.queries({"_context": "matching", "Set Horspool": ['"set horspool"'], "Raita": ['"raita" + matching']},
+        qs, _ = self.queries({"_context": "matching", "1": ['"set horspool"'], "2": ['"raita" + matching']},
                              ["Set Horspool", "Raita"])
         self.assertEqual(qs, {"Set Horspool": [("set horspool", None)], "Raita": [("raita", "matching")]})
         with self.assertRaisesRegex(ValueError, "2 of 3 answers lost every query"):  # llm.call asks again on this
-            self.queries({"_context": "class", "A": ["a + class"], "B": ["b + class"], "Cee": ["cee class"]}, ["A", "B", "Cee"])
+            self.queries({"_context": "class", "1": ["a + class"], "2": ["b + class"], "3": ["cee class"]}, ["A", "B", "Cee"])
+
+    def test_the_reply_is_keyed_by_number_not_by_a_name_the_writer_has_to_copy(self):
+        # ".QL" came back as "QL" and ".ninja" behind a zero-width space, on every retry: three whole-bank runs ended there.
+        qs, _ = self.queries({"_context": "build", "1": ["ninja build file", "build.ninja"]}, [".ninja"])
+        self.assertEqual(qs, {".ninja": [("ninja build file", None), ("build.ninja", None)]})
 
     def test_a_cached_query_meets_todays_rules(self):
         qs, out = self.queries({}, ["ALL(*) parsing"], cached={"ALL(*) parsing": [["all(*)", None], ["antlr4 adaptive ll", None]]})
