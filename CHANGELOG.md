@@ -7,6 +7,14 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Rarity icons act out their bug:** the cursor-pose tier icons are replaced everywhere by icons that play their
+  bug (an index one past the end, a smug desktop, a list walking into 0 and SIGSEGV, dripping RAM, a cursor
+  splitting in two, an empty magnifying glass, a 1 striking memory cells), with hand-drawn 16 px cuts for the top
+  bar and tapes, and an hourglass running out for timeouts. They play on hover, and once on the reveal.
+
+- **The reveal's tier name acts out its bug too,** for all seven tiers (only Heisenbug and Bit Flip moved before),
+  then settles into a still pose that keeps a trace of it. Reduced motion shows the still pose.
+
 - **Endless keeps a run log:** every finished run adds a compact record (depth, answers per tier, misses, hearts,
   when) under `nullion.endless.runs`, so achievements and a profile can count runs later. Nothing shows it yet. A
   save-format addition.

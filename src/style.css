@@ -205,7 +205,7 @@ body {
 .hearts[hidden] { display: none; }
 .slots { display: inline-flex; align-items: center; gap: 6px; font-size: 17px; white-space: nowrap; min-height: 22px; }
 .slot { position: relative; display: inline-flex; align-items: center; justify-content: center; min-width: 1.2ch; color: var(--dim); outline: none; }
-.slot .tier-icon { display: block; width: 24px; height: 18px; image-rendering: pixelated; }
+.slot .tier-icon { display: block; width: 16px; height: 16px; image-rendering: pixelated; }
 .slot.active { color: var(--signal); border-bottom: 2px solid var(--signal); line-height: 1; padding-bottom: 1px; }
 .slot.miss .tier-icon { opacity: 0.6; }
 .slot[tabindex] { cursor: default; }
@@ -425,7 +425,7 @@ body {
 }
 .bt-n { color: var(--dim); }
 .bt-icon { display: flex; align-items: center; }
-.bt-icon .tier-icon { transform-origin: left center; transition: transform 120ms steps(2); }
+.bt-icon .tier-icon { display: block; width: 32px; height: 32px; image-rendering: pixelated; }
 .bt-mid { display: grid; min-width: 0; }
 .bt-q, .bt-detail { grid-area: 1 / 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .bt-detail { visibility: hidden; font-size: 15px; letter-spacing: -0.01em; }
@@ -475,7 +475,7 @@ body {
   position: relative; display: flex; align-items: center; gap: 4px; padding: 1px 4px 1px 2px; margin: 0; cursor: pointer;
   background: transparent; border: 2px solid transparent; color: var(--dim); font-family: var(--body);
 }
-.ts-tab .tier-icon { display: block; width: 36px; height: 27px; image-rendering: pixelated; }
+.ts-tab .tier-icon { display: block; width: 32px; height: 32px; image-rendering: pixelated; }
 .ts-n { min-width: 3ch; text-align: left; font-family: var(--body); font-size: 17px; line-height: 1; color: var(--dim); }
 .ts-tab:is(:hover, :focus-visible) { border-color: var(--rule-hi); outline: none; }
 .ts-tab[aria-selected='true'] { border-color: currentColor; background: rgba(255, 255, 255, 0.06); }
@@ -493,7 +493,7 @@ body {
 .ts-empty { color: var(--dim); margin: 0; }
 .ts-empty[hidden] { display: none; }
 
-/* The tab's name, overlaid beside it in a box drawn like that tier's cursor pose (src/ui/tier-icons.ts POSES). */
+/* The tab's name, overlaid beside it in a box drawn after that tier's bug. */
 .ts-tip {
   --ink-t: var(--ink);
   position: absolute; z-index: 3; transform: translateY(-50%); pointer-events: none; white-space: nowrap;
@@ -505,7 +505,7 @@ body {
 /* Off-by-one: landed one cell off, its dashed ghost where it should have been. */
 .ts-tip[data-tier='off-by-one'] { --ink-t: var(--t-offbyone); border-color: #fff; color: #fff; }
 .ts-tip[data-tier='off-by-one']::before { inset: -2px; transform: translate(-5px, -4px); border: 2px dashed var(--t-offbyone); }
-/* Works on my machine: the hourglass, sand pooled at the bottom. */
+/* Works on my machine: a heavy-bottomed, self-satisfied box. */
 .ts-tip[data-tier='womm'] { --ink-t: var(--t-womm); border-width: 2px 2px 5px; }
 /* Null pointer: jammed into the corner, 0x0. */
 .ts-tip[data-tier='npe'] { --ink-t: var(--t-npe); border-width: 2px 0 0 2px; padding-right: 30px; }
@@ -523,16 +523,13 @@ body {
 .bt-row:is(:focus-visible, [aria-expanded='true']) .bt-q { visibility: hidden; }
 .bt-row:is(:focus-visible, [aria-expanded='true']) .bt-detail { visibility: visible; }
 .bt-row.no-prompt .bt-q { display: none; }
-.bt-row:is(:focus-visible, [aria-expanded='true']) .tier-icon { transform: scale(1.5); }
 @media (hover: hover) and (pointer: fine) {
   .bt-row:hover { background: rgba(255, 255, 255, 0.07); border-color: var(--rule); }
   .bt-row:hover .bt-q { visibility: hidden; }
   .bt-row:hover .bt-detail { visibility: visible; }
-  .bt-row:hover .tier-icon { transform: scale(1.5); }
 }
 .bt-row.timeout .bt-q, .bt-row.timeout .bt-detail, .bt-row.timeout .bt-ans { color: var(--dim); }
 .bt-tier { font-family: var(--display); font-size: 12px; letter-spacing: 0.04em; }
-.still .bt-icon .tier-icon { transition: none; }
 /* Lifetime stats on the end card: a centred heading over two boxed blocks, sized to be read at a glance. */
 .stats { margin: 22px 0 6px; padding-top: 18px; border-top: 2px solid var(--rule); }
 .stats[hidden] { display: none; }
@@ -1163,7 +1160,6 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
   .hud-book { width: 34px; height: 32px; }
   .hud-book-svg { width: 28px; height: 28px; }
   .slots { font-size: 15px; gap: 4px; }
-  .slot .tier-icon { width: 16px; height: 12px; }
   .slot.heart .ram-svg { width: 21px; height: 14px; }
   /* Phones: left book + right depth/?/gear fit cleanly on Row 1; slots sit centered on Row 2. */
   .bar-mid { top: 44px; }
@@ -1222,6 +1218,9 @@ html.kb-open .still .console.low { animation: none; }
   margin-bottom: 6px;
 }
 .rv-pips[hidden] { display: none; }
+/* The rarity icon hangs left of the ladder, out of flow, so the reveal layout (reveal-layout.ts) is unchanged. */
+.rv-pips { position: relative; }
+.rv-icon { position: absolute; right: calc(50% + 34px); top: 50%; translate: 0 -50%; width: 32px; height: 32px; }
 .rv-pip {
   display: block;
   width: 6px;
@@ -1267,47 +1266,9 @@ html.kb-open .still .console.low { animation: none; }
 .reveal[data-tier='npe'] .rv-name { color: var(--t-npe); }
 .reveal[data-tier='leak'] .rv-name { color: var(--t-leak); }
 .reveal[data-tier='race'] .rv-name { color: var(--t-race); }
-.reveal[data-tier='heisenbug'] .rv-name {
-  color: var(--t-heisenbug);
-}
-.reveal[data-tier='heisenbug'] .rv-name::before,
-.reveal[data-tier='heisenbug'] .rv-name::after {
-  content: attr(data-text);
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  opacity: 0.42;
-  text-shadow: none;
-}
-.reveal[data-tier='heisenbug'] .rv-name::before {
-  color: #5fd3e0;
-  animation: heisen-ghost-a 2.8s ease-in-out infinite;
-}
-.reveal[data-tier='heisenbug'] .rv-name::after {
-  color: var(--t-heisenbug);
-  animation: heisen-ghost-b 3.3s ease-in-out infinite;
-}
-@keyframes heisen-ghost-a {
-  0%, 100% { transform: translate(-4px, -1px); opacity: 0.38; }
-  50% { transform: translate(5px, 2px); opacity: 0.14; }
-}
-@keyframes heisen-ghost-b {
-  0%, 100% { transform: translate(4px, 1px); opacity: 0.24; }
-  50% { transform: translate(-5px, -2px); opacity: 0.45; }
-}
-.reveal[data-tier='bitflip'] .rv-name {
-  color: var(--t-bitflip);
-  animation: bitflip-shimmer 2.2s steps(1) infinite;
-}
-@keyframes bitflip-shimmer {
-  0%, 76%, 84%, 100% { color: var(--t-bitflip); transform: none; }
-  78% { color: #ffffff; transform: translate(2px, 0); }
-  80% { color: #ffb000; transform: translate(-2px, 0); }
-  82% { color: var(--t-bitflip); transform: translate(1px, -1px); }
-}
-.still .reveal[data-tier='heisenbug'] .rv-name::before,
-.still .reveal[data-tier='heisenbug'] .rv-name::after { display: none; }
-.still .reveal[data-tier='bitflip'] .rv-name { animation: none; }
+.reveal[data-tier='heisenbug'] .rv-name { color: var(--t-heisenbug); }
+.reveal[data-tier='bitflip'] .rv-name { color: var(--t-bitflip); }
+/* Each tier's name then acts out its bug: src/ui/tier-name-fx.ts and .css. */
 /* The watchdog's reveal is lower-key: smaller and quieter. */
 .reveal.low-key .rv-name { color: var(--fault); }
 .reveal.in .rv-name { animation: reveal-pop 260ms steps(4, end); transform-origin: 50% 100%; }

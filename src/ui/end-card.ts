@@ -20,7 +20,7 @@ import { bankSearchQuery, bankSourcesFor } from '../data/bank';
 import { sourcesLine } from './prompt-info';
 import { missedAnswerUrl, suggestQuestionUrl } from './issues';
 import { manualBookIcon } from './manual-icon';
-import { tierIcon } from './tier-icons';
+import { playOnHover, tierIcon } from './tier-icons';
 import { createLayerBadge, flyBadges, flyLabel, type BadgeFlight } from './layer-stack';
 import { sound } from '../audio/sound';
 import { wordmarkCanvas } from './wordmark';
@@ -391,7 +391,8 @@ export class EndCard {
       num.textContent = `#${i}`;
       const icon = document.createElement('span');
       icon.className = 'bt-icon';
-      icon.append(tierIcon(r.tier ?? 'timeout'));
+      const ic = tierIcon(r.tier ?? 'timeout');
+      icon.append(ic);
       // The centre names the question; hovering, focusing or tapping the row swaps in what the player did with it.
       const mid = document.createElement('span');
       mid.className = 'bt-mid';
@@ -429,6 +430,8 @@ export class EndCard {
         for (const b of ol.querySelectorAll('.bt-row')) b.setAttribute('aria-expanded', 'false');
         row.setAttribute('aria-expanded', String(open));
       });
+      // The icon acts out its bug while the row is hovered, focused or open.
+      playOnHover(row, ic);
       row.append(num, icon, mid, more);
       // Keep the row and its overlay icon buttons in a header wrapper so `height: 100%` never stretches over an open sheet.
       const head = document.createElement('div');
@@ -852,7 +855,9 @@ export class EndCard {
       tab.setAttribute('role', 'tab');
       const n = document.createElement('span');
       n.className = 'ts-n';
-      tab.append(tierIcon(t), n);
+      const ic = tierIcon(t);
+      playOnHover(tab, ic);
+      tab.append(ic, n);
       tab.addEventListener('pointerenter', (e) => e.pointerType === 'mouse' && showTip(t));
       tab.addEventListener('pointerleave', (e) => e.pointerType === 'mouse' && hideTip());
       tab.addEventListener('focus', () => tab.matches(':focus-visible') && showTip(t));

@@ -1,0 +1,64 @@
+/* The reveal's tier name acting out its bug (src/ui/tier-name-fx.ts). Copies of the name come from `data-text`
+   pseudo-elements, so its text never changes; thrown particles live in .rv-name-fx, an aria-hidden overlay. */
+.rv-name-fx { position: absolute; inset: 0; pointer-events: none; overflow: visible; z-index: 1; }
+.nf-l { display: inline-block; }
+.nf-word { display: inline-block; padding: 0 4px; }
+
+/* Off-by-one: every letter in its own dashed cell, and the word one cell too far right: an empty red cell
+   where it should have started, the last letter tipping off the end. */
+.nf-ob .nf-l { outline: 1px dashed rgba(201, 196, 180, 0.45); outline-offset: 1px; }
+.nf-ob::before {
+  content: ''; display: inline-block; width: 0.8em; height: 0.9em; margin-right: 0.12em; vertical-align: -0.05em;
+  outline: 1px dashed rgba(255, 95, 122, 0.8); outline-offset: 1px; background: rgba(255, 95, 122, 0.25);
+}
+.nf-l.is-tipped { rotate: 14deg; translate: 0 2px; transform-origin: 20% 100%; }
+
+/* Works on my machine: a narrow sheen over solid text (the text stays readable under it). */
+.nf-womm { position: relative; --nf-sheen: 140%; }
+.nf-womm.is-still { --nf-sheen: 50%; }
+.nf-womm::after {
+  content: attr(data-text); position: absolute; inset: 0; pointer-events: none; color: transparent; text-shadow: none;
+  background: linear-gradient(105deg, transparent 0 44%, rgba(255, 255, 255, 0.95) 47% 50%, transparent 53% 100%);
+  background-size: 250% 100%; background-position: var(--nf-sheen) 0; -webkit-background-clip: text; background-clip: text;
+}
+.nf-check {
+  position: absolute; width: 2px; height: 2px; color: var(--t-womm); background: currentColor; pointer-events: none;
+  box-shadow: 2px 2px 0 currentColor, 4px 0 0 currentColor, 6px -2px 0 currentColor, 8px -4px 0 currentColor, -2px -2px 0 currentColor;
+}
+
+/* Null pointer: letters dereference to a red 0 (drawn over the letter, which stays in the text). */
+.nf-l.is-null { position: relative; color: transparent; }
+.nf-l.is-null::after { content: '0'; position: absolute; inset: 0; text-align: center; color: var(--fault); }
+.nf-seg {
+  position: absolute; transform: translate(-50%, -50%); opacity: 0; white-space: nowrap;
+  font-family: var(--display); font-size: 30px; letter-spacing: 0.08em; color: var(--fault); text-shadow: 3px 3px 0 #000;
+}
+
+/* Memory leak: the RAM stick's drops, and a puddle that spreads under the word. */
+.nf-neck { position: absolute; width: 4px; height: 4px; background: var(--t-leak); box-shadow: 2px 0 0 #000, -2px 0 0 #000; transform-origin: top; }
+.nf-tear { position: absolute; width: 15px; height: 21px; image-rendering: pixelated; transform-origin: 50% 0; }
+.nf-puddle { position: absolute; height: 6px; transform: translateX(-50%); background: var(--t-leak); box-shadow: 0 0 0 1px #000, 0 -1px 0 1px rgba(95, 211, 224, 0.5); }
+
+/* Race condition: a purple name and a white copy, out of step. */
+.nf-race { --nf-ax: 0px; --nf-ay: 0px; --nf-bx: 0px; --nf-bo: 0.85; translate: var(--nf-ax) var(--nf-ay); }
+.nf-race.is-still { --nf-ax: -2px; --nf-ay: 1px; --nf-bx: 4px; }
+.nf-race::after {
+  content: attr(data-text); position: absolute; inset: 0; pointer-events: none; color: #fff; mix-blend-mode: screen; text-shadow: none;
+  opacity: var(--nf-bo); translate: var(--nf-bx) calc(var(--nf-ay) * -2);
+}
+
+/* Heisenbug: ghost copies drift apart and back, then freeze just off the name. */
+.nf-heis::before, .nf-heis::after { content: attr(data-text); position: absolute; inset: 0; pointer-events: none; text-shadow: none; }
+.nf-heis::before { color: #5fd3e0; opacity: 0.38; animation: nf-ghost-a 1.3s steps(6) 2; }
+.nf-heis::after { color: var(--t-heisenbug); opacity: 0.3; animation: nf-ghost-b 1.3s steps(6) 2; }
+.nf-heis.is-still::before { animation: none; translate: -4px -1px; }
+.nf-heis.is-still::after { animation: none; translate: 4px 1px; }
+@keyframes nf-ghost-a { 0%, 100% { translate: -4px -1px; } 50% { translate: 6px 2px; opacity: 0.14; } }
+@keyframes nf-ghost-b { 0%, 100% { translate: 4px 1px; } 50% { translate: -6px -2px; opacity: 0.45; } }
+
+/* Bit Flip: settled bright, one letter still inverted, a faint comet trail behind it. */
+.nf-bf.is-still { text-shadow: -8px -3px 0 rgba(255, 226, 90, 0.22), -16px -6px 0 rgba(255, 226, 90, 0.1); }
+.nf-l.is-flipped { background: var(--t-bitflip); color: #000; text-shadow: none; padding: 0 1px; }
+
+.nf-chip { position: absolute; pointer-events: none; box-shadow: 0 0 0 1px #000; }
+.nf-chip-t { box-shadow: none; font-family: var(--display); font-size: 11px; text-shadow: 1px 1px 0 #000; }

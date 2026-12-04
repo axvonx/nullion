@@ -12,7 +12,7 @@ import { refLink, replay, setSqText, sqSep } from './dom';
 import type { EndCard } from './end-card';
 import type { LayerStack } from './layer-stack';
 import type { Reveal } from './reveal';
-import { tierIcon } from './tier-icons';
+import { playOnHover, tierIcon } from './tier-icons';
 import { toCss } from './ui-scale';
 
 export const TUTORIAL_CATEGORY_ID = 'programming-language';
@@ -700,7 +700,9 @@ export class Tutorial {
       const right = document.createElement('span');
       right.className = 'tt-frames';
       right.textContent = id === ownTier ? `+${t.frames} ◀` : `+${t.frames}`;
-      li.append(tierIcon(t.id), name, right);
+      const icon = tierIcon(t.id);
+      playOnHover(li, icon);
+      li.append(icon, name, right);
       this.tiersListEl.append(li);
     });
 

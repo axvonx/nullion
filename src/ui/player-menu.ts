@@ -8,7 +8,7 @@ import { LAYER_ART } from '../layers';
 import { createModal, type ModalHandle } from './modal';
 import { drawPlayerIcon, ICON_H, ICON_W, type Cosmetics, type HatId } from './player-icon';
 import { text } from '../text';
-import { tierIcon } from './tier-icons';
+import { tierIconSmall } from './tier-icons';
 import './player-menu.css';
 
 /**
@@ -512,8 +512,8 @@ export class PlayerMenu {
       // Most recent first, like the end card's backtrace; a long run shows its last rounds and folds the rest.
       const rows = [...t.rounds].reverse().map((r) => {
         const li = el('li');
-        if (r.tier) li.append(tierIcon(r.tier), el('span', '', TIERS[r.tier].name), el('span', 'pm-sig', `+${fmt(r.pushed)}`));
-        else li.append(tierIcon('timeout'), el('span', 'pm-dim', text('player.tapes.timeout')), el('span', 'pm-fault', text('player.tapes.heart')));
+        if (r.tier) li.append(tierIconSmall(r.tier), el('span', '', TIERS[r.tier].name), el('span', 'pm-sig', `+${fmt(r.pushed)}`));
+        else li.append(tierIconSmall('timeout'), el('span', 'pm-dim', text('player.tapes.timeout')), el('span', 'pm-fault', text('player.tapes.heart')));
         return li;
       });
       bt.append(...rows.slice(0, BACKTRACE_SHOWN));

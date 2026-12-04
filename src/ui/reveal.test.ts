@@ -1,10 +1,17 @@
 // @vitest-environment happy-dom
-import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { Scene } from '../render/scene';
 import type { LayerStack } from './layer-stack';
 import { REVEAL_HTML, Reveal, TIER_QUIPS } from './reveal';
 
 /** The reveal controller on its own: a stand-in scene, no game, the console's two buttons stubbed in. */
+
+beforeAll(() => {
+  // happy-dom has no canvas: the rarity icon beside the pips draws on one.
+  const ctx = new Proxy({}, { get: () => () => undefined, set: () => true });
+  HTMLCanvasElement.prototype.getContext = (() => ctx) as never;
+  HTMLCanvasElement.prototype.toDataURL = () => 'data:,';
+});
 
 class FakeScene {
   displayDepth = 0;

@@ -11,7 +11,7 @@ import { look, reducedMotion } from '../looks';
 import type { Scene } from '../render/scene';
 import { FORMS, type FormId } from './forms';
 import { LAYER_ART } from '../layers';
-import { tierIcon } from './tier-icons';
+import { playOnHover, tierIcon, tierIconSmall } from './tier-icons';
 import { text, variants } from '../text';
 import { $, elementsOf, framesLabel, refLink, replay, setSqText, setText, sqSep } from './dom';
 import { END_CARD_HTML, EndCard, rowsOf, type RecordRow , type EndlessHook } from './end-card';
@@ -366,7 +366,9 @@ ${REVEAL_HTML}`;
       const frames = document.createElement('span');
       frames.className = 'tt-frames';
       frames.textContent = `+${t.frames}`;
-      li.append(tierIcon(t.id), name, frames);
+      const icon = tierIcon(t.id);
+      playOnHover(li, icon);
+      li.append(icon, name, frames);
       ol.append(li);
     }
   }
@@ -741,11 +743,11 @@ ${REVEAL_HTML}`;
     if (state !== '-' && r.locked) {
       const t = TIERS[r.locked.entry.tier];
       s.dataset.tier = t.id;
-      s.append(tierIcon(t.id));
+      s.append(tierIconSmall(t.id));
       expand(`#${i + 1} ${r.locked.entry.name} ▪ ${t.name} ▪ +${r.locked.pushed}`);
     } else if (state === '0') {
       s.classList.add('miss');
-      s.append(tierIcon('timeout'));
+      s.append(tierIconSmall('timeout'));
       expand(`#${i + 1} ${r.timedOut ? 'timed out' : 'skipped'} ▪ +0`);
     } else {
       s.classList.add('pending');

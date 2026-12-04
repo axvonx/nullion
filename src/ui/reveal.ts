@@ -12,6 +12,8 @@ import type { Scene } from '../render/scene';
 import { $, framesLabel, renderGlitchLine, replay, setText, sqSep } from './dom';
 import { LayerStack, createLayerBadge } from './layer-stack';
 import { revealLayout } from './reveal-layout';
+import { playTierIcon, tierIcon } from './tier-icons';
+import { playTierName } from './tier-name-fx';
 import { toCss } from './ui-scale';
 
 /** Demos only: how long the rail lets a reveal sit before pressing "Unwind further" for you. Play waits for the player. */
@@ -42,7 +44,7 @@ const PIPS_LIT: Record<TierId, number> = {
  */
 export const REVEAL_HTML = `
       <div class="reveal" data-el="reveal" hidden role="status" aria-live="polite">
-        <div class="rv-name" data-el="rvName"></div>
+        <div class="rv-name" data-el="rvName"></div><div class="rv-name-fx" data-el="rvNameFx" aria-hidden="true"></div>
         <div class="rv-body"><div class="rv-pips" data-el="rvPips" aria-hidden="true"></div><div class="rv-answer" data-el="rvAnswer"></div><div class="rv-line" data-el="rvLine"></div><div class="rv-reached" data-el="rvReached" hidden><span class="rv-reached-label">Reached</span><div class="rv-reached-list" data-el="rvReachedList"></div></div><button type="button" class="ui-key ui-key--quiet rv-hide" data-el="rvHide" hidden aria-label="Hide the reveal to look around and collect props">hide ▾</button></div>
       </div>`;
 
@@ -84,6 +86,9 @@ export class Reveal {
   private open = false;
   private fadeTimer = 0;
   private cancelGlitch: (() => void) | undefined;
+  /** Puts the tier name back to plain text and clears its effect's particles. */
+  private cancelNameFx: (() => void) | undefined;
+  private readonly nameFx: HTMLElement;
   private quipTurn = 0;
   /** The round whose reveal has been shown (play mode). */
   private shown = -1;
@@ -107,6 +112,7 @@ export class Reveal {
     const q = <T extends HTMLElement>(name: string) => $<T>(root, `[data-el="${name}"]`);
     this.el = q('reveal');
     this.name = q('rvName');
+    this.nameFx = q('rvNameFx');
     this.answer = q('rvAnswer');
     this.line = q('rvLine');
     this.pips = q('rvPips');
@@ -151,6 +157,7 @@ export class Reveal {
 
   /** Full-screen reveal of an accepted answer's tier. Call when the dive lands. */
   showTier(tier: TierId, name: string, frames: number, note?: string, glitchForce = false) {
+    this.stopNameFx();
     const t = TIERS[tier];
     const quips = TIER_QUIPS[tier];
     const line = note ?? quips[this.quipTurn++ % quips.length]!;
@@ -164,10 +171,12 @@ export class Reveal {
     this.cancelGlitch?.();
     this.cancelGlitch = renderGlitchLine(this.line, line, { force: glitchForce, reduced: reducedMotion() });
     this.openFor(tier);
+    this.cancelNameFx = playTierName(this.name, this.nameFx, tier, reducedMotion());
   }
 
   /** The watchdog's lower-key reveal: smaller, no icon pose or rarity, just that the round pushed nothing. */
   showTimeout(overrideLine?: string) {
+    this.stopNameFx();
     this.cancelGlitch?.();
     this.cancelGlitch = undefined;
     setText(this.name, text('reveal.timeout.title'));
@@ -348,6 +357,11 @@ export class Reveal {
     });
   }
 
+  private stopNameFx() {
+    this.cancelNameFx?.();
+    this.cancelNameFx = undefined;
+  }
+
   private clearReached() {
     this.pendingReached = [];
     this.reached.hidden = true;
@@ -364,6 +378,11 @@ export class Reveal {
     }
     const lit = PIPS_LIT[kind];
     wrap.hidden = false;
+    // The tier's rarity icon sits left of the ladder and acts out its bug once as the reveal opens.
+    const icon = tierIcon(kind);
+    icon.classList.add('rv-icon');
+    wrap.append(icon);
+    playTierIcon(icon);
     wrap.classList.toggle('is-womm', kind === 'womm');
     for (let i = 0; i < 7; i++) {
       const pip = document.createElement('i');
@@ -398,6 +417,7 @@ export class Reveal {
     clearTimeout(this.fadeTimer);
     this.cancelGlitch?.();
     this.cancelGlitch = undefined;
+    this.stopNameFx();
     this.clearReached();
     this.root.classList.remove('unwinding', 'reveal-stowed');
     this.stowed = false;
