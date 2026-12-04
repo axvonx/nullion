@@ -7,6 +7,9 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **End card on reload:** reloading a finished day (or run) shows its end card in place, without the fly-in,
+  settle or end-of-day sound; those play only when you reach the end.
+
 ## 0.8.1-alpha — 2026-12-04
 
 - **Reveal effects pass behind the cursor:** the cursor's bracket is cut out of the tier reveal, so Memory leak's

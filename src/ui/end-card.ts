@@ -307,7 +307,7 @@ export class EndCard {
     rows: RecordRow[],
     depth: number,
     puzzle: number,
-    opts?: { tutorial?: boolean; bottom?: boolean; stackDepth?: number; answerSet?: import('../core/answers').AnswerSet },
+    opts?: { tutorial?: boolean; bottom?: boolean; stackDepth?: number; answerSet?: import('../core/answers').AnswerSet; still?: boolean },
   ) {
     const tutorial = Boolean(opts?.tutorial);
     const bottom = Boolean(opts?.bottom);
@@ -321,7 +321,9 @@ export class EndCard {
     const consoleEl = this.els.result!.closest('.console');
     consoleEl?.classList.add('has-result');
     consoleEl?.classList.toggle('has-tutorial-result', tutorial);
-    replay(this.els.result!, 'settle-in');
+    // `still`: rendered in place (a reload of a finished game), no settle-in.
+    if (!opts?.still) replay(this.els.result!, 'settle-in');
+    else this.els.result!.classList.remove('settle-in');
     if (!tutorial) this.els.copy!.focus({ preventScroll: true });
   }
 

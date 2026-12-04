@@ -644,6 +644,8 @@ ${REVEAL_HTML}`;
     this.singularity.stop();
     this.singularityTriggered = false;
     this.game = g;
+    // A game that arrives already over (a reload of a finished day or run) shows its end card at once, no entrance.
+    this.arrivedDone = g.phase.kind === 'done';
     if (g.mode === 'endless') prepareSingularityScore();
     this.historyPage = 'latest';
     this.restoreDraft(g);
@@ -1080,7 +1082,7 @@ ${REVEAL_HTML}`;
     } else if (p.kind === 'done') {
       this.input.disabled = true;
       left = 0;
-      if (!this.card.isShown) this.endOfDay(rowsOf(g), g.depth, g.puzzle);
+      if (!this.card.isShown) this.endOfDay(rowsOf(g), g.depth, g.puzzle, { arrived: this.arrivedDone });
       this.card.updateNextDay(wall);
       this.showPrompt('', Infinity);
     } else {
@@ -1402,6 +1404,8 @@ ${REVEAL_HTML}`;
   }
 
   private readonly cardSettled: (() => void)[] = [];
+  /** The current game was already over when it was set (a reload): its end card renders without an entrance. */
+  private arrivedDone = false;
 
   /** Run `cb` whenever an end card has finished its entrance: where queued celebrations (achievements) play. */
   onEndCardSettled(cb: () => void) {
@@ -1420,10 +1424,15 @@ ${REVEAL_HTML}`;
     await Promise.all(anims.map((a) => a.finished.catch(() => undefined)));
   }
 
-  /** End of day: the result card, straight away (no replay): the day's backtrace, most recent frame first. */
-  endOfDay(rows: RecordRow[], depth: number, puzzle: number) {
+  /**
+   * End of day: the result card, straight away (no replay): the day's backtrace, most recent frame first. Reaching
+   * the end plays its entrance (sound, settle, the stack flying in); `arrived` (the game was already over when it
+   * loaded, e.g. a reload) just renders it.
+   */
+  endOfDay(rows: RecordRow[], depth: number, puzzle: number, opts?: { arrived?: boolean }) {
     if (!this.scene) throw new Error('Hud.endOfDay before bind()');
-    sound.endOfDay();
+    const arrived = opts?.arrived ?? false;
+    if (!arrived) sound.endOfDay();
     // Clear transient info notices so they never overlap the End Card wordmark.
     if (this.els.notice && !this.els.notice.hidden && this.els.notice.classList.contains('info')) {
       this.els.notice.hidden = true;
@@ -1435,8 +1444,8 @@ ${REVEAL_HTML}`;
     this.layerStack.setFrames(label);
     const from = this.layerStack.blockRects();
     const depthFrom = this.layerStack.depthRect();
-    this.card.show(rows, depth, puzzle);
-    this.card.flyStackIn(from, reducedMotion(), depthFrom, label);
+    this.card.show(rows, depth, puzzle, { still: arrived });
+    this.card.flyStackIn(from, arrived || reducedMotion(), depthFrom, label);
     this.announceCardSettled();
   }
 

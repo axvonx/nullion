@@ -293,6 +293,24 @@ describe('HUD flow', () => {
     expect(h.scene.unstickCalls.at(-1)).toBe(false);
   });
 
+  it('reaching the end plays the end card in; a game that is already over when set (a reload) just renders it', () => {
+    const h = setup();
+    for (let r = 0; r < 7; r++) {
+      h.toAnswering();
+      h.submit(h.answerFor());
+      h.unwind();
+    }
+    const card = h.$('[data-el="result"]');
+    expect(card.hidden).toBe(false);
+    expect(card.classList.contains('settle-in')).toBe(true);
+    // The reload: the finished game is handed to the HUD again.
+    h.hud.setGame(h.game, '2026-11-26');
+    h.step();
+    expect(card.hidden).toBe(false);
+    expect(card.classList.contains('settle-in')).toBe(false);
+    expect(h.$('.eod-stack').classList.contains('is-flying')).toBe(false);
+  });
+
   it('a timeout on the last round leads to the end card, with a timeout row at #0', () => {
     const h = setup();
     for (let r = 0; r < 6; r++) {
