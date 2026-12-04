@@ -1326,7 +1326,7 @@ html.kb-open .still .console.low { animation: none; }
   animation: fade-in 200ms linear;
 }
 /* A hidden hide button keeps its room, so the reveal (and the vignette core sized to it) doesn't grow when it appears. */
-.rv-hide[hidden] { visibility: hidden; pointer-events: none; animation: none; }
+.rv-hide[hidden] { display: inline-flex; visibility: hidden; pointer-events: none; animation: none; }
 .rv-show[hidden] { display: none; }
 .reveal.stowed { pointer-events: none; }
 .reveal.stowed .rv-name, .reveal.stowed .rv-body {
@@ -1367,13 +1367,22 @@ html.kb-open .still .console.low { animation: none; }
 .glyphs { display: flex; flex-wrap: wrap; gap: 2px; }
 
 /*
- * Bit Flip holds the whole screen inverted while its reveal is up. The reveal's text inverts
- * themselves back and carry their own dark backing, so they read as normal over the inverted world.
+ * Bit Flip holds the whole screen inverted while its reveal is up. The reveal's text inverts itself back, over one
+ * dark backing from the name's top to the hide button (--content-*, set by reveal.ts) so it reads as normal over the
+ * inverted world; the cursor's cut-out (the reveal's mask) shows the flipped cursor through it.
  */
-#app.flip .rv-name, #app.flip .rv-body {
+#app.flip .rv-name, #app.flip .rv-body { filter: invert(1); }
+#app.flip .reveal::before {
+  content: '';
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  max-width: 660px;
+  margin: 0 auto;
+  top: calc(var(--content-top) - 8px);
+  height: calc(var(--content-h) + 16px);
   filter: invert(1);
   background: rgba(0, 0, 0, 0.88);
-  padding: 6px 10px 8px;
   box-shadow: 0 0 0 2px #000;
 }
 

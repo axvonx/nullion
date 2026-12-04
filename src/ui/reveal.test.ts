@@ -77,6 +77,17 @@ describe('Reveal', () => {
     expect([st.getPropertyValue('--mark-w'), st.getPropertyValue('--mark-h')]).toEqual(['44px', '70px']);
   });
 
+  it('a hidden hide button keeps its room (the vignette core is sized to the reveal with it), beating .ui-key[hidden]', async () => {
+    const { readFileSync } = await import('node:fs');
+    const css = readFileSync('src/style.css', 'utf8');
+    const rule = /\.rv-hide\[hidden\]\s*\{([^}]*)\}/.exec(css);
+    expect(rule, '.rv-hide[hidden] rule').not.toBeNull();
+    expect(rule![1]).toMatch(/display:\s*inline-flex/);
+    expect(rule![1]).toMatch(/visibility:\s*hidden/);
+    // Same specificity as .ui-key[hidden] { display: none }, so it must come later in the file.
+    expect(css.indexOf('.rv-hide[hidden]')).toBeGreaterThan(css.indexOf('.ui-key[hidden]'));
+  });
+
   it('lights one pip, in the odd colour, for Works on my machine, and rotates its quips', () => {
     const t = setup();
     t.reveal.showTier('womm', 'x', 1);

@@ -304,8 +304,12 @@ export class Reveal {
     this.root.classList.add('unwinding');
     if (this.host.canFocus?.() ?? true) this.nextBtn.focus({ preventScroll: true });
     this.showReachedLayers(kind);
-    // After the badges are in, so the dark core covers everything down to the hide button.
-    scene?.setVignette(true, { span: this.contentSpan() });
+    // After the badges are in, so the dark core covers everything down to the hide button. Bit Flip's inverted
+    // screen turns that core white, so the reveal carries the same span as its own backing (--content-*, CSS px).
+    const span = this.contentSpan();
+    this.el.style.setProperty('--content-top', `${Math.round(toCss(span.top))}px`);
+    this.el.style.setProperty('--content-h', `${Math.round(toCss(span.bottom - span.top))}px`);
+    scene?.setVignette(true, { span });
   }
 
   /**
