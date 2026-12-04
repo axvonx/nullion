@@ -1,0 +1,9 @@
+--- sonnet call, 2s, exit 0, prompt 2347 chars, stdout 338 chars
+{"1": {"verdict": "own", "about": "Boyer-Moore exact string matching algorithm"}, "2": {"verdict": "own", "about": "Knuth-Morris-Pratt string matching algorithm"}, "3": {"verdict": "namesake", "about": "UI quick search feature, not the algorithm"}, "4": {"verdict": "own", "about": "Aho-Corasick multi-pattern string matching algorithm"}}
+stderr: usage: 2323 in, 153 out
+--- sonnet call, 1s, exit 0, prompt 2020 chars, stdout 98 chars
+{"1": {"verdict": "namesake", "about": "UI quick search box with substring matching as you type"}}
+stderr: usage: 2121 in, 38 out
+--- sonnet call, 2s, exit 0, prompt 3093 chars, stdout 568 chars
+{"1": {"answer": "Boyer-Moore string-search algorithm", "about": "Boyer-Moore exact string matching algorithm", "verdict": "own"}, "2": {"answer": "Knuth-Morris-Pratt string-search algorithm", "about": "Knuth-Morris-Pratt string matching algorithm", "verdict": "own"}, "3": {"answer": "Quick Search (Sunday) string matching algorithm", "about": "UI quick search function in applications", "verdict": "namesake"}, "4": {"answer": "Aho-Corasick multi-pattern string matching algorithm", "about": "Aho-Corasick multi-pattern string matching algorithm", "verdict": "own"}}
+stderr: usage: 2599 in, 246 out

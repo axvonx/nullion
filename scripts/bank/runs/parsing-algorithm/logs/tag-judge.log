@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 2047 chars, stdout 226 chars
+{"1": {"verdict": "own", "about": "Recursive descent top-down parsers"}, "2": {"verdict": "own", "about": "Marpa parsing algorithm and its parser"}, "3": {"verdict": "own", "about": "Earley parser for context-free languages"}}
+stderr: usage: 2156 in, 98 out
+--- sonnet call, 2s, exit 0, prompt 2793 chars, stdout 405 chars
+{"1": {"answer": "Recursive descent parser (top-down parsing technique)", "about": "Recursive descent top-down parsers", "verdict": "own"}, "2": {"answer": "Marpa, Earley-based parsing algorithm", "about": "Marpa parsing algorithm and its parser", "verdict": "own"}, "3": {"answer": "Earley parser, chart parsing algorithm for CFGs", "about": "Earley parser for context-free languages", "verdict": "own"}}
+stderr: usage: 2432 in, 171 out

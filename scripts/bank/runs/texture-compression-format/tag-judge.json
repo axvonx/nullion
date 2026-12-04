@@ -1,0 +1,14 @@
+{
+ "DXT1\tdxt": {
+  "title": "dxt",
+  "verdict": "own",
+  "about": "DXT/S3TC block compression for textures, 4:1 ratio",
+  "answer": "DXT1 (BC1) block texture compression format"
+ },
+ "PVRTC\tpvrtc": {
+  "title": "pvrtc",
+  "verdict": "own",
+  "about": "PVRTC texture compression for PowerVR hardware",
+  "answer": "PVRTC PowerVR texture compression format"
+ }
+}

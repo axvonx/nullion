@@ -1,0 +1,50 @@
+{
+ "Windows Media Center\twindows-media-center": {
+  "title": "windows-media-center",
+  "verdict": "own",
+  "about": "Windows Media Center home theater program",
+  "answer": "Windows Media Center"
+ },
+ "Zune software\tzune": {
+  "title": "zune",
+  "verdict": "parent",
+  "about": "Microsoft Zune portable media player line",
+  "answer": "Zune software (Zune desktop player)"
+ },
+ "MythTV\tmythtv": {
+  "title": "mythtv",
+  "verdict": "own",
+  "about": "MythTV open-source DVR/media center",
+  "answer": "MythTV"
+ },
+ "GOM Player\tgom-player": {
+  "title": "gom-player",
+  "verdict": "own",
+  "about": "GOM Media Player for Windows",
+  "answer": "GOM Player"
+ },
+ "MediaMonkey\tmediamonkey": {
+  "title": "mediamonkey",
+  "verdict": "own",
+  "about": "MediaMonkey media library manager and player",
+  "answer": "MediaMonkey"
+ },
+ "Boxee\tboxee": {
+  "title": "boxee",
+  "verdict": "own",
+  "about": "Boxee HTPC media center program",
+  "answer": "Boxee"
+ },
+ "Groove Music\tgroove-music": {
+  "title": "groove-music",
+  "verdict": "own",
+  "about": "Groove Music (Xbox Music) Windows app",
+  "answer": "Groove Music"
+ },
+ "Groove Music\txbox-music": {
+  "title": "xbox-music",
+  "verdict": "own",
+  "about": "Xbox Music app in Windows 8",
+  "answer": "Groove Music"
+ }
+}

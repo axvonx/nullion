@@ -1,0 +1,86 @@
+{
+ "Hspec\thspec": {
+  "title": "hspec",
+  "verdict": "own",
+  "about": "Hspec, BDD testing framework for Haskell",
+  "answer": "Hspec Haskell testing framework"
+ },
+ "CppUTest\tcpputest": {
+  "title": "cpputest",
+  "verdict": "own",
+  "about": "CppUTest unit testing framework for C/C++",
+  "answer": "CppUTest C/C++ unit test framework"
+ },
+ "cmocka\tcmocka": {
+  "title": "cmocka",
+  "verdict": "own",
+  "about": "cmocka C unit testing framework",
+  "answer": "cmocka C unit testing framework"
+ },
+ "Boost.Test\tboost-test": {
+  "title": "boost-test",
+  "verdict": "own",
+  "about": "Boost Test Library for C++ unit testing",
+  "answer": "Boost.Test C++ testing library"
+ },
+ "HUnit\thunit": {
+  "title": "hunit",
+  "verdict": "own",
+  "about": "HUnit, Haskell unit testing framework",
+  "answer": "HUnit Haskell unit testing framework"
+ },
+ "ScalaTest\tscalatest": {
+  "title": "scalatest",
+  "verdict": "own",
+  "about": "ScalaTest, the Scala testing framework",
+  "answer": "ScalaTest Scala testing framework"
+ },
+ "ExUnit\tex-unit": {
+  "title": "ex-unit",
+  "verdict": "own",
+  "about": "ExUnit, Elixir's built-in unit testing library",
+  "answer": "ExUnit Elixir unit testing library"
+ },
+ "CUnit\tcunit": {
+  "title": "cunit",
+  "verdict": "own",
+  "about": "CUnit, unit testing framework for C",
+  "answer": "CUnit C unit testing framework"
+ },
+ "SpecFlow\tspecflow": {
+  "title": "specflow",
+  "verdict": "own",
+  "about": "SpecFlow, BDD tool for .NET",
+  "answer": "SpecFlow .NET BDD testing tool"
+ },
+ "Nightwatch.js\tnightwatch": {
+  "title": "nightwatch",
+  "verdict": "own",
+  "about": "Nightwatch e2e testing framework",
+  "answer": "Nightwatch.js E2E testing framework"
+ },
+ "Nightwatch.js\tnightwatch.js": {
+  "title": "nightwatch.js",
+  "verdict": "own",
+  "about": "Nightwatch.js Node.js end-to-end testing solution",
+  "answer": "Nightwatch.js E2E testing framework"
+ },
+ "Autotest\tautotest": {
+  "title": "autotest",
+  "verdict": "own",
+  "about": "Autotest, Ruby gem that reruns tests on changes",
+  "answer": "Autotest Ruby test-running gem"
+ },
+ "CxxTest\tcxxtest": {
+  "title": "cxxtest",
+  "verdict": "own",
+  "about": "CxxTest, C++ unit testing framework",
+  "answer": "CxxTest C++ unit testing framework"
+ },
+ "SmallCheck\tsmallcheck": {
+  "title": "smallcheck",
+  "verdict": "own",
+  "about": "SmallCheck, property testing library over small cases",
+  "answer": "SmallCheck Haskell property testing library"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "Fibonacci coding\tfibonacci": {
+  "title": "fibonacci",
+  "verdict": "parent",
+  "about": "Fibonacci number sequence",
+  "answer": "Fibonacci coding, universal integer code"
+ },
+ "Levenshtein coding\tlevenshtein-distance": {
+  "title": "levenshtein-distance",
+  "verdict": "namesake",
+  "about": "Levenshtein edit distance between sequences",
+  "answer": "Levenshtein coding, universal integer code"
+ },
+ "Re-Pair\trepair": {
+  "title": "repair",
+  "verdict": "namesake",
+  "about": "fixing broken things, repairs",
+  "answer": "Re-Pair, grammar-based compression algorithm"
+ },
+ "JBIG2\tjbig2": {
+  "title": "jbig2",
+  "verdict": "own",
+  "about": "JBIG2 bi-level image compression standard",
+  "answer": "JBIG2 bi-level image compression standard"
+ },
+ "Apple Lossless\talac": {
+  "title": "alac",
+  "verdict": "own",
+  "about": "Apple Lossless audio codec",
+  "answer": "Apple Lossless audio codec"
+ }
+}

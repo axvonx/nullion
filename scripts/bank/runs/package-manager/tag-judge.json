@@ -1,0 +1,80 @@
+{
+ "CocoaPods\tcocoapods": {
+  "title": "cocoapods",
+  "verdict": "own",
+  "about": "CocoaPods dependency manager for Cocoa projects",
+  "answer": "CocoaPods dependency manager"
+ },
+ "FreeBSD Ports\tfreebsd-ports": {
+  "title": "freebsd-ports",
+  "verdict": "own",
+  "about": "FreeBSD ports tree",
+  "answer": "FreeBSD Ports Collection"
+ },
+ "Zypper\tzypper": {
+  "title": "zypper",
+  "verdict": "own",
+  "about": "Zypper command-line package manager",
+  "answer": "Zypper package manager"
+ },
+ "MacPorts\tmacports": {
+  "title": "macports",
+  "verdict": "own",
+  "about": "MacPorts package manager for macOS",
+  "answer": "MacPorts package manager"
+ },
+ "SwiftPM\tswift-package-manager": {
+  "title": "swift-package-manager",
+  "verdict": "own",
+  "about": "Swift Package Manager",
+  "answer": "Swift Package Manager"
+ },
+ "SwiftPM\tswiftpm": {
+  "title": "swiftpm",
+  "verdict": "own",
+  "about": "Swift Package Manager",
+  "answer": "Swift Package Manager"
+ },
+ "Pub\tdart-pub": {
+  "title": "dart-pub",
+  "verdict": "own",
+  "about": "Dart's pub package manager",
+  "answer": "Pub, Dart's package manager"
+ },
+ "opam\topam": {
+  "title": "opam",
+  "verdict": "own",
+  "about": "opam OCaml package manager",
+  "answer": "opam, OCaml package manager"
+ },
+ "Quicklisp\tquicklisp": {
+  "title": "quicklisp",
+  "verdict": "own",
+  "about": "Quicklisp Common Lisp library manager",
+  "answer": "Quicklisp, Common Lisp library manager"
+ },
+ "OneGet\toneget": {
+  "title": "oneget",
+  "verdict": "own",
+  "about": "OneGet PowerShell package management module",
+  "answer": "OneGet, Windows package manager manager"
+ },
+ "OneGet\twindows-packagemanagement": {
+  "title": "windows-packagemanagement",
+  "verdict": "own",
+  "about": "Windows PackageManagement, formerly OneGet",
+  "answer": "OneGet, Windows package manager manager"
+ },
+ "pkgsrc\tpkgsrc": {
+  "title": "pkgsrc",
+  "verdict": "own",
+  "about": "NetBSD's pkgsrc package management framework",
+  "answer": "pkgsrc, NetBSD package framework"
+ },
+ "Julia Pkg\tjulia-pkg": {
+  "title": "julia-pkg",
+  "verdict": "own",
+  "about": "Julia language package manager",
+  "answer": "Julia's Pkg package manager"
+ }
+}

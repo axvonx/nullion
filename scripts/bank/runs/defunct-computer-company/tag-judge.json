@@ -1,0 +1,122 @@
+{
+ "Xilinx\txilinx": {
+  "title": "xilinx",
+  "verdict": "own",
+  "about": "Xilinx FPGAs and CPLDs",
+  "answer": "Xilinx, FPGA maker acquired by AMD"
+ },
+ "Adaptec\tadaptec": {
+  "title": "adaptec",
+  "verdict": "own",
+  "about": "Adaptec RAID/storage controllers",
+  "answer": "Adaptec, storage controller maker"
+ },
+ "Altera\tintel-fpga": {
+  "title": "intel-fpga",
+  "verdict": "own",
+  "about": "Intel/Altera FPGA development",
+  "answer": "Altera, FPGA maker acquired by Intel"
+ },
+ "Mellanox Technologies\tmellanox": {
+  "title": "mellanox",
+  "verdict": "own",
+  "about": "Mellanox networking products and company",
+  "answer": "Mellanox Technologies, networking hardware company"
+ },
+ "Zeos\tzeos": {
+  "title": "zeos",
+  "verdict": "namesake",
+  "about": "ZeosLib database access components",
+  "answer": "Zeos International, PC maker"
+ },
+ "Apollo Computer\tapollo": {
+  "title": "apollo",
+  "verdict": "namesake",
+  "about": "Apollo GraphQL client and cache",
+  "answer": "Apollo Computer, workstation maker"
+ },
+ "Atmel\tatmel": {
+  "title": "atmel",
+  "verdict": "own",
+  "about": "Atmel microcontrollers (AVR, SAM)",
+  "answer": "Atmel, microcontroller maker merged into Microchip"
+ },
+ "Computervision\tcomputer-vision": {
+  "title": "computer-vision",
+  "verdict": "namesake",
+  "about": "computer vision, software perceiving via cameras",
+  "answer": "Computervision, CAD hardware company"
+ },
+ "Datapoint\tdatapoint": {
+  "title": "datapoint",
+  "verdict": "namesake",
+  "about": "DataPoint class in charting data collection",
+  "answer": "Datapoint, computer maker"
+ },
+ "Netezza\tnetezza": {
+  "title": "netezza",
+  "verdict": "own",
+  "about": "Netezza data warehouse appliances",
+  "answer": "Netezza, data warehouse appliance company"
+ },
+ "VLSI Technology\tvlsi": {
+  "title": "vlsi",
+  "verdict": "namesake",
+  "about": "very-large-scale integration chip design process",
+  "answer": "VLSI Technology, semiconductor company"
+ },
+ "Drobo\tdrobo": {
+  "title": "drobo",
+  "verdict": "own",
+  "about": "Drobo external storage products",
+  "answer": "Drobo, storage products company"
+ },
+ "Leap Motion\tleap-motion": {
+  "title": "leap-motion",
+  "verdict": "own",
+  "about": "Leap Motion sensing technology",
+  "answer": "Leap Motion, motion sensing company"
+ },
+ "Microdata Corporation\tmicrodata": {
+  "title": "microdata",
+  "verdict": "namesake",
+  "about": "HTML5 Microdata structured data syntax",
+  "answer": "Microdata Corporation, computer maker"
+ },
+ "Slim Devices\tsqueezebox": {
+  "title": "squeezebox",
+  "verdict": "parent",
+  "about": "Squeezebox streaming hardware, made by Logitech",
+  "answer": "Slim Devices, Squeezebox maker"
+ },
+ "Datacube Inc.\tdata-cube": {
+  "title": "data-cube",
+  "verdict": "namesake",
+  "about": "data cubes, multidimensional data structures (OLAP)",
+  "answer": "Datacube Inc., image processing hardware maker"
+ },
+ "Eckert–Mauchly Computer Corporation\temcc": {
+  "title": "emcc",
+  "verdict": "namesake",
+  "about": "Emscripten compiler frontend emcc",
+  "answer": "Eckert–Mauchly Computer Corporation, UNIVAC maker"
+ },
+ "Movidius\tmovidius": {
+  "title": "movidius",
+  "verdict": "parent",
+  "about": "Movidius neural compute USB sticks",
+  "answer": "Movidius, vision processor company"
+ },
+ "Emulex\temulex": {
+  "title": "emulex",
+  "verdict": "own",
+  "about": "Emulex adapters (HBAs)",
+  "answer": "Emulex, network and storage adapter maker"
+ },
+ "QLogic\tqlogic": {
+  "title": "qlogic",
+  "verdict": "own",
+  "about": "QLogic adapters (HBAs, Fibre Channel)",
+  "answer": "QLogic, network and storage adapter maker"
+ }
+}

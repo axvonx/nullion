@@ -1,0 +1,9 @@
+--- sonnet call, 3s, exit 0, prompt 1328 chars, stdout 96 chars
+{"1": {"verdict": "parent", "about": "POSIX real-time library (librt), which uses this signal"}}
+stderr: usage: 1900 in, 216 out
+--- sonnet call, 3s, exit 0, prompt 1773 chars, stdout 91 chars
+{"1": {"verdict": "parent", "about": "POSIX real-time library librt (-lrt) on Unix/Linux"}}
+stderr: usage: 2060 in, 245 out
+--- sonnet call, 2s, exit 0, prompt 2074 chars, stdout 151 chars
+{"1": {"answer": "SIGLIBRT: Unix signal for the librt real-time library", "about": "librt, the POSIX real-time library on Linux", "verdict": "parent"}}
+stderr: usage: 2176 in, 67 out

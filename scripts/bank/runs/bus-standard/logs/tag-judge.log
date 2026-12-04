@@ -1,0 +1,37 @@
+--- sonnet call, 4s, exit 0, prompt 3951 chars, stdout 1010 chars
+{"1": {"verdict": "own", "about": "GPIB / IEEE-488 instrument control bus"},
+"2": {"verdict": "own", "about": "Advanced Host Controller Interface for SATA adapters"},
+"3": {"verdict": "own", "about": "VirtIO standardized virtual device API for VMs"},
+"4": {"verdict": "own", "about": "SMBus system management control bus"},
+"5": {"verdict": "own", "about": "Dallas 1-Wire single-wire device bus"},
+"6": {"verdict": "namesake", "about": "Microsoft Management Console, Windows admin interface"},
+"7": {"verdict": "namesake", "about": "Unix File System, most plausibly"},
+"8": {"verdict": "own", "about": "Universal Flash Storage format"},
+"9": {"verdict": "namesake", "about": "Android Debug Bridge tool"},
+"10": {"verdict": "namesake", "about": "NXP LPC ARM microcontroller line"},
+"11": {"verdict": "namesake", "about": "Dio Dart HTTP client"},
+"12": {"verdict": "own", "about": "Inter-IC Sound digital audio interface"},
+"13": {"verdict": "own", "about": "IBM Micro Channel Architecture bus, most plausibly"}}
+stderr: usage: 2922 in, 451 out
+--- sonnet call, 2s, exit 0, prompt 2737 chars, stdout 418 chars
+{"1": {"verdict": "namesake", "about": "Microsoft Management Console, Windows admin interface"},
+"2": {"verdict": "parent", "about": "Unix File System, a filesystem family"},
+"3": {"verdict": "namesake", "about": "Android Debug Bridge tool for Android devices"},
+"4": {"verdict": "namesake", "about": "NXP LPC ARM-based microcontroller line"},
+"5": {"verdict": "namesake", "about": "Dio HTTP client library for Dart"}}
+stderr: usage: 2437 in, 182 out
+--- sonnet call, 5s, exit 0, prompt 4697 chars, stdout 1519 chars
+B instrumentation bus (IEEE 488)","about":"GPIB / IEEE-488 instrument control bus","verdict":"own"},
+"2":{"answer":"AHCI SATA host controller interface","about":"AHCI, SATA host bus adapter standard","verdict":"own"},
+"3":{"answer":"Virtio virtual device API","about":"VirtIO standardized virtual device API for guests","verdict":"own"},
+"4":{"answer":"SMBus System Management Bus","about":"SMBus system management control bus","verdict":"own"},
+"5":{"answer":"1-Wire serial bus","about":"1-Wire bus (Dallas/Maxim devices)","verdict":"own"},
+"6":{"answer":"MultiMediaCard (MMC) interface","about":"Microsoft Management Console, Windows admin interface","verdict":"namesake"},
+"7":{"answer":"Universal Flash Storage (UFS)","about":"UFS: Unix File System or flash storage","verdict":"namesake"},
+"8":{"answer":"Universal Flash Storage (UFS)","about":"Universal Flash Storage format for electronics","verdict":"own"},
+"9":{"answer":"Apple Desktop Bus (ADB)","about":"Android Debug Bridge, Android SDK tool","verdict":"namesake"},
+"10":{"answer":"Low Pin Count bus (LPC)","about":"NXP LPC ARM microcontrollers","verdict":"namesake"},
+"11":{"answer":"DIO digital input/output interface","about":"Dio, Dart HTTP client","verdict":"namesake"},
+"12":{"answer":"I2S Inter-IC Sound bus","about":"I2S Inter-IC Sound on microcontrollers","verdict":"own"},
+"13":{"answer":"IBM Micro Channel Architecture bus","about":"MCA, most plausibly Micro Channel Architecture or Machine Check Architecture","verdict":"own"}}
+stderr: usage: 3198 in, 698 out

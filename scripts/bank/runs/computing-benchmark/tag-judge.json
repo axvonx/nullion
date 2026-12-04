@@ -1,0 +1,74 @@
+{
+ "3DMark\t3dmark": {
+  "title": "3dmark",
+  "verdict": "own",
+  "about": "3DMark GPU benchmark suite",
+  "answer": "3DMark graphics benchmark suite"
+ },
+ "Tsung\ttsung": {
+  "title": "tsung",
+  "verdict": "own",
+  "about": "Tsung distributed load testing tool",
+  "answer": "Tsung load testing tool"
+ },
+ "httperf\thttperf": {
+  "title": "httperf",
+  "verdict": "own",
+  "about": "httperf web server performance tool",
+  "answer": "httperf web server benchmarking tool"
+ },
+ "C-Ray\tcray": {
+  "title": "cray",
+  "verdict": "namesake",
+  "about": "Cray supercomputer manufacturer and its software",
+  "answer": "C-Ray ray-tracing CPU benchmark"
+ },
+ "HPC Challenge Benchmark\thpcc": {
+  "title": "hpcc",
+  "verdict": "namesake",
+  "about": "High Performance Computing Cluster (LexisNexis HPCC)",
+  "answer": "HPC Challenge supercomputer benchmark suite"
+ },
+ "SIPp\tsipp": {
+  "title": "sipp",
+  "verdict": "own",
+  "about": "SIPp SIP testing tool",
+  "answer": "SIPp SIP protocol load testing tool"
+ },
+ "BenchmarkDotNet\tbenchmarkdotnet": {
+  "title": "benchmarkdotnet",
+  "verdict": "own",
+  "about": "BenchmarkDotNet .NET performance measuring library",
+  "answer": "BenchmarkDotNet .NET benchmarking library"
+ },
+ "Gatling\tgatling": {
+  "title": "gatling",
+  "verdict": "own",
+  "about": "Gatling Scala load testing framework",
+  "answer": "Gatling load testing framework"
+ },
+ "pgbench\tpgbench": {
+  "title": "pgbench",
+  "verdict": "own",
+  "about": "pgbench PostgreSQL benchmarking tool",
+  "answer": "pgbench PostgreSQL benchmarking tool"
+ },
+ "HammerDB\thammerdb": {
+  "title": "hammerdb",
+  "verdict": "own",
+  "about": "HammerDB database load testing tool",
+  "answer": "HammerDB database benchmarking tool"
+ },
+ "DaCapo\tdacapo": {
+  "title": "dacapo",
+  "verdict": "own",
+  "about": "DaCapo Java benchmark suite",
+  "answer": "DaCapo Java benchmark suite"
+ },
+ "autobench\tautobench": {
+  "title": "autobench",
+  "verdict": "own",
+  "about": "autobench web server benchmarking tool",
+  "answer": "autobench httperf wrapper benchmarking tool"
+ }
+}

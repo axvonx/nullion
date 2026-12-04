@@ -1,0 +1,9 @@
+--- sonnet call, 1s, exit 0, prompt 1394 chars, stdout 100 chars
+{"1": {"verdict": "namesake", "about": "Linux/X11 desktop automation utility, unrelated to cipher"}}
+stderr: usage: 1922 in, 47 out
+--- sonnet call, 1s, exit 0, prompt 1839 chars, stdout 83 chars
+{"1": {"verdict": "namesake", "about": "AutoKey Linux desktop automation utility"}}
+stderr: usage: 2082 in, 39 out
+--- sonnet call, 2s, exit 0, prompt 2140 chars, stdout 154 chars
+{"1": {"answer": "Autokey cipher, a polyalphabetic substitution cipher", "about": "AutoKey, Linux/X11 desktop automation utility", "verdict": "namesake"}}
+stderr: usage: 2198 in, 72 out

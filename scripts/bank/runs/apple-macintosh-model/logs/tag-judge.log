@@ -1,0 +1,6 @@
+--- sonnet call, 1s, exit 0, prompt 1345 chars, stdout 79 chars
+{"1": {"verdict": "own", "about": "Apple Xserve rack-mounted server hardware"}}
+stderr: usage: 1901 in, 39 out
+--- sonnet call, 1s, exit 0, prompt 2091 chars, stdout 124 chars
+{"1": {"answer": "Xserve, Apple's rackmount server", "about": "Apple's Xserve rackmount server hardware", "verdict": "own"}}
+stderr: usage: 2177 in, 58 out

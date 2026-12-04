@@ -1,0 +1,422 @@
+{
+ "tk\ttk-toolkit": {
+  "title": "tk-toolkit",
+  "verdict": "namesake",
+  "about": "Tk scripted GUI toolkit",
+  "answer": ".tk domain (Tokelau)"
+ },
+ "ws\tws": {
+  "title": "ws",
+  "verdict": "namesake",
+  "about": "ws Node.js WebSocket library",
+  "answer": ".ws domain (Samoa)"
+ },
+ "blog\tblogging": {
+  "title": "blogging",
+  "verdict": "parent",
+  "about": "writing and publishing blogs",
+  "answer": ".blog domain"
+ },
+ "blog\tblogs": {
+  "title": "blogs",
+  "verdict": "parent",
+  "about": "blogs in general",
+  "answer": ".blog domain"
+ },
+ "eco\teco": {
+  "title": "eco",
+  "verdict": "namesake",
+  "about": "Embedded CoffeeScript templates",
+  "answer": ".eco domain"
+ },
+ "istanbul\tistanbul": {
+  "title": "istanbul",
+  "verdict": "namesake",
+  "about": "JavaScript code coverage tool",
+  "answer": ".istanbul domain"
+ },
+ "jobs\tjobs": {
+  "title": "jobs",
+  "verdict": "namesake",
+  "about": "background processes in shells",
+  "answer": ".jobs domain"
+ },
+ "ovh\tovh": {
+  "title": "ovh",
+  "verdict": "parent",
+  "about": "OVH hosting provider",
+  "answer": ".ovh domain"
+ },
+ "tel\ttel": {
+  "title": "tel",
+  "verdict": "namesake",
+  "about": "tel URI scheme for phone numbers",
+  "answer": ".tel domain"
+ },
+ "google\tgoogle": {
+  "title": "google",
+  "verdict": "parent",
+  "about": "Google company and its products",
+  "answer": ".google domain"
+ },
+ "int\tinteger": {
+  "title": "integer",
+  "verdict": "namesake",
+  "about": "integer data type",
+  "answer": ".int domain (international organizations)"
+ },
+ "mx\tmx": {
+  "title": "mx",
+  "verdict": "namesake",
+  "about": "unspecified, likely mx mail records or Flex",
+  "answer": ".mx domain (Mexico)"
+ },
+ "mx\tmx-record": {
+  "title": "mx-record",
+  "verdict": "namesake",
+  "about": "DNS MX mail exchange record",
+  "answer": ".mx domain (Mexico)"
+ },
+ "ag\tag": {
+  "title": "ag",
+  "verdict": "namesake",
+  "about": "The Silver Searcher search tool",
+  "answer": ".ag domain (Antigua and Barbuda)"
+ },
+ "az\tazure": {
+  "title": "azure",
+  "verdict": "namesake",
+  "about": "Microsoft Azure cloud platform",
+  "answer": ".az domain (Azerbaijan)"
+ },
+ "bq\tgoogle-bigquery": {
+  "title": "google-bigquery",
+  "verdict": "namesake",
+  "about": "Google BigQuery data warehouse",
+  "answer": ".bq domain (Bonaire, reserved)"
+ },
+ "cd\tcd": {
+  "title": "cd",
+  "verdict": "namesake",
+  "about": "cd change directory shell command",
+  "answer": ".cd domain (DR Congo)"
+ },
+ "cf\tcfml": {
+  "title": "cfml",
+  "verdict": "namesake",
+  "about": "CFML programming language",
+  "answer": ".cf domain (Central African Republic)"
+ },
+ "cg\tcg": {
+  "title": "cg",
+  "verdict": "namesake",
+  "about": "Cg shading language by Nvidia",
+  "answer": ".cg domain (Republic of Congo)"
+ },
+ "ci\tci": {
+  "title": "ci",
+  "verdict": "namesake",
+  "about": "unspecified, likely continuous integration",
+  "answer": ".ci domain (Côte d'Ivoire)"
+ },
+ "ci\tcontinuous-integration": {
+  "title": "continuous-integration",
+  "verdict": "namesake",
+  "about": "continuous integration practice",
+  "answer": ".ci domain (Côte d'Ivoire)"
+ },
+ "cl\tcl": {
+  "title": "cl",
+  "verdict": "namesake",
+  "about": "cl.exe Microsoft C++ compiler",
+  "answer": ".cl domain (Chile)"
+ },
+ "cv\tcomputer-vision": {
+  "title": "computer-vision",
+  "verdict": "namesake",
+  "about": "computer vision",
+  "answer": ".cv domain (Cape Verde)"
+ },
+ "dm\tdm": {
+  "title": "dm",
+  "verdict": "namesake",
+  "about": "unspecified, likely DM language or direct messages",
+  "answer": ".dm domain (Dominica)"
+ },
+ "gd\tgd": {
+  "title": "gd",
+  "verdict": "namesake",
+  "about": "GD image library",
+  "answer": ".gd domain (Grenada)"
+ },
+ "gf\tgf": {
+  "title": "gf",
+  "verdict": "namesake",
+  "about": "Grammatical Framework language",
+  "answer": ".gf domain (French Guiana)"
+ },
+ "gm\tgm": {
+  "title": "gm",
+  "verdict": "namesake",
+  "about": "gm Node.js image library",
+  "answer": ".gm domain (Gambia)"
+ },
+ "gn\tgn": {
+  "title": "gn",
+  "verdict": "namesake",
+  "about": "Google's GN build system",
+  "answer": ".gn domain (Guinea)"
+ },
+ "gs\tgoogle-sheets": {
+  "title": "google-sheets",
+  "verdict": "namesake",
+  "about": "Google Sheets programming",
+  "answer": ".gs domain (South Georgia)"
+ },
+ "gt\tgt": {
+  "title": "gt",
+  "verdict": "namesake",
+  "about": "gt R table package",
+  "answer": ".gt domain (Guatemala)"
+ },
+ "il\tcil": {
+  "title": "cil",
+  "verdict": "namesake",
+  "about": "Common Intermediate Language (.NET)",
+  "answer": ".il domain (Israel)"
+ },
+ "ls\tls": {
+  "title": "ls",
+  "verdict": "namesake",
+  "about": "ls directory listing command",
+  "answer": ".ls domain (Lesotho)"
+ },
+ "mc\tmc": {
+  "title": "mc",
+  "verdict": "namesake",
+  "about": "GNU Midnight Commander file manager",
+  "answer": ".mc domain (Monaco)"
+ },
+ "mc\tmidnight-commander": {
+  "title": "midnight-commander",
+  "verdict": "namesake",
+  "about": "Midnight Commander file manager",
+  "answer": ".mc domain (Monaco)"
+ },
+ "md\tmd": {
+  "title": "md",
+  "verdict": "namesake",
+  "about": "Linux md software RAID driver",
+  "answer": ".md domain (Moldova)"
+ },
+ "ml\tml": {
+  "title": "ml",
+  "verdict": "namesake",
+  "about": "ML family of functional languages",
+  "answer": ".ml domain (Mali)"
+ },
+ "mq\tmq": {
+  "title": "mq",
+  "verdict": "namesake",
+  "about": "message queuing and MQ products",
+  "answer": ".mq domain (Martinique)"
+ },
+ "mt\tmt": {
+  "title": "mt",
+  "verdict": "namesake",
+  "about": "mt.exe Windows manifest tool",
+  "answer": ".mt domain (Malta)"
+ },
+ "mv\tmv": {
+  "title": "mv",
+  "verdict": "namesake",
+  "about": "mv Unix move command",
+  "answer": ".mv domain (Maldives)"
+ },
+ "nc\tnc": {
+  "title": "nc",
+  "verdict": "namesake",
+  "about": "nc netcat network utility",
+  "answer": ".nc domain (New Caledonia)"
+ },
+ "nc\tnetcat": {
+  "title": "netcat",
+  "verdict": "namesake",
+  "about": "netcat network utility",
+  "answer": ".nc domain (New Caledonia)"
+ },
+ "ng\tangular-cli": {
+  "title": "angular-cli",
+  "verdict": "namesake",
+  "about": "Angular CLI ng command",
+  "answer": ".ng domain (Nigeria)"
+ },
+ "np\tnp": {
+  "title": "np",
+  "verdict": "namesake",
+  "about": "NP complexity class",
+  "answer": ".np domain (Nepal)"
+ },
+ "pe\tportable-executable": {
+  "title": "portable-executable",
+  "verdict": "namesake",
+  "about": "Windows Portable Executable file format",
+  "answer": ".pe domain (Peru)"
+ },
+ "pf\tpf": {
+  "title": "pf",
+  "verdict": "namesake",
+  "about": "OpenBSD pf packet filter firewall",
+  "answer": ".pf domain (French Polynesia)"
+ },
+ "pg\tpg": {
+  "title": "pg",
+  "verdict": "namesake",
+  "about": "pg Ruby PostgreSQL extension",
+  "answer": ".pg domain (Papua New Guinea)"
+ },
+ "ps\tpostscript": {
+  "title": "postscript",
+  "verdict": "namesake",
+  "about": "PostScript page description language",
+  "answer": ".ps domain (Palestine)"
+ },
+ "ps\tps": {
+  "title": "ps",
+  "verdict": "namesake",
+  "about": "ps process listing command",
+  "answer": ".ps domain (Palestine)"
+ },
+ "py\tpython": {
+  "title": "python",
+  "verdict": "namesake",
+  "about": "Python programming language",
+  "answer": ".py domain (Paraguay)"
+ },
+ "sd\tsd-card": {
+  "title": "sd-card",
+  "verdict": "namesake",
+  "about": "SD memory card storage",
+  "answer": ".sd domain (Sudan)"
+ },
+ "tc\ttc": {
+  "title": "tc",
+  "verdict": "namesake",
+  "about": "Linux tc traffic control tool",
+  "answer": "Turks and Caicos country-code domain .tc"
+ },
+ "td\thtml-table": {
+  "title": "html-table",
+  "verdict": "namesake",
+  "about": "HTML tables and td cell elements",
+  "answer": "Chad country-code domain .td"
+ },
+ "tm\ttm": {
+  "title": "tm",
+  "verdict": "namesake",
+  "about": "R tm text mining package",
+  "answer": "Turkmenistan country-code domain .tm"
+ },
+ "vc\tvisual-c++": {
+  "title": "visual-c++",
+  "verdict": "namesake",
+  "about": "Microsoft Visual C++ compiler",
+  "answer": "Saint Vincent country-code domain .vc"
+ },
+ "vi\tvi": {
+  "title": "vi",
+  "verdict": "namesake",
+  "about": "vi text editor family",
+  "answer": "US Virgin Islands country-code domain .vi"
+ },
+ "wf\tworkflow-foundation": {
+  "title": "workflow-foundation",
+  "verdict": "namesake",
+  "about": "Windows Workflow Foundation",
+  "answer": "Wallis and Futuna country-code domain .wf"
+ },
+ "cs\tcomputer-science": {
+  "title": "computer-science",
+  "verdict": "namesake",
+  "about": "Computer science theory",
+  "answer": "Former Czechoslovakia country-code domain .cs"
+ },
+ "ss\tss": {
+  "title": "ss",
+  "verdict": "namesake",
+  "about": "ss socket statistics Linux tool",
+  "answer": "South Sudan country-code domain .ss"
+ },
+ ".ninja\tninja": {
+  "title": "ninja",
+  "verdict": "namesake",
+  "about": "Ninja build system",
+  "answer": "The .ninja top-level domain"
+ },
+ ".mov\tmov": {
+  "title": "mov",
+  "verdict": "namesake",
+  "about": "Assembly mov instruction",
+  "answer": "The .mov top-level domain"
+ },
+ ".mov\tquicktime": {
+  "title": "quicktime",
+  "verdict": "namesake",
+  "about": "Apple QuickTime media framework",
+  "answer": "The .mov top-level domain"
+ },
+ "cm\tcm": {
+  "title": "cm",
+  "verdict": "namesake",
+  "about": "SML/NJ Compilation Manager",
+  "answer": "Cameroon country-code domain .cm"
+ },
+ "gr\tgr": {
+  "title": "gr",
+  "verdict": "namesake",
+  "about": "GR plotting and visualization framework",
+  "answer": "Greece country-code domain .gr"
+ },
+ "ir\tir": {
+  "title": "ir",
+  "verdict": "namesake",
+  "about": "Unclear short tag, likely infrared or information retrieval",
+  "answer": "Iran country-code domain .ir"
+ },
+ "rs\trs": {
+  "title": "rs",
+  "verdict": "namesake",
+  "about": "Android RenderScript computation API",
+  "answer": "Serbia country-code domain .rs"
+ },
+ "sc\tsc": {
+  "title": "sc",
+  "verdict": "namesake",
+  "about": "sc curses spreadsheet calculator",
+  "answer": "Seychelles country-code domain .sc"
+ },
+ "sn\tsn": {
+  "title": "sn",
+  "verdict": "namesake",
+  "about": "Strong Name tool sn.exe",
+  "answer": "Senegal country-code domain .sn"
+ },
+ "sx\tsx": {
+  "title": "sx",
+  "verdict": "namesake",
+  "about": "Unclear short abbreviation tag",
+  "answer": "Sint Maarten country-code domain .sx"
+ },
+ "yt\tyt": {
+  "title": "yt",
+  "verdict": "namesake",
+  "about": "Likely YouTube or yt tooling",
+  "answer": "Mayotte country-code domain .yt"
+ },
+ "amazon\tamazon": {
+  "title": "amazon",
+  "verdict": "parent",
+  "about": "Amazon, the company and its services",
+  "answer": "The .amazon top-level domain"
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "Opera Mobile\topera-mobile": {
+  "title": "opera-mobile",
+  "verdict": "own",
+  "about": "Opera Mobile web browser for smartphones",
+  "answer": "Opera Mobile browser"
+ },
+ "ELinks\telinks": {
+  "title": "elinks",
+  "verdict": "own",
+  "about": "ELinks text-based console web browser",
+  "answer": "ELinks text-mode web browser"
+ },
+ "SeaMonkey\tseamonkey": {
+  "title": "seamonkey",
+  "verdict": "own",
+  "about": "SeaMonkey all-in-one internet application suite",
+  "answer": "SeaMonkey internet suite/browser"
+ },
+ "Yandex Browser\tyandex": {
+  "title": "yandex",
+  "verdict": "parent",
+  "about": "Yandex, Russian internet company and search engine",
+  "answer": "Yandex Browser"
+ },
+ "Yandex Browser\tyandex-browser": {
+  "title": "yandex-browser",
+  "verdict": "own",
+  "about": "Yandex Browser, Chromium-based web browser",
+  "answer": "Yandex Browser"
+ },
+ "Internet Explorer Mobile\tie-mobile": {
+  "title": "ie-mobile",
+  "verdict": "own",
+  "about": "Internet Explorer Mobile browser on Windows Mobile/Phone",
+  "answer": "Internet Explorer Mobile"
+ },
+ "Kylo\tkylo": {
+  "title": "kylo",
+  "verdict": "namesake",
+  "about": "Kylo open-source data lake platform",
+  "answer": "Kylo web browser (Origyn)"
+ },
+ "Iceweasel\ticeweasel": {
+  "title": "iceweasel",
+  "verdict": "own",
+  "about": "Iceweasel, Debian's rebranded Firefox browser",
+  "answer": "Iceweasel"
+ },
+ "Dolphin\tdolphin-browser": {
+  "title": "dolphin-browser",
+  "verdict": "own",
+  "about": "Dolphin WebKit-based mobile web browser",
+  "answer": "Dolphin Browser"
+ },
+ "Conkeror\tconkeror": {
+  "title": "conkeror",
+  "verdict": "own",
+  "about": "Conkeror Emacs-style XULRunner web browser",
+  "answer": "Conkeror"
+ },
+ "Amazon Silk\tamazon-silk": {
+  "title": "amazon-silk",
+  "verdict": "own",
+  "about": "Amazon's Silk browser for Kindle Fire",
+  "answer": "Amazon Silk"
+ }
+}

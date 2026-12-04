@@ -1,0 +1,26 @@
+{
+ "separating axis theorem\tseparating-axis-theorem": {
+  "title": "separating-axis-theorem",
+  "verdict": "own",
+  "about": "Geometry theorem for detecting polygon intersection",
+  "answer": "Separating axis theorem"
+ },
+ "quadtree\tquadtree": {
+  "title": "quadtree",
+  "verdict": "own",
+  "about": "Recursive 2D space-partitioning tree data structure",
+  "answer": "Quadtree spatial partitioning structure"
+ },
+ "Cell list\tcelllist": {
+  "title": "celllist",
+  "verdict": "own",
+  "about": "Cell lists for neighbor search in particle simulations",
+  "answer": "Cell list (linked cell method) spatial neighbor search"
+ },
+ "interval tree\tinterval-tree": {
+  "title": "interval-tree",
+  "verdict": "own",
+  "about": "Tree structure for finding overlapping intervals",
+  "answer": "Interval tree overlap-query data structure"
+ }
+}

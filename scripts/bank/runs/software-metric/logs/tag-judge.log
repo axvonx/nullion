@@ -1,0 +1,6 @@
+--- sonnet call, 3s, exit 0, prompt 1349 chars, stdout 88 chars
+{"1": {"verdict": "own", "about": "Lack of cohesion of methods, an OO cohesion metric"}}
+stderr: usage: 1900 in, 215 out
+--- sonnet call, 3s, exit 0, prompt 2095 chars, stdout 148 chars
+{"1": {"answer": "LCOM, lack of cohesion of methods class metric", "about": "LCOM class cohesion metric in object-oriented code", "verdict": "own"}}
+stderr: usage: 2176 in, 258 out

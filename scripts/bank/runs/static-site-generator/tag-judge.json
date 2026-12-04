@@ -1,0 +1,176 @@
+{
+ "blogdown\tblogdown": {
+  "title": "blogdown",
+  "verdict": "own",
+  "about": "R package for building websites with R Markdown/Hugo",
+  "answer": "blogdown R package for Hugo sites"
+ },
+ "bookdown\tbookdown": {
+  "title": "bookdown",
+  "verdict": "namesake",
+  "about": "R package for writing books with R Markdown",
+  "answer": "bookdown R package for books"
+ },
+ "DocFX\tdocfx": {
+  "title": "docfx",
+  "verdict": "own",
+  "about": "DocFX documentation generation tool",
+  "answer": "DocFX documentation generator"
+ },
+ "DocPad\tdocpad": {
+  "title": "docpad",
+  "verdict": "own",
+  "about": "DocPad Node.js document management/static site tool",
+  "answer": "DocPad static site generator"
+ },
+ "Gridsome\tgridsome": {
+  "title": "gridsome",
+  "verdict": "own",
+  "about": "Gridsome Vue static site framework",
+  "answer": "Gridsome Vue static site generator"
+ },
+ "Jigsaw\tjava-platform-module-system": {
+  "title": "java-platform-module-system",
+  "verdict": "namesake",
+  "about": "Java platform module system (Project Jigsaw)",
+  "answer": "Jigsaw static site generator (PHP)"
+ },
+ "Octopress\toctopress": {
+  "title": "octopress",
+  "verdict": "own",
+  "about": "Octopress Jekyll blogging framework",
+  "answer": "Octopress Jekyll-based blogging framework"
+ },
+ "R Markdown\tr-markdown": {
+  "title": "r-markdown",
+  "verdict": "own",
+  "about": "R Markdown document format",
+  "answer": "R Markdown document format"
+ },
+ "SvelteKit\tsveltekit": {
+  "title": "sveltekit",
+  "verdict": "own",
+  "about": "SvelteKit full-stack web framework",
+  "answer": "SvelteKit framework"
+ },
+ "Lego\tlego-mindstorms": {
+  "title": "lego-mindstorms",
+  "verdict": "namesake",
+  "about": "LEGO Mindstorms programmable robotics",
+  "answer": "Lego static site generator"
+ },
+ "Tags\ttags": {
+  "title": "tags",
+  "verdict": "namesake",
+  "about": "generic tags/markers, HTML tags",
+  "answer": "Tags static site generator feature"
+ },
+ "Lektor\tlektor": {
+  "title": "lektor",
+  "verdict": "own",
+  "about": "Lektor Python static CMS",
+  "answer": "Lektor static site generator"
+ },
+ "Metalsmith\tmetalsmith": {
+  "title": "metalsmith",
+  "verdict": "own",
+  "about": "Metalsmith static site generator",
+  "answer": "Metalsmith static site generator"
+ },
+ "Nanoc\tnanoc": {
+  "title": "nanoc",
+  "verdict": "own",
+  "about": "Nanoc static site generator",
+  "answer": "Nanoc static site generator"
+ },
+ "Statamic\tstatamic": {
+  "title": "statamic",
+  "verdict": "own",
+  "about": "Statamic flat-file CMS",
+  "answer": "Statamic flat-file CMS"
+ },
+ "Analog\tanalog": {
+  "title": "analog",
+  "verdict": "namesake",
+  "about": "analog signals/electronics (generic)",
+  "answer": "Analog meta-framework for Angular"
+ },
+ "Analog\tanalogjs": {
+  "title": "analogjs",
+  "verdict": "own",
+  "about": "AnalogJS Angular meta-framework",
+  "answer": "Analog meta-framework for Angular"
+ },
+ "Blackhole\tblackhole": {
+  "title": "blackhole",
+  "verdict": "namesake",
+  "about": "MySQL BLACKHOLE storage engine",
+  "answer": "Blackhole static site generator"
+ },
+ "Docsify\tdocsify": {
+  "title": "docsify",
+  "verdict": "own",
+  "about": "Docsify documentation site generator",
+  "answer": "Docsify documentation site generator"
+ },
+ "Hakyll\thakyll": {
+  "title": "hakyll",
+  "verdict": "own",
+  "about": "Hakyll Haskell static site library",
+  "answer": "Hakyll Haskell static site generator"
+ },
+ "Jupyter Book\tjupyterbook": {
+  "title": "jupyterbook",
+  "verdict": "own",
+  "about": "Jupyter Book publishing tool",
+  "answer": "Jupyter Book"
+ },
+ "Antora\tantora": {
+  "title": "antora",
+  "verdict": "own",
+  "about": "Antora documentation site generator",
+  "answer": "Antora documentation site generator"
+ },
+ "Scully\tscully": {
+  "title": "scully",
+  "verdict": "own",
+  "about": "Scully Angular Jamstack toolchain",
+  "answer": "Scully Angular static site generator"
+ },
+ "Wintersmith\twintersmith": {
+  "title": "wintersmith",
+  "verdict": "own",
+  "about": "Wintersmith static site generator",
+  "answer": "Wintersmith static site generator"
+ },
+ "Cactus\tcactus": {
+  "title": "cactus",
+  "verdict": "namesake",
+  "about": "Jakarta Cactus Java unit testing framework",
+  "answer": "Cactus static site generator"
+ },
+ "JBake\tjbake": {
+  "title": "jbake",
+  "verdict": "own",
+  "about": "JBake Java static site generator",
+  "answer": "JBake static site generator"
+ },
+ "Routify\troutify": {
+  "title": "routify",
+  "verdict": "own",
+  "about": "Routify Svelte router",
+  "answer": "Routify Svelte router/static site tool"
+ },
+ "Hyde\thyde": {
+  "title": "hyde",
+  "verdict": "own",
+  "about": "Hyde Python static site generator",
+  "answer": "Hyde Python static site generator"
+ },
+ "Ikiwiki\tikiwiki": {
+  "title": "ikiwiki",
+  "verdict": "own",
+  "about": "Ikiwiki wiki compiler",
+  "answer": "Ikiwiki wiki compiler"
+ }
+}

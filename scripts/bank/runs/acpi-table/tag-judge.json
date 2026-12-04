@@ -1,0 +1,26 @@
+{
+ "DSDT\tdsdt": {
+  "title": "dsdt",
+  "verdict": "own",
+  "about": "ACPI DSDT table, firmware description of hardware",
+  "answer": "DSDT, ACPI Differentiated System Description Table"
+ },
+ "SSDT\tsql-server-data-tools": {
+  "title": "sql-server-data-tools",
+  "verdict": "namesake",
+  "about": "SQL Server Data Tools for database development",
+  "answer": "SSDT, ACPI Secondary System Description Table"
+ },
+ "BERT\tbert-language-model": {
+  "title": "bert-language-model",
+  "verdict": "namesake",
+  "about": "BERT transformer language model from Google",
+  "answer": "BERT, ACPI Boot Error Record Table"
+ },
+ "UEFI\tuefi": {
+  "title": "uefi",
+  "verdict": "own",
+  "about": "UEFI firmware interface specification",
+  "answer": "UEFI, firmware interface that defines ACPI tables? (UEFI specification)"
+ }
+}

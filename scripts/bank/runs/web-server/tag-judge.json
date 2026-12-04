@@ -1,0 +1,146 @@
+{
+ "Phusion Passenger\tpassenger": {
+  "title": "passenger",
+  "verdict": "own",
+  "about": "Passenger application server for Rack, Node.js, WSGI",
+  "answer": "Phusion Passenger application server"
+ },
+ "Phusion Passenger\tphusion-passenger": {
+  "title": "phusion-passenger",
+  "verdict": "own",
+  "about": "Phusion Passenger, formerly mod_rails/mod_rack, Rails app server",
+  "answer": "Phusion Passenger application server"
+ },
+ "OpenResty\topenresty": {
+  "title": "openresty",
+  "verdict": "own",
+  "about": "OpenResty, Nginx bundled with modules",
+  "answer": "OpenResty web platform bundling Nginx"
+ },
+ "Traefik\ttraefik": {
+  "title": "traefik",
+  "verdict": "own",
+  "about": "Traefik HTTP reverse proxy and load balancer",
+  "answer": "Traefik reverse proxy and load balancer"
+ },
+ "Zeus Web Server\tzeus": {
+  "title": "zeus",
+  "verdict": "namesake",
+  "about": "Zeus Ruby application preloader",
+  "answer": "Zeus Web Server by Zeus Technology"
+ },
+ "lighttpd\tlighttpd": {
+  "title": "lighttpd",
+  "verdict": "own",
+  "about": "lighttpd web server",
+  "answer": "lighttpd lightweight web server"
+ },
+ "lighttpd\tlighty": {
+  "title": "lighty",
+  "verdict": "own",
+  "about": "lighttpd web server, nickname Lighty",
+  "answer": "lighttpd lightweight web server"
+ },
+ "uWSGI\tuwsgi": {
+  "title": "uwsgi",
+  "verdict": "own",
+  "about": "uWSGI application container server",
+  "answer": "uWSGI application server"
+ },
+ "WEBrick\twebrick": {
+  "title": "webrick",
+  "verdict": "own",
+  "about": "WEBrick Ruby HTTP server",
+  "answer": "WEBrick Ruby HTTP server library"
+ },
+ "Hypercorn\thypercorn": {
+  "title": "hypercorn",
+  "verdict": "own",
+  "about": "Hypercorn ASGI web server",
+  "answer": "Hypercorn ASGI web server"
+ },
+ "OpenLiteSpeed\topenlitespeed": {
+  "title": "openlitespeed",
+  "verdict": "own",
+  "about": "OpenLiteSpeed web server",
+  "answer": "OpenLiteSpeed web server"
+ },
+ "NGINX Unit\tnginx-unit": {
+  "title": "nginx-unit",
+  "verdict": "own",
+  "about": "NGINX Unit dynamic application server",
+  "answer": "NGINX Unit application server"
+ },
+ "IBM HTTP Server\tibmhttpserver": {
+  "title": "ibmhttpserver",
+  "verdict": "own",
+  "about": "IBM HTTP Server, Apache-based web server",
+  "answer": "IBM HTTP Server, Apache-based"
+ },
+ "NanoHTTPD\tnanohttpd": {
+  "title": "nanohttpd",
+  "verdict": "own",
+  "about": "NanoHTTPD lightweight embeddable HTTP server",
+  "answer": "NanoHTTPD embeddable Java HTTP server"
+ },
+ "Daphne\tdaphne": {
+  "title": "daphne",
+  "verdict": "own",
+  "about": "Daphne ASGI HTTP/WebSocket server",
+  "answer": "Daphne ASGI server for Django"
+ },
+ "Jigsaw\tjava-platform-module-system": {
+  "title": "java-platform-module-system",
+  "verdict": "namesake",
+  "about": "Project Jigsaw, Java module system",
+  "answer": "Jigsaw, W3C's Java web server"
+ },
+ "HTTP.sys\thttp.sys": {
+  "title": "http.sys",
+  "verdict": "own",
+  "about": "HTTP.sys Windows HTTP protocol stack",
+  "answer": "HTTP.sys Windows kernel-mode HTTP driver"
+ },
+ "Cherokee\tcherokee": {
+  "title": "cherokee",
+  "verdict": "own",
+  "about": "Cherokee web server",
+  "answer": "Cherokee web server"
+ },
+ "O'Reilly WebSite\tweb": {
+  "title": "web",
+  "verdict": "namesake",
+  "about": "Generic web tag, discouraged",
+  "answer": "O'Reilly WebSite web server for Windows"
+ },
+ "O'Reilly WebSite\twebsite": {
+  "title": "website",
+  "verdict": "namesake",
+  "about": "Websites in general, collections of web pages",
+  "answer": "O'Reilly WebSite web server for Windows"
+ },
+ "Oracle HTTP Server\toracle-http-server": {
+  "title": "oracle-http-server",
+  "verdict": "own",
+  "about": "Oracle HTTP Server web server component",
+  "answer": "Oracle HTTP Server"
+ },
+ "Hiawatha\thiawatha": {
+  "title": "hiawatha",
+  "verdict": "own",
+  "about": "Hiawatha secure open source web server",
+  "answer": "Hiawatha web server"
+ },
+ "thttpd\tthttpd": {
+  "title": "thttpd",
+  "verdict": "own",
+  "about": "thttpd small, fast HTTP server",
+  "answer": "thttpd tiny HTTP server"
+ },
+ "Starman\tstarman": {
+  "title": "starman",
+  "verdict": "own",
+  "about": "Starman Perl PSGI web server",
+  "answer": "Starman Perl PSGI web server"
+ }
+}

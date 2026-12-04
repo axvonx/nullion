@@ -1,0 +1,104 @@
+{
+ "FreeMarker\tfreemarker": {
+  "title": "freemarker",
+  "verdict": "own",
+  "about": "Apache FreeMarker Java template engine",
+  "answer": "Apache FreeMarker template engine"
+ },
+ "Nunjucks\tnunjucks": {
+  "title": "nunjucks",
+  "verdict": "own",
+  "about": "Nunjucks JavaScript templating language",
+  "answer": "Nunjucks templating language for JavaScript"
+ },
+ "Template Toolkit\ttemplate-toolkit": {
+  "title": "template-toolkit",
+  "verdict": "own",
+  "about": "Template Toolkit Perl template processing system",
+  "answer": "Template Toolkit, Perl template system"
+ },
+ "marko\tmarko": {
+  "title": "marko",
+  "verdict": "own",
+  "about": "Marko HTML-based Node.js templating engine",
+  "answer": "Marko HTML-based templating engine"
+ },
+ "StringTemplate\tstringtemplate": {
+  "title": "stringtemplate",
+  "verdict": "own",
+  "about": "StringTemplate templating language",
+  "answer": "StringTemplate templating engine"
+ },
+ "Hogan\thogan.js": {
+  "title": "hogan.js",
+  "verdict": "own",
+  "about": "Hogan.js Mustache templating engine",
+  "answer": "Hogan.js Mustache template engine"
+ },
+ "Text::Template\ttexttemplate": {
+  "title": "texttemplate",
+  "verdict": "own",
+  "about": "Text::Template Perl library",
+  "answer": "Text::Template Perl template library"
+ },
+ "Genshi\tgenshi": {
+  "title": "genshi",
+  "verdict": "own",
+  "about": "Genshi Python HTML/XML processing library",
+  "answer": "Genshi Python templating library"
+ },
+ "Closure Templates\tgoogle-closure-templates": {
+  "title": "google-closure-templates",
+  "verdict": "own",
+  "about": "Closure Templates templating system",
+  "answer": "Google Closure Templates"
+ },
+ "Emblem.js\temblem.js": {
+  "title": "emblem.js",
+  "verdict": "own",
+  "about": "Emblem.js Handlebars-compiling templating language",
+  "answer": "Emblem.js templating language"
+ },
+ "Pystache\tpystache": {
+  "title": "pystache",
+  "verdict": "own",
+  "about": "Pystache Python Mustache implementation",
+  "answer": "Pystache Python Mustache implementation"
+ },
+ "Jinjava\tjinjava": {
+  "title": "jinjava",
+  "verdict": "own",
+  "about": "Jinjava Java template engine",
+  "answer": "Jinjava Java Jinja template engine"
+ },
+ "Latte\tlatte": {
+  "title": "latte",
+  "verdict": "own",
+  "about": "Latte PHP template engine",
+  "answer": "Latte PHP template engine"
+ },
+ "xtemplate\txtemplate": {
+  "title": "xtemplate",
+  "verdict": "own",
+  "about": "xtemplate JavaScript template engine",
+  "answer": "xtemplate template engine"
+ },
+ "Erubis\terubis": {
+  "title": "erubis",
+  "verdict": "own",
+  "about": "Erubis eRuby implementation",
+  "answer": "Erubis Embedded Ruby implementation"
+ },
+ "Selmer\tselmer": {
+  "title": "selmer",
+  "verdict": "own",
+  "about": "Selmer Clojure template system",
+  "answer": "Selmer Clojure template library"
+ },
+ "Embperl\tembperl": {
+  "title": "embperl",
+  "verdict": "own",
+  "about": "Embperl Perl website framework",
+  "answer": "Embperl Perl embedding template system"
+ }
+}

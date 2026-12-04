@@ -1,0 +1,14 @@
+{
+ "integer partition\tinteger-partition": {
+  "title": "integer-partition",
+  "verdict": "own",
+  "about": "writing a positive integer as a sum of positive integers",
+  "answer": "integer partition problem (partitioning n into sums)"
+ },
+ "Viterbi algorithm\tviterbi": {
+  "title": "viterbi",
+  "verdict": "own",
+  "about": "Viterbi algorithm, dynamic programming for hidden state paths",
+  "answer": "Viterbi algorithm for most likely hidden state sequence"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "Endpoints\tendpoint": {
+  "title": "endpoint",
+  "verdict": "namesake",
+  "about": "General endpoints in sending/receiving logic, e.g. web APIs",
+  "answer": "Kubernetes Endpoints resource (service backends)"
+ },
+ "LimitRange\tlimit": {
+  "title": "limit",
+  "verdict": "namesake",
+  "about": "Limits on data or resources, e.g. rate, CPU",
+  "answer": "Kubernetes LimitRange resource constraining resource usage"
+ },
+ "LimitRange\tlimits": {
+  "title": "limits",
+  "verdict": "namesake",
+  "about": "Limits of resources or quotas, generally",
+  "answer": "Kubernetes LimitRange resource constraining resource usage"
+ },
+ "IPAddress\tip-address": {
+  "title": "ip-address",
+  "verdict": "parent",
+  "about": "Numerical network device addresses under Internet Protocol",
+  "answer": "Kubernetes IPAddress resource (service IP allocation)"
+ },
+ "CSIDriver\tcsi-driver": {
+  "title": "csi-driver",
+  "verdict": "own",
+  "about": "Kubernetes CSI (Container Storage Interface) drivers",
+  "answer": "Kubernetes CSIDriver resource describing a CSI driver"
+ },
+ "CertificateSigningRequest\tcertificate-signing-request": {
+  "title": "certificate-signing-request",
+  "verdict": "parent",
+  "about": "Certificate signing requests (CSRs) for X.509 certificates",
+  "answer": "Kubernetes CertificateSigningRequest resource"
+ }
+}

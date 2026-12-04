@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1982 chars, stdout 308 chars
+{"1": {"verdict": "own", "about": "Edmonds-Karp maximum flow algorithm"}, "2": {"verdict": "own", "about": "push-relabel maximum flow algorithm"}, "3": {"verdict": "own", "about": "Karger's randomized minimum cut algorithm"}, "4": {"verdict": "own", "about": "D* incremental path planning search algorithm"}}
+stderr: usage: 2160 in, 140 out
+--- sonnet call, 2s, exit 0, prompt 2728 chars, stdout 502 chars
+{"1": {"answer": "Edmonds-Karp max-flow algorithm", "about": "Edmonds-Karp maximum flow algorithm", "verdict": "own"}, "2": {"answer": "Push-relabel maximum flow algorithm", "about": "Push-relabel maximum flow algorithm", "verdict": "own"}, "3": {"answer": "Karger's randomized minimum cut algorithm", "about": "Karger's minimum cut algorithm", "verdict": "own"}, "4": {"answer": "D* incremental path-planning search algorithm", "about": "D* robotics path-planning search algorithm", "verdict": "own"}}
+stderr: usage: 2436 in, 225 out

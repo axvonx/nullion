@@ -1,0 +1,6 @@
+--- sonnet call, 1s, exit 0, prompt 1575 chars, stdout 78 chars
+{"1": {"verdict": "own", "about": "PDP-11 16-bit minicomputer series by DEC"}}
+stderr: usage: 1998 in, 42 out
+--- sonnet call, 2s, exit 0, prompt 2321 chars, stdout 115 chars
+{"1": {"answer": "PDP-11 minicomputer by DEC", "about": "DEC PDP-11 16-bit minicomputer series", "verdict": "own"}}
+stderr: usage: 2274 in, 62 out

@@ -1,0 +1,6 @@
+--- sonnet call, 1s, exit 0, prompt 1549 chars, stdout 171 chars
+{"1": {"verdict": "own", "about": "Paxos family of distributed consensus protocols"}, "2": {"verdict": "own", "about": "Hashgraph distributed ledger consensus algorithm"}}
+stderr: usage: 1989 in, 75 out
+--- sonnet call, 2s, exit 0, prompt 2295 chars, stdout 257 chars
+{"1": {"answer": "Paxos consensus protocol", "about": "Paxos family of consensus protocols", "verdict": "own"}, "2": {"answer": "Hashgraph consensus algorithm (Swirlds/Hedera)", "about": "Hashgraph distributed ledger consensus algorithm", "verdict": "own"}}
+stderr: usage: 2265 in, 119 out

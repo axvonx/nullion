@@ -1,0 +1,20 @@
+{
+ "C\tcextension": {
+  "title": "cextension",
+  "verdict": "namesake",
+  "about": "C language extensions (compiler-specific C extensions)",
+  "answer": "RISC-V C compressed instruction extension"
+ },
+ "H\thypervisor": {
+  "title": "hypervisor",
+  "verdict": "parent",
+  "about": "Hypervisors/virtual machine monitors creating and running VMs",
+  "answer": "RISC-V H hypervisor extension"
+ },
+ "Zk\tzk": {
+  "title": "zk",
+  "verdict": "namesake",
+  "about": "ZK, open-source Ajax framework for Java web apps",
+  "answer": "Zk RISC-V scalar cryptography extension"
+ }
+}

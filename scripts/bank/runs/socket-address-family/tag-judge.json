@@ -1,0 +1,56 @@
+{
+ "AF_UNIX\tunix": {
+  "title": "unix",
+  "verdict": "parent",
+  "about": "Unix operating system programming APIs and behavior",
+  "answer": "AF_UNIX local socket address family"
+ },
+ "AF_INET\tinet": {
+  "title": "inet",
+  "verdict": "namesake",
+  "about": "INET Framework for OMNeT++ network simulation",
+  "answer": "AF_INET IPv4 socket address family"
+ },
+ "AF_INET\tinternet": {
+  "title": "internet",
+  "verdict": "parent",
+  "about": "The global Internet network",
+  "answer": "AF_INET IPv4 socket address family"
+ },
+ "AF_INET\tipv4": {
+  "title": "ipv4",
+  "verdict": "own",
+  "about": "IPv4 protocol",
+  "answer": "AF_INET IPv4 socket address family"
+ },
+ "AF_BLUETOOTH\tbluetooth": {
+  "title": "bluetooth",
+  "verdict": "parent",
+  "about": "Bluetooth wireless standard",
+  "answer": "AF_BLUETOOTH Bluetooth socket address family"
+ },
+ "AF_CAN\tsocketcan": {
+  "title": "socketcan",
+  "verdict": "own",
+  "about": "Linux SocketCAN CAN protocol implementation",
+  "answer": "AF_CAN CAN bus socket address family"
+ },
+ "AF_NETLINK\tnetlink": {
+  "title": "netlink",
+  "verdict": "own",
+  "about": "Linux Netlink IPC socket protocol",
+  "answer": "AF_NETLINK Linux kernel-userspace socket family"
+ },
+ "AF_NETBIOS\tnetbios": {
+  "title": "netbios",
+  "verdict": "own",
+  "about": "NetBIOS name resolution protocol",
+  "answer": "AF_NETBIOS NetBIOS socket address family"
+ },
+ "AF_NETGRAPH\tnetgraph": {
+  "title": "netgraph",
+  "verdict": "namesake",
+  "about": "Netgraph Python network visualization library",
+  "answer": "AF_NETGRAPH FreeBSD Netgraph socket address family"
+ }
+}

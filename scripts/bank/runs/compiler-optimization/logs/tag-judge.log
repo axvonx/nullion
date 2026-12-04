@@ -1,0 +1,9 @@
+--- sonnet call, 2s, exit 0, prompt 1883 chars, stdout 277 chars
+{"1": {"verdict": "own", "about": "Determining whether pointers escape procedure or thread scope"}, "2": {"verdict": "own", "about": "Omitting object copies as allowed by C++ standard"}, "3": {"verdict": "parent", "about": "Optimizing virtual calls to known subclass targets"}}
+stderr: usage: 2079 in, 113 out
+--- sonnet call, 1s, exit 0, prompt 1941 chars, stdout 101 chars
+{"1": {"verdict": "parent", "about": "optimizing virtual calls when the concrete subclass is known"}}
+stderr: usage: 2101 in, 42 out
+--- sonnet call, 2s, exit 0, prompt 2629 chars, stdout 343 chars
+{"1": {"answer": "Escape analysis", "about": "Escape analysis of pointer lifetimes in compilers", "verdict": "own"}, "2": {"answer": "Copy elision", "about": "C++ copy elision omitting copies", "verdict": "own"}, "3": {"answer": "Whole-program devirtualization", "about": "Devirtualization optimization of virtual calls", "verdict": "parent"}}
+stderr: usage: 2355 in, 146 out

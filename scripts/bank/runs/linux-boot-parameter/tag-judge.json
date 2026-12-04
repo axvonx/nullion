@@ -1,0 +1,44 @@
+{
+ "ftrace\tftrace": {
+  "title": "ftrace",
+  "verdict": "parent",
+  "about": "Linux kernel built-in tracing utility ftrace",
+  "answer": "ftrace kernel boot parameter"
+ },
+ "lockdown\tlockdown": {
+  "title": "lockdown",
+  "verdict": "parent",
+  "about": "generic lockdown: security, device or kernel lockdown",
+  "answer": "lockdown kernel boot parameter (security lockdown mode)"
+ },
+ "apparmor\tapp-armor": {
+  "title": "app-armor",
+  "verdict": "parent",
+  "about": "AppArmor Linux Security Module",
+  "answer": "apparmor boot parameter (enable AppArmor LSM)"
+ },
+ "apparmor\tapparmor": {
+  "title": "apparmor",
+  "verdict": "parent",
+  "about": "AppArmor Linux Security Module",
+  "answer": "apparmor boot parameter (enable AppArmor LSM)"
+ },
+ "vmalloc\tvmalloc": {
+  "title": "vmalloc",
+  "verdict": "parent",
+  "about": "Linux kernel vmalloc memory allocation function",
+  "answer": "vmalloc kernel boot parameter (vmalloc area size)"
+ },
+ "memmap\tmemmap": {
+  "title": "memmap",
+  "verdict": "parent",
+  "about": "memory mapping, memmap in various contexts",
+  "answer": "memmap kernel boot parameter (memory map)"
+ },
+ "mce\tmachine-check-exception": {
+  "title": "machine-check-exception",
+  "verdict": "parent",
+  "about": "CPU machine check exception hardware errors",
+  "answer": "mce boot parameter (machine check handling)"
+ }
+}

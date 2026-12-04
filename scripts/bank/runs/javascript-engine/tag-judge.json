@@ -1,0 +1,50 @@
+{
+ "JScript\tjscript": {
+  "title": "jscript",
+  "verdict": "own",
+  "about": "JScript, Microsoft's ECMAScript-based scripting language",
+  "answer": "JScript, Microsoft's JavaScript engine"
+ },
+ "JScript\tjscript.net": {
+  "title": "jscript.net",
+  "verdict": "parent",
+  "about": "JScript.NET, Microsoft's .NET programming language",
+  "answer": "JScript, Microsoft's JavaScript engine"
+ },
+ "JScript\twsh": {
+  "title": "wsh",
+  "verdict": "parent",
+  "about": "Windows Script Host, Windows scripting host",
+  "answer": "JScript, Microsoft's JavaScript engine"
+ },
+ "QtScript\tqtscript": {
+  "title": "qtscript",
+  "verdict": "own",
+  "about": "QtScript, Qt's ECMAScript-compatible JavaScript implementation",
+  "answer": "QtScript, Qt's JavaScript engine"
+ },
+ "GraalJS\tgraaljs": {
+  "title": "graaljs",
+  "verdict": "own",
+  "about": "JavaScript implementation running on GraalVM",
+  "answer": "GraalJS, JavaScript engine on GraalVM"
+ },
+ "Jint\tjint": {
+  "title": "jint",
+  "verdict": "own",
+  "about": "JavaScript interpreter for .NET",
+  "answer": "Jint, JavaScript interpreter for .NET"
+ },
+ "ExtendScript\textendscript": {
+  "title": "extendscript",
+  "verdict": "own",
+  "about": "Adobe's ExtendScript scripting language for Photoshop etc.",
+  "answer": "ExtendScript, Adobe's ECMAScript 3-based scripting engine"
+ },
+ "Jurassic\tjurassic": {
+  "title": "jurassic",
+  "verdict": "own",
+  "about": "Jurassic, ECMAScript implementation for .NET",
+  "answer": "Jurassic, JavaScript implementation for .NET"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "Escape analysis\tescape-analysis": {
+  "title": "escape-analysis",
+  "verdict": "own",
+  "about": "Escape analysis of pointer lifetimes in compilers",
+  "answer": "Escape analysis"
+ },
+ "copy elision\tcopy-elision": {
+  "title": "copy-elision",
+  "verdict": "own",
+  "about": "C++ copy elision omitting copies",
+  "answer": "Copy elision"
+ },
+ "whole-program devirtualization\tdevirtualization": {
+  "title": "devirtualization",
+  "verdict": "parent",
+  "about": "Devirtualization optimization of virtual calls",
+  "answer": "Whole-program devirtualization"
+ }
+}

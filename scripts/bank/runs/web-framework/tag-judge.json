@@ -1,0 +1,320 @@
+{
+ "CodeIgniter\tcodeigniter": {
+  "title": "codeigniter",
+  "verdict": "own",
+  "about": "CodeIgniter PHP application framework",
+  "answer": "CodeIgniter PHP web framework"
+ },
+ "CakePHP\tcakephp": {
+  "title": "cakephp",
+  "verdict": "own",
+  "about": "CakePHP PHP rapid development framework",
+  "answer": "CakePHP web framework"
+ },
+ "aiohttp\taiohttp": {
+  "title": "aiohttp",
+  "verdict": "own",
+  "about": "aiohttp asyncio client/server framework",
+  "answer": "aiohttp Python asyncio framework"
+ },
+ "Sanic\tsanic": {
+  "title": "sanic",
+  "verdict": "own",
+  "about": "Sanic Python web server and framework",
+  "answer": "Sanic Python web framework"
+ },
+ "TurboGears\tturbogears": {
+  "title": "turbogears",
+  "verdict": "own",
+  "about": "TurboGears Python MVC web framework",
+  "answer": "TurboGears Python web framework"
+ },
+ "web2py\tweb2py": {
+  "title": "web2py",
+  "verdict": "own",
+  "about": "web2py Python full-stack web framework",
+  "answer": "web2py Python web framework"
+ },
+ "Helidon\thelidon": {
+  "title": "helidon",
+  "verdict": "own",
+  "about": "Helidon Java microservice libraries",
+  "answer": "Helidon Java microservices framework"
+ },
+ "Eclipse Vert.x\tvert.x": {
+  "title": "vert.x",
+  "verdict": "own",
+  "about": "Vert.x event-driven JVM toolkit",
+  "answer": "Eclipse Vert.x toolkit"
+ },
+ "Dojo\tdojo": {
+  "title": "dojo",
+  "verdict": "own",
+  "about": "Dojo Toolkit JavaScript library",
+  "answer": "Dojo Toolkit JavaScript framework"
+ },
+ "Google Web Toolkit\tgwt": {
+  "title": "gwt",
+  "verdict": "own",
+  "about": "GWT, Google Web Toolkit",
+  "answer": "Google Web Toolkit"
+ },
+ "Knockout\tknockout.js": {
+  "title": "knockout.js",
+  "verdict": "own",
+  "about": "Knockout.js MVVM JavaScript library",
+  "answer": "Knockout.js JavaScript library"
+ },
+ "Dropwizard\tdropwizard": {
+  "title": "dropwizard",
+  "verdict": "own",
+  "about": "Dropwizard Java RESTful services framework",
+  "answer": "Dropwizard Java web framework"
+ },
+ "Micronaut\tmicronaut": {
+  "title": "micronaut",
+  "verdict": "own",
+  "about": "Micronaut JVM microservice framework",
+  "answer": "Micronaut JVM framework"
+ },
+ "Play Framework\tplayframework": {
+  "title": "playframework",
+  "verdict": "own",
+  "about": "Play Framework for Java and Scala",
+  "answer": "Play Framework"
+ },
+ "Quarkus\tquarkus": {
+  "title": "quarkus",
+  "verdict": "own",
+  "about": "Quarkus Kubernetes-oriented Java framework",
+  "answer": "Quarkus Java framework"
+ },
+ "Starlette\tstarlette": {
+  "title": "starlette",
+  "verdict": "own",
+  "about": "Starlette Python ASGI framework",
+  "answer": "Starlette Python ASGI framework"
+ },
+ "Echo\tgo-echo": {
+  "title": "go-echo",
+  "verdict": "own",
+  "about": "Echo Go web framework",
+  "answer": "Echo Go web framework"
+ },
+ "Fiber\tgo-fiber": {
+  "title": "go-fiber",
+  "verdict": "own",
+  "about": "Fiber Go web framework",
+  "answer": "Fiber Go web framework"
+ },
+ "Hapi\thapi": {
+  "title": "hapi",
+  "verdict": "namesake",
+  "about": "HAPI, HL7 parser for Java",
+  "answer": "Hapi.js Node.js web framework"
+ },
+ "Hapi\thapi.js": {
+  "title": "hapi.js",
+  "verdict": "own",
+  "about": "Hapi Node.js web framework",
+  "answer": "Hapi.js Node.js web framework"
+ },
+ "Fastify\tfastify": {
+  "title": "fastify",
+  "verdict": "own",
+  "about": "Fastify Node.js web framework",
+  "answer": "Fastify Node.js web framework"
+ },
+ "Remix\tremix.run": {
+  "title": "remix.run",
+  "verdict": "own",
+  "about": "Remix web framework",
+  "answer": "Remix web framework"
+ },
+ "Astro\tastro": {
+  "title": "astro",
+  "verdict": "own",
+  "about": "Astro, probably the web framework",
+  "answer": "Astro web framework"
+ },
+ "Astro\tastrojs": {
+  "title": "astrojs",
+  "verdict": "own",
+  "about": "Astro static/SSR website framework",
+  "answer": "Astro web framework"
+ },
+ "Sails\tsails.js": {
+  "title": "sails.js",
+  "verdict": "own",
+  "about": "Sails.js Node.js MVC framework",
+  "answer": "Sails.js Node.js web framework"
+ },
+ "AdonisJS\tadonis.js": {
+  "title": "adonis.js",
+  "verdict": "own",
+  "about": "Adonis full-stack Node.js MVC framework",
+  "answer": "AdonisJS Node.js web framework"
+ },
+ "Phoenix\tphoenix-framework": {
+  "title": "phoenix-framework",
+  "verdict": "own",
+  "about": "Phoenix Elixir web framework",
+  "answer": "Phoenix Elixir web framework"
+ },
+ "Ktor\tktor": {
+  "title": "ktor",
+  "verdict": "own",
+  "about": "Ktor Kotlin async application framework",
+  "answer": "Ktor Kotlin framework"
+ },
+ "Actix\tactix-web": {
+  "title": "actix-web",
+  "verdict": "own",
+  "about": "Actix-web Rust web framework",
+  "answer": "Actix Web Rust framework"
+ },
+ "Axum\trust-axum": {
+  "title": "rust-axum",
+  "verdict": "own",
+  "about": "axum Rust webserver library",
+  "answer": "Axum Rust web framework"
+ },
+ "Struts\tstruts": {
+  "title": "struts",
+  "verdict": "own",
+  "about": "Apache Struts Java web framework",
+  "answer": "Apache Struts web framework"
+ },
+ "Grails\tgrails": {
+  "title": "grails",
+  "verdict": "own",
+  "about": "Grails Groovy web application framework",
+  "answer": "Grails Groovy web framework"
+ },
+ "Emmett\temmet": {
+  "title": "emmet",
+  "verdict": "namesake",
+  "about": "Emmet text editor HTML abbreviation plugins",
+  "answer": "Emmett Python web framework"
+ },
+ "Ninja\tninja": {
+  "title": "ninja",
+  "verdict": "namesake",
+  "about": "Ninja build system",
+  "answer": "Ninja Java web framework"
+ },
+ "CanJS\tcanjs": {
+  "title": "canjs",
+  "verdict": "own",
+  "about": "CanJS MVC/MVVM JavaScript library",
+  "answer": "CanJS JavaScript framework"
+ },
+ "Ractive.js\tractivejs": {
+  "title": "ractivejs",
+  "verdict": "own",
+  "about": "Ractive.js reactive UI library",
+  "answer": "Ractive.js JavaScript UI library"
+ },
+ "Enyo\tenyo": {
+  "title": "enyo",
+  "verdict": "own",
+  "about": "Enyo JavaScript application framework",
+  "answer": "Enyo JavaScript framework"
+ },
+ "Riot.js\triot.js": {
+  "title": "riot.js",
+  "verdict": "own",
+  "about": "Riot.js client-side UI micro-library",
+  "answer": "Riot.js UI library"
+ },
+ "Javalin\tjavalin": {
+  "title": "javalin",
+  "verdict": "own",
+  "about": "Javalin Java and Kotlin web framework",
+  "answer": "Javalin Java/Kotlin web framework"
+ },
+ "Ratpack\tratpack": {
+  "title": "ratpack",
+  "verdict": "own",
+  "about": "Ratpack Java web application toolkit",
+  "answer": "Ratpack Java web toolkit"
+ },
+ "Proteus\tproteus": {
+  "title": "proteus",
+  "verdict": "namesake",
+  "about": "Proteus Android JSON layout inflater",
+  "answer": "Proteus Python web framework"
+ },
+ "Gemini\tgemini": {
+  "title": "gemini",
+  "verdict": "namesake",
+  "about": "Gemini bug-tracking software by Countersoft",
+  "answer": "Gemini Python web framework"
+ },
+ "Armeria\tarmeria": {
+  "title": "armeria",
+  "verdict": "own",
+  "about": "Armeria Java async HTTP/2 RPC/REST library",
+  "answer": "Armeria Java HTTP/2 framework"
+ },
+ "Light-4j\tlight-4j": {
+  "title": "light-4j",
+  "verdict": "own",
+  "about": "light-4j microservice framework",
+  "answer": "Light-4j Java microservice framework"
+ },
+ "Lit\tlit-element": {
+  "title": "lit-element",
+  "verdict": "own",
+  "about": "LitElement base class for custom elements",
+  "answer": "Lit web components library"
+ },
+ "CherryPy\tcherrypy": {
+  "title": "cherrypy",
+  "verdict": "own",
+  "about": "CherryPy Python HTTP framework",
+  "answer": "CherryPy Python web framework"
+ },
+ "Mojolicious\tmojolicious": {
+  "title": "mojolicious",
+  "verdict": "own",
+  "about": "Mojolicious Perl MVC web framework",
+  "answer": "Mojolicious Perl web framework"
+ },
+ "Yesod\tyesod": {
+  "title": "yesod",
+  "verdict": "own",
+  "about": "Yesod Haskell web framework",
+  "answer": "Yesod Haskell web framework"
+ },
+ "Kemal\tkemal": {
+  "title": "kemal",
+  "verdict": "own",
+  "about": "Kemal Crystal web framework",
+  "answer": "Kemal Crystal web framework"
+ },
+ "Knockback.js\tknockback.js": {
+  "title": "knockback.js",
+  "verdict": "own",
+  "about": "Knockback.js Knockout/Backbone integration",
+  "answer": "Knockback.js Knockout-Backbone integration library"
+ },
+ "Koa\tkoa.js": {
+  "title": "koa.js",
+  "verdict": "own",
+  "about": "Koa, the Node.js web framework",
+  "answer": "Koa web framework for Node.js"
+ },
+ "ActFramework\tactframework": {
+  "title": "actframework",
+  "verdict": "own",
+  "about": "ActFramework, Java full-stack MVC framework",
+  "answer": "ActFramework Java full-stack MVC web framework"
+ },
+ "Jooby\tjooby": {
+  "title": "jooby",
+  "verdict": "own",
+  "about": "Jooby, Java and Kotlin web API library",
+  "answer": "Jooby Java/Kotlin web framework"
+ }
+}

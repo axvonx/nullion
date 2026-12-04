@@ -1,0 +1,56 @@
+{
+ "Clickjacking\tclickjacking": {
+  "title": "clickjacking",
+  "verdict": "own",
+  "about": "Clickjacking: tricking users into clicking hidden elements",
+  "answer": "Clickjacking attack (UI redress)"
+ },
+ "Out-of-bounds write\tmemory-corruption": {
+  "title": "memory-corruption",
+  "verdict": "parent",
+  "about": "Unintended modification of memory locations by program errors",
+  "answer": "Out-of-bounds write memory error"
+ },
+ "Double-checked locking\tdouble-checked-locking": {
+  "title": "double-checked-locking",
+  "verdict": "own",
+  "about": "Double-checked locking pattern reducing lock overhead",
+  "answer": "Double-checked locking anti-pattern/bug"
+ },
+ "Mass assignment\tmass-assignment": {
+  "title": "mass-assignment",
+  "verdict": "own",
+  "about": "Web framework binding request parameters to model attributes",
+  "answer": "Mass assignment vulnerability"
+ },
+ "priority inversion\tpriority-inversion": {
+  "title": "priority-inversion",
+  "verdict": "own",
+  "about": "High-priority task blocked by low-priority task",
+  "answer": "Priority inversion"
+ },
+ "Command injection\tcommandinjection": {
+  "title": "commandinjection",
+  "verdict": "own",
+  "about": "Injecting OS commands via unsanitized input",
+  "answer": "Command injection vulnerability"
+ },
+ "NoSQL injection\tnosql-injection": {
+  "title": "nosql-injection",
+  "verdict": "own",
+  "about": "Injection attacks against NoSQL databases",
+  "answer": "NoSQL injection vulnerability"
+ },
+ "Log forging\tlog-forging": {
+  "title": "log-forging",
+  "verdict": "own",
+  "about": "Forging log entries via unsanitized input",
+  "answer": "Log forging (log injection)"
+ },
+ "false sharing\tfalse-sharing": {
+  "title": "false-sharing",
+  "verdict": "own",
+  "about": "Threads contending over shared cache lines",
+  "answer": "False sharing"
+ }
+}

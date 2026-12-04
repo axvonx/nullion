@@ -1,0 +1,134 @@
+{
+ "EXP\texp": {
+  "title": "exp",
+  "verdict": "namesake",
+  "about": "exponential function exp(x)",
+  "answer": "EXP (EXPTIME), deterministic exponential-time complexity class"
+ },
+ "AP\taccess-point": {
+  "title": "access-point",
+  "verdict": "namesake",
+  "about": "wireless network access points",
+  "answer": "AP, alternating polynomial time complexity class"
+ },
+ "IP\tip": {
+  "title": "ip",
+  "verdict": "namesake",
+  "about": "Internet Protocol",
+  "answer": "IP, interactive proof complexity class"
+ },
+ "NC\tnc": {
+  "title": "nc",
+  "verdict": "namesake",
+  "about": "netcat network utility",
+  "answer": "NC, Nick's class, parallel complexity class"
+ },
+ "NC\tnetcat": {
+  "title": "netcat",
+  "verdict": "namesake",
+  "about": "netcat network utility",
+  "answer": "NC, Nick's class, parallel complexity class"
+ },
+ "SPP\tspp": {
+  "title": "spp",
+  "verdict": "namesake",
+  "about": "Bluetooth Serial Port Profile",
+  "answer": "SPP, stoic PP complexity class"
+ },
+ "IPP\tintel-ipp": {
+  "title": "intel-ipp",
+  "verdict": "namesake",
+  "about": "Intel Integrated Performance Primitives library",
+  "answer": "IPP, unbounded interactive proof complexity class"
+ },
+ "IPP\tipp": {
+  "title": "ipp",
+  "verdict": "namesake",
+  "about": "Internet Printing Protocol",
+  "answer": "IPP, unbounded interactive proof complexity class"
+ },
+ "P^PP\tpoint-to-point-protocol": {
+  "title": "point-to-point-protocol",
+  "verdict": "namesake",
+  "about": "Point-to-Point Protocol",
+  "answer": "P^PP, P with PP oracle complexity class"
+ },
+ "P^PP\tppp": {
+  "title": "ppp",
+  "verdict": "namesake",
+  "about": "Point-to-Point Protocol",
+  "answer": "P^PP, P with PP oracle complexity class"
+ },
+ "PP\tperl-packager": {
+  "title": "perl-packager",
+  "verdict": "namesake",
+  "about": "PAR Packager for Perl executables",
+  "answer": "PP, probabilistic polynomial time complexity class"
+ },
+ "BPL\tbpl": {
+  "title": "bpl",
+  "verdict": "namesake",
+  "about": "Borland Package Library DLLs",
+  "answer": "BPL, bounded-error probabilistic logspace complexity class"
+ },
+ "DSPACE\tdspace": {
+  "title": "dspace",
+  "verdict": "namesake",
+  "about": "DSpace digital repository software",
+  "answer": "DSPACE, deterministic space complexity classes"
+ },
+ "TC\ttc": {
+  "title": "tc",
+  "verdict": "namesake",
+  "about": "Linux tc traffic control tool",
+  "answer": "TC, threshold circuit complexity class"
+ },
+ "CC\tcc": {
+  "title": "cc",
+  "verdict": "namesake",
+  "about": "cc C compiler command",
+  "answer": "CC, comparator circuit complexity class"
+ },
+ "ATIME\tatime": {
+  "title": "atime",
+  "verdict": "namesake",
+  "about": "file access time (atime) in Unix",
+  "answer": "ATIME, alternating time complexity class"
+ },
+ "C=L\tcl": {
+  "title": "cl",
+  "verdict": "namesake",
+  "about": "Microsoft cl.exe C/C++ compiler",
+  "answer": "C=L, exact counting logspace complexity class"
+ },
+ "C=P\tcp": {
+  "title": "cp",
+  "verdict": "namesake",
+  "about": "Unix cp file copy command",
+  "answer": "C=P, exact counting complexity class"
+ },
+ "BPP\tbpp": {
+  "title": "bpp",
+  "verdict": "own",
+  "about": "BPP, probably the complexity class",
+  "answer": "BPP, bounded-error probabilistic polynomial time"
+ },
+ "CH\tch": {
+  "title": "ch",
+  "verdict": "namesake",
+  "about": "Ch C/C++ interpreter",
+  "answer": "CH, counting hierarchy complexity class"
+ },
+ "NL\tnl": {
+  "title": "nl",
+  "verdict": "namesake",
+  "about": "nl line-numbering Unix tool",
+  "answer": "NL, nondeterministic logarithmic space complexity class"
+ },
+ "SC\tsc": {
+  "title": "sc",
+  "verdict": "namesake",
+  "about": "sc curses spreadsheet calculator",
+  "answer": "SC, Steve's class, polynomial time and polylog space"
+ }
+}

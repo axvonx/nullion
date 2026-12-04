@@ -1,0 +1,20 @@
+{
+ "Kademlia\tkademlia": {
+  "title": "kademlia",
+  "verdict": "own",
+  "about": "Kademlia DHT for p2p networks",
+  "answer": "Kademlia distributed hash table"
+ },
+ "Voldemort\tvoldemort": {
+  "title": "voldemort",
+  "verdict": "own",
+  "about": "Voldemort distributed key-value store by LinkedIn",
+  "answer": "Project Voldemort distributed key-value store"
+ },
+ "Maglev hashing\tmaglev": {
+  "title": "maglev",
+  "verdict": "namesake",
+  "about": "MagLev Ruby implementation on GemStone/S",
+  "answer": "Maglev consistent hashing algorithm by Google"
+ }
+}

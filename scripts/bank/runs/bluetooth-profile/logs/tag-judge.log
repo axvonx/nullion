@@ -1,0 +1,23 @@
+--- sonnet call, 3s, exit 0, prompt 3201 chars, stdout 681 chars
+{"1": {"verdict": "parent", "about": "transmitting files over a network, generally"},
+"2": {"verdict": "parent", "about": "File Transfer Protocol, the underlying protocol"},
+"3": {"verdict": "namesake", "about": "Hortonworks Data Platform Hadoop distribution"},
+"4": {"verdict": "namesake", "about": "R library for thematic maps"},
+"5": {"verdict": "namesake", "about": "Community Technology Preview software pre-release builds"},
+"6": {"verdict": "parent", "about": "fax transmission, the technology the profile serves"},
+"7": {"verdict": "namesake", "about": "SharePoint Solution Package files"},
+"8": {"verdict": "namesake", "about": "no description; unrelated meaning of bpp"}}
+stderr: usage: 2611 in, 277 out
+--- sonnet call, 3s, exit 0, prompt 3646 chars, stdout 722 chars
+{"1": {"verdict": "parent", "about": "transmitting files over a network generally"}, "2": {"verdict": "parent", "about": "File Transfer Protocol, the TCP-based file transfer protocol"}, "3": {"verdict": "namesake", "about": "Hortonworks Data Platform Hadoop distribution"}, "4": {"verdict": "namesake", "about": "R library for drawing thematic maps"}, "5": {"verdict": "namesake", "about": "Community technology preview pre-beta software releases"}, "6": {"verdict": "parent", "about": "fax transmission of scanned documents over telephone"}, "7": {"verdict": "namesake", "about": "SharePoint Solution Package deployment files"}, "8": {"verdict": "namesake", "about": "undescribed tag, likely unrelated BPP abbreviation"}}
+stderr: usage: 2771 in, 295 out
+--- sonnet call, 4s, exit 0, prompt 3947 chars, stdout 1080 chars
+{"1": {"answer": "Bluetooth File Transfer Profile (FTP)", "about": "Transferring files over a network generally", "verdict": "parent"},
+"2": {"answer": "Bluetooth File Transfer Profile (FTP)", "about": "File Transfer Protocol for network file operations", "verdict": "namesake"},
+"3": {"answer": "Bluetooth Health Device Profile", "about": "Hortonworks Data Platform Hadoop distribution", "verdict": "namesake"},
+"4": {"answer": "Bluetooth Telephony and Media Audio Profile", "about": "tmap R library for thematic maps", "verdict": "namesake"},
+"5": {"answer": "Bluetooth Cordless Telephony Profile", "about": "Community Technology Preview software pre-releases", "verdict": "namesake"},
+"6": {"answer": "Bluetooth Fax Profile", "about": "Fax transmission of scanned documents by telephone", "verdict": "parent"},
+"7": {"answer": "Bluetooth Wireless Sensor Profile (WSP)", "about": "SharePoint Solution Package (.wsp) files", "verdict": "namesake"},
+"8": {"answer": "Bluetooth Basic Printing Profile", "about": "Unclear; likely unrelated abbreviation BPP", "verdict": "namesake"}}
+stderr: usage: 2887 in, 473 out

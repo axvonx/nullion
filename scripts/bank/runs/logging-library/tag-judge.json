@@ -1,0 +1,62 @@
+{
+ "log4cplus\tlog4cplus": {
+  "title": "log4cplus",
+  "verdict": "own",
+  "about": "log4cplus C++ logging library",
+  "answer": "log4cplus C++ logging library"
+ },
+ "Log::Log4perl\tlog4perl": {
+  "title": "log4perl",
+  "verdict": "own",
+  "about": "Log::Log4perl Perl logging module",
+  "answer": "Log::Log4perl Perl logging module"
+ },
+ "structlog\tstructlog": {
+  "title": "structlog",
+  "verdict": "own",
+  "about": "structlog Python structured logging package",
+  "answer": "structlog Python structured logging package"
+ },
+ "tinylog\ttinylog": {
+  "title": "tinylog",
+  "verdict": "own",
+  "about": "tinylog Java logging framework",
+  "answer": "tinylog Java logging framework"
+ },
+ "Boost.Log\tboost-log": {
+  "title": "boost-log",
+  "verdict": "own",
+  "about": "Boost.Log C++ logging library",
+  "answer": "Boost.Log C++ logging library"
+ },
+ "log4cxx\tlog4cxx": {
+  "title": "log4cxx",
+  "verdict": "own",
+  "about": "Apache log4cxx C++ logging framework",
+  "answer": "Apache log4cxx C++ logging framework"
+ },
+ "log4cpp\tlog4cpp": {
+  "title": "log4cpp",
+  "verdict": "own",
+  "about": "log4cpp C++ logging library",
+  "answer": "log4cpp C++ logging library"
+ },
+ "Log4r\tlog4r": {
+  "title": "log4r",
+  "verdict": "own",
+  "about": "Log4r Ruby logging library",
+  "answer": "Log4r Ruby logging library"
+ },
+ "Easylogging++\teasylogging++": {
+  "title": "easylogging++",
+  "verdict": "own",
+  "about": "Easylogging++ C++ logging library",
+  "answer": "Easylogging++ C++ logging library"
+ },
+ "scala-logging\tscala-logging": {
+  "title": "scala-logging",
+  "verdict": "own",
+  "about": "scala-logging Scala logging library",
+  "answer": "scala-logging Scala logging library"
+ }
+}

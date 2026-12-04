@@ -1,0 +1,20 @@
+{
+ "FAISS\tfaiss": {
+  "title": "faiss",
+  "verdict": "own",
+  "about": "Meta's FAISS similarity search and clustering library",
+  "answer": "FAISS similarity search library by Meta"
+ },
+ "KD-tree\tkdtree": {
+  "title": "kdtree",
+  "verdict": "own",
+  "about": "k-d tree data structure for multidimensional points",
+  "answer": "k-d tree spatial data structure"
+ },
+ "SimHash\tsimhash": {
+  "title": "simhash",
+  "verdict": "own",
+  "about": "Algorithm detecting similarity between hashes (SimHash)",
+  "answer": "SimHash locality-sensitive hashing algorithm"
+ }
+}

@@ -1,0 +1,33 @@
+--- sonnet call, 4s, exit 0, prompt 4412 chars, stdout 1193 chars
+{"1": {"verdict": "own", "about": "Prometheus monitoring system and its components"},
+"2": {"verdict": "own", "about": "Grafana visualization and dashboard web application"},
+"3": {"verdict": "own", "about": "Check_MK, Nagios-based monitoring extension (Checkmk)"},
+"4": {"verdict": "own", "about": "OpenNMS network monitoring and management platform"},
+"5": {"verdict": "own", "about": "Zenoss monitoring and management platform"},
+"6": {"verdict": "own", "about": "Hyperic application monitoring and performance management"},
+"7": {"verdict": "own", "about": "Hyperic HQ monitoring, same as Hyperic"},
+"8": {"verdict": "own", "about": "Hawkular metrics and monitoring project collection"},
+"9": {"verdict": "parent", "about": "M/Monit, GUI frontend for Monit"},
+"10": {"verdict": "own", "about": "Monit process and system monitoring utility"},
+"11": {"verdict": "namesake", "about": "Riemann event stream processing system in Clojure"},
+"12": {"verdict": "own", "about": "Observium network monitoring system using SNMP"},
+"13": {"verdict": "own", "about": "Instana application performance monitoring solution"},
+"14": {"verdict": "own", "about": "Opsview, Nagios-based monitoring software"}}
+stderr: usage: 3061 in, 487 out
+--- sonnet call, 2s, exit 0, prompt 1937 chars, stdout 183 chars
+{"1": {"verdict": "parent", "about": "M/Monit, GUI frontend for Monit monitoring client"}, "2": {"verdict": "own", "about": "Riemann, Clojure network event stream processing system"}}
+stderr: usage: 2118 in, 79 out
+--- sonnet call, 5s, exit 0, prompt 5158 chars, stdout 1890 chars
+verdict": "own"},
+"4": {"answer": "OpenNMS network monitoring platform", "about": "OpenNMS network monitoring and management platform", "verdict": "own"},
+"5": {"answer": "Zenoss monitoring platform", "about": "Zenoss open-source IT monitoring platform", "verdict": "own"},
+"6": {"answer": "Hyperic HQ monitoring software", "about": "Hyperic application monitoring and performance management", "verdict": "own"},
+"7": {"answer": "Hyperic HQ monitoring software", "about": "Hyperic application monitoring and performance management", "verdict": "own"},
+"8": {"answer": "Hawkular monitoring project collection", "about": "Hawkular metrics and monitoring projects collection", "verdict": "own"},
+"9": {"answer": "Monit, the process monitoring utility", "about": "M/Monit, GUI frontend for Monit", "verdict": "parent"},
+"10": {"answer": "Monit, the process monitoring utility", "about": "Monit Unix process and system monitoring utility", "verdict": "own"},
+"11": {"answer": "Riemann event stream monitoring system", "about": "Riemann network event stream processing system", "verdict": "own"},
+"12": {"answer": "Observium network monitoring system", "about": "Observium PHP/SNMP network monitoring system", "verdict": "own"},
+"13": {"answer": "Instana APM monitoring solution", "about": "Instana application performance management solution", "verdict": "own"},
+"14": {"answer": "Opsview Monitor, Nagios-based monitoring software", "about": "Opsview, Nagios-based monitoring software", "verdict": "own"}}
+stderr: usage: 3337 in, 741 out

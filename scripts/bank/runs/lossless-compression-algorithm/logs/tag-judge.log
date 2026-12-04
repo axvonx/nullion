@@ -1,0 +1,19 @@
+--- sonnet call, 2s, exit 0, prompt 2286 chars, stdout 393 chars
+{"1": {"verdict": "parent", "about": "Fibonacci sequence and its computation"},
+"2": {"verdict": "parent", "about": "Levenshtein edit distance between sequences"},
+"3": {"verdict": "namesake", "about": "Fixing broken mechanical or computer systems"},
+"4": {"verdict": "own", "about": "JBIG2 bi-level image compression standard"},
+"5": {"verdict": "own", "about": "Apple Lossless audio codec"}}
+stderr: usage: 2287 in, 170 out
+--- sonnet call, 2s, exit 0, prompt 2438 chars, stdout 252 chars
+{"1": {"verdict": "parent", "about": "Fibonacci sequence, the number series"},
+"2": {"verdict": "parent", "about": "Levenshtein edit distance between sequences"},
+"3": {"verdict": "namesake", "about": "repairing or fixing mechanical/computer systems"}}
+stderr: usage: 2326 in, 107 out
+--- sonnet call, 2s, exit 0, prompt 3032 chars, stdout 630 chars
+{"1": {"answer": "Fibonacci coding, universal integer code", "about": "Fibonacci number sequence", "verdict": "parent"},
+"2": {"answer": "Levenshtein coding, universal integer code", "about": "Levenshtein edit distance between sequences", "verdict": "namesake"},
+"3": {"answer": "Re-Pair, grammar-based compression algorithm", "about": "fixing broken things, repairs", "verdict": "namesake"},
+"4": {"answer": "JBIG2 bi-level image compression standard", "about": "JBIG2 bi-level image compression standard", "verdict": "own"},
+"5": {"answer": "Apple Lossless audio codec", "about": "Apple Lossless audio codec", "verdict": "own"}}
+stderr: usage: 2563 in, 265 out

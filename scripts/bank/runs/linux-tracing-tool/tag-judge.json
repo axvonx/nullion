@@ -1,0 +1,56 @@
+{
+ "strace\tstrace": {
+  "title": "strace",
+  "verdict": "own",
+  "about": "strace, system call tracing tool",
+  "answer": "strace, Linux system call tracer"
+ },
+ "tcpdump\ttcpdump": {
+  "title": "tcpdump",
+  "verdict": "own",
+  "about": "tcpdump packet analyzer",
+  "answer": "tcpdump, command-line packet analyzer"
+ },
+ "OProfile\toprofile": {
+  "title": "oprofile",
+  "verdict": "own",
+  "about": "OProfile Linux profiling system",
+  "answer": "OProfile, Linux system profiler"
+ },
+ "javathreads\tjava-threads": {
+  "title": "java-threads",
+  "verdict": "namesake",
+  "about": "Java threads and concurrency",
+  "answer": "javathreads, Java threading (not a tracing tool)"
+ },
+ "wakeup\twake-up": {
+  "title": "wake-up",
+  "verdict": "namesake",
+  "about": "computer resuming from sleep or hibernation",
+  "answer": "wakeup, a tracing tool of that name"
+ },
+ "wakeup\twakeup": {
+  "title": "wakeup",
+  "verdict": "namesake",
+  "about": "resuming suspended threads, processes or systems",
+  "answer": "wakeup, a tracing tool of that name"
+ },
+ "javaflow\tjava-flow": {
+  "title": "java-flow",
+  "verdict": "namesake",
+  "about": "java.util.concurrent.Flow reactive streams classes",
+  "answer": "javaflow, Java continuations library"
+ },
+ "blktrace\tblktrace": {
+  "title": "blktrace",
+  "verdict": "own",
+  "about": "blktrace block layer IO tracing",
+  "answer": "blktrace, Linux block layer I/O tracer"
+ },
+ "uprobes\tuprobe": {
+  "title": "uprobe",
+  "verdict": "own",
+  "about": "Linux uprobes user-space dynamic tracing",
+  "answer": "uprobes, Linux user-space probing mechanism"
+ }
+}

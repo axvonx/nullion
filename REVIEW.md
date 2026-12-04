@@ -52,9 +52,17 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
   pointer exception to Heisenbug, when a parent's article stopped counting: HolyC (TempleOS), Jai (Jonathan Blow),
   Apex (Salesforce), `.pizza`, livepatch. Remove `(auto)` from a line at the tier you want and no script moves it.
   GitHub stars stay sufficient evidence on their own (owner; 301 tail lines rest on them).
-- **Stack Exchange tags can be a namesake's too.** The malware Mozart is in Memory leak on 80 questions tagged for
-  the Mozart/Oz programming system; Hybris has 2,228 (SAP Hybris), Quasar RAT 943 (the Quasar framework). The link
-  judge only looks at Wikipedia articles. Extend it to tags?
+- **481 borrowed Stack Exchange tags to take away? (judge dry-run, 2026-12-04)** `design/links/not-own-tags.md`:
+  2,374 answers hold a tier on Stack Exchange questions, on 2,549 tags. A judge pass
+  (`scripts/bank/link-judge.py --tags`) calls 440 tags a namesake's (the top-level domain `py` and [python],
+  2,192,438 questions; `ls`, `mv`, `cd` and the Unix commands; the malware Hybris and SAP Hybris) and 41 a
+  differently named parent's (FreeDOS and [dos], Object Pascal and [delphi]). Without them 431 answers score a
+  different tier, 342 of them two tiers (Memory leak to Heisenbug 340). `--apply` puts the 481 on
+  `scripts/bank/not-this-tag.json`; tiers move at the next `score.py --apply`.
+- **282 parents' tags with the answer's own name still count: keep that for tags?** The article rule (owner,
+  2026-12-04: the compiler Go and Go the language) carried over to tags keeps the Rust crate `numpy` on [numpy]'s
+  113,879 Python questions and the crate `udev` on the device manager's; 44 of the 282 are Rust crates, 35 software
+  licences named for their software. Listed at the foot of `design/links/not-own-tags.md`.
 - **system-on-chip now passes its gates (2026-12-03), still a draft:** laptop chips are in the scope line, the Inbox
   triage promoted 125 of 146 lines, and head recall went from 69% to 100% (39 of 39). It needs your picks like the
   round-3 drafts: the Bit Flip is preliminary (Sony Handheld Engine) and there is no Works on my machine. It is not

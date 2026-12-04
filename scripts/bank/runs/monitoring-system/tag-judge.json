@@ -1,0 +1,86 @@
+{
+ "Prometheus\tprometheus": {
+  "title": "prometheus",
+  "verdict": "own",
+  "about": "Prometheus monitoring system and its components",
+  "answer": "Prometheus monitoring system"
+ },
+ "Grafana\tgrafana": {
+  "title": "grafana",
+  "verdict": "own",
+  "about": "Grafana open-source visualization and dashboard application",
+  "answer": "Grafana visualization/monitoring dashboard"
+ },
+ "Checkmk\tcheck-mk": {
+  "title": "check-mk",
+  "verdict": "own",
+  "about": "Check_MK, Nagios extension (Checkmk's predecessor)",
+  "answer": "Checkmk monitoring system"
+ },
+ "OpenNMS\topennms": {
+  "title": "opennms",
+  "verdict": "own",
+  "about": "OpenNMS network monitoring and management platform",
+  "answer": "OpenNMS network monitoring platform"
+ },
+ "Zenoss\tzenoss": {
+  "title": "zenoss",
+  "verdict": "own",
+  "about": "Zenoss open-source IT monitoring platform",
+  "answer": "Zenoss monitoring platform"
+ },
+ "Hyperic\thyperic": {
+  "title": "hyperic",
+  "verdict": "own",
+  "about": "Hyperic application monitoring and performance management",
+  "answer": "Hyperic HQ monitoring software"
+ },
+ "Hyperic\thyperichq": {
+  "title": "hyperichq",
+  "verdict": "own",
+  "about": "Hyperic application monitoring and performance management",
+  "answer": "Hyperic HQ monitoring software"
+ },
+ "Hawkular\thawkular": {
+  "title": "hawkular",
+  "verdict": "own",
+  "about": "Hawkular metrics and monitoring projects collection",
+  "answer": "Hawkular monitoring project collection"
+ },
+ "Monit\tmmonit": {
+  "title": "mmonit",
+  "verdict": "parent",
+  "about": "M/Monit, GUI frontend for Monit",
+  "answer": "Monit, the process monitoring utility"
+ },
+ "Monit\tmonit": {
+  "title": "monit",
+  "verdict": "own",
+  "about": "Monit Unix process and system monitoring utility",
+  "answer": "Monit, the process monitoring utility"
+ },
+ "Riemann\triemann": {
+  "title": "riemann",
+  "verdict": "own",
+  "about": "Riemann network event stream processing system",
+  "answer": "Riemann event stream monitoring system"
+ },
+ "Observium\tobservium": {
+  "title": "observium",
+  "verdict": "own",
+  "about": "Observium PHP/SNMP network monitoring system",
+  "answer": "Observium network monitoring system"
+ },
+ "Instana\tinstana": {
+  "title": "instana",
+  "verdict": "own",
+  "about": "Instana application performance management solution",
+  "answer": "Instana APM monitoring solution"
+ },
+ "Opsview\topsview": {
+  "title": "opsview",
+  "verdict": "own",
+  "about": "Opsview, Nagios-based monitoring software",
+  "answer": "Opsview Monitor, Nagios-based monitoring software"
+ }
+}

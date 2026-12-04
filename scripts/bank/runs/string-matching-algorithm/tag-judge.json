@@ -1,0 +1,26 @@
+{
+ "Boyer-Moore\tboyer-moore": {
+  "title": "boyer-moore",
+  "verdict": "own",
+  "about": "Boyer-Moore exact string matching algorithm",
+  "answer": "Boyer-Moore string-search algorithm"
+ },
+ "Knuth-Morris-Pratt\tknuth-morris-pratt": {
+  "title": "knuth-morris-pratt",
+  "verdict": "own",
+  "about": "Knuth-Morris-Pratt string matching algorithm",
+  "answer": "Knuth-Morris-Pratt string-search algorithm"
+ },
+ "Quick Search\tquick-search": {
+  "title": "quick-search",
+  "verdict": "namesake",
+  "about": "UI quick search function in applications",
+  "answer": "Quick Search (Sunday) string matching algorithm"
+ },
+ "Aho-Corasick\taho-corasick": {
+  "title": "aho-corasick",
+  "verdict": "own",
+  "about": "Aho-Corasick multi-pattern string matching algorithm",
+  "answer": "Aho-Corasick multi-pattern string matching algorithm"
+ }
+}

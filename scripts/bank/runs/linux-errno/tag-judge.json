@@ -1,0 +1,14 @@
+{
+ "ENOENT\tenoent": {
+  "title": "enoent",
+  "verdict": "own",
+  "about": "ENOENT error: no such file or directory",
+  "answer": "ENOENT errno: no such file or directory"
+ },
+ "ECONNREFUSED\teconnrefused": {
+  "title": "econnrefused",
+  "verdict": "own",
+  "about": "ECONNREFUSED connection refused errors on TCP connections",
+  "answer": "ECONNREFUSED errno: connection refused"
+ }
+}

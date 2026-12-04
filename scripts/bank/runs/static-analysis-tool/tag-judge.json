@@ -1,0 +1,80 @@
+{
+ "Klocwork\tklocwork": {
+  "title": "klocwork",
+  "verdict": "own",
+  "about": "Klocwork static source code analysis tool",
+  "answer": "Klocwork static analysis tool"
+ },
+ "Perl::Critic\tperl-critic": {
+  "title": "perl-critic",
+  "verdict": "own",
+  "about": "Perl::Critic Perl static analysis framework",
+  "answer": "Perl::Critic Perl static analyzer"
+ },
+ "Fortify\tfortify": {
+  "title": "fortify",
+  "verdict": "own",
+  "about": "Micro Focus Fortify application security products",
+  "answer": "Fortify static application security testing"
+ },
+ "PVS-Studio\tpvs-studio": {
+  "title": "pvs-studio",
+  "verdict": "own",
+  "about": "PVS-Studio static analyzer for C, C++, C#, Java",
+  "answer": "PVS-Studio static analyzer"
+ },
+ "ThreadSafe\tthread-safety": {
+  "title": "thread-safety",
+  "verdict": "namesake",
+  "about": "thread-safe code concept",
+  "answer": "ThreadSafe Java static analysis tool"
+ },
+ "Checker Framework\tchecker-framework": {
+  "title": "checker-framework",
+  "verdict": "own",
+  "about": "Checker Framework Java type-checking library",
+  "answer": "Checker Framework Java pluggable type checkers"
+ },
+ "Frama-C\tframa-c": {
+  "title": "frama-c",
+  "verdict": "own",
+  "about": "Frama-C C source code analysis suite",
+  "answer": "Frama-C C analysis platform"
+ },
+ "Liquid Haskell\tliquid-haskell": {
+  "title": "liquid-haskell",
+  "verdict": "own",
+  "about": "LiquidHaskell static verifier",
+  "answer": "Liquid Haskell refinement type verifier"
+ },
+ "NDepend\tndepend": {
+  "title": "ndepend",
+  "verdict": "own",
+  "about": "NDepend .NET static analysis tool",
+  "answer": "NDepend .NET static analysis tool"
+ },
+ "Jtest\tjtest": {
+  "title": "jtest",
+  "verdict": "own",
+  "about": "Parasoft Jtest Java static analysis tool",
+  "answer": "Parasoft Jtest Java analysis tool"
+ },
+ "PREfast\tprefast": {
+  "title": "prefast",
+  "verdict": "own",
+  "about": "PREfast C/C++ defect-detection tool",
+  "answer": "PREfast C/C++ static analysis tool"
+ },
+ "C Bounded Model Checker\tcbmc": {
+  "title": "cbmc",
+  "verdict": "own",
+  "about": "CBMC bounded model checker for C/C++",
+  "answer": "CBMC bounded model checker"
+ },
+ "CppDepend\tcppdepend": {
+  "title": "cppdepend",
+  "verdict": "own",
+  "about": "CppDepend C++ code analysis tool",
+  "answer": "CppDepend C++ static analysis tool"
+ }
+}

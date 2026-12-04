@@ -1,0 +1,80 @@
+{
+ "cProfile\tcprofile": {
+  "title": "cprofile",
+  "verdict": "own",
+  "about": "Python's built-in cProfile profiling module",
+  "answer": "cProfile Python profiler module"
+ },
+ "Valgrind\tvalgrind": {
+  "title": "valgrind",
+  "verdict": "own",
+  "about": "Valgrind dynamic analysis and profiling tool suite",
+  "answer": "Valgrind"
+ },
+ "SystemTap\tsystemtap": {
+  "title": "systemtap",
+  "verdict": "own",
+  "about": "Linux system tracing and probing tool",
+  "answer": "SystemTap"
+ },
+ "KCachegrind\tkcachegrind": {
+  "title": "kcachegrind",
+  "verdict": "own",
+  "about": "KCachegrind visualizer for Valgrind profiling data",
+  "answer": "KCachegrind"
+ },
+ "jemalloc\tjemalloc": {
+  "title": "jemalloc",
+  "verdict": "parent",
+  "about": "jemalloc general-purpose malloc implementation",
+  "answer": "jemalloc memory allocator profiling"
+ },
+ "Cachegrind\tcachegrind": {
+  "title": "cachegrind",
+  "verdict": "own",
+  "about": "Valgrind cache and branch-prediction simulating profiler",
+  "answer": "Cachegrind"
+ },
+ "AQtime\taqtime": {
+  "title": "aqtime",
+  "verdict": "own",
+  "about": "SmartBear AQtime profiling toolkit",
+  "answer": "AQtime"
+ },
+ "PAPI\tpapi": {
+  "title": "papi",
+  "verdict": "own",
+  "about": "Performance counter hardware access API",
+  "answer": "PAPI"
+ },
+ "dotMemory\tdotmemory": {
+  "title": "dotmemory",
+  "verdict": "own",
+  "about": "JetBrains .NET memory profiler",
+  "answer": "dotMemory"
+ },
+ "bpftrace\tbpftrace": {
+  "title": "bpftrace",
+  "verdict": "own",
+  "about": "High-level eBPF tracing language for Linux",
+  "answer": "bpftrace"
+ },
+ "Electric Fence\telectric-fence": {
+  "title": "electric-fence",
+  "verdict": "own",
+  "about": "Electric Fence memory debugger tool",
+  "answer": "Electric Fence"
+ },
+ "mtrace\tmtrace": {
+  "title": "mtrace",
+  "verdict": "own",
+  "about": "glibc malloc tracing function and tool",
+  "answer": "mtrace"
+ },
+ "dmalloc\tdmalloc": {
+  "title": "dmalloc",
+  "verdict": "own",
+  "about": "Debug malloc library for C/C++",
+  "answer": "dmalloc"
+ }
+}

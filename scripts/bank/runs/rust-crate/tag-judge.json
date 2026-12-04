@@ -1,0 +1,428 @@
+{
+ "handlebars\thandlebars.js": {
+  "title": "handlebars.js",
+  "verdict": "parent",
+  "about": "Handlebars JavaScript templating library",
+  "answer": "handlebars Rust templating crate"
+ },
+ "alsa\talsa": {
+  "title": "alsa",
+  "verdict": "parent",
+  "about": "Advanced Linux Sound Architecture API",
+  "answer": "alsa Rust bindings crate"
+ },
+ "async-task\tandroid-asynctask": {
+  "title": "android-asynctask",
+  "verdict": "namesake",
+  "about": "Android AsyncTask class",
+  "answer": "async-task Rust crate"
+ },
+ "dbus\td-bus": {
+  "title": "d-bus",
+  "verdict": "parent",
+  "about": "D-Bus message bus system",
+  "answer": "dbus Rust bindings crate"
+ },
+ "dbus\tdbus": {
+  "title": "dbus",
+  "verdict": "parent",
+  "about": "D-Bus message bus system",
+  "answer": "dbus Rust bindings crate"
+ },
+ "errno\terrno": {
+  "title": "errno",
+  "verdict": "parent",
+  "about": "C errno error-code variable",
+  "answer": "errno Rust crate"
+ },
+ "event-listener\tevent-listener": {
+  "title": "event-listener",
+  "verdict": "namesake",
+  "about": "event listener objects triggered by events",
+  "answer": "event-listener Rust crate"
+ },
+ "freetype\tfreetype": {
+  "title": "freetype",
+  "verdict": "parent",
+  "about": "FreeType font rendering library",
+  "answer": "freetype Rust bindings crate"
+ },
+ "gpgme\tgpgme": {
+  "title": "gpgme",
+  "verdict": "parent",
+  "about": "GnuPG Made Easy library",
+  "answer": "gpgme Rust bindings crate"
+ },
+ "gstreamer\tgstreamer": {
+  "title": "gstreamer",
+  "verdict": "parent",
+  "about": "GStreamer multimedia framework",
+  "answer": "gstreamer Rust bindings crate"
+ },
+ "gtk4\tgtk4": {
+  "title": "gtk4",
+  "verdict": "parent",
+  "about": "GTK 4 widget toolkit",
+  "answer": "gtk4 Rust bindings crate"
+ },
+ "inotify\tinotify": {
+  "title": "inotify",
+  "verdict": "parent",
+  "about": "Linux inotify file event subsystem",
+  "answer": "inotify Rust bindings crate"
+ },
+ "io-uring\tio-uring": {
+  "title": "io-uring",
+  "verdict": "parent",
+  "about": "Linux io_uring API and liburing",
+  "answer": "io-uring Rust crate"
+ },
+ "linked-hash-map\tlinkedhashmap": {
+  "title": "linkedhashmap",
+  "verdict": "namesake",
+  "about": "Java LinkedHashMap class",
+  "answer": "linked-hash-map Rust crate"
+ },
+ "shlex\tshlex": {
+  "title": "shlex",
+  "verdict": "parent",
+  "about": "Python shlex module",
+  "answer": "shlex Rust crate"
+ },
+ "thread-local\tthread-local": {
+  "title": "thread-local",
+  "verdict": "parent",
+  "about": "thread-local storage in C, C++, Java",
+  "answer": "thread-local Rust crate"
+ },
+ "vcpkg\tvcpkg": {
+  "title": "vcpkg",
+  "verdict": "parent",
+  "about": "vcpkg C/C++ package manager",
+  "answer": "vcpkg Rust crate"
+ },
+ "versions\tversion": {
+  "title": "version",
+  "verdict": "namesake",
+  "about": "software version identifiers",
+  "answer": "versions Rust crate"
+ },
+ "vhost\tvhost": {
+  "title": "vhost",
+  "verdict": "namesake",
+  "about": "virtual hosts, web server hosting",
+  "answer": "vhost Rust crate"
+ },
+ "vhost\tvirtualhost": {
+  "title": "virtualhost",
+  "verdict": "namesake",
+  "about": "virtual hosting on web servers",
+  "answer": "vhost Rust crate"
+ },
+ "vsprintf\tprintf": {
+  "title": "printf",
+  "verdict": "parent",
+  "about": "printf family of formatted output functions",
+  "answer": "vsprintf Rust crate"
+ },
+ "vt100\tvt100": {
+  "title": "vt100",
+  "verdict": "parent",
+  "about": "DEC VT100 video terminal",
+  "answer": "vt100 Rust terminal parser crate"
+ },
+ "webbrowser\tbrowser": {
+  "title": "browser",
+  "verdict": "parent",
+  "about": "web browser applications",
+  "answer": "webbrowser Rust crate"
+ },
+ "webp\twebp": {
+  "title": "webp",
+  "verdict": "parent",
+  "about": "WebP image format",
+  "answer": "webp Rust crate"
+ },
+ "widestring\twidestring": {
+  "title": "widestring",
+  "verdict": "parent",
+  "about": "wide character strings (wchar_t)",
+  "answer": "widestring Rust crate"
+ },
+ "winreg\twinreg": {
+  "title": "winreg",
+  "verdict": "parent",
+  "about": "Python module for Windows registry",
+  "answer": "winreg Rust crate"
+ },
+ "xattr\txattr": {
+  "title": "xattr",
+  "verdict": "parent",
+  "about": "filesystem extended attributes",
+  "answer": "xattr Rust crate"
+ },
+ "selectors\tcss-selectors": {
+  "title": "css-selectors",
+  "verdict": "parent",
+  "about": "CSS selectors",
+  "answer": "selectors Rust crate"
+ },
+ "udev\tudev": {
+  "title": "udev",
+  "verdict": "parent",
+  "about": "Linux device manager udev",
+  "answer": "udev Rust bindings crate"
+ },
+ "urlencoding\turlencode": {
+  "title": "urlencode",
+  "verdict": "parent",
+  "about": "URL percent-encoding of text",
+  "answer": "urlencoding Rust crate"
+ },
+ "alloca\talloca": {
+  "title": "alloca",
+  "verdict": "parent",
+  "about": "C alloca stack allocation function",
+  "answer": "alloca Rust crate"
+ },
+ "ecdsa\tecdsa": {
+  "title": "ecdsa",
+  "verdict": "parent",
+  "about": "Elliptic Curve Digital Signature Algorithm",
+  "answer": "ecdsa Rust crate"
+ },
+ "elliptic-curve\telliptic-curve": {
+  "title": "elliptic-curve",
+  "verdict": "parent",
+  "about": "elliptic curves in mathematics/cryptography",
+  "answer": "elliptic-curve Rust crate"
+ },
+ "jsonschema\tjsonschema": {
+  "title": "jsonschema",
+  "verdict": "parent",
+  "about": "JSON Schema document constraint format",
+  "answer": "jsonschema Rust crate"
+ },
+ "numpy\tnumpy": {
+  "title": "numpy",
+  "verdict": "parent",
+  "about": "Python NumPy array library",
+  "answer": "numpy Rust bindings crate"
+ },
+ "pbkdf2\tpbkdf2": {
+  "title": "pbkdf2",
+  "verdict": "parent",
+  "about": "PBKDF2 key derivation function",
+  "answer": "pbkdf2 Rust crate"
+ },
+ "sqlparser\tsql-parser": {
+  "title": "sql-parser",
+  "verdict": "parent",
+  "about": "SQL parsers and libraries",
+  "answer": "sqlparser Rust crate"
+ },
+ "ssh2\tssh2": {
+  "title": "ssh2",
+  "verdict": "parent",
+  "about": "SSH2 commercial SSH implementation",
+  "answer": "ssh2 Rust bindings crate"
+ },
+ "argparse\targparse": {
+  "title": "argparse",
+  "verdict": "namesake",
+  "about": "Python argparse command-line module",
+  "answer": "argparse Rust crate"
+ },
+ "arraydeque\tarraydeque": {
+  "title": "arraydeque",
+  "verdict": "parent",
+  "about": "array-based double-ended queue",
+  "answer": "arraydeque Rust crate"
+ },
+ "bstr\tbstr": {
+  "title": "bstr",
+  "verdict": "namesake",
+  "about": "COM BSTR string type",
+  "answer": "bstr Rust byte string crate"
+ },
+ "concurrent-queue\tconcurrent-queue": {
+  "title": "concurrent-queue",
+  "verdict": "parent",
+  "about": "thread-safe FIFO queues",
+  "answer": "concurrent-queue Rust crate"
+ },
+ "edit-distance\tedit-distance": {
+  "title": "edit-distance",
+  "verdict": "parent",
+  "about": "string edit distance metrics",
+  "answer": "edit-distance Rust crate"
+ },
+ "enumset\tenumset": {
+  "title": "enumset",
+  "verdict": "namesake",
+  "about": "Java EnumSet for enum types",
+  "answer": "enumset Rust crate"
+ },
+ "imagesize\timage-size": {
+  "title": "image-size",
+  "verdict": "parent",
+  "about": "image resizing and getting image size",
+  "answer": "imagesize Rust crate"
+ },
+ "wadl\twadl": {
+  "title": "wadl",
+  "verdict": "parent",
+  "about": "Web Application Description Language",
+  "answer": "wadl Rust crate"
+ },
+ "xmlparser\txml-parsing": {
+  "title": "xml-parsing",
+  "verdict": "parent",
+  "about": "XML parsing and parsers",
+  "answer": "xmlparser Rust crate"
+ },
+ "xmlwriter\txmlwriter": {
+  "title": "xmlwriter",
+  "verdict": "namesake",
+  "about": ".NET XmlWriter class",
+  "answer": "xmlwriter Rust crate"
+ },
+ "yubico\tyubico": {
+  "title": "yubico",
+  "verdict": "parent",
+  "about": "Yubico company and YubiKey products",
+  "answer": "yubico Rust crate"
+ },
+ "simba\tsimba": {
+  "title": "simba",
+  "verdict": "namesake",
+  "about": "Simba open source task automation program",
+  "answer": "simba Rust crate"
+ },
+ "sprintf\tprintf": {
+  "title": "printf",
+  "verdict": "parent",
+  "about": "C printf family of formatted output functions",
+  "answer": "sprintf Rust crate (printf-style formatting)"
+ },
+ "timeago\ttimeago": {
+  "title": "timeago",
+  "verdict": "namesake",
+  "about": "jQuery plugin for fuzzy timestamps",
+  "answer": "timeago Rust crate for fuzzy timestamps"
+ },
+ "twofish\ttwofish": {
+  "title": "twofish",
+  "verdict": "parent",
+  "about": "Twofish symmetric block cipher",
+  "answer": "twofish Rust crate (Twofish cipher)"
+ },
+ "typeid\ttypeid": {
+  "title": "typeid",
+  "verdict": "namesake",
+  "about": "C++ typeid operator for runtime type info",
+  "answer": "typeid Rust crate (type identifiers)"
+ },
+ "hexdump\thexdump": {
+  "title": "hexdump",
+  "verdict": "parent",
+  "about": "hex dump views of data; hexdump utility",
+  "answer": "hexdump Rust crate"
+ },
+ "replace-with\treplacewith": {
+  "title": "replacewith",
+  "verdict": "namesake",
+  "about": "jQuery .replaceWith() method",
+  "answer": "replace-with Rust crate"
+ },
+ "rrule\trrule": {
+  "title": "rrule",
+  "verdict": "parent",
+  "about": "iCalendar recurrence rules (RRULE)",
+  "answer": "rrule Rust crate (recurrence rules)"
+ },
+ "thread-priority\tthread-priority": {
+  "title": "thread-priority",
+  "verdict": "parent",
+  "about": "thread scheduling priority in general",
+  "answer": "thread-priority Rust crate"
+ },
+ "mac_address\tmac-address": {
+  "title": "mac-address",
+  "verdict": "parent",
+  "about": "MAC addresses of network interfaces",
+  "answer": "mac_address Rust crate"
+ },
+ "json5\tjson5": {
+  "title": "json5",
+  "verdict": "parent",
+  "about": "JSON5 superset of JSON",
+  "answer": "json5 Rust crate"
+ },
+ "petgraph\tpetgraph": {
+  "title": "petgraph",
+  "verdict": "own",
+  "about": "petgraph Rust graph data structure library",
+  "answer": "petgraph Rust graph library"
+ },
+ "memmap2\tmemmap": {
+  "title": "memmap",
+  "verdict": "own",
+  "about": "memmap Rust memory-mapping crate (predecessor)",
+  "answer": "memmap2 Rust memory-mapped file crate"
+ },
+ "varint\tvarint": {
+  "title": "varint",
+  "verdict": "parent",
+  "about": "variable-length integer encoding",
+  "answer": "varint Rust crate"
+ },
+ "r2d2\tr2d2": {
+  "title": "r2d2",
+  "verdict": "own",
+  "about": "r2d2 connection pooling (Rust, or Java/Python)",
+  "answer": "r2d2 Rust connection pool crate"
+ },
+ "matchit\tmatchit": {
+  "title": "matchit",
+  "verdict": "namesake",
+  "about": "matchit router, or MATLAB-style matching; unclear",
+  "answer": "matchit Rust URL router crate"
+ },
+ "web-sys\tweb-sys": {
+  "title": "web-sys",
+  "verdict": "own",
+  "about": "Rust web-sys crate, wasm-bindgen Web API bindings",
+  "answer": "web-sys Rust crate for Web APIs"
+ },
+ "hashlink\thashlink": {
+  "title": "hashlink",
+  "verdict": "own",
+  "about": "hashlink Rust crate or hash-linked structures",
+  "answer": "hashlink Rust crate"
+ },
+ "xcursor\txcursor": {
+  "title": "xcursor",
+  "verdict": "parent",
+  "about": "X11 Xcursor cursor library",
+  "answer": "xcursor Rust crate"
+ },
+ "socketpair\tsocketpair": {
+  "title": "socketpair",
+  "verdict": "parent",
+  "about": "socketpair() POSIX call creating connected sockets",
+  "answer": "socketpair Rust crate"
+ },
+ "hkdf\thkdf": {
+  "title": "hkdf",
+  "verdict": "parent",
+  "about": "HMAC-based key derivation function (HKDF)",
+  "answer": "hkdf Rust crate"
+ },
+ "xshell\txshell": {
+  "title": "xshell",
+  "verdict": "namesake",
+  "about": "Xshell Windows SSH terminal emulator",
+  "answer": "xshell Rust shell scripting crate"
+ }
+}

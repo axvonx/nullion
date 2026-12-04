@@ -1,0 +1,9 @@
+--- sonnet call, 3s, exit 0, prompt 1371 chars, stdout 96 chars
+{"1": {"verdict": "namesake", "about": "DivX video codec and media files, not the disc format"}}
+stderr: usage: 1908 in, 154 out
+--- sonnet call, 2s, exit 0, prompt 1816 chars, stdout 76 chars
+{"1": {"verdict": "namesake", "about": "DivX video codec and media format"}}
+stderr: usage: 2068 in, 160 out
+--- sonnet call, 2s, exit 0, prompt 2117 chars, stdout 135 chars
+{"1": {"answer": "DIVX, Digital Video Express rental disc format", "about": "DivX video codec and file format", "verdict": "namesake"}}
+stderr: usage: 2184 in, 167 out

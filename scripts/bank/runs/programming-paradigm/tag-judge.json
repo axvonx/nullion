@@ -1,0 +1,68 @@
+{
+ "Aspect-oriented programming\taop": {
+  "title": "aop",
+  "verdict": "own",
+  "about": "Aspect-oriented programming (AOP)",
+  "answer": "Aspect-oriented programming"
+ },
+ "Metaprogramming\tmetaprogramming": {
+  "title": "metaprogramming",
+  "verdict": "own",
+  "about": "Metaprogramming: programs that modify or generate programs",
+  "answer": "Metaprogramming"
+ },
+ "Dataflow programming\tgoogle-cloud-dataflow": {
+  "title": "google-cloud-dataflow",
+  "verdict": "parent",
+  "about": "Google Cloud Dataflow data pipeline service",
+  "answer": "Dataflow programming"
+ },
+ "Constraint programming\tconstraint-programming": {
+  "title": "constraint-programming",
+  "verdict": "own",
+  "about": "Constraint programming and constraint satisfaction problems",
+  "answer": "Constraint programming"
+ },
+ "Stream processing\tstream-processing": {
+  "title": "stream-processing",
+  "verdict": "own",
+  "about": "Stream processing of continuous data",
+  "answer": "Stream processing (stream programming)"
+ },
+ "Probabilistic programming\tprobabilistic-programming": {
+  "title": "probabilistic-programming",
+  "verdict": "own",
+  "about": "Probabilistic programming languages and inference",
+  "answer": "Probabilistic programming"
+ },
+ "combinatory logic\tcombinatory-logic": {
+  "title": "combinatory-logic",
+  "verdict": "own",
+  "about": "Combinatory logic, lambda calculus without abstraction",
+  "answer": "Combinatory logic (combinator-based programming)"
+ },
+ "answer set programming\tanswer-set-programming": {
+  "title": "answer-set-programming",
+  "verdict": "own",
+  "about": "Answer set programming, declarative search paradigm",
+  "answer": "Answer set programming"
+ },
+ "Tacit programming\ttacit-programming": {
+  "title": "tacit-programming",
+  "verdict": "own",
+  "about": "Tacit (point-free) programming",
+  "answer": "Tacit programming"
+ },
+ "Inductive logic programming\tinductive-logic-programming": {
+  "title": "inductive-logic-programming",
+  "verdict": "own",
+  "about": "Inductive logic programming (ILP)",
+  "answer": "Inductive logic programming"
+ },
+ "generative programming\tgenerative-programming": {
+  "title": "generative-programming",
+  "verdict": "own",
+  "about": "Generative programming: generating programs from higher-level code",
+  "answer": "Generative programming"
+ }
+}

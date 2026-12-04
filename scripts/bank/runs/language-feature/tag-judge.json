@@ -1,0 +1,20 @@
+{
+ "static polymorphism\tstatic-polymorphism": {
+  "title": "static-polymorphism",
+  "verdict": "own",
+  "about": "compile-time polymorphism, e.g. templates, CRTP, overloading",
+  "answer": "static polymorphism (compile-time polymorphism)"
+ },
+ "delimited continuations\tdelimited-continuations": {
+  "title": "delimited-continuations",
+  "verdict": "own",
+  "about": "delimited continuations, reified slices of continuation as functions",
+  "answer": "delimited continuations"
+ },
+ "multiple dispatch\tmultiple-dispatch": {
+  "title": "multiple-dispatch",
+  "verdict": "own",
+  "about": "method dispatch based on types of multiple arguments",
+  "answer": "multiple dispatch"
+ }
+}

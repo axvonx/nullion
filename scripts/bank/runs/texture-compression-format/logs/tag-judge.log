@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1571 chars, stdout 166 chars
+{"1": {"verdict": "own", "about": "DXT/S3TC block compression for textures, 4:1"}, "2": {"verdict": "own", "about": "PVRTC texture compression for PowerVR hardware"}}
+stderr: usage: 1998 in, 78 out
+--- sonnet call, 2s, exit 0, prompt 2317 chars, stdout 283 chars
+{"1": {"answer": "DXT1 (BC1) block texture compression format", "about": "DXT/S3TC block compression for textures, 4:1 ratio", "verdict": "own"}, "2": {"answer": "PVRTC PowerVR texture compression format", "about": "PVRTC texture compression for PowerVR hardware", "verdict": "own"}}
+stderr: usage: 2274 in, 125 out

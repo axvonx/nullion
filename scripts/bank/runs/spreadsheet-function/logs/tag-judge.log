@@ -1,0 +1,27 @@
+--- sonnet call, 3s, exit 0, prompt 3755 chars, stdout 968 chars
+{"1": {"verdict": "namesake", "about": "vertical alignment of entries in tables/matrices (generic columns)"}, "2": {"verdict": "namesake", "about": "horizontal line of cells in tables"}, "3": {"verdict": "parent", "about": "Poisson probability distribution in statistics"}, "4": {"verdict": "parent", "about": "Google Sheets formula questions"}, "5": {"verdict": "parent", "about": "Google Finance service for stock data"}, "6": {"verdict": "own", "about": "Excel MAXIFS function, max by criteria"}, "7": {"verdict": "own", "about": "Excel XIRR function, internal rate of return"}, "8": {"verdict": "own", "about": "Excel DCOUNT database function"}, "9": {"verdict": "namesake", "about": "geometric area of two-dimensional surfaces"}, "10": {"verdict": "namesake", "about": "SQL/pandas GROUP BY row aggregation"}, "11": {"verdict": "parent", "about": "Unicode text encoding standard"}, "12": {"verdict": "own", "about": "UNICHAR function returning Unicode character"}}
+stderr: usage: 2782 in, 408 out
+--- sonnet call, 3s, exit 0, prompt 3672 chars, stdout 636 chars
+{"1": {"verdict": "parent", "about": "vertical table/matrix columns in general"},
+"2": {"verdict": "parent", "about": "horizontal rows of cells in tables/spreadsheets"},
+"3": {"verdict": "parent", "about": "the Poisson distribution in statistics"},
+"4": {"verdict": "parent", "about": "Google Sheets formulas in general"},
+"5": {"verdict": "parent", "about": "Google Finance service for stock tracking"},
+"6": {"verdict": "namesake", "about": "geometric area of two-dimensional surfaces"},
+"7": {"verdict": "parent", "about": "SQL/pandas GROUP BY row aggregation"},
+"8": {"verdict": "parent", "about": "Unicode text encoding standard"}}
+stderr: usage: 2730 in, 273 out
+--- sonnet call, 4s, exit 0, prompt 4501 chars, stdout 1534 chars
+eet function (returns column count)", "about": "Vertical groups of entries in tables or matrices", "verdict": "parent"},
+"2": {"answer": "ROWS spreadsheet function (returns row count)", "about": "Horizontal line of cells in a table", "verdict": "parent"},
+"3": {"answer": "POISSON spreadsheet function (Poisson distribution)", "about": "Poisson statistical probability distribution", "verdict": "parent"},
+"4": {"answer": "IMPORTRANGE Google Sheets function", "about": "Google Sheets formula questions", "verdict": "parent"},
+"5": {"answer": "GOOGLEFINANCE Google Sheets function", "about": "Google Finance stock tracking service", "verdict": "parent"},
+"6": {"answer": "MAXIFS Excel function", "about": "Excel MAXIFS function", "verdict": "own"},
+"7": {"answer": "XIRR Excel function", "about": "Excel XIRR internal rate of return formula", "verdict": "own"},
+"8": {"answer": "DCOUNT Excel database function", "about": "DCOUNT spreadsheet database function", "verdict": "own"},
+"9": {"answer": "AREAS spreadsheet function (counts areas in reference)", "about": "Area, extent of a 2D surface", "verdict": "namesake"},
+"10": {"answer": "GROUPBY Excel function", "about": "SQL and pandas GROUP BY aggregation", "verdict": "namesake"},
+"11": {"answer": "UNICODE spreadsheet function (code of first character)", "about": "Unicode text encoding standard", "verdict": "parent"},
+"12": {"answer": "UNICHAR spreadsheet function", "about": "UNICHAR function, Unicode character from number", "verdict": "own"}}
+stderr: usage: 3058 in, 647 out

@@ -1,0 +1,9 @@
+--- sonnet call, 2s, exit 0, prompt 1790 chars, stdout 191 chars
+{"1": {"verdict": "namesake", "about": "Orca MSI Editor for editing .msi files"}, "2": {"verdict": "own", "about": "Apple's Switch Control accessibility feature for mobility impaired users"}}
+stderr: usage: 2053 in, 82 out
+--- sonnet call, 2s, exit 0, prompt 1915 chars, stdout 91 chars
+{"1": {"verdict": "namesake", "about": "Orca MSI installer table editor from Windows SDK"}}
+stderr: usage: 2108 in, 42 out
+--- sonnet call, 2s, exit 0, prompt 2536 chars, stdout 263 chars
+{"1": {"answer": "Orca screen reader for GNOME", "about": "Orca MSI Editor for editing .msi files", "verdict": "namesake"}, "2": {"answer": "Apple's Switch Control accessibility feature", "about": "Apple's Switch Control switch access feature", "verdict": "own"}}
+stderr: usage: 2329 in, 112 out

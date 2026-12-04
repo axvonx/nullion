@@ -1,0 +1,20 @@
+{
+ "Lookahead\tregex-lookarounds": {
+  "title": "regex-lookarounds",
+  "verdict": "namesake",
+  "about": "Regex lookahead/lookbehind zero-width assertions",
+  "answer": "Lookahead optimizer (Lookahead, Zhang et al.)"
+ },
+ "Apollo\tapollo": {
+  "title": "apollo",
+  "verdict": "namesake",
+  "about": "Apollo GraphQL client and cache",
+  "answer": "Apollo optimizer (quasi-Newton adaptive optimizer)"
+ },
+ "LARS\tlars": {
+  "title": "lars",
+  "verdict": "namesake",
+  "about": "Unclear; likely LARS, e.g. least-angle regression or Lars",
+  "answer": "LARS, layer-wise adaptive rate scaling optimizer"
+ }
+}

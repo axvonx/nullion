@@ -125,20 +125,25 @@ class StackExchange:
     def __init__(self) -> None:
         d = CORPORA / "stackexchange"
         self.counts: dict[str, dict[str, int]] = {}
+        self.names: dict[str, dict[str, str]] = {}  # site -> key -> the tag as the site spells it (its largest)
         self.floors: dict[str, int] = {}
         so: dict[str, int] = {}
+        so_names: dict[str, str] = {}
         for row in ET.parse(d / "stackoverflow-Tags.xml").getroot():
-            k = norm(row.get("TagName", ""))
-            so[k] = max(so.get(k, 0), int(row.get("Count", "0")))
-        self.counts["stackoverflow"] = so
+            k, n = norm(row.get("TagName", "")), int(row.get("Count", "0"))
+            if n >= so.get(k, 0):
+                so[k], so_names[k] = n, row.get("TagName", "")
+        self.counts["stackoverflow"], self.names["stackoverflow"] = so, so_names
         self.floors["stackoverflow"] = 0
         for site in SE_SITES[1:]:
             rows = json.loads((d / f"{site}-tags.json").read_text())
             c: dict[str, int] = {}
+            names: dict[str, str] = {}
             for r in rows:
                 k = norm(r["name"])
-                c[k] = max(c.get(k, 0), r["count"])
-            self.counts[site] = c
+                if r["count"] >= c.get(k, 0):
+                    c[k], names[k] = r["count"], r["name"]
+            self.counts[site], self.names[site] = c, names
             self.floors[site] = min(r["count"] for r in rows) if len(rows) >= 2500 else 0
         self.syn: dict[str, dict[str, str]] = {}
         self.syn_from: dict[str, dict[str, set[str]]] = {}
@@ -149,14 +154,29 @@ class StackExchange:
                 back.setdefault(norm(r["to_tag"]), set()).add(r["from_tag"])
             self.syn[site], self.syn_from[site] = m, back
 
-    def count(self, keys: set[str], sites: list[str]) -> tuple[int, dict]:
-        per = {}
+    def candidates(self, keys: set[str], sites: list[str]) -> dict[str, dict[str, int]]:
+        """site -> tag (as the site spells it) -> its questions, for every tag one of the keys names there
+        (synonyms followed)."""
+        out = {}
         for site in sites:
-            best = 0
-            for k in keys:
-                best = max(best, self.counts[site].get(self.syn[site].get(k, k), 0))
-            if best:
-                per[site] = best
+            tags = {self.syn[site].get(k, k) for k in keys}
+            per = {self.names[site][t]: self.counts[site][t] for t in sorted(tags) if self.counts[site].get(t, 0)}
+            if per:
+                out[site] = per
+        return out
+
+    def tags(self, keys: set[str], sites: list[str], deny: frozenset[str] | set[str] = frozenset()) -> dict[str, tuple[str, int]]:
+        """site -> (tag, its questions): each site's largest tag among the keys, the denied tags (keys) left out."""
+        out = {}
+        for site, per in self.candidates(keys, sites).items():
+            left = {t: n for t, n in per.items() if norm(t) not in deny}
+            if left:
+                t = max(left, key=lambda t: (left[t], t))
+                out[site] = (t, left[t])
+        return out
+
+    def count(self, keys: set[str], sites: list[str]) -> tuple[int, dict]:
+        per = {site: n for site, (_, n) in self.tags(keys, sites).items()}
         return sum(per.values()), per
 
     def synonym_aliases(self, keys: set[str]) -> set[str]:

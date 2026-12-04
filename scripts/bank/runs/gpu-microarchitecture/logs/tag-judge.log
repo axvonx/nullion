@@ -1,0 +1,19 @@
+--- sonnet call, 2s, exit 0, prompt 2078 chars, stdout 320 chars
+{"1": {"verdict": "namesake", "about": "Turing machines, theoretical computation model"},
+"2": {"verdict": "own", "about": "PowerVR SGX GPU programming and development"},
+"3": {"verdict": "parent", "about": "Intel Xeon Phi Knights Landing processors"},
+"4": {"verdict": "namesake", "about": "Latte PHP template engine"}}
+stderr: usage: 2152 in, 139 out
+--- sonnet call, 3s, exit 0, prompt 2439 chars, stdout 612 chars
+{"1": {"verdict": "namesake", "about": "Turing machines, theoretical computation model"}, "2": {"verdict": "parent", "about": "Intel Xeon Phi Knights Landing processors"}, "3": {"verdict": "namesake", "about": "Latte PHP template engine"}}
+
+Wait, check #2: Knights Landing is itself a microarchitecture (Xeon Phi generation), and the tag is about that very thing. Corrected:
+
+{"1": {"verdict": "namesake", "about": "Turing machines, theoretical computation model"}, "2": {"verdict": "own", "about": "Intel Xeon Phi Knights Landing processors"}, "3": {"verdict": "namesake", "about": "Latte PHP template engine"}}
+stderr: usage: 2271 in, 260 out
+--- sonnet call, 3s, exit 0, prompt 2824 chars, stdout 495 chars
+{"1": {"answer": "NVIDIA Turing GPU microarchitecture", "about": "Turing machines, theoretical computation model", "verdict": "namesake"},
+"2": {"answer": "PowerVR SGX GPU microarchitecture", "about": "PowerVR SGX GPU series", "verdict": "own"},
+"3": {"answer": "Intel Knights Landing Xeon Phi processor", "about": "Intel Knights Landing Xeon Phi processors", "verdict": "own"},
+"4": {"answer": "AMD Latte GPU (Wii U graphics chip)", "about": "Latte PHP template engine", "verdict": "namesake"}}
+stderr: usage: 2428 in, 232 out

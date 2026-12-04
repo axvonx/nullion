@@ -1,0 +1,272 @@
+{
+ "reStructuredText\trestructuredtext": {
+  "title": "restructuredtext",
+  "verdict": "own",
+  "about": "reStructuredText lightweight markup language",
+  "answer": "reStructuredText markup language"
+ },
+ "RTF\trtf": {
+  "title": "rtf",
+  "verdict": "own",
+  "about": "Rich Text Format, Microsoft document file format",
+  "answer": "Rich Text Format document format"
+ },
+ "Org-mode\torg-mode": {
+  "title": "org-mode",
+  "verdict": "parent",
+  "about": "Emacs Org-mode notes and planning system",
+  "answer": "Org-mode markup for Emacs"
+ },
+ "MediaWiki\tmediawiki": {
+  "title": "mediawiki",
+  "verdict": "parent",
+  "about": "MediaWiki wiki software package",
+  "answer": "MediaWiki wikitext markup"
+ },
+ "OOXML\topenxml": {
+  "title": "openxml",
+  "verdict": "own",
+  "about": "Microsoft Office Open XML files and SDK",
+  "answer": "Office Open XML (OOXML)"
+ },
+ "DocBook\tdocbook": {
+  "title": "docbook",
+  "verdict": "own",
+  "about": "DocBook structured document system",
+  "answer": "DocBook XML/SGML documentation markup"
+ },
+ "DokuWiki\tdokuwiki": {
+  "title": "dokuwiki",
+  "verdict": "parent",
+  "about": "DokuWiki wiki software in PHP",
+  "answer": "DokuWiki markup syntax"
+ },
+ "Roff\troff": {
+  "title": "roff",
+  "verdict": "own",
+  "about": "Roff family of text formatters",
+  "answer": "Roff text formatting markup family"
+ },
+ "SGML\tsgml": {
+  "title": "sgml",
+  "verdict": "own",
+  "about": "SGML, precursor to XML and HTML",
+  "answer": "Standard Generalized Markup Language"
+ },
+ "BBCode\tbbcode": {
+  "title": "bbcode",
+  "verdict": "own",
+  "about": "Bulletin Board Code lightweight markup",
+  "answer": "BBCode forum markup language"
+ },
+ "AsciiDoc\tasciidoc": {
+  "title": "asciidoc",
+  "verdict": "own",
+  "about": "AsciiDoc lightweight markup format",
+  "answer": "AsciiDoc lightweight markup language"
+ },
+ "wikitext\twiki-markup": {
+  "title": "wiki-markup",
+  "verdict": "own",
+  "about": "Wikitext wiki markup language",
+  "answer": "Wikitext (MediaWiki markup)"
+ },
+ "wikitext\twikitext": {
+  "title": "wikitext",
+  "verdict": "own",
+  "about": "Wikitext markup used on MediaWiki sites",
+  "answer": "Wikitext (MediaWiki markup)"
+ },
+ "POD\tperl-pod": {
+  "title": "perl-pod",
+  "verdict": "own",
+  "about": "Perl Plain Old Documentation markup",
+  "answer": "Perl POD documentation markup"
+ },
+ "Texinfo\ttexinfo": {
+  "title": "texinfo",
+  "verdict": "own",
+  "about": "Texinfo GNU documentation typesetting syntax",
+  "answer": "Texinfo documentation format"
+ },
+ "MathML\tmathml": {
+  "title": "mathml",
+  "verdict": "own",
+  "about": "MathML, XML for mathematical notation",
+  "answer": "Mathematical Markup Language"
+ },
+ "MusicXML\tmusicxml": {
+  "title": "musicxml",
+  "verdict": "own",
+  "about": "MusicXML digital sheet music format",
+  "answer": "MusicXML sheet music format"
+ },
+ "AsciiMath\tasciimath": {
+  "title": "asciimath",
+  "verdict": "own",
+  "about": "ASCIIMath, ASCII math to MathML tool",
+  "answer": "AsciiMath math notation markup"
+ },
+ "XForms\txforms": {
+  "title": "xforms",
+  "verdict": "own",
+  "about": "XForms XML web forms specification",
+  "answer": "XForms XML web forms specification"
+ },
+ "VRML\tvrml": {
+  "title": "vrml",
+  "verdict": "own",
+  "about": "VRML 3D markup language",
+  "answer": "Virtual Reality Modeling Language"
+ },
+ "SSML\tssml": {
+  "title": "ssml",
+  "verdict": "own",
+  "about": "SSML speech synthesis web standard",
+  "answer": "Speech Synthesis Markup Language"
+ },
+ "VoiceXML\tvoicexml": {
+  "title": "voicexml",
+  "verdict": "own",
+  "about": "VoiceXML audio dialog language",
+  "answer": "VoiceXML audio dialog markup"
+ },
+ "VoiceXML\tvxml": {
+  "title": "vxml",
+  "verdict": "own",
+  "about": "VoiceXML audio dialog language",
+  "answer": "VoiceXML audio dialog markup"
+ },
+ "TWiki\ttwiki": {
+  "title": "twiki",
+  "verdict": "parent",
+  "about": "TWiki open source enterprise wiki",
+  "answer": "TWiki markup language"
+ },
+ "TikiWiki\ttiki-wiki": {
+  "title": "tiki-wiki",
+  "verdict": "parent",
+  "about": "Tiki Wiki CMS Groupware",
+  "answer": "TikiWiki markup syntax"
+ },
+ "TikiWiki\ttikiwiki": {
+  "title": "tikiwiki",
+  "verdict": "parent",
+  "about": "Tiki Wiki CMS Groupware",
+  "answer": "TikiWiki markup syntax"
+ },
+ "AIML\taiml": {
+  "title": "aiml",
+  "verdict": "own",
+  "about": "AIML XML dialect for chatbots",
+  "answer": "Artificial Intelligence Markup Language"
+ },
+ "OPML\topml": {
+  "title": "opml",
+  "verdict": "own",
+  "about": "OPML XML outline format",
+  "answer": "Outline Processor Markup Language"
+ },
+ "GraphML\tgraphml": {
+  "title": "graphml",
+  "verdict": "own",
+  "about": "GraphML XML graph file format",
+  "answer": "GraphML graph file format"
+ },
+ "OpenDocument\topendocument": {
+  "title": "opendocument",
+  "verdict": "own",
+  "about": "OpenDocument Format XML office file formats",
+  "answer": "OpenDocument XML file format"
+ },
+ "XAML\txaml": {
+  "title": "xaml",
+  "verdict": "own",
+  "about": "XAML declarative XML-based language",
+  "answer": "Extensible Application Markup Language"
+ },
+ "XWiki\txwiki": {
+  "title": "xwiki",
+  "verdict": "parent",
+  "about": "XWiki wiki software and platform",
+  "answer": "XWiki markup syntax"
+ },
+ "SMIL\tsmil": {
+  "title": "smil",
+  "verdict": "own",
+  "about": "SMIL multimedia presentation markup language",
+  "answer": "Synchronized Multimedia Integration Language"
+ },
+ "SBML\tsbml": {
+  "title": "sbml",
+  "verdict": "own",
+  "about": "SBML biological model interchange format",
+  "answer": "Systems Biology Markup Language"
+ },
+ "Collaborative Application Markup Language\tcaml": {
+  "title": "caml",
+  "verdict": "own",
+  "about": "CAML, SharePoint XML markup language",
+  "answer": "Collaborative Application Markup Language"
+ },
+ "DARPA Agent Markup Language\tdaml": {
+  "title": "daml",
+  "verdict": "namesake",
+  "about": "Daml smart contract language",
+  "answer": "DARPA Agent Markup Language"
+ },
+ "DGML\tdgml": {
+  "title": "dgml",
+  "verdict": "own",
+  "about": "DGML XML directed graph format",
+  "answer": "Directed Graph Markup Language"
+ },
+ "FXML\tfxml": {
+  "title": "fxml",
+  "verdict": "own",
+  "about": "FXML XML language for JavaFX UI",
+  "answer": "FXML JavaFX UI markup"
+ },
+ "International Development Markup Language\tidml": {
+  "title": "idml",
+  "verdict": "namesake",
+  "about": "InDesign Markup Language, InDesign XML format",
+  "answer": "International Development Markup Language"
+ },
+ "Predictive Model Markup Language\tpmml": {
+  "title": "pmml",
+  "verdict": "own",
+  "about": "PMML XML predictive model markup",
+  "answer": "Predictive Model Markup Language"
+ },
+ "SyncML\tsyncml": {
+  "title": "syncml",
+  "verdict": "own",
+  "about": "SyncML data synchronization standard",
+  "answer": "Synchronization Markup Language"
+ },
+ "XSL Formatting Objects\txsl-fo": {
+  "title": "xsl-fo",
+  "verdict": "own",
+  "about": "XSL-FO XML document formatting markup",
+  "answer": "XSL Formatting Objects"
+ },
+ "troff\ttroff": {
+  "title": "troff",
+  "verdict": "own",
+  "about": "troff typesetting language",
+  "answer": "troff typesetting language"
+ },
+ "FpML\tfpml": {
+  "title": "fpml",
+  "verdict": "own",
+  "about": "FpML financial XML message standard",
+  "answer": "Financial products Markup Language"
+ },
+ "Microsoft Assistance Markup Language\tmaml": {
+  "title": "maml",
+  "verdict": "own",
+  "about": "MAML XML for Windows help files",
+  "answer": "Microsoft Assistance Markup Language"
+ }
+}

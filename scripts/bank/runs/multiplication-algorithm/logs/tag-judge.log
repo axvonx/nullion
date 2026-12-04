@@ -1,0 +1,6 @@
+--- sonnet call, 1s, exit 0, prompt 1531 chars, stdout 81 chars
+{"1": {"verdict": "own", "about": "Montgomery modular multiplication algorithm"}}
+stderr: usage: 1958 in, 37 out
+--- sonnet call, 2s, exit 0, prompt 2277 chars, stdout 171 chars
+{"1": {"answer": "Montgomery multiplication, modular multiplication algorithm", "about": "Montgomery modular multiplication algorithm for large moduli", "verdict": "own"}}
+stderr: usage: 2234 in, 68 out

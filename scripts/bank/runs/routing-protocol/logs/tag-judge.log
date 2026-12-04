@@ -1,0 +1,12 @@
+--- sonnet call, 2s, exit 0, prompt 1977 chars, stdout 303 chars
+{"1": {"verdict": "own", "about": "OSPF link-state interior routing protocol"}, "2": {"verdict": "namesake", "about": "Dymo label printer SDK"}, "3": {"verdict": "namesake", "about": "Babel JavaScript compiler"}, "4": {"verdict": "namesake", "about": "Real-Time Messaging Protocol for media streaming"}}
+stderr: usage: 2186 in, 138 out
+--- sonnet call, 2s, exit 0, prompt 2202 chars, stdout 243 chars
+{"1": {"verdict": "namesake", "about": "Dymo label printer SDK"}, "2": {"verdict": "namesake", "about": "Babel JavaScript compiler (ES6+ to ES5)"}, "3": {"verdict": "namesake", "about": "Real-Time Messaging Protocol for multimedia streaming"}}
+stderr: usage: 2253 in, 119 out
+--- sonnet call, 2s, exit 0, prompt 2723 chars, stdout 504 chars
+{"1": {"answer": "OSPF link-state routing protocol", "about": "OSPF link-state interior routing protocol", "verdict": "own"},
+"2": {"answer": "DYMO mobile ad hoc routing protocol", "about": "Dymo label printer SDK", "verdict": "namesake"},
+"3": {"answer": "Babel distance-vector routing protocol", "about": "Babel JavaScript compiler", "verdict": "namesake"},
+"4": {"answer": "Routing Table Maintenance Protocol (AppleTalk)", "about": "Real-Time Messaging Protocol for streaming", "verdict": "namesake"}}
+stderr: usage: 2462 in, 225 out

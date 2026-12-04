@@ -1,0 +1,32 @@
+{
+ "js-beautify\tjs-beautify": {
+  "title": "js-beautify",
+  "verdict": "own",
+  "about": "js-beautify, JavaScript beautifier/reformatter",
+  "answer": "js-beautify JavaScript code beautifier"
+ },
+ "uncrustify\tuncrustify": {
+  "title": "uncrustify",
+  "verdict": "own",
+  "about": "Uncrustify source code beautifier",
+  "answer": "Uncrustify source code beautifier"
+ },
+ "scalafmt\tscalafmt": {
+  "title": "scalafmt",
+  "verdict": "own",
+  "about": "Scalafmt, a Scala formatter",
+  "answer": "Scalafmt Scala code formatter"
+ },
+ "perltidy\tperl-tidy": {
+  "title": "perl-tidy",
+  "verdict": "own",
+  "about": "Perl::Tidy, Perl source beautifier",
+  "answer": "perltidy Perl source code formatter"
+ },
+ "goimports\tgoimports": {
+  "title": "goimports",
+  "verdict": "own",
+  "about": "goimports Go tool for formatting and imports",
+  "answer": "goimports Go formatter and import fixer"
+ }
+}

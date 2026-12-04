@@ -1,0 +1,19 @@
+--- sonnet call, 2s, exit 0, prompt 2441 chars, stdout 480 chars
+{"1": {"verdict": "parent", "about": "receiving/sending endpoints in networked logic generally"},
+"2": {"verdict": "namesake", "about": "limiting data size, rate, or resource usage"},
+"3": {"verdict": "namesake", "about": "system resource limits, generic"},
+"4": {"verdict": "parent", "about": "numerical network device IP addresses"},
+"5": {"verdict": "own", "about": "Kubernetes CSI driver"},
+"6": {"verdict": "parent", "about": "certificate signing requests in PKI generally"}}
+stderr: usage: 2340 in, 197 out
+--- sonnet call, 2s, exit 0, prompt 2793 chars, stdout 455 chars
+{"1": {"verdict": "parent", "about": "Generic network/service endpoints in software"}, "2": {"verdict": "namesake", "about": "Limiting data size, value, rate or resources"}, "3": {"verdict": "namesake", "about": "Resource limits (ulimit, system limits) generally"}, "4": {"verdict": "parent", "about": "Numerical network address labels for devices (IPv4/IPv6)"}, "5": {"verdict": "parent", "about": "Certificate signing requests in general (PKI, X.509)"}}
+stderr: usage: 2455 in, 189 out
+--- sonnet call, 4s, exit 0, prompt 3187 chars, stdout 958 chars
+{"1": {"answer": "Kubernetes Endpoints resource (service backends)", "about": "General endpoints in sending/receiving logic, e.g. web APIs", "verdict": "namesake"},
+"2": {"answer": "Kubernetes LimitRange resource constraining resource usage", "about": "Limits on data or resources, e.g. rate, CPU", "verdict": "namesake"},
+"3": {"answer": "Kubernetes LimitRange resource constraining resource usage", "about": "Limits of resources or quotas, generally", "verdict": "namesake"},
+"4": {"answer": "Kubernetes IPAddress resource (service IP allocation)", "about": "Numerical network device addresses under Internet Protocol", "verdict": "parent"},
+"5": {"answer": "Kubernetes CSIDriver resource describing a CSI driver", "about": "Kubernetes CSI (Container Storage Interface) drivers", "verdict": "own"},
+"6": {"answer": "Kubernetes CertificateSigningRequest resource", "about": "Certificate signing requests (CSRs) for X.509 certificates", "verdict": "parent"}}
+stderr: usage: 2616 in, 396 out

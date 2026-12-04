@@ -1,0 +1,26 @@
+{
+ "tcsh\ttcsh": {
+  "title": "tcsh",
+  "verdict": "own",
+  "about": "tcsh, enhanced Berkeley C shell",
+  "answer": "tcsh, enhanced C shell"
+ },
+ "hotwire\thotwire": {
+  "title": "hotwire",
+  "verdict": "own",
+  "about": "Hotwire shell, or possibly Hotwire web framework",
+  "answer": "Hotwire, Python-based object-oriented shell"
+ },
+ "rc\trc": {
+  "title": "rc",
+  "verdict": "parent",
+  "about": "rc startup files and the Plan 9 shell",
+  "answer": "rc, the Plan 9 shell"
+ },
+ "rc\trc-shell": {
+  "title": "rc-shell",
+  "verdict": "own",
+  "about": "rc, Plan 9/Version 10 Unix shell",
+  "answer": "rc, the Plan 9 shell"
+ }
+}

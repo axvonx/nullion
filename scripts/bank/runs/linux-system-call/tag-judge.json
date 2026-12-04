@@ -1,0 +1,110 @@
+{
+ "seccomp\tseccomp": {
+  "title": "seccomp",
+  "verdict": "own",
+  "about": "Linux Secure Computing Mode syscall filtering facility",
+  "answer": "seccomp system call (Linux secure computing)"
+ },
+ "syslog\tsyslog": {
+  "title": "syslog",
+  "verdict": "namesake",
+  "about": "Standard for logging program messages",
+  "answer": "syslog system call (kernel log access)"
+ },
+ "umask\tumask": {
+  "title": "umask",
+  "verdict": "own",
+  "about": "File mode creation mask and its function",
+  "answer": "umask system call (file creation mask)"
+ },
+ "_sysctl\tsysctl": {
+  "title": "sysctl",
+  "verdict": "parent",
+  "about": "Unix interface for kernel parameters, sysctl",
+  "answer": "_sysctl system call (kernel parameters)"
+ },
+ "sysfs\tsysfs": {
+  "title": "sysfs",
+  "verdict": "parent",
+  "about": "Linux virtual filesystem exporting kernel data",
+  "answer": "sysfs system call (filesystem type index)"
+ },
+ "stty\tstty": {
+  "title": "stty",
+  "verdict": "own",
+  "about": "Command setting terminal options",
+  "answer": "stty (terminal settings command)"
+ },
+ "setgid\tsetgid": {
+  "title": "setgid",
+  "verdict": "parent",
+  "about": "Setgid permission bit on executables/directories",
+  "answer": "setgid system call"
+ },
+ "unshare\tunshare": {
+  "title": "unshare",
+  "verdict": "own",
+  "about": "Linux unshare command and syscall, namespaces",
+  "answer": "unshare system call"
+ },
+ "vfork\tvfork": {
+  "title": "vfork",
+  "verdict": "own",
+  "about": "vfork() C function for forking processes",
+  "answer": "vfork system call"
+ },
+ "getrusage\tgetrusage": {
+  "title": "getrusage",
+  "verdict": "own",
+  "about": "getrusage resource usage function",
+  "answer": "getrusage system call"
+ },
+ "msgrcv\tmsgrcv": {
+  "title": "msgrcv",
+  "verdict": "own",
+  "about": "System call receiving message queue messages",
+  "answer": "msgrcv system call"
+ },
+ "breakpoint\tbreakpoints": {
+  "title": "breakpoints",
+  "verdict": "namesake",
+  "about": "Debugger breakpoints suspending program execution",
+  "answer": "breakpoint system call (x86 int3 trap)"
+ },
+ "socketpair\tsocketpair": {
+  "title": "socketpair",
+  "verdict": "own",
+  "about": "socketpair() creating connected socket pairs",
+  "answer": "socketpair system call"
+ },
+ "setitimer\tsetitimer": {
+  "title": "setitimer",
+  "verdict": "own",
+  "about": "setitimer interval timer function",
+  "answer": "setitimer system call"
+ },
+ "setsid\tsetsid": {
+  "title": "setsid",
+  "verdict": "own",
+  "about": "POSIX call creating new session",
+  "answer": "setsid system call"
+ },
+ "sigprocmask\tsigprocmask": {
+  "title": "sigprocmask",
+  "verdict": "own",
+  "about": "sigprocmask signal mask function",
+  "answer": "rt_sigprocmask system call"
+ },
+ "sysinfo\tsysinfo": {
+  "title": "sysinfo",
+  "verdict": "own",
+  "about": "sysinfo system information function",
+  "answer": "sysinfo system call"
+ },
+ "fallocate\tfallocate": {
+  "title": "fallocate",
+  "verdict": "own",
+  "about": "fallocate file space preallocation function",
+  "answer": "fallocate system call"
+ }
+}

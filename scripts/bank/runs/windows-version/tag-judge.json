@@ -1,0 +1,104 @@
+{
+ "Windows Phone\twindows-phone": {
+  "title": "windows-phone",
+  "verdict": "own",
+  "about": "Microsoft's Windows Phone mobile OS and development",
+  "answer": "Windows Phone"
+ },
+ "Windows XP Embedded\twindows-xp-embedded": {
+  "title": "windows-xp-embedded",
+  "verdict": "own",
+  "about": "Windows XP Embedded (XPe), componentized XP",
+  "answer": "Windows XP Embedded"
+ },
+ "Windows Phone 7\twindows-phone": {
+  "title": "windows-phone",
+  "verdict": "parent",
+  "about": "Windows Phone mobile OS (superuser, general)",
+  "answer": "Windows Phone 7"
+ },
+ "Windows Phone 7\twindows-phone-7": {
+  "title": "windows-phone-7",
+  "verdict": "own",
+  "about": "Windows Phone version 7.x",
+  "answer": "Windows Phone 7"
+ },
+ "Windows Mobile 6.5\twindows-mobile-6.5": {
+  "title": "windows-mobile-6.5",
+  "verdict": "own",
+  "about": "Windows Mobile 6.5 OS for PDAs/smartphones",
+  "answer": "Windows Mobile 6.5"
+ },
+ "Windows Phone 8\twindows-phone-8": {
+  "title": "windows-phone-8",
+  "verdict": "own",
+  "about": "Windows Phone 8 operating system version",
+  "answer": "Windows Phone 8"
+ },
+ "Windows Phone 8.1\twindows-phone-8.1": {
+  "title": "windows-phone-8.1",
+  "verdict": "own",
+  "about": "Windows Phone 8.1 operating system update",
+  "answer": "Windows Phone 8.1"
+ },
+ "Cairo\tcairo": {
+  "title": "cairo",
+  "verdict": "namesake",
+  "about": "Cairo vector graphics library",
+  "answer": "Cairo"
+ },
+ "Windows Phone 7.5\twindows-phone-7": {
+  "title": "windows-phone-7",
+  "verdict": "own",
+  "about": "Windows Phone version 7.x",
+  "answer": "Windows Phone 7.5"
+ },
+ "Windows Phone 7.5\twindows-phone-7.1": {
+  "title": "windows-phone-7.1",
+  "verdict": "own",
+  "about": "Windows Phone 7.1 (marketed as 7.5)",
+  "answer": "Windows Phone 7.5"
+ },
+ "Windows Embedded Compact\twindows-embedded-compact": {
+  "title": "windows-embedded-compact",
+  "verdict": "own",
+  "about": "Windows Embedded Compact, formerly Windows CE",
+  "answer": "Windows Embedded Compact"
+ },
+ "Windows Mobile 5.0\twindows-mobile-5.0": {
+  "title": "windows-mobile-5.0",
+  "verdict": "own",
+  "about": "Windows Mobile 5 handheld operating system",
+  "answer": "Windows Mobile 5.0"
+ },
+ "Windows Mobile 6.1\twindows-mobile-6.1": {
+  "title": "windows-mobile-6.1",
+  "verdict": "own",
+  "about": "Windows Mobile 6.1 platform upgrade",
+  "answer": "Windows Mobile 6.1"
+ },
+ "Windows Home Server\twindows-home-server": {
+  "title": "windows-home-server",
+  "verdict": "own",
+  "about": "Microsoft Windows Home Server operating system",
+  "answer": "Windows Home Server"
+ },
+ "Windows RT\twindows-rt": {
+  "title": "windows-rt",
+  "verdict": "own",
+  "about": "Windows RT, Windows 8 for ARM",
+  "answer": "Windows RT"
+ },
+ "Windows Embedded Standard\twindows-embedded-standard": {
+  "title": "windows-embedded-standard",
+  "verdict": "own",
+  "about": "Windows Embedded Standard operating system",
+  "answer": "Windows Embedded Standard"
+ },
+ "Neptune\tneptune": {
+  "title": "neptune",
+  "verdict": "namesake",
+  "about": "deepsense.ai machine learning lab Neptune",
+  "answer": "Neptune"
+ }
+}

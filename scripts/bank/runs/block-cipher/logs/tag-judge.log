@@ -1,0 +1,19 @@
+--- sonnet call, 2s, exit 0, prompt 2253 chars, stdout 504 chars
+{"1": {"verdict": "namesake", "about": "Redoc OpenAPI documentation renderer"}, "2": {"verdict": "namesake", "about": "SQL Server Multiple Active Result Sets feature"}, "3": {"verdict": "namesake", "about": "Grafana Loki log aggregation system"}, "4": {"verdict": "namesake", "about": "Loki log aggregation system"}, "5": {"verdict": "namesake", "about": "ARC2 PHP RDF library"}, "6": {"verdict": "own", "about": "XTEA block cipher"}, "7": {"verdict": "own", "about": "XXTEA corrected block TEA cipher"}}
+stderr: usage: 2307 in, 237 out
+--- sonnet call, 4s, exit 0, prompt 2329 chars, stdout 398 chars
+{"1": {"verdict": "namesake", "about": "Redoc, OpenAPI documentation renderer by Redocly"},
+"2": {"verdict": "namesake", "about": "SQL Server Multiple Active Result Sets feature"},
+"3": {"verdict": "namesake", "about": "Grafana Loki log aggregation system"},
+"4": {"verdict": "namesake", "about": "Loki log aggregation system"},
+"5": {"verdict": "namesake", "about": "ARC2 PHP RDF/SPARQL library"}}
+stderr: usage: 2302 in, 423 out
+--- sonnet call, 3s, exit 0, prompt 2999 chars, stdout 790 chars
+{"1": {"answer": "REDOC block cipher", "about": "Redoc OpenAPI documentation generator", "verdict": "namesake"},
+"2": {"answer": "MARS block cipher (IBM AES finalist)", "about": "SQL Server Multiple Active Result Sets feature", "verdict": "namesake"},
+"3": {"answer": "LOKI block cipher family", "about": "Grafana Loki log aggregation system", "verdict": "namesake"},
+"4": {"answer": "LOKI block cipher family", "about": "Grafana Loki log aggregation system", "verdict": "namesake"},
+"5": {"answer": "RC2 block cipher (Rivest Cipher 2)", "about": "ARC2 PHP RDF library", "verdict": "namesake"},
+"6": {"answer": "XTEA block cipher", "about": "XTEA block cipher", "verdict": "own"},
+"7": {"answer": "XXTEA block cipher", "about": "XXTEA block cipher (Corrected Block TEA)", "verdict": "own"}}
+stderr: usage: 2583 in, 367 out

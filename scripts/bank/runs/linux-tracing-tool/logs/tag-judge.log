@@ -1,0 +1,25 @@
+--- sonnet call, 3s, exit 0, prompt 2924 chars, stdout 707 chars
+{"1": {"verdict": "own", "about": "strace system call tracing tool"},
+"2": {"verdict": "own", "about": "tcpdump command-line packet analyzer"},
+"3": {"verdict": "own", "about": "OProfile Linux profiling system"},
+"4": {"verdict": "namesake", "about": "Java threads and concurrency"},
+"5": {"verdict": "namesake", "about": "computer resuming from sleep or hibernation"},
+"6": {"verdict": "namesake", "about": "resuming suspended threads, processes, or systems"},
+"7": {"verdict": "namesake", "about": "Java java.util.concurrent.Flow reactive-streams classes"},
+"8": {"verdict": "own", "about": "blktrace block layer I/O tracing"},
+"9": {"verdict": "own", "about": "Linux uprobes user-space dynamic tracing"}}
+stderr: usage: 2488 in, 306 out
+--- sonnet call, 5s, exit 0, prompt 2408 chars, stdout 355 chars
+{"1": {"verdict": "parent", "about": "Java threads and concurrency in general"}, "2": {"verdict": "namesake", "about": "computer resuming from sleep or hibernation"}, "3": {"verdict": "parent", "about": "resuming suspended threads, processes, or the OS"}, "4": {"verdict": "namesake", "about": "Java's java.util.concurrent.Flow reactive-streams classes"}}
+stderr: usage: 2275 in, 574 out
+--- sonnet call, 4s, exit 0, prompt 3670 chars, stdout 1149 chars
+{"1": {"answer": "strace, Linux system call tracer", "about": "strace, system call tracing tool", "verdict": "own"},
+"2": {"answer": "tcpdump, command-line packet analyzer", "about": "tcpdump packet analyzer", "verdict": "own"},
+"3": {"answer": "OProfile, Linux system profiler", "about": "OProfile Linux profiling system", "verdict": "own"},
+"4": {"answer": "javathreads, Java threading (not a tracing tool)", "about": "Java threads and concurrency", "verdict": "namesake"},
+"5": {"answer": "wakeup, a tracing tool of that name", "about": "computer resuming from sleep or hibernation", "verdict": "namesake"},
+"6": {"answer": "wakeup, a tracing tool of that name", "about": "resuming suspended threads, processes or systems", "verdict": "namesake"},
+"7": {"answer": "javaflow, Java continuations library", "about": "java.util.concurrent.Flow reactive streams classes", "verdict": "namesake"},
+"8": {"answer": "blktrace, Linux block layer I/O tracer", "about": "blktrace block layer IO tracing", "verdict": "own"},
+"9": {"answer": "uprobes, Linux user-space probing mechanism", "about": "Linux uprobes user-space dynamic tracing", "verdict": "own"}}
+stderr: usage: 2764 in, 482 out

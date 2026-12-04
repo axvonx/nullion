@@ -1,0 +1,464 @@
+{
+ "XMPP\txmpp": {
+  "title": "xmpp",
+  "verdict": "own",
+  "about": "XMPP protocol",
+  "answer": "XMPP instant messaging protocol"
+ },
+ "AMQP\tamqp": {
+  "title": "amqp",
+  "verdict": "own",
+  "about": "AMQP messaging standard",
+  "answer": "AMQP messaging protocol"
+ },
+ "Modbus\tmodbus": {
+  "title": "modbus",
+  "verdict": "own",
+  "about": "Modbus communications protocol",
+  "answer": "Modbus serial protocol"
+ },
+ "OpenID\topenid": {
+  "title": "openid",
+  "verdict": "own",
+  "about": "OpenID decentralized authentication standard",
+  "answer": "OpenID authentication protocol"
+ },
+ "WebDAV\twebdav": {
+  "title": "webdav",
+  "verdict": "own",
+  "about": "WebDAV protocol",
+  "answer": "WebDAV protocol"
+ },
+ "iSCSI\tiscsi": {
+  "title": "iscsi",
+  "verdict": "own",
+  "about": "iSCSI, SCSI over IP",
+  "answer": "iSCSI storage-over-IP protocol"
+ },
+ "RTSP\trtsp": {
+  "title": "rtsp",
+  "verdict": "own",
+  "about": "RTSP streaming control protocol",
+  "answer": "Real Time Streaming Protocol"
+ },
+ "CoAP\tcoap": {
+  "title": "coap",
+  "verdict": "own",
+  "about": "CoAP protocol for constrained devices",
+  "answer": "Constrained Application Protocol"
+ },
+ "IGMP\tigmp": {
+  "title": "igmp",
+  "verdict": "own",
+  "about": "IGMP multicast group protocol",
+  "answer": "Internet Group Management Protocol"
+ },
+ "DTLS\tdtls": {
+  "title": "dtls",
+  "verdict": "own",
+  "about": "DTLS protocol",
+  "answer": "Datagram Transport Layer Security"
+ },
+ "FIX\tfix-protocol": {
+  "title": "fix-protocol",
+  "verdict": "own",
+  "about": "FIX Protocol for trading messages",
+  "answer": "FIX financial messaging protocol"
+ },
+ "Babel\tbabeljs": {
+  "title": "babeljs",
+  "verdict": "namesake",
+  "about": "Babel JavaScript compiler",
+  "answer": "Babel routing protocol"
+ },
+ "Netlink\tnetlink": {
+  "title": "netlink",
+  "verdict": "own",
+  "about": "Linux Netlink IPC protocol",
+  "answer": "Netlink kernel-userspace socket protocol"
+ },
+ "BACnet\tbacnet": {
+  "title": "bacnet",
+  "verdict": "own",
+  "about": "BACnet building automation standard",
+  "answer": "BACnet building automation protocol"
+ },
+ "L2CAP\tl2cap": {
+  "title": "l2cap",
+  "verdict": "own",
+  "about": "Bluetooth L2CAP protocol",
+  "answer": "Bluetooth L2CAP protocol"
+ },
+ "CANopen\tcanopen": {
+  "title": "canopen",
+  "verdict": "own",
+  "about": "CANopen protocol over CAN",
+  "answer": "CANopen protocol"
+ },
+ "BEEP\tbeep": {
+  "title": "beep",
+  "verdict": "namesake",
+  "about": "Beeping or sound, likely audio beep",
+  "answer": "Blocks Extensible Exchange Protocol"
+ },
+ "GELF\tgelf": {
+  "title": "gelf",
+  "verdict": "own",
+  "about": "GELF log format",
+  "answer": "Graylog Extended Log Format"
+ },
+ "SMBus\tsmbus": {
+  "title": "smbus",
+  "verdict": "own",
+  "about": "SMBus system management bus",
+  "answer": "System Management Bus"
+ },
+ "H.323\th.323": {
+  "title": "h.323",
+  "verdict": "own",
+  "about": "ITU-T H.323 protocol suite",
+  "answer": "H.323 protocol suite"
+ },
+ "NETCONF\tnetconf": {
+  "title": "netconf",
+  "verdict": "own",
+  "about": "NETCONF network configuration protocol",
+  "answer": "NETCONF network configuration protocol"
+ },
+ "IS-IS\tisis": {
+  "title": "isis",
+  "verdict": "namesake",
+  "about": "Apache Isis Java framework",
+  "answer": "IS-IS routing protocol"
+ },
+ "L2TP\tl2tp": {
+  "title": "l2tp",
+  "verdict": "own",
+  "about": "L2TP tunneling protocol",
+  "answer": "Layer 2 Tunneling Protocol"
+ },
+ "NetBIOS\tnetbios": {
+  "title": "netbios",
+  "verdict": "own",
+  "about": "NetBIOS name service protocol",
+  "answer": "NetBIOS naming protocol"
+ },
+ "MPLS\tmpls": {
+  "title": "mpls",
+  "verdict": "own",
+  "about": "MPLS label switching",
+  "answer": "Multiprotocol Label Switching"
+ },
+ "VRRP\tvrrp": {
+  "title": "vrrp",
+  "verdict": "own",
+  "about": "VRRP redundancy protocol",
+  "answer": "Virtual Router Redundancy Protocol"
+ },
+ "SMPP\tsmpp": {
+  "title": "smpp",
+  "verdict": "own",
+  "about": "SMPP SMS protocol",
+  "answer": "Short Message Peer-to-Peer protocol"
+ },
+ "RTCP\trtcp": {
+  "title": "rtcp",
+  "verdict": "own",
+  "about": "RTCP, helper protocol for RTP",
+  "answer": "RTP Control Protocol"
+ },
+ "DCOM\tdcom": {
+  "title": "dcom",
+  "verdict": "own",
+  "about": "DCOM distributed component protocol",
+  "answer": "Distributed COM protocol"
+ },
+ "NetFlow\tnetflow": {
+  "title": "netflow",
+  "verdict": "own",
+  "about": "NetFlow IP traffic reporting format",
+  "answer": "Cisco NetFlow traffic reporting format"
+ },
+ "Bootstrap Protocol\tbootp": {
+  "title": "bootp",
+  "verdict": "own",
+  "about": "BOOTP network protocol",
+  "answer": "Bootstrap Protocol (BOOTP)"
+ },
+ "Bootstrap Protocol\tbootstrap-protocol": {
+  "title": "bootstrap-protocol",
+  "verdict": "own",
+  "about": "BOOTP network protocol",
+  "answer": "Bootstrap Protocol (BOOTP)"
+ },
+ "Real-Time Messaging Protocol\trtmp": {
+  "title": "rtmp",
+  "verdict": "own",
+  "about": "RTMP streaming protocol",
+  "answer": "Real-Time Messaging Protocol"
+ },
+ "XML-RPC\txml-rpc": {
+  "title": "xml-rpc",
+  "verdict": "own",
+  "about": "XML-RPC protocol",
+  "answer": "XML-RPC protocol"
+ },
+ "XML-RPC\txmlrpc": {
+  "title": "xmlrpc",
+  "verdict": "own",
+  "about": "XML-RPC protocol",
+  "answer": "XML-RPC protocol"
+ },
+ "Z-Wave\tz-wave": {
+  "title": "z-wave",
+  "verdict": "own",
+  "about": "Z-Wave home automation protocol",
+  "answer": "Z-Wave wireless protocol"
+ },
+ "Fibre Channel\tfibre-channel": {
+  "title": "fibre-channel",
+  "verdict": "own",
+  "about": "Fibre Channel storage networking protocol",
+  "answer": "Fibre Channel storage protocol"
+ },
+ "Ident protocol\tident": {
+  "title": "ident",
+  "verdict": "namesake",
+  "about": "Ident, likely database identity columns or identifiers",
+  "answer": "Ident authentication protocol"
+ },
+ "InterPlanetary File System\tipfs": {
+  "title": "ipfs",
+  "verdict": "own",
+  "about": "IPFS distributed file protocol",
+  "answer": "InterPlanetary File System"
+ },
+ "SPDY\tspdy": {
+  "title": "spdy",
+  "verdict": "own",
+  "about": "SPDY multiplexing protocol",
+  "answer": "SPDY protocol"
+ },
+ "PPTP\tpptp": {
+  "title": "pptp",
+  "verdict": "own",
+  "about": "PPTP tunneling protocol",
+  "answer": "Point-to-Point Tunneling Protocol"
+ },
+ "OpenFlow\topenflow": {
+  "title": "openflow",
+  "verdict": "own",
+  "about": "OpenFlow switch control protocol",
+  "answer": "OpenFlow SDN protocol"
+ },
+ "FastCGI\tfastcgi": {
+  "title": "fastcgi",
+  "verdict": "own",
+  "about": "FastCGI web server interface",
+  "answer": "FastCGI protocol"
+ },
+ "FastCGI\tfcgi": {
+  "title": "fcgi",
+  "verdict": "own",
+  "about": "FastCGI web server interface",
+  "answer": "FastCGI protocol"
+ },
+ "Dante\tdante": {
+  "title": "dante",
+  "verdict": "namesake",
+  "about": "Dante SOCKS proxy server",
+  "answer": "Dante audio-over-IP protocol"
+ },
+ "JXTA\tjxta": {
+  "title": "jxta",
+  "verdict": "own",
+  "about": "JXTA P2P protocols",
+  "answer": "JXTA P2P protocols"
+ },
+ "Online Certificate Status Protocol\tocsp": {
+  "title": "ocsp",
+  "verdict": "own",
+  "about": "OCSP certificate revocation protocol",
+  "answer": "Online Certificate Status Protocol"
+ },
+ "IBM Advanced Program-to-Program Communication\tappcelerator": {
+  "title": "appcelerator",
+  "verdict": "namesake",
+  "about": "Appcelerator mobile development platform",
+  "answer": "IBM APPC protocol"
+ },
+ "Diameter\tdiameter-protocol": {
+  "title": "diameter-protocol",
+  "verdict": "own",
+  "about": "Diameter AAA protocol",
+  "answer": "Diameter AAA protocol"
+ },
+ "DYMO\tdymo": {
+  "title": "dymo",
+  "verdict": "namesake",
+  "about": "Dymo label printer SDK",
+  "answer": "DYMO network protocol"
+ },
+ "DMX512\tdmx512": {
+  "title": "dmx512",
+  "verdict": "own",
+  "about": "DMX512 digital lighting control standard",
+  "answer": "DMX512 lighting control protocol"
+ },
+ "Gemini\tgemini": {
+  "title": "gemini",
+  "verdict": "namesake",
+  "about": "Countersoft Gemini bug-tracking software",
+  "answer": "Gemini internet protocol"
+ },
+ "Next Steps in Signaling\tnsis": {
+  "title": "nsis",
+  "verdict": "namesake",
+  "about": "Nullsoft Scriptable Install System installer",
+  "answer": "NSIS, IETF signaling protocol framework"
+ },
+ "Protected Extensible Authentication Protocol\tpeap": {
+  "title": "peap",
+  "verdict": "own",
+  "about": "Protected Extensible Authentication Protocol (PEAP)",
+  "answer": "PEAP authentication protocol"
+ },
+ "SPNEGO\tspnego": {
+  "title": "spnego",
+  "verdict": "own",
+  "about": "SPNEGO GSSAPI negotiation mechanism",
+  "answer": "SPNEGO, GSSAPI negotiation mechanism"
+ },
+ "Secure Socket Tunneling Protocol\tsstp": {
+  "title": "sstp",
+  "verdict": "own",
+  "about": "SSTP VPN tunneling protocol",
+  "answer": "Secure Socket Tunneling Protocol (SSTP)"
+ },
+ "SAE J1939\tj1939": {
+  "title": "j1939",
+  "verdict": "own",
+  "about": "SAE J1939 vehicle communication standard",
+  "answer": "SAE J1939 CAN-based vehicle protocol"
+ },
+ "CredSSP\tcredssp": {
+  "title": "credssp",
+  "verdict": "own",
+  "about": "CredSSP Windows security support provider",
+  "answer": "CredSSP credential delegation protocol"
+ },
+ "DICT\tdict": {
+  "title": "dict",
+  "verdict": "own",
+  "about": "DICT, likely the dictionary protocol/clients",
+  "answer": "DICT dictionary network protocol"
+ },
+ "DICT\tdictionary": {
+  "title": "dictionary",
+  "verdict": "namesake",
+  "about": "Dictionary key-value mapping data structure",
+  "answer": "DICT dictionary network protocol"
+ },
+ "SASL\tsasl": {
+  "title": "sasl",
+  "verdict": "own",
+  "about": "Simple Authentication and Security Layer",
+  "answer": "SASL authentication framework"
+ },
+ "LACP\tlacp": {
+  "title": "lacp",
+  "verdict": "own",
+  "about": "LACP link aggregation protocol",
+  "answer": "Link Aggregation Control Protocol"
+ },
+ "SCTP\tsctp": {
+  "title": "sctp",
+  "verdict": "own",
+  "about": "SCTP transport layer protocol",
+  "answer": "Stream Control Transmission Protocol"
+ },
+ "SDLC\tsdlc": {
+  "title": "sdlc",
+  "verdict": "namesake",
+  "about": "Software development lifecycle methodology",
+  "answer": "Synchronous Data Link Control protocol"
+ },
+ "RFCOMM\trfcomm": {
+  "title": "rfcomm",
+  "verdict": "own",
+  "about": "RFCOMM Bluetooth serial port protocol",
+  "answer": "RFCOMM Bluetooth serial emulation protocol"
+ },
+ "ZMODEM\tzmodem": {
+  "title": "zmodem",
+  "verdict": "own",
+  "about": "ZMODEM file transfer protocol",
+  "answer": "ZMODEM file transfer protocol"
+ },
+ "ICAP\ticap": {
+  "title": "icap",
+  "verdict": "own",
+  "about": "ICAP proxy content adaptation protocol",
+  "answer": "Internet Content Adaptation Protocol"
+ },
+ "HSRP\thsrp": {
+  "title": "hsrp",
+  "verdict": "own",
+  "about": "HSRP Cisco gateway redundancy protocol",
+  "answer": "Hot Standby Router Protocol"
+ },
+ "6LoWPAN\t6lowpan": {
+  "title": "6lowpan",
+  "verdict": "own",
+  "about": "6LoWPAN IPv6 over low-power networks",
+  "answer": "6LoWPAN IPv6 low-power protocol"
+ },
+ "EIGRP\teigrp": {
+  "title": "eigrp",
+  "verdict": "own",
+  "about": "EIGRP Cisco routing protocol",
+  "answer": "Enhanced Interior Gateway Routing Protocol"
+ },
+ "DNP3\tdnp3": {
+  "title": "dnp3",
+  "verdict": "own",
+  "about": "DNP3 process automation communications protocols",
+  "answer": "DNP3 utility automation protocol"
+ },
+ "Open Archives Initiative Protocol for Metadata Harvesting\toai-pmh": {
+  "title": "oai-pmh",
+  "verdict": "own",
+  "about": "OAI-PMH metadata harvesting protocol",
+  "answer": "OAI-PMH metadata harvesting protocol"
+ },
+ "Digital Audio Access Protocol\tdaap": {
+  "title": "daap",
+  "verdict": "own",
+  "about": "DAAP iTunes media sharing protocol",
+  "answer": "Apple's Digital Audio Access Protocol"
+ },
+ "Peer Name Resolution Protocol\tpnrp": {
+  "title": "pnrp",
+  "verdict": "own",
+  "about": "Microsoft PNRP peer-to-peer name resolution",
+  "answer": "Peer Name Resolution Protocol"
+ },
+ "Portmap\tportmap": {
+  "title": "portmap",
+  "verdict": "own",
+  "about": "Portmap RPC port mapper service",
+  "answer": "Portmap RPC port mapper service"
+ },
+ "Reliable User Datagram Protocol\trudp": {
+  "title": "rudp",
+  "verdict": "own",
+  "about": "RUDP reliable UDP transport protocol",
+  "answer": "Reliable User Datagram Protocol"
+ },
+ "Simple Certificate Enrollment Protocol\tscep": {
+  "title": "scep",
+  "verdict": "own",
+  "about": "SCEP certificate enrollment protocol",
+  "answer": "Simple Certificate Enrollment Protocol"
+ }
+}

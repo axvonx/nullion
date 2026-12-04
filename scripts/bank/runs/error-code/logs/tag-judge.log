@@ -1,0 +1,6 @@
+--- sonnet call, 1s, exit 0, prompt 1581 chars, stdout 78 chars
+{"1": {"verdict": "own", "about": "Adler-32 checksum algorithm used in zlib"}}
+stderr: usage: 2001 in, 40 out
+--- sonnet call, 1s, exit 0, prompt 2327 chars, stdout 119 chars
+{"1": {"answer": "Adler-32 checksum algorithm", "about": "Adler-32 checksum algorithm used in zlib", "verdict": "own"}}
+stderr: usage: 2277 in, 59 out

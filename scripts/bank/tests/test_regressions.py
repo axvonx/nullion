@@ -1153,6 +1153,114 @@ class LinkJudge(unittest.TestCase):
             self.assertEqual(json.loads(deny.read_text()), {"x": {"EGO": ["Codemasters"], "Jade": ["Ubisoft_Montpellier"]}})
 
 
+class NotThisTag(unittest.TestCase):
+    """Stack Exchange tags are matched by name, so a tag can be a namesake's (owner, 2026-12-04): the malware Mozart
+    held Memory leak on the 80 questions of [mozart], the Mozart/Oz programming system's tag; the top-level domain
+    "ls" on the 3,117 of the command's. link-judge.py --tags finds them, not-this-tag.json holds them, score.py obeys."""
+
+    @staticmethod
+    def se():
+        sys.path.insert(0, str(ROOT / "scripts" / "sources"))
+        import common  # pyright: ignore[reportMissingImports]
+        se = object.__new__(common.StackExchange)
+        se.counts = {"stackoverflow": {"mozart": 80, "oz": 300, "sapcommercecloud": 2228}, "unix": {"mozart": 2}}
+        se.names = {"stackoverflow": {"mozart": "mozart", "oz": "oz", "sapcommercecloud": "sap-commerce-cloud"}, "unix": {"mozart": "mozart"}}
+        se.syn = {"stackoverflow": {"hybris": "sapcommercecloud"}, "unix": {}}
+        return se
+
+    def test_a_denied_tag_counts_for_nothing_and_the_next_one_takes_its_place(self):
+        se, sites = self.se(), ["stackoverflow", "unix"]
+        self.assertEqual(se.candidates({"mozart", "oz", "nosuch"}, sites), {"stackoverflow": {"mozart": 80, "oz": 300}, "unix": {"mozart": 2}})
+        self.assertEqual(se.tags({"mozart", "oz"}, sites), {"stackoverflow": ("oz", 300), "unix": ("mozart", 2)})
+        self.assertEqual(se.count({"mozart", "oz"}, sites), (302, {"stackoverflow": 300, "unix": 2}))  # as before
+        self.assertEqual(se.tags({"mozart", "oz"}, sites, {"oz"}), {"stackoverflow": ("mozart", 80), "unix": ("mozart", 2)})
+        self.assertEqual(se.tags({"mozart"}, sites, {"mozart"}), {})
+        self.assertEqual(se.tags({"hybris"}, sites), {"stackoverflow": ("sap-commerce-cloud", 2228)})  # a synonym's target
+        self.assertEqual(se.tags({"hybris"}, sites, {"sapcommercecloud"}), {})
+
+    def test_the_scorer_leaves_a_denied_tags_questions_out(self):
+        import score as S  # pyright: ignore[reportMissingImports]
+        ev = object.__new__(S.Evidence)
+        ev.links, ev.found, ev.short_names, ev.dict_words, ev.families, ev.repo_of, ev.repos, ev.clicks = {}, {}, {}, set(), {}, {}, {}, {}
+        ev.se, ev.denied_tags = self.se(), {}
+        a = {"name": "Mozart", "aliases": []}
+        with mock.patch.object(S, "SE_SITES", ["stackoverflow", "unix"]):
+            e = ev.of("malware-family", "Name a malware family", a)
+            self.assertEqual((e["se"], e["tags"]), (82, {"stackoverflow": ("mozart", 80), "unix": ("mozart", 2)}))
+            ev.denied_tags = {"malware-family": {"Mozart": {"mozart"}}}
+            self.assertEqual(ev.of("malware-family", "Name a malware family", a)["se"], 0)
+            self.assertEqual(ev.of("programming-language", "Name a programming language", a)["se"], 82)  # that category's own
+
+    def test_every_denied_answer_is_in_its_bank(self):
+        import score as S  # pyright: ignore[reportMissingImports]
+        for cid, per in S.not_tags().items():
+            b = P.parse_bank(P.bank_path(cid))
+            names = {a["name"] for lst in b["tiers"].values() for a in lst}
+            self.assertEqual(sorted(set(per) - names), [], f"{cid}: not-this-tag.json names answers the bank does not have")
+
+    def test_only_tier_holding_answers_are_judged_one_item_a_tag(self):
+        LJ = load("link_judge_ti", "scripts/bank/link-judge.py")
+        ev = mock.Mock()
+        ev.se, ev.se_keys = self.se(), lambda cid, names: {n.lower() for n in names}
+        blank = {"clicks": 0, "bare": False, "families": 0, "stars": 0}
+        rows = [{"name": "Mozart", "aliases": ["Oz"], "fam": 0.5, "base": "leak", "ev": {**blank, "se": 382}},      # leak on questions alone
+                {"name": "Hybris", "aliases": [], "fam": 0.5, "base": "leak", "ev": {**blank, "se": 2228, "clicks": 9000}},  # the article holds it
+                {"name": "Zeus", "aliases": [], "fam": 0.5, "base": "heisenbug", "ev": {**blank, "se": 0}},
+                # one of its category's top two: Off-by-one whatever its evidence, so its tags hold nothing
+                {"name": "Oz", "aliases": [], "fam": 1.0, "base": "off-by-one", "ev": {**blank, "se": 300}}]
+        with mock.patch.object(LJ.S, "SE_SITES", ["stackoverflow", "unix"]):
+            items = LJ.tag_items(ev, "malware-family", rows)
+        self.assertEqual([(it["key"], it["sites"]) for it in items],
+                         [("Mozart\tmozart", {"stackoverflow": 80, "unix": 2}), ("Mozart\toz", {"stackoverflow": 300})])
+
+    def test_tag_verdicts_are_cached_by_answer_and_tag_and_block_tags_lists_them(self):
+        LJ = load("link_judge_tj", "scripts/bank/link-judge.py")
+        asked = []
+
+        def call(model, text, validate, log):
+            asked.append(text)
+            if len(asked) == 1:
+                with self.assertRaisesRegex(ValueError, "answer"):  # what the answer is comes first: the verdict compares
+                    validate({"1": {"verdict": "namesake", "about": "x"}, "2": {"verdict": "own", "about": "x"}})
+            return validate({"1": {"answer": "the Mozart virus", "verdict": "namesake", "about": "Mozart/Oz programming system"},
+                             "2": {"answer": "the Mozart virus", "verdict": "own", "about": "x"}})
+
+        items = [{"name": "Mozart", "aliases": [], "title": "mozart", "key": "Mozart\tmozart", "context": "stackoverflow 80 | Mozart is an Oz implementation"},
+                 {"name": "Mozart", "aliases": [], "title": "oz", "key": "Mozart\toz", "context": "stackoverflow 300 | (the tag has no description)"}]
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(LJ, "HERE", pathlib.Path(t)), \
+                mock.patch.object(LJ.llm, "call", call), contextlib.redirect_stdout(io.StringIO()):
+            got = LJ.judge("x", "Name a malware family", items, tags=True)
+            self.assertEqual(got["Mozart\tmozart"], {"title": "mozart", "verdict": "namesake", "about": "Mozart/Oz programming system",
+                                                    "answer": "the Mozart virus"})
+            self.assertEqual(LJ.judge("x", "Name a malware family", items, tags=True), got)
+            self.assertEqual(len(asked), 1)
+            self.assertIn("1 | Mozart | - | mozart | stackoverflow 80 | Mozart is an Oz implementation", asked[0])
+            self.assertIn("Stack Exchange tag", asked[0])
+            self.assertTrue((pathlib.Path(t) / "runs" / "x" / "tag-judge.json").exists())  # not the articles' cache
+            deny = pathlib.Path(t) / "not-this-tag.json"
+            deny.write_text('{"x": {"Mozart": ["mozart"]}}\n')
+            with mock.patch.object(LJ.S, "NOT_TAGS", deny):
+                LJ.block_tags([("x", "Mozart", "mozart"), ("x", "Mozart", "oz"), ("y", "ls", "ls")])
+            self.assertEqual(json.loads(deny.read_text()), {"x": {"Mozart": ["mozart", "oz"]}, "y": {"ls": ["ls"]}})
+
+    def test_tag_descriptions_are_asked_twenty_at_a_time_once_and_none_is_remembered(self):
+        LJ = load("link_judge_te", "scripts/bank/link-judge.py")
+        calls = []
+
+        def ask(self, site, tags):
+            calls.append((site, len(tags)))
+            return {"items": [{"tag_name": t, "excerpt": f"about  {t} &amp; co"} for t in tags if t != "t07"]}
+
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(LJ, "EXCERPTS", pathlib.Path(t) / "d" / "e.json"), \
+                mock.patch.object(LJ.Excerpts, "ask", ask), contextlib.redirect_stdout(io.StringIO()):
+            ex = LJ.Excerpts()
+            ex.fetch({"unix": {f"t{i:02}" for i in range(45)}})
+            self.assertEqual(calls, [("unix", 20), ("unix", 20), ("unix", 5)])
+            self.assertEqual((ex.of("unix", "t01"), ex.of("unix", "t07")), ("about t01 & co", ""))
+            LJ.Excerpts().fetch({"unix": {"t01", "t07"}})  # both remembered, the one with no description too
+            self.assertEqual(len(calls), 3)
+
+
 class Recency(unittest.TestCase):
     """recency.py's rule (owner, 2026-12-03) and score.py's one-tier lift. The counts are real ones from the pilot."""
 

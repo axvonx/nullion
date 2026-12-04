@@ -1,0 +1,13 @@
+--- sonnet call, 5s, exit 0, prompt 2060 chars, stdout 424 chars
+{"1": {"verdict": "namesake", "about": "Command-line option passing and parsing"}, "2": {"verdict": "namesake", "about": "HTTP persistent connections reused for multiple requests"}, "3": {"verdict": "own", "about": "TCP connection keepalive probes"}, "4": {"verdict": "namesake", "about": "Markers or semantic labels, mainly HTML tags"}, "5": {"verdict": "namesake", "about": "Trusted timestamping, such as for signatures"}}
+stderr: usage: 2159 in, 608 out
+--- sonnet call, 7s, exit 0, prompt 2412 chars, stdout 372 chars
+{"1": {"verdict": "namesake", "about": "Passing command-line options to commands and scripts"}, "2": {"verdict": "namesake", "about": "HTTP persistent connections reusing one connection"}, "3": {"verdict": "namesake", "about": "Markers or semantic descriptors, mainly HTML tags"}, "4": {"verdict": "parent", "about": "Attaching timestamps to data, packets or signatures"}}
+stderr: usage: 2279 in, 892 out
+--- sonnet call, 8s, exit 0, prompt 2806 chars, stdout 673 chars
+{"1": {"answer": "Options= directive in systemd mount units", "about": "Command-line options passed to commands or scripts", "verdict": "namesake"},
+"2": {"answer": "KeepAlive= socket directive (TCP keepalive)", "about": "HTTP persistent connections reusing one connection", "verdict": "namesake"},
+"3": {"answer": "KeepAlive= socket directive (TCP keepalive)", "about": "TCP/connection keepalive probes", "verdict": "parent"},
+"4": {"answer": "Tags= systemd directive", "about": "Markers, labels, HTML tags", "verdict": "namesake"},
+"5": {"answer": "Timestamping= socket directive (SO_TIMESTAMP)", "about": "Recording or applying timestamps to data", "verdict": "parent"}}
+stderr: usage: 2435 in, 966 out

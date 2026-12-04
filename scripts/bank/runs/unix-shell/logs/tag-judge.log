@@ -1,0 +1,15 @@
+--- sonnet call, 2s, exit 0, prompt 1895 chars, stdout 313 chars
+{"1": {"verdict": "own", "about": "tcsh, enhanced C shell"},
+"2": {"verdict": "namesake", "about": "unclear; likely Hotwire Python/Java or Hotwire web framework"},
+"3": {"verdict": "parent", "about": "rc startup files and Plan 9 shell"},
+"4": {"verdict": "own", "about": "rc shell of Plan 9 and Version 10 Unix"}}
+stderr: usage: 2166 in, 153 out
+--- sonnet call, 3s, exit 0, prompt 1955 chars, stdout 168 chars
+{"1": {"verdict": "namesake", "about": "Hotwire, the Rails Turbo/Stimulus web framework"}, "2": {"verdict": "own", "about": "rc startup files and the Plan 9 rc shell"}}
+stderr: usage: 2142 in, 304 out
+--- sonnet call, 3s, exit 0, prompt 2641 chars, stdout 464 chars
+{"1": {"answer": "tcsh, enhanced C shell", "about": "tcsh, enhanced Berkeley C shell", "verdict": "own"},
+"2": {"answer": "Hotwire, Python-based object-oriented shell", "about": "Hotwire shell, or possibly Hotwire web framework", "verdict": "own"},
+"3": {"answer": "rc, the Plan 9 shell", "about": "rc startup files and the Plan 9 shell", "verdict": "parent"},
+"4": {"answer": "rc, the Plan 9 shell", "about": "rc, Plan 9/Version 10 Unix shell", "verdict": "own"}}
+stderr: usage: 2442 in, 228 out

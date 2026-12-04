@@ -1,0 +1,26 @@
+{
+ ".text\ttext": {
+  "title": "text",
+  "verdict": "namesake",
+  "about": "text as sequence of printable characters",
+  "answer": ".text ELF section holding executable code"
+ },
+ ".data\t.data": {
+  "title": ".data",
+  "verdict": "namesake",
+  "about": "unclear; tag named .data, likely data-related (e.g. .data property/jQuery)",
+  "answer": ".data ELF section holding initialized data"
+ },
+ ".data\tdata": {
+  "title": "data",
+  "verdict": "namesake",
+  "about": "data in general, as asked on Unix",
+  "answer": ".data ELF section holding initialized data"
+ },
+ "__param\tparameters": {
+  "title": "parameters",
+  "verdict": "namesake",
+  "about": "subroutine parameters in programming",
+  "answer": "__param kernel module parameters ELF section"
+ }
+}

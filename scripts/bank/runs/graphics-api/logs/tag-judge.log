@@ -1,0 +1,24 @@
+--- sonnet call, 3s, exit 0, prompt 3413 chars, stdout 815 chars
+{"1": {"verdict": "own", "about": "OpenCL framework for heterogeneous parallel computing"},
+"2": {"verdict": "own", "about": "WebGPU API for GPU access in browsers"},
+"3": {"verdict": "own", "about": "Direct2D hardware-accelerated 2D graphics API"},
+"4": {"verdict": "own", "about": "SYCL single-source heterogeneous programming abstraction layer"},
+"5": {"verdict": "own", "about": "Android RenderScript compute API"},
+"6": {"verdict": "own", "about": "Adobe Flash Stage3D hardware-accelerated graphics API"},
+"7": {"verdict": "own", "about": "Microsoft DirectCompute GPGPU API"},
+"8": {"verdict": "own", "about": "Deprecated DirectDraw part of DirectX"},
+"9": {"verdict": "own", "about": "NVIDIA OptiX GPU raytracing engine"},
+"10": {"verdict": "own", "about": "OpenVG vector graphics hardware acceleration API"}}
+stderr: usage: 2745 in, 373 out
+--- sonnet call, 4s, exit 0, prompt 4159 chars, stdout 1335 chars
+{"1": {"answer": "OpenCL, Khronos heterogeneous computing API", "about": "OpenCL framework for heterogeneous parallel programming", "verdict": "own"},
+"2": {"answer": "WebGPU, browser GPU graphics API", "about": "WebGPU API for GPU access in browsers", "verdict": "own"},
+"3": {"answer": "Direct2D, Microsoft 2D graphics API", "about": "Direct2D hardware-accelerated 2D graphics API", "verdict": "own"},
+"4": {"answer": "SYCL, Khronos single-source C++ heterogeneous programming", "about": "SYCL cross-platform heterogeneous programming abstraction layer", "verdict": "own"},
+"5": {"answer": "RenderScript, Android compute API", "about": "Android RenderScript compute API", "verdict": "own"},
+"6": {"answer": "Stage3D, Adobe Flash 3D graphics API", "about": "Stage3D hardware-accelerated graphics API in Flash", "verdict": "own"},
+"7": {"answer": "DirectCompute, Microsoft GPU compute API", "about": "DirectCompute GPGPU API from Microsoft", "verdict": "own"},
+"8": {"answer": "DirectDraw, deprecated DirectX 2D API", "about": "DirectDraw, deprecated part of DirectX", "verdict": "own"},
+"9": {"answer": "OptiX, NVIDIA ray tracing API", "about": "NVIDIA OptiX ray tracing engine", "verdict": "own"},
+"10": {"answer": "OpenVG, Khronos vector graphics API", "about": "OpenVG vector graphics hardware acceleration API", "verdict": "own"}}
+stderr: usage: 3021 in, 607 out

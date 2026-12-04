@@ -1,0 +1,62 @@
+{
+ "Box2D\tbox2d": {
+  "title": "box2d",
+  "verdict": "own",
+  "about": "Box2D 2D physics engine",
+  "answer": "Box2D 2D physics engine"
+ },
+ "PhysX\tphysx": {
+  "title": "physx",
+  "verdict": "own",
+  "about": "NVIDIA PhysX physics engine",
+  "answer": "NVIDIA PhysX physics engine"
+ },
+ "Cannon.js\tcannon.js": {
+  "title": "cannon.js",
+  "verdict": "own",
+  "about": "cannon.js 3D web physics engine",
+  "answer": "Cannon.js 3D web physics engine"
+ },
+ "LiquidFun\tliquidfun": {
+  "title": "liquidfun",
+  "verdict": "own",
+  "about": "LiquidFun 2D rigid-body and fluid library",
+  "answer": "LiquidFun 2D rigid-body and fluid library"
+ },
+ "Ammo.js\tammo.js": {
+  "title": "ammo.js",
+  "verdict": "own",
+  "about": "ammo.js, JavaScript port of Bullet",
+  "answer": "Ammo.js, JavaScript port of Bullet"
+ },
+ "Dojo\tdojo": {
+  "title": "dojo",
+  "verdict": "namesake",
+  "about": "Dojo Toolkit JavaScript library",
+  "answer": "Dojo, a JavaScript physics engine"
+ },
+ "PhysicsJS\tphysicsjs": {
+  "title": "physicsjs",
+  "verdict": "own",
+  "about": "PhysicsJS JavaScript physics engine",
+  "answer": "PhysicsJS JavaScript physics engine"
+ },
+ "Project Chrono\tc++-chrono": {
+  "title": "c++-chrono",
+  "verdict": "namesake",
+  "about": "C++ <chrono> time library",
+  "answer": "Project Chrono multiphysics simulation engine"
+ },
+ "NVIDIA Flex\tnvidia-flex": {
+  "title": "nvidia-flex",
+  "verdict": "own",
+  "about": "NVIDIA Flex particle physics solver",
+  "answer": "NVIDIA Flex particle physics solver"
+ },
+ "JBullet\tjbullet": {
+  "title": "jbullet",
+  "verdict": "own",
+  "about": "JBullet, Java port of Bullet",
+  "answer": "JBullet, Java port of Bullet"
+ }
+}

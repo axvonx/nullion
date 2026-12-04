@@ -1,0 +1,74 @@
+{
+ "cgdb\tcgdb": {
+  "title": "cgdb",
+  "verdict": "own",
+  "about": "cgdb, curses interface to GDB",
+  "answer": "cgdb curses frontend for GDB"
+ },
+ "PuDB\tpudb": {
+  "title": "pudb",
+  "verdict": "own",
+  "about": "PuDB, console visual debugger for Python",
+  "answer": "PuDB Python console debugger"
+ },
+ "cuda-gdb\tcuda-gdb": {
+  "title": "cuda-gdb",
+  "verdict": "own",
+  "about": "CUDA-GDB, NVIDIA CUDA debugging tool",
+  "answer": "CUDA-GDB NVIDIA CUDA debugger"
+ },
+ "Xdebug\txdebug": {
+  "title": "xdebug",
+  "verdict": "own",
+  "about": "Xdebug, PHP debugging and profiling extension",
+  "answer": "Xdebug PHP debugging extension"
+ },
+ "byebug\tbyebug": {
+  "title": "byebug",
+  "verdict": "own",
+  "about": "Byebug, Ruby debugger",
+  "answer": "Byebug Ruby debugger"
+ },
+ "gdbserver\tgdbserver": {
+  "title": "gdbserver",
+  "verdict": "own",
+  "about": "GDB remote debugging via gdbserver",
+  "answer": "gdbserver, GDB remote debugging stub"
+ },
+ "OpenOCD\topenocd": {
+  "title": "openocd",
+  "verdict": "own",
+  "about": "OpenOCD, on-chip debugger for embedded JTAG",
+  "answer": "OpenOCD, Open On-Chip Debugger"
+ },
+ "KGDB\tkgdb": {
+  "title": "kgdb",
+  "verdict": "own",
+  "about": "KGDB, Linux kernel source-level debugger",
+  "answer": "KGDB Linux kernel debugger"
+ },
+ "Lauterbach TRACE32\ttrace32": {
+  "title": "trace32",
+  "verdict": "own",
+  "about": "TRACE32 in-circuit debugger",
+  "answer": "Lauterbach TRACE32 debugger"
+ },
+ "KDbg\tkdbg": {
+  "title": "kdbg",
+  "verdict": "own",
+  "about": "KDbg, KDE graphical GDB debugger frontend",
+  "answer": "KDbg, KDE GDB graphical frontend"
+ },
+ "TotalView\ttotalview": {
+  "title": "totalview",
+  "verdict": "own",
+  "about": "TotalView, Rogue Wave debugging tool",
+  "answer": "TotalView parallel debugger"
+ },
+ "Opera Dragonfly\topera-dragonfly": {
+  "title": "opera-dragonfly",
+  "verdict": "own",
+  "about": "Opera Dragonfly, Opera's debug tool",
+  "answer": "Opera Dragonfly browser debugging tool"
+ }
+}

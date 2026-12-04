@@ -1,0 +1,36 @@
+--- sonnet call, 4s, exit 0, prompt 4132 chars, stdout 1238 chars
+{"1": {"verdict": "own", "about": "MonoGame, open-source XNA reimplementation game framework"},
+"2": {"verdict": "parent", "about": "Construct 2, Scirra's HTML5 game engine predecessor"},
+"3": {"verdict": "own", "about": "Construct 3 game making software"},
+"4": {"verdict": "namesake", "about": "Hugo static site generator in Go"},
+"5": {"verdict": "own", "about": "Adobe Director multimedia authoring platform"},
+"6": {"verdict": "own", "about": "jMonkeyEngine Java 3D game engine"},
+"7": {"verdict": "namesake", "about": "Delphi open-source library project JEDI"},
+"8": {"verdict": "own", "about": "Babylon.js JavaScript 3D WebGL framework"},
+"9": {"verdict": "own", "about": "GameSalad no-code game creation tool"},
+"10": {"verdict": "own", "about": "Stencyl 2D game creation platform"},
+"11": {"verdict": "own", "about": "PlayCanvas HTML5 WebGL game engine"},
+"12": {"verdict": "own", "about": "Buildbox game creation tool"},
+"13": {"verdict": "own", "about": "Flare3D 3D engine for Flash"},
+"14": {"verdict": "own", "about": "Felgo, formerly V-Play, Qt-based game engine"},
+"15": {"verdict": "own", "about": "Moai Lua-based mobile game engine"},
+"16": {"verdict": "namesake", "about": "Kinetica GPU-accelerated analytics database"}}
+stderr: usage: 3024 in, 563 out
+--- sonnet call, 2s, exit 0, prompt 2652 chars, stdout 338 chars
+{"1": {"verdict": "parent", "about": "Construct 2, HTML5 game engine by Scirra"}, "2": {"verdict": "namesake", "about": "Hugo static site generator written in Go"}, "3": {"verdict": "namesake", "about": "Delphi open-source library project (JEDI)"}, "4": {"verdict": "namesake", "about": "Kinetica GPU-accelerated SQL analytics database"}}
+stderr: usage: 2394 in, 152 out
+--- sonnet call, 5s, exit 0, prompt 4878 chars, stdout 1875 chars
+ic site generator)", "about": "Hugo static site generator", "verdict": "namesake"},
+"5": {"answer": "Macromedia Director multimedia authoring platform", "about": "Adobe Director multimedia authoring platform", "verdict": "own"},
+"6": {"answer": "jMonkeyEngine Java 3D game engine", "about": "jMonkeyEngine Java 3D game engine", "verdict": "own"},
+"7": {"answer": "Jedi Engine (Star Wars games engine)", "about": "Delphi JEDI open-source component libraries", "verdict": "namesake"},
+"8": {"answer": "Babylon.js 3D web engine", "about": "Babylon.js JavaScript 3D framework", "verdict": "own"},
+"9": {"answer": "GameSalad game creation tool", "about": "GameSalad game creation platform", "verdict": "own"},
+"10": {"answer": "Stencyl game creation platform", "about": "Stencyl 2D game creation platform", "verdict": "own"},
+"11": {"answer": "PlayCanvas WebGL game engine", "about": "PlayCanvas HTML5 WebGL game engine", "verdict": "own"},
+"12": {"answer": "Buildbox game creation tool", "about": "Buildbox game development software", "verdict": "own"},
+"13": {"answer": "Flare3D 3D engine for Flash", "about": "Flare3D 3D engine", "verdict": "own"},
+"14": {"answer": "Felgo (formerly V-Play) game engine", "about": "Felgo cross-platform app and game engine", "verdict": "own"},
+"15": {"answer": "Moai Lua-based game engine", "about": "Moai Lua-based game engine", "verdict": "own"},
+"16": {"answer": "Kinetica game engine", "about": "Kinetica GPU-accelerated analytics database", "verdict": "namesake"}}
+stderr: usage: 3300 in, 819 out

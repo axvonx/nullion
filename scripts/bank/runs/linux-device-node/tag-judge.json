@@ -1,0 +1,8 @@
+{
+ "/dev/uinput\tuinput": {
+  "title": "uinput",
+  "verdict": "own",
+  "about": "Linux uinput kernel module for user-space input devices",
+  "answer": "/dev/uinput, the Linux user-level input device node"
+ }
+}

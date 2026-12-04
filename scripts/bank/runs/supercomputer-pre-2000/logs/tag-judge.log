@@ -1,0 +1,9 @@
+--- sonnet call, 2s, exit 0, prompt 1499 chars, stdout 148 chars
+{"1": {"verdict": "namesake", "about": "Grafana Loki log aggregation system"}, "2": {"verdict": "namesake", "about": "Loki log aggregation system"}}
+stderr: usage: 1967 in, 67 out
+--- sonnet call, 2s, exit 0, prompt 1944 chars, stdout 169 chars
+{"1": {"verdict": "namesake", "about": "Grafana Loki log aggregation system"}, "2": {"verdict": "namesake", "about": "Loki log aggregation system, Prometheus-inspired"}}
+stderr: usage: 2127 in, 77 out
+--- sonnet call, 2s, exit 0, prompt 2245 chars, stdout 264 chars
+{"1": {"answer": "Loki, a 1990s supercomputer (Los Alamos)", "about": "Grafana Loki log aggregation system", "verdict": "namesake"}, "2": {"answer": "Loki, a 1990s supercomputer (Los Alamos)", "about": "Grafana Loki log aggregation system", "verdict": "namesake"}}
+stderr: usage: 2243 in, 127 out

@@ -1,0 +1,176 @@
+{
+ "OpenJPA\topenjpa": {
+  "title": "openjpa",
+  "verdict": "own",
+  "about": "Apache OpenJPA, Java Persistence API implementation",
+  "answer": "OpenJPA, Apache's JPA-based Java ORM"
+ },
+ "DataNucleus\tdatanucleus": {
+  "title": "datanucleus",
+  "verdict": "own",
+  "about": "DataNucleus AccessPlatform JDO/JPA persistence implementation",
+  "answer": "DataNucleus, Java JDO/JPA persistence ORM"
+ },
+ "TopLink\ttoplink": {
+  "title": "toplink",
+  "verdict": "own",
+  "about": "Oracle TopLink Java persistence/JPA product",
+  "answer": "Oracle TopLink, Java ORM"
+ },
+ "Realm\trealm-database": {
+  "title": "realm-database",
+  "verdict": "own",
+  "about": "Realm mobile database engine",
+  "answer": "Realm, mobile object database with ORM-like API"
+ },
+ "Objection.js\tobjection.js": {
+  "title": "objection.js",
+  "verdict": "own",
+  "about": "Objection.js Node.js ORM",
+  "answer": "Objection.js, Node.js ORM"
+ },
+ "Cayenne\tapache-cayenne": {
+  "title": "apache-cayenne",
+  "verdict": "own",
+  "about": "Apache Cayenne persistence framework with ORM",
+  "answer": "Apache Cayenne, Java ORM"
+ },
+ "LLBLGen Pro\tllblgen": {
+  "title": "llblgen",
+  "verdict": "own",
+  "about": "LLBLGen Pro O/R mapper and code generator",
+  "answer": "LLBLGen Pro, .NET ORM"
+ },
+ "LLBLGen Pro\tllblgenpro": {
+  "title": "llblgenpro",
+  "verdict": "own",
+  "about": "LLBLGen Pro .NET object relational mapper",
+  "answer": "LLBLGen Pro, .NET ORM"
+ },
+ "Propel\tpropel": {
+  "title": "propel",
+  "verdict": "own",
+  "about": "Propel PHP object-relational mapper",
+  "answer": "Propel, PHP ORM"
+ },
+ "DataMapper\tdatamapper": {
+  "title": "datamapper",
+  "verdict": "namesake",
+  "about": "Data mapper architectural pattern",
+  "answer": "DataMapper, Ruby ORM"
+ },
+ "Room\tandroid-room": {
+  "title": "android-room",
+  "verdict": "own",
+  "about": "Android Room Persistence Library",
+  "answer": "Room, Android's SQLite ORM library"
+ },
+ "MikroORM\tmikro-orm": {
+  "title": "mikro-orm",
+  "verdict": "own",
+  "about": "MikroORM TypeScript Node.js ORM",
+  "answer": "MikroORM, TypeScript ORM for Node.js"
+ },
+ "Ebean\tebean": {
+  "title": "ebean",
+  "verdict": "own",
+  "about": "Ebean Java object relational mapping tool",
+  "answer": "Ebean, Java ORM"
+ },
+ "EclipseLink\teclipselink": {
+  "title": "eclipselink",
+  "verdict": "own",
+  "about": "EclipseLink Java persistence solution",
+  "answer": "EclipseLink, Java persistence/JPA ORM"
+ },
+ "PynamoDB\tpynamodb": {
+  "title": "pynamodb",
+  "verdict": "own",
+  "about": "PynamoDB, Python DynamoDB model library",
+  "answer": "PynamoDB, Python ORM for DynamoDB"
+ },
+ "Mongoid\tmongoid": {
+  "title": "mongoid",
+  "verdict": "own",
+  "about": "Mongoid Ruby object-document mapper for MongoDB",
+  "answer": "Mongoid, Ruby ODM for MongoDB"
+ },
+ "Tortoise ORM\ttortoise-orm": {
+  "title": "tortoise-orm",
+  "verdict": "own",
+  "about": "Tortoise ORM asyncio Python ORM",
+  "answer": "Tortoise ORM, Python asyncio ORM"
+ },
+ "Bookshelf.js\tbookshelf.js": {
+  "title": "bookshelf.js",
+  "verdict": "own",
+  "about": "Bookshelf.js promise-based Node.js ORM",
+  "answer": "Bookshelf.js, Node.js ORM"
+ },
+ "GreenDAO\tgreendao": {
+  "title": "greendao",
+  "verdict": "own",
+  "about": "greenDAO Android SQLite ORM",
+  "answer": "GreenDAO, Android ORM for SQLite"
+ },
+ "Ecto\tecto": {
+  "title": "ecto",
+  "verdict": "own",
+  "about": "Ecto Elixir database query library",
+  "answer": "Ecto, Elixir database wrapper and query DSL"
+ },
+ "SeaORM\tsea-orm": {
+  "title": "sea-orm",
+  "verdict": "own",
+  "about": "SeaORM async Rust ORM",
+  "answer": "SeaORM, Rust async ORM"
+ },
+ "ObjectBox\tobjectbox": {
+  "title": "objectbox",
+  "verdict": "own",
+  "about": "ObjectBox embedded NoSQL database",
+  "answer": "ObjectBox, object database with ORM-style API"
+ },
+ "Pony ORM\tponyorm": {
+  "title": "ponyorm",
+  "verdict": "own",
+  "about": "Pony ORM Python object relational mapper",
+  "answer": "Pony ORM, Python ORM"
+ },
+ "OrmLite\tormlite": {
+  "title": "ormlite",
+  "verdict": "own",
+  "about": "ORMLite Java object relational mapping framework",
+  "answer": "ORMLite, Java ORM"
+ },
+ "Castle ActiveRecord\tcastle-activerecord": {
+  "title": "castle-activerecord",
+  "verdict": "own",
+  "about": "Castle ActiveRecord .NET ActiveRecord implementation",
+  "answer": "Castle ActiveRecord, .NET ORM on NHibernate"
+ },
+ "go-pg\tgo-pg": {
+  "title": "go-pg",
+  "verdict": "own",
+  "about": "go-pg Go PostgreSQL ORM library",
+  "answer": "go-pg, Go PostgreSQL ORM"
+ },
+ "SQLObject\tsqlobject": {
+  "title": "sqlobject",
+  "verdict": "own",
+  "about": "SQLObject Python object-relational mapper",
+  "answer": "SQLObject, Python ORM"
+ },
+ "Ormar\tormar": {
+  "title": "ormar",
+  "verdict": "own",
+  "about": "ormar async Python ORM",
+  "answer": "Ormar, Python async ORM"
+ },
+ "Storm\tstorm-orm": {
+  "title": "storm-orm",
+  "verdict": "own",
+  "about": "Storm Python ORM by Canonical",
+  "answer": "Storm, Canonical's Python ORM"
+ }
+}

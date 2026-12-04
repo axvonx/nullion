@@ -1,0 +1,19 @@
+--- sonnet call, 3s, exit 0, prompt 4038 chars, stdout 1005 chars
+{"1": {"verdict": "own", "about": "Aspect-oriented programming concepts and techniques"},
+"2": {"verdict": "own", "about": "Programs that reprogram their own environment"},
+"3": {"verdict": "parent", "about": "Google Cloud Dataflow managed data pipeline service"},
+"4": {"verdict": "own", "about": "Constraint programming and constraint satisfaction problems"},
+"5": {"verdict": "own", "about": "Processing continuous data streams"},
+"6": {"verdict": "own", "about": "Languages describing probabilistic models and inference"},
+"7": {"verdict": "parent", "about": "Combinatory logic, a computation model without abstraction"},
+"8": {"verdict": "own", "about": "Declarative answer set programming for search problems"},
+"9": {"verdict": "own", "about": "Point-free programming using combinators and composition"},
+"10": {"verdict": "own", "about": "Inductive logic programming, learning logic programs from examples"},
+"11": {"verdict": "own", "about": "Programs generating programs at higher abstraction"}}
+stderr: usage: 2802 in, 377 out
+--- sonnet call, 2s, exit 0, prompt 2199 chars, stdout 193 chars
+{"1": {"verdict": "parent", "about": "Google Cloud Dataflow managed data pipeline service"}, "2": {"verdict": "own", "about": "Combinatory logic, lambda-calculus-equivalent computation model"}}
+stderr: usage: 2205 in, 84 out
+--- sonnet call, 4s, exit 0, prompt 4784 chars, stdout 1372 chars
+{"1": {"answer": "Aspect-oriented programming", "about": "Aspect-oriented programming (AOP)", "verdict": "own"}, "2": {"answer": "Metaprogramming", "about": "Metaprogramming: programs that modify or generate programs", "verdict": "own"}, "3": {"answer": "Dataflow programming", "about": "Google Cloud Dataflow data pipeline service", "verdict": "parent"}, "4": {"answer": "Constraint programming", "about": "Constraint programming and constraint satisfaction problems", "verdict": "own"}, "5": {"answer": "Stream processing (stream programming)", "about": "Stream processing of continuous data", "verdict": "own"}, "6": {"answer": "Probabilistic programming", "about": "Probabilistic programming languages and inference", "verdict": "own"}, "7": {"answer": "Combinatory logic (combinator-based programming)", "about": "Combinatory logic, lambda calculus without abstraction", "verdict": "own"}, "8": {"answer": "Answer set programming", "about": "Answer set programming, declarative search paradigm", "verdict": "own"}, "9": {"answer": "Tacit programming", "about": "Tacit (point-free) programming", "verdict": "own"}, "10": {"answer": "Inductive logic programming", "about": "Inductive logic programming (ILP)", "verdict": "own"}, "11": {"answer": "Generative programming", "about": "Generative programming: generating programs from higher-level code", "verdict": "own"}}
+stderr: usage: 3078 in, 533 out

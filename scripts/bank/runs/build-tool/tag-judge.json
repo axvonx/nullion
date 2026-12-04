@@ -1,0 +1,92 @@
+{
+ "Automake\tautomake": {
+  "title": "automake",
+  "verdict": "own",
+  "about": "GNU Automake Makefile generator",
+  "answer": "Automake build tool"
+ },
+ "Kbuild\tkbuild": {
+  "title": "kbuild",
+  "verdict": "own",
+  "about": "Linux kernel build system",
+  "answer": "Kbuild, Linux kernel build system"
+ },
+ "xcodebuild\txcodebuild": {
+  "title": "xcodebuild",
+  "verdict": "own",
+  "about": "Xcode's command-line build tool",
+  "answer": "xcodebuild command-line build tool"
+ },
+ "Libtool\tlibtool": {
+  "title": "libtool",
+  "verdict": "own",
+  "about": "GNU Libtool shared library support script",
+  "answer": "GNU Libtool"
+ },
+ "SCons\tscons": {
+  "title": "scons",
+  "verdict": "own",
+  "about": "SCons Python-based build tool",
+  "answer": "SCons build tool"
+ },
+ "sbt\tsbt": {
+  "title": "sbt",
+  "verdict": "own",
+  "about": "sbt, Scala/Java build tool",
+  "answer": "sbt, the Scala build tool"
+ },
+ "Rebar3\trebar3": {
+  "title": "rebar3",
+  "verdict": "own",
+  "about": "Rebar3 Erlang build tool",
+  "answer": "Rebar3 Erlang build tool"
+ },
+ "Leiningen\tleiningen": {
+  "title": "leiningen",
+  "verdict": "own",
+  "about": "Leiningen Clojure build tool",
+  "answer": "Leiningen Clojure build tool"
+ },
+ "Boost.Build\tboost-build": {
+  "title": "boost-build",
+  "verdict": "own",
+  "about": "Boost.Build C++ build system",
+  "answer": "Boost.Build build system"
+ },
+ "qmake\tqmake": {
+  "title": "qmake",
+  "verdict": "own",
+  "about": "Qt's qmake Makefile generator",
+  "answer": "qmake Qt build tool"
+ },
+ "Stack\thaskell-stack": {
+  "title": "haskell-stack",
+  "verdict": "own",
+  "about": "Haskell Stack build tool",
+  "answer": "Haskell Stack build tool"
+ },
+ "Buildr\tbuildr": {
+  "title": "buildr",
+  "verdict": "own",
+  "about": "Buildr JVM build tool",
+  "answer": "Apache Buildr JVM build tool"
+ },
+ "Cons\tcons": {
+  "title": "cons",
+  "verdict": "namesake",
+  "about": "Lisp cons cell construction",
+  "answer": "Cons, Perl-based build tool"
+ },
+ "OMake\tomake": {
+  "title": "omake",
+  "verdict": "own",
+  "about": "OMake OCaml-based build system",
+  "answer": "OMake build system"
+ },
+ "dmake\tdmake": {
+  "title": "dmake",
+  "verdict": "own",
+  "about": "dmake make utility",
+  "answer": "dmake make utility"
+ }
+}

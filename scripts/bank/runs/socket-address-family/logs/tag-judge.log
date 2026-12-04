@@ -1,0 +1,25 @@
+--- sonnet call, 3s, exit 0, prompt 3583 chars, stdout 747 chars
+{"1": {"verdict": "parent", "about": "Unix operating system programming APIs and behavior"},
+"2": {"verdict": "namesake", "about": "INET framework for OMNeT++ network simulation"},
+"3": {"verdict": "parent", "about": "the global Internet, interconnected computer networks"},
+"4": {"verdict": "own", "about": "IPv4 protocol, old-style IP addressing"},
+"5": {"verdict": "own", "about": "Bluetooth short-range wireless standard"},
+"6": {"verdict": "own", "about": "SocketCAN, Linux socket CAN implementation"},
+"7": {"verdict": "own", "about": "Linux netlink kernel-userspace socket protocol"},
+"8": {"verdict": "own", "about": "NetBIOS name service and networking API"},
+"9": {"verdict": "namesake", "about": "Python network visualization library"}}
+stderr: usage: 2808 in, 311 out
+--- sonnet call, 2s, exit 0, prompt 2687 chars, stdout 323 chars
+{"1": {"verdict": "parent", "about": "Unix-specific programming APIs and behavior"}, "2": {"verdict": "namesake", "about": "INET Framework for OMNeT++ network simulation"}, "3": {"verdict": "parent", "about": "the global Internet network"}, "4": {"verdict": "namesake", "about": "Python library for network visualization"}}
+stderr: usage: 2410 in, 131 out
+--- sonnet call, 4s, exit 0, prompt 4329 chars, stdout 1157 chars
+{"1": {"answer": "AF_UNIX local socket address family", "about": "Unix operating system programming APIs and behavior", "verdict": "parent"},
+"2": {"answer": "AF_INET IPv4 socket address family", "about": "INET Framework for OMNeT++ network simulation", "verdict": "namesake"},
+"3": {"answer": "AF_INET IPv4 socket address family", "about": "The global Internet network", "verdict": "parent"},
+"4": {"answer": "AF_INET IPv4 socket address family", "about": "IPv4 protocol", "verdict": "own"},
+"5": {"answer": "AF_BLUETOOTH Bluetooth socket address family", "about": "Bluetooth wireless standard", "verdict": "parent"},
+"6": {"answer": "AF_CAN CAN bus socket address family", "about": "Linux SocketCAN CAN protocol implementation", "verdict": "own"},
+"7": {"answer": "AF_NETLINK Linux kernel-userspace socket family", "about": "Linux Netlink IPC socket protocol", "verdict": "own"},
+"8": {"answer": "AF_NETBIOS NetBIOS socket address family", "about": "NetBIOS name resolution protocol", "verdict": "own"},
+"9": {"answer": "AF_NETGRAPH FreeBSD Netgraph socket address family", "about": "Netgraph Python network visualization library", "verdict": "namesake"}}
+stderr: usage: 3084 in, 505 out

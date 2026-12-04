@@ -47,6 +47,8 @@ import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 CORPORA = pathlib.Path("~/nullion-corpora").expanduser()
+NOT_TAGS = HERE / "not-this-tag.json"
+SE_SITES = ["stackoverflow", "unix", "serverfault", "superuser"]
 ROUTE_BELOW = 0.40
 MIN_HEAD = 2
 HEAD = {"off-by-one": 4.4, "npe": 2.0}  # familiarity (0-7) lower bounds; see --calibrate
@@ -144,6 +146,13 @@ def clickstream_referrers(titles: set[str]) -> dict[str, set[str]]:
     return out
 
 
+def not_tags() -> dict[str, dict[str, set[str]]]:
+    """Category -> answer -> Stack Exchange tags (as keys) that are a namesake's or a differently named parent's,
+    never this answer's: the malware Mozart is not the [mozart] tag of the Mozart/Oz programming system. Written by
+    link-judge.py --tags --apply; a denied tag's questions count for nothing."""
+    return {cid: {n: {misses.norm(t) for t in ts} for n, ts in per.items()} for cid, per in json.loads(NOT_TAGS.read_text()).items()}
+
+
 class Evidence:
     def __init__(self, ids: list[str]) -> None:
         import common  # noqa: E402  # pyright: ignore[reportMissingImports]  (scripts/sources/common.py)
@@ -153,6 +162,7 @@ class Evidence:
         self.links: dict[str, dict[str, str]] = {}
         self.prompt_link: dict[str, str] = {}
         self.denied = pipeline.not_articles()
+        self.denied_tags = not_tags()
         for p in (REPO / "bank" / "links").glob("*.json"):
             d = json.loads(p.read_text())
             self.links[p.stem] = self.undenied(d.get("answers", {}), self.denied.get(p.stem, {}))
@@ -239,6 +249,17 @@ class Evidence:
         m = re.match(r"https?://en\.wikipedia\.org/wiki/(.+)$", url)
         return urllib.parse.unquote(m.group(1)).split("#")[0] if m else None
 
+    def se_keys(self, cid: str, names: list[str]) -> set[str]:
+        """The keys whose Stack Exchange tags may be this answer's."""
+        # A one-word dictionary word's tag is about the word, not this answer ("master", "watchdog", "Terminology",
+        # "Contour"), whatever its case. Evidence only decides below the head, where a Python never is.
+        # Three letters or fewer name too many things ("R" the complexity class is not R the language's 47 distro
+        # families; "CH", "SMD"): their packages are someone else's, and so are their tags, except in a category
+        # whose names are mostly that short (x86 instructions, Unix commands, DNS record types: "mov", "ls", "MX").
+        se_short = self.short_names.get(cid, False)
+        return {misses.norm(n) for n in names if not (" " not in n and n.lower() in self.dict_words)
+                and (se_short or len(misses.norm(n)) > 3)}
+
     def of(self, cid: str, prompt: str, a: dict) -> dict:
         url = self.links.get(cid, {}).get(a["name"])
         found = self.found.get(cid, {}).get(a["name"])
@@ -246,16 +267,9 @@ class Evidence:
         bare = not (url and self.title(url)) and bool(found and found[1])
         names = [a["name"], *a["aliases"]]
         keys = {misses.norm(n) for n in names}
-        # A one-word dictionary word's tag is about the word, not this answer ("master", "watchdog", "Terminology",
-        # "Contour"), whatever its case. Evidence only decides below the head, where a Python never is.
-        # Three letters or fewer name too many things ("R" the complexity class is not R the language's 47 distro
-        # families; "CH", "SMD"): their packages are someone else's, and so are their tags, except in a category
-        # whose names are mostly that short (x86 instructions, Unix commands, DNS record types: "mov", "ls", "MX").
-        short = lambda n: len(misses.norm(n)) <= 3  # noqa: E731
-        se_short = self.short_names.get(cid, False)
-        se_keys = {misses.norm(n) for n in names if not (" " not in n and n.lower() in self.dict_words)
-                   and (se_short or not short(n))}
-        se, _ = self.se.count(se_keys, ["stackoverflow", "unix", "serverfault", "superuser"]) if se_keys else (0, {})
+        short = lambda n: len(misses.norm(n)) <= 3  # noqa: E731  (see se_keys)
+        tags = self.se.tags(self.se_keys(cid, names), SE_SITES, self.denied_tags.get(cid, {}).get(a["name"], frozenset()))
+        se = sum(n for _, n in tags.values())
         fam = max((self.families.get(misses.norm(n), 0) for n in names if not short(n)), default=0)
         stars, repo = 0, None
         words = [w[:5] for w in re.findall(r"[a-z]{4,}", subject(prompt))]
@@ -271,7 +285,7 @@ class Evidence:
         # So is a section link ("Bluetooth#L2CAP": the readers came for Bluetooth).
         shared = t is not None and (bool(url and "#" in url) or
                                     sum(1 for u in self.links.get(cid, {}).values() if self.title(u) == t) > 1)
-        return {"clicks": self.clicks.get(t, 0) if t and not shared else 0, "wiki": t, "bare": bare, "se": se, "families": fam,
+        return {"clicks": self.clicks.get(t, 0) if t and not shared else 0, "wiki": t, "bare": bare, "se": se, "tags": tags, "families": fam,
                 "stars": stars, "repo": repo}
 
 

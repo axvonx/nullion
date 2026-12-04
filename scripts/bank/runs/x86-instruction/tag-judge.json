@@ -1,0 +1,80 @@
+{
+ "RDTSC\trdtsc": {
+  "title": "rdtsc",
+  "verdict": "own",
+  "about": "RDTSC x86 instruction",
+  "answer": "RDTSC x86 read time stamp counter instruction"
+ },
+ "PREFETCH\tprefetch": {
+  "title": "prefetch",
+  "verdict": "parent",
+  "about": "prefetching data/instructions to hide latency",
+  "answer": "PREFETCH x86 cache prefetch instructions"
+ },
+ "ADOX\tadox": {
+  "title": "adox",
+  "verdict": "namesake",
+  "about": "Microsoft ActiveX Data Objects",
+  "answer": "ADOX x86 add with overflow flag instruction"
+ },
+ "CRC32\tcrc32": {
+  "title": "crc32",
+  "verdict": "parent",
+  "about": "CRC32 checksum algorithm",
+  "answer": "CRC32 x86 SSE4.2 instruction"
+ },
+ "RDRAND\trdrand": {
+  "title": "rdrand",
+  "verdict": "own",
+  "about": "RDRAND on-chip random number instruction",
+  "answer": "RDRAND x86 random number instruction"
+ },
+ "SETcc\tset": {
+  "title": "set",
+  "verdict": "namesake",
+  "about": "set collection data structure",
+  "answer": "SETcc x86 conditional byte-set instruction"
+ },
+ "CAPABILITIES\tcapabilities": {
+  "title": "capabilities",
+  "verdict": "namesake",
+  "about": "POSIX Linux capabilities privilege partitioning",
+  "answer": "GETSEC[CAPABILITIES] Intel SMX leaf function"
+ },
+ "PARAMETERS\tparameters": {
+  "title": "parameters",
+  "verdict": "namesake",
+  "about": "subroutine parameters in programming",
+  "answer": "GETSEC[PARAMETERS] Intel SMX leaf function"
+ },
+ "WAKEUP\twake-up": {
+  "title": "wake-up",
+  "verdict": "namesake",
+  "about": "computer resuming from sleep or hibernation",
+  "answer": "GETSEC[WAKEUP] Intel SMX leaf function"
+ },
+ "WAKEUP\twakeup": {
+  "title": "wakeup",
+  "verdict": "namesake",
+  "about": "resuming suspended threads, processes, or systems",
+  "answer": "GETSEC[WAKEUP] Intel SMX leaf function"
+ },
+ "CLFLUSH\tclflush": {
+  "title": "clflush",
+  "verdict": "own",
+  "about": "CLFLUSH x86 cache line flush instruction",
+  "answer": "CLFLUSH x86 cache line flush instruction"
+ },
+ "POPCNT\tpopulation-count": {
+  "title": "population-count",
+  "verdict": "namesake",
+  "about": "counting things in a collection",
+  "answer": "POPCNT x86 population count instruction"
+ },
+ "SYSENTER\tsysenter": {
+  "title": "sysenter",
+  "verdict": "own",
+  "about": "SYSENTER x86 fast system call instruction",
+  "answer": "SYSENTER x86 fast system call instruction"
+ }
+}

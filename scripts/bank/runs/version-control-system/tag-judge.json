@@ -1,0 +1,74 @@
+{
+ "PVCS\tpvcs": {
+  "title": "pvcs",
+  "verdict": "own",
+  "about": "Synergex PVCS version control and configuration tools",
+  "answer": "PVCS version control system"
+ },
+ "Visual SourceSafe\tvisual-sourcesafe": {
+  "title": "visual-sourcesafe",
+  "verdict": "own",
+  "about": "Microsoft's Visual SourceSafe source control",
+  "answer": "Microsoft Visual SourceSafe version control"
+ },
+ "StarTeam\tstarteam": {
+  "title": "starteam",
+  "verdict": "own",
+  "about": "StarTeam version control and defect tracking",
+  "answer": "StarTeam version control and defect tracking"
+ },
+ "ClearCase\tclearcase": {
+  "title": "clearcase",
+  "verdict": "own",
+  "about": "IBM ClearCase centralized version control",
+  "answer": "IBM ClearCase version control system"
+ },
+ "CVSNT\tcvsnt": {
+  "title": "cvsnt",
+  "verdict": "own",
+  "about": "CVSNT open-source version control",
+  "answer": "CVSNT version control system"
+ },
+ "Team Foundation Version Control\ttfvc": {
+  "title": "tfvc",
+  "verdict": "own",
+  "about": "Microsoft's centralized TFVC version control",
+  "answer": "Microsoft's centralized Team Foundation Version Control"
+ },
+ "Unity Version Control\tplasticscm": {
+  "title": "plasticscm",
+  "verdict": "own",
+  "about": "Plastic SCM distributed version control",
+  "answer": "Unity Version Control, formerly Plastic SCM"
+ },
+ "SourceGear Vault\tsourcegear-vault": {
+  "title": "sourcegear-vault",
+  "verdict": "own",
+  "about": "SourceGear Vault revision control system",
+  "answer": "SourceGear Vault version control system"
+ },
+ "AccuRev\taccurev": {
+  "title": "accurev",
+  "verdict": "own",
+  "about": "AccuRev commercial version control",
+  "answer": "AccuRev version control system"
+ },
+ "SCCS\tversion-control": {
+  "title": "version-control",
+  "verdict": "parent",
+  "about": "version control in general",
+  "answer": "SCCS, early Unix version control system"
+ },
+ "Distributed Concurrent Versions System\tdvcs": {
+  "title": "dvcs",
+  "verdict": "parent",
+  "about": "distributed version control systems in general",
+  "answer": "Distributed Concurrent Versions System, a DVCS"
+ },
+ "Surround SCM\tsurroundscm": {
+  "title": "surroundscm",
+  "verdict": "own",
+  "about": "Surround SCM",
+  "answer": "Surround SCM version control system"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "Hoare logic\thoare-logic": {
+  "title": "hoare-logic",
+  "verdict": "own",
+  "about": "Hoare logic, formal system for program correctness",
+  "answer": "Hoare logic, a program verification proof system"
+ },
+ "Agda\tagda": {
+  "title": "agda",
+  "verdict": "own",
+  "about": "Agda dependently typed language and proof assistant",
+  "answer": "Agda, dependently typed proof assistant language"
+ },
+ "Isabelle/HOL\tisabelle": {
+  "title": "isabelle",
+  "verdict": "parent",
+  "about": "Isabelle generic proof assistant",
+  "answer": "Isabelle/HOL proof assistant"
+ },
+ "Cubical type theory\tcubical-type-theory": {
+  "title": "cubical-type-theory",
+  "verdict": "own",
+  "about": "Cubical type theory",
+  "answer": "Cubical type theory, a type theory"
+ },
+ "Spartan\tspartan": {
+  "title": "spartan",
+  "verdict": "namesake",
+  "about": "Xilinx Spartan FPGA family",
+  "answer": "Spartan, a proof system (Spartan SNARK)"
+ },
+ "zk-SNARK\tzk-snark": {
+  "title": "zk-snark",
+  "verdict": "own",
+  "about": "zk-SNARK zero-knowledge proofs",
+  "answer": "zk-SNARK zero-knowledge proof system"
+ }
+}

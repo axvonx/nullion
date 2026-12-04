@@ -1,0 +1,28 @@
+--- sonnet call, 6s, exit 0, prompt 6610 chars, stdout 1962 chars
+ {"verdict": "own", "about": "futex, Linux fast userspace mutex syscall"},
+"8": {"verdict": "own", "about": "Bcache Linux block layer cache"},
+"9": {"verdict": "namesake", "about": "generic lockdown, unspecified; not kernel lockdown specifically"},
+"10": {"verdict": "own", "about": "Apple's HFS Plus file system"},
+"11": {"verdict": "own", "about": "OCFS2 Oracle cluster file system"},
+"12": {"verdict": "own", "about": "UBIFS flash file system on UBI"},
+"13": {"verdict": "own", "about": "KGDB Linux kernel source-level debugger"},
+"14": {"verdict": "own", "about": "memtest memory testing tool"},
+"15": {"verdict": "own", "about": "eCryptfs encrypted filesystem"},
+"16": {"verdict": "namesake", "about": "Active Directory Federation Services"},
+"17": {"verdict": "own", "about": "OProfile Linux profiling system"},
+"18": {"verdict": "own", "about": "ONC RPC, also known as Sun RPC"},
+"19": {"verdict": "own", "about": "Sun RPC remote procedure call services"},
+"20": {"verdict": "own", "about": "Open vSwitch virtual software switch"},
+"21": {"verdict": "own", "about": "SocketCAN Linux CAN socket implementation"},
+"22": {"verdict": "own", "about": "cpuset restricting processes to CPUs and memory"},
+"23": {"verdict": "own", "about": "6LoWPAN IPv6 over low-power wireless networks"},
+"24": {"verdict": "own", "about": "GFS2 Global File System 2"},
+"25": {"verdict": "own", "about": "blktrace block layer I/O tracing"},
+"26": {"verdict": "namesake", "about": "Kcov userspace code coverage tool"}}
+stderr: usage: 3979 in, 867 out
+--- sonnet call, 2s, exit 0, prompt 2509 chars, stdout 385 chars
+{"1": {"verdict": "own", "about": "Multiprotocol Label Switching network routing technique"}, "2": {"verdict": "parent", "about": "generic lockdown: locking files, accounts, or systems"}, "3": {"verdict": "namesake", "about": "Microsoft Active Directory Federation Services single sign-on"}, "4": {"verdict": "namesake", "about": "kcov code coverage tool for executables and scripts"}}
+stderr: usage: 2324 in, 155 out
+--- sonnet call, 9s, exit 0, prompt 7356 chars, stdout 3067 chars
+emory test)","about":"Memtest86 memory testing tools","verdict":"parent"},"15":{"answer":"eCryptfs (CONFIG_ECRYPT_FS)","about":"eCryptfs stacked encrypted filesystem","verdict":"own"},"16":{"answer":"ADFS (CONFIG_ADFS_FS, Acorn Disc Filing System)","about":"Active Directory Federation Services, Microsoft SSO","verdict":"namesake"},"17":{"answer":"OProfile (CONFIG_OPROFILE)","about":"OProfile Linux system profiler","verdict":"own"},"18":{"answer":"SunRPC (CONFIG_SUNRPC, ONC RPC)","about":"ONC RPC, Sun's remote procedure call protocols","verdict":"own"},"19":{"answer":"SunRPC (CONFIG_SUNRPC, ONC RPC)","about":"Sun RPC remote procedure call services","verdict":"own"},"20":{"answer":"Open vSwitch (CONFIG_OPENVSWITCH)","about":"Open vSwitch virtual software switch","verdict":"own"},"21":{"answer":"SocketCAN (CONFIG_CAN)","about":"Linux socket-based CAN bus implementation","verdict":"own"},"22":{"answer":"cpusets (CONFIG_CPUSETS)","about":"cpuset command restricting processes to CPUs and memory","verdict":"own"},"23":{"answer":"6LoWPAN (CONFIG_6LOWPAN)","about":"IPv6 over low-power wireless networks","verdict":"own"},"24":{"answer":"GFS2 (CONFIG_GFS2_FS)","about":"Global File System 2 cluster filesystem","verdict":"own"},"25":{"answer":"Block tracer (CONFIG_BLK_DEV_IO_TRACE, blktrace)","about":"blktrace block layer I/O tracing","verdict":"own"},"26":{"answer":"KCOV (CONFIG_KCOV, kernel code coverage)","about":"Kcov code coverage tool for programs and scripts","verdict":"namesake"}}
+stderr: usage: 4255 in, 1565 out

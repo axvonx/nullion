@@ -1,0 +1,50 @@
+{
+ "Verilog\tverilog": {
+  "title": "verilog",
+  "verdict": "own",
+  "about": "Verilog hardware description language",
+  "answer": "Verilog hardware description language"
+ },
+ "VHDL\tvhdl": {
+  "title": "vhdl",
+  "verdict": "own",
+  "about": "VHDL hardware description language",
+  "answer": "VHDL hardware description language"
+ },
+ "HILO\thilo": {
+  "title": "hilo",
+  "verdict": "namesake",
+  "about": "HiLo ID generation algorithm for databases",
+  "answer": "HILO hardware description language"
+ },
+ "Hydra\thydra": {
+  "title": "hydra",
+  "verdict": "namesake",
+  "about": "Hydra network logon password cracker",
+  "answer": "Hydra hardware description language"
+ },
+ "SystemC\tsystemc": {
+  "title": "systemc",
+  "verdict": "own",
+  "about": "C++ library for system-level hardware modeling",
+  "answer": "SystemC, C++ hardware modeling library"
+ },
+ "MyHDL\tmyhdl": {
+  "title": "myhdl",
+  "verdict": "own",
+  "about": "Python hardware description and verification package",
+  "answer": "MyHDL, Python-based hardware description package"
+ },
+ "Bluespec\tbluespec": {
+  "title": "bluespec",
+  "verdict": "own",
+  "about": "Bluespec high-level functional hardware description language",
+  "answer": "Bluespec hardware description language"
+ },
+ "SpinalHDL\tspinalhdl": {
+  "title": "spinalhdl",
+  "verdict": "own",
+  "about": "SpinalHDL open-source hardware description language",
+  "answer": "SpinalHDL hardware description language"
+ }
+}

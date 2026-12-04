@@ -1,0 +1,1298 @@
+{
+ "FreeDOS\tdos": {
+  "title": "dos",
+  "verdict": "parent",
+  "about": "DOS family of operating systems, including MS-DOS",
+  "answer": "FreeDOS, free DOS-compatible operating system"
+ },
+ "FreeDOS\tfreedos": {
+  "title": "freedos",
+  "verdict": "own",
+  "about": "FreeDOS operating system",
+  "answer": "FreeDOS, free DOS-compatible operating system"
+ },
+ "Android Marshmallow\tandroid-6.0-marshmallow": {
+  "title": "android-6.0-marshmallow",
+  "verdict": "own",
+  "about": "Android 6.0 Marshmallow",
+  "answer": "Android 6.0 Marshmallow"
+ },
+ "Android Lollipop\tandroid-5.0-lollipop": {
+  "title": "android-5.0-lollipop",
+  "verdict": "own",
+  "about": "Android 5.0 Lollipop",
+  "answer": "Android 5.0 Lollipop"
+ },
+ "Android TV\tandroid-tv": {
+  "title": "android-tv",
+  "verdict": "own",
+  "about": "Android TV smart TV platform",
+  "answer": "Android TV, Android-based smart TV platform"
+ },
+ "Tizen\ttizen": {
+  "title": "tizen",
+  "verdict": "own",
+  "about": "Tizen software platform",
+  "answer": "Tizen, Samsung-backed open source OS"
+ },
+ "Windows Phone 8\twindows-phone-8": {
+  "title": "windows-phone-8",
+  "verdict": "own",
+  "about": "Windows Phone 8 version",
+  "answer": "Windows Phone 8"
+ },
+ "Wear OS\twear-os": {
+  "title": "wear-os",
+  "verdict": "own",
+  "about": "Wear OS wearable operating system",
+  "answer": "Wear OS, Google's wearable operating system"
+ },
+ "OpenWrt\topenwrt": {
+  "title": "openwrt",
+  "verdict": "own",
+  "about": "OpenWrt Linux firmware for routers",
+  "answer": "OpenWrt, Linux router operating system"
+ },
+ "Android Ice Cream Sandwich\tandroid-4.0-ice-cream-sandwich": {
+  "title": "android-4.0-ice-cream-sandwich",
+  "verdict": "own",
+  "about": "Android 4.0 Ice Cream Sandwich",
+  "answer": "Android 4.0 Ice Cream Sandwich"
+ },
+ "OS X El Capitan\tosx-el-capitan": {
+  "title": "osx-el-capitan",
+  "verdict": "own",
+  "about": "OS X 10.11 El Capitan",
+  "answer": "OS X 10.11 El Capitan"
+ },
+ "OS X El Capitan\tosx-elcapitan": {
+  "title": "osx-elcapitan",
+  "verdict": "own",
+  "about": "OS X 10.11 El Capitan",
+  "answer": "OS X 10.11 El Capitan"
+ },
+ "OS X Mavericks\tosx-mavericks": {
+  "title": "osx-mavericks",
+  "verdict": "own",
+  "about": "OS X 10.9 Mavericks",
+  "answer": "OS X 10.9 Mavericks"
+ },
+ "pfSense\tpfsense": {
+  "title": "pfsense",
+  "verdict": "own",
+  "about": "pfSense firewall distribution",
+  "answer": "pfSense, FreeBSD-based firewall distribution"
+ },
+ "Gentoo Linux\tgentoo": {
+  "title": "gentoo",
+  "verdict": "own",
+  "about": "Gentoo Linux distribution",
+  "answer": "Gentoo Linux distribution"
+ },
+ "Windows Server 2003\twindows-server-2003": {
+  "title": "windows-server-2003",
+  "verdict": "own",
+  "about": "Windows Server 2003",
+  "answer": "Windows Server 2003"
+ },
+ "openSUSE\topensuse": {
+  "title": "opensuse",
+  "verdict": "own",
+  "about": "openSUSE Linux distribution",
+  "answer": "openSUSE Linux distribution"
+ },
+ "tvOS\ttvos": {
+  "title": "tvos",
+  "verdict": "own",
+  "about": "tvOS Apple TV operating system",
+  "answer": "tvOS, Apple TV operating system"
+ },
+ "BlackBerry 10\tblackberry-10": {
+  "title": "blackberry-10",
+  "verdict": "own",
+  "about": "BlackBerry 10 mobile platform",
+  "answer": "BlackBerry 10 mobile OS"
+ },
+ "FreeRTOS\tfreertos": {
+  "title": "freertos",
+  "verdict": "own",
+  "about": "FreeRTOS real-time operating system",
+  "answer": "FreeRTOS real-time operating system"
+ },
+ "DD-WRT\tdd-wrt": {
+  "title": "dd-wrt",
+  "verdict": "own",
+  "about": "DD-WRT Linux router firmware",
+  "answer": "DD-WRT router firmware"
+ },
+ "Windows Server 2012 R2\twindows-server-2012-r2": {
+  "title": "windows-server-2012-r2",
+  "verdict": "own",
+  "about": "Windows Server 2012 R2",
+  "answer": "Windows Server 2012 R2"
+ },
+ "IBM i\tibm-midrange": {
+  "title": "ibm-midrange",
+  "verdict": "own",
+  "about": "IBM i platform (AS/400)",
+  "answer": "IBM i, IBM midrange operating system"
+ },
+ "SunOS\tsolaris": {
+  "title": "solaris",
+  "verdict": "parent",
+  "about": "Solaris, Sun/Oracle Unix successor to SunOS",
+  "answer": "SunOS, Sun's Unix operating system"
+ },
+ "SunOS\tsunos": {
+  "title": "sunos",
+  "verdict": "own",
+  "about": "SunOS Unix operating system",
+  "answer": "SunOS, Sun's Unix operating system"
+ },
+ "Yocto Project\tyocto": {
+  "title": "yocto",
+  "verdict": "own",
+  "about": "Yocto Project embedded Linux framework",
+  "answer": "Yocto Project embedded Linux build framework"
+ },
+ "Yocto Project\tyocto-project": {
+  "title": "yocto-project",
+  "verdict": "own",
+  "about": "Yocto Project embedded Linux framework",
+  "answer": "Yocto Project embedded Linux build framework"
+ },
+ "Azure Linux\tazure-linux": {
+  "title": "azure-linux",
+  "verdict": "own",
+  "about": "Azure Linux distribution by Microsoft",
+  "answer": "Azure Linux, formerly CBL-Mariner"
+ },
+ "Knoppix\tknoppix": {
+  "title": "knoppix",
+  "verdict": "own",
+  "about": "Knoppix live Linux distribution",
+  "answer": "Knoppix live Linux distribution"
+ },
+ "OpenBSD\topenbsd": {
+  "title": "openbsd",
+  "verdict": "own",
+  "about": "OpenBSD operating system",
+  "answer": "OpenBSD operating system"
+ },
+ "elementary OS\telementary-os": {
+  "title": "elementary-os",
+  "verdict": "own",
+  "about": "elementary OS Linux distribution",
+  "answer": "elementary OS Linux distribution"
+ },
+ "elementary OS\telementaryos": {
+  "title": "elementaryos",
+  "verdict": "own",
+  "about": "elementary OS Linux distribution",
+  "answer": "elementary OS Linux distribution"
+ },
+ "MIUI\tmiui": {
+  "title": "miui",
+  "verdict": "own",
+  "about": "MIUI Xiaomi Android firmware",
+  "answer": "MIUI, Xiaomi's Android-based firmware"
+ },
+ "Firefox OS\tfirefox-os": {
+  "title": "firefox-os",
+  "verdict": "own",
+  "about": "Firefox OS mobile operating system",
+  "answer": "Firefox OS, Mozilla's mobile operating system"
+ },
+ "Windows Embedded Compact\twindows-ce": {
+  "title": "windows-ce",
+  "verdict": "own",
+  "about": "Windows CE embedded operating system",
+  "answer": "Windows CE / Windows Embedded Compact"
+ },
+ "Windows Embedded Compact\twindows-embedded-compact": {
+  "title": "windows-embedded-compact",
+  "verdict": "own",
+  "about": "Windows Embedded Compact (formerly Windows CE)",
+  "answer": "Windows CE / Windows Embedded Compact"
+ },
+ "OpenSolaris\topensolaris": {
+  "title": "opensolaris",
+  "verdict": "own",
+  "about": "OpenSolaris operating system",
+  "answer": "OpenSolaris, Sun's open source Solaris"
+ },
+ "Windows Home Server\twindows-home-server": {
+  "title": "windows-home-server",
+  "verdict": "own",
+  "about": "Windows Home Server",
+  "answer": "Windows Home Server"
+ },
+ "Bada\tbada": {
+  "title": "bada",
+  "verdict": "own",
+  "about": "Samsung bada mobile platform",
+  "answer": "Bada, Samsung's mobile operating system"
+ },
+ "Android Auto\tandroid-auto": {
+  "title": "android-auto",
+  "verdict": "own",
+  "about": "Android Auto in-vehicle system",
+  "answer": "Android Auto, in-car Android system"
+ },
+ "Google TV\tgoogle-tv": {
+  "title": "google-tv",
+  "verdict": "own",
+  "about": "Google TV platform",
+  "answer": "Google TV, Android-based TV platform"
+ },
+ "Android Jelly Bean\tandroid-4.2-jelly-bean": {
+  "title": "android-4.2-jelly-bean",
+  "verdict": "own",
+  "about": "Android 4.2 Jelly Bean",
+  "answer": "Android 4.2 Jelly Bean"
+ },
+ "Mac OS X Lion\tosx-lion": {
+  "title": "osx-lion",
+  "verdict": "own",
+  "about": "Mac OS X 10.7 Lion",
+  "answer": "Mac OS X 10.7 Lion"
+ },
+ "Android Gingerbread\tandroid-2.3-gingerbread": {
+  "title": "android-2.3-gingerbread",
+  "verdict": "own",
+  "about": "Android 2.3 Gingerbread",
+  "answer": "Android 2.3 Gingerbread"
+ },
+ "UNIX System V\tsystem-v": {
+  "title": "system-v",
+  "verdict": "own",
+  "about": "UNIX System V",
+  "answer": "UNIX System V"
+ },
+ "UNIX System V\tsysv": {
+  "title": "sysv",
+  "verdict": "parent",
+  "about": "System V IPC, init and related interfaces",
+  "answer": "UNIX System V"
+ },
+ "HP-UX\thp-ux": {
+  "title": "hp-ux",
+  "verdict": "own",
+  "about": "HP-UX Unix operating system",
+  "answer": "HP-UX, HP's Unix operating system"
+ },
+ "Scientific Linux\tscientific-linux": {
+  "title": "scientific-linux",
+  "verdict": "own",
+  "about": "Scientific Linux distribution",
+  "answer": "Scientific Linux distribution"
+ },
+ "Android Honeycomb\tandroid-3.0-honeycomb": {
+  "title": "android-3.0-honeycomb",
+  "verdict": "own",
+  "about": "Android 3.0 Honeycomb",
+  "answer": "Android 3.0 Honeycomb"
+ },
+ "Oracle Linux\toracle-enterprise-linux": {
+  "title": "oracle-enterprise-linux",
+  "verdict": "own",
+  "about": "Oracle Enterprise Linux distribution",
+  "answer": "Oracle Linux distribution"
+ },
+ "Oracle Linux\toracle-linux": {
+  "title": "oracle-linux",
+  "verdict": "own",
+  "about": "Oracle Linux, RHEL-derived distribution",
+  "answer": "Oracle Linux distribution"
+ },
+ "Oracle Linux\toraclelinux": {
+  "title": "oraclelinux",
+  "verdict": "own",
+  "about": "Oracle Linux, RHEL-derived distribution",
+  "answer": "Oracle Linux distribution"
+ },
+ "Parrot OS\tparrot-os": {
+  "title": "parrot-os",
+  "verdict": "own",
+  "about": "Parrot Security OS, Debian-based pentesting distribution",
+  "answer": "Parrot OS Linux distribution"
+ },
+ "VxWorks\tvxworks": {
+  "title": "vxworks",
+  "verdict": "own",
+  "about": "VxWorks RTOS by Wind River",
+  "answer": "VxWorks real-time operating system"
+ },
+ "Android-x86\tandroid-x86": {
+  "title": "android-x86",
+  "verdict": "own",
+  "about": "Android-x86 project porting Android to x86",
+  "answer": "Android-x86 port of Android"
+ },
+ "Windows IoT Core\twindows-10-iot-core": {
+  "title": "windows-10-iot-core",
+  "verdict": "own",
+  "about": "Windows 10 IoT Core small OS",
+  "answer": "Windows 10 IoT Core"
+ },
+ "Windows IoT Core\twindows-iot-core": {
+  "title": "windows-iot-core",
+  "verdict": "own",
+  "about": "Windows IoT Core, Microsoft's small IoT OS",
+  "answer": "Windows 10 IoT Core"
+ },
+ "Windows RT\twindows-rt": {
+  "title": "windows-rt",
+  "verdict": "own",
+  "about": "Windows RT, Windows 8 for ARM",
+  "answer": "Windows RT, Windows 8 for ARM"
+ },
+ "Mach\tmach": {
+  "title": "mach",
+  "verdict": "own",
+  "about": "Mach kernel, foundation of XNU",
+  "answer": "Mach microkernel"
+ },
+ "Pocket PC\tpocket-pc": {
+  "title": "pocket-pc",
+  "verdict": "own",
+  "about": "Pocket PC handheld devices running Windows Mobile",
+  "answer": "Pocket PC, Microsoft handheld platform"
+ },
+ "Pocket PC\tpocketpc": {
+  "title": "pocketpc",
+  "verdict": "own",
+  "about": "Pocket PC handheld hardware specification",
+  "answer": "Pocket PC, Microsoft handheld platform"
+ },
+ "KDE neon\tkde-neon": {
+  "title": "kde-neon",
+  "verdict": "own",
+  "about": "KDE neon, Ubuntu-based KDE distribution",
+  "answer": "KDE neon Linux distribution"
+ },
+ "TrueNAS\tfreenas": {
+  "title": "freenas",
+  "verdict": "own",
+  "about": "FreeNAS, FreeBSD-based NAS operating system",
+  "answer": "TrueNAS, formerly FreeNAS"
+ },
+ "TrueNAS\ttruenas": {
+  "title": "truenas",
+  "verdict": "own",
+  "about": "TrueNAS, formerly FreeNAS, NAS OS",
+  "answer": "TrueNAS, formerly FreeNAS"
+ },
+ "Cisco IOS\tcisco-ios": {
+  "title": "cisco-ios",
+  "verdict": "own",
+  "about": "Cisco IOS, router and switch OS",
+  "answer": "Cisco IOS network operating system"
+ },
+ "Android Froyo\tandroid-2.2-froyo": {
+  "title": "android-2.2-froyo",
+  "verdict": "own",
+  "about": "Android 2.2 Froyo platform release",
+  "answer": "Android 2.2 Froyo"
+ },
+ "Windows Preinstallation Environment\twindows-pe": {
+  "title": "windows-pe",
+  "verdict": "own",
+  "about": "Windows PE, lightweight Windows deployment OS",
+  "answer": "Windows PE preinstallation environment"
+ },
+ "Windows Preinstallation Environment\twinpe": {
+  "title": "winpe",
+  "verdict": "own",
+  "about": "Windows PE, minimal Windows deployment OS",
+  "answer": "Windows PE preinstallation environment"
+ },
+ "Devuan\tdevuan": {
+  "title": "devuan",
+  "verdict": "own",
+  "about": "Devuan, Debian derivative without systemd",
+  "answer": "Devuan Linux distribution"
+ },
+ "AlmaLinux\talma-linux": {
+  "title": "alma-linux",
+  "verdict": "own",
+  "about": "AlmaLinux, RHEL-compatible Linux distribution",
+  "answer": "AlmaLinux distribution"
+ },
+ "AlmaLinux\talmalinux": {
+  "title": "almalinux",
+  "verdict": "own",
+  "about": "AlmaLinux, RHEL-compatible Linux distribution",
+  "answer": "AlmaLinux distribution"
+ },
+ "SUSE Linux Enterprise Server\tsles": {
+  "title": "sles",
+  "verdict": "own",
+  "about": "SUSE Linux Enterprise Server distribution",
+  "answer": "SUSE Linux Enterprise Server"
+ },
+ "Windows IoT\twindows-embedded": {
+  "title": "windows-embedded",
+  "verdict": "own",
+  "about": "Windows Embedded, Microsoft embedded OS family",
+  "answer": "Windows Embedded / Windows IoT"
+ },
+ "Windows IoT\twindowsiot": {
+  "title": "windowsiot",
+  "verdict": "parent",
+  "about": "Windows IoT Core for Raspberry Pi etc.",
+  "answer": "Windows Embedded / Windows IoT family"
+ },
+ "macOS Server\tmac-osx-server": {
+  "title": "mac-osx-server",
+  "verdict": "own",
+  "about": "Apple's Mac OS X Server editions",
+  "answer": "macOS Server, Apple server OS"
+ },
+ "macOS Server\tosx-server": {
+  "title": "osx-server",
+  "verdict": "own",
+  "about": "OS X Server, Apple server operating system",
+  "answer": "macOS Server, Apple server OS"
+ },
+ "Contiki\tcontiki": {
+  "title": "contiki",
+  "verdict": "own",
+  "about": "Contiki, open source IoT operating system",
+  "answer": "Contiki IoT operating system"
+ },
+ "Debian GNU/Hurd\tdebian": {
+  "title": "debian",
+  "verdict": "parent",
+  "about": "Debian Linux distribution",
+  "answer": "Debian GNU/Hurd, Debian with Hurd kernel"
+ },
+ "μClinux\tuclinux": {
+  "title": "uclinux",
+  "verdict": "own",
+  "about": "μClinux, Linux fork for MMU-less devices",
+  "answer": "μClinux, Linux for MMU-less microcontrollers"
+ },
+ "Kylin\tkylin": {
+  "title": "kylin",
+  "verdict": "namesake",
+  "about": "Apache Kylin OLAP engine on Hadoop",
+  "answer": "Kylin Linux, Chinese operating system"
+ },
+ "Container Linux\tcoreos": {
+  "title": "coreos",
+  "verdict": "own",
+  "about": "CoreOS, server operating system",
+  "answer": "Container Linux, formerly CoreOS"
+ },
+ "Android Automotive\taaos": {
+  "title": "aaos",
+  "verdict": "own",
+  "about": "Android Automotive OS for car head units",
+  "answer": "Android Automotive OS"
+ },
+ "Android Automotive\tandroid-automotive": {
+  "title": "android-automotive",
+  "verdict": "own",
+  "about": "Android Automotive OS for car head units",
+  "answer": "Android Automotive OS"
+ },
+ "Android Automotive\tandroidautomotiveos": {
+  "title": "androidautomotiveos",
+  "verdict": "own",
+  "about": "Android Automotive OS for car head units",
+  "answer": "Android Automotive OS"
+ },
+ "Android Things\tandroid-things": {
+  "title": "android-things",
+  "verdict": "own",
+  "about": "Android Things, Android-based IoT OS",
+  "answer": "Android Things IoT operating system"
+ },
+ "OPNsense\topnsense": {
+  "title": "opnsense",
+  "verdict": "own",
+  "about": "OPNsense, FreeBSD-based firewall/router distribution",
+  "answer": "OPNsense firewall distribution"
+ },
+ "GEOS\tgeos": {
+  "title": "geos",
+  "verdict": "namesake",
+  "about": "GEOS geometry engine library",
+  "answer": "GEOS, Graphic Environment Operating System"
+ },
+ "HarmonyOS NEXT\tharmonyos": {
+  "title": "harmonyos",
+  "verdict": "parent",
+  "about": "HarmonyOS, Huawei's operating system family",
+  "answer": "HarmonyOS NEXT, Huawei operating system"
+ },
+ "Ubuntu Unity\tubuntu-unity": {
+  "title": "ubuntu-unity",
+  "verdict": "parent",
+  "about": "Unity, Ubuntu's desktop shell interface",
+  "answer": "Ubuntu Unity Linux distribution"
+ },
+ "TinyOS\ttinyos": {
+  "title": "tinyos",
+  "verdict": "own",
+  "about": "TinyOS, OS for low-power wireless devices",
+  "answer": "TinyOS sensor network operating system"
+ },
+ "Armbian Linux\tarmbian": {
+  "title": "armbian",
+  "verdict": "own",
+  "about": "Armbian, Debian/Ubuntu distribution for ARM boards",
+  "answer": "Armbian Linux distribution"
+ },
+ "Windows Mobile 6.5\twindows-mobile-6.5": {
+  "title": "windows-mobile-6.5",
+  "verdict": "own",
+  "about": "Windows Mobile 6.5 operating system",
+  "answer": "Windows Mobile 6.5"
+ },
+ "Elastix\telastix": {
+  "title": "elastix",
+  "verdict": "parent",
+  "about": "Elastix, open source IP PBX software package",
+  "answer": "Elastix, Linux unified communications distribution"
+ },
+ "ISIS\tisis": {
+  "title": "isis",
+  "verdict": "namesake",
+  "about": "Apache Isis Java domain-driven framework",
+  "answer": "ISIS, Information System Integrated Software OS"
+ },
+ "Arch Linux ARM\tarchlinux-arm": {
+  "title": "archlinux-arm",
+  "verdict": "own",
+  "about": "Arch Linux ARM distribution",
+  "answer": "Arch Linux ARM distribution"
+ },
+ "Idris\tidris": {
+  "title": "idris",
+  "verdict": "namesake",
+  "about": "Idris dependently typed programming language",
+  "answer": "Idris, a Linux-like operating system"
+ },
+ "watchOS 3\twatchos-3": {
+  "title": "watchos-3",
+  "verdict": "own",
+  "about": "watchOS 3, Apple Watch operating system",
+  "answer": "watchOS 3, Apple Watch operating system"
+ },
+ "watchOS 2\twatchos-2": {
+  "title": "watchos-2",
+  "verdict": "own",
+  "about": "watchOS 2, Apple Watch operating system",
+  "answer": "watchOS 2, Apple Watch operating system"
+ },
+ "Russian Fedora Remix\tfedora": {
+  "title": "fedora",
+  "verdict": "parent",
+  "about": "Fedora Linux distribution",
+  "answer": "Russian Fedora Remix, Fedora derivative"
+ },
+ "Visi On\tvision": {
+  "title": "vision",
+  "verdict": "namesake",
+  "about": "Computer vision, image analysis methods",
+  "answer": "Visi On, early graphical operating environment"
+ },
+ "Trix\ttrix": {
+  "title": "trix",
+  "verdict": "namesake",
+  "about": "Trix WYSIWYG web text editor",
+  "answer": "Trix, a hobbyist operating system"
+ },
+ "BareMetal\tbare-metal": {
+  "title": "bare-metal",
+  "verdict": "namesake",
+  "about": "software running directly on hardware, no OS",
+  "answer": "BareMetal OS, an exokernel-style operating system"
+ },
+ "Raspbian\traspbian": {
+  "title": "raspbian",
+  "verdict": "own",
+  "about": "Raspbian operating system",
+  "answer": "Raspbian, Debian-based OS for Raspberry Pi"
+ },
+ "rPath\trpath": {
+  "title": "rpath",
+  "verdict": "namesake",
+  "about": "RPATH runtime linker library search path",
+  "answer": "rPath Linux distribution"
+ },
+ "RouterOS\trouter-os": {
+  "title": "router-os",
+  "verdict": "own",
+  "about": "MikroTik RouterOS router operating system",
+  "answer": "MikroTik RouterOS"
+ },
+ "RouterOS\trouteros": {
+  "title": "routeros",
+  "verdict": "own",
+  "about": "MikroTik RouterOS router operating system",
+  "answer": "MikroTik RouterOS"
+ },
+ "Windows Server 2003 R2\twindows-server-2003-r2": {
+  "title": "windows-server-2003-r2",
+  "verdict": "own",
+  "about": "Windows Server 2003 R2",
+  "answer": "Windows Server 2003 R2"
+ },
+ "Amazon Linux\tamazon-linux": {
+  "title": "amazon-linux",
+  "verdict": "own",
+  "about": "Amazon Linux AMI for EC2",
+  "answer": "Amazon Linux"
+ },
+ "Debian Lenny\tdebian-lenny": {
+  "title": "debian-lenny",
+  "verdict": "own",
+  "about": "Debian 5.0 Lenny",
+  "answer": "Debian 5.0 Lenny"
+ },
+ "Debian Lenny\tlenny": {
+  "title": "lenny",
+  "verdict": "own",
+  "about": "Debian 5.0 Lenny",
+  "answer": "Debian 5.0 Lenny"
+ },
+ "Debian Squeeze\tdebian-squeeze": {
+  "title": "debian-squeeze",
+  "verdict": "own",
+  "about": "Debian 6.0 Squeeze",
+  "answer": "Debian 6.0 Squeeze"
+ },
+ "Hydra\thydra": {
+  "title": "hydra",
+  "verdict": "namesake",
+  "about": "Hydra network logon password cracker",
+  "answer": "Hydra, Carnegie Mellon capability-based operating system"
+ },
+ "Debian Wheezy\tdebian-wheezy": {
+  "title": "debian-wheezy",
+  "verdict": "own",
+  "about": "Debian 7.0 Wheezy",
+  "answer": "Debian 7.0 Wheezy"
+ },
+ "Windows Azure\tazure": {
+  "title": "azure",
+  "verdict": "own",
+  "about": "Microsoft Azure cloud platform",
+  "answer": "Windows Azure, Microsoft's cloud operating system"
+ },
+ "GNO/ME\tgnome": {
+  "title": "gnome",
+  "verdict": "namesake",
+  "about": "GNOME desktop environment",
+  "answer": "GNO/ME, Unix-like OS for Apple IIGS"
+ },
+ "EXEC\texec": {
+  "title": "exec",
+  "verdict": "namesake",
+  "about": "starting a subsidiary program, exec system calls",
+  "answer": "UNIVAC EXEC I operating system"
+ },
+ "HeliOS\teclipse-3.6": {
+  "title": "eclipse-3.6",
+  "verdict": "namesake",
+  "about": "Eclipse 3.6 release codenamed Helios",
+  "answer": "HeliOS, embedded operating system"
+ },
+ "HeliOS\thelios": {
+  "title": "helios",
+  "verdict": "namesake",
+  "about": "unclear; likely something named Helios",
+  "answer": "HeliOS, embedded operating system"
+ },
+ "Solaris version 10\tsolaris-10": {
+  "title": "solaris-10",
+  "verdict": "own",
+  "about": "Solaris 10",
+  "answer": "Solaris 10"
+ },
+ "Antergos\tantergos": {
+  "title": "antergos",
+  "verdict": "own",
+  "about": "Antergos Linux distribution",
+  "answer": "Antergos, Arch-based Linux distribution"
+ },
+ "OpenIndiana\topenindiana": {
+  "title": "openindiana",
+  "verdict": "own",
+  "about": "OpenIndiana operating system",
+  "answer": "OpenIndiana, illumos-based operating system"
+ },
+ "EasyPeasy\teasy-peasy": {
+  "title": "easy-peasy",
+  "verdict": "namesake",
+  "about": "Easy Peasy React state management library",
+  "answer": "EasyPeasy, Ubuntu-based netbook Linux distribution"
+ },
+ "Microsoft Forefront\tmicrosoft-forefront": {
+  "title": "microsoft-forefront",
+  "verdict": "own",
+  "about": "Microsoft Forefront security product brand",
+  "answer": "Microsoft Forefront, security product brand"
+ },
+ "Windows XP Embedded\twindows-embedded-standard": {
+  "title": "windows-embedded-standard",
+  "verdict": "own",
+  "about": "Windows Embedded Standard, XP Embedded successors",
+  "answer": "Windows XP Embedded"
+ },
+ "Windows XP Embedded\twindows-xp-embedded": {
+  "title": "windows-xp-embedded",
+  "verdict": "own",
+  "about": "Windows XP Embedded",
+  "answer": "Windows XP Embedded"
+ },
+ "RTEMS\trtems": {
+  "title": "rtems",
+  "verdict": "own",
+  "about": "RTEMS real-time operating system",
+  "answer": "RTEMS real-time operating system"
+ },
+ "Vyatta\tvyatta": {
+  "title": "vyatta",
+  "verdict": "own",
+  "about": "Vyatta open source routing software",
+  "answer": "Vyatta network operating system"
+ },
+ "Junos\tjunos": {
+  "title": "junos",
+  "verdict": "own",
+  "about": "Junos network operating system",
+  "answer": "Junos network operating system"
+ },
+ "SmartOS\tsmartos": {
+  "title": "smartos",
+  "verdict": "own",
+  "about": "SmartOS illumos distribution by Joyent",
+  "answer": "SmartOS, illumos-based operating system"
+ },
+ "Nokia X\tnokiax": {
+  "title": "nokiax",
+  "verdict": "own",
+  "about": "Nokia X Android-based platform",
+  "answer": "Nokia X platform, Android-based"
+ },
+ "Deepin\tdeepin": {
+  "title": "deepin",
+  "verdict": "own",
+  "about": "Deepin Linux distribution",
+  "answer": "Deepin Linux distribution"
+ },
+ "Puppy Linux\tpuppy-linux": {
+  "title": "puppy-linux",
+  "verdict": "own",
+  "about": "Puppy Linux distribution",
+  "answer": "Puppy Linux"
+ },
+ "Puppy Linux\tpuppylinux": {
+  "title": "puppylinux",
+  "verdict": "own",
+  "about": "Puppy Linux distribution",
+  "answer": "Puppy Linux"
+ },
+ "MeeGo\tmeego": {
+  "title": "meego",
+  "verdict": "own",
+  "about": "MeeGo mobile Linux operating system",
+  "answer": "MeeGo mobile Linux operating system"
+ },
+ "Maemo\tmaemo": {
+  "title": "maemo",
+  "verdict": "own",
+  "about": "Maemo mobile Linux platform",
+  "answer": "Maemo mobile Linux platform"
+ },
+ "NetWare\tnovell": {
+  "title": "novell",
+  "verdict": "parent",
+  "about": "Novell products such as NetWare, OES",
+  "answer": "Novell NetWare network operating system"
+ },
+ "Ubuntu MATE\tubuntu-mate": {
+  "title": "ubuntu-mate",
+  "verdict": "own",
+  "about": "Ubuntu MATE Linux distribution",
+  "answer": "Ubuntu MATE Linux distribution"
+ },
+ "Solus\tsolus": {
+  "title": "solus",
+  "verdict": "own",
+  "about": "Solus Linux distribution",
+  "answer": "Solus Linux distribution"
+ },
+ "MX Linux\tmx-linux": {
+  "title": "mx-linux",
+  "verdict": "own",
+  "about": "MX Linux distribution",
+  "answer": "MX Linux distribution"
+ },
+ "Android Eclair\tandroid-2.0-eclair": {
+  "title": "android-2.0-eclair",
+  "verdict": "own",
+  "about": "Android 2.0 Eclair SDK",
+  "answer": "Android 2.0/2.1 Eclair"
+ },
+ "Android Eclair\tandroid-2.1-eclair": {
+  "title": "android-2.1-eclair",
+  "verdict": "own",
+  "about": "Android 2.1 Eclair SDK",
+  "answer": "Android 2.0/2.1 Eclair"
+ },
+ "ThreadX\tthreadx": {
+  "title": "threadx",
+  "verdict": "own",
+  "about": "ThreadX real-time operating system",
+  "answer": "ThreadX real-time operating system"
+ },
+ "Windows Mobile 6.1\twindows-mobile-6.1": {
+  "title": "windows-mobile-6.1",
+  "verdict": "own",
+  "about": "Windows Mobile 6.1",
+  "answer": "Windows Mobile 6.1"
+ },
+ "watchOS 4\twatchos-4": {
+  "title": "watchos-4",
+  "verdict": "own",
+  "about": "Apple watchOS 4",
+  "answer": "watchOS 4"
+ },
+ "watchOS 5\twatchos-5": {
+  "title": "watchos-5",
+  "verdict": "own",
+  "about": "Apple watchOS 5",
+  "answer": "watchOS 5"
+ },
+ "watchOS 6\twatchos-6": {
+  "title": "watchos-6",
+  "verdict": "own",
+  "about": "Apple watchOS 6",
+  "answer": "watchOS 6"
+ },
+ "VSTa\tvsta": {
+  "title": "vsta",
+  "verdict": "namesake",
+  "about": "Visual Studio Tools for Applications",
+  "answer": "VSTa, Valencia's Simple Tasker microkernel OS"
+ },
+ "ONTAP\tontap": {
+  "title": "ontap",
+  "verdict": "own",
+  "about": "NetApp ONTAP storage operating system",
+  "answer": "NetApp Data ONTAP operating system"
+ },
+ "Debian Bullseye\tdebian-bullseye": {
+  "title": "debian-bullseye",
+  "verdict": "own",
+  "about": "Debian 11 Bullseye",
+  "answer": "Debian 11 Bullseye"
+ },
+ "Contiki-NG\tcontiki-ng": {
+  "title": "contiki-ng",
+  "verdict": "own",
+  "about": "Contiki-NG operating system",
+  "answer": "Contiki-NG IoT operating system"
+ },
+ "illumos\tillumos": {
+  "title": "illumos",
+  "verdict": "own",
+  "about": "illumos open-source OpenSolaris-derived operating system",
+  "answer": "illumos"
+ },
+ "Ubuntu Touch\tubuntu-touch": {
+  "title": "ubuntu-touch",
+  "verdict": "own",
+  "about": "Ubuntu for phones and tablets",
+  "answer": "Ubuntu Touch mobile operating system"
+ },
+ "Cisco Security Monitoring, Analysis, and Response System\tsql-server-mars": {
+  "title": "sql-server-mars",
+  "verdict": "namesake",
+  "about": "SQL Server Multiple Active Result Sets",
+  "answer": "Cisco MARS security appliance"
+ },
+ "System 2\tsystem2": {
+  "title": "system2",
+  "verdict": "namesake",
+  "about": "R's system2 function for running OS commands",
+  "answer": "System 2, classic Mac OS version"
+ },
+ "Not Another Completely Heuristic Operating System\tnachos": {
+  "title": "nachos",
+  "verdict": "own",
+  "about": "NachOS educational OS simulator",
+  "answer": "NachOS educational operating system"
+ },
+ "Debian Etch\tdebian-etch": {
+  "title": "debian-etch",
+  "verdict": "own",
+  "about": "Debian 4.0 Etch Linux distribution",
+  "answer": "Debian 4.0 Etch"
+ },
+ "Möbius\tmobius": {
+  "title": "mobius",
+  "verdict": "namesake",
+  "about": "Möbius strip/transformation or Mobius software, ambiguous",
+  "answer": "Möbius, Soviet-era operating system"
+ },
+ "Galileo\tgalileo": {
+  "title": "galileo",
+  "verdict": "namesake",
+  "about": "European Galileo satellite navigation system",
+  "answer": "Galileo, Intel Galileo/Windows Galileo OS"
+ },
+ "tvOS 10\ttvos10": {
+  "title": "tvos10",
+  "verdict": "own",
+  "about": "tvOS 10, Apple TV operating system",
+  "answer": "tvOS 10"
+ },
+ "Trisquel\ttrisquel": {
+  "title": "trisquel",
+  "verdict": "own",
+  "about": "Trisquel free Ubuntu-based Linux distribution",
+  "answer": "Trisquel GNU/Linux distribution"
+ },
+ "Palm OS\tpalm-os": {
+  "title": "palm-os",
+  "verdict": "own",
+  "about": "Palm OS (Garnet OS) mobile operating system",
+  "answer": "Palm OS"
+ },
+ "Android Cupcake\tandroid-1.5-cupcake": {
+  "title": "android-1.5-cupcake",
+  "verdict": "own",
+  "about": "Android 1.5 Cupcake release",
+  "answer": "Android 1.5 Cupcake"
+ },
+ "Series 40\tseries-40": {
+  "title": "series-40",
+  "verdict": "own",
+  "about": "Nokia Series 40 embedded phone platform",
+  "answer": "Nokia Series 40 mobile platform"
+ },
+ "Whonix\twhonix": {
+  "title": "whonix",
+  "verdict": "own",
+  "about": "Whonix anonymity desktop operating system",
+  "answer": "Whonix anonymity-focused operating system"
+ },
+ "OpenMediaVault\topenmediavault": {
+  "title": "openmediavault",
+  "verdict": "own",
+  "about": "OpenMediaVault Debian-based NAS solution",
+  "answer": "OpenMediaVault NAS operating system"
+ },
+ "IPCop\tipcop": {
+  "title": "ipcop",
+  "verdict": "own",
+  "about": "IPCop firewall Linux distribution",
+  "answer": "IPCop firewall Linux distribution"
+ },
+ "ClearOS\tclearos": {
+  "title": "clearos",
+  "verdict": "own",
+  "about": "ClearOS (formerly ClarkConnect) Linux distribution",
+  "answer": "ClearOS Linux distribution"
+ },
+ "Linux Mint Debian Edition\tlmde": {
+  "title": "lmde",
+  "verdict": "own",
+  "about": "Linux Mint Debian Edition distribution",
+  "answer": "Linux Mint Debian Edition"
+ },
+ "Azure Sphere\tazure-sphere": {
+  "title": "azure-sphere",
+  "verdict": "parent",
+  "about": "Azure Sphere secured microcontroller platform",
+  "answer": "Azure Sphere OS"
+ },
+ "Container-Optimized OS\tcontainer-optimized-os": {
+  "title": "container-optimized-os",
+  "verdict": "own",
+  "about": "Google Container-Optimized OS",
+  "answer": "Google Container-Optimized OS"
+ },
+ "Container-Optimized OS\tgoogle-container-optimized-os": {
+  "title": "google-container-optimized-os",
+  "verdict": "own",
+  "about": "Google Container-Optimized OS",
+  "answer": "Google Container-Optimized OS"
+ },
+ "visionOS\tvisionos": {
+  "title": "visionos",
+  "verdict": "own",
+  "about": "Apple visionOS spatial operating system",
+  "answer": "Apple visionOS"
+ },
+ "Cairo\tcairo": {
+  "title": "cairo",
+  "verdict": "namesake",
+  "about": "Cairo vector graphics library",
+  "answer": "Microsoft Cairo, planned Windows OS"
+ },
+ "Debian Trixie\tdebian-trixie": {
+  "title": "debian-trixie",
+  "verdict": "own",
+  "about": "Debian 13 Trixie release",
+  "answer": "Debian 13 Trixie"
+ },
+ "Fuchsia\tfuchsia": {
+  "title": "fuchsia",
+  "verdict": "own",
+  "about": "Google Fuchsia operating system",
+  "answer": "Google Fuchsia operating system"
+ },
+ "VyOS\tvyos": {
+  "title": "vyos",
+  "verdict": "own",
+  "about": "VyOS Linux-based network operating system",
+  "answer": "VyOS network operating system"
+ },
+ "Windows Embedded 8\twindows-embedded-8": {
+  "title": "windows-embedded-8",
+  "verdict": "own",
+  "about": "Windows Embedded 8 operating system",
+  "answer": "Windows Embedded 8"
+ },
+ "tvOS 13\ttvos13": {
+  "title": "tvos13",
+  "verdict": "own",
+  "about": "tvOS 13, Apple TV operating system",
+  "answer": "tvOS 13"
+ },
+ "TrueOS\tpc-bsd": {
+  "title": "pc-bsd",
+  "verdict": "own",
+  "about": "PC-BSD, FreeBSD-based desktop OS",
+  "answer": "TrueOS, formerly PC-BSD"
+ },
+ "TrueOS\ttrueos": {
+  "title": "trueos",
+  "verdict": "own",
+  "about": "TrueOS (PC-BSD), FreeBSD-based desktop OS",
+  "answer": "TrueOS, formerly PC-BSD"
+ },
+ "Mageia\tmageia": {
+  "title": "mageia",
+  "verdict": "own",
+  "about": "Mageia GNU/Linux distribution",
+  "answer": "Mageia Linux distribution"
+ },
+ "Windows IoT Enterprise\twindows-10-iot-enterprise": {
+  "title": "windows-10-iot-enterprise",
+  "verdict": "own",
+  "about": "Windows 10 IoT Enterprise edition",
+  "answer": "Windows IoT Enterprise"
+ },
+ "Ubuntu Netbook Edition\tubuntu-netbook-remix": {
+  "title": "ubuntu-netbook-remix",
+  "verdict": "own",
+  "about": "Ubuntu Netbook Remix edition",
+  "answer": "Ubuntu Netbook Remix edition"
+ },
+ "eCos\tecos": {
+  "title": "ecos",
+  "verdict": "own",
+  "about": "eCos embedded real-time operating system",
+  "answer": "eCos real-time operating system"
+ },
+ "CloudLinux\tcloudlinux": {
+  "title": "cloudlinux",
+  "verdict": "own",
+  "about": "CloudLinux resource-limiting operating system",
+  "answer": "CloudLinux OS"
+ },
+ "OpenELEC\topenelec": {
+  "title": "openelec",
+  "verdict": "own",
+  "about": "OpenELEC Linux media center distribution",
+  "answer": "OpenELEC media center distribution"
+ },
+ "BunsenLabs\tbunsenlabs": {
+  "title": "bunsenlabs",
+  "verdict": "own",
+  "about": "BunsenLabs Linux distribution",
+  "answer": "BunsenLabs Linux distribution"
+ },
+ "ChromeOS Flex\tgoogle-chrome-os-flex": {
+  "title": "google-chrome-os-flex",
+  "verdict": "own",
+  "about": "Google ChromeOS Flex for PCs and Macs",
+  "answer": "ChromeOS Flex"
+ },
+ "ScreenOS\tscreenos": {
+  "title": "screenos",
+  "verdict": "own",
+  "about": "Juniper ScreenOS firewall operating system",
+  "answer": "Juniper ScreenOS"
+ },
+ "Windows 10 S\twindows-10s": {
+  "title": "windows-10s",
+  "verdict": "own",
+  "about": "Windows 10 S edition",
+  "answer": "Windows 10 S"
+ },
+ "PC/IX\tpci-x": {
+  "title": "pci-x",
+  "verdict": "namesake",
+  "about": "PCI-X expansion bus",
+  "answer": "PC/IX, IBM's early Unix for PC"
+ },
+ "watchOS 8\twatchos-8": {
+  "title": "watchos-8",
+  "verdict": "own",
+  "about": "watchOS 8, Apple Watch operating system",
+  "answer": "watchOS 8"
+ },
+ "XCP-ng\txcp-ng": {
+  "title": "xcp-ng",
+  "verdict": "own",
+  "about": "XCP-ng Xen-based virtualization platform",
+  "answer": "XCP-ng hypervisor"
+ },
+ "TOPSY\ttopsy": {
+  "title": "topsy",
+  "verdict": "own",
+  "about": "Topsy teaching operating system, probably",
+  "answer": "Topsy teaching operating system"
+ },
+ "RancherOS\trancheros": {
+  "title": "rancheros",
+  "verdict": "own",
+  "about": "RancherOS minimal container Linux",
+  "answer": "RancherOS container Linux distribution"
+ },
+ "Fedora CoreOS\tfedora-coreos": {
+  "title": "fedora-coreos",
+  "verdict": "own",
+  "about": "Fedora CoreOS container-focused operating system",
+  "answer": "Fedora CoreOS"
+ },
+ "watchOS 10\twatchos-10": {
+  "title": "watchos-10",
+  "verdict": "own",
+  "about": "watchOS 10, Apple Watch operating system",
+  "answer": "watchOS 10"
+ },
+ "AlphaMicro Operating System\tamos": {
+  "title": "amos",
+  "verdict": "namesake",
+  "about": "AMOS structural equation modelling software",
+  "answer": "AMOS, AlphaMicro Operating System"
+ },
+ "Celerra\tcelerra": {
+  "title": "celerra",
+  "verdict": "parent",
+  "about": "EMC Celerra NAS storage platform",
+  "answer": "Celerra, EMC NAS operating system"
+ },
+ "SliTaz\tslitaz": {
+  "title": "slitaz",
+  "verdict": "own",
+  "about": "SliTaz lightweight Linux distribution",
+  "answer": "SliTaz GNU/Linux"
+ },
+ "Slax\tslax": {
+  "title": "slax",
+  "verdict": "own",
+  "about": "Slax LiveCD Linux distribution",
+  "answer": "Slax Linux distribution"
+ },
+ "LynxOS\tlynxos": {
+  "title": "lynxos",
+  "verdict": "own",
+  "about": "LynxOS RTOS by LynuxWorks",
+  "answer": "LynxOS real-time operating system"
+ },
+ "ALT Linux\taltlinux": {
+  "title": "altlinux",
+  "verdict": "own",
+  "about": "ALT Linux, Russian RPM-based distribution",
+  "answer": "ALT Linux distribution"
+ },
+ "Parted Magic\tparted-magic": {
+  "title": "parted-magic",
+  "verdict": "own",
+  "about": "Parted Magic LiveCD disk management distro",
+  "answer": "Parted Magic Linux live distribution"
+ },
+ "Clear Linux OS\tclear-linux": {
+  "title": "clear-linux",
+  "verdict": "own",
+  "about": "Clear Linux, Intel-oriented Linux distribution",
+  "answer": "Clear Linux OS"
+ },
+ "Clear Linux OS\tclearlinux": {
+  "title": "clearlinux",
+  "verdict": "own",
+  "about": "Clear Linux OS rolling release distribution",
+  "answer": "Clear Linux OS"
+ },
+ "Oberon\toberon": {
+  "title": "oberon",
+  "verdict": "parent",
+  "about": "Oberon programming language by Wirth",
+  "answer": "Oberon operating system"
+ },
+ "SmoothWall\tsmoothwall": {
+  "title": "smoothwall",
+  "verdict": "parent",
+  "about": "Smoothwall vendor and its open-source firewall",
+  "answer": "SmoothWall firewall Linux distribution"
+ },
+ "Zentyal\tzentyal": {
+  "title": "zentyal",
+  "verdict": "own",
+  "about": "Zentyal (formerly eBox) Linux server program",
+  "answer": "Zentyal Linux server distribution"
+ },
+ "Xinu\txinu": {
+  "title": "xinu",
+  "verdict": "own",
+  "about": "Xinu teaching operating system",
+  "answer": "Xinu operating system"
+ },
+ "DSLinux\tdamn-small-linux": {
+  "title": "damn-small-linux",
+  "verdict": "own",
+  "about": "Damn Small Linux distribution",
+  "answer": "Damn Small Linux (DSLinux)"
+ },
+ "Windows 10 Version 1703\tcreators-update": {
+  "title": "creators-update",
+  "verdict": "own",
+  "about": "Windows 10 Creators Update",
+  "answer": "Windows 10 Version 1703"
+ },
+ "Neptune\tneptune": {
+  "title": "neptune",
+  "verdict": "namesake",
+  "about": "Neptune machine learning lab by deepsense.ai",
+  "answer": "Microsoft Windows Neptune"
+ },
+ "SODA OS\topenserver": {
+  "title": "openserver",
+  "verdict": "own",
+  "about": "SCO OpenServer Unix operating system",
+  "answer": "SCO OpenServer Unix operating system"
+ },
+ "SODA OS\tsco-unix": {
+  "title": "sco-unix",
+  "verdict": "own",
+  "about": "SCO UNIX, SCO's Unix operating systems",
+  "answer": "SCO OpenServer Unix operating system"
+ },
+ "THE multiprogramming system\ttheos": {
+  "title": "theos",
+  "verdict": "namesake",
+  "about": "Theos iOS development tools suite",
+  "answer": "THE multiprogramming system (Dijkstra)"
+ }
+}

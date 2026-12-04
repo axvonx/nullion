@@ -1,0 +1,13 @@
+--- sonnet call, 2s, exit 0, prompt 1807 chars, stdout 254 chars
+{"1": {"verdict": "namesake", "about": "Tetris block-matching video game"},
+"2": {"verdict": "parent", "about": "Cilk multithreaded parallel programming language"},
+"3": {"verdict": "own", "about": "Linux SCHED_DEADLINE real-time CPU scheduling policy"}}
+stderr: usage: 2091 in, 114 out
+--- sonnet call, 2s, exit 0, prompt 2075 chars, stdout 165 chars
+{"1": {"verdict": "namesake", "about": "Tetris block-matching puzzle game"}, "2": {"verdict": "parent", "about": "Cilk multithreaded parallel programming language"}}
+stderr: usage: 2174 in, 72 out
+--- sonnet call, 2s, exit 0, prompt 2553 chars, stdout 454 chars
+{"1": {"answer": "Tetris scheduler (Tetris multi-resource cluster scheduler)", "about": "Tetris block-matching puzzle video game", "verdict": "namesake"},
+"2": {"answer": "Cilk work-stealing scheduler", "about": "Cilk multithreaded parallel programming language", "verdict": "parent"},
+"3": {"answer": "SCHED_DEADLINE Linux real-time scheduling policy", "about": "Linux SCHED_DEADLINE resource-reservation real-time scheduling policy", "verdict": "own"}}
+stderr: usage: 2367 in, 201 out

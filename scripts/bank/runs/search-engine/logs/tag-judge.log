@@ -1,0 +1,15 @@
+--- sonnet call, 2s, exit 0, prompt 2209 chars, stdout 353 chars
+{"1": {"verdict": "parent", "about": "programs that automatically browse and index the web"},
+"2": {"verdict": "own", "about": "Microsoft Live Search search functionality in applications"},
+"3": {"verdict": "namesake", "about": "publish/subscribe messaging pattern"},
+"4": {"verdict": "namesake", "about": "Zurb Foundation scroll-navigation component"}}
+stderr: usage: 2214 in, 141 out
+--- sonnet call, 2s, exit 0, prompt 2540 chars, stdout 259 chars
+{"1": {"verdict": "parent", "about": "web crawler programs that browse the web automatically"}, "2": {"verdict": "parent", "about": "publish/subscribe messaging pattern"}, "3": {"verdict": "namesake", "about": "Zurb Foundation navigation tracking component"}}
+stderr: usage: 2328 in, 106 out
+--- sonnet call, 3s, exit 0, prompt 2955 chars, stdout 555 chars
+{"1": {"answer": "WebCrawler, early web search engine", "about": "Web crawlers: automated programs that browse the web", "verdict": "parent"},
+"2": {"answer": "Microsoft Live Search, Bing predecessor", "about": "Live Search, Microsoft's search engine/its search API", "verdict": "own"},
+"3": {"answer": "PubSub, blog search engine website", "about": "Publish/subscribe messaging pattern", "verdict": "namesake"},
+"4": {"answer": "Magellan, early web search engine", "about": "Zurb Foundation section-tracking navigation component", "verdict": "namesake"}}
+stderr: usage: 2490 in, 223 out

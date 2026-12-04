@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1688 chars, stdout 206 chars
+{"1": {"verdict": "own", "about": "Passive View UI pattern"}, "2": {"verdict": "own", "about": "Hierarchical MVC pattern, HMVC"}, "3": {"verdict": "own", "about": "Model-View-Intent architectural pattern"}}
+stderr: usage: 2041 in, 100 out
+--- sonnet call, 2s, exit 0, prompt 2434 chars, stdout 402 chars
+{"1": {"answer": "Passive View UI pattern", "about": "Passive View GUI presentation pattern", "verdict": "own"}, "2": {"answer": "Hierarchical model-view-controller pattern", "about": "HMVC pattern of hierarchical parent-child MVC layers", "verdict": "own"}, "3": {"answer": "Model-View-Intent UI architecture pattern", "about": "Model-View-Intent architecture, mainly Android apps", "verdict": "own"}}
+stderr: usage: 2317 in, 172 out

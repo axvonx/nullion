@@ -1,0 +1,26 @@
+{
+ "OSPF\tospf": {
+  "title": "ospf",
+  "verdict": "own",
+  "about": "OSPF link-state interior routing protocol",
+  "answer": "OSPF link-state routing protocol"
+ },
+ "DYMO\tdymo": {
+  "title": "dymo",
+  "verdict": "namesake",
+  "about": "Dymo label printer SDK",
+  "answer": "DYMO mobile ad hoc routing protocol"
+ },
+ "Babel\tbabeljs": {
+  "title": "babeljs",
+  "verdict": "namesake",
+  "about": "Babel JavaScript compiler",
+  "answer": "Babel distance-vector routing protocol"
+ },
+ "RTMP\trtmp": {
+  "title": "rtmp",
+  "verdict": "namesake",
+  "about": "Real-Time Messaging Protocol for streaming",
+  "answer": "Routing Table Maintenance Protocol (AppleTalk)"
+ }
+}

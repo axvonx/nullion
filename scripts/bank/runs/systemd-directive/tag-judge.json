@@ -1,0 +1,32 @@
+{
+ "Options\toptions": {
+  "title": "options",
+  "verdict": "namesake",
+  "about": "Command-line options passed to commands or scripts",
+  "answer": "Options= directive in systemd mount units"
+ },
+ "KeepAlive\tkeep-alive": {
+  "title": "keep-alive",
+  "verdict": "namesake",
+  "about": "HTTP persistent connections reusing one connection",
+  "answer": "KeepAlive= socket directive (TCP keepalive)"
+ },
+ "KeepAlive\tkeepalive": {
+  "title": "keepalive",
+  "verdict": "parent",
+  "about": "TCP/connection keepalive probes",
+  "answer": "KeepAlive= socket directive (TCP keepalive)"
+ },
+ "Tags\ttags": {
+  "title": "tags",
+  "verdict": "namesake",
+  "about": "Markers, labels, HTML tags",
+  "answer": "Tags= systemd directive"
+ },
+ "Timestamping\ttimestamping": {
+  "title": "timestamping",
+  "verdict": "parent",
+  "about": "Recording or applying timestamps to data",
+  "answer": "Timestamping= socket directive (SO_TIMESTAMP)"
+ }
+}

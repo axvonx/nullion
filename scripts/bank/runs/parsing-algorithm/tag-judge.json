@@ -1,0 +1,20 @@
+{
+ "Recursive descent parser\trecursive-descent": {
+  "title": "recursive-descent",
+  "verdict": "own",
+  "about": "Recursive descent top-down parsers",
+  "answer": "Recursive descent parser (top-down parsing technique)"
+ },
+ "Marpa\tmarpa": {
+  "title": "marpa",
+  "verdict": "own",
+  "about": "Marpa parsing algorithm and its parser",
+  "answer": "Marpa, Earley-based parsing algorithm"
+ },
+ "Earley parser\tearley-parser": {
+  "title": "earley-parser",
+  "verdict": "own",
+  "about": "Earley parser for context-free languages",
+  "answer": "Earley parser, chart parsing algorithm for CFGs"
+ }
+}

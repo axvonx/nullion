@@ -1,0 +1,278 @@
+{
+ "worktree\tgit-worktree": {
+  "title": "git-worktree",
+  "verdict": "own",
+  "about": "git worktree command, multiple checked-out branches",
+  "answer": "git worktree command"
+ },
+ "difftool\tdifftool": {
+  "title": "difftool",
+  "verdict": "parent",
+  "about": "generic diff tools comparing files",
+  "answer": "git difftool command"
+ },
+ "difftool\tgit-difftool": {
+  "title": "git-difftool",
+  "verdict": "own",
+  "about": "git difftool command for external diff tools",
+  "answer": "git difftool command"
+ },
+ "filter-branch\tgit-filter-branch": {
+  "title": "git-filter-branch",
+  "verdict": "own",
+  "about": "git filter-branch history rewriting tool",
+  "answer": "git filter-branch command"
+ },
+ "gui\tgit-gui": {
+  "title": "git-gui",
+  "verdict": "own",
+  "about": "Tcl/Tk graphical interface to Git",
+  "answer": "git gui, Tcl/Tk Git interface"
+ },
+ "sparse-checkout\tgit-sparse-checkout": {
+  "title": "git-sparse-checkout",
+  "verdict": "own",
+  "about": "git sparse-checkout command, partial working copy",
+  "answer": "git sparse-checkout command"
+ },
+ "sparse-checkout\tsparse-checkout": {
+  "title": "sparse-checkout",
+  "verdict": "parent",
+  "about": "partial working copy without whole repository",
+  "answer": "git sparse-checkout command"
+ },
+ "svn\tgit-svn": {
+  "title": "git-svn",
+  "verdict": "own",
+  "about": "bridge between git and Subversion",
+  "answer": "git svn command"
+ },
+ "version\tgitversion": {
+  "title": "gitversion",
+  "verdict": "namesake",
+  "about": "GitVersion semantic versioning tool from Git history",
+  "answer": "git version command"
+ },
+ "fsck\tfsck": {
+  "title": "fsck",
+  "verdict": "namesake",
+  "about": "Unix file system check and repair",
+  "answer": "git fsck command"
+ },
+ "fsck\tgit-fsck": {
+  "title": "git-fsck",
+  "verdict": "own",
+  "about": "git fsck object verification command",
+  "answer": "git fsck command"
+ },
+ "mv\tgit-mv": {
+  "title": "git-mv",
+  "verdict": "own",
+  "about": "git mv move/rename command",
+  "answer": "git mv command"
+ },
+ "mergetool\tmergetool": {
+  "title": "mergetool",
+  "verdict": "parent",
+  "about": "merge conflict resolution tools across VCSs",
+  "answer": "git mergetool command"
+ },
+ "p4\tgit-p4": {
+  "title": "git-p4",
+  "verdict": "own",
+  "about": "git interface to Perforce p4 repositories",
+  "answer": "git p4 command"
+ },
+ "refs\trefs": {
+  "title": "refs",
+  "verdict": "namesake",
+  "about": "Microsoft Resilient File System (ReFS)",
+  "answer": "git refs command"
+ },
+ "http-backend\tgit-http-backend": {
+  "title": "git-http-backend",
+  "verdict": "own",
+  "about": "CGI backend for git smart HTTP",
+  "answer": "git http-backend command"
+ },
+ "http-backend\thttpbackend": {
+  "title": "httpbackend",
+  "verdict": "namesake",
+  "about": "AngularJS $httpBackend mock for testing",
+  "answer": "git http-backend command"
+ },
+ "last-modified\tlast-modified": {
+  "title": "last-modified",
+  "verdict": "namesake",
+  "about": "last-modified timestamps, HTTP headers or files",
+  "answer": "git last-modified command"
+ },
+ "repo\tgit-repo": {
+  "title": "git-repo",
+  "verdict": "namesake",
+  "about": "Google's Repo tool on top of Git",
+  "answer": "git repo, Google's multi-repo tool"
+ },
+ "repo\trepo": {
+  "title": "repo",
+  "verdict": "namesake",
+  "about": "Android's Repo tool on top of Git",
+  "answer": "git repo, Google's multi-repo tool"
+ },
+ "url-parse\turlparse": {
+  "title": "urlparse",
+  "verdict": "namesake",
+  "about": "parsing URLs into components",
+  "answer": "git url-parse, Git URL parser"
+ },
+ "shell\tgit-shell": {
+  "title": "git-shell",
+  "verdict": "own",
+  "about": "Git server SSH shell environment",
+  "answer": "git shell restricted login shell"
+ },
+ "archive\tgit-archive": {
+  "title": "git-archive",
+  "verdict": "own",
+  "about": "git archive command creating archives",
+  "answer": "git archive command"
+ },
+ "reflog\tgit-reflog": {
+  "title": "git-reflog",
+  "verdict": "own",
+  "about": "git reflog command",
+  "answer": "git reflog command"
+ },
+ "notes\tgit-notes": {
+  "title": "git-notes",
+  "verdict": "own",
+  "about": "git notes command, annotating commits",
+  "answer": "git notes command"
+ },
+ "notes\tnotes": {
+  "title": "notes",
+  "verdict": "namesake",
+  "about": "note-taking, notes apps or notes features",
+  "answer": "git notes command"
+ },
+ "rev-list\tgit-rev-list": {
+  "title": "git-rev-list",
+  "verdict": "own",
+  "about": "git rev-list command",
+  "answer": "git rev-list command"
+ },
+ "history\tgit-history": {
+  "title": "git-history",
+  "verdict": "parent",
+  "about": "Git commit history, viewing past commits",
+  "answer": "git history command"
+ },
+ "daemon\tgit-daemon": {
+  "title": "git-daemon",
+  "verdict": "own",
+  "about": "git daemon command serving repositories",
+  "answer": "git daemon command"
+ },
+ "format-patch\tformat-patch": {
+  "title": "format-patch",
+  "verdict": "own",
+  "about": "generating patches with git format-patch",
+  "answer": "git format-patch command"
+ },
+ "apply\tgit-apply": {
+  "title": "git-apply",
+  "verdict": "own",
+  "about": "git apply command for patches",
+  "answer": "git apply command"
+ },
+ "describe\tgit-describe": {
+  "title": "git-describe",
+  "verdict": "own",
+  "about": "git describe command",
+  "answer": "git describe command"
+ },
+ "ls-files\tgit-ls-files": {
+  "title": "git-ls-files",
+  "verdict": "own",
+  "about": "git ls-files command",
+  "answer": "git ls-files command"
+ },
+ "am\tgit-am": {
+  "title": "git-am",
+  "verdict": "own",
+  "about": "git am command applying mailbox patches",
+  "answer": "git am command"
+ },
+ "bundle\tgit-bundle": {
+  "title": "git-bundle",
+  "verdict": "own",
+  "about": "git bundle command",
+  "answer": "git bundle command"
+ },
+ "fast-import\tgit-fast-import": {
+  "title": "git-fast-import",
+  "verdict": "own",
+  "about": "git fast-import command",
+  "answer": "git fast-import command"
+ },
+ "send-email\tgit-send-email": {
+  "title": "git-send-email",
+  "verdict": "own",
+  "about": "git send-email command",
+  "answer": "git send-email command"
+ },
+ "cherry\tgit-cherry": {
+  "title": "git-cherry",
+  "verdict": "own",
+  "about": "git cherry command listing unmerged commits",
+  "answer": "git cherry command"
+ },
+ "diff-tree\tgit-diff-tree": {
+  "title": "git-diff-tree",
+  "verdict": "own",
+  "about": "git diff-tree command",
+  "answer": "git diff-tree command"
+ },
+ "fast-export\tfastexport": {
+  "title": "fastexport",
+  "verdict": "namesake",
+  "about": "Teradata FastExport data export utility",
+  "answer": "git fast-export command"
+ },
+ "cvsimport\tcvsimport": {
+  "title": "cvsimport",
+  "verdict": "own",
+  "about": "importing CVS repositories, likely into git",
+  "answer": "git cvsimport command"
+ },
+ "ls-remote\tgit-ls-remote": {
+  "title": "git-ls-remote",
+  "verdict": "own",
+  "about": "git ls-remote command",
+  "answer": "git ls-remote command"
+ },
+ "ls-remote\tls-remote": {
+  "title": "ls-remote",
+  "verdict": "own",
+  "about": "git ls-remote command",
+  "answer": "git ls-remote command"
+ },
+ "ls-tree\tgit-ls-tree": {
+  "title": "git-ls-tree",
+  "verdict": "own",
+  "about": "git ls-tree command",
+  "answer": "git ls-tree command"
+ },
+ "rev-parse\tgit-rev-parse": {
+  "title": "git-rev-parse",
+  "verdict": "own",
+  "about": "git rev-parse command",
+  "answer": "git rev-parse command"
+ },
+ "merge-file\tmerge-file": {
+  "title": "merge-file",
+  "verdict": "own",
+  "about": "git merge-file command, three-way file merge",
+  "answer": "git merge-file command"
+ }
+}

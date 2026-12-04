@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1726 chars, stdout 162 chars
+{"1": {"verdict": "own", "about": "ENOENT error: no such file or directory"}, "2": {"verdict": "own", "about": "ECONNREFUSED errors when connecting to a server"}}
+stderr: usage: 2033 in, 72 out
+--- sonnet call, 2s, exit 0, prompt 2472 chars, stdout 277 chars
+{"1": {"answer": "ENOENT errno: no such file or directory", "about": "ENOENT error: no such file or directory", "verdict": "own"}, "2": {"answer": "ECONNREFUSED errno: connection refused", "about": "ECONNREFUSED connection refused errors on TCP connections", "verdict": "own"}}
+stderr: usage: 2309 in, 117 out

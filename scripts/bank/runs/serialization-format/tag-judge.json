@@ -1,0 +1,86 @@
+{
+ "HDF5\thdf5": {
+  "title": "hdf5",
+  "verdict": "own",
+  "about": "HDF5 binary scientific data file format",
+  "answer": "HDF5 (Hierarchical Data Format 5)"
+ },
+ "CBOR\tcbor": {
+  "title": "cbor",
+  "verdict": "own",
+  "about": "CBOR data format (RFC 8949)",
+  "answer": "CBOR binary data format"
+ },
+ "ASN.1\tasn.1": {
+  "title": "asn.1",
+  "verdict": "own",
+  "about": "ASN.1 specification language and encoding rules",
+  "answer": "ASN.1 data specification and encoding rules"
+ },
+ "Hessian\thessian": {
+  "title": "hessian",
+  "verdict": "own",
+  "about": "Hessian binary web services protocol",
+  "answer": "Hessian binary serialization protocol"
+ },
+ "SGML\tsgml": {
+  "title": "sgml",
+  "verdict": "own",
+  "about": "Standard Generalized Markup Language, XML/HTML precursor",
+  "answer": "SGML markup language"
+ },
+ "WDDX\twddx": {
+  "title": "wddx",
+  "verdict": "own",
+  "about": "WDDX XML dialect for web services",
+  "answer": "WDDX XML data exchange format"
+ },
+ "IDoc\tidoc": {
+  "title": "idoc",
+  "verdict": "own",
+  "about": "SAP IDoc business transaction data format",
+  "answer": "SAP IDoc document format"
+ },
+ "D-Bus\td-bus": {
+  "title": "d-bus",
+  "verdict": "parent",
+  "about": "D-Bus message bus system for IPC",
+  "answer": "D-Bus message protocol wire format"
+ },
+ "D-Bus\tdbus": {
+  "title": "dbus",
+  "verdict": "parent",
+  "about": "D-Bus message bus system for IPC",
+  "answer": "D-Bus message protocol wire format"
+ },
+ "NetCDF\tnetcdf": {
+  "title": "netcdf",
+  "verdict": "own",
+  "about": "NetCDF binary scientific data file format",
+  "answer": "NetCDF array-oriented scientific data format"
+ },
+ "EDIFACT\tedifact": {
+  "title": "edifact",
+  "verdict": "own",
+  "about": "UN/EDIFACT international EDI standard",
+  "answer": "UN/EDIFACT EDI standard"
+ },
+ "Fast Infoset\tfastinfoset": {
+  "title": "fastinfoset",
+  "verdict": "own",
+  "about": "Fast Infoset binary XML Infoset encoding",
+  "answer": "Fast Infoset binary XML encoding"
+ },
+ "Hjson\thjson": {
+  "title": "hjson",
+  "verdict": "own",
+  "about": "Hjson configuration format based on JSON",
+  "answer": "Hjson, human-friendly JSON"
+ },
+ "JSON5\tjson5": {
+  "title": "json5",
+  "verdict": "own",
+  "about": "JSON5 superset of JSON standard",
+  "answer": "JSON5, flexible JSON superset"
+ }
+}

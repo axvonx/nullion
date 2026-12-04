@@ -1,0 +1,9 @@
+--- sonnet call, 2s, exit 0, prompt 1402 chars, stdout 101 chars
+{"1": {"verdict": "namesake", "about": "statistical power analysis for sample size and effect size"}}
+stderr: usage: 1913 in, 130 out
+--- sonnet call, 2s, exit 0, prompt 1847 chars, stdout 98 chars
+{"1": {"verdict": "namesake", "about": "statistical power analysis, sample size and effect size"}}
+stderr: usage: 2073 in, 160 out
+--- sonnet call, 2s, exit 0, prompt 2148 chars, stdout 172 chars
+{"1": {"answer": "power analysis side-channel attack on cryptographic hardware", "about": "statistical power analysis, sample size and effect size", "verdict": "namesake"}}
+stderr: usage: 2189 in, 101 out

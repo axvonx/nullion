@@ -1,0 +1,16 @@
+--- sonnet call, 3s, exit 0, prompt 3121 chars, stdout 641 chars
+{"1": {"verdict": "own", "about": "Verilog hardware description language"},
+"2": {"verdict": "own", "about": "VHDL hardware description language"},
+"3": {"verdict": "namesake", "about": "HiLo ID generation algorithm for databases"},
+"4": {"verdict": "namesake", "about": "Hydra network password cracking tool"},
+"5": {"verdict": "own", "about": "SystemC C++ hardware modeling library"},
+"6": {"verdict": "own", "about": "MyHDL Python hardware description package"},
+"7": {"verdict": "own", "about": "Bluespec high-level hardware description language"},
+"8": {"verdict": "own", "about": "SpinalHDL open source hardware description language"}}
+stderr: usage: 2579 in, 256 out
+--- sonnet call, 2s, exit 0, prompt 2006 chars, stdout 164 chars
+{"1": {"verdict": "namesake", "about": "HiLo algorithm for generating database IDs"}, "2": {"verdict": "namesake", "about": "Hydra network logon password cracker"}}
+stderr: usage: 2143 in, 71 out
+--- sonnet call, 4s, exit 0, prompt 3867 chars, stdout 1087 chars
+{"1": {"answer": "Verilog hardware description language", "about": "Verilog hardware description language", "verdict": "own"}, "2": {"answer": "VHDL hardware description language", "about": "VHDL hardware description language", "verdict": "own"}, "3": {"answer": "HILO hardware description language", "about": "HiLo ID generation algorithm for databases", "verdict": "namesake"}, "4": {"answer": "Hydra hardware description language", "about": "Hydra network logon password cracker", "verdict": "namesake"}, "5": {"answer": "SystemC, C++ hardware modeling library", "about": "C++ library for system-level hardware modeling", "verdict": "own"}, "6": {"answer": "MyHDL, Python-based hardware description package", "about": "Python hardware description and verification package", "verdict": "own"}, "7": {"answer": "Bluespec hardware description language", "about": "Bluespec high-level functional hardware description language", "verdict": "own"}, "8": {"answer": "SpinalHDL hardware description language", "about": "SpinalHDL open-source hardware description language", "verdict": "own"}}
+stderr: usage: 2855 in, 392 out

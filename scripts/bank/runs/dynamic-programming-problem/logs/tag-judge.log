@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1877 chars, stdout 188 chars
+{"1": {"verdict": "own", "about": "Integer partitions: writing n as sum of positive integers"}, "2": {"verdict": "own", "about": "Viterbi algorithm for most likely hidden state sequence"}}
+stderr: usage: 2064 in, 79 out
+--- sonnet call, 2s, exit 0, prompt 2623 chars, stdout 328 chars
+{"1": {"answer": "integer partition problem (partitioning n into sums)", "about": "writing a positive integer as a sum of positive integers", "verdict": "own"}, "2": {"answer": "Viterbi algorithm for most likely hidden state sequence", "about": "Viterbi algorithm, dynamic programming for hidden state paths", "verdict": "own"}}
+stderr: usage: 2340 in, 128 out

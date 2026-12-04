@@ -1,0 +1,1820 @@
+{
+ "Mathematica\tmathematica": {
+  "title": "mathematica",
+  "verdict": "own",
+  "about": "Mathematica computational software by Wolfram Research",
+  "answer": "Wolfram Language (Mathematica)"
+ },
+ "Mathematica\twolfram-mathematica": {
+  "title": "wolfram-mathematica",
+  "verdict": "own",
+  "about": "Mathematica computer algebra system and language",
+  "answer": "Wolfram Language (Mathematica)"
+ },
+ "XSLT\txslt": {
+  "title": "xslt",
+  "verdict": "own",
+  "about": "XSLT XML transformation language",
+  "answer": "XSLT, XML transformation language"
+ },
+ "Visual Basic Script\tvbscript": {
+  "title": "vbscript",
+  "verdict": "own",
+  "about": "VBScript scripting language by Microsoft",
+  "answer": "VBScript, Microsoft scripting language"
+ },
+ "Clojure\tclojure": {
+  "title": "clojure",
+  "verdict": "own",
+  "about": "Clojure Lisp dialect",
+  "answer": "Clojure, Lisp dialect for the JVM"
+ },
+ "Common Lisp\tcommon-lisp": {
+  "title": "common-lisp",
+  "verdict": "own",
+  "about": "Common Lisp language",
+  "answer": "Common Lisp, standardized Lisp dialect"
+ },
+ "SPARQL\tsparql": {
+  "title": "sparql",
+  "verdict": "own",
+  "about": "SPARQL RDF query language and protocols",
+  "answer": "SPARQL, RDF query language"
+ },
+ "ABAP\tabap": {
+  "title": "abap",
+  "verdict": "own",
+  "about": "ABAP, SAP's programming language",
+  "answer": "ABAP, SAP's programming language"
+ },
+ "F#\tf#": {
+  "title": "f#",
+  "verdict": "own",
+  "about": "F# functional .NET language",
+  "answer": "F#, functional .NET language"
+ },
+ "XPath\txpath": {
+  "title": "xpath",
+  "verdict": "own",
+  "about": "XPath XML addressing language",
+  "answer": "XPath, XML addressing language"
+ },
+ "Object Pascal\tdelphi": {
+  "title": "delphi",
+  "verdict": "parent",
+  "about": "Delphi, Object Pascal language and tooling",
+  "answer": "Object Pascal, Pascal dialect"
+ },
+ "Processing\tprocessing": {
+  "title": "processing",
+  "verdict": "own",
+  "about": "Processing programming environment",
+  "answer": "Processing, Java-based creative coding language"
+ },
+ "WebGL\twebgl": {
+  "title": "webgl",
+  "verdict": "own",
+  "about": "WebGL browser graphics API",
+  "answer": "WebGL, browser graphics API"
+ },
+ "AppleScript\tapplescript": {
+  "title": "applescript",
+  "verdict": "own",
+  "about": "AppleScript Mac scripting language",
+  "answer": "AppleScript, Mac scripting language"
+ },
+ "OpenCL\topencl": {
+  "title": "opencl",
+  "verdict": "own",
+  "about": "OpenCL parallel computing framework",
+  "answer": "OpenCL, heterogeneous computing framework and language"
+ },
+ "Visual FoxPro\tvisual-foxpro": {
+  "title": "visual-foxpro",
+  "verdict": "own",
+  "about": "Visual FoxPro, Windows FoxPro versions",
+  "answer": "Visual FoxPro, Microsoft xBase language"
+ },
+ "Simulink\tsimulink": {
+  "title": "simulink",
+  "verdict": "own",
+  "about": "Simulink MathWorks simulation environment",
+  "answer": "Simulink, MathWorks graphical modeling language"
+ },
+ "Vala\tvala": {
+  "title": "vala",
+  "verdict": "own",
+  "about": "Vala programming language",
+  "answer": "Vala, GNOME programming language"
+ },
+ "AutoHotkey\tautohotkey": {
+  "title": "autohotkey",
+  "verdict": "parent",
+  "about": "AutoHotkey automation software and its language",
+  "answer": "AutoHotkey scripting language"
+ },
+ "Standard ML\tsml": {
+  "title": "sml",
+  "verdict": "own",
+  "about": "Standard ML functional language",
+  "answer": "Standard ML, functional language"
+ },
+ "ActionScript\tactionscript": {
+  "title": "actionscript",
+  "verdict": "own",
+  "about": "ActionScript Flash scripting language",
+  "answer": "ActionScript, Flash scripting language"
+ },
+ "Smalltalk\tsmalltalk": {
+  "title": "smalltalk",
+  "verdict": "own",
+  "about": "Smalltalk object-oriented language",
+  "answer": "Smalltalk, object-oriented language"
+ },
+ "Objective-C\tobjective-c": {
+  "title": "objective-c",
+  "verdict": "own",
+  "about": "Objective-C language",
+  "answer": "Objective-C, Apple object-oriented language"
+ },
+ "C shell\ttcsh": {
+  "title": "tcsh",
+  "verdict": "parent",
+  "about": "tcsh, enhanced C shell",
+  "answer": "C shell, Unix shell language"
+ },
+ "Whitespace\twhitespace": {
+  "title": "whitespace",
+  "verdict": "namesake",
+  "about": "blank space characters in text",
+  "answer": "Whitespace, esoteric whitespace-only language"
+ },
+ "Haxe\thaxe": {
+  "title": "haxe",
+  "verdict": "own",
+  "about": "Haxe cross-platform language and toolkit",
+  "answer": "Haxe, cross-platform programming language"
+ },
+ "Racket\tracket": {
+  "title": "racket",
+  "verdict": "own",
+  "about": "Racket Lisp/Scheme language",
+  "answer": "Racket, Scheme-family language"
+ },
+ "Delphi\tdelphi": {
+  "title": "delphi",
+  "verdict": "own",
+  "about": "Delphi language, libraries and IDE",
+  "answer": "Delphi, Object Pascal language"
+ },
+ "OpenEdge Advanced Business Language\tprogress-4gl": {
+  "title": "progress-4gl",
+  "verdict": "own",
+  "about": "Progress 4GL, now ABL",
+  "answer": "OpenEdge ABL, Progress business language"
+ },
+ "LabVIEW\tlabview": {
+  "title": "labview",
+  "verdict": "parent",
+  "about": "LabVIEW graphical programming system by NI",
+  "answer": "G language of LabVIEW"
+ },
+ "KornShell\tksh": {
+  "title": "ksh",
+  "verdict": "own",
+  "about": "KornShell, ksh shell language",
+  "answer": "KornShell, POSIX shell language"
+ },
+ "Cython\tcython": {
+  "title": "cython",
+  "verdict": "own",
+  "about": "Cython Python superset for C extensions",
+  "answer": "Cython, Python superset language"
+ },
+ "Stata\tstata": {
+  "title": "stata",
+  "verdict": "parent",
+  "about": "Stata statistical software",
+  "answer": "Stata's programming language"
+ },
+ "Google Apps Script\tgoogle-apps-script": {
+  "title": "google-apps-script",
+  "verdict": "own",
+  "about": "Google Apps Script platform",
+  "answer": "Google Apps Script, JavaScript-based scripting platform"
+ },
+ "SystemVerilog\tsystem-verilog": {
+  "title": "system-verilog",
+  "verdict": "own",
+  "about": "SystemVerilog hardware design language",
+  "answer": "SystemVerilog, hardware description language"
+ },
+ "Arduino\tarduino": {
+  "title": "arduino",
+  "verdict": "parent",
+  "about": "Arduino electronics platform and programming",
+  "answer": "Arduino programming language"
+ },
+ "ColdFusion\tcoldfusion": {
+  "title": "coldfusion",
+  "verdict": "parent",
+  "about": "ColdFusion platform and CFML language",
+  "answer": "CFML, ColdFusion's programming language"
+ },
+ "Erlang\terlang": {
+  "title": "erlang",
+  "verdict": "own",
+  "about": "Erlang language and runtime",
+  "answer": "Erlang, concurrent functional language"
+ },
+ "OCaml\tocaml": {
+  "title": "ocaml",
+  "verdict": "own",
+  "about": "OCaml functional language",
+  "answer": "OCaml, functional programming language"
+ },
+ "Prolog\tprolog": {
+  "title": "prolog",
+  "verdict": "own",
+  "about": "Prolog logic programming language",
+  "answer": "Prolog, logic programming language"
+ },
+ "Turbo Pascal\tturbo-pascal": {
+  "title": "turbo-pascal",
+  "verdict": "own",
+  "about": "Turbo Pascal development system",
+  "answer": "Turbo Pascal, Borland Pascal compiler and IDE"
+ },
+ "PL/SQL\tplsql": {
+  "title": "plsql",
+  "verdict": "own",
+  "about": "Oracle PL/SQL procedural language",
+  "answer": "PL/SQL, Oracle's procedural SQL extension"
+ },
+ "Scilab\tscilab": {
+  "title": "scilab",
+  "verdict": "parent",
+  "about": "Scilab numerical computing package and language",
+  "answer": "Scilab language"
+ },
+ "QBasic\tqbasic": {
+  "title": "qbasic",
+  "verdict": "own",
+  "about": "QBasic programming language",
+  "answer": "QBasic, Microsoft BASIC dialect"
+ },
+ "REXX\trexx": {
+  "title": "rexx",
+  "verdict": "own",
+  "about": "REXX programming language",
+  "answer": "REXX, IBM scripting language"
+ },
+ "XQuery\txquery": {
+  "title": "xquery",
+  "verdict": "own",
+  "about": "XQuery XML query language",
+  "answer": "XQuery, XML query language"
+ },
+ "Apache Ant\tant": {
+  "title": "ant",
+  "verdict": "own",
+  "about": "Apache Ant XML build tool",
+  "answer": "Apache Ant, build tool"
+ },
+ "AutoIt\tautoit": {
+  "title": "autoit",
+  "verdict": "own",
+  "about": "AutoIt scripting language",
+  "answer": "AutoIt, Windows automation scripting language"
+ },
+ "Common Intermediate Language\tcil": {
+  "title": "cil",
+  "verdict": "own",
+  "about": "CIL, .NET intermediate language",
+  "answer": "Common Intermediate Language, .NET assembly language"
+ },
+ "JScript\tjscript": {
+  "title": "jscript",
+  "verdict": "own",
+  "about": "JScript Microsoft scripting language",
+  "answer": "JScript, Microsoft ECMAScript implementation"
+ },
+ "G-code\tg-code": {
+  "title": "g-code",
+  "verdict": "own",
+  "about": "G-code CNC machine programming language",
+  "answer": "G-code CNC programming language"
+ },
+ "Extensible Application Markup Language\txaml": {
+  "title": "xaml",
+  "verdict": "own",
+  "about": "XAML declarative XML-based language",
+  "answer": "XAML markup language"
+ },
+ "extended Backus–Naur form\tebnf": {
+  "title": "ebnf",
+  "verdict": "own",
+  "about": "EBNF grammar notation",
+  "answer": "Extended Backus–Naur form metasyntax notation"
+ },
+ "CoffeeScript\tcoffeescript": {
+  "title": "coffeescript",
+  "verdict": "own",
+  "about": "CoffeeScript language",
+  "answer": "CoffeeScript language"
+ },
+ "Active Server Pages\tasp-classic": {
+  "title": "asp-classic",
+  "verdict": "own",
+  "about": "Classic ASP server-side scripting",
+  "answer": "Classic ASP scripting engine"
+ },
+ "Active Server Pages\tasp.net": {
+  "title": "asp.net",
+  "verdict": "namesake",
+  "about": "ASP.NET web framework",
+  "answer": "Classic ASP scripting engine"
+ },
+ "Netwide Assembler\tnasm": {
+  "title": "nasm",
+  "verdict": "own",
+  "about": "NASM x86 assembler",
+  "answer": "Netwide Assembler language"
+ },
+ "Synchronized Multimedia Integration Language\tsmil": {
+  "title": "smil",
+  "verdict": "own",
+  "about": "SMIL multimedia markup language",
+  "answer": "SMIL markup language"
+ },
+ "Svelte\tsvelte": {
+  "title": "svelte",
+  "verdict": "own",
+  "about": "Svelte component framework",
+  "answer": "Svelte component language"
+ },
+ "REBOL\trebol": {
+  "title": "rebol",
+  "verdict": "own",
+  "about": "Rebol interpreted language",
+  "answer": "REBOL language"
+ },
+ "OpenGL Shading Language\tglsl": {
+  "title": "glsl",
+  "verdict": "own",
+  "about": "GLSL shader language",
+  "answer": "OpenGL Shading Language"
+ },
+ "Ceylon\tceylon": {
+  "title": "ceylon",
+  "verdict": "own",
+  "about": "Ceylon programming language",
+  "answer": "Ceylon programming language"
+ },
+ "Emacs Lisp\telisp": {
+  "title": "elisp",
+  "verdict": "own",
+  "about": "Emacs Lisp language",
+  "answer": "Emacs Lisp language"
+ },
+ "Snap!\tsnap": {
+  "title": "snap",
+  "verdict": "namesake",
+  "about": "Snappy package system (Ubuntu snaps)",
+  "answer": "Snap! visual block language"
+ },
+ "Server Side Includes\tserver-side-includes": {
+  "title": "server-side-includes",
+  "verdict": "own",
+  "about": "Server Side Includes scripting",
+  "answer": "Server Side Includes language"
+ },
+ "Server Side Includes\tshtml": {
+  "title": "shtml",
+  "verdict": "own",
+  "about": "SHTML files with server-side includes",
+  "answer": "Server Side Includes language"
+ },
+ "Business Process Execution Language\tbpel": {
+  "title": "bpel",
+  "verdict": "own",
+  "about": "BPEL XML orchestration language",
+  "answer": "BPEL web service orchestration language"
+ },
+ "AspectJ\taspectj": {
+  "title": "aspectj",
+  "verdict": "own",
+  "about": "AspectJ aspect-oriented Java extension",
+  "answer": "AspectJ Java extension language"
+ },
+ "AutoLISP\tautolisp": {
+  "title": "autolisp",
+  "verdict": "own",
+  "about": "AutoLISP for AutoCAD",
+  "answer": "AutoLISP, AutoCAD's Lisp dialect"
+ },
+ "Game Maker Language\tgame-maker-language": {
+  "title": "game-maker-language",
+  "verdict": "own",
+  "about": "GML, Game Maker's language",
+  "answer": "Game Maker Language (GML)"
+ },
+ "Wolfram Language\twolfram-language": {
+  "title": "wolfram-language",
+  "verdict": "own",
+  "about": "Wolfram Language",
+  "answer": "Wolfram Language"
+ },
+ "NetLogo\tnetlogo": {
+  "title": "netlogo",
+  "verdict": "own",
+  "about": "NetLogo modeling language and environment",
+  "answer": "NetLogo agent-based language"
+ },
+ "Microsoft Macro Assembler\tmasm": {
+  "title": "masm",
+  "verdict": "own",
+  "about": "MASM Microsoft assembler tool",
+  "answer": "Microsoft Macro Assembler language"
+ },
+ "Caml\tcaml": {
+  "title": "caml",
+  "verdict": "namesake",
+  "about": "CAML SharePoint XML markup language",
+  "answer": "Caml, ML-family language"
+ },
+ "High Level Shader Language\thlsl": {
+  "title": "hlsl",
+  "verdict": "own",
+  "about": "HLSL Direct3D shading language",
+  "answer": "HLSL shading language"
+ },
+ "Modelica\tmodelica": {
+  "title": "modelica",
+  "verdict": "own",
+  "about": "Modelica modeling language",
+  "answer": "Modelica modeling language"
+ },
+ "C++/CLI\tc++-cli": {
+  "title": "c++-cli",
+  "verdict": "own",
+  "about": "C++/CLI .NET C++ variant",
+  "answer": "C++/CLI language"
+ },
+ "Mojo\tmojolang": {
+  "title": "mojolang",
+  "verdict": "own",
+  "about": "Mojo programming language",
+  "answer": "Mojo programming language"
+ },
+ "Q#\tq#": {
+  "title": "q#",
+  "verdict": "own",
+  "about": "Q# quantum programming language",
+  "answer": "Q# quantum programming language"
+ },
+ "CICS\tcics": {
+  "title": "cics",
+  "verdict": "own",
+  "about": "IBM CICS transaction server",
+  "answer": "CICS transaction server"
+ },
+ "Blockly\tblockly": {
+  "title": "blockly",
+  "verdict": "own",
+  "about": "Blockly visual programming library",
+  "answer": "Blockly visual programming environment"
+ },
+ "Blockly\tgoogle-blockly": {
+  "title": "google-blockly",
+  "verdict": "own",
+  "about": "Blockly visual editor library",
+  "answer": "Blockly visual programming environment"
+ },
+ "OpenOffice Basic\topenoffice-basic": {
+  "title": "openoffice-basic",
+  "verdict": "own",
+  "about": "OpenOffice Basic language",
+  "answer": "OpenOffice Basic language"
+ },
+ "Datalog\tdatalog": {
+  "title": "datalog",
+  "verdict": "own",
+  "about": "Datalog database query language",
+  "answer": "Datalog logic query language"
+ },
+ "FoxPro\tfoxpro": {
+  "title": "foxpro",
+  "verdict": "own",
+  "about": "FoxPro language and DBMS",
+  "answer": "FoxPro language and DBMS"
+ },
+ "CLISP\tclisp": {
+  "title": "clisp",
+  "verdict": "own",
+  "about": "GNU CLISP Common Lisp implementation",
+  "answer": "CLISP Common Lisp implementation"
+ },
+ "PL/pgSQL\tplpgsql": {
+  "title": "plpgsql",
+  "verdict": "own",
+  "about": "PL/pgSQL PostgreSQL procedural language",
+  "answer": "PL/pgSQL PostgreSQL procedural language"
+ },
+ "Unobtrusive JavaScript\tunobtrusive-javascript": {
+  "title": "unobtrusive-javascript",
+  "verdict": "own",
+  "about": "Unobtrusive JavaScript approach",
+  "answer": "Unobtrusive JavaScript approach"
+ },
+ "Idris\tidris": {
+  "title": "idris",
+  "verdict": "own",
+  "about": "Idris dependently typed language",
+  "answer": "Idris dependently typed language"
+ },
+ "Agda\tagda": {
+  "title": "agda",
+  "verdict": "own",
+  "about": "Agda language and proof assistant",
+  "answer": "Agda dependently typed language"
+ },
+ "MXML\tmxml": {
+  "title": "mxml",
+  "verdict": "own",
+  "about": "MXML Flex markup language",
+  "answer": "MXML Flex markup language"
+ },
+ "structured text\tstructured-text": {
+  "title": "structured-text",
+  "verdict": "own",
+  "about": "IEC 61131-3 Structured Text PLC language",
+  "answer": "Structured Text PLC language"
+ },
+ "AMPL\tampl": {
+  "title": "ampl",
+  "verdict": "own",
+  "about": "AMPL optimization modeling language",
+  "answer": "AMPL modeling language"
+ },
+ "LiveCode\tlivecode": {
+  "title": "livecode",
+  "verdict": "own",
+  "about": "LiveCode programming language",
+  "answer": "LiveCode programming language"
+ },
+ "Pharo\tpharo": {
+  "title": "pharo",
+  "verdict": "own",
+  "about": "Pharo Smalltalk environment",
+  "answer": "Pharo Smalltalk language"
+ },
+ "Quartz Composer\tquartz-composer": {
+  "title": "quartz-composer",
+  "verdict": "own",
+  "about": "Quartz Composer visual programming language",
+  "answer": "Quartz Composer visual language"
+ },
+ "Xojo\txojo": {
+  "title": "xojo",
+  "verdict": "own",
+  "about": "Xojo cross-platform development tool",
+  "answer": "Xojo programming language"
+ },
+ "asm.js\tasm.js": {
+  "title": "asm.js",
+  "verdict": "own",
+  "about": "asm.js JavaScript subset",
+  "answer": "asm.js JavaScript subset"
+ },
+ "GraalVM\tgraalvm": {
+  "title": "graalvm",
+  "verdict": "parent",
+  "about": "GraalVM JIT compiler and runtime",
+  "answer": "Graal, GraalVM's language runtime"
+ },
+ "BeanShell\tbeanshell": {
+  "title": "beanshell",
+  "verdict": "own",
+  "about": "BeanShell Java scripting",
+  "answer": "BeanShell scripting language"
+ },
+ "Haml\thaml": {
+  "title": "haml",
+  "verdict": "own",
+  "about": "Haml markup language for HTML",
+  "answer": "Haml templating markup language"
+ },
+ "InterSystems Caché\tcache": {
+  "title": "cache",
+  "verdict": "namesake",
+  "about": "generic caching of temporary data",
+  "answer": "InterSystems Caché database and language"
+ },
+ "InterSystems Caché\tcaching": {
+  "title": "caching",
+  "verdict": "namesake",
+  "about": "caching data locally to reduce access time",
+  "answer": "InterSystems Caché database and language"
+ },
+ "InterSystems Caché\tintersystems-cache": {
+  "title": "intersystems-cache",
+  "verdict": "parent",
+  "about": "InterSystems Caché DBMS and application server",
+  "answer": "InterSystems Caché database and language"
+ },
+ "Oxygene\toxygene": {
+  "title": "oxygene",
+  "verdict": "own",
+  "about": "Oxygene Pascal-based programming language",
+  "answer": "Oxygene Pascal-based programming language"
+ },
+ "SWI-Prolog\tswi-prolog": {
+  "title": "swi-prolog",
+  "verdict": "own",
+  "about": "SWI-Prolog implementation of Prolog",
+  "answer": "SWI-Prolog implementation of Prolog"
+ },
+ "mIRC scripting language\tmirc": {
+  "title": "mirc",
+  "verdict": "parent",
+  "about": "mIRC IRC client and its scripting",
+  "answer": "mIRC scripting language"
+ },
+ "ColdFusion Markup Language\tcfml": {
+  "title": "cfml",
+  "verdict": "own",
+  "about": "CFML programming language",
+  "answer": "CFML, ColdFusion Markup Language"
+ },
+ "C++/CX\tc++-cx": {
+  "title": "c++-cx",
+  "verdict": "own",
+  "about": "C++/CX extensions for WinRT/UWP",
+  "answer": "C++/CX language extensions"
+ },
+ "Incr Tcl\tincr-tcl": {
+  "title": "incr-tcl",
+  "verdict": "own",
+  "about": "[incr Tcl] object system for Tcl",
+  "answer": "[incr Tcl] object system for Tcl"
+ },
+ "Incr Tcl\titcl": {
+  "title": "itcl",
+  "verdict": "own",
+  "about": "[incr Tcl] object system for Tcl",
+  "answer": "[incr Tcl] object system for Tcl"
+ },
+ "XACML\txacml": {
+  "title": "xacml",
+  "verdict": "own",
+  "about": "XACML access control policy standard",
+  "answer": "XACML access control policy language"
+ },
+ "GNU Prolog\tgnu-prolog": {
+  "title": "gnu-prolog",
+  "verdict": "own",
+  "about": "GNU Prolog implementation of Prolog",
+  "answer": "GNU Prolog implementation of Prolog"
+ },
+ "Action!\taction": {
+  "title": "action",
+  "verdict": "namesake",
+  "about": "program responses to events (actions)",
+  "answer": "Action! Atari 8-bit programming language"
+ },
+ "REALBasic\trealbasic": {
+  "title": "realbasic",
+  "verdict": "own",
+  "about": "REALbasic object-oriented BASIC dialect",
+  "answer": "REALbasic object-oriented BASIC dialect"
+ },
+ "TI-BASIC\tti-basic": {
+  "title": "ti-basic",
+  "verdict": "own",
+  "about": "TI-BASIC on Texas Instruments calculators",
+  "answer": "TI-BASIC calculator language"
+ },
+ "LotusScript\tlotusscript": {
+  "title": "lotusscript",
+  "verdict": "own",
+  "about": "LotusScript BASIC dialect for Lotus",
+  "answer": "LotusScript BASIC dialect for Lotus Notes"
+ },
+ "Basic4android\tbasic4android": {
+  "title": "basic4android",
+  "verdict": "own",
+  "about": "Basic4android Android development environment",
+  "answer": "Basic4android BASIC dialect and IDE"
+ },
+ "GnuCOBOL\tgnucobol": {
+  "title": "gnucobol",
+  "verdict": "own",
+  "about": "GnuCOBOL COBOL compiler, formerly OpenCOBOL",
+  "answer": "GnuCOBOL COBOL compiler/language"
+ },
+ "Turing\tturing-machines": {
+  "title": "turing-machines",
+  "verdict": "namesake",
+  "about": "Turing machine computation model",
+  "answer": "Turing programming language"
+ },
+ "PARI/GP\tpari-gp": {
+  "title": "pari-gp",
+  "verdict": "own",
+  "about": "PARI/GP computer algebra system",
+  "answer": "PARI/GP and its GP language"
+ },
+ "Openmodelica\topenmodelica": {
+  "title": "openmodelica",
+  "verdict": "parent",
+  "about": "OpenModelica modeling and simulation environment",
+  "answer": "OpenModelica Modelica environment"
+ },
+ "Managed Extensions for C++\tmanaged-c++": {
+  "title": "managed-c++",
+  "verdict": "own",
+  "about": "Managed C++ .NET extensions",
+  "answer": "Managed C++ .NET extensions"
+ },
+ "Pro*C\tproc": {
+  "title": "proc",
+  "verdict": "namesake",
+  "about": "Ruby Proc blocks; /proc filesystem",
+  "answer": "Pro*C Oracle embedded SQL C precompiler"
+ },
+ "MetaQuotes Language\tmql4": {
+  "title": "mql4",
+  "verdict": "parent",
+  "about": "MetaQuotes Language 4 for MetaTrader 4",
+  "answer": "MetaQuotes Language MQL4/MQL5"
+ },
+ "MetaQuotes Language\tmql5": {
+  "title": "mql5",
+  "verdict": "parent",
+  "about": "MetaQuotes Language 5 for MetaTrader 5",
+  "answer": "MetaQuotes Language MQL4/MQL5"
+ },
+ "Cypher Query Language\tcypher": {
+  "title": "cypher",
+  "verdict": "own",
+  "about": "Cypher Neo4j graph query language",
+  "answer": "Cypher Neo4j graph query language"
+ },
+ "Xtend\txtend": {
+  "title": "xtend",
+  "verdict": "own",
+  "about": "Xtend language compiling to Java",
+  "answer": "Xtend language compiling to Java"
+ },
+ "Short Code\tshortcode": {
+  "title": "shortcode",
+  "verdict": "namesake",
+  "about": "WordPress shortcodes in templates",
+  "answer": "Short Code early programming language"
+ },
+ "Stan\tstan": {
+  "title": "stan",
+  "verdict": "own",
+  "about": "Stan Bayesian MCMC sampling software",
+  "answer": "Stan probabilistic programming language"
+ },
+ "LibreOffice Basic\tlibreoffice-basic": {
+  "title": "libreoffice-basic",
+  "verdict": "own",
+  "about": "LibreOffice Basic macro language",
+  "answer": "LibreOffice Basic macro language"
+ },
+ "TRAC\ttrac": {
+  "title": "trac",
+  "verdict": "namesake",
+  "about": "Trac wiki and issue tracker",
+  "answer": "TRAC text-processing programming language"
+ },
+ "Reason\treason": {
+  "title": "reason",
+  "verdict": "own",
+  "about": "Reason syntax and toolchain on OCaml",
+  "answer": "Reason, OCaml-based syntax"
+ },
+ "Maxscript\tmaxscript": {
+  "title": "maxscript",
+  "verdict": "own",
+  "about": "MAXScript 3ds Max scripting language",
+  "answer": "MAXScript 3ds Max scripting language"
+ },
+ "X++\tx++": {
+  "title": "x++",
+  "verdict": "own",
+  "about": "X++ Dynamics AX language",
+  "answer": "X++ Dynamics AX language"
+ },
+ "Dafny\tdafny": {
+  "title": "dafny",
+  "verdict": "own",
+  "about": "Dafny verification-aware programming language",
+  "answer": "Dafny verification-aware programming language"
+ },
+ "SASL\tsasl": {
+  "title": "sasl",
+  "verdict": "namesake",
+  "about": "Simple Authentication and Security Layer",
+  "answer": "SASL functional programming language"
+ },
+ "Gforth\tgforth": {
+  "title": "gforth",
+  "verdict": "own",
+  "about": "Gforth implementation of Forth",
+  "answer": "Gforth, GNU Forth implementation"
+ },
+ "Pascal Script\tpascalscript": {
+  "title": "pascalscript",
+  "verdict": "own",
+  "about": "Pascal Script engine for Delphi",
+  "answer": "Pascal Script scripting engine"
+ },
+ "GeneXus\tgenexus": {
+  "title": "genexus",
+  "verdict": "parent",
+  "about": "GeneXus development tool",
+  "answer": "GeneXus language"
+ },
+ "Processing.js\tprocessing.js": {
+  "title": "processing.js",
+  "verdict": "own",
+  "about": "Processing.js JavaScript port of Processing",
+  "answer": "Processing.js Processing port"
+ },
+ "SYCL\tsycl": {
+  "title": "sycl",
+  "verdict": "own",
+  "about": "SYCL C++ heterogeneous programming standard",
+  "answer": "SYCL C++ heterogeneous programming standard"
+ },
+ "Axum\trust-axum": {
+  "title": "rust-axum",
+  "verdict": "namesake",
+  "about": "axum Rust web server library",
+  "answer": "Axum Microsoft concurrent language"
+ },
+ "Chez Scheme\tchez-scheme": {
+  "title": "chez-scheme",
+  "verdict": "own",
+  "about": "Chez Scheme implementation",
+  "answer": "Chez Scheme implementation"
+ },
+ "ExtendScript\textendscript": {
+  "title": "extendscript",
+  "verdict": "own",
+  "about": "ExtendScript Adobe scripting language",
+  "answer": "ExtendScript Adobe scripting language"
+ },
+ "Scriptlet\tscriptlet": {
+  "title": "scriptlet",
+  "verdict": "own",
+  "about": "Scriptlet Java code in JSP",
+  "answer": "Scriptlet embedded Java in JSP"
+ },
+ "Frege\tfrege": {
+  "title": "frege",
+  "verdict": "own",
+  "about": "Frege Haskell for the JVM",
+  "answer": "Frege Haskell for the JVM"
+ },
+ "Gosu\tgosu": {
+  "title": "gosu",
+  "verdict": "own",
+  "about": "Gosu JVM programming language",
+  "answer": "Gosu JVM programming language"
+ },
+ "Delphi Prism\tdelphi-prism": {
+  "title": "delphi-prism",
+  "verdict": "parent",
+  "about": "Delphi Prism, Oxygene-based .NET tool",
+  "answer": "Oxygene language"
+ },
+ "Pyomo\tpyomo": {
+  "title": "pyomo",
+  "verdict": "own",
+  "about": "Pyomo Python optimization modeling package",
+  "answer": "Pyomo Python optimization modeling language"
+ },
+ "MLAB\tmlab": {
+  "title": "mlab",
+  "verdict": "namesake",
+  "about": "mLab MongoDB database-as-a-service",
+  "answer": "MLAB (MATLAB-like numerical language)"
+ },
+ "MiniZinc\tminizinc": {
+  "title": "minizinc",
+  "verdict": "own",
+  "about": "MiniZinc constraint modelling language",
+  "answer": "MiniZinc constraint modelling language"
+ },
+ "PyScript\tpyscript": {
+  "title": "pyscript",
+  "verdict": "own",
+  "about": "PyScript framework for Python in browser",
+  "answer": "PyScript, Python in browser framework"
+ },
+ "NekoVM\tneko": {
+  "title": "neko",
+  "verdict": "own",
+  "about": "Neko virtual machine for Haxe",
+  "answer": "NekoVM, Neko programming language/VM"
+ },
+ "NekoVM\tnxml": {
+  "title": "nxml",
+  "verdict": "parent",
+  "about": "NXML, Neko's XML format/likely Neko-related",
+  "answer": "NekoVM, Neko programming language/VM"
+ },
+ "Pixilang\tpixi.js": {
+  "title": "pixi.js",
+  "verdict": "namesake",
+  "about": "PixiJS JavaScript 2D rendering library",
+  "answer": "Pixilang programming language"
+ },
+ "ECLiPSe\teclipse-clp": {
+  "title": "eclipse-clp",
+  "verdict": "own",
+  "about": "ECLiPSe constraint logic programming system",
+  "answer": "ECLiPSe constraint logic programming system"
+ },
+ "PyUnit\tpython-unittest": {
+  "title": "python-unittest",
+  "verdict": "own",
+  "about": "Python's standard unittest testing framework",
+  "answer": "PyUnit, Python's unittest framework"
+ },
+ "PyUnit\tunit-testing": {
+  "title": "unit-testing",
+  "verdict": "parent",
+  "about": "unit testing in general",
+  "answer": "PyUnit, Python's unittest framework"
+ },
+ "FXML\tfxml": {
+  "title": "fxml",
+  "verdict": "own",
+  "about": "FXML JavaFX XML UI markup",
+  "answer": "FXML, JavaFX XML UI language"
+ },
+ "Mondrian\tmondrian": {
+  "title": "mondrian",
+  "verdict": "namesake",
+  "about": "Mondrian OLAP server in Java",
+  "answer": "Mondrian, Perl-like/Mondrian language"
+ },
+ "AtScript\ttypescript": {
+  "title": "typescript",
+  "verdict": "parent",
+  "about": "TypeScript, typed JavaScript superset",
+  "answer": "AtScript, Google's TypeScript-superset language"
+ },
+ "Janus\tjanus": {
+  "title": "janus",
+  "verdict": "namesake",
+  "about": "Janus Systems .NET control vendor",
+  "answer": "Janus programming language"
+ },
+ "ReScript\tbucklescript": {
+  "title": "bucklescript",
+  "verdict": "own",
+  "about": "BuckleScript, predecessor of ReScript",
+  "answer": "ReScript, JavaScript-targeting OCaml-like language"
+ },
+ "OpenGL ES Shading Language\tglsles": {
+  "title": "glsles",
+  "verdict": "own",
+  "about": "OpenGL ES Shading Language",
+  "answer": "OpenGL ES Shading Language (GLSL ES)"
+ },
+ "Hugo\thugo": {
+  "title": "hugo",
+  "verdict": "namesake",
+  "about": "Hugo static site generator in Go",
+  "answer": "Hugo interactive fiction language"
+ },
+ "Topology and Orchestration Specification for Cloud Applications\ttosca": {
+  "title": "tosca",
+  "verdict": "namesake",
+  "about": "Tricentis Tosca test automation tool",
+  "answer": "TOSCA cloud application topology specification"
+ },
+ "fasm\tfasm": {
+  "title": "fasm",
+  "verdict": "own",
+  "about": "Flat Assembler, x86 assembler",
+  "answer": "fasm assembly language"
+ },
+ "LOOPS\tloops": {
+  "title": "loops",
+  "verdict": "namesake",
+  "about": "loop control flow constructs",
+  "answer": "LOOPS, Lisp object-oriented language"
+ },
+ "Nushell\tnushell": {
+  "title": "nushell",
+  "verdict": "own",
+  "about": "Nushell shell and its language",
+  "answer": "Nushell scripting language"
+ },
+ "ClojureScript\tclojurescript": {
+  "title": "clojurescript",
+  "verdict": "own",
+  "about": "ClojureScript",
+  "answer": "ClojureScript, Clojure dialect compiling to JavaScript"
+ },
+ "Hybris\tsap-commerce-cloud": {
+  "title": "sap-commerce-cloud",
+  "verdict": "namesake",
+  "about": "SAP Commerce Cloud, formerly Hybris",
+  "answer": "Hybris programming language/ Hybris scripting"
+ },
+ "PL/Python\tplpython": {
+  "title": "plpython",
+  "verdict": "own",
+  "about": "PostgreSQL PL/Python procedural language",
+  "answer": "PL/Python, PostgreSQL Python procedural language"
+ },
+ "CFScript\tcfml": {
+  "title": "cfml",
+  "verdict": "parent",
+  "about": "CFML programming language",
+  "answer": "CFScript, CFML's script syntax"
+ },
+ "Net.Data\tnetdata": {
+  "title": "netdata",
+  "verdict": "namesake",
+  "about": "Netdata real-time monitoring tool",
+  "answer": "Net.Data, IBM macro/web language"
+ },
+ "SICStus Prolog\tsicstus-prolog": {
+  "title": "sicstus-prolog",
+  "verdict": "own",
+  "about": "SICStus Prolog dialect",
+  "answer": "SICStus Prolog"
+ },
+ "Script-Fu\tscript-fu": {
+  "title": "script-fu",
+  "verdict": "own",
+  "about": "Script-Fu Scheme scripting in GIMP",
+  "answer": "Script-Fu, GIMP's Scheme scripting"
+ },
+ "Darwin\tdarwin": {
+  "title": "darwin",
+  "verdict": "namesake",
+  "about": "Darwin, open-source core of macOS",
+  "answer": "Darwin, Darwin programming language"
+ },
+ "Azure Resource Manager\tazure-resource-manager": {
+  "title": "azure-resource-manager",
+  "verdict": "parent",
+  "about": "Azure Resource Manager deployment framework",
+  "answer": "Azure Resource Manager (ARM) templates language"
+ },
+ "Lucee\tlucee": {
+  "title": "lucee",
+  "verdict": "own",
+  "about": "Lucee CFML scripting engine for JVM",
+  "answer": "Lucee CFML scripting language"
+ },
+ "ESC/POS\tescp": {
+  "title": "escp",
+  "verdict": "parent",
+  "about": "ESC/P printer commands (Python library)",
+  "answer": "ESC/POS printer command language"
+ },
+ "ESC/POS\tescpos": {
+  "title": "escpos",
+  "verdict": "own",
+  "about": "Epson ESC/POS POS printer commands",
+  "answer": "ESC/POS printer command language"
+ },
+ "Azure Bicep\tazure-bicep": {
+  "title": "azure-bicep",
+  "verdict": "own",
+  "about": "Bicep DSL for Azure deployments",
+  "answer": "Azure Bicep DSL"
+ },
+ "Java 21\tjava-21": {
+  "title": "java-21",
+  "verdict": "own",
+  "about": "Java 21 release",
+  "answer": "Java 21 language version"
+ },
+ "J#\tj#": {
+  "title": "j#",
+  "verdict": "own",
+  "about": "J# discontinued .NET language",
+  "answer": "J#, Java-like .NET language"
+ },
+ "J#\tvisualj#": {
+  "title": "visualj#",
+  "verdict": "own",
+  "about": "Visual J# language",
+  "answer": "J#, Java-like .NET language"
+ },
+ "Ren'Py\trenpy": {
+  "title": "renpy",
+  "verdict": "parent",
+  "about": "Ren'Py visual novel engine",
+  "answer": "Ren'Py visual novel scripting language"
+ },
+ "QB64\tqb64": {
+  "title": "qb64",
+  "verdict": "own",
+  "about": "QB64 QuickBasic compiler",
+  "answer": "QB64 BASIC language/compiler"
+ },
+ "UnrealScript\tunrealscript": {
+  "title": "unrealscript",
+  "verdict": "own",
+  "about": "UnrealScript language",
+  "answer": "UnrealScript game scripting language"
+ },
+ "Visual Prolog\tvisual-prolog": {
+  "title": "visual-prolog",
+  "verdict": "own",
+  "about": "Visual Prolog language",
+  "answer": "Visual Prolog language"
+ },
+ "Nyquist\tnyquist": {
+  "title": "nyquist",
+  "verdict": "own",
+  "about": "Nyquist sound programming language",
+  "answer": "Nyquist Lisp-based sound programming language"
+ },
+ "Linden Scripting Language\tlinden-scripting-language": {
+  "title": "linden-scripting-language",
+  "verdict": "own",
+  "about": "Linden Scripting Language of Second Life",
+  "answer": "Linden Scripting Language (LSL)"
+ },
+ "Fantom\tfantom": {
+  "title": "fantom",
+  "verdict": "own",
+  "about": "Fantom programming language",
+  "answer": "Fantom programming language"
+ },
+ "Cilk\tcilk": {
+  "title": "cilk",
+  "verdict": "own",
+  "about": "Cilk parallel programming language",
+  "answer": "Cilk parallel programming language"
+ },
+ "Lustre\tlustre": {
+  "title": "lustre",
+  "verdict": "namesake",
+  "about": "Lustre distributed file system",
+  "answer": "Lustre synchronous dataflow language"
+ },
+ "Nemerle\tnemerle": {
+  "title": "nemerle",
+  "verdict": "own",
+  "about": "Nemerle .NET language",
+  "answer": "Nemerle .NET programming language"
+ },
+ "Mathcad\tmathcad": {
+  "title": "mathcad",
+  "verdict": "parent",
+  "about": "Mathcad engineering calculation software",
+  "answer": "Mathcad programming language"
+ },
+ "nesC\tnesc": {
+  "title": "nesc",
+  "verdict": "own",
+  "about": "nesC language",
+  "answer": "nesC, C extension for TinyOS"
+ },
+ "Objective-J\tobjective-j": {
+  "title": "objective-j",
+  "verdict": "own",
+  "about": "Objective-J language",
+  "answer": "Objective-J, Cappuccino's programming language"
+ },
+ "XProc\txproc": {
+  "title": "xproc",
+  "verdict": "own",
+  "about": "XProc XML pipeline language",
+  "answer": "XProc XML pipeline language"
+ },
+ "TLA+\ttla+": {
+  "title": "tla+",
+  "verdict": "own",
+  "about": "TLA+ specification language and toolchain",
+  "answer": "TLA+ specification language"
+ },
+ "ASIC\tasic": {
+  "title": "asic",
+  "verdict": "namesake",
+  "about": "Application-specific integrated circuits",
+  "answer": "ASIC programming language"
+ },
+ "LiveScript\tlivescript": {
+  "title": "livescript",
+  "verdict": "own",
+  "about": "LiveScript, compile-to-JavaScript language",
+  "answer": "LiveScript, language compiling to JavaScript"
+ },
+ "SmallBASIC\tsmallbasic": {
+  "title": "smallbasic",
+  "verdict": "namesake",
+  "about": "Microsoft Small Basic beginner language",
+  "answer": "SmallBASIC, BASIC dialect interpreter"
+ },
+ "Jasmin\tjasmin": {
+  "title": "jasmin",
+  "verdict": "own",
+  "about": "Jasmin JVM assembler",
+  "answer": "Jasmin JVM assembly language"
+ },
+ "Cilk Plus\tcilk-plus": {
+  "title": "cilk-plus",
+  "verdict": "own",
+  "about": "Intel Cilk Plus C/C++ extension",
+  "answer": "Cilk Plus, C/C++ parallel extension"
+ },
+ "RPython\trpython": {
+  "title": "rpython",
+  "verdict": "own",
+  "about": "RPython, restricted Python subset",
+  "answer": "RPython, restricted Python subset"
+ },
+ "Python for S60\tpys60": {
+  "title": "pys60",
+  "verdict": "own",
+  "about": "Python on Symbian Series 60",
+  "answer": "Python for S60 (PyS60)"
+ },
+ "Stateflow\tstateflow": {
+  "title": "stateflow",
+  "verdict": "own",
+  "about": "MathWorks Stateflow state machine toolbox",
+  "answer": "Stateflow, MathWorks state machine language"
+ },
+ "HPCC\thpcc": {
+  "title": "hpcc",
+  "verdict": "parent",
+  "about": "High Performance Computing Cluster platform",
+  "answer": "ECL, HPCC Systems' data language"
+ },
+ "Liquidsoap\tliquidsoap": {
+  "title": "liquidsoap",
+  "verdict": "parent",
+  "about": "Liquidsoap streaming tool and its language",
+  "answer": "Liquidsoap scripting language"
+ },
+ "Proteus\tproteus": {
+  "title": "proteus",
+  "verdict": "namesake",
+  "about": "Android JSON layout inflater library",
+  "answer": "Proteus, Ada-like hardware design language"
+ },
+ "LispWorks\tlispworks": {
+  "title": "lispworks",
+  "verdict": "own",
+  "about": "LispWorks Common Lisp implementation and IDE",
+  "answer": "LispWorks Common Lisp implementation"
+ },
+ "GNU MathProg\tmathprog": {
+  "title": "mathprog",
+  "verdict": "own",
+  "about": "GNU MathProg modeling language",
+  "answer": "GNU MathProg modeling language"
+ },
+ "WebGPU Shading Language\twgsl": {
+  "title": "wgsl",
+  "verdict": "own",
+  "about": "WebGPU Shading Language",
+  "answer": "WebGPU Shading Language"
+ },
+ "PeopleCode\tpeoplecode": {
+  "title": "peoplecode",
+  "verdict": "own",
+  "about": "PeopleSoft's PeopleCode language",
+  "answer": "PeopleCode, PeopleSoft's proprietary language"
+ },
+ "General Refine Expression Language\tgrel": {
+  "title": "grel",
+  "verdict": "own",
+  "about": "OpenRefine's expression language GREL",
+  "answer": "GREL, OpenRefine expression language"
+ },
+ "Dhall\tdhall": {
+  "title": "dhall",
+  "verdict": "own",
+  "about": "Dhall configuration language",
+  "answer": "Dhall configuration language"
+ },
+ "ShaderLab\tshaderlab": {
+  "title": "shaderlab",
+  "verdict": "own",
+  "about": "Unity's ShaderLab shader language",
+  "answer": "ShaderLab, Unity shader language"
+ },
+ "ladder logic\tladder-logic": {
+  "title": "ladder-logic",
+  "verdict": "own",
+  "about": "Ladder logic PLC programming language",
+  "answer": "Ladder logic PLC language"
+ },
+ "FreeBASIC\tfreebasic": {
+  "title": "freebasic",
+  "verdict": "own",
+  "about": "FreeBASIC compiler",
+  "answer": "FreeBASIC language and compiler"
+ },
+ "Csound\tcsound": {
+  "title": "csound",
+  "verdict": "parent",
+  "about": "Csound audio synthesis system",
+  "answer": "Csound language"
+ },
+ "Kaitai Struct\tkaitai-struct": {
+  "title": "kaitai-struct",
+  "verdict": "own",
+  "about": "Kaitai Struct binary description language",
+  "answer": "Kaitai Struct description language"
+ },
+ "CHIP-8\tchip-8": {
+  "title": "chip-8",
+  "verdict": "own",
+  "about": "CHIP-8 interpreted language",
+  "answer": "CHIP-8 interpreted language"
+ },
+ "Control Language\tcontrol-language": {
+  "title": "control-language",
+  "verdict": "own",
+  "about": "IBM i Control Language",
+  "answer": "IBM i Control Language (CL)"
+ },
+ "ACL2\tacl2": {
+  "title": "acl2",
+  "verdict": "parent",
+  "about": "ACL2 theorem prover and language",
+  "answer": "ACL2 programming language"
+ },
+ "Allegro Common Lisp\tallegro-cl": {
+  "title": "allegro-cl",
+  "verdict": "own",
+  "about": "Allegro Common Lisp implementation",
+  "answer": "Allegro Common Lisp implementation"
+ },
+ "PL/Perl\tplperl": {
+  "title": "plperl",
+  "verdict": "own",
+  "about": "PL/Perl PostgreSQL procedural language",
+  "answer": "PL/Perl, PostgreSQL Perl language"
+ },
+ "SQLPL\tsql-pl": {
+  "title": "sql-pl",
+  "verdict": "own",
+  "about": "DB2 SQL Procedural Language",
+  "answer": "SQL PL, DB2 procedural language"
+ },
+ "Starlark\tstarlark": {
+  "title": "starlark",
+  "verdict": "own",
+  "about": "Starlark, Python dialect configuration language",
+  "answer": "Starlark, Python dialect for Bazel"
+ },
+ "Ada 2012\tada2012": {
+  "title": "ada2012",
+  "verdict": "parent",
+  "about": "Ada 2012 language standard",
+  "answer": "Ada programming language"
+ },
+ "JSONiq\tjsoniq": {
+  "title": "jsoniq",
+  "verdict": "own",
+  "about": "JSONiq JSON query language",
+  "answer": "JSONiq JSON query language"
+ },
+ "PL/Java\tpljava": {
+  "title": "pljava",
+  "verdict": "own",
+  "about": "PL/Java PostgreSQL stored procedure module",
+  "answer": "PL/Java, Java for PostgreSQL"
+ },
+ "Hyperscript\thyperscript": {
+  "title": "hyperscript",
+  "verdict": "own",
+  "about": "hyperscript.org scripting language",
+  "answer": "Hyperscript, scripting language by htmx authors"
+ },
+ "Motoko\tmotoko": {
+  "title": "motoko",
+  "verdict": "own",
+  "about": "Motoko Internet Computer language",
+  "answer": "Motoko, Internet Computer smart contract language"
+ },
+ "SMT-LIB\tsmt-lib": {
+  "title": "smt-lib",
+  "verdict": "own",
+  "about": "SMT-LIB solver input language",
+  "answer": "SMT-LIB solver input language"
+ },
+ "QuickBASIC\tquickbasic": {
+  "title": "quickbasic",
+  "verdict": "own",
+  "about": "Microsoft QuickBASIC",
+  "answer": "QuickBASIC, Microsoft BASIC compiler"
+ },
+ "Karel\tkarel": {
+  "title": "karel",
+  "verdict": "own",
+  "about": "Karel introductory robot programming language",
+  "answer": "Karel, robot teaching language"
+ },
+ "F*\tfstar": {
+  "title": "fstar",
+  "verdict": "own",
+  "about": "F* verification-oriented functional language",
+  "answer": "F*, verification-oriented ML-like language"
+ },
+ "PowerBuilder\tpowerbuilder": {
+  "title": "powerbuilder",
+  "verdict": "parent",
+  "about": "PowerBuilder language and IDE",
+  "answer": "PowerScript, PowerBuilder's language"
+ },
+ "dBase\tdbase": {
+  "title": "dbase",
+  "verdict": "parent",
+  "about": "dBase database system and language",
+  "answer": "dBase programming language"
+ },
+ "Eiffel\teiffel": {
+  "title": "eiffel",
+  "verdict": "own",
+  "about": "Eiffel programming language",
+  "answer": "Eiffel programming language"
+ },
+ "Promela\tpromela": {
+  "title": "promela",
+  "verdict": "own",
+  "about": "Promela verification modelling language",
+  "answer": "Promela modelling language"
+ },
+ "Pig Latin\tapache-pig": {
+  "title": "apache-pig",
+  "verdict": "parent",
+  "about": "Apache Pig data analysis platform",
+  "answer": "Pig Latin, Apache Pig's language"
+ },
+ "@Formula\tformula": {
+  "title": "formula",
+  "verdict": "namesake",
+  "about": "Generic mathematical formulas (Excel formulas)",
+  "answer": "@Formula, Lotus Notes formula language"
+ },
+ "JScript .NET\tjscript.net": {
+  "title": "jscript.net",
+  "verdict": "own",
+  "about": "JScript .NET language",
+  "answer": "JScript .NET language"
+ },
+ "NSIS\tnsis": {
+  "title": "nsis",
+  "verdict": "parent",
+  "about": "NSIS installer system",
+  "answer": "NSIS scripting language"
+ },
+ "Pure Data\tpuredata": {
+  "title": "puredata",
+  "verdict": "own",
+  "about": "Pure Data graphical programming environment",
+  "answer": "Pure Data visual programming language"
+ },
+ "MuPAD\tmupad": {
+  "title": "mupad",
+  "verdict": "parent",
+  "about": "MuPAD computer algebra system",
+  "answer": "MuPAD language"
+ },
+ "Vimscript\tvim": {
+  "title": "vim",
+  "verdict": "parent",
+  "about": "Vim text editor",
+  "answer": "Vimscript, Vim's scripting language"
+ },
+ "Vimscript\tvimscript": {
+  "title": "vimscript",
+  "verdict": "own",
+  "about": "Vim's scripting language",
+  "answer": "Vim script, Vim's scripting language"
+ },
+ "GDScript\tgdscript": {
+  "title": "gdscript",
+  "verdict": "own",
+  "about": "GDScript, Godot Engine's language",
+  "answer": "GDScript, Godot Engine's scripting language"
+ },
+ "LEGO\tlego-mindstorms": {
+  "title": "lego-mindstorms",
+  "verdict": "parent",
+  "about": "LEGO Mindstorms programmable robotics kits",
+  "answer": "LEGO, toy brand"
+ },
+ "Storyboard\tstoryboard": {
+  "title": "storyboard",
+  "verdict": "namesake",
+  "about": "storyboards; iOS Interface Builder storyboards",
+  "answer": "Storyboard programming language (Storyboard, Crank Software?)"
+ },
+ "Orca\torca": {
+  "title": "orca",
+  "verdict": "namesake",
+  "about": "Orca MSI editor tool",
+  "answer": "Orca, a programming language"
+ },
+ "CFEngine\tcfengine": {
+  "title": "cfengine",
+  "verdict": "parent",
+  "about": "CFEngine configuration management tool",
+  "answer": "CFEngine's policy language"
+ },
+ "QtScript\tqtscript": {
+  "title": "qtscript",
+  "verdict": "own",
+  "about": "QtScript, Qt's JavaScript implementation",
+  "answer": "QtScript, Qt's JavaScript implementation"
+ },
+ "Gambas\tgambas": {
+  "title": "gambas",
+  "verdict": "own",
+  "about": "Gambas BASIC dialect and IDE",
+  "answer": "Gambas, BASIC dialect"
+ },
+ "CLIST\tclist": {
+  "title": "clist",
+  "verdict": "own",
+  "about": "CLIST, IBM TSO command language (likely)",
+  "answer": "CLIST, IBM TSO scripting language"
+ },
+ "S-PLUS\ts-plus": {
+  "title": "s-plus",
+  "verdict": "own",
+  "about": "S-PLUS, commercial S implementation",
+  "answer": "S-PLUS's S language implementation"
+ },
+ "Logtalk\tlogtalk": {
+  "title": "logtalk",
+  "verdict": "own",
+  "about": "Logtalk logic programming language",
+  "answer": "Logtalk, object-oriented logic language"
+ },
+ "IronScheme\tironscheme": {
+  "title": "ironscheme",
+  "verdict": "own",
+  "about": "IronScheme, .NET R6RS Scheme implementation",
+  "answer": "IronScheme, Scheme implementation on .NET"
+ },
+ "Robotc\trobotc": {
+  "title": "robotc",
+  "verdict": "own",
+  "about": "RobotC, C-like robotics language",
+  "answer": "RobotC, C-like robotics language"
+ },
+ "ChatScript\tchatscript": {
+  "title": "chatscript",
+  "verdict": "own",
+  "about": "ChatScript chatbot engine and language",
+  "answer": "ChatScript, chatbot scripting language"
+ },
+ "MoonScript\tmoonscript": {
+  "title": "moonscript",
+  "verdict": "own",
+  "about": "MoonScript, language compiling to Lua",
+  "answer": "MoonScript, language compiling to Lua"
+ },
+ "Miranda\tmiranda": {
+  "title": "miranda",
+  "verdict": "own",
+  "about": "Miranda functional programming language",
+  "answer": "Miranda, lazy functional language"
+ },
+ "Alice\talice": {
+  "title": "alice",
+  "verdict": "namesake",
+  "about": "Alice 3D programming environment",
+  "answer": "Alice ML, Standard ML dialect"
+ },
+ "GNU Common Lisp\tgnu-common-lisp": {
+  "title": "gnu-common-lisp",
+  "verdict": "own",
+  "about": "GNU Common Lisp compiler",
+  "answer": "GNU Common Lisp, GCL"
+ },
+ "DataFlex\tdataflex": {
+  "title": "dataflex",
+  "verdict": "parent",
+  "about": "DataFlex database RAD tool and language",
+  "answer": "DataFlex, its development language"
+ },
+ "TTCN\tttcn": {
+  "title": "ttcn",
+  "verdict": "own",
+  "about": "TTCN test specification language",
+  "answer": "TTCN, test specification language"
+ },
+ "Stencyl\tstencyl": {
+  "title": "stencyl",
+  "verdict": "parent",
+  "about": "Stencyl game creation platform",
+  "answer": "Stencyl's Haxe-based scripting language"
+ },
+ "JSFuck\tjsfuck": {
+  "title": "jsfuck",
+  "verdict": "own",
+  "about": "JSFuck, six-character JavaScript style",
+  "answer": "JSFuck, esoteric JavaScript subset"
+ },
+ "FreeFem++\tfreefem++": {
+  "title": "freefem++",
+  "verdict": "own",
+  "about": "FreeFem++ PDE language and software",
+  "answer": "FreeFem++, PDE solving language"
+ },
+ "Cirq\tcirq": {
+  "title": "cirq",
+  "verdict": "own",
+  "about": "Cirq Python quantum computing framework",
+  "answer": "Cirq quantum computing framework"
+ },
+ "occam-π\toccam-pi": {
+  "title": "occam-pi",
+  "verdict": "own",
+  "about": "occam-pi concurrent programming language",
+  "answer": "occam-π, concurrent language"
+ },
+ "MapBasic\tmap-basic": {
+  "title": "map-basic",
+  "verdict": "own",
+  "about": "MapBasic, MapInfo's programming language",
+  "answer": "MapBasic, MapInfo's programming language"
+ },
+ "Qore\tqore": {
+  "title": "qore",
+  "verdict": "own",
+  "about": "Qore programming language",
+  "answer": "Qore, dynamic programming language"
+ },
+ "λProlog\tlambda-prolog": {
+  "title": "lambda-prolog",
+  "verdict": "own",
+  "about": "λProlog logic programming language",
+  "answer": "λProlog, higher-order logic language"
+ },
+ "Leda\tleda": {
+  "title": "leda",
+  "verdict": "namesake",
+  "about": "LEDA C++ algorithms library",
+  "answer": "Leda, Brazilian programming language"
+ },
+ "OpenMx\topenmx": {
+  "title": "openmx",
+  "verdict": "parent",
+  "about": "OpenMx R SEM package",
+  "answer": "OpenMx, structural equation modelling language"
+ },
+ "Jolie\tjolie": {
+  "title": "jolie",
+  "verdict": "own",
+  "about": "Jolie service-oriented language",
+  "answer": "Jolie, service-oriented language"
+ },
+ "GolfScript\tgolfscript": {
+  "title": "golfscript",
+  "verdict": "own",
+  "about": "GolfScript esoteric language",
+  "answer": "GolfScript, esoteric golfing language"
+ },
+ "Mirah\tmirah": {
+  "title": "mirah",
+  "verdict": "own",
+  "about": "Mirah, Ruby-like JVM language",
+  "answer": "Mirah, Ruby-like JVM language"
+ },
+ "CLP(R)\tclpr": {
+  "title": "clpr",
+  "verdict": "own",
+  "about": "CLP(R) constraint solver over reals",
+  "answer": "CLP(R), constraint logic programming language"
+ },
+ "TouchDevelop\ttouchdevelop": {
+  "title": "touchdevelop",
+  "verdict": "own",
+  "about": "TouchDevelop programming environment",
+  "answer": "TouchDevelop, Microsoft's touch programming environment"
+ },
+ "Ada 95\tada95": {
+  "title": "ada95",
+  "verdict": "own",
+  "about": "Ada 95 language version",
+  "answer": "Ada 95, Ada language version"
+ },
+ "COBOL.NET\tcobol.net": {
+  "title": "cobol.net",
+  "verdict": "own",
+  "about": "COBOL implementations for .NET",
+  "answer": "COBOL.NET, COBOL for .NET"
+ },
+ "B-Prolog\tb-prolog": {
+  "title": "b-prolog",
+  "verdict": "own",
+  "about": "B-Prolog implementation",
+  "answer": "B-Prolog, Prolog implementation"
+ },
+ "Kyma\tkyma": {
+  "title": "kyma",
+  "verdict": "namesake",
+  "about": "Kyma-project Kubernetes extension platform",
+  "answer": "Kyma, sound design language"
+ },
+ "LISP 2\tlisp-2": {
+  "title": "lisp-2",
+  "verdict": "parent",
+  "about": "Lisps with separate function/variable namespaces",
+  "answer": "LISP 2, Lisp dialect"
+ },
+ "Modula-2\tmodula-2": {
+  "title": "modula-2",
+  "verdict": "own",
+  "about": "Modula-2 programming language",
+  "answer": "Modula-2, Wirth's Pascal successor"
+ },
+ "Dylan\tdylan": {
+  "title": "dylan",
+  "verdict": "own",
+  "about": "Dylan programming language",
+  "answer": "Dylan, Lisp-like programming language"
+ },
+ "Befunge\tbefunge": {
+  "title": "befunge",
+  "verdict": "own",
+  "about": "Befunge esoteric language",
+  "answer": "Befunge, 2D esoteric language"
+ },
+ "MetaPost\tmetapost": {
+  "title": "metapost",
+  "verdict": "own",
+  "about": "MetaPost drawing language and tools",
+  "answer": "MetaPost, picture-drawing language"
+ },
+ "AMOS\tamos": {
+  "title": "amos",
+  "verdict": "namesake",
+  "about": "AMOS SEM software from IBM SPSS",
+  "answer": "AMOS BASIC, Amiga BASIC dialect"
+ },
+ "Charm++\tcharm++": {
+  "title": "charm++",
+  "verdict": "own",
+  "about": "Charm++ parallel programming system",
+  "answer": "Charm++, parallel C++-based language"
+ },
+ "autocode\tautocode": {
+  "title": "autocode",
+  "verdict": "namesake",
+  "about": "Autocode Node.js API toolkit platform",
+  "answer": "Autocode, early programming language family"
+ },
+ "newLISP\tnewlisp": {
+  "title": "newlisp",
+  "verdict": "own",
+  "about": "newLISP scripting language",
+  "answer": "newLISP, Lisp dialect"
+ },
+ "Kawa\tkawa": {
+  "title": "kawa",
+  "verdict": "own",
+  "about": "Kawa Scheme language framework",
+  "answer": "Kawa, Scheme implementation on JVM"
+ },
+ "Actor-Based Concurrent Language\tabcl": {
+  "title": "abcl",
+  "verdict": "namesake",
+  "about": "Armed Bear Common Lisp implementation",
+  "answer": "ABCL, Actor-Based Concurrent Language"
+ },
+ "Constraint Handling Rules\tconstraint-handling-rules": {
+  "title": "constraint-handling-rules",
+  "verdict": "own",
+  "about": "Constraint Handling Rules logic programming language",
+  "answer": "Constraint Handling Rules programming language"
+ },
+ "Artemis\tartemis": {
+  "title": "artemis",
+  "verdict": "namesake",
+  "about": "Artemis Java entity system game framework",
+  "answer": "Artemis, a programming language"
+ },
+ "Easy Programming Language\tkobo": {
+  "title": "kobo",
+  "verdict": "namesake",
+  "about": "Kobo, likely Kobo e-readers or Kobo Toolbox",
+  "answer": "Easy Programming Language (Kobo), a kids' language"
+ }
+}

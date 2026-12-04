@@ -1,0 +1,110 @@
+{
+ "AMD GCN\tamd-gcn": {
+  "title": "amd-gcn",
+  "verdict": "own",
+  "about": "AMD Graphics Core Next GPU architecture",
+  "answer": "AMD GCN GPU architecture and its instruction set"
+ },
+ "AMD GCN\tamd-gpu": {
+  "title": "amd-gpu",
+  "verdict": "parent",
+  "about": "AMD GPUs in general",
+  "answer": "AMD GCN GPU architecture and its instruction set"
+ },
+ "AMD GCN\tamdgpu": {
+  "title": "amdgpu",
+  "verdict": "parent",
+  "about": "AMDGPU Linux kernel driver for AMD GPUs",
+  "answer": "AMD GCN GPU architecture and its instruction set"
+ },
+ "MicroBlaze\tmicroblaze": {
+  "title": "microblaze",
+  "verdict": "own",
+  "about": "Xilinx MicroBlaze soft core processor",
+  "answer": "MicroBlaze soft processor ISA"
+ },
+ "SPARC\tsparc": {
+  "title": "sparc",
+  "verdict": "own",
+  "about": "Sun SPARC processor architecture",
+  "answer": "SPARC instruction set architecture"
+ },
+ "8051\t8051": {
+  "title": "8051",
+  "verdict": "own",
+  "about": "Intel 8051 microcontroller family",
+  "answer": "Intel 8051 microcontroller instruction set"
+ },
+ "MSP430\tmsp430": {
+  "title": "msp430",
+  "verdict": "own",
+  "about": "TI MSP430 16-bit microcontroller family",
+  "answer": "TI MSP430 microcontroller instruction set"
+ },
+ "PDP-11\tpdp-11": {
+  "title": "pdp-11",
+  "verdict": "own",
+  "about": "DEC PDP-11 minicomputer series",
+  "answer": "PDP-11 instruction set architecture"
+ },
+ "Xtensa\txtensa": {
+  "title": "xtensa",
+  "verdict": "own",
+  "about": "Xtensa customizable 32-bit RISC ISA",
+  "answer": "Tensilica Xtensa instruction set architecture"
+ },
+ "AVR\tatmega": {
+  "title": "atmega",
+  "verdict": "parent",
+  "about": "ATmega microcontrollers within Atmel AVR family",
+  "answer": "Atmel AVR instruction set"
+ },
+ "ColdFire\tcoldfire": {
+  "title": "coldfire",
+  "verdict": "own",
+  "about": "ColdFire microprocessor family (Freescale/Motorola)",
+  "answer": "Freescale ColdFire instruction set architecture"
+ },
+ "Intel 8085\t8085": {
+  "title": "8085",
+  "verdict": "own",
+  "about": "Intel 8085 8-bit CPU and its assembly",
+  "answer": "Intel 8085 instruction set"
+ },
+ "PIC\tpic18": {
+  "title": "pic18",
+  "verdict": "parent",
+  "about": "Microchip PIC18 8-bit microcontroller series",
+  "answer": "Microchip PIC microcontroller instruction set"
+ },
+ "Adapteva Epiphany\tepiphany": {
+  "title": "epiphany",
+  "verdict": "namesake",
+  "about": "Epiphany GNOME web browser",
+  "answer": "Adapteva Epiphany processor architecture"
+ },
+ "XMOS XCore\txcore": {
+  "title": "xcore",
+  "verdict": "namesake",
+  "about": "Xcore, Ecore syntax extension language for Eclipse",
+  "answer": "XMOS XCore processor architecture"
+ },
+ "Renesas RL78\trl78": {
+  "title": "rl78",
+  "verdict": "own",
+  "about": "Renesas RL78 microcontroller family",
+  "answer": "Renesas RL78 microcontroller instruction set"
+ },
+ "Renesas RX\trenesas-rx": {
+  "title": "renesas-rx",
+  "verdict": "own",
+  "about": "Renesas RX microcontroller family",
+  "answer": "Renesas RX microcontroller instruction set"
+ },
+ "AVR32\tavr32": {
+  "title": "avr32",
+  "verdict": "own",
+  "about": "Atmel AVR32 32-bit microcontroller family",
+  "answer": "AVR32 instruction set architecture"
+ }
+}

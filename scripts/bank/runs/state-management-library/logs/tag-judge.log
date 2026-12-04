@@ -1,0 +1,21 @@
+--- sonnet call, 3s, exit 0, prompt 3409 chars, stdout 990 chars
+{"1": {"verdict": "own", "about": "Relay Modern GraphQL client for React"}, "2": {"verdict": "own", "about": "Backbone.js JavaScript MVC framework"}, "3": {"verdict": "own", "about": "mobx-state-tree state container library"}, "4": {"verdict": "own", "about": "Easy Peasy React state management library"}, "5": {"verdict": "own", "about": "Akita RxJS-based state management pattern"}, "6": {"verdict": "parent", "about": "Ember.js data persistence extension"}, "7": {"verdict": "own", "about": "NGXS state management for Angular"}, "8": {"verdict": "own", "about": "XState finite state machines library"}, "9": {"verdict": "own", "about": "Knockout.js MVVM JavaScript library"}, "10": {"verdict": "own", "about": "Cycle.js reactive JavaScript framework"}, "11": {"verdict": "own", "about": "Ampersand.js modular JavaScript framework"}, "12": {"verdict": "own", "about": "Jotai React state management library"}, "13": {"verdict": "own", "about": "Alt.js JavaScript data management library"}}
+stderr: usage: 2706 in, 415 out
+--- sonnet call, 1s, exit 0, prompt 1834 chars, stdout 71 chars
+{"1": {"verdict": "own", "about": "Ember.js data persistence library"}}
+stderr: usage: 2069 in, 32 out
+--- sonnet call, 4s, exit 0, prompt 4155 chars, stdout 1608 chars
+act", "verdict": "own"},
+"2": {"answer": "Backbone.js JavaScript MVC framework", "about": "Backbone.js JavaScript framework", "verdict": "own"},
+"3": {"answer": "MobX State Tree state container", "about": "MobX State Tree state container", "verdict": "own"},
+"4": {"answer": "Easy Peasy React state library", "about": "Easy Peasy React state management", "verdict": "own"},
+"5": {"answer": "Akita state management pattern/library", "about": "Akita state management pattern on RxJS", "verdict": "own"},
+"6": {"answer": "Ember Data, Ember.js data persistence library", "about": "Ember.js data persistence extension", "verdict": "own"},
+"7": {"answer": "NGXS Angular state management library", "about": "NGXS state management for Angular", "verdict": "own"},
+"8": {"answer": "XState state machine library", "about": "XState finite state machines library", "verdict": "own"},
+"9": {"answer": "Knockout.js MVVM JavaScript library", "about": "Knockout.js MVVM JavaScript library", "verdict": "own"},
+"10": {"answer": "Cycle.js reactive JavaScript framework", "about": "Cycle.js reactive JavaScript framework", "verdict": "own"},
+"11": {"answer": "Ampersand.js modular JavaScript framework", "about": "Ampersand.js modular JavaScript framework", "verdict": "own"},
+"12": {"answer": "Jotai React state management library", "about": "Jotai React state management library", "verdict": "own"},
+"13": {"answer": "Alt.js Flux data library", "about": "Alt.js JavaScript data management library", "verdict": "own"}}
+stderr: usage: 2982 in, 646 out

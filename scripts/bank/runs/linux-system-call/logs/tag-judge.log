@@ -1,0 +1,46 @@
+--- sonnet call, 5s, exit 0, prompt 4464 chars, stdout 1481 chars
+{"1": {"verdict": "own", "about": "Linux secure computing mode syscall filtering facility"},
+"2": {"verdict": "own", "about": "syslog logging standard and syslog() call"},
+"3": {"verdict": "own", "about": "file mode creation mask and umask function"},
+"4": {"verdict": "parent", "about": "sysctl kernel parameter interface, including the syscall"},
+"5": {"verdict": "own", "about": "Linux sysfs virtual filesystem; sysfs syscall obsolete"},
+"6": {"verdict": "namesake", "about": "stty terminal settings command"},
+"7": {"verdict": "namesake", "about": "setgid permission bit on executables"},
+"8": {"verdict": "own", "about": "unshare command and syscall for Linux namespaces"},
+"9": {"verdict": "own", "about": "vfork function for forking a process"},
+"10": {"verdict": "own", "about": "getrusage resource usage function"},
+"11": {"verdict": "own", "about": "msgrcv system call receiving message queue messages"},
+"12": {"verdict": "namesake", "about": "debugger breakpoints suspending program execution"},
+"13": {"verdict": "own", "about": "socketpair function creating connected sockets"},
+"14": {"verdict": "own", "about": "setitimer interval timer function"},
+"15": {"verdict": "own", "about": "setsid system call creating new session"},
+"16": {"verdict": "own", "about": "sigprocmask signal mask function"},
+"17": {"verdict": "own", "about": "sysinfo system call returning system statistics"},
+"18": {"verdict": "own", "about": "fallocate file space preallocation function"}}
+stderr: usage: 3068 in, 583 out
+--- sonnet call, 3s, exit 0, prompt 2698 chars, stdout 719 chars
+{"1": {"verdict": "parent", "about": "Unix kernel parameter interface (sysctl command)"}, "2": {"verdict": "parent", "about": "Unix command setting terminal line options"}, "3": {"verdict": "parent", "about": "setgid file permission bit and its effects"}, "4": {"verdict": "namesake", "about": "debugger breakpoints suspending program execution"}}
+
+Wait, correct format needed: one key per line.
+
+{"1": {"verdict": "parent", "about": "Unix kernel parameter interface (sysctl command)"},
+"2": {"verdict": "namesake", "about": "stty terminal options command"},
+"3": {"verdict": "namesake", "about": "setgid file permission bit"},
+"4": {"verdict": "namesake", "about": "debugger breakpoints suspending program execution"}}
+stderr: usage: 2379 in, 287 out
+--- sonnet call, 6s, exit 0, prompt 5210 chars, stdout 2184 chars
+arent"},
+"6": {"answer": "stty (terminal settings command)", "about": "Command setting terminal options", "verdict": "own"},
+"7": {"answer": "setgid system call", "about": "Setgid permission bit on executables/directories", "verdict": "parent"},
+"8": {"answer": "unshare system call", "about": "Linux unshare command and syscall, namespaces", "verdict": "own"},
+"9": {"answer": "vfork system call", "about": "vfork() C function for forking processes", "verdict": "own"},
+"10": {"answer": "getrusage system call", "about": "getrusage resource usage function", "verdict": "own"},
+"11": {"answer": "msgrcv system call", "about": "System call receiving message queue messages", "verdict": "own"},
+"12": {"answer": "breakpoint system call (x86 int3 trap)", "about": "Debugger breakpoints suspending program execution", "verdict": "namesake"},
+"13": {"answer": "socketpair system call", "about": "socketpair() creating connected socket pairs", "verdict": "own"},
+"14": {"answer": "setitimer system call", "about": "setitimer interval timer function", "verdict": "own"},
+"15": {"answer": "setsid system call", "about": "POSIX call creating new session", "verdict": "own"},
+"16": {"answer": "rt_sigprocmask system call", "about": "sigprocmask signal mask function", "verdict": "own"},
+"17": {"answer": "sysinfo system call", "about": "sysinfo system information function", "verdict": "own"},
+"18": {"answer": "fallocate system call", "about": "fallocate file space preallocation function", "verdict": "own"}}
+stderr: usage: 3344 in, 841 out

@@ -1,0 +1,38 @@
+--- sonnet call, 6s, exit 0, prompt 6389 chars, stdout 2167 chars
+ Netpbm pixmap image format"},
+"10": {"verdict": "own", "about": "OpenEXR HDR image file format"},
+"11": {"verdict": "namesake", "about": "PGF TeX graphics macro package, TikZ"},
+"12": {"verdict": "own", "about": "FITS astronomical image data format"},
+"13": {"verdict": "namesake", "about": "Eclipse Modeling Framework"},
+"14": {"verdict": "own", "about": "Enhanced Metafile, Windows graphics format"},
+"15": {"verdict": "parent", "about": "images in code: loading, formatting, display"},
+"16": {"verdict": "parent", "about": "HTML img tag, images generally"},
+"17": {"verdict": "parent", "about": "Silicon Graphics company, hardware and IRIX"},
+"18": {"verdict": "own", "about": "Vector Markup Language, XML vector image format"},
+"19": {"verdict": "namesake", "about": "recordable compact disc"},
+"20": {"verdict": "namesake", "about": "Lisp cdr cons cell operation"},
+"21": {"verdict": "own", "about": "PGM Netpbm grayscale image format"},
+"22": {"verdict": "own", "about": "Animated PNG files"},
+"23": {"verdict": "own", "about": "Netpbm bi-level bitmap image format"},
+"24": {"verdict": "own", "about": "PCX image file format"},
+"25": {"verdict": "own", "about": "JPEG XR image compression format"},
+"26": {"verdict": "own", "about": "Apple Icon Image format"},
+"27": {"verdict": "own", "about": "BPG Better Portable Graphics format"},
+"28": {"verdict": "own", "about": "GIMP native XCF image format"},
+"29": {"verdict": "namesake", "about": "Audio Video Standard compression for video/audio"}}
+stderr: usage: 3909 in, 933 out
+--- sonnet call, 3s, exit 0, prompt 3711 chars, stdout 874 chars
+{"1": {"verdict": "namesake", "about": "Intel extended page table for VMX address translation"},
+"2": {"verdict": "namesake", "about": "OMG Data Distribution Service real-time middleware standard"},
+"3": {"verdict": "namesake", "about": "TeX PGF/TikZ graphics macro package"},
+"4": {"verdict": "namesake", "about": "Eclipse Modeling Framework, a modeling project"},
+"5": {"verdict": "parent", "about": "loading, saving, and displaying images in code"},
+"6": {"verdict": "parent", "about": "img tag, likely HTML image element or images"},
+"7": {"verdict": "parent", "about": "Silicon Graphics Inc., its workstations and software"},
+"8": {"verdict": "namesake", "about": "recordable compact discs, CD-R media"},
+"9": {"verdict": "namesake", "about": "Lisp cdr operation on cons cells"},
+"10": {"verdict": "namesake", "about": "Chinese Audio Video Standard compression codec"}}
+stderr: usage: 2828 in, 365 out
+--- sonnet call, 8s, exit 0, prompt 7135 chars, stdout 3238 chars
+"answer":"GEM IMG raster image format","about":"HTML img element or image files generally","verdict":"parent"},"17":{"answer":"SGI RGB image format","about":"Silicon Graphics company, hardware and IRIX","verdict":"parent"},"18":{"answer":"Vector Markup Language image format","about":"Vector Markup Language, XML vector format","verdict":"own"},"19":{"answer":"CorelDRAW CDR graphics file format","about":"Recordable compact disc CD-R","verdict":"namesake"},"20":{"answer":"CorelDRAW CDR graphics file format","about":"Lisp cdr list operation","verdict":"namesake"},"21":{"answer":"Portable Graymap image format","about":"Portable Graymap grayscale image format","verdict":"own"},"22":{"answer":"Animated PNG image format","about":"Animated PNG image format","verdict":"own"},"23":{"answer":"Portable Bitmap image format","about":"Portable Bitmap NetPBM image format","verdict":"own"},"24":{"answer":"PCX image format","about":"PCX image file format","verdict":"own"},"25":{"answer":"JPEG XR image format","about":"JPEG XR image format","verdict":"own"},"26":{"answer":"Apple ICNS icon image format","about":"Apple Icon Image format","verdict":"own"},"27":{"answer":"Better Portable Graphics image format","about":"Better Portable Graphics image format","verdict":"own"},"28":{"answer":"GIMP XCF image format","about":"GIMP native XCF image format","verdict":"own"},"29":{"answer":"AVS image format (Stardent/ImageMagick)","about":"Audio Video Standard, Chinese codec standard","verdict":"namesake"}}
+stderr: usage: 4185 in, 1335 out

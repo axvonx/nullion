@@ -1,0 +1,26 @@
+{
+ "Edmonds-Karp algorithm\tedmonds-karp": {
+  "title": "edmonds-karp",
+  "verdict": "own",
+  "about": "Edmonds-Karp maximum flow algorithm",
+  "answer": "Edmonds-Karp max-flow algorithm"
+ },
+ "push-relabel algorithm\tpush-relabel": {
+  "title": "push-relabel",
+  "verdict": "own",
+  "about": "Push-relabel maximum flow algorithm",
+  "answer": "Push-relabel maximum flow algorithm"
+ },
+ "Karger's algorithm\tkargers-algorithm": {
+  "title": "kargers-algorithm",
+  "verdict": "own",
+  "about": "Karger's minimum cut algorithm",
+  "answer": "Karger's randomized minimum cut algorithm"
+ },
+ "D*\td-star": {
+  "title": "d-star",
+  "verdict": "own",
+  "about": "D* robotics path-planning search algorithm",
+  "answer": "D* incremental path-planning search algorithm"
+ }
+}

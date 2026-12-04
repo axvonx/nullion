@@ -1,0 +1,9 @@
+--- sonnet call, 1s, exit 0, prompt 1633 chars, stdout 167 chars
+{"1": {"verdict": "namesake", "about": "Java object graph serialization framework"}, "2": {"verdict": "own", "about": "Intel XScale ARM-based processor architecture"}}
+stderr: usage: 2007 in, 69 out
+--- sonnet call, 1s, exit 0, prompt 1987 chars, stdout 89 chars
+{"1": {"verdict": "namesake", "about": "Kryo Java object graph serialization framework"}}
+stderr: usage: 2125 in, 38 out
+--- sonnet call, 2s, exit 0, prompt 2379 chars, stdout 249 chars
+{"1": {"answer": "Qualcomm Kryo ARM CPU core", "about": "Java object graph serialization framework", "verdict": "namesake"}, "2": {"answer": "Intel XScale ARM microarchitecture", "about": "Intel XScale ARM processor architecture", "verdict": "own"}}
+stderr: usage: 2283 in, 111 out

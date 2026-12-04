@@ -1,0 +1,12 @@
+--- sonnet call, 2s, exit 0, prompt 2115 chars, stdout 330 chars
+{"1": {"verdict": "own", "about": "NSA's Ghidra reverse engineering suite"},
+"2": {"verdict": "own", "about": "IDA Interactive Disassembler for reverse engineering"},
+"3": {"verdict": "own", "about": "Microsoft MSIL/IL disassembler tool"},
+"4": {"verdict": "own", "about": "Androguard Android reverse engineering tool in Python"}}
+stderr: usage: 2210 in, 150 out
+--- sonnet call, 3s, exit 0, prompt 2861 chars, stdout 515 chars
+{"1": {"answer": "Ghidra, NSA reverse engineering suite", "about": "Ghidra reverse engineering suite by NSA", "verdict": "own"},
+"2": {"answer": "IDA Pro, the Interactive Disassembler", "about": "IDA, the Interactive Disassembler", "verdict": "own"},
+"3": {"answer": "ildasm, Microsoft IL disassembler", "about": "Microsoft MSIL disassembler ildasm", "verdict": "own"},
+"4": {"answer": "Androguard, Android reverse engineering tool", "about": "Androguard Python Android reverse engineering tool", "verdict": "own"}}
+stderr: usage: 2486 in, 232 out

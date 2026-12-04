@@ -1,0 +1,602 @@
+{
+ "GLSL\tglsl": {
+  "title": "glsl",
+  "verdict": "own",
+  "about": "OpenGL Shading Language",
+  "answer": "GLSL, OpenGL shading language"
+ },
+ "VHDL\tvhdl": {
+  "title": "vhdl",
+  "verdict": "own",
+  "about": "VHDL hardware description language",
+  "answer": "VHDL hardware description language"
+ },
+ "reStructuredText\trestructuredtext": {
+  "title": "restructuredtext",
+  "verdict": "own",
+  "about": "reStructuredText markup language",
+  "answer": "reStructuredText markup language"
+ },
+ "Org mode\torg-mode": {
+  "title": "org-mode",
+  "verdict": "own",
+  "about": "Emacs Org-mode notes and planning",
+  "answer": "Org mode markup language"
+ },
+ "Jsonnet\tjson.net": {
+  "title": "json.net",
+  "verdict": "namesake",
+  "about": "Json.NET JSON library for .NET",
+  "answer": "Jsonnet data templating language"
+ },
+ "Yacc\tyacc": {
+  "title": "yacc",
+  "verdict": "own",
+  "about": "Yacc parser generator",
+  "answer": "Yacc parser generator language"
+ },
+ "SPARQL\tgeosparql": {
+  "title": "geosparql",
+  "verdict": "parent",
+  "about": "GeoSPARQL geospatial linked data standard",
+  "answer": "SPARQL RDF query language"
+ },
+ "SPARQL\tsparql": {
+  "title": "sparql",
+  "verdict": "own",
+  "about": "SPARQL RDF query language",
+  "answer": "SPARQL RDF query language"
+ },
+ "Business Process Model and Notation\tbpmn": {
+  "title": "bpmn",
+  "verdict": "own",
+  "about": "BPMN business process notation",
+  "answer": "BPMN business process notation"
+ },
+ "SystemVerilog\tsystem-verilog": {
+  "title": "system-verilog",
+  "verdict": "own",
+  "about": "SystemVerilog hardware design language",
+  "answer": "SystemVerilog hardware language"
+ },
+ "Wolfram Language\tmathematica": {
+  "title": "mathematica",
+  "verdict": "parent",
+  "about": "Mathematica computational software",
+  "answer": "Wolfram Language"
+ },
+ "Wolfram Language\twolfram-language": {
+  "title": "wolfram-language",
+  "verdict": "own",
+  "about": "Wolfram Language",
+  "answer": "Wolfram Language"
+ },
+ "Wolfram Language\twolfram-mathematica": {
+  "title": "wolfram-mathematica",
+  "verdict": "parent",
+  "about": "Wolfram Mathematica algebra system and language",
+  "answer": "Wolfram Language"
+ },
+ "Stata\tstata": {
+  "title": "stata",
+  "verdict": "parent",
+  "about": "Stata statistical software",
+  "answer": "Stata's programming language"
+ },
+ "ANTLR\tantlr": {
+  "title": "antlr",
+  "verdict": "parent",
+  "about": "ANTLR parser generator",
+  "answer": "ANTLR grammar language"
+ },
+ "ANTLR\tantlr4": {
+  "title": "antlr4",
+  "verdict": "parent",
+  "about": "ANTLR version 4 parser generator",
+  "answer": "ANTLR grammar language"
+ },
+ "Typst\ttypst": {
+  "title": "typst",
+  "verdict": "own",
+  "about": "Typst typesetting markup language",
+  "answer": "Typst markup language"
+ },
+ "LilyPond\tlilypond": {
+  "title": "lilypond",
+  "verdict": "parent",
+  "about": "LilyPond music engraving software",
+  "answer": "LilyPond music notation language"
+ },
+ "troff\ttroff": {
+  "title": "troff",
+  "verdict": "own",
+  "about": "troff typesetting language",
+  "answer": "troff typesetting language"
+ },
+ "Texinfo\ttexinfo": {
+  "title": "texinfo",
+  "verdict": "own",
+  "about": "Texinfo documentation typesetting syntax",
+  "answer": "Texinfo documentation markup language"
+ },
+ "DocBook\tdocbook": {
+  "title": "docbook",
+  "verdict": "own",
+  "about": "DocBook structured document markup",
+  "answer": "DocBook markup language"
+ },
+ "POV-Ray\tpovray": {
+  "title": "povray",
+  "verdict": "parent",
+  "about": "POV-Ray ray-tracing program",
+  "answer": "POV-Ray scene description language"
+ },
+ "OpenSCAD\topenscad": {
+  "title": "openscad",
+  "verdict": "parent",
+  "about": "OpenSCAD 3D CAD software",
+  "answer": "OpenSCAD scripting language"
+ },
+ "Augmented Backus-Naur Form\tabnf": {
+  "title": "abnf",
+  "verdict": "own",
+  "about": "Augmented Backus-Naur Form metalanguage",
+  "answer": "ABNF metalanguage"
+ },
+ "Ninja\tninja": {
+  "title": "ninja",
+  "verdict": "parent",
+  "about": "Ninja build system",
+  "answer": "Ninja top-level domain? no: Ninja build language"
+ },
+ "Datalog\tdatalog": {
+  "title": "datalog",
+  "verdict": "own",
+  "about": "Datalog query and rule language",
+  "answer": "Datalog query language"
+ },
+ "NSIS\tnsis": {
+  "title": "nsis",
+  "verdict": "parent",
+  "about": "NSIS installer generator",
+  "answer": "NSIS scripting language"
+ },
+ "GDScript\tgdscript": {
+  "title": "gdscript",
+  "verdict": "own",
+  "about": "GDScript language for Godot",
+  "answer": "GDScript Godot scripting language"
+ },
+ "JSONPath\tjsonpath": {
+  "title": "jsonpath",
+  "verdict": "own",
+  "about": "JSONPath JSON query syntax",
+  "answer": "JSONPath query language"
+ },
+ "Standard Generalized Markup Language\tsgml": {
+  "title": "sgml",
+  "verdict": "own",
+  "about": "SGML markup language",
+  "answer": "SGML markup language"
+ },
+ "HLSL\thlsl": {
+  "title": "hlsl",
+  "verdict": "own",
+  "about": "HLSL Microsoft shading language",
+  "answer": "HLSL shading language"
+ },
+ "G-code\tg-code": {
+  "title": "g-code",
+  "verdict": "own",
+  "about": "G-code CNC programming language",
+  "answer": "G-code CNC language"
+ },
+ "AMPL\tampl": {
+  "title": "ampl",
+  "verdict": "own",
+  "about": "AMPL algebraic modeling language",
+  "answer": "AMPL modeling language"
+ },
+ "WGSL\twgsl": {
+  "title": "wgsl",
+  "verdict": "own",
+  "about": "WGSL WebGPU shading language",
+  "answer": "WGSL WebGPU shading language"
+ },
+ "BitBake\tbitbake": {
+  "title": "bitbake",
+  "verdict": "parent",
+  "about": "BitBake task execution build tool",
+  "answer": "BitBake recipe language"
+ },
+ "Rego\trego": {
+  "title": "rego",
+  "verdict": "own",
+  "about": "Rego policy query language",
+  "answer": "Rego policy query language"
+ },
+ "Kusto Query Language\tazure-data-explorer": {
+  "title": "azure-data-explorer",
+  "verdict": "parent",
+  "about": "Azure Data Explorer service",
+  "answer": "Kusto Query Language"
+ },
+ "Kusto Query Language\tkql": {
+  "title": "kql",
+  "verdict": "own",
+  "about": "Kusto Query Language",
+  "answer": "Kusto Query Language"
+ },
+ "Kusto Query Language\tkusto": {
+  "title": "kusto",
+  "verdict": "own",
+  "about": "Kusto, Azure Data Explorer query language",
+  "answer": "Kusto Query Language"
+ },
+ "JMESPath\tjmespath": {
+  "title": "jmespath",
+  "verdict": "own",
+  "about": "JMESPath JSON query language",
+  "answer": "JMESPath JSON query language"
+ },
+ "Lustre\tlustre": {
+  "title": "lustre",
+  "verdict": "namesake",
+  "about": "Lustre distributed file system",
+  "answer": "Lustre synchronous dataflow language"
+ },
+ "Jakarta Persistence Query Language\tejbql": {
+  "title": "ejbql",
+  "verdict": "own",
+  "about": "EJB QL, early JPQL",
+  "answer": "Jakarta Persistence Query Language"
+ },
+ "Jakarta Persistence Query Language\tjpql": {
+  "title": "jpql",
+  "verdict": "own",
+  "about": "Java Persistence Query Language",
+  "answer": "Jakarta Persistence Query Language"
+ },
+ "Query by Example\tquery-by-example": {
+  "title": "query-by-example",
+  "verdict": "own",
+  "about": "Query by Example database querying",
+  "answer": "Query by Example database language"
+ },
+ "Ragel\tragel": {
+  "title": "ragel",
+  "verdict": "parent",
+  "about": "Ragel state machine compiler",
+  "answer": "Ragel state machine language"
+ },
+ "Modelica\tmodelica": {
+  "title": "modelica",
+  "verdict": "own",
+  "about": "Modelica physical systems modeling language",
+  "answer": "Modelica modeling language"
+ },
+ "TLA+\ttla+": {
+  "title": "tla+",
+  "verdict": "own",
+  "about": "TLA+ specification language and toolchain",
+  "answer": "TLA+ specification language"
+ },
+ "Csound\tcsound": {
+  "title": "csound",
+  "verdict": "parent",
+  "about": "Csound audio synthesis system",
+  "answer": "Csound audio programming language"
+ },
+ "DTrace\tdtrace": {
+  "title": "dtrace",
+  "verdict": "parent",
+  "about": "DTrace dynamic tracing framework",
+  "answer": "DTrace D scripting language"
+ },
+ "YARA\tyara": {
+  "title": "yara",
+  "verdict": "parent",
+  "about": "YARA malware identification tool",
+  "answer": "YARA rule language"
+ },
+ "Device Tree Source\tdevice-tree": {
+  "title": "device-tree",
+  "verdict": "own",
+  "about": "Device Tree hardware description data structure",
+  "answer": "Device Tree Source language"
+ },
+ "SystemC\tsystemc": {
+  "title": "systemc",
+  "verdict": "own",
+  "about": "C++ library for hardware system modeling",
+  "answer": "SystemC hardware modeling C++ library"
+ },
+ "ColdFusion Markup Language\tcfml": {
+  "title": "cfml",
+  "verdict": "own",
+  "about": "CFML programming language",
+  "answer": "ColdFusion Markup Language"
+ },
+ "Promela\tpromela": {
+  "title": "promela",
+  "verdict": "own",
+  "about": "Promela verification modelling language",
+  "answer": "Promela verification modelling language"
+ },
+ "Linden Scripting Language\tlinden-scripting-language": {
+  "title": "linden-scripting-language",
+  "verdict": "own",
+  "about": "Second Life scripting language LSL",
+  "answer": "Linden Scripting Language"
+ },
+ "Stan\tstan": {
+  "title": "stan",
+  "verdict": "own",
+  "about": "Stan Bayesian MCMC sampling software",
+  "answer": "Stan probabilistic programming language"
+ },
+ "XProc\txproc": {
+  "title": "xproc",
+  "verdict": "own",
+  "about": "XML transformation pipeline language",
+  "answer": "XProc XML pipeline language"
+ },
+ "MiniZinc\tminizinc": {
+  "title": "minizinc",
+  "verdict": "own",
+  "about": "MiniZinc constraint modelling language",
+  "answer": "MiniZinc constraint modelling language"
+ },
+ "Abaqus\tabaqus": {
+  "title": "abaqus",
+  "verdict": "parent",
+  "about": "Abaqus finite element analysis software suite",
+  "answer": "Abaqus scripting/input language"
+ },
+ "PARI/GP\tpari-gp": {
+  "title": "pari-gp",
+  "verdict": "parent",
+  "about": "PARI/GP computer algebra system",
+  "answer": "GP scripting language"
+ },
+ "CodeQL\tcodeql": {
+  "title": "codeql",
+  "verdict": "own",
+  "about": "CodeQL code scanning and analysis",
+  "answer": "CodeQL query language"
+ },
+ "Robot Framework\trobotframework": {
+  "title": "robotframework",
+  "verdict": "own",
+  "about": "Robot Framework test automation framework",
+  "answer": "Robot Framework test syntax"
+ },
+ "PDDL\tpddl": {
+  "title": "pddl",
+  "verdict": "own",
+  "about": "PDDL AI planning modeling language",
+  "answer": "Planning Domain Definition Language"
+ },
+ "EViews\teviews": {
+  "title": "eviews",
+  "verdict": "parent",
+  "about": "EViews econometrics statistical package",
+  "answer": "EViews programming language"
+ },
+ "MuPAD\tmupad": {
+  "title": "mupad",
+  "verdict": "parent",
+  "about": "MuPAD computer algebra system",
+  "answer": "MuPAD language"
+ },
+ "Praat\tpraat": {
+  "title": "praat",
+  "verdict": "parent",
+  "about": "Praat speech analysis software",
+  "answer": "Praat scripting language"
+ },
+ "WinBatch\tbatch-file": {
+  "title": "batch-file",
+  "verdict": "namesake",
+  "about": "Windows/DOS batch files",
+  "answer": "WinBatch scripting language"
+ },
+ "OGNL\tognl": {
+  "title": "ognl",
+  "verdict": "own",
+  "about": "OGNL Java expression language",
+  "answer": "Object-Graph Navigation Language"
+ },
+ "MVEL\tmvel": {
+  "title": "mvel",
+  "verdict": "own",
+  "about": "MVEL Java expression language",
+  "answer": "MVFLEX Expression Language"
+ },
+ "TOSCA\ttosca": {
+  "title": "tosca",
+  "verdict": "namesake",
+  "about": "Tricentis Tosca test automation tool",
+  "answer": "TOSCA cloud orchestration specification language"
+ },
+ "Z notation\tz-notation": {
+  "title": "z-notation",
+  "verdict": "own",
+  "about": "Z formal specification language",
+  "answer": "Z notation"
+ },
+ "Advanced Continuous Simulation Language\tacsl": {
+  "title": "acsl",
+  "verdict": "namesake",
+  "about": "ANSI/ISO C Specification Language",
+  "answer": "Advanced Continuous Simulation Language"
+ },
+ "Stateflow\tstateflow": {
+  "title": "stateflow",
+  "verdict": "own",
+  "about": "MathWorks state machine toolbox",
+  "answer": "Stateflow"
+ },
+ "Common Algebraic Specification Language\tcasl": {
+  "title": "casl",
+  "verdict": "namesake",
+  "about": "CASL JavaScript authorization library",
+  "answer": "Common Algebraic Specification Language"
+ },
+ "Karel\tkarel": {
+  "title": "karel",
+  "verdict": "own",
+  "about": "Karel robot programming language",
+  "answer": "Karel educational robot programming language"
+ },
+ "NetLogo\tnetlogo": {
+  "title": "netlogo",
+  "verdict": "own",
+  "about": "NetLogo agent-based modeling language",
+  "answer": "NetLogo"
+ },
+ "Nyquist\tnyquist": {
+  "title": "nyquist",
+  "verdict": "own",
+  "about": "Lisp-based Nyquist sound language",
+  "answer": "Nyquist sound programming language"
+ },
+ "IMacros\timacros": {
+  "title": "imacros",
+  "verdict": "parent",
+  "about": "iMacros browser record-replay extension",
+  "answer": "iMacros scripting language"
+ },
+ "Net.Data\tnetdata": {
+  "title": "netdata",
+  "verdict": "namesake",
+  "about": "Netdata real-time metrics monitoring tool",
+  "answer": "IBM Net.Data macro language"
+ },
+ "XBase\txbase": {
+  "title": "xbase",
+  "verdict": "own",
+  "about": "Xbase data format and Xtext language",
+  "answer": "Xbase Xtext expression language"
+ },
+ "AutoIt\tautoit": {
+  "title": "autoit",
+  "verdict": "own",
+  "about": "AutoIt Windows automation scripting language",
+  "answer": "AutoIt scripting language"
+ },
+ "Starlark\tstarlark": {
+  "title": "starlark",
+  "verdict": "own",
+  "about": "Starlark Python-dialect configuration language",
+  "answer": "Starlark"
+ },
+ "Dhall\tdhall": {
+  "title": "dhall",
+  "verdict": "own",
+  "about": "Dhall configuration programming language",
+  "answer": "Dhall configuration language"
+ },
+ "SCons\tscons": {
+  "title": "scons",
+  "verdict": "parent",
+  "about": "SCons Python-based build tool",
+  "answer": "SCons configuration language"
+ },
+ "Common Expression Language\tcommon-expression-language": {
+  "title": "common-expression-language",
+  "verdict": "own",
+  "about": "Google's Common Expression Language",
+  "answer": "Common Expression Language"
+ },
+ "Kyma\tkyma": {
+  "title": "kyma",
+  "verdict": "namesake",
+  "about": "Kyma Kubernetes extension project",
+  "answer": "Kyma"
+ },
+ "Web IDL\twebidl": {
+  "title": "webidl",
+  "verdict": "own",
+  "about": "Web interface definition language",
+  "answer": "Web IDL"
+ },
+ "Gretl\tgretl": {
+  "title": "gretl",
+  "verdict": "parent",
+  "about": "Gretl econometrics software package",
+  "answer": "Hansl scripting language of Gretl"
+ },
+ "HTSQL\thtsql": {
+  "title": "htsql",
+  "verdict": "own",
+  "about": "HTSQL navigational database query language",
+  "answer": "HTSQL"
+ },
+ "NASTRAN\tnastran": {
+  "title": "nastran",
+  "verdict": "parent",
+  "about": "NASTRAN finite element analysis program",
+  "answer": "NASTRAN DMAP/input language"
+ },
+ "Coco/R\tcocor": {
+  "title": "cocor",
+  "verdict": "parent",
+  "about": "Coco/R compiler generator",
+  "answer": "Coco/R attributed grammar language"
+ },
+ "Macaulay2\tmacaulay2": {
+  "title": "macaulay2",
+  "verdict": "own",
+  "about": "Macaulay2 mathematical programming language",
+  "answer": "Macaulay2"
+ },
+ "MetaPost\tmetapost": {
+  "title": "metapost",
+  "verdict": "own",
+  "about": "MetaPost picture-drawing language",
+  "answer": "MetaPost"
+ },
+ "XPointer\txpointer": {
+  "title": "xpointer",
+  "verdict": "own",
+  "about": "XPointer XML fragment addressing",
+  "answer": "XPointer"
+ },
+ "Edge Side Includes\tedge-side-includes": {
+  "title": "edge-side-includes",
+  "verdict": "own",
+  "about": "Edge Side Includes markup language",
+  "answer": "Edge Side Includes"
+ },
+ "ESC/P\tescp": {
+  "title": "escp",
+  "verdict": "parent",
+  "about": "Python ESC/P printer library",
+  "answer": "ESC/P Epson printer control language"
+ },
+ "Data Format Description Language\tdfdl": {
+  "title": "dfdl",
+  "verdict": "own",
+  "about": "DFDL data format description language",
+  "answer": "Data Format Description Language"
+ },
+ "ChatScript\tchatscript": {
+  "title": "chatscript",
+  "verdict": "own",
+  "about": "ChatScript chatbot rule engine and language",
+  "answer": "ChatScript"
+ },
+ "DataFlex\tdataflex": {
+  "title": "dataflex",
+  "verdict": "own",
+  "about": "DataFlex database development language and tool",
+  "answer": "DataFlex"
+ },
+ "Bluespec\tbluespec": {
+  "title": "bluespec",
+  "verdict": "own",
+  "about": "Bluespec hardware description language",
+  "answer": "Bluespec"
+ }
+}

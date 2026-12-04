@@ -1,0 +1,14 @@
+{
+ "SIMD\tsimd": {
+  "title": "simd",
+  "verdict": "namesake",
+  "about": "Single instruction, multiple data vector processing",
+  "answer": "SIMD hash function (SHA-3 candidate)"
+ },
+ "RIPEMD-160\tripemd": {
+  "title": "ripemd",
+  "verdict": "own",
+  "about": "RIPEMD family of cryptographic hash functions",
+  "answer": "RIPEMD-160 hash function"
+ }
+}

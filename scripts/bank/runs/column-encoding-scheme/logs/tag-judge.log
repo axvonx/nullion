@@ -1,0 +1,6 @@
+--- sonnet call, 1s, exit 0, prompt 1575 chars, stdout 81 chars
+{"1": {"verdict": "own", "about": "Run-length encoding data compression scheme"}}
+stderr: usage: 1964 in, 35 out
+--- sonnet call, 2s, exit 0, prompt 2321 chars, stdout 149 chars
+{"1": {"answer": "run-length encoding (RLE) compression scheme", "about": "Run-length encoding, a simple data compression method", "verdict": "own"}}
+stderr: usage: 2240 in, 59 out

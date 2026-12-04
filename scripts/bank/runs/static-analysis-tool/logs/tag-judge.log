@@ -1,0 +1,33 @@
+--- sonnet call, 3s, exit 0, prompt 3549 chars, stdout 1043 chars
+{"1": {"verdict": "own", "about": "Klocwork static source code analysis tool"},
+"2": {"verdict": "own", "about": "Perl::Critic Perl static analysis and coding standards"},
+"3": {"verdict": "own", "about": "Fortify application security products from Micro Focus"},
+"4": {"verdict": "own", "about": "PVS-Studio static analyzer for C, C++, C#, Java"},
+"5": {"verdict": "namesake", "about": "Thread-safe code in concurrent programming"},
+"6": {"verdict": "own", "about": "Checker Framework pluggable type checking for Java"},
+"7": {"verdict": "own", "about": "Frama-C C source code analysis suite"},
+"8": {"verdict": "own", "about": "LiquidHaskell static verifier for Haskell"},
+"9": {"verdict": "own", "about": "NDepend .NET static analysis tool"},
+"10": {"verdict": "own", "about": "Parasoft Jtest Java static analysis tool"},
+"11": {"verdict": "own", "about": "PREfast C/C++ static analysis tool"},
+"12": {"verdict": "own", "about": "CBMC bounded model checker for C/C++"},
+"13": {"verdict": "own", "about": "CppDepend C++ code analysis tool"}}
+stderr: usage: 2788 in, 455 out
+--- sonnet call, 2s, exit 0, prompt 2003 chars, stdout 95 chars
+{"1": {"verdict": "parent", "about": "code safe for concurrent execution by multiple threads"}}
+stderr: usage: 2128 in, 195 out
+--- sonnet call, 5s, exit 0, prompt 4295 chars, stdout 1613 chars
+: "own"},
+"2": {"answer": "Perl::Critic Perl static analyzer", "about": "Perl::Critic Perl static analysis framework", "verdict": "own"},
+"3": {"answer": "Fortify static application security testing", "about": "Micro Focus Fortify application security products", "verdict": "own"},
+"4": {"answer": "PVS-Studio static analyzer", "about": "PVS-Studio static analyzer for C, C++, C#, Java", "verdict": "own"},
+"5": {"answer": "ThreadSafe Java static analysis tool", "about": "thread-safe code concept", "verdict": "namesake"},
+"6": {"answer": "Checker Framework Java pluggable type checkers", "about": "Checker Framework Java type-checking library", "verdict": "own"},
+"7": {"answer": "Frama-C C analysis platform", "about": "Frama-C C source code analysis suite", "verdict": "own"},
+"8": {"answer": "Liquid Haskell refinement type verifier", "about": "LiquidHaskell static verifier", "verdict": "own"},
+"9": {"answer": "NDepend .NET static analysis tool", "about": "NDepend .NET static analysis tool", "verdict": "own"},
+"10": {"answer": "Parasoft Jtest Java analysis tool", "about": "Parasoft Jtest Java static analysis tool", "verdict": "own"},
+"11": {"answer": "PREfast C/C++ static analysis tool", "about": "PREfast C/C++ defect-detection tool", "verdict": "own"},
+"12": {"answer": "CBMC bounded model checker", "about": "CBMC bounded model checker for C/C++", "verdict": "own"},
+"13": {"answer": "CppDepend C++ static analysis tool", "about": "CppDepend C++ code analysis tool", "verdict": "own"}}
+stderr: usage: 3064 in, 688 out

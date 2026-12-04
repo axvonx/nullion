@@ -1,0 +1,92 @@
+{
+ "yacc\tyacc": {
+  "title": "yacc",
+  "verdict": "own",
+  "about": "yacc parser generator for Unix",
+  "answer": "yacc parser generator"
+ },
+ "Lark\tlark-parser": {
+  "title": "lark-parser",
+  "verdict": "own",
+  "about": "Lark parser project",
+  "answer": "Lark Python parsing toolkit"
+ },
+ "Nearley\tnearley": {
+  "title": "nearley",
+  "verdict": "own",
+  "about": "nearley.js Earley parser toolkit",
+  "answer": "Nearley JavaScript parser toolkit"
+ },
+ "GOLD Parser\tgold-parser": {
+  "title": "gold-parser",
+  "verdict": "own",
+  "about": "GOLD multi-language parsing system",
+  "answer": "GOLD Parser Builder parsing system"
+ },
+ "Xtext\txtext": {
+  "title": "xtext",
+  "verdict": "own",
+  "about": "Eclipse Xtext language development framework",
+  "answer": "Xtext language framework with parser generation"
+ },
+ "Jison\tjison": {
+  "title": "jison",
+  "verdict": "own",
+  "about": "Jison JavaScript parser generator",
+  "answer": "Jison JavaScript parser generator"
+ },
+ "ocamlyacc\tocamlyacc": {
+  "title": "ocamlyacc",
+  "verdict": "own",
+  "about": "ocamlyacc OCaml parser generator",
+  "answer": "ocamlyacc OCaml parser generator"
+ },
+ "FsYacc\tfsyacc": {
+  "title": "fsyacc",
+  "verdict": "own",
+  "about": "FsYacc F# yacc version",
+  "answer": "FsYacc F# parser generator"
+ },
+ "Grako\tgrako": {
+  "title": "grako",
+  "verdict": "own",
+  "about": "Grako Python parser generator",
+  "answer": "Grako Python PEG parser generator"
+ },
+ "TatSu\ttatsu": {
+  "title": "tatsu",
+  "verdict": "own",
+  "about": "TatSu, successor of Grako, parser generator",
+  "answer": "TatSu Python parser generator"
+ },
+ "Grammar-Kit\tgrammar-kit": {
+  "title": "grammar-kit",
+  "verdict": "own",
+  "about": "JetBrains IntelliJ plugin for BNF grammars",
+  "answer": "Grammar-Kit parser generator plugin"
+ },
+ "BNFC\tbnfc": {
+  "title": "bnfc",
+  "verdict": "own",
+  "about": "BNF Converter compiler construction tool",
+  "answer": "BNFC BNF Converter"
+ },
+ "Coco/R\tcocor": {
+  "title": "cocor",
+  "verdict": "own",
+  "about": "Coco/R compiler generator",
+  "answer": "Coco/R compiler generator"
+ },
+ "SableCC\tsablecc": {
+  "title": "sablecc",
+  "verdict": "own",
+  "about": "SableCC parser generator",
+  "answer": "SableCC parser generator"
+ },
+ "yecc\tyecc": {
+  "title": "yecc",
+  "verdict": "own",
+  "about": "Erlang yacc-like parser generator",
+  "answer": "yecc Erlang parser generator"
+ }
+}

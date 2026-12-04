@@ -1,0 +1,13 @@
+--- sonnet call, 2s, exit 0, prompt 2220 chars, stdout 418 chars
+{"1": {"verdict": "parent", "about": "setuid permission flag; CAP_SETUID splits its power"}, "2": {"verdict": "namesake", "about": "system administration work in general"}, "3": {"verdict": "namesake", "about": "programming system administration tasks"}, "4": {"verdict": "parent", "about": "mknod system call/command creating device nodes"}, "5": {"verdict": "parent", "about": "syslog logging standard and daemons"}}
+stderr: usage: 2257 in, 163 out
+--- sonnet call, 2s, exit 0, prompt 2665 chars, stdout 414 chars
+{"1": {"verdict": "parent", "about": "Unix setuid file permission flag"}, "2": {"verdict": "parent", "about": "System administration of servers and computers"}, "3": {"verdict": "parent", "about": "Programming system-administration tasks"}, "4": {"verdict": "parent", "about": "mknod Unix command/syscall creating device nodes"}, "5": {"verdict": "parent", "about": "Syslog standard for logging program messages"}}
+stderr: usage: 2417 in, 162 out
+--- sonnet call, 3s, exit 0, prompt 2966 chars, stdout 754 chars
+{"1": {"answer": "CAP_SETUID, capability to change user IDs", "about": "setuid file permission bit running as file owner", "verdict": "parent"},
+"2": {"answer": "CAP_SYS_ADMIN, broad Linux administration capability", "about": "system administration work and sysadmins", "verdict": "namesake"},
+"3": {"answer": "CAP_SYS_ADMIN, broad Linux administration capability", "about": "programmatic system administration tasks", "verdict": "namesake"},
+"4": {"answer": "CAP_MKNOD, capability to create device nodes", "about": "mknod system call and command creating special files", "verdict": "parent"},
+"5": {"answer": "CAP_SYSLOG, capability for privileged kernel syslog operations", "about": "syslog standard for logging program messages", "verdict": "parent"}}
+stderr: usage: 2533 in, 296 out

@@ -1,0 +1,44 @@
+{
+ "802.1\t802.1": {
+  "title": "802.1",
+  "verdict": "parent",
+  "about": "IEEE 802.1X port-based network access control",
+  "answer": "IEEE 802.1 (bridging and network management standards)"
+ },
+ "802.1AX\tbonding": {
+  "title": "bonding",
+  "verdict": "own",
+  "about": "Linux NIC bonding, i.e. link aggregation",
+  "answer": "IEEE 802.1AX link aggregation standard"
+ },
+ "802.1AX\tlacp": {
+  "title": "lacp",
+  "verdict": "parent",
+  "about": "Link Aggregation Control Protocol, bundling network ports",
+  "answer": "IEEE 802.1AX link aggregation standard"
+ },
+ "802.1AX\tlink-aggregation": {
+  "title": "link-aggregation",
+  "verdict": "own",
+  "about": "Link aggregation, bundling multiple network ports",
+  "answer": "IEEE 802.1AX link aggregation standard"
+ },
+ "802.16\twimax": {
+  "title": "wimax",
+  "verdict": "own",
+  "about": "WiMAX wireless broadband technology",
+  "answer": "IEEE 802.16 wireless broadband standard (WiMAX)"
+ },
+ "802.15.4\tzigbee": {
+  "title": "zigbee",
+  "verdict": "parent",
+  "about": "ZigBee wireless protocol built on 802.15.4",
+  "answer": "IEEE 802.15.4 low-rate wireless standard"
+ },
+ "802.11p\t802.11p": {
+  "title": "802.11p",
+  "verdict": "own",
+  "about": "IEEE 802.11p vehicular communication amendment (WAVE)",
+  "answer": "IEEE 802.11p vehicular wireless amendment"
+ }
+}

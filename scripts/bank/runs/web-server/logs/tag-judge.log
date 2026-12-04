@@ -1,0 +1,41 @@
+--- sonnet call, 5s, exit 0, prompt 5783 chars, stdout 1814 chars
+verse proxy and load balancer"},
+"5": {"verdict": "namesake", "about": "Zeus Ruby environment preloader"},
+"6": {"verdict": "own", "about": "Lighttpd lightweight event-driven web server"},
+"7": {"verdict": "own", "about": "Lighttpd web server, nickname Lighty"},
+"8": {"verdict": "own", "about": "uWSGI application container server"},
+"9": {"verdict": "own", "about": "WEBrick Ruby HTTP server stack"},
+"10": {"verdict": "own", "about": "Hypercorn ASGI web server"},
+"11": {"verdict": "own", "about": "OpenLiteSpeed web server"},
+"12": {"verdict": "own", "about": "NGINX Unit dynamic application server"},
+"13": {"verdict": "own", "about": "IBM HTTP Server, Apache-based web server"},
+"14": {"verdict": "own", "about": "NanoHTTPD lightweight embeddable Java HTTP server"},
+"15": {"verdict": "own", "about": "Daphne ASGI server for Django Channels"},
+"16": {"verdict": "namesake", "about": "Java module system project Jigsaw"},
+"17": {"verdict": "own", "about": "Windows kernel-mode HTTP protocol stack"},
+"18": {"verdict": "own", "about": "Cherokee web server"},
+"19": {"verdict": "namesake", "about": "generic web, discouraged tag"},
+"20": {"verdict": "namesake", "about": "websites in general"},
+"21": {"verdict": "own", "about": "Oracle HTTP Server web server component"},
+"22": {"verdict": "own", "about": "Hiawatha security-focused open source web server"},
+"23": {"verdict": "own", "about": "thttpd small, simple HTTP server"},
+"24": {"verdict": "own", "about": "Starman Perl PSGI web server"}}
+stderr: usage: 3720 in, 803 out
+--- sonnet call, 2s, exit 0, prompt 2452 chars, stdout 346 chars
+{"1": {"verdict": "namesake", "about": "Ruby environment preloader for faster dev tasks"}, "2": {"verdict": "parent", "about": "Java SE module system, Project Jigsaw"}, "3": {"verdict": "namesake", "about": "Generic web tag; discouraged, no specific meaning"}, "4": {"verdict": "parent", "about": "Websites: collections of web pages in general"}}
+stderr: usage: 2304 in, 147 out
+--- sonnet call, 7s, exit 0, prompt 6529 chars, stdout 2851 chars
+lication server", "about": "NGINX Unit dynamic application server", "verdict": "own"},
+"13": {"answer": "IBM HTTP Server, Apache-based", "about": "IBM HTTP Server, Apache-based web server", "verdict": "own"},
+"14": {"answer": "NanoHTTPD embeddable Java HTTP server", "about": "NanoHTTPD lightweight embeddable HTTP server", "verdict": "own"},
+"15": {"answer": "Daphne ASGI server for Django", "about": "Daphne ASGI HTTP/WebSocket server", "verdict": "own"},
+"16": {"answer": "Jigsaw, W3C's Java web server", "about": "Project Jigsaw, Java module system", "verdict": "namesake"},
+"17": {"answer": "HTTP.sys Windows kernel-mode HTTP driver", "about": "HTTP.sys Windows HTTP protocol stack", "verdict": "own"},
+"18": {"answer": "Cherokee web server", "about": "Cherokee web server", "verdict": "own"},
+"19": {"answer": "O'Reilly WebSite web server for Windows", "about": "Generic web tag, discouraged", "verdict": "namesake"},
+"20": {"answer": "O'Reilly WebSite web server for Windows", "about": "Websites in general, collections of web pages", "verdict": "namesake"},
+"21": {"answer": "Oracle HTTP Server", "about": "Oracle HTTP Server web server component", "verdict": "own"},
+"22": {"answer": "Hiawatha web server", "about": "Hiawatha secure open source web server", "verdict": "own"},
+"23": {"answer": "thttpd tiny HTTP server", "about": "thttpd small, fast HTTP server", "verdict": "own"},
+"24": {"answer": "Starman Perl PSGI web server", "about": "Starman Perl PSGI web server", "verdict": "own"}}
+stderr: usage: 3996 in, 1264 out

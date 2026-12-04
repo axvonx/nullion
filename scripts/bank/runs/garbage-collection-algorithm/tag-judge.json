@@ -1,0 +1,14 @@
+{
+ "Boehm GC\tboehm-gc": {
+  "title": "boehm-gc",
+  "verdict": "own",
+  "about": "Boehm-Demers-Weiser garbage collector for C/C++",
+  "answer": "Boehm GC, conservative garbage collector library"
+ },
+ "Shenandoah\tshenandoah": {
+  "title": "shenandoah",
+  "verdict": "own",
+  "about": "Shenandoah low pause-time Java garbage collector",
+  "answer": "Shenandoah, low-pause Java garbage collector"
+ }
+}

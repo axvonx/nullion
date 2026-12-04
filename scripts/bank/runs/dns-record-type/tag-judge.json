@@ -1,0 +1,92 @@
+{
+ "EUI48\tmac-address": {
+  "title": "mac-address",
+  "verdict": "parent",
+  "about": "MAC addresses, network interface hardware identifiers",
+  "answer": "EUI48 DNS record (48-bit MAC address)"
+ },
+ "CDS\tcds": {
+  "title": "cds",
+  "verdict": "namesake",
+  "about": "ABAP Core Data Services semantic data models",
+  "answer": "CDS DNS record (child delegation signer)"
+ },
+ "URI\turi": {
+  "title": "uri",
+  "verdict": "own",
+  "about": "Uniform Resource Identifiers, strings identifying resources",
+  "answer": "URI DNS record (uniform resource identifier)"
+ },
+ "APL\tapl": {
+  "title": "apl",
+  "verdict": "namesake",
+  "about": "APL array-oriented programming language",
+  "answer": "APL DNS record (address prefix list)"
+ },
+ "RT\trequest-tracker": {
+  "title": "request-tracker",
+  "verdict": "namesake",
+  "about": "Request Tracker ticketing application",
+  "answer": "RT DNS record (route through)"
+ },
+ "RT\trt": {
+  "title": "rt",
+  "verdict": "namesake",
+  "about": "Request Tracker bug tracking system",
+  "answer": "RT DNS record (route through)"
+ },
+ "LP\tlp": {
+  "title": "lp",
+  "verdict": "namesake",
+  "about": "Unix line printer commands, printing",
+  "answer": "LP DNS record (locator pointer)"
+ },
+ "CAA\tcaa": {
+  "title": "caa",
+  "verdict": "namesake",
+  "about": "CATIA Component Application Architecture plugin API",
+  "answer": "CAA DNS record (certification authority authorization)"
+ },
+ "CAA\tcaa-record": {
+  "title": "caa-record",
+  "verdict": "own",
+  "about": "DNS Certification Authority Authorization records",
+  "answer": "CAA DNS record (certification authority authorization)"
+ },
+ "MD\tmd": {
+  "title": "md",
+  "verdict": "namesake",
+  "about": "Linux md software RAID driver",
+  "answer": "MD DNS record (mail destination, obsolete)"
+ },
+ "NXT\tnxt": {
+  "title": "nxt",
+  "verdict": "namesake",
+  "about": "LEGO Mindstorms NXT programming",
+  "answer": "NXT DNS record (next domain, obsolete)"
+ },
+ "UID\tuid": {
+  "title": "uid",
+  "verdict": "namesake",
+  "about": "unique identifiers, user IDs",
+  "answer": "UID DNS record (obsolete)"
+ },
+ "CERT\tcert": {
+  "title": "cert",
+  "verdict": "namesake",
+  "about": "SEI CERT secure coding standards",
+  "answer": "CERT DNS record (certificate storage)"
+ },
+ "DLV\tdlv": {
+  "title": "dlv",
+  "verdict": "namesake",
+  "about": "Delve Go debugger (dlv)",
+  "answer": "DLV DNS record (DNSSEC lookaside validation)"
+ },
+ "EID\teid": {
+  "title": "eid",
+  "verdict": "namesake",
+  "about": "Electronic identity cards (eID)",
+  "answer": "EID DNS record (endpoint identifier, obsolete)"
+ }
+}

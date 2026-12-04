@@ -1,0 +1,14 @@
+{
+ "seqlock\tseqlock": {
+  "title": "seqlock",
+  "verdict": "own",
+  "about": "seqlock sequence lock synchronization primitive",
+  "answer": "seqlock, Linux reader-writer sequence counter lock"
+ },
+ "record lock\trecord-locking": {
+  "title": "record-locking",
+  "verdict": "own",
+  "about": "file record locking (fcntl, lockf byte-range locks)",
+  "answer": "record lock, POSIX byte-range file lock"
+ }
+}

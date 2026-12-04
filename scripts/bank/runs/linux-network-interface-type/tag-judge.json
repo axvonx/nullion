@@ -1,0 +1,32 @@
+{
+ "CAN\tcan-bus": {
+  "title": "can-bus",
+  "verdict": "own",
+  "about": "Controller Area Network vehicle bus technology",
+  "answer": "CAN bus network interface (SocketCAN)"
+ },
+ "CAN\tcanbus": {
+  "title": "canbus",
+  "verdict": "own",
+  "about": "Controller Area Network vehicle bus technology",
+  "answer": "CAN bus network interface (SocketCAN)"
+ },
+ "IPoIB\tinfiniband": {
+  "title": "infiniband",
+  "verdict": "parent",
+  "about": "InfiniBand high-speed fabric interconnect technology",
+  "answer": "IPoIB, IP over InfiniBand interface"
+ },
+ "macvlan\tmacvlan": {
+  "title": "macvlan",
+  "verdict": "own",
+  "about": "Linux macvlan virtual network interface driver",
+  "answer": "macvlan virtual interface type"
+ },
+ "6lowpan\t6lowpan": {
+  "title": "6lowpan",
+  "verdict": "own",
+  "about": "6LoWPAN IPv6 over low-power wireless networks",
+  "answer": "6LoWPAN interface, IPv6 over low-power networks"
+ }
+}

@@ -1,0 +1,530 @@
+{
+ "Teradata\tteradata": {
+  "title": "teradata",
+  "verdict": "own",
+  "about": "Teradata RDBMS",
+  "answer": "Teradata relational database"
+ },
+ "ArangoDB\tarangodb": {
+  "title": "arangodb",
+  "verdict": "own",
+  "about": "ArangoDB multi-model NoSQL database",
+  "answer": "ArangoDB multi-model database"
+ },
+ "OrientDB\torientdb": {
+  "title": "orientdb",
+  "verdict": "own",
+  "about": "OrientDB multi-model NoSQL database",
+  "answer": "OrientDB multi-model database"
+ },
+ "Couchbase\tcouchbase": {
+  "title": "couchbase",
+  "verdict": "own",
+  "about": "Couchbase Server and Capella",
+  "answer": "Couchbase Server database"
+ },
+ "Greenplum\tgreenplum": {
+  "title": "greenplum",
+  "verdict": "own",
+  "about": "Greenplum Database",
+  "answer": "Greenplum MPP database"
+ },
+ "MonetDB\tmonetdb": {
+  "title": "monetdb",
+  "verdict": "own",
+  "about": "MonetDB column-oriented database",
+  "answer": "MonetDB column-store database"
+ },
+ "Sybase\tsap-ase": {
+  "title": "sap-ase",
+  "verdict": "own",
+  "about": "SAP ASE, formerly Sybase ASE",
+  "answer": "Sybase ASE database"
+ },
+ "Sybase\tsybase": {
+  "title": "sybase",
+  "verdict": "parent",
+  "about": "Sybase data management products in general",
+  "answer": "Sybase ASE database"
+ },
+ "Vertica\tvertica": {
+  "title": "vertica",
+  "verdict": "own",
+  "about": "Vertica column-store analytics database",
+  "answer": "Vertica analytics database"
+ },
+ "Riak\triak": {
+  "title": "riak",
+  "verdict": "own",
+  "about": "Riak key/value data store",
+  "answer": "Riak key-value store"
+ },
+ "Informix\tinformix": {
+  "title": "informix",
+  "verdict": "own",
+  "about": "IBM Informix DBMS",
+  "answer": "Informix database"
+ },
+ "Apache Derby\tderby": {
+  "title": "derby",
+  "verdict": "own",
+  "about": "Apache Derby relational database",
+  "answer": "Apache Derby Java database"
+ },
+ "CrateDB\tcratedb": {
+  "title": "cratedb",
+  "verdict": "own",
+  "about": "CrateDB database",
+  "answer": "CrateDB SQL database"
+ },
+ "Apache IoTDB\tapache-iotdb": {
+  "title": "apache-iotdb",
+  "verdict": "own",
+  "about": "Apache IoTDB IoT database",
+  "answer": "Apache IoTDB time-series database"
+ },
+ "Azure Data Explorer\tazure-data-explorer": {
+  "title": "azure-data-explorer",
+  "verdict": "own",
+  "about": "Azure Data Explorer analytics service",
+  "answer": "Azure Data Explorer (Kusto)"
+ },
+ "Azure Data Explorer\tkusto": {
+  "title": "kusto",
+  "verdict": "own",
+  "about": "Kusto, i.e. Azure Data Explorer",
+  "answer": "Azure Data Explorer (Kusto)"
+ },
+ "Apache Kylin\tkylin": {
+  "title": "kylin",
+  "verdict": "own",
+  "about": "Apache Kylin analytical engine",
+  "answer": "Apache Kylin OLAP engine"
+ },
+ "IBM Netezza\tnetezza": {
+  "title": "netezza",
+  "verdict": "own",
+  "about": "Netezza data warehouse appliances",
+  "answer": "IBM Netezza data warehouse"
+ },
+ "Apache Phoenix\tapache-phoenix": {
+  "title": "apache-phoenix",
+  "verdict": "own",
+  "about": "Apache Phoenix",
+  "answer": "Apache Phoenix SQL layer on HBase"
+ },
+ "SingleStore\tsinglestore": {
+  "title": "singlestore",
+  "verdict": "own",
+  "about": "SingleStore distributed SQL database",
+  "answer": "SingleStore (formerly MemSQL) database"
+ },
+ "YugabyteDB\tyugabytedb": {
+  "title": "yugabytedb",
+  "verdict": "own",
+  "about": "YugabyteDB",
+  "answer": "YugabyteDB distributed SQL database"
+ },
+ "Apache Ignite\tignite": {
+  "title": "ignite",
+  "verdict": "own",
+  "about": "Apache Ignite distributed platform",
+  "answer": "Apache Ignite in-memory database"
+ },
+ "Google Cloud Datastore\tdatastore": {
+  "title": "datastore",
+  "verdict": "parent",
+  "about": "generic data store systems",
+  "answer": "Google Cloud Datastore NoSQL database"
+ },
+ "Google Cloud Datastore\tgoogle-cloud-datastore": {
+  "title": "google-cloud-datastore",
+  "verdict": "own",
+  "about": "Google Cloud Datastore",
+  "answer": "Google Cloud Datastore NoSQL database"
+ },
+ "ScyllaDB\tscylla": {
+  "title": "scylla",
+  "verdict": "own",
+  "about": "Scylla NoSQL data store",
+  "answer": "ScyllaDB Cassandra-compatible database"
+ },
+ "Ingres\tingres": {
+  "title": "ingres",
+  "verdict": "own",
+  "about": "Ingres / Actian X RDBMS",
+  "answer": "Ingres relational database"
+ },
+ "Datomic\tdatomic": {
+  "title": "datomic",
+  "verdict": "own",
+  "about": "Datomic time-based fact database",
+  "answer": "Datomic database"
+ },
+ "LMDB\tlmdb": {
+  "title": "lmdb",
+  "verdict": "own",
+  "about": "Lightning Memory-Mapped Database",
+  "answer": "LMDB memory-mapped database"
+ },
+ "VoltDB\tvoltdb": {
+  "title": "voltdb",
+  "verdict": "own",
+  "about": "VoltDB in-memory RDBMS",
+  "answer": "VoltDB in-memory database"
+ },
+ "Exasol\texasol": {
+  "title": "exasol",
+  "verdict": "own",
+  "about": "Exasol analytics database",
+  "answer": "Exasol in-memory analytics database"
+ },
+ "Exasol\texasolution": {
+  "title": "exasolution",
+  "verdict": "own",
+  "about": "EXASolution, older name of Exasol",
+  "answer": "Exasol in-memory analytics database"
+ },
+ "FoundationDB\tfoundationdb": {
+  "title": "foundationdb",
+  "verdict": "own",
+  "about": "FoundationDB database",
+  "answer": "FoundationDB database"
+ },
+ "HSQLDB\thsqldb": {
+  "title": "hsqldb",
+  "verdict": "own",
+  "about": "HSQLDB (HyperSQL) database",
+  "answer": "HSQLDB Java database"
+ },
+ "NuoDB\tnuodb": {
+  "title": "nuodb",
+  "verdict": "own",
+  "about": "NuoDB distributed SQL server",
+  "answer": "NuoDB distributed SQL database"
+ },
+ "SQL Anywhere\tsqlanywhere": {
+  "title": "sqlanywhere",
+  "verdict": "own",
+  "about": "SAP SQL Anywhere RDBMS",
+  "answer": "SAP SQL Anywhere database"
+ },
+ "TimesTen\ttimesten": {
+  "title": "timesten",
+  "verdict": "own",
+  "about": "TimesTen in-memory database",
+  "answer": "Oracle TimesTen in-memory database"
+ },
+ "Postgres-XL\tpostgres-xl": {
+  "title": "postgres-xl",
+  "verdict": "own",
+  "about": "Postgres-XL PostgreSQL fork",
+  "answer": "Postgres-XL distributed PostgreSQL fork"
+ },
+ "Aerospike\taerospike": {
+  "title": "aerospike",
+  "verdict": "own",
+  "about": "Aerospike key-value database",
+  "answer": "Aerospike NoSQL database"
+ },
+ "Amazon Neptune\tamazon-neptune": {
+  "title": "amazon-neptune",
+  "verdict": "own",
+  "about": "Amazon Neptune graph database service",
+  "answer": "Amazon Neptune graph database"
+ },
+ "Berkeley DB\tberkeley-db": {
+  "title": "berkeley-db",
+  "verdict": "own",
+  "about": "Oracle Berkeley DB library",
+  "answer": "Berkeley DB embedded database"
+ },
+ "Berkeley DB\tberkeleydb": {
+  "title": "berkeleydb",
+  "verdict": "own",
+  "about": "Berkeley DB embedded database library",
+  "answer": "Berkeley DB embedded database"
+ },
+ "Db4o\tdb4o": {
+  "title": "db4o",
+  "verdict": "own",
+  "about": "db4o embeddable object database",
+  "answer": "db4o object database"
+ },
+ "Hypertable\thypertable": {
+  "title": "hypertable",
+  "verdict": "own",
+  "about": "Hypertable database",
+  "answer": "Hypertable BigTable-inspired database"
+ },
+ "RavenDB\travendb": {
+  "title": "ravendb",
+  "verdict": "own",
+  "about": "RavenDB document database",
+  "answer": "RavenDB document database"
+ },
+ "Realm\trealm-database": {
+  "title": "realm-database",
+  "verdict": "own",
+  "about": "Realm database engine",
+  "answer": "Realm mobile database"
+ },
+ "SQL Server Compact\tsql-server-ce": {
+  "title": "sql-server-ce",
+  "verdict": "own",
+  "about": "SQL Server Compact Edition",
+  "answer": "SQL Server Compact embedded database"
+ },
+ "Tarantool\ttarantool": {
+  "title": "tarantool",
+  "verdict": "own",
+  "about": "Tarantool Lua server with database",
+  "answer": "Tarantool in-memory database"
+ },
+ "MarkLogic Server\tmarklogic": {
+  "title": "marklogic",
+  "verdict": "own",
+  "about": "MarkLogic Server database",
+  "answer": "MarkLogic Server multi-model database"
+ },
+ "Milvus\tmilvus": {
+  "title": "milvus",
+  "verdict": "own",
+  "about": "Milvus vector database",
+  "answer": "Milvus vector database"
+ },
+ "Advantage Database Server\tadvantage-database-server": {
+  "title": "advantage-database-server",
+  "verdict": "own",
+  "about": "Sybase Advantage embedded database",
+  "answer": "Advantage Database Server"
+ },
+ "MySQL Cluster\tmysql-cluster": {
+  "title": "mysql-cluster",
+  "verdict": "own",
+  "about": "MySQL NDB Cluster database",
+  "answer": "MySQL Cluster (NDB Cluster) database"
+ },
+ "Amazon SimpleDB\tamazon-simpledb": {
+  "title": "amazon-simpledb",
+  "verdict": "own",
+  "about": "Amazon SimpleDB schema-less database",
+  "answer": "Amazon SimpleDB database service"
+ },
+ "Google Fusion Tables\tgoogle-fusion-tables": {
+  "title": "google-fusion-tables",
+  "verdict": "own",
+  "about": "Google Fusion Tables",
+  "answer": "Google Fusion Tables data service"
+ },
+ "InterBase\tinterbase": {
+  "title": "interbase",
+  "verdict": "own",
+  "about": "InterBase SQL database",
+  "answer": "InterBase SQL database"
+ },
+ "NexusDB\tnexusdb": {
+  "title": "nexusdb",
+  "verdict": "own",
+  "about": "NexusDB SQL database engine",
+  "answer": "NexusDB SQL database engine"
+ },
+ "OpenLink Virtuoso\tvirtuoso": {
+  "title": "virtuoso",
+  "verdict": "own",
+  "about": "Virtuoso multi-model database system",
+  "answer": "OpenLink Virtuoso multi-model database"
+ },
+ "SQLBase\tsqlbase": {
+  "title": "sqlbase",
+  "verdict": "own",
+  "about": "SQLBase DBMS by Gupta",
+  "answer": "SQLBase SQL database"
+ },
+ "UniData\tunidata": {
+  "title": "unidata",
+  "verdict": "own",
+  "about": "UniData extended relational database",
+  "answer": "UniData multivalue database"
+ },
+ "LibreOffice Base\tlibreoffice-base": {
+  "title": "libreoffice-base",
+  "verdict": "own",
+  "about": "LibreOffice Base database application",
+  "answer": "LibreOffice Base database application"
+ },
+ "SAP IQ\tsap-iq": {
+  "title": "sap-iq",
+  "verdict": "own",
+  "about": "SAP IQ column-based RDBMS",
+  "answer": "SAP IQ (Sybase IQ) column database"
+ },
+ "Infobright\tinfobright": {
+  "title": "infobright",
+  "verdict": "own",
+  "about": "Infobright column-oriented MySQL-based database",
+  "answer": "Infobright column-oriented database"
+ },
+ "InterSystems Caché\tintersystems-cache": {
+  "title": "intersystems-cache",
+  "verdict": "own",
+  "about": "InterSystems Caché DBMS",
+  "answer": "InterSystems Caché multi-model database"
+ },
+ "Btrieve\tbtrieve": {
+  "title": "btrieve",
+  "verdict": "own",
+  "about": "Btrieve transactional database",
+  "answer": "Btrieve transactional database"
+ },
+ "InfiniDB\tinfinidb": {
+  "title": "infinidb",
+  "verdict": "own",
+  "about": "InfiniDB columnar MySQL engine",
+  "answer": "InfiniDB column-oriented database"
+ },
+ "ObjectDB\tobjectdb": {
+  "title": "objectdb",
+  "verdict": "own",
+  "about": "ObjectDB Java object database",
+  "answer": "ObjectDB Java object database"
+ },
+ "Voldemort\tvoldemort": {
+  "title": "voldemort",
+  "verdict": "own",
+  "about": "Voldemort key-value store by LinkedIn",
+  "answer": "Voldemort distributed key-value store"
+ },
+ "Zope Object Database\tzodb": {
+  "title": "zodb",
+  "verdict": "own",
+  "about": "ZODB Python object database",
+  "answer": "ZODB Python object database"
+ },
+ "Essbase\tessbase": {
+  "title": "essbase",
+  "verdict": "own",
+  "about": "Oracle Essbase OLAP database",
+  "answer": "Oracle Essbase multidimensional database"
+ },
+ "BaseX\tbasex": {
+  "title": "basex",
+  "verdict": "own",
+  "about": "BaseX XML database and XQuery processor",
+  "answer": "BaseX XML database"
+ },
+ "Extensible Storage Engine\textensible-storage-engine": {
+  "title": "extensible-storage-engine",
+  "verdict": "own",
+  "about": "Extensible Storage Engine embedded database",
+  "answer": "Extensible Storage Engine (ESENT) database"
+ },
+ "CockroachDB\tcockroachdb": {
+  "title": "cockroachdb",
+  "verdict": "own",
+  "about": "CockroachDB distributed SQL datastore",
+  "answer": "CockroachDB distributed SQL database"
+ },
+ "Polyhedra\tpolyhedra": {
+  "title": "polyhedra",
+  "verdict": "own",
+  "about": "Polyhedra database",
+  "answer": "Polyhedra in-memory relational database"
+ },
+ "EDB Postgres Advanced Server\tenterprisedb": {
+  "title": "enterprisedb",
+  "verdict": "parent",
+  "about": "EnterpriseDB, vendor of EDB Postgres",
+  "answer": "EDB Postgres Advanced Server"
+ },
+ "Visual FoxPro\tvisual-foxpro": {
+  "title": "visual-foxpro",
+  "verdict": "own",
+  "about": "Visual FoxPro, Windows versions",
+  "answer": "Visual FoxPro database system"
+ },
+ "StarRocks\tstarrocks": {
+  "title": "starrocks",
+  "verdict": "own",
+  "about": "StarRocks analytical database",
+  "answer": "StarRocks analytical database"
+ },
+ "CUBRID\tcubrid": {
+  "title": "cubrid",
+  "verdict": "own",
+  "about": "CUBRID relational database",
+  "answer": "CUBRID relational database"
+ },
+ "MaxDB\tmaxdb": {
+  "title": "maxdb",
+  "verdict": "own",
+  "about": "SAP MaxDB RDBMS",
+  "answer": "SAP MaxDB relational database"
+ },
+ "Vectorwise\tvectorwise": {
+  "title": "vectorwise",
+  "verdict": "own",
+  "about": "Vectorwise/Actian Vector columnar database",
+  "answer": "Vectorwise (Actian Vector) database"
+ },
+ "DataFlex\tdataflex": {
+  "title": "dataflex",
+  "verdict": "own",
+  "about": "DataFlex database RAD tool",
+  "answer": "DataFlex database tool"
+ },
+ "Access Database Engine\taccess-database-engine": {
+  "title": "access-database-engine",
+  "verdict": "own",
+  "about": "Microsoft Access Database Engine",
+  "answer": "Microsoft Access Database Engine"
+ },
+ "Oracle Rdb\toracle-rdb": {
+  "title": "oracle-rdb",
+  "verdict": "own",
+  "about": "Oracle Rdb for OpenVMS",
+  "answer": "Oracle Rdb database for OpenVMS"
+ },
+ "Clusterpoint\tclusterpoint": {
+  "title": "clusterpoint",
+  "verdict": "own",
+  "about": "Clusterpoint XML document database",
+  "answer": "Clusterpoint document-oriented XML database"
+ },
+ "Bento\tbento": {
+  "title": "bento",
+  "verdict": "own",
+  "about": "Bento database, likely",
+  "answer": "Bento database (Apple/OpenDoc container)"
+ },
+ "Rocket U2\trocket-u2": {
+  "title": "rocket-u2",
+  "verdict": "own",
+  "about": "Rocket U2 database family",
+  "answer": "Rocket U2 multivalue databases"
+ },
+ "Sedna\tsedna": {
+  "title": "sedna",
+  "verdict": "own",
+  "about": "Sedna XML database",
+  "answer": "Sedna XML database"
+ },
+ "SESAM\tsesam": {
+  "title": "sesam",
+  "verdict": "namesake",
+  "about": "Sesam.io integration platform",
+  "answer": "SESAM database"
+ },
+ "Starcounter\tstarcounter": {
+  "title": "starcounter",
+  "verdict": "own",
+  "about": "Starcounter transactional database",
+  "answer": "Starcounter in-memory database"
+ },
+ "Xeround\txeround": {
+  "title": "xeround",
+  "verdict": "own",
+  "about": "Xeround cloud MySQL database service",
+  "answer": "Xeround cloud MySQL database"
+ }
+}

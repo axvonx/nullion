@@ -1,0 +1,46 @@
+--- sonnet call, 9s, exit 0, prompt 11475 chars, stdout 3664 chars
+"30": {"verdict": "own", "about": "binary indexed tree, a.k.a. Fenwick tree"},
+"31": {"verdict": "own", "about": "Fenwick tree, binary indexed tree"},
+"32": {"verdict": "own", "about": "treap randomized binary search tree"},
+"33": {"verdict": "own", "about": "Fibonacci heap priority queue"},
+"34": {"verdict": "own", "about": "binomial heap priority queue"},
+"35": {"verdict": "own", "about": "pairing heap data structure"},
+"36": {"verdict": "namesake", "about": "Python xarray labeled N-D array library"},
+"37": {"verdict": "own", "about": "functional finger tree data structure"},
+"38": {"verdict": "own", "about": "2-3 tree balanced search tree"},
+"39": {"verdict": "own", "about": "2-3-4 tree self-balancing structure"},
+"40": {"verdict": "own", "about": "XOR linked list"},
+"41": {"verdict": "own", "about": "string table, interned string storage"},
+"42": {"verdict": "own", "about": "Java concurrent skip list map/set"},
+"43": {"verdict": "own", "about": "Java CopyOnWriteArrayList"},
+"44": {"verdict": "own", "about": "range tree for range queries"},
+"45": {"verdict": "own", "about": "SimHash similarity-detection hashing"},
+"46": {"verdict": "own", "about": "leftist tree heap structure"},
+"47": {"verdict": "own", "about": "min-max heap double-ended priority queue"},
+"48": {"verdict": "namesake", "about": "HList heterogeneous typed lists"},
+"49": {"verdict": "namesake", "about": "Apple property list files"},
+"50": {"verdict": "own", "about": "Judy array associative array structure"}}
+stderr: usage: 5562 in, 1511 out
+--- sonnet call, 2s, exit 0, prompt 2263 chars, stdout 244 chars
+{"1": {"verdict": "parent", "about": "Python library for N-D labeled arrays"},
+"2": {"verdict": "own", "about": "HList heterogeneous list data structure"},
+"3": {"verdict": "namesake", "about": "Property List files storing serialized objects"}}
+stderr: usage: 2228 in, 99 out
+--- sonnet call, 11s, exit 0, prompt 12221 chars, stdout 4978 chars
+ng decrease-key","verdict":"own"},
+"36":{"answer":"XArray","about":"Python N-D labeled arrays library","verdict":"own"},
+"37":{"answer":"finger tree","about":"functional tree with amortized constant finger access","verdict":"own"},
+"38":{"answer":"2-3 tree","about":"tree with 2-nodes and 3-nodes","verdict":"own"},
+"39":{"answer":"2-3-4 tree","about":"self-balancing tree with 2-, 3-, 4-nodes","verdict":"own"},
+"40":{"answer":"XOR linked list","about":"linked list using XORed pointers","verdict":"own"},
+"41":{"answer":"string table","about":"table of strings, e.g. interned or symbol strings","verdict":"own"},
+"42":{"answer":"concurrent skip list","about":"Java ConcurrentSkipListMap concurrent skip list","verdict":"own"},
+"43":{"answer":"CopyOnWriteArrayList","about":"Java copy-on-write List implementation","verdict":"own"},
+"44":{"answer":"range tree","about":"tree for fast range queries","verdict":"own"},
+"45":{"answer":"SimHash","about":"hash algorithm for detecting similarity","verdict":"own"},
+"46":{"answer":"leftist tree","about":"leftist heap-ordered tree data structure","verdict":"own"},
+"47":{"answer":"min-max heap","about":"double-ended priority queue on binary tree","verdict":"own"},
+"48":{"answer":"HList","about":"heterogeneous list with compile-time types","verdict":"own"},
+"49":{"answer":"plist","about":"Apple Property List serialized-object files","verdict":"namesake"},
+"50":{"answer":"Judy array","about":"sparse associative array data structure","verdict":"own"}}
+stderr: usage: 5838 in, 2026 out

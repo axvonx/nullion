@@ -1,0 +1,9 @@
+--- sonnet call, 2s, exit 0, prompt 1923 chars, stdout 263 chars
+{"1": {"verdict": "namesake", "about": "Turing machines, the abstract computation model"}, "2": {"verdict": "namesake", "about": "PyPy, the Python implementation"}, "3": {"verdict": "namesake", "about": "Oryx open source machine learning infrastructure project"}}
+stderr: usage: 2092 in, 106 out
+--- sonnet call, 2s, exit 0, prompt 2368 chars, stdout 267 chars
+{"1": {"verdict": "namesake", "about": "Turing machine abstract computation model"}, "2": {"verdict": "namesake", "about": "PyPy, alternative Python implementation"}, "3": {"verdict": "namesake", "about": "Oryx open-source real-time machine learning infrastructure"}}
+stderr: usage: 2252 in, 109 out
+--- sonnet call, 3s, exit 0, prompt 2669 chars, stdout 399 chars
+{"1": {"answer": "Turing stream cipher", "about": "Turing machine computation model", "verdict": "namesake"}, "2": {"answer": "Pypy stream cipher (RC4-like, by Fluhrer)", "about": "PyPy, an alternative Python implementation", "verdict": "namesake"}, "3": {"answer": "ORYX stream cipher used in GSM-like cellular data", "about": "Oryx machine learning infrastructure project", "verdict": "namesake"}}
+stderr: usage: 2368 in, 172 out

@@ -1,0 +1,26 @@
+{
+ "CRC32\tcrc32": {
+  "title": "crc32",
+  "verdict": "own",
+  "about": "CRC32 error-detecting checksum algorithm",
+  "answer": "CRC32 cyclic redundancy check hash"
+ },
+ "MurmurHash\tmurmurhash": {
+  "title": "murmurhash",
+  "verdict": "own",
+  "about": "MurmurHash non-cryptographic hash function",
+  "answer": "MurmurHash non-cryptographic hash function"
+ },
+ "RIPEMD\tripemd": {
+  "title": "ripemd",
+  "verdict": "own",
+  "about": "RIPEMD hash function family",
+  "answer": "RIPEMD cryptographic hash function family"
+ },
+ "SimHash\tsimhash": {
+  "title": "simhash",
+  "verdict": "own",
+  "about": "SimHash similarity-detection algorithm",
+  "answer": "SimHash locality-sensitive hashing algorithm"
+ }
+}

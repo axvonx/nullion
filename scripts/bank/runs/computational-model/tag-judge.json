@@ -1,0 +1,26 @@
+{
+ "Sorting network\tsorting-network": {
+  "title": "sorting-network",
+  "verdict": "own",
+  "about": "Sorting networks of comparators for small arrays",
+  "answer": "Sorting network, comparator-based sorting model"
+ },
+ "combinatory logic\tcombinatory-logic": {
+  "title": "combinatory-logic",
+  "verdict": "own",
+  "about": "Combinatory logic, lambda-calculus-equivalent model without abstraction",
+  "answer": "Combinatory logic, variable-free computation model"
+ },
+ "Warren Abstract Machine\twarren-abstract-machine": {
+  "title": "warren-abstract-machine",
+  "verdict": "own",
+  "about": "Warren Abstract Machine for executing Prolog",
+  "answer": "Warren Abstract Machine, Prolog execution model"
+ },
+ "typed lambda calculus\ttyped-lambda-calculus": {
+  "title": "typed-lambda-calculus",
+  "verdict": "own",
+  "about": "Typed lambda calculus and its type systems",
+  "answer": "Typed lambda calculus"
+ }
+}

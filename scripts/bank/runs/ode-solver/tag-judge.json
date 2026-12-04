@@ -1,0 +1,14 @@
+{
+ "Runge-Kutta 4\trunge-kutta": {
+  "title": "runge-kutta",
+  "verdict": "parent",
+  "about": "Runge-Kutta family of ODE numerical methods",
+  "answer": "Runge-Kutta 4th-order ODE integration method"
+ },
+ "DifferentialEquations.jl\tdifferentialequations.jl": {
+  "title": "differentialequations.jl",
+  "verdict": "own",
+  "about": "Julia DifferentialEquations.jl package for solving differential equations",
+  "answer": "DifferentialEquations.jl Julia ODE solver suite"
+ }
+}

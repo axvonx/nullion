@@ -1,0 +1,83 @@
+--- sonnet call, 9s, exit 0, prompt 9372 chars, stdout 3506 chars
+g file ACLs"},
+"30":{"verdict":"own","about":"mknod creating special files"},
+"31":{"verdict":"own","about":"fstrim discarding unused filesystem blocks"},
+"32":{"verdict":"own","about":"addr2line translating addresses to file lines"},
+"33":{"verdict":"own","about":"diff3 comparing three files"},
+"34":{"verdict":"own","about":"fstat file status, untagged description"},
+"35":{"verdict":"namesake","about":"ident, likely identity/ident protocol, untagged"},
+"36":{"verdict":"own","about":"kdump Linux kernel crash dump"},
+"37":{"verdict":"own","about":"chattr changing ext file attributes"},
+"38":{"verdict":"parent","about":"extended attributes of files"},
+"39":{"verdict":"own","about":"fuser identifying processes using files"},
+"40":{"verdict":"own","about":"tput terminal capability utility"},
+"41":{"verdict":"own","about":"troff typesetting language"},
+"42":{"verdict":"parent","about":"version control in general"},
+"43":{"verdict":"own","about":"uuencode binary-to-text encoding"},
+"44":{"verdict":"own","about":"xgettext extracting translatable strings"},
+"45":{"verdict":"own","about":"mailx mail processing system"},
+"46":{"verdict":"parent","about":"gettext internationalization library"},
+"47":{"verdict":"own","about":"cpuset restricting processes to processors"},
+"48":{"verdict":"namesake","about":"runat attribute, likely ASP.NET server controls"},
+"49":{"verdict":"own","about":"hwclock hardware clock command"},
+"50":{"verdict":"own","about":"ipcs IPC facilities status utility"}}
+stderr: usage: 4946 in, 1457 out
+--- sonnet call, 3s, exit 0, prompt 2552 chars, stdout 897 chars
+{"1": {"verdict": "own", "about": "nsenter Linux command for entering process namespaces"},
+"2": {"verdict": "own", "about": "setsid POSIX call/command creating new session"},
+"3": {"verdict": "own", "about": "c++filt utility demangling C++ symbols"},
+"4": {"verdict": "own", "about": "gcore utility creating process core images"},
+"5": {"verdict": "own", "about": "sdiff command merging two files interactively"},
+"6": {"verdict": "own", "about": "shuf command shuffling lines randomly"},
+"7": {"verdict": "own", "about": "fallocate Linux file space preallocation"},
+"8": {"verdict": "own", "about": "blkid command showing block device attributes"},
+"9": {"verdict": "own", "about": "procstat command showing process information"},
+"10": {"verdict": "own", "about": "msgfmt gettext message catalog compiler"},
+"11": {"verdict": "own", "about": "uudecode Unix-to-Unix decoding of text to binary"}}
+stderr: usage: 2382 in, 360 out
+--- sonnet call, 4s, exit 0, prompt 4633 chars, stdout 1151 chars
+{"1": {"verdict": "namesake", "about": "paper sizes in the A-series"},
+"2": {"verdict": "namesake", "about": "tabbed UI navigation pattern"},
+"3": {"verdict": "namesake", "about": "limits on data or resources generally"},
+"4": {"verdict": "namesake", "about": "tag with no description; server resource limits"},
+"5": {"verdict": "own", "about": "Trivial File Transfer Protocol"},
+"6": {"verdict": "namesake", "about": "units of measure as compile-time attributes"},
+"7": {"verdict": "own", "about": "controlling LCD background illumination"},
+"8": {"verdict": "namesake", "about": "prime numbers"},
+"9": {"verdict": "namesake", "about": "a single binary digit"},
+"10": {"verdict": "namesake", "about": "Windows Background Intelligent Transfer Service"},
+"11": {"verdict": "namesake", "about": "undescribed; likely identifiers or ident protocol"},
+"12": {"verdict": "parent", "about": "filesystem extended attributes metadata"},
+"13": {"verdict": "parent", "about": "general version control systems"},
+"14": {"verdict": "parent", "about": "gettext internationalization library"},
+"15": {"verdict": "namesake", "about": "runat attribute in web markup"}}
+stderr: usage: 3101 in, 466 out
+--- sonnet call, 14s, exit 0, prompt 10118 chars, stdout 5394 chars
+tes","about":"chattr file attribute command","verdict":"own"},
+"38":{"answer":"chattr, change file attributes","about":"extended file attributes (xattrs)","verdict":"parent"},
+"39":{"answer":"fuser, identify processes using files","about":"fuser process identification tool","verdict":"own"},
+"40":{"answer":"tput, terminal capability command","about":"tput terminal capability utility","verdict":"own"},
+"41":{"answer":"troff, typesetting formatter","about":"troff typesetting language","verdict":"own"},
+"42":{"answer":"SCCS, Unix version control command","about":"version control in general","verdict":"parent"},
+"43":{"answer":"uuencode, binary-to-text encoder","about":"uuencode encoding algorithm","verdict":"own"},
+"44":{"answer":"xgettext, extract translatable strings","about":"xgettext gettext string extraction","verdict":"own"},
+"45":{"answer":"mailx, mail processing command","about":"mailx mail utility","verdict":"own"},
+"46":{"answer":"gettext, translate message command","about":"gettext internationalization library","verdict":"parent"},
+"47":{"answer":"cpuset, restrict process to CPUs","about":"cpuset process restriction command","verdict":"own"},
+"48":{"answer":"runat, run command in attribute directory","about":"runat, likely ASP.NET runat attribute","verdict":"namesake"},
+"49":{"answer":"hwclock, hardware clock command","about":"hwclock hardware clock utility","verdict":"own"},
+"50":{"answer":"ipcs, IPC status command","about":"ipcs IPC status utility","verdict":"own"}}
+stderr: usage: 5222 in, 2204 out
+--- sonnet call, 5s, exit 0, prompt 3298 chars, stdout 1490 chars
+{"1": {"answer": "nsenter Linux namespace-entering command", "about": "nsenter command running programs in other namespaces", "verdict": "own"},
+"2": {"answer": "setsid command starting a new session", "about": "setsid POSIX system call creating new session", "verdict": "parent"},
+"3": {"answer": "c++filt symbol demangling command", "about": "c++filt demangling utility", "verdict": "own"},
+"4": {"answer": "gcore command dumping process core image", "about": "gcore utility creating process core images", "verdict": "own"},
+"5": {"answer": "sdiff side-by-side file merge command", "about": "sdiff command, GNU diffutils interactive merge", "verdict": "own"},
+"6": {"answer": "shuf command shuffling lines randomly", "about": "shuf command, GNU coreutils line shuffler", "verdict": "own"},
+"7": {"answer": "fallocate command preallocating file space", "about": "fallocate command and system call preallocating space", "verdict": "own"},
+"8": {"answer": "blkid command printing block device attributes", "about": "blkid command for block device attributes", "verdict": "own"},
+"9": {"answer": "procstat FreeBSD process statistics command", "about": "procstat process info command or /proc stats", "verdict": "own"},
+"10": {"answer": "msgfmt gettext message catalog compiler", "about": "msgfmt gettext message catalog compiler", "verdict": "own"},
+"11": {"answer": "uudecode command decoding uuencoded files", "about": "uuencode/uudecode Unix-to-Unix encoding algorithm", "verdict": "own"}}
+stderr: usage: 2658 in, 570 out

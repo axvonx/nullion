@@ -1,0 +1,9 @@
+--- sonnet call, 2s, exit 0, prompt 2039 chars, stdout 308 chars
+{"1": {"verdict": "own", "about": "CRC32 cyclic redundancy check computation"}, "2": {"verdict": "own", "about": "MurmurHash non-cryptographic hash function"}, "3": {"verdict": "own", "about": "RIPEMD hash function family"}, "4": {"verdict": "own", "about": "SimHash similarity-detecting hashing algorithm"}}
+stderr: usage: 2220 in, 139 out
+--- sonnet call, 3s, exit 0, prompt 2785 chars, stdout 516 chars
+{"1": {"answer": "CRC32 cyclic redundancy check hash", "about": "CRC32 error-detecting checksum algorithm", "verdict": "own"},
+"2": {"answer": "MurmurHash non-cryptographic hash function", "about": "MurmurHash non-cryptographic hash function", "verdict": "own"},
+"3": {"answer": "RIPEMD cryptographic hash function family", "about": "RIPEMD hash function family", "verdict": "own"},
+"4": {"answer": "SimHash locality-sensitive hashing algorithm", "about": "SimHash similarity-detection algorithm", "verdict": "own"}}
+stderr: usage: 2496 in, 225 out

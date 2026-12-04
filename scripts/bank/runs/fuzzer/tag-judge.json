@@ -1,0 +1,20 @@
+{
+ "libFuzzer\tlibfuzzer": {
+  "title": "libfuzzer",
+  "verdict": "own",
+  "about": "LLVM's in-process coverage-guided fuzzing library",
+  "answer": "libFuzzer"
+ },
+ "AFL\tafl-fuzz": {
+  "title": "afl-fuzz",
+  "verdict": "own",
+  "about": "AFL fuzzer, afl-fuzz command and usage",
+  "answer": "American Fuzzy Lop fuzzer"
+ },
+ "AFL\tamerican-fuzzy-lop": {
+  "title": "american-fuzzy-lop",
+  "verdict": "own",
+  "about": "American fuzzy lop security-oriented genetic fuzzer",
+  "answer": "American Fuzzy Lop fuzzer"
+ }
+}

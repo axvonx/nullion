@@ -1,0 +1,32 @@
+{
+ "iPXE\tipxe": {
+  "title": "ipxe",
+  "verdict": "own",
+  "about": "iPXE open-source network boot firmware",
+  "answer": "iPXE network boot firmware"
+ },
+ "pxeboot\tpxe-boot": {
+  "title": "pxe-boot",
+  "verdict": "parent",
+  "about": "PXE network booting environment generally",
+  "answer": "pxeboot, FreeBSD PXE bootloader"
+ },
+ "GRUB4DOS\tgrub4dos": {
+  "title": "grub4dos",
+  "verdict": "own",
+  "about": "GRUB4DOS bootloader",
+  "answer": "GRUB4DOS bootloader"
+ },
+ "OpenCore\topencore": {
+  "title": "opencore",
+  "verdict": "namesake",
+  "about": "OpenCore Android multimedia framework",
+  "answer": "OpenCore macOS/Hackintosh bootloader"
+ },
+ "barebox\tbarebox": {
+  "title": "barebox",
+  "verdict": "own",
+  "about": "barebox bootloader",
+  "answer": "barebox bootloader"
+ }
+}

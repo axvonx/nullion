@@ -1,0 +1,62 @@
+{
+ "OpenCL\topencl": {
+  "title": "opencl",
+  "verdict": "own",
+  "about": "OpenCL framework for heterogeneous parallel programming",
+  "answer": "OpenCL, Khronos heterogeneous computing API"
+ },
+ "WebGPU\twebgpu": {
+  "title": "webgpu",
+  "verdict": "own",
+  "about": "WebGPU API for GPU access in browsers",
+  "answer": "WebGPU, browser GPU graphics API"
+ },
+ "Direct2D\tdirect2d": {
+  "title": "direct2d",
+  "verdict": "own",
+  "about": "Direct2D hardware-accelerated 2D graphics API",
+  "answer": "Direct2D, Microsoft 2D graphics API"
+ },
+ "SYCL\tsycl": {
+  "title": "sycl",
+  "verdict": "own",
+  "about": "SYCL cross-platform heterogeneous programming abstraction layer",
+  "answer": "SYCL, Khronos single-source C++ heterogeneous programming"
+ },
+ "RenderScript\trenderscript": {
+  "title": "renderscript",
+  "verdict": "own",
+  "about": "Android RenderScript compute API",
+  "answer": "RenderScript, Android compute API"
+ },
+ "Stage3D\tstage3d": {
+  "title": "stage3d",
+  "verdict": "own",
+  "about": "Stage3D hardware-accelerated graphics API in Flash",
+  "answer": "Stage3D, Adobe Flash 3D graphics API"
+ },
+ "DirectCompute\tdirectcompute": {
+  "title": "directcompute",
+  "verdict": "own",
+  "about": "DirectCompute GPGPU API from Microsoft",
+  "answer": "DirectCompute, Microsoft GPU compute API"
+ },
+ "DirectDraw\tdirectdraw": {
+  "title": "directdraw",
+  "verdict": "own",
+  "about": "DirectDraw, deprecated part of DirectX",
+  "answer": "DirectDraw, deprecated DirectX 2D API"
+ },
+ "OptiX\toptix": {
+  "title": "optix",
+  "verdict": "own",
+  "about": "NVIDIA OptiX ray tracing engine",
+  "answer": "OptiX, NVIDIA ray tracing API"
+ },
+ "OpenVG\topenvg": {
+  "title": "openvg",
+  "verdict": "own",
+  "about": "OpenVG vector graphics hardware acceleration API",
+  "answer": "OpenVG, Khronos vector graphics API"
+ }
+}

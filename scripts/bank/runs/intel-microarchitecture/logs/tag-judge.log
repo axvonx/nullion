@@ -1,0 +1,11 @@
+--- sonnet call, 2s, exit 0, prompt 1698 chars, stdout 264 chars
+{"1": {"verdict": "own", "about": "Intel Haswell microarchitecture processors"}, "2": {"verdict": "own", "about": "Intel 6th-generation Skylake microarchitecture"}, "3": {"verdict": "parent", "about": "Intel Xeon Phi second-generation Knights Landing processors"}}
+stderr: usage: 2025 in, 117 out
+--- sonnet call, 1s, exit 0, prompt 1946 chars, stdout 101 chars
+{"1": {"verdict": "own", "about": "Intel's second-generation Xeon Phi processors (Knights Landing)"}}
+stderr: usage: 2104 in, 47 out
+--- sonnet call, 2s, exit 0, prompt 2444 chars, stdout 476 chars
+{"1": {"answer": "Haswell, Intel's 4th-generation Core microarchitecture", "about": "Intel Haswell processor microarchitecture", "verdict": "own"},
+"2": {"answer": "Skylake, Intel's 6th-generation Core microarchitecture", "about": "Intel Skylake 6th-generation Core microarchitecture", "verdict": "own"},
+"3": {"answer": "Knights Landing, Intel's second-generation Xeon Phi microarchitecture", "about": "Intel's second-generation Xeon Phi processor family", "verdict": "own"}}
+stderr: usage: 2301 in, 206 out

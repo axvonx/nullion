@@ -1,0 +1,70 @@
+--- sonnet call, 9s, exit 0, prompt 11393 chars, stdout 3733 chars
+erdict": "namesake", "about": "C alloca stack allocation function"},
+"32": {"verdict": "namesake", "about": "Elliptic Curve Digital Signature Algorithm"},
+"33": {"verdict": "namesake", "about": "elliptic curves in mathematics/cryptography"},
+"34": {"verdict": "namesake", "about": "JSON Schema document constraints"},
+"35": {"verdict": "namesake", "about": "Python NumPy array library"},
+"36": {"verdict": "namesake", "about": "PBKDF2 password-based key derivation function"},
+"37": {"verdict": "namesake", "about": "SQL parsing libraries and tools"},
+"38": {"verdict": "namesake", "about": "commercial SSH2 implementation"},
+"39": {"verdict": "namesake", "about": "Python argparse command-line module"},
+"40": {"verdict": "namesake", "about": "Java ArrayDeque double-ended queue"},
+"41": {"verdict": "namesake", "about": "COM/OLE BSTR string type"},
+"42": {"verdict": "namesake", "about": "thread-safe FIFO concurrent queues"},
+"43": {"verdict": "namesake", "about": "string edit distance metrics"},
+"44": {"verdict": "namesake", "about": "Java EnumSet class"},
+"45": {"verdict": "namesake", "about": "resizing and retrieving image sizes"},
+"46": {"verdict": "namesake", "about": "Web Application Description Language"},
+"47": {"verdict": "namesake", "about": "XML parsing and parsers"},
+"48": {"verdict": "namesake", "about": ".NET XmlWriter class"},
+"49": {"verdict": "namesake", "about": "Yubico products such as YubiKey"},
+"50": {"verdict": "namesake", "about": "Simba task automation program"}}
+stderr: usage: 5543 in, 1599 out
+--- sonnet call, 13s, exit 0, prompt 4385 chars, stdout 1459 chars
+{"1":{"verdict":"parent","about":"printf family of formatted output functions"},"2":{"verdict":"namesake","about":"jQuery plugin for fuzzy timestamps"},"3":{"verdict":"own","about":"Twofish symmetric block cipher"},"4":{"verdict":"namesake","about":"typeid operator for runtime type information"},"5":{"verdict":"own","about":"hexadecimal dump views of data"},"6":{"verdict":"namesake","about":"jQuery replaceWith() DOM method"},"7":{"verdict":"own","about":"iCal recurrence rules for repeating events"},"8":{"verdict":"own","about":"thread priority scheduling"},"9":{"verdict":"parent","about":"MAC addresses of network interfaces"},"10":{"verdict":"own","about":"JSON5 superset of JSON"},"11":{"verdict":"own","about":"petgraph Rust graph data structure library"},"12":{"verdict":"own","about":"memory-mapped files, memmap crate"},"13":{"verdict":"own","about":"variable-length integer encoding"},"14":{"verdict":"own","about":"r2d2 database connection pool"},"15":{"verdict":"namesake","about":"matchit Vim match-pair plugin or unrelated tool"},"16":{"verdict":"own","about":"web-sys Rust bindings to Web APIs"},"17":{"verdict":"namesake","about":"HashLink Haxe virtual machine"},"18":{"verdict":"own","about":"X11 cursor themes and cursor files"},"19":{"verdict":"own","about":"socketpair() connected socket pairs"},"20":{"verdict":"own","about":"HMAC-based key derivation function"},"21":{"verdict":"namesake","about":"Xshell terminal emulator for SSH"}}
+stderr: usage: 3076 in, 1736 out
+--- sonnet call, 22s, exit 0, prompt 11838 chars, stdout 3392 chars
+parent","about":"Linux udev device manager"},"30":{"verdict":"parent","about":"URL percent-encoding"},"31":{"verdict":"parent","about":"C alloca stack allocation function"},"32":{"verdict":"parent","about":"Elliptic Curve Digital Signature Algorithm"},"33":{"verdict":"parent","about":"Elliptic curves in mathematics and cryptography"},"34":{"verdict":"parent","about":"JSON Schema document validation standard"},"35":{"verdict":"parent","about":"NumPy Python array library"},"36":{"verdict":"parent","about":"PBKDF2 password-based key derivation function"},"37":{"verdict":"parent","about":"Parsing SQL-style query languages"},"38":{"verdict":"parent","about":"SSH2 protocol implementations"},"39":{"verdict":"parent","about":"Python argparse command-line module"},"40":{"verdict":"namesake","about":"Java ArrayDeque double-ended queue"},"41":{"verdict":"namesake","about":"COM/OLE BSTR Basic String type"},"42":{"verdict":"parent","about":"Thread-safe FIFO concurrent queues"},"43":{"verdict":"parent","about":"String edit distance metrics"},"44":{"verdict":"namesake","about":"Java EnumSet class"},"45":{"verdict":"parent","about":"Getting and changing image sizes"},"46":{"verdict":"parent","about":"Web Application Description Language"},"47":{"verdict":"parent","about":"Parsing XML documents"},"48":{"verdict":"namesake","about":".NET XmlWriter class"},"49":{"verdict":"parent","about":"Yubico company and YubiKey products"},"50":{"verdict":"namesake","about":"Simba task automation program"}}
+stderr: usage: 5703 in, 3304 out
+--- sonnet call, 3s, exit 0, prompt 2966 chars, stdout 709 chars
+{"1": {"verdict": "parent", "about": "printf family of formatted output functions"},
+"2": {"verdict": "namesake", "about": "jQuery plugin for fuzzy auto-updating timestamps"},
+"3": {"verdict": "namesake", "about": "C++ typeid operator / type identification (unspecified)"},
+"4": {"verdict": "namesake", "about": "jQuery replaceWith method for replacing elements"},
+"5": {"verdict": "namesake", "about": "MAC addresses of network interfaces"},
+"6": {"verdict": "namesake", "about": "Vim matchit plugin / match-it (unspecified)"},
+"7": {"verdict": "namesake", "about": "hashlink (unspecified), likely hash links/URL fragments"},
+"8": {"verdict": "namesake", "about": "Xshell SSH terminal emulator for Windows"}}
+stderr: usage: 2501 in, 305 out
+--- sonnet call, 12s, exit 0, prompt 12139 chars, stdout 5359 chars
+t"},
+"37": {"answer": "sqlparser Rust crate", "about": "SQL parsers and libraries", "verdict": "parent"},
+"38": {"answer": "ssh2 Rust bindings crate", "about": "SSH2 commercial SSH implementation", "verdict": "parent"},
+"39": {"answer": "argparse Rust crate", "about": "Python argparse command-line module", "verdict": "namesake"},
+"40": {"answer": "arraydeque Rust crate", "about": "array-based double-ended queue", "verdict": "parent"},
+"41": {"answer": "bstr Rust byte string crate", "about": "COM BSTR string type", "verdict": "namesake"},
+"42": {"answer": "concurrent-queue Rust crate", "about": "thread-safe FIFO queues", "verdict": "parent"},
+"43": {"answer": "edit-distance Rust crate", "about": "string edit distance metrics", "verdict": "parent"},
+"44": {"answer": "enumset Rust crate", "about": "Java EnumSet for enum types", "verdict": "namesake"},
+"45": {"answer": "imagesize Rust crate", "about": "image resizing and getting image size", "verdict": "parent"},
+"46": {"answer": "wadl Rust crate", "about": "Web Application Description Language", "verdict": "parent"},
+"47": {"answer": "xmlparser Rust crate", "about": "XML parsing and parsers", "verdict": "parent"},
+"48": {"answer": "xmlwriter Rust crate", "about": ".NET XmlWriter class", "verdict": "namesake"},
+"49": {"answer": "yubico Rust crate", "about": "Yubico company and YubiKey products", "verdict": "parent"},
+"50": {"answer": "simba Rust crate", "about": "Simba open source task automation program", "verdict": "namesake"}}
+stderr: usage: 5819 in, 2314 out
+--- sonnet call, 7s, exit 0, prompt 5131 chars, stdout 2541 chars
+ "MAC addresses of network interfaces", "verdict": "parent"},
+"10": {"answer": "json5 Rust crate", "about": "JSON5 superset of JSON", "verdict": "parent"},
+"11": {"answer": "petgraph Rust graph library", "about": "petgraph Rust graph data structure library", "verdict": "own"},
+"12": {"answer": "memmap2 Rust memory-mapped file crate", "about": "memmap Rust memory-mapping crate (predecessor)", "verdict": "own"},
+"13": {"answer": "varint Rust crate", "about": "variable-length integer encoding", "verdict": "parent"},
+"14": {"answer": "r2d2 Rust connection pool crate", "about": "r2d2 connection pooling (Rust, or Java/Python)", "verdict": "own"},
+"15": {"answer": "matchit Rust URL router crate", "about": "matchit router, or MATLAB-style matching; unclear", "verdict": "namesake"},
+"16": {"answer": "web-sys Rust crate for Web APIs", "about": "Rust web-sys crate, wasm-bindgen Web API bindings", "verdict": "own"},
+"17": {"answer": "hashlink Rust crate", "about": "hashlink Rust crate or hash-linked structures", "verdict": "own"},
+"18": {"answer": "xcursor Rust crate", "about": "X11 Xcursor cursor library", "verdict": "parent"},
+"19": {"answer": "socketpair Rust crate", "about": "socketpair() POSIX call creating connected sockets", "verdict": "parent"},
+"20": {"answer": "hkdf Rust crate", "about": "HMAC-based key derivation function (HKDF)", "verdict": "parent"},
+"21": {"answer": "xshell Rust shell scripting crate", "about": "Xshell Windows SSH terminal emulator", "verdict": "namesake"}}
+stderr: usage: 3352 in, 1117 out

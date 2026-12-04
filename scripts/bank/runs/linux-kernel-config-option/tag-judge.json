@@ -1,0 +1,158 @@
+{
+ "Epoll\tepoll": {
+  "title": "epoll",
+  "verdict": "own",
+  "about": "Linux epoll I/O readiness notification API",
+  "answer": "Epoll (CONFIG_EPOLL, Linux event polling)"
+ },
+ "Ceph\tceph": {
+  "title": "ceph",
+  "verdict": "own",
+  "about": "Ceph distributed object store and file system",
+  "answer": "Ceph (CONFIG_CEPH_FS, Ceph filesystem client)"
+ },
+ "Ceph\tcephfs": {
+  "title": "cephfs",
+  "verdict": "own",
+  "about": "CephFS, Ceph's distributed file system",
+  "answer": "Ceph filesystem (CephFS)"
+ },
+ "SCTP\tsctp": {
+  "title": "sctp",
+  "verdict": "own",
+  "about": "Stream Control Transmission Protocol transport protocol",
+  "answer": "SCTP (CONFIG_IP_SCTP)"
+ },
+ "MPLS\tmpls": {
+  "title": "mpls",
+  "verdict": "own",
+  "about": "Multiprotocol Label Switching networking technique",
+  "answer": "MPLS (CONFIG_MPLS, Multiprotocol Label Switching)"
+ },
+ "JFFS2\tjffs2": {
+  "title": "jffs2",
+  "verdict": "own",
+  "about": "JFFS2 flash file system",
+  "answer": "JFFS2 (CONFIG_JFFS2_FS)"
+ },
+ "Futex\tfutex": {
+  "title": "futex",
+  "verdict": "own",
+  "about": "Fast userspace mutex kernel locking primitive",
+  "answer": "Futex (CONFIG_FUTEX)"
+ },
+ "Bcache\tbcache": {
+  "title": "bcache",
+  "verdict": "own",
+  "about": "Linux kernel block layer cache",
+  "answer": "Bcache (CONFIG_BCACHE)"
+ },
+ "Lockdown\tlockdown": {
+  "title": "lockdown",
+  "verdict": "namesake",
+  "about": "Generic lockdown: restricting access or locking down systems",
+  "answer": "Kernel lockdown (CONFIG_SECURITY_LOCKDOWN_LSM)"
+ },
+ "HFS+\thfs+": {
+  "title": "hfs+",
+  "verdict": "own",
+  "about": "Apple's HFS Plus file system",
+  "answer": "HFS+ (CONFIG_HFSPLUS_FS)"
+ },
+ "OCFS2\tocfs2": {
+  "title": "ocfs2",
+  "verdict": "own",
+  "about": "Oracle Cluster File System shared-disk filesystem",
+  "answer": "OCFS2 (CONFIG_OCFS2_FS)"
+ },
+ "UBIFS\tubifs": {
+  "title": "ubifs",
+  "verdict": "own",
+  "about": "UBI and UBIFS flash file system layer",
+  "answer": "UBIFS (CONFIG_UBIFS_FS)"
+ },
+ "KGDB\tkgdb": {
+  "title": "kgdb",
+  "verdict": "own",
+  "about": "Linux kernel source-level debugger using gdb",
+  "answer": "KGDB (CONFIG_KGDB)"
+ },
+ "memtest\tmemtest": {
+  "title": "memtest",
+  "verdict": "parent",
+  "about": "Memtest86 memory testing tools",
+  "answer": "Memtest (CONFIG_MEMTEST, boot memory test)"
+ },
+ "eCryptfs\tecryptfs": {
+  "title": "ecryptfs",
+  "verdict": "own",
+  "about": "eCryptfs stacked encrypted filesystem",
+  "answer": "eCryptfs (CONFIG_ECRYPT_FS)"
+ },
+ "ADFS\tadfs": {
+  "title": "adfs",
+  "verdict": "namesake",
+  "about": "Active Directory Federation Services, Microsoft SSO",
+  "answer": "ADFS (CONFIG_ADFS_FS, Acorn Disc Filing System)"
+ },
+ "OProfile\toprofile": {
+  "title": "oprofile",
+  "verdict": "own",
+  "about": "OProfile Linux system profiler",
+  "answer": "OProfile (CONFIG_OPROFILE)"
+ },
+ "SunRPC\tonc-rpc": {
+  "title": "onc-rpc",
+  "verdict": "own",
+  "about": "ONC RPC, Sun's remote procedure call protocols",
+  "answer": "SunRPC (CONFIG_SUNRPC, ONC RPC)"
+ },
+ "SunRPC\tsunrpc": {
+  "title": "sunrpc",
+  "verdict": "own",
+  "about": "Sun RPC remote procedure call services",
+  "answer": "SunRPC (CONFIG_SUNRPC, ONC RPC)"
+ },
+ "Open vSwitch\topenvswitch": {
+  "title": "openvswitch",
+  "verdict": "own",
+  "about": "Open vSwitch virtual software switch",
+  "answer": "Open vSwitch (CONFIG_OPENVSWITCH)"
+ },
+ "SocketCAN\tsocketcan": {
+  "title": "socketcan",
+  "verdict": "own",
+  "about": "Linux socket-based CAN bus implementation",
+  "answer": "SocketCAN (CONFIG_CAN)"
+ },
+ "cpuset\tcpuset": {
+  "title": "cpuset",
+  "verdict": "own",
+  "about": "cpuset command restricting processes to CPUs and memory",
+  "answer": "cpusets (CONFIG_CPUSETS)"
+ },
+ "6LoWPAN\t6lowpan": {
+  "title": "6lowpan",
+  "verdict": "own",
+  "about": "IPv6 over low-power wireless networks",
+  "answer": "6LoWPAN (CONFIG_6LOWPAN)"
+ },
+ "GFS2\tgfs2": {
+  "title": "gfs2",
+  "verdict": "own",
+  "about": "Global File System 2 cluster filesystem",
+  "answer": "GFS2 (CONFIG_GFS2_FS)"
+ },
+ "block tracer\tblktrace": {
+  "title": "blktrace",
+  "verdict": "own",
+  "about": "blktrace block layer I/O tracing",
+  "answer": "Block tracer (CONFIG_BLK_DEV_IO_TRACE, blktrace)"
+ },
+ "KCOV\tkcov": {
+  "title": "kcov",
+  "verdict": "namesake",
+  "about": "Kcov code coverage tool for programs and scripts",
+  "answer": "KCOV (CONFIG_KCOV, kernel code coverage)"
+ }
+}

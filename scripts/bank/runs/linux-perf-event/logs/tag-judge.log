@@ -1,0 +1,6 @@
+--- sonnet call, 1s, exit 0, prompt 1341 chars, stdout 79 chars
+{"1": {"verdict": "own", "about": "CPU clock cycles counting and measurement"}}
+stderr: usage: 1903 in, 36 out
+--- sonnet call, 2s, exit 0, prompt 2087 chars, stdout 138 chars
+{"1": {"answer": "cpu-cycles perf event (CPU cycle counter)", "about": "CPU clock cycles, counting and measuring them", "verdict": "own"}}
+stderr: usage: 2179 in, 64 out

@@ -1,0 +1,29 @@
+--- sonnet call, 3s, exit 0, prompt 3332 chars, stdout 932 chars
+{"1": {"verdict": "own", "about": "Opera Mobile browser for smartphones"},
+"2": {"verdict": "own", "about": "ELinks text-based console web browser"},
+"3": {"verdict": "own", "about": "SeaMonkey internet application suite, including browser"},
+"4": {"verdict": "parent", "about": "Yandex, Russian internet company and search engine"},
+"5": {"verdict": "own", "about": "Yandex Browser, Chromium-based web browser"},
+"6": {"verdict": "own", "about": "Internet Explorer Mobile browser on Windows Mobile/Phone"},
+"7": {"verdict": "namesake", "about": "Kylo open-source data lake management platform"},
+"8": {"verdict": "own", "about": "Iceweasel, Debian's rebranded Firefox browser"},
+"9": {"verdict": "own", "about": "Dolphin Browser for mobile operating systems"},
+"10": {"verdict": "own", "about": "Conkeror Emacs-style keyboard-driven Firefox-based browser"},
+"11": {"verdict": "own", "about": "Amazon Silk browser for Kindle Fire"}}
+stderr: usage: 2700 in, 406 out
+--- sonnet call, 1s, exit 0, prompt 2132 chars, stdout 180 chars
+{"1": {"verdict": "parent", "about": "Yandex, Russian internet company and search engine"}, "2": {"verdict": "namesake", "about": "Kylo open-source data lake management platform"}}
+stderr: usage: 2190 in, 72 out
+--- sonnet call, 4s, exit 0, prompt 4078 chars, stdout 1252 chars
+{"1": {"answer": "Opera Mobile browser", "about": "Opera Mobile web browser for smartphones", "verdict": "own"},
+"2": {"answer": "ELinks text-mode web browser", "about": "ELinks text-based console web browser", "verdict": "own"},
+"3": {"answer": "SeaMonkey internet suite/browser", "about": "SeaMonkey all-in-one internet application suite", "verdict": "own"},
+"4": {"answer": "Yandex Browser", "about": "Yandex, Russian internet company and search engine", "verdict": "parent"},
+"5": {"answer": "Yandex Browser", "about": "Yandex Browser, Chromium-based web browser", "verdict": "own"},
+"6": {"answer": "Internet Explorer Mobile", "about": "Internet Explorer Mobile browser on Windows Mobile/Phone", "verdict": "own"},
+"7": {"answer": "Kylo web browser (Origyn)", "about": "Kylo open-source data lake platform", "verdict": "namesake"},
+"8": {"answer": "Iceweasel", "about": "Iceweasel, Debian's rebranded Firefox browser", "verdict": "own"},
+"9": {"answer": "Dolphin Browser", "about": "Dolphin WebKit-based mobile web browser", "verdict": "own"},
+"10": {"answer": "Conkeror", "about": "Conkeror Emacs-style XULRunner web browser", "verdict": "own"},
+"11": {"answer": "Amazon Silk", "about": "Amazon's Silk browser for Kindle Fire", "verdict": "own"}}
+stderr: usage: 2976 in, 566 out

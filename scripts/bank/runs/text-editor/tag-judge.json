@@ -1,0 +1,116 @@
+{
+ "jEdit\tjedit": {
+  "title": "jedit",
+  "verdict": "own",
+  "about": "jEdit, Java-based text editor",
+  "answer": "jEdit text editor"
+ },
+ "SciTE\tscite": {
+  "title": "scite",
+  "verdict": "own",
+  "about": "SciTE, Scintilla-based text editor",
+  "answer": "SciTE text editor"
+ },
+ "Komodo Edit\tkomodo-edit": {
+  "title": "komodo-edit",
+  "verdict": "own",
+  "about": "Komodo Edit code editor",
+  "answer": "Komodo Edit"
+ },
+ "Komodo Edit\tkomodoedit": {
+  "title": "komodoedit",
+  "verdict": "own",
+  "about": "Komodo Edit code editor",
+  "answer": "Komodo Edit"
+ },
+ "Geany\tgeany": {
+  "title": "geany",
+  "verdict": "own",
+  "about": "Geany lightweight GTK IDE/editor",
+  "answer": "Geany"
+ },
+ "BBEdit\tbbedit": {
+  "title": "bbedit",
+  "verdict": "own",
+  "about": "BBEdit, Mac text editor",
+  "answer": "BBEdit"
+ },
+ "TextWrangler\ttextwrangler": {
+  "title": "textwrangler",
+  "verdict": "own",
+  "about": "TextWrangler, free BBEdit sibling editor",
+  "answer": "TextWrangler"
+ },
+ "EmEditor\temeditor": {
+  "title": "emeditor",
+  "verdict": "own",
+  "about": "EmEditor, Windows text editor",
+  "answer": "EmEditor"
+ },
+ "Aquamacs\taquamacs": {
+  "title": "aquamacs",
+  "verdict": "own",
+  "about": "Aquamacs, Mac-native Emacs build",
+  "answer": "Aquamacs"
+ },
+ "XEmacs\txemacs": {
+  "title": "xemacs",
+  "verdict": "own",
+  "about": "XEmacs, fork of GNU Emacs",
+  "answer": "XEmacs"
+ },
+ "deepin-editor\tdeepin": {
+  "title": "deepin",
+  "verdict": "parent",
+  "about": "Deepin Linux operating system",
+  "answer": "deepin-editor, Deepin's text editor"
+ },
+ "Pulsar\tpulsar": {
+  "title": "pulsar",
+  "verdict": "namesake",
+  "about": "Pulsar, Clojure lightweight threads library",
+  "answer": "Pulsar, Atom successor text editor"
+ },
+ "Programmer's Notepad\tprogrammers-notepad": {
+  "title": "programmers-notepad",
+  "verdict": "own",
+  "about": "Programmer's Notepad, Windows text editor",
+  "answer": "Programmer's Notepad"
+ },
+ "EditPad\teditpad": {
+  "title": "editpad",
+  "verdict": "own",
+  "about": "EditPad, Windows text editor",
+  "answer": "EditPad text editor"
+ },
+ "SlickEdit\tslickedit": {
+  "title": "slickedit",
+  "verdict": "own",
+  "about": "SlickEdit multi-language development tools/editor",
+  "answer": "SlickEdit"
+ },
+ "EditPlus\teditplus": {
+  "title": "editplus",
+  "verdict": "own",
+  "about": "EditPlus, Windows text editor",
+  "answer": "EditPlus"
+ },
+ "Light Table\tlighttable": {
+  "title": "lighttable",
+  "verdict": "own",
+  "about": "Light Table interactive IDE",
+  "answer": "Light Table"
+ },
+ "PSPad\tpspad": {
+  "title": "pspad",
+  "verdict": "own",
+  "about": "PSPad, Windows programmer's editor",
+  "answer": "PSPad"
+ },
+ "VimR\tvim-r": {
+  "title": "vim-r",
+  "verdict": "namesake",
+  "about": "Nvim-R plugin for R in Vim",
+  "answer": "VimR, Neovim macOS GUI editor"
+ }
+}

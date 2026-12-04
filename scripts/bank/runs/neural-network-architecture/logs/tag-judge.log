@@ -1,0 +1,9 @@
+--- sonnet call, 2s, exit 0, prompt 1522 chars, stdout 200 chars
+{"1": {"verdict": "namesake", "about": "CMAC message authentication code based on block ciphers"}, "2": {"verdict": "own", "about": "GraphSAGE graph neural network inductive representation learning"}}
+stderr: usage: 1967 in, 78 out
+--- sonnet call, 2s, exit 0, prompt 1887 chars, stdout 112 chars
+{"1": {"verdict": "namesake", "about": "CMAC cryptographic message authentication code based on block ciphers"}}
+stderr: usage: 2090 in, 45 out
+--- sonnet call, 2s, exit 0, prompt 2268 chars, stdout 316 chars
+{"1": {"answer": "CMAC neural network (Cerebellar Model Articulation Controller)", "about": "CMAC message authentication code based on block ciphers", "verdict": "namesake"}, "2": {"answer": "GraphSAGE graph neural network", "about": "GraphSAGE graph neural network for inductive node embeddings", "verdict": "own"}}
+stderr: usage: 2243 in, 128 out

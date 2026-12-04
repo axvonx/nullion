@@ -1,0 +1,482 @@
+{
+ "PipeWire\tpipewire": {
+  "title": "pipewire",
+  "verdict": "own",
+  "about": "PipeWire multimedia framework",
+  "answer": "PipeWire multimedia server daemon"
+ },
+ "lighttpd\tlighttpd": {
+  "title": "lighttpd",
+  "verdict": "own",
+  "about": "lighttpd web server",
+  "answer": "lighttpd web server"
+ },
+ "keyboxd\tgnupg": {
+  "title": "gnupg",
+  "verdict": "parent",
+  "about": "GnuPG/GPG cryptography suite",
+  "answer": "keyboxd, GnuPG public key daemon"
+ },
+ "keyboxd\tgpg": {
+  "title": "gpg",
+  "verdict": "parent",
+  "about": "gpg command-line tool of GnuPG",
+  "answer": "keyboxd, GnuPG public key daemon"
+ },
+ "mosquitto\tmosquitto": {
+  "title": "mosquitto",
+  "verdict": "own",
+  "about": "Mosquitto MQTT broker",
+  "answer": "Mosquitto MQTT broker"
+ },
+ "freeradius\tfreeradius": {
+  "title": "freeradius",
+  "verdict": "own",
+  "about": "FreeRADIUS server",
+  "answer": "FreeRADIUS server"
+ },
+ "ejabberd\tejabberd": {
+  "title": "ejabberd",
+  "verdict": "own",
+  "about": "ejabberd XMPP server",
+  "answer": "ejabberd XMPP server"
+ },
+ "preload\tpreload": {
+  "title": "preload",
+  "verdict": "namesake",
+  "about": "preloading data/content for performance",
+  "answer": "preload, Linux readahead daemon"
+ },
+ "xrdp\txrdp": {
+  "title": "xrdp",
+  "verdict": "own",
+  "about": "xrdp remote desktop server",
+  "answer": "xrdp RDP server"
+ },
+ "gpg-agent\tgpg-agent": {
+  "title": "gpg-agent",
+  "verdict": "own",
+  "about": "gpg-agent GnuPG key daemon",
+  "answer": "gpg-agent GnuPG key daemon"
+ },
+ "slim\tslim": {
+  "title": "slim",
+  "verdict": "namesake",
+  "about": "Slim PHP micro framework",
+  "answer": "slim, Linux login manager"
+ },
+ "sddm\tsddm": {
+  "title": "sddm",
+  "verdict": "own",
+  "about": "SDDM display manager",
+  "answer": "SDDM display manager"
+ },
+ "corosync\tcorosync": {
+  "title": "corosync",
+  "verdict": "own",
+  "about": "Corosync cluster engine",
+  "answer": "Corosync cluster engine"
+ },
+ "keepalived\tkeepalived": {
+  "title": "keepalived",
+  "verdict": "own",
+  "about": "keepalived VRRP daemon",
+  "answer": "keepalived VRRP daemon"
+ },
+ "opendkim\topendkim": {
+  "title": "opendkim",
+  "verdict": "own",
+  "about": "OpenDKIM implementation",
+  "answer": "OpenDKIM milter daemon"
+ },
+ "plymouth\tplymouth": {
+  "title": "plymouth",
+  "verdict": "own",
+  "about": "Plymouth boot splash",
+  "answer": "Plymouth boot splash daemon"
+ },
+ "sssd\tsssd": {
+  "title": "sssd",
+  "verdict": "own",
+  "about": "SSSD System Security Services Daemon",
+  "answer": "SSSD System Security Services Daemon"
+ },
+ "gpsd\tgpsd": {
+  "title": "gpsd",
+  "verdict": "own",
+  "about": "gpsd GPS service daemon",
+  "answer": "gpsd GPS service daemon"
+ },
+ "wpa_supplicant\twpa-supplicant": {
+  "title": "wpa-supplicant",
+  "verdict": "own",
+  "about": "wpa_supplicant supplicant implementation",
+  "answer": "wpa_supplicant Wi-Fi supplicant daemon"
+ },
+ "coturn\tcoturn": {
+  "title": "coturn",
+  "verdict": "own",
+  "about": "coturn TURN/STUN server",
+  "answer": "coturn TURN/STUN server"
+ },
+ "pgbouncer\tpgbouncer": {
+  "title": "pgbouncer",
+  "verdict": "own",
+  "about": "PgBouncer connection pooler",
+  "answer": "PgBouncer connection pooler"
+ },
+ "winbind\twinbind": {
+  "title": "winbind",
+  "verdict": "own",
+  "about": "Winbind Samba component",
+  "answer": "winbindd Samba daemon"
+ },
+ "privoxy\tprivoxy": {
+  "title": "privoxy",
+  "verdict": "own",
+  "about": "Privoxy filtering web proxy",
+  "answer": "Privoxy web proxy"
+ },
+ "xscreensaver\txscreensaver": {
+  "title": "xscreensaver",
+  "verdict": "own",
+  "about": "XScreenSaver screen saver",
+  "answer": "xscreensaver screensaver daemon"
+ },
+ "beanstalkd\tbeanstalkd": {
+  "title": "beanstalkd",
+  "verdict": "own",
+  "about": "beanstalkd work queue",
+  "answer": "beanstalkd work queue daemon"
+ },
+ "pure-ftpd\tpure-ftpd": {
+  "title": "pure-ftpd",
+  "verdict": "own",
+  "about": "Pure-FTPd FTP server",
+  "answer": "Pure-FTPd FTP server"
+ },
+ "pure-ftpd\tpureftpd": {
+  "title": "pureftpd",
+  "verdict": "own",
+  "about": "Pure-FTPd FTP server",
+  "answer": "Pure-FTPd FTP server"
+ },
+ "pppd\tpppd": {
+  "title": "pppd",
+  "verdict": "own",
+  "about": "pppd Point-to-Point Protocol daemon",
+  "answer": "pppd Point-to-Point Protocol daemon"
+ },
+ "collectd\tcollectd": {
+  "title": "collectd",
+  "verdict": "own",
+  "about": "collectd statistics daemon",
+  "answer": "collectd statistics daemon"
+ },
+ "slapd\tslapd": {
+  "title": "slapd",
+  "verdict": "own",
+  "about": "slapd OpenLDAP LDAP server",
+  "answer": "slapd OpenLDAP daemon"
+ },
+ "libvirtd\tlibvirt": {
+  "title": "libvirt",
+  "verdict": "parent",
+  "about": "libvirt virtualization management toolkit",
+  "answer": "libvirtd virtualization daemon"
+ },
+ "rspamd\trspamd": {
+  "title": "rspamd",
+  "verdict": "own",
+  "about": "rspamd spam filtering system",
+  "answer": "rspamd spam filtering daemon"
+ },
+ "redis-sentinel\tredis-sentinel": {
+  "title": "redis-sentinel",
+  "verdict": "own",
+  "about": "Redis Sentinel instance management",
+  "answer": "Redis Sentinel daemon"
+ },
+ "icinga2\ticinga2": {
+  "title": "icinga2",
+  "verdict": "own",
+  "about": "Icinga 2 monitoring application",
+  "answer": "Icinga 2 monitoring daemon"
+ },
+ "hostapd\thostapd": {
+  "title": "hostapd",
+  "verdict": "own",
+  "about": "hostapd access point daemon",
+  "answer": "hostapd access point daemon"
+ },
+ "kamailio\tkamailio": {
+  "title": "kamailio",
+  "verdict": "own",
+  "about": "Kamailio SIP server",
+  "answer": "Kamailio SIP server"
+ },
+ "pptpd\tpptpd": {
+  "title": "pptpd",
+  "verdict": "parent",
+  "about": "PPTP VPN protocol",
+  "answer": "pptpd PPTP VPN daemon"
+ },
+ "suricata\tsuricata": {
+  "title": "suricata",
+  "verdict": "own",
+  "about": "Suricata intrusion detection engine",
+  "answer": "Suricata intrusion detection engine"
+ },
+ "shiny-server\tshiny-server": {
+  "title": "shiny-server",
+  "verdict": "own",
+  "about": "Shiny Server for hosting Shiny apps",
+  "answer": "Shiny Server daemon"
+ },
+ "gnome-keyring-daemon\tgnome-keyring": {
+  "title": "gnome-keyring",
+  "verdict": "own",
+  "about": "GNOME Keyring daemon",
+  "answer": "gnome-keyring-daemon"
+ },
+ "gnome-keyring-daemon\tgnome-keyring-daemon": {
+  "title": "gnome-keyring-daemon",
+  "verdict": "own",
+  "about": "GNOME Keyring daemon",
+  "answer": "gnome-keyring-daemon"
+ },
+ "prometheus-blackbox-exporter\tprometheus-blackbox-exporter": {
+  "title": "prometheus-blackbox-exporter",
+  "verdict": "own",
+  "about": "Prometheus blackbox exporter",
+  "answer": "Prometheus blackbox exporter"
+ },
+ "pgpool\tpgpool": {
+  "title": "pgpool",
+  "verdict": "own",
+  "about": "Pgpool-II PostgreSQL middleware",
+  "answer": "Pgpool-II PostgreSQL middleware daemon"
+ },
+ "distcc\tdistcc": {
+  "title": "distcc",
+  "verdict": "parent",
+  "about": "distcc distributed compiler",
+  "answer": "distccd distributed compile daemon"
+ },
+ "ipmievd\tipmitool": {
+  "title": "ipmitool",
+  "verdict": "parent",
+  "about": "ipmitool IPMI command-line tool",
+  "answer": "ipmievd IPMI event daemon"
+ },
+ "radvd\tradvd": {
+  "title": "radvd",
+  "verdict": "own",
+  "about": "radvd router advertisement daemon",
+  "answer": "radvd router advertisement daemon"
+ },
+ "netatalk\tnetatalk": {
+  "title": "netatalk",
+  "verdict": "own",
+  "about": "Netatalk AFP file server",
+  "answer": "Netatalk AFP file server"
+ },
+ "powerline-daemon\tpowerline": {
+  "title": "powerline",
+  "verdict": "parent",
+  "about": "Powerline statusline plugin",
+  "answer": "powerline-daemon status line daemon"
+ },
+ "powerline-daemon\tpowerline-networking": {
+  "title": "powerline-networking",
+  "verdict": "namesake",
+  "about": "networking over electrical wiring",
+  "answer": "powerline-daemon status line daemon"
+ },
+ "saslauthd\tsaslauthd": {
+  "title": "saslauthd",
+  "verdict": "own",
+  "about": "saslauthd SASL authentication daemon",
+  "answer": "saslauthd SASL authentication daemon"
+ },
+ "zabbix_agentd\tzabbix-agent": {
+  "title": "zabbix-agent",
+  "verdict": "own",
+  "about": "Zabbix agent monitoring target software",
+  "answer": "Zabbix agent daemon"
+ },
+ "InternetSharing\tinternet-sharing": {
+  "title": "internet-sharing",
+  "verdict": "parent",
+  "about": "Sharing internet connection with other devices",
+  "answer": "macOS Internet Sharing daemon (InternetSharing)"
+ },
+ "ibus-daemon\tibus": {
+  "title": "ibus",
+  "verdict": "parent",
+  "about": "IBus input method framework",
+  "answer": "IBus input method daemon"
+ },
+ "victoria-metrics\tvictoriametrics": {
+  "title": "victoriametrics",
+  "verdict": "own",
+  "about": "VictoriaMetrics time series database",
+  "answer": "VictoriaMetrics time series database server"
+ },
+ "incrond\tincron": {
+  "title": "incron",
+  "verdict": "own",
+  "about": "incron inotify-based cron system",
+  "answer": "incrond, inotify cron daemon"
+ },
+ "incrond\tincrond": {
+  "title": "incrond",
+  "verdict": "own",
+  "about": "incrond inotify-triggered cron daemon",
+  "answer": "incrond, inotify cron daemon"
+ },
+ "connmand\tconnman": {
+  "title": "connman",
+  "verdict": "own",
+  "about": "ConnMan Linux internet connection manager",
+  "answer": "connmand, ConnMan connection manager daemon"
+ },
+ "imapd\tcourier-imap": {
+  "title": "courier-imap",
+  "verdict": "own",
+  "about": "Courier IMAP server",
+  "answer": "Courier IMAP daemon (imapd)"
+ },
+ "auditd\tauditd": {
+  "title": "auditd",
+  "verdict": "own",
+  "about": "auditd, Linux Auditing System userspace daemon",
+  "answer": "Linux audit daemon auditd"
+ },
+ "auditd\tlinux-audit": {
+  "title": "linux-audit",
+  "verdict": "parent",
+  "about": "Linux Audit standard and auditing tools",
+  "answer": "Linux audit daemon auditd"
+ },
+ "runit\trunit": {
+  "title": "runit",
+  "verdict": "own",
+  "about": "runit init/supervision tools or RUnit R package",
+  "answer": "runit service supervision suite"
+ },
+ "prometheus-pushgateway\tprometheus-pushgateway": {
+  "title": "prometheus-pushgateway",
+  "verdict": "own",
+  "about": "Prometheus Pushgateway metrics push service",
+  "answer": "Prometheus Pushgateway"
+ },
+ "acpid\tacpid": {
+  "title": "acpid",
+  "verdict": "own",
+  "about": "acpid power-event daemon",
+  "answer": "acpid, ACPI event daemon"
+ },
+ "snmptrapd\tsnmptrapd": {
+  "title": "snmptrapd",
+  "verdict": "own",
+  "about": "snmptrapd SNMP trap receiver",
+  "answer": "snmptrapd SNMP trap daemon"
+ },
+ "systemd-timesyncd\tsystemd-timesyncd": {
+  "title": "systemd-timesyncd",
+  "verdict": "own",
+  "about": "systemd's timesyncd time synchronization service",
+  "answer": "systemd-timesyncd NTP client daemon"
+ },
+ "swupdate\tswupdate": {
+  "title": "swupdate",
+  "verdict": "own",
+  "about": "SWUpdate embedded software update framework",
+  "answer": "SWUpdate embedded Linux update daemon"
+ },
+ "sympa\tsympa": {
+  "title": "sympa",
+  "verdict": "own",
+  "about": "Sympa mailing list software",
+  "answer": "Sympa mailing list server"
+ },
+ "opensmtpd\topensmtpd": {
+  "title": "opensmtpd",
+  "verdict": "own",
+  "about": "OpenSMTPD SMTP server",
+  "answer": "OpenSMTPD SMTP server daemon"
+ },
+ "transmission-daemon\ttransmission-daemon": {
+  "title": "transmission-daemon",
+  "verdict": "own",
+  "about": "Transmission BitTorrent daemon",
+  "answer": "Transmission BitTorrent daemon"
+ },
+ "epmd\tepmd": {
+  "title": "epmd",
+  "verdict": "own",
+  "about": "epmd Erlang distribution name server",
+  "answer": "Erlang Port Mapper Daemon (epmd)"
+ },
+ "tinydns\ttinydns": {
+  "title": "tinydns",
+  "verdict": "own",
+  "about": "djbdns tinydns authoritative DNS server",
+  "answer": "tinydns authoritative DNS server"
+ },
+ "jackd\tjackd": {
+  "title": "jackd",
+  "verdict": "own",
+  "about": "jackd JACK audio server",
+  "answer": "JACK audio server daemon (jackd)"
+ },
+ "knockd\tknockd": {
+  "title": "knockd",
+  "verdict": "own",
+  "about": "knockd port-knocking server",
+  "answer": "knockd port-knock server"
+ },
+ "varnishncsa\tvarnishncsa": {
+  "title": "varnishncsa",
+  "verdict": "own",
+  "about": "varnishncsa Varnish NCSA-format logging tool",
+  "answer": "varnishncsa Varnish log daemon"
+ },
+ "dlt-daemon\tdlt-daemon": {
+  "title": "dlt-daemon",
+  "verdict": "own",
+  "about": "DLT-daemon diagnostic log and trace",
+  "answer": "DLT daemon (AUTOSAR logging)"
+ },
+ "opendmarc\topendmarc": {
+  "title": "opendmarc",
+  "verdict": "own",
+  "about": "OpenDMARC DMARC email authentication filter",
+  "answer": "OpenDMARC milter daemon"
+ },
+ "notify-osd\tnotify-osd": {
+  "title": "notify-osd",
+  "verdict": "own",
+  "about": "Ubuntu notify-osd notification daemon",
+  "answer": "Ubuntu notify-osd notification daemon"
+ },
+ "psad\tpsad": {
+  "title": "psad",
+  "verdict": "own",
+  "about": "psad Port Scan Attack Detector",
+  "answer": "psad port scan attack detector"
+ },
+ "prometheus-postgres-exporter\tprometheus-postgres-exporter": {
+  "title": "prometheus-postgres-exporter",
+  "verdict": "own",
+  "about": "Prometheus exporter for PostgreSQL metrics",
+  "answer": "Prometheus PostgreSQL exporter"
+ },
+ "jabberd\tjabberd2": {
+  "title": "jabberd2",
+  "verdict": "own",
+  "about": "jabberd2 XMPP server",
+  "answer": "jabberd XMPP server daemon"
+ }
+}

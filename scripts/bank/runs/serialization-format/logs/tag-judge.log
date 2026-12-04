@@ -1,0 +1,31 @@
+--- sonnet call, 4s, exit 0, prompt 4025 chars, stdout 1092 chars
+{"1": {"verdict": "own", "about": "HDF5 binary file format for numerical data"},
+"2": {"verdict": "own", "about": "CBOR binary data format, RFC 8949"},
+"3": {"verdict": "own", "about": "ASN.1 data specification language and encoding rules"},
+"4": {"verdict": "own", "about": "Hessian binary web service protocol"},
+"5": {"verdict": "own", "about": "SGML markup language standard, XML/HTML precursor"},
+"6": {"verdict": "own", "about": "WDDX XML dialect for data exchange"},
+"7": {"verdict": "own", "about": "SAP IDoc business document format"},
+"8": {"verdict": "own", "about": "D-Bus message bus inter-process communication"},
+"9": {"verdict": "own", "about": "D-Bus message bus system for IPC"},
+"10": {"verdict": "own", "about": "NetCDF binary array-oriented scientific data format"},
+"11": {"verdict": "own", "about": "UN/EDIFACT international EDI standard"},
+"12": {"verdict": "own", "about": "Fast Infoset binary XML encoding"},
+"13": {"verdict": "own", "about": "Hjson human-friendly JSON-based config format"},
+"14": {"verdict": "own", "about": "JSON5 flexible JSON superset syntax"}}
+stderr: usage: 2954 in, 472 out
+--- sonnet call, 5s, exit 0, prompt 4771 chars, stdout 1702 chars
+49)", "verdict": "own"},
+"3": {"answer": "ASN.1 data specification and encoding rules", "about": "ASN.1 specification language and encoding rules", "verdict": "own"},
+"4": {"answer": "Hessian binary serialization protocol", "about": "Hessian binary web services protocol", "verdict": "own"},
+"5": {"answer": "SGML markup language", "about": "Standard Generalized Markup Language, XML/HTML precursor", "verdict": "own"},
+"6": {"answer": "WDDX XML data exchange format", "about": "WDDX XML dialect for web services", "verdict": "own"},
+"7": {"answer": "SAP IDoc document format", "about": "SAP IDoc business transaction data format", "verdict": "own"},
+"8": {"answer": "D-Bus message protocol wire format", "about": "D-Bus message bus system for IPC", "verdict": "parent"},
+"9": {"answer": "D-Bus message protocol wire format", "about": "D-Bus message bus system for IPC", "verdict": "parent"},
+"10": {"answer": "NetCDF array-oriented scientific data format", "about": "NetCDF binary scientific data file format", "verdict": "own"},
+"11": {"answer": "UN/EDIFACT EDI standard", "about": "UN/EDIFACT international EDI standard", "verdict": "own"},
+"12": {"answer": "Fast Infoset binary XML encoding", "about": "Fast Infoset binary XML Infoset encoding", "verdict": "own"},
+"13": {"answer": "Hjson, human-friendly JSON", "about": "Hjson configuration format based on JSON", "verdict": "own"},
+"14": {"answer": "JSON5, flexible JSON superset", "about": "JSON5 superset of JSON standard", "verdict": "own"}}
+stderr: usage: 3230 in, 726 out

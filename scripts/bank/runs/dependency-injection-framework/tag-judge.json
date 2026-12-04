@@ -1,0 +1,170 @@
+{
+ "Lamar\tlamar": {
+  "title": "lamar",
+  "verdict": "own",
+  "about": "Lamar C# IoC container library",
+  "answer": "Lamar IoC container for .NET"
+ },
+ "Spring.Net\tspring.net": {
+  "title": "spring.net",
+  "verdict": "own",
+  "about": "Spring.NET application framework for .NET",
+  "answer": "Spring.NET application framework with DI"
+ },
+ "Angular injector\tangular-di": {
+  "title": "angular-di",
+  "verdict": "own",
+  "about": "Angular's dependency injection system",
+  "answer": "Angular dependency injection system"
+ },
+ "Angular injector\tangular-injector": {
+  "title": "angular-injector",
+  "verdict": "own",
+  "about": "Angular's injector, dependency injection",
+  "answer": "Angular dependency injection system"
+ },
+ "InversifyJS\tinversifyjs": {
+  "title": "inversifyjs",
+  "verdict": "own",
+  "about": "InversifyJS IoC container",
+  "answer": "InversifyJS IoC container for TypeScript"
+ },
+ "Weld\tjboss-weld": {
+  "title": "jboss-weld",
+  "verdict": "own",
+  "about": "Weld, CDI reference implementation",
+  "answer": "Weld, CDI reference implementation"
+ },
+ "Micronaut\tmicronaut": {
+  "title": "micronaut",
+  "verdict": "own",
+  "about": "Micronaut JVM microservice framework",
+  "answer": "Micronaut JVM framework with DI"
+ },
+ "tsyringe\ttsyringe": {
+  "title": "tsyringe",
+  "verdict": "own",
+  "about": "tsyringe dependency injection container",
+  "answer": "tsyringe TypeScript DI container"
+ },
+ "DryIoc\tdryioc": {
+  "title": "dryioc",
+  "verdict": "own",
+  "about": "DryIoc .NET IoC container",
+  "answer": "DryIoc .NET IoC container"
+ },
+ "LightInject\tlight-inject": {
+  "title": "light-inject",
+  "verdict": "own",
+  "about": "LightInject .NET IoC container",
+  "answer": "LightInject .NET IoC container"
+ },
+ "lagom\tlagom": {
+  "title": "lagom",
+  "verdict": "own",
+  "about": "Lagom JVM microservices framework",
+  "answer": "Lagom microservices framework (JVM)"
+ },
+ "StructureMap\tstructuremap": {
+  "title": "structuremap",
+  "verdict": "own",
+  "about": "StructureMap .NET DI container",
+  "answer": "StructureMap .NET DI container"
+ },
+ "Swinject\tswinject": {
+  "title": "swinject",
+  "verdict": "own",
+  "about": "Swinject Swift DI framework",
+  "answer": "Swinject Swift DI framework"
+ },
+ "PHP-DI\tphp-di": {
+  "title": "php-di",
+  "verdict": "own",
+  "about": "PHP-DI dependency injection container",
+  "answer": "PHP-DI dependency injection container"
+ },
+ "Simple Injector\tsimple-injector": {
+  "title": "simple-injector",
+  "verdict": "own",
+  "about": "Simple Injector .NET DI library",
+  "answer": "Simple Injector .NET DI library"
+ },
+ "Disco\tdisco": {
+  "title": "disco",
+  "verdict": "namesake",
+  "about": "Disco MapReduce distributed computing framework",
+  "answer": "Disco, Java DI framework (Disco)"
+ },
+ "Pico Container\tpicocontainer": {
+  "title": "picocontainer",
+  "verdict": "own",
+  "about": "PicoContainer IoC container",
+  "answer": "PicoContainer IoC container"
+ },
+ "JBoss Seam\tjboss-seam": {
+  "title": "jboss-seam",
+  "verdict": "own",
+  "about": "JBoss Seam web application framework",
+  "answer": "JBoss Seam, Java application framework with DI"
+ },
+ "Scaldi\tscaldi": {
+  "title": "scaldi",
+  "verdict": "own",
+  "about": "Scaldi Scala DI library",
+  "answer": "Scaldi Scala DI library"
+ },
+ "katana\tkatana": {
+  "title": "katana",
+  "verdict": "namesake",
+  "about": "Katana, Microsoft OWIN components",
+  "answer": "Katana, Ninject-style DI framework"
+ },
+ "metro\tmicrosoft-metro": {
+  "title": "microsoft-metro",
+  "verdict": "namesake",
+  "about": "Microsoft Metro design language",
+  "answer": "Metro, Java DI framework"
+ },
+ "metro\tmodern-ui": {
+  "title": "modern-ui",
+  "verdict": "namesake",
+  "about": "Windows 8 Modern UI design language",
+  "answer": "Metro, Java DI framework"
+ },
+ "Ninject\tninject": {
+  "title": "ninject",
+  "verdict": "own",
+  "about": "Ninject .NET DI framework",
+  "answer": "Ninject .NET DI framework"
+ },
+ "Castle MicroKernel\tmicrokernel": {
+  "title": "microkernel",
+  "verdict": "namesake",
+  "about": "Microkernel operating system architecture",
+  "answer": "Castle MicroKernel, Windsor's DI core"
+ },
+ "laminas-servicemanager\tzend-servicemanager": {
+  "title": "zend-servicemanager",
+  "verdict": "own",
+  "about": "Zend/Laminas ServiceManager",
+  "answer": "Zend/Laminas ServiceManager DI container"
+ },
+ "TypeDI\ttypedi": {
+  "title": "typedi",
+  "verdict": "own",
+  "about": "TypeDI dependency injection tool",
+  "answer": "TypeDI TypeScript DI tool"
+ },
+ "Awilix\tawilix": {
+  "title": "awilix",
+  "verdict": "own",
+  "about": "Awilix Node.js DI container",
+  "answer": "Awilix Node.js DI container"
+ },
+ "MacWire\tmacwire": {
+  "title": "macwire",
+  "verdict": "own",
+  "about": "MacWire Scala DI library",
+  "answer": "MacWire Scala DI library"
+ }
+}

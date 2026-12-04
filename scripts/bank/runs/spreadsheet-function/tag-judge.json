@@ -1,0 +1,74 @@
+{
+ "COLUMNS\tcolumns": {
+  "title": "columns",
+  "verdict": "parent",
+  "about": "Vertical groups of entries in tables or matrices",
+  "answer": "COLUMNS spreadsheet function (returns column count)"
+ },
+ "ROWS\trow": {
+  "title": "row",
+  "verdict": "parent",
+  "about": "Horizontal line of cells in a table",
+  "answer": "ROWS spreadsheet function (returns row count)"
+ },
+ "POISSON\tpoisson": {
+  "title": "poisson",
+  "verdict": "parent",
+  "about": "Poisson statistical probability distribution",
+  "answer": "POISSON spreadsheet function (Poisson distribution)"
+ },
+ "IMPORTRANGE\tgoogle-sheets-formula": {
+  "title": "google-sheets-formula",
+  "verdict": "parent",
+  "about": "Google Sheets formula questions",
+  "answer": "IMPORTRANGE Google Sheets function"
+ },
+ "GOOGLEFINANCE\tgoogle-finance": {
+  "title": "google-finance",
+  "verdict": "parent",
+  "about": "Google Finance stock tracking service",
+  "answer": "GOOGLEFINANCE Google Sheets function"
+ },
+ "MAXIFS\tmaxifs": {
+  "title": "maxifs",
+  "verdict": "own",
+  "about": "Excel MAXIFS function",
+  "answer": "MAXIFS Excel function"
+ },
+ "XIRR\txirr": {
+  "title": "xirr",
+  "verdict": "own",
+  "about": "Excel XIRR internal rate of return formula",
+  "answer": "XIRR Excel function"
+ },
+ "DCOUNT\tdcount": {
+  "title": "dcount",
+  "verdict": "own",
+  "about": "DCOUNT spreadsheet database function",
+  "answer": "DCOUNT Excel database function"
+ },
+ "AREAS\tarea": {
+  "title": "area",
+  "verdict": "namesake",
+  "about": "Area, extent of a 2D surface",
+  "answer": "AREAS spreadsheet function (counts areas in reference)"
+ },
+ "GROUPBY\tgroup-by": {
+  "title": "group-by",
+  "verdict": "namesake",
+  "about": "SQL and pandas GROUP BY aggregation",
+  "answer": "GROUPBY Excel function"
+ },
+ "UNICODE\tunicode": {
+  "title": "unicode",
+  "verdict": "parent",
+  "about": "Unicode text encoding standard",
+  "answer": "UNICODE spreadsheet function (code of first character)"
+ },
+ "UNICHAR\tunichar": {
+  "title": "unichar",
+  "verdict": "own",
+  "about": "UNICHAR function, Unicode character from number",
+  "answer": "UNICHAR spreadsheet function"
+ }
+}

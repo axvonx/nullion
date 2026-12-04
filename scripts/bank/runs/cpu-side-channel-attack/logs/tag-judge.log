@@ -1,0 +1,9 @@
+--- sonnet call, 1s, exit 0, prompt 1620 chars, stdout 162 chars
+{"1": {"verdict": "namesake", "about": "Arch Linux package manager"}, "2": {"verdict": "namesake", "about": "R package for htmlwidgets cross-widget interaction"}}
+stderr: usage: 2012 in, 72 out
+--- sonnet call, 2s, exit 0, prompt 2065 chars, stdout 160 chars
+{"1": {"verdict": "namesake", "about": "Arch Linux package manager"}, "2": {"verdict": "namesake", "about": "Crosstalk R package for htmlwidgets interactions"}}
+stderr: usage: 2172 in, 73 out
+--- sonnet call, 2s, exit 0, prompt 2366 chars, stdout 291 chars
+{"1": {"answer": "PACMAN, ARM pointer authentication side-channel attack", "about": "Arch Linux package manager", "verdict": "namesake"}, "2": {"answer": "CrossTalk, Intel SRBDS CPU side-channel attack", "about": "R package for htmlwidgets cross-widget interactions", "verdict": "namesake"}}
+stderr: usage: 2288 in, 129 out

@@ -1,0 +1,302 @@
+{
+ "inverted index\tinverted-index": {
+  "title": "inverted-index",
+  "verdict": "own",
+  "about": "inverted index data structure for full-text search",
+  "answer": "inverted index"
+ },
+ "call graph\tcall-graph": {
+  "title": "call-graph",
+  "verdict": "own",
+  "about": "graph of calls between functions in a program",
+  "answer": "call graph"
+ },
+ "control flow graph\tcontrol-flow-graph": {
+  "title": "control-flow-graph",
+  "verdict": "own",
+  "about": "graph of all execution paths through a program",
+  "answer": "control flow graph"
+ },
+ "segment tree\tsegment-tree": {
+  "title": "segment-tree",
+  "verdict": "own",
+  "about": "tree for interval update/query operations on arrays",
+  "answer": "segment tree"
+ },
+ "suffix tree\tsuffix-tree": {
+  "title": "suffix-tree",
+  "verdict": "own",
+  "about": "tree storing all suffixes of a string",
+  "answer": "suffix tree"
+ },
+ "suffix array\tsuffix-array": {
+  "title": "suffix-array",
+  "verdict": "own",
+  "about": "sorted array of all suffixes of a string",
+  "answer": "suffix array"
+ },
+ "splay tree\tsplay-tree": {
+  "title": "splay-tree",
+  "verdict": "own",
+  "about": "self-adjusting binary search tree",
+  "answer": "splay tree"
+ },
+ "k-d tree\tkdtree": {
+  "title": "kdtree",
+  "verdict": "own",
+  "about": "k-dimensional tree for multidimensional point storage",
+  "answer": "k-d tree"
+ },
+ "quadtree\tquadtree": {
+  "title": "quadtree",
+  "verdict": "own",
+  "about": "tree partitioning 2D space into quadrants",
+  "answer": "quadtree"
+ },
+ "octree\toctree": {
+  "title": "octree",
+  "verdict": "own",
+  "about": "tree where each node has eight children",
+  "answer": "octree"
+ },
+ "R-tree\tr-tree": {
+  "title": "r-tree",
+  "verdict": "own",
+  "about": "spatial index using bounding rectangles",
+  "answer": "R-tree"
+ },
+ "interval tree\tinterval-tree": {
+  "title": "interval-tree",
+  "verdict": "own",
+  "about": "tree for finding overlapping intervals",
+  "answer": "interval tree"
+ },
+ "count-min sketch\tcount-min-sketch": {
+  "title": "count-min-sketch",
+  "verdict": "own",
+  "about": "probabilistic structure for frequent items in streams",
+  "answer": "count-min sketch"
+ },
+ "HyperLogLog\thyperloglog": {
+  "title": "hyperloglog",
+  "verdict": "own",
+  "about": "approximate distinct-count algorithm",
+  "answer": "HyperLogLog"
+ },
+ "DAWG\tdawg": {
+  "title": "dawg",
+  "verdict": "own",
+  "about": "directed acyclic word graph for string sets",
+  "answer": "DAWG"
+ },
+ "partition table\tpartition-table": {
+  "title": "partition-table",
+  "verdict": "own",
+  "about": "table describing disk partitions",
+  "answer": "partition table"
+ },
+ "jump table\tjump-table": {
+  "title": "jump-table",
+  "verdict": "own",
+  "about": "table of branch instructions for control transfer",
+  "answer": "jump table"
+ },
+ "LinkedHashMap\tlinkedhashmap": {
+  "title": "linkedhashmap",
+  "verdict": "own",
+  "about": "Java hash table and linked list Map implementation",
+  "answer": "LinkedHashMap"
+ },
+ "Multimap\tmultimap": {
+  "title": "multimap",
+  "verdict": "own",
+  "about": "map container allowing duplicate keys",
+  "answer": "Multimap"
+ },
+ "Multiset\tmultiset": {
+  "title": "multiset",
+  "verdict": "own",
+  "about": "set generalization allowing repeated elements",
+  "answer": "Multiset"
+ },
+ "Variable-length array\tvariable-length-array": {
+  "title": "variable-length-array",
+  "verdict": "own",
+  "about": "C99 array with non-constant size",
+  "answer": "variable-length array"
+ },
+ "Ternary search tree\tternary-search-tree": {
+  "title": "ternary-search-tree",
+  "verdict": "own",
+  "about": "tree for storing strings by prefix",
+  "answer": "ternary search tree"
+ },
+ "Ternary tree\tternary-tree": {
+  "title": "ternary-tree",
+  "verdict": "own",
+  "about": "tree with at most three children per node",
+  "answer": "ternary tree"
+ },
+ "Scene graph\tscenegraph": {
+  "title": "scenegraph",
+  "verdict": "own",
+  "about": "graph structure arranging a graphical scene",
+  "answer": "scene graph"
+ },
+ "Binary decision diagram\tbinary-decision-diagram": {
+  "title": "binary-decision-diagram",
+  "verdict": "own",
+  "about": "data structure representing Boolean functions",
+  "answer": "binary decision diagram"
+ },
+ "Sparse matrix\tsparse-matrix": {
+  "title": "sparse-matrix",
+  "verdict": "own",
+  "about": "matrix not storing every entry explicitly",
+  "answer": "sparse matrix"
+ },
+ "Bitboard\tbitboard": {
+  "title": "bitboard",
+  "verdict": "own",
+  "about": "bit-based board game state data structure",
+  "answer": "bitboard"
+ },
+ "MinHash\tminhash": {
+  "title": "minhash",
+  "verdict": "own",
+  "about": "probabilistic hashing estimating set similarity",
+  "answer": "MinHash"
+ },
+ "Routing table\trouting-table": {
+  "title": "routing-table",
+  "verdict": "own",
+  "about": "network routing table data",
+  "answer": "routing table"
+ },
+ "Fenwick tree\tbinary-indexed-tree": {
+  "title": "binary-indexed-tree",
+  "verdict": "own",
+  "about": "binary indexed tree for cumulative sums",
+  "answer": "Fenwick tree"
+ },
+ "Fenwick tree\tfenwick-tree": {
+  "title": "fenwick-tree",
+  "verdict": "own",
+  "about": "binary indexed tree for cumulative frequencies",
+  "answer": "Fenwick tree"
+ },
+ "treap\ttreap": {
+  "title": "treap",
+  "verdict": "own",
+  "about": "binary search tree with random heap priorities",
+  "answer": "treap"
+ },
+ "Fibonacci heap\tfibonacci-heap": {
+  "title": "fibonacci-heap",
+  "verdict": "own",
+  "about": "priority queue with amortized O(1) operations",
+  "answer": "Fibonacci heap"
+ },
+ "binomial heap\tbinomial-heap": {
+  "title": "binomial-heap",
+  "verdict": "own",
+  "about": "priority queue as forest of binomial trees",
+  "answer": "binomial heap"
+ },
+ "pairing heap\tpairing-heap": {
+  "title": "pairing-heap",
+  "verdict": "own",
+  "about": "self-adjusting heap supporting decrease-key",
+  "answer": "pairing heap"
+ },
+ "XArray\tpython-xarray": {
+  "title": "python-xarray",
+  "verdict": "own",
+  "about": "Python N-D labeled arrays library",
+  "answer": "XArray"
+ },
+ "finger tree\tfinger-tree": {
+  "title": "finger-tree",
+  "verdict": "own",
+  "about": "functional tree with amortized constant finger access",
+  "answer": "finger tree"
+ },
+ "2-3 tree\t2-3-tree": {
+  "title": "2-3-tree",
+  "verdict": "own",
+  "about": "tree with 2-nodes and 3-nodes",
+  "answer": "2-3 tree"
+ },
+ "2-3-4 tree\t2-3-4-tree": {
+  "title": "2-3-4-tree",
+  "verdict": "own",
+  "about": "self-balancing tree with 2-, 3-, 4-nodes",
+  "answer": "2-3-4 tree"
+ },
+ "XOR linked list\txor-linkedlist": {
+  "title": "xor-linkedlist",
+  "verdict": "own",
+  "about": "linked list using XORed pointers",
+  "answer": "XOR linked list"
+ },
+ "string table\tstring-table": {
+  "title": "string-table",
+  "verdict": "own",
+  "about": "table of strings, e.g. interned or symbol strings",
+  "answer": "string table"
+ },
+ "concurrent skip list\tconcurrentskiplistmap": {
+  "title": "concurrentskiplistmap",
+  "verdict": "own",
+  "about": "Java ConcurrentSkipListMap concurrent skip list",
+  "answer": "concurrent skip list"
+ },
+ "CopyOnWriteArrayList\tcopyonwritearraylist": {
+  "title": "copyonwritearraylist",
+  "verdict": "own",
+  "about": "Java copy-on-write List implementation",
+  "answer": "CopyOnWriteArrayList"
+ },
+ "Range tree\trange-tree": {
+  "title": "range-tree",
+  "verdict": "own",
+  "about": "tree for fast range queries",
+  "answer": "range tree"
+ },
+ "SimHash\tsimhash": {
+  "title": "simhash",
+  "verdict": "own",
+  "about": "hash algorithm for detecting similarity",
+  "answer": "SimHash"
+ },
+ "Leftist tree\tleftist-tree": {
+  "title": "leftist-tree",
+  "verdict": "own",
+  "about": "leftist heap-ordered tree data structure",
+  "answer": "leftist tree"
+ },
+ "min-max heap\tminmax-heap": {
+  "title": "minmax-heap",
+  "verdict": "own",
+  "about": "double-ended priority queue on binary tree",
+  "answer": "min-max heap"
+ },
+ "hlist\thlist": {
+  "title": "hlist",
+  "verdict": "own",
+  "about": "heterogeneous list with compile-time types",
+  "answer": "HList"
+ },
+ "plist\tplist": {
+  "title": "plist",
+  "verdict": "namesake",
+  "about": "Apple Property List serialized-object files",
+  "answer": "plist"
+ },
+ "Judy array\tjudy-array": {
+  "title": "judy-array",
+  "verdict": "own",
+  "about": "sparse associative array data structure",
+  "answer": "Judy array"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "Sorting network\tsorting-network": {
+  "title": "sorting-network",
+  "verdict": "own",
+  "about": "Sorting networks, comparator networks for sorting small arrays",
+  "answer": "Sorting network of comparators"
+ },
+ "introsort\tintrosort": {
+  "title": "introsort",
+  "verdict": "own",
+  "about": "Introsort (introspective sort) algorithm",
+  "answer": "Introsort, hybrid quicksort/heapsort algorithm"
+ },
+ "cycle sort\tcycle-sort": {
+  "title": "cycle-sort",
+  "verdict": "own",
+  "about": "Cycle sort algorithm",
+  "answer": "Cycle sort, in-place minimal-write sorting algorithm"
+ }
+}

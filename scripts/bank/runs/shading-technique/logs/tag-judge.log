@@ -1,0 +1,6 @@
+--- sonnet call, 1s, exit 0, prompt 1578 chars, stdout 88 chars
+{"1": {"verdict": "own", "about": "Ray tracing method for photorealistic 3D rendering"}}
+stderr: usage: 1978 in, 41 out
+--- sonnet call, 2s, exit 0, prompt 2324 chars, stdout 163 chars
+{"1": {"answer": "ray tracing, a rendering technique simulating light rays", "about": "ray tracing, photorealistic 3D rendering via light rays", "verdict": "own"}}
+stderr: usage: 2254 in, 67 out

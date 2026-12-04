@@ -1,0 +1,50 @@
+{
+ "DFA\tdfa": {
+  "title": "dfa",
+  "verdict": "namesake",
+  "about": "deterministic finite automaton, model of computation",
+  "answer": "DFA video codec? (Dirac?)"
+ },
+ "AGM\tagm": {
+  "title": "agm",
+  "verdict": "own",
+  "about": "AGM, unclear; likely AmuseGraphics Movie format",
+  "answer": "AmuseGraphics Movie video codec"
+ },
+ "Theora\togg-theora": {
+  "title": "ogg-theora",
+  "verdict": "own",
+  "about": "Theora video codec in Ogg container",
+  "answer": "Theora video codec"
+ },
+ "Theora\ttheora": {
+  "title": "theora",
+  "verdict": "own",
+  "about": "Theora video codec",
+  "answer": "Theora video codec"
+ },
+ "Lagarith\tlag": {
+  "title": "lag",
+  "verdict": "namesake",
+  "about": "lag, delay or high latency",
+  "answer": "Lagarith lossless video codec"
+ },
+ "Fraps\tfraps": {
+  "title": "fraps",
+  "verdict": "parent",
+  "about": "Fraps screen capture and recording software",
+  "answer": "Fraps video codec"
+ },
+ "AVS\tavs": {
+  "title": "avs",
+  "verdict": "own",
+  "about": "Audio Video Standard compression standard",
+  "answer": "AVS video coding standard"
+ },
+ "EVC\tevc": {
+  "title": "evc",
+  "verdict": "namesake",
+  "about": "eMbedded Visual C++",
+  "answer": "EVC, Essential Video Coding"
+ }
+}

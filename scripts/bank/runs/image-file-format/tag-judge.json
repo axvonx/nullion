@@ -1,0 +1,176 @@
+{
+ "EPS\teps": {
+  "title": "eps",
+  "verdict": "own",
+  "about": "Encapsulated PostScript file format",
+  "answer": "Encapsulated PostScript image format"
+ },
+ "EPS\tept": {
+  "title": "ept",
+  "verdict": "namesake",
+  "about": "Intel extended page tables, virtualization address translation",
+  "answer": "Encapsulated PostScript image format"
+ },
+ "TGA\ttga": {
+  "title": "tga",
+  "verdict": "own",
+  "about": "Truevision TGA raster image format",
+  "answer": "Truevision TGA (Targa) image format"
+ },
+ "WMF\twmf": {
+  "title": "wmf",
+  "verdict": "own",
+  "about": "Windows Metafile image format",
+  "answer": "Windows Metafile image format"
+ },
+ "JPEG 2000\tjpeg2000": {
+  "title": "jpeg2000",
+  "verdict": "own",
+  "about": "JPEG 2000 image format",
+  "answer": "JPEG 2000 image format"
+ },
+ "DDS\tdata-distribution-service": {
+  "title": "data-distribution-service",
+  "verdict": "namesake",
+  "about": "OMG Data Distribution Service middleware standard",
+  "answer": "DirectDraw Surface texture image format"
+ },
+ "DDS\tdds": {
+  "title": "dds",
+  "verdict": "own",
+  "about": "DDS files, most plausibly DirectDraw Surface textures",
+  "answer": "DirectDraw Surface texture image format"
+ },
+ "DNG\tdng": {
+  "title": "dng",
+  "verdict": "own",
+  "about": "Adobe Digital Negative raw image format",
+  "answer": "Adobe Digital Negative raw format"
+ },
+ "PPM\tppm": {
+  "title": "ppm",
+  "verdict": "own",
+  "about": "Portable Pixmap image format (Netpbm)",
+  "answer": "Portable Pixmap image format"
+ },
+ "OpenEXR\topenexr": {
+  "title": "openexr",
+  "verdict": "own",
+  "about": "OpenEXR HDR image format",
+  "answer": "OpenEXR HDR image format"
+ },
+ "PGF\tpgf": {
+  "title": "pgf",
+  "verdict": "namesake",
+  "about": "PGF TeX graphics macro package (TikZ)",
+  "answer": "Progressive Graphics File image format"
+ },
+ "FITS\tfits": {
+  "title": "fits",
+  "verdict": "own",
+  "about": "FITS astronomical data file format",
+  "answer": "FITS astronomical image format"
+ },
+ "EMF\teclipse-emf": {
+  "title": "eclipse-emf",
+  "verdict": "namesake",
+  "about": "Eclipse Modeling Framework",
+  "answer": "Enhanced Metafile image format"
+ },
+ "EMF\temf": {
+  "title": "emf",
+  "verdict": "own",
+  "about": "Enhanced Metafile image format",
+  "answer": "Enhanced Metafile image format"
+ },
+ "GEM IMG\timage": {
+  "title": "image",
+  "verdict": "parent",
+  "about": "images in code: loading, saving, display",
+  "answer": "GEM IMG raster image format"
+ },
+ "GEM IMG\timg": {
+  "title": "img",
+  "verdict": "parent",
+  "about": "HTML img element or image files generally",
+  "answer": "GEM IMG raster image format"
+ },
+ "SGI RGB\tsgi": {
+  "title": "sgi",
+  "verdict": "parent",
+  "about": "Silicon Graphics company, hardware and IRIX",
+  "answer": "SGI RGB image format"
+ },
+ "VML\tvml": {
+  "title": "vml",
+  "verdict": "own",
+  "about": "Vector Markup Language, XML vector format",
+  "answer": "Vector Markup Language image format"
+ },
+ "CDR\tcd-r": {
+  "title": "cd-r",
+  "verdict": "namesake",
+  "about": "Recordable compact disc CD-R",
+  "answer": "CorelDRAW CDR graphics file format"
+ },
+ "CDR\tcdr": {
+  "title": "cdr",
+  "verdict": "namesake",
+  "about": "Lisp cdr list operation",
+  "answer": "CorelDRAW CDR graphics file format"
+ },
+ "PGM\tpgm": {
+  "title": "pgm",
+  "verdict": "own",
+  "about": "Portable Graymap grayscale image format",
+  "answer": "Portable Graymap image format"
+ },
+ "APNG\tapng": {
+  "title": "apng",
+  "verdict": "own",
+  "about": "Animated PNG image format",
+  "answer": "Animated PNG image format"
+ },
+ "PBM\tpbm": {
+  "title": "pbm",
+  "verdict": "own",
+  "about": "Portable Bitmap NetPBM image format",
+  "answer": "Portable Bitmap image format"
+ },
+ "PCX\tpcx": {
+  "title": "pcx",
+  "verdict": "own",
+  "about": "PCX image file format",
+  "answer": "PCX image format"
+ },
+ "JPEG XR\tjpeg-xr": {
+  "title": "jpeg-xr",
+  "verdict": "own",
+  "about": "JPEG XR image format",
+  "answer": "JPEG XR image format"
+ },
+ "ICNS\ticns": {
+  "title": "icns",
+  "verdict": "own",
+  "about": "Apple Icon Image format",
+  "answer": "Apple ICNS icon image format"
+ },
+ "BPG\tbpg": {
+  "title": "bpg",
+  "verdict": "own",
+  "about": "Better Portable Graphics image format",
+  "answer": "Better Portable Graphics image format"
+ },
+ "XCF\txcf": {
+  "title": "xcf",
+  "verdict": "own",
+  "about": "GIMP native XCF image format",
+  "answer": "GIMP XCF image format"
+ },
+ "AVS\tavs": {
+  "title": "avs",
+  "verdict": "namesake",
+  "about": "Audio Video Standard, Chinese codec standard",
+  "answer": "AVS image format (Stardent/ImageMagick)"
+ }
+}

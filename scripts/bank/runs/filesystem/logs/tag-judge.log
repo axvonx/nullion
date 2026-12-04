@@ -1,0 +1,35 @@
+--- sonnet call, 4s, exit 0, prompt 3914 chars, stdout 1139 chars
+{"1": {"verdict": "own", "about": "SquashFS read-only compressed filesystem"},
+"2": {"verdict": "own", "about": "autofs on-demand automatic filesystem mounting"},
+"3": {"verdict": "parent", "about": "MINIX operating system, which the filesystem belongs to"},
+"4": {"verdict": "namesake", "about": "Active Directory Federation Services single sign-on"},
+"5": {"verdict": "own", "about": "eCryptfs encrypted stackable filesystem"},
+"6": {"verdict": "own", "about": "UnionFS union mount filesystem"},
+"7": {"verdict": "own", "about": "Oracle Cluster File System 2"},
+"8": {"verdict": "own", "about": "Lustre distributed file system"},
+"9": {"verdict": "own", "about": "UBIFS flash filesystem on Linux UBI"},
+"10": {"verdict": "own", "about": "CephFS, the Ceph distributed filesystem"},
+"11": {"verdict": "own", "about": "debugfs ext2/3/4 filesystem debugger"},
+"12": {"verdict": "own", "about": "JFFS2 log-structured flash filesystem"},
+"13": {"verdict": "own", "about": "VMware VMFS filesystem"},
+"14": {"verdict": "own", "about": "GFS2 Global File System 2 clustering"},
+"15": {"verdict": "own", "about": "F2FS Flash-Friendly File System"}}
+stderr: usage: 2977 in, 516 out
+--- sonnet call, 1s, exit 0, prompt 2183 chars, stdout 170 chars
+{"1": {"verdict": "parent", "about": "MINIX operating system by Tanenbaum"}, "2": {"verdict": "namesake", "about": "Active Directory Federation Services single sign-on"}}
+stderr: usage: 2204 in, 74 out
+--- sonnet call, 5s, exit 0, prompt 4660 chars, stdout 1797 chars
+m", "about": "MINIX operating system by Tanenbaum", "verdict": "parent"},
+"4": {"answer": "ADFS, Acorn Advanced Disc Filing System", "about": "Active Directory Federation Services single sign-on", "verdict": "namesake"},
+"5": {"answer": "eCryptfs encrypted filesystem", "about": "eCryptfs encrypted stackable Linux filesystem", "verdict": "own"},
+"6": {"answer": "UnionFS union mount filesystem", "about": "UnionFS union mount filesystem", "verdict": "own"},
+"7": {"answer": "OCFS2 Oracle Cluster File System 2", "about": "Oracle Cluster File System and OCFS2", "verdict": "own"},
+"8": {"answer": "Lustre distributed filesystem", "about": "Lustre scalable distributed file system", "verdict": "own"},
+"9": {"answer": "UBIFS flash filesystem", "about": "Linux UBI layer and UBIFS for flash", "verdict": "own"},
+"10": {"answer": "CephFS filesystem", "about": "CephFS, the Ceph distributed filesystem", "verdict": "own"},
+"11": {"answer": "debugfs kernel debugging filesystem", "about": "ext2/3/4 filesystem debugger tool", "verdict": "namesake"},
+"12": {"answer": "JFFS2 flash log-structured filesystem", "about": "JFFS2 flash log-structured filesystem", "verdict": "own"},
+"13": {"answer": "VMFS VMware filesystem", "about": "VMware VMFS datastore filesystem", "verdict": "own"},
+"14": {"answer": "GFS2 Global File System 2", "about": "GFS2 Linux cluster filesystem", "verdict": "own"},
+"15": {"answer": "F2FS Flash-Friendly File System", "about": "F2FS flash filesystem for Linux", "verdict": "own"}}
+stderr: usage: 3253 in, 806 out

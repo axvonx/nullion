@@ -1,0 +1,56 @@
+{
+ "Windows Virtual PC\tmicrosoft-virtual-pc": {
+  "title": "microsoft-virtual-pc",
+  "verdict": "own",
+  "about": "Microsoft Virtual PC virtualization program for Windows",
+  "answer": "Windows Virtual PC, Microsoft's desktop virtualization program"
+ },
+ "Windows Virtual PC\tvirtual-pc": {
+  "title": "virtual-pc",
+  "verdict": "own",
+  "about": "Virtual PC virtualization program, developed by Microsoft",
+  "answer": "Windows Virtual PC, Microsoft's desktop virtualization program"
+ },
+ "Windows Virtual PC\twindows-virtual-pc": {
+  "title": "windows-virtual-pc",
+  "verdict": "own",
+  "about": "Windows Virtual PC, formerly Connectix/Microsoft Virtual PC",
+  "answer": "Windows Virtual PC, Microsoft's desktop virtualization program"
+ },
+ "Microsoft Virtual Server\tmicrosoft-virtual-server": {
+  "title": "microsoft-virtual-server",
+  "verdict": "own",
+  "about": "Microsoft Virtual Server virtualization solution",
+  "answer": "Microsoft Virtual Server, Microsoft's server virtualization product"
+ },
+ "Microsoft Virtual Server\tvirtual-server": {
+  "title": "virtual-server",
+  "verdict": "parent",
+  "about": "virtual servers sharing a machine's resources, generally",
+  "answer": "Microsoft Virtual Server, Microsoft's server virtualization product"
+ },
+ "Oracle VM Server\toracle-vm-server": {
+  "title": "oracle-vm-server",
+  "verdict": "own",
+  "about": "Oracle VM, Xen-based server virtualization",
+  "answer": "Oracle VM Server, Xen-based hypervisor"
+ },
+ "Oracle VM Server\toraclevm": {
+  "title": "oraclevm",
+  "verdict": "own",
+  "about": "Oracle VM virtualization products",
+  "answer": "Oracle VM Server, Xen-based hypervisor"
+ },
+ "HAXM\thaxm": {
+  "title": "haxm",
+  "verdict": "own",
+  "about": "Intel Hardware Accelerated Execution Manager",
+  "answer": "HAXM, Intel's hardware accelerated execution manager"
+ },
+ "XCP-ng\txcp-ng": {
+  "title": "xcp-ng",
+  "verdict": "own",
+  "about": "XCP-ng virtualization platform",
+  "answer": "XCP-ng, open-source Xen-based hypervisor"
+ }
+}

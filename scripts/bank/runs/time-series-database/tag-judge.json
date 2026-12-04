@@ -1,0 +1,68 @@
+{
+ "InfluxDB\tinfluxdb": {
+  "title": "influxdb",
+  "verdict": "own",
+  "about": "InfluxDB time series database",
+  "answer": "InfluxDB time-series database"
+ },
+ "Prometheus\tprometheus": {
+  "title": "prometheus",
+  "verdict": "own",
+  "about": "Prometheus monitoring system and its components",
+  "answer": "Prometheus monitoring system and TSDB"
+ },
+ "KairosDB\tkairosdb": {
+  "title": "kairosdb",
+  "verdict": "own",
+  "about": "KairosDB time series database",
+  "answer": "KairosDB time-series database"
+ },
+ "QuestDB\tquestdb": {
+  "title": "questdb",
+  "verdict": "own",
+  "about": "QuestDB SQL database",
+  "answer": "QuestDB time-series database"
+ },
+ "Azure Data Explorer\tazure-data-explorer": {
+  "title": "azure-data-explorer",
+  "verdict": "own",
+  "about": "Azure Data Explorer analytics service",
+  "answer": "Azure Data Explorer (Kusto) database"
+ },
+ "Azure Data Explorer\tkusto": {
+  "title": "kusto",
+  "verdict": "own",
+  "about": "Kusto, Azure Data Explorer's engine/query language",
+  "answer": "Azure Data Explorer (Kusto) database"
+ },
+ "Apache IoTDB\tapache-iotdb": {
+  "title": "apache-iotdb",
+  "verdict": "own",
+  "about": "Apache IoTDB, IoT native database",
+  "answer": "Apache IoTDB time-series database"
+ },
+ "GridDB\tgriddb": {
+  "title": "griddb",
+  "verdict": "own",
+  "about": "GridDB time series database",
+  "answer": "GridDB time-series database"
+ },
+ "DolphinDB\tdolphindb": {
+  "title": "dolphindb",
+  "verdict": "own",
+  "about": "DolphinDB TSDB engine programming",
+  "answer": "DolphinDB time-series database"
+ },
+ "Riak TS\triak-ts": {
+  "title": "riak-ts",
+  "verdict": "own",
+  "about": "Riak TS time series database",
+  "answer": "Riak TS time-series database"
+ },
+ "Warp 10\twarp10": {
+  "title": "warp10",
+  "verdict": "own",
+  "about": "Warp 10 time series platform",
+  "answer": "Warp 10 time-series platform"
+ }
+}

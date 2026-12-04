@@ -1,0 +1,254 @@
+{
+ "FPC\tfreepascal": {
+  "title": "freepascal",
+  "verdict": "own",
+  "about": "Free Pascal compiler",
+  "answer": "Free Pascal Compiler"
+ },
+ "OCaml\tocaml": {
+  "title": "ocaml",
+  "verdict": "parent",
+  "about": "OCaml programming language",
+  "answer": "OCaml compiler"
+ },
+ "Haxe\thaxe": {
+  "title": "haxe",
+  "verdict": "own",
+  "about": "Haxe language and toolkit",
+  "answer": "Haxe compiler"
+ },
+ "Vala\tvala": {
+  "title": "vala",
+  "verdict": "parent",
+  "about": "Vala programming language",
+  "answer": "Vala compiler (valac)"
+ },
+ "Cython\tcython": {
+  "title": "cython",
+  "verdict": "own",
+  "about": "Cython language/compiler for Python C extensions",
+  "answer": "Cython compiler"
+ },
+ "Delphi\tdelphi": {
+  "title": "delphi",
+  "verdict": "parent",
+  "about": "Delphi language, libraries, compiler and IDE",
+  "answer": "Delphi compiler"
+ },
+ "ClojureScript\tclojurescript": {
+  "title": "clojurescript",
+  "verdict": "own",
+  "about": "Clojure dialect compiling to JavaScript",
+  "answer": "ClojureScript compiler"
+ },
+ "Emscripten\temcc": {
+  "title": "emcc",
+  "verdict": "own",
+  "about": "Emscripten compiler's emcc command",
+  "answer": "Emscripten"
+ },
+ "Emscripten\temscripten": {
+  "title": "emscripten",
+  "verdict": "own",
+  "about": "LLVM-to-JavaScript compiler Emscripten",
+  "answer": "Emscripten"
+ },
+ "gfortran\tgfortran": {
+  "title": "gfortran",
+  "verdict": "own",
+  "about": "GNU Fortran compiler",
+  "answer": "gfortran"
+ },
+ "ICC\ticc": {
+  "title": "icc",
+  "verdict": "own",
+  "about": "Intel's C/C++ compilers",
+  "answer": "Intel C++ Compiler (ICC)"
+ },
+ "CoffeeScript\tcoffeescript": {
+  "title": "coffeescript",
+  "verdict": "parent",
+  "about": "CoffeeScript language transpiling to JavaScript",
+  "answer": "CoffeeScript compiler"
+ },
+ "Yosys\tyosys": {
+  "title": "yosys",
+  "verdict": "own",
+  "about": "Open-source Verilog synthesis framework Yosys",
+  "answer": "Yosys"
+ },
+ "Open Watcom\twatcom": {
+  "title": "watcom",
+  "verdict": "own",
+  "about": "Open Watcom C/C++/Fortran compilers",
+  "answer": "Open Watcom"
+ },
+ "Idris 2\tidris2": {
+  "title": "idris2",
+  "verdict": "own",
+  "about": "Idris 2 functional language",
+  "answer": "Idris 2 compiler"
+ },
+ "DJGPP\tdjgpp": {
+  "title": "djgpp",
+  "verdict": "own",
+  "about": "32-bit C/C++ development system for DOS",
+  "answer": "DJGPP"
+ },
+ "QB64\tqb64": {
+  "title": "qb64",
+  "verdict": "own",
+  "about": "QuickBasic-compatible compiler QB64",
+  "answer": "QB64"
+ },
+ "Numba\tnumba": {
+  "title": "numba",
+  "verdict": "own",
+  "about": "NumPy-aware optimizing Python compiler",
+  "answer": "Numba"
+ },
+ "FreeBASIC\tfreebasic": {
+  "title": "freebasic",
+  "verdict": "own",
+  "about": "FreeBASIC compiler",
+  "answer": "FreeBASIC"
+ },
+ "Chez Scheme\tchez-scheme": {
+  "title": "chez-scheme",
+  "verdict": "own",
+  "about": "Chez Scheme dialect/implementation",
+  "answer": "Chez Scheme"
+ },
+ "GnuCOBOL\tgnucobol": {
+  "title": "gnucobol",
+  "verdict": "own",
+  "about": "GnuCOBOL COBOL compiler",
+  "answer": "GnuCOBOL"
+ },
+ "Jython\tjython": {
+  "title": "jython",
+  "verdict": "own",
+  "about": "Python implementation in Java",
+  "answer": "Jython"
+ },
+ "SBCL\tsbcl": {
+  "title": "sbcl",
+  "verdict": "own",
+  "about": "SBCL Common Lisp compiler/implementation",
+  "answer": "Steel Bank Common Lisp"
+ },
+ "CHICKEN\tchicken-scheme": {
+  "title": "chicken-scheme",
+  "verdict": "own",
+  "about": "CHICKEN Scheme compiler",
+  "answer": "CHICKEN Scheme compiler"
+ },
+ "FASM\tfasm": {
+  "title": "fasm",
+  "verdict": "own",
+  "about": "FASM x86 assembler",
+  "answer": "Flat Assembler"
+ },
+ "IL2CPP\til2cpp": {
+  "title": "il2cpp",
+  "verdict": "own",
+  "about": "Unity IL2CPP scripting backend",
+  "answer": "IL2CPP"
+ },
+ "Oxygene\toxygene": {
+  "title": "oxygene",
+  "verdict": "parent",
+  "about": "Oxygene Pascal-based language",
+  "answer": "Oxygene compiler"
+ },
+ "QuickBASIC\tquickbasic": {
+  "title": "quickbasic",
+  "verdict": "own",
+  "about": "Microsoft QuickBASIC",
+  "answer": "QuickBASIC"
+ },
+ "CLISP\tclisp": {
+  "title": "clisp",
+  "verdict": "own",
+  "about": "GNU CLISP Common Lisp implementation",
+  "answer": "CLISP"
+ },
+ "Poly/ML\tpolyml": {
+  "title": "polyml",
+  "verdict": "own",
+  "about": "Poly/ML Standard ML implementation",
+  "answer": "Poly/ML"
+ },
+ "GCL\tgnu-common-lisp": {
+  "title": "gnu-common-lisp",
+  "verdict": "own",
+  "about": "GNU Common Lisp compiler",
+  "answer": "GNU Common Lisp"
+ },
+ "Vyper\tvyper": {
+  "title": "vyper",
+  "verdict": "parent",
+  "about": "Vyper smart contract language",
+  "answer": "Vyper compiler"
+ },
+ "ABCL\tabcl": {
+  "title": "abcl",
+  "verdict": "own",
+  "about": "Common Lisp implementation on JVM",
+  "answer": "Armed Bear Common Lisp"
+ },
+ "CCL\tclozure-cl": {
+  "title": "clozure-cl",
+  "verdict": "own",
+  "about": "Clozure Common Lisp implementation",
+  "answer": "Clozure CL"
+ },
+ "Bigloo\tbigloo": {
+  "title": "bigloo",
+  "verdict": "own",
+  "about": "Bigloo Scheme implementation",
+  "answer": "Bigloo"
+ },
+ "Flang\tflang": {
+  "title": "flang",
+  "verdict": "own",
+  "about": "LLVM Fortran compiler",
+  "answer": "Flang"
+ },
+ "PGCC\tpgcc": {
+  "title": "pgcc",
+  "verdict": "own",
+  "about": "PGI C compiler",
+  "answer": "PGCC"
+ },
+ "Jikes\tjikes": {
+  "title": "jikes",
+  "verdict": "own",
+  "about": "Jikes Java compiler",
+  "answer": "Jikes"
+ },
+ "PeachPie\tpeachpie": {
+  "title": "peachpie",
+  "verdict": "own",
+  "about": "PHP on .NET using PeachPie",
+  "answer": "PeachPie"
+ },
+ "MTASC\tmtasc": {
+  "title": "mtasc",
+  "verdict": "own",
+  "about": "MTASC ActionScript compiler",
+  "answer": "MTASC"
+ },
+ "Kawa\tkawa": {
+  "title": "kawa",
+  "verdict": "own",
+  "about": "Kawa Scheme implementation in Java",
+  "answer": "Kawa"
+ },
+ "CoreRT\tcorert": {
+  "title": "corert",
+  "verdict": "own",
+  "about": ".NET Core ahead-of-time runtime/compiler",
+  "answer": "CoreRT"
+ }
+}

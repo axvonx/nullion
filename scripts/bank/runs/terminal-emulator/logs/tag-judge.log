@@ -1,0 +1,9 @@
+--- sonnet call, 2s, exit 0, prompt 1601 chars, stdout 171 chars
+{"1": {"verdict": "own", "about": "Console2, Windows console window enhancement"}, "2": {"verdict": "namesake", "about": "black box systems viewed by inputs and outputs"}}
+stderr: usage: 1984 in, 71 out
+--- sonnet call, 1s, exit 0, prompt 1935 chars, stdout 97 chars
+{"1": {"verdict": "namesake", "about": "black-box testing/systems viewed by inputs and outputs"}}
+stderr: usage: 2100 in, 43 out
+--- sonnet call, 2s, exit 0, prompt 2347 chars, stdout 266 chars
+{"1": {"answer": "Console2 Windows console window enhancement", "about": "Console2, Windows console window enhancement", "verdict": "own"}, "2": {"answer": "Blackbox GTK terminal emulator", "about": "black box systems viewed by input/output", "verdict": "namesake"}}
+stderr: usage: 2260 in, 106 out

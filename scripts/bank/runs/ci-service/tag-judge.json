@@ -1,0 +1,98 @@
+{
+ "Xcode Cloud\txcode-cloud": {
+  "title": "xcode-cloud",
+  "verdict": "own",
+  "about": "Xcode Cloud, Apple's CI/CD platform",
+  "answer": "Xcode Cloud, Apple's CI/CD service"
+ },
+ "Codemagic\tcodemagic": {
+  "title": "codemagic",
+  "verdict": "own",
+  "about": "Codemagic mobile CI/CD tool",
+  "answer": "Codemagic CI/CD for mobile apps"
+ },
+ "Hudson\thudson": {
+  "title": "hudson",
+  "verdict": "own",
+  "about": "Hudson Java continuous integration server",
+  "answer": "Hudson CI server"
+ },
+ "Heroku CI\theroku-ci": {
+  "title": "heroku-ci",
+  "verdict": "own",
+  "about": "Heroku CI continuous integration service",
+  "answer": "Heroku CI"
+ },
+ "Tekton\ttekton": {
+  "title": "tekton",
+  "verdict": "own",
+  "about": "Tekton CI/CD framework",
+  "answer": "Tekton CI/CD framework"
+ },
+ "Tekton\ttekton-pipelines": {
+  "title": "tekton-pipelines",
+  "verdict": "own",
+  "about": "Tekton Pipelines CI/CD framework",
+  "answer": "Tekton CI/CD framework"
+ },
+ "Argo Workflows\targo-workflows": {
+  "title": "argo-workflows",
+  "verdict": "own",
+  "about": "Argo Workflows, Argo project workflow engine",
+  "answer": "Argo Workflows, Kubernetes workflow engine"
+ },
+ "GoCD\tgo-cd": {
+  "title": "go-cd",
+  "verdict": "own",
+  "about": "GoCD continuous delivery server",
+  "answer": "GoCD continuous delivery server"
+ },
+ "Visual Studio App Center\tappcenter": {
+  "title": "appcenter",
+  "verdict": "own",
+  "about": "Microsoft App Center mobile build/distribution service",
+  "answer": "Visual Studio App Center"
+ },
+ "Visual Studio App Center\tvisual-studio-app-center": {
+  "title": "visual-studio-app-center",
+  "verdict": "own",
+  "about": "Visual Studio App Center CI/CD for apps",
+  "answer": "Visual Studio App Center"
+ },
+ "Hydra\thydra": {
+  "title": "hydra",
+  "verdict": "namesake",
+  "about": "Hydra network logon password cracker",
+  "answer": "Hydra, Nix-based continuous integration service"
+ },
+ "Wercker\twercker": {
+  "title": "wercker",
+  "verdict": "own",
+  "about": "Wercker continuous delivery platform",
+  "answer": "Wercker CI/CD platform"
+ },
+ "CruiseControl\tcruisecontrol": {
+  "title": "cruisecontrol",
+  "verdict": "own",
+  "about": "CruiseControl continuous integration tool and framework",
+  "answer": "CruiseControl CI tool"
+ },
+ "buddybuild\tbuddy-build": {
+  "title": "buddy-build",
+  "verdict": "own",
+  "about": "buddybuild mobile continuous integration service",
+  "answer": "buddybuild mobile CI service"
+ },
+ "QuickBuild\tquickbuild": {
+  "title": "quickbuild",
+  "verdict": "own",
+  "about": "QuickBuild build automation tool by PMease",
+  "answer": "QuickBuild CI tool"
+ },
+ "Zuul\tzuul-ci": {
+  "title": "zuul-ci",
+  "verdict": "own",
+  "about": "Zuul CI/CD gating system",
+  "answer": "Zuul CI gating system"
+ }
+}

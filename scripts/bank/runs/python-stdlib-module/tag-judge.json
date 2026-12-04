@@ -1,0 +1,296 @@
+{
+ "numbers\tnumbers": {
+  "title": "numbers",
+  "verdict": "namesake",
+  "about": "numbers as mathematical objects in programming",
+  "answer": "numbers (Python module for numeric abstract base classes)"
+ },
+ "__main__\tprogram-entry-point": {
+  "title": "program-entry-point",
+  "verdict": "parent",
+  "about": "program entry points like main()",
+  "answer": "__main__ module (top-level script environment)"
+ },
+ "_thread\tmultithreading": {
+  "title": "multithreading",
+  "verdict": "parent",
+  "about": "multithreading in general",
+  "answer": "_thread low-level threading module"
+ },
+ "_thread\tthread": {
+  "title": "thread",
+  "verdict": "parent",
+  "about": "threads in Unix systems",
+  "answer": "_thread low-level threading module"
+ },
+ "_thread\tthreads": {
+  "title": "threads",
+  "verdict": "parent",
+  "about": "threads as units of execution",
+  "answer": "_thread low-level threading module"
+ },
+ "fcntl\tfcntl": {
+  "title": "fcntl",
+  "verdict": "parent",
+  "about": "fcntl function controlling open file descriptors",
+  "answer": "fcntl module for file descriptor control"
+ },
+ "fileinput\tfile-io": {
+  "title": "file-io",
+  "verdict": "parent",
+  "about": "file system input/output",
+  "answer": "fileinput module for iterating over files"
+ },
+ "ftplib\tftplib": {
+  "title": "ftplib",
+  "verdict": "own",
+  "about": "Python ftplib FTP client module",
+  "answer": "ftplib FTP client module"
+ },
+ "html.parser\thtml-parsing": {
+  "title": "html-parsing",
+  "verdict": "parent",
+  "about": "parsing HTML documents generally",
+  "answer": "html.parser module"
+ },
+ "imaplib\timaplib": {
+  "title": "imaplib",
+  "verdict": "own",
+  "about": "Python imaplib IMAP client module",
+  "answer": "imaplib IMAP client module"
+ },
+ "msvcrt\tmsvcrt": {
+  "title": "msvcrt",
+  "verdict": "parent",
+  "about": "Microsoft Visual C++ Runtime library",
+  "answer": "msvcrt Windows-specific runtime access module"
+ },
+ "posix\tposix": {
+  "title": "posix",
+  "verdict": "parent",
+  "about": "POSIX standards for Unix-like systems",
+  "answer": "posix module (POSIX system calls)"
+ },
+ "selectors\tcss-selectors": {
+  "title": "css-selectors",
+  "verdict": "namesake",
+  "about": "CSS selectors for matching elements",
+  "answer": "selectors I/O multiplexing module"
+ },
+ "termios\ttermios": {
+  "title": "termios",
+  "verdict": "parent",
+  "about": "Unix terminal I/O API",
+  "answer": "termios module for terminal control"
+ },
+ "winreg\twinreg": {
+  "title": "winreg",
+  "verdict": "own",
+  "about": "Python Windows registry access module",
+  "answer": "winreg Windows registry module"
+ },
+ "xml.dom\txmldom": {
+  "title": "xmldom",
+  "verdict": "parent",
+  "about": "XML DOM tree structure",
+  "answer": "xml.dom module"
+ },
+ "xmlrpc\txml-rpc": {
+  "title": "xml-rpc",
+  "verdict": "parent",
+  "about": "XML-RPC remote procedure call protocol",
+  "answer": "xmlrpc package (client and server)"
+ },
+ "xmlrpc\txmlrpc": {
+  "title": "xmlrpc",
+  "verdict": "parent",
+  "about": "XML-RPC remote procedure call protocol",
+  "answer": "xmlrpc package (client and server)"
+ },
+ "telnetlib\ttelnetlib": {
+  "title": "telnetlib",
+  "verdict": "own",
+  "about": "Python telnetlib Telnet module",
+  "answer": "telnetlib Telnet client module"
+ },
+ "atexit\tatexit": {
+  "title": "atexit",
+  "verdict": "parent",
+  "about": "atexit function registering exit-time callbacks",
+  "answer": "atexit module for exit handlers"
+ },
+ "difflib\tdifflib": {
+  "title": "difflib",
+  "verdict": "own",
+  "about": "Python difflib module",
+  "answer": "difflib sequence comparison module"
+ },
+ "doctest\tdoctest": {
+  "title": "doctest",
+  "verdict": "own",
+  "about": "Python doctest module",
+  "answer": "doctest module"
+ },
+ "keyword\tkeyword": {
+  "title": "keyword",
+  "verdict": "parent",
+  "about": "reserved keywords in programming languages",
+  "answer": "keyword module (Python reserved words)"
+ },
+ "lzma\tlzma": {
+  "title": "lzma",
+  "verdict": "parent",
+  "about": "LZMA compression algorithm",
+  "answer": "lzma compression module"
+ },
+ "mmap\tmmap": {
+  "title": "mmap",
+  "verdict": "parent",
+  "about": "mmap Unix system call",
+  "answer": "mmap memory-mapped file module"
+ },
+ "optparse\toptparse": {
+  "title": "optparse",
+  "verdict": "own",
+  "about": "Python optparse command-line parser",
+  "answer": "optparse command-line parsing module"
+ },
+ "curses\tcurses": {
+  "title": "curses",
+  "verdict": "parent",
+  "about": "curses Unix terminal UI library",
+  "answer": "curses terminal handling module"
+ },
+ "asyncore\tasyncore": {
+  "title": "asyncore",
+  "verdict": "own",
+  "about": "Python asyncore socket module",
+  "answer": "asyncore asynchronous socket module"
+ },
+ "html.entities\thtml-entities": {
+  "title": "html-entities",
+  "verdict": "parent",
+  "about": "HTML character entities",
+  "answer": "html.entities module"
+ },
+ "smtpd\tsmtpd": {
+  "title": "smtpd",
+  "verdict": "own",
+  "about": "SMTP daemons, mainly Python smtpd",
+  "answer": "smtpd SMTP server module"
+ },
+ "pipes\tpipe": {
+  "title": "pipe",
+  "verdict": "namesake",
+  "about": "interprocess pipes between file descriptors",
+  "answer": "pipes shell pipeline module"
+ },
+ "winsound\twinsound": {
+  "title": "winsound",
+  "verdict": "own",
+  "about": "Python winsound module",
+  "answer": "winsound module"
+ },
+ "fnmatch\tfnmatch": {
+  "title": "fnmatch",
+  "verdict": "parent",
+  "about": "fnmatch shell-style wildcard matching function",
+  "answer": "fnmatch filename matching module"
+ },
+ "shlex\tshlex": {
+  "title": "shlex",
+  "verdict": "own",
+  "about": "Python shlex module",
+  "answer": "shlex module"
+ },
+ "zoneinfo\tzoneinfo": {
+  "title": "zoneinfo",
+  "verdict": "own",
+  "about": "Python zoneinfo time zone module",
+  "answer": "zoneinfo time zone module"
+ },
+ "binascii\tbinascii": {
+  "title": "binascii",
+  "verdict": "own",
+  "about": "Python binascii module",
+  "answer": "binascii module"
+ },
+ "linecache\tlinecache": {
+  "title": "linecache",
+  "verdict": "own",
+  "about": "Python linecache module",
+  "answer": "linecache module"
+ },
+ "netrc\t.netrc": {
+  "title": ".netrc",
+  "verdict": "parent",
+  "about": ".netrc remote login credentials file",
+  "answer": "netrc module (parses .netrc files)"
+ },
+ "poplib\tpoplib": {
+  "title": "poplib",
+  "verdict": "own",
+  "about": "Python poplib POP3 client class",
+  "answer": "poplib POP3 client module"
+ },
+ "xmlrpc.client\txmlrpcclient": {
+  "title": "xmlrpcclient",
+  "verdict": "parent",
+  "about": "XML-RPC clients making remote calls",
+  "answer": "xmlrpc.client module"
+ },
+ "runpy\trunpy": {
+  "title": "runpy",
+  "verdict": "own",
+  "about": "Python runpy module",
+  "answer": "runpy module"
+ },
+ "wsgiref\twsgiref": {
+  "title": "wsgiref",
+  "verdict": "own",
+  "about": "Python wsgiref module",
+  "answer": "wsgiref module"
+ },
+ "opcode\topcode": {
+  "title": "opcode",
+  "verdict": "parent",
+  "about": "machine instruction opcodes generally",
+  "answer": "opcode module (Python bytecode opcodes)"
+ },
+ "tracemalloc\ttracemalloc": {
+  "title": "tracemalloc",
+  "verdict": "own",
+  "about": "Python tracemalloc module",
+  "answer": "tracemalloc module"
+ },
+ "zipapp\tzipapp": {
+  "title": "zipapp",
+  "verdict": "own",
+  "about": "Python zipapp module",
+  "answer": "zipapp module"
+ },
+ "tkinter.scrolledtext\ttkinter-scrolledtext": {
+  "title": "tkinter-scrolledtext",
+  "verdict": "own",
+  "about": "Tkinter scrolledtext module",
+  "answer": "tkinter.scrolledtext module"
+ },
+ "pstats\tpstats": {
+  "title": "pstats",
+  "verdict": "own",
+  "about": "Python pstats profiling module",
+  "answer": "pstats module"
+ },
+ "sched\tsched": {
+  "title": "sched",
+  "verdict": "own",
+  "about": "Python sched scheduling module",
+  "answer": "sched event scheduler module"
+ },
+ "imghdr\timghdr": {
+  "title": "imghdr",
+  "verdict": "own",
+  "about": "Python imghdr module",
+  "answer": "imghdr module"
+ }
+}

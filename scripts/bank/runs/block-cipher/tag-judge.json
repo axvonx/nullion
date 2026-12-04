@@ -1,0 +1,44 @@
+{
+ "REDOC\tredoc": {
+  "title": "redoc",
+  "verdict": "namesake",
+  "about": "Redoc OpenAPI documentation generator",
+  "answer": "REDOC block cipher"
+ },
+ "MARS\tsql-server-mars": {
+  "title": "sql-server-mars",
+  "verdict": "namesake",
+  "about": "SQL Server Multiple Active Result Sets feature",
+  "answer": "MARS block cipher (IBM AES finalist)"
+ },
+ "LOKI\tgrafana-loki": {
+  "title": "grafana-loki",
+  "verdict": "namesake",
+  "about": "Grafana Loki log aggregation system",
+  "answer": "LOKI block cipher family"
+ },
+ "LOKI\tloki": {
+  "title": "loki",
+  "verdict": "namesake",
+  "about": "Grafana Loki log aggregation system",
+  "answer": "LOKI block cipher family"
+ },
+ "RC2\tarc2": {
+  "title": "arc2",
+  "verdict": "namesake",
+  "about": "ARC2 PHP RDF library",
+  "answer": "RC2 block cipher (Rivest Cipher 2)"
+ },
+ "XTEA\txtea": {
+  "title": "xtea",
+  "verdict": "own",
+  "about": "XTEA block cipher",
+  "answer": "XTEA block cipher"
+ },
+ "XXTEA\txxtea": {
+  "title": "xxtea",
+  "verdict": "own",
+  "about": "XXTEA block cipher (Corrected Block TEA)",
+  "answer": "XXTEA block cipher"
+ }
+}

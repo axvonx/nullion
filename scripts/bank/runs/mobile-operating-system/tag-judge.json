@@ -1,0 +1,80 @@
+{
+ "Tizen\ttizen": {
+  "title": "tizen",
+  "verdict": "own",
+  "about": "Tizen open source platform",
+  "answer": "Tizen, Samsung's Linux-based mobile OS"
+ },
+ "BlackBerry 10\tblackberry-10": {
+  "title": "blackberry-10",
+  "verdict": "own",
+  "about": "BlackBerry 10 QNX-based mobile platform",
+  "answer": "BlackBerry 10 mobile OS"
+ },
+ "Windows CE\twindows-ce": {
+  "title": "windows-ce",
+  "verdict": "own",
+  "about": "Windows CE / Windows Embedded Compact",
+  "answer": "Windows CE mobile/embedded OS"
+ },
+ "Firefox OS\tfirefox-os": {
+  "title": "firefox-os",
+  "verdict": "own",
+  "about": "Firefox OS mobile operating system",
+  "answer": "Firefox OS, Mozilla's mobile OS"
+ },
+ "Bada\tbada": {
+  "title": "bada",
+  "verdict": "own",
+  "about": "Samsung's bada mobile platform",
+  "answer": "Bada, Samsung's mobile OS"
+ },
+ "MeeGo\tmeego": {
+  "title": "meego",
+  "verdict": "own",
+  "about": "MeeGo mobile Linux operating system",
+  "answer": "MeeGo mobile Linux OS"
+ },
+ "Palm OS\tpalm-os": {
+  "title": "palm-os",
+  "verdict": "own",
+  "about": "Palm OS / Garnet OS",
+  "answer": "Palm OS mobile OS"
+ },
+ "Maemo\tmaemo": {
+  "title": "maemo",
+  "verdict": "own",
+  "about": "Maemo Nokia Internet Tablet platform",
+  "answer": "Maemo, Nokia's Linux mobile platform"
+ },
+ "Ubuntu Touch\tubuntu-touch": {
+  "title": "ubuntu-touch",
+  "verdict": "own",
+  "about": "Ubuntu for phones and tablets",
+  "answer": "Ubuntu Touch mobile OS"
+ },
+ "Nokia X platform\tnokiax": {
+  "title": "nokiax",
+  "verdict": "own",
+  "about": "Nokia X Android-based platform",
+  "answer": "Nokia X, Android-based platform"
+ },
+ "Series 40\tseries-40": {
+  "title": "series-40",
+  "verdict": "own",
+  "about": "Nokia Series 40 platform",
+  "answer": "Nokia Series 40 mobile platform"
+ },
+ "GEOS\tgeos": {
+  "title": "geos",
+  "verdict": "namesake",
+  "about": "GEOS geometry library",
+  "answer": "GEOS, 16-bit operating system"
+ },
+ "Windows RT\twindows-rt": {
+  "title": "windows-rt",
+  "verdict": "own",
+  "about": "Windows RT, Windows 8 for ARM",
+  "answer": "Windows RT, ARM version of Windows 8"
+ }
+}

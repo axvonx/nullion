@@ -1,0 +1,32 @@
+{
+ "Symbolic execution\tsymbolic-execution": {
+  "title": "symbolic-execution",
+  "verdict": "own",
+  "about": "Symbolic execution of programs for analysis",
+  "answer": "Symbolic execution program analysis technique"
+ },
+ "Model checking\tmodel-checking": {
+  "title": "model-checking",
+  "verdict": "own",
+  "about": "Automatically checking a system model against a specification",
+  "answer": "Model checking formal verification technique"
+ },
+ "modified condition/decision coverage\tmc-dc": {
+  "title": "mc-dc",
+  "verdict": "own",
+  "about": "Modified condition/decision coverage criterion",
+  "answer": "Modified condition/decision coverage criterion"
+ },
+ "pseudolocalization\tpseudolocalization": {
+  "title": "pseudolocalization",
+  "verdict": "own",
+  "about": "Pseudolocalization for exposing localization bugs",
+  "answer": "Pseudolocalization localization testing method"
+ },
+ "model-based testing\tmodel-based-testing": {
+  "title": "model-based-testing",
+  "verdict": "own",
+  "about": "Model-based testing",
+  "answer": "Model-based testing"
+ }
+}

@@ -1,0 +1,368 @@
+{
+ "yacc\tyacc": {
+  "title": "yacc",
+  "verdict": "own",
+  "about": "yacc parser generator",
+  "answer": "yacc, Unix parser generator command"
+ },
+ "hardlink\thard-link": {
+  "title": "hard-link",
+  "verdict": "own",
+  "about": "hard links in file systems",
+  "answer": "hard link (ln -style file link)"
+ },
+ "hardlink\thardlink": {
+  "title": "hardlink",
+  "verdict": "own",
+  "about": "hard links in file systems",
+  "answer": "hard link (ln -style file link)"
+ },
+ "fsync\tfsync": {
+  "title": "fsync",
+  "verdict": "own",
+  "about": "fsync system call",
+  "answer": "fsync command/syscall flushing file to disk"
+ },
+ "pagesize\tpage-size": {
+  "title": "page-size",
+  "verdict": "namesake",
+  "about": "paper sizes like A4",
+  "answer": "pagesize command (memory page size)"
+ },
+ "tabs\ttabs": {
+  "title": "tabs",
+  "verdict": "namesake",
+  "about": "tabbed UI navigation pattern",
+  "answer": "tabs command (set terminal tab stops)"
+ },
+ "getaddrinfo\tgetaddrinfo": {
+  "title": "getaddrinfo",
+  "verdict": "own",
+  "about": "getaddrinfo function",
+  "answer": "getaddrinfo, network address translation function"
+ },
+ "coreutils\tcoreutils": {
+  "title": "coreutils",
+  "verdict": "own",
+  "about": "GNU Core Utilities",
+  "answer": "coreutils, GNU core command collection"
+ },
+ "beep\tbeep": {
+  "title": "beep",
+  "verdict": "parent",
+  "about": "beeping sounds from programs",
+  "answer": "beep, PC speaker beep command"
+ },
+ "comm\tcomm": {
+  "title": "comm",
+  "verdict": "own",
+  "about": "comm utility for comparing sorted files",
+  "answer": "comm, compare sorted files utility"
+ },
+ "expr\texpr": {
+  "title": "expr",
+  "verdict": "own",
+  "about": "command-line expression evaluator expr",
+  "answer": "expr, expression evaluator command"
+ },
+ "mkfifo\tmkfifo": {
+  "title": "mkfifo",
+  "verdict": "own",
+  "about": "mkfifo, creating named pipes",
+  "answer": "mkfifo, create named pipe command"
+ },
+ "cpio\tcpio": {
+  "title": "cpio",
+  "verdict": "own",
+  "about": "cpio archive tool",
+  "answer": "cpio, archive tool"
+ },
+ "gprof\tgprof": {
+  "title": "gprof",
+  "verdict": "own",
+  "about": "gprof GNU profiler",
+  "answer": "gprof, GNU profiler"
+ },
+ "limits\tlimit": {
+  "title": "limit",
+  "verdict": "namesake",
+  "about": "limits on data or resources",
+  "answer": "limits (ulimit-style resource limits)"
+ },
+ "limits\tlimits": {
+  "title": "limits",
+  "verdict": "parent",
+  "about": "limits, likely Linux limits.conf/resource limits",
+  "answer": "limits (ulimit-style resource limits)"
+ },
+ "readelf\treadelf": {
+  "title": "readelf",
+  "verdict": "own",
+  "about": "readelf ELF file inspector",
+  "answer": "readelf, ELF file inspector"
+ },
+ "tftp\ttftp": {
+  "title": "tftp",
+  "verdict": "parent",
+  "about": "Trivial File Transfer Protocol",
+  "answer": "tftp, Trivial File Transfer client"
+ },
+ "units\tunits": {
+  "title": "units",
+  "verdict": "own",
+  "about": "command-line unit converter units",
+  "answer": "units, unit conversion command"
+ },
+ "units\tunits-of-measurement": {
+  "title": "units-of-measurement",
+  "verdict": "namesake",
+  "about": "units of measure in code",
+  "answer": "units, unit conversion command"
+ },
+ "waitpid\twaitpid": {
+  "title": "waitpid",
+  "verdict": "own",
+  "about": "waitpid POSIX function",
+  "answer": "waitpid, wait-for-child function"
+ },
+ "backlight\tbacklight": {
+  "title": "backlight",
+  "verdict": "parent",
+  "about": "LCD backlight control",
+  "answer": "backlight, brightness control utility"
+ },
+ "primes\tprimes": {
+  "title": "primes",
+  "verdict": "namesake",
+  "about": "prime numbers",
+  "answer": "primes, BSD prime-number printing game"
+ },
+ "bits\tbit": {
+  "title": "bit",
+  "verdict": "namesake",
+  "about": "binary digits",
+  "answer": "bits, BSD/Unix command (unclear)"
+ },
+ "bits\tbits": {
+  "title": "bits",
+  "verdict": "namesake",
+  "about": "Windows Background Intelligent Transfer Service",
+  "answer": "bits, BSD/Unix command (unclear)"
+ },
+ "base32\tbase32": {
+  "title": "base32",
+  "verdict": "parent",
+  "about": "Base32 encoding",
+  "answer": "base32, GNU coreutils encoding command"
+ },
+ "unshare\tunshare": {
+  "title": "unshare",
+  "verdict": "own",
+  "about": "unshare command and syscall",
+  "answer": "unshare, Linux namespace command"
+ },
+ "csplit\tcsplit": {
+  "title": "csplit",
+  "verdict": "own",
+  "about": "csplit command",
+  "answer": "csplit, split file by context"
+ },
+ "setfacl\tsetfacl": {
+  "title": "setfacl",
+  "verdict": "own",
+  "about": "setfacl command for ACLs",
+  "answer": "setfacl, set file ACLs"
+ },
+ "mknod\tmknod": {
+  "title": "mknod",
+  "verdict": "own",
+  "about": "mknod command",
+  "answer": "mknod, create special files command"
+ },
+ "fstrim\tfstrim": {
+  "title": "fstrim",
+  "verdict": "own",
+  "about": "fstrim filesystem trim tool",
+  "answer": "fstrim, discard unused blocks"
+ },
+ "addr2line\taddr2line": {
+  "title": "addr2line",
+  "verdict": "own",
+  "about": "addr2line binutils tool",
+  "answer": "addr2line, address to source line"
+ },
+ "diff3\tdiff3": {
+  "title": "diff3",
+  "verdict": "own",
+  "about": "diff3 three-file comparison",
+  "answer": "diff3, three-way file comparison"
+ },
+ "fstat\tfstat": {
+  "title": "fstat",
+  "verdict": "parent",
+  "about": "fstat file status function",
+  "answer": "fstat, file status command/syscall"
+ },
+ "ident\tident": {
+  "title": "ident",
+  "verdict": "own",
+  "about": "ident, likely RCS ident or Ident protocol",
+  "answer": "ident, RCS keyword identification command"
+ },
+ "kdump\tkdump": {
+  "title": "kdump",
+  "verdict": "namesake",
+  "about": "kdump Linux kernel crash dumping",
+  "answer": "kdump, BSD kernel trace dump command"
+ },
+ "chattr\tchattr": {
+  "title": "chattr",
+  "verdict": "own",
+  "about": "chattr file attribute command",
+  "answer": "chattr, change file attributes"
+ },
+ "chattr\txattr": {
+  "title": "xattr",
+  "verdict": "parent",
+  "about": "extended file attributes (xattrs)",
+  "answer": "chattr, change file attributes"
+ },
+ "fuser\tfuser": {
+  "title": "fuser",
+  "verdict": "own",
+  "about": "fuser process identification tool",
+  "answer": "fuser, identify processes using files"
+ },
+ "tput\ttput": {
+  "title": "tput",
+  "verdict": "own",
+  "about": "tput terminal capability utility",
+  "answer": "tput, terminal capability command"
+ },
+ "troff\ttroff": {
+  "title": "troff",
+  "verdict": "own",
+  "about": "troff typesetting language",
+  "answer": "troff, typesetting formatter"
+ },
+ "sccs\tversion-control": {
+  "title": "version-control",
+  "verdict": "parent",
+  "about": "version control in general",
+  "answer": "SCCS, Unix version control command"
+ },
+ "uuencode\tuuencode": {
+  "title": "uuencode",
+  "verdict": "own",
+  "about": "uuencode encoding algorithm",
+  "answer": "uuencode, binary-to-text encoder"
+ },
+ "xgettext\txgettext": {
+  "title": "xgettext",
+  "verdict": "own",
+  "about": "xgettext gettext string extraction",
+  "answer": "xgettext, extract translatable strings"
+ },
+ "mailx\tmailx": {
+  "title": "mailx",
+  "verdict": "own",
+  "about": "mailx mail utility",
+  "answer": "mailx, mail processing command"
+ },
+ "gettext\tgettext": {
+  "title": "gettext",
+  "verdict": "parent",
+  "about": "gettext internationalization library",
+  "answer": "gettext, translate message command"
+ },
+ "cpuset\tcpuset": {
+  "title": "cpuset",
+  "verdict": "own",
+  "about": "cpuset process restriction command",
+  "answer": "cpuset, restrict process to CPUs"
+ },
+ "runat\trunat": {
+  "title": "runat",
+  "verdict": "namesake",
+  "about": "runat, likely ASP.NET runat attribute",
+  "answer": "runat, run command in attribute directory"
+ },
+ "hwclock\thwclock": {
+  "title": "hwclock",
+  "verdict": "own",
+  "about": "hwclock hardware clock utility",
+  "answer": "hwclock, hardware clock command"
+ },
+ "ipcs\tipcs": {
+  "title": "ipcs",
+  "verdict": "own",
+  "about": "ipcs IPC status utility",
+  "answer": "ipcs, IPC status command"
+ },
+ "nsenter\tnsenter": {
+  "title": "nsenter",
+  "verdict": "own",
+  "about": "nsenter command running programs in other namespaces",
+  "answer": "nsenter Linux namespace-entering command"
+ },
+ "setsid\tsetsid": {
+  "title": "setsid",
+  "verdict": "parent",
+  "about": "setsid POSIX system call creating new session",
+  "answer": "setsid command starting a new session"
+ },
+ "c++filt\tc++filt": {
+  "title": "c++filt",
+  "verdict": "own",
+  "about": "c++filt demangling utility",
+  "answer": "c++filt symbol demangling command"
+ },
+ "gcore\tgcore": {
+  "title": "gcore",
+  "verdict": "own",
+  "about": "gcore utility creating process core images",
+  "answer": "gcore command dumping process core image"
+ },
+ "sdiff\tsdiff": {
+  "title": "sdiff",
+  "verdict": "own",
+  "about": "sdiff command, GNU diffutils interactive merge",
+  "answer": "sdiff side-by-side file merge command"
+ },
+ "shuf\tshuf": {
+  "title": "shuf",
+  "verdict": "own",
+  "about": "shuf command, GNU coreutils line shuffler",
+  "answer": "shuf command shuffling lines randomly"
+ },
+ "fallocate\tfallocate": {
+  "title": "fallocate",
+  "verdict": "own",
+  "about": "fallocate command and system call preallocating space",
+  "answer": "fallocate command preallocating file space"
+ },
+ "blkid\tblkid": {
+  "title": "blkid",
+  "verdict": "own",
+  "about": "blkid command for block device attributes",
+  "answer": "blkid command printing block device attributes"
+ },
+ "procstat\tprocstat": {
+  "title": "procstat",
+  "verdict": "own",
+  "about": "procstat process info command or /proc stats",
+  "answer": "procstat FreeBSD process statistics command"
+ },
+ "msgfmt\tmsgfmt": {
+  "title": "msgfmt",
+  "verdict": "own",
+  "about": "msgfmt gettext message catalog compiler",
+  "answer": "msgfmt gettext message catalog compiler"
+ },
+ "uudecode\tuudecode": {
+  "title": "uudecode",
+  "verdict": "own",
+  "about": "uuencode/uudecode Unix-to-Unix encoding algorithm",
+  "answer": "uudecode command decoding uuencoded files"
+ }
+}

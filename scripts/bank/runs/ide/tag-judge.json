@@ -1,0 +1,224 @@
+{
+ "GNOME Builder\tgnome-builder": {
+  "title": "gnome-builder",
+  "verdict": "own",
+  "about": "GNOME Builder IDE",
+  "answer": "GNOME Builder IDE"
+ },
+ "Processing\tprocessing": {
+  "title": "processing",
+  "verdict": "own",
+  "about": "Processing programming environment based on Java",
+  "answer": "Processing development environment (PDE)"
+ },
+ "KDevelop\tkdevelop": {
+  "title": "kdevelop",
+  "verdict": "own",
+  "about": "KDevelop IDE for C/C++",
+  "answer": "KDevelop IDE"
+ },
+ "RubyMine\trubymine": {
+  "title": "rubymine",
+  "verdict": "own",
+  "about": "JetBrains RubyMine IDE for Ruby",
+  "answer": "JetBrains RubyMine IDE"
+ },
+ "GoLand\tgoland": {
+  "title": "goland",
+  "verdict": "own",
+  "about": "JetBrains GoLand IDE for Go",
+  "answer": "JetBrains GoLand IDE"
+ },
+ "Delphi\tdelphi": {
+  "title": "delphi",
+  "verdict": "parent",
+  "about": "Delphi language, libraries, compiler and IDE",
+  "answer": "Delphi IDE (Embarcadero RAD Studio)"
+ },
+ "Delphi\trad-studio": {
+  "title": "rad-studio",
+  "verdict": "own",
+  "about": "RAD Studio features and functionality",
+  "answer": "Delphi IDE (Embarcadero RAD Studio)"
+ },
+ "Qt Creator\tqt-creator": {
+  "title": "qt-creator",
+  "verdict": "own",
+  "about": "Qt Creator C++ IDE",
+  "answer": "Qt Creator IDE"
+ },
+ "Qt Creator\tqtcreator": {
+  "title": "qtcreator",
+  "verdict": "own",
+  "about": "Qt Creator IDE",
+  "answer": "Qt Creator IDE"
+ },
+ "Thonny\tthonny": {
+  "title": "thonny",
+  "verdict": "own",
+  "about": "Thonny beginner-friendly Python IDE",
+  "answer": "Thonny Python IDE"
+ },
+ "Turbo C\tturbo-c": {
+  "title": "turbo-c",
+  "verdict": "own",
+  "about": "Borland Turbo C IDE and compiler",
+  "answer": "Borland Turbo C IDE"
+ },
+ "Turbo Pascal\tturbo-pascal": {
+  "title": "turbo-pascal",
+  "verdict": "own",
+  "about": "Turbo Pascal compiler and IDE",
+  "answer": "Borland Turbo Pascal"
+ },
+ "Dev-C++\tdev-c++": {
+  "title": "dev-c++",
+  "verdict": "own",
+  "about": "Dev-C++ C/C++ IDE",
+  "answer": "Dev-C++ IDE"
+ },
+ "Cloud9\taws-cloud9": {
+  "title": "aws-cloud9",
+  "verdict": "own",
+  "about": "AWS Cloud9 cloud-based IDE",
+  "answer": "AWS Cloud9 cloud IDE"
+ },
+ "Cloud9\tcloud9": {
+  "title": "cloud9",
+  "verdict": "own",
+  "about": "Cloud9 online IDE (original, pre-AWS)",
+  "answer": "AWS Cloud9 cloud IDE"
+ },
+ "MonoDevelop\tmonodevelop": {
+  "title": "monodevelop",
+  "verdict": "own",
+  "about": "MonoDevelop IDE for .NET languages",
+  "answer": "MonoDevelop IDE (Xamarin Studio)"
+ },
+ "Geany\tgeany": {
+  "title": "geany",
+  "verdict": "own",
+  "about": "Geany lightweight IDE",
+  "answer": "Geany IDE"
+ },
+ "DrJava\tdrjava": {
+  "title": "drjava",
+  "verdict": "own",
+  "about": "DrJava lightweight Java IDE",
+  "answer": "DrJava IDE"
+ },
+ "Anjuta\tanjuta": {
+  "title": "anjuta",
+  "verdict": "own",
+  "about": "Anjuta GNOME IDE",
+  "answer": "Anjuta IDE"
+ },
+ "CodeLite\tcodelite": {
+  "title": "codelite",
+  "verdict": "own",
+  "about": "CodeLite C/C++/PHP IDE",
+  "answer": "CodeLite IDE"
+ },
+ "CodeWarrior\tcodewarrior": {
+  "title": "codewarrior",
+  "verdict": "own",
+  "about": "CodeWarrior embedded development tools suite",
+  "answer": "Metrowerks CodeWarrior IDE"
+ },
+ "Borland C++ Builder\tc++builder": {
+  "title": "c++builder",
+  "verdict": "own",
+  "about": "Embarcadero C++Builder RAD environment",
+  "answer": "Borland C++ Builder IDE"
+ },
+ "JBuilder\tjbuilder": {
+  "title": "jbuilder",
+  "verdict": "own",
+  "about": "JBuilder Java IDE",
+  "answer": "Borland JBuilder Java IDE"
+ },
+ "Oracle JDeveloper\tjdeveloper": {
+  "title": "jdeveloper",
+  "verdict": "own",
+  "about": "Oracle JDeveloper IDE",
+  "answer": "Oracle JDeveloper IDE"
+ },
+ "Atmel Studio\tatmelstudio": {
+  "title": "atmelstudio",
+  "verdict": "own",
+  "about": "Atmel Studio microcontroller development platform",
+  "answer": "Atmel Studio IDE"
+ },
+ "STM32CubeIDE\tstm32cubeide": {
+  "title": "stm32cubeide",
+  "verdict": "own",
+  "about": "STM32CubeIDE, ST's Eclipse-based IDE",
+  "answer": "STM32CubeIDE"
+ },
+ "QBasic\tqbasic": {
+  "title": "qbasic",
+  "verdict": "own",
+  "about": "QBasic language, with its IDE",
+  "answer": "QBasic IDE"
+ },
+ "BlueJ\tbluej": {
+  "title": "bluej",
+  "verdict": "own",
+  "about": "BlueJ Java teaching IDE",
+  "answer": "BlueJ Java IDE"
+ },
+ "Pharo\tpharo": {
+  "title": "pharo",
+  "verdict": "own",
+  "about": "Pharo open-source Smalltalk environment",
+  "answer": "Pharo Smalltalk environment"
+ },
+ "MPLAB X\tmplab-x": {
+  "title": "mplab-x",
+  "verdict": "own",
+  "about": "Microchip MPLAB X IDE",
+  "answer": "MPLAB X IDE"
+ },
+ "VisualWorks\tvisualworks": {
+  "title": "visualworks",
+  "verdict": "own",
+  "about": "VisualWorks Smalltalk implementation",
+  "answer": "Cincom VisualWorks Smalltalk environment"
+ },
+ "Turbo Prolog\tturbo-prolog": {
+  "title": "turbo-prolog",
+  "verdict": "own",
+  "about": "Turbo Prolog, old MS-DOS Prolog system",
+  "answer": "Turbo Prolog IDE"
+ },
+ "GNAT Programming Studio\tgnat-gps": {
+  "title": "gnat-gps",
+  "verdict": "own",
+  "about": "GNAT Programming Studio IDE",
+  "answer": "GNAT Programming Studio IDE"
+ },
+ "Gitpod\tgitpod": {
+  "title": "gitpod",
+  "verdict": "own",
+  "about": "Gitpod ready-to-code cloud dev environments",
+  "answer": "Gitpod cloud development environment"
+ },
+ "Lazarus\tlazarus": {
+  "title": "lazarus",
+  "verdict": "own",
+  "about": "Lazarus RAD environment for Free Pascal",
+  "answer": "Lazarus IDE"
+ },
+ "Pyzo\tpyzo": {
+  "title": "pyzo",
+  "verdict": "own",
+  "about": "Pyzo Python computing environment",
+  "answer": "Pyzo Python IDE"
+ },
+ "Dolphin Smalltalk\tdolphin-smalltalk": {
+  "title": "dolphin-smalltalk",
+  "verdict": "own",
+  "about": "Dolphin Smalltalk for Windows",
+  "answer": "Dolphin Smalltalk environment"
+ }
+}

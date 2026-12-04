@@ -1,0 +1,80 @@
+{
+ "Spark Structured Streaming\tspark-streaming": {
+  "title": "spark-streaming",
+  "verdict": "parent",
+  "about": "Apache Spark Streaming (DStream API) extension",
+  "answer": "Spark Structured Streaming engine"
+ },
+ "Spark Structured Streaming\tspark-structured-streaming": {
+  "title": "spark-structured-streaming",
+  "verdict": "own",
+  "about": "Spark Structured Streaming with DataFrame APIs",
+  "answer": "Spark Structured Streaming"
+ },
+ "Apache Flink\tapache-flink": {
+  "title": "apache-flink",
+  "verdict": "own",
+  "about": "Apache Flink stream and batch processing platform",
+  "answer": "Apache Flink"
+ },
+ "Esper\tesper": {
+  "title": "esper",
+  "verdict": "own",
+  "about": "Esper complex event processing library",
+  "answer": "Esper CEP engine"
+ },
+ "Siddhi\tsiddhi": {
+  "title": "siddhi",
+  "verdict": "own",
+  "about": "Siddhi complex event processing engine",
+  "answer": "Siddhi stream processing engine"
+ },
+ "Apache Apex\tapache-apex": {
+  "title": "apache-apex",
+  "verdict": "own",
+  "about": "Apache Apex stream and batch platform",
+  "answer": "Apache Apex"
+ },
+ "Project Reactor\tproject-reactor": {
+  "title": "project-reactor",
+  "verdict": "own",
+  "about": "Reactor reactive library for the JVM",
+  "answer": "Project Reactor"
+ },
+ "Drools Fusion\tdrools-fusion": {
+  "title": "drools-fusion",
+  "verdict": "own",
+  "about": "Drools Fusion complex event processing module",
+  "answer": "Drools Fusion"
+ },
+ "System S\tsystem": {
+  "title": "system",
+  "verdict": "namesake",
+  "about": "generic software systems and operating systems",
+  "answer": "IBM System S stream processor"
+ },
+ "Hazelcast Jet\thazelcast-jet": {
+  "title": "hazelcast-jet",
+  "verdict": "own",
+  "about": "Hazelcast Jet stream and batch processing",
+  "answer": "Hazelcast Jet"
+ },
+ "PipelineDB\tpipelinedb": {
+  "title": "pipelinedb",
+  "verdict": "own",
+  "about": "PipelineDB PostgreSQL streaming extension",
+  "answer": "PipelineDB streaming database"
+ },
+ "Medusa\tmedusa": {
+  "title": "medusa",
+  "verdict": "namesake",
+  "about": "JavaFX gauge controls library Medusa",
+  "answer": "Medusa stream processing system"
+ },
+ "IBM InfoSphere Streams\tibm-streams": {
+  "title": "ibm-streams",
+  "verdict": "own",
+  "about": "IBM Streams analytics platform",
+  "answer": "IBM InfoSphere Streams"
+ }
+}

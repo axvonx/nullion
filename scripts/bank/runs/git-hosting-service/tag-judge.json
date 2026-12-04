@@ -1,0 +1,146 @@
+{
+ "AWS CodeCommit\taws-codecommit": {
+  "title": "aws-codecommit",
+  "verdict": "own",
+  "about": "AWS CodeCommit managed Git repository service",
+  "answer": "AWS CodeCommit"
+ },
+ "Bitbucket Server\tbitbucket-server": {
+  "title": "bitbucket-server",
+  "verdict": "own",
+  "about": "Bitbucket Server, formerly Atlassian Stash",
+  "answer": "Bitbucket Server"
+ },
+ "Gerrit\tgerrit": {
+  "title": "gerrit",
+  "verdict": "own",
+  "about": "Gerrit web-based Git code review",
+  "answer": "Gerrit Code Review"
+ },
+ "GitLab EE\tgitlab-ee": {
+  "title": "gitlab-ee",
+  "verdict": "own",
+  "about": "GitLab Enterprise Edition",
+  "answer": "GitLab Enterprise Edition"
+ },
+ "Google Code\tgoogle-code": {
+  "title": "google-code",
+  "verdict": "own",
+  "about": "Google Code developer site",
+  "answer": "Google Code project hosting"
+ },
+ "Assembla\tassembla": {
+  "title": "assembla",
+  "verdict": "own",
+  "about": "Assembla cloud development tools company",
+  "answer": "Assembla"
+ },
+ "Azure DevOps Server\tazure-devops-server": {
+  "title": "azure-devops-server",
+  "verdict": "own",
+  "about": "Azure DevOps Server, formerly TFS",
+  "answer": "Azure DevOps Server"
+ },
+ "Azure DevOps Server\tteam-foundation-server": {
+  "title": "team-foundation-server",
+  "verdict": "own",
+  "about": "Team Foundation Server, Microsoft ALM suite",
+  "answer": "Azure DevOps Server"
+ },
+ "Azure DevOps Server\ttfs": {
+  "title": "tfs",
+  "verdict": "own",
+  "about": "Azure DevOps Server, formerly TFS",
+  "answer": "Azure DevOps Server"
+ },
+ "git-daemon\tgit-daemon": {
+  "title": "git-daemon",
+  "verdict": "own",
+  "about": "git-daemon, Git's protocol server",
+  "answer": "git-daemon"
+ },
+ "Review Board\treview-board": {
+  "title": "review-board",
+  "verdict": "own",
+  "about": "Review Board code review tool",
+  "answer": "Review Board"
+ },
+ "CodePlex\tcodeplex": {
+  "title": "codeplex",
+  "verdict": "own",
+  "about": "CodePlex, Microsoft's project hosting site",
+  "answer": "CodePlex"
+ },
+ "Launchpad\tlaunchpad": {
+  "title": "launchpad",
+  "verdict": "own",
+  "about": "Launchpad software collaboration platform",
+  "answer": "Launchpad"
+ },
+ "Tuleap\ttuleap": {
+  "title": "tuleap",
+  "verdict": "own",
+  "about": "Tuleap open-source ALM tool",
+  "answer": "Tuleap"
+ },
+ "Gitblit\tgitblit": {
+  "title": "gitblit",
+  "verdict": "own",
+  "about": "Gitblit Java Git server",
+  "answer": "Gitblit"
+ },
+ "Unfuddle\tunfuddle": {
+  "title": "unfuddle",
+  "verdict": "own",
+  "about": "Unfuddle project hosting provider",
+  "answer": "Unfuddle"
+ },
+ "Gitosis\tgitosis": {
+  "title": "gitosis",
+  "verdict": "own",
+  "about": "Gitosis Git repository management software",
+  "answer": "Gitosis"
+ },
+ "RhodeCode\trhodecode": {
+  "title": "rhodecode",
+  "verdict": "own",
+  "about": "RhodeCode source code management software",
+  "answer": "RhodeCode"
+ },
+ "SCM-Manager\tscmmanager": {
+  "title": "scmmanager",
+  "verdict": "own",
+  "about": "SCM-Manager repository management webapp",
+  "answer": "SCM-Manager"
+ },
+ "Codebase\tcodebase": {
+  "title": "codebase",
+  "verdict": "namesake",
+  "about": "source code collection of a project",
+  "answer": "Codebase HQ"
+ },
+ "Gitorious\tgitorious": {
+  "title": "gitorious",
+  "verdict": "own",
+  "about": "Gitorious Git hosting system",
+  "answer": "Gitorious"
+ },
+ "Kallithea\tkallithea": {
+  "title": "kallithea",
+  "verdict": "own",
+  "about": "Kallithea source code management system",
+  "answer": "Kallithea"
+ },
+ "GitBucket\tgitbucket": {
+  "title": "gitbucket",
+  "verdict": "own",
+  "about": "GitBucket Scala Git platform",
+  "answer": "GitBucket"
+ },
+ "ProjectLocker\tprojectlocker": {
+  "title": "projectlocker",
+  "verdict": "own",
+  "about": "ProjectLocker hosting service",
+  "answer": "ProjectLocker"
+ }
+}

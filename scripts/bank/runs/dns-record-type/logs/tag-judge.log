@@ -1,0 +1,34 @@
+--- sonnet call, 4s, exit 0, prompt 4531 chars, stdout 1176 chars
+{"1": {"verdict": "own", "about": "MAC addresses, network interface identifiers"},
+"2": {"verdict": "namesake", "about": "ABAP Core Data Services"},
+"3": {"verdict": "own", "about": "Uniform Resource Identifiers"},
+"4": {"verdict": "namesake", "about": "APL array programming language"},
+"5": {"verdict": "namesake", "about": "Request Tracker ticketing application"},
+"6": {"verdict": "namesake", "about": "Request Tracker bug tracking system"},
+"7": {"verdict": "namesake", "about": "Unspecified; likely lp print command or linear programming"},
+"8": {"verdict": "namesake", "about": "CATIA Component Application Architecture plugin API"},
+"9": {"verdict": "own", "about": "DNS Certification Authority Authorization records"},
+"10": {"verdict": "namesake", "about": "Linux md software RAID driver"},
+"11": {"verdict": "namesake", "about": "LEGO Mindstorms NXT programming"},
+"12": {"verdict": "namesake", "about": "User IDs and unique identifiers"},
+"13": {"verdict": "namesake", "about": "SEI CERT secure coding standards"},
+"14": {"verdict": "namesake", "about": "Unspecified; likely Delve Go debugger"},
+"15": {"verdict": "namesake", "about": "Electronic identity cards"}}
+stderr: usage: 3045 in, 496 out
+--- sonnet call, 3s, exit 0, prompt 4203 chars, stdout 925 chars
+{"1": {"verdict": "namesake", "about": "SAP ABAP Core Data Services"}, "2": {"verdict": "namesake", "about": "APL array programming language"}, "3": {"verdict": "namesake", "about": "Request Tracker ticketing application"}, "4": {"verdict": "namesake", "about": "Request Tracker bug tracking system"}, "5": {"verdict": "namesake", "about": "Unix lp print command (line printer)"}, "6": {"verdict": "namesake", "about": "CATIA Component Application Architecture plugin API"}, "7": {"verdict": "namesake", "about": "Linux MD software RAID driver"}, "8": {"verdict": "namesake", "about": "LEGO Mindstorms NXT programming"}, "9": {"verdict": "namesake", "about": "unique identifier strings for record keeping"}, "10": {"verdict": "namesake", "about": "SEI CERT secure coding standards"}, "11": {"verdict": "namesake", "about": "Delve Go debugger (dlv)"}, "12": {"verdict": "namesake", "about": "Electronic identity cards (eID)"}}
+stderr: usage: 2933 in, 400 out
+--- sonnet call, 6s, exit 0, prompt 5277 chars, stdout 2012 chars
+array-oriented programming language", "verdict": "namesake"},
+"5": {"answer": "RT DNS record (route through)", "about": "Request Tracker ticketing application", "verdict": "namesake"},
+"6": {"answer": "RT DNS record (route through)", "about": "Request Tracker bug tracking system", "verdict": "namesake"},
+"7": {"answer": "LP DNS record (locator pointer)", "about": "Unix line printer commands, printing", "verdict": "namesake"},
+"8": {"answer": "CAA DNS record (certification authority authorization)", "about": "CATIA Component Application Architecture plugin API", "verdict": "namesake"},
+"9": {"answer": "CAA DNS record (certification authority authorization)", "about": "DNS Certification Authority Authorization records", "verdict": "own"},
+"10": {"answer": "MD DNS record (mail destination, obsolete)", "about": "Linux md software RAID driver", "verdict": "namesake"},
+"11": {"answer": "NXT DNS record (next domain, obsolete)", "about": "LEGO Mindstorms NXT programming", "verdict": "namesake"},
+"12": {"answer": "UID DNS record (obsolete)", "about": "unique identifiers, user IDs", "verdict": "namesake"},
+"13": {"answer": "CERT DNS record (certificate storage)", "about": "SEI CERT secure coding standards", "verdict": "namesake"},
+"14": {"answer": "DLV DNS record (DNSSEC lookaside validation)", "about": "Delve Go debugger (dlv)", "verdict": "namesake"},
+"15": {"answer": "EID DNS record (endpoint identifier, obsolete)", "about": "Electronic identity cards (eID)", "verdict": "namesake"}}
+stderr: usage: 3321 in, 831 out

@@ -1,0 +1,26 @@
+{
+ "Curve25519\tcurve-25519": {
+  "title": "curve-25519",
+  "verdict": "own",
+  "about": "Curve25519 elliptic curve and its cryptography",
+  "answer": "Curve25519, Montgomery elliptic curve"
+ },
+ "P-256\tprime256v1": {
+  "title": "prime256v1",
+  "verdict": "own",
+  "about": "P-256 curve (prime256v1) in OpenSSL/crypto",
+  "answer": "NIST P-256 elliptic curve"
+ },
+ "P-256\tsecp256r1": {
+  "title": "secp256r1",
+  "verdict": "own",
+  "about": "secp256r1 curve, same as P-256",
+  "answer": "NIST P-256 elliptic curve"
+ },
+ "Vesta\tvesta": {
+  "title": "vesta",
+  "verdict": "namesake",
+  "about": "Vesta hosting control panel",
+  "answer": "Vesta, Pasta curve in Pallas/Vesta cycle"
+ }
+}

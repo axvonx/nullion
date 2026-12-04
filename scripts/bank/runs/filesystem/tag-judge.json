@@ -1,0 +1,92 @@
+{
+ "SquashFS\tsquashfs": {
+  "title": "squashfs",
+  "verdict": "own",
+  "about": "SquashFS compressed read-only filesystem",
+  "answer": "SquashFS read-only compressed Linux filesystem"
+ },
+ "autofs\tautofs": {
+  "title": "autofs",
+  "verdict": "own",
+  "about": "autofs on-demand automounting of filesystems",
+  "answer": "autofs automounter filesystem"
+ },
+ "Minix FS\tminix": {
+  "title": "minix",
+  "verdict": "parent",
+  "about": "MINIX operating system by Tanenbaum",
+  "answer": "Minix file system"
+ },
+ "ADFS\tadfs": {
+  "title": "adfs",
+  "verdict": "namesake",
+  "about": "Active Directory Federation Services single sign-on",
+  "answer": "ADFS, Acorn Advanced Disc Filing System"
+ },
+ "eCryptfs\tecryptfs": {
+  "title": "ecryptfs",
+  "verdict": "own",
+  "about": "eCryptfs encrypted stackable Linux filesystem",
+  "answer": "eCryptfs encrypted filesystem"
+ },
+ "unionfs\tunionfs": {
+  "title": "unionfs",
+  "verdict": "own",
+  "about": "UnionFS union mount filesystem",
+  "answer": "UnionFS union mount filesystem"
+ },
+ "OCFS2\tocfs2": {
+  "title": "ocfs2",
+  "verdict": "own",
+  "about": "Oracle Cluster File System and OCFS2",
+  "answer": "OCFS2 Oracle Cluster File System 2"
+ },
+ "Lustre\tlustre": {
+  "title": "lustre",
+  "verdict": "own",
+  "about": "Lustre scalable distributed file system",
+  "answer": "Lustre distributed filesystem"
+ },
+ "UBIFS\tubifs": {
+  "title": "ubifs",
+  "verdict": "own",
+  "about": "Linux UBI layer and UBIFS for flash",
+  "answer": "UBIFS flash filesystem"
+ },
+ "CephFS\tcephfs": {
+  "title": "cephfs",
+  "verdict": "own",
+  "about": "CephFS, the Ceph distributed filesystem",
+  "answer": "CephFS filesystem"
+ },
+ "debugfs\tdebugfs": {
+  "title": "debugfs",
+  "verdict": "namesake",
+  "about": "ext2/3/4 filesystem debugger tool",
+  "answer": "debugfs kernel debugging filesystem"
+ },
+ "JFFS2\tjffs2": {
+  "title": "jffs2",
+  "verdict": "own",
+  "about": "JFFS2 flash log-structured filesystem",
+  "answer": "JFFS2 flash log-structured filesystem"
+ },
+ "VMFS\tvmfs": {
+  "title": "vmfs",
+  "verdict": "own",
+  "about": "VMware VMFS datastore filesystem",
+  "answer": "VMFS VMware filesystem"
+ },
+ "GFS2\tgfs2": {
+  "title": "gfs2",
+  "verdict": "own",
+  "about": "GFS2 Linux cluster filesystem",
+  "answer": "GFS2 Global File System 2"
+ },
+ "F2FS\tf2fs": {
+  "title": "f2fs",
+  "verdict": "own",
+  "about": "F2FS flash filesystem for Linux",
+  "answer": "F2FS Flash-Friendly File System"
+ }
+}

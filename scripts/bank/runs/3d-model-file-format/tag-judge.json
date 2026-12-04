@@ -1,0 +1,158 @@
+{
+ "C4D\tcinema-4d": {
+  "title": "cinema-4d",
+  "verdict": "parent",
+  "about": "Cinema 4D 3D modeling software by Maxon",
+  "answer": "Cinema 4D scene file (.c4d)"
+ },
+ "C4D\tcinema4d": {
+  "title": "cinema4d",
+  "verdict": "parent",
+  "about": "Cinema 4D 3D modeling software by Maxon",
+  "answer": "Cinema 4D scene file (.c4d)"
+ },
+ "COLLADA\tcollada": {
+  "title": "collada",
+  "verdict": "own",
+  "about": "COLLADA XML 3D asset exchange format",
+  "answer": "COLLADA 3D interchange format (.dae)"
+ },
+ "USD\tusd": {
+  "title": "usd",
+  "verdict": "own",
+  "about": "Universal Scene Description 3D interchange framework",
+  "answer": "Universal Scene Description 3D format"
+ },
+ "USD\tusdz": {
+  "title": "usdz",
+  "verdict": "parent",
+  "about": "USDZ, Apple/Pixar packaged USD format",
+  "answer": "Universal Scene Description 3D format"
+ },
+ "IrrMesh\tirr": {
+  "title": "irr",
+  "verdict": "namesake",
+  "about": "Internal rate of return in finance",
+  "answer": "Irrlicht mesh format (.irrmesh)"
+ },
+ "IrrMesh\tirrlicht": {
+  "title": "irrlicht",
+  "verdict": "parent",
+  "about": "Irrlicht 3D engine",
+  "answer": "Irrlicht mesh format (.irrmesh)"
+ },
+ "Q3BSP\tbsp": {
+  "title": "bsp",
+  "verdict": "namesake",
+  "about": "Board support package in embedded systems",
+  "answer": "Quake 3 BSP map format"
+ },
+ "3DM\topennurbs": {
+  "title": "opennurbs",
+  "verdict": "parent",
+  "about": "OpenNURBS library for reading/writing 3dm",
+  "answer": "Rhino 3DM model format (.3dm)"
+ },
+ "3DM\trhino3d": {
+  "title": "rhino3d",
+  "verdict": "parent",
+  "about": "Rhino 3D NURBS modeling software",
+  "answer": "Rhino 3DM model format (.3dm)"
+ },
+ "Alembic\tabc": {
+  "title": "abc",
+  "verdict": "namesake",
+  "about": "Python abstract base classes",
+  "answer": "Alembic 3D geometry cache format (.abc)"
+ },
+ "DWG\tdwg": {
+  "title": "dwg",
+  "verdict": "own",
+  "about": "Autodesk DWG CAD file format",
+  "answer": "DWG CAD drawing file format"
+ },
+ "IFC\tifc": {
+  "title": "ifc",
+  "verdict": "own",
+  "about": "Industry Foundation Classes building data standard",
+  "answer": "Industry Foundation Classes building model format"
+ },
+ "PMX\tpmd": {
+  "title": "pmd",
+  "verdict": "namesake",
+  "about": "PMD Java source code analyzer",
+  "answer": "PMX MikuMikuDance model format"
+ },
+ "X3D\tx3d": {
+  "title": "x3d",
+  "verdict": "own",
+  "about": "X3D 3D graphics markup language",
+  "answer": "X3D 3D graphics format"
+ },
+ "STEP\tstp": {
+  "title": "stp",
+  "verdict": "namesake",
+  "about": "Spanning Tree Protocol in networking",
+  "answer": "STEP CAD exchange format (.stp)"
+ },
+ "AMF\tamf": {
+  "title": "amf",
+  "verdict": "namesake",
+  "about": "Action Message Format serialization for Flash",
+  "answer": "Additive Manufacturing File Format"
+ },
+ "MD5\tmd5": {
+  "title": "md5",
+  "verdict": "namesake",
+  "about": "MD5 cryptographic hash function",
+  "answer": "MD5 id Tech 4 model format"
+ },
+ "MDC\tmdc": {
+  "title": "mdc",
+  "verdict": "namesake",
+  "about": "Mapped diagnostic context for logging",
+  "answer": "MDC Quake 3 model format"
+ },
+ "VRML\tvrml": {
+  "title": "vrml",
+  "verdict": "own",
+  "about": "VRML 3D markup language",
+  "answer": "VRML 3D scene format"
+ },
+ "VRML\twrl": {
+  "title": "wrl",
+  "verdict": "namesake",
+  "about": "Windows Runtime C++ Template Library",
+  "answer": "VRML 3D scene format (.wrl)"
+ },
+ "Draco\tdrc": {
+  "title": "drc",
+  "verdict": "namesake",
+  "about": "Dose-response curve analysis",
+  "answer": "Draco 3D mesh compression format (.drc)"
+ },
+ "XSI\txsi": {
+  "title": "xsi",
+  "verdict": "namesake",
+  "about": "XML Schema Instance namespace prefix",
+  "answer": "Softimage XSI 3D model format"
+ },
+ "RVM\trvm": {
+  "title": "rvm",
+  "verdict": "namesake",
+  "about": "Ruby Version Manager",
+  "answer": "RVM AVEVA plant model format"
+ },
+ "SMD\tsmd": {
+  "title": "smd",
+  "verdict": "own",
+  "about": "Source engine SMD model format",
+  "answer": "Source Studiomdl Data model format (.smd)"
+ },
+ "U3D\tu3d": {
+  "title": "u3d",
+  "verdict": "own",
+  "about": "Universal 3D file format, ECMA-363",
+  "answer": "Universal 3D format (U3D)"
+ }
+}

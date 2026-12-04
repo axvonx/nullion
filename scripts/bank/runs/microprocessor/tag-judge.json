@@ -1,0 +1,38 @@
+{
+ "8086\tx86-16": {
+  "title": "x86-16",
+  "verdict": "parent",
+  "about": "16-bit x86 CPUs: 8086, 8088, 16-bit mode",
+  "answer": "Intel 8086 16-bit microprocessor"
+ },
+ "80386\ti386": {
+  "title": "i386",
+  "verdict": "own",
+  "about": "i386 architecture/32-bit x86 (Intel 80386)",
+  "answer": "Intel 80386 32-bit microprocessor"
+ },
+ "80386\tx86": {
+  "title": "x86",
+  "verdict": "parent",
+  "about": "x86 architecture family, 16/32/64-bit",
+  "answer": "Intel 80386 32-bit microprocessor"
+ },
+ "Xtensa\txtensa": {
+  "title": "xtensa",
+  "verdict": "own",
+  "about": "Xtensa customizable 32-bit RISC ISA",
+  "answer": "Tensilica Xtensa processor architecture"
+ },
+ "MicroBlaze\tmicroblaze": {
+  "title": "microblaze",
+  "verdict": "own",
+  "about": "Xilinx MicroBlaze FPGA soft core processor",
+  "answer": "Xilinx MicroBlaze soft processor core"
+ },
+ "LEON\tleon": {
+  "title": "leon",
+  "verdict": "namesake",
+  "about": "Leon, Scala program verification and synthesis system",
+  "answer": "LEON SPARC V8 processor"
+ }
+}

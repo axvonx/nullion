@@ -1,0 +1,80 @@
+{
+ "GPIB\tgpib": {
+  "title": "gpib",
+  "verdict": "own",
+  "about": "GPIB / IEEE-488 instrument control bus",
+  "answer": "GPIB instrumentation bus (IEEE 488)"
+ },
+ "AHCI\tahci": {
+  "title": "ahci",
+  "verdict": "own",
+  "about": "AHCI, SATA host bus adapter standard",
+  "answer": "AHCI SATA host controller interface"
+ },
+ "Virtio\tvirtio": {
+  "title": "virtio",
+  "verdict": "own",
+  "about": "VirtIO standardized virtual device API for guests",
+  "answer": "Virtio virtual device API"
+ },
+ "SMBus\tsmbus": {
+  "title": "smbus",
+  "verdict": "own",
+  "about": "SMBus system management control bus",
+  "answer": "SMBus System Management Bus"
+ },
+ "1-Wire\t1wire": {
+  "title": "1wire",
+  "verdict": "own",
+  "about": "1-Wire bus (Dallas/Maxim devices)",
+  "answer": "1-Wire serial bus"
+ },
+ "MMC\tmmc": {
+  "title": "mmc",
+  "verdict": "namesake",
+  "about": "Microsoft Management Console, Windows admin interface",
+  "answer": "MultiMediaCard (MMC) interface"
+ },
+ "UFS\tufs": {
+  "title": "ufs",
+  "verdict": "namesake",
+  "about": "UFS: Unix File System or flash storage",
+  "answer": "Universal Flash Storage (UFS)"
+ },
+ "UFS\tuniversal-flash-storage": {
+  "title": "universal-flash-storage",
+  "verdict": "own",
+  "about": "Universal Flash Storage format for electronics",
+  "answer": "Universal Flash Storage (UFS)"
+ },
+ "ADB\tadb": {
+  "title": "adb",
+  "verdict": "namesake",
+  "about": "Android Debug Bridge, Android SDK tool",
+  "answer": "Apple Desktop Bus (ADB)"
+ },
+ "LPC\tlpc": {
+  "title": "lpc",
+  "verdict": "namesake",
+  "about": "NXP LPC ARM microcontrollers",
+  "answer": "Low Pin Count bus (LPC)"
+ },
+ "DIO\tdio": {
+  "title": "dio",
+  "verdict": "namesake",
+  "about": "Dio, Dart HTTP client",
+  "answer": "DIO digital input/output interface"
+ },
+ "I2S\ti2s": {
+  "title": "i2s",
+  "verdict": "own",
+  "about": "I2S Inter-IC Sound on microcontrollers",
+  "answer": "I2S Inter-IC Sound bus"
+ },
+ "Micro Channel\tmca": {
+  "title": "mca",
+  "verdict": "own",
+  "about": "MCA, most plausibly Micro Channel Architecture or Machine Check Architecture",
+  "answer": "IBM Micro Channel Architecture bus"
+ }
+}

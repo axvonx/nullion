@@ -1,0 +1,110 @@
+{
+ "Sandcastle\tsandcastle": {
+  "title": "sandcastle",
+  "verdict": "own",
+  "about": "Sandcastle documentation compiler",
+  "answer": "Sandcastle documentation generator for .NET"
+ },
+ "DocFX\tdocfx": {
+  "title": "docfx",
+  "verdict": "own",
+  "about": "DocFX documentation tool",
+  "answer": "DocFX documentation generator"
+ },
+ "Epydoc\tepydoc": {
+  "title": "epydoc",
+  "verdict": "own",
+  "about": "Epydoc Python API documentation tool",
+  "answer": "Epydoc Python API documentation generator"
+ },
+ "Redoc\tredoc": {
+  "title": "redoc",
+  "verdict": "own",
+  "about": "Redoc OpenAPI documentation tool",
+  "answer": "Redoc OpenAPI documentation generator"
+ },
+ "Groovydoc\tgroovydoc": {
+  "title": "groovydoc",
+  "verdict": "own",
+  "about": "Groovydoc, Groovy's Javadoc equivalent",
+  "answer": "Groovydoc Groovy documentation generator"
+ },
+ "Scaladoc\tscaladoc": {
+  "title": "scaladoc",
+  "verdict": "own",
+  "about": "Scaladoc Scala documentation system",
+  "answer": "Scaladoc Scala documentation generator"
+ },
+ "dartdoc\tdartdoc": {
+  "title": "dartdoc",
+  "verdict": "own",
+  "about": "dartdoc, Dart's API documentation tool",
+  "answer": "dartdoc Dart documentation generator"
+ },
+ "pdoc\tpdoc": {
+  "title": "pdoc",
+  "verdict": "own",
+  "about": "pdoc Python API documentation tool",
+  "answer": "pdoc Python API documentation generator"
+ },
+ "DocC\tdocc": {
+  "title": "docc",
+  "verdict": "own",
+  "about": "DocC, Apple's documentation compiler",
+  "answer": "DocC Apple documentation compiler"
+ },
+ "Docsify\tdocsify": {
+  "title": "docsify",
+  "verdict": "own",
+  "about": "Docsify documentation site generator",
+  "answer": "Docsify documentation site generator"
+ },
+ "DITA Open Toolkit\tdita-ot": {
+  "title": "dita-ot",
+  "verdict": "own",
+  "about": "DITA Open Toolkit XML transformation",
+  "answer": "DITA Open Toolkit"
+ },
+ "YUIDoc\tyuidoc": {
+  "title": "yuidoc",
+  "verdict": "own",
+  "about": "YUIDoc API documentation generator",
+  "answer": "YUIDoc JavaScript documentation generator"
+ },
+ "RDoc\trdoc": {
+  "title": "rdoc",
+  "verdict": "own",
+  "about": "RDoc Ruby documentation generator",
+  "answer": "RDoc Ruby documentation generator"
+ },
+ "Noweb\tnoweb": {
+  "title": "noweb",
+  "verdict": "own",
+  "about": "Noweb literate programming tool",
+  "answer": "Noweb literate programming tool"
+ },
+ "HeaderDoc\theaderdoc": {
+  "title": "headerdoc",
+  "verdict": "own",
+  "about": "HeaderDoc Apple documentation generator",
+  "answer": "HeaderDoc Apple documentation generator"
+ },
+ "Antora\tantora": {
+  "title": "antora",
+  "verdict": "own",
+  "about": "Antora static documentation site generator",
+  "answer": "Antora documentation site generator"
+ },
+ "Docco\tdocco": {
+  "title": "docco",
+  "verdict": "own",
+  "about": "Docco CoffeeScript documentation generator",
+  "answer": "Docco literate-style documentation generator"
+ },
+ "Aglio\taglio": {
+  "title": "aglio",
+  "verdict": "own",
+  "about": "Aglio API Blueprint renderer",
+  "answer": "Aglio API Blueprint renderer"
+ }
+}

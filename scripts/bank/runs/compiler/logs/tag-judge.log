@@ -1,0 +1,51 @@
+--- sonnet call, 8s, exit 0, prompt 9052 chars, stdout 2931 chars
+entation"},
+"21": {"verdict": "own", "about": "GnuCOBOL compiler"},
+"22": {"verdict": "own", "about": "Jython, Python implementation on Java"},
+"23": {"verdict": "own", "about": "Steel Bank Common Lisp implementation"},
+"24": {"verdict": "own", "about": "CHICKEN Scheme compiler"},
+"25": {"verdict": "own", "about": "Flat Assembler x86 assembler"},
+"26": {"verdict": "own", "about": "Unity IL2CPP scripting backend"},
+"27": {"verdict": "own", "about": "Oxygene Pascal-based language"},
+"28": {"verdict": "own", "about": "Microsoft QuickBASIC"},
+"29": {"verdict": "own", "about": "GNU CLISP Common Lisp implementation"},
+"30": {"verdict": "own", "about": "Poly/ML Standard ML implementation"},
+"31": {"verdict": "own", "about": "GNU Common Lisp compiler"},
+"32": {"verdict": "own", "about": "Vyper smart contract language"},
+"33": {"verdict": "own", "about": "Armed Bear Common Lisp on JVM"},
+"34": {"verdict": "own", "about": "Clozure CL Common Lisp implementation"},
+"35": {"verdict": "own", "about": "Bigloo Scheme implementation"},
+"36": {"verdict": "own", "about": "LLVM Fortran compiler"},
+"37": {"verdict": "own", "about": "PGI C compiler pgcc"},
+"38": {"verdict": "own", "about": "Jikes Java compiler"},
+"39": {"verdict": "own", "about": "PeachPie PHP on .NET compiler"},
+"40": {"verdict": "own", "about": "MTASC ActionScript 2 compiler"},
+"41": {"verdict": "own", "about": "Kawa Scheme implementation in Java"},
+"42": {"verdict": "own", "about": "CoreRT .NET ahead-of-time runtime/compiler"}}
+stderr: usage: 5099 in, 1379 out
+--- sonnet call, 2s, exit 0, prompt 2181 chars, stdout 375 chars
+{"1": {"verdict": "parent", "about": "OCaml programming language"}, "2": {"verdict": "parent", "about": "Delphi language, Object Pascal, its libraries and IDE"}}
+
+Wait, correct format needs verdicts judged carefully.
+
+{"1": {"verdict": "own", "about": "OCaml programming language"}, "2": {"verdict": "own", "about": "Delphi Object Pascal language, libraries, compiler, IDE"}}
+stderr: usage: 2201 in, 161 out
+--- sonnet call, 10s, exit 0, prompt 9798 chars, stdout 3986 chars
+t": "Unity IL2CPP scripting backend", "verdict": "own"},
+"27": {"answer": "Oxygene compiler", "about": "Oxygene Pascal-based language", "verdict": "parent"},
+"28": {"answer": "QuickBASIC", "about": "Microsoft QuickBASIC", "verdict": "own"},
+"29": {"answer": "CLISP", "about": "GNU CLISP Common Lisp implementation", "verdict": "own"},
+"30": {"answer": "Poly/ML", "about": "Poly/ML Standard ML implementation", "verdict": "own"},
+"31": {"answer": "GNU Common Lisp", "about": "GNU Common Lisp compiler", "verdict": "own"},
+"32": {"answer": "Vyper compiler", "about": "Vyper smart contract language", "verdict": "parent"},
+"33": {"answer": "Armed Bear Common Lisp", "about": "Common Lisp implementation on JVM", "verdict": "own"},
+"34": {"answer": "Clozure CL", "about": "Clozure Common Lisp implementation", "verdict": "own"},
+"35": {"answer": "Bigloo", "about": "Bigloo Scheme implementation", "verdict": "own"},
+"36": {"answer": "Flang", "about": "LLVM Fortran compiler", "verdict": "own"},
+"37": {"answer": "PGCC", "about": "PGI C compiler", "verdict": "own"},
+"38": {"answer": "Jikes", "about": "Jikes Java compiler", "verdict": "own"},
+"39": {"answer": "PeachPie", "about": "PHP on .NET using PeachPie", "verdict": "own"},
+"40": {"answer": "MTASC", "about": "MTASC ActionScript compiler", "verdict": "own"},
+"41": {"answer": "Kawa", "about": "Kawa Scheme implementation in Java", "verdict": "own"},
+"42": {"answer": "CoreRT", "about": ".NET Core ahead-of-time runtime/compiler", "verdict": "own"}}
+stderr: usage: 5375 in, 1883 out

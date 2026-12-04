@@ -1,0 +1,50 @@
+{
+ "FTP\tfile-transfer": {
+  "title": "file-transfer",
+  "verdict": "parent",
+  "about": "Transferring files over a network generally",
+  "answer": "Bluetooth File Transfer Profile (FTP)"
+ },
+ "FTP\tftp": {
+  "title": "ftp",
+  "verdict": "namesake",
+  "about": "File Transfer Protocol for network file operations",
+  "answer": "Bluetooth File Transfer Profile (FTP)"
+ },
+ "HDP\thdp": {
+  "title": "hdp",
+  "verdict": "namesake",
+  "about": "Hortonworks Data Platform Hadoop distribution",
+  "answer": "Bluetooth Health Device Profile"
+ },
+ "TMAP\ttmap": {
+  "title": "tmap",
+  "verdict": "namesake",
+  "about": "tmap R library for thematic maps",
+  "answer": "Bluetooth Telephony and Media Audio Profile"
+ },
+ "CTP\tctp": {
+  "title": "ctp",
+  "verdict": "namesake",
+  "about": "Community Technology Preview software pre-releases",
+  "answer": "Bluetooth Cordless Telephony Profile"
+ },
+ "FAX\tfax": {
+  "title": "fax",
+  "verdict": "parent",
+  "about": "Fax transmission of scanned documents by telephone",
+  "answer": "Bluetooth Fax Profile"
+ },
+ "WSP\twsp": {
+  "title": "wsp",
+  "verdict": "namesake",
+  "about": "SharePoint Solution Package (.wsp) files",
+  "answer": "Bluetooth Wireless Sensor Profile (WSP)"
+ },
+ "BPP\tbpp": {
+  "title": "bpp",
+  "verdict": "namesake",
+  "about": "Unclear; likely unrelated abbreviation BPP",
+  "answer": "Bluetooth Basic Printing Profile"
+ }
+}

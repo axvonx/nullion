@@ -1,0 +1,6 @@
+--- sonnet call, 2s, exit 0, prompt 1854 chars, stdout 281 chars
+{"1": {"verdict": "own", "about": "compile-time polymorphism via templates/generics, e.g. CRTP"}, "2": {"verdict": "own", "about": "delimited continuations as reified continuation slices"}, "3": {"verdict": "own", "about": "polymorphic method dispatch on multiple argument types"}}
+stderr: usage: 2064 in, 115 out
+--- sonnet call, 2s, exit 0, prompt 2600 chars, stdout 423 chars
+{"1": {"answer": "static polymorphism (compile-time polymorphism)", "about": "compile-time polymorphism, e.g. templates, CRTP, overloading", "verdict": "own"}, "2": {"answer": "delimited continuations", "about": "delimited continuations, reified slices of continuation as functions", "verdict": "own"}, "3": {"answer": "multiple dispatch", "about": "method dispatch based on types of multiple arguments", "verdict": "own"}}
+stderr: usage: 2340 in, 166 out

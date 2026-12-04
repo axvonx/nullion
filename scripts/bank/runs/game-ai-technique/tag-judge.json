@@ -1,0 +1,32 @@
+{
+ "negamax\tnegamax": {
+  "title": "negamax",
+  "verdict": "own",
+  "about": "negamax, minimax variant for two-player zero-sum games",
+  "answer": "negamax search algorithm"
+ },
+ "bitboard\tbitboard": {
+  "title": "bitboard",
+  "verdict": "own",
+  "about": "bitboard data structure for board game programs",
+  "answer": "bitboard board-game data structure"
+ },
+ "Rete\trete": {
+  "title": "rete",
+  "verdict": "own",
+  "about": "Rete algorithm for rules engines",
+  "answer": "Rete pattern-matching algorithm for rule engines"
+ },
+ "PettingZoo\tpettingzoo": {
+  "title": "pettingzoo",
+  "verdict": "own",
+  "about": "PettingZoo multi-agent reinforcement learning framework",
+  "answer": "PettingZoo multi-agent reinforcement learning library"
+ },
+ "Deep Deterministic Policy Gradient\tddpg": {
+  "title": "ddpg",
+  "verdict": "own",
+  "about": "DDPG reinforcement learning algorithm",
+  "answer": "Deep Deterministic Policy Gradient RL algorithm"
+ }
+}

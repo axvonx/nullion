@@ -1,0 +1,20 @@
+{
+ "Tetris\ttetris": {
+  "title": "tetris",
+  "verdict": "namesake",
+  "about": "Tetris block-matching puzzle video game",
+  "answer": "Tetris scheduler (Tetris multi-resource cluster scheduler)"
+ },
+ "Cilk\tcilk": {
+  "title": "cilk",
+  "verdict": "parent",
+  "about": "Cilk multithreaded parallel programming language",
+  "answer": "Cilk work-stealing scheduler"
+ },
+ "SCHED_DEADLINE\tsched-deadline": {
+  "title": "sched-deadline",
+  "verdict": "own",
+  "about": "Linux SCHED_DEADLINE resource-reservation real-time scheduling policy",
+  "answer": "SCHED_DEADLINE Linux real-time scheduling policy"
+ }
+}

@@ -1,0 +1,6 @@
+--- sonnet call, 1s, exit 0, prompt 1384 chars, stdout 86 chars
+{"1": {"verdict": "own", "about": "Linux vm.swappiness kernel swap tendency setting"}}
+stderr: usage: 1923 in, 42 out
+--- sonnet call, 2s, exit 0, prompt 2130 chars, stdout 147 chars
+{"1": {"answer": "vm.swappiness kernel parameter for swap tendency", "about": "Linux swappiness setting controlling swap usage", "verdict": "own"}}
+stderr: usage: 2199 in, 63 out

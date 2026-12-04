@@ -1,0 +1,45 @@
+--- sonnet call, 6s, exit 0, prompt 5737 chars, stdout 2184 chars
+},
+"10": {"verdict": "own", "about": "LightInject .NET IoC container"},
+"11": {"verdict": "namesake", "about": "Lagom JVM microservices framework"},
+"12": {"verdict": "own", "about": "StructureMap .NET dependency injection tool"},
+"13": {"verdict": "own", "about": "Swinject Swift dependency injection framework"},
+"14": {"verdict": "own", "about": "PHP-DI dependency injection container"},
+"15": {"verdict": "own", "about": "Simple Injector .NET DI library"},
+"16": {"verdict": "namesake", "about": "Disco MapReduce distributed computing framework"},
+"17": {"verdict": "own", "about": "PicoContainer IoC container"},
+"18": {"verdict": "own", "about": "JBoss Seam web application framework"},
+"19": {"verdict": "own", "about": "Scaldi Scala dependency injection library"},
+"20": {"verdict": "namesake", "about": "Katana, OWIN Microsoft web components"},
+"21": {"verdict": "namesake", "about": "Microsoft Metro design language"},
+"22": {"verdict": "namesake", "about": "Windows 8 Modern UI design language"},
+"23": {"verdict": "own", "about": "Ninject .NET dependency injection framework"},
+"24": {"verdict": "namesake", "about": "Microkernel operating system architecture"},
+"25": {"verdict": "own", "about": "Zend/Laminas ServiceManager DI container"},
+"26": {"verdict": "own", "about": "TypeDI TypeScript dependency injection tool"},
+"27": {"verdict": "own", "about": "Awilix Node.js dependency injection container"},
+"28": {"verdict": "own", "about": "MacWire Scala dependency injection library"}}
+stderr: usage: 3607 in, 917 out
+--- sonnet call, 5s, exit 0, prompt 3108 chars, stdout 489 chars
+{"1": {"verdict": "own", "about": "Lagom JVM microservices framework"},
+"2": {"verdict": "namesake", "about": "Disco MapReduce distributed computing framework"},
+"3": {"verdict": "namesake", "about": "Microsoft Katana OWIN components"},
+"4": {"verdict": "namesake", "about": "Microsoft Metro design language, Windows 8 apps"},
+"5": {"verdict": "namesake", "about": "Windows 8 Modern UI design language"},
+"6": {"verdict": "namesake", "about": "Microkernel operating system kernel design"}}
+stderr: usage: 2512 in, 643 out
+--- sonnet call, 8s, exit 0, prompt 6483 chars, stdout 3281 chars
+nswer": "Disco, Java DI framework (Disco)", "about": "Disco MapReduce distributed computing framework", "verdict": "namesake"},
+"17": {"answer": "PicoContainer IoC container", "about": "PicoContainer IoC container", "verdict": "own"},
+"18": {"answer": "JBoss Seam, Java application framework with DI", "about": "JBoss Seam web application framework", "verdict": "own"},
+"19": {"answer": "Scaldi Scala DI library", "about": "Scaldi Scala DI library", "verdict": "own"},
+"20": {"answer": "Katana, Ninject-style DI framework", "about": "Katana, Microsoft OWIN components", "verdict": "namesake"},
+"21": {"answer": "Metro, Java DI framework", "about": "Microsoft Metro design language", "verdict": "namesake"},
+"22": {"answer": "Metro, Java DI framework", "about": "Windows 8 Modern UI design language", "verdict": "namesake"},
+"23": {"answer": "Ninject .NET DI framework", "about": "Ninject .NET DI framework", "verdict": "own"},
+"24": {"answer": "Castle MicroKernel, Windsor's DI core", "about": "Microkernel operating system architecture", "verdict": "namesake"},
+"25": {"answer": "Zend/Laminas ServiceManager DI container", "about": "Zend/Laminas ServiceManager", "verdict": "own"},
+"26": {"answer": "TypeDI TypeScript DI tool", "about": "TypeDI dependency injection tool", "verdict": "own"},
+"27": {"answer": "Awilix Node.js DI container", "about": "Awilix Node.js DI container", "verdict": "own"},
+"28": {"answer": "MacWire Scala DI library", "about": "MacWire Scala DI library", "verdict": "own"}}
+stderr: usage: 3883 in, 1385 out

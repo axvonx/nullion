@@ -1,0 +1,26 @@
+{
+ "Gabor filter\tgabor-filter": {
+  "title": "gabor-filter",
+  "verdict": "own",
+  "about": "Gabor filters for detecting frequencies in images",
+  "answer": "Gabor filter, linear edge/texture detection filter"
+ },
+ "Lanczos\tlanczos": {
+  "title": "lanczos",
+  "verdict": "parent",
+  "about": "Lanczos algorithms/resampling (eigenvalues, interpolation)",
+  "answer": "Lanczos resampling image scaling filter"
+ },
+ "Hermite\thermite": {
+  "title": "hermite",
+  "verdict": "parent",
+  "about": "Charles Hermite, mathematician; Hermite polynomials/interpolation",
+  "answer": "Hermite resampling filter (Hermite interpolation)"
+ },
+ "Laplacian of Gaussian\tlaplacianofgaussian": {
+  "title": "laplacianofgaussian",
+  "verdict": "own",
+  "about": "Laplacian of Gaussian filter in image processing",
+  "answer": "Laplacian of Gaussian edge-detection filter"
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "ImageMagick\timagemagick": {
+  "title": "imagemagick",
+  "verdict": "parent",
+  "about": "ImageMagick image processing software suite",
+  "answer": "ImageMagick License (software license)"
+ },
+ "InnoSetup\tinno-setup": {
+  "title": "inno-setup",
+  "verdict": "parent",
+  "about": "Inno Setup installer creation tool",
+  "answer": "Inno Setup license"
+ },
+ "BitTorrent Open Source License\tbittorrent": {
+  "title": "bittorrent",
+  "verdict": "parent",
+  "about": "BitTorrent peer-to-peer file-sharing protocol",
+  "answer": "BitTorrent Open Source License"
+ },
+ "FreeImage\tfreeimage": {
+  "title": "freeimage",
+  "verdict": "parent",
+  "about": "FreeImage graphics image library",
+  "answer": "FreeImage Public License"
+ },
+ "JSON\tjson": {
+  "title": "json",
+  "verdict": "parent",
+  "about": "JSON data interchange format",
+  "answer": "JSON License (Crockford's)"
+ },
+ "Libpng\tlibpng": {
+  "title": "libpng",
+  "verdict": "parent",
+  "about": "libpng PNG reference library",
+  "answer": "libpng license"
+ },
+ "PDDL-1.0\tpddl": {
+  "title": "pddl",
+  "verdict": "namesake",
+  "about": "Planning Domain Definition Language for AI planning",
+  "answer": "Public Domain Dedication and License"
+ },
+ "SML/NJ License\tsmlnj": {
+  "title": "smlnj",
+  "verdict": "parent",
+  "about": "Standard ML of New Jersey compiler",
+  "answer": "Standard ML of New Jersey license"
+ },
+ "Sendmail\tsendmail": {
+  "title": "sendmail",
+  "verdict": "parent",
+  "about": "Sendmail mail transfer agent",
+  "answer": "Sendmail license"
+ },
+ "gnuplot\tgnuplot": {
+  "title": "gnuplot",
+  "verdict": "parent",
+  "about": "Gnuplot graphing utility",
+  "answer": "gnuplot license"
+ },
+ "libtiff\tlibtiff": {
+  "title": "libtiff",
+  "verdict": "parent",
+  "about": "libtiff TIFF image library",
+  "answer": "libtiff license"
+ },
+ "UnRAR\tunrar": {
+  "title": "unrar",
+  "verdict": "parent",
+  "about": "UnRAR RAR extraction command-line tools",
+  "answer": "UnRAR license"
+ },
+ "Zimbra\tzimbra": {
+  "title": "zimbra",
+  "verdict": "parent",
+  "about": "Zimbra Collaboration Server suite",
+  "answer": "Zimbra Public License"
+ },
+ "Amazon Digital Services License\tadsl": {
+  "title": "adsl",
+  "verdict": "namesake",
+  "about": "ADSL broadband over telephone lines",
+  "answer": "Amazon Digital Services License"
+ },
+ "Boehm-Demers-Weiser GC License\tboehm-gc": {
+  "title": "boehm-gc",
+  "verdict": "parent",
+  "about": "Boehm garbage collector library for C",
+  "answer": "Boehm-Demers-Weiser garbage collector license"
+ },
+ "HDF5\thdf5": {
+  "title": "hdf5",
+  "verdict": "parent",
+  "about": "HDF5 binary data file format",
+  "answer": "HDF5 license"
+ },
+ "HIDAPI\thidapi": {
+  "title": "hidapi",
+  "verdict": "parent",
+  "about": "HIDAPI USB/Bluetooth HID device library",
+  "answer": "HIDAPI license"
+ },
+ "HTMLTIDY\thtmltidy": {
+  "title": "htmltidy",
+  "verdict": "parent",
+  "about": "HTML Tidy markup formatter",
+  "answer": "HTML Tidy license"
+ },
+ "Informatica\tinformatica": {
+  "title": "informatica",
+  "verdict": "parent",
+  "about": "Informatica data integration software company",
+  "answer": "Informatica license"
+ },
+ "Intel\tintel": {
+  "title": "intel",
+  "verdict": "parent",
+  "about": "Intel chips, architecture, and ISA",
+  "answer": "Intel license (e.g. Intel Open Source License)"
+ },
+ "Leptonica\tleptonica": {
+  "title": "leptonica",
+  "verdict": "parent",
+  "about": "Leptonica image processing library",
+  "answer": "Leptonica license"
+ },
+ "MIPS\tmips": {
+  "title": "mips",
+  "verdict": "namesake",
+  "about": "MIPS instruction set architecture",
+  "answer": "MIPS license (MIPS Open Source License)"
+ },
+ "Net-SNMP\tnet-snmp": {
+  "title": "net-snmp",
+  "verdict": "parent",
+  "about": "Net-SNMP tools suite",
+  "answer": "Net-SNMP license"
+ },
+ "NetCDF\tnetcdf": {
+  "title": "netcdf",
+  "verdict": "parent",
+  "about": "NetCDF scientific data file format",
+  "answer": "NetCDF license"
+ },
+ "Nunit\tnunit": {
+  "title": "nunit",
+  "verdict": "parent",
+  "about": "NUnit .NET unit testing framework",
+  "answer": "NUnit license"
+ },
+ "Qhull\tqhull": {
+  "title": "qhull",
+  "verdict": "parent",
+  "about": "Qhull convex hull library",
+  "answer": "Qhull license"
+ },
+ "Soundex\tsoundex": {
+  "title": "soundex",
+  "verdict": "parent",
+  "about": "Soundex phonetic algorithm",
+  "answer": "Soundex license"
+ },
+ "WordNet\twordnet": {
+  "title": "wordnet",
+  "verdict": "parent",
+  "about": "WordNet English lexical database",
+  "answer": "WordNet License"
+ },
+ "checkmk\tcheck-mk": {
+  "title": "check-mk",
+  "verdict": "parent",
+  "about": "Check_MK Nagios monitoring extension",
+  "answer": "Checkmk license"
+ },
+ "hdparm\thdparm": {
+  "title": "hdparm",
+  "verdict": "parent",
+  "about": "hdparm hard drive configuration tool",
+  "answer": "hdparm license"
+ },
+ "lsof\tlsof": {
+  "title": "lsof",
+  "verdict": "parent",
+  "about": "lsof open files listing command",
+  "answer": "lsof license"
+ },
+ "mpich2\tmpich": {
+  "title": "mpich",
+  "verdict": "parent",
+  "about": "MPICH MPI implementation",
+  "answer": "MPICH2 license"
+ },
+ "python-ldap\tpython-ldap": {
+  "title": "python-ldap",
+  "verdict": "parent",
+  "about": "python-ldap LDAP access library",
+  "answer": "python-ldap license"
+ },
+ "radvd\tradvd": {
+  "title": "radvd",
+  "verdict": "parent",
+  "about": "radvd IPv6 router advertisement daemon",
+  "answer": "radvd license"
+ },
+ "snprintf\tprintf": {
+  "title": "printf",
+  "verdict": "parent",
+  "about": "printf family of formatted output functions",
+  "answer": "snprintf license"
+ },
+ "xinetd\txinetd": {
+  "title": "xinetd",
+  "verdict": "parent",
+  "about": "xinetd extended internet services daemon",
+  "answer": "xinetd license"
+ },
+ "CryptoSwift\tcryptoswift": {
+  "title": "cryptoswift",
+  "verdict": "parent",
+  "about": "CryptoSwift cryptography library for Swift",
+  "answer": "CryptoSwift license"
+ },
+ "Noweb\tnoweb": {
+  "title": "noweb",
+  "verdict": "parent",
+  "about": "noweb literate programming tool",
+  "answer": "Noweb license"
+ },
+ "Xnet\txnet": {
+  "title": "xnet",
+  "verdict": "parent",
+  "about": "xNet .NET class library for HTTP/proxies",
+  "answer": "Xnet license"
+ },
+ "SGP4\tsgp4": {
+  "title": "sgp4",
+  "verdict": "parent",
+  "about": "SGP4 simplified perturbations satellite models",
+  "answer": "SGP4 license"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "cycles\tcpu-cycles": {
+  "title": "cpu-cycles",
+  "verdict": "own",
+  "about": "CPU clock cycles, counting and measuring them",
+  "answer": "cpu-cycles perf event (CPU cycle counter)"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "CAP_SETUID\tsetuid": {
+  "title": "setuid",
+  "verdict": "parent",
+  "about": "setuid file permission bit running as file owner",
+  "answer": "CAP_SETUID, capability to change user IDs"
+ },
+ "CAP_SYS_ADMIN\tsysadmin": {
+  "title": "sysadmin",
+  "verdict": "namesake",
+  "about": "system administration work and sysadmins",
+  "answer": "CAP_SYS_ADMIN, broad Linux administration capability"
+ },
+ "CAP_SYS_ADMIN\tsystem-administration": {
+  "title": "system-administration",
+  "verdict": "namesake",
+  "about": "programmatic system administration tasks",
+  "answer": "CAP_SYS_ADMIN, broad Linux administration capability"
+ },
+ "CAP_MKNOD\tmknod": {
+  "title": "mknod",
+  "verdict": "parent",
+  "about": "mknod system call and command creating special files",
+  "answer": "CAP_MKNOD, capability to create device nodes"
+ },
+ "CAP_SYSLOG\tsyslog": {
+  "title": "syslog",
+  "verdict": "parent",
+  "about": "syslog standard for logging program messages",
+  "answer": "CAP_SYSLOG, capability for privileged kernel syslog operations"
+ }
+}

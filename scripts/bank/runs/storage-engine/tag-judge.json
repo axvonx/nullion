@@ -1,0 +1,98 @@
+{
+ "InnoDB\tinnodb": {
+  "title": "innodb",
+  "verdict": "own",
+  "about": "InnoDB transactional storage engine for MySQL",
+  "answer": "InnoDB MySQL storage engine"
+ },
+ "SQLite\tsqlite": {
+  "title": "sqlite",
+  "verdict": "own",
+  "about": "SQLite embedded SQL database library",
+  "answer": "SQLite embedded SQL database engine"
+ },
+ "TokuDB\ttokudb": {
+  "title": "tokudb",
+  "verdict": "own",
+  "about": "TokuDB write-optimized MySQL storage engine",
+  "answer": "TokuDB MySQL storage engine"
+ },
+ "Kyoto Cabinet\tkyotocabinet": {
+  "title": "kyotocabinet",
+  "verdict": "own",
+  "about": "Kyoto Cabinet key-value database",
+  "answer": "Kyoto Cabinet key-value database library"
+ },
+ "LMDB\tlmdb": {
+  "title": "lmdb",
+  "verdict": "own",
+  "about": "LMDB, OpenLDAP's memory-mapped database",
+  "answer": "LMDB memory-mapped key-value database"
+ },
+ "ColumnStore\tcolumnstore": {
+  "title": "columnstore",
+  "verdict": "parent",
+  "about": "column-oriented storage in general",
+  "answer": "MariaDB ColumnStore storage engine"
+ },
+ "ColumnStore\tmariadb-columnstore": {
+  "title": "mariadb-columnstore",
+  "verdict": "own",
+  "about": "MariaDB ColumnStore columnar engine",
+  "answer": "MariaDB ColumnStore storage engine"
+ },
+ "Btrieve\tbtrieve": {
+  "title": "btrieve",
+  "verdict": "own",
+  "about": "Btrieve ISAM transactional database",
+  "answer": "Btrieve transactional database engine"
+ },
+ "GDBM\tgdbm": {
+  "title": "gdbm",
+  "verdict": "own",
+  "about": "GNU dbm key-value database",
+  "answer": "GDBM key-value database library"
+ },
+ "Titan\ttitan": {
+  "title": "titan",
+  "verdict": "own",
+  "about": "Titan distributed graph database",
+  "answer": "Titan graph database"
+ },
+ "ESENT\tesent": {
+  "title": "esent",
+  "verdict": "own",
+  "about": "Windows embeddable ESENT database engine",
+  "answer": "Extensible Storage Engine (ESENT)"
+ },
+ "ESENT\textensible-storage-engine": {
+  "title": "extensible-storage-engine",
+  "verdict": "own",
+  "about": "Windows Extensible Storage Engine database",
+  "answer": "Extensible Storage Engine (ESENT)"
+ },
+ "BoltDB\tboltdb": {
+  "title": "boltdb",
+  "verdict": "own",
+  "about": "Bolt, pure Go key/value store",
+  "answer": "BoltDB Go key-value store"
+ },
+ "Tokyo Cabinet\ttokyo-cabinet": {
+  "title": "tokyo-cabinet",
+  "verdict": "own",
+  "about": "Tokyo Cabinet key-value database",
+  "answer": "Tokyo Cabinet key-value database"
+ },
+ "Gemini\tgemini": {
+  "title": "gemini",
+  "verdict": "namesake",
+  "about": "Countersoft Gemini bug-tracking software",
+  "answer": "Gemini, a Go-based Cassandra-like storage engine"
+ },
+ "Badger\tbadgerdb": {
+  "title": "badgerdb",
+  "verdict": "own",
+  "about": "Badger embeddable Go key-value database",
+  "answer": "Badger Go key-value database"
+ }
+}
