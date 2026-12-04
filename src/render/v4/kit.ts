@@ -282,7 +282,8 @@ export function baked(def: EntityDef, v: number, look: number): HTMLCanvasElemen
   const cv = document.createElement('canvas');
   cv.width = w;
   cv.height = h;
-  const cx = cv.getContext('2d');
+  // CPU-backed like the scene it is drawn into (surface.ts): a GPU-backed sprite makes every scene read wait on the GPU process.
+  const cx = cv.getContext('2d', { willReadFrequently: true });
   enforce(cx, `v4 bake: no 2D context for ${def.id}`);
   cx.imageSmoothingEnabled = false;
   def.draw(pen.at(cx, 0, 0, w, false, look), w, h, v);

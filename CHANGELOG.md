@@ -7,6 +7,10 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Rare long stall fixed:** a frame could freeze for 300 ms or more now and then, mostly on submitting, crossing a
+  layer or the reveal opening; the world's sprites are now kept in ordinary memory so reading the frame never waits
+  on the graphics process.
+
 - **Rarity icons act out their bug:** the cursor-pose tier icons are replaced everywhere by icons that play their
   bug (an index one past the end, a smug desktop, a list walking into 0 and SIGSEGV, dripping RAM, a cursor
   splitting in two, an empty magnifying glass, a 1 striking memory cells), with hand-drawn 16 px cuts for the top

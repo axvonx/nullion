@@ -117,7 +117,8 @@ export function offscreen(key: string, w: number, h: number, draw: (c: CanvasRen
   const c = document.createElement('canvas');
   c.width = w;
   c.height = h;
-  const cx = c.getContext('2d');
+  // CPU-backed like the scene it is drawn into (surface.ts): a GPU-backed sprite makes every scene read wait on the GPU process.
+  const cx = c.getContext('2d', { willReadFrequently: true });
   enforce(cx, `offscreen 2D context unavailable for ${key}`);
   draw(cx);
   cache.set(key, c);

@@ -2067,7 +2067,7 @@ function makeScanlinePattern(ctx: CanvasRenderingContext2D, color: string): Canv
   const tile = document.createElement('canvas');
   tile.width = 1;
   tile.height = 2;
-  const tctx = tile.getContext('2d');
+  const tctx = tile.getContext('2d', { willReadFrequently: true });
   if (!tctx) return null;
   tctx.fillStyle = color;
   tctx.fillRect(0, 1, 1, 1);

@@ -15,7 +15,7 @@ function ensureBannerCache(W: number, H: number): CanvasRenderingContext2D | nul
   if (typeof document === 'undefined') return null;
   if (!bannerCache) {
     bannerCache = document.createElement('canvas');
-    bannerCacheCtx = bannerCache.getContext('2d');
+    bannerCacheCtx = bannerCache.getContext('2d', { willReadFrequently: true });
   }
   if (!bannerCacheCtx) return null;
   if (bannerCache.width !== W || bannerCache.height !== H) {
