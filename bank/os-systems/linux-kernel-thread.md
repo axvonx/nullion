@@ -19,12 +19,7 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - watchdog (auto)
 
 ## Memory leak
-- ext4lazyinit (auto)
 - events (auto)
-
-## Race condition
-- oom_reaper (auto)
-- rcu_bh (auto)
 
 ## Heisenbug
 - kdamond (auto)
@@ -72,6 +67,9 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - btrfs-transaction (auto)
 - lockd (auto)
 - kcopyd (auto)
+- ext4lazyinit (auto)
+- oom_reaper (auto)
+- rcu_bh (auto)
 
 ## Bit Flip
 - kpsmoused

@@ -34,7 +34,6 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - Lindenmayer system | L-system | L-systems | Lindenmayer systems (auto)
 - Sorting network | comparator network (auto)
 - combinatory logic (auto)
-- Mu-recursive functions (auto)
 
 ## Race condition
 - communicating sequential processes | CSP (auto)
@@ -51,7 +50,6 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - System F (auto)
 - simply typed lambda calculus | STLC (auto)
 - Hopfield network | Hopfield model (auto)
-- Branching program (auto)
 - Fractran (auto)
 
 ## Heisenbug
@@ -199,6 +197,8 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - McCulloch-Pitts neuron | MCP neuron (auto)
 - Turmite (auto)
 - Wireworld (auto)
+- Mu-recursive functions (auto)
+- Branching program (auto)
 
 ## Bit Flip
 - Wang B-machine

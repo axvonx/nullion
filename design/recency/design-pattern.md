@@ -15,7 +15,7 @@
 - **Page Object** (Null pointer exception today) — hn "page object": 7 in the two years to 2024-12, 34 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Registry** (Null pointer exception today) — hn "registry + pattern": 43 in the two years to 2024-12, 110 since (78 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (20)
+## 4. Fallen (report only, by the owner's rule) (19)
 
 - **Factory Method** (Off-by-one today) — wiki Factory_method_pattern: 10,787 -> 2,724 readers a month
 - **Iterator** (Off-by-one today) — wiki Iterator_pattern: 1,500 -> 392 readers a month
@@ -31,7 +31,6 @@
 - **Null Object** (Null pointer exception today) — hn "null object": 95 -> 16; wiki Null_object_pattern: 3,322 -> 791 readers a month
 - **Builder** (Null pointer exception today) — wiki Builder_pattern: 7,355 -> 1,505 readers a month
 - **Decorator** (Null pointer exception today) — wiki Decorator_pattern: 7,429 -> 2,003 readers a month
-- **Facade** (Null pointer exception today) — wiki Facade_pattern: 7,593 -> 2,208 readers a month
 - **Leader Election** (Null pointer exception today) — wiki Leader_election: 1,712 -> 443 readers a month
 - **Prototype** (Null pointer exception today) — wiki Prototype_pattern: 1,257 -> 349 readers a month
 - **Data Mapper** (Null pointer exception today) — wiki Data_mapper_pattern: 1,162 -> 232 readers a month

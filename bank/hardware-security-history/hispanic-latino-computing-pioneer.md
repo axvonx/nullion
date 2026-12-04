@@ -11,10 +11,6 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Matías Duarte | Matias Duarte (auto)
 - Héctor García-Molina | Hector Garcia-Molina | Garcia-Molina (auto)
 
-## Race condition
-- Federico Mena Quintero (auto)
-- Juan Linietsky (auto)
-
 ## Heisenbug
 - Manuel Blum | Blum (auto)
 - Ellen Ochoa | Ochoa | Ellen L. Ochoa (auto)
@@ -51,6 +47,8 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Marcelo Arenas (auto)
 - Héctor Geffner (auto)
 - Jaime Carbonell (auto)
+- Federico Mena Quintero (auto)
+- Juan Linietsky (auto)
 
 ## Bit Flip
 - Manuel Sadosky

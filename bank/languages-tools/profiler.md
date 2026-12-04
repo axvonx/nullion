@@ -39,6 +39,7 @@ id: profiler · domain: languages-tools · status: approved
 - async-profiler | asprof (auto)
 - Hotspot (auto)
 - gperftools (auto)
+- dotTrace (auto)
 
 ## Memory leak
 - SystemTap (auto)
@@ -51,7 +52,6 @@ id: profiler · domain: languages-tools · status: approved
 - AQtime (auto)
 - PAPI | Performance Application Programming Interface (auto)
 - dotMemory (auto)
-- dotTrace (auto)
 
 ## Race condition
 - bpftrace (auto)

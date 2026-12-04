@@ -19,7 +19,7 @@
 - **Vostu** (Race condition today) — wiki Vostu: 87 readers a month in 2024-11, 1,607 now (Hacker News does not agree)
 - **X** (Off-by-one today) — hn "x.com": 4,148 in the two years to 2024-12, 10,438 since (5,678 of them in the last 12 months) (a new name for a known thing: "twitter + social" had 6,944 before and 2,945 since)
 
-## 4. Fallen (report only, by the owner's rule) (20)
+## 4. Fallen (report only, by the owner's rule) (21)
 
 - **Threads** (Off-by-one today) — hn "threads + meta": 1,415 -> 564
 - **VK** (Null pointer exception today) — hn "vkontakte": 67 -> 26; wiki VK_(service): 95,023 -> 20,917 readers a month
@@ -28,6 +28,7 @@
 - **Parler** (Null pointer exception today) — hn "parler": 240 -> 76
 - **AngelList** (Null pointer exception today) — hn "angellist": 113 -> 48
 - **Whisper** (Null pointer exception today) — wiki Whisper_(app): 11,937 -> 2,984 readers a month
+- **Diaspora** (Null pointer exception today) — wiki Diaspora_(social_network): 5,427 -> 1,105 readers a month
 - **Loopt** (Memory leak today) — hn "loopt": 109 -> 41
 - **Xiaohongshu** (Memory leak today) — wiki Xiaohongshu: 64,608 -> 14,660 readers a month
 - **Odnoklassniki** (Memory leak today) — wiki Odnoklassniki: 26,270 -> 6,532 readers a month

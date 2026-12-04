@@ -16,7 +16,6 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - ESPACE (auto)
 
 ## Memory leak
-- SZK | statistical zero knowledge (auto)
 - EXP | EXPTIME | exponential time | EE (auto)
 - AP | alternating polynomial time (auto)
 - IP | interactive proof | interactive proofs (auto)
@@ -42,7 +41,6 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - SC (auto)
 - BQP | bounded-error quantum polynomial time (auto)
   note: Bounded-error quantum polynomial time, where Shor's factoring algorithm lives.
-- DTISP (auto)
 
 ## Heisenbug
 - QCMA | quantum classical MA (auto)
@@ -208,6 +206,8 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - CNP (auto)
 - CZK (auto)
 - EEE (auto)
+- SZK | statistical zero knowledge (auto)
+- DTISP (auto)
 
 ## Bit Flip
 - A_0PP

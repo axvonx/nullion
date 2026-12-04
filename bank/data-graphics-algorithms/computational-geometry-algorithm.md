@@ -15,10 +15,8 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 
 ## Memory leak
 - Ramer–Douglas–Peucker algorithm | Douglas–Peucker | Douglas-Peucker algorithm | Ramer-Douglas-Peucker algorithm | Ramer-Douglas-Peucker | RDP (auto)
-- Cox–de Boor algorithm (auto)
 
 ## Race condition
-- Minkowski sum collision test (auto)
 - Möller–Trumbore intersection algorithm | Moller-Trumbore intersection algorithm | Möller–Trumbore algorithm (auto)
 - Gilbert–Johnson–Keerthi distance algorithm | GJK | Gilbert-Johnson-Keerthi algorithm | Gilbert-Johnson-Keerthi | GJK algorithm | GJK distance algorithm (auto)
 
@@ -88,6 +86,8 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Incremental Delaunay insertion (auto)
 - Greiner–Hormann | Greiner–Hormann algorithm (auto)
 - Rotating calipers (auto)
+- Cox–de Boor algorithm (auto)
+- Minkowski sum collision test (auto)
 
 ## Bit Flip
 - Bykat's algorithm

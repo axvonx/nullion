@@ -49,6 +49,8 @@ id: package-manager · domain: languages-tools · status: approved
 - Pub | Dart pub (auto)
 - Guix | GNU Guix (auto)
 - opam | OCaml Package Manager (auto)
+- Quicklisp (auto)
+- OneGet (auto)
 
 ## Race condition
 - XBPS | X Binary Package System (auto)
@@ -57,8 +59,6 @@ id: package-manager · domain: languages-tools · status: approved
 - Julia Pkg | Pkg (auto)
 - PackageKit (auto)
 - Portage | Gentoo Portage (auto)
-- Cabal (auto)
-- Quicklisp (auto)
 
 ## Heisenbug
 - eepm | Easy Package Manager (auto)
@@ -80,9 +80,9 @@ id: package-manager · domain: languages-tools · status: approved
 - Scoop (auto)
 - Fink (auto)
 - Synaptic (auto)
-- OneGet (auto)
 - Npackd (auto)
 - AppGet (auto)
+- Cabal (auto)
 
 ## Bit Flip
 - akku

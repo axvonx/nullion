@@ -27,6 +27,8 @@ id: code-formatter · domain: languages-tools · status: approved
 - sql-formatter (auto)
 - styler (auto)
 - yew-fmt (auto)
+- Eclipse code formatter (auto)
+- Brittany (auto)
 
 ## Memory leak
 - sqlfluff (auto)
@@ -36,7 +38,6 @@ id: code-formatter · domain: languages-tools · status: approved
 - scalafmt (auto)
 - ktlint | Kotlin lint (auto)
 - perltidy (auto)
-- Eclipse code formatter (auto)
 
 ## Race condition
 - pg_format | pgFormatter (auto)
@@ -61,9 +62,7 @@ id: code-formatter · domain: languages-tools · status: approved
 - cljfmt (auto)
 - bibtex-tidy (auto)
 - treefmt (auto)
-- Brittany (auto)
-- JuliaFormatter (auto)
-- jq (auto)
+- sqruff (auto)
 
 ## Heisenbug
 - cabal-fmt (auto)
@@ -158,10 +157,11 @@ id: code-formatter · domain: languages-tools · status: approved
 - docformatter (auto)
 - fish_indent (auto)
 - palantir-java-format (auto)
-- sqruff (auto)
 - Scalariform (auto)
 - gnatpp (auto)
 - hackfmt (auto)
+- JuliaFormatter (auto)
+- jq (auto)
 
 ## Bit Flip
 - txtpbfmt

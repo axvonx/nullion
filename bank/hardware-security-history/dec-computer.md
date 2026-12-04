@@ -28,8 +28,6 @@ id: dec-computer · domain: hardware-security-history · status: approved
 - PDP-7 (auto)
 - PDP-10 | DECsystem-10 (auto)
 - PDP-1 | Digital PDP-1 (auto)
-
-## Race condition
 - PDP-11/44 (auto)
 - VAX-11/785 (auto)
 

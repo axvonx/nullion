@@ -18,10 +18,10 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - xoroshiro | xoroshiro128+ | xoroshiro128 (auto)
 - MT19937-64 | MersenneTwister64 (auto)
 - KISS | Keep It Simple Stupid (auto)
+- RC4 (auto)
 
 ## Memory leak
 - Dual EC DRBG | Dual EC | Dual Elliptic Curve Deterministic Random Bit Generator (auto)
-- RC4 (auto)
 
 ## Heisenbug
 - Tausworthe generator | taus | taus113 | taus88 | Tausworthe (auto)

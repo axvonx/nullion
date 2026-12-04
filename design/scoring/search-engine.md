@@ -1,16 +1,16 @@
 # Scoring: search-engine (Name a search engine)
 
-119 answers (Bit Flip and Works on my machine left out); 7 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+121 answers (Bit Flip and Works on my machine left out); 7 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (2%) | 2 | 0 |
 | npe | 13 (11%) | 13 | 0 |
-| leak | 16 (13%) | 16 | 0 |
-| race | 15 (13%) | 15 | 0 |
-| heisenbug | 73 (61%) | 73 | 0 |
+| leak | 16 (13%) | 17 | 0 |
+| race | 15 (12%) | 15 | 0 |
+| heisenbug | 75 (62%) | 74 | 0 |
 
-Same tier as today: 119/119 (100%).
+Same tier as today: 120/121 (99%).
 
 ## Off-by-one (2)
 
@@ -28,8 +28,8 @@ Naver 2.0 [9197c 0q 0f 0s], Brave Search 2.0 [13415c 0q 0f 0s], AltaVista 2.0 [7
 
 You.com 2.0 [2945c 0q 0f 0s], Searx 1.7 [3434c 0q 3f 0s], Lycos 1.6 [3435c 0q 0f 0s], MetaCrawler 1.5 [1928c 0q 0f 0s], Sogou 1.4 [1618c 0q 0f 0s], Excite 1.4 [4479c 0q 0f 0s], Google Video 1.4 [2684c 2q 0f 0s], TinEye 1.4 [2688c 0q 0f 0s], Trivago 1.2 [3284c 0q 0f 0s], Petal Search 1.1 [1725c 0q 0f 0s], Goo 1.1 [1915c 0q 0f 0s], YaCy 1.1 [1014c 0q 4f 4115s], Kiddle 0.9 [2712c 0q 0f 0s], Mojeek 0.8 [4067c 0q 0f 0s], Teoma 0.8 [2173c 0q 0f 0s]
 
-## Heisenbug (73)
+## Heisenbug (75)
 
-Bing Images 1.7 [0c 0q 0f 0s], Google Patents 1.6 [1046c 0q 0f 0s], Krugle 1.6 [38c 0q 0f 0s], CiteSeerX 1.6 [628c 0q 0f 0s], Google Code Search 1.5 [202c 0q 0f 0s], Momondo 1.4 [983c 0q 0f 0s], Kayak 1.4 [0c 0q 0f 0s], Infoseek 1.4 [741c 0q 0f 0s], Daum 1.3 [1125c 0q 0f 0s], Google Blog Search 1.2 [43c 0q 0f 0s], Neeva 1.2 [746c 0q 0f 0s], Koders 1.2 [17c 0q 0f 0s], Presearch 1.2 [1417c 0q 0f 0s], HotBot 1.1 [777c 0q 0f 0s], MetaGer 1.1 [719c 0q 0f 0s], Shenma 1.1 [113c 0q 0f 0s], Cuil 1.1 [369c 0q 0f 0s], Seznam 1.1 [1349c 0q 0f 0s], Seeks 1.1 [279c 0q 1f 284s], Technorati 1.1 [179c 0q 0f 0s], Q-go 1.1 [121c 0q 0f 0s], Fireball 1.0 [508c 0q 0f 0s], Najdi.si 1.0 [153c 0q 0f 0s], Microsoft Academic 1.0 [493c 0q 0f 0s], Mamma 1.0* [0c 0q 0f 0s], Swisscows 1.0 [1294c 0q 0f 0s], Mahalo.com 1.0 [187c 0q 0f 0s], Inktomi 0.9 [449c 0q 0f 0s], Rambler 0.9 [1128c 0q 1f 0s], Pubget 0.9 [14c 0q 0f 0s], Yep 0.9 [1466c 0q 0f 0s], HotelsCombined 0.9 [175c 0q 0f 0s], Info.com 0.9 [333c 0q 0f 0s], Parsijoo 0.9 [204c 0q 0f 0s], Chomp 0.9 [40c 0q 1f 0s], Hakia 0.9 [40c 0q 0f 0s], Search.ch 0.9 [290c 0q 0f 0s], Wandex 0.8 [0c 0q 0f 0s], Yippy 0.8 [313c 0q 1f 0s], Exalead 0.8 [199c 0q 0f 0s], Picsearch 0.8 [72c 0q 0f 0s], Jumpstation 0.8 [242c 0q 0f 0s], Leit.is 0.8 [206c 0q 0f 0s], Openverse 0.8 [637c 0q 0f 0s], Million Short 0.8 [122c 0q 0f 0s], InfoSpace 0.8 [1307c 0q 0f 0s], BASE 0.8 [549c 0q 0f 0s], Snap.com 0.8 [0c 0q 0f 0s], IceRocket 0.7 [86c 0q 0f 0s], Sproose 0.7 [39c 0q 0f 0s], Northern Light 0.7 [0c 0q 0f 0s], Pipl 0.7 [0c 0q 0f 0s], Swoogle 0.7 [78c 0q 0f 0s], Scirus 0.7 [0c 0q 0f 0s], Gigablast 0.7 [656c 0q 0f 0s], KidRex 0.7 [422c 0q 0f 0s], Open Text Index 0.7 [0c 0q 0f 0s], Science.gov 0.7 [86c 0q 0f 0s], Kartoo 0.7 [124c 0q 0f 0s], Zoo.com 0.6 [257c 0q 0f 0s] ...
+Bing Images 1.7 [0c 0q 0f 0s], Google Patents 1.6 [1046c 0q 0f 0s], Krugle 1.6 [38c 0q 0f 0s], CiteSeerX 1.6 [628c 0q 0f 0s], Google Code Search 1.5 [202c 0q 0f 0s], Momondo 1.4 [983c 0q 0f 0s], Kayak 1.4 [0c 0q 0f 0s], Infoseek 1.4 [741c 0q 0f 0s], Daum 1.3 [1125c 0q 0f 0s], Google Blog Search 1.2 [43c 0q 0f 0s], Neeva 1.2 [746c 0q 0f 0s], Koders 1.2 [17c 0q 0f 0s], Presearch 1.2 [1417c 0q 0f 0s], HotBot 1.1 [777c 0q 0f 0s], MetaGer 1.1 [719c 0q 0f 0s], Shenma 1.1 [113c 0q 0f 0s], Cuil 1.1 [369c 0q 0f 0s], Seznam 1.1 [1349c 0q 0f 0s], Seeks 1.1 [279c 0q 1f 284s], Technorati 1.1 [179c 0q 0f 0s], Q-go 1.1 [121c 0q 0f 0s], AOL Search 1.0 [0c 0q 0f 0s], Fireball 1.0 [508c 0q 0f 0s], Najdi.si 1.0 [153c 0q 0f 0s], Microsoft Academic 1.0 [493c 0q 0f 0s], Mamma 1.0* [0c 0q 0f 0s], Swisscows 1.0 [1294c 0q 0f 0s], Mahalo.com 1.0 [187c 0q 0f 0s], Inktomi 0.9 [449c 0q 0f 0s], Rambler 0.9 [1128c 0q 1f 0s], Pubget 0.9 [14c 0q 0f 0s], Yep 0.9 [1466c 0q 0f 0s], HotelsCombined 0.9 [175c 0q 0f 0s], Info.com 0.9 [333c 0q 0f 0s], Parsijoo 0.9 [204c 0q 0f 0s], Chomp 0.9 [40c 0q 1f 0s], Hakia 0.9 [40c 0q 0f 0s], Search.ch 0.9 [290c 0q 0f 0s], Wandex 0.8 [0c 0q 0f 0s], Yippy 0.8 [313c 0q 1f 0s], Exalead 0.8 [199c 0q 0f 0s], Picsearch 0.8 [72c 0q 0f 0s], Jumpstation 0.8 [242c 0q 0f 0s], Leit.is 0.8 [206c 0q 0f 0s], Openverse 0.8 [637c 0q 0f 0s], Million Short 0.8 [122c 0q 0f 0s], InfoSpace 0.8 [1307c 0q 0f 0s], BASE 0.8 [549c 0q 0f 0s], Snap.com 0.8 [0c 0q 0f 0s], IceRocket 0.7 [86c 0q 0f 0s], Sproose 0.7 [39c 0q 0f 0s], Northern Light 0.7 [0c 0q 0f 0s], Pipl 0.7 [0c 0q 0f 0s], Swoogle 0.7 [78c 0q 0f 0s], Scirus 0.7 [0c 0q 0f 0s], Gigablast 0.7 [656c 0q 0f 0s], KidRex 0.7 [422c 0q 0f 0s], Open Text Index 0.7 [0c 0q 0f 0s], Science.gov 0.7 [86c 0q 0f 0s], Kartoo 0.7 [124c 0q 0f 0s] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

@@ -52,13 +52,8 @@ id: refactoring · domain: languages-tools · status: approved
 - Parameterize Function | Parameterize Method (auto)
 - Strangler Fig | strangler fig pattern | strangler pattern (auto)
 - Rename Column (auto)
-
-## Memory leak
 - Introduce Surrogate Key (auto)
 - Form Template Method (auto)
-
-## Race condition
-- Replace Column with Table (auto)
 - Drop Column (auto)
 
 ## Heisenbug
@@ -86,6 +81,7 @@ id: refactoring · domain: languages-tools · status: approved
 - Move Statements into Function (auto)
 - Move Statements to Callers (auto)
 - Branch by Abstraction | branch by abstraction pattern | bba (auto)
+- Replace Column with Table (auto)
 
 ## Bit Flip
 - Preserve Whole Object

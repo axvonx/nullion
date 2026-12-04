@@ -1,24 +1,24 @@
 # Scoring: dec-computer (Name a Digital Equipment Corporation computer)
 
-57 answers (Bit Flip and Works on my machine left out); 3 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+59 answers (Bit Flip and Works on my machine left out); 3 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 2 (4%) | 2 | 0 |
-| npe | 21 (37%) | 22 | 0 |
+| off-by-one | 2 (3%) | 2 | 0 |
+| npe | 23 (39%) | 21 | 0 |
 | leak | 0 (0%) | 0 | 0 |
-| race | 0 (0%) | 0 | 0 |
-| heisenbug | 34 (60%) | 33 | 0 |
+| race | 0 (0%) | 2 | 0 |
+| heisenbug | 34 (58%) | 34 | 0 |
 
-Same tier as today: 56/57 (98%).
+Same tier as today: 57/59 (97%).
 
 ## Off-by-one (2)
 
 VAX 4.2 [0c 0q 0f 0s], PDP-11 3.9 [0c 35q 0f 0s]
 
-## Null pointer exception (21)
+## Null pointer exception (23)
 
-PDP-8 3.7 [0c 0q 0f 0s], PDP-10 3.4 [2398c 2q 0f 0s], PDP-11/70 3.0* [0c 0q 0f 0s], VAX-11/750 3.0* [0c 0q 0f 0s], PDP-1 2.9 [2999c 0q 0f 0s], MicroVAX 2.8 [0c 0q 0f 0s], PDP-11/20 2.6 [0c 0q 0f 0s], VAXstation 2.5 [0c 0q 0f 0s], PDP-8/I 2.4 [0c 0q 0f 0s], MicroVAX II 2.4 [0c 0q 0f 0s], PDP-8/A 2.4 [0c 0q 0f 0s], PDP-8/E 2.3 [0c 0q 0f 0s], PDP-11/40 2.3 [0c 0q 0f 0s], AlphaServer 2.3 [0c 0q 0f 0s], VAX 8200 2.3 [0c 0q 0f 0s], VAX 4000 2.3 [0c 0q 0f 0s], PDP-11/34 2.2 [0c 0q 0f 0s], DECSYSTEM-20 2.2 [324c 0q 0f 0s], DECstation 2.2 [0c 0q 0f 0s], VAX 8800 2.1 [0c 0q 0f 0s], PDP-7 2.1 [1477c 0q 0f 0s]
+PDP-8 3.7 [0c 0q 0f 0s], PDP-10 3.4 [2398c 2q 0f 0s], PDP-11/70 3.0* [0c 0q 0f 0s], VAX-11/750 3.0* [0c 0q 0f 0s], PDP-1 2.9 [2999c 0q 0f 0s], MicroVAX 2.8 [0c 0q 0f 0s], PDP-11/20 2.6 [0c 0q 0f 0s], VAXstation 2.5 [0c 0q 0f 0s], PDP-8/I 2.4 [0c 0q 0f 0s], MicroVAX II 2.4 [0c 0q 0f 0s], PDP-8/A 2.4 [0c 0q 0f 0s], PDP-8/E 2.3 [0c 0q 0f 0s], PDP-11/40 2.3 [0c 0q 0f 0s], AlphaServer 2.3 [0c 0q 0f 0s], VAX 8200 2.3 [0c 0q 0f 0s], VAX 4000 2.3 [0c 0q 0f 0s], PDP-11/34 2.2 [0c 0q 0f 0s], DECSYSTEM-20 2.2 [324c 0q 0f 0s], DECstation 2.2 [0c 0q 0f 0s], VAX 8800 2.1 [0c 0q 0f 0s], VAX-11/785 2.1 [0c 0q 0f 0s], PDP-7 2.1 [1477c 0q 0f 0s], PDP-11/44 2.1 [0c 0q 0f 0s]
 
 ## Memory leak (0)
 

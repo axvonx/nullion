@@ -115,7 +115,8 @@ id: top-level-domain · domain: everyday-computing · status: approved
 - wf (auto)
 - cs (auto)
 - ss (auto)
-- frl (auto)
+- .ninja (auto)
+- .mov (auto)
 
 ## Race condition
 - cm (auto)
@@ -129,14 +130,6 @@ id: top-level-domain · domain: everyday-computing · status: approved
 - arpa | Address and Routing Parameter Area (auto)
 - amazon (auto)
 - global (auto)
-- 한국 (auto)
-- مصر (auto)
-- 台灣 | 台湾 (auto)
-- ישראל (auto)
-- .ninja (auto)
-- .mov (auto)
-- .horse (auto)
-- .pizza (auto)
 
 ## Heisenbug
 - an (auto)
@@ -393,6 +386,13 @@ id: top-level-domain · domain: everyday-computing · status: approved
 - срб | xn--90a3ac (auto)
 - укр | xn--j1amh (auto)
 - қаз | xn--80ao21 (auto)
+- frl (auto)
+- 한국 (auto)
+- مصر (auto)
+- 台灣 | 台湾 (auto)
+- ישראל (auto)
+- .horse (auto)
+- .pizza (auto)
 
 ## Bit Flip
 - tp

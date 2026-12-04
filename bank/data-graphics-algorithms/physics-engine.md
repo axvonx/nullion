@@ -15,11 +15,11 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - Obi (auto)
 - Godot Physics (auto)
 - Unity Physics (auto)
+- MuJoCo | MuJoCo Physics | Multi-Joint dynamics with Contact (auto)
 
 ## Memory leak
 - Cannon.js | cannon-es (auto)
 - Jolt Physics | Jolt (auto)
-- MuJoCo | MuJoCo Physics | Multi-Joint dynamics with Contact (auto)
 - Box3D (auto)
 - LiquidFun (auto)
 - Ammo.js (auto)

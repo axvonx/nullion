@@ -38,7 +38,6 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 ## Memory leak
 - Tetris | Tetris scheduler (auto)
 - Cilk | Cilk scheduler (auto)
-- Kyber | kyber-iosched | Kyber scheduler (auto)
 
 ## Race condition
 - scx_rusty (auto)
@@ -47,7 +46,6 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - scx_layered (auto)
 - SCHED_DEADLINE (auto)
 - Token bucket | TBF | Token Bucket Filter (auto)
-- BEAM scheduler (auto)
 
 ## Heisenbug
 - Proportional-fair scheduling | PF scheduler (auto)
@@ -142,6 +140,8 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - SCHED_IDLE (auto)
 - Lottery scheduling | lottery | ticket scheduling (auto)
 - FINO (auto)
+- Kyber | kyber-iosched | Kyber scheduler (auto)
+- BEAM scheduler (auto)
 
 ## Bit Flip
 - Interleaved polling with adaptive cycle time | IPACT

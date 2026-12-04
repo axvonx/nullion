@@ -125,6 +125,8 @@ id: database · domain: data-graphics-algorithms · status: approved
 - CockroachDB | Cockroach (auto)
   note: A distributed SQL database modelled on Google Spanner, named for being hard to kill.
 - Polyhedra (auto)
+- EDB Postgres Advanced Server | EnterpriseDB (auto)
+- Visual FoxPro (auto)
 
 ## Race condition
 - StarRocks (auto)
@@ -147,8 +149,6 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Xeround (auto)
 - Firebird | Firebird (database server) (auto)
   note: The open-source relational database forked from Borland's InterBase in 2000.
-- EDB Postgres Advanced Server | EnterpriseDB (auto)
-- Visual FoxPro (auto)
 
 ## Heisenbug
 - Hologres (auto)

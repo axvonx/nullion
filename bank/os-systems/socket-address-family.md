@@ -10,21 +10,17 @@ id: socket-address-family · domain: os-systems · status: approved
 
 ## Null pointer exception
 - AF_INET6 | IPv6 | PF_INET6 | inet6 (auto)
-- AF_OSI | PF_OSI (auto)
 
 ## Memory leak
 - AF_BLUETOOTH | bluetooth | PF_BLUETOOTH (auto)
 - AF_CAN | PF_CAN | SocketCAN (auto)
 - AF_NETLINK | netlink | netlink family | PF_NETLINK | Linux netlink (auto)
-- AF_NFC | nfc | PF_NFC | Near Field Communication (auto)
 - AF_NETBIOS | NetBIOS (auto)
 
 ## Race condition
-- AF_IEEE802154 | ieee802154 | PF_IEEE802154 | 802.15.4 (auto)
-- AF_IRDA | IrDA | PF_IRDA (auto)
-- AF_PPPOX | PF_PPPOX | PPPoX (auto)
-- AF_ATM | PF_ATM (auto)
 - AF_NETGRAPH | PF_NETGRAPH | Netgraph (auto)
+- AF_VSOCK | vm_sockets | PF_VSOCK | vsock (auto)
+- AF_ALG | PF_ALG (auto)
 
 ## Heisenbug
 - AF_RXRPC | rxrpc | PF_RXRPC (auto)
@@ -55,7 +51,6 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_CHAOS | PF_CHAOS | CHAOSnet (auto)
 - AF_ASH (auto)
 - AF_PACKET | packet family | PF_PACKET | Linux packet (auto)
-- AF_VSOCK | vm_sockets | PF_VSOCK | vsock (auto)
 - AF_KEY | pfkeyv2 | PF_KEY (auto)
 - AF_ROUTE | PF_ROUTE | routing socket (auto)
 - AF_IPX | PF_IPX | Novell IPX | IPX (auto)
@@ -72,8 +67,13 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_SMC | smc | PF_SMC | Shared Memory Communications (auto)
 - AF_HYPERV | Hyper-V sockets (auto)
 - AF_CCITT | CCITT (auto)
-- AF_ALG | PF_ALG (auto)
 - AF_IB (auto)
+- AF_OSI | PF_OSI (auto)
+- AF_NFC | nfc | PF_NFC | Near Field Communication (auto)
+- AF_IEEE802154 | ieee802154 | PF_IEEE802154 | 802.15.4 (auto)
+- AF_IRDA | IrDA | PF_IRDA (auto)
+- AF_PPPOX | PF_PPPOX | PPPoX (auto)
+- AF_ATM | PF_ATM (auto)
 
 ## Bit Flip
 - AF_QIPCRTR | qrtr | PF_QIPCRTR

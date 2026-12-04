@@ -33,8 +33,6 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Siamese neural network | Siamese network (auto)
 - MobileNetV2 (auto)
 - WaveNet (auto)
-
-## Memory leak
 - Bidirectional RNN (auto)
 
 ## Race condition

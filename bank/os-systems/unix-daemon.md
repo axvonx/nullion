@@ -87,6 +87,8 @@ id: unix-daemon · domain: os-systems · status: approved
   note: The super-server that listens on many ports and starts the right daemon per connection.
 - fingerd | in.fingerd (auto)
   note: Answers finger queries; the 1988 Morris worm got in through its gets() overflow.
+- routed (auto)
+- mongod (auto)
 
 ## Memory leak
 - PipeWire (auto)
@@ -152,8 +154,6 @@ id: unix-daemon · domain: os-systems · status: approved
 - snmptrapd (auto)
 - systemd-timesyncd | timesyncd (auto)
 - swupdate (auto)
-- routed (auto)
-- mongod (auto)
 
 ## Race condition
 - sympa (auto)
@@ -222,7 +222,6 @@ id: unix-daemon · domain: os-systems · status: approved
 - transmission-daemon (auto)
 - epmd | erlang-base (auto)
 - tinydns (auto)
-- parsec | parsec-service | parsecd (auto)
 - jackd | jackd1 | jackd2 (auto)
 - knockd (auto)
 - varnishncsa (auto)
@@ -236,7 +235,6 @@ id: unix-daemon · domain: os-systems · status: approved
 - prometheus-postgres-exporter (auto)
 - jabberd | jabberd2 (auto)
 - inspircd (auto)
-- udisksd (auto)
 
 ## Heisenbug
 - auditdistd (auto)
@@ -1187,6 +1185,8 @@ id: unix-daemon · domain: os-systems · status: approved
 - X Font Server | xfs (auto)
 - talkd | in.talkd (auto)
   note: Brokers the split-screen talk chat between logged-in users.
+- parsec | parsec-service | parsecd (auto)
+- udisksd (auto)
 
 ## Bit Flip
 - rpc.sprayd

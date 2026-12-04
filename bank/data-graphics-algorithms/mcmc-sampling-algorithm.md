@@ -15,9 +15,6 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 ## Memory leak
 - Data augmentation | DA algorithm (auto)
 
-## Race condition
-- Blocked Gibbs sampling (auto)
-
 ## Heisenbug
 - Demon algorithm | Creutz demon (auto)
 - Barker proposal | barker (auto)
@@ -77,6 +74,7 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - reversible-jump MCMC | RJMCMC | reversible-jump Markov chain Monte Carlo (auto)
 - Wang-Landau algorithm | Wang and Landau algorithm | Wang-Landau (auto)
 - Coupling from the past | CFTP (auto)
+- Blocked Gibbs sampling (auto)
 
 ## Bit Flip
 - preconditioned Crank–Nicolson algorithm | pCN

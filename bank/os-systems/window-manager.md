@@ -29,11 +29,9 @@ id: window-manager · domain: os-systems · status: approved
 - dwm | dwm wm | dynamic window manager (auto)
 
 ## Memory leak
-- Sawfish | Sawfish (window manager) (auto)
 - Blackbox (auto)
 
 ## Race condition
-- Motif Window Manager | mwm (auto)
 - FVWM | fvwm3 | Feeble Virtual Window Manager (auto)
 - PekWM (auto)
 - Marco (auto)
@@ -45,7 +43,6 @@ id: window-manager · domain: os-systems · status: approved
 - herbstluftwm (auto)
 - stumpwm (auto)
 - labwc (auto)
-- dtwm | CDE Window Manager (auto)
 - spectrwm (auto)
 - Wingo (auto)
 
@@ -94,6 +91,9 @@ id: window-manager · domain: os-systems · status: approved
 - 9wm (auto)
 - lwm (auto)
 - Beryl (auto)
+- Sawfish | Sawfish (window manager) (auto)
+- Motif Window Manager | mwm (auto)
+- dtwm | CDE Window Manager (auto)
 
 ## Bit Flip
 - Qvwm

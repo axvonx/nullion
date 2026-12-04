@@ -20,6 +20,8 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - CRC-8 (auto)
 - CRC-16 (auto)
 - MD5 (auto)
+- CRC-24 (auto)
+- Internet checksum (auto)
 
 ## Memory leak
 - SHA-3 (auto)
@@ -31,9 +33,6 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - HighwayHash (auto)
 - wyhash | wyhash32 | wyhash_condom (auto)
 - SimHash (auto)
-- Fletcher-4 (auto)
-- fasthash32 (auto)
-- CRC-24 (auto)
 
 ## Heisenbug
 - Chaskey (auto)
@@ -97,7 +96,8 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - SYSV checksum (auto)
 - Toeplitz Hash Algorithm (auto)
 - Rabin fingerprint (auto)
-- Internet checksum (auto)
+- Fletcher-4 (auto)
+- fasthash32 (auto)
 
 ## Bit Flip
 - MeowHash | meow_hash_x64_aesni

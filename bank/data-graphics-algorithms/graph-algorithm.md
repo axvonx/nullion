@@ -31,7 +31,6 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - Louvain method (auto)
 - Karger's algorithm | Karger (auto)
 - D* (auto)
-- Beam stack search (auto)
 - Leiden algorithm (auto)
 
 ## Heisenbug
@@ -91,6 +90,7 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - Tarjan's off-line lowest common ancestors algorithm (auto)
 - Fringe search (auto)
 - TrustRank (auto)
+- Beam stack search (auto)
 
 ## Bit Flip
 - Gomory-Hu tree

@@ -13,7 +13,6 @@ id: javascript-engine · domain: languages-tools · status: approved
 - QuickJS | QuickJS engine (auto)
 - JScript | JScript .NET | Windows Script Host | Microsoft JScript (auto)
 - JerryScript (auto)
-- Chakra | Chakra JavaScript engine | Chakra JScript engine | Chakra (JScript engine) (auto)
 - QtScript (auto)
 - ChakraCore (auto)
 - GraalJS | GraalVM JavaScript (auto)
@@ -54,6 +53,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Otto (auto)
 - JScript9 (auto)
 - Narcissus (auto)
+- Chakra | Chakra JavaScript engine | Chakra JScript engine | Chakra (JScript engine) (auto)
 
 ## Bit Flip
 - Nashorn | Nashorn JavaScript engine

@@ -104,7 +104,6 @@ id: linux-system-call · domain: os-systems · status: approved
 - readdir (auto)
 
 ## Memory leak
-- bpf (auto)
 - seccomp (auto)
 - syslog (auto)
 - umask (auto)
@@ -116,12 +115,7 @@ id: linux-system-call · domain: os-systems · status: approved
 - vfork (auto)
 - getrusage (auto)
 - msgrcv (auto)
-- io_uring_enter (auto)
-- io_uring_register (auto)
-- io_uring_setup (auto)
-- getdtablesize (auto)
-- io_pgetevents (auto)
-- rseq (auto)
+- breakpoint (auto)
 
 ## Race condition
 - socketpair (auto)
@@ -130,18 +124,6 @@ id: linux-system-call · domain: os-systems · status: approved
 - sigprocmask | rt_sigprocmask (auto)
 - sysinfo (auto)
 - fallocate (auto)
-- tee (auto)
-- fsconfig (auto)
-- landlock_add_rule (auto)
-- landlock_create_ruleset (auto)
-- landlock_restrict_self (auto)
-- move_mount (auto)
-- open_tree (auto)
-- breakpoint (auto)
-- futex_time64 (auto)
-- futex_waitv (auto)
-- listmount (auto)
-- statmount (auto)
 
 ## Heisenbug
 - afs_syscall (auto)
@@ -512,6 +494,24 @@ id: linux-system-call · domain: os-systems · status: approved
 - file_setattr (auto)
 - open_tree_attr (auto)
 - uretprobe (auto)
+- bpf (auto)
+- io_uring_enter (auto)
+- io_uring_register (auto)
+- io_uring_setup (auto)
+- getdtablesize (auto)
+- io_pgetevents (auto)
+- rseq (auto)
+- tee (auto)
+- fsconfig (auto)
+- landlock_add_rule (auto)
+- landlock_create_ruleset (auto)
+- landlock_restrict_self (auto)
+- move_mount (auto)
+- open_tree (auto)
+- futex_time64 (auto)
+- futex_waitv (auto)
+- listmount (auto)
+- statmount (auto)
 
 ## Bit Flip
 - subpage_prot

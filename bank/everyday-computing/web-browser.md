@@ -23,12 +23,12 @@ id: web-browser · domain: everyday-computing · status: approved
 - Ladybird | Ladybird (web browser) (auto)
 - Zen Browser (auto)
 - Arc | Arc Browser (auto)
+- Waterfox (auto)
 
 ## Memory leak
 - Opera Mobile (auto)
 - ELinks (auto)
 - SeaMonkey | Mozilla SeaMonkey (auto)
-- Waterfox (auto)
 - LibreWolf (auto)
 - Yandex Browser | Yandex (auto)
 - UC Browser | UCWeb (auto)
@@ -40,8 +40,8 @@ id: web-browser · domain: everyday-computing · status: approved
 - Floorp (auto)
 - Nyxt (auto)
 - Kylo | Kylo (web browser) | Origyn Web Browser (auto)
-- Mullvad Browser (auto)
-- DuckDuckGo Browser (auto)
+- Comet (auto)
+- Iceweasel (auto)
 
 ## Race condition
 - NetSurf (auto)
@@ -51,7 +51,6 @@ id: web-browser · domain: everyday-computing · status: approved
 - Basilisk | Basilisk (web browser) (auto)
 - Vimb (auto)
 - GNU IceCat | IceCat (auto)
-- Comet (auto)
 - Conkeror (auto)
 - Links | Links (web browser) (auto)
 - Konqueror | KDE Konqueror (auto)
@@ -64,8 +63,7 @@ id: web-browser · domain: everyday-computing · status: approved
 - Midori | Midori (web browser) (auto)
 - Amazon Silk (auto)
 - WorldWideWeb (auto)
-- Skyfire (auto)
-- Iceweasel (auto)
+- Mullvad Browser (auto)
 
 ## Heisenbug
 - ViolaWWW (auto)
@@ -140,6 +138,8 @@ id: web-browser · domain: everyday-computing · status: approved
 - Cyberdog (auto)
 - Iridium (auto)
 - Emacs/W3 (auto)
+- DuckDuckGo Browser (auto)
+- Skyfire (auto)
 
 ## Bit Flip
 - Erwise

@@ -20,7 +20,6 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Voldemort | Project Voldemort (auto)
 
 ## Race condition
-- Cassandra token ring (auto)
 - OpenDHT (auto)
 - Hyperswarm (auto)
 - Maglev hashing | Maglev (auto)
@@ -72,6 +71,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Chord successor list (auto)
 - Koorde (auto)
 - Vivaldi-coordinate overlays (auto)
+- Cassandra token ring (auto)
 
 ## Bit Flip
 - Kelips

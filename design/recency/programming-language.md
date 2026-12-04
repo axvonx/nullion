@@ -10,7 +10,7 @@
 
 - **Lean** (Null pointer exception today) — hn "lean + theorem": 225 in the two years to 2024-12, 770 since (582 of them in the last 12 months), by 172 people before and 545 since in 350 threads; wiki Lean_(proof_assistant): 7,157 readers a month in 2024-11, 49,519 now
 
-## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (48)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (46)
 
 - **Ada 83** (Heisenbug today) — hn "ada 83": 4 in the two years to 2024-12, 29 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Altair BASIC** (Heisenbug today) — hn "altair basic": 14 in the two years to 2024-12, 34 since (11 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
@@ -28,7 +28,6 @@
 - **Google Apps Script** (Null pointer exception today) — wiki Google_Apps_Script: 2,928 readers a month in 2024-11, 5,902 now (Hacker News does not agree)
 - **Hermes** (Heisenbug today) — hn "hermes + language": 9 in the two years to 2024-12, 28 since (22 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Inform** (Heisenbug today) — hn "inform 6": 8 in the two years to 2024-12, 20 since (8 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Jai** (Null pointer exception today) — wiki Jonathan_Blow: 10,215 readers a month in 2024-11, 50,064 now (Hacker News does not agree)
 - **Jim Tcl** (Race condition today) — hn "jimtcl": 10 in the two years to 2024-12, 34 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Luna** (Heisenbug today) — hn "luna + language": 11 in the two years to 2024-12, 37 since (31 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **MDL** (Heisenbug today) — hn "mdl + lisp": 6 in the two years to 2024-12, 21 since (3 of them in the last 12 months) (a context query, and Wikipedia does not agree)
@@ -36,7 +35,6 @@
 - **MIMIC** (Heisenbug today) — hn "mimic + continuous": 12 in the two years to 2024-12, 24 since (15 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Modelica** (Memory leak today) — hn "modelica": 12 in the two years to 2024-12, 73 since (8 of them in the last 12 months), by 10 people before and 48 since in 17 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **MUMPS** (Race condition today) — hn "mumps + epic": 11 in the two years to 2024-12, 23 since (5 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **Nushell** (Memory leak today) — wiki Nǁng_language: 1,394 readers a month in 2024-11, 3,075 now (Hacker News does not agree)
 - **Odin** (Null pointer exception today) — hn "odin + programming": 83 in the two years to 2024-12, 245 since (153 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **OMeta** (Heisenbug today) — hn "ometa": 10 in the two years to 2024-12, 22 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Opa** (Heisenbug today) — hn "opa + web": 19 in the two years to 2024-12, 49 since (28 of them in the last 12 months) (a context query, and Wikipedia does not agree)
@@ -61,7 +59,7 @@
 - **Wren** (Memory leak today) — hn "wren + language": 13 in the two years to 2024-12, 33 since (11 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **XSLT** (Null pointer exception today) — hn "xslt": 588 in the two years to 2024-12, 1,827 since (274 of them in the last 12 months), by 377 people before and 850 since in 247 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (33)
+## 4. Fallen (report only, by the owner's rule) (32)
 
 - **AWK** (Null pointer exception today) — hn "awk + programming": 243 -> 103
 - **Solidity** (Null pointer exception today) — wiki Solidity: 5,623 -> 1,102 readers a month
@@ -75,7 +73,6 @@
 - **Dhall** (Memory leak today) — hn "dhall": 184 -> 72
 - **Hyperscript** (Memory leak today) — hn "_hyperscript": 239 -> 64
 - **Pkl** (Memory leak today) — hn "pkl + configuration": 51 -> 18
-- **Serpent** (Memory leak today) — wiki Ethereum: 65,951 -> 16,382 readers a month
 - **NIL** (Race condition today) — hn "nil + lisp": 194 -> 74
 - **vvvv** (Race condition today) — hn "vvvv": 69 -> 20
 - **True BASIC** (Heisenbug today) — wiki True_BASIC: 1,348 -> 269 readers a month

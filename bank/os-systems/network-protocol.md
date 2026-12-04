@@ -15,6 +15,7 @@ id: network-protocol · domain: os-systems · status: approved
 - Bluetooth (auto)
 - OAuth (auto)
 - SSL | SSL Secure Socket Tunneling (auto)
+- WebSocket (auto)
 
 ## Works on my machine
 - Gopher
@@ -79,7 +80,7 @@ id: network-protocol · domain: os-systems · status: approved
 - iSCSI | iSCSI Internet Small Computer System Interface (auto)
 - X11 (auto)
 - Echo | Echo (communications protocol) | Echo Protocol (auto)
-- WebSocket (auto)
+- RTSP (auto)
 
 ## Memory leak
 - CoAP | Constrained Application Protocol (auto)
@@ -94,7 +95,6 @@ id: network-protocol · domain: os-systems · status: approved
 - BEEP | Blocks Extensible Exchange Protocol (auto)
 - GELF (auto)
 - SMBus (auto)
-- EAPOL | EAP over LAN (auto)
 - PTP | Precision Time Protocol | IEEE 1588 | Picture Transfer Protocol (auto)
 - H.323 | H323 (auto)
 - NETCONF (auto)
@@ -142,8 +142,6 @@ id: network-protocol · domain: os-systems · status: approved
   note: A message-oriented transport with multi-streaming and multi-homing, born for telephone signalling.
 - SDLC (auto)
 - RFCOMM (auto)
-- RTSP (auto)
-- Token Ring (auto)
 
 ## Race condition
 - DOCSIS (auto)
@@ -158,7 +156,6 @@ id: network-protocol · domain: os-systems · status: approved
 - EIGRP | Enhanced Interior Gateway Routing Protocol (auto)
 - 9P (auto)
 - DNP3 | DNP (auto)
-- Fibre Channel Protocol | FCP (auto)
 - ISDN (auto)
 - VXLAN | VXLAN Virtual eXtensible LAN (auto)
 - Open Archives Initiative Protocol for Metadata Harvesting | OAI-PMH (auto)
@@ -178,12 +175,8 @@ id: network-protocol · domain: os-systems · status: approved
 - Simple Certificate Enrollment Protocol | SCEP (auto)
 - LLDP | LLDP Link Layer Discovery Protocol (auto)
 - HDLC (auto)
-- SAP (auto)
-- LLC (auto)
-- SCCP | SCCP Signalling Connection Control Part (auto)
-- TUP (auto)
-- ASP | ASP AppleTalk Session Protocol (auto)
-- ZIP | ZIP Zone Information Protocol {For AppleTalk} (auto)
+- Token Ring (auto)
+- Registration Data Access Protocol | RDAP (auto)
 
 ## Heisenbug
 - ES-IS (auto)
@@ -383,7 +376,6 @@ id: network-protocol · domain: os-systems · status: approved
 - RNSAP (auto)
 - RadSec (auto)
 - Realm-Specific IP | RSIP (auto)
-- Registration Data Access Protocol | RDAP (auto)
 - Reliable Datagram Sockets | RDS (auto)
 - Reliable Event Logging Protocol | RELP (auto)
 - Reliable Internet Stream Transport | RIST (auto)
@@ -590,6 +582,14 @@ id: network-protocol · domain: os-systems · status: approved
 - NBP | NBP Name Binding Protocol {for AppleTalk} (auto)
 - ADSP | ADSP AppleTalk Data Stream Protocol (auto)
 - Cisco HDLC (auto)
+- EAPOL | EAP over LAN (auto)
+- Fibre Channel Protocol | FCP (auto)
+- SAP (auto)
+- LLC (auto)
+- SCCP | SCCP Signalling Connection Control Part (auto)
+- TUP (auto)
+- ASP | ASP AppleTalk Session Protocol (auto)
+- ZIP | ZIP Zone Information Protocol {For AppleTalk} (auto)
 
 ## Bit Flip
 - EtherIP

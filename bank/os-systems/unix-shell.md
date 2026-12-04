@@ -15,7 +15,6 @@ id: unix-shell · domain: os-systems · status: approved
 - csh | 44bsd-csh | C shell (auto)
 - nushell | Nu (auto)
 - PowerShell | PowerShell on Linux | pwsh | PowerShell Core (auto)
-- lksh | Legacy Korn shell | legacy ksh (auto)
 
 ## Memory leak
 - elvish | elvish shell (auto)
@@ -58,6 +57,7 @@ id: unix-shell · domain: os-systems · status: approved
 - Thompson shell (auto)
 - Mashey shell (auto)
 - Hilbish (auto)
+- lksh | Legacy Korn shell | legacy ksh (auto)
 
 ## Bit Flip
 - schemesh

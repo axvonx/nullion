@@ -13,9 +13,7 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - RSDT | Root System Description Table (auto)
 
 ## Memory leak
-- MCFG | mapped configuration table (auto)
 - BERT | error record table (auto)
-- TPM2 | TPM 2.0 table | Trusted Platform Module 2.0 table (auto)
 - UEFI (auto)
 
 ## Heisenbug
@@ -69,6 +67,8 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - BGRT | Boot Graphics Resource Table (auto)
 - SLIC | software licensing table | Software Licensing Description Table (auto)
 - WPBT (auto)
+- MCFG | mapped configuration table (auto)
+- TPM2 | TPM 2.0 table | Trusted Platform Module 2.0 table (auto)
 
 ## Bit Flip
 - PMTT | memory topology table

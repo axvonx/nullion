@@ -103,6 +103,7 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - CONFIG_TRANSPARENT_HUGEPAGE (auto)
 - ReiserFS (auto)
 - network namespaces (auto)
+- TCP BBR (auto)
 
 ## Memory leak
 - Epoll (auto)
@@ -119,7 +120,6 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - KGDB (auto)
 - memtest (auto)
 - eCryptfs | Enterprise Cryptographic Filesystem (auto)
-- vboxsf | VirtualBox shared folders (auto)
 - ADFS | Acorn Disc Filing System | Advanced Disc Filing System (auto)
 - OProfile (auto)
 - MPTCP | Multipath TCP (auto)
@@ -127,21 +127,18 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - SunRPC | ONC RPC (auto)
 - Open vSwitch | OVS (auto)
 - SocketCAN (auto)
-- livepatch (auto)
 
 ## Race condition
 - Bcachefs (auto)
 - UDF | Universal Disk Format (auto)
 - cpuset (auto)
 - 9P (auto)
-- Journaling block device | JBD2 (auto)
 - IEEE 802.15.4 | ieee802154 | 802.15.4 (auto)
 - ATM | Asynchronous Transfer Mode (auto)
 - 6LoWPAN (auto)
 - GFS2 | Global File System 2 (auto)
 - block tracer | blktrace (auto)
 - KCOV | kernel code coverage (auto)
-- TCP BBR (auto)
 
 ## Heisenbug
 - userfaultfd | UFFD (auto)
@@ -244,6 +241,9 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - kprobes (auto)
 - memory compaction (auto)
 - checkpoint/restore (auto)
+- vboxsf | VirtualBox shared folders (auto)
+- livepatch (auto)
+- Journaling block device | JBD2 (auto)
 
 ## Bit Flip
 - Anticipatory scheduling

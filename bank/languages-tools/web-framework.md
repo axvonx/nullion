@@ -83,6 +83,9 @@ id: web-framework · domain: languages-tools · status: approved
 - Mithril (auto)
 - Lit | LitElement (auto)
 - CherryPy (auto)
+- Mojolicious (auto)
+- Yesod (auto)
+- Kemal (auto)
 
 ## Race condition
 - Knockback.js | knockback (auto)
@@ -138,9 +141,6 @@ id: web-framework · domain: languages-tools · status: approved
 - Falcon (auto)
 - Klein (auto)
 - Pippo (auto)
-- Mojolicious (auto)
-- Yesod (auto)
-- Kemal (auto)
 - Seaside (auto)
 
 ## Bit Flip

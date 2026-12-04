@@ -13,7 +13,6 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Fixed-point iteration | fixed-point method (auto)
 
 ## Race condition
-- Pegasus method | Pegasus algorithm (auto)
 - Brent's method | Brent method | Brent's algorithm | Brent's root-finding method | brent | Brent–Dekker method | zeroin (auto)
 
 ## Heisenbug
@@ -67,6 +66,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Laguerre's method (auto)
 - Durand–Kerner method (auto)
 - Jenkins–Traub algorithm | Jenkins-Traub (auto)
+- Pegasus method | Pegasus algorithm (auto)
 
 ## Bit Flip
 - Splitting circle method

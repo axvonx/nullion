@@ -1,17 +1,89 @@
 {
  "3d-model-file-format": {
+  "3DM": [
+   "Rhinoceros_3D"
+  ],
+  "MAX": [
+   "Autodesk_3ds_Max"
+  ],
   "Ogre XML": [
    "OGRE"
+  ],
+  "PRC": [
+   "China"
+  ],
+  "Q3BSP": [
+   "Binary_space_partitioning"
   ]
  },
  "acpi-table": {
   "MCFG": [
    "PCI_Express"
+  ],
+  "TPM2": [
+   "Trusted_Platform_Module"
+  ]
+ },
+ "apple-macintosh-model": {
+  "PowerBook G4 Titanium": [
+   "PowerBook_G4"
+  ]
+ },
+ "architectural-pattern": {
+  "Microkernel architecture": [
+   "Microkernel"
+  ]
+ },
+ "bootloader": {
+  "Chameleon": [
+   "Hackintosh"
   ]
  },
  "bug": {
+  "Livelock": [
+   "Deadlock_(computer_science)"
+  ],
   "Uncontrolled recursion": [
    "Recursion_(computer_science)"
+  ]
+ },
+ "bug-tracker": {
+  "Lighthouse": [
+   "Lighthouse_(software)"
+  ],
+  "Phabricator Maniphest": [
+   "Phabricator"
+  ],
+  "SourceForge trackers": [
+   "SourceForge"
+  ]
+ },
+ "build-tool": {
+  "Rake": [
+   "Rake_(tool)"
+  ]
+ },
+ "bus-standard": {
+  "Centronics": [
+   "Parallel_port"
+  ]
+ },
+ "chatbot": {
+  "YouChat": [
+   "You.com"
+  ]
+ },
+ "color-space": {
+  "PAL/SECAM": [
+   "PAL"
+  ]
+ },
+ "compiler": {
+  "ClojureScript": [
+   "Clojure"
+  ],
+  "Idris 2": [
+   "Idris_(programming_language)"
   ]
  },
  "complexity-class": {
@@ -23,8 +95,19 @@
   "Cox–de Boor algorithm": [
    "B-spline"
   ],
+  "Crossing number test": [
+   "Point_in_polygon"
+  ],
   "Minkowski sum collision test": [
    "Minkowski_addition"
+  ],
+  "Winding number test": [
+   "Winding_number"
+  ]
+ },
+ "computer-port": {
+  "Edison plug": [
+   "NEMA_connector"
   ]
  },
  "computing-benchmark": {
@@ -37,6 +120,11 @@
    "Byzantine_fault"
   ]
  },
+ "cpu-side-channel-attack": {
+  "PortSmash": [
+   "Side-channel_attack"
+  ]
+ },
  "cryptographic-hardness-assumption": {
   "Elliptic Curve Diffie-Hellman Problem": [
    "Elliptic-curve_Diffie–Hellman"
@@ -45,17 +133,78 @@
    "Quadratic_residue"
   ]
  },
+ "data-structure": {
+  "ACPI table": [
+   "ACPI"
+  ],
+  "B-epsilon tree": [
+   "Fractal"
+  ],
+  "file descriptor table": [
+   "File_descriptor"
+  ]
+ },
+ "database": {
+  "Snowflake": [
+   "Snowflake_Inc."
+  ]
+ },
+ "defunct-computer-company": {
+  "GoldStar": [
+   "LG_Electronics"
+  ],
+  "Philips Semiconductor": [
+   "NXP_Semiconductors"
+  ],
+  "Ramtek Corporation": [
+   "Ramtek"
+  ]
+ },
  "disassembler": {
   "LLVM MC": [
    "LLVM"
   ]
  },
+ "display-technology": {
+  "Electrophoretic display": [
+   "Electronic_paper"
+  ]
+ },
+ "distributed-hash-table": {
+  "Cassandra token ring": [
+   "Apache_Cassandra"
+  ]
+ },
  "domain-specific-language": {
+  "GDScript": [
+   "Godot_(game_engine)"
+  ],
+  "Gherkin": [
+   "Cucumber_(software)"
+  ],
   "Mallard": [
    "Mallard"
   ],
+  "MediaWiki": [
+   "Wiki"
+  ],
+  "Mermaid": [
+   "Mermaid"
+  ],
+  "Meson": [
+   "Meson"
+  ],
+  "Natural": [
+   "Nature"
+  ],
+  "Ninja": [
+   "Ninja"
+  ],
   "Ox": [
    "Ox"
+  ],
+  "Soufflé": [
+   "Soufflé"
   ],
   "WinBatch": [
    "List_of_programming_languages_by_type"
@@ -69,12 +218,46 @@
    "Sega_Genesis"
   ]
  },
+ "error-code": {
+  "Modulus 11": [
+   "Check_digit"
+  ]
+ },
+ "exploit-mitigation": {
+  "PIE": [
+   "Position-independent_code"
+  ]
+ },
+ "fft-algorithm": {
+  "split-radix FFT": [
+   "Fast_Fourier_transform"
+  ]
+ },
+ "floating-point-format": {
+  "FP8": [
+   "Minifloat"
+  ]
+ },
+ "game-ai-technique": {
+  "AlphaZero-style training": [
+   "AlphaZero"
+  ],
+  "Nash equilibrium solver": [
+   "Nash_equilibrium"
+  ]
+ },
  "game-engine": {
+  "Aleph One": [
+   "Marathon_(series)"
+  ],
   "Bork3D Game Engine": [
    "List_of_game_engines"
   ],
   "Cobra": [
    "Frontier_Developments"
+  ],
+  "Dagor Engine": [
+   "Gaijin_Entertainment"
   ],
   "EGO": [
    "Codemasters"
@@ -82,14 +265,31 @@
   "Enforce": [
    "Bohemia_Interactive"
   ],
+  "Glacier": [
+   "IO_Interactive"
+  ],
   "Jade": [
    "Ubisoft_Montpellier"
   ],
   "Kinetica": [
    "Santa_Monica_Studio"
   ],
+  "Plasma": [
+   "Cyan_Worlds"
+  ],
   "Sherlock engine": [
    "Sherlock_(software)"
+  ],
+  "Wolfenstein 3D engine": [
+   "Wolfenstein_3D"
+  ]
+ },
+ "gpu-microarchitecture": {
+  "Graphcore IPU": [
+   "Graphcore"
+  ],
+  "R100": [
+   "R100"
   ]
  },
  "graph-algorithm": {
@@ -98,11 +298,38 @@
   ]
  },
  "hardware-description-language": {
+  "Amaranth": [
+   "Amaranth"
+  ],
   "Dahlia": [
    "Dahlia"
   ],
+  "Lava": [
+   "Lava"
+  ],
+  "Spade": [
+   "Spade"
+  ],
   "Tangram": [
    "Tangram"
+  ]
+ },
+ "home-computer-1980s": {
+  "Kaypro II": [
+   "Kaypro"
+  ]
+ },
+ "hypervisor": {
+  "Nutanix AHV": [
+   "Nutanix"
+  ],
+  "QNX Hypervisor": [
+   "QNX"
+  ]
+ },
+ "ieee-802-standard": {
+  "802.1AS": [
+   "Precision_Time_Protocol"
   ]
  },
  "image-file-format": {
@@ -110,12 +337,55 @@
    "Winnipeg"
   ]
  },
+ "instruction-set-architecture": {
+  "Lanai": [
+   "Lanai_(architecture)"
+  ],
+  "Xtensa": [
+   "Tensilica"
+  ]
+ },
+ "intel-microarchitecture": {
+  "Yonah": [
+   "Intel_Core"
+  ]
+ },
+ "it-outage": {
+  "Leap second outage 2012": [
+   "Leap_second"
+  ],
+  "Lizard Squad Christmas DDoS (2014)": [
+   "Lizard_Squad"
+  ]
+ },
+ "javascript-engine": {
+  "Chakra": [
+   "Microsoft_Edge"
+  ]
+ },
+ "keyboard-layout": {
+  "ABNT2": [
+   "List_of_QWERTY_keyboard_language_variants"
+  ],
+  "Hangul 2-set": [
+   "Keyboard_layout"
+  ]
+ },
  "linux-boot-parameter": {
   "cgroup_disable": [
    "Cgroups"
   ],
+  "nfsroot": [
+   "Network_File_System"
+  ],
   "nokaslr": [
    "Address_space_layout_randomization"
+  ],
+  "nosmt": [
+   "Simultaneous_multithreading"
+  ],
+  "pcie_ports": [
+   "PCI_Express"
   ]
  },
  "linux-device-node": {
@@ -128,17 +398,41 @@
   "/dev/btrfs-control": [
    "Btrfs"
   ],
+  "/dev/dri/card0": [
+   "Direct_Rendering_Manager"
+  ],
+  "/dev/fuse": [
+   "Filesystem_in_Userspace"
+  ],
   "/dev/infiniband/uverbs0": [
    "InfiniBand"
   ],
+  "/dev/kvm": [
+   "Kernel-based_Virtual_Machine"
+  ],
+  "/dev/nvme0n1": [
+   "NVM_Express"
+  ],
+  "/dev/ppp": [
+   "Point-to-Point_Protocol"
+  ],
   "/dev/psaux": [
    "PS/2_port"
+  ],
+  "/dev/tpm": [
+   "Trusted_Platform_Module"
   ],
   "/dev/xvda": [
    "Xen"
   ]
  },
  "linux-kernel-config-option": {
+  "Journaling block device": [
+   "Journaling_file_system"
+  ],
+  "livepatch": [
+   "Linux_kernel"
+  ],
   "vboxsf": [
    "VirtualBox"
   ]
@@ -146,6 +440,12 @@
  "linux-kernel-thread": {
   "ext4lazyinit": [
    "Ext4"
+  ],
+  "nfsd": [
+   "Network_File_System"
+  ],
+  "oom_reaper": [
+   "Out_of_memory"
   ],
   "watchdog": [
    "Watchdog_timer"
@@ -159,6 +459,38 @@
    "IPsec"
   ]
  },
+ "linux-perf-event": {
+  "branch-misses": [
+   "Branch_predictor"
+  ]
+ },
+ "linux-sysctl-key": {
+  "kernel.io_uring_disabled": [
+   "Io_uring"
+  ],
+  "kernel.randomize_va_space": [
+   "Address_space_layout_randomization"
+  ]
+ },
+ "linux-system-call": {
+  "bpf": [
+   "EBPF"
+  ],
+  "chmod": [
+   "Chmod"
+  ],
+  "pipe": [
+   "Pipeline_(Unix)"
+  ],
+  "tee": [
+   "Tee_(command)"
+  ]
+ },
+ "lock": {
+  "pessimistic lock": [
+   "Lock_(computer_science)"
+  ]
+ },
  "malware-family": {
   "Mozart": [
    "Wolfgang_Amadeus_Mozart"
@@ -167,11 +499,33 @@
  "markup-language": {
   "Mallard": [
    "Mallard"
+  ],
+  "Muse": [
+   "Muses"
+  ],
+  "wikitext": [
+   "Wiki"
   ]
  },
  "mcmc-sampling-algorithm": {
   "Exchange algorithm": [
    "Greedy_algorithm"
+  ]
+ },
+ "microprocessor": {
+  "Cortex-M3": [
+   "ARM_Cortex-M"
+  ],
+  "Stanford MIPS": [
+   "MIPS_architecture"
+  ],
+  "Xtensa": [
+   "Tensilica"
+  ]
+ },
+ "monitoring-system": {
+  "Sentry": [
+   "Sentry_(monitoring_system)"
   ]
  },
  "multiplication-algorithm": {
@@ -185,63 +539,483 @@
    "Systolic_array"
   ]
  },
+ "network-protocol": {
+  "Bitcoin protocol": [
+   "Bitcoin"
+  ],
+  "EAPOL": [
+   "IEEE_802.1X"
+  ],
+  "Fibre Channel Protocol": [
+   "Fibre_Channel"
+  ]
+ },
+ "neural-network-architecture": {
+  "Inception": [
+   "Inception"
+  ]
+ },
+ "non-cryptographic-hash-function": {
+  "SHA-256": [
+   "SHA-2"
+  ]
+ },
+ "numerical-quadrature-rule": {
+  "Midpoint rule": [
+   "Riemann_sum"
+  ]
+ },
  "numerical-root-finding-method": {
   "Pegasus method": [
    "Regula_falsi"
   ]
  },
+ "ode-solver": {
+  "Runge-Kutta 4": [
+   "Runge–Kutta_methods"
+  ]
+ },
  "operating-system": {
+  "Amoeba": [
+   "Amoeba"
+  ],
   "Arachne": [
    "Arachne"
   ],
   "Auditor": [
    "Auditor"
   ],
+  "Aurora": [
+   "Aurora"
+  ],
+  "Cairo": [
+   "Cairo"
+  ],
+  "Cosmos": [
+   "Cosmos"
+  ],
   "Cronus": [
    "Cronus"
+  ],
+  "Dawn": [
+   "Dawn"
+  ],
+  "Diamond": [
+   "Diamond"
+  ],
+  "Essence": [
+   "Essence"
+  ],
+  "Gargoyle": [
+   "Gargoyle"
+  ],
+  "Ghost": [
+   "Ghost"
+  ],
+  "Harmony": [
+   "Harmony"
+  ],
+  "Helix": [
+   "Helix"
+  ],
+  "House": [
+   "House"
+  ],
+  "Icon": [
+   "Icon"
   ],
   "Inquisitor": [
    "Inquisitor"
   ],
+  "Integrity": [
+   "Integrity"
+  ],
+  "Kaleidoscope": [
+   "Kaleidoscope"
+  ],
+  "Lilith": [
+   "Lilith"
+  ],
+  "Minerva": [
+   "Minerva"
+  ],
+  "Nemesis": [
+   "Nemesis"
+  ],
+  "Neptune": [
+   "Neptune"
+  ],
+  "Netrunner": [
+   "Netrunner"
+  ],
+  "Nova": [
+   "Nova"
+  ],
+  "Octopus": [
+   "Octopus"
+  ],
+  "Paranoid Android": [
+   "Paranoid_Android"
+  ],
   "Pearl": [
    "Pearl"
+  ],
+  "Prologue": [
+   "Prologue"
+  ],
+  "RSS": [
+   "RSS"
+  ],
+  "Regret": [
+   "Regret"
+  ],
+  "Replicant": [
+   "Replicant"
+  ],
+  "Shrine": [
+   "Shrine"
+  ],
+  "Slint": [
+   "Slint"
   ],
   "Smallfoot": [
    "Smallfoot"
   ],
+  "Theseus": [
+   "Theseus"
+  ],
   "Thoth": [
    "Thoth"
+  ],
+  "Tomato": [
+   "Tomato"
+  ],
+  "Topaz": [
+   "Topaz"
+  ],
+  "Venom": [
+   "Venom"
+  ],
+  "Zeta": [
+   "Zeta"
+  ]
+ },
+ "post-quantum-signature-scheme": {
+  "ML-DSA": [
+   "Lattice-based_cryptography"
   ]
  },
  "programming-language": {
+  "ASSK": [
+   "Aung_San_Suu_Kyi"
+  ],
+  "Aleph": [
+   "Aleph"
+  ],
   "Ampersand": [
    "Ampersand"
+  ],
+  "Apex": [
+   "Salesforce"
+  ],
+  "April APL": [
+   "April"
+  ],
+  "Arendelle": [
+   "Frozen_(2013_film)"
+  ],
+  "Artemis": [
+   "Artemis"
+  ],
+  "Beef": [
+   "Beef"
+  ],
+  "Bistro": [
+   "Bistro"
+  ],
+  "Blue": [
+   "Blue"
+  ],
+  "CHICKEN": [
+   "Chicken"
+  ],
+  "Caméléon": [
+   "Chameleon"
+  ],
+  "Candle": [
+   "Candle"
+  ],
+  "Cat": [
+   "Cat"
+  ],
+  "Comet": [
+   "Comet"
+  ],
+  "Comfy": [
+   "Comfort"
+  ],
+  "Curry notation system": [
+   "Curry"
+  ],
+  "Dao": [
+   "Tao"
+  ],
+  "Dark": [
+   "Darkness"
+  ],
+  "Dialect": [
+   "Dialect"
+  ],
+  "Dice": [
+   "Dice"
+  ],
+  "Dragon": [
+   "Dragon"
+  ],
+  "Elvish": [
+   "Elvish_languages"
   ],
   "Emoticon": [
    "Emoticon"
   ],
+  "Eta": [
+   "Eta"
+  ],
+  "Falcon": [
+   "Falcon"
+  ],
+  "Fennel": [
+   "Fennel"
+  ],
+  "Frege": [
+   "Gottlob_Frege"
+  ],
+  "GDScript": [
+   "Godot_(game_engine)"
+  ],
+  "GNU epsilon": [
+   "Epsilon"
+  ],
+  "Gambit": [
+   "Gambit"
+  ],
+  "Game Maker Language": [
+   "GameMaker"
+  ],
+  "Genus": [
+   "Genus"
+  ],
+  "Gherkin": [
+   "Cucumber_(software)"
+  ],
+  "Green": [
+   "Green"
+  ],
+  "Guppy": [
+   "Quantinuum"
+  ],
+  "Hare": [
+   "Hare"
+  ],
   "Helium": [
    "Helium"
+  ],
+  "HolyC": [
+   "TempleOS"
+  ],
+  "Jai": [
+   "Jonathan_Blow"
+  ],
+  "Janus": [
+   "Janus"
+  ],
+  "LEGO": [
+   "Lego"
+  ],
+  "Lava": [
+   "Lava"
+  ],
+  "Linden Scripting Language": [
+   "Second_Life"
+  ],
+  "Loom": [
+   "Loom"
+  ],
+  "MUDDL": [
+   "MUD1"
+  ],
+  "Mama": [
+   "Mama_(2013_film)"
   ],
   "Mavka": [
    "Mavka"
   ],
+  "Microsoft C": [
+   "Microsoft_Visual_C++"
+  ],
+  "Milk": [
+   "Milk"
+  ],
+  "Mind": [
+   "Mind"
+  ],
+  "Mizar": [
+   "Mizar"
+  ],
+  "Mondrian": [
+   "Piet_Mondrian"
+  ],
+  "Mulan": [
+   "Hua_Mulan"
+  ],
+  "Myrddin": [
+   "Myrddin_Wyllt"
+  ],
   "NWScript": [
    "Neverwinter_Nights_(2002_video_game)"
+  ],
+  "Nice": [
+   "Nice"
+  ],
+  "Nonprocedural language": [
+   "Declarative_programming"
+  ],
+  "Nushell": [
+   "Nǁng_language"
+  ],
+  "Odin": [
+   "Odin"
+  ],
+  "Oolong": [
+   "Oolong"
+  ],
+  "Orca": [
+   "Orca"
+  ],
+  "Pillar": [
+   "Column"
   ],
   "ProSet": [
    "High-level_programming_language"
   ],
   "Procyon": [
    "Procyon"
+  ],
+  "Pythagoras": [
+   "Pythagoras"
+  ],
+  "Python 3": [
+   "History_of_Python"
+  ],
+  "Qi": [
+   "Qi"
+  ],
+  "RGSS": [
+   "RPG_Maker"
+  ],
+  "RPython": [
+   "PyPy"
+  ],
+  "Roy": [
+   "Roy"
+  ],
+  "S2": [
+   "LiveJournal"
+  ],
+  "Scallop": [
+   "Scallop"
+  ],
+  "Scheme Scribe": [
+   "Scribe"
+  ],
+  "Script": [
+   "Writing_system"
+  ],
+  "Serpent": [
+   "Ethereum"
+  ],
+  "Sieve": [
+   "Sieve"
+  ],
+  "Sigma": [
+   "Sigma"
+  ],
+  "Spoon": [
+   "Spoon"
+  ],
+  "Storyboard": [
+   "Storyboard"
+  ],
+  "Stylus": [
+   "Stylus"
+  ],
+  "SubL": [
+   "Cyc"
+  ],
+  "SuperNova": [
+   "Supernova"
+  ],
+  "Torino": [
+   "Turin"
+  ],
+  "Verse": [
+   "Unreal_Engine"
+  ],
+  "Vimscript": [
+   "Vim_(text_editor)"
+  ],
+  "Viola": [
+   "Viola"
+  ],
+  "Virgil": [
+   "Virgil"
+  ],
+  "Wren": [
+   "Wren"
+  ],
+  "Yellow": [
+   "Yellow"
+  ],
+  "minus": [
+   "Plus_and_minus_signs"
+  ],
+  "wenyan‑lang": [
+   "Classical_Chinese"
+  ]
+ },
+ "programming-paradigm": {
+  "Stack-oriented programming": [
+   "Stack_machine"
   ]
  },
  "proof-system": {
   "Nullstellensatz certificates": [
    "Hilbert's_Nullstellensatz"
+  ],
+  "zk-SNARK": [
+   "Zero-knowledge_proof"
+  ]
+ },
+ "removable-storage": {
+  "Quick Disk": [
+   "History_of_the_floppy_disk"
+  ]
+ },
+ "scheduling-algorithm": {
+  "Kyber": [
+   "ML-KEM"
+  ],
+  "O(1) scheduler": [
+   "Big_O_notation"
+  ],
+  "Priority scheduling": [
+   "Scheduling_(computing)"
   ]
  },
  "simd-extension": {
+  "HVX": [
+   "Qualcomm_Hexagon"
+  ],
   "IMCI": [
    "Xeon_Phi"
   ],
@@ -250,6 +1024,14 @@
   ],
   "VXE": [
    "Z/Architecture"
+  ]
+ },
+ "social-network": {
+  "Diaspora": [
+   "Diaspora"
+  ],
+  "Gaydar": [
+   "Gaydar"
   ]
  },
  "socket-address-family": {
@@ -267,6 +1049,9 @@
   ],
   "AF_OSI": [
    "OSI_model"
+  ],
+  "AF_PPPOX": [
+   "Point-to-Point_Protocol_over_Ethernet"
   ]
  },
  "software-license": {
@@ -274,9 +1059,99 @@
    "Zed_(text_editor)"
   ]
  },
+ "software-metric": {
+  "Mutation score": [
+   "Mutation_testing"
+  ],
+  "Technical debt ratio": [
+   "Technical_debt"
+  ]
+ },
+ "sorting-algorithm": {
+  "exchange sort": [
+   "Sorting_algorithm"
+  ]
+ },
+ "static-analysis-tool": {
+  "mypy": [
+   "Python_(programming_language)"
+  ]
+ },
+ "storage-engine": {
+  "ColumnStore": [
+   "MariaDB"
+  ]
+ },
  "string-matching-algorithm": {
   "Burrows-Wheeler search": [
    "Burrows–Wheeler_transform"
+  ]
+ },
+ "supercomputer-pre-2000": {
+  "Berkeley NOW": [
+   "Computer_cluster"
+  ]
+ },
+ "testing-technique": {
+  "non-functional testing": [
+   "Non-functional_requirement"
+  ]
+ },
+ "text-editor": {
+  "ConTEXT": [
+   "List_of_text_editors"
+  ],
+  "Eddie": [
+   "BeOS"
+  ]
+ },
+ "texture-compression-format": {
+  "Morton-ordered block schemes": [
+   "Z-order_curve"
+  ]
+ },
+ "timekeeping-bug": {
+  "Year 10,000 problem": [
+   "Time_formatting_and_storage_bugs"
+  ]
+ },
+ "top-level-domain": {
+  ".pizza": [
+   "Generic_top-level_domain"
+  ]
+ },
+ "typeface": {
+  "Batang": [
+   "Ming_typefaces"
+  ],
+  "Century Catalogue": [
+   "Century_type_family"
+  ],
+  "Liberation Mono": [
+   "Liberation_fonts"
+  ],
+  "Raleway": [
+   "List_of_sans_serif_typefaces"
+  ],
+  "SF Mono": [
+   "San_Francisco_(sans-serif_typeface)"
+  ]
+ },
+ "unix-command": {
+  "ftp": [
+   "File_Transfer_Protocol"
+  ],
+  "line": [
+   "Line_(software)"
+  ],
+  "ssh": [
+   "Secure_Shell"
+  ],
+  "tftp": [
+   "Trivial_File_Transfer_Protocol"
+  ],
+  "unzip": [
+   "ZIP_(file_format)"
   ]
  },
  "unix-daemon": {
@@ -284,14 +1159,57 @@
    "Parsec_(software)"
   ]
  },
+ "version-control-system": {
+  "OpenCVS": [
+   "OpenBSD"
+  ]
+ },
+ "video-game-console": {
+  "Atari Home Pong": [
+   "Pong"
+  ]
+ },
+ "video-game-console-1990s": {
+  "TurboDuo": [
+   "TurboGrafx-16"
+  ]
+ },
+ "web-browser": {
+  "Tor Browser": [
+   "Tor_(network)"
+  ]
+ },
  "window-manager": {
+  "Motif Window Manager": [
+   "Motif_(software)"
+  ],
+  "Sawfish": [
+   "Sawfish"
+  ],
+  "Xfwm4": [
+   "Xfce"
+  ],
   "dtwm": [
    "Common_Desktop_Environment"
   ]
  },
  "x86-cpu-feature-flag": {
+  "1 GB pages": [
+   "Page_(computer_memory)"
+  ],
   "RDCL_NO": [
    "Meltdown_(security_vulnerability)"
+  ],
+  "cx16": [
+   "X86-64"
+  ]
+ },
+ "x86-instruction": {
+  "SYSCALL": [
+   "System_call"
+  ],
+  "VZEROUPPER": [
+   "Advanced_Vector_Extensions"
   ]
  }
 }

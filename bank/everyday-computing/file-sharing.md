@@ -32,14 +32,12 @@ id: file-sharing · domain: everyday-computing · status: approved
 - Vuze | Azureus (auto)
 - Soulseek | Soulseek client (auto)
 - ZeroNet (auto)
-- FrostWire (auto)
 
 ## Race condition
 - Perfect Dark | Perfect Dark (P2P) (auto)
 - aMule (auto)
 - Warpinator (auto)
 - NitroShare (auto)
-- Mojo Nation (auto)
 - Nicotine+ (auto)
 
 ## Heisenbug
@@ -86,6 +84,8 @@ id: file-sharing · domain: everyday-computing · status: approved
 - Scour (auto)
 - Overnet (auto)
 - Aimster | Madster (auto)
+- FrostWire (auto)
+- Mojo Nation (auto)
 
 ## Bit Flip
 - Turtle F2F

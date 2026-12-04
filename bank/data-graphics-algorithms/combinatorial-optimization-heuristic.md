@@ -23,8 +23,6 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - ant colony optimization | ACO | ant colony optimisation | ant colony (auto)
 - stochastic hill climbing (auto)
 - ant system (auto)
-
-## Memory leak
 - random-restart hill climbing (auto)
 
 ## Heisenbug

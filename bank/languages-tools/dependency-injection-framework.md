@@ -17,6 +17,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Google Fruit (auto)
 - injection-js (auto)
 - Symfony DI | Symfony DependencyInjection (auto)
+- NestJS (auto)
 
 ## Memory leak
 - Lamar (auto)
@@ -52,7 +53,6 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - MacWire (auto)
 - sword (auto)
 - Grace (auto)
-- NestJS (auto)
 
 ## Heisenbug
 - Uber dig | dig (auto)

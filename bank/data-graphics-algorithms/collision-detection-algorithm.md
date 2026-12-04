@@ -22,7 +22,6 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 ## Memory leak
 - Cell list | linked cell method (auto)
 - interval tree (auto)
-- Verlet list (auto)
 
 ## Race condition
 - GJK | Gilbert-Johnson-Keerthi (auto)
@@ -59,6 +58,7 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - Bentley–Ottmann (auto)
 - Tight-Inclusion CCD (auto)
 - Loose quadtree (auto)
+- Verlet list (auto)
 
 ## Bit Flip
 - Dobkin–Kirkpatrick hierarchy | Dobkin-Kirkpatrick hierarchy

@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
 | npe | 22 (11%) | 22 | 0 |
-| leak | 3 (1%) | 6 | 0 |
+| leak | 3 (1%) | 5 | 0 |
 | race | 9 (4%) | 14 | 0 |
-| heisenbug | 169 (82%) | 161 | 7 |
+| heisenbug | 169 (82%) | 162 | 7 |
 
-Same tier as today: 197/205 (96%).
+Same tier as today: 198/205 (97%).
 
 ## Off-by-one (2)
 
@@ -30,7 +30,7 @@ uprobes 2.0 [0c 10q 0f 0s], ply 2.0 [0c 0q 0f 1033s], blktrace 1.5 [0c 17q 17f 0
 
 ## Heisenbug (169)
 
-funccount 2.0 [0c 0q 0f 0s], tcptop 2.0 [0c 0q 0f 0s], rr 1.9 [0c 0q 0f 0s], profile 1.9 [0c 0q 0f 0s], opensnoop 1.9 [0c 0q 0f 0s], blk 1.8 [0c 0q 0f 0s], llcstat 1.7 [0c 0q 0f 0s], kretprobes 1.7 [0c 0q 0f 0s], runqlat 1.7 [0c 0q 0f 0s], runqslower 1.6 [0c 0q 0f 0s], KernelShark 1.6 [0c 0q 10f 0s], statsnoop 1.6 [0c 0q 0f 0s], function_graph 1.5 [0c 0q 0f 0s], cachestat 1.5 [0c 0q 0f 0s], dcsnoop 1.5 [0c 0q 0f 0s], tracepoints 1.5 [0c 0q 0f 0s], tcptracer 1.5 [0c 0q 0f 0s], biotop 1.4 [0c 0q 0f 0s], Trace Compass 1.4 [0c 0q 2f 0s], nodestat 1.4 [0c 0q 0f 0s], tcpconnect 1.4 [0c 0q 0f 0s], functrace 1.4 [0c 0q 0f 0s], cpudist 1.4 [0c 0q 0f 0s], exitsnoop 1.4 [0c 0q 0f 0s], stackcount 1.3 [0c 0q 0f 0s], tcplife 1.3 [0c 0q 0f 0s], ttysnoop 1.3 [0c 0q 4f 0s], capable 1.3 [0c 0q 0f 0s], bindsnoop 1.2 [0c 0q 0f 0s], tcpconnlat 1.2 [0c 0q 0f 0s], perf-stat-hist 1.2 [0c 0q 0f 0s], cachetop 1.2 [0c 0q 0f 0s], drsnoop 1.2 [0c 0q 0f 0s], biosnoop 1.2 [0c 0q 0f 0s], slabratetop 1.2 [0c 0q 0f 0s], sofdsnoop 1.2 [0c 0q 0f 0s], offcputime 1.2 [0c 0q 0f 0s], dbslower 1.2 [0c 0q 0f 0s], iosnoop 1.2 [0c 0q 0f 0s], tcpsynbl 1.1 [0c 0q 0f 0s], stacksnoop 1.1 [0c 0q 0f 0s], swapin 1.1 [0c 0q 0f 0s], solisten 1.1 [0c 0q 0f 0s], funcslower 1.1 [0c 0q 0f 0s], runqlen 1.1 [0c 0q 0f 0s], mysqld_qslower 1.1 [0c 0q 0f 0s], threadsnoop 1.1 [0c 0q 0f 0s], memleak 1.1 [0c 0q 0f 0s], tcpretrans 1.1 [0c 0q 0f 0s], wakeuptime 1.1 [0c 0q 0f 0s], tclstat 1.1 [0c 0q 0f 0s], CTF 1.0 [0c 0q 0f 0s], biolatpcts 1.0 [0c 0q 0f 0s], filetop 1.0 [0c 0q 0f 0s], argdist 1.0 [0c 0q 0f 0s], dcstat 1.0 [0c 0q 0f 0s], klockstat 1.0 [0c 0q 0f 0s], pythongc 1.0 [0c 0q 0f 0s], rtla 1.0 [0c 0q 2f 0s], xfsslower 1.0 [0c 0q 0f 0s] ...
+funccount 2.0 [0c 0q 0f 0s], tcptop 2.0 [0c 0q 0f 0s], rr 1.9 [0c 0q 0f 0s], profile 1.9 [0c 0q 0f 0s], opensnoop 1.9 [0c 0q 0f 0s], blk 1.8 [0c 0q 0f 0s], llcstat 1.7 [0c 0q 0f 0s], kretprobes 1.7 [0c 0q 0f 0s], runqlat 1.7 [0c 0q 0f 0s], runqslower 1.6 [0c 0q 0f 0s], KernelShark 1.6 [0c 0q 10f 0s], statsnoop 1.6 [0c 0q 0f 0s], function_graph 1.5 [0c 0q 0f 0s], cachestat 1.5 [0c 0q 0f 0s], dcsnoop 1.5 [0c 0q 0f 0s], tracepoints 1.5 [0c 0q 0f 0s], tcptracer 1.5 [0c 0q 0f 0s], biotop 1.4 [0c 0q 0f 0s], Trace Compass 1.4 [0c 0q 2f 0s], nodestat 1.4 [0c 0q 0f 0s], tcpconnect 1.4 [0c 0q 0f 0s], functrace 1.4 [0c 0q 0f 0s], cpudist 1.4 [0c 0q 0f 0s], exitsnoop 1.4 [0c 0q 0f 0s], stackcount 1.3 [0c 0q 0f 0s], tcplife 1.3 [0c 0q 0f 0s], ttysnoop 1.3 [0c 0q 4f 0s], capable 1.3 [0c 0q 0f 0s], bindsnoop 1.2 [0c 0q 0f 0s], tcpconnlat 1.2 [0c 0q 0f 0s], perf-stat-hist 1.2 [0c 0q 0f 0s], cachetop 1.2 [0c 0q 0f 0s], drsnoop 1.2 [0c 0q 0f 0s], biosnoop 1.2 [0c 0q 0f 0s], slabratetop 1.2 [0c 0q 0f 0s], sofdsnoop 1.2 [0c 0q 0f 0s], offcputime 1.2 [0c 0q 0f 0s], dbslower 1.2 [0c 0q 0f 0s], iosnoop 1.2 [0c 0q 0f 0s], tcpsynbl 1.1 [0c 0q 0f 0s], stacksnoop 1.1 [0c 0q 0f 0s], swapin 1.1 [0c 0q 0f 0s], solisten 1.1 [0c 0q 0f 0s], funcslower 1.1 [0c 0q 0f 0s], runqlen 1.1 [0c 0q 0f 0s], mysqld_qslower 1.1 [0c 0q 0f 0s], threadsnoop 1.1 [0c 0q 0f 0s], memleak 1.1 [0c 0q 0f 0s], tcpretrans 1.1 [0c 0q 0f 0s], wakeuptime 1.1 [0c 0q 0f 0s], tclstat 1.1 [0c 0q 0f 0s], biolatpcts 1.0 [0c 0q 0f 0s], filetop 1.0 [0c 0q 0f 0s], CTF 1.0 [0c 0q 0f 0s], argdist 1.0 [0c 0q 0f 0s], dcstat 1.0 [0c 0q 0f 0s], klockstat 1.0 [0c 0q 0f 0s], pythongc 1.0 [0c 0q 0f 0s], rtla 1.0 [0c 0q 2f 0s], xfsslower 1.0 [0c 0q 0f 0s] ...
 
 ## Confirmed lines the scores disagree with (never moved)
 

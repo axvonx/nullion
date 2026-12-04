@@ -5,7 +5,6 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 ## Off-by-one
 - Geekbench | Geekbench 6 (auto)
 - 3DMark | 3DMark Time Spy | Futuremark 3DMark (auto)
-- JMeter | Apache JMeter (auto)
 
 ## Works on my machine
 - Dhrystone | Dhrystone benchmark | Dhrystone MIPS
@@ -64,18 +63,18 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - Locust | py-locust | locust.io (auto)
 - k6 | Grafana k6 (auto)
 - The Computer Language Benchmarks Game | Benchmarks Game (auto)
-- JMH | Java Microbenchmark Harness (auto)
 - Google Benchmark | gbenchmark (auto)
-- criterion | criterion.rs (auto)
-- BenchmarkDotNet (auto)
 - Benchmark.js | Benchmark.js library (auto)
-- Gatling | Gatling load tester (auto)
 - hyperfine | hyperfine CLI (auto)
 - ApacheBench | Apache HTTP benchmark (auto)
 - Geekbench AI (auto)
 - speedtest-cli (auto)
 - nttcp (auto)
 - UserBenchmark (auto)
+- JMeter | Apache JMeter (auto)
+- ioping (auto)
+- ImageNet Large Scale Visual Recognition Challenge (auto)
+- Humanity's Last Exam | HLE (auto)
 
 ## Memory leak
 - YCSB | Yahoo Cloud Serving Benchmark | ycsb benchmark (auto)
@@ -83,13 +82,11 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - httperf (auto)
 - C-Ray (auto)
 - HPC Challenge Benchmark | HPC Challenge | HPCC (auto)
-- SPEC SFS (auto)
-- Kraken (auto)
 - bombardier (auto)
 - SIPp (auto)
 - oha (auto)
-- Blender Benchmark (auto)
-- ARC-AGI (auto)
+- BenchmarkDotNet (auto)
+- Gatling | Gatling load tester (auto)
 
 ## Race condition
 - glmark2 (auto)
@@ -100,14 +97,14 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - CoreMark | coremark benchmark | EEMBC CoreMark (auto)
 - Webbench (auto)
 - lzbench (auto)
-- Vellamo (auto)
 - memtier_benchmark | memtier (auto)
 - DaCapo (auto)
 - autobench (auto)
 - asv | py-asv | airspeed velocity (auto)
-- ioping (auto)
 - plow (auto)
-- ImageNet Large Scale Visual Recognition Challenge (auto)
+- ARC-AGI (auto)
+- GPQA | Graduate-Level Google-Proof Q&A (auto)
+- Y-cruncher (auto)
 
 ## Heisenbug
 - BIG-Bench Hard | BBH (auto)
@@ -148,7 +145,6 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - TPC-W (auto)
 - SuperGLUE (auto)
 - MMMU | Massive Multi-discipline Multimodal Understanding (auto)
-- GPQA | Graduate-Level Google-Proof Q&A (auto)
 - TruthfulQA (auto)
 - IFEval | Instruction-Following Evaluation (auto)
 - HPCG | HPCG benchmark | High Performance Conjugate Gradient | High Performance Conjugate Gradients (auto)
@@ -162,13 +158,11 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - MMLU-Pro (auto)
 - HumanEval | HumanEval benchmark (auto)
 - BIG-bench | Beyond the Imitation Game Benchmark (auto)
-- Humanity's Last Exam | HLE (auto)
 - NAS Parallel Benchmarks | NPB | NAS benchmarks | NASA Parallel Benchmarks (auto)
 - EEMBC (auto)
 - SPECvirt (auto)
 - NBench | BYTEmark (auto)
 - Novabench (auto)
-- Y-cruncher (auto)
 - VMmark (auto)
 - POPLmark challenge (auto)
 - Web Polygraph (auto)
@@ -247,6 +241,12 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - BenchBase | OLTPBench (auto)
 - Renaissance (auto)
 - Rodinia (auto)
+- JMH | Java Microbenchmark Harness (auto)
+- criterion | criterion.rs (auto)
+- SPEC SFS (auto)
+- Kraken (auto)
+- Blender Benchmark (auto)
+- Vellamo (auto)
 
 ## Bit Flip
 - HINT | Hierarchical INTegration

@@ -18,11 +18,9 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 
 ## Memory leak
 - Virtual Boy | vboy | Nintendo Virtual Boy (auto)
-- TurboDuo | PC Engine Duo | NEC TurboDuo (auto)
 - Bandai Pippin | Apple Pippin | Pippin (auto)
 - WonderSwan | Bandai WonderSwan (auto)
 - Atari Jaguar | Jaguar (auto)
-- TurboExpress (auto)
 
 ## Race condition
 - FM Towns Marty | Marty | FM Towns (auto)
@@ -31,11 +29,8 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Neo Geo Pocket | Neo Geo Pocket Color | NGPC | NGP (auto)
 - PC-FX | NEC PC-FX (auto)
 - Amiga CD32 | CD32 | Commodore CD32 (auto)
-- Watara Supervision (auto)
-- Mega Duck (auto)
-- Tiger R-Zone (auto)
-- Commodore CDTV (auto)
-- Commodore 64 Games System (auto)
+- TurboDuo | PC Engine Duo | NEC TurboDuo (auto)
+- TurboExpress (auto)
 
 ## Heisenbug
 - Bandai Playdia | Playdia (auto)
@@ -47,6 +42,11 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Amstrad GX4000 | GX4000 (auto)
 - Casio Loopy | Loopy (auto)
 - Gamate (auto)
+- Watara Supervision (auto)
+- Mega Duck (auto)
+- Tiger R-Zone (auto)
+- Commodore CDTV (auto)
+- Commodore 64 Games System (auto)
 
 ## Bit Flip
 - Super A'Can | Funtech Super A'Can

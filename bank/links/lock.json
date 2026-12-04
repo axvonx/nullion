@@ -47,7 +47,6 @@
   "named mutex": "https://learn.microsoft.com/en-us/windows/win32/sync/mutex-objects",
   "optimistic lock": "https://en.wikipedia.org/wiki/Optimistic_concurrency_control",
   "percpu rwsem": "https://docs.kernel.org/locking/locktypes.html",
-  "pessimistic lock": "https://en.wikipedia.org/wiki/Lock_(computer_science)",
   "predicate lock": "https://www.postgresql.org/docs/current/transaction-iso.html#XACT-SERIALIZABLE",
   "qrwlock": "https://docs.kernel.org/locking/locktypes.html",
   "qspinlock": "https://docs.kernel.org/locking/locktypes.html",

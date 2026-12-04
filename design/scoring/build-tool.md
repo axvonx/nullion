@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
-| npe | 19 (24%) | 20 | 0 |
+| npe | 19 (24%) | 19 | 0 |
 | leak | 16 (21%) | 16 | 0 |
 | race | 11 (14%) | 11 | 0 |
-| heisenbug | 30 (38%) | 29 | 0 |
+| heisenbug | 30 (38%) | 30 | 0 |
 
-Same tier as today: 77/78 (99%).
+Same tier as today: 78/78 (100%).
 
 ## Off-by-one (2)
 
@@ -18,7 +18,7 @@ make 4.8 [5672c 4657q 61f 0s], Maven 4.6 [2185c 88816q 40f 5389s]
 
 ## Null pointer exception (19)
 
-webpack 4.2 [0c 42676q 0f 0s], Gradle 4.1 [2097c 52088q 34f 18957s], Cargo 4.0* [0c 2273q 11f 4s], CMake 3.7 [3440c 28691q 64f 0s], Gulp 3.1 [0c 0q 1f 0s], Grunt 3.1 [183c 9071q 0f 0s], Vite 3.0* [0c 6184q 0f 0s], Ant 2.8 [529c 15412q 0f 477s], GN 2.8 [0c 0q 0f 0s], MSBuild 2.7 [431c 15109q 8f 51s], Ninja 2.6 [0c 650q 55f 13392s], Rake 2.5 [1512c 0q 19f 2466s], esbuild 2.4 [0c 395q 28f 0s], Bazel 2.3 [2137c 3337q 25f 26156s], Turborepo 2.2 [0c 246q 0f 0s], Rollup 2.1 [0c 1460q 5f 0s], Parcel 2.1 [0c 0q 1f 0s], NMAKE 2.1 [0c 521q 0f 0s], Autoconf 2.0 [335c 1208q 57f 0s]
+webpack 4.2 [0c 42676q 0f 0s], Gradle 4.1 [2097c 52088q 34f 18957s], Cargo 4.0* [0c 2273q 11f 4s], CMake 3.7 [3440c 28691q 64f 0s], Gulp 3.1 [0c 0q 1f 0s], Grunt 3.1 [183c 9071q 0f 0s], Vite 3.0* [0c 6184q 0f 0s], Ant 2.8 [529c 15412q 0f 477s], GN 2.8 [0c 0q 0f 0s], MSBuild 2.7 [431c 15109q 8f 51s], Ninja 2.6 [0c 650q 55f 13392s], Rake 2.5 [124c 0q 19f 2466s], esbuild 2.4 [0c 395q 28f 0s], Bazel 2.3 [2137c 3337q 25f 26156s], Turborepo 2.2 [0c 246q 0f 0s], Rollup 2.1 [0c 1460q 5f 0s], Parcel 2.1 [0c 0q 1f 0s], NMAKE 2.1 [0c 521q 0f 0s], Autoconf 2.0 [335c 1208q 57f 0s]
 
 ## Memory leak (16)
 

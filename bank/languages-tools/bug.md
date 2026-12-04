@@ -50,6 +50,7 @@ id: bug · domain: languages-tools · status: approved
 - Handle leak (auto)
 - Stale pointer bug (auto)
 - Y2K | y2k bug | millennium bug | Year 2000 problem (auto)
+- wild pointer (auto)
 
 ## Memory leak
 - use-after-free | uaf
@@ -60,7 +61,7 @@ id: bug · domain: languages-tools · status: approved
 - Double-checked locking (auto)
 - Mass assignment | AutoBinding (auto)
 - Scunthorpe problem (auto)
-- wild pointer (auto)
+- Server-side request forgery | SSRF | XSPA (auto)
 
 ## Race condition
 - TOCTOU | time-of-check to time-of-use
@@ -69,15 +70,12 @@ id: bug · domain: languages-tools · status: approved
 - Y2038 | year 2038 problem | y2k38
 - Bohrbug
 - Billion laughs attack | XML bomb | XEE (auto)
-- Server-side request forgery | SSRF | XSPA (auto)
 - Remote file inclusion | remote file include | RFI (auto)
 - Command injection | OS command injection | shell injection (auto)
 - NoSQL injection | NoSQLi (auto)
 - Log forging (auto)
 - Confused deputy (auto)
 - GPS week number rollover (auto)
-- catastrophic cancellation (auto)
-- silent data corruption (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -133,6 +131,8 @@ id: bug · domain: languages-tools · status: approved
 - Sorcerer's Apprentice syndrome (auto)
 - Japanese calendar era bug (auto)
 - bit flip | cosmic ray | cosmic ray bit flip (auto)
+- catastrophic cancellation (auto)
+- silent data corruption (auto)
 
 ## Bit Flip
 - moth | the moth

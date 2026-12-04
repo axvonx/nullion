@@ -19,11 +19,11 @@ id: bootloader · domain: hardware-security-history · status: approved
 ## Memory leak
 - iPXE | gPXE | iPXE boot (auto)
 - pxeboot (auto)
+- Limine | Limine Bootloader (auto)
 
 ## Race condition
 - ZFSBootMenu (auto)
 - GRUB4DOS (auto)
-- Limine | Limine Bootloader (auto)
 - OpenCore (auto)
 - m1n1 (auto)
 - barebox (auto)

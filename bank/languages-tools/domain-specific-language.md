@@ -61,6 +61,10 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - ANTLR | ANTLR4 (auto)
 - PostScript | postscr (auto)
 - TeX (auto)
+- XAML (auto)
+- EBNF (auto)
+- BNF (auto)
+- Typst (auto)
 
 ## Memory leak
 - LilyPond (auto)
@@ -135,9 +139,7 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - AutoIt (auto)
 - Starlark | Bazel Starlark | bzl (auto)
 - Dhall (auto)
-- XAML (auto)
-- EBNF (auto)
-- BNF (auto)
+- SCons (auto)
 
 ## Race condition
 - Kconfig (auto)
@@ -171,13 +173,7 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - Soufflé (auto)
 - Attempto Controlled English (auto)
 - DataFlex (auto)
-- XSL Formatting Objects (auto)
 - Bluespec (auto)
-- SCons (auto)
-- CUE (auto)
-- PEG (auto)
-- Metal Shading Language (auto)
-- Typst (auto)
 
 ## Heisenbug
 - CUPL | Compiler for Universal Programmable Logic (auto)
@@ -365,6 +361,10 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - RenderMan Shading Language (auto)
 - Cg (auto)
 - Glade XML (auto)
+- XSL Formatting Objects (auto)
+- CUE (auto)
+- PEG (auto)
+- Metal Shading Language (auto)
 
 ## Bit Flip
 - GNU poke

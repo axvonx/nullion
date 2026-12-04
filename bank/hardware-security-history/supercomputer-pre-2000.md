@@ -27,7 +27,6 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 
 ## Memory leak
 - Loki (auto)
-- IBM 7030 Stretch (auto)
 
 ## Heisenbug
 - Tera MTA | Cray MTA (auto)
@@ -98,6 +97,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - TI ASC | Texas Instruments ASC (auto)
 - NEC SX-2 | SX-2 (auto)
 - KSR1 | Kendall Square Research KSR1 (auto)
+- IBM 7030 Stretch (auto)
 
 ## Bit Flip
 - Heterogeneous Element Processor | HEP

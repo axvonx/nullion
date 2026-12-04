@@ -34,10 +34,10 @@ id: chatbot · domain: everyday-computing · status: approved
 - Tongyi Qianwen | 通义千问 (auto)
 - Poe | Quora Poe | Poe.com (auto)
 - BlenderBot (auto)
+- Kimi | Kimi (AI) (auto)
 
 ## Memory leak
 - Chai AI (auto)
-- Kimi | Kimi (AI) (auto)
 - Neuro-sama (auto)
 
 ## Race condition
@@ -45,7 +45,6 @@ id: chatbot · domain: everyday-computing · status: approved
 - GigaChat (auto)
 - Brave Leo | Leo AI (auto)
 - Artificial Linguistic Internet Computer Entity | A.L.I.C.E. (auto)
-- My AI (auto)
 
 ## Heisenbug
 - PARRY (auto)
@@ -73,6 +72,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Intercom Fin (auto)
 - Racter (auto)
 - YouChat (auto)
+- My AI (auto)
 
 ## Bit Flip
 - Robot Monk Xian'er

@@ -34,11 +34,11 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Weighted interval scheduling | weighted job scheduling (auto)
 - Longest bitonic subsequence (auto)
 - Maximum sum increasing subsequence (auto)
+- Longest palindromic substring (auto)
 
 ## Memory leak
 - integer partition (auto)
 - Viterbi algorithm | Viterbi (auto)
-- Longest palindromic substring (auto)
 
 ## Race condition
 - Dynamic time warping | DTW (auto)

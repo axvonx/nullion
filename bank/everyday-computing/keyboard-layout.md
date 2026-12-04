@@ -13,7 +13,6 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Dvorak | Dvorak keyboard layout | Dvorak layout | Dvorak Simplified Keyboard | DSK | Dvorak-Dealey | Dvorak left-handed (auto)
 
 ## Memory leak
-- Hangul 2-set | Dubeolsik (auto)
 - Arabic (auto)
 - Hebrew (auto)
 - Urdu | Urdu keyboard (auto)
@@ -22,7 +21,6 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - JCUKEN | ЙЦУКЕН | YCUKEN | Russian layout | ЙЦУКЕН layout (auto)
 - Georgian | Georgian keyboard (auto)
 - Halmak (auto)
-- ABNT2 | Brazilian ABNT2 (auto)
 
 ## Heisenbug
 - Blickensderfer | Blickensderfer typewriter (auto)
@@ -68,6 +66,8 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Engram (auto)
 - Bulgarian Phonetic (auto)
 - Sebeolsik | Sebeolsik 390 | Sebeolsik Final (auto)
+- Hangul 2-set | Dubeolsik (auto)
+- ABNT2 | Brazilian ABNT2 (auto)
 
 ## Bit Flip
 - Bit-paired keyboard

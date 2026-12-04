@@ -18,7 +18,7 @@ trapezoidal rule 5.0* [6439c 0q 0f 0s]
 
 ## Null pointer exception (5)
 
-Simpson's rule 3.8 [0c 61q 0f 0s], Midpoint rule 3.0* [6521c 0q 0f 0s], Gaussian quadrature 2.6 [0c 0q 0f 0s], Gauss–Legendre quadrature 2.2 [0c 0q 0f 0s], Romberg integration 2.1 [689c 0q 0f 0s]
+Simpson's rule 3.8 [0c 61q 0f 0s], Midpoint rule 3.0* [0c 0q 0f 0s], Gaussian quadrature 2.6 [0c 0q 0f 0s], Gauss–Legendre quadrature 2.2 [0c 0q 0f 0s], Romberg integration 2.1 [689c 0q 0f 0s]
 
 ## Memory leak (0)
 

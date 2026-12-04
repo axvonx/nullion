@@ -28,24 +28,20 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - Mean filter (auto)
 - Oil paint | Oil painting (auto)
 - Low-pass filter (auto)
+- Despeckle (auto)
 
 ## Memory leak
 - Butterworth filter | Butterworth (auto)
 - Gabor filter | Gabor | Gabor filters | Gabor wavelet (auto)
 - Lanczos | Lanczos resampling (auto)
-- Blue noise dithering (auto)
+- Savitzky-Golay filter (auto)
+- Hermite (auto)
 
 ## Race condition
 - Laplacian of Gaussian (auto)
 - Floyd-Steinberg | Floyd-Steinberg dithering (auto)
 - Bayer ordered dithering | Bayer dithering (auto)
 - Wiener filter (auto)
-- 2xSaI (auto)
-- Eagle (auto)
-- Black hat transform (auto)
-- Reinhard tone mapping (auto)
-- Wavelet denoising (auto)
-- Despeckle (auto)
 
 ## Heisenbug
 - BlurPool (auto)
@@ -83,10 +79,14 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - Guided filter (auto)
 - Bilateral filter (auto)
 - Atkinson dithering | Atkinson (auto)
-- Savitzky-Golay filter (auto)
-- Hermite (auto)
 - Gray world (auto)
 - Richardson-Lucy deconvolution | Richardson-Lucy (auto)
+- Blue noise dithering (auto)
+- 2xSaI (auto)
+- Eagle (auto)
+- Black hat transform (auto)
+- Reinhard tone mapping (auto)
+- Wavelet denoising (auto)
 
 ## Bit Flip
 - StackBlur

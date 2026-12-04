@@ -19,7 +19,6 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 
 ## Memory leak
 - Hashgraph | Hashgraph consensus | Swirlds Hashgraph (auto)
-- Oral Messages | Oral Messages algorithm | Lamport Oral Messages (auto)
 
 ## Heisenbug
 - M2Paxos (auto)
@@ -78,6 +77,7 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - Flexible Paxos | FPaxos (auto)
 - CASPaxos (auto)
 - Disk Paxos (auto)
+- Oral Messages | Oral Messages algorithm | Lamport Oral Messages (auto)
 
 ## Bit Flip
 - Bosco

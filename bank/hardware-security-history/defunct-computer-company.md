@@ -33,6 +33,9 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Ad Lib (auto)
 - Cyrix | Cyrix Corporation (auto)
 - UNIVAC (auto)
+- Cray Computer Corporation (auto)
+- Diamond Multimedia (auto)
+- Be Inc. (auto)
 
 ## Memory leak
 - Adaptec (auto)
@@ -51,17 +54,13 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - RCA Corporation | RCA (auto)
 - Microdata Corporation | Microdata (auto)
 - Slim Devices | Squeezebox (auto)
-- Philips Semiconductor (auto)
 - Datacube Inc. | Datacube (auto)
 - Eckert–Mauchly Computer Corporation | EMCC (auto)
-- GoldStar (auto)
-- Cray Computer Corporation (auto)
 
 ## Race condition
 - Ferranti | Ferranti Limited (auto)
 - Heathkit | Heath Company | Heath (auto)
 - MOS Technology | MOS (auto)
-- Ramtek Corporation | Ramtek (auto)
 - Sperry Corporation | Sperry | Sperry Rand (auto)
 - Transmeta (auto)
 - Movidius (auto)
@@ -80,12 +79,9 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Goodyear Aerospace (auto)
 - Humane Inc. (auto)
 - Acorn Computers | Acorn | Acorn Computer (auto)
-- Silicon Valley Computer (auto)
-- Oric (auto)
-- IMSAI (auto)
-- MIPS Computer Systems (auto)
-- Diamond Multimedia (auto)
 - Hitachi Global Storage Technologies (auto)
+- GoldStar (auto)
+- Elektronorgtechnica | Elorg (auto)
 
 ## Heisenbug
 - Cortina Systems | Cortina (auto)
@@ -117,7 +113,6 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Diablo Data Systems | Diablo (auto)
 - Dysan (auto)
 - Electrologica (auto)
-- Elektronorgtechnica | Elorg (auto)
 - Elliott Brothers (auto)
 - Elxsi (auto)
 - Engineering Research Associates | ERA (auto)
@@ -543,9 +538,14 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Inmos (auto)
 - Concurrent Computer Corporation | Concurrent Computer (auto)
 - Exidy (auto)
-- Be Inc. (auto)
 - LanSlide Gaming PCs (auto)
 - Ardent Computer (auto)
+- Philips Semiconductor (auto)
+- Ramtek Corporation | Ramtek (auto)
+- Silicon Valley Computer (auto)
+- Oric (auto)
+- IMSAI (auto)
+- MIPS Computer Systems (auto)
 
 ## Bit Flip
 - Foonly

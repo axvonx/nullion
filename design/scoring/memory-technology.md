@@ -1,16 +1,16 @@
 # Scoring: memory-technology (Name a computer memory technology)
 
-40 answers (Bit Flip and Works on my machine left out); 10 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+44 answers (Bit Flip and Works on my machine left out); 10 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 8 (20%) | 8 | 0 |
-| npe | 21 (52%) | 22 | 0 |
-| leak | 3 (8%) | 2 | 0 |
-| race | 4 (10%) | 4 | 0 |
-| heisenbug | 4 (10%) | 4 | 0 |
+| off-by-one | 8 (18%) | 8 | 0 |
+| npe | 21 (48%) | 21 | 0 |
+| leak | 3 (7%) | 3 | 0 |
+| race | 5 (11%) | 4 | 0 |
+| heisenbug | 7 (16%) | 8 | 0 |
 
-Same tier as today: 39/40 (98%).
+Same tier as today: 43/44 (98%).
 
 ## Off-by-one (8)
 
@@ -24,12 +24,12 @@ DDR4 4.3 [11384c 0q 0f 0s], SDRAM 4.2 [4465c 29q 0f 0s], VRAM 4.1 [0c 87q 0f 0s]
 
 core memory 1.9 [7035c 0q 0f 0s], High Bandwidth Memory 1.8 [13416c 0q 0f 0s], CompactFlash 1.0* [3555c 53q 0f 0s]
 
-## Race condition (4)
+## Race condition (5)
 
-3D XPoint 1.4 [1963c 26q 0f 0s], MRAM 1.3 [1843c 0q 0f 0s], FRAM 1.0 [1850c 0q 1f 0s], ReRAM 0.9 [1577c 0q 1f 0s]
+3D XPoint 1.4 [1963c 26q 0f 0s], MRAM 1.3 [1843c 0q 0f 0s], FRAM 1.0 [1850c 0q 1f 0s], ReRAM 0.9 [1577c 0q 1f 0s], Williams tube 0.2 [1622c 0q 0f 0s]
 
-## Heisenbug (4)
+## Heisenbug (7)
 
-OTP memory 1.8 [0c 0q 0f 0s], phase-change memory 1.2 [680c 0q 1f 0s], bubble memory 1.0 [1425c 0q 0f 0s], drum memory 0.9 [1289c 0q 0f 0s]
+OTP memory 1.8 [0c 0q 0f 0s], phase-change memory 1.2 [680c 0q 1f 0s], bubble memory 1.0 [1425c 0q 0f 0s], drum memory 0.9 [1289c 0q 0f 0s], core rope 0.7 [0c 0q 0f 0s], twistor 0.3 [0c 0q 0f 0s], mercury delay line 0.2 [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

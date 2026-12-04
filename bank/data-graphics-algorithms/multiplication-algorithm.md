@@ -14,15 +14,10 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Booth's algorithm | Booth's multiplication algorithm | Booth algorithm | Booth multiplication | Booth's multiplication | Booth recoding (auto)
 - Russian peasant multiplication | Russian peasant | peasant multiplication | Russian multiplication | doubling and halving (auto)
 
-## Memory leak
-- Chinese-remainder-theorem multiplication | CRT multiplication (auto)
-
 ## Race condition
-- Systolic array multiplier (auto)
 - FOIL method | First Outer Inner Last (auto)
 - Montgomery multiplication (auto)
 - Schönhage–Strassen algorithm | Schönhage-Strassen algorithm (auto)
-- CORDIC-based multiplication | CORDIC multiplication (auto)
 - Napier's bones (auto)
 
 ## Heisenbug
@@ -73,6 +68,9 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Modified Baugh–Wooley (auto)
 - Lattice multiplication | Grid method multiplication (auto)
 - Ancient Egyptian multiplication (auto)
+- Chinese-remainder-theorem multiplication | CRT multiplication (auto)
+- Systolic array multiplier (auto)
+- CORDIC-based multiplication | CORDIC multiplication (auto)
 
 ## Bit Flip
 - Genaille–Lucas rulers

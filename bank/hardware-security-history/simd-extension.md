@@ -24,12 +24,6 @@ id: simd-extension · domain: hardware-security-history · status: approved
 ## Memory leak
 - AltiVec | VMX | Velocity Engine (auto)
 
-## Race condition
-- HVX | Hexagon HVX (auto)
-- VSX | Vector Scalar Extension (auto)
-- VXE (auto)
-- IMCI | Initial Many Core Instructions (auto)
-
 ## Heisenbug
 - SSE5 (auto)
 - AVX-VNNI-INT8 (auto)
@@ -86,6 +80,10 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - Enhanced 3DNow! | 3DNow+ (auto)
 - SPE | Signal Processing Engine | PowerPC SPE (auto)
 - iWMMXt (auto)
+- HVX | Hexagon HVX (auto)
+- VSX | Vector Scalar Extension (auto)
+- VXE (auto)
+- IMCI | Initial Many Core Instructions (auto)
 
 ## Bit Flip
 - Extended MMX

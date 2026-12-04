@@ -11,6 +11,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - Floppy disk | Diskette | Floppy | Floppy disc (auto)
 - 3.5-inch floppy disk | 3.5in floppy (auto)
 - DVD-ROM (auto)
+- DVD+R (auto)
 
 ## Works on my machine
 - Flexplay
@@ -23,6 +24,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - DVD-R DL | DVD-R Dual Layer (auto)
 - CD-RW | CD Rewritable (auto)
 - 5.25-inch floppy disk (auto)
+- BD-R (auto)
 
 ## Memory leak
 - Video CD | CD Video | VCD | Video Compact Disc (auto)
@@ -33,8 +35,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - CD-i (auto)
 - LaserDisc (auto)
 - Super Audio CD | SACD (auto)
-- DVD+R (auto)
-- BD-R (auto)
+- DIVX | DIVX disc (auto)
 
 ## Race condition
 - Mini CD | 8cm CD (auto)
@@ -46,7 +47,6 @@ id: removable-storage · domain: everyday-computing · status: approved
 - GD-ROM | Giga Disc (auto)
 - Universal Media Disc | UMD | Universal Media Disk (auto)
 - VideoNow (auto)
-- DIVX | DIVX disc (auto)
 
 ## Heisenbug
 - MD Data (auto)

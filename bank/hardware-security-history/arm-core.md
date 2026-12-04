@@ -32,13 +32,9 @@ id: arm-core · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - Kryo | Qualcomm Kryo (auto)
-- Swift (auto)
 
 ## Race condition
 - XScale | XSC3 | Intel XScale (auto)
-- Cortex-A32 (auto)
-- Cortex-R7 (auto)
-- Cyclone (auto)
 - Oryon (auto)
 
 ## Heisenbug
@@ -104,6 +100,10 @@ id: arm-core · domain: hardware-security-history · status: approved
 - ARM1 (auto)
 - Cortex-R8 (auto)
 - Monsoon (auto)
+- Swift (auto)
+- Cortex-A32 (auto)
+- Cortex-R7 (auto)
+- Cyclone (auto)
 
 ## Bit Flip
 - FA526

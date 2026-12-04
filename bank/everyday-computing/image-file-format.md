@@ -18,8 +18,6 @@ id: image-file-format · domain: everyday-computing · status: approved
 - BMP | DIB | Device Independent Bitmap | Bitmap | Windows Bitmap (auto)
 - TIFF | Tagged Image File Format | TIF (auto)
 - PSD | Photoshop Document | Photoshop (auto)
-- WPG | WordPerfect Graphics (auto)
-- AI (auto)
 
 ## Memory leak
 - EPS | Encapsulated PostScript | EPT (auto)
@@ -39,7 +37,9 @@ id: image-file-format · domain: everyday-computing · status: approved
 - GEM IMG | IMG (auto)
 - SGI RGB | Silicon Graphics Image | SGI (auto)
 - VML | Vector Markup Language (auto)
-- MacPaint (auto)
+- CDR (auto)
+- PGM (auto)
+- APNG (auto)
 
 ## Race condition
 - FLIF | Free Lossless Image Format (auto)
@@ -52,10 +52,6 @@ id: image-file-format · domain: everyday-computing · status: approved
 - BPG | Better Portable Graphics (auto)
 - XCF | XCF (file format) (auto)
 - AVS (auto)
-- DEGAS (auto)
-- CDR (auto)
-- PGM (auto)
-- APNG (auto)
 
 ## Heisenbug
 - PICT | PICtor PIC | PICtor PIC image format (auto)
@@ -92,6 +88,10 @@ id: image-file-format · domain: everyday-computing · status: approved
 - PlayStation TIM (auto)
 - SPIFF (auto)
 - PAM (auto)
+- WPG | WordPerfect Graphics (auto)
+- AI (auto)
+- MacPaint (auto)
+- DEGAS (auto)
 
 ## Bit Flip
 - Farbfeld

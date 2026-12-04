@@ -29,11 +29,8 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - Bulldozer (auto)
 
 ## Memory leak
-- Stanford MIPS (auto)
 - Xtensa | Tensilica Xtensa (auto)
 - MicroBlaze | Xilinx MicroBlaze (auto)
-- Golden Cove (auto)
-- Firestorm (auto)
 
 ## Race condition
 - 65816 | 65C816 (auto)
@@ -46,6 +43,7 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - Motorola 68020 | 68020 | MC68020 (auto)
 - NEORV32 (auto)
 - Ricoh 2A03 (auto)
+- Golden Cove (auto)
 
 ## Heisenbug
 - Fairchild F8 (auto)
@@ -109,6 +107,8 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - TILE64 | Tilera TILE64 (auto)
 - Motorola 88110 | MC88110 (auto)
 - Signetics 2650 | 2650 (auto)
+- Stanford MIPS (auto)
+- Firestorm (auto)
 
 ## Bit Flip
 - LR35902

@@ -45,11 +45,7 @@ id: computer-port · domain: everyday-computing · status: approved
 - D-subminiature | D-subminiature military | D-subminiature (professional audio) (auto)
 - Registered jack (auto)
 - XLR | XLR connector | XLR3 | Cannon connector | XLR plug (auto)
-- Edison plug | NEMA 1-15 (auto)
-- LC connector (auto)
-- SC connector (auto)
-- ST connector (auto)
-- Apple 30-pin dock connector (auto)
+- 12VHPWR (auto)
 
 ## Race condition
 - DIN connector (auto)
@@ -62,7 +58,6 @@ id: computer-port · domain: everyday-computing · status: approved
 - SMA connector | SubMiniature version A (auto)
 - Parallel ATA | PATA (auto)
 - PL-259 | UHF connector (auto)
-- 12VHPWR (auto)
 
 ## Heisenbug
 - DB13W3 (auto)
@@ -125,6 +120,11 @@ id: computer-port · domain: everyday-computing · status: approved
 - Winchester connector (auto)
 - SFF-8482 (auto)
 - Surface Connect (auto)
+- Edison plug | NEMA 1-15 (auto)
+- LC connector (auto)
+- SC connector (auto)
+- ST connector (auto)
+- Apple 30-pin dock connector (auto)
 
 ## Bit Flip
 - Concentric twinax connector

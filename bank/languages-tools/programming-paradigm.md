@@ -35,14 +35,13 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - combinatory logic (auto)
 - answer set programming (auto)
 - Tacit programming (auto)
-- reflective programming (auto)
 
 ## Race condition
 - communicating sequential processes | CSP (auto)
 - Inductive logic programming | ILP (auto)
 - generative programming (auto)
 - reversible programming | reversible computing (auto)
-- Stack-oriented programming (auto)
+- reflective programming (auto)
 
 ## Heisenbug
 - Concurrent constraint logic programming (auto)
@@ -97,6 +96,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Abductive logic programming (auto)
 - Membrane computing (auto)
 - Array programming | Array-oriented | array language (auto)
+- Stack-oriented programming (auto)
 
 ## Bit Flip
 - Choreographic programming

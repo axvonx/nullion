@@ -18,9 +18,8 @@
 
 - **XForms** (Memory leak today) — wiki XForms: 965 -> 147 readers a month
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **Mallard** — article Mallard, 22,933 readers a month; queries ['mallard + yelp']
 
 ## 6. Answers no query can find (0)
 

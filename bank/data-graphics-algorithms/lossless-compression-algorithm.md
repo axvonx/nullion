@@ -44,7 +44,6 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - WavPack (auto)
 - JBIG2 (auto)
 - Apple Lossless (auto)
-- CCITT Group 4 (auto)
 
 ## Heisenbug
 - LZRW (auto)
@@ -120,6 +119,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - LZS | LZS (Lempel-Ziv-Stac) | Lempel-Ziv-Stac (auto)
 - WMA Lossless | Windows Media Audio 9 Lossless (auto)
 - JPEG-LS (auto)
+- CCITT Group 4 (auto)
 
 ## Bit Flip
 - Tunstall coding

@@ -33,12 +33,10 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Conroe (auto)
 - Penryn (auto)
 
-## Memory leak
-- Yonah (auto)
-
 ## Race condition
 - Knights Landing | KNL (auto)
 - P6 (auto)
+- Panther Lake (auto)
 
 ## Heisenbug
 - Willamette (auto)
@@ -66,7 +64,6 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Cooper Lake (auto)
 - Lion Cove (auto)
 - Nova Lake (auto)
-- Panther Lake (auto)
 - Sunny Cove (auto)
 - Willow Cove (auto)
 - Banias (auto)
@@ -77,6 +74,7 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Redwood Cove (auto)
 - Goldmont Plus (auto)
 - Gracemont (auto)
+- Yonah (auto)
 
 ## Bit Flip
 - Larrabee

@@ -35,12 +35,12 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - alpha-beta pruning | alpha-beta | Alpha–beta pruning | αβ pruning | AB pruning (auto)
 - Monte Carlo tree search | MCTS (auto)
 - AlphaZero (auto)
+- wander behaviour (auto)
 
 ## Memory leak
 - negamax (auto)
 - bitboard (auto)
 - Rete | Rete algorithm (auto)
-- Nash equilibrium solver (auto)
 - Recast/Detour | Recast Navigation (auto)
 
 ## Race condition
@@ -49,7 +49,6 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Proximal Policy Optimization | proximal policy optimisation | PPO (auto)
 - CMA-ES | Covariance Matrix Adaptation Evolution Strategy (auto)
 - Deep Deterministic Policy Gradient | DDPG (auto)
-- MuZero (auto)
 
 ## Heisenbug
 - B* (auto)
@@ -101,7 +100,8 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - OpenAI Gym-style environments (auto)
 - behavior selection algorithm | behaviour selection algorithm (auto)
 - Radiant AI (auto)
-- wander behaviour (auto)
+- Nash equilibrium solver (auto)
+- MuZero (auto)
 
 ## Bit Flip
 - proof-number search | PNS

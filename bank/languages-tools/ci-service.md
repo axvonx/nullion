@@ -43,6 +43,7 @@ id: ci-service · domain: languages-tools · status: approved
 - buddybuild (auto)
 - QuickBuild (auto)
 - Zuul | Zuul CI (auto)
+- Forgejo Actions (auto)
 
 ## Heisenbug
 - Apache Continuum (auto)
@@ -66,7 +67,6 @@ id: ci-service · domain: languages-tools · status: approved
 - Woodpecker CI (auto)
 - Laminar (auto)
 - Harness CI (auto)
-- Forgejo Actions (auto)
 - Taskcluster (auto)
 - Dagger (auto)
 - Appcircle (auto)

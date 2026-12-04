@@ -29,16 +29,14 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Navi | AMD Navi (auto)
 - Bifrost | Arm Bifrost (auto)
 - Polaris | AMD Polaris (auto)
+- Rubin | NVIDIA Rubin (auto)
 
 ## Memory leak
 - Feynman | NVIDIA Feynman (auto)
-- Rubin | NVIDIA Rubin (auto)
 - PowerVR SGX (auto)
 
 ## Race condition
 - Knights Landing | KNL (auto)
-- R100 | Radeon R100 (auto)
-- Graphcore IPU (auto)
 - Latte (auto)
 - ATI Rage | Rage (auto)
 
@@ -85,6 +83,8 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - TeraScale (auto)
 - Kelvin (auto)
 - Graphics Synthesizer (auto)
+- R100 | Radeon R100 (auto)
+- Graphcore IPU (auto)
 
 ## Bit Flip
 - Rankine

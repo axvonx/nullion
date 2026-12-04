@@ -16,9 +16,6 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Quick Search | Sunday algorithm (auto)
 - Aho-Corasick | Aho–Corasick algorithm | Aho-Corasick algorithm (auto)
 
-## Race condition
-- Burrows-Wheeler search (auto)
-
 ## Heisenbug
 - Apostolico-Giancarlo | Apostolico–Giancarlo algorithm | Apostolico-Giancarlo algorithm (auto)
 - FM-index (auto)
@@ -70,6 +67,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - SA-IS | Nong-Zhang-Chan (auto)
 - Two-way string-matching | Two-way string-matching algorithm | Two-Way algorithm | Crochemore-Perrin (auto)
 - Bitap | Bitap algorithm | Baeza-Yates-Gonnet (auto)
+- Burrows-Wheeler search (auto)
 
 ## Bit Flip
 - Zhu-Takaoka | Zhu–Takaoka string matching algorithm | Zhu-Takaoka string matching algorithm

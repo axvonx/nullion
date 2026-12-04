@@ -41,7 +41,6 @@ id: video-game-console · domain: everyday-computing · status: approved
 - Nintendo DSi | DSi (auto)
 - NES Classic Edition (auto)
 - Super NES Classic Edition (auto)
-- Atari Home Pong (auto)
 
 ## Memory leak
 - 3DO | 3DO Interactive Multiplayer (auto)
@@ -74,6 +73,7 @@ id: video-game-console · domain: everyday-computing · status: approved
 - Color TV-Game (auto)
 - CD-i | Philips CD-i (auto)
 - WonderSwan (auto)
+- N-Gage (auto)
 
 ## Race condition
 - Amiga CD32 | CD32 (auto)
@@ -109,7 +109,6 @@ id: video-game-console · domain: everyday-computing · status: approved
 - Sega Pico (auto)
 - LaserActive | Pioneer LaserActive (auto)
 - WonderSwan Color (auto)
-- N-Gage (auto)
 
 ## Heisenbug
 - Super Cassette Vision | Epoch Super Cassette Vision (auto)
@@ -214,6 +213,7 @@ id: video-game-console · domain: everyday-computing · status: approved
 - Videosmart (auto)
 - Benesse Pocket Challenge V2 (auto)
 - Mattel Intellivision II (auto)
+- Atari Home Pong (auto)
 
 ## Bit Flip
 - Barcode Battler

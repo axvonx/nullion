@@ -7,10 +7,10 @@
 | off-by-one | 9 (15%) | 9 | 0 |
 | npe | 14 (23%) | 14 | 0 |
 | leak | 0 (0%) | 0 | 0 |
-| race | 1 (2%) | 1 | 0 |
-| heisenbug | 36 (60%) | 36 | 0 |
+| race | 2 (3%) | 1 | 0 |
+| heisenbug | 35 (58%) | 36 | 0 |
 
-Same tier as today: 60/60 (100%).
+Same tier as today: 59/60 (98%).
 
 ## Off-by-one (9)
 
@@ -24,12 +24,16 @@ Same tier as today: 60/60 (100%).
 
 
 
-## Race condition (1)
+## Race condition (2)
 
-451 Unavailable For Legal Reasons 1.5 [2906c 0q 0f 0s]
+402 Payment Required 1.5 [0c 0q 0f 0s], 451 Unavailable For Legal Reasons 1.5 [2906c 0q 0f 0s]
 
-## Heisenbug (36)
+## Heisenbug (35)
 
-300 Multiple Choices 2.0 [0c 0q 0f 0s], 413 Content Too Large 1.9 [0c 0q 0f 0s], 307 Temporary Redirect 1.9 [0c 0q 0f 0s], 406 Not Acceptable 1.8 [0c 0q 0f 0s], 415 Unsupported Media Type 1.8 [0c 0q 0f 0s], 303 See Other 1.8 [0c 0q 0f 0s], 100 Continue 1.7 [0c 0q 0f 0s], 414 URI Too Long 1.7 [0c 0q 0f 0s], 412 Precondition Failed 1.5 [0c 0q 0f 0s], 101 Switching Protocols 1.5 [0c 0q 0f 0s], 402 Payment Required 1.5 [0c 0q 0f 0s], 416 Range Not Satisfiable 1.4 [0c 0q 0f 0s], 407 Proxy Authentication Required 1.3 [0c 0q 0f 0s], 505 HTTP Version Not Supported 1.3 [0c 0q 0f 0s], 421 Misdirected Request 1.3 [0c 0q 0f 0s], 507 Insufficient Storage 1.2 [0c 0q 0f 0s], 411 Length Required 1.2 [0c 0q 0f 0s], 308 Permanent Redirect 1.1 [0c 0q 0f 0s], 426 Upgrade Required 1.1 [0c 0q 0f 0s], 428 Precondition Required 1.1 [0c 0q 0f 0s], 417 Expectation Failed 1.0 [0c 0q 0f 0s], 423 Locked 1.0 [0c 0q 0f 0s], 431 Request Header Fields Too Large 0.9 [0c 0q 0f 0s], 103 Early Hints 0.9 [0c 0q 0f 0s], 205 Reset Content 0.8 [0c 0q 0f 0s], 203 Non-Authoritative Information 0.8 [0c 0q 0f 0s], 424 Failed Dependency 0.8 [0c 0q 0f 0s], 511 Network Authentication Required 0.8 [0c 0q 0f 0s], 207 Multi-Status 0.8 [0c 0q 0f 0s], 102 Processing 0.7 [0c 0q 0f 0s], 508 Loop Detected 0.6 [0c 0q 0f 0s], 425 Too Early 0.6 [0c 0q 0f 0s], 510 Not Extended 0.6 [0c 0q 0f 0s], 506 Variant Also Negotiates 0.5 [0c 0q 0f 0s], 208 Already Reported 0.5 [0c 0q 0f 0s], 305 Use Proxy 0.4 [0c 0q 0f 0s]
+300 Multiple Choices 2.0 [0c 0q 0f 0s], 413 Content Too Large 1.9 [0c 0q 0f 0s], 307 Temporary Redirect 1.9 [0c 0q 0f 0s], 406 Not Acceptable 1.8 [0c 0q 0f 0s], 415 Unsupported Media Type 1.8 [0c 0q 0f 0s], 303 See Other 1.8 [0c 0q 0f 0s], 100 Continue 1.7 [0c 0q 0f 0s], 414 URI Too Long 1.7 [0c 0q 0f 0s], 412 Precondition Failed 1.5 [0c 0q 0f 0s], 101 Switching Protocols 1.5 [0c 0q 0f 0s], 416 Range Not Satisfiable 1.4 [0c 0q 0f 0s], 407 Proxy Authentication Required 1.3 [0c 0q 0f 0s], 505 HTTP Version Not Supported 1.3 [0c 0q 0f 0s], 421 Misdirected Request 1.3 [0c 0q 0f 0s], 507 Insufficient Storage 1.2 [0c 0q 0f 0s], 411 Length Required 1.2 [0c 0q 0f 0s], 308 Permanent Redirect 1.1 [0c 0q 0f 0s], 426 Upgrade Required 1.1 [0c 0q 0f 0s], 428 Precondition Required 1.1 [0c 0q 0f 0s], 417 Expectation Failed 1.0 [0c 0q 0f 0s], 423 Locked 1.0 [0c 0q 0f 0s], 431 Request Header Fields Too Large 0.9 [0c 0q 0f 0s], 103 Early Hints 0.9 [0c 0q 0f 0s], 205 Reset Content 0.8 [0c 0q 0f 0s], 203 Non-Authoritative Information 0.8 [0c 0q 0f 0s], 424 Failed Dependency 0.8 [0c 0q 0f 0s], 511 Network Authentication Required 0.8 [0c 0q 0f 0s], 207 Multi-Status 0.8 [0c 0q 0f 0s], 102 Processing 0.7 [0c 0q 0f 0s], 508 Loop Detected 0.6 [0c 0q 0f 0s], 425 Too Early 0.6 [0c 0q 0f 0s], 510 Not Extended 0.6 [0c 0q 0f 0s], 506 Variant Also Negotiates 0.5 [0c 0q 0f 0s], 208 Already Reported 0.5 [0c 0q 0f 0s], 305 Use Proxy 0.4 [0c 0q 0f 0s]
+
+## Recency: lifted one tier by a rise in the last two years
+
+- 402 Payment Required: Heisenbug -> Race condition — hn "http 402": 23 in the two years to 2024-12, 93 since (73 of them in the last 12 months), by 17 people before and 77 since in 84 threads
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

@@ -15,7 +15,6 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 ## Memory leak
 - Agda | Agda (programming language) | Agda type theory | Agda's type theory (auto)
 - Calculus of Inductive Constructions | CIC | Coq | Coq's CIC | Coq calculus (auto)
-- zk-SNARK (auto)
 - Isabelle/HOL | Isabelle | HOL (auto)
 - Cubical type theory (auto)
 - Spartan (auto)
@@ -23,7 +22,7 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 
 ## Race condition
 - Calculus of Constructions | CoC (auto)
-- Nullstellensatz certificates | Nullstellensatz proof system (auto)
+- zk-SNARK (auto)
 
 ## Heisenbug
 - System U (auto)
@@ -93,6 +92,7 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Extended Frege system (auto)
 - Separation logic | Reynolds separation logic | Concurrent separation logic (auto)
 - Automath (auto)
+- Nullstellensatz certificates | Nullstellensatz proof system (auto)
 
 ## Bit Flip
 - Cirquent calculus

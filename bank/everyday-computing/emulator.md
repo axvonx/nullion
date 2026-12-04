@@ -22,7 +22,6 @@ id: emulator · domain: everyday-computing · status: approved
 - FCEUX | FCE Ultra (auto)
 - mGBA (auto)
 - EPSXe | ePSXe PlayStation (auto)
-- Gens | Gens/GS (auto)
 - PCSX (auto)
 - Mupen64 (auto)
 - Snes9x (auto)
@@ -35,7 +34,6 @@ id: emulator · domain: everyday-computing · status: approved
 - melonDS (auto)
 - 86Box (auto)
 - Xenia (auto)
-- Kega Fusion (auto)
 
 ## Race condition
 - Mednafen (auto)
@@ -53,7 +51,6 @@ id: emulator · domain: everyday-computing · status: approved
 - VICE | Versatile Commodore Emulator | WinVICE (auto)
 - Atari800 (auto)
 - Dynamips (auto)
-- SheepShaver (auto)
 - Mesen (auto)
 - DOSBox-X (auto)
 
@@ -99,6 +96,9 @@ id: emulator · domain: everyday-computing · status: approved
 - Gambatte (auto)
 - UltraHLE (auto)
 - Virtual Jaguar (auto)
+- Gens | Gens/GS (auto)
+- Kega Fusion (auto)
+- SheepShaver (auto)
 
 ## Bit Flip
 - PearPC

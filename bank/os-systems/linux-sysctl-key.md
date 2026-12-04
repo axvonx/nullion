@@ -35,9 +35,6 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 - vm.min_free_kbytes | min_free_kbytes (auto)
 - net.core.default_qdisc | default_qdisc (auto)
 - fs.nr_open (auto)
-
-## Race condition
-- kernel.io_uring_disabled (auto)
 - kernel.ctrl-alt-del (auto)
 
 ## Heisenbug
@@ -91,6 +88,7 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 - net.core.bpf_jit_enable | bpf_jit_enable (auto)
 - kernel.hardlockup_panic | /proc/sys/kernel/hardlockup_panic (auto)
 - kernel.unknown_nmi_panic | /proc/sys/kernel/unknown_nmi_panic (auto)
+- kernel.io_uring_disabled (auto)
 
 ## Bit Flip
 - net.ipv4.vs.sync_qlen_max | /proc/sys/net/ipv4/vs/sync_qlen_max

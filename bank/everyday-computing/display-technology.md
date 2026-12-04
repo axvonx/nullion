@@ -33,8 +33,6 @@ id: display-technology · domain: everyday-computing · status: approved
 - Vacuum fluorescent display | VFD | vacuum fluorescent (auto)
 - MicroLED | µLED | uLED (auto)
 - Trinitron | Sony Trinitron (auto)
-- Electrophoretic display | EPD (auto)
-- Numitron (auto)
 
 ## Heisenbug
 - Electrowetting | EWD (auto)
@@ -88,6 +86,8 @@ id: display-technology · domain: everyday-computing · status: approved
 - Crystal LED (auto)
 - WOLED (auto)
 - D-ILA | Direct-drive image light amplifier (auto)
+- Electrophoretic display | EPD (auto)
+- Numitron (auto)
 
 ## Bit Flip
 - Charactron

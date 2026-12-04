@@ -21,15 +21,12 @@ id: historical-cipher · domain: hardware-security-history · status: approved
   note: The Hebrew substitution that maps the alphabet onto itself reversed, found in the Book of Jeremiah.
 - Rail fence cipher | railfence | zigzag cipher (auto)
   note: A transposition that writes the message in a zigzag across rows, then reads it off row by row.
-- Keyword cipher (auto)
 - Enigma I (auto)
 
 ## Memory leak
 - Autokey cipher | autokey (auto)
 - Pigpen cipher | pigpen | Freemason cipher (auto)
 - Lorenz cipher | Lorenz machine | Lorenz SZ40 | Tunny (auto)
-- Homophonic substitution cipher (auto)
-- Double transposition cipher (auto)
 
 ## Race condition
 - Baconian cipher | Bacon's cipher | Bacon cipher (auto)
@@ -38,7 +35,6 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Purple cipher | Purple machine | Angooki Taipu B (auto)
 - Book cipher | book code (auto)
 - Tap code (auto)
-- Null cipher | Null (auto)
 - Copiale cipher (auto)
 
 ## Heisenbug
@@ -97,6 +93,10 @@ id: historical-cipher · domain: hardware-security-history · status: approved
   note: The German WWI field cipher of a Polybius square plus transposition, broken by Painvin in 1918.
 - Trithemius cipher | Trithemius (auto)
 - Route cipher | Route (auto)
+- Keyword cipher (auto)
+- Homophonic substitution cipher (auto)
+- Double transposition cipher (auto)
+- Null cipher | Null (auto)
 
 ## Bit Flip
 - M-209 | Hagelin M-209 | Hagelin cipher machine

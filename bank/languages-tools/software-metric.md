@@ -5,6 +5,7 @@ id: software-metric · domain: languages-tools · status: approved
 ## Off-by-one
 - lines of code | LOC | SLOC | source lines of code (auto)
 - code coverage | test coverage (auto)
+- error rate (auto)
 
 ## Works on my machine
 - Weissman score
@@ -46,15 +47,11 @@ id: software-metric · domain: languages-tools · status: approved
 - Cohesion Among Methods of Class | CAMC (auto)
 - Maintainability Index | MI score (auto)
 - statement coverage (auto)
-- error rate (auto)
-
-## Memory leak
 - function coverage (auto)
 - burndown (auto)
 
 ## Race condition
 - Apdex | Application Performance Index (auto)
-- Mutation score (auto)
 - LCOM | lack of cohesion of methods (auto)
 
 ## Heisenbug
@@ -91,6 +88,7 @@ id: software-metric · domain: languages-tools · status: approved
 - Feature Points (auto)
 - Henry-Kafura information flow (auto)
 - Halstead volume (auto)
+- Mutation score (auto)
 
 ## Bit Flip
 - DSQI | design structure quality index

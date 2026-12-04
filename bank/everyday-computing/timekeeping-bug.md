@@ -14,8 +14,6 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - 2012 leap second | leap second 2012 | 2012 leap second bug | June 2012 leap second (auto)
 - Cloudflare 2017 leap second (auto)
 - Zune leap-year freeze | Zune bug | Zune 30 bug | Zune leap year bug | Zune freeze (auto)
-
-## Memory leak
 - 2106 problem (auto)
 
 ## Heisenbug

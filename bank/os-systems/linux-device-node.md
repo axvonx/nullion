@@ -39,17 +39,7 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/input/mouse0 | /dev/input/mouse1 (auto)
 
 ## Memory leak
-- /dev/ppp (auto)
 - /dev/uinput | uinput | /dev/input/uinput (auto)
-- /dev/btrfs-control (auto)
-- /dev/infiniband/uverbs0 | /dev/infiniband/uverbs1 (auto)
-- /dev/tpm (auto)
-- /dev/psaux (auto)
-- /dev/3dfx (auto)
-
-## Race condition
-- /dev/agpgart (auto)
-- /dev/dri/card0 | /dev/dri/card1 | card0 (auto)
 
 ## Heisenbug
 - /dev/crash (auto)
@@ -128,6 +118,14 @@ id: linux-device-node · domain: os-systems · status: approved
   note: Kernel virtual memory as a file, finally removed from Linux in 5.13.
 - /dev/kmsg (auto)
   note: The kernel log buffer: reads follow printk records, writes inject new ones.
+- /dev/ppp (auto)
+- /dev/btrfs-control (auto)
+- /dev/infiniband/uverbs0 | /dev/infiniband/uverbs1 (auto)
+- /dev/tpm (auto)
+- /dev/psaux (auto)
+- /dev/3dfx (auto)
+- /dev/agpgart (auto)
+- /dev/dri/card0 | /dev/dri/card1 | card0 (auto)
 
 ## Bit Flip
 - /dev/scanners/cuecat

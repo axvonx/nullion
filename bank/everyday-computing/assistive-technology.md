@@ -41,7 +41,6 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Liblouis (auto)
 - BRLTTY | Braille TTY (auto)
 - Switch Control | macOS Switch Control (auto)
-- Tobii Communicator (auto)
 
 ## Heisenbug
 - Window-Eyes (auto)
@@ -112,6 +111,7 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Tobii Pathfinder (auto)
 - Grid 3 (auto)
 - LAMP Words for Life (auto)
+- Tobii Communicator (auto)
 
 ## Bit Flip
 - Gnopernicus

@@ -47,12 +47,12 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Shared-nothing architecture (auto)
 - Presentation-Domain-Data Layering (auto)
 - Hexagonal architecture | Ports and adapters | hexagonal | ports & adapters (auto)
+- Two-tier architecture (auto)
+- Enterprise service bus (auto)
 
 ## Memory leak
 - Passive view | Passive View pattern (auto)
 - Hierarchical model-view-controller | HMVC (auto)
-- Two-tier architecture (auto)
-- Enterprise service bus (auto)
 
 ## Race condition
 - Model-View-Intent | MVI (auto)

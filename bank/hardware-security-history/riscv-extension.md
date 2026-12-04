@@ -18,6 +18,7 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - H | Hypervisor | H extension (auto)
+- Zk | Scalar Cryptography (auto)
 
 ## Heisenbug
 - Zbkb (auto)
@@ -86,7 +87,6 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 - Sstc | Supervisor-mode Timer Interrupts (auto)
 - Q | Quad-Precision Floating-Point | Q extension (auto)
 - P extension (auto)
-- Zk | Scalar Cryptography (auto)
 
 ## Bit Flip
 - Zimop

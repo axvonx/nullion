@@ -97,7 +97,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Bitboard (auto)
 - MinHash (auto)
 - Routing table (auto)
-- perfect hash table (auto)
 - file allocation table (auto)
 
 ## Race condition
@@ -156,8 +155,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - SimHash (auto)
 - Leftist tree (auto)
 - Distributed hash table (auto)
-- inverted page table (auto)
-- inode table (auto)
 
 ## Heisenbug
 - skew heap
@@ -347,6 +344,9 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Dynamic perfect hash table (auto)
 - AND-OR tree (auto)
 - Alternating decision tree (auto)
+- perfect hash table (auto)
+- inverted page table (auto)
+- inode table (auto)
 
 ## Bit Flip
 - fusion tree

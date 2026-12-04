@@ -18,7 +18,6 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - YUV | YUV color | YUV color space (auto)
 
 ## Memory leak
-- PAL/SECAM | pal_secam (auto)
 - NTSC | NTSC color | NTSC 1953 | National Television System Committee (auto)
 - Oklab | Oklab color space (auto)
 
@@ -84,6 +83,7 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - Hunter Lab (auto)
 - P3-D65 (auto)
 - ICtCp (auto)
+- PAL/SECAM | pal_secam (auto)
 
 ## Bit Flip
 - IgPgTg

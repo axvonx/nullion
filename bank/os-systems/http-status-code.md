@@ -35,6 +35,7 @@ id: http-status-code · domain: os-systems · status: approved
 
 ## Race condition
 - 451 Unavailable For Legal Reasons | 451 | Unavailable For Legal Reasons (auto)
+- 402 Payment Required | 402 | Payment Required (auto)
 
 ## Heisenbug
 - 303 See Other | 303 | See Other (auto)
@@ -50,7 +51,6 @@ id: http-status-code · domain: os-systems · status: approved
 - 505 HTTP Version Not Supported | 505 | HTTP Version Not Supported (auto)
 - 100 Continue | 100 | Continue (auto)
 - 307 Temporary Redirect | 307 | Temporary Redirect (auto)
-- 402 Payment Required | 402 | Payment Required (auto)
 - 413 Content Too Large | 413 | Content Too Large | Payload Too Large | Request Entity Too Large (auto)
 - 415 Unsupported Media Type | 415 | Unsupported Media Type (auto)
 - 103 Early Hints | 103 | Early Hints (auto)

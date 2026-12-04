@@ -90,7 +90,7 @@
 - **Yellow Dog Linux** (Heisenbug today) — hn "yellow dog linux": 6 in the two years to 2024-12, 23 since (14 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Zorin OS** (Memory leak today) — hn "zorin": 98 in the two years to 2024-12, 233 since (54 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (37)
+## 4. Fallen (report only, by the owner's rule) (36)
 
 - **Red Hat Enterprise Linux** (Null pointer exception today) — hn "rhel": 2,739 -> 976
 - **CentOS** (Null pointer exception today) — hn "centos": 1,644 -> 417
@@ -124,7 +124,6 @@
 - **Remix OS** (Heisenbug today) — wiki Remix_OS: 1,509 -> 383 readers a month
 - **LXLE Linux** (Heisenbug today) — wiki LXLE_Linux: 1,292 -> 357 readers a month
 - **GNU Guix System** (Heisenbug today) — hn "guix system": 99 -> 39
-- **Newton OS** (Heisenbug today) — wiki Newton_OS: 2,178 -> 633 readers a month
 - **Apple SOS** (Heisenbug today) — hn "sos + apple": 106 -> 32
 - **ChorusOS** (Heisenbug today) — wiki ChorusOS: 559 -> 160 readers a month
 - **Zeroshell** (Heisenbug today) — wiki Zeroshell: 612 -> 132 readers a month

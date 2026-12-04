@@ -8,7 +8,7 @@
 
 ## 2. Risen, but already in the head: no lift (1)
 
-- **Mermaid** (Null pointer exception today) — hn "mermaid diagrams": 68 in the two years to 2024-12, 243 since (171 of them in the last 12 months), by 56 people before and 197 since in 194 threads
+- **Mermaid** (Null pointer exception today) — hn "mermaid diagrams": 68 in the two years to 2024-12, 243 since (171 of them in the last 12 months), by 56 people before and 197 since in 194 threads; wiki Mermaid_(software): no recorded readers in 2024-11 under this or a former title, 4,287 a month now
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (11)
 
@@ -24,7 +24,7 @@
 - **XBase** (Memory leak today) — hn "xbase": 12 in the two years to 2024-12, 41 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **XSLT** (Null pointer exception today) — hn "xslt": 588 in the two years to 2024-12, 1,827 since (274 of them in the last 12 months), by 377 people before and 850 since in 247 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (14)
+## 4. Fallen (report only, by the owner's rule) (13)
 
 - **Gnuplot** (Null pointer exception today) — hn "gnuplot": 184 -> 74
 - **Jsonnet** (Null pointer exception today) — hn "jsonnet": 247 -> 92
@@ -35,7 +35,6 @@
 - **PRQL** (Memory leak today) — hn "prql": 376 -> 104
 - **Pkl** (Memory leak today) — hn "pkl + configuration": 51 -> 18
 - **IMacros** (Memory leak today) — wiki IMacros: 839 -> 211 readers a month
-- **XBase** (Memory leak today) — wiki XBase: 976 -> 285 readers a month
 - **Dhall** (Memory leak today) — hn "dhall": 184 -> 72
 - **BNF** (Memory leak today) — hn "bnf + grammar": 91 -> 34
 - **SCons** (Race condition today) — hn "scons": 77 -> 24

@@ -21,6 +21,7 @@ id: error-code · domain: hardware-security-history · status: approved
 - Modulus 11 (auto)
 - CRC-64 (auto)
 - Cksum | POSIX checksum (auto)
+- CRC-16-CCITT (auto)
 
 ## Memory leak
 - Adler-32 | Adler checksum (auto)
@@ -29,8 +30,6 @@ id: error-code · domain: hardware-security-history · status: approved
 - Low-density parity-check code | LDPC | LDPC code | low-density parity-check (auto)
 - BCH code | BCH | Bose-Chaudhuri-Hocquenghem (auto)
 - Binary Golay code | Golay code | Golay (auto)
-- CRC-16-CCITT (auto)
-- CRC-12 (auto)
 
 ## Heisenbug
 - Alternant code (auto)
@@ -101,6 +100,7 @@ id: error-code · domain: hardware-security-history · status: approved
 - Damm algorithm | Damm (auto)
 - Fountain code (auto)
 - Verhoeff algorithm | Verhoeff | Verhoeff check | Verhoeff checksum (auto)
+- CRC-12 (auto)
 
 ## Bit Flip
 - Hagelbarger code

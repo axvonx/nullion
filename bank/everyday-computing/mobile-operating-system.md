@@ -37,6 +37,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Nura | Nura (operating system) (auto)
 - Series 40 | S40 (auto)
 - GEOS | GEOS (16-bit operating system) (auto)
+- Windows RT (auto)
 
 ## Race condition
 - S60 | S60 (software platform) (auto)
@@ -44,7 +45,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - BlackBerry OS | BB OS (auto)
 - CalyxOS (auto)
 - Series 30 | Nokia Series 30 | Series 30+ (auto)
-- Windows RT (auto)
+- /e/ | /e/ (operating system) (auto)
 
 ## Heisenbug
 - Mer | Mer (software distribution) (auto)
@@ -60,7 +61,6 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - BlackBerry Tablet OS | PlayBook OS (auto)
 - Replicant | Replicant (operating system) (auto)
 - CopperheadOS (auto)
-- /e/ | /e/ (operating system) (auto)
 - EPOC | EPOC (operating system) (auto)
 - LuneOS (auto)
 - Mobian (auto)

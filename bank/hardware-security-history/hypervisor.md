@@ -28,10 +28,8 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - Microsoft Virtual Server | Virtual Server | MS Virtual Server (auto)
 - Oracle VM Server | Oracle VM | OVM Server | OVM (auto)
 - HAXM | Hardware Accelerated Execution Manager (auto)
-- QNX Hypervisor (auto)
 
 ## Race condition
-- Nutanix AHV | AHV | Acropolis Hypervisor (auto)
 - Firecracker | AWS Firecracker | Firecracker VMM (auto)
 - XCP-ng (auto)
 
@@ -73,6 +71,8 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - Virtual Iron (auto)
 - xhyve (auto)
 - VM/ESA | IBM VM/ESA (auto)
+- QNX Hypervisor (auto)
+- Nutanix AHV | AHV | Acropolis Hypervisor (auto)
 
 ## Bit Flip
 - Denali

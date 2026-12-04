@@ -38,6 +38,7 @@ id: template-engine · domain: languages-tools · status: approved
 - Text::Template (auto)
 - Genshi (auto)
 - Closure Templates | Google Closure Templates (auto)
+- Emblem.js (auto)
 
 ## Race condition
 - MiniJinja (auto)
@@ -80,7 +81,6 @@ id: template-engine · domain: languages-tools · status: approved
 - Chameleon (auto)
 - Plates (auto)
 - Squirrelly (auto)
-- Emblem.js (auto)
 
 ## Bit Flip
 - WebMacro

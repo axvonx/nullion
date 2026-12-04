@@ -32,7 +32,6 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 ## Race condition
 - LGA 2066 | Socket 2066 (auto)
 - LGA 1954 (auto)
-- Socket rPGA988B | rPGA988B (auto)
 
 ## Heisenbug
 - LGA 1248 (auto)
@@ -90,6 +89,7 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - sWRX8 | Socket sWRX8 (auto)
 - P | Socket P (auto)
 - Super Socket 7 | Socket Super 7 (auto)
+- Socket rPGA988B | rPGA988B (auto)
 
 ## Bit Flip
 - PAC418

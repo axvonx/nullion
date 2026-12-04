@@ -15,6 +15,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - beta testing | beta test | beta tests (auto)
 - white-box testing | glass box testing | clear box testing (auto)
 - stress testing | stress test | stress tests (auto)
+- Alpha testing (auto)
 
 ## Works on my machine
 - mutation testing | mutation analysis | mutation test
@@ -74,19 +75,17 @@ id: testing-technique · domain: languages-tools · status: approved
 - playtest (auto)
 - Use case testing (auto)
 - fault injection | error injection | fault injection testing (auto)
-- Alpha testing (auto)
+- Function coverage (auto)
 
 ## Memory leak
 - Symbolic execution | symbolic execution testing (auto)
 - Model checking (auto)
-- Function coverage (auto)
 
 ## Race condition
 - modified condition/decision coverage | MC/DC (auto)
 - pseudolocalization (auto)
 - Fault tree analysis | FTA (auto)
 - model-based testing | MBT (auto)
-- Shadow testing (auto)
 
 ## Heisenbug
 - lazy systematic unit testing (auto)
@@ -125,6 +124,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - Spike testing (auto)
 - Data-flow testing (auto)
 - Approval testing (auto)
+- Shadow testing (auto)
 
 ## Bit Flip
 - X-machine testing | stream X-machine testing | Stream X-Machine

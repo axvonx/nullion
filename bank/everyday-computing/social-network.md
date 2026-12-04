@@ -51,10 +51,11 @@ id: social-network · domain: everyday-computing · status: approved
 - AngelList | Wellfound (auto)
 - Whisper (auto)
 - Diaspora | Diaspora (social network) (auto)
+- Xiaohongshu | Little Red Book (auto)
+- Google Buzz (auto)
 
 ## Memory leak
 - Loopt (auto)
-- Xiaohongshu | Little Red Book (auto)
 - ConnectU (auto)
 - Odnoklassniki | OK.ru (auto)
 - Spaces | Spaces (social network) (auto)
@@ -69,7 +70,6 @@ id: social-network · domain: everyday-computing · status: approved
 - Koo | Koo (social network) (auto)
 - Twine | Twine (social network) (auto)
 - Gaia Online (auto)
-- Gaydar | Gaydar (website) (auto)
 - Scruff (auto)
 - Viva Engage (auto)
 - Kuaishou | Kwai (auto)
@@ -89,8 +89,7 @@ id: social-network · domain: everyday-computing · status: approved
 - Cara (auto)
 - Pump.io (auto)
 - Dubsmash (auto)
-- Google Buzz (auto)
-- 500px (auto)
+- Moltbook (auto)
 
 ## Heisenbug
 - Ryze (auto)
@@ -192,7 +191,6 @@ id: social-network · domain: everyday-computing · status: approved
 - RallyPoint (auto)
 - ReverbNation (auto)
 - Ellevate Network | Ellevate (auto)
-- Moltbook (auto)
 - Untappd (auto)
 - Tencent Weibo (auto)
 - Dodgeball | Dodgeball (service) (auto)
@@ -218,6 +216,8 @@ id: social-network · domain: everyday-computing · status: approved
 - Douban (auto)
 - Tuenti (auto)
 - BlackPlanet (auto)
+- Gaydar | Gaydar (website) (auto)
+- 500px (auto)
 
 ## Bit Flip
 - Plazes

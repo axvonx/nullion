@@ -36,7 +36,6 @@ id: design-principle · domain: languages-tools · status: approved
 - Principle of locality | Locality of reference (auto)
 - Acyclic dependencies principle | ADP (auto)
 - Package principles (auto)
-- Natural mapping | Natural mapping (interface design) (auto)
 - Twelve-Factor App methodology | Twelve-Factor App | 12-Factor App (auto)
 - Fail-safe defaults (auto)
 - End-to-end principle | End-to-end argument (auto)
@@ -48,16 +47,13 @@ id: design-principle · domain: languages-tools · status: approved
 - Orthogonality | Orthogonality principle (auto)
 - Conway's law | Conway law (auto)
 - Progressive enhancement (auto)
+- Composition over inheritance (auto)
+- Unix philosophy (auto)
 
 ## Memory leak
 - Amdahl's law (auto)
 - Kerckhoffs's principle | Kerckhoffs's law (auto)
 - Brooks's law (auto)
-- Composition over inheritance (auto)
-- Unix philosophy (auto)
-
-## Race condition
-- Hyrum's law (auto)
 
 ## Heisenbug
 - Hollywood principle | Don't call us, we'll call you (auto)
@@ -85,6 +81,8 @@ id: design-principle · domain: languages-tools · status: approved
 - Tesler's law | Conservation of complexity (auto)
 - Rule of separation (auto)
 - Rule of composition (auto)
+- Natural mapping | Natural mapping (interface design) (auto)
+- Hyrum's law (auto)
 
 ## Bit Flip
 - Uniform access principle

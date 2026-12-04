@@ -23,12 +23,10 @@ id: linux-network-interface-type · domain: os-systems · status: approved
 ## Memory leak
 - IPoIB | infiniband | IP over InfiniBand (auto)
 - macvlan | MAC-based VLAN (auto)
-- xfrm | xfrm interface (auto)
 
 ## Race condition
 - ieee802154 | mac802154 (auto)
 - atm | Asynchronous Transfer Mode (auto)
-- L2TP Ethernet | l2tpeth (auto)
 - 6lowpan (auto)
 
 ## Heisenbug
@@ -78,6 +76,8 @@ id: linux-network-interface-type · domain: os-systems · status: approved
 - netdevsim (auto)
 - amt (auto)
 - plip (auto)
+- xfrm | xfrm interface (auto)
+- L2TP Ethernet | l2tpeth (auto)
 
 ## Bit Flip
 - eql

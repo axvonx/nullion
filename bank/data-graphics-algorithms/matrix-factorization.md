@@ -20,7 +20,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 
 ## Race condition
 - polar decomposition | polar factorization (auto)
-- LDU decomposition (auto)
+- Schur decomposition | Schur factorization | Schur form | Complex Schur decomposition | Real Schur decomposition (auto)
 
 ## Heisenbug
 - Takagi factorization | Takagi decomposition (auto)
@@ -50,7 +50,6 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - SVD++ | svdplusplus | SVDpp (auto)
 - Crout decomposition | Crout matrix decomposition | Crout factorization (auto)
 - Bunch–Kaufman factorization | Bunch-Kaufman decomposition (auto)
-- Schur decomposition | Schur factorization | Schur form | Complex Schur decomposition | Real Schur decomposition (auto)
 - rank-revealing QR | RRQR | RRQR factorization | rank-revealing QR decomposition (auto)
 - generalized singular value decomposition | GSVD | Quotient singular value decomposition (auto)
 - CUR decomposition | CUR matrix approximation | CUR factorization (auto)
@@ -68,6 +67,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - Incomplete LU factorization (ILU) | Incomplete LU factorization (auto)
 - Hessenberg-triangular reduction (auto)
 - QZ decomposition (auto)
+- LDU decomposition (auto)
 
 ## Bit Flip
 - CS decomposition | cosine-sine decomposition | CS factorization

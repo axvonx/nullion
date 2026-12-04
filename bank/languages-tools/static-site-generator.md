@@ -44,6 +44,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 - React Static (auto)
 - Publii (auto)
 - Hakyll (auto)
+- Jupyter Book (auto)
 
 ## Race condition
 - mdBook (auto)
@@ -60,7 +61,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Routify (auto)
 - Nikola | Nikola Python | Nikola SSG (auto)
 - Hyde (auto)
-- Jupyter Book (auto)
+- Ikiwiki (auto)
 
 ## Heisenbug
 - 20ful (auto)
@@ -380,7 +381,6 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Hydrogen (auto)
 - Expose (auto)
 - Spike (auto)
-- Ikiwiki (auto)
 
 ## Bit Flip
 - Pollen

@@ -34,6 +34,7 @@ id: compiler · domain: languages-tools · status: approved
 - Delphi (auto)
 - Roslyn (auto)
 - Turbo C (auto)
+- ClojureScript (auto)
 
 ## Memory leak
 - PureScript (auto)
@@ -66,10 +67,8 @@ id: compiler · domain: languages-tools · status: approved
 - IL2CPP (auto)
 - Oxygene (auto)
 - QuickBASIC (auto)
-- Turbo Ada (auto)
 - CLISP (auto)
-- DMD (auto)
-- ClojureScript (auto)
+- Poly/ML (auto)
 
 ## Race condition
 - MLton (auto)
@@ -98,11 +97,8 @@ id: compiler · domain: languages-tools · status: approved
 - MTASC (auto)
 - Kawa | Kawa (Scheme implementation) (auto)
 - CoreRT (auto)
-- Interactive ALGOL 68 | Interactive ALGOL 68 I (auto)
 - Koka (auto)
-- 8c | Plan 9's 8c (auto)
-- Digital Mars DMC (auto)
-- Poly/ML (auto)
+- DMD (auto)
 
 ## Heisenbug
 - Gerbil | Gerbil Scheme (auto)
@@ -229,6 +225,10 @@ id: compiler · domain: languages-tools · status: approved
 - fsc (auto)
 - Zortech C++ (auto)
 - Pascal-P (auto)
+- Turbo Ada (auto)
+- Interactive ALGOL 68 | Interactive ALGOL 68 I (auto)
+- 8c | Plan 9's 8c (auto)
+- Digital Mars DMC (auto)
 
 ## Bit Flip
 - mrustc

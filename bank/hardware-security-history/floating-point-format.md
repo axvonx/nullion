@@ -14,10 +14,11 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 
 ## Memory leak
 - bfloat16 | Bfloat16 floating-point format | bf16 | brain float | brain floating point | brain float16 (auto)
-- FP8 (auto)
 
 ## Race condition
 - binary128 | Quadruple-precision floating-point format | quad precision | IEEE 754 binary128 (auto)
+- MXFP4 (auto)
+- NVFP4 | NVIDIA FP4 (auto)
 
 ## Heisenbug
 - Microsoft Binary Format | MBF | MS Binary Format (auto)
@@ -58,7 +59,6 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - FP8 E4M3 | E4M3 (auto)
 - FP8 E5M2 | E5M2 (auto)
 - Cray floating point (auto)
-- MXFP4 (auto)
 - double-double (auto)
 - Intel 8087 80-bit extended (auto)
 - VAX G_floating (auto)
@@ -66,12 +66,12 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - Burroughs B5000 format (auto)
 - posit8 (auto)
 - posit64 (auto)
-- NVFP4 | NVIDIA FP4 (auto)
 - IBM HFP extended (auto)
 - double-single | float-float (auto)
 - quad-double (auto)
 - IBM HFP | IBM hexadecimal floating-point | Hexadecimal floating point (auto)
 - posit (auto)
+- FP8 (auto)
 
 ## Bit Flip
 - DLFloat

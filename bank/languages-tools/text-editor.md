@@ -58,11 +58,9 @@ id: text-editor · domain: languages-tools · status: approved
 - EditPlus (auto)
 - NotepadNext (auto)
 - Light Table (auto)
-- Eddie | Eddie (text editor) (auto)
 - MarkEdit (auto)
 - Kakoune | kak (auto)
   note: A modal editor that selects first and acts second, Vim's grammar inverted.
-- CodeWright (auto)
 
 ## Race condition
 - NEdit (auto)
@@ -83,7 +81,6 @@ id: text-editor · domain: languages-tools · status: approved
 - retext (auto)
 - kibi (auto)
 - Notepadqq (auto)
-- ConTEXT (auto)
 - CPEditor (auto)
 
 ## Heisenbug
@@ -218,6 +215,9 @@ id: text-editor · domain: languages-tools · status: approved
 - Arachnophilia (auto)
 - TPU (auto)
 - SOS (auto)
+- Eddie | Eddie (text editor) (auto)
+- CodeWright (auto)
+- ConTEXT (auto)
 
 ## Bit Flip
 - SciTECO

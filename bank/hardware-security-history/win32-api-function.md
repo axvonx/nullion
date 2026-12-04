@@ -52,13 +52,10 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 - KeWaitForSingleObject (auto)
 - KeSetEvent (auto)
 - WriteProcessMemory (auto)
+- closesocket (auto)
 
 ## Memory leak
 - getaddrinfo (auto)
-- closesocket (auto)
-
-## Race condition
-- KeBugCheckEx (auto)
 
 ## Heisenbug
 - CreateBoundaryDescriptor (auto)
@@ -134,6 +131,7 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 - WSAWaitForMultipleEvents (auto)
 - ZwCreateFile (auto)
 - GetOverlappedResult (auto)
+- KeBugCheckEx (auto)
 
 ## Bit Flip
 - AddSIDToBoundaryDescriptor

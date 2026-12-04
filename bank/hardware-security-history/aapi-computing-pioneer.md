@@ -35,14 +35,6 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Ajay Bhatt (auto)
 - Fei-Fei Li | Li Fei-Fei (auto)
 
-## Memory leak
-- Eric Yuan (auto)
-
-## Race condition
-- Hock Tan (auto)
-- Sehat Sutardja (auto)
-- Weili Dai (auto)
-
 ## Heisenbug
 - Ravindra K. Ahuja (auto)
 - Ashok Agrawala (auto)
@@ -129,6 +121,10 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Anima Anandkumar (auto)
 - Rama Chellappa (auto)
 - Tsutomu Shimomura (auto)
+- Eric Yuan (auto)
+- Hock Tan (auto)
+- Sehat Sutardja (auto)
+- Weili Dai (auto)
 
 ## Bit Flip
 - Nasir Ahmed | Nasir Ahmed (engineer)

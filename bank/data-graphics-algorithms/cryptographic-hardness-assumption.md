@@ -17,8 +17,6 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 
 ## Race condition
 - Subset Sum Problem (auto)
-- quadratic residuosity problem | quadratic residuosity (auto)
-- Square root modulo n problem (SQROOT) | Square roots modulo a composite (auto)
 
 ## Heisenbug
 - decisional composite residuosity | Decisional composite residuosity assumption | DCR (auto)
@@ -73,6 +71,8 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 - Ideal shortest vector problem | Ideal-SVP (auto)
 - Ring-LWE | Ring learning with errors | RLWE (auto)
 - Strong RSA | Strong RSA assumption (auto)
+- quadratic residuosity problem | quadratic residuosity (auto)
+- Square root modulo n problem (SQROOT) | Square roots modulo a composite (auto)
 
 ## Bit Flip
 - Sub-group hiding | subgroup decision assumption | subgroup hiding assumption

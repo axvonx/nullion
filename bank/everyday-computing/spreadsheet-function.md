@@ -19,6 +19,7 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - MATCH (auto)
 - INDEX (auto)
 - NOW (auto)
+- XOR (auto)
 
 ## Works on my machine
 - DATEDIF
@@ -92,11 +93,10 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - DCOUNT (auto)
 - AREAS (auto)
 - GROUPBY (auto)
-- XOR (auto)
+- UNICODE (auto)
 
 ## Race condition
 - UNICHAR (auto)
-- MMULT (auto)
 
 ## Heisenbug
 - BESSELJ (auto)
@@ -180,8 +180,8 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - WORKDAY.INTL (auto)
 - ISFORMULA (auto)
 - RANDARRAY (auto)
-- UNICODE (auto)
 - ERF (auto)
+- MMULT (auto)
 
 ## Bit Flip
 - DOLLARFR

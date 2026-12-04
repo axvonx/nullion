@@ -15,9 +15,8 @@
 
 - **Data augmentation** (Memory leak today) — wiki Data_augmentation: 2,433 -> 512 readers a month
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
-- **Exchange algorithm** — article Greedy_algorithm, 5,092 readers a month; queries ['exchange algorithm + intractable']
 
 ## 6. Answers no query can find (0)
 

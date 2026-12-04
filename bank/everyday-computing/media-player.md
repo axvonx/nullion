@@ -27,6 +27,7 @@ id: media-player · domain: everyday-computing · status: approved
 - mpg123 (auto)
 - lxmusic (auto)
 - cmus | C* Music Player | cmus player (auto)
+- ffplay (auto)
 
 ## Memory leak
 - Windows Media Center | WMC (auto)
@@ -65,8 +66,6 @@ id: media-player · domain: everyday-computing · status: approved
 - QMPlay2 | QMPlay (auto)
 - Showtime (auto)
 - Timidity++ (auto)
-- FreeAmp (auto)
-- ffplay (auto)
 
 ## Heisenbug
 - moc | Music on Console (auto)
@@ -155,6 +154,7 @@ id: media-player · domain: everyday-computing · status: approved
 - Noatun (auto)
 - Bomi (auto)
 - Freevo (auto)
+- FreeAmp (auto)
 
 ## Bit Flip
 - ocp | Open Cubic Player

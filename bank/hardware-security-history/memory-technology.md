@@ -48,13 +48,13 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - MRAM | magnetoresistive RAM | magnetoresistive random access memory (auto)
 - FRAM | FeRAM | ferroelectric RAM (auto)
 - ReRAM | RRAM | resistive RAM (auto)
+- Williams tube (auto)
 
 ## Heisenbug
 - drum memory | magnetic drum | drum storage (auto)
 - bubble memory | magnetic bubble memory (auto)
 - OTP memory | one-time programmable memory | OTP (auto)
 - phase-change memory | PCM | PRAM | PCRAM (auto)
-- Williams tube (auto)
 - mercury delay line (auto)
 - twistor (auto)
 - core rope (auto)

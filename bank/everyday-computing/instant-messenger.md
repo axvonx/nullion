@@ -35,12 +35,13 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - BlackBerry Messenger | BBM (auto)
 - Microsoft Lync (auto)
 - Element (auto)
+- Zulip (auto)
 
 ## Memory leak
 - Adium (auto)
 - Matrix | Matrix (protocol) (auto)
 - IBM Sametime | Sametime (auto)
-- Beeper (auto)
+- Xfire (auto)
 
 ## Race condition
 - Gajim (auto)
@@ -57,8 +58,7 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - Briar (auto)
 - Paltalk (auto)
 - Ricochet | Ricochet IM (auto)
-- Wickr (auto)
-- Zulip (auto)
+- Beeper (auto)
 
 ## Heisenbug
 - Olvid (auto)
@@ -95,7 +95,7 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - OMA Instant Messaging and Presence Service | IMPS (auto)
 - QIP (auto)
 - OSCAR | Open System for Communication in Realtime (auto)
-- Xfire (auto)
+- Wickr (auto)
 
 ## Bit Flip
 - BitlBee

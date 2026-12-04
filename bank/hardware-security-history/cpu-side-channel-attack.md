@@ -22,7 +22,6 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 
 ## Race condition
 - Speculative Return Stack Overflow | SRSO | Inception (auto)
-- PortSmash (auto)
 
 ## Heisenbug
 - VMSCAPE (auto)
@@ -80,6 +79,7 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Meltdown-GP (auto)
 - TikTag (auto)
 - Meltdown-NM (auto)
+- PortSmash (auto)
 
 ## Bit Flip
 - Collide+Power

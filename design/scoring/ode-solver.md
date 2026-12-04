@@ -5,16 +5,16 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
-| npe | 12 (17%) | 13 | 0 |
+| npe | 12 (17%) | 12 | 0 |
 | leak | 1 (1%) | 1 | 0 |
-| race | 1 (1%) | 0 | 0 |
+| race | 1 (1%) | 1 | 0 |
 | heisenbug | 56 (78%) | 56 | 0 |
 
-Same tier as today: 71/72 (99%).
+Same tier as today: 72/72 (100%).
 
 ## Off-by-one (2)
 
-Euler's method 4.2 [9177c 0q 9f 0s], Runge-Kutta 4 3.8 [15054c 398q 0f 0s]
+Euler's method 4.2 [9177c 0q 9f 0s], Runge-Kutta 4 3.8 [0c 398q 0f 0s]
 
 ## Null pointer exception (12)
 

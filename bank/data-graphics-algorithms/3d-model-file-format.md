@@ -33,15 +33,13 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - MDC (auto)
 - VRML | Virtual Reality Modeling Language | WRL (auto)
   note: The 1990s web-VR text format everyone reaches for when trying to sound retro.
+- Draco | DRC (auto)
+- XSI (auto)
+- RVM (auto)
 
 ## Race condition
-- Ogre XML (auto)
 - SMD | Studiomdl Data (auto)
 - U3D (auto)
-- Draco | DRC (auto)
-- E57 (auto)
-- XSI (auto)
-- GR2 (auto)
 
 ## Heisenbug
 - Assbin (auto)
@@ -82,8 +80,10 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - GTS (auto)
 - DWF | Autodesk Design Web Format (auto)
 - PRC (auto)
-- RVM (auto)
 - VDA-FS | VDA (auto)
+- Ogre XML (auto)
+- E57 (auto)
+- GR2 (auto)
 
 ## Bit Flip
 - NDO | Nendo

@@ -5,10 +5,10 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 1 (1%) | 1 | 0 |
-| npe | 22 (21%) | 23 | 0 |
-| leak | 5 (5%) | 5 | 0 |
+| npe | 22 (21%) | 22 | 0 |
+| leak | 4 (4%) | 5 | 0 |
 | race | 3 (3%) | 3 | 0 |
-| heisenbug | 73 (70%) | 72 | 0 |
+| heisenbug | 74 (71%) | 73 | 0 |
 
 Same tier as today: 103/104 (99%).
 
@@ -20,16 +20,16 @@ Same tier as today: 103/104 (99%).
 
 802.3 4.4 [5410c 5731q 0f 0s], 802.11g 4.2 [0c 27q 0f 0s], Gigabit Ethernet 4.0* [5286c 443q 0f 0s], Fast Ethernet 4.0* [3511c 0q 0f 0s], 802.11ac 3.8 [0c 62q 0f 0s], 802.11b 3.0* [0c 0q 0f 0s], 802.11ax 3.0 [15565c 0q 0f 0s], 802.1Q 3.0 [7307c 2055q 0f 0s], 802.1X 2.8 [5033c 143q 0f 0s], 802.1D 2.6 [0c 0q 0f 0s], 10 Gigabit Ethernet 2.6 [5183c 0q 0f 0s], Power over Ethernet 2.6 [0c 124q 0f 0s], 802.11i 2.5 [0c 107q 0f 0s], Token Ring 2.4 [0c 0q 0f 0s], 802.3af 2.3 [0c 0q 0f 0s], Bluetooth 2.2 [47980c 20206q 0f 0s], 802.15 2.0 [0c 0q 0f 0s], Link Layer Discovery Protocol 2.0 [0c 0q 0f 0s], 802.3at 2.0 [0c 0q 0f 0s], 802.11a 2.0* [0c 0q 0f 0s], 802.11n 2.0* [0c 135q 0f 0s], 802.11be 1.6 [487548c 0q 0f 0s]^
 
-## Memory leak (5)
+## Memory leak (4)
 
-802.16 1.9 [0c 34q 1f 0s], 802.15.4 1.8 [0c 294q 0f 0s], 802.1AX 1.7 [3494c 400q 0f 0s], 802.1AS 0.5 [5855c 0q 0f 0s], 802.1 0.0* [0c 97q 0f 0s]
+802.16 1.9 [0c 34q 1f 0s], 802.15.4 1.8 [0c 294q 0f 0s], 802.1AX 1.7 [3494c 400q 0f 0s], 802.1 0.0* [0c 97q 0f 0s]
 
 ## Race condition (3)
 
 Terabit Ethernet 1.9 [1887c 0q 0f 0s], 802.11p 1.1 [0c 21q 0f 0s], 100 Gigabit Ethernet 1.0* [2699c 0q 0f 0s]
 
-## Heisenbug (73)
+## Heisenbug (74)
 
-10BASE5 1.9 [1151c 0q 0f 0s], 802.3ab 1.8 [0c 0q 0f 0s], 802.1w 1.8 [0c 8q 0f 0s], 802.2 1.8 [1177c 0q 0f 0s], Multiple Spanning Tree Protocol 1.7 [0c 0q 0f 0s], 802.1p 1.7 [307c 0q 0f 0s], 802.11c 1.6 [0c 0q 0f 0s], 802.3an 1.6 [0c 0q 0f 0s], 802.1AB 1.3 [0c 7q 0f 0s], Audio Video Bridging 1.2 [1049c 0q 0f 0s], 25 Gigabit Ethernet 1.2 [861c 0q 0f 0s], 802.11d 1.2 [0c 0q 0f 0s], 802.3bt 1.2 [0c 0q 0f 0s], Token bus network 1.2 [0c 0q 0f 0s], 802.16e 1.2 [0c 0q 0f 0s], 802.1ad 1.1 [1009c 0q 0f 0s], Energy-Efficient Ethernet 1.1 [0c 0q 0f 0s], 802.11ad 1.1 [1385c 0q 0f 0s], 802.11v 1.1 [0c 0q 0f 0s], 802.10 1.1 [0c 0q 0f 0s], 802.11s 1.1 [0c 0q 0f 0s], 10G-EPON 1.1 [0c 0q 0f 0s], 802.11k 1.1 [0c 0q 0f 0s], 802.11w 1.0 [0c 0q 0f 0s], Time-Sensitive Networking 1.0 [0c 0q 0f 0s], 10BASE2 1.0* [1290c 0q 0f 0s], Inter-Access Point Protocol 1.0 [43c 0q 0f 0s], Data center bridging 1.0 [0c 0q 0f 0s], 802.11ay 0.9 [0c 0q 0f 0s], 802.1AE 0.9 [0c 9q 0f 0s], 802.11r 0.9 [0c 0q 0f 0s], 802.11u 0.9 [0c 0q 0f 0s], 2.5GBASE-T and 5GBASE-T 0.9 [0c 0q 0f 0s], 802.16m 0.8 [0c 0q 0f 0s], 802.11e 0.8 [0c 0q 0f 0s], 802.4 0.8 [0c 0q 0f 0s], 10BROAD36 0.8 [109c 0q 0f 0s], 802.15.4a 0.8 [0c 0q 0f 0s], 802.3bz 0.8 [0c 0q 0f 0s], 802.11mc 0.7 [0c 0q 0f 0s], 802.11ah 0.7 [0c 0q 0f 0s], 802.15.3 0.7 [0c 0q 0f 0s], Stream Reservation Protocol 0.7 [110c 0q 0f 0s], 100BaseVG 0.7 [0c 0q 0f 0s], 802.1aq 0.7 [0c 0q 0f 0s], 802.1ag 0.7 [0c 0q 0f 0s], 802.11h 0.7 [0c 0q 0f 0s], 802.12 0.6 [0c 0q 0f 0s], 802.6 0.6 [0c 0q 0f 0s], 802.11ai 0.6 [0c 0q 0f 0s], 802.21 0.6 [29c 0q 0f 0s], 802.1AR 0.6 [0c 0q 0f 0s], 802.1ah 0.6 [0c 0q 0f 0s], 802.20 0.6 [0c 0q 0f 0s], 802.22 0.5 [141c 0q 0f 0s], 802.3cg 0.5 [0c 0q 0f 0s], Resilient Packet Ring 0.5 [0c 0q 0f 0s], 802.11j 0.4 [0c 0q 0f 0s], EPON Protocol over Coax 0.4 [31c 0q 0f 0s], 802.11bb 0.4 [0c 0q 0f 0s] ...
+10BASE5 1.9 [1151c 0q 0f 0s], 802.3ab 1.8 [0c 0q 0f 0s], 802.1w 1.8 [0c 8q 0f 0s], 802.2 1.8 [1177c 0q 0f 0s], Multiple Spanning Tree Protocol 1.7 [0c 0q 0f 0s], 802.1p 1.7 [307c 0q 0f 0s], 802.11c 1.6 [0c 0q 0f 0s], 802.3an 1.6 [0c 0q 0f 0s], 802.1AB 1.3 [0c 7q 0f 0s], Audio Video Bridging 1.2 [1049c 0q 0f 0s], 25 Gigabit Ethernet 1.2 [861c 0q 0f 0s], 802.11d 1.2 [0c 0q 0f 0s], 802.3bt 1.2 [0c 0q 0f 0s], Token bus network 1.2 [0c 0q 0f 0s], 802.16e 1.2 [0c 0q 0f 0s], 802.1ad 1.1 [1009c 0q 0f 0s], Energy-Efficient Ethernet 1.1 [0c 0q 0f 0s], 802.11ad 1.1 [1385c 0q 0f 0s], 802.11v 1.1 [0c 0q 0f 0s], 802.10 1.1 [0c 0q 0f 0s], 802.11s 1.1 [0c 0q 0f 0s], 10G-EPON 1.1 [0c 0q 0f 0s], 802.11k 1.1 [0c 0q 0f 0s], 802.11w 1.0 [0c 0q 0f 0s], Time-Sensitive Networking 1.0 [0c 0q 0f 0s], 10BASE2 1.0* [1290c 0q 0f 0s], Inter-Access Point Protocol 1.0 [43c 0q 0f 0s], Data center bridging 1.0 [0c 0q 0f 0s], 802.11ay 0.9 [0c 0q 0f 0s], 802.1AE 0.9 [0c 9q 0f 0s], 802.11r 0.9 [0c 0q 0f 0s], 802.11u 0.9 [0c 0q 0f 0s], 2.5GBASE-T and 5GBASE-T 0.9 [0c 0q 0f 0s], 802.16m 0.8 [0c 0q 0f 0s], 802.11e 0.8 [0c 0q 0f 0s], 802.4 0.8 [0c 0q 0f 0s], 10BROAD36 0.8 [109c 0q 0f 0s], 802.15.4a 0.8 [0c 0q 0f 0s], 802.3bz 0.8 [0c 0q 0f 0s], 802.11mc 0.7 [0c 0q 0f 0s], 802.11ah 0.7 [0c 0q 0f 0s], 802.15.3 0.7 [0c 0q 0f 0s], Stream Reservation Protocol 0.7 [110c 0q 0f 0s], 100BaseVG 0.7 [0c 0q 0f 0s], 802.1aq 0.7 [0c 0q 0f 0s], 802.1ag 0.7 [0c 0q 0f 0s], 802.11h 0.7 [0c 0q 0f 0s], 802.12 0.6 [0c 0q 0f 0s], 802.6 0.6 [0c 0q 0f 0s], 802.11ai 0.6 [0c 0q 0f 0s], 802.21 0.6 [29c 0q 0f 0s], 802.1AR 0.6 [0c 0q 0f 0s], 802.1ah 0.6 [0c 0q 0f 0s], 802.20 0.6 [0c 0q 0f 0s], 802.22 0.5 [141c 0q 0f 0s], 802.3cg 0.5 [0c 0q 0f 0s], Resilient Packet Ring 0.5 [0c 0q 0f 0s], 802.1AS 0.5 [0c 0q 0f 0s], 802.11j 0.4 [0c 0q 0f 0s], EPON Protocol over Coax 0.4 [31c 0q 0f 0s] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

@@ -45,22 +45,16 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
   day: rated too easy (color-space 1, markup-language 1, complexity-class 2, quantum-algorithm 2, woman-in-computing 1
   while black-computing-pioneer is 3 and aapi-computing-pioneer 4) and too hard (timekeeping-bug 3, it-outage 2).
   Edit the file directly (or tell Claude the changes), then `npm run bank:schedule`: only days after today move.
-- **Apply the re-score? (dry-run, 2026-12-04):** `score.py --recency --apply` over the 202 approved categories would
-  move 711 of 30,581 `(auto)` lines: 42 recency lifts (`design/recency/summary.md`, each with its signals and the
-  people behind its mentions) and 669 by the plain re-score (502 toward rarer, 167 toward commoner; 61 are answers
-  whose borrowed article was removed, 175 are the gap sweep's new answers, 433 older lines; 119 in systemd-directive,
-  50 in software-license). Nothing is applied. Doubtful lifts to look at first: Knoppix (102 people, but in 35
-  threads), Visopsys and AnduinOS (just over both bars), Azure Linux (burst only).
-- **GitHub stars alone hold 301 tail tiers** (of 25,530 `(auto)` tail lines): 208 sit in Race condition and 64 in
-  Memory leak that would be Heisenbug without their stars, 29 in Memory leak that would be Race condition
-  (code-formatter 22, programming-language 22, typeface 17). Keep stars as sufficient evidence for a tool?
-- **264 more borrowed articles to take away? (judge dry-run, 2026-12-04)** `design/links/not-own.md`: of the 2,640
-  articles whose readers can move a tier, a judge pass (`scripts/bank/link-judge.py`, every not-own verdict asked
-  twice) calls 129 a namesake's (the language Cat and the animal, 358,362 readers a month; the 3D format PRC and
-  China) and 135 a differently named parent's or maker's (HolyC and TempleOS, Glacier and IO Interactive). 195
-  answers would score a different tier, 57 of them two tiers or more. 57 parents that carry the answer's own name
-  (the compiler Go, Roblox) still count. `--apply` puts the 264 on `scripts/bank/not-this-article.json`, beside the
-  75 pairs already there from the recency reports. The re-score above waits for this.
+- **Re-score applied (2026-12-04): pin anything you disagree with.** `score.py --recency --apply` moved 859 `(auto)`
+  lines in 145 approved categories (675 toward rarer, 184 toward commoner; 42 are recency lifts,
+  `design/recency/summary.md`), after 339 borrowed Wikipedia articles stopped counting
+  (`scripts/bank/not-this-article.json`, `design/links/not-own.md`). Five answers fell three tiers, from Null
+  pointer exception to Heisenbug, when a parent's article stopped counting: HolyC (TempleOS), Jai (Jonathan Blow),
+  Apex (Salesforce), `.pizza`, livepatch. Remove `(auto)` from a line at the tier you want and no script moves it.
+  GitHub stars stay sufficient evidence on their own (owner; 301 tail lines rest on them).
+- **Stack Exchange tags can be a namesake's too.** The malware Mozart is in Memory leak on 80 questions tagged for
+  the Mozart/Oz programming system; Hybris has 2,228 (SAP Hybris), Quasar RAT 943 (the Quasar framework). The link
+  judge only looks at Wikipedia articles. Extend it to tags?
 - **system-on-chip now passes its gates (2026-12-03), still a draft:** laptop chips are in the scope line, the Inbox
   triage promoted 125 of 146 lines, and head recall went from 69% to 100% (39 of 39). It needs your picks like the
   round-3 drafts: the Bit Flip is preliminary (Sony Handheld Engine) and there is no Works on my machine. It is not

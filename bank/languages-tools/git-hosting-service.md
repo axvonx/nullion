@@ -14,6 +14,7 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - SourceForge | sourceforge.net (auto)
 - GitHub Enterprise | GHE | GHES (auto)
 - Azure Repos (auto)
+- Forgejo (auto)
 
 ## Memory leak
 - AWS CodeCommit | CodeCommit (auto)
@@ -22,7 +23,6 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - GitLab EE (auto)
 - Phabricator | Phab (auto)
 - Gitolite (auto)
-- Forgejo (auto)
 - Google Code | Google Project Hosting | code.google.com (auto)
 - Assembla (auto)
 - Azure DevOps Server | TFS | Team Foundation Server (auto)
@@ -38,9 +38,9 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - SCM-Manager (auto)
 - Codebase | Codebase HQ (auto)
 - Gitorious (auto)
+- Codeberg (auto)
 
 ## Race condition
-- Codeberg (auto)
 - Kallithea (auto)
 - GitBucket (auto)
 - ProjectLocker (auto)

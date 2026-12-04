@@ -21,7 +21,7 @@
 - **VXLAN** (Race condition today) — wiki VXLAN: no recorded readers in 2024-11 under this or a former title, 2,322 a month now (Hacker News does not agree)
 - **X.400** (Heisenbug today) — hn "x.400": 21 in the two years to 2024-12, 51 since (38 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (20)
+## 4. Fallen (report only, by the owner's rule) (19)
 
 - **Echo** (Null pointer exception today) — wiki Echo_Protocol: 1,725 -> 481 readers a month
 - **Real-Time Messaging Protocol** (Memory leak today) — wiki Real-Time_Messaging_Protocol: 4,910 -> 1,368 readers a month
@@ -34,7 +34,6 @@
 - **WebFinger** (Heisenbug today) — hn "webfinger": 119 -> 17
 - **NetBIOS over TCP/IP** (Heisenbug today) — wiki NetBIOS_over_TCP/IP: 1,975 -> 513 readers a month
 - **DSDV** (Heisenbug today) — wiki Destination-Sequenced_Distance_Vector_routing: 484 -> 116 readers a month
-- **Line Printer Daemon protocol** (Heisenbug today) — wiki Line_Printer_Daemon_protocol: 1,764 -> 513 readers a month
 - **Streaming Text Oriented Messaging Protocol** (Heisenbug today) — wiki Streaming_Text_Oriented_Messaging_Protocol: 1,557 -> 386 readers a month
 - **DCE/RPC** (Heisenbug today) — wiki DCE/RPC: 1,380 -> 324 readers a month
 - **DSR** (Heisenbug today) — wiki Dynamic_Source_Routing: 368 -> 81 readers a month

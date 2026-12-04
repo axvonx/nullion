@@ -10,13 +10,8 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Null pointer exception
 - FFTW | Fastest Fourier Transform in the West (auto)
-- Schönhage-Strassen (auto)
-
-## Memory leak
-- split-radix FFT | Split-radix FFT algorithm (auto)
 
 ## Race condition
-- Schönhage-Strassen transform (auto)
 - Goertzel algorithm (auto)
 
 ## Heisenbug
@@ -68,6 +63,9 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - radix-4 Stockham FFT (auto)
 - Good-Thomas algorithm | Prime-factor FFT algorithm | prime-factor FFT | Good-Thomas | Good-Thomas FFT | prime-factor algorithm (auto)
 - Winograd FFT | Winograd | Winograd Fourier transform algorithm | WFTA (auto)
+- Schönhage-Strassen (auto)
+- split-radix FFT | Split-radix FFT algorithm (auto)
+- Schönhage-Strassen transform (auto)
 
 ## Bit Flip
 - Cyclotomic fast Fourier transform

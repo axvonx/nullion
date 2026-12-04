@@ -212,6 +212,7 @@ id: rust-crate · domain: languages-tools · status: approved
 - arrayvec (auto)
 - smallvec (auto)
 - nom | nom parser (auto)
+- logos (auto)
 
 ## Memory leak
 - handlebars (auto)
@@ -272,7 +273,6 @@ id: rust-crate · domain: languages-tools · status: approved
 - thread-priority (auto)
 - mac_address (auto)
 - gix | gitoxide (auto)
-- cbindgen (auto)
 
 ## Race condition
 - resvg (auto)
@@ -307,7 +307,8 @@ id: rust-crate · domain: languages-tools · status: approved
 - lol-html (auto)
 - wasmi (auto)
 - xshell (auto)
-- logos (auto)
+- cbindgen (auto)
+- ratatui | rat tui | tui-rs (auto)
 
 ## Heisenbug
 - wit-dylib (auto)
@@ -666,7 +667,6 @@ id: rust-crate · domain: languages-tools · status: approved
 - zbus | zbus-1 (auto)
 - zeroize (auto)
 - clap_complete (auto)
-- ratatui | rat tui | tui-rs (auto)
 - similar (auto)
 - version_check (auto)
 - yansi (auto)

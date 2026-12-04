@@ -51,7 +51,6 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - I3C (auto)
 - CEC | Consumer Electronics Control (auto)
 - MIPI CSI-2 | CSI-2 | Camera Serial Interface 2 (auto)
-- Centronics | IEEE 1284 | Centronics parallel (auto)
 - CXL | Compute Express Link (auto)
 - AXI | AMBA AXI | Advanced eXtensible Interface (auto)
 - MII | Media Independent Interface (auto)
@@ -93,6 +92,7 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - VMEbus | VME | VERSAmodule Eurocard bus (auto)
 - NuBus | Apple NuBus (auto)
 - Zorro (auto)
+- Centronics | IEEE 1284 | Centronics parallel (auto)
 
 ## Bit Flip
 - IPMB

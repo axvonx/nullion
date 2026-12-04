@@ -41,7 +41,6 @@ id: search-engine · domain: everyday-computing · status: approved
 - Skyscanner (auto)
 - PubSub | PubSub (website) (auto)
 - Magellan (auto)
-- AOL Search (auto)
 
 ## Race condition
 - Searx (auto)
@@ -135,6 +134,7 @@ id: search-engine · domain: everyday-computing · status: approved
 - Snap.com | Snap (auto)
 - Google Patents (auto)
 - W3Catalog (auto)
+- AOL Search (auto)
 
 ## Bit Flip
 - Veronica

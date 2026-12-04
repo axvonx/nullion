@@ -46,17 +46,12 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 - ftrace (auto)
 - lockdown (auto)
 - apparmor (auto)
-- pcie_ports (auto)
 - vmalloc (auto)
 
 ## Race condition
-- nosmt | nosmt=force (auto)
-- nokaslr (auto)
 - audit | audit=1 (auto)
 - memmap (auto)
-- cgroup_disable (auto)
 - mce | machine check exception (auto)
-- slub_debug (auto)
 
 ## Heisenbug
 - noapic (auto)
@@ -162,6 +157,11 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 - numa_balancing | autonuma (auto)
 - vsyscall (auto)
 - scsi_mod.scan (auto)
+- pcie_ports (auto)
+- nosmt | nosmt=force (auto)
+- nokaslr (auto)
+- cgroup_disable (auto)
+- slub_debug (auto)
 
 ## Bit Flip
 - nopat

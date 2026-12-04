@@ -51,7 +51,6 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - RDTSC | read time stamp counter (auto)
-- VZEROUPPER (auto)
 - PREFETCH (auto)
 - ADOX (auto)
 - CRC32 (auto)
@@ -1057,6 +1056,7 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - HLT | halt (auto)
 - Jcc | JO | JNO | JB | JC | JNAE | JAE | JNB | JNC | JE | JZ | JNE | JNZ | JBE | JNA | JA | JNBE | JS | JNS | JP | JPE | JNP | JPO | JL | JNGE | JGE | JNL | JLE | JNG | JG | JNLE | JCXZ | JECXZ | JRCXZ | jump if equal | jump if zero | jump if not equal | jump if not zero (auto)
 - LEAVE (auto)
+- VZEROUPPER (auto)
 
 ## Bit Flip
 - XSUSLDTRK

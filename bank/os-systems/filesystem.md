@@ -51,9 +51,6 @@ id: filesystem · domain: os-systems · status: approved
 - debugfs (auto)
 - JFFS2 (auto)
 - VMFS | VMFS2 | VMFS3 | VMware VMFS (auto)
-- OS-9 RBF | OS-9 file system (auto)
-- Amiga OFS (auto)
-- LTFS (auto)
 
 ## Race condition
 - GFS2 | Global File System 2 | Global File System (auto)
@@ -63,8 +60,6 @@ id: filesystem · domain: os-systems · status: approved
 - bcachefs (auto)
 - UDF | udfs | Universal Disk Format (auto)
 - BeFS | bfs | Be File System (auto)
-- NSS (auto)
-- High Sierra File System (HSF) | HSF (auto)
 
 ## Heisenbug
 - ntfs3 (auto)
@@ -178,6 +173,11 @@ id: filesystem · domain: os-systems · status: approved
 - PFS (auto)
 - Reliance (auto)
 - Soup (auto)
+- OS-9 RBF | OS-9 file system (auto)
+- Amiga OFS (auto)
+- LTFS (auto)
+- NSS (auto)
+- High Sierra File System (HSF) | HSF (auto)
 
 ## Bit Flip
 - spufs

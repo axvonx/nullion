@@ -20,7 +20,6 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 
 ## Race condition
 - Basis Universal | BasisU (auto)
-- Morton-ordered block schemes (auto)
 
 ## Heisenbug
 - S2TC (auto)
@@ -49,6 +48,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - DXT4 (auto)
 - DXN (auto)
 - CMPR (auto)
+- Morton-ordered block schemes (auto)
 
 ## Bit Flip
 - FXT1

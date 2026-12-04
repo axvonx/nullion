@@ -10,13 +10,8 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Timnit Gebru | Timnit Gebru AI (auto)
 - Dorothy Vaughan | Dorothy Johnson Vaughan | Dorothy Vaughn (auto)
 
-## Memory leak
-- Christine Darden (auto)
-
 ## Race condition
 - Philip Emeagwali | Phillip Emeagwali (auto)
-- James Mickens (auto)
-- Evelyn Boyd Granville (auto)
 
 ## Heisenbug
 - Marian Croak | Marian R. Croak (auto)
@@ -51,6 +46,9 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Cheryl L. Shavers (auto)
 - Kevin Kornegay (auto)
 - Rediet Abebe (auto)
+- Christine Darden (auto)
+- James Mickens (auto)
+- Evelyn Boyd Granville (auto)
 
 ## Bit Flip
 - Melba Roy Mouton

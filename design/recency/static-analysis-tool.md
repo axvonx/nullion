@@ -20,13 +20,12 @@
 - **Veracode** (Null pointer exception today) — hn "veracode": 16 in the two years to 2024-12, 35 since (17 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **zizmor** (Memory leak today) — hn "zizmor": 4 in the two years to 2024-12, 63 since (40 of them in the last 12 months), by 2 people before and 43 since in 37 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (6)
+## 4. Fallen (report only, by the owner's rule) (5)
 
 - **FindBugs** (Null pointer exception today) — wiki FindBugs: 361 -> 99 readers a month
 - **Checkstyle** (Null pointer exception today) — wiki Checkstyle: 327 -> 66 readers a month
 - **flake8** (Null pointer exception today) — hn "flake8": 123 -> 45
 - **StyleCop** (Null pointer exception today) — wiki StyleCop: 305 -> 88 readers a month
-- **Klocwork** (Memory leak today) — wiki Klocwork: 464 -> 135 readers a month
 - **Fortify** (Memory leak today) — wiki Fortify_Software: 1,747 -> 347 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?

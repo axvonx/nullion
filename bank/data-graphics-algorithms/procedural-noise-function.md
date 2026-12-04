@@ -16,6 +16,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Value noise | value | lattice value noise (auto)
 - Simplex noise | simplex | Ken Perlin simplex | webgl-noise | Ashima simplex noise | Simplex noise 4D (auto)
 - Perlin-Worley noise (auto)
+- Inigo Quilez gradient noise (auto)
 
 ## Heisenbug
 - OpenSimplex2S (auto)
@@ -44,7 +45,6 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Lévy noise (auto)
 - Fourier-synthesis noise (auto)
 - Jenkins hash noise (auto)
-- Inigo Quilez gradient noise (auto)
 - Spectral noise synthesis (auto)
 
 ## Bit Flip

@@ -64,7 +64,6 @@ id: markup-language · domain: languages-tools · status: approved
 - Microsoft Assistance Markup Language | MAML (auto)
 - Speech Application Language Tags | SALT (auto)
 - Lout (auto)
-- GPX (auto)
 
 ## Heisenbug
 - Vimwiki (auto)
@@ -202,6 +201,7 @@ id: markup-language · domain: languages-tools · status: approved
 - JSPWiki markup (auto)
 - PukiWiki markup | PukiWiki (auto)
 - UBBCode (auto)
+- GPX (auto)
 
 ## Bit Flip
 - Information Presentation Facility

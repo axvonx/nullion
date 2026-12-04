@@ -1,6 +1,6 @@
 # Articles that are not the answer's own
 
-2640 articles with tier-moving readers judged in 180 categories (`scripts/bank/link-judge.py`): 2319 own, 192 a parent's or maker's, 129 a namesake's. 57 of the parents carry the answer's own name and still count. Without the 264 below, 195 answers score a different tier. Nothing is changed: `--apply` puts them on `scripts/bank/not-this-article.json` and unlinks them.
+2640 articles with tier-moving readers judged in 180 categories (`scripts/bank/link-judge.py`): 2319 own, 192 a parent's or maker's, 129 a namesake's. 57 of the parents carry the answer's own name and still count. Without the 264 below, 195 answers score a different tier. They are on the list now (`scripts/bank/not-this-article.json`) and unlinked.
 
 ## 3d-model-file-format (Name a 3D model file format)
 

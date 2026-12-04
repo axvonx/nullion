@@ -1,24 +1,24 @@
 # Scoring: software-failure (Name a software failure)
 
-49 answers (Bit Flip and Works on my machine left out); 14 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+51 answers (Bit Flip and Works on my machine left out); 14 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 5 (10%) | 5 | 0 |
-| npe | 26 (53%) | 26 | 0 |
+| npe | 28 (55%) | 27 | 0 |
 | leak | 1 (2%) | 1 | 0 |
-| race | 0 (0%) | 0 | 0 |
-| heisenbug | 17 (35%) | 17 | 0 |
+| race | 0 (0%) | 1 | 0 |
+| heisenbug | 17 (33%) | 17 | 0 |
 
-Same tier as today: 49/49 (100%).
+Same tier as today: 50/51 (98%).
 
 ## Off-by-one (5)
 
 Y2K bug 5.9 [0c 0q 0f 0s], Heartbleed 4.9 [0c 168q 0f 0s], Log4Shell 4.8 [0c 15q 0f 0s], Ariane 5 Flight 501 4.7 [2927c 0q 0f 0s], Mars Climate Orbiter 4.6 [0c 0q 0f 0s]
 
-## Null pointer exception (26)
+## Null pointer exception (28)
 
-Shellshock 4.0 [0c 43q 1f 0s], Boeing 737 MAX MCAS 4.0* [4996c 0q 0f 0s], Pentium FDIV bug 4.0* [0c 0q 0f 0s], Spectre 4.0* [0c 79q 1f 0s], Meltdown 4.0* [0c 19q 0f 0s], Ping of death 3.3 [0c 0q 0f 0s], Dirty COW 3.0 [0c 0q 0f 0s], goto fail bug 3.0* [0c 0q 0f 0s], PrintNightmare 3.0 [0c 0q 0f 0s], BlueKeep 2.8 [0c 0q 0f 0s], Zune 30GB leap year bug 2.7 [0c 0q 0f 0s], Knight Capital 2012 trading loss 2.6 [0c 0q 0f 0s], Dirty Pipe 2.4 [0c 0q 0f 0s], Zerologon 2.3 [0c 0q 0f 0s], Cloudbleed 2.3 [267c 0q 0f 0s], Horizon Post Office scandal 2.3 [0c 0q 0f 0s], Windows Metafile vulnerability 2.2 [0c 0q 0f 0s], Stagefright 2.2 [0c 153q 0f 0s], Pentium F00F bug 2.1 [0c 0q 0f 0s], POODLE 2.0 [0c 0q 0f 0s], Therac-25 2.0* [25066c 0q 0f 0s], KRACK 2.0* [0c 0q 1f 0s], Denver International Airport baggage system 2.0* [0c 0q 0f 0s], Mars Polar Lander 2.0* [0c 0q 0f 0s], Patriot missile Dhahran failure 2.0* [0c 0q 0f 0s], Apollo 1202 alarm 2.0* [0c 0q 0f 0s]
+Shellshock 4.0 [0c 43q 1f 0s], Boeing 737 MAX MCAS 4.0* [4996c 0q 0f 0s], Pentium FDIV bug 4.0* [0c 0q 0f 0s], Spectre 4.0* [0c 79q 1f 0s], Meltdown 4.0* [0c 19q 0f 0s], Ping of death 3.3 [0c 0q 0f 0s], Dirty COW 3.0 [0c 0q 0f 0s], goto fail bug 3.0* [0c 0q 0f 0s], PrintNightmare 3.0 [0c 0q 0f 0s], BlueKeep 2.8 [0c 0q 0f 0s], Zune 30GB leap year bug 2.7 [0c 0q 0f 0s], Knight Capital 2012 trading loss 2.6 [0c 0q 0f 0s], Knight Capital 2.6 [0c 0q 0f 0s], GPS week number rollover 2.6 [0c 0q 0f 0s], Dirty Pipe 2.4 [0c 0q 0f 0s], Zerologon 2.3 [0c 0q 0f 0s], Cloudbleed 2.3 [267c 0q 0f 0s], Horizon Post Office scandal 2.3 [0c 0q 0f 0s], Windows Metafile vulnerability 2.2 [0c 0q 0f 0s], Stagefright 2.2 [0c 153q 0f 0s], Pentium F00F bug 2.1 [0c 0q 0f 0s], POODLE 2.0 [0c 0q 0f 0s], Therac-25 2.0* [25066c 0q 0f 0s], KRACK 2.0* [0c 0q 1f 0s], Denver International Airport baggage system 2.0* [0c 0q 0f 0s], Mars Polar Lander 2.0* [0c 0q 0f 0s], Patriot missile Dhahran failure 2.0* [0c 0q 0f 0s], Apollo 1202 alarm 2.0* [0c 0q 0f 0s]
 
 ## Memory leak (1)
 

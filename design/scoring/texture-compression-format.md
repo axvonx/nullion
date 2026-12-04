@@ -7,10 +7,10 @@
 | off-by-one | 2 (6%) | 2 | 0 |
 | npe | 5 (14%) | 5 | 0 |
 | leak | 1 (3%) | 1 | 0 |
-| race | 2 (6%) | 2 | 0 |
-| heisenbug | 26 (72%) | 26 | 0 |
+| race | 1 (3%) | 2 | 0 |
+| heisenbug | 27 (75%) | 26 | 0 |
 
-Same tier as today: 36/36 (100%).
+Same tier as today: 35/36 (97%).
 
 ## Off-by-one (2)
 
@@ -24,12 +24,12 @@ S3TC 2.8 [0c 0q 0f 0s], BC3 2.4 [0c 0q 0f 0s], BC7 2.3 [0c 0q 0f 0s], ETC1 2.3 [
 
 PVRTC 1.8 [76c 50q 0f 0s]
 
-## Race condition (2)
+## Race condition (1)
 
-Basis Universal 1.7 [0c 0q 11f 3158s], Morton-ordered block schemes 0.4 [3213c 0q 0f 0s]
+Basis Universal 1.7 [0c 0q 11f 3158s]
 
-## Heisenbug (26)
+## Heisenbug (27)
 
-DXT3 1.9 [0c 0q 0f 0s], ETC2 1.9 [0c 0q 0f 0s], DXT4 1.8 [0c 0q 0f 0s], BC4 1.8 [0c 0q 0f 0s], BC5 1.7 [0c 0q 0f 0s], ETC1S 1.6 [0c 0q 0f 0s], 3Dc 1.6 [0c 0q 0f 0s], Crunch 1.4 [0c 0q 0f 0s], EAC 1.4 [0c 0q 0f 0s], BasisLZ 1.3 [0c 0q 0f 0s], DXT2 1.2 [0c 0q 0f 0s], LATC 1.1 [0c 0q 0f 0s], BC6H 1.0 [0c 0q 0f 0s], DXN 1.0* [0c 0q 0f 0s], RGBE 1.0 [196c 0q 0f 0s], RGTC 1.0 [0c 0q 0f 0s], RGB9E5 0.9 [0c 0q 0f 0s], CMPR 0.9 [0c 0q 0f 0s], RGBM 0.8 [0c 0q 9f 0s], UASTC 0.8 [0c 0q 0f 0s], QTC 0.7 [0c 0q 0f 0s], ATC 0.6 [0c 0q 0f 0s], XMD 0.5 [0c 0q 0f 0s], Neural Texture Compression 0.5 [0c 0q 0f 0s], S2TC 0.5 [0c 0q 5f 45s], GNF 0.0* [0c 0q 0f 0s]
+DXT3 1.9 [0c 0q 0f 0s], ETC2 1.9 [0c 0q 0f 0s], DXT4 1.8 [0c 0q 0f 0s], BC4 1.8 [0c 0q 0f 0s], BC5 1.7 [0c 0q 0f 0s], ETC1S 1.6 [0c 0q 0f 0s], 3Dc 1.6 [0c 0q 0f 0s], Crunch 1.4 [0c 0q 0f 0s], EAC 1.4 [0c 0q 0f 0s], BasisLZ 1.3 [0c 0q 0f 0s], DXT2 1.2 [0c 0q 0f 0s], LATC 1.1 [0c 0q 0f 0s], BC6H 1.0 [0c 0q 0f 0s], DXN 1.0* [0c 0q 0f 0s], RGBE 1.0 [196c 0q 0f 0s], RGTC 1.0 [0c 0q 0f 0s], RGB9E5 0.9 [0c 0q 0f 0s], CMPR 0.9 [0c 0q 0f 0s], RGBM 0.8 [0c 0q 9f 0s], UASTC 0.8 [0c 0q 0f 0s], QTC 0.7 [0c 0q 0f 0s], ATC 0.6 [0c 0q 0f 0s], XMD 0.5 [0c 0q 0f 0s], Neural Texture Compression 0.5 [0c 0q 0f 0s], S2TC 0.5 [0c 0q 5f 45s], Morton-ordered block schemes 0.4 [0c 0q 0f 0s], GNF 0.0* [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

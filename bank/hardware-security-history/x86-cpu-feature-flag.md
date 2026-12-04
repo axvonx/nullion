@@ -4,6 +4,7 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 
 ## Off-by-one
 - Hyper-threading | SMT | Simultaneous Multithreading | Hyper-Threading Technology (auto)
+- hypervisor (auto)
 
 ## Null pointer exception
 - AVX-512 (auto)
@@ -40,25 +41,8 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - constant_tsc (auto)
 - invariant TSC (auto)
 - 3DNow! (auto)
-
-## Memory leak
-- ADX | Intel ADX | Multi-Precision Add-Carry Instruction Extensions (auto)
-- TXT | Trusted Execution Technology (auto)
-- XOP | XOP instruction set (auto)
-- sse4a (auto)
-- hypervisor (auto)
-- monitor (auto)
-- pcid (auto)
 - cx16 (auto)
-
-## Race condition
-- EPT | Extended Page Tables | Intel EPT (auto)
-- 1 GB pages | pdpe1gb (auto)
-- RDCL_NO (auto)
-- avx512_bf16 (auto)
-- avx_vnni (auto)
-- fma4 (auto)
-- gfni (auto)
+- sha512 (auto)
 
 ## Heisenbug
 - AMX | Advanced Matrix Extensions (auto)
@@ -94,7 +78,19 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - MOVDIR64B (auto)
 - PKU | Protection Keys (auto)
 - TME | Total Memory Encryption (auto)
-- sha512 (auto)
+- ADX | Intel ADX | Multi-Precision Add-Carry Instruction Extensions (auto)
+- TXT | Trusted Execution Technology (auto)
+- XOP | XOP instruction set (auto)
+- sse4a (auto)
+- monitor (auto)
+- pcid (auto)
+- EPT | Extended Page Tables | Intel EPT (auto)
+- 1 GB pages | pdpe1gb (auto)
+- RDCL_NO (auto)
+- avx512_bf16 (auto)
+- avx_vnni (auto)
+- fma4 (auto)
+- gfni (auto)
 
 ## Bit Flip
 - PSE-36

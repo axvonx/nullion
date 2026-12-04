@@ -42,6 +42,7 @@ id: git-subcommand · domain: languages-tools · status: approved
 - show | git-show (auto)
 - stage | git-stage (auto)
 - switch | git-switch (auto)
+- worktree | git-worktree (auto)
 
 ## Memory leak
 - difftool | git-difftool (auto)
@@ -52,7 +53,6 @@ id: git-subcommand · domain: languages-tools · status: approved
 - version | git-version (auto)
 - fsck | git-fsck | fsck-objects | git-fsck-objects (auto)
 - mv | git-mv (auto)
-- worktree | git-worktree (auto)
 - mergetool | git-mergetool (auto)
 - p4 | git-p4 (auto)
 - refs | git-refs (auto)

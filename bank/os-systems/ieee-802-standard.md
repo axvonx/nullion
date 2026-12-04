@@ -33,7 +33,6 @@ id: ieee-802-standard · domain: os-systems · status: approved
 - 802.1 (auto)
 - 802.1AX | LACP | link aggregation | 802.3ad (auto)
 - 802.16 | WiMAX | IEEE 802.16 (auto)
-- 802.1AS | gPTP (auto)
 - 802.15.4 | Zigbee | IEEE 802.15.4 (auto)
 
 ## Race condition
@@ -115,6 +114,7 @@ id: ieee-802-standard · domain: os-systems · status: approved
 - 802.16e (auto)
 - 802.3an | 10GBASE-T (auto)
 - 10BASE5 | Thicknet (auto)
+- 802.1AS | gPTP (auto)
 
 ## Bit Flip
 - 802.9

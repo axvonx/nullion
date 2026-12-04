@@ -19,9 +19,6 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 ## Race condition
 - FISH (auto)
 - ORYX (auto)
-- GEA-1 (auto)
-- GEA-2 (auto)
-- DECT Standard Cipher (auto)
 
 ## Heisenbug
 - SNOW 2.0 (auto)
@@ -99,6 +96,9 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - MOSQUITO (auto)
 - Salsa20 | Salsa | Salsa20/5 | Salsa20/6 | Salsa20/7 | Salsa20/8 | Salsa20/12 | Salsa20/20 (auto)
   note: Daniel J. Bernstein's ARX cipher — everyone's go-to pick right beside ChaCha20.
+- GEA-1 (auto)
+- GEA-2 (auto)
+- DECT Standard Cipher (auto)
 
 ## Bit Flip
 - Lorenz cipher | SZ40 | SZ42

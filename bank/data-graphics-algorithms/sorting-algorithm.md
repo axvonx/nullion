@@ -24,7 +24,6 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - shell sort | shellsort
 - timsort | tim sort
 - Sorting network (auto)
-- exchange sort (auto)
 
 ## Race condition
 - introsort | introspective sort
@@ -33,10 +32,6 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - cycle sort (auto)
 - Powersort (auto)
 - pancake sorting | Pancake sort (auto)
-- Fluxsort (auto)
-- Crumsort (auto)
-- Weak-heap sort (auto)
-- Cartesian tree sort (auto)
 
 ## Heisenbug
 - pdqsort | pattern-defeating quicksort
@@ -79,6 +74,11 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - Flashsort (auto)
 - Spreadsort (auto)
 - Adaptive heap sort (auto)
+- exchange sort (auto)
+- Fluxsort (auto)
+- Crumsort (auto)
+- Weak-heap sort (auto)
+- Cartesian tree sort (auto)
 
 ## Bit Flip
 - spaghetti sort

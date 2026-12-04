@@ -54,9 +54,9 @@ id: turing-award-winner · domain: hardware-security-history · status: approved
 - Charles Bachman | Bachman (auto)
 - Leslie Lamport | Lamport | Leslie B. Lamport (auto)
 - Niklaus Wirth | Wirth | Nikolaus Wirth (auto)
+- Richard Sutton | Richard S. Sutton | Sutton | Rich Sutton (auto)
 
 ## Memory leak
-- Richard Sutton | Richard S. Sutton | Sutton | Rich Sutton (auto)
 - Yoshua Bengio | Bengio | Joshua Bengio (auto)
 
 ## Race condition

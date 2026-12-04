@@ -1,16 +1,16 @@
 # Scoring: code-smell (Name a code smell)
 
-108 answers (Bit Flip and Works on my machine left out); 35 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+111 answers (Bit Flip and Works on my machine left out); 36 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 11 (10%) | 11 | 0 |
-| npe | 33 (31%) | 34 | 0 |
+| npe | 33 (30%) | 33 | 0 |
 | leak | 0 (0%) | 0 | 0 |
-| race | 0 (0%) | 0 | 0 |
-| heisenbug | 64 (59%) | 63 | 0 |
+| race | 0 (0%) | 1 | 0 |
+| heisenbug | 67 (60%) | 66 | 0 |
 
-Same tier as today: 107/108 (99%).
+Same tier as today: 110/111 (99%).
 
 ## Off-by-one (11)
 
@@ -28,8 +28,8 @@ Hard Code 4.0* [1236c 155q 0f 0s], Big Ball of Mud 4.0* [0c 0q 0f 0s], Magic Str
 
 
 
-## Heisenbug (64)
+## Heisenbug (67)
 
-Speculative Generality 2.0 [0c 0q 0f 0s], Alternative Classes with Different Interfaces 1.9 [0c 0q 0f 0s], Stovepipe System 1.9 [148c 0q 0f 0s], Sequential Coupling 1.9 [77c 0q 0f 0s], High Test Maintenance Cost 1.8 [0c 0q 0f 0s], Incomplete Library Class 1.7 [0c 0q 0f 0s], Combinatorial Explosion 1.6 [0c 0q 0f 0s], Implicit Columns 1.6 [0c 0q 0f 0s], Assertion Roulette 1.6 [0c 0q 0f 0s], Abstraction Inversion 1.6 [231c 0q 0f 0s], Tramp Data 1.6 [0c 0q 0f 0s], Ravioli Code 1.6 [0c 0q 0f 0s], Analysis Paralysis 1.5 [0c 0q 0f 0s], Frequent Debugging 1.5 [0c 0q 0f 0s], Index Shotgun 1.4 [0c 0q 0f 0s], Manual Intervention 1.3 [0c 0q 0f 0s], Inner-platform Effect 1.3 [748c 0q 0f 0s], Object Orgy 1.3 [0c 0q 0f 0s], Sensitive Equality 1.3 [0c 0q 0f 0s], Fallacious Comment 1.2 [0c 0q 0f 0s], Eager Test 1.2 [0c 0q 0f 0s], Indecent Exposure 1.2 [0c 0q 0f 0s], Boolean Blindness 1.1 [0c 0q 0f 0s], General Fixture 1.1 [0c 0q 0f 0s], Boat Anchor 1.1 [105c 0q 0f 0s], Lava Flow 1.1 [205c 0q 0f 0s], Binary Operator in Name 1.0 [0c 0q 0f 0s], Magic Pushbutton 1.0 [0c 0q 0f 0s], Conditional Test Logic 1.0* [0c 0q 0f 0s], Obscure Test 1.0* [0c 0q 0f 0s], Erratic Test 1.0* [0c 0q 0f 0s], Buggy Tests 1.0* [0c 0q 0f 0s], Developers Not Writing Tests 1.0* [0c 0q 0f 0s], Hard-to-Test Code 1.0* [0c 0q 0f 0s], Slow Tests 1.0* [0c 0q 0f 0s], Test Logic in Production 1.0* [0c 0q 0f 0s], Dubious Abstraction 1.0* [0c 0q 0f 0s], Fallacious Method Name 1.0* [0c 0q 0f 0s], Inappropriate Static 1.0* [0c 0q 0f 0s], Conditional Complexity 1.0* [0c 0q 0f 0s], Complicated Boolean Expression 1.0* [0c 0q 0f 0s], Complicated Regex Expression 1.0* [0c 0q 0f 0s], What Comment 1.0* [0c 0q 0f 0s], Error Hiding 1.0* [0c 0q 0f 0s], Fragile Test 1.0* [0c 0q 0f 0s], Hidden Dependencies 1.0* [0c 0q 0f 0s], Type Embedded in Name 1.0* [0c 0q 0f 0s], Lasagna Code 1.0* [0c 0q 0f 0s], Ambiguous Groups 1.0 [0c 0q 0f 0s], Imperative Loops 0.9 [0c 0q 0f 0s], Jaywalking 0.8 [0c 0q 0f 0s], Vertical Separation 0.8 [0c 0q 0f 0s], Mystery Guest 0.8 [0c 0q 0f 0s], Oddball Solution 0.8 [0c 0q 0f 0s], Continuous Obsolescence 0.7 [0c 0q 0f 0s], Fate over Action 0.7 [0c 0q 0f 0s], Yo-yo Problem 0.6 [0c 0q 0f 0s], Mock Trainwreck 0.6 [0c 0q 0f 0s], Insider Trading 0.5 [0c 0q 0f 0s], Metadata Tribbles 0.5 [0c 0q 0f 0s] ...
+Speculative Generality 2.0 [0c 0q 0f 0s], Alternative Classes with Different Interfaces 1.9 [0c 0q 0f 0s], Fragile Fixture 1.9 [0c 0q 0f 0s], Stovepipe System 1.9 [148c 0q 0f 0s], Sequential Coupling 1.9 [77c 0q 0f 0s], High Test Maintenance Cost 1.8 [0c 0q 0f 0s], Incomplete Library Class 1.7 [0c 0q 0f 0s], Combinatorial Explosion 1.6 [0c 0q 0f 0s], Implicit Columns 1.6 [0c 0q 0f 0s], Assertion Roulette 1.6 [0c 0q 0f 0s], Abstraction Inversion 1.6 [231c 0q 0f 0s], Tramp Data 1.6 [0c 0q 0f 0s], Ravioli Code 1.6 [0c 0q 0f 0s], Analysis Paralysis 1.5 [0c 0q 0f 0s], Frequent Debugging 1.5 [0c 0q 0f 0s], Index Shotgun 1.4 [0c 0q 0f 0s], Input Kludge 1.4 [0c 0q 0f 0s], Manual Intervention 1.3 [0c 0q 0f 0s], Inner-platform Effect 1.3 [748c 0q 0f 0s], Object Orgy 1.3 [0c 0q 0f 0s], Sensitive Equality 1.3 [0c 0q 0f 0s], Fallacious Comment 1.2 [0c 0q 0f 0s], Eager Test 1.2 [0c 0q 0f 0s], Indecent Exposure 1.2 [0c 0q 0f 0s], Boolean Blindness 1.1 [0c 0q 0f 0s], General Fixture 1.1 [0c 0q 0f 0s], Boat Anchor 1.1 [105c 0q 0f 0s], Lava Flow 1.1 [205c 0q 0f 0s], Binary Operator in Name 1.0 [0c 0q 0f 0s], Magic Pushbutton 1.0 [0c 0q 0f 0s], Swiss Army Knife 1.0* [0c 0q 1f 0s], Conditional Test Logic 1.0* [0c 0q 0f 0s], Obscure Test 1.0* [0c 0q 0f 0s], Erratic Test 1.0* [0c 0q 0f 0s], Buggy Tests 1.0* [0c 0q 0f 0s], Developers Not Writing Tests 1.0* [0c 0q 0f 0s], Hard-to-Test Code 1.0* [0c 0q 0f 0s], Slow Tests 1.0* [0c 0q 0f 0s], Test Logic in Production 1.0* [0c 0q 0f 0s], Dubious Abstraction 1.0* [0c 0q 0f 0s], Fallacious Method Name 1.0* [0c 0q 0f 0s], Inappropriate Static 1.0* [0c 0q 0f 0s], Conditional Complexity 1.0* [0c 0q 0f 0s], Complicated Boolean Expression 1.0* [0c 0q 0f 0s], Complicated Regex Expression 1.0* [0c 0q 0f 0s], What Comment 1.0* [0c 0q 0f 0s], Error Hiding 1.0* [0c 0q 0f 0s], Fragile Test 1.0* [0c 0q 0f 0s], Hidden Dependencies 1.0* [0c 0q 0f 0s], Type Embedded in Name 1.0* [0c 0q 0f 0s], Lasagna Code 1.0* [0c 0q 0f 0s], Ambiguous Groups 1.0 [0c 0q 0f 0s], Imperative Loops 0.9 [0c 0q 0f 0s], Jaywalking 0.8 [0c 0q 0f 0s], Vertical Separation 0.8 [0c 0q 0f 0s], Mystery Guest 0.8 [0c 0q 0f 0s], Oddball Solution 0.8 [0c 0q 0f 0s], Continuous Obsolescence 0.7 [0c 0q 0f 0s], Fate over Action 0.7 [0c 0q 0f 0s], Yo-yo Problem 0.6 [0c 0q 0f 0s] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

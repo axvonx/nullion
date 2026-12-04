@@ -1,16 +1,16 @@
 # Scoring: assistive-technology (Name an assistive or accessibility technology)
 
-96 answers (Bit Flip and Works on my machine left out); 8 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+101 answers (Bit Flip and Works on my machine left out); 8 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 3 (3%) | 3 | 0 |
-| npe | 25 (26%) | 26 | 0 |
+| npe | 25 (25%) | 25 | 0 |
 | leak | 1 (1%) | 1 | 0 |
-| race | 3 (3%) | 3 | 0 |
-| heisenbug | 64 (67%) | 63 | 0 |
+| race | 3 (3%) | 4 | 0 |
+| heisenbug | 69 (68%) | 68 | 0 |
 
-Same tier as today: 95/96 (99%).
+Same tier as today: 100/101 (99%).
 
 ## Off-by-one (3)
 
@@ -28,8 +28,8 @@ Orca 1.5 [0c 144q 28f 0s]
 
 Switch Control 1.6 [0c 14q 0f 0s], BRLTTY 1.1 [0c 0q 25f 0s], Liblouis 0.7 [0c 0q 25f 358s]
 
-## Heisenbug (64)
+## Heisenbug (69)
 
-Toggle Keys 2.0 [0c 0q 0f 0s], Slow Keys 1.8 [0c 0q 0f 0s], Emacspeak 1.8 [0c 4q 13f 0s], Filter Keys 1.8 [0c 4q 0f 0s], ChromeVox 1.8 [0c 0q 0f 0s], Switch Access 1.7 [139c 0q 0f 0s], Windows Eye Control 1.7 [0c 0q 0f 0s], Bounce Keys 1.7 [0c 0q 0f 0s], Kurzweil 1000 1.6 [0c 0q 0f 0s], MAGic 1.6 [0c 0q 15f 0s], DECtalk 1.6 [0c 0q 2f 0s], BrailleNote 1.5 [60c 0q 0f 0s], System Access 1.5 [0c 0q 0f 0s], Tobii Dynavox 1.5 [279c 0q 0f 0s], Kurzweil 3000 1.4 [0c 0q 0f 0s], OutSpoken 1.4 [15c 0q 0f 0s], Window-Eyes 1.4 [40c 0q 0f 0s], Speakup 1.3 [0c 1q 1f 0s], Camera Mouse 1.3 [0c 0q 0f 0s], Voice Dream Reader 1.3 [0c 0q 0f 0s], Focus Braille 1.2 [0c 0q 0f 0s], OrCam device 1.2 [0c 0q 0f 0s], Braille Sense 1.2 [0c 0q 0f 0s], Dolphin SuperNova 1.2 [0c 0q 0f 0s], Sip-and-puff 1.1 [806c 0q 0f 0s], BrailleLite 1.1 [0c 0q 0f 0s], CloseView 1.1 [0c 0q 0f 0s], Perkins Brailler 1.1 [472c 0q 0f 0s], HeadMouse 1.1 [0c 0q 0f 0s], Dasher 1.1 [0c 0q 11f 177s], Footmouse 1.1 [148c 0q 0f 0s], Yasr 1.1 [0c 0q 8f 0s], K-NFB Reader 1.0 [0c 0q 0f 0s], tdsr 1.0 [0c 0q 1f 0s], Woomer 0.9 [0c 0q 3f 0s], Intel Reader 0.9 [14c 0q 0f 0s], OptiKey 0.9 [0c 0q 0f 0s], Orbit Reader 0.9 [0c 0q 0f 0s], RoboBraille 0.9 [38c 0q 0f 0s], BrowseAloud 0.8 [27c 0q 0f 0s], DotPad 0.8 [0c 0q 0f 0s], Screen Reader/2 0.8 [0c 0q 0f 0s], CombiBraille 0.8 [0c 0q 0f 0s], EyeWriter 0.8 [122c 0q 0f 0s], VisioBraille 0.8 [0c 0q 0f 0s], Caribou 0.8 [0c 0q 19f 0s], edbrowse 0.7 [0c 0q 17f 0s], Canute 0.7 [0c 0q 0f 0s], TechniBraille 0.7 [0c 0q 0f 0s], Albatross 0.7 [0c 0q 1f 0s], Lightwriter 0.7 [78c 0q 0f 0s], Braigo 0.7 [202c 0q 0f 0s], Sitecues 0.7 [0c 0q 0f 0s], Mountbatten Brailler 0.6 [1120c 0q 0f 0s], Eyegaze Edge 0.6 [0c 0q 0f 0s], WebAnywhere 0.6 [0c 0q 0f 0s], Tecla Shield 0.6 [0c 0q 0f 0s], Vinux 0.6 [0c 0q 0f 0s], Talking tactile tablet 0.5 [34c 0q 0f 0s], Fenrir 0.5 [0c 0q 5f 0s] ...
+Toggle Keys 2.0 [0c 0q 0f 0s], Slow Keys 1.8 [0c 0q 0f 0s], Filter Keys 1.8 [0c 4q 0f 0s], Emacspeak 1.8 [0c 4q 13f 0s], ChromeVox 1.8 [0c 0q 0f 0s], Switch Access 1.7 [139c 0q 0f 0s], Windows Eye Control 1.7 [0c 0q 0f 0s], Bounce Keys 1.7 [0c 0q 0f 0s], Kurzweil 1000 1.6 [0c 0q 0f 0s], MAGic 1.6 [0c 0q 15f 0s], DECtalk 1.6 [0c 0q 2f 0s], BrailleNote 1.5 [60c 0q 0f 0s], System Access 1.5 [0c 0q 0f 0s], Tobii Dynavox 1.5 [279c 0q 0f 0s], Kurzweil 3000 1.4 [0c 0q 0f 0s], OutSpoken 1.4 [15c 0q 0f 0s], Window-Eyes 1.4 [40c 0q 0f 0s], Speakup 1.3 [0c 1q 1f 0s], Camera Mouse 1.3 [0c 0q 0f 0s], Voice Dream Reader 1.3 [0c 0q 0f 0s], Focus Braille 1.2 [0c 0q 0f 0s], OrCam device 1.2 [0c 0q 0f 0s], Braille Sense 1.2 [0c 0q 0f 0s], Dolphin SuperNova 1.2 [0c 0q 0f 0s], Sip-and-puff 1.1 [806c 0q 0f 0s], Tobii Communicator 1.1 [0c 0q 0f 0s], BrailleLite 1.1 [0c 0q 0f 0s], CloseView 1.1 [0c 0q 0f 0s], Perkins Brailler 1.1 [472c 0q 0f 0s], HeadMouse 1.1 [0c 0q 0f 0s], Dasher 1.1 [0c 0q 11f 177s], Footmouse 1.1 [148c 0q 0f 0s], Yasr 1.1 [0c 0q 8f 0s], K-NFB Reader 1.0 [0c 0q 0f 0s], tdsr 1.0 [0c 0q 1f 0s], Woomer 0.9 [0c 0q 3f 0s], Grid 3 0.9 [0c 0q 0f 0s], Intel Reader 0.9 [14c 0q 0f 0s], OptiKey 0.9 [0c 0q 0f 0s], Orbit Reader 0.9 [0c 0q 0f 0s], RoboBraille 0.9 [38c 0q 0f 0s], Braille Edge 0.9 [0c 0q 0f 0s], BrowseAloud 0.8 [27c 0q 0f 0s], DotPad 0.8 [0c 0q 0f 0s], Screen Reader/2 0.8 [0c 0q 0f 0s], CombiBraille 0.8 [0c 0q 0f 0s], Tobii Pathfinder 0.8 [0c 0q 0f 0s], EyeWriter 0.8 [122c 0q 0f 0s], VisioBraille 0.8 [0c 0q 0f 0s], Caribou 0.8 [0c 0q 19f 0s], edbrowse 0.7 [0c 0q 17f 0s], Canute 0.7 [0c 0q 0f 0s], TechniBraille 0.7 [0c 0q 0f 0s], Albatross 0.7 [0c 0q 1f 0s], Lightwriter 0.7 [78c 0q 0f 0s], Braigo 0.7 [202c 0q 0f 0s], Sitecues 0.7 [0c 0q 0f 0s], Mountbatten Brailler 0.6 [1120c 0q 0f 0s], Eyegaze Edge 0.6 [0c 0q 0f 0s], WebAnywhere 0.6 [0c 0q 0f 0s] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

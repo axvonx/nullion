@@ -34,9 +34,8 @@
 - **Cavium** (Heisenbug today) — hn "cavium": 53 -> 18
 - **Fujitsu Siemens Computers** (Heisenbug today) — wiki Fujitsu_Siemens_Computers: 11,757 -> 916 readers a month
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (2): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
 
-- **Ramtek Corporation** — article Ramtek, 2,365 readers a month; queries ['ramtek']
 - **Caustic Graphics** — article Caustic_Graphics, 2,097 readers a month; queries ['caustic graphics', 'caustic + raytracing']
 
 ## 6. Answers no query can find (0)

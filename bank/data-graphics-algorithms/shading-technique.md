@@ -39,8 +39,6 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Stipple shading (auto)
 - Phong reflection model (auto)
 - Shadow volume (auto)
-- Bidirectional path tracing (auto)
-- Horizon-based ambient occlusion (auto)
 
 ## Heisenbug
 - visibility buffer | vbuffer
@@ -110,6 +108,8 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Metropolis light transport (auto)
 - Volumetric path tracing (auto)
 - Irregular z-buffer (auto)
+- Bidirectional path tracing (auto)
+- Horizon-based ambient occlusion (auto)
 
 ## Bit Flip
 - Lommel-Seeliger

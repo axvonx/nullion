@@ -40,12 +40,10 @@ id: software-failure · domain: everyday-computing · status: approved
 - Zune 30GB leap year bug | Zune leap day bug (auto)
 - Therac-25 (auto)
 - Knight Capital (auto)
+- GPS week number rollover (auto)
 
 ## Memory leak
 - Qantas Flight 72 | QF72 (auto)
-
-## Race condition
-- GPS week number rollover (auto)
 
 ## Heisenbug
 - Hertzbleed (auto)

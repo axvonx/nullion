@@ -24,7 +24,6 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Remedy | BMC Remedy (auto)
 
 ## Memory leak
-- Phabricator Maniphest | Maniphest (auto)
 - Request Tracker | RT (auto)
 - Assembla (auto)
 - Rational Team Concert | RTC (auto)
@@ -40,7 +39,8 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Axosoft OnTime | OnTime (auto)
 
 ## Race condition
-- Lighthouse (auto)
+- Phabricator Maniphest | Maniphest (auto)
+- ChiliProject (auto)
 
 ## Heisenbug
 - GNATS (auto)
@@ -70,7 +70,7 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Gitee issues (auto)
 - Google Issue Tracker | Buganizer (auto)
 - Debbugs | Debian Bug Tracking System (auto)
-- ChiliProject (auto)
+- Lighthouse (auto)
 
 ## Bit Flip
 - TicGit

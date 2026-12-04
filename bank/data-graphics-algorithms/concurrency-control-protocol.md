@@ -5,7 +5,6 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 ## Off-by-one
 - two-phase locking | 2PL (auto)
 - multiversion concurrency control | MVCC (auto)
-- Kung–Robinson optimistic concurrency control (auto)
 
 ## Works on my machine
 
@@ -70,6 +69,7 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - conservative timestamp ordering (auto)
 - DSTM | Dynamic Software Transactional Memory (auto)
 - Thomas write rule (auto)
+- Kung–Robinson optimistic concurrency control (auto)
 
 ## Bit Flip
 - commitment ordering

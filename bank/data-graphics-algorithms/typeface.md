@@ -138,6 +138,12 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - MS Serif | Microsoft Serif (auto)
 - Droid Fallback (auto)
 - Wingdings (auto)
+- Noto | Noto fonts (auto)
+- Old English Text MT | Old English Text (auto)
+- Berkeley Mono (auto)
+- MS Sans Serif (auto)
+- VGA (auto)
+- Unscii (auto)
 
 ## Memory leak
 - Cairo (auto)
@@ -168,8 +174,6 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - Metro | Metro (typeface) (auto)
 - Skia | Skia (typeface) (auto)
 - Windsor | Windsor (typeface) (auto)
-- Noto | Noto fonts (auto)
-- Old English Text MT | Old English Text (auto)
 
 ## Race condition
 - Baloo 2 | Baloo (auto)
@@ -198,7 +202,6 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - Alice (auto)
 - Ledger (auto)
 - Lilex (auto)
-- Batang | 바탕 (auto)
 - Cozette (auto)
 - Departure Mono (auto)
 - Edwin (auto)
@@ -206,7 +209,6 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - Nordwand Mono (auto)
 - PlemolJP | PlemolJP HS | PlemolJP NF (auto)
 - Scientifica (auto)
-- Century Catalogue (auto)
 - Creep | Creep2 (auto)
 - Clarendon | Clarendon (typeface) (auto)
 - FE-Schrift (auto)
@@ -222,11 +224,7 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - Schwabacher (auto)
 - LXGW NeoXiHei (auto)
 - Bembo (auto)
-- Adobe Jenson Pro (auto)
-- Berkeley Mono (auto)
-- Snell Roundhand (auto)
-- MS Sans Serif (auto)
-- VGA (auto)
+- Cooper Black (auto)
 
 ## Heisenbug
 - Annotation Mono (auto)
@@ -2746,10 +2744,12 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - Monlam (auto)
 - Nafees (auto)
 - Kochi Mincho (auto)
-- Cooper Black (auto)
 - Caflisch Script (auto)
 - Tamsyn (auto)
-- Unscii (auto)
+- Batang | 바탕 (auto)
+- Century Catalogue (auto)
+- Adobe Jenson Pro (auto)
+- Snell Roundhand (auto)
 
 ## Bit Flip
 - Adobe Blank

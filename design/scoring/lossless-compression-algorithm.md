@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 1 (1%) | 1 | 0 |
 | npe | 16 (15%) | 16 | 0 |
-| leak | 5 (5%) | 6 | 0 |
-| race | 9 (9%) | 11 | 0 |
-| heisenbug | 74 (70%) | 71 | 0 |
+| leak | 5 (5%) | 5 | 0 |
+| race | 9 (9%) | 10 | 0 |
+| heisenbug | 74 (70%) | 73 | 0 |
 
-Same tier as today: 101/105 (96%).
+Same tier as today: 104/105 (99%).
 
 ## Off-by-one (1)
 
@@ -30,6 +30,6 @@ Apple Lossless Audio Codec 1.7 [2314c 14q 0f 0s], Apple Lossless 1.6 [0c 14q 0f 
 
 ## Heisenbug (74)
 
-Delta encoding 1.9 [1203c 0q 0f 0s], LZMA2 1.9 [0c 0q 0f 0s], Canonical Huffman coding 1.9 [382c 0q 0f 0s], adaptive Huffman coding 1.8 [252c 0q 0f 0s], range coding 1.7 [321c 2q 0f 0s], LZO 1.7 [415c 0q 0f 0s], LZSS 1.5 [664c 0q 0f 0s], Modified Huffman coding 1.4 [166c 0q 0f 0s], LZX 1.4 [0c 0q 0f 0s], Lossless JPEG 1.4 [679c 0q 0f 0s], LZF 1.4 [0c 0q 0f 0s], Golomb coding 1.3 [0c 0q 0f 0s], Shannon-Fano coding 1.3 [732c 0q 0f 0s], Monkey's Audio 1.3 [991c 0q 18f 0s], Huffyuv 1.2 [151c 0q 0f 0s], PackBits 1.2 [187c 0q 0f 0s], AZ64 1.2 [11c 0q 0f 0s], Exponential-Golomb coding 1.2 [287c 0q 0f 0s], FastLZ 1.2 [0c 0q 6f 550s], PPM 1.2 [0c 0q 0f 0s], CABAC 1.2 [356c 0q 0f 0s], LZ4HC 1.2 [0c 0q 0f 0s], WMA Lossless 1.1 [0c 0q 0f 0s], Lempel–Ziv 842 1.1 [0c 0q 0f 0s], Unary coding 1.1 [430c 0q 0f 0s], PPMd 1.1 [0c 0q 4f 0s], LZHAM 1.1 [0c 0q 6f 728s], Algorithm BSTW 1.1 [10c 0q 0f 0s], OptimFROG 1.1 [0c 0q 1f 0s], LZRW 1.1 [90c 0q 0f 0s], Shorten 1.0 [0c 0q 16f 0s], Rice coding 1.0 [0c 0q 0f 0s], JBIG 1.0 [203c 0q 0f 0s], Elias gamma coding 1.0 [481c 0q 0f 0s], move-to-front transform 1.0 [277c 0q 0f 0s], Lossless Transform Audio Compression 1.0 [0c 0q 0f 0s], Lagarith 1.0 [93c 0q 0f 0s], LZJB 0.9 [0c 0q 0f 0s], QuickLZ 0.9 [0c 0q 1f 0s], Dolby TrueHD 0.9 [0c 0q 0f 0s], LZS 0.9 [211c 0q 0f 0s], LZP 0.8 [0c 0q 0f 0s], Elias delta coding 0.8 [290c 0q 0f 0s], Microsoft Point-to-Point Compression 0.8 [31c 0q 0f 0s], DTS-HD Master Audio 0.8 [0c 0q 0f 0s], Grammar-based code 0.8 [140c 0q 0f 0s], MSU Lossless Video Codec 0.8 [11c 0q 0f 0s], JPEG-LS 0.8 [0c 0q 1f 0s], Ut Video Codec Suite 0.7 [115c 0q 3f 0s], Sequitur algorithm 0.7 [277c 0q 0f 0s], Sequitur 0.7 [0c 0q 1f 0s], Shannon coding 0.7 [326c 0q 0f 0s], Lizard 0.7 [0c 0q 0f 0s], FFV1 0.7 [1055c 0q 0f 0s], Shannon–Fano–Elias coding 0.7 [289c 0q 0f 0s], Context mixing 0.6 [134c 0q 0f 0s], Elias omega coding 0.6 [195c 0q 0f 0s], dynamic Markov compression 0.6 [60c 0q 0f 0s], TTA 0.6 [0c 0q 0f 0s], Finite State Entropy 0.5 [0c 0q 0f 0s] ...
+Delta encoding 1.9 [1203c 0q 0f 0s], LZMA2 1.9 [0c 0q 0f 0s], Canonical Huffman coding 1.9 [382c 0q 0f 0s], adaptive Huffman coding 1.8 [252c 0q 0f 0s], range coding 1.7 [321c 2q 0f 0s], LZO 1.7 [415c 0q 0f 0s], LZSS 1.5 [664c 0q 0f 0s], Modified Huffman coding 1.4 [166c 0q 0f 0s], LZX 1.4 [0c 0q 0f 0s], Lossless JPEG 1.4 [679c 0q 0f 0s], LZF 1.4 [0c 0q 0f 0s], Golomb coding 1.3 [0c 0q 0f 0s], Shannon-Fano coding 1.3 [732c 0q 0f 0s], Monkey's Audio 1.3 [991c 0q 18f 0s], Huffyuv 1.2 [151c 0q 0f 0s], PackBits 1.2 [187c 0q 0f 0s], AZ64 1.2 [11c 0q 0f 0s], Exponential-Golomb coding 1.2 [287c 0q 0f 0s], FastLZ 1.2 [0c 0q 6f 550s], PPM 1.2 [0c 0q 0f 0s], CABAC 1.2 [356c 0q 0f 0s], LZ4HC 1.2 [0c 0q 0f 0s], WMA Lossless 1.1 [0c 0q 0f 0s], Lempel–Ziv 842 1.1 [0c 0q 0f 0s], Unary coding 1.1 [430c 0q 0f 0s], PPMd 1.1 [0c 0q 4f 0s], LZHAM 1.1 [0c 0q 6f 728s], Algorithm BSTW 1.1 [10c 0q 0f 0s], OptimFROG 1.1 [0c 0q 1f 0s], LZRW 1.1 [90c 0q 0f 0s], Shorten 1.0 [0c 0q 16f 0s], Rice coding 1.0 [0c 0q 0f 0s], JBIG 1.0 [203c 0q 0f 0s], Elias gamma coding 1.0 [481c 0q 0f 0s], move-to-front transform 1.0 [277c 0q 0f 0s], Lossless Transform Audio Compression 1.0 [0c 0q 0f 0s], Lagarith 1.0 [93c 0q 0f 0s], CCITT Group 4 0.9 [0c 0q 0f 0s], LZJB 0.9 [0c 0q 0f 0s], QuickLZ 0.9 [0c 0q 1f 0s], Dolby TrueHD 0.9 [0c 0q 0f 0s], LZS 0.9 [211c 0q 0f 0s], LZP 0.8 [0c 0q 0f 0s], Elias delta coding 0.8 [290c 0q 0f 0s], Microsoft Point-to-Point Compression 0.8 [31c 0q 0f 0s], DTS-HD Master Audio 0.8 [0c 0q 0f 0s], Grammar-based code 0.8 [140c 0q 0f 0s], MSU Lossless Video Codec 0.8 [11c 0q 0f 0s], JPEG-LS 0.8 [0c 0q 1f 0s], Ut Video Codec Suite 0.7 [115c 0q 3f 0s], Sequitur algorithm 0.7 [277c 0q 1f 0s], Shannon coding 0.7 [326c 0q 0f 0s], Lizard 0.7 [0c 0q 0f 0s], FFV1 0.7 [1055c 0q 0f 0s], Shannon–Fano–Elias coding 0.7 [289c 0q 0f 0s], Context mixing 0.6 [134c 0q 0f 0s], Elias omega coding 0.6 [195c 0q 0f 0s], dynamic Markov compression 0.6 [60c 0q 0f 0s], TTA 0.6 [0c 0q 0f 0s], Finite State Entropy 0.5 [0c 0q 0f 0s] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

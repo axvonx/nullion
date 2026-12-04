@@ -31,6 +31,7 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - Delimiter-separated values | DSV (auto)
 - Protocol Buffers | protobuf | protocol buffer | Google Protocol Buffers (auto)
   note: Google's schema-compiled binary format, the pick that says you've shipped gRPC.
+- HDF5 (auto)
 
 ## Memory leak
 - Cap'n Proto | Capnp (auto)
@@ -41,17 +42,17 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - WDDX (auto)
 - IDoc (auto)
 - Apache Arrow (auto)
-- JSON5 (auto)
-- HDF5 (auto)
+- D-Bus | D-Bus Message Protocol (auto)
+- NetCDF (auto)
+- EDIFACT (auto)
 
 ## Race condition
 - Fast Infoset (auto)
 - Turtle (auto)
 - Recutils (auto)
-- D-Bus | D-Bus Message Protocol (auto)
 - Hjson (auto)
-- NetCDF (auto)
-- EDIFACT (auto)
+- JSON5 (auto)
+- Simple Binary Encoding (auto)
 
 ## Heisenbug
 - Bencode | BitTorrent bencode (auto)
@@ -81,7 +82,6 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - XER (auto)
 - JER (auto)
 - CER (auto)
-- Simple Binary Encoding (auto)
 
 ## Bit Flip
 - Ion | Amazon Ion

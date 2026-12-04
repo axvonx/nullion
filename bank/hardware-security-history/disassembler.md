@@ -29,7 +29,6 @@ id: disassembler · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - RetDec | Retargetable Decompiler (auto)
-- LLVM MC | llvm disassembler (auto)
 - ildasm | IL Disassembler (auto)
 - Androguard (auto)
 - Recaf (auto)
@@ -73,6 +72,7 @@ id: disassembler · domain: hardware-security-history · status: approved
 - JD-Core (auto)
 - rellic (auto)
 - decompyle6 (auto)
+- LLVM MC | llvm disassembler (auto)
 
 ## Bit Flip
 - Zydis

@@ -41,6 +41,8 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - Smatch (auto)
 - Semgrep (auto)
 - Pytype (auto)
+- Snyk Code (auto)
+- pycodestyle (auto)
 
 ## Memory leak
 - hadolint (auto)
@@ -58,8 +60,6 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - zizmor (auto)
 - NDepend (auto)
 - ast-grep (auto)
-- GCC -fanalyzer (auto)
-- Snyk Code (auto)
 
 ## Race condition
 - checkmake (auto)
@@ -75,7 +75,6 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - Coccinelle (auto)
 - Splint (auto)
 - kondo | clj-kondo (auto)
-- pycodestyle (auto)
 
 ## Heisenbug
 - Astrée | Astree (auto)
@@ -126,6 +125,7 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - Sparse (auto)
 - Clippy (auto)
 - SPARK (auto)
+- GCC -fanalyzer (auto)
 
 ## Bit Flip
 - Fluctuat

@@ -3,15 +3,15 @@
 202 categories, 30968 answers, each compared with itself two years ago (2024-12 against now). Nothing here edits the bank. The rule is in `scripts/bank/recency.py`'s docstring.
 
 - Confirmed rises that lift a scored tail tier by one: 42 (42 are `(auto)` lines `score.py --recency --apply` would move), out of 25595 `(auto)` tail lines.
-- Risen but already in the head: 38. One signal only (not acted on): 591. Fallen (report only): 510.
-- Tides, 2024-12 to now (median over answers each source saw then): Wikipedia x0.59, Hacker News x0.85.
-- Articles to check: 20. Answers no query finds: 261.
+- Risen but already in the head: 38. One signal only (not acted on): 587. Fallen (report only): 499.
+- Tides, 2024-12 to now (median over answers each source saw then): Wikipedia x0.58, Hacker News x0.85.
+- Articles to check: 17. Answers no query finds: 261.
 
 | category | answers | `(auto)` tail lines | lifted | would move in the bank | risen in the head | one signal only | fallen | article? | no query |
 |---|---|---|---|---|---|---|---|---|---|
 | 3d-model-file-format | 72 | 63 | 0 | 0 | 0 | 2 | 1 | 0 | 1 |
 | approximate-nearest-neighbor-index | 59 | 50 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
-| clustering-algorithm | 67 | 59 | 0 | 0 | 0 | 0 | 13 | 0 | 0 |
+| clustering-algorithm | 67 | 59 | 0 | 0 | 0 | 0 | 12 | 0 | 0 |
 | collision-detection-algorithm | 46 | 35 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | color-space | 73 | 62 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
 | column-encoding-scheme | 50 | 44 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
@@ -37,7 +37,7 @@
 | join-algorithm | 52 | 39 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | lossless-compression-algorithm | 105 | 88 | 0 | 0 | 0 | 3 | 0 | 0 | 1 |
 | matrix-factorization | 55 | 48 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
-| mcmc-sampling-algorithm | 66 | 60 | 0 | 0 | 0 | 0 | 1 | 1 | 0 |
+| mcmc-sampling-algorithm | 66 | 60 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | multiplication-algorithm | 59 | 54 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | neural-network-architecture | 112 | 84 | 0 | 0 | 0 | 3 | 11 | 0 | 0 |
 | non-cryptographic-hash-function | 86 | 72 | 0 | 0 | 0 | 3 | 3 | 0 | 1 |
@@ -66,16 +66,16 @@
 | computer-port | 111 | 82 | 0 | 0 | 0 | 4 | 1 | 0 | 1 |
 | display-technology | 74 | 59 | 0 | 0 | 0 | 2 | 2 | 0 | 0 |
 | emulator | 88 | 63 | 0 | 0 | 0 | 2 | 4 | 0 | 0 |
-| file-sharing | 72 | 53 | 0 | 0 | 0 | 1 | 4 | 0 | 0 |
+| file-sharing | 72 | 53 | 0 | 0 | 0 | 1 | 3 | 0 | 0 |
 | image-file-format | 78 | 66 | 0 | 0 | 0 | 4 | 1 | 0 | 0 |
 | instant-messenger | 85 | 55 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
-| it-outage | 76 | 29 | 0 | 0 | 0 | 2 | 1 | 0 | 0 |
+| it-outage | 76 | 29 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
 | keyboard-layout | 57 | 51 | 0 | 0 | 0 | 4 | 1 | 0 | 0 |
 | media-player | 144 | 122 | 0 | 0 | 0 | 2 | 5 | 0 | 0 |
 | mobile-operating-system | 75 | 65 | 1 | 1 | 0 | 8 | 1 | 0 | 1 |
 | removable-storage | 88 | 73 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
 | search-engine | 121 | 106 | 0 | 0 | 0 | 7 | 8 | 0 | 0 |
-| social-network | 204 | 161 | 2 | 2 | 2 | 4 | 20 | 0 | 1 |
+| social-network | 204 | 161 | 2 | 2 | 2 | 4 | 21 | 0 | 1 |
 | software-failure | 51 | 19 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | spreadsheet-function | 168 | 97 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | timekeeping-bug | 14 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -98,7 +98,7 @@
 | cryptographic-attack | 107 | 74 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | cryptographic-hash-function | 77 | 67 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
 | dec-computer | 59 | 36 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| defunct-computer-company | 532 | 507 | 0 | 0 | 0 | 14 | 6 | 2 | 0 |
+| defunct-computer-company | 532 | 507 | 0 | 0 | 0 | 14 | 6 | 1 | 0 |
 | disassembler | 59 | 41 | 0 | 0 | 0 | 2 | 1 | 0 | 0 |
 | elliptic-curve | 67 | 59 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | error-code | 88 | 74 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -130,8 +130,8 @@
 | woman-in-computing | 84 | 73 | 0 | 0 | 1 | 2 | 1 | 0 | 0 |
 | x86-cpu-feature-flag | 84 | 49 | 0 | 0 | 0 | 4 | 1 | 0 | 0 |
 | x86-instruction | 1043 | 1003 | 0 | 0 | 0 | 7 | 2 | 0 | 1 |
-| architectural-pattern | 68 | 29 | 0 | 0 | 0 | 1 | 5 | 0 | 0 |
-| bug-tracker | 60 | 43 | 0 | 0 | 0 | 5 | 0 | 0 | 0 |
+| architectural-pattern | 68 | 29 | 0 | 0 | 0 | 1 | 4 | 0 | 0 |
+| bug-tracker | 60 | 43 | 0 | 0 | 0 | 4 | 0 | 0 | 0 |
 | bug | 118 | 64 | 1 | 1 | 1 | 7 | 2 | 0 | 0 |
 | build-tool | 78 | 57 | 0 | 0 | 0 | 2 | 3 | 0 | 2 |
 | ci-service | 60 | 40 | 1 | 1 | 0 | 2 | 1 | 0 | 0 |
@@ -142,10 +142,10 @@
 | css-framework | 67 | 60 | 0 | 0 | 0 | 2 | 4 | 0 | 0 |
 | debugger | 83 | 69 | 0 | 0 | 0 | 1 | 2 | 0 | 1 |
 | dependency-injection-framework | 150 | 140 | 0 | 0 | 0 | 1 | 1 | 0 | 1 |
-| design-pattern | 142 | 70 | 0 | 0 | 0 | 4 | 20 | 0 | 0 |
+| design-pattern | 142 | 70 | 0 | 0 | 0 | 4 | 19 | 0 | 0 |
 | design-principle | 71 | 31 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
 | documentation-generator | 68 | 50 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| domain-specific-language | 352 | 298 | 1 | 1 | 1 | 11 | 14 | 0 | 0 |
+| domain-specific-language | 352 | 298 | 1 | 1 | 1 | 11 | 13 | 0 | 0 |
 | frontend-ui-library | 76 | 56 | 0 | 0 | 0 | 2 | 10 | 0 | 0 |
 | garbage-collection-algorithm | 42 | 29 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | git-hosting-service | 57 | 48 | 2 | 2 | 0 | 2 | 2 | 0 | 0 |
@@ -154,12 +154,12 @@
 | javascript-engine | 43 | 40 | 0 | 0 | 0 | 4 | 0 | 0 | 0 |
 | language-feature | 57 | 8 | 0 | 0 | 0 | 2 | 1 | 0 | 0 |
 | logging-library | 72 | 48 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| markup-language | 191 | 178 | 0 | 0 | 1 | 2 | 1 | 1 | 0 |
+| markup-language | 191 | 178 | 0 | 0 | 1 | 2 | 1 | 0 | 0 |
 | orm | 62 | 44 | 0 | 0 | 0 | 2 | 5 | 0 | 0 |
-| package-manager | 72 | 39 | 0 | 0 | 1 | 2 | 4 | 0 | 0 |
+| package-manager | 72 | 39 | 0 | 0 | 1 | 2 | 3 | 0 | 0 |
 | parser-generator | 61 | 52 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | profiler | 79 | 47 | 0 | 0 | 0 | 2 | 2 | 0 | 0 |
-| programming-language | 1866 | 1741 | 1 | 1 | 1 | 48 | 33 | 0 | 59 |
+| programming-language | 1866 | 1741 | 1 | 1 | 1 | 46 | 32 | 0 | 59 |
 | programming-paradigm | 83 | 66 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | python-stdlib-module | 319 | 207 | 0 | 0 | 0 | 5 | 2 | 0 | 10 |
 | refactoring | 75 | 28 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
@@ -167,7 +167,7 @@
 | software-license | 500 | 474 | 0 | 0 | 0 | 7 | 3 | 0 | 2 |
 | software-metric | 77 | 38 | 0 | 0 | 0 | 4 | 0 | 0 | 0 |
 | state-management-library | 59 | 46 | 0 | 0 | 0 | 2 | 2 | 0 | 0 |
-| static-analysis-tool | 115 | 79 | 0 | 0 | 0 | 9 | 6 | 0 | 0 |
+| static-analysis-tool | 115 | 79 | 0 | 0 | 0 | 9 | 5 | 0 | 0 |
 | static-site-generator | 370 | 355 | 0 | 0 | 0 | 1 | 3 | 0 | 4 |
 | template-engine | 68 | 48 | 0 | 0 | 0 | 0 | 3 | 0 | 1 |
 | terminal-emulator | 75 | 46 | 0 | 0 | 2 | 5 | 0 | 0 | 0 |
@@ -199,15 +199,15 @@
 | memory-allocator | 53 | 33 | 0 | 0 | 0 | 4 | 0 | 0 | 0 |
 | memory-consistency-model | 59 | 44 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | monitoring-system | 66 | 31 | 0 | 0 | 0 | 2 | 4 | 0 | 0 |
-| network-protocol | 573 | 502 | 1 | 1 | 0 | 9 | 20 | 0 | 0 |
-| operating-system | 2178 | 2046 | 14 | 14 | 3 | 62 | 37 | 0 | 12 |
+| network-protocol | 573 | 502 | 1 | 1 | 0 | 9 | 19 | 0 | 0 |
+| operating-system | 2178 | 2046 | 14 | 14 | 3 | 62 | 36 | 0 | 12 |
 | routing-protocol | 74 | 68 | 0 | 0 | 0 | 1 | 6 | 0 | 1 |
-| scheduling-algorithm | 128 | 102 | 0 | 0 | 0 | 0 | 5 | 0 | 0 |
+| scheduling-algorithm | 128 | 102 | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
 | socket-address-family | 61 | 57 | 2 | 2 | 0 | 0 | 0 | 0 | 0 |
 | systemd-directive | 504 | 449 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | tcp-congestion-control-algorithm | 41 | 35 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | unix-command | 459 | 302 | 0 | 0 | 0 | 6 | 5 | 0 | 14 |
-| unix-daemon | 1173 | 1093 | 0 | 0 | 0 | 4 | 4 | 0 | 4 |
+| unix-daemon | 1173 | 1093 | 0 | 0 | 0 | 4 | 3 | 0 | 4 |
 | unix-shell | 47 | 36 | 0 | 0 | 0 | 2 | 1 | 0 | 0 |
 | unix-signal | 54 | 34 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | window-manager | 80 | 61 | 0 | 0 | 0 | 6 | 1 | 0 | 0 |

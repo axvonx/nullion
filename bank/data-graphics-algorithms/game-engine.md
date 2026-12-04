@@ -43,17 +43,8 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - jMonkeyEngine (auto)
 - Luanti | Minetest (auto)
 - S&box (auto)
-- EGO (auto)
-- Wolfenstein 3D engine (auto)
 - Jedi Engine | Jedi (auto)
-- Dagor Engine (auto)
-- Bork3D Game Engine (auto)
-- Aleph One (auto)
-- Kinetica | Kinetica (game engine) (auto)
-- Enforce | Enforce (game engine) (auto)
-- Cobra | Cobra (game engine) (auto)
 - Babylon.js (auto)
-- Glacier (auto)
 
 ## Race condition
 - id Tech | id Tech 4 | id Tech 7 | Id Tech 3 | Id Tech 5 | Id Tech 6 | Id Tech 8 | id Tech 2 | id Tech 2 Quake II engine (auto)
@@ -78,11 +69,8 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Fox Engine (auto)
 - Build engine | Build (auto)
 - Quake II engine (auto)
-- Jade (auto)
 - Flare3D (auto)
 - Katana Engine (auto)
-- Plasma | Plasma (game engine) (auto)
-- Sherlock engine | Sherlock (auto)
 - Felgo (auto)
 - Adventure Game Studio | AGS | Adventure Game Studio Engine (auto)
   note: Chris Jones's free engine for point-and-click adventures, still in use by indie studios.
@@ -91,6 +79,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Moai (auto)
 - Horde3D (auto)
 - Spring (auto)
+- Kinetica | Kinetica (game engine) (auto)
 
 ## Heisenbug
 - Groovie (auto)
@@ -185,6 +174,17 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - AppGameKit (auto)
 - Platinum Arts Sandbox (auto)
 - Kirikiri (auto)
+- EGO (auto)
+- Wolfenstein 3D engine (auto)
+- Dagor Engine (auto)
+- Bork3D Game Engine (auto)
+- Aleph One (auto)
+- Enforce | Enforce (game engine) (auto)
+- Cobra | Cobra (game engine) (auto)
+- Glacier (auto)
+- Jade (auto)
+- Plasma | Plasma (game engine) (auto)
+- Sherlock engine | Sherlock (auto)
 
 ## Bit Flip
 - Tinsel

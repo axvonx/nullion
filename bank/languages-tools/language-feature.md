@@ -57,14 +57,14 @@ id: language-feature · domain: languages-tools · status: approved
 
 ## Memory leak
 - static polymorphism (auto)
+- delimited continuations (auto)
+- multiple dispatch (auto)
 
 ## Heisenbug
 - derive macro | custom derive (auto)
 - attribute macro (auto)
 - concept-based polymorphism (auto)
 - algebraic effects (auto)
-- delimited continuations (auto)
-- multiple dispatch (auto)
 - macro hygiene (auto)
 
 ## Bit Flip
