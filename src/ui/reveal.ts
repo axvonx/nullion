@@ -14,7 +14,7 @@ import { LayerStack, createLayerBadge } from './layer-stack';
 import { revealLayout } from './reveal-layout';
 import { playTierIcon, tierIcon } from './tier-icons';
 import { playTierName } from './tier-name-fx';
-import { toCss } from './ui-scale';
+import { toCss, uiZoom } from './ui-scale';
 
 /** Demos only: how long the rail lets a reveal sit before pressing "Unwind further" for you. Play waits for the player. */
 export const REVEAL_MS = 2400;
@@ -295,7 +295,6 @@ export class Reveal {
     this.hideBtn.hidden = true;
     this.showBtn.hidden = true;
     this.root.classList.remove('reveal-stowed');
-    scene?.setVignette(true);
     scene?.setHold(true);
     this.open = true;
     clearTimeout(this.fadeTimer);
@@ -305,6 +304,19 @@ export class Reveal {
     this.root.classList.add('unwinding');
     if (this.host.canFocus?.() ?? true) this.nextBtn.focus({ preventScroll: true });
     this.showReachedLayers(kind);
+    // After the badges are in, so the dark core covers everything down to the hide button.
+    scene?.setVignette(true, { span: this.contentSpan() });
+  }
+
+  /**
+   * The reveal's content, name top to hide button bottom, in screen px: the vignette's dark core stretches to cover
+   * it. Layout offsets, not bounding rects, so the pop-in's scale doesn't shrink it.
+   */
+  private contentSpan(): { top: number; bottom: number } {
+    const body = this.hideBtn.parentElement;
+    enforce(body, 'reveal: the hide button has no body');
+    const z = uiZoom();
+    return { top: this.name.offsetTop * z, bottom: (body.offsetTop + body.offsetHeight) * z };
   }
 
   /** Show any newly crossed layer badge(s) stacked vertically under the reveal; they fly into the RHS stack when "Unwind further" is pressed. */
@@ -412,7 +424,7 @@ export class Reveal {
     if (!stow) replay(this.el, 'back');
     this.root.classList.toggle('reveal-stowed', stow);
     this.showBtn.hidden = !stow;
-    this.host.scene()?.setVignette(!stow);
+    this.host.scene()?.setVignette(!stow, stow ? undefined : { span: this.contentSpan() });
     // Focus Unwind further in both states so pressing Enter always advances instead of immediately re-hiding.
     this.nextBtn.focus({ preventScroll: true });
   }

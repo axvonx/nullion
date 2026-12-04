@@ -1,6 +1,7 @@
 /* The reveal's tier name acting out its bug (src/ui/tier-name-fx.ts). Copies of the name come from `data-text`
    pseudo-elements, so its text never changes; thrown particles live in .rv-name-fx, an aria-hidden overlay. */
 .rv-name-fx { position: absolute; inset: 0; pointer-events: none; overflow: visible; z-index: 1; }
+.nf-w { white-space: nowrap; }
 .nf-l { display: inline-block; }
 .nf-word { display: inline-block; padding: 0 4px; }
 

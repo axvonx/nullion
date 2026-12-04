@@ -9,6 +9,11 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 - **Reveal effects pass behind the cursor:** the cursor's bracket is cut out of the tier reveal, so Memory leak's
   drops and puddle, Null pointer's falling letters and thrown chips go behind the cursor instead of across it.
+- **Reveal fixes:** a long tier name wraps only between words (Null pointer's "EXCEP / TION"); the dark core
+  behind the reveal now stretches to cover the Reached badges and the hide button; Bit Flip flies in from just
+  up-left, inside the dark core, so it stays readable on bright layers.
+- **Title glitches keep clear:** the sky's mini "nullion" ghosts, falling pixels and hex tags stay off the cursor
+  and the start card.
 
 ## 0.8.0-alpha — 2026-12-04
 

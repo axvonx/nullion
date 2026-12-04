@@ -436,7 +436,9 @@ ${REVEAL_HTML}`;
 
     // Title screen: "Unwind the stack" dives into round 1. Hovering or clicking the logo triggers a glitch pulse.
     this.titleLogo.onBurst = (ev) => {
-      scene.triggerTitleGlitch(ev);
+      const foot = this.els.titleScreen!.querySelector('.title-foot');
+      enforce(foot, 'hud: the title screen has no start card');
+      scene.triggerTitleGlitch(ev, [foot.getBoundingClientRect()]);
       sound.playTitleGlitch(ev.kind);
     };
     this.els.titleStart!.addEventListener('click', () => this.startFromTitle(now()));

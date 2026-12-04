@@ -1325,7 +1325,9 @@ html.kb-open .still .console.low { animation: none; }
   pointer-events: auto;
   animation: fade-in 200ms linear;
 }
-.rv-hide[hidden], .rv-show[hidden] { display: none; }
+/* A hidden hide button keeps its room, so the reveal (and the vignette core sized to it) doesn't grow when it appears. */
+.rv-hide[hidden] { visibility: hidden; pointer-events: none; animation: none; }
+.rv-show[hidden] { display: none; }
 .reveal.stowed { pointer-events: none; }
 .reveal.stowed .rv-name, .reveal.stowed .rv-body {
   opacity: 0;

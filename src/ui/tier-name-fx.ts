@@ -21,22 +21,29 @@ interface Fx {
   run(name: HTMLElement, layer: HTMLElement, later: (fn: () => void, ms: number) => void): void;
 }
 
-/** Wrap each letter in a span; spaces stay text so the name's textContent is unchanged. */
+/**
+ * Wrap each letter in a span, and each word's letters in an unbreakable span: a line may break only between words,
+ * as the reveal layout assumes (letter boxes alone would let "EXCEPTION" break anywhere). Spaces stay text so the
+ * name's textContent is unchanged.
+ */
 function letters(name: HTMLElement): HTMLSpanElement[] {
   const text = name.textContent ?? '';
   name.replaceChildren();
   const out: HTMLSpanElement[] = [];
-  for (const ch of text) {
-    if (ch === ' ') {
-      name.append(' ');
-      continue;
+  text.split(' ').forEach((word, i) => {
+    if (i > 0) name.append(' ');
+    if (!word) return;
+    const w = document.createElement('span');
+    w.className = 'nf-w';
+    for (const ch of word) {
+      const s = document.createElement('span');
+      s.className = 'nf-l';
+      s.textContent = ch;
+      w.append(s);
+      out.push(s);
     }
-    const s = document.createElement('span');
-    s.className = 'nf-l';
-    s.textContent = ch;
-    name.append(s);
-    out.push(s);
-  }
+    name.append(w);
+  });
   return out;
 }
 
@@ -329,7 +336,8 @@ const FX: Record<TierId, Fx> = {
     },
     run(name, layer, later) {
       name.classList.add('nf-bf');
-      // The name's box spans the reveal: fly and invert a span that hugs the word instead.
+      // The name's box spans the reveal: fly and invert a span that hugs the word instead. It flies in from just
+      // up-left, inside the dark core, so it stays readable on bright layers.
       const word = document.createElement('span');
       word.className = 'nf-word';
       word.textContent = name.textContent;
@@ -337,7 +345,7 @@ const FX: Record<TierId, Fx> = {
       const trail = '-8px -3px 0 rgba(255,226,90,.6), -16px -6px 0 rgba(255,226,90,.35), -24px -9px 0 rgba(255,226,90,.18)';
       word.animate(
         [
-          { transform: 'translate(-180px,-60px)', textShadow: trail },
+          { transform: 'translate(-60px,-20px)', textShadow: trail },
           { transform: 'translate(0,0)', textShadow: trail, offset: 0.45 },
           { transform: 'translate(0,0)', textShadow: 'none', backgroundColor: '#ffe25a', color: '#000', offset: 0.5 },
           { backgroundColor: '#ffe25a', color: '#000', offset: 0.62 },

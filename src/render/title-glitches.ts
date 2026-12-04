@@ -5,11 +5,28 @@ import type { Collectibles } from './collectibles';
 import { quantizeRow, type PaletteMode } from './palettes';
 import type { Surface } from './surface';
 
+/** A screen area in scene px. */
+export interface KeepOut {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
+const hits = (a: KeepOut, b: KeepOut) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+/** Mini "nullion" ghost boxes (27×5 at 1×, 54×10 at 2×, plus the outline) and hex tags (FONT, about 5×7 a glyph). */
+const ghostBox = (x: number, y: number, px: 1 | 2): KeepOut => ({ x, y, w: 28 * px + 1, h: 5 * px + 1 });
+const hexBox = (x: number, y: number, text: string): KeepOut => ({ x, y: y - 7, w: text.length * 5 + 1, h: 9 });
+/** Tries at a free spot before an artifact is dropped. */
+const SPAWN_TRIES = 8;
+
 /**
  * The title wordmark's glitches, reflected into the live sky behind it: a burst effect on the whole canvas (mirror
  * shimmer, prop shudder, scanline tears, a void, an inverted patch, a palette drop) plus drifting mini "nullion"
  * ghosts, falling pixels and hex tags. The wordmark fires `trigger`; the Scene calls `draw` each frame (over the
- * world, under the cursor) and `clear` when play begins. All of it is off under reduced motion.
+ * world, under the cursor) and `clear` when play begins. All of it is off under reduced motion. Ghosts, drips and
+ * hex tags keep out of the areas `trigger` is given (the cursor's bracket and the start card): they spawn outside
+ * them and aren't drawn while drifting through one.
  */
 export class TitleGlitches {
   /** The burst in progress. */
@@ -28,14 +45,17 @@ export class TitleGlitches {
   }[] = [];
   private drips: { x: number; y: number; vy: number; color: string; start: number; dur: number }[] = [];
   private hex: { x: number; y: number; text: string; start: number; dur: number }[] = [];
+  private keepOut: KeepOut[] = [];
+  private isFree = (b: KeepOut) => !this.keepOut.some((k) => hits(b, k));
 
   /**
    * Reflect a title-screen wordmark glitch into the live background sky: mini "nullion" ghosts,
    * drifting pixels, hex tags, localized palette drops, tears, voids, and prop shudders.
    * Returns true when the cursor should sway too (a stack echo).
    */
-  trigger(ev: TitleGlitchEvent, W: number, H: number, cursorY: number): boolean {
+  trigger(ev: TitleGlitchEvent, W: number, H: number, cursorY: number, keepOut: KeepOut[]): boolean {
     if (reducedMotion() || W === 0) return false;
+    this.keepOut = keepOut;
     const now = performance.now();
     this.burst = { ...ev, start: now };
     const cx = Math.round(W / 2);
@@ -48,13 +68,21 @@ export class TitleGlitches {
         const s = ev.seed + k * 29;
         const pxSize: 1 | 2 = hash(s + 1) > 0.72 ? 2 : 1;
         const w = 28 * pxSize;
-        // Scatter around the sky, favouring the left/right flanks and upper-mid sky around the title.
-        let gx = Math.round(8 + hash(s + 2) * Math.max(8, W - w - 16));
-        let gy = Math.round(14 + hash(s + 3) * Math.max(12, H * 0.72));
-        if (ev.kind === 'stack-echo') {
-          gx = Math.max(6, Math.min(W - w - 6, cx - Math.round(w / 2) + Math.round((hash(s + 4) - 0.5) * 30)));
-          gy = Math.max(12, cursorY - 26 + k * 14);
+        // Scatter around the sky; a stack echo starts level with the cursor, just beside its bracket.
+        let spot: { x: number; y: number } | undefined;
+        for (let t = 0; t < SPAWN_TRIES && !spot; t++) {
+          const st = s + t * 101;
+          let gx = Math.round(8 + hash(st + 2) * Math.max(8, W - w - 16));
+          let gy = Math.round(14 + hash(st + 3) * Math.max(12, H * 0.72));
+          if (ev.kind === 'stack-echo') {
+            const side = (hash(st + 4) > 0.5 ? 1 : -1) * (t % 2 ? -1 : 1);
+            gx = Math.max(6, Math.min(W - w - 6, cx + side * (Math.round(w / 2) + 22) - Math.round(w / 2)));
+            gy = Math.max(12, cursorY - 26 + k * 14 + t * 6);
+          }
+          if (this.isFree(ghostBox(gx, gy, pxSize))) spot = { x: gx, y: gy };
         }
+        if (!spot) continue;
+        const { x: gx, y: gy } = spot;
         this.ghosts.push({
           x: gx,
           y: gy,
@@ -75,8 +103,11 @@ export class TitleGlitches {
       const colors = ['#ebe6d6', '#5fd3e0', '#ffb000', '#ffffff'];
       for (let k = 0; k < 14; k++) {
         const s = ev.seed + k * 13;
+        const x = Math.round(cx + (hash(s + 1) - 0.5) * Math.min(W * 0.7, 160));
+        // A drip falls straight down: one in a keep-out area's column would fall onto it.
+        if (!this.isFree({ x, y: 0, w: 3, h: H })) continue;
         this.drips.push({
-          x: Math.round(cx + (hash(s + 1) - 0.5) * Math.min(W * 0.7, 160)),
+          x,
           y: Math.max(6, cursorY - 45 + Math.round(hash(s + 2) * 28)),
           vy: 28 + hash(s + 3) * 36,
           color: colors[k % colors.length]!,
@@ -91,10 +122,17 @@ export class TitleGlitches {
       const addrs = ['0x0000', '0x7F00', '0xDEAD', '0xNULL', '0xFF01', '0x0007', '0xCAFE'];
       for (let k = 0; k < 2; k++) {
         const s = ev.seed + k * 31;
+        const text = addrs[Math.floor(hash(s + 3) * addrs.length)]!;
+        let spot: { x: number; y: number } | undefined;
+        for (let t = 0; t < SPAWN_TRIES && !spot; t++) {
+          const x = Math.round(12 + hash(s + 1 + t * 101) * Math.max(10, W - 56));
+          const y = Math.round(18 + hash(s + 2 + t * 101) * Math.max(12, H * 0.7));
+          if (this.isFree(hexBox(x, y, text))) spot = { x, y };
+        }
+        if (!spot) continue;
         this.hex.push({
-          x: Math.round(12 + hash(s + 1) * Math.max(10, W - 56)),
-          y: Math.round(18 + hash(s + 2) * Math.max(12, H * 0.7)),
-          text: addrs[Math.floor(hash(s + 3) * addrs.length)]!,
+          ...spot,
+          text,
           start: now,
           dur: 720,
         });
@@ -227,6 +265,7 @@ export class TitleGlitches {
       g.y += g.vy * dt;
       const p = (now - g.start) / g.dur;
       const a = p < 0.15 ? (p / 0.15) * 0.72 : 0.72 * (1 - (p - 0.15) / 0.85);
+      if (!this.isFree(ghostBox(g.x, g.y, g.pxSize))) continue;
       drawMiniNullion(ctx, g.x, g.y, g.fill, g.outline, Math.max(0, a), g.pxSize, g.flipped);
     }
 
@@ -235,6 +274,7 @@ export class TitleGlitches {
     for (const d of this.drips) {
       d.y += d.vy * dt;
       const a = 1 - (now - d.start) / d.dur;
+      if (!this.isFree({ x: d.x, y: d.y, w: 3, h: 3 })) continue;
       ctx.globalAlpha = Math.max(0, a);
       ctx.fillStyle = '#000';
       ctx.fillRect(Math.round(d.x) + 1, Math.round(d.y) + 1, 2, 2);

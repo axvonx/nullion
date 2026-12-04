@@ -178,6 +178,8 @@ function easeOutBack(p: number): number {
 const easeOutCubic = (p: number) => 1 - (1 - p) ** 3;
 
 const VIGNETTE_MS = 260;
+/** Scene px of solid core kept beyond the reveal's content (its text shadows and the hide button's edge). */
+const SPAN_PAD = 4;
 
 
 
@@ -306,6 +308,7 @@ export class Scene {
   private bubbles: { x: number; y: number; age: number }[] = [];
   private vignette = { on: false, at: -Infinity };
   private vignetteCfg = {
+    span: null as { top: number; bottom: number } | null,
     maxBlock: 8,
     cxFrac: 0.5,
     cyFrac: null as number | null,
@@ -649,10 +652,14 @@ export class Scene {
       blobCx?: number;
       blobHalfW?: number;
       blobHalfH?: number;
+      /** Content the dark core must cover, top and bottom in screen px (the tier reveal's text and buttons). */
+      span?: { top: number; bottom: number };
     },
   ) {
     if (on) {
+      const scale = pixelScale(window.innerWidth, window.innerHeight);
       const next = {
+        span: opts?.span ? { top: Math.floor(opts.span.top / scale) - SPAN_PAD, bottom: Math.ceil(opts.span.bottom / scale) + SPAN_PAD } : null,
         maxBlock: opts?.maxBlock ?? 8,
         cxFrac: 0.5,
         cyFrac: opts?.cyFrac ?? null,
@@ -664,6 +671,7 @@ export class Scene {
       };
       if (this.vignette.on) {
         this.vignetteCfg = next;
+        this.revealCacheValid = false;
         return;
       }
       this.vignetteCfg = next;
@@ -859,6 +867,9 @@ export class Scene {
     // expanding dynamically to fit the message width in the middle and contracting back as she walks off.
     const innerW = Math.min(Math.round(W * 0.28), 118);
     const innerH = Math.round(H * 0.19);
+    // The core reaches at least innerH either side of the cursor, and further where the reveal's content does.
+    const innerUp = cfg.span ? Math.max(innerH, cy - cfg.span.top) : innerH;
+    const innerDown = cfg.span ? Math.max(innerH, cfg.span.bottom - cy) : innerH;
     const invFeatherX = 1 / Math.max(32, Math.round(W * 0.16));
     const invFeatherY = 1 / Math.max(26, Math.round(H * 0.15));
     const blobX = cfg.blobCx * W;
@@ -885,7 +896,7 @@ export class Scene {
       const sy = Math.min(H - 1, y - (y % bs) + halfBs);
       const syOff = sy * W;
       const yOff = y * W;
-      const dyRaw = Math.abs(y - cy) - innerH;
+      const dyRaw = y < cy ? cy - y - innerUp : y - cy - innerDown;
       const dy = dyRaw > 0 ? dyRaw * invFeatherY : 0;
       const dy2 = dy * dy;
       const qy = Math.abs(y - cy) - boxY;
@@ -973,8 +984,22 @@ export class Scene {
    * Reflect a title-screen wordmark glitch into the live background sky: mini "nullion" ghosts,
    * drifting pixels, hex tags, localized palette drops, tears, voids, and prop shudders.
    */
-  triggerTitleGlitch(ev: TitleGlitchEvent) {
-    if (this.titleGlitches.trigger(ev, this.W, this.H, this.cursorY)) this.swayAmp = Math.max(this.swayAmp, 0.35);
+  triggerTitleGlitch(ev: TitleGlitchEvent, keepOut: readonly { left: number; top: number; right: number; bottom: number }[] = []) {
+    // The ghosts keep off the cursor's bracket and the given screen areas (the HUD's start card), in scene px.
+    const scale = pixelScale(window.innerWidth, window.innerHeight);
+    const c = this.canvas.getBoundingClientRect();
+    const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
+    const mx = markExtentX(form, Math.round(this.W / 2));
+    const my = markExtentY(form, this.cursorY);
+    const boxes = [
+      { x: mx.left, y: my.top, w: mx.right - mx.left, h: my.bottom - my.top },
+      ...keepOut.map((r) => {
+        const x = Math.floor((r.left - c.left) / scale);
+        const y = Math.floor((r.top - c.top) / scale);
+        return { x, y, w: Math.ceil((r.right - c.left) / scale) - x, h: Math.ceil((r.bottom - c.top) / scale) - y };
+      }),
+    ];
+    if (this.titleGlitches.trigger(ev, this.W, this.H, this.cursorY, boxes)) this.swayAmp = Math.max(this.swayAmp, 0.35);
   }
 
   /** Clear any active title-screen background artifacts (called when diving into round 1 or entering scroll mode). */
